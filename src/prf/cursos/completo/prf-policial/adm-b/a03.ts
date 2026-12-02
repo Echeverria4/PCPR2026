@@ -4,43 +4,258 @@ export const AULA: AulaEscrita = {
   aula: "adm-b-03",
   resumo: {
     ideia:
-      "Poderes administrativos são instrumentos para cumprir o interesse público, e não opção do agente. O mais cobrado é o de polícia: saiba a diferença entre polícia administrativa e judiciária e quem tem competência para cada assunto.",
+      "Poderes administrativos são instrumentos para cumprir o interesse público, e não opção do agente. O mais cobrado é o de polícia: saiba a diferença entre polícia administrativa e judiciária e quem tem competência para cada assunto. Estude também o poder regulamentar (decreto regulamentar x autônomo), a diferença entre hierárquico e disciplinar, o abuso de poder e os deveres do administrador.",
     itens: [
       {
+        parte: "1. Noções gerais",
         termo: "Poderes administrativos x políticos",
-        faz: "Os administrativos são instrumentais, para executar tarefas. Os políticos (Legislativo, Executivo, Judiciário) são estruturais.",
+        faz: "Os administrativos são instrumentais, para executar tarefas. Os políticos (Legislativo, Executivo, Judiciário) são estruturais. Poderes administrativos são as prerrogativas de direito público que a ordem jurídica dá aos agentes para que o Estado alcance seus fins; decorrem da supremacia do interesse público.",
+        pista: "O poder serve para cumprir as atribuições, não é privilégio pessoal. Usado por capricho ou fora do cargo, vira abuso de poder.",
       },
       {
-        termo: "Polícia administrativa",
-        faz: "Incide sobre bens, atividades e direitos. Trata de infração administrativa, pode ser preventiva ou repressiva e cabe a vários órgãos.",
+        termo: "Poderes e deveres",
+        faz: "Ao lado dos poderes (supremacia do interesse público), a lei impõe deveres ao administrador (indisponibilidade do interesse público). Os dois são consequência do regime jurídico-administrativo.",
       },
       {
-        termo: "Polícia judiciária",
-        faz: "Incide sobre pessoas, trata de infração penal, é repressiva e cabe a corporações próprias.",
+        termo: "Mapa dos poderes",
+        faz: "Vinculado: atuação sem liberdade. Discricionário: atuação com alguma liberdade. Hierárquico: organiza a Administração. Disciplinar: pune quem está sujeito à disciplina interna. Regulamentar: edita regulamentos. De polícia: impõe ao particular condições e restrições ao exercício de direitos.",
       },
       {
-        termo: "Competência",
-        faz: "Súmula 19 STJ: horário bancário é com a União. SV 38: horário do comércio é com o município.",
+        parte: "2. Poder vinculado e poder discricionário",
+        termo: "Poder vinculado",
+        faz: "Fundamenta os atos vinculados: a lei define todos os requisitos e condições, e o agente só executa a vontade da lei, sem liberdade de decisão. Exemplos: licença de funcionamento (cumpridos os requisitos, tem de ser dada); aposentadoria do servidor que preencheu os requisitos; lançamento tributário, atividade “vinculada e obrigatória” (o fiscal não pode deixar de lançar porque a empresa passa por crise).",
+        pista: "Apesar do nome, é na verdade um dever: cumprir o que a lei manda. É uma limitação à atividade administrativa.",
       },
       {
-        termo: "Executoriedade x exigibilidade",
-        faz: "Executoriedade usa meio direto, como demolir ou apreender. Exigibilidade usa meio indireto, como a multa.",
+        termo: "Poder discricionário",
+        faz: "Fundamenta os atos discricionários: a lei fixa limites e, dentro deles, o administrador escolhe conforme conveniência e oportunidade. Esse juízo é o mérito administrativo, núcleo do poder discricionário. Fundamenta tanto a prática do ato quanto a sua revogação, quando ele deixa de ser conveniente ou oportuno.",
+      },
+      {
+        termo: "De onde vem a discricionariedade",
+        faz: "1) A lei prevê expressamente a escolha: “poderá” conceder; prorrogar “a critério” da Administração; suspensão “de até 90 dias” (Lei 8.112/1990, art. 130). 2) A lei usa conceito jurídico indeterminado: “notória especialização” (Lei 14.133/2021, art. 6º, XIX); demissão por “conduta escandalosa na repartição” (Lei 8.112/1990, art. 132, V).",
+        pista: "Parte da doutrina admite ainda discricionariedade pela omissão da lei: no silêncio, o administrador teria certa liberdade. Mesmo no ato discricionário, competência, finalidade e forma são vinculadas; a liberdade fica no motivo e no objeto.",
+      },
+      {
+        termo: "Limites e controle da discricionariedade",
+        faz: "A discricionariedade tem limites na lei e nos princípios da razoabilidade e da proporcionalidade. Ilegalidade disfarçada de discricionariedade pode ser anulada na via administrativa ou judicial. O Judiciário controla a legalidade do ato discricionário, mas não substitui o administrador no mérito: não troca a escolha dele por outra que ache mais conveniente.",
+        pista: "Exemplos de desproporção: o servidor que se atrasa 1 hora leva advertência e, no atraso seguinte, sem prejuízo a ninguém, leva a suspensão máxima de 90 dias; infração sanitária leve punida com pena grave. O ato desarrazoado é nulo, e não só inconveniente. Discricionariedade ≠ arbitrariedade (agir fora da lei); o ato arbitrário também é nulo.",
+      },
+      {
+        parte: "3. Poder hierárquico",
+        termo: "Poder hierárquico",
+        faz: "Permite distribuir e escalonar funções entre os órgãos, ordenar e rever a atuação dos agentes e estabelecer a subordinação entre os servidores. Gera efeitos só dentro da Administração (não alcança particulares).",
+        pista: "Hierarquia e disciplina não se confundem, mas andam juntas: são a base da organização administrativa.",
+      },
+      {
+        termo: "Subordinação x vinculação",
+        faz: "Subordinação: existe dentro da mesma pessoa jurídica e decorre da hierarquia (exemplo: a secretaria de pessoal de um órgão subordinada à secretaria-geral do mesmo órgão). Vinculação: existe entre pessoas jurídicas distintas, decorre da supervisão ministerial, não tem hierarquia e fundamenta o controle finalístico da administração direta sobre a indireta.",
+      },
+      {
+        termo: "Manifestações da hierarquia",
+        faz: "1) Dar ordens, com dever de obediência do subordinado, salvo ordem manifestamente ilegal; 2) controlar os atos dos órgãos inferiores, anulando os ilegais e revogando os inconvenientes, inclusive de ofício; 3) delegar atribuições que não sejam privativas (delegação vertical); 4) avocar atribuições do subordinado que não sejam exclusivas dele; 5) aplicar sanções disciplinares a servidores; 6) editar atos normativos internos para ordenar os subordinados.",
+        pista: "Exemplo: o chefe de um setor fixa por ato interno os horários de almoço da equipe, para que sempre haja alguém no atendimento; isso é poder hierárquico. Nem todo ato normativo vem da hierarquia: só os que ordenam a atuação interna; os demais vêm do poder regulamentar.",
+      },
+      {
+        termo: "Hierarquia no Legislativo e no Judiciário",
+        faz: "Em regra, não há hierarquia nas funções típicas: um ministro do STF não pode avocar o processo de um juiz de primeira instância, e um senador não é superior a um deputado. Mas há hierarquia na estrutura administrativa desses Poderes (carreiras de apoio, chefias, horário de trabalho).",
+      },
+      {
+        parte: "4. Poder disciplinar",
+        termo: "Poder disciplinar",
+        faz: "Serve para apurar infrações e aplicar penalidades a quem está sujeito à disciplina interna da Administração: 1) servidores públicos, estatutários ou empregados públicos celetistas; 2) particulares com vínculo específico, como o contratado, o licitante e o aluno matriculado em escola pública. Exemplos: demissão por abandono de cargo; advertência por retirar documento da repartição sem autorização; demissão por usar recursos públicos em atividade particular.",
+        pista: "O servidor só é punido pelo poder disciplinar quando a infração é cometida nessa condição.",
       },
       {
         termo: "Disciplinar x polícia",
-        faz: "O disciplinar exige vínculo específico com a Administração, até de contratado. O de polícia alcança o particular em geral.",
+        faz: "O disciplinar exige vínculo específico com a Administração, até de contratado. O de polícia alcança o particular em geral. Exemplos de polícia: o motorista multado por excesso de velocidade; a multa da vigilância sanitária ao comerciante que descumpriu a regra sanitária.",
+        pista: "Quadro: sanção a servidor = disciplinar (imediato) + hierárquico (mediato), porque quem pune é sempre um superior; sanção a particular com vínculo específico = disciplinar; sanção a particular em geral = polícia. Demissão de servidor não é poder de polícia.",
+      },
+      {
+        termo: "Disciplinar: vinculado e discricionário",
+        faz: "Face vinculada: não há escolha entre punir e não punir; ciente da infração, a Administração tem de instaurar o procedimento para apurá-la. Face discricionária: a gradação da pena (escolher a sanção e a duração), conforme a natureza e a gravidade da infração e os danos ao serviço. Exemplos: suspensão de 15 ou de 40 dias; converter a suspensão em multa; impedir de licitar por 6 meses ou 2 anos.",
+        pista: "Por isso se diz que a discricionariedade do poder disciplinar é limitada. Na apuração, sempre há contraditório e ampla defesa.",
+      },
+      {
+        parte: "5. Poder regulamentar (normativo)",
+        termo: "Poder regulamentar",
+        faz: "É a competência normativa da Administração. Em regra, sai por decreto do Chefe do Executivo (Presidente, Governador ou Prefeito). Os atos normativos são originários ou primários (tiram validade direto da CF e inovam, como as leis) ou derivados ou secundários (explicam conteúdo já existente, como os decretos). O poder regulamentar é, em regra, derivado: não inova e não pode contrariar a lei.",
+      },
+      {
+        termo: "Regulamentar x normativo",
+        faz: "Para uma corrente, são sinônimos. Para outra, o poder normativo é gênero e o regulamentar é espécie: o decreto do Chefe do Executivo que regulamenta lei é poder regulamentar; a instrução normativa do chefe de um órgão fiscal é poder normativo.",
+      },
+      {
+        termo: "Decreto regulamentar (de execução)",
+        faz: "Detalha a lei para permitir a sua fiel execução. Pressupõe lei e tira dela a sua validade; não cria direitos nem obrigações novos (ato secundário). Exemplo: a Lei Anticorrupção (Lei 12.846/2013) foi regulamentada por decreto, que detalhou o processo administrativo de responsabilização (PAR) sem poder criar sanções ou condutas novas.",
+        pista: "Pode criar obrigações subsidiárias (derivadas) que viabilizem a obrigação legal, desde que pertinentes e necessárias (exemplo: dizer quais documentos provam o fato exigido pela lei). Base federal: CF, art. 84, IV, competência privativa e indelegável do Presidente; nos estados, DF e municípios, cabe a governadores e prefeitos. Só cabe regulamentar lei que envolva atuação da Administração.",
+      },
+      {
+        termo: "Decreto autônomo",
+        faz: "Ato normativo primário: tira validade direto da CF e inova, sem lei prévia. Desde a EC 32/2001, o Presidente pode dispor por decreto sobre: a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos; b) extinção de funções ou cargos públicos, quando vagos (CF, art. 84, VI).",
+        pista: "É delegável aos Ministros de Estado, ao PGR e ao AGU (art. 84, parágrafo único). Só a alínea “a” tem conteúdo normativo; a extinção de cargo vago é ato de efeito concreto. O decreto não pode transformar função de confiança em cargo em comissão (ou o contrário): criar, transformar e, em regra, extinguir cargos exige lei (STF, ADI 6.180).",
+      },
+      {
+        parte: "6. Regulamento autorizado, outros atos normativos e controle",
+        termo: "Regulamento autorizado (delegado)",
+        faz: "A lei autoriza o Executivo a disciplinar pontos que ela não regulou: o regulamento completa a lei e inova. Usado sobretudo em matéria técnica, como a lei que autoriza uma agência reguladora a editar normas técnicas do setor. Chamado de deslegalização: a lei transfere a outra fonte a competência para regular a matéria.",
+        pista: "Não tem previsão expressa na CF e sofre críticas. Limites: não pode substituir o legislador; não pode tratar de matéria reservada à lei; só vale para normas técnicas com diretrizes e limites fixados em lei (discricionariedade técnica); é vedada a “delegação em branco”.",
+      },
+      {
+        termo: "Atos normativos de outras autoridades",
+        faz: "Resoluções, portarias, deliberações, instruções e regimentos, editados por autoridades que não o Chefe do Executivo, com alcance limitado ao órgão ou entidade que os edita (menor que o do decreto). Exemplos: instrução normativa do fisco sobre a declaração de imposto de renda; resolução do banco central sobre tarifa bancária; regimento interno de órgão colegiado.",
+        pista: "Os Ministros expedem instruções para a execução de leis, decretos e regulamentos (CF, art. 87, parágrafo único, II). A LINDB (art. 30) manda as autoridades aumentarem a segurança jurídica por regulamentos, súmulas administrativas e respostas a consultas. Para uma corrente, são regulamentação de segundo grau; decretos são de primeiro grau.",
+      },
+      {
+        termo: "Controle do poder regulamentar",
+        faz: "1) Autotutela: a própria Administração revê seus atos normativos. 2) Judicial: ato que contraria a lei (contra legem) ou vai além dela (ultra legem) sofre controle de legalidade; ato que ofende direto a CF pode sofrer controle de constitucionalidade, inclusive por ADI. Se o Executivo deixa de regulamentar quando a lei manda, cabem mandado de injunção e ação de inconstitucionalidade por omissão, em certos casos. 3) Legislativo: o Congresso Nacional susta os atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites da delegação legislativa (CF, art. 49, V).",
+        pista: "A sustação é do Congresso Nacional inteiro, não só da Câmara ou só do Senado.",
+      },
+      {
+        parte: "7. Poder de polícia: conceito, competência e distinções",
+        termo: "Poder de polícia: conceito",
+        faz: "Prerrogativa que permite à Administração condicionar e restringir o uso e o gozo de bens, atividades e direitos individuais em benefício da coletividade ou do próprio Estado. Resolve a tensão entre a liberdade individual e o bem-estar coletivo (exemplo: dar uma festa em casa é direito, mas com limite de horário e de volume do som). Manifesta-se por atos normativos (gerais) ou concretos e gera efeitos externos, sobre os particulares.",
+        pista: "É poder de império (poder extroverso). Exemplo: a exigência de máscara em locais públicos na pandemia de 2020. Conceito legal no CTN, art. 78: atividade que limita ou disciplina direito, interesse ou liberdade, regulando ato ou abstenção, em razão de interesse público ligado a segurança, higiene, ordem, costumes, disciplina da produção e do mercado, atividades que dependem de concessão ou autorização, tranquilidade pública ou respeito à propriedade e aos direitos individuais ou coletivos. Está no CTN porque o seu exercício é fato gerador de taxa.",
+      },
+      {
+        termo: "Competência",
+        faz: "Súmula 19 STJ: horário bancário é com a União. SV 38: horário do comércio é com o município. A regra geral é a predominância do interesse: assunto nacional = União; regional = estado; local = município. O poder de polícia fica espalhado por muitos órgãos e entidades.",
+        pista: "Exemplos: federal, a fiscalização do mercado de seguros por uma autarquia federal (CF, art. 21, VIII); estadual, as normas de prevenção de incêndio (competência residual); municipal, o alvará de construção e a licença de funcionamento (CF, art. 30, VIII). O horário bancário é da União porque o sistema financeiro precisa ser uniforme no país.",
+      },
+      {
+        termo: "Guarda municipal e competência comum",
+        faz: "O STF (RE 658.570, repercussão geral) decidiu que é constitucional dar às guardas municipais o poder de polícia de trânsito, inclusive para aplicar multas previstas em lei: fiscalizar o trânsito é simples poder de polícia, que pode ser exercido por entidade que não é polícia. Quando a competência é comum, os entes atuam em cooperação, por consórcios e convênios (gestão associada, CF, art. 241); exemplo: o trânsito, fiscalizado por órgãos federais, estaduais e municipais.",
+      },
+      {
+        termo: "Polícia x serviço público x fomento",
+        faz: "Serviço público: atividade social, sem império, positiva (o Estado presta uma utilidade). Polícia: atividade jurídica, com império, em geral negativa (impõe uma abstenção, um “não fazer”). Fomento: amplia a esfera do particular (financiamento, subsídio, benefício fiscal); a polícia a restringe.",
+      },
+      {
+        termo: "Polícia administrativa",
+        faz: "Incide sobre bens, atividades e direitos. Trata de infração administrativa, pode ser preventiva ou repressiva e cabe a vários órgãos. Rege-se pelo Direito Administrativo.",
+      },
+      {
+        termo: "Polícia judiciária",
+        faz: "Incide sobre pessoas, trata de infração penal, é repressiva e cabe a corporações próprias. Exemplos: Polícia Federal e polícias civis; prepara a atuação da Justiça penal e rege-se pelo Direito Processual Penal.",
+        pista: "A mesma corporação pode exercer as duas: a polícia militar faz polícia judiciária ao conduzir um preso à audiência e polícia administrativa ao multar no trânsito. Não confunda com o jus puniendi penal: punir o crime cabe ao Judiciário.",
+      },
+      {
+        parte: "8. Poder de polícia: modalidades e atributos",
+        termo: "Polícia preventiva",
+        faz: "Atua antes do dano: edita normas e exige consentimento prévio para certas atividades (exemplos: alvará sanitário, alvará de construção). O consentimento sai por licença ou autorização.",
+      },
+      {
+        termo: "Licença x autorização",
+        faz: "Licença: o particular cumpre os requisitos da lei e tem direito a ela; é ato vinculado e declaratório, sem juízo de mérito, e não pode ser negada (exemplos: exercer profissão, construir). Autorização: o particular tem só interesse; é ato discricionário, constitutivo e precário, revogável a qualquer tempo (exemplo: porte de arma).",
+      },
+      {
+        termo: "Polícia repressiva",
+        faz: "Aplica as sanções previstas em lei ao infrator, as chamadas medidas de polícia: multa, embargo de obra, interdição de atividade, demolição. Há também medidas materiais concretas, como a apreensão de mercadorias, e medidas preventivas, como fiscalização e vistorias.",
+        pista: "A fiscalização gera debate: para uns, tem uso duplo (previne e prepara a repressão); para outros, é essencialmente preventiva.",
+      },
+      {
+        termo: "Atributo: discricionariedade",
+        faz: "Em regra, o poder de polícia é discricionário: a Administração escolhe quando, onde e como agir (exemplo: o fisco escolhe os setores que vai fiscalizar no plano anual) e gradua as sanções. Exceção: a licença é ato vinculado. A finalidade é sempre vinculada: o interesse público.",
+        pista: "Os atributos não estão presentes em todos os atos de polícia.",
+      },
+      {
+        termo: "Atributo: autoexecutoriedade",
+        faz: "A Administração executa as suas decisões com meios próprios, sem autorização prévia do Judiciário (exemplo: a fiscalização do trabalho interdita um estabelecimento). Existe quando a lei prevê ou em caso de urgência. Permite o contraditório diferido (depois do ato) nas urgências: prédio prestes a desabar; farmácia com remédio vencido interditada; motorista embriagado na blitz, com retenção do veículo, auto de infração e multa.",
+        pista: "Nem todo ato de polícia é autoexecutável: a multa é imperativa, mas a cobrança forçada exige execução judicial. Pagar a multa de trânsito não impede o infrator de discutir a autuação na Justiça (STJ).",
+      },
+      {
+        termo: "Executoriedade x exigibilidade",
+        faz: "Executoriedade usa meio direto, como demolir ou apreender. Exigibilidade usa meio indireto, como a multa. As duas são faces da autoexecutoriedade: na executoriedade, a Administração usa a força para executar (exemplo: demolir prédio em ruína); na exigibilidade, pressiona o particular a cumprir (exemplo: ordem para instalar corrimão, sob pena de multa).",
+      },
+      {
+        termo: "Atributo: coercibilidade",
+        faz: "É a imperatividade: o ato de polícia se impõe ao particular, independentemente da vontade dele, e admite o uso da força se houver resistência. Não existe nas licenças: a licença não obriga ninguém a exercer a atividade licenciada.",
+      },
+      {
+        parte: "9. Poder de polícia: setores, limites, ciclo e taxa",
+        termo: "Setores e exemplos",
+        faz: "Setores: segurança, moral, saúde, meio ambiente, consumidor, patrimônio cultural e propriedade. Ramos: polícia de segurança, florestal, das águas, de trânsito e sanitária. Exemplos: conselho profissional que fiscaliza os seus inscritos; apreensão de alimentos estragados; auto de infração sanitário; suspensão de atividade que agride o meio ambiente; apreensão de mercadorias na alfândega; interdição de estabelecimento; multa a restaurante; demolição de prédio prestes a desabar; concessão de porte de arma.",
+      },
+      {
+        termo: "Limites do poder de polícia",
+        faz: "O poder de polícia é limitado pela razoabilidade e pela proporcionalidade. A doutrina aponta três regras: necessidade (só se usa a medida contra ameaça real ou provável ao interesse público); proporcionalidade (equilíbrio entre o dano ao interesse público e a limitação ao direito); eficácia (a medida tem de ser apta a evitar o dano).",
+        pista: "Exemplo de abuso: demolir uma pequena loja só porque o alvará sanitário não foi renovado. A medida é desproporcional e nula.",
+      },
+      {
+        termo: "Ciclo de polícia",
+        faz: "1) Ordem de polícia (legislação, em sentido amplo, incluindo leis): restrições (“não faça isto”) e condicionamentos (“não faça dessa forma”); exemplos: exigir habilitação para dirigir; regras sanitárias para vender alimentos. 2) Consentimento: licenças e autorizações, quando exigidas; exemplos: alvará de construção, porte de arma. 3) Fiscalização: verifica o cumprimento; exemplos: blitz, inspeção sanitária. 4) Sanção: pune o descumprimento; exemplos: embargo, interdição, multa.",
+        pista: "Ordem e fiscalização estão sempre presentes; consentimento e sanção nem sempre. Ordem e consentimento são preventivos; a sanção é repressiva.",
+      },
+      {
+        termo: "Taxa de polícia",
+        faz: "O exercício do poder de polícia permite cobrar taxa (CF, art. 145, II), que só pode ser criada por lei (exemplo: aumentar a taxa de licenciamento ambiental de um órgão federal exige lei). Exige exercício efetivo do poder de polícia, que se presume quando existe órgão estruturado e com competência para fiscalizar (STF, RE 361.009 e RE 588.322).",
+        pista: "Não precisa de fiscalização de porta em porta: pode ser feita até por sistemas informatizados.",
+      },
+      {
+        parte: "10. Poder de polícia: delegação e prescrição",
+        termo: "Polícia originária x delegada",
+        faz: "Originária: exercida pela administração direta (exemplo: o órgão federal de arrecadação). Delegada: exercida por entidade da administração indireta que recebeu a competência por lei (exemplo: uma autarquia reguladora).",
+        pista: "Delegar a autarquias e fundações de direito público, por lei, não gera discussão.",
+      },
+      {
+        termo: "Delegação a particulares",
+        faz: "Não se admite delegar o poder de polícia a particulares, por ser atividade típica de Estado (STF, ADI 1.717). Parte da doutrina admite delegar só atos materiais de execução, como operar radares de velocidade ou imprimir as notificações de multa.",
+      },
+      {
+        termo: "Delegação a estatais de direito privado",
+        faz: "Havia três correntes: não pode (maioria); pode, por lei (minoria); pode só algumas fases (intermediária). O STJ (2016) seguia a intermediária: consentimento e fiscalização são delegáveis; ordem e sanção não, porque vêm do poder de império. O STF (RE 633.782, Tema 532, 2020) foi além: só a ordem de polícia é absolutamente indelegável; consentimento, fiscalização e sanção, inclusive multa, podem ser delegados.",
+        pista: "Tese do STF: é constitucional delegar o poder de polícia, por meio de lei, a pessoas jurídicas de direito privado da administração indireta, de capital social majoritariamente público, que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial. Logo: decreto não basta; estatal que explora atividade econômica não pode; não pode haver concorrência. Caso julgado: sociedade de economia mista municipal de trânsito aplicando multas. A doutrina chama isso de “autarquização” das estatais.",
+      },
+      {
+        termo: "Serviços próprios x impróprios",
+        faz: "Próprios: o Estado presta diretamente, porque são essenciais e ligados ao império (exemplos: defesa nacional, segurança pública). Impróprios: prestados por particulares, mas regulados e fiscalizados pelo Estado (exemplo: táxi).",
+      },
+      {
+        termo: "Prescrição (Lei 9.873/1999)",
+        faz: "Na esfera federal, prescreve em 5 anos a ação punitiva da Administração no exercício do poder de polícia, contados da prática do ato ou, na infração permanente ou continuada, do dia em que cessou (art. 1º). Prescrição intercorrente: o processo parado por mais de 3 anos, pendente de julgamento ou despacho, é arquivado, sem prejuízo de apurar a responsabilidade funcional pela paralisação (§ 1º). Se o fato também for crime, vale o prazo da lei penal (§ 2º).",
+        pista: "Depois de constituído o crédito da multa, ao fim do processo administrativo, a ação de execução também prescreve em 5 anos (art. 1º-A). A lei não se aplica a infrações funcionais (disciplinares) nem a processos tributários (art. 5º).",
+      },
+      {
+        termo: "Interrupção e suspensão da prescrição",
+        faz: "Interrompem a prescrição da ação punitiva (art. 2º): 1) a notificação ou citação do acusado, inclusive por edital; 2) qualquer ato inequívoco que importe apuração do fato; 3) a decisão condenatória recorrível; 4) qualquer ato inequívoco de tentativa de solução conciliatória dentro da administração federal. Suspende-se a prescrição enquanto vigorarem compromissos de cessação ou de desempenho e termos de compromisso previstos em lei (art. 3º).",
+        pista: "Interromper = o prazo volta a contar do zero. Suspender = o prazo para e depois continua de onde parou.",
+      },
+      {
+        parte: "11. Uso e abuso de poder",
+        termo: "Uso do poder",
+        faz: "Usar o poder é um poder-dever: o agente tem de exercê-lo nos limites da lei, para o interesse público. Abuso de poder é o uso ilegítimo do poder, como a força abusiva, a violência ou a medida desproporcional.",
       },
       {
         termo: "Abuso de poder",
-        faz: "Excesso de poder é vício de competência. Desvio de poder é vício de finalidade.",
+        faz: "Excesso de poder é vício de competência. Desvio de poder é vício de finalidade. O abuso é o gênero; excesso e desvio são as espécies. Excesso: o agente atua fora da sua competência (exemplo: um servidor sem competência para punir aplica pena a um colega). Desvio (desvio de finalidade): o agente atua dentro da competência, mas busca fim diverso do previsto em lei (exemplo: usar a remoção, que serve para ajustar o quadro de pessoal, como castigo a um servidor).",
+        pista: "Abuso de poder é ilegalidade administrativa e torna o ato inválido. Não confunda com abuso de autoridade, que são os crimes da Lei 13.869/2019.",
+      },
+      {
+        termo: "Abuso por omissão e sem dolo",
+        faz: "O abuso pode ser comissivo (uma ação) ou omissivo (uma inércia): por exemplo, a lei fixa um dever com prazo e o gestor fica parado. O silêncio não é ato administrativo, mas pode ser abuso de poder, corrigível na Justiça e com direito a indenização. O abuso não exige dolo: pode ser doloso ou culposo.",
+        pista: "Doloso: remover um servidor para cidade distante só para prejudicá-lo (desvio, comissivo). Culposo: a autoridade A edita um ato normativo que era da competência da autoridade B, confiando num parecer jurídico errado (excesso).",
+      },
+      {
+        parte: "12. Deveres administrativos",
+        termo: "Poder-dever de agir",
+        faz: "Os deveres vêm da indisponibilidade do interesse público. Para o particular, o poder é faculdade; para o agente público, é obrigação, e é irrenunciável. A inércia é ilegal (abuso de poder por omissão), e o administrado pode exigir a atuação.",
+        pista: "Omissões específicas: a lei impõe o dever de agir com prazo, ou a demora passa de um tempo razoável; geram responsabilidade. Omissões genéricas: não há imposição expressa e o administrador avalia o momento de agir; nem sempre geram responsabilidade (reserva do possível).",
+      },
+      {
+        termo: "Dever de eficiência",
+        faz: "Virou princípio expresso com a EC 19/1998 (CF, art. 37, caput), mas já era conhecido antes na lei e na doutrina (eficiência funcional). Exige rendimento funcional, perfeição técnica, produtividade, rapidez, economicidade e atuação planejada e controlada.",
+      },
+      {
+        termo: "Dever de probidade",
+        faz: "O agente deve agir com ética e honestidade; o dever está ligado à moralidade. Quebrar esse dever é improbidade administrativa, que gera suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível (CF, art. 37, § 4º).",
       },
       {
         termo: "Prestar contas",
-        faz: "Dever de quem gere dinheiro público, mesmo que seja particular (CF, art. 70, parágrafo único).",
+        faz: "Dever de quem gere dinheiro público, mesmo que seja particular (CF, art. 70, parágrafo único). Vem da ideia republicana: quem administra bens alheios exerce um múnus e deve contas ao dono, o povo. Exemplo: o ministro presta contas anuais das ações, metas e orçamento da pasta.",
+        pista: "Presta contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos, ou que assuma obrigações de natureza pecuniária em nome da União. O dever vai além do financeiro: alcança todos os atos de governo e de administração.",
       },
     ],
     cuidado:
-      "Hierarquia não existe entre direta e indireta, nem no exercício da função típica de julgar ou de legislar.",
+      "Hierarquia não existe entre direta e indireta, nem no exercício da função típica de julgar ou de legislar. Outras pegadinhas: demissão de servidor é poder disciplinar, não de polícia; o disciplinar alcança também celetistas e particulares com vínculo específico; decreto regulamentar (art. 84, IV) é indelegável, decreto autônomo (art. 84, VI) é delegável; quem susta ato normativo que exorbita é o Congresso Nacional; multa é imperativa, mas não autoexecutável; licença é vinculada e autorização é discricionária; só a ordem de polícia é indelegável a estatal (STF, Tema 532); abuso de poder pode ser omissivo e não exige dolo.",
   },
   questoes: [
     {
