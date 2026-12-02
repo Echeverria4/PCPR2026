@@ -7,45 +7,138 @@ export const AULA: AulaEscrita = {
       "Direitos fundamentais são os bens que a Constituição protege, e garantias são os instrumentos que os defendem. A aula mostra como esses direitos surgiram, quais são as suas características e até onde vão.",
     itens: [
       {
+        parte: "1. Conceitos: direitos e garantias",
+        termo: "Direitos do homem, fundamentais e humanos",
+        faz: "Direitos do homem: direitos naturais, válidos em todos os tempos, sem previsão em texto (plano jusnaturalista). Direitos fundamentais: positivados na Constituição de um Estado, num momento histórico. Direitos humanos: previstos em tratados internacionais, globais (ex.: Pacto Internacional sobre Direitos Civis e Políticos) ou regionais (ex.: Convenção Americana sobre Direitos Humanos).",
+        pista: "Pode haver direito previsto em tratado e ainda não reconhecido no país, e o contrário: o direito interno pode proteger mais que o tratado. O Título II da CF usa a expressão “direitos fundamentais”.",
+      },
+      {
+        termo: "Direitos x garantias",
+        faz: "Direitos são os bens protegidos (vida, liberdade, propriedade). Garantias são os instrumentos que protegem esses bens (ex.: o habeas corpus protege a liberdade de locomoção).",
+        pista: "Disposições declaratórias dão existência legal aos direitos; disposições assecuratórias limitam o poder em defesa deles. Para parte da doutrina, as garantias também são direitos.",
+      },
+      {
+        termo: "Tipos de garantias",
+        faz: "Garantias gerais: asseguram a existência e a efetividade dos direitos. Garantias constitucionais: meios previstos na própria CF para proteger ou restabelecer os direitos. Estas se dividem em gerais (impedem o arbítrio, ligadas aos freios e contrapesos) e especiais (dão ao titular instrumentos para exigir o direito; são direitos públicos subjetivos).",
+      },
+      {
+        parte: "2. Gerações (dimensões) de direitos",
         termo: "1ª geração",
-        faz: "Direitos civis e políticos. Valor: liberdade. O Estado, em regra, se abstém.",
+        faz: "Direitos civis e políticos. Valor: liberdade. O Estado, em regra, se abstém. São liberdades negativas: o Estado não deve interferir de forma abusiva na vida privada (obrigação de “não fazer”).",
+        pista: "Surgiram no fim do século XVIII, com as Revoluções Francesa e Americana. Exemplos: propriedade, locomoção, associação e reunião. Funcionam como direitos de defesa e permitem exigir do Estado a correção de omissões.",
       },
       {
         termo: "2ª geração",
-        faz: "Direitos sociais, econômicos e culturais. Valor: igualdade. O Estado presta.",
+        faz: "Direitos sociais, econômicos e culturais. Valor: igualdade. O Estado presta. São liberdades positivas (“direitos do bem-estar”), em geral previstos em normas programáticas.",
+        pista: "Exemplos: educação, saúde e trabalho.",
       },
       {
         termo: "3ª geração",
-        faz: "Direitos difusos e coletivos, como o meio ambiente. Valor: fraternidade.",
-        pista: "Liberdade, igualdade, fraternidade: a ordem do lema francês.",
+        faz: "Direitos difusos e coletivos, como o meio ambiente. Valor: fraternidade. São transindividuais: vão além do indivíduo e alcançam a coletividade. Valores-fonte: solidariedade e fraternidade.",
+        pista: "Liberdade, igualdade, fraternidade: a ordem do lema francês. Exemplos: consumidor, meio ambiente equilibrado e desenvolvimento.",
       },
       {
-        termo: "Status de Jellinek",
+        termo: "4ª e 5ª gerações",
+        faz: "Parte da doutrina fala em 4ª geração: direitos ligados à globalização, como democracia, informação e pluralismo; outra corrente põe aqui os direitos ligados à engenharia genética. Há também quem fale em 5ª geração: o direito à paz.",
+      },
+      {
+        termo: "Gerações ou dimensões",
+        faz: "A palavra “gerações” é criticada porque sugere que uma geração substitui a anterior. Na verdade, os direitos se acumulam; por isso, a doutrina prefere “dimensões”.",
+      },
+      {
+        parte: "3. Teoria dos quatro status",
+        termo: "Teoria dos quatro status",
         faz: "Passivo (obrigação), negativo (liberdade), positivo (exigir prestação) e ativo (participar do poder).",
+        pista: "Status é a relação do indivíduo com o Estado. Passivo (de sujeição): o Estado impõe obrigações ou proibições. Negativo (de liberdade): agir sem interferência estatal, como a liberdade de expressão e a de ir e vir. Positivo (de cidadania): exigir prestação, como a educação básica gratuita dos 4 aos 17 anos. Ativo: exercer direitos políticos, como votar.",
       },
       {
-        termo: "Relatividade",
-        faz: "Nenhum direito é absoluto. No conflito, há harmonização, sem sacrificar um por inteiro.",
+        termo: "Classificação trialista",
+        faz: "Inspirada nos quatro status: direitos de defesa (ou de resistência), direitos a prestações e direitos de participação.",
+      },
+      {
+        parte: "4. Características dos direitos fundamentais",
+        termo: "Universalidade",
+        faz: "Há um núcleo mínimo de direitos para todos os seres humanos (como a vida). Mas nem todos os direitos são de todos: alguns são de grupos específicos, como os dos trabalhadores.",
+      },
+      {
+        termo: "Historicidade",
+        faz: "Os direitos surgem de um processo de lutas e conquistas, não de um só acontecimento. Por isso são mutáveis e podem ser ampliados, o que explica as gerações.",
+      },
+      {
+        termo: "Indivisibilidade e complementaridade",
+        faz: "Formam um sistema único e harmônico de proteção da dignidade: não se analisam isoladamente. Os direitos das diferentes dimensões se completam e são interpretados em conjunto.",
+      },
+      {
+        termo: "Inalienabilidade e imprescritibilidade",
+        faz: "Inalienáveis: intransferíveis e inegociáveis, sem conteúdo econômico-patrimonial; o titular não pode aboli-los. Imprescritíveis: não se perdem com o tempo e são sempre exigíveis, porque são personalíssimos.",
       },
       {
         termo: "Irrenunciabilidade",
         faz: "O titular não abre mão do direito, embora possa deixar de exercê-lo ou limitá-lo num caso concreto.",
+        pista: "Exemplo de autolimitação voluntária: quem participa de reality show abre mão, por um tempo, da privacidade.",
+      },
+      {
+        termo: "Relatividade",
+        faz: "Nenhum direito é absoluto. No conflito, há harmonização, sem sacrificar um por inteiro.",
+        pista: "É a característica mais cobrada. No conflito, há concordância prática: redução proporcional dos dois direitos.",
+      },
+      {
+        termo: "Concorrência e efetividade",
+        faz: "Concorrência: o mesmo titular pode exercer vários direitos ao mesmo tempo. Efetividade: o poder público tem a missão de concretizar os direitos.",
+      },
+      {
+        termo: "Proibição do retrocesso",
+        faz: "Direitos conquistados não podem ser enfraquecidos nem suprimidos por normas que os diminuam (efeito cliquet).",
+        pista: "Direitos sociais já previstos viram garantia institucional e direito subjetivo: é inconstitucional a medida que anule o núcleo essencial deles sem criar alternativa ou compensação.",
+      },
+      {
+        parte: "5. Dimensões, cláusula pétrea e catálogo",
+        termo: "Dupla dimensão",
+        faz: "Subjetiva: direito que se exige do Estado. Objetiva: valor que se irradia por todo o ordenamento.",
+        pista: "Subjetiva: exigir abstenção (1ª geração) ou prestação (2ª geração). Objetiva: princípios estruturantes do Estado, com eficácia irradiante.",
+      },
+      {
+        termo: "Fundamentais como cláusula pétrea",
+        faz: "Não podem ser abolidos por emenda (art. 60, § 4º, IV). Pela doutrina e pela jurisprudência, isso vale para os individuais do art. 5º e também para os coletivos, políticos e sociais e para os direitos dos contribuintes.",
+      },
+      {
+        termo: "Catálogo do Título II",
+        faz: "Arts. 5º a 17, em 5 categorias: direitos e deveres individuais e coletivos (art. 5º); sociais (arts. 6º a 11); nacionalidade (arts. 12 e 13); políticos (arts. 14 a 16); partidos políticos (art. 17). Todas são espécies do gênero “direitos fundamentais”.",
+        pista: "O rol não é taxativo: há direitos fora do Título II, como o meio ambiente (art. 225) e a anterioridade tributária (art. 150, III, b). Dentro do Título II, são “direitos catalogados”; fora dele, “não catalogados”.",
+      },
+      {
+        parte: "6. Limites dos direitos fundamentais",
+        termo: "Teorias interna e externa",
+        faz: "Interna (absoluta): os limites são imanentes ao próprio direito; não há restrição, só definição de contornos, e o núcleo essencial é fixo, sem olhar o caso concreto. Externa (relativa): os limites vêm de fora, de outros direitos; o núcleo essencial é definido no caso concreto, por ponderação e proporcionalidade.",
+        pista: "Direito fundamental não serve de escudo para práticas ilícitas.",
       },
       {
         termo: "Limites dos limites",
         faz: "A lei pode restringir um direito, mas precisa preservar o núcleo essencial dele.",
+        pista: "Segue a teoria externa. O núcleo é definido pela proporcionalidade (adequação, necessidade e proporcionalidade em sentido estrito), e a restrição deve ser clara, determinada, geral e proporcional. Não está expressa na CF, mas é implícita, segundo o STF; serve de base ao controle de constitucionalidade das leis.",
       },
       {
+        termo: "Restrições possíveis",
+        faz: "Direitos fundamentais podem ser limitados por ponderação judicial, quando colidem com outros, e por emenda constitucional, desde que respeitado o núcleo essencial. Também podem ser restringidos em crises: estado de defesa e estado de sítio (arts. 136 e 137).",
+      },
+      {
+        parte: "7. Eficácia, titulares e tratados",
         termo: "Eficácia vertical e horizontal",
         faz: "Vertical: entre Estado e pessoa. Horizontal: entre particulares.",
+        pista: "A horizontal (ou “efeito externo”) surgiu no século XX. Exemplo: sócio só pode ser excluído de associação com contraditório e ampla defesa, mesmo que o estatuto preveja a exclusão. Nos Estados Unidos, só se aceita a vertical.",
       },
       {
-        termo: "Dupla dimensão",
-        faz: "Subjetiva: direito que se exige do Estado. Objetiva: valor que se irradia por todo o ordenamento.",
+        termo: "Eficácia indireta x direta",
+        faz: "Indireta e mediata: os direitos só valeriam entre particulares por meio das cláusulas gerais do direito privado; é incompatível com o art. 5º, § 1º (aplicação imediata). Direta e imediata: os particulares ficam tão obrigados quanto o poder público; é a que prevalece no Brasil, adotada pelo STF.",
+      },
+      {
+        termo: "Eficácia diagonal",
+        faz: "Aplicação dos direitos fundamentais em relações desiguais entre particulares, como entre empregador e empregado.",
       },
       {
         termo: "Titulares",
         faz: "Pessoas físicas, pessoas jurídicas e o próprio Estado. Estrangeiros também, residentes ou não.",
+        pista: "O estrangeiro de passagem pelo país também é titular de direitos fundamentais.",
       },
       {
         termo: "Tratados de direitos humanos",
@@ -54,7 +147,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "Direito de 1ª geração não significa só abstenção: proteger a propriedade, por exemplo, também pede atuação do Estado.",
+      "Direito de 1ª geração não significa só abstenção: proteger a propriedade, por exemplo, também pede atuação do Estado. Outras pegadinhas: meio ambiente é 3ª geração; direitos políticos são 1ª geração; é a dimensão OBJETIVA que irradia para todo o ordenamento; universalidade não quer dizer que todos têm todos os direitos; irrenunciável não impede deixar de exercer; no Brasil vale a eficácia horizontal direta e imediata; o rol do Título II não é taxativo, e os direitos sociais e os de partidos políticos também são fundamentais.",
   },
   questoes: [
     {
@@ -130,7 +223,7 @@ export const AULA: AulaEscrita = {
       pegadinha:
         "Estar no mesmo artigo não muda a natureza de cada um.",
       conhecimento:
-        "Para Ruy Barbosa, as disposições declaratórias imprimem existência aos direitos, e as assecuratórias os defendem.",
+        "As disposições declaratórias imprimem existência aos direitos, e as assecuratórias os defendem, limitando o poder.",
     },
     {
       topico: "Direitos e garantias",
@@ -139,7 +232,7 @@ export const AULA: AulaEscrita = {
       raciocinio:
         "Passivo obedece, negativo se livra, positivo exige, ativo participa.",
       enunciado:
-        "Na teoria de Jellinek, quatro situações aparecem: um eleitor vota, um cidadão exige atendimento em hospital público, uma pessoa escolhe seu culto sem interferência, e um mesário é convocado à força. A sequência correta de status é",
+        "Na teoria dos quatro status, quatro situações aparecem: um eleitor vota, um cidadão exige atendimento em hospital público, uma pessoa escolhe seu culto sem interferência, e um mesário é convocado à força. A sequência correta de status é",
       alternativas: [
         "ativo, positivo, negativo e passivo",
         "positivo, ativo, passivo e negativo",
