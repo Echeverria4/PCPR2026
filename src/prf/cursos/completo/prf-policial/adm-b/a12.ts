@@ -561,7 +561,7 @@ export const AULA: AulaEscrita = {
       pegadinha:
         "A exceção não nega o acesso ao Judiciário: ela só exige uma recusa antes.",
       conhecimento:
-        "Outras exceções lembradas pela doutrina: justiça desportiva (art. 217, § 1º, da CF), reclamação contra súmula vinculante e, em regra, benefício do INSS (Tema 350).",
+        "Outras exceções lembradas pela doutrina: justiça desportiva (art. 217, § 1º, da CF), reclamação contra súmula vinculante e, em regra, benefício previdenciário pedido à autarquia federal de seguro social (Tema 350).",
     },
     {
       topico: "Judicial",
