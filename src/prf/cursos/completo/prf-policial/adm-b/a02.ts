@@ -363,7 +363,7 @@ export const AULA: AulaEscrita = {
       dificuldade: 5,
       raciocinio: "Um é gênero, o outro é espécie.",
       enunciado:
-        "Uma entidade pública aluga um imóvel como locatária, em contrato regido predominantemente pelo direito privado, e também aplica multa a um particular. Na distinção feita por Maria Sylvia Di Pietro,",
+        "Uma entidade pública aluga um imóvel como locatária, em contrato regido predominantemente pelo direito privado, e também aplica multa a um particular. Na distinção feita por parte da doutrina,",
       alternativas: [
         "os dois atos estão sob o regime jurídico da Administração, e só a multa, sob o regime jurídico-administrativo",
         "os dois atos estão sob o regime jurídico-administrativo, porque toda atuação estatal se submete só ao direito público",
