@@ -4,53 +4,160 @@ export const AULA: AulaEscrita = {
   aula: "dh-01",
   resumo: {
     ideia:
-      "Direitos humanos são os direitos ligados à dignidade da pessoa, que limitam o arbítrio do Estado e põem a igualdade no centro das relações. A teoria geral explica como classificá-los, de onde vêm (fundamentos) e por que se apoiam mais em princípios do que em regras.",
+      "Direitos humanos são os direitos ligados à dignidade da pessoa, que limitam o arbítrio do Estado e põem a igualdade no centro das relações. A teoria geral explica como classificá-los, de onde vêm (fundamentos) e por que se apoiam mais em princípios do que em regras. São 9 blocos: conceito e terminologia, teoria dos status, caso Lüth e estrutura dos direitos, fundamentos, dignidade, regras e princípios, pós-positivismo, características e eficácia, e margem de apreciação e gerações.",
     itens: [
+      {
+        parte: "1. Conceito e terminologia",
+        termo: "Conceito",
+        faz: "Direitos humanos são o conjunto de direitos inerentes à dignidade da pessoa humana, que limitam o arbítrio do Estado e põem a igualdade no centro das relações sociais. Definição mais aceita: conjunto de faculdades e instituições que, em cada momento histórico, concretizam as exigências de dignidade, liberdade e igualdade humanas, e que devem ser reconhecidas pelos ordenamentos nacional e internacional.",
+        pista: "Ideia central: dar meios e instrumentos jurídicos para defender a dignidade das pessoas. Dignidade é a convicção de que todos os seres humanos têm direito a ser igualmente respeitados, pelo simples fato de serem humanos, qualquer que seja a condição social, cultural ou econômica.",
+      },
       {
         termo: "Direitos humanos × direitos fundamentais",
         faz: "O conteúdo é o mesmo (a dignidade). Muda o plano: humanos são os reconhecidos na ordem internacional; fundamentais, os positivados na ordem interna de um Estado.",
+        pista: "Direitos humanos: valores e direitos na ordem internacional para proteger a dignidade, inclusive contra arbitrariedades que um Estado possa cometer contra as pessoas sob sua jurisdição. Direitos fundamentais: os mesmos valores positivados na Constituição de um país. Há quem proponha unir os termos em “direitos humanos fundamentais”.",
       },
       {
         termo: "Terminologia",
         faz: "“Liberdades públicas” são os direitos contra a intervenção do Estado e deixam de fora os sociais. “Direitos do homem e do cidadão” lembram 1789: civis (homem) e políticos (cidadão). “Direitos naturais” independem de norma escrita.",
+        pista: "Para a prova, as expressões são sinônimas (direitos fundamentais, liberdades públicas, direitos da pessoa humana, direitos do homem, direitos individuais, direitos públicos subjetivos), salvo se a questão pedir a diferença. “Direitos do homem e do cidadão” remetem à Revolução Francesa e às revoluções liberais contra o Estado autocrático. “Direitos naturais” é o termo tido como ultrapassado: passa a ideia de direitos imutáveis e dados por uma entidade divina.",
       },
       {
+        termo: "Pleonasmo e centralidade",
+        faz: "A expressão “direitos humanos” é pleonástica: só o ser humano é sujeito de direitos (um carro ou um animal podem ser objeto de direito, não sujeito). Mesmo assim, o termo é preferido, porque lembra que esses direitos valem para todos pela condição humana.",
+        pista: "Centralidade: a matéria é central, porque não existe Estado Democrático de Direito sem direitos e garantias que protejam a dignidade e limitem o arbítrio estatal. Sociedade inclusiva: o primeiro direito é o “direito a ter direitos” (ser reconhecido como sujeito de direitos); depois, cada direito vai até o limite do direito do outro, e o conflito se resolve no caso concreto, escolhendo os princípios e valores mais importantes.",
+      },
+      {
+        parte: "2. Teoria dos status",
         termo: "Teoria dos status",
         faz: "Relação do indivíduo com o Estado: passivo (sujeição às ordens), negativo (exigir abstenção), positivo (exigir prestações) e ativo (participar da vontade do Estado).",
-        pista: "Subjectionis = passivo; libertatis = negativo; civitatis = positivo; activus = ativo.",
+        pista: "Subjectionis = passivo; libertatis = negativo; civitatis = positivo; activus = ativo. Passivo: o Estado vincula a pessoa por regras e proibições. Negativo: espaço de autodeterminação, sem interferência do Estado. Positivo: exigir atuações positivas do Estado. Ativo: intervir na formação da vontade do Estado, por exemplo pelo voto. Status ativo processual: direito de participar do processo de decisão, como o amicus curiae e as audiências públicas.",
       },
       {
         termo: "Defesa, prestação e participação",
         faz: "Direitos de defesa são negativos (liberdade); prestacionais são positivos (igualdade); de participação são mistos, pois exigem abstenção e prestação ao mesmo tempo.",
+        pista: "Defesa: proteção contra o arbítrio estatal (lembra a 1ª dimensão). Prestacionais: exigir conduta ativa do Estado para os direitos mais básicos (lembra a 2ª dimensão). Participação: foge às dimensões; envolve a participação política, como o direito de votar (liberdade) e a realização periódica de eleições com ampla candidatura (igualdade). Ex. de prova: o direito à saúde é de status positivo (prestacional).",
       },
       {
+        parte: "3. Caso Lüth e estrutura dos direitos",
         termo: "Caso Lüth",
         faz: "O Tribunal Constitucional alemão aplicou direitos fundamentais a uma relação entre particulares (boicote a um filme). Deu leitura objetiva: todo direito tem faceta negativa e positiva; muda só a carga predominante.",
+        pista: "Uma pessoa pregou em público o boicote a um filme que incitava o antissemitismo e foi condenada a não se manifestar de novo, sob pena de multa e até prisão. O tribunal aplicou os direitos fundamentais, feitos para a relação Estado × pessoa, à relação entre particulares. Diferença: a classificação dos status é subjetiva (olha a relação sujeito × Estado); a do caso Lüth é objetiva (olha os direitos e a coletividade). Prestacionais têm carga prestacional maior; negativos, carga abstencionista mais intensa.",
       },
       {
         termo: "Estrutura dos direitos",
         faz: "Direito-pretensão (exigir algo, como educação), direito-liberdade (abstenção, como a crença), direito-poder (exigir sujeição, como a assistência de advogado ao preso) e direito-imunidade (impede interferência, como a prisão só em flagrante ou por ordem escrita e fundamentada do juiz).",
+        pista: "Cada estrutura impõe obrigações ao Estado. Pretensão: o titular tem direito a algo devido pelo Estado ou por outro particular, que deve agir. Liberdade: o Estado ou terceiros devem se abster e não limitar. Poder: a pessoa pode exigir a sujeição do Estado ou de outra pessoa. Imunidade: impede que a pessoa ou o Estado interfiram no direito. A classificação é recurso didático e também retrata a história da aplicação desses direitos.",
       },
       {
+        parte: "4. Fundamentos dos direitos humanos",
         termo: "Fundamentos",
         faz: "Negativista (não há como fixar um fundamento: direitos históricos, heterogêneos e em conflito), jusnaturalista (direito anterior ao Estado, divino ou da natureza), racional (razão humana), positivista (só vale o que está escrito) e moral (valores da coletividade, sem regra prévia).",
-        pista: "Na prova, prevalece a soma dos fundamentos em torno da dignidade.",
+        pista: "Na prova, prevalece a soma dos fundamentos em torno da dignidade. Fundamentos são as razões que legitimam e motivam o reconhecimento dos direitos humanos. Mais importante que escolher um fundamento é realizar os direitos; o ponto comum de todos é um núcleo de direitos básicos de dignidade.",
       },
       {
+        termo: "Corrente negativista",
+        faz: "Nega que se possa definir um fundamento, por 3 motivos: 1) não há acordo sobre quais direitos fazem parte da matéria; 2) pela historicidade, os direitos estão em constante evolução; 3) são uma categoria heterogênea e às vezes conflituosa, que exige ponderação.",
+        pista: "Outra linha: os direitos humanos nascem de juízos de valor (opções morais), que não se comprovam, só se aceitam por convicção. Não existe uma norma-base, como a Constituição no direito interno, que dê validade a tudo: cada organismo internacional lê o fundamento conforme a sua moral. A estrutura aberta impede delimitar o fundamento.",
+      },
+      {
+        termo: "Jusnaturalismo",
+        faz: "O fundamento está em normas anteriores e superiores ao direito posto pelo Estado, de origem divina (escola de direito natural de razão divina: a lei humana só vale se estiver de acordo com a divina) ou da natureza humana (escola de direito natural moderna). Tem cunho metafísico: os direitos humanos seriam os direitos naturais.",
+        pista: "Crítica: os direitos são históricos, conquistados pela sociedade, e não preexistentes. A religião foi importante para o respeito à dignidade. Pegadinha: a ordem superior, universal, imutável e inderrogável é do jusnaturalismo, e não do positivismo. Não ser criação do legislador não significa ficar estagnado: significa não poder retroceder.",
+      },
+      {
+        termo: "Direito natural no STF",
+        faz: "Não é a tese que prevalece, mas aparece em julgados. O STF disse que os valores suprapositivos e os princípios ligados ao direito natural integram o bloco de constitucionalidade. Também tratou o direito de greve como direito natural, ligado à dignidade, admitido o desconto dos dias parados.",
+        pista: "Bloco de constitucionalidade em sentido estrito: normas que servem de parâmetro para o controle de constitucionalidade. Em sentido amplo: todas as normas com status constitucional; além das formalmente constitucionais, as de matéria constitucional, como os direitos humanos e os tratados de direitos humanos (materialmente constitucionais).",
+      },
+      {
+        termo: "Racional, positivista e moral",
+        faz: "Racional: visão laica, ligada à razão humana, que distingue o homem dos outros seres; ganha força com o Iluminismo. Positivista: opõe-se ao jusnaturalismo e nega direitos preexistentes; só é direito humano o que está escrito em lei, sobretudo na Constituição, e vale pela validade formal (edição conforme as regras da Constituição). Antes disso, são só valores e juízos morais.",
+        pista: "A positivação dá segurança jurídica e tem finalidade pedagógica. Crítica ao positivismo puro: se a lei for omissa ou contrária à dignidade, os direitos ficam precarizados. Moral: direitos subjetivos que nascem direto dos princípios e dos valores morais da coletividade, sem regra prévia; a moral entra no ordenamento pelos princípios (justiça, equidade).",
+      },
+      {
+        parte: "5. Dignidade da pessoa humana",
         termo: "Dignidade",
         faz: "Elemento negativo: proibir tratamento degradante ou discriminatório. Elemento positivo: garantir o mínimo existencial. Tem força normativa própria e é usada para criar direitos, interpretar, limitar o Estado (algemas) e ponderar.",
+        pista: "É a qualidade própria de cada ser humano, que o protege contra tratamento degradante e discriminação odiosa e garante condições materiais mínimas de sobrevivência, qualquer que seja a nacionalidade, opção política, orientação sexual ou credo. Por si só, vincula comportamentos e fundamenta decisões judiciais, como qualquer princípio.",
       },
       {
+        termo: "Conteúdo da dignidade",
+        faz: "É o valor-base de qualquer ordenamento, interno ou internacional, e põe a pessoa no centro das regras jurídicas. Não há conceito único, e não cabe ao Direito defini-lo sozinho: é multidimensional, formado pelas relações sociais, culturais, históricas e políticas da pessoa na sua comunidade.",
+        pista: "Para a prova: a dignidade é um valor ético pelo qual a pessoa é sujeito de direitos e obrigações, garantidos pela simples existência. Pegadinha: é errado dizer que há consenso sobre o conteúdo da dignidade ou que ela só vale para os direitos explícitos na CF; há também direitos e princípios implícitos.",
+      },
+      {
+        termo: "Usos da dignidade no STF",
+        faz: "1) Fundamentação (eficácia positiva): criar novos direitos, como o direito à busca da felicidade. 2) Interpretação adequada: por exemplo, a prestação jurisdicional só é digna se for tempestiva. 3) Limite ao Estado: como a restrição ao uso de algemas. 4) Ponderação: decidir qual princípio prevalece, como ao afastar a coisa julgada numa ação de paternidade, dando mais peso ao direito de saber a origem genética que à segurança jurídica.",
+        pista: "Cuidado com a banalização: se a dignidade servir de fundamento para tudo, deixa de distinguir a importância de qualquer coisa. Ela é o centro de valores (axiológico) do ordenamento.",
+      },
+      {
+        parte: "6. Regras, princípios e estrutura aberta",
         termo: "Regras e princípios",
         faz: "Regras: subsunção, tudo ou nada. Princípios: mandados de otimização, aplicados por ponderação, na maior medida possível. Os dois são normas. Os direitos humanos têm estrutura aberta, com mais princípios.",
+        pista: "Regras são mandados de determinação: preveem um fato e uma consequência (quem viola a imagem de outro repara o dano). Princípios usam a técnica do “mais ou menos”. Ex.: a razoável duração do processo (art. 5º, LXXVIII) não fixa prazo; um processo trabalhista, de crédito alimentar, deve andar mais rápido que um processo penal, que exige mais cuidado para evitar condenação injusta.",
       },
       {
+        termo: "Normatividade dos princípios",
+        faz: "Não vale mais a ideia clássica de que princípios só orientam a interpretação: essa é apenas uma das suas funções. Princípios vinculam, e o juiz pode decidir com base só num princípio.",
+        pista: "Ex. de estrutura aberta: trabalho em condições tão degradantes (jornada exaustiva, cobrança abusiva de moradia ou de instrumentos de trabalho) que, mesmo sem ser escravidão no sentido literal, se reconhece como condição análoga à de escravo, pelos princípios e regras envolvidos.",
+      },
+      {
+        parte: "7. Pós-positivismo e neoconstitucionalismo",
         termo: "Pós-positivismo",
         faz: "Depois da Segunda Guerra, reaproxima Direito e moral, sem abandonar o direito positivo e sem voltar ao jusnaturalismo. Fortalece a força normativa dos princípios e, no plano interno, o neoconstitucionalismo.",
+        pista: "O positivismo da época, que separava o Direito de qualquer valor moral, serviu para dar aparência legal a barbáries como o extermínio de judeus e os campos de concentração. Daí a crítica: um Direito sem valores éticos trai a própria finalidade, que é proteger a pessoa.",
+      },
+      {
+        termo: "Segunda Guerra",
+        faz: "É fundamental para: a) consolidar os direitos humanos no plano internacional, com a criação dos sistemas internacionais (ONU e OEA) e de vários tratados, como o Pacto Internacional dos Direitos Civis e Políticos e a Convenção Americana sobre Direitos Humanos; b) reaproximar o Direito da moral na criação, na interpretação e na aplicação das normas.",
+        pista: "Pegadinha: os direitos humanos não surgiram com a Declaração Universal de 1948; já havia embriões na Antiguidade (como o Código de Hammurabi, que estendia suas regras a todos os súditos). A Declaração foi a resposta civilizatória às atrocidades da guerra e é a espinha dorsal do sistema global.",
+      },
+      {
+        termo: "Teoria tridimensional",
+        faz: "O pós-positivismo vê o Direito por um tripé: fato, valor e norma. A norma não é o único elemento do fenômeno jurídico: a realidade social também conta, e os valores permeiam a norma e o fato.",
+        pista: "Os três elementos não são peças soltas: implicam-se mutuamente num processo histórico e social que gera a norma, chamado nomogênese jurídica.",
+      },
+      {
+        termo: "Neoconstitucionalismo",
+        faz: "Traz os valores, a moral e a ética para dentro da Constituição, sobretudo nos direitos fundamentais (que são os direitos humanos internalizados). Toda norma passa a ser interpretada conforme a Constituição: é a “constitucionalização do Direito”.",
+        pista: "Rompeu a separação rígida entre público e privado: houve a constitucionalização do direito privado, com a dignidade espalhada por todas as áreas. Os valores ficam nos princípios, explícitos ou implícitos, da Constituição e das normas internacionais. Para os direitos humanos, o movimento fortalece a matéria no plano interno e no internacional.",
+      },
+      {
+        parte: "8. Características e eficácia",
+        termo: "Características",
+        faz: "Universalidade (todo ser humano é titular), essencialidade (indispensáveis à vida digna), historicidade (construídos ao longo da história), superioridade (normas acima das demais), indisponibilidade ou irrenunciabilidade (o titular não pode dispor nem renunciar), inalienabilidade (não se cedem, nem de graça nem por preço) e imprescritibilidade (não se perdem pelo tempo nem pela falta de uso).",
+        pista: "Mais: inexauribilidade ou abertura (o catálogo está sempre em expansão), indivisibilidade e interdependência (não há direitos civis e políticos plenos sem os econômicos, sociais e culturais), vedação do retrocesso, complementaridade (interpretam-se em conjunto, e não isolados) e efetividade (não basta reconhecer: é preciso garantir na prática, com mecanismos coercitivos). A violação pode vir do Estado ou de particulares.",
+      },
+      {
+        termo: "Eficácia vertical e horizontal",
+        faz: "Vertical: entre partes de poderes diferentes, como Estado × particular. Horizontal: entre partes de mesmo nível, ou seja, entre particulares.",
+        pista: "O caso Lüth é o marco da aplicação dos direitos fundamentais entre particulares.",
+      },
+      {
+        termo: "Proibição do retrocesso",
+        faz: "Também chamada efeito cliquet: alcançado um patamar de proteção, não se pode voltar atrás. É uma defesa do cidadão contra o legislador que tente desfazer normas de direitos fundamentais.",
+        pista: "O nome vem do alpinismo: o cliquet é o movimento que só deixa o alpinista subir, sem retroceder.",
+      },
+      {
+        termo: "Proteção interna e internacional",
+        faz: "A proteção não fica limitada a cada nação. Ao assinar tratados, o Estado decide de forma soberana se submeter a compromissos internacionais, e a proteção passa a ser interna e internacional ao mesmo tempo (complementaridade).",
+        pista: "A afirmação da dignidade no plano internacional relativiza a soberania em favor dos direitos mais básicos.",
+      },
+      {
+        parte: "9. Margem de apreciação e gerações",
+        termo: "Margem de apreciação nacional",
+        faz: "Teoria da Corte Europeia de Direitos Humanos: em temas polêmicos sobre restrição de direitos, aceita-se a posição nacional, porque as autoridades locais conhecem melhor a situação. O juiz internacional evita impor sua interpretação, e o próprio Estado pode fixar limites a direitos em favor do interesse público.",
+        pista: "Surgiu num caso sobre a apreensão de um livro considerado obsceno, em que a Corte deixou à sociedade local decidir se restringia a liberdade de expressão. Baseia-se na subsidiariedade da jurisdição internacional e é ponderada pela proporcionalidade, sem substituí-la. Pode, sim, ser invocada para limitar direitos. Crítica: risco de relativismo, de uma maioria momentânea violar direitos ou de práticas históricas e religiosas travarem mudanças.",
+      },
+      {
+        termo: "Gerações de direitos",
+        faz: "1ª geração: direitos civis e políticos (liberdades públicas). 2ª geração: direitos sociais, de igualdade, que dependem de atuação do Estado. 3ª geração: direitos difusos e coletivos, como o meio ambiente sadio.",
+        pista: "Direitos civis: cidadania, identidade, nacionalidade e afins. Direitos políticos: participar do processo eleitoral e do governo (votar, ser votado, organizar partidos, fazer manifestações políticas). Pegadinha: o meio ambiente é da 3ª geração, e não da 2ª.",
       },
     ],
     cuidado:
-      "A garantia contra a prisão não exige trânsito em julgado: basta o flagrante ou a ordem escrita e fundamentada da autoridade judiciária competente (CF, art. 5º, LXI).",
+      "A garantia contra a prisão não exige trânsito em julgado: basta o flagrante ou a ordem escrita e fundamentada da autoridade judiciária competente (CF, art. 5º, LXI). Outras pegadinhas: humanos e fundamentais têm o mesmo conteúdo e mudam só o plano (internacional × interno); status negativo é exigir abstenção, e não sujeição (que é o passivo); a ordem superior e imutável é do jusnaturalismo, e não do positivismo; prevalece a soma dos fundamentos em torno da dignidade, e não um fundamento isolado; não há consenso sobre o conteúdo da dignidade; princípios também são normas e vinculam; a margem de apreciação não substitui a proporcionalidade.",
   },
   questoes: [
     {
