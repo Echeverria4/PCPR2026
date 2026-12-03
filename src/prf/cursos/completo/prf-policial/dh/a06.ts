@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "dh-06",
   resumo: {
     ideia:
-      "Revisão geral: os direitos humanos nascem da dignidade, avançam por dimensões históricas, ganham proteção no sistema global (Declaração e Pactos) e no regional (Convenção Americana e Protocolo Adicional) e entram na Constituição como direitos fundamentais, com regras próprias de aplicação, hierarquia e proteção. São 18 blocos: conceito e classificação; fundamentos e pós-positivismo; Declaração Universal (visão geral); Declaração (igualdade e garantias); Declaração (reunião, trabalho, instrução e cultura); Convenção Americana (entrada e conteúdo); vida, trabalho forçado e prisão; suspensão e cláusula federal; mecanismos e petições; admissibilidade e trâmite na Comissão; Comissão Interamericana; Corte Interamericana; Protocolo Adicional; direitos humanos na CF (base); relações internacionais e proteção na CF; mudanças trazidas pela CF de 1988; dimensões dos direitos fundamentais; garantias, fundamentos, titularidade e limites.",
+      "Revisão geral: os direitos humanos nascem da dignidade, avançam por dimensões históricas, ganham proteção no sistema global (Declaração e Pactos) e no regional (Convenção Americana e Protocolo Adicional) e entram na Constituição como direitos fundamentais, com regras próprias de aplicação, hierarquia e proteção. São 19 blocos: conceito e classificação; fundamentos e pós-positivismo; Declaração Universal (visão geral); Declaração (igualdade e garantias); Declaração (reunião, trabalho, instrução e cultura); Convenção Americana (entrada e conteúdo); vida, trabalho forçado e prisão; suspensão e cláusula federal; mecanismos e petições; admissibilidade e trâmite na Comissão; Comissão Interamericana; Corte Interamericana; Protocolo Adicional; direitos humanos na CF (base); relações internacionais e proteção na CF; mudanças trazidas pela CF de 1988; dimensões dos direitos fundamentais; garantias, fundamentos, titularidade e limites; pontos cobrados em provas.",
     itens: [
       {
         parte: "1. Conceito e classificação",
@@ -430,6 +430,37 @@ export const AULA: AulaEscrita = {
         termo: "Reserva legal qualificada e simples",
         faz: "Na tabela desta aula: reserva legal qualificada é a limitação feita pela própria CF; reserva legal simples é a limitação que vem da colisão com outro direito fundamental.",
         pista: "Na aula 02, a doutrina mais comum: simples = a CF só autoriza a lei a restringir; qualificada = a CF autoriza e já fixa condições ou finalidades (ex.: interceptação telefônica, art. 5º, XII). Na prova, leia com atenção como o enunciado define cada uma.",
+      },
+      {
+        parte: "19. Pontos cobrados em provas",
+        termo: "Primeiras cartas de direitos",
+        faz: "A Magna Carta (1215) é bem anterior ao Bill of Rights (1689). Por isso, o Bill of Rights não foi a primeira carta de direitos da história.",
+        pista: "Pegadinha frequente: chamar o Bill of Rights de “primeira carta de direitos de que se tem notícia”. Está errado.",
+      },
+      {
+        termo: "Concepção contemporânea",
+        faz: "A visão atual dos direitos humanos surgiu depois da Segunda Guerra Mundial, com a Declaração Universal de 1948, em resposta às atrocidades da guerra.",
+        pista: "Pegadinha: dizer que surgiu depois da Primeira Guerra. Universalidade e indivisibilidade são marcas dessa concepção contemporânea.",
+      },
+      {
+        termo: "Duas declarações diferentes",
+        faz: "A Declaração dos Direitos do Homem e do Cidadão (1789) é da Revolução Francesa. A Declaração Universal dos Direitos Humanos (1948) foi proclamada pela Assembleia Geral da ONU.",
+        pista: "Pegadinha: dizer que a Declaração Universal foi proclamada pelos revolucionários franceses e só “confirmada” pela ONU depois da Segunda Guerra.",
+      },
+      {
+        termo: "Dignidade como superprincípio",
+        faz: "A dignidade da pessoa humana rege os direitos humanos tanto no direito internacional quanto no direito interno de cada país, onde eles são positivados. Por isso é chamada de superprincípio.",
+        pista: "Na CF de 1988, a dignidade é fundamento da República (art. 1º, III) e também fundamento dos direitos humanos.",
+      },
+      {
+        termo: "Gerações e visões de mundo",
+        faz: "Cada geração (dimensão) de direitos nasceu de um contexto histórico e mostra que visões de mundo diferentes se refletem nas normas que protegem a pessoa: liberdade (1ª), igualdade (2ª), fraternidade ou solidariedade (3ª).",
+        pista: "Os direitos humanos não foram afirmados em um único momento histórico (historicidade) e não são imutáveis: novos direitos surgem e os antigos ganham novo sentido.",
+      },
+      {
+        termo: "Dimensões da cidadania",
+        faz: "Direitos civis: liberdades individuais (vida, liberdade, propriedade, igualdade perante a lei). Direitos políticos: participação no governo, que inclui fazer manifestações políticas, organizar partidos, votar e ser votado. Direitos sociais: dependem da atuação do Estado (educação, saúde, trabalho).",
+        pista: "Pegadinhas: direitos políticos não se esgotam em votar e ser votado; direitos civis não são os de participar das eleições; direitos sociais não dispensam o Estado. No Brasil, as dimensões da cidadania não foram garantidas na ordem clássica civis → políticos → sociais: muitos direitos sociais, como os trabalhistas, foram ampliados em período de restrição dos direitos políticos.",
       },
     ],
     cuidado:

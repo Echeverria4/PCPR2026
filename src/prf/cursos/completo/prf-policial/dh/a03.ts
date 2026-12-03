@@ -4,17 +4,17 @@ export const AULA: AulaEscrita = {
   aula: "dh-03",
   resumo: {
     ideia:
-      "Tratado de direitos humanos só obriga o Brasil internamente depois de assinado, aprovado pelo Congresso, ratificado e promulgado. Depois disso, vale acima das leis (supralegal) ou, se aprovado pelo rito do art. 5º, § 3º, como emenda constitucional, e serve de parâmetro para o controle de convencionalidade. São 13 blocos: conceitos e Convenção de Viena, aplicação, interpretação, pro homine, incorporação, monismo e dualismo, teses sobre a hierarquia, hierarquia atual, depositário infiel, OIT e denúncia, impacto na ordem jurídica, controle de convencionalidade, e temas cobrados nas questões.",
+      "Tratado de direitos humanos só obriga o Brasil internamente depois de assinado, aprovado pelo Congresso, ratificado e promulgado. Depois disso, vale acima das leis (supralegal) ou, se aprovado pelo rito do art. 5º, § 3º, como emenda constitucional, e serve de parâmetro para o controle de convencionalidade. São 13 blocos: conceitos e Convenção sobre o Direito dos Tratados, aplicação, interpretação, pro homine, incorporação, monismo e dualismo, teses sobre a hierarquia, hierarquia atual, depositário infiel, OIT e denúncia, impacto na ordem jurídica, controle de convencionalidade, e temas cobrados nas questões.",
     itens: [
       {
-        parte: "1. Conceitos e Convenção de Viena",
+        parte: "1. Conceitos e Convenção sobre o Direito dos Tratados",
         termo: "Direitos Humanos como disciplina",
         faz: "Disciplina que sistematiza regras e princípios de proteção dos direitos da pessoa humana, independentemente de qualquer condição, no plano interno e no internacional. No plano interno, é assunto do Direito Constitucional; no internacional, do Direito Internacional Público.",
         pista: "No plano internacional, os direitos humanos são positivados (escritos, com força de norma), em regra, por tratados e convenções. Tratados também tratam de outras matérias, mas aqui só interessam os de direitos humanos.",
       },
       {
         termo: "Tratado",
-        faz: "Acordo internacional escrito entre Estados (ou organizações internacionais), regido pelo Direito Internacional, qualquer que seja o nome. As regras gerais estão na Convenção de Viena sobre o Direito dos Tratados (1969), promulgada no Brasil pelo Decreto 7.030/2009.",
+        faz: "Acordo internacional escrito entre Estados (ou organizações internacionais), regido pelo Direito Internacional, qualquer que seja o nome. As regras gerais estão na Convenção sobre o Direito dos Tratados (1969), promulgada no Brasil pelo Decreto 7.030/2009.",
         pista: "Art. 1º da Convenção: o acordo pode estar num instrumento único ou em dois ou mais instrumentos conexos. Em resumo: acordo com efeitos jurídicos, entre duas ou mais pessoas de direito internacional, com finalidade específica. A Convenção regula elaboração, entrada em vigor, aplicação, interpretação, nulidade, extinção e suspensão dos tratados. Só foi promulgada aqui em 2009, depois que a EC 45/2004 deu mais importância aos tratados. Tratado de direitos humanos é o que trata de direitos que concretizam a dignidade da pessoa.",
       },
       {
@@ -245,7 +245,7 @@ export const AULA: AulaEscrita = {
       {
         parte: "13. Temas cobrados nas questões",
         termo: "Jus cogens",
-        faz: "Normas imperativas de Direito Internacional geral: aceitas e reconhecidas pela comunidade internacional, não admitem derrogação e só podem ser alteradas por outra norma da mesma natureza. Tratado que conflite com norma jus cogens é nulo (art. 53 da Convenção de Viena).",
+        faz: "Normas imperativas de Direito Internacional geral: aceitas e reconhecidas pela comunidade internacional, não admitem derrogação e só podem ser alteradas por outra norma da mesma natureza. Tratado que conflite com norma jus cogens é nulo (art. 53 da Convenção sobre o Direito dos Tratados).",
         pista: "Art. 64: se surgir nova norma jus cogens, o tratado existente em conflito com ela torna-se nulo e se extingue. Por isso a norma jus cogens tem aplicação imediata, ao menos para obrigar os tratados posteriores. Pegadinha: ela pode ser alterada, mas só por norma de igual natureza. Os tratados de direitos humanos têm especial força obrigatória em relação aos tratados técnicos.",
       },
       {
@@ -271,9 +271,9 @@ export const AULA: AulaEscrita = {
       topico: "Tratados Internacionais",
       subassunto: "Aplicação no tempo",
       dificuldade: 4,
-      raciocinio: "Viena, art. 28: irretroatividade, salvo intenção diferente.",
+      raciocinio: "Convenção sobre o Direito dos Tratados, art. 28: irretroatividade, salvo intenção diferente.",
       enunciado:
-        "Pela Convenção de Viena sobre o Direito dos Tratados, um tratado de direitos humanos que entra em vigor para o Brasil, em regra:",
+        "Pela Convenção sobre o Direito dos Tratados, um tratado de direitos humanos que entra em vigor para o Brasil, em regra:",
       alternativas: [
         "alcança todos os fatos anteriores, por ser norma de proteção da pessoa",
         "não obriga a parte quanto a fatos anteriores à sua vigência, salvo intenção diferente que dele se evidencie",
@@ -283,11 +283,11 @@ export const AULA: AulaEscrita = {
       ],
       correta: 1,
       explicacao:
-        "Pelo art. 28 da Convenção de Viena, salvo intenção diferente que se evidencie do tratado, suas disposições não obrigam a parte quanto a ato ou fato anterior à sua entrada em vigor. A regra é a irretroatividade.",
+        "Pelo art. 28 da Convenção sobre o Direito dos Tratados, salvo intenção diferente que se evidencie do tratado, suas disposições não obrigam a parte quanto a ato ou fato anterior à sua entrada em vigor. A regra é a irretroatividade.",
       explicacaoErradas:
         "O tratado não “alcança todos os fatos anteriores” só por proteger a pessoa. Também não vale “só para os fatos anteriores”. O quórum de três quintos define a hierarquia, não a retroatividade. Não existe prazo geral de “cinco anos depois do depósito”.",
       pegadinha: "Confundir o rito do § 3º com efeito retroativo.",
-      conhecimento: "A Convenção de Viena de 1969 foi promulgada no Brasil pelo Decreto 7.030/2009.",
+      conhecimento: "A Convenção sobre o Direito dos Tratados (1969) foi promulgada no Brasil pelo Decreto 7.030/2009.",
     },
     {
       topico: "Tratados Internacionais",
@@ -295,7 +295,7 @@ export const AULA: AulaEscrita = {
       dificuldade: 5,
       raciocinio: "Partes diferentes: rege o tratado de que os dois são partes.",
       enunciado:
-        "O Brasil é parte dos tratados X (mais antigo) e Y (mais recente), sobre o mesmo assunto. Outro Estado é parte só do tratado X. Pela Convenção de Viena, nas relações entre os dois países sobre esse assunto, aplica-se:",
+        "O Brasil é parte dos tratados X (mais antigo) e Y (mais recente), sobre o mesmo assunto. Outro Estado é parte só do tratado X. Pela Convenção sobre o Direito dos Tratados, nas relações entre os dois países sobre esse assunto, aplica-se:",
       alternativas: [
         "o tratado Y, porque o tratado mais recente sempre revoga o mais antigo",
         "nenhum dos dois, porque falta tratado comum assinado depois do mais recente",
@@ -317,7 +317,7 @@ export const AULA: AulaEscrita = {
       dificuldade: 5,
       raciocinio: "Meios suplementares (art. 32): trabalhos preparatórios e circunstâncias da conclusão.",
       enunciado:
-        "Aplicada a regra geral de interpretação, um dispositivo de tratado continua ambíguo. Pela Convenção de Viena, o intérprete pode então recorrer, como meios suplementares, aos:",
+        "Aplicada a regra geral de interpretação, um dispositivo de tratado continua ambíguo. Pela Convenção sobre o Direito dos Tratados, o intérprete pode então recorrer, como meios suplementares, aos:",
       alternativas: [
         "trabalhos preparatórios do tratado e às circunstâncias de sua conclusão",
         "pareceres do Ministério das Relações Exteriores, que vinculam os juízes brasileiros",
@@ -339,7 +339,7 @@ export const AULA: AulaEscrita = {
       dificuldade: 4,
       raciocinio: "Contexto = texto + preâmbulo + anexos.",
       enunciado:
-        "Pela regra geral de interpretação da Convenção de Viena, o contexto de um tratado compreende, além do texto:",
+        "Pela regra geral de interpretação da Convenção sobre o Direito dos Tratados, o contexto de um tratado compreende, além do texto:",
       alternativas: [
         "só os artigos numerados, sem preâmbulo, que não tem força jurídica alguma",
         "as leis internas de cada parte sobre o mesmo assunto",
@@ -539,7 +539,7 @@ export const AULA: AulaEscrita = {
       enunciado:
         "Sobre o controle de convencionalidade exercido por tribunais internacionais em relação ao Brasil, é correto afirmar que:",
       alternativas: [
-        "é feito pela Corte Interamericana de Justiça, órgão da ONU sediado em Genebra",
+        "é feito pela Corte Interamericana de Justiça, órgão vinculado à ONU, e não à OEA",
         "é o primeiro caminho, e o juiz brasileiro só atua depois que a corte internacional decide o caso",
         "impede que juízes brasileiros apliquem tratados antes de uma condenação do país",
         "é subsidiário e se destaca, no sistema regional, na Corte Interamericana de Direitos Humanos",
