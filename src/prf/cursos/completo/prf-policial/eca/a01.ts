@@ -4,11 +4,13 @@ export const AULA: AulaEscrita = {
   aula: "eca-01",
   resumo: {
     ideia:
-      "O ECA (Lei 8.069/1990) trocou a antiga visão do “menor em situação irregular” pela proteção integral: criança e adolescente são sujeitos de direitos, pessoas em desenvolvimento, com prioridade absoluta. A parte geral define quem é criança e quem é adolescente e lista os direitos fundamentais: vida e saúde, liberdade e respeito, convivência familiar, educação e trabalho protegido.",
+      "O ECA (Lei 8.069/1990) trocou a antiga visão do “menor em situação irregular” pela proteção integral: criança e adolescente são sujeitos de direitos, pessoas em desenvolvimento, com prioridade absoluta. A parte geral define quem é criança e quem é adolescente e lista os direitos fundamentais: vida e saúde, liberdade e respeito, convivência familiar, educação e trabalho protegido. São 20 blocos: proteção integral e conceitos; princípios e interpretação; gestante e primeira infância; hospitais, SUS, comunicação e vacinas; liberdade, respeito e castigo físico; convivência familiar e acolhimento; entrega voluntária; apadrinhamento; poder familiar; famílias e família substituta; guarda e família acolhedora; tutela; adoção (características e efeitos); adoção (requisitos e estágio); cadastro e origem biológica; adoção internacional; educação, cultura e lazer; bullying e celular na escola; profissionalização; comparações e prazos.",
     itens: [
       {
+        parte: "1. Proteção integral e conceitos",
         termo: "Proteção integral",
-        faz: "Além dos direitos de qualquer pessoa, criança e adolescente recebem proteção especial do Estado, da família e da sociedade, por estarem em desenvolvimento. Na interpretação da lei contam os fins sociais, o bem comum, os direitos e deveres individuais e coletivos e essa condição peculiar (art. 6º).",
+        faz: "Além dos direitos de qualquer pessoa, criança e adolescente recebem proteção especial do Estado, da família e da sociedade, por estarem em desenvolvimento. Na interpretação da lei contam os fins sociais, o bem comum, os direitos e deveres individuais e coletivos e essa condição peculiar (art. 6º). O art. 1º diz que o ECA trata da proteção integral. O antigo Código de Menores seguia a doutrina da situação irregular (só cuidava do “menor” em abandono ou delinquência); o ECA, que o revogou, segue a doutrina da proteção integral, com base no art. 227 da Constituição e na Convenção sobre os Direitos da Criança.",
+        pista: "Criança e adolescente têm todos os direitos dos adultos e mais um “plus” de proteção. A proteção integral não se esgota no ECA: todo o ordenamento deve garanti-la.",
       },
       {
         termo: "Criança e adolescente",
@@ -16,58 +18,488 @@ export const AULA: AulaEscrita = {
         pista: "No dia em que completa 12 anos, a pessoa já é adolescente.",
       },
       {
+        termo: "ECA de 18 a 21 anos",
+        faz: "Exemplo claro: a liberação compulsória da internação aos 21 anos (art. 121, § 5º). Súmula 605 do STJ: a maioridade penal que chega no meio do caminho não impede apurar o ato infracional nem continuar a medida socioeducativa em curso, inclusive a liberdade assistida, enquanto não completar 21 anos.",
+        pista: "Corrente que prevalece em prova: no cível, o parágrafo único do art. 2º não se aplica mais (o Código Civil de 2002 fixou a maioridade em 18 anos); no campo infracional, aplica-se.",
+      },
+      {
+        termo: "Lei 14.344/2022",
+        faz: "Cria mecanismos contra a violência doméstica e familiar contra criança e adolescente, com base no art. 227 da Constituição. Ela também mudou o ECA (por exemplo, incluiu os agentes de medida socioeducativa no art. 18-A).",
+      },
+      {
+        parte: "2. Princípios e interpretação",
         termo: "Prioridade absoluta (art. 4º)",
-        faz: "Dever da família, da comunidade, da sociedade em geral e do poder público. Desde a Lei 15.512/2026 a lista de direitos inclui a natureza. A prioridade compreende: primazia de proteção e socorro em quaisquer circunstâncias; precedência nos serviços públicos ou de relevância pública; preferência na formulação e na execução das políticas sociais; destinação privilegiada de recursos.",
+        faz: "Dever da família, da comunidade, da sociedade em geral e do poder público. Desde a Lei 15.512/2026 a lista de direitos inclui a natureza. A prioridade compreende: primazia de proteção e socorro em quaisquer circunstâncias; precedência nos serviços públicos ou de relevância pública; preferência na formulação e na execução das políticas sociais; destinação privilegiada de recursos. A lista do art. 4º: vida, saúde, alimentação, educação, esporte, lazer, profissionalização, cultura, dignidade, respeito, liberdade e convivência familiar e comunitária.",
+        pista: "“Ensino superior” não está na lista do art. 4º. Se o interesse da criança entra em conflito com outro, prevalece o da criança.",
       },
       {
         termo: "Abandono afetivo",
-        faz: "Desde a Lei 15.240/2025, é conduta ilícita, sujeita a reparação de danos, a ação ou omissão que ofenda direito fundamental, incluídos os casos de abandono afetivo (art. 5º, parágrafo único). Aos pais cabe sustento, guarda, convivência, assistência material e afetiva e educação (art. 22).",
+        faz: "Desde a Lei 15.240/2025, é conduta ilícita, sujeita a reparação de danos, a ação ou omissão que ofenda direito fundamental, incluídos os casos de abandono afetivo (art. 5º, parágrafo único). Aos pais cabe sustento, guarda, convivência, assistência material e afetiva e educação (art. 22). Antes da lei, o tema dividia o STJ. O dano não é presumido: quem pede indenização prova o dano concreto (perícia, testemunhas, laudos).",
+        pista: "Antes, o art. 22 falava só em sustento, guarda e educação. Pai e mãe têm direitos iguais e deveres compartilhados, e podem transmitir suas crenças e culturas (art. 22, parágrafo único).",
       },
       {
+        termo: "Assistência afetiva (art. 4º, §§ 2º e 3º)",
+        faz: "Os pais devem assistência afetiva, por convívio ou visitas periódicas que permitam acompanhar a formação psicológica, moral e social. Ela inclui: orientação nas escolhas profissionais, educacionais e culturais; solidariedade e apoio no sofrimento ou na dificuldade; presença física pedida espontaneamente pela criança, quando possível atender.",
+        pista: "Não se exige presença sem parar. Distância ou doença pesam no caso concreto, mas não justificam ausência total.",
+      },
+      {
+        termo: "Dignidade (arts. 3º e 5º)",
+        faz: "Criança e adolescente gozam de todos os direitos fundamentais da pessoa humana, sem prejuízo da proteção integral, com oportunidades para o desenvolvimento físico, mental, moral, espiritual e social, em liberdade e dignidade. Nenhuma criança ou adolescente será objeto de negligência, discriminação, exploração, violência, crueldade e opressão; o atentado aos seus direitos, por ação ou omissão, é punido.",
+      },
+      {
+        termo: "Não discriminação (art. 3º, parágrafo único)",
+        faz: "Incluído pela Lei 13.257/2016: os direitos valem para todas as crianças e adolescentes, sem discriminação de nascimento, situação familiar, idade, sexo, raça, etnia ou cor, religião ou crença, deficiência, condição pessoal de desenvolvimento e aprendizagem, condição econômica, ambiente social, região e local de moradia ou outra condição.",
+      },
+      {
+        termo: "Interpretação do ECA (art. 6º)",
+        faz: "Quatro critérios: fins sociais; exigências do bem comum; direitos e deveres individuais e coletivos; condição peculiar de pessoa em desenvolvimento.",
+        pista: "A LINDB (art. 5º) traz só os dois primeiros. Os dois últimos são próprios do ECA.",
+      },
+      {
+        termo: "Grupos de direitos fundamentais",
+        faz: "O ECA divide em 5 grupos: vida e saúde (arts. 7º a 14); liberdade, respeito e dignidade (arts. 15 a 18-B); convivência familiar e comunitária (arts. 19 a 52); educação, cultura, esporte e lazer (arts. 53 a 59); profissionalização e proteção no trabalho (arts. 60 a 69).",
+      },
+      {
+        parte: "3. Vida e saúde: gestante e primeira infância",
+        termo: "Políticas de vida e saúde (arts. 7º e 8º)",
+        faz: "Políticas públicas devem permitir nascimento e desenvolvimento sadio e harmonioso, em condições dignas. Todas as mulheres têm acesso a saúde da mulher e planejamento reprodutivo. A gestante tem nutrição adequada, atenção humanizada à gravidez, ao parto e ao puerpério, e atendimento pré-natal, perinatal e pós-natal integral no SUS.",
+        pista: "O pré-natal é feito por profissionais da atenção primária (§ 1º).",
+      },
+      {
+        termo: "Direitos da gestante (art. 8º)",
+        faz: "§ 2º: no último trimestre, vinculação ao local do parto, com direito de opção da mulher. § 3º: alta responsável, contrarreferência na atenção primária e grupos de apoio à amamentação. § 4º: assistência psicológica à gestante e à mãe, antes e depois do parto, também para prevenir efeitos do estado puerperal. § 5º: essa assistência vale para quem quer entregar o filho para adoção e para gestantes e mães privadas de liberdade.",
+        pista: "Nos últimos 3 meses de gestação, a mulher escolhe onde vai ser o parto.",
+      },
+      {
+        termo: "Parto e orientação (art. 8º)",
+        faz: "§ 6º: gestante e parturiente têm direito a 1 acompanhante de sua preferência no pré-natal, no trabalho de parto e no pós-parto imediato. § 7º: orientação sobre aleitamento, alimentação complementar, desenvolvimento infantil e vínculos afetivos. § 8º: parto natural cuidadoso; cesariana e outras cirurgias só por motivo médico. § 9º: a atenção primária faz busca ativa da gestante que não começa ou abandona o pré-natal e da puérpera que falta ao pós-parto. § 10: gestante ou mãe com filho na primeira infância sob custódia tem ambiente que siga as normas do SUS.",
+      },
+      {
+        termo: "Primeira infância",
+        faz: "Marco Legal da Primeira Infância (Lei 13.257/2016): primeiros 6 anos completos ou 72 meses de vida. A lei mudou o ECA, a CLT, a Lei 11.770/2008 (Empresa Cidadã) e o CPP.",
+        pista: "Presa provisória com filho menor de 12 anos: em regra, prisão domiciliar, salvo exceção fundamentada. O STF concedeu habeas corpus coletivos para gestantes, puérperas e mães de crianças ou de pessoas com deficiência (o CNJ regulou na Resolução 369/2021).",
+      },
+      {
+        termo: "Gravidez na adolescência (art. 8º-A)",
+        faz: "Lei 13.798/2019: Semana Nacional de Prevenção da Gravidez na Adolescência, todo ano, na semana que incluir o dia 1º de fevereiro. Ações do poder público com a sociedade civil, dirigidas prioritariamente aos adolescentes.",
+      },
+      {
+        termo: "Aleitamento (art. 9º)",
+        faz: "Poder público, instituições e empregadores garantem condições para o aleitamento, inclusive aos filhos de mães privadas de liberdade (CF, art. 5º, L). § 1º: ações sistemáticas nas unidades primárias de saúde. § 2º: os serviços com UTI neonatal devem ter banco de leite humano ou unidade de coleta.",
+      },
+      {
+        parte: "4. Hospitais, SUS, comunicação e vacinas",
         termo: "Vida e saúde",
         faz: "Hospitais guardam prontuários por 18 anos. Suspeita ou confirmação de castigo físico, tratamento cruel ou degradante e maus-tratos é comunicada obrigatoriamente ao Conselho Tutelar da localidade, sem prejuízo de outras providências (art. 13). O SUS garante programas de saúde mental (art. 11-A).",
+        pista: "A comunicação vai ao Conselho Tutelar, não ao juiz nem ao Ministério Público.",
       },
       {
+        termo: "Deveres dos hospitais (art. 10)",
+        faz: "Hospitais públicos e particulares devem: I – manter prontuários individuais por 18 anos; II – identificar o recém-nascido pela impressão plantar e digital, e a mãe pela digital; III – fazer exames de anormalidades no metabolismo (teste do pezinho) e orientar os pais; IV – fornecer declaração de nascimento com as intercorrências do parto; V – manter alojamento conjunto (bebê junto da mãe); VI – acompanhar a amamentação (Lei 13.436/2017).",
+        pista: "Não manter os registros (I) ou não entregar a declaração de nascimento (IV) é crime do art. 228: detenção de 6 meses a 2 anos; se culposo, 2 a 6 meses ou multa.",
+      },
+      {
+        termo: "Atendimento pelo SUS (art. 11)",
+        faz: "Acesso integral às linhas de cuidado, com equidade. § 1º: criança com deficiência é atendida sem discriminação nem segregação. § 2º: medicamentos, órteses, próteses e tecnologias assistivas são gratuitos. § 3º: quem cuida da primeira infância recebe formação para detectar risco psíquico.",
+        pista: "Defensoria e Ministério Público podem cobrar esses direitos, até por ação civil pública. A “reserva do possível” não afasta direito fundamental.",
+      },
+      {
+        termo: "Acompanhante na internação (art. 12)",
+        faz: "Na internação de criança ou adolescente, um dos pais ou o responsável pode ficar em tempo integral, inclusive em UTI neonatal, terapia intensiva e cuidados intermediários. Parágrafo único (Lei 14.950/2024): a criança tem direito de visitar o pai ou a mãe internados, conforme as normas do serviço.",
+        pista: "Vale para todos os menores de 18 anos, não só para crianças.",
+      },
+      {
+        termo: "Entrega e primeira infância (art. 13, §§ 1º e 2º)",
+        faz: "§ 1º: gestante ou mãe que quer entregar o filho para adoção é encaminhada obrigatoriamente, sem constrangimento, à Justiça da Infância. § 2º: saúde, assistência social e Creas dão máxima prioridade à criança da primeira infância com suspeita ou confirmação de violência, com projeto terapêutico singular, atuação em rede e, se preciso, acompanhamento em casa.",
+        pista: "A máxima prioridade do § 2º é para a primeira infância (0 a 72 meses), não para todas as crianças.",
+      },
+      {
+        termo: "Dever de comunicar violência (Lei 14.344/2022)",
+        faz: "Art. 23: quem souber ou presenciar violência doméstica contra criança ou adolescente comunica imediatamente ao serviço de denúncias, ao Disque 100, ao Conselho Tutelar ou à autoridade policial. Art. 26: deixar de comunicar é crime, com detenção de 6 meses a 3 anos.",
+        pista: "A pena aumenta de metade se resulta lesão grave e triplica se resulta morte. É aplicada em dobro se o omisso é ascendente, parente consanguíneo até o 3º grau, responsável, tutor, guardião, padrasto ou madrasta.",
+      },
+      {
+        termo: "Saúde e vacinação (art. 14)",
+        faz: "O SUS promove programas médicos e odontológicos e campanhas de educação sanitária. § 1º: vacinação obrigatória nos casos recomendados pelas autoridades sanitárias. § 2º: saúde bucal de crianças e gestantes. § 3º: atenção odontológica no pré-natal e no 6º e no 12º ano de vida. § 4º: necessidades odontológicas especiais pelo SUS. § 5º: protocolo obrigatório nos primeiros 18 meses de vida para detectar risco ao desenvolvimento psíquico.",
+        pista: "STF (Tema 1103): a vacina obrigatória é constitucional se registrada no órgão de vigilância sanitária e se estiver no Programa Nacional de Imunizações, for obrigatória por lei ou for determinada por ente federativo com consenso médico-científico. A recusa dos pais por convicção filosófica não vale.",
+      },
+      {
+        parte: "5. Liberdade, respeito e castigo físico",
         termo: "Liberdade, respeito e castigo físico",
         faz: "Liberdade inclui ir, vir e estar nos espaços públicos (com as restrições legais), opinião, crença, brincar e buscar refúgio. Castigo físico é a ação disciplinar ou punitiva com força física que resulta em sofrimento físico ou lesão (art. 18-A). As medidas do art. 18-B (advertência, encaminhamento a programa ou tratamento) são aplicadas pelo Conselho Tutelar, sem prejuízo de outras sanções.",
+        pista: "Quem aplica as medidas do art. 18-B é o Conselho Tutelar, não o juiz.",
       },
       {
+        termo: "Sujeitos de direitos (art. 15)",
+        faz: "Criança e adolescente têm direito à liberdade, ao respeito e à dignidade, como pessoas em desenvolvimento e sujeitos de direitos civis, humanos e sociais. Privar de liberdade só em flagrante ou por ordem escrita e fundamentada do juiz; fora disso, é crime (art. 230).",
+      },
+      {
+        termo: "Aspectos da liberdade (art. 16)",
+        faz: "I – ir, vir e estar em logradouros públicos e espaços comunitários, com as restrições legais; II – opinião e expressão; III – crença e culto religioso; IV – brincar, praticar esportes e divertir-se; V – participar da vida familiar e comunitária, sem discriminação; VI – participar da vida política, na forma da lei; VII – buscar refúgio, auxílio e orientação.",
+        pista: "A lista é exemplificativa.",
+      },
+      {
+        termo: "Respeito e dignidade (arts. 17 e 18)",
+        faz: "Respeito: inviolabilidade da integridade física, psíquica e moral, e preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais. Dignidade: é dever de todos pôr a criança a salvo de tratamento desumano, violento, aterrorizante, vexatório ou constrangedor.",
+        pista: "STJ: a dignidade da criança prevalece sobre a liberdade de imprensa; é proibido divulgar imagem vexatória.",
+      },
+      {
+        termo: "Tratamento cruel ou degradante (art. 18-A)",
+        faz: "Conduta ou forma cruel de tratamento que humilhe, ameace gravemente ou ridicularize. A criança tem direito de ser educada sem castigo físico e sem tratamento cruel ou degradante, seja qual for o pretexto (correção, disciplina, educação).",
+        pista: "Não podem usar: pais, integrantes da família ampliada, responsáveis, agentes públicos executores de medida socioeducativa (incluídos pela Lei 14.344/2022) e qualquer pessoa encarregada de cuidar, tratar, educar ou proteger. Os arts. 18-A e 18-B vêm da Lei 13.010/2014.",
+      },
+      {
+        termo: "Medidas do art. 18-B",
+        faz: "Conforme a gravidade, sem prejuízo de outras sanções: I – encaminhamento a programa oficial ou comunitário de proteção à família; II – tratamento psicológico ou psiquiátrico; III – cursos ou programas de orientação; IV – obrigação de levar a criança a tratamento especializado; V – advertência; VI – garantia de tratamento de saúde especializado à vítima.",
+      },
+      {
+        parte: "6. Convivência familiar e acolhimento",
         termo: "Família e acolhimento",
         faz: "Família natural: pais e descendentes. Extensa: parentes próximos com vínculo de afeto. Substituta: guarda, tutela ou adoção. Acolhimento é reavaliado no máximo a cada 3 meses e não passa de 18 meses, salvo necessidade comprovada (art. 19). Falta de recursos não tira o poder familiar; a condenação criminal só tira se o crime for doloso, com reclusão, contra o outro titular do poder familiar ou contra descendente (art. 23).",
+        pista: "Antes da Lei 13.509/2017, eram 6 meses (reavaliação) e 2 anos (limite). Não confundir os 3 meses do acolhimento com os 6 meses da reavaliação da internação.",
       },
       {
+        termo: "Convivência familiar (art. 19)",
+        faz: "Toda criança tem direito de ser criada e educada em sua família e, excepcionalmente, em família substituta. A família natural tem preferência. Retirar a criança da família é medida excepcional, por decisão judicial motivada, com contraditório e ampla defesa.",
+        pista: "O acolhimento (familiar ou institucional) é provisório e breve. O antigo “abrigo” passou a se chamar acolhimento institucional.",
+      },
+      {
+        termo: "Reavaliação do acolhimento (§§ 1º e 2º)",
+        faz: "Quem está em acolhimento familiar ou institucional tem a situação reavaliada no máximo a cada 3 meses; o juiz, com base em relatório da equipe interprofissional ou multidisciplinar, decide de forma fundamentada pela volta à família ou pela família substituta. O acolhimento institucional não passa de 18 meses, salvo necessidade comprovada e fundamentada pelo juiz.",
+        pista: "O acolhimento em família acolhedora é preferível ao institucional.",
+      },
+      {
+        termo: "Reintegração e vínculos (§§ 3º a 6º)",
+        faz: "§ 3º: manter ou reintegrar a criança na família tem preferência sobre qualquer outra providência, com a família incluída em programas de apoio. § 4º: convivência com a mãe ou o pai privados de liberdade, por visitas periódicas promovidas pelo responsável ou pela entidade de acolhimento. § 5º: convivência integral da criança com a mãe adolescente em acolhimento institucional. § 6º: a mãe adolescente é assistida por equipe especializada multidisciplinar.",
+        pista: "As visitas ao pai ou à mãe presos independem de autorização judicial.",
+      },
+      {
+        parte: "7. Entrega voluntária",
         termo: "Entrega voluntária",
         faz: "A gestante ou mãe que quer entregar o filho para adoção é encaminhada, sem constrangimento, à Justiça da Infância e ouvida por equipe interprofissional. Depois do nascimento, a vontade é confirmada em audiência, com sigilo (arts. 13, § 1º, e 19-A).",
+        pista: "Vale antes ou logo após o nascimento. Entregar o filho pelo caminho legal não é crime nem abandono.",
+      },
+      {
+        termo: "Passos da entrega (art. 19-A, §§ 1º a 4º)",
+        faz: "§ 1º: a equipe interprofissional ouve a gestante ou mãe e faz relatório ao juiz, considerando os efeitos do estado gestacional e puerperal. § 2º: com a concordância expressa dela, o juiz pode encaminhá-la à rede pública de saúde e assistência social. § 3º: a busca pela família extensa dura no máximo 90 dias, prorrogáveis por igual período. § 4º: sem pai indicado e sem família extensa apta, o juiz decreta a extinção do poder familiar e põe a criança sob guarda provisória de quem está habilitado a adotar ou de entidade de acolhimento.",
+      },
+      {
+        termo: "Audiência, guarda e desistência (art. 19-A, §§ 5º a 8º)",
+        faz: "§ 5º: depois do nascimento, a vontade da mãe (ou dos dois, se houver pai registral ou indicado) é manifestada na audiência do art. 166, § 1º, com sigilo. § 6º: se ninguém da família comparece à audiência, o juiz suspende o poder familiar da mãe e a criança vai para guarda provisória de quem está habilitado a adotar. § 7º: quem tem a guarda tem 15 dias para propor a adoção, contados do dia seguinte ao fim do estágio de convivência. § 8º: se os pais desistem (em audiência ou perante a equipe), a criança fica com eles e a Justiça manda acompanhar a família por 180 dias.",
+        pista: "A desistência é aceita até a publicação da sentença que decreta a perda do poder familiar.",
+      },
+      {
+        termo: "Sigilo e cadastro (art. 19-A, §§ 9º e 10)",
+        faz: "§ 9º: a mãe tem direito ao sigilo sobre o nascimento, respeitado o direito do filho de conhecer a origem (art. 48). § 10: recém-nascidos e crianças acolhidas que não forem procurados pela família em 30 dias do acolhimento são cadastrados para adoção.",
+      },
+      {
+        parte: "8. Apadrinhamento",
+        termo: "Apadrinhamento (art. 19-B)",
+        faz: "Criança ou adolescente acolhido ganha vínculos fora do abrigo: o padrinho convive e ajuda no desenvolvimento, inclusive com dinheiro. Pode ser pessoa maior de 18 anos fora do cadastro de adoção, ou pessoa jurídica.",
+        pista: "Apadrinhar não é adotar nem ter a guarda. A prioridade são os que têm pouca chance de voltar à família ou de ser adotados.",
+      },
+      {
+        termo: "Regras do apadrinhamento (art. 19-B, §§ 1º a 6º)",
+        faz: "Vale para quem está em acolhimento institucional ou familiar. § 1º: vínculos externos à instituição, para convivência familiar e comunitária e ajuda no desenvolvimento social, moral, físico, cognitivo, educacional e financeiro. § 2º: padrinhos maiores de 18 anos, não inscritos nos cadastros de adoção, que cumpram os requisitos do programa. § 3º: pessoa jurídica pode apadrinhar. § 4º: cada programa define o perfil, com prioridade para remota chance de volta à família ou de adoção. § 5º: programas apoiados pela Justiça da Infância, executados por órgãos públicos ou organizações da sociedade civil. § 6º: violação das regras é notificada imediatamente ao juiz.",
+        pista: "Quem está no cadastro de adoção não pode ser padrinho.",
+      },
+      {
+        parte: "9. Poder familiar",
+        termo: "Igualdade dos filhos e poder familiar (arts. 20 e 21)",
+        faz: "Filhos de dentro ou de fora do casamento, ou adotados, têm os mesmos direitos e qualificações; é proibida designação discriminatória (CF, art. 227, § 6º). O poder familiar é exercido em igualdade por pai e mãe; se divergem, qualquer um pode recorrer ao juiz.",
+        pista: "O antigo “pátrio poder” passou a se chamar poder familiar.",
+      },
+      {
+        termo: "Pobreza e condenação (art. 23)",
+        faz: "A falta ou a carência de recursos materiais, sozinha, não é motivo para perda ou suspensão do poder familiar; a família é mantida e incluída obrigatoriamente em programas oficiais de proteção (§ 1º). A condenação criminal não destitui, salvo crime doloso punido com reclusão contra outro titular do mesmo poder familiar ou contra filho, filha ou outro descendente (§ 2º).",
+        pista: "A Lei 13.715/2018 ampliou a exceção: antes era só crime contra o filho; hoje inclui o outro titular e qualquer descendente.",
+      },
+      {
+        termo: "Perda no Código Civil e no Código Penal",
+        faz: "CC, art. 1.638: perde o poder familiar quem castiga imoderadamente o filho, o deixa em abandono, pratica atos contrários à moral e aos bons costumes, repete essas faltas ou entrega o filho de forma irregular para adoção. Também perde quem pratica contra o outro titular, ou contra filho ou descendente, homicídio, feminicídio ou lesão grave ou seguida de morte (dolosos, com violência doméstica ou menosprezo à condição de mulher), ou estupro ou outro crime sexual punido com reclusão; contra filho ou descendente, também o estupro de vulnerável. CP, art. 92, II: a condenação pode gerar incapacidade para o poder familiar, a tutela ou a curatela, inclusive em crime contra tutelado ou curatelado.",
+      },
+      {
+        termo: "Decisão judicial (art. 24)",
+        faz: "Perda e suspensão do poder familiar só por decisão judicial, em procedimento contraditório, nos casos da lei civil e no descumprimento injustificado dos deveres do art. 22.",
+        pista: "Nem o Conselho Tutelar nem o Ministério Público decretam perda ou suspensão; o MP pode pedir ao juiz.",
+      },
+      {
+        parte: "10. Famílias e família substituta",
+        termo: "Tipos de família (art. 25)",
+        faz: "Família natural: os pais, ou qualquer deles, e seus descendentes. Família extensa ou ampliada: vai além de pais e filhos ou do casal, formada por parentes próximos com quem a criança convive e tem vínculos de afinidade e afetividade. Família substituta: por guarda, tutela ou adoção.",
+        pista: "Ordem de preferência: natural; extensa; substituta com parentes; substituta sem parentes (adoção nacional, depois internacional por brasileiros que moram fora, por último por estrangeiros).",
       },
       {
         termo: "Família substituta e guarda",
         faz: "A criança é ouvida sempre que possível; o maior de 12 anos consente em audiência; irmãos ficam, em regra, na mesma família (art. 28). A guarda obriga à assistência material, moral e educacional, permite opor-se a terceiros, até aos pais, e torna a criança dependente para todos os fins, inclusive previdenciários (art. 33). Pode ser revogada.",
+        pista: "Criança: ouvida. Adolescente: consente.",
       },
       {
-        termo: "Adoção: requisitos",
-        faz: "Medida excepcional e irrevogável; vedada por procuração. Adotante: maior de 18 anos, qualquer estado civil, pelo menos 16 anos mais velho. Não adotam ascendentes nem irmãos. Adotando: até 18 anos na data do pedido, salvo se já sob guarda ou tutela dos adotantes. Pais consentem, salvo se desconhecidos ou destituídos; o maior de 12 anos também consente.",
+        termo: "Colocação em família substituta (art. 28)",
+        faz: "Por guarda, tutela ou adoção, qualquer que seja a situação jurídica da criança. § 1º: sempre que possível, ouvida antes por equipe interprofissional, conforme seu grau de compreensão, e sua opinião é considerada. § 2º: maior de 12 anos consente em audiência. § 3º: conta o grau de parentesco e a afinidade ou afetividade. § 4º: grupos de irmãos ficam na mesma família, salvo risco de abuso ou outra situação que justifique; evita-se romper os vínculos fraternos. § 5º: preparação gradativa e acompanhamento posterior pela equipe da Justiça da Infância.",
+        pista: "A Convenção sobre os Direitos da Criança (art. 12) também garante o direito de ser ouvida.",
       },
       {
+        termo: "Indígena e quilombola (art. 28, § 6º)",
+        faz: "É ainda obrigatório: respeitar a identidade social e cultural, os costumes e as tradições; colocar a criança de preferência na própria comunidade ou junto a membros da mesma etnia; ouvir representantes do órgão federal indigenista (no caso de indígenas) e antropólogos.",
+        pista: "A Lei 14.979/2024 criou mais uma exceção ao cadastro prévio: nesses casos, a adoção pode ser deferida sem habilitação anterior no cadastro (art. 50, § 5º).",
+      },
+      {
+        termo: "Limites da família substituta (arts. 29 a 32)",
+        faz: "Art. 29: não se defere a quem é incompatível com a medida ou não oferece ambiente familiar adequado. Art. 30: a criança não pode ser transferida a terceiros ou entidades sem autorização judicial. Art. 31: família estrangeira é medida excepcional e só por adoção. Art. 32: na guarda e na tutela, o responsável assina compromisso por termo nos autos.",
+        pista: "Família substituta estrangeira (que mora fora do País) não recebe guarda nem tutela, só adoção. O Conselho Tutelar não pode mudar a criança de família substituta.",
+      },
+      {
+        parte: "11. Guarda e família acolhedora",
+        termo: "Guarda (art. 33)",
+        faz: "Obriga à assistência material, moral e educacional e dá o direito de se opor a terceiros, inclusive aos pais. § 1º: regulariza a posse de fato; pode ser deferida liminar ou incidentalmente na tutela e na adoção, exceto na adoção por estrangeiros. § 2º: excepcionalmente, fora da tutela e da adoção, para situações peculiares ou falta eventual dos pais, com possível direito de representação para atos determinados.",
+        pista: "A guarda do ECA (família substituta) não é a guarda do Código Civil (pais separados, guarda compartilhada).",
+      },
+      {
+        termo: "Guarda e previdência (art. 33, § 3º)",
+        faz: "A guarda dá à criança a condição de dependente para todos os fins, inclusive previdenciários. O STJ (repetitivo) e o STF (ADI 4.878, 2021) fizeram o ECA prevalecer sobre a lei previdenciária.",
+        pista: "Cuidado: a EC 103/2019 equipara a filho, para pensão por morte, só o enteado e o menor tutelado; por isso há material dizendo que a guarda não gera dependência previdenciária. Em questão literal do ECA, vale “inclusive previdenciários”.",
+      },
+      {
+        termo: "Visitas, alimentos e revogação (arts. 33, § 4º, e 35)",
+        faz: "A guarda a terceiros não impede visitas dos pais nem o dever de pagar alimentos, salvo decisão expressa e fundamentada do juiz ou quando a guarda é preparação para adoção. A guarda pode ser revogada a qualquer tempo, por ato judicial fundamentado, ouvido o Ministério Público.",
+      },
+      {
+        termo: "Família acolhedora (art. 34)",
+        faz: "O poder público estimula o acolhimento sob guarda, com assistência jurídica, incentivos fiscais e subsídios. § 1º: o acolhimento familiar tem preferência sobre o institucional; é temporário e excepcional. § 2º: a pessoa ou casal cadastrado no programa recebe a criança por guarda. § 3º: a União apoia o serviço de família acolhedora (famílias selecionadas, capacitadas e acompanhadas, fora do cadastro de adoção). § 4º: recursos da União, estados, DF e municípios; pode haver repasse à própria família acolhedora.",
+        pista: "Família acolhedora não está no cadastro de adoção: ela cuida por um tempo, não adota.",
+      },
+      {
+        parte: "12. Tutela",
+        termo: "Tutela (art. 36)",
+        faz: "Deferida, nos termos da lei civil, a pessoa de até 18 anos incompletos. Pressupõe a prévia perda ou suspensão do poder familiar e implica necessariamente o dever de guarda. É uma guarda qualificada: soma a representação e a administração dos bens do tutelado.",
+        pista: "O tutelado é dependente previdenciário sem discussão.",
+      },
+      {
+        termo: "Tutor por testamento (art. 37)",
+        faz: "O tutor nomeado por testamento ou documento autêntico (CC, art. 1.729) pede ao juiz, em 30 dias após a abertura da sucessão, o controle judicial do ato (arts. 165 a 170). A tutela só é deferida à pessoa indicada se for vantajosa ao tutelando e não houver outra pessoa em melhores condições. A destituição da tutela segue o art. 24 (art. 38).",
+      },
+      {
+        parte: "13. Adoção: características e efeitos",
         termo: "Adoção: estágio e efeitos",
         faz: "Estágio de convivência: até 90 dias, prorrogável; para residente no exterior, de 30 a 45 dias, prorrogável uma vez. Simples guarda de fato não dispensa o estágio. Efeitos a partir do trânsito em julgado; na adoção póstuma (adotante morre antes da sentença), retroagem ao óbito. A morte dos adotantes não devolve o poder familiar aos pais biológicos. Origem biológica: acesso pleno após os 18 anos.",
+        pista: "A adoção é feita por sentença (natureza constitutiva), nunca por escritura. Efeitos “ex nunc”, desde o trânsito em julgado; só a póstuma retroage (art. 47, § 7º).",
       },
       {
+        termo: "Características da adoção",
+        faz: "Medida excepcional, usada só depois de esgotada a manutenção na família natural ou extensa (art. 39, § 1º). Exige reais vantagens ao adotando e motivos legítimos (art. 43). Personalíssima: vedada por procuração (art. 39, § 2º). Irrevogável (art. 39, § 1º). Incaducável: a morte dos adotantes não restabelece o poder familiar dos pais naturais (art. 49). Pode ser nacional ou internacional; a internacional é excepcionalíssima.",
+        pista: "Se os pais adotivos desistem do filho, não se “desfaz” a adoção: é preciso nova destituição do poder familiar.",
+      },
+      {
+        termo: "Adoção póstuma (art. 42, § 6º)",
+        faz: "Pode ser deferida ao adotante que, depois de manifestar a vontade de forma inequívoca, morre no curso do processo, antes da sentença. É a exceção ao caráter personalíssimo.",
+        pista: "O STJ admite até quando o adotante morre antes de ajuizar a ação, se a vontade de adotar estiver provada.",
+      },
+      {
+        termo: "Interesse do adotando (art. 39, § 3º)",
+        faz: "Em conflito entre direitos e interesses do adotando e de outras pessoas, inclusive os pais biológicos, prevalecem os do adotando.",
+      },
+      {
+        termo: "Adoção plena (art. 41)",
+        faz: "O adotado tem a condição de filho, com os mesmos direitos, inclusive sucessórios, e se desliga de qualquer vínculo com pais e parentes biológicos, salvo os impedimentos para o casamento. § 1º: na adoção unilateral (do filho do cônjuge ou companheiro), mantêm-se os vínculos com esse cônjuge ou companheiro e seus parentes. § 2º: a sucessão é recíproca entre adotado, descendentes, adotante, ascendentes, descendentes e colaterais até o 4º grau.",
+      },
+      {
+        termo: "Registro da adoção (art. 47)",
+        faz: "A sentença é inscrita no registro civil por mandado, do qual não se fornece certidão. § 1º: o registro consigna os adotantes como pais e os ascendentes deles. § 2º: o registro original é cancelado. § 3º: a pedido do adotante, o novo registro pode ser feito no município onde ele mora. § 4º: nenhuma observação sobre a origem do ato pode constar nas certidões. § 5º: o adotado recebe o nome do adotante; a pedido de qualquer deles, o prenome pode mudar. § 6º: se o adotante pede a troca do prenome, o adotando é ouvido obrigatoriamente.",
+      },
+      {
+        termo: "Processo da adoção (art. 47, §§ 8º a 10)",
+        faz: "§ 8º: o processo fica arquivado e pode ser consultado a qualquer tempo. § 9º: prioridade de tramitação quando o adotando tem deficiência ou doença crônica. § 10: prazo máximo de 120 dias para concluir a ação, prorrogável uma única vez por igual período, por decisão fundamentada.",
+      },
+      {
+        parte: "14. Adoção: requisitos e estágio",
+        termo: "Adoção: requisitos",
+        faz: "Medida excepcional e irrevogável; vedada por procuração. Adotante: maior de 18 anos, qualquer estado civil, pelo menos 16 anos mais velho. Não adotam ascendentes nem irmãos. Adotando: até 18 anos na data do pedido, salvo se já sob guarda ou tutela dos adotantes. Pais consentem, salvo se desconhecidos ou destituídos; o maior de 12 anos também consente.",
+        pista: "Avós e irmãos não adotam, mas tio pode adotar. A diferença de 16 anos pode ser relativizada pelo STJ no caso concreto.",
+      },
+      {
+        termo: "Adoção conjunta (art. 42, §§ 2º, 4º e 5º)",
+        faz: "Exige casamento civil ou união estável, com estabilidade da família comprovada. Divorciados, separados e ex-companheiros podem adotar juntos se acordarem sobre guarda e visitas, se o estágio de convivência começou quando ainda viviam juntos e se há vínculo de afinidade e afetividade com quem não fica com a guarda. Havendo benefício ao adotando, garante-se a guarda compartilhada.",
+      },
+      {
+        termo: "Maior de 18 e tutor (arts. 40 e 44)",
+        faz: "O adotando que já estava sob guarda ou tutela dos adotantes pode ser adotado mesmo com mais de 18 anos; essa adoção corre na vara de família. O tutor ou curador só adota o pupilo ou curatelado depois de prestar contas e saldar o que dever.",
+      },
+      {
+        termo: "Consentimento (arts. 45 e 166)",
+        faz: "A adoção depende do consentimento dos pais ou do representante legal. § 1º: dispensado se os pais são desconhecidos ou foram destituídos do poder familiar. § 2º: o maior de 12 anos também consente. O consentimento dos pais só vale depois do nascimento, precedido de orientação, dado ou confirmado perante o juiz; pode ser retratado até a audiência do art. 166, § 1º, e ainda há arrependimento em até 10 dias da sentença de extinção do poder familiar (art. 166, § 5º).",
+        pista: "Se os pais morreram, foram destituídos ou suspensos, ou concordam com o pedido, a petição vai direto ao cartório, assinada pelos próprios requerentes, sem advogado (art. 166). O juiz, com o Ministério Público, ouve as partes em até 10 dias e declara a extinção do poder familiar (§ 1º).",
+      },
+      {
+        termo: "Requisitos subjetivos",
+        faz: "Além da idade e do consentimento, o juiz verifica a idoneidade do adotante, os motivos legítimos e as reais vantagens para o adotando (art. 43).",
+      },
+      {
+        termo: "Estágio de convivência (art. 46)",
+        faz: "Prazo máximo de 90 dias, conforme a idade da criança e o caso; prorrogável por até igual período, por decisão fundamentada (§ 2º-A). § 1º: pode ser dispensado se o adotando já está sob tutela ou guarda legal do adotante por tempo suficiente. § 2º: a simples guarda de fato não basta para dispensar. § 3º: adotante que mora fora do País: mínimo de 30 e máximo de 45 dias, prorrogável uma única vez. § 3º-A: ao final, a equipe apresenta laudo fundamentado recomendando ou não a adoção. § 4º: acompanhado pela equipe interprofissional. § 5º: cumprido no território nacional, de preferência na comarca da criança ou em cidade vizinha.",
+        pista: "No Brasil: até 90 dias (sem mínimo). Para quem mora fora: de 30 a 45 dias. O estágio da adoção internacional nunca é feito no exterior.",
+      },
+      {
+        parte: "15. Cadastro e origem biológica",
         termo: "Cadastro e adoção internacional",
         faz: "Regra: cadastro de pretendentes. Exceções para não cadastrado domiciliado no Brasil: adoção unilateral, parente com vínculo de afeto, quem tem tutela ou guarda legal de criança maior de 3 anos ou adolescente, com laços comprovados (art. 50, § 13). Na adoção internacional, brasileiros residentes no exterior têm preferência sobre estrangeiros, com atuação das Autoridades Centrais.",
+        pista: "Na exceção da tutela ou guarda legal, não pode haver má-fé nem os crimes dos arts. 237 e 238. Indígenas e quilombolas também podem ser adotados sem cadastro prévio do adotante (Lei 14.979/2024).",
       },
       {
+        termo: "Ordem do cadastro",
+        faz: "Regra: ordem cronológica de habilitação. Para o STJ, essa ordem não é absoluta e cede ao melhor interesse da criança. A adoção cadastral é a regra; a adoção sem cadastro (personalíssima, do § 13) é a exceção.",
+        pista: "Adoção “intuitu personae” (a mãe entrega o filho a pessoa conhecida, fora do cadastro): em regra é vedada e pode ser crime (CP, art. 242); só é aceita, em caráter excepcional, quando o vínculo afetivo já está formado.",
+      },
+      {
+        termo: "Funcionamento do cadastro (art. 50)",
+        faz: "Cada comarca ou foro mantém registro de crianças aptas à adoção e de pretendentes. § 1º: inscrição após consulta à equipe técnica, ouvido o Ministério Público. § 2º: indeferida se faltarem requisitos ou houver incompatibilidade (art. 29). § 3º: preparação psicossocial e jurídica. § 4º: contato supervisionado com crianças acolhidas aptas à adoção. § 5º: cadastros estaduais, distrital e nacional, de consulta obrigatória pelo juiz, ressalvados o § 13 e indígenas e quilombolas.",
+      },
+      {
+        termo: "Prazos e prioridades do cadastro (art. 50)",
+        faz: "§ 6º: cadastro separado para quem mora fora do País, consultado só se não houver nacionais habilitados. § 7º: as autoridades têm acesso integral. § 8º: o juiz inscreve nos cadastros estadual e nacional, em 48 horas, as crianças sem colocação na comarca e os habilitados, sob pena de responsabilidade. § 9º: a Autoridade Central Estadual zela pelo cadastro. §§ 10 e 11: sem pretendente no País, adoção internacional; enquanto isso, guarda por família acolhedora. § 12: o Ministério Público fiscaliza. § 14: o candidato não cadastrado prova os requisitos no próprio processo. § 15: prioridade no cadastro para quem quer adotar criança com deficiência, doença crônica ou necessidade específica de saúde, ou grupo de irmãos.",
+      },
+      {
+        termo: "Origem biológica (art. 48)",
+        faz: "O adotado tem direito de conhecer sua origem biológica e de acesso irrestrito ao processo e incidentes, depois de completar 18 anos. Antes dos 18, o acesso pode ser deferido a pedido dele, com orientação e assistência jurídica e psicológica.",
+        pista: "Antes dos 18 não é proibido: depende de pedido e vem com assistência.",
+      },
+      {
+        parte: "16. Adoção internacional",
+        termo: "Conceito e requisitos (art. 51)",
+        faz: "É aquela em que o pretendente tem residência habitual em país-parte da Convenção relativa à Proteção das Crianças e à Cooperação em Matéria de Adoção Internacional (29/5/1993; Decreto 3.087/1999) e quer adotar em outro país-parte. § 1º: só ocorre quando comprovado que a família adotiva é a solução adequada; que se esgotaram as famílias brasileiras, com certidão nos autos de que não há habilitado no Brasil com perfil compatível; e, se for adolescente, que ele foi consultado e está preparado, com parecer da equipe.",
+        pista: "O que define é a residência do adotante fora do Brasil, não a nacionalidade. O adotado não perde a nacionalidade brasileira.",
+      },
+      {
+        termo: "Preferência e autoridades (art. 51, §§ 2º e 3º)",
+        faz: "Brasileiros residentes no exterior têm preferência sobre estrangeiros. A adoção internacional pressupõe a atuação das Autoridades Centrais Estaduais e Federal.",
+        pista: "Duas fases: habilitação perante as autoridades centrais e, depois, o processo judicial.",
+      },
+      {
+        termo: "Habilitação (art. 52)",
+        faz: "I: o pedido começa na Autoridade Central do país de acolhida. II: ela faz relatório sobre identidade, capacidade jurídica, situação pessoal, familiar e médica, meio social, motivos e aptidão. III: o relatório vai à Autoridade Central Estadual, com cópia à Autoridade Central Federal. IV: junta-se estudo psicossocial e a legislação estrangeira, com prova de vigência. V: documentos estrangeiros com autenticação consular e tradução juramentada. VI: a Autoridade Central Estadual pode fazer exigências. VII: laudo de habilitação válido por no máximo 1 ano. VIII: com o laudo, o pedido vai ao Juízo da Infância do lugar onde está a criança.",
+        pista: "A habilitação de estrangeiro ou de quem mora fora vale no máximo 1 ano e pode ser renovada (§ 13).",
+      },
+      {
+        termo: "Organismos credenciados (art. 52, §§ 1º a 4º)",
+        faz: "Podem intermediar os pedidos, se a lei do país de acolhida permitir, credenciados pela Autoridade Central Federal. Requisitos: vir de país que ratificou a Convenção, estar credenciado nos dois países, integridade moral, competência, experiência e ética. Deveres: não ter fins lucrativos; dirigentes idôneos, cadastrados pela Polícia Federal e aprovados pela Autoridade Central Federal; supervisão nos dois países; relatório anual à Autoridade Central Federal, com cópia à Polícia Federal; relatório pós-adotivo semestral à Autoridade Central Estadual, por no mínimo 2 anos, até juntar o registro com a cidadania do país de acolhida; garantir o envio da certidão estrangeira e do certificado de nacionalidade.",
+      },
+      {
+        termo: "Prazos dos organismos (art. 52, §§ 5º a 15)",
+        faz: "Sem os relatórios, o credenciamento é suspenso. O credenciamento vale 2 anos; a renovação é pedida nos 60 dias anteriores ao vencimento. Cobrança de valores abusivos leva ao descredenciamento. Cada pessoa ou casal só pode ser representado por um organismo. É proibido o contato direto do organismo com dirigentes de acolhimento ou com crianças aptas à adoção sem autorização judicial. A Autoridade Central Federal pode limitar ou suspender novos credenciamentos e pedir informações a qualquer tempo.",
+      },
+      {
+        termo: "Saída do País (art. 52, §§ 8º e 9º)",
+        faz: "A criança só sai do território nacional depois do trânsito em julgado da adoção. Então se expede alvará de viagem e passaporte, com idade, cor, sexo, sinais peculiares, foto recente e impressão digital do polegar direito.",
+      },
+      {
+        termo: "Repasse de recursos (art. 52-A)",
+        faz: "É proibido o repasse de dinheiro de organismo estrangeiro a organismo nacional ou a pessoa física. Eventuais repasses só vão para o Fundo dos Direitos da Criança, com deliberação do respectivo Conselho.",
+      },
+      {
+        termo: "Brasileiro que mora fora (art. 52-B)",
+        faz: "Se mora em país que ratificou a Convenção e a adoção seguiu a lei local e a alínea “c” do art. 17 da Convenção, ela é recebida automaticamente na volta ao Brasil. Sem cumprir a alínea “c”, ou se mora em país que não ratificou, é preciso homologar a sentença no STJ.",
+      },
+      {
+        termo: "Brasil como país de acolhida (arts. 52-C e 52-D)",
+        faz: "A Autoridade Central Estadual reconhece a decisão estrangeira e providencia o Certificado de Naturalização Provisório. Só recusa (ouvido o Ministério Público) se a adoção for manifestamente contrária à ordem pública ou ao interesse superior da criança; recusando, o MP age logo. Se o país de origem delega a decisão ao Brasil, ou não aderiu à Convenção, segue-se o rito da adoção nacional.",
+      },
+      {
+        parte: "17. Educação, cultura e lazer",
         termo: "Educação e trabalho",
         faz: "Dirigentes do ensino fundamental comunicam ao Conselho Tutelar maus-tratos, faltas reiteradas e evasão (esgotados os recursos da escola) e repetência elevada (art. 56). Instituições com recursos públicos atualizam as certidões de antecedentes dos colaboradores a cada 6 meses; escolas mantêm certidões mesmo sem verba pública (art. 59-A). Trabalho: proibido abaixo de 16 anos, salvo aprendiz a partir de 14 (CF, art. 7º, XXXIII); ao adolescente é vedado trabalho noturno (22h às 5h), perigoso, insalubre ou penoso.",
         pista: "O art. 60 do ECA ainda diz 14 anos, mas vale a Constituição.",
       },
       {
-        termo: "Apadrinhamento (art. 19-B)",
-        faz: "Criança ou adolescente acolhido ganha vínculos fora do abrigo: o padrinho convive e ajuda no desenvolvimento, inclusive com dinheiro. Pode ser pessoa maior de 18 anos fora do cadastro de adoção, ou pessoa jurídica.",
-        pista: "Apadrinhar não é adotar nem ter a guarda. A prioridade são os que têm pouca chance de voltar à família ou de ser adotados.",
+        termo: "Direito à educação (art. 53)",
+        faz: "Visa ao pleno desenvolvimento, ao preparo para a cidadania e à qualificação para o trabalho. Garante: I – igualdade de condições de acesso e permanência; II – respeito dos educadores; III – contestar critérios de avaliação e recorrer às instâncias escolares superiores; IV – organizar e participar de entidades estudantis; V – escola pública e gratuita perto de casa, com vaga no mesmo estabelecimento para irmãos da mesma etapa ou ciclo (Lei 13.845/2019). Os pais têm direito de conhecer o processo pedagógico e participar das propostas educacionais.",
+      },
+      {
+        termo: "Drogas na escola (art. 53-A)",
+        faz: "Lei 13.840/2019: escolas, clubes e agremiações recreativas devem ter medidas de conscientização, prevenção e enfrentamento ao uso ou dependência de drogas ilícitas.",
+      },
+      {
+        termo: "Deveres do Estado na educação (art. 54)",
+        faz: "I – ensino fundamental obrigatório e gratuito, inclusive para quem não teve acesso na idade própria; II – extensão progressiva da obrigatoriedade e gratuidade ao ensino médio; III – atendimento especializado à pessoa com deficiência, de preferência na rede regular; IV – creche e pré-escola de 0 a 5 anos; V – acesso aos níveis mais elevados de ensino, pesquisa e criação artística, segundo a capacidade de cada um; VI – ensino noturno regular para o adolescente trabalhador; VII – programas suplementares no fundamental (material didático, transporte, alimentação e saúde).",
+        pista: "§ 1º: o ensino obrigatório e gratuito é direito público subjetivo. § 2º: não oferecer, ou oferecer mal, gera responsabilidade da autoridade. § 3º: o poder público faz o recenseamento, a chamada e zela pela frequência.",
+      },
+      {
+        termo: "Educação nos tribunais",
+        faz: "STF (Tema 548, 2022): a educação básica tem eficácia plena; vaga em creche (0 a 3 anos) e pré-escola (4 e 5 anos) pode ser exigida individualmente na Justiça. STJ: não há dever de oferecer período integral a todos, e a reserva do possível exige prova da impossibilidade. STF (Tema 822): não existe direito ao ensino domiciliar (homeschooling) sem lei que o regule.",
+      },
+      {
+        termo: "Matrícula e comunicação (arts. 55 e 56)",
+        faz: "Pais ou responsável têm a obrigação de matricular os filhos na rede regular; deixar de prover a instrução primária sem justa causa pode ser abandono intelectual (CP, art. 246). Os dirigentes do ensino fundamental comunicam ao Conselho Tutelar: I – maus-tratos envolvendo alunos; II – faltas injustificadas reiteradas e evasão, esgotados os recursos da escola; III – elevados níveis de repetência; IV – negligência, abuso ou abandono (arts. 4º e 5º).",
+        pista: "O inciso IV é novo. A comunicação vai ao Conselho Tutelar.",
+      },
+      {
+        termo: "Cultura, esporte e lazer (arts. 57 a 59)",
+        faz: "Art. 57: o poder público estimula pesquisas e novas propostas de ensino para incluir crianças e adolescentes excluídos do fundamental obrigatório. Art. 58: no processo educacional, respeitam-se os valores culturais, morais, éticos, artísticos e históricos do contexto social, com liberdade de criação e acesso às fontes de cultura. Art. 59: os municípios, com apoio dos estados e da União, destinam recursos e espaços para cultura, esporte e lazer voltados à infância e à juventude.",
+      },
+      {
+        termo: "Certidões de antecedentes (art. 59-A)",
+        faz: "Lei 14.811/2024: instituições sociais, públicas ou privadas, que trabalham com crianças e recebem recursos públicos exigem e mantêm certidões de antecedentes criminais de todos os colaboradores, atualizadas a cada 6 meses. Escolas e similares, públicas ou privadas, mantêm fichas cadastrais e certidões atualizadas de todos os colaboradores, mesmo sem recurso público.",
+        pista: "O prazo de 6 meses está no caput (quem recebe verba pública). Para as escolas, a lei diz só “atualizadas”.",
+      },
+      {
+        parte: "18. Bullying e celular na escola",
+        termo: "Bullying (Lei 13.185/2015)",
+        faz: "Intimidação sistemática: violência física ou psicológica intencional e repetitiva, sem motivação evidente, de uma pessoa ou grupo contra outra(s), para intimidar ou agredir, causando dor e angústia, numa relação de desequilíbrio de poder. Exemplos: ataques físicos, insultos, comentários sistemáticos e apelidos pejorativos, ameaças por qualquer meio, grafites depreciativos, expressões preconceituosas, isolamento social consciente e premeditado e pilhérias (piadas para humilhar).",
+        pista: "Na rede mundial de computadores, chama-se cyberbullying. O bullying não se limita a crianças, mas é mais comum entre elas e é uma das causas de evasão escolar.",
+      },
+      {
+        termo: "Crime de bullying (CP, art. 146-A)",
+        faz: "Lei 14.811/2024: intimidar sistematicamente, sozinho ou em grupo, com violência física ou psicológica, de modo intencional e repetitivo, sem motivação evidente: pena de multa, se não for crime mais grave. Cyberbullying (rede de computadores, rede social, aplicativos, jogos on-line, qualquer ambiente digital ou transmissão em tempo real): reclusão de 2 a 4 anos e multa.",
+        pista: "Bullying comum: só multa. Cyberbullying: reclusão de 2 a 4 anos e multa.",
+      },
+      {
+        termo: "Celular na escola (Lei 15.100/2025)",
+        faz: "Vale para a educação básica (educação infantil, ensino fundamental e ensino médio), em escolas públicas e privadas, para proteger a saúde mental, física e psíquica. Proíbe o uso de aparelhos eletrônicos portáteis pessoais, como o celular, durante a aula, o recreio e os intervalos, em todas as etapas. Sala de aula é todo espaço onde há atividade pedagógica sob orientação de professores.",
+        pista: "Na sala de aula, o uso só é permitido para fins estritamente pedagógicos ou didáticos, com orientação dos professores.",
+      },
+      {
+        termo: "Exceções e saúde mental (Lei 15.100/2025)",
+        faz: "Exceções à proibição: estado de perigo, estado de necessidade e caso de força maior. Em qualquer local, o uso é sempre permitido para garantir acessibilidade, inclusão, condições de saúde do estudante e direitos fundamentais. As escolas devem criar formas de tratar o sofrimento psíquico e a saúde mental, fazer treinamentos periódicos e oferecer espaços de acolhimento e escuta.",
+        pista: "Nomofobia: medo irracional de ficar sem o celular ou outro aparelho; pode causar ansiedade, depressão, isolamento e problemas físicos.",
+      },
+      {
+        parte: "19. Profissionalização",
+        termo: "Idade para trabalhar",
+        faz: "CF, art. 7º, XXXIII: menor de 14 anos não trabalha de forma alguma; de 14 a 16 anos incompletos, só como aprendiz; de 16 a 18 anos incompletos, pode trabalhar, mas não em trabalho noturno, perigoso ou insalubre; a partir dos 18, qualquer trabalho. O art. 60 do ECA (“proibido trabalho a menores de 14 anos, salvo como aprendiz”) não foi atualizado. Art. 61: a proteção ao trabalho do adolescente é regulada por lei especial, sem prejuízo do ECA.",
+      },
+      {
+        termo: "Aprendizagem (arts. 62 a 66)",
+        faz: "Aprendizagem é a formação técnico-profissional dada conforme as diretrizes e bases da educação. Princípios (art. 63): acesso e frequência obrigatória ao ensino regular; atividade compatível com o desenvolvimento do adolescente; horário especial para as atividades. Art. 64: ao adolescente até 14 anos, bolsa de aprendizagem. Art. 65: ao aprendiz maior de 14 anos, direitos trabalhistas e previdenciários. Art. 66: ao adolescente com deficiência, trabalho protegido.",
+      },
+      {
+        termo: "Trabalho vedado (art. 67)",
+        faz: "Ao adolescente empregado, aprendiz, em regime familiar de trabalho, aluno de escola técnica ou assistido em entidade é vedado trabalho: I – noturno, entre 22h de um dia e 5h do dia seguinte; II – perigoso, insalubre ou penoso; III – em locais prejudiciais à formação e ao desenvolvimento físico, psíquico, moral e social; IV – em horários e locais que impeçam a frequência à escola.",
+        pista: "A proibição vale até no trabalho em regime familiar.",
+      },
+      {
+        termo: "Trabalho educativo (arts. 68 e 69)",
+        faz: "Programa social de entidade governamental ou não governamental sem fins lucrativos que capacita o adolescente para atividade regular remunerada. Trabalho educativo é a atividade em que as exigências pedagógicas do desenvolvimento pessoal e social prevalecem sobre o aspecto produtivo; receber remuneração ou participar da venda dos produtos não tira o caráter educativo. Art. 69: o adolescente tem direito à profissionalização e à proteção no trabalho, respeitada sua condição de pessoa em desenvolvimento e com capacitação adequada ao mercado.",
+        pista: "No trabalho educativo, o pedagógico vem antes do produtivo.",
+      },
+      {
+        parte: "20. Comparações e prazos",
+        termo: "Prazos para não confundir",
+        faz: "Prontuário: 18 anos. Reavaliação do acolhimento: no máximo a cada 3 meses. Acolhimento institucional: até 18 meses. Busca da família extensa na entrega: 90 dias, prorrogáveis por igual período. Criança não procurada após o acolhimento: cadastro em 30 dias. Acompanhamento após desistência da entrega: 180 dias. Guardiões propõem a adoção: 15 dias. Tutor por testamento pede controle judicial: 30 dias. Ação de adoção: 120 dias, prorrogáveis uma vez.",
+      },
+      {
+        termo: "Estágio e habilitação comparados",
+        faz: "Estágio no Brasil: até 90 dias, prorrogáveis por igual período. Estágio para quem mora fora: de 30 a 45 dias, prorrogável uma vez. Laudo de habilitação internacional: até 1 ano. Credenciamento de organismo: 2 anos, renovação pedida nos 60 dias anteriores. Relatório pós-adotivo: semestral, por no mínimo 2 anos. Inscrição no cadastro estadual e nacional: 48 horas.",
+      },
+      {
+        termo: "Ouvir ou consentir",
+        faz: "Criança: ouvida sempre que possível, por equipe interprofissional, e sua opinião é considerada. Maior de 12 anos: consente em audiência, tanto para família substituta (art. 28, § 2º) quanto para adoção (art. 45, § 2º). Adolescente na adoção internacional: consultado e preparado, com parecer da equipe.",
+      },
+      {
+        termo: "Guarda, tutela e adoção comparadas",
+        faz: "Guarda: provisória, regulariza situação de fato, revogável a qualquer tempo, não exige perda do poder familiar e não cabe a família estrangeira. Tutela: até 18 anos, exige perda ou suspensão prévia do poder familiar, inclui guarda e representação. Adoção: definitiva, irrevogável, extingue o vínculo biológico e é a única forma de família substituta estrangeira.",
       },
     ],
     cuidado:
-      "Material antigo não traz a natureza no art. 4º (Lei 15.512/2026) nem o abandono afetivo como ilícito no art. 5º (Lei 15.240/2025). Na prova, siga a redação atual.",
+      "Material antigo não traz a natureza no art. 4º (Lei 15.512/2026) nem o abandono afetivo como ilícito no art. 5º (Lei 15.240/2025). Na prova, siga a redação atual. Outras pegadinhas: o dia em que faz 12 anos já é adolescência; o critério é etário, não psicológico; a interpretação do ECA tem 4 critérios, a LINDB só 2; comunicação de maus-tratos vai ao Conselho Tutelar; quem aplica as medidas do art. 18-B é o Conselho Tutelar; acolhimento é reavaliado a cada 3 meses e dura até 18 meses; pobreza não tira o poder familiar; visitas ao pai ou à mãe presos independem de autorização judicial; ascendentes e irmãos não adotam; adoção por procuração é proibida, mas a póstuma é possível; guarda de fato não dispensa o estágio; a criança da adoção internacional só sai do País após o trânsito em julgado; família substituta estrangeira só por adoção; bullying é punido com multa, e o cyberbullying com reclusão de 2 a 4 anos.",
   },
   questoes: [
     {
@@ -420,7 +852,7 @@ export const AULA: AulaEscrita = {
       explicacaoErradas:
         "O direito de conhecer a origem biológica não depende de os pais “autorizarem por escrito”: o adotado o tem após os 18 anos. O menor de 18 anos pode ter acesso a seu pedido, com orientação, e não “nunca tem acesso”. A família brasileira vem antes, ao contrário de “tem preferência sobre a adoção por família brasileira”. A adoção internacional exige as Autoridades Centrais, não as “dispensa”.",
       pegadinha: "Achar que o estrangeiro e o brasileiro no exterior estão no mesmo nível.",
-      conhecimento: "Adoção internacional é a de pretendente com residência habitual em país-parte da Convenção de Haia de 1993.",
+      conhecimento: "Adoção internacional é a de pretendente com residência habitual em país-parte da Convenção de 1993 sobre adoção internacional.",
     },
     {
       topico: "Educação e trabalho",
