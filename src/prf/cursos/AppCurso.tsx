@@ -44,6 +44,12 @@ const CURSOS_SO_AULAS: Partial<Record<CursoId, CursoSoAulas>> = {
     aulas: () => import("./completo/prf-policial/grupos"),
     completo: () => import("./completo/prf-policial"),
   },
+  "prf-policial-2": {
+    curto: "PRF Policial 2",
+    brasao: prfBrasao,
+    brasaoAlt: "Brasão da Polícia Rodoviária Federal",
+    aulas: () => import("./dados/prf-policial-2"),
+  },
   "pf-agente": {
     curto: "PF Agente",
     brasao: pfBrasao,

@@ -22,12 +22,13 @@ import { Emoji, TextoEmoji } from "../icones/Emoji";
  * carregar o cronômetro. As aulas do curso só baixam quando o cartão aparece.
  */
 
-type CursoCronograma = "prf-policial" | "pf-agente" | "pmpr" | "banco-brasil";
-const CURSOS: CursoCronograma[] = ["prf-policial", "pf-agente", "pmpr", "banco-brasil"];
+type CursoCronograma = "prf-policial" | "prf-policial-2" | "pf-agente" | "pmpr" | "banco-brasil";
+const CURSOS: CursoCronograma[] = ["prf-policial", "prf-policial-2", "pf-agente", "pmpr", "banco-brasil"];
 const temCronograma = (c: CursoEstudo | undefined): c is CursoCronograma => CURSOS.includes(c as CursoCronograma);
 
 const AULAS: Record<CursoCronograma, () => Promise<{ GRUPOS: GrupoCurso[] }>> = {
   "prf-policial": () => import("../prf/cursos/completo/prf-policial/grupos"),
+  "prf-policial-2": () => import("../prf/cursos/dados/prf-policial-2"),
   "pf-agente": () => import("../prf/cursos/dados/pf-agente"),
   pmpr: () => import("../prf/cursos/dados/pmpr"),
   "banco-brasil": () => import("../prf/cursos/dados/banco-brasil"),
@@ -36,6 +37,7 @@ const AULAS: Record<CursoCronograma, () => Promise<{ GRUPOS: GrupoCurso[] }>> = 
 /** Botões que cada curso abre a partir daqui (o caderno fica dentro do curso). */
 const DESTINOS: Record<CursoCronograma, Destino[]> = {
   "prf-policial": ["aula", "questoes", "erros", "simulado", "resumos", "mapas", "redacao"],
+  "prf-policial-2": ["aula"],
   "pf-agente": ["aula"],
   pmpr: ["aula"],
   "banco-brasil": ["aula"],

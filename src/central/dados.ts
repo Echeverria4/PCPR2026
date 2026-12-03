@@ -12,7 +12,7 @@ import { NUMERO_AULA_POL } from "./numerosAulaPol";
  * (prf/aulas/estudo.ts): ele liga um relógio e fecha o dia ao carregar, e isso é só de quem abre o curso.
  */
 
-export type CursoEstudo = "prf-policial" | "prf-adm" | "pf-agente" | "pmpr" | "banco-brasil";
+export type CursoEstudo = "prf-policial" | "prf-policial-2" | "prf-adm" | "pf-agente" | "pmpr" | "banco-brasil";
 
 export interface InfoCurso {
   id: CursoEstudo;
@@ -42,6 +42,7 @@ const novo = (id: CursoEstudo, curto: string, em: string, banco: boolean): InfoC
 
 export const CURSOS_ESTUDO: InfoCurso[] = [
   novo("prf-policial", "PRF Policial", "na PRF Policial", true),
+  novo("prf-policial-2", "PRF Policial 2", "na PRF Policial 2", false),
   {
     id: "prf-adm",
     curto: "PRF ADM",

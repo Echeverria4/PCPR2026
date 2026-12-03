@@ -28,6 +28,7 @@ export const BRASOES: Partial<Record<CursoId, string>> = {
   pcpr2026: pcprBrasao,
   "prf-adm": prfBrasao,
   "prf-policial": prfBrasao,
+  "prf-policial-2": prfBrasao,
   "pf-agente": pfBrasao,
   "detran-pr": paranaBrasao,
   pmpr: pmprBrasao,
@@ -50,6 +51,7 @@ const FUSO = "America/Sao_Paulo";
  */
 const BRASAO_CURSO: Partial<Record<CursoId, string>> = {
   "prf-policial": prfBrasao,
+  "prf-policial-2": prfBrasao,
   "pf-agente": pfBrasao,
   "detran-pr": paranaBrasao,
   pmpr: pmprBrasao,

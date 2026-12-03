@@ -419,5 +419,121 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
     "videos": 1376,
     "pdfs": 548,
     "blocos": 1422
+  },
+  "prf-policial-2": {
+    "materias": [
+      {
+        "nome": "Nivelamento (comece por aqui)",
+        "cor": "#A8B3C2",
+        "videos": 12,
+        "pdfs": 8
+      },
+      {
+        "nome": "Português",
+        "cor": "#E8A825",
+        "videos": 52,
+        "pdfs": 16
+      },
+      {
+        "nome": "Raciocínio Lógico-Matemático",
+        "cor": "#4FE37C",
+        "videos": 65,
+        "pdfs": 22
+      },
+      {
+        "nome": "Informática",
+        "cor": "#4FA3E3",
+        "videos": 27,
+        "pdfs": 13
+      },
+      {
+        "nome": "Física",
+        "cor": "#9BE34F",
+        "videos": 17,
+        "pdfs": 1
+      },
+      {
+        "nome": "Ética e Cidadania",
+        "cor": "#B14FE3",
+        "videos": 6,
+        "pdfs": 4
+      },
+      {
+        "nome": "Geopolítica",
+        "cor": "#4FC3A1",
+        "videos": 3,
+        "pdfs": 1
+      },
+      {
+        "nome": "Espanhol",
+        "cor": "#F2C14E",
+        "videos": 2,
+        "pdfs": 1
+      },
+      {
+        "nome": "Direito Administrativo e Carreira de PRF",
+        "cor": "#4F7CE3",
+        "videos": 27,
+        "pdfs": 9
+      },
+      {
+        "nome": "Direito Constitucional",
+        "cor": "#8a6a1f",
+        "videos": 32,
+        "pdfs": 12
+      },
+      {
+        "nome": "Direito Penal · Parte Geral",
+        "cor": "#E35B5B",
+        "videos": 9,
+        "pdfs": 3
+      },
+      {
+        "nome": "Direito Penal · Parte Especial",
+        "cor": "#E35B5B",
+        "videos": 54,
+        "pdfs": 13
+      },
+      {
+        "nome": "Direito Processual Penal",
+        "cor": "#E3924F",
+        "videos": 18,
+        "pdfs": 8
+      },
+      {
+        "nome": "Legislação Especial e Trânsito (CTB)",
+        "cor": "#D9708F",
+        "videos": 29,
+        "pdfs": 9
+      },
+      {
+        "nome": "Direitos Humanos",
+        "cor": "#7CC8E8",
+        "videos": 8,
+        "pdfs": 4
+      },
+      {
+        "nome": "Prova Discursiva",
+        "cor": "#C9A0F0",
+        "videos": 11,
+        "pdfs": 2
+      },
+      {
+        "nome": "Cadernos de lei",
+        "cor": "#A8B3C2",
+        "videos": 0,
+        "pdfs": 32
+      },
+      {
+        "nome": "Edital e material de apoio",
+        "cor": "#A8B3C2",
+        "videos": 0,
+        "pdfs": 6
+      }
+    ],
+    "aulas": 141,
+    "videos": 372,
+    "pdfs": 164,
+    "blocos": 417
   }
 };

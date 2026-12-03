@@ -1,5 +1,5 @@
 /** Cursos da central de estudos. Cada concurso tem banco, progresso e simulados próprios. */
-export type CursoId = "pcpr2026" | "prf-adm" | "prf-policial" | "pf-agente" | "detran-pr" | "pmpr" | "banco-brasil";
+export type CursoId = "pcpr2026" | "prf-adm" | "prf-policial" | "prf-policial-2" | "pf-agente" | "detran-pr" | "pmpr" | "banco-brasil";
 
 export interface Curso {
   id: CursoId;
@@ -37,6 +37,14 @@ export const CURSOS: Curso[] = [
     sigla: "PRF",
     nome: "PRF — Policial Rodoviário Federal",
     orgao: "Polícia Rodoviária Federal · nível superior",
+    disponivel: true,
+  },
+  // Curso mais novo da PRF (Drive, 28/11/26): só aulas, PDFs, Semana e Cronograma.
+  {
+    id: "prf-policial-2",
+    sigla: "PRF",
+    nome: "PRF — Policial Rodoviário Federal (curso 2)",
+    orgao: "Polícia Rodoviária Federal · nível superior · curso atualizado (nov/2026)",
     disponivel: true,
   },
   {
