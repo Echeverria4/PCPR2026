@@ -443,8 +443,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Informática",
         "cor": "#4FA3E3",
-        "videos": 27,
-        "pdfs": 13
+        "videos": 38,
+        "pdfs": 14
       },
       {
         "nome": "Física",
@@ -455,7 +455,7 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Ética e Cidadania",
         "cor": "#B14FE3",
-        "videos": 6,
+        "videos": 8,
         "pdfs": 4
       },
       {
@@ -473,8 +473,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Direito Administrativo e Carreira de PRF",
         "cor": "#4F7CE3",
-        "videos": 27,
-        "pdfs": 9
+        "videos": 32,
+        "pdfs": 12
       },
       {
         "nome": "Direito Constitucional",
@@ -485,26 +485,26 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Direito Penal · Parte Geral",
         "cor": "#E35B5B",
-        "videos": 9,
-        "pdfs": 3
+        "videos": 42,
+        "pdfs": 7
       },
       {
         "nome": "Direito Penal · Parte Especial",
         "cor": "#E35B5B",
-        "videos": 54,
-        "pdfs": 13
+        "videos": 57,
+        "pdfs": 14
       },
       {
         "nome": "Direito Processual Penal",
         "cor": "#E3924F",
-        "videos": 18,
-        "pdfs": 8
+        "videos": 36,
+        "pdfs": 12
       },
       {
         "nome": "Legislação Especial e Trânsito (CTB)",
         "cor": "#D9708F",
-        "videos": 29,
-        "pdfs": 9
+        "videos": 37,
+        "pdfs": 12
       },
       {
         "nome": "Direitos Humanos",
@@ -522,7 +522,7 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
         "nome": "Cadernos de lei",
         "cor": "#A8B3C2",
         "videos": 0,
-        "pdfs": 32
+        "pdfs": 39
       },
       {
         "nome": "Edital e material de apoio",
@@ -531,9 +531,9 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
         "pdfs": 6
       }
     ],
-    "aulas": 141,
-    "videos": 372,
-    "pdfs": 164,
-    "blocos": 417
+    "aulas": 158,
+    "videos": 452,
+    "pdfs": 187,
+    "blocos": 501
   }
 };
