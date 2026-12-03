@@ -4,65 +4,379 @@ export const AULA: AulaEscrita = {
   aula: "eca-02",
   resumo: {
     ideia:
-      "A segunda parte do ECA trata de prevenir violações (diversões, produtos, hospedagem e viagens), organizar a política de atendimento, proteger quem está em risco e responder ao ato infracional. Criança que pratica ato infracional recebe medida de proteção; adolescente recebe medida socioeducativa, sempre com devido processo. O Conselho Tutelar é o órgão municipal que zela por esses direitos no dia a dia.",
+      "A segunda parte do ECA trata de prevenir violações (diversões, produtos, hospedagem e viagens), organizar a política de atendimento, proteger quem está em risco e responder ao ato infracional. Criança que pratica ato infracional recebe medida de proteção; adolescente recebe medida socioeducativa, sempre com devido processo. O Conselho Tutelar é o órgão municipal que zela por esses direitos no dia a dia. São 23 blocos: prevenção geral; diversões, espetáculos e publicações; produtos e hospedagem; viagem dentro do Brasil; viagem ao exterior; política de atendimento; entidades de atendimento; entidades de acolhimento; entidades de internação e fiscalização; medidas de proteção; acolhimento, plano individual e registro civil; ato infracional; direitos e garantias do adolescente; medidas socioeducativas: regras gerais; medidas em meio aberto; semiliberdade; internação: hipóteses e prazos; direitos do adolescente internado; remissão; medidas aos pais ou responsável; Conselho Tutelar: estrutura e escolha; Conselho Tutelar: atribuições, competência e impedimentos; comparações e prazos.",
     itens: [
       {
+        parte: "1. Prevenção geral",
+        termo: "Dever de prevenir (art. 70)",
+        faz: "É dever de todos prevenir ameaça ou violação dos direitos da criança e do adolescente. É um dever específico de proteção, por causa da condição de pessoa em desenvolvimento.",
+      },
+      {
+        termo: "Ações contra a violência (art. 70-A)",
+        faz: "União, estados, DF e municípios atuam de forma articulada para coibir castigo físico e tratamento cruel ou degradante e difundir formas não violentas de educar. Ações principais: campanhas educativas permanentes; integração com órgãos de segurança pública, Judiciário, Ministério Público, Defensoria, Conselho Tutelar, Conselhos de Direitos e entidades não governamentais; formação continuada de profissionais de saúde, educação e assistência social; resolução pacífica de conflitos; ações desde o pré-natal e com os pais; espaços intersetoriais para famílias em situação de violência; estudos e estatísticas nacionais; respeito à dignidade; campanhas para escolas, entidades esportivas, unidades de saúde, conselhos tutelares e sociedade, com divulgação dos canais de denúncia; convênios e parcerias; capacitação permanente das Polícias Civil e Militar, da Guarda Municipal, do Corpo de Bombeiros, das escolas e dos Conselhos Tutelares; programas de parentalidade positiva e educação sem castigos físicos; conteúdo sobre violência doméstica nos currículos de todos os níveis.",
+        pista: "A Lei 15.280/2025 incluiu expressamente os “órgãos de segurança pública” na integração (inciso II) e ampliou o público das campanhas (inciso IX). Os incisos raramente caem um por um: guarde a ideia de atuação articulada.",
+      },
+      {
+        termo: "Criança com deficiência (art. 70-A, parágrafo único)",
+        faz: "Famílias com crianças e adolescentes com deficiência têm prioridade de atendimento nas ações e políticas de prevenção e proteção.",
+        pista: "Motivo: dupla vulnerabilidade (por ser criança e por ter deficiência). É prioridade dentro da prioridade absoluta.",
+      },
+      {
+        termo: "Pessoas capacitadas (art. 70-B)",
+        faz: "Entidades públicas e privadas de saúde, educação, cultura, lazer, esporte e outras devem ter em seus quadros pessoas capacitadas a reconhecer e comunicar ao Conselho Tutelar suspeitas ou casos de crimes contra criança e adolescente. Quem cuida, assiste ou guarda crianças por cargo, função, ofício, ministério, profissão ou ocupação também responde pela comunicação; o retardamento ou a omissão injustificados, culposos ou dolosos, são punidos.",
+        pista: "A Lei 14.344/2022 incluiu expressamente as entidades de saúde e educação. Exemplo: diretor de escola que sabe de maus-tratos e nada faz.",
+      },
+      {
+        termo: "Dever de qualquer pessoa (Lei 14.344/2022)",
+        faz: "Art. 23: qualquer pessoa que saiba ou presencie violência doméstica e familiar contra criança ou adolescente, em local público ou privado, comunica imediatamente ao serviço de denúncias, ao Disque 100, ao Conselho Tutelar ou à autoridade policial. Art. 26: deixar de comunicar violência, tratamento cruel ou degradante, formas violentas de educação ou abandono de incapaz é crime, com detenção de 6 meses a 3 anos; aumenta de metade se resulta lesão grave e triplica se resulta morte; em dobro se praticado por ascendente, parente consanguíneo até o 3º grau, responsável, tutor, guardião, padrasto ou madrasta.",
+        pista: "Essa lei é mais ampla que o ECA: obriga qualquer pessoa, e a pena é bem maior que a da omissão de socorro do Código Penal.",
+      },
+      {
+        termo: "Direitos da prevenção (arts. 71 a 73)",
+        faz: "Criança e adolescente têm direito a informação, cultura, lazer, esportes, diversões, espetáculos e produtos e serviços que respeitem sua condição de pessoa em desenvolvimento. As regras de prevenção geral convivem com as de prevenção especial e com outras que decorrem dos princípios do ECA. Descumprir normas de prevenção gera responsabilidade da pessoa física ou jurídica.",
+        pista: "Respondem tanto pessoas físicas quanto jurídicas.",
+      },
+      {
+        parte: "2. Diversões, espetáculos e publicações",
         termo: "Diversões e produtos",
         faz: "Menores de 10 anos só entram em espetáculos acompanhados dos pais ou responsável (art. 75). Publicações impróprias vão em embalagem lacrada. É proibido vender a criança ou adolescente armas, munições, explosivos, bebidas alcoólicas, produtos que causem dependência, fogos (salvo os de potencial mínimo), publicações impróprias e bilhetes lotéricos (art. 81).",
+        pista: "Os 10 anos são para entrar e permanecer no local: “menores de 10” quer dizer até 9 anos.",
+      },
+      {
+        termo: "Classificação de espetáculos (arts. 74 e 75)",
+        faz: "O poder público, pelo órgão competente, regula diversões e espetáculos: natureza, faixas etárias não recomendadas, locais e horários inadequados. Os responsáveis afixam, na entrada, em lugar visível, a natureza do espetáculo e a faixa etária do certificado de classificação. Toda criança ou adolescente tem acesso aos espetáculos classificados como adequados à sua faixa etária.",
+      },
+      {
+        termo: "Rádio, TV e vídeo (arts. 76 e 77)",
+        faz: "No horário recomendado ao público infantojuvenil, rádio e TV só exibem programas com finalidade educativa, artística, cultural e informativa. Nenhum espetáculo é apresentado ou anunciado sem aviso de sua classificação. Quem vende ou aluga vídeos cuida para não vender ou alugar em desacordo com a classificação; a embalagem informa a natureza da obra e a faixa etária.",
+      },
+      {
+        termo: "Revistas e publicações (arts. 78 e 79)",
+        faz: "Material impróprio é vendido em embalagem lacrada, com advertência do conteúdo; capas com mensagens pornográficas ou obscenas vão em embalagem opaca. Publicações destinadas ao público infantojuvenil não podem ter ilustrações, fotos, legendas, crônicas ou anúncios de bebidas alcoólicas, tabaco, armas e munições, e respeitam os valores éticos e sociais da pessoa e da família.",
+        pista: "STJ: o dever do art. 78 alcança também transportadores e distribuidores das revistas.",
+      },
+      {
+        termo: "Jogos e apostas (art. 80)",
+        faz: "Responsáveis por bilhar, sinuca ou similar, ou por casas de jogos (as que fazem apostas, ainda que eventualmente), não permitem entrada nem permanência de crianças e adolescentes e afixam aviso ao público.",
+        pista: "A proibição é absoluta: nem acompanhado dos pais pode entrar.",
+      },
+      {
+        parte: "3. Produtos e hospedagem",
+        termo: "Venda proibida (art. 81)",
+        faz: "É proibido vender à criança ou ao adolescente: I – armas, munições e explosivos; II – bebidas alcoólicas; III – produtos que possam causar dependência física ou psíquica, ainda que por uso indevido; IV – fogos de estampido e de artifício, exceto os de potencial tão reduzido que não causem dano físico; V – revistas e publicações impróprias (art. 78); VI – bilhetes lotéricos e equivalentes.",
+        pista: "Crimes ligados: armas (art. 242 do ECA e Estatuto do Desarmamento); bebida e produtos que causam dependência (art. 243, que inclui a bebida desde a Lei 13.106/2015; antes era só contravenção); fogos (art. 244).",
       },
       {
         termo: "Hospedagem",
         faz: "Proibida em hotel, motel, pensão ou similar, salvo se autorizada ou acompanhada pelos pais ou responsável (art. 82).",
+        pista: "Regra: proibida. Exceção: com os pais ou responsável, ou com autorização deles. Não precisa de autorização do juiz.",
       },
       {
+        parte: "4. Viagem dentro do Brasil",
         termo: "Viagem no Brasil (art. 83)",
         faz: "Menor de 16 anos não viaja para fora da comarca onde mora sem os pais ou responsável e sem autorização judicial. Dispensa: comarca contígua na mesma UF ou mesma região metropolitana; companhia de ascendente ou colateral maior até o 3º grau, com parentesco comprovado; companhia de pessoa maior autorizada expressamente pelo pai, pela mãe ou pelo responsável. O juiz pode dar autorização válida por 2 anos.",
-        pista: "Tio é colateral de 3º grau; primo é de 4º grau e não entra.",
+        pista: "Tio é colateral de 3º grau; primo é de 4º grau e não entra. Cidade vizinha de outro estado (divisa) não entra na dispensa; na região metropolitana, as cidades nem precisam ser vizinhas.",
       },
       {
+        termo: "Quem pode viajar livre no Brasil",
+        faz: "Adolescente de 16 ou 17 anos viaja por todo o território nacional sem os pais e sem autorização judicial: a regra do art. 83 só alcança menores de 16 anos. A autorização judicial de 2 anos é dada a pedido dos pais ou responsável.",
+        pista: "Para viagem no Brasil, a autorização dada pelo pai ou pela mãe à pessoa maior não exige firma reconhecida no ECA; a firma reconhecida aparece só no art. 84, para o exterior.",
+      },
+      {
+        parte: "5. Viagem ao exterior",
         termo: "Viagem ao exterior (arts. 84 e 85)",
         faz: "Vale para qualquer idade até 18 anos. Sem autorização judicial só com ambos os pais (ou responsável) ou com um deles, autorizado pelo outro em documento com firma reconhecida. Com estrangeiro residente no exterior: sempre autorização judicial.",
+        pista: "No exterior, até o adolescente de 17 anos precisa seguir a regra. Se um dos pais nega a autorização, o outro pede ao juiz da Infância e da Juventude que supra a falta.",
       },
       {
+        termo: "Estrangeiro residente fora (art. 85)",
+        faz: "Sem prévia e expressa autorização judicial, nenhuma criança ou adolescente nascido no Brasil sai do País em companhia de estrangeiro residente ou domiciliado no exterior. Nesse caso, nem a autorização dos dois pais dispensa o juiz.",
+        pista: "Quadro rápido do exterior: com os dois pais, livre; com um dos pais, precisa do “sim” do outro com firma reconhecida; sozinho ou com terceiro, autorização judicial; com estrangeiro que mora fora, autorização judicial sempre.",
+      },
+      {
+        parte: "6. Política de atendimento",
         termo: "Política de atendimento e entidades",
         faz: "Ações articuladas da União, dos estados, do DF e dos municípios, com municipalização do atendimento. Entidades inscrevem programas no Conselho Municipal dos Direitos (CMDCA), que reavalia a cada 2 anos; o registro vale no máximo 4 anos. O dirigente de acolhimento institucional é equiparado ao guardião. Entidade governamental pode ter dirigentes afastados; a não governamental pode perder verbas ou ter o registro cassado.",
+        pista: "Conceito do art. 86: conjunto articulado de ações governamentais e não governamentais. Só “ações governamentais” está errado.",
       },
       {
+        termo: "Linhas de ação (art. 87)",
+        faz: "São os campos onde o poder público atua: I – políticas sociais básicas; II – serviços, programas, projetos e benefícios de assistência social que garantam proteção social e previnam ou reduzam violações de direitos; III – serviços especiais de prevenção e atendimento médico e psicossocial às vítimas de negligência, maus-tratos, exploração, abuso, crueldade e opressão e às crianças cujos pais ou responsáveis sejam vítimas de grave violência ou estejam presos em regime fechado; IV – serviço de identificação e localização de pais, responsável, crianças e adolescentes desaparecidos; V – proteção jurídico-social por entidades de defesa dos direitos; VI – políticas para prevenir ou abreviar o afastamento do convívio familiar; VII – campanhas de estímulo ao acolhimento sob guarda e à adoção, especialmente inter-racial, de crianças maiores ou adolescentes, com necessidades específicas de saúde ou deficiência e de grupos de irmãos.",
+        pista: "O inciso III ganhou os filhos de pais vítimas de grave violência ou presos em regime fechado (Lei 14.987/2024). A Lei 12.127/2009 criou o Cadastro Nacional de Crianças e Adolescentes Desaparecidos, ligado ao inciso IV.",
+      },
+      {
+        termo: "Diretrizes (art. 88)",
+        faz: "São o plano para pôr as linhas de ação em prática: I – municipalização do atendimento; II – conselhos municipais, estaduais e nacional dos direitos, deliberativos e controladores, com participação popular paritária; III – programas específicos, com descentralização político-administrativa; IV – fundos nacional, estaduais e municipais ligados aos conselhos dos direitos; V – integração de Judiciário, Ministério Público, Defensoria, Segurança Pública e Assistência Social, de preferência no mesmo local, para agilizar o atendimento inicial ao adolescente acusado de ato infracional; VI – integração de Judiciário, Ministério Público, Defensoria, Conselho Tutelar e assistência social para agilizar o atendimento de quem está em acolhimento; VII – mobilização da opinião pública; VIII – formação continuada de quem trabalha com primeira infância; IX – formação profissional que favoreça a intersetorialidade; X – pesquisas sobre desenvolvimento infantil e prevenção da violência.",
+        pista: "Linhas de ação são “onde” atuar; diretrizes são “como” organizar. Criar conselhos dos direitos e manter fundos são diretrizes, não linhas de ação.",
+      },
+      {
+        termo: "Municipalização",
+        faz: "É diretriz da política de atendimento: as ações são descentralizadas e o foco é o município, que está mais perto da comunidade e conhece melhor suas necessidades.",
+      },
+      {
+        termo: "Conselhos dos direitos (art. 89)",
+        faz: "Ser membro do conselho nacional, estadual ou municipal dos direitos da criança e do adolescente é função de interesse público relevante e NÃO é remunerada.",
+        pista: "Não confundir: o conselheiro tutelar é remunerado (art. 134). Conselho dos direitos (CMDCA) formula e controla a política; Conselho Tutelar atende os casos.",
+      },
+      {
+        parte: "7. Entidades de atendimento",
+        termo: "Regimes das entidades (art. 90)",
+        faz: "As entidades mantêm suas unidades e planejam e executam programas em regime de: I – orientação e apoio sociofamiliar; II – apoio socioeducativo em meio aberto; III – colocação familiar; IV – acolhimento institucional; V – prestação de serviços à comunidade; VI – liberdade assistida; VII – semiliberdade; VIII – internação.",
+        pista: "Proteção: orientação e apoio sociofamiliar, colocação familiar e acolhimento institucional. Medida socioeducativa: apoio em meio aberto, serviços à comunidade, liberdade assistida, semiliberdade e internação.",
+      },
+      {
+        termo: "Inscrição dos programas (art. 90, §§ 1º a 3º)",
+        faz: "Entidades governamentais e não governamentais inscrevem seus programas no Conselho Municipal dos Direitos da Criança e do Adolescente, que registra e comunica ao Conselho Tutelar e ao juiz. Os recursos vêm dos orçamentos da educação, saúde e assistência social, entre outros, com prioridade absoluta. O CMDCA reavalia os programas no máximo a cada 2 anos; critérios para renovar: respeito às regras do ECA e às resoluções dos conselhos; qualidade e eficiência atestadas pelo Conselho Tutelar, pelo Ministério Público e pela Justiça da Infância; no acolhimento, os índices de sucesso na reintegração familiar ou na adaptação à família substituta.",
+        pista: "A inscrição é no CMDCA, não no Conselho Tutelar.",
+      },
+      {
+        termo: "Registro da entidade não governamental (art. 91)",
+        faz: "A entidade não governamental só funciona depois de registrada no CMDCA, que comunica o registro ao Conselho Tutelar e ao juiz. O registro é negado se a entidade: não tem instalações adequadas (habitabilidade, higiene, salubridade e segurança); não tem plano de trabalho compatível com o ECA; está irregularmente constituída; tem pessoas inidôneas em seus quadros; não cumpre as resoluções dos conselhos de direitos. O registro vale no máximo 4 anos.",
+        pista: "Programas: reavaliação a cada 2 anos. Registro: validade máxima de 4 anos.",
+      },
+      {
+        parte: "8. Entidades de acolhimento",
+        termo: "Princípios do acolhimento (art. 92)",
+        faz: "Entidades de acolhimento familiar ou institucional seguem: I – preservar vínculos familiares e promover a reintegração; II – família substituta só quando esgotada a família natural ou extensa; III – atendimento personalizado e em pequenos grupos; IV – atividades em coeducação; V – não separar grupos de irmãos; VI – evitar transferências para outras entidades; VII – participação na vida da comunidade; VIII – preparação gradual para o desligamento; IX – participação de pessoas da comunidade no processo educativo.",
+      },
+      {
+        termo: "Dirigente e relatórios (art. 92, §§ 1º a 7º)",
+        faz: "O dirigente de acolhimento institucional é equiparado ao guardião para todos os efeitos: a guarda vem do cargo, não de decisão judicial. Os dirigentes enviam ao juiz, no máximo a cada 6 meses, relatório sobre cada acolhido e sua família. Salvo ordem judicial em contrário, a entidade estimula o contato com pais e parentes. Só recebe recursos públicos se cumprir os princípios do ECA. Descumprir o ECA leva à destituição do dirigente, sem prejuízo da responsabilidade administrativa, civil e criminal. Criança de 0 a 3 anos em acolhimento institucional recebe atenção especial: educadores de referência estáveis, rotinas próprias e necessidades básicas, inclusive afeto, como prioridade.",
+        pista: "O texto do art. 92, § 2º, ainda diz 6 meses; mas a reavaliação de quem está acolhido (art. 19, § 1º) passou a ser a cada 3 meses (Lei 13.509/2017), e parte da doutrina defende relatório também a cada 3 meses.",
+      },
+      {
+        termo: "Acolhimento de urgência (art. 93)",
+        faz: "Em caráter excepcional e de urgência, a entidade pode acolher sem ordem prévia da autoridade, comunicando o fato em até 24 horas ao juiz da Infância e da Juventude, sob pena de responsabilidade. O juiz, ouvido o Ministério Público, promove a reintegração familiar imediata ou, se não for possível, o encaminhamento a acolhimento familiar, institucional ou família substituta.",
+        pista: "Regra: acolhimento por ordem judicial. Exceção: urgência, com aviso ao juiz em 24 horas.",
+      },
+      {
+        parte: "9. Entidades de internação e fiscalização",
+        termo: "Obrigações da entidade de internação (art. 94)",
+        faz: "Entre outras: respeitar os direitos do adolescente; não restringir direito que a decisão de internação não restringiu; atendimento personalizado, em pequenas unidades e grupos reduzidos; preservar a identidade e tratar com dignidade; buscar restabelecer vínculos familiares e avisar o juiz quando isso for inviável; instalações adequadas e objetos de higiene; vestuário e alimentação suficientes; cuidados médicos, psicológicos, odontológicos e farmacêuticos; escolarização e profissionalização; cultura, esporte e lazer; assistência religiosa a quem quiser; estudo social e pessoal de cada caso; reavaliar cada caso no máximo a cada 6 meses, informando a autoridade; informar o adolescente sobre seu processo; comunicar doenças infectocontagiosas; dar comprovante dos pertences guardados; apoiar egressos; providenciar documentos; manter arquivo de anotações de cada atendimento.",
+        pista: "Essas obrigações valem, no que couber, para o acolhimento institucional e familiar. As entidades usam de preferência os recursos da comunidade.",
+      },
+      {
+        termo: "Maus-tratos nas entidades (art. 94-A)",
+        faz: "Entidades públicas ou privadas que abriguem ou recebam crianças e adolescentes, ainda que temporariamente, devem ter profissionais capacitados a reconhecer e comunicar ao Conselho Tutelar suspeitas ou casos de maus-tratos.",
+      },
+      {
+        termo: "Fiscalização e contas (arts. 95 e 96)",
+        faz: "As entidades governamentais e não governamentais são fiscalizadas pelo Judiciário, pelo Ministério Público e pelos Conselhos Tutelares; a doutrina inclui também a Defensoria Pública. Planos de aplicação e prestações de contas vão ao estado ou ao município, conforme a origem do dinheiro.",
+      },
+      {
+        termo: "Punições às entidades (art. 97)",
+        faz: "Se descumprirem o art. 94, sem prejuízo da responsabilidade civil e criminal dos dirigentes. Governamentais: advertência; afastamento provisório dos dirigentes; afastamento definitivo dos dirigentes; fechamento de unidade ou interdição de programa. Não governamentais: advertência; suspensão total ou parcial do repasse de verbas públicas; interdição de unidades ou suspensão de programa; cassação do registro. Infrações reiteradas vão ao Ministério Público ou ao juiz, e podem levar à suspensão das atividades ou à dissolução da entidade. Pessoas jurídicas de direito público e organizações não governamentais respondem pelos danos que seus agentes causarem.",
+        pista: "Afastar dirigente é só na governamental; cortar verba e cassar registro é só na não governamental. Advertência vale para as duas.",
+      },
+      {
+        parte: "10. Medidas de proteção",
         termo: "Medidas de proteção",
         faz: "Cabem quando o direito é ameaçado ou violado pela sociedade ou pelo Estado, pelos pais ou pela própria conduta da criança ou do adolescente (art. 98). Podem ser isoladas ou cumuladas e trocadas a qualquer tempo. Acolhimento institucional e familiar são provisórios, excepcionais e não privam de liberdade.",
+        pista: "As três causas do art. 98: ação ou omissão da sociedade ou do Estado; falta, omissão ou abuso dos pais ou responsável; a própria conduta. Na escolha, pesam as necessidades pedagógicas e se prefere o que fortalece os vínculos familiares e comunitários (art. 100).",
       },
       {
+        termo: "Princípios das medidas (art. 100, parágrafo único)",
+        faz: "I – criança e adolescente são sujeitos de direitos; II – proteção integral e prioritária; III – responsabilidade primária e solidária das 3 esferas de governo, sem prejuízo da municipalização; IV – interesse superior da criança e do adolescente; V – privacidade (intimidade, imagem e vida privada); VI – intervenção precoce, logo que o perigo é conhecido; VII – intervenção mínima, só das autoridades indispensáveis; VIII – proporcionalidade e atualidade, adequada ao perigo no momento da decisão; IX – responsabilidade parental; X – prevalência da família natural ou extensa e, se impossível, da família adotiva; XI – obrigatoriedade da informação; XII – oitiva obrigatória e participação da criança, do adolescente e dos pais.",
+        pista: "Não troque: intervenção precoce é agir cedo; intervenção mínima é agir só quem for indispensável.",
+      },
+      {
+        termo: "Rol de medidas (art. 101)",
+        faz: "Entre outras: I – encaminhamento aos pais ou responsável, mediante termo de responsabilidade; II – orientação, apoio e acompanhamento temporários; III – matrícula e frequência obrigatórias em escola oficial de ensino fundamental; IV – inclusão em serviços e programas de proteção, apoio e promoção da família, da criança e do adolescente; V – requisição de tratamento médico, psicológico ou psiquiátrico, hospitalar ou ambulatorial, extensivo à família se for o caso, especialmente quando houver vítima de crime contra a dignidade sexual; VI – inclusão em programa de auxílio e tratamento a alcoólatras e toxicômanos; VII – acolhimento institucional; VIII – inclusão em programa de acolhimento familiar; IX – colocação em família substituta.",
+        pista: "O rol é exemplificativo (“dentre outras”); segundo o STJ, o juiz pode aplicá-las de ofício. A extensão do tratamento à família no inciso V veio com a Lei 15.280/2025. O Conselho Tutelar aplica só os incisos I a VII.",
+      },
+      {
+        parte: "11. Acolhimento, plano individual e registro civil",
+        termo: "Afastamento da família (art. 101, §§ 1º e 2º)",
+        faz: "Acolhimento institucional e familiar são provisórios e excepcionais, transição para a reintegração familiar ou, se impossível, para família substituta, e não privam de liberdade. Afastar a criança do convívio familiar é competência exclusiva do juiz, em processo contencioso aberto a pedido do Ministério Público ou de quem tenha legítimo interesse, com contraditório e ampla defesa para os pais.",
+        pista: "Ressalva: medidas emergenciais para vítimas de violência ou abuso sexual e o afastamento do agressor (art. 130) podem vir antes.",
+      },
+      {
+        termo: "Guia de acolhimento (art. 101, § 3º)",
+        faz: "Ninguém entra em acolhimento institucional sem guia expedida pelo juiz. Ela traz, entre outros: a identificação da criança e a qualificação dos pais ou responsável, se conhecidos; o endereço deles com pontos de referência; nomes de parentes ou terceiros interessados na guarda; os motivos da retirada ou da não reintegração.",
+      },
+      {
+        termo: "Plano individual de atendimento (art. 101, §§ 4º a 7º)",
+        faz: "Logo após o acolhimento, a entidade elabora o plano individual (PIA), voltado à reintegração familiar, salvo ordem judicial escrita e fundamentada em contrário, quando também prevê a família substituta. É feito pela equipe técnica do programa, ouvindo a criança ou o adolescente e os pais. Traz a avaliação interdisciplinar, os compromissos dos pais e as atividades previstas. O acolhimento ocorre no local mais próximo da residência dos pais, e a família de origem entra em programas de apoio, com contato estimulado.",
+      },
+      {
+        termo: "Reintegração ou destituição (art. 101, §§ 8º a 12)",
+        faz: "Se a reintegração for possível, o programa avisa o juiz na hora; o Ministério Público tem vista por 5 dias e o juiz decide em igual prazo. Se for impossível, vai ao Ministério Público relatório fundamentado recomendando a destituição do poder familiar, da tutela ou da guarda; o MP tem 15 dias para entrar com a ação, salvo se precisar de estudos complementares. Cada comarca mantém cadastro dos acolhidos, com acesso do Ministério Público, do Conselho Tutelar, do órgão gestor da assistência social e dos conselhos municipais dos direitos e da assistência social.",
+        pista: "Prazos: 5 + 5 dias para a reintegração; 15 dias para o MP propor a destituição.",
+      },
+      {
+        termo: "Registro civil (art. 102)",
+        faz: "As medidas de proteção vêm com a regularização do registro civil. Sem registro anterior, o assento é feito com os dados disponíveis, por requisição do juiz. Registros e certidões para essa regularização e para incluir o nome do pai são isentos de multas, custas e emolumentos, com absoluta prioridade. Sem paternidade definida, abre-se o procedimento de averiguação; o Ministério Público não precisa propor investigação de paternidade se, com a ausência ou a recusa do suposto pai, a criança for encaminhada para adoção. A averbação do reconhecimento de paternidade e a certidão são gratuitas a qualquer tempo.",
+      },
+      {
+        parte: "12. Ato infracional",
         termo: "Ato infracional",
         faz: "Conduta descrita como crime ou contravenção. Menores de 18 anos são inimputáveis, e vale a idade na data do fato. Criança recebe só medidas de proteção (art. 105); adolescente, medidas socioeducativas e de proteção.",
+        pista: "Data do fato = momento da ação ou omissão, mesmo que o resultado venha depois (teoria da atividade). Quem cometeu o ato com 17 anos responde pelo ECA, ainda que o resultado ocorra após os 18.",
       },
       {
+        termo: "Ação socioeducativa",
+        faz: "O adolescente não responde pelo Código Penal: o ato é apurado na Vara da Infância e da Juventude, em ação socioeducativa de titularidade do Ministério Público, que verifica autoria e materialidade. Medida socioeducativa pode ser somada a medida de proteção, e várias medidas podem ser aplicadas juntas, conforme o caso.",
+      },
+      {
+        parte: "13. Direitos e garantias do adolescente",
         termo: "Apreensão do adolescente",
         faz: "Só em flagrante ou por ordem escrita e fundamentada do juiz. Ele tem direito de saber quem o apreendeu e de conhecer seus direitos. Apreensão e local são comunicados de imediato ao juiz e à família ou a quem ele indicar; examina-se logo a liberação. Internação antes da sentença: até 45 dias, com decisão fundamentada. Quem tem identidade civil não passa por identificação compulsória, salvo para confrontação, havendo dúvida fundada.",
+        pista: "Os 45 dias são improrrogáveis (STJ): passou disso, há constrangimento ilegal e o adolescente é solto, em geral por habeas corpus. A internação provisória exige indícios suficientes de autoria e materialidade e necessidade imperiosa; a gravidade abstrata do ato não basta.",
       },
       {
+        termo: "Garantias processuais (arts. 110 e 111)",
+        faz: "Nenhum adolescente perde a liberdade sem o devido processo legal. Garantias, entre outras: I – conhecimento pleno e formal da acusação, por citação ou meio equivalente; II – igualdade processual, podendo confrontar vítimas e testemunhas e produzir provas; III – defesa técnica por advogado; IV – assistência judiciária gratuita e integral aos necessitados; V – ser ouvido pessoalmente pela autoridade; VI – pedir a presença dos pais ou responsável em qualquer fase.",
+        pista: "Súmula 342 do STJ: é nula a desistência de outras provas por causa da confissão do adolescente.",
+      },
+      {
+        termo: "Oitiva antes da regressão (Súmula 265 do STJ)",
+        faz: "É necessário ouvir o adolescente antes de decretar a regressão da medida socioeducativa, isto é, a troca por uma mais severa. Ele pode ter um motivo que justifique o descumprimento.",
+      },
+      {
+        parte: "14. Medidas socioeducativas: regras gerais",
         termo: "Medidas socioeducativas",
         faz: "Advertência (basta prova da materialidade e indícios suficientes de autoria); reparação do dano; prestação de serviços à comunidade (até 6 meses, 8 horas semanais, sem prejudicar escola ou trabalho); liberdade assistida (mínimo de 6 meses); semiliberdade (atividades externas sem depender do juiz); internação. Trabalho forçado nunca.",
+        pista: "O art. 112, VII, permite aplicar ao adolescente as medidas de proteção do art. 101, I a VI (acolhimento e família substituta ficam fora).",
       },
       {
+        termo: "Meio aberto e restritivas",
+        faz: "Meio aberto: advertência, reparação do dano, prestação de serviços à comunidade e liberdade assistida. Restritivas de liberdade: semiliberdade e internação, regidas pela brevidade (tempo estritamente necessário), pela excepcionalidade (só quando o meio aberto não basta) e pelo respeito à condição de pessoa em desenvolvimento. O objetivo é pedagógico (ressocializar), junto com a responsabilização.",
+      },
+      {
+        termo: "Como o juiz escolhe (arts. 112 a 114)",
+        faz: "A medida leva em conta a capacidade de cumpri-la, as circunstâncias e a gravidade da infração. Adolescente com doença ou deficiência mental recebe tratamento individual e especializado, em local adequado. Para aplicar as medidas dos incisos II a VI (reparação, serviços, liberdade assistida, semiliberdade e internação), exigem-se provas suficientes de autoria e materialidade, salvo na remissão. A advertência basta prova da materialidade e indícios suficientes de autoria.",
+        pista: "Súmula 108 do STJ: aplicar medida socioeducativa é competência exclusiva do juiz.",
+      },
+      {
+        parte: "15. Medidas em meio aberto",
+        termo: "Advertência (art. 115)",
+        faz: "Admoestação verbal feita pelo juiz, reduzida a termo e assinada. É a medida mais branda.",
+      },
+      {
+        termo: "Reparação do dano (art. 116)",
+        faz: "Para ato com reflexo patrimonial: restituir a coisa, ressarcir o dano ou compensar de outra forma o prejuízo da vítima. Se for manifestamente impossível, é trocada por outra medida adequada. A obrigação é do adolescente, não dos pais.",
+        pista: "Em ato grave, como o roubo, reparar o dano costuma não bastar; tudo depende do caso concreto.",
+      },
+      {
+        termo: "Prestação de serviços à comunidade (art. 117)",
+        faz: "Tarefas gratuitas de interesse geral, por no máximo 6 meses, em entidades assistenciais, hospitais, escolas e similares ou em programas comunitários ou governamentais. As tarefas seguem as aptidões do adolescente, com jornada máxima de 8 horas semanais, aos sábados, domingos, feriados ou dias úteis, sem prejudicar a escola ou o trabalho.",
+      },
+      {
+        termo: "Liberdade assistida (arts. 118 e 119)",
+        faz: "Serve para acompanhar, auxiliar e orientar o adolescente. O juiz designa pessoa capacitada (orientador), que pode ser indicada por entidade ou programa. Prazo mínimo de 6 meses; pode ser prorrogada, revogada ou substituída a qualquer tempo, ouvidos o orientador, o Ministério Público e o defensor. O orientador promove socialmente o adolescente e a família, supervisiona frequência e aproveitamento escolar (inclusive a matrícula), busca profissionalização e trabalho e apresenta relatório do caso.",
+        pista: "A lei não fixa prazo máximo; o STJ usa o teto de 3 anos da internação. É a última opção antes das medidas restritivas.",
+      },
+      {
+        termo: "Maioridade durante a medida (Súmula 605 do STJ)",
+        faz: "Fazer 18 anos não interfere na apuração do ato infracional nem na medida socioeducativa em curso, inclusive na liberdade assistida, enquanto a pessoa não completar 21 anos.",
+      },
+      {
+        parte: "16. Semiliberdade",
+        termo: "Semiliberdade (art. 120)",
+        faz: "Pode ser aplicada desde o início ou como transição para o meio aberto. As atividades externas são permitidas independentemente de autorização judicial. Escolarização e profissionalização são obrigatórias, usando de preferência os recursos da comunidade. Não tem prazo determinado e segue, no que couber, as regras da internação: teto de 3 anos, reavaliação no máximo a cada 6 meses e liberação compulsória aos 21 anos.",
+        pista: "Em geral, o adolescente estuda e trabalha de dia e se recolhe à unidade à noite; o arranjo é ajustado com a equipe técnica no plano individual. Na semiliberdade as atividades externas não dependem do juiz; na internação dependem da equipe e o juiz pode proibir.",
+      },
+      {
+        parte: "17. Internação: hipóteses e prazos",
         termo: "Internação",
         faz: "Breve, excepcional e respeitosa da condição de pessoa em desenvolvimento. Só cabe com violência ou grave ameaça à pessoa, reiteração de infrações graves ou descumprimento reiterado e injustificável de medida anterior (este último, até 3 meses). Sem prazo fixo, reavaliada no máximo a cada 6 meses; teto de 3 anos; liberação compulsória aos 21. Nunca há incomunicabilidade; só o juiz suspende visitas.",
-        pista: "Ato análogo ao tráfico, por si só, não leva obrigatoriamente à internação (Súmula 492 do STJ).",
+        pista: "Ato análogo ao tráfico, por si só, não leva obrigatoriamente à internação (Súmula 492 do STJ). O rol do art. 122 é taxativo e, havendo outra medida adequada, a internação nunca é aplicada.",
       },
       {
+        termo: "Regras do art. 121",
+        faz: "Atividades externas são permitidas a critério da equipe técnica, salvo ordem judicial em contrário, que o juiz pode rever a qualquer tempo. A manutenção é reavaliada por decisão fundamentada, no máximo a cada 6 meses. Atingidos 3 anos, o adolescente é liberado ou passa à semiliberdade ou à liberdade assistida. A desinternação sempre depende de autorização judicial, ouvido o Ministério Público.",
+        pista: "Chegar aos 3 anos não significa liberdade total: pode seguir em semiliberdade ou liberdade assistida.",
+      },
+      {
+        termo: "Internação-sanção (art. 122, III e § 1º)",
+        faz: "Pelo descumprimento reiterado e injustificável de medida anterior (de meio aberto ou semiliberdade), o juiz da execução pode decretar internação por no máximo 3 meses, após o devido processo legal. Antes, o adolescente é ouvido para se justificar (Súmula 265 do STJ).",
+        pista: "Internação comum: até 3 anos. Internação-sanção: até 3 meses. Internação provisória: até 45 dias.",
+      },
+      {
+        termo: "Local de cumprimento (art. 123)",
+        faz: "Em entidade exclusiva para adolescentes, separada do abrigo, com rigorosa separação por idade, compleição física e gravidade da infração. Atividades pedagógicas são obrigatórias durante toda a internação, inclusive a provisória.",
+      },
+      {
+        parte: "18. Direitos do adolescente internado",
+        termo: "Direitos do internado (art. 124)",
+        faz: "Entre outros: entrevistar-se pessoalmente com o promotor; peticionar diretamente a qualquer autoridade; falar reservadamente com o defensor; ser informado da situação processual sempre que pedir; ser tratado com respeito e dignidade; ficar internado na mesma localidade ou na mais próxima do domicílio dos pais; receber visitas ao menos semanalmente; corresponder-se com família e amigos; ter objetos de higiene; alojamento adequado; escolarização e profissionalização; cultura, esporte e lazer; acesso aos meios de comunicação; assistência religiosa, se quiser; guardar seus objetos pessoais com comprovante; receber os documentos pessoais ao sair.",
+        pista: "Em nenhum caso há incomunicabilidade. O juiz pode suspender temporariamente as visitas, até dos pais, se houver motivos sérios e fundados de que prejudicam o adolescente.",
+      },
+      {
+        termo: "Dever do Estado (art. 125)",
+        faz: "O Estado zela pela integridade física e mental dos internos e adota as medidas adequadas de contenção e segurança.",
+      },
+      {
+        parte: "19. Remissão",
         termo: "Remissão",
         faz: "Antes do processo, o Ministério Público concede como exclusão do processo; depois de iniciado, o juiz concede, com suspensão ou extinção. Não implica reconhecer responsabilidade nem vale para antecedentes. Pode vir com medida, exceto semiliberdade e internação.",
+        pista: "É uma forma de perdão ou abrandamento. O MP considera as circunstâncias e consequências do fato, o contexto social, a personalidade do adolescente e sua maior ou menor participação. A remissão do MP é homologada pelo juiz.",
       },
       {
+        termo: "Medida na remissão (arts. 127 e 128)",
+        faz: "O Ministério Público propõe, mas quem aplica a medida é sempre o juiz (Súmula 108 do STJ). A medida aplicada por remissão pode ser revista pelo juiz a qualquer tempo, a pedido expresso do adolescente, de seu representante legal ou do Ministério Público.",
+      },
+      {
+        parte: "20. Medidas aos pais ou responsável",
         termo: "Medidas aos pais",
         faz: "Encaminhamentos, tratamento, cursos, advertência, perda da guarda, destituição da tutela e suspensão ou destituição do poder familiar (art. 129). Em maus-tratos, negligência, opressão ou abuso sexual, o juiz pode afastar o agressor da moradia comum como medida cautelar e fixar alimentos provisórios (art. 130).",
+        pista: "Os alimentos provisórios são para a criança ou o adolescente que dependem do agressor.",
       },
       {
+        termo: "Rol do art. 129",
+        faz: "I – encaminhamento a programas de proteção, apoio e promoção da família; II – inclusão em programa de tratamento a alcoólatras e toxicômanos; III – encaminhamento a tratamento psicológico ou psiquiátrico; IV – encaminhamento a cursos ou programas de orientação; V – obrigação de matricular o filho ou pupilo e acompanhar frequência e aproveitamento escolar; VI – obrigação de encaminhar a criança a tratamento especializado; VII – advertência; VIII – perda da guarda; IX – destituição da tutela; X – suspensão ou destituição do poder familiar.",
+        pista: "O Conselho Tutelar aplica só os incisos I a VII. Perda da guarda, destituição da tutela e suspensão ou destituição do poder familiar são do juiz; nos incisos IX e X, seguem-se os arts. 23 e 24.",
+      },
+      {
+        parte: "21. Conselho Tutelar: estrutura e escolha",
         termo: "Conselho Tutelar",
         faz: "Órgão permanente, autônomo e não jurisdicional; pelo menos um por município, com 5 membros escolhidos pela população para 4 anos, com recondução por novos processos. Requisitos: idoneidade moral, mais de 21 anos e residir no município. Escolha unificada no primeiro domingo de outubro do ano seguinte à eleição presidencial; posse em 10 de janeiro. Aplica medidas do art. 101, I a VII, e do art. 129, I a VII. Suas decisões só são revistas pelo juiz, a pedido de quem tenha legítimo interesse.",
+        pista: "Também há pelo menos um em cada Região Administrativa do DF, como órgão da administração local. Desde 2019 não há limite de reconduções (antes era só uma). Idade: mais de 21, não 18.",
+      },
+      {
+        termo: "Funcionamento e remuneração (arts. 134 e 135)",
+        faz: "Lei municipal ou distrital define local, dia, horário e remuneração. Direitos dos conselheiros: cobertura previdenciária; férias anuais remuneradas com 1/3 a mais; licença-maternidade; licença-paternidade; gratificação natalina. A lei orçamentária prevê recursos para o funcionamento, a remuneração e a formação continuada. O exercício efetivo da função é serviço público relevante e gera presunção de idoneidade moral.",
+      },
+      {
+        termo: "Processo de escolha (art. 139)",
+        faz: "Regras em lei municipal; o processo fica sob responsabilidade do Conselho Municipal dos Direitos da Criança e do Adolescente, com fiscalização do Ministério Público. Data unificada em todo o País a cada 4 anos. O candidato não pode doar, oferecer, prometer ou entregar ao eleitor bem ou vantagem de qualquer natureza, nem brindes de pequeno valor.",
+        pista: "Quem organiza a escolha é o CMDCA; quem fiscaliza é o Ministério Público.",
+      },
+      {
+        parte: "22. Conselho Tutelar: atribuições, competência e impedimentos",
+        termo: "Atribuições clássicas (art. 136, I a XII)",
+        faz: "Atender crianças e adolescentes (arts. 98 e 105) aplicando o art. 101, I a VII; atender e aconselhar pais, aplicando o art. 129, I a VII; promover a execução de suas decisões, podendo requisitar serviços públicos de saúde, educação, assistência social, previdência, trabalho e segurança e representar ao juiz contra o descumprimento injustificado; levar ao Ministério Público notícia de infração administrativa ou penal; encaminhar ao juiz os casos de competência dele; providenciar a medida de proteção (art. 101, I a VI) fixada pelo juiz para adolescente infrator; expedir notificações; requisitar certidões de nascimento e de óbito; assessorar o Executivo local no orçamento; representar, em nome da pessoa e da família, contra programas de rádio e TV que violem o art. 220, § 3º, II, da Constituição; representar ao Ministério Público para ações de perda ou suspensão do poder familiar, depois de esgotadas as chances de manter a criança na família natural; promover treinamento para reconhecer sinais de maus-tratos.",
+        pista: "O Conselho Tutelar não julga nem aplica medida socioeducativa: só providencia a medida de proteção que o juiz fixou.",
+      },
+      {
+        termo: "Violência doméstica (art. 136, XIII a XX)",
+        faz: "Ações articuladas para identificar a agressão, agilizar o atendimento da vítima e responsabilizar o agressor; atender e orientar a vítima ou testemunha, seus familiares e testemunhas; representar ao juiz ou à autoridade policial pelo afastamento do agressor do lar; representar ao juiz por medida protetiva de urgência ou sua revisão; representar ao Ministério Público por ação cautelar de antecipação de prova; agir ao receber comunicação de violência doméstica; receber e encaminhar denúncias; representar ao juiz ou ao MP por medidas que protejam o denunciante.",
+        pista: "Se o Conselho entender necessário afastar a criança da família, comunica na hora ao Ministério Público, com os motivos e as providências tomadas (parágrafo único). Ele mesmo não afasta.",
+      },
+      {
+        termo: "Competência territorial (arts. 138 e 147)",
+        faz: "Vale a regra do art. 147: domicílio dos pais ou responsável; na falta deles, o lugar onde a criança ou o adolescente está. No ato infracional, a autoridade do lugar da ação ou omissão, com as regras de conexão, continência e prevenção. A execução das medidas pode ser delegada à autoridade da residência dos pais ou da sede da entidade que abriga a criança. Infração por transmissão simultânea de rádio ou TV que atinja mais de uma comarca: juiz da sede estadual da emissora ou rede, com sentença eficaz para todas as transmissoras do estado.",
+      },
+      {
+        termo: "Impedimentos (art. 140)",
+        faz: "Não podem servir no mesmo Conselho: marido e mulher; ascendentes e descendentes; sogro e genro ou nora; irmãos; cunhados, durante o cunhadio; tio e sobrinho; padrasto ou madrasta e enteado. O impedimento se estende ao juiz e ao promotor da Infância e da Juventude em exercício na mesma comarca, foro regional ou distrital.",
+      },
+      {
+        parte: "23. Comparações e prazos",
+        termo: "Prazos da aula",
+        faz: "Autorização judicial de viagem: 2 anos. Reavaliação dos programas pelo CMDCA: 2 anos. Registro de entidade: até 4 anos. Acolhimento de urgência: aviso ao juiz em 24 horas. Relatório do dirigente de acolhimento: no máximo 6 meses (lei). Reavaliação na internação (entidade e juiz): no máximo 6 meses. Reintegração: 5 dias de vista ao MP e 5 para o juiz decidir. Ação de destituição pelo MP: 15 dias. Internação provisória: 45 dias. Serviços à comunidade: até 6 meses e 8 horas semanais. Liberdade assistida: mínimo de 6 meses. Internação: até 3 anos; internação-sanção: até 3 meses; liberação aos 21. Conselho Tutelar: 5 membros, 4 anos, mais de 21 anos, posse em 10 de janeiro.",
+      },
+      {
+        termo: "Proteção × socioeducativa",
+        faz: "Criança (até 12 anos incompletos) que comete ato infracional: só medida de proteção, que o Conselho Tutelar pode aplicar. Adolescente (de 12 a 18 anos incompletos): medida socioeducativa, aplicada só pelo juiz, podendo somar medidas de proteção. Medida de proteção também serve para qualquer criança ou adolescente em risco, sem ato infracional.",
+      },
+      {
+        termo: "Quem faz o quê",
+        faz: "CMDCA: inscreve programas, registra entidades, organiza a escolha do Conselho Tutelar; membros sem remuneração. Conselho Tutelar: atende casos, aplica proteção (art. 101, I a VII) e medidas aos pais (art. 129, I a VII); membros remunerados. Juiz: afasta da família, aplica medida socioeducativa, acolhimento familiar, família substituta, perda da guarda e do poder familiar, revê decisões do Conselho Tutelar. Ministério Público: concede remissão antes do processo, propõe a ação socioeducativa e a destituição, fiscaliza a escolha dos conselheiros.",
       },
     ],
     cuidado:
-      "Material antigo diz “serviço social” no art. 136, III, a; desde a Lei 15.268/2025 o texto fala em “assistência social”. O art. 130 também passou a citar a negligência (Lei 15.240/2025).",
+      "Material antigo diz “serviço social” no art. 136, III, a; desde a Lei 15.268/2025 o texto fala em “assistência social”. O art. 130 também passou a citar a negligência (Lei 15.240/2025). Outras pegadinhas: menores de 10 anos (não 8) precisam de acompanhante em espetáculos; nas casas de jogos nem com os pais; no ECA, firma reconhecida só aparece na viagem ao exterior; viagem no Brasil sem os pais: a regra alcança só menores de 16 anos; com estrangeiro que mora fora, sempre juiz; inscrição de programas é no CMDCA, não no Conselho Tutelar; conselheiro dos direitos não é remunerado, o tutelar é; advertência pede prova da materialidade e só indícios de autoria; liberdade assistida tem prazo mínimo, não máximo; internação provisória de 45 dias é improrrogável; remissão nunca traz semiliberdade nem internação; acolhimento não priva de liberdade; tráfico, por si só, não obriga à internação (Súmula 492); o Conselho Tutelar tem mais de 21 anos como requisito e suas decisões só o juiz revê.",
   },
   questoes: [
     {
