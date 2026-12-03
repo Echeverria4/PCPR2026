@@ -443,8 +443,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Informática",
         "cor": "#4FA3E3",
-        "videos": 38,
-        "pdfs": 14
+        "videos": 43,
+        "pdfs": 20
       },
       {
         "nome": "Física",
@@ -455,14 +455,14 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Ética e Cidadania",
         "cor": "#B14FE3",
-        "videos": 8,
-        "pdfs": 4
+        "videos": 38,
+        "pdfs": 21
       },
       {
         "nome": "Geopolítica",
         "cor": "#4FC3A1",
-        "videos": 3,
-        "pdfs": 1
+        "videos": 54,
+        "pdfs": 16
       },
       {
         "nome": "Espanhol",
@@ -473,8 +473,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Direito Administrativo e Carreira de PRF",
         "cor": "#4F7CE3",
-        "videos": 32,
-        "pdfs": 12
+        "videos": 71,
+        "pdfs": 19
       },
       {
         "nome": "Direito Constitucional",
@@ -503,8 +503,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Legislação Especial e Trânsito (CTB)",
         "cor": "#D9708F",
-        "videos": 37,
-        "pdfs": 12
+        "videos": 131,
+        "pdfs": 65
       },
       {
         "nome": "Direitos Humanos",
@@ -531,9 +531,9 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
         "pdfs": 6
       }
     ],
-    "aulas": 158,
-    "videos": 452,
-    "pdfs": 187,
-    "blocos": 501
+    "aulas": 183,
+    "videos": 671,
+    "pdfs": 285,
+    "blocos": 718
   }
 };
