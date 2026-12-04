@@ -4,61 +4,218 @@ export const AULA: AulaEscrita = {
   aula: "rlm-01",
   resumo: {
     ideia:
-      "Conjunto é uma coleção de elementos. A prova cobra três coisas: não confundir elemento com subconjunto, operar com união, interseção e diferença, e contar quem está em cada região do diagrama, começando sempre pelo centro.",
+      "Conjunto é uma coleção de elementos. A prova cobra três coisas: não confundir elemento com subconjunto, operar com união, interseção, diferença e complementar, e contar quem está em cada região do diagrama, começando sempre pelo centro. Também cobra o menor e o maior valor possível de uma interseção. São 11 blocos: o que é conjunto e como se escreve; pertinência e inclusão; subconjuntos; conjunto das partes; união e interseção; diferença e complementar; leis de De Morgan; contar com dois conjuntos; contar com três conjuntos; diagrama e leitura das regiões; mínimo e máximo.",
     itens: [
       {
+        parte: "1. O que é conjunto e como se escreve",
+        termo: "Conjunto",
+        faz: "Grupo, coleção ou classe de objetos. Cada objeto do grupo é um elemento.",
+      },
+      {
+        termo: "Notação",
+        faz: "O conjunto leva letra maiúscula, e os elementos vão entre chaves, separados por vírgula: A = {a, b, c}.",
+      },
+      {
+        termo: "Por enumeração",
+        faz: "Também chamada de representação por extensão: os elementos aparecem listados um a um. Exemplo: V = {a, e, i, o, u}.",
+      },
+      {
+        termo: "Por compreensão",
+        faz: "Em vez de listar, dá-se uma propriedade que só os elementos têm. Exemplo: V = {x | x é vogal}. A barra “|” se lê “tal que”.",
+      },
+      {
+        termo: "Diagrama de Venn",
+        faz: "Desenho com uma figura fechada (círculo ou oval); os elementos ficam dentro dela.",
+      },
+      {
+        termo: "Repetidos e ordem",
+        faz: "Elemento repetido conta uma vez só: {1, 1, 2} = {1, 2}. A ordem também não importa: {1, 2, 3} = {3, 2, 1}.",
+      },
+      {
+        termo: "Igualdade",
+        faz: "Dois conjuntos são iguais quando têm exatamente os mesmos elementos. Ou seja: A ⊂ B e B ⊂ A ao mesmo tempo.",
+      },
+      {
+        parte: "2. Pertinência e inclusão",
         termo: "Pertence (∈)",
-        faz: "Liga elemento a conjunto: 1 ∈ {1, 2}.",
+        faz: "Liga elemento a conjunto: 1 ∈ {1, 2}. Se não faz parte, usa-se ∉: 5 ∉ {1, 2}.",
         pista: "Olhe o que está escrito dentro das chaves, sem abrir nada.",
       },
       {
         termo: "Contido (⊂)",
-        faz: "Liga conjunto a conjunto: {1} ⊂ {1, 2}, porque cada elemento do primeiro está no segundo.",
+        faz: "Liga conjunto a conjunto: {1} ⊂ {1, 2}, porque cada elemento do primeiro está no segundo. Se algum elemento fica de fora, usa-se ⊄: {1, 5} ⊄ {1, 2}.",
+      },
+      {
+        termo: "Contém (⊃)",
+        faz: "É o mesmo ⊂ lido ao contrário: {1, 2} ⊃ {1} (“contém”). A negação é ⊅ (“não contém”).",
+        pista: "A “boca” do símbolo fica virada para o conjunto maior.",
+      },
+      {
+        termo: "Erro de símbolo",
+        faz: "“1 ⊂ A” está errado, porque 1 é elemento, não conjunto. O certo é “1 ∈ A” ou “{1} ⊂ A”.",
+        pista: "Com ∈, à esquerda vem um elemento. Com ⊂, à esquerda vem um conjunto.",
+      },
+      {
+        parte: "3. Subconjuntos",
+        termo: "Subconjunto",
+        faz: "B é subconjunto de A quando todos os elementos de B também estão em A. Escreve-se B ⊂ A.",
       },
       {
         termo: "Vazio e o próprio conjunto",
-        faz: "São subconjuntos de qualquer conjunto.",
+        faz: "São subconjuntos de qualquer conjunto. O vazio não tem elementos e se escreve ∅ ou { }.",
       },
       {
+        termo: "{∅} não é vazio",
+        faz: "O conjunto {∅} tem um elemento: o próprio vazio. Conjunto com um só elemento se chama unitário.",
+      },
+      {
+        termo: "Próprio × impróprio",
+        faz: "Subconjunto próprio é qualquer um diferente do conjunto inteiro. O impróprio é o próprio conjunto.",
+        pista: "Subconjuntos próprios: 2ⁿ − 1 (tira-se só o próprio conjunto).",
+      },
+      {
+        termo: "Como listar",
+        faz: "Siga a ordem: 1) o vazio; 2) os de um elemento; 3) os de dois; e assim por diante, até 4) o próprio conjunto. De {a, b}: ∅, {a}, {b}, {a, b}.",
+      },
+      {
+        parte: "4. Conjunto das partes",
         termo: "Conjunto das partes",
-        faz: "Reúne todos os subconjuntos. Com n elementos, são 2ⁿ subconjuntos.",
+        faz: "Reúne todos os subconjuntos de A e se escreve P(A). Com n elementos, são 2ⁿ subconjuntos. Exemplo: P({a, b}) = {∅, {a}, {b}, {a, b}}, com 2² = 4 elementos.",
         pista: "Cada elemento novo dobra o total.",
       },
       {
+        termo: "Conjunto como elemento",
+        faz: "Os elementos de P(A) são conjuntos. Por isso {a} ∈ P(A) (é um elemento dele) e {{a}} ⊂ P(A) (é um subconjunto dele).",
+      },
+      {
+        termo: "Chaves dentro de chaves",
+        faz: "{3, 5, 7, 9} tem quatro elementos. {3, 5, {7, 9}} tem três: 3, 5 e o conjunto {7, 9}. Por isso, não são iguais.",
+        pista: "Em A = {1, {2}}: {2} ∈ A (certo); {2} ⊂ A (errado, 2 não está solto em A); {{2}} ⊂ A (certo).",
+      },
+      {
+        termo: "Vazio como elemento",
+        faz: "∅ ⊂ C vale sempre. Já ∅ ∈ C só vale se o ∅ estiver escrito dentro das chaves de C. Em C = {∅, a}, as duas são verdadeiras.",
+      },
+      {
+        parte: "5. União e interseção",
         termo: "União (A ∪ B)",
-        faz: "Tudo o que está em A, em B ou nos dois.",
+        faz: "Tudo o que está em A, em B ou nos dois. O que é comum aparece uma vez só. {1, 2, 3} ∪ {3, 4, 5} = {1, 2, 3, 4, 5}.",
       },
       {
         termo: "Interseção (A ∩ B)",
-        faz: "Só o que está nos dois ao mesmo tempo.",
+        faz: "Só o que está nos dois ao mesmo tempo. {1, 2, 3} ∩ {3, 4, 5} = {3}. Com três conjuntos, A ∩ B ∩ C é o que está nos três.",
       },
       {
+        termo: "Disjuntos",
+        faz: "Conjuntos sem nenhum elemento em comum: A ∩ B = ∅. No diagrama, os círculos ficam separados.",
+      },
+      {
+        termo: "“Ou” e “e”",
+        faz: "No enunciado, “ou” (em um ou no outro) indica união; “e” (nos dois ao mesmo tempo) indica interseção.",
+      },
+      {
+        parte: "6. Diferença e complementar",
         termo: "Diferença (A − B)",
-        faz: "O que está em A e não está em B. A ordem importa.",
+        faz: "O que está em A e não está em B: os elementos “só de A”. A ordem importa: A − B é diferente de B − A. {1, 2, 3, 4} − {1, 3} = {2, 4}.",
+      },
+      {
+        termo: "Casos especiais da diferença",
+        faz: "Se A e B são disjuntos, nada sai: A − B = A e B − A = B. Se A ⊂ B, tudo sai: A − B = ∅.",
+      },
+      {
+        termo: "Conjunto universo",
+        faz: "O conjunto maior que contém tudo o que importa no problema. Se o conjunto é o das vogais, o universo pode ser o de todas as letras. Símbolo: U.",
       },
       {
         termo: "Complementar (A')",
-        faz: "O que falta para A chegar ao conjunto universo.",
+        faz: "O que falta para A chegar ao conjunto universo: Aᶜ = U − A. Das vogais, o complementar são as consoantes.",
+        pista: "Também se escreve Aᶜ, A' ou A com uma barra em cima.",
       },
       {
+        termo: "Complementar de X em Y",
+        faz: "O que está em Y e não está em X, ou seja, Y − X. Costuma ser escrito C_Y(X) e é usado quando X ⊂ Y.",
+      },
+      {
+        parte: "7. Leis de De Morgan",
         termo: "De Morgan",
         faz: "(A ∪ B)' = A' ∩ B' e (A ∩ B)' = A' ∪ B'. Fora da união é o mesmo que fora de A e fora de B.",
       },
       {
+        termo: "Como aplicar",
+        faz: "Para tirar o complementar de fora dos parênteses: complemente cada conjunto e troque o sinal (∪ vira ∩, e ∩ vira ∪).",
+        pista: "A mesma ideia volta na lógica: negar “e” dá “ou”, e negar “ou” dá “e”.",
+      },
+      {
+        parte: "8. Contar com dois conjuntos",
         termo: "Dois conjuntos",
-        faz: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        faz: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B). O símbolo n( ) quer dizer “número de elementos”.",
       },
       {
+        termo: "Por que subtrair",
+        faz: "Quem está nos dois foi contado duas vezes: uma em A e outra em B. Tira-se a interseção uma vez para que cada um seja contado só uma vez.",
+        pista: "Se A e B são disjuntos, não há o que tirar: n(A ∪ B) = n(A) + n(B).",
+      },
+      {
+        termo: "Total e “nenhum”",
+        faz: "Total = união + quem não está em nenhum. Exemplo: 50 pessoas, 30 em A, 25 em B e 10 nas duas. União = 30 + 25 − 10 = 45. Nenhum = 50 − 45 = 5.",
+      },
+      {
+        parte: "9. Contar com três conjuntos",
         termo: "Três conjuntos",
-        faz: "Some os três, tire as interseções de dois em dois e devolva a interseção tripla.",
+        faz: "Some os três, tire as interseções de dois em dois e devolva a interseção tripla: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C).",
       },
       {
+        termo: "Por que devolver a tripla",
+        faz: "Quem está nos três entra três vezes na soma e sai três vezes nas subtrações. Ficaria de fora da conta; por isso volta somando uma vez.",
+      },
+      {
+        termo: "“Todos fazem algum”",
+        faz: "Se o enunciado diz que todos estão em pelo menos um conjunto, ninguém fica fora: a união é igual ao total. Com isso, a fórmula acha o número que falta, como a interseção tripla.",
+      },
+      {
+        parte: "10. Diagrama e leitura das regiões",
         termo: "Diagrama",
         faz: "Preencha do centro para fora: primeiro a tripla, depois as duplas e, por fim, o “só um”.",
+        pista: "Em cada região de duas, desconte o centro; em cada “só um”, desconte tudo o que já foi escrito no círculo.",
+      },
+      {
+        termo: "Só A",
+        faz: "Quem está em A e em mais nenhum: A − (B ∪ C). Em número: n(A) − n(A ∩ B) − n(A ∩ C) + n(A ∩ B ∩ C).",
+      },
+      {
+        termo: "Exatamente dois",
+        faz: "Some as três interseções duplas e tire 3 vezes a tripla, porque cada dupla também inclui o centro.",
+        pista: "(A ∪ B ∪ C) − (A ∩ B ∩ C) não é “só um”: ainda inclui quem está em exatamente dois.",
+      },
+      {
+        termo: "Pelo menos, no máximo",
+        faz: "“Pelo menos um” é a união (total − nenhum). “Pelo menos dois” é exatamente dois + os três. “No máximo um” é nenhum + só um.",
+      },
+      {
+        termo: "Região em símbolos",
+        faz: "Para descrever uma parte pintada, monte por etapas. Exemplo: o que está em B e em D, mas fora de C, é (B − C) ∩ D, ou (B ∩ D) − C.",
+      },
+      {
+        termo: "Porcentagem",
+        faz: "Se os dados vêm em %, trate o total como 100% e use as mesmas contas. Para passar de número para %: parte ÷ total × 100.",
+      },
+      {
+        parte: "11. Mínimo e máximo",
+        termo: "Mínimo da interseção",
+        faz: "A união não pode passar do total. Então n(A ∩ B) é, no mínimo, n(A) + n(B) − total. Se der negativo, o mínimo é 0. Exemplo: total 100, A = 70, B = 60: pelo menos 30 nos dois.",
+      },
+      {
+        termo: "Máximo da interseção",
+        faz: "A interseção não pode ser maior que o menor conjunto. No exemplo (A = 70, B = 60), no máximo 60 estão nos dois: todo o B dentro do A.",
+      },
+      {
+        termo: "Máximo de “nenhum”",
+        faz: "“Nenhum” é o maior possível quando a união é a menor possível, ou seja, quando o menor conjunto está todo dentro do maior. No exemplo: 100 − 70 = 30.",
+        pista: "Mínimo de “nenhum”: total − n(A) − n(B), ou 0 se der negativo. No exemplo: 0.",
       },
     ],
     cuidado:
-      "Em “exatamente dois” e “só um”, a interseção tripla entra na conta: retire-a antes de preencher as regiões.",
+      "Em “exatamente dois” e “só um”, a interseção tripla entra na conta: retire-a antes de preencher as regiões. Leia as palavras do enunciado: “e” é interseção; “ou” é união; “só” ou “apenas” é região exclusiva; “nenhum” é fora de tudo. E não troque os símbolos: ∈ liga elemento a conjunto; ⊂ liga conjunto a conjunto.",
   },
   questoes: [
     {
