@@ -4,39 +4,135 @@ export const AULA: AulaEscrita = {
   aula: "rlm-07",
   resumo: {
     ideia:
-      "Porcentagem é uma razão com denominador 100. Quase tudo se resolve com um fator: multiplicar o valor por 1 mais ou menos a taxa. Aumentos e descontos seguidos se multiplicam, nunca se somam.",
+      "Porcentagem é uma fração com denominador 100. Quase toda questão daqui se resolve com fatores: aumento multiplica por (1 + taxa) e desconto por (1 − taxa). Taxas seguidas se multiplicam, nunca se somam. São 7 blocos: o que é porcentagem; calcular porcentagem; fração em porcentagem; aumentos e descontos; aumentos e descontos seguidos; variação percentual; situações de prova.",
     itens: [
       {
-        termo: "k%",
-        faz: "É k/100. A palavra “de” indica multiplicação: 20% de 50 = 0,2 · 50 = 10.",
+        parte: "1. O que é porcentagem",
+        termo: "Porcentagem",
+        faz: "“Por cento” quer dizer “por cem”: 15% são 15 partes de um todo dividido em 100 partes iguais.",
       },
       {
+        termo: "k%",
+        faz: "É k/100. A palavra “de” indica multiplicação: 20% de 50 = 0,2 × 50 = 10.",
+      },
+      {
+        termo: "Três formas de escrever",
+        faz: "Percentual (15%), fracionária (15/100) e unitária (0,15). Para passar de percentual para unitária, ande a vírgula duas casas para a esquerda: 4% = 0,04; 13,5% = 0,135.",
+      },
+      {
+        termo: "Mais de 100%",
+        faz: "Porcentagem pode passar de 100%: 235% = 2,35, mais que o dobro. 330% de 20 = 3,3 × 20 = 66.",
+      },
+      {
+        parte: "2. Calcular porcentagem",
+        termo: "Porcentagem de um número",
+        faz: "Multiplique a forma unitária pelo número: 18% de 250 = 0,18 × 250 = 45. Simplifique quando der: 25% de 360 = 360 ÷ 4 = 90.",
+        pista: "Atalhos: 50% é a metade; 25%, um quarto; 20%, um quinto; 10%, divide por 10; 1%, divide por 100. E x% de y = y% de x: 18% de 50 = 50% de 18 = 9.",
+      },
+      {
+        termo: "Porcentagem de porcentagem",
+        faz: "Multiplique as duas. Se 40% das casas têm internet e 70% delas têm TV paga, as que têm as duas são 0,7 × 0,4 = 0,28 = 28% do total.",
+      },
+      {
+        termo: "Grupos com taxas diferentes",
+        faz: "Ache a parte de cada grupo e some. 500 alunos: 40% de manhã (200) e 60% à tarde (300). Se 10% da manhã e 5% da tarde se inscrevem, são 20 + 15 = 35 alunos, ou 35/500 = 7% do total.",
+      },
+      {
+        parte: "3. Fração em porcentagem",
+        termo: "Fração em porcentagem",
+        faz: "Multiplique a fração por 100: 3/8 = 300/8 = 37,5%; 7/25 = 28%; 9/12 = 75%.",
+      },
+      {
+        termo: "Quanto por cento",
+        faz: "Parte ÷ todo × 100. 12 kg de gordura num peso de 80 kg: 12/80 = 0,15 = 15%.",
+      },
+      {
+        termo: "Somar frações em porcentagem",
+        faz: "Passe cada fração para porcentagem e some: 1/4 + 1/5 = 25% + 20% = 45%.",
+      },
+      {
+        termo: "Comparar com uma referência",
+        faz: "A porcentagem depende da base. Entre 15 e 20, o valor 18 é 20% maior que 15 (3/15) e 10% menor que 20 (2/20).",
+      },
+      {
+        parte: "4. Aumentos e descontos",
         termo: "Fator de aumento",
-        faz: "Aumento de 15%: multiplicar por 1,15.",
+        faz: "Aumento de i%: multiplique por (1 + i). Aumento de 15%: × 1,15. R$ 80 com aumento de 15% = 80 × 1,15 = R$ 92.",
+        pista: "“A é 40% maior que B” quer dizer A = 1,4 × B. “A é 40% menor que B” quer dizer A = 0,6 × B.",
       },
       {
         termo: "Fator de desconto",
-        faz: "Desconto de 15%: multiplicar por 0,85.",
+        faz: "Desconto de i%: multiplique por (1 − i). Desconto de 15%: × 0,85. R$ 80 com desconto de 15% = 80 × 0,85 = R$ 68.",
       },
       {
         termo: "Voltar ao valor antigo",
-        faz: "Para desfazer um aumento, divida pelo fator. Tirar a mesma taxa não devolve o valor.",
+        faz: "Para desfazer um aumento, divida pelo fator. Salário que subiu 25% e ficou R$ 4.000 era 4.000 ÷ 1,25 = R$ 3.200. Tirar a mesma taxa não devolve o valor.",
+        pista: "Vale para todo “x% maior”: se o painel marca 10% a mais que o real e mostra 88, o real é 88 ÷ 1,1 = 80. Se R$ 9.000 são 120% de uma dívida, ela é 9.000 ÷ 1,2 = R$ 7.500.",
       },
       {
+        termo: "Sobrou depois de gastar",
+        faz: "Gastou 30% e sobraram R$ 2.100: esses 70% valem 2.100, então o total era 2.100 ÷ 0,7 = R$ 3.000.",
+      },
+      {
+        parte: "5. Aumentos e descontos seguidos",
         termo: "Aumentos seguidos",
-        faz: "Multiplique os fatores: 1,1 · 1,2 = 1,32, ou seja, aumento acumulado de 32%.",
+        faz: "Multiplique os fatores: 1,1 × 1,2 = 1,32, ou seja, aumento acumulado de 32%, e não de 30%. O segundo aumento vale sobre o preço já aumentado.",
       },
       {
+        termo: "Descontos seguidos",
+        faz: "Também se multiplicam: 20% e depois 25% = 0,8 × 0,75 = 0,6. Sobram 60%, desconto total de 40%, e não de 45%.",
+      },
+      {
+        termo: "Aumento e desconto iguais",
+        faz: "Não voltam ao valor inicial: aumento de 10% e desconto de 10% = 1,1 × 0,9 = 0,99, perda de 1%. Trocar a ordem não muda nada: o resultado é o mesmo.",
+      },
+      {
+        termo: "Variação acumulada",
+        faz: "Fator acumulado = produto dos fatores; variação = fator − 1. +10%, +10% e −5%: 1,1 × 1,1 × 0,95 = 1,1495, ou seja, +14,95%.",
+        pista: "Atalho: comece com 100 e aplique tudo. O que passar de 100 (ou faltar) é a variação em %.",
+      },
+      {
+        parte: "6. Variação percentual",
         termo: "Variação percentual",
-        faz: "(valor final − valor inicial) ÷ valor inicial.",
+        faz: "(valor final − valor inicial) ÷ valor inicial × 100. De R$ 250 para R$ 300: 50/250 = 20% de aumento. De 300 para 250: 50/300 ≈ 16,7% de queda.",
+        pista: "A base é sempre o valor inicial. Por isso a ida e a volta dão porcentagens diferentes.",
+      },
+      {
+        termo: "Variação negativa",
+        faz: "Se o valor final é menor, a variação é negativa: é uma redução. De 60 para 45: (45 − 60)/60 = −25%.",
       },
       {
         termo: "Pontos percentuais",
-        faz: "Diferença entre duas taxas. De 8% para 10% são 2 pontos, mas o aumento é de 25%.",
+        faz: "Diferença entre duas taxas. De 8% para 10% são 2 pontos percentuais, mas o aumento é de 25% (2/8).",
+      },
+      {
+        termo: "Aumento em só uma parte",
+        faz: "Se só uma parte do total muda, calcule o total novo. Salário de R$ 2.000 + R$ 500 de auxílio = R$ 2.500. Se só o salário sobe 10% (R$ 200), o total sobe 200/2.500 = 8%.",
+      },
+      {
+        termo: "Produtos com aumentos diferentes",
+        faz: "Cada um sobe sobre o próprio preço; o conjunto varia pelo total novo ÷ total antigo. A de R$ 100 sobe 10% (110) e B de R$ 300 sobe 20% (360): de 400 para 470, aumento de 17,5%.",
+      },
+      {
+        parte: "7. Situações de prova",
+        termo: "Imposto por faixas",
+        faz: "No imposto progressivo, cada alíquota vale só para a parte da renda dentro da sua faixa. Isento até R$ 1.000; 10% de 1.000 a 3.000; 20% acima. Renda de R$ 4.000: 10% de 2.000 + 20% de 1.000 = 200 + 200 = R$ 400.",
+      },
+      {
+        termo: "Lucro",
+        faz: "Lucro = venda − todos os custos. Comprou por R$ 50.000, gastou R$ 10.000 e vendeu por R$ 80.000 com comissão de 5% da venda (R$ 4.000): lucro = 80.000 − 50.000 − 10.000 − 4.000 = R$ 16.000. Imposto de 15% sobre o lucro: R$ 2.400.",
+      },
+      {
+        termo: "Desconto em reais",
+        faz: "Para saber a porcentagem, some os descontos e divida pelo total antes do desconto: R$ 300 de desconto numa compra de R$ 2.400 = 12,5%.",
+      },
+      {
+        termo: "Fórmula com porcentagem",
+        faz: "Algumas questões dão uma fórmula com k%, como multa = k% de P × t. Troque k% pela forma unitária e aplique: k = 0,5, P = 200.000 e t = 3 meses dão 0,005 × 200.000 × 3 = R$ 3.000.",
       },
     ],
     cuidado:
-      "A base muda a cada etapa: um aumento de 25% é desfeito por um desconto de 20%, e não de 25%.",
+      "A base muda a cada etapa: um aumento de 25% é desfeito por um desconto de 20%, e não de 25%. Porcentagens seguidas se multiplicam, nunca se somam.",
   },
   questoes: [
     {
