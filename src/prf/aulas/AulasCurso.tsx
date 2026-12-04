@@ -5,6 +5,7 @@ import BotaoCaderno from "../caderno/BotaoCaderno";
 import { abrirCaderno, usePainelCaderno } from "../caderno/painel";
 import { ChipCronometro } from "../LayoutPrf";
 import { gruposAtuais } from "./catalogo";
+import { useTelaCheia } from "./telaCheia";
 import {
   alternaPdfLido,
   alternaVisto,
@@ -738,6 +739,7 @@ function LeitorPdf({
 }: LeitorPdfProps) {
   const voltar = useRef<HTMLButtonElement>(null);
   const caderno = usePainelCaderno();
+  const telaCheia = useTelaCheia();
 
   // Esc fecha; a página da aula não rola por trás; ao fechar, o foco volta para a linha do PDF.
   useEffect(() => {
@@ -757,7 +759,12 @@ function LeitorPdf({
   }, [onFechar]);
 
   return createPortal(
-    <div className="prf-leitor" role="dialog" aria-modal={!caderno.aberto} aria-label={`PDF: ${nome}`}>
+    <div
+      className={telaCheia ? "prf-leitor prf-so-pdf" : "prf-leitor"}
+      role="dialog"
+      aria-modal={!caderno.aberto}
+      aria-label={`PDF: ${nome}`}
+    >
       <div className="prf-leitor-barra">
         <button type="button" className="prf-voltar" ref={voltar} onClick={onFechar}>
           ← Voltar à aula

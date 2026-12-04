@@ -8040,6 +8040,23 @@ button.prf-bloco-link {
   background: #000;
 }
 
+/* Tela cheia do navegador (F11): só o PDF. A barra e a ajuda voltam ao sair dela. */
+.prf-leitor.prf-so-pdf {
+  padding: 0;
+  gap: 0;
+}
+
+.prf-so-pdf > .prf-leitor-barra,
+.prf-so-pdf > .prf-drive-ajuda,
+.prf-so-pdf > .prf-janela-pdf-aviso,
+.prf-so-pdf > .prf-janela-pdf-dica {
+  display: none;
+}
+
+.prf-so-pdf > .prf-leitor-quadro {
+  border-radius: 0;
+}
+
 /* Tampa o botão do Drive (canto de cima, à direita) que abriria o PDF fora do app */
 .prf-leitor-tampa {
   position: absolute;

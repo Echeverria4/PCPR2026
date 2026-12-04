@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useTelaCheia } from "./telaCheia";
 
 /**
  * O PDF da aula sozinho, numa janela própria do navegador: o vídeo segue na janela do app e esta vai para a outra
@@ -78,6 +79,7 @@ function abre(id: string, nome: string, tela: Tela | null): boolean {
 
 export default function JanelaPdf({ id, nome }: { id: string; nome: string }) {
   const [aviso, setAviso] = useState("");
+  const telaCheia = useTelaCheia();
   const podeMover = typeof (window as JanelaComTelas).getScreenDetails === "function";
 
   useEffect(() => {
@@ -96,7 +98,7 @@ export default function JanelaPdf({ id, nome }: { id: string; nome: string }) {
   }
 
   return (
-    <div className="prf-leitor prf-janela-pdf">
+    <div className={telaCheia ? "prf-leitor prf-janela-pdf prf-so-pdf" : "prf-leitor prf-janela-pdf"}>
       <div className="prf-leitor-barra">
         <span className="prf-leitor-nome">{nome}</span>
         {podeMover && (
