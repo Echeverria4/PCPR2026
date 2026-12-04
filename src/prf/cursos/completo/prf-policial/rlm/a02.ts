@@ -4,50 +4,189 @@ export const AULA: AulaEscrita = {
   aula: "rlm-02",
   resumo: {
     ideia:
-      "Os conjuntos numéricos se encaixam: naturais dentro dos inteiros, inteiros dentro dos racionais, e racionais e irracionais formam os reais. A prova cobra classificar um número, as regras de par e ímpar e a passagem de dízima para fração.",
+      "Os conjuntos numéricos se encaixam: naturais dentro dos inteiros, inteiros dentro dos racionais, e racionais e irracionais formam os reais. A prova cobra classificar um número, as regras de par e ímpar e, principalmente, se uma operação “sempre” dá um número do mesmo conjunto. Para derrubar um “sempre”, basta um contraexemplo. São 10 blocos: naturais; inteiros; par e ímpar; racionais; irracionais e reais; complexos; operações: o que dá sempre; pegadinhas das questões; revisão: palavras de conjuntos; extra dos slides: conectivos lógicos.",
     itens: [
       {
+        parte: "1. Naturais",
         termo: "Naturais (ℕ)",
-        faz: "0, 1, 2, 3… O zero é o único natural sem antecessor natural.",
-        pista: "O asterisco tira o zero: ℕ* começa em 1.",
+        faz: "0, 1, 2, 3… Os números que surgem da necessidade de contar. Não têm negativos nem números “quebrados” (decimais). São infinitos.",
       },
       {
+        termo: "O asterisco",
+        faz: "O * tira o zero do conjunto: ℕ* = {1, 2, 3, …}.",
+      },
+      {
+        termo: "Antecessor e sucessor",
+        faz: "Sucessor é o número seguinte (a + 1); antecessor é o anterior (a − 1). Todo natural tem sucessor. O zero é o único natural sem antecessor natural.",
+      },
+      {
+        termo: "Número primo",
+        faz: "Natural com exatamente dois divisores naturais: 1 e ele mesmo. Exemplos: 2, 3, 5, 7, 11. O 1 não é primo (tem um divisor só), e o 2 é o único primo par.",
+      },
+      {
+        parte: "2. Inteiros",
         termo: "Inteiros (ℤ)",
-        faz: "Os naturais mais os negativos. Todo natural é inteiro, mas nem todo inteiro é natural.",
+        faz: "Os naturais mais os negativos: …, −2, −1, 0, 1, 2… Todo natural é inteiro, mas nem todo inteiro é natural: ℕ ⊂ ℤ.",
       },
       {
+        termo: "Símbolos de ℤ",
+        faz: "ℤ* tira o zero. ℤ+ são os não negativos (0, 1, 2…). ℤ− são os não positivos (…, −2, −1, 0). Com * junto, sai também o zero: ℤ*+ = {1, 2, 3…}.",
+        pista: "O zero está em ℤ+ e em ℤ−, porque não é positivo nem negativo.",
+      },
+      {
+        termo: "Oposto",
+        faz: "Número com o mesmo valor e sinal contrário: o oposto de 5 é −5. Somados, dão zero.",
+      },
+      {
+        parte: "3. Par e ímpar",
         termo: "Par e ímpar",
-        faz: "Par é 2n; ímpar é 2n + 1. Par ± par = par; ímpar ± ímpar = par; ímpar ± par = ímpar.",
-        pista: "Em um produto, basta um fator par para o resultado ser par.",
+        faz: "Par é 2n; ímpar é 2n + 1 (n inteiro). Par ± par = par; ímpar ± ímpar = par; ímpar ± par = ímpar.",
       },
       {
+        termo: "Pelo último algarismo",
+        faz: "Termina em 0, 2, 4, 6 ou 8: par. Termina em 1, 3, 5, 7 ou 9: ímpar. Vale também para negativos: −4 é par.",
+      },
+      {
+        termo: "Consecutivos",
+        faz: "Dois inteiros seguidos (x e x + 1) sempre têm um par e um ímpar. Por isso a soma deles, 2x + 1, é sempre ímpar.",
+      },
+      {
+        termo: "Produto",
+        faz: "Basta um fator par para o produto ser par. Ímpar × ímpar = ímpar. Então: se um produto é par, pelo menos um fator é par; se o cubo de um inteiro é ímpar, o número é ímpar.",
+      },
+      {
+        termo: "Muitas parcelas",
+        faz: "Numa soma, conte os ímpares: quantidade par de ímpares dá soma par; quantidade ímpar de ímpares dá soma ímpar. Os pares não mudam nada. Três ímpares e três pares: soma ímpar.",
+      },
+      {
+        parte: "4. Racionais",
         termo: "Racionais (ℚ)",
-        faz: "Podem ser escritos como fração de inteiros, com denominador diferente de zero.",
+        faz: "Podem ser escritos como fração a/b de inteiros, com b diferente de zero. Exemplos: 1/2 = 0,5; 5 = 5/1; −3/4.",
+      },
+      {
+        termo: "Quem é racional",
+        faz: "Os inteiros, os decimais finitos (como 743,84) e as dízimas periódicas. Todo inteiro é racional: ℤ ⊂ ℚ.",
       },
       {
         termo: "Dízima periódica",
-        faz: "Decimal infinito com repetição. É racional, porque vira fração.",
+        faz: "Decimal infinito com repetição. É racional, porque vira fração. Exemplos: 0,333…; 1,6767…; 0,2222…",
       },
       {
         termo: "Fração geratriz",
-        faz: "É a fração que gera a dízima. Na dízima simples, o denominador tem um 9 por algarismo do período.",
-        pista: "Na composta, cada algarismo antes do período acrescenta um 0 depois dos noves.",
+        faz: "É a fração que gera a dízima. Na dízima simples, o denominador tem um 9 por algarismo do período: 0,222… = 2/9; 0,333… = 3/9 = 1/3.",
+        pista: "As dízimas têm aula própria (aula 5, frações).",
       },
       {
+        parte: "5. Irracionais e reais",
         termo: "Irracionais",
         faz: "Decimal infinito e não periódico: √2, π, e. Não viram fração de inteiros.",
+        pista: "Símbolo: 𝕀 ou ℝ − ℚ (os reais que não são racionais).",
+      },
+      {
+        termo: "Os irracionais famosos",
+        faz: "π ≈ 3,14159…; o número e (de Euler) ≈ 2,71828…; a razão áurea φ = (1 + √5)/2 ≈ 1,618…",
+      },
+      {
+        termo: "Raízes",
+        faz: "Raiz não exata é irracional: √2, √3, √5. Raiz exata não é: √4 = 2 é natural.",
       },
       {
         termo: "Reais (ℝ)",
-        faz: "Racionais e irracionais juntos. Raiz quadrada de negativo fica fora.",
+        faz: "Racionais e irracionais juntos: todos os números do dia a dia. Raiz quadrada de negativo fica fora.",
+        pista: "Cadeia: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ. Os irracionais ficam ao lado dos racionais, sem se misturar.",
       },
       {
         termo: "Intervalos",
-        faz: "Colchete fechado inclui o extremo; parêntese ou colchete aberto não inclui.",
+        faz: "Colchete fechado inclui o extremo; parêntese ou colchete aberto não inclui. [−7, 5] são todos os reais de −7 a 5, com os dois extremos.",
+      },
+      {
+        parte: "6. Complexos",
+        termo: "Complexos (ℂ)",
+        faz: "Números da forma z = a + bi, com a e b reais e i = √−1 (unidade imaginária).",
+      },
+      {
+        termo: "Real é complexo",
+        faz: "Com b = 0, sobra z = a: todo real é complexo (ℝ ⊂ ℂ). O contrário não vale: 2 + i é complexo e não é real.",
+      },
+      {
+        parte: "7. Operações: o que dá sempre",
+        termo: "Soma",
+        faz: "Sempre fecha em ℕ, ℤ, ℚ e ℝ. Nos irracionais, não: (3 + √5) + (3 − √5) = 6.",
+      },
+      {
+        termo: "Subtração",
+        faz: "Sempre fecha em ℤ, ℚ e ℝ. Em ℕ, não: 10 − 100 = −90. Nos irracionais, também não: (√3 + 1) − √3 = 1.",
+      },
+      {
+        termo: "Multiplicação",
+        faz: "Sempre fecha em ℕ, ℤ, ℚ e ℝ. Nos irracionais, não: √2 × √8 = √16 = 4.",
+      },
+      {
+        termo: "Divisão",
+        faz: "Sempre fecha só em ℚ e ℝ (sem dividir por zero). Em ℕ: 1 ÷ 2 = 0,5. Em ℤ: 5 ÷ (−2) = −2,5. Nos irracionais: √50 ÷ √2 = √25 = 5.",
+        pista: "De dois irracionais divididos, só se garante que o resultado é real.",
+      },
+      {
+        termo: "Racional com irracional",
+        faz: "Racional ± irracional dá sempre irracional. Racional diferente de zero × irracional também dá sempre irracional: 3 × √2 é irracional.",
+        pista: "Com o zero não vale: 0 × √2 = 0.",
+      },
+      {
+        termo: "Contraexemplo",
+        faz: "Para mostrar que um “sempre” é falso, basta um caso que não funciona. Para irracionais, os casos mais usados são raízes que se completam (√2 × √8) e somas que se cancelam (a + √2 com a − √2).",
+      },
+      {
+        parte: "8. Pegadinhas das questões",
+        termo: "Soma racional",
+        faz: "A soma pode ser racional sem que as parcelas sejam: (2 + √3) + (2 − √3) = 4. Logo, “a + b é racional só se a e b forem racionais” está errado.",
+      },
+      {
+        termo: "Raiz de número entre 0 e 1",
+        faz: "A raiz fica maior que o número: √0,04 = 0,2 e √0,8 ≈ 0,89. Se M² = 0,8, então M é irracional, mas maior que 0,8.",
+      },
+      {
+        termo: "Raiz dentro de raiz",
+        faz: "Parecer irracional não basta. Exemplo: 4 + 2√3 = (1 + √3)² e 4 − 2√3 = (√3 − 1)². Então √(4 + 2√3) − √(4 − 2√3) = (1 + √3) − (√3 − 1) = 2, racional.",
+        pista: "Outra saída: chame a expressão de x, eleve ao quadrado e use (a + b)(a − b) = a² − b². No fim, descarte o sinal que não faz sentido.",
+      },
+      {
+        termo: "Comparar decimais",
+        faz: "Compare casa por casa: e = 2,7182… é menor que 2,72. E a diferença entre e e uma dízima periódica (racional) é irracional.",
+      },
+      {
+        termo: "Quadrado e desigualdade",
+        faz: "Com negativos, a > b não garante a² > b². Exemplo: 1 > −2, mas 1² = 1 é menor que (−2)² = 4.",
+      },
+      {
+        termo: "Menor elemento",
+        faz: "Todo conjunto não vazio de naturais (ou de inteiros positivos) tem um menor elemento. Nos racionais e nos reais isso falha: no intervalo aberto (10, 15) sempre existe um número mais perto de 10, e não há um menor.",
+      },
+      {
+        parte: "9. Revisão: palavras de conjuntos",
+        termo: "Não A",
+        faz: "Tudo o que está fora de A: o complementar de A.",
+      },
+      {
+        termo: "A mas não B",
+        faz: "O que está em A e fora de B: A − B.",
+      },
+      {
+        termo: "Nem A nem B",
+        faz: "O que está fora dos dois: o complementar de A ∪ B, que é igual a A' ∩ B'.",
+      },
+      {
+        parte: "10. Extra dos slides: conectivos lógicos",
+        termo: "Conectivos",
+        faz: "~ ou ¬ é “não” (negação). ∧ é “e” (conjunção). ∨ é “ou” (disjunção). → é “se…, então…” (condicional). ↔ é “se e somente se” (bicondicional).",
+      },
+      {
+        termo: "Ordem dos conectivos",
+        faz: "Sem parênteses, resolve-se primeiro ~, depois ∧, depois ∨, depois → e, por último, ↔. Parênteses vêm antes de tudo. Assim, ~p → q ∧ r se lê (~p) → (q ∧ r).",
+        pista: "Alguns materiais põem ∧ e ∨ no mesmo nível. Quando há risco de dúvida, a questão costuma trazer parênteses.",
       },
     ],
     cuidado:
-      "Parecer irracional não basta: faça a conta antes. √2 · √8 = 4 e √0,04 = 0,2, e os dois resultados são racionais.",
+      "Parecer irracional não basta: faça a conta antes. √2 · √8 = 4 e √0,04 = 0,2, e os dois resultados são racionais. Para derrubar um “sempre”, basta um contraexemplo. O que vale sempre: racional com racional (+, −, × e ÷ por número diferente de zero) dá racional; racional com irracional (+ e −, ou × por racional diferente de zero) dá irracional.",
   },
   questoes: [
     {
