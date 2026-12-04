@@ -4,37 +4,119 @@ export const AULA: AulaEscrita = {
   aula: "rlm-06",
   resumo: {
     ideia:
-      "A regra de três resolve problemas em que uma grandeza depende de outra. Antes de montar a conta, descubra se as grandezas andam juntas ou em sentido contrário.",
+      "A regra de três acha um valor desconhecido quando as grandezas são proporcionais. Antes de qualquer conta, descubra se elas andam juntas (diretas) ou em sentido contrário (inversas): é aí que a prova costuma derrubar. São 6 blocos: grandezas proporcionais; regra de três simples; usos da regra de três simples; equivalências; regra de três composta; problemas de equipe.",
     itens: [
       {
+        parte: "1. Grandezas proporcionais",
+        termo: "Regra de três",
+        faz: "É um jeito rápido de resolver problemas de proporção. Simples: liga duas grandezas. Composta: liga três ou mais.",
+      },
+      {
         termo: "Diretamente proporcionais",
-        faz: "Uma dobra, a outra dobra. Mais horas, mais quilômetros.",
+        faz: "Uma dobra, a outra dobra. Mais horas de viagem, mais quilômetros; mais quilos, mais dinheiro.",
         pista: "Multiplica cruzado.",
       },
       {
         termo: "Inversamente proporcionais",
-        faz: "Uma dobra, a outra cai pela metade. Mais agentes, menos dias.",
+        faz: "Uma dobra, a outra cai pela metade. Mais agentes, menos dias para o mesmo serviço; mais velocidade, menos tempo no mesmo percurso.",
         pista: "O produto das duas fica constante.",
       },
       {
         termo: "Nem toda relação é proporcional",
-        faz: "Se o lado do quadrado dobra, a área quadruplica. A relação existe, mas não é proporcional.",
+        faz: "Se o lado do quadrado dobra, a área quadruplica: a relação existe, mas não é proporcional. Idade e altura crescem juntas, mas sem proporção. Nesses casos, regra de três não serve.",
       },
       {
+        parte: "2. Regra de três simples",
+        termo: "Montar a tabela",
+        faz: "Uma coluna para cada grandeza. Valores da mesma situação ficam na mesma linha, e o x fica na linha da situação nova.",
+      },
+      {
+        termo: "Regra de três direta",
+        faz: "Multiplique em cruz. 5 kg custam R$ 35; 8 kg custam x: 5 × x = 35 × 8 = 280, então x = R$ 56.",
+      },
+      {
+        termo: "Regra de três inversa",
+        faz: "Multiplique em linha (cada linha com ela mesma), porque o produto é constante. 4 agentes fazem a ronda em 6 h; com 3 agentes: 4 × 6 = 3 × x, então x = 8 h.",
+        pista: "Outro jeito: inverta a coluna da grandeza inversa e multiplique em cruz.",
+      },
+      {
+        termo: "Pela constante",
+        faz: "Dá para resolver sem montar a regra de três: ache a constante e aplique. Direta: 35 ÷ 5 = R$ 7 por kg, e 8 kg = R$ 56. Inversa: 4 × 6 = 24 horas de trabalho; com 3 agentes, 24 ÷ 3 = 8 h.",
+      },
+      {
+        parte: "3. Usos da regra de três simples",
+        termo: "Regra de três com porcentagem",
+        faz: "O total é 100%. Serviço combinado para 40 h por semana ficou 6 h fora do ar e funcionou 34 h: 40 h estão para 100% assim como 34 h estão para x; x = 85%.",
+      },
+      {
+        termo: "Conversão de unidades",
+        faz: "Use o fator dado na questão. Se 1 milha vale 1,6 km, 400 km são 400 ÷ 1,6 = 250 milhas.",
+      },
+      {
+        termo: "Consumo",
+        faz: "Carro que faz 12 km por litro gasta, em 540 km, 540 ÷ 12 = 45 L, que são 45 dm³.",
+      },
+      {
+        termo: "Ritmo e tempo",
+        faz: "Ache o tamanho do trabalho primeiro. Quem digita 60 palavras por minuto e leva 30 min faz um texto de 1.800 palavras. Para fazer em 24 min: 1.800 ÷ 24 = 75 palavras por minuto.",
+      },
+      {
+        termo: "Medida pela foto",
+        faz: "Um objeto de tamanho conhecido serve de régua. Se uma caneta de 15 cm aparece com 60% do comprimento de uma pegada, a pegada mede 15 ÷ 0,6 = 25 cm.",
+      },
+      {
+        termo: "Resposta em horas e minutos",
+        faz: "Se a conta dá hora com vírgula, multiplique a parte decimal por 60. 8,5 h = 8 h 30 min; 7,25 h = 7 h 15 min; 2,35 h = 2 h 21 min.",
+      },
+      {
+        parte: "4. Equivalências",
+        termo: "Trocar por equivalente",
+        faz: "Se dois tipos de trabalhador ou de máquina fazem o mesmo serviço, converta tudo para um tipo só. 3 máquinas grandes fazem o mesmo que 5 pequenas: 6 grandes e 2 pequenas valem 10 + 2 = 12 pequenas.",
+        pista: "Depois, regra de três normal: se 5 pequenas levam 24 dias, 12 pequenas levam 5 × 24 ÷ 12 = 10 dias (inversa).",
+      },
+      {
+        termo: "Eficiência diferente",
+        faz: "Se um aprendiz rende 80% de um profissional, cada aprendiz vale 0,8 profissional. 3 profissionais e 5 aprendizes = 3 + 4 = 7 profissionais.",
+      },
+      {
+        termo: "Produtos de tamanhos diferentes",
+        faz: "Se uma peça grande dá o dobro do trabalho de uma pequena, conte tudo em peças pequenas: 4 grandes e 3 pequenas equivalem a 8 + 3 = 11 pequenas.",
+      },
+      {
+        parte: "5. Regra de três composta",
         termo: "Regra de três composta",
-        faz: "Compare cada grandeza com a que se quer achar, sempre uma de cada vez, e mantenha as outras fixas.",
+        faz: "Liga três grandezas ou mais. Ponha a grandeza do x na primeira coluna: ela é a referência. Compare cada outra grandeza com a referência, uma de cada vez, imaginando as demais paradas.",
       },
       {
         termo: "Montagem da composta",
-        faz: "Grandeza direta entra como está; grandeza inversa entra invertida. Depois, multiplique tudo.",
+        faz: "A razão da referência é igual ao produto das outras razões: direta entra como está; inversa entra invertida. 6 pedreiros fazem 30 m de muro em 5 dias; quantos fazem 48 m em 4 dias? Metros: direta. Dias: inversa (menos dias, mais pedreiros). 6/x = 30/48 × 4/5 = 1/2, então x = 12.",
+        pista: "Com quatro grandezas ou mais, siga igual: uma razão para cada grandeza, invertendo só as inversas.",
       },
       {
+        termo: "Conferir pela constante",
+        faz: "Serviço ÷ (pessoas × tempo) é constante. 30 ÷ (6 × 5) = 1 m por pedreiro por dia; 48 ÷ (12 × 4) = 1. Confere.",
+      },
+      {
+        parte: "6. Problemas de equipe",
         termo: "Trabalho total",
-        faz: "Em problemas de equipe, pense em agentes × dias. Ao mudar a equipe no meio, calcule só o que falta.",
+        faz: "Em problemas de equipe, pense em pessoas × dias (× horas por dia, se houver): é o tamanho do serviço. 10 pessoas em 12 dias = 120 pessoas-dia. Com 15 pessoas: 120 ÷ 15 = 8 dias.",
+      },
+      {
+        termo: "Reforço desde o início",
+        faz: "Some as pessoas e faça a inversa. 20 operários fariam a obra em 18 dias; com reforço de 25 (45 no total): 20 × 18 ÷ 45 = 8 dias.",
+      },
+      {
+        termo: "Mudança no meio do serviço",
+        faz: "Calcule só o que falta. 10 pessoas fariam em 12 dias (120 pessoas-dia). Depois de 4 dias, faltam 120 − 40 = 80 pessoas-dia. Chegam mais 6 (16 no total): 80 ÷ 16 = 5 dias. Total: 4 + 5 = 9 dias.",
+      },
+      {
+        termo: "Demanda que muda",
+        faz: "Se a demanda e a jornada mudam juntas, monte a composta. 10 técnicos, 8 h por dia, atendem toda a demanda. A demanda sobe 50% e a jornada cai para 6 h: técnicos = 10 × 1,5 × 8/6 = 20, ou seja, 10 novos.",
+        pista: "Se a conta der número quebrado de pessoas, arredonde para cima: 13,2 técnicos viram 14.",
       },
     ],
     cuidado:
-      "Horas e minutos não são decimais: 3 h 15 min são 195 minutos, e não 3,15 horas.",
+      "Antes de montar a conta, pergunte se cada grandeza é direta ou inversa em relação à do x: trocar uma pela outra é o erro mais comum. E horas e minutos não são decimais: 3 h 15 min são 195 minutos (3,25 h), e não 3,15 h.",
   },
   questoes: [
     {
