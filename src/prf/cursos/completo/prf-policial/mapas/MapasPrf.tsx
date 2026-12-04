@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import { useContext, useEffect, useMemo, useState, type CSSProperties } from "react";
+import { RotuloAula } from "../../rotuloAula";
 import { Arvore, Barra, Estrada, Nota, diaCurto, plural } from "./Poster";
 import { nomeAula } from "../../../../aulas/rotulos";
 import type { AulaCurso, GrupoCurso } from "../../../../aulas/tipos";
@@ -226,6 +227,7 @@ interface TelaMapaProps {
 const FORMULAS_EXATAS: Record<string, Formula[]> = { ...FORMULAS_RLM, ...FORMULAS_FISICA };
 
 function TelaMapa({ materia, posicao, memoria, revisadoEm, onMemoria, onRevisado, onTela, onAbrirAula }: TelaMapaProps) {
+  const botaoAula = useContext(RotuloAula);
   const { grupo, itens } = materia;
   const { aula, mapa } = itens[posicao];
   const anterior = itens[posicao - 1];
@@ -354,7 +356,7 @@ function TelaMapa({ materia, posicao, memoria, revisadoEm, onMemoria, onRevisado
         </button>
         {!mapa.complemento && (
           <button className="botao prf-mapa-botao" onClick={onAbrirAula}>
-            <Emoji e="🎬" /> Abrir a aula
+            <Emoji e={botaoAula.emoji} /> {botaoAula.texto}
           </button>
         )}
       </div>

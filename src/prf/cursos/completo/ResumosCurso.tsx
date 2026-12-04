@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { ResumoRapido, type TelaAulas } from "../../aulas/AulasCurso";
 import type { ResumoAula } from "../../aulas/resumos/tipos";
 import { nomeAula } from "../../aulas/rotulos";
@@ -8,13 +8,28 @@ interface ResumosCursoProps {
   /** As matérias com aulas de estudo, na ordem do curso. */
   materias: GrupoCurso[];
   resumos: Record<string, ResumoAula>;
-  onAbrirAula: (tela: TelaAulas) => void;
+  /** Sem ele, o resumo não mostra o botão da aula (curso cujas aulas em vídeo são outras). */
+  onAbrirAula?: (tela: TelaAulas) => void;
+  /** Matéria e resumo abertos ao entrar na aba (vindo dos mapas, do livro ou de um módulo). */
+  foco?: TelaAulas;
+  /** Questões de fixação da aula, para o curso que não as mostra na aba Aulas. */
+  questoes?: { quantas: (aula: string) => number; onFixar: (aula: string) => void };
 }
 
 /** A aba Resumos: os mesmos resumos do fim das aulas, por matéria, para revisar sem abrir aula por aula. */
-export default function ResumosCurso({ materias, resumos, onAbrirAula }: ResumosCursoProps) {
-  const [aberta, setAberta] = useState<string | null>(null);
+export default function ResumosCurso({ materias, resumos, onAbrirAula, foco, questoes }: ResumosCursoProps) {
+  const [aberta, setAberta] = useState<string | null>(foco?.grupo ?? null);
   const materia = materias.find((m) => m.id === aberta);
+
+  // O resumo pedido já vem aberto; a rolagem espera a troca de aba subir a página.
+  useEffect(() => {
+    if (!foco?.aula) return;
+    const t = window.setTimeout(
+      () => document.getElementById(`resumo-${foco.aula}`)?.scrollIntoView({ block: "start" }),
+      50,
+    );
+    return () => window.clearTimeout(t);
+  }, [foco]);
 
   if (!materia) {
     return (
@@ -58,12 +73,19 @@ export default function ResumosCurso({ materias, resumos, onAbrirAula }: Resumos
       </h2>
       <div className="prf-resumos-lista">
         {comResumo.map((a) => (
-          <details key={a.id} className="prf-resumo-aula">
+          <details key={a.id} id={`resumo-${a.id}`} className="prf-resumo-aula" open={a.id === foco?.aula || undefined}>
             <summary>{nomeAula(a)}</summary>
             <ResumoRapido resumo={resumos[a.id]} />
-            <button className="botao" onClick={() => onAbrirAula({ grupo: materia.id, aula: a.id })}>
-              Abrir a aula
-            </button>
+            {onAbrirAula && (
+              <button className="botao" onClick={() => onAbrirAula({ grupo: materia.id, aula: a.id })}>
+                Abrir a aula
+              </button>
+            )}
+            {questoes && questoes.quantas(a.id) > 0 && (
+              <button className="botao botao-ouro" onClick={() => questoes.onFixar(a.id)}>
+                Questões desta aula ({questoes.quantas(a.id)})
+              </button>
+            )}
           </details>
         ))}
       </div>

@@ -32,19 +32,20 @@ export const CURSOS: Curso[] = [
   },
   // Concursos previstos para 2027. Por enquanto só com as aulas (vídeos e PDFs do Drive), como a aba Aulas da PRF ADM;
   // o que ainda não tem material fica na central como "Em breve".
-  {
-    id: "prf-policial",
-    sigla: "PRF",
-    nome: "PRF — Policial Rodoviário Federal",
-    orgao: "Polícia Rodoviária Federal · nível superior",
-    disponivel: true,
-  },
-  // Curso mais novo da PRF (Drive, 28/11/26): só aulas, PDFs, Semana e Cronograma.
+  // Curso principal desde 03/12/26: aulas novas da PRF (Drive, 28/11/26) e todo o conteúdo da PRF Policial
+  // (questões, resumos, mapas, Livro do CTB, infrações e redação), com o mesmo progresso.
   {
     id: "prf-policial-2",
     sigla: "PRF",
     nome: "PRF — Policial Rodoviário Federal (curso 2)",
-    orgao: "Polícia Rodoviária Federal · nível superior · curso atualizado (nov/2026)",
+    orgao: "Polícia Rodoviária Federal · nível superior · curso principal (aulas de nov/2026)",
+    disponivel: true,
+  },
+  {
+    id: "prf-policial",
+    sigla: "PRF",
+    nome: "PRF — Policial Rodoviário Federal",
+    orgao: "Polícia Rodoviária Federal · nível superior · curso 1 (secundário)",
     disponivel: true,
   },
   {

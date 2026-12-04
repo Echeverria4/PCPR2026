@@ -38,7 +38,7 @@ export default function Tempo({ onAbrir }: { onAbrir: AbrirCurso }) {
   const de = maisDias(segundaAtual, -7 * semanasAtras);
   const ate = maisDias(de, 7);
   const hoje = base.painel.hoje;
-  const principal = base.painel.principal ?? INFO_CURSO["prf-policial"];
+  const principal = base.painel.principal ?? INFO_CURSO["prf-policial-2"];
 
   const semana = useMemo(() => {
     const dias = DIAS.map((rotulo, i) => {

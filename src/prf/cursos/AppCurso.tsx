@@ -49,6 +49,7 @@ const CURSOS_SO_AULAS: Partial<Record<CursoId, CursoSoAulas>> = {
     brasao: prfBrasao,
     brasaoAlt: "Brasão da Polícia Rodoviária Federal",
     aulas: () => import("./dados/prf-policial-2"),
+    completo: () => import("./completo/prf-policial-2"),
   },
   "pf-agente": {
     curto: "PF Agente",
@@ -69,18 +70,21 @@ const nomeDoCurso = (id: CursoId) => CURSOS.find((c) => c.id === id)?.nome ?? id
 function catalogoDe(id: CursoId, curto: string, grupos: GrupoCurso[]): Catalogo {
   const nome = nomeDoCurso(id);
   const chave = (parte: string) => `curso:${id}:${parte}:v1`;
+  // A PRF Policial 2 usa a meta e o caderno da PRF Policial: o estudo é um só, com aulas de dois cursos.
+  const base = id === "prf-policial-2" ? "prf-policial" : id;
+  const comum = (parte: string) => `curso:${base}:${parte}:v1`;
   return {
     id,
     nome,
     grupos,
-    chaves: { estudo: chave("estudo"), meta: chave("meta"), caderno: chave("caderno"), semana: chave("semana") },
+    chaves: { estudo: chave("estudo"), meta: comum("meta"), caderno: comum("caderno"), semana: chave("semana") },
     comecoEstudo: 0,
     comecoMeta: null,
     caderno: {
-      tag: `caderno-${id}`,
+      tag: `caderno-${base}`,
       titulo: `Caderno ${curto}`,
       cabecalho: `Caderno · ${nome}`,
-      arquivo: `caderno-${id}`,
+      arquivo: `caderno-${base}`,
     },
   };
 }

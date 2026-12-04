@@ -121,7 +121,7 @@ export function Redacoes({ onAbrir }: HubProps) {
           titulo="Discursiva Cebraspe · PRF Policial"
           sub={`${TEMAS_POL} temas + Redação Oficial (Manual da Presidência)`}
           acoes={
-            <button type="button" className="botao botao-ouro" onClick={() => onAbrir("prf-policial", { aba: "redacao" })}>
+            <button type="button" className="botao botao-ouro" onClick={() => onAbrir("prf-policial-2", { aba: "redacao" })}>
               {pol.atual ? `Continuar o tema ${pol.atual} →` : "Abrir a redação →"}
             </button>
           }

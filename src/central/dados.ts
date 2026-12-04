@@ -41,8 +41,9 @@ const novo = (id: CursoEstudo, curto: string, em: string, banco: boolean): InfoC
 });
 
 export const CURSOS_ESTUDO: InfoCurso[] = [
+  // A PRF Policial 2 é o curso principal: usa a meta e o banco da PRF Policial (as respostas contam lá, uma vez só).
+  { ...novo("prf-policial-2", "PRF Policial 2", "na PRF Policial 2", false), chaveMeta: "curso:prf-policial:meta:v1" },
   novo("prf-policial", "PRF Policial", "na PRF Policial", true),
-  novo("prf-policial-2", "PRF Policial 2", "na PRF Policial 2", false),
   {
     id: "prf-adm",
     curto: "PRF ADM",
@@ -468,7 +469,9 @@ export function montarPainel(agora: number): Painel {
         q.info.id === "prf-policial"
           ? nomeMateriaPol(grupoDaAula(aulaDaQuestao(ultima.questionId) ?? ultima.materia))
           : (PRF_NOMES[ultima.materia as MateriaPrfId] ?? ultima.materia);
-      continuar = { curso: q.info.id, tipo: "treino", titulo: `Treino de questões · ${materia}`, quando: ms };
+      // O treino da PRF Policial continua no curso principal, que usa o mesmo banco.
+      const curso = q.info.id === "prf-policial" ? "prf-policial-2" : q.info.id;
+      continuar = { curso, tipo: "treino", titulo: `Treino de questões · ${materia}`, quando: ms };
     }
   }
   const principal = continuar ? INFO_CURSO[continuar.curso] : null;

@@ -315,7 +315,8 @@ export default function Cursos({ onAbrir }: CursosProps) {
       const { vistos, ultimo } = resumoAulas(curso.id, totais);
       const feito = totais.blocos > 0 ? Math.round((vistos / totais.blocos) * 100) : 0;
       const banco = TOTAIS_BANCO[curso.id];
-      const treino = banco ? progressoDoCurso(curso.id).total() : null;
+      // A PRF Policial 2 responde no banco da PRF Policial.
+      const treino = banco ? progressoDoCurso(curso.id === "prf-policial-2" ? "prf-policial" : curso.id).total() : null;
       return (
         <CartaoCurso
           curso={curso}

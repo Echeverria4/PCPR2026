@@ -37,7 +37,7 @@ const AULAS: Record<CursoCronograma, () => Promise<{ GRUPOS: GrupoCurso[] }>> = 
 /** Botões que cada curso abre a partir daqui (o caderno fica dentro do curso). */
 const DESTINOS: Record<CursoCronograma, Destino[]> = {
   "prf-policial": ["aula", "questoes", "erros", "simulado", "resumos", "mapas", "redacao"],
-  "prf-policial-2": ["aula"],
+  "prf-policial-2": ["aula", "questoes", "erros", "simulado", "resumos", "mapas", "redacao"],
   "pf-agente": ["aula"],
   pmpr: ["aula"],
   "banco-brasil": ["aula"],
@@ -117,7 +117,7 @@ export default function HojeCronograma({ painel, onAbrir }: Props) {
 
   // ---------- sem cronograma: convite para montar ----------
   if (!curso || !plano || !info) {
-    const alvo: CursoCronograma = temCronograma(principal) ? principal : "prf-policial";
+    const alvo: CursoCronograma = temCronograma(principal) ? principal : "prf-policial-2";
     const meta = painel.principal ? painel.metaMin * 60_000 : 0;
     return (
       <section className="cx-card cx-hoje" aria-label="Hoje no cronograma">

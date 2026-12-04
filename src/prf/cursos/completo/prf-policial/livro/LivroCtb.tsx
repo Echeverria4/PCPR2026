@@ -1,4 +1,5 @@
-import { Fragment, useEffect, useMemo, useState, type ReactNode } from "react";
+import { Fragment, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { RotuloAula } from "../../rotuloAula";
 import texto from "./ctb.json?raw";
 import { MAPA_DO_CAPITULO } from "./mapas";
 import { alternarLido, lerProgresso, salvarModoMemoria, salvarNotas, type ProgressoLivro } from "./progresso";
@@ -743,6 +744,7 @@ interface LigacoesProps {
 
 /** Botões para o mapa, as questões e a aula do curso que tratam do mesmo assunto. */
 function Ligacoes({ aula, onAbrirMapa, onAbrirAula, onQuestoes, questoesDaAula }: LigacoesProps) {
+  const botaoAula = useContext(RotuloAula);
   const info = AULAS_TRANSITO.get(aula);
   const questoes = questoesDaAula ? questoesDaAula(aula) : 1;
   return (
@@ -756,7 +758,7 @@ function Ligacoes({ aula, onAbrirMapa, onAbrirAula, onQuestoes, questoesDaAula }
         </button>
       )}
       <button className="botao prf-mapa-botao" data-livro-aula onClick={() => onAbrirAula(aula)}>
-        <Emoji e="🎬" /> Abrir a aula
+        <Emoji e={botaoAula.emoji} /> {botaoAula.texto}
       </button>
       {info && (
         <p className="prf-livro-aula">

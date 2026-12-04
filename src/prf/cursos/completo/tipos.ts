@@ -1,4 +1,5 @@
 import type { AttemptRecord, Question } from "../../../lib/types";
+import type { CursoId } from "../../../data/cursos";
 import type { ComponentType } from "react";
 import type { TelaAulas } from "../../aulas/AulasCurso";
 import type { ExemploResolvido, Formula, ResumoAula } from "../../aulas/resumos/tipos";
@@ -42,6 +43,17 @@ export interface DadosCursoCompleto {
   livro?: () => Promise<{ default: ComponentType<PropsLivro> }>;
   /** Módulos extras dentro de uma matéria da aba Aulas, carregados só quando abertos. */
   modulos?: ModuloCurso[];
+  /**
+   * Curso que usa o conteúdo de outro (questões, resumos, mapas, livro, redação) com aulas próprias em vídeo.
+   * As respostas ficam no curso de origem, então o progresso é o mesmo nos dois. As aulas e o cronograma
+   * continuam as do curso; o resto segue as matérias de origem.
+   */
+  conteudo?: {
+    curso: CursoId;
+    grupos: GrupoCurso[];
+    /** Matérias de origem de cada matéria das aulas; sem entrada, vale o mesmo id. */
+    materiasDoGrupo: Record<string, string[]>;
+  };
 }
 
 export interface PropsModulo {

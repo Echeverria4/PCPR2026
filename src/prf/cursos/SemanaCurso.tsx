@@ -29,8 +29,34 @@ interface SemanaCursoProps {
     tentativas: TentativaCurso[];
     banco: BancoCurso;
     total: { respondidas: number; acertos: number };
-    onTreinar: (materia: string, topico?: string) => void;
+    /** Treino só das matérias dadas (e do assunto, se vier). */
+    onTreinar: (materias: string[], topico?: string) => void;
+    /** Curso que usa o conteúdo de outro: matérias de origem de cada matéria das aulas (sem entrada, o mesmo id). */
+    materiasDoGrupo?: Record<string, string[]>;
+    /** Nomes das matérias de origem, para os assuntos difíceis. */
+    nomes?: Record<string, string>;
   };
+}
+
+type Conta = { questoes: number; acertos: number };
+
+/** Questões por matéria das aulas; no curso que usa o conteúdo de outro, cada matéria de origem entra uma vez só. */
+function somarPorGrupo(por: Map<string, Conta>, grupos: string[], mapa?: Record<string, string[]>): Map<string, Conta> {
+  if (!mapa) return por;
+  const r = new Map<string, Conta>();
+  const usadas = new Set<string>();
+  for (const g of grupos) {
+    for (const m of mapa[g] ?? [g]) {
+      const n = por.get(m);
+      if (!n || usadas.has(m)) continue;
+      usadas.add(m);
+      const l = r.get(g) ?? { questoes: 0, acertos: 0 };
+      l.questoes += n.questoes;
+      l.acertos += n.acertos;
+      r.set(g, l);
+    }
+  }
+  return r;
 }
 
 const HORA = 60 * 60 * 1000;
@@ -90,14 +116,21 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
 
   const titulo = eAtual ? "Esta semana" : semana === maisDias(atual, -7) ? "Semana passada" : "Semana";
   // Há curso com mais de 20 matérias: a tabela mostra só as que tiveram estudo.
-  const estudadas = r.materias.filter((l) => l.ms > 0 || l.blocos > 0 || qs?.porMateria.has(l.grupo.id));
+  const porGrupo = qs
+    ? somarPorGrupo(
+        qs.porMateria,
+        r.materias.map((l) => l.grupo.id),
+        questoes?.materiasDoGrupo,
+      )
+    : null;
+  const estudadas = r.materias.filter((l) => l.ms > 0 || l.blocos > 0 || porGrupo?.has(l.grupo.id));
   const semNada = r.ms === 0 && r.blocos === 0 && !qs?.questoes;
 
   const sugestoes: Sugestao[] = [];
   if (qs && questoes) {
     // As matérias mais fracas da semana. Sem edital não há peso: vale só o desempenho.
     const fracas = r.materias
-      .map((l) => ({ grupo: l.grupo, n: qs.porMateria.get(l.grupo.id) }))
+      .map((l) => ({ grupo: l.grupo, n: porGrupo?.get(l.grupo.id) }))
       .filter(({ n }) => n && n.questoes >= 5 && n.acertos / n.questoes < ACERTO_BOM)
       .sort((a, b) => a.n!.acertos / a.n!.questoes - b.n!.acertos / b.n!.questoes)
       .slice(0, 2);
@@ -105,7 +138,10 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
       sugestoes.push({
         chave: `reforco-${grupo.id}`,
         texto: `Reforçar ${grupo.nome}: ${pct(n!.acertos, n!.questoes)}% de acerto em ${n!.questoes} questões.`,
-        acao: { rotulo: "Treinar", fazer: () => questoes.onTreinar(grupo.id) },
+        acao: {
+          rotulo: "Treinar",
+          fazer: () => questoes.onTreinar(questoes.materiasDoGrupo?.[grupo.id] ?? [grupo.id]),
+        },
       });
     }
   }
@@ -252,7 +288,7 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
                   </thead>
                   <tbody>
                     {estudadas.map((l) => {
-                      const n = qs?.porMateria.get(l.grupo.id);
+                      const n = porGrupo?.get(l.grupo.id);
                       return (
                         <tr key={l.grupo.id}>
                           <th scope="row">
@@ -321,14 +357,16 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
                     <li key={`${d.materia}|${d.topico}`}>
                       <div className="prf-acomp-dific-texto">
                         <span className="prf-acomp-dific-materia">
-                          {r.materias.find((l) => l.grupo.id === d.materia)?.grupo.nome ?? d.materia}
+                          {questoes?.nomes?.[d.materia] ??
+                            r.materias.find((l) => l.grupo.id === d.materia)?.grupo.nome ??
+                            d.materia}
                         </span>
                         <span className="prf-acomp-dific-topico">{d.topico}</span>
                         <span className="prf-acomp-dific-conta">
                           {plural(d.erros, "erro", "erros")} em {d.total} · {pct(d.total - d.erros, d.total)}% de acerto
                         </span>
                       </div>
-                      <button type="button" className="botao" onClick={() => questoes?.onTreinar(d.materia, d.topico)}>
+                      <button type="button" className="botao" onClick={() => questoes?.onTreinar([d.materia], d.topico)}>
                         Treinar
                       </button>
                     </li>

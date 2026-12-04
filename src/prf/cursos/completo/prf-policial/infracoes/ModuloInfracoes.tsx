@@ -189,7 +189,7 @@ export default function ModuloInfracoes({ onVoltar, onLivro, onAula }: PropsModu
       <nav className="prf-aulas-nav">
         {tela.t === "inicio" ? (
           <button className="prf-voltar" onClick={sair}>
-            ← Aulas de Legislação de Trânsito
+            ← Voltar às aulas
           </button>
         ) : (
           <button className="prf-voltar" onClick={() => ir({ t: "inicio" })}>

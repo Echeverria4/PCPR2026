@@ -102,7 +102,9 @@ function paraRevisar(p: Painel, onAbrir: AbrirCurso): Recomendacao[] {
       acao: "Refazer",
       // Na PRF Policial, o botão já abre a revisão das erradas (e o quiz volta para o treino).
       onClick: () =>
-        onAbrir(e.curso, e.curso === "prf-policial" ? { aba: "treino", ir: "erros" } : abaTreino(e.curso)),
+        e.curso === "prf-policial"
+          ? onAbrir("prf-policial-2", { aba: "treino", ir: "erros" })
+          : onAbrir(e.curso, abaTreino(e.curso)),
     });
   }
   for (const e of p.esquecidas.slice(0, 1)) {

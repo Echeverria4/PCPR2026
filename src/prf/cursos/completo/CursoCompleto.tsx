@@ -28,6 +28,7 @@ import {
 } from "./sessoes";
 import type { DadosCursoCompleto, PropsLivro, PropsMapas, PropsRedacao, TentativaCurso } from "./tipos";
 import { abaDaEntrada, type EntradaCurso } from "../../../central/entrada";
+import { RotuloAula } from "./rotuloAula";
 
 const AulasCurso = lazy(() => import("../../aulas/AulasCurso"));
 const SemanaCurso = lazy(() => import("../SemanaCurso"));
@@ -88,8 +89,10 @@ export default function CursoCompleto({
   onTrocarCurso,
   entrada,
 }: CursoCompletoProps) {
-  const { banco } = dados;
-  const progresso = useMemo(() => progressoDoCurso(curso), [curso]);
+  const { banco, conteudo } = dados;
+  // Curso com aulas próprias e conteúdo de outro (PRF Policial 2): as respostas ficam no curso de origem.
+  const cursoConteudo = conteudo?.curso ?? curso;
+  const progresso = useMemo(() => progressoDoCurso(cursoConteudo), [cursoConteudo]);
   const [view, setView] = useState<View>(() =>
     abaDaEntrada<AbaCurso>(
       entrada,
@@ -129,6 +132,9 @@ export default function CursoCompleto({
   const Livro = useMemo(() => (dados.livro ? lazy(dados.livro) : null), [dados.livro]);
   // Quem abre o Livro de dentro de um módulo das aulas ganha um botão para voltar a ele (o texto é o nome curto).
   const [retornoLivro, setRetornoLivro] = useState<string | null>(null);
+  // Resumo aberto ao entrar na aba Resumos; a contagem remonta a aba a cada pedido novo.
+  const [focoResumo, setFocoResumo] = useState<TelaAulas | undefined>(undefined);
+  const [vezResumos, setVezResumos] = useState(0);
   // Módulos extras das matérias, como o das infrações de trânsito: o código de cada um só baixa ao abrir.
   const modulosCarregados = useMemo(
     () => (dados.modulos ?? []).map((m) => ({ m, Comp: lazy(m.carregar) })),
@@ -145,6 +151,15 @@ export default function CursoCompleto({
   );
 
   const grupos = gruposAtuais();
+  // Treino, resumos e mapas seguem as matérias do conteúdo; aulas e cronograma, as do próprio curso.
+  const gruposConteudo = conteudo?.grupos ?? grupos;
+  /** Matérias do conteúdo que correspondem a uma matéria das aulas (no curso comum, ela mesma). */
+  const materiasDe = (grupo: string) => conteudo?.materiasDoGrupo[grupo] ?? [grupo];
+  const rotuloAula = useMemo(
+    () => (conteudo ? { emoji: "📚", texto: "Ver o resumo" } : { emoji: "🎬", texto: "Abrir a aula" }),
+    [conteudo],
+  );
+  const grupoDoConteudo = (aula: string) => gruposConteudo.find((g) => g.aulas.some((a) => a.id === aula))?.id;
   const destinosCronograma: Destino[] = [
     "aula",
     "questoes",
@@ -156,17 +171,17 @@ export default function CursoCompleto({
     "caderno",
   ];
   const materias = useMemo(
-    () => grupos.filter((g) => !dados.semQuestoes.includes(g.id)),
-    [grupos, dados.semQuestoes],
+    () => gruposConteudo.filter((g) => !dados.semQuestoes.includes(g.id)),
+    [gruposConteudo, dados.semQuestoes],
   );
-  const nomes = useMemo(() => Object.fromEntries(grupos.map((g) => [g.id, g.nome])), [grupos]);
+  const nomes = useMemo(() => Object.fromEntries(gruposConteudo.map((g) => [g.id, g.nome])), [gruposConteudo]);
   const aulasSemQuestoes = useMemo(
     () =>
       new Set([
-        ...grupos.filter((g) => dados.semQuestoes.includes(g.id)).flatMap((g) => g.aulas.map((a) => a.id)),
+        ...gruposConteudo.filter((g) => dados.semQuestoes.includes(g.id)).flatMap((g) => g.aulas.map((a) => a.id)),
         ...dados.semQuestoes,
       ]),
-    [grupos, dados.semQuestoes],
+    [gruposConteudo, dados.semQuestoes],
   );
   /**
    * No Treino, some a matéria que ficou sem nenhuma questão porque as aulas dela foram escondidas (ex.: Discursivas).
@@ -218,11 +233,11 @@ export default function CursoCompleto({
   }
 
   /** Treino de um assunto difícil da semana: ao terminar, o quiz volta para o acompanhamento. */
-  function treinarDaSemana(materia: string, topico?: string) {
+  function treinarDaSemana(materias: string[], topico?: string) {
     const filtros: FiltrosCurso = {
       ...FILTROS_PADRAO,
-      materias: [materia],
-      topicos: topico ? [chaveAssunto(materia, topico)] : [],
+      materias,
+      topicos: topico ? materias.map((m) => chaveAssunto(m, topico)) : [],
     };
     if (abrirSessao("personalizado", sessaoPersonalizada(banco, filtros, progresso.todasAsRespostas(), erradas)))
       setOrigem("semana");
@@ -246,7 +261,12 @@ export default function CursoCompleto({
         return doCronograma(
           abrirSessao(
             "personalizado",
-            sessaoPersonalizada(banco, { ...FILTROS_PADRAO, materias: [grupo] }, progresso.todasAsRespostas(), erradas),
+            sessaoPersonalizada(
+              banco,
+              { ...FILTROS_PADRAO, materias: materiasDe(grupo) },
+              progresso.todasAsRespostas(),
+              erradas,
+            ),
           ),
         );
       case "erros":
@@ -256,7 +276,7 @@ export default function CursoCompleto({
                 "personalizado",
                 sessaoPersonalizada(
                   banco,
-                  { ...FILTROS_PADRAO, materias: [grupo], situacao: "revisao", quantidade: "todas" },
+                  { ...FILTROS_PADRAO, materias: materiasDe(grupo), situacao: "revisao", quantidade: "todas" },
                   progresso.todasAsRespostas(),
                   erradas,
                 ),
@@ -266,11 +286,13 @@ export default function CursoCompleto({
       case "simulado":
         setView("treino");
         return true;
-      case "mapas":
+      case "mapas": {
         if (!Mapas) return false;
-        setTelaMapas(grupo ? { tipo: "materia", grupo } : { tipo: "inicio" });
+        const m = grupo ? materiasDe(grupo)[0] : null;
+        setTelaMapas(m && gruposConteudo.some((g) => g.id === m) ? { tipo: "materia", grupo: m } : { tipo: "inicio" });
         setView("mapas");
         return true;
+      }
       case "resumos":
         setView("resumos");
         return true;
@@ -303,7 +325,8 @@ export default function CursoCompleto({
     // Ao terminar o quiz, volta para a aba em que o curso abriu (o treino, no "Refazer" da Central).
     if (irDoCronograma(entrada.ir, grupo)) {
       if (view !== "quiz" && view !== "result") setOrigem(view);
-    } else setAvisoEntrada(avisoSemDestino(entrada.ir, grupo ? (nomes[grupo] ?? grupo) : null));
+    } else
+      setAvisoEntrada(avisoSemDestino(entrada.ir, grupo ? (grupos.find((g) => g.id === grupo)?.nome ?? grupo) : null));
     // eslint-disable-next-line react-hooks/exhaustive-deps -- só na abertura do curso
   }, []);
   useEffect(() => {
@@ -332,6 +355,20 @@ export default function CursoCompleto({
     setView("aulas");
   }
 
+  /** Aula do conteúdo (de um mapa, do livro ou de um módulo): no curso com conteúdo de outro, abre o resumo dela. */
+  function abrirConteudo(tela: TelaAulas) {
+    if (!conteudo) return abrirAula(tela);
+    setFocoResumo({ grupo: (tela.aula && grupoDoConteudo(tela.aula)) || tela.grupo, aula: tela.aula });
+    setVezResumos((v) => v + 1);
+    setView("resumos");
+  }
+
+  /** Fixação pedida na aba Resumos: no fim, volta para o mesmo resumo. */
+  function fixarDoResumo(aula: string) {
+    setFocoResumo({ grupo: grupoDoConteudo(aula), aula });
+    fixarAula(aula, QUESTOES_POR_AULA, "resumos");
+  }
+
   function trocarAba(aba: AbaCurso) {
     setRetornoLivro(null);
     // Tocar de novo na aba das aulas volta para a lista das matérias; na da semana, para a semana atual.
@@ -340,6 +377,8 @@ export default function CursoCompleto({
     if (aba === "redacao" && view === "redacao") setTelaRedacao({ tipo: "inicio" });
     if (aba === "mapas" && view === "mapas") setTelaMapas({ tipo: "inicio" });
     if (aba === "livro" && view === "livro") setTelaLivro({ tipo: "inicio" });
+    setFocoResumo(undefined);
+    if (aba === "resumos" && view === "resumos") setVezResumos((v) => v + 1);
     setView(aba);
   }
 
@@ -400,7 +439,7 @@ export default function CursoCompleto({
             setRetornoLivro(m.curto);
             setView("livro");
           }}
-          onAula={(aula) => abrirAula({ grupo: m.grupo, aula })}
+          onAula={(aula) => abrirConteudo({ grupo: m.grupo, aula })}
         />
       </Suspense>
     ),
@@ -435,7 +474,13 @@ export default function CursoCompleto({
       )}
       {view === "aulas" && (
         <Suspense fallback={<div className="vazio">Carregando as aulas…</div>}>
-          <AulasCurso tela={telaAulas} onTela={setTelaAulas} extras={extras} modulos={modulosAulas} />
+          {/* No curso com conteúdo de outro, as aulas têm ids próprios: resumo e fixação ficam na aba Resumos. */}
+          <AulasCurso
+            tela={telaAulas}
+            onTela={setTelaAulas}
+            extras={conteudo ? undefined : extras}
+            modulos={modulosAulas}
+          />
         </Suspense>
       )}
       {view === "semana" && (
@@ -444,7 +489,14 @@ export default function CursoCompleto({
             inicio={semanaAberta}
             onInicio={setSemanaAberta}
             onAbrirAula={abrirAula}
-            questoes={{ tentativas, banco, total: progresso.total(), onTreinar: treinarDaSemana }}
+            questoes={{
+              tentativas,
+              banco,
+              total: progresso.total(),
+              onTreinar: treinarDaSemana,
+              materiasDoGrupo: conteudo?.materiasDoGrupo,
+              nomes: conteudo ? nomes : undefined,
+            }}
           />
         </Suspense>
       )}
@@ -461,12 +513,23 @@ export default function CursoCompleto({
       )}
       {view === "resumos" && (
         <Suspense fallback={<div className="vazio">Carregando os resumos…</div>}>
-          <ResumosCurso materias={materias} resumos={banco.resumos} onAbrirAula={abrirAula} />
+          <ResumosCurso
+            key={vezResumos}
+            materias={materias}
+            resumos={banco.resumos}
+            onAbrirAula={conteudo ? undefined : abrirAula}
+            foco={focoResumo}
+            questoes={
+              conteudo ? { quantas: (aula) => questoesDaAula(banco, aula).length, onFixar: fixarDoResumo } : undefined
+            }
+          />
         </Suspense>
       )}
       {view === "mapas" && Mapas && (
         <Suspense fallback={<div className="vazio">Carregando os mapas…</div>}>
-          <Mapas tela={telaMapas} onTela={setTelaMapas} grupos={grupos} onAbrirAula={abrirAula} />
+          <RotuloAula.Provider value={rotuloAula}>
+            <Mapas tela={telaMapas} onTela={setTelaMapas} grupos={gruposConteudo} onAbrirAula={abrirConteudo} />
+          </RotuloAula.Provider>
         </Suspense>
       )}
       {view === "livro" && Livro && retornoLivro && (
@@ -482,6 +545,7 @@ export default function CursoCompleto({
       )}
       {view === "livro" && Livro && (
         <Suspense fallback={<div className="vazio">Carregando o Livro do CTB…</div>}>
+          <RotuloAula.Provider value={rotuloAula}>
           <Livro
             tela={telaLivro}
             onTela={setTelaLivro}
@@ -489,10 +553,11 @@ export default function CursoCompleto({
               setTelaMapas({ tipo: "mapa", aula });
               setView("mapas");
             }}
-            onAbrirAula={(aula) => abrirAula({ grupo: "transito", aula })}
+            onAbrirAula={(aula) => abrirConteudo({ grupo: "transito", aula })}
             onQuestoes={(aula) => fixarAula(aula, QUESTOES_POR_AULA, "livro")}
             questoesDaAula={(aula) => questoesDaAula(banco, aula).length}
           />
+          </RotuloAula.Provider>
         </Suspense>
       )}
       {view === "redacao" && Redacao && (
@@ -508,7 +573,7 @@ export default function CursoCompleto({
             onFinalizar={finalizarQuiz}
             onSair={voltar}
             gravacao={progresso.gravacao}
-            curso={curso}
+            curso={cursoConteudo}
             envolverQuestao={comCaneta}
             jaRespondidas={sessao.jaRespondidas}
           />
