@@ -4,48 +4,731 @@ export const AULA: AulaEscrita = {
   aula: "transito-08",
   resumo: {
     ideia:
-      "Penalidade pune a infração. Medida administrativa protege a segurança no momento e complementa a punição. O processo tem prazos curtos, e perder um deles pode encerrar o direito de punir.",
+      "Penalidade pune a infração. Medida administrativa protege a segurança no momento e complementa a punição. O processo tem prazos curtos, e perder um deles pode encerrar o direito de punir. São 32 blocos: quem aplica; lista de penalidades; quem responde; carga e peso; indicação do condutor; multa; pontos; suspensão por pontos; suspensão por infração específica; atividade remunerada; fim da suspensão; cassação; advertência; reciclagem e infrações somadas; registro positivo; medidas administrativas; retenção; remoção: devolução; remoção: custos e prazos; recolhimento de documentos; transbordo, animais e exames; álcool e recusa; pesagem, fuga e tacógrafo; abandono e leilão; auto de infração; julgamento e prazos; notificações; pagamento; recurso à Jari; segunda instância e fim; detalhes da resolução do processo; leituras de prova.",
     itens: [
       {
+        parte: "1. Quem aplica o quê",
+        termo: "Autoridade de trânsito",
+        faz: "Dirigente máximo do órgão ou entidade executivo do sistema nacional de trânsito, ou pessoa credenciada por ele. Exemplo: o diretor do órgão estadual de trânsito.",
+      },
+      {
+        termo: "Agente da autoridade",
+        faz: "Quem fiscaliza na via: agente de trânsito, policial rodoviário federal e, por convênio, policial militar designado. Lavra o auto de infração.",
+        pista: "O PRF é agente da autoridade, e não autoridade de trânsito.",
+      },
+      {
+        termo: "Penalidade só pela autoridade",
+        faz: "A penalidade é imposta só pela autoridade de trânsito, depois do processo administrativo. O agente nunca “multa na hora”: ele autua.",
+      },
+      {
+        termo: "Medida pela autoridade ou agente",
+        faz: "A medida administrativa pode ser adotada pela autoridade ou pelo agente, na hora da infração, sem processo antes.",
+      },
+      {
+        termo: "Penalidade × medida",
+        faz: "Penalidade: vem depois do processo e castiga a pessoa. Medida: age na hora sobre o veículo, o documento ou a carga, para proteger a segurança.",
+        pista: "Retenção, remoção e recolhimento nunca são penalidade.",
+      },
+      {
+        parte: "2. Lista de penalidades (art. 256)",
+        termo: "As penalidades do CTB",
+        faz: "Advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da PPD e frequência obrigatória em curso de reciclagem.",
+      },
+      {
+        termo: "Apreensão do veículo",
+        faz: "Deixou de ser penalidade em 2016 (Lei 13.281). Questão que a cita como penalidade atual está errada.",
+      },
+      {
+        termo: "Cassação da PPD",
+        faz: "Aparece na lista, mas o artigo que a regularia foi vetado. Em prova de lista, conta como penalidade prevista no art. 256.",
+      },
+      {
+        termo: "Esfera penal à parte",
+        faz: "Aplicar penalidade de trânsito não afasta a punição pelo crime de trânsito. São esferas diferentes e as duas podem correr juntas.",
+      },
+      {
+        termo: "Comunicação da penalidade",
+        faz: "A penalidade é comunicada aos órgãos de licenciamento do veículo e de habilitação do condutor. Fica no registro nacional de infrações e trava o licenciamento até ser resolvida.",
+      },
+      {
+        termo: "Não são penalidades",
+        faz: "Advertência verbal, retenção, remoção, recolhimento de documento, transbordo e levar o condutor à delegacia.",
+      },
+      {
+        parte: "3. Quem responde (art. 257)",
         termo: "Quem responde",
         faz: "Proprietário: documento e conservação. Condutor: atos ao dirigir. Embarcador e transportador: excesso de peso.",
       },
       {
+        termo: "Proprietário: sempre",
+        faz: "Responde sempre pela regularização e formalidades do veículo, pela conservação, pelas características originais e por deixar dirigir só quem tem habilitação compatível.",
+        pista: "Dirigir com pneu careca: o defeito de conservação é do dono.",
+      },
+      {
+        termo: "Condutor: atos ao volante",
+        faz: "Responde pelas infrações que vêm de atos praticados na direção: cinto, velocidade, celular, ultrapassagem, tempo de direção.",
+        pista: "Passar do tempo de direção é ato na direção: responde o condutor.",
+      },
+      {
+        termo: "Responsabilidade solidária",
+        faz: "Quando dono e condutor falham juntos, os dois são punidos ao mesmo tempo, e cada um responde pela sua parte.",
+        pista: "Condutor sem CNH: um auto para ele (art. 162) e outro para o dono que permitiu (art. 164).",
+      },
+      {
+        termo: "Exceções: outros infratores",
+        faz: "O CTB também pune pessoas físicas ou jurídicas com deveres próprios. Exemplos: a seguradora que não comunica a perda total e quem deixa obstáculo na via sem sinalizar.",
+      },
+      {
+        parte: "4. Carga e peso: embarcador e transportador",
+        termo: "Embarcador × transportador",
+        faz: "Embarcador é o dono da carga, quem emite a nota fiscal. Transportador é quem leva a carga.",
+      },
+      {
+        termo: "Embarcador sozinho",
+        faz: "Responde pelo excesso nos eixos ou no peso bruto total quando, ao mesmo tempo, é o único remetente e declarou na nota peso menor que o pesado na balança.",
+        pista: "Nota diz 8 t, balança mostra 9 t de carga: culpa de quem emitiu a nota.",
+      },
+      {
+        termo: "Transportador sozinho",
+        faz: "Responde pelo excesso nos eixos ou quando a carga de mais de um embarcador ultrapassa o peso bruto total.",
+        pista: "Juntou cargas de vários clientes e passou do limite: culpa de quem juntou.",
+      },
+      {
+        termo: "Os dois juntos",
+        faz: "Embarcador e transportador respondem solidariamente pelo excesso no peso bruto total quando o peso declarado na nota já passa do limite legal.",
+      },
+      {
+        parte: "5. Indicação do condutor e principal condutor",
+        termo: "Prazo para indicar",
+        faz: "Sem identificação na hora, o principal condutor ou o proprietário tem 30 dias, contados da notificação da autuação, para indicar quem dirigia.",
+        pista: "Conta da notificação, não do dia da infração. Questão com 15 dias usa regra antiga.",
+      },
+      {
+        termo: "Sem indicação",
+        faz: "Passado o prazo, responde o principal condutor ou, se não houver, o proprietário.",
+      },
+      {
+        termo: "Principal condutor",
+        faz: "O proprietário pode indicá-lo ao órgão executivo de trânsito. Depois de aceitar, o nome entra no cadastro do veículo no Renavam.",
+      },
+      {
+        termo: "Saída do principal condutor",
+        faz: "Sai do cadastro quando o veículo é transferido, quando ele ou o proprietário pede, ou quando outro principal condutor é indicado.",
+      },
+      {
+        termo: "Pessoa jurídica sem indicar",
+        faz: "Se o veículo é de pessoa jurídica e ninguém é indicado no prazo, a empresa recebe nova multa, no valor de 2 vezes a original. A multa original continua.",
+        pista: "Há direito de defesa prévia e recurso também contra essa nova multa.",
+      },
+      {
+        parte: "6. Multa: valores e quem cobra (arts. 258 e 260)",
         termo: "Multas e pontos",
         faz: "Gravíssima R$ 293,47 e 7 pontos. Grave R$ 195,23 e 5. Média R$ 130,16 e 4. Leve R$ 88,38 e 3.",
       },
       {
+        termo: "Multa multiplicada",
+        faz: "Algumas infrações trazem fator multiplicador, como “multa (três vezes)” ou “multa (dez vezes)”. O fator vem no próprio artigo da infração.",
+      },
+      {
+        termo: "Quem impõe a multa",
+        faz: "O órgão ou entidade com circunscrição sobre a via onde aconteceu a infração impõe e arrecada a multa.",
+      },
+      {
+        termo: "Infração em outro estado",
+        faz: "A multa é arrecadada e compensada como o Contran define e pode ser comunicada ao órgão de licenciamento do veículo, que faz a notificação.",
+      },
+      {
+        termo: "Veículo licenciado no exterior",
+        faz: "A multa deve ser paga antes de o veículo sair do país, respeitada a reciprocidade. Não precisa ser paga na hora.",
+      },
+      {
+        parte: "7. Pontos (art. 259)",
+        termo: "Tabela de pontos",
+        faz: "Gravíssima 7, grave 5, média 4, leve 3. Não existe infração de 6 pontos.",
+      },
+      {
+        termo: "Quem recebe os pontos",
+        faz: "O condutor identificado recebe os pontos das infrações de sua responsabilidade. A multa da infração do condutor é paga pelo proprietário.",
+      },
+      {
+        termo: "Sem pontos: passageiro de ônibus",
+        faz: "Infração de passageiro de ônibus em viagem de longa distância na rodovia, como a falta de cinto, não gera pontos para o motorista.",
+      },
+      {
+        termo: "Sem pontos: infrações de documento",
+        faz: "Placa fora do modelo, cor ou característica alterada, carga sem inscrição da tara, falta de documento de porte obrigatório, falta de registro em 30 dias, falta de baixa e cadastro desatualizado.",
+        pista: "Continua havendo multa e medida. Só não há pontos.",
+      },
+      {
+        termo: "Sem pontos: suspensão específica",
+        faz: "Infração que já prevê suspensão do direito de dirigir não soma pontos. A punição vem pela própria suspensão.",
+      },
+      {
+        termo: "Empresa informada dos pontos",
+        faz: "A concessionária ou permissionária de serviço público tem direito de saber os pontos dos motoristas do seu quadro que dirigem com atividade remunerada.",
+      },
+      {
+        parte: "8. Suspensão por pontos (art. 261, I)",
         termo: "Suspensão",
         faz: "Em 12 meses: 20 pontos com 2 ou mais gravíssimas, 30 com uma, 40 sem nenhuma.",
         pista: "Atividade remunerada: sempre 40.",
       },
       {
+        termo: "Prazo por pontos",
+        faz: "De 6 meses a 1 ano. Na reincidência em 12 meses, de 8 meses a 2 anos.",
+      },
+      {
+        termo: "Pontos zerados",
+        faz: "Quando a suspensão é imposta, os pontos usados nela são eliminados para a contagem seguinte.",
+      },
+      {
+        termo: "Conta de pontos",
+        faz: "Some os pontos dos 12 meses e veja quantas gravíssimas há. Ex.: 5 graves + 3 médias = 37, sem gravíssima: não suspende. 1 gravíssima + 5 graves = 32: suspende (faixa de 30).",
+        pista: "Faixa de 14 ou 15 pontos não existe. Período de 24 meses também não.",
+      },
+      {
+        parte: "9. Suspensão por infração específica (art. 261, II)",
+        termo: "Suspensão direta",
+        faz: "Algumas infrações já trazem a suspensão no próprio artigo, como racha, manobra perigosa e dirigir sob efeito de álcool.",
+      },
+      {
+        termo: "Prazo da suspensão direta",
+        faz: "De 2 a 8 meses. Na reincidência em 12 meses, de 8 a 18 meses.",
+        pista: "Se o artigo já traz prazo próprio, vale ele. Álcool (art. 165): 12 meses.",
+      },
+      {
+        termo: "Processo junto com a multa",
+        faz: "O processo de suspensão da infração específica começa junto com o da multa, e os dois ficam com o órgão que aplica a multa.",
+      },
+      {
+        termo: "Suspensão com defesa",
+        faz: "Suspensão e cassação são aplicadas por decisão fundamentada da autoridade, em processo administrativo, com amplo direito de defesa (art. 265).",
+        pista: "Não precisa de processo judicial.",
+      },
+      {
+        parte: "10. Atividade remunerada",
+        termo: "Motorista profissional",
+        faz: "Quem exerce atividade remunerada ao volante só é suspenso ao chegar a 40 pontos, não importa quantas gravíssimas tenha.",
+      },
+      {
+        termo: "Curso preventivo",
+        faz: "Ao chegar a 30 pontos em 12 meses, o motorista profissional pode escolher fazer o curso preventivo de reciclagem.",
+      },
+      {
+        termo: "Depois do curso preventivo",
+        faz: "Os pontos são eliminados. Quem fez essa escolha só pode repeti-la depois de 12 meses.",
+      },
+      {
+        termo: "Regra antiga do preventivo",
+        faz: "A versão antiga falava em categorias C, D e E e em 14 pontos, com convocação. Hoje vale 30 pontos e a escolha é do motorista.",
+      },
+      {
+        parte: "11. Fim da suspensão",
+        termo: "Devolução da CNH",
+        faz: "A CNH volta ao titular logo depois de cumpridos o prazo da suspensão e o curso de reciclagem. Não há novo processo de habilitação.",
+      },
+      {
+        termo: "Dirigir suspenso",
+        faz: "Dirigir depois de notificado da suspensão é infração gravíssima (art. 162, II), com multa três vezes, recolhimento do documento e retenção até chegar condutor habilitado.",
+        pista: "E ainda leva à cassação.",
+      },
+      {
+        parte: "12. Cassação (art. 263)",
         termo: "Cassação",
         faz: "Dirigir suspenso, reincidir em 12 meses em certas infrações ou ser condenado por delito de trânsito. Volta após 2 anos.",
       },
       {
+        termo: "Cassação por dirigir suspenso",
+        faz: "Cassa quem, com o direito de dirigir suspenso, conduz qualquer veículo.",
+      },
+      {
+        termo: "Reincidência que cassa",
+        faz: "Repetir em 12 meses: dirigir com categoria diferente (art. 162, III); entregar a direção ou permitir a posse a quem não pode dirigir (arts. 163 e 164); álcool (165); racha (173); competição sem permissão (174); manobra perigosa (175).",
+        pista: "Excesso de velocidade não está nessa lista.",
+      },
+      {
+        termo: "Cassação por condenação",
+        faz: "Condenado judicialmente por delito de trânsito tem a CNH cassada.",
+      },
+      {
+        termo: "Reabilitação",
+        faz: "Passados 2 anos da cassação, a pessoa pode pedir a reabilitação e refaz todos os exames da habilitação.",
+        pista: "Questão com 1, 3 ou 5 anos está errada.",
+      },
+      {
+        termo: "Cancelamento por erro na emissão",
+        faz: "Se o processo administrativo mostra irregularidade na emissão do documento de habilitação, a autoridade que emitiu faz o cancelamento. Não é cassação.",
+      },
+      {
+        termo: "Veículo usado em crime (art. 278-A)",
+        faz: "Condenado com trânsito em julgado por receptação, descaminho ou contrabando praticado com veículo tem a habilitação cassada ou fica proibido de obtê-la por 5 anos.",
+        pista: "Depois pode pedir reabilitação com todos os exames. Na prisão em flagrante, o juiz pode suspender a habilitação como cautelar.",
+      },
+      {
+        parte: "13. Advertência por escrito (art. 267)",
         termo: "Advertência",
         faz: "Deve ser imposta na infração leve ou média, se não houve outra infração nos últimos 12 meses.",
+      },
+      {
+        termo: "Advertência obrigatória",
+        faz: "Desde a Lei 14.071/2020 o texto diz “deverá”. Preenchidos os requisitos, a autoridade não escolhe: aplica a advertência no lugar da multa.",
+      },
+      {
+        termo: "Advertência: o que não entra",
+        faz: "Grave e gravíssima nunca. Qualquer outra infração nos 12 meses anteriores também impede.",
+      },
+      {
+        termo: "Advertência: redação antiga",
+        faz: "Antes: “poderá”, só sem reincidência na mesma infração e se a autoridade achasse mais educativo. Pedestre podia trocar a multa por curso. Tudo isso foi revogado.",
+      },
+      {
+        parte: "14. Reciclagem e infrações somadas",
+        termo: "Quando há reciclagem (art. 268)",
+        faz: "Quando suspenso; quando se envolve em sinistro grave para o qual contribuiu, mesmo sem processo judicial; quando condenado por delito de trânsito; e a qualquer tempo, se põe em risco a segurança do trânsito.",
+      },
+      {
+        termo: "Reciclagem: casos revogados",
+        faz: "O infrator “contumaz” e “outras situações do Contran” saíram da lista. Hoje a lista é fechada.",
+      },
+      {
+        termo: "Várias infrações juntas",
+        faz: "Duas ou mais infrações cometidas ao mesmo tempo geram todas as penalidades, somadas (art. 266).",
+        pista: "“Só a mais grave” é a armadilha clássica.",
+      },
+      {
+        parte: "15. Registro positivo de condutores (art. 268-A)",
+        termo: "RNPC",
+        faz: "Cadastro dos condutores sem infração com pontos nos últimos 12 meses. É administrado pelo órgão máximo executivo de trânsito da União e atualizado todo mês.",
+      },
+      {
+        termo: "Entrada no RNPC",
+        faz: "Abrir o cadastro exige autorização prévia e expressa do condutor. Depois disso, as anotações não dependem de autorização nem de aviso.",
+      },
+      {
+        termo: "Saída do RNPC",
+        faz: "A pedido do cadastrado; quando recebe pontos; quando é suspenso; quando a CNH é cassada ou está vencida há mais de 30 dias; quando cumpre pena de prisão.",
+      },
+      {
+        termo: "Uso do RNPC",
+        faz: "Qualquer cidadão pode consultar. União, estados, ente distrital e municípios podem usá-lo para dar benefícios fiscais ou tarifários.",
+      },
+      {
+        parte: "16. Medidas administrativas (art. 269)",
+        termo: "Lista das medidas",
+        faz: "Retenção; remoção; recolhimento da CNH, da PPD, do CRV e do CLA; transbordo do excesso de carga; teste de álcool ou perícia de droga; recolhimento de animais soltos; exames de aptidão.",
+      },
+      {
+        termo: "Objetivo das medidas",
+        faz: "A ordem, a fiscalização e as medidas adotadas pela autoridade e pelos agentes têm como objetivo prioritário proteger a vida e a integridade física das pessoas.",
+      },
+      {
+        termo: "Medida complementa",
+        faz: "A medida não substitui a penalidade: é complementar. Se o veículo não foi removido, a multa continua valendo.",
+      },
+      {
+        termo: "Documentos de habilitação",
+        faz: "São três: CNH, PPD e ACC (Lei 14.599/2023).",
+      },
+      {
+        termo: "Documento digital",
+        faz: "Se o documento é digital, o recolhimento da CNH, da PPD, do CRV ou do CLA é feito por registro no Renach ou no Renavam.",
+      },
+      {
+        parte: "17. Retenção (art. 270)",
+        termo: "Retenção",
+        faz: "Parada do veículo no local para corrigir a falha na hora. Só ocorre se o artigo da infração prevê.",
+        pista: "Ex.: farol desregulado que ofusca outro condutor.",
       },
       {
         termo: "Retenção e remoção",
         faz: "Sanou no local: libera. Sem sanar e com segurança: entrega a condutor habilitado, com prazo de 30 dias na retenção e 15 na remoção.",
       },
       {
-        termo: "Prazos do processo",
-        faz: "Autuação em 30 dias. Defesa prévia de no mínimo 30 dias. Penalidade em 180 dias, ou 360 com defesa prévia.",
+        termo: "Retenção: devolução do CLA",
+        faz: "Na liberação sem conserto, o CLA fica recolhido com recibo, e o condutor já sai notificado do prazo. O CLA volta quando o veículo é apresentado regularizado.",
       },
       {
-        termo: "Desconto",
-        faz: "80% do valor até o vencimento. 60% para quem adere ao sistema eletrônico e abre mão de defesa e recurso.",
+        termo: "Retenção sem condutor habilitado",
+        faz: "Se não aparece condutor habilitado no local, o veículo é removido ao depósito.",
       },
       {
-        termo: "Recursos",
-        faz: "Jari, com efeito suspensivo. Depois, 30 dias para o Cetran ou, se a penalidade é da União, para o colegiado especial.",
+        termo: "Ônibus e carga perigosa",
+        faz: "A critério do agente, não há retenção imediata do ônibus com passageiros nem do veículo com produto perigoso ou perecível, desde que ofereçam segurança para rodar.",
+      },
+      {
+        termo: "Falta de regularização",
+        faz: "Sem regularizar no prazo, entra restrição administrativa no Renavam, que só sai com a prova da regularização. Descumprir leva o veículo ao depósito.",
+      },
+      {
+        parte: "18. Remoção: como o veículo volta (art. 271)",
+        termo: "Remoção",
+        faz: "Recolhimento do veículo ao depósito fixado pelo órgão com circunscrição sobre a via. Só ocorre se o artigo prevê.",
+        pista: "Ex.: veículo sem licenciamento em dia.",
+      },
+      {
+        termo: "Devolução do removido",
+        faz: "Só depois de pagas as multas, taxas e despesas de remoção e estada, além de outros encargos legais.",
+      },
+      {
+        termo: "Conserto antes de sair",
+        faz: "O veículo só é liberado com os equipamentos obrigatórios funcionando. Se o conserto não pode ser feito no depósito, sai transportado, com prazo para voltar.",
+      },
+      {
+        termo: "Notificação da remoção",
+        faz: "No ato da remoção, o dono ou o condutor é avisado do que fazer para retirar o veículo e do possível leilão.",
+      },
+      {
+        termo: "Dono ausente na remoção",
+        faz: "A autoridade tem 10 dias para notificar o dono por correio ou meio tecnológico. Se não der certo, notifica por edital.",
+        pista: "Veículo licenciado no exterior: notificação por edital.",
+      },
+      {
+        termo: "Notificação devolvida",
+        faz: "Devolvida por endereço desatualizado ou por recusa do dono, conta como recebida para todos os efeitos.",
+      },
+      {
+        parte: "19. Remoção: custos e prazos",
+        termo: "Teto da estada",
+        faz: "As despesas de remoção e estada são cobradas pelos dias em que o veículo ficou no depósito, até o limite de 6 meses.",
+      },
+      {
+        termo: "Depósito particular",
+        faz: "Remoção, depósito e guarda podem ser feitos pelo órgão ou por particular contratado por licitação. Quem paga é o proprietário, que pode pagar direto ao contratado.",
+        pista: "O ente público ainda pode cobrar por taxa criada em lei.",
+      },
+      {
+        termo: "Remoção indevida",
+        faz: "Se o dono prova que o recolhimento foi indevido ou que houve abuso no tempo de depósito, o ente público devolve o que foi pago.",
+      },
+      {
+        termo: "Sanou, não remove",
+        faz: "Não cabe remoção quando a falha é sanada no local da infração.",
+      },
+      {
+        termo: "Prazo de 15 dias",
+        faz: "Sem conserto no local e com segurança, o veículo vai para condutor habilitado com o CLA recolhido e até 15 dias para regularizar (Lei 14.229/2021).",
+      },
+      {
+        parte: "20. Recolhimento de documentos (arts. 272 a 274)",
+        termo: "Sempre com recibo",
+        faz: "Todo recolhimento de documento (CNH, PPD, CRV ou CLA) é feito mediante recibo.",
+      },
+      {
+        termo: "Recolhimento da CNH e da PPD",
+        faz: "Quando há suspeita de falsificação ou adulteração, e nos casos previstos no CTB.",
+        pista: "Ex.: furar bloqueio policial (art. 210).",
+      },
+      {
+        termo: "Recolhimento do CRV",
+        faz: "Suspeita de falsificação ou adulteração; veículo vendido sem transferência em 30 dias; e casos previstos no CTB, como a falta de baixa.",
+        pista: "Na prática é raro: o CRV não é documento de porte obrigatório.",
+      },
+      {
+        termo: "Recolhimento do CLA",
+        faz: "Suspeita de falsificação ou adulteração; licenciamento vencido; retenção sem conserto no local; e casos previstos no CTB.",
+      },
+      {
+        parte: "21. Transbordo, animais e exames",
+        termo: "Transbordo",
+        faz: "Retirada do peso que passou do limite. É condição para seguir viagem, pago pelo proprietário e sem livrar da multa.",
+      },
+      {
+        termo: "Sem como transbordar",
+        faz: "O veículo vai ao depósito e sai depois de corrigido o excesso e pagas as despesas de remoção e estada.",
+      },
+      {
+        termo: "Animais soltos",
+        faz: "Animais soltos na via ou na faixa de domínio são recolhidos e devolvidos ao dono depois do pagamento das multas e encargos.",
+      },
+      {
+        termo: "Exames de aptidão",
+        faz: "Também é medida administrativa mandar o condutor a exame físico, mental, de legislação, de primeiros socorros ou de direção.",
+      },
+      {
+        parte: "22. Álcool e recusa (arts. 276 e 277)",
+        termo: "Qualquer concentração",
+        faz: "Qualquer concentração de álcool por litro de sangue ou de ar alveolar já sujeita o condutor às penalidades do art. 165. O Contran fixa a margem de tolerância do aparelho.",
+      },
+      {
+        termo: "Art. 165: álcool ou droga",
+        faz: "Gravíssima, multa dez vezes e suspensão por 12 meses. Medida: recolhimento do documento de habilitação e retenção do veículo.",
+        pista: "Reincidência em até 12 meses: multa em dobro e cassação.",
+      },
+      {
+        termo: "Quem pode ser testado",
+        faz: "O condutor envolvido em sinistro ou parado em fiscalização pode passar por teste, exame clínico, perícia ou outro procedimento que mostre a influência de álcool ou droga.",
+      },
+      {
+        termo: "Prova sem bafômetro",
+        faz: "A infração do art. 165 também pode ser provada por imagem, vídeo, sinais de alteração da capacidade psicomotora ou qualquer outra prova admitida em direito.",
+      },
+      {
+        termo: "Recusa (art. 165-A)",
+        faz: "Recusar teste, exame, perícia ou outro procedimento gera as mesmas penalidades e medidas do art. 165: gravíssima, multa dez vezes, suspensão por 12 meses, recolhimento e retenção.",
+        pista: "Reincidência em até 12 meses: multa em dobro.",
+      },
+      {
+        parte: "23. Pesagem, fuga e tacógrafo (arts. 278 e 279)",
+        termo: "Fuga da balança",
+        faz: "Quem foge da pesagem obrigatória, fixa ou móvel, leva a penalidade do art. 209 e ainda tem de voltar ao ponto para pesar.",
+      },
+      {
+        termo: "Art. 209 × art. 210",
+        faz: "Art. 209: furar bloqueio comum, não entrar na área de pesagem ou fugir do pedágio, infração grave com multa. Art. 210: furar bloqueio policial, gravíssima com multa e suspensão.",
+        pista: "No art. 210, as medidas são remoção do veículo e recolhimento do documento de habilitação.",
+      },
+      {
+        termo: "Fuga da ação policial",
+        faz: "O veículo é recolhido assim que for localizado, e o condutor responde também pelas penalidades do art. 210.",
+        pista: "O texto ainda fala em “apreensão”, mas essa penalidade foi revogada: na prática, é remoção.",
+      },
+      {
+        termo: "Tacógrafo",
+        faz: "Em sinistro com vítima, só o perito oficial encarregado da perícia pode retirar o disco ou a memória do registrador de velocidade e tempo.",
+      },
+      {
+        parte: "24. Abandono e leilão (arts. 279-A e 328)",
+        termo: "Veículo abandonado",
+        faz: "O veículo abandonado ou sinistrado pode ser removido ao depósito mesmo sem infração, como o Contran regulamentar.",
+      },
+      {
+        termo: "Sinistrado sem responsável",
+        faz: "O veículo sinistrado só é removido quando não há responsável por ele no local.",
       },
       {
         termo: "Leilão",
         faz: "Não reclamado em 60 dias, vai a leilão. Conservado sem arrematação em dois leilões vira sucata.",
+      },
+      {
+        termo: "Prazo do leilão",
+        faz: "Os 60 dias contam do recolhimento. O veículo é avaliado e leiloado, de preferência por meio eletrônico. A mesma regra vale para o veículo abandonado ou sinistrado removido.",
+      },
+      {
+        parte: "25. Auto de infração (art. 280)",
+        termo: "O que vai no auto",
+        faz: "Tipificação; local, data e hora; placa, marca e espécie do veículo; prontuário do condutor, se possível; órgão e agente ou equipamento que comprovou; assinatura do infrator, se possível.",
+      },
+      {
+        termo: "Assinatura do infrator",
+        faz: "Quando é possível colher, a assinatura vale como notificação do cometimento da infração.",
+      },
+      {
+        termo: "Como provar a infração",
+        faz: "Declaração da autoridade ou do agente, aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio tecnológico já regulamentado pelo Contran.",
+      },
+      {
+        termo: "Autuação sem flagrante",
+        faz: "Se não dá para abordar, o agente relata o fato no próprio auto, com os dados do veículo, a tipificação, o local, a data e a hora.",
+      },
+      {
+        termo: "Quem pode lavrar",
+        faz: "Servidor civil, estatutário ou celetista, ou policial militar designado pela autoridade com jurisdição sobre a via.",
+        pista: "Servidor aposentado (inativo) não lavra auto.",
+      },
+      {
+        termo: "Viaturas de emergência",
+        faz: "Não há infração de circulação, parada ou estacionamento para veículos de bombeiro, polícia, fiscalização de trânsito e ambulância, mesmo sem identificação ostensiva.",
+      },
+      {
+        parte: "26. Julgamento e prazos (arts. 281, 281-A e 282)",
+        termo: "Consistência do auto",
+        faz: "A autoridade de trânsito julga se o auto é consistente e aplica a penalidade cabível.",
+      },
+      {
+        termo: "Auto arquivado",
+        faz: "O auto é arquivado e julgado insubsistente se for inconsistente ou irregular, ou se a notificação da autuação não sair em até 30 dias.",
+        pista: "Questão com 60 ou 90 dias está errada.",
+      },
+      {
+        termo: "Prazos do processo",
+        faz: "Autuação em 30 dias. Defesa prévia de no mínimo 30 dias. Penalidade em 180 dias, ou 360 com defesa prévia.",
+      },
+      {
+        termo: "Defesa prévia",
+        faz: "A notificação da autuação traz o prazo da defesa prévia, de no mínimo 30 dias contados da expedição. É nessa fase que se indica o condutor.",
+      },
+      {
+        termo: "180 ou 360 dias",
+        faz: "Sem defesa prévia, a notificação da penalidade sai em até 180 dias. Com defesa prévia, o limite sobe para 360 dias.",
+        pista: "Multa e advertência: conta da data da infração. Suspensão e cassação: conta do fim do processo que deu causa.",
+      },
+      {
+        termo: "Decadência",
+        faz: "Perdido o prazo de 180 ou 360 dias, decai o direito de aplicar a penalidade.",
+      },
+      {
+        parte: "27. Notificações (arts. 282 e 282-A)",
+        termo: "Notificação da penalidade",
+        faz: "Vai ao proprietário ou ao infrator por correio ou outro meio tecnológico que garanta a ciência.",
+      },
+      {
+        termo: "Endereço desatualizado",
+        faz: "A notificação devolvida porque o endereço do proprietário está desatualizado vale para todos os efeitos.",
+      },
+      {
+        termo: "Diplomatas",
+        faz: "A notificação a missões diplomáticas, consulados de carreira e organismos internacionais vai ao Ministério das Relações Exteriores, que cobra a multa.",
+        pista: "Não é o Ministério dos Transportes.",
+      },
+      {
+        termo: "Quem paga a multa",
+        faz: "Multa imposta ao condutor tem a notificação enviada ao proprietário, que é o responsável pelo pagamento. Os pontos continuam com o condutor.",
+      },
+      {
+        termo: "Prazo para recorrer",
+        faz: "A notificação da penalidade traz o fim do prazo do recurso, de no mínimo 30 dias da notificação. Na multa, essa é também a data de vencimento.",
+      },
+      {
+        termo: "Notificação eletrônica",
+        faz: "O órgão autuador notifica por meio eletrônico, no sistema definido pelo Contran. Dono e condutor devem manter o cadastro atualizado no órgão estadual ou distrital.",
+      },
+      {
+        termo: "Notificado em 30 dias",
+        faz: "Na notificação eletrônica, a pessoa é considerada notificada 30 dias depois de a informação entrar no sistema e a mensagem ser enviada.",
+        pista: "O sistema tem certificação digital oficial e é coordenado pelo órgão máximo executivo de trânsito da União.",
+      },
+      {
+        parte: "28. Pagamento (art. 284)",
+        termo: "Desconto",
+        faz: "80% do valor até o vencimento. 60% para quem adere ao sistema eletrônico e abre mão de defesa e recurso.",
+      },
+      {
+        termo: "Regras dos 60%",
+        faz: "Vale em qualquer fase, até o vencimento, se a adesão ao sistema veio antes do envio da notificação da autuação. Vale mesmo que o órgão da multa não tenha aderido ao sistema.",
+      },
+      {
+        termo: "Defesa no sistema",
+        faz: "O sistema eletrônico deve ter, na mesma plataforma, campo para defesa prévia e recurso de quem não reconhece a infração.",
+      },
+      {
+        termo: "Pagar não é desistir",
+        faz: "Pagar a multa não impede questionar depois. O questionamento administrativo pode ser feito a qualquer momento.",
+        pista: "Exceção: quem pagou 60% abriu mão de defesa e recurso.",
+      },
+      {
+        termo: "Sem juros durante o processo",
+        faz: "Enquanto não termina a instância administrativa, não há cobrança de mora nem restrição, nem para licenciar ou transferir.",
+      },
+      {
+        termo: "Multa vencida",
+        faz: "Encerrada a instância, a multa não paga no vencimento recebe Selic acumulada mês a mês e mais 1% no mês do pagamento.",
+      },
+      {
+        parte: "29. Recurso à Jari (arts. 285 a 287)",
+        termo: "Onde se recorre",
+        faz: "O recurso é entregue à autoridade que impôs a penalidade. Ela envia à Jari em 10 dias úteis e anota se achar que está fora do prazo.",
+      },
+      {
+        termo: "Efeito suspensivo",
+        faz: "Desde a Lei 14.071/2020, o recurso no prazo tem efeito suspensivo. Recurso fora do prazo ou de parte ilegítima não tem, e o fora do prazo é arquivado.",
+        pista: "Questões antigas dizem “não tem efeito suspensivo”: regra revogada.",
+      },
+      {
+        termo: "Recorrer sem pagar",
+        faz: "Não é preciso pagar a multa para recorrer. Recurso negado: paga o valor integral. Pagou e ganhou: o valor é devolvido.",
+      },
+      {
+        termo: "Sem documento do autuador",
+        faz: "Para aceitar a defesa ou o recurso, não se exige documento nem cópia de documento emitido pelo próprio órgão autuador.",
+      },
+      {
+        termo: "Recurso no domicílio",
+        faz: "Infração fora do local de licenciamento: o recurso pode ser entregue no órgão de trânsito da residência ou domicílio do infrator, que o envia logo à autoridade que impôs a penalidade.",
+        pista: "“Obrigatoriamente no local da infração” está errado.",
+      },
+      {
+        parte: "30. Segunda instância e fim do processo (arts. 288 a 290)",
+        termo: "Recursos",
+        faz: "Jari, com efeito suspensivo. Depois, 30 dias para o Cetran ou, se a penalidade é da União, para o colegiado especial.",
+      },
+      {
+        termo: "Segundo recurso",
+        faz: "Cabe da decisão da Jari em 30 dias da publicação ou da notificação. É julgado também em 30 dias.",
+      },
+      {
+        termo: "Quem faz o segundo recurso",
+        faz: "Jari negou: recorre o responsável pela infração. Jari deu razão ao infrator: recorre a autoridade que impôs a penalidade.",
+      },
+      {
+        termo: "Colegiado especial",
+        faz: "Julga as penalidades da União, como as da PRF: Coordenador-Geral da Jari, presidente da junta que julgou e mais um presidente de junta. Com uma só Jari, julgam os próprios membros.",
+      },
+      {
+        termo: "Estados, municípios e ente distrital",
+        faz: "Penalidade de órgão estadual ou municipal: o Cetran julga. Do ente distrital: o conselho de trânsito distrital. O Contran não julga mais recursos.",
+      },
+      {
+        termo: "Fim da instância administrativa",
+        faz: "Julgamento do segundo recurso; falta de recurso no prazo; ou pagamento com reconhecimento da infração e pedido de encerrar o processo sem defesa nem recurso.",
+      },
+      {
+        termo: "Cadastro no Renach",
+        faz: "Esgotados os recursos, as penalidades são cadastradas no Renach.",
+      },
+      {
+        parte: "31. Resolução do processo (Res. Contran 918/2022)",
+        termo: "Auto que vale como notificação",
+        faz: "O auto vale como notificação da autuação quando assina o condutor que é o proprietário ou o principal condutor já identificado, com a data do fim do prazo da defesa.",
+        pista: "Assinou outra pessoa: a notificação da autuação vai ao proprietário em até 30 dias da infração.",
+      },
+      {
+        termo: "Prazo da defesa na resolução",
+        faz: "No mínimo 30 dias, contados da expedição da notificação da autuação ou da publicação por edital.",
+      },
+      {
+        termo: "Indicado sem habilitação",
+        faz: "Se o condutor indicado não tem habilitação, lavra-se auto do art. 163 contra o proprietário, salvo se o próprio proprietário for o indicado, e do art. 162 contra o indicado.",
+        pista: "As notificações desses autos saem em 30 dias do protocolo da indicação.",
+      },
+      {
+        termo: "Indicação sem assinatura",
+        faz: "Empresa privada que não consegue a assinatura pode juntar cópia de contrato com cláusula de responsabilidade por infrações, que mostre a posse na hora, com veículo, proprietário, condutor e período.",
+      },
+      {
+        termo: "Possuidor do veículo",
+        faz: "O possuidor registrado por penhor, arrendamento mercantil, comodato ou aluguel é equiparado ao proprietário. As notificações vão a ele só se o contrato for de 180 dias ou mais.",
+      },
+      {
+        termo: "Restrição proibida",
+        faz: "Não pode haver restrição no registro do veículo, nem para licenciar ou transferir, até o vencimento da notificação da penalidade de multa ou enquanto houver efeito suspensivo.",
+      },
+      {
+        termo: "Atraso no pagamento",
+        faz: "Paga até o fim do mês seguinte ao vencimento: valor original mais 1%. Depois disso: Selic do mês seguinte ao vencimento até o mês anterior ao pagamento, mais 1%.",
+      },
+      {
+        termo: "Advertência no prontuário",
+        faz: "A advertência por escrito só vai ao prontuário depois de encerrada a instância administrativa.",
+      },
+      {
+        termo: "Arrecadação da PRF",
+        faz: "Órgãos da União, como a PRF, arrecadam por guia de recolhimento da União (GRU) ou pela plataforma de pagamentos do Tesouro. Estados e municípios usam documento definido pelo órgão máximo, com repasse ao Funset.",
+        pista: "5% das multas arrecadadas vão ao Funset (CTB, art. 320, § 1º).",
+      },
+      {
+        parte: "32. Leituras de prova",
+        termo: "Advertência verbal",
+        faz: "Não existe. A advertência é sempre por escrito.",
+      },
+      {
+        termo: "Cassação não é medida",
+        faz: "Cassação, suspensão e curso de reciclagem são penalidades. Retenção, remoção e recolhimentos são medidas.",
+      },
+      {
+        termo: "Desconto trocado",
+        faz: "Pagar até o vencimento dá 20% de desconto (paga 80%). Questão com 50% ou pagamento de “50% do valor” está errada.",
+      },
+      {
+        termo: "Prazos de 30 dias",
+        faz: "Notificação da autuação, indicação do condutor, defesa prévia, recurso à Jari, segundo recurso e prazo da retenção: todos de 30 dias.",
+      },
+      {
+        termo: "Outros números",
+        faz: "15 dias (remoção sem conserto); 10 dias (notificar remoção e enviar à Jari, em dias úteis); 60 dias (leilão); 6 meses (teto da estada); 2 anos (cassação); 5 anos (veículo usado em crime).",
+      },
+      {
+        termo: "Multa do condutor, conta do dono",
+        faz: "Ainda que a infração seja do condutor, quem paga a multa é o proprietário. Ele pode indicar o condutor para os pontos irem a quem dirigia.",
       },
     ],
     cuidado: "As regras de remoção e leilão agora estão na Res. Contran 1.025/2026, que revogou a 623/2016.",
