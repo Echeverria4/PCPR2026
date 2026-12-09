@@ -4,52 +4,638 @@ export const AULA: AulaEscrita = {
   aula: "transito-10",
   resumo: {
     ideia:
-      "Os crimes de trânsito ficam nos arts. 291 a 312-B do CTB. Aplicam-se o Código Penal, o Código de Processo Penal e, no que couber, a Lei 9.099/1995.",
+      "Os crimes de trânsito ficam nos arts. 291 a 312-B do CTB. Aplicam-se o Código Penal, o Código de Processo Penal e, no que couber, a Lei 9.099/1995. São 26 blocos: visão geral; tipos de crime; menor potencial ofensivo; art. 291 e Lei 9.099; suspensão e proibição; cautelar do art. 294; multa reparatória; agravantes do art. 298; agravante × majorante; socorro e flagrante; homicídio culposo (302); aumentos do 302, § 1º; álcool: formas qualificadas; lesão culposa (303); omissão de socorro (304); fuga do local (305); embriaguez ao volante (306); violar a suspensão (307); racha (308); sem habilitação (309); entregar a direção (310); velocidade incompatível (311); fraude no sinistro (312); penas alternativas; quadro de penas; pares que confundem.",
     itens: [
       {
+        parte: "1. Visão geral",
+        termo: "Onde ficam",
+        faz: "No capítulo XIX do CTB. A parte geral vai do art. 291 ao 301. Os crimes em espécie vão do 302 ao 312. Os arts. 312-A e 312-B tratam da pena alternativa e da proibição de troca.",
+      },
+      {
+        termo: "Os 11 crimes",
+        faz: "302 homicídio culposo; 303 lesão culposa; 304 omissão de socorro; 305 fuga do local; 306 embriaguez ao volante; 307 violar suspensão ou proibição; 308 racha; 309 dirigir sem habilitação; 310 entregar a direção a quem não pode; 311 velocidade incompatível perto de escolas e afins; 312 fraude no sinistro.",
+      },
+      {
+        termo: "Mais cobrados",
+        faz: "Em prova, os campeões são o 302 e o 303. Depois vêm o 307, o 291 (parte geral) e o 309. O 308, o 310 e o 306 aparecem menos, mas aparecem.",
+      },
+      {
+        termo: "Crime × infração",
+        faz: "O mesmo fato pode ser infração (multa e suspensão pela autoridade de trânsito) e crime (pena dada pelo juiz). Uma esfera não apaga a outra.",
+      },
+      {
+        termo: "Artigos vetados",
+        faz: "O § 3º do 291, os arts. 299 e 300 e o 310-A foram vetados. O 300 tratava do perdão judicial, que já existe no Código Penal.",
+      },
+      {
+        parte: "2. Tipos de crime",
+        termo: "Crimes de dano",
+        faz: "Só o 302 e o 303. Há resultado real: morte ou lesão. Os dois são culposos.",
+      },
+      {
+        termo: "Crimes de perigo",
+        faz: "Do 304 ao 312. Não exigem morte nem lesão; basta a conduta. Todos são dolosos.",
+      },
+      {
+        termo: "Só culposos",
+        faz: "O homicídio e a lesão do CTB são sempre culposos. Se o motorista quis o resultado ou assumiu o risco (dolo eventual), o caso vai para o Código Penal.",
+      },
+      {
+        termo: "Perigo concreto",
+        faz: "O perigo precisa ser provado no caso real. O texto traz “gerando perigo de dano” ou “gerando situação de risco”. São o 308, o 309 e o 311.",
+      },
+      {
+        termo: "Perigo abstrato",
+        faz: "A lei presume o perigo: basta fazer a conduta. No quadro de estudo: 304, 305, 306, 307, 310 e 312.",
+      },
+      {
+        termo: "Truque do texto",
+        faz: "Achou “gerando perigo de dano” ou “gerando situação de risco” no artigo? Perigo concreto. Não achou? Perigo abstrato.",
+      },
+      {
+        termo: "306 antes e hoje",
+        faz: "O texto original do 306 exigia expor alguém a dano e falava em via pública. O texto atual (Lei 12.760/2012) não traz nenhuma das duas coisas: é perigo abstrato.",
+      },
+      {
+        termo: "Via pública no tipo",
+        faz: "O 308 e o 309 exigem via pública. O 302, o 303 e o 306 não exigem: valem também em estacionamento, garagem ou área privada.",
+      },
+      {
+        parte: "3. Menor potencial ofensivo",
+        termo: "Menor potencial ofensivo",
+        faz: "Crime com pena máxima de até 2 anos (Lei 9.099). Vai para o juizado especial criminal e admite transação penal.",
+      },
+      {
+        termo: "Quais entram",
+        faz: "303 simples (máximo de 2 anos) e os de 6 meses a 1 ano: 304, 305, 307, 309, 310, 311 e 312. Ficam fora o 302 (até 4 anos), o 306 e o 308 (até 3 anos).",
+      },
+      {
+        termo: "Lesão com aumento",
+        faz: "Com uma causa de aumento do § 1º do 303, a pena máxima passa de 2 anos (2 + metade = 3). Por isso deixa de ser de menor potencial ofensivo.",
+      },
+      {
+        termo: "Suspensão condicional do processo",
+        faz: "Art. 89 da Lei 9.099: cabe quando a pena mínima é de até 1 ano. Por isso cabe no 306, no 307 e no 308 simples (mínimo de 6 meses), mesmo o 306 e o 308 não sendo de menor potencial.",
+      },
+      {
+        parte: "4. Art. 291 e Lei 9.099",
         termo: "Art. 291, § 1º",
         faz: "A lesão culposa admite composição, transação e representação. Não admite com álcool, racha ou mais de 50 km/h acima da máxima.",
         pista: "Nessas três hipóteses, há inquérito policial.",
       },
       {
+        termo: "Composição civil",
+        faz: "Acordo entre autor e vítima sobre o prejuízo (art. 74). Vai por escrito e é homologado pelo juiz; vira título para cobrar no cível. Na ação condicionada, o acordo homologado vale como renúncia à representação.",
+      },
+      {
+        termo: "Transação penal",
+        faz: "O MP propõe aplicar logo uma pena restritiva de direitos ou multa (art. 76). Aceita, não há processo e não gera reincidência.",
+      },
+      {
+        termo: "Representação",
+        faz: "A vítima precisa autorizar a ação penal na lesão culposa (art. 88). Sem a representação, o MP não pode agir.",
+      },
+      {
+        termo: "As três exceções",
+        faz: "Lesão culposa I) sob álcool ou outra substância psicoativa que cause dependência; II) em racha ou exibição não autorizada em via pública; III) a mais de 50 km/h acima da máxima. Nelas não cabem os três benefícios.",
+      },
+      {
+        termo: "Ação penal na lesão",
+        faz: "Regra: pública condicionada à representação. Nas três exceções do § 1º: pública incondicionada, e o § 2º manda instaurar inquérito policial.",
+      },
+      {
+        termo: "Termo circunstanciado",
+        faz: "Fora das exceções, a lesão culposa simples segue o rito do juizado: lavra-se termo circunstanciado, não inquérito.",
+      },
+      {
+        termo: "Art. 291, § 4º",
+        faz: "O juiz fixa a pena-base pelo art. 59 do Código Penal, com atenção especial à culpabilidade do agente e às circunstâncias e consequências do crime.",
+      },
+      {
+        parte: "5. Suspensão e proibição",
         termo: "Suspensão ou proibição",
         faz: "Dura de 2 meses a 5 anos. Após o trânsito em julgado, o réu entrega o documento em 48 horas.",
       },
       {
+        termo: "Art. 292",
+        faz: "A suspensão ou a proibição de obter a PPD ou a CNH pode ser aplicada sozinha ou junto com outras penas.",
+      },
+      {
+        termo: "Suspensão × proibição",
+        faz: "Suspensão: para quem já tem PPD ou CNH. Proibição: para quem ainda não tem; fica impedido de obter o documento.",
+      },
+      {
+        termo: "Preso não conta",
+        faz: "Art. 293, § 2º: o prazo não corre enquanto o condenado estiver preso por efeito da condenação penal.",
+      },
+      {
+        termo: "Art. 295",
+        faz: "O juiz sempre comunica a suspensão ou a proibição ao Contran e ao órgão de trânsito do estado onde o réu mora.",
+      },
+      {
+        termo: "Art. 296",
+        faz: "Réu reincidente em crime do CTB: o juiz aplica a suspensão, sem prejuízo das outras penas.",
+      },
+      {
+        termo: "Proporcional",
+        faz: "STJ: o prazo da suspensão deve guardar proporção com a pena de prisão. Prisão perto do mínimo pede suspensão perto do mínimo.",
+      },
+      {
+        termo: "Motorista profissional",
+        faz: "STF: é constitucional aplicar a suspensão ao motorista profissional condenado por homicídio culposo no trânsito. Perder o meio de trabalho não impede a pena.",
+      },
+      {
+        termo: "Penal × administrativa",
+        faz: "A suspensão penal (2 meses a 5 anos) é dada pelo juiz. A suspensão do direito de dirigir do art. 261 é dada pela autoridade de trânsito. São coisas diferentes.",
+      },
+      {
+        parte: "6. Cautelar do art. 294",
         termo: "Art. 294",
         faz: "O juiz pode decretar a suspensão como cautelar, de ofício, a pedido do MP ou por representação da autoridade policial.",
       },
       {
+        termo: "Quando cabe",
+        faz: "Em qualquer fase da investigação ou da ação penal, se for preciso para garantir a ordem pública. A decisão tem de ser motivada.",
+      },
+      {
+        termo: "Recurso do 294",
+        faz: "Cabe recurso em sentido estrito, sem efeito suspensivo, contra a decisão que decreta a medida ou contra a que indefere o pedido do MP.",
+      },
+      {
+        termo: "Sem efeito suspensivo",
+        faz: "Mesmo com recurso, a suspensão cautelar vale desde logo. O recurso não devolve a CNH.",
+      },
+      {
+        parte: "7. Multa reparatória",
         termo: "Multa reparatória",
         faz: "Vai para a vítima ou sucessores, não passa do prejuízo provado e é descontada da indenização civil.",
       },
       {
+        termo: "Art. 297",
+        faz: "Paga por depósito judicial em favor da vítima ou dos sucessores, sempre que o crime causar prejuízo material. O valor segue o § 1º do art. 49 do Código Penal (dias-multa).",
+      },
+      {
+        termo: "Reparatória × multa penal",
+        faz: "A multa penal comum vai para o fundo penitenciário. A reparatória vai para a vítima. Aplicam-se a ela os arts. 50 a 52 do Código Penal (pagamento e cobrança).",
+      },
+      {
+        termo: "Só com prejuízo",
+        faz: "Sem prejuízo material provado no processo, não há multa reparatória.",
+      },
+      {
+        parte: "8. Agravantes do art. 298",
+        termo: "Art. 298",
+        faz: "Lista de circunstâncias que sempre agravam a pena dos crimes de trânsito. São 7 incisos.",
+      },
+      {
+        termo: "298, I",
+        faz: "Dano potencial para duas ou mais pessoas, ou grande risco de grave dano ao patrimônio de terceiros.",
+      },
+      {
+        termo: "298, II",
+        faz: "Veículo sem placas, ou com placas falsas ou adulteradas.",
+      },
+      {
+        termo: "298, III e IV",
+        faz: "III: sem PPD ou CNH. IV: com PPD ou CNH de categoria diferente da do veículo.",
+      },
+      {
+        termo: "298, V",
+        faz: "Profissão ou atividade que exige cuidados especiais com o transporte de passageiros ou de carga.",
+      },
+      {
+        termo: "298, VI",
+        faz: "Veículo com equipamentos ou características adulterados que afetam a segurança ou o funcionamento dentro dos limites de velocidade do fabricante.",
+      },
+      {
+        termo: "298, VII",
+        faz: "Crime cometido sobre faixa destinada a pedestres, temporária ou permanente.",
+      },
+      {
+        parte: "9. Agravante × majorante",
+        termo: "Agravante",
+        faz: "Entra na 2ª fase da dosimetria. A lei não diz quanto aumenta: o juiz decide.",
+      },
+      {
+        termo: "Majorante",
+        faz: "Causa de aumento com fração fixa na lei (no 302 e no 303, de 1/3 à metade). Entra na 3ª fase da dosimetria.",
+      },
+      {
+        termo: "Três fases da pena",
+        faz: "1ª: pena-base (art. 59 do CP e § 4º do 291). 2ª: agravantes e atenuantes. 3ª: causas de aumento e de diminuição.",
+      },
+      {
+        termo: "Coincidências",
+        faz: "Sem habilitação: majorante (302, § 1º, I) e agravante (298, III). Faixa de pedestres: majorante (II) e agravante (VII). Profissional de passageiros: majorante (IV) e agravante (V).",
+      },
+      {
+        termo: "Diferenças finas",
+        faz: "Calçada só está na majorante. Carga só está na agravante. Deixar de socorrer é majorante, não agravante.",
+      },
+      {
+        termo: "Sem contar duas vezes",
+        faz: "O mesmo fato não pesa duas vezes. Se já aumentou a pena como majorante do 302 ou do 303, não volta como agravante do 298.",
+      },
+      {
+        parte: "10. Socorro e flagrante",
         termo: "Art. 301",
         faz: "Quem presta pronto e integral socorro não sofre prisão em flagrante nem paga fiança.",
       },
       {
+        termo: "Pronto e integral",
+        faz: "O socorro precisa ser imediato e completo, dentro do possível. Ligar e ir embora não basta.",
+      },
+      {
+        termo: "Sinistro com vítima",
+        faz: "O 301 vale nos sinistros de trânsito com vítima. A Lei 14.599/2023 atualizou o texto para a palavra “sinistro”.",
+      },
+      {
+        termo: "301 não apaga o crime",
+        faz: "O condutor que socorreu ainda pode responder pelo 302 ou pelo 303. O que ele ganha é não ser preso em flagrante.",
+      },
+      {
+        parte: "11. Homicídio culposo (302)",
         termo: "Arts. 302 e 303",
         faz: "Homicídio culposo: detenção de 2 a 4 anos. Lesão culposa: 6 meses a 2 anos. Aumento de 1/3 à metade nas hipóteses do § 1º do art. 302.",
       },
       {
+        termo: "Art. 302",
+        faz: "Praticar homicídio culposo na direção de veículo automotor. Pena: detenção de 2 a 4 anos e suspensão ou proibição de obter a PPD ou a CNH.",
+      },
+      {
+        termo: "Culpa",
+        faz: "Imprudência, negligência ou imperícia. Sem culpa do motorista, não há crime.",
+      },
+      {
+        termo: "Veículo automotor",
+        faz: "O 302 e o 303 exigem veículo automotor. Morte ou lesão causada por bicicleta ou carroça vai para o Código Penal (art. 121, § 3º, ou art. 129, § 6º).",
+      },
+      {
+        termo: "Perdão judicial",
+        faz: "Cabe no 302 e no 303 pelo Código Penal (art. 121, § 5º, e art. 129, § 8º): quando as consequências atingem o próprio autor de modo tão grave que a pena se torna desnecessária.",
+      },
+      {
+        termo: "Perdão e duas vítimas",
+        faz: "STJ: no concurso formal, o perdão dado por causa de uma vítima querida não se estende à outra vítima, com quem o autor não tinha vínculo afetivo.",
+      },
+      {
+        termo: "Arrependimento posterior",
+        faz: "STJ: o art. 16 do CP não se aplica ao 302, mesmo com acordo de indenização com a família. O benefício pede dano que se possa reparar; a morte não se repara.",
+      },
+      {
+        parte: "12. Aumentos do 302, § 1º",
+        termo: "Aumento de 1/3 à metade",
+        faz: "Vale no 302 e, pelo § 1º do 303, também na lesão culposa. São quatro hipóteses.",
+      },
+      {
+        termo: "302, § 1º, I",
+        faz: "Não ter PPD nem CNH.",
+      },
+      {
+        termo: "CNH vencida",
+        faz: "STJ: não aumenta a pena do 302. Quem tem CNH vencida é habilitado; ampliar o inciso I seria analogia contra o réu.",
+      },
+      {
+        termo: "CNH suspensa",
+        faz: "Também não está no rol do § 1º. Ter a CNH suspensa não é majorante do 302.",
+      },
+      {
+        termo: "302, § 1º, II",
+        faz: "Cometer o crime na faixa de pedestres ou na calçada.",
+      },
+      {
+        termo: "302, § 1º, III",
+        faz: "Deixar de socorrer a vítima do sinistro, quando possível sem risco pessoal.",
+      },
+      {
+        termo: "302, § 1º, IV",
+        faz: "No exercício da profissão ou atividade, conduzindo veículo de transporte de passageiros.",
+      },
+      {
+        termo: "Ônibus vazio",
+        faz: "STJ: no inciso IV não importa se havia passageiros naquele momento. Basta estar trabalhando com veículo de transporte de passageiros.",
+      },
+      {
+        termo: "Inciso V e § 2º",
+        faz: "O inciso V do § 1º e o § 2º do 302 foram revogados. Hoje o homicídio com álcool fica no § 3º.",
+      },
+      {
+        parte: "13. Álcool: formas qualificadas",
         termo: "Com álcool",
         faz: "Art. 302, § 3º: reclusão de 5 a 8 anos. Art. 303, § 2º: reclusão de 2 a 5 anos, só com lesão grave ou gravíssima.",
       },
       {
+        termo: "302, § 3º",
+        faz: "Homicídio culposo com capacidade psicomotora alterada por álcool ou outra substância psicoativa que cause dependência: reclusão de 5 a 8 anos e suspensão ou proibição.",
+      },
+      {
+        termo: "303, § 2º",
+        faz: "Lesão culposa com capacidade psicomotora alterada e lesão grave ou gravíssima: reclusão de 2 a 5 anos, sem prejuízo de outras penas.",
+      },
+      {
+        termo: "Lesão leve com álcool",
+        faz: "Fica no caput do 303. Mas perde os benefícios da Lei 9.099 (291, § 1º, I).",
+      },
+      {
+        termo: "Qualificadora",
+        faz: "O § 3º do 302 e o § 2º do 303 trazem pena nova, com mínimo e máximo próprios. Por isso são qualificadoras, não majorantes. Vigoram desde abril de 2018 (Lei 13.546/2017).",
+      },
+      {
+        termo: "Reclusão × detenção",
+        faz: "As formas simples do 302 e do 303 têm detenção. As formas com álcool têm reclusão, que admite começar em regime fechado.",
+      },
+      {
+        termo: "Art. 312-B",
+        faz: "No 302, § 3º, e no 303, § 2º, não se aplica o art. 44, I, do CP: a pena de prisão não pode ser trocada por restritiva de direitos (Lei 14.071/2020).",
+      },
+      {
+        termo: "Antes do 312-B",
+        faz: "Crime culposo admite a troca pelo art. 44, I, do CP, qualquer que seja a pena. Antes da Lei 14.071/2020, isso valia também com álcool. Hoje não vale nesses dois casos.",
+      },
+      {
+        parte: "14. Lesão culposa (303)",
+        termo: "Art. 303",
+        faz: "Praticar lesão corporal culposa na direção de veículo automotor. Detenção de 6 meses a 2 anos e suspensão ou proibição de obter a PPD ou a CNH.",
+      },
+      {
+        termo: "303, § 1º",
+        faz: "Mesmo aumento do 302 (1/3 à metade), nas mesmas quatro hipóteses.",
+      },
+      {
+        termo: "Sem habilitação e com lesão",
+        faz: "Quem dirige sem habilitação e fere alguém responde pelo 303 com o aumento do § 1º, I. O 309 fica absorvido (consunção).",
+      },
+      {
+        termo: "Sem representação",
+        faz: "Nesse caso a ação continua condicionada à representação. STJ: se a vítima não representa, o MP não pode processar só pelo 309, que já foi absorvido.",
+      },
+      {
+        termo: "Lesão e embriaguez",
+        faz: "STJ: o 306 não é absorvido pelo 303. São crimes autônomos, e o autor pode responder pelos dois.",
+      },
+      {
+        parte: "15. Omissão de socorro (304)",
         termo: "Arts. 304 e 305",
         faz: "Omissão de socorro vale mesmo com socorro de terceiros ou morte instantânea. Fuga do local tem pena própria.",
       },
       {
+        termo: "Art. 304",
+        faz: "O condutor, na hora do sinistro, deixa de socorrer a vítima ou, sem poder socorrer por justa causa, deixa de pedir ajuda à autoridade pública. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
+        termo: "Crime mais grave",
+        faz: "O 304 só se aplica se o fato não for parte de crime mais grave. É um crime subsidiário.",
+      },
+      {
+        termo: "Três situações",
+        faz: "1) Envolvido e culpado: 302 ou 303 com o aumento do § 1º, III. 2) Envolvido sem culpa: 304. 3) Quem só passava: art. 135 do Código Penal.",
+      },
+      {
+        termo: "304, parágrafo único",
+        faz: "Responde mesmo se terceiros socorrerem, se a morte foi instantânea ou se os ferimentos são leves.",
+      },
+      {
+        termo: "Justa causa",
+        faz: "Se socorrer for perigoso para o próprio condutor, ele não precisa socorrer pessoalmente. Mas deve pedir ajuda à autoridade pública.",
+      },
+      {
+        parte: "16. Fuga do local (305)",
+        termo: "Art. 305",
+        faz: "O condutor se afasta do local do sinistro para fugir da responsabilidade penal ou civil. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
+        termo: "Finalidade da fuga",
+        faz: "O crime exige a intenção de fugir da responsabilidade. Sair para buscar socorro não é o 305.",
+      },
+      {
+        termo: "305 no STF",
+        faz: "O STF julgou o 305 constitucional. Ficar no local não obriga a confessar: o direito ao silêncio continua garantido.",
+      },
+      {
+        parte: "17. Embriaguez ao volante (306)",
         termo: "Art. 306",
         faz: "Capacidade psicomotora alterada. Prova por 0,3 mg/L de ar, 6 dg/L de sangue, sinais, vídeo, testemunha e outros meios.",
       },
       {
+        termo: "Conduta do 306",
+        faz: "Conduzir veículo automotor com a capacidade psicomotora alterada por álcool ou outra substância psicoativa que cause dependência.",
+      },
+      {
+        termo: "Pena do 306",
+        faz: "Detenção de 6 meses a 3 anos, multa e suspensão ou proibição de obter a PPD ou a CNH.",
+      },
+      {
+        termo: "306, § 1º",
+        faz: "A alteração se constata por: I) 6 dg ou mais de álcool por litro de sangue, ou 0,3 mg ou mais por litro de ar alveolar; II) sinais de alteração da capacidade psicomotora, definidos pelo Contran.",
+      },
+      {
+        termo: "306, § 2º",
+        faz: "Valem teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, testemunha e outros meios de prova admitidos. Garante-se a contraprova.",
+      },
+      {
+        termo: "Sem bafômetro",
+        faz: "O crime pode ser provado sem bafômetro: por sinais, vídeo ou testemunhas.",
+      },
+      {
+        termo: "306, §§ 3º e 4º",
+        faz: "O Contran define a equivalência entre os testes. O aparelho de medição deve ser homologado pelo Inmetro.",
+      },
+      {
+        termo: "Infração × crime do álcool",
+        faz: "Para a infração do art. 165, basta a influência do álcool. O crime exige capacidade alterada, constatada pelo § 1º do 306.",
+      },
+      {
+        parte: "18. Violar a suspensão (307)",
+        termo: "Art. 307",
+        faz: "Violar a suspensão ou a proibição de obter a PPD ou a CNH imposta com base no CTB. Detenção de 6 meses a 1 ano e multa, mais nova imposição de idêntico prazo.",
+      },
+      {
+        termo: "Só a suspensão penal",
+        faz: "STJ: o 307 só vale para a suspensão imposta pelo juiz (2 meses a 5 anos). Dirigir com a suspensão administrativa é infração gravíssima do art. 162, II, não crime.",
+      },
+      {
+        termo: "Idêntico prazo",
+        faz: "A nova suspensão tem o mesmo prazo da anterior. Não é o dobro.",
+      },
+      {
+        termo: "307, parágrafo único",
+        faz: "Mesma pena para o condenado que não entrega a PPD ou a CNH em 48 horas (art. 293, § 1º).",
+      },
+      {
+        termo: "307 sem perigo",
+        faz: "O 307 não exige perigo de dano. Basta violar a suspensão ou a proibição.",
+      },
+      {
+        parte: "19. Racha (308)",
         termo: "Art. 308",
         faz: "Racha com risco: detenção de 6 meses a 3 anos. Lesão grave culposa: reclusão de 3 a 6. Morte culposa: reclusão de 5 a 10.",
       },
       {
+        termo: "Conduta do 308",
+        faz: "Participar, dirigindo, em via pública, de corrida, disputa ou competição não autorizada, ou de exibição de perícia em manobra, gerando risco à segurança pública ou privada.",
+      },
+      {
+        termo: "Pena do 308",
+        faz: "Além da detenção de 6 meses a 3 anos, há multa e suspensão ou proibição de obter a PPD ou a CNH.",
+      },
+      {
+        termo: "Concurso necessário",
+        faz: "A corrida ou disputa exige ao menos dois participantes: é crime plurissubjetivo.",
+      },
+      {
+        termo: "308, §§ 1º e 2º",
+        faz: "Lesão grave ou morte em que o agente não quis o resultado nem assumiu o risco. Há dolo no racha e culpa no resultado.",
+      },
+      {
+        termo: "Racha com dolo",
+        faz: "Se o participante quis matar ou assumiu o risco de matar, responde por homicídio doloso do Código Penal.",
+      },
+      {
+        termo: "Racha como infração",
+        faz: "Os arts. 173 a 175 tratam disputa, competição e manobra perigosa como infração gravíssima: multa dez vezes, suspensão e remoção do veículo.",
+      },
+      {
+        parte: "20. Sem habilitação (309)",
+        termo: "Art. 309",
+        faz: "Dirigir veículo automotor em via pública sem PPD ou CNH, ou com o direito de dirigir cassado, gerando perigo de dano. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
+        termo: "Súmula 720 do STF",
+        faz: "O 309, que exige perigo de dano, substituiu o art. 32 da Lei das Contravenções Penais na direção sem habilitação em vias terrestres.",
+      },
+      {
+        termo: "Embarcação a motor",
+        faz: "O art. 32 da Lei das Contravenções Penais continua valendo para embarcação a motor sem habilitação em águas públicas. O texto dele não fala em perigo de dano.",
+      },
+      {
+        termo: "Cassado × suspenso",
+        faz: "O 309 fala em direito cassado. Dirigir com suspensão dada pelo juiz é 307. Com suspensão dada pela autoridade de trânsito, é só infração.",
+      },
+      {
+        termo: "Vencida ou outra categoria",
+        faz: "CNH vencida há mais de 30 dias é infração (art. 162, V). Categoria diferente é infração (art. 162, III). Nenhuma das duas é o 309.",
+      },
+      {
+        parte: "21. Entregar a direção (310)",
+        termo: "Art. 310",
+        faz: "Permitir, confiar ou entregar a direção a quem não tem habilitação, está com ela cassada ou com o direito suspenso, ou a quem não tem condições de dirigir com segurança por saúde física ou mental ou por embriaguez. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
         termo: "Arts. 309 e 310",
         faz: "O art. 309 exige perigo de dano. O art. 310 não exige, segundo a Súmula 575 do STJ.",
+      },
+      {
+        termo: "Súmula 575 do STJ",
+        faz: "Entregar a direção a quem não pode dirigir é crime mesmo sem lesão e sem perigo concreto. O 310 é de perigo abstrato.",
+      },
+      {
+        termo: "Quem responde pelo quê",
+        faz: "Quem entrega responde pelo 310. Quem dirige responde pelo próprio crime (309, 306 ou outro). Quem entrega não é partícipe do crime do motorista.",
+      },
+      {
+        termo: "310 inclui suspenso",
+        faz: "O 310 fala em habilitação cassada ou direito suspenso. O 309 só fala em cassado.",
+      },
+      {
+        termo: "310 como infração",
+        faz: "Os arts. 163 e 164 punem como infração entregar a direção ou deixar alguém do art. 162 pegar o veículo. A punição é a mesma prevista para o condutor.",
+      },
+      {
+        parte: "22. Velocidade incompatível (311)",
+        termo: "Art. 311",
+        faz: "Trafegar em velocidade incompatível com a segurança perto de escolas, hospitais, estações de embarque e desembarque, ruas estreitas ou onde haja grande movimento ou concentração de pessoas, gerando perigo de dano. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
+        termo: "Sem número fixo",
+        faz: "O 311 não traz um limite em km/h. Conta a velocidade insegura para o local e o perigo concreto.",
+      },
+      {
+        termo: "311 × 50 km/h",
+        faz: "Passar mais de 50 km/h da máxima, no 291, só tira benefícios da lesão culposa. Sozinho, não é crime.",
+      },
+      {
+        termo: "311 × infração",
+        faz: "Sem perigo concreto nesses locais, o excesso de velocidade é só infração (arts. 218 e 220).",
+      },
+      {
+        parte: "23. Fraude no sinistro (312)",
+        termo: "Art. 312",
+        faz: "Inovar artificiosamente, em sinistro com vítima, o estado de lugar, coisa ou pessoa, para enganar o policial, o perito ou o juiz. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
+        termo: "Quando vale o 312",
+        faz: "Durante o procedimento policial, o inquérito ou o processo. Pelo parágrafo único, vale também antes de eles começarem.",
+      },
+      {
+        termo: "Exemplos do 312",
+        faz: "Mover o veículo, limpar marcas de frenagem ou sumir com vestígios para mudar a versão do sinistro.",
+      },
+      {
+        termo: "312 × Código Penal",
+        faz: "A fraude processual comum está no art. 347 do Código Penal. No sinistro de trânsito com vítima, vale o 312 do CTB, por ser norma especial.",
+      },
+      {
+        parte: "24. Penas alternativas",
+        termo: "Art. 312-A",
+        faz: "Nos crimes dos arts. 302 a 312, se a prisão for trocada por restritiva de direitos, ela será prestação de serviço à comunidade ou a entidades públicas, em atividade ligada a vítimas de trânsito.",
+      },
+      {
+        termo: "As quatro atividades",
+        faz: "I) Equipes de resgate dos bombeiros e outras unidades móveis, nos fins de semana. II) Pronto-socorro de hospital público que recebe vítimas. III) Clínicas de recuperação de sinistrados. IV) Outras atividades de resgate, atendimento e recuperação.",
+      },
+      {
+        termo: "312-A × 312-B",
+        faz: "O 312-A diz qual serviço cumprir quando há troca. O 312-B proíbe a troca nos dois crimes com álcool (302, § 3º, e 303, § 2º).",
+      },
+      {
+        parte: "25. Quadro de penas",
+        termo: "6 meses a 1 ano",
+        faz: "304, 305, 307, 309, 310, 311 e 312. Todos com “ou multa”, menos o 307, que tem “e multa”.",
+      },
+      {
+        termo: "6 meses a 2 anos",
+        faz: "303 simples, com suspensão ou proibição.",
+      },
+      {
+        termo: "6 meses a 3 anos",
+        faz: "306 e 308 simples, sempre com multa e suspensão ou proibição.",
+      },
+      {
+        termo: "2 a 4 anos",
+        faz: "302 simples, com suspensão ou proibição.",
+      },
+      {
+        termo: "Só reclusão",
+        faz: "303, § 2º (2 a 5); 308, § 1º (3 a 6); 302, § 3º (5 a 8); 308, § 2º (5 a 10). Todo o resto é detenção.",
+      },
+      {
+        termo: "Suspensão no tipo",
+        faz: "Trazem a suspensão ou proibição na própria pena: 302, 303, 306 e 308. No reincidente em crime do CTB, o 296 manda aplicá-la.",
+      },
+      {
+        parte: "26. Pares que confundem",
+        termo: "2 meses × 6 meses",
+        faz: "A suspensão penal vai de 2 meses a 5 anos. A maioria das penas de detenção começa em 6 meses.",
+      },
+      {
+        termo: "48 horas",
+        faz: "Prazo para entregar a PPD ou a CNH depois do trânsito em julgado. Não entregar é crime (307, parágrafo único).",
+      },
+      {
+        termo: "302 × Código Penal",
+        faz: "Morte culposa com veículo automotor: 302. Com dolo, ou com veículo que não é automotor: Código Penal.",
+      },
+      {
+        termo: "304 × 302, § 1º, III",
+        faz: "Sem culpa e sem socorrer: 304. Com culpa e sem socorrer: 302 ou 303 com aumento.",
+      },
+      {
+        termo: "309 × 310",
+        faz: "309: quem dirige, precisa de perigo concreto. 310: quem entrega, não precisa de perigo.",
+      },
+      {
+        termo: "Leitura de prova",
+        faz: "Primeiro veja o resultado: morte, lesão ou só perigo. Depois veja se houve álcool, racha ou falta de habilitação. Por fim, confira a pena e o tipo de ação penal.",
       },
     ],
     cuidado: "Sem perigo de dano, dirigir sem habilitação é só infração. Com perigo de dano, é também crime do art. 309.",
