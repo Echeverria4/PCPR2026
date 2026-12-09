@@ -4,43 +4,542 @@ export const AULA: AulaEscrita = {
   aula: "transito-05",
   resumo: {
     ideia:
-      "A sinalização orienta condutores e pedestres e tem uma ordem de força. Quem responde por ela é o órgão com circunscrição sobre a via, e sinal ruim não gera punição.",
+      "A sinalização orienta condutores e pedestres e tem uma ordem de força. Quem responde por ela é o órgão com circunscrição sobre a via, e sinal ruim não gera punição. São 21 blocos: regras gerais; o que não pode atrapalhar a placa; faixas, postos e vagas; classificação dos sinais; via nova e obras; prevalência; responsabilidade; manual de sinalização; sinalização experimental; sinalização vertical; regulamentação; advertência: regras; advertência: placas cobradas; indicação; horizontal: cores; horizontal: marcas; luminosos; dispositivos auxiliares; sonoros e gestos; condições adversas; leituras de prova.",
     itens: [
       {
-        termo: "Tipos de sinal",
-        faz: "Verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos do agente e do condutor.",
+        parte: "1. Regras gerais",
+        termo: "Só a sinalização oficial (art. 80)",
+        faz: "Sempre que necessário, a via recebe a sinalização prevista no CTB e nas normas complementares, para condutores e pedestres. É proibido usar qualquer outra.",
       },
       {
-        termo: "Prevalência",
-        faz: "Ordem do agente vence tudo. Semáforo vence os demais sinais. Sinais vencem as demais normas.",
-        pista: "Agente, semáforo, placa, regra geral.",
+        termo: "Visível de dia e de noite (§ 1º)",
+        faz: "A sinalização fica em posição e condições que a tornem visível e legível de dia e de noite, a uma distância segura, conforme as normas do Contran.",
+        pista: "As normas são do Contran, não da PRF nem do Detran.",
       },
       {
-        termo: "Sinal insuficiente",
-        faz: "Sinalização insuficiente ou incorreta não gera sanção. O órgão responde pela falha.",
+        termo: "Experimental",
+        faz: "O órgão máximo executivo da União autoriza, por período prefixado e a título precário.",
+        pista: "Vale para sinalização e equipamentos não previstos no CTB (art. 80, § 2º).",
       },
       {
-        termo: "Via nova ou reaberta",
-        faz: "Via pavimentada só é entregue ou reaberta com sinalização vertical e horizontal.",
+        termo: "Quem autoriza o experimental",
+        faz: "Hoje o CTB dá essa autorização ao órgão máximo executivo de trânsito da União. Não é o órgão com circunscrição sobre a via nem o Município.",
+        pista: "Material antigo fala em Contran; o texto atual do § 2º fala no órgão máximo executivo da União.",
       },
       {
         termo: "Áreas privadas",
         faz: "Em condomínios e estabelecimentos privados de uso coletivo, quem instala é o proprietário.",
       },
       {
-        termo: "Retirada",
-        faz: "O que prejudica a visibilidade do sinal pode ser retirado, com ônus para quem colocou.",
+        termo: "Quais áreas privadas (§ 3º)",
+        faz: "Vias internas de condomínios formados por unidades autônomas e vias e estacionamentos de estabelecimentos privados de uso coletivo, como shoppings e supermercados.",
+        pista: "Dizer que a instalação ali cabe ao órgão de trânsito = errado.",
       },
       {
-        termo: "Experimental",
-        faz: "O órgão máximo executivo da União autoriza, por período prefixado e a título precário.",
+        parte: "2. O que não pode atrapalhar a placa",
+        termo: "Nada que confunda (art. 81)",
+        faz: "Nas vias públicas e nos imóveis, é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que causem confusão, atrapalhem a visão da sinalização ou ponham em risco o trânsito.",
+      },
+      {
+        termo: "Nada sobre a placa (art. 82)",
+        faz: "É proibido afixar sobre a sinalização ou seu suporte, ou junto deles, publicidade, inscrições, legendas ou símbolos que não tenham relação com a mensagem do sinal.",
+        pista: "Não há exceção com autorização da JARI ou de outro órgão.",
+      },
+      {
+        termo: "Publicidade ao longo da via (art. 83)",
+        faz: "Placas de propaganda, legendas e símbolos ao longo das vias dependem de aprovação prévia do órgão com circunscrição sobre a via.",
+        pista: "Não é proibição total: “terminantemente vedada” = errado.",
+      },
+      {
+        termo: "Propaganda × experimental",
+        faz: "A aprovação do art. 83 trata de propaganda e cabe ao órgão da via. A sinalização experimental é outro assunto e cabe ao órgão máximo executivo da União.",
+      },
+      {
+        termo: "Retirada",
+        faz: "O que prejudica a visibilidade do sinal pode ser retirado, com ônus para quem colocou.",
+        pista: "Art. 84: o órgão com circunscrição retira ou manda retirar na hora.",
+      },
+      {
+        termo: "Quem paga a retirada",
+        faz: "Quem colocou o objeto paga. Dizer que o custo é do órgão de trânsito está errado.",
+      },
+      {
+        parte: "3. Faixas, postos e vagas",
+        termo: "Faixa de pedestres (art. 85)",
+        faz: "Os locais de travessia escolhidos pelo órgão com circunscrição são sinalizados com faixas pintadas ou demarcadas no leito da via.",
+        pista: "“Só com placas, vedada a faixa pintada” = errado.",
+      },
+      {
+        termo: "Postos e garagens (art. 86)",
+        faz: "Postos de combustível, oficinas, estacionamentos e garagens de uso coletivo identificam entradas e saídas na forma regulamentada pelo Contran.",
+        pista: "Não é o Detran, a prefeitura, o corpo de bombeiros nem a Ciretran.",
+      },
+      {
+        termo: "Vagas regulamentadas (art. 86-A)",
+        faz: "As vagas de estacionamento regulamentado (art. 181, XVII) têm placa da destinação e placa com os dados da infração por estacionar indevidamente.",
+      },
+      {
+        termo: "Exemplos de vaga regulamentada",
+        faz: "Vagas para idosos, pessoas com deficiência, carga e descarga, táxi, ambulância e outras destinações definidas pela placa.",
+      },
+      {
+        parte: "4. Classificação dos sinais",
+        termo: "Tipos de sinal",
+        faz: "Verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos do agente e do condutor.",
+        pista: "São 6 classes, no art. 87.",
+      },
+      {
+        termo: "O que não é classe",
+        faz: "“Símbolos”, “sinal longitudinal”, “principais, acessórios ou suplementares”, “planificados” e cores não são classes do art. 87.",
+      },
+      {
+        termo: "Marca longitudinal",
+        faz: "É um tipo de marca da sinalização horizontal, não uma classe própria.",
+      },
+      {
+        termo: "Tachas e tachões",
+        faz: "São dispositivos de sinalização auxiliar, não uma classe à parte.",
+      },
+      {
+        termo: "Gesto do pedestre",
+        faz: "Não é sinal de trânsito. A lei fala só em gestos do agente e do condutor.",
+      },
+      {
+        termo: "Semáforo na classificação",
+        faz: "O semáforo é um sinal luminoso. “Semafórico” não é classe separada.",
+      },
+      {
+        parte: "5. Via nova e obras",
+        termo: "Via nova ou reaberta",
+        faz: "Via pavimentada só é entregue ou reaberta com sinalização vertical e horizontal.",
+      },
+      {
+        termo: "Depois de obra (art. 88)",
+        faz: "Vale também para a via reaberta depois de obras ou manutenção: só volta ao trânsito com sinalização vertical e horizontal.",
+        pista: "“Basta a vertical, horizontal dispensável” = errado.",
+      },
+      {
+        termo: "Trecho em obras (parágrafo único)",
+        faz: "Nas vias ou trechos em obras, deve haver sinalização específica e adequada.",
+      },
+      {
+        parte: "6. Prevalência",
+        termo: "Prevalência",
+        faz: "Ordem do agente vence tudo. Semáforo vence os demais sinais. Sinais vencem as demais normas.",
+        pista: "Agente, semáforo, placa, regra geral.",
+      },
+      {
+        termo: "Agente × semáforo vermelho",
+        faz: "Se o semáforo está vermelho e o agente manda seguir, o condutor segue. A ordem do agente vale mais.",
+      },
+      {
+        termo: "Semáforo × placa",
+        faz: "Sem agente, o semáforo vale mais que a placa. Com verde no semáforo e placa de parada no mesmo ponto, vale o verde.",
+      },
+      {
+        termo: "Placa × regra geral",
+        faz: "Num cruzamento sem sinal, a preferência é de quem vem pela direita. Se a placa disser outra coisa, vale a placa.",
+      },
+      {
+        termo: "Só o semáforo",
+        faz: "O inciso II fala das indicações do semáforo. Dizer que “todo sinal luminoso” prevalece sobre os demais está errado.",
+      },
+      {
+        termo: "Gesto é ordem",
+        faz: "Os gestos e os silvos do agente são ordens do agente e ficam no topo da prevalência.",
+      },
+      {
+        parte: "7. Responsabilidade",
+        termo: "Sinal insuficiente",
+        faz: "Sinalização insuficiente ou incorreta não gera sanção. O órgão responde pela falha.",
+        pista: "Art. 90, caput.",
+      },
+      {
+        termo: "Quem responde (§ 1º)",
+        faz: "O órgão com circunscrição sobre a via implanta a sinalização e responde pela falta, insuficiência ou colocação incorreta.",
+      },
+      {
+        termo: "Sem exceção",
+        faz: "A responsabilidade do órgão não tem ressalva. “Salvo autorização do Contran” = errado.",
+      },
+      {
+        termo: "Nem pela metade",
+        faz: "Com sinal insuficiente, a sanção não se aplica. Não existe redução da multa pela metade.",
+      },
+      {
+        termo: "Dever de cuidado",
+        faz: "Dizer que a multa vale mesmo com sinal insuficiente, por “dever objetivo de cuidado”, está errado.",
+      },
+      {
+        termo: "Exemplo da placa escondida",
+        faz: "Placa de velocidade coberta pela vegetação: em regra, o condutor que passa do limite não pode ser multado.",
+      },
+      {
+        termo: "Normas complementares (§ 2º)",
+        faz: "O Contran edita normas sobre interpretação, colocação e uso da sinalização.",
+      },
+      {
+        parte: "8. Manual de sinalização (Res. 973/22)",
+        termo: "Regulamento de Sinalização Viária",
+        faz: "A Res. 973/22 do Contran fixa as especificações técnicas que todos os órgãos do SNT seguem, em todo o país, ao implantar sinalização.",
+      },
+      {
+        termo: "Manual em volumes",
+        faz: "O regulamento é formado pelos volumes do manual de sinalização de trânsito (MBST), cada um em um anexo da resolução.",
+      },
+      {
+        termo: "Volumes I a III",
+        faz: "Sinalização vertical: I regulamentação, II advertência, III indicação.",
+      },
+      {
+        termo: "Volumes IV a VI",
+        faz: "IV sinalização horizontal, V sinalização semafórica, VI dispositivos auxiliares.",
+      },
+      {
+        termo: "Volumes VII a IX",
+        faz: "VII sinalização temporária, VIII sinalização cicloviária, IX cruzamento rodoferroviário.",
+      },
+      {
+        parte: "9. Sinalização experimental",
+        termo: "Quem pede",
+        faz: "O órgão executivo de trânsito ou rodoviário interessado envia o pedido ao órgão máximo executivo de trânsito da União.",
+      },
+      {
+        termo: "Pedido: finalidade e projeto",
+        faz: "Requerimento com finalidade, aplicação e vantagens; descrição detalhada do projeto, com desenhos ou imagens.",
+      },
+      {
+        termo: "Pedido: dados e local",
+        faz: "Estatística de sinistros antes da implantação e informação detalhada do local onde a sinalização será posta.",
+      },
+      {
+        termo: "Pedido: prazo e responsabilidade",
+        faz: "Período de uso em caráter excepcional e termo de responsabilidade por danos causados pela sinalização.",
+      },
+      {
+        termo: "Informações extras",
+        faz: "O órgão máximo pode pedir, no prazo que definir, dados adicionais sobre testes, ensaios, avaliações e instalações experimentais.",
+      },
+      {
+        termo: "Decisão do órgão máximo",
+        faz: "Autoriza o uso, autoriza testes ou proíbe a sinalização experimental.",
+      },
+      {
+        termo: "Portaria precária",
+        faz: "A autorização é dada a título precário, por portaria específica que indica o local de uso e o prazo.",
+      },
+      {
+        parte: "10. Sinalização vertical",
+        termo: "Conceito de vertical",
+        faz: "Subsistema em que a mensagem fica na posição vertical, em geral em placa, ao lado ou suspensa sobre a pista.",
+      },
+      {
+        termo: "Tipo de mensagem",
+        faz: "Mensagens permanentes e, às vezes, variáveis, por legendas ou símbolos já reconhecidos e instituídos por norma.",
       },
       {
         termo: "Placas verticais",
         faz: "Regulamentação manda ou proíbe. Advertência avisa do perigo. Indicação informa.",
       },
+      {
+        termo: "Classificação pela função",
+        faz: "A vertical se divide pela função em 3 tipos: regulamentação, advertência e indicação.",
+      },
+      {
+        termo: "Placa + definição",
+        faz: "Em prova, saber a finalidade de cada tipo vale tanto quanto reconhecer o desenho da placa.",
+      },
+      {
+        parte: "11. Regulamentação",
+        termo: "Finalidade da regulamentação",
+        faz: "Informa as condições, proibições, obrigações ou restrições no uso da via.",
+      },
+      {
+        termo: "Mensagem imperativa",
+        faz: "Desrespeitar placa de regulamentação é infração.",
+      },
+      {
+        termo: "Forma e cores",
+        faz: "Forma padrão circular. Cores vermelha, preta e branca.",
+      },
+      {
+        termo: "Parada obrigatória (R-1)",
+        faz: "Exceção na forma: octógono vermelho com “PARE”. Obriga a parar no local da placa.",
+      },
+      {
+        termo: "Dê a preferência (R-2)",
+        faz: "Outra exceção: triângulo com a ponta para baixo. Manda ceder passagem.",
+      },
+      {
+        termo: "Tarja vermelha",
+        faz: "A faixa diagonal vermelha sobre o símbolo indica proibição, como proibido estacionar ou proibido virar.",
+      },
+      {
+        termo: "Placas de sentido",
+        faz: "Sentido de circulação da via, passagem obrigatória, siga em frente e duplo sentido de circulação são placas de regulamentação.",
+      },
+      {
+        termo: "Alfândega",
+        faz: "Também é placa de regulamentação: obriga a parar no posto alfandegário.",
+      },
+      {
+        parte: "12. Advertência: regras",
+        termo: "Finalidade da advertência",
+        faz: "Alerta o usuário sobre condições potencialmente perigosas na via e indica a natureza do perigo.",
+      },
+      {
+        termo: "Forma de losango",
+        faz: "Forma padrão quadrada, com uma das diagonais na vertical.",
+      },
+      {
+        termo: "Amarelo e preto",
+        faz: "As cores da advertência são amarela e preta.",
+      },
+      {
+        termo: "Advertência não obriga parar",
+        faz: "A placa de advertência avisa; por si só, não obriga a parar no local onde está.",
+        pista: "Placa de “parada obrigatória à frente” é advertência; o octógono “PARE” é regulamentação.",
+      },
+      {
+        termo: "Exceções de forma",
+        faz: "A cruz de Santo André (passagem de nível) tem forma de X, e as placas especiais de advertência são retangulares.",
+      },
+      {
+        termo: "Obras",
+        faz: "Na sinalização temporária de obras, as placas usam fundo laranja.",
+      },
+      {
+        parte: "13. Advertência: placas cobradas",
+        termo: "Parada à frente × parada no local",
+        faz: "As duas não têm a mesma função: a de advertência avisa que há parada adiante; a de regulamentação manda parar ali.",
+      },
+      {
+        termo: "Animais selvagens",
+        faz: "Placa de advertência para trecho com passagem de animais silvestres.",
+      },
+      {
+        termo: "Passagem sinalizada de escolares",
+        faz: "Placa de advertência para travessia de estudantes. O nome não é “área escolar”.",
+      },
+      {
+        termo: "Curva acentuada",
+        faz: "Quando o nome traz “acentuada”, o desenho da curva forma ângulo de 90º.",
+      },
+      {
+        termo: "Início de pista dupla × pista dividida",
+        faz: "São placas de advertência parecidas e costumam ser trocadas em prova. Atenção ao desenho e às setas.",
+      },
+      {
+        termo: "Alargamento × estreitamento",
+        faz: "Placas de advertência sobre a largura da pista, à direita, à esquerda ou dos dois lados.",
+      },
+      {
+        termo: "Outras de advertência",
+        faz: "Interseção em círculo, pista sinuosa, entroncamento oblíquo, sentido duplo, altura limitada, ponte móvel e passagem de nível sem barreira.",
+      },
+      {
+        termo: "Projeção de cascalho",
+        faz: "Advertência de pedras soltas lançadas pelos pneus. Não confundir com pista escorregadia ou irregular.",
+      },
+      {
+        termo: "Passagem sinalizada de ciclistas",
+        faz: "Advertência de travessia de ciclistas. Diferente de “circulação exclusiva de ciclistas”, que é regulamentação.",
+      },
+      {
+        parte: "14. Indicação",
+        termo: "Finalidade da indicação",
+        faz: "Identifica vias e locais de interesse e orienta sobre percursos, destinos, distâncias e serviços auxiliares; pode também educar.",
+      },
+      {
+        termo: "Caráter da mensagem",
+        faz: "Informativo ou educativo. Não impõe obrigação.",
+      },
+      {
+        termo: "Forma retangular",
+        faz: "As placas de indicação são, em regra, retangulares.",
+      },
+      {
+        termo: "Tipos de indicação",
+        faz: "Identificação, orientação de destino, educativas, serviços auxiliares, atrativos turísticos e postos de fiscalização.",
+      },
+      {
+        termo: "Cores da indicação",
+        faz: "Orientação de destino nas rodovias costuma ter fundo verde; serviços auxiliares, fundo azul; atrativos turísticos, fundo marrom; educativas, fundo branco.",
+      },
+      {
+        parte: "15. Horizontal: cores",
+        termo: "Conceito de horizontal",
+        faz: "Marcas, símbolos e legendas pintados ou aplicados no pavimento, para organizar o fluxo, canalizar e completar a sinalização vertical.",
+      },
+      {
+        termo: "Branca",
+        faz: "Separa fluxos de mesmo sentido, delimita vagas de estacionamento regulamentado, marca faixas de pedestres e pinta setas, símbolos e legendas.",
+      },
+      {
+        termo: "Amarela",
+        faz: "Separa fluxos de sentidos opostos, delimita onde é proibido parar ou estacionar e marca obstáculos.",
+        pista: "Mesmo sentido = branca; sentidos opostos = amarela.",
+      },
+      {
+        termo: "Vermelha",
+        faz: "Demarca ciclovias e ciclofaixas e o símbolo da cruz de serviços de saúde.",
+      },
+      {
+        termo: "Azul",
+        faz: "Símbolo das vagas especiais para pessoas com deficiência.",
+      },
+      {
+        termo: "Preta",
+        faz: "Só dá contraste entre a marca e o pavimento claro.",
+      },
+      {
+        parte: "16. Horizontal: marcas",
+        termo: "Tipos de marcas",
+        faz: "Longitudinais, transversais, de canalização, de delimitação e controle de estacionamento e parada, e inscrições no pavimento.",
+        pista: "“Marcas de divisão de fluxos” não é um dos tipos.",
+      },
+      {
+        termo: "Longitudinais",
+        faz: "Acompanham o sentido da via, separam fluxos e dizem onde se pode ultrapassar ou mudar de faixa.",
+      },
+      {
+        termo: "Contínua × tracejada",
+        faz: "Linha contínua proíbe cruzar a marca. Linha tracejada (seccionada) permite.",
+      },
+      {
+        termo: "Linha dupla",
+        faz: "Dupla contínua: ninguém ultrapassa. Contínua ao lado de tracejada: só pode cruzar quem está do lado da tracejada.",
+      },
+      {
+        termo: "Transversais",
+        faz: "Cortam a pista: linha de retenção (onde parar), faixa de pedestres, linha de “dê a preferência” e linhas de estímulo à redução de velocidade.",
+      },
+      {
+        termo: "Canalização",
+        faz: "Orientam os fluxos, direcionam a circulação e marcam as áreas de pavimento que não podem ser usadas.",
+        pista: "Branca para fluxos de mesmo sentido e proteção de estacionamento; amarela para sentidos opostos.",
+      },
+      {
+        termo: "Estacionamento e parada",
+        faz: "Marcas que delimitam vagas e trechos onde é proibido parar ou estacionar.",
+      },
+      {
+        termo: "Inscrições no pavimento",
+        faz: "Setas, símbolos e legendas pintados na pista, como “PARE” e símbolo de bicicleta.",
+      },
+      {
+        parte: "17. Luminosos",
+        termo: "Verde",
+        faz: "Permite seguir, respeitando as normas gerais de circulação.",
+      },
+      {
+        termo: "Amarelo",
+        faz: "Atenção: o condutor deve parar, salvo se parar puser em perigo quem vem atrás.",
+      },
+      {
+        termo: "Vermelho",
+        faz: "Obriga a parar.",
+      },
+      {
+        termo: "Amarelo piscando",
+        faz: "Semáforo de advertência: alerta para perigo adiante; o condutor reduz a velocidade e segue com cuidado.",
+      },
+      {
+        termo: "Semáforo de pedestres",
+        faz: "Verde: pode atravessar. Vermelho fixo: não atravessar. Vermelho piscando: o tempo está acabando; não comece a travessia.",
+      },
+      {
+        termo: "Outros luminosos",
+        faz: "Além do semáforo, há painéis de mensagem variável e luzes de controle de faixa. Por isso nem todo sinal luminoso é semáforo.",
+      },
+      {
+        parte: "18. Dispositivos auxiliares",
+        termo: "O que são",
+        faz: "Elementos aplicados no pavimento, junto à pista ou em obstáculos, que reforçam a sinalização e aumentam a segurança.",
+      },
+      {
+        termo: "Delimitadores",
+        faz: "Tachas, tachões e balizadores, que mostram os limites da pista.",
+      },
+      {
+        termo: "Alerta e proteção",
+        faz: "Marcadores de obstáculo e de perigo, sonorizadores, defensas e barreiras.",
+      },
+      {
+        termo: "Uso temporário",
+        faz: "Cones, cavaletes e tambores, usados em obras e situações de emergência.",
+      },
+      {
+        parte: "19. Sonoros e gestos",
+        termo: "Um silvo breve",
+        faz: "Siga.",
+      },
+      {
+        termo: "Dois silvos breves",
+        faz: "Pare.",
+      },
+      {
+        termo: "Um silvo longo",
+        faz: "Diminua a marcha.",
+        pista: "Os silvos do apito são usados junto com os gestos do agente.",
+      },
+      {
+        termo: "Braço levantado",
+        faz: "Gesto do agente com o braço na vertical e a palma para a frente: parada para todos os veículos. Quem já está dentro do cruzamento não precisa parar.",
+      },
+      {
+        termo: "Braços abertos",
+        faz: "Braços estendidos na horizontal, palmas para a frente: param os veículos que vêm das direções que cruzam a linha dos braços.",
+      },
+      {
+        termo: "Mão para baixo balançando",
+        faz: "Braço estendido, palma para baixo, com movimentos de subir e descer: diminuir a velocidade.",
+      },
+      {
+        termo: "Antebraço para trás",
+        faz: "Braço levantado, movendo o antebraço da frente para trás, palma voltada para trás: seguir.",
+      },
+      {
+        termo: "Gestos do condutor",
+        faz: "Braço esquerdo esticado na horizontal: vai virar à esquerda. Antebraço esquerdo para cima: vai virar à direita. Braço esquerdo para baixo, balançando: vai reduzir ou parar.",
+      },
+      {
+        parte: "20. Condições adversas",
+        termo: "Condição adversa de via",
+        faz: "Problemas da própria via: sinalização ausente, insuficiente ou errada, buracos, pista estreita, falta de acostamento.",
+      },
+      {
+        termo: "Condição adversa de trânsito",
+        faz: "Congestionamento, engarrafamento e aglomeração de pessoas por evento ou manifestação.",
+      },
+      {
+        termo: "Condição adversa de tempo",
+        faz: "Chuva, neblina e ventos laterais.",
+      },
+      {
+        parte: "21. Leituras de prova",
+        termo: "Órgão municipal autoriza?",
+        faz: "Não. Sinalização e equipamentos fora do CTB dependem de autorização federal.",
+      },
+      {
+        termo: "Normas da PRF?",
+        faz: "Não. Posição e visibilidade da sinalização seguem normas do Contran.",
+      },
+      {
+        termo: "JARI autoriza publicidade?",
+        faz: "Não. Sobre a placa é proibido; ao longo da via, quem aprova é o órgão com circunscrição.",
+      },
+      {
+        termo: "Ordem certa",
+        faz: "Agente → semáforo → sinais → demais normas. Qualquer troca nessa sequência está errada.",
+      },
+      {
+        termo: "Placa que obriga",
+        faz: "Entre as placas, só a de regulamentação gera infração por desrespeito. Advertência e indicação avisam e informam.",
+      },
     ],
-    cuidado: "A Resolução 973/2022 veda implantar a sinalização experimental antes da autorização.",
+    cuidado:
+      "A Resolução 973/2022 veda implantar a sinalização experimental antes da autorização.",
   },
   questoes: [
     {
