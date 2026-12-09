@@ -4,11 +4,163 @@ export const AULA: AulaEscrita = {
   aula: "rlm-16",
   resumo: {
     ideia:
-      "Geometria espacial trata de sólidos. Quase toda conta usa duas ideias: a área da superfície e o volume, que é o espaço ocupado.",
+      "Geometria espacial trata de sólidos. Quase toda conta usa duas ideias: a área da superfície e o volume, que é o espaço ocupado. Volume de prisma e cilindro: base · altura. De pirâmide e cone: base · altura ÷ 3. São 12 blocos: poliedros e corpos redondos; relação de Euler e poliedros de Platão; prisma: elementos e tipos; prisma: área e volume; paralelepípedo e cubo; litros e problemas de volume; pirâmide; tronco e sólidos semelhantes; cilindro; cone; esfera; inscrição e circunscrição de sólidos.",
     itens: [
+      {
+        parte: "1. Poliedros e corpos redondos",
+        termo: "Poliedro",
+        faz: "Sólido fechado formado só por polígonos, que são as faces. Aresta é o encontro de duas faces. Vértice é a ponta onde as arestas se encontram. Cubo: 6 faces, 12 arestas e 8 vértices.",
+      },
+      {
+        termo: "Poliedro convexo ou não",
+        faz: "Convexo: o segmento que liga dois pontos quaisquer do sólido fica todo dentro dele. Não convexo (côncavo) tem uma parte “afundada”. As provas usam quase sempre os convexos.",
+      },
+      {
+        termo: "Corpos redondos",
+        faz: "Cilindro, cone e esfera têm partes curvas. Não são poliedros: neles não se fala em faces, arestas ou vértices.",
+      },
+      {
+        termo: "Área e volume",
+        faz: "Área da superfície: soma das áreas de tudo o que cobre o sólido (m², cm²). Volume: espaço ocupado dentro dele (m³, cm³).",
+        pista: "Planificar é abrir o sólido no papel. A área total é a área dessa figura aberta.",
+      },
+      {
+        parte: "2. Relação de Euler e poliedros de Platão",
+        termo: "Relação de Euler",
+        faz: "Em todo poliedro convexo: V − A + F = 2 (vértices menos arestas mais faces). Cubo: 8 − 12 + 6 = 2.",
+      },
+      {
+        termo: "Contar arestas pelas faces",
+        faz: "Some os lados de todas as faces e divida por 2, porque cada aresta fica entre duas faces. 6 quadrados e 8 triângulos: (24 + 24) ÷ 2 = 24 arestas. Euler: V = 2 + 24 − 14 = 12 vértices.",
+      },
+      {
+        termo: "Poliedros de Platão",
+        faz: "Três condições: todas as faces têm o mesmo número de arestas; de cada vértice sai o mesmo número de arestas; vale a relação de Euler. Só existem 5 tipos.",
+      },
+      {
+        termo: "Poliedros regulares",
+        faz: "Convexos, com faces que são polígonos regulares iguais e com o mesmo número de arestas saindo de cada vértice. Também são 5.",
+        pista: "Todo poliedro regular é de Platão, mas nem todo poliedro de Platão é regular.",
+      },
+      {
+        termo: "Os cinco regulares",
+        faz: "Tetraedro: 4 faces triangulares. Hexaedro (cubo): 6 faces quadradas. Octaedro: 8 triangulares. Dodecaedro: 12 pentagonais. Icosaedro: 20 triangulares.",
+        pista: "Arestas e vértices: tetraedro 6 e 4; cubo 12 e 8; octaedro 12 e 6; dodecaedro 30 e 20; icosaedro 30 e 12.",
+      },
+      {
+        parte: "3. Prisma: elementos e tipos",
+        termo: "Prisma",
+        faz: "Poliedro com duas bases iguais e paralelas. As faces laterais são paralelogramos que ligam uma base à outra.",
+      },
+      {
+        termo: "Elementos do prisma",
+        faz: "Bases; arestas da base (os lados das bases); faces laterais; arestas laterais (ligam uma base à outra); altura: distância entre os planos das duas bases.",
+      },
+      {
+        termo: "Nome pela base",
+        faz: "Base triângulo: prisma triangular. Quadrilátero: quadrangular. Pentágono: pentagonal. Hexágono: hexagonal.",
+      },
+      {
+        termo: "Prisma reto ou oblíquo",
+        faz: "Reto: as arestas laterais formam 90° com as bases, e as faces laterais são retângulos. Oblíquo: as arestas laterais são inclinadas, e a altura fica menor que elas.",
+      },
+      {
+        termo: "Prisma regular",
+        faz: "Prisma reto cuja base é um polígono regular. Ex.: prisma hexagonal regular.",
+      },
+      {
+        parte: "4. Prisma: área e volume",
+        termo: "Área do prisma",
+        faz: "Área total = área lateral + 2 · área da base. A lateral é a soma das faces laterais.",
+        pista: "No prisma reto, área lateral = perímetro da base · altura.",
+      },
       {
         termo: "Prisma e cilindro",
         faz: "Volume = área da base · altura.",
+        pista: "Vale para qualquer base: triângulo, trapézio, hexágono ou círculo.",
+      },
+      {
+        termo: "Prisma triangular",
+        faz: "Base: triângulo retângulo de catetos 3 e 4 (hipotenusa 5). Altura 10. Lateral = (3 + 4 + 5) · 10 = 120. Bases = 2 · 6 = 12. Total = 132. Volume = 6 · 10 = 60.",
+      },
+      {
+        termo: "Prisma de base trapézio",
+        faz: "Base: trapézio de bases 10 e 6 e altura 4, área 32. Se o prisma tem 20 de comprimento, volume = 32 · 20 = 640.",
+      },
+      {
+        termo: "Prisma hexagonal",
+        faz: "Base: hexágono regular de lado 2, área = 6 · 2²√3 ÷ 4 = 6√3. Com altura 5, volume = 30√3.",
+        pista: "Um tampo hexagonal com espessura é um prisma: a espessura é a altura.",
+      },
+      {
+        termo: "Princípio de Cavalieri",
+        faz: "Dois sólidos com a mesma altura, cortados por planos paralelos à base, que dão sempre seções de mesma área, têm o mesmo volume. Por isso o prisma oblíquo tem o volume do reto de mesma base e altura.",
+        pista: "Vale para qualquer sólido, não só para prismas.",
+      },
+      {
+        parte: "5. Paralelepípedo e cubo",
+        termo: "Paralelepípedo",
+        faz: "Prisma de base paralelogramo. O mais cobrado é o bloco retangular (forma de caixa), de dimensões a, b e c. Volume = a · b · c.",
+      },
+      {
+        termo: "Área do paralelepípedo",
+        faz: "São 6 retângulos, iguais dois a dois: área = 2(ab + ac + bc). Caixa 3 × 4 × 12: 2 · (12 + 36 + 48) = 192.",
+      },
+      {
+        termo: "Diagonal do paralelepípedo",
+        faz: "Liga dois cantos opostos, passando por dentro: D = √(a² + b² + c²). Caixa 3 × 4 × 12: √(9 + 16 + 144) = √169 = 13.",
+      },
+      {
+        termo: "Cubo",
+        faz: "Todas as arestas iguais a a. Volume = a³. Área = 6a². Diagonal da face = a√2. Diagonal do cubo = a√3.",
+      },
+      {
+        termo: "Volume menor que a área",
+        faz: "No cubo, o número do volume (a³) é menor que o da área (6a²) quando a < 6. Com a = 6, os dois dão 216.",
+      },
+      {
+        termo: "Dobrar as arestas",
+        faz: "Caixa com todas as arestas dobradas: área × 4 (2²) e volume × 8 (2³). Triplicadas: área × 9 e volume × 27.",
+      },
+      {
+        parte: "6. Litros e problemas de volume",
+        termo: "Litros",
+        faz: "1 m³ = 1.000 litros. 1 dm³ = 1 litro.",
+        pista: "1 cm³ = 1 mL.",
+      },
+      {
+        termo: "Converter volume",
+        faz: "Cada degrau (m³ → dm³ → cm³) multiplica por 1.000. 2,5 m³ = 2.500 dm³ = 2.500 L. 40.000 mL = 40 L = 0,04 m³.",
+      },
+      {
+        termo: "Caixa em litros",
+        faz: "Caixa de 120 cm × 50 cm × 60 cm. Em decímetros: 12 × 5 × 6 = 360 dm³ = 360 L.",
+        pista: "Passe as medidas para decímetro antes: o resultado já sai em litros.",
+      },
+      {
+        termo: "Quantos cabem",
+        faz: "Divida os volumes, mas veja se as medidas encaixam. Caixa 30 × 20 × 10 e peças 5 × 4 × 2: 6 · 5 · 5 = 150 peças (6.000 ÷ 40 = 150).",
+      },
+      {
+        termo: "Altura do líquido",
+        faz: "Altura = volume ÷ área da base. Tanque de base 2 m × 1 m (2 m²): tirar 600 L (0,6 m³) baixa o nível 0,6 ÷ 2 = 0,3 m, ou 30 cm.",
+      },
+      {
+        termo: "Vazão",
+        faz: "Vazão = volume ÷ tempo. Tempo = volume ÷ vazão. Tanque de 12 m³ (12.000 L) a 20 L por segundo: 600 s, ou 10 min.",
+      },
+      {
+        termo: "Mistura no recipiente",
+        faz: "60 L de combustível com 25% de álcool: 15 L de álcool e 45 L de gasolina. Tirar 20 L da mistura tira 5 L de álcool e 15 L de gasolina: a proporção não muda.",
+      },
+      {
+        parte: "7. Pirâmide",
+        termo: "Pirâmide",
+        faz: "Poliedro com uma só base. As faces laterais são triângulos que se encontram num ponto: o vértice. Nome pela base: triangular, quadrangular, hexagonal.",
+      },
+      {
+        termo: "Pirâmide regular",
+        faz: "A base é um polígono regular, e o vértice fica bem acima do centro da base. As faces laterais são triângulos isósceles iguais.",
       },
       {
         termo: "Pirâmide e cone",
@@ -16,32 +168,160 @@ export const AULA: AulaEscrita = {
         pista: "Com a mesma base e a mesma altura, o cone tem 1/3 do volume do cilindro.",
       },
       {
-        termo: "Esfera",
-        faz: "Volume = 4πr³ ÷ 3. Área = 4πr².",
-      },
-      {
-        termo: "Litros",
-        faz: "1 m³ = 1.000 litros. 1 dm³ = 1 litro.",
-      },
-      {
         termo: "Apótema da pirâmide",
         faz: "É a altura de cada face lateral. Vem de Pitágoras com a altura e a metade do lado da base.",
+        pista: "Base quadrada de lado 6 e altura 4: √(4² + 3²) = 5.",
+      },
+      {
+        termo: "Aresta lateral",
+        faz: "Liga o vértice da pirâmide a um canto da base. Na face lateral: aresta² = apótema² + (lado ÷ 2)². Lado 6 e apótema 5: √(25 + 9) = √34.",
+      },
+      {
+        termo: "Área da pirâmide",
+        faz: "Área total = base + área lateral (só uma base). Base de lado 6 e apótema 5: 36 + 4 · (6 · 5 ÷ 2) = 36 + 60 = 96. Volume com altura 4: 36 · 4 ÷ 3 = 48.",
+      },
+      {
+        termo: "Todas as arestas iguais",
+        faz: "Pirâmide quadrangular com todas as arestas 4: base 16 e 4 faces equiláteras de área 4√3 cada. Área total = 16 + 16√3.",
+      },
+      {
+        termo: "Tetraedro regular",
+        faz: "Pirâmide de 4 faces, todas triângulos equiláteros. Área total = 4 · L²√3 ÷ 4 = L²√3. Aresta 2: área 4√3.",
+      },
+      {
+        parte: "8. Tronco e sólidos semelhantes",
+        termo: "Tronco de pirâmide",
+        faz: "Um corte paralelo à base divide a pirâmide em duas partes: uma pirâmide menor em cima e o tronco embaixo. O tronco tem duas bases (B, a maior, e b, a menor) e altura h.",
+      },
+      {
+        termo: "Volume do tronco",
+        faz: "Jeito 1: pirâmide inteira − pirâmide de cima. Jeito 2: V = h ÷ 3 · (B + √(B · b) + b).",
+        pista: "Base 6 × 6 (B = 36), altura 4, corte no meio: b = 9 e h = 2. 48 − 6 = 42, e 2 ÷ 3 · (36 + 18 + 9) = 42.",
+      },
+      {
+        termo: "Corte no meio da altura",
+        faz: "A pirâmide de cima é semelhante à inteira, com razão 1/2. Ela tem (1/2)³ = 1/8 do volume. O tronco fica com 7/8.",
+      },
+      {
+        termo: "Tronco de cone",
+        faz: "Mesmo raciocínio: cone inteiro − cone de cima. As duas bases são círculos.",
+      },
+      {
+        termo: "Sólidos semelhantes",
+        faz: "Se as medidas estão na razão k, as áreas ficam na razão k² e os volumes na razão k³. Medidas 3 vezes menores: volume 27 vezes menor.",
+      },
+      {
+        parte: "9. Cilindro",
+        termo: "Elementos do cilindro",
+        faz: "Duas bases que são círculos iguais e paralelos. Raio da base (r), altura (h), eixo (liga os centros das bases) e geratriz (segmento da lateral, paralelo ao eixo).",
+      },
+      {
+        termo: "Cilindro reto ou oblíquo",
+        faz: "Reto: a geratriz forma 90° com as bases, e geratriz = altura. Oblíquo: a geratriz é inclinada.",
+      },
+      {
+        termo: "Cilindro",
+        faz: "Área lateral = 2πrh.",
+        pista: "Aberta, a lateral vira um retângulo: um lado é o contorno da base (2πr), e o outro é a altura.",
+      },
+      {
+        termo: "Área total do cilindro",
+        faz: "2 bases + lateral = 2πr² + 2πrh. Raio 3 e altura 5: 18π + 30π = 48π.",
+      },
+      {
+        termo: "Volume do cilindro",
+        faz: "V = πr² · h. Raio 3 e altura 5: 45π. Tanque de raio 0,5 m e 6 m de comprimento: π · 0,25 · 6 = 1,5π ≈ 4,71 m³ = 4.710 L (com π = 3,14).",
+      },
+      {
+        termo: "Cilindro equilátero",
+        faz: "Altura igual ao diâmetro: h = 2r. O corte pelo eixo é um quadrado.",
+      },
+      {
+        termo: "Passar líquido de um cilindro a outro",
+        faz: "O volume não muda. Cilindro de raio 1 e altura 6 (6π) despejado em outro de raio 2 (base 4π): altura = 6π ÷ 4π = 1,5.",
+      },
+      {
+        termo: "Cilindro cortado inclinado",
+        faz: "Com o topo cortado na diagonal, volume = πr² · média das duas alturas. Raio 3, alturas 10 e 6: π · 9 · 8 = 72π.",
+      },
+      {
+        parte: "10. Cone",
+        termo: "Elementos do cone",
+        faz: "Base circular e um vértice. Raio (r), altura (h, do vértice ao centro da base) e geratriz (g, do vértice à borda da base). Reto: o eixo forma 90° com a base. Oblíquo: não forma.",
       },
       {
         termo: "Geratriz do cone",
         faz: "g² = r² + h². Área lateral = πrg.",
       },
       {
-        termo: "Cilindro",
-        faz: "Área lateral = 2πrh.",
+        termo: "Área total do cone",
+        faz: "Base + lateral = πr² + πrg. Raio 3 e altura 4: g = 5; 9π + 15π = 24π.",
       },
       {
+        termo: "Volume do cone",
+        faz: "V = πr² · h ÷ 3. Raio 3 e altura 4: 9π · 4 ÷ 3 = 12π.",
+      },
+      {
+        termo: "Achar o raio pelo volume",
+        faz: "Cone de volume 32π e altura 6: πr² · 6 ÷ 3 = 32π ⇒ 2r² = 32 ⇒ r² = 16 ⇒ r = 4.",
+      },
+      {
+        termo: "Cone aberto",
+        faz: "A lateral aberta é um setor circular de raio g. Ângulo = 360° · r ÷ g. Raio 3 e g = 5: 216°.",
+      },
+      {
+        termo: "Cone equilátero",
+        faz: "Geratriz igual ao diâmetro: g = 2r. O corte pelo eixo é um triângulo equilátero.",
+      },
+      {
+        parte: "11. Esfera",
+        termo: "Esfera",
+        faz: "Volume = 4πr³ ÷ 3. Área = 4πr².",
+        pista: "Raio 3: volume 36π e área 36π.",
+      },
+      {
+        termo: "Esfera pelo diâmetro",
+        faz: "Diâmetro 10: raio 5. Área = 4π · 25 = 100π. Volume = 4π · 125 ÷ 3 = 500π ÷ 3.",
+        pista: "Se a questão der o diâmetro, divida por 2 antes de usar a fórmula.",
+      },
+      {
+        termo: "Raio pela metade",
+        faz: "O volume vai com r³, e a área com r². Raio pela metade: volume ÷ 8 (e não ÷ 2) e área ÷ 4.",
+      },
+      {
+        termo: "Meia esfera",
+        faz: "Volume = 2πr³ ÷ 3. Parte curva = 2πr². Se for fechada embaixo, some o círculo da base (πr²).",
+      },
+      {
+        parte: "12. Inscrição e circunscrição de sólidos",
         termo: "Esfera no cubo",
         faz: "Esfera inscrita em cubo: o diâmetro é igual à aresta.",
+        pista: "Cubo de aresta 6: esfera de raio 3.",
+      },
+      {
+        termo: "Cubo dentro da esfera",
+        faz: "Cubo inscrito na esfera: os cantos tocam a esfera, e o diâmetro é a diagonal do cubo (a√3). Raio 3√3: diâmetro 6√3, aresta 6 e volume 216.",
+      },
+      {
+        termo: "Esfera no cilindro equilátero",
+        faz: "A esfera toca a lateral e as duas bases: raio da esfera = raio da base, e h = 2r. O volume da esfera é 2/3 do volume do cilindro.",
+      },
+      {
+        termo: "Cilindro dentro da esfera",
+        faz: "Corte pelo eixo: R² = r² + (h ÷ 2)². Cilindro de raio 3 e altura 8: R = √(9 + 16) = 5.",
+      },
+      {
+        termo: "Esfera dentro do cone ou da pirâmide",
+        faz: "No corte pelo vértice, a esfera vira o círculo inscrito no triângulo. Raio = área do triângulo ÷ metade do perímetro. Cone de raio 3 e altura 4: triângulo 5, 5 e 6; área 12; raio = 12 ÷ 8 = 1,5.",
+        pista: "Na pirâmide quadrangular regular de base 6 e altura 4, o corte pelos apótemas dá o mesmo triângulo.",
+      },
+      {
+        termo: "Corte que mais ajuda",
+        faz: "Escolha o corte que passa pelo centro e pelos pontos de contato. Depois use Pitágoras ou semelhança de triângulos.",
       },
     ],
     cuidado:
-      "O raio entra ao quadrado no volume do cilindro e do cone: dobrar o raio multiplica o volume por 4.",
+      "O raio entra ao quadrado no volume do cilindro e do cone: dobrar o raio multiplica o volume por 4. Na pirâmide e no cone, não esqueça o ÷ 3. Diâmetro não é raio: divida por 2 antes. Para achar litros, passe tudo para dm³ (1 dm³ = 1 L).",
   },
   questoes: [
     {
