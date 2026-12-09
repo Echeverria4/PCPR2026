@@ -4,46 +4,1057 @@ export const AULA: AulaEscrita = {
   aula: "transito-02",
   resumo: {
     ideia:
-      "O Anexo I define os termos do CTB, e as normas gerais dizem quem passa primeiro, como ultrapassar, como usar as luzes e onde parar. Boa parte das questões troca um termo por outro parecido.",
+      "O Anexo I define os termos do CTB, e as normas gerais dizem quem passa primeiro, como ultrapassar, como usar as luzes e onde parar. Boa parte das questões troca um termo por outro parecido. São 35 blocos: quem manda e quem fiscaliza; patrulhar e policiar; sinais e sinalização; veículos pelo uso; veículos especiais; engates e tração; motos, triciclos e quadriciclos; ciclos e tração animal; freios; luzes do veículo; movimentos na via; obras e travessias; registros, álcool e sinistro; deveres de todo usuário; mão de direção e faixas; preferência de passagem; batedores e emergência; utilidade pública; como ultrapassar; quem é ultrapassado; onde não ultrapassar; manobras e conversões; retorno; uso das luzes; buzina, freada e velocidade; cruzamentos e pane; parar e estacionar; portas, domínio e condomínio; tração animal e animais; motos e ciclomotores; bicicletas; crianças e cinto; competições na via; ligações com outras aulas; leituras de prova.",
     itens: [
       {
+        parte: "1. Quem manda e quem fiscaliza",
+        termo: "Autoridade de trânsito",
+        faz: "Dirigente máximo de órgão ou entidade executivo do SNT, ou a pessoa que ele credenciar expressamente.",
+        pista: "Autoridade é o chefe (ou quem ele credencia). Agente é quem atua na via.",
+      },
+      {
+        termo: "Agente da autoridade de trânsito",
+        faz: "Agente de trânsito e policial rodoviário federal que fiscalizam, operam o trânsito e patrulham, competentes para lavrar o auto de infração. Entram também o policial militar e os agentes do art. 25-A, quando designados por convênio pela autoridade com circunscrição sobre a via.",
+        pista: "Redação da Lei 14.229/21. O PRF é agente da autoridade de trânsito.",
+      },
+      {
+        termo: "Agente de trânsito",
+        faz: "Servidor civil efetivo de carreira do órgão executivo de trânsito ou rodoviário, que educa, opera e fiscaliza o trânsito e o transporte com poder de polícia.",
+        pista: "Incluído pela Lei 14.229/21. É servidor civil e efetivo, não policial.",
+      },
+      {
+        termo: "Fiscalização",
+        faz: "Controlar o cumprimento das normas de trânsito, com o poder de polícia administrativa de trânsito, dentro da circunscrição do órgão e das competências do CTB.",
+      },
+      {
+        termo: "Operação de trânsito",
+        faz: "Monitoramento técnico, com base na engenharia de tráfego, da fluidez, do estacionamento e da parada na via, para reduzir interferências (veículo quebrado, sinistrado ou parado irregularmente), com socorro imediato e informação a pedestres e condutores.",
+        pista: "Redação da Lei 14.599/23.",
+      },
+      {
+        termo: "Infração (Anexo I)",
+        faz: "Desrespeitar qualquer regra da legislação de trânsito: do CTB, do CONTRAN e da regulamentação do órgão executivo de trânsito.",
+      },
+      {
+        parte: "2. Patrulhar e policiar",
+        termo: "Patrulhamento ostensivo",
+        faz: "Função da PRF: prevenir e reprimir infrações penais na sua competência e garantir as normas de segurança do trânsito, para assegurar a livre circulação e prevenir sinistros.",
+        pista: "Redação da Lei 14.599/23.",
+      },
+      {
+        termo: "Policiamento ostensivo de trânsito",
+        faz: "Função das polícias militares: prevenir e reprimir atos ligados à segurança pública e garantir as normas de segurança do trânsito, assegurando a livre circulação e evitando sinistros.",
+        pista: "Redação da Lei 14.599/23.",
+      },
+      {
+        termo: "Patrulhamento viário",
+        faz: "Função dos agentes de trânsito dos órgãos executivos de trânsito e rodoviários, para garantir a segurança viária (Constituição, art. 144, § 10).",
+        pista: "Incluído pela Lei 14.229/21.",
+      },
+      {
+        termo: "Patrulhamento (verbete solto)",
+        faz: "O verbete “patrulhamento”, sozinho, foi revogado pela Lei 14.599/23. Hoje o Anexo I traz patrulhamento ostensivo e patrulhamento viário.",
+      },
+      {
+        termo: "Quem faz o quê",
+        faz: "PRF: patrulhamento ostensivo. Agente de trânsito: patrulhamento viário. PM: policiamento ostensivo de trânsito.",
+        pista: "Trocar “patrulhamento” por “policiamento” é erro clássico de questão.",
+      },
+      {
+        parte: "3. Sinais e sinalização",
+        termo: "Sinais de trânsito",
+        faz: "Placas, marcas viárias, luzes de controle, dispositivos auxiliares, apitos e gestos que ordenam ou dirigem o trânsito de veículos e pedestres.",
+      },
+      {
+        termo: "Sinalização",
+        faz: "Conjunto de sinais de trânsito e dispositivos de segurança postos na via, para uso adequado, mais fluidez e mais segurança.",
+      },
+      {
+        termo: "Placas",
+        faz: "Sinais na vertical, ao lado ou suspensos sobre a pista, com mensagens permanentes (às vezes variáveis), por símbolos ou legendas oficiais.",
+      },
+      {
+        termo: "Marcas viárias",
+        faz: "Linhas, marcações, símbolos ou legendas aplicados no pavimento, em tipos e cores diversos.",
+      },
+      {
+        termo: "Gestos de agentes",
+        faz: "Movimentos de braço feitos só pelos agentes da autoridade de trânsito, para orientar, dar passagem ou emitir ordens. Eles se sobrepõem a outra sinalização ou a completam.",
+        pista: "A ordem do agente vale mais que a placa ou o semáforo.",
+      },
+      {
+        termo: "Gestos de condutores",
+        faz: "Movimentos de braço feitos só pelos condutores, para avisar mudança de direção, redução brusca de velocidade ou parada.",
+      },
+      {
+        termo: "Sons por apito",
+        faz: "Sinais sonoros feitos só pelos agentes, para orientar ou dar passagem. Também se sobrepõem à sinalização do local ou a completam.",
+      },
+      {
+        termo: "Foco de pedestres",
+        faz: "Luz que permite ou impede o pedestre de seguir na faixa própria.",
+      },
+      {
+        termo: "Catadióptrico",
+        faz: "Peça que reflete e refrata a luz, usada na sinalização de vias e de veículos. É o “olho-de-gato”.",
+      },
+      {
+        termo: "Dispositivo de segurança",
+        faz: "Qualquer elemento feito para dar mais segurança, alertando o usuário sobre perigo para ele, para os outros ou para o veículo.",
+      },
+      {
+        termo: "Regulamentação da via",
+        faz: "Sinalização de regulamentação que o órgão com circunscrição implanta para definir sentido, tipo de estacionamento, horários e dias, entre outros.",
+      },
+      {
+        parte: "4. Veículos pelo uso",
+        termo: "Veículo automotor",
+        faz: "Veículo a motor a combustão, elétrico ou híbrido, que anda por meios próprios e leva pessoas ou coisas, ou puxa veículos que as levam. Inclui o ônibus elétrico ligado à rede que não anda sobre trilhos.",
+        pista: "Redação da Lei 14.599/23. O bonde, sobre trilhos, fica fora.",
+      },
+      {
+        termo: "Veículo de passageiros",
+        faz: "Feito para levar pessoas e suas bagagens.",
+      },
+      {
+        termo: "Veículo de carga",
+        faz: "Feito para levar carga, podendo levar até dois passageiros além do condutor.",
+      },
+      {
+        termo: "Veículo misto",
+        faz: "Veículo automotor que leva carga e passageiros ao mesmo tempo.",
+        pista: "A camioneta é um misto com tudo no mesmo compartimento.",
+      },
+      {
+        termo: "Caminhão",
+        faz: "Veículo automotor de carga com PBT acima de 3.500 kg. Pode puxar outro veículo, dentro da capacidade máxima de tração.",
+        pista: "Incluído pela Lei 14.440/22. Carga até 3.500 kg é caminhonete.",
+      },
+      {
+        termo: "Caminhão-trator",
+        faz: "Veículo automotor feito para tracionar ou arrastar outro.",
+      },
+      {
+        termo: "Utilitário",
+        faz: "Veículo misto versátil, que serve inclusive fora de estrada.",
+      },
+      {
+        termo: "Veículo de grande porte",
+        faz: "Automotor de carga com PBT máximo acima de 10.000 kg, ou de passageiros com mais de 20 passageiros.",
+      },
+      {
+        parte: "5. Veículos especiais",
+        termo: "Motor-casa",
+        faz: "Veículo automotor com carroceria fechada para alojamento, escritório, comércio ou fins parecidos.",
+      },
+      {
+        termo: "Trailer",
+        faz: "Reboque ou semirreboque tipo casa, de 2, 4 ou 6 rodas, engatado atrás de automóvel ou camioneta, usado como alojamento turístico ou para comércio.",
+        pista: "O motor-casa anda sozinho. O trailer é puxado.",
+      },
+      {
+        termo: "Veículo especial",
+        faz: "Veículo de passageiro, carga, tração, coleção ou misto com características diferentes para uma função especial, que exige arranjos próprios de carroceria ou equipamento.",
+        pista: "Incluído pela Lei 14.599/23.",
+      },
+      {
+        termo: "Veículo de coleção",
+        faz: "Fabricado há mais de 30 anos, original ou modificado, com valor histórico próprio.",
+        pista: "Redação da Lei 14.071/20: o modificado também pode ser de coleção.",
+      },
+      {
+        termo: "Veículo em estado de abandono",
+        faz: "Parado na via ou em estacionamento público, sem andar por meios próprios e, pela deterioração, com risco à saúde, à segurança pública ou ao meio ambiente, mesmo em local permitido.",
+        pista: "Incluído pela Lei 14.440/22.",
+      },
+      {
+        termo: "Trator",
+        faz: "Veículo automotor para trabalho agrícola, de construção e pavimentação, e para tracionar outros veículos e equipamentos.",
+      },
+      {
+        parte: "6. Engates e tração",
+        termo: "Reboque",
+        faz: "Veículo feito para ser engatado atrás de um veículo automotor.",
+      },
+      {
+        termo: "Semirreboque",
+        faz: "Veículo de um ou mais eixos que se apoia na unidade tratora ou se liga a ela por articulação.",
+        pista: "O semirreboque apoia parte do peso no caminhão-trator. O reboque não.",
+      },
+      {
+        termo: "Veículo articulado",
+        faz: "Combinação de veículos acoplados, sendo um deles automotor.",
+      },
+      {
+        termo: "Veículo conjugado",
+        faz: "Combinação em que o primeiro é automotor e os demais são reboques ou equipamentos agrícolas, de construção, terraplenagem ou pavimentação.",
+      },
+      {
+        termo: "Capacidade máxima de tração",
+        faz: "Maior peso que a unidade de tração consegue puxar, indicado pelo fabricante conforme os limites do motor e da transmissão.",
+      },
+      {
+        termo: "Balanço traseiro",
+        faz: "Distância entre o plano vertical que passa pelo centro das rodas traseiras extremas e o ponto mais recuado do veículo, contando tudo o que está rigidamente fixado nele.",
+      },
+      {
+        parte: "7. Motos, triciclos e quadriciclos",
+        termo: "Motoneta",
+        faz: "Veículo automotor de duas rodas dirigido com o condutor sentado.",
+        pista: "Motocicleta: condutor montado. Motoneta: condutor sentado.",
+      },
+      {
+        termo: "Ciclomotor",
+        faz: "Duas ou três rodas, motor a combustão de até 50 cm³ ou elétrico de até 4 kW, e velocidade máxima de fabricação de até 50 km/h.",
+        pista: "Redação da Lei 14.071/20.",
+      },
+      {
+        termo: "Triciclo",
+        faz: "Veículo automotor de três rodas, com ou sem cabine, com condutor sentado ou montado, que não tem as características de ciclomotor.",
+        pista: "Incluído pela Lei 14.599/23.",
+      },
+      {
+        termo: "Quadriciclo",
+        faz: "Veículo automotor de quatro rodas, com ou sem cabine, com massa em ordem de marcha de até 450 kg para passageiros ou de até 600 kg para carga.",
+        pista: "Incluído pela Lei 14.599/23.",
+      },
+      {
+        termo: "Área de espera",
+        faz: "Área entre duas linhas de retenção, só para motocicletas, motonetas e ciclomotores esperarem no semáforo, logo à frente da linha de retenção dos outros veículos.",
+        pista: "Incluída pela Lei 14.071/20.",
+      },
+      {
+        parte: "8. Ciclos e tração animal",
+        termo: "Ciclo",
+        faz: "Veículo de pelo menos duas rodas movido pela força humana.",
+      },
+      {
+        termo: "Bicicleta",
+        faz: "Veículo de propulsão humana de duas rodas. Para o CTB, não é similar a motocicleta, motoneta ou ciclomotor.",
+      },
+      {
+        termo: "Ciclofaixa",
+        faz: "Parte da pista de rolamento só para ciclos, separada por sinalização.",
+      },
+      {
+        termo: "Ciclovia",
+        faz: "Pista própria para ciclos, separada fisicamente do tráfego comum.",
+        pista: "Ciclofaixa é demarcada na pista. Ciclovia tem separação física.",
+      },
+      {
+        termo: "Bicicletário",
+        faz: "Local, na via ou fora dela, para estacionar bicicletas.",
+      },
+      {
+        termo: "Carro de mão",
+        faz: "Veículo de propulsão humana para pequenas cargas.",
+      },
+      {
+        termo: "Carroça",
+        faz: "Veículo de tração animal para carga.",
+      },
+      {
+        termo: "Charrete",
+        faz: "Veículo de tração animal para pessoas.",
+        pista: "Carroça leva carga. Charrete leva gente.",
+      },
+      {
+        termo: "Bonde",
+        faz: "Veículo elétrico que se move sobre trilhos.",
+      },
+      {
+        parte: "9. Freios",
+        termo: "Freio de serviço",
+        faz: "Serve para diminuir a marcha ou parar o veículo. É o freio do pedal.",
+      },
+      {
+        termo: "Freio de segurança ou motor",
+        faz: "Diminui a marcha quando o freio de serviço falha.",
+      },
+      {
+        termo: "Freio de estacionamento",
+        faz: "Mantém o veículo parado sem o condutor, ou o reboque parado quando desengatado.",
+      },
+      {
+        parte: "10. Luzes do veículo",
+        termo: "Luz alta",
+        faz: "Facho que ilumina a via até uma grande distância.",
+      },
+      {
+        termo: "Luz baixa (definição)",
+        faz: "Facho que ilumina a via à frente sem ofuscar ou incomodar quem vem em sentido contrário.",
+      },
+      {
+        termo: "Luz de posição",
+        faz: "Indica a presença e a largura do veículo. É a lanterna.",
+      },
+      {
+        termo: "Luz de freio",
+        faz: "Avisa a quem está atrás que o condutor está usando o freio de serviço.",
+      },
+      {
+        termo: "Luz indicadora de direção",
+        faz: "O pisca-pisca: avisa que o condutor vai mudar de direção para a direita ou para a esquerda.",
+      },
+      {
+        termo: "Luz de marcha à ré",
+        faz: "Ilumina atrás do veículo e avisa que ele está dando ou vai dar ré.",
+      },
+      {
+        termo: "Luz de neblina",
+        faz: "Aumenta a iluminação da via em neblina, chuva forte ou nuvens de pó.",
+      },
+      {
+        termo: "Pisca-alerta (definição)",
+        faz: "Luz intermitente de advertência: avisa que o veículo está imobilizado ou em emergência.",
+      },
+      {
+        termo: "Noite",
+        faz: "Do pôr do sol ao nascer do sol.",
+        pista: "Não é um horário fixo de relógio.",
+      },
+      {
+        parte: "11. Movimentos na via",
+        termo: "Manobra",
+        faz: "Movimento do condutor para mudar a posição do veículo em relação à via.",
+      },
+      {
+        termo: "Conversão",
+        faz: "Movimento em ângulo, à esquerda ou à direita, que muda a direção original do veículo.",
+      },
+      {
+        termo: "Retorno",
+        faz: "Inversão total do sentido original do veículo.",
+        pista: "Virar a esquina é conversão. Voltar no sentido oposto é retorno.",
+      },
+      {
+        termo: "Transposição de faixas",
+        faz: "Passar de uma faixa demarcada para outra.",
+      },
+      {
+        termo: "Passagem por outro veículo",
+        faz: "À frente de outro, no mesmo sentido, mas em faixas distintas.",
+        pista: "Na ultrapassagem há saída e volta à mesma faixa. Na passagem, cada um segue na sua faixa.",
+      },
+      {
+        termo: "Cruzamento",
+        faz: "Interseção de duas vias em nível.",
+        pista: "Todo cruzamento é interseção, mas a interseção também inclui entroncamento e bifurcação.",
+      },
+      {
+        termo: "Interrupção de marcha",
+        faz: "Imobilizar o veículo para atender a uma circunstância momentânea do trânsito, como o sinal fechado.",
+        pista: "Não é parada nem estacionamento.",
+      },
+      {
+        termo: "Carreata",
+        faz: "Deslocamento em fila de veículos automotores, em festa, reivindicação, protesto cívico ou de uma classe.",
+      },
+      {
+        termo: "Circulação",
+        faz: "Movimento de pessoas, animais e veículos em deslocamento, conduzidos ou não, em vias públicas ou privadas abertas ao público e de uso coletivo.",
+        pista: "Incluído pela Lei 14.229/21.",
+      },
+      {
+        termo: "Trânsito no Anexo I",
+        faz: "Movimentação e imobilização de veículos, pessoas e animais nas vias terrestres.",
+        pista: "Circulação é só deslocamento. Trânsito inclui também ficar parado.",
+      },
+      {
+        parte: "12. Obras e travessias",
+        termo: "Passagem de nível",
+        faz: "Cruzamento no mesmo nível entre uma via e uma linha férrea ou trilho de bonde com pista própria.",
+      },
+      {
+        termo: "Passagem subterrânea",
+        faz: "Obra para transpor vias por baixo, usada por pedestres ou veículos.",
+      },
+      {
+        termo: "Passarela",
+        faz: "Obra para transpor vias pelo alto, usada por pedestres.",
+      },
+      {
+        termo: "Ponte",
+        faz: "Obra que liga margens opostas de qualquer superfície líquida.",
+      },
+      {
+        termo: "Viaduto",
+        faz: "Obra que transpõe uma depressão do terreno ou serve de passagem superior.",
+        pista: "Sobre água: ponte. Sobre vale ou outra via: viaduto.",
+      },
+      {
+        termo: "Refúgio",
+        faz: "Parte da via sinalizada e protegida, para o pedestre usar durante a travessia.",
+      },
+      {
+        termo: "Vias e áreas de pedestres",
+        faz: "Vias destinadas à circulação prioritária de pedestres.",
+      },
+      {
+        termo: "Faixas de domínio",
+        faz: "Superfície lindeira às vias rurais, delimitada por lei específica, sob responsabilidade do órgão com circunscrição sobre a via.",
+      },
+      {
+        termo: "Perímetro urbano",
+        faz: "Limite entre a área urbana e a área rural.",
+      },
+      {
+        parte: "13. Registros, álcool e sinistro",
+        termo: "RENACH",
+        faz: "Registro Nacional de Carteiras de Habilitação.",
+      },
+      {
+        termo: "RENAVAM",
+        faz: "Registro Nacional de Veículos Automotores.",
+      },
+      {
+        termo: "Licenciamento",
+        faz: "Procedimento anual de obrigações do dono do veículo, comprovado por documento próprio (o certificado de licenciamento anual).",
+      },
+      {
+        termo: "Ar alveolar",
+        faz: "Ar expirado pela boca, vindo dos alvéolos dos pulmões.",
+        pista: "Incluído pela Lei 12.760/12.",
+      },
+      {
+        termo: "Etilômetro",
+        faz: "Aparelho que mede o teor de álcool no ar alveolar.",
+        pista: "Incluído pela Lei 12.760/12.",
+      },
+      {
+        termo: "Sinistro de trânsito",
+        faz: "Evento com dano ao veículo ou à carga e/ou lesão a pessoas ou animais, que pode causar dano ou prejuízo ao trânsito, à via ou ao meio ambiente, com pelo menos uma das partes em movimento em via terrestre ou área aberta ao público.",
+        pista: "Incluído pela Lei 14.599/23. É o termo atual para o antigo “acidente”.",
+      },
+      {
+        parte: "14. Deveres de todo usuário",
+        termo: "Art. 26",
+        faz: "Todo usuário deve evitar perigo ou obstáculo ao trânsito de veículos, pessoas ou animais, e não causar dano a bens públicos ou privados.",
+      },
+      {
+        termo: "Atirar objetos (art. 172)",
+        faz: "Atirar do veículo ou abandonar na via objetos ou substâncias: média.",
+        pista: "Vale até para uma lata ou um papel jogado pela janela.",
+      },
+      {
+        termo: "Obstáculo na via (art. 246)",
+        faz: "Deixar de sinalizar obstáculo à circulação ou à segurança, na pista ou na calçada, ou criar obstáculo na via sem razão: gravíssima.",
+      },
+      {
+        termo: "Checagem antes de sair (art. 27)",
+        faz: "Antes de circular, o condutor verifica os equipamentos obrigatórios e se o combustível basta para chegar ao destino.",
+        pista: "É dever, não recomendação.",
+      },
+      {
+        termo: "Pane seca (art. 180)",
+        faz: "Ficar imobilizado na via por falta de combustível: média.",
+      },
+      {
+        termo: "Equipamento obrigatório (art. 230)",
+        faz: "Conduzir sem equipamento obrigatório, com ele ineficiente ou inoperante, ou em desacordo com o CONTRAN: grave.",
+      },
+      {
+        termo: "Domínio do veículo (art. 28)",
+        faz: "O condutor deve ter, a todo momento, domínio do veículo, com atenção e os cuidados indispensáveis à segurança.",
+        pista: "Não é opcional.",
+      },
+      {
+        termo: "Sem atenção (art. 169)",
+        faz: "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança: leve.",
+      },
+      {
+        parte: "15. Mão de direção e faixas",
+        termo: "Lado direito (art. 29, I)",
+        faz: "A circulação é pelo lado direito da via. Exceções só se estiverem sinalizadas.",
+      },
+      {
+        termo: "Distância de segurança (art. 29, II)",
+        faz: "Distância lateral e frontal dos outros veículos e do bordo da pista, conforme a velocidade, o local, o veículo e o tempo (chuva, neblina). A lei não fixa metros.",
+      },
+      {
+        termo: "Sem distância (art. 192)",
+        faz: "Não guardar a distância de segurança lateral e frontal: grave.",
+      },
+      {
+        termo: "Bicicleta a 1,50 m (art. 201)",
+        faz: "Passar ou ultrapassar bicicleta sem distância lateral de 1,50 m: média.",
+        pista: "Único caso em que o CTB fixa essa distância em metros.",
+      },
+      {
+        termo: "Faixas da direita e da esquerda (art. 29, IV)",
+        faz: "Com várias faixas no mesmo sentido, as da direita são para os lentos e de maior porte (se não houver faixa especial); as da esquerda, para ultrapassar e para os mais rápidos.",
+      },
+      {
+        termo: "Fora da faixa (art. 185)",
+        faz: "Em movimento, não se manter na faixa indicada pela sinalização (salvo emergência) ou, sendo lento e de maior porte, sair das faixas da direita: média.",
+      },
+      {
+        termo: "Faixa da direita exclusiva",
+        faz: "Se a faixa da direita é só de ônibus, o caminhão lento pode usar a faixa central, a mais à direita que lhe resta.",
+      },
+      {
+        termo: "Calçada só na entrada (art. 29, V)",
+        faz: "Veículo sobre passeio, calçada ou acostamento só para entrar ou sair de imóvel ou de área especial de estacionamento.",
+        pista: "“Sempre proibido” está errado: há essa exceção.",
+      },
+      {
+        termo: "Calçada e ciclovia (art. 193)",
+        faz: "Transitar em calçada, passeio, passarela, ciclovia, ciclofaixa, ilha, refúgio, ajardinamento, canteiro, divisor de pista, acostamento, marcas de canalização, gramado ou jardim público: gravíssima.",
+      },
+      {
+        parte: "16. Preferência de passagem",
         termo: "Preferência sem sinal",
         faz: "Primeiro quem vem da rodovia. Depois quem está na rotatória. Nos demais casos, quem vem pela direita.",
+      },
+      {
+        termo: "Sinal primeiro",
+        faz: "Havendo sinal (semáforo, placa de “dê a preferência”), vale o sinal. As regras do art. 29, III, só servem para local não sinalizado.",
+      },
+      {
+        termo: "Ordem das alíneas",
+        faz: "As três regras têm ordem. Rodovia que cruza outra via numa rotatória sem sinal: passa quem está na rodovia.",
+      },
+      {
+        termo: "Tamanho da via não conta",
+        faz: "Sem sinal e sem rodovia, vale a direita, mesmo que a outra via seja arterial ou tenha mais movimento.",
+      },
+      {
+        termo: "Sem dar preferência (art. 215)",
+        faz: "Deixar de dar preferência em interseção não sinalizada (a quem está na rodovia ou na rotatória, ou a quem vem da direita) ou onde há placa de “dê a preferência”: grave.",
+      },
+      {
+        termo: "Trilhos (art. 29, XII)",
+        faz: "Veículos que andam sobre trilhos têm preferência sobre os demais, respeitadas as normas de circulação.",
+      },
+      {
+        termo: "Linha férrea (art. 212)",
+        faz: "Deixar de parar o veículo antes de transpor linha férrea: gravíssima.",
+      },
+      {
+        parte: "17. Batedores e emergência",
+        termo: "Batedores (art. 29, VI)",
+        faz: "Veículos precedidos de batedores têm prioridade de passagem, mas respeitam as demais normas (não sobem em calçada nem passam do limite de velocidade).",
+      },
+      {
+        termo: "Quem tem prioridade de trânsito",
+        faz: "Veículos de socorro de incêndio e salvamento, de polícia, de fiscalização e operação de trânsito e ambulâncias.",
       },
       {
         termo: "Veículos de emergência",
         faz: "Livre circulação e parada pedem alarme sonoro e luz intermitente. Livre estacionamento pede só a luz.",
       },
       {
+        termo: "Quando valem as regalias",
+        faz: "Em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública.",
+        pista: "Fora disso, como a ambulância voltando à base sem sirene, não há regalia nenhuma.",
+      },
+      {
+        termo: "Prioridade de trânsito na prática",
+        faz: "Com cuidado, pode passar o sinal vermelho, usar o acostamento ou a contramão e passar do limite. Não é prioridade absoluta.",
+      },
+      {
+        termo: "Cruzar com cautela (alínea d)",
+        faz: "A prioridade na via e no cruzamento se exerce com velocidade reduzida e os devidos cuidados, obedecidas as demais normas.",
+      },
+      {
+        termo: "Sirene só na urgência (alínea c)",
+        faz: "Alarme sonoro e luz intermitente só podem ser usados na efetiva prestação de serviço de urgência.",
+        pista: "Redação da Lei 14.440/22.",
+      },
+      {
+        termo: "Condutores ao ouvir a sirene (alínea a)",
+        faz: "Deixam livre a faixa da esquerda, vão para a direita da via e param, se preciso.",
+      },
+      {
+        termo: "Pedestres ao ouvir a sirene (alínea b)",
+        faz: "Esperam no passeio e só atravessam depois que o veículo passa.",
+      },
+      {
+        termo: "Luz intermitente, sem cor",
+        faz: "O art. 29, VII, fala em “iluminação intermitente”, sem exigir a cor vermelha. O CONTRAN regula os dispositivos (art. 29, § 3º).",
+        pista: "As infrações dos arts. 189, 190 e 222 ainda falam em luz vermelha intermitente.",
+      },
+      {
+        termo: "Veículo oficial descaracterizado (§ 4º)",
+        faz: "Em situações especiais, ato da autoridade máxima federal de segurança pública pode dispor sobre a aplicação dessas regalias a veículos oficiais descaracterizados.",
+      },
+      {
+        termo: "Não dar passagem (art. 189)",
+        faz: "Não dar passagem a batedores, socorro de incêndio e salvamento, polícia, fiscalização de trânsito e ambulâncias em urgência e identificados: gravíssima.",
+      },
+      {
+        termo: "Seguir a viatura (art. 190)",
+        faz: "Seguir veículo em urgência que está com a prioridade identificada por sirene e luz: grave.",
+      },
+      {
+        termo: "Luz desligada no atendimento (art. 222)",
+        faz: "Não manter ligada a luz intermitente de viatura, socorro, fiscalização de trânsito ou ambulância no atendimento de emergência, mesmo parada: média.",
+      },
+      {
+        termo: "Agente diante do socorro",
+        faz: "Com sirene e luz ligadas, o agente ajuda a deixar as faixas livres para o socorro passar (certo). Mandar o pedestre atravessar correndo está errado: ele espera no passeio.",
+      },
+      {
+        parte: "18. Utilidade pública",
+        termo: "Serviço de utilidade pública (art. 29, VIII)",
+        faz: "Por exemplo, os de manutenção e reparo de redes de energia elétrica, água e esgoto, gás canalizado e comunicações, quando em atendimento na via.",
+      },
+      {
+        termo: "O que a utilidade pública tem",
+        faz: "Só livre parada e estacionamento no local do serviço, sinalizados e identificados como o CONTRAN define. Não tem prioridade de passagem nem de trânsito.",
+      },
+      {
+        parte: "19. Como ultrapassar",
         termo: "Ultrapassagem",
         faz: "Na mesma faixa, saindo e voltando a ela. Em regra, pela esquerda.",
       },
       {
-        termo: "Passagem por outro veículo",
-        faz: "À frente de outro, no mesmo sentido, mas em faixas distintas.",
+        termo: "Pela direita, a exceção (art. 29, IX)",
+        faz: "Pode ultrapassar pela direita quando o veículo da frente está sinalizando que vai entrar à esquerda.",
       },
       {
-        termo: "Parada e estacionamento",
-        faz: "Parada é só para embarque ou desembarque. Carga ou descarga é considerada estacionamento.",
+        termo: "Antes de ultrapassar (art. 29, X)",
+        faz: "Conferir três coisas: (a) ninguém atrás já começou a ultrapassar você; (b) quem está à frente na sua faixa não sinalizou que vai ultrapassar outro; (c) a faixa que vai usar está livre numa extensão suficiente.",
       },
       {
-        termo: "Luz baixa",
-        faz: "À noite e, de dia, em túneis e sob chuva, neblina ou cerração.",
+        termo: "Faixa livre adiante (alínea c)",
+        faz: "A faixa que vai tomar precisa estar livre o bastante para não pôr em perigo nem atrapalhar quem vem em sentido contrário.",
+        pista: "É a regra pensada para a pista de mão dupla.",
       },
       {
-        termo: "Pista simples de dia",
-        faz: "Fora do perímetro urbano, faróis acesos para quem não tem luz de rodagem diurna.",
+        termo: "Durante a ultrapassagem (art. 29, XI)",
+        faz: "(a) Dar seta ou gesto de braço com antecedência; (b) afastar-se do ultrapassado, deixando distância lateral de segurança; (c) voltar à faixa de origem com seta ou gesto, sem pôr em perigo quem foi ultrapassado.",
       },
       {
-        termo: "Crianças",
-        faz: "Menor de 10 anos que não atingiu 1,45 m vai no banco traseiro, com dispositivo de retenção.",
+        termo: "Sem seta (art. 196)",
+        faz: "Não indicar com antecedência, por seta ou gesto de braço, o início da marcha, a parada, a mudança de direção ou de faixa: grave.",
+      },
+      {
+        termo: "Pela direita (art. 199)",
+        faz: "Ultrapassar pela direita, fora da exceção (veículo da frente na faixa certa sinalizando que entra à esquerda): média.",
+      },
+      {
+        termo: "Transposição de faixas (art. 29, § 1º)",
+        faz: "Segue só as alíneas a e b do X e a e b do XI. Pode ser feita pela faixa da esquerda ou pela da direita.",
+        pista: "Na transposição não há volta à faixa de origem.",
       },
       {
         termo: "Art. 29, § 2º",
         faz: "Maiores pelos menores, motorizados pelos não motorizados e, juntos, pelos pedestres.",
+        pista: "Cada veículo responde pela segurança dos menores que ele. Todos respondem pelo pedestre.",
+      },
+      {
+        parte: "20. Quem é ultrapassado",
+        termo: "Na faixa da esquerda (art. 30, I)",
+        faz: "Quem percebe que vai ser ultrapassado e está na faixa da esquerda vai para a faixa da direita, sem acelerar.",
+      },
+      {
+        termo: "Nas demais faixas (art. 30, II)",
+        faz: "Quem está em outra faixa mantém a sua faixa, sem acelerar.",
+        pista: "“Deve sempre ir para a direita” está errado: só quem está na faixa da esquerda muda.",
+      },
+      {
+        termo: "Não dar passagem pela esquerda (art. 198)",
+        faz: "Deixar de dar passagem pela esquerda, quando solicitado: média.",
+      },
+      {
+        termo: "Corrida (art. 173)",
+        faz: "Disputar corrida: gravíssima.",
+        pista: "Acelerar para não deixar o outro passar é o começo de uma disputa.",
+      },
+      {
+        termo: "Fila de lentos (art. 30, parágrafo único)",
+        faz: "Veículos lentos em fila mantêm distância entre si para que quem ultrapassa possa se encaixar na fila com segurança.",
+      },
+      {
+        termo: "Coletivo parado (art. 31)",
+        faz: "Para ultrapassar coletivo parado em embarque ou desembarque: reduzir a velocidade, com atenção redobrada, ou parar, pensando na segurança dos pedestres.",
+      },
+      {
+        termo: "Coletivo pela direita (art. 200)",
+        faz: "Ultrapassar pela direita coletivo ou escolar parado em embarque ou desembarque: gravíssima, salvo se houver refúgio para o pedestre.",
+      },
+      {
+        termo: "Perto de escola (art. 220, XIV)",
+        faz: "Não reduzir a velocidade perto de escolas, hospitais, pontos de embarque e desembarque ou onde há muitos pedestres: gravíssima.",
+      },
+      {
+        parte: "21. Onde não ultrapassar",
+        termo: "Proibição relativa (art. 32)",
+        faz: "Em pista única de mão dupla, não se ultrapassa em curvas e aclives sem visibilidade, passagens de nível, pontes, viadutos e travessias de pedestres, salvo sinalização que permita.",
+        pista: "“Toda e qualquer ultrapassagem é proibida” está errado: a placa pode liberar.",
+      },
+      {
+        termo: "Contramão proibida (art. 203)",
+        faz: "Ultrapassar pela contramão: em curva, aclive ou declive sem visibilidade; na faixa de pedestre; em ponte, viaduto ou túnel; veículo parado em fila (sinal, porteira, cancela, cruzamento); onde há linha contínua amarela, simples ou dupla: gravíssima.",
+      },
+      {
+        termo: "Proibição absoluta (art. 33)",
+        faz: "Nas interseções e nas proximidades delas não se ultrapassa.",
+        pista: "Aqui não há exceção por sinalização.",
+      },
+      {
+        termo: "Interseção, nível e acostamento (art. 202)",
+        faz: "Ultrapassar pelo acostamento, ou em interseções e passagens de nível: gravíssima.",
+      },
+      {
+        parte: "22. Manobras e conversões",
+        termo: "Manobra segura (art. 34)",
+        faz: "Antes de manobrar, o condutor confere se não há perigo para quem vem atrás, à frente ou vai cruzar com ele, pela posição, direção e velocidade.",
+      },
+      {
+        termo: "Deslocamento lateral (art. 35)",
+        faz: "Antes de qualquer deslocamento lateral, avisar com clareza e antecedência, por seta ou gesto de braço. Deslocamento lateral é transposição de faixas, conversão à direita, à esquerda e retorno.",
+      },
+      {
+        termo: "Saindo do lote (art. 36)",
+        faz: "Quem entra na via vindo de um lote lindeiro dá preferência aos veículos e pedestres que já estão nela.",
+      },
+      {
+        termo: "Área lindeira (art. 216)",
+        faz: "Entrar ou sair de área lindeira sem estar bem posicionado e sem cuidar dos pedestres e dos outros veículos: média.",
+      },
+      {
+        termo: "Via com acostamento: conversão (art. 37)",
+        faz: "Conversão à esquerda e retorno só nos locais próprios. Onde não houver, o condutor espera no acostamento, à direita, para cruzar a pista com segurança.",
+      },
+      {
+        termo: "Não esperar no acostamento (art. 204)",
+        faz: "Deixar de parar no acostamento à direita para cruzar a pista ou entrar à esquerda, onde não há local próprio para retorno: grave.",
+      },
+      {
+        termo: "Saída pela direita (art. 38, I)",
+        faz: "Chegar o mais perto possível do bordo direito da pista e fazer a manobra no menor espaço possível.",
+      },
+      {
+        termo: "Saída pela esquerda (art. 38, II)",
+        faz: "Em mão dupla, chegar o máximo perto do eixo ou da linha divisória. Em mão única, chegar perto do bordo esquerdo.",
+      },
+      {
+        termo: "Quem passa na conversão (art. 38, parágrafo único)",
+        faz: "Ao mudar de direção, ceder passagem aos pedestres, aos ciclistas e aos veículos em sentido contrário na via que vai deixar.",
+      },
+      {
+        termo: "Sem se posicionar (art. 197)",
+        faz: "Não ir com antecedência para a faixa mais à esquerda ou mais à direita antes de manobrar para esse lado: média.",
+      },
+      {
+        parte: "23. Retorno",
+        termo: "Retorno urbano (art. 39)",
+        faz: "Na via urbana, retorno nos locais sinalizados, nos locais próprios ou em outros locais seguros, olhando a via, o veículo, o tempo (chuva, neblina) e os pedestres e ciclistas.",
+      },
+      {
+        termo: "Retorno proibido (art. 206)",
+        faz: "Retornar onde a placa proíbe; em curva, aclive, declive, ponte, viaduto ou túnel; passando por cima de calçada, ilha, canteiro, refúgio ou faixa de pedestre; na interseção entrando na contramão da transversal; ou atrapalhando a circulação, mesmo em local permitido: gravíssima.",
+      },
+      {
+        parte: "24. Uso das luzes",
+        termo: "Luz baixa",
+        faz: "À noite e, de dia, em túneis e sob chuva, neblina ou cerração.",
+        pista: "Art. 40, I (Lei 14.071/20). Túnel iluminado, de dia, também exige luz baixa.",
+      },
+      {
+        termo: "Luz alta em via escura (art. 40, II)",
+        faz: "Em via sem iluminação, usa-se luz alta, menos ao cruzar com outro veículo ou ao segui-lo.",
+      },
+      {
+        termo: "Ofuscar (art. 223)",
+        faz: "Farol desregulado ou luz alta que atrapalha a visão de outro condutor: grave.",
+      },
+      {
+        termo: "Alta na via iluminada (art. 224)",
+        faz: "Usar luz alta em via com iluminação pública: leve.",
+      },
+      {
+        termo: "Piscar o farol (art. 40, III)",
+        faz: "Trocar baixa e alta rapidamente, para avisar, só serve para indicar que vai ultrapassar ou para avisar risco a quem vem em sentido contrário.",
+        pista: "Avisar outro motorista sobre fiscalização não está na lista.",
+      },
+      {
+        termo: "Pisca-alerta no uso (art. 40, V)",
+        faz: "Só em imobilização ou emergência, ou quando a regulamentação da via mandar.",
+        pista: "Não serve para “parada rápida” em local proibido.",
+      },
+      {
+        termo: "Mau uso das luzes (art. 251)",
+        faz: "Usar pisca-alerta fora dos casos permitidos, ou piscar baixa e alta fora das exceções: média.",
+      },
+      {
+        termo: "Luz de placa (art. 40, VI)",
+        faz: "À noite, em circulação, a luz da placa fica acesa. Placa traseira sem luz à noite: média (art. 250).",
+      },
+      {
+        termo: "Luzes de posição parado (art. 40, VII)",
+        faz: "À noite, parado para embarque, desembarque, carga ou descarga, as luzes de posição ficam acesas. Deixar apagadas: média (art. 249).",
+      },
+      {
+        termo: "Faróis o tempo todo (art. 40, § 1º)",
+        faz: "Ônibus em faixa ou pista própria e motos, motonetas e ciclomotores usam luz baixa de dia e de noite.",
+      },
+      {
+        termo: "Pista simples de dia",
+        faz: "Fora do perímetro urbano, faróis acesos para quem não tem luz de rodagem diurna.",
+        pista: "Art. 40, § 2º: vale para rodovia de pista simples. Quem tem luz de rodagem diurna está dispensado.",
+      },
+      {
+        termo: "Luz baixa apagada (art. 250)",
+        faz: "Em movimento, deixar de usar a luz baixa quando a lei manda (noite, túnel, chuva, neblina, ônibus em faixa própria, motos, pista simples fora da cidade sem luz diurna): média.",
+      },
+      {
+        parte: "25. Buzina, freada e velocidade",
+        termo: "Buzina (art. 41)",
+        faz: "Só em toque breve: para advertir e evitar sinistro, ou fora da área urbana para avisar que vai ultrapassar.",
+      },
+      {
+        termo: "Buzina errada (art. 227)",
+        faz: "Buzinar sem ser toque breve de advertência, de forma longa e repetida, entre 22h e 6h, em local ou horário proibido pela placa, ou fora do padrão do CONTRAN: leve.",
+        pista: "Toda infração de buzina é leve.",
+      },
+      {
+        termo: "Freada brusca (art. 42)",
+        faz: "Ninguém freia bruscamente, salvo por razão de segurança.",
+      },
+      {
+        termo: "Regular a velocidade (art. 43)",
+        faz: "O condutor olha sempre a via, o veículo, a carga, o tempo (chuva, neblina) e o movimento, e respeita a velocidade máxima da via.",
+      },
+      {
+        termo: "Lento demais (art. 43, I)",
+        faz: "Não atrapalhar os outros andando, sem motivo, a uma velocidade anormalmente baixa.",
+        pista: "Abaixo da metade da máxima, atrapalhando e fora da faixa da direita: infração média (art. 219).",
+      },
+      {
+        termo: "Reduzir com aviso (art. 43, II e III)",
+        faz: "Antes de reduzir, conferir que isso não traz risco aos outros (salvo perigo iminente) e avisar a redução com clareza e antecedência.",
+      },
+      {
+        parte: "26. Cruzamentos e pane",
+        termo: "Perto do cruzamento (art. 44)",
+        faz: "Prudência especial e velocidade moderada, para poder parar e dar passagem ao pedestre e a quem tem preferência.",
+      },
+      {
+        termo: "Direita no vermelho (art. 44-A)",
+        faz: "Conversão à direita no sinal vermelho só onde houver sinalização que permita, com os cuidados dos arts. 44, 45 e 70.",
+        pista: "Incluído pela Lei 14.071/20. Sem a placa, continua proibido.",
+      },
+      {
+        termo: "Não bloquear o cruzamento (art. 45)",
+        faz: "Mesmo com sinal verde, não entrar na interseção se houver chance de ficar parado nela, travando o trânsito transversal.",
+      },
+      {
+        termo: "Parar no cruzamento (art. 182, VII)",
+        faz: "Parar na área de cruzamento, prejudicando veículos e pedestres: média.",
+      },
+      {
+        termo: "Pane na via (art. 46)",
+        faz: "Imobilização de emergência no leito da via pede sinalização de advertência imediata (pisca-alerta e triângulo), na forma do CONTRAN.",
+      },
+      {
+        parte: "27. Parar e estacionar",
+        termo: "Parada e estacionamento",
+        faz: "Parada é só para embarque ou desembarque. Carga ou descarga é considerada estacionamento.",
+      },
+      {
+        termo: "Parada onde é proibido estacionar (art. 47)",
+        faz: "Onde é proibido estacionar, a parada dura só o tempo de embarque ou desembarque, sem atrapalhar veículos e pedestres.",
+      },
+      {
+        termo: "Quem regula carga e descarga (art. 47, parágrafo único)",
+        faz: "O órgão ou entidade com circunscrição sobre a via.",
+      },
+      {
+        termo: "Posição do veículo (art. 48)",
+        faz: "Parado, estacionado ou em carga e descarga: no sentido do fluxo, paralelo ao bordo da pista e junto ao meio-fio, salvo exceção sinalizada.",
+      },
+      {
+        termo: "Via com acostamento: parado (art. 48, § 1º)",
+        faz: "Na via com acostamento, o veículo parado, estacionado ou em carga e descarga fica fora da pista de rolamento.",
+      },
+      {
+        termo: "Motos estacionadas (art. 48, § 2º)",
+        faz: "Veículos motorizados de duas rodas estacionam perpendiculares ao meio-fio e junto a ele, salvo sinalização diferente.",
+      },
+      {
+        termo: "Estacionar sem abandono (art. 48, § 3º)",
+        faz: "Estacionar com o condutor no veículo só nos locais previstos no CTB ou nos sinalizados para isso.",
+      },
+      {
+        parte: "28. Portas, domínio e condomínio",
+        termo: "Portas (art. 49)",
+        faz: "Condutor e passageiros só abrem a porta, a deixam aberta ou descem depois de conferir que não há perigo para eles e para os outros.",
+      },
+      {
+        termo: "Lado da calçada (art. 49, parágrafo único)",
+        faz: "Embarque e desembarque sempre pelo lado da calçada. A exceção é o condutor.",
+      },
+      {
+        termo: "Uso das faixas de domínio (art. 50)",
+        faz: "O uso das faixas laterais de domínio e das áreas ao lado das estradas e rodovias segue as regras de segurança do órgão ou entidade com circunscrição sobre a via.",
+      },
+      {
+        termo: "Condomínio (art. 51)",
+        faz: "Nas vias internas de condomínio de unidades autônomas, a sinalização de regulamentação é implantada e mantida às custas do condomínio, depois que o órgão com circunscrição aprova o projeto.",
+        pista: "Em prova: a sinalização das vias internas de condomínio e dos estacionamentos privados de uso coletivo é de responsabilidade do proprietário (certo).",
+      },
+      {
+        parte: "29. Tração animal e animais",
+        termo: "Carroça na via (art. 52)",
+        faz: "Veículo de tração animal anda pela direita da pista, junto ao meio-fio ou ao acostamento, se não houver faixa própria.",
+      },
+      {
+        termo: "Normas que cabem",
+        faz: "O condutor de tração animal segue, no que couber, as normas de circulação do CTB e as do órgão com circunscrição sobre a via.",
+      },
+      {
+        termo: "Animais na via (art. 53)",
+        faz: "Animais, sozinhos ou em grupo, só circulam na via conduzidos por um guia.",
+      },
+      {
+        termo: "Rebanhos (art. 53, I)",
+        faz: "Divididos em grupos de tamanho moderado, separados por espaço suficiente para não travar o trânsito.",
+      },
+      {
+        termo: "Animais na pista (art. 53, II)",
+        faz: "Os animais que andam pela pista de rolamento ficam junto ao bordo da pista.",
+      },
+      {
+        parte: "30. Motos e ciclomotores",
+        termo: "Condutor de moto (art. 54)",
+        faz: "Condutor de motocicleta, motoneta ou ciclomotor só circula: com capacete com viseira ou óculos de proteção; segurando o guidom com as duas mãos; com vestuário de proteção conforme o CONTRAN.",
+      },
+      {
+        termo: "Passageiro de moto (art. 55)",
+        faz: "O passageiro só vai: com capacete; em carro lateral acoplado ou em assento suplementar atrás do condutor; com vestuário de proteção conforme o CONTRAN.",
+        pista: "Para o passageiro, a lei não fala em viseira nem em segurar o guidom.",
+      },
+      {
+        termo: "Sem capacete (art. 244, I)",
+        faz: "Conduzir moto sem capacete ou sem vestuário de proteção conforme o CONTRAN: gravíssima, com suspensão do direito de dirigir.",
+      },
+      {
+        termo: "Passageiro sem capacete (art. 244, II)",
+        faz: "Levar passageiro sem capacete ou fora do assento suplementar ou do carro lateral: gravíssima.",
+      },
+      {
+        termo: "Criança na garupa (art. 244, V)",
+        faz: "Levar criança menor de 10 anos, ou que não tenha condições de cuidar da própria segurança: gravíssima, com suspensão.",
+      },
+      {
+        termo: "Capacete sem viseira (art. 244, X e XI)",
+        faz: "Conduzir com capacete sem viseira ou óculos de proteção, ou fora do padrão do CONTRAN (X), ou levar passageiro com capacete assim (XI): média.",
+      },
+      {
+        termo: "Onde anda o ciclomotor (art. 57)",
+        faz: "Pela direita da pista, de preferência no centro da faixa mais à direita, ou no bordo direito quando não há acostamento ou faixa própria.",
+      },
+      {
+        termo: "Proibido ao ciclomotor",
+        faz: "Circular em via de trânsito rápido e sobre as calçadas das vias urbanas.",
+      },
+      {
+        termo: "Faixa da direita exclusiva e o ciclomotor (art. 57, parágrafo único)",
+        faz: "Se a faixa da direita é exclusiva de outro tipo de veículo, o ciclomotor anda na faixa ao lado dela.",
+      },
+      {
+        parte: "31. Bicicletas",
+        termo: "Onde anda a bicicleta (art. 58)",
+        faz: "Na via urbana e na rural de pista dupla, sem ciclovia, ciclofaixa ou acostamento (ou sem poder usá-los), a bicicleta anda nos bordos da pista, no mesmo sentido da via, com preferência sobre os veículos automotores.",
+      },
+      {
+        termo: "Bicicleta na contramão",
+        faz: "A autoridade com circunscrição pode autorizar a bicicleta no sentido contrário ao fluxo, desde que o trecho tenha ciclofaixa (art. 58, parágrafo único).",
+      },
+      {
+        termo: "Bicicleta no passeio (art. 59)",
+        faz: "Só com autorização e sinalização do órgão com circunscrição sobre a via.",
+      },
+      {
+        termo: "Bicicleta proibida no passeio (art. 255)",
+        faz: "Andar de bicicleta em passeio onde não é permitido, ou de forma agressiva: média.",
+        pista: "O art. 255 cita um “parágrafo único do art. 59” que não existe. Em prova, vale a natureza média.",
+      },
+      {
+        termo: "Ciclista desmontado (art. 68, § 1º)",
+        faz: "Quem empurra a bicicleta a pé se equipara ao pedestre em direitos e deveres.",
+      },
+      {
+        parte: "32. Crianças e cinto",
+        termo: "Crianças",
+        faz: "Menor de 10 anos que não atingiu 1,45 m vai no banco traseiro, com dispositivo de retenção.",
+        pista: "Art. 64: os dois requisitos juntos (idade e altura). O dispositivo é adequado à idade, ao peso e à altura.",
+      },
+      {
+        termo: "Exceções do CONTRAN",
+        faz: "O CONTRAN regula as exceções para tipos específicos de veículos e o uso excepcional da cadeirinha no banco dianteiro.",
+      },
+      {
+        termo: "Transporte irregular de criança (art. 168)",
+        faz: "Levar criança sem seguir as normas especiais de segurança do CTB: gravíssima.",
+      },
+      {
+        termo: "Cinto (art. 65)",
+        faz: "Cinto obrigatório para condutor e passageiros em todas as vias do território nacional, salvo situações regulamentadas pelo CONTRAN.",
+        pista: "Vale para rodovia e para a cidade, banco da frente e banco de trás.",
+      },
+      {
+        termo: "Sem cinto (art. 167)",
+        faz: "Condutor ou passageiro sem cinto: grave.",
+      },
+      {
+        parte: "33. Competições na via",
+        termo: "Requisitos da competição (art. 67)",
+        faz: "Prova ou competição (e o ensaio) em via aberta pede permissão prévia da autoridade com circunscrição, mais: autorização da confederação esportiva ou de entidade filiada; caução ou fiança para danos à via; seguro contra riscos e sinistros a favor de terceiros; pagamento prévio dos custos operacionais do órgão.",
+        pista: "São cinco exigências: a permissão e mais quatro.",
+      },
+      {
+        termo: "Valores mínimos",
+        faz: "A autoridade com circunscrição sobre a via fixa os valores mínimos da caução ou fiança e do seguro.",
+      },
+      {
+        termo: "Competição sem permissão (art. 174)",
+        faz: "Promover ou participar, como condutor, de competição, evento, exibição ou manobra de perícia na via sem permissão: gravíssima.",
+      },
+      {
+        parte: "34. Ligações com outras aulas",
+        termo: "Arts. 60 a 63",
+        faz: "Classificação das vias e velocidades máximas: estão na aula 1.",
+      },
+      {
+        termo: "Motorista profissional (arts. 67-A a 67-E)",
+        faz: "Regras de jornada de quem dirige ônibus ou caminhão. O art. 67-C proíbe dirigir mais de 5h30 seguidas.",
+      },
+      {
+        termo: "Multas desta aula",
+        faz: "Aqui se estuda só a natureza da infração. Valores, multiplicadores e medidas ficam para as aulas de infrações e penalidades.",
+      },
+      {
+        parte: "35. Leituras de prova",
+        termo: "Palavras absolutas",
+        faz: "“Sempre”, “nunca”, “toda e qualquer” costumam tornar o item errado nas normas de circulação, que têm exceções.",
+      },
+      {
+        termo: "Verbo trocado",
+        faz: "Muitas questões só trocam uma palavra: “reduzir” por “manter”, “direita” por “esquerda”, “grave” por “gravíssima”.",
+      },
+      {
+        termo: "Túnel de dia",
+        faz: "Túnel, mesmo iluminado e de dia, exige luz baixa.",
+      },
+      {
+        termo: "Faixa de domínio em prova",
+        faz: "Quem cuida da faixa de domínio é o órgão ou entidade com circunscrição sobre a via. Não é o Ministério Público nem o órgão de registro de veículos.",
+      },
+      {
+        termo: "Placa antes da regra",
+        faz: "Onde há sinalização, ela vale antes das regras gerais de preferência e de ultrapassagem.",
+      },
+      {
+        termo: "Caminhonete chamada de misto",
+        faz: "Item que diz que caminhonete é veículo misto está errado. Misto é a camioneta.",
       },
     ],
-    cuidado: "Caminhonete leva carga. Camioneta é veículo misto, com passageiros e carga no mesmo compartimento.",
+    cuidado:
+      "Caminhonete leva carga. Camioneta é veículo misto, com passageiros e carga no mesmo compartimento.",
   },
   questoes: [
     {
