@@ -181,6 +181,23 @@ export const AULA: AulaEscrita = {
         faz: "Seguem-se, no que couber, as regras do interrogatório judicial (arts. 185 a 196). O advogado não é obrigatório, mas não pode ser impedido. Faltar o aviso do direito ao silêncio gera nulidade relativa, que exige prova do prejuízo (STJ).",
       },
       {
+        termo: "Direito de advertência",
+        faz: "O direito ao silêncio inclui o direito de ser avisado dele antes do interrogatório. Por isso tem esse nome. Se o delegado interroga sem avisar, o ato tem nulidade relativa (STJ, Jurisprudência em Teses, edição 69, tese 13).",
+      },
+      {
+        termo: "Diligências sem ordem do juiz",
+        faz: "Reconhecimento de pessoas e coisas, acareação, exame de corpo de delito e outras perícias são determinados pelo próprio delegado, quando necessários. Não dependem de autorização judicial.",
+      },
+      {
+        termo: "Representar pela temporária",
+        faz: "O art. 13, IV, fala só da preventiva, mas o delegado também representa pela prisão temporária (Lei 7.960/1989, art. 2º).",
+      },
+      {
+        termo: "Requisição × requerimento",
+        faz: "Diligência requisitada pelo juiz ou pelo MP, se for legal, tem de ser cumprida: o delegado não discute se ela é útil ou conveniente. Já o pedido de diligência do ofendido ou do indiciado pode ser negado, com justificativa.",
+        pista: "Requisição é ordem; requerimento é pedido.",
+      },
+      {
         parte: "7. Dados cadastrais e sinais de celular",
         termo: "Dados cadastrais (art. 13-A)",
         faz: "Em sequestro e cárcere privado, redução a condição análoga à de escravo, tráfico de pessoas, extorsão com restrição da liberdade, extorsão mediante sequestro e envio ilegal de criança ao exterior (ECA, art. 239), o MP ou o delegado requisita, sem ordem do juiz, dados cadastrais da vítima ou dos suspeitos a órgãos públicos ou empresas privadas.",
@@ -197,6 +214,11 @@ export const AULA: AulaEscrita = {
       {
         termo: "ADI 5.642",
         faz: "O STF julgou os arts. 13-A e 13-B constitucionais. Os crimes relacionados ao tráfico de pessoas, para o 13-B, são os da lista do 13-A.",
+      },
+      {
+        termo: "Controle judicial posterior",
+        faz: "Para o STF, a requisição direta depois de 12 horas sem resposta do juiz é válida pela urgência: o objetivo é resgatar a vítima enquanto o crime ainda acontece. Mesmo assim, toda medida fica sujeita ao controle do juiz depois.",
+        pista: "A intimidade cede só no necessário para esses crimes graves contra a liberdade.",
       },
       {
         parte: "8. Policial investigado por força letal",
@@ -240,6 +262,27 @@ export const AULA: AulaEscrita = {
       {
         termo: "DNA no ingresso na prisão",
         faz: "Desde a Lei 15.280/2025, quem é preso cautelarmente por investigação de crime contra a dignidade sexual, e quem é condenado por esse crime, tem o DNA identificado ao entrar no estabelecimento prisional, por técnica adequada e indolor (CPP, art. 300-A).",
+      },
+      {
+        termo: "Denúncia recebida (art. 3º, VII)",
+        faz: "Desde a Lei 15.295/2025, mesmo com documento, cabe identificação criminal quando o juiz recebe a denúncia por: crime com grave violência contra a pessoa; crime contra a liberdade sexual ou crime sexual contra vulnerável; crimes do ECA dos arts. 240, 241, 241-A, 241-B e 241-C; ou organização criminosa (Lei 12.850/2013, art. 2º) que use ou tenha à disposição armas de fogo.",
+        pista: "O gatilho é o recebimento da denúncia pelo juiz.",
+      },
+      {
+        termo: "Perfil genético na identificação (art. 5º, § 1º)",
+        faz: "Nos casos dos incisos IV (identificação essencial, por decisão do juiz) e VII (denúncia recebida pelos crimes da lista), a identificação criminal incluirá a coleta de material biológico para obter o perfil genético. O texto antigo dizia só que ela “poderá” incluir a coleta, e apenas no inciso IV.",
+      },
+      {
+        termo: "Flagrante pelos crimes do inciso VII (art. 5º, § 2º)",
+        faz: "Quem é preso em flagrante por um dos crimes do inciso VII também passa pela identificação criminal com coleta de material biológico para o perfil genético.",
+      },
+      {
+        termo: "Material biológico",
+        faz: "É qualquer material do próprio corpo capaz de identificar a pessoa pela genética, como sangue ou saliva. O perfil genético identifica com mais segurança do que só digitais e fotografias. A coleta deve ser indolor e sem constranger o identificado.",
+      },
+      {
+        termo: "Cópias mesmo insuficientes",
+        faz: "As cópias dos documentos apresentados vão para os autos do inquérito ou de outra investigação, ainda que não bastem para identificar o indiciado (art. 3º, parágrafo único).",
       },
       {
         parte: "10. Advogado, curador, incomunicabilidade e indiciamento",
@@ -767,7 +810,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "Muitos materiais ainda descrevem a audiência de custódia presencial. Desde a Lei 15.358/2026, o CPP manda fazê-la por videoconferência em tempo real. Também são novos, de 2025: os critérios para converter o flagrante em preventiva (art. 310, § 5º), o pedido de perfil genético no flagrante (art. 310-A) e o DNA obrigatório no ingresso na prisão por crime sexual (art. 300-A).",
+      "Muitos materiais ainda descrevem a audiência de custódia presencial. Desde a Lei 15.358/2026, o CPP manda fazê-la por videoconferência em tempo real. Também são novos, de 2025: os critérios para converter o flagrante em preventiva (art. 310, § 5º), o pedido de perfil genético no flagrante (art. 310-A) e o DNA obrigatório no ingresso na prisão por crime sexual (art. 300-A). Também é de 2025 a identificação criminal com perfil genético depois de recebida a denúncia por crimes graves (Lei 12.037/2009, arts. 3º, VII, e 5º, §§ 1º e 2º, Lei 15.295/2025).",
   },
   questoes: [
     {
