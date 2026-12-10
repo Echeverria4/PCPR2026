@@ -133,6 +133,114 @@ export const AULA: AulaEscrita = {
         faz: "O que é inciso I no decreto (patrulhamento) é II no CTB; o II do decreto (autoridade de trânsito) é I no CTB. Multas e valores são III nas duas. Credenciar escoltas é VI no decreto e V no CTB; livre circulação é VII no decreto e VI no CTB.",
         pista: "Atendimento de acidentes e perícias (IV e V do decreto) aparecem no CTB nos incisos IV, VII e XIII.",
       },
+      {
+        parte: "9. De onde vem cada norma",
+        termo: "Art. 47 do Decreto 9.662/2019",
+        faz: "Muitos materiais estudam a lista de competências no art. 47 do Decreto 9.662/2019, com a redação do Decreto 10.073/2019. Esse decreto tratava da estrutura do Ministério da Justiça e Segurança Pública e já foi substituído. Hoje a mesma lista de 12 incisos está no art. 58 do Anexo I do Decreto 11.348/2023.",
+        pista: "Se a prova citar o art. 47, responda pelo conteúdo: os 12 incisos são os mesmos do art. 58.",
+      },
+      {
+        termo: "Decreto 1.655/1995, art. 1º",
+        faz: "Abre dizendo que a PRF é órgão permanente, integrante da estrutura regimental do Ministério da Justiça, e que as competências da lista valem no âmbito das rodovias federais.",
+        pista: "A PRF é do Ministério da Justiça, não do Ministério dos Transportes.",
+      },
+      {
+        termo: "Quem legisla sobre a PRF",
+        faz: "Só a União pode legislar sobre a competência da polícia federal e das polícias rodoviária e ferroviária federais (CF, art. 22, XXII). Por isso as competências da PRF estão em lei federal (CTB) e em decretos federais.",
+      },
+      {
+        termo: "Leitura conjunta",
+        faz: "As três listas se completam: o que está numa e falta na outra continua valendo. O art. 58 do Decreto 11.348 manda expressamente exercer também as competências da Constituição, do art. 20 do CTB e do Decreto 1.655.",
+      },
+      {
+        parte: "10. Competências explicadas",
+        termo: "Poder de polícia",
+        faz: "O policial rodoviário federal atua com poder de polícia administrativa: limita e disciplina direitos e atividades do particular para proteger o interesse público, como a segurança de quem usa a rodovia.",
+      },
+      {
+        termo: "Cumprir antes de cobrar",
+        faz: "O dever de cumprir as normas vem antes do de fazer cumprir: a viatura irregular e o policial que desrespeita a regra de circulação tiram a autoridade da fiscalização. É a moralidade e a legalidade do art. 37 da CF aplicadas ao trânsito.",
+      },
+      {
+        termo: "Animais soltos",
+        faz: "Recolher animais soltos nas vias e na faixa de domínio é medida administrativa (CTB, art. 269, X). Eles são devolvidos ao dono depois do pagamento das multas e encargos. Nas rodovias federais, quem arrecada os valores de estada e remoção de animais é a PRF, não o órgão estadual.",
+      },
+      {
+        termo: "Credenciar escoltas",
+        faz: "Credenciar é autorizar empresas particulares a prestar o serviço de escolta, sob fiscalização da PRF. Em alguns casos a escolta de carga excepcional tem de ser feita pela própria PRF; nos demais, por escolta credenciada.",
+        pista: "Nas rodovias estaduais e municipais, quem cuida das escoltas é o órgão com circunscrição sobre a via, não a PRF.",
+      },
+      {
+        termo: "Boletim e estatística",
+        faz: "O policial que atende o sinistro registra os detalhes no boletim de acidente de trânsito. Os dados servem para estatística, para planejar prevenção e para cobrar danos ao patrimônio público. Alimentam o Registro Nacional de Estatísticas de Trânsito (RENAEST), mantido pelo órgão máximo executivo de trânsito da União.",
+      },
+      {
+        termo: "Problemas da via",
+        faz: "A PRF não conserta buraco nem refaz sinalização: isso exige técnica de outro órgão. Ela informa o órgão de infraestrutura sobre as condições da via, da sinalização e do tráfego e pede, ou adota, medidas emergenciais (art. 58, IX).",
+      },
+      {
+        termo: "Obstrução da via",
+        faz: "Livre circulação significa agir contra o que bloqueia a rodovia: passeatas e protestos, sinistros, animais soltos, buracos, veículos abandonados e construções irregulares.",
+      },
+      {
+        termo: "Direito de vizinhança",
+        faz: "É um limite ao direito de propriedade: o dono do terreno à margem da rodovia não pode construir de modo que ameace a segurança da via. Diante de construção, obra ou instalação não autorizada, a PRF promove a interdição.",
+      },
+      {
+        termo: "Autoridades escoltadas",
+        faz: "A lista do Decreto 1.655 (Presidente, Ministros de Estado, Chefes de Estado e diplomatas estrangeiros) é exemplificativa: “outras autoridades” também podem ser escoltadas, quando necessário e sob a coordenação do órgão competente.",
+      },
+      {
+        termo: "Campanhas educativas",
+        faz: "O Contran fixa todo ano os temas e o cronograma das campanhas nacionais de trânsito, que todos os órgãos do SNT promovem, sobretudo nas férias escolares, nos feriados prolongados e na Semana Nacional de Trânsito (CTB, art. 75). Cada órgão também faz campanhas próprias na sua circunscrição (§ 1º).",
+      },
+      {
+        termo: "Poluentes e ruído",
+        faz: "O art. 66 do CTB, citado no inciso XI, foi vetado, mas a PRF fiscaliza emissões com base na legislação ambiental. Os limites vêm do PROCONVE (Programa de Controle da Poluição do Ar por Veículos Automotores), criado pelo Conama em 1986.",
+      },
+      {
+        parte: "11. O que a PRF não faz",
+        termo: "Não é polícia judiciária",
+        faz: "A Constituição dá a função de polícia judiciária à Polícia Federal (na esfera da União) e às polícias civis. A PRF faz patrulhamento ostensivo; apurar furtos e roubos de veículos, por exemplo, cabe à PF ou à polícia civil, conforme o caso.",
+        pista: "A PRF colabora e atua na prevenção e na repressão desses crimes (Decreto 1.655, art. 1º, X), mas não preside a investigação.",
+      },
+      {
+        termo: "Fronteira e ferrovias",
+        faz: "Polícia de fronteiras, marítima e aeroportuária é função da Polícia Federal (CF, art. 144, § 1º, III). Patrulhar ferrovias cabe à polícia ferroviária federal, mesmo quando a ferrovia margeia uma rodovia federal.",
+      },
+      {
+        termo: "Só vias federais",
+        faz: "A circunscrição da PRF são as rodovias e estradas federais. Rodovias estaduais ficam com os órgãos e polícias dos Estados.",
+      },
+      {
+        termo: "Atuação autônoma",
+        faz: "A PRF é órgão de segurança pública próprio: faz operações de segurança pública sozinha, sem depender da Polícia Federal.",
+      },
+      {
+        termo: "Argumento da ADI 4447",
+        faz: "Associações de delegados e de peritos da polícia federal sustentam que os incisos V (perícias e investigações de acidentes) e X (repressão de crimes) do Decreto 1.655 dão à PRF atos próprios da polícia judiciária, contra o art. 144, § 1º, IV, e § 4º, da CF. Enquanto o STF não decidir, os incisos valem.",
+      },
+      {
+        parte: "12. Pegadinhas",
+        termo: "Ostensivo, não discreto",
+        faz: "Item que diga que as operações da PRF devem ser discretas, sem ostensividade, está errado: o patrulhamento é ostensivo pela CF, pelo decreto e pelo CTB.",
+      },
+      {
+        termo: "Permanente, não transitório",
+        faz: "A CF chama a PRF de órgão permanente. “Órgão transitório” é erro.",
+      },
+      {
+        termo: "Franco acesso limitado",
+        faz: "A identidade funcional dá franco acesso aos locais sob fiscalização do órgão, não a todos os lugares. O porte de arma é livre; só a prioridade em transporte e comunicação depende de estar em serviço.",
+      },
+      {
+        termo: "Trocar a norma",
+        faz: "A banca pode citar a competência certa e a norma errada. Escolta de autoridades, tráfico de menores e repressão de crimes só estão no Decreto 1.655. Educação conforme o Contran, integração no SNT, poluentes, suspensão do direito de dirigir e perícia nos locais de sinistro só estão no CTB.",
+      },
+      {
+        termo: "Credenciamento de escoltas",
+        faz: "Nas rodovias federais, credenciar as escoltas é competência da PRF (Decreto 1.655, art. 1º, VI; CTB, art. 20, V), não da polícia militar.",
+      },
     ],
     cuidado:
       "Conferido no Planalto em novembro de 2026: o art. 58 do Decreto 11.348/2023 não mudou, mas outras partes do decreto já foram alteradas; confira de novo antes da prova. Os incisos V e X do Decreto 1.655 são questionados no STF (ADI 4447), ainda sem decisão definitiva. A PEC 18/2025 (PEC da Segurança Pública) propõe mudanças no art. 144 que alcançam a PRF; se for promulgada, confira o novo texto.",
