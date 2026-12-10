@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "transito-23",
   resumo: {
     ideia:
-      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). São 32 blocos: BLOCOS.",
+      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). Fecham a aula outras resoluções cobradas: quadriciclos (1.022/2026), veículos fora de estrada (1.023/2026), áreas de segurança e vagas especiais (965/2022, com a 1.012/2024), faixa elevada (738/2018), película retrorrefletiva (948/2022), cintos (951/2022) e carga em ônibus (26/1998). São 42 blocos: BLOCOS.",
     itens: [
       {
         parte: "1. Res. 911: o que ela cobre",
@@ -937,8 +937,369 @@ export const AULA: AulaEscrita = {
         termo: "Pegadinha: números dos pilares",
         faz: "Só três pilares do PNATRANS aparecem no Rodovida: 6 (Normatização e Fiscalização), 2 (Vias Seguras) e 4 (Educação para o Trânsito).",
       },
+      {
+        parte: "33. Res. 1.022/26: o que é quadriciclo",
+        termo: "Res. 1.022/2026",
+        faz: "Requisitos de segurança e de circulação dos quadriciclos, nacionais ou importados. Vale desde a publicação (1º/7/2026) e revogou a Res. 573/2015.",
+        pista: "Material antigo com a 573 está desatualizado.",
+      },
+      {
+        termo: "Quadriciclo (definição)",
+        faz: "Veículo automotor de 4 rodas, com ou sem cabine, com massa em ordem de marcha de até 450 kg para passageiros ou até 600 kg para carga.",
+      },
+      {
+        termo: "Categoria L6 (leve)",
+        faz: "Até 45 km/h de projeto, até 425 kg em ordem de marcha, até 50 cm³ no motor a combustão e no máximo 2 lugares sentados, contando o condutor.",
+      },
+      {
+        termo: "L6-A",
+        faz: "Leve para via terrestre: guidão, até 2 lugares montados e potência de até 4 kW.",
+      },
+      {
+        termo: "L6-B, L6-BP e L6-BU",
+        faz: "L6-B é o leve de cabine fechada (habitáculo acessível por no máximo 3 lados, até 6 kW). L6-BP leva passageiros; L6-BU é comercial, só para mercadorias.",
+      },
+      {
+        termo: "Versão comercial (BU e CU)",
+        faz: "Plataforma de carga separada dos ocupantes por divisória rígida, capaz de levar um cubo de 600 mm, com área de no mínimo 30% da área do veículo (ou usada para instalar máquinas).",
+      },
+      {
+        termo: "Categoria L7 (pesado)",
+        faz: "Massa de até 450 kg (passageiros) ou 600 kg (carga) que não cabe na L6. Potência de até 15 kW nas subcategorias.",
+      },
+      {
+        termo: "L7-A, A1 e A2",
+        faz: "L7-A é o pesado de via terrestre para passageiros. A1: guidão e até 2 lugares montados. A2: até 2 lugares sentados.",
+      },
+      {
+        termo: "L7-B, B1 e B2",
+        faz: "L7-B é o pesado para todo terreno. B1: guidão, até 2 lugares montados e até 90 km/h. B2 é o bugue: até 3 lugares sentados, dois lado a lado.",
+      },
+      {
+        termo: "L7-C, CP e CU",
+        faz: "L7-C é o pesado de cabine fechada, até 90 km/h. CP leva até 4 pessoas sentadas; CU é comercial, com até 2 lugares.",
+      },
+      {
+        parte: "34. Res. 1.022/26: medidas e equipamentos",
+        termo: "Dimensões máximas",
+        faz: "Comprimento de 4,00 m (L7-C: 3,70 m; L6-B: 3,00 m). Largura de 2,00 m (L6-B e L7-C: 1,50 m). Altura de 2,50 m.",
+        pista: "Cabine fechada leve é a menor: 3 m de comprimento.",
+      },
+      {
+        termo: "O que não entra na massa",
+        faz: "Condutor (75 kg) e passageiro (65 kg), máquinas instaladas na plataforma, baterias de propulsão e o sistema de gás (GNV) com os cilindros.",
+      },
+      {
+        termo: "Fora da resolução",
+        faz: "Veículo de até 6 km/h; uso exclusivo de pessoa com deficiência física; competição; Forças Armadas, bombeiros, segurança pública e emergência médica; trator e máquina agrícola ou florestal; uso só fora de estrada; sem lugar sentado ou montado; assento do condutor muito baixo (ponto R de até 400 mm).",
+      },
+      {
+        termo: "Não se encaixa? Vira M ou N",
+        faz: "Veículo de 4 rodas que não cumpre as características e as medidas da resolução é classificado na categoria M (passageiros) ou N (carga).",
+      },
+      {
+        termo: "Equipamentos do quadriciclo",
+        faz: "Os obrigatórios do art. 3º da Res. 993/2023 e mais: diferencial (rodas girando em velocidades diferentes), suspensão independente em cada roda e air bag frontal no de cabine fechada.",
+      },
+      {
+        termo: "Elétrico de cabine fechada",
+        faz: "Dispensado do freio ABS ou do sistema de frenagem combinada (CBS) exigidos pela Res. 915/2022.",
+      },
+      {
+        parte: "35. Res. 1.022/26: circulação e infrações",
+        termo: "Requisitos para rodar",
+        faz: "Placa traseira do tamanho da placa de moto; condutor com CNH categoria B; passageiro com 10 anos ou mais; capacete com viseira ou óculos para os dois, salvo habitáculo fechado; seguir as especificações do fabricante.",
+        pista: "Quadriciclo é categoria B, não A.",
+      },
+      {
+        termo: "Onde pode circular",
+        faz: "Só em vias urbanas com velocidade regulamentada de até 50 km/h. Proibido em praias abertas ao público, vias de trânsito rápido, estradas e rodovias.",
+      },
+      {
+        termo: "Cabine fechada",
+        faz: "Não sofre a restrição das vias urbanas de até 50 km/h nem a das vias de trânsito rápido. Continua proibido em praias, estradas e rodovias, salvo autorização.",
+      },
+      {
+        termo: "Autorização excepcional",
+        faz: "O órgão com circunscrição sobre a via pode liberar locais proibidos, com estudo técnico de engenharia, olhando a via, carga e descarga, abastecimento e manutenção, e o acesso a áreas turísticas.",
+      },
+      {
+        termo: "Liberação em rodovia",
+        faz: "Exige ato normativo com trechos, limites de velocidade e períodos de circulação. O órgão publica tudo no seu site e sinaliza a rodovia.",
+      },
+      {
+        termo: "Identificação do quadriciclo",
+        faz: "VIN gravado, número do motor e placa traseira. Veículo novo precisa de código de marca/modelo/versão e de CAT da Senatran; o pré-cadastro no Renavam é do fabricante, do importador ou da alfândega.",
+      },
+      {
+        termo: "Registro e licenciamento",
+        faz: "No Detran: nota fiscal, documento de identidade do dono (ou do representante da empresa) e CPF ou CNPJ. O Detran pode dispensar o papel se conferir no próprio sistema.",
+      },
+      {
+        termo: "Infrações (condutor)",
+        faz: "Sem CNH: art. 162, I. Só com categoria A: art. 162, III. Cabine fechada sem cinto: art. 167. Sem capacete: art. 244, I ou II. Capacete sem viseira ou óculos: art. 244, X ou XI. Criança menor de 10 anos: art. 244, V.",
+      },
+      {
+        termo: "Infrações (via e veículo)",
+        faz: "Local não permitido: art. 187, I. Calçada, passeio ou ciclovia: art. 193. Lento demais atrapalhando: art. 219. Sem placa traseira: art. 230, IV. Sem registro ou licenciamento: art. 230, V.",
+      },
+      {
+        termo: "Proibições do art. 15",
+        faz: "Cabine fechada em quadriciclo de guidão; transformar outro veículo em quadriciclo; circular similar sem registro e placa. Consequência: retenção ou remoção, conforme dê para regularizar no local.",
+      },
+      {
+        parte: "36. Res. 1.023/26: veículos fora de estrada",
+        termo: "Res. 1.023/2026",
+        faz: "Identificação, segurança e circulação em vias públicas dos veículos de uso exclusivo fora de estrada, com uso recreativo, esportivo ou turístico. Vale desde a publicação (3/7/2026).",
+        pista: "Não alcança o transporte recreativo de passageiros da Res. 813/2020.",
+      },
+      {
+        termo: "ATV (fora de estrada)",
+        faz: "Veículo parecido com os da categoria L, de 4 rodas e com guidão, para todo tipo de terreno. Pode ter peso, potência e velocidade acima dos usuais da categoria L.",
+        pista: "Não confundir com a ATV da Res. 911, a autorização do veículo novo (bloco do início).",
+      },
+      {
+        termo: "UTV",
+        faz: "Veículo da categoria M ou N, de 4 rodas e com volante, só para fora de estrada (também chamado de ROV).",
+        pista: "ATV = guidão; UTV = volante.",
+      },
+      {
+        termo: "Quem conta como fora de estrada",
+        faz: "UTV, ATV e categoria L feita para terreno irregular. Carros e utilitários entram se tiverem tração nas duas pontas, bloqueio do diferencial, subirem rampa forte (30% nos leves; 25% nos maiores) e cumprirem medidas mínimas de ângulos e de altura do solo.",
+      },
+      {
+        termo: "Regra: proibido na via pública",
+        faz: "Não pode circular em via pública de qualquer natureza, nem em praia aberta ao público. Exceção: autorização do órgão com circunscrição, com estudo técnico e ato normativo (trechos, velocidade e horários), e a via sinalizada.",
+      },
+      {
+        termo: "Quando autorizado",
+        faz: "Registro no Renavam e placas; habilitação na categoria do art. 143 do CTB; capacete com viseira ou óculos, salvo habitáculo fechado com para-brisa; no máximo 50 km/h; só do amanhecer ao pôr do sol (inclusive fins de semana e feriados), salvo autorização.",
+      },
+      {
+        termo: "Placa do UTV e do ATV",
+        faz: "A regra são placas dianteira e traseira, mas UTV e ATV ficam dispensados da placa dianteira.",
+      },
+      {
+        termo: "Equipamentos do UTV",
+        faz: "Lista própria de 20 itens. Entre eles: freios de serviço e de estacionamento com comandos independentes, cinto de 3 ou 4 pontos para todos, para-choques, buzina, velocímetro, luzes, triângulo, retrovisores dos dois lados, estrutura contra capotagem (ROPS), retenção do ocupante (ORS) e pega-mão para cada passageiro.",
+      },
+      {
+        termo: "Marca “.OFFROAD” e CRLV",
+        faz: "A designação de marca/modelo/versão no CAT termina com “.OFFROAD”. No CRLV, em Observações: “CIRCULAÇÃO SOMENTE EM VIAS PÚBLICAS AUTORIZADAS”.",
+      },
+      {
+        termo: "Infrações do fora de estrada",
+        faz: "Sem CNH (162, I); local não permitido (187, I); calçada, passeio ou ciclovia sem autorização (193); lento demais (219); sem placa (230, IV); sem registro ou licenciamento (230, V); capacete (244, I, II, X ou XI).",
+      },
+      {
+        parte: "37. Res. 965/22: áreas de segurança e vagas",
+        termo: "Res. 965/2022",
+        faz: "Define e regulamenta as áreas de segurança e os estacionamentos específicos. Vale desde 1º/6/2022, revogou as Res. 302, 303 e 304/2008 e foi alterada pela Res. 1.012/2024.",
+      },
+      {
+        termo: "Quem cria a vaga específica",
+        faz: "O órgão executivo de trânsito com circunscrição sobre a via, seguindo a resolução e a sinalização do Contran.",
+      },
+      {
+        termo: "Vaga de aluguel",
+        faz: "Exclusiva de veículos de aluguel que prestam serviço público por concessão, permissão ou autorização.",
+      },
+      {
+        termo: "Vagas de pessoa com deficiência e de idoso",
+        faz: "Para o veículo conduzido por essas pessoas ou que as transporte, identificado pela credencial. Na de deficiência, vale a pessoa com comprometimento de mobilidade.",
+      },
+      {
+        termo: "Carga e descarga e ambulância",
+        faz: "Carga e descarga segue o Anexo I do CTB. A de ambulância fica perto de hospitais, de centros de emergência e de outros pontos-chave, só para ambulâncias identificadas.",
+      },
+      {
+        termo: "Rotativo e curta duração",
+        faz: "Rotativo: gratuito ou pago, por período determinado. Curta duração: não pago, com pisca-alerta ligado, por até 30 minutos.",
+        pista: "Curta duração = pisca-alerta + até 30 min.",
+      },
+      {
+        termo: "Viaturas policiais e elétricos",
+        faz: "Viaturas: limitada à testada das instituições de segurança pública, só para viaturas caracterizadas. Elétricos: só para veículo plug-in e só durante a recarga.",
+      },
+      {
+        termo: "Quando a vaga não é criada",
+        faz: "Não se regulamentam as vagas de deficiência, carga e descarga, ambulância e viaturas policiais quando o prédio tem estacionamento interno e/ou não cumpre o art. 93 do CTB (polo gerador de tráfego).",
+      },
+      {
+        termo: "Área de segurança",
+        faz: "Parte da via necessária à segurança de prédios públicos ou especiais, do tamanho da testada do imóvel. Ali é proibido parar e estacionar, para qualquer veículo.",
+        pista: "Proíbe parar, não só estacionar.",
+      },
+      {
+        termo: "Quem pede e quem faz",
+        faz: "Quem estabelece a área são as autoridades máximas locais de segurança pública de cada ente. O projeto, a implantação, a sinalização e a fiscalização ficam com o órgão executivo de trânsito com circunscrição, após pedido formal.",
+      },
+      {
+        termo: "Placa da área de segurança",
+        faz: "R-6c “Proibido parar e estacionar”, com a informação complementar “Área de Segurança”.",
+      },
+      {
+        termo: "Sinalização das vagas reservadas",
+        faz: "Marcas no chão delimitando a vaga, com o Símbolo Internacional de Acesso (deficiência) ou o símbolo “Idoso”. A critério do órgão, também a placa R-6b com o símbolo e “COM CREDENCIAL”.",
+      },
+      {
+        termo: "Vagas em locais privados",
+        faz: "Em estacionamentos privados de uso coletivo, quem sinaliza é o proprietário, e as vagas reservadas são numeradas em sequência, sem repetir número.",
+      },
+      {
+        termo: "Vaga privativa proibida",
+        faz: "É vedado reservar parte da via para estacionamento privativo de qualquer veículo fora dos casos da resolução.",
+      },
+      {
+        termo: "Prazos de adaptação",
+        faz: "Órgãos e donos de estacionamentos privados de uso coletivo têm até 5 anos (desde 1º/6/2022) para adequar a sinalização. Credencial antiga sem prazo (Res. 303 e 304/2008) vale no máximo esses 5 anos e depois deve ser trocada.",
+      },
+      {
+        parte: "38. Res. 965 e 1.012: a credencial",
+        termo: "Credencial obrigatória",
+        faz: "Para usar a vaga de idoso ou de pessoa com deficiência é obrigatório usar a credencial do beneficiário. Ela pode ser física ou digital e vale em todo o território nacional.",
+      },
+      {
+        termo: "Credencial física",
+        faz: "Emitida pelo órgão executivo de trânsito do Município onde a pessoa mora. Se o Município não integra o SNT, emite o órgão estadual ou distrital.",
+      },
+      {
+        termo: "Credencial digital (Res. 1.012/2024)",
+        faz: "Expedida pelo órgão máximo executivo de trânsito da União. Pode ser usada no aplicativo ou portal oficial do governo federal ou impressa em papel A4 branco comum (até em preto e branco).",
+      },
+      {
+        termo: "Digital vinculada a um veículo",
+        faz: "O beneficiário vincula a credencial digital a um único veículo, que pode trocar quando quiser. Vinculada, dispensa a impressão e o uso no painel; a fiscalização consulta on-line o veículo vinculado.",
+      },
+      {
+        termo: "Digital sem vínculo",
+        faz: "Sem vincular a um veículo, usa-se a versão impressa no painel, com a frente para cima. A validade é conferida pelo QR Code dinâmico da credencial.",
+      },
+      {
+        termo: "Quando a credencial vale",
+        faz: "Só no original (a física), transportando o beneficiário e no painel com a frente para cima (a física ou a impressão da digital).",
+        pista: "Cópia da física não vale; sem o beneficiário no carro também não.",
+      },
+      {
+        termo: "Validade da credencial",
+        faz: "Desde a Res. 1.012/2024, a resolução não fixa mais os 5 anos. O Município pode fixar prazo para a credencial física de pessoa com deficiência de mobilidade temporária.",
+      },
+      {
+        termo: "Registro e falecimento",
+        faz: "A credencial digital de pessoa com deficiência é emitida após consulta ao Registro de Referência da Pessoa com Deficiência. Se o beneficiário morre, o órgão máximo da União cancela a credencial digital.",
+      },
+      {
+        termo: "Apresentar e cassar",
+        faz: "A credencial deve ser mostrada à autoridade de trânsito ou ao agente quando pedida. Irregularidade na emissão permite ao órgão emissor suspendê-la ou cassá-la, com devido processo legal.",
+      },
+      {
+        termo: "Não isenta de pagar",
+        faz: "A credencial não livra do pagamento de estacionamento rotativo pago nem de estacionamento privado de uso coletivo.",
+      },
+      {
+        termo: "Infração na vaga reservada",
+        faz: "Estacionar em vaga de idoso ou de pessoa com deficiência sem credencial: art. 181, XX, do CTB (gravíssima, com remoção).",
+      },
+      {
+        parte: "39. Res. 738/18: faixa elevada para pedestres",
+        termo: "Res. 738/2018",
+        faz: "Padrões para a travessia elevada de pedestres: trecho da pista com o pavimento elevado. Revogou a Res. 495/2014.",
+      },
+      {
+        termo: "Autorização expressa",
+        faz: "Só pode ser implantada com autorização expressa do órgão executivo de trânsito com circunscrição sobre a via. Fazer sem permissão leva à multa do art. 95, § 3º, do CTB.",
+      },
+      {
+        termo: "Nunca sozinha",
+        faz: "Deve vir junto com outras medidas que façam o veículo chegar devagar: controle de velocidade, mudança da geometria, pista mais estreita, trajeto sinuoso.",
+      },
+      {
+        termo: "Medidas da faixa elevada",
+        faz: "Comprimento igual à largura da pista; plataforma de 5 a 7 m de largura; rampas com inclinação de 5% a 10%; altura igual à da calçada, até 15 cm.",
+        pista: "Calçada acima de 15 cm: rebaixa-se a calçada.",
+      },
+      {
+        termo: "Onde não pode (1)",
+        faz: "Isolada; em rampa com mais de 6%; em via rural (salvo trecho com cara de urbana); em via arterial (salvo estudo); em via com faixa ou pista exclusiva de ônibus; em pista com mais de 2 faixas (salvo estudo).",
+      },
+      {
+        termo: "Onde não pode (2)",
+        faz: "Em pista sem pavimento ou sem calçada; em curva ou com pouca visibilidade; sem iluminação; em obra de arte e 25 m antes e depois; em frente a guia rebaixada de garagem; a menos de 12 m da esquina (salvo estudo).",
+      },
+      {
+        termo: "Perto de quem tem deficiência visual",
+        faz: "Antes de implantar perto de instituições que atendem pessoas com deficiência visual, o órgão deve consultá-las.",
+      },
+      {
+        termo: "Sinalização mínima",
+        faz: "R-19 limitando a até 30 km/h antes da travessia; A-18 (saliência ou lombada) e A-32b (pedestres) ou A-33b (escolares); triângulos brancos na rampa; faixa zebrada de 4 a 6 m; piso tátil na calçada.",
+      },
+      {
+        termo: "Com semáforo",
+        faz: "Linha de retenção a pelo menos 1,60 m antes do início da rampa. Antes da travessia podem vir linhas de estímulo à redução de velocidade.",
+      },
+      {
+        parte: "40. Res. 948/22: película retrorrefletiva",
+        termo: "Res. 948/2022",
+        faz: "Requisitos da película retrorrefletiva (faixas vermelhas e brancas) para melhorar a visibilidade de dia e de noite. Revogou a Res. 643/2016.",
+      },
+      {
+        termo: "Quem precisa ter",
+        faz: "Caminhões com PBT acima de 4.536 kg, reboques e semirreboques, ônibus, micro-ônibus, motor-casa e tratores autorizados a transitar em via pública.",
+        pista: "Sem a película, não pode ser vendido nem renovar o licenciamento.",
+      },
+      {
+        termo: "Transporte internacional",
+        faz: "Veículo do transporte internacional de cargas ou de passageiros, em trânsito internacional, só circula com os dispositivos do Anexo III.",
+      },
+      {
+        termo: "Infração da película",
+        faz: "Circular sem os requisitos: art. 230, IX (sem o equipamento ou ineficiente) ou X (em desacordo com o Contran). Veículos bélicos estão fora.",
+      },
+      {
+        termo: "Selo da película",
+        faz: "Fabricante registra o produto no Inmetro; até lá, a película segue o item 1.3.8 do Anexo II (marca “APROVADO SENATRAN”). As antigas “APROVADO DENATRAN” já aplicadas valem até o fim da vida útil.",
+      },
+      {
+        parte: "41. Res. 951/22: cinto e apoio de cabeça",
+        termo: "Res. 951/2022",
+        faz: "Requisitos de instalação e ensaios de cintos de segurança, de suas ancoragens e dos apoios de cabeça. Vale para veículos produzidos ou importados desde 30/1/2020. Alterada pela Res. 997/2023.",
+      },
+      {
+        termo: "Uso bélico",
+        faz: "Cinto facultativo em veículos de uso bélico, no preparo e no emprego das Forças Armadas (LC 97/1999).",
+      },
+      {
+        termo: "Dispositivo que mexe no cinto",
+        faz: "Proibido usar dispositivo que trave, afrouxe ou mude o funcionamento normal do cinto. Exceção: prender a cadeirinha com o cinto, como manda o fabricante dela. Descumprir: art. 230, IX.",
+      },
+      {
+        termo: "Res. 997/2023",
+        faz: "Alterou a 951 desde 2/10/2023: aceita ensaios por regulamentos técnicos internacionais equivalentes (cintos, ancoragens ISOFIX, i-Size ou LATCH e apoios de cabeça) e revogou também a Res. 220/2007.",
+      },
+      {
+        parte: "42. Res. 26/98: carga em veículo de passageiros",
+        termo: "Res. 26/1998",
+        faz: "Regula o art. 109 do CTB: ônibus, micro-ônibus e outros veículos de passageiros podem levar carga, se cumprirem a resolução e as regras do poder concedente.",
+      },
+      {
+        termo: "Onde vai a carga",
+        faz: "Só em compartimento próprio, separado dos passageiros. No ônibus, é o bagageiro.",
+      },
+      {
+        termo: "Carga proibida",
+        faz: "Produtos perigosos e tudo o que, pela forma ou natureza, ponha em risco o veículo, os ocupantes ou terceiros.",
+      },
+      {
+        termo: "Peso e viagem internacional",
+        faz: "Peso e dimensões da carga seguem as leis federais, estaduais ou municipais. Na viagem internacional de passageiros, valem os tratados e acordos.",
+      },
+      {
+        termo: "Infração da carga",
+        faz: "Carga excedente em veículo de passageiros, fora do art. 109: art. 248 do CTB, grave, com retenção para o transbordo.",
+      },
     ],
-    cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões.",
+    cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões. O resumão de resoluções da matéria CTB ainda traz a Res. 573/2015 (quadriciclos), revogada pela 1.022/2026, e a validade de 5 anos da credencial de vaga especial, que a Res. 1.012/2024 tirou ao reescrever o art. 13 da 965.",
   },
   questoes: [
     {
