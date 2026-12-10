@@ -154,7 +154,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Outros crimes contra a saúde (arts. 274 a 280)",
-        faz: "Usar processo ou substância proibida no fabrico de produto alimentício (art. 274); embalagem com falsa indicação (art. 275); vender produto nessas condições (art. 276); vender substância destinada à falsificação (art. 277); outras substâncias nocivas à saúde (art. 278); fornecer remédio em desacordo com a receita médica (art. 280).",
+        faz: "Usar, no fabrico de produto destinado a consumo, substância não permitida pela legislação sanitária (art. 274; reclusão de 1 a 5 anos e multa); embalagem com falsa indicação (art. 275); vender produto nessas condições (art. 276); vender substância destinada à falsificação (art. 277); outras substâncias nocivas à saúde (art. 278); fornecer remédio em desacordo com a receita médica (art. 280).",
       },
       {
         termo: "Exercício ilegal da medicina (art. 282)",
