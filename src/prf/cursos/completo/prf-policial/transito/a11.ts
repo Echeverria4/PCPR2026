@@ -4,44 +4,464 @@ export const AULA: AulaEscrita = {
   aula: "transito-11",
   resumo: {
     ideia:
-      "A Resolução Contran 1.031/2026 revogou a 432/2013 e passou a regular a fiscalização de álcool e outras substâncias. O PDF do curso ainda ensina a norma antiga.",
+      "A Resolução Contran 1.031/2026 revogou a 432/2013 e passou a regular a fiscalização de álcool e outras substâncias. O PDF do curso ainda ensina a norma antiga. São 20 blocos: a norma nova; base no CTB; fiscalização (art. 2º); meios de fiscalização (art. 3º); pré-teste (art. 4º); etilômetro (art. 5º); tabela do Anexo I; outras substâncias (art. 6º); sinais (art. 7º); anexo II: dados do termo; anexo II: sinais; infração (art. 8º); recusa (art. 8º, §§ 1º a 3º); crime (art. 9º); auto de infração (art. 10); veículo (art. 11); habilitação (art. 12); óbito e dados (art. 13); o que mudou da 432; pegadinhas.",
     itens: [
       {
+        parte: "1. A norma nova",
+        termo: "Res. 1.031/2026",
+        faz: "Resolução do Contran de 17/08/2026, publicada no Diário Oficial em 18/08/2026. Revogou por inteiro a Res. 432/2013.",
+      },
+      {
+        termo: "Vigência",
+        faz: "Vale desde a publicação. Só a parte que muda o anexo da Res. 985/2022 (Anexo III da 1.031) começou a valer 60 dias depois.",
+      },
+      {
+        termo: "Artigos do CTB regulados",
+        faz: "Arts. 165, 165-A, 269 IX, 276, 277, 302 § 3º, 303 § 2º e 306. A resolução diz como aplicar cada um deles.",
+      },
+      {
+        termo: "Estrutura",
+        faz: "11 capítulos e 16 artigos, mais três anexos: I, tabela do etilômetro; II, informações do termo de sinais; III, mudança na Res. 985/2022.",
+      },
+      {
+        termo: "PDF do curso",
+        faz: "Explica a 432, que já caiu. Estude pela 1.031 e guarde as diferenças do bloco 19.",
+      },
+      {
+        parte: "2. Base no CTB",
+        termo: "Art. 165",
+        faz: "Dirigir sob influência de álcool ou de outra substância psicoativa que cause dependência. Gravíssima, multa ×10 e suspensão do direito de dirigir por 12 meses.",
+      },
+      {
+        termo: "Medidas no texto do 165",
+        faz: "O CTB lista recolhimento do documento de habilitação e retenção do veículo, com o § 4º do art. 270 (sem condutor habilitado, o veículo vai ao depósito).",
+      },
+      {
+        termo: "Reincidência",
+        faz: "Multa em dobro se a infração se repetir em até 12 meses. Vale para o 165 e para o 165-A.",
+      },
+      {
+        termo: "Art. 165-A",
+        faz: "Recusar teste, exame clínico, perícia ou outro procedimento do art. 277. Mesmas penas do 165: gravíssima, multa ×10 e suspensão por 12 meses.",
+      },
+      {
+        termo: "Art. 276",
+        faz: "Qualquer concentração de álcool, no sangue ou no ar alveolar, sujeita às penas do 165. O Contran disciplina as margens de tolerância dos aparelhos.",
+      },
+      {
+        termo: "Art. 277",
+        faz: "Condutor em sinistro ou fiscalizado pode passar por teste, exame clínico, perícia ou outro procedimento técnico. § 2º: imagem, vídeo, sinais e outras provas também servem. § 3º: quem recusa cai no 165-A.",
+      },
+      {
+        termo: "Art. 269 IX",
+        faz: "Medida administrativa: teste de alcoolemia ou perícia de substância entorpecente ou que cause dependência.",
+      },
+      {
+        termo: "Art. 306 no CTB",
+        faz: "Dirigir com capacidade psicomotora alterada por álcool ou outra substância. Detenção de 6 meses a 3 anos, multa e suspensão ou proibição de obter habilitação.",
+      },
+      {
+        termo: "306, § 1º",
+        faz: "Prova do crime: 6 dg de álcool por litro de sangue ou 0,3 mg por litro de ar alveolar, ou mais; ou sinais de alteração psicomotora.",
+      },
+      {
+        termo: "306, §§ 2º a 4º",
+        faz: "§ 2º: teste, exame clínico, perícia, vídeo, testemunha e outras provas, com direito à contraprova. § 3º: o Contran fixa a equivalência entre os testes. § 4º: vale qualquer aparelho homologado pelo Inmetro.",
+      },
+      {
+        termo: "302 § 3º e 303 § 2º",
+        faz: "Homicídio culposo com álcool ou outra substância: reclusão de 5 a 8 anos. Lesão culposa grave ou gravíssima nessa situação: reclusão de 2 a 5 anos. Detalhes na aula 10.",
+      },
+      {
+        parte: "3. Fiscalização (art. 2º)",
         termo: "Fiscalização",
         faz: "Qualquer condutor pode ser fiscalizado, mesmo sem sinais. Em sinistro, sempre que possível.",
       },
       {
+        termo: "Rotina",
+        faz: "A fiscalização de álcool e outras substâncias deve ser procedimento operacional de rotina dos órgãos de trânsito.",
+      },
+      {
+        termo: "Critério do agente",
+        faz: "É o agente quem decide submeter o condutor aos procedimentos. Não precisa ter visto sinal nenhum antes.",
+      },
+      {
+        termo: "Sinistro com ou sem vítima",
+        faz: "Os condutores envolvidos passam pelos procedimentos sempre que possível, haja vítima ou não.",
+      },
+      {
+        parte: "4. Meios de fiscalização (art. 3º)",
         termo: "Meios",
         faz: "Álcool: etilômetro ou sinais. Outra substância: aparelho próprio ou sinais. O etilômetro serve só para álcool.",
       },
       {
+        termo: "Pelo menos um",
+        faz: "Basta um dos procedimentos previstos para a substância. Não se exige usar todos.",
+      },
+      {
+        termo: "Provas suplementares",
+        faz: "Também imagem, vídeo ou qualquer outra prova admitida em direito. Fica a critério do próprio agente, sem pedir autorização a ninguém.",
+      },
+      {
+        termo: "Prioridade",
+        faz: "Devem ser priorizados os testes em aparelho: etilômetro para álcool e aparelho próprio para outra substância.",
+      },
+      {
+        parte: "5. Pré-teste (art. 4º)",
         termo: "Teste passivo",
         faz: "É triagem, sem obrigação. Só indica e não fundamenta autuação.",
       },
       {
+        termo: "Pré-teste é opcional",
+        faz: "Serve só para o álcool. O agente pode pular essa etapa e ir direto ao teste de ar alveolar no etilômetro.",
+      },
+      {
+        termo: "Aparelho do pré-teste",
+        faz: "O aparelho ou a função de pré-teste não precisa cumprir as exigências do art. 5º (modelo aprovado e verificações).",
+      },
+      {
+        termo: "Pré-teste positivo",
+        faz: "Não caracteriza infração nem permite imputá-la ao condutor. Para autuar, é preciso um procedimento de constatação da resolução.",
+      },
+      {
+        parte: "6. Etilômetro (art. 5º)",
+        termo: "Modelo aprovado",
+        faz: "O etilômetro precisa ter modelo aprovado pelo Inmetro.",
+      },
+      {
+        termo: "Quatro verificações",
+        faz: "Inicial, eventual, em serviço e periódica. Feitas pelo Inmetro ou por órgão da rede de metrologia legal.",
+      },
+      {
+        termo: "Desconto do erro",
+        faz: "Do valor medido desconta-se o erro máximo admissível, pela tabela do Anexo I.",
+      },
+      {
+        termo: "Reteste",
+        faz: "Só quando o resultado válido ficar prejudicado por motivo técnico ou operacional. Serve também para afastar álcool que ficou na boca e na garganta, respeitado o jejum, quando couber.",
+      },
+      {
+        parte: "7. Tabela do Anexo I",
+        termo: "MR, EM e VC",
+        faz: "MR é a medição realizada. EM é o erro máximo admissível. VC é o valor considerado para autuar. Conta: VC = MR − EM.",
+      },
+      {
+        termo: "Duas casas",
+        faz: "O valor considerado usa só duas casas decimais. O resto é cortado, sem arredondar.",
+      },
+      {
+        termo: "Erro abaixo de 0,40",
+        faz: "Medição abaixo de 0,40 mg/L: desconta-se 0,032 mg/L.",
+      },
+      {
+        termo: "Erro de 0,40 a 2,00",
+        faz: "Medição acima de 0,40 até 2,00 mg/L: desconta-se 8% do valor medido.",
+      },
+      {
+        termo: "Erro acima de 2,00",
+        faz: "Medição acima de 2,00 mg/L: desconta-se 30% do valor medido.",
+      },
+      {
+        termo: "Começo da infração",
+        faz: "0,05 medido − 0,032 = 0,018, que vira 0,01 considerado. É a primeira linha da tabela e o início do 165.",
+      },
+      {
+        termo: "Começo do crime",
+        faz: "0,34 medido − 0,032 = 0,308, que vira 0,30 considerado. É onde começa o 306.",
+      },
+      {
+        termo: "Conta com 8%",
+        faz: "Exemplo: 0,90 medido. 8% de 0,90 = 0,072. 0,90 − 0,072 = 0,828, que vira 0,82 considerado.",
+      },
+      {
+        termo: "Abaixo de 0,05",
+        faz: "0,04 medido − 0,032 = 0,008, que vira 0,00. Pelo etilômetro não há infração, mas os sinais ainda podem caracterizá-la.",
+      },
+      {
+        parte: "8. Outras substâncias (art. 6º)",
+        termo: "Certificação do aparelho",
+        faz: "O aparelho que detecta outras substâncias psicoativas precisa de certificação no sistema de avaliação da conformidade (SBAC), feita por organismo acreditado pelo Inmetro.",
+      },
+      {
+        termo: "Normas complementares",
+        faz: "O órgão máximo executivo de trânsito da União pode editar normas complementares sobre esse aparelho.",
+      },
+      {
+        termo: "Resultado qualitativo",
+        faz: "Esse aparelho não mede quantidade: dá positivo ou negativo. Positivo já caracteriza a infração e o crime.",
+      },
+      {
+        parte: "9. Sinais (art. 7º)",
+        termo: "Sinais",
+        faz: "Pelo menos dois, em conjunto, descritos no auto ou em termo específico.",
+      },
+      {
+        termo: "Quem constata",
+        faz: "O próprio agente da autoridade de trânsito, pelo roteiro do Anexo II.",
+      },
+      {
+        termo: "Termo específico",
+        faz: "Documento com as informações mínimas do Anexo II. Vai junto com o auto de infração.",
+      },
+      {
+        termo: "Um sinal só",
+        faz: "Não basta. A norma pede pelo menos dois que, juntos, comprovem a situação do condutor.",
+      },
+      {
+        parte: "10. Anexo II: dados do termo",
+        termo: "Órgão e condutor",
+        faz: "Órgão que fiscaliza. Nome do condutor, número do prontuário da CNH ou do documento de identificação e, se possível, endereço.",
+      },
+      {
+        termo: "Veículo e abordagem",
+        faz: "Placa, UF e marca do veículo. Data, hora e local da abordagem e número do auto de infração.",
+      },
+      {
+        termo: "Relato do condutor",
+        faz: "Se se envolveu em sinistro. Se diz ter bebido ou usado outra substância e, se sim, quando.",
+      },
+      {
+        termo: "Afirmação do agente",
+        faz: "Declaração expressa de que o condutor está sob influência de álcool ou de substância psicoativa e se ele recusou ou não os testes.",
+      },
+      {
+        termo: "Testemunhas e agente",
+        faz: "Testemunhas, se houver: nome, documento, endereço e assinatura. Agente: nome, matrícula e assinatura.",
+      },
+      {
+        parte: "11. Anexo II: sinais",
+        termo: "Cinco grupos",
+        faz: "Os sinais ficam em cinco grupos: aparência, atitude, orientação, memória e capacidade motora e verbal.",
+      },
+      {
+        termo: "Aparência",
+        faz: "Sonolência, olhos vermelhos, vômito, soluços, roupas em desordem e hálito com cheiro de álcool.",
+      },
+      {
+        termo: "Atitude",
+        faz: "Agressividade, arrogância, exaltação, ironia, falar demais e dispersão.",
+      },
+      {
+        termo: "Orientação",
+        faz: "Se sabe onde está. Se sabe a data e a hora.",
+      },
+      {
+        termo: "Memória",
+        faz: "Se sabe o próprio endereço. Se lembra do que fez.",
+      },
+      {
+        termo: "Capacidade motora e verbal",
+        faz: "Dificuldade de equilíbrio e fala alterada.",
+      },
+      {
+        parte: "12. Infração (art. 8º)",
         termo: "Infração, art. 8º",
         faz: "Etilômetro a partir de 0,05 mg/L medidos, teste positivo de outra substância ou sinais.",
         pista: "O limite regulamentado é sempre 0,00.",
       },
       {
-        termo: "Crime, art. 9º",
-        faz: "Etilômetro a partir de 0,34 mg/L medidos, que viram 0,30 no valor considerado. Também teste positivo, sinais, sangue de 6 dg/L, exame clínico e laboratório.",
+        termo: "Três caminhos",
+        faz: "Para o 165 basta um: etilômetro (com o erro descontado), aparelho de outra substância positivo ou sinais.",
       },
       {
-        termo: "Sinais",
-        faz: "Pelo menos dois, em conjunto, descritos no auto ou em termo específico.",
+        termo: "Sangue fora da lista",
+        faz: "O art. 8º não traz o exame de sangue entre os meios da infração. Na 1.031, o sangue aparece só no crime.",
       },
       {
+        termo: "Valor considerado 0,01",
+        faz: "É o menor valor considerado da tabela e já gera o 165.",
+      },
+      {
+        parte: "13. Recusa (art. 8º, §§ 1º a 3º)",
         termo: "Recusa",
         faz: "Sem dois sinais: art. 165-A. Com dois sinais: art. 165, sem prejuízo do crime. O condutor não escolhe o meio.",
       },
       {
+        termo: "O que é recusar",
+        faz: "Negar-se ao procedimento adequado que o agente ofereceu de forma regular.",
+      },
+      {
+        termo: "Escolher o teste",
+        faz: "Quem escolhe a modalidade é a fiscalização. Negar a oferecida para exigir outra também é recusa.",
+      },
+      {
+        termo: "Recusa não livra do crime",
+        faz: "Se houver dois sinais, a autuação é pelo 165 e o caso ainda pode seguir como crime do 306, pelos sinais.",
+      },
+      {
+        termo: "165-A × 165",
+        faz: "O 165-A pune o “não” ao teste. O 165 pune dirigir sob influência. As penas são iguais; muda o enquadramento.",
+      },
+      {
+        parte: "14. Crime (art. 9º)",
+        termo: "Crime, art. 9º",
+        faz: "Etilômetro a partir de 0,34 mg/L medidos, que viram 0,30 no valor considerado. Também teste positivo, sinais, sangue de 6 dg/L, exame clínico e laboratório.",
+      },
+      {
+        termo: "Seis meios do crime",
+        faz: "I etilômetro de 0,34 medido ou mais; II aparelho positivo para outra substância; III sinais; IV sangue de 6 dg/L ou mais; V exame clínico com laudo conclusivo de médico perito; VI laboratório especializado.",
+      },
+      {
+        termo: "Laboratório especializado",
+        faz: "Indicado pelo órgão de trânsito ou pela Polícia Judiciária, para o caso de outras substâncias psicoativas.",
+      },
+      {
+        termo: "Crime e infração juntos",
+        faz: "O crime não afasta a infração do 165. O condutor responde nas duas esferas.",
+      },
+      {
+        termo: "Polícia Judiciária",
+        faz: "Configurado o crime, o condutor e as testemunhas são levados à Polícia Judiciária, com as provas reunidas.",
+      },
+      {
+        termo: "Exames suplementares",
+        faz: "Sangue, exame clínico e laboratório (incisos IV a VI) são suplementares, a critério da autoridade policial.",
+      },
+      {
+        termo: "Contraprova",
+        faz: "Os exames suplementares podem servir de contraprova no inquérito. O etilômetro, o aparelho e os sinais continuam valendo para a infração e para a polícia judiciária.",
+      },
+      {
+        parte: "15. Auto de infração (art. 10)",
+        termo: "Auto com etilômetro",
+        faz: "Marca, modelo e número de série ou patrimonial do aparelho, número do teste, medição realizada e valor considerado.",
+      },
+      {
+        termo: "Limite regulamentado",
+        faz: "Não precisa constar no auto, porque é sempre 0,00.",
+      },
+      {
+        termo: "Auto com outro aparelho",
+        faz: "Marca, modelo, número de identificação (mesmo se o aparelho for descartável) e tipo de substância detectada.",
+      },
+      {
+        termo: "Auto com sinais",
+        faz: "Os sinais observados ou o número do termo preenchido.",
+      },
+      {
+        termo: "Demais provas no auto",
+        faz: "Testemunhas, fotos, vídeos, a recusa e outras informações que ajudem a comprovar.",
+      },
+      {
+        termo: "Anexos do auto",
+        faz: "Os documentos e o resultado do etilômetro vão anexados. O valor considerado segue a tabela do Anexo I.",
+      },
+      {
+        parte: "16. Veículo (art. 11)",
         termo: "Veículo",
         faz: "Retido até vir condutor habilitado, também fiscalizado. Sem ele, vai ao depósito mediante recibo.",
       },
       {
+        termo: "Novo condutor sem condições",
+        faz: "Se quem chega não estiver em condições de dirigir, o veículo também vai ao depósito, mediante recibo.",
+      },
+      {
+        termo: "Registro de quem recebe",
+        faz: "Para o auto ser regular, não é preciso informar os procedimentos feitos com quem recebeu o veículo.",
+      },
+      {
+        termo: "Orientação de quem recebe",
+        faz: "É avisado de que passa a responder pelo veículo. Se devolvê-lo a quem não pode dirigir, comete a infração do art. 166 e o crime do art. 310.",
+      },
+      {
+        termo: "Art. 166",
+        faz: "Entregar a direção a quem, mesmo habilitado, não está em condições físicas ou psíquicas de dirigir com segurança. Gravíssima, só multa.",
+      },
+      {
+        termo: "Art. 310",
+        faz: "Permitir ou entregar a direção a quem não pode dirigir, inclusive por embriaguez. Detenção de 6 meses a 1 ano, ou multa.",
+      },
+      {
+        termo: "Devolveu e repetiu",
+        faz: "Se o veículo volta ao condutor já autuado pelo 165 ou 165-A e a infração se repete, ele vai direto ao depósito, sem chance de chamar outro condutor.",
+      },
+      {
+        parte: "17. Habilitação (art. 12)",
         termo: "CNH",
         faz: "O agente não recolhe o documento de habilitação nessas infrações.",
+      },
+      {
+        termo: "Suspensão",
+        faz: "A penalidade de suspensão do direito de dirigir segue o procedimento de regulamentação específica.",
+      },
+      {
+        termo: "CTB × resolução",
+        faz: "O texto do 165 e do 165-A ainda cita o recolhimento. Pela 1.031, o agente não recolhe. Em questão sobre a resolução: não recolhe.",
+      },
+      {
+        parte: "18. Óbito e dados (art. 13)",
+        termo: "Exame no óbito",
+        faz: "Em sinistro com morte, é obrigatório exame de sangue ou outro exame de laboratório que detecte álcool ou outra substância.",
+      },
+      {
+        termo: "Uso dos dados",
+        faz: "Os resultados ajudam a planejar, gerir e avaliar as políticas de segurança viária dos órgãos do SNT.",
+      },
+      {
+        termo: "LGPD",
+        faz: "Esse uso respeita a Lei Geral de Proteção de Dados, Lei 13.709/2018.",
+      },
+      {
+        parte: "19. O que mudou da 432",
+        termo: "Sangue: antes e agora",
+        faz: "Na 432, era meio geral e qualquer concentração gerava a infração. Na 1.031, sai da infração e vira exame suplementar do crime.",
+      },
+      {
+        termo: "Recolhimento: antes e agora",
+        faz: "Na 432, o documento de habilitação era recolhido. Na 1.031, o agente não recolhe.",
+      },
+      {
+        termo: "Prioridade: antes e agora",
+        faz: "Na 432, a prioridade era só o etilômetro. Na 1.031, são os testes em aparelho: etilômetro e aparelho de outra substância.",
+      },
+      {
+        termo: "Exame clínico: antes e agora",
+        faz: "Na 432, servia para verificar sinais. Na 1.031, é meio do crime, com laudo conclusivo de médico perito.",
+      },
+      {
+        termo: "Limites que ficaram",
+        faz: "Continuam iguais: 0,05 medido para a infração e 0,34 medido (0,30 considerado) para o crime. O sangue de 6 dg/L vem do próprio CTB.",
+      },
+      {
+        parte: "20. Pegadinhas",
+        termo: "Exame na morte é opcional?",
+        faz: "Não. Em sinistro com morte, o exame de sangue ou de laboratório é obrigatório.",
+      },
+      {
+        termo: "Precisa usar todos os meios?",
+        faz: "Não. Um só procedimento já basta.",
+      },
+      {
+        termo: "0,31 considerado",
+        faz: "Já passou de 0,30: é crime, além da infração.",
+      },
+      {
+        termo: "0,33 medido",
+        faz: "Ainda não é crime pelo etilômetro: 0,33 − 0,032 = 0,298, que vira 0,29. É só infração.",
+      },
+      {
+        termo: "Verificação semestral?",
+        faz: "Não existe. As quatro verificações são inicial, eventual, em serviço e periódica.",
+      },
+      {
+        termo: "Imagem precisa de autorização?",
+        faz: "Não. Imagem e vídeo ficam a critério do próprio agente.",
+      },
+      {
+        termo: "Quem busca o veículo",
+        faz: "Também é fiscalizado antes de sair dirigindo.",
+      },
+      {
+        termo: "Pré-teste autua?",
+        faz: "Não. Só serve de triagem e indica.",
+      },
+      {
+        termo: "Etilômetro detecta droga?",
+        faz: "Não. O etilômetro serve só para álcool. Outra substância exige aparelho próprio ou sinais.",
+      },
+      {
+        termo: "Tolerância zero",
+        faz: "Para a infração, o limite é 0,00 (art. 276). A única folga é o erro do aparelho, descontado pela tabela.",
       },
     ],
     cuidado: "Em óbito por sinistro, o exame de sangue ou laboratorial é obrigatório para a perícia oficial.",
