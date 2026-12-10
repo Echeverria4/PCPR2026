@@ -4,9 +4,121 @@ export const AULA: AulaEscrita = {
   aula: "transito-17",
   resumo: {
     ideia:
-      "A Resolução 970/2022 define quem usa cada luz e quando ela pode ser acionada. A Resolução 909/2022 permite autuar por videomonitoramento, em via sinalizada para isso.",
+      "A Resolução 970/2022 define quem usa cada luz e quando ela pode ser acionada. A Resolução 909/2022 permite autuar por videomonitoramento, em via sinalizada para isso. São 13 blocos: A Res. 970/2022; definições: luzes comuns; definições: luzes especiais; anexos e vigência; luz vermelha e azul (art. 5º); art. 29, VII, do CTB; luz âmbar (art. 6º); livre parada do âmbar (art. 7º); uso dos dispositivos; proibições e exceções; infrações (art. 15); videomonitoramento (Res. 909); pegadinhas.",
     itens: [
       {
+        parte: "1. A Res. 970/2022",
+        termo: "Do que trata",
+        faz: "Características técnicas dos sistemas de sinalização e iluminação dos veículos e uso das lanternas especiais.",
+      },
+      {
+        termo: "Normas que caíram",
+        faz: "Revogou a Resolução 667 e, a partir de 1º de janeiro de 2024, a Resolução 227, que tratavam de iluminação.",
+      },
+      {
+        parte: "2. Definições: luzes comuns",
+        termo: "Dispositivo de iluminação",
+        faz: "Feito para iluminar a via.",
+      },
+      {
+        termo: "Dispositivo de sinalização",
+        faz: "Feito para emitir sinal luminoso para os outros usuários da via.",
+      },
+      {
+        termo: "Iluminar × sinalizar",
+        faz: "Farol ilumina a via. Lanterna avisa os outros que o veículo está ali ou o que ele vai fazer.",
+      },
+      {
+        termo: "Retrorrefletor",
+        faz: "Sinaliza a presença do veículo refletindo a luz de uma fonte que não é do próprio veículo.",
+        pista: "É o “olho de gato”: não acende sozinho.",
+      },
+      {
+        termo: "Farol",
+        faz: "Ilumina a via à frente do veículo.",
+      },
+      {
+        termo: "Lanterna de posição",
+        faz: "Mostra a presença do veículo. A traseira, para quem vem atrás; a dianteira, para quem vem de frente.",
+      },
+      {
+        termo: "Lanterna de freio",
+        faz: "Avisa quem vem atrás que o veículo está freando ou parado.",
+      },
+      {
+        termo: "Lanternas indicadoras de direção",
+        faz: "Avisam a intenção de virar para a direita ou para a esquerda.",
+      },
+      {
+        termo: "Lanterna da placa",
+        faz: "Dispositivo de iluminação que clareia a placa de identificação.",
+      },
+      {
+        parte: "3. Definições: luzes especiais",
+        termo: "Ângulos de visibilidade geométrica",
+        faz: "Campo mínimo em que a lanterna deve ser vista. Os ângulos horizontais (beta) equivalem à longitude e os verticais (alfa), à latitude.",
+        pista: "Nesse campo não pode haver obstáculo à luz, salvo os que já existiam na certificação do dispositivo.",
+      },
+      {
+        termo: "Farol de neblina",
+        faz: "Melhora a iluminação da via para o condutor em neblina, nevoeiro, fumaça, chuva forte ou poeira.",
+      },
+      {
+        termo: "Lanterna de neblina traseira",
+        faz: "Torna o veículo mais visível para quem vem atrás nas mesmas situações de pouca visibilidade.",
+      },
+      {
+        termo: "Pisca-alerta",
+        faz: "Todas as indicadoras de direção piscando juntas: veículo imobilizado, em emergência ou de perigo especial.",
+      },
+      {
+        termo: "Farol de rodagem diurna",
+        faz: "Luz voltada para a frente que torna o veículo mais visível de dia.",
+      },
+      {
+        termo: "Lanternas especiais de emergência",
+        faz: "Removíveis ou não, com luz rotativa ou intermitente vermelha, azul ou as duas. Usadas por veículos de emergência.",
+      },
+      {
+        termo: "Lanternas de prestação de serviços",
+        faz: "Não removíveis, com luz rotativa ou intermitente amarelo-âmbar. Usadas por veículos de utilidade pública.",
+      },
+      {
+        termo: "Removível × não removível",
+        faz: "A de emergência pode ser removível. A âmbar de utilidade pública nunca é.",
+      },
+      {
+        termo: "Luzes estroboscópicas",
+        faz: "Complementam as lanternas especiais com flashes de alta intensidade em intervalos regulares, para melhorar a visibilidade.",
+      },
+      {
+        parte: "4. Anexos e vigência",
+        termo: "Carros, caminhões e ônibus (art. 3º)",
+        faz: "Automóveis, camionetas, utilitários, caminhonetes, caminhões, caminhões tratores, ônibus, micro-ônibus, reboques e semirreboques seguem os Anexos I a XVI.",
+      },
+      {
+        termo: "O que há nos Anexos I a XVI",
+        faz: "Instalação, faróis principais, neblina, ré, direção, posição, freio, placa, estacionamento, descarga de gás, retrorrefletores, posição lateral, rodagem diurna, escolar e luz azul.",
+      },
+      {
+        termo: "Motos e afins (art. 4º)",
+        faz: "Motocicletas, motonetas, ciclomotores, triciclos e quadriciclos seguem os Anexos XVII a XXI.",
+      },
+      {
+        termo: "Vigência: Anexos I a XVI",
+        faz: "Valem para veículos produzidos ou importados a partir de 1º de janeiro de 2021.",
+      },
+      {
+        termo: "Itens de 2024",
+        faz: "Regulagem do farol baixo, indicador lateral, farol de rodagem diurna e sinal de frenagem de emergência passaram a valer em 1º/1/2024 para projetos anteriores a 2021.",
+        pista: "O fabricante podia antecipar, no todo ou em parte.",
+      },
+      {
+        termo: "Vigência: Anexos XVII a XXI",
+        faz: "Valem para motos e afins produzidos ou importados a partir de 1º de janeiro de 2019, com projeto registrado desde essa data.",
+      },
+      {
+        parte: "5. Luz vermelha e azul (art. 5º)",
         termo: "Azul, vermelha ou ambas",
         faz: "Só incêndio e salvamento, salvamento difuso, polícia, fiscalização e operação de trânsito e ambulâncias.",
         pista: "Art. 5º, caput.",
@@ -17,11 +129,41 @@ export const AULA: AulaEscrita = {
         pista: "Urgência: sem brevidade, há risco concreto à vida ou grande prejuízo à incolumidade pública.",
       },
       {
+        termo: "Prerrogativas",
+        faz: "O acionamento só cabe quando o veículo pode usar a prioridade e a livre circulação, estacionamento e parada do art. 29, VII, do CTB.",
+      },
+      {
         termo: "Sonoro junto",
         faz: "Na livre circulação e na parada, o som é acionado em conjunto com as lanternas.",
         pista: "O livre estacionamento pede a luz rotativa ou intermitente.",
       },
       {
+        termo: "Instalação da lanterna de emergência",
+        faz: "Visível de qualquer ângulo de aproximação, sem obstrução. Pode ter lanternas extras e estroboscópicas azuis, vermelhas ou brancas.",
+      },
+      {
+        parte: "6. Art. 29, VII, do CTB",
+        termo: "Abrir passagem",
+        faz: "Com som e luz acionados, todos deixam livre a faixa da esquerda, vão para a direita e param se preciso.",
+      },
+      {
+        termo: "Pedestre",
+        faz: "Ao ouvir o alarme ou ver a luz, espera no passeio e só atravessa depois que o veículo passar.",
+      },
+      {
+        termo: "Uso só na urgência",
+        faz: "Alarme sonoro e luz intermitente só durante a efetiva prestação do serviço de urgência.",
+      },
+      {
+        termo: "Prioridade com cuidado",
+        faz: "Na via e no cruzamento, a prioridade é exercida com velocidade reduzida e com os devidos cuidados.",
+      },
+      {
+        termo: "Circular × estacionar",
+        faz: "Livre circulação e parada: som e luz. Livre estacionamento: basta a luz intermitente.",
+      },
+      {
+        parte: "7. Luz âmbar (art. 6º)",
         termo: "Amarelo-âmbar",
         faz: "Utilidade pública: lanterna não removível, com autorização prévia do órgão de registro.",
       },
@@ -31,26 +173,188 @@ export const AULA: AulaEscrita = {
         pista: "A Resolução 1.024/2026 incluiu a Rede Hidrometeorológica Nacional.",
       },
       {
+        termo: "Redes",
+        faz: "Manutenção e reparo de energia elétrica, água e esgoto, gás canalizado e comunicações.",
+      },
+      {
+        termo: "Via e lixo",
+        faz: "Conservação, manutenção e sinalização viária e recolhimento de lixo só entram quando a serviço da Administração Pública.",
+        pista: "Obra particular na via não usa o âmbar.",
+      },
+      {
+        termo: "Guincho e plataforma",
+        faz: "Guindastes, guinchos e plataformas que removem veículos com pane, envolvidos em sinistro ou recolhidos pelo órgão de trânsito.",
+      },
+      {
+        termo: "Valores, escolta e trilhos",
+        faz: "Transporte de valores; escolta de carga superdimensionada caracterizada e autorizada; manutenção de linhas e estações metroferroviárias.",
+      },
+      {
+        termo: "Autorização prévia",
+        faz: "A instalação do âmbar depende de autorização do órgão executivo de trânsito estadual ou distrital onde o veículo está registrado.",
+        pista: "Base: art. 98 do CTB, que proíbe mudar característica de fábrica sem autorização.",
+      },
+      {
+        termo: "Instalação do âmbar",
+        faz: "Visível de qualquer ângulo de aproximação, sem obstrução. Pode ter lanternas extras e estroboscópicas da mesma cor.",
+      },
+      {
+        parte: "8. Livre parada do âmbar (art. 7º)",
+        termo: "Quando o âmbar para onde quiser",
+        faz: "Livre parada e estacionamento, mesmo contra proibição ou placa, quando o veículo está em efetiva operação no local do serviço.",
+      },
+      {
+        termo: "Segunda condição",
+        faz: "Estar identificado pelo âmbar aceso e, se preciso, por sinalização auxiliar na via, mostrando o veículo, a equipe e a área isolada.",
+      },
+      {
         termo: "Âmbar em deslocamento",
         faz: "Proibido acionar, salvo guincho e plataforma de socorro, escolta e lixo.",
       },
       {
+        termo: "Acionar ou energizar",
+        faz: "A proibição no deslocamento vale para acionar e também para energizar o dispositivo.",
+      },
+      {
+        termo: "Emergência × âmbar",
+        faz: "Vermelho e azul circulam acionados na urgência. O âmbar serve para parar no local do serviço, não para abrir caminho.",
+      },
+      {
+        parte: "9. Uso dos dispositivos",
+        termo: "Manual do veículo",
+        faz: "Deve trazer a identificação, a localização e o uso correto de cada dispositivo de iluminação e sinalização.",
+      },
+      {
+        termo: "Veículo inacabado",
+        faz: "Inacabado ou incompleto, quando em trânsito, circula com os dispositivos exigidos pelo Contran funcionando.",
+      },
+      {
+        parte: "10. Proibições e exceções",
         termo: "Art. 10",
         faz: "Veda estroboscópica fora de emergência e utilidade pública, adesivo no dispositivo e mais de oito faróis funcionando.",
         pista: "Farol de rodagem diurna fica fora da contagem.",
+      },
+      {
+        termo: "Estroboscópica",
+        faz: "Só em veículo de emergência ou de utilidade pública.",
+      },
+      {
+        termo: "Material no farol ou lanterna",
+        faz: "Proibido adesivo, pintura, película ou qualquer material que não seja original do fabricante.",
+      },
+      {
+        termo: "Luz extra não prevista",
+        faz: "Proibido instalar dispositivo luminoso adicional que a resolução não lista, salvo inovação aceita.",
+      },
+      {
+        termo: "Oito faróis",
+        faz: "No máximo oito faróis instalados e funcionando juntos, qualquer que seja a finalidade.",
+        pista: "Exemplo: 9 faróis acesos, sendo 2 de rodagem diurna, contam como 7. Está dentro.",
       },
       {
         termo: "Art. 11",
         faz: "Lâmpada de outra potência ou tecnologia só com previsão no manual ou na literatura do fabricante.",
       },
       {
+        termo: "Luminoso de táxi",
+        faz: "As regras são do poder concedente. Tamanho máximo: 25 cm de comprimento por 10 cm de altura. Nunca vermelho.",
+      },
+      {
+        termo: "Inovação tecnológica",
+        faz: "É aceita, mesmo fora dos requisitos, se a eficácia for comprovada por certificação ou norma internacional reconhecida pelo órgão máximo executivo de trânsito da União.",
+      },
+      {
+        termo: "Ensaios feitos fora do país",
+        faz: "O desempenho pode ser provado por regulamentos técnicos da ONU, normas federais estrangeiras de segurança veicular ou procedimento de mesma eficácia.",
+      },
+      {
+        parte: "11. Infrações (art. 15)",
         termo: "Art. 15",
         faz: "Lanterna sem efetivo serviço: art. 169. Lanterna especial em veículo comum: art. 230, XII. Luz alterada: art. 230, XIII.",
       },
       {
+        termo: "Art. 169 (leve)",
+        faz: "Acionar a luz de emergência ou o som sem efetivo serviço; acionar o âmbar sem efetivo serviço; usar a neblina traseira sem neblina ou outra restrição de visibilidade.",
+      },
+      {
+        termo: "Art. 181",
+        faz: "Veículo de utilidade pública em serviço, estacionado em local irregular sem cumprir os requisitos do art. 7º.",
+      },
+      {
+        termo: "Art. 189 (gravíssima)",
+        faz: "Não dar passagem a veículo de emergência com som e luz acionados ao mesmo tempo.",
+      },
+      {
+        termo: "Art. 190 (grave)",
+        faz: "Seguir veículo em serviço de urgência identificado por som e luz.",
+      },
+      {
+        termo: "Art. 222 (média)",
+        faz: "Veículo de emergência que não mantém a luz acesa durante o atendimento.",
+      },
+      {
+        termo: "Art. 230, XII (grave)",
+        faz: "Veículo que não é de emergência nem de utilidade pública com lanterna especial, estroboscópica ou alarme sonoro.",
+      },
+      {
+        termo: "Art. 230, XIII (grave)",
+        faz: "Luz não prevista ligada ao sistema elétrico; troca sem previsão do fabricante; cor errada; adesivo ou película; âmbar sem autorização; mais de oito faróis.",
+        pista: "Luz não prevista totalmente desligada do sistema elétrico, sem como acionar, não é infração.",
+      },
+      {
+        termo: "Art. 230, XXII (média)",
+        faz: "Defeito no sistema de iluminação ou sinalização, ou lâmpada queimada.",
+      },
+      {
+        termo: "Outras infrações",
+        faz: "A lista do art. 15 não impede aplicar outras infrações e medidas do CTB.",
+      },
+      {
+        parte: "12. Videomonitoramento (Res. 909)",
         termo: "Res. 909/2022",
         faz: "Autuação remota de normas gerais de circulação e conduta detectadas online, com a forma de constatação no campo “observação”.",
         pista: "Só em via devidamente sinalizada para esse fim.",
+      },
+      {
+        termo: "Base no CTB",
+        faz: "Art. 280, § 2º: a infração pode ser provada por declaração do agente, aparelho eletrônico, equipamento audiovisual ou outro meio regulamentado pelo Contran.",
+      },
+      {
+        termo: "Norma consolidada",
+        faz: "A Res. 909/2022 reuniu as regras de videomonitoramento e revogou as Resoluções 471/2013 e 532/2015.",
+      },
+      {
+        termo: "Quem autua",
+        faz: "A autoridade ou o agente de trânsito, fazendo a fiscalização remota pelas câmeras.",
+      },
+      {
+        termo: "O que pode ser autuado",
+        faz: "Condutores e veículos que descumprem normas gerais de circulação e conduta, vistos online pelo sistema.",
+      },
+      {
+        parte: "13. Pegadinhas",
+        termo: "“Âmbar pode ser removível”",
+        faz: "Errado: a lanterna de utilidade pública é não removível. A de emergência é que pode ser removível.",
+      },
+      {
+        termo: "“Obra particular usa âmbar”",
+        faz: "Errado: manutenção viária e lixo só com o serviço prestado à Administração Pública.",
+      },
+      {
+        termo: "“Estacionar livre exige som”",
+        faz: "Errado: o livre estacionamento pede só a luz rotativa ou intermitente. Som e luz juntos são para circular e parar.",
+      },
+      {
+        termo: "“Rodagem diurna conta nos oito”",
+        faz: "Errado: o farol de rodagem diurna fica fora da contagem.",
+      },
+      {
+        termo: "“Câmera vale em qualquer via”",
+        faz: "Errado: só em via sinalizada para o videomonitoramento.",
+      },
+      {
+        termo: "“Táxi pode ter luminoso vermelho”",
+        faz: "Errado: o luminoso do táxi nunca é vermelho.",
       },
     ],
     cuidado: "Veículo de emergência parado em atendimento mantém a luz ligada: deixar de manter é o art. 222.",
