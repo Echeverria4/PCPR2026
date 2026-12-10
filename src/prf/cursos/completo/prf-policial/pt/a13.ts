@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "pt-13",
   resumo: {
     ideia:
-      "Semântica é o estudo do sentido das palavras e dos textos. O sentido de uma palavra depende da frase em que ela está: a prova quase sempre pergunta o que ela quer dizer naquele trecho. São 12 blocos: BLOCOS.",
+      "Semântica é o estudo do sentido das palavras e dos textos. O sentido de uma palavra depende da frase em que ela está: a prova quase sempre pergunta o que ela quer dizer naquele trecho. São 12 blocos: Semântica e campo semântico; Denotação e conotação; Sinônimos: como julgar a troca; Trocas que mantêm o sentido; Falsos sinônimos; Antônimos; Hiperônimo e hipônimo; Coesão lexical; Homônimos; Parônimos; Polissemia; Ambiguidade.",
     itens: [
       {
         parte: "1. Semântica e campo semântico",

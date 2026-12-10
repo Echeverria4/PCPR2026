@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "transito-22",
   resumo: {
     ideia:
-      "Duas normas ligadas ao art. 102 do CTB. A Resolução 946/2022 trata dos sólidos a granel, e a 945/2022 trata da amarração das cargas. São 21 blocos: BLOCOS.",
+      "Duas normas ligadas ao art. 102 do CTB. A Resolução 946/2022 trata dos sólidos a granel, e a 945/2022 trata da amarração das cargas. São 21 blocos: A base no CTB; Res. 946: o que é granel; Res. 946: a carroceria; Res. 946: a lona; Res. 946: limite da carroceria; Res. 946: cana-de-açúcar; Res. 946: infrações; Res. 945: alcance; Res. 945: o dever de amarrar; Res. 945: os dispositivos; Res. 945: estado e aperto; Res. 945: a corda; Res. 945: carroceria de madeira; Res. 945: prancha e carroceria aberta; Res. 945: guardas rebatíveis; Res. 945: dispositivos diagonais; Res. 945: painel frontal; Res. 945: sider e baú; Res. 945: infrações; Quadro das penas; Pegadinhas.",
     itens: [
       {
         parte: "1. A base no CTB",

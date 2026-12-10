@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "fisica-06",
   resumo: {
     ideia:
-      "Dinâmica explica a causa do movimento. A força resultante muda a velocidade, e cada força sempre tem um par em outro corpo. São 16 blocos: BLOCOS.",
+      "Dinâmica explica a causa do movimento. A força resultante muda a velocidade, e cada força sempre tem um par em outro corpo. São 16 blocos: Força e dinâmica; 1ª Lei: inércia; Equilíbrio; 2ª Lei: força e aceleração; 3ª Lei: ação e reação; Soma de forças; Peso, massa e kgf; Normal, balança e elevador; Tração e polias; Blocos ligados; Mola e dinamômetro; Atrito; Frenagem e marcas de pneu; Plano inclinado; Curvas e resultante centrípeta; Pêndulo no veículo e leituras de prova.",
     itens: [
       {
         parte: "1. Força e dinâmica",

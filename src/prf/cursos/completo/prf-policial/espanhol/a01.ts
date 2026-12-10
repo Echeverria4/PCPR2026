@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "espanhol-01",
   resumo: {
     ideia:
-      "Em prova, espanhol é leitura. Esta aula mostra as ferramentas de partida: alfabeto, sinais próprios da língua, dicionário e cuidado com as palavras parecidas com o português. Primeiro vem o jeito de ler; depois, o alfabeto e cada sinal de pontuação, com exemplos curtos. São 12 blocos: BLOCOS.",
+      "Em prova, espanhol é leitura. Esta aula mostra as ferramentas de partida: alfabeto, sinais próprios da língua, dicionário e cuidado com as palavras parecidas com o português. Primeiro vem o jeito de ler; depois, o alfabeto e cada sinal de pontuação, com exemplos curtos. São 12 blocos: Como ler em prova; Palavras iguais e parecidas; Dicionário e vocabulário; Alfabeto; Ponto e abreviaturas; Vírgula (coma); Ponto e vírgula e dois pontos; Reticências e aspas; Hífen e travessão; Pergunta e exclamação; Parênteses e colchetes; Pegadinhas.",
     itens: [
       {
         parte: "1. Como ler em prova",

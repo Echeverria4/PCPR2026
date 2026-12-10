@@ -257,7 +257,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Perfil genético",
-        faz: "Na identificação criminal, a coleta de material biológico para o perfil genético depende de decisão judicial (Lei 12.037/2009, art. 5º, parágrafo único). Condenados por certos crimes graves passam pela coleta obrigatória (LEP, art. 9º-A), e a recusa é falta grave.",
+        faz: "Na identificação criminal, a coleta de material biológico para o perfil genético depende de decisão judicial no caso do inciso IV (Lei 12.037/2009, art. 5º, parágrafo único). Desde a Lei 15.295/2025, ela também entra na denúncia recebida e no flagrante pelos crimes do inciso VII (§§ 1º e 2º, logo abaixo). Condenados por certos crimes graves passam pela coleta obrigatória (LEP, art. 9º-A), e a recusa é falta grave.",
       },
       {
         termo: "DNA no ingresso na prisão",

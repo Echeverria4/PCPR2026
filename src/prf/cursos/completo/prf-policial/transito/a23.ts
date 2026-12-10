@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "transito-23",
   resumo: {
     ideia:
-      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). Fecham a aula outras resoluções cobradas: quadriciclos (1.022/2026), veículos fora de estrada (1.023/2026), áreas de segurança e vagas especiais (965/2022, com a 1.012/2024), faixa elevada (738/2018), película retrorrefletiva (948/2022), cintos (951/2022) e carga em ônibus (26/1998). São 42 blocos: BLOCOS.",
+      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). Fecham a aula outras resoluções cobradas: quadriciclos (1.022/2026), veículos fora de estrada (1.023/2026), áreas de segurança e vagas especiais (965/2022, com a 1.012/2024), faixa elevada (738/2018), película retrorrefletiva (948/2022), cintos (951/2022) e carga em ônibus (26/1998). Fecham ainda: free flow (1.013/2024 e 1.028/2026), execução extrajudicial de veículo (1.018/2025), Câmaras Temáticas (1.019/2025), motor elétrico auxiliar (1.021/2026), Renave (1.026/2026) e a prorrogação da CNH (1.029 e 1.033/2026). São 48 blocos: Res. 911: o que ela cobre; Res. 911: rumo ao cliente final; Res. 911: inacabado; Res. 911: embarque e mesma rede; Res. 911: transporte pago; Res. 911: remonta; Res. 911: exportação e estepe; Res. 911: infrações; Res. 926: alcance; Res. 926: o AIT; Res. 926: autuação e defesa; Res. 926: multa, edital e recursos; Res. 926: prazos e falhas; Res. 1.020: os documentos; Res. 1.020: os processos; Res. 1.020: requisitos e etapas; Res. 1.020: curso e exame teórico; Res. 1.020: licença e aulas práticas; Res. 1.020: exame de direção; Res. 1.020: PPD e CNH; Res. 1.020: mudança e adição; Res. 1.020: cursos e casos especiais; Res. 1.020: instrutor e punições; Res. 940: quem usa e como; Res. 940: fiscalização e viseira; Res. 940: infrações; Pegadinhas; Res. 886: o modelo da CNH; Res. 886: os três números; Res. 886: quem faz e quando sai; Res. 897: Programa Rodovida; Res. 897: pilares e relatórios; Res. 1.022/26: o que é quadriciclo; Res. 1.022/26: medidas e equipamentos; Res. 1.022/26: circulação e infrações; Res. 1.023/26: veículos fora de estrada; Res. 965/22: áreas de segurança e vagas; Res. 965 e 1.012: a credencial; Res. 738/18: faixa elevada para pedestres; Res. 948/22: película retrorrefletiva; Res. 951/22: cinto e apoio de cabeça; Res. 26/98: carga em veículo de passageiros; Res. 1.013/24 e 1.028/26: free flow; Res. 1.018/25: execução extrajudicial de veículo; Res. 1.019/25: Câmaras Temáticas; Res. 1.021/26: motor elétrico auxiliar; Res. 1.026/26: Renave; Res. 1.029 e 1.033/26: validade da CNH prorrogada.",
     itens: [
       {
         parte: "1. Res. 911: o que ela cobre",
@@ -1298,8 +1298,157 @@ export const AULA: AulaEscrita = {
         termo: "Infração da carga",
         faz: "Carga excedente em veículo de passageiros, fora do art. 109: art. 248 do CTB, grave, com retenção para o transbordo.",
       },
+      {
+        parte: "43. Res. 1.013/24 e 1.028/26: free flow",
+        termo: "Free flow: o que é",
+        faz: "Pedágio eletrônico sem cancela e sem praça: o veículo passa sem parar nem reduzir a velocidade, e paga depois (Res. 1.013/2024, art. 2º, XIII). Vale em vias urbanas e rurais.",
+        pista: "Quem planeja, implanta e opera é o órgão com circunscrição sobre a via ou a concessionária.",
+      },
+      {
+        termo: "Homologação na Senatran",
+        faz: "O sistema precisa ser homologado pela Senatran antes de operar (art. 3º). A Res. 1.028/2026 fixou 100 dias, contados da Deliberação 277/2026, para essa homologação.",
+        pista: "Sistema não homologado não gera multa do art. 209-A (art. 9º, § 6º).",
+      },
+      {
+        termo: "Sinalização e campanhas",
+        faz: "Placas de indicação nos principais acessos e ao longo da via avisam que o trecho tem free flow. O pórtico deve deixar passar cargas excedentes em dimensões, com solução alternativa. Também há campanhas educativas (art. 4º).",
+      },
+      {
+        termo: "Identificação do veículo",
+        faz: "Três dados ao mesmo tempo: placa, classificação do veículo e imagens (art. 5º). A placa é lida por OCR; se ele falhar, por imagem ou vídeo. Tag RFID só complementa.",
+        pista: "Na combinação de veículos, vale a placa da unidade tratora. Manter a placa legível é dever do proprietário.",
+      },
+      {
+        termo: "Guarda das imagens",
+        faz: "No mínimo 90 dias da passagem; 5 anos se houver a infração do art. 209-A (art. 5º, § 7º).",
+      },
+      {
+        termo: "Prazo para pagar",
+        faz: "30 dias. Desde a Res. 1.028/2026, o prazo conta da confirmação do registro da passagem na Senatran, e não mais da data da passagem (art. 7º). Se o último dia não for útil, passa para o próximo dia útil.",
+        pista: "Contestar a cobrança não interrompe o prazo.",
+      },
+      {
+        termo: "Veículo licenciado no exterior",
+        faz: "Com tarifa pendente, não pode deixar o País antes de pagar e fica sujeito a retenção até regularizar (art. 7º, § 6º).",
+      },
+      {
+        termo: "Direitos do usuário",
+        faz: "Ver em meio digital as passagens e a situação do pagamento: nos canais da Senatran, do órgão ou da concessionária e dos canais de pagamento (art. 8º).",
+      },
+      {
+        termo: "Não pagar: art. 209-A",
+        faz: "Deixar de pagar no prazo é a infração do art. 209-A do CTB, constatada por sistema automático não metrológico (art. 9º). Pagar a multa não quita a tarifa.",
+        pista: "Sem os meios digitais do art. 8º, também não cabe autuação.",
+      },
+      {
+        termo: "Transição (Res. 1.028/2026)",
+        faz: "Aprovou a Deliberação 277/2026. Durante o prazo de regularização fixado nela, não há a infração do art. 209-A por falta de pagamento: sem auto, sem notificação, sem pontos, e os prazos ficam suspensos.",
+      },
+      {
+        termo: "Pagou dentro da transição",
+        faz: "Quem paga as tarifas até o fim desse prazo, mesmo de passagens antigas, tem os processos de infração cancelados, com multa e pontos excluídos. Se a multa já foi paga, pode pedir revisão (art. 3º).",
+        pista: "Sem pagar até o fim do prazo, os processos seguem, e multa já paga não é devolvida.",
+      },
+      {
+        parte: "44. Res. 1.018/25: execução extrajudicial de veículo",
+        termo: "Execução extrajudicial",
+        faz: "O credor retoma o veículo financiado com alienação fiduciária sem processo judicial, pelo Detran (Decreto-Lei 911/1969, art. 8º-E).",
+        pista: "Só com cláusula expressa e em destaque no contrato e depois de comprovada a mora. O credor continua podendo ir à Justiça.",
+      },
+      {
+        termo: "Quem processa",
+        faz: "Empresas registradoras de contrato, credenciadas pelo Detran e contratadas pelo credor (arts. 1º, § 1º, e 9º).",
+      },
+      {
+        termo: "Notificação: 20 dias",
+        faz: "Vencida a dívida, o devedor é notificado para, em 20 dias: pagar; provar que a cobrança é indevida; ou entregar o veículo voluntariamente (art. 2º).",
+        pista: "A notificação vai de preferência por meio eletrônico. Sem confirmação em 3 dias úteis, vai pelo correio, com aviso de recebimento.",
+      },
+      {
+        termo: "Busca e apreensão extrajudicial",
+        faz: "Se o devedor não fizer nada, o credor pede ao Detran a Certidão de Busca e Apreensão Extrajudicial e a restrição de circulação e de transferência no Renavam (art. 4º).",
+      },
+      {
+        termo: "Apoio policial",
+        faz: "Se o veículo não for entregue, o localizador contratado pelo credor pode pedir apoio policial. A diligência feita por particular não é ato coativo e depende da concordância do devedor (art. 5º, §§ 2º e 3º).",
+        pista: "Só em dias úteis, das 6h às 18h, em local público, ou em local particular aberto ao público ou com autorização de entrada, mesmo verbal.",
+      },
+      {
+        termo: "Remoção por agente público",
+        faz: "Se o veículo com essa restrição for removido por agente público, o órgão que removeu avisa os Detrans competentes (art. 5º, § 5º).",
+      },
+      {
+        termo: "Consolidação e 5 dias úteis",
+        faz: "A propriedade passa ao credor com o Auto de Apreensão Extrajudicial ou o Termo de Entrega Voluntária. O devedor ainda tem 5 dias úteis para pagar tudo e reaver o veículo (art. 7º).",
+        pista: "Sem pagamento, a consolidação serve de comprovante de transferência (CTB, art. 124, III). O credor só responde por tributos e encargos do veículo depois de ter a posse plena.",
+      },
+      {
+        parte: "45. Res. 1.019/25: Câmaras Temáticas",
+        termo: "Câmaras Temáticas",
+        faz: "Órgãos técnicos vinculados ao Contran que estudam temas e dão embasamento às decisões do Conselho (CTB, art. 13). A Res. 1.019/2025 revogou a 883/2021.",
+        pista: "Não integram o SNT. O trabalho nelas não é remunerado e é de relevante valor social.",
+      },
+      {
+        termo: "As 6 câmaras",
+        faz: "Assuntos Veiculares e Transporte Rodoviário (CTVAT); Educação para o Trânsito (CTEDUC); Saúde para o Trânsito (CTST); Engenharia de Tráfego e Sinalização (CTET); Esforço Legal (CTEL); Gestão e Coordenação do Pnatrans (CTPNAT).",
+      },
+      {
+        termo: "Composição",
+        faz: "5 representantes de órgãos da União, 5 de órgãos estaduais ou distritais, 5 de municipais e especialistas da sociedade (de 5 na CTST a 19 na CTPNAT). A coordenação é de representantes da Senatran.",
+      },
+      {
+        termo: "Esforço Legal (CTEL)",
+        faz: "É a que mais toca a PRF: fiscalização e policiamento de trânsito, crimes de trânsito, processo administrativo e circunscrição e competência.",
+      },
+      {
+        termo: "Reuniões e decisão",
+        faz: "Reúnem-se quando convocadas pelo dirigente da Senatran, e podem ser híbridas. A análise final das propostas é da Senatran, para subsidiar o Contran.",
+      },
+      {
+        parte: "46. Res. 1.021/26: motor elétrico auxiliar",
+        termo: "Motor elétrico auxiliar",
+        faz: "Permite instalar um ou mais motores elétricos auxiliares em caminhão e caminhão-trator fabricados a partir de 1º/1/2014. O motor reaproveita a energia da frenagem e dá torque extra.",
+      },
+      {
+        termo: "Modificação homologada",
+        faz: "É modificação com homologação obrigatória e CAT para o instalador, seguindo a Res. 916/2022. O veículo passa a ser considerado híbrido (arts. 3º e 4º).",
+        pista: "No CRV/CRLV vai a observação “veículo com motor elétrico auxiliar”. Tipo, espécie e carroceria continuam os mesmos (Anexo IV da 916).",
+      },
+      {
+        parte: "47. Res. 1.026/26: Renave",
+        termo: "Renave",
+        faz: "Registro Nacional de Veículos em Estoque: sistema da Senatran, ligado ao Renavam, que registra a entrada e a saída de veículos novos e usados nos estabelecimentos do art. 330 do CTB e o uso de placas de experiência.",
+        pista: "A Res. 1.026/2026 revogou a 797/2020 e a 818/2021.",
+      },
+      {
+        termo: "No lugar dos livros",
+        faz: "É o único meio eletrônico de escriturar a entrada e a saída, no lugar dos livros físicos (CTB, art. 330, § 6º). Não faz a transferência de propriedade.",
+      },
+      {
+        termo: "Anotação no Renavam",
+        faz: "A entrada no estoque gera a anotação “veículo em estoque” (ou a restrição “veículo em estoque vinculado”), que só sai com o registro de saída ou a regularização. Veículo com restrição impeditiva ou débito não entra no estoque (art. 11).",
+      },
+      {
+        termo: "Infração do estabelecimento",
+        faz: "Faltar, atrasar ou fraudar a escrituração, ou recusar mostrá-la à autoridade: multa de infração gravíssima (CTB, art. 330, § 5º), aplicada pelo Detran (art. 25).",
+        pista: "Quem reincide pode ter a adesão cancelada e só pede de novo depois de 180 dias.",
+      },
+      {
+        parte: "48. Res. 1.029 e 1.033/26: validade da CNH prorrogada",
+        termo: "Prorrogação excepcional",
+        faz: "A Res. 1.029/2026 prorrogou até 9/9/2026 a CNH e a ACC vencidas entre 5/6 e 8/9/2026. Depois disso, há 30 dias para renovar. Não precisa de documento novo.",
+        pista: "Não vale para quem está com o direito de dirigir suspenso ou cassado.",
+      },
+      {
+        termo: "Ampliação (Res. 1.033/2026)",
+        faz: "Aprovou a Deliberação 279/2026, que estendeu a prorrogação aos documentos vencidos entre 5/6 e 8/12/2026.",
+      },
+      {
+        termo: "Na fiscalização",
+        faz: "Os órgãos do SNT devem respeitar a prorrogação também na fiscalização (Res. 1.029/2026, art. 4º).",
+      },
     ],
-    cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões. O resumão de resoluções da matéria CTB ainda traz a Res. 573/2015 (quadriciclos), revogada pela 1.022/2026, e a validade de 5 anos da credencial de vaga especial, que a Res. 1.012/2024 tirou ao reescrever o art. 13 da 965.",
+    cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões. O resumão de resoluções da matéria CTB ainda traz a Res. 573/2015 (quadriciclos), revogada pela 1.022/2026, e a validade de 5 anos da credencial de vaga especial, que a Res. 1.012/2024 tirou ao reescrever o art. 13 da 965. No free flow, o prazo de 30 dias para pagar conta, desde a Res. 1.028/2026, da confirmação do registro da passagem na Senatran.",
   },
   questoes: [
     {
