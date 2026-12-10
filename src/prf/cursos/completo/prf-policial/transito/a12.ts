@@ -4,8 +4,54 @@ export const AULA: AulaEscrita = {
   aula: "transito-12",
   resumo: {
     ideia:
-      "A Resolução 110/2000 traz a tabela-padrão: o limite do licenciamento anual pelo final da placa. Cada Estado monta seu calendário sem passar desses limites.",
+      "A Resolução 110/2000 traz a tabela-padrão: o limite do licenciamento anual pelo final da placa. Cada Estado monta seu calendário sem passar desses limites. São 6 blocos: licenciamento no CTB; tabela-padrão (Res. 110/2000); quem fixa o calendário; fiscalização; sem licenciamento (art. 230, V); pegadinhas.",
     itens: [
+      {
+        parte: "1. Licenciamento no CTB",
+        termo: "Licenciamento anual",
+        faz: "Todo veículo automotor, articulado, reboque ou semirreboque precisa ser licenciado todo ano pelo órgão executivo de trânsito do estado ou do ente distrital onde está registrado (art. 130).",
+      },
+      {
+        termo: "Uso bélico",
+        faz: "Veículo de uso bélico fica fora da regra do licenciamento anual (art. 130, § 1º).",
+      },
+      {
+        termo: "CTB, art. 130, § 2º",
+        faz: "Mudou de residência ou domicílio? O licenciamento de origem vale durante o exercício.",
+      },
+      {
+        termo: "Certificado de licenciamento",
+        faz: "Sai para o veículo licenciado, ligado ao certificado de registro, em papel ou digital, à escolha do proprietário (art. 131).",
+      },
+      {
+        termo: "Primeiro licenciamento",
+        faz: "É feito junto com o registro do veículo (art. 131, § 1º).",
+      },
+      {
+        termo: "CTB, art. 131, § 2º",
+        faz: "Só está licenciado o veículo com tributos, encargos e multas quitados, seja quem for o infrator.",
+      },
+      {
+        termo: "Inspeções",
+        faz: "Ao licenciar, o proprietário comprova aprovação nas inspeções de segurança veicular e de controle de emissão de gases e de ruído (art. 131, § 3º, ligado ao art. 104).",
+      },
+      {
+        termo: "Recall",
+        faz: "Campanha de chamamento feita desde 1º/10/2019 e não atendida em 1 ano entra no certificado. Depois disso, só licencia quem comprovar o atendimento. O Contran pode adiar a exigência se faltar peça (art. 131, §§ 4º, 5º e 7º).",
+      },
+      {
+        termo: "Veículo novo",
+        faz: "Não se sujeita ao licenciamento no trajeto da fábrica até o município de destino; o Contran regula essa circulação. Vale também para o importado, da alfândega até o destino (art. 132).",
+      },
+      {
+        termo: "Porte do certificado",
+        faz: "É obrigatório. Fica dispensado se, na fiscalização, der para consultar no sistema se o veículo está licenciado (art. 133).",
+      },
+      {
+        parte: "2. Tabela-padrão (Res. 110/2000)",
+        termo: "O que a tabela fixa",
+        faz: "O mês-limite para renovar o licenciamento anual, conforme o último algarismo da placa.",
+      },
       {
         termo: "Finais 1 e 2",
         faz: "Até setembro.",
@@ -23,21 +69,93 @@ export const AULA: AulaEscrita = {
         faz: "Até dezembro.",
       },
       {
+        termo: "Primeiro e último mês",
+        faz: "A tabela começa em setembro e termina em dezembro. Janeiro a agosto não aparecem como limite.",
+      },
+      {
+        termo: "Tamanho dos grupos",
+        faz: "Os grupos têm 2, 3, 3 e 2 finais, na ordem dos meses: 1-2, 3-4-5, 6-7-8, 9-0.",
+      },
+      {
+        termo: "Até o fim do mês",
+        faz: "O limite vale até o último dia do mês indicado. No dia 1º do mês seguinte, o veículo já está atrasado pela tabela.",
+      },
+      {
+        parte: "3. Quem fixa o calendário",
         termo: "Art. 1º",
         faz: "O órgão executivo do Estado ou do DF fixa os prazos dos veículos da sua circunscrição, respeitada a tabela.",
       },
       {
+        termo: "Calendário local",
+        faz: "Cada órgão estadual monta o próprio calendário, em geral casado com o pagamento do IPVA, sem passar do mês-limite da tabela.",
+      },
+      {
+        termo: "Município não fixa",
+        faz: "O órgão de trânsito do município não monta calendário de licenciamento. Só o do estado ou do ente distrital.",
+      },
+      {
+        termo: "Sem data mínima",
+        faz: "A resolução não obriga o calendário local a terminar antes de julho ou de qualquer outro mês. Só proíbe passar do limite da tabela.",
+      },
+      {
+        termo: "Ente distrital",
+        faz: "Também adota prazos dentro da tabela-padrão, como qualquer estado.",
+      },
+      {
+        parte: "4. Fiscalização",
         termo: "Art. 2º",
         faz: "Fora da UF de registro, a fiscalização usa os prazos da tabela para autuar.",
         pista: "Dentro da UF, vale o calendário local.",
       },
       {
-        termo: "CTB, art. 131, § 2º",
-        faz: "Só está licenciado o veículo com tributos, encargos e multas quitados, seja quem for o infrator.",
+        termo: "Dentro da UF de registro",
+        faz: "O agente usa o calendário do órgão local, que pode vencer antes da tabela.",
       },
       {
-        termo: "CTB, art. 130, § 2º",
-        faz: "Mudou de residência ou domicílio? O licenciamento de origem vale durante o exercício.",
+        termo: "Calendário de origem fora dela",
+        faz: "Fora da UF de registro, o agente não aplica o calendário local de origem, mesmo que consiga consultá-lo. Só a tabela-padrão.",
+      },
+      {
+        termo: "Exemplo fora da UF",
+        faz: "Placa final 7, registrada em uma UF, parada em outra no dia 20 de outubro, com o licenciamento do ano anterior. Pela tabela, tem até novembro: segue viagem.",
+      },
+      {
+        termo: "Exemplo dentro da UF",
+        faz: "O mesmo veículo, parado na própria UF, onde o calendário local do final 7 venceu em agosto: já está sem licenciamento e é autuado.",
+      },
+      {
+        termo: "Mesmo veículo, duas respostas",
+        faz: "O mesmo atraso pode ser regular fora da UF e irregular dentro dela. O que decide é onde ocorre a fiscalização.",
+      },
+      {
+        parte: "5. Sem licenciamento (art. 230, V)",
+        termo: "Art. 230, V",
+        faz: "Conduzir veículo que não esteja registrado e devidamente licenciado. Gravíssima, multa e remoção do veículo como medida administrativa.",
+      },
+      {
+        termo: "Apreensão no texto",
+        faz: "O 230 V ainda fala em apreensão, mas essa penalidade saiu do art. 256 em 2016 (Lei 13.281). Na via, o que se aplica é a remoção.",
+      },
+      {
+        termo: "Licenciado, sem o documento",
+        faz: "Se o veículo está licenciado, mas o condutor não porta o documento e não há consulta ao sistema: art. 232, leve, retenção até apresentar.",
+      },
+      {
+        parte: "6. Pegadinhas",
+        termo: "Final 0",
+        faz: "Vai até dezembro, junto com o 9. Não fica com o 1.",
+      },
+      {
+        termo: "Final 1",
+        faz: "Vai até setembro, junto com o 2. É o primeiro grupo.",
+      },
+      {
+        termo: "Mês fora da tabela",
+        faz: "Limite em janeiro, junho ou agosto está errado: a tabela só usa setembro, outubro, novembro e dezembro.",
+      },
+      {
+        termo: "Prazo depois da tabela",
+        faz: "Nenhum órgão local pode dar prazo além do mês-limite. Dar prazo menor pode.",
       },
     ],
     cuidado: "A tabela traz o limite máximo: o Estado pode fixar prazo anterior, nunca posterior.",
