@@ -4,64 +4,400 @@ export const AULA: AulaEscrita = {
   aula: "discursivas-02",
   resumo: {
     ideia:
-      "Uma boa dissertação segue os 5 Cs (clareza, concisão, correção, coerência e coesão), respeita o tipo de texto que o comando pede e tem estrutura clara: introdução com tema e tese, desenvolvimento com um bloco por ideia e fechamento que retoma ou avança. A prova começa na leitura do enunciado.",
+      "Escrever bem em prova não depende de dom: exige técnica, clareza e treino constante. Esta aula reúne a base completa da dissertação, dos cinco pilares da escrita e do planejamento até os tipos de texto, argumentos, introdução, desenvolvimento, conclusão e modelos para trinta linhas. São 11 blocos: Preparação e rotina de escrita; Clareza, concisão e correção; Coerência e coesão; Leitura, ideias e planejamento; Tipologia textual na prova; Argumentos e tópico frasal; Estrutura formal e conceitual; Tipos de introdução; Desenvolvimento e fechamento; Protótipo de 30 linhas e modelos temáticos; Pegadinhas.",
     itens: [
       {
-        termo: "Os 5 Cs",
-        faz: "Clareza (simples é melhor que rebuscado); concisão (economia de palavras, sem repetir ideias); correção (norma culta); coerência (o texto faz sentido); coesão (ligação linguística entre as partes).",
-        pista: "Concisão demais vira laconismo, e o texto fica obscuro.",
+        parte: "1. Preparação e rotina de escrita",
+        termo: "Peso da discursiva",
+        faz: "Nas provas objetivas, os candidatos bem preparados costumam tirar notas parecidas. A discursiva é o que mais altera a classificação final, para cima ou para baixo.",
       },
       {
-        termo: "Tipos de coerência",
-        faz: "Sintática: palavras e conectores na ordem certa. Semântica: sentido sem contradição. Temática: todas as ideias respondem ao tema pedido; falhar aqui pode zerar a nota por fuga ao tema.",
+        termo: "Dois pilares da escrita",
+        faz: "Só escreve bem quem domina o assunto e conhece a língua escrita. O estudo teórico evita clichês, e a gramática ajuda a ligar fatos, provas e ideias.",
       },
       {
-        termo: "Coesão",
-        faz: "A amarração das ideias por pronomes, conectivos, advérbios e sinônimos. Conector mal escolhido quebra também o sentido.",
+        termo: "Leitura crítica",
+        faz: "Ler no automático não basta. Observe como bons textos montam frases, controlam o tamanho dos períodos e amarram os parágrafos com lógica.",
       },
       {
-        termo: "Tipologia",
-        faz: "Dissertação argumentativa (convencer, com dados e opiniões), dissertação expositiva (explicar com coerência), questão discursiva e estudo de caso (espécies da expositiva). Quem define o tipo é o comando da questão.",
+        termo: "Três atitudes do texto",
+        faz: "Uma dissertação consistente exige três posturas: ter posição sobre os fatos, olhar crítico para a realidade e profundidade na análise do problema.",
       },
       {
-        termo: "Tipos de argumento",
-        faz: "Autoridade (especialista ou instituição reconhecida); consenso (verdade aceita por todos, sem precisar de fonte, mas sem cair no senso comum); comprovação por documentação (leis, doutrina, jurisprudência, dados), o mais usado em concursos; fundamentação lógica (causa e efeito).",
+        termo: "Rotina de treino",
+        faz: "Defina dias fixos para escrever à mão, em ambiente calmo e sem distrações. Revise seus textos antigos para enxergar falhas repetidas e acompanhar a própria evolução.",
+        pista: "Anote temas possíveis enquanto estuda as matérias teóricas para montar seu banco de treino.",
       },
       {
-        termo: "Tópico frasal",
-        faz: "A primeira frase do parágrafo, que resume em até duas ou três orações a ideia que ele vai desenvolver.",
+        termo: "Caneta e relógio",
+        faz: "Treine sempre com caneta esferográfica de tinta preta e corpo transparente, igual à do edital. Cronometre cada redação para medir seu ritmo e planejar o tempo da prova.",
       },
       {
-        termo: "Assunto x tema",
-        faz: "Assunto é o campo geral; tema é o recorte pedido. O tema precisa aparecer de forma expressa já na introdução.",
+        termo: "Vencer travas e esforço",
+        faz: "Insegurança se vence com leitura e domínio do assunto; falta de tempo, trocando distrações por horário fixo de escrita; falta de vontade, começando logo. Escrever exige rascunho e revisão, não inspiração mágica.",
+        pista: "Mesmo dominando o assunto, quem não sabe organizar o texto trava no começo.",
       },
       {
-        termo: "Tese x pressuposto orientador",
-        faz: "Na argumentativa, a tese é a posição defendida, sem imparcialidade; contra-argumento só entra para ser refutado. Na expositiva, o pressuposto orientador anuncia o rumo da exposição.",
+        parte: "2. Clareza, concisão e correção",
+        termo: "Os 5 Cs da dissertação",
+        faz: "Um bom texto reúne cinco qualidades ligadas entre si: clareza, concisão, correção, coerência e coesão. Elas resumem o que a banca avalia na leitura.",
       },
       {
-        termo: "Tipos de introdução",
-        faz: "Básica (tema e tese); roteiro (lista os tópicos, e todos devem ser desenvolvidos); parafraseada (comum em estudo de caso); conceito; oposição (traz uma ideia contrária para refutá-la); citação de lei, doutrina ou jurisprudência; questionamento (a pergunta precisa ser respondida no texto).",
+        termo: "Clareza",
+        faz: "É transmitir a ideia de modo direto, para o corretor entender na primeira leitura. Linguagem formal significa respeito à norma, não uso de palavras difíceis ou enfeitadas.",
+        pista: "Deixe de fora gírias, frases prontas, marcas de fala informal e palavras cujo sentido você não domina.",
       },
       {
-        termo: "Tipos de desenvolvimento",
-        faz: "Explicação ou fundamentação (o mais usado); causa e consequência (em parágrafos separados); ordem cronológica (passado, presente e futuro). O desenvolvimento nasce do que a introdução anunciou.",
+        termo: "Pontuação e siglas",
+        faz: "Uma vírgula deslocada pode inverter o sentido da frase. Evite abreviaturas e siglas soltas; se precisar usar alguma sigla, siga as regras oficiais.",
+        pista: "Ex.: 'Não, espere a ordem' (manda esperar) tem sentido oposto a 'Não espere a ordem' (manda agir logo).",
       },
       {
-        termo: "Tipos de fechamento",
-        faz: "Reforço ou retorno (retoma a tese); avanço (propõe solução ligada ao que foi discutido, comum em estudos de caso); expansão (quando falta espaço, liga-se ao último parágrafo e esgota a discussão).",
+        termo: "Concisão",
+        faz: "É economizar palavras sem perder informação. Corte rodeios, não repita a mesma ideia com outras palavras e prefira frases curtas e diretas.",
       },
       {
-        termo: "Protótipo de 30 linhas",
-        faz: "Quatro parágrafos: introdução (5 a 7 linhas), dois de desenvolvimento (6 a 8 linhas cada) e um último (5 a 7 linhas) que traz o terceiro elemento e fecha o texto.",
+        termo: "Limite da concisão",
+        faz: "Cortar demais gera laconismo: o texto fica seco, vago e difícil de entender. Concisão só funciona quando caminha junto com a clareza.",
+      },
+      {
+        termo: "Correção gramatical",
+        faz: "Acima das falas regionais ou informais, a prova exige o padrão da norma culta. Pequenos desvios de gramática se somam e derrubam a nota.",
+      },
+      {
+        termo: "Paralelismo sintático",
+        faz: "Em listas e termos seguidos, mantenha a mesma forma gramatical em todos os itens. Se colocar artigo ou preposição no primeiro, repita nos demais.",
+        pista: "Certo: 'a prevenção, a fiscalização e a punição'. Errado: 'a prevenção, fiscalização e punição'.",
+      },
+      {
+        termo: "Posição do adjetivo",
+        faz: "Trocar o adjetivo de lugar não é erro gramatical, mas pode mudar o sentido e confundir o leitor. Antes do substantivo, ele tende a dar ênfase ou sentido figurado.",
+        pista: "Ex.: 'agente simples' (modesto) tem tom diferente de 'simples agente' (apenas um agente).",
+      },
+      {
+        termo: "Adjetivo x advérbio",
+        faz: "Não use adjetivo no lugar de advérbio de modo. 'Independente' caracteriza o sujeito; 'independentemente' modifica o verbo e mostra o modo da ação.",
+        pista: "Certo: 'A fiscalização ocorre na rodovia, independentemente do horário'.",
+      },
+      {
+        parte: "3. Coerência e coesão",
+        termo: "Coerência textual",
+        faz: "É fazer sentido do início ao fim, de acordo com o objetivo do texto. Um texto coerente mantém lógica interna e ideias organizadas sem contradição.",
+      },
+      {
+        termo: "Coerência sintática",
+        faz: "Garante que palavras, pronomes e conectivos estejam na ordem e na estrutura certas, deixando a frase clara e bem montada.",
+      },
+      {
+        termo: "Coerência semântica",
+        faz: "Cuida da relação lógica de sentido entre as expressões e com a realidade. Uma frase bem escrita, mas contraditória com os fatos ou com o próprio texto, falha aqui.",
+      },
+      {
+        termo: "Coerência temática",
+        faz: "Todas as ideias devem responder exatamente ao recorte pedido no enunciado. Fugir do tema é erro gravíssimo e pode zerar a redação.",
+        pista: "Os três tipos de coerência se afetam: escolher mal um conectivo na sintaxe costuma estragar o sentido.",
+      },
+      {
+        termo: "Unidade, coerência e coesão",
+        faz: "A unidade escolhe as ideias centrais e secundárias; a coerência organiza a ordem lógica delas; a coesão faz a amarração linguística entre palavras, frases e parágrafos.",
+      },
+      {
+        termo: "Referência e elipse",
+        faz: "Na coesão por referência, pronomes, advérbios e artigos retomam termos já citados ('ele', 'lá'). Na elipse, o termo repetido sai da frase porque o contexto já o deixa subentendido.",
+      },
+      {
+        termo: "Coesão lexical e substituição",
+        faz: "A coesão lexical troca o termo por sinônimo ou expressão equivalente ('Constituição Federal' por 'Lei Maior'). A substituição resume uma frase inteira por um atalho, como 'fez o mesmo'.",
+      },
+      {
+        termo: "Oposição x concessão",
+        faz: "Conectivos de oposição contrastam ou negam de forma direta (mas, porém, contudo, todavia, entretanto). Os de concessão trazem ressalva sem negação explícita (embora, ainda que, mesmo que, apesar de, conquanto).",
+      },
+      {
+        termo: "Causa, condição e finalidade",
+        faz: "Causa explica o motivo (porque, pois, já que, visto que, uma vez que). Condição impõe requisito (se, caso, desde que, contanto que). Finalidade indica o intuito (a fim de, com o objetivo de).",
+      },
+      {
+        termo: "Repertório de conectivos",
+        faz: "Outros sentidos úteis: prioridade (sobretudo, em primeiro lugar), tempo (atualmente, em seguida), comparação (conforme, da mesma forma), alternância (ou, ora... ora), explicação (isto é, por exemplo), adição e inclusão (além disso, ademais, inclusive), conclusão (portanto, logo, em suma), certeza, dúvida ou surpresa (certamente, provavelmente, inesperadamente) e lugar (próximo a, adiante).",
+        pista: "Não decore listas enormes: com o treino, fixe alguns conectivos seguros para cada relação de sentido.",
+      },
+      {
+        parte: "4. Leitura, ideias e planejamento",
+        termo: "A prova começa no enunciado",
+        faz: "Leia o comando com atenção e pergunte o que o corretor espera ver respondido. Se a banca apresentar tópicos numerados, siga o roteiro à risca e responda a todos.",
       },
       {
         termo: "Brainstorming",
-        faz: "Pôr no papel tudo o que vier à cabeça sobre o tema: acalma no “branco” e organiza quando há ideias demais. Depois, escolher o que entra no texto.",
+        faz: "Coloque no papel tudo o que vier à mente sobre o tema antes de redigir. No 'branco', acalma e resgata lembranças; na avalanche de ideias, evita esquecer pontos úteis e ajuda a filtrar o que entra.",
+      },
+      {
+        termo: "Estimular o corretor",
+        faz: "Não é preciso inventar teorias chamativas para conquistar quem corrige. O texto se destaca quando foge de frases rasas, problematiza o tema e traz dados e argumentos consistentes.",
+      },
+      {
+        termo: "Fugir do senso comum",
+        faz: "Evite chavões genéricos que servem para qualquer tema, como pedir 'conscientização da população' sem explicar medidas reais. Busque fontes variadas de leitura para formar análise própria.",
+      },
+      {
+        termo: "Cuidado com textos decorados",
+        faz: "Não dependa de redações decoradas para encaixar em qualquer prova. Se o comando trouxer outro recorte, o texto engessado não se ajusta e coloca a nota em risco.",
+      },
+      {
+        termo: "Tempo, espaço e lugar",
+        faz: "Deixe o texto concreto situando o leitor: delimite o segmento ou cenário analisado (noção visual), o período de tempo tratado e o local ou contexto em que o fato acontece.",
+      },
+      {
+        termo: "Esqueleto e revisão",
+        faz: "Nunca pule o planejamento. Se não der tempo para rascunho inteiro, monte um esqueleto com a ordem dos parágrafos e os argumentos de cada um, buscando tamanhos parecidos, e revise antes de passar a limpo.",
+      },
+      {
+        parte: "5. Tipologia textual na prova",
+        termo: "Texto temático x figurativo",
+        faz: "Descrição e narração são textos figurativos. A dissertação é um texto temático, feito para organizar ideias em torno de um tema — por isso é o modelo das provas discursivas.",
+      },
+      {
+        termo: "O que é dissertação",
+        faz: "É a exposição desenvolvida e crítica de um tema, com ordenação de dados, interpretação e raciocínio apresentados com clareza, coerência e objetividade.",
+      },
+      {
+        termo: "Quatro cobranças comuns",
+        faz: "As provas costumam cobrar dissertação argumentativa, dissertação expositiva, questão discursiva ou estudo de caso. Na teoria, questão discursiva e estudo de caso são espécies da expositiva.",
+      },
+      {
+        termo: "Textos mistos na prática",
+        faz: "Raramente um texto de concurso é puro. É normal haver trechos expositivos na argumentação e argumentos na exposição; um tipo predomina sem anular o outro.",
+      },
+      {
+        termo: "Dissertação expositiva",
+        faz: "Expõe conhecimentos técnicos (leis, conceitos, doutrina, jurisprudência ou dados) sem emitir opinião nem juízo de valor. O alvo é apresentar explicação correta e coerente.",
+      },
+      {
+        termo: "Dissertação argumentativa",
+        faz: "Tem o objetivo de convencer e persuadir o leitor sobre um ponto de vista, usando provas, dados, raciocínio e, quando couber, propostas de solução.",
+      },
+      {
+        termo: "O comando decide o tipo",
+        faz: "Quem define se o texto deve expor ou argumentar é o comando da questão, não o gosto do candidato. Interpretar mal essa exigência compromete a nota inteira.",
+      },
+      {
+        parte: "6. Argumentos e tópico frasal",
+        termo: "Função do argumento",
+        faz: "Argumentar é justificar a tese para convencer o leitor. Para encontrar argumentos, pergunte 'por quê?' diante da tese e responda com bagagem de estudo, indo além de notícias rasas.",
+      },
+      {
+        termo: "Argumento de autoridade",
+        faz: "Apoia-se no conhecimento de especialista ou instituição reconhecida na área, dando peso e credibilidade à conclusão defendida.",
+      },
+      {
+        termo: "Argumento de consenso",
+        faz: "Usa afirmação amplamente aceita que dispensa fonte para ser comprovada, como a importância da educação para o avanço social. Cuidado para não cair no senso comum vazio.",
+      },
+      {
+        termo: "Argumento por comprovação",
+        faz: "Sustenta a afirmação com provas documentais, como leis, doutrina, jurisprudência e dados objetivos. É o mais usado em concursos porque aplica o conteúdo técnico estudado.",
+        pista: "O material chama esse tipo de argumento pela experiência ou observação, mas a função prática é comprovar com normas e dados.",
+      },
+      {
+        termo: "Fundamentação lógica",
+        faz: "Defende a tese por raciocínio lógico de causa e efeito: se determinado fator se agrava ou falha, gera consequências previsíveis. Todos os quatro tipos de argumento são válidos.",
+      },
+      {
+        termo: "Uma ideia por parágrafo",
+        faz: "Cada parágrafo deve tratar de uma única ideia-núcleo, ligada à ideia central da introdução. As ideias secundárias dialogam com ela para evitar um amontoado solto de frases.",
+      },
+      {
+        termo: "Tópico frasal",
+        faz: "É a frase inicial do parágrafo que resume, em até duas ou três orações, a ideia a ser desenvolvida. Tópico longo com muitas palavras-chave esconde o foco e dificulta a leitura.",
+      },
+      {
+        termo: "Sinalizar a resposta ao corretor",
+        faz: "Na prova, o tópico frasal não precisa ser sempre uma frase longa: uma expressão-chave logo no início já avisa qual item do enunciado está sendo respondido. Isso facilita a correção e evita depender de recurso.",
+      },
+      {
+        parte: "7. Estrutura formal e conceitual",
+        termo: "Progressividade textual",
+        faz: "É o avanço ordenado das ideias: cada parágrafo dialoga com o anterior e prepara o seguinte com conectivos, evitando despejar informações sem sequência lógica.",
+      },
+      {
+        termo: "Estrutura formal clássica",
+        faz: "Organiza o texto em três partes: introdução, desenvolvimento e fechamento (conclusão). É indispensável quando o comando traz um tema aberto, sem tópicos questionadores.",
+      },
+      {
+        termo: "Papel de cada parte",
+        faz: "A introdução delimita o tema (sem antecipar provas) e traz tese ou pressuposto; o desenvolvimento responde aos tópicos em sequência; o fechamento sintetiza e reforça ou propõe saída.",
+        pista: "Sequência: 'de início', 'nesse contexto', 'ademais', 'quanto a'. Fechamento: 'diante do exposto', 'posto isso', 'por fim'.",
+      },
+      {
+        termo: "Estrutura conceitual",
+        faz: "Divide o conteúdo em quatro pontos semânticos, do geral ao específico: assunto, tema, tese (ou pressuposto orientador) e tópicos (argumentos).",
+      },
+      {
+        termo: "Assunto, tema e título",
+        faz: "Assunto é o campo amplo (pode ficar implícito); tema é o recorte específico e precisa aparecer claro já na introdução. Título é só referência vaga e só entra se o comando ou edital pedir.",
+        pista: "Um mesmo ponto pode ser tema de um assunto maior e assunto de um recorte ainda menor.",
+      },
+      {
+        termo: "Tese e posicionamento",
+        faz: "Na argumentativa, a tese é o ponto de vista defendido e não existe imparcialidade. Contra-argumento só entra no texto se for derrubado por argumento mais forte.",
+      },
+      {
+        termo: "Relação tese e argumento",
+        faz: "A ligação lógica segue duas ordens: 'argumento, portanto, tese' (premissas levando à conclusão, como num silogismo) ou 'tese porque argumento' (posição apoiada em causas e concessivas que rebatem objeções).",
+      },
+      {
+        termo: "Pressuposto orientador e tópicos",
+        faz: "Na expositiva, o pressuposto orientador substitui a tese e indica o rumo da explicação sem opinar. Os tópicos estruturam os parágrafos mirando o espelho de correção da banca.",
+        pista: "Antes de começar, responda: o que vou tratar, qual direção seguirei e se devo convencer ou só expor.",
+      },
+      {
+        parte: "8. Tipos de introdução",
+        termo: "Regra comum da introdução",
+        faz: "Independentemente do formato escolhido, o primeiro parágrafo precisa apresentar o tema e a tese (texto argumentativo) ou o pressuposto orientador (texto expositivo).",
+      },
+      {
+        termo: "Introdução básica",
+        faz: "Apresenta o tema de forma sucinta e, logo depois, a tese ou o pressuposto orientador. É simples, segura e ótima quando o número de linhas é curto.",
+      },
+      {
+        termo: "Introdução roteiro",
+        faz: "Além da tese ou do pressuposto, lista os tópicos que serão tratados no desenvolvimento. Quem escolhe esse formato fica obrigado a desenvolver todos os itens anunciados.",
+        pista: "Atenção ao tamanho: listar tópicos demais pode deixar o parágrafo inicial extenso.",
+      },
+      {
+        termo: "Introdução parafraseada",
+        faz: "Muito usada em estudos de caso e pareceres com situação hipotética. Reescreve as ideias centrais do enunciado com palavras próprias, sem copiar trechos literais nem acrescentar opinião.",
+      },
+      {
+        termo: "Introdução por conceito",
+        faz: "Começa definindo o instituto ou termo central cobrado na proposta, abrindo caminho técnico seguro para o restante do texto.",
+      },
+      {
+        termo: "Introdução por oposição",
+        faz: "Apresenta uma visão pré-estabelecida da qual se discorda e a contesta logo em seguida com conjunção adversativa (como 'porém' ou 'entretanto') e argumento mais forte.",
+      },
+      {
+        termo: "Introdução por citação",
+        faz: "Apoia a afirmação ou a exposição inicial em dispositivo legal, entendimento doutrinário ou jurisprudência consolidada, dando respaldo imediato ao texto.",
+      },
+      {
+        termo: "Introdução por questionamento",
+        faz: "Usa uma pergunta para provocar reflexão no leitor. A resposta ao questionamento precisa aparecer de forma clara ao longo do desenvolvimento.",
+      },
+      {
+        parte: "9. Desenvolvimento e fechamento",
+        termo: "Função do desenvolvimento",
+        faz: "Nasce do que foi anunciado na introdução, desdobrando cada questão de modo gradual, com progressão temática e retomada lógica das ideias já postas.",
+      },
+      {
+        termo: "Explicação ou fundamentação",
+        faz: "É a forma mais usada e prática: cada parágrafo explica um tópico da proposta (expositiva) ou fundamenta a tese (argumentativa) para dar valor à afirmação inicial.",
+      },
+      {
+        termo: "Causa e consequência",
+        faz: "Divide causas e efeitos do problema em parágrafos separados — ou apresenta a causa na introdução e dedica cada parágrafo do desenvolvimento a uma consequência.",
+      },
+      {
+        termo: "Ordenação cronológica",
+        faz: "Organiza os argumentos pela linha do tempo (passado, presente e futuro), comparando momentos históricos para mostrar domínio temporal do tema.",
+        pista: "Em textos de 30 linhas, use com cautela para não gastar espaço com história e deixar de fora os tópicos do espelho.",
+      },
+      {
+        termo: "Função do fechamento",
+        faz: "Condensa de forma forte e curta o que foi discutido e traz uma avaliação final ligada à proposta inicial, deixando a impressão de texto completo ao corretor.",
+      },
+      {
+        termo: "Fechamento por reforço",
+        faz: "Forma mais elementar e segura: retoma a tese (argumentativa) ou sintetiza as bases expositivas (expositiva), apoiando-se no que já foi construído no texto.",
+      },
+      {
+        termo: "Fechamento por avanço",
+        faz: "Vai além do resumo e indica uma proposta de solução viável, mantendo ligação lógica com o desenvolvimento. É muito usado em estudos de caso, pareceres e argumentativas.",
+      },
+      {
+        termo: "Fechamento por expansão",
+        faz: "Saída de emergência quando o desenvolvimento ocupou mais linhas que o planejado e faltou espaço para concluir à parte: conecta-se ao último parágrafo de desenvolvimento e encerra a discussão ali.",
+      },
+      {
+        parte: "10. Protótipo de 30 linhas e modelos temáticos",
+        termo: "Mapa de 4 parágrafos",
+        faz: "Para redações de 30 linhas, um molde prático usa quatro parágrafos: introdução (5 a 7 linhas), dois de desenvolvimento (6 a 8 linhas cada) e um quarto (5 a 7 linhas) que traz o terceiro elemento e fecha o texto.",
+      },
+      {
+        termo: "Ritmo de 3 períodos",
+        faz: "Na tabela-guia, cada parágrafo se apoia em cerca de três períodos ligados por conectores: abertura (contexto, tema e tese ou pressuposto); 2º e 3º (fundamento, confirmação e exemplo); 4º (terceiro ponto, confirmação e reforço ou avanço).",
+      },
+      {
+        termo: "Conectivos do protótipo",
+        faz: "Atalhos de ligação: 1º parágrafo ('segundo', 'de acordo com' / 'no entanto', 'com efeito' / 'logo', 'assim'); 2º ('inicialmente', 'a princípio' / 'dessa forma' / 'com isso'); 3º ('ademais', 'além disso' / 'em vista disso' / 'assim sendo'); 4º ('por fim', 'finalmente' / 'portanto', 'por conseguinte').",
+      },
+      {
+        termo: "Adaptação flexível",
+        faz: "A tabela serve para dar velocidade, não como fórmula fixa. É possível abrir com lei, dado ou conceito e fechar tanto retomando a abertura (reforço) quanto sugerindo políticas públicas concretas (avanço).",
+      },
+      {
+        termo: "Modelo para temas sociais",
+        faz: "Abre ligando a fragilidade atual das relações sociais, políticas e econômicas ao tema e à tese. Fecha retomando a tese e apontando articulação entre Estado e sociedade com foco em direitos fundamentais e princípios constitucionais.",
+      },
+      {
+        termo: "Modelo para temas ambientais",
+        faz: "Abre associando a liberdade de escolha humana à responsabilidade diante do crescimento econômico e do impacto na natureza. Fecha cobrando compromisso coletivo e ação conjunta entre governo e sociedade por um caminho sustentável.",
+      },
+      {
+        termo: "Modelo para temas econômicos",
+        faz: "Abre tratando a economia como motor da realidade social e destacando problemas de gestão ou crise no tema. Fecha unindo Estado e sociedade para corrigir os impactos e retomar o crescimento sustentável.",
+      },
+      {
+        termo: "Modelo para temas políticos",
+        faz: "Abre ligando a boa gestão pública ao conhecimento e ao raciocínio crítico, contrastando com falhas do tema atual. Fecha destacando o papel da família e da educação na formação crítica para melhorar a gestão pública.",
+      },
+      {
+        termo: "Modelo para temas filosóficos",
+        faz: "Abre propondo ir além das aparências e opiniões superficiais em busca de reflexão racional sobre o tema. Por tratar de ideias abstratas, o fechamento não tem molde rígido, mas pode defender a superação do conformismo e a busca de sentido mais profundo.",
+      },
+      {
+        parte: "11. Pegadinhas",
+        termo: "Confundir formalidade com enfeite",
+        faz: "Usar palavras difíceis sem dominar o sentido estraga a clareza. Texto direto e bem pontuado vale muito mais do que vocabulário rebuscado.",
+      },
+      {
+        termo: "Cortar demais o texto",
+        faz: "Exagerar na concisão gera laconismo: as frases ficam curtas demais e obscuras, e o corretor perde a ligação entre as ideias.",
+      },
+      {
+        termo: "Gramática certa, sentido errado",
+        faz: "Frase sem erro de português ainda perde ponto se contrariar os fatos (incoerência semântica) ou escapar do recorte pedido (incoerência temática).",
+      },
+      {
+        termo: "Tratar o assunto e esquecer o tema",
+        faz: "Falar do campo geral sem responder ao recorte exato do comando causa tangenciamento ou nota zero por fuga ao tema.",
+      },
+      {
+        termo: "Paralelismo e advérbio trocado",
+        faz: "Esquecer artigo ou preposição no meio de uma lista e usar 'independente' quando a frase exige o advérbio 'independentemente' são erros frequentes.",
+      },
+      {
+        termo: "Ficar neutro na argumentativa",
+        faz: "Não se posicionar na dissertação argumentativa ou citar contra-argumento sem refutá-lo enfraquece a tese. Só a expositiva dispensa opinião e usa pressuposto orientador.",
+      },
+      {
+        termo: "Prometer e não cumprir",
+        faz: "Anunciar tópicos na introdução roteiro e esquecer algum no desenvolvimento, ou abrir com pergunta e deixá-la sem resposta, quebra a coerência.",
+      },
+      {
+        termo: "Copiar o motivador ou pôr título",
+        faz: "Parafrasear é reescrever com palavras próprias; copiar trechos literais do texto motivador pode render desconto. Título só entra se o comando ou o edital exigir.",
+      },
+      {
+        termo: "História longa ou molde engessado",
+        faz: "Gastar muitas linhas com passado em texto de 30 linhas rouba espaço dos tópicos do espelho. Forçar redação decorada que não encaixa no comando derruba a nota.",
+      },
+      {
+        termo: "Achar que o 4º parágrafo só conclui",
+        faz: "Quando a proposta de 30 linhas pede três aspectos, o quarto parágrafo pode desenvolver o terceiro aspecto e já encerrar o texto; faltando espaço, vale o fechamento por expansão.",
       },
     ],
-    cuidado:
-      "O material chama de “experiência ou observação” o argumento apoiado em leis, doutrina e jurisprudência; o conteúdo descrito é o de comprovação por documentação. Guarde a função: dados e normas que comprovam a afirmação.",
+    cuidado: "A nota começa na leitura do comando: ele define se o texto expõe ou argumenta e qual é o recorte do tema. Responder ao assunto geral ou misturar opinião onde a banca só pediu explicação custa caro.",
   },
   questoes: [
     {

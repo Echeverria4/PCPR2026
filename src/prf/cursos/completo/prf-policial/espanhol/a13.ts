@@ -4,42 +4,251 @@ export const AULA: AulaEscrita = {
   aula: "espanhol-13",
   resumo: {
     ideia:
-      "O espanhol tem um só acento gráfico, a tilde. Ela depende da sílaba forte e da letra final, e também separa palavras iguais.",
+      "Em espanhol existe só um acento gráfico, a tilde (´). Ela mostra a sílaba forte, muda o tempo do verbo e separa palavras escritas iguais que têm sentidos diferentes na leitura. Esta aula reúne as regras gerais, a tilde diacrítica, os encontros vocálicos e o papel dos sinônimos e antônimos. São 8 blocos: Base da acentuação; Regras gerais de acentuação; Achar a sílaba tônica e o plural; Monossílabos e tilde diacrítica; Interrogativos, exclamativos e norma de 2010; Ditongo, tritongo e hiato; Sinônimos, antônimos e sentido; Pegadinhas.",
     itens: [
       {
-        termo: "Agudas",
-        faz: "Forte na última. Têm tilde se terminam em n, s ou vogal: café, cortés, camión.",
+        parte: "1. Base da acentuação",
+        termo: "Acento prosódico",
+        faz: "É a força da voz na sílaba mais forte da palavra, chamada sílaba tônica. Toda palavra tônica tem esse destaque na fala, mesmo sem sinal escrito: ru-ta, ca-mi-no.",
       },
       {
-        termo: "Llanas",
-        faz: "Forte na penúltima. Têm tilde se não terminam em n, s ou vogal: fácil, árbol, álbum.",
+        termo: "Acento gráfico (tilde)",
+        faz: "Em espanhol existe apenas o acento agudo (´), chamado tilde. Ele marca na escrita qual é a sílaba tônica segundo regras fixas.",
+        pista: "Não existem circunflexo (^), crase (`) nem til (~) sobre vogal em espanhol.",
+      },
+      {
+        termo: "Palavras tônicas e átonas",
+        faz: "Palavras tônicas têm sílaba forte própria e seguem as regras de acentuação. Palavras átonas, como artigos e certas preposições, apoiam-se na palavra vizinha e não levam tilde.",
+      },
+      {
+        termo: "Onde vai a tilde",
+        faz: "A tilde pode aparecer sobre qualquer uma das cinco vogais: á, é, í, ó, ú. Cada palavra simples leva no máximo uma tilde.",
+      },
+      {
+        termo: "Contar de trás para frente",
+        faz: "Para classificar a palavra, conte as sílabas sempre a partir do fim: última, penúltima, antepenúltima e antes da antepenúltima.",
+      },
+      {
+        termo: "A tilde muda o sentido",
+        faz: "Na leitura, um acento muda o tempo do verbo ou a classe da palavra: paso (eu passo) × pasó (ele passou); límite (substantivo) × limite (verbo no presente) × limité (verbo no passado).",
+      },
+      {
+        parte: "2. Regras gerais de acentuação",
+        termo: "Agudas",
+        faz: "Equivalem às oxítonas do português: a sílaba forte é a última. Levam tilde quando terminam em vogal, n ou s: sofá, camión, autobús, frenó.",
+      },
+      {
+        termo: "Agudas sem tilde",
+        faz: "Quando terminam em outra consoante, em duas consoantes ou em y, as agudas ficam sem tilde: motor, señal, pared, robots, convoy.",
+        pista: "No fim da palavra, o y conta como consoante para as regras de acentuação.",
+      },
+      {
+        termo: "Llanas ou graves",
+        faz: "Equivalem às paroxítonas do português: a sílaba forte é a penúltima. Levam tilde quando não terminam em vogal, n ou s: túnel, cárcel, cáliz, tórax.",
+      },
+      {
+        termo: "Llanas sem tilde",
+        faz: "Se terminam em vogal, n ou s simples, as llanas não recebem tilde: multa, orden, examen, luces.",
+        pista: "A regra das llanas é exatamente o espelho oposto da regra das agudas.",
+      },
+      {
+        termo: "Llanas em duas consoantes ou y",
+        faz: "Llanas terminadas em mais de uma consoante levam tilde mesmo acabando em s ou n: fórceps, cómics, tríceps. As terminadas em y também levam: póney.",
       },
       {
         termo: "Esdrújulas",
-        faz: "Forte na antepenúltima. Sempre têm tilde: médico, teléfono.",
+        faz: "Equivalem às proparoxítonas do português: a sílaba forte é a antepenúltima. Levam tilde sempre, com qualquer terminação: semáforo, tráfico, número, código.",
       },
       {
         termo: "Sobresdrújulas",
-        faz: "Forte antes da antepenúltima. Sempre têm tilde: cómpramelo.",
+        faz: "Também chamadas de superproparoxítonas, têm a sílaba forte antes da antepenúltima e não têm equivalente em português. Levam tilde sempre e unem um verbo a dois ou mais pronomes no fim: entrégamelo, explícamelo, dígaselo.",
+      },
+      {
+        termo: "Advérbios com -mente",
+        faz: "Seguem regra própria: mantêm a tilde só se o adjetivo original já tiver. Assim: lógico → lógicamente, común → comúnmente; mas lento → lentamente, claro → claramente.",
+        pista: "São as únicas palavras em espanhol com duas sílabas tônicas: a do adjetivo e a de -men-.",
+      },
+      {
+        parte: "3. Achar a sílaba tônica e o plural",
+        termo: "Palavra com tilde",
+        faz: "Quando a palavra tem tilde, não há dúvida: a sílaba forte é exatamente a acentuada. Basta contar de trás para frente para saber a classe.",
+      },
+      {
+        termo: "Sem tilde em vogal, n ou s",
+        faz: "Palavra sem tilde nunca é esdrújula nem sobresdrújula. Se termina em vogal, n ou s, é llana (forte na penúltima), pois se fosse aguda teria tilde: carretera, margen, rutas.",
+      },
+      {
+        termo: "Sem tilde em outra consoante",
+        faz: "Se não tem tilde e termina em consoante diferente de n e s, é aguda (forte na última), pois se fosse llana teria tilde: frenar, señal, velocidad, pared.",
+      },
+      {
+        termo: "Plural que perde a tilde",
+        faz: "Agudas terminadas em n ou s ganham uma sílaba no plural e viram llanas terminadas em s, perdendo a tilde: camión → camiones, estación → estaciones, autobús → autobuses.",
+      },
+      {
+        termo: "Plural que ganha a tilde",
+        faz: "Llanas terminadas em n ganham uma sílaba no plural e viram esdrújulas, passando a exigir tilde: examen → exámenes, origen → orígenes, volumen → volúmenes, margen → márgenes.",
+      },
+      {
+        termo: "Plural que muda de classe",
+        faz: "Llanas como túnel e cárcel mantêm a tilde no plural, mas passam a esdrújulas: túneles, cárceles. Raras palavras mudam a sílaba forte no plural: carácter → caracteres.",
+      },
+      {
+        parte: "4. Monossílabos e tilde diacrítica",
+        termo: "Regra geral dos monossílabos",
+        faz: "Palavras de uma só sílaba não levam tilde: luz, mes, tren, voz, fue, dio, vio, ti, guion. A única exceção é a tilde diacrítica.",
+      },
+      {
+        termo: "O que é tilde diacrítica",
+        faz: "É o acento que diferencia palavras escritas iguais, uma tônica e outra átona, com classes gramaticais e sentidos distintos.",
+      },
+      {
+        termo: "él × el e tú × tu",
+        faz: "Él é pronome (ele) e el é artigo (o). Tú é pronome (tu) e tu é possessivo (teu).",
+        pista: "Ex.: Él revisó el freno; tú trajiste tu casco.",
+      },
+      {
+        termo: "mí × mi e té × te",
+        faz: "Mí é pronome após preposição (mim) e mi é possessivo (meu) ou nota musical. Té é a bebida (chá) e te é pronome átono (te).",
+        pista: "Ex.: El paquete es para mí, no para mi vecino; te traje un té.",
+      },
+      {
+        termo: "sí × si",
+        faz: "Sí afirma (sim) ou funciona como pronome reflexivo (si mesmo). Si sem tilde indica condição (se) ou a nota musical.",
+        pista: "Ex.: Si frenas antes, sí pasas con seguridad.",
+      },
+      {
+        termo: "sé × se e dé × de",
+        faz: "Sé vem do verbo saber (eu sei) ou ser (sê); se é pronome átono. Dé vem do verbo dar (dê); de é preposição.",
+        pista: "Ex.: Sé que el conductor se detuvo; espero que dé el aviso de alerta.",
+      },
+      {
+        termo: "más × mas",
+        faz: "Más com tilde indica quantidade ou intensidade (mais). Mas sem tilde equivale a pero (porém).",
+        pista: "Na leitura, trocar más por pero muda o sentido da frase.",
+      },
+      {
+        termo: "aún × aun",
+        faz: "Aún com tilde significa “ainda” (equivale a todavía). Aun sem tilde significa “até mesmo”, “inclusive” ou “nem sequer”.",
+        pista: "Ex.: Aún llueve; aun así, la conductora siguió con calma.",
+      },
+      {
+        parte: "5. Interrogativos, exclamativos e norma de 2010",
+        termo: "Interrogativos e exclamativos",
+        faz: "Qué, quién, quiénes, cuál, cuáles, cuánto (e flexões), cuán, dónde, adónde, cuándo e cómo são tônicos e levam tilde quando perguntam ou exclamam.",
+      },
+      {
+        termo: "Relativos e conjunções",
+        faz: "As mesmas palavras ficam sem tilde quando apenas ligam orações ou retomam um termo anterior: el policía que habló, la calle donde paró, avisará cuando llegue.",
+      },
+      {
+        termo: "Pergunta direta",
+        faz: "Quando há sinais de interrogação ou exclamação, o termo interrogativo ou exclamativo leva tilde: ¿Dónde queda la salida? ¡Cuánto tráfico hay!",
+      },
+      {
+        termo: "Pergunta indireta",
+        faz: "Mesmo dentro de uma frase comum, sem ¿ ?, a tilde continua obrigatória porque há sentido de pergunta: No sé cuándo abre el puesto. Dime qué pasó.",
+        pista: "Compare: Avisaré cuando llegue (tempo, sem tilde) × No sé cuándo llega (pergunta, com tilde).",
+      },
+      {
+        termo: "Solo e demonstrativos",
+        faz: "Pela norma atual (reforma de 2010), solo (advérbio ou adjetivo) e os demonstrativos este, ese, aquel (e seus femininos e plurais) escrevem-se sem tilde.",
+        pista: "Em textos mais antigos ainda podem aparecer sólo ou éste, mas hoje a forma recomendada é sem acento.",
+      },
+      {
+        termo: "Conjunção o entre números",
+        faz: "A norma de 2010 também retirou a tilde da conjunção o entre algarismos: escreve-se 4 o 5 vehículos, sempre sem tilde.",
+      },
+      {
+        parte: "6. Ditongo, tritongo e hiato",
+        termo: "Vogais fortes e fracas",
+        faz: "Em espanhol, a, e, o são vogais abertas (fortes); i, u são vogais fechadas (fracas). Essa divisão decide se duas vogais ficam juntas ou se separam em sílabas.",
+      },
+      {
+        termo: "Ditongo (diptongo)",
+        faz: "São duas vogais pronunciadas na mesma sílaba: forte + fraca átona, fraca átona + forte, ou duas fracas diferentes (iu, ui). Ex.: rue-da, fue-go, ciu-dad, cui-da-do.",
+      },
+      {
+        termo: "Acento no ditongo",
+        faz: "O ditongo segue as regras gerais de acentuação. Quando precisa de tilde, ela vai na vogal forte (es-ta-ción, des-pués, náu-ti-co) ou, entre duas fracas, na segunda (cuí-da-te).",
+      },
+      {
+        termo: "Tritongo (triptongo)",
+        faz: "São três vogais juntas na mesma sílaba, na ordem fraca + forte + fraca: lim-piéis, a-ve-ri-guáis, es-tu-diéis. Segue as regras gerais, com a tilde sempre na vogal forte do meio.",
       },
       {
         termo: "Hiato",
-        faz: "I ou u tônicos ao lado de outra vogal levam tilde, mesmo contra a regra: policía, país, día.",
+        faz: "Acontece quando duas vogais vizinhas se pronunciam em sílabas separadas: pe-a-je, ma-íz, grú-a, co-or-di-nar.",
       },
       {
-        termo: "Tilde diacrítica",
-        faz: "Separa palavras iguais: tú e tu, él e el, mí e mi, sí e si, sé e se, más e mas.",
+        termo: "Hiato com vogal fraca tônica",
+        faz: "Quando i ou u é a sílaba forte ao lado de a, e ou o (antes ou depois), leva tilde sempre, mesmo contra as regras gerais: po-li-cí-a, grú-a, a-ve-rí-a, ma-íz, fre-ír, o-ír.",
+        pista: "Policía é llana terminada em vogal, mas a tilde no í é obrigatória para marcar o hiato.",
       },
       {
-        termo: "Perguntas",
-        faz: "Qué, cuándo, dónde e cómo têm tilde também na pergunta indireta: no sé cuándo llega.",
+        termo: "Hiato de fortes ou iguais",
+        faz: "Duas vogais fortes diferentes (pe-a-je, o-cé-a-no, le-ón) ou duas vogais iguais, abertas ou fechadas (po-se-er, co-or-di-nar, fri-í-si-mo), formam hiato e seguem as regras gerais.",
       },
       {
-        termo: "Monossílabos",
-        faz: "Em regra, sem tilde: fue, dio, vio, ti.",
+        termo: "Letra h entre vogais",
+        faz: "Como o h é mudo em espanhol, ele não atrapalha nem quebra o hiato ou o ditongo. A regra funciona como se o h não estivesse lá: bú-ho, a-hín-co, co-he-te, a-ho-ra.",
+      },
+      {
+        termo: "Fala × regra escrita",
+        faz: "Algumas palavras variam na fala entre hiato e ditongo, mas a ortografia usa critério fixo: combinações de duas fracas diferentes (ui, iu) contam sempre como ditongo para acentuação, como em construido e huir.",
+      },
+      {
+        parte: "7. Sinônimos, antônimos e sentido",
+        termo: "Sinônimos (sinónimos)",
+        faz: "São palavras diferentes com sentido igual ou muito próximo: coche e automóvil, norma e regla, comenzar e empezar. Evitam repetição e ampliam a leitura.",
+      },
+      {
+        termo: "Antônimos (antónimos)",
+        faz: "São palavras de sentido oposto: subir e bajar, entrada e salida, seguro e peligroso, permitir e prohibir.",
+      },
+      {
+        termo: "Substituição na prova",
+        faz: "Questões de leitura costumam propor a troca de uma palavra do texto por outra. Um sinônimo preserva a ideia; um antônimo inverte o sentido e torna a frase falsa.",
+      },
+      {
+        termo: "Sentido pelo contexto",
+        faz: "Muitas palavras mudam de significado conforme a frase: detener pode significar “parar um veículo” ou “prender alguém”. Escolha o sinônimo que combina com o trecho.",
+      },
+      {
+        termo: "Acento que muda tudo",
+        faz: "Ler sem olhar a tilde cria falsos sentidos: el (o) vira él (ele), mas (porém) vira más (mais) e paso (eu passo) vira pasó (ele passou).",
+      },
+      {
+        parte: "8. Pegadinhas",
+        termo: "Só existe a tilde",
+        faz: "Qualquer acento circunflexo, crase ou til em vogal está errado em espanhol. Palavras parecidas com o português perdem esses sinais ou trocam pela tilde: estómago, camión, también.",
+      },
+      {
+        termo: "Fue, dio, vio e ti sem tilde",
+        faz: "Esses monossílabos nunca levam tilde. Não confunda com verbos de duas ou mais sílabas, como frenó e salió, que levam tilde por serem agudas terminadas em vogal.",
+      },
+      {
+        termo: "Singular × plural traiçoeiro",
+        faz: "O acento pode nascer ou sumir no plural: examen (sem tilde) vira exámenes (com tilde); camión (com tilde) vira camiones (sem tilde). Sempre reconte as sílabas.",
+      },
+      {
+        termo: "Sílaba forte diferente",
+        faz: "Várias palavras parecidas com o português mudam a sílaba tônica: policía (po-li-CÍ-a), academia (a-ca-DE-mia, sem tilde), límite (esdrújula) e alguien (llana, sem tilde).",
+      },
+      {
+        termo: "Pergunta sem ponto de interrogação",
+        faz: "Achar que qué, cuándo, dónde ou cómo só levam tilde entre ¿ ? é erro clássico. Na pergunta indireta (No sé dónde paró el camión), a tilde segue obrigatória.",
+      },
+      {
+        termo: "Más não equivale a pero",
+        faz: "Só mas sem tilde significa “porém”. Más com tilde indica quantidade ou intensidade; trocar um pelo outro altera a classe gramatical e o sentido da frase.",
+      },
+      {
+        termo: "Hiato × ditongo na justificativa",
+        faz: "Policía e avería levam tilde por hiato com vogal fraca tônica; estación leva tilde por ser aguda em n com ditongo; océano tem hiato de duas fortes, mas leva tilde por ser esdrújula.",
       },
     ],
-    cuidado: "Examen não tem tilde, mas exámenes tem. Camión tem, mas camiones não.",
+    cuidado: "Na norma atual (desde 2010), solo, os demonstrativos (este, ese, aquel) e o entre números não levam tilde, mesmo que textos antigos ainda tragam o acento. Na leitura, o erro mais perigoso é ignorar a tilde diacrítica ou verbal, pois ela muda o sentido da frase (como más e mas, ou paso e pasó).",
   },
   questoes: [
     {

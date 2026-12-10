@@ -4,53 +4,348 @@ export const AULA: AulaEscrita = {
   aula: "carreira-01",
   resumo: {
     ideia:
-      "A PRF nasceu em 1928 como Polícia de Estradas e hoje é órgão permanente da União, previsto no art. 144, § 2º, da Constituição, para o patrulhamento ostensivo das rodovias federais. A Lei 9.654/1998 criou a carreira e organiza classes, ingresso, lotação e jornada. A Lei 12.855/2013 paga uma indenização por dia de trabalho a quem atua em localidades estratégicas, ligadas aos delitos de fronteira.",
+      "Esta aula reúne a história da PRF, sua base na Constituição (com as mudanças da Emenda Constitucional 142/2026), a estrutura da carreira na Lei 9.654/1998 e a indenização de fronteira da Lei 12.855/2013. Primeiro você vê de onde vem o órgão e como ele se separa das Forças Armadas e das demais polícias; depois entram as regras da carreira, os valores e as exceções da indenização, fechando com os erros que a banca mais tenta induzir. São 11 blocos: História e lugar da PRF; Forças Armadas e segurança pública; Ordem pública, força e atribuição; Órgãos do art. 144 da Constituição; Perfil constitucional e limites da PRF; Lei 9.654/1998: criação e estrutura da carreira; Atribuições das classes na Lei 9.654/1998; Ingresso, lotação, jornada e chefias (Lei 9.654); Lei 12.855/2013: conceito, órgãos e localidades; Lei 12.855/2013: valor, ausências e vedações; Pegadinhas.",
     itens: [
       {
-        termo: "História",
-        faz: "24/7/1928: criação como Polícia de Estradas (Dia da PRF). 23/7/1935: primeiro quadro, os inspetores de tráfego (Dia do Policial Rodoviário Federal). 1945: nome Polícia Rodoviária Federal, com a criação do DNER. 1988: a Constituição põe a PRF entre os órgãos de segurança pública.",
+        parte: "1. História e lugar da PRF",
+        termo: "Criação em 1928",
+        faz: "Em 24/7/1928 nasceu a então Polícia de Estradas, marco que originou o Dia da Polícia Rodoviária Federal.",
       },
       {
-        termo: "Constituição",
-        faz: "Art. 144: segurança pública é dever do Estado, direito e responsabilidade de todos, para preservar a ordem pública e a incolumidade das pessoas e do patrimônio. § 2º: a PRF é órgão permanente, organizado e mantido pela União e estruturado em carreira, para o patrulhamento ostensivo das rodovias federais, na forma da lei. § 7º: a lei disciplina organização e funcionamento. § 9º: remuneração por subsídio (art. 39, § 4º).",
-        pista: "Legislar sobre a competência da PRF é privativo da União (art. 22, XXII).",
+        termo: "Primeiro quadro em 1935",
+        faz: "Em 1935 organizou-se o patrulhamento motorizado de rodovias federais com apoio da Comissão de Estradas de Rodagem (CER). Em 23/7/1935 criou-se o primeiro quadro policial, os Inspetores de Tráfego, data do Dia do Policial Rodoviário Federal.",
+        pista: "24/7/1928 = Dia da PRF; 23/7/1935 = Dia do Policial Rodoviário Federal.",
       },
       {
-        termo: "Forças Armadas x segurança pública",
-        faz: "Forças Armadas (art. 142): Marinha, Exército e Aeronáutica, permanentes e regulares, para defesa da Pátria, garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem. Forças auxiliares e reserva do Exército são só as polícias militares e os bombeiros militares (art. 144, § 6º).",
+        termo: "Nome atual em 1945",
+        faz: "Em 1945 a instituição passou a se chamar Polícia Rodoviária Federal (PRF), vinculada ao então Departamento Nacional de Estradas de Rodagem (DNER), hoje extinto.",
+      },
+      {
+        termo: "Constituição de 1988",
+        faz: "A Constituição de 1988 inseriu a PRF entre os órgãos constitucionais de segurança pública (art. 144, II), consolidando seu papel nacional.",
+      },
+      {
+        termo: "Vinculação ministerial atual",
+        faz: "Pelo Decreto 11.348/2023, a PRF integra o Ministério da Justiça e Segurança Pública (MJSP) como órgão específico singular (Departamento de Polícia Rodoviária Federal). Seu Regimento Interno vigente está na Portaria MSP 224/2018.",
+      },
+      {
+        termo: "Quem legisla sobre a PRF",
+        faz: "Pelo art. 22, XXII, da Constituição, compete privativamente à União legislar sobre a competência da Polícia Federal e da PRF (antes da EC 142/2026 citava também a Polícia Ferroviária Federal). Lei estadual que tenta ampliar ou mudar atribuições da PRF é inconstitucional por vício de competência.",
+        pista: "Atenção ao número do inciso: é XXII (22), e não XII.",
+      },
+      {
+        termo: "Leis que detalham a atuação",
+        faz: "O art. 144, § 2º ('na forma da lei') e o § 7º exigem lei para organizar e detalhar o órgão. Na prática, a PRF apoia-se sobretudo no CTB (Lei 9.503/1997, art. 20, polícia de trânsito), no Decreto 1.655/1995 (combate ao crime) e na Lei 9.654/1998 (carreira).",
+      },
+      {
+        parte: "2. Forças Armadas e segurança pública",
+        termo: "Título V da Constituição",
+        faz: "O Título V ('Da Defesa do Estado e das Instituições Democráticas') divide as forças de proteção em dois blocos distintos: Forças Armadas (Capítulo II, art. 142) e Segurança Pública (Capítulo III, art. 144).",
+      },
+      {
+        termo: "Forças Armadas (art. 142)",
+        faz: "São formadas por Marinha, Exército e Aeronáutica: instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República.",
+        pista: "A expressão 'permanentes e regulares, com base na hierarquia e na disciplina' é das Forças Armadas, não da PRF.",
+      },
+      {
+        termo: "Missão das Forças Armadas",
+        faz: "Destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem. Exercem o componente militar da Defesa Nacional, dentro e fora das fronteiras do País.",
+      },
+      {
+        termo: "Segurança pública (art. 144, caput)",
+        faz: "É dever do Estado, direito e responsabilidade de todos, exercida para preservar a ordem pública e a incolumidade das pessoas e do patrimônio (com cooperação federativa e atuação integrada após a EC 142/2026).",
+      },
+      {
+        termo: "Incolumidade e alcance",
+        faz: "Incolumidade é manter pessoas e bens íntegros, protegidos de danos. A segurança pública abrange as vertentes individual e comunitária, voltada à convivência social sem antagonismo.",
+      },
+      {
+        termo: "Forças auxiliares (art. 144, § 6º)",
+        faz: "Apenas as polícias militares e os corpos de bombeiros militares são forças auxiliares e reserva do Exército, subordinados aos Governadores junto com as polícias civis e as polícias penais estaduais e distrital. A PRF é órgão civil e nunca integra as Forças Armadas.",
+      },
+      {
+        termo: "Segurança viária (art. 144, § 10)",
+        faz: "Incluída pela EC 82/2014, abrange educação, engenharia, fiscalização e policiamento de trânsito para garantir mobilidade urbana eficiente. Cabe aos órgãos executivos e rodoviários de todos os entes federativos, na forma da lei.",
+      },
+      {
+        parte: "3. Ordem pública, força e atribuição",
+        termo: "Conceito de ordem pública",
+        faz: "É a convivência pacífica e harmoniosa na sociedade, apoiada nos valores éticos vigentes, sem violência, terror, intimidação ou conflitos que destruam a paz social.",
+      },
+      {
+        termo: "Três aspectos da ordem pública",
+        faz: "A ordem pública reúne segurança (proteção física e patrimonial das pessoas), tranquilidade pública e salubridade pública. O Estado organiza essa proteção e pode exigir de todos o cumprimento dos deveres necessários.",
+      },
+      {
+        termo: "Prevenção e combate ao crime",
+        faz: "A atuação começa pela prevenção do ilícito. Quando o Estado não consegue evitá-lo, deve reprimir a conduta e reunir os elementos necessários para a ação penal.",
+      },
+      {
+        termo: "Equilíbrio Estado e cidadão",
+        faz: "O Estado persegue o interesse coletivo e detém o monopólio do uso legítimo da força, expresso no poder de polícia. Do outro lado, o cidadão possui direitos fundamentais inalienáveis e também obedece ao ordenamento do Estado de Direito.",
+      },
+      {
+        termo: "Uso legítimo da força e abuso",
+        faz: "Os policiais atuam para defender os direitos do cidadão e têm respaldo para usar a força de modo legítimo. Arbitrariedade e abuso são proibidos, comprometem a imagem da corporação e geram responsabilidade objetiva do Estado de indenizar os danos causados.",
+      },
+      {
+        termo: "Competência × atribuição",
+        faz: "No sentido técnico, competência pertence ao Poder Judiciário: a jurisdição é una e indivisível, e cada juízo exerce a sua parcela conforme a competência. Atribuição aplica-se aos órgãos fora do Judiciário, como a PRF, embora o texto legal às vezes use 'competência' em sentido amplo.",
+      },
+      {
+        parte: "4. Órgãos do art. 144 da Constituição",
+        termo: "Polícia Federal (art. 144, I e § 1º)",
+        faz: "Órgão permanente, organizado e mantido pela União e estruturado em carreira. Apura infrações penais contra a ordem política e social, contra bens, serviços e interesses da União, ou de repercussão interestadual ou internacional que exijam repressão uniforme.",
+      },
+      {
+        termo: "PF: fronteiras, drogas e polícia judiciária",
+        faz: "Pelo § 1º, II a IV, cabe à PF prevenir e reprimir tráfico ilícito de entorpecentes e drogas afins, contrabando e descaminho (sem prejuízo da ação fazendária e de outros órgãos), exercer polícia marítima, aeroportuária e de fronteiras, e atuar com exclusividade como polícia judiciária da União.",
+      },
+      {
+        termo: "Polícia Rodoviária Federal (art. 144, II e § 2º)",
+        faz: "Órgão permanente, organizado e mantido pela União e estruturado em carreira. Destina-se, na forma da lei, ao policiamento ostensivo das rodovias federais e, após a EC 142/2026, também das ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
+      },
+      {
+        termo: "Polícia Ferroviária Federal (art. 144, III e § 3º)",
+        faz: "No texto original da Constituição, era órgão permanente da União para o patrulhamento ostensivo das ferrovias federais. Foi formalmente revogada pela EC 142/2026, que transferiu o policiamento das ferrovias federais à PRF.",
+      },
+      {
+        termo: "Polícias Civis (art. 144, IV e § 4º)",
+        faz: "Dirigidas por delegados de polícia de carreira, exercem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+      },
+      {
+        termo: "Polícias Militares e Bombeiros (art. 144, V e § 5º)",
+        faz: "Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública. Aos corpos de bombeiros militares, além das atribuições previstas em lei, cabe executar atividades de defesa civil.",
+      },
+      {
+        termo: "Polícias Penais (art. 144, VI e § 5º-A)",
+        faz: "Criadas pela EC 104/2019 e atualizadas pela EC 142/2026: são federal, estaduais e distrital, de natureza civil e estruturadas em carreira, ligadas ao órgão gestor do sistema penal de cada ente, com foco em custódia, ordem, disciplina e segurança dos estabelecimentos penais.",
+        pista: "Provas anteriores a 2019 deixavam a administração penitenciária fora do art. 144; hoje as polícias penais estão no inciso VI.",
+      },
+      {
+        termo: "Organização, guardas e subsídio (§§ 7º a 9º)",
+        faz: "O § 7º manda a lei regular organização e funcionamento para garantir eficiência, respeitando diretrizes do SUSP. O § 8º prevê guardas e polícias municipais. O § 9º impõe remuneração por subsídio em parcela única (art. 39, § 4º). Órgãos colegiados, como o Conselho Nacional de Segurança Pública, não constam dos incisos do art. 144.",
+      },
+      {
+        parte: "5. Perfil constitucional e limites da PRF",
+        termo: "Quatro pilares do art. 144, § 2º",
+        faz: "A Constituição define a PRF com quatro traços fixos: é órgão permanente (nunca transitório), organizado pela União, mantido exclusivamente pela União (sem fundo dividido com Estados ou Municípios) e estruturado em carreira.",
       },
       {
         termo: "Patrulhamento ostensivo",
-        faz: "Policiamento que se mostra: farda, viatura caracterizada, presença visível que previne a infração. A PRF não é polícia judiciária; apurar crimes cabe à polícia federal e às polícias civis.",
+        faz: "É o policiamento visível à primeira vista: policial uniformizado e viatura caracterizada para prevenir infrações e crimes. Oposto do policiamento velado (sem identificação), e não depende de natureza militar.",
       },
       {
+        termo: "Limites territoriais de atuação",
+        faz: "No policiamento viário ordinário, a PRF atua nas rodovias e estradas federais (e, com a EC 142/2026, ferrovias e hidrovias federais). Não patrulha rodovias estaduais sem convênio ou autorização legal, nem o mar territorial.",
+      },
+      {
+        termo: "O que não é atribuição constitucional da PRF",
+        faz: "A PRF não tem função constitucional de polícia judiciária (apurar furtos e roubos de veículos cabe à PF e às Polícias Civis), não é a polícia de fronteira da Constituição e não tem função constitucional exclusiva de repressão a drogas e contrabando (atua contra crimes nas vias por lei ordinária).",
+      },
+      {
+        termo: "Autonomia nas operações",
+        faz: "A PRF tem autonomia como órgão de segurança pública para planejar e realizar operações próprias, sem precisar atuar sempre em conjunto com a Polícia Federal.",
+      },
+      {
+        termo: "Ampliação pela EC 142/2026 (§ 2º)",
+        faz: "Originada da PEC 18/2025 e promulgada em 3/12/2026, a EC 142/2026 manteve o nome da PRF e ampliou o art. 144, § 2º: agora cabe à instituição o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
+      },
+      {
+        termo: "Emprego autorizado pela União (§ 2º-A)",
+        faz: "Também incluído pela EC 142/2026, o § 2º-A permite à União autorizar ou determinar o emprego da PRF, nos termos da lei, para: (I) policiamento ostensivo na proteção de bens, serviços e instalações federais (exceto sob administração militar); (II) auxílio a órgãos estaduais ou distritais pedido por Governadores; (III) cooperação no SUSP em calamidade pública ou desastre.",
+      },
+      {
+        parte: "6. Lei 9.654/1998: criação e estrutura da carreira",
         termo: "Criação da carreira (art. 1º)",
-        faz: "Carreira criada no Poder Executivo, com as atribuições da Constituição, do CTB e da legislação específica, pela transformação de 10.098 cargos de Patrulheiro Rodoviário Federal.",
+        faz: "A Lei 9.654/1998 criou a Carreira de Policial Rodoviário Federal no Poder Executivo, atribuindo-lhe as funções previstas na Constituição, no CTB (Lei 9.503/1997) e na legislação específica.",
       },
       {
-        termo: "Classes (art. 2º-A)",
-        faz: "Desde 1º/1/2013, cargo de nível superior em quatro classes: Terceira (padrões I a III), Segunda (I a VI), Primeira (I a VI) e Especial (I a III). As atribuições se somam: cada classe faz também o que faz a de baixo.",
+        termo: "Transformação dos cargos (art. 1º, parágrafo único)",
+        faz: "A implantação ocorreu pela transformação de 10.098 cargos efetivos de Patrulheiro Rodoviário Federal, do quadro geral do Ministério da Justiça, em cargos de Policial Rodoviário Federal.",
       },
       {
-        termo: "O que cada classe faz",
-        faz: "Terceira: fiscalização, patrulhamento e policiamento ostensivo, socorro às vítimas de acidentes, área operacional. Segunda: execução e controle administrativo e operacional. Primeira: planejamento, coordenação, capacitação, controle e intercâmbio nacional. Especial: direção e supervisão, corregedoria, inteligência e ensino, intercâmbio nacional e internacional.",
-        pista: "Internacional, só na Classe Especial.",
+        termo: "Evolução histórica da lei",
+        faz: "Em 1998 exigia-se nível médio. A Lei 11.358/2006 implantou o subsídio e revogou os arts. 4º e 5º. A Lei 11.784/2008 passou a exigir nível superior e usou as classes Inicial, Agente, Agente Especial e Inspetor. A Lei 12.775/2012 criou a estrutura atual (art. 2º-A), e a Lei 14.875/2024 revogou o art. 2º antigo.",
       },
       {
-        termo: "Ingresso (art. 3º)",
-        faz: "Concurso em duas fases, ambas eliminatórias e classificatórias: 1ª, exame psicotécnico e provas e títulos; 2ª, curso de formação. Exige graduação reconhecida pelo MEC. A investidura é no padrão inicial da Terceira Classe.",
+        termo: "Classes e padrões vigentes (art. 2º-A e Anexo I-A)",
+        faz: "Desde 1º/1/2013, o cargo único de nível superior divide-se em 4 classes e 18 padrões no total: Terceira Classe (padrões I a III), Segunda Classe (I a VI), Primeira Classe (I a VI) e Classe Especial (I a III).",
+        pista: "Memorize a conta dos padrões: 3 + 6 + 6 + 3 = 18 padrões.",
       },
       {
-        termo: "Lotação, dedicação e chefias",
-        faz: "Primeira lotação: preferencialmente 3 anos, em atividade operacional; remoção só por concurso de remoção, permuta ou interesse da administração. Integral e exclusiva dedicação; 40 horas semanais. Cargos em comissão: de preferência PRFs de comportamento exemplar e das classes finais, ressalvado o interesse da administração.",
+        termo: "Caminho da base ao topo",
+        faz: "A hierarquia funcional sobe da Terceira Classe (entrada) para a Segunda Classe, depois para a Primeira Classe e chega à Classe Especial (topo).",
       },
       {
-        termo: "Indenização de fronteira (Lei 12.855/2013)",
-        faz: "Localidades estratégicas definidas por ato do Poder Executivo, por Município (região de fronteira e dificuldade de fixação de efetivo). R$ 91,00 por dia de efetivo trabalho, valor de 8 horas, ajustado à jornada e à escala. Não é devida em dia sem trabalho (inclusive art. 97 da Lei 8.112), só dura enquanto o servidor estiver na localidade, não se acumula com diárias (paga-se a maior) e não sofre imposto de renda.",
+        termo: "Atribuições específicas (art. 2º-A, § 2º)",
+        faz: "A lei descreve apenas as atribuições gerais de cada classe. As atribuições específicas são definidas em ato conjunto dos Ministros responsáveis pelo Planejamento e pela Justiça, e não em boletim interno isolado.",
+      },
+      {
+        termo: "Enquadramento de 2013 (art. 2º-A, §§ 3º e 4º)",
+        faz: "Em 1º/1/2013, quem estava na antiga classe de Agente foi enquadrado na Terceira Classe pelo tempo naquela classe: menos de 1 ano foi para o Padrão I; de 1 ano completo a menos de 2, Padrão II; 2 anos completos ou mais, Padrão III. O tempo que excedeu o mínimo conta para a progressão ou promoção seguinte (§ 4º).",
+      },
+      {
+        parte: "7. Atribuições das classes na Lei 9.654/1998",
+        termo: "Atribuições cumulativas (art. 2º-A, § 1º)",
+        faz: "As atribuições se somam de baixo para cima: ao subir de classe, o policial não perde as funções da classe anterior; ele passa a somar novas responsabilidades de maior complexidade.",
+      },
+      {
+        termo: "Terceira Classe (art. 2º-A, § 1º, IV)",
+        faz: "Atividades de natureza policial voltadas à área operacional do órgão: fiscalização, patrulhamento e policiamento ostensivo, atendimento e socorro às vítimas de acidentes rodoviários e demais tarefas operacionais.",
+      },
+      {
+        termo: "Segunda Classe (art. 2º-A, § 1º, III)",
+        faz: "Atividades de natureza policial de execução e controle administrativo e operacional, somadas às atribuições da Terceira Classe. Não se limita a tarefas de escritório: inclui controle operacional.",
+      },
+      {
+        termo: "Primeira Classe (art. 2º-A, § 1º, II)",
+        faz: "Atividades de planejamento, coordenação, capacitação, controle e execução administrativa e operacional, além de articulação e intercâmbio com organizações e corporações policiais em âmbito nacional, somadas às da Segunda Classe.",
+      },
+      {
+        termo: "Classe Especial (art. 2º-A, § 1º, I)",
+        faz: "Atividades policiais e administrativas de direção, planejamento, coordenação, supervisão, controle e avaliação; coordenação e direção de corregedoria, inteligência e ensino; articulação e intercâmbio policial em âmbito nacional e internacional; mais as atribuições da Primeira Classe.",
+      },
+      {
+        termo: "Mapa rápido das quatro classes",
+        faz: "Terceira = operação, fiscalização e socorro. Segunda = execução e controle. Primeira = planejamento, capacitação e intercâmbio nacional. Especial = direção, supervisão, corregedoria, inteligência, ensino e intercâmbio internacional.",
+        pista: "Intercâmbio nacional aparece na Primeira Classe; internacional, só na Classe Especial.",
+      },
+      {
+        parte: "8. Ingresso, lotação, jornada e chefias (Lei 9.654)",
+        termo: "Concurso em duas fases (art. 3º, caput)",
+        faz: "O ingresso ocorre por concurso público em duas fases, ambas eliminatórias e classificatórias: a 1ª reúne exame psicotécnico e provas e títulos; a 2ª consiste no curso de formação.",
+      },
+      {
+        termo: "Escolaridade e CNH (art. 3º, § 1º)",
+        faz: "Exige diploma de curso superior completo, em nível de graduação, reconhecido pelo Ministério da Educação (MEC), além dos demais requisitos do edital. A exigência de CNH não está escrita na Lei 9.654/1998: entra pelo edital com base nessa regra e no CTB.",
+      },
+      {
+        termo: "Investidura atual × antiga (art. 3º, §§ 2º e 3º)",
+        faz: "Desde 1º/1/2013, todo aprovado ingressa no padrão inicial (Padrão I) da Terceira Classe (§ 3º), sem depender da nota final. O § 2º, que citava 'padrão único da classe de Agente' por ao menos 3 anos, refere-se à estrutura anterior.",
+      },
+      {
+        termo: "Primeira lotação e remoção (art. 3º, § 4º)",
+        faz: "O policial deve permanecer preferencialmente no local da primeira lotação por no mínimo 3 anos, em atividades operacionais de patrulhamento ostensivo e fiscalização de trânsito. A remoção fica condicionada a três caminhos: concurso de remoção, permuta ou interesse da administração.",
+      },
+      {
+        termo: "Dedicação integral e exclusiva (art. 7º)",
+        faz: "Os ocupantes do cargo ficam sujeitos a integral e exclusiva dedicação às atividades do cargo. O parágrafo único proposto pela Lei 14.875/2024 para abrir exceções foi vetado, mantendo a regra integralmente válida.",
+      },
+      {
+        termo: "Cargos em comissão e chefias (art. 8º)",
+        faz: "Os cargos em comissão e funções de confiança do órgão são preenchidos preferencialmente por integrantes da carreira com comportamento exemplar e posicionados nas classes finais, ressalvado o interesse da administração, conforme normas do Ministro da Justiça.",
+      },
+      {
+        termo: "Jornada semanal (art. 9º)",
+        faz: "A jornada de trabalho dos integrantes da carreira de Policial Rodoviário Federal é de 40 horas semanais.",
+      },
+      {
+        termo: "Artigos revogados e finais (arts. 4º, 5º, 6º e 10)",
+        faz: "Os arts. 4º e 5º (antigas tabelas salariais) foram revogados pela Lei 11.358/2006; o art. 6º extinguiu gratificação temporária anterior; e o art. 10 previu normas conjuntas dos Ministérios da Administração e da Justiça para promoções.",
+      },
+      {
+        parte: "9. Lei 12.855/2013: conceito, órgãos e localidades",
+        termo: "O que é indenização (art. 49 da Lei 8.112)",
+        faz: "Na Lei 8.112/1990 (art. 49), as vantagens do servidor são indenizações, gratificações e adicionais. A grande diferença é que indenizações nunca se incorporam ao vencimento nem aos proventos de aposentadoria, enquanto gratificações e adicionais podem incorporar-se.",
+      },
+      {
+        termo: "Finalidade da Lei 12.855/2013 (art. 1º, caput)",
+        faz: "Institui indenização para servidor público federal regido pela Lei 8.112/1990 em exercício em delegacias, postos ou unidades em localidades estratégicas voltadas à prevenção, controle, fiscalização e repressão dos delitos transfronteiriços (crimes que cruzam a fronteira).",
+      },
+      {
+        termo: "Carreiras originais (art. 1º, § 1º, I a VIII)",
+        faz: "Alcança servidores efetivos de oito quadros originais: Carreira Policial Federal (I), Carreira de PRF (II), Auditoria da Receita Federal (III), PEC-DPF (IV), PEC-DPRF (V), PECFAZ/Ministério da Fazenda (VI), Fiscal Federal Agropecuário (VII) e Auditoria-Fiscal do Trabalho (VIII).",
+      },
+      {
+        termo: "Ampliação de carreiras em 2026",
+        faz: "As Leis 15.367/2026 e 15.563/2026 ampliaram a lista para alcançar também órgãos como IBAMA, ICMBio, ANVISA e Serviço Florestal, além do Plano de Carreiras da ABIN (inciso XIV) e dos Analistas Técnicos do Poder Executivo Federal (inciso XV) quando em exercício na PF, PRF ou RFB.",
+      },
+      {
+        termo: "Como nascem as localidades (art. 1º, § 2º)",
+        faz: "As localidades estratégicas são definidas por ato do Poder Executivo, por Município (não por Estado nem listadas na própria lei), com dois critérios vigentes: Município localizado em região de fronteira (inciso I) e dificuldade de fixação de efetivo (inciso IV).",
+      },
+      {
+        termo: "Critérios vetados ou inexistentes",
+        faz: "Os incisos II (postos, portos ou aeroportos com movimento internacional) e III (unidades de comando sobre postos de fronteira) foram vetados. A lei também não cria critério de cidade litorânea nem de número mínimo de servidores lotados.",
+      },
+      {
+        termo: "Normas de execução na PRF",
+        faz: "O Decreto 9.228/2017 regulamentou a Lei 12.855/2013 especificamente para a PRF e o PEC-PRF, e a Portaria MPDG 456/2017 listou os Municípios enquadrados como localidades estratégicas para o órgão.",
+      },
+      {
+        parte: "10. Lei 12.855/2013: valor, ausências e vedações",
+        termo: "Valor diário vigente (art. 2º, caput)",
+        faz: "A indenização vale R$ 91,00 por dia de efetivo trabalho na localidade estratégica. Em dezembro de 2026, a Lei 15.563/2026 aprovou aumento para R$ 191,00, mas o reajuste foi vetado pelo Presidente da República, mantendo R$ 91,00.",
+      },
+      {
+        termo: "Duração do direito (art. 2º, § 1º)",
+        faz: "O pagamento só existe enquanto durar o exercício ou a atividade do servidor na localidade estratégica. Removido para outra unidade comum, o pagamento termina sem gerar direito adquirido.",
+      },
+      {
+        termo: "Proporcionalidade e escala (art. 2º, §§ 3º e 4º)",
+        faz: "Os R$ 91,00 equivalem a uma jornada de 8 horas diárias e são ajustados proporcionalmente se o servidor trabalhar carga maior ou menor no dia (§ 3º). No regime de escala ou plantão, o valor também acompanha proporcionalmente a jornada (§ 4º).",
+      },
+      {
+        termo: "Dias sem trabalho e art. 97 (art. 2º, § 2º)",
+        faz: "Não é paga em dias sem prestação efetiva de trabalho, inclusive nas ausências do art. 97 da Lei 8.112/1990: 1 dia para doação de sangue, até 2 dias para alistamento ou recadastramento eleitoral e 8 dias consecutivos por casamento ou falecimento de familiar.",
+      },
+      {
+        termo: "Afastamentos do art. 102, II a XI",
+        faz: "Também ficam fora do pagamento os afastamentos do art. 102, II a XI, da Lei 8.112/1990: cargo em comissão ou função de governo (II–III), treinamento ou pós-graduação stricto sensu (IV), mandato eletivo (V), júri e serviço obrigatório (VI), missão ou estudo no exterior (VII), licenças da alínea 'a' à 'f' — gestante/adotante/paternidade, saúde até 24 meses, mandato classista, acidente em serviço, capacitação e serviço militar (VIII), deslocamento para nova sede (IX), competição desportiva (X) e organismo internacional (XI).",
+      },
+      {
+        termo: "Férias e Tema 290 da TNU",
+        faz: "As férias ficam no inciso I do art. 102 (fora da citação expressa de II a XI), mas a Turma Nacional de Uniformização definiu no Tema 290 que não é devida a indenização durante as férias, pois a lei exige trabalho efetivo na localidade.",
+      },
+      {
+        termo: "Sem acúmulo e sem IRPF (arts. 3º e 4º)",
+        faz: "Não se acumula com diárias, indenização de campo ou qualquer outra parcela indenizatória ligada ao trabalho na localidade (art. 3º); se houver sobreposição, recebe-se apenas a verba de maior valor (parágrafo único). Não sofre Imposto de Renda da Pessoa Física (art. 4º).",
+      },
+      {
+        parte: "11. Pegadinhas",
+        termo: "PRF transitória ou força auxiliar",
+        faz: "A banca chama a PRF de órgão transitório, de força auxiliar do Exército ou repete a frase do art. 142 ('instituição permanente e regular, com base na hierarquia e na disciplina'). Errado: a PRF é órgão permanente e civil; forças auxiliares são só polícias militares e bombeiros militares.",
+      },
+      {
+        termo: "Misturar papéis da PF, da PM e da PRF",
+        faz: "Na Constituição, polícia de fronteira, polícia judiciária da União e prevenção/repressão constitucional a tráfico e contrabando são da PF (§ 1º); polícia ostensiva e preservação da ordem pública em geral cabem à PM (§ 5º); à PRF cabe o policiamento ostensivo das vias federais (§ 2º).",
+      },
+      {
+        termo: "Datas históricas invertidas",
+        faz: "A banca troca os marcos: 24/7/1928 é a criação como Polícia de Estradas (Dia da PRF), 23/7/1935 é o primeiro quadro de Inspetores de Tráfego (Dia do Policial Rodoviário Federal), 1945 é o nome PRF junto ao DNER e 1988 é a entrada na Constituição.",
+      },
+      {
+        termo: "Texto antigo × EC 142/2026 no art. 144",
+        faz: "Questões anteriores a dezembro de 2026 consideram erro incluir ferrovias na PRF (antes era da Polícia Ferroviária Federal). Com a EC 142/2026 (3/12/2026), a PFF foi revogada e a PRF passou a policiar rodovias, ferrovias e hidrovias federais, ressalvadas as Forças Armadas.",
+      },
+      {
+        termo: "Primeira Classe como entrada",
+        faz: "O nome engana: ninguém entra na Primeira Classe. A investidura é no Padrão I da Terceira Classe. E subir de classe não retira funções: as atribuições se acumulam de baixo para cima, sendo o intercâmbio internacional exclusivo da Classe Especial.",
+      },
+      {
+        termo: "Curso de formação só eliminatório",
+        faz: "A banca afirma que o curso de formação apenas elimina ou que o psicotécnico ocorre na 2ª fase. Errado: pelo art. 3º da Lei 9.654/1998, as duas fases são eliminatórias e classificatórias, e o psicotécnico fica na 1ª fase.",
+      },
+      {
+        termo: "Preferência virando exclusividade",
+        faz: "Na primeira lotação mínima de 3 anos (art. 3º, § 4º) e na escolha de chefias (art. 8º: comportamento exemplar e classes finais), a lei usa 'preferencialmente' e ressalva o interesse da administração. A banca erra ao trocar por 'exclusivamente' ou 'sem exceção'.",
+      },
+      {
+        termo: "Dedicação exclusiva revogada em 2024",
+        faz: "A banca sugere que a Lei 14.875/2024 acabou com a dedicação exclusiva. Errado: essa lei revogou o art. 2º antigo, mas o parágrafo único que flexibilizaria o art. 7º foi vetado. Dedicação integral e exclusiva e 40 horas semanais continuam valendo.",
+      },
+      {
+        termo: "Efetivo exercício × efetivo trabalho",
+        faz: "Casamento, luto, doação de sangue (art. 97), afastamentos do art. 102 e férias (Tema 290 TNU) contam como efetivo exercício na Lei 8.112, mas NÃO pagam indenização da Lei 12.855/2013, que exige dia efetivamente trabalhado.",
+      },
+      {
+        termo: "Fronteira: Município, escala e maior valor",
+        faz: "As localidades são definidas por Município (não por Estado nem por litoral). O valor de R$ 91,00 (reajuste de 2026 vetado) vale para 8 horas e muda proporcionalmente em escala. Em viagem com diária, não acumula nem a indenização sempre vence: paga-se a verba de maior valor.",
       },
     ],
     cuidado:
-      "Material antigo traz regras superadas: a Lei 14.875/2024 revogou o art. 2º da Lei 9.654 e teve vetado o parágrafo único do art. 7º; a Lei 15.367/2026 mudou a lista de órgãos e carreiras da Lei 12.855 (o valor diário segue igual). O “padrão único da classe de Agente” é da estrutura antiga. A PEC 18/2025, aprovada no Senado em 3/11/2026, amplia a atuação da PRF, mas até a promulgação vale o texto atual do art. 144, § 2º.",
+      "Material antigo traz regras superadas: a Lei 14.875/2024 revogou o art. 2º da Lei 9.654/1998 e teve vetado o parágrafo único do art. 7º (segue a dedicação exclusiva); o 'padrão único da classe de Agente' (art. 3º, § 2º) é da estrutura antiga anterior a 2013. Na Lei 12.855/2013, as Leis 15.367/2026 e 15.563/2026 ampliaram a lista de órgãos e carreiras, mas o valor diário continua em R$ 91,00 porque o aumento para R$ 191,00 foi vetado. Já a PEC 18/2025, aprovada no Senado em 3/11/2026, foi promulgada em 3/12/2026 como Emenda Constitucional 142/2026, ampliando o art. 144, § 2º para rodovias, ferrovias e hidrovias federais (ressalvadas as Forças Armadas), criando o § 2º-A e revogando a Polícia Ferroviária Federal — atenção porque provas anteriores a dezembro de 2026 ainda cobram o texto antigo.",
   },
   questoes: [
     {
