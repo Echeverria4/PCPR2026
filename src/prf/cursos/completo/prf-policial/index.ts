@@ -56,7 +56,7 @@ function comProvasTreino(banco: BancoCurso): BancoCurso {
 /** Cada matéria entra aqui quando o lote dela fica pronto. */
 export const DADOS: DadosCursoCompleto = {
   banco: semEscondidas(comProvasTreino(comCompartilhadas(montarBanco("pol", { pt: AULAS_PT, rlm: AULAS_RLM, info: AULAS_INFO, fisica: AULAS_FISICA, etica: AULAS_ETICA, geopolitica: AULAS_GEOPOLITICA, [LINGUA]: { ingles: AULAS_INGLES, espanhol: AULAS_ESPANHOL }[LINGUA], transito: AULAS_TRANSITO, "adm-a": AULAS_ADM_A, "adm-b": AULAS_ADM_B, con: AULAS_CON, penal: AULAS_PENAL, proc: AULAS_PROC, especial: AULAS_ESPECIAL, dh: AULAS_DH, eca: AULAS_ECA, carreira: AULAS_CARREIRA, discursivas: AULAS_DISCURSIVAS })))),
-  semQuestoes: ["carreira", "bizus", "trilha", "ebooks", "mentoria", ...AULAS_ESCONDIDAS],
+  semQuestoes: ["carreira", "bizus", "trilha", "ebooks", "mentoria", "ctb", "passo", "simulados", ...AULAS_ESCONDIDAS],
   faixa: [
     { forte: "Sem edital", texto: "Novo concurso ainda sem edital nem banca definida" },
     { forte: "Nível 4 e 5", texto: "Questões difíceis, no nível da prova de nível superior" },

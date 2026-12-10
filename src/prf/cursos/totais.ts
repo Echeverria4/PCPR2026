@@ -95,140 +95,152 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Português",
         "cor": "#E8A825",
-        "videos": 318,
-        "pdfs": 72
+        "videos": 263,
+        "pdfs": 143
       },
       {
         "nome": "Raciocínio Lógico e Matemático",
         "cor": "#4FE37C",
-        "videos": 331,
-        "pdfs": 124
+        "videos": 27,
+        "pdfs": 136
       },
       {
         "nome": "Informática",
         "cor": "#4FA3E3",
-        "videos": 83,
-        "pdfs": 75
+        "videos": 177,
+        "pdfs": 94
       },
       {
         "nome": "Física",
         "cor": "#9BE34F",
-        "videos": 59,
-        "pdfs": 21
+        "videos": 33,
+        "pdfs": 40
       },
       {
         "nome": "Ética e Cidadania",
         "cor": "#B14FE3",
-        "videos": 34,
-        "pdfs": 21
+        "videos": 10,
+        "pdfs": 22
       },
       {
         "nome": "Geopolítica",
         "cor": "#4FC3A1",
-        "videos": 51,
-        "pdfs": 15
+        "videos": 14,
+        "pdfs": 21
       },
       {
         "nome": "Espanhol",
         "cor": "#F2C14E",
-        "videos": 60,
-        "pdfs": 50
+        "videos": 58,
+        "pdfs": 48
       },
       {
         "nome": "Legislação de Trânsito e CONTRAN",
         "cor": "#E36B4F",
-        "videos": 52,
-        "pdfs": 55
+        "videos": 15,
+        "pdfs": 79
+      },
+      {
+        "nome": "Código de Trânsito (CTB)",
+        "cor": "#E36B4F",
+        "videos": 20,
+        "pdfs": 42
       },
       {
         "nome": "Direito Administrativo · Curso A",
         "cor": "#4F7CE3",
-        "videos": 225,
-        "pdfs": 78
+        "videos": 185,
+        "pdfs": 96
       },
       {
         "nome": "Direito Administrativo · Curso B",
         "cor": "#4F7CE3",
-        "videos": 184,
-        "pdfs": 70
+        "videos": 163,
+        "pdfs": 85
       },
       {
         "nome": "Carreira de PRF",
         "cor": "#4F7CE3",
         "videos": 0,
-        "pdfs": 2
+        "pdfs": 13
       },
       {
         "nome": "Direito Constitucional",
         "cor": "#8a6a1f",
-        "videos": 168,
-        "pdfs": 61
+        "videos": 138,
+        "pdfs": 90
       },
       {
         "nome": "Direito Penal",
         "cor": "#E35B5B",
-        "videos": 308,
-        "pdfs": 67
+        "videos": 357,
+        "pdfs": 131
       },
       {
         "nome": "Direito Processual Penal",
         "cor": "#E3924F",
-        "videos": 70,
-        "pdfs": 20
+        "videos": 57,
+        "pdfs": 25
       },
       {
         "nome": "Legislação Penal Especial",
         "cor": "#D9708F",
-        "videos": 80,
-        "pdfs": 31
+        "videos": 89,
+        "pdfs": 119
       },
       {
         "nome": "Direitos Humanos",
         "cor": "#7CC8E8",
-        "videos": 29,
-        "pdfs": 28
+        "videos": 38,
+        "pdfs": 36
       },
       {
         "nome": "Estatuto da Criança e do Adolescente",
         "cor": "#E34F9E",
-        "videos": 61,
-        "pdfs": 18
+        "videos": 17,
+        "pdfs": 38
       },
       {
         "nome": "Discursivas",
         "cor": "#C9A0F0",
-        "videos": 28,
-        "pdfs": 20
+        "videos": 23,
+        "pdfs": 9
       },
       {
         "nome": "Bizus",
         "cor": "#A8B3C2",
         "videos": 0,
-        "pdfs": 19
+        "pdfs": 103
+      },
+      {
+        "nome": "Passo a passo de revisão",
+        "cor": "#A8B3C2",
+        "videos": 0,
+        "pdfs": 170
+      },
+      {
+        "nome": "Simulados",
+        "cor": "#A8B3C2",
+        "videos": 0,
+        "pdfs": 18
       },
       {
         "nome": "Trilha de revisão",
         "cor": "#A8B3C2",
         "videos": 0,
-        "pdfs": 33
+        "pdfs": 20
       },
       {
-        "nome": "E-books",
-        "cor": "#A8B3C2",
-        "videos": 0,
-        "pdfs": 1
-      },
-      {
-        "nome": "Mentoria",
+        "nome": "Monitorias",
         "cor": "#A8B3C2",
         "videos": 4,
-        "pdfs": 0
+        "pdfs": 4
       }
     ],
-    "aulas": 212,
-    "videos": 2145,
-    "pdfs": 881,
-    "blocos": 2224
+    "aulas": 275,
+    "videos": 1510,
+    "pdfs": 1468,
+    "blocos": 2071
   },
   "pf-agente": {
     "materias": [
@@ -443,8 +455,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Informática",
         "cor": "#4FA3E3",
-        "videos": 43,
-        "pdfs": 20
+        "videos": 54,
+        "pdfs": 16
       },
       {
         "nome": "Física",
@@ -455,14 +467,14 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Ética e Cidadania",
         "cor": "#B14FE3",
-        "videos": 38,
+        "videos": 14,
         "pdfs": 21
       },
       {
         "nome": "Geopolítica",
         "cor": "#4FC3A1",
-        "videos": 54,
-        "pdfs": 16
+        "videos": 17,
+        "pdfs": 22
       },
       {
         "nome": "Espanhol",
@@ -473,8 +485,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Direito Administrativo e Carreira de PRF",
         "cor": "#4F7CE3",
-        "videos": 71,
-        "pdfs": 19
+        "videos": 70,
+        "pdfs": 20
       },
       {
         "nome": "Direito Constitucional",
@@ -503,8 +515,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Legislação Especial e Trânsito (CTB)",
         "cor": "#D9708F",
-        "videos": 131,
-        "pdfs": 65
+        "videos": 65,
+        "pdfs": 82
       },
       {
         "nome": "Direitos Humanos",
@@ -531,9 +543,9 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
         "pdfs": 6
       }
     ],
-    "aulas": 183,
-    "videos": 671,
-    "pdfs": 285,
-    "blocos": 718
+    "aulas": 182,
+    "videos": 554,
+    "pdfs": 301,
+    "blocos": 633
   }
 };

@@ -152,10 +152,10 @@ const PESOS: Record<string, { fonte: string; itens: Record<string, number> }> = 
 };
 
 /** Mesmo assunto em dois cursos (ou língua à escolha): a dica leva só o primeiro de cada par. */
-const PARES: Record<string, string> = { espanhol: "ingles", "adm-b": "adm-a", "contab-b": "contab-a" };
+const PARES: Record<string, string> = { espanhol: "ingles", "adm-b": "adm-a", "contab-b": "contab-a", ctb: "transito" };
 
 /** Partes do curso que não são matéria: ficam fora da dica e da lista de espera (dá para pôr à mão). */
-const EXTRAS = new Set(["bizus", "bizus-cargos", "trilha", "ebooks", "mentoria", "simulados"]);
+const EXTRAS = new Set(["bizus", "bizus-cargos", "trilha", "ebooks", "mentoria", "simulados", "passo"]);
 
 export const fontePeso = (curso: string) => PESOS[curso]?.fonte ?? null;
 export const pesoDaMateria = (curso: string, grupo: string): number | null => PESOS[curso]?.itens[grupo] ?? null;
