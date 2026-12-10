@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "transito-23",
   resumo: {
     ideia:
-      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). São 27 blocos: BLOCOS.",
+      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). São 32 blocos: BLOCOS.",
     itens: [
       {
         parte: "1. Res. 911: o que ela cobre",
@@ -782,6 +782,160 @@ export const AULA: AulaEscrita = {
       {
         termo: "Capacete: leve ou gravíssima",
         faz: "Capacete mal preso: art. 169, leve. Sem capacete: art. 244, gravíssima. Sem viseira: art. 244, média.",
+      },
+      {
+        parte: "28. Res. 886: o modelo da CNH",
+        termo: "O que a 886 faz",
+        faz: "Regulamenta as especificações, a produção e a expedição da CNH. Está em vigor desde 1º/6/2022 (arts. 1º e 13).",
+      },
+      {
+        termo: "Física ou digital",
+        faz: "A CNH sai em meio físico, digital ou nos dois, à escolha do condutor. O modelo é único (art. 2º).",
+      },
+      {
+        termo: "Campo codificado",
+        faz: "Restrições médicas e o aviso de que exerce atividade remunerada ficam em campo próprio, em forma de código (art. 2º, § 2º).",
+      },
+      {
+        termo: "QR Code",
+        faz: "Serve para validar o documento. É gerado pelo sistema central do RENACH, com algoritmo da União (art. 2º, § 3º).",
+      },
+      {
+        termo: "O que o QR Code guarda",
+        faz: "Todos os dados variáveis do documento, inclusive a foto. Só a assinatura fica de fora (art. 2º, § 4º).",
+      },
+      {
+        termo: "Aplicativo de validação",
+        faz: "Quem deve oferecer é o órgão máximo executivo de trânsito da União (art. 2º, § 5º).",
+      },
+      {
+        termo: "PPD e ACC",
+        faz: "Usam o mesmo modelo da CNH. A letra \"P\", na lateral direita da frente do documento, só é impressa na PPD (art. 3º).",
+      },
+      {
+        termo: "PPD da ACC com a da B",
+        faz: "A PPD para a ACC pode sair junto com a PPD da categoria B, com validade de 1 ano (art. 3º, § 2º).",
+      },
+      {
+        parte: "29. Res. 886: os três números",
+        termo: "Quantos números",
+        faz: "Três: dois nacionais (Registro Nacional e Espelho) e um estadual (Formulário RENACH) (art. 4º).",
+      },
+      {
+        termo: "Registro Nacional",
+        faz: "Gerado pela BINCO: 9 caracteres e mais 2 dígitos verificadores. É único, acompanha o condutor a vida toda e nunca é reaproveitado para outra pessoa (art. 4º, I).",
+      },
+      {
+        termo: "Número do Espelho",
+        faz: "Identifica cada documento expedido: 9 caracteres e mais 1 dígito verificador. Quem autoriza e controla é a União (art. 4º, II).",
+      },
+      {
+        termo: "Formulário RENACH",
+        faz: "Número estadual da coleta de dados, novo a cada serviço. Tem sempre 11 caracteres: os 2 primeiros são a sigla da unidade federativa, e o último pode ser dígito verificador (art. 4º, III).",
+      },
+      {
+        termo: "Módulo 11",
+        faz: "É a conta do dígito verificador. Se o resto da divisão der 0 ou 1, o dígito é 0 (art. 4º, § 1º).",
+      },
+      {
+        termo: "Onde fica o formulário",
+        faz: "Físico ou digital, fica arquivado em segurança no órgão executivo de trânsito estadual ou distrital (art. 4º, § 2º).",
+      },
+      {
+        parte: "30. Res. 886: quem faz e quando sai",
+        termo: "CNH digital (CNHe)",
+        faz: "A versão eletrônica se chama CNHe. É expedida, guardada e entregue ao condutor pelo órgão máximo executivo de trânsito da União (art. 5º).",
+      },
+      {
+        termo: "CNH física",
+        faz: "Produzida, personalizada e impressa por empresas credenciadas pela União. Quem expede é o órgão executivo estadual ou distrital (art. 5º, § 1º; art. 9º).",
+      },
+      {
+        termo: "Quando sai CNH (1)",
+        faz: "Na obtenção da PPD, só para A, B ou A e B, com validade de 1 ano; na troca da PPD pela definitiva, ao fim desse ano; na adição de categoria (art. 7º, I a III).",
+      },
+      {
+        termo: "Quando sai CNH (2)",
+        faz: "No pedido de 2ª via física; na reabilitação do condutor; na mudança de algum dado impresso; na troca de habilitação estrangeira (art. 7º, IV a VII).",
+      },
+      {
+        termo: "Banco de Imagens do RENACH",
+        faz: "Reúne foto, digitais dos dez dedos (biometria decadactilar) e assinatura. Quem coleta é o órgão estadual ou distrital, que pode contratar entidade credenciada pela União (art. 8º).",
+      },
+      {
+        termo: "Regras da foto",
+        faz: "Sem óculos, boné, gorro, chapéu ou peça que cubra parte do rosto ou da cabeça. Exceções: peça ligada à crença (véu, hábito) e cobertura por queda de cabelo de doença ou tratamento, com face, testa e queixo bem visíveis (Anexo III).",
+        pista: "Regra da foto com a redação da Res. 1.006/2024.",
+      },
+      {
+        termo: "Alterações da 886",
+        faz: "Só nos anexos (modelo e foto): Deliberação 259/2022, referendada pela Res. 976/2022; Res. 998/2023; e Res. 1.006/2024. Os artigos seguem com o texto original.",
+      },
+      {
+        termo: "Pegadinha: digital x física",
+        faz: "A digital é expedida pela União. A física é expedida pelo órgão estadual ou distrital, mas quem produz é empresa credenciada.",
+      },
+      {
+        termo: "Pegadinha: Registro x Espelho",
+        faz: "Registro: 9 + 2 dígitos, um por condutor, para sempre. Espelho: 9 + 1, um por documento expedido.",
+      },
+      {
+        parte: "31. Res. 897: Programa Rodovida",
+        termo: "O que a 897 faz",
+        faz: "Referenda a Deliberação 247/2021, que implanta o Programa Rodovida: ações organizadas, coordenadas e integradas dos órgãos do SNT para a segurança viária.",
+      },
+      {
+        termo: "Período",
+        faz: "Começa em dezembro e termina no domingo depois do feriado de carnaval do ano seguinte.",
+      },
+      {
+        termo: "Ligação com o PNATRANS",
+        faz: "O Rodovida faz parte do PNATRANS (Plano Nacional de Redução de Mortes e Lesões no Trânsito), criado pela Lei 13.614/2018. A 897 cita a Res. 870/2021, mas hoje o PNATRANS está na Res. 1.004/2023, que revogou a 870.",
+      },
+      {
+        termo: "Quatro princípios",
+        faz: "1) Nenhuma morte no trânsito é aceitável. 2) Pessoas erram e são vulneráveis a lesões. 3) Evitar mortes e lesões é responsabilidade de todos os envolvidos, inclusive de quem atende as vítimas. 4) A gestão da segurança deve ser integrada e proativa.",
+      },
+      {
+        termo: "Três formas de ação",
+        faz: "Fiscalização coordenada e integrada; medidas de curto prazo e baixa complexidade na infraestrutura; campanhas educativas permanentes.",
+      },
+      {
+        termo: "Metas",
+        faz: "Cada órgão do SNT planeja suas ações e metas dentro das próprias atribuições.",
+      },
+      {
+        parte: "32. Res. 897: pilares e relatórios",
+        termo: "Pilar 6: cooperação",
+        faz: "Normatização e Fiscalização. Convênio ou acordo de cooperação técnica entre órgãos da União, dos estados e dos municípios para dividir fiscalização e operação de trânsito.",
+      },
+      {
+        termo: "Pilar 6: infrações prioritárias",
+        faz: "Excesso de velocidade, ultrapassagem proibida, álcool, tempo de direção do motorista profissional, transporte ilegal de passageiros, falta de cinto e transporte inadequado de crianças.",
+      },
+      {
+        termo: "Pilar 6: outros focos",
+        faz: "Infrações de quem conduz motocicleta, motoneta ou ciclomotor; proteção de pedestres e ciclistas (mobilidade ativa), conforme a Lei 12.587/2012 e o CTB.",
+      },
+      {
+        termo: "Pilar 2: vias seguras",
+        faz: "Em pontos críticos: sinalização horizontal e vertical renovada, manutenção de equipamentos de segurança, roçagem das margens, tapa-buraco e correção de traçado. Também balanças móveis e pontos de parada e descanso.",
+      },
+      {
+        termo: "Pilar 4: campanhas gerais",
+        faz: "Foco nos comportamentos que mais ferem e matam: beber e dirigir, velocidade, ultrapassagem proibida, motociclista sem equipamento, celular ao volante, cadeirinha mal usada, motofrete e ciclofrete inseguros, descuido com pedestres, ciclistas e motociclistas.",
+      },
+      {
+        termo: "Pilar 4: categorias C, D e E",
+        faz: "Campanhas para motoristas profissionais: comportamento de risco, intervalos de descanso, álcool e substâncias psicoativas (exame toxicológico), equipamentos obrigatórios (faixas refletivas, para-choque, freios), excesso de peso e dimensões, amarração da carga.",
+      },
+      {
+        termo: "Relatórios",
+        faz: "Mensais, feitos pelos órgãos do SNT e publicados nos sites deles. O SENATRAN pode pedi-los a qualquer tempo.",
+      },
+      {
+        termo: "Pegadinha: números dos pilares",
+        faz: "Só três pilares do PNATRANS aparecem no Rodovida: 6 (Normatização e Fiscalização), 2 (Vias Seguras) e 4 (Educação para o Trânsito).",
       },
     ],
     cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões.",
