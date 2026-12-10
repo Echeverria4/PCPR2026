@@ -163,7 +163,7 @@ export const AULA: AulaEscrita = {
       {
         termo: "Charlatanismo e curandeirismo (arts. 283 e 284)",
         faz: "Charlatanismo: anunciar cura por meio secreto ou infalível (detenção de 3 meses a 1 ano e multa). Curandeirismo: prescrever ou aplicar habitualmente substância, usar gestos ou palavras ou fazer diagnósticos sem ser profissional (detenção de 6 meses a 2 anos; com remuneração, também multa).",
-        pista: "O art. 285 manda aplicar o art. 258 (resultado lesão grave ou morte) a todo o capítulo, menos à epidemia, que tem regra própria.",
+        pista: "O art. 285 manda aplicar o art. 258 (resultado lesão grave ou morte) ao capítulo, menos à epidemia, que tem regra própria. Desde a Lei 15.425/2026, o art. 282 também tem regras próprias e fica fora do art. 285.",
       },
     ],
     cuidado:

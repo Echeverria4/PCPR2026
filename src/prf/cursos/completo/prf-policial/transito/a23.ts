@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "transito-23",
   resumo: {
     ideia:
-      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). Fecham a aula outras resoluções cobradas: quadriciclos (1.022/2026), veículos fora de estrada (1.023/2026), áreas de segurança e vagas especiais (965/2022, com a 1.012/2024), faixa elevada (738/2018), película retrorrefletiva (948/2022), cintos (951/2022) e carga em ônibus (26/1998). Fecham ainda: free flow (1.013/2024 e 1.028/2026), execução extrajudicial de veículo (1.018/2025), Câmaras Temáticas (1.019/2025), motor elétrico auxiliar (1.021/2026), Renave (1.026/2026) e a prorrogação da CNH (1.029 e 1.033/2026). São 48 blocos: Res. 911: o que ela cobre; Res. 911: rumo ao cliente final; Res. 911: inacabado; Res. 911: embarque e mesma rede; Res. 911: transporte pago; Res. 911: remonta; Res. 911: exportação e estepe; Res. 911: infrações; Res. 926: alcance; Res. 926: o AIT; Res. 926: autuação e defesa; Res. 926: multa, edital e recursos; Res. 926: prazos e falhas; Res. 1.020: os documentos; Res. 1.020: os processos; Res. 1.020: requisitos e etapas; Res. 1.020: curso e exame teórico; Res. 1.020: licença e aulas práticas; Res. 1.020: exame de direção; Res. 1.020: PPD e CNH; Res. 1.020: mudança e adição; Res. 1.020: cursos e casos especiais; Res. 1.020: instrutor e punições; Res. 940: quem usa e como; Res. 940: fiscalização e viseira; Res. 940: infrações; Pegadinhas; Res. 886: o modelo da CNH; Res. 886: os três números; Res. 886: quem faz e quando sai; Res. 897: Programa Rodovida; Res. 897: pilares e relatórios; Res. 1.022/26: o que é quadriciclo; Res. 1.022/26: medidas e equipamentos; Res. 1.022/26: circulação e infrações; Res. 1.023/26: veículos fora de estrada; Res. 965/22: áreas de segurança e vagas; Res. 965 e 1.012: a credencial; Res. 738/18: faixa elevada para pedestres; Res. 948/22: película retrorrefletiva; Res. 951/22: cinto e apoio de cabeça; Res. 26/98: carga em veículo de passageiros; Res. 1.013/24 e 1.028/26: free flow; Res. 1.018/25: execução extrajudicial de veículo; Res. 1.019/25: Câmaras Temáticas; Res. 1.021/26: motor elétrico auxiliar; Res. 1.026/26: Renave; Res. 1.029 e 1.033/26: validade da CNH prorrogada.",
+      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). No fim vêm a CNH (Resolução 886/2021) e o Programa Rodovida (Resolução 897/2022). Fecham a aula outras resoluções cobradas: quadriciclos (1.022/2026), veículos fora de estrada (1.023/2026), áreas de segurança e vagas especiais (965/2022, com a 1.012/2024), faixa elevada (738/2018), película retrorrefletiva (948/2022), cintos (951/2022) e carga em ônibus (26/1998). Fecham ainda: free flow (1.013/2024 e 1.028/2026), execução extrajudicial de veículo (1.018/2025), Câmaras Temáticas (1.019/2025), motor elétrico auxiliar (1.021/2026), Renave (1.026/2026), a prorrogação da CNH (1.029 e 1.033/2026) e as telas no veículo (242/2007, com a 1.030/2026). São 49 blocos: Res. 911: o que ela cobre; Res. 911: rumo ao cliente final; Res. 911: inacabado; Res. 911: embarque e mesma rede; Res. 911: transporte pago; Res. 911: remonta; Res. 911: exportação e estepe; Res. 911: infrações; Res. 926: alcance; Res. 926: o AIT; Res. 926: autuação e defesa; Res. 926: multa, edital e recursos; Res. 926: prazos e falhas; Res. 1.020: os documentos; Res. 1.020: os processos; Res. 1.020: requisitos e etapas; Res. 1.020: curso e exame teórico; Res. 1.020: licença e aulas práticas; Res. 1.020: exame de direção; Res. 1.020: PPD e CNH; Res. 1.020: mudança e adição; Res. 1.020: cursos e casos especiais; Res. 1.020: instrutor e punições; Res. 940: quem usa e como; Res. 940: fiscalização e viseira; Res. 940: infrações; Pegadinhas; Res. 886: o modelo da CNH; Res. 886: os três números; Res. 886: quem faz e quando sai; Res. 897: Programa Rodovida; Res. 897: pilares e relatórios; Res. 1.022/26: o que é quadriciclo; Res. 1.022/26: medidas e equipamentos; Res. 1.022/26: circulação e infrações; Res. 1.023/26: veículos fora de estrada; Res. 965/22: áreas de segurança e vagas; Res. 965 e 1.012: a credencial; Res. 738/18: faixa elevada para pedestres; Res. 948/22: película retrorrefletiva; Res. 951/22: cinto e apoio de cabeça; Res. 26/98: carga em veículo de passageiros; Res. 1.013/24 e 1.028/26: free flow; Res. 1.018/25: execução extrajudicial de veículo; Res. 1.019/25: Câmaras Temáticas; Res. 1.021/26: motor elétrico auxiliar; Res. 1.026/26: Renave; Res. 1.029 e 1.033/26: validade da CNH prorrogada; Res. 242/07 e 1.030/26: telas no veículo.",
     itens: [
       {
         parte: "1. Res. 911: o que ela cobre",
@@ -1447,8 +1447,31 @@ export const AULA: AulaEscrita = {
         termo: "Na fiscalização",
         faz: "Os órgãos do SNT devem respeitar a prorrogação também na fiscalização (Res. 1.029/2026, art. 4º).",
       },
+      {
+        parte: "49. Res. 242/07 e 1.030/26: telas no veículo",
+        termo: "Telas liberadas em movimento",
+        faz: "Podem funcionar com o veículo andando: GPS e indicação de trajeto, informações sobre o funcionamento do veículo, imagens internas e externas e auxílio a manobra, como a câmera de ré (Res. 242/2007, art. 1º).",
+        pista: "A tela pode ser original de fábrica ou acessório. Se for provisória, fica presa no para-brisa ou no painel dianteiro (art. 2º).",
+      },
+      {
+        termo: "Entretenimento: regra geral",
+        faz: "É proibido instalar tela que gere imagem de entretenimento, como filme ou TV, salvo nos dois casos do art. 3º, com a redação da Res. 1.030/2026.",
+      },
+      {
+        termo: "Exceção 1: tela na frente",
+        faz: "Na parte dianteira, a tela precisa de mecanismo automático que a desliga ou a troca para a orientação do condutor quando o veículo está em movimento, sem depender da vontade de quem está no carro (art. 3º, I).",
+      },
+      {
+        termo: "Exceção 2: só os passageiros veem",
+        faz: "Vale a tela com tecnologia que deixa os passageiros dos bancos dianteiros e traseiros verem a imagem e impede a visão pelo condutor, em qualquer ajuste do banco (art. 3º, II).",
+        pista: "Antes da Res. 1.030/2026, essa exceção valia só para os bancos traseiros.",
+      },
+      {
+        termo: "Infração",
+        faz: "Tela de entretenimento fora dessas exceções é equipamento proibido: art. 230, XII, do CTB, infração grave, multa e retenção do veículo para regularização.",
+      },
     ],
-    cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões. O resumão de resoluções da matéria CTB ainda traz a Res. 573/2015 (quadriciclos), revogada pela 1.022/2026, e a validade de 5 anos da credencial de vaga especial, que a Res. 1.012/2024 tirou ao reescrever o art. 13 da 965. No free flow, o prazo de 30 dias para pagar conta, desde a Res. 1.028/2026, da confirmação do registro da passagem na Senatran.",
+    cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões. O resumão de resoluções da matéria CTB ainda traz a Res. 573/2015 (quadriciclos), revogada pela 1.022/2026, e a validade de 5 anos da credencial de vaga especial, que a Res. 1.012/2024 tirou ao reescrever o art. 13 da 965. No free flow, o prazo de 30 dias para pagar conta, desde a Res. 1.028/2026, da confirmação do registro da passagem na Senatran. Nas telas, desde a Res. 1.030/2026, o passageiro do banco da frente também pode ver vídeo, se o condutor não enxergar a imagem.",
   },
   questoes: [
     {
@@ -1618,6 +1641,279 @@ export const AULA: AulaEscrita = {
         "“4 de setembro” contou o dia da publicação. “5 de setembro” esqueceu a prorrogação. “6 de setembro” é domingo. “7 de setembro” é o feriado.",
       pegadinha: "Parar no sábado ou na segunda de feriado.",
       conhecimento: "A contagem é em dias consecutivos, excluindo o dia da publicação e incluindo o vencimento.",
+    },
+    {
+      topico: "Free flow",
+      subassunto: "Prazo para pagar",
+      dificuldade: 5,
+      raciocinio: "A Res. 1.028/2026 mudou o marco inicial do prazo.",
+      enunciado:
+        "Um veículo passa por um pórtico de free flow em 3 de agosto. O registro dessa passagem só é confirmado na Senatran em 10 de agosto. Pelo art. 7º da Resolução Contran 1.013/2024, com a redação da Resolução 1.028/2026, o prazo para pagar a tarifa é de",
+      alternativas: [
+        "15 dias, contados da data da passagem pelo pórtico",
+        "30 dias úteis, contados da confirmação do registro",
+        "30 dias, contados da confirmação do registro na Senatran",
+        "30 dias, contados da data da passagem pelo pórtico",
+        "30 dias, suspensos enquanto houver contestação da cobrança",
+      ],
+      correta: 2,
+      explicacao: "Desde a Res. 1.028/2026, o art. 7º conta os 30 dias da confirmação do registro da passagem na Senatran, aqui 10 de agosto. Se o último dia não for útil, o prazo passa para o próximo dia útil.",
+      explicacaoErradas:
+        "“15 dias” não existe nessa regra. “dias úteis” erra a contagem: só o último dia, se não for útil, passa para o próximo dia útil. “data da passagem” era o marco antigo. “suspensos” erra: contestar a cobrança não interrompe o prazo.",
+      pegadinha: "Contar o prazo da passagem, como na regra antiga.",
+      conhecimento: "As imagens da passagem ficam guardadas por no mínimo 90 dias, ou por 5 anos se houver a infração do art. 209-A.",
+    },
+    {
+      topico: "Free flow",
+      subassunto: "Identificação",
+      dificuldade: 4,
+      raciocinio: "São três dados ao mesmo tempo, e a tag só ajuda.",
+      enunciado:
+        "Um caminhão-trator puxando um semirreboque passa por um pórtico de free flow. Pelo art. 5º da Resolução Contran 1.013/2024,",
+      alternativas: [
+        "vale a placa da unidade tratora, lida junto com a classe e as imagens",
+        "a tag RFID basta para identificar, dispensando a leitura da placa",
+        "vale a placa do semirreboque, que é a última unidade da combinação",
+        "as imagens ficam guardadas por 30 dias, salvo se houver contestação",
+        "a placa só é lida por OCR, e a falha da leitura impede a cobrança",
+      ],
+      correta: 0,
+      explicacao: "O art. 5º exige placa, classificação do veículo e imagens ao mesmo tempo. Na combinação de veículos, vale a placa da unidade tratora.",
+      explicacaoErradas:
+        "“tag RFID” só complementa a identificação. “semirreboque” troca a unidade: vale a tratora. “30 dias” erra o mínimo, que é de 90 dias. “só é lida por OCR” esquece que, se o OCR falhar, a leitura vai por imagem ou vídeo.",
+      pegadinha: "Achar que a tag dispensa a placa.",
+      conhecimento: "Manter a placa legível é dever do proprietário.",
+    },
+    {
+      topico: "Free flow",
+      subassunto: "Transição",
+      dificuldade: 5,
+      raciocinio: "Na transição, quem paga a tarifa limpa a multa e os pontos.",
+      enunciado:
+        "Durante o prazo de regularização da Deliberação Contran 277/2026, aprovada pela Resolução 1.028/2026, um proprietário paga tarifas de free flow de passagens antigas, que já tinham gerado autuação pelo art. 209-A do CTB. Nesse caso,",
+      alternativas: [
+        "a multa é mantida, mas os pontos são retirados do prontuário",
+        "os processos seguem, pois a infração já estava consumada antes",
+        "a multa é reduzida à metade, pelo pagamento dentro da transição",
+        "só as passagens feitas depois da Deliberação 277 são perdoadas",
+        "os processos são cancelados, com exclusão da multa e dos pontos",
+      ],
+      correta: 4,
+      explicacao: "Pela transição aprovada na Res. 1.028/2026, quem paga as tarifas até o fim do prazo, mesmo de passagens antigas, tem os processos de infração cancelados, com multa e pontos excluídos.",
+      explicacaoErradas:
+        "“multa é mantida” erra: multa e pontos saem juntos. “processos seguem” só vale para quem não paga até o fim do prazo. “metade” não existe nessa regra. “só as passagens feitas depois” contraria o texto, que alcança passagens antigas.",
+      pegadinha: "Achar que a autuação antiga não pode mais ser cancelada.",
+      conhecimento: "Se a multa já foi paga, o proprietário pode pedir revisão (art. 3º).",
+    },
+    {
+      topico: "Free flow",
+      subassunto: "Art. 209-A",
+      dificuldade: 4,
+      raciocinio: "Multa e tarifa são dívidas diferentes.",
+      enunciado:
+        "Sobre a cobrança e a fiscalização do free flow, pelos arts. 7º a 9º da Resolução Contran 1.013/2024, é correto afirmar que",
+      alternativas: [
+        "o veículo licenciado no exterior pode sair do País e pagar depois",
+        "o pagamento da multa do art. 209-A não quita a tarifa da passagem",
+        "o sistema ainda não homologado já pode gerar a multa do art. 209-A",
+        "a infração do art. 209-A exige agente presente no local da passagem",
+        "contestar a cobrança interrompe o prazo de pagamento da tarifa",
+      ],
+      correta: 1,
+      explicacao: "Deixar de pagar no prazo é a infração do art. 209-A. Pagar a multa não quita a tarifa: as duas continuam devidas.",
+      explicacaoErradas:
+        "“sair do País” erra: com tarifa pendente, o veículo licenciado no exterior não sai antes de pagar e fica sujeito a retenção. “não homologado” não gera multa (art. 9º, § 6º). “agente presente” erra: a constatação é por sistema automático não metrológico. “interrompe” erra: a contestação não interrompe o prazo.",
+      pegadinha: "Achar que a multa substitui a tarifa.",
+      conhecimento: "Sem os meios digitais do art. 8º para consultar passagens e pagamentos, também não cabe autuação.",
+    },
+    {
+      topico: "Execução extrajudicial",
+      subassunto: "Notificação",
+      dificuldade: 4,
+      raciocinio: "São 20 dias e três caminhos para o devedor.",
+      enunciado:
+        "Num financiamento de veículo com alienação fiduciária e cláusula expressa de execução extrajudicial, o devedor atrasa as parcelas. Pelo art. 2º da Resolução Contran 1.018/2025, depois de notificado, ele tem",
+      alternativas: [
+        "10 dias para pagar a dívida ou entregar o veículo ao credor",
+        "5 dias úteis para pagar, sem poder discutir a cobrança",
+        "30 dias para pagar, provar que a cobrança é indevida ou entregar o veículo",
+        "20 dias para pagar, provar que a cobrança é indevida ou entregar o veículo",
+        "15 dias para apresentar defesa ao Detran, sem entregar o veículo",
+      ],
+      correta: 3,
+      explicacao: "O art. 2º dá 20 dias ao devedor notificado para pagar, provar que a cobrança é indevida ou entregar o veículo de forma voluntária.",
+      explicacaoErradas:
+        "“10 dias”, “30 dias” e “15 dias” erram o prazo. “5 dias úteis” é o prazo que o devedor ainda tem depois da apreensão ou da entrega, para pagar tudo e reaver o veículo.",
+      pegadinha: "Confundir os 20 dias da notificação com os 5 dias úteis depois da apreensão.",
+      conhecimento: "A notificação vai de preferência por meio eletrônico. Sem confirmação em 3 dias úteis, vai pelo correio, com aviso de recebimento.",
+    },
+    {
+      topico: "Execução extrajudicial",
+      subassunto: "Apoio policial",
+      dificuldade: 5,
+      raciocinio: "Confira o dia e o horário antes do local.",
+      enunciado:
+        "Num sábado, às 10h, o localizador contratado pelo credor acha, em via pública, um veículo com Certidão de Busca e Apreensão Extrajudicial e pede apoio a uma equipe policial. Pelo art. 5º da Resolução Contran 1.018/2025, a diligência",
+      alternativas: [
+        "não pode ser feita, pois só ocorre em dias úteis, das 6h às 18h",
+        "pode ser feita, pois a via pública dispensa outra condição",
+        "pode ser feita à força, pois a certidão autoriza o localizador",
+        "não pode ser feita, pois só o Detran pode retirar o veículo",
+        "pode ser feita, desde que o devedor concorde por escrito antes",
+      ],
+      correta: 0,
+      explicacao: "O art. 5º só admite a diligência em dias úteis, das 6h às 18h, em local público, ou em local particular aberto ao público ou com autorização de entrada. No sábado, ela não ocorre.",
+      explicacaoErradas:
+        "“via pública” é só uma das condições: o dia e o horário também contam. “à força” erra: a diligência feita por particular não é ato coativo e depende da concordância do devedor. “só o Detran” erra: quem localiza é o contratado pelo credor. “por escrito” erra duas vezes: no sábado a diligência não ocorre, e a autorização de entrada pode ser até verbal.",
+      pegadinha: "Olhar só o local e esquecer o dia e o horário.",
+      conhecimento: "Se um veículo com essa restrição for removido por agente público, o órgão que removeu avisa os Detrans competentes.",
+    },
+    {
+      topico: "Execução extrajudicial",
+      subassunto: "Consolidação",
+      dificuldade: 5,
+      raciocinio: "Mesmo depois da apreensão, o devedor ainda tem uma última chance.",
+      enunciado:
+        "Depois de lavrado o Auto de Apreensão Extrajudicial, pelo art. 7º da Resolução Contran 1.018/2025,",
+      alternativas: [
+        "o credor responde pelos tributos do veículo desde a notificação",
+        "o devedor perde o veículo na hora, sem nenhum prazo para pagar",
+        "o devedor tem 5 dias úteis para pagar tudo e reaver o veículo",
+        "a transferência depende de nova vistoria e de ordem judicial",
+        "o devedor tem 20 dias para pagar só as parcelas que atrasaram",
+      ],
+      correta: 2,
+      explicacao: "A propriedade passa ao credor com o Auto de Apreensão Extrajudicial ou o Termo de Entrega Voluntária, mas o devedor ainda tem 5 dias úteis para pagar tudo e reaver o veículo.",
+      explicacaoErradas:
+        "“desde a notificação” erra: o credor só responde por tributos e encargos depois de ter a posse plena. “na hora” esquece os 5 dias úteis. “ordem judicial” erra: a execução é extrajudicial, e a consolidação serve de comprovante de transferência (CTB, art. 124, III). “20 dias” é o prazo da notificação, e “só as parcelas” não basta: é preciso pagar tudo.",
+      pegadinha: "Trocar os 5 dias úteis pelos 20 dias da notificação.",
+      conhecimento: "A execução extrajudicial só cabe com cláusula expressa e em destaque no contrato, depois de comprovada a mora.",
+    },
+    {
+      topico: "Contran",
+      subassunto: "Câmaras Temáticas",
+      dificuldade: 4,
+      raciocinio: "As câmaras estudam; quem analisa no fim é a Senatran.",
+      enunciado:
+        "Sobre as Câmaras Temáticas do Contran, pela Resolução Contran 1.019/2025, é correto afirmar que",
+      alternativas: [
+        "integram o SNT como órgãos executivos de trânsito da União",
+        "seus membros recebem pagamento por reunião de que participam",
+        "são coordenadas por representantes dos órgãos estaduais",
+        "o tema de crimes de trânsito fica com a de Engenharia (CTET)",
+        "a Senatran faz a análise final das propostas que elas enviam",
+      ],
+      correta: 4,
+      explicacao: "As câmaras são órgãos técnicos que estudam temas e dão base às decisões do Contran. A análise final das propostas é da Senatran, para subsidiar o Conselho.",
+      explicacaoErradas:
+        "“integram o SNT” erra: elas não integram o SNT. “pagamento” erra: o trabalho não é remunerado e tem relevante valor social. “órgãos estaduais” erra: a coordenação é de representantes da Senatran. “CTET” troca a câmara: crimes de trânsito ficam com a de Esforço Legal (CTEL).",
+      pegadinha: "Confundir a CTEL com a CTET.",
+      conhecimento: "São 6 câmaras, e a Res. 1.019/2025 revogou a 883/2021.",
+    },
+    {
+      topico: "Modificação de veículo",
+      subassunto: "Motor elétrico auxiliar",
+      dificuldade: 4,
+      raciocinio: "O motor muda a propulsão, não o tipo do veículo.",
+      enunciado:
+        "Um caminhão-trator fabricado em 2016 recebe um motor elétrico auxiliar. Pelos arts. 3º e 4º da Resolução Contran 1.021/2026,",
+      alternativas: [
+        "passa à espécie de veículo elétrico, com novo tipo no CRV",
+        "passa a ser híbrido, e o CRV traz a observação do motor auxiliar",
+        "a instalação dispensa CAT, por não alterar a carroceria do veículo",
+        "a instalação só seria possível se ele fosse fabricado até 2013",
+        "a instalação vale só para ônibus, e não para caminhão-trator",
+      ],
+      correta: 1,
+      explicacao: "A instalação é modificação com homologação obrigatória e CAT. O veículo passa a ser considerado híbrido, e o CRV/CRLV traz a observação “veículo com motor elétrico auxiliar”.",
+      explicacaoErradas:
+        "“espécie de veículo elétrico” erra: tipo, espécie e carroceria continuam os mesmos. “dispensa CAT” erra: o instalador precisa do CAT. “até 2013” inverte a regra: vale para os fabricados a partir de 1º/1/2014. “só para ônibus” erra: a norma é para caminhão e caminhão-trator.",
+      pegadinha: "Achar que virar híbrido muda o tipo ou a espécie.",
+      conhecimento: "O motor auxiliar reaproveita a energia da frenagem e dá torque extra.",
+    },
+    {
+      topico: "Renave",
+      subassunto: "Estoque",
+      dificuldade: 5,
+      raciocinio: "O Renave escritura o estoque; ele não transfere o veículo.",
+      enunciado:
+        "Uma loja de veículos usados aderiu ao Renave. Pela Resolução Contran 1.026/2026 e pelo art. 330 do CTB,",
+      alternativas: [
+        "o registro de saída no Renave já transfere a propriedade ao comprador",
+        "a loja pode manter livros físicos de entrada e saída, se preferir",
+        "veículo com débito entra no estoque, desde que o débito seja informado",
+        "a entrada gera no Renavam a anotação “veículo em estoque”, até a saída",
+        "a falta de escrituração é infração média, aplicada pela PRF",
+      ],
+      correta: 3,
+      explicacao: "A entrada no estoque gera a anotação “veículo em estoque” no Renavam, que só sai com o registro de saída ou a regularização (art. 11).",
+      explicacaoErradas:
+        "“transfere a propriedade” erra: o Renave não faz a transferência. “livros físicos” erra: o Renave é o único meio de escriturar, no lugar dos livros (art. 330, § 6º). “com débito” erra: veículo com débito ou restrição impeditiva não entra no estoque. “infração média” erra: a multa é de infração gravíssima (art. 330, § 5º), aplicada pelo Detran.",
+      pegadinha: "Achar que a saída no Renave transfere o veículo.",
+      conhecimento: "A Res. 1.026/2026 revogou a 797/2020 e a 818/2021.",
+    },
+    {
+      topico: "Habilitação",
+      subassunto: "Validade prorrogada",
+      dificuldade: 5,
+      raciocinio: "Veja se o vencimento cai na janela da prorrogação.",
+      enunciado:
+        "Em 2 de setembro de 2026, a PRF aborda um condutor cuja CNH venceu em 15 de julho de 2026. Ele não tem restrição no direito de dirigir. Pela Resolução Contran 1.029/2026,",
+      alternativas: [
+        "cabe a infração do art. 162, V, do CTB, pois a CNH venceu há mais de 30 dias",
+        "a CNH só vale se ele mostrar documento novo emitido pelo Detran",
+        "a CNH segue válida, e a prorrogação vale também na fiscalização",
+        "a prorrogação só alcança a ACC, e não a CNH de categoria B ou mais",
+        "a prorrogação vale só nas vias urbanas, fora da rodovia federal",
+      ],
+      correta: 2,
+      explicacao: "A Res. 1.029/2026 prorrogou até 9/9/2026 a CNH e a ACC vencidas entre 5/6 e 8/9/2026, sem precisar de documento novo. O art. 4º manda os órgãos do SNT respeitarem a prorrogação na fiscalização.",
+      explicacaoErradas:
+        "“art. 162, V” ignora a prorrogação: a CNH ainda vale. “documento novo” não é exigido. “só alcança a ACC” erra: vale para CNH e ACC. “só nas vias urbanas” não existe: a regra vale para todo o SNT.",
+      pegadinha: "Contar os 30 dias do vencimento e esquecer a prorrogação.",
+      conhecimento: "A Res. 1.033/2026 estendeu a prorrogação aos documentos vencidos entre 5/6 e 8/12/2026.",
+    },
+    {
+      topico: "Habilitação",
+      subassunto: "Prorrogação e suspensão",
+      dificuldade: 4,
+      raciocinio: "A prorrogação socorre o vencimento, não a suspensão.",
+      enunciado:
+        "Pela Resolução Contran 1.029/2026, NÃO é alcançado pela prorrogação da validade da CNH o condutor",
+      alternativas: [
+        "que está com o direito de dirigir suspenso",
+        "com CNH de categoria D vencida em 20/6/2026",
+        "com ACC vencida em 10/8/2026",
+        "com CNH vencida em 1º/7/2026, que exerce atividade remunerada",
+        "com CNH vencida em 25/8/2026 e sem documento novo",
+      ],
+      correta: 0,
+      explicacao: "A prorrogação vale para CNH e ACC vencidas entre 5/6 e 8/9/2026, de qualquer categoria e sem documento novo, mas não alcança quem está com o direito de dirigir suspenso ou cassado.",
+      explicacaoErradas:
+        "“categoria D”, “ACC”, “atividade remunerada” e “sem documento novo” não excluem ninguém: todas essas datas caem na janela da prorrogação.",
+      pegadinha: "Achar que a prorrogação vale para todo condutor com CNH vencida.",
+      conhecimento: "Os órgãos do SNT devem respeitar a prorrogação também na fiscalização (art. 4º).",
+    },
+    {
+      topico: "Equipamentos",
+      subassunto: "Telas",
+      dificuldade: 5,
+      raciocinio: "Desde 2026, o passageiro da frente também pode assistir, se o condutor não enxergar.",
+      enunciado:
+        "Um carro tem tela de vídeo instalada de modo que os passageiros dos bancos dianteiros e traseiros assistem a um filme com o veículo em movimento, sem que o condutor veja a imagem em nenhuma posição do banco. Pelo art. 3º da Resolução Contran 242/2007, com a redação da Resolução 1.030/2026, a situação",
+      alternativas: [
+        "é infração do art. 230, XII, pois só o banco traseiro pode ver filme",
+        "é regular só se a tela desligar sozinha quando o carro se mover",
+        "é infração do art. 252, pois todo filme em movimento é proibido",
+        "é regular, pois a tecnologia impede a visão de quem está dirigindo",
+        "é regular só se a tela for original de fábrica, e não acessório",
+      ],
+      correta: 3,
+      explicacao: "Pelo art. 3º, II, na redação da Res. 1.030/2026, a tela de entretenimento é permitida quando deixa os passageiros dos bancos dianteiros e traseiros verem a imagem e impede a visão pelo condutor, em qualquer ajuste do banco.",
+      explicacaoErradas:
+        "“só o banco traseiro” era a regra antiga, mudada pela Res. 1.030/2026. “desligar sozinha” é a exigência do inciso I, para a tela da parte dianteira; o inciso II não pede isso. “art. 252” erra: o caso não é infração. “original de fábrica” erra: a tela também pode ser acessório.",
+      pegadinha: "Aplicar a regra antiga, que só liberava o banco traseiro.",
+      conhecimento: "Tela de entretenimento fora das exceções é equipamento proibido: art. 230, XII, do CTB, infração grave, com retenção para regularização.",
     },
   ],
 };

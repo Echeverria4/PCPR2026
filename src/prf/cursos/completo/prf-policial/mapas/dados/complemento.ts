@@ -60,10 +60,10 @@ export const MAPAS_COMPLEMENTO: MapaAula[] = [
       { rotulo: "Motofrete", emoji: "📦", cor: "ouro", folhas: ["Mata-cachorro e **corta-pipas**", "Sem **inflamáveis** nem tóxicos", "Exceção: **gás e água** com side-car"] },
       { rotulo: "Mototaxista e motoboy", emoji: "🛵", cor: "roxo", folhas: ["Idade mínima: **21 anos**", "Categoria A há **2 anos**", "Curso **especializado** e colete"] },
       { rotulo: "Película", emoji: "🚗", cor: "laranja", folhas: ["Para-brisa e dianteiros: **70%**", "Refletiva: **proibida**", "Irregular: **grave**, com retenção"] },
-      { rotulo: "Telas", emoji: "📺", cor: "rosa", folhas: ["Entretenimento **bloqueado** em movimento", "Em movimento: só **orientação** de rota", "Equipamento proibido: **art. 230, XII**"] },
+      { rotulo: "Telas", emoji: "📺", cor: "rosa", folhas: ["Tela da frente: **desliga** em movimento", "Passageiros veem, **condutor não** (Res. 1.030)", "Equipamento proibido: **art. 230, XII**"] },
     ],
     macete: "Free flow cobra pela câmera; motofrete exige equipamento; película e tela não podem tirar a visão de quem dirige.",
-    cuidado: "Película mede a luz que passa: pelo menos 70% no para-brisa e nas laterais dianteiras (Res. 960/2022). As regras das telas foram ajustadas pela Res. 1.030/2026.",
+    cuidado: "Película mede a luz que passa: pelo menos 70% no para-brisa e nas laterais dianteiras (Res. 960/2022). Telas: Res. 242/2007; desde a Res. 1.030/2026, o passageiro do banco da frente também pode ver vídeo, se o condutor não enxergar.",
   },
   {
     aula: "penal-extra-1",
