@@ -4,19 +4,36 @@ export const AULA: AulaEscrita = {
   aula: "transito-13",
   resumo: {
     ideia:
-      "A Resolução 993/2023 reúne os equipamentos obrigatórios da frota. O texto principal traz as regras gerais, e o Anexo I lista os equipamentos por tipo de veículo.",
+      "A Resolução 993/2023 reúne os equipamentos obrigatórios da frota. O texto principal traz as regras gerais, e o Anexo I lista os equipamentos por tipo de veículo. São 12 blocos: a resolução; base no CTB (art. 105); automotores: luzes; automotores: demais itens; cinto, encosto, registrador e extintor; dispensas; motos e afins; tratores; reboques e semirreboques; bicicleta; infração (art. 230); pegadinhas.",
     itens: [
+      {
+        parte: "1. A resolução",
+        termo: "Res. 993/2023",
+        faz: "Fixa os equipamentos obrigatórios da frota em circulação e traz o índice das normas de segurança veicular. Revogou a Res. 912/2022.",
+      },
       {
         termo: "Art. 2º",
         faz: "Alcança automóveis, caminhões, ônibus, tratores, reboques, motos, ciclomotores, triciclos e quadriciclos.",
+      },
+      {
+        termo: "Lista completa do art. 2º",
+        faz: "Automóvel, camioneta, utilitário, caminhonete, caminhão, caminhão-trator, micro-ônibus, ônibus, tratores de rodas, de esteiras e mistos (inclusive guindastes), reboque, semirreboque, ciclomotor, motoneta, motocicleta, triciclo e quadriciclo, com ou sem cabine fechada.",
       },
       {
         termo: "Arts. 3º e 9º",
         faz: "Anexo I: equipamentos. Anexo II: requisitos técnicos. Os anexos ficam no site do órgão máximo.",
       },
       {
+        termo: "Papel da fiscalização",
+        faz: "Cabe à fiscalização de trânsito conferir se os equipamentos existem e funcionam.",
+      },
+      {
         termo: "Art. 4º",
         faz: "Inacabados, incompletos, mobilidade individual autopropelida e bicicleta com motor elétrico auxiliar têm regulamentação específica.",
+      },
+      {
+        termo: "Outros com norma própria",
+        faz: "Veículos de produtos perigosos, escolares e outros transportes especializados também têm os equipamentos fixados em normas específicas.",
       },
       {
         termo: "Art. 6º",
@@ -32,17 +49,304 @@ export const AULA: AulaEscrita = {
         pista: "Art. 230, IX: grave, multa e retenção para regularização.",
       },
       {
+        parte: "2. Base no CTB (art. 105)",
         termo: "CTB, art. 105",
         faz: "Cinto, registrador, encosto de cabeça, controle de emissões e ruído, air bag frontal e luzes de rodagem diurna.",
       },
       {
+        termo: "Cinto (105 I)",
+        faz: "Obrigatório, menos nos veículos de passageiros em percursos onde se pode viajar em pé.",
+      },
+      {
+        termo: "Registrador (105 II)",
+        faz: "Transporte e condução de escolares, passageiros com mais de 10 lugares e carga com peso bruto total acima de 4.536 kg.",
+      },
+      {
+        termo: "Encosto de cabeça (105 III)",
+        faz: "Para todos os tipos de veículos automotores, conforme normas do Contran.",
+      },
+      {
+        termo: "Demais incisos do 105",
+        faz: "IV vetado. V controle de emissão de gases poluentes e de ruído. VI equipamentos da bicicleta. VIII luzes de rodagem diurna.",
+      },
+      {
+        termo: "Air bag (105 VII)",
+        faz: "Frontal, para o condutor e o passageiro do banco da frente. Novos projetos: a partir do 1º ano depois das regras do Contran; demais zero-quilômetro: a partir do 5º ano. Não vale para veículo de exportação.",
+      },
+      {
+        termo: "105, §§ 1º a 4º",
+        faz: "§ 1º: o Contran define uso e especificações. § 2º: nenhum veículo transita com equipamento ou acessório proibido. § 3º: fabricante, importador, montador, encarroçador e revendedor vendem com os equipamentos. § 4º: o Contran fixa os prazos.",
+      },
+      {
+        parte: "3. Automotores: luzes",
+        termo: "Faróis principais",
+        faz: "Dianteiros, de cor branca ou amarela.",
+      },
+      {
+        termo: "Luz de posição",
+        faz: "Dianteira branca ou amarela; traseira vermelha. É a lanterna: mostra presença e largura do veículo. Não é a luz baixa do farol, que ilumina a via.",
+      },
+      {
+        termo: "Luz de freio e de ré",
+        faz: "Lanterna de freio vermelha. Lanterna de marcha à ré branca.",
+      },
+      {
+        termo: "Indicadores de direção",
+        faz: "Dianteiros cor âmbar. Traseiros âmbar ou vermelhos.",
+      },
+      {
+        termo: "Retrorrefletores traseiros",
+        faz: "Os catadióptricos de trás são vermelhos.",
+      },
+      {
+        termo: "Luz da placa",
+        faz: "Lanterna de iluminação da placa traseira, de cor branca.",
+      },
+      {
+        termo: "Delimitadoras e laterais",
+        faz: "Lanternas delimitadoras e laterais nos veículos de carga, quando as dimensões exigirem.",
+      },
+      {
+        parte: "4. Automotores: demais itens",
+        termo: "Para-choques",
+        faz: "Dianteiro e traseiro.",
+      },
+      {
+        termo: "Protetores das rodas traseiras",
+        faz: "Exigidos nos caminhões.",
+      },
+      {
+        termo: "Espelhos retrovisores",
+        faz: "Interno e externo.",
+      },
+      {
+        termo: "Para-brisa",
+        faz: "Limpador e lavador de para-brisa.",
+      },
+      {
+        termo: "Para-sol",
+        faz: "Pala interna contra o sol só para o condutor. Para o passageiro, não é exigida.",
+      },
+      {
+        termo: "Velocímetro e buzina",
+        faz: "Os dois são obrigatórios.",
+      },
+      {
+        termo: "Freios",
+        faz: "De estacionamento e de serviço, com comandos independentes.",
+      },
+      {
+        termo: "Pneus",
+        faz: "Devem oferecer condições mínimas de segurança.",
+      },
+      {
+        termo: "Sinalização de emergência",
+        faz: "Dispositivo luminoso ou refletor de emergência (o triângulo), que funciona sem depender das luzes do veículo.",
+      },
+      {
+        termo: "Controle de ruído",
+        faz: "Dispositivo de controle de ruído do motor nos veículos com motor a combustão.",
+      },
+      {
+        termo: "Estepe e ferramentas",
+        faz: "Roda sobressalente (aro e pneu), macaco compatível com o peso e a carga, chave de roda e chave de fenda ou outra ferramenta para tirar calotas.",
+      },
+      {
+        termo: "Árvore de transmissão",
+        faz: "Cinto de proteção da árvore de transmissão nos veículos de transporte coletivo e de carga.",
+      },
+      {
+        termo: "Protetor lateral",
+        faz: "Caminhões com peso bruto total acima de 3.500 kg, fabricados desde 1º/01/2011.",
+      },
+      {
+        termo: "Faixas retrorrefletivas",
+        faz: "Ônibus, micro-ônibus, motor-casa e caminhões com peso bruto total acima de 4.536 kg.",
+      },
+      {
+        termo: "Trava do capô",
+        faz: "Capô que abre pela frente e, aberto, tapa a visão pelo para-brisa: trava de dois estágios ou segunda trava. Vale para automóveis, camionetas, caminhonetes, caminhões, utilitários, ônibus e micro-ônibus.",
+      },
+      {
+        parte: "5. Cinto, encosto, registrador e extintor",
+        termo: "Cinto de três pontos",
+        faz: "Graduável e de três pontos em todos os assentos dos veículos fabricados desde 1º/01/1999. No assento do meio, pode ser só abdominal.",
+      },
+      {
+        termo: "Cinto no ônibus",
+        faz: "Para os passageiros de ônibus e micro-ônibus fabricados desde 1º/01/1999. Pode ser só abdominal.",
+      },
+      {
+        termo: "Cinto no uso bélico",
+        faz: "Facultativo em veículo de uso bélico.",
+      },
+      {
+        termo: "Encosto nos automóveis",
+        faz: "Em todos os assentos dos automóveis fabricados desde 1º/01/1999, menos nos do meio.",
+      },
+      {
+        termo: "Cronotacógrafo",
+        faz: "Registrador de velocidade e tempo: escolares; passageiros com mais de 10 lugares; passageiros ou uso misto de categoria particular que façam transporte pago de pessoas; carga com capacidade máxima de tração de 19 t ou mais; carga com peso bruto total acima de 4.536 kg fabricada desde 1º/01/1999.",
+      },
+      {
+        termo: "Extintor facultativo",
+        faz: "Automóvel, utilitário, camioneta, caminhonete e triciclo de cabine fechada.",
+      },
+      {
+        termo: "Extintor obrigatório",
+        faz: "Segue exigido nos demais veículos da lista, como caminhões e ônibus.",
+      },
+      {
+        parte: "6. Dispensas",
         termo: "Estepe, macaco e chave",
         faz: "Dispensados em pneus que rodam sem ar, ônibus e micro-ônibus urbanos, caminhões de lixo e de concreto.",
       },
       {
+        termo: "Enchimento automático",
+        faz: "Veículo com dispositivo automático de enchimento de emergência dos pneus também dispensa estepe, macaco e chave de roda.",
+      },
+      {
+        termo: "Carro-forte",
+        faz: "Veículo de carroceria blindada para transporte de valores também dispensa estepe, macaco e chave de roda.",
+      },
+      {
+        termo: "Condição da dispensa",
+        faz: "Ônibus urbano, caminhão de lixo ou de concreto e carro-forte só têm a dispensa se forem de empresa com equipe própria de troca de pneus e aros.",
+      },
+      {
+        termo: "Dispensa pelo projeto",
+        faz: "Automóveis, camionetas, caminhonetes e utilitários de até 3,5 t: o órgão máximo executivo da União pode reconhecer a dispensa, a pedido do fabricante ou importador, se o projeto trouxer outra solução para o pneu furado.",
+      },
+      {
+        termo: "Velocímetro dispensado",
+        faz: "Quando o registrador de velocidade e tempo integrado já cumpre a função.",
+      },
+      {
+        termo: "Para-choque traseiro dispensado",
+        faz: "Nos veículos excluídos pela resolução própria de para-choques traseiros.",
+      },
+      {
+        termo: "Cinto dispensado",
+        faz: "Nos veículos de passageiros em percursos onde é permitido viajar em pé.",
+      },
+      {
+        parte: "7. Motos e afins",
+        termo: "Ciclomotor",
+        faz: "Espelhos dos dois lados, farol branco ou amarelo, lanterna vermelha atrás, velocímetro, buzina, pneus seguros e controle de ruído do motor.",
+      },
+      {
+        termo: "O que o ciclomotor não exige",
+        faz: "Lanterna de freio, indicadores de direção e iluminação da placa traseira.",
+      },
+      {
+        termo: "Motoneta, moto e triciclo",
+        faz: "Tudo o que o ciclomotor tem, mais lanterna de freio vermelha, indicadores de direção na frente e atrás e iluminação da placa traseira.",
+      },
+      {
+        termo: "Quadriciclo",
+        faz: "Tudo o que a moto tem, mais protetor das rodas traseiras. Só ele, nesse grupo, exige o protetor.",
+      },
+      {
+        termo: "Escapamento quente",
+        faz: "O controle de ruído das motos deve manter a superfície externa numa temperatura segura para os ocupantes, com redutores de calor nos pontos críticos, a critério do fabricante.",
+      },
+      {
+        parte: "8. Tratores",
+        termo: "Trator de rodas e misto",
+        faz: "Faróis brancos ou amarelos, lanternas de posição e de freio vermelhas, ré branca, alarme sonoro de ré, indicadores de direção, luz da placa, faixas retrorrefletivas, pneus seguros, controle de ruído, espelhos, cinto para todos, buzina e pisca-alerta.",
+      },
+      {
+        termo: "Trator de esteira",
+        faz: "Os mesmos itens do trator de rodas, menos os pneus.",
+      },
+      {
+        termo: "Velocímetro no trator",
+        faz: "Velocímetro e registrador de velocidade e tempo só no trator que passa de 60 km/h.",
+      },
+      {
+        termo: "Esteira na via pública",
+        faz: "É proibido o trânsito de trator de esteiras em via pública aberta à circulação.",
+      },
+      {
+        termo: "Máquinas de obra e agrícolas",
+        faz: "Podem transitar, conforme resolução própria, se tiverem os itens de segurança dos tratores e no máximo 2,80 m de largura, 4,40 m de altura e 15,00 m de comprimento.",
+      },
+      {
+        parte: "9. Reboques e semirreboques",
+        termo: "Para-choque do reboque",
+        faz: "Só o traseiro.",
+      },
+      {
+        termo: "Luzes do reboque",
+        faz: "Lanternas de posição e de freio vermelhas, indicadores de direção atrás e luz branca da placa traseira.",
+      },
+      {
+        termo: "Freios do reboque",
+        faz: "De estacionamento e de serviço, com comandos independentes, quando o peso bruto total passa de 750 kg.",
+      },
+      {
+        termo: "Demais itens do reboque",
+        faz: "Protetores das rodas traseiras, pneus seguros e faixas retrorrefletivas.",
+      },
+      {
+        parte: "10. Bicicleta",
         termo: "Bicicleta",
         faz: "Campainha, espelho esquerdo e sinalização noturna dianteira, traseira, lateral e nos pedais.",
         pista: "Em competição, espelho e campainha ficam dispensados.",
+      },
+      {
+        termo: "Aro acima de 20",
+        faz: "A lista vale para bicicletas com aro maior que 20.",
+      },
+      {
+        termo: "Espelho da bicicleta",
+        faz: "Do lado esquerdo, preso ao guidom, sem haste.",
+      },
+      {
+        termo: "Campainha",
+        faz: "Qualquer dispositivo sonoro (mecânico, elétrico, eletromecânico ou a ar) que identifique a bicicleta em movimento.",
+      },
+      {
+        termo: "Retrorrefletores da bicicleta",
+        faz: "Visíveis a pelo menos 30 m, com a parte prismática protegida do tempo. Frente branca ou amarela; trás vermelha; laterais e pedais de qualquer cor.",
+      },
+      {
+        termo: "Competições dispensadas",
+        faz: "Ciclismo de montanha, descida de montanha, estilo livre, provas olímpicas e pan-americanas, de avenida, estrada e velódromo, entre outras.",
+      },
+      {
+        parte: "11. Infração (art. 230)",
+        termo: "Art. 230, IX",
+        faz: "Conduzir sem equipamento obrigatório ou com ele ineficiente ou inoperante.",
+      },
+      {
+        termo: "Art. 230, X",
+        faz: "Conduzir com equipamento obrigatório em desacordo com o que o Contran fixou.",
+      },
+      {
+        termo: "Penas do IX e do X",
+        faz: "Grave, multa e retenção do veículo para regularização.",
+      },
+      {
+        parte: "12. Pegadinhas",
+        termo: "Pala do passageiro",
+        faz: "Não é obrigatória. Só a do condutor.",
+      },
+      {
+        termo: "Extintor no automóvel",
+        faz: "Hoje é facultativo. Questão antiga que o trata como obrigatório no automóvel está desatualizada.",
+      },
+      {
+        termo: "Luz de freio no ciclomotor",
+        faz: "Não é exigida. Na moto, é.",
+      },
+      {
+        termo: "Pneu no trator de esteira",
+        faz: "Não é exigido.",
+      },
+      {
+        termo: "Itens que não são obrigatórios",
+        faz: "Ar-condicionado, tapete, aerofólio e rodas de liga leve não estão na lista.",
       },
     ],
     cuidado: "A resolução é de 15/06/2023 e entrou em vigor em 03/07/2023: não confunda as duas datas.",
