@@ -4,16 +4,73 @@ export const AULA: AulaEscrita = {
   aula: "transito-15",
   resumo: {
     ideia:
-      "A Resolução 735/2018 regula as cegonhas: CTV leva veículos e chassis, e CTVP leva veículos acabados e cargas sobre paletes ou racks. O ponto central é quando a AET é exigida.",
+      "A Resolução 735/2018 regula as cegonhas: CTV leva veículos e chassis, e CTVP leva veículos acabados e cargas sobre paletes ou racks. O ponto central é quando a AET é exigida. São 12 blocos: a resolução; quando precisa de AET; limites do art. 3º; demais exigências do art. 3º; horário e velocidade; pedido da AET; ancoragem e carga da CTV; CTVP: carga e proteção; infrações (art. 16); pesos e dimensões (Res. 882): limites; pesos e dimensões (Res. 882): balança; pegadinhas.",
     itens: [
+      {
+        parte: "1. A resolução",
+        termo: "Res. 735/2018",
+        faz: "Fixa os requisitos de segurança para a circulação das CTV e das CTVP.",
+      },
+      {
+        termo: "Base no CTB (art. 102)",
+        faz: "O veículo de carga deve estar equipado para não derramar a carga na via. O Contran fixa os requisitos mínimos e a forma de proteção da carga.",
+      },
+      {
+        termo: "Por que a norma existe",
+        faz: "Para baixar o custo do transporte de veículos, peças e componentes, sem prejuízo da segurança.",
+      },
+      {
+        termo: "CTV",
+        faz: "Combinação para Transporte de Veículos: veículo ou combinação construído ou adaptado especial e exclusivamente para levar veículos e chassis.",
+      },
+      {
+        termo: "CTVP",
+        faz: "Combinação de Transporte de Veículos e Cargas Paletizadas: combinação concebida e construída para levar veículos acabados e cargas unitizadas sobre paletes ou racks.",
+      },
+      {
+        termo: "CTV × CTVP",
+        faz: "CTV: veículos e chassis. CTVP: veículos acabados mais carga em paletes ou racks.",
+        pista: "Paletes OU racks: os dois servem na CTVP.",
+      },
+      {
+        termo: "Desenhos do Anexo I",
+        faz: "Os modelos de combinações e de carga do Anexo I são só ilustrativos. Servem para mostrar as dimensões máximas (art. 17).",
+      },
+      {
+        parte: "2. Quando precisa de AET",
+        termo: "Regra da AET",
+        faz: "CTV e CTVP com dimensões acima dos limites gerais de pesos e dimensões do Contran só circulam com Autorização Especial de Trânsito (AET).",
+        pista: "A norma cita a Res. 210/2006 “e sucedâneas”; hoje a norma geral é a Res. 882/2021.",
+      },
       {
         termo: "AET por altura",
         faz: "Até 4,70 m: dispensada. De 4,71 m a 4,95 m: dispensa a critério do órgão rodoviário. Limite: 4,95 m.",
         pista: "A dispensa exige largura e comprimento dentro do art. 3º.",
       },
       {
+        termo: "Dispensa pelos limites gerais",
+        faz: "Também não precisa de AET a combinação que já cabe nas dimensões máximas gerais do Contran.",
+      },
+      {
+        termo: "Faixa de 4,71 m a 4,95 m",
+        faz: "A dispensa depende de deliberação e critério dos órgãos executivos rodoviários da União, dos estados, do ente distrital e dos municípios.",
+      },
+      {
+        termo: "AET só com tudo em ordem",
+        faz: "Não se concede AET à combinação que não atende integralmente à resolução (art. 8º).",
+      },
+      {
+        parte: "3. Limites do art. 3º",
+        termo: "Altura máxima",
+        faz: "4,95 m para o conjunto carregado, admitida a critério dos órgãos executivos rodoviários.",
+      },
+      {
         termo: "Largura",
         faz: "2,60 m. Até 3,00 m só no transporte de ônibus, chassis de ônibus e de caminhões.",
+      },
+      {
+        termo: "Largura de 3,00 m",
+        faz: "Vale para CTV e para CTVP, desde que levem ônibus, chassis de ônibus ou caminhões.",
       },
       {
         termo: "Comprimento",
@@ -21,6 +78,52 @@ export const AULA: AulaEscrita = {
         pista: "No articulado, entre eixos extremos até 18 m.",
       },
       {
+        termo: "Como medir o comprimento",
+        faz: "Do para-choque dianteiro até a ponta traseira da carroceria, nos planos inferior e superior.",
+      },
+      {
+        termo: "Os três comprimentos",
+        faz: "Veículo simples: 14,00 m. Articulado: até 23,00 m, com até 18,00 m entre os eixos extremos. Com reboque: até 23,00 m.",
+      },
+      {
+        parte: "4. Demais exigências do art. 3º",
+        termo: "Peso",
+        faz: "O PBTC e o peso por eixo seguem os limites gerais do Contran.",
+      },
+      {
+        termo: "CMT e PBTC",
+        faz: "A Capacidade Máxima de Tração do caminhão-trator, dada pelo fabricante, deve ser compatível com o PBTC.",
+      },
+      {
+        termo: "Freios",
+        faz: "Sistemas de freios conjugados entre si e com o caminhão-trator.",
+      },
+      {
+        termo: "Acoplamento do rebocado",
+        faz: "Do tipo automático, conforme norma técnica, reforçado com correntes ou cabos de aço de segurança.",
+      },
+      {
+        termo: "Pino-rei e quinta roda",
+        faz: "Nos articulados, o acoplamento segue a norma técnica própria e as suas atualizações.",
+      },
+      {
+        termo: "Sinalização traseira",
+        faz: "Combinação com mais de 19,80 m leva sinalização especial na traseira (Anexo III).",
+      },
+      {
+        termo: "Lanternas laterais",
+        faz: "Colocadas a cada 3,00 m, no máximo, para mostrar o comprimento total do conjunto.",
+      },
+      {
+        termo: "Veículo sobre a cabine",
+        faz: "O caminhão-trator adaptado para levar veículo sobre a cabine passa por inspeção de segurança veicular para obter novos CRV e CRLV.",
+      },
+      {
+        termo: "Nada à frente do para-choque",
+        faz: "A estrutura de apoio e o veículo sobre a cabine não podem passar do ponto mais avançado do para-choque dianteiro.",
+      },
+      {
+        parte: "5. Horário e velocidade",
         termo: "Velocidade e horário",
         faz: "Máxima de 80 km/h, do amanhecer ao pôr do sol.",
       },
@@ -33,20 +136,319 @@ export const AULA: AulaEscrita = {
         faz: "Só em pista dupla com separador e duas ou mais faixas. Em pista simples, só vazia ou com carga apenas na plataforma inferior.",
       },
       {
+        termo: "Noite em pista dupla",
+        faz: "De 19,80 m até 23,00 m: pista dupla, duplo sentido, separador físico e duas ou mais faixas no mesmo sentido. Faltou um item, não pode.",
+      },
+      {
+        termo: "Noite em pista simples",
+        faz: "Vazia ou com carga só na plataforma inferior, bem ancorada e com toda a sinalização do equipamento ligada.",
+      },
+      {
+        termo: "Horários diferentes",
+        faz: "Em trechos específicos, por proposta da autoridade com circunscrição sobre a via.",
+      },
+      {
+        termo: "Troca do caminhão-trator",
+        faz: "Se uma pane impede o uso do caminhão-trator do articulado ou com reboque, ele pode ser trocado só para completar a viagem.",
+      },
+      {
+        termo: "Placa com limite menor",
+        faz: "Os 80 km/h são o teto. Se a sinalização da via mandar menos, vale a placa.",
+      },
+      {
+        parte: "6. Pedido da AET",
+        termo: "Quem pede a AET",
+        faz: "As empresas e os transportadores autônomos de veículos, perante a autoridade competente.",
+      },
+      {
+        termo: "Requerimento",
+        faz: "Em 3 vias, com nome e endereço do proprietário, assinado por responsável ou representante credenciado.",
+      },
+      {
+        termo: "Cópia do CRLV",
+        faz: "Cópia do Certificado de Registro e Licenciamento do Veículo.",
+      },
+      {
+        termo: "Memória de cálculo",
+        faz: "Prova da estabilidade do equipamento carregado, considerando o vento, firmada por engenheiro que responde pela estabilidade e pela segurança da operação.",
+      },
+      {
+        termo: "Planta dimensional",
+        faz: "Na escala 1:50, com o equipamento carregado no pior caso. Mostra dimensões, distância entre eixos e balanços dianteiro e traseiro.",
+      },
+      {
+        termo: "Peso por eixo e laudo",
+        faz: "O pedido também traz a distribuição de peso por eixo e o laudo técnico.",
+      },
+      {
         termo: "AET",
         faz: "Validade máxima de 1 ano, com laudo técnico e ART de engenheiro mecânico ou automotivo.",
+      },
+      {
+        termo: "Validade máxima",
+        faz: "Até 1 ano. Pode ser menos, mas nunca mais.",
+      },
+      {
+        termo: "Laudo técnico",
+        faz: "Feito e assinado pelo engenheiro mecânico ou automotivo do projeto, com ART. Ele e o dono declaram que a operação é segura.",
+      },
+      {
+        termo: "Concessão e renovação",
+        faz: "A AET só é concedida ou renovada depois da entrega do laudo técnico.",
+      },
+      {
+        termo: "Reboques homologados",
+        faz: "Só se acopla reboque ou semirreboque feito para esse uso e homologado pelo órgão máximo executivo de trânsito da União, com código próprio no RENAVAM.",
+      },
+      {
+        termo: "Atestado técnico",
+        faz: "O órgão máximo executivo de trânsito da União envia o atestado de aprovação aos órgãos rodoviários.",
       },
       {
         termo: "Responsabilidade",
         faz: "O proprietário responde por danos à via, à sinalização e a terceiros.",
       },
       {
+        termo: "Vias sem gabarito",
+        faz: "O proprietário também responde integralmente pelo uso de vias cujo gabarito e geometria não permitem a combinação.",
+        pista: "É o proprietário, não o condutor.",
+      },
+      {
+        parte: "7. Ancoragem e carga da CTV",
         termo: "Ancoragem",
         faz: "Todas as rodas presas com cintas de resistência mínima do dobro do peso do veículo.",
       },
       {
+        termo: "Cintas das rodas",
+        faz: "A resistência total à ruptura das cintas deve ser de, no mínimo, o dobro do peso do veículo levado.",
+      },
+      {
         termo: "CTV com paletes",
         faz: "Pode levar paletes, mas nunca veículos e outra carga ao mesmo tempo.",
+      },
+      {
+        termo: "Qual CTV leva paletes",
+        faz: "Caminhão-trator 6x2 ou 6x4 com semirreboque novo, de fábrica, de 2 eixos, feito para levar automóveis (art. 11).",
+      },
+      {
+        termo: "Sem dividir espaço",
+        faz: "Não se admite, ao mesmo tempo, veículos e outro tipo de carga no mesmo espaço.",
+      },
+      {
+        termo: "Sem transformação",
+        faz: "É proibido transformar uma CTV em CTVP.",
+      },
+      {
+        parte: "8. CTVP: carga e proteção",
+        termo: "Limites da carga da CTVP",
+        faz: "As peças e os componentes ocupam no máximo 10 m de comprimento, 2,40 m de largura e 2,25 m de altura (art. 12).",
+      },
+      {
+        termo: "Ganchos e cintas",
+        faz: "Ganchos nas longarinas laterais ou nos estampos dos trilhos, com cintas de náilon com catraca, ruptura de 20 tf, contornando todos os paletes ou racks.",
+      },
+      {
+        termo: "Travessas",
+        faz: "A CTVP também usa travessas metálicas removíveis para conter a carga.",
+      },
+      {
+        termo: "Sider",
+        faz: "Proteção contra o tempo: lona especial, trilhos de alumínio, cintas de amarração e fixação em todo o perímetro (laterais, teto, frente e traseira).",
+      },
+      {
+        termo: "Sider é da CTVP",
+        faz: "A exigência do sider é para a CTVP, não para a CTV.",
+      },
+      {
+        termo: "Chassi da CTVP",
+        faz: "O chassi do semirreboque deve ser dimensionado para aguentar a carga concentrada.",
+      },
+      {
+        parte: "9. Infrações (art. 16)",
+        termo: "Art. 169 (leve)",
+        faz: "Dispositivos de fixação sem a tensão devida.",
+      },
+      {
+        termo: "Art. 187, I (média)",
+        faz: "Dimensões acima do limite em local ou horário com restrição do órgão da via que não consta na AET.",
+      },
+      {
+        termo: "Art. 230, IX (grave)",
+        faz: "Falta de dispositivo de fixação ou do tensionador; dispositivo em mau estado; roda sem ancoragem; corda no lugar dos dispositivos; sem sider ou sider em mau estado.",
+      },
+      {
+        termo: "Art. 230, X (grave)",
+        faz: "Dispositivos de fixação ou sider fora dos requisitos da resolução.",
+      },
+      {
+        termo: "Art. 231, IV (grave)",
+        faz: "Dimensões acima do limite sem a AET exigida.",
+        pista: "No CTB, o 231, IV é grave, não média.",
+      },
+      {
+        termo: "Art. 231, VI (grave)",
+        faz: "Dimensões acima do limite com AET de dados diferentes ou vencida.",
+      },
+      {
+        termo: "Art. 232 (leve)",
+        faz: "A AET foi expedida, mas o condutor não está com ela.",
+      },
+      {
+        termo: "Art. 235 (grave)",
+        faz: "Carga passando das laterais, da traseira ou da frente da própria combinação, mesmo dentro dos limites legais.",
+      },
+      {
+        termo: "Art. 237 (grave)",
+        faz: "Dimensões acima do limite sem a sinalização especial de advertência, ou com ela fora dos requisitos.",
+      },
+      {
+        termo: "Sem AET × sem portar × vencida",
+        faz: "Não tem AET: 231, IV. Tem, mas não porta: 232. Vencida ou com dados diferentes: 231, VI.",
+      },
+      {
+        parte: "10. Pesos e dimensões (Res. 882): limites",
+        termo: "Res. 882/2021",
+        faz: "É a norma geral do Contran sobre pesos e dimensões dos veículos, AET e fiscalização na balança.",
+      },
+      {
+        termo: "Dimensões sem AET",
+        faz: "Largura 2,60 m, altura 4,40 m e comprimento de 14,00 m para veículo não articulado.",
+        pista: "Na cegonha, a altura sobe a 4,70 m sem AET.",
+      },
+      {
+        termo: "PBT do não articulado",
+        faz: "29 t.",
+      },
+      {
+        termo: "Limites diferentes",
+        faz: "Se o limite do Contran e o do fabricante divergem, vale o menor (limite regulamentar).",
+      },
+      {
+        termo: "Eixos distanciados",
+        faz: "Se a distância entre os centros das rodas passa de 2,40 m, cada eixo conta como isolado. Eixo isolado com quatro pneus: até 10 t.",
+      },
+      {
+        termo: "Tandem",
+        faz: "Eixos que formam um conjunto integral de suspensão e dividem o peso entre si, motrizes ou não.",
+      },
+      {
+        termo: "Tandem triplo",
+        faz: "25,5 t, quando a distância entre os centros das rodas fica acima de 1,20 m e até 2,40 m.",
+      },
+      {
+        termo: "Diferença no tandem",
+        faz: "Nos conjuntos de 2 ou 3 eixos em tandem com quatro pneus cada, a diferença de peso entre os eixos mais próximos não passa de 1,7 t.",
+      },
+      {
+        termo: "Balanço traseiro de carga",
+        faz: "Veículo de carga não articulado: até 60% da distância entre os eixos, sem passar de 3,50 m.",
+      },
+      {
+        termo: "Balanço de passageiros",
+        faz: "Motor traseiro: 62%. Motor central: 66%. Motor dianteiro: 71% da distância entre os eixos.",
+      },
+      {
+        termo: "CVC com AET",
+        faz: "CVC com mais de duas unidades precisa de AET se tiver PBTC acima de 57 t ou comprimento acima de 19,80 m.",
+      },
+      {
+        termo: "CVC: horário e velocidade",
+        faz: "Do amanhecer ao pôr do sol, até 80 km/h, respeitada placa com limite menor.",
+      },
+      {
+        termo: "CVC à noite",
+        faz: "Liberada em pista dupla com separador físico e duas ou mais faixas por sentido. Em pista simples, só em casos especiais justificados.",
+      },
+      {
+        parte: "11. Pesos e dimensões (Res. 882): balança",
+        termo: "Tolerâncias da balança",
+        faz: "5% sobre o PBT ou o PBTC e 12,5% sobre o peso por eixo. Valem só na pesagem em equipamento.",
+      },
+      {
+        termo: "Veículo de até 50 t",
+        faz: "É fiscalizado só no PBT ou PBTC. Se passar da tolerância, passa a ser fiscalizado também por eixo, e as multas se somam.",
+      },
+      {
+        termo: "Tolerância não é para carregar",
+        faz: "Quem carrega deve respeitar o limite do Contran, sem contar com os 5%.",
+      },
+      {
+        termo: "Multa do excesso",
+        faz: "A multa do PBT incide só sobre a parte que passou da tolerância.",
+      },
+      {
+        termo: "Transbordo",
+        faz: "O excesso acima da tolerância é transbordado, e o veículo só segue depois de resolver. Resolver não apaga a multa.",
+      },
+      {
+        termo: "Seguir sem transbordo",
+        faz: "Só se o excesso em cada eixo ou conjunto ficar abaixo de 12,5% do menor valor entre o limite do Contran e o do fabricante.",
+        pista: "Essa margem não se soma às tolerâncias da balança.",
+      },
+      {
+        termo: "Dispensa do transbordo",
+        faz: "A critério do agente: produtos perigosos, perecíveis, cargas vivas e passageiros. A multa continua.",
+      },
+      {
+        termo: "Peso pelo documento",
+        faz: "Pode-se fiscalizar pela nota fiscal, conhecimento ou manifesto, em qualquer tempo ou local, sem nenhuma tolerância.",
+      },
+      {
+        termo: "Balança prevalece",
+        faz: "A pesagem em equipamento aferido prevalece sobre o peso do documento.",
+      },
+      {
+        termo: "Embarcador",
+        faz: "É o remetente ou expedidor da carga, mesmo com frete a pagar. Responde se declarar peso menor que o real (CTB, art. 257, § 4º).",
+      },
+      {
+        termo: "Vários embarcadores",
+        faz: "Se a carga vem de mais de um embarcador e passa do PBT, responde o transportador (CTB, art. 257, § 5º).",
+      },
+      {
+        termo: "Art. 231, V",
+        faz: "Excesso de peso: média, multa acrescida a cada 200 kg ou fração, retenção e transbordo da carga excedente.",
+      },
+      {
+        parte: "12. Pegadinhas",
+        termo: "“Toda CTV precisa de AET”",
+        faz: "Errado: só as que passam dos limites. Até 4,70 m, dentro da largura e do comprimento, está dispensada.",
+      },
+      {
+        termo: "“4,95 m a critério da PRF”",
+        faz: "Errado: a critério dos órgãos executivos rodoviários.",
+      },
+      {
+        termo: "“3,00 m só na CTVP”",
+        faz: "Errado: vale para CTV e CTVP que levam ônibus, chassis de ônibus ou caminhões.",
+      },
+      {
+        termo: "“AET de 6 meses”",
+        faz: "Errado: a validade é de até 1 ano.",
+      },
+      {
+        termo: "“O condutor responde”",
+        faz: "Errado: responde o proprietário usuário da AET.",
+      },
+      {
+        termo: "“Toda cegonha só de dia”",
+        faz: "Errado: até 19,80 m não há restrição de horário.",
+      },
+      {
+        termo: "“Qualquer pista dupla à noite”",
+        faz: "Errado: precisa de separador físico e duas ou mais faixas no mesmo sentido.",
+      },
+      {
+        termo: "“Cinta de 30 tf”",
+        faz: "Errado: as cintas da CTVP têm ruptura de 20 tf.",
+      },
+      {
+        termo: "“Sider na CTV”",
+        faz: "Errado: o sider é exigido da CTVP.",
+      },
+      {
+        termo: "“CTV pode virar CTVP”",
+        faz: "Errado: a transformação é proibida.",
       },
     ],
     cuidado: "Passar de 19,80 m não proíbe viajar à noite: depende da pista e da carga.",
