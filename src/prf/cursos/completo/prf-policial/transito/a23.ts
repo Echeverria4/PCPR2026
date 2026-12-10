@@ -4,8 +4,42 @@ export const AULA: AulaEscrita = {
   aula: "transito-23",
   resumo: {
     ideia:
-      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo.",
+      "Duas normas fecham a matéria. A Resolução 911/2022 cuida do trânsito de veículos novos antes do registro, e a 926/2022 padroniza a autuação de infrações sem uso de veículo. A aula cobra também a formação de condutores (hoje na Resolução 1.020/2025, que revogou a 789/2020) e o uso do capacete (Resolução 940/2022). São 27 blocos: BLOCOS.",
     itens: [
+      {
+        parte: "1. Res. 911: o que ela cobre",
+        termo: "Objeto da 911",
+        faz: "Permite três coisas: o trânsito do veículo novo antes do registro e do licenciamento; o trânsito do usado incompleto antes da transferência; e a remonta de veículos novos (arts. 1º e 2º).",
+      },
+      {
+        termo: "Datas da 911",
+        faz: "É de 28/03/2022 e entrou em vigor em 1º/04/2022. Revogou as Resoluções 4/1998, 28/1998, 269/2008, 554/2015, 686/2017 e 698/2017.",
+      },
+      {
+        termo: "Veículo novo",
+        faz: "Automotor, elétrico, reboque ou semirreboque antes do registro e do licenciamento (art. 3º, I).",
+      },
+      {
+        termo: "Veículo acabado",
+        faz: "Sai da fábrica pronto para registro e licenciamento. Não precisa de complemento (art. 3º, II).",
+      },
+      {
+        termo: "Definição de inacabado",
+        faz: "Chassi ou plataforma de ônibus e micro-ônibus, ou chassi de caminhão, caminhonete e utilitário, com cabine completa, incompleta ou sem cabine, que ainda precisa de complemento antes do registro (art. 3º, III).",
+      },
+      {
+        termo: "Usado incompleto",
+        faz: "Já registrado e licenciado, mas no mesmo estado físico de um inacabado. Precisa de complemento para a transferência de propriedade (art. 3º, IV).",
+      },
+      {
+        termo: "Finalidade fechada",
+        faz: "É proibido o trânsito do veículo novo, antes do registro e do licenciamento, para qualquer finalidade fora das previstas na 911 (art. 12).",
+      },
+      {
+        parte: "2. Res. 911: rumo ao cliente final",
+        termo: "Documento a bordo",
+        faz: "O veículo novo, inclusive o inacabado, que vai ao cliente final porta o DANFe (documento auxiliar da nota fiscal eletrônica) ou o documento alfandegário, conforme o caso (art. 4º).",
+      },
       {
         termo: "Novo para cliente final",
         faz: "Porta DANFe ou documento alfandegário e vai só da origem ao órgão de trânsito do Município de destino.",
@@ -15,8 +49,71 @@ export const AULA: AulaEscrita = {
         faz: "15 dias consecutivos, ou 30 nos Estados da Região Norte, contados da saída que consta no DANFe.",
       },
       {
+        termo: "Marco do prazo",
+        faz: "A data de saída anotada no DANFe (em campo próprio ou carimbo) pelo fabricante, concessionário, revendedor, encarroçador, complementador final ou posto alfandegário (art. 4º, § 2º).",
+      },
+      {
+        termo: "Sem data de saída",
+        faz: "Se o documento fiscal não trouxer a data de saída, vale a data de emissão (art. 4º, § 7º).",
+      },
+      {
+        termo: "Compra por meio eletrônico",
+        faz: "Quando o comprador adquire direto por meio eletrônico, o prazo conta da efetiva entrega do veículo ao dono, anotada em campo próprio ou carimbo no documento fiscal (art. 4º, § 3º).",
+      },
+      {
+        termo: "Doado pelo poder público",
+        faz: "O Município de registro é o que consta no termo de doação. Uma cópia do termo acompanha o veículo no trajeto (art. 4º, § 4º).",
+      },
+      {
+        termo: "Consignado e frota própria",
+        faz: "Veículo consignado a concessionário para venda, ou comprado por entidade pública ou privada para placa particular ou oficial: só leva carga própria e pessoas com vínculo de emprego com o dono (art. 4º, § 6º).",
+      },
+      {
+        parte: "3. Res. 911: inacabado",
+        termo: "Percurso permitido",
+        faz: "O inacabado novo e o usado incompleto circulam só de dia, entre: pátio do fabricante, concessionário, revendedor, encarroçador, complementador final, posto alfandegário, cliente final ou local de embarque para um desses destinos (art. 2º, § 1º).",
+      },
+      {
         termo: "Inacabado",
         faz: "Só circula de dia, entre os pontos previstos, como fabricante, encarroçador e cliente final.",
+      },
+      {
+        termo: "Inacabado sem cabine",
+        faz: "Sem cabine ou com cabine incompleta, o condutor usa capacete de moto com viseira ou óculos de proteção (art. 8º, § 5º).",
+      },
+      {
+        termo: "Chuva, neblina e noite",
+        faz: "Nesse inacabado sem cabine, é vedado circular com chuva, neblina ou cerração, e também à noite (art. 8º, § 5º).",
+      },
+      {
+        termo: "Sem equipamento mínimo",
+        faz: "O inacabado que não tem os equipamentos obrigatórios do Anexo II, ou não cumpre a 911, só segue embarcado, como carga (art. 14).",
+      },
+      {
+        termo: "Equiparado a encarroçador",
+        faz: "A empresa que instala equipamentos para transformar veículos de emergência é tratada como indústria encarroçadora (art. 4º, § 5º).",
+      },
+      {
+        parte: "4. Res. 911: embarque e mesma rede",
+        termo: "Até o embarque",
+        faz: "O novo pode ir do pátio de origem até o local onde será embarcado como carga (por qualquer meio de transporte), e do local de descarga até concessionária, encarroçadora ou complementador final. Mesmo prazo de 15 ou 30 dias, com DANFe ou documento alfandegário (art. 5º).",
+      },
+      {
+        termo: "Empresas interligadas",
+        faz: "O novo pode ir de um estabelecimento a outro da mesma montadora, encarroçadora, concessionária ou empresa interligada, com DANFe ou documento alfandegário a bordo (art. 7º).",
+      },
+      {
+        termo: "Prazo entre estabelecimentos",
+        faz: "Também 15 dias consecutivos, ou 30 nos Estados da Região Norte, contados da saída anotada no documento (art. 7º, § 1º).",
+      },
+      {
+        termo: "Raio de 10 km",
+        faz: "Recém-produzido, com regime tributário especial e ainda sem nota de faturamento: só do pátio interno da montadora ao pátio externo (dela ou da transportadora), até 10 km. Vai sem documento fiscal, mas com a relação de produção que traz o número do chassi (art. 7º, § 2º).",
+      },
+      {
+        parte: "5. Res. 911: transporte pago",
+        termo: "Quem pode cobrar",
+        faz: "Só o veículo novo acabado pode levar passageiros ou carga de forma remunerada antes do primeiro registro (art. 6º).",
       },
       {
         termo: "ATV",
@@ -24,33 +121,667 @@ export const AULA: AulaEscrita = {
         pista: "Em veículo inacabado, o transporte remunerado é vedado.",
       },
       {
+        termo: "Quem pede a ATV",
+        faz: "O comprador final, no órgão executivo de trânsito estadual ou distrital de origem do veículo, com base no documento fiscal (art. 6º, I).",
+      },
+      {
+        termo: "Prazo da ATV",
+        faz: "15 dias consecutivos a partir da emissão. A prorrogação é por igual período, pelo mesmo órgão, só por motivo de força maior (art. 6º, I).",
+      },
+      {
+        termo: "Vias da ATV",
+        faz: "Duas vias: a 1ª fica no veículo e a 2ª no arquivo do órgão emissor. Pode ser física ou eletrônica (art. 6º, II).",
+      },
+      {
+        termo: "Trajeto da ATV",
+        faz: "Só entre o Município de aquisição e o Município de destino, onde o veículo será registrado (art. 6º, III).",
+      },
+      {
+        termo: "Autônomos e transportadoras",
+        faz: "Podem fazer os serviços pagos para os quais têm autorização, seguindo a lei própria, o poder concedente e as autoridades da via (art. 6º, § 1º).",
+      },
+      {
+        parte: "6. Res. 911: remonta",
+        termo: "O que é remonta",
+        faz: "Um veículo novo inacabado levado em cima de outro veículo novo inacabado, com ou sem cabine (art. 8º).",
+      },
+      {
         termo: "Remonta",
         faz: "Inacabado sobre inacabado. Conjunto de até 2,60 m de largura, 4,40 m de altura e 14,00 m de comprimento.",
+      },
+      {
+        termo: "Excesso traseiro",
+        faz: "No máximo 3,00 m, medidos da traseira original do veículo de cima até o fim do veículo de baixo (art. 8º, § 2º).",
+      },
+      {
+        termo: "Projeto de engenheiro",
+        faz: "A montagem segue as recomendações dos fabricantes e o projeto de um engenheiro mecânico. Ele responde, com a transportadora, pela estabilidade e pela segurança do conjunto (art. 8º, § 3º).",
+      },
+      {
+        termo: "Para-choque da remonta",
+        faz: "O veículo de baixo tem todos os equipamentos do Anexo II, inclusive para-choque traseiro feito para o conjunto: instalado no chassi do veículo de cima e ancorado no chassi do de baixo (art. 8º, § 4º).",
+      },
+      {
+        parte: "7. Res. 911: exportação e estepe",
+        termo: "Rumo à fronteira",
+        faz: "Caminhão, caminhão-trator, ônibus, micro-ônibus, plataformas e chassis desses veículos, reboque e semirreboque novos, para exportação, podem ir do fabricante, transformador ou encarroçador até a fronteira ou o local de embarque (art. 9º).",
       },
       {
         termo: "Exportação",
         faz: "Comunicação aos órgãos do trajeto com 5 dias úteis de antecedência, com DANFe ou fatura do fabricante a bordo.",
       },
       {
+        termo: "Medidas de segurança",
+        faz: "Os órgãos executivos e rodoviários do trajeto podem exigir medidas de segurança para essa circulação (art. 9º, § 2º).",
+      },
+      {
+        termo: "Prova da exportação",
+        faz: "DANFe ou fatura do fabricante, que identifica o veículo pelo número do chassi e/ou da carroceria (art. 10).",
+      },
+      {
+        termo: "Estepe dispensado",
+        faz: "Do fabricante até o Município de destino, podem rodar sem estepe, macaco e chave de roda: ônibus e micro-ônibus; caminhão de lixo ou de concreto; carro-forte; e veículo com pneu que roda sem ar ou com enchimento automático de emergência (art. 13).",
+      },
+      {
+        parte: "8. Res. 911: infrações",
+        termo: "Capacete na 911",
+        faz: "No inacabado sem cabine: sem capacete, viseira ou óculos ausentes ou ruins, capacete mal usado ou que não é de moto. Art. 169: leve, multa (art. 11, I).",
+      },
+      {
+        termo: "Noite na 911",
+        faz: "Inacabado ou remonta à noite. Art. 187, I: média, multa (art. 11, II).",
+      },
+      {
+        termo: "Prazo, nota e trajeto",
+        faz: "Fora do prazo para registro, sem nota fiscal, fora da finalidade ou do itinerário. Art. 230, V: gravíssima, multa e remoção do veículo (art. 11, III).",
+      },
+      {
+        termo: "Equipamento faltando",
+        faz: "Falta, inoperância ou ineficiência de equipamento obrigatório. Art. 230, IX: grave, multa e retenção para regularização (art. 11, IV).",
+      },
+      {
+        termo: "Equipamento fora do padrão",
+        faz: "Equipamento obrigatório em desacordo com o CTB ou o Contran. Art. 230, X: grave, multa e retenção para regularização (art. 11, V).",
+      },
+      {
+        termo: "Documento esquecido",
+        faz: "Sem um dos documentos de porte obrigatório da 911. Art. 232: leve, multa e retenção até apresentar o documento (art. 11, VI).",
+      },
+      {
         termo: "Enquadramento da 911",
         faz: "À noite: art. 187, I. Fora do prazo ou do itinerário: art. 230, V. Sem documento: art. 232. Sem capacete: art. 169.",
+      },
+      {
+        termo: "Outras infrações da 911",
+        faz: "A lista do art. 11 não impede aplicar outras penalidades do CTB (parágrafo único).",
+      },
+      {
+        parte: "9. Res. 926: alcance",
+        termo: "Objeto da 926",
+        faz: "Padroniza o AIT, a notificação da autuação (NA) e a notificação de penalidade (NP) nas infrações de pessoa física ou jurídica cometidas sem uso de veículo (art. 1º).",
       },
       {
         termo: "Resolução 926",
         faz: "Vale para infrações de pessoas físicas ou jurídicas sem uso de veículo, como as dos arts. 95, 243, 245 e 246.",
       },
       {
+        termo: "Lista completa da 926",
+        faz: "Arts. 93, 94, 95, 165-B (parágrafo único), 174, § 1º (primeira parte), 221 (parágrafo único), 243, 245, 246 e 330 (caput e § 5º) do CTB.",
+      },
+      {
+        termo: "Exemplos da lista",
+        faz: "Obra ou evento na via sem permissão (95). Quem promove competição na via sem permissão (174, § 1º). Quem fabrica placa não autorizada (221). Seguradora que não comunica perda total (243). Via usada como depósito (245). Obstáculo sem sinalização (246). Oficina ou desmanche sem livro de registro (330).",
+      },
+      {
+        termo: "Datas da 926",
+        faz: "É de 28/03/2022 e entrou em vigor em 1º/04/2022. Revogou a Resolução 390/2011.",
+      },
+      {
+        parte: "10. Res. 926: o AIT",
+        termo: "Como nasce o AIT",
+        faz: "É lavrado quando a autoridade ou o agente constata a infração, ou quando aparelho eletrônico, equipamento audiovisual ou outro meio tecnológico regulamentado pelo Contran a comprova (art. 2º).",
+      },
+      {
+        termo: "Três formas de lavrar",
+        faz: "Anotação em documento próprio; talão eletrônico; ou sistema eletrônico, quando a prova vem de equipamento com registro de imagem (art. 2º, § 1º).",
+      },
+      {
+        termo: "Talão eletrônico",
+        faz: "O AIT não precisa ser impresso para abrir o processo. Se for impresso, dispensa a assinatura da autoridade ou do agente (art. 2º, § 2º).",
+      },
+      {
+        termo: "Registro por imagem",
+        faz: "É referendado por autoridade ou agente, que fica identificado no AIT (art. 2º, § 3º).",
+      },
+      {
+        termo: "Infrator sempre identificado",
+        faz: "Como não há veículo nem dono de placa, o infrator é identificado no ato ou por diligência complementar (art. 2º, § 4º).",
+      },
+      {
+        termo: "Campos do AIT",
+        faz: "Tem, no mínimo, os blocos de campos definidos pelo órgão máximo executivo de trânsito da União, todos de preenchimento obrigatório (art. 3º).",
+      },
+      {
+        parte: "11. Res. 926: autuação e defesa",
+        termo: "Antes da NA",
+        faz: "A autoridade confere a regularidade e a consistência do AIT. Pode usar meios tecnológicos nessa conferência (art. 4º, § 2º).",
+      },
+      {
         termo: "Notificação da autuação",
         faz: "Sai em até 30 dias da constatação, com prazo de defesa não inferior a 30 dias.",
+      },
+      {
+        termo: "Conteúdo da NA",
+        faz: "Dados do AIT, data de emissão e data final para a defesa (art. 4º, I a III).",
+      },
+      {
+        termo: "Início do prazo de defesa",
+        faz: "Os no mínimo 30 dias contam da data da NA ou da publicação por edital (art. 4º, III).",
       },
       {
         termo: "AIT assinado",
         faz: "Vale como notificação da autuação, desde que traga o prazo de defesa.",
       },
       {
+        termo: "Defesa da autuação",
+        faz: "Feita pelo infrator identificado até a data que consta na NA. A autoridade aprecia, inclusive o mérito (arts. 4º, § 1º, e 6º).",
+      },
+      {
+        termo: "Defesa acolhida",
+        faz: "O AIT é cancelado, o registro é arquivado e o infrator é comunicado (art. 6º, § 1º).",
+      },
+      {
+        termo: "Sem defesa ou defesa negada",
+        faz: "A autoridade aplica a penalidade de multa (art. 6º, § 2º).",
+      },
+      {
+        parte: "12. Res. 926: multa, edital e recursos",
+        termo: "Conteúdo da NP",
+        faz: "Dados do AIT; data de emissão; aviso de que a defesa não foi acolhida; valor da multa e o desconto do art. 284 do CTB; data final do recurso, que é a mesma do pagamento; campo de autenticação eletrônica; e instruções de recurso (art. 7º).",
+      },
+      {
+        termo: "NP de advertência",
+        faz: "As regras da NP de multa valem, no que couber, para a advertência por escrito (art. 7º, parágrafo único).",
+      },
+      {
+        termo: "Notificação por edital",
+        faz: "Esgotadas as tentativas por correio ou pessoalmente, a notificação sai por edital em diário oficial (art. 8º).",
+      },
+      {
+        termo: "Edital da NA",
+        faz: "Cabeçalho com o órgão e o tipo de notificação; instruções e prazo da defesa; lista com nº do AIT, data, código da infração com desdobramento e CPF ou CNPJ do infrator (art. 8º, § 1º, I).",
+      },
+      {
+        termo: "Edital da NP",
+        faz: "O mesmo cabeçalho, com instruções e prazo de recurso e de pagamento. A lista traz também o valor da multa (art. 8º, § 1º, II).",
+      },
+      {
+        termo: "Edital no site",
+        faz: "O órgão pode, se quiser, pôr as publicações no próprio site. O edital vale para todos os efeitos, mas o órgão ainda informa quando pedido (art. 8º, §§ 2º e 3º).",
+      },
+      {
+        termo: "Recurso em 1ª instância",
+        faz: "Aplicada a multa, cabe recurso à JARI do órgão que aplicou a penalidade, na forma dos arts. 285 a 287 do CTB (art. 9º).",
+      },
+      {
+        termo: "Recurso em 2ª instância",
+        faz: "Contra a decisão da JARI, na forma dos arts. 288 e 289 do CTB (art. 10).",
+      },
+      {
+        termo: "Aviso das decisões",
+        faz: "O recorrente é informado das decisões. Se ganhar na JARI, é informado também se a autoridade recorrer (art. 11).",
+      },
+      {
+        parte: "13. Res. 926: prazos e falhas",
+        termo: "Prazos da 926",
+        faz: "A mesma regra de contagem vale para a defesa da autuação e para os recursos (art. 12).",
+      },
+      {
         termo: "Contagem",
         faz: "Dias consecutivos. Exclui o dia da notificação e inclui o do vencimento.",
         pista: "Sem expediente no último dia, o prazo vai ao primeiro dia útil.",
+      },
+      {
+        termo: "Prorrogação do prazo",
+        faz: "Vencimento em feriado, sábado, domingo, dia sem expediente ou com expediente encerrado mais cedo: o prazo vai ao primeiro dia útil (art. 12, parágrafo único).",
+      },
+      {
+        termo: "Expedição por correio",
+        faz: "Fica caracterizada quando o órgão entrega a notificação à empresa que fará o envio (art. 13, I).",
+      },
+      {
+        termo: "Expedição eletrônica",
+        faz: "Fica caracterizada no envio eletrônico da notificação pelo órgão (art. 13, II).",
+      },
+      {
+        termo: "Falha na notificação",
+        faz: "A autoridade pode refazer o ato, dentro dos prazos legais. Nesse caso, a multa aplicada não pode ser cobrada (art. 14).",
+      },
+      {
+        parte: "14. Res. 1.020: os documentos",
+        termo: "Norma atual da formação",
+        faz: "A Resolução 1.020, de 1º/12/2025, em vigor na publicação, revogou a 789/2020. Ela regula aprendizagem, habilitação, documentos e formação de condutores (arts. 1º, 140 e 142).",
+      },
+      {
+        termo: "Três documentos",
+        faz: "Permissão para Dirigir (PPD), Autorização para Conduzir Ciclomotor (ACC) e CNH (art. 4º).",
+      },
+      {
+        termo: "PPD",
+        faz: "Documento provisório de quem passou nos exames teórico e de direção. Vale 1 ano da expedição e traz a letra “P” no lado direito da frente (arts. 4º, §§ 1º e 5º, e 9º).",
+      },
+      {
+        termo: "ACC",
+        faz: "Documento definitivo para ciclomotor: até 50 cm³ a combustão, ou elétrico até 4 kW, com velocidade máxima de fábrica até 50 km/h (art. 4º, § 2º).",
+      },
+      {
+        termo: "Quem dirige ciclomotor",
+        faz: "Quem tem ACC ou categoria A (art. 5º, § 1º).",
+      },
+      {
+        termo: "Validade da CNH e da ACC",
+        faz: "Segue o prazo do exame de aptidão física e mental (art. 4º, § 6º).",
+      },
+      {
+        termo: "Prazos do exame médico",
+        faz: "A cada 10 anos abaixo de 50 anos de idade; a cada 5 anos de 50 a 69; a cada 3 anos a partir de 70 (art. 147, § 2º, do CTB).",
+      },
+      {
+        termo: "Vale como identidade",
+        faz: "Física ou digital, a habilitação tem fé pública e vale como identidade no país todo. Vencida, só perde o direito de dirigir: continua servindo para identificar (art. 8º).",
+      },
+      {
+        termo: "Prontuário",
+        faz: "Histórico completo do condutor no Renach. Fica ativo até o óbito, mesmo com documento vencido ou cancelado (art. 4º, § 4º).",
+      },
+      {
+        termo: "Registro nacional",
+        faz: "9 caracteres e 2 dígitos verificadores, único por toda a vida e ligado ao CPF. Nunca é reutilizado (art. 10, I, e § 1º).",
+      },
+      {
+        parte: "15. Res. 1.020: os processos",
+        termo: "Processos de habilitação",
+        faz: "Obtenção (1ª: ACC, A ou B); mudança de categoria (entre B, C, D e E); adição; renovação; atualização; transferência para outra Unidade da Federação; reabilitação (após cassação); 2ª via; e reconhecimento de habilitação estrangeira (art. 6º).",
+      },
+      {
+        termo: "Adição x mudança",
+        faz: "Adição: quem tem A ou ACC ganha B, ou quem tem B a E ganha A ou ACC. Mudança: troca entre B, C, D e E (art. 6º, II e III).",
+      },
+      {
+        termo: "Cancelamento",
+        faz: "A pedido do condutor (sem precisar de motivo), por irregularidade na expedição apurada em processo, ou por infração impeditiva cometida na PPD (art. 7º).",
+      },
+      {
+        termo: "Cancelado é inabilitado",
+        faz: "Enquanto durar o cancelamento, a pessoa não pode dirigir nenhuma categoria e é tratada como inabilitada (art. 7º, § 1º).",
+      },
+      {
+        termo: "Desfazer o cancelamento",
+        faz: "Quem cancelou a pedido pode voltar atrás, pelos mesmos passos da renovação (art. 7º, § 2º).",
+      },
+      {
+        termo: "Baixa definitiva",
+        faz: "Só com o óbito do condutor (art. 7º, § 3º).",
+      },
+      {
+        parte: "16. Res. 1.020: requisitos e etapas",
+        termo: "Requisitos",
+        faz: "Ser penalmente imputável, saber ler e escrever, ter documento de identidade e CPF (art. 17; art. 140 do CTB).",
+      },
+      {
+        termo: "Quando se conferem",
+        faz: "Na abertura do formulário Renach e na coleta biométrica, pelo órgão estadual ou distrital (art. 17, parágrafo único).",
+      },
+      {
+        termo: "As 10 etapas",
+        faz: "1) requerimento; 2) curso teórico; 3) formulário Renach e biometria; 4) avaliação psicológica; 5) exame de aptidão física e mental; 6) exame teórico; 7) aulas práticas; 8) exame de direção; 9) PPD; 10) CNH ou ACC (art. 12).",
+      },
+      {
+        termo: "Onde pedir",
+        faz: "No órgão máximo executivo de trânsito da União (só por canal digital) ou no órgão estadual ou distrital da residência. O canal escolhido vale até o fim do processo (art. 15).",
+      },
+      {
+        termo: "Processo sem prazo",
+        faz: "Fica aberto por tempo indeterminado. Só termina com: CNH ou ACC expedida, pedido do candidato, inaptidão permanente, sanção, falta de requisito ou óbito (art. 13).",
+      },
+      {
+        termo: "Trocar a categoria pedida",
+        faz: "Pode até a avaliação psicológica e o exame de aptidão. Depois, só pode desistir de uma, se pediu categorias juntas (art. 18, § 2º).",
+      },
+      {
+        termo: "Mudou de Unidade da Federação",
+        faz: "O processo vai junto pelo Renach, e as etapas já feitas são aproveitadas. As taxas seguem as regras de cada órgão (art. 14).",
+      },
+      {
+        termo: "Biometria",
+        faz: "Foto do rosto, assinatura e digitais, coletadas presencialmente. Servem para conferir a identidade nos exames teórico e prático (arts. 25 e 27).",
+      },
+      {
+        termo: "Tripulante de aeronave",
+        faz: "Com certificado médico aeronáutico válido ou cartão de saúde das Forças Armadas, fica dispensado do exame de aptidão e da avaliação psicológica (art. 30, parágrafo único).",
+      },
+      {
+        parte: "17. Res. 1.020: curso e exame teórico",
+        termo: "Onde fazer o curso teórico",
+        faz: "No órgão máximo executivo da União (EaD), em autoescola, entidade de EaD, escola pública de trânsito ou órgão do SNT. O candidato escolhe e pode combinar opções (art. 20).",
+      },
+      {
+        termo: "Sem carga mínima",
+        faz: "O curso teórico da 1ª habilitação não tem carga horária mínima fixa (art. 21).",
+      },
+      {
+        termo: "Conclusão do curso",
+        faz: "Por controle de interação com o conteúdo (EaD), avaliações de aprendizagem ou frequência, sozinhos ou combinados (art. 22).",
+      },
+      {
+        termo: "Certificado do curso",
+        faz: "Só prova a participação, não o domínio do conteúdo. O domínio é medido no exame teórico do órgão de trânsito (art. 23).",
+      },
+      {
+        termo: "Formato da prova teórica",
+        faz: "30 questões de múltipla escolha, com 4 alternativas e só 1 correta. Individual e sem consulta (arts. 31 e 33).",
+      },
+      {
+        termo: "Duração da prova",
+        faz: "No mínimo 1 hora. Dobra para candidato com dislexia, TDAH ou TEA (art. 33, § 2º).",
+      },
+      {
+        termo: "Nota da teórica",
+        faz: "No mínimo 20 acertos (art. 34).",
+      },
+      {
+        termo: "Reprovou na teórica",
+        faz: "Tentativas sem limite. A 2ª é feita sem taxa extra (art. 34, § 1º).",
+      },
+      {
+        termo: "Formas de aplicar",
+        faz: "Presencial, híbrida ou remota. A prova em papel só em caráter excepcional (art. 32).",
+      },
+      {
+        termo: "Banco de questões",
+        faz: "Banco nacional mantido pelo órgão máximo executivo da União e aberto ao público. A prova é sempre em português (art. 33, §§ 5º e 6º).",
+      },
+      {
+        parte: "18. Res. 1.020: licença e aulas práticas",
+        termo: "Licença de Aprendizagem",
+        faz: "Sai depois da aprovação na teórica, só em meio digital. Vale até o fim do processo, pode ser cassada e permite aulas práticas com instrutor (art. 35).",
+      },
+      {
+        termo: "Aulas práticas",
+        faz: "Obrigatórias para a CNH. Dispensadas só no processo da ACC (art. 35, § 4º).",
+      },
+      {
+        termo: "Carga prática",
+        faz: "Mínimo de 2 horas, contínuas ou em partes. Quem tira A e B juntas faz 2 horas para cada categoria (art. 38).",
+      },
+      {
+        termo: "Condições da aula",
+        faz: "Com a Licença de Aprendizagem, nos horários e locais do órgão de trânsito e sempre com instrutor autorizado. A licença é mostrada ao agente quando pedida (art. 37).",
+      },
+      {
+        termo: "Quem dá a aula",
+        faz: "Instrutor autônomo ou ligado a autoescola, escola pública de trânsito ou órgão do SNT (art. 36).",
+      },
+      {
+        termo: "Carro da aula",
+        faz: "Pode ser do instrutor ou do próprio candidato (art. 39). Não se exige adaptação no veículo (art. 127).",
+      },
+      {
+        termo: "Faixa AUTOESCOLA",
+        faz: "Veículo de aprendizagem: faixa amarela de 20 cm, à meia altura, com “AUTOESCOLA” em preto. Veículo usado de vez em quando: faixa branca removível de 20 cm, com a mesma inscrição (art. 128).",
+      },
+      {
+        parte: "19. Res. 1.020: exame de direção",
+        termo: "Quando fazer o exame",
+        faz: "CNH A ou B: depois de registradas as 2 horas de aula. ACC: logo depois de passar na teórica (art. 41).",
+      },
+      {
+        termo: "Trajeto do exame",
+        faz: "Definido pelo órgão de trânsito da residência. Os critérios técnicos ficam num manual nacional de exames de direção (art. 42).",
+      },
+      {
+        termo: "Comissão examinadora",
+        faz: "3 membros, e ao menos um com categoria igual ou superior à pretendida. Só ela avalia e decide (arts. 43, § 1º, e 45, § 2º).",
+      },
+      {
+        termo: "Preposto",
+        faz: "Acompanha o candidato: dá as instruções do trajeto, zela pela segurança e registra as ocorrências (art. 43).",
+      },
+      {
+        termo: "Pontuação",
+        faz: "Começa em zero e soma por infração: leve 1, média 2, grave 4, gravíssima 6 (art. 45).",
+      },
+      {
+        termo: "Aprovação na prática",
+        faz: "Nota não superior a 10 pontos (art. 47).",
+      },
+      {
+        termo: "Exame interrompido",
+        faz: "Por imperícia repetida que impede seguir com segurança, ou por instabilidade emocional evidente ou comportamento incompatível com o exame. Fica não concluído, sem nota (art. 46).",
+      },
+      {
+        termo: "Reprovou na prática",
+        faz: "Tentativas sem limite; a 2ª sem taxa extra. Pode tentar de novo no mesmo dia, se houver vaga (art. 47, §§ 2º e 3º).",
+      },
+      {
+        termo: "Carro do exame",
+        faz: "Do órgão ou do candidato, e pode ser até de terceiros (art. 44).",
+      },
+      {
+        termo: "Monitoramento do exame",
+        faz: "Pode haver monitoramento eletrônico. O candidato tem acesso aos dados gerados para contestar o resultado (art. 43, §§ 2º e 3º).",
+      },
+      {
+        termo: "Faltas antigas",
+        faz: "A lista de faltas eliminatórias, graves, médias e leves da 789 saiu. Hoje a nota é a soma dos pesos das infrações cometidas.",
+      },
+      {
+        parte: "20. Res. 1.020: PPD e CNH",
+        termo: "Expedição da PPD",
+        faz: "Automática após a aprovação no exame de direção. Daí em diante, dirige sem instrutor (art. 48).",
+      },
+      {
+        termo: "Durante a PPD",
+        faz: "Não pode cometer infração grave ou gravíssima nem ser reincidente em média (art. 49; art. 148, § 3º, do CTB).",
+      },
+      {
+        termo: "CNH automática",
+        faz: "Depois de 1 ano de PPD, a CNH ou a ACC sai sozinha, sem pedido (art. 50).",
+      },
+      {
+        termo: "Infração na PPD",
+        faz: "Não trava a CNH enquanto não houver decisão definitiva. Confirmada a infração, a CNH é cancelada de ofício e o processo recomeça do zero (art. 51).",
+      },
+      {
+        parte: "21. Res. 1.020: mudança e adição",
+        termo: "Etapas da mudança",
+        faz: "Exame toxicológico, exame de aptidão, curso prático especializado (mínimo de 10 horas), exame de direção e CNH (arts. 52 e 57).",
+      },
+      {
+        termo: "Para a categoria C",
+        faz: "1 ano na B e no máximo 1 gravíssima nos últimos 12 meses (art. 53, I).",
+      },
+      {
+        termo: "Para as categorias D e E",
+        faz: "Maior de 21 anos e no máximo 1 gravíssima em 12 meses. D: 2 anos na B ou 1 na C. E: 1 ano na C (art. 53, II).",
+      },
+      {
+        termo: "Rebaixar a categoria",
+        faz: "De E, D ou C para uma menor: dispensa exame de aptidão, curso e exame de direção. Para a B, dispensa também o toxicológico (art. 54).",
+      },
+      {
+        termo: "Etapas da adição",
+        faz: "Exame de aptidão, aulas práticas (mínimo de 2 horas), exame de direção e documento (arts. 62 e 64).",
+      },
+      {
+        termo: "Adição durante a PPD",
+        faz: "Aprovado ainda na PPD, recebe nova PPD com a mesma validade da anterior (art. 65, § 3º).",
+      },
+      {
+        termo: "Toxicológico dispensado",
+        faz: "Condutor C, D ou E que só acrescenta A ou ACC não faz novo toxicológico (art. 52, § 2º).",
+      },
+      {
+        parte: "22. Res. 1.020: cursos e casos especiais",
+        termo: "Cursos especializados",
+        faz: "Transporte coletivo, escolar, produto perigoso, emergência (inclusive ambulância), carga indivisível, mototáxi e motofrete ou serviço comunitário de rua com moto (art. 67).",
+      },
+      {
+        termo: "Etapas do especializado",
+        faz: "Exame de aptidão, curso teórico e exame teórico. Não sai CNH nova: vale o registro no Renach, que prevalece sobre o campo de observações (arts. 68 e 74).",
+      },
+      {
+        termo: "Ambulância",
+        faz: "O curso vale 5 anos da aprovação. Depois, curso de atualização, sem novos exames (art. 75; art. 145-A do CTB).",
+      },
+      {
+        termo: "Quando há reciclagem",
+        faz: "Suspensão do direito de dirigir; sinistro grave para o qual contribuiu; condenação por delito de trânsito; risco à segurança, a qualquer tempo; e a preventiva do art. 261, § 5º, do CTB (art. 87).",
+      },
+      {
+        termo: "Etapas da reciclagem",
+        faz: "Curso (presencial ou EaD ao vivo) e exame teórico. Nos casos de sinistro, condenação ou risco, também avaliação psicológica (arts. 88 e 89).",
+      },
+      {
+        termo: "Fim da suspensão",
+        faz: "Aprovado na prova e cumprido o prazo da suspensão, os pontos são eliminados e a CNH recolhida é devolvida (art. 91, § 2º).",
+      },
+      {
+        termo: "Militares e policiais",
+        faz: "Podem fazer toda a formação na própria corporação, com autorização prévia do órgão máximo executivo da União (arts. 76 e 77).",
+      },
+      {
+        termo: "Habilitado no exterior",
+        faz: "Dirige até 180 dias da entrada, com habilitação válida, se houver acordo ou reciprocidade. Depois, faz exame de aptidão e avaliação psicológica para obter a CNH (art. 102).",
+      },
+      {
+        termo: "Candidato surdo",
+        faz: "Tem intérprete de Libras sem custo na coleta biométrica e acompanhamento nas aulas teóricas e práticas (art. 86).",
+      },
+      {
+        parte: "23. Res. 1.020: instrutor e punições",
+        termo: "Deveres do instrutor",
+        faz: "Só dar aula prática a aluno com Licença de Aprendizagem (senão, infração do art. 163 do CTB). Portar a CNH, a credencial, a licença do aluno e o CRLV (art. 112, XI e XII).",
+      },
+      {
+        termo: "Aula sem distração",
+        faz: "Nada de conversa fora da aula nem mais de 1 acompanhante (art. 112, VIII e IX). Celular alheio à aula e divulgar dados ou imagens sem autorização do aluno são vedados (art. 113).",
+      },
+      {
+        termo: "Vedado ao examinador",
+        faz: "Avaliar com privilégio ou discriminação, intimidar ou pressionar o candidato e pedir manobra fora do manual de exames (art. 116).",
+      },
+      {
+        termo: "Punições do candidato",
+        faz: "Eliminação imediata: tentativa de fraude, desrespeito ou desacato. Suspensão de novo exame por até 6 meses: fraude comprovada, álcool ou droga, violência moral. Cancelamento do processo: reincidência, fraude grave ou violência física, salvo legítima defesa (art. 130).",
+      },
+      {
+        termo: "Ordem dos exames",
+        faz: "Os exames teóricos e de direção seguem a ordem cronológica do agendamento. O órgão estadual ou distrital não pode criar critérios extras (art. 108, §§ 5º e 6º).",
+      },
+      {
+        parte: "24. Res. 940: quem usa e como",
+        termo: "Alcance da 940",
+        faz: "Condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados. Não vale para triciclo e quadriciclo com cabine fechada (art. 1º).",
+      },
+      {
+        termo: "Capacete afixado",
+        faz: "Capacete de moto preso à cabeça pela cinta jugular e pelo engate, por baixo do maxilar inferior (art. 2º).",
+      },
+      {
+        termo: "Certificação",
+        faz: "O capacete tem certificação de organismo acreditado pelo Inmetro (art. 2º, § 1º).",
+      },
+      {
+        termo: "Numeração acima de 64",
+        faz: "Comprado no exterior por pessoa física, fica dispensado da certificação obrigatória (art. 2º, § 2º).",
+      },
+      {
+        termo: "Datas da 940",
+        faz: "É de 28/03/2022 e entrou em vigor em 1º/04/2022. Revogou as Resoluções 453/2013, 680/2017 e 846/2021.",
+      },
+      {
+        parte: "25. Res. 940: fiscalização e viseira",
+        termo: "O que o agente olha",
+        faz: "Certificação do Inmetro; se está bem preso; refletivos nas laterais e na traseira; selo do Inmetro ou etiqueta interna; e o estado geral, atrás de avarias (art. 3º).",
+      },
+      {
+        termo: "Desde agosto de 2007",
+        faz: "Refletivo e selo só se exigem de capacete fabricado a partir de 1º/08/2007 (art. 3º, parágrafo único).",
+      },
+      {
+        termo: "Viseira ou óculos",
+        faz: "Condutor e passageiro usam capacete com viseira ou, sem ela, óculos de proteção, em boas condições (art. 4º).",
+      },
+      {
+        termo: "Óculos de proteção",
+        faz: "São os que deixam usar junto óculos de grau ou de sol. Óculos de sol, de grau ou de segurança do trabalho, sozinhos, não valem (art. 4º, §§ 1º e 2º).",
+      },
+      {
+        termo: "Posição da viseira",
+        faz: "Abaixada, protegendo os olhos. Só pode ser levantada com o veículo parado na via. Em capacete com queixeira, cabe uma pequena abertura para o ar (art. 4º, § 3º, I e II).",
+      },
+      {
+        termo: "Capacete modular",
+        faz: "A queixeira fica totalmente abaixada e travada. No escamoteável, travada na frente ou atrás (art. 4º, § 3º, III e IV).",
+      },
+      {
+        termo: "Viseira à noite",
+        faz: "Obrigatoriamente no padrão cristal (art. 4º, § 4º).",
+      },
+      {
+        termo: "Película",
+        faz: "Proibida na viseira e nos óculos de proteção (art. 4º, § 5º).",
+      },
+      {
+        parte: "26. Res. 940: infrações",
+        termo: "Capacete mal afixado",
+        faz: "Cinta jugular solta, tamanho inadequado ou queixeira não abaixada ou não travada. Art. 169: leve, multa (art. 5º, I).",
+      },
+      {
+        termo: "Fora da especificação",
+        faz: "Capacete fora das especificações do art. 2º e do Anexo. Art. 230, X: grave, multa e retenção (art. 5º, II).",
+      },
+      {
+        termo: "Sem capacete",
+        faz: "Sem capacete de moto, capacete não encaixado na cabeça ou capacete indevido. Art. 244, I ou II: gravíssima, multa e suspensão do direito de dirigir (art. 5º, III).",
+      },
+      {
+        termo: "Sem viseira",
+        faz: "Sem viseira ou óculos de proteção, ou com eles em desacordo. Art. 244, X ou XI: média, multa e retenção até regularizar (art. 5º, IV).",
+      },
+      {
+        parte: "27. Pegadinhas",
+        termo: "Acabado x inacabado à noite",
+        faz: "O inacabado e a remonta não circulam à noite. O novo acabado com DANFe não tem essa trava.",
+      },
+      {
+        termo: "Dias consecutivos x úteis",
+        faz: "Os 15 ou 30 dias da 911 são consecutivos. Dias úteis só aparecem na exportação: 5 dias úteis de antecedência na comunicação.",
+      },
+      {
+        termo: "Pago só no acabado",
+        faz: "A ATV serve só ao novo acabado. No inacabado, o transporte remunerado é sempre vedado.",
+      },
+      {
+        termo: "Os dois prazos de 30 dias",
+        faz: "A NA sai em até 30 dias da constatação. A defesa tem no mínimo 30 dias. Não troque um pelo outro.",
+      },
+      {
+        termo: "Teórica x prática",
+        faz: "Teórica: mínimo de 20 acertos em 30. Prática: até 10 pontos. Nas duas, a 2ª tentativa é sem taxa extra.",
+      },
+      {
+        termo: "Curso teórico x aulas práticas",
+        faz: "O curso teórico não tem carga mínima. As aulas práticas têm mínimo de 2 horas, e o curso da mudança de categoria, 10 horas.",
+      },
+      {
+        termo: "ACC sem aula prática",
+        faz: "Na ACC, as aulas práticas são dispensadas, mas o exame de direção continua.",
+      },
+      {
+        termo: "Capacete: leve ou gravíssima",
+        faz: "Capacete mal preso: art. 169, leve. Sem capacete: art. 244, gravíssima. Sem viseira: art. 244, média.",
       },
     ],
     cuidado: "O PDF desta aula ainda traz a Resolução 789/2020, revogada pela 1.020/2025. Por isso ela ficou fora do resumo e das questões.",
