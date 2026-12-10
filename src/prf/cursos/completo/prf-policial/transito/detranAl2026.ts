@@ -7,6 +7,7 @@
 // Fora daqui (de 80 itens únicos de trânsito):
 // - anulados pela banca: 5 itens;
 // - cobram a Res. 623/2016, revogada pela Res. 1.025/2026: 2 itens;
+// - cobram a Res. 941/2022, revogada pela Res. 1.032/2026 (vistoria de identificação): 3 itens;
 // - cobram a Res. 809/2020, revogada pela Res. 1.027/2026 (a ATPV-e só vale como comunicação de venda
 //   depois das duas assinaturas): 1 item;
 // - repetem outro item com outra redação: 4 itens;
@@ -1854,109 +1855,6 @@ export const QUESTOES_DETRAN_AL_2026: QuestaoCurso[] = [
       "gabaritoStatus": "definitivo",
       "compatibilidade": "B",
       "motivoCompat": "Cobra a Resolução Contran 882/2021, em vigor. O edital novo da PRF ainda não saiu, e a lista de resoluções cobradas pode mudar.",
-      "adaptada": false,
-      "selo": "Concurso DETRAN-AL 2026 (Cebraspe)"
-    }
-  },
-  {
-    "id": "pol-detranal26-c8-i73",
-    "materia": "transito",
-    "aula": "transito-21",
-    "topico": "Vistoria",
-    "subassunto": "Quem faz a vistoria de identificação (Res. 941/2022, art. 2º)",
-    "dificuldade": 3,
-    "raciocinio": "Responsável × executor",
-    "enunciado": "Considerando a Resolução CONTRAN n.º 941/2022, que estabelece procedimentos para o exercício da atividade de vistoria de identificação veicular, julgue o item subsequente.\n\nA vistoria de identificação veicular pode ser realizada diretamente pelos órgãos executivos de trânsito dos estados e do Distrito Federal ou por pessoa jurídica de direito público ou privado devidamente habilitada.",
-    "alternativas": [
-      "Certo",
-      "Errado"
-    ],
-    "correta": 0,
-    "ordemFixa": true,
-    "explicacao": "O art. 2º da Resolução Contran 941/2022 diz que a vistoria de identificação veicular, na transferência de propriedade ou de domicílio intermunicipal ou interestadual, é de responsabilidade dos órgãos e entidades executivos de trânsito dos estados ou do DF e pode ser realizada por pessoa jurídica de direito público ou privado previamente habilitada. O item está de acordo com a regra.",
-    "conhecimento": "Vistoria de identificação: responsabilidade do Detran; execução por ele ou por empresa previamente habilitada.",
-    "origem": "prova",
-    "fonte": "Cebraspe — 2026 — DETRAN-AL — Assistente de Trânsito – qualquer formação superior — prova de 20/09/2026, item 73",
-    "prova": {
-      "prova": "DETRAN-AL 2026",
-      "banca": "Cebraspe",
-      "aplicadaEm": "20/09/2026",
-      "caderno": "Cargo 8 – Assistente de Trânsito – qualquer formação superior",
-      "numero": 73,
-      "equivalentes": [],
-      "gabaritoOficial": "C",
-      "gabaritoStatus": "definitivo",
-      "compatibilidade": "B",
-      "motivoCompat": "Cobra a Resolução Contran 941/2022, em vigor. O edital novo da PRF ainda não saiu, e a lista de resoluções cobradas pode mudar.",
-      "adaptada": false,
-      "selo": "Concurso DETRAN-AL 2026 (Cebraspe)"
-    }
-  },
-  {
-    "id": "pol-detranal26-c8-i74",
-    "materia": "transito",
-    "aula": "transito-21",
-    "topico": "Vistoria",
-    "subassunto": "Objetivos da vistoria (Res. 941/2022, art. 2º, § 2º)",
-    "dificuldade": 3,
-    "raciocinio": "Lista de objetivos",
-    "enunciado": "Considerando a Resolução CONTRAN n.º 941/2022, que estabelece procedimentos para o exercício da atividade de vistoria de identificação veicular, julgue o item subsequente.\n\nEntre os objetivos da vistoria de identificação veicular inclui-se verificar a autenticidade da identificação do veículo e de sua documentação, a legitimidade da propriedade e a existência e funcionalidade dos equipamentos obrigatórios.",
-    "alternativas": [
-      "Certo",
-      "Errado"
-    ],
-    "correta": 0,
-    "ordemFixa": true,
-    "explicacao": "O art. 2º, § 2º, da Resolução Contran 941/2022 lista os objetivos da vistoria de identificação veicular: verificar a autenticidade da identificação do veículo e da sua documentação (I), a legitimidade da propriedade (II), se os veículos dispõem dos equipamentos obrigatórios e se estes estão funcionais (III) e se as características originais do veículo e dos seus agregados foram modificadas e, se houve alteração, se ela foi autorizada, regularizada e consta do prontuário (IV). O item cita três desses objetivos.",
-    "conhecimento": "Vistoria: identificação e documentos, propriedade, equipamentos obrigatórios e características originais.",
-    "origem": "prova",
-    "fonte": "Cebraspe — 2026 — DETRAN-AL — Assistente de Trânsito – qualquer formação superior — prova de 20/09/2026, item 74",
-    "prova": {
-      "prova": "DETRAN-AL 2026",
-      "banca": "Cebraspe",
-      "aplicadaEm": "20/09/2026",
-      "caderno": "Cargo 8 – Assistente de Trânsito – qualquer formação superior",
-      "numero": 74,
-      "equivalentes": [],
-      "gabaritoOficial": "C",
-      "gabaritoStatus": "definitivo",
-      "compatibilidade": "B",
-      "motivoCompat": "Cobra a Resolução Contran 941/2022, em vigor. O edital novo da PRF ainda não saiu, e a lista de resoluções cobradas pode mudar.",
-      "adaptada": false,
-      "selo": "Concurso DETRAN-AL 2026 (Cebraspe)"
-    }
-  },
-  {
-    "id": "pol-detranal26-c8-i75",
-    "materia": "transito",
-    "aula": "transito-21",
-    "topico": "Vistoria",
-    "subassunto": "Laudo só eletrônico (Res. 941/2022, art. 2º, § 1º)",
-    "dificuldade": 3,
-    "raciocinio": "\"Facultada\" contraria \"exclusivamente\"",
-    "enunciado": "Considerando a Resolução CONTRAN n.º 941/2022, que estabelece procedimentos para o exercício da atividade de vistoria de identificação veicular, julgue o item subsequente.\n\nÉ facultada a emissão do laudo único de vistoria de identificação veicular em meio físico ou eletrônico, cabendo ao órgão de trânsito definir a modalidade utilizada.",
-    "alternativas": [
-      "Certo",
-      "Errado"
-    ],
-    "correta": 1,
-    "ordemFixa": true,
-    "explicacao": "O art. 2º, § 1º, da Resolução Contran 941/2022 diz que a emissão do laudo único de vistoria de identificação veicular deve ser feita exclusivamente por meio eletrônico, e o laudo só tem validade no SNT se registrado no Sistema de Certificação de Segurança Veicular e Vistorias (SISCSV), mantido pelo órgão máximo executivo de trânsito da União. Não há opção pelo meio físico.",
-    "pegadinha": "Dar ao órgão de trânsito a escolha da modalidade parece razoável, mas a resolução já escolheu: só eletrônico.",
-    "conhecimento": "Laudo único de vistoria: só eletrônico e registrado no SISCSV.",
-    "origem": "prova",
-    "fonte": "Cebraspe — 2026 — DETRAN-AL — Assistente de Trânsito – qualquer formação superior — prova de 20/09/2026, item 75",
-    "prova": {
-      "prova": "DETRAN-AL 2026",
-      "banca": "Cebraspe",
-      "aplicadaEm": "20/09/2026",
-      "caderno": "Cargo 8 – Assistente de Trânsito – qualquer formação superior",
-      "numero": 75,
-      "equivalentes": [],
-      "gabaritoOficial": "E",
-      "gabaritoStatus": "definitivo",
-      "compatibilidade": "B",
-      "motivoCompat": "Cobra a Resolução Contran 941/2022, em vigor. O edital novo da PRF ainda não saiu, e a lista de resoluções cobradas pode mudar.",
       "adaptada": false,
       "selo": "Concurso DETRAN-AL 2026 (Cebraspe)"
     }

@@ -62,8 +62,9 @@ export const AULA: AulaEscrita = {
         pista: "Pegadinhas: “Ministério das Relações Internacionais” não existe; “Certificado de Regularidade” não é o documento pedido.",
       },
       {
-        termo: "CRV digital (Resolução 809/20)",
-        faz: "Norma do Contran já permite o CRV e o comprovante de transferência digitais, que podem ser impressos em folha comum.",
+        termo: "CRV digital (Resolução 1.027/2026)",
+        faz: "Hoje o novo CRV sai só em meio digital, pelo CRLV-e, e a transferência também é digital. A Res. 1.027/2026 revogou a 809/20.",
+        pista: "Material antigo ainda cita a Res. 809/20: ela foi revogada.",
       },
       {
         parte: "3. Novo CRV: quando e em quanto tempo (art. 123)",

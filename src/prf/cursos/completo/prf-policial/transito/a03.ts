@@ -783,8 +783,8 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Articulados",
-        faz: "Ônibus articulado: 19,80 m. Caminhão-trator com semirreboque: 18,60 m. Caminhão ou ônibus com reboque: 19,80 m. Mais de duas unidades: 19,80 m.",
-        pista: "18,60 m só para cavalo + semirreboque; os outros articulados vão a 19,80 m.",
+        faz: "Ônibus articulado: 19,80 m. Caminhão-trator com semirreboque: 19,30 m (Deliberação 270/2023; antes eram 18,60 m). Caminhão ou ônibus com reboque: 19,80 m. Mais de duas unidades: 19,80 m.",
+        pista: "19,30 m só para cavalo + semirreboque; os outros articulados vão a 19,80 m. Material antigo ainda traz 18,60 m.",
       },
       {
         termo: "Comprimento total",
@@ -1241,7 +1241,7 @@ export const AULA: AulaEscrita = {
       {
         parte: "43. Condutor estrangeiro",
         termo: "Prazo de 180 dias",
-        faz: "Habilitado no exterior e penalmente imputável pode dirigir no país por até 180 dias, contados da entrada, se houver convenção ou reciprocidade e a habilitação estiver válida (Res. 933/22).",
+        faz: "Habilitado no exterior e penalmente imputável pode dirigir no país por até 180 dias, contados da entrada, se houver convenção ou reciprocidade e a habilitação estiver válida. Hoje a regra está na Res. 1.020/2025 (art. 102), que revogou a 933/22.",
       },
       {
         termo: "Lista de países",

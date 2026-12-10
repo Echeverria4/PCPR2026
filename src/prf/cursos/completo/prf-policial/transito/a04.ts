@@ -1092,7 +1092,28 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Vistoria pelo Detran",
-        faz: "O Detran pode vistoriar diretamente, com servidores designados (Res. 941/22, que revogou a 466).",
+        faz: "O Detran pode vistoriar diretamente ou por empresas que ele credencia. Hoje vale a Res. 1.032/2026, que revogou a 941/22 e a 977/22 (a 941 já tinha revogado a 466).",
+      },
+      {
+        termo: "Vistoria de identificação (Res. 1.032/26)",
+        faz: "Confere se o veículo é mesmo o que está no Renavam e no CRLV-e: chassi, motor e demais sinais de identificação. Também confere os equipamentos obrigatórios.",
+        pista: "Não é a inspeção de segurança da ITL, que gera o CSV (art. 2º, § 4º).",
+      },
+      {
+        termo: "Quando a vistoria é obrigatória",
+        faz: "Transferência de propriedade (novo CRV), remarcação ou regravação de chassi ou motor, troca de motor, mudança de característica sem CSV e correção de dados de identificação no Renavam (art. 2º, § 1º).",
+      },
+      {
+        termo: "SISV e laudo",
+        faz: "Toda vistoria é registrada no SISV, sistema nacional da Senatran, que gera o laudo só em meio eletrônico, em modelo único. O laudo aprovado vale 30 dias; para veículo de seguradora, de banco que o retomou ou destinado a leilão, 180 dias (art. 36).",
+      },
+      {
+        termo: "Vistoria física e eletrônica",
+        faz: "A física é feita pelo vistoriador, no local do órgão ou da empresa ou de forma móvel. A eletrônica lê os módulos do veículo pela tomada de diagnóstico e só complementa a física, nunca a substitui (art. 13, § 4º).",
+      },
+      {
+        termo: "Fora da Res. 1.032",
+        faz: "Vistoria cautelar ou avaliação feita só no interesse de particulares, sem efeito perante os órgãos de trânsito (art. 1º, §§ 1º e 2º).",
       },
       {
         termo: "Remoção e pátio",
@@ -1171,7 +1192,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "Cassação da CNH não aparece nas competências da PRF no art. 20.",
+      "Cassação da CNH não aparece nas competências da PRF no art. 20. A vistoria de identificação segue a Res. 1.032/2026, que revogou a 941/22 e a 977/22.",
   },
   questoes: [
     {
