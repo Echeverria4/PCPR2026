@@ -16,5 +16,6 @@ import { AULA as a14 } from "./a14";
 import { AULA as a15 } from "./a15";
 import { AULA as a16 } from "./a16";
 import { AULA as a17 } from "./a17";
+import { AULA as a18 } from "./a18";
 
-export const AULAS_INFO: AulaEscrita[] = [a01, a02, a03, a04, a05, a06, a07, a08, a09, a10, a11, a12, a13, a14, a15, a16, a17];
+export const AULAS_INFO: AulaEscrita[] = [a01, a02, a03, a04, a05, a06, a07, a08, a09, a10, a11, a12, a13, a14, a15, a16, a17, a18];
