@@ -1202,5 +1202,965 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Junta três categorias parecidas (forma de Estado, forma de governo e regime de governo) para testar se o candidato troca alguma definição entre elas.",
   "conhecimento": "Estado federativo implica autonomia dos entes; governo republicano implica eletividade e temporariedade; regime democrático implica soberania popular, participação e transparência.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-01",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Função do Direito Penal",
+  "subassunto": "Funcionalismo teleológico (moderado) e funcionalismo sistêmico (radical)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir qual vertente do funcionalismo foca na proteção de bens jurídicos (teleológica/moderada) e qual foca na vigência da norma e do sistema (sistêmica/radical).",
+  "enunciado": "Na doutrina penal funcionalista, a vertente sistêmica ou radical sustenta que a finalidade precípua do Direito Penal consiste na tutela de bens jurídicos essenciais à convivência humana, restringindo a intervenção estatal às ofensas relevantes, ao passo que a vertente teleológica ou moderada orienta o ramo penal à preservação da vigência da norma e da estabilidade do próprio sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação inverte os dois modelos de funcionalismo. No funcionalismo teleológico ou moderado, o objetivo central do Direito Penal é proteger bens jurídicos indispensáveis à vida em sociedade, filtrando lesões insignificantes por meio de política criminal. Já no funcionalismo sistêmico ou radical, a função principal é resguardar a força da norma e a própria estabilidade do sistema, porque, quando o Direito Penal atua no caso concreto, o bem jurídico já foi violado.",
+  "pegadinha": "Trocar o objetivo do funcionalismo moderado (bens jurídicos) pelo do funcionalismo radical (império da norma e do sistema).",
+  "conhecimento": "O funcionalismo teleológico (moderado) tutela bens jurídicos essenciais, enquanto o funcionalismo sistêmico (radical) protege o império da norma e o próprio sistema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-02",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Características do Direito Penal",
+  "subassunto": "Caráter sancionador, constitutivo, fragmentário e subsidiário",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o Direito Penal é predominantemente sancionador e apenas excepcionalmente constitutivo, além de fragmentário e subsidiário.",
+  "enunciado": "Embora o Direito Penal possua caráter predominantemente sancionador, por acrescentar sanção penal a bens jurídicos já disciplinados por outros ramos do ordenamento, assume feição excepcionalmente constitutiva quando tutela interesses não regulamentados em outras searas jurídicas, atuando de modo fragmentário e subsidiário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o Direito Penal é sancionador porque não cria os bens jurídicos, mas reforça com pena a proteção de valores já tratados em outras áreas, como o patrimônio e a vida. Excepcionalmente, porém, ele atua de forma constitutiva quando protege deveres que outros ramos não regulam diretamente, como ocorre na omissão de socorro. Além disso, é fragmentário por selecionar apenas os bens mais relevantes e subsidiário por só intervir quando os demais ramos do Direito não bastam.",
+  "pegadinha": "Achar que o Direito Penal é exclusivamente sancionador e nunca pode ter caráter constitutivo.",
+  "conhecimento": "O Direito Penal é predominantemente sancionador e excepcionalmente constitutivo, além de ser fragmentário e subsidiário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-03",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Direito Penal Objetivo e Subjetivo",
+  "subassunto": "Limites ao jus puniendi e exceção à titularidade estatal exclusiva (art. 57 da Lei nº 6.001/1973)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que o Direito Penal objetivo cria e limita o poder punitivo estatal (temporal, espacial e modal) e que o art. 57 da Lei nº 6.001/1973 prevê exceção para grupos tribais com vedação a penas cruéis, infamantes e de morte.",
+  "enunciado": "As normas do Direito Penal objetivo não apenas instituem o direito estatal de punir, mas também lhe impõem limites de ordem temporal, espacial e modal; ademais, malgrado a regra da titularidade exclusiva do Estado sobre o poder punitivo, a legislação admite a aplicação de sanções penais ou disciplinares por grupos tribais contra seus próprios membros, vedados o caráter cruel ou infamante e, em qualquer caso, a pena de morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Direito Penal objetivo (conjunto de normas) fundamenta o poder de punir do Estado e, ao mesmo tempo, protege o cidadão contra abusos por meio de limites temporais (como a prescrição do art. 107 do CP), espaciais (território nacional, em regra) e modais (direitos fundamentais e dignidade humana). Embora o poder de punir pertença em regra exclusivamente ao Estado, o art. 57 da Lei nº 6.001/1973 tolera que grupos tribais apliquem sanções penais ou disciplinares a seus membros, conforme suas instituições próprias, desde que não sejam cruéis nem infamantes, proibida em qualquer hipótese a pena de morte.",
+  "pegadinha": "Acreditar que o monopólio estatal do direito de punir é absoluto e não comporta a exceção expressa do art. 57 da Lei nº 6.001/1973.",
+  "conhecimento": "O Direito Penal objetivo limita o jus puniendi (temporal, espacial e modalmente) e o art. 57 da Lei nº 6.001/1973 prevê exceção doutrinária ao monopólio estatal de punir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crime e Contravenção Penal",
+  "subassunto": "Distinção legal, Direito Penal especial, limites e inaplicabilidade da extraterritorialidade",
+  "dificuldade": 5,
+  "raciocinio": "Checar o art. 1º da LICP e os arts. 2º, 10 e 17 da Lei das Contravenções Penais, especialmente se cabe extraterritorialidade em contravenção.",
+  "enunciado": "Nos termos do Decreto-Lei nº 3.914/1941 e do Decreto-Lei nº 3.688/1941, este último integrante do Direito Penal especial, configura contravenção penal a infração a que a lei comina, isoladamente, pena de prisão simples ou de multa, ou ambas alternativa ou cumulativamente, sujeita à ação penal pública incondicionada e ao limite máximo de cinco anos para a prisão simples, admitindo-se, contudo, a extraterritorialidade da lei penal nacional quando praticada no exterior contra interesse da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parte inicial reproduz fielmente a distinção do art. 1º do Decreto-Lei nº 3.914/1941, o enquadramento da Lei das Contravenções Penais na legislação penal especial, a ação penal pública incondicionada (art. 17 do Decreto-Lei nº 3.688/1941) e o teto de cinco anos para a prisão simples (art. 10 do mesmo decreto-lei). Todavia, o art. 2º do Decreto-Lei nº 3.688/1941 estabelece que a lei penal nacional só se aplica à contravenção praticada no território nacional. Portanto, não existe extraterritorialidade para contravenções penais, diferentemente do que ocorre com os crimes no art. 7º do Código Penal.",
+  "pegadinha": "Estender a regra da extraterritorialidade dos crimes contra a União (art. 7º do CP) para as contravenções penais, violando o art. 2º da LCP.",
+  "conhecimento": "A lei penal nacional não admite extraterritorialidade em contravenções penais, aplicando-se somente às praticadas no território nacional (art. 2º do Decreto-Lei nº 3.688/1941).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Sujeitos do Crime",
+  "subassunto": "Pessoa jurídica como sujeito ativo e condição jurídica do homem morto e de animais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a responsabilidade penal da pessoa jurídica (art. 3º da Lei nº 9.605/1998) e lembrar que o morto nunca é sujeito passivo, nem na calúnia contra os mortos.",
+  "enunciado": "No ordenamento penal vigente, a pessoa jurídica pode figurar como sujeito ativo de crimes ambientais sem que isso exclua a responsabilidade das pessoas físicas autoras, coautoras ou partícipes do mesmo fato; quanto ao polo passivo, embora animais não possam ser sujeitos passivos de delitos, o homem morto assume excepcionalmente essa condição no crime de calúnia contra os mortos previsto no Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, a Constituição Federal (art. 225, § 3º) e a Lei nº 9.605/1998 (art. 3º, parágrafo único) autorizam a responsabilização penal da pessoa jurídica em crimes ambientais sem afastar a das pessoas físicas envolvidas, e os animais figuram como objeto material, não como sujeito passivo. Contudo, o homem morto não possui personalidade nem titularidade de direitos e jamais pode ser sujeito passivo de crime. Mesmo na calúnia contra os mortos (art. 138, § 2º, do CP), os verdadeiros sujeitos passivos são os familiares vivos, atingidos pela ofensa à memória do falecido.",
+  "pegadinha": "Tomar ao pé da letra a expressão “calúnia contra os mortos” do art. 138, § 2º, do CP para colocar o morto como sujeito passivo do delito.",
+  "conhecimento": "O morto nunca pode ser sujeito passivo de crime; na calúnia contra os mortos (art. 138, § 2º, do CP), os sujeitos passivos são os parentes vivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Objeto do Crime",
+  "subassunto": "Objeto material versus objeto jurídico e crime impossível",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir objeto jurídico (sempre presente em todo crime) de objeto material (ausente em crimes de mera conduta e omissivos próprios, e ligado ao art. 17 do CP nos crimes materiais).",
+  "enunciado": "Diferentemente do objeto jurídico, cuja existência é indispensável em toda infração penal, há delitos destituídos de objeto material, como ocorre nos crimes de mera conduta e nos crimes omissivos próprios; nos crimes materiais, por sua vez, a ausência ou impropriedade absoluta do objeto material sobre o qual recairia a conduta enseja o reconhecimento do crime impossível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Objeto jurídico é o bem protegido pela norma penal (como a vida ou o patrimônio), e sem ele não existe crime. Já o objeto material é a pessoa ou coisa física sobre a qual recai a conduta, podendo inexistir em delitos que não atingem um corpo ou objeto específico, como a violação de domicílio (mera conduta) e a omissão de socorro (omissivo próprio). Nos crimes materiais, porém, o objeto material é necessário, e sua ausência ou impropriedade absoluta configura crime impossível, conforme o art. 17 do Código Penal.",
+  "pegadinha": "Confundir objeto jurídico com objeto material e imaginar que toda infração penal exige um objeto material.",
+  "conhecimento": "Todo crime possui objeto jurídico, mas nem todo crime possui objeto material; nos crimes materiais, sua impropriedade absoluta gera crime impossível (art. 17 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos Crimes quanto ao Sujeito",
+  "subassunto": "Crime próprio impuro, crime bipróprio e concurso de pessoas no crime de mão própria",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a definição de crime próprio impuro e bipróprio e lembrar que crime de mão própria não admite coautoria, mas admite participação.",
+  "enunciado": "Nos crimes próprios impuros, a ausência da qualidade especial exigida do sujeito ativo acarreta atipicidade relativa, operando-se a desclassificação para outro tipo penal, ao passo que os crimes bipróprios reclamam condição especial tanto do sujeito ativo quanto do sujeito passivo; já nos crimes de mão própria, como o falso testemunho, a natureza infungível da conduta impede tanto a coautoria quanto a participação de terceiro que apenas induza ou instigue o depoente a faltar com a verdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os conceitos iniciais são exatos: no crime próprio impuro, sem a qualidade especial do agente o fato migra para outro crime (por exemplo, de peculato para apropriação indébita), e no bipróprio exige-se condição especial dos dois sujeitos (como mãe e filho recém-nascido no infanticídio, art. 123 do CP). O erro está no final: nos crimes de mão própria, como o falso testemunho (art. 342 do CP), a conduta realmente só pode ser executada pessoalmente pelo agente, o que impede a coautoria, mas não impede a participação. Quem induz, instiga ou auxilia a testemunha a mentir responde como partícipe do delito.",
+  "pegadinha": "Generalizar a impossibilidade de coautoria nos crimes de mão própria para também excluir a participação.",
+  "conhecimento": "Os crimes de mão própria não admitem coautoria por exigirem atuação pessoal infungível, mas admitem participação (induzimento, instigação ou auxílio).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes de Dano e de Perigo",
+  "subassunto": "Crime de perigo abstrato, constitucionalidade e Súmula 575 do STJ",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o art. 310 do CTB é crime de perigo abstrato (Súmula 575 do STJ), presumindo o risco de modo absoluto mesmo que o condutor dirija com cautela.",
+  "enunciado": "Durante fiscalização viária, constatou-se que Marcos entregou a direção de seu automóvel a Carlos, pessoa não habilitada, o qual conduzia o veículo de forma prudente e sem expor terceiros a risco demonstrável. Nessa situação, conforme o entendimento consolidado dos tribunais superiores sobre os delitos de perigo abstrato, configura-se o crime do art. 310 do CTB, pois a exposição a perigo é presumida de modo absoluto pela lei, sendo prescindível a comprovação de dano ou de perigo concreto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos crimes de perigo abstrato (ou presumido), a lei presume de forma absoluta que a prática da conduta já coloca o bem jurídico em risco, sem exigir prova de acidente ou de risco real. Conforme a Súmula 575 do Superior Tribunal de Justiça, entregar a direção de veículo automotor a pessoa não habilitada configura o crime do art. 310 do CTB independentemente de lesão ou de perigo concreto na condução. Além disso, o Supremo Tribunal Federal já confirmou a constitucionalidade dos crimes de perigo abstrato.",
+  "pegadinha": "Acreditar que a condução prudente e sem risco comprovado afasta o crime do art. 310 do CTB.",
+  "conhecimento": "O crime do art. 310 do CTB é de perigo abstrato (Súmula 575 do STJ), consumando-se com a entrega da direção a não habilitado mesmo sem perigo concreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes Omissivos, Formais e de Mera Conduta",
+  "subassunto": "Omissivos próprios (unissubsistentes) e distinção entre crime formal e crime de mera conduta",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o crime de mera conduta prevê resultado naturalístico no tipo (não prevê; quem prevê e dispensa é o crime formal).",
+  "enunciado": "Os crimes omissivos próprios, previstos em tipos penais específicos, impõem ao agente apenas o dever de agir e não admitem tentativa por se consumarem em ato único; já os crimes de mera conduta descrevem em seu tipo penal tanto a conduta quanto um resultado naturalístico, embora dispensem a efetiva ocorrência desse resultado para a consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está de acordo com a doutrina: nos crimes omissivos próprios, o tipo penal descreve diretamente a omissão, exigindo apenas o dever de agir, e eles são unissubsistentes, motivo pelo qual não admitem tentativa. A segunda parte, contudo, confunde crime de mera conduta com crime formal. O crime que descreve a conduta e um resultado naturalístico dispensável para a consumação é o crime formal (ou de consumação antecipada), ao passo que o crime de mera conduta descreve somente a conduta, sem mencionar qualquer resultado naturalístico.",
+  "pegadinha": "Atribuir ao crime de mera conduta a definição exata do crime formal (previsão de resultado naturalístico dispensável para a consumação).",
+  "conhecimento": "O crime formal prevê resultado naturalístico mas o dispensa para a consumação; o crime de mera conduta sequer descreve resultado naturalístico no tipo penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes quanto ao Momento da Consumação",
+  "subassunto": "Crimes instantâneos de efeitos permanentes (prescrição) e crimes a prazo (art. 169, parágrafo único, II, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que no crime instantâneo de efeitos permanentes a prescrição corre da consumação (art. 111, I, do CP) e que a apropriação de coisa achada exige 15 dias para consumação.",
+  "enunciado": "Enquanto nos crimes instantâneos de efeitos permanentes o prazo prescricional inicia-se na data da consumação do delito, e não na cessação de seus efeitos, nos chamados crimes a prazo a própria consumação depende do decurso de lapso temporal fixado em lei, como ocorre na apropriação de coisa achada, que exige o transcurso de quinze dias sem a restituição ao dono ou legítimo possuidor nem a entrega à autoridade competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No crime instantâneo de efeitos permanentes, o delito se consuma em um momento único, embora suas consequências continuem existindo sem depender da vontade do agente; por isso, a prescrição corre da consumação (art. 111, I, do CP), e não da cessação da permanência (regra do art. 111, III, própria dos crimes permanentes). Já no crime a prazo, a lei exige que passe determinado tempo para o crime se configurar. É o caso da apropriação de coisa achada (art. 169, parágrafo único, II, do CP), que só se consuma após 15 dias sem devolução ao dono ou entrega à autoridade.",
+  "pegadinha": "Confundir o marco prescricional do crime instantâneo de efeitos permanentes com o do crime permanente ou errar o prazo de 15 dias do art. 169, parágrafo único, II, do CP.",
+  "conhecimento": "A prescrição do crime instantâneo de efeitos permanentes corre da consumação (art. 111, I, do CP), e o crime a prazo exige decurso de lapso legal, como os 15 dias da apropriação de coisa achada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes de Ação Múltipla e de Forma Vinculada",
+  "subassunto": "Unidade delitiva no crime de conteúdo variado e meio executório no crime de forma vinculada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que nos crimes de ação múltipla a prática de mais de um verbo do tipo no mesmo contexto configura crime único, não concurso de crimes.",
+  "enunciado": "Nos crimes de ação múltipla ou de conteúdo variado, quando o agente pratica, no mesmo contexto fático, mais de um dos verbos nucleares previstos no tipo penal, responde por concurso de infrações penais distintas; já nos crimes de forma vinculada, a tipicidade exige a observância do meio executório especificado na norma incriminadora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte descreve adequadamente os crimes de forma vinculada, nos quais a lei fixa o modo específico de execução do delito, como ocorre no perigo de contágio venéreo (art. 130 do CP), que exige relação sexual ou ato libidinoso. Porém, a primeira parte está equivocada: nos crimes de ação múltipla ou de conteúdo variado (como o art. 122 do CP ou o tráfico do art. 33 da Lei nº 11.343/2006), a prática de dois ou mais verbos do tipo penal no mesmo contexto fático resulta em crime único, e não em concurso de crimes.",
+  "pegadinha": "Trocar a consequência do crime de ação múltipla (crime único) por concurso de infrações penais.",
+  "conhecimento": "Nos crimes de ação múltipla (conteúdo variado), a prática de múltiplos verbos nucleares no mesmo contexto fático configura delito único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes Qualificados, Privilegiados e Exaurimento",
+  "subassunto": "Alteração dos patamares penais e reflexo do exaurimento na dosimetria (art. 59 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que qualificadoras elevam pena mínima e máxima em abstrato, privilégios reduzem a pena e o exaurimento sem previsão de aumento pode pesar no art. 59 do CP.",
+  "enunciado": "Nos crimes qualificados, o legislador acrescenta ao tipo básico circunstâncias objetivas ou subjetivas capazes de elevar os limites mínimo e máximo da pena em abstrato, diversamente dos crimes privilegiados, que trazem circunstâncias voltadas à diminuição da pena; ademais, o exaurimento do delito, verificado após a consumação, quando não previsto como causa específica de aumento, pode ser valorado como circunstância judicial desfavorável na primeira fase da dosimetria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo do tipo penal simples (básico), a forma qualificada traz circunstâncias objetivas ou subjetivas que aumentam tanto a pena mínima quanto a máxima previstas em lei (como ocorre no homicídio qualificado do art. 121, § 2º, do CP), enquanto a forma privilegiada prevê circunstâncias que reduzem a punição (como no art. 121, § 1º, do CP). Já o exaurimento acontece depois que o crime já está consumado, quando o agente obtém o proveito buscado ou aprofunda a ofensa ao bem jurídico. Se a lei não o transformar em causa específica de aumento, o juiz pode considerá-lo negativamente na primeira fase da fixação da pena, com base no art. 59, caput, do Código Penal.",
+  "pegadinha": "Achar que o exaurimento, por ocorrer após a consumação, é sempre penalmente irrelevante na dosimetria da pena.",
+  "conhecimento": "Crimes qualificados elevam as penas mínima e máxima em abstrato, privilegiados reduzem a pena, e o exaurimento pode incidir como circunstância judicial desfavorável (art. 59 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-01",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Áreas de estudo da língua portuguesa",
+  "subassunto": "Morfologia × Sintaxe",
+  "dificuldade": 5,
+  "raciocinio": "Confira qual área estuda a palavra isolada e qual estuda a função dela dentro da frase.",
+  "enunciado": "Ao analisar o vocábulo “fiscalização” de modo isolado — identificando sua estrutura interna, seu processo de formação e sua classe gramatical —, o estudioso atua no campo da sintaxe, ao passo que o exame da função exercida por esse termo como sujeito ou complemento em uma oração pertence ao domínio da morfologia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação trocou os papéis das duas áreas da gramática. A morfologia é a parte que observa a palavra sozinha, estudando sua estrutura, como ela foi formada, suas flexões e sua classe gramatical. Já a sintaxe analisa como as palavras se ligam na frase e qual função cada termo cumpre na oração, como sujeito ou complemento.",
+  "pegadinha": "Inverter os objetos de estudo da morfologia e da sintaxe na mesma frase, misturando definições verdadeiras nos nomes errados.",
+  "conhecimento": "Morfologia estuda a palavra isolada (estrutura, formação, flexão e classe); sintaxe estuda as relações e funções dos termos na oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-02",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Natureza dos textos",
+  "subassunto": "Textos literários, verbo-visuais e técnico-científicos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se cada categoria textual corresponde corretamente à sua forma de organização e expressão.",
+  "enunciado": "Na classificação quanto à natureza textual, os textos literários abrangem produções organizadas tanto em prosa quanto em verso, ao passo que os textos verbo-visuais articulam elementos linguísticos e recursos imagéticos na construção do sentido, distinguindo-se dos textos técnico-científicos, que privilegiam fragmentos de artigos, ensaios ou obras de caráter informativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Textos literários não se limitam a poemas em verso: também incluem narrativas em prosa, como contos e romances. Os textos verbo-visuais combinam palavras e imagens para transmitir uma mensagem, como charges e infográficos. Já os textos técnico-científicos tratam de temas gerais ou especializados por meio de artigos, ensaios e livros informativos.",
+  "pegadinha": "Sugerir uma classificação longa com três naturezas textuais distintas para testar se o candidato confunde prosa literária com texto técnico ou limita o literário apenas ao verso.",
+  "conhecimento": "Textos literários ocorrem em prosa e em verso; verbo-visuais unem linguagem verbal e imagem; técnico-científicos reúnem artigos, ensaios e livros informativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-03",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão textual",
+  "subassunto": "Coesão por elipse",
+  "dificuldade": 5,
+  "raciocinio": "Observe se há um termo omitido na segunda oração que o leitor recupera facilmente pelo contexto anterior.",
+  "enunciado": "No período “A equipe rodoviária recolheu os documentos no posto e, logo depois, lavrou o auto de infração”, verifica-se mecanismo de coesão por elipse na segunda oração, pois o sujeito “a equipe rodoviária” foi omitido sem prejuízo da compreensão, por ser plenamente recuperável pelo contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na segunda parte da frase, o verbo “lavrou” aparece sem repetir quem praticou a ação, mas o leitor entende de imediato que continua sendo “a equipe rodoviária”. Esse apagamento intencional de uma palavra que fica subentendida chama-se elipse. Ela evita repetições desnecessárias e mantém as orações bem amarradas entre si.",
+  "pegadinha": "Levar o candidato a achar que só existe coesão quando há uma palavra explícita de ligação (como pronome ou conjunção), esquecendo que a própria omissão funciona como mecanismo coesivo.",
+  "conhecimento": "Elipse é o apagamento de um termo já identificável pelo contexto, servindo como recurso de coesão sem prejudicar a clareza.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Acentuação gráfica",
+  "subassunto": "Separação silábica e classificação quanto à tonicidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe mentalmente as sílabas de cada palavra e conte qual é a sílaba mais forte a partir do fim.",
+  "enunciado": "Para aplicar corretamente as regras de acentuação gráfica, o domínio prévio da separação silábica e da classificação tônica é indispensável; contudo, nas palavras “saída” e “código”, a identificação da sílaba tônica independe da divisão silábica, visto que ambas se classificam como proparoxítonas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Separar sílabas e localizar a sílaba mais forte são realmente a base para entender a acentuação, e uma tarefa depende diretamente da outra. Em “sa-í-da”, as vogais “a” e “i” ficam em sílabas separadas, então a sílaba forte (“í”) é a penúltima, fazendo da palavra uma paroxítona. Apenas “có-di-go” tem a antepenúltima sílaba forte e se classifica como proparoxítona.",
+  "pegadinha": "Abrir o item com uma premissa verdadeira e esconder o erro na classificação tônica de “saída”, levando quem não separa o hiato a classificá-la junto de “código”.",
+  "conhecimento": "A divisão silábica define a posição da sílaba tônica: “sa-í-da” é paroxítona (penúltima sílaba tônica), enquanto “có-di-go” é proparoxítona (antepenúltima).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-05",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Morfologia",
+  "subassunto": "Morfemas: radical e desinências",
+  "dificuldade": 5,
+  "raciocinio": "Quebre a palavra nos menores pedaços com sentido próprio: base significativa, marca de gênero e marca de plural.",
+  "enunciado": "No vocábulo “candidatas”, a palavra não representa a menor unidade portadora de sentido da língua, pois se decompõe em morfemas distintos: o radical “candidat-”, que concentra a base significativa comum à família de palavras, e as desinências “-a” e “-s”, que indicam, respectivamente, o gênero feminino e o número plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma palavra inteira pode ser dividida em peças menores que carregam significado próprio, chamadas morfemas. Em “candidatas”, o pedaço “candidat-” é o radical, pois traz a ideia central que se repete em “candidato” e “candidatura”. Já o “-a” mostra que o termo está no feminino e o “-s” marca o plural.",
+  "pegadinha": "Fazer o aluno desconfiar da frase inicial (“a palavra não representa a menor unidade portadora de sentido”), que costuma parecer estranha a quem não distingue palavra de morfema.",
+  "conhecimento": "O morfema é a menor unidade significativa da língua; em “candidatas”, há o radical “candidat-”, a desinência de gênero “-a” e a desinência de número “-s”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Formação de palavras",
+  "subassunto": "Derivação prefixal e sufixal × parassintética",
+  "dificuldade": 5,
+  "raciocinio": "Retire o prefixo e depois o sufixo separadamente: se a palavra restante existir no idioma, não é parassintética.",
+  "enunciado": "Os vocábulos “desigualdade” e “envelhecer” exemplificam, ambos, o processo de derivação parassintética, pois resultam do acréscimo simultâneo e inseparável de prefixo e sufixo a um radical já existente na língua.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para haver derivação parassintética, o prefixo e o sufixo precisam entrar ao mesmo tempo, de modo que a palavra deixa de existir se tirarmos apenas um deles. Isso acontece em “envelhecer” (não existem “envelho” nem “velhecer”). Já em “desigualdade”, existem tanto “desigual” quanto “igualdade”, portanto trata-se de derivação prefixal e sufixal, e não parassintética.",
+  "pegadinha": "Juntar duas palavras que possuem prefixo e sufixo ao mesmo tempo, levando o candidato a classificar ambas como parassintéticas sem testar se os pedaços existem isoladamente.",
+  "conhecimento": "Na derivação parassintética, prefixo e sufixo são inseparáveis (“envelhecer”); na prefixal e sufixal, a retirada de um deles ainda gera palavra existente (“desigual”, “igualdade”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-07",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes gramaticais",
+  "subassunto": "Palavras variáveis × palavras invariáveis",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se todas as classes citadas realmente não mudam de forma quanto a gênero ou número.",
+  "enunciado": "Na classificação morfológica das dez classes gramaticais da língua portuguesa, o advérbio, a preposição, a conjunção e o pronome compõem o grupo das palavras invariáveis, uma vez que não sofrem flexão de gênero nem de número.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As palavras invariáveis — que não mudam de forma para masculino/feminino ou singular/plural — são quatro: advérbio, preposição, conjunção e interjeição. O pronome não pertence a esse grupo, pois varia de forma (como em “ele”, “ela”, “eles” ou “este”, “esta”, “estes”). Ele integra o grupo das seis classes variáveis, junto com substantivo, artigo, adjetivo, numeral e verbo.",
+  "pegadinha": "Listar três classes realmente invariáveis e trocar a quarta (“interjeição”) por “pronome” no final da enumeração.",
+  "conhecimento": "As quatro classes invariáveis são advérbio, preposição, conjunção e interjeição; o pronome é classe variável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Período composto misto (coordenação e subordinação)",
+  "dificuldade": 5,
+  "raciocinio": "Conte os verbos e veja se há ao mesmo tempo uma oração dependente de outra e uma oração independente ligada por conjunção coordenativa.",
+  "enunciado": "O período “O condutor reduziu a marcha para evitar a colisão, mas o caminhão derrapou na pista molhada” classifica-se como composto misto, porque reúne orações ligadas por subordinação e por coordenação em uma mesma estrutura frasal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O período tem três verbos (“reduziu”, “evitar” e “derrapou”), logo possui três orações e é composto. A oração “para evitar a colisão” depende da primeira para expressar a finalidade da ação, formando uma relação de subordinação. Já “mas o caminhão derrapou na pista molhada” se liga por coordenação, o que caracteriza o período composto misto.",
+  "pegadinha": "Fazer o aluno notar apenas a conjunção “mas” e achar que o período é somente coordenado, deixando de contar o verbo no infinitivo “evitar” como oração subordinada.",
+  "conhecimento": "Período composto misto é aquele que combina, em uma mesma frase, orações coordenadas e orações subordinadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-09",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Expressão “um(a) dos(as) + plural + que”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que, na estrutura “um(a) dos(as) + substantivo no plural + que”, o verbo pode concordar com o plural ou com o singular.",
+  "enunciado": "Na frase “A fiscalização preventiva é uma das medidas que reduzem o número de sinistros nas rodovias”, a substituição da forma verbal “reduzem” por “reduz” preserva a correção gramatical, pois a estrutura formada por “uma das”, seguida de substantivo no plural e do pronome relativo “que”, admite concordância tanto no plural quanto no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando aparece a combinação “um dos” ou “uma das” seguida de palavra no plural e do “que”, a norma-padrão aceita duas concordâncias corretas. O verbo pode ficar no plural (“reduzem”), concordando com “medidas”, ou no singular (“reduz”), concordando com “uma”. Portanto, trocar “reduzem” por “reduz” não gera erro gramatical.",
+  "pegadinha": "Induzir o candidato a crer que o plural é obrigatório só porque o antecedente imediato do “que” (“medidas”) está no plural.",
+  "conhecimento": "Com “um(a) dos(as) + substantivo plural + que”, o verbo pode ficar tanto no singular quanto no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-10",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Oração sem sujeito em locução verbal com “haver” impessoal",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se “haver” tem sentido de “existir”: se tiver, não há sujeito e o verbo auxiliar também fica no singular.",
+  "enunciado": "Na oração “Devem haver novos bloqueios na rodovia durante o feriado”, o emprego do verbo auxiliar no plural justifica-se pela concordância obrigatória com o termo “novos bloqueios”, que exerce a função de sujeito da locução verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o verbo “haver” significa “existir”, a frase não tem sujeito, e o verbo precisa ficar sempre na terceira pessoa do singular. Essa regra passa também para o verbo auxiliar que acompanha “haver” na locução verbal. Assim, o correto é “Deve haver novos bloqueios”, pois “novos bloqueios” é o complemento do verbo, e não o sujeito.",
+  "pegadinha": "Usar uma frase muito comum na fala cotidiana (“Devem haver...”) e chamar o complemento plural de sujeito para validar um erro clássico de concordância.",
+  "conhecimento": "Em locução verbal com “haver” impessoal (no sentido de existir), a oração não tem sujeito e o verbo auxiliar permanece na 3ª pessoa do singular (“Deve haver”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-11",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Condições simultâneas para ocorrência de crase",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a crase é a fusão de dois elementos: a preposição “a” exigida pelo termo regente e o artigo feminino “a(s)” aceito pelo termo regido.",
+  "enunciado": "Em “O agente entregou o relatório à chefia e encaminhou cópia à diretoria responsável”, ocorre crase nos dois casos porque a fusão marcada pelo acento grave exige apenas que o termo regido seja uma palavra feminina, independentemente da preposição requerida pelo termo regente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na frase citada, os dois acentos graves estão corretos, mas a explicação dada para eles está incompleta e incorreta. Para haver crase, não basta que a palavra seguinte seja feminina: é indispensável somar duas condições ao mesmo tempo. O termo anterior precisa exigir a preposição “a” (regência) e a palavra feminina seguinte precisa aceitar o artigo “a(s)”.",
+  "pegadinha": "Apresentar um exemplo perfeitamente correto para baixar a guarda do candidato e inserir a generalização falsa (“exige apenas... independentemente da preposição”) na justificativa.",
+  "conhecimento": "A crase resulta da fusão de dois “a”: a preposição exigida pelo termo regente mais o artigo feminino admitido pelo termo regido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-12",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Reescrita textual",
+  "subassunto": "Manutenção do sentido de contraste, conjunção e modo verbal",
+  "dificuldade": 5,
+  "raciocinio": "Compare a relação de sentido entre as orações e confira se o verbo foi ajustado corretamente à nova conjunção.",
+  "enunciado": "A reescrita do período “O motorista desrespeitou a sinalização, mas não provocou acidente” como “Embora o motorista tenha desrespeitado a sinalização, não provocou acidente” preserva a ideia de contraste entre as orações e mantém a correção gramatical, exigindo o ajuste do verbo da primeira oração para o modo subjuntivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Reescrever uma frase significa dizê-la de outro modo sem perder a correção nem a ideia principal, prestando atenção às conjunções e aos verbos. Na frase original, “mas” mostra um contraste entre desrespeitar a sinalização e não causar acidente. Ao trocar a estrutura usando “Embora”, o contraste continua mantido e o verbo anterior precisa passar para o subjuntivo (“tenha desrespeitado”), deixando a nova frase inteiramente correta.",
+  "pegadinha": "Fazer o aluno achar que a mudança do verbo de “desrespeitou” para “tenha desrespeitado” alterou o sentido original, quando na verdade ela é a adaptação obrigatória exigida por “embora”.",
+  "conhecimento": "Na reescrita com manutenção do sentido de contraste, trocar “mas” por “embora” mantém a oposição e exige o emprego do modo subjuntivo na oração iniciada por “embora”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-01",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Terminologia e eixos de proteção",
+  "subassunto": "Direito Internacional dos Direitos Humanos, Direito Internacional Humanitário e Direito dos Refugiados",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual ramo funciona como lei geral de proteção integral e quais atuam como leis especiais.",
+  "enunciado": "No plano da proteção internacional da pessoa humana, o Direito Internacional dos Direitos Humanos, o Direito Internacional Humanitário e o Direito dos Refugiados formam três eixos complementares, sendo o Direito Internacional Humanitário a lei geral voltada à tutela integral do indivíduo, enquanto os demais ramos atuam como leis especiais aplicáveis a cenários específicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação inverte os papéis dos ramos de proteção internacional. O Direito Internacional dos Direitos Humanos é a lei geral, voltada à proteção integral do ser humano em qualquer contexto. Já o Direito Internacional Humanitário, voltado especificamente às situações de conflitos armados, e o Direito dos Refugiados, direcionado à proteção de refugiados, atuam como leis especiais.",
+  "pegadinha": "Trocar a classificação de lei geral do Direito Internacional dos Direitos Humanos pela do Direito Internacional Humanitário.",
+  "conhecimento": "Direito Internacional dos Direitos Humanos é lei geral; Direito Internacional Humanitário e Direito dos Refugiados são leis especiais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-02",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Conceito e estrutura dos direitos humanos",
+  "subassunto": "Direitos do homem, direitos humanos, direitos fundamentais e posições jurídicas",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o plano de positivação de cada expressão e o significado de direito-pretensão e direito-liberdade.",
+  "enunciado": "Embora compartilhem o mesmo núcleo material ligado à dignidade da pessoa humana, os direitos do homem correspondem aos direitos naturais, os direitos humanos referem-se à sua positivação na ordem jurídica externa e os direitos fundamentais designam sua positivação na ordem jurídica interna, podendo estruturar-se, entre outras formas, como direitos-pretensão, que geram dever prestacional ao Estado, ou como direitos-liberdade, que asseguram esfera de autonomia individual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três expressões tratam do mesmo núcleo essencial voltado à dignidade humana, mas se distinguem pelo plano em que aparecem: direitos do homem no plano dos direitos naturais, direitos humanos em normas internacionais e direitos fundamentais em normas internas. Na sua estrutura interna, esses direitos podem assumir formas como o direito-pretensão, que exige uma prestação do Estado, e o direito-liberdade, que protege a autonomia da pessoa, além do direito-poder e do direito-imunidade.",
+  "pegadinha": "Fazer o candidato confundir a ordem jurídica interna com a externa ou duvidar que direitos-pretensão geram dever estatal.",
+  "conhecimento": "Direitos do homem são direitos naturais, direitos humanos situam-se na ordem externa e direitos fundamentais na ordem interna, estruturando-se em pretensão, liberdade, poder e imunidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-03",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Histórico dos direitos humanos",
+  "subassunto": "Antiguidade, Idade Média, Idade Moderna e Constitucionalismo Social",
+  "dificuldade": 5,
+  "raciocinio": "Compare a finalidade dos documentos da Antiguidade, da Idade Média e da Idade Moderna com o surgimento do Estado de Bem-Estar Social.",
+  "enunciado": "Na evolução histórica dos direitos humanos, marcos como a Lei das Doze Tábuas, ligada à busca por igualdade na Antiguidade, a Magna Carta de 1215, na Idade Média, e atos como o Habeas Corpus Act de 1679, o Bill of Rights de 1689 e o Act of Settlement de 1701, na transição para a Idade Moderna, consolidaram o modelo do Estado de Bem-Estar Social ao instituírem direitos prestacionais de natureza trabalhista e previdenciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os documentos citados estão situados nos períodos corretos, mas não inauguraram o Estado de Bem-Estar Social nem direitos prestacionais trabalhistas. Os atos medievais e da transição para a Idade Moderna tinham como foco limitar o poder absoluto do monarca e assegurar pleitos de liberdade individual. O Estado de Bem-Estar Social e os direitos prestacionais surgiram apenas muito depois, na fase do Constitucionalismo Social, no início do século XX.",
+  "pegadinha": "Acertar todos os marcos históricos e suas datas para, ao final, atribuir a eles a finalidade própria do Constitucionalismo Social.",
+  "conhecimento": "Magna Carta, Habeas Corpus Act, Bill of Rights e Act of Settlement buscaram limitar o poder absoluto do rei, e não instituir direitos sociais prestacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-04",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Internacionalização dos direitos humanos",
+  "subassunto": "Precedentes históricos e consolidação pós-Segunda Guerra Mundial",
+  "dificuldade": 5,
+  "raciocinio": "Confira se os três precedentes históricos da internacionalização antecederam a consolidação posterior à Segunda Guerra Mundial.",
+  "enunciado": "O processo de internacionalização dos direitos humanos apoiou-se em precedentes históricos anteriores à Segunda Guerra Mundial — ligados à proteção humanitária em conflitos armados, à formulação internacional de condições mínimas e dignas de trabalho e à criação de organismo voltado à cooperação, à paz e à segurança entre nações —, alcançando sua efetiva consolidação no período posterior àquele conflito mundial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes mesmo da Segunda Guerra Mundial, três precedentes prepararam o terreno para a internacionalização dos direitos humanos: o direito humanitário para proteger vítimas de guerra, a promoção internacional de condições dignas de trabalho e o primeiro grande esforço de cooperação pela paz e segurança entre os Estados. Esses precedentes formaram o berço do movimento que se consolidou de modo definitivo após o fim da Segunda Guerra Mundial.",
+  "pegadinha": "Induzir o candidato a achar que não existiam precedentes de internacionalização antes da Segunda Guerra Mundial.",
+  "conhecimento": "Direito humanitário, normas internacionais do trabalho e organismo de cooperação pela paz antecederam a consolidação dos direitos humanos no pós-Segunda Guerra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-05",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Indivisibilidade e inexauribilidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a inexauribilidade fecha ou mantém aberto o catálogo de direitos humanos.",
+  "enunciado": "Em razão da indivisibilidade, os direitos humanos compõem um bloco único em que todos detêm a mesma hierarquia, sem que se protejam uns em detrimento de outros, mas a característica da inexauribilidade impede que o ordenamento jurídico incorpore novos direitos além daqueles expressamente positivados nos tratados internacionais já vigentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem a indivisibilidade, pois todos os direitos humanos possuem a mesma hierarquia e formam um conjunto único voltado à dignidade humana. Contudo, a inexauribilidade significa exatamente o oposto do que a frase conclui: os direitos humanos são inesgotáveis e jamais formam um rol fechado. Por estarem ligados à historicidade, podem sempre se expandir conforme surgem novas realidades sociais.",
+  "pegadinha": "Definir corretamente a indivisibilidade e inverter o sentido de inexauribilidade, tratando o rol de direitos como taxativo.",
+  "conhecimento": "Inexauribilidade significa que os direitos humanos são inesgotáveis, não taxativos e sempre abertos a novas ampliações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-06",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Inalienabilidade, irrenunciabilidade e disposição do próprio corpo",
+  "dificuldade": 5,
+  "raciocinio": "Confirme nos artigos 13 e 14 do Código Civil as exceções legais para disposição do próprio corpo em vida e após a morte.",
+  "enunciado": "Embora os direitos humanos sejam inalienáveis e irrenunciáveis, o Código Civil admite, excepcionalmente, o ato de disposição do próprio corpo em vida que importe diminuição permanente da integridade física quando houver exigência médica ou para fins de transplante na forma da lei especial, bem como a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte, com objetivo científico ou altruístico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A inalienabilidade impede transferir ou negociar um direito humano, e a irrenunciabilidade impede que o próprio titular abra mão dele, mas a lei regula hipóteses específicas ligadas ao exercício e à disposição do corpo. Pelo art. 13 do Código Civil (Lei nº 10.406/2002), a diminuição permanente da integridade física é proibida, salvo exigência médica ou transplante conforme lei especial. Já o art. 14 da mesma lei permite a disposição gratuita do corpo, no todo ou em parte, para depois da morte, com fim científico ou altruístico.",
+  "pegadinha": "Fazer o candidato rejeitar a frase por achar que a irrenunciabilidade e a inalienabilidade proíbem qualquer hipótese legal de disposição do corpo.",
+  "conhecimento": "O art. 13 do Código Civil ressalva exigência médica e transplante, e o art. 14 admite disposição gratuita post mortem com fim científico ou altruístico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-07",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Inviolabilidade e marca distintiva da reciprocidade",
+  "dificuldade": 5,
+  "raciocinio": "Observe a palavra restritiva e confira quem está obrigado a respeitar os direitos humanos.",
+  "enunciado": "Em razão da característica da inviolabilidade e da marca distintiva da reciprocidade, o dever jurídico de não violar direitos humanos recai exclusivamente sobre o Estado, por meio de seus agentes públicos e de suas leis, não vinculando os particulares nem a coletividade em geral nas relações cotidianas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dever de respeitar os direitos humanos não se limita ao Estado e aos agentes públicos. Pela característica da inviolabilidade, nem o Estado, por suas leis ou servidores, nem o próprio indivíduo podem desrespeitar esses direitos. Além disso, a marca da reciprocidade reforça que os direitos humanos obrigam toda a coletividade, exigindo respeito mútuo entre todas as pessoas.",
+  "pegadinha": "Usar o termo restritivo “exclusivamente” para limitar a inviolabilidade e a reciprocidade apenas ao Estado.",
+  "conhecimento": "Inviolabilidade e reciprocidade vinculam tanto o Estado e seus agentes quanto os particulares e toda a coletividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-08",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Dimensões dos direitos humanos",
+  "subassunto": "Igualdade formal, igualdade material e novas dimensões",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a busca de igualdade na primeira e na segunda dimensões e confira os temas das dimensões mais recentes.",
+  "enunciado": "Enquanto os direitos humanos de primeira dimensão buscaram a igualdade formal por meio de liberdades negativas que restringiam a interferência estatal, os de segunda dimensão voltaram-se à igualdade material mediante prestações positivas do Estado, tendo a doutrina contemporânea acrescentado novas dimensões que abrangem temas como bioética, biodireito, direito à informação, direito à paz e acesso à água potável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira dimensão corresponde aos direitos civis e políticos, ligados à igualdade formal e ao dever de o Estado não intervir indevidamente na liberdade individual. A segunda dimensão reúne os direitos econômicos, sociais e culturais, buscando igualdade material por meio de ações estatais concretas. Além da terceira dimensão, ligada à fraternidade e aos direitos difusos e coletivos, a doutrina moderna reconhece novas dimensões envolvendo bioética, biodireito, informação, paz e água potável.",
+  "pegadinha": "Tentar confundir igualdade formal com igualdade material ou gerar dúvida sobre a inclusão da água potável entre as novas dimensões.",
+  "conhecimento": "Primeira dimensão busca igualdade formal e não intervenção; segunda busca igualdade material e prestação estatal; dimensões posteriores abrangem bioética, informação, paz e água potável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-09",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Estrutura dimensional, espírito de fraternidade, escravidão e personalidade jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Confirme se o artigo primeiro já traz o valor da terceira dimensão e verifique as regras dos artigos quarto e sexto.",
+  "enunciado": "Embora a Declaração Universal dos Direitos Humanos distribua em seus trinta artigos direitos de primeira e de segunda dimensões, seu primeiro artigo já traz a base axiológica da terceira dimensão ao proclamar o dever de agir em espírito de fraternidade, prevendo ainda a Declaração a proibição da escravidão, da servidão e do tráfico de escravos em todas as suas formas, bem como o direito de todo ser humano ser, em todos os lugares, reconhecido como pessoa perante a lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Declaração Universal reúne trinta artigos que tratam de direitos de primeira dimensão (arts. 1º a 21) e de segunda dimensão (arts. 22 a 30), mas o art. 1º já consagra o valor da terceira dimensão ao mencionar o espírito de fraternidade. O texto também proíbe em todas as formas a escravidão, a servidão e o tráfico de escravos (art. 4º). Por fim, o art. 6º garante a todo ser humano o reconhecimento como pessoa perante a lei em qualquer lugar.",
+  "pegadinha": "Fazer o candidato achar que a terceira dimensão não tem nenhuma menção no texto da Declaração Universal de 1948.",
+  "conhecimento": "Na DUDH, o art. 1º consagra o espírito de fraternidade, o art. 4º proíbe escravidão, servidão e tráfico de escravos, e o art. 6º garante o reconhecimento como pessoa perante a lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-10",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Liberdade de pensamento, consciência e religião",
+  "dificuldade": 5,
+  "raciocinio": "Confira no artigo décimo oitavo da Declaração se a manifestação religiosa se limita ao âmbito particular e individual.",
+  "enunciado": "Nos termos da Declaração Universal dos Direitos Humanos, a liberdade de pensamento, consciência e religião compreende o direito de mudar de religião ou crença e de manifestá-la pelo ensino, pela prática, pelo culto e pela observância, desde que exercida apenas em caráter particular e isoladamente, de modo a preservar a neutralidade do espaço público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 da Declaração Universal dos Direitos Humanos realmente assegura a liberdade de pensamento, consciência e religião, incluindo a liberdade de mudar de crença e de manifestá-la por ensino, prática, culto e observância. O erro está em restringir essa manifestação ao ambiente particular e ao exercício isolado. O texto expresso do art. 18 garante que ela pode ocorrer de forma isolada ou coletiva, tanto em público quanto em particular.",
+  "pegadinha": "Reproduzir fielmente quase todo o art. 18 e restringir o final com “apenas em caráter particular e isoladamente”.",
+  "conhecimento": "O art. 18 da DUDH assegura a manifestação de religião ou crença isolada ou coletivamente, em público ou em particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-11",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Proteção contra discriminação e direito à propriedade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique no artigo décimo sétimo da Declaração se a propriedade é assegurada apenas individualmente.",
+  "enunciado": "De acordo com a Declaração Universal dos Direitos Humanos, todos têm direito a igual proteção contra qualquer discriminação que viole suas disposições e contra o incitamento a tal discriminação, sendo ainda garantido a todo ser humano o direito à propriedade, exercido exclusivamente de forma individual, vedada a privação arbitrária desse bem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º da Declaração Universal prevê que todos são iguais perante a lei e têm direito a igual proteção contra qualquer discriminação e contra qualquer incitamento a essa discriminação. O art. 17 também proíbe que alguém seja arbitrariamente privado de sua propriedade. Contudo, o mesmo art. 17, item 1, assegura o direito à propriedade “só ou em sociedade com outros”, e não apenas de modo individual.",
+  "pegadinha": "Inserir a restrição “exclusivamente de forma individual” no meio de várias regras verdadeiras dos arts. 7º e 17 da DUDH.",
+  "conhecimento": "O art. 7º protege contra discriminação e seu incitamento, e o art. 17 garante a propriedade só ou em sociedade com outros, vedando a privação arbitrária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-12",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Segurança social, vida cultural, direitos autorais e ordem internacional",
+  "dificuldade": 5,
+  "raciocinio": "Confirme os limites previstos no artigo vigésimo segundo e os direitos dos artigos vigésimo sétimo e vigésimo oitavo.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos assegura a todo ser humano o direito à segurança social e à realização dos direitos econômicos, sociais e culturais de acordo com a organização e os recursos de cada Estado, garantindo também a participação livre na vida cultural e nos benefícios do progresso científico, a proteção dos interesses morais e materiais do autor de produção científica, literária ou artística e o direito a uma ordem social e internacional em que tais direitos possam ser plenamente realizados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22 da Declaração Universal assegura a segurança social e a efetivação dos direitos econômicos, sociais e culturais pelo esforço interno e cooperação internacional, observando a organização e os recursos de cada Estado. O art. 27 garante tanto a livre participação na vida cultural, nas artes e no progresso científico quanto a proteção dos interesses morais e materiais do autor de obra científica, literária ou artística. Já o art. 28 reconhece o direito a uma ordem social e internacional capaz de tornar esses direitos plenamente efetivos.",
+  "pegadinha": "Levar o candidato a achar incorreta a ressalva aos recursos de cada Estado ou duvidar que a DUDH proteja interesses materiais de autores.",
+  "conhecimento": "Os arts. 22, 27 e 28 da DUDH asseguram segurança social conforme os recursos estatais, acesso à cultura e ciência, direitos morais e materiais do autor e ordem social e internacional efetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-01",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Proposições lógicas",
+  "subassunto": "Identificação de proposições versus imperativas, interrogativas e sentenças abertas",
+  "dificuldade": 5,
+  "raciocinio": "Descarte ordens, perguntas e frases com variável livre antes de contar quantas sentenças podem receber valor verdadeiro ou falso.",
+  "enunciado": "Considere as seguintes sentenças: I — “Verifique a calibragem dos pneus antes da viagem.”; II — “Todo veículo oficial passou pela revisão anual?”; III — “O número x + 5 é múltiplo de 4.”; IV — “Se Carlos apresentar a carteira vencida, então o veículo ficará retido.”; e V — “Existe algum agente de plantão no posto central durante a madrugada.”. Nesse conjunto, exatamente três sentenças constituem proposições lógicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas duas sentenças do conjunto são proposições lógicas, e não três. A sentença I é uma ordem (imperativa), a II é uma pergunta (interrogativa) e a III é uma sentença aberta porque depende do valor atribuído à letra x, logo nenhuma dessas três pode ser julgada como verdadeira ou falsa. Já as sentenças IV e V são afirmações completas e fechadas, que admitem valoração lógica.",
+  "pegadinha": "Mistura uma pergunta com a palavra “Todo” e uma expressão matemática com variável livre para induzir a incluir uma delas na contagem de proposições.",
+  "conhecimento": "Só é proposição lógica a sentença declarativa fechada que pode ser classificada como verdadeira ou falsa, excluindo frases imperativas, interrogativas, exclamativas e sentenças abertas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-02",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Sentenças abertas e fechadas",
+  "subassunto": "Pronome sem referente, equação com variável livre e proposição fechada falsa",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se cada frase permite julgar verdadeiro ou falso sem informações externas, lembrando que afirmação falsa continua sendo proposição.",
+  "enunciado": "Enquanto as sentenças “Ele concluiu o relatório de ocorrência no prazo” e “3y − 2 = 10” são classificadas como sentenças abertas por não permitirem atribuição imediata de valor lógico, a sentença “A soma de dois números ímpares é sempre um número ímpar” constitui proposição lógica fechada, ainda que seu valor lógico seja falso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, o pronome “Ele” não identifica quem praticou a ação, e na segunda a variável y está livre, impedindo saber se cada afirmação é verdadeira ou falsa. Por isso, ambas são sentenças abertas. Já a terceira afirmação tem sentido completo e fechado: ela é falsa, pois somar dois ímpares sempre resulta em número par, mas continuar sendo falsa não a impede de ser uma proposição lógica.",
+  "pegadinha": "Faz o leitor duvidar de que uma afirmação matematicamente falsa possa ser chamada de proposição lógica fechada.",
+  "conhecimento": "Pronomes sem referente e equações com variável livre geram sentenças abertas, enquanto declarações completas com valor lógico falso continuam sendo proposições fechadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-03",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Proposições compostas",
+  "subassunto": "Contagem de proposições simples e identificação de conectivos",
+  "dificuldade": 5,
+  "raciocinio": "Separe cada oração declarativa independente ligada pelos conectivos lógicos e conte todas, sem confundir o número de conectivos com o de proposições.",
+  "enunciado": "Na proposição composta “Se o veículo apresenta desgaste nos pneus e a sinalização traseira falha, então a equipe determina a retenção se, e somente se, o condutor descumpre a ordem de parada”, há exatamente três proposições simples, articuladas pelos conectivos de conjunção, condicional e bicondicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proposição composta apresentada contém quatro proposições simples, e não três. São elas: “o veículo apresenta desgaste nos pneus”, “a sinalização traseira falha”, “a equipe determina a retenção” e “o condutor descumpre a ordem de parada”. Embora a identificação dos três conectivos (conjunção “e”, condicional “se... então” e bicondicional “se, e somente se”) esteja adequada, três conectivos ligam quatro proposições simples distintas.",
+  "pegadinha": "Acerta o nome de todos os conectivos para desviar a atenção da contagem errada de proposições simples, induzindo a confundir 3 conectivos com 3 proposições.",
+  "conhecimento": "Cada oração com sentido próprio separada por conectivos binários conta como uma proposição simples; três conectivos binários entre afirmações distintas ligam quatro proposições simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-04",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Tabelas-verdade dos conectivos",
+  "subassunto": "Relação entre conjunção, disjunção inclusiva e disjunção exclusiva",
+  "dificuldade": 5,
+  "raciocinio": "Descubra qual é a única linha da tabela-verdade em que a conjunção é verdadeira e aplique esses valores às duas disjunções.",
+  "enunciado": "Dadas duas proposições simples p e q, sempre que a conjunção entre elas assume valor lógico verdadeiro, a disjunção inclusiva entre p e q também é verdadeira, ao passo que a disjunção exclusiva entre p e q assume valor lógico falso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A conjunção (p e q) só é verdadeira em um único caso: quando p é verdadeira e q também é verdadeira. Com ambas verdadeiras, a disjunção inclusiva (p ou q) resulta em verdadeira, porque aceita que as duas ocorram juntas. Já a disjunção exclusiva (ou p, ou q) exige exatamente uma verdadeira e outra falsa, ficando falsa quando as duas são verdadeiras.",
+  "pegadinha": "Usa a expressão “sempre que” e contrapõe os dois tipos de disjunção para testar quem confunde a linha V e V da disjunção inclusiva com a da exclusiva.",
+  "conhecimento": "Quando duas proposições são simultaneamente verdadeiras, a conjunção e a disjunção inclusiva são verdadeiras, mas a disjunção exclusiva é falsa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-05",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Tabelas-verdade dos conectivos",
+  "subassunto": "Condicional e bicondicional com falsas e não comutatividade da condicional",
+  "dificuldade": 5,
+  "raciocinio": "Confira primeiro o resultado de F com F nos dois conectivos e depois teste inverter V → F para F → V.",
+  "enunciado": "Considere duas proposições simples p e q. Se ambas forem falsas, tanto a condicional p → q quanto a bicondicional p ↔ q assumirão valor lógico verdadeiro; porém, se p e q possuírem valores lógicos distintos, a troca de ordem entre antecedente e consequente manterá inalterado o valor lógico da condicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação está certa, porque tanto F → F quanto F ↔ F resultam em verdadeiro. O erro está na segunda parte: quando p e q têm valores diferentes, uma ordem gera V → F (falso) e a ordem trocada gera F → V (verdadeiro). Portanto, inverter antecedente e consequente muda o valor lógico da condicional.",
+  "pegadinha": "Traz um fato menos intuitivo e verdadeiro no início (F → F = V e F ↔ F = V) para fazer passar despercebido o erro sobre a comutatividade da condicional no final.",
+  "conhecimento": "A condicional é o único dos cinco conectivos usuais que não é comutativo: quando os valores lógicos são diferentes, trocar a ordem das proposições inverte o resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-06",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Tabelas-verdade compostas",
+  "subassunto": "Determinação de valores lógicos a partir de proposições falsas e avaliação com conectivos",
+  "dificuldade": 5,
+  "raciocinio": "Use o único caso de falsidade da condicional e da disjunção inclusiva para fixar p, q e r, depois substitua respeitando cada negação.",
+  "enunciado": "Considere que os símbolos ~, ∨, →, ↔ e ⊻ representem, respectivamente, a negação, a disjunção inclusiva, a condicional, a bicondicional e a disjunção exclusiva. Se a proposição (p → q) tem valor lógico falso e a proposição (q ∨ r) também tem valor lógico falso, então a proposição composta (p ↔ ~r) ⊻ (~q → r) tem valor lógico verdadeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para (p → q) ser falsa, p precisa ser verdadeira e q precisa ser falsa. Para (q ∨ r) também ser falsa, tanto q quanto r precisam ser falsas, fechando p = V, q = F e r = F. Substituindo na fórmula final: ~r é V, logo (p ↔ ~r) equivale a (V ↔ V), que é V; já ~q é V, logo (~q → r) equivale a (V → F), que é F. Na disjunção exclusiva, um lado verdadeiro e outro falso (V ⊻ F) resultam em verdadeiro.",
+  "pegadinha": "Exige aplicar duas negações internas antes de avaliar a bicondicional e a condicional; qualquer descuido em ~q ou ~r inverte o resultado final da disjunção exclusiva.",
+  "conhecimento": "A condicional só é falsa em V → F e a disjunção inclusiva só é falsa em F ∨ F, permitindo determinar com precisão os valores das proposições simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-07",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Negação de proposições compostas",
+  "subassunto": "Negação da conjunção combinada com equivalência condicional",
+  "dificuldade": 5,
+  "raciocinio": "Negue primeiro a conjunção trocando “e” por “ou” e depois verifique se a condicional proposta equivale realmente a essa disjunção.",
+  "enunciado": "Considere a proposição P: “O condutor não excedeu o limite de velocidade e o etilômetro registrou resultado negativo”. A proposição “Se o condutor excedeu o limite de velocidade, então o etilômetro não registrou resultado negativo” corresponde à negação lógica de P.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Chamando de A “o condutor excedeu o limite de velocidade” e de B “o etilômetro registrou resultado negativo”, temos P = (~A ∧ B). Pela regra de negação da conjunção, ~P equivale a (A ∨ ~B), isto é, “o condutor excedeu o limite ou o etilômetro não registrou resultado negativo”. Ao transformar essa disjunção em condicional, seria preciso negar a primeira parte (~A → ~B), e não mantê-la como fez o enunciado (A → ~B). Basta testar A = F e B = V: P fica verdadeira, então ~P deveria ser falsa, mas A → ~B (F → F) dá verdadeira.",
+  "pegadinha": "Converte a disjunção (A ∨ ~B) em condicional sem negar o primeiro termo, explorando o esquecimento da troca de sinal na equivalência entre “ou” e “se... então”.",
+  "conhecimento": "A negação de (~A ∧ B) é (A ∨ ~B), cuja forma condicional equivalente é (~A → ~B) ou (B → A), nunca (A → ~B).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-08",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Negação da condicional",
+  "subassunto": "Manutenção do antecedente disjuntivo e negação do termo “nunca” no consequente",
+  "dificuldade": 5,
+  "raciocinio": "Na negação da condicional, mantenha toda a primeira parte igual, troque o conectivo por “e” e negue a segunda lembrando que o oposto de “nunca” não é “sempre”.",
+  "enunciado": "Dadas as proposições p: “A rodovia está interditada ou há neblina densa” e q: “O posto nunca suspende a fiscalização noturna”, a negação lógica da condicional p → q é corretamente expressa pela proposição “A rodovia está interditada ou há neblina densa, e o posto suspende a fiscalização noturna em algum momento”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Negar uma condicional (p → q) exige manter o antecedente p exatamente como está, usar o conectivo “e” e negar o consequente q, obtendo (p ∧ ~q). Assim, a parte “A rodovia está interditada ou há neblina densa” permanece inalterada, sem trocar “ou” por “e”. Já a negação de “nunca suspende” é “suspende em algum momento”, pois basta uma única suspensão para derrubar a ideia de que algo nunca acontece.",
+  "pegadinha": "Induz o candidato a negar também a disjunção dentro de p ou a achar que a negação de “nunca” deveria ser “sempre”.",
+  "conhecimento": "A negação da condicional p → q é p ∧ ~q, mantendo o antecedente intacto e negando “nunca” com “em algum momento” (ou “pelo menos uma vez”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-09",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências lógicas",
+  "subassunto": "Contrapositiva de condicional com conjunção no consequente e dupla negação",
+  "dificuldade": 5,
+  "raciocinio": "Inverta antecedente e consequente negando ambos os lados e aplique a negação da conjunção para trocar “e” por “ou”.",
+  "enunciado": "A proposição “Se o motorista não apresenta a licença obrigatória, então o veículo é retido e a carga fica apreendida” é logicamente equivalente à proposição “Se o veículo não é retido ou a carga não fica apreendida, então o motorista apresenta a licença obrigatória”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proposição original tem a forma ~A → (B ∧ C), em que A é apresentar a licença, B é reter o veículo e C é apreender a carga. Pela equivalência da contrapositiva, invertemos a ordem e negamos os dois lados, obtendo ~(B ∧ C) → ~(~A). Aplicando a negação da conjunção no primeiro lado, ~(B ∧ C) vira (~B ∨ ~C), enquanto a dupla negação ~(~A) volta a ser A, exatamente como apresentado na segunda frase.",
+  "pegadinha": "Combina inversão da condicional, dupla negação e troca de “e” por “ou”, fazendo parecer estranho que o “e” original vire “ou” numa frase equivalente.",
+  "conhecimento": "Na contrapositiva de uma condicional cujo consequente é uma conjunção, a negação do consequente transforma o conectivo “e” em “ou”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-10",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências lógicas",
+  "subassunto": "Transformação da disjunção inclusiva em condicional e erro da recíproca",
+  "dificuldade": 5,
+  "raciocinio": "Converta cada condicional proposta em disjunção (negando a primeira parte e mantendo a segunda) e compare ambas com a frase original.",
+  "enunciado": "A proposição composta P: “A equipe reforça a barreira ou o desvio permanece bloqueado” é logicamente equivalente tanto à proposição “Se a equipe não reforça a barreira, então o desvio permanece bloqueado” quanto à proposição “Se o desvio permanece bloqueado, então a equipe não reforça a barreira”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Chamando de A “a equipe reforça a barreira” e de B “o desvio permanece bloqueado”, temos P = (A ∨ B). A primeira condicional (~A → B) equivale a (A ∨ B) e está correta. Contudo, a segunda condicional (B → ~A) equivale a (~B ∨ ~A), que fica falsa quando A e B são ambas verdadeiras, enquanto P permanece verdadeira. Para ser equivalente a P, a segunda condicional deveria ser (~B → A), ou seja, “se o desvio não permanece bloqueado, então a equipe reforça a barreira”.",
+  "pegadinha": "Apresenta uma primeira equivalência certa e uma segunda que só faria sentido se o “ou” inicial impedisse que os dois fatos acontecessem juntos.",
+  "conhecimento": "A disjunção inclusiva (A ∨ B) equivale a (~A → B) e a (~B → A), mas não equivale a (B → ~A), pois no “ou” inclusivo ambas as partes podem ser verdadeiras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-11",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Valoração e dedução lógica",
+  "subassunto": "Conclusões a partir de condicional falsa com conjunção e disjunção",
+  "dificuldade": 5,
+  "raciocinio": "Como a condicional inteira é falsa, force o antecedente a ser verdadeiro e o consequente a ser falso, respeitando cada “não” no texto.",
+  "enunciado": "Sabendo-se que a proposição “Se o radar está calibrado e o relatório não foi arquivado, então a autuação é anulada ou o condutor não recebe pontuação” possui valor lógico falso, conclui-se corretamente que o relatório não foi arquivado, a autuação não é anulada e o condutor recebe pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Como o antecedente é uma conjunção verdadeira, suas duas partes são verdadeiras: o radar está calibrado e o relatório não foi arquivado. Como o consequente é uma disjunção inclusiva falsa, suas duas partes são falsas: “a autuação é anulada” é falsa (logo, não é anulada) e “o condutor não recebe pontuação” é falsa (logo, o condutor recebe pontuação). Todas as três conclusões do item são obrigatórias.",
+  "pegadinha": "Coloca negações tanto no antecedente quanto no consequente para confundir o sinal final de cada proposição simples.",
+  "conhecimento": "Quando (X ∧ Y) → (Z ∨ W) é falsa, necessariamente X e Y são verdadeiras e Z e W são falsas, invertendo o valor de qualquer parte que já contenha negação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-12",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Argumentação lógica",
+  "subassunto": "Encadeamento condicional, silogismo disjuntivo e negação de conjunção no consequente",
+  "dificuldade": 5,
+  "raciocinio": "Parta da premissa simples verdadeira, volte pelas condicionais e verifique se a falsidade de uma conjunção obriga cada parte dela a ser falsa.",
+  "enunciado": "Considere verdadeiras as seguintes premissas: “Se o plantão está completo, então Marcos patrulha o trecho norte e Luísa coordena a triagem”; “Se Marcos patrulha o trecho norte e Luísa coordena a triagem, então o tempo de espera diminui”; “O relatório é entregue no turno ou o tempo de espera diminui”; e “O tempo de espera não diminuiu”. A partir dessas premissas, conclui-se corretamente que o plantão não está completo, o relatório é entregue no turno e Marcos não patrulha o trecho norte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como o tempo de espera não diminuiu, a terceira premissa garante que o relatório é entregue no turno, e a segunda condicional impõe que é falsa a conjunção “Marcos patrulha o trecho norte e Luísa coordena a triagem”. Por sua vez, a primeira condicional garante que o plantão não está completo. Porém, uma conjunção falsa apenas indica que pelo menos uma das partes falhou: Marcos pode muito bem patrulhar o trecho norte desde que Luísa não coordene a triagem, o que impede concluir que Marcos não patrulha o trecho norte.",
+  "pegadinha": "Acerto nas duas primeiras conclusões aliado à falsa impressão de que negar uma conjunção (A ∧ B) obrigaria tanto A quanto B a serem falsas.",
+  "conhecimento": "Ao concluir pela falsidade de uma conjunção (A ∧ B) pela negação do consequente, só se pode afirmar (~A ∨ ~B), não sendo válido garantir isoladamente que ~A é verdadeira.",
+  "origem": "inedita"
  }
 ];

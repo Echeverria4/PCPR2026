@@ -2723,5 +2723,2345 @@ export const CE_PT: QuestaoCurso[] = [
   "pegadinha": "Achar que a troca do subjuntivo pelo indicativo tornaria a frase incorreta ou que manteria o mesmo sentido apenas por continuar gramatical.",
   "conhecimento": "Em orações adjetivas, trocar o subjuntivo (“que visem”) pelo indicativo (“que visam”) preserva a correção gramatical, mas altera o sentido de eventualidade para realidade.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-01-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Passiva analítica com mais-que-perfeito composto",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o tempo do verbo na frase ativa (“haviam retido” = mais-que-perfeito composto) e veja se o auxiliar “ser” manteve esse tempo.",
+  "enunciado": "Considerando o trecho: “Antes de a equipe de apoio chegar ao posto avançado, os agentes haviam retido as mercadorias irregulares no pátio de triagem.”, julgue o item. A transposição da oração principal para a voz passiva analítica preservaria a correção gramatical, o tempo verbal e o sentido original caso fosse reescrita como “as mercadorias irregulares foram retidas pelos agentes no pátio de triagem”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na passagem para a voz passiva analítica, o verbo “ser” precisa assumir o mesmo tempo do verbo da voz ativa. Como “haviam retido” está no pretérito mais-que-perfeito composto (um passado anterior a outro passado), a forma correta é “haviam sido retidas”. Trocar por “foram retidas” muda o tempo para o pretérito perfeito simples e altera a relação temporal da frase.",
+  "pegadinha": "A frase reescrita está correta isoladamente, mas muda o tempo verbal de mais-que-perfeito composto para pretérito perfeito simples.",
+  "conhecimento": "Na voz passiva analítica com tempo composto, mantém-se o auxiliar da ativa, acrescenta-se “sido” e flexiona-se o particípio principal (“haviam retido” vira “haviam sido retidas”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-02-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "“Se” apassivador com sujeito oracional",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que foi constatado: a resposta é uma oração inteira, que funciona como sujeito oracional e trava o verbo no singular.",
+  "enunciado": "No período “Constatou-se, durante a auditoria dos relatórios de plantão, que diversas viaturas apresentavam desgaste excessivo nos pneus”, o pronome “se” classifica-se como partícula apassivadora e o verbo “constatar” permanece obrigatoriamente na terceira pessoa do singular, ainda que haja termo no plural na oração seguinte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem constata, constata algo; logo, o verbo é transitivo direto e o “se” funciona como partícula apassivadora. O que sofre a ação de ser constatado é a oração inteira “que diversas viaturas apresentavam desgaste excessivo nos pneus” (= isso foi constatado). Como o sujeito paciente é uma oração, o verbo principal fica obrigatoriamente na terceira pessoa do singular.",
+  "pegadinha": "A presença de “diversas viaturas” no plural tenta induzir o candidato a achar que o verbo deveria ir para o plural ou que o “se” indetermina o sujeito.",
+  "conhecimento": "Com verbo transitivo direto + “se” e sujeito oracional, o “se” é partícula apassivadora e o verbo permanece sempre na terceira pessoa do singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-02-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Partícula apassivadora × índice de indeterminação no mesmo período",
+  "dificuldade": 5,
+  "raciocinio": "Veja se cada verbo pede preposição no complemento: sem preposição há passiva; com preposição, o sujeito é indeterminado.",
+  "enunciado": "Considerando o trecho: “Durante o feriado prolongado, fiscalizaram-se os veículos de carga perigosa nas rodovias federais, porém ainda se carece de novos equipamentos de pesagem móvel nos postos de divisa.”, julgue o item. Nas duas ocorrências do período, o pronome “se” classifica-se como partícula apassivadora, diferenciando-se apenas pela flexão verbal exigida pelos respectivos sujeitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, “fiscalizar” não exige preposição, então “se” é partícula apassivadora e “os veículos de carga perigosa” é sujeito paciente (= os veículos foram fiscalizados). Já na segunda oração, quem carece, carece de algo; por causa da preposição “de”, o “se” atua como índice de indeterminação do sujeito, e não existe sujeito paciente.",
+  "pegadinha": "A primeira metade da análise está certa para ganhar a confiança do candidato, escondendo que “carecer de” é transitivo indireto e impede a voz passiva.",
+  "conhecimento": "Verbo transitivo direto + “se” forma voz passiva sintética; verbo transitivo indireto + “se” gera sujeito indeterminado e verbo sempre no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-03-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Passiva sintética com palavra negativa",
+  "dificuldade": 5,
+  "raciocinio": "Confira quatro pontos juntos: tempo verbal, concordância com o sujeito posposto, presença do “se” e próclise puxada pelo “não”.",
+  "enunciado": "No período “Os caminhões retidos na balança não foram liberados até o encerramento do turno”, a reescritura como “Não se liberaram os caminhões retidos na balança até o encerramento do turno” preserva a correção gramatical, o tempo verbal, o sentido original e o valor passivo da oração, impondo-se a próclise por força do advérbio de negação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A frase original está na voz passiva analítica, sem agente expresso, no pretérito perfeito (“foram liberados”). Na reescritura em passiva sintética, “liberaram” mantém o pretérito perfeito e concorda no plural com o sujeito paciente “os caminhões retidos na balança”. Além disso, o advérbio “não” atrai obrigatoriamente o pronome “se” para antes do verbo.",
+  "pegadinha": "O enunciado acumula várias exigências e coloca o sujeito depois do verbo, dando impressão de armadilha quando cada detalhe está rigorosamente correto.",
+  "conhecimento": "Na passiva sintética com palavra negativa antes do verbo, o pronome “se” fica em próclise obrigatória e o verbo concorda com o sujeito paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-03-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Colocação pronominal na passiva sintética com palavra negativa",
+  "dificuldade": 5,
+  "raciocinio": "Não olhe só tempo e plural: palavras negativas como “jamais” proíbem o pronome “se” depois do verbo.",
+  "enunciado": "Considerando o trecho: “Os autos de infração com erro formal jamais foram encaminhados ao setor de cobrança.”, julgue o item. A transposição desse período para a voz passiva sintética seria realizada em plena conformidade com a norma-padrão mediante a redação “Jamais encaminharam-se os autos de infração com erro formal ao setor de cobrança”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A concordância no plural (“encaminharam”) e o pretérito perfeito estão adequados ao sujeito paciente “os autos de infração com erro formal”. Contudo, o advérbio de sentido negativo “jamais” exige próclise obrigatória, sem pausa entre ele e o verbo. A forma correta segundo a norma-padrão é “Jamais se encaminharam”.",
+  "pegadinha": "A reescritura acerta voz, tempo verbal e concordância para desviar a atenção do erro de ênclise após palavra atrativa.",
+  "conhecimento": "Palavras negativas (“não”, “nunca”, “jamais”) atraem o pronome apassivador “se” para antes do verbo, tornando a ênclise incorreta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-04-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Articulação entre futuro do subjuntivo e futuro do pretérito",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o tempo de “mantiver” (futuro do subjuntivo) e confira se o verbo da outra oração está no futuro do presente.",
+  "enunciado": "Mantém a correção gramatical e a adequada correlação entre tempos e modos verbais o seguinte período: “Se a equipe de plantão mantiver o bloqueio preventivo na serra durante toda a madrugada, o risco de engavetamento na pista molhada diminuiria drasticamente”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A forma “mantiver” está bem conjugada no futuro do subjuntivo, mas esse tempo pede o futuro do presente na oração principal (“diminuirá”). O futuro do pretérito (“diminuiria”) só se combina com o pretérito imperfeito do subjuntivo (“Se a equipe mantivesse... diminuiria”). Misturar esses dois pares quebra a correlação verbal.",
+  "pegadinha": "O verbo irregular “mantiver” bem flexionado faz o candidato baixar a guarda e deixar passar o descompasso com “diminuiria”.",
+  "conhecimento": "Futuro do subjuntivo (“se mantiver”) combina com futuro do presente (“diminuirá”); imperfeito do subjuntivo (“se mantivesse”) combina com futuro do pretérito (“diminuiria”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-04-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Derivado de “vir” no imperfeito do subjuntivo + passiva no futuro do pretérito",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que “intervir” segue a conjugação de “vir” (“viesse” gera “interviesse”) e confira a dupla imperfeito do subjuntivo + futuro do pretérito.",
+  "enunciado": "No período “Caso a concessionária interviesse no trecho danificado ainda nesta semana, o risco de deslizamento no quilômetro quarenta seria drasticamente reduzido”, a flexão verbal de “intervir” e a correlação entre o modo subjuntivo e a locução passiva atendem integralmente à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “intervir” deriva de “vir” e segue exatamente a mesma conjugação, de modo que o pretérito imperfeito do subjuntivo é “interviesse” (e não “intervisse”). Essa forma combina corretamente com a voz passiva no futuro do pretérito (“seria reduzido”), mantendo coerente a hipótese expressa pela conjunção “caso”.",
+  "pegadinha": "A forma culta “interviesse” soa estranha a quem está acostumado ao erro comum “intervisse”, levando a julgar o item errado sem motivo.",
+  "conhecimento": "“Intervir” conjuga-se como “vir” (“interviesse”, “intervier”), e o imperfeito do subjuntivo articula-se com o futuro do pretérito (“seria reduzido”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-05-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Invariabilidade do particípio no tempo composto da voz ativa",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o verbo auxiliar: com “ter” ou “haver” na voz ativa, o particípio nunca vai para o feminino ou plural.",
+  "enunciado": "Considerando o trecho: “Nos últimos meses, as patrulhas rodoviárias têm intensificado as abordagens noturnas nos entroncamentos de maior fluxo.”, julgue o item. A flexão do particípio para “intensificadas”, concordando com o complemento “as abordagens noturnas”, constituiria variação estilística facultativa admitida pela norma-padrão na formação do tempo composto da voz ativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos tempos compostos da voz ativa, formados pelos auxiliares “ter” ou “haver” seguidos de particípio, esse particípio fica obrigatoriamente invariável no masculino singular (“têm intensificado”). A flexão de gênero e número só ocorre na voz passiva com o auxiliar “ser” (“as abordagens noturnas têm sido intensificadas”). Não existe faculdade estilística nesse caso.",
+  "pegadinha": "O rótulo técnico “variação estilística facultativa” tenta legitimar uma concordância típica da voz passiva dentro de uma frase na voz ativa.",
+  "conhecimento": "Com “ter” e “haver” na voz ativa, o particípio é sempre invariável; só varia quando acompanha o auxiliar da voz passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-05-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Acento diferencial de plural e invariabilidade de “sido” na passiva composta",
+  "dificuldade": 5,
+  "raciocinio": "Na locução passiva composta, o primeiro auxiliar concorda com o sujeito (“têm”), “sido” nunca varia e o particípio final concorda com o sujeito.",
+  "enunciado": "No período “As rodovias de acesso ao porto têm sido monitoradas por sensores eletrônicos desde o início do ano”, a supressão do acento circunflexo em “têm” acarretaria erro de concordância verbal, enquanto o particípio “sido” permanece obrigatoriamente invariável, ao contrário de “monitoradas”, que concorda em gênero e número com o sujeito paciente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O sujeito paciente é “As rodovias de acesso ao porto” (feminino plural), por isso o verbo “ter” exige acento circunflexo para marcar a terceira pessoa do plural (“têm”). O particípio “sido” está ligado ao auxiliar “ter” e, por regra dos tempos compostos, nunca varia. Já “monitoradas” liga-se ao verbo “ser” na voz passiva e concorda com “rodovias”.",
+  "pegadinha": "Mistura três regras de morfologia e concordância numa mesma afirmação longa para testar se o candidato hesita diante de algum detalhe certo.",
+  "conhecimento": "Na voz passiva em tempo composto (“têm sido monitoradas”), “têm” recebe acento no plural, “sido” é invariável e só o particípio principal varia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-06-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Impossibilidade de passiva com verbo transitivo indireto",
+  "dificuldade": 5,
+  "raciocinio": "Confira a regência de “assistir” no sentido de ver/presenciar: exige preposição “a”, logo não tem objeto direto nem admite voz passiva.",
+  "enunciado": "Considerando o trecho: “Os peritos assistiram às imagens gravadas pelas câmeras da praça de pedágio antes de lavrar o laudo.”, julgue o item. Por apresentar verbo de ação com complemento expresso, o período admite transposição em conformidade com a norma-padrão para a voz passiva analítica na forma “As imagens gravadas pelas câmeras da praça de pedágio foram assistidas pelos peritos antes de lavrar o laudo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No sentido de ver ou presenciar, o verbo “assistir” é transitivo indireto e exige a preposição “a” (“assistiram às imagens”). Como o complemento é um objeto indireto, e não um objeto direto, a norma-padrão não admite a transposição para a voz passiva analítica. O fato de haver complemento expresso não basta para formar voz passiva.",
+  "pegadinha": "A construção “as imagens foram assistidas” é muito usada na fala informal, mas viola a regência culta de “assistir” no sentido de presenciar.",
+  "conhecimento": "Sem objeto direto, não se forma voz passiva: “assistir a” (ver/presenciar) é transitivo indireto e não aceita transposição passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-06-06-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Transposição passiva condicionada à regência verbal (“assistir” = socorrer)",
+  "dificuldade": 5,
+  "raciocinio": "Veja o sentido de “assistir” na frase: quando significa prestar socorro, aceita objeto direto e pode ir para a voz passiva.",
+  "enunciado": "Considerando o trecho: “Os agentes assistiram as vítimas do engavetamento no acostamento até a chegada da ambulância.”, julgue o item. Empregado no sentido de prestar socorro, o verbo “assistir” comporta-se como transitivo direto, o que legitima a transposição do período para a voz passiva analítica na forma “As vítimas do engavetamento foram assistidas pelos agentes no acostamento até a chegada da ambulância”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando equivale a socorrer ou dar assistência, o verbo “assistir” pode ser empregado como transitivo direto, sem preposição (“assistiram as vítimas”). Havendo objeto direto (“as vítimas do engavetamento”), a passagem para a voz passiva analítica é plenamente legítima. O objeto vira sujeito paciente, o sujeito vira agente da passiva e o pretérito perfeito é mantido em “foram assistidas”.",
+  "pegadinha": "Quem decora mecanicamente que “assistir não admite voz passiva” erra ao ignorar a mudança de sentido e de regência do verbo.",
+  "conhecimento": "“Assistir” no sentido de dar assistência/socorrer é transitivo direto e admite voz passiva analítica (“foram assistidas”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-026-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Alteração de regência e mudança de função do pronome “se”",
+  "dificuldade": 5,
+  "raciocinio": "Inserir a preposição “sobre” transforma o sujeito paciente em termo preposicionado, obrigando o verbo a ir para o singular.",
+  "enunciado": "Considerando o trecho: “Ainda se discutem, na coordenação operacional, as alterações na escala de plantão.”, julgue o item. Caso se inserisse a preposição “sobre” imediatamente antes de “as alterações”, o verbo deveria passar obrigatoriamente para a terceira pessoa do singular (“discute”), e o pronome “se” deixaria de atuar como partícula apassivadora para exercer a função de índice de indeterminação do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, “discutir” é transitivo direto, “as alterações na escala de plantão” é sujeito paciente e o verbo concorda no plural com ele (= as alterações são discutidas). Ao colocar a preposição “sobre” antes desse termo, ele deixa de poder funcionar como sujeito. Assim, a frase sai da voz passiva, o “se” passa a indeterminar o sujeito e o verbo fica obrigatoriamente no singular (“discute”).",
+  "pegadinha": "Parece exagero afirmar que uma única preposição obriga o verbo ao singular e ainda muda a classificação do “se”, mas os dois efeitos ocorrem juntos.",
+  "conhecimento": "“Discutem-se as alterações” tem partícula apassivadora e sujeito plural; “Discute-se sobre as alterações” tem índice de indeterminação e verbo invariável no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-026-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Parte integrante do verbo pronominal × pronome reflexivo",
+  "dificuldade": 5,
+  "raciocinio": "Teste se o sujeito pode praticar a ação “a si mesmo”: ninguém arrepende a si mesmo, pois o “se” faz parte do próprio verbo.",
+  "enunciado": "Em “O condutor arrependeu-se imediatamente da ultrapassagem arriscada feita no acostamento”, o pronome “se” classifica-se como pronome reflexivo com função sintática de objeto direto, pois indica que o sujeito pratica e recebe simultaneamente os efeitos da ação verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “arrepender-se” é essencialmente pronominal, ou seja, só existe acompanhado do pronome que lhe integra o sentido. Nesse caso, o “se” classifica-se como parte integrante do verbo e não exerce função sintática de objeto direto. Na voz reflexiva verdadeira, o verbo pode ser usado sobre outra pessoa ou sobre si mesmo, como em “ferir-se”.",
+  "pegadinha": "Confunde verbo essencialmente pronominal (“arrepender-se”, “queixar-se”) com verbo reflexivo (“ferir-se”, “cortar-se”).",
+  "conhecimento": "Em verbos pronominais como “arrepender-se”, o “se” é parte integrante do verbo, sem função sintática de objeto direto nem valor reflexivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-056-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Passiva analítica em locução verbal com gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Na transposição de locução verbal, o auxiliar da voz ativa precisa continuar o mesmo (“vinha” vira “vinham”, e não “estavam”).",
+  "enunciado": "Considerando o trecho: “A equipe de fiscalização vinha monitorando os veículos de carga refrigerada desde a madrugada.”, julgue o item. A transposição dessa oração para a voz passiva analítica, preservando-se integralmente a correção gramatical, o auxiliar verbal e o valor aspectual original, resulta em “Os veículos de carga refrigerada estavam sendo monitorados pela equipe de fiscalização desde a madrugada”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ao transpor uma locução verbal para a voz passiva analítica, conserva-se o mesmo verbo auxiliar da ativa, e o verbo “ser” assume a forma do verbo principal. Como a ativa traz “vinha monitorando”, a transposição fiel é “vinham sendo monitorados”. A forma “estavam sendo monitorados” troca o auxiliar “vir” por “estar” e corresponderia à ativa “estava monitorando”.",
+  "pegadinha": "A reescritura com “estavam sendo” é gramaticalmente correta e parece sinônima, mas altera o auxiliar verbal e o aspecto progressivo de “vir + gerúndio”.",
+  "conhecimento": "Na passiva analítica de locução verbal, mantém-se o auxiliar original e coloca-se “ser” na forma do principal (“vinha monitorando” vira “vinham sendo monitorados”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-056-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Concordância de locução verbal na passiva sintética",
+  "dificuldade": 5,
+  "raciocinio": "Passe para a passiva analítica (“Os relatórios devem ser encaminhados”): o auxiliar “dever” vai ao plural para concordar com o sujeito.",
+  "enunciado": "No período “Devem-se encaminhar os relatórios de ocorrência ao setor competente no prazo regulamentar”, a flexão do verbo auxiliar “dever” na terceira pessoa do plural é obrigatória segundo a norma-padrão, uma vez que a oração está na voz passiva sintética e tem como sujeito paciente a expressão “os relatórios de ocorrência”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo principal “encaminhar” é transitivo direto, de modo que o “se” atua como partícula apassivadora e “os relatórios de ocorrência” é o sujeito paciente da locução. Equivale a “Os relatórios de ocorrência devem ser encaminhados”. Como o sujeito está no plural, o verbo auxiliar “dever” concorda obrigatoriamente no plural (“Devem-se encaminhar”).",
+  "pegadinha": "Por haver infinitivo depois do pronome e sujeito posposto, muitos acreditam que o singular “Deve-se encaminhar os relatórios” seria aceito ou obrigatório.",
+  "conhecimento": "Em locução verbal na passiva sintética com verbo transitivo direto, o verbo auxiliar concorda obrigatoriamente em número com o sujeito paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-071-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Manutenção do sentido fundamental × alteração das relações sintáticas",
+  "dificuldade": 5,
+  "raciocinio": "Transpor da ativa para a passiva mantém a mensagem básica e o tempo verbal, mas troca as funções sintáticas de sujeito e objeto.",
+  "enunciado": "Considerando o trecho: “A perícia técnica recolheu os vestígios metálicos no acostamento da rodovia antes da liberação do tráfego.”, julgue o item. Ao se transpor o período para a voz passiva analítica (“Os vestígios metálicos foram recolhidos pela perícia técnica no acostamento da rodovia antes da liberação do tráfego”), preservam-se o tempo verbal e o sentido fundamental, mas modificam-se as funções sintáticas internas, pois o objeto direto da ativa assume a função de sujeito paciente e o antigo sujeito torna-se agente da passiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A transposição para a voz passiva analítica conserva o pretérito perfeito (“recolheu” vira “foram recolhidos”) e transmite o mesmo fato essencial. Contudo, a estrutura sintática muda internamente: “os vestígios metálicos”, que era objeto direto na ativa, vira sujeito paciente; “a perícia técnica”, que era sujeito, transforma-se em agente da passiva (“pela perícia técnica”).",
+  "pegadinha": "Afirmar que “modificam-se as funções sintáticas” soa como defeito para quem decorou que reescritura certa nunca altera nada.",
+  "conhecimento": "Na passagem da ativa para a passiva analítica, o sentido básico e o tempo verbal permanecem, mas objeto direto vira sujeito paciente e sujeito vira agente da passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-08-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Uso coloquial do mais-que-perfeito composto em lugar do futuro do pretérito",
+  "dificuldade": 5,
+  "raciocinio": "Não julgue pelo ouvido da fala cotidiana: depois de “se fosse”, a norma-padrão pede futuro do pretérito, nunca “tinha + particípio”.",
+  "enunciado": "Em “Se o efetivo de patrulhamento fosse ampliado nas rodovias de fronteira, a fiscalização tinha coberto todos os desvios clandestinos”, a locução verbal “tinha coberto” articula-se adequadamente ao imperfeito do subjuntivo “fosse ampliado” conforme a norma-padrão, podendo substituir sem prejuízo gramatical a forma “teria coberto”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Usar “tinha coberto” (mais-que-perfeito composto do indicativo) em correlação com o imperfeito do subjuntivo é frequente na linguagem oral, mas não atende à norma-padrão escrita. Para manter a articulação culta, “Se fosse ampliado” pede o futuro do pretérito (“cobriria”), ou, para hipótese passada não realizada, “Se tivesse sido ampliado... teria coberto”.",
+  "pegadinha": "Explora uma troca muito comum na fala informal (“se fosse... tinha feito”) vestida com aparência de equivalência culta.",
+  "conhecimento": "Na norma-padrão, o pretérito imperfeito do subjuntivo combina com o futuro do pretérito, não com o mais-que-perfeito composto do indicativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a06-01-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Passiva analítica do pretérito perfeito composto × pretérito perfeito simples",
+  "dificuldade": 5,
+  "raciocinio": "Note que “têm apreendido” indica ação repetida até o presente; na passiva, só “têm sido apreendidas” preserva esse tempo e aspecto.",
+  "enunciado": "Considerando o trecho: “Nos últimos dois anos, as equipes especializadas têm apreendido cargas ilícitas em rodovias secundárias.”, julgue o item. A transposição exata dessa oração para a voz passiva analítica, preservando-se o tempo verbal e o valor aspectual de ação reiterada até o presente, produz “cargas ilícitas têm sido apreendidas pelas equipes especializadas em rodovias secundárias”, não sendo equivalente quanto ao tempo verbal a reescritura com “foram apreendidas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A locução “têm apreendido” está no pretérito perfeito composto do indicativo, tempo que expressa uma ação que se repete ou se prolonga até o presente. Na passiva analítica, o auxiliar “ser” assume esse mesmo tempo (“têm sido”) e o particípio concorda com “cargas ilícitas” (“apreendidas”). Usar “foram apreendidas” mudaria para o pretérito perfeito simples, indicando fato encerrado no passado.",
+  "pegadinha": "A ressalva final afirmando que “foram apreendidas” não equivale quanto ao tempo verbal parece rigorosa demais, mas reflete exatamente a diferença entre perfeito composto e perfeito simples.",
+  "conhecimento": "O pretérito perfeito composto na ativa (“têm apreendido”) transpõe-se para “têm sido apreendidas” na passiva, e não para “foram apreendidas”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a06-02-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Mais-que-perfeito composto × pretérito perfeito simples",
+  "dificuldade": 5,
+  "raciocinio": "“Havia encerrado” é mais-que-perfeito composto: sua forma simples correspondente termina em “-ra” (“encerrara”), não em “-ou”.",
+  "enunciado": "Considerando o trecho: “Quando a ordem de suspensão chegou ao posto, a chefe de equipe já havia encerrado a inspeção do comboio.”, julgue o item. A substituição da locução “havia encerrado” pela forma verbal simples “encerrou” manteria o mesmo tempo verbal da construção original, apenas convertendo o tempo composto em simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A locução “havia encerrado” pertence ao pretérito mais-que-perfeito composto do indicativo, usado para indicar uma ação ocorrida antes de outro fato passado (“chegou”). A forma simples equivalente a esse tempo é “encerrara”. Trocar por “encerrou” altera o tempo verbal para o pretérito perfeito simples, ainda que o advérbio “já” ajude a sugerir anterioridade.",
+  "pegadinha": "O advérbio “já” faz “já encerrou” soar natural na leitura corrida, escondendo que o tempo verbal deixou de ser mais-que-perfeito.",
+  "conhecimento": "“Tinha/havia + particípio” é pretérito mais-que-perfeito composto e corresponde à forma simples em “-ra” (“encerrara”), não ao pretérito perfeito (“encerrou”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a06-02-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Particípio de verbos abundantes na ativa e na passiva",
+  "dificuldade": 5,
+  "raciocinio": "Com “ter” e “haver” (ativa) usa-se o particípio longo (“prendido”); com “ser” e “estar” (passiva) usa-se o particípio curto (“preso”).",
+  "enunciado": "Considerando os períodos “Os policiais haviam prendido o suspeito no acostamento” e “O suspeito fora preso pelos policiais no acostamento”, ambos observam a norma-padrão quanto ao emprego do particípio de verbo abundante e expressam o mesmo tempo verbal (pretérito mais-que-perfeito), empregando-se a forma regular com o auxiliar “haver” na voz ativa e a forma irregular com o auxiliar “ser” na voz passiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “prender” é abundante porque tem dois particípios: o regular “prendido” e o irregular “preso”. Na norma-padrão, o particípio regular acompanha os auxiliares “ter” e “haver” na voz ativa (“haviam prendido”), enquanto o irregular acompanha “ser” e “estar” na voz passiva (“fora preso”). Além disso, “haviam prendido” (composto) e “fora preso” (simples) expressam igualmente o pretérito mais-que-perfeito.",
+  "pegadinha": "A forma culta “haviam prendido” costuma causar estranhamento na fala cotidiana, levando candidatos a julgar errado o que a gramática exige.",
+  "conhecimento": "Em verbos abundantes como “prender”, “extinguir” e “acender”, a forma regular vai com “ter/haver” na ativa e a irregular vai com “ser/estar” na passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a06-03-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Subjuntivo em oração subordinada dependente de verbo no passado",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o tempo do verbo principal e os marcadores passados (“na semana passada”, “daquele expediente”): exigem imperfeito do subjuntivo.",
+  "enunciado": "No período “Na reunião realizada na semana passada, o coordenador determinou que todos os servidores entreguem os relatórios assinados até o fim daquele expediente”, o emprego de “entreguem”, no presente do subjuntivo, está em consonância com a correlação verbal exigida pela norma-padrão, visto que o verbo “determinar” expressa ordem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo principal “determinou” está no passado e todo o contexto aponta para um prazo já encerrado (“na semana passada”, “até o fim daquele expediente”). Por essa razão, a norma-padrão exige o pretérito imperfeito do subjuntivo na oração subordinada (“entregassem”). O presente do subjuntivo (“entreguem”) desarticula a sequência temporal.",
+  "pegadinha": "Acerta o modo verbal (subjuntivo após verbo de ordem) para disfarçar o erro no tempo verbal (presente em vez de imperfeito).",
+  "conhecimento": "Quando o verbo principal está no pretérito e o fato subordinado situa-se no passado, usa-se o pretérito imperfeito do subjuntivo (“determinou que entregassem”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a06-09-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Supressão do agente da passiva: correção gramatical × sentido original",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas perguntas diferentes: retirar o agente mantém a frase correta, mas muda o sentido porque apaga quem fez a ação.",
+  "enunciado": "Considerando o trecho: “O plano de contingência para o feriado foi elaborado pela diretoria de operações no mês anterior.”, julgue o item. A supressão do segmento “pela diretoria de operações” preservaria tanto a correção gramatical quanto o sentido original do período, por se tratar de um termo acessório dispensável na estrutura da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Retirar “pela diretoria de operações” deixa a frase perfeitamente correta na gramática (“O plano de contingência para o feriado foi elaborado no mês anterior”). Contudo, essa retirada altera o sentido original, porque elimina a informação sobre quem elaborou o plano. Preservar a correção gramatical não significa preservar o sentido.",
+  "pegadinha": "Apoia-se na verdade de que o agente da passiva pode ser omitido sem erro gramatical para embutir a conclusão falsa de que o sentido não muda.",
+  "conhecimento": "O agente da passiva pode ser suprimido sem prejuízo da correção gramatical, mas sua omissão altera a carga informativa e o sentido original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a06-09-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Passiva analítica sem agente expresso × sujeito indeterminado",
+  "dificuldade": 5,
+  "raciocinio": "Não confunda falta de agente da ação com falta de sujeito gramatical: quem sofre a ação é o sujeito paciente explícito.",
+  "enunciado": "Em “A notificação de interdição da pista foi expedida antes do amanhecer”, a ausência de agente da passiva expresso não descaracteriza a voz passiva analítica nem torna indeterminado o sujeito da oração, o qual se classifica como sujeito paciente simples e determinado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A locução “foi expedida” (verbo “ser” + particípio) caracteriza a voz passiva analítica mesmo sem informar quem expediu o documento. O sujeito gramatical está claramente expresso e determinado: “A notificação de interdição da pista”, cujo núcleo é “notificação”. A omissão do agente da ação não transforma o sujeito paciente em indeterminado.",
+  "pegadinha": "Como não se sabe quem expediu a notificação, o candidato tende a chamar o sujeito de indeterminado, confundindo agente da ação com sujeito sintático.",
+  "conhecimento": "Na voz passiva analítica sem agente expresso, o sujeito continua determinado (é o termo paciente que concorda com o verbo).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-04-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Índice de indeterminação do sujeito com complementos no plural",
+  "dificuldade": 5,
+  "raciocinio": "Olhe a preposição depois de cada verbo (“de”, “em”): termo preposicionado não é sujeito e impede o verbo de ir ao plural.",
+  "enunciado": "Considerando o trecho: “Nos postos de fronteira, trata-se de ocorrências de alta complexidade e confia-se nos protocolos de segurança adotados pela equipe.”, julgue o item. Embora os termos “de ocorrências de alta complexidade” e “nos protocolos de segurança” estejam no plural, ambos os verbos devem permanecer obrigatoriamente na terceira pessoa do singular, por serem transitivos indiretos acompanhados de índice de indeterminação do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os verbos “tratar de” e “confiar em” exigem preposição para ligar-se aos seus complementos, sendo transitivos indiretos. Quando acompanhados do pronome “se”, não formam voz passiva, mas sim orações de sujeito indeterminado. Por isso, nenhum dos termos preposicionados funciona como sujeito, e ambos os verbos ficam obrigatoriamente na terceira pessoa do singular.",
+  "pegadinha": "Dois complementos extensos no plural tentam induzir a concordância errada (“tratam-se de”, “confiam-se nos”), muito frequente no dia a dia.",
+  "conhecimento": "Verbo transitivo indireto + “se” (índice de indeterminação) permanece sempre na terceira pessoa do singular, mesmo que o objeto indireto esteja no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-04-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Inadequação de agente da passiva expresso na voz passiva sintética",
+  "dificuldade": 5,
+  "raciocinio": "A voz passiva sintética omite quem pratica a ação; quando o agente aparece explícito (“pela comissão”), usa-se a passiva analítica.",
+  "enunciado": "A frase “Leiloaram-se trinta viaturas inservíveis pela comissão de patrimônio ao final do exercício” apresenta construção plenamente abonada pela norma-padrão, visto que a voz passiva sintética admite a explicitação do agente da passiva sempre que o sujeito paciente vier posposto ao verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na norma-padrão exigida em provas, a voz passiva sintética (verbo + “se”) serve justamente para omitir quem pratica a ação, não admitindo agente da passiva expresso. Para mencionar “pela comissão de patrimônio”, deve-se empregar a voz passiva analítica: “Trinta viaturas inservíveis foram leiloadas pela comissão de patrimônio ao final do exercício”. A posição do sujeito não autoriza o agente na sintética.",
+  "pegadinha": "Inventa uma condição técnica verossímil (“sempre que o sujeito paciente vier posposto”) para tentar validar um erro clássico da passiva sintética.",
+  "conhecimento": "A explicitação do agente da passiva pertence à voz passiva analítica; na passiva sintética, não se explicita o agente na norma-padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-05-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Transposição inversa: passiva analítica sem agente para voz ativa",
+  "dificuldade": 5,
+  "raciocinio": "Quando a passiva analítica não diz quem fez a ação, a volta para a ativa usa o verbo na terceira pessoa do plural (sujeito indeterminado).",
+  "enunciado": "Considerando o trecho: “Os estojos de munição foram recolhidos na faixa de domínio logo após a perícia inicial.”, julgue o item. A transposição dessa oração para a voz ativa, preservando-se o tempo verbal e a indeterminação de quem executou a ação, pode ser feita corretamente mediante a redação “Recolheram os estojos de munição na faixa de domínio logo após a perícia inicial”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como a frase na voz passiva analítica não informa quem recolheu os estojos, não existe agente expresso para virar sujeito na voz ativa. Nesse caso, a transposição correta emprega o verbo na terceira pessoa do plural sem sujeito expresso (“Recolheram”), o que indetermina o sujeito e mantém o pretérito perfeito. O antigo sujeito paciente (“os estojos de munição”) passa então a objeto direto.",
+  "pegadinha": "Quem decora que toda passagem da passiva para a ativa precisa puxar o agente para o início acredita erroneamente que a transposição é impossível sem agente.",
+  "conhecimento": "Passiva analítica sem agente expresso transpõe-se para a voz ativa usando o verbo na terceira pessoa do plural (sujeito indeterminado), no mesmo tempo verbal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-06-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Ambiguidade entre voz reflexiva e voz reflexiva recíproca",
+  "dificuldade": 5,
+  "raciocinio": "Com sujeito plural e verbo transitivo direto + “se”, teste se cabem tanto “a si mesmos” quanto “um ao outro”.",
+  "enunciado": "Na frase “Os dois condutores feriram-se durante a discussão no pátio do posto”, a ausência de advérbio ou de elemento contextual desambiguador permite interpretar a construção tanto na voz reflexiva (cada um ferindo a si mesmo) quanto na voz reflexiva recíproca (um ferindo o outro), exercendo o pronome “se”, em ambas as leituras, a função sintática de objeto direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com sujeito no plural (“Os dois condutores”), o pronome “se” ligado ao verbo “ferir” pode indicar que cada um se machucou sozinho (voz reflexiva) ou que eles se machucaram mutuamente (voz recíproca). Sem termos como “mutuamente” ou “entre si”, as duas leituras são possíveis. Como quem fere, fere alguém (sem preposição), o pronome “se” funciona como objeto direto nos dois casos.",
+  "pegadinha": "Afirmar dupla interpretação válida e ao mesmo tempo cobrar a função sintática do pronome “se” cria forte aparência de pegadinha.",
+  "conhecimento": "Com sujeito plural, “verbo transitivo direto + se” pode ser ambíguo entre reflexivo e recíproco, e o pronome “se” exerce função de objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-06-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Função sintática de objeto indireto do pronome reflexivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja a transitividade de “atribuir”: atribui-se algo (objeto direto) a alguém (objeto indireto = “se”, isto é, “a si mesmo”).",
+  "enunciado": "Em “O servidor atribuiu-se a responsabilidade exclusiva pelo extravio da guia de apreensão”, o pronome “se” indica voz reflexiva e exerce a função sintática de objeto direto, visto que retoma o sujeito que simultaneamente pratica e recebe os efeitos da ação verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase está de fato na voz reflexiva, pois o servidor atribuiu a responsabilidade a si mesmo. Entretanto, o verbo “atribuir” pede dois complementos: o que se atribui (“a responsabilidade exclusiva...”, objeto direto) e a quem se atribui (“a si mesmo”, representado por “se”, objeto indireto). Portanto, o pronome “se” funciona como objeto indireto, e não como objeto direto.",
+  "pegadinha": "Acerta a voz verbal e a definição geral de reflexividade para esconder o erro na classificação sintática do pronome (“objeto direto” em vez de “indireto”).",
+  "conhecimento": "O pronome reflexivo “se” funciona como objeto direto em verbos transitivos diretos (“feriu-se”), mas como objeto indireto quando o objeto direto já está expresso (“atribuiu-se a culpa”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-09-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Concordância na reescritura para voz passiva sintética",
+  "dificuldade": 5,
+  "raciocinio": "Na reescritura com “se” apassivador, puxe o termo paciente para antes do verbo: “para que os índices fossem reduzidos” pede plural.",
+  "enunciado": "Considerando o trecho: “A diretoria anunciou novas medidas operacionais para reduzir os índices de sinistros nas rodovias federais.”, julgue o item. Mantendo-se a correção gramatical e o sentido original, a oração “para reduzir os índices de sinistros” poderia ser reescrita na voz passiva sintética como “para que se reduzisse os índices de sinistros”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “reduzir” é transitivo direto, logo o “se” atua como partícula apassivadora e “os índices de sinistros” deixa de ser objeto direto para assumir a função de sujeito paciente. Como esse sujeito está no plural, o verbo precisa ir obrigatoriamente para o plural. A reescritura correta seria “para que se reduzissem os índices de sinistros”.",
+  "pegadinha": "A frase reescrita soa muito fluente na leitura rápida, escondendo um erro clássico de concordância verbal na voz passiva sintética.",
+  "conhecimento": "Na voz passiva sintética, o verbo concorda obrigatoriamente em número com o sujeito paciente, mesmo quando este aparece depois do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-09-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Concordância na passiva analítica com sujeito posposto e termo intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Ignore o adjunto intercalado entre vírgulas e ache o núcleo do sujeito posposto: “uma maleta” (singular) comanda auxiliar e particípio.",
+  "enunciado": "No período “Foi localizada, no compartimento oculto da carroceria, uma maleta com dezenas de documentos adulterados”, o emprego do auxiliar “foi” e do particípio “localizada” no singular é obrigatório segundo a norma-padrão, pois ambos concordam com o núcleo do sujeito paciente “maleta”, e não com o especificador plural “dezenas de documentos adulterados”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Colocando a frase na ordem direta, tem-se: “Uma maleta com dezenas de documentos adulterados foi localizada no compartimento oculto da carroceria”. O núcleo do sujeito paciente é “maleta”, substantivo feminino singular; “com dezenas de documentos adulterados” é apenas um especificador ligado por preposição. Por isso, tanto “foi” quanto “localizada” ficam obrigatoriamente no singular.",
+  "pegadinha": "O sujeito afastado por vírgulas e o plural chamativo no fim da frase tentam induzir o candidato a exigir ou admitir o plural (“Foram localizadas”).",
+  "conhecimento": "Na passiva analítica, auxiliar e particípio concordam com o núcleo do sujeito paciente, mesmo quando ele vem posposto e seguido de termos no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-10-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Adjunto adverbial de causa × agente da passiva em oração passiva",
+  "dificuldade": 5,
+  "raciocinio": "Teste quem praticou a ação na voz ativa: a “direção sob influência de álcool” não conduziu ninguém; ela foi o motivo da condução.",
+  "enunciado": "No período “O motorista abordado no quilômetro oitenta foi conduzido à unidade policial por direção sob influência de álcool”, o segmento “por direção sob influência de álcool” exerce a função sintática de agente da passiva, por vir introduzido pela preposição “por” em uma oração estruturada na voz passiva analítica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora a oração esteja realmente na voz passiva analítica (“foi conduzido”), o termo iniciado por “por” não indica quem praticou a ação de conduzir o motorista. Ele informa o motivo da condução, exercendo a função de adjunto adverbial de causa. O verdadeiro agente da passiva (os policiais que o conduziram) está omitido na frase.",
+  "pegadinha": "Reúne os dois sinais visuais mais associados ao agente da passiva — locução passiva e preposição “por” — para disfarçar um adjunto adverbial de causa.",
+  "conhecimento": "Nem todo termo iniciado por “por” em oração passiva é agente da passiva: só é agente o termo que vira sujeito ao passar a frase para a voz ativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-10-2",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Agente da passiva introduzido pela preposição “de”",
+  "dificuldade": 5,
+  "raciocinio": "Passe a frase para a voz ativa (“Todos os colegas da unidade respeitavam o inspetor”): o termo com “de” vira sujeito, confirmando o agente da passiva.",
+  "enunciado": "Em “O inspetor veterano era respeitado de todos os colegas da unidade”, o segmento “de todos os colegas da unidade” exerce a função sintática de agente da passiva, visto que esse termo pode ser introduzido, em determinados contextos da norma-padrão, pela preposição “de”, e não exclusivamente pela preposição “por” e suas contrações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na voz ativa, a frase equivale a “Todos os colegas da unidade respeitavam o inspetor veterano”, o que comprova que “todos os colegas da unidade” é quem pratica a ação verbal. Embora a preposição mais comum no agente da passiva seja “por” (e “pelo/pela”), a norma-padrão admite a preposição “de” em certos contextos, especialmente com verbos como “respeitar”, “estimar”, “amar” e “cercar”.",
+  "pegadinha": "Derruba quem memorizou a regra simplificada de que o agente da passiva só pode ser introduzido por “por”, “pelo” ou “pela”.",
+  "conhecimento": "O agente da passiva é regido geralmente pela preposição “por”, mas também pode ser introduzido pela preposição “de” na norma-padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q5-1",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Vozes verbais",
+  "subassunto": "Voz ativa com sujeito indeterminado × voz passiva sintética",
+  "dificuldade": 5,
+  "raciocinio": "Compare as estruturas: sem “se”, o verbo na terceira pessoa do plural está na voz ativa com sujeito indeterminado, e o termo seguinte é objeto direto.",
+  "enunciado": "Considerando os períodos “Elegeram os novos coordenadores em votação unânime” e “Elegeram-se os novos coordenadores em votação unânime”, ambos encontram-se na voz passiva e atribuem à expressão “os novos coordenadores” a função sintática de sujeito paciente, diferenciando-se apenas pelo emprego estilístico facultativo do pronome “se”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de ambas as frases omitirem quem votou, elas estão em vozes verbais diferentes. Em “Elegeram os novos coordenadores”, não há estrutura de passiva: a frase está na voz ativa com sujeito indeterminado (verbo na terceira pessoa do plural), e “os novos coordenadores” é objeto direto. Apenas em “Elegeram-se os novos coordenadores” há voz passiva sintética, em que o “se” é partícula apassivadora indispensável e “os novos coordenadores” atua como sujeito paciente.",
+  "pegadinha": "Como as duas frases escondem o autor da eleição e transmitem sentido quase idêntico, o item trata o “se” como detalhe facultativo e chama ambas de passivas.",
+  "conhecimento": "Verbo na terceira pessoa do plural sem “se” forma voz ativa com sujeito indeterminado e objeto direto; com “se” apassivador, forma voz passiva sintética e sujeito paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-01-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Sujeito",
+  "subassunto": "Sujeito posposto e pontuação proibida",
+  "dificuldade": 5,
+  "raciocinio": "Coloque a frase na ordem direta para achar o sujeito e lembre que nunca se usa vírgula entre verbo e sujeito, mesmo invertido.",
+  "enunciado": "Considere o período: “Na madrugada de domingo, após intensa neblina na serra, surgiram os caminhões retidos desde a véspera.” Nesse período, embora a expressão “os caminhões retidos desde a véspera” apareça depois do verbo, ela exerce a função de sujeito, razão pela qual se admite inserir uma vírgula logo após a forma verbal “surgiram” para destacar essa posposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa, porque “os caminhões retidos desde a véspera” é mesmo o sujeito de “surgiram”, apenas colocado depois do verbo. O erro está no final: a regra da vírgula proíbe separar o verbo do seu sujeito com uma vírgula isolada. Essa proibição vale tanto na ordem direta quanto quando o sujeito vem depois do verbo.",
+  "pegadinha": "Acerta a análise difícil do sujeito posposto para baixar a guarda e inventa uma permissão de vírgula proibida entre verbo e sujeito.",
+  "conhecimento": "Não se separa sujeito e verbo por vírgula simples, ainda que o sujeito esteja deslocado para depois do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-01-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Sujeito",
+  "subassunto": "Troca de verbo impessoal por pessoal com sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o novo verbo concorda corretamente e perceba que o antigo objeto direto de “haver” vira sujeito de “permaneciam”.",
+  "enunciado": "Considere o período: “Na madrugada de domingo, havia no posto alguns caminhões retidos na serra.” A substituição de “havia” por “permaneciam” manteria a correção gramatical do período, mas alteraria a classificação sintática do termo “alguns caminhões retidos na serra”, que deixaria de ser objeto direto para funcionar como sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com “havia” no sentido de existir, a oração não tem sujeito, e “alguns caminhões retidos na serra” funciona como objeto direto. Ao trocar por “permaneciam”, a frase continua correta na gramática, pois o verbo concorda no plural com esse termo. Com a troca, porém, “alguns caminhões retidos na serra” deixa de ser complemento e passa a ser o sujeito posposto.",
+  "pegadinha": "O item não fala em manter o sentido original, apenas a correção gramatical e a mudança de função sintática, o que engana quem rejeita a troca por alterar o sentido.",
+  "conhecimento": "Substituir o impessoal “haver” por um verbo pessoal como “permanecer” ou “existir” transforma o objeto direto em sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-02-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Sujeito",
+  "subassunto": "Pronome apassivador versus índice de indeterminação do sujeito",
+  "dificuldade": 5,
+  "raciocinio": "Veja se cada verbo pede preposição: verbo sem preposição + “se” forma voz passiva com sujeito; verbo com preposição + “se” indetermina o sujeito.",
+  "enunciado": "Considere o período: “Apreenderam-se no pátio, durante a operação noturna, duas cargas irregulares, pois já se suspeitava das notas apresentadas na barreira.” Nesse período, as duas ocorrências da partícula “se” exercem a função de índice de indeterminação do sujeito, embora apenas a primeira forma verbal concorde no plural com o termo subsequente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas o segundo “se” é índice de indeterminação do sujeito, pois “suspeitar” exige a preposição “de” e fica obrigatoriamente no singular. Na primeira oração, “apreender” não pede preposição, então o “se” é pronome apassivador e “duas cargas irregulares” é o sujeito paciente (“duas cargas irregulares foram apreendidas”). Por isso, o verbo vai ao plural e as duas partículas têm classificações diferentes.",
+  "pegadinha": "Acerta a concordância no final da frase para disfarçar o rótulo errado dado ao primeiro “se”, que é pronome apassivador.",
+  "conhecimento": "Verbo transitivo direto + “se” tem pronome apassivador e sujeito paciente; verbo transitivo indireto + “se” tem índice de indeterminação do sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-02-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Sujeito",
+  "subassunto": "Sujeito indeterminado versus oração sem sujeito",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem tem um agente desconhecido (sujeito indeterminado) de verbos impessoais que não admitem agente nenhum (oração sem sujeito).",
+  "enunciado": "Em “Confia-se nos laudos da perícia, embora haja falhas pontuais no protocolo e chova forte durante o deslocamento da equipe”, nenhuma das três orações possui sujeito determinado, mas apenas a primeira apresenta sujeito indeterminado, sendo as duas últimas orações sem sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “Confia-se nos laudos”, alguém confia, mas não se diz quem: o verbo pede a preposição “em” e, ligado ao “se”, marca sujeito indeterminado. Já “haja”, com sentido de existir, e “chova”, indicando fenômeno da natureza, são verbos impessoais e formam orações sem sujeito. Assim, nenhuma das três orações tem sujeito determinado, e só a primeira tem sujeito indeterminado.",
+  "pegadinha": "A combinação de termos restritivos (“nenhuma” e “apenas”) faz o item parecer uma generalização falsa, mas a distinção gramatical está exata.",
+  "conhecimento": "Sujeito indeterminado existe sem ser identificado; oração sem sujeito ocorre com verbos impessoais como “haver” existencial e fenômenos naturais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-03-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Oração sem sujeito",
+  "subassunto": "Locução verbal com “haver” versus “existir”",
+  "dificuldade": 5,
+  "raciocinio": "Na locução verbal, quem decide a concordância é o verbo principal: “haver” mantém o auxiliar no singular, mas “existir” exige concordância com o sujeito.",
+  "enunciado": "Na frase “Deve haver registros da ocorrência no sistema central”, a substituição da locução verbal por “Deve existir” preservaria a correção gramatical, visto que, em ambos os casos, o verbo auxiliar permanece invariável no singular por integrar uma oração sem sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com “haver” no sentido de existir, a oração não tem sujeito e o auxiliar “deve” herda a impessoalidade, ficando no singular. Já “existir” é um verbo pessoal que possui sujeito — no caso, “registros da ocorrência”, no plural. Por isso, ao fazer a troca, o auxiliar precisa ir ao plural: “Devem existir registros da ocorrência”.",
+  "pegadinha": "Trata “existir” e “haver” como equivalentes na gramática só porque têm o mesmo sentido no texto.",
+  "conhecimento": "“Existir” é verbo pessoal e leva o verbo auxiliar ao plural quando o sujeito está no plural; “haver” existencial mantém o auxiliar no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-03-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Oração sem sujeito",
+  "subassunto": "Transmissão da impessoalidade ao verbo auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Identifique as duas locuções verbais do período e confira se ambos os verbos principais são impessoais.",
+  "enunciado": "No período “Vai fazer três anos que não ocorrem falhas graves no sistema, embora possa haver ajustes pendentes”, as duas locuções verbais estão corretamente flexionadas no singular por terem como verbos principais formas impessoais que transmitem essa impessoalidade aos respectivos auxiliares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O período tem duas locuções verbais: “Vai fazer” e “possa haver”, pois “ocorrem” é um verbo sozinho concordando com “falhas graves”. Tanto “fazer” indicando tempo decorrido quanto “haver” com sentido de existir são verbos impessoais, sem sujeito. Em locuções verbais, essa impessoalidade passa para o verbo auxiliar, mantendo “vai” e “possa” obrigatoriamente no singular.",
+  "pegadinha": "A presença de “três anos” e “ajustes pendentes” no plural, além de “ocorrem” no meio da frase, tenta induzir a ideia de erro de concordância.",
+  "conhecimento": "Em locuções verbais, os verbos impessoais “fazer” (tempo decorrido) e “haver” (existir) obrigam o verbo auxiliar a ficar na 3ª pessoa do singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-04-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Valor ativo versus valor passivo em substantivo abstrato",
+  "dificuldade": 5,
+  "raciocinio": "Com substantivo abstrato e preposição “de”, veja quem pratica a ação (adjunto adnominal) e quem recebe a ação (complemento nominal).",
+  "enunciado": "Considere os períodos: “A recusa do motorista em apresentar o documento foi registrada no boletim” e “A fiscalização da carga exigiu reforço durante o feriado”. Embora “do motorista” e “da carga” se vinculem a substantivos abstratos ligados a ações, apenas o segundo termo exerce a função de complemento nominal, pois o primeiro atua como adjunto adnominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Recusa” e “fiscalização” são substantivos abstratos ligados às ações de recusar e fiscalizar. No primeiro período, o motorista é quem pratica a ação de recusar (sentido ativo), o que caracteriza adjunto adnominal. No segundo, a carga não fiscaliza nada, ela sofre a fiscalização (sentido passivo), razão pela qual “da carga” é complemento nominal.",
+  "pegadinha": "Os dois termos têm a mesma estrutura (“de” + substantivo depois de nome abstrato), levando quem não testa o sentido ativo/passivo a classificá-los igual.",
+  "conhecimento": "Ligado a substantivo abstrato de ação, o termo com preposição “de” que indica o agente é adjunto adnominal, e o que indica o alvo é complemento nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-04-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Termo preposicionado ligado a substantivo concreto",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o substantivo anterior é concreto ou abstrato: substantivo concreto nunca recebe complemento nominal.",
+  "enunciado": "Em “O colete de proteção e o relatório da chefia foram entregues ao novo agente”, o termo “de proteção” exerce a função de complemento nominal, por indicar a finalidade do substantivo “colete”, ao passo que “da chefia” funciona como adjunto adnominal, por exprimir ideia de autoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A classificação de “da chefia” como adjunto adnominal está correta, mas a de “de proteção” está errada. “Colete” é um substantivo concreto, e termos com preposição ligados a substantivos concretos nunca são complementos nominais. Nesse caso, “de proteção” apenas caracteriza o tipo de colete, funcionando como adjunto adnominal.",
+  "pegadinha": "Usa uma explicação de sentido que parece convincente (“indica a finalidade”) e acerta a segunda análise para esconder que substantivo concreto não admite complemento nominal.",
+  "conhecimento": "O complemento nominal só completa substantivos abstratos, adjetivos ou advérbios; junto a substantivo concreto, o termo preposicionado é adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-05-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicativo",
+  "subassunto": "Predicativo do sujeito deslocado versus adjunto adnominal",
+  "dificuldade": 5,
+  "raciocinio": "Troque o sujeito por “ele”: o que desaparece junto com o nome é adjunto adnominal; o que continua fora do pronome é predicativo.",
+  "enunciado": "Nas orações “O agente cansado foi substituído na metade do plantão” e “Cansado, o agente foi substituído na metade do plantão”, o adjetivo “cansado” exerce a mesma função sintática de adjunto adnominal, alterando-se apenas a ênfase estilística em razão do deslocamento e do emprego da vírgula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “cansado” está colado ao substantivo “agente” e faz parte do sujeito: ao trocar por pronome, dizemos apenas “Ele foi substituído”, o que comprova ser adjunto adnominal. Na segunda, separado por vírgula, o termo permanece fora do pronome (“Cansado, ele foi substituído”) e indica um estado momentâneo do sujeito. Assim, a segunda ocorrência não é adjunto adnominal, mas predicativo do sujeito.",
+  "pegadinha": "Sugere que deslocar um adjetivo com vírgula muda apenas o estilo, ocultando a mudança real de função sintática.",
+  "conhecimento": "O adjunto adnominal integra o termo a que se liga; o predicativo do sujeito fica fora do sujeito e pode aparecer separado por vírgula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-05-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicativo",
+  "subassunto": "Predicativo do sujeito com verbo de ação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o predicativo do sujeito não depende de verbo de ligação e faça o teste da troca do sujeito por pronome.",
+  "enunciado": "Na frase “Exausto, o agente assumiu o último turno do plantão”, o termo “Exausto” funciona como predicativo do sujeito mesmo na ausência de verbo de ligação, pois atribui um estado transitório ao sujeito e permanece externo a ele caso o sintagma “o agente” seja substituído pelo pronome “ele”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O predicativo do sujeito não ocorre apenas com verbos de ligação como “ser” ou “estar”; ele também aparece com verbos de ação, formando o chamado predicado verbo-nominal. Em “Exausto, o agente assumiu o último turno”, o adjetivo indica o estado do sujeito naquele momento. Trocando “o agente” por “ele”, temos “Exausto, ele assumiu o último turno”, o que confirma que “Exausto” está fora do sujeito e é predicativo.",
+  "pegadinha": "Quem associa predicativo do sujeito exclusivamente a verbos de ligação tende a marcar o item como errado ao ler “mesmo na ausência de verbo de ligação”.",
+  "conhecimento": "O predicativo do sujeito pode acompanhar verbo de ação (predicado verbo-nominal) e permanece fora do pronome ao se substituir o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-06-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Objeto direto preposicionado com pronome relativo “quem”",
+  "dificuldade": 5,
+  "raciocinio": "Olhe primeiro a regência do verbo “substituir”: se ele não pede preposição, o complemento continua sendo objeto direto mesmo vindo com “a”.",
+  "enunciado": "No período “O inspetor reencontrou o colega a quem havia substituído no plantão”, a expressão “a quem” exerce a função de objeto direto preposicionado, uma vez que o verbo “substituir” é transitivo direto e a preposição “a” decorre da exigência própria do pronome relativo “quem”, e não da regência verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem substitui, substitui alguém, sem preposição: portanto, “substituir” é verbo transitivo direto. Entretanto, quando o complemento é o pronome relativo “quem” referido a uma pessoa expressa antes (“o colega”), a norma-padrão exige a preposição “a”. Como a preposição não foi pedida pelo verbo, “a quem” classifica-se como objeto direto preposicionado.",
+  "pegadinha": "A presença da preposição “a” antes de “quem” induz muitos candidatos a classificar o termo automaticamente como objeto indireto.",
+  "conhecimento": "O pronome relativo “quem” exige preposição mesmo quando funciona como objeto direto de verbo transitivo direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-06-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Objeto direto preposicionado com pronome oblíquo tônico versus objeto indireto",
+  "dificuldade": 5,
+  "raciocinio": "Teste a regência de cada verbo separadamente (“elogiar alguém” versus “responder a alguém”) para distinguir a origem da preposição.",
+  "enunciado": "Em “Durante a audiência, o advogado elogiou a mim e respondeu ao juiz com serenidade”, os termos “a mim” e “ao juiz” exercem a mesma função sintática de objeto indireto, visto que ambos vêm introduzidos pela preposição “a” e completam verbos transitivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas “ao juiz” é objeto indireto, porque o verbo “responder”, no sentido de dar resposta a alguém, exige a preposição “a”. Já o verbo “elogiar” não pede preposição (quem elogia, elogia alguém), sendo transitivo direto. A preposição em “a mim” aparece só por causa do pronome oblíquo tônico “mim”, o que faz desse termo um objeto direto preposicionado.",
+  "pegadinha": "Aproxima dois complementos introduzidos pela mesma preposição “a” para sugerir que ambos têm a mesma função sintática.",
+  "conhecimento": "Com verbo transitivo direto, o pronome oblíquo tônico (“a mim”, “a ti”, “a ele”) exige preposição, formando objeto direto preposicionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-07-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto especificativo versus adjunto adnominal com preposição “de”",
+  "dificuldade": 5,
+  "raciocinio": "Teste se há identidade entre os dois nomes: março é o próprio mês (aposto), mas o relatório não é março (adjunto adnominal).",
+  "enunciado": "Considere o período: “Ao longo do mês de março, o relatório de março passou por auditoria interna.” As duas ocorrências da expressão “de março” desempenham a função sintática de aposto especificativo, visto que ambas se ligam a substantivos por meio da preposição “de” sem emprego de vírgula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira ocorrência, em “mês de março”, é realmente aposto especificativo, porque “março” nomeia e identifica o próprio substantivo “mês”. Já em “relatório de março”, não há identidade entre os termos, pois o relatório não é o mês, mas apenas um documento referente àquele período. Por isso, a segunda ocorrência funciona como adjunto adnominal.",
+  "pegadinha": "Repete exatamente a mesma expressão “de março” sem vírgula para fazer parecer que a estrutura igual garante a mesma função sintática.",
+  "conhecimento": "O aposto especificativo individualiza o nome anterior com relação de identidade (“mês de março”); sem essa identidade, a locução é adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-07-07-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto explicativo versus predicativo do sujeito isolado",
+  "dificuldade": 5,
+  "raciocinio": "Observe a classe gramatical do núcleo entre vírgulas: adjetivo indicando estado do sujeito é predicativo; termo de núcleo substantivo que retoma e explica o nome é aposto.",
+  "enunciado": "Nos períodos “O comandante, irritado, encerrou a reunião antes do horário” e “O trecho, uma descida íngreme, exige cautela redobrada”, os termos isolados por vírgulas exercem funções sintáticas distintas: “irritado” atua como predicativo do sujeito, enquanto “uma descida íngreme” funciona como aposto explicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, “irritado” é um adjetivo que mostra o estado do sujeito “o comandante” no momento em que encerrou a reunião, exercendo a função de predicativo do sujeito. No segundo, “uma descida íngreme” tem núcleo substantivo (“descida”) e serve para explicar o que é “o trecho”, estabelecendo identidade com ele. Por isso, o segundo termo isolado por vírgulas é aposto explicativo.",
+  "pegadinha": "Como ambos os termos vêm intercalados entre vírgulas logo após o sujeito, quem olha só a pontuação tende a chamar os dois de aposto explicativo.",
+  "conhecimento": "Termo adjetivo entre vírgulas indicando estado do sujeito é predicativo do sujeito; expressão nominal que explica ou define outro termo é aposto explicativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-024-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Verbo de fenômeno natural em sentido pessoal com sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “amanhecer” descreve o clima/tempo ou a condição em que pessoas se encontravam ao raiar do dia.",
+  "enunciado": "No período “Amanheceram exaustos os agentes escalados para a barreira noturna”, há oração sem sujeito, pois o verbo “amanhecer” indica fenômeno da natureza e, por essa razão, deveria ter sido mantido na terceira pessoa do singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Verbos ligados a fenômenos da natureza só são impessoais quando usados no sentido próprio do tempo ou do clima, como em “Amanheceu cedo”. Na frase apresentada, “amanhecer” significa chegar ao amanhecer em certo estado, tendo como sujeito posposto “os agentes escalados para a barreira noturna”. Logo, a oração tem sujeito simples e a concordância no plural (“Amanheceram”) está correta.",
+  "pegadinha": "Aplica mecanicamente a regra de impessoalidade dos fenômenos naturais sem notar o emprego pessoal do verbo com sujeito posposto.",
+  "conhecimento": "Verbos de fenômenos naturais passam a ter sujeito e vão ao plural quando usados fora do sentido meteorológico próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-024-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Sujeito oracional versus oração sem sujeito",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte “o que parece?” para descobrir a oração que funciona como sujeito e contraste com a impessoalidade de “deve haver”.",
+  "enunciado": "Nos períodos “Parece que o fluxo de veículos diminuiu após o meio-dia” e “Deve haver novos radares instalados na rodovia até o fim do semestre”, o verbo “Parece” tem sujeito oracional, ao passo que a locução verbal “Deve haver” forma uma oração sem sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, ao perguntar “o que parece?”, a resposta é toda a oração “que o fluxo de veículos diminuiu após o meio-dia”, que funciona como sujeito oracional do verbo “Parece”. No segundo, “haver” tem sentido de existir e é impessoal, passando essa característica ao auxiliar “deve”. Assim, a primeira construção tem sujeito na forma de oração e a segunda não tem sujeito algum.",
+  "pegadinha": "Como “Parece” aparece sozinho na 3ª pessoa do singular sem nome antes dele, muitos o confundem com verbo impessoal sem sujeito.",
+  "conhecimento": "Verbos como “parecer”, “convir” e “importar” seguidos de oração introduzida por “que” possuem sujeito oracional, não sendo orações sem sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-055-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Complemento nominal ligado a substantivo abstrato e a advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “da pista” é alvo da ação de invadir e lembre que termo preposicionado ligado a advérbio também é complemento nominal.",
+  "enunciado": "Considere o período: “A invasão da pista levou a chefia a manifestar-se favoravelmente à interdição do trecho.” Nesse período, tanto “da pista” quanto “à interdição do trecho” desempenham a função de complemento nominal, ainda que o primeiro termo complete um substantivo abstrato e o segundo complete um advérbio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “invasão da pista”, a pista sofre a ação de ser invadida, o que confere sentido passivo ao termo ligado ao substantivo abstrato “invasão”: trata-se de complemento nominal. Já “à interdição do trecho” completa o sentido incompleto do advérbio “favoravelmente” (favoravelmente a quê?). Como termos preposicionados que completam adjetivos ou advérbios são sempre complementos nominais, ambas as expressões têm a mesma função.",
+  "pegadinha": "Quem decora que complemento nominal só completa substantivo tende a rejeitar o item ao ver a ligação com o advérbio “favoravelmente”.",
+  "conhecimento": "O complemento nominal completa substantivos abstratos (com valor passivo), adjetivos e advérbios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-055-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Adjunto adnominal ativo versus complemento nominal de adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o termo ligado ao substantivo abstrato pratica ou sofre a ação, sem confundir com o termo ligado ao adjetivo.",
+  "enunciado": "No período “A decisão do superintendente foi útil à investigação interna”, os termos preposicionados “do superintendente” e “à investigação interna” exercem a função de complemento nominal, por estarem ligados, respectivamente, a um substantivo abstrato e a um adjetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas “à investigação interna” é complemento nominal, porque completa o sentido do adjetivo “útil” (útil a quê?). Em “decisão do superintendente”, embora “decisão” seja substantivo abstrato, o superintendente é quem pratica a ação de decidir, tendo sentido ativo. Por indicar o agente da ação, “do superintendente” classifica-se como adjunto adnominal.",
+  "pegadinha": "Mistura um complemento nominal indiscutível (ligado ao adjetivo “útil”) com um adjunto adnominal de sentido ativo para forçar o erro na generalização.",
+  "conhecimento": "Estar ligado a substantivo abstrato não basta para ser complemento nominal: se o termo com “de” indicar o agente, será adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q08-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Adjunto adverbial de modo versus complemento nominal em texto",
+  "dificuldade": 5,
+  "raciocinio": "Veja a que palavra cada expressão se liga: o que modifica verbo indicando modo ou meio é adjunto adverbial, não complemento nominal.",
+  "enunciado": "Considerando o trecho: “Indefeso homem, frágil máquina, arremete impávido colosso, desvia de fininho o poste e o caminhão; o ciclista por muito favor derrubou o boné. Guerreiros inimigos trituram com chio de pneus o seu diáfano esqueleto.”, julgue o item. A expressão “de fininho” exerce função de adjunto adverbial de modo, enquanto “com chio de pneus” atua como complemento nominal por apresentar preposição e especificar o substantivo “guerreiros”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A análise de “de fininho” está certa, pois indica o modo como o ciclista desvia, atuando como adjunto adverbial de modo. Porém, “com chio de pneus” não completa o substantivo “guerreiros” (que é concreto e nem aceita complemento nominal): essa expressão modifica o verbo “trituram”, indicando o modo como os guerreiros inimigos trituram o esqueleto do ciclista. Logo, os dois termos funcionam como adjuntos adverbiais.",
+  "pegadinha": "Acerta a classificação do primeiro termo e usa a presença de preposição no segundo para disfarçar um adjunto adverbial como complemento nominal.",
+  "conhecimento": "Expressão preposicionada que modifica verbo indicando modo, meio ou circunstância é adjunto adverbial, jamais complemento nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q08-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Predicativo do sujeito e objeto direto lado a lado",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem está “ferido” (o sujeito oculto) e o que sofre a ação de “golpear” (“o ar”) para separar as duas funções.",
+  "enunciado": "Considerando o trecho: “Opõe o peito magro ao para-choque do ônibus. Salta a poça d’água no asfalto. Num só corpo, touro e toureiro, golpeia ferido o ar nos cornos do guidão.”, julgue o item. Na última oração do trecho, os termos “ferido” e “o ar” não formam uma única unidade sintática: o primeiro atua como predicativo do sujeito elíptico, e o segundo, como objeto direto da forma verbal “golpeia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na última oração, o verbo “golpeia” tem sujeito elíptico (ele, o ciclista) e pede complemento sem preposição: quem golpeia, golpeia algo — no caso, “o ar”, que é objeto direto. Já o adjetivo “ferido” não qualifica “o ar”, mas descreve o estado do ciclista enquanto pratica a ação. Portanto, “ferido” é predicativo do sujeito e “o ar” é objeto direto, cada um com sua própria função.",
+  "pegadinha": "Como “ferido” vem encostado em “o ar” sem vírgula, a leitura corrida faz parecer que os dois formam um só bloco sintático.",
+  "conhecimento": "Um adjetivo sem vírgula após o verbo pode funcionar como predicativo do sujeito, separado sintaticamente do objeto direto que vem logo depois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-049-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Predicativo do sujeito versus adjunto adverbial de modo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a palavra é um adjetivo que varia em gênero e número concordando com o sujeito (predicativo) ou um advérbio invariável.",
+  "enunciado": "Considere os períodos: “O perito saiu da audiência aliviado” e “O colegiado considerou o laudo inconsistente”. No primeiro período, “aliviado” classifica-se como adjunto adverbial de modo, por acompanhar um verbo de ação e não um verbo de ligação; no segundo, “inconsistente” exerce a função de predicativo do objeto direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A análise do segundo período está certa: “inconsistente” atribui uma característica ao objeto direto “o laudo”, funcionando como predicativo do objeto. No primeiro período, porém, “aliviado” não é advérbio, mas adjetivo flexionado no masculino singular para concordar com o sujeito “o perito” (“a perita saiu aliviada”). Por atribuir estado ao sujeito junto a um verbo de ação, “aliviado” é predicativo do sujeito.",
+  "pegadinha": "Explora a ideia errada de que só existe predicativo do sujeito com verbo de ligação, rotulando o adjetivo como adjunto adverbial de modo.",
+  "conhecimento": "Adjetivo que concorda com o sujeito junto a verbo de ação exerce função de predicativo do sujeito, formando predicado verbo-nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-07-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Frase nominal com particípio de valor adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Procure se há verbo flexionado ou oração estruturada; um particípio usado como adjetivo, sem verbo auxiliar, não cria frase verbal.",
+  "enunciado": "A construção “Acesso proibido a veículos particulares” classifica-se como frase verbal, visto que o vocábulo “proibido” provém de um verbo e basta a presença de uma forma nominal de origem verbal para caracterizar a existência de oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na construção “Acesso proibido a veículos particulares”, não há verbo conjugado nem auxiliar acompanhando “proibido”. Esse vocábulo funciona ali com valor de adjetivo caracterizando o substantivo “acesso”, e não como núcleo verbal de uma oração. Por não estruturar oração em torno de um verbo, trata-se de frase nominal.",
+  "pegadinha": "Confunde a origem morfológica do particípio “proibido” com a existência de verbo ativo capaz de formar frase verbal.",
+  "conhecimento": "Frase nominal tem sentido completo sem se organizar em torno de um verbo; particípio com papel adjetivo isolado não forma frase verbal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-07-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Frase interrogativa indireta e frase optativa",
+  "dificuldade": 5,
+  "raciocinio": "Classifique a frase pela intenção de quem fala (pergunta embutida ou desejo), e não apenas pelo ponto final ou pelo subjuntivo.",
+  "enunciado": "Enquanto a frase “Perguntei se a ponte já estava liberada” configura uma frase interrogativa indireta, mesmo terminando com ponto final, a frase “Bons ventos acompanhem a equipe na viagem” classifica-se como optativa, e não como imperativa, apesar do emprego do verbo no presente do subjuntivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, há uma pergunta inserida dentro da afirmação por meio do “se”, sem ponto de interrogação: isso define a interrogativa indireta. Na segunda, o verbo “acompanhem” está no presente do subjuntivo para expressar um voto ou desejo favorável, e não uma ordem direta a alguém. Como a intenção é desejar algo, a frase é optativa, e não imperativa.",
+  "pegadinha": "O ponto final na primeira frase e o verbo que lembra o modo imperativo na segunda fazem parecer que pelo menos uma classificação está trocada.",
+  "conhecimento": "A interrogativa indireta dispensa o ponto de interrogação, e a frase optativa expressa desejo por meio do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-01-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Concordância na passiva sintética versus sujeito indeterminado",
+  "dificuldade": 5,
+  "raciocinio": "Compare a transitividade dos dois verbos: “leiloar” exige objeto direto e vai ao plural com o sujeito paciente; “precisar de” fica sempre no singular.",
+  "enunciado": "Na frase “Leiloam-se viaturas antigas no pátio da unidade e precisa-se de motoristas habilitados para o transporte”, a substituição de “Leiloam-se” por “Leiloa-se” preservaria a correção gramatical, pois o pronome “se” indetermina o sujeito em ambas as orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas em “precisa-se de motoristas” o “se” indetermina o sujeito, pois o verbo “precisar” exige a preposição “de” e fica obrigatoriamente no singular. Já “leiloar” não pede preposição, formando voz passiva sintética (“viaturas antigas são leiloadas”), cujo sujeito é “viaturas antigas”. Por isso, trocar “Leiloam-se” por “Leiloa-se” quebraria a concordância obrigatória com o sujeito no plural.",
+  "pegadinha": "Coloca duas estruturas muito parecidas com “se” na mesma frase para sugerir que ambas aceitam o verbo no singular.",
+  "conhecimento": "Na voz passiva sintética (verbo transitivo direto + “se”), o verbo concorda obrigatoriamente com o sujeito paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-01-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Sujeito indeterminado com verbo intransitivo e transitivo indireto",
+  "dificuldade": 5,
+  "raciocinio": "Confirme que nem verbo intransitivo nem verbo transitivo indireto admitem voz passiva sintética, travando ambos na 3ª pessoa do singular.",
+  "enunciado": "Em “Vive-se com tensão nos trechos sem sinalização e trata-se de ocorrências complexas no plantão noturno”, ambas as orações têm sujeito indeterminado, razão pela qual os verbos devem manter-se obrigatoriamente na terceira pessoa do singular, ainda que “ocorrências complexas” esteja no plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, “viver” é verbo intransitivo ligado ao “se”, o que indetermina o sujeito e exige o singular. Na segunda, “tratar” (no sentido de referir-se a) exige a preposição “de”, sendo transitivo indireto; por isso, “de ocorrências complexas” é objeto indireto, e não sujeito. Em ambos os casos, o “se” é índice de indeterminação do sujeito e impede o verbo de ir ao plural.",
+  "pegadinha": "O plural em “ocorrências complexas” e o termo restritivo “obrigatoriamente” tentam convencer o candidato de que “trata-se” poderia ir ao plural.",
+  "conhecimento": "Verbo intransitivo ou transitivo indireto acompanhado de “se” apresenta sujeito indeterminado e fica sempre na 3ª pessoa do singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-02-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Troca cruzada entre verbos impessoais e pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Aplique as duas substituições juntas e confira tanto a concordância de cada verbo quanto a troca de papel entre sujeito e objeto direto.",
+  "enunciado": "Considere o período: “Houve diversas reclamações sobre o atendimento noturno, embora existam, ainda hoje, poucos postos ativos na rodovia.” A correção gramatical seria mantida caso se substituísse “Houve” por “Ocorreram” e “existam” por “haja”, mas essa dupla troca inverteria a classificação sintática dos termos “diversas reclamações” e “poucos postos ativos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, “Houve” é impessoal e tem “diversas reclamações” como objeto direto, enquanto “existam” é pessoal e tem “poucos postos ativos” como sujeito. Trocando “Houve” por “Ocorreram” e “existam” por “haja”, a gramática continua correta (“Ocorreram diversas reclamações... embora haja... poucos postos ativos”). Com isso, as funções se invertem: “diversas reclamações” vira sujeito de “Ocorreram”, e “poucos postos ativos” vira objeto direto de “haja”.",
+  "pegadinha": "Exige checar simultaneamente concordância, modo subjuntivo (“haja”) e inversão dupla de funções sintáticas no mesmo período.",
+  "conhecimento": "“Haver” no sentido de existir é impessoal e pede objeto direto; “existir” e “ocorrer” são pessoais e concordam com o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-03-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Ambiguidade entre adjunto adnominal e predicativo do objeto",
+  "dificuldade": 5,
+  "raciocinio": "Teste as duas interpretações possíveis: “qual porta foi encontrada” (adjunto) versus “em que estado a porta foi encontrada” (predicativo).",
+  "enunciado": "Na frase “A equipe encontrou a porta arrombada ao chegar ao depósito”, o termo “arrombada” admite duas análises sintáticas distintas conforme o sentido pretendido: funciona como adjunto adnominal se apenas especifica qual porta foi encontrada, ou como predicativo do objeto se expressa o estado em que a porta foi encontrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A frase permite duas leituras diferentes, que mudam a análise de “arrombada”. Se o objetivo é identificar qual porta, entre várias, a equipe localizou, “arrombada” faz parte do objeto direto e atua como adjunto adnominal (“encontrou-a”). Se a ideia é dizer o estado em que a porta estava no momento em que a equipe chegou, “arrombada” fica fora do núcleo do objeto e atua como predicativo do objeto (“encontrou-a arrombada”).",
+  "pegadinha": "Muita gente aprende que cada termo tem uma única função fixa e duvida que a mesma frase admita duas classificações sintáticas válidas.",
+  "conhecimento": "Com verbos como “encontrar”, “ver” e “deixar”, um adjetivo após o objeto direto pode gerar ambiguidade entre adjunto adnominal e predicativo do objeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-03-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Teste do pronome oblíquo para predicativo do objeto",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que sobra fora do pronome “-na”: se o termo permanece fora do pronome que substituiu o objeto, ele é predicativo do objeto.",
+  "enunciado": "No período “Os parlamentares tornaram a norma mais severa após o debate”, a possibilidade de reescrever o trecho como “Os parlamentares tornaram-na mais severa” comprova que “mais severa” integra o objeto direto como adjunto adnominal de “norma”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A reescrita “tornaram-na mais severa” está correta, mas prova exatamente o contrário do que afirma o item. Quando um termo é adjunto adnominal, ele desaparece junto com o substantivo na troca pelo pronome (“tornaram-na”). Como “mais severa” sobra fora do pronome “-na”, fica comprovado que esse termo não integra o objeto direto, exercendo a função de predicativo do objeto.",
+  "pegadinha": "Apresenta o teste gramatical correto e a reescrita perfeita, mas inverte a conclusão final entre predicativo do objeto e adjunto adnominal.",
+  "conhecimento": "No teste do pronome oblíquo, o adjunto adnominal some com o substantivo; o predicativo do objeto permanece fora do pronome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-04-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Predicado nominal versus predicado verbo-nominal",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o verbo é de ligação ou de ação: predicativo do objeto nunca forma predicado nominal.",
+  "enunciado": "Nos períodos “A testemunha parecia nervosa durante o depoimento” e “O juiz considerou a prova ilícita na sentença”, ambos os predicados classificam-se como nominais, visto que nos dois casos há um predicativo atribuindo característica a um termo da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas o primeiro período tem predicado nominal, pois “parecia” é verbo de ligação e “nervosa” é predicativo do sujeito. No segundo, “considerou” é verbo de ação (nocional) e “ilícita” é predicativo do objeto direto “a prova”. Sempre que existe verbo nocional acompanhado de predicativo — do sujeito ou do objeto —, o predicado é verbo-nominal, nunca nominal.",
+  "pegadinha": "Parte da ideia verdadeira de que ambos têm predicativo para esconder que o predicado nominal só admite verbo de ligação e predicativo do sujeito.",
+  "conhecimento": "Predicado nominal exige verbo de ligação + predicativo do sujeito; verbo nocional + predicativo forma predicado verbo-nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-04-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Predicado verbo-nominal com predicativo substantivo e adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o verbo nocional e o predicativo em cada oração, lembrando que um substantivo (“síndico”) também pode ser predicativo do objeto.",
+  "enunciado": "Considere o período: “Os moradores elegeram o vizinho síndico, e os agentes voltaram exaustos da operação.” As duas orações possuem predicado verbo-nominal, embora a primeira traga um predicativo do objeto de natureza substantiva e a segunda apresente um predicativo do sujeito de natureza adjetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, “elegeram” é verbo nocional, “o vizinho” é objeto direto e o substantivo “síndico” funciona como predicativo do objeto (“elegeram-no síndico”). Na segunda, “voltaram” também é verbo nocional e o adjetivo “exaustos” indica o estado do sujeito “os agentes”, sendo predicativo do sujeito. Como as duas orações juntam verbo de ação e predicativo, ambas têm predicado verbo-nominal.",
+  "pegadinha": "Candidatos costumam achar que predicativo só pode ser adjetivo e desconfiam de “síndico” como predicativo do objeto.",
+  "conhecimento": "O predicativo pode ter núcleo adjetivo ou substantivo, e tanto o predicativo do sujeito quanto o do objeto formam predicado verbo-nominal com verbo nocional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-05-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Vocativo versus sujeito no início da frase",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie “de quem se fala” (sujeito) de “com quem se fala” (vocativo, que sempre exige pontuação).",
+  "enunciado": "Nas frases “Cidadão consciente também respeita a sinalização das vias” e “Ouça, cidadão, as orientações do agente no bloqueio”, o substantivo “cidadão” exerce a função de vocativo em ambos os contextos, embora apenas no segundo caso o isolamento por vírgulas seja obrigatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “Cidadão consciente” é de quem se fala, funcionando como sujeito do verbo “respeita”, e não como chamado a um interlocutor. Somente na segunda frase “cidadão” é a pessoa com quem se fala, exercendo a função de vocativo. Além disso, todo vocativo exige pontuação obrigatória para separá-lo do restante da oração.",
+  "pegadinha": "A posição inicial de “Cidadão consciente” faz a expressão lembrar um chamamento, e a segunda cláusula tenta inventar um vocativo sem vírgula obrigatória.",
+  "conhecimento": "O vocativo serve para chamar o interlocutor e vem obrigatoriamente isolado por pontuação; sem essa função e sem pausa, o termo inicial pode ser o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-05-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Aposto enumerativo e aposto explicativo com dois-pontos e travessões",
+  "dificuldade": 5,
+  "raciocinio": "Observe se os trechos destacados apenas explicam ou desdobram um termo anterior com a mesma referência, mesmo usando dois-pontos ou travessões.",
+  "enunciado": "Nos períodos “Ofereceram-lhe duas saídas: transferência ou licença” e “Ela — a perita responsável pelo laudo — chegou antes de todos ao local”, os trechos “transferência ou licença” e “a perita responsável pelo laudo” exercem a mesma função sintática geral de aposto, distinguindo-se apenas pela classificação específica, sendo o primeiro enumerativo e o segundo explicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, “transferência ou licença” lista quais são as “duas saídas” anunciadas antes dos dois-pontos, caracterizando um aposto enumerativo. No segundo, “a perita responsável pelo laudo” retoma e explica quem é o sujeito “Ela”, isolado por travessões, o que caracteriza um aposto explicativo. Portanto, ambos exercem a função geral de aposto, diferindo apenas no tipo.",
+  "pegadinha": "O uso de dois-pontos no primeiro período e travessões no segundo leva quem só associa aposto a vírgulas a achar que se trata de funções diferentes.",
+  "conhecimento": "O aposto pode ser marcado por vírgulas, travessões, parênteses ou dois-pontos, assumindo tipos como explicativo, enumerativo, resumitivo e especificativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-06-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Sujeito oracional reduzido de infinitivo e concordância",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte “o que cumpre?”: quando a resposta é uma oração inteira, o verbo principal fica obrigatoriamente na 3ª pessoa do singular.",
+  "enunciado": "No período “Cumpre respeitar rigorosamente os prazos legais previstos no regulamento”, a oração reduzida “respeitar rigorosamente os prazos legais previstos no regulamento” exerce a função de sujeito da forma verbal “Cumpre”, razão pela qual esse verbo permanece na terceira pessoa do singular mesmo diante da expressão plural “os prazos legais”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao perguntar “o que é que cumpre?”, a resposta não é apenas “os prazos legais”, mas toda a ação “respeitar rigorosamente os prazos legais previstos no regulamento”. Essa oração no infinitivo funciona como sujeito oracional de “Cumpre”, enquanto “os prazos legais” é o objeto direto de “respeitar”. Sempre que o sujeito é uma oração, o verbo principal fica na 3ª pessoa do singular.",
+  "pegadinha": "A presença de “os prazos legais” no plural tenta induzir a concordância errada ou fazer pensar que “Cumpre” é verbo impessoal sem sujeito.",
+  "conhecimento": "Quando o sujeito de um verbo é uma oração inteira (sujeito oracional), o verbo da oração principal permanece na 3ª pessoa do singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-06-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Sujeito oculto versus sujeito indeterminado na 3ª pessoa do plural",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a 1ª pessoa do plural (sujeito oculto “nós”) da 3ª pessoa do plural sem referente no contexto (sujeito indeterminado).",
+  "enunciado": "Considere o período isolado: “Ficamos de plantão durante toda a madrugada, mas disseram no rádio que a rodovia só será liberada ao amanhecer.” Os verbos “Ficamos” e “disseram” têm sujeito oculto, visto que, em ambos os casos, a desinência verbal permite identificar o pronome pessoal correspondente (“nós” e “eles”).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas “Ficamos” apresenta sujeito oculto (ou desinencial), porque a terminação verbal indica exatamente o pronome “nós”. Já em “disseram no rádio”, sem nenhuma pessoa citada antes no contexto, a 3ª pessoa do plural indica que não se sabe ou não se quer dizer quem falou. Na gramática normativa, esse caso classifica-se como sujeito indeterminado, e não como sujeito oculto.",
+  "pegadinha": "Usa a explicação aparente de que “disseram” combina com “eles” para confundir sujeito indeterminado com sujeito oculto.",
+  "conhecimento": "Verbo na 3ª pessoa do plural sem referente expresso no contexto forma sujeito indeterminado; na 1ª ou 2ª pessoa sem pronome escrito, o sujeito é oculto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-07-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Deslocamento de palavra denotativa e mudança de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual termo vem imediatamente depois de “apenas” em cada frase para notar a mudança de quem ou do que está sendo restringido.",
+  "enunciado": "A reescrita do período “Apenas o agente conferiu o armamento antes do turno” como “O agente apenas conferiu o armamento antes do turno” mantém tanto a correção gramatical quanto o sentido original, pois a simples mudança de posição do termo “apenas” antes do verbo produz efeito meramente enfático.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A reescrita mantém a correção gramatical, mas altera o sentido do período. Na frase original, “apenas” incide sobre “o agente”, indicando que somente ele — e nenhuma outra pessoa — conferiu o armamento. Na reescrita, “apenas” recai sobre o verbo “conferiu”, passando a indicar que essa foi a única ação feita pelo agente, sem limpar ou guardar o equipamento, por exemplo.",
+  "pegadinha": "Acerta que a nova frase é gramaticalmente correta para disfarçar a mudança de sentido provocada pelo deslocamento de “apenas”.",
+  "conhecimento": "Palavras restritivas como “apenas” e “só” alteram o sentido da frase conforme o termo a que se associam imediatamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-08-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Frase imperativa sem ponto de exclamação",
+  "dificuldade": 5,
+  "raciocinio": "Observe o modo verbal (“Desliguem”) e a intenção de ordem ou instrução, sem se deixar enganar pelo ponto final.",
+  "enunciado": "Na frase “Desliguem os celulares antes do início da audiência.”, o emprego do ponto final, em lugar do ponto de exclamação, não impede a classificação como frase imperativa, pois o tipo de frase define-se pela intenção comunicativa e pelo modo verbal, e não exclusivamente pela pontuação final.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “Desliguem” está no modo imperativo e expressa uma ordem ou orientação dirigida aos presentes. Embora frases imperativas apareçam muitas vezes com ponto de exclamação, elas também podem terminar com ponto final, sobretudo em avisos formais. Assim, o que define a frase como imperativa é o valor de comando expresso pelo verbo, e não apenas o sinal de pontuação.",
+  "pegadinha": "Associa o ponto final à frase declarativa para fazer o candidato duvidar de que uma frase terminada em ponto final possa ser imperativa.",
+  "conhecimento": "A frase imperativa expressa ordem, pedido ou instrução e pode ser encerrada tanto por ponto de exclamação quanto por ponto final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-09-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Frase nominal, locução verbal e período",
+  "dificuldade": 5,
+  "raciocinio": "Conte núcleos verbais, não palavras soltas: uma locução verbal inteira conta como uma única oração.",
+  "enunciado": "No enunciado “Atenção máxima no trecho! O caminhão irregular deverá ter sido removido antes da madrugada.”, o primeiro segmento constitui frase nominal, e o segundo forma período composto, uma vez que a sequência “deverá ter sido removido” reúne auxiliares e verbo principal com funções distintas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte é mesmo frase nominal, pois transmite sentido completo sem nenhum verbo. Porém, no segundo trecho, “deverá ter sido removido” é uma única locução verbal formada por três auxiliares e um verbo principal, valendo como um só núcleo de ação. Como existe apenas uma oração, o período é simples, e não composto.",
+  "pegadinha": "Misturar uma primeira parte verdadeira com uma locução verbal de quatro palavras para induzir o candidato a contar mais de uma oração.",
+  "conhecimento": "Uma locução verbal, mesmo longa e na voz passiva, funciona como um único verbo e forma apenas uma oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-09-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Tempo composto e período simples",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “havia cometido” e “cometera” valem ambos como um só núcleo verbal na frase.",
+  "enunciado": "No período “Antes da blitz, o condutor já havia cometido duas infrações graves naquela rodovia federal.”, a substituição da forma composta “havia cometido” por “cometera” preserva a classificação de período simples, pois ambas as estruturas correspondem a uma única oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão “havia cometido” é um tempo composto que equivale a uma única forma verbal (“cometera”). Como não há outro verbo na frase, o período original já é simples e continua simples depois da troca. O sentido de ação passada anterior a outro momento também se mantém.",
+  "pegadinha": "Fazer a afirmação parecer falsa levando o candidato a achar que “havia cometido” formava período composto por ter duas palavras.",
+  "conhecimento": "Tempos compostos (auxiliar “ter” ou “haver” + particípio) contam como um único núcleo verbal e geram apenas uma oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-10-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Sujeito simples com adjuntos coordenados",
+  "dificuldade": 5,
+  "raciocinio": "Encontre o núcleo do sujeito ignorando os termos com preposição que apenas o especificam.",
+  "enunciado": "Na oração “Atuaram na operação noturna os agentes da fiscalização viária e da equipe de resgate.”, o sujeito classifica-se como composto, uma vez que está posposto ao verbo no plural e apresenta dois termos ligados pela conjunção “e”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O sujeito da oração é “os agentes da fiscalização viária e da equipe de resgate”, que possui apenas um núcleo: “agentes”. As expressões “da fiscalização viária” e “da equipe de resgate” vêm com preposição e servem apenas para detalhar quem são esses agentes. Por ter um único núcleo, o sujeito é simples, ainda que esteja no plural e depois do verbo.",
+  "pegadinha": "Usar o verbo no plural e a conjunção “e” entre dois adjuntos adnominais para simular um sujeito composto.",
+  "conhecimento": "Sujeito composto exige dois ou mais núcleos sem preposição; um único núcleo no plural com adjuntos ligados por “e” continua sendo sujeito simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a07-10-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Sujeito composto posposto ao verbo",
+  "dificuldade": 5,
+  "raciocinio": "Conte quantos núcleos formam o sujeito depois do verbo, sem se deixar enganar pelo verbo no singular.",
+  "enunciado": "Em “Compareceu ao posto rodoviário o inspetor de plantão e a chefe da perícia.”, o sujeito classifica-se como composto, mesmo com o verbo flexionado no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A classificação do sujeito depende da quantidade de núcleos, e não do fato de o verbo estar no singular ou no plural. Na frase, há dois núcleos ligados pela conjunção “e”: “inspetor” e “chefe”, formando sujeito composto. Como esse sujeito vem depois do verbo, a gramática permite que o verbo concorde no singular apenas com o núcleo mais próximo (“inspetor”).",
+  "pegadinha": "Induzir o erro pela aparência do verbo no singular (“Compareceu”), que muitos associam automaticamente a sujeito simples.",
+  "conhecimento": "Quando o sujeito composto vem depois do verbo, este pode ficar no singular concordando com o núcleo mais próximo, sem alterar a classificação do sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-01-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Complemento nominal × adjunto adnominal",
+  "dificuldade": 5,
+  "raciocinio": "Compare o papel de cada termo junto ao substantivo abstrato: quem pratica é adjunto; quem sofre é complemento.",
+  "enunciado": "No período “A atuação dos agentes impediu a destruição das provas no local do acidente.”, os termos “dos agentes” e “das provas” exercem funções sintáticas distintas, sendo o primeiro adjunto adnominal e o segundo complemento nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois termos têm a mesma aparência com a preposição “de”, mas exercem papéis opostos junto aos substantivos abstratos. Em “atuação dos agentes”, os agentes praticam a ação de atuar, o que caracteriza adjunto adnominal. Já em “destruição das provas”, as provas sofrem a ação de ser destruídas, o que caracteriza complemento nominal.",
+  "pegadinha": "Apresentar dois termos com estrutura idêntica (“dos/das” + substantivo) ligados a substantivos abstratos para confundir agente e paciente.",
+  "conhecimento": "Junto a substantivo abstrato, o termo preposicionado com sentido ativo (agente) é adjunto adnominal, e o com sentido passivo (paciente) é complemento nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-01-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Valor agente × valor paciente no substantivo abstrato",
+  "dificuldade": 5,
+  "raciocinio": "Teste se o termo pratica ou sofre a ação indicada por cada substantivo abstrato.",
+  "enunciado": "Na frase “O depoimento da testemunha confirmou o roubo do veículo da servidora.”, os termos “da testemunha” e “do veículo” exercem ambos a função de complemento nominal, pois se ligam a substantivos abstratos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas “do veículo” funciona como complemento nominal, porque o veículo sofre a ação expressa pelo substantivo “roubo”. Em “depoimento da testemunha”, é a testemunha quem pratica a ação de depor, assumindo papel ativo. Por indicar o agente da ação, “da testemunha” classifica-se como adjunto adnominal, e não como complemento nominal.",
+  "pegadinha": "Generalizar com “ambos” aproveitando que os dois termos se ligam a substantivos abstratos, escondendo que um é agente e o outro é paciente.",
+  "conhecimento": "Ligar-se a substantivo abstrato não basta para ser complemento nominal: é preciso verificar se o termo sofre (complemento) ou pratica (adjunto) a ação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-02-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Complemento nominal × objeto indireto",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual classe de palavra o termo completa: verbo pede objeto; nome (substantivo, adjetivo ou advérbio) pede complemento nominal.",
+  "enunciado": "No trecho “A equipe agiu favoravelmente ao motorista, mantendo estrita obediência às regras do posto.”, o termo “ao motorista” é complemento nominal, enquanto “às regras” exerce a função de objeto indireto por corresponder ao complemento exigido pelo verbo “obedecer”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O termo “ao motorista” completa o advérbio “favoravelmente” e, por isso, é mesmo complemento nominal. Já “às regras” não está ligado a um verbo, e sim ao substantivo abstrato “obediência”. Mesmo que o verbo parecido (“obedecer”) peça objeto indireto, quando o núcleo na frase é um substantivo, o complemento passa a ser complemento nominal.",
+  "pegadinha": "Acertar o complemento nominal de advérbio na primeira parte e usar a ligação com o verbo “obedecer” para disfarçar um complemento nominal de objeto indireto.",
+  "conhecimento": "Objeto indireto completa exclusivamente verbos; termo preposicionado que completa substantivo abstrato derivado de verbo é complemento nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-02-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Complemento nominal de adjetivo e de advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a classe de “atento” e de “paralelamente”: termos preposicionados que completam adjetivo ou advérbio são sempre complementos nominais.",
+  "enunciado": "No período “O agente permaneceu atento às manobras e seguiu paralelamente ao comboio.”, os termos “às manobras” e “ao comboio” desempenham a mesma função sintática, a de complemento nominal, ainda que se vinculem a classes gramaticais diferentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Termos com preposição que completam o sentido de um adjetivo ou de um advérbio sempre exercem a função de complemento nominal. Na frase, “às manobras” completa o adjetivo “atento”, enquanto “ao comboio” completa o advérbio “paralelamente”. Assim, ambos têm a mesma função sintática apesar de ligados a classes de palavras distintas.",
+  "pegadinha": "Criar desconfiança ao dizer que termos ligados a classes diferentes (adjetivo e advérbio) têm a mesma função sintática, levando o candidato a classificar “ao comboio” como objeto indireto de “seguiu”.",
+  "conhecimento": "O complemento nominal completa o sentido de três classes: substantivo abstrato, adjetivo e advérbio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-03-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Objeto indireto e limite do teste do “lhe”",
+  "dificuldade": 5,
+  "raciocinio": "Confira a regência de “assistir” no sentido de presenciar: ser objeto indireto depende de o verbo exigir a preposição, mesmo sem aceitar “lhe”.",
+  "enunciado": "Na frase “O inspetor assistiu à colisão na curva da rodovia.”, o termo “à colisão” não exerce a função de objeto indireto, pois, por não se referir a pessoa, não pode ser substituído pelo pronome “lhe”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No sentido de ver ou presenciar, o verbo “assistir” exige a preposição “a”, o que faz de “à colisão” seu objeto indireto. É verdade que esse verbo, nesse sentido, não aceita a troca por “lhe” (usa-se “a ela”), mas isso não muda a função sintática do termo. O macete do “lhe” ajuda a reconhecer muitos objetos indiretos, porém não serve como regra absoluta para todos os verbos.",
+  "pegadinha": "Usar uma premissa verdadeira sobre o pronome “lhe” para negar a função de objeto indireto de um complemento exigido pelo verbo.",
+  "conhecimento": "Nem todo objeto indireto admite substituição por “lhe”; o critério decisivo é o termo preposicionado ser exigido pela regência do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-03-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Objeto indireto × adjunto adverbial preposicionado",
+  "dificuldade": 5,
+  "raciocinio": "Separe o termo obrigatório exigido pelo verbo (aceita “lhe”) da circunstância de tempo que pode ser retirada da frase.",
+  "enunciado": "No período “O chefe do posto comunicou a ocorrência ao supervisor na madrugada de domingo.”, embora os termos “ao supervisor” e “na madrugada de domingo” sejam introduzidos por preposição, apenas o primeiro é exigido pela regência verbal, podendo ser substituído pelo pronome “lhe” ligado ao verbo (“comunicou-lhe”) sem prejuízo gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem comunica, comunica algo a alguém: por isso, “ao supervisor” é exigido pelo verbo e atua como objeto indireto, aceitando a troca por “lhe” (“comunicou-lhe a ocorrência”). Já “na madrugada de domingo” também traz preposição (“em” + “a”), mas apenas informa o tempo da ação e pode ser retirado sem quebrar o sentido do verbo. Assim, o primeiro é objeto indireto e o segundo é adjunto adverbial.",
+  "pegadinha": "Juntar dois termos preposicionados e a troca por “comunicou-lhe” numa afirmação longa com cara de armadilha, testando se o candidato confia na regência de “comunicar”.",
+  "conhecimento": "Ter preposição não define o objeto indireto: ele precisa ser exigido pelo verbo, ao passo que o adjunto adverbial acrescenta uma circunstância acessória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-07-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Adjunto adverbial de instrumento × modo",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o objeto usado na ação (instrumento) da maneira como a ação é feita (modo), mesmo com a mesma preposição “com”.",
+  "enunciado": "No trecho “O agente sinalizou o desvio com lanternas e abordou o motorista com cautela.”, os termos “com lanternas” e “com cautela” exercem a função de adjunto adverbial e expressam a mesma circunstância, a de modo, por serem ambos introduzidos pela preposição “com”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois termos realmente são adjuntos adverbiais iniciados pela preposição “com”, mas indicam circunstâncias diferentes. “Com lanternas” aponta o objeto físico usado para sinalizar, caracterizando adjunto adverbial de instrumento. Apenas “com cautela” (que equivale a “cautelosamente”) indica a maneira como a abordagem ocorreu, sendo adjunto adverbial de modo.",
+  "pegadinha": "Apoiar-se na mesma preposição “com” para igualar instrumento (objeto usado) e modo (maneira de agir).",
+  "conhecimento": "A preposição “com” pode introduzir circunstâncias distintas: objeto usado indica instrumento; maneira de agir indica modo; pessoa junto indica companhia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-07-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Circunstâncias de causa, instrumento e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Faça as três perguntas ao verbo na ordem da frase: por quê? (causa), com que objeto? (instrumento) e para quê? (finalidade).",
+  "enunciado": "No período “Em virtude do deslizamento, o agente bloqueou o acesso com barreiras metálicas para proteção dos motoristas.”, os adjuntos adverbiais presentes na frase indicam, na ordem em que aparecem, circunstâncias de causa, instrumento e finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Em virtude do deslizamento” responde por que o acesso foi bloqueado, indicando causa. “Com barreiras metálicas” mostra o objeto empregado para fazer o bloqueio, indicando instrumento. Por fim, “para proteção dos motoristas” responde para que a medida foi tomada, indicando finalidade.",
+  "pegadinha": "Reunir três circunstâncias parecidas na mesma frase para testar se o candidato confunde causa com finalidade ou instrumento com modo.",
+  "conhecimento": "Causa mostra o motivo anterior à ação (“por quê?”), instrumento indica o objeto usado e finalidade expressa o objetivo pretendido (“para quê?”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-08-1",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Vírgula facultativa em adjunto adverbial curto deslocado",
+  "dificuldade": 5,
+  "raciocinio": "Meça o tamanho do adjunto adverbial deslocado para o início: se for curto, a vírgula pode ser retirada sem erro.",
+  "enunciado": "No período “Na véspera, os agentes revisaram os equipamentos no posto avançado.”, a supressão da vírgula logo após “véspera” preservaria a correção gramatical e o sentido original da frase, pois o adjunto adverbial deslocado é de pequena extensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando um adjunto adverbial curto aparece deslocado no começo da frase, o uso da vírgula é facultativo. Como “Na véspera” tem apenas duas palavras e sua ligação direta com o sujeito não gera confusão de leitura, retirar a vírgula mantém a frase correta e com o mesmo sentido. A obrigatoriedade da vírgula vale para adjuntos deslocados longos.",
+  "pegadinha": "Levar o candidato a marcar erro por decorar de forma rígida que todo adjunto adverbial deslocado exige vírgula.",
+  "conhecimento": "A vírgula após adjunto adverbial de pequena extensão deslocado para o início da oração é facultativa, desde que não gere ambiguidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a08-08-2",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Termos da oração",
+  "subassunto": "Vírgula dupla em adjunto adverbial longo intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Confira se retirar apenas uma vírgula do termo intercalado acaba deixando uma vírgula solta entre o sujeito e o verbo.",
+  "enunciado": "No período “Os agentes, ao longo de toda a madrugada de sábado, reforçaram a fiscalização na rodovia.”, a retirada apenas da primeira vírgula manteria a correção gramatical, visto que a segunda vírgula continuaria marcando o fim do adjunto adverbial deslocado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Um adjunto adverbial longo colocado no meio da frase, entre o sujeito e o verbo, precisa ficar isolado por duas vírgulas. Se apenas a primeira vírgula for apagada, sobrará uma única vírgula separando o sujeito (“Os agentes”) do verbo (“reforçaram”), o que é proibido pela norma-padrão. Em termos intercalados, as vírgulas funcionam sempre em par.",
+  "pegadinha": "Justificar a retirada de uma só vírgula dizendo que a outra continuaria separando o adjunto deslocado, escondendo o erro de separar o sujeito do verbo.",
+  "conhecimento": "Termo adverbial longo intercalado entre sujeito e verbo exige dupla vírgula; usar apenas uma gera erro grave de pontuação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-01-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Restritiva × explicativa e pontuação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a retirada das vírgulas numa oração adjetiva mantém o sentido ou transforma explicativa em restritiva.",
+  "enunciado": "No período “Os policiais, que atuaram na operação noturna, receberam folga compensatória.”, o termo “que” funciona como pronome relativo e sujeito da oração intercalada, sendo facultativo o emprego das duas vírgulas, cuja retirada não acarretaria alteração de sentido, mas apenas perda de ênfase.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa porque “que” retoma “Os policiais” e é o sujeito de “atuaram”. Porém, as vírgulas não servem apenas para dar ênfase: com elas, a oração adjetiva é explicativa e indica que todos os policiais mencionados atuaram na operação. Se as vírgulas forem retiradas, a oração passa a ser restritiva, apontando que somente parte dos policiais atuou na operação e recebeu folga, o que muda o sentido da frase.",
+  "pegadinha": "Começar acertando a classificação e a função sintática do “que” para fazer o candidato aceitar que a vírgula na oração adjetiva seria apenas estilística.",
+  "conhecimento": "Na oração subordinada adjetiva, a presença ou ausência de vírgulas altera o sentido: com vírgulas, é explicativa (generaliza); sem vírgulas, é restritiva (delimita um subgrupo).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-01-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Inserção de vírgulas em oração intercalada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se isolar a oração adjetiva entre o sujeito e o verbo respeita a gramática e muda o sentido de restritivo para explicativo.",
+  "enunciado": "No período “Os condutores que desrespeitaram a sinalização da obra foram autuados no posto seguinte.”, a inserção de vírgulas imediatamente antes de “que” e depois de “obra” preservaria a correção gramatical do período, mas alteraria seu sentido original, pois passaria a indicar que todos os condutores mencionados cometeram a infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Colocar as duas vírgulas não viola a regra que proíbe separar sujeito e verbo, pois o par de vírgulas apenas isola uma oração explicativa intercalada. Sem vírgulas, a frase diz que apenas a parcela de condutores que desrespeitou a sinalização foi autuada (oração adjetiva restritiva). Com as vírgulas, a oração vira adjetiva explicativa e passa a informar que todos os condutores citados desrespeitaram a sinalização.",
+  "pegadinha": "Induzir o candidato a pensar que colocar vírgulas entre “Os condutores” e “foram autuados” sempre separa indevidamente o sujeito do verbo.",
+  "conhecimento": "Uma oração adjetiva intercalada pode ser isolada por duas vírgulas sem erro gramatical, mas a mudança de restritiva para explicativa altera o sentido do período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-02-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Objetiva indireta × completiva nominal",
+  "dificuldade": 5,
+  "raciocinio": "Observe qual palavra exige a preposição “de” em cada frase: um verbo (objetiva indireta) ou um nome (completiva nominal).",
+  "enunciado": "Nos períodos “A equipe desconfiava de que a ponte cederia com a chuva.” e “A equipe tinha receio de que a ponte cedesse com a chuva.”, as orações introduzidas por “de que” exercem a mesma função sintática de complemento verbal indireto, por serem ambas regidas pela mesma preposição e ligadas a estruturas de valor equivalente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de as duas frases terem sentido parecido e usarem “de que”, quem pede a preposição não é da mesma classe gramatical. Na primeira frase, a preposição “de” completa o verbo “desconfiava” (quem desconfia, desconfia de algo), formando uma oração subordinada substantiva objetiva indireta. Na segunda, “de” completa o substantivo “receio” (receio de algo), o que caracteriza uma oração subordinada substantiva completiva nominal.",
+  "pegadinha": "Apoiar-se na equivalência de sentido entre “desconfiar” e “ter receio” e na repetição de “de que” para igualar duas funções sintáticas distintas.",
+  "conhecimento": "Oração substantiva preposicionada que completa verbo é objetiva indireta; a que completa substantivo, adjetivo ou advérbio é completiva nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-02-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Completiva nominal ligada a adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o termo exato completado pela oração: o verbo de ligação ou o adjetivo predicativo.",
+  "enunciado": "No período “A chefia estava convicta de que os equipamentos chegariam antes do feriado.”, a oração iniciada pela conjunção integrante “que” completa um adjetivo e exerce função equivalente à de um complemento nominal, razão pela qual se classifica como subordinada substantiva completiva nominal, e não como objetiva indireta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase, “estava” é verbo de ligação e “convicta” é o adjetivo que qualifica o sujeito “A chefia”. Quem está convicto está convicto de algo, ou seja, a preposição “de” e a oração seguinte completam o sentido do adjetivo “convicta” (“estava convicta disso”). Como completa um nome (adjetivo), e não um verbo, a oração classifica-se como subordinada substantiva completiva nominal.",
+  "pegadinha": "A presença do verbo de ligação “estava” e de “de que” pode confundir o candidato entre oração predicativa e objetiva indireta.",
+  "conhecimento": "A oração subordinada substantiva completiva nominal não completa apenas substantivos: ela também completa adjetivos (como “convicto de”, “capaz de”) e advérbios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-03-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Função sintática do pronome relativo",
+  "dificuldade": 5,
+  "raciocinio": "Analise a função do pronome relativo dentro da oração adjetiva, e não a função do antecedente na oração principal.",
+  "enunciado": "No período “A mercadoria que os fiscais retiveram na barreira estava sem documento fiscal.”, o pronome relativo “que” retoma o antecedente “A mercadoria” e herda dele a função sintática de sujeito, atuando como sujeito da oração subordinada adjetiva restritiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, “que” é pronome relativo, retoma “A mercadoria” e abre uma oração adjetiva restritiva. Contudo, o pronome relativo não herda a função sintática que o antecedente tem na oração principal: “A mercadoria” é sujeito de “estava”, mas dentro da oração adjetiva quem pratica a ação são “os fiscais” (sujeito). Como os fiscais retiveram a mercadoria, o “que” ocupa o lugar de objeto direto de “retiveram”.",
+  "pegadinha": "Misturar a função do antecedente na oração principal (sujeito) com a função do pronome relativo dentro da oração adjetiva (objeto direto).",
+  "conhecimento": "Para achar a função sintática do pronome relativo, substitua-o pelo antecedente e leia apenas a oração adjetiva isoladamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-03-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Pronome relativo preposicionado como objeto indireto",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a preposição antes do “que” é exigida pelo verbo da oração adjetiva e qual função cada termo ocupa em sua oração.",
+  "enunciado": "No período “O laudo a que o perito se referiu durante a audiência confirmou a falha mecânica.”, a preposição “a” que antecede o pronome relativo “que” é exigida pela regência do verbo “referir-se”, exercendo esse pronome a função de objeto indireto na oração adjetiva, embora seu antecedente seja o sujeito da oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na oração principal, “O laudo” é o sujeito do verbo “confirmou”. Já na oração adjetiva, o verbo “referir-se” exige a preposição “a” (o perito se referiu ao laudo), razão pela qual a preposição desloca-se para antes do pronome relativo (“a que”). Por representar o complemento preposicionado desse verbo, “a que” exerce a função de objeto indireto dentro da oração subordinada.",
+  "pegadinha": "O contraste no final do item — dizer que o relativo é objeto indireto enquanto seu antecedente é sujeito — tem aparência de contradição, mas descreve a regra exata.",
+  "conhecimento": "O pronome relativo assume função própria dentro da oração adjetiva e recebe antes de si a preposição exigida pelo verbo ou nome dessa oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-04-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Desenvolvimento de reduzida de gerúndio condicional",
+  "dificuldade": 5,
+  "raciocinio": "Cheque o valor semântico do gerúndio (condição) e a concordância do verbo impessoal “haver” no subjuntivo.",
+  "enunciado": "No período “Havendo redução severa da visibilidade no trecho de serra, a equipe interditará a faixa da esquerda.”, a oração reduzida de gerúndio pode ser desenvolvida, sem prejuízo da correção gramatical nem do sentido original, por “Caso haja redução severa da visibilidade no trecho de serra,”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No contexto, o gerúndio “Havendo” combinado com o futuro “interditará” expressa uma hipótese ou condição: se houver redução severa da visibilidade, a faixa será interditada. A conjunção condicional “Caso” preserva exatamente essa ideia e exige o verbo no presente do subjuntivo (“haja”). Como “haver” no sentido de existir é impessoal, permanece corretamente no singular.",
+  "pegadinha": "Associar o gerúndio apenas à ideia de tempo ou modo e rejeitar o desenvolvimento com a conjunção condicional “caso”.",
+  "conhecimento": "Orações reduzidas de gerúndio podem expressar condição; ao desenvolvê-las com “caso”, o verbo vai para o presente do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-04-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Desenvolvimento de reduzida de particípio temporal",
+  "dificuldade": 5,
+  "raciocinio": "Avalie se a conjunção usada no desenvolvimento mantém a relação de tempo ou a troca por concessão.",
+  "enunciado": "No período “Concluída a perícia na pista, os agentes liberaram o tráfego de cargas pesadas.”, a oração reduzida de particípio admite desenvolvimento por “Embora a perícia na pista tivesse sido concluída,”, preservando-se a correção gramatical e a relação lógico-semântica original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase reescrita está gramaticalmente correta, mas muda completamente o sentido do período original. “Concluída a perícia” indica tempo anterior à liberação do tráfego, equivalendo a “Depois que a perícia foi concluída” ou “Assim que a perícia terminou”. Ao usar “Embora”, a frase ganha valor concessivo, dando a ideia absurda de que a pista foi liberada apesar de a perícia ter sido concluída.",
+  "pegadinha": "Apresentar uma reescritura fluente e gramaticalmente correta para esconder a troca da relação temporal pela concessiva.",
+  "conhecimento": "No desenvolvimento de orações reduzidas, é obrigatório checar tanto a gramática quanto o valor lógico (tempo, causa, condição ou concessão).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-05-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Paralelismo",
+  "subassunto": "Paralelismo sintático em correlação aditiva",
+  "dificuldade": 5,
+  "raciocinio": "Compare a estrutura gramatical logo após “não só” (infinitivo) e logo após “mas também” (substantivo com preposição).",
+  "enunciado": "A construção “O programa de segurança viária visa não só reduzir o número de colisões frontais, mas também à prevenção de ultrapassagens proibidas.” atende plenamente ao paralelismo sintático e à regência da norma-padrão, uma vez que o verbo “visar”, no sentido de almejar, admite tanto infinitivo sem preposição quanto substantivo preposicionado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Mesmo que o verbo “visar” (no sentido de objetivar) admita infinitivo sem preposição e substantivo com a preposição “a” em frases separadas, misturar essas duas formas na mesma correlação quebra o paralelismo sintático. Após “não só”, há um verbo no infinitivo (“reduzir”); após “mas também”, há um substantivo preposicionado (“à prevenção”). Para respeitar o paralelismo, as duas partes devem ter a mesma forma: “não só reduzir..., mas também prevenir...” ou “não só à redução..., mas também à prevenção...”.",
+  "pegadinha": "Usar uma justificativa real de regência verbal para disfarçar a assimetria estrutural entre um verbo e um substantivo coordenados.",
+  "conhecimento": "Estruturas correlativas como “não só... mas também” exigem simetria gramatical: verbo com verbo ou substantivo com substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-05-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Paralelismo",
+  "subassunto": "Correção de quebra de paralelismo com infinitivos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a versão original mistura verbo e substantivo e se a reescritura alinha duas orações reduzidas de infinitivo.",
+  "enunciado": "A substituição do trecho “O treinamento prepara o servidor para abordar veículos suspeitos e para a redação de termos circunstanciados.” por “O treinamento prepara o servidor para abordar veículos suspeitos e para redigir termos circunstanciados.” corrige uma quebra de paralelismo sintático, ao alinhar duas orações reduzidas de infinitivo coordenadas entre si.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, o verbo “prepara” tem dois complementos ligados por “e” com formatos diferentes: o primeiro é uma oração reduzida de infinitivo (“para abordar veículos suspeitos”) e o segundo é um termo nominal (“para a redação de termos circunstanciados”). Ao trocar “para a redação” por “para redigir”, as duas partes passam a ser orações reduzidas de infinitivo com a mesma estrutura, restabelecendo o paralelismo sintático.",
+  "pegadinha": "Como a frase original é perfeitamente compreensível na leitura rápida, o candidato pode achar que não havia quebra de paralelismo a corrigir.",
+  "conhecimento": "Coordenar uma oração reduzida de infinitivo com um substantivo gera quebra de paralelismo; transformar ambos em infinitivos ou ambos em substantivos resolve o problema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-06-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Palavra “se”",
+  "subassunto": "Pronome apassivador × conjunção integrante",
+  "dificuldade": 5,
+  "raciocinio": "Teste cada “se” separadamente: o primeiro forma voz passiva sintética com “verificasse”; o segundo introduz a oração substantiva.",
+  "enunciado": "No período “O coordenador da fiscalização determinou que se verificasse se as balanças móveis estavam aferidas antes do turno.”, as duas ocorrências da palavra “se” exercem a mesma função morfossintática de conjunção subordinativa integrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas palavras “se” têm papéis diferentes na frase. O primeiro “se”, ligado ao verbo transitivo direto “verificasse”, é pronome apassivador, pois equivale à voz passiva “que fosse verificado”. Apenas o segundo “se” é conjunção subordinativa integrante, introduzindo a oração “se as balanças móveis estavam aferidas”, que funciona como sujeito paciente de “se verificasse” (pode ser trocada por “isso”: que isso fosse verificado).",
+  "pegadinha": "Colocar duas ocorrências idênticas de “se” muito próximas e atribuir a ambas a classificação que vale apenas para a segunda.",
+  "conhecimento": "Com verbo transitivo direto, “se” atua como pronome apassivador; quando inicia uma oração que pode ser trocada por “isso”, é conjunção integrante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-06-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Palavra “se”",
+  "subassunto": "Conjunção integrante × condicional",
+  "dificuldade": 5,
+  "raciocinio": "Substitua a oração iniciada por “se” pelo pronome “isso” para confirmar se ela completa o verbo “saber” ou expressa condição.",
+  "enunciado": "No período “A central de operações ainda não sabe se a rodovia será liberada antes do anoitecer.”, a palavra “se” classifica-se como conjunção subordinativa integrante, e não condicional, pois introduz uma oração que funciona como objeto direto do verbo “saber” e admite substituição integral pelo pronome demonstrativo “isso”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A oração “se a rodovia será liberada antes do anoitecer” não expressa uma condição para algo acontecer, mas sim o conteúdo da dúvida de quem “não sabe”. Ao fazer o teste prático, obtém-se “A central de operações ainda não sabe isso”, o que comprova que a oração é o objeto direto de “saber”. Por introduzir uma oração subordinada substantiva, o “se” é conjunção integrante.",
+  "pegadinha": "Ver a palavra “se” seguida de verbo no futuro e associá-la automaticamente a uma hipótese condicional.",
+  "conhecimento": "Depois de verbos que exprimem dúvida ou pergunta indireta (saber, verificar, perguntar), “se” costuma ser conjunção integrante, trocável por “isso” com toda a oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-07-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Palavra “como”",
+  "subassunto": "Conformativo × causal no início do período",
+  "dificuldade": 5,
+  "raciocinio": "Teste trocar “Como” por “Conforme” e por “Visto que” para descobrir se a oração indica conformidade ou causa.",
+  "enunciado": "No período “Como previa o plano de contingência da rodovia, o tráfego de caminhões foi suspenso durante a tempestade.”, a conjunção “Como”, por iniciar o período composto, assume valor semântico causal, podendo ser substituída por “Visto que” sem alteração do sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nem todo “como” no início da frase indica causa. Nesse período, “Como previa o plano” mostra que a suspensão do tráfego aconteceu de acordo com o que estava previsto no documento, ou seja, tem valor conformativo (equivale a “Conforme previa o plano”). Trocar por “Visto que” alteraria o sentido, transformando a previsão do plano na causa da suspensão.",
+  "pegadinha": "Explorar a regra decorada de que “como” anteposto seria sempre causal, ignorando que o “como” conformativo também inicia períodos.",
+  "conhecimento": "No início do período, “como” é causal quando equivale a “porque/visto que” e conformativo quando equivale a “conforme/segundo”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-07-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Palavra “como”",
+  "subassunto": "Valor causal e substituição de conectivos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a relação de causa e efeito entre a neblina e a interdição, conferindo quais conectivos preservam esse valor.",
+  "enunciado": "No período “Como a neblina encobriu totalmente a sinalização horizontal, os agentes interromperam o fluxo de veículos.”, o conectivo “Como” introduz oração subordinada adverbial causal e pode ser substituído, sem prejuízo da correção gramatical nem do sentido original, por “Já que” ou “Visto que”, mas não por “Conforme”, sob pena de alteração da relação lógico-semântica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A neblina encobrir a sinalização foi o motivo direto de os agentes interromperem o tráfego, o que confirma o valor causal da primeira oração. Tanto “Já que” quanto “Visto que” são locuções conjuntivas causais que mantêm intactos a gramática e o sentido original. Já “Conforme” introduz conformidade ou simultaneidade/proporção, alterando a relação lógica entre os fatos.",
+  "pegadinha": "Testar simultaneamente três conectivos diferentes no mesmo item, obrigando o candidato a validar os dois causais e descartar o conformativo.",
+  "conhecimento": "O “como” causal (sempre anteposto à principal) equivale a “já que”, “visto que” e “uma vez que”, não podendo ser trocado por conectivos conformativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-08-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Coordenação e subordinação",
+  "subassunto": "Período simples com expressão expletiva de realce",
+  "dificuldade": 5,
+  "raciocinio": "Retire a expressão de realce “Foi ... que” e conte quantos verbos com função própria permanecem na frase.",
+  "enunciado": "O período “Foi a equipe do posto avançado que apreendeu a carga irregular durante o feriado.” classifica-se como período simples, pois a estrutura “Foi ... que” constitui expressão expletiva de realce e, uma vez suprimida, deixa intacta uma única oração organizada em torno do verbo “apreendeu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Embora apareçam duas formas verbais na escrita (“Foi” e “apreendeu”), a construção “Foi ... que” serve apenas para dar destaque ao sujeito “a equipe do posto avançado”. Quando retiramos essa expressão de realce, a frase continua completa e com o mesmo sentido: “A equipe do posto avançado apreendeu a carga irregular durante o feriado.” Como resta apenas um verbo de valor sintático próprio, o período é classificado como simples.",
+  "pegadinha": "Contar mecanicamente “Foi” e “apreendeu” como dois verbos independentes para concluir que o período seria composto.",
+  "conhecimento": "Expressões expletivas de realce (“é que”, “foi ... que”) não formam nova oração na análise sintática tradicional; o período permanece simples se houver só um verbo principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-08-08-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Coordenação e subordinação",
+  "subassunto": "Contagem de orações em locuções verbais",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que cada locução verbal (auxiliar + principal) conta como um único núcleo verbal e, portanto, forma apenas uma oração.",
+  "enunciado": "No período “Os agentes devem concluir a perícia hoje, pois a rodovia precisa ser liberada antes da noite.”, há quatro orações coordenadas entre si, correspondentes às formas verbais “devem”, “concluir”, “precisa” e “liberada”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O período tem apenas duas orações, e não quatro. Isso ocorre porque “devem concluir” forma uma única locução verbal (verbo auxiliar + verbo principal), e “precisa ser liberada” forma outra locução verbal (com três verbos juntos indicando uma só ação na voz passiva). Na contagem de orações, cada locução verbal vale por um único verbo.",
+  "pegadinha": "Separar os verbos auxiliares dos verbos principais dentro das locuções verbais para inflar o número de orações.",
+  "conhecimento": "O número de orações de um período corresponde ao número de verbos ou locuções verbais com função própria, nunca ao total bruto de palavras verbais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-025-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Pontuação e supressão de oração adjetiva explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Cheque separadamente o efeito de retirar a oração inteira e a obrigatoriedade do par completo de vírgulas na intercalação.",
+  "enunciado": "No período “Os servidores, que concluíram o treinamento operacional, receberam autorização para escolta.”, a retirada integral da oração entre vírgulas preserva a referência à totalidade dos servidores mencionados; contudo, mantida a oração, é facultativo conservar a vírgula após “operacional”, já que a primeira vírgula basta para indicar o valor explicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira metade do item é verdadeira: como a oração entre vírgulas é adjetiva explicativa, ela apenas acrescenta um dado sobre todos os servidores, de modo que sua retirada (“Os servidores receberam autorização para escolta.”) mantém a mesma referência geral. O erro está no final: toda oração explicativa intercalada entre o sujeito e o verbo exige obrigatoriamente as duas vírgulas. Retirar só a segunda vírgula deixaria uma única vírgula separando o sujeito “Os servidores” do verbo “receberam”, o que é erro grave de pontuação.",
+  "pegadinha": "Acertar a análise semântica mais difícil na primeira metade para baixar a guarda do candidato antes de propor a supressão de apenas uma vírgula da intercalação.",
+  "conhecimento": "Oração adjetiva explicativa intercalada exige obrigatoriamente o par de sinais (duas vírgulas, dois travessões ou parênteses); nunca se pode manter apenas um deles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-048-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Oração substantiva predicativa reduzida × desenvolvida",
+  "dificuldade": 5,
+  "raciocinio": "Confirme se o sujeito já está explícito antes do verbo “ser” nos dois períodos, tornando ambas as orações predicativos do sujeito.",
+  "enunciado": "Nos períodos “O objetivo da fiscalização é reduzir os índices de sinistros graves nas rodovias federais.” e “A constatação da perícia era que o sistema de freios falhara na descida.”, as orações “reduzir os índices de sinistros graves nas rodovias federais” e “que o sistema de freios falhara na descida” exercem a mesma função sintática de predicativo do sujeito, embora a primeira seja reduzida de infinitivo e a segunda, desenvolvida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos dois períodos, há um sujeito explícito antes do verbo de ligação “ser” (“O objetivo da fiscalização” e “A constatação da perícia”). As orações que vêm depois de “é” e “era” explicam o que é esse sujeito, funcionando como predicativo do sujeito (orações subordinadas substantivas predicativas). O fato de uma usar infinitivo sem conjunção (reduzida) e a outra usar “que” com verbo conjugado (desenvolvida) não altera a função sintática.",
+  "pegadinha": "Comparar uma oração sem conjunção (reduzida de infinitivo) com outra introduzida por “que” para sugerir que teriam classificações diferentes.",
+  "conhecimento": "A forma desenvolvida ou reduzida de uma oração subordinada não muda sua função sintática; após sujeito + verbo de ligação, a substantiva é predicativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-048-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Oração substantiva subjetiva × predicativa",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o verbo “ser” já tem um sujeito antes dele ou se a própria oração iniciada por “que” é o sujeito.",
+  "enunciado": "No período “É indispensável que o condutor apresente o documento original durante a abordagem.”, a oração iniciada pela conjunção integrante “que” liga-se ao verbo de ligação “ser” e, por isso, classifica-se como subordinada substantiva predicativa, assim como ocorre em “A exigência do posto é que o condutor apresente o documento original.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas frases usam o verbo “ser”, mas têm estruturas sintáticas diferentes. Em “É indispensável que o condutor apresente o documento original”, a palavra “indispensável” já é o predicativo do sujeito, e a oração seguinte é o próprio sujeito (“Isso é indispensável”), classificando-se como subordinada substantiva subjetiva. Somente na segunda frase há um sujeito anterior (“A exigência do posto”), o que torna a oração final uma substantiva predicativa.",
+  "pegadinha": "Usar a presença do verbo “ser” nas duas frases para confundir estrutura de verbo de ligação + predicativo + sujeito oracional (subjetiva) com sujeito + verbo de ligação + oração predicativa.",
+  "conhecimento": "Na estrutura “É + adjetivo + que...” (É necessário que, É indispensável que), a oração é sempre subjetiva; na predicativa, o sujeito vem antes do verbo “ser”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q02-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Orações subjetivas reduzidas de infinitivo e paralelismo normativo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique que “À Secretaria” é objeto indireto (tem crase) e que os infinitivos formam o sujeito oracional composto de “compete”.",
+  "enunciado": "Considerando o trecho: “À Secretaria da Segurança Pública compete: I. prestar suporte aos trabalhos relacionados à preservação da ordem pública; II. administrar as atividades de inteligência de segurança pública; III. prover o suporte administrativo, orçamentário e financeiro aos órgãos vinculados.”, julgue o item. Os verbos no infinitivo “prestar”, “administrar” e “prover” introduzem orações subordinadas substantivas subjetivas reduzidas que se organizam em paralelismo sintático, exercendo a função de sujeito composto do verbo “compete” e reforçando o caráter normativo da enumeração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “À Secretaria da Segurança Pública compete”, o termo com crase não é sujeito, mas objeto indireto (algo compete a alguém). O que compete à Secretaria são as ações nomeadas nos incisos: “prestar...”, “administrar...” e “prover...”. Essas três orações reduzidas de infinitivo funcionam como sujeito composto oracional de “compete” (que fica corretamente no singular quando o sujeito é formado por orações) e mantêm o paralelismo típico de textos normativos.",
+  "pegadinha": "Chamar os infinitivos de “sujeito composto do verbo ‘compete’” parece erro de concordância com o verbo no singular, mas sujeito oracional composto leva o verbo para o singular.",
+  "conhecimento": "Termo preposicionado nunca é sujeito; em enumerações após “compete”, os infinitivos formam orações subjetivas reduzidas em paralelismo, deixando o verbo principal no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q11-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Oração adjetiva restritiva × explicativa em texto literário",
+  "dificuldade": 5,
+  "raciocinio": "Observe a pontuação antes de cada “que” no trecho: o primeiro não tem vírgula (restritiva), mas o segundo vem após vírgula (explicativa).",
+  "enunciado": "Considerando o trecho: “Não falo das conversas da gente culta, dos ‘doutores’ que se julgam doutos. Falo das conversas do povo – do povo rude, que contempla e critica a arquitetura dos prédios.”, julgue o item. As orações “que se julgam doutos” e “que contempla e critica a arquitetura dos prédios” possuem a mesma classificação sintática de orações subordinadas adjetivas restritivas, pois ambas são introduzidas pelo pronome relativo “que” e delimitam apenas uma parcela dos seus respectivos antecedentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas orações são adjetivas introduzidas pelo pronome relativo “que”, mas não recebem a mesma classificação. A primeira (“que se julgam doutos”) vem sem vírgula e restringe o grupo de “doutores” apenas àqueles que se consideram sábios, sendo adjetiva restritiva. Já a segunda (“que contempla e critica a arquitetura dos prédios”) vem separada por vírgula após “do povo rude”, caracterizando-se como adjetiva explicativa, que acrescenta uma qualidade ao antecedente como um todo.",
+  "pegadinha": "Aproveitar duas orações adjetivas no mesmo parágrafo com o mesmo pronome relativo “que” para atribuir a ambas o valor restritivo que pertence apenas à primeira.",
+  "conhecimento": "A diferença formal entre oração adjetiva restritiva e explicativa está na vírgula: sem vírgula, delimita parte do conjunto; com vírgula, explica o antecedente inteiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q06-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Reescrita com inversão de explicação por consequência",
+  "dificuldade": 5,
+  "raciocinio": "Verifique qual período justifica o outro no original e confira se “consequentemente” inverte a relação de causa e efeito.",
+  "enunciado": "Considerando o trecho: “Precisamos colocar a saúde climática no centro das discussões. A crise ambiental também é uma crise de saúde e justiça social.”, julgue o item. Os dois períodos podem ser reunidos em um único período composto, mantendo-se a correção gramatical e a relação lógico-semântica original, da seguinte maneira: “Precisamos colocar a saúde climática no centro das discussões; consequentemente, a crise ambiental também é uma crise de saúde e justiça social.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho original, a segunda frase dá o motivo da primeira: precisamos discutir a saúde climática justamente porque a crise ambiental também é uma crise de saúde e justiça social. O conector “consequentemente” inverte essa lógica, fazendo parecer que a crise ambiental se tornaria uma crise de saúde como resultado de colocarmos o tema em discussão. Assim, a reescritura mantém a gramática, mas distorce o sentido original.",
+  "pegadinha": "Propor um período gramaticalmente correto e com conectivo de uso culto (“consequentemente”) que inverte silenciosamente motivo e consequência.",
+  "conhecimento": "Antes de aceitar uma reescritura com conectivo conclusivo (“portanto”, “consequentemente”), confirme se a segunda oração é realmente o efeito e não a justificativa da primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q06-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Reescrita em período composto por coordenação explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Confirme se “pois” anteposto ao verbo preserva a justificativa implícita e forma período composto por coordenação sindética explicativa.",
+  "enunciado": "Considerando o trecho: “Precisamos colocar a saúde climática no centro das discussões. A crise ambiental também é uma crise de saúde e justiça social.”, julgue o item. Preservaria a correção gramatical e as relações de sentido originais a fusão dos dois períodos em um único período composto por coordenação redigido como “Precisamos colocar a saúde climática no centro das discussões, pois a crise ambiental também é uma crise de saúde e justiça social.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No texto original, a segunda frase justifica a necessidade expressa na primeira. Ao unir os dois períodos com vírgula e a conjunção “pois” antes do verbo da segunda oração, essa justificativa implícita torna-se explícita sem alterar o sentido nem violar a gramática. Como “pois” anteposto ao verbo é conjunção coordenativa explicativa, a nova frase forma um período composto por coordenação.",
+  "pegadinha": "Usar o rótulo técnico “período composto por coordenação” junto a “pois” faz alguns candidatos duvidarem se a oração não seria subordinada causal.",
+  "conhecimento": "A conjunção “pois” anteposta ao verbo da segunda oração tem valor coordenativo explicativo (= porque) e é precedida de vírgula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-009-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Oração adverbial temporal anteposta e vírgula obrigatória",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a classificação da oração está certa e se a vírgula da oração subordinada adverbial anteposta é obrigatória ou facultativa.",
+  "enunciado": "No período “Quando a perícia técnica chegou ao trecho do sinistro, os vestígios da frenagem já haviam sido removidos pela chuva.”, a oração iniciada por “Quando” classifica-se como subordinada adverbial temporal, sendo facultativo o emprego da vírgula após “sinistro” porque a oração subordinada está anteposta à oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A classificação da oração está correta: “Quando a perícia técnica chegou ao trecho do sinistro” indica o momento do fato e é subordinada adverbial temporal. Porém, a vírgula após “sinistro” não é facultativa, e sim obrigatória. Na norma-padrão, quando uma oração subordinada adverbial desenvolvida vem deslocada antes da oração principal, o uso da vírgula para separá-las é obrigatório.",
+  "pegadinha": "Acertar a classificação sintática na primeira parte e inverter a regra da vírgula, chamando de facultativa a pontuação da adverbial anteposta.",
+  "conhecimento": "A vírgula é obrigatória quando a oração subordinada adverbial desenvolvida vem anteposta ou intercalada na principal; em geral, só é facultativa quando vem no final, na ordem direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-055-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Pronome relativo × conjunção integrante no mesmo período",
+  "dificuldade": 5,
+  "raciocinio": "Teste se cada “que” retoma um nome anterior (pronome relativo) ou se introduz o complemento de um verbo (conjunção integrante).",
+  "enunciado": "Considere o período: “Embora o condutor negasse a ultrapassagem proibida, as imagens da câmera, que haviam sido recuperadas pela equipe técnica, comprovaram que ele invadiu a contramão quando a pista se estreitou.” Nesse período, ambas as ocorrências da palavra “que” atuam como pronomes relativos que retomam o termo “as imagens da câmera”, introduzindo orações subordinadas adjetivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas a primeira ocorrência de “que” é pronome relativo que retoma “as imagens da câmera” (as quais haviam sido recuperadas), formando uma oração subordinada adjetiva explicativa. A segunda ocorrência introduz o complemento do verbo “comprovaram” (“comprovaram isso”), funcionando como conjunção subordinativa integrante de uma oração subordinada substantiva objetiva direta.",
+  "pegadinha": "Unificar sob a mesma classificação duas ocorrências de “que” no mesmo período longo, quando a primeira é pronome relativo e a segunda é conjunção integrante.",
+  "conhecimento": "O “que” trocável por “o qual/os quais” é pronome relativo (oração adjetiva); o “que” cuja oração inteira pode ser trocada por “isso” é conjunção integrante (oração substantiva).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-055-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Conjunção concessiva “conquanto” e adverbial temporal",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que “conquanto” equivale a “embora” (concessão com subjuntivo) e confira o valor temporal da última oração.",
+  "enunciado": "Considere o período: “Embora o condutor negasse a ultrapassagem proibida, as imagens da câmera, que haviam sido recuperadas pela equipe técnica, comprovaram que ele invadiu a contramão quando a pista se estreitou.” Nesse período, a substituição da conjunção “Embora” por “Conquanto” preservaria tanto a correção gramatical quanto o valor concessivo da primeira oração, enquanto a oração final introduzida por “quando” classifica-se como subordinada adverbial temporal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Conquanto” é conjunção subordinativa concessiva com o mesmo valor de “embora” e exige igualmente o verbo no modo subjuntivo (“Conquanto o condutor negasse...”), mantendo a frase correta e com o mesmo sentido. Além disso, a oração final “quando a pista se estreitou” marca o momento em que o veículo invadiu a contramão, classificando-se como subordinada adverbial temporal.",
+  "pegadinha": "Confundir “conquanto” (concessiva = embora) com “porquanto” (causal/explicativa = porque) ou “enquanto” (temporal).",
+  "conhecimento": "“Embora”, “conquanto”, “ainda que” e “posto que” são conectivos concessivos que regem o modo subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-10-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Problemas da frase: frase de ladainha × frase entrecortada",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o nome técnico dado ao defeito corresponde ao encadeamento com “e” num só período (ladainha) ou a vários períodos curtos (entrecortada).",
+  "enunciado": "No trecho “O caminhão parou no posto e o agente conferiu a nota e verificou o lacre e liberou o veículo e o motorista seguiu viagem e ninguém registrou atraso.”, o problema de construção conhecido como frase entrecortada decorre do encadeamento excessivo de orações coordenadas aditivas ligadas pela conjunção “e” em um único período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A descrição do defeito está correta, mas o nome técnico foi trocado. Quando várias orações coordenadas são emendadas num único período pela repetição contínua da conjunção “e”, o vício chama-se frase de ladainha (uma variante da frase de arrastão). Já a frase entrecortada ocorre no caso oposto: quando o texto se divide em muitos períodos curtíssimos separados por pontos finais.",
+  "pegadinha": "Apresentar a definição exata da frase de ladainha, mas atribuir-lhe o rótulo do defeito vizinho (frase entrecortada).",
+  "conhecimento": "Frase de ladainha junta muitas orações num só período com sucessão de “e”; frase entrecortada quebra o texto em vários períodos curtos separados por ponto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-10-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Paralelismo sintático e voz verbal em correlação",
+  "dificuldade": 5,
+  "raciocinio": "Compare a voz verbal e o sujeito antes e depois de “como também” na frase original e na reescritura sugerida.",
+  "enunciado": "A frase “O agente não só verificou o lacre da carga como também os documentos fiscais foram conferidos no sistema.” apresenta quebra de paralelismo sintático, defeito que seria sanado caso se reescrevesse a segunda parte como “como também conferiu os documentos fiscais no sistema.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, a correlação “não só... como também” liga duas estruturas desalinhadas: primeiro há um verbo na voz ativa com o sujeito “O agente” (“verificou o lacre”), mas depois o sujeito muda e o verbo passa para a voz passiva (“os documentos fiscais foram conferidos”). Ao trocar a segunda parte por “como também conferiu os documentos fiscais no sistema”, ambos os verbos ficam na voz ativa com o mesmo sujeito e objeto direto, restaurando o paralelismo sintático.",
+  "pegadinha": "A frase original é perfeitamente compreensível na fala cotidiana, o que leva o candidato desatento a não enxergar a quebra de paralelismo entre voz ativa e voz passiva.",
+  "conhecimento": "Na correlação “não só... como também”, os termos ligados devem manter a mesma estrutura sintática, incluindo voz verbal e simetria de complementos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-01-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Valor conclusivo do “pois” posposto ao verbo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a posição de “pois” em relação ao verbo (“deve, pois,”) para definir se vale “porque” ou “portanto”.",
+  "enunciado": "No período “O condutor excedeu o limite de velocidade em trecho escolar; deve, pois, ser autuado conforme a previsão do CTB.”, a conjunção “pois”, por figurar deslocada após o verbo e isolada entre vírgulas, assume valor coordenativo conclusivo, podendo ser substituída por “portanto” sem alteração de sentido nem prejuízo gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A classificação da conjunção “pois” muda conforme a posição que ela ocupa na oração. Quando vem depois de um verbo e isolada entre vírgulas (“deve, pois, ser autuado”), expressa a conclusão lógica do fato anterior e equivale exatamente a “portanto”. Assim, a substituição por “portanto” conserva tanto a gramática quanto o sentido conclusivo.",
+  "pegadinha": "Muitos candidatos associam “pois” automaticamente a “porque” e rejeitam o valor conclusivo mesmo quando o conectivo vem posposto ao verbo.",
+  "conhecimento": "“Pois” antes do verbo é explicativo (= porque); “pois” depois do verbo, entre vírgulas, é conclusivo (= portanto).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-01-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Inversão de valor ao deslocar “pois” explicativo",
+  "dificuldade": 5,
+  "raciocinio": "Confira se “pois” introduz o motivo da ordem dada no imperativo e o que acontece com o sentido se ele for deslocado para depois do verbo.",
+  "enunciado": "No período “Reduza imediatamente a velocidade no declive, pois o pavimento apresenta óleo derramado na pista.”, a conjunção “pois” possui valor conclusivo, equivalente a “logo”, razão pela qual sua posição antes do verbo é facultativa e pode ser alterada para “o pavimento apresenta, pois, óleo derramado” sem mudança de sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No período apresentado, o verbo no imperativo (“Reduza”) vem seguido da justificativa para a ordem: há óleo na pista. Por iniciar a oração antes do verbo, “pois” tem valor explicativo (equivale a “porque”), e não conclusivo. Deslocar “pois” para depois do verbo (“apresenta, pois,”) mudaria seu valor para conclusivo (“portanto”), distorcendo o sentido ao sugerir que o óleo na pista seria consequência da redução de velocidade.",
+  "pegadinha": "Tratar a posição do “pois” como mero recurso de estilo facultativo, quando na verdade deslocá-lo para depois do verbo altera sua classe semântica de explicativo para conclusivo.",
+  "conhecimento": "“Pois” após verbo no imperativo, abrindo a segunda oração, é tipicamente explicativo; deslocá-lo para depois do verbo transforma-o em conclusivo e altera o sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-02-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Oração substantiva apositiva × coordenada explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a oração após os dois-pontos começa com conjunção integrante “que” e especifica um substantivo anterior (aposto).",
+  "enunciado": "No período “A chefia do posto fez apenas uma recomendação aos agentes: que conferissem o equipamento de comunicação antes da patrulha.”, a oração introduzida pela conjunção integrante “que” classifica-se como subordinada substantiva apositiva, pois explica e especifica o termo antecedente “uma recomendação”, sem que a presença dos dois-pontos a transforme em oração coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois-pontos e a ideia de explicar podem lembrar uma coordenada explicativa, mas a estrutura é de subordinação. A oração “que conferissem o equipamento de comunicação antes da patrulha” inicia-se com a conjunção integrante “que” e especifica exatamente qual foi “uma recomendação”, exercendo o mesmo papel de um aposto. Por isso, classifica-se como oração subordinada substantiva apositiva.",
+  "pegadinha": "Misturar a função semântica de “explicar” com o rótulo “coordenada explicativa” por causa dos dois-pontos.",
+  "conhecimento": "A oração subordinada substantiva apositiva costuma vir após dois-pontos e explica ou detalha um termo nominal anterior (“uma coisa”, “isto”, “uma recomendação”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-02-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Objetiva indireta com verbo pronominal “lembrar-se”",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “de que” completa o verbo pronominal “lembrar-se” ou se o “se” funciona como nome.",
+  "enunciado": "No período “O agente lembrou-se de que a escala de plantão havia sido alterada na véspera.”, a oração iniciada por “de que” exerce a função de complemento nominal do pronome “se”, classificando-se como subordinada substantiva completiva nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na frase, o verbo é pronominal e transitivo indireto: quem se lembra, lembra-se de alguma coisa. O pronome “se” é apenas parte integrante do verbo “lembrar-se”, e não um nome que peça complemento. Como a preposição “de” e a oração seguinte completam diretamente o verbo (“lembrou-se disso”), a oração classifica-se como subordinada substantiva objetiva indireta.",
+  "pegadinha": "Aproveitar a posição do pronome “se” imediatamente antes de “de que” para inventar que a oração completaria esse pronome como se fosse um nome.",
+  "conhecimento": "Verbos pronominais como “lembrar-se de”, “esquecer-se de” e “queixar-se de” exigem preposição e introduzem orações subordinadas substantivas objetivas indiretas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-03-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Preposição na objetiva indireta × completiva nominal",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a preposição aparece nos dois tipos; o que decide a classificação é se quem a pede é verbo ou nome.",
+  "enunciado": "No período “O supervisor insistia em que todos os integrantes da equipe utilizassem o colete balístico na abordagem.”, a presença da preposição “em” antes da conjunção integrante “que” caracteriza a oração subordinada como substantiva completiva nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A simples presença de preposição antes de “que” não basta para tornar a oração completiva nominal, pois tanto a completiva nominal quanto a objetiva indireta são preposicionadas. O que define a classificação é a palavra que exige a preposição: aqui, quem pede “em” é o verbo “insistir” (insistir em algo). Por completar um verbo transitivo indireto, a oração é subordinada substantiva objetiva indireta.",
+  "pegadinha": "Associar qualquer preposição diante da conjunção integrante “que” à oração completiva nominal, ignorando que a objetiva indireta também traz preposição.",
+  "conhecimento": "Tanto a objetiva indireta quanto a completiva nominal vêm preposicionadas; a diferença está no termo regente (verbo na objetiva indireta; substantivo, adjetivo ou advérbio na completiva nominal).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-03-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Contraste direto entre objetiva indireta e completiva nominal",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o termo regente imediatamente antes de “de que” em cada período: o verbo “depende” no primeiro e o substantivo “esperança” no segundo.",
+  "enunciado": "Nos períodos “O êxito da operação depende de que todas as equipes cumpram rigorosamente o horário combinado.” e “A equipe manteve a esperança de que a pista fosse desobstruída antes do amanhecer.”, as orações introduzidas por “de que” possuem classificações sintáticas distintas: a primeira é objetiva indireta e a segunda é completiva nominal, embora ambas sejam iniciadas pela mesma preposição e pela conjunção integrante “que”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Embora as duas orações comecem da mesma forma (“de que”), elas completam palavras de classes diferentes. Na primeira frase, quem exige a preposição “de” é o verbo “depender” (depende disso), o que forma uma oração subordinada substantiva objetiva indireta. Na segunda, a preposição “de” é exigida pelo substantivo abstrato “esperança” (esperança disso), caracterizando uma oração subordinada substantiva completiva nominal.",
+  "pegadinha": "Apresentar duas orações visualmente idênticas com “de que” e afirmar que têm classificações distintas testa se o candidato realmente olha o termo regente.",
+  "conhecimento": "“Depender de que...” gera oração objetiva indireta (completa verbo); “esperança de que...” gera completiva nominal (completa substantivo).",
+  "origem": "inedita"
  }
 ];
