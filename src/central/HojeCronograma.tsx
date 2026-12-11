@@ -4,6 +4,7 @@ import {
   NOME_DESTINO,
   NOME_DIA,
   chaveDia,
+  diaDeRevisao,
   fatiasDoDia,
   gravarPlano,
   indiceDia,
@@ -13,7 +14,7 @@ import {
   type Destino,
 } from "../prf/cursos/cronograma/plano";
 import type { AbrirCurso } from "./Central";
-import { INFO_CURSO, duracao, lerVistos, maisDias, metaDoDia, somaPeriodo, type CursoEstudo, type Painel } from "./dados";
+import { INFO_CURSO, contarMaisTarde, duracao, lerVistos, maisDias, metaDoDia, somaPeriodo, type CursoEstudo, type Painel } from "./dados";
 import { Emoji, TextoEmoji } from "../icones/Emoji";
 
 /*
@@ -182,6 +183,7 @@ export default function HojeCronograma({ painel, onAbrir }: Props) {
   const aula = enc?.aulas[0];
   const aulaFeita = !aula && (enc?.feitasHoje.length ?? 0) > 0;
   const destinos = DESTINOS[curso];
+  const tarde = curso === "prf-policial-2" ? contarMaisTarde(info) : 0;
 
   function alternar(id: string) {
     if (!plano || !curso) return;
@@ -224,6 +226,15 @@ export default function HojeCronograma({ painel, onAbrir }: Props) {
       )}
       {enc?.revisao && !enc.grupo && dia.aulasPorDia > 0 && (
         <p className="cx-hoje-nota">✓ As aulas de {nome(enc.revisao)} acabaram: o dia fica para revisão.</p>
+      )}
+      {tarde > 0 && diaDeRevisao(dia, enc, nome) && (
+        <p className="cx-hoje-nota">
+          <TextoEmoji texto="⏰" /> Dia de revisão: {tarde === 1 ? "1 vídeo guardado" : `${tarde} vídeos guardados`} em
+          “Assistir mais tarde”.{" "}
+          <button type="button" className="cx-link" onClick={() => onAbrir(curso, { aba: "maisTarde" })}>
+            Rever agora →
+          </button>
+        </p>
       )}
 
       {fatias.length > 0 ? (

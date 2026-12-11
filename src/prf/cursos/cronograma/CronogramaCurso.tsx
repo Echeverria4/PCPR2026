@@ -28,6 +28,7 @@ import {
   pesoDaMateria,
   prever,
   tituloDoDia,
+  diaDeRevisao,
   trocarMateria,
   type DiaPlano,
   type Destino,
@@ -46,6 +47,8 @@ interface Props {
   onIr: (destino: Destino, grupo: string | null, aula?: AulaCurso) => boolean | void;
   /** Aviso ao abrir: um botão do cronograma tocado na Central não tinha o que abrir. */
   avisoInicial?: string | null;
+  /** Abre a aba "Mais tarde" (só no curso que tem). */
+  onMaisTarde?: () => void;
 }
 
 /** Minutos de estudo disponíveis no dia (meia-noite): a meta de seg a sex ou a de sáb e dom. */
@@ -71,7 +74,7 @@ const DESTINOS_COM_MATERIA: Destino[] = ["questoes", "erros", "mapas", "resumos"
  * A aba Cronograma: o plano da semana montado pelo estudante. O tempo de cada dia é a meta diária (lida ao vivo:
  * mudou a meta, mudam os minutos); a matéria que acaba segue em revisão e a da lista de espera entra no lugar.
  */
-export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoInicial = null }: Props) {
+export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoInicial = null, onMaisTarde }: Props) {
   const estudo = useEstudo();
   const meta = useMeta();
   const agora = useAgora(estudo.ativo !== null && estudo.ativo.desde !== null);
@@ -202,6 +205,8 @@ export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoIn
           destinos={destinos}
           porId={porId}
           nome={nome}
+          tarde={onMaisTarde ? Object.keys(estudo.maisTarde).length : 0}
+          onMaisTarde={onMaisTarde}
           onFeito={(id) => alternarFeito(hoje, id)}
           onIr={ir}
         />
@@ -344,11 +349,14 @@ interface CartaoHojeProps {
   destinos: Destino[];
   porId: Map<string, GrupoCurso>;
   nome: (id: string) => string;
+  /** Vídeos guardados em "Assistir mais tarde": o dia de revisão lembra deles. */
+  tarde: number;
+  onMaisTarde?: () => void;
   onFeito: (id: string) => void;
   onIr: (destino: Destino, grupo: string | null, aula?: AulaCurso) => void;
 }
 
-function CartaoHoje({ dia, d, data, tempo, encaixe, estudado, feitos, destinos, porId, nome, onFeito, onIr }: CartaoHojeProps) {
+function CartaoHoje({ dia, d, data, tempo, encaixe, estudado, feitos, destinos, porId, nome, tarde, onMaisTarde, onFeito, onIr }: CartaoHojeProps) {
   const fatias = fatiasDoDia(dia, encaixe, tempo, nome);
   const g = encaixe?.grupo ? porId.get(encaixe.grupo) : undefined;
   const aula = encaixe?.aulas[0];
@@ -385,6 +393,15 @@ function CartaoHoje({ dia, d, data, tempo, encaixe, estudado, feitos, destinos, 
       ))}
       {encaixe?.revisao && !encaixe.grupo && dia.aulasPorDia > 0 && (
         <p className="prf-cronog-linha">✓ As aulas de {nome(encaixe.revisao)} acabaram: o dia fica para revisão.</p>
+      )}
+      {tarde > 0 && diaDeRevisao(dia, encaixe, nome) && (
+        <p className="prf-cronog-linha">
+          <TextoEmoji texto="⏰" /> Dia de revisão: {tarde === 1 ? "1 vídeo guardado" : `${tarde} vídeos guardados`} em
+          “Assistir mais tarde”.{" "}
+          <button type="button" className="prf-player-fim-link" onClick={onMaisTarde}>
+            Rever agora →
+          </button>
+        </p>
       )}
 
       {fatias.length > 0 ? (

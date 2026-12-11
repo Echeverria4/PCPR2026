@@ -198,6 +198,12 @@ export function lerVistos(info: InfoCurso): { vistos: string[]; vistosEm: Record
   return { vistos, vistosEm };
 }
 
+/** Quantos vídeos o curso tem guardados em "Assistir mais tarde". */
+export function contarMaisTarde(info: InfoCurso): number {
+  const m = objeto(objeto(lerJson(info.chaveEstudo))?.maisTarde);
+  return m ? Object.keys(m).length : 0;
+}
+
 /** Minutos da meta do dia no curso (60 de segunda a sexta, 120 no fim de semana, com os aumentos aceitos). */
 export function metaDoDia(info: InfoCurso, dia: number): number {
   const fds = [0, 6].includes(new Date(dia).getDay());

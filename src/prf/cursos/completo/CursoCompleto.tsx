@@ -31,6 +31,9 @@ import { abaDaEntrada, type EntradaCurso } from "../../../central/entrada";
 import { RotuloAula } from "./rotuloAula";
 
 const AulasCurso = lazy(() => import("../../aulas/AulasCurso"));
+const MaisTardeCurso = lazy(() => import("../../aulas/MaisTardeCurso"));
+/** Só a PRF 2 (o curso principal) tem a aba "Mais tarde" e o botão nas aulas. */
+const COM_MAIS_TARDE: CursoId[] = ["prf-policial-2"];
 const SemanaCurso = lazy(() => import("../SemanaCurso"));
 const ResumosCurso = lazy(() => import("./ResumosCurso"));
 const CronogramaCurso = lazy(() => import("../cronograma/CronogramaCurso"));
@@ -99,6 +102,7 @@ export default function CursoCompleto({
       [
         "treino",
         "aulas",
+        ...(COM_MAIS_TARDE.includes(curso) ? (["maisTarde"] as const) : []),
         "semana",
         "cronograma",
         "resumos",
@@ -142,12 +146,14 @@ export default function CursoCompleto({
   );
   const abas = useMemo(
     () => [
-      ...ABAS,
+      ...ABAS.flatMap((a) =>
+        a.id === "aulas" && COM_MAIS_TARDE.includes(curso) ? [a, { id: "maisTarde" as const, rotulo: "⏰ Mais tarde" }] : [a],
+      ),
       ...(Mapas ? [{ id: "mapas" as const, rotulo: "🧠 Mapas Mentais" }] : []),
       ...(Livro ? [{ id: "livro" as const, rotulo: "📖 Livro do CTB" }] : []),
       ...(Redacao ? [{ id: "redacao" as const, rotulo: "✍️ Redação" }] : []),
     ],
-    [Mapas, Livro, Redacao],
+    [Mapas, Livro, Redacao, curso],
   );
 
   const grupos = gruposAtuais();
@@ -480,7 +486,13 @@ export default function CursoCompleto({
             onTela={setTelaAulas}
             extras={conteudo ? undefined : extras}
             modulos={modulosAulas}
+            onMaisTarde={COM_MAIS_TARDE.includes(curso) ? () => setView("maisTarde") : undefined}
           />
+        </Suspense>
+      )}
+      {view === "maisTarde" && (
+        <Suspense fallback={<div className="vazio">Carregando os vídeos guardados…</div>}>
+          <MaisTardeCurso onAbrir={abrirAula} />
         </Suspense>
       )}
       {view === "semana" && (
@@ -507,6 +519,7 @@ export default function CursoCompleto({
             grupos={grupos}
             destinos={destinosCronograma}
             onIr={irDoCronograma}
+            onMaisTarde={COM_MAIS_TARDE.includes(curso) ? () => setView("maisTarde") : undefined}
             avisoInicial={avisoEntrada}
           />
         </Suspense>

@@ -515,6 +515,10 @@ export function prever(
   return { semanas, termino, faltam, trocas, completa: !algumaPendente() };
 }
 
+/** Dia que o plano deixou para revisão: matéria acabada, dia sem aula nova ou título de revisão. */
+export const diaDeRevisao = (dia: DiaPlano, enc: Encaixe | undefined, nome: (id: string) => string) =>
+  !!enc?.revisao || dia.aulasPorDia === 0 || /revis/i.test(tituloDoDia(dia, enc, nome));
+
 /** Nome do dia: o título dado, a matéria com aula, a matéria em revisão ou "livre". */
 export function tituloDoDia(dia: DiaPlano, enc: Encaixe | undefined, nome: (id: string) => string) {
   if (dia.titulo) return dia.titulo;

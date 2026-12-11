@@ -61,9 +61,21 @@ export interface EstadoEstudo {
   /** Última vez (ms) que o PDF de cada aula foi marcado como lido: a leitura vale só no dia. */
   pdfLidoEm: Record<string, number>;
   virada: ViradaDia | null;
+  /** Vídeos marcados para "assistir mais tarde" (11/12/26), pelo id do bloco: rever com calma nos dias de revisão. */
+  maisTarde: Record<string, MaisTarde>;
 }
 
-const VAZIO: EstadoEstudo = { ativo: null, sessoes: [], vistos: [], vistosEm: {}, pdfLidoEm: {}, virada: null };
+/** Vídeo que o aluno não entendeu bem: conta como visto (o cronograma segue) e fica na lista para rever. */
+export interface MaisTarde {
+  aula: string;
+  grupo: string;
+  /** Nome do vídeo e da aula, para a lista não depender do catálogo. */
+  nome: string;
+  rotulo: string;
+  em: number;
+}
+
+const VAZIO: EstadoEstudo = { ativo: null, sessoes: [], vistos: [], vistosEm: {}, pdfLidoEm: {}, virada: null, maisTarde: {} };
 
 /** Em 30/10/26 o cronômetro só foi testado; o estudo valendo começou em 31/10/26. */
 export const COMECO_ESTUDO = new Date(2026, 9, 31).getTime();
@@ -84,6 +96,7 @@ function ler(): EstadoEstudo {
       vistosEm: p.vistosEm && typeof p.vistosEm === "object" ? p.vistosEm : {},
       pdfLidoEm: p.pdfLidoEm && typeof p.pdfLidoEm === "object" ? p.pdfLidoEm : {},
       virada: p.virada && typeof p.virada === "object" ? p.virada : null,
+      maisTarde: p.maisTarde && typeof p.maisTarde === "object" ? p.maisTarde : {},
     };
   } catch {
     return VAZIO;
@@ -317,6 +330,24 @@ export function alternaVisto(blocoId: string) {
     vistosEm[blocoId] = Date.now();
   }
   salvar({ ...estado, vistos, vistosEm });
+}
+
+/** Põe o vídeo na lista "assistir mais tarde" (e marca como visto, para o cronograma seguir) ou tira da lista. */
+export function alternaMaisTarde(blocoId: string, info: Omit<MaisTarde, "em">) {
+  const maisTarde = { ...estado.maisTarde };
+  if (maisTarde[blocoId]) {
+    delete maisTarde[blocoId];
+    salvar({ ...estado, maisTarde });
+    return;
+  }
+  maisTarde[blocoId] = { ...info, em: Date.now() };
+  const jaVisto = estado.vistos.includes(blocoId);
+  salvar({
+    ...estado,
+    maisTarde,
+    vistos: jaVisto ? estado.vistos : [...estado.vistos, blocoId],
+    vistosEm: jaVisto ? estado.vistosEm : { ...estado.vistosEm, [blocoId]: Date.now() },
+  });
 }
 
 /** Todo dia o estudo da aula começa pelo PDF, mesmo que a aula já tenha sido vista em outro dia. */

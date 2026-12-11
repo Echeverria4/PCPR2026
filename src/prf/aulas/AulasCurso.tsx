@@ -7,6 +7,7 @@ import { ChipCronometro } from "../LayoutPrf";
 import { gruposAtuais } from "./catalogo";
 import { useTelaCheia } from "./telaCheia";
 import {
+  alternaMaisTarde,
   alternaPdfLido,
   alternaVisto,
   continuarAposVirada,
@@ -49,6 +50,8 @@ export interface TelaAulas {
   aula?: string;
   /** Módulo extra aberto dentro da matéria (só no curso que tem módulos). */
   modulo?: string;
+  /** Vídeo que abre no player (vindo da lista "Assistir mais tarde"). */
+  bloco?: string;
 }
 
 /** Módulo extra de uma matéria, que aparece em cima da lista de aulas dela. */
@@ -84,6 +87,8 @@ interface AulasCursoProps {
   onTela: (tela: TelaAulas) => void;
   extras?: ExtrasAula;
   modulos?: ModuloAulas[];
+  /** Abre a aba "Mais tarde"; sem isto, a aula não mostra o botão "Assistir mais tarde" (só a PRF 2 tem). */
+  onMaisTarde?: () => void;
 }
 
 const LIMITE_AVISO = 4 * 60 * 60 * 1000;
@@ -125,7 +130,7 @@ const TEXTO_RETOMAR: Record<Motivo, { olho: string; botao: string }> = {
 };
 
 /** A aba Aulas de qualquer curso: a lista vem do catálogo do curso aberto. */
-export default function AulasCurso({ tela, onTela, extras, modulos }: AulasCursoProps) {
+export default function AulasCurso({ tela, onTela, extras, modulos, onMaisTarde }: AulasCursoProps) {
   const estudo = useEstudo();
   const grupo = gruposAtuais().find((g) => g.id === tela.grupo);
   const aula = grupo?.aulas.find((a) => a.id === tela.aula);
@@ -143,6 +148,8 @@ export default function AulasCurso({ tela, onTela, extras, modulos }: AulasCurso
           key={aula.id}
           grupo={grupo}
           aula={aula}
+          inicial={tela.bloco}
+          comTarde={!!onMaisTarde}
           estudo={estudo}
           onTela={onTela}
           extras={extras}
@@ -152,7 +159,7 @@ export default function AulasCurso({ tela, onTela, extras, modulos }: AulasCurso
       ) : grupo ? (
         <ListaAulas grupo={grupo} estudo={estudo} onTela={onTela} extras={extras} modulos={daMateria} />
       ) : (
-        <Inicio estudo={estudo} onTela={onTela} extras={extras} />
+        <Inicio estudo={estudo} onTela={onTela} extras={extras} onMaisTarde={onMaisTarde} />
       )}
     </div>
   );
@@ -166,7 +173,7 @@ interface ListaProps {
 
 /* ---------- Início da aba: retomar, cronômetro e matérias ---------- */
 
-function Inicio({ estudo, onTela, extras }: ListaProps) {
+function Inicio({ estudo, onTela, extras, onMaisTarde }: ListaProps & { onMaisTarde?: () => void }) {
   const tot = useMemo(() => totaisEstudo(estudo, Date.now()), [estudo]);
   const vistos = useMemo(() => new Set(estudo.vistos), [estudo.vistos]);
   const grupos = gruposAtuais();
@@ -187,6 +194,8 @@ function Inicio({ estudo, onTela, extras }: ListaProps) {
         <Retomar estudo={estudo} vistos={vistos} tot={tot} onTela={onTela} extras={extras} />
         <PainelCronometro estudo={estudo} />
       </div>
+
+      {onMaisTarde && <AtalhoMaisTarde estudo={estudo} onAbrir={onMaisTarde} />}
 
       <div className="prf-aulas-cabeca">
         <h2 className="secao-titulo">Aulas do curso</h2>
@@ -212,6 +221,20 @@ function Inicio({ estudo, onTela, extras }: ListaProps) {
         ))}
       </div>
     </div>
+  );
+}
+
+/** Atalho para a aba "Mais tarde" quando há vídeos guardados. */
+function AtalhoMaisTarde({ estudo, onAbrir }: { estudo: EstadoEstudo; onAbrir: () => void }) {
+  const n = Object.keys(estudo.maisTarde).length;
+  if (n === 0) return null;
+  return (
+    <p className="prf-tarde-atalho">
+      <TextoEmoji texto="⏰" /> {n === 1 ? "1 vídeo guardado" : `${n} vídeos guardados`} para assistir mais tarde.{" "}
+      <button type="button" className="prf-player-fim-link" onClick={onAbrir}>
+        Ver por matéria →
+      </button>
+    </p>
   );
 }
 
@@ -900,6 +923,10 @@ function Anexos({ anexos, onAbrir }: { anexos?: ArquivoCurso[]; onAbrir: (a: Arq
 interface TelaAulaProps extends ListaProps {
   grupo: GrupoCurso;
   aula: AulaCurso;
+  /** Vídeo pedido ao abrir (da lista "Assistir mais tarde"). */
+  inicial?: string;
+  /** Mostra o botão "Assistir mais tarde" embaixo do vídeo. */
+  comTarde: boolean;
 }
 
 /**
@@ -914,11 +941,15 @@ interface Leitura {
 const SEM_FIXACAO = { disponiveis: 0, quantidade: 0 };
 const SEM_BANCO = { certas: 0, erradas: 0, nunca: 0 };
 
-function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
+function TelaAula({ grupo, aula, inicial, comTarde, estudo, onTela, extras }: TelaAulaProps) {
   const vistos = useMemo(() => new Set(estudo.vistos), [estudo.vistos]);
   const { feitos, total } = progresso(aula, vistos);
-  // O player abre no primeiro vídeo que falta ver.
-  const [atual, setAtual] = useState(() => (aula.blocos.find((b) => !vistos.has(b.id)) ?? aula.blocos[0])?.id);
+  // O player abre no vídeo pedido ou no primeiro que falta ver.
+  const [atual, setAtual] = useState(
+    () =>
+      (aula.blocos.find((b) => b.id === inicial) ?? aula.blocos.find((b) => !vistos.has(b.id)) ?? aula.blocos[0])
+        ?.id,
+  );
   const player = useRef<HTMLDivElement>(null);
   const quadro = useRef<HTMLIFrameElement>(null);
   const tocou = useRef(false);
@@ -960,6 +991,7 @@ function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
   const iAtual = aula.blocos.findIndex((b) => b.id === atual);
   const bloco = aula.blocos[iAtual];
   const vistoAtual = bloco ? vistos.has(bloco.id) : false;
+  const tardeAtual = bloco ? !!estudo.maisTarde[bloco.id] : false;
   // Próximo que falta ver, dando a volta na lista; com todos vistos, o seguinte da ordem.
   const pendente = [...aula.blocos.slice(iAtual + 1), ...aula.blocos.slice(0, Math.max(iAtual, 0))].find(
     (b) => !vistos.has(b.id),
@@ -998,6 +1030,13 @@ function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
     if (!bloco) return;
     alternaVisto(bloco.id);
     if (pendente) escolhe(pendente.id);
+  }
+
+  /** Não entendeu: guarda o vídeo para rever na revisão, conta como visto e segue para o próximo. */
+  function maisTarde() {
+    if (!bloco) return;
+    alternaMaisTarde(bloco.id, { aula: aula.id, grupo: grupo.id, nome: bloco.nome, rotulo: rotuloAula(grupo, aula) });
+    if (!tardeAtual && !vistoAtual && pendente) escolhe(pendente.id);
   }
 
   /** Abre o PDF numa tela cheia dentro do app; abrir também liga o cronômetro. */
@@ -1217,7 +1256,11 @@ function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
             </div>
           ) : (
             <>
-              <p className="prf-passo-dica">O vídeo abre aqui mesmo. Ao terminar, toque em “Terminei”.</p>
+              <p className="prf-passo-dica">
+                O vídeo abre aqui mesmo. Ao terminar, toque em “Terminei”.
+                {comTarde &&
+                  " Não entendeu? “Assistir mais tarde” guarda o vídeo para o dia de revisão e você segue o cronograma."}
+              </p>
               {bloco && (
                 <div className="prf-player" ref={player}>
                   <div className="prf-player-quadro">
@@ -1243,19 +1286,27 @@ function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
                       )}
                       <span className="prf-player-nome">{bloco.nome}</span>
                     </div>
-                    {!vistoAtual ? (
-                      <div className="prf-player-acoes">
+                    <div className="prf-player-acoes">
+                      {!vistoAtual ? (
                         <button type="button" className="botao botao-ouro" onClick={terminei}>
                           ✓ Terminei{pendente ? " · próximo vídeo" : ""}
                         </button>
-                      </div>
-                    ) : proximo ? (
-                      <div className="prf-player-acoes">
+                      ) : proximo ? (
                         <button type="button" className="botao" onClick={() => escolhe(proximo.id)}>
                           Próximo vídeo →
                         </button>
-                      </div>
-                    ) : null}
+                      ) : null}
+                      {comTarde && (
+                      <button
+                        type="button"
+                        className="botao prf-tarde-botao"
+                        aria-pressed={tardeAtual}
+                        onClick={maisTarde}
+                      >
+                        {tardeAtual ? "✓ Guardado para rever · tirar" : <TextoEmoji texto="⏰ Assistir mais tarde" />}
+                      </button>
+                      )}
+                    </div>
                   </div>
                   <Anexos anexos={bloco.anexos} onAbrir={(a) => abrePdf(a, "anexo")} />
                   {feitos === total && (
@@ -1300,6 +1351,7 @@ function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
                 {aula.blocos.map((b) => {
                   const visto = vistos.has(b.id);
                   const aberto = b.id === bloco?.id;
+                  const tarde = !!estudo.maisTarde[b.id];
                   return (
                     <li
                       key={b.id}
@@ -1320,7 +1372,14 @@ function TelaAula({ grupo, aula, estudo, onTela, extras }: TelaAulaProps) {
                         aria-current={aberto ? "true" : undefined}
                         onClick={() => escolhe(b.id)}
                       >
-                        <span className="prf-bloco-nome">{b.nome}</span>
+                        <span className="prf-bloco-nome">
+                          {b.nome}
+                          {tarde && (
+                            <span className="prf-tarde-marca" title="Guardado para assistir mais tarde">
+                              <TextoEmoji texto="⏰ rever" />
+                            </span>
+                          )}
+                        </span>
                         <span className="prf-bloco-abrir">{aberto ? "Aberto ↑" : "▶ Assistir"}</span>
                       </button>
                     </li>

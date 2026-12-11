@@ -7874,6 +7874,119 @@ button.prf-bloco-link {
   gap: 8px 16px;
 }
 
+/* ---------- Assistir mais tarde (11/12/26) ---------- */
+.prf-tarde-botao[aria-pressed="true"] {
+  border-color: var(--ouro);
+  color: var(--ouro-forte);
+}
+
+.prf-tarde-marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 1px 8px;
+  border: 1px solid rgba(202, 160, 58, 0.55);
+  border-radius: 999px;
+  color: var(--ouro-forte);
+  font-family: var(--fonte-cond);
+  font-size: 0.75rem;
+  font-weight: 700;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.prf-tarde {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--ouro);
+  border-radius: var(--aulas-raio);
+  background: var(--bg-card);
+}
+
+.prf-tarde-titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.prf-tarde-conta,
+.prf-tarde-quando {
+  color: var(--texto-fraco);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.prf-tarde-dica {
+  margin: 0;
+  color: var(--texto-fraco);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.prf-tarde-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.prf-tarde-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--aulas-linha);
+  border-radius: 10px;
+}
+
+.prf-tarde-sobre {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.prf-tarde-aula {
+  color: var(--texto-fraco);
+  font-family: var(--fonte-cond);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.prf-tarde-nome {
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.prf-tarde-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prf-tarde-materia {
+  border-color: var(--aulas-linha);
+  border-left: 4px solid var(--cor-materia, var(--ouro));
+}
+
+.prf-tarde-atalho {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid rgba(202, 160, 58, 0.55);
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
 .prf-player-fim {
   display: flex;
   align-items: center;
