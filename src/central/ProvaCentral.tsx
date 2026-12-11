@@ -8,8 +8,8 @@ import { Emoji } from "../icones/Emoji";
 /**
  * Simulado PRF em modo prova (13/11/26): como no dia da prova, o gabarito só aparece depois de entregar. Dá para
  * marcar, trocar ou deixar em branco, andar entre as questões e ver o cartão-resposta. O andamento fica salvo no
- * aparelho (sai e continua depois). Ao entregar, as respondidas gravam no progresso; as em branco contam como erro
- * só na nota da prova. Nota por item (Certo/Errado com desconto) fica para perto do concurso, a pedido.
+ * aparelho (sai e continua depois). Ao entregar, as respondidas gravam no progresso; nota no estilo da banca (cada errada anula uma certa;
+ * em branco não ganha nem perde ponto), pedido de 11/12/26 para todo simulado.
  * Também serve às Provas anteriores (modo cebraspe): itens reais de Certo/Errado com nota líquida, sem gravar no
  * progresso (sem registrar).
  */
@@ -319,9 +319,9 @@ export default function ProvaCentral(props: Props) {
         titulo={props.tituloResultado ?? "Simulado PRF entregue"}
         nota={
           props.notaResultado ??
-          "As respondidas entraram no seu progresso da PRF Policial (as erradas vão para a revisão). As em branco contam como erro só nesta nota."
+          "As respondidas entraram no seu progresso da PRF Policial (as erradas vão para a revisão). Nota no estilo da banca: cada errada anula uma certa; em branco não ganha nem perde ponto."
         }
-        cebraspe={cebraspe}
+        cebraspe
         numeracao={numeracao}
       />
     );
@@ -378,7 +378,7 @@ export default function ProvaCentral(props: Props) {
           {marcada === null
             ? cebraspe
               ? "Toque em Certo ou Errado. Em branco não ganha nem perde ponto."
-              : "Toque numa alternativa para marcar. Pode trocar depois ou deixar em branco."
+              : "Toque numa alternativa para marcar. Cada errada anula uma certa; em branco não ganha nem perde ponto."
             : `Marcada: ${cebraspe ? q.alternativas[marcada] : letras[marcada]}. Toque nela de novo para apagar.`}
         </p>
         <div className="confianca-linha">
@@ -453,7 +453,7 @@ export default function ProvaCentral(props: Props) {
             {emBranco > 0
               ? cebraspe
                 ? `Você deixou ${emBranco} ${emBranco === 1 ? "item" : "itens"} em branco. Em branco não ganha nem perde ponto. Entregar?`
-                : `Você deixou ${emBranco} ${emBranco === 1 ? "questão" : "questões"} em branco. Elas contam como erro. Entregar mesmo assim?`
+                : `Você deixou ${emBranco} ${emBranco === 1 ? "questão" : "questões"} em branco. Em branco não ganha nem perde ponto. Entregar?`
               : "Entregar a prova? Depois de entregar não dá para mudar as respostas."}
           </p>
           <div className="cx-card-acoes">
