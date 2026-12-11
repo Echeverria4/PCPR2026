@@ -159,7 +159,9 @@ export function questoesDaLista(b: BancoCurso, ids: readonly string[]): QuestaoC
   for (const id of ids) {
     const ce = cePorOriginal.get(id);
     const q = porId.get(id);
-    for (const x of ce ?? (q ? [q] : [])) {
+    // item de prova real fica junto com os C/E feitos dele; questão nossa é trocada pelos C/E
+    const lista = ce ? (q?.origem === "prova" ? [q, ...ce] : ce) : q ? [q] : [];
+    for (const x of lista) {
       if (vistos.has(x.id)) continue;
       vistos.add(x.id);
       out.push(x);

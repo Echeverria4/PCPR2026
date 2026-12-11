@@ -67,8 +67,9 @@ function comProvasTreino(banco: BancoCurso): BancoCurso {
 
 /**
  * Banco todo em Certo/Errado nível 5 (pedido de 11/12/26): a questão que já ganhou itens C/E nível 5 (ids ce-<id da original>-N,
- * fila do Gemini) sai do treino e dos simulados, e entram só os itens. Vale para múltipla escolha e para item C/E abaixo do nível 5.
- * A fixação do fim da aula faz a mesma troca (questoesDaLista). Sem itens ainda, a original continua.
+ * fila do Gemini) sai do treino e dos simulados, e entram só os itens. Vale para as nossas questões (múltipla escolha e C/E abaixo do nível 5).
+ * Item de prova real (origem "prova") fica sempre, em qualquer nível, junto com os itens C/E feitos a partir dele (decisão do usuário, 11/12/26).
+ * Sem itens ainda, a original continua.
  */
 function soCertoErrado(banco: BancoCurso): BancoCurso {
   const trocadas = new Set<string>();
@@ -76,7 +77,7 @@ function soCertoErrado(banco: BancoCurso): BancoCurso {
     const m = /^ce-(.+)-\d+$/.exec(q.id);
     if (m) trocadas.add(m[1]);
   }
-  return { ...banco, questoes: banco.questoes.filter((q) => !trocadas.has(q.id)) };
+  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)) };
 }
 
 /** Cada matéria entra aqui quando o lote dela fica pronto. */
