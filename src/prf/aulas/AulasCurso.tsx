@@ -70,6 +70,8 @@ export interface ModuloAulas {
 export interface ExtrasAula {
   /** Como o texto de abertura chama as questões da aula ("5 questões"). */
   questoesTexto: string;
+  /** Curso sem resumo rápido nas aulas (PRF 2): a abertura não promete o resumo. */
+  semResumo?: boolean;
   fixacao: (aula: AulaCurso) => { disponiveis: number; quantidade: number };
   doNivelamento: (aula: AulaCurso) => boolean;
   resumo: (aula: AulaCurso) => ResumoAula | undefined;
@@ -205,7 +207,7 @@ function Inicio({ estudo, onTela, extras, onMaisTarde }: ListaProps & { onMaisTa
         </p>
         <p className="prf-aulas-intro">
           Em cada aula, todo dia: primeiro o PDF, depois os vídeos
-          {extras ? `, o resumo rápido e ${extras.questoesTexto}` : ""}. Os vídeos e PDFs abrem do Google Drive.
+          {extras ? `, ${extras.semResumo ? "" : "o resumo rápido e "}${extras.questoesTexto}` : ""}. Os vídeos e PDFs abrem do Google Drive.
         </p>
       </div>
 

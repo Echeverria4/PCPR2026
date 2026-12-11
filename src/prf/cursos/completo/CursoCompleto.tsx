@@ -17,7 +17,9 @@ import {
   QUESTOES_POR_AULA,
   chaveAssunto,
   questoesDaAula,
+  questoesDaLista,
   questoesDaMateria,
+  sessaoDaLista,
   sessaoFixacao,
   sessaoMateria,
   sessaoPersonalizada,
@@ -50,6 +52,11 @@ const ABAS: { id: AbaCurso; rotulo: string }[] = [
 
 const NOTA_SEM_QUESTOES =
   "Esta parte é só de leitura: aqui não tem questões. Elas ficam no fim de cada aula das matérias, só sobre o assunto daquela aula.";
+
+/** Fixação das aulas próprias (PRF 2): mais itens por vez, porque Certo/Errado é rápido de julgar. */
+const QUESTOES_FIXACAO_CONTEUDO = 10;
+/** Partes sem questões de fixação no curso de aulas próprias: leis em PDF, apoio (edital, TAF) e redação. */
+const SEM_FIXACAO_CONTEUDO = /^(leis|apoio|discursiva)-/;
 
 interface SessaoAtiva {
   mode: QuizMode;
@@ -429,6 +436,39 @@ export default function CursoCompleto({
     fimSemQuestoes: "Parte concluída.",
   };
 
+  // Curso com aulas próprias (PRF 2): a fixação vem da lista escolhida pelo PDF de cada aula, preferindo Certo/Errado.
+  const fixacaoConteudo = conteudo?.fixacao;
+  const daLista = (a: { id: string }) => questoesDaLista(banco, fixacaoConteudo?.[a.id] ?? []);
+  // Enquanto a lista está vazia, as aulas ficam como antes, sem o passo das questões.
+  const extrasConteudo: ExtrasAula | undefined = fixacaoConteudo && Object.keys(fixacaoConteudo).length > 0 ? {
+    questoesTexto: `${QUESTOES_FIXACAO_CONTEUDO} questões de Certo ou Errado`,
+    semResumo: true,
+    fixacao: (a) => {
+      const disponiveis = daLista(a).length;
+      return { disponiveis, quantidade: Math.min(QUESTOES_FIXACAO_CONTEUDO, disponiveis) };
+    },
+    doNivelamento: (a) => SEM_FIXACAO_CONTEUDO.test(a.id),
+    resumo: () => undefined,
+    banco: (a) => {
+      const ultima = ultimaResposta(tentativas);
+      const c = { certas: 0, erradas: 0, nunca: 0 };
+      for (const q of daLista(a)) {
+        const acertou = ultima.get(q.id);
+        if (acertou === undefined) c.nunca++;
+        else if (acertou) c.certas++;
+        else c.erradas++;
+      }
+      return c;
+    },
+    onFixar: (a, quantidade) => {
+      if (abrirSessao("personalizado", sessaoDaLista(daLista(a), quantidade, progresso.todasAsRespostas())))
+        setOrigem("aulas");
+    },
+    assuntos: (a) => [...new Set(daLista(a).map((q) => q.topico))].slice(0, 12),
+    notaSemQuestoes: NOTA_SEM_QUESTOES,
+    fimSemQuestoes: "Parte concluída.",
+  } : undefined;
+
   const modulosAulas: ModuloAulas[] = modulosCarregados.map(({ m, Comp }) => ({
     id: m.id,
     grupo: m.grupo,
@@ -484,7 +524,7 @@ export default function CursoCompleto({
           <AulasCurso
             tela={telaAulas}
             onTela={setTelaAulas}
-            extras={conteudo ? undefined : extras}
+            extras={conteudo ? extrasConteudo : extras}
             modulos={modulosAulas}
             onMaisTarde={COM_MAIS_TARDE.includes(curso) ? () => setView("maisTarde") : undefined}
           />

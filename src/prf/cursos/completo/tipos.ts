@@ -53,6 +53,11 @@ export interface DadosCursoCompleto {
     grupos: GrupoCurso[];
     /** Matérias de origem de cada matéria das aulas; sem entrada, vale o mesmo id. */
     materiasDoGrupo: Record<string, string[]>;
+    /**
+     * Fixação do fim de cada aula do curso: ids do banco de origem escolhidos só pelo conteúdo do PDF da aula
+     * (as aulas dos dois cursos não coincidem, então a aula da questão não serve). Aula sem entrada fica sem questões.
+     */
+    fixacao?: Record<string, string[]>;
   };
 }
 

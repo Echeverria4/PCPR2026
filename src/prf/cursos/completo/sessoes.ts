@@ -127,6 +127,51 @@ export function sessaoFixacao(b: BancoCurso, aula: string, quantidade: number, t
   return porPrioridade(questoesDaAula(b, aula), ultimaResposta(tentativas), quantidade).map(embaralharAlternativas);
 }
 
+interface IndiceBanco {
+  porId: Map<string, QuestaoCurso>;
+  /** Itens Certo/Errado feitos de cada questão de múltipla escolha (id "ce-<original>-<n>"). */
+  cePorOriginal: Map<string, QuestaoCurso[]>;
+}
+const indiceCache = new WeakMap<BancoCurso, IndiceBanco>();
+
+function indiceDo(b: BancoCurso): IndiceBanco {
+  let ix = indiceCache.get(b);
+  if (!ix) {
+    ix = { porId: new Map(), cePorOriginal: new Map() };
+    for (const q of b.questoes) {
+      ix.porId.set(q.id, q);
+      const orig = /^ce-(.+)-\d+$/.exec(q.id)?.[1];
+      if (orig) ix.cePorOriginal.set(orig, [...(ix.cePorOriginal.get(orig) ?? []), q]);
+    }
+    indiceCache.set(b, ix);
+  }
+  return ix;
+}
+
+/**
+ * Questões de uma lista de ids (fixação escolhida pelo conteúdo da aula). A questão de múltipla escolha que já
+ * virou Certo/Errado entra pelos itens C/E, no estilo da banca; sem eles, entra ela mesma. Sem repetir.
+ */
+export function questoesDaLista(b: BancoCurso, ids: readonly string[]): QuestaoCurso[] {
+  const { porId, cePorOriginal } = indiceDo(b);
+  const vistos = new Set<string>();
+  const out: QuestaoCurso[] = [];
+  for (const id of ids) {
+    const ce = cePorOriginal.get(id);
+    const q = porId.get(id);
+    for (const x of ce ?? (q ? [q] : [])) {
+      if (vistos.has(x.id)) continue;
+      vistos.add(x.id);
+      out.push(x);
+    }
+  }
+  return out;
+}
+
+export function sessaoDaLista(lista: QuestaoCurso[], quantidade: number, tentativas: TentativaCurso[]): Sessao {
+  return porPrioridade(lista, ultimaResposta(tentativas), quantidade).map(embaralharAlternativas);
+}
+
 export interface ErroRecorrente {
   materia: string;
   topico: string;
