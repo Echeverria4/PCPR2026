@@ -172,7 +172,7 @@ const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
   {
     id: "simulado",
     rotulo: "🎯 Simulado PRF",
-    dica: `${TOTAL_2021} questões, na mesma quantidade por matéria da última prova (2021, Cebraspe). Modo prova: o gabarito só aparece quando você entregar.`,
+    dica: `${TOTAL_2021} questões, na mesma quantidade por matéria da última prova (2021, Cebraspe). Itens de Certo/Errado como na banca (múltipla escolha só completa o que faltar) e nota líquida: cada errada anula uma certa. Modo prova: o gabarito só aparece quando você entregar.`,
   },
   { id: "aleatorio", rotulo: "🎲 Aleatório", dica: "Questões sorteadas de todas as matérias, misturadas." },
   { id: "montar", rotulo: "🧩 Monte o seu", dica: "Você escolhe quantas questões quer de cada matéria." },
@@ -331,10 +331,17 @@ export default function TreinoUnido() {
     paraOTopo();
   }
 
+  /** Simulado no formato da banca (11/12/26): primeiro itens de Certo/Errado; múltipla escolha só completa a cota que faltar. */
+  function escolherCE(questoes: QuestaoCurso[], q: number): QuestaoCurso[] {
+    const ce = escolher(questoes.filter((x) => x.alternativas.length === 2), q, ultimaSorteio);
+    if (ce.length >= q) return ce;
+    return shuffle([...ce, ...escolher(questoes.filter((x) => x.alternativas.length !== 2), q - ce.length, ultimaSorteio)]);
+  }
+
   function iniciarSimulado() {
     const lista = PROVA_2021.flatMap((b, bloco) =>
       b.itens.flatMap(([id, q]) =>
-        escolher(porMateria.get(idDaProva(id, lingua))?.questoes ?? [], q, ultimaSorteio).map((questao) => ({ q: questao, bloco })),
+        escolherCE(porMateria.get(idDaProva(id, lingua))?.questoes ?? [], q).map((questao) => ({ q: questao, bloco })),
       ),
     );
     if (lista.length > 0) abrirProva(novaProva(lista));
