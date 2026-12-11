@@ -7,8 +7,8 @@ import type { CursoId } from "../../../data/cursos";
 export const TOTAIS_BANCO: Partial<
   Record<CursoId, { questoes: number; resumos: number; materias: number; compartilhadas?: number }>
 > = {
-  "prf-policial": { questoes: 2912, resumos: 215, materias: 18, compartilhadas: 1072 },
+  "prf-policial": { questoes: 2900, resumos: 215, materias: 18, compartilhadas: 1072 },
   // A PRF Policial 2 usa o mesmo banco da PRF Policial: atualizar as duas linhas juntas.
-  "prf-policial-2": { questoes: 2912, resumos: 215, materias: 18, compartilhadas: 1072 },
+  "prf-policial-2": { questoes: 2900, resumos: 215, materias: 18, compartilhadas: 1072 },
   pmpr: { questoes: 780, resumos: 78, materias: 9, compartilhadas: 0 },
 };

@@ -65,9 +65,23 @@ function comProvasTreino(banco: BancoCurso): BancoCurso {
   return { ...banco, questoes: [...banco.questoes, ...QUESTOES_DETRAN_AL_2026, ...QUESTOES_DETRAN_AL_2026_BASICOS, ...QUESTOES_CACHOEIRO_2024, ...QUESTOES_CANAA_2025, ...QUESTOES_MARICA_2023, ...QUESTOES_PCDF21, ...QUESTOES_PCAL21, ...QUESTOES_PCSE21, ...QUESTOES_DEPEN20, ...QUESTOES_CE, ...QUESTOES_SERIS21, ...QUESTOES_PMAL21, ...QUESTOES_FX, ...QUESTOES_PMSC23, ...QUESTOES_PMTO20, ...QUESTOES_PMPA23, ...QUESTOES_GCMBV23] };
 }
 
+/**
+ * Banco todo em Certo/Errado nível 5 (pedido de 11/12/26): a questão que já ganhou itens C/E nível 5 (ids ce-<id da original>-N,
+ * fila do Gemini) sai do treino e dos simulados, e entram só os itens. Vale para múltipla escolha e para item C/E abaixo do nível 5.
+ * A fixação do fim da aula faz a mesma troca (questoesDaLista). Sem itens ainda, a original continua.
+ */
+function soCertoErrado(banco: BancoCurso): BancoCurso {
+  const trocadas = new Set<string>();
+  for (const q of banco.questoes) {
+    const m = /^ce-(.+)-\d+$/.exec(q.id);
+    if (m) trocadas.add(m[1]);
+  }
+  return { ...banco, questoes: banco.questoes.filter((q) => !trocadas.has(q.id)) };
+}
+
 /** Cada matéria entra aqui quando o lote dela fica pronto. */
 export const DADOS: DadosCursoCompleto = {
-  banco: semEscondidas(comProvasTreino(comCompartilhadas(montarBanco("pol", { pt: AULAS_PT, rlm: AULAS_RLM, info: AULAS_INFO, fisica: AULAS_FISICA, etica: AULAS_ETICA, geopolitica: AULAS_GEOPOLITICA, [LINGUA]: { ingles: AULAS_INGLES, espanhol: AULAS_ESPANHOL }[LINGUA], transito: AULAS_TRANSITO, "adm-a": AULAS_ADM_A, "adm-b": AULAS_ADM_B, con: AULAS_CON, penal: AULAS_PENAL, proc: AULAS_PROC, especial: AULAS_ESPECIAL, dh: AULAS_DH, eca: AULAS_ECA, carreira: AULAS_CARREIRA, discursivas: AULAS_DISCURSIVAS })))),
+  banco: soCertoErrado(semEscondidas(comProvasTreino(comCompartilhadas(montarBanco("pol", { pt: AULAS_PT, rlm: AULAS_RLM, info: AULAS_INFO, fisica: AULAS_FISICA, etica: AULAS_ETICA, geopolitica: AULAS_GEOPOLITICA, [LINGUA]: { ingles: AULAS_INGLES, espanhol: AULAS_ESPANHOL }[LINGUA], transito: AULAS_TRANSITO, "adm-a": AULAS_ADM_A, "adm-b": AULAS_ADM_B, con: AULAS_CON, penal: AULAS_PENAL, proc: AULAS_PROC, especial: AULAS_ESPECIAL, dh: AULAS_DH, eca: AULAS_ECA, carreira: AULAS_CARREIRA, discursivas: AULAS_DISCURSIVAS }))))),
   semQuestoes: ["carreira", "bizus", "trilha", "ebooks", "mentoria", "ctb", "passo", "simulados", ...AULAS_ESCONDIDAS],
   faixa: [
     { forte: "Sem edital", texto: "Novo concurso ainda sem edital nem banca definida" },
