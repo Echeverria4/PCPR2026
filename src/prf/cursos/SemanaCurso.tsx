@@ -18,6 +18,7 @@ import { Numero, Seta } from "../semana/partes";
 import type { BancoCurso, TentativaCurso } from "./completo/tipos";
 import { blocosDoCurso, primeiraSemanaCurso, questoesDaSemana, resumoSemanaCurso } from "./resumoSemana";
 import { Emoji } from "../../icones/Emoji";
+import HistoricoQuestoes from "./HistoricoQuestoes";
 
 interface SemanaCursoProps {
   /** Segunda-feira da semana aberta; null = esta semana. */
@@ -429,6 +430,15 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
           </section>
         </div>
       </div>
+
+      {questoes && (
+        <HistoricoQuestoes
+          tentativas={questoes.tentativas}
+          nomes={questoes.nomes ?? Object.fromEntries(r.materias.map((l) => [l.grupo.id, l.grupo.nome]))}
+          questao={questaoPorId}
+          onTreinar={(materias) => questoes.onTreinar(materias)}
+        />
+      )}
 
       <section className="prf-acomp-bloco prf-acomp-total" aria-label="Totalizador">
         <h3 className="prf-acomp-bloco-titulo">Totalizador</h3>
