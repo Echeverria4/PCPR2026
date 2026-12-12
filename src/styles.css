@@ -13377,3 +13377,10 @@ details[open] .hq-resp-enun { display: none; }
   .hq-mat-barra, .hq-mat-pct { grid-column: 2 / -1; }
   .hq-resp { padding-left: 4px; }
 }
+.hq-col-corpo { position: relative; display: flex; flex: 1; flex-direction: column; justify-content: flex-end; min-height: 0; }
+.hq-meta-linha { position: absolute; left: 8%; right: 8%; border-top: 2px dashed var(--texto-fraco); pointer-events: none; }
+.hq-seg-ouro { background: var(--ouro-forte); border-radius: 4px 4px 0 0; }
+.hq-mark-ouro { background: var(--ouro-forte); }
+.hq-mark-meta { display: inline-block; width: 14px; border-top: 2px dashed var(--texto-fraco); vertical-align: middle; }
+.hq-numeros dd small { font-family: var(--fonte-corpo); font-size: 0.85rem; font-weight: 400; color: var(--texto-fraco); }
+.prf-acomp-cabeca .hq-filtro { align-self: center; }

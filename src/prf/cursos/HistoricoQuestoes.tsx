@@ -16,7 +16,7 @@ interface Props {
 }
 
 type Periodo = 1 | 7 | 15 | 30 | 0;
-type Grao = "dia" | "semana" | "mes";
+export type Grao = "dia" | "semana" | "mes";
 
 const PERIODOS: { n: Periodo; rotulo: string }[] = [
   { n: 1, rotulo: "Hoje" },
@@ -25,13 +25,13 @@ const PERIODOS: { n: Periodo; rotulo: string }[] = [
   { n: 30, rotulo: "30 dias" },
   { n: 0, rotulo: "Desde o início" },
 ];
-const GRAOS: { g: Grao; rotulo: string }[] = [
+export const GRAOS: { g: Grao; rotulo: string }[] = [
   { g: "dia", rotulo: "Dia" },
   { g: "semana", rotulo: "Semana" },
   { g: "mes", rotulo: "Mês" },
 ];
 
-const DIA = 24 * 60 * 60 * 1000;
+export const DIA = 24 * 60 * 60 * 1000;
 const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 
 /** Siglas da teia, como no painel de estatísticas; sem entrada, a sigla sai do nome. */
@@ -67,17 +67,17 @@ function sigla(id: string, nome: string): string {
 
 const pct = (parte: number, todo: number) => (todo > 0 ? Math.round((parte / todo) * 100) : 0);
 const milhar = (n: number) => n.toLocaleString("pt-BR");
-const meiaNoite = (ms: number) => new Date(ms).setHours(0, 0, 0, 0);
+export const meiaNoite = (ms: number) => new Date(ms).setHours(0, 0, 0, 0);
 
 /** Começo do período (dia, segunda-feira ou dia 1) em que cai o instante. */
-function inicioDo(ms: number, g: Grao): number {
+export function inicioDo(ms: number, g: Grao): number {
   const d = new Date(meiaNoite(ms));
   if (g === "semana") d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
   if (g === "mes") d.setDate(1);
   return d.getTime();
 }
 
-function seguinte(ms: number, g: Grao): number {
+export function seguinte(ms: number, g: Grao): number {
   const d = new Date(ms);
   if (g === "dia") d.setDate(d.getDate() + 1);
   else if (g === "semana") d.setDate(d.getDate() + 7);
@@ -85,7 +85,7 @@ function seguinte(ms: number, g: Grao): number {
   return d.getTime();
 }
 
-function rotuloDe(ms: number, g: Grao, longo = false): string {
+export function rotuloDe(ms: number, g: Grao, longo = false): string {
   const d = new Date(ms);
   const dd = String(d.getDate()).padStart(2, "0");
   const mm = String(d.getMonth() + 1).padStart(2, "0");
@@ -372,7 +372,7 @@ export default function HistoricoQuestoes({ tentativas, nomes, questao, onTreina
 }
 
 /** Topo redondo do eixo: 5, 10, 20, 25, 50, 100… */
-function topoEscala(n: number): number {
+export function topoEscala(n: number): number {
   const base = 10 ** Math.floor(Math.log10(n));
   for (const m of [1, 2, 2.5, 5, 10]) if (m * base >= n) return m * base;
   return 10 * base;

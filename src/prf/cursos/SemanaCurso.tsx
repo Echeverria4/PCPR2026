@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import type { TelaAulas } from "../aulas/AulasCurso";
-import { curto, diaMes, diasComEstudo, totaisEstudo, useAgora, useEstudo } from "../aulas/estudo";
+import { curto, diaMes, diasComEstudo, porDia, totaisEstudo, useAgora, useEstudo } from "../aulas/estudo";
 import GraficoDias from "../aulas/GraficoDias";
 import { metaDoDia, useMeta } from "../aulas/meta";
 import { aulaParaRetomar } from "../aulas/progresso";
@@ -18,6 +18,7 @@ import { Numero, Seta } from "../semana/partes";
 import type { BancoCurso, TentativaCurso } from "./completo/tipos";
 import { blocosDoCurso, primeiraSemanaCurso, questoesDaSemana, resumoSemanaCurso } from "./resumoSemana";
 import { Emoji } from "../../icones/Emoji";
+import HistoricoEstudo, { diasDesde } from "./HistoricoEstudo";
 import HistoricoQuestoes from "./HistoricoQuestoes";
 
 interface SemanaCursoProps {
@@ -82,6 +83,8 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
   const metaDiaria = useMeta();
   const agora = useAgora(estudo.ativo !== null && estudo.ativo.desde !== null);
   const [notas, setNotas] = useState(lerNotas);
+  // Abre no histórico completo; "Semana a semana" mostra a semana aberta, com as anotações (12/12/26).
+  const [modo, setModo] = useState<"historico" | "semana">(inicio !== null ? "semana" : "historico");
 
   const atual = inicioSemana(agora);
   const semana = inicio !== null && inicio < atual ? inicio : atual;
@@ -100,6 +103,13 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
   const horasTotal = totaisEstudo(estudo, agora).total;
   const diasTotal = diasComEstudo(estudo);
   const blocosTotal = blocosDoCurso(estudo);
+  const primeiroEstudo = estudo.sessoes.length
+    ? Math.min(...estudo.sessoes.map((s) => s.inicio))
+    : (estudo.ativo?.inicio ?? null);
+  const diasHistorico = porDia(estudo, agora, diasDesde(primeiroEstudo, agora)).map((d) => ({
+    ...d,
+    meta: metaDoDia(metaDiaria, d.dia),
+  }));
 
   const chave = chaveSemana(semana);
   const minhas = notas[chave] ?? {};
@@ -155,6 +165,102 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
     });
   }
 
+  const trocaModo = (
+    <div className="hq-filtro" role="group" aria-label="Como ver">
+      <button
+        type="button"
+        className={`hq-chip${modo === "historico" ? " hq-chip-on" : ""}`}
+        aria-pressed={modo === "historico"}
+        onClick={() => {
+          setModo("historico");
+          onInicio(null);
+        }}
+      >
+        Histórico
+      </button>
+      <button
+        type="button"
+        className={`hq-chip${modo === "semana" ? " hq-chip-on" : ""}`}
+        aria-pressed={modo === "semana"}
+        onClick={() => setModo("semana")}
+      >
+        Semana a semana
+      </button>
+    </div>
+  );
+
+  const totalizador = (
+        <section className="prf-acomp-bloco prf-acomp-total" aria-label="Totalizador">
+          <h3 className="prf-acomp-bloco-titulo">Totalizador</h3>
+          <p className="prf-acomp-sub">Tudo somado, de todas as semanas.</p>
+          <dl className={`prf-acomp-total-numeros${questoes ? "" : " prf-acomp-total-dois"}`}>
+            <div>
+              <dt>Horas líquidas</dt>
+              <dd className="prf-acomp-valor">{curto(horasTotal)}</dd>
+              <dd className="prf-acomp-detalhe">
+                {diasTotal > 0 ? `em ${plural(diasTotal, "dia", "dias")} de estudo` : "Sem estudo cronometrado"}
+              </dd>
+            </div>
+            {questoes ? (
+              <>
+                <div>
+                  <dt>Questões resolvidas</dt>
+                  <dd className="prf-acomp-valor">{milhar(questoes.total.respondidas)}</dd>
+                  <dd className="prf-acomp-detalhe">
+                    {questoes.total.respondidas > 0
+                      ? `${milhar(questoes.total.acertos)} certas · ${milhar(
+                          questoes.total.respondidas - questoes.total.acertos,
+                        )} erradas`
+                      : "Nenhuma ainda"}
+                  </dd>
+                </div>
+                <div>
+                  <dt>% de acertos</dt>
+                  <dd className="prf-acomp-valor">
+                    {questoes.total.respondidas > 0 ? `${pct(questoes.total.acertos, questoes.total.respondidas)}%` : "—"}
+                  </dd>
+                  <dd className="prf-acomp-detalhe">
+                    {questoes.total.respondidas > 0 ? "Somando todas as questões" : "Aparece com a primeira questão"}
+                  </dd>
+                </div>
+              </>
+            ) : (
+              <div>
+                <dt>Blocos concluídos</dt>
+                <dd className="prf-acomp-valor">{milhar(blocosTotal.feitos)}</dd>
+                <dd className="prf-acomp-detalhe">de {milhar(blocosTotal.total)} vídeos e PDFs do curso</dd>
+              </div>
+            )}
+          </dl>
+        </section>
+  );
+
+  if (modo === "historico") {
+    return (
+      <div className="prf-acomp">
+        <header className="prf-acomp-cabeca">
+          <div>
+            <p className="prf-acomp-olho">Acompanhamento</p>
+            <h2 className="prf-acomp-titulo">
+              Histórico{primeiroEstudo !== null && <span> desde {diaMes(primeiroEstudo)}</span>}
+            </h2>
+          </div>
+          {trocaModo}
+        </header>
+        <HistoricoEstudo dias={diasHistorico} />
+        {questoes && (
+          <HistoricoQuestoes
+            tentativas={questoes.tentativas}
+            nomes={questoes.nomes ?? Object.fromEntries(r.materias.map((l) => [l.grupo.id, l.grupo.nome]))}
+            questao={questaoPorId}
+            onTreinar={(materias) => questoes.onTreinar(materias)}
+          />
+        )}
+        {totalizador}
+      </div>
+    );
+  }
+
   return (
     <div className="prf-acomp">
       <header className="prf-acomp-cabeca">
@@ -167,6 +273,7 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
             </span>
           </h2>
         </div>
+        {trocaModo}
         <nav className="prf-acomp-nav" aria-label="Trocar de semana">
           <button
             type="button"
@@ -431,58 +538,8 @@ export default function SemanaCurso({ inicio, onInicio, onAbrirAula, questoes }:
         </div>
       </div>
 
-      {questoes && (
-        <HistoricoQuestoes
-          tentativas={questoes.tentativas}
-          nomes={questoes.nomes ?? Object.fromEntries(r.materias.map((l) => [l.grupo.id, l.grupo.nome]))}
-          questao={questaoPorId}
-          onTreinar={(materias) => questoes.onTreinar(materias)}
-        />
-      )}
 
-      <section className="prf-acomp-bloco prf-acomp-total" aria-label="Totalizador">
-        <h3 className="prf-acomp-bloco-titulo">Totalizador</h3>
-        <p className="prf-acomp-sub">Tudo somado, de todas as semanas.</p>
-        <dl className={`prf-acomp-total-numeros${questoes ? "" : " prf-acomp-total-dois"}`}>
-          <div>
-            <dt>Horas líquidas</dt>
-            <dd className="prf-acomp-valor">{curto(horasTotal)}</dd>
-            <dd className="prf-acomp-detalhe">
-              {diasTotal > 0 ? `em ${plural(diasTotal, "dia", "dias")} de estudo` : "Sem estudo cronometrado"}
-            </dd>
-          </div>
-          {questoes ? (
-            <>
-              <div>
-                <dt>Questões resolvidas</dt>
-                <dd className="prf-acomp-valor">{milhar(questoes.total.respondidas)}</dd>
-                <dd className="prf-acomp-detalhe">
-                  {questoes.total.respondidas > 0
-                    ? `${milhar(questoes.total.acertos)} certas · ${milhar(
-                        questoes.total.respondidas - questoes.total.acertos,
-                      )} erradas`
-                    : "Nenhuma ainda"}
-                </dd>
-              </div>
-              <div>
-                <dt>% de acertos</dt>
-                <dd className="prf-acomp-valor">
-                  {questoes.total.respondidas > 0 ? `${pct(questoes.total.acertos, questoes.total.respondidas)}%` : "—"}
-                </dd>
-                <dd className="prf-acomp-detalhe">
-                  {questoes.total.respondidas > 0 ? "Somando todas as questões" : "Aparece com a primeira questão"}
-                </dd>
-              </div>
-            </>
-          ) : (
-            <div>
-              <dt>Blocos concluídos</dt>
-              <dd className="prf-acomp-valor">{milhar(blocosTotal.feitos)}</dd>
-              <dd className="prf-acomp-detalhe">de {milhar(blocosTotal.total)} vídeos e PDFs do curso</dd>
-            </div>
-          )}
-        </dl>
-      </section>
+      {totalizador}
     </div>
   );
 }
