@@ -6,6 +6,7 @@ import { computeStats, focoRecomendado } from "../../../lib/storage";
 import type { Question, QuizMode, QuizSessionResult } from "../../../lib/types";
 import type { ExtrasAula, ModuloAulas, TelaAulas } from "../../aulas/AulasCurso";
 import { gruposAtuais } from "../../aulas/catalogo";
+import { useEstudo } from "../../aulas/estudo";
 import { abrirCaderno } from "../../caderno/painel";
 import CanetaPrf from "../../caneta/CanetaPrf";
 import { avisoSemDestino, type Destino } from "../cronograma/plano";
@@ -155,16 +156,24 @@ export default function CursoCompleto({
     () => (dados.modulos ?? []).map((m) => ({ m, Comp: lazy(m.carregar) })),
     [dados.modulos],
   );
+  // A aba "Mais tarde" só aparece quando há vídeo guardado (13/12/26); sem nenhum, ela some.
+  const estudo = useEstudo();
+  const temMaisTarde =
+    COM_MAIS_TARDE.includes(curso) &&
+    gruposAtuais().some((g) => g.aulas.some((a) => a.blocos.some((b) => estudo.maisTarde[b.id])));
+  useEffect(() => {
+    if (view === "maisTarde" && !temMaisTarde) setView("aulas");
+  }, [view, temMaisTarde]);
   const abas = useMemo(
     () => [
       ...ABAS.flatMap((a) =>
-        a.id === "aulas" && COM_MAIS_TARDE.includes(curso) ? [a, { id: "maisTarde" as const, rotulo: "⏰ Mais tarde" }] : [a],
+        a.id === "aulas" && temMaisTarde ? [a, { id: "maisTarde" as const, rotulo: "⏰ Mais tarde" }] : [a],
       ),
       ...(Mapas ? [{ id: "mapas" as const, rotulo: "🧠 Mapas Mentais" }] : []),
       ...(Livro ? [{ id: "livro" as const, rotulo: "📖 Livro do CTB" }] : []),
       ...(Redacao ? [{ id: "redacao" as const, rotulo: "✍️ Redação" }] : []),
     ],
-    [Mapas, Livro, Redacao, curso],
+    [Mapas, Livro, Redacao, temMaisTarde],
   );
 
   const grupos = gruposAtuais();
