@@ -21,6 +21,8 @@ export type RedacaoMaterial = {
 
 /**
  * Arsenal: redações prontas que o usuário trouxe (13/12/2026), adaptadas às regras do app.
+ * r3 a r8: temas adaptados pelo usuário para a PRF (mesmo dia); tirados nomes de lugares e de programas sem fonte, e
+ * a frase de que a PEC deu à PRF papel expresso em calamidades (não confirmado).
  * Conferidas em 13/12/2026: sem nomes de estados; números trocados pelo que a fonte sustenta (o dado de 35,19%
  * vem de uma reportagem só e não é do período de festas; o de 68,2% era de cinco municípios, não da BR-116);
  * meta do Pnatrans pela lei (metade das mortes até 2030; as 86 mil vidas são estimativa do governo).
@@ -84,6 +86,180 @@ export const MATERIAL_ARSENAL: RedacaoMaterial[] = [
     conectivos: "Nesse novo cenário institucional; pois; Ademais; simultaneamente; Dessa forma",
     ajustado: true,
   },
+  {
+    id: "r3",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Asfixia financeira das facções que usam as rodovias",
+    proposta:
+      "As organizações criminosas atuais funcionam como empresas ilícitas que dependem da infraestrutura viária para movimentar mercadorias e dinheiro. Redija um texto dissertativo sobre o papel da Polícia Rodoviária Federal (PRF) na descapitalização do crime organizado, abordando os seguintes aspectos:",
+    aspectos: [
+      "o uso da malha rodoviária pelas facções criminosas;",
+      "a importância da inteligência policial e da fiscalização orientada para a apreensão de bens e valores;",
+      "os impactos da asfixia financeira na capacidade operacional das organizações.",
+    ],
+    paragrafos: [
+      "A evolução da criminalidade organizada no País transformou as facções em complexas redes empresariais ilícitas, cujo funcionamento depende diretamente da fluidez logística da malha viária nacional. **Nesse cenário**, a Polícia Rodoviária Federal (PRF) assume papel central não apenas na repressão ao transporte de ilícitos, mas **sobretudo** na asfixia financeira dessas organizações, atingindo o núcleo econômico que sustenta o crime.",
+      "**Sob essa perspectiva**, os corredores rodoviários funcionam como artérias vitais para o escoamento de entorpecentes, armas, mercadorias contrabandeadas e dinheiro em espécie, muitas vezes destinado à lavagem de capitais. As facções de maior porte já atuam em várias unidades da Federação e usam rotas terrestres e fronteiriças para conectar mercados consumidores e financiar suas estruturas armadas.",
+      "**Diante dessa dinâmica**, a fiscalização tradicional mostra-se insuficiente, o que exige policiamento orientado por inteligência e integração entre os órgãos. Por meio do cruzamento de dados, da análise de risco e da cooperação com a Receita Federal e a Polícia Federal, a PRF intercepta grandes carregamentos ilícitos e apreende veículos de luxo e dinheiro sem origem comprovada. Ao retirar ativos financeiros e logísticos de circulação, o Estado eleva o custo operacional do crime, impede a reposição de arsenais e enfraquece o poder de cooptação territorial das facções.",
+      "**Portanto**, combater o crime organizado nas rodovias significa atacar sua sustentabilidade econômica. Ao consolidar a inteligência policial e a integração institucional no âmbito do Sistema Único de Segurança Pública (SUSP), a PRF reafirma sua relevância na desarticulação financeira das facções e na defesa da ordem pública.",
+    ],
+    esqueleto: [
+      "Introdução: as facções viraram redes logísticas + tese: a PRF ataca o dinheiro do crime (asfixia financeira).",
+      "Desenvolvimento 1 (aspecto 1): rodovias como artérias do crime (drogas, armas, dinheiro vivo) + facções presentes em várias unidades da Federação.",
+      "Desenvolvimento 2 (aspectos 2 e 3): inteligência e integração (Receita Federal, Polícia Federal) + efeito: crime mais caro, menos armas e menos poder.",
+      "Conclusão: retoma a descapitalização + fortalecimento do SUSP.",
+    ],
+    repertorio:
+      "Lei 12.850/2013 (organização criminosa); Lei 9.613/1998 (lavagem de dinheiro); Lei 13.675/2018 (SUSP); Constituição Federal, art. 144",
+    conectivos: "Nesse cenário; sobretudo; Sob essa perspectiva; Diante dessa dinâmica; Portanto",
+    ajustado: true,
+  },
+  {
+    id: "r4",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Abordagem na rodovia: usuário ou traficante (decisão do STF)",
+    proposta:
+      "O entendimento do Supremo Tribunal Federal (STF) sobre o porte de drogas para consumo pessoal afeta diretamente a rotina do policiamento ostensivo. Redija um texto dissertativo sobre a atuação da PRF diante da distinção entre usuário e traficante, abordando os seguintes aspectos:",
+    aspectos: [
+      "os parâmetros fixados pelo STF e pela Lei de Drogas;",
+      "os desafios da abordagem policial nas rodovias federais;",
+      "a importância do registro técnico da ocorrência para a segurança jurídica.",
+    ],
+    paragrafos: [
+      "A distinção jurídica entre o usuário de drogas e o traficante constitui um dos pontos mais sensíveis da persecução penal no Estado Democrático de Direito. Desde que o Supremo Tribunal Federal (STF) definiu que o porte de maconha para uso pessoal não é crime, com um critério objetivo de quantidade como parâmetro inicial, a atuação da Polícia Rodoviária Federal (PRF) nas abordagens passou a exigir ainda mais rigor técnico e respeito às garantias fundamentais.",
+      "**De acordo com** a tese do STF e com a Lei 11.343/2006, presume-se usuário quem porta até 40 gramas de maconha ou seis plantas-fêmeas. A conduta perde a natureza penal, mas continua ilícita no campo administrativo, e a droga deve ser apreendida. **Contudo**, essa presunção é relativa: nas rodovias federais, a quantidade isolada não encerra a análise, e o policial deve observar o contexto da abordagem, como a forma de acondicionamento, a posse de balanças, as anotações de venda, a rota percorrida e os vínculos com organizações criminosas que possam caracterizar o tráfico.",
+      "**Nesse sentido**, a qualificação técnica do policial rodoviário federal torna-se decisiva para assegurar, **ao mesmo tempo**, eficiência e legalidade. Ao documentar com minúcia os indícios objetivos encontrados na fiscalização, com recursos como câmeras corporais e relatórios circunstanciados, o agente evita nulidades processuais, previne abordagens discriminatórias e fornece elementos sólidos à autoridade judiciária.",
+      "**Dessa forma**, o alinhamento entre a técnica policial e os parâmetros constitucionais fortalece a legitimidade da PRF. Ao diferenciar com precisão o usuário do traficante nas rodovias, a corporação protege direitos individuais sem abrir mão do combate firme ao narcotráfico.",
+    ],
+    esqueleto: [
+      "Introdução: a diferença entre usuário e traficante é delicada + decisão do STF sobre a maconha + tese: a abordagem precisa de técnica.",
+      "Desenvolvimento 1 (aspectos 1 e 2): o critério (até 40 g ou seis plantas-fêmeas, presunção relativa, ilícito administrativo) + na estrada, o contexto pesa (embalagem, balança, rota, vínculos).",
+      "Desenvolvimento 2 (aspecto 3): registro técnico da ocorrência (indícios objetivos, câmera corporal) evita nulidade e discriminação.",
+      "Conclusão: garantias fundamentais e combate ao tráfico andam juntos.",
+    ],
+    repertorio:
+      "STF, RE 635.659 (Tema 506 da repercussão geral, 2024); Lei 11.343/2006, arts. 28 e 33; Constituição Federal, art. 5º. Situação em 13/12/2026: a PEC 45/2023, que criminaliza o porte em qualquer quantidade, ainda não foi aprovada pela Câmara; confira antes da prova",
+    conectivos: "De acordo com; Contudo; Nesse sentido; ao mesmo tempo; Dessa forma",
+    ajustado: true,
+  },
+  {
+    id: "r5",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Crimes no campo que usam as rodovias",
+    proposta:
+      "O agronegócio é um dos pilares da economia nacional, mas enfrenta crescentes ameaças criminosas ao longo de suas cadeias de transporte. Redija um texto dissertativo sobre o papel da PRF no enfrentamento aos crimes rurais que usam as rodovias, abordando os seguintes aspectos:",
+    aspectos: [
+      "a vulnerabilidade do escoamento agropecuário nas rodovias federais;",
+      "os impactos econômicos, sanitários e ambientais do contrabando de defensivos e do furto de gado;",
+      "a atuação integrada da PRF na proteção do setor produtivo rural.",
+    ],
+    paragrafos: [
+      "A força do agronegócio nacional depende de uma complexa logística rodoviária, que liga áreas produtoras remotas aos centros consumidores e aos portos de exportação. **Entretanto**, a extensão dessa malha expõe o setor rural a modalidades criminosas especializadas, como o roubo de cargas agrícolas, o furto de gado, chamado abigeato, e o contrabando de defensivos, o que exige da Polícia Rodoviária Federal (PRF) uma atuação firme na proteção do campo.",
+      "**Com efeito**, esses delitos geram prejuízos que ultrapassam a esfera patrimonial dos produtores. O roubo de insumos e grãos encarece o frete e desestimula investimentos, **enquanto** o transporte clandestino de rebanhos compromete o controle sanitário, elevando o risco de doenças nos rebanhos e de barreiras à exportação. **Paralelamente**, a entrada ilegal de agrotóxicos pelas fronteiras terrestres ameaça o meio ambiente e a saúde pública, pois esses produtos não passam por registro nem por controle técnico e podem contaminar solos, lençóis freáticos e alimentos.",
+      "**Frente a esse cenário**, a PRF atua como barreira fundamental. Por meio do policiamento ostensivo em rotas rurais e na faixa de fronteira, aliado à conferência dos documentos de carga e de trânsito de animais, em cooperação com os órgãos de defesa agropecuária e com as polícias judiciárias, a corporação intercepta cargas roubadas e insumos ilegais antes que cheguem ao mercado clandestino.",
+      "**Portanto**, a segurança viária no meio rural é fator indispensável para a segurança alimentar e a estabilidade econômica do País. Ao reprimir os crimes que usam as rodovias para lesar o setor agropecuário, a PRF protege o produtor, o meio ambiente e o consumidor.",
+    ],
+    esqueleto: [
+      "Introdução: o agronegócio depende das rodovias + ameaças (roubo de carga, abigeato, defensivos contrabandeados) + papel da PRF.",
+      "Desenvolvimento 1 (aspectos 1 e 2): prejuízo econômico + risco sanitário no transporte ilegal de gado + dano ambiental e à saúde dos agrotóxicos contrabandeados.",
+      "Desenvolvimento 2 (aspecto 3): policiamento em rotas rurais e na fronteira + cooperação com a defesa agropecuária e as polícias judiciárias.",
+      "Conclusão: segurança no campo, segurança alimentar e proteção ao consumidor.",
+    ],
+    repertorio:
+      "Código Penal, art. 155, § 6º (furto de animal de produção, incluído pela Lei 13.330/2016) e art. 334-A (contrabando); Constituição Federal, art. 225 (meio ambiente ecologicamente equilibrado)",
+    conectivos: "Entretanto; Com efeito; enquanto; Paralelamente; Frente a esse cenário; Portanto",
+    ajustado: true,
+  },
+  {
+    id: "r6",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "A PRF e as comunidades à beira das rodovias",
+    proposta:
+      "A expansão urbana desordenada ao longo das rodovias federais cria zonas de conflito entre o tráfego pesado de longa distância e a rotina dos moradores. Redija um texto dissertativo sobre a relação da PRF com as comunidades lindeiras, abordando os seguintes aspectos:",
+    aspectos: [
+      "os riscos viários gerados pela urbanização às margens das rodovias;",
+      "a educação para o trânsito como instrumento de prevenção e cidadania;",
+      "a importância da aproximação comunitária para a redução de atropelamentos e sinistros locais.",
+    ],
+    paragrafos: [
+      "O crescimento urbano desordenado no País frequentemente incorpora trechos de rodovias federais ao cotidiano das cidades, transformando vias de trânsito rápido em avenidas locais. Essa sobreposição entre o tráfego pesado de longa distância e o deslocamento diário de pedestres, ciclistas e motociclistas cria graves zonas de vulnerabilidade, o que torna indispensável a atuação educativa e comunitária da Polícia Rodoviária Federal (PRF).",
+      "**De fato**, nas comunidades situadas às margens das rodovias, chamadas áreas lindeiras, a convivência forçada com veículos em alta velocidade resulta em atropelamentos e colisões transversais frequentes. Os perímetros urbanos cortados por rodovias federais são trechos de alto risco, **sobretudo** para motociclistas e para moradores que atravessam a pista longe das passarelas ou circulam sem os equipamentos obrigatórios de segurança.",
+      "**Nesse contexto**, a repressão por meio de multas revela-se insuficiente se não vier acompanhada de educação para o trânsito permanente, que o CTB define como direito de todos e dever prioritário dos órgãos do Sistema Nacional de Trânsito. Ações educativas da PRF, como palestras em escolas próximas às rodovias, promovem a conscientização desde a infância e transformam estudantes em multiplicadores de boas práticas no ambiente familiar. **Além disso**, essa aproximação fortalece o policiamento cidadão, estreita os laços de confiança entre a polícia e a população e estimula o respeito mútuo no espaço viário.",
+      "**Dessa maneira**, integrar as comunidades lindeiras às políticas de segurança viária é medida essencial para humanizar as rodovias. Ao unir fiscalização, diálogo social e educação contínua, a PRF consolida seu papel de promotora da cidadania e preserva vidas nas travessias urbanas.",
+    ],
+    esqueleto: [
+      "Introdução: rodovias viraram avenidas nas cidades + conflito entre tráfego pesado e moradores + papel educativo da PRF.",
+      "Desenvolvimento 1 (aspecto 1): o problema nas comunidades lindeiras (atropelamentos, motociclistas, travessia longe da passarela).",
+      "Desenvolvimento 2 (aspectos 2 e 3): multa sozinha não basta + educação para o trânsito (CTB, art. 74) e palestras nas escolas + confiança entre polícia e comunidade.",
+      "Conclusão: rodovias mais humanas e vidas preservadas nas travessias urbanas.",
+    ],
+    repertorio:
+      "CTB, art. 74 (educação para o trânsito como direito de todos e dever prioritário do Sistema Nacional de Trânsito) e art. 76 (educação para o trânsito nas escolas); CTB, art. 20 (competências da PRF)",
+    conectivos: "De fato; sobretudo; Nesse contexto; Além disso; Dessa maneira",
+    ajustado: true,
+  },
+  {
+    id: "r7",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Eventos climáticos nas rodovias federais",
+    proposta:
+      "A intensificação de eventos climáticos extremos impõe novos desafios à infraestrutura de transportes e à resposta do Estado em situações de crise. Redija um texto dissertativo sobre a atuação da PRF diante de desastres ambientais nas rodovias federais, abordando os seguintes aspectos:",
+    aspectos: [
+      "os impactos dos eventos climáticos extremos na mobilidade e na segurança viária;",
+      "o papel da PRF na gestão de crises, nos bloqueios preventivos e no apoio humanitário;",
+      "a relevância da atuação integrada entre os órgãos para a resposta a calamidades.",
+    ],
+    paragrafos: [
+      "A intensificação das mudanças climáticas tem provocado eventos cada vez mais severos no País, como chuvas torrenciais, deslizamentos de encostas, quedas de pontes e queimadas de grandes proporções. **Diante desses fenômenos**, as rodovias federais tornam-se cenários críticos de risco, o que exige da Polícia Rodoviária Federal (PRF) pronta resposta operacional para proteger vidas e restabelecer a mobilidade.",
+      "Quando desastres ambientais atingem a malha viária, os impactos vão além dos danos materiais imediatos. A interdição de corredores essenciais compromete o abastecimento de alimentos, medicamentos e combustíveis, isola municípios inteiros e coloca em risco motoristas surpreendidos por enxurradas ou pela baixa visibilidade causada pela fumaça. **Nesses momentos**, a intervenção rápida da PRF, com bloqueios preventivos, sinalização de emergência e orientação de rotas alternativas, evita tragédias coletivas e garante o acesso seguro das equipes de resgate.",
+      "**Além disso**, a corporação desempenha função humanitária decisiva, que vai além do controle de tráfego. A PEC da Segurança Pública, promulgada em dezembro de 2026, levou o Sistema Único de Segurança Pública (SUSP) à Constituição e reforçou a integração entre as forças, o que favorece a cooperação da PRF com a Defesa Civil, o Corpo de Bombeiros e as Forças Armadas. Essa atuação conjunta permite a escolta ágil de comboios de ajuda humanitária, o resgate de vítimas ilhadas e o monitoramento contínuo de áreas vulneráveis.",
+      "**Portanto**, a resiliência da infraestrutura viária diante das crises climáticas depende diretamente da capacidade de resposta do Estado. Ao alinhar prevenção, prontidão operacional e cooperação institucional, a PRF reafirma seu compromisso com a proteção da vida em cenários de emergência ambiental.",
+    ],
+    esqueleto: [
+      "Introdução: eventos climáticos mais fortes + rodovias em risco + resposta rápida da PRF.",
+      "Desenvolvimento 1 (aspectos 1 e 2): consequências (falta de abastecimento, cidades isoladas, risco aos motoristas) + medidas imediatas (bloqueio preventivo, sinalização, desvios).",
+      "Desenvolvimento 2 (aspectos 2 e 3): papel humanitário + integração no SUSP (PEC da Segurança) com Defesa Civil, Bombeiros e Forças Armadas (escolta de doações, resgates).",
+      "Conclusão: Estado preparado e proteção da vida nas emergências.",
+    ],
+    repertorio:
+      "Lei 12.608/2012 (Política Nacional de Proteção e Defesa Civil); Constituição Federal, art. 144 (ampliado pela Emenda Constitucional 142/2026); Lei 13.675/2018 (SUSP)",
+    conectivos: "Diante desses fenômenos; Nesses momentos; Além disso; Portanto",
+    ajustado: true,
+  },
+  {
+    id: "r8",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Recaptura de foragidos e cumprimento de mandados nas rodovias",
+    proposta:
+      "As rodovias federais são os principais eixos de deslocamento entre as unidades da Federação e são frequentemente usadas por pessoas procuradas pela Justiça. Redija um texto dissertativo sobre o papel da PRF na recaptura de foragidos, abordando os seguintes aspectos:",
+    aspectos: [
+      "a posição privilegiada da PRF no controle dos fluxos interestaduais;",
+      "o uso da tecnologia e dos bancos de dados integrados na identificação de procurados;",
+      "a contribuição dessa atividade para a efetividade da Justiça e a redução da impunidade.",
+    ],
+    paragrafos: [
+      "A efetividade da Justiça criminal depende não apenas das decisões judiciais, mas também da capacidade do Estado de localizar e prender quem tenta fugir da aplicação da lei. **Como** as rodovias federais conectam todas as unidades da Federação e concentram os principais fluxos interestaduais de transporte, a Polícia Rodoviária Federal (PRF) ocupa posição privilegiada para interceptar foragidos e cumprir mandados de prisão.",
+      "Durante décadas, a dimensão continental do território nacional favoreceu a fuga de criminosos entre estados, o que dificultava a atuação isolada das polícias locais. **Hoje, contudo**, a fiscalização rotineira de trânsito e o policiamento ostensivo da PRF transformaram as rodovias em filtros de segurança pública. Ao realizar abordagens baseadas em análise de risco, o policial rodoviário federal frequentemente identifica autores de homicídios, crimes sexuais, tráfico de drogas e delitos financeiros que usam veículos particulares ou o transporte coletivo para escapar da responsabilização penal.",
+      "Esse resultado é potencializado pelo uso de ferramentas tecnológicas e pela integração de sistemas. A consulta instantânea ao Banco Nacional de Monitoramento de Prisões (BNMP), somada à leitura automática de placas e ao compartilhamento de dados no âmbito do Sistema Único de Segurança Pública (SUSP), dá agilidade e precisão às equipes em campo, **de modo que** os mandados são cumpridos dentro da lei e sem comprometer a fluidez do trânsito.",
+      "**Dessa forma**, a recaptura de foragidos nas estradas reafirma a função essencial da PRF na defesa da ordem jurídica. Ao unir presença em todo o território, inteligência e tecnologia, a instituição reduz a impunidade, fortalece a credibilidade do Poder Judiciário e promove maior sensação de segurança à sociedade.",
+    ],
+    esqueleto: [
+      "Introdução: a Justiça só é efetiva se o procurado for preso + a PRF está bem posicionada nos fluxos entre os estados.",
+      "Desenvolvimento 1 (aspecto 1): a fiscalização de trânsito virou filtro de segurança (autores de crimes graves pegos em deslocamento).",
+      "Desenvolvimento 2 (aspecto 2): tecnologia e integração (BNMP, leitura de placas, SUSP).",
+      "Conclusão (aspecto 3): menos impunidade, Judiciário mais confiável e sociedade mais segura.",
+    ],
+    repertorio:
+      "CPP, art. 289-A, § 1º (mandado registrado no banco de dados do CNJ pode ser cumprido por qualquer agente policial, mesmo fora da competência territorial do juiz que o expediu); Constituição Federal, art. 5º, LXI; Lei 13.675/2018 (SUSP)",
+    conectivos: "Como; Hoje, contudo; de modo que; Dessa forma",
+    ajustado: true,
+  },
 ];
 
 /**
@@ -105,6 +281,11 @@ export const FORA_DA_PROVA = new Set([
   "m22", // superendividamento
   "m25", // polarização política
   "m31", // violência escolar (bloco da PMPR)
+  // Trocados pelas versões que o usuário adaptou para a PRF (Arsenal r3 a r6), em 13/12/2026:
+  "m4", // apostas, crime organizado e lavagem → r3
+  "m16", // porte de drogas para consumo → r4
+  "m32", // meio rural (PM) → r5
+  "m33", // polícia comunitária (PM) → r6
 ]);
 
 
