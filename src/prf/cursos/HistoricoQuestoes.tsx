@@ -3,7 +3,7 @@ import type { QuestaoCurso, TentativaCurso } from "./completo/tipos";
 
 /*
  * Histórico das questões na aba Semana (pedido de 12/12/26): números do período, evolução por dia/semana/mês
- * (acertos e erros), teia de aranha do acerto por matéria e barras horizontais com o percentual de cada uma.
+ * (acertos e erros, em colunas e em linhas de respondidas × erradas), teia de aranha do acerto por matéria e barras horizontais com o percentual de cada uma.
  */
 
 interface Props {
@@ -304,7 +304,33 @@ export default function HistoricoQuestoes({ tentativas, nomes, questao, onTreina
             </div>
           </div>
 
-          <div className="hq-grade">
+          <div className="hq-cartao">
+            <div className="hq-cartao-topo">
+              <div>
+                <h4>Respondidas e erradas por {g === "mes" ? "mês" : g}</h4>
+                <p>O espaço entre as duas linhas são os acertos</p>
+              </div>
+            </div>
+            <ul className="hq-legenda" aria-hidden="true">
+              <li>
+                <span className="hq-mark hq-mark-verde" /> Respondidas
+              </li>
+              <li>
+                <span className="hq-mark hq-mark-vermelho" /> Erradas
+              </li>
+            </ul>
+            {marcado && (
+              <p className="hq-leitura" aria-live="polite">
+                <strong>{rotuloDe(marcado.ms, g, true)}</strong>:{" "}
+                <span className="hq-verde">{marcado.acertos + marcado.erros} respondidas</span> ·{" "}
+                <span className="hq-vermelho">{marcado.erros} erradas</span>
+                {marcado.acertos + marcado.erros > 0 && ` (${pct(marcado.erros, marcado.acertos + marcado.erros)}% de erro)`}
+              </p>
+            )}
+            <Linhas pontos={pontos} g={g} escala={escala} foco={foco} setFoco={setFoco} passoRotulo={passoRotulo} />
+          </div>
+
+          <div className="hq-grade hq-grade-2">
             <div className="hq-cartao">
               <div className="hq-cartao-topo">
                 <div>
@@ -368,6 +394,120 @@ export default function HistoricoQuestoes({ tentativas, nomes, questao, onTreina
         </>
       )}
     </section>
+  );
+}
+
+/** Curva suave que nunca passa dos pontos (monotônica), para não inventar valor abaixo de zero entre dois dias. */
+function curva(xs: number[], ys: number[]): string {
+  const n = xs.length;
+  if (n === 0) return "";
+  if (n === 1) return `M${xs[0]},${ys[0]}`;
+  const sec = xs.slice(1).map((x, i) => (ys[i + 1] - ys[i]) / (x - xs[i]));
+  const t = xs.map((_, i) => {
+    if (i === 0) return sec[0];
+    if (i === n - 1) return sec[n - 2];
+    const a = sec[i - 1];
+    const b = sec[i];
+    return a * b <= 0 ? 0 : (Math.sign(a) + Math.sign(b)) * Math.min(Math.abs(a), Math.abs(b), Math.abs(a + b) / 4);
+  });
+  let d = `M${xs[0]},${ys[0]}`;
+  for (let i = 0; i < n - 1; i++) {
+    const dx = (xs[i + 1] - xs[i]) / 3;
+    d += `C${xs[i] + dx},${ys[i] + dx * t[i]} ${xs[i + 1] - dx},${ys[i + 1] - dx * t[i + 1]} ${xs[i + 1]},${ys[i + 1]}`;
+  }
+  return d;
+}
+
+const LARG = 1000;
+const ALT = 200;
+
+/** Gráfico de linhas (pedido de 13/12/26): total respondido (verde) e erradas (vermelho), com área por baixo. */
+function Linhas({
+  pontos,
+  g,
+  escala,
+  foco,
+  setFoco,
+  passoRotulo,
+}: {
+  pontos: Ponto[];
+  g: Grao;
+  escala: number;
+  foco: number | null;
+  setFoco: (i: number | null) => void;
+  passoRotulo: number;
+}) {
+  const n = pontos.length;
+  const xs = pontos.map((_, i) => ((i + 0.5) / n) * LARG);
+  const y = (v: number) => ALT - (v / escala) * ALT;
+  const total = curva(xs, pontos.map((p) => y(p.acertos + p.erros)));
+  const erro = curva(xs, pontos.map((p) => y(p.erros)));
+  const fecha = n > 1 ? `L${xs[n - 1]},${ALT} L${xs[0]},${ALT} Z` : "";
+  const f = foco !== null && pontos[foco] ? foco : null;
+  const esq = (i: number) => `${((i + 0.5) / n) * 100}%`;
+  const alto = (v: number) => `${(v / escala) * 100}%`;
+  return (
+    <div className="hq-colunas-area">
+      <div className="hq-eixo" aria-hidden="true">
+        <span>{escala}</span>
+        <span>{Math.round(escala / 2)}</span>
+        <span>0</span>
+      </div>
+      <div className="hq-linhas">
+        <div className="hq-linhas-plot">
+          <svg viewBox={`0 0 ${LARG} ${ALT}`} preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="hq-grad-total" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" className="hq-stop-verde" stopOpacity="0.32" />
+                <stop offset="1" className="hq-stop-verde" stopOpacity="0" />
+              </linearGradient>
+              <linearGradient id="hq-grad-erro" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" className="hq-stop-vermelho" stopOpacity="0.32" />
+                <stop offset="1" className="hq-stop-vermelho" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+            <line x1="0" y1="0.5" x2={LARG} y2="0.5" className="hq-linhas-grade" vectorEffect="non-scaling-stroke" />
+            <line x1="0" y1={ALT / 2} x2={LARG} y2={ALT / 2} className="hq-linhas-grade" vectorEffect="non-scaling-stroke" />
+            <line x1="0" y1={ALT - 0.5} x2={LARG} y2={ALT - 0.5} className="hq-linhas-base" vectorEffect="non-scaling-stroke" />
+            {fecha && <path d={total + fecha} fill="url(#hq-grad-total)" />}
+            {fecha && <path d={erro + fecha} fill="url(#hq-grad-erro)" />}
+            <path d={total} className="hq-linha hq-linha-total" vectorEffect="non-scaling-stroke" />
+            <path d={erro} className="hq-linha hq-linha-erro" vectorEffect="non-scaling-stroke" />
+          </svg>
+          {(f !== null || n === 1) &&
+            (() => {
+              const i = f ?? 0;
+              const p = pontos[i];
+              return (
+                <>
+                  <span className="hq-linhas-mira" style={{ left: esq(i) }} />
+                  <span className="hq-linhas-ponto hq-linhas-ponto-total" style={{ left: esq(i), bottom: alto(p.acertos + p.erros) }} />
+                  <span className="hq-linhas-ponto hq-linhas-ponto-erro" style={{ left: esq(i), bottom: alto(p.erros) }} />
+                </>
+              );
+            })()}
+          <div className="hq-linhas-alvos" onMouseLeave={() => setFoco(null)}>
+            {pontos.map((p, i) => (
+              <button
+                key={p.ms}
+                type="button"
+                onMouseEnter={() => setFoco(i)}
+                onFocus={() => setFoco(i)}
+                onClick={() => setFoco(i)}
+                aria-label={`${rotuloDe(p.ms, g, true)}: ${p.acertos + p.erros} respondidas, ${p.erros} erradas`}
+              />
+            ))}
+          </div>
+        </div>
+        <div className="hq-linhas-x" aria-hidden="true">
+          {pontos.map((p, i) => (
+            <span key={p.ms} className={f === i ? "hq-linhas-x-on" : undefined}>
+              {i % passoRotulo === 0 || i === n - 1 ? rotuloDe(p.ms, g) : ""}
+            </span>
+          ))}
+        </div>
+      </div>
+    </div>
   );
 }
 
