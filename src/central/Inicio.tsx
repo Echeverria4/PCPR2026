@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { BRASOES } from "../components/Cursos";
-import { BANCO } from "../data/questions";
 import { TOTAIS_BANCO } from "../prf/cursos/completo/totaisBanco";
 import type { AbrirCurso, Secao } from "./Central";
 import {
@@ -194,10 +193,11 @@ export default function Inicio({ onAbrir, onIr }: InicioProps) {
   );
 
   const materiasSemana = painel.porMateriaSemana.slice(0, 8);
-  const variosCursos = new Set(materiasSemana.map((m) => m.curso)).size > 1;
+  // A PRF Policial é a fonte da PRF 2: as duas contam como um curso só.
+  const variosCursos = new Set(materiasSemana.map((m) => (m.curso === "prf-policial" ? "prf-policial-2" : m.curso))).size > 1;
 
   const bancoPol = TOTAIS_BANCO["prf-policial"]?.questoes ?? 0;
-  const bancoTotal = bancoPol + QUESTOES_PRF_ADM + BANCO.length;
+  const bancoTotal = bancoPol;
   const resp = (c: CursoEstudo) => painel.questoes.find((q) => q.info.id === c)?.respondidas ?? 0;
 
   return (
@@ -412,20 +412,8 @@ export default function Inicio({ onAbrir, onIr }: InicioProps) {
             </div>
             <ul className="cx-banco">
               <li>
-                <span>PRF Policial</span>
-                <span>
-                  {bancoPol.toLocaleString("pt-BR")} · {resp("prf-policial").toLocaleString("pt-BR")} respondidas
-                </span>
-              </li>
-              <li>
-                <span>PRF ADM</span>
-                <span>
-                  {QUESTOES_PRF_ADM.toLocaleString("pt-BR")} · {resp("prf-adm").toLocaleString("pt-BR")} respondidas
-                </span>
-              </li>
-              <li>
-                <span>PCPR (finalizado)</span>
-                <span>{BANCO.length.toLocaleString("pt-BR")}</span>
+                <span>PRF Policial 2</span>
+                <span>{resp("prf-policial").toLocaleString("pt-BR")} respondidas</span>
               </li>
             </ul>
           </section>

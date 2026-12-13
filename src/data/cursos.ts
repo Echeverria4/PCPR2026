@@ -21,6 +21,7 @@ export const CURSOS: Curso[] = [
     nome: "PCPR 2026 — Agente de Polícia Judiciária",
     orgao: "Polícia Civil do Paraná · Banca FGV",
     disponivel: true,
+    oculto: true,
     finalizado: true,
   },
   {
@@ -29,7 +30,10 @@ export const CURSOS: Curso[] = [
     nome: "PRF — Agente Administrativo",
     orgao: "Polícia Rodoviária Federal · nível médio · banca a definir",
     disponivel: true,
+    oculto: true,
   },
+  // Desde 13/12/26 só a PRF 2 aparece na central; os outros ficam ocultos (abrem pelo link ?curso=…)
+  // e o material deles serve de fonte para completar a PRF 2.
   // Concursos previstos para 2027. Por enquanto só com as aulas (vídeos e PDFs do Drive), como a aba Aulas da PRF ADM;
   // o que ainda não tem material fica na central como "Em breve".
   // Curso principal desde 03/12/26: aulas novas da PRF (Drive, 28/11/26) e todo o conteúdo da PRF Policial
@@ -47,6 +51,7 @@ export const CURSOS: Curso[] = [
     nome: "PRF — Policial Rodoviário Federal",
     orgao: "Polícia Rodoviária Federal · nível superior · curso 1 (secundário)",
     disponivel: true,
+    oculto: true,
   },
   {
     id: "pf-agente",
@@ -54,6 +59,7 @@ export const CURSOS: Curso[] = [
     nome: "PF — Agente de Polícia Federal",
     orgao: "Polícia Federal · nível superior",
     disponivel: true,
+    oculto: true,
   },
   {
     id: "detran-pr",
@@ -61,6 +67,7 @@ export const CURSOS: Curso[] = [
     nome: "DETRAN-PR",
     orgao: "Departamento de Trânsito do Paraná · cargo a definir",
     disponivel: false,
+    oculto: true,
   },
   {
     id: "pmpr",
@@ -68,6 +75,7 @@ export const CURSOS: Curso[] = [
     nome: "PMPR — Soldado",
     orgao: "Polícia Militar do Paraná",
     disponivel: true,
+    oculto: true,
   },
   {
     id: "banco-brasil",
@@ -75,6 +83,7 @@ export const CURSOS: Curso[] = [
     nome: "Banco do Brasil — Escriturário",
     orgao: "Banco do Brasil · nível médio · banca a definir",
     disponivel: true,
+    oculto: true,
   },
 ];
 

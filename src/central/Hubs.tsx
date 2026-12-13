@@ -6,11 +6,6 @@ import {
   lerProgresso as lerRedacaoPol,
   TOTAL_TEMAS as TEMAS_POL,
 } from "../prf/cursos/completo/prf-policial/redacao/progresso";
-import {
-  contaFeitas as feitasPmpr,
-  lerProgressoRedacao,
-  TOTAL_TEMAS as TEMAS_PMPR,
-} from "../prf/portugues/redacao/progressoRedacao";
 import type { AbrirCurso } from "./Central";
 
 interface HubProps {
@@ -104,9 +99,8 @@ export function Mapas({ onAbrir }: HubProps) {
 // ---------- Redações ----------
 
 export function Redacoes({ onAbrir }: HubProps) {
-  const { pol, pmpr } = useMemo(() => ({ pol: lerRedacaoPol(), pmpr: lerProgressoRedacao() }), []);
+  const pol = useMemo(() => lerRedacaoPol(), []);
   const feitasP = feitasPol(pol);
-  const feitasM = feitasPmpr(pmpr);
 
   return (
     <div className="cx-hubs">
@@ -118,7 +112,7 @@ export function Redacoes({ onAbrir }: HubProps) {
       <div className="cx-grade">
         <CartaoCurso
           curso="prf-policial"
-          titulo="Discursiva Cebraspe · PRF Policial"
+          titulo="Discursiva Cebraspe · PRF Policial 2"
           sub={`${TEMAS_POL} temas + Redação Oficial (Manual da Presidência)`}
           acoes={
             <button type="button" className="botao botao-ouro" onClick={() => onAbrir("prf-policial-2", { aba: "redacao" })}>
@@ -130,24 +124,6 @@ export function Redacoes({ onAbrir }: HubProps) {
           <p className="cx-hub-nota">
             {pol.oficialLido ? "Redação Oficial: guia lido ✓" : "Redação Oficial: guia do Manual ainda por ver."}
           </p>
-        </CartaoCurso>
-
-        <CartaoCurso
-          curso="pmpr"
-          titulo="Redação PMPR Soldado 2027"
-          sub={`${TEMAS_PMPR} temas · fica no Português Inteligente da PRF ADM`}
-          acoes={
-            <button
-              type="button"
-              className="botao botao-ouro"
-              onClick={() => onAbrir("prf-adm", { aba: "portugues", tela: "redacao" })}
-            >
-              {pmpr.atual ? `Continuar o tema ${pmpr.atual} →` : "Abrir a redação →"}
-            </button>
-          }
-        >
-          <Progresso feitos={feitasM} total={TEMAS_PMPR} rotulo="temas feitos" />
-          <p className="cx-hub-nota">{pmpr.guiaLido ? "Guia da redação lido ✓" : "Comece pelo guia: ele explica a nota."}</p>
         </CartaoCurso>
       </div>
     </div>

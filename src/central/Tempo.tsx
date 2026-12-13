@@ -68,6 +68,14 @@ export default function Tempo({ onAbrir }: { onAbrir: AbrirCurso }) {
     }
     const cursos = base.estudos
       .map((e) => ({ id: e.info.id, curto: e.info.curto, ms: somaPeriodo(e.trechos, de, ate) }))
+      // As aulas antigas da PRF Policial somam na PRF 2, que é o mesmo curso na Central.
+      .reduce<{ id: CursoEstudo; curto: string; ms: number }[]>((lista, c) => {
+        const id: CursoEstudo = c.id === "prf-policial" ? "prf-policial-2" : c.id;
+        const ja = lista.find((x) => x.id === id);
+        if (ja) ja.ms += c.ms;
+        else lista.push({ id, curto: INFO_CURSO[id].curto, ms: c.ms });
+        return lista;
+      }, [])
       .filter((c) => c.ms > 0)
       .sort((a, b) => b.ms - a.ms);
     return {

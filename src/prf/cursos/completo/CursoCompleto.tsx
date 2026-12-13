@@ -144,7 +144,11 @@ export default function CursoCompleto({
   // Quem abre o Livro de dentro de um módulo das aulas ganha um botão para voltar a ele (o texto é o nome curto).
   const [retornoLivro, setRetornoLivro] = useState<string | null>(null);
   // Resumo aberto ao entrar na aba Resumos; a contagem remonta a aba a cada pedido novo.
-  const [focoResumo, setFocoResumo] = useState<TelaAulas | undefined>(undefined);
+  const [focoResumo, setFocoResumo] = useState<TelaAulas | undefined>(() =>
+    entrada?.aba === "resumos" && (entrada.aula || entrada.grupo)
+      ? { grupo: entrada.grupo, aula: entrada.aula }
+      : undefined,
+  );
   const [vezResumos, setVezResumos] = useState(0);
   // Módulos extras das matérias, como o das infrações de trânsito: o código de cada um só baixa ao abrir.
   const modulosCarregados = useMemo(

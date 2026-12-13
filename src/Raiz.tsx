@@ -50,6 +50,12 @@ function RaizCursos() {
   }, [curso]);
 
   function abrir(id: CursoId, novaEntrada?: EntradaCurso) {
+    // Desde 13/12/26 a Central leva só para a PRF 2. A PRF Policial (curso 1) fica oculta e o conteúdo dela é o da
+    // PRF 2: uma aula dela vira o resumo da mesma aula, porque as aulas em vídeo da PRF 2 são outras.
+    if (id === "prf-policial") {
+      id = "prf-policial-2";
+      if (novaEntrada?.aba === "aulas") novaEntrada = { ...novaEntrada, aba: "resumos" };
+    }
     gravarNaUrl(id);
     setAberto({ curso: id, entrada: novaEntrada });
   }

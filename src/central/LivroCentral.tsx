@@ -55,7 +55,7 @@ export default function LivroCentral({ onAbrir, onIr }: Props) {
           tela={tela}
           onTela={irPara}
           onAbrirMapa={(aula) => onIr("mapas", { mapa: aula })}
-          onAbrirAula={(aula) => onAbrir("prf-policial", { aba: "aulas", grupo: "transito", aula })}
+          onAbrirAula={(aula) => onAbrir("prf-policial-2", { aba: "resumos", grupo: "transito", aula })}
           onQuestoes={(aula) => onAbrir("prf-policial-2", { aba: "livro", fixar: aula })}
         />
       </div>

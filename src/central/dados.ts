@@ -40,10 +40,11 @@ const novo = (id: CursoEstudo, curto: string, em: string, banco: boolean): InfoC
   banco,
 });
 
-export const CURSOS_ESTUDO: InfoCurso[] = [
+const TODOS_CURSOS_ESTUDO: InfoCurso[] = [
   // A PRF Policial 2 é o curso principal: usa a meta e o banco da PRF Policial (as respostas contam lá, uma vez só).
   { ...novo("prf-policial-2", "PRF Policial 2", "na PRF Policial 2", false), chaveMeta: "curso:prf-policial:meta:v1" },
-  novo("prf-policial", "PRF Policial", "na PRF Policial", true),
+  // Fonte do banco e das aulas antigas da PRF 2: aparece com o nome dela.
+  novo("prf-policial", "PRF Policial 2", "na PRF Policial 2", true),
   {
     id: "prf-adm",
     curto: "PRF ADM",
@@ -58,7 +59,10 @@ export const CURSOS_ESTUDO: InfoCurso[] = [
   novo("banco-brasil", "Banco do Brasil", "no Banco do Brasil", false),
 ];
 
-export const INFO_CURSO = Object.fromEntries(CURSOS_ESTUDO.map((c) => [c.id, c])) as Record<CursoEstudo, InfoCurso>;
+/** Desde 13/12/26 a Central mostra só a PRF 2; os outros cursos ficam ocultos (abrem pelo link). */
+export const CURSOS_ESTUDO = TODOS_CURSOS_ESTUDO.filter((c) => c.id === "prf-policial-2" || c.id === "prf-policial");
+
+export const INFO_CURSO = Object.fromEntries(TODOS_CURSOS_ESTUDO.map((c) => [c.id, c])) as Record<CursoEstudo, InfoCurso>;
 
 const MINUTO = 60_000;
 const HORA = 60 * MINUTO;
