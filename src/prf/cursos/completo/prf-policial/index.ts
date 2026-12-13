@@ -47,7 +47,8 @@ import { AULAS_PT } from "./pt";
  * (técnica da prova escrita) saem do treino e da aula. Os resumos, os mapas e a aba Redação continuam.
  * Para voltar, basta tirar a aula daqui (ela some do treino pelo id da aula, sem tirar o grupo dos Resumos).
  */
-const AULAS_ESCONDIDAS = new Set(["pt-15", ...AULAS_DISCURSIVAS.map((a) => a.aula)]);
+// pt-15 (Redação Oficial) voltou ao treino em 13/12/26, a pedido: cai na prova.
+const AULAS_ESCONDIDAS = new Set(AULAS_DISCURSIVAS.map((a) => a.aula));
 
 function semEscondidas(banco: BancoCurso): BancoCurso {
   return { ...banco, questoes: banco.questoes.filter((q) => !AULAS_ESCONDIDAS.has(q.aula ?? "") && q.materia !== LINGUA_FORA) };

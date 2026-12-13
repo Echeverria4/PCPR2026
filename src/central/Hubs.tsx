@@ -1,11 +1,7 @@
 import { lazy, Suspense, useMemo, type ReactNode } from "react";
 import { BRASOES } from "../components/Cursos";
 import type { CursoId } from "../data/cursos";
-import {
-  contaFeitas as feitasPol,
-  lerProgresso as lerRedacaoPol,
-  TOTAL_TEMAS as TEMAS_POL,
-} from "../prf/cursos/completo/prf-policial/redacao/progresso";
+import { lerProgresso as lerRedacaoPol } from "../prf/cursos/completo/prf-policial/redacao/progresso";
 import type { AbrirCurso } from "./Central";
 
 interface HubProps {
@@ -100,27 +96,24 @@ export function Mapas({ onAbrir }: HubProps) {
 
 export function Redacoes({ onAbrir }: HubProps) {
   const pol = useMemo(() => lerRedacaoPol(), []);
-  const feitasP = feitasPol(pol);
 
   return (
     <div className="cx-hubs">
       <p className="cx-intro">
-        Um tema por semana, no passo a passo: planejar, escrever à mão, conferir com o modelo e se avaliar pelos critérios
-        da banca.
+        As redações-modelo prontas, para ler e se basear, e a Redação Oficial, que cai nas questões de Português.
       </p>
 
       <div className="cx-grade">
         <CartaoCurso
           curso="prf-policial"
           titulo="Discursiva Cebraspe · PRF Policial 2"
-          sub={`${TEMAS_POL} temas + Redação Oficial (Manual da Presidência)`}
+          sub="Redações-modelo prontas + Redação Oficial (Manual da Presidência)"
           acoes={
             <button type="button" className="botao botao-ouro" onClick={() => onAbrir("prf-policial-2", { aba: "redacao" })}>
-              {pol.atual ? `Continuar o tema ${pol.atual} →` : "Abrir a redação →"}
+              Abrir a redação →
             </button>
           }
         >
-          <Progresso feitos={feitasP} total={TEMAS_POL} rotulo="temas feitos" />
           <p className="cx-hub-nota">
             {pol.oficialLido ? "Redação Oficial: guia lido ✓" : "Redação Oficial: guia do Manual ainda por ver."}
           </p>

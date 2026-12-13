@@ -1,6 +1,6 @@
 /**
  * Banco por tema da PRF Policial, para a Central (que não baixa as questões). Gerado a partir do banco: refazer quando
- * entrar questão em qualquer curso. Redação oficial fica fora: está escondida no treino.
+ * entrar questão em qualquer curso. Redação oficial voltou ao treino em 13/12/26.
  */
 export interface TotalTema {
   nome: string;
@@ -31,6 +31,7 @@ export const TOTAIS_TEMAS_POL: { materia: string; nome: string; temas: TotalTema
       { nome: "Coesão e coerência", aula: "pt-12", proprias: 11, "prf-adm": 4, pcpr2026: 2, pmpr: 3 },
       { nome: "Significação das palavras", aula: "pt-13", proprias: 16, "prf-adm": 8, pcpr2026: 3, pmpr: 13 },
       { nome: "Tipos e gêneros textuais", aula: "pt-14", proprias: 9, "prf-adm": 10, pcpr2026: 3, pmpr: 10 },
+      { nome: "Redação oficial", aula: "pt-15", proprias: 9, "prf-adm": 10, pcpr2026: 2, pmpr: 0 },
       { nome: "Compreensão e interpretação", aula: "pt-16", proprias: 16, "prf-adm": 34, pcpr2026: 6, pmpr: 4 },
     ],
   },

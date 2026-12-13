@@ -129,24 +129,11 @@ export default function RedacaoPrf({ tela, onTela }: { tela: TelaRedacaoPrf; onT
   return <InicioRedacao progresso={progresso} onTela={onTela} />;
 }
 
+/**
+ * Desde 13/12/26, a pedido, a aba mostra só as redações prontas e a Redação Oficial (que cai nas objetivas).
+ * O passo a passo dos temas, a meta da semana e o guia continuam no código, só não aparecem aqui.
+ */
 function InicioRedacao({ progresso, onTela }: { progresso: ProgressoRedacao; onTela: IrPara }) {
-  const hoje = new Date();
-  const { inicio, fim } = semanaDe(hoje);
-  const domingo = new Date(fim);
-  domingo.setDate(domingo.getDate() - 1);
-  const feitas = feitasNaSemana(progresso, hoje);
-  const total = contaFeitas(progresso);
-  const faltam = TOTAL_TEMAS - total;
-  const daSemana = temaDaSemana(progresso, ORDEM_TEMAS);
-  const acao = chamada(progresso);
-  // Uma por semana, a partir desta (ou da próxima, se a desta já foi feita): o domingo em que a última fica pronta.
-  const prazo = new Date(domingo);
-  prazo.setDate(prazo.getDate() + 7 * (faltam - (feitas.length > 0 ? 0 : 1)));
-  const guia = progresso.guiaLido
-    ? { rotulo: "Lido", classe: "pi-status-ok" }
-    : progresso.guiaPasso
-      ? { rotulo: `Em andamento: passo ${progresso.guiaPasso} de ${PASSOS_GUIA}`, classe: "pi-status-visto" }
-      : { rotulo: "Novo", classe: "pi-status-novo" };
   const oficial = progresso.oficialLido
     ? { rotulo: "Lido", classe: "pi-status-ok" }
     : progresso.oficialPasso
@@ -156,73 +143,7 @@ function InicioRedacao({ progresso, onTela }: { progresso: ProgressoRedacao; onT
   return (
     <>
       <h2 className="secao-titulo">Redação · PRF Policial</h2>
-      <p className="conteudo-intro">
-        A discursiva da PRF é um texto dissertativo de até 30 linhas, com três aspectos pedidos. Aqui estão {TOTAL_TEMAS}{" "}
-        temas prováveis, cada um com uma redação-modelo. A meta é uma por semana: planejar, escrever à mão, comparar com o
-        modelo e calcular a sua nota com a conta da banca.
-      </p>
-
-      <div className="pi-painel pi-red-semana">
-        <p className="pi-red-semana-datas">
-          Semana de {dataCurta(inicio)} a {dataCurta(domingo)}
-        </p>
-        <p className="pi-red-semana-meta">
-          {feitas.length > 0 ? (
-            <>
-              ✓ Meta da semana cumprida:{" "}
-              {feitas.length === 1 ? `tema ${feitas[0]} (${TEMA_POR_N[feitas[0]]?.recorte})` : `temas ${juntar(feitas)}`}.
-            </>
-          ) : daSemana !== undefined ? (
-            <>
-              Tema da semana:{" "}
-              <strong>
-                {daSemana} · {TEMA_POR_N[daSemana]?.recorte}
-              </strong>
-            </>
-          ) : (
-            `Os ${TOTAL_TEMAS} temas estão feitos. Refaça os de nota mais baixa.`
-          )}
-        </p>
-        <div className="pi-acoes">
-          {acao && (
-            <button className="botao botao-ouro" onClick={() => onTela({ tipo: "tema", n: acao.n })}>
-              {acao.rotulo}
-            </button>
-          )}
-          {!progresso.guiaLido && (
-            <button className="botao" onClick={() => onTela({ tipo: "guia" })}>
-              Antes, ler o guia
-            </button>
-          )}
-        </div>
-        <div
-          className="progresso-barra pi-red-barra"
-          role="progressbar"
-          aria-label="Redações feitas"
-          aria-valuemin={0}
-          aria-valuemax={TOTAL_TEMAS}
-          aria-valuenow={total}
-        >
-          <div className="progresso-fill" style={{ width: `${(total / TOTAL_TEMAS) * 100}%` }} />
-        </div>
-        <p className="pi-red-conta">
-          {total} de {TOTAL_TEMAS} feitas
-          {faltam > 0 &&
-            ` · no ritmo de uma por semana, os ${TOTAL_TEMAS} ficam prontos até ${prazo.toLocaleDateString("pt-BR")}`}
-          .
-        </p>
-      </div>
-
-      <h3 className="secao-titulo">Antes de começar</h3>
       <div className="modos-grid">
-        <button className="modo-card pi-red-card-guia" onClick={() => onTela({ tipo: "guia" })}>
-          <h3>Guia da redação</h3>
-          <p>A prova, a conta da nota, o que zera, o esqueleto de 5 parágrafos, o repertório e os erros que mais custam.</p>
-          <span className="pi-card-meta">
-            <span className={`pi-status ${guia.classe}`}>{guia.rotulo}</span>
-            <span>{PASSOS_GUIA} passos curtos</span>
-          </span>
-        </button>
         <button className="modo-card pi-red-card-guia" onClick={() => onTela({ tipo: "modelos" })}>
           <h3>Todas as redações-modelo</h3>
           <p>
@@ -232,14 +153,6 @@ function InicioRedacao({ progresso, onTela }: { progresso: ProgressoRedacao; onT
             <span>só leitura</span>
           </span>
         </button>
-      </div>
-
-      <h3 className="secao-titulo">Redação Oficial · cai nas objetivas</h3>
-      <p className="pi-grupo-descricao">
-        Não é para escrever: são as regras do Manual da Presidência e do Decreto 9.758/2019 que a prova cobra em questões de
-        Português.
-      </p>
-      <div className="modos-grid">
         <button className="modo-card prf-of-card" onClick={() => onTela({ tipo: "oficial" })}>
           <h3>
             <Emoji e="📄" /> Redação Oficial
@@ -251,38 +164,8 @@ function InicioRedacao({ progresso, onTela }: { progresso: ProgressoRedacao; onT
           </span>
         </button>
       </div>
-
-      {BLOCOS_REDACAO.map((b) => (
-        <section key={b.n}>
-          <h3 className="secao-titulo">
-            Bloco {b.n} · {b.titulo}
-          </h3>
-          <p className="pi-grupo-descricao">{b.descricao}</p>
-          <div className="pi-red-lista">
-            {TEMAS.filter((t) => t.bloco === b.n).map((t) => {
-              const st = statusTema(progresso.temas[t.n]);
-              return (
-                <button key={t.n} className="modo-card pi-card-licao" onClick={() => onTela({ tipo: "tema", n: t.n })}>
-                  <span className="pi-card-num">{t.n}</span>
-                  <span className="pi-card-corpo">
-                    <h3>{t.recorte}</h3>
-                    <p>{t.tema}</p>
-                    <span className="pi-card-meta">
-                      <span className={`pi-status ${st.classe}`}>{st.rotulo}</span>
-                      {t.n === daSemana && feitas.length === 0 && <span className="pi-red-da-semana">tema da semana</span>}
-                    </span>
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </section>
-      ))}
-
-      <p className="pi-aviso-autoral">
-        As redações-modelo são exemplos de treino escritos para este app, não textos oficiais de nenhuma banca. As regras
-        seguem o último edital da PRF (2021, banca Cebraspe); confirme quando sair o novo edital. A divisão dos pontos entre
-        os aspectos é só do treino: na prova, cada tema tem o seu padrão de resposta.
+      <p className="pi-grupo-descricao">
+        As questões de Redação Oficial estão no Treino, em Português (aula de Redação Oficial).
       </p>
     </>
   );
