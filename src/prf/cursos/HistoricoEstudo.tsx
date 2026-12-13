@@ -1,10 +1,12 @@
 import { useMemo, useState } from "react";
 import { curto } from "../aulas/estudo";
-import { DIA, GRAOS, type Grao, inicioDo, meiaNoite, rotuloDe, topoEscala } from "./HistoricoQuestoes";
+import { DIA, GRAOS, type Grao, inicioDo, meiaNoite, rotuloDe } from "./HistoricoQuestoes";
 
 /*
  * Histórico do tempo de estudo na aba Semana (pedido de 12/12/26): em vez de olhar semana por semana, todos os dias
  * desde o primeiro estudo, com a meta de cada dia.
+ * Desde 13/12/26 o gráfico mostra a porcentagem da meta: toda meta vale 100%, seja de 1h30 ou de 6h. Na semana e no mês,
+ * vale a média dos dias que tinham meta (cada dia pesa igual).
  */
 
 export interface DiaHistorico {
@@ -22,14 +24,18 @@ const PERIODOS: { n: Periodo; rotulo: string }[] = [
   { n: 0, rotulo: "Desde o início" },
 ];
 
-const HORA = 60 * 60 * 1000;
-const pct = (parte: number, todo: number) => (todo > 0 ? Math.round((parte / todo) * 100) : 0);
 
 interface Barra {
   ms: number;
   tempo: number;
   meta: number;
+  /** Soma das porcentagens dos dias com meta e quantos eram, para a média. */
+  somaPct: number;
+  diasMeta: number;
 }
+
+/** Porcentagem da meta da barra: média dos dias com meta; sem meta, não há porcentagem. */
+const pctDe = (b: Barra) => (b.diasMeta > 0 ? Math.round(b.somaPct / b.diasMeta) : null);
 
 export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
   const [periodo, setPeriodo] = useState<Periodo>(0);
@@ -42,10 +48,10 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
     [dias, periodo, hoje],
   );
   const tempo = lista.reduce((a, d) => a + d.ms, 0);
-  const meta = lista.reduce((a, d) => a + d.meta, 0);
   const comEstudo = lista.filter((d) => d.ms > 0).length;
   const comMeta = lista.filter((d) => d.meta > 0);
   const batidas = comMeta.filter((d) => d.ms >= d.meta).length;
+  const mediaMeta = comMeta.length > 0 ? Math.round(comMeta.reduce((a, d) => a + (d.ms / d.meta) * 100, 0) / comMeta.length) : null;
 
   const g: Grao = grao ?? (lista.length <= 31 ? "dia" : lista.length <= 183 ? "semana" : "mes");
   const barras = useMemo(() => {
@@ -55,18 +61,22 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
       const ini = inicioDo(d.dia, g);
       let b = indice.get(ini);
       if (!b) {
-        b = { ms: ini, tempo: 0, meta: 0 };
+        b = { ms: ini, tempo: 0, meta: 0, somaPct: 0, diasMeta: 0 };
         indice.set(ini, b);
         r.push(b);
       }
       b.tempo += d.ms;
       b.meta += d.meta;
+      if (d.meta > 0) {
+        b.somaPct += (d.ms / d.meta) * 100;
+        b.diasMeta += 1;
+      }
     }
     return r;
   }, [lista, g]);
 
-  const maior = Math.max(1, ...barras.map((b) => Math.max(b.tempo, b.meta) / HORA));
-  const escala = topoEscala(maior);
+  // Eixo em porcentagem: no mínimo até 100% (a meta); acima disso, de 50 em 50.
+  const escala = Math.max(100, Math.ceil(Math.max(0, ...barras.map((b) => pctDe(b) ?? 0)) / 50) * 50);
   const marcada = foco !== null && barras[foco] ? barras[foco] : barras[barras.length - 1];
   const passoRotulo = Math.max(1, Math.ceil(barras.length / 8));
 
@@ -75,7 +85,7 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
       <div className="hq-topo">
         <div>
           <h3 className="prf-acomp-bloco-titulo">Tempo de estudo</h3>
-          <p className="prf-acomp-sub">Horas líquidas do cronômetro e a meta de cada dia.</p>
+          <p className="prf-acomp-sub">Horas líquidas do cronômetro e quanto da meta de cada dia foi cumprido.</p>
         </div>
         <div className="hq-filtro" role="group" aria-label="Período">
           {PERIODOS.map((p) => (
@@ -102,8 +112,8 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
           <dd>{curto(tempo)}</dd>
         </div>
         <div>
-          <dt>Da meta</dt>
-          <dd className="hq-ouro">{meta > 0 ? `${pct(tempo, meta)}%` : "—"}</dd>
+          <dt>Média da meta</dt>
+          <dd className="hq-ouro">{mediaMeta !== null ? `${mediaMeta}%` : "—"}</dd>
         </div>
         <div>
           <dt>Dias com estudo</dt>
@@ -125,8 +135,8 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
         <div className="hq-cartao">
           <div className="hq-cartao-topo">
             <div>
-              <h4>Horas por {g === "mes" ? "mês" : g}</h4>
-              <p>Evolução do estudo no período selecionado</p>
+              <h4>Meta atingida por {g === "mes" ? "mês" : g}</h4>
+              <p>Toda meta vale 100%: o quanto dela foi cumprido{g === "dia" ? "" : " (média dos dias)"}</p>
             </div>
             <div className="hq-filtro hq-filtro-peq" role="group" aria-label="Agrupar por">
               {GRAOS.map((x) => (
@@ -147,22 +157,24 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
           </div>
           <ul className="hq-legenda" aria-hidden="true">
             <li>
-              <span className="hq-mark hq-mark-ouro" /> Horas líquidas
+              <span className="hq-mark hq-mark-ouro" /> % da meta
             </li>
             <li>
-              <span className="hq-mark-meta" /> Meta
+              <span className="hq-mark-meta" /> Meta (100%)
             </li>
           </ul>
           {marcada && (
             <p className="hq-leitura" aria-live="polite">
-              <strong>{rotuloDe(marcada.ms, g, true)}</strong>: {curto(marcada.tempo)}
-              {marcada.meta > 0 && ` de ${curto(marcada.meta)} da meta · ${pct(marcada.tempo, marcada.meta)}%`}
+              <strong>{rotuloDe(marcada.ms, g, true)}</strong>:{" "}
+              {pctDe(marcada) !== null
+                ? `${pctDe(marcada)}% da meta · ${curto(marcada.tempo)} de ${curto(marcada.meta)}`
+                : `${curto(marcada.tempo)} · sem meta`}
             </p>
           )}
           <div className="hq-colunas-area">
             <div className="hq-eixo" aria-hidden="true">
-              <span>{escala}h</span>
-              <span>{escala / 2}h</span>
+              <span>{escala}%</span>
+              <span>{escala / 2}%</span>
               <span>0</span>
             </div>
             <div className="hq-colunas" onMouseLeave={() => setFoco(null)}>
@@ -174,15 +186,13 @@ export default function HistoricoEstudo({ dias }: { dias: DiaHistorico[] }) {
                   onMouseEnter={() => setFoco(i)}
                   onFocus={() => setFoco(i)}
                   onClick={() => setFoco(i)}
-                  aria-label={`${rotuloDe(b.ms, g, true)}: ${curto(b.tempo)}${b.meta > 0 ? `, meta ${curto(b.meta)}` : ""}`}
+                  aria-label={`${rotuloDe(b.ms, g, true)}: ${pctDe(b) !== null ? `${pctDe(b)}% da meta` : "sem meta"}, ${curto(b.tempo)}`}
                 >
                   <span className="hq-col-corpo">
-                    <span className="hq-pilha" style={{ height: `${(b.tempo / HORA / escala) * 100}%` }}>
-                      {b.tempo > 0 && <span className="hq-seg hq-seg-ouro" style={{ flexGrow: 1 }} />}
+                    <span className="hq-pilha" style={{ height: `${((pctDe(b) ?? 0) / escala) * 100}%` }}>
+                      {(pctDe(b) ?? 0) > 0 && <span className="hq-seg hq-seg-ouro" style={{ flexGrow: 1 }} />}
                     </span>
-                    {b.meta > 0 && (
-                      <span className="hq-meta-linha" style={{ bottom: `${(b.meta / HORA / escala) * 100}%` }} />
-                    )}
+                    {b.meta > 0 && <span className="hq-meta-linha" style={{ bottom: `${(100 / escala) * 100}%` }} />}
                   </span>
                   <span className="hq-x">{i % passoRotulo === 0 || i === barras.length - 1 ? rotuloDe(b.ms, g) : ""}</span>
                 </button>
