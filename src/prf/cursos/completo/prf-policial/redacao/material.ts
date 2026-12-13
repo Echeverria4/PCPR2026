@@ -15,7 +15,98 @@ export type RedacaoMaterial = {
   repertorio?: string;
   conectivos?: string;
   ajustado?: boolean;
+  /** Esqueleto do texto, parágrafo por parágrafo (só no Arsenal). */
+  esqueleto?: string[];
 };
+
+/**
+ * Arsenal: redações prontas que o usuário trouxe (13/12/2026), adaptadas às regras do app.
+ * Conferidas em 13/12/2026: sem nomes de estados; números trocados pelo que a fonte sustenta (o dado de 35,19%
+ * vem de uma reportagem só e não é do período de festas; o de 68,2% era de cinco municípios, não da BR-116);
+ * meta do Pnatrans pela lei (metade das mortes até 2030; as 86 mil vidas são estimativa do governo).
+ */
+export const MATERIAL_ARSENAL: RedacaoMaterial[] = [
+  {
+    id: "r1",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Trânsito, segurança viária e cidadania",
+    proposta:
+      "Considerando que a preservação da vida no trânsito é dever compartilhado entre o Estado e os cidadãos, redija um texto dissertativo acerca do papel da Polícia Rodoviária Federal (PRF) na redução da letalidade viária, abordando os seguintes aspectos:",
+    aspectos: [
+      "o panorama atual dos sinistros graves nas rodovias federais;",
+      "a importância da repressão às condutas de risco e da integração operacional;",
+      "a necessidade de ações educativas contínuas para o cumprimento das metas nacionais de segurança viária.",
+    ],
+    paragrafos: [
+      "A garantia do direito fundamental à vida, assegurado pela Constituição Federal de 1988, encontra na segurança viária um de seus maiores desafios contemporâneos. No País, a violência nas estradas permanece como grave problema de saúde pública e de cidadania, o que exige da Polícia Rodoviária Federal (PRF) uma atuação planejada, que combine inteligência policial, rigor fiscalizatório e conscientização social.",
+      "**Sob essa ótica**, dados recentes da própria corporação revelam a urgência de intervenções focalizadas na malha federal. Apenas três unidades da Federação concentram mais de um terço dos sinistros e cerca de 28% das mortes registrados nas rodovias federais. Essa concentração evidencia que trechos de intenso fluxo logístico e turístico demandam monitoramento permanente, **sobretudo** para conter os fatores humanos que agravam as colisões, como o excesso de velocidade, as ultrapassagens proibidas e a embriaguez ao volante.",
+      "**Nesse cenário**, a repressão qualificada às condutas de risco torna-se indispensável para interromper a sensação de impunidade. Operações nos períodos de maior movimento, como a Operação Rodovida, mostram o esforço integrado entre a PRF e os demais órgãos do Sistema Nacional de Trânsito para intensificar a fiscalização nos pontos críticos. **Contudo**, a coerção estatal, isoladamente, não basta para transformar a cultura viária: é imprescindível alinhar a aplicação das penalidades do CTB a campanhas educativas contínuas, capazes de sensibilizar condutores e passageiros sobre a responsabilidade individual na proteção coletiva.",
+      "**Portanto**, a redução duradoura da mortalidade nas rodovias depende do equilíbrio entre fiscalização rigorosa e educação cidadã. **Somente** por meio dessa atuação dupla o Estado alcançará a meta do Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans), que é reduzir pelo menos à metade, até 2030, o índice de mortes no trânsito, o que pode poupar cerca de 86 mil vidas e consolidar um trânsito verdadeiramente seguro e democrático.",
+    ],
+    esqueleto: [
+      "Introdução: direito à vida (CF/88) + o problema + tese: fiscalização e educação juntas.",
+      "Desenvolvimento 1 (aspecto 1): dado da PRF (três unidades da Federação com mais de um terço dos sinistros) + causas: velocidade, ultrapassagem proibida e álcool.",
+      "Desenvolvimento 2 (aspectos 2 e 3): a ação do Estado (Operação Rodovida e integração com o Sistema Nacional de Trânsito) + contraponto: a repressão precisa andar junto com a educação.",
+      "Conclusão: retoma a tese + meta do Pnatrans (metade das mortes até 2030, cerca de 86 mil vidas poupadas).",
+    ],
+    repertorio:
+      "Constituição Federal, art. 5º (direito à vida); CTB, art. 326-A (metas do Pnatrans, com prazo até 2030 pela Lei 14.599/2023); Pnatrans; Operação Rodovida; Sistema Nacional de Trânsito",
+    conectivos: "Sob essa ótica; sobretudo; Nesse cenário; Contudo; Portanto; Somente",
+    ajustado: true,
+  },
+  {
+    id: "r2",
+    fonte: "dossie",
+    grupo: "Arsenal: redações prontas (formato Cebraspe, 30 linhas)",
+    titulo: "Segurança pública, logística e economia",
+    proposta:
+      "A segurança dos corredores de transporte é fator decisivo para o desenvolvimento nacional e para o enfrentamento da criminalidade interestadual. Redija um texto dissertativo sobre a modernização institucional da PRF, abordando os seguintes aspectos:",
+    aspectos: [
+      "o impacto da nova configuração constitucional da PRF nos modais de transporte;",
+      "o papel do policiamento orientado por inteligência na proteção da fluidez econômica;",
+      "a importância da fiscalização logística para a asfixia financeira do crime organizado.",
+    ],
+    paragrafos: [
+      "A soberania estatal e o dinamismo econômico de um país dependem diretamente da segurança de suas rotas de circulação de pessoas e mercadorias. Com a promulgação da PEC da Segurança Pública, em dezembro de 2026, e a inclusão do Sistema Único de Segurança Pública (SUSP) na Constituição, o Estado redefiniu o papel da Polícia Rodoviária Federal (PRF), consolidando-a como peça central na proteção da infraestrutura logística nacional e no combate à criminalidade complexa.",
+      "**Nesse novo cenário institucional**, a PRF deixa de restringir sua atuação às rodovias e prepara-se para atuar, a partir de 2027, também nas ferrovias e hidrovias federais, sem mudar de nome. Essa ampliação de competência corrige antigas lacunas de fiscalização em eixos vitais para o escoamento da produção agrícola e industrial, **pois** permite vigilância integrada sobre os grandes corredores de transporte e as rotas bioceânicas, em cooperação com as demais forças federais e estaduais.",
+      "**Ademais**, a proteção desses modais traduz-se em eficiência econômica e em segurança pública. O emprego de inteligência policial e de análise criminal em operações integradas contra quadrilhas de roubo de cargas já produziu quedas expressivas desses crimes nas regiões fiscalizadas. Ao garantir a fluidez do transporte e reduzir os prejuízos com seguros e fretes, a corporação **simultaneamente** asfixia financeiramente as facções, interceptando o tráfico de drogas, o contrabando e os ilícitos ambientais que usam a malha nacional e alimentam a lavagem de capitais.",
+      "**Dessa forma**, a modernização da PRF reafirma que segurança viária e desenvolvimento socioeconômico são dimensões indissociáveis. Ao estender seu alcance aos modais rodoviário, ferroviário e hidroviário com base na inteligência e na integração federativa, a instituição fortalece a presença do Estado e protege a economia formal contra o avanço do crime organizado.",
+    ],
+    esqueleto: [
+      "Introdução: segurança das rotas e economia + marco atual (PEC da Segurança promulgada em dezembro de 2026; SUSP na Constituição).",
+      "Desenvolvimento 1 (aspecto 1): a mudança (PRF também em ferrovias e hidrovias federais a partir de 2027, com o mesmo nome) + proteção da produção e das rotas.",
+      "Desenvolvimento 2 (aspectos 2 e 3): inteligência contra o roubo de cargas + asfixia financeira do crime (tráfico, contrabando, crimes ambientais, lavagem).",
+      "Conclusão: segurança viária, integração federativa e economia formal andam juntas.",
+    ],
+    repertorio:
+      "Constituição Federal, art. 144 (ampliado pela Emenda Constitucional 142/2026, a PEC da Segurança Pública, promulgada em 3/12/2026); Lei 13.675/2018 (SUSP); Lei 9.613/1998 (lavagem de dinheiro)",
+    conectivos: "Nesse novo cenário institucional; pois; Ademais; simultaneamente; Dessa forma",
+    ajustado: true,
+  },
+];
+
+/**
+ * Temas do manual (PMPR e PRF) tirados em 13/12/2026, a pedido do usuário, por não terem ligação com a PRF nem com o
+ * edital (ou por já estarem cobertos por outro tema). O texto fica aqui; para voltar, basta tirar o id da lista.
+ */
+export const FORA_DA_PROVA = new Set([
+  "m1", // apostas e saúde mental
+  "m2", // apostas e endividamento
+  "m3", // publicidade de apostas e jovens
+  "m5", // apostas: arrecadação ou proteção
+  "m6", // cassinos on-line e golpes
+  "m8", // golpes digitais e Pix
+  "m12", // deepfakes e desinformação (IA no policiamento já está no tema 18 e no m36)
+  "m13", // adultização nas redes (proteção de crianças já está no m17 e no m27)
+  "m14", // celulares nas escolas
+  "m20", // idosos e crimes cibernéticos
+  "m21", // violência sexual em geral (exploração sexual nas rodovias já está no m27 e no tema 4)
+  "m22", // superendividamento
+  "m25", // polarização política
+  "m31", // violência escolar (bloco da PMPR)
+]);
+
 
 export const MATERIAL_DOSSIE: RedacaoMaterial[] = [
   {
@@ -97,7 +188,7 @@ export const MATERIAL_DOSSIE: RedacaoMaterial[] = [
     fonte: "dossie",
     grupo: "Dossiê PRF (formato Cebraspe, 30 linhas)",
     titulo: "A PEC da Segurança Pública e a PRF multimodal",
-    proposta: "A PEC 18/2025, a PEC da Segurança Pública, aprovada pelo Senado em 3/11/2026 e enviada à promulgação, altera as competências do artigo 144 da Constituição Federal. Redija um texto dissertativo abordando os seguintes pontos:",
+    proposta: "A PEC 18/2025, a PEC da Segurança Pública, promulgada em 3/12/2026 como Emenda Constitucional 142/2026, altera as competências do artigo 144 da Constituição Federal. Redija um texto dissertativo abordando os seguintes pontos:",
     aspectos: [
       "As limitações do modelo de policiamento restrito ao asfalto diante das rotas multimodais do crime transnacional;",
       "Os reflexos jurídicos e operacionais da expansão da atuação ostensiva da PRF para hidrovias e ferrovias federais;",

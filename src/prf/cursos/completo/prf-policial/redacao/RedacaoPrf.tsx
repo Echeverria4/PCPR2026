@@ -16,7 +16,7 @@ import {
   PESO_ERROS,
 } from "./guia";
 import { ORDEM_TEMAS, TEMAS, TEMA_POR_N } from "./index";
-import { MATERIAL_DOSSIE, MATERIAL_MANUAL, type RedacaoMaterial } from "./material";
+import { FORA_DA_PROVA, MATERIAL_ARSENAL, MATERIAL_DOSSIE, MATERIAL_MANUAL, type RedacaoMaterial } from "./material";
 import { OFICIAL } from "./oficial";
 import {
   atualizarTema,
@@ -659,7 +659,8 @@ function TelaConectivos({ tema }: { tema: TemaPrf }) {
   );
 }
 
-const MATERIAL = [...MATERIAL_DOSSIE, ...MATERIAL_MANUAL];
+// Os temas sem chance de cair na PRF (FORA_DA_PROVA) saem da lista; o Arsenal vem primeiro.
+const MATERIAL = [...MATERIAL_ARSENAL, ...MATERIAL_DOSSIE, ...MATERIAL_MANUAL].filter((m) => !FORA_DA_PROVA.has(m.id));
 const GRUPOS_MATERIAL = [...new Set(MATERIAL.map((m) => m.grupo))];
 const palavrasDe = (pars: string[]) => contarPalavras(pars.join(" ").replace(/\*\*/g, ""));
 
@@ -804,6 +805,16 @@ function ItemMaterial({ m }: { m: RedacaoMaterial }) {
         <p className="pi-red-dica">
           {palavrasDe(m.paragrafos)} palavras · {m.paragrafos.length} parágrafos
         </p>
+        {m.esqueleto && (
+          <>
+            <Rotulo>Esqueleto</Rotulo>
+            <ul className="prf-red-item-rep">
+              {m.esqueleto.map((e) => (
+                <li key={e}>{e}</li>
+              ))}
+            </ul>
+          </>
+        )}
         {m.repertorio && (
           <>
             <Rotulo>Repertório</Rotulo>

@@ -1,7 +1,7 @@
 import type { TemaPrf } from "./tipos";
 
 const NOTA_PEC =
-  "Situação em 13/11/2026: aprovada pelo Senado em 3/11/2026, por 75 votos a 0, a PEC aguarda a sessão solene de promulgação do Congresso, anunciada para o fim de novembro de 2026. Até a promulgação, vale o texto atual do art. 144 da Constituição. Antes da prova, confira se a PEC foi promulgada, com que número de emenda e qual é o texto final.";
+  "Situação em 13/12/2026: a PEC 18/2025 foi promulgada pelo Congresso em 3/12/2026 como Emenda Constitucional 142/2026. A PRF continua com o mesmo nome e passa a atuar também nas ferrovias e hidrovias federais, com início previsto para 2027. Antes da prova, confira no site do Planalto o texto final do art. 144.";
 
 /** Bloco 4: a nova PRF da PEC 18/2025, nas ferrovias e hidrovias federais. */
 export const TEMAS_6: TemaPrf[] = [
@@ -68,7 +68,7 @@ export const TEMAS_6: TemaPrf[] = [
     bloco: 4,
     recorte: "A PRF ampliada, o crime organizado e os estados",
     contexto:
-      "Organizações criminosas dependem de rotas para levar drogas, armas e dinheiro entre regiões e países. A PEC 18/2025, aprovada pelo Senado em 3/11/2026 e enviada à promulgação, amplia a atuação da PRF e busca fortalecer a integração entre as forças de segurança. Ao mesmo tempo, a Constituição garante a autonomia dos estados, que mantêm suas polícias militares e civis.",
+      "Organizações criminosas dependem de rotas para levar drogas, armas e dinheiro entre regiões e países. A PEC 18/2025, promulgada em 3/12/2026 como Emenda Constitucional 142/2026, amplia a atuação da PRF e busca fortalecer a integração entre as forças de segurança. Ao mesmo tempo, a Constituição garante a autonomia dos estados, que mantêm suas polícias militares e civis.",
     tema: "A ampliação da atuação da PRF e a integração com os estados no combate ao crime organizado.",
     aspectos: [
       "o controle das rotas federais como forma de enfraquecer o crime organizado;",
