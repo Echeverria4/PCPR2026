@@ -8042,5 +8042,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Mantém a razão correta (3/5) e oferece x = 18, resultado de quem usa q no denominador da fórmula em vez de 1 − q.",
   "conhecimento": "Em equações com soma infinita de PG convergente, o primeiro termo satisfaz a1 = S × (1 − q).",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-01",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Conceito de função",
+  "subassunto": "Domínio, contradomínio e imagem",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se dois valores de x podem ter o mesmo y e se podem sobrar elementos no contradomínio.",
+  "enunciado": "Em uma função f de A em B, dois elementos distintos de A podem associar-se ao mesmo elemento de B, e elementos de B podem ficar sem correspondente em A, caso em que a imagem é subconjunto próprio do contradomínio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em convidados escolhendo um sabor de suco numa mesa com várias opções. Cada convidado precisa pegar um único sabor, mas dois podem escolher o mesmo suco e algum sabor pode ficar intocado.\nRegra: em uma função de A em B, todo elemento do domínio A deve ligar-se a apenas um elemento do contradomínio B. Porém, um mesmo elemento de B pode receber mais de uma flecha, e outros elementos de B podem não receber nenhuma. O conjunto imagem reúne só os elementos de B efetivamente atingidos.\nConclusão: se sobram elementos em B sem correspondente, a imagem fica menor que o contradomínio, sendo um subconjunto próprio dele. Quem confunde a regra do domínio com a do contradomínio acha que nada pode repetir nem sobrar em B.\nRegra rápida: no domínio não sobra nem divide flecha; no contradomínio pode repetir e pode sobrar.",
+  "pegadinha": "Confundir a regra de unicidade do domínio com a ideia falsa de que no contradomínio nada pode repetir nem sobrar.",
+  "conhecimento": "Em f: A → B, elementos distintos de A podem ter a mesma imagem e elementos de B podem ficar fora da imagem, tornando-a subconjunto próprio de B.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-02",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Gráfico de função",
+  "subassunto": "Unicidade da imagem no plano cartesiano",
+  "dificuldade": 5,
+  "raciocinio": "Procure dois pontos com o mesmo x e valores de y diferentes para testar se a curva é função.",
+  "enunciado": "Uma curva no plano cartesiano que contém os pontos (−1, 5), (2, 5), (3, −2) e (3, 4) representa o gráfico de uma função real y = f(x), pois admite pares ordenados distintos com a mesma ordenada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine etiquetas de preço em um mercado. Dois produtos diferentes podem custar o mesmo valor, mas um único produto não pode ter dois preços diferentes ao mesmo tempo no caixa.\nRegra: um gráfico só representa uma função y = f(x) se cada valor de x tiver no máximo um valor de y (ordenada). Graficamente, qualquer reta vertical pode cruzar a curva em apenas um ponto; se cruzar em dois ou mais, não é função.\nConclusão: os pontos (−1, 5) e (2, 5) não geram problema, porque têm valores de x diferentes com o mesmo y. O defeito está em (3, −2) e (3, 4), pois o mesmo x = 3 recebe dois valores de y distintos, −2 e 4. A frase desvia a atenção ao citar apenas a repetição de y.\nRegra rápida: mesmo y para dois x diferentes pode; mesmo x para dois y diferentes proíbe ser função.",
+  "pegadinha": "A justificativa sobre repetir ordenadas é verdadeira, mas esconde que x = 3 possui duas imagens diferentes.",
+  "conhecimento": "Um gráfico só representa função y = f(x) quando nenhum valor de x aparece associado a dois valores distintos de y.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-03",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Coeficientes angular e linear e interseções com os eixos",
+  "dificuldade": 5,
+  "raciocinio": "Isole y na forma ax + b, verifique o sinal de a e b e calcule a raiz fazendo y = 0.",
+  "enunciado": "Considere a função polinomial do 1º grau definida por 3y + 6x − 24 = 0. Seu gráfico no plano cartesiano é uma reta decrescente que intercepta o eixo y no ponto (0, 8) e o eixo x no ponto (−2, 0).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense no tanque de um carro que começa com 8 litros e gasta 2 litros por hora. O 8 é o ponto de partida no eixo vertical; já a hora em que o tanque zera é a raiz, não a taxa de consumo.\nFórmula: em f(x) = ax + b, a é a inclinação (a < 0 indica reta decrescente) e b é onde a reta corta o eixo y. O corte no eixo x é a raiz, achada com f(x) = 0.\nPasso 1: isolar y em 3y + 6x − 24 = 0. 3y = −6x + 24 → y = −2x + 8.\nPasso 2: ler os coeficientes. Com a = −2 < 0, a reta decresce; com b = 8, corta o eixo y em (0, 8).\nPasso 3: fazer y = 0 para o corte no eixo x. −2x + 8 = 0 → 2x = 8 → x = 8 ÷ 2 = 4, ponto (4, 0).\nConclusão: o corte no eixo x ocorre em (4, 0), e não em (−2, 0). Esse número errado nasce de confundir o coeficiente angular a = −2 com a raiz da função.\nRegra rápida: b marca o corte no eixo y; no eixo x o corte é a raiz (−b ÷ a), nunca a.",
+  "pegadinha": "Trocar a raiz da reta (4, 0) pelo valor do coeficiente angular a = −2 após acertar o sinal e o corte no eixo y.",
+  "conhecimento": "Na função afim f(x) = ax + b, b indica o corte no eixo y, mas o corte no eixo x é a raiz −b ÷ a, não o coeficiente angular a.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-04",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Proporcionalidade entre variações de x e f(x)",
+  "dificuldade": 5,
+  "raciocinio": "Teste f(2x) contra 2 × f(x) quando b ≠ 0 e calcule a razão das variações Δy ÷ Δx.",
+  "enunciado": "Na função do 1º grau f(x) = ax + b, com b ≠ 0, dobrar o valor de x nunca resulta no dobro de f(x), embora a razão entre a variação de f(x) e qualquer variação não nula de x seja sempre igual a a.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa corrida de táxi com bandeirada fixa de R$ 10 e R$ 3 por km. Dobrar a distância não dobra a conta, pois a bandeirada é única, mas cada km extra sempre soma os mesmos R$ 3.\nFórmula: em f(x) = ax + b, a é a taxa de variação e b é o valor fixo. A razão entre variações é Δy ÷ Δx = [f(x₂) − f(x₁)] ÷ (x₂ − x₁), que mede o ganho de y por unidade de x.\nPasso 1: comparar f(2x) e 2 × f(x). Fica f(2x) = 2ax + b e 2 × f(x) = 2ax + 2b.\nPasso 2: testar igualdade. 2ax + b = 2ax + 2b exige b = 0, impossível porque b ≠ 0.\nPasso 3: dividir as variações. [(ax₂ + b) − (ax₁ + b)] ÷ (x₂ − x₁) = a(x₂ − x₁) ÷ (x₂ − x₁) = a.\nConclusão: b ≠ 0 impede dobrar f(x) ao dobrar x, mas some na subtração, deixando a razão das variações fixa em a.\nRegra rápida: com b ≠ 0, y não dobra com x, mas a variação de y é sempre proporcional à variação de x.",
+  "pegadinha": "Achar que toda função do 1º grau dobra y quando x dobra ou desconfiar das palavras “nunca” e “sempre” em item verdadeiro.",
+  "conhecimento": "Na função do 1º grau com b ≠ 0, f(x) não é proporcional a x, mas Δf(x) ÷ Δx é sempre constante e igual a a.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-05",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Definição de função do 2º e do 1º grau",
+  "subassunto": "Condição de existência a ≠ 0",
+  "dificuldade": 5,
+  "raciocinio": "Substitua k = 3 em todos os coeficientes da lei e veja se o coeficiente de x permanece diferente de zero.",
+  "enunciado": "Considere a função real f(x) = (k² − 9)x² + (k − 3)x + 5. Quando k = 3, a função deixa de ser do 2º grau e passa a ser uma função polinomial do 1º grau.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma receita de bolo com duas etapas: o fermento dá o formato alto (2º grau) e o açúcar dá o sabor doce (1º grau). Se uma troca na receita zera os dois ao mesmo tempo, sobra só massa neutra, parada.\nFórmula: na função do 2º grau ax² + bx + c, exige-se a ≠ 0; na função do 1º grau ax + b, também se exige o coeficiente de x diferente de zero. Sem ele, a função vira constante.\nPasso 1: substituir k = 3 no coeficiente de x². 3² − 9 = 9 − 9 = 0, eliminando o termo x².\nPasso 2: substituir k = 3 no coeficiente de x. 3 − 3 = 0, eliminando também o termo x.\nPasso 3: montar a lei resultante. f(x) = 0 × x² + 0 × x + 5 = 5, que é uma função constante.\nConclusão: para k = 3, a função deixa de ser quadrática, mas não vira função do 1º grau; o erro surge de olhar só o termo x² e esquecer que k = 3 também zera o coeficiente de x (só k = −3 geraria 1º grau).\nRegra rápida: ao zerar o coeficiente de x², confira sempre se o coeficiente de x continuou diferente de zero.",
+  "pegadinha": "Verificar apenas que k = 3 anula o termo x² e esquecer que ele também anula (k − 3)x, gerando função constante.",
+  "conhecimento": "A função do 1º grau exige coeficiente de x diferente de zero; se os termos de x² e de x zeram juntos, a função torna-se constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-06",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Função do 2º grau",
+  "subassunto": "Discriminante Δ = 0 e ponto de tangência",
+  "dificuldade": 5,
+  "raciocinio": "Use Δ = 0 para raiz única, lembre dos dois sinais ao extrair a raiz quadrada e confira yv.",
+  "enunciado": "A parábola da função f(x) = 2x² − kx + 8 intercepta o eixo das abscissas em exatamente um ponto exclusivamente quando k = 8 ou k = −8, hipótese em que esse ponto coincide com o vértice.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma bola quicando no chão e tocando o piso em um único ponto antes de subir de novo. O ponto mais baixo do movimento é justamente esse toque único no chão.\nFórmula: o discriminante é Δ = b² − 4 × a × c, onde a, b e c são os coeficientes da parábola. Há exatamente uma raiz real só quando Δ = 0; além disso, a altura do vértice é yv = −Δ ÷ (4 × a).\nPasso 1: identificar os coeficientes em f(x) = 2x² − kx + 8. Temos a = 2, b = −k e c = 8.\nPasso 2: montar Δ = 0. (−k)² − 4 × 2 × 8 = 0 → k² − 64 = 0 → k² = 64.\nPasso 3: resolver k² = 64 e achar yv. Existem duas soluções reais, k = 8 e k = −8; com Δ = 0, yv = −0 ÷ 8 = 0, pondo o vértice sobre o eixo x.\nConclusão: apenas k = 8 ou k = −8 fazem a parábola tocar o eixo x num só ponto, que é o próprio vértice. Quem esquece o sinal negativo acha só k = 8.\nRegra rápida: um único ponto no eixo x significa Δ = 0, raiz dupla igual a xv e vértice colado no eixo x.",
+  "pegadinha": "Desconfiar de “exclusivamente” ou esquecer que k² = 64 admite tanto o valor positivo quanto o negativo.",
+  "conhecimento": "Uma parábola intercepta o eixo x em um único ponto se e somente se Δ = 0, caso em que esse ponto coincide com o vértice.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-07",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Função do 2º grau",
+  "subassunto": "Discriminante, soma e produto das raízes",
+  "dificuldade": 5,
+  "raciocinio": "Verifique Δ > 0 e aplique S = −b ÷ a e P = c ÷ a sem esquecer o sinal negativo na soma.",
+  "enunciado": "A função quadrática f(x) = 3x² + 12x + 6 possui duas raízes reais distintas cujo produto é igual a 2 e cuja soma é igual a 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em comprar 3 caixas iguais por um valor total: antes de saber o peso ou o preço unitário, você divide tudo por 3. Na soma das raízes, ainda há uma inversão de sinal obrigatória.\nFórmula: Δ = b² − 4 × a × c testa se há raízes reais (Δ > 0 indica duas distintas). A soma é S = −b ÷ a e o produto é P = c ÷ a, com a, b e c sendo os coeficientes de ax² + bx + c.\nPasso 1: calcular o discriminante. Δ = 12² − 4 × 3 × 6 = 144 − 72 = 72 > 0, confirmando duas raízes reais distintas.\nPasso 2: calcular o produto. P = c ÷ a = 6 ÷ 3 = 2.\nPasso 3: calcular a soma com o sinal trocado. S = −b ÷ a = −12 ÷ 3 = −4.\nConclusão: a quantidade de raízes e o produto 2 estão corretos, mas a soma vale −4, e não 4. O número 4 aparece quando se divide b por a esquecendo o sinal de menos da fórmula.\nRegra rápida: sempre divida por a na soma e no produto, e lembre de inverter o sinal de b na soma.",
+  "pegadinha": "Acertar a divisão por a = 3 no produto (6 ÷ 3 = 2) e esquecer o sinal negativo na fórmula da soma (−12 ÷ 3 = −4).",
+  "conhecimento": "Em ax² + bx + c = 0, a soma das raízes é −b ÷ a e o produto é c ÷ a.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-08",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Vértice da parábola",
+  "subassunto": "Coordenadas do vértice com parâmetro",
+  "dificuldade": 5,
+  "raciocinio": "Use xv = −b ÷ (2a) para achar m e depois substitua x = 2 na função para obter o mínimo yv.",
+  "enunciado": "Se o vértice da parábola definida por f(x) = 3x² − (2m − 4)x + 11 tem abscissa igual a 2, então m = 8 e o valor mínimo dessa função é igual a −1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma pista em formato de U. Saber em qual metro fica o fundo da curva permite descobrir a regulagem da pista e, em seguida, medir exatamente a altura desse ponto mais baixo.\nFórmula: a abscissa do vértice é xv = −b ÷ (2 × a), onde a multiplica x² e b multiplica x. Como a > 0, o vértice é ponto de mínimo e seu valor mínimo é yv = f(xv).\nPasso 1: achar m usando xv = 2, com a = 3 e −b = 2m − 4. (2m − 4) ÷ (2 × 3) = 2 → (2m − 4) ÷ 6 = 2 → 2m − 4 = 12 → 2m = 16 → m = 8.\nPasso 2: montar a função com m = 8. O coeficiente b vira −(2 × 8 − 4) = −12, dando f(x) = 3x² − 12x + 11.\nPasso 3: calcular o mínimo substituindo x = 2. yv = 3 × 2² − 12 × 2 + 11 = 3 × 4 − 24 + 11 = 12 − 24 + 11 = −1.\nConclusão: obtém-se m = 8 e valor mínimo −1, confirmando a afirmação. Um descuido comum é esquecer o fator 2 no denominador 2a, achando m = 5.\nRegra rápida: encontre o parâmetro com xv = −b ÷ (2a) e substitua xv na função para obter yv.",
+  "pegadinha": "Esquecer o fator 2 no denominador de xv = −b ÷ (2a) ou errar o sinal negativo ao isolar b = −(2m − 4).",
+  "conhecimento": "A abscissa do vértice é xv = −b ÷ (2a), e o valor mínimo (quando a > 0) é obtido calculando yv = f(xv).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-09",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Função do 2º grau",
+  "subassunto": "Simetria da parábola e ponto de máximo",
+  "dificuldade": 5,
+  "raciocinio": "Ache o eixo de simetria pela média das raízes, analise o sinal de f(0) para a concavidade e use simetria para f(8).",
+  "enunciado": "Uma função quadrática tem raízes −3 e 11 e intercepta o eixo y no ponto (0, 15). Nessas condições, essa função atinge valor máximo em x = 4 e satisfaz f(8) = 15.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense no arco de uma ponte sobre um rio. Ele sobe até o ponto mais alto bem no meio e desce igual do outro lado; pontos à mesma distância do centro têm a mesma altura.\nFórmula: o eixo de simetria é a média das raízes, xv = (x₁ + x₂) ÷ 2. Pontos à mesma distância de xv têm a mesma imagem; se f(x) > 0 entre as raízes, a parábola abre para baixo (máximo).\nPasso 1: achar xv. xv = (−3 + 11) ÷ 2 = 8 ÷ 2 = 4.\nPasso 2: ver a concavidade. Como x = 0 está entre −3 e 11 e f(0) = 15 > 0, a curva abre para baixo e tem máximo em x = 4.\nPasso 3: aplicar simetria em x = 4. De 0 a 4 são 4 unidades; somando 4 chega-se a x = 8, logo f(8) = f(0) = 15.\nConclusão: o máximo ocorre em x = 4 e f(8) = 15, tudo confirmado pela simetria sem precisar achar a, b e c.\nRegra rápida: na parábola, xv é a média das raízes e dois valores de x cuja soma dá 2 × xv têm a mesma imagem.",
+  "pegadinha": "Achar que faltam dados para descobrir f(8) ou não perceber que f(0) > 0 entre as raízes força concavidade para baixo.",
+  "conhecimento": "A parábola é simétrica em relação a xv = (x₁ + x₂) ÷ 2, garantindo f(x) igual para valores equidistantes do vértice.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-10",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Domínio e imagem da função do 2º grau",
+  "subassunto": "Conjunto imagem com concavidade para baixo",
+  "dificuldade": 5,
+  "raciocinio": "Calcule xv e yv e observe que a < 0 transforma yv no teto da imagem, não no piso.",
+  "enunciado": "Para a função quadrática f: ℝ → ℝ dada por f(x) = −x² + 6x − 5, o domínio é o conjunto dos números reais, o vértice ocorre em x = 3 e o conjunto imagem é o intervalo [4, +∞).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine o jato de água de um chafariz subindo até 4 metros de altura e depois caindo. Todas as alturas que a água alcança ficam de 4 metros para baixo, nunca acima desse teto.\nFórmula: o domínio de toda função quadrática real é ℝ. O vértice tem xv = −b ÷ (2 × a) e yv = f(xv). Com a < 0 (concavidade para baixo), yv é o máximo e a imagem é (−∞, yv].\nPasso 1: achar xv com a = −1 e b = 6. xv = −6 ÷ (2 × (−1)) = −6 ÷ (−2) = 3.\nPasso 2: calcular yv substituindo x = 3 (o menos fica fora do quadrado). yv = −(3²) + 6 × 3 − 5 = −9 + 18 − 5 = 4.\nPasso 3: montar a imagem olhando o sinal de a. Como a = −1 < 0, os valores de y vão de 4 para baixo: (−∞, 4].\nConclusão: domínio ℝ, xv = 3 e yv = 4 estão certos, mas a imagem é (−∞, 4], não [4, +∞). O intervalo errado surge de tratar o vértice de uma parábola com a < 0 como ponto de mínimo.\nRegra rápida: com a > 0, a imagem é [yv, +∞); com a < 0, a imagem é (−∞, yv].",
+  "pegadinha": "Acertar o cálculo de xv = 3 e yv = 4, mas inverter o sentido da imagem ignorando que a = −1 < 0.",
+  "conhecimento": "Na função quadrática de ℝ em ℝ com a < 0, o vértice é ponto de máximo e o conjunto imagem é (−∞, yv].",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-11",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Coeficientes da parábola",
+  "subassunto": "Coeficiente b = 0 e simetria em relação ao eixo y",
+  "dificuldade": 5,
+  "raciocinio": "Relacione simetria no eixo y com xv = 0, deduzindo b = 0, vértice em (0, c) e soma das raízes nula.",
+  "enunciado": "Sempre que o gráfico da função quadrática f(x) = ax² + bx + c é simétrico em relação ao eixo y, tem-se necessariamente b = 0, vértice em (0, c) e, havendo duas raízes reais distintas, elas são opostas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um espelho em pé exatamente sobre o eixo vertical y. Para a parábola refletir igual dos dois lados desse espelho, sua ponta (vértice) precisa ficar encostada no espelho, e qualquer corte à direita terá um corte idêntico à esquerda.\nRegra: o eixo de simetria da parábola é xv = −b ÷ (2 × a). Se o eixo de simetria é o eixo y (x = 0), então −b ÷ (2 × a) = 0, obrigando b = 0 (pois a ≠ 0). Com b = 0, temos f(x) = ax² + c, o vértice fica em (0, f(0)) = (0, c) e a soma das raízes vale S = −b ÷ a = 0, forçando x₁ = −x₂ quando há duas raízes reais distintas.\nConclusão: todas as três consequências decorrem necessariamente da simetria em relação ao eixo y, mesmo com palavras fortes como “sempre” e “necessariamente”.\nRegra rápida: parábola simétrica no eixo y equivale a b = 0, vértice em (0, c) e raízes reais simétricas (+r e −r).",
+  "pegadinha": "Marcar errado por causa de “sempre” e “necessariamente” ou não conectar b = 0 à soma nula das raízes.",
+  "conhecimento": "Simetria da parábola em relação ao eixo y implica xv = 0, b = 0, vértice em (0, c) e raízes reais distintas opostas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-11-12",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Domínio, contradomínio e imagem",
+  "subassunto": "Cálculo do conjunto imagem sem repetição de elementos",
+  "dificuldade": 5,
+  "raciocinio": "Calcule f(x) para cada um dos cinco valores de A e conte apenas os resultados distintos.",
+  "enunciado": "Considere a função f: A → B definida por f(x) = x² − 2x + 3, com domínio A = {−1, 0, 1, 2, 3} e contradomínio B = {1, 2, 3, 4, 5, 6}. Nesse caso, o conjunto imagem de f contém exatamente 5 elementos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine pesar 5 caixas numa balança. Se duas empatam em 3 kg e outras duas em 6 kg, a lista de pesos diferentes tem menos números do que o total de caixas.\nFórmula: a imagem reúne os valores distintos de f(x) ao trocar x por cada elemento do domínio A. Em conjuntos, repetições contam uma única vez.\nPasso 1: calcular f(−1), f(0) e f(1). f(−1) = (−1)² − 2 × (−1) + 3 = 1 + 2 + 3 = 6; f(0) = 0² − 2 × 0 + 3 = 3; f(1) = 1² − 2 × 1 + 3 = 2.\nPasso 2: calcular f(2) e f(3). f(2) = 2² − 2 × 2 + 3 = 4 − 4 + 3 = 3; f(3) = 3² − 2 × 3 + 3 = 9 − 6 + 3 = 6.\nPasso 3: listar sem repetir. Im = {2, 3, 6}, subconjunto de B, com exatamente 3 elementos.\nConclusão: a imagem tem 3 elementos, e não 5. O erro nasce de supor que 5 valores no domínio geram 5 resultados distintos na imagem, sem testar as repetições.\nRegra rápida: substitua todos os valores do domínio em f(x) e elimine resultados repetidos para formar a imagem.",
+  "pegadinha": "Assumir que um domínio com 5 elementos gera uma imagem com 5 elementos sem verificar valores de x que empatam em f(x).",
+  "conhecimento": "O conjunto imagem reúne apenas os valores distintos assumidos por f(x) para x pertencente ao domínio.",
+  "origem": "inedita"
  }
 ];
