@@ -244,6 +244,966 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-dh-02-01",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Reservas a tratados",
+  "subassunto": "Retirada da reserva",
+  "dificuldade": 5,
+  "raciocinio": "Separar os limites para fazer a reserva das regras para retirá-la.",
+  "enunciado": "Ao ratificar um tratado, o Estado pode formular reserva compatível com o objeto e a finalidade dele; uma vez aceita por outro Estado, porém, a reserva só pode ser retirada com o consentimento deste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reserva é a declaração com que um Estado afasta ou altera, para si, o efeito de uma parte do tratado. Ela precisa ser compatível com o objeto e a finalidade do tratado, como diz a primeira parte. O fim do item, porém, contraria o art. 22 da Convenção sobre o Direito dos Tratados: salvo regra diferente no próprio tratado, a reserva pode ser retirada a qualquer momento, sem o consentimento de quem a aceitou. Faz sentido: retirar a reserva é assumir o tratado por inteiro.",
+  "pegadinha": "Achar que o Estado que aceitou a reserva precisa concordar com a retirada.",
+  "conhecimento": "A reserva é ato unilateral e pode ser retirada a qualquer momento, salvo disposição em contrário do tratado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-02",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Direito interno e tratado",
+  "subassunto": "Inadimplemento e competência para concluir tratados",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do par regra (art. 27) e exceção (art. 46).",
+  "enunciado": "Em regra, o Estado não pode invocar seu direito interno para justificar o inadimplemento de um tratado, admitida, em caráter excepcional, a alegação de violação manifesta de norma interna de importância fundamental sobre a competência para concluí-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Convenção sobre o Direito dos Tratados traz a regra no art. 27: lei interna não serve de desculpa para descumprir tratado. O próprio art. 27 ressalva o art. 46. Por ele, o Estado só pode alegar que seu consentimento foi inválido se a violação da norma interna foi manifesta, se a norma é de importância fundamental e se ela trata da competência para concluir tratados. Os três requisitos precisam aparecer juntos.",
+  "pegadinha": "Conhecer só a regra e estranhar a exceção.",
+  "conhecimento": "O art. 46 é a única porta, bem estreita, para o direito interno afetar a validade do consentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-03",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Fases de formação do tratado",
+  "subassunto": "Efeito da assinatura antes da ratificação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o dever de não frustrar o tratado do dever de cumpri-lo.",
+  "enunciado": "O Estado que assinou um tratado sujeito a ratificação, mas ainda não o ratificou, já está obrigado a abster-se da prática de atos que frustrem o objeto e a finalidade desse tratado, enquanto não manifestar a intenção de não se tornar parte nele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A assinatura ainda não obriga o Estado a cumprir o tratado inteiro, pois isso vem com a ratificação. Mas ela já gera um dever menor, previsto no art. 18 da Convenção sobre o Direito dos Tratados: não praticar atos que esvaziem o objeto e a finalidade do que foi assinado. Esse dever termina se o Estado deixar claro que não quer mais ser parte.",
+  "pegadinha": "Pensar que, antes da ratificação, a assinatura não produz nenhum efeito.",
+  "conhecimento": "A assinatura cria uma obrigação de boa-fé; a ratificação cria o vínculo definitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-04",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Internalização de tratados",
+  "subassunto": "Aprovação do Congresso e ratificação",
+  "dificuldade": 5,
+  "raciocinio": "Colocar as fases em ordem e ver o que cada uma produz.",
+  "enunciado": "Aprovado o tratado pelo Congresso Nacional, por decreto legislativo, o presidente da República não fica obrigado a ratificá-lo, e a aprovação parlamentar, por si só, não dá vigência interna ao seu texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O caminho tem etapas: assinatura, aprovação do Congresso (CF, art. 49, I), ratificação pelo presidente e promulgação por decreto, com publicação. O decreto legislativo só autoriza a ratificação; a decisão de ratificar continua sendo do presidente, que conduz as relações com outros Estados (CF, art. 84, VIII). Para o STF, o tratado só passa a valer dentro do País com o decreto presidencial de promulgação.",
+  "pegadinha": "Achar que o Congresso, ao aprovar, já coloca o tratado em vigor.",
+  "conhecimento": "Aprovação, ratificação e promulgação são atos diferentes, com efeitos diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-05",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Interpretação de tratados de direitos humanos",
+  "subassunto": "Interpretação evolutiva e autônoma",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar de quem é a autonomia: do tratado ou do Estado.",
+  "enunciado": "Na interpretação evolutiva, o tratado de direitos humanos é lido conforme a realidade do momento em que é aplicado; na interpretação autônoma, seus termos recebem o sentido que lhes atribui o direito interno de cada Estado-Parte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem a interpretação evolutiva: o tratado é um instrumento vivo e acompanha o tempo. A segunda parte inverte o conceito. Interpretação autônoma quer dizer que o tratado tem sentido próprio, que não depende do direito interno de nenhum Estado. Se cada um usasse a sua própria definição, o mesmo direito valeria de um jeito em cada lugar.",
+  "pegadinha": "Ligar “autônoma” à autonomia de cada Estado, quando a autonomia é do tratado.",
+  "conhecimento": "A interpretação autônoma busca evitar a leitura nacional de um texto que é internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-06",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Monismo e dualismo",
+  "subassunto": "Validade interna da norma internacional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a consequência combina com a teoria descrita.",
+  "enunciado": "Para o monismo, os ordenamentos interno e internacional formam um sistema único; para o dualismo, são sistemas separados, razão por que a norma internacional passa a ter validade interna com a ratificação, dispensado qualquer outro ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O começo está de acordo com as duas teorias: o monismo vê um só sistema, e o dualismo, dois. O erro está na consequência. Como o dualismo separa os sistemas, ele exige um ato interno que traga a norma internacional para dentro do ordenamento. Quem se contenta com a ratificação, sem outro ato, é o monismo.",
+  "pegadinha": "Aceitar a conclusão porque as definições do começo estão certas.",
+  "conhecimento": "Dualismo exige transposição para o direito interno; monismo admite a incorporação automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-07",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Denúncia de tratados",
+  "subassunto": "Participação do Congresso Nacional",
+  "dificuldade": 5,
+  "raciocinio": "Traduzir “não prescinde” e aplicar o paralelo entre entrada e saída.",
+  "enunciado": "Segundo o STF, a denúncia, pelo presidente da República, de tratado aprovado pelo Congresso Nacional não prescinde da aprovação do próprio Congresso para produzir efeitos no ordenamento interno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Denunciar um tratado é avisar que o Estado vai deixá-lo. “Não prescinde” quer dizer “não dispensa”, ou seja, a aprovação é necessária. Foi essa a tese fixada pelo STF na ADC 39: se o Congresso participou da entrada do tratado no ordenamento, também precisa participar da saída. Por segurança jurídica, a exigência vale para as denúncias feitas depois do julgamento.",
+  "pegadinha": "Ler “não prescinde” como “dispensa”.",
+  "conhecimento": "A saída do tratado, para ter efeito interno, segue a lógica da entrada: depende do Congresso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-08",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Rito do art. 5º, § 3º, da CF",
+  "subassunto": "Faculdade do Congresso Nacional",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o item trata o quórum especial como opção ou como dever.",
+  "enunciado": "Desde a Emenda Constitucional n.º 45/2004, o Congresso Nacional deve submeter os tratados de direitos humanos à votação em dois turnos, em cada Casa, por três quintos dos membros, sendo nula a aprovação por maioria simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O quórum descrito é o do art. 5º, § 3º, da Constituição: cada Casa, dois turnos, três quintos. Mas esse rito não é obrigatório. O texto diz que os tratados “que forem aprovados” desse modo equivalem às emendas, o que deixa a escolha ao Congresso. Se a aprovação for por maioria simples, ela é válida, e o tratado de direitos humanos fica acima das leis e abaixo da Constituição.",
+  "pegadinha": "Confundir o efeito do rito especial com uma obrigação de usá-lo.",
+  "conhecimento": "O rito escolhido define a hierarquia do tratado, e não a validade da aprovação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-09",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Hierarquia dos tratados",
+  "subassunto": "Comparação entre convenções",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar por qual rito cada tratado foi aprovado.",
+  "enunciado": "Na ordem interna, a Convenção Interamericana contra o Racismo equivale a emenda constitucional, ao passo que a Convenção Americana sobre Direitos Humanos tem hierarquia supralegal, de modo que só a primeira integra o parâmetro do controle concentrado de constitucionalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O que define a hierarquia é o modo de aprovação, e não a importância do tratado. A Convenção Interamericana contra o Racismo foi aprovada pelo rito do art. 5º, § 3º, da Constituição e promulgada pelo Decreto 10.932/2022, por isso equivale a emenda. A Convenção Americana entrou em 1992 pelo rito comum e, para o STF, é supralegal. No controle concentrado de constitucionalidade, o parâmetro é a Constituição e o que equivale a ela.",
+  "pegadinha": "Achar que a convenção mais famosa tem a hierarquia mais alta.",
+  "conhecimento": "Supralegal quer dizer acima das leis e abaixo da Constituição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-10",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Extinção e suspensão de tratados",
+  "subassunto": "Violação substancial e proteção da pessoa",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a exceção do tratado humanitário foi respeitada.",
+  "enunciado": "A violação substancial de um tratado multilateral por uma das partes pode levar à suspensão de sua execução, inclusive quanto às disposições sobre a proteção da pessoa humana contidas em tratados de caráter humanitário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pela Convenção sobre o Direito dos Tratados, a violação substancial pode, de fato, justificar a suspensão ou a extinção do tratado (art. 60). Mas o § 5º desse artigo abre exceção para as disposições de proteção da pessoa humana em tratados de caráter humanitário. Nesses casos não vale a lógica do “se você não cumpre, eu também não cumpro”. Quem sairia perdendo seriam as pessoas protegidas, e não o Estado que violou.",
+  "pegadinha": "Aplicar a reciprocidade comum dos contratos aos tratados que protegem pessoas.",
+  "conhecimento": "Tratados de proteção da pessoa têm natureza objetiva: não dependem de reciprocidade entre Estados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-11",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Emenda de tratados",
+  "subassunto": "Estado que não aceita a emenda",
+  "dificuldade": 5,
+  "raciocinio": "Procurar o consentimento de quem seria atingido pela emenda.",
+  "enunciado": "Salvo disposição do tratado em sentido diverso, o acordo que emenda tratado multilateral, depois de entrar em vigor, vincula também os Estados que já eram partes no tratado e não se tornaram partes no acordo de emenda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tratado depende de consentimento, e isso também vale para as mudanças. Pelo art. 40, § 4º, da Convenção sobre o Direito dos Tratados, o acordo de emenda não vincula o Estado que já era parte no tratado e não aderiu à emenda. Para ele, continua valendo o texto antigo nas relações com os demais. Quem entra depois da emenda, se nada disser, é parte no texto emendado.",
+  "pegadinha": "Pensar como no direito interno, em que a lei nova vale para todos.",
+  "conhecimento": "Nenhum Estado fica preso a uma emenda que não aceitou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-02-12",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Princípio pro persona",
+  "subassunto": "Lei interna mais favorável",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o grau de proteção antes de olhar a posição da norma.",
+  "enunciado": "Se uma lei ordinária assegurar ao preso garantia mais ampla que a prevista em tratado de direitos humanos de hierarquia supralegal, aplica-se a lei ordinária, ainda que o tratado esteja acima dela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O princípio pro persona, também chamado pro homine, manda aplicar a norma que mais protege a pessoa, seja nacional, seja internacional. O tratado funciona como um piso, e não como um teto: ele impede a lei de dar menos, mas não de dar mais. Por isso, aqui a hierarquia não derruba a lei mais protetiva.",
+  "pegadinha": "Resolver o conflito só pela hierarquia e aplicar a norma superior, mesmo com menos proteção.",
+  "conhecimento": "A primazia da norma mais favorável é um desdobramento do princípio pro persona.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-01",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, arts. 8º e 10",
+  "subassunto": "Recurso contra violação de direitos",
+  "dificuldade": 5,
+  "raciocinio": "Separar o direito ao recurso interno da existência de uma via internacional.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos assegura a toda pessoa recurso efetivo perante os tribunais nacionais contra atos que violem direitos fundamentais e, esgotada essa via, petição individual a tribunal internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º da Declaração garante o recurso efetivo, mas só fala em tribunais nacionais competentes. Ela não cria tribunal internacional nem prevê petição individual. Esse tipo de mecanismo aparece em tratados posteriores, que têm órgãos próprios para receber denúncias. A Declaração diz quais são os direitos, sem montar um sistema de cobrança.",
+  "pegadinha": "Somar à Declaração um mecanismo que é de outros documentos.",
+  "conhecimento": "A Declaração Universal não prevê órgão de fiscalização nem sistema de petições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-02",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 4º",
+  "subassunto": "Escravidão, servidão e trabalho forçado",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar de exceção detalhada atribuída à Declaração.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos proíbe a escravidão, a servidão e o tráfico de escravos em todas as suas formas, com ressalva expressa do trabalho forçado imposto como pena por tribunal competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º da Declaração proíbe a escravidão, a servidão e o tráfico de escravos em todas as suas formas, sem nenhuma ressalva. Quem trata do trabalho forçado como pena, com exceções escritas, são tratados posteriores, como a Convenção Americana. O item copiou a exceção de um documento e colou no outro.",
+  "pegadinha": "Misturar a Declaração, que é curta, com os tratados, que trazem exceções detalhadas.",
+  "conhecimento": "Na Declaração Universal, a proibição da escravidão e da servidão aparece sem exceções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-03",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 17",
+  "subassunto": "Direito de propriedade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a proibição é de qualquer privação ou só da arbitrária.",
+  "enunciado": "Pela Declaração Universal dos Direitos Humanos, toda pessoa tem direito à propriedade, só ou em sociedade com outros, e ninguém será privado dela, ainda que por procedimento legal e mediante indenização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 17 garante a propriedade individual ou em sociedade, como diz o começo do item. Mas a proibição é de privação arbitrária, isto é, sem base em lei e sem justificativa. Uma desapropriação feita segundo a lei e com indenização não é arbitrária. Ao trocar “arbitrariamente privado” por uma proibição total, o item exagerou a regra.",
+  "pegadinha": "Não notar que sumiu a palavra “arbitrariamente”.",
+  "conhecimento": "A Declaração também usa a ideia de arbitrariedade na prisão, no exílio e na perda da nacionalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-04",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, arts. 18 e 29",
+  "subassunto": "Limites à manifestação da crença",
+  "dificuldade": 5,
+  "raciocinio": "Juntar o artigo do direito com o artigo dos limites.",
+  "enunciado": "Na Declaração Universal dos Direitos Humanos, a liberdade de manifestar religião ou crença pode sofrer limitação determinada em lei com o fim de satisfazer as justas exigências da moral, da ordem pública e do bem-estar de uma sociedade democrática.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 garante a liberdade de ter, mudar e manifestar a crença, em público ou em particular, e não traz limites. Os limites estão no art. 29, § 2º, que vale para todos os direitos da Declaração. Ele exige lei e aceita só certos fins: respeitar os direitos dos outros e atender à moral, à ordem pública e ao bem-estar em uma sociedade democrática. Por isso, a liberdade de manifestar a crença pode ser limitada dessa forma.",
+  "pegadinha": "Ler só o art. 18 e concluir que a liberdade não tem limite algum.",
+  "conhecimento": "O art. 29 funciona como cláusula geral de limites da Declaração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-05",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 25",
+  "subassunto": "Segurança social e perda da subsistência",
+  "dificuldade": 5,
+  "raciocinio": "Ler até o fim e verificar a condição ligada à perda da subsistência.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos reconhece o direito à segurança em caso de desemprego, doença, invalidez, viuvez, velhice ou outra perda dos meios de subsistência, ainda que esta resulte de circunstância sob o controle da pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lista de situações está de acordo com o art. 25: desemprego, doença, invalidez, viuvez e velhice. O texto também aceita outros casos de perda dos meios de subsistência, mas com uma condição: que ocorram em circunstâncias fora do controle da pessoa. O item trocou a condição pelo seu contrário no final.",
+  "pegadinha": "Conferir a lista, que está completa, e não ler a condição.",
+  "conhecimento": "O padrão de vida do art. 25 inclui alimentação, vestuário, habitação, cuidados médicos e serviços sociais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-06",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 27",
+  "subassunto": "Direitos culturais e autoria",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o art. 27 protege o público e também o autor.",
+  "enunciado": "Entre os direitos previstos na Declaração Universal dos Direitos Humanos está o da proteção dos interesses morais e materiais decorrentes da produção científica, literária ou artística de que a pessoa seja autora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 27 tem dois lados. De um, toda pessoa pode participar da vida cultural, apreciar as artes e aproveitar o progresso científico. De outro, quem cria tem protegidos os interesses morais, como ter o nome ligado à obra, e os materiais, como receber por ela. Parece detalhe de lei de direitos autorais, mas está na Declaração de 1948.",
+  "pegadinha": "Achar que direito de autor é assunto técnico demais para estar na Declaração.",
+  "conhecimento": "Os direitos culturais completam o grupo dos direitos econômicos, sociais e culturais da Declaração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-07",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 22",
+  "subassunto": "Realização dos direitos sociais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os recursos do Estado entram ou não na regra.",
+  "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, os direitos econômicos, sociais e culturais devem ser realizados pelo esforço nacional e pela cooperação internacional, independentemente da organização e dos recursos de cada Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 22 combina o esforço nacional com a cooperação internacional, como diz o item. Só que ele manda fazer isso “de acordo com a organização e recursos de cada Estado”. Os direitos sociais custam dinheiro e estrutura, e a Declaração leva isso em conta. A palavra “independentemente” inverteu o texto.",
+  "pegadinha": "Achar que um documento de direitos humanos não falaria em limite de recursos.",
+  "conhecimento": "A ideia de realização conforme os recursos volta a aparecer nos tratados sobre direitos sociais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-08",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 1º",
+  "subassunto": "Dimensões dos direitos humanos",
+  "dificuldade": 5,
+  "raciocinio": "Associar o espírito de fraternidade do art. 1º à terceira dimensão.",
+  "enunciado": "Embora seu texto se concentre em direitos civis, políticos, econômicos, sociais e culturais, a Declaração Universal dos Direitos Humanos faz, já no primeiro artigo, referência ao valor que a doutrina associa à terceira dimensão de direitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira dimensão se liga à liberdade, a segunda, à igualdade, e a terceira, à fraternidade ou solidariedade. O art. 1º diz que todos nascem livres e iguais em dignidade e direitos e devem agir uns para com os outros em espírito de fraternidade. Ou seja, os três valores já estão ali. Os demais artigos detalham sobretudo os direitos das duas primeiras dimensões.",
+  "pegadinha": "Pensar que a fraternidade só surgiu em documentos bem mais recentes.",
+  "conhecimento": "Liberdade, igualdade e fraternidade correspondem, nessa ordem, às três primeiras dimensões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-09",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, preâmbulo",
+  "subassunto": "Ideal comum e medidas progressivas",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a restrição “exclusivamente” está no texto original.",
+  "enunciado": "No texto que a proclama, a Declaração Universal dos Direitos Humanos é apresentada como o ideal comum a ser atingido por todos os povos, com observância assegurada por medidas progressivas de caráter exclusivamente nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Declaração se apresenta, de fato, como o ideal comum a ser atingido por todos os povos e nações. Ela também fala em medidas progressivas para garantir os direitos. Mas essas medidas são “de caráter nacional e internacional”. O item cortou metade da frase e acrescentou a palavra “exclusivamente”.",
+  "pegadinha": "Aceitar “nacional” porque são os Estados que aplicam as leis.",
+  "conhecimento": "A cooperação internacional aparece no preâmbulo e também no art. 22 da Declaração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-10",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 23",
+  "subassunto": "Direitos sindicais",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que está escrito do que se deduz.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos assegura a toda pessoa o direito de organizar sindicatos e de neles ingressar para a proteção de seus interesses, mas não prevê expressamente o direito de greve.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 23 trata do trabalho: livre escolha do emprego, condições justas, proteção contra o desemprego, salário igual por trabalho igual e direito de organizar sindicatos e de entrar neles. A palavra greve não aparece em nenhum dos trinta artigos. Esse direito foi escrito depois, no pacto internacional de 1966 sobre direitos sociais.",
+  "pegadinha": "Deduzir que, se há direito a sindicato, a greve também estaria no texto.",
+  "conhecimento": "O direito de greve é expresso no Pacto dos Direitos Econômicos, Sociais e Culturais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-11",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Relatividade e vedação da tortura",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o item fala em regra e em parte da doutrina, e não em consenso.",
+  "enunciado": "Ainda que se reconheça, como regra, a relatividade dos direitos humanos, parte da doutrina considera absoluta a vedação da tortura, que a Declaração Universal proclama sem prever nenhuma ressalva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Relatividade quer dizer que os direitos podem ser limitados quando se chocam com outros. Parte da doutrina aponta exceções a essa regra, como a proibição da tortura e a da escravidão. O art. 5º da Declaração diz que ninguém será submetido a tortura nem a tratamento ou castigo cruel, desumano ou degradante, sem abrir exceção. Nem mesmo uma situação grave autoriza essa prática.",
+  "pegadinha": "Repetir que “nenhum direito é absoluto” e recusar a exceção doutrinária.",
+  "conhecimento": "A vedação da escravidão costuma ser citada ao lado da vedação da tortura como exceção à relatividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-03-12",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal, art. 16",
+  "subassunto": "Casamento e igualdade",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar das três fases citadas: casamento, duração e dissolução.",
+  "enunciado": "Na Declaração Universal dos Direitos Humanos, a igualdade de direitos entre homem e mulher em relação ao casamento alcança a sua dissolução, e a família é definida como o núcleo natural e fundamental da sociedade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 16 garante ao homem e à mulher iguais direitos quanto ao casamento, “sua duração e sua dissolução”. Ele também exige o consentimento livre e pleno dos noivos. No último parágrafo, chama a família de núcleo natural e fundamental da sociedade, com direito à proteção da sociedade e do Estado. O que surpreende é um texto de 1948 já tratar da igualdade no fim do casamento.",
+  "pegadinha": "Achar que a dissolução do casamento não estaria em um documento daquela época.",
+  "conhecimento": "A Declaração exige maioridade e proíbe restrição de raça, nacionalidade ou religião para o casamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-01",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana, art. 26",
+  "subassunto": "Direitos econômicos, sociais e culturais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição ligada aos recursos no art. 26.",
+  "enunciado": "A Convenção Americana sobre Direitos Humanos detalha os direitos civis e políticos; quanto aos econômicos, sociais e culturais, prevê, em dispositivo próprio, sua efetivação progressiva, independentemente dos recursos disponíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Convenção Americana cuida, em detalhe, dos direitos civis e políticos. Os direitos econômicos, sociais e culturais aparecem em um artigo só, o 26, que fala em desenvolvimento progressivo. O erro está no fim: o art. 26 manda buscar essa efetivação “na medida dos recursos disponíveis”, por lei ou por outros meios apropriados. Só depois um protocolo adicional detalhou esses direitos.",
+  "pegadinha": "Aceitar o fim do item porque a palavra “progressiva” está certa.",
+  "conhecimento": "Os direitos sociais foram detalhados mais tarde, no Protocolo Adicional à Convenção Americana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-02",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana, art. 6º",
+  "subassunto": "Trabalho do preso e trabalho forçado",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se as duas condições da exceção estão presentes.",
+  "enunciado": "Para a Convenção Americana sobre Direitos Humanos, não constitui trabalho forçado o normalmente exigido de pessoa reclusa em cumprimento de sentença, desde que sob controle de autoridade pública e sem que o preso seja posto à disposição de particulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º proíbe a escravidão, a servidão e o trabalho forçado. Mas ele próprio diz o que não entra nessa proibição, e o trabalho normalmente exigido do preso em cumprimento de sentença é um dos casos. Há duas condições: vigilância e controle das autoridades públicas, e preso nunca colocado à disposição de particulares, companhias ou pessoas jurídicas privadas.",
+  "pegadinha": "Achar que qualquer trabalho exigido de preso é trabalho forçado.",
+  "conhecimento": "Também ficam fora da proibição o serviço militar, o serviço em caso de calamidade e as obrigações cívicas normais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-03",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Competência da Corte Interamericana",
+  "subassunto": "Reconhecimento pelo Estado",
+  "dificuldade": 5,
+  "raciocinio": "Separar Comissão (automática para petições) e Corte (depende de aceitação).",
+  "enunciado": "Com a ratificação da Convenção Americana sobre Direitos Humanos, o Estado sujeita-se, independentemente de declaração especial, tanto ao exame de petições individuais pela Comissão quanto à jurisdição contenciosa da Corte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quanto à Comissão, o item acerta: com a ratificação, qualquer pessoa já pode apresentar petição contra o Estado (art. 44). Com a Corte é diferente. Para ser julgado por ela, o Estado precisa reconhecer essa competência, no ato da ratificação ou depois (art. 62). O País, por exemplo, aderiu à Convenção em 1992, mas só aceitou a jurisdição da Corte em 1998.",
+  "pegadinha": "Estender à Corte a regra automática que só vale para as petições à Comissão.",
+  "conhecimento": "O reconhecimento da Corte pode ser incondicional, sob reciprocidade, por prazo determinado ou para casos específicos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-04",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Petição individual e comunicação entre Estados",
+  "dificuldade": 5,
+  "raciocinio": "Comparar quem denuncia e o que se exige em cada caso.",
+  "enunciado": "No sistema da Convenção Americana, a petição individual à Comissão independe de declaração do Estado denunciado, ao passo que a comunicação de um Estado-Parte contra outro só é admitida se ambos tiverem reconhecido essa competência da Comissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O sistema facilita mais a queixa da pessoa do que a queixa de um Estado contra outro. Pelo art. 44, qualquer pessoa, grupo ou entidade não governamental pode peticionar, sem nenhuma declaração prévia do Estado. Pelo art. 45, a comunicação entre Estados depende de declaração dos dois: a Comissão não admite a de quem não fez a sua, nem contra quem não a fez.",
+  "pegadinha": "Achar que um Estado teria acesso mais fácil que uma pessoa comum.",
+  "conhecimento": "Na Convenção Americana, a petição individual é a regra obrigatória, e a comunicação interestatal é facultativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-05",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Denúncia da Convenção Americana",
+  "subassunto": "Violações anteriores",
+  "dificuldade": 5,
+  "raciocinio": "Separar os prazos para sair dos efeitos da saída.",
+  "enunciado": "A Convenção Americana pode ser denunciada depois de cinco anos de sua entrada em vigor, com aviso prévio de um ano, e a denúncia, ao produzir efeito, desliga o Estado das obrigações relativas inclusive a violações cometidas antes dessa data.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Denunciar um tratado é deixar de fazer parte dele. O art. 78 permite isso depois de cinco anos, com aviso prévio de um ano, como diz o item. Mas o § 2º impede o uso da denúncia como fuga: o Estado continua a responder pelas violações cometidas antes da data em que a denúncia produz efeito. A saída vale para o futuro, e não apaga o passado.",
+  "pegadinha": "Conferir os dois prazos, que estão certos, e não notar o efeito sobre o passado.",
+  "conhecimento": "A denúncia de tratado não tem efeito retroativo sobre a responsabilidade do Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-06",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Declaração interpretativa do País",
+  "subassunto": "Inspeções da Comissão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da única declaração feita pelo País ao aderir.",
+  "enunciado": "O País aderiu à Convenção Americana sobre Direitos Humanos com a declaração de que as visitas e inspeções in loco da Comissão Interamericana não são automáticas e dependem de sua anuência expressa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao aderir, em 1992, o País fez uma declaração interpretativa sobre os arts. 43 e 48, “d”, repetida no Decreto 678/1992. Segundo ela, esses artigos não dão à Comissão um direito automático de fazer visitas e inspeções no local. Cada visita depende da concordância expressa do Estado. “In loco” quer dizer no próprio lugar dos fatos.",
+  "pegadinha": "Achar que, com a adesão, a Comissão poderia inspecionar quando quisesse.",
+  "conhecimento": "A declaração interpretativa fixa o sentido que o Estado dá a um dispositivo ao aderir ao tratado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-07",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sentença da Corte Interamericana",
+  "subassunto": "Pedido de interpretação",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada prazo ao seu ato: seis meses, petição; noventa dias, interpretação.",
+  "enunciado": "A sentença da Corte Interamericana de Direitos Humanos é definitiva e inapelável, mas, havendo divergência sobre seu sentido ou alcance, qualquer das partes pode pedir que a Corte a interprete, em até seis meses da notificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 67 diz que a sentença é definitiva e inapelável: não há para quem recorrer. Também permite pedir à própria Corte que esclareça o sentido ou o alcance da decisão. O prazo, porém, é de noventa dias a partir da notificação. Os seis meses do item são o prazo do art. 46, para apresentar petição à Comissão depois da decisão interna definitiva.",
+  "pegadinha": "Trocar o prazo da interpretação da sentença pelo prazo da petição à Comissão.",
+  "conhecimento": "O pedido de interpretação não muda o resultado, só esclarece a sentença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-08",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Cumprimento da sentença da Corte",
+  "subassunto": "Execução da indenização",
+  "dificuldade": 5,
+  "raciocinio": "Identificar que a regra vale para a parte da indenização.",
+  "enunciado": "A parte da sentença da Corte Interamericana que fixa indenização compensatória pode ser executada no Estado condenado pelo processo interno vigente para a execução de sentenças contra o Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os Estados se comprometem a cumprir as decisões da Corte nos casos em que forem partes (art. 68). Para a parte em dinheiro, a Convenção facilita a cobrança: a indenização pode ser executada no próprio Estado condenado, pelo mesmo caminho usado para cobrar uma sentença comum contra ele. A vítima não precisa voltar à Corte para receber.",
+  "pegadinha": "Achar que só a própria Corte poderia executar a indenização.",
+  "conhecimento": "As demais medidas, como mudar leis ou investigar, são cumpridas pelo Estado sob supervisão da Corte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-09",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana, art. 21",
+  "subassunto": "Propriedade privada",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir limitar o uso do bem de tomar o bem.",
+  "enunciado": "A Convenção Americana sobre Direitos Humanos assegura o uso e o gozo dos bens, direito que a lei não pode subordinar ao interesse social, ressalvada a desapropriação, por utilidade pública, mediante indenização justa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 21 garante a toda pessoa o uso e o gozo de seus bens, mas diz, logo em seguida, que a lei pode subordinar esse uso e gozo ao interesse social. O item nega justamente essa parte. A perda da propriedade é outra situação: exige indenização justa, razão de utilidade pública ou de interesse social e respeito às formas da lei.",
+  "pegadinha": "Achar que a desapropriação seria o único limite à propriedade.",
+  "conhecimento": "O mesmo artigo manda a lei reprimir a usura e outras formas de exploração da pessoa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-10",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana, art. 25",
+  "subassunto": "Proteção judicial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as três fontes do direito e a inclusão dos agentes oficiais.",
+  "enunciado": "A Convenção Americana garante recurso simples e rápido, perante juízes ou tribunais, contra atos que violem direitos reconhecidos pela constituição, pela lei ou por ela própria, ainda que a violação tenha sido cometida por agente no exercício de função oficial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 25 trata da proteção judicial. O recurso deve ser simples, rápido e efetivo, e cobre direitos que venham da constituição, da lei ou da própria Convenção. O texto inclui de propósito as violações cometidas por quem age no exercício de funções oficiais, como um policial em serviço. Se fosse diferente, o Estado ficaria fora do alcance da regra.",
+  "pegadinha": "Pensar que o recurso só protege direitos escritos na Convenção.",
+  "conhecimento": "O habeas corpus e o mandado de segurança são exemplos internos desse tipo de recurso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-11",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana, art. 5º",
+  "subassunto": "Separação de presos",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a ressalva em cada uma das regras.",
+  "enunciado": "Na Convenção Americana sobre Direitos Humanos, são regras que não admitem exceção a de que a pena não pode passar da pessoa do delinquente e a de que os processados devem ficar separados dos condenados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º traz as duas regras, mas com forças diferentes. A pena não pode passar da pessoa do delinquente, e aí não há exceção. Já a separação entre processados e condenados vale “salvo em circunstâncias excepcionais”, como diz o próprio texto. Os processados ainda devem ter tratamento adequado à sua condição de pessoas não condenadas.",
+  "pegadinha": "Dar às duas regras a mesma rigidez.",
+  "conhecimento": "Processado é quem ainda responde ao processo; condenado é quem já tem condenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-dh-04-12",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Relatório sem solução do caso",
+  "dificuldade": 5,
+  "raciocinio": "Separar o relatório do art. 49 (com acordo) do relatório do art. 50 (sem acordo).",
+  "enunciado": "Se não se chegar a uma solução no procedimento perante a Comissão Interamericana, esta redigirá relatório com os fatos e suas conclusões e o encaminhará aos Estados interessados, aos quais não é facultado publicá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes de tudo, a Comissão tenta uma solução amistosa. Se não der certo, ela escreve um relatório com os fatos e as conclusões, com ou sem recomendações (art. 50). Esse relatório vai para os Estados interessados, que não podem publicá-lo. A partir da remessa, correm três meses para o caso ser resolvido ou levado à Corte; depois disso, a Comissão decide sobre as conclusões finais e a publicação.",
+  "pegadinha": "Achar que o Estado pode divulgar o relatório quando quiser.",
+  "conhecimento": "Já o relatório da solução amistosa é feito para ser publicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-01",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Princípios da Administração Pública (art. 37 da CF)",
+  "subassunto": "Abrangência da moralidade na administração indireta",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 37, caput, da CF exclui ou atenua a aplicação dos princípios à administração indireta.",
+  "enunciado": "A observância ao princípio constitucional da moralidade alcança os Poderes Executivo, Legislativo e Judiciário de todas as esferas federativas, ressalvadas as entidades da administração indireta, que a ele se vinculam apenas em caráter subsidiário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, caput, da Constituição Federal determina que a administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do ente distrital e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência. As entidades da administração indireta sujeitam-se à moralidade de forma direta e integral, e não subsidiária. Não há ressalva que atenue esse dever.",
+  "pegadinha": "Misturar a abrangência correta dos três Poderes com a falsa ressalva de vínculo apenas subsidiário para a administração indireta.",
+  "conhecimento": "Pelo art. 37, caput, da CF, a moralidade vincula diretamente tanto a administração direta quanto a indireta de qualquer dos Poderes em todas as esferas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-02",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Princípios da Administração Pública (art. 37 da CF)",
+  "subassunto": "Rol de princípios expressos e alcance a todos os Poderes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se os cinco princípios do art. 37, caput, da CF têm força vinculante igual em qualquer dos Poderes.",
+  "enunciado": "O princípio da moralidade vincula, no mesmo patamar da legalidade, da impessoalidade, da publicidade e da eficiência, a administração direta e indireta de qualquer dos Poderes, sendo vedado afastá-lo sob o argumento de autonomia administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, caput, da Constituição Federal coloca legalidade, impessoalidade, moralidade, publicidade e eficiência lado a lado como regras obrigatórias para toda a administração direta e indireta de qualquer dos Poderes da União, dos Estados, do ente distrital e dos Municípios. Nenhum órgão ou entidade pode deixar de cumprir a moralidade alegando autonomia para se organizar. Todos os cinco princípios têm observância obrigatória.",
+  "pegadinha": "Usar termos amplos como “qualquer” e “vedado” em afirmação verdadeira para levar o candidato a desconfiar do enunciado.",
+  "conhecimento": "Os cinco princípios expressos do art. 37, caput, da CF vinculam obrigatoriamente qualquer dos Poderes na administração direta e indireta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-03",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Princípio da moralidade",
+  "subassunto": "Autonomia da moralidade em relação à legalidade formal",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o cumprimento formal da lei basta para afastar a violação à moralidade administrativa.",
+  "enunciado": "Se João, gestor público, pratica ato administrativo em estrita observância às formalidades legais, mas com propósito desonesto contrário ao bem comum, há violação autônoma ao princípio da moralidade, que independe de ilegalidade formal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O princípio da moralidade, previsto no art. 37, caput, da Constituição Federal, vai além da simples obediência à letra da lei. Ele exige que as ações e decisões dos agentes públicos sejam pautadas por honestidade, ética e busca do bem comum. Por isso, um ato formalmente regular ainda pode ferir a moralidade se tiver finalidade desonesta.",
+  "pegadinha": "Fazer parecer que a regularidade formal do ato impede a violação autônoma à moralidade.",
+  "conhecimento": "A moralidade administrativa ultrapassa a legalidade formal e pode ser violada mesmo quando o ato segue o rito previsto em lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-04",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Características da moralidade",
+  "subassunto": "Boa-fé na atuação do agente público",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a quebra da boa-fé depende de vantagem financeira obtida pelo agente.",
+  "enunciado": "Agente público que omite deliberadamente informação essencial para induzir cidadão em erro durante procedimento administrativo não viola a boa-fé exigida pelo princípio da moralidade, desde que não obtenha vantagem financeira pessoal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A boa-fé é uma característica central do princípio da moralidade e exige que o agente público atue com intenções corretas e transparentes, sem tentar enganar ou prejudicar terceiros. Induzir o cidadão em erro de propósito já rompe esse dever ético. A ausência de ganho financeiro pessoal não apaga a ofensa à moralidade.",
+  "pegadinha": "Condicionar a violação da boa-fé à existência de vantagem financeira pessoal para o agente.",
+  "conhecimento": "A boa-fé na administração pública proíbe enganar ou prejudicar terceiros, independentemente de lucro pessoal do servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-05",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Características da moralidade",
+  "subassunto": "Alcance da lealdade e da probidade administrativa",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a probidade administrativa se restringe a chefes e gestores de recursos ou vale para todos os agentes.",
+  "enunciado": "Embora a lealdade aos princípios éticos alcance todos os agentes públicos, a exigência de probidade administrativa, enquanto desdobramento da moralidade, restringe-se aos ocupantes de cargos de chefia e aos gestores de verbas públicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lealdade aos interesses públicos e a probidade administrativa caminham juntas como marcas do princípio da moralidade. Todo servidor deve atuar com integridade no exercício da função pública, lidando ou não diretamente com dinheiro. Restringir a probidade apenas a chefes e gestores de verbas contraria o dever geral imposto a todos os agentes.",
+  "pegadinha": "Acertar o alcance amplo da lealdade na primeira parte e limitar falsamente a probidade apenas a quem gere dinheiro ou chefia.",
+  "conhecimento": "A probidade administrativa e a lealdade aos interesses públicos obrigam todos os servidores públicos, sem restrição de cargo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-06",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Conduta dos servidores públicos",
+  "subassunto": "Zelo pelo interesse público e conflito de interesses",
+  "dificuldade": 5,
+  "raciocinio": "Observar o sentido de “prescinde” e confirmar se favorecer terceiros já configura conflito de interesses.",
+  "enunciado": "A caracterização de conflito de interesses por violação ao zelo pelo interesse público prescinde de benefício patrimonial direto ao servidor, bastando o uso do cargo para assegurar favoritismo indevido a terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O zelo pelo interesse público e o dever de evitar conflitos de interesse proíbem o agente de usar o cargo tanto para obter vantagens próprias quanto para favorecer terceiros. A palavra “prescinde” significa “dispensa”, ou seja, não é necessário que o próprio servidor receba dinheiro ou benefício pessoal. O simples uso da função pública para dar favoritismo a outra pessoa já viola a moralidade.",
+  "pegadinha": "Usar o verbo “prescinde” para testar se o candidato confunde “dispensa” com “exige”, somado ao favoritismo de terceiro sem lucro próprio.",
+  "conhecimento": "Evitar conflitos de interesse exige não usar o cargo para benefício próprio nem para favorecer terceiros, dispensando ganho patrimonial do agente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-07",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Conduta dos servidores públicos",
+  "subassunto": "Transparência, auditabilidade e verificação social",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o controle interno da chefia dispensa a clareza dos atos para auditoria e verificação pela sociedade.",
+  "enunciado": "Desde que a decisão administrativa beneficie o interesse público e seja submetida a controle hierárquico interno, prescinde-se de clareza documental que permita sua auditoria ou verificação pela sociedade, sem ofensa à moralidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A transparência ligada ao princípio da moralidade exige que as ações e decisões dos servidores sejam claras, passíveis de auditoria e abertas à verificação da sociedade. Mesmo quando o ato busca o interesse público e passa por revisão interna, não se dispensa essa clareza. Sem transparência auditável, compromete-se a confiança pública na administração.",
+  "pegadinha": "Apresentar o controle interno e o interesse público como substitutos da clareza para auditoria e controle social.",
+  "conhecimento": "A moralidade exige conduta transparente, com atos claros, auditáveis e verificáveis pela sociedade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-08",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Decisões e atos administrativos",
+  "subassunto": "Justiça, equidade e integridade na escolha administrativa",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a margem permitida pela lei libera o agente para decidir por conveniência particular.",
+  "enunciado": "Ao decidir entre opções igualmente admitidas pela lei, Maria, agente pública, permanece adstrita aos parâmetros de justiça e equidade do princípio da moralidade, sendo vedado pautar sua escolha por conveniência particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A moralidade administrativa exige integridade, justiça e equidade nas decisões, orientadas sempre ao bem comum e nunca a interesses particulares. Mesmo quando a lei oferece mais de um caminho possível, a agente continua vinculada (“adstrita”) a esses valores éticos. Escolher com base em conveniência pessoal viola o princípio.",
+  "pegadinha": "Testar se o candidato acredita que, havendo mais de uma opção legal, o agente fica livre do limite da moralidade.",
+  "conhecimento": "As decisões administrativas devem respeitar justiça, equidade e integridade, sempre em favor do interesse público e nunca de conveniência particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-09",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Aplicação da moralidade em licitações",
+  "subassunto": "Competitividade e vedação ao favoritismo em contratações",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se economia de recursos ou qualidade técnica autorizam direcionar licitação a empresa específica.",
+  "enunciado": "Em procedimento licitatório, o direcionamento de cláusulas para favorecer empresa específica de notória qualidade técnica afasta a ofensa ao princípio da moralidade, desde que a contratação resulte em economia de recursos públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nas compras e contratações do poder público, o princípio da moralidade exige procedimentos transparentes e competitivos, sem beneficiar empresas específicas. Direcionar a licitação configura favoritismo e abre espaço para a corrupção. Nem a boa fama técnica da empresa nem a eventual economia financeira legitimam essa prática.",
+  "pegadinha": "Usar argumentos positivos como qualidade técnica e economia de recursos para tentar justificar o favoritismo em licitação.",
+  "conhecimento": "Licitações e contratações públicas devem ser transparentes e competitivas, vedado o direcionamento para beneficiar empresas específicas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-10",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Exemplos de aplicação da moralidade",
+  "subassunto": "Uso eficiente e responsável dos recursos públicos",
+  "dificuldade": 5,
+  "raciocinio": "Analisar se o desperdício injustificado de verbas fere a moralidade mesmo sem desvio ou apropriação pessoal.",
+  "enunciado": "O desperdício injustificado de verbas por agente público ofende o princípio da moralidade administrativa, ainda que ausentes desvio de recursos em proveito próprio ou apropriação indevida de valores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Utilizar os recursos públicos de forma eficiente e responsável, evitando desperdícios, é uma aplicação direta do princípio da moralidade. A proteção ao dinheiro público não se resume a combater desvios ou enriquecimento ilícito. Gastar mal e desperdiçar verbas sem justificativa também fere o dever ético com a população.",
+  "pegadinha": "Induzir a pensar que o desperdício sem apropriação pessoal viola apenas a eficiência, e não a moralidade.",
+  "conhecimento": "O uso responsável e sem desperdícios dos recursos públicos integra a aplicação prática do princípio da moralidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-11",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Exemplos de aplicação da moralidade",
+  "subassunto": "Igualdade e vedação a privilégios no atendimento ao público",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se dar privilégio no atendimento fere também a moralidade e se independe de prejuízo financeiro.",
+  "enunciado": "A concessão de privilégio informal a conhecido no atendimento ao público ofende não apenas a impessoalidade, mas também o princípio da moralidade administrativa, cujo descumprimento independe de dano material ao patrimônio público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O atendimento ao público pautado pela moralidade exige tratar todos os cidadãos com respeito e igualdade, sem discriminações nem privilégios. Beneficiar um conhecido quebra a igualdade (impessoalidade) e também desrespeita o padrão ético da função pública (moralidade). Essa violação ocorre mesmo quando não há perda financeira para os cofres públicos.",
+  "pegadinha": "Levar o candidato a restringir o favoritismo no atendimento apenas à impessoalidade ou a exigir dano financeiro para caracterizar imoralidade.",
+  "conhecimento": "Tratar cidadãos sem privilégios ou discriminações realiza a moralidade no atendimento ao público, independentemente de dano material.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-01-12",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Consequências da falta de moralidade",
+  "subassunto": "Impacto na confiança pública, na governabilidade e na eficácia dos serviços",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a falta de moralidade afeta apenas a confiança e a governabilidade ou também a eficácia dos serviços públicos.",
+  "enunciado": "Embora a quebra da moralidade administrativa comprometa a confiança da população e a governabilidade, seus efeitos restringem-se à legitimidade política da gestão, não alcançando a eficácia operacional dos serviços públicos prestados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A falta de moralidade não derruba apenas a confiança da sociedade nem dificulta apenas a governabilidade. Ao abrir espaço para a má gestão e a corrupção, ela também provoca a ineficácia e a ineficiência dos serviços públicos, prejudicando diretamente a população. Por isso, a moralidade é essencial para uma gestão mais eficiente e justa.",
+  "pegadinha": "Acertar os efeitos sobre confiança e governabilidade na primeira parte e negar, no fim, o impacto direto sobre a eficácia dos serviços públicos.",
+  "conhecimento": "A ausência de moralidade gera corrupção, perda de confiança na governabilidade e ineficácia dos serviços públicos.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-fisica-01-01",
   "materia": "fisica",
   "aula": "fisica-03",
@@ -2924,6 +3884,1206 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-info-07-01",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Blocos básicos de construção da IoT",
+  "subassunto": "Identificação (RFID) versus sensores em controle de estoque",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que mede grandezas físicas (bloco de sensores) do que individualiza objetos na rede (bloco de identificação).",
+  "enunciado": "Em prateleiras inteligentes empregadas no controle de estoque para reposição automática, os identificadores por radiofrequência e os sensores de peso integram exclusivamente o bloco de sensores da IoT, prescindindo do bloco de identificação para individualizar os itens na rede.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os sensores de peso realmente pertencem ao bloco de sensores, pois detectam e medem uma variação física no ambiente. Já os identificadores por radiofrequência (RFID) integram o bloco de identificação, responsável por reconhecer de forma única cada objeto ou dispositivo na rede. Assim, prateleiras inteligentes combinam os dois blocos, e não apenas o de sensores.",
+  "pegadinha": "Agrupar RFID junto com sensores de peso dentro do bloco de sensores, escondendo que RFID pertence ao bloco de identificação.",
+  "conhecimento": "Na arquitetura de IoT, sensores medem grandezas do ambiente (como peso, luz e movimento), enquanto RFID e endereços IP pertencem ao bloco de identificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-02",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Características fundamentais e riscos da IoT",
+  "subassunto": "Conectividade, heterogeneidade, segurança e falta de padronização",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as três características fundamentais da IoT e a origem do seu risco mais grave.",
+  "enunciado": "Entre as características fundamentais da IoT figuram a segurança, a conectividade e a heterogeneidade, sendo que o risco mais grave dessa tecnologia vincula-se justamente à sua capacidade de conectividade e gerenciamento de objetos físicos em cenários sem padronização entre fabricantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segurança, conectividade e heterogeneidade são características essenciais da IoT, pois a rede conecta aparelhos muito diferentes entre si. Ao mesmo tempo, o maior risco dessa tecnologia nasce da própria capacidade de conectar e gerenciar objetos físicos à distância. Quando falta consenso entre fabricantes sobre padrões técnicos e de proteção, abrem-se brechas para falhas de segurança e ataques cibernéticos.",
+  "pegadinha": "Parecer contraditório que o risco mais grave venha justamente da principal funcionalidade da IoT e citar heterogeneidade como característica fundamental.",
+  "conhecimento": "Segurança, conectividade e heterogeneidade caracterizam a IoT, e a falta de padronização entre fabricantes amplia vulnerabilidades ligadas à conectividade e ao gerenciamento de objetos físicos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-03",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "IoT industrial e computação em nuvem",
+  "subassunto": "Manutenção preditiva e correção remota de parâmetros de máquinas",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a IoT não se limita a coletar dados, permitindo também prever falhas e ajustar máquinas à distância pela nuvem.",
+  "enunciado": "Em ambientes industriais equipados com sensores IoT, a integração com aplicações conectadas à nuvem viabiliza tanto a manutenção preditiva de equipamentos quanto a correção remota de parâmetros de máquinas, prescindindo de ajuste físico local a cada intervenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na indústria, o monitoramento contínuo por sensores permite identificar sinais de desgaste e prever falhas antes que o equipamento pare, o que caracteriza a manutenção preditiva e reduz tempo de inatividade e custos. Além de coletar dados, a IoT integrada a aplicações na nuvem possibilita corrigir parâmetros de máquinas remotamente. Dessa forma, não é preciso ir fisicamente até o equipamento em toda regulagem.",
+  "pegadinha": "Usar “prescindindo” (dispensando) e afirmar que a nuvem altera parâmetros de máquinas à distância, levando quem acha que IoT apenas monitora a marcar errado.",
+  "conhecimento": "A IoT industrial possibilita manutenção preditiva (antecipação de falhas) e correção remota de parâmetros de máquinas por aplicações conectadas à nuvem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-04",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Blocos básicos de construção da IoT",
+  "subassunto": "Inversão entre semântica e computação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o processamento dos dados (computação) da interpretação que dá significado e contexto a eles (semântica).",
+  "enunciado": "Nos blocos básicos de construção da IoT, a semântica corresponde ao processamento dos dados coletados pelos sensores em servidores ou na nuvem, ao passo que a computação encarrega-se de interpretar tais dados para atribuir-lhes significado e contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As funções dos dois blocos estão trocadas. O bloco de computação é responsável por processar os dados coletados pelos sensores para executar tarefas úteis, muitas vezes com apoio da computação em nuvem. Já o bloco de semântica cuida da interpretação desses dados, atribuindo-lhes significado e contexto para que façam sentido na tomada de decisão.",
+  "pegadinha": "Inverter exatamente as definições dos blocos vizinhos de semântica e computação.",
+  "conhecimento": "Nos blocos da IoT, computação realiza o processamento dos dados coletados e semântica realiza a interpretação para conferir-lhes significado e contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-05",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Blocos básicos de construção da IoT",
+  "subassunto": "Identificação (endereços IP e RFID) versus comunicação (Wi-Fi, Bluetooth e 5G)",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que endereços IP e RFID pertencem ao bloco de identificação, e não ao bloco de comunicação.",
+  "enunciado": "Na estrutura em blocos básicos da IoT, o emprego de endereços IP e de tecnologia RFID vincula-se ao bloco de identificação de dispositivos únicos, e não ao bloco de comunicação, que compreende meios de transferência de dados como Wi-Fi, Bluetooth e 5G.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na divisão em blocos da IoT, o bloco de identificação reúne os métodos que distinguem cada dispositivo de maneira única na rede, tendo como exemplos típicos o RFID e os endereços IP. Já o bloco de comunicação trata especificamente da transferência de dados entre os dispositivos e os sistemas de processamento, usando tecnologias como Wi-Fi, Bluetooth ou 5G. Por isso, a separação descrita na frase está correta.",
+  "pegadinha": "Associar endereço IP ao bloco de comunicação por se tratar de um conceito de redes, quando na arquitetura de blocos da IoT ele exemplifica a identificação.",
+  "conhecimento": "Nos blocos básicos da IoT, endereços IP e RFID pertencem à identificação, enquanto Wi-Fi, Bluetooth e 5G pertencem à comunicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-06",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Blocos básicos e componentes da IoT",
+  "subassunto": "Bloco de serviços versus interfaces de usuário e aplicativos",
+  "dificuldade": 5,
+  "raciocinio": "Separar as funcionalidades executadas pelo sistema (serviços) da camada visual com a qual o usuário interage (interfaces e aplicativos).",
+  "enunciado": "No modelo de blocos básicos da IoT, o bloco de serviços corresponde às interfaces gráficas exibidas em aplicativos de computadores e smartphones, distinguindo-se da coleta, da análise de dados e da execução de ações automatizadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O bloco de serviços reúne justamente as funcionalidades entregues pelos dispositivos IoT, o que inclui coleta de dados, análise das informações e ações automatizadas. As interfaces gráficas em smartphones ou computadores fazem parte de outro elemento da arquitetura, chamado de interfaces de usuário e aplicativos, voltado a exibir os dados processados e permitir o controle pelo usuário.",
+  "pegadinha": "Trocar o conceito do bloco de serviços pelo componente de interfaces de usuário e aplicativos.",
+  "conhecimento": "Na IoT, o bloco de serviços engloba coleta de dados, análise e ações automatizadas, não se confundindo com as interfaces gráficas de aplicativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-07",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Conceito e tecnologias viabilizadoras da IoT",
+  "subassunto": "Conectividade indispensável e segurança e privacidade como tecnologias viabilizadoras",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que sem conectividade em rede não há IoT e que segurança e privacidade integram as tecnologias viabilizadoras.",
+  "enunciado": "A constituição de um ambiente de IoT pressupõe sempre alguma tecnologia de conectividade em rede para a troca de dados entre objetos físicos e sistemas, figurando entre as tecnologias que viabilizam a IoT sensores, computação em nuvem, segurança e privacidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem conexão a uma rede para trocar dados com outros dispositivos ou sistemas, um objeto com sensor funciona apenas de modo isolado e não forma um ambiente de IoT. Por isso, alguma tecnologia de conectividade é sempre necessária. Além da conectividade, viabilizam a IoT os sensores, a computação em nuvem e as tecnologias de segurança e privacidade.",
+  "pegadinha": "Empregar a palavra “sempre” em afirmação verdadeira e incluir segurança e privacidade entre as tecnologias viabilizadoras.",
+  "conhecimento": "A conectividade em rede é requisito indispensável da IoT, que é viabilizada por sensores, conectividade, computação em nuvem e tecnologias de segurança e privacidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-08",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Aplicações cotidianas da IoT",
+  "subassunto": "Wearables versus assistentes virtuais e casa inteligente",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os dois exemplos citados realmente pertencem à categoria de dispositivos vestíveis (wearables).",
+  "enunciado": "Na classificação de aplicações cotidianas da IoT, dispositivos vestíveis (wearables) abrangem tanto relógios inteligentes voltados ao registro de sinais corporais e hábitos de sono quanto assistentes virtuais residenciais acionados por voz para controlar fechaduras e termostatos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os wearables são dispositivos que a pessoa veste ou leva junto ao corpo, como relógios inteligentes e rastreadores de atividade física, usados para acompanhar exercícios, sono e sinais corporais. Já os assistentes virtuais acionados por voz para controlar fechaduras, iluminação e termostatos pertencem a outras aplicações de IoT, ligadas a assistentes virtuais e casa inteligente, e não são dispositivos vestíveis.",
+  "pegadinha": "Começar com uma definição correta de wearables e incluir, na segunda metade, assistentes virtuais de casa inteligente dentro da mesma categoria.",
+  "conhecimento": "Wearables são dispositivos vestíveis (como relógios inteligentes e rastreadores de atividade), distintos de assistentes virtuais domésticos e equipamentos de casa inteligente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-09",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Aplicações da IoT e sustentabilidade",
+  "subassunto": "Gestão de energia e redes elétricas digitais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o alcance da IoT na gestão de energia: transporte de eletricidade, equilíbrio entre oferta e demanda e integração de renováveis.",
+  "enunciado": "Na gestão de energia baseada em IoT, redes elétricas digitais vão além da leitura do consumo local, atuando no monitoramento e gerenciamento do transporte de eletricidade para equilibrar oferta e demanda, elevar a eficiência energética e integrar fontes renováveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na gestão de energia, a IoT não serve apenas para medir quanto uma casa consome. Redes elétricas digitais utilizam dispositivos conectados para monitorar e gerenciar o transporte de eletricidade, equilibrar a oferta e a demanda em tempo real e integrar fontes renováveis. Esse controle melhora a eficiência energética e reforça o papel da IoT na sustentabilidade.",
+  "pegadinha": "Fazer parecer exagero técnico atribuir à IoT o gerenciamento do transporte de eletricidade e a integração de fontes renováveis.",
+  "conhecimento": "Na gestão de energia com IoT, redes elétricas digitais monitoram e gerenciam o transporte de eletricidade, equilibram oferta e demanda e integram fontes renováveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-10",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Aplicações cotidianas da IoT",
+  "subassunto": "Agricultura inteligente versus transporte inteligente (manutenção veicular)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o transporte inteligente com IoT inclui ou exclui dados sobre a manutenção do próprio veículo.",
+  "enunciado": "Enquanto a agricultura inteligente emprega sensores de solo e clima para gerir recursos hídricos e otimizar colheitas, o transporte inteligente com IoT volta-se a dados externos de tráfego e condições da via, sem abranger informações de manutenção veicular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parte sobre agricultura inteligente está correta, pois sensores no campo monitoram solo, clima e saúde das plantações para usar melhor a água e aumentar o rendimento. O erro está no trecho final sobre transporte inteligente. Sistemas de IoT em veículos fornecem dados em tempo real não só sobre tráfego e condições da estrada, mas também sobre a manutenção do próprio veículo.",
+  "pegadinha": "Acertar a definição de agricultura inteligente e restringir o transporte inteligente apenas a fatores externos da via, excluindo a manutenção do veículo.",
+  "conhecimento": "O transporte inteligente com IoT fornece informações em tempo real sobre tráfego, condições da estrada e manutenção do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-11",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Componentes da IoT",
+  "subassunto": "Processamento em servidores ou nuvem e interfaces de controle e monitoramento",
+  "dificuldade": 5,
+  "raciocinio": "Verificar onde os dados podem ser processados e se os aplicativos permitem apenas visualizar ou também controlar dispositivos.",
+  "enunciado": "Entre os componentes da IoT, o processamento dos dados coletados por sensores pode ocorrer em servidores ou na nuvem, cabendo às interfaces gráficas em aplicativos de computadores ou smartphones viabilizar tanto o monitoramento quanto o controle dos dispositivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois de coletados pelos sensores e enviados pela rede, os dados precisam ser processados para gerar utilidade, o que normalmente acontece em servidores ou na nuvem, permitindo armazenamento e acesso remoto. Na etapa seguinte, os resultados aparecem em interfaces gráficas de aplicativos em celulares ou computadores. Essas interfaces permitem ao usuário acompanhar o funcionamento e controlar os dispositivos conectados.",
+  "pegadinha": "Induzir dúvida sobre o processamento poder ocorrer em servidores além da nuvem e sobre os aplicativos permitirem controle, não só visualização.",
+  "conhecimento": "Nos componentes da IoT, o processamento ocorre em servidores ou na nuvem e as interfaces de usuário em aplicativos permitem monitoramento e controle dos dispositivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-07-12",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Benefícios empresariais e características da IoT",
+  "subassunto": "Eficiência operacional, decisão por dados e heterogeneidade versus homogeneidade",
+  "dificuldade": 5,
+  "raciocinio": "Observar a troca sutil de heterogeneidade por homogeneidade ao final de uma lista correta de benefícios empresariais.",
+  "enunciado": "A adoção empresarial da IoT impulsiona a eficiência operacional, a tomada de decisão acionada por dados e a personalização da experiência do cliente, exigindo, como pressuposto técnico indispensável, a homogeneidade dos dispositivos e dos protocolos integrados à rede.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os benefícios empresariais citados são reais: a IoT aumenta a eficiência operacional, apoia decisões baseadas em dados, reduz custos e melhora a experiência do cliente com serviços personalizados. Contudo, a tecnologia não exige homogeneidade entre os aparelhos conectados. Pelo contrário, uma das características fundamentais da IoT é a heterogeneidade, pois ela conecta objetos, sistemas e tecnologias bastante diversos entre si.",
+  "pegadinha": "Apresentar benefícios corretos e trocar “heterogeneidade” por “homogeneidade” como suposto requisito técnico da rede.",
+  "conhecimento": "A IoT promove eficiência operacional, decisões baseadas em dados e melhor experiência do cliente em um ecossistema marcado pela heterogeneidade, não pela homogeneidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-01",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Noções de Big Data",
+  "subassunto": "Limpeza, integração, transformação e estruturação prévia dos dados",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a complexidade das fontes exige tratamento prévio e conversão habitual de dados não estruturados em estruturados antes da análise.",
+  "enunciado": "Antes da análise em projetos de Big Data, a complexidade de fontes internas e externas demanda limpeza, integração e transformação prévias, sendo comum converter registros não estruturados em estruturados para facilitar o gerenciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em Big Data, os dados chegam de muitas fontes diferentes, internas e externas, o que os torna complexos e heterogêneos. Antes de analisá-los, costuma ser necessário limpar inconsistências, integrar as bases e transformar os registros. Nesse processo, converter dados não estruturados em estruturados é prática habitual justamente para facilitar o gerenciamento e a análise.",
+  "pegadinha": "Supor que projetos de Big Data dispensam limpeza prévia ou nunca convertem dados não estruturados em estruturados.",
+  "conhecimento": "A complexidade das fontes internas e externas em Big Data exige limpeza, integração e transformação prévias, frequentemente convertendo dados não estruturados em estruturados para análise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-02",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Tipos de dados",
+  "subassunto": "Classificação de dados estruturados, semiestruturados e não estruturados",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir dados estruturados (esquema rígido predefinido) de semiestruturados (blocos semânticos como XML/JSON com atributos opcionais).",
+  "enunciado": "Registros de ocorrências em arquivos JSON com atributos opcionais e tipos variados classificam-se como dados estruturados, por adotarem blocos semânticos, enquanto arquivos de áudio e vídeo enquadram-se como dados não estruturados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Arquivos em formatos como JSON e XML, organizados em blocos semânticos mas com atributos opcionais ou tipos variados, pertencem à categoria de dados semiestruturados, e não estruturados. Dados estruturados exigem esquema rigidamente predefinido, como ocorre em bancos de dados relacionais e tabelas de formulários. A parte final da afirmação está adequada, pois arquivos de áudio e vídeo não possuem estrutura definida e são dados não estruturados.",
+  "pegadinha": "Usar a presença de blocos semânticos e a parte final verdadeira sobre áudio e vídeo para disfarçar a classificação errada de JSON como dado estruturado.",
+  "conhecimento": "Dados semiestruturados (como JSON, XML, arquivos de configuração e páginas web) usam blocos semânticos com atributos opcionais ou tipos variados, sem esquema rígido predefinido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-03",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Os 5 Vs do Big Data",
+  "subassunto": "Distinção entre as dimensões de volume e velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é quantidade massiva/armazenamento escalável (volume) do que é encurtamento do ciclo de vida e resposta rápida (velocidade).",
+  "enunciado": "No contexto dos cinco Vs do Big Data, a exigência de armazenamento escalável para massas gigantescas de registros relaciona-se à dimensão de volume, à qual também se vincula a necessidade de consumir e processar dados de ciclo de vida cada vez menor em tempo hábil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A necessidade de sistemas de armazenamento escaláveis para guardar quantidades massivas de registros realmente define a dimensão de volume. Contudo, o encurtamento do ciclo de vida dos dados e a exigência de consumi-los e processá-los rapidamente para responder no tempo necessário caracterizam a dimensão de velocidade, e não a de volume. Cada um desses Vs trata de um desafio distinto na gestão do Big Data.",
+  "pegadinha": "Atribuir à dimensão de volume o desafio de processar rapidamente dados com ciclo de vida cada vez menor, que na verdade pertence à velocidade.",
+  "conhecimento": "Nos 5 Vs do Big Data, volume refere-se à quantidade massiva e ao armazenamento escalável, enquanto velocidade trata do ciclo de vida reduzido do dado e do processamento tempestivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-04",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Os 5 Vs do Big Data",
+  "subassunto": "Distinção entre variedade, veracidade e valor",
+  "dificuldade": 5,
+  "raciocinio": "Checar qual V corresponde à filtragem de dados incorretos para garantir registros confiáveis (veracidade) versus geração de benefício real (valor).",
+  "enunciado": "Ao integrar vídeos, textos e sinais de sensores de tráfego, uma equipe enfrenta o desafio da variedade; já a filtragem de registros inconsistentes ou incorretos, visando assegurar dados válidos ao contexto institucional, corresponde à dimensão de valor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reunir formatos distintos provenientes de várias fontes, como vídeos, textos e dados de sensores, corresponde mesmo à dimensão de variedade. Entretanto, separar registros confiáveis e válidos de dados incorretos diz respeito à dimensão de veracidade, e não à de valor. A dimensão de valor refere-se à capacidade de transformar os dados tratados em benefícios concretos para a organização.",
+  "pegadinha": "Trocar veracidade por valor no final do item, explorando a ideia intuitiva de que dados válidos teriam valor para a instituição.",
+  "conhecimento": "Variedade diz respeito à multiplicidade de fontes e formatos; veracidade trata da confiabilidade e validade dos dados; valor refere-se ao ganho efetivo gerado para a organização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-05",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Big Data Analytics e armazenamento",
+  "subassunto": "Tratamento conjunto de dados estruturados e não estruturados para geração de valor",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que Big Data Analytics abrange tanto dados estruturados quanto não estruturados, apoiado por bancos de Big Data voltados à ingestão rápida e geração de valor.",
+  "enunciado": "Soluções de Big Data Analytics não se restringem a registros não estruturados, abrangendo também dados estruturados, os quais podem ser ingeridos, preparados e armazenados rapidamente por bancos de Big Data em formato apto à geração de valor institucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Softwares de Big Data Analytics lidam tanto com dados estruturados quanto com dados não estruturados para convertê-los em informações úteis à organização. Para viabilizar esse trabalho, bancos de dados voltados ao Big Data são projetados para ingerir, preparar e armazenar com rapidez grandes volumes de dados variados em formatos utilizáveis pelas ferramentas analíticas, agregando valor às decisões.",
+  "pegadinha": "Acreditar que ferramentas de Big Data Analytics trabalham exclusivamente com dados não estruturados.",
+  "conhecimento": "Big Data Analytics trata dados estruturados e não estruturados, utilizando bancos de Big Data que ingerem, preparam e armazenam rapidamente dados diversos para gerar informações úteis e valor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-06",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Bancos de dados NoSQL",
+  "subassunto": "Natureza não relacional e adequação a dados não estruturados",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que NoSQL designa tecnologias não relacionais voltadas a aplicações analíticas diante da predominância de dados não estruturados.",
+  "enunciado": "O conceito de NoSQL abrange um conjunto de tecnologias de natureza não relacional cujo uso em aplicações analíticas de Big Data independe da rigidez de esquemas tabulares, atendendo ao predomínio de dados não estruturados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "NoSQL não se refere a um único programa, mas a um conjunto de tecnologias de bancos de dados que têm em comum a natureza não relacional. Como a maior parte dos dados em Big Data é não estruturada, os bancos relacionais tradicionais, baseados em tabelas rígidas, tornam-se inviáveis para esse cenário. Por isso, soluções NoSQL são adotadas em aplicações analíticas que exigem flexibilidade diante de dados heterogêneos.",
+  "pegadinha": "Confundir NoSQL com um software único ou imaginar que bancos não relacionais não atendem aplicações analíticas.",
+  "conhecimento": "NoSQL engloba tecnologias de natureza não relacional usadas em aplicações analíticas de Big Data para armazenar e processar o grande predomínio de dados não estruturados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-07",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Hadoop",
+  "subassunto": "Código aberto, paralelismo e uso de clusters de hardware comum",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o Hadoop exige hardware proprietário especializado ou se funciona justamente em clusters de hardwares comuns.",
+  "enunciado": "O Hadoop é uma estrutura de software de código aberto destinada ao armazenamento massivo de qualquer tipo de dado e à execução paralela de tarefas, mas exige, para alcançar alto poder de processamento, clusters compostos por hardwares proprietários especializados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Hadoop realmente é um framework de código aberto que oferece armazenamento massivo para qualquer tipo de dado, grande capacidade de processamento e execução paralela de tarefas. O erro está na exigência de hardware: ele foi projetado justamente para operar em clusters de hardwares comuns, dispensando servidores proprietários altamente especializados.",
+  "pegadinha": "Iniciar com três características verdadeiras do Hadoop e inserir no final a falsa exigência de hardware proprietário especializado.",
+  "conhecimento": "Hadoop é uma estrutura open-source que fornece armazenamento massivo para qualquer tipo de dado, alto poder de processamento e paralelismo em clusters de hardwares comuns.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-08",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "MapReduce",
+  "subassunto": "Processamento distribuído e papéis das etapas map e reduce",
+  "dificuldade": 5,
+  "raciocinio": "Checar qual função faz a transformação (map) e qual faz a agregação (reduce) no modelo distribuído MapReduce.",
+  "enunciado": "O MapReduce é um modelo de programação distribuída para grandes volumes de dados em clusters que simplifica o paralelismo ao dividir o processamento em duas etapas, atribuindo à função map a agregação dos registros e à função reduce a etapa de transformação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O MapReduce de fato é um modelo distribuído voltado ao processamento paralelo de grandes volumes de dados em clusters de computadores. Contudo, os papéis das duas etapas foram invertidos na afirmação: a função map executa a etapa de transformação dos dados, enquanto a função reduce realiza a etapa de agregação dos resultados.",
+  "pegadinha": "Inverter no final do enunciado as funções das duas fases do MapReduce (trocar transformação por agregação).",
+  "conhecimento": "MapReduce é um modelo de programação e framework distribuído para clusters que divide o processamento paralelo em transformação (map) e agregação (reduce).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-09",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Data Lake e Data Warehouse",
+  "subassunto": "Armazenamento bruto em formato nativo sem processamento prévio",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o sentido de prescinde (dispensa) e lembrar que o data lake guarda dados brutos sem processamento prévio, inclusive estruturados e não estruturados.",
+  "enunciado": "Diferentemente do data warehouse, que organiza dados estruturados para análises específicas, o data lake prescinde de processamento prévio e armazena em repositório centralizado dados brutos em formato nativo, abrangendo tanto registros estruturados quanto arquivos não estruturados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Enquanto o data warehouse recebe dados já estruturados e organizados para análises determinadas, o data lake dispensa (prescinde de) processamento prévio. Ele funciona como um repositório centralizado que guarda grandes volumes de dados brutos exatamente no formato nativo em que chegam. Esse repositório aceita formatos variados, reunindo tanto registros estruturados quanto arquivos não estruturados.",
+  "pegadinha": "Confundir prescinde com precisa ou achar que o data lake armazena apenas dados não estruturados.",
+  "conhecimento": "Data lakes são repositórios centralizados que armazenam dados brutos em formato nativo, sem processamento prévio, abarcando formatos estruturados e não estruturados, diferentemente dos data warehouses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-10",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Insight Data e Right Data",
+  "subassunto": "Distinção entre ações mensuráveis específicas e dados norteadores",
+  "dificuldade": 5,
+  "raciocinio": "Relacionar insight data a eventos específicos de ações mensuráveis e right data às informações que efetivamente norteiam as decisões.",
+  "enunciado": "O registro do momento em que um usuário inicia um requerimento eletrônico e o abandona antes do envio exemplifica o conceito de insight data, enquanto as informações selecionadas como efetivamente norteadoras das decisões institucionais correspondem ao right data.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Insight data corresponde a eventos ou momentos específicos de ações do usuário que podem ser medidos e analisados, como a desistência no meio de um formulário eletrônico. Já o conceito de right data refere-se ao conjunto de informações realmente relevantes e capazes de nortear as decisões da organização, evitando dispersão em dados pouco úteis.",
+  "pegadinha": "Trocar os conceitos de insight data e right data por serem termos em inglês pouco intuitivos para quem não os revisou.",
+  "conhecimento": "Insight data trata de momentos específicos de ações mensuráveis e analisáveis; right data designa as informações mais norteadoras para o negócio ou organização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-11",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Análises no Big Data",
+  "subassunto": "Diferença entre análise descritiva e análise diagnóstica",
+  "dificuldade": 5,
+  "raciocinio": "Separar a sumarização de dados existentes (descritiva) da investigação das causas de eventos passados (diagnóstica).",
+  "enunciado": "Em um levantamento sobre sinistros do semestre anterior, sumarizar os dados existentes por medidas estatísticas configura análise descritiva, classificação que também abrange a investigação das causas do aumento de ocorrências em certo trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Resumir e descrever dados já existentes por meio de medidas estatísticas caracteriza, de fato, a análise descritiva. No entanto, buscar os motivos que levaram ao aumento de ocorrências em determinado trecho refere-se à análise diagnóstica, cuja finalidade é identificar as causas de eventos passados. Embora ambas examinem dados pretéritos, cada uma responde a uma pergunta distinta.",
+  "pegadinha": "Agrupar duas análises voltadas ao passado sob o rótulo de análise descritiva, omitindo que a busca de causas pertence à análise diagnóstica.",
+  "conhecimento": "Análise descritiva sumariza e descreve dados existentes; análise diagnóstica identifica as causas de eventos passados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-08-12",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Análises no Big Data",
+  "subassunto": "Diferença entre análise preditiva e análise prescritiva",
+  "dificuldade": 5,
+  "raciocinio": "Associar projeção futura a partir de padrões históricos à análise preditiva e recomendação de ações específicas de otimização à análise prescritiva.",
+  "enunciado": "Estimar a incidência de sinistros no próximo trimestre a partir de padrões históricos caracteriza análise preditiva, ao passo que recomendar a realocação específica de equipes em pontos críticos para otimizar os resultados operacionais configura análise prescritiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A análise preditiva utiliza padrões observados nos dados históricos para projetar o que tende a acontecer no futuro, como a estimativa de sinistros no trimestre seguinte. Já a análise prescritiva avança um passo além e sugere ações concretas a adotar para melhorar resultados ou otimizar processos, como indicar onde reposicionar as equipes.",
+  "pegadinha": "Confundir os termos parecidos preditiva e prescritiva ou supor que a análise preditiva já sugere a ação operacional a tomar.",
+  "conhecimento": "Análise preditiva prevê eventos futuros com base em padrões históricos; análise prescritiva sugere ações específicas para otimizar processos ou melhorar resultados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-01",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Segurança da informação e política de segurança",
+  "subassunto": "Abrangência fora do meio digital e atualização da política",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segurança da informação depende de suporte eletrônico e se a política precisa ser atualizada para conformidade.",
+  "enunciado": "A segurança da informação prescinde de suporte exclusivamente eletrônico para ser aplicável, alcançando registros físicos e condutas humanas, ao passo que a política de segurança demanda revisão periódica para manter a conformidade regulatória do órgão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A segurança da informação não se limita a computadores nem a arquivos digitais, pois protege qualquer dado valioso, inclusive documentos em papel e rotinas de trabalho das pessoas. Já a política de segurança reúne as regras e responsabilidades da instituição para proteger esses ativos. Como as ameaças e as normas mudam com o tempo, essa política precisa ser atualizada periodicamente para manter o órgão em conformidade com leis e regulamentos.",
+  "pegadinha": "Usar o verbo prescinde junto à ideia de meio eletrônico para induzir o candidato a pensar que o termo exige ambiente digital.",
+  "conhecimento": "A segurança da informação abrange suportes eletrônicos, físicos e humanos, e a política de segurança exige revisão periódica e aderência regulatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-02",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Informações públicas e ameaças",
+  "subassunto": "Distinção entre ameaça e violação consumada",
+  "dificuldade": 5,
+  "raciocinio": "Checar se relatórios governamentais são informações públicas e se ameaça exige acesso indevido já consumado.",
+  "enunciado": "Relatórios governamentais e decisões judiciais classificam-se como informações públicas e prescindem de permissão especial para consulta, enquanto a ameaça caracteriza-se apenas quando se consuma o acesso indevido que resulta em destruição ou revelação dos dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Relatórios governamentais e decisões judiciais são realmente exemplos de informações públicas, acessíveis sem permissão especial. Porém, o erro está no conceito de ameaça, que representa uma possível violação de informações ou recursos, e não um incidente já consumado. Quando o acesso por pessoa não autorizada acontece de fato, ocorre uma violação, e não apenas uma ameaça.",
+  "pegadinha": "Misturar uma classificação verdadeira de informação pública com a troca do conceito de ameaça pelo de violação efetiva no fim da frase.",
+  "conhecimento": "Ameaça é a potencial violação de dados ou recursos (destruição, furto, modificação, revelação ou interrupção), enquanto violação é o acesso não autorizado efetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-03",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Hackers e crackers",
+  "subassunto": "Classificação gray hat em contraste com white hat e cracker",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o hacker gray hat atua sempre com autorização prévia ou se pode agir sem autorização.",
+  "enunciado": "Diferentemente do cracker, que atua com intuito malicioso na invasão de redes e na quebra de proteções de programas, o hacker classificado como gray hat realiza testes de vulnerabilidade sempre mediante autorização prévia do titular do sistema, sem finalidade criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cracker atua de maneira ilegal e maliciosa, invadindo sistemas, roubando dados ou quebrando travas de programas. Já o hacker gray hat ocupa uma posição intermediária: ele pode agir sem autorização prévia do dono do sistema, embora sem má intenção. Quem trabalha de forma ética e sempre com autorização expressa é o white hat.",
+  "pegadinha": "Descrever corretamente o cracker e atribuir ao gray hat a exigência de autorização prévia que caracteriza o white hat.",
+  "conhecimento": "White hat age com ética e autorização, black hat invade com fins maliciosos e gray hat pode explorar falhas sem autorização, mas sem intenção maliciosa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-04",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Criptografia simétrica e assimétrica",
+  "subassunto": "Sigilo da chave privada, algoritmos RSA, AES e 3DES e troca de chaves",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar qual chave precisa de segredo na assimétrica, a classificação dos algoritmos e a dificuldade de distribuição na simétrica.",
+  "enunciado": "Na criptografia assimétrica, como no algoritmo RSA, somente a chave privada demanda sigilo, ao passo que na simétrica, exemplificada por AES e 3DES, a distribuição segura da chave única entre múltiplos usuários constitui um dos principais desafios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na criptografia assimétrica, o par de chaves tem uma chave pública, que pode ser divulgada livremente, e uma chave privada, a única que precisa ficar em segredo, sendo o RSA seu algoritmo mais conhecido. Já na criptografia simétrica, algoritmos como AES, DES e 3DES usam a mesma chave secreta para cifrar e decifrar. Por isso, fazer essa chave única chegar com segurança a todos os participantes sem interceptação é um dos maiores obstáculos do modelo simétrico.",
+  "pegadinha": "Empregar a palavra somente em afirmação verdadeira para levar quem desconfia de termos restritivos a marcar como incorreta.",
+  "conhecimento": "Na criptografia assimétrica (RSA) apenas a chave privada é secreta; na simétrica (DES, 3DES, AES, RC4) a chave única dificulta a troca segura entre vários usuários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-05",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Protocolos SSL e TLS",
+  "subassunto": "Propriedades de segurança fornecidas no HTTPS",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se SSL e TLS fornecem apenas confidencialidade ou também integridade e autenticação.",
+  "enunciado": "Os protocolos SSL e TLS, associados ao componente seguro do HTTPS, empregam criptografia na comunicação entre cliente e servidor para assegurar a confidencialidade dos dados trafegados, mas são incapazes de prover integridade ou autenticação nessa troca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os protocolos SSL e TLS protegem a comunicação entre cliente e servidor e correspondem à letra S do HTTPS. Por meio da criptografia, eles fornecem tanto confidencialidade quanto integridade aos dados transmitidos, evitando leitura indevida e alterações no caminho. Além disso, esses protocolos também podem ser utilizados para prover autenticação entre as partes.",
+  "pegadinha": "Reduzir a atuação de SSL e TLS apenas à confidencialidade, negando a proteção de integridade e a capacidade de autenticação.",
+  "conhecimento": "SSL e TLS utilizam criptografia para prover confidencialidade e integridade nas comunicações cliente-servidor, podendo também assegurar autenticação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-06",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Tipos de vírus",
+  "subassunto": "Vírus time bomb e vírus de multipartição",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o gatilho do vírus time bomb e os alvos de infecção do vírus de multipartição.",
+  "enunciado": "Ao contrário do vírus do tipo time bomb, que aguarda uma data ou condição específica para deflagrar sua rotina maliciosa, o vírus de multipartição compromete simultaneamente o MBR e as partições do disco rígido, permitindo acionamento em momentos variados do carregamento do sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vírus do tipo time bomb fica adormecido no equipamento até que chegue uma data ou aconteça um evento pré-programado, quando então executa suas ações danosas. Já o vírus de multipartição infecta tanto o setor de inicialização principal do disco, chamado MBR, quanto as partições do disco rígido. Por atingir essas duas áreas, ele consegue ser ativado em diferentes etapas durante a inicialização do sistema.",
+  "pegadinha": "Juntar dois tipos menos lembrados de vírus para testar se o candidato confunde vírus de multipartição com vírus de boot simples ou polimórfico.",
+  "conhecimento": "Vírus time bomb ativa-se em data ou evento predefinido, enquanto o vírus de multipartição infecta o MBR e as partições do disco rígido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-07",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus de segunda geração",
+  "subassunto": "Detecção heurística e falso positivo versus falso negativo",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se classificar um arquivo legítimo como malware é falso positivo ou falso negativo.",
+  "enunciado": "Em uma varredura corporativa, um antivírus de segunda geração empregou análise heurística, apta a identificar ameaças desconhecidas sem assinatura prévia, e bloqueou um arquivo legítimo como se fosse malware, ocorrência tecnicamente classificada como falso negativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os antivírus de segunda geração usam heurística e análise comportamental para flagrar ameaças novas mesmo sem assinatura conhecida no banco de dados. Contudo, essa técnica não é imune a erros de classificação. Quando um arquivo limpo e legítimo é apontado por engano como vírus, ocorre um falso positivo; o falso negativo acontece no caso oposto, quando uma ameaça real passa sem ser detectada.",
+  "pegadinha": "Descrever exatamente o funcionamento da heurística de segunda geração e inverter falso positivo com falso negativo na conclusão.",
+  "conhecimento": "Falso positivo é classificar um arquivo legítimo como ameaça; falso negativo é deixar uma ameaça real passar despercebida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-08",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Spyware",
+  "subassunto": "Screenlogger, ausência de autopropagação e uso legítimo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a função do screenlogger, se o spyware se autopropaga e se admite uso legítimo com consentimento.",
+  "enunciado": "O screenlogger é uma modalidade de spyware que captura imagens da tela em intervalos ou eventos definidos, sendo que o spyware, diferentemente do worm, não se autopropaga pela rede e admite uso legítimo quando instalado com o consentimento do proprietário do equipamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O screenlogger é uma variação de spyware especializada em tirar capturas de tela em momentos ou eventos específicos para registrar o que o usuário visualiza. Diferentemente dos worms, o spyware não cria cópias automáticas para se espalhar por outros computadores da rede, permanecendo na máquina onde foi instalado. Embora seja conhecido pelo uso malicioso, também pode ter uso legítimo quando instalado pelo próprio dono do equipamento ou com sua autorização.",
+  "pegadinha": "Mencionar o uso legítimo do spyware, regra pouco intuitiva que leva muitos candidatos a julgar a afirmação como incorreta.",
+  "conhecimento": "Screenlogger captura telas, o spyware não se autopropaga pela rede e pode ser empregado legitimamente mediante consentimento do titular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-09",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataque de força bruta",
+  "subassunto": "Teste exaustivo de combinações versus uso de senhas vazadas",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o método exaustivo da força bruta da reutilização de senhas já vazadas na Internet.",
+  "enunciado": "A limitação do número de tentativas de autenticação falhadas e a aplicação de atrasos progressivos mitigam ataques de força bruta, os quais consistem especificamente na coleta de senhas já vazadas na Internet para testá-las até localizar nomes de usuários correspondentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Limitar tentativas de acesso e impor atrasos progressivos após falhas de senha são medidas eficazes para conter ataques de força bruta. O erro está na definição do ataque, pois a força bruta consiste na tentativa sistemática e exaustiva de todas as combinações possíveis de chaves ou senhas até acertar a correta. Coletar senhas já expostas na Internet para buscar contas correspondentes não caracteriza o método exaustivo típico da força bruta.",
+  "pegadinha": "Apresentar medidas reais de prevenção no início e trocar a definição de força bruta pelo reaproveitamento de senhas vazadas no fim.",
+  "conhecimento": "Força bruta testa sistematicamente todas as combinações possíveis de senhas ou chaves, sendo mitigada por bloqueio de tentativas, atraso progressivo e duplo fator.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-10",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Adware",
+  "subassunto": "Publicidade direcionada e emprego legítimo em programas gratuitos",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o adware pode analisar páginas acessadas para direcionar anúncios e se possui uso legítimo previsto em licença.",
+  "enunciado": "Apesar de costumeiramente vincular-se à exibição abusiva de anúncios baseados no histórico de páginas acessadas, o adware admite emprego legítimo em programas gratuitos quando ofertado de modo facultativo e discriminado nos termos de licenciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O adware costuma exibir anúncios indesejados e pode analisar os sites visitados pelo usuário para direcionar propagandas relacionadas ao seu interesse. Ainda assim, desenvolvedoras de programas gratuitos ou livres também utilizam adwares de maneira legítima como forma de financiar o software. Para que esse uso seja legítimo, a instalação deve ser opcional e estar claramente informada no contrato de licença apresentado ao usuário.",
+  "pegadinha": "Contrariar o senso comum de que todo adware é sempre malicioso e ilegal, testando a exceção do uso legítimo com consentimento em licença.",
+  "conhecimento": "Adware exibe anúncios direcionados conforme a navegação, podendo ser legítimo em softwares gratuitos quando opcional e previsto na licença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-11",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Restauração em rotina de backup normal e incremental",
+  "dificuldade": 5,
+  "raciocinio": "Rastrear o atributo de arquivo nos incrementais de terça e quarta para ver se a cópia de quarta contém as alterações de terça.",
+  "enunciado": "Num servidor com backup normal às segundas e backups incrementais às terças e quartas, havendo falha total do disco na quinta antes da cópia do dia, a restauração integral dos dados exige apenas o backup normal de segunda e o último incremental de quarta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No backup incremental, cada cópia salva apenas o que foi criado ou alterado desde o último backup normal ou incremental e limpa o atributo do arquivo. Assim, o incremental de terça grava as mudanças de terça e desmarca esses arquivos, de modo que o incremental de quarta guarda somente as novidades de quarta. Para restaurar tudo na quinta, são necessários o backup normal de segunda e todos os incrementais seguintes, ou seja, terça e quarta; bastar o último conjunto só vale no backup diferencial.",
+  "pegadinha": "Aplicar ao backup incremental a regra de restauração rápida do backup diferencial, levando a perder os arquivos alterados na terça-feira.",
+  "conhecimento": "A restauração de backups incrementais exige o último backup normal mais todos os incrementais subsequentes em ordem, pois cada incremental altera o atributo do arquivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-12",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Formas e tipos de backup",
+  "subassunto": "Backup a frio, backup a quente e backup de cópia",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a exigência de sistema off-line no backup a frio, em execução no quente e a manutenção do atributo no backup de cópia.",
+  "enunciado": "Enquanto o backup a frio exige que o sistema permaneça off-line e sem acesso de usuários durante a operação, o backup a quente ocorre com o sistema em execução, e o tipo cópia grava todos os arquivos selecionados sem alterar o atributo de backup.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O backup a frio exige que o sistema fique desligado ou fora do ar, sem intervenção de usuários, enquanto as cópias são gravadas. Já o backup a quente permite que o sistema continue funcionando normalmente durante o procedimento. Quanto ao tipo cópia, ele se parece com o normal por copiar todos os arquivos selecionados, mas se diferencia por não alterar o atributo que marca os arquivos como copiados.",
+  "pegadinha": "Reunir as duas formas de execução com o detalhe técnico do backup de cópia, que muitos confundem com o backup normal quanto à marcação do atributo.",
+  "conhecimento": "Backup a frio requer sistema off-line, backup a quente ocorre com o sistema ativo e o backup de cópia salva todos os arquivos selecionados sem alterar o atributo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-01",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Segurança da informação",
+  "subassunto": "Segurança da informação × segurança informática",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segurança da informação vale além do meio eletrônico e se a segurança informática inclui os sistemas em si.",
+  "enunciado": "A abrangência da segurança da informação prescinde do suporte computacional ou eletrônico dos dados, ao passo que a segurança informática compreende, além da proteção das informações, a proteção operacional dos próprios sistemas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A segurança da informação protege os dados em qualquer suporte, inclusive documentos físicos e processos humanos, e não apenas em meios eletrônicos. Já a segurança informática, também chamada de segurança de computadores, foca na proteção tanto das informações digitais quanto dos próprios sistemas e equipamentos que as processam. Por isso, a afirmação descreve corretamente o alcance de cada conceito.",
+  "pegadinha": "O termo “prescinde” leva quem não domina o conceito a achar que segurança da informação depende obrigatoriamente de computadores.",
+  "conhecimento": "Segurança da informação alcança dados em qualquer meio; segurança informática protege os dados e também os próprios sistemas computacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-02",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Política de segurança e ameaças",
+  "subassunto": "Ameaça × violação e atualização da política",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se ameaça exige invasão consumada e se a interrupção do serviço está fora dos tipos de ameaça.",
+  "enunciado": "No âmbito da política de segurança da informação, que reúne diretrizes sujeitas a atualização contínua e conformidade regulatória, o conceito de ameaça restringe-se à invasão efetivamente consumada por pessoa não autorizada, excluindo a interrupção do serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Uma política de segurança realmente precisa ser atualizada ao longo do tempo e atender às leis e regulamentos aplicáveis. Porém, ameaça é toda possível violação de informações e recursos, e não apenas uma invasão já consumada, que caracteriza a violação efetiva. Além disso, a interrupção da informação está entre os principais tipos de ameaça, ao lado de destruição, furto, modificação e revelação.",
+  "pegadinha": "A primeira parte sobre política de segurança está impecável, mas o fim confunde ameaça (potencial) com violação consumada e exclui a interrupção.",
+  "conhecimento": "Ameaça é a possibilidade de violação da segurança e inclui destruição, furto, modificação, revelação e interrupção da informação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-03",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Hacker e cracker",
+  "subassunto": "Classificações de hackers (white, gray e black hat)",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o hacker gray hat atua somente com autorização expressa do titular do sistema.",
+  "enunciado": "Diferentemente do cracker, que quebra proteções de sistemas e softwares com intuito ilícito ou malicioso, o hacker classificado como gray hat atua na descoberta de vulnerabilidades mediante autorização expressa do titular do sistema, abstendo-se de agir sem permissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cracker é de fato quem quebra a segurança de redes, sistemas ou softwares com intenção maliciosa ou criminosa. Contudo, quem atua de forma ética e autorizada para testar e fortalecer a segurança é o hacker white hat (chapéu branco). O gray hat (chapéu cinza) fica no meio-termo entre o white hat e o black hat, podendo agir sem autorização prévia, embora sem más intenções.",
+  "pegadinha": "Troca o comportamento do white hat (autorizado) pelo do gray hat, que pode acessar ou testar sistemas sem permissão prévia.",
+  "conhecimento": "White hat atua eticamente com autorização, black hat age com malícia e gray hat situa-se entre ambos, podendo agir sem autorização mas sem má intenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-04",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Criptografia simétrica",
+  "subassunto": "Chave única, troca de chaves e algoritmos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se todos os algoritmos listados ao final pertencem à classe da criptografia simétrica.",
+  "enunciado": "Na criptografia simétrica, que emprega a mesma chave secreta tanto para cifrar quanto para decifrar a mensagem, um dos principais desafios operacionais é a distribuição segura dessa chave entre múltiplos usuários, sendo exemplos dessa classe os algoritmos AES, 3DES, RC4 e RSA.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na criptografia simétrica, uma única chave secreta é usada para codificar e decodificar os dados, o que torna a troca segura dessa chave entre vários usuários um desafio clássico. Os algoritmos DES, 3DES, AES e RC4 pertencem realmente à criptografia simétrica. O erro está em incluir o RSA nessa lista, pois o RSA é um algoritmo de criptografia assimétrica, baseado em par de chaves pública e privada.",
+  "pegadinha": "Tudo na frase está exato até a última sigla, que mistura o algoritmo assimétrico RSA no meio de algoritmos simétricos.",
+  "conhecimento": "DES, 3DES, AES e RC4 são algoritmos de criptografia simétrica (chave única); RSA é algoritmo de criptografia assimétrica (duas chaves).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-05",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Protocolos SSL e TLS",
+  "subassunto": "Atributos providos pelo SSL/TLS no HTTPS",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se SSL/TLS provê confidencialidade, integridade e também pode assegurar autenticação no HTTPS.",
+  "enunciado": "Os protocolos SSL e TLS, empregados para conferir a camada de segurança indicada pela letra final da sigla HTTPS, utilizam criptografia para prover confidencialidade e integridade na comunicação entre cliente e servidor, podendo ainda ser usados para assegurar autenticação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os protocolos SSL e TLS atuam no “S” da sigla HTTPS, criando um canal criptografado entre o navegador do cliente e o servidor. Por meio dessa camada segura, eles garantem confidencialidade, impedindo leitura indevida, e integridade, evitando alterações no caminho. Além disso, podem ser utilizados com certificados digitais para autenticar as partes envolvidas na comunicação.",
+  "pegadinha": "Quem associa HTTPS apenas ao sigilo (confidencialidade) tende a rejeitar a inclusão de integridade e autenticação.",
+  "conhecimento": "SSL e TLS fornecem confidencialidade e integridade no HTTPS e também podem prover autenticação entre cliente e servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-06",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Tipos de vírus",
+  "subassunto": "Vírus de multipartição × vírus de macro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os alvos do vírus de multipartição (MBR e partições) e o gatilho de propagação do vírus de macro.",
+  "enunciado": "O vírus de multipartição infecta tanto o setor de inicialização principal (MBR) quanto as partições do disco rígido, podendo ativar-se em diferentes momentos da inicialização, ao passo que o vírus de macro depende da execução de macros em arquivos para propagar-se.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vírus de multipartição ataca simultaneamente o setor de inicialização principal do disco (MBR) e as partições do disco rígido, permitindo que seja ativado em estágios distintos durante o carregamento do sistema. Já o vírus de macro contamina arquivos que suportam rotinas automatizadas (macros), como documentos de escritório, espalhando-se quando essas macros são executadas.",
+  "pegadinha": "O nome “multipartição” induz o candidato despreparado a achar que o vírus apenas divide ou apaga partições, sem atingir o MBR.",
+  "conhecimento": "O vírus de multipartição infecta o MBR e as partições do disco; o vírus de macro contamina arquivos com macros e se propaga ao executá-las.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-07",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus",
+  "subassunto": "Segunda geração, falso positivo e falso negativo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se um arquivo legítimo classificado como vírus configura falso positivo ou falso negativo.",
+  "enunciado": "Os antivírus de segunda geração adotam detecção heurística e análise comportamental para identificar ameaças desconhecidas (zero-day), mas não são imunes a falhas de classificação, configurando-se falso negativo quando um arquivo legítimo do usuário é apontado como vírus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os antivírus de segunda geração usam heurística e análise de comportamento para detectar pragas novas sem assinatura prévia, e realmente podem cometer erros de classificação. Entretanto, quando um arquivo legítimo e inofensivo é apontado como vírus, ocorre um falso positivo, isto é, um alarme falso. O falso negativo acontece no caso inverso, quando uma ameaça real passa despercebida sem ser detectada.",
+  "pegadinha": "Inverte falso positivo e falso negativo no encerramento de uma frase longa e tecnicamente correta sobre antivírus de segunda geração.",
+  "conhecimento": "Falso positivo é classificar arquivo legítimo como ameaça; falso negativo é deixar de detectar uma ameaça real.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-08",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Spyware e adware",
+  "subassunto": "Screenlogger e uso legítimo de spyware e adware",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o screenlogger é um spyware de captura de tela e se spyware e adware admitem uso legítimo.",
+  "enunciado": "Embora associados a práticas invasivas, tanto o spyware — gênero que inclui o screenlogger, voltado à captura de imagens da tela — quanto o adware podem ter uso legítimo, desde que instalados com consentimento do titular ou sob opção prevista em contrato de licença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O screenlogger faz parte dos spywares e captura imagens da tela do dispositivo em intervalos ou eventos específicos. Apesar de normalmente usados de forma maliciosa, o spyware pode ter uso legítimo quando instalado pelo próprio dono ou com seu consentimento, e o adware pode ser usado legitimamente por desenvolvedores de programas gratuitos, desde que opcional e previsto no contrato de licença.",
+  "pegadinha": "Parece estranho admitir uso legítimo para spyware e adware, o que faz muitos candidatos marcarem o item como errado por instinto.",
+  "conhecimento": "Screenlogger é o spyware que captura telas; tanto spyware quanto adware podem ser legítimos quando autorizados pelo usuário ou previstos em licença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-09",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataque de força bruta",
+  "subassunto": "Funcionamento e prevenção do brute force",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir ataque de força bruta (tentativa sistemática exaustiva) do reuso de senhas previamente vazadas.",
+  "enunciado": "A limitação de tentativas falhas de autenticação e o atraso progressivo entre novas tentativas mitigam ataques de força bruta, os quais se caracterizam pela busca de senhas previamente vazadas na rede para testá-las em diferentes nomes de usuário até encontrar correspondência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Limitar tentativas de login e aplicar atraso progressivo realmente ajudam a conter ataques de força bruta. O erro está na definição do ataque: a força bruta consiste na verificação sistemática e exaustiva, por tentativa e erro, de todas as combinações possíveis de senhas ou chaves até acertar. Buscar listas de senhas já vazadas na rede para testar em contas não define o ataque de força bruta.",
+  "pegadinha": "Começa com contramedidas reais contra força bruta, mas substitui o teste exaustivo de combinações pelo reaproveitamento de senhas vazadas.",
+  "conhecimento": "Força bruta testa sistematicamente combinações possíveis de senhas ou chaves por tentativa e erro, sendo mitigada por limite de tentativas e atraso progressivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-10",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Certificação digital",
+  "subassunto": "Competências da AC Raiz, AC e AR",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a AC Raiz pode emitir certificados digitais diretamente para os usuários finais.",
+  "enunciado": "Na cadeia hierárquica da Infraestrutura de Chaves Públicas nacional, a autoridade de registro vincula-se a uma autoridade certificadora para validar e encaminhar pedidos, cabendo à autoridade certificadora raiz emitir certificados tanto a outras autoridades quanto aos usuários finais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 7º da Medida Provisória nº 2.200-2/2001, a autoridade de registro (AR) vincula-se operacionalmente a uma autoridade certificadora (AC) para identificar, validar e encaminhar solicitações de certificados. Contudo, o art. 5º, parágrafo único, da mesma norma veda expressamente à autoridade certificadora raiz (AC Raiz) emitir certificados para o usuário final. Ela certifica apenas as AC de nível imediatamente subsequente, que emitem os certificados aos usuários (art. 6º).",
+  "pegadinha": "Descreve corretamente o papel da AR, mas atribui à AC Raiz a emissão direta de certificados para usuários finais, o que é proibido por lei.",
+  "conhecimento": "A AC Raiz certifica apenas autoridades certificadoras de nível subsequente e é proibida de emitir certificados para usuários finais (MP nº 2.200-2/2001, art. 5º, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-11",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Backup frio × quente e backup de cópia × normal",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o backup frio exige sistema off-line e se o backup de cópia preserva o atributo dos arquivos sem quebrar a rotina.",
+  "enunciado": "Enquanto o backup frio exige que o sistema permaneça off-line e sem intervenção de usuários durante a gravação, o backup de cópia replica todos os arquivos selecionados sem alterar seu atributo de arquivamento, preservando intacta a rotina de backups incrementais ou diferenciais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No backup frio, o sistema precisa ficar off-line e sem usuários acessando os dados durante a gravação, ao contrário do backup quente, feito com o sistema em uso. Quanto ao tipo, o backup de cópia grava todos os arquivos escolhidos, mas não altera o atributo que marca o arquivo como já copiado. Como essa marcação permanece intacta, a rotina normal de backups incrementais ou diferenciais continua funcionando sem alterações.",
+  "pegadinha": "Muitos candidatos confundem backup de cópia com backup normal e acreditam que copiar todos os arquivos sempre altera a marcação.",
+  "conhecimento": "O backup frio exige o sistema off-line; o backup de cópia copia tudo sem alterar o atributo de arquivamento, não interferindo nos incrementais ou diferenciais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-12",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Restauração com backup normal e diferencial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o backup diferencial não limpa o atributo e acumula todas as mudanças desde o último backup normal.",
+  "enunciado": "Em uma rotina que executa backup normal no domingo e backups diferenciais de segunda a quinta-feira, a restauração integral dos dados após uma falha na sexta-feira exige apenas o backup normal de domingo e o diferencial de quinta-feira, dispensando as cópias de segunda, terça e quarta-feira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O backup diferencial copia tudo o que foi criado ou alterado desde o último backup normal e não altera o atributo de marcação dos arquivos. Por causa disso, a cópia diferencial de quinta-feira já acumula todas as mudanças feitas na segunda, na terça, na quarta e na quinta-feira. Assim, para recuperar tudo na sexta-feira, bastam o backup normal de domingo e o último diferencial, diferentemente do incremental, que exigiria todas as cópias intermediárias.",
+  "pegadinha": "O uso de “apenas” e a dispensa das cópias de segunda a quarta induzem quem confunde diferencial com incremental a marcar o item como errado.",
+  "conhecimento": "Para restaurar dados com backup diferencial, bastam o último backup normal e o último diferencial, pois o diferencial não altera o atributo e é cumulativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-01",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Características essenciais da computação em nuvem",
+  "subassunto": "Autosserviço sob demanda e elasticidade rápida",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem dispara o provisionamento: o usuário (autosserviço sob demanda) ou o próprio sistema conforme a carga (elasticidade rápida).",
+  "enunciado": "O autosserviço sob demanda prescinde de interação humana com o provedor para provisionar recursos computacionais, distinguindo-se da elasticidade rápida por exigir que o próprio sistema dispare automaticamente a ampliação diante de picos imprevisíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem o autosserviço sob demanda, pois o usuário consegue ativar recursos sozinho, por painel ou API, sem falar com um técnico do provedor. O erro está na comparação final, que inverte os papéis entre as duas características. No autosserviço sob demanda, quem inicia a ação é o próprio usuário quando decide; já o ajuste automático de recursos feito pelo sistema diante de picos inesperados define a elasticidade rápida.",
+  "pegadinha": "Misturar a definição correta do autosserviço sob demanda com o comportamento automático que pertence à elasticidade rápida.",
+  "conhecimento": "No autosserviço sob demanda o usuário provisiona recursos por conta própria sem contato humano com o provedor, enquanto na elasticidade rápida o sistema escala automaticamente conforme a variação de demanda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-02",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Características essenciais da computação em nuvem",
+  "subassunto": "Agrupamento de recursos (multi-tenancy) e independência de localização",
+  "dificuldade": 5,
+  "raciocinio": "Checar os três pilares do agrupamento de recursos: infraestrutura compartilhada (multi-tenancy), isolamento lógico e especificação de localização apenas em nível alto.",
+  "enunciado": "No agrupamento de recursos sob o modelo multi-tenancy, múltiplos consumidores compartilham a mesma infraestrutura física com isolamento lógico e, em regra, sem conhecer a localização exata dos servidores, podendo especificá-la apenas em nível mais alto, como região ou centro de dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No agrupamento de recursos (resource pooling), o provedor reúne servidores, memória e armazenamento para atender vários clientes ao mesmo tempo, no modelo multi-tenancy (multi-inquilino). Técnicas de virtualização e criptografia mantêm cada cliente isolado logicamente, sem interferência nos dados alheios. Por padrão, o usuário não sabe em qual máquina física exata seus arquivos estão, mas pode escolher a localização em nível amplo, como região ou centro de dados.",
+  "pegadinha": "Desconfiar da palavra apenas e achar que o cliente pode escolher o servidor físico exato ou que não pode definir nenhum nível de localização.",
+  "conhecimento": "No agrupamento de recursos, o cliente compartilha infraestrutura física com isolamento lógico e, em regra, especifica a localização somente em nível mais alto de abstração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-03",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Características essenciais da computação em nuvem",
+  "subassunto": "Amplo acesso à rede e protocolos de transferência",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os protocolos citados ao final realmente servem para acesso e transferência de dados em nuvem.",
+  "enunciado": "A característica do amplo acesso à rede assegura que recursos em nuvem sejam consumidos a partir de plataformas heterogêneas, como estações de trabalho, dispositivos móveis e sensores IoT, mediante protocolos padronizados de transferência de dados, a exemplo de ARP e ICMP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O amplo acesso à rede realmente permite acessar recursos em nuvem de diferentes aparelhos, como computadores, celulares, tablets e sensores IoT, por meio de padrões abertos. O problema está nos exemplos de protocolos citados ao final. A comunicação e a transferência de dados na nuvem utilizam protocolos como HTTP e HTTPS, enquanto o ARP serve para descobrir endereços físicos (MAC) na rede local e o ICMP atua no diagnóstico de rede.",
+  "pegadinha": "Acertar toda a definição de amplo acesso à rede e esconder o erro em dois protocolos reais da pilha de rede que não transferem dados em nuvem.",
+  "conhecimento": "O amplo acesso à rede apoia-se em protocolos abertos como HTTP e HTTPS para dispositivos heterogêneos, e não em ARP ou ICMP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-04",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos de serviço em nuvem",
+  "subassunto": "Camadas de responsabilidade no PaaS e oferta pelo provedor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais camadas ficam com o provedor no PaaS e se o provedor precisa ofertar IaaS, PaaS e SaaS ao mesmo tempo.",
+  "enunciado": "Na arquitetura em camadas da computação em nuvem, o modelo PaaS transfere ao provedor a gestão do sistema operacional, do middleware e do ambiente de execução, cabendo ao cliente administrar apenas as aplicações e os dados, sem que o provedor seja obrigado a ofertar concomitantemente IaaS e SaaS.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na divisão de responsabilidades do modelo PaaS (Plataforma como Serviço), o provedor cuida de toda a base técnica: rede, armazenamento, servidores, virtualização, sistema operacional, middleware e ambiente de execução (runtime). Assim, a equipe contratante administra somente as aplicações que desenvolve e os respectivos dados. Além disso, embora o IaaS dê base ao PaaS e este ao SaaS, nenhum provedor é obrigado a comercializar os três modelos ao mesmo tempo.",
+  "pegadinha": "Achar que no PaaS o cliente ainda gerencia o sistema operacional ou o runtime, ou supor que todo provedor de nuvem precisa oferecer os três modelos.",
+  "conhecimento": "No PaaS o cliente gerencia apenas aplicações e dados, ficando sistema operacional, middleware e runtime a cargo do provedor, que não é obrigado a ofertar todos os modelos de serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-05",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos adicionais de serviço em nuvem",
+  "subassunto": "FaaS (Function as a Service) e abstração de servidores",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que FaaS executa código por eventos justamente sem que o desenvolvedor provisione ou gerencie servidores.",
+  "enunciado": "No modelo FaaS (Function as a Service), o desenvolvedor implanta trechos de código executados em resposta a eventos específicos, devendo provisionar e administrar previamente os servidores virtuais e o sistema operacional subjacente para garantir a orquestração das funções.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O modelo FaaS (Função como Serviço) serve mesmo para executar pequenos trechos de código disparados por eventos específicos, como o envio de um arquivo ou uma requisição web. Porém, sua principal vantagem é justamente dispensar o desenvolvedor de provisionar ou administrar servidores e sistemas operacionais. A obrigação de gerenciar máquinas virtuais e o sistema operacional pertence ao modelo IaaS, e não ao FaaS.",
+  "pegadinha": "Descrever corretamente o disparo por eventos do FaaS e acoplar a obrigação de administrar servidores e sistema operacional, que é típica de IaaS.",
+  "conhecimento": "O FaaS permite executar trechos de código em resposta a eventos sem a necessidade de provisionar ou gerenciar servidores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-06",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos adicionais de serviço em nuvem",
+  "subassunto": "CaaS (Container e Communication) e DaaS (Data as a Service)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os dois usos consagrados da sigla CaaS na nuvem e o conceito de DaaS como dados sob demanda.",
+  "enunciado": "Nas derivações dos modelos de nuvem, a sigla CaaS emprega-se tanto para serviços gerenciados de orquestração de contêineres quanto para soluções terceirizadas de comunicação corporativa, como VoIP e videoconferência, enquanto o DaaS entrega dados sob demanda independentemente da localização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Além dos três modelos clássicos, a nuvem possui siglas derivadas muito cobradas em provas de alto nível. A sigla CaaS possui dois empregos consolidados: Container as a Service, para hospedar e orquestrar contêineres, e Communication as a Service, para terceirizar telefonia VoIP, mensagens e videoconferências. Já o DaaS (Data as a Service) fornece acesso a dados e bancos de informações sob demanda, sem depender de onde o usuário esteja.",
+  "pegadinha": "Achar que uma mesma sigla não pode representar dois modelos distintos de nuvem (Contêiner e Comunicação) e marcar Errado por estranhamento.",
+  "conhecimento": "CaaS designa Container as a Service ou Communication as a Service, e DaaS (Data as a Service) disponibiliza dados sob demanda independentemente da localização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-07",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos de implantação em nuvem",
+  "subassunto": "Nuvem privada: hospedagem externa e elasticidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar exclusividade de uso (essência da nuvem privada) de hospedagem física interna e lembrar que ela mantém elasticidade.",
+  "enunciado": "A nuvem privada, embora reservada em caráter exclusivo a uma única organização, prescinde de hospedagem física nas instalações da contratante, podendo ser operada externamente em ambiente dedicado por provedor terceirizado sem perder a capacidade de oferecer elasticidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nuvem privada é exclusiva de uma única organização, mas não precisa ficar fisicamente dentro do prédio dela. Ela pode ser montada em um centro de dados próprio ou contratada em um ambiente dedicado e isolado, gerenciado externamente por um provedor terceirizado. Além disso, o uso exclusivo não impede a elasticidade, pois a infraestrutura privada também pode ajustar recursos dinamicamente com virtualização.",
+  "pegadinha": "Confundir nuvem privada com infraestrutura obrigatoriamente instalada no prédio da empresa ou achar que ela não oferece elasticidade.",
+  "conhecimento": "A nuvem privada pode ser hospedada internamente ou externamente em ambiente dedicado por terceiros, mantendo a possibilidade de elasticidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-08",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos de implantação em nuvem",
+  "subassunto": "Nuvem híbrida: entidades únicas, composição e cloud bursting",
+  "dificuldade": 5,
+  "raciocinio": "Checar os requisitos formais da nuvem híbrida: as nuvens permanecem entidades únicas e podem incluir nuvem comunitária.",
+  "enunciado": "Na nuvem híbrida, infraestruturas distintas são integradas por tecnologias padronizadas ou proprietárias que viabilizam a portabilidade de aplicações e o cloud bursting, motivo pelo qual deixam de existir como entidades únicas e se restringem à união entre nuvem pública e privada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na nuvem híbrida, duas ou mais nuvens distintas realmente são interligadas por tecnologias padronizadas ou proprietárias para permitir portabilidade de dados e aplicações, inclusive em cenários de estouro de carga (cloud bursting). O erro está no trecho final por dois motivos: as infraestruturas integradas permanecem como entidades únicas e independentes, e a combinação não se limita a pública com privada, podendo envolver também uma nuvem comunitária.",
+  "pegadinha": "Apresentar a descrição exata de portabilidade e cloud bursting para mascarar a afirmação falsa de fusão das entidades e exclusão da nuvem comunitária.",
+  "conhecimento": "Na nuvem híbrida, duas ou mais nuvens distintas (pública, privada ou comunitária) permanecem como entidades únicas unidas por tecnologia de portabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-09",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Armazenamento em nuvem",
+  "subassunto": "OneDrive: conta autenticada, sincronização seletiva, compartilhamento e Cofre Pessoal",
+  "dificuldade": 5,
+  "raciocinio": "Validar os quatro recursos do OneDrive: exigência de conta autenticada, escolha de pastas, permissões de compartilhamento e Cofre Pessoal.",
+  "enunciado": "No OneDrive, cuja sincronização requer conta pessoal, corporativa ou educacional autenticada, é possível escolher pastas específicas para sincronização via Web, compartilhar arquivos com permissões de edição ou leitura e resguardar itens sensíveis no Cofre Pessoal com verificação adicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para sincronizar arquivos no OneDrive, o usuário precisa estar autenticado em uma conta pessoal, corporativa ou estudantil. O serviço permite selecionar pastas específicas do computador para envio automático à nuvem e compartilhar arquivos ou pastas definindo quem pode apenas visualizar ou também editar. Além disso, conta com o Cofre Pessoal, uma área protegida por uma camada extra de verificação para documentos mais sensíveis.",
+  "pegadinha": "Achar que o OneDrive só sincroniza o disco inteiro, não permite compartilhamento com edição ou não possui área com verificação adicional.",
+  "conhecimento": "O OneDrive exige conta autenticada, permite sincronização seletiva de pastas, compartilhamento com controle de permissões e proteção extra via Cofre Pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-10",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Armazenamento em nuvem",
+  "subassunto": "iCloud: cota gratuita, criptografia e acesso multiplataforma",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, embora integrado nativamente a iOS/macOS, o iCloud também é acessível por navegador e tem versão para Windows.",
+  "enunciado": "O iCloud oferece sincronização seletiva, cota gratuita limitada a 5 GB e criptografia de ponta a ponta para dados específicos com proteção avançada, mas restringe o acesso aos arquivos apenas a dispositivos iOS, iPadOS e macOS, sendo vedado o acesso via navegador ou em ambiente Windows.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O iCloud realmente disponibiliza 5 GB gratuitos, permite escolher quais itens serão sincronizados e aplica criptografia de ponta a ponta a diversos dados, especialmente com a proteção avançada ativada. O equívoco está na restrição final de acesso. Embora tenha integração nativa com aparelhos iOS, iPadOS e macOS, o serviço também pode ser acessado por navegador web e dispõe de versão compatível com o Windows.",
+  "pegadinha": "Usar dados técnicos corretos do iCloud (5 GB e criptografia ponta a ponta) para tornar verossímil a falsa exclusividade de acesso a aparelhos iOS e macOS.",
+  "conhecimento": "O iCloud tem cota gratuita de 5 GB, sincronização seletiva e criptografia ponta a ponta em dados específicos, além de acesso via navegador e versão para Windows.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-11",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Conceitos avançados em computação em nuvem",
+  "subassunto": "Plataforma Azure: máquinas virtuais Linux e modelos de implantação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Azure não se limita a sistemas Windows nem a nuvem pública, aceitando VMs Linux e modelos privado e híbrido.",
+  "enunciado": "Na plataforma de computação em nuvem Azure, embora desenvolvida para integração nativa com sistemas proprietários, admite-se a criação de máquinas virtuais com distribuições Linux, bem como a contratação de ambientes em nuvem pública, privada ou híbrida com cobrança conforme o uso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Azure integra-se de forma nativa a servidores e serviços do mesmo ecossistema corporativo, mas não se restringe a eles. A plataforma suporta linguagens abertas e permite criar máquinas virtuais com diversos sistemas operacionais, desde Windows Server até distribuições Linux. Além disso, o contratante pode estruturar soluções em nuvem pública, privada ou híbrida, pagando de acordo com os recursos consumidos.",
+  "pegadinha": "Presumir que o Azure aceita apenas máquinas virtuais Windows ou funciona exclusivamente como nuvem pública.",
+  "conhecimento": "A plataforma Azure permite criar máquinas virtuais com Windows Server ou distribuições Linux e opera em modelos de nuvem pública, privada ou híbrida com pagamento por uso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-12",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Conceitos avançados em computação em nuvem",
+  "subassunto": "Ferramentas colaborativas, método Kanban (Trello) e modelo de serviço",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir uso e configuração de um aplicativo pronto em nuvem (SaaS) do fornecimento de plataforma de desenvolvimento de software (PaaS).",
+  "enunciado": "Ferramentas colaborativas em nuvem, como o Trello — que organiza projetos por meio de cartões inspirados no método ágil Kanban —, priorizam a comunicação e o trabalho simultâneo em equipe, enquadrando-se, por permitirem configurar fluxos de tarefas, no modelo de serviço PaaS.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Trello realmente é uma ferramenta colaborativa baseada em nuvem que gerencia projetos por cartões no formato do método ágil Kanban, colocando a comunicação e a atuação simultânea da equipe no centro do processo. O erro está na classificação do modelo de serviço. Por entregar uma aplicação pronta para o usuário final acessar via navegador ou aplicativo, sem oferecer ambiente de programação para construir software próprio, trata-se de SaaS, e não de PaaS.",
+  "pegadinha": "Usar a possibilidade de configurar quadros e fluxos de tarefas como falsa justificativa para classificar uma ferramenta SaaS no modelo PaaS.",
+  "conhecimento": "Ferramentas colaborativas prontas em nuvem, como o Trello (baseado no método Kanban), pertencem ao modelo SaaS, e não ao PaaS.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-nivelamento-01-01",
   "materia": "info",
   "aula": "info-14",
@@ -4841,6 +7001,1446 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Como o tempo de espera não diminuiu, a terceira premissa garante que o relatório é entregue no turno, e a segunda condicional impõe que é falsa a conjunção “Marcos patrulha o trecho norte e Luísa coordena a triagem”. Por sua vez, a primeira condicional garante que o plantão não está completo. Porém, uma conjunção falsa apenas indica que pelo menos uma das partes falhou: Marcos pode muito bem patrulhar o trecho norte desde que Luísa não coordene a triagem, o que impede concluir que Marcos não patrulha o trecho norte.",
   "pegadinha": "Acerto nas duas primeiras conclusões aliado à falsa impressão de que negar uma conjunção (A ∧ B) obrigaria tanto A quanto B a serem falsas.",
   "conhecimento": "Ao concluir pela falsidade de uma conjunção (A ∧ B) pela negação do consequente, só se pode afirmar (~A ∨ ~B), não sendo válido garantir isoladamente que ~A é verdadeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Retratação da representação",
+  "subassunto": "Regra geral e violência doméstica",
+  "dificuldade": 5,
+  "raciocinio": "Separar os dois marcos e ver qual deles cada lei escolheu.",
+  "enunciado": "Em regra, a representação pode ser retratada até o oferecimento da denúncia; nos crimes praticados com violência doméstica contra a mulher, a renúncia à representação só é admitida perante o juiz, em audiência própria, até esse mesmo marco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: o art. 102 do Código Penal fala em oferecimento da denúncia. Na Lei Maria da Penha, a exigência de juiz e de audiência própria também está certa. O erro é o “mesmo marco”. O art. 16 dessa lei permite a renúncia antes do recebimento da denúncia, que é um momento posterior.",
+  "pegadinha": "Igualar o oferecimento (ato do MP) ao recebimento (ato do juiz).",
+  "conhecimento": "Regra geral: até o oferecimento. Lei Maria da Penha: antes do recebimento, perante o juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-02",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada subsidiária",
+  "subassunto": "Início do prazo de seis meses",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar a partir de quando a vítima poderia agir.",
+  "enunciado": "Na ação penal privada subsidiária da pública, a decadência do direito de queixa conta-se do dia em que se esgota o prazo para o oferecimento da denúncia, e não do dia em que o ofendido veio a saber quem é o autor do crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo de seis meses tem dois pontos de partida diferentes. Na ação privada comum e na representação, ele começa quando a vítima descobre quem é o autor. Na subsidiária, a vítima só pode agir depois que o MP perde o prazo. Por isso, o art. 103 do Código Penal manda contar do fim do prazo da denúncia.",
+  "pegadinha": "Aplicar à subsidiária o marco da ação privada comum.",
+  "conhecimento": "Perdido esse prazo pela vítima, o MP ainda pode denunciar, enquanto não houver prescrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-03",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Perdão do ofendido",
+  "subassunto": "Concurso de querelados",
+  "dificuldade": 5,
+  "raciocinio": "Juntar as duas regras: extensão a todos e efeito só para quem aceita.",
+  "enunciado": "O perdão concedido a um dos querelados a todos aproveita, sem que produza, todavia, efeito em relação ao querelado que o recusa, contra o qual a ação penal privada prosseguirá.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perdão é bilateral: só vale para quem aceita. Dado a um dos acusados, ele alcança os outros, porque a vítima não pode escolher quem quer punir. Mas quem prefere provar a inocência pode recusar, e o processo segue só contra essa pessoa (CP, art. 106, I e III; CPP, art. 51).",
+  "pegadinha": "Achar que o perdão se impõe também a quem o recusou.",
+  "conhecimento": "A renúncia é unilateral e vem antes da ação. O perdão depende de aceitação e vem depois da queixa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-04",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Perdão do ofendido",
+  "subassunto": "Pluralidade de ofendidos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pluralidade está do lado de quem ofende ou de quem foi ofendido.",
+  "enunciado": "Se duas pessoas forem vítimas do mesmo crime de ação penal privada, o perdão concedido por uma delas e aceito pelo querelado extingue a punibilidade também quanto ao direito da outra, em razão da indivisibilidade da ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A indivisibilidade olha para os autores: a queixa contra um obriga ao processo de todos. Ela não permite que uma vítima decida pela outra. O art. 106, II, do Código Penal diz que o perdão de um dos ofendidos não prejudica o direito dos outros. A segunda vítima pode continuar com a sua queixa.",
+  "pegadinha": "Usar a indivisibilidade, que vale entre os autores, para juntar as vítimas.",
+  "conhecimento": "Perdão a um autor aproveita aos outros autores. Perdão de uma vítima não atinge as outras vítimas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-05",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Renúncia ao direito de queixa",
+  "subassunto": "Indenização do dano",
+  "dificuldade": 5,
+  "raciocinio": "Conferir de qual lei o item fala antes de decidir.",
+  "enunciado": "Segundo o Código Penal, a prática de ato incompatível com a vontade de exercer o direito de queixa importa renúncia tácita, efeito que não se extrai, porém, do fato de o ofendido receber a indenização do dano causado pelo crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A renúncia pode ser expressa ou tácita. A tácita nasce de um ato que não combina com a vontade de processar, como convidar o autor para padrinho de casamento. Receber indenização não entra nessa conta, pois a vítima só está recuperando o prejuízo (CP, art. 104, parágrafo único). Cuidado com o juizado especial: ali, o acordo civil homologado pelo juiz implica renúncia (Lei 9.099/1995, art. 74).",
+  "pegadinha": "Tratar o recebimento da indenização como desistência de punir.",
+  "conhecimento": "No juizado, o que gera a renúncia é o acordo homologado, por regra própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-06",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada personalíssima",
+  "subassunto": "Morte do ofendido",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer o crime do art. 236 e lembrar a sua regra própria.",
+  "enunciado": "No crime de induzimento a erro essencial e ocultação de impedimento ao casamento, falecido o contraente enganado antes da queixa, o direito de ação transmite-se ao ascendente, ao descendente ou ao irmão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse crime, do art. 236 do Código Penal, é o exemplo de ação privada personalíssima. A queixa só pode ser dada pelo contraente enganado, e o direito morre com ele. A lista de sucessores (cônjuge, ascendente, descendente e irmão) vale para a ação privada comum, não para esta.",
+  "pegadinha": "Aplicar a sucessão da ação privada comum a um crime em que só a vítima pode agir.",
+  "conhecimento": "Na personalíssima não há sucessão por morte nem queixa dada por representante legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-07",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Requisição do Ministro da Justiça",
+  "subassunto": "Prazo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a quem o art. 38 do CPP dirige o prazo.",
+  "enunciado": "A requisição do Ministro da Justiça, condição de procedibilidade exigida em alguns crimes de ação pública, sujeita-se ao prazo decadencial de seis meses que a lei fixa para a representação do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A requisição é mesmo condição para o MP denunciar em certos crimes, como os contra a honra do Presidente da República. Mas a lei só deu prazo decadencial à queixa e à representação (CPP, art. 38). Como não há prazo para o ministro, ele pode requisitar enquanto o crime não prescrever.",
+  "pegadinha": "Estender à requisição o prazo que a lei só criou para o ofendido.",
+  "conhecimento": "Representação: seis meses. Requisição: sem prazo decadencial, até a prescrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada subsidiária",
+  "subassunto": "Negligência do querelante",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar de quem é a ação na origem: do Estado ou da vítima?",
+  "enunciado": "Proposta a queixa subsidiária, o Ministério Público pode aditá-la, intervir em todos os termos do processo e interpor recurso; se o querelante for negligente, ocorrerá a perempção, com a extinção da punibilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os poderes do MP na primeira parte estão no art. 29 do CPP. O fim está errado. O crime continua a ser de ação pública, então a negligência do querelante não apaga a punição. Nesse caso, o MP retoma a ação como parte principal. A perempção só existe na ação exclusivamente privada (CPP, art. 60).",
+  "pegadinha": "Levar a perempção, própria da ação privada, para um crime de ação pública.",
+  "conhecimento": "Na subsidiária, o MP também pode repudiar a queixa e oferecer denúncia substitutiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-09",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Queixa por procurador",
+  "subassunto": "Poderes especiais",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra (poderes e menção do fato) da exceção (diligência prévia).",
+  "enunciado": "A queixa pode ser dada por procurador com poderes especiais, devendo constar do mandato a menção do fato criminoso, salvo quando esses esclarecimentos dependerem de diligências que devam ser previamente requeridas no juízo criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A queixa abre um processo criminal contra alguém, e quem acusa sem razão pode responder por isso. Por isso, a procuração comum não basta. O art. 44 do CPP exige poderes especiais, com o nome do acusado e a menção do fato. A exceção do fim também está no artigo: às vezes o dado só aparece depois de uma diligência pedida ao juiz.",
+  "pegadinha": "Desconfiar da ressalva final, que está na própria lei.",
+  "conhecimento": "A representação também pode ser feita por procurador com poderes especiais (CPP, art. 39).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Morte ou ausência do ofendido",
+  "subassunto": "Sucessão no direito de queixa",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas hipóteses e os dois direitos: oferecer e prosseguir.",
+  "enunciado": "No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passará ao cônjuge, ao ascendente, ao descendente ou ao irmão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 31 do CPP e o art. 100, § 4º, do Código Penal trazem essa regra. Ela vale em dois casos: morte e ausência declarada pelo juiz. A sucessão serve para começar a ação e também para continuar a que já existe. A exceção é a ação personalíssima, em que ninguém substitui a vítima.",
+  "pegadinha": "Pensar que os parentes só podem continuar a ação já proposta.",
+  "conhecimento": "Se aparecerem dois ou mais interessados, o cônjuge tem preferência, seguido do parente mais próximo (CPP, art. 36).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Representação do ofendido",
+  "subassunto": "Forma e efeitos",
+  "dificuldade": 5,
+  "raciocinio": "Dividir em duas perguntas: a forma é livre? O MP fica obrigado?",
+  "enunciado": "A representação prescinde de fórmula sacramental, bastando que fique clara a vontade da vítima de ver apurado o fato; uma vez oferecida, não vincula o Ministério Público, que pode deixar de denunciar se não houver justa causa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Prescindir” é dispensar. A representação pode ser escrita ou falada, e até o registro da ocorrência serve, se mostrar a vontade da vítima (CPP, art. 39). Ela é uma autorização, não uma ordem. Quem decide se há elementos para acusar é o MP, que é o titular da ação pública.",
+  "pegadinha": "Ler “prescinde” como “exige” ou achar que a representação obriga a denúncia.",
+  "conhecimento": "A representação é condição de procedibilidade: sem ela, nem o inquérito pode começar (CPP, art. 5º, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Indisponibilidade da ação pública",
+  "subassunto": "Ação e recurso",
+  "dificuldade": 5,
+  "raciocinio": "Testar se a mesma razão da primeira regra serve para a segunda.",
+  "enunciado": "O Ministério Público não poderá desistir da ação penal que tenha proposto, vedação que não alcança o recurso que haja interposto, do qual poderá desistir a qualquer tempo, antes do julgamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ação pública não pertence ao promotor, e sim à sociedade. Por isso, o art. 42 do CPP proíbe a desistência da ação. A mesma ideia vale para o recurso: o art. 576 diz que o MP não poderá desistir do recurso que haja interposto. Ele pode não recorrer, mas, se recorreu, vai até o fim.",
+  "pegadinha": "Confundir não recorrer (permitido) com desistir do recurso já interposto (proibido).",
+  "conhecimento": "O MP pode pedir a absolvição do réu nas alegações finais. Isso não é desistir da ação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-01",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas não repetíveis",
+  "subassunto": "Contraditório diferido",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a prova poderia ser refeita na instrução.",
+  "enunciado": "O laudo de lesão corporal produzido durante o inquérito, sem a participação da defesa, pode fundamentar a condenação, pois se trata de prova não repetível, sujeita a contraditório diferido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o juiz não pode condenar só com o que foi colhido no inquérito (CPP, art. 155). A própria regra traz exceções: provas cautelares, não repetíveis e antecipadas. A lesão some com o tempo, então o exame precisa ser feito logo. A defesa se manifesta depois, em juízo, e pode contestar o laudo. Esse é o contraditório diferido, ou seja, adiado.",
+  "pegadinha": "Achar que tudo o que vem do inquérito é proibido como base da condenação.",
+  "conhecimento": "Elementos informativos comuns podem ser usados, mas nunca sozinhos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-02",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Ônus da prova",
+  "subassunto": "Iniciativa do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra do ônus da prova do poder complementar do juiz.",
+  "enunciado": "Embora a prova da alegação incumba a quem a fizer, o Código de Processo Penal faculta ao juiz determinar, de ofício, no curso da instrução ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada parte prova o que afirma. Mesmo assim, o art. 156, II, do CPP permite que o juiz mande fazer diligências quando ficar com dúvida sobre ponto importante. É uma atuação complementar: ele tira dúvida, não faz o papel da acusação. Ao julgar o Pacote Anticrime, o STF manteve essa possibilidade, dentro dos limites da lei.",
+  "pegadinha": "Concluir que o sistema acusatório eliminou toda iniciativa do juiz na prova.",
+  "conhecimento": "Se a dúvida continuar depois das diligências, o réu é absolvido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-03",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Objeto da prova",
+  "subassunto": "Fatos que dispensam prova",
+  "dificuldade": 5,
+  "raciocinio": "Testar cada tipo de fato da lista, um por um.",
+  "enunciado": "No processo penal, independem de prova os fatos notórios, os axiomáticos e os presumidos por lei, bem como os fatos incontroversos, assim entendidos os admitidos por ambas as partes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Fato notório (todos conhecem), axiomático (evidente por si) e presumido por lei dispensam prova. O erro está no último. No processo civil, o que as partes aceitam não precisa de prova. No penal, precisa, porque está em jogo a liberdade. Nem a confissão do réu basta sozinha (CPP, art. 197).",
+  "pegadinha": "Trazer para o processo penal a regra dos fatos incontroversos do processo civil.",
+  "conhecimento": "Fatos inúteis, que não influem na decisão, também não precisam de prova.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-04",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova ilícita",
+  "subassunto": "Juiz que teve contato com a prova",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a regra lida no Código ainda está em vigor.",
+  "enunciado": "Segundo o STF, é constitucional o dispositivo do Pacote Anticrime que impede de proferir a sentença ou o acórdão o juiz que tenha conhecido do conteúdo da prova declarada inadmissível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.964/2019 criou essa regra no art. 157, § 5º, do CPP. A ideia era evitar que o juiz fosse influenciado pela prova ilícita. Ao julgar as ações contra o Pacote Anticrime, em 2023, o STF declarou o § 5º inconstitucional. Então, o juiz que viu a prova ilícita não fica impedido só por isso.",
+  "pegadinha": "Lembrar do texto da lei e esquecer a decisão do STF.",
+  "conhecimento": "O restante do art. 157 continua valendo: a prova ilícita é desentranhada e, preclusa a decisão, inutilizada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-05",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Exame complementar",
+  "subassunto": "Contagem dos trinta dias",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o prazo e também o marco inicial.",
+  "enunciado": "Para classificar a lesão corporal como grave em razão da incapacidade para as ocupações habituais, o exame complementar deve ser feito logo que decorra o prazo de trinta dias, contado da data do primeiro exame pericial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lesão é grave quando a vítima fica mais de trinta dias sem poder exercer as ocupações habituais. O exame complementar confirma isso. O prazo está certo, mas o início não. O art. 168, § 2º, do CPP manda contar da data do crime, pois é dali que a incapacidade começa.",
+  "pegadinha": "Contar os trinta dias do primeiro laudo, que pode ter sido feito dias depois.",
+  "conhecimento": "A falta do exame complementar pode ser suprida por prova testemunhal (art. 168, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-06",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Autópsia",
+  "subassunto": "Prazo mínimo",
+  "dificuldade": 5,
+  "raciocinio": "Ler a exceção e ver quem decide e o que precisa registrar.",
+  "enunciado": "A autópsia será feita pelo menos seis horas depois do óbito, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes daquele prazo, o que declararão no auto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo de seis horas evita que se faça a autópsia em alguém que ainda possa estar vivo. Se os sinais de morte são claros, os peritos podem antecipar o exame, mas precisam registrar isso no auto. É o art. 162 do CPP. Na morte violenta, basta o exame externo quando não houver infração a apurar ou quando as lesões externas mostrarem a causa da morte.",
+  "pegadinha": "Achar que a antecipação depende de ordem do juiz ou do delegado.",
+  "conhecimento": "Quem avalia a evidência dos sinais de morte são os próprios peritos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-07",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Divergência entre peritos",
+  "subassunto": "Terceiro perito",
+  "dificuldade": 5,
+  "raciocinio": "Seguir a ordem do art. 180 até o último passo.",
+  "enunciado": "Havendo divergência entre os peritos, a autoridade nomeará um terceiro; se este divergir de ambos, prevalecerá a conclusão do terceiro, sem prejuízo de o juiz rejeitá-la na sentença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A nomeação do terceiro perito está no art. 180 do CPP. Mas ele não é um árbitro que dá a palavra final. Se o terceiro também discordar dos dois, a autoridade poderá mandar fazer novo exame, por outros peritos. A ideia do fim, de que o juiz pode rejeitar o laudo, está certa (art. 182).",
+  "pegadinha": "Ver no terceiro perito um voto de desempate.",
+  "conhecimento": "Antes disso, cada perito registra as suas conclusões ou faz o próprio laudo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-08",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Pedido de perícia",
+  "subassunto": "Indeferimento pela autoridade policial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem pode negar, em que caso e qual é a exceção.",
+  "enunciado": "A perícia requerida pelas partes pode ser negada tanto pelo juiz quanto pela autoridade policial, quando não for necessária ao esclarecimento da verdade, salvo no caso de exame de corpo de delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 184 do CPP autoriza os dois a negar perícia inútil. Isso evita pedidos feitos só para atrasar. A exceção é o exame de corpo de delito. Quando a infração deixa vestígios, ele é indispensável (art. 158), então não pode ser negado por falta de necessidade.",
+  "pegadinha": "Achar que só o juiz pode negar perícia.",
+  "conhecimento": "A confissão do acusado não supre a falta do exame de corpo de delito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-09",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório",
+  "subassunto": "Novo interrogatório",
+  "dificuldade": 5,
+  "raciocinio": "Ver se existe limite de momento ou de iniciativa na lei.",
+  "enunciado": "Ainda que o acusado já tenha sido interrogado ao fim da instrução, o juiz poderá proceder a novo interrogatório a todo tempo, de ofício ou a pedido fundamentado de qualquer das partes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O interrogatório é meio de prova e também de defesa. Se surgir algo novo, pode ser preciso ouvir o acusado outra vez. O art. 196 do CPP permite isso a todo tempo, por vontade do juiz ou a pedido das partes, desde que o pedido seja fundamentado.",
+  "pegadinha": "Pensar que o interrogatório só acontece uma vez, por ser o último ato da instrução.",
+  "conhecimento": "No novo interrogatório, o acusado mantém o direito ao silêncio e à entrevista reservada com o defensor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-10",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Testemunhas",
+  "subassunto": "Parentes e compromisso",
+  "dificuldade": 5,
+  "raciocinio": "Juntar o art. 206 (quem pode recusar) com o art. 208 (quem não se compromete).",
+  "enunciado": "O irmão do acusado pode recusar-se a depor, salvo quando não for possível, por outro modo, obter ou integrar a prova do fato; caso deponha, prestará o compromisso legal de dizer a verdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A recusa do irmão e a exceção estão no art. 206 do CPP. O erro é o compromisso. O art. 208 diz que não se toma compromisso dos parentes do art. 206, dos doentes mentais e dos menores de 14 anos. Essas pessoas são ouvidas como informantes, e o juiz dá à fala o valor que merecer.",
+  "pegadinha": "Achar que todo mundo que depõe assume o compromisso.",
+  "conhecimento": "Também podem recusar-se: ascendente, descendente, afim em linha reta, cônjuge, pai, mãe e filho adotivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-11",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Testemunhas",
+  "subassunto": "Segredo profissional",
+  "dificuldade": 5,
+  "raciocinio": "Contar os requisitos da exceção e ver se os dois estão presentes.",
+  "enunciado": "Psicólogo arrolado sobre fatos que conheceu ao atender uma paciente, ainda que por ela desobrigado do segredo, não pode ser compelido a prestar o depoimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 207 do CPP proíbe o depoimento de quem deve guardar segredo por causa da profissão. A exceção pede duas coisas ao mesmo tempo: que a parte interessada libere do segredo e que o profissional queira depor. A lei diz “se, desobrigadas pela parte interessada, quiserem dar o seu testemunho”. Só a liberação da paciente não basta.",
+  "pegadinha": "Achar que a liberação pelo paciente cria o dever de depor.",
+  "conhecimento": "Parente do acusado pode recusar-se. Quem guarda segredo profissional é proibido de depor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-12",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Testemunhas",
+  "subassunto": "Número por procedimento",
+  "dificuldade": 5,
+  "raciocinio": "Montar a sequência de números e testar cada procedimento.",
+  "enunciado": "Sem contar as referidas e as que não prestem compromisso, cada parte pode arrolar até oito testemunhas no procedimento ordinário, até cinco no sumário e até oito para depor no plenário do júri.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No ordinário são oito (CPP, art. 401) e no sumário são cinco (art. 532). O erro está no plenário do júri: ali o limite é cinco (art. 422). O número oito vale para a primeira fase do júri, antes da pronúncia (art. 406). A lei também deixa fora da conta as referidas e as que não prestam compromisso.",
+  "pegadinha": "Usar no plenário o número da primeira fase do júri.",
+  "conhecimento": "No procedimento sumaríssimo do juizado especial, o limite é de três (Lei 9.099/1995, art. 34).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Audiência de custódia",
+  "subassunto": "Forma de realização",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a redação atual do art. 310 e ver o que é regra e o que é exceção.",
+  "enunciado": "A audiência de custódia será promovida em até vinte e quatro horas após a realização da prisão, em regra com a apresentação presencial do preso, admitida a videoconferência apenas em caso de força maior, por decisão justificada do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo está certo: até 24 horas depois da prisão. A forma foi invertida. Desde a Lei 15.358/2026, o art. 310 do CPP manda fazer a audiência por videoconferência em tempo real. A forma presencial virou a exceção: só em força maior e com decisão justificada.",
+  "pegadinha": "Responder com a regra antiga, em que a videoconferência era a exceção.",
+  "conhecimento": "Mesmo na força maior, a forma presencial é vedada se for demasiadamente custosa ou muito arriscada (art. 310, § 13).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão temporária",
+  "subassunto": "Fim do prazo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei exige uma nova decisão para soltar.",
+  "enunciado": "Esgotado o prazo da prisão temporária sem notícia de prorrogação ou de decretação da preventiva, a autoridade responsável pela custódia comunicará o fato ao juiz e aguardará a expedição do alvará de soltura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A prisão temporária já nasce com data para acabar, e o mandado informa o dia da soltura. Pela Lei 7.960/1989 (art. 2º, § 7º), terminado o prazo, o preso é posto em liberdade imediatamente, sem precisar de nova ordem do juiz. Só continua preso se já houver comunicação de prorrogação ou de preventiva.",
+  "pegadinha": "Achar que toda soltura depende de alvará do juiz.",
+  "conhecimento": "O dia em que o mandado é cumprido entra na conta do prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão domiciliar",
+  "subassunto": "Hipóteses do art. 318",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se o item fala de preso cautelar ou de condenado.",
+  "enunciado": "O juiz poderá substituir a prisão preventiva pela domiciliar quando o agente for maior de setenta anos ou estiver extremamente debilitado por motivo de doença grave, exigida, em ambos os casos, prova idônea.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A doença grave com extrema debilidade está no art. 318 do CPP, e a prova idônea também. A idade está errada: o art. 318 fala em maior de 80 anos. Os 70 anos aparecem na Lei de Execução Penal, que trata do condenado no regime aberto, uma situação diferente.",
+  "pegadinha": "Trocar a idade do CPP (80) pela da Lei de Execução Penal (70).",
+  "conhecimento": "A domiciliar do CPP substitui a preventiva. A da execução é para quem já cumpre pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão domiciliar da gestante e da mãe",
+  "subassunto": "Cumulação com cautelares",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas condições e depois a possibilidade de somar medidas.",
+  "enunciado": "A prisão preventiva imposta à mulher gestante será substituída por domiciliar se ela não tiver cometido crime com violência ou grave ameaça a pessoa nem contra seu filho ou dependente, sem prejuízo da aplicação simultânea de medidas cautelares diversas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 318-A do CPP traz as duas condições: crime sem violência ou grave ameaça a pessoa e crime que não seja contra o filho ou dependente. O art. 318-B permite somar medidas do art. 319, como a tornozeleira. Note o verbo: a lei diz “será substituída”, e não “poderá ser”.",
+  "pegadinha": "Achar que a domiciliar exclui a tornozeleira e as outras cautelares.",
+  "conhecimento": "A regra também vale para a mãe ou responsável por crianças ou pessoas com deficiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Revisão a cada noventa dias",
+  "dificuldade": 5,
+  "raciocinio": "Juntar o texto do art. 316 com a interpretação do STF.",
+  "enunciado": "Conforme o STF, a inobservância do prazo de noventa dias para a revisão da necessidade da prisão preventiva não implica a sua revogação automática, devendo o juízo competente ser instado a reavaliar os fundamentos da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 316, parágrafo único, do CPP manda o juiz rever a preventiva a cada 90 dias e fala em prisão ilegal se ele não fizer isso. O STF interpretou a regra: passado o prazo, o preso não é solto na hora. O juiz é chamado a decidir se os motivos da prisão continuam.",
+  "pegadinha": "Ler só o texto da lei e concluir que a soltura é automática.",
+  "conhecimento": "A revisão é feita de ofício, pelo órgão que decretou a prisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar cabimento (art. 313) de necessidade (art. 312).",
+  "enunciado": "Recebida a denúncia por crime doloso punido com reclusão superior a quatro anos, a prisão preventiva pode ser decretada como decorrência do próprio recebimento, dispensada a demonstração de perigo gerado pela liberdade do acusado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pena acima de quatro anos só mostra que a preventiva é possível (CPP, art. 313, I). Ainda falta provar que há perigo na liberdade da pessoa (art. 312). O art. 313, § 2º, proíbe usar a preventiva como antecipação da pena ou como efeito imediato da investigação, da denúncia ou do seu recebimento.",
+  "pegadinha": "Achar que o crime grave, sozinho, já justifica a prisão.",
+  "conhecimento": "A preventiva pede prova do crime, indício suficiente de autoria e perigo atual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Pena máxima do crime",
+  "dificuldade": 5,
+  "raciocinio": "Testar o caso-limite: pena de exatamente quatro anos.",
+  "enunciado": "Sendo o agente primário e inexistindo violência doméstica ou dúvida sobre sua identidade, admite-se a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima igual ou superior a quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 313, I, do CPP exige pena máxima superior a quatro anos. Se a pena máxima for de exatamente quatro anos, como no furto simples na sua forma tradicional, a regra não é atendida. O “igual ou superior a quatro” pertence a outro tema: é o que define o procedimento ordinário (art. 394).",
+  "pegadinha": "Misturar o limite da preventiva com o do procedimento ordinário.",
+  "conhecimento": "Para o reincidente em crime doloso, a preventiva cabe mesmo com pena menor (art. 313, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Revogação e nova decretação",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato favorece ou restringe a liberdade.",
+  "enunciado": "O juiz pode revogar a prisão preventiva de ofício, se verificar a falta de motivo para que ela subsista, mas sua decretação, ainda que no curso da ação penal, depende de requerimento ou de representação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas partes tratam de movimentos opostos. Para soltar, o juiz pode agir sozinho (CPP, art. 316). Para prender, não: desde o Pacote Anticrime, o art. 311 exige pedido do MP, do querelante ou do assistente, ou representação da autoridade policial. Isso vale na investigação e também no processo.",
+  "pegadinha": "Achar que, com a ação em curso, o juiz ainda pode decretar a preventiva sozinho.",
+  "conhecimento": "Segundo o STJ, também não se converte flagrante em preventiva de ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Causas excludentes de ilicitude",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o art. 314 e conferir se a expressão absoluta está na lei.",
+  "enunciado": "Se verificar, pelas provas constantes dos autos, que o agente praticou o fato em estrito cumprimento de dever legal, o juiz não poderá decretar a prisão preventiva em nenhum caso, mesmo havendo indício suficiente de autoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 314 do CPP proíbe a preventiva quando as provas mostram estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito. Faz sentido: se a conduta parece permitida pela lei, não há por que prender antes do julgamento. O “em nenhum caso” é da própria lei.",
+  "pegadinha": "Marcar errado só por causa da expressão “em nenhum caso”.",
+  "conhecimento": "No flagrante, a mesma situação permite liberdade provisória com termo de comparecimento (art. 310, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas protetivas do art. 350-A do CPP",
+  "subassunto": "Monitoração eletrônica",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei usa “será” (obrigação) ou “poderá” (escolha).",
+  "enunciado": "Aplicada medida protetiva de urgência ao autor de crime contra a dignidade sexual, na forma do Código de Processo Penal, a sujeição a monitoração eletrônica dependerá de prévio descumprimento da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.280/2025 criou essas medidas no art. 350-A do CPP. O § 5º diz que a medida protetiva “será cumulada” com a monitoração eletrônica. Ou seja, a tornozeleira vem junto, desde o começo, sem esperar descumprimento. A vítima também recebe um aparelho que avisa quando o autor se aproxima.",
+  "pegadinha": "Achar que a tornozeleira é um castigo para quem já descumpriu a ordem.",
+  "conhecimento": "As medidas também valem para qualquer crime com vítima vulnerável, como criança, adolescente ou pessoa com deficiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão em flagrante",
+  "subassunto": "Comunicações e prazos",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é imediato do que tem 24 horas.",
+  "enunciado": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados, em até vinte e quatro horas, ao juiz competente, ao Ministério Público e à família do preso, entregando-se no mesmo prazo a nota de culpa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São prazos diferentes. A comunicação da prisão é imediata (CPP, art. 306, caput, e CF, art. 5º, LXII). As 24 horas valem para enviar o auto de prisão ao juiz e para entregar a nota de culpa ao preso. O item pôs a comunicação dentro das 24 horas.",
+  "pegadinha": "Dar às comunicações o prazo que é do auto e da nota de culpa.",
+  "conhecimento": "Se o preso não indicar advogado, a cópia do auto vai para a Defensoria Pública, também em 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão temporária",
+  "subassunto": "Requisitos fixados pelo STF",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se cada exigência está na decisão do STF.",
+  "enunciado": "Segundo o STF, a decretação da prisão temporária exige, além de fundadas razões de autoria em crime do rol legal, que a medida se justifique em fatos novos ou contemporâneos e que sejam insuficientes as cautelares diversas da prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF decidiu que a temporária precisa cumprir vários requisitos ao mesmo tempo. Ela deve ser imprescindível para a investigação, ter indícios contra a pessoa em crime da lista, apoiar-se em fatos recentes e ser adequada ao caso. Também só cabe se as cautelares mais leves não bastarem.",
+  "pegadinha": "Achar que basta o crime estar na lista da Lei 7.960/1989.",
+  "conhecimento": "A lista de crimes é taxativa, e o juiz nunca decreta a temporária de ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Prisão preventiva como última opção",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a ordem: primeiro as cautelares mais leves, depois a prisão.",
+  "enunciado": "A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, devendo o não cabimento ser justificado de forma individualizada, com base em elementos presentes do caso concreto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A prisão é a medida mais dura, então fica por último. O art. 282, § 6º, do CPP exige que o juiz explique por que as outras medidas não servem naquele caso. Frase genérica, que caberia em qualquer processo, não basta. É a ideia da preventiva como medida subsidiária.",
+  "pegadinha": "Achar que o “somente” torna o item errado.",
+  "conhecimento": "Subsidiária quer dizer que só entra quando as outras medidas não resolvem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Quem pode pedir",
+  "dificuldade": 5,
+  "raciocinio": "Testar a regra do pedido em cada fase: investigação e processo.",
+  "enunciado": "As medidas cautelares diversas da prisão serão decretadas pelo juiz a requerimento das partes ou de ofício, no curso da ação penal; na investigação, dependem de representação da autoridade policial ou de requerimento do Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parte da investigação está certa. No processo, o “de ofício” ficou no passado. O Pacote Anticrime mudou o art. 282, § 2º, do CPP, e o juiz passou a depender de pedido em todas as fases. Essa regra vale para as cautelares mais leves, e não só para a prisão.",
+  "pegadinha": "Responder com a redação antiga, que deixava o juiz agir sozinho durante o processo.",
+  "conhecimento": "Revogar ou substituir a medida sem motivo, isso o juiz pode fazer de ofício (art. 282, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Contraditório prévio",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra (ouvir antes) da exceção (urgência ou ineficácia).",
+  "enunciado": "Recebido o pedido de medida cautelar, o juiz, ressalvados os casos de urgência ou de perigo de ineficácia da medida, determinará a intimação da parte contrária, para se manifestar no prazo de cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra do art. 282, § 3º, do CPP é ouvir a outra parte antes de decidir, em cinco dias. Há casos em que avisar estraga a medida: a pessoa poderia fugir ou esconder provas. Por isso, a urgência e o perigo de ineficácia dispensam o aviso, e o juiz precisa justificar essa escolha na decisão.",
+  "pegadinha": "Pensar que toda cautelar é decidida em segredo.",
+  "conhecimento": "A urgência ou o perigo deve ser fundamentado com elementos do caso concreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Descumprimento de cautelar",
+  "subassunto": "Providências do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o que o juiz pode fazer e também quem precisa pedir.",
+  "enunciado": "Descumprida a obrigação imposta, o juiz poderá, de ofício, substituir a medida cautelar, impor outra em cumulação ou, em último caso, decretar a prisão preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três saídas estão certas e aparecem nessa ordem no art. 282, § 4º, do CPP. O erro é o “de ofício”. Desde o Pacote Anticrime, o juiz precisa de pedido do MP, do assistente ou do querelante para agravar a situação de quem descumpriu a medida.",
+  "pegadinha": "Conferir só a lista de providências e deixar passar o “de ofício”.",
+  "conhecimento": "A preventiva vem em último caso: o descumprimento não leva à prisão automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Recolhimento domiciliar noturno",
+  "subassunto": "Requisito",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o horário da medida e os dois requisitos.",
+  "enunciado": "O recolhimento domiciliar no período noturno e nos dias de folga constitui medida cautelar diversa da prisão, aplicável quando o investigado ou acusado tenha residência e trabalho fixos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa medida está no art. 319, V, do CPP. A pessoa trabalha de dia e fica em casa à noite e nas folgas. Por isso, a lei pede residência e trabalho fixos, os dois. Ela é diferente da prisão domiciliar, em que a pessoa fica o tempo todo em casa e só sai com autorização do juiz.",
+  "pegadinha": "Confundir o recolhimento noturno com a prisão domiciliar.",
+  "conhecimento": "A prisão domiciliar (arts. 317 e 318) substitui a preventiva. O recolhimento noturno é cautelar mais leve.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Suspensão de função ou atividade",
+  "subassunto": "Alcance",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o motivo (receio de novos crimes) e os dois alvos da medida.",
+  "enunciado": "Havendo justo receio de sua utilização para a prática de infrações penais, o juiz poderá suspender, como medida cautelar, o exercício de função pública ou de atividade de natureza econômica ou financeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 319, VI, do CPP quer evitar que a pessoa use o cargo ou o negócio para cometer novos crimes. A medida alcança a função pública e também a atividade privada, econômica ou financeira. Não é preciso esperar a condenação: trata-se de cautela, e não de pena.",
+  "pegadinha": "Achar que a suspensão só atinge servidor público.",
+  "conhecimento": "A perda do cargo é outra coisa: é efeito da condenação (CP, art. 92).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Internação provisória",
+  "subassunto": "Requisitos",
+  "dificuldade": 5,
+  "raciocinio": "Contar os três requisitos e marcar os que aparecem.",
+  "enunciado": "A internação provisória do acusado cabe nos crimes praticados com violência ou grave ameaça, quando os peritos concluírem ser ele inimputável ou semi-imputável, dispensada a verificação de risco de reiteração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 319, VII, do CPP pede três coisas juntas: crime com violência ou grave ameaça, conclusão dos peritos pela inimputabilidade ou semi-imputabilidade, e risco de repetir o crime. O item acertou as duas primeiras e dispensou a terceira, que a lei exige.",
+  "pegadinha": "Parar a leitura na lista de requisitos conhecidos e não ver a dispensa no fim.",
+  "conhecimento": "Semi-imputável é quem entendia só em parte o que fazia. A medida também vale para ele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Proibição de ausentar-se do País",
+  "subassunto": "Entrega do passaporte",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o número no fim do item.",
+  "enunciado": "A proibição de ausentar-se do País será comunicada pelo juiz às autoridades encarregadas de fiscalizar as saídas do território nacional, intimando-se o indiciado ou acusado para entregar o passaporte no prazo de quarenta e oito horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 320 do CPP prevê as duas providências: avisar quem controla as fronteiras e recolher o passaporte. O prazo para a entrega é de 24 horas, e não de 48. Um prazo curto diminui a chance de fuga.",
+  "pegadinha": "Passar pelo prazo sem conferir, porque o resto do item está certo.",
+  "conhecimento": "O “prazo de 48 horas” aparece no CPP em outros pontos, como na decisão do juiz sobre a fiança (art. 322).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Proibição de ausentar-se da comarca",
+  "subassunto": "Finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada medida do art. 319 à sua finalidade.",
+  "enunciado": "A proibição de ausentar-se da comarca pode ser imposta, como cautelar diversa da prisão, quando a permanência do investigado for conveniente ou necessária para a investigação ou a instrução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa medida está no art. 319, IV, do CPP. O objetivo é manter a pessoa por perto, para que os atos da investigação ou do processo possam acontecer. A lei aceita tanto a necessidade quanto a conveniência. Não é preciso que a pessoa já tenha tentado fugir.",
+  "pegadinha": "Exigir prova de tentativa de fuga, que a lei não pede.",
+  "conhecimento": "Para evitar contato com a vítima ou com alguém ligado ao fato, a medida é outra: a do art. 319, III.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Infração sem pena de prisão",
+  "dificuldade": 5,
+  "raciocinio": "Olhar a pena prevista para a infração antes de pensar na medida.",
+  "enunciado": "As medidas cautelares pessoais, inclusive as diversas da prisão, não se aplicam à infração a que não for isolada, cumulativa ou alternativamente cominada pena privativa de liberdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se a infração nunca leva à prisão, nem no fim do processo, não faz sentido limitar a liberdade da pessoa no começo. É o que diz o art. 283, § 1º, do CPP. Um exemplo é ter droga para consumo pessoal, que não tem pena de prisão. É a ideia de proporcionalidade.",
+  "pegadinha": "Achar que a proibição vale só para a prisão preventiva.",
+  "conhecimento": "Basta haver prisão prevista, mesmo como alternativa à multa, para que a cautelar seja possível em tese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Fiança como cautelar",
+  "subassunto": "Cumulação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as finalidades e depois a possibilidade de somar medidas.",
+  "enunciado": "A fiança pode ser imposta, nas infrações que a admitem, para assegurar o comparecimento do acusado a atos do processo e evitar a obstrução do seu andamento, vedada a cumulação com outras medidas cautelares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As finalidades estão certas: são as do art. 319, VIII, do CPP. O fim contraria o § 4º do mesmo artigo, que permite somar a fiança a outras medidas cautelares. O juiz pode, por exemplo, fixar fiança e também proibir contato com a vítima.",
+  "pegadinha": "Achar que o pagamento da fiança libera a pessoa de qualquer outra obrigação.",
+  "conhecimento": "A fiança também serve quando há resistência injustificada à ordem do juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares reais",
+  "subassunto": "Sequestro e hipoteca legal",
+  "dificuldade": 5,
+  "raciocinio": "Testar a ressalva: ela facilitaria a fraude?",
+  "enunciado": "O sequestro recai sobre os bens imóveis adquiridos pelo indiciado com os proventos da infração, salvo se já transferidos a terceiro, ao passo que a hipoteca legal pode alcançar imóveis de origem lícita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A diferença entre as duas medidas está certa: o sequestro mira o que veio do crime, e a hipoteca legal garante a indenização com bens lícitos. O erro está na ressalva. O art. 125 do CPP diz que o sequestro cabe ainda que os bens já tenham sido transferidos a terceiro. Sem isso, bastaria passar o imóvel para outra pessoa.",
+  "pegadinha": "Aceitar a ressalva porque o restante do item está certo.",
+  "conhecimento": "O terceiro de boa-fé pode se defender por embargos (CPP, arts. 129 e 130).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Infração de menor potencial ofensivo",
+  "subassunto": "Conceito",
+  "dificuldade": 5,
+  "raciocinio": "Testar as duas partes: contravenção (todas) e crime (até dois anos).",
+  "enunciado": "Consideram-se infrações penais de menor potencial ofensivo todas as contravenções penais, independentemente da pena cominada, e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o conceito do art. 61 da Lei 9.099/1995. O limite de dois anos só vale para os crimes. As contravenções entram todas, mesmo que a pena passe disso. A multa junto com a prisão não muda nada. E “não superior a dois anos” inclui o crime com pena de exatos dois anos.",
+  "pegadinha": "Aplicar o limite de dois anos também às contravenções.",
+  "conhecimento": "Nessas infrações, o termo circunstanciado substitui, em regra, o inquérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Compromisso de comparecer ao juizado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas consequências do compromisso.",
+  "enunciado": "Lavrado o termo circunstanciado, se o autor do fato não puder ser imediatamente encaminhado ao juizado, mas assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, embora possa ser exigida fiança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei dá duas saídas: ir na hora ao juizado ou assumir o compromisso de comparecer. Uma delas basta. Cumprida qualquer uma, não há prisão em flagrante e também não se exige fiança (Lei 9.099/1995, art. 69, parágrafo único). O item acertou a primeira consequência e errou a segunda.",
+  "pegadinha": "Ver a fiança como troca pelo não encaminhamento imediato.",
+  "conhecimento": "Se o autor se recusar a ir e a se comprometer, o flagrante pode ser lavrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Natureza e lei estadual",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato apura o crime ou só registra a ocorrência.",
+  "enunciado": "Para o STF, a lavratura de termo circunstanciado não configura atividade investigativa, razão pela qual é válida lei estadual que atribua essa competência também à polícia militar e ao corpo de bombeiros militar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O termo circunstanciado só registra o fato: quem são os envolvidos, o que houve e quais provas existem. Para o STF, isso não é investigar, e por isso não é ato exclusivo da polícia judiciária. Com essa ideia, o Tribunal manteve lei estadual que dava a tarefa também a militares (ADI 5.637).",
+  "pegadinha": "Tratar o termo circunstanciado como um pequeno inquérito.",
+  "conhecimento": "Inquérito policial continua sendo presidido por delegado de polícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Lavratura pela PRF",
+  "dificuldade": 5,
+  "raciocinio": "Ligar a validade do decreto à natureza do termo circunstanciado.",
+  "enunciado": "O STF reconheceu a constitucionalidade de decreto federal que autoriza a Polícia Rodoviária Federal a lavrar termo circunstanciado de ocorrência, por entender que esse ato não é próprio das funções de polícia judiciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A questão chegou ao STF nas ADIs 6.245 e 6.264, contra o decreto que deu essa tarefa à PRF. O Tribunal manteve a regra, pelo mesmo motivo usado para a polícia militar: o termo registra o fato, mas não investiga. Na prática, isso evita levar uma ocorrência simples de rodovia até a delegacia.",
+  "pegadinha": "Concluir que a autorização dá à PRF poder de presidir inquérito.",
+  "conhecimento": "A PRF faz policiamento ostensivo. Investigar crimes federais cabe à Polícia Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Posse de droga para consumo pessoal",
+  "subassunto": "Recusa de comparecer",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei especial afasta a regra geral.",
+  "enunciado": "Surpreendido com droga para consumo pessoal, o agente será encaminhado ao juízo competente ou assumirá o compromisso de a ele comparecer e, caso se recuse, será autuado em flagrante, na forma da Lei dos Juizados Especiais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nas outras infrações de menor potencial ofensivo, a recusa pode levar ao flagrante. Aqui, não. A Lei de Drogas proíbe a prisão em flagrante de quem tem droga para uso próprio (Lei 11.343/2006, art. 48, § 2º). Como não existe pena de prisão para esse caso, não há flagrante nem diante da recusa.",
+  "pegadinha": "Aplicar a regra geral da Lei 9.099/1995 a um caso com regra própria.",
+  "conhecimento": "Na falta do juiz, a autoridade policial toma as providências no local, vedada a detenção do agente (art. 48, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Violência doméstica contra a mulher",
+  "dificuldade": 5,
+  "raciocinio": "Antes da pena, verificar se há violência doméstica contra a mulher.",
+  "enunciado": "A ameaça praticada pelo marido contra a esposa, no contexto de violência doméstica, por ter pena máxima inferior a dois anos, enseja a lavratura de termo circunstanciado, vedada apenas a aplicação da transação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pena baixa engana. O art. 41 da Lei Maria da Penha afasta toda a Lei 9.099/1995 nos crimes com violência doméstica contra a mulher, qualquer que seja a pena. Por isso, não cabe termo circunstanciado nem transação. O caminho é o auto de prisão em flagrante ou o inquérito.",
+  "pegadinha": "Olhar só para a pena máxima e esquecer o contexto do crime.",
+  "conhecimento": "Também não cabem a suspensão condicional do processo nem a composição civil dos danos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Afastamento do lar na Lei 9.099/1995",
+  "subassunto": "Quem decide",
+  "dificuldade": 5,
+  "raciocinio": "Conferir em qual lei o item se apoia e quem ela autoriza.",
+  "enunciado": "Nos termos da Lei dos Juizados Especiais, em caso de violência doméstica, a autoridade policial que lavrar o termo circunstanciado poderá determinar, como medida de cautela, o afastamento do autor do fato do lar ou local de convivência com a vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O afastamento do lar existe no art. 69, parágrafo único, da Lei 9.099/1995, mas quem o determina é o juiz. A autoridade policial registra o fato e encaminha o caso. Na Lei Maria da Penha, há uma regra própria que permite, em situações limitadas, o afastamento por delegado ou policial.",
+  "pegadinha": "Transferir para a polícia uma decisão que essa lei deu ao juiz.",
+  "conhecimento": "Na Lei Maria da Penha, o art. 12-C autoriza o delegado onde não há juiz na sede, e o policial quando também não há delegado disponível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Juizado especial criminal",
+  "subassunto": "Causa complexa",
+  "dificuldade": 5,
+  "raciocinio": "Separar o tipo da infração (pena) da complexidade do caso.",
+  "enunciado": "Se a complexidade ou as circunstâncias do caso não permitirem a formulação da denúncia oral, o Ministério Público poderá requerer ao juiz o encaminhamento das peças existentes ao juízo comum, ainda que se trate de infração de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O juizado foi feito para casos simples e rápidos. Se for preciso perícia difícil ou muita apuração, o rito curto não serve. O art. 77, § 2º, da Lei 9.099/1995 permite, então, mandar o caso ao juízo comum. A infração continua sendo de menor potencial ofensivo, mas segue outro caminho.",
+  "pegadinha": "Achar que a pena baixa prende o caso ao juizado.",
+  "conhecimento": "No juízo comum, o processo segue o procedimento sumário (CPP, art. 538).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Acidente de trânsito com vítima",
+  "subassunto": "Socorro e flagrante",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o art. 301 limita a regra pela pena do crime.",
+  "enunciado": "Ao condutor de veículo, no caso de acidente de trânsito de que resulte vítima, não se imporá a prisão em flagrante nem se exigirá fiança se prestar pronto e integral socorro, ainda que o crime não seja de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra está no art. 301 do CTB e vale também para o homicídio culposo na direção, que tem pena maior que dois anos. O objetivo é incentivar o motorista a ficar e ajudar. Para isso, o socorro deve ser imediato e completo. O caso continua a ser investigado: só não há flagrante nem fiança.",
+  "pegadinha": "Ligar esse benefício apenas às infrações de menor potencial ofensivo.",
+  "conhecimento": "Deixar de prestar socorro, quando era possível, aumenta a pena do homicídio culposo no trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Transação penal",
+  "subassunto": "Efeitos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três dados: reincidência, finalidade do registro e prazo.",
+  "enunciado": "A aceitação da proposta de transação penal, uma vez acolhida pelo juiz, não importa em reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na transação, a pessoa aceita cumprir uma pena de multa ou restritiva de direitos e o processo nem começa. Como não há condenação, não há reincidência nem maus antecedentes. O registro tem uma só função: evitar que ela use o mesmo benefício de novo em cinco anos (Lei 9.099/1995, art. 76, § 4º).",
+  "pegadinha": "Confundir aceitar a proposta com confessar ou ser condenado.",
+  "conhecimento": "A sanção também não gera efeitos civis. Quem quiser indenização deve propor ação própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Composição dos danos civis",
+  "subassunto": "Efeito sobre a ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se, naquela ação, existe queixa ou representação a renunciar.",
+  "enunciado": "Homologada pelo juiz, a composição dos danos civis terá eficácia de título executivo e, qualquer que seja a espécie de ação penal, acarretará a renúncia ao direito de queixa ou de representação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O acordo homologado vale mesmo como título, que pode ser executado no juízo cível. Mas a renúncia só ocorre na ação privada e na pública condicionada, em que a vítima tem algo a renunciar (Lei 9.099/1995, art. 74, parágrafo único). Na ação pública incondicionada, o acordo não impede o MP de agir.",
+  "pegadinha": "Estender o efeito a toda ação por causa do “qualquer que seja”.",
+  "conhecimento": "A sentença que homologa o acordo civil é irrecorrível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Juizado especial criminal",
+  "subassunto": "Conexão com outro crime",
+  "dificuldade": 5,
+  "raciocinio": "Separar mudança de competência de perda de benefício.",
+  "enunciado": "Reunidos os processos no tribunal do júri em decorrência de conexão entre um crime doloso contra a vida e uma infração de menor potencial ofensivo, fica afastada, quanto a esta, a aplicação da transação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A infração menor sai do juizado e segue com o crime mais grave. Mas a pessoa não perde os benefícios por causa dessa reunião. O art. 60, parágrafo único, da Lei 9.099/1995 manda observar, no juízo comum ou no júri, a transação penal e a composição dos danos civis.",
+  "pegadinha": "Achar que os benefícios só existem dentro do juizado.",
+  "conhecimento": "O que muda é o lugar do julgamento, e não os direitos ligados à infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Contagem de prazos",
+  "subassunto": "Prazo penal e prazo processual",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o prazo atinge o direito de punir ou só o andamento do processo.",
+  "enunciado": "No prazo decadencial para a queixa, inclui-se o dia do começo, por se tratar de prazo de natureza penal; no prazo para recorrer, ao contrário, não se computa o dia do começo, incluindo-se o do vencimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Prazo penal mexe com o direito de punir, como a decadência e a prescrição. Nele, o dia do começo já conta (CP, art. 10). Prazo processual regula atos do processo, como o recurso. Nele, o primeiro dia fica de fora e o último entra (CPP, art. 798, § 1º).",
+  "pegadinha": "Tratar a decadência como prazo processual porque a queixa inicia um processo.",
+  "conhecimento": "O prazo penal não é prorrogado quando termina em domingo ou feriado. O processual, sim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-02",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Contagem de prazos",
+  "subassunto": "Início com a intimação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a Súmula 710: vale o dia em que a pessoa foi intimada.",
+  "enunciado": "No processo penal, os prazos são contínuos e peremptórios e contam-se, quando a intimação é feita por oficial de justiça, da data da juntada aos autos do mandado devidamente cumprido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Contínuos e peremptórios” está certo: é o art. 798 do CPP. O começo da contagem está errado. A Súmula 710 do STF diz que, no processo penal, o prazo conta da data da intimação, e não da juntada do mandado ou da carta precatória. Contar da juntada é regra do processo civil.",
+  "pegadinha": "Usar no processo penal o marco do processo civil.",
+  "conhecimento": "Peremptório é o prazo que não pode ser aumentado por acordo das partes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-03",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Suspensão dos prazos no fim do ano",
+  "subassunto": "Réu preso",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as exceções: réu preso, Lei Maria da Penha e urgência.",
+  "enunciado": "Suspende-se o curso do prazo processual penal nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive nos processos que envolvam réus presos, quanto às prisões a eles vinculadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão existe e foi criada pela Lei 14.365/2022, no art. 798-A do CPP. Mas o próprio artigo traz exceções, e o réu preso é a primeira delas. Quem está preso não pode esperar um mês parado. Também correm normalmente os prazos da Lei Maria da Penha e das medidas urgentes.",
+  "pegadinha": "Ler “inclusive” como parte do período e não perceber que ele inclui o réu preso.",
+  "conhecimento": "Nesse período, também não se fazem audiências, com as mesmas exceções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-04",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Decisões judiciais",
+  "subassunto": "Pronúncia",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se, depois da decisão, o processo acaba ou segue.",
+  "enunciado": "A decisão de pronúncia, que encerra a primeira fase do procedimento do júri e submete o acusado a julgamento pelos jurados, classifica-se como interlocutória mista terminativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pronúncia encerra uma fase, mas o processo continua. Por isso, é interlocutória mista não terminativa. A terminativa encerra o processo sem julgar se o réu é culpado, como a decisão que rejeita a denúncia. O item descreveu bem a pronúncia e errou só a classificação.",
+  "pegadinha": "Confundir fim de uma fase com fim do processo.",
+  "conhecimento": "Interlocutória simples resolve uma questão sem encerrar fase nem processo, como a que recebe a denúncia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-05",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Decisões judiciais",
+  "subassunto": "Órgão que decide",
+  "dificuldade": 5,
+  "raciocinio": "Contar os órgãos, e não as pessoas.",
+  "enunciado": "A sentença proferida no tribunal do júri é subjetivamente complexa, pois resulta da decisão de mais de um órgão: aos jurados cabe decidir sobre o crime e a autoria, e ao juiz presidente, fixar a pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A classificação olha para quem decide. Simples é a decisão de um só juiz. Plúrima é a de um órgão colegiado, como uma turma de tribunal. Complexa é a que junta órgãos diferentes. No júri, os jurados dizem se houve crime e se o réu deve ser absolvido, e o juiz aplica a pena.",
+  "pegadinha": "Chamar de plúrima, por haver sete jurados.",
+  "conhecimento": "Plúrima: várias pessoas do mesmo órgão. Complexa: órgãos diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-06",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos do juiz",
+  "subassunto": "Despacho de mero expediente",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato decidiu alguma coisa.",
+  "enunciado": "Os despachos de mero expediente, que apenas impulsionam o processo sem resolver questão controvertida, são em regra irrecorríveis, ao contrário das decisões interlocutórias, que podem ser impugnadas nos casos previstos em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Despacho de mero expediente só faz o processo andar, como “dê-se vista ao MP”. Ele não decide nada contra ninguém, então não há o que recorrer. A decisão interlocutória resolve uma questão no meio do processo. No processo penal, ela só admite recurso quando a lei prevê, como nos casos do art. 581 do CPP.",
+  "pegadinha": "Achar que toda interlocutória tem recurso ou que todo despacho tem.",
+  "conhecimento": "Se o despacho causar tumulto no processo, pode caber correição parcial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-07",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Procedimentos comuns",
+  "subassunto": "Pena máxima de quatro anos",
+  "dificuldade": 5,
+  "raciocinio": "Testar o caso de exatos quatro anos.",
+  "enunciado": "O procedimento comum será ordinário quando o crime tiver sanção máxima cominada superior a quatro anos de pena privativa de liberdade e sumário quando for igual ou inferior a esse limite, ressalvadas as infrações de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha divisória está no lugar errado. Pelo art. 394, § 1º, do CPP, o ordinário vale para pena máxima igual ou superior a quatro anos, e o sumário, para pena inferior a quatro. Então, o crime com pena de exatos quatro anos segue o ordinário. O juizado fica com as infrações de até dois anos.",
+  "pegadinha": "Trocar “igual ou superior” por “superior”, que é o limite da prisão preventiva.",
+  "conhecimento": "O critério é a pena máxima prevista, e não o tipo de pena (reclusão ou detenção).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Lugar dos atos processuais",
+  "subassunto": "Residência do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei admite a exceção e exige necessidade.",
+  "enunciado": "Em caso de necessidade, as audiências, as sessões e os atos processuais poderão realizar-se na residência do juiz ou em outra casa por ele especialmente designada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é fazer os atos na sede do juízo ou do tribunal. O art. 792, § 2º, do CPP abre uma exceção para os casos de necessidade. Parece estranho, mas está na lei. Um exemplo seria um prédio interditado quando há um ato urgente a praticar.",
+  "pegadinha": "Marcar errado porque a situação parece absurda.",
+  "conhecimento": "Testemunha doente ou idosa, que não pode se deslocar, é ouvida onde estiver (CPP, art. 220).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-09",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Publicidade dos atos",
+  "subassunto": "Portas fechadas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a causa e depois quem pode tomar a iniciativa.",
+  "enunciado": "Se da publicidade da audiência puder resultar escândalo, inconveniente grave ou perigo de perturbação da ordem, o ato poderá ser realizado a portas fechadas, desde que haja requerimento da parte ou do Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As causas estão certas e vêm do art. 792, § 1º, do CPP. O erro é exigir pedido. O juiz, o tribunal, a câmara ou a turma também podem decidir de ofício, limitando o número de pessoas presentes. A publicidade é a regra, e essa é uma das suas exceções.",
+  "pegadinha": "Achar que o juiz só restringe a publicidade quando alguém pede.",
+  "conhecimento": "A Constituição permite limitar a publicidade para proteger a intimidade ou o interesse social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Carta precatória",
+  "subassunto": "Efeito sobre a instrução",
+  "dificuldade": 5,
+  "raciocinio": "Separar três momentos: expedição, fim do prazo e devolução.",
+  "enunciado": "A expedição de carta precatória para a oitiva de testemunha que more fora da jurisdição do juiz não suspende a instrução criminal, e, findo o prazo marcado, poderá realizar-se o julgamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A testemunha que mora em outra comarca é ouvida pelo juiz de lá, por carta precatória. Enquanto isso, o processo principal continua andando. Passado o prazo, o juiz pode julgar mesmo sem a resposta. Quando a carta voltar, ela é juntada aos autos, a todo tempo (CPP, art. 222, §§ 1º e 2º).",
+  "pegadinha": "Achar que o processo para até a devolução da carta.",
+  "conhecimento": "A defesa deve ser intimada da expedição da carta. Não é obrigatório intimá-la da data da audiência no outro juízo (Súmula 273 do STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Preclusão",
+  "subassunto": "Espécies",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar por que a parte não pode mais agir.",
+  "enunciado": "Interposto recurso dentro do prazo, a parte fica impedida de apresentar outro, mais completo, contra a mesma decisão, ainda que o prazo não se tenha esgotado, por força da preclusão lógica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O impedimento existe, mas o nome é outro. Quem já praticou o ato gastou a sua chance: é a preclusão consumativa. A lógica ocorre quando a parte faz algo que não combina com o ato seguinte, como aceitar a decisão e depois recorrer. A temporal é a perda pelo fim do prazo.",
+  "pegadinha": "Guardar o efeito e não conferir o nome da preclusão.",
+  "conhecimento": "Temporal: perdeu o prazo. Lógica: agiu de modo contrário. Consumativa: já praticou o ato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Termos do processo",
+  "subassunto": "Conclusão e vista",
+  "dificuldade": 5,
+  "raciocinio": "Ver para quem os autos vão: juiz ou parte.",
+  "enunciado": "O escrivão faz o termo de conclusão quando remete os autos ao juiz para que profira despacho ou decisão, e o termo de vista, quando os coloca à disposição do Ministério Público ou do advogado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Termo é o registro escrito de um ato do processo. “Autos conclusos” quer dizer que o processo está com o juiz, esperando uma decisão. “Vista” é a entrega para a parte ler e se manifestar. Já a juntada registra a entrada de um documento, e o desentranhamento, a sua retirada.",
+  "pegadinha": "Ler “conclusão” como fim do processo.",
+  "conhecimento": "Autuação é o termo que forma o processo, com capa e número.",
   "origem": "inedita"
  },
  {
