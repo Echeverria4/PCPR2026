@@ -7163,5 +7163,1125 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Testa a confusão entre quantidade de marcos (9) e quantidade de partes (10), além da armadilha de associar D₉ a 9%.",
   "conhecimento": "Os nove decis dividem o rol em dez partes de 10%, e o intervalo de D₁ (10%) a D₉ (90%) contém 80% dos dados.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-22-01-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda de dados brutos",
+  "subassunto": "Duas modas e média do conjunto",
+  "dificuldade": 5,
+  "raciocinio": "Contar as repetições, tirar a média das modas e depois a média geral.",
+  "enunciado": "Em dez abordagens, o número de ocupantes sem cinto foi 3, 5, 5, 7, 7, 7, 9, 9, 9 e 12, somadas as ocorrências por turno. Esse conjunto é bimodal, e a média aritmética das duas modas coincide com a média aritmética dos dez valores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a moda é o “mais pedido do cardápio”. Se dois pratos empatam no topo, há duas modas. A média é outra coisa: é dividir a conta em partes iguais.\nRegra: moda é o valor que mais se repete. Média = soma de todos os valores ÷ quantidade de valores.\nPasso 1: contar as repetições. O 7 aparece 3 vezes, e o 9 também. O 5 aparece só 2 vezes. Há duas modas: 7 e 9.\nPasso 2: média das modas. (7 + 9) ÷ 2 = 8.\nPasso 3: somar os dez valores. 3 + 5 + 5 + 7 + 7 + 7 + 9 + 9 + 9 + 12 = 73.\nPasso 4: média do conjunto. 73 ÷ 10 = 7,3.\nConclusão: o conjunto é mesmo bimodal, mas 8 é diferente de 7,3. O erro é achar que a moda dupla arrasta a média para o meio dela.\nRegra rápida: moda se conta, média se calcula. Uma não dá a outra.",
+  "pegadinha": "Confirmar as duas modas e aceitar o resto sem somar.",
+  "conhecimento": "Um conjunto pode ter uma, duas, várias ou nenhuma moda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-22-02-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda de dados com classes",
+  "subassunto": "Moda bruta e moda de Czuber",
+  "dificuldade": 5,
+  "raciocinio": "Achar a classe modal, as duas diferenças e aplicar a fórmula.",
+  "enunciado": "Na tabela de velocidades de um trecho, em km/h, há 8 veículos na classe 40 ⊢ 50, 20 na classe 50 ⊢ 60 e 12 na classe 60 ⊢ 70. Nessa tabela, a moda calculada pelo método de Czuber supera a moda bruta em 1 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a classe mais cheia é como o banco mais disputado do ônibus. Czuber ainda olha os vizinhos: a moda é puxada para o lado do vizinho mais cheio.\nFórmula: moda de Czuber = L + [d₁ ÷ (d₁ + d₂)] × h. L é o começo da classe mais cheia, d₁ é a diferença para a classe de antes, d₂ é a diferença para a de depois e h é a largura da classe. Moda bruta = meio da classe.\nPasso 1: classe mais cheia. É a 50 ⊢ 60, com 20 veículos. L = 50 e h = 10.\nPasso 2: moda bruta. (50 + 60) ÷ 2 = 55.\nPasso 3: diferenças. d₁ = 20 − 8 = 12 e d₂ = 20 − 12 = 8.\nPasso 4: Czuber. 50 + [12 ÷ (12 + 8)] × 10 = 50 + 0,6 × 10 = 56.\nPasso 5: comparar. 56 − 55 = 1 km/h.\nConclusão: a diferença é de 1 km/h, como diz o item. Quem troca d₁ por d₂ acha 54 e inverte o resultado.\nRegra rápida: em Czuber, a diferença para a classe anterior vai em cima da fração.",
+  "pegadinha": "Colocar d₂ no lugar de d₁ e achar 54 km/h.",
+  "conhecimento": "A moda de Czuber se aproxima da classe vizinha com maior frequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-22-03-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda de dados com classes",
+  "subassunto": "Relação de Pearson e assimetria",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a moda, ordenar as três medidas e ver para que lado a média foi.",
+  "enunciado": "Em uma distribuição moderadamente assimétrica, a mediana é 62 e a média é 65. Pela relação empírica de Pearson, a moda dessa distribuição é 56, o que caracteriza assimetria negativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: poucos valores muito altos puxam a média para cima, como um salário enorme em uma sala de salários comuns. A moda fica para trás, onde está a maioria.\nFórmula: moda = 3 × mediana − 2 × média. Ela é uma estimativa para distribuições com pouca assimetria.\nPasso 1: multiplicar. 3 × 62 = 186 e 2 × 65 = 130.\nPasso 2: subtrair. 186 − 130 = 56. Esse valor confere.\nPasso 3: colocar em ordem. Moda 56, mediana 62, média 65.\nPasso 4: ler a assimetria. Com a média acima da moda, a cauda está do lado dos valores altos. Isso é assimetria positiva, ou à direita.\nConclusão: a moda está certa, mas a assimetria é positiva. O item trocou o sinal no final.\nRegra rápida: média maior que a moda, assimetria positiva. Média menor que a moda, assimetria negativa.",
+  "pegadinha": "Conferir só a conta da moda e aceitar o nome da assimetria.",
+  "conhecimento": "O sinal da assimetria é o mesmo da diferença entre a média e a moda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-22-04-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda de variável nominal",
+  "subassunto": "Códigos numéricos em variável nominal",
+  "dificuldade": 5,
+  "raciocinio": "Classificar a variável antes de escolher a medida.",
+  "enunciado": "Em um levantamento com 45 carros, 30 motos e 25 caminhões, uma equipe atribuiu os códigos 1, 2 e 3, nessa ordem, aos tipos de veículo. Nesse caso, o valor 1,8, média dos códigos, é medida de posição adequada para a variável tipo de veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o número da camisa do jogador não mede nada. Somar a camisa 9 com a 10 não diz quem joga melhor. Os códigos dos veículos são só etiquetas.\nRegra: tipo de veículo é uma variável nominal: só tem nomes, sem ordem nem tamanho. Para ela, a única medida de posição que faz sentido é a moda, a categoria que mais aparece.\nPasso 1: conferir a conta. 45 × 1 + 30 × 2 + 25 × 3 = 180. 180 ÷ 100 = 1,8. A conta fecha.\nPasso 2: ver o sentido. O que seria um veículo de tipo 1,8? Nada. Se os códigos fossem 5, 1 e 9, a média mudaria, mas os veículos seriam os mesmos.\nPasso 3: usar a medida certa. A moda é carro, com 45 registros.\nConclusão: a conta está certa, mas a medida não serve. Código não transforma nome em quantidade.\nRegra rápida: variável de nomes só aceita moda.",
+  "pegadinha": "Conferir a conta, ver que 1,8 está certo e aceitar a conclusão.",
+  "conhecimento": "A mediana também não serve para variável nominal, pois não há ordem entre as categorias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-22-05-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Propriedades da moda",
+  "subassunto": "Mudança de escala com sinal negativo",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a expressão diretamente ao 18.",
+  "enunciado": "A moda de um conjunto de valores é 18. Se cada valor x for substituído por 50 − 2x, a moda do novo conjunto será 14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: se a loja muda todos os preços pela mesma regra, o preço mais comum também muda por essa regra. Quem era o mais repetido continua sendo.\nRegra: quando todos os valores passam pela mesma conta, a moda passa pela mesma conta. Isso vale também quando a conta tem sinal de menos.\nPasso 1: escrever a conta para a moda. Nova moda = 50 − 2 × 18.\nPasso 2: multiplicar primeiro. 2 × 18 = 36.\nPasso 3: subtrair. 50 − 36 = 14.\nConclusão: a nova moda é 14, como diz o item. Quem faz a subtração antes, (50 − 2) × 18, erra a ordem das contas. Quem inverte e faz 36 − 50 acha −14.\nRegra rápida: média, mediana e moda acompanham a mesma conta feita em todos os valores.",
+  "pegadinha": "Errar a ordem das operações ou achar que o sinal de menos impede a regra.",
+  "conhecimento": "As repetições não mudam, pois valores iguais continuam iguais depois da conta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-22-06-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda de dados com classes",
+  "subassunto": "Classes de larguras diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada frequência pela largura e comparar.",
+  "enunciado": "Em uma tabela com classes de amplitudes diferentes, há 30 casos em 0 ⊢ 20, 24 casos em 20 ⊢ 30 e 36 casos em 30 ⊢ 60. Nessa tabela, a classe modal é a 20 ⊢ 30, embora seja a de menor frequência absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um ônibus grande com 36 pessoas pode estar mais vazio que uma van com 24. Para saber onde está mais apertado, divida as pessoas pelo espaço.\nFórmula: densidade = número de casos ÷ largura da classe. Ela serve quando as classes têm larguras diferentes. A classe modal é a de maior densidade.\nPasso 1: classe 0 ⊢ 20. Largura 20. 30 ÷ 20 = 1,5.\nPasso 2: classe 20 ⊢ 30. Largura 10. 24 ÷ 10 = 2,4.\nPasso 3: classe 30 ⊢ 60. Largura 30. 36 ÷ 30 = 1,2.\nPasso 4: comparar. A maior densidade é 2,4, da classe 20 ⊢ 30.\nConclusão: a classe modal é a 20 ⊢ 30, mesmo com menos casos. O item está certo. Quem olha só a frequência escolhe a 30 ⊢ 60, que tem 36.\nRegra rápida: larguras iguais, olhe a frequência. Larguras diferentes, olhe a densidade.",
+  "pegadinha": "Escolher a classe com 36 casos sem notar que ela é três vezes mais larga.",
+  "conhecimento": "No histograma, a altura de cada barra é a densidade quando as classes têm larguras diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-08-1",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Mediana obtida pela relação de Pearson",
+  "dificuldade": 5,
+  "raciocinio": "Substituir os dois valores conhecidos e isolar a mediana.",
+  "enunciado": "Em uma distribuição levemente assimétrica, a média é 48 e a moda é 42. Pela relação empírica de Pearson, a mediana dessa distribuição é aproximadamente 45.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a mediana fica entre a moda e a média, mas não bem no meio. Ela mora mais perto da média, como quem prefere um dos dois vizinhos.\nFórmula: moda = 3 × mediana − 2 × média. Aqui já temos a moda e a média, então é preciso virar a conta para achar a mediana.\nPasso 1: colocar os números. 42 = 3 × mediana − 2 × 48.\nPasso 2: multiplicar. 2 × 48 = 96. Fica 42 = 3 × mediana − 96.\nPasso 3: passar o 96 para o outro lado, somando. 42 + 96 = 138. Então 3 × mediana = 138.\nPasso 4: dividir. 138 ÷ 3 = 46.\nConclusão: a mediana é cerca de 46, e não 45. O 45 vem de tirar a média simples entre 42 e 48.\nRegra rápida: a mediana fica a 1/3 do caminho que vai da média até a moda.",
+  "pegadinha": "Colocar a mediana bem no meio entre a moda e a média.",
+  "conhecimento": "A relação de Pearson é aproximada e vale para distribuições pouco assimétricas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-01-1",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância",
+  "subassunto": "Variância populacional e amostral",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a soma dos quadrados uma vez e dividir pelos dois números.",
+  "enunciado": "Em cinco turnos, um agente registrou 4, 6, 8, 10 e 12 autuações. Se esses valores forem tratados como uma amostra, a variância será 10, valor 25% maior que o da variância populacional calculada com os mesmos dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a variância mede o quanto os valores se espalham em volta da média, como pessoas que ficam perto ou longe do centro da sala.\nFórmula: variância = soma dos quadrados das distâncias até a média ÷ n. Para amostra, divide-se por n − 1. n é a quantidade de valores.\nPasso 1: média. (4 + 6 + 8 + 10 + 12) ÷ 5 = 40 ÷ 5 = 8.\nPasso 2: distâncias até a média. −4, −2, 0, 2 e 4.\nPasso 3: quadrados e soma. 16 + 4 + 0 + 4 + 16 = 40.\nPasso 4: variância populacional. 40 ÷ 5 = 8.\nPasso 5: variância amostral. 40 ÷ (5 − 1) = 40 ÷ 4 = 10.\nPasso 6: comparar. 10 ÷ 8 = 1,25, ou seja, 25% a mais.\nConclusão: os dois dados do item estão certos. Quem divide por 5 nos dois casos acha 8 e marca errado.\nRegra rápida: população divide por n. Amostra divide por n − 1.",
+  "pegadinha": "Usar n = 5 também para a amostra.",
+  "conhecimento": "A variância amostral é sempre maior que a populacional dos mesmos dados, se eles não forem todos iguais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-02-1",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Coeficiente de variação",
+  "subassunto": "Dispersão absoluta e relativa",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada desvio pela média do próprio trecho.",
+  "enunciado": "No trecho A, a velocidade média foi de 90 km/h, com desvio-padrão de 9 km/h. No trecho B, a média foi de 60 km/h, com desvio-padrão de 7,5 km/h. Assim, a dispersão absoluta é maior em A, mas a relativa é maior em B, com coeficiente de variação de 12,5%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: errar R$ 9 em uma compra de R$ 90 pesa menos do que errar R$ 7,50 em uma de R$ 60. O que conta é o tamanho do erro perto do total.\nFórmula: coeficiente de variação = desvio-padrão ÷ média. Ele sai em porcentagem e serve para comparar grupos com médias diferentes.\nPasso 1: dispersão absoluta. É o próprio desvio-padrão: 9 em A e 7,5 em B. Maior em A.\nPasso 2: trecho A. 9 ÷ 90 = 0,10 = 10%.\nPasso 3: trecho B. 7,5 ÷ 60 = 0,125 = 12,5%.\nPasso 4: comparar. 12,5% é maior que 10%.\nConclusão: maior dispersão absoluta em A e maior dispersão relativa em B, como diz o item. Quem olha só o desvio-padrão acha que A varia mais nos dois sentidos.\nRegra rápida: médias diferentes, compare pelo coeficiente de variação.",
+  "pegadinha": "Concluir que A varia mais só porque 9 é maior que 7,5.",
+  "conhecimento": "O coeficiente de variação não tem unidade, por isso compara até grandezas diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-03-1",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Propriedades da variância",
+  "subassunto": "Efeito no desvio-padrão",
+  "dificuldade": 5,
+  "raciocinio": "Tirar a raiz, multiplicar por 3 e ignorar o + 10.",
+  "enunciado": "Um conjunto de dados tem variância igual a 16. Se cada valor for multiplicado por 3 e, em seguida, somado a 10, o desvio-padrão do novo conjunto será igual a 22.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: se todos na fila dão dois passos para a frente, a distância entre eles não muda. Mas, se a fila é esticada como um elástico, a distância aumenta.\nRegra: somar o mesmo número não muda o desvio-padrão. Multiplicar por um número multiplica o desvio-padrão por ele, sem sinal. Na variância, multiplica pelo quadrado.\nPasso 1: desvio-padrão inicial. É a raiz da variância: √16 = 4.\nPasso 2: multiplicar por 3. 4 × 3 = 12.\nPasso 3: somar 10. Não muda nada. Continua 12.\nPasso 4: conferir pela variância. 16 × 3² = 16 × 9 = 144, e √144 = 12.\nConclusão: o novo desvio-padrão é 12, e não 22. O 22 vem de 4 × 3 + 10, somando o 10 que deveria ficar de fora.\nRegra rápida: soma desloca, multiplicação espalha. Só a multiplicação mexe no desvio.",
+  "pegadinha": "Aplicar a conta inteira, 4 × 3 + 10 = 22, como se fosse a média.",
+  "conhecimento": "Média e mediana sentem a soma. Variância e desvio-padrão não sentem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-03-2",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Propriedades da variância",
+  "subassunto": "Soma de constante e coeficiente de variação",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que acontece com o desvio e com a média em separado.",
+  "enunciado": "Somar uma mesma constante positiva a todos os valores de um conjunto de dados positivos e não todos iguais mantém o desvio-padrão e reduz o coeficiente de variação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: três irmãos têm 2, 4 e 6 anos. A diferença entre eles é grande perto da idade. Daqui a 50 anos, a diferença é a mesma, mas quase ninguém nota.\nRegra: coeficiente de variação = desvio-padrão ÷ média. Somar a mesma quantia sobe a média, mas não muda as distâncias entre os valores.\nPasso 1: desvio-padrão. Todos andam juntos, então o espalhamento é igual.\nPasso 2: média. Ela sobe exatamente a quantia somada.\nPasso 3: a divisão. Mesmo número em cima e número maior embaixo: o resultado diminui.\nPasso 4: exemplo. Desvio 5 e média 20 dão 25%. Somando 30, a média vira 50, e 5 ÷ 50 = 10%.\nConclusão: o desvio fica igual, e o coeficiente cai. O item está certo. O erro comum é achar que, se uma medida de dispersão não muda, a outra também não muda.\nRegra rápida: somar mexe no coeficiente de variação, porque mexe na média.",
+  "pegadinha": "Estender ao coeficiente de variação a regra de que a soma não altera a dispersão.",
+  "conhecimento": "Multiplicar todos os valores por um mesmo número positivo não muda o coeficiente de variação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-04-1",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância",
+  "subassunto": "Desvio-padrão a partir das somas",
+  "dificuldade": 5,
+  "raciocinio": "Dividir as duas somas por 20, subtrair e tirar a raiz.",
+  "enunciado": "Em um conjunto de 20 valores, a soma dos valores é 240, e a soma dos quadrados dos valores é 3.380. Nessa situação, o desvio-padrão populacional desse conjunto é igual a 5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: às vezes você não vê a lista, só o total no rodapé da nota. Com dois totais, dá para achar o espalhamento sem ver cada valor.\nFórmula: variância = média dos quadrados − quadrado da média. O desvio-padrão é a raiz da variância. Serve quando o item dá as somas prontas.\nPasso 1: média dos valores. 240 ÷ 20 = 12.\nPasso 2: média dos quadrados. 3.380 ÷ 20 = 169.\nPasso 3: quadrado da média. 12² = 144.\nPasso 4: variância. 169 − 144 = 25.\nPasso 5: desvio-padrão. √25 = 5.\nConclusão: o desvio-padrão é 5, como diz o item. Quem esquece de subtrair o quadrado da média faz √169 e acha 13. Quem para no passo 4 responde 25.\nRegra rápida: média dos quadrados menos quadrado da média. Nessa ordem, e depois a raiz.",
+  "pegadinha": "Parar na variância ou tirar a raiz de 169.",
+  "conhecimento": "A variância nunca é negativa. Se der negativa, a ordem da subtração foi trocada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-05-1",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância relativa",
+  "subassunto": "Divisão pelo quadrado da média",
+  "dificuldade": 5,
+  "raciocinio": "Elevar a média ao quadrado, dividir e conferir pelo coeficiente de variação.",
+  "enunciado": "Um conjunto de dados tem média 20 e variância 36. A variância relativa desse conjunto é igual a 1,8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para comparar uma área com outra, as duas precisam estar em metros quadrados. A variância já vem ao quadrado, então a média também precisa ir ao quadrado.\nFórmula: variância relativa = variância ÷ média². Ela é o mesmo que o coeficiente de variação ao quadrado e não tem unidade.\nPasso 1: quadrado da média. 20² = 400.\nPasso 2: dividir. 36 ÷ 400 = 0,09.\nPasso 3: conferir pelo outro caminho. Desvio-padrão: √36 = 6. Coeficiente de variação: 6 ÷ 20 = 0,3. Ao quadrado: 0,3² = 0,09.\nConclusão: a variância relativa é 0,09, e não 1,8. O 1,8 vem de dividir 36 por 20, sem elevar a média ao quadrado.\nRegra rápida: variância relativa é o coeficiente de variação ao quadrado.",
+  "pegadinha": "Dividir a variância pela média simples: 36 ÷ 20 = 1,8.",
+  "conhecimento": "Desvio se divide pela média. Variância se divide pela média ao quadrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-23-06-1",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Amplitudes",
+  "subassunto": "Efeito do aumento do maior valor",
+  "dificuldade": 5,
+  "raciocinio": "Ver quais valores entram em cada medida.",
+  "enunciado": "Em um rol de 11 velocidades, o primeiro quartil é o 3º termo, e o terceiro quartil é o 9º. Se apenas o maior valor for aumentado, a amplitude total crescerá, ao passo que a amplitude interquartílica e o desvio-padrão permanecerão inalterados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma fila por altura, troque só o mais alto por um gigante. Quem está no meio da fila não percebe, mas a diferença entre o primeiro e o último aumenta.\nRegra: amplitude total = maior − menor. Amplitude interquartílica = terceiro quartil − primeiro quartil. O desvio-padrão usa todos os valores.\nPasso 1: amplitude total. O maior subiu, então ela cresce.\nPasso 2: amplitude interquartílica. Usa só o 9º e o 3º termos. O 11º não entra, então ela não muda.\nPasso 3: desvio-padrão. Ele depende de todos os valores. O 11º, que já era o maior, se afasta ainda mais da média, e o desvio aumenta.\nConclusão: as duas amplitudes estão certas, mas o desvio-padrão muda. O erro está na última parte.\nRegra rápida: quartis resistem a valor extremo. Média, desvio-padrão e amplitude total não resistem.",
+  "pegadinha": "Colocar o desvio-padrão no grupo das medidas que não sentem valores extremos.",
+  "conhecimento": "Por resistir a valores extremos, a amplitude interquartílica é usada quando há dados muito fora do padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-01-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Princípio multiplicativo",
+  "subassunto": "Senha par sem zero na frente",
+  "dificuldade": 5,
+  "raciocinio": "Dividir em dois casos, multiplicar em cada um e somar.",
+  "enunciado": "Uma senha tem quatro algarismos distintos, não começa por zero e forma um número par. Nessas condições, há 2.296 senhas possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o zero é aquele convidado que serve para o fim, mas não pode entrar na frente. Por isso ele merece uma conta só dele.\nRegra: multiplique as opções de cada posição. Se o zero muda as opções, separe em dois casos e some no final.\nPasso 1: senhas que terminam em zero. Último: 1 opção. Primeiro: 9 (de 1 a 9). Segundo: 8. Terceiro: 7. Total: 9 × 8 × 7 = 504.\nPasso 2: senhas que terminam em 2, 4, 6 ou 8. Último: 4 opções. Primeiro: 8, pois saem o zero e o que já foi usado. Segundo: 8, pois o zero agora pode entrar. Terceiro: 7.\nPasso 3: multiplicar. 4 × 8 × 8 × 7 = 1.792.\nPasso 4: somar os casos. 504 + 1.792 = 2.296.\nConclusão: o total é 2.296, como diz o item. Quem faz tudo de uma vez, 9 × 8 × 7 × 5 = 2.520, erra porque o zero altera as opções da primeira posição.\nRegra rápida: número par com zero proibido na frente, separe “termina em zero” de “não termina em zero”.",
+  "pegadinha": "Tratar o zero igual aos outros pares e fazer uma conta só.",
+  "conhecimento": "Comece a contar pela posição com mais restrições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-02-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação",
+  "subassunto": "Anagramas com letras iguais separadas",
+  "dificuldade": 5,
+  "raciocinio": "Corrigir o total pela repetição e depois tirar os casos com as letras juntas.",
+  "enunciado": "O número de anagramas da palavra BALIZA em que as duas letras A não aparecem juntas é igual a 600.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: trocar de lugar duas camisas brancas iguais não muda a gaveta. Com as duas letras A é a mesma coisa: trocar uma pela outra não cria palavra nova.\nFórmula: anagramas = n! ÷ 2! quando uma letra aparece 2 vezes. n é o número de letras, e n! = n × (n − 1) × … × 1. Separados = total − juntos.\nPasso 1: total de anagramas. BALIZA tem 6 letras, com dois A. 6! ÷ 2! = 720 ÷ 2 = 360.\nPasso 2: as duas letras A juntas. Viram um bloco. Bloco, B, L, I e Z são 5 peças: 5! = 120.\nPasso 3: separadas. 360 − 120 = 240.\nConclusão: são 240 anagramas, e não 600. O 600 vem de 720 − 120, sem dividir o total por 2! por causa das letras iguais.\nRegra rápida: letra repetida, divida pelo fatorial de quantas vezes ela aparece.",
+  "pegadinha": "Usar 6! = 720 como total, ignorando a letra repetida.",
+  "conhecimento": "No bloco AA não se multiplica por 2, pois trocar letras iguais não muda nada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-03-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Combinação",
+  "subassunto": "Pelo menos um integrante de um grupo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o total e descontar as comissões só de agentes.",
+  "enunciado": "Uma comissão de 4 pessoas será formada a partir de 7 agentes e 3 inspetores. O número de comissões distintas com pelo menos um inspetor é igual a 252.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: se você escolhe primeiro o inspetor João e depois Maria, ou primeiro Maria e depois João, a comissão é a mesma. Contar as duas é contar repetido.\nFórmula: pelo menos um = todas − nenhuma. C(n, p) conta os grupos de p pessoas entre n, sem ligar para a ordem.\nPasso 1: todas as comissões. C(10, 4) = (10 × 9 × 8 × 7) ÷ (4 × 3 × 2 × 1) = 5.040 ÷ 24 = 210.\nPasso 2: comissões sem inspetor. Só agentes: C(7, 4) = 35.\nPasso 3: subtrair. 210 − 35 = 175.\nConclusão: são 175 comissões. Repare que 252 é mais do que todas as comissões possíveis, que são 210. Ele vem de 3 × C(9, 3) = 3 × 84: escolher um inspetor e completar com qualquer pessoa, o que conta várias comissões mais de uma vez.\nRegra rápida: em “pelo menos um”, faça o total menos nenhum.",
+  "pegadinha": "Fixar um inspetor e completar com os 9 restantes.",
+  "conhecimento": "Reservar uma vaga para um dos inspetores gera repetição quando entram dois ou mais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-04-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Arranjo",
+  "subassunto": "Rotas diferentes com restrição",
+  "dificuldade": 5,
+  "raciocinio": "Contar as opções rota por rota, da mais restrita para a mais livre.",
+  "enunciado": "De 8 viaturas, 3 serão escaladas, uma para cada rota: norte, centro e sul. Se duas das 8 não podem fazer a rota norte, há 252 modos de realizar essa escala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ao arrumar a mesa, coloque primeiro quem tem exigência. Quem aceita qualquer lugar fica para o fim.\nRegra: rotas diferentes, então a ordem importa. Multiplique as opções de cada rota, começando pela que tem restrição.\nPasso 1: rota norte. Das 8 viaturas, 2 não podem. Sobram 6 opções.\nPasso 2: rota centro. Uma viatura já saiu, e as outras 7 podem, até as duas restritas. São 7 opções.\nPasso 3: rota sul. Sobram 6 opções.\nPasso 4: multiplicar. 6 × 7 × 6 = 252.\nConclusão: são 252 modos, como diz o item. Quem ignora a restrição acha 8 × 7 × 6 = 336. Quem tira as duas viaturas de todas as rotas acha 6 × 5 × 4 = 120.\nRegra rápida: comece pela posição com restrição e só depois preencha as livres.",
+  "pegadinha": "Tirar as duas viaturas da escala inteira, e não só da rota norte.",
+  "conhecimento": "Quando cada vaga tem um nome ou função, trocar as pessoas de vaga cria outra escala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-05-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação circular",
+  "subassunto": "Duas pessoas separadas na mesa redonda",
+  "dificuldade": 5,
+  "raciocinio": "Achar o total circular, achar os juntos e subtrair.",
+  "enunciado": "Sete agentes vão sentar-se em volta de uma mesa redonda, e dois deles não podem ficar lado a lado. Se não se contam como diferentes as arrumações obtidas por rotação, há 480 modos de acomodá-los.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na mesa redonda não há cabeceira. Se todo mundo anda uma cadeira, os vizinhos continuam iguais, e a arrumação é a mesma.\nFórmula: em círculo, n pessoas se arrumam de (n − 1)! modos. Separados = total − juntos.\nPasso 1: total em círculo. (7 − 1)! = 6! = 720.\nPasso 2: os dois juntos. Viram um bloco. Bloco mais 5 pessoas são 6 peças: (6 − 1)! = 120.\nPasso 3: dentro do bloco, os dois podem trocar de lugar. 120 × 2 = 240.\nPasso 4: separados. 720 − 240 = 480.\nConclusão: são 480 modos, como diz o item. Quem esquece a troca dentro do bloco faz 720 − 120 = 600. Quem usa 7! trata a mesa como se fosse fila.\nRegra rápida: mesa redonda, tire 1 antes do fatorial. Bloco de duas pessoas, multiplique por 2.",
+  "pegadinha": "Esquecer de multiplicar por 2 ou usar 7! no lugar de 6!.",
+  "conhecimento": "Quando a condição é “não ficar junto”, conte os juntos e desconte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-06-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Partições",
+  "subassunto": "Distribuição com mínimo por posto",
+  "dificuldade": 5,
+  "raciocinio": "Descontar os 8 cones e repartir os 4 restantes.",
+  "enunciado": "Doze cones idênticos serão distribuídos entre quatro postos, de modo que cada posto receba no mínimo dois cones. Há 35 distribuições possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: antes de repartir os doces, dê a cada criança o mínimo prometido. Depois, divida só o que sobrou, do jeito que quiser.\nFórmula: para repartir n objetos iguais entre k lugares, aceitando zero: C(n + k − 1, k − 1). O truque é pensar nos objetos e em k − 1 divisórias em fila.\nPasso 1: entregar o mínimo. 4 postos × 2 cones = 8 cones.\nPasso 2: ver o que sobra. 12 − 8 = 4 cones, agora sem exigência.\nPasso 3: usar a fórmula com n = 4 e k = 4. C(4 + 4 − 1, 4 − 1) = C(7, 3).\nPasso 4: calcular. (7 × 6 × 5) ÷ (3 × 2 × 1) = 210 ÷ 6 = 35.\nConclusão: são 35 distribuições, como diz o item. Quem ignora o mínimo e reparte os 12 cones livremente acha C(15, 3) = 455.\nRegra rápida: objetos iguais com mínimo, entregue o mínimo primeiro e reparta só o resto.",
+  "pegadinha": "Aplicar a fórmula aos 12 cones e esquecer o mínimo de dois.",
+  "conhecimento": "Como os cones são iguais, só importa quantos cada posto recebe, e não quais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-07-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Lema de Kaplansky",
+  "subassunto": "Dias de plantão não consecutivos",
+  "dificuldade": 5,
+  "raciocinio": "Achar as folgas, contar os vãos e escolher.",
+  "enunciado": "Em um período de 10 dias seguidos, um agente fará 4 plantões, sem que dois deles caiam em dias consecutivos. O número de escalas possíveis é igual a 15.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em 6 cadeiras ocupadas em fila. Os plantões entram nos vãos entre elas e também nas duas pontas. Assim, dois plantões nunca ficam grudados.\nFórmula: C(n − p + 1, p). n é o total de dias e p é o número de plantões. O + 1 aparece porque há um vão a mais que o número de dias de folga.\nPasso 1: dias de folga. 10 − 4 = 6.\nPasso 2: vãos em volta das 6 folgas. Um antes, um depois e cinco no meio: 7 vãos.\nPasso 3: escolher 4 vãos para os plantões. C(7, 4) = C(7, 3) = (7 × 6 × 5) ÷ 6 = 35.\nConclusão: são 35 escalas, e não 15. O 15 é C(6, 4) e vem de esquecer o + 1, ou seja, uma das pontas.\nRegra rápida: sem dois seguidos, conte os vãos: folgas mais 1.",
+  "pegadinha": "Usar as 6 folgas como se fossem 6 vãos.",
+  "conhecimento": "Sem a restrição, seriam C(10, 4) = 210 escalas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-24-08-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Princípio da casa dos pombos",
+  "subassunto": "Garantia de quatro da mesma unidade",
+  "dificuldade": 5,
+  "raciocinio": "Testar com 81: 3 por unidade, sem nenhuma com 4.",
+  "enunciado": "Um curso reúne agentes lotados nas 27 unidades da Federação. A presença de 81 agentes é suficiente para garantir que pelo menos quatro deles sejam da mesma unidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense no azar máximo. Ao tirar meias da gaveta no escuro, o pior é pegar uma de cada cor. A garantia só vem depois que o azar acaba.\nRegra: para garantir k iguais entre n grupos, o mínimo é n × (k − 1) + 1. n é o número de grupos e k é quantos iguais se quer.\nPasso 1: pior caso. Cada unidade já tem 3 agentes, mas nenhuma chegou a 4.\nPasso 2: contar esse pior caso. 27 × 3 = 81 agentes.\nPasso 3: com 81, ainda é possível não haver 4 da mesma unidade. Falta 1 agente para quebrar o azar.\nPasso 4: o mínimo é 81 + 1 = 82.\nConclusão: 81 ainda não garante. É preciso 82. O item parou no pior caso e esqueceu de somar 1.\nRegra rápida: monte o pior caso possível e some 1.",
+  "pegadinha": "Esquecer o + 1 e tratar o pior caso como garantia.",
+  "conhecimento": "Garantir é valer em todos os casos, até no mais azarado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-022-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Placas com algarismos distintos e final par",
+  "dificuldade": 5,
+  "raciocinio": "Escolher o último algarismo, depois os outros dois e por fim a letra.",
+  "enunciado": "No padrão letra, letra, letra, algarismo, letra, algarismo, algarismo, com 26 letras e 10 algarismos, há 9.360 placas com as três primeiras letras já fixadas, os três algarismos distintos entre si e o último algarismo par.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: preencha a placa como um formulário. Comece pelo campo com mais exigências, que é o último, e deixe os livres para o fim.\nRegra: multiplique as opções de cada posição, descontando o que já foi usado quando não pode repetir.\nPasso 1: três primeiras letras. Já estão fixadas: 1 opção.\nPasso 2: último algarismo. Precisa ser par: 0, 2, 4, 6 ou 8. São 5 opções.\nPasso 3: outros dois algarismos, sem repetir. Sobram 9 opções para um e 8 para o outro. 9 × 8 = 72.\nPasso 4: quarta letra, livre. 26 opções.\nPasso 5: multiplicar tudo. 5 × 72 × 26 = 360 × 26 = 9.360.\nConclusão: são 9.360 placas, como diz o item. Quem começa pelo primeiro algarismo faz 10 × 9 × 5 = 450 e acha 11.700, porque não percebe que algum par já pode ter sido usado.\nRegra rápida: comece sempre pela posição com restrição.",
+  "pegadinha": "Multiplicar 10 × 9 × 5 e deixar a restrição para o fim.",
+  "conhecimento": "Aqui o zero pode aparecer em qualquer posição, pois placa não é número.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-023-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Dupla que só participa junta",
+  "dificuldade": 5,
+  "raciocinio": "Separar em dois casos, contar e somar.",
+  "enunciado": "Uma equipe de 4 pessoas será formada a partir de 8 policiais, entre os quais João e Maria, que só aceitam participar se ambos forem escolhidos. Nessas condições, há 30 equipes possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um casal que só vai à festa junto. Ou vão os dois, ou não vai nenhum. São duas histórias, e cada uma tem a sua conta.\nFórmula: C(n, p) conta os grupos de p pessoas entre n, sem ligar para a ordem. Casos que não acontecem juntos se somam.\nPasso 1: João e Maria na equipe. Faltam 2 vagas para os outros 6 policiais. C(6, 2) = (6 × 5) ÷ 2 = 15.\nPasso 2: nenhum dos dois na equipe. As 4 vagas saem dos outros 6. C(6, 4) = C(6, 2) = 15.\nPasso 3: somar. 15 + 15 = 30.\nConclusão: são 30 equipes, como diz o item. Quem só pensa nos dois dentro acha 15. Quem ignora a condição acha C(8, 4) = 70.\nRegra rápida: “só juntos” quer dizer dois casos: os dois dentro ou os dois fora.",
+  "pegadinha": "Esquecer as equipes sem João e sem Maria.",
+  "conhecimento": "C(6, 4) = C(6, 2), pois escolher 4 para entrar é o mesmo que escolher 2 para ficar de fora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-pcpr26-q27-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Três elementos dois a dois separados",
+  "dificuldade": 5,
+  "raciocinio": "Arrumar as comuns, contar os vãos e encaixar as blindadas.",
+  "enunciado": "Seis viaturas distintas, três delas blindadas, serão estacionadas lado a lado, sem que duas blindadas quaisquer fiquem em vagas vizinhas. Há 576 maneiras de estacioná-las.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: três crianças que brigam não podem sentar coladas. Sente primeiro as calmas e depois encaixe cada briguenta em um vão diferente.\nRegra: para deixar elementos separados, arrume os outros primeiro e coloque os restritos nos vãos, no máximo um por vão.\nPasso 1: arrumar as 3 comuns. 3! = 3 × 2 × 1 = 6.\nPasso 2: contar os vãos. Antes, entre e depois das três: 4 vãos.\nPasso 3: colocar as 3 blindadas em vãos diferentes, com ordem. 4 × 3 × 2 = 24.\nPasso 4: multiplicar. 6 × 24 = 144.\nConclusão: são 144 maneiras. O 576 vem de 720 − 144, em que se tiram só os casos com as três blindadas juntas, 4! × 3! = 144. Nessa conta ainda sobram casos com duas coladas e a outra longe, e eles são proibidos.\nRegra rápida: “nenhuma vizinha de outra” se resolve pelos vãos, e não pelo total menos todas juntas.",
+  "pegadinha": "Descontar apenas o bloco das três blindadas.",
+  "conhecimento": "O total menos os casos juntos só funciona quando há dois elementos restritos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-006-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Número de participantes pelos cumprimentos",
+  "dificuldade": 5,
+  "raciocinio": "Montar a equação e testar n = 12.",
+  "enunciado": "Em uma reunião, cada participante cumprimentou todos os demais com um único aperto de mão. Se houve 66 apertos de mão, havia 12 participantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um aperto de mão precisa de duas pessoas. João com Maria e Maria com João é o mesmo aperto, então não se conta duas vezes.\nFórmula: C(n, 2) = n × (n − 1) ÷ 2. n é o número de pessoas. Divide-se por 2 porque cada par apareceria duas vezes.\nPasso 1: montar a conta. n × (n − 1) ÷ 2 = 66.\nPasso 2: passar o 2 para o outro lado. n × (n − 1) = 132.\nPasso 3: procurar dois números seguidos que multiplicados dão 132. 12 × 11 = 132.\nPasso 4: ler a resposta. n = 12.\nConclusão: havia 12 pessoas, como diz o item. Para conferir: 12 × 11 ÷ 2 = 66. Quem esquece de dividir por 2 procura dois números seguidos que dão 66 e não acha.\nRegra rápida: apertos de mão, jogos e duplas: n × (n − 1) ÷ 2.",
+  "pegadinha": "Esquecer a divisão por 2 ou responder 11.",
+  "conhecimento": "A mesma conta vale para turno único de campeonato, em que cada time enfrenta o outro uma vez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-013-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Ordem relativa em uma fila",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 6! e dividir pela quantidade de ordens dos dois.",
+  "enunciado": "Seis policiais, entre eles João e Maria, posam lado a lado para uma foto. O número de disposições em que João fica em alguma posição à esquerda de Maria, com ou sem alguém entre eles, é igual a 120.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: olhe todas as fotos possíveis. Em metade delas João está à esquerda de Maria. Na outra metade, à direita. Trocar os dois leva uma metade na outra.\nFórmula: total de filas = n! = n × (n − 1) × … × 1. Se só importa a ordem entre duas pessoas, divida por 2.\nPasso 1: total de filas com 6 pessoas. 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.\nPasso 2: metade tem João à esquerda. 720 ÷ 2 = 360.\nConclusão: são 360 disposições, e não 120. O 120 é 5! e conta só as filas em que João está colado à esquerda de Maria, como um bloco. O item avisa que pode haver gente entre eles.\nRegra rápida: “à esquerda de” não é “ao lado de”. Para a ordem de duas pessoas, divida o total por 2.",
+  "pegadinha": "Tratar João e Maria como bloco, o que exige que fiquem colados.",
+  "conhecimento": "Para três pessoas em uma ordem fixa, divide-se por 3! = 6.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-017-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Cargos distintos e comissão sem cargos",
+  "dificuldade": 5,
+  "raciocinio": "Calcular os dois totais e dividir.",
+  "enunciado": "O número de modos de escolher, entre 10 candidatos, um presidente, um relator e um secretário é seis vezes o número de comissões de três pessoas, sem distinção de função, que podem ser formadas com esses candidatos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: três amigos formam um só grupo. Mas, se um dirige, outro lê o mapa e outro cuida da música, o mesmo trio pode se dividir de vários jeitos.\nFórmula: com cargos, a ordem importa: multiplique as opções. Sem cargos, divida por 3!, que é o número de ordens de 3 pessoas.\nPasso 1: com cargos. 10 × 9 × 8 = 720.\nPasso 2: sem cargos. 720 ÷ (3 × 2 × 1) = 720 ÷ 6 = 120.\nPasso 3: comparar. 720 ÷ 120 = 6.\nConclusão: é seis vezes, como diz o item. Cada comissão de 3 pessoas rende 6 divisões de cargos. Quem responde 3 vezes pensa no número de cargos, e não no número de ordens.\nRegra rápida: com cargo, arranjo. Sem cargo, combinação. Um é p! vezes o outro.",
+  "pegadinha": "Achar que a razão é 3, por serem três cargos.",
+  "conhecimento": "Arranjo = combinação × p!, em que p é o número de escolhidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-018-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Cinco corredores em sete raias",
+  "dificuldade": 5,
+  "raciocinio": "Contar as raias disponíveis para cada corredor.",
+  "enunciado": "Cinco corredores serão distribuídos em uma pista de sete raias, no máximo um por raia. Como duas raias ficarão vazias, o número de distribuições possíveis é C(7, 5) = 21.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: escolher quais cadeiras serão usadas é só metade do trabalho. Falta dizer quem senta em cada uma.\nRegra: se as pessoas são diferentes e os lugares também, trocar duas pessoas de lugar cria outra distribuição. Então a ordem importa, e se usa arranjo.\nPasso 1: primeiro corredor. 7 raias para escolher.\nPasso 2: segundo, terceiro, quarto e quinto. Sobram 6, 5, 4 e 3 raias.\nPasso 3: multiplicar. 7 × 6 × 5 × 4 × 3 = 2.520.\nPasso 4: conferir pelo outro caminho. C(7, 5) = 21 modos de escolher as raias, vezes 5! = 120 modos de pôr os corredores nelas. 21 × 120 = 2.520.\nConclusão: são 2.520 distribuições. O 21 só diz quais raias serão usadas e esquece quem corre em cada uma.\nRegra rápida: pessoas diferentes em lugares diferentes, multiplique as opções.",
+  "pegadinha": "Aceitar a combinação porque duas raias ficam vazias.",
+  "conhecimento": "Raia vazia muda o número de opções, mas não faz a ordem deixar de importar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-01-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Senhas com algum algarismo repetido",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o total, os sem repetição e a diferença.",
+  "enunciado": "Entre todas as senhas de quatro algarismos, admitidos zeros à esquerda, menos da metade tem pelo menos um algarismo repetido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: contar quem repete é difícil, porque há muitos jeitos de repetir. Contar quem não repete é um caminho só. Depois, tire do total.\nRegra: pelo menos um repetido = total − nenhum repetido.\nPasso 1: total de senhas. 10 × 10 × 10 × 10 = 10.000.\nPasso 2: senhas sem repetição. 10 × 9 × 8 × 7 = 5.040.\nPasso 3: com pelo menos um repetido. 10.000 − 5.040 = 4.960.\nPasso 4: comparar com a metade. Metade de 10.000 é 5.000, e 4.960 é menor.\nConclusão: é menos da metade, por pouco. O item está certo. Quem tira o zero da primeira posição usa outro total e chega a outra proporção, mas o item admite zeros à esquerda.\nRegra rápida: “pelo menos um repetido” é o total menos “todos diferentes”.",
+  "pegadinha": "Estimar no olho e achar que a maioria das senhas tem repetição.",
+  "conhecimento": "Senha pode começar por zero. Número de quatro algarismos não pode.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-02-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Vogais nas pontas com letra repetida",
+  "dificuldade": 5,
+  "raciocinio": "Resolver primeiro as pontas, depois o meio, e dividir por 2.",
+  "enunciado": "O número de anagramas da palavra VIATURA que começam e terminam por vogal é igual a 1.440.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pinte um A de azul e o outro de vermelho. Você contaria palavras diferentes, mas, sem as cores, elas são a mesma. Por isso é preciso dividir.\nRegra: multiplique as opções de cada posição como se as letras fossem todas diferentes. No fim, divida pelo fatorial das repetições. O A aparece 2 vezes, então divida por 2! = 2.\nPasso 1: separar as letras. Vogais: I, A, U e A, que são 4. Consoantes: V, T e R.\nPasso 2: pontas. 4 opções para a primeira posição e 3 para a última. 4 × 3 = 12.\nPasso 3: as 5 letras que sobram, no meio. 5! = 120.\nPasso 4: multiplicar. 12 × 120 = 1.440.\nPasso 5: corrigir a repetição do A. 1.440 ÷ 2 = 720.\nConclusão: são 720 anagramas. O 1.440 é o número antes da correção e conta cada anagrama duas vezes.\nRegra rápida: letra repetida na palavra, a última conta é sempre a divisão.",
+  "pegadinha": "Parar em 1.440 e esquecer que há dois A.",
+  "conhecimento": "A divisão por 2! vale aqui porque todo anagrama contado aparece em dobro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-03-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Integrante obrigatório em funções distintas",
+  "dificuldade": 5,
+  "raciocinio": "Colocar João primeiro e conferir com o total menos as escalas sem ele.",
+  "enunciado": "Entre 7 policiais, serão escolhidos um motorista, um comandante e um patrulheiro, funções exercidas por pessoas diferentes. O número de escalas em que João, um dos 7, ocupa uma dessas funções é igual a 30.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: João vai jogar, isso é certo. Mas em que posição? Se você não disser, ainda faltam jeitos para contar.\nRegra: primeiro conte as funções que João pode ocupar. Depois preencha as outras com quem sobrou. Multiplique tudo.\nPasso 1: função de João. Motorista, comandante ou patrulheiro: 3 opções.\nPasso 2: segunda função. Sobram 6 policiais.\nPasso 3: terceira função. Sobram 5 policiais.\nPasso 4: multiplicar. 3 × 6 × 5 = 90.\nPasso 5: conferir pelo total. Todas as escalas: 7 × 6 × 5 = 210. Sem João: 6 × 5 × 4 = 120. 210 − 120 = 90.\nConclusão: são 90 escalas, e não 30. O 30 vem de 6 × 5, que prende João em uma só função.\nRegra rápida: pessoa obrigatória com funções diferentes, multiplique também pelas funções dela.",
+  "pegadinha": "Contar só as outras duas vagas e esquecer as 3 posições de João.",
+  "conhecimento": "Se não houvesse funções, bastaria escolher os outros dois: C(6, 2) = 15.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-04-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "No máximo um integrante de um grupo",
+  "dificuldade": 5,
+  "raciocinio": "Listar os dois casos, contar e somar.",
+  "enunciado": "Uma comissão de 4 pessoas, sem cargos, será formada a partir de 6 soldados e 4 cabos. O número de comissões com no máximo um cabo é igual a 95.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “no máximo um” é zero ou um. Muita gente esquece o zero, como quem esquece que a geladeira também pode estar vazia.\nFórmula: C(n, p) conta os grupos de p pessoas entre n, sem ligar para a ordem. Dentro do caso, multiplique. Entre casos, some.\nPasso 1: nenhum cabo. As 4 pessoas são soldados: C(6, 4) = C(6, 2) = (6 × 5) ÷ 2 = 15.\nPasso 2: exatamente um cabo. 4 opções de cabo e 3 soldados: C(6, 3) = (6 × 5 × 4) ÷ 6 = 20. 4 × 20 = 80.\nPasso 3: somar. 15 + 80 = 95.\nConclusão: são 95 comissões, como diz o item. Quem esquece o caso sem cabo acha 80. Quem conta “pelo menos um” acha 210 − 15 = 195.\nRegra rápida: “no máximo um” = nenhum + exatamente um.",
+  "pegadinha": "Esquecer a comissão formada só por soldados.",
+  "conhecimento": "“No máximo” vai de zero até o número. “No mínimo” vai do número até o fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-05-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Aniversários no mesmo mês",
+  "dificuldade": 5,
+  "raciocinio": "Montar a distribuição mais igual possível e ver o que sobra.",
+  "enunciado": "Em qualquer grupo de 50 policiais, há, necessariamente, pelo menos cinco que fazem aniversário no mesmo mês.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: tente espalhar 50 camisas em 12 gavetas do jeito mais igual possível. Alguma gaveta vai ficar com mais, não tem saída.\nRegra: para garantir k iguais entre n grupos, são necessários n × (k − 1) + 1. Aqui, n = 12 meses.\nPasso 1: o pior caso, sem ninguém chegar a 5. Cada mês fica com 4 pessoas.\nPasso 2: contar esse caso. 12 × 4 = 48 pessoas.\nPasso 3: com a pessoa de número 49, algum mês chega a 5.\nPasso 4: comparar. O grupo tem 50, que é mais que 49.\nConclusão: há sempre pelo menos cinco no mesmo mês, e o “necessariamente” está certo. Quem divide 50 ÷ 12 ≈ 4,17 e arredonda para baixo acha que só se garantem quatro.\nRegra rápida: divida o total pelos grupos. Se sobrar resto, arredonde para cima.",
+  "pegadinha": "Desconfiar de “qualquer grupo” e “necessariamente” ou arredondar 4,17 para baixo.",
+  "conhecimento": "Esse é o princípio da casa dos pombos: mais pombos que casas obriga alguma casa a repetir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-06-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Mesa redonda com dupla lado a lado",
+  "dificuldade": 5,
+  "raciocinio": "Juntar a dupla, aplicar (n − 1)! e multiplicar por 2.",
+  "enunciado": "Cinco oficiais vão sentar-se em volta de uma mesa redonda, com o comandante e o subcomandante lado a lado. Se arrumações obtidas por rotação são consideradas iguais, há 48 modos de acomodá-los.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: girar a mesa inteira não muda quem está ao lado de quem. Por isso a roda tem menos arrumações do que a fila.\nFórmula: em círculo, n peças se arrumam de (n − 1)! modos. Duas pessoas coladas formam uma peça só, que pode ser montada de 2 jeitos.\nPasso 1: formar o bloco. Comandante e subcomandante viram 1 peça. Com os outros 3, são 4 peças.\nPasso 2: arrumar em círculo. (4 − 1)! = 3! = 6.\nPasso 3: trocar os dois dentro do bloco. 2 modos.\nPasso 4: multiplicar. 6 × 2 = 12.\nConclusão: são 12 modos. O 48 vem de 4! × 2 = 24 × 2, conta que vale para uma fila, e não para uma mesa redonda.\nRegra rápida: na roda, tire 1 antes de fazer o fatorial, e faça isso depois de formar o bloco.",
+  "pegadinha": "Usar 4! em vez de 3!, como se a mesa fosse uma fila.",
+  "conhecimento": "Em círculo, fixa-se uma peça para servir de referência e arrumam-se as demais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-08-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Três tipos de veículos idênticos",
+  "dificuldade": 5,
+  "raciocinio": "Contar os tipos, fazer um fatorial para cada um e dividir.",
+  "enunciado": "Em um pátio com 9 vagas em linha, serão estacionadas 4 viaturas idênticas, 3 motocicletas idênticas e 2 caminhões idênticos. O número de disposições distintas nas vagas é igual a 7.560.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: trocar de lugar duas viaturas iguais não muda a foto do pátio. Cada troca entre iguais é uma foto repetida, e as repetidas precisam sair da conta.\nFórmula: n! ÷ (a! × b! × c!). n é o total de veículos, e a, b e c são as quantidades de cada tipo igual.\nPasso 1: se todos fossem diferentes. 9! = 362.880.\nPasso 2: repetições de cada tipo. 4! = 24, 3! = 6 e 2! = 2.\nPasso 3: multiplicar as repetições. 24 × 6 × 2 = 288.\nPasso 4: dividir. 362.880 ÷ 288 = 1.260.\nConclusão: são 1.260 disposições. O 7.560 vem de 362.880 ÷ (24 × 2) = 362.880 ÷ 48, conta que esquece as 3 motocicletas iguais.\nRegra rápida: divida por um fatorial para cada tipo repetido, sem deixar nenhum de fora.",
+  "pegadinha": "Dividir só pelas viaturas e pelos caminhões.",
+  "conhecimento": "Outro caminho: escolher as vagas de cada tipo. C(9, 4) × C(5, 3) = 126 × 10 = 1.260.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-10-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Contagem",
+  "subassunto": "Combinações complementares",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que 7 + 5 = 12 e calcular C(12, 5).",
+  "enunciado": "O número de modos de escolher, entre 12 agentes, os 7 que participarão de uma operação é igual ao de escolher os 5 que ficarão de fora, e esse número é 792.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ao escolher quem viaja, você já escolheu quem fica. As duas listas nascem juntas, então há a mesma quantidade de cada uma.\nFórmula: C(n, p) = C(n, n − p). Para calcular, use o número menor, porque a conta fica mais curta.\nPasso 1: ver que são complementares. 7 + 5 = 12. Então C(12, 7) = C(12, 5).\nPasso 2: montar C(12, 5). (12 × 11 × 10 × 9 × 8) ÷ (5 × 4 × 3 × 2 × 1).\nPasso 3: calcular em cima. 12 × 11 × 10 × 9 × 8 = 95.040.\nPasso 4: calcular embaixo. 5 × 4 × 3 × 2 × 1 = 120.\nPasso 5: dividir. 95.040 ÷ 120 = 792.\nConclusão: os dois números são iguais a 792, como diz o item. Quem acha que escolher 7 dá mais opções do que escolher 5 esquece que uma escolha define a outra.\nRegra rápida: C(n, p) grande? Troque p por n − p e faça a conta menor.",
+  "pegadinha": "Achar que escolher mais pessoas sempre dá mais possibilidades.",
+  "conhecimento": "Entre 12, o maior número de grupos acontece quando se escolhem 6.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q12-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Princípio da casa dos pombos",
+  "subassunto": "Garantia de um de cada tipo",
+  "dificuldade": 5,
+  "raciocinio": "Testar com 12: 7 M + 5 G e nenhum P.",
+  "enunciado": "Em um armário há 7 coletes de tamanho M, 5 de tamanho G e 4 de tamanho P. A retirada de 12 coletes, sem que se veja o tamanho, é suficiente para garantir pelo menos um colete de cada tamanho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine a pior sorte possível: sair tudo do que você já tem e nada do que falta. A garantia precisa vencer até essa má sorte.\nRegra: para garantir um de cada tipo, some as quantidades de todos os tipos, menos a do menor grupo, e acrescente 1.\nPasso 1: o pior caso. Saem todos os M e todos os G, e nenhum P.\nPasso 2: contar. 7 + 5 = 12 coletes, ainda sem nenhum P.\nPasso 3: o próximo colete só pode ser P. 12 + 1 = 13.\nConclusão: com 12 ainda pode faltar o tamanho P. São necessários 13. O item parou no pior caso, sem somar 1.\nRegra rápida: deixe o grupo mais raro por último, some os outros e acrescente 1.",
+  "pegadinha": "Pensar que 12 de 16 é muito e já garante todos os tamanhos.",
+  "conhecimento": "Para garantir dois do mesmo tamanho, e não um de cada, bastam 4 coletes, pois há 3 tamanhos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q14-1",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação",
+  "subassunto": "Anagramas que começam por consoante",
+  "dificuldade": 5,
+  "raciocinio": "Contar as consoantes, multiplicar por 7! e dividir por 2.",
+  "enunciado": "Entre os anagramas da palavra TRÂNSITO, 12.600 começam por consoante, o que corresponde a mais de 60% do total de anagramas dessa palavra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: escolha primeiro quem abre a fila e depois arrume o resto. No fim, desconte as fotos repetidas por causa das duas letras T, que são iguais.\nRegra: multiplique as opções como se todas as letras fossem diferentes e divida por 2! = 2, porque o T aparece duas vezes.\nPasso 1: separar as letras. Consoantes: T, R, N, S e T, que são 5. Vogais: Â, I e O.\nPasso 2: primeira posição. 5 opções de consoante.\nPasso 3: as outras 7 letras. 7! = 5.040.\nPasso 4: multiplicar. 5 × 5.040 = 25.200.\nPasso 5: corrigir as duas letras T. 25.200 ÷ 2 = 12.600.\nPasso 6: total de anagramas. 8! ÷ 2! = 40.320 ÷ 2 = 20.160.\nPasso 7: porcentagem. 12.600 ÷ 20.160 = 0,625 = 62,5%.\nConclusão: são 12.600 anagramas, e 62,5% é mais que 60%. O item está certo. Quem esquece de dividir por 2 só no total acha 31,25% e erra.\nRegra rápida: posição com condição primeiro, resto depois e divisão pelas letras repetidas no fim.",
+  "pegadinha": "Esquecer que a palavra tem duas letras T.",
+  "conhecimento": "A proporção de anagramas que começam por consoante é igual à proporção de consoantes na palavra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-25-01-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade clássica",
+  "subassunto": "Soma de dois dados",
+  "dificuldade": 5,
+  "raciocinio": "Listar os casos de cada soma e comparar os totais.",
+  "enunciado": "No lançamento simultâneo de dois dados comuns e honestos, a probabilidade de a soma dos resultados ser no mínimo 9 é igual à probabilidade de essa soma ser 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: com dois dados, há somas fáceis e somas raras. O 7 sai de muitos jeitos. O 12 só sai de um. Contar os jeitos é o segredo.\nFórmula: probabilidade = casos que interessam ÷ casos possíveis. Com dois dados, são 6 × 6 = 36 casos, todos com a mesma chance.\nPasso 1: soma 7. (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1). São 6 casos.\nPasso 2: “no mínimo 9” quer dizer 9, 10, 11 ou 12. Soma 9: 4 casos. Soma 10: 3. Soma 11: 2. Soma 12: 1.\nPasso 3: somar. 4 + 3 + 2 + 1 = 10 casos.\nPasso 4: comparar. 10/36 contra 6/36.\nConclusão: as chances são diferentes. Elas seriam iguais se o item dissesse “maior que 9”, pois 3 + 2 + 1 = 6 casos. O descuido é deixar o próprio 9 de fora.\nRegra rápida: “no mínimo 9” inclui o 9. “Maior que 9” não inclui.",
+  "pegadinha": "Começar a contar no 10 e achar 6 casos.",
+  "conhecimento": "O 7 é a soma mais provável de dois dados comuns.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-25-02-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "União de eventos",
+  "subassunto": "Interseção a partir de quem não tem nenhuma",
+  "dificuldade": 5,
+  "raciocinio": "Tirar os 180 do total, comparar com 150 e dividir por 300.",
+  "enunciado": "De 300 veículos fiscalizados, 90 estavam com o licenciamento vencido, 60 com pneus irregulares e 180 sem nenhuma dessas irregularidades. Sorteado ao acaso um desses veículos, a probabilidade de ele apresentar as duas irregularidades é de 10%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma festa, quem comeu bolo e salgado foi contado nas duas listas. A soma das listas passa do número de pessoas, e o que sobra é quem comeu os dois.\nFórmula: (A ou B) = A + B − (A e B). Serve porque quem está nos dois grupos foi contado duas vezes.\nPasso 1: quem tem pelo menos uma irregularidade. 300 − 180 = 120 veículos.\nPasso 2: somar os dois grupos. 90 + 60 = 150.\nPasso 3: o que passou é quem tem as duas. 150 − 120 = 30 veículos.\nPasso 4: probabilidade. 30 ÷ 300 = 0,10 = 10%.\nConclusão: a chance é de 10%, como diz o item. Quem multiplica 30% por 20% acha 6%, conta que só valeria se as irregularidades fossem independentes.\nRegra rápida: soma dos grupos menos quem tem pelo menos uma dá quem tem as duas.",
+  "pegadinha": "Multiplicar as probabilidades sem saber se os eventos são independentes.",
+  "conhecimento": "“Nenhuma” é o contrário de “pelo menos uma”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-25-03-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade condicional",
+  "subassunto": "Inversão da condição",
+  "dificuldade": 5,
+  "raciocinio": "Cercar o grupo dos positivos e só então contar as motos.",
+  "enunciado": "Em uma operação, fizeram o teste de alcoolemia 400 condutores de carro e 100 de moto, com resultado positivo em 40 dos de carro e em 20 dos de moto. Sorteado um dos testes positivos, a probabilidade de ele ser de condutor de moto é de 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “dos cachorros, quantos são pretos” é diferente de “dos bichos pretos, quantos são cachorros”. Muda o grupo em que você procura.\nFórmula: P(A dado B) = casos de A e B ÷ casos de B. O que vem depois do “dado” é o novo total.\nPasso 1: ver o novo total. O sorteio é só entre os testes positivos: 40 + 20 = 60.\nPasso 2: ver quantos deles são de moto. 20.\nPasso 3: dividir. 20 ÷ 60 = 1/3, cerca de 33,3%.\nConclusão: a probabilidade é de cerca de 33,3%. Os 20% do item vêm de 20 ÷ 100, que responde a outra pergunta: entre os condutores de moto, quantos deram positivo.\nRegra rápida: primeiro descubra de qual grupo é o sorteio. Esse grupo vai embaixo na divisão.",
+  "pegadinha": "Dividir por 100, total de motos, em vez de 60, total de positivos.",
+  "conhecimento": "P(A dado B) e P(B dado A) em geral são diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-25-04-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Eventos independentes",
+  "subassunto": "Detecção por exatamente um radar",
+  "dificuldade": 5,
+  "raciocinio": "Montar as três histórias, multiplicar em cada uma e somar.",
+  "enunciado": "Três radares funcionam de modo independente e detectam um veículo em excesso de velocidade com probabilidades de 80%, 70% e 60%. A probabilidade de que exatamente um deles detecte o veículo é de 18,8%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “exatamente um” é como três amigos em que só um aparece no encontro. Há três histórias possíveis: só o primeiro, só o segundo ou só o terceiro.\nFórmula: eventos independentes se multiplicam. Histórias diferentes, que não acontecem juntas, se somam. Chance de falhar = 1 − chance de detectar.\nPasso 1: chances de falha. 1 − 0,8 = 0,2. 1 − 0,7 = 0,3. 1 − 0,6 = 0,4.\nPasso 2: só o primeiro. 0,8 × 0,3 × 0,4 = 0,096.\nPasso 3: só o segundo. 0,2 × 0,7 × 0,4 = 0,056.\nPasso 4: só o terceiro. 0,2 × 0,3 × 0,6 = 0,036.\nPasso 5: somar. 0,096 + 0,056 + 0,036 = 0,188 = 18,8%.\nConclusão: a chance é de 18,8%, como diz o item. Quem calcula “pelo menos um” acha 97,6%, que é outra pergunta.\nRegra rápida: “exatamente um” pede uma conta para cada radar, com os outros dois falhando.",
+  "pegadinha": "Confundir “exatamente um” com “pelo menos um”.",
+  "conhecimento": "Pelo menos um = 1 − nenhum. Aqui, 1 − 0,2 × 0,3 × 0,4 = 0,976.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-25-05-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade sem reposição",
+  "subassunto": "Dois aparelhos em boas condições",
+  "dificuldade": 5,
+  "raciocinio": "Escrever as duas frações, diminuindo a segunda, e multiplicar.",
+  "enunciado": "Uma caixa contém 10 etilômetros, dos quais 4 estão com defeito. Retirados dois aparelhos ao acaso, um após o outro e sem reposição, a probabilidade de que ambos estejam em boas condições é de 36%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: se você come um bombom da caixa, a caixa fica com um a menos. A próxima escolha já não é igual à primeira.\nFórmula: P(os dois bons) = P(1º bom) × P(2º bom, sabendo que o 1º foi bom). Sem reposição, o total e o número de bons diminuem na segunda retirada.\nPasso 1: bons no começo. 10 − 4 = 6.\nPasso 2: primeira retirada. 6 bons em 10: 6/10.\nPasso 3: segunda retirada. Sobram 5 bons em 9 aparelhos: 5/9.\nPasso 4: multiplicar. 6/10 × 5/9 = 30/90 = 1/3, cerca de 33,3%.\nConclusão: a chance é de cerca de 33,3%. Os 36% vêm de 6/10 × 6/10, como se o primeiro aparelho voltasse para a caixa.\nRegra rápida: sem reposição, tire 1 do total e 1 do grupo na segunda vez.",
+  "pegadinha": "Repetir 6/10 na segunda retirada.",
+  "conhecimento": "Com reposição, as retiradas são independentes. Sem reposição, não são.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-25-06-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Teorema de Bayes",
+  "subassunto": "Origem de um registro com erro",
+  "dificuldade": 5,
+  "raciocinio": "Contar os erros de cada posto em 1.000 registros e dividir.",
+  "enunciado": "O posto A faz 70% dos registros de uma delegacia, com 1% de erro, e o posto B faz os demais, com 4% de erro. Sorteado ao acaso um registro com erro, a probabilidade de que ele tenha sido feito no posto B é superior a 60%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma padaria pequena que queima muito pão pode dar mais pão queimado no total do que uma grande e cuidadosa. Olhe só para os pães queimados.\nFórmula: P(B dado erro) = erros do B ÷ todos os erros. Para contar os erros, multiplique a parte de cada posto pela taxa de erro dele.\nPasso 1: imaginar 1.000 registros. A faz 700, e B faz 300.\nPasso 2: erros de A. 1% de 700 = 7.\nPasso 3: erros de B. 4% de 300 = 12.\nPasso 4: todos os erros. 7 + 12 = 19.\nPasso 5: dividir. 12 ÷ 19 ≈ 0,632 = 63,2%.\nConclusão: 63,2% é mais que 60%, e o item está certo. Quem olha só a quantidade de registros aposta no posto A. Quem olha só as taxas faz 4 ÷ (1 + 4) = 80%.\nRegra rápida: imagine 1.000 casos e conte. Bayes vira uma divisão simples.",
+  "pegadinha": "Achar que o posto com mais registros é a origem mais provável do erro.",
+  "conhecimento": "Bayes junta duas coisas: o tamanho de cada grupo e a taxa dentro dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-024-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Pelo menos um e exatamente um",
+  "dificuldade": 5,
+  "raciocinio": "Contar os trios sem defeito e tirar de 1.",
+  "enunciado": "De 9 rádios transmissores, 3 apresentam defeito. Sorteados 3 desses rádios, simultaneamente, a probabilidade de que pelo menos um dos sorteados apresente defeito é igual a 15/28.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “pelo menos um” é um, dois ou três. Em vez de contar tudo isso, é mais curto contar o contrário: nenhum defeito.\nFórmula: P(pelo menos um) = 1 − P(nenhum). C(n, p) conta quantos grupos de p coisas dá para formar com n, sem ligar para a ordem.\nPasso 1: todos os trios possíveis. C(9, 3) = (9 × 8 × 7) ÷ (3 × 2 × 1) = 84.\nPasso 2: trios só com rádios bons. São 6 bons: C(6, 3) = (6 × 5 × 4) ÷ 6 = 20.\nPasso 3: chance de nenhum defeito. 20/84 = 5/21.\nPasso 4: chance de pelo menos um. 1 − 5/21 = 16/21.\nConclusão: a resposta é 16/21, cerca de 76%. O 15/28 é a chance de exatamente um com defeito: 3 × C(6, 2) ÷ 84 = 45/84. O item esqueceu os casos com dois e com três.\nRegra rápida: leu “pelo menos um”, pense em 1 menos nenhum.",
+  "pegadinha": "Calcular só o caso de exatamente um defeituoso.",
+  "conhecimento": "O contrário de “pelo menos um” é “nenhum”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-039-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Soma par e produto par",
+  "dificuldade": 5,
+  "raciocinio": "Contar diretamente os casos em que as duas condições valem.",
+  "enunciado": "No lançamento de dois dados comuns e honestos, a probabilidade de a soma dos resultados ser par é 1/2, e a de o produto ser par é 3/4. Logo, a probabilidade de que a soma e o produto sejam ambos pares é 3/8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: chover e o chão estar molhado não são coisas separadas. Uma influencia a outra. Soma e produto dos mesmos dados também andam ligados.\nRegra: só se multiplicam as probabilidades de eventos independentes. Se um mexe com o outro, é preciso contar os casos em que os dois acontecem.\nPasso 1: total de casos. 6 × 6 = 36.\nPasso 2: quando a soma é par? Dois pares ou dois ímpares.\nPasso 3: quando o produto também é par? Com dois ímpares, o produto é ímpar, e não serve. Sobram os dois pares.\nPasso 4: contar. 3 números pares em cada dado: 3 × 3 = 9 casos.\nPasso 5: dividir. 9 ÷ 36 = 1/4.\nConclusão: a probabilidade é 1/4. Os valores 1/2 e 3/4 estão certos, mas multiplicar os dois dá 3/8, e essa conta não vale aqui, pois os eventos não são independentes.\nRegra rápida: antes de multiplicar, pergunte se saber um muda a chance do outro.",
+  "pegadinha": "Multiplicar 1/2 por 3/4 sem testar a independência.",
+  "conhecimento": "Se P(A e B) é diferente de P(A) × P(B), os eventos são dependentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-pcpr26-q79-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Maioria em equipe sorteada",
+  "dificuldade": 5,
+  "raciocinio": "Listar os dois casos, contar cada um, somar e dividir por 56.",
+  "enunciado": "Entre 5 policiais homens e 3 policiais mulheres, serão sorteadas 3 pessoas para uma equipe. A probabilidade de que a equipe tenha mais mulheres do que homens é igual a 2/7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: montar a equipe é como pegar 3 frutas de uma cesta com dois tipos. “Mais mulheres” pode acontecer de dois jeitos: duas ou três.\nFórmula: probabilidade = equipes que interessam ÷ equipes possíveis. C(n, p) conta os grupos de p pessoas entre n, sem ligar para a ordem.\nPasso 1: todas as equipes. C(8, 3) = (8 × 7 × 6) ÷ 6 = 56.\nPasso 2: duas mulheres e um homem. C(3, 2) × 5 = 3 × 5 = 15.\nPasso 3: três mulheres. C(3, 3) = 1.\nPasso 4: somar. 15 + 1 = 16.\nPasso 5: dividir. 16 ÷ 56 = 2/7.\nConclusão: a chance é 2/7, como diz o item. Quem esquece a equipe só de mulheres acha 15/56 e erra.\nRegra rápida: em “mais que”, liste todos os casos que cabem na frase antes de contar.",
+  "pegadinha": "Contar apenas a equipe com duas mulheres e um homem.",
+  "conhecimento": "Dentro de um mesmo caso se multiplica. Entre casos diferentes se soma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-prf14-q19-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Distribuição binomial",
+  "dificuldade": 5,
+  "raciocinio": "Calcular uma arrumação e multiplicar por todas as arrumações.",
+  "enunciado": "Em determinada rodovia, 20% dos veículos trafegam com alguma irregularidade. Se 5 veículos forem abordados ao acaso e de modo independente, a probabilidade de que exatamente 2 deles estejam irregulares será inferior a 5%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: saber que 2 dos 5 estão irregulares não diz quais são. Pode ser o 1º e o 2º, o 1º e o 5º, e assim por diante. Cada arrumação conta.\nFórmula: P = C(n, k) × pᵏ × (1 − p)ⁿ⁻ᵏ. n é o número de abordagens, k é quantos irregulares queremos e p é a chance de cada um. Serve quando as abordagens são independentes.\nPasso 1: chance de dois irregulares. 0,2² = 0,04.\nPasso 2: chance de três regulares. 0,8³ = 0,512.\nPasso 3: uma arrumação. 0,04 × 0,512 = 0,02048.\nPasso 4: quantas arrumações existem. C(5, 2) = (5 × 4) ÷ 2 = 10.\nPasso 5: multiplicar. 10 × 0,02048 = 0,2048 = 20,48%.\nConclusão: a chance é de 20,48%, bem acima de 5%. Quem esquece as 10 arrumações fica com 2,048% e concorda com o item.\nRegra rápida: “exatamente k em n”, multiplique pelo número de posições possíveis.",
+  "pegadinha": "Esquecer de multiplicar por C(5, 2) = 10.",
+  "conhecimento": "A distribuição binomial conta sucessos em tentativas independentes e com a mesma chance.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q35-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Sinalizadores dispostos em círculo",
+  "dificuldade": 5,
+  "raciocinio": "Separar por número de acesos e testar se sobra alguém sem luz.",
+  "enunciado": "Quatro sinalizadores acesos estão dispostos em círculo, e cada um tem, de modo independente, probabilidade 1/2 de se apagar. A probabilidade de que, ao final, cada sinalizador esteja aceso ou seja vizinho de ao menos um aceso é igual a 11/16.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em quatro casas em volta de uma praça. Uma luz acesa clareia a própria casa e as duas vizinhas, mas não a da frente.\nFórmula: probabilidade = casos que interessam ÷ casos possíveis. Cada sinalizador tem 2 situações, então são 2 × 2 × 2 × 2 = 16 casos, todos com a mesma chance.\nPasso 1: contar os casos que não servem. Todos apagados: 1 caso.\nPasso 2: só um aceso. Ele cobre a si e os dois vizinhos, mas o da frente fica sem luz. São 4 casos, um para cada sinalizador.\nPasso 3: dois ou mais acesos. Com dois vizinhos ou dois opostos, todos ficam cobertos. Servem sempre.\nPasso 4: descontar. 16 − 1 − 4 = 11 casos que servem.\nPasso 5: dividir. 11 ÷ 16 = 11/16.\nConclusão: a chance é 11/16, como diz o item. Quem tira só o caso de todos apagados acha 15/16.\nRegra rápida: quando os casos ruins são poucos, conte os ruins e desconte do total.",
+  "pegadinha": "Achar que um único sinalizador aceso cobre o círculo todo.",
+  "conhecimento": "Em um círculo de quatro, cada ponto tem dois vizinhos e um oposto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q43-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Dois sorteios independentes",
+  "dificuldade": 5,
+  "raciocinio": "Fixar o par de João e contar os pares de Maria em cada situação.",
+  "enunciado": "João e Maria sorteiam, de forma independente, dois entre os mesmos cinco postos para fiscalizar. A probabilidade de que tenham exatamente um posto em comum é o dobro da probabilidade de que não tenham posto em comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: deixe João escolher primeiro e congele a escolha dele. Agora é só olhar o que Maria pode pegar.\nFórmula: probabilidade = casos que interessam ÷ casos possíveis. C(n, p) conta os grupos de p entre n, sem ordem. Fixar o par de João funciona porque todos os pares têm a mesma chance.\nPasso 1: pares que Maria pode sortear. C(5, 2) = (5 × 4) ÷ 2 = 10.\nPasso 2: nenhum em comum. Ela pega 2 dos 3 postos que João não pegou: C(3, 2) = 3. Chance: 3/10.\nPasso 3: exatamente um em comum. Ela pega 1 dos 2 de João e 1 dos outros 3: 2 × 3 = 6. Chance: 6/10.\nPasso 4: comparar. 6/10 é o dobro de 3/10.\nConclusão: a relação do item está certa. Para conferir, falta só o caso dos dois em comum, 1/10, e tudo soma 10/10.\nRegra rápida: em dois sorteios iguais, fixe o primeiro e conte só o segundo.",
+  "pegadinha": "Esquecer de multiplicar pelos outros 3 postos e contar só 2 casos.",
+  "conhecimento": "As probabilidades de todos os casos possíveis somam 1, e isso serve para conferir a conta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q44-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Três itens do mesmo tipo",
+  "dificuldade": 5,
+  "raciocinio": "Contar os trios de cada cor, somar e dividir por 220.",
+  "enunciado": "Em uma viatura há 12 cones de mesmo tamanho, 7 alaranjados e 5 brancos. Retirados 3 cones ao acaso, sem reposição, a probabilidade de que os três sejam da mesma cor é superior a 25%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: é como tirar 3 meias da gaveta no escuro. “Da mesma cor” pode ser tudo de uma cor ou tudo da outra. Os dois jeitos contam.\nFórmula: probabilidade = trios que interessam ÷ trios possíveis. C(n, 3) = n × (n − 1) × (n − 2) ÷ 6 conta os trios, sem ligar para a ordem.\nPasso 1: todos os trios. 12 × 11 × 10 ÷ 6 = 220.\nPasso 2: três alaranjados. 7 × 6 × 5 ÷ 6 = 35.\nPasso 3: três brancos. 5 × 4 × 3 ÷ 6 = 10.\nPasso 4: somar. 35 + 10 = 45.\nPasso 5: dividir. 45 ÷ 220 ≈ 0,205 = 20,5%.\nConclusão: a chance é de cerca de 20,5%, abaixo de 25%. Quem trata cada retirada como se o cone voltasse faz (7/12)³ + (5/12)³ e acha 27%, o que leva ao engano.\nRegra rápida: sem reposição, cada retirada do mesmo tipo fica mais difícil que a anterior.",
+  "pegadinha": "Calcular com reposição e chegar a 27%.",
+  "conhecimento": "“Da mesma cor” pede a soma dos casos de cada cor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-07-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Múltiplo de um número ou de outro",
+  "dificuldade": 5,
+  "raciocinio": "Contar os três grupos, aplicar a fórmula e simplificar.",
+  "enunciado": "Sorteado ao acaso um número inteiro de 1 a 60, a probabilidade de que ele seja múltiplo de 4 ou de 6 é igual a 5/12.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem está na lista do futebol e na do vôlei não pode ser contado duas vezes. O mesmo vale para o número que está nas duas listas.\nFórmula: (A ou B) = A + B − (A e B). Quem é múltiplo de 4 e de 6 ao mesmo tempo é múltiplo do menor múltiplo comum dos dois, que é 12, e não 24.\nPasso 1: múltiplos de 4. 60 ÷ 4 = 15.\nPasso 2: múltiplos de 6. 60 ÷ 6 = 10.\nPasso 3: múltiplos dos dois, ou seja, de 12. 60 ÷ 12 = 5.\nPasso 4: juntar sem repetir. 15 + 10 − 5 = 20.\nPasso 5: dividir. 20 ÷ 60 = 1/3.\nConclusão: a probabilidade é 1/3. O 5/12 vem de 25 ÷ 60, sem tirar os 5 números contados duas vezes (12, 24, 36, 48 e 60).\nRegra rápida: em “ou”, some os dois grupos e tire uma vez quem está nos dois.",
+  "pegadinha": "Esquecer de descontar os múltiplos de 12 ou descontar os de 24.",
+  "conhecimento": "O menor múltiplo comum de 4 e 6 é 12, porque os dois têm o fator 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a05-09-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade",
+  "subassunto": "Segundo sorteado em retirada sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Montar as duas histórias e somar.",
+  "enunciado": "Em um grupo de 6 soldados e 4 cabos, duas pessoas serão sorteadas em sequência, sem reposição. Antes de realizado qualquer sorteio, a probabilidade de que a segunda pessoa sorteada seja cabo é igual à de que a primeira o seja.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em um baralho embaralhado, a chance de a segunda carta ser um ás é a mesma da primeira, enquanto ninguém olhou a primeira.\nFórmula: some as duas histórias que levam a um cabo na segunda vez: soldado e depois cabo, ou cabo e depois cabo. Dentro de cada história, multiplique.\nPasso 1: chance de cabo na primeira. 4/10 = 40%.\nPasso 2: soldado e depois cabo. 6/10 × 4/9 = 24/90.\nPasso 3: cabo e depois cabo. 4/10 × 3/9 = 12/90.\nPasso 4: somar. 24/90 + 12/90 = 36/90 = 4/10 = 40%.\nConclusão: as duas chances são de 40%, e o item está certo. A chance só mudaria se já se soubesse quem saiu primeiro: aí seria 4/9 ou 3/9.\nRegra rápida: sem informação sobre o primeiro sorteio, todas as posições têm a mesma chance.",
+  "pegadinha": "Achar que a falta de reposição sempre altera a chance do segundo.",
+  "conhecimento": "A ausência de reposição muda a chance condicional, e não a chance calculada antes dos sorteios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q20-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Eventos independentes",
+  "subassunto": "Sequências no lançamento de moeda",
+  "dificuldade": 5,
+  "raciocinio": "Multiplicar 1/2 cinco vezes nos dois casos.",
+  "enunciado": "No lançamento de uma moeda honesta por cinco vezes, a sequência cara, cara, cara, cara, cara tem probabilidade menor que a da sequência cara, coroa, cara, coroa, cara, nessas ordens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no sorteio de loteria, 1, 2, 3, 4, 5, 6 parece impossível, mas tem a mesma chance de qualquer outro jogo. O que engana é a aparência.\nFórmula: em lançamentos independentes, multiplica-se a chance de cada resultado. A moeda não lembra do que já saiu. Cada lado vale 1/2 em toda jogada.\nPasso 1: sequência de cinco caras. 1/2 × 1/2 × 1/2 × 1/2 × 1/2 = 1/32.\nPasso 2: sequência misturada. 1/2 × 1/2 × 1/2 × 1/2 × 1/2 = 1/32.\nPasso 3: comparar. As duas são 1/32.\nConclusão: as chances são iguais. A confusão vem de trocar a sequência exata por “sair 3 caras e 2 coroas em qualquer ordem”, que tem 10 arrumações e chance de 10/32.\nRegra rápida: ordem definida, todas as sequências empatam. Ordem livre, conte as arrumações.",
+  "pegadinha": "Achar que o resultado misturado é mais provável por parecer mais comum.",
+  "conhecimento": "Depois de quatro caras seguidas, a chance de coroa na quinta vez continua 1/2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q15-1",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade clássica",
+  "subassunto": "Probabilidade total em dois grupos",
+  "dificuldade": 5,
+  "raciocinio": "Inventar 60 veículos, contar os débitos de cada grupo e dividir.",
+  "enunciado": "Em um pátio, 2/5 dos veículos são motos, e os demais são carros. Se 3/4 das motos e 1/3 dos carros têm débitos, a probabilidade de um veículo do pátio, sorteado ao acaso, ter débitos é de 50%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para saber quantos alunos da escola usam óculos, veja cada turma em separado e junte no final.\nFórmula: P(débito) = parte das motos × taxa das motos + parte dos carros × taxa dos carros. Serve quando o total se divide em grupos que não se misturam.\nPasso 1: escolher um total fácil. Com 60 veículos, as motos são 2/5 de 60 = 24, e os carros são 36.\nPasso 2: motos com débito. 3/4 de 24 = 18.\nPasso 3: carros com débito. 1/3 de 36 = 12.\nPasso 4: somar. 18 + 12 = 30.\nPasso 5: dividir. 30 ÷ 60 = 1/2 = 50%.\nConclusão: a chance é de 50%, como diz o item. Quem tira a média simples das taxas, (3/4 + 1/3) ÷ 2, acha cerca de 54%, porque esquece que há mais carros que motos.\nRegra rápida: grupos de tamanhos diferentes pedem conta em separado, e não média das taxas.",
+  "pegadinha": "Fazer a média simples entre 3/4 e 1/3.",
+  "conhecimento": "O total escolhido não altera a resposta. Use um número divisível por todos os denominadores.",
+  "origem": "inedita"
  }
 ];

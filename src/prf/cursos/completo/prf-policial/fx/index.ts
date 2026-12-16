@@ -244,6 +244,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-info-01-01",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Redes locais virtuais (VLAN)",
+  "subassunto": "Subdivisão lógica de LAN física em switches ou roteadores",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a VLAN segmenta logicamente a mesma rede física sem exigir cabeamento separado.",
+  "enunciado": "A subdivisão de uma mesma rede local física em múltiplas redes lógicas, conhecidas como VLANs, realiza-se mediante configuração em switches ou roteadores, prescinde de separação física da infraestrutura e auxilia no gerenciamento e na segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma VLAN divide uma única rede local física em várias redes lógicas independentes por meio de configuração em switches ou roteadores. Como a separação é lógica, não é necessário montar cabeamento ou estrutura física separada para cada grupo. Esse recurso melhora a organização da rede e reforça o controle de segurança.",
+  "pegadinha": "Usar o verbo prescinde para levar o candidato a achar que separar redes exige estrutura física própria.",
+  "conhecimento": "VLAN cria redes lógicas dentro de uma mesma LAN física via switch ou roteador, otimizando gerenciamento e segurança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-02",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Equipamentos de rede e acesso à Internet",
+  "subassunto": "Modem (modulação e demodulação) e ISP",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o sentido da modulação (digital para analógico) e da demodulação (analógico para digital).",
+  "enunciado": "Para conectar uma estação à Internet por meio físico analógico contratado junto a um ISP, o modem posiciona-se entre o computador e esse meio, cabendo-lhe modular sinais analógicos em digitais e demodular sinais digitais em ondas analógicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O modem fica entre o computador, que trabalha com sinais digitais, e o meio físico analógico de acesso contratado de um provedor (ISP). No entanto, a afirmação inverte o sentido das conversões: modular é transformar o sinal digital em onda analógica, enquanto demodular é reconverter o sinal analógico de volta ao formato digital.",
+  "pegadinha": "Acertar o papel do ISP e a posição do modem, mas inverter as direções de modulação e demodulação no final.",
+  "conhecimento": "Modem modula sinal digital em analógico e demodula sinal analógico em digital.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-03",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Redes sem fio (Wi-Fi)",
+  "subassunto": "Padrão 802.11, Access Point, SSID e evolução WEP/WPA",
+  "dificuldade": 5,
+  "raciocinio": "Checar a ordem cronológica dos padrões de segurança Wi-Fi (WEP veio antes do WPA).",
+  "enunciado": "Em uma WLAN baseada no padrão 802.11, os dispositivos interconectam-se por meio de um Access Point identificado pelo SSID, sendo o WEP o padrão de segurança que sucedeu o WPA para corrigir vulnerabilidades de redes sem fio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Redes locais sem fio seguem o padrão 802.11, usam o Access Point para interligar os aparelhos e adotam o SSID como nome identificador da rede. O erro está na ordem dos padrões de segurança: o WEP é anterior ao WPA, e foi justamente o WPA (seguido por WPA2 e WPA3) que surgiu depois para superar as falhas do WEP.",
+  "pegadinha": "Trocar a ordem evolutiva entre WEP e WPA, siglas sem numeração que confundem quem não memorizou a sequência.",
+  "conhecimento": "A evolução da segurança em Wi-Fi (802.11) segue a ordem: sistema aberto, WEP, WPA, WPA2 e WPA3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-04",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Endereçamento de rede",
+  "subassunto": "Formato de endereço MAC (6 bytes hexadecimais) e IPv4 (0 a 255)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os 6 pares do MAC são hexadecimais válidos e se todos os 4 blocos do IPv4 ficam entre 0 e 255.",
+  "enunciado": "O identificador 1A-4F-9C-20-B3-7E corresponde a um endereço MAC válido de seis bytes em notação hexadecimal gravado na interface de rede, assim como 172.18.256.44 constitui um endereço IPv4 válido para roteamento de pacotes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O endereço MAC apresentado está regular, pois tem seis bytes expressos em pares de dígitos hexadecimais (0 a 9 e A a F) e identifica a placa de rede de forma única em memória permanente. Já 172.18.256.44 não é um IPv4 válido, porque cada um dos quatro números separados por ponto só pode variar de 0 a 255, jamais alcançando 256.",
+  "pegadinha": "Colocar 256 em um octeto do IPv4, explorando o erro comum de esquecer que a contagem de 256 valores começa no zero.",
+  "conhecimento": "MAC possui 6 bytes em hexadecimal; IPv4 tem formato X.X.X.X com cada número entre 0 e 255.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-05",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Protocolos Web",
+  "subassunto": "HTTP, HTTPS, SSL/TLS e portas padrão 80 e 443",
+  "dificuldade": 5,
+  "raciocinio": "Conferir protocolo de transporte (TCP), portas padrão (80 e 443) e qual camada de segurança é mais recente (TLS).",
+  "enunciado": "Na transferência de documentos de hipertexto, o protocolo HTTP utiliza, por padrão, a porta 80 sobre TCP, ao passo que o HTTPS emprega a porta 443 sobre TCP por operar sobre camada de segurança implementada com SSL ou TLS, sendo este mais recente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O HTTP transfere páginas da Web usando por padrão a porta 80 sobre TCP. Quando recebe uma camada de segurança, passa a ser chamado de HTTPS e atua na porta 443 sobre TCP. Essa proteção pode ser feita com SSL, que é mais antigo, ou com TLS, que é a versão mais nova.",
+  "pegadinha": "Misturar portas padrão, protocolo de transporte e ordem histórica entre SSL e TLS em uma mesma frase.",
+  "conhecimento": "HTTP opera na porta 80/TCP e HTTPS na porta 443/TCP, com segurança implementada por SSL (mais antigo) ou TLS (mais novo).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-06",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Transferência de arquivos",
+  "subassunto": "FTP: comandos PUT/GET e portas 20 (dados) e 21 (comandos)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se as portas 20 (dados) e 21 (comandos) e os comandos PUT (envio) e GET (recebimento) estão na ordem certa.",
+  "enunciado": "O protocolo FTP, utilizável tanto por interface gráfica quanto por linha de comando mediante instruções como PUT para envio e GET para recebimento, emprega por padrão a porta 20/TCP para controle de comandos e a porta 21/TCP para transferência de dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O FTP realmente pode ser usado por interface gráfica ou por terminal, onde PUT envia arquivos e GET os recebe. Porém, as portas foram invertidas: no FTP, a porta 20/TCP transporta os dados, enquanto a porta 21/TCP controla os comandos.",
+  "pegadinha": "Acertar os comandos PUT e GET e inverter exatamente as portas 20 e 21 no final do item.",
+  "conhecimento": "No FTP, PUT envia, GET recebe, a porta 20/TCP transfere dados e a porta 21/TCP trata comandos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-07",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Roteamento e gateway padrão",
+  "subassunto": "Atuação do gateway padrão apenas para redes distintas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o gateway padrão só entra em cena quando o destino está fora da mesma rede do emissor.",
+  "enunciado": "Na comunicação em redes IP, a entrega de pacotes entre estações da mesma rede local prescinde do gateway padrão, que atua apenas no encaminhamento de pacotes destinados a redes distintas, dando início ao roteamento por tabela configurada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando dois computadores estão na mesma rede local, a comunicação acontece diretamente dentro dela, sem precisar do gateway padrão. O gateway padrão é o equipamento para onde os pacotes são enviados somente quando o destino pertence a outra rede, iniciando o roteamento baseado em uma tabela de rotas previamente configurada.",
+  "pegadinha": "Combinar o termo prescinde com a palavra restritiva apenas em um item verdadeiro.",
+  "conhecimento": "O gateway padrão recebe pacotes destinados a outras redes, dando início ao roteamento entre redes diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-08",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Servidor Proxy",
+  "subassunto": "Intermediação, controle de acesso e cache de dados",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o proxy pode acumular controle de acesso (autenticação/autorização) e cache transparente de páginas.",
+  "enunciado": "Ao atuar como intermediário entre uma rede interna e a Internet, um servidor proxy pode acumular o controle de acesso, mediante autenticação e autorização, com o armazenamento em cache de páginas recentes para entrega mais ágil e transparente aos clientes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O servidor proxy fica no meio do caminho entre os computadores da rede local e a Internet, recebendo os pedidos e repassando-os ao destino. Por essa posição intermediária, ele consegue tanto controlar quem pode acessar o quê (com login e regras de permissão) quanto guardar cópias locais de páginas acessadas recentemente em cache para entregá-las mais rápido e sem que o usuário perceba.",
+  "pegadinha": "Fazer parecer que controle de acesso e cache seriam funções incompatíveis ou exclusivas de outros equipamentos.",
+  "conhecimento": "O servidor proxy intermedia requisições entre rede local e Internet, oferecendo controle de acesso e cache de dados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-09",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Histórico da Internet e Internet das Coisas",
+  "subassunto": "Origem acadêmico-militar na década de 1960 e conceito de IoT",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a década de surgimento da Internet (1960), sua origem acadêmico-militar e o alcance da IoT.",
+  "enunciado": "Originada na década de 1960 a partir de iniciativas acadêmicas e militares antes de assumir caráter comercial, a Internet expandiu-se até o paradigma da Internet das Coisas, que integra à rede objetos cotidianos e sensores capazes de coletar dados biométricos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Internet nasceu na década de 1960 a partir de projetos ligados a universidades e estruturas militares, passando depois a ser usada comercialmente. Em sua evolução mais recente, a Internet das Coisas amplia a conexão para além de computadores e celulares, ligando à rede objetos do dia a dia, como veículos e eletrodomésticos, e até sensores que medem dados do corpo humano.",
+  "pegadinha": "Induzir dúvida sobre a década de 1960 e sobre a inclusão de sensores corporais na Internet das Coisas.",
+  "conhecimento": "A Internet surgiu nos anos 1960 em ambiente acadêmico-militar e hoje abrange a IoT, conectando objetos e sensores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-10",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Serviços da Internet",
+  "subassunto": "WWW (arquitetura cliente-servidor) e Wikis (co-publishing)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se em wikis outros colaboradores podem ou não editar e apagar textos de terceiros.",
+  "enunciado": "A World Wide Web constitui serviço baseado na arquitetura cliente-servidor para interligação de documentos em hipermídia por links, no qual os wikis funcionam como espaços colaborativos em que é vedado a um colaborador editar ou apagar texto criado por outro autor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A World Wide Web realmente funciona no modelo cliente-servidor e interliga documentos em hipermídia por meio de links. O erro está na definição de wiki: esses sites são ambientes abertos de construção coletiva justamente porque qualquer participante pode acrescentar, editar e até apagar conteúdos, mesmo quando criados por outros autores.",
+  "pegadinha": "Usar o termo vedado para afirmar uma regra que parece sensata ao leigo, mas contraria a essência colaborativa dos wikis.",
+  "conhecimento": "WWW usa arquitetura cliente-servidor com documentos ligados por links; wikis permitem a qualquer colaborador adicionar, editar e apagar conteúdos de terceiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-11",
+  "materia": "info",
+  "aula": "info-06",
+  "topico": "Serviços de comunicação na Internet",
+  "subassunto": "VoIP (telefonia sobre IP) e IM (mensageria instantânea)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o VoIP dispensa linha telefônica fixa por rodar na rede de dados e se o IM suporta texto e multimídia.",
+  "enunciado": "Ao converter a voz em tráfego suportado pela rede de dados, o serviço de telefonia IP (VoIP) prescinde de linha telefônica fixa para realizar chamadas pela Internet, assim como os comunicadores instantâneos (IM) operam em tempo real com texto e conteúdos multimídia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O VoIP (Voz sobre IP) transforma a ligação de voz em dados transmitidos pela própria Internet, não dependendo de linha telefônica fixa para funcionar. Já os mensageiros instantâneos (IM) permitem trocar mensagens de texto em tempo real e também suportam o envio de arquivos multimídia, como imagens, músicas e vídeos.",
+  "pegadinha": "Usar prescinde de linha telefônica fixa para confundir quem associa chamadas telefônicas obrigatoriamente à telefonia fixa.",
+  "conhecimento": "VoIP realiza telefonia pela rede de dados (Internet) sobre IP; IM faz comunicação em tempo real por texto e multimídia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-01-12",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Computação em nuvem",
+  "subassunto": "Webmails e suítes de escritório em nuvem como SaaS",
+  "dificuldade": 5,
+  "raciocinio": "Checar se aplicações prontas usadas no navegador (webmails e suítes de escritório) são SaaS ou PaaS.",
+  "enunciado": "Os webmails, que gerenciam mensagens eletrônicas remotamente, e as suítes de escritório executadas diretamente no navegador, sem instalação local na estação de trabalho, enquadram-se no modelo de computação em nuvem denominado PaaS.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Webmails são aplicações remotas para gerenciar e-mails e as suítes de escritório em nuvem realmente permitem criar documentos direto no navegador, sem instalar programas no computador. Porém, esses serviços são exemplos de SaaS (Software como serviço), pois o usuário usa um programa pronto do provedor; no PaaS (Plataforma como serviço), o foco é oferecer ambiente para o cliente criar e hospedar suas próprias aplicações.",
+  "pegadinha": "Descrever corretamente webmails e suítes em nuvem, mas trocar o modelo SaaS pelo modelo vizinho PaaS no final.",
+  "conhecimento": "Webmails e suítes de escritório executadas no navegador pertencem ao modelo SaaS, não ao PaaS.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-nivelamento-01-01",
   "materia": "info",
   "aula": "info-14",
@@ -10401,6 +10641,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Ideia: pense em dois jogadores de dardos com a mesma média no alvo: um acerta quase sempre no centro e desvia um pouco em dois lances; o outro espalha quase todos os lances longe do centro, mesmo sem ir tão ao extremo.\nFórmula: A = Xmáx − Xmín e σ² = soma de (xi − média)² ÷ n, onde A é a amplitude e σ² é a variância populacional. Servem para comparar alcance extremo e regularidade de todos os dados juntos.\nPasso 1: achar médias e amplitudes. Média A = 50 ÷ 5 = 10 e A = 15 − 5 = 10. Média B = 50 ÷ 5 = 10 e A = 14 − 6 = 8.\nPasso 2: calcular a variância de A. [(−5)² + 0² + 0² + 0² + 5²] ÷ 5 = (25 + 25) ÷ 5 = 50 ÷ 5 = 10.\nPasso 3: calcular a variância de B. [(−4)² + (−4)² + 0² + 4² + 4²] ÷ 5 = (16 + 16 + 16 + 16) ÷ 5 = 64 ÷ 5 = 12,8.\nConclusão: A tem amplitude maior (10 > 8), mas variância menor (10 < 12,8), sendo mais regular por esse critério, confirmando a afirmação.\nRegra rápida: maior amplitude não garante maior variância, pois a amplitude só olha os extremos e a variância considera todos os dados.",
   "pegadinha": "Achar que maior amplitude total obriga o conjunto a ter maior variância, deixando de calcular os desvios de todos os elementos.",
   "conhecimento": "Entre conjuntos de mesma média, o de menor variância é o mais regular, mesmo que apresente maior amplitude total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-01",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva e inferencial",
+  "subassunto": "Censo e campo da estatística descritiva",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é coleta, organização e descrição (descritiva) do que é análise e interpretação para generalizar (inferencial).",
+  "enunciado": "Ao coletar e organizar registros de sinistros de toda a frota nacional para descrever seus padrões, realiza-se um censo no âmbito da estatística inferencial, prescindindo-se de amostragem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um álbum de fotos de uma viagem: juntar, separar por data e legendar cada foto é apenas descrever o que aconteceu, sem tirar conclusões sobre outras viagens.\nRegra: A estatística descritiva cuida da coleta, organização e descrição dos dados; a estatística inferencial cuida da análise e interpretação para ir além dos dados observados. Já o censo coleta dados de toda a população, dispensando amostra.\nConclusão: A primeira parte acerta ao chamar o levantamento de toda a frota de censo, sem precisar de amostra, mas erra ao classificar a coleta, organização e descrição como estatística inferencial — isso pertence à estatística descritiva.\nRegra rápida: Coletar, organizar e descrever é descritiva; analisar e interpretar para concluir além dos dados é inferencial.",
+  "pegadinha": "Misturar uma afirmação correta sobre censo com a troca de estatística descritiva por estatística inferencial.",
+  "conhecimento": "Coleta, organização e descrição de dados integram a estatística descritiva, e o levantamento de toda a população caracteriza o censo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-02",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "População e amostra",
+  "subassunto": "Parâmetro populacional e estimador amostral",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se a medida foi calculada sobre a população inteira (parâmetro) ou sobre uma fração dela (estimador).",
+  "enunciado": "Na avaliação do tempo médio de resposta de todas as equipes rodoviárias do País, a média obtida a partir de 120 atendimentos selecionados constitui um estimador que apenas aproxima o parâmetro populacional desconhecido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine provar uma colher de sopa de uma panela grande para julgar o sal: a colher é a amostra, o gosto da colher é uma estimativa, e o tempero real da panela inteira só seria sabido provando tudo.\nRegra: O valor verdadeiro calculado sobre todos os elementos da população chama-se parâmetro populacional. Como quase sempre não se mede a população inteira, calcula-se o valor em uma fração dela (amostra), obtendo-se um estimador.\nConclusão: Os 120 atendimentos formam uma amostra de todas as equipes do País. A média deles é um estimador, que serve para aproximar o parâmetro populacional real, mas não o revela com exatidão absoluta.\nRegra rápida: População gera parâmetro (real e desconhecido); amostra gera estimador (aproximação).",
+  "pegadinha": "Usar a palavra “apenas” em um item correto para induzir o candidato a desconfiar da restrição.",
+  "conhecimento": "Medidas obtidas em amostra são estimadores que aproximam o parâmetro populacional desconhecido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-03",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Histograma",
+  "subassunto": "Área, altura e densidade de frequência em classes de amplitudes desiguais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que no histograma a área acompanha a frequência e a altura acompanha a densidade de frequência.",
+  "enunciado": "Em um histograma com classes de amplitudes distintas, a altura de cada retângulo coincide sempre com a frequência absoluta da classe, mantendo-se a área proporcional à densidade de frequência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas prateleiras de larguras diferentes cheias de livros iguais: se uma prateleira tem o dobro da largura e guarda a mesma quantidade de livros, a pilha nela precisa ficar com metade da altura.\nRegra: No histograma, a área de cada retângulo representa a frequência (absoluta ou relativa). A altura é a densidade de frequência (frequência ÷ amplitude). Só quando todas as classes têm a mesma largura é que a altura coincide com a frequência.\nConclusão: O item inverte os papéis ao afirmar que, com amplitudes diferentes, a altura iguala a frequência absoluta e a área segue a densidade. Na verdade, a área acompanha a frequência, e a altura acompanha a densidade.\nRegra rápida: No histograma, área = frequência e altura = densidade; altura só vira frequência quando as bases são iguais.",
+  "pegadinha": "Inverter os papéis de área e altura no histograma quando as classes possuem amplitudes diferentes.",
+  "conhecimento": "Em histogramas, a área do retângulo é proporcional à frequência da classe, e a altura equivale à frequência apenas quando todas as classes têm a mesma amplitude.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-04",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Propriedades da média aritmética",
+  "subassunto": "Soma algébrica nula dos desvios em relação à média",
+  "dificuldade": 5,
+  "raciocinio": "Somar os desvios conhecidos e encontrar o valor que zera a soma total para aplicá-lo sobre a média.",
+  "enunciado": "Em cinco turnos de fiscalização com média de 28 autuações por turno, se os desvios em relação à média nos quatro primeiros turnos foram +6, −4, +3 e −7, o quinto turno registrou exatamente 30 autuações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: A média funciona como uma gangorra em equilíbrio: tudo o que passa da média de um lado precisa faltar do outro na mesma medida para o saldo final dar zero.\nFórmula: Soma dos desvios = 0, sendo cada desvio d = x − M (valor do turno menos a média M, em autuações). Serve aqui porque conhecemos quatro desvios e falta descobrir o quinto.\nPasso 1: somar os quatro desvios já conhecidos. (+6) + (−4) + (+3) + (−7) = −2 autuações.\nPasso 2: achar o quinto desvio para zerar o saldo. −2 + d = 0, logo d = +2 autuações.\nPasso 3: somar esse desvio à média para obter o valor do quinto turno. 28 + 2 = 30 autuações.\nConclusão: O cálculo confirma exatamente 30 autuações no quinto turno, igual ao afirmado no item.\nRegra rápida: A soma dos desvios em relação à média é sempre zero; quem falta no saldo entra com sinal trocado.",
+  "pegadinha": "Esquecer de inverter o sinal do saldo dos quatro desvios e subtrair 2 de 28, chegando a 26.",
+  "conhecimento": "A soma algébrica dos desvios de todos os valores em relação à média aritmética é sempre igual a zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-05",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Medidas de dispersão",
+  "subassunto": "Amplitude total em dados agrupados por classes",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair o limite inferior da primeira classe do limite superior da última classe, sem usar pontos médios.",
+  "enunciado": "Em uma tabela de velocidades distribuídas nas classes 60 ⊢ 70 (8 veículos), 70 ⊢ 80 (15 veículos), 80 ⊢ 90 (11 veículos) e 90 ⊢ 100 km/h (6 veículos), a amplitude total dessa distribuição é igual a 30 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa régua que vai do começo da primeira faixa até o fim da última faixa: a distância total entre as pontas não é medida pelo meio das pontas, mas sim de uma extremidade à outra.\nFórmula: A = Lsup − Linf, onde Lsup é o limite superior da última classe e Linf é o limite inferior da primeira classe, ambos em km/h. Serve para medir a extensão total dos dados agrupados em classes.\nPasso 1: identificar o limite inferior da primeira classe (60 ⊢ 70). Linf = 60 km/h.\nPasso 2: identificar o limite superior da última classe (90 ⊢ 100). Lsup = 100 km/h.\nPasso 3: subtrair o menor limite do maior. A = 100 − 60 = 40 km/h.\nConclusão: A amplitude total é 40 km/h, e não 30 km/h. O valor 30 km/h nasce do descuido de subtrair os pontos médios das classes extremas (95 − 65 = 30), método usado na média, mas não na amplitude total.\nRegra rápida: Em dados em classes, a amplitude total vai do limite inferior da 1ª classe ao limite superior da última.",
+  "pegadinha": "Subtrair os pontos médios das classes extremas (95 − 65 = 30) em vez de usar os limites extremos (100 − 60 = 40).",
+  "conhecimento": "Para dados agrupados em classes, a amplitude total é a diferença entre o limite superior da última classe e o limite inferior da primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-06",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Medidas de dispersão",
+  "subassunto": "Maior desvio absoluto e desvio absoluto médio em dados brutos",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a média, obter o módulo de cada distância até ela, conferir o maior desvio e tirar a média dos módulos.",
+  "enunciado": "Considere os tempos de atendimento, em minutos, de cinco ocorrências rodoviárias: 12, 16, 18, 22 e 32. Nessa série, o maior desvio absoluto é de 12 minutos e o desvio absoluto médio equivale a 5,6 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine cinco colegas combinando de chegar às 20h em um posto: para medir o atraso ou adiantamento médio, somamos o tempo de erro de cada um sempre como número positivo, sem deixar atraso anular adiantamento.\nFórmula: Dm = soma de |x − M| ÷ n, onde x é cada tempo, M é a média (em minutos) e n é a quantidade de dados. O módulo | | garante que desvios negativos virem positivos.\nPasso 1: calcular a média dos cinco tempos. (12 + 16 + 18 + 22 + 32) ÷ 5 = 100 ÷ 5 = 20 minutos.\nPasso 2: calcular o desvio absoluto de cada dado em relação a 20. |12 − 20| = 8; |16 − 20| = 4; |18 − 20| = 2; |22 − 20| = 2; |32 − 20| = 12. O maior deles é 12 minutos.\nPasso 3: tirar a média dos cinco desvios absolutos. (8 + 4 + 2 + 2 + 12) ÷ 5 = 28 ÷ 5 = 5,6 minutos.\nConclusão: Tanto o maior desvio absoluto (12 minutos) quanto o desvio absoluto médio (5,6 minutos) coincidem exatamente com os valores do item.\nRegra rápida: No desvio absoluto médio, ache a média, transforme cada distância em positiva e divida a soma pelo total de dados.",
+  "pegadinha": "Dividir a soma dos módulos por n − 1 ou somar os desvios com sinal, zerando o numerador.",
+  "conhecimento": "O desvio absoluto é |x − M| e o desvio absoluto médio é a média aritmética de todos os desvios absolutos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-07",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Medidas de dispersão",
+  "subassunto": "Desvio absoluto médio em dados agrupados por valor",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a média ponderada pelas frequências e ponderar também cada desvio absoluto pela respectiva frequência.",
+  "enunciado": "Em uma operação com 20 veículos autuados, 5 registraram 1 infração, 10 registraram 2 infrações e 5 registraram 5 infrações. Nessa distribuição, o desvio absoluto médio do número de infrações por veículo é igual a 1,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se dez caixas têm pequeno erro de peso e cinco têm erro grande, não dá para dar o mesmo voto a cada tipo de caixa: a quantidade de caixas funciona como peso na média dos erros.\nFórmula: Dm = soma de (|x − M| × f) ÷ n, onde x é o número de infrações, M é a média, f é a frequência de veículos e n é o total de veículos. Serve porque os dados estão agrupados por valor.\nPasso 1: calcular a média ponderada. (1 × 5 + 2 × 10 + 5 × 5) ÷ 20 = (5 + 20 + 25) ÷ 20 = 50 ÷ 20 = 2,5 infrações.\nPasso 2: calcular cada desvio absoluto e multiplicar pela frequência. |1 − 2,5| × 5 = 7,5; |2 − 2,5| × 10 = 5; |5 − 2,5| × 5 = 12,5.\nPasso 3: somar os produtos e dividir pelo total de veículos. (7,5 + 5 + 12,5) ÷ 20 = 25 ÷ 20 = 1,25.\nConclusão: O desvio absoluto médio é 1,25, e não 1,5. O valor 1,5 aparece quando se ignora a frequência e se faz a média simples dos três desvios (1,5 + 0,5 + 2,5) ÷ 3.\nRegra rápida: Em tabela de frequências, o desvio absoluto médio usa cada frequência como peso e divide pelo total de elementos.",
+  "pegadinha": "Fazer a média simples dos três desvios distintos (1,5 + 0,5 + 2,5) ÷ 3 = 1,5 em vez de ponderá-los pelas frequências.",
+  "conhecimento": "Para dados agrupados por valor, o desvio absoluto médio é a média ponderada dos desvios absolutos usando as frequências como pesos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-08",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância amostral",
+  "subassunto": "Cálculo da variância com divisor n − 1",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que os dados formam uma amostra e dividir a soma dos quadrados dos desvios por n − 1, nunca por n.",
+  "enunciado": "De um levantamento maior de patrulhamento, retirou-se uma amostra de cinco trechos com extensões, em quilômetros, iguais a 10, 12, 14, 18 e 26. A variância amostral dessas extensões é igual a 32 km².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em medir a folga de cinco peças sorteadas de um lote enorme: como usamos apenas uma pequena amostra, dividir por um número um pouco menor (n − 1) evita subestimar o espalhamento real do lote.\nFórmula: s² = soma de (x − M)² ÷ (n − 1), onde x é cada extensão em km, M é a média em km e n é o tamanho da amostra. A unidade da variância é km². Serve porque os dados formam uma amostra.\nPasso 1: achar a média. (10 + 12 + 14 + 18 + 26) ÷ 5 = 80 ÷ 5 = 16 km.\nPasso 2: calcular e elevar ao quadrado cada desvio. (−6)² = 36; (−4)² = 16; (−2)² = 4; 2² = 4; 10² = 100.\nPasso 3: somar os quadrados e dividir por n − 1 = 4. (36 + 16 + 4 + 4 + 100) ÷ 4 = 160 ÷ 4 = 40 km².\nConclusão: A variância amostral é 40 km², e não 32 km². O valor 32 km² vem do descuido de dividir 160 por n = 5, aplicando a fórmula populacional em uma amostra.\nRegra rápida: Variância populacional divide por n; variância amostral sempre divide por n − 1.",
+  "pegadinha": "Dividir a soma dos quadrados dos desvios por n = 5 em vez de n − 1 = 4, obtendo a variância populacional (32 km²).",
+  "conhecimento": "A variância amostral é obtida dividindo a soma dos quadrados dos desvios em relação à média por n − 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-09",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio-padrão amostral",
+  "subassunto": "Unidade de medida da variância e cálculo do desvio-padrão amostral",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que a variância fica na unidade ao quadrado e extrair a raiz quadrada da variância amostral (divisor n − 1).",
+  "enunciado": "Em uma amostra aleatória de cinco apreensões com massas de 15 kg, 17 kg, 21 kg, 22 kg e 25 kg, a variância amostral expressa-se em kg² e o desvio-padrão amostral é igual a 4 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em pesar cinco sacos sorteados de uma carga: ao elevar cada diferença de peso ao quadrado, a unidade vira quilo ao quadrado (kg²); ao tirar a raiz no final, voltamos para quilos (kg).\nFórmula: s² = soma de (x − M)² ÷ (n − 1) e s = √s², onde x é cada massa em kg, M é a média em kg e n = 5 é o tamanho da amostra. Usamos n − 1 por se tratar de amostra.\nPasso 1: calcular a média. (15 + 17 + 21 + 22 + 25) ÷ 5 = 100 ÷ 5 = 20 kg.\nPasso 2: calcular os desvios e elevá-los ao quadrado. (−5)² = 25; (−3)² = 9; 1² = 1; 2² = 4; 5² = 25.\nPasso 3: dividir a soma por n − 1 = 4 para achar a variância amostral. (25 + 9 + 1 + 4 + 25) ÷ 4 = 64 ÷ 4 = 16 kg².\nPasso 4: extrair a raiz quadrada para obter o desvio-padrão amostral. √16 = 4 kg.\nConclusão: A variância amostral fica em kg² (16 kg²) e o desvio-padrão amostral vale exatamente 4 kg, como afirma o item.\nRegra rápida: A variância tem unidade ao quadrado; o desvio-padrão volta à unidade original após a raiz quadrada.",
+  "pegadinha": "Usar o divisor populacional n = 5 e achar √12,8 ≈ 3,58 kg, marcando o item como errado.",
+  "conhecimento": "A variância tem como unidade o quadrado da unidade das observações, e o desvio-padrão amostral é a raiz quadrada da variância amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-10",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Propriedades da dispersão",
+  "subassunto": "Efeito de multiplicação e soma de constante no desvio-padrão e na variância",
+  "dificuldade": 5,
+  "raciocinio": "Ignorar a constante somada nas medidas de dispersão, multiplicar o desvio-padrão por k e a variância por k².",
+  "enunciado": "Em uma série de tarifas cujo desvio-padrão é de R$ 40,00, caso cada valor sofra reajuste de 50% e posterior acréscimo fixo de R$ 20,00, o novo desvio-padrão será de R$ 60,00 e a nova variância passará a 2.400 reais².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em degraus de uma escada: levantar a escada inteira em 20 cm não muda a distância entre um degrau e outro, mas esticar a escada em 50% aumenta o espaço entre os degraus na mesma proporção.\nFórmula: Ao aplicar y = k × x + b, o novo desvio-padrão é DPnovo = k × DP e a nova variância é Vnovo = k² × V (com DP em reais e V em reais²). O termo fixo b não altera nenhuma medida de dispersão.\nPasso 1: achar a variância original elevando o desvio-padrão ao quadrado. 40² = 1.600 reais².\nPasso 2: calcular o novo desvio-padrão multiplicando por 1,5 (reajuste de 50%) e ignorando o +20. 40 × 1,5 = R$ 60,00.\nPasso 3: calcular a nova variância multiplicando por 1,5² = 2,25. 1.600 × 2,25 = 3.600 reais² (ou 60² = 3.600).\nConclusão: O novo desvio-padrão é mesmo R$ 60,00, mas a nova variância é 3.600 reais², e não 2.400 reais². O valor 2.400 surge do descuido de multiplicar a variância por 1,5 em vez de 1,5².\nRegra rápida: Somar constante não muda dispersão; multiplicar por k multiplica o desvio-padrão por k e a variância por k².",
+  "pegadinha": "Acertar o novo desvio-padrão (R$ 60,00) e errar a nova variância no final ao multiplicar por k = 1,5 em vez de k² = 2,25.",
+  "conhecimento": "Ao transformar todos os dados por k × x + b, o desvio-padrão multiplica-se por k e a variância multiplica-se por k², sem efeito de b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-11",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Coeficiente de variação",
+  "subassunto": "Efeito de reajuste percentual seguido de abono fixo na homogeneidade",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar reajuste e abono à média, mas só o reajuste ao desvio-padrão, recalculando CV = DP ÷ M.",
+  "enunciado": "Se um grupo de servidores tem remuneração média de R$ 5.000,00 e desvio-padrão de R$ 1.000,00, um reajuste geral de 20% seguido de abono fixo de R$ 1.500,00 reduz o coeficiente de variação para 16%, tornando a distribuição mais homogênea.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas pessoas que ganham R$ 100 e R$ 200 (uma ganha o dobro da outra). Se ambas receberem mais R$ 1.000 fixos, passam para R$ 1.100 e R$ 1.200: a diferença relativa entre elas diminui.\nFórmula: CV = DP ÷ M, onde DP é o desvio-padrão e M é a média, ambos em reais. O CV não tem unidade e costuma vir em porcentagem; quanto menor ele é, mais homogêneo é o grupo.\nPasso 1: calcular o CV inicial. 1.000 ÷ 5.000 = 0,20 = 20%.\nPasso 2: calcular a nova média (sofre reajuste e abono). 5.000 × 1,2 + 1.500 = 6.000 + 1.500 = R$ 7.500,00.\nPasso 3: calcular o novo desvio-padrão (só sofre o reajuste, nunca o abono fixo). 1.000 × 1,2 = R$ 1.200,00.\nPasso 4: calcular o novo CV. 1.200 ÷ 7.500 = 0,16 = 16%.\nConclusão: O CV cai de 20% para 16%, o que realmente indica maior homogeneidade, confirmando o item.\nRegra rápida: Somar valor fixo aumenta a média sem mexer no desvio-padrão, reduzindo o CV e aumentando a homogeneidade.",
+  "pegadinha": "Supor que um reajuste igual para todos mantém o coeficiente de variação constante, ignorando que o abono fixo altera só a média.",
+  "conhecimento": "Um acréscimo fixo positivo eleva a média sem alterar o desvio-padrão, diminuindo o coeficiente de variação e aumentando a homogeneidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-12",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda e mediana",
+  "subassunto": "Conjunto amodal com repetições iguais e mediana de lista par",
+  "dificuldade": 5,
+  "raciocinio": "Ordenar o conjunto para achar a mediana e verificar se algum valor tem frequência maior que os demais.",
+  "enunciado": "No conjunto formado pelas oito medições 14, 22, 10, 18, 22, 10, 14 e 18, a mediana equivale a 16 e o conjunto não possui moda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em uma eleição onde todos os quatro candidatos empatam com exatos 2 votos cada, ninguém vence: não existe favorito. Com a moda acontece o mesmo quando todos os valores se repetem igualmente.\nFórmula: Mediana em lista par = média dos dois termos centrais após ordenar (posições n ÷ 2 e n ÷ 2 + 1). Moda = valor com frequência estritamente maior que a dos outros.\nPasso 1: colocar os 8 dados em ordem crescente. 10, 10, 14, 14, 18, 18, 22, 22.\nPasso 2: achar as posições centrais (8 ÷ 2 = 4ª e 5ª) e calcular a média delas. (14 + 18) ÷ 2 = 32 ÷ 2 = 16.\nPasso 3: contar a frequência de cada valor. 10, 14, 18 e 22 aparecem 2 vezes cada, todos empatados; portanto, não existe moda.\nConclusão: A mediana é realmente 16 e o conjunto é amodal, confirmando integralmente o item.\nRegra rápida: Para existir moda, algum valor precisa se destacar dos demais; empate geral significa ausência de moda.",
+  "pegadinha": "Achar que o conjunto tem quatro modas porque todos os valores se repetem duas vezes, ou esquecer de ordenar antes da mediana.",
+  "conhecimento": "Quando todos os elementos distintos de um conjunto têm exatamente a mesma frequência, o conjunto não possui moda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Definição, adimensionalidade e escala de ampliação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se desenho e real na mesma unidade anulam a dimensão e se razão maior que 1 caracteriza ampliação.",
+  "enunciado": "A escala numérica constitui razão adimensional entre a medida representada e a correspondente medida real; assim, a leitura de uma escala de 25:1 independe da unidade adotada, desde que idêntica nos dois termos, e representa sempre uma ampliação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa receita de suco que pede 25 partes de água para 1 de polpa. A proporção funciona igual usando copo, xícara ou jarra, desde que a mesma medida sirva para os dois lados.\nRegra: Escala = medida no desenho ÷ medida real, sempre na mesma unidade. Como a unidade de cima cancela a de baixo, o resultado é um número puro (sem unidade). Quando essa razão é maior que 1, como 25 ÷ 1 = 25, o desenho é maior que o objeto real, logo há ampliação.\nConclusão: A afirmação acerta nos dois pontos: a leitura de 25:1 vale em qualquer unidade idêntica nos dois termos e indica sempre ampliação.\nRegra rápida: Mesma unidade nos dois termos cancela a unidade; razão maior que 1 é ampliação, menor que 1 é redução.",
+  "pegadinha": "Desconfiar do termo “sempre” ou achar que a escala exige obrigatoriamente centímetros.",
+  "conhecimento": "A escala é razão adimensional (desenho ÷ real na mesma unidade) e razão maior que 1 representa sempre ampliação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Comparação entre escalas e efeito no tamanho desenhado",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as escalas como frações (1 ÷ N) e lembrar que escala maior produz desenho maior, não menor.",
+  "enunciado": "Dois mapas retratam o mesmo trecho de rodovia federal: o primeiro na escala 1:50.000 e o segundo na escala 1:250.000. O primeiro possui escala maior, mas o trecho aparece nele com comprimento cinco vezes menor do que no segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no zoom da câmera do celular. Quando você afasta menos a imagem, o número da redução é menor e o objeto aparece bem maior na tela.\nFórmula: Escala = DM ÷ DR, onde DM é a distância no mapa e DR é a distância real, na mesma unidade. Logo, DM = Escala × DR, mostrando que desenho e escala crescem juntos.\nPasso 1: comparar as duas escalas em fração. 1 ÷ 50.000 = 0,00002 e 1 ÷ 250.000 = 0,000004, então 1:50.000 é maior.\nPasso 2: dividir uma escala pela outra. (1 ÷ 50.000) ÷ (1 ÷ 250.000) = 250.000 ÷ 50.000 = 5.\nPasso 3: aplicar ao tamanho no mapa. Como a primeira escala é 5 vezes maior, o trecho aparece 5 vezes maior no primeiro mapa.\nConclusão: O primeiro mapa tem mesmo escala maior, mas o trecho fica 5 vezes maior nele, não menor. O erro surge ao olhar só o denominador grande e achar que o desenho acompanha esse número.\nRegra rápida: Menor denominador significa escala maior e desenho maior.",
+  "pegadinha": "Acertar que 1:50.000 é escala maior, mas inverter o efeito no comprimento representado no papel.",
+  "conhecimento": "Entre duas escalas de redução, a de menor denominador é a maior escala e gera representações maiores do mesmo objeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da medida no desenho com conversão de hm para dm",
+  "dificuldade": 5,
+  "raciocinio": "Converter hectômetros para decímetros (× 1.000) antes de dividir pelo denominador da escala.",
+  "enunciado": "Na planta de um pátio de fiscalização desenhada na escala 1:15.000, uma pista reta cujo comprimento real mede 36 hm deverá ser representada por um segmento exatamente igual a 2,4 dm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine encolher uma pista de caminhada para caber numa folha de papel. Antes de dividir pelo fator de redução, os dois tamanhos precisam falar a mesma língua de medida.\nFórmula: DM = DR ÷ N, onde DM é a medida no desenho, DR é a medida real e N é o número da escala 1:N, mantendo a mesma unidade. Ela serve porque o desenho é N vezes menor que o real.\nPasso 1: converter 36 hm para decímetros. De hm para dm descem 3 casas (hm → dam → m → dm), então 36 × 1.000 = 36.000 dm.\nPasso 2: dividir a medida real pelo fator da escala. 36.000 ÷ 15.000 = 2,4 dm.\nConclusão: A pista real de 36 hm corresponde exatamente a 2,4 dm na planta, confirmando o que o item afirmou.\nRegra rápida: Converta primeiro para a unidade pedida na resposta e depois divida pelo denominador da escala.",
+  "pegadinha": "Errar o número de casas entre hm e dm ou confundir 24 cm com 24 dm.",
+  "conhecimento": "Para achar a distância na planta, converte-se a medida real para a unidade desejada e divide-se pelo fator de redução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da medida no mapa com soma de trechos e unidade final em mm",
+  "dificuldade": 5,
+  "raciocinio": "Somar os trechos na mesma unidade, converter para milímetros e dividir pelo fator da escala.",
+  "enunciado": "Uma rodovia federal possui um trecho retilíneo composto por dois segmentos contínuos, um de 42 km e outro de 18.000 m. Em um mapa na escala 1:200.000, a representação integral desse trecho mede 30 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Juntar dois pedaços de corda medidos em réguas diferentes exige passar os dois para a mesma unidade antes de encolher o total no papel.\nFórmula: DM = DR ÷ N, onde DM é a distância no mapa, DR é a distância real e N é o fator da escala 1:N, todos na mesma unidade. Serve para descobrir quanto a estrada mede no mapa.\nPasso 1: passar o segundo segmento para quilômetros. 18.000 m ÷ 1.000 = 18 km.\nPasso 2: somar os dois segmentos. 42 km + 18 km = 60 km.\nPasso 3: converter 60 km para milímetros (1 km = 1.000.000 mm). 60 × 1.000.000 = 60.000.000 mm.\nPasso 4: dividir pelo fator da escala. 60.000.000 ÷ 200.000 = 300 mm (ou 30 cm).\nConclusão: O desenho mede 300 mm, não 30 mm. O valor 30 mm aparece quando se acha 30 cm e se confunde a unidade final com milímetros, ou se perde um zero ao converter km.\nRegra rápida: 1 km vale 100.000 cm ou 1.000.000 mm; confira a unidade final antes de julgar.",
+  "pegadinha": "Encontrar 30 cm e não notar que o enunciado trocou a unidade para 30 mm.",
+  "conhecimento": "A distância no mapa exige unificar as medidas reais e conferir a conversão exata até a unidade indicada no item.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da distância real a partir de segmentos em mm e cm",
+  "dificuldade": 5,
+  "raciocinio": "Passar 85 mm para cm, somar com 4 cm, multiplicar pelo fator da escala e converter de cm para km.",
+  "enunciado": "Em uma carta rodoviária na escala 1:400.000, o segmento que liga o posto A ao posto B mede 85 mm e o segmento que liga o posto B ao posto C mede 4 cm. A distância real total do percurso de A até C, passando por B, é igual a 50 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Somar moedas de centavos com notas de real só dá certo depois de colocar tudo em reais. No mapa acontece o mesmo antes de multiplicar pela escala.\nFórmula: DR = DM × N, onde DR é a distância real, DM é a medida no mapa e N é o denominador da escala 1:N, na mesma unidade. Ela desfaz a redução do mapa para recuperar o tamanho real.\nPasso 1: converter 85 mm para centímetros. 85 ÷ 10 = 8,5 cm.\nPasso 2: somar os dois segmentos no mapa. 8,5 cm + 4 cm = 12,5 cm.\nPasso 3: multiplicar pelo fator da escala. 12,5 × 400.000 = 5.000.000 cm.\nPasso 4: passar de centímetros para quilômetros (dividir por 100.000). 5.000.000 ÷ 100.000 = 50 km.\nConclusão: O percurso total soma 50 km na realidade, confirmando o que afirmou o item.\nRegra rápida: Unifique as medidas do mapa primeiro, multiplique pelo fator da escala e corte 5 zeros para virar km.",
+  "pegadinha": "Somar 85 com 4 sem converter milímetros em centímetros ou errar a passagem de cm para km.",
+  "conhecimento": "A distância real é obtida multiplicando a medida total no mapa, numa única unidade, pelo denominador da escala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Determinação de escala de redução com unidades diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1,8 km para centímetros (180.000 cm) e dividir 180.000 por 4,5 sem esquecer a vírgula.",
+  "enunciado": "Se uma ponte rodoviária com extensão real de 1,8 km for representada em uma planta técnica por um segmento de 4,5 cm, o projeto terá sido elaborado em uma escala de redução igual a 1:4.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Para descobrir quantas vezes uma miniatura é menor que uma ponte de verdade, as duas medidas precisam estar na mesma régua; um zero esquecido muda o tamanho dez vezes.\nFórmula: E = DM ÷ DR, onde E é a escala, DM é a medida na planta e DR é a medida real, ambas em centímetros. Serve para achar a razão exata de redução do desenho.\nPasso 1: converter 1,8 km para centímetros (multiplicar por 100.000). 1,8 × 100.000 = 180.000 cm.\nPasso 2: montar a fração da escala. E = 4,5 ÷ 180.000.\nPasso 3: simplificar dividindo cima e baixo por 4,5. 4,5 ÷ 4,5 = 1 e 180.000 ÷ 4,5 = 40.000, resultando em 1:40.000.\nConclusão: A escala é de redução, mas vale 1:40.000 e não 1:4.000. O valor 1:4.000 surge ao esquecer a vírgula de 4,5 (fazendo 180.000 ÷ 45) ou usar 10.000 cm por km.\nRegra rápida: Para achar 1:N, passe tudo para cm e divida o valor real pelo valor do desenho.",
+  "pegadinha": "Desprezar a vírgula de 4,5 ao dividir 180.000 por 45, ou converter 1 km como 10.000 cm.",
+  "conhecimento": "Para determinar a escala 1:N, convertem-se desenho e realidade à mesma unidade e divide-se a medida real pela desenhada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Determinação de escala de ampliação com conversão de dm para mm",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1,2 dm para milímetros (120 mm) e calcular desenho ÷ real para verificar se resulta em 30:1.",
+  "enunciado": "No manual técnico de um equipamento de fiscalização, um pino metálico de 4 mm de comprimento real é desenhado com 1,2 dm. Essa representação adota uma escala de ampliação igual a 30:1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando se usa uma lupa para observar uma peça minúscula, a imagem aparece várias vezes maior que o objeto real. A escala mede exatamente quantas vezes ela cresceu.\nFórmula: E = DM ÷ DR, onde DM é a medida no desenho e DR é a medida real, na mesma unidade. Quando o numerador supera o denominador, a razão fica na forma N:1 e indica ampliação.\nPasso 1: converter 1,2 dm para milímetros. De dm para mm descem 2 casas (dm → cm → mm), então 1,2 × 100 = 120 mm.\nPasso 2: dividir a medida desenhada pela real. 120 ÷ 4 = 30, o que dá a razão 30:1.\nConclusão: Como 30 é maior que 1, trata-se de escala de ampliação 30:1, confirmando o enunciado.\nRegra rápida: Na escala, o desenho vem sempre primeiro; se o primeiro número for maior, é ampliação.",
+  "pegadinha": "Inverter a razão para 1:30 por hábito de mapas ou errar a conversão de decímetro para milímetro.",
+  "conhecimento": "Quando a medida no desenho supera a medida real, a razão desenho ÷ real é maior que 1 e define escala de ampliação N:1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da medida real em escala de ampliação",
+  "dificuldade": 5,
+  "raciocinio": "Converter 6 cm para milímetros (60 mm) e dividir por 40, pois em escala de ampliação o real é menor que o desenho.",
+  "enunciado": "Em um desenho técnico na escala 40:1, uma peça de sensor aparece com 6 cm de comprimento. Essa representação configura ampliação e indica que o comprimento real da peça é igual a 15 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se um cartaz mostra a foto de um botão ampliada 40 vezes, para saber o tamanho real do botão você precisa diminuir a medida do cartaz 40 vezes, não aumentar.\nFórmula: E = DM ÷ DR, onde DM é o tamanho no desenho e DR é o tamanho real, na mesma unidade. Em uma ampliação N:1, obtemos o valor real fazendo DR = DM ÷ N.\nPasso 1: converter 6 cm para milímetros (1 cm = 10 mm). 6 × 10 = 60 mm.\nPasso 2: dividir a medida desenhada por 40. 60 ÷ 40 = 1,5 mm.\nConclusão: É mesmo uma ampliação, mas a peça real mede 1,5 mm e não 15 mm. O número 15 mm vem do descuido de achar que 1 cm vale 100 mm em vez de 10 mm (ou errar a vírgula em 0,15 cm).\nRegra rápida: Em ampliação N:1, divida o desenho por N para achar o real e lembre que 1 cm tem só 10 mm.",
+  "pegadinha": "Achar 0,15 cm e converter errado para 15 mm, multiplicando por 100 em vez de 10.",
+  "conhecimento": "Na escala de ampliação N:1, a medida real é obtida dividindo-se a medida representada pelo fator N.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Escala aplicada a áreas (do real para o mapa)",
+  "dificuldade": 5,
+  "raciocinio": "Elevar ao quadrado o equivalente linear de 1 cm (3 km → 9 km²) antes de dividir a área real.",
+  "enunciado": "Uma zona de fiscalização ambiental com área real de 180 km² será desenhada em um mapa rodoviário construído na escala 1:300.000. Nessa representação cartográfica, a referida zona ocupará área igual a 60 cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se você dobra um lenço ao meio na largura e ao meio no comprimento, a área não cai pela metade, mas para um quarto, pois os dois lados encolhem juntos.\nFórmula: Área no mapa = Área real ÷ d², onde d é quantos quilômetros cabem em 1 cm do mapa. Elevamos d ao quadrado porque a área multiplica duas dimensões lineares (largura × comprimento).\nPasso 1: achar a quantos quilômetros equivale 1 cm do mapa. 300.000 cm ÷ 100.000 = 3 km.\nPasso 2: elevar ao quadrado para achar a relação de áreas. 1 cm² no mapa = 3² km² = 9 km² na realidade.\nPasso 3: dividir a área real por 9 km². 180 ÷ 9 = 20 cm².\nConclusão: A zona ocupa 20 cm² no mapa, não 60 cm². O erro de 60 cm² ocorre quando se divide 180 por 3, esquecendo de elevar o fator da escala ao quadrado.\nRegra rápida: Para área, eleve a escala linear ao quadrado antes de multiplicar ou dividir.",
+  "pegadinha": "Aplicar a relação linear (180 ÷ 3 = 60) sem elevar a escala ao quadrado para trabalhar com área.",
+  "conhecimento": "A razão entre a área no mapa e a área real corresponde ao quadrado da escala linear (E²).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Determinação da escala linear a partir da razão entre áreas",
+  "dificuldade": 5,
+  "raciocinio": "Converter m² para cm² (× 10.000), calcular a razão das áreas e extrair a raiz quadrada para obter a escala linear.",
+  "enunciado": "Em determinada planta cadastral, um terreno de 14.400 m² de área real é representado por uma figura com 36 cm² de área. Conclui-se que a escala linear empregada nessa planta é de 1:2.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um piso quadrado onde cabem 100 azulejos. Cada lado do piso não mede 100 azulejos, e sim 10 (a raiz quadrada de 100), pois a área multiplica um lado pelo outro.\nFórmula: E² = Área no desenho ÷ Área real, na mesma unidade de área. Depois de achar E², tiramos a raiz quadrada para voltar à escala linear E.\nPasso 1: converter 14.400 m² para cm² (1 m² = 100 cm × 100 cm = 10.000 cm²). 14.400 × 10.000 = 144.000.000 cm².\nPasso 2: montar a razão das áreas. E² = 36 ÷ 144.000.000 = 1 ÷ 4.000.000.\nPasso 3: tirar a raiz quadrada para obter a escala linear. √(1 ÷ 4.000.000) = 1 ÷ 2.000, ou 1:2.000.\nConclusão: A escala linear da planta é exatamente 1:2.000, confirmando o enunciado.\nRegra rápida: Em conversão de área, 1 m² vale 10.000 cm², e a escala linear é sempre a raiz da razão das áreas.",
+  "pegadinha": "Esquecer de tirar a raiz quadrada (obtendo 1:4.000.000) ou usar 1 m² = 100 cm² (obtendo 1:200).",
+  "conhecimento": "A escala linear é a raiz quadrada da razão entre a área no desenho e a área real expressas na mesma unidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-11",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Mudança de escala entre dois mapas com conversão para mm",
+  "dificuldade": 5,
+  "raciocinio": "Achar a distância real pelo primeiro mapa, dividir pelo fator da segunda escala e converter cm para mm.",
+  "enunciado": "A distância em linha reta entre dois postos rodoviários mede 15 cm em um mapa na escala 1:400.000. Se esse mesmo percurso for transferido para uma carta na escala 1:250.000, passará a medir 240 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Tirar duas fotos da mesma árvore, uma de longe e outra mais de perto, muda o tamanho da árvore na tela, mas a altura real da árvore no chão continua exatamente a mesma.\nFórmula: DR = DM₁ × N₁ e DM₂ = DR ÷ N₂, onde DM são as medidas nos mapas e N são os fatores das escalas, na mesma unidade. Serve porque a distância real funciona como ponte entre os dois mapas.\nPasso 1: achar a distância real pelo primeiro mapa. 15 cm × 400.000 = 6.000.000 cm.\nPasso 2: descobrir a medida no segundo mapa. 6.000.000 ÷ 250.000 = 24 cm.\nPasso 3: converter centímetros para milímetros (1 cm = 10 mm). 24 × 10 = 240 mm.\nConclusão: Na carta de escala 1:250.000, o percurso mede 240 mm, exatamente o que o item afirmou.\nRegra rápida: Ao mudar de mapa, calcule primeiro a medida real e depois divida pelo novo fator da escala.",
+  "pegadinha": "Aplicar regra de três direta entre a medida desenhada e o denominador, reduzindo o segmento em vez de aumentá-lo.",
+  "conhecimento": "Como a distância real é invariável, a medida no mapa varia inversamente ao denominador da escala de redução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Distância real e mudança para mapa de escala menor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a distância real (36 km) e verificar que triplicar o denominador da escala reduz o segmento à terça parte.",
+  "enunciado": "Um segmento de 18 cm em um mapa na escala 1:200.000 representa uma distância real de 36 km; caso esse mesmo trecho seja desenhado em outro mapa na escala 1:600.000, o segmento passará a medir 54 cm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando você passa uma planta grande para um cartão de bolso, o fator de redução aumenta e o desenho precisa encolher, nunca crescer.\nFórmula: DR = DM₁ × N₁ e DM₂ = DR ÷ N₂, onde DM é a medida no mapa, DR é a distância real e N é o denominador da escala, todos na mesma unidade. Serve para comparar dois mapas do mesmo lugar.\nPasso 1: calcular a distância real no primeiro mapa. 18 cm × 200.000 = 3.600.000 cm.\nPasso 2: converter para quilômetros. 3.600.000 ÷ 100.000 = 36 km (a primeira parte está correta).\nPasso 3: achar a medida no segundo mapa. 3.600.000 ÷ 600.000 = 6 cm.\nConclusão: A distância real é de fato 36 km, mas no mapa 1:600.000 o segmento mede 6 cm, não 54 cm. O valor 54 cm sai ao fazer regra de três direta com os denominadores (18 × 3 = 54) em vez de dividir por 3.\nRegra rápida: Quanto maior o denominador da escala, menor fica o segmento desenhado no mapa.",
+  "pegadinha": "Validar os 36 km iniciais e multiplicar 18 cm por 3 ao ver o denominador triplicar de 200.000 para 600.000.",
+  "conhecimento": "Ao aumentar o denominador da escala de redução, a medida representada diminui na mesma proporção.",
   "origem": "inedita"
  }
 ];
