@@ -1483,5 +1483,825 @@ export const CE_ECA: QuestaoCurso[] = [
   "pegadinha": "Trocar dois dados ao mesmo tempo: prazo e autoridade.",
   "conhecimento": "Acolhimento de urgência: comunicação em até 24 horas ao juiz.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-01-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Sigilo da identidade",
+  "dificuldade": 5,
+  "raciocinio": "Procurar no caso qualquer dado que leve ao adolescente.",
+  "enunciado": "A nota policial que divulga a apreensão de adolescente por ato infracional atende ao ECA se trocar o nome completo pelas iniciais e não trouxer fotografia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ECA proíbe qualquer identificação. A vedação alcança fotografia, nome, apelido, filiação, parentesco, residência e até as iniciais do nome e do sobrenome (art. 143, parágrafo único).",
+  "pegadinha": "Achar que as iniciais protegem a identidade.",
+  "conhecimento": "Nem as iniciais do adolescente podem aparecer na notícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-01-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Sigilo da identidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar o fato da pessoa.",
+  "enunciado": "A proibição de identificar o adolescente a quem se atribui ato infracional não impede que o fato em si seja noticiado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 143, parágrafo único, não proíbe a notícia sobre o fato. Ele proíbe que a notícia identifique a criança ou o adolescente, por foto, nome, apelido, filiação, parentesco, residência ou iniciais.",
+  "pegadinha": "Entender que o ECA proíbe toda notícia sobre ato infracional.",
+  "conhecimento": "O fato pode ser noticiado, e a identidade não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-02-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Competência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o caso é de ato infracional ou de proteção.",
+  "enunciado": "Se um adolescente pratica ato infracional em rodovia que passa por comarca distante da sua casa, a apuração cabe, em regra, ao juiz do lugar da ação ou omissão, e não ao do domicílio dos pais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o ato infracional, vale o lugar da ação ou omissão, observadas as regras de conexão, continência e prevenção (art. 147, § 1º). O domicílio dos pais é a regra para as demais causas (art. 147, I).",
+  "pegadinha": "Aplicar ao ato infracional a regra geral do domicílio dos pais.",
+  "conhecimento": "Ato infracional: lugar da ação ou omissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-02-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Execução das medidas",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem apura o ato de quem executa a medida.",
+  "enunciado": "A medida aplicada pelo juiz do lugar do ato infracional deve ser executada por ele próprio, sendo vedado delegar a execução à autoridade da residência dos pais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ECA permite a delegação. A execução das medidas pode ser delegada à autoridade da residência dos pais ou responsável, ou à do local da entidade que abrigar a criança ou o adolescente (art. 147, § 2º).",
+  "pegadinha": "Achar que quem julga tem de executar.",
+  "conhecimento": "A execução da medida pode ser delegada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-03-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Portaria e alvará",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a ordem trata de um caso ou de todos.",
+  "enunciado": "O juiz da infância pode, por portaria de caráter geral, proibir a circulação noturna de todos os adolescentes da comarca, desde que fundamente a decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 149 permite portarias e alvarás sobre situações específicas, como a entrada em estádios e espetáculos. As medidas devem ser fundamentadas caso a caso, vedadas as determinações de caráter geral (§ 2º).",
+  "pegadinha": "Aceitar a regra geral porque ela está fundamentada.",
+  "conhecimento": "Portaria do juiz da infância não pode ter caráter geral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-04-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Contagem de prazos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o ECA tem regra própria, mais rápida.",
+  "enunciado": "Nos procedimentos do ECA, os prazos são contados em dias úteis, e o Ministério Público tem prazo em dobro para se manifestar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas afirmações contrariam o art. 152, § 2º. Os prazos correm em dias corridos, e é vedado o prazo em dobro para a Fazenda Pública e o Ministério Público.",
+  "pegadinha": "Trazer para o ECA as regras do processo civil.",
+  "conhecimento": "ECA: dias corridos e sem prazo em dobro para MP e Fazenda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-04-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Contagem de prazos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o começo, o fim e o tipo de dia.",
+  "enunciado": "Na contagem dos prazos dos procedimentos do ECA, exclui-se o dia do começo e inclui-se o do vencimento, sem descontar sábados e domingos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 152, § 2º, manda contar em dias corridos, excluído o dia do começo e incluído o do vencimento. Por isso, sábados e domingos entram na conta.",
+  "pegadinha": "Descontar o fim de semana, como no processo civil.",
+  "conhecimento": "Dias corridos, sem o primeiro e com o último.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-05-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Recursos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do prazo único e da exceção dos embargos.",
+  "enunciado": "Nos procedimentos da Justiça da Infância e da Juventude, o recurso da defesa dispensa preparo e deve ser interposto em 10 dias, salvo se forem embargos de declaração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 198 adapta o sistema recursal: não há preparo (inciso I), e o prazo é sempre de 10 dias para o Ministério Público e para a defesa, salvo nos embargos de declaração (inciso II).",
+  "pegadinha": "Usar o prazo de 15 dias da apelação civil.",
+  "conhecimento": "ECA: recurso sem preparo e em 10 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-05-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Juízo de retratação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do passo entre o recurso e a subida dos autos.",
+  "enunciado": "Interposta apelação contra sentença do juiz da infância, os autos sobem de imediato ao tribunal, pois não cabe ao próprio juiz rever a decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ECA prevê a retratação. Antes de remeter os autos à instância superior, o juiz profere despacho fundamentado, mantendo ou reformando a decisão, no prazo de cinco dias (art. 198, VII).",
+  "pegadinha": "Achar que, com a apelação, o juiz nada mais pode fazer.",
+  "conhecimento": "No ECA, o juiz pode se retratar em cinco dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-06-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça e Justiça da Infância",
+  "subassunto": "Legitimados para a ação coletiva",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar de “exclusivo” em ação coletiva.",
+  "enunciado": "Para propor ação civil pública por falta de vagas em creche, o Ministério Público é legitimado exclusivo, cabendo às associações apenas representar a ele os fatos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A legitimação é concorrente. Podem propor a ação o Ministério Público, os entes federativos e as associações constituídas há pelo menos um ano que tenham esse fim institucional (art. 210).",
+  "pegadinha": "Reservar a ação coletiva ao Ministério Público.",
+  "conhecimento": "Legitimação concorrente: MP, entes federativos e associações com um ano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-07-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Coautoria com maior de idade",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a cidade tem repartição especializada.",
+  "enunciado": "Se um adolescente e um adulto são pegos juntos em flagrante e a cidade tem repartição policial especializada em adolescentes, é a ela que os dois são apresentados primeiro, indo depois o adulto à repartição própria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Havendo repartição especializada e ato praticado em coautoria com maior, prevalece a atribuição da especializada. Depois das providências necessárias, ela encaminha o adulto à repartição própria (art. 172, parágrafo único).",
+  "pegadinha": "Achar que a presença do adulto leva todos à delegacia comum.",
+  "conhecimento": "Em coautoria com maior, prevalece a repartição especializada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-07-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Ordem judicial e flagrante",
+  "dificuldade": 5,
+  "raciocinio": "Ligar a ordem do juiz ao próprio juiz.",
+  "enunciado": "O adolescente apreendido por força de ordem judicial deve ser encaminhado, desde logo, à autoridade policial, e o apreendido em flagrante, à autoridade judiciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário. Na ordem judicial, o adolescente vai à autoridade judiciária (art. 171). No flagrante, vai à autoridade policial competente (art. 172).",
+  "pegadinha": "Trocar os dois destinos.",
+  "conhecimento": "Ordem judicial leva ao juiz, e flagrante leva à autoridade policial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-08-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Auto de apreensão e boletim",
+  "dificuldade": 5,
+  "raciocinio": "Procurar violência ou grave ameaça no fato.",
+  "enunciado": "No flagrante de ato infracional análogo a furto simples, o auto de apreensão pode ser substituído por boletim de ocorrência circunstanciada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O furto simples não tem violência nem grave ameaça a pessoa. Nesses casos, o auto de apreensão pode dar lugar ao boletim de ocorrência circunstanciada (art. 173, parágrafo único).",
+  "pegadinha": "Exigir o auto de apreensão em todo flagrante.",
+  "conhecimento": "Sem violência ou grave ameaça, cabe o boletim circunstanciado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-08-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Auto de apreensão e boletim",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o ato análogo inclui violência ou ameaça.",
+  "enunciado": "No flagrante de ato infracional análogo a roubo com arma, a autoridade policial pode optar pelo boletim de ocorrência circunstanciada, dispensando o auto de apreensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O roubo tem violência ou grave ameaça. Nesse caso, a autoridade policial deve lavrar o auto de apreensão, ouvidos as testemunhas e o adolescente, apreender o produto e os instrumentos e requisitar exames ou perícias (art. 173).",
+  "pegadinha": "Estender a todo ato a opção dada aos casos sem violência.",
+  "conhecimento": "Com violência ou grave ameaça, o auto de apreensão é obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-09-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Liberação aos pais",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “sempre”.",
+  "enunciado": "Com a presença da mãe na repartição policial, o adolescente apreendido em flagrante será sempre liberado, sob termo de compromisso, qualquer que seja o ato infracional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A liberação é a regra, mas há exceção. O adolescente pode continuar detido quando, pela gravidade do ato e por sua repercussão social, deva ficar internado para garantia de sua segurança pessoal ou da ordem pública (art. 174).",
+  "pegadinha": "Transformar a regra da liberação em regra absoluta.",
+  "conhecimento": "A liberação aos pais cede diante de gravidade e repercussão social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-09-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Termo de compromisso",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a quem e em que prazo.",
+  "enunciado": "Liberado pela autoridade policial, o adolescente deve ser apresentado pelos pais ao Ministério Público no mesmo dia ou, se isso for impossível, no primeiro dia útil imediato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O termo de compromisso e responsabilidade assinado pelos pais ou responsável traz esse dever. A apresentação é ao representante do Ministério Público, no mesmo dia ou, sendo impossível, no primeiro dia útil imediato (art. 174).",
+  "pegadinha": "Trocar o Ministério Público pelo juiz.",
+  "conhecimento": "Adolescente liberado é apresentado ao Ministério Público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-10-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Prazo de 24 horas",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar de “em qualquer hipótese”.",
+  "enunciado": "Na falta de repartição especializada, o adolescente não liberado pode aguardar a apresentação ao Ministério Público em dependência separada dos maiores por até 48 horas, se a distância justificar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite é de 24 horas e não pode ser excedido em qualquer hipótese (art. 175, § 2º). A distância não autoriza prazo maior.",
+  "pegadinha": "Aceitar uma justificativa para ampliar o prazo.",
+  "conhecimento": "A espera pela apresentação ao MP não passa de 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-11-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Transporte do adolescente",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei abriu exceção. Ela não abriu.",
+  "enunciado": "O adolescente apreendido em flagrante por ato análogo a roubo pode ser levado em compartimento fechado de veículo policial, vedação que alcança apenas os casos sem violência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 178 não faz essa distinção. A proibição vale para todo adolescente a quem se atribua ato infracional, grave ou não, e o descumprimento gera responsabilidade.",
+  "pegadinha": "Criar uma exceção para os atos graves.",
+  "conhecimento": "Adolescente não vai em compartimento fechado de veículo policial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-12-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Homologação da remissão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar quem é o titular da representação.",
+  "enunciado": "O juiz que discorda da remissão concedida pelo promotor não pode simplesmente recusá-la e iniciar o processo, devendo remeter os autos ao Procurador-Geral de Justiça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 181, § 2º, o Procurador-Geral pode oferecer a representação, designar outro membro para apresentá-la ou ratificar a remissão. Nesse último caso, o juiz fica obrigado a homologar.",
+  "pegadinha": "Achar que o juiz decide sozinho sobre a remissão do promotor.",
+  "conhecimento": "Discordância do juiz leva os autos ao Procurador-Geral de Justiça.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-12-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Oitiva informal",
+  "dificuldade": 5,
+  "raciocinio": "Ver em que fase está o caso: antes ou depois da representação.",
+  "enunciado": "A oitiva informal do adolescente é feita pelo juiz logo após a apreensão, para decidir entre a remissão e a internação provisória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A oitiva informal é ato do Ministério Público (art. 179). Depois dela, o promotor pode arquivar os autos, conceder a remissão ou representar ao juiz para aplicar medida socioeducativa (art. 180).",
+  "pegadinha": "Confundir a oitiva informal com a audiência de apresentação, que é do juiz.",
+  "conhecimento": "Oitiva informal é com o promotor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-13-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Representação do Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Separar o começo do procedimento do momento de aplicar a medida.",
+  "enunciado": "A representação para aplicar medida socioeducativa só pode ser recebida se vier acompanhada de prova pré-constituída da autoria e da materialidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A representação independe de prova pré-constituída da autoria e da materialidade (art. 182, § 2º). A prova será produzida no curso do procedimento.",
+  "pegadinha": "Exigir na representação o que só se exige na sentença.",
+  "conhecimento": "A representação não depende de prova pré-constituída.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-13-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Prazo da internação provisória",
+  "dificuldade": 5,
+  "raciocinio": "Juntar o número à palavra “improrrogável”.",
+  "enunciado": "Estando o adolescente internado provisoriamente, o procedimento deve terminar em até 45 dias, prazo que não admite prorrogação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 183 fixa 45 dias, prazo máximo e improrrogável, para concluir o procedimento quando o adolescente está internado provisoriamente. Vencido o prazo, ele deve ser liberado.",
+  "pegadinha": "Aceitar a prorrogação por complexidade do caso.",
+  "conhecimento": "Internação provisória: 45 dias, sem prorrogação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-14-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Espera em repartição policial",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que o prazo mede: a espera ou a internação.",
+  "enunciado": "Se não houver entidade adequada na comarca nem for possível a transferência imediata, o adolescente internado provisoriamente pode ficar em seção isolada de repartição policial por até 45 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa situação, a espera não pode passar de cinco dias, sob pena de responsabilidade (art. 185, § 2º). Os 45 dias são o limite da própria internação provisória, em local adequado.",
+  "pegadinha": "Trocar o prazo da espera pelo prazo da internação provisória.",
+  "conhecimento": "Espera em repartição policial: no máximo cinco dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-14-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Cumprimento da internação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a seção isolada em repartição policial, por poucos dias, do presídio.",
+  "enunciado": "A internação decretada pelo juiz da infância não pode ser cumprida em estabelecimento prisional, mesmo em ala separada dos adultos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 185 proíbe o cumprimento da internação em estabelecimento prisional, sem abrir exceção para ala separada. A falta de entidade adequada leva à transferência para a localidade mais próxima.",
+  "pegadinha": "Aceitar a ala separada como solução.",
+  "conhecimento": "Internação nunca em estabelecimento prisional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-15-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Intimação da sentença",
+  "dificuldade": 5,
+  "raciocinio": "Olhar primeiro qual medida foi aplicada.",
+  "enunciado": "Se a sentença aplicar ao adolescente prestação de serviços à comunidade, a intimação será feita unicamente na pessoa do defensor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Só a sentença que aplica internação ou semiliberdade exige a intimação do adolescente e do defensor. Sendo outra a medida, a intimação se faz unicamente na pessoa do defensor (art. 190, § 1º).",
+  "pegadinha": "Aplicar a todas as medidas a regra da internação.",
+  "conhecimento": "Medida sem restrição de liberdade: intima-se só o defensor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-15-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Intimação da sentença",
+  "dificuldade": 5,
+  "raciocinio": "Ler “sem prejuízo do defensor” como “e também o defensor”.",
+  "enunciado": "Aplicada a internação e não encontrado o adolescente, basta intimar os pais ou responsável, ficando dispensada a intimação do defensor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Não encontrado o adolescente, intimam-se os pais ou responsável, sem prejuízo do defensor (art. 190, II). Isso quer dizer que o defensor também é intimado.",
+  "pegadinha": "Achar que os pais substituem o defensor.",
+  "conhecimento": "Na internação, o defensor é sempre intimado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-16-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Defesa técnica",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar de “nenhum adolescente”, sem exceção.",
+  "enunciado": "Estando foragido o adolescente, o procedimento pode seguir sem defensor até que ele seja localizado e indique advogado de sua confiança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nenhum adolescente, ainda que ausente ou foragido, será processado sem defensor (art. 207). Se ele não tiver, o juiz nomeia um, e o adolescente pode, a todo tempo, constituir outro (§ 1º).",
+  "pegadinha": "Achar que a fuga afasta a defesa técnica.",
+  "conhecimento": "A defesa técnica é obrigatória até para o foragido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-16-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Apuração de ato infracional",
+  "subassunto": "Ato praticado na presença do defensor",
+  "dificuldade": 5,
+  "raciocinio": "Conciliar os dois valores: a defesa presente e o processo andando.",
+  "enunciado": "A ausência do defensor não adia ato algum do processo, devendo o juiz nomear substituto, ainda que provisoriamente ou só para aquele ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 207, § 2º. A regra evita duas coisas: que o processo pare e que o adolescente fique sem defesa no ato.",
+  "pegadinha": "Concluir que a falta do defensor obriga a adiar a audiência.",
+  "conhecimento": "Faltou o defensor, o juiz nomeia substituto para o ato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-17-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infiltração e ronda virtual",
+  "subassunto": "Infiltração de agentes",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar quem pede e quem autoriza.",
+  "enunciado": "A infiltração de agentes de polícia na internet para investigar crimes contra a dignidade sexual de criança pode ser ordenada pelo delegado, com comunicação ao juiz em 24 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A infiltração exige autorização judicial prévia, circunstanciada e fundamentada, ouvido o Ministério Público (art. 190-A, I). O delegado pode representar pela medida, mas não pode ordená-la.",
+  "pegadinha": "Confundir representar ao juiz com decidir.",
+  "conhecimento": "Infiltração virtual só com autorização judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-17-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infiltração e ronda virtual",
+  "subassunto": "Caráter subsidiário da infiltração",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se existe meio menos invasivo.",
+  "enunciado": "A infiltração de agentes de polícia na internet não é admitida se a prova puder ser obtida por outros meios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 190-A, § 3º, dá à infiltração esse caráter subsidiário: ela só cabe quando não há outro caminho para a prova. Além disso, cada período vai até 90 dias, e o total, até 720.",
+  "pegadinha": "Tratar a infiltração como primeira medida da investigação.",
+  "conhecimento": "A infiltração é o último recurso de prova.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-18-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infiltração e ronda virtual",
+  "subassunto": "Ronda virtual",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o agente entra no grupo disfarçado ou só coleta o que é público.",
+  "enunciado": "A ronda virtual feita com software em ambientes digitais públicos para localizar arquivos de violência sexual contra criança é modalidade de infiltração e, por isso, exige autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ECA diz que a ronda virtual não é interceptação de comunicações nem infiltração policial e que dispensa autorização judicial prévia (art. 190-F, § 4º). Ela age em ambientes digitais públicos.",
+  "pegadinha": "Juntar a ronda e a infiltração no mesmo regime.",
+  "conhecimento": "Ronda virtual sem autorização judicial, infiltração com autorização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-19-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Moderação de fórum",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a finalidade do ambiente e o papel da pessoa nele.",
+  "enunciado": "Quem apenas modera um fórum criado para compartilhar conteúdo de violência sexual contra criança, sem enviar nenhum arquivo, incorre nas penas do crime de divulgação desse material.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 241-A, § 1º, III, alcança quem cria, administra, hospeda, modera ou é responsável por site, chat, fórum ou ambiente similar com esse fim. Não é preciso que a pessoa envie arquivos.",
+  "pegadinha": "Exigir que o moderador tenha enviado algum arquivo.",
+  "conhecimento": "Moderar o ambiente com esse fim já é punido como divulgação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-20-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Posse para comunicar o crime",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a finalidade, a função e o sigilo.",
+  "enunciado": "O policial que guarda cópia de material de violência sexual infantil apenas para comunicar o fato à autoridade competente, no exercício da função, não comete crime, mas deve manter o material sob sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 241-B, § 2º, I, afasta o crime quando a posse serve para comunicar o fato às autoridades e quem comunica é agente público no exercício das funções. O § 3º impõe o sigilo.",
+  "pegadinha": "Achar que toda posse desse material é crime.",
+  "conhecimento": "Posse para comunicar, por agente público em serviço, não é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-20-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Posse por particular",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa está na lista e se o fim é comunicar.",
+  "enunciado": "Qualquer pessoa que armazene material de violência sexual infantil alegando pesquisa pessoal fica livre de punição, pois a lei só pune a venda e a divulgação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A posse e o armazenamento também são crime (art. 241-B). A exceção vale só para quem guarda o material com o fim de comunicar o crime às autoridades e está entre as pessoas listadas no § 2º, como o agente público em serviço.",
+  "pegadinha": "Pensar que só vender ou divulgar é punido.",
+  "conhecimento": "Guardar esse material já é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-21-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Simulação com inteligência artificial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o verbo do crime é “simular”.",
+  "enunciado": "A montagem de vídeo sexual com o rosto de adolescente real, feita por inteligência artificial, é fato atípico, porque nenhum adolescente participou da cena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A simulação é crime próprio. O art. 241-C pune quem simula a participação de criança ou adolescente por adulteração, montagem ou modificação de imagem, inclusive com inteligência artificial.",
+  "pegadinha": "Exigir a participação real da vítima na cena.",
+  "conhecimento": "Simular a participação já é crime do art. 241-C.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-21-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Conceito de conteúdo de violência sexual",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a expressão “real ou fictícia”.",
+  "enunciado": "Pelo ECA, o conceito de conteúdo de violência sexual contra criança ou adolescente inclui a representação gerada por tecnologia digital, ainda que a criança representada seja fictícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 241-E, com a redação dada em 2026, inclui a representação gerada por tecnologia digital, de criança real ou fictícia. Assim, o material criado só por computador também entra no conceito.",
+  "pegadinha": "Limitar o conceito à criança real.",
+  "conhecimento": "A criança fictícia gerada por tecnologia também entra no conceito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-22-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Aliciamento com perfil falso",
+  "dificuldade": 5,
+  "raciocinio": "Separar a conduta básica do que a torna mais grave.",
+  "enunciado": "No aliciamento de menina de 12 anos por meio de jogo online, com o fim de praticar ato libidinoso, o uso de perfil falso pelo agente é causa de aumento da pena, e não simples meio sem relevância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 241-D, § 2º, aumenta a pena de 1/3 a 2/3 quando o agente usa perfil falso ou oculta a idade, ou quando usa jogos online e outros meios digitais.",
+  "pegadinha": "Achar que o perfil falso não altera a pena.",
+  "conhecimento": "Perfil falso e jogo online aumentam a pena do aliciamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-22-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Consumação do aliciamento",
+  "dificuldade": 5,
+  "raciocinio": "Procurar na norma a expressão “com o fim de”.",
+  "enunciado": "O crime de aliciar menor de 14 anos por meio digital, com o fim de praticar ato libidinoso, só se consuma se o ato libidinoso ocorrer.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 241-D pune o aliciar, assediar, convidar, instigar ou constranger com aquele fim. O ato libidinoso é a finalidade, e não precisa acontecer. Se ocorrer, há crime mais grave.",
+  "pegadinha": "Exigir o resultado que a lei trata como intenção.",
+  "conhecimento": "No aliciamento, basta a conduta com a finalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-23-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes",
+  "subassunto": "Anonimização do IP",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o objetivo do uso, e não a ferramenta.",
+  "enunciado": "O uso de VPN por quem compartilha material de violência sexual infantil, com o objetivo de dificultar a própria identificação, é indiferente para a pena, por ser meio lícito de navegação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Usar VPN é lícito em si, mas, nesse caso, há aumento. A pena sobe de 1/3 a 2/3 se o agente mascara o IP ou outro identificador digital com o objetivo de impedir ou dificultar sua identificação (art. 226-A).",
+  "pegadinha": "Parar na ideia de que VPN é lícita.",
+  "conhecimento": "Mascarar o IP para não ser identificado aumenta a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-24-1",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infrações administrativas",
+  "subassunto": "Transporte irregular de criança",
+  "dificuldade": 5,
+  "raciocinio": "Separar crime de infração administrativa pela sanção.",
+  "enunciado": "A empresa que transporta criança de 9 anos desacompanhada e sem a autorização exigida comete infração administrativa do ECA, punida com multa, aplicada em dobro na reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 251 pune com multa de 3 a 20 salários de referência quem transporta criança ou adolescente, por qualquer meio, sem observar as regras de viagem. Na reincidência, a multa é em dobro.",
+  "pegadinha": "Classificar a conduta como crime do ECA.",
+  "conhecimento": "Transporte irregular de criança é infração administrativa com multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-eca-03-24-2",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infrações administrativas",
+  "subassunto": "Transporte irregular de criança",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a lei limitou o tipo de veículo.",
+  "enunciado": "A infração administrativa de transportar criança sem observar as regras de viagem do ECA só alcança empresas de ônibus, não se aplicando ao motorista de veículo particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 251 fala em transportar “por qualquer meio”. Por isso, a regra não se limita a ônibus nem a empresas e pode alcançar o veículo particular.",
+  "pegadinha": "Reduzir a infração ao transporte coletivo.",
+  "conhecimento": "A infração vale para transporte por qualquer meio.",
+  "origem": "inedita"
  }
 ];

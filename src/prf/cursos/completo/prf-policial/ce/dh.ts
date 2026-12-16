@@ -1223,5 +1223,565 @@ export const CE_DH: QuestaoCurso[] = [
   "pegadinha": "Procurar uma exceção para situações extremas.",
   "conhecimento": "A proibição da tortura é absoluta.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-01-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Natureza jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a razão dada pelo item, e não só a conclusão.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos obriga os Estados porque foi aberta à assinatura e ratificada como tratado internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Declaração foi adotada por resolução da Assembleia Geral, em 1948, e não por tratado. Para a corrente que reconhece sua força obrigatória, ela vem do costume internacional e da interpretação da Carta que criou a organização.",
+  "pegadinha": "Acertar a força obrigatória e errar o motivo.",
+  "conhecimento": "A Declaração é resolução, e não tratado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-02-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Conteúdo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar de trabalho, férias e instrução, que estão na Declaração.",
+  "enunciado": "Por ter sido escrita logo depois da guerra, a Declaração Universal tratou só dos direitos civis e políticos, deixando os sociais para os Pactos de 1966.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Declaração reúne os dois grupos no mesmo texto: direitos civis e políticos e direitos econômicos, sociais e culturais. Os Pactos de 1966 depois detalharam cada grupo em um tratado.",
+  "pegadinha": "Confundir a divisão dos Pactos com o conteúdo da Declaração.",
+  "conhecimento": "A Declaração traz direitos civis, políticos e sociais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-03-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Preâmbulo",
+  "dificuldade": 5,
+  "raciocinio": "Separar preâmbulo de artigo e razão de direito.",
+  "enunciado": "O preâmbulo da Declaração Universal liga a proteção dos direitos humanos pelo Estado de Direito à necessidade de evitar que a pessoa seja levada, como último recurso, à rebelião contra a tirania e a opressão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa é a ideia do preâmbulo. Se os direitos são protegidos pela lei, ninguém precisa recorrer à rebelião. O texto a trata como último recurso, e não como direito garantido em um artigo.",
+  "pegadinha": "Achar que a Declaração cria um direito de rebelião.",
+  "conhecimento": "A rebelião aparece no preâmbulo como último recurso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-04-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Não discriminação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o titular é a pessoa, e não o Estado.",
+  "enunciado": "Os direitos da Declaração Universal valem também para quem vive em território sem governo próprio ou com soberania limitada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º proíbe a distinção fundada no estatuto político, jurídico ou internacional do país ou território da pessoa. Isso inclui territórios sob tutela, sem governo próprio ou com soberania limitada.",
+  "pegadinha": "Ligar os direitos à existência de um Estado soberano.",
+  "conhecimento": "O estatuto do território não reduz os direitos da pessoa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-05-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Prisão arbitrária",
+  "dificuldade": 5,
+  "raciocinio": "Notar os três verbos do art. 9º.",
+  "enunciado": "Manter alguém detido por horas só por desconfiança, sem flagrante nem ordem, não contraria a Declaração Universal, que trata apenas da prisão decorrente de condenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º diz que ninguém será arbitrariamente preso, detido ou exilado. A palavra “detido” alcança também a restrição curta da liberdade, sem condenação.",
+  "pegadinha": "Limitar a proteção à prisão por sentença.",
+  "conhecimento": "A Declaração protege contra prisão, detenção e exílio arbitrários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-06-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Lei penal mais benéfica",
+  "dificuldade": 5,
+  "raciocinio": "Separar “não pode piorar” de “deve melhorar”.",
+  "enunciado": "A Declaração Universal e a Convenção Americana trazem, as duas de forma expressa, o direito do condenado de beneficiar-se da lei posterior que preveja pena mais leve.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só a Convenção Americana traz essa regra de forma expressa (art. 9º). A Declaração proíbe a pena mais grave que a da época do fato (art. 11, 2), mas nada diz sobre a lei posterior mais leve.",
+  "pegadinha": "Achar que os dois textos são iguais sobre a lei penal no tempo.",
+  "conhecimento": "Lei posterior mais leve: expressa na Convenção, ausente na Declaração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-07-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Presunção de inocência",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a redação dos dois textos.",
+  "enunciado": "Na Declaração Universal, a presunção de inocência cai com a prova da culpa, de acordo com a lei, em julgamento público com as garantias necessárias à defesa, sem menção expressa ao trânsito em julgado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 11, 1, fala em prova da culpa de acordo com a lei, em julgamento público e com garantias de defesa. A referência ao trânsito em julgado está na Constituição (art. 5º, LVII), e não na Declaração.",
+  "pegadinha": "Levar para a Declaração o texto da Constituição.",
+  "conhecimento": "Trânsito em julgado é expressão da Constituição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-08-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Liberdade de locomoção",
+  "dificuldade": 5,
+  "raciocinio": "Separar sair, voltar e entrar.",
+  "enunciado": "A Declaração Universal garante à pessoa escolher residência em qualquer país do mundo, independentemente das regras de entrada do Estado escolhido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A liberdade de circular e escolher residência vale dentro das fronteiras de um Estado. Para fora, o art. 13 garante deixar qualquer país, inclusive o próprio, e a este regressar, mas não garante morar em qualquer outro.",
+  "pegadinha": "Passar do direito de sair para o direito de entrar em qualquer lugar.",
+  "conhecimento": "Garante-se sair de qualquer país e voltar ao próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-09-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Direito de asilo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a causa real da perseguição.",
+  "enunciado": "Quem é procurado em seu país por roubos comuns pode invocar o direito de asilo da Declaração Universal, pois ela não faz ressalva quanto ao motivo da perseguição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14 faz a ressalva. O asilo não pode ser invocado quando a perseguição é legitimamente motivada por crimes de direito comum ou por atos contrários aos propósitos e princípios da organização internacional que a aprovou.",
+  "pegadinha": "Esquecer a ressalva do item 2 do art. 14.",
+  "conhecimento": "Crime comum não dá direito a asilo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-10-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Nacionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas partes do art. 15.",
+  "enunciado": "Além de garantir a toda pessoa uma nacionalidade, a Declaração Universal protege o direito de mudá-la, do qual ninguém será arbitrariamente privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 traz os dois pontos: toda pessoa tem direito a uma nacionalidade, e ninguém será arbitrariamente privado dela nem do direito de mudá-la.",
+  "pegadinha": "Lembrar só do direito de ter nacionalidade.",
+  "conhecimento": "Direito de ter e de mudar a nacionalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-11-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Liberdade de associação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve escolha ou imposição.",
+  "enunciado": "A filiação obrigatória de todos os policiais de uma unidade à associação da categoria é compatível com a Declaração Universal, desde que a entidade defenda os interesses deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20 garante a liberdade de associação e diz que ninguém pode ser obrigado a fazer parte de uma associação. A boa finalidade da entidade não autoriza a obrigação.",
+  "pegadinha": "Aceitar a obrigação por causa do bom objetivo.",
+  "conhecimento": "A liberdade de associação inclui a de não se associar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-12-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Participação política",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a regra vale para o próprio país da pessoa.",
+  "enunciado": "A Declaração Universal garante a toda pessoa o acesso, em condições de igualdade, ao serviço público do seu país, ao lado do direito de tomar parte no governo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 21 traz três pontos: tomar parte no governo, diretamente ou por representantes; ter acesso, em igualdade, ao serviço público do seu país; e ver respeitada a vontade do povo em eleições periódicas e legítimas.",
+  "pegadinha": "Achar que o acesso ao serviço público só está na Constituição.",
+  "conhecimento": "O art. 21 inclui governo, serviço público e eleições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-13-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Instrução superior",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada grau de ensino à sua regra.",
+  "enunciado": "Pela Declaração Universal, a instrução superior deve ser obrigatória e gratuita a todos, assim como a elementar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A obrigatoriedade é só da instrução elementar, e a gratuidade vale ao menos nos graus elementares e fundamentais. A superior é aberta a todos em igualdade, com base no mérito (art. 26).",
+  "pegadinha": "Estender ao ensino superior as regras do elementar.",
+  "conhecimento": "Elementar obrigatória, e superior pelo mérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-14-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a Declaração também traz direitos sociais.",
+  "enunciado": "A igual remuneração por igual trabalho, sem distinção, e a proteção contra o desemprego estão previstas de forma expressa na Declaração Universal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 23 prevê o direito ao trabalho, à livre escolha do emprego, à proteção contra o desemprego, à igual remuneração por igual trabalho e à organização de sindicatos. O repouso e as férias estão no art. 24.",
+  "pegadinha": "Achar que a Declaração não trata de salário.",
+  "conhecimento": "Arts. 23 e 24 cuidam do trabalho e do repouso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-04-15-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Limites dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o art. 29 também fala em deveres.",
+  "enunciado": "A Declaração Universal considera absolutos os direitos que enuncia, pois não admite que a lei estabeleça limites ao seu exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29 admite limites fixados em lei. Eles servem só para respeitar os direitos dos outros e atender às justas exigências da moral, da ordem pública e do bem-estar em uma sociedade democrática.",
+  "pegadinha": "Confundir direitos universais com direitos absolutos.",
+  "conhecimento": "A Declaração admite limites legais com fins determinados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-002-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Força jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Separar como o texto nasceu de como é visto hoje.",
+  "enunciado": "Do ponto de vista formal, a Declaração Universal nasceu sem força vinculante, mas seu conteúdo passou a ser reconhecido como costume internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ela foi aprovada como resolução, o que a coloca no chamado soft law. Com o tempo, seu conteúdo passou a ser visto como costume internacional e princípio geral de direito, com grande força normativa.",
+  "pegadinha": "Escolher só um dos lados, forma ou conteúdo.",
+  "conhecimento": "Forma de resolução e conteúdo reconhecido como costume.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-01-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Forma de adoção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do ano da Declaração, 1948, e do ano do rito, 2004.",
+  "enunciado": "Para valer no plano interno, a Declaração Universal dos Direitos Humanos passou pela aprovação do Congresso Nacional em dois turnos, pelo rito dos tratados equivalentes a emenda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Declaração não é tratado. Por isso, não passou por assinatura, aprovação do Congresso, ratificação nem promulgação. Além disso, o rito do art. 5º, § 3º, só surgiu em 2004.",
+  "pegadinha": "Aplicar à Declaração o rito dos tratados.",
+  "conhecimento": "Resolução não passa pelo rito de incorporação de tratados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-02-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Asilo e perseguição política",
+  "dificuldade": 5,
+  "raciocinio": "Procurar no caso quem persegue e por quê.",
+  "enunciado": "O direito de procurar e de gozar asilo em outros países, previsto na Declaração Universal, pressupõe que a pessoa seja vítima de perseguição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, 1, garante o asilo a toda pessoa vítima de perseguição. Quem apenas deseja mudar de país, por trabalho ou estudo, não está na situação prevista. A perseguição legítima por crime comum também fica de fora.",
+  "pegadinha": "Tratar o asilo como direito geral de migrar.",
+  "conhecimento": "Asilo exige perseguição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-03-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Vedação do abuso",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar em qual texto existe suspensão de garantias: na Convenção e no Pacto.",
+  "enunciado": "Em caso de guerra declarada, a Declaração Universal permite interpretar seus dispositivos de modo a suprimir direitos nela previstos, por decisão do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 30 diz que nada no texto pode ser lido como direito de Estado, grupo ou pessoa de praticar ato destinado a destruir os direitos. A Declaração não abre exceção para a guerra.",
+  "pegadinha": "Trazer para a Declaração a suspensão de garantias da Convenção Americana.",
+  "conhecimento": "A Declaração não tem cláusula de suspensão em guerra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-04-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Direito de regressar",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o caso é de saída ou de regresso.",
+  "enunciado": "O Estado que impede um nacional de voltar ao seu próprio território contraria a Declaração Universal, que garante a saída e também o regresso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13, 2, garante a toda pessoa deixar qualquer país, inclusive o próprio, e a este regressar. Barrar a volta do nacional atinge a segunda parte da regra.",
+  "pegadinha": "Lembrar só do direito de sair.",
+  "conhecimento": "O direito de locomoção inclui voltar ao próprio país.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-05-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Escolha dos pais",
+  "dificuldade": 5,
+  "raciocinio": "Separar escolher o tipo de ensino de dispensar o ensino.",
+  "enunciado": "Na Declaração Universal, os pais têm prioridade de direito na escolha do gênero de instrução que será dada aos filhos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 26, 3, dá essa prioridade aos pais. Ela trata da escolha do gênero de instrução e não dispensa a instrução elementar, que é obrigatória.",
+  "pegadinha": "Achar que a escolha cabe só ao Estado.",
+  "conhecimento": "A prioridade na escolha do gênero de instrução é dos pais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-05-2",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Gratuidade da instrução",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão “pelo menos”.",
+  "enunciado": "A Declaração Universal prevê que a instrução será gratuita em todos os graus, do elementar ao superior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A gratuidade é prevista, pelo menos, nos graus elementares e fundamentais (art. 26, 1). Para a instrução superior, a Declaração fala em acesso aberto a todos, com base no mérito.",
+  "pegadinha": "Ampliar a gratuidade a todos os graus.",
+  "conhecimento": "Gratuidade ao menos nos graus elementares e fundamentais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-06-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Proteção da infância",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o item cria uma diferença que o texto proíbe.",
+  "enunciado": "A Declaração Universal deixa à lei de cada Estado definir se a criança nascida fora do matrimônio terá a mesma proteção social da nascida dentro dele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 25, 2, já resolve o ponto: todas as crianças, nascidas dentro ou fora do matrimônio, gozam da mesma proteção social. Não há espaço para lei que trate pior uma delas.",
+  "pegadinha": "Aceitar que a lei interna crie a diferença.",
+  "conhecimento": "Mesma proteção social para todas as crianças.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-07-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Anterioridade da pena",
+  "dificuldade": 5,
+  "raciocinio": "Marcar duas datas: a do fato e a da lei nova.",
+  "enunciado": "Se a pena de um delito for aumentada depois da sua prática, a Declaração Universal impede que a nova pena seja aplicada a quem já o havia praticado, mesmo que o julgamento ocorra após o aumento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 11, 2, não se aplica pena mais forte do que a aplicável no momento da prática. O que conta é a data do delito, e não a do julgamento.",
+  "pegadinha": "Olhar a data do julgamento.",
+  "conhecimento": "Vale a pena da época da prática do delito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-08-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Vida privada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a lista do artigo.",
+  "enunciado": "Na Declaração Universal, a proteção da vida privada alcança a correspondência, a honra e a reputação, com direito à proteção da lei contra interferências e ataques.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 proíbe interferências arbitrárias na vida privada, na família, no lar e na correspondência, além de ataques à honra e à reputação. Contra isso, a pessoa tem direito à proteção da lei.",
+  "pegadinha": "Limitar a vida privada ao domicílio.",
+  "conhecimento": "Art. 12: vida privada, família, lar, correspondência, honra e reputação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-08-2",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Liberdade de expressão",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o art. 13, que fala em fronteiras, com o art. 19.",
+  "enunciado": "A liberdade de expressão prevista na Declaração Universal permite transmitir informações e ideias só dentro das fronteiras do país em que a pessoa vive.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 19 garante procurar, receber e transmitir informações e ideias por quaisquer meios e independentemente de fronteiras. O limite territorial não existe no texto.",
+  "pegadinha": "Colar na expressão o limite de fronteiras da regra de residência.",
+  "conhecimento": "A liberdade de expressão vale sem limite de fronteiras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-09-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Jornada de trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar de número exato em texto de princípios.",
+  "enunciado": "A Declaração Universal fixa em oito horas diárias o limite da jornada e em trinta dias o período de férias anuais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Declaração não traz números. O art. 24 garante repouso e lazer, com limitação razoável das horas de trabalho e férias remuneradas periódicas. As quantidades ficam para a lei de cada país.",
+  "pegadinha": "Trazer para a Declaração os números da lei interna.",
+  "conhecimento": "A Declaração fala em limitação razoável, sem números.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a01-10-1",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal",
+  "subassunto": "Recurso efetivo",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar a quem a pessoa recorre, segundo o texto.",
+  "enunciado": "O direito a recurso efetivo, na Declaração Universal, é exercido perante os tribunais nacionais competentes, e não perante um tribunal internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º garante a toda pessoa recurso efetivo para os tribunais nacionais competentes contra atos que violem os direitos fundamentais reconhecidos pela constituição ou pela lei. A Declaração não cria tribunal.",
+  "pegadinha": "Supor que a Declaração criou um tribunal internacional.",
+  "conhecimento": "Recurso efetivo: tribunais nacionais.",
+  "origem": "inedita"
  }
 ];
