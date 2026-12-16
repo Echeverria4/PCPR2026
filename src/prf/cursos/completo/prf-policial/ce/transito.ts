@@ -4103,5 +4103,3445 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "pegadinha": "Confundir os cinco anos com dez.",
   "conhecimento": "Documentos de trânsito: guarda mínima de cinco anos.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-01-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Excesso de peso",
+  "dificuldade": 5,
+  "raciocinio": "Único remetente + nota com peso menor que o da balança = embarcador.",
+  "enunciado": "Um caminhão leva carga de um único remetente, e a balança mostra peso maior que o declarado na nota fiscal, com excesso no peso bruto total. Nesse caso, a infração cabe ao embarcador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 257, § 4º, do CTB põe a infração na conta do embarcador quando duas condições aparecem juntas: ele é o único remetente e o peso declarado é menor que o aferido. A lógica é simples: quem declarou peso menor enganou o transportador.",
+  "pegadinha": "Pensar que o excesso de peso é sempre culpa de quem transporta.",
+  "conhecimento": "As duas condições da responsabilidade do embarcador (art. 257, § 4º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-01-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Excesso de peso",
+  "dificuldade": 5,
+  "raciocinio": "Solidariedade exige que a própria nota já mostre o excesso.",
+  "enunciado": "O transportador e o embarcador respondem solidariamente pela infração de excesso de peso bruto total se o peso declarado na nota fiscal for inferior ao peso aferido na balança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A responsabilidade solidária do art. 257, § 6º, do CTB aparece quando o peso declarado na nota é superior ao limite legal. Aí os dois sabiam do excesso e aceitaram a viagem. Se o declarado é inferior ao aferido e há um só remetente, responde o embarcador (§ 4º).",
+  "pegadinha": "Trocar “declarado superior ao limite legal” por “declarado inferior ao aferido”.",
+  "conhecimento": "Diferença entre o § 4º e o § 6º do art. 257 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-02-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Pessoa jurídica que não indica o condutor",
+  "dificuldade": 5,
+  "raciocinio": "A lei soma as multas, não troca uma pela outra.",
+  "enunciado": "Se a empresa proprietária do veículo não identificar o condutor infrator no prazo legal, será lavrada contra ela nova multa, com valor igual a duas vezes o da multa originária, que fica cancelada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 257, § 8º, do CTB manda lavrar a nova multa mantendo a que nasceu da infração. A empresa fica, portanto, com as duas. O valor de duas vezes a multa originária está certo.",
+  "pegadinha": "O item acerta o valor da nova multa e erra o destino da primeira.",
+  "conhecimento": "Multa por não indicação do condutor (art. 257, § 8º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-02-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Pessoa jurídica que não indica o condutor",
+  "dificuldade": 5,
+  "raciocinio": "Toda multa nova pede nova chance de defesa.",
+  "enunciado": "A nova multa aplicada à pessoa jurídica que deixa de identificar o condutor infrator admite defesa prévia e recurso próprios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 257, § 8º, do CTB garante à empresa a defesa prévia e a interposição de recursos quanto à nova multa. Ela é uma punição separada da infração original, por isso tem direito de defesa próprio.",
+  "pegadinha": "Achar que a multa por não indicação é automática e sem defesa.",
+  "conhecimento": "Garantia de defesa na multa do art. 257, § 8º, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-03-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Limite de pontos",
+  "dificuldade": 5,
+  "raciocinio": "Conte as gravíssimas: nenhuma = 40; uma = 30; duas ou mais = 20.",
+  "enunciado": "Um condutor sem atividade remunerada soma 33 pontos em doze meses, com uma única infração gravíssima entre elas. Com essa pontuação, ele já está sujeito à suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 261, I, do CTB, quem tem uma infração gravíssima no período só pode chegar a 30 pontos. Com 33, passou do limite. Se não houvesse gravíssima, o limite seria de 40.",
+  "pegadinha": "Aplicar o limite de 40 pontos a todo condutor.",
+  "conhecimento": "Limites de 20, 30 e 40 pontos (art. 261, I, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-03-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Limite de pontos",
+  "dificuldade": 5,
+  "raciocinio": "Profissional = 40 pontos, sem olhar as gravíssimas.",
+  "enunciado": "O condutor que exerce atividade remunerada ao veículo e o condutor comum com uma infração gravíssima em doze meses ficam sujeitos à suspensão ao atingir a mesma pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São limites diferentes. O condutor comum com uma gravíssima é suspenso aos 30 pontos (art. 261, I, b, do CTB). Quem exerce atividade remunerada só chega à suspensão aos 40 pontos, qualquer que seja a natureza das infrações (§ 5º).",
+  "pegadinha": "Igualar o profissional ao condutor comum.",
+  "conhecimento": "Limite próprio do condutor com atividade remunerada (art. 261, § 5º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-04-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Condutor com atividade remunerada",
+  "dificuldade": 5,
+  "raciocinio": "32 é menor que 40: ainda não há suspensão por pontos.",
+  "enunciado": "Um caminhoneiro com atividade remunerada anotada na habilitação soma 32 pontos em doze meses, com três infrações gravíssimas. Por causa das gravíssimas, ele já deve ter o direito de dirigir suspenso por pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para quem exerce atividade remunerada, o limite é de 40 pontos, independentemente da natureza das infrações (art. 261, § 5º, do CTB). As gravíssimas baixam o limite do condutor comum, mas não o dele.",
+  "pegadinha": "Aplicar ao profissional a regra de 20 pontos com duas ou mais gravíssimas.",
+  "conhecimento": "Limite de 40 pontos do condutor profissional (art. 261, § 5º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-04-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Curso preventivo de reciclagem",
+  "dificuldade": 5,
+  "raciocinio": "30 pontos abre a porta do curso; 40 pontos leva à suspensão.",
+  "enunciado": "O condutor que exerce atividade remunerada pode participar de curso preventivo de reciclagem sempre que atingir 30 pontos no período de doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 261, § 5º, do CTB dá essa faculdade ao profissional ao chegar aos 30 pontos. Concluído o curso, os pontos são eliminados (§ 6º). É uma chance de evitar a suspensão, que viria aos 40.",
+  "pegadinha": "Confundir o curso preventivo, que é uma faculdade, com o curso de reciclagem, que é penalidade.",
+  "conhecimento": "Curso preventivo do condutor profissional (art. 261, §§ 5º e 6º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-05-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Reincidência em doze meses",
+  "dificuldade": 5,
+  "raciocinio": "Confira duas coisas: infração da lista e prazo de até doze meses.",
+  "enunciado": "Um condutor punido em março por dirigir sob a influência de álcool comete a mesma infração em novembro do mesmo ano. Essa reincidência leva à cassação do documento de habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 263, II, do CTB prevê a cassação quando há reincidência em doze meses em certas infrações, e a do art. 165 está na lista. De março a novembro não passaram doze meses.",
+  "pegadinha": "Responder que caberia só nova suspensão, com prazo maior.",
+  "conhecimento": "Reincidência que gera cassação (art. 263, II, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-05-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Reabilitação",
+  "dificuldade": 5,
+  "raciocinio": "Cassação é a punição mais dura: dois anos de espera.",
+  "enunciado": "O infrator que teve a habilitação cassada pode requerer a sua reabilitação depois de decorrido um ano da cassação, submetendo-se a todos os exames necessários à habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo do art. 263, § 2º, do CTB é de dois anos, e não de um. A parte final está certa: a pessoa volta a fazer todos os exames, como quem tira a habilitação pela primeira vez.",
+  "pegadinha": "Trocar o prazo de dois anos por um ano.",
+  "conhecimento": "Prazo para a reabilitação após a cassação (art. 263, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-06-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Advertência por escrito",
+  "subassunto": "Requisitos",
+  "dificuldade": 5,
+  "raciocinio": "Infração leve ou média + doze meses sem outra = advertência obrigatória.",
+  "enunciado": "A advertência por escrito depende de pedido do infrator, apresentado no prazo da defesa prévia, ainda que a infração seja leve e ele não tenha cometido outra nos últimos doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 267 do CTB, a advertência deverá ser imposta quando os requisitos estão presentes. É um dever da autoridade, e a lei não exige pedido do infrator.",
+  "pegadinha": "Criar uma exigência de requerimento que a lei não traz.",
+  "conhecimento": "Advertência por escrito como dever da autoridade (art. 267 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-07-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Prazo para regularizar o veículo",
+  "dificuldade": 5,
+  "raciocinio": "Remoção é mais grave, então o prazo é mais curto.",
+  "enunciado": "Quando a irregularidade não puder ser sanada no local e o veículo oferecer condições de segurança, o prazo para regularizar será de até 15 dias, no caso de retenção, e de até 30 dias, no caso de remoção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os prazos estão invertidos. Na retenção, o prazo é de até 30 dias (art. 270, § 2º, do CTB). Na remoção, é de até 15 dias (art. 271, § 9º-A).",
+  "pegadinha": "Inverter os prazos da retenção e da remoção.",
+  "conhecimento": "Prazos de regularização (arts. 270, § 2º, e 271, § 9º-A, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-07-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Retenção do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Seguro para circular + condutor habilitado = liberado, mas sem o CLA.",
+  "enunciado": "Na retenção, se a falha não puder ser corrigida no local da infração, o veículo em condições de segurança será entregue a condutor habilitado, com recolhimento do Certificado de Licenciamento Anual contra recibo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 270, § 2º, do CTB. O documento fica recolhido como garantia de que o dono vai consertar o defeito e apresentar o veículo no prazo marcado.",
+  "pegadinha": "Achar que todo veículo retido com defeito vai para o depósito.",
+  "conhecimento": "Liberação do veículo retido com recolhimento do CLA (art. 270, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-08-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Prazo da notificação da autuação",
+  "dificuldade": 5,
+  "raciocinio": "40 é maior que 30: auto arquivado.",
+  "enunciado": "Um auto de infração foi lavrado sem abordagem, e a notificação da autuação só foi expedida 40 dias depois. Nesse caso, o auto deve ser arquivado e seu registro, julgado insubsistente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 281, § 1º, II, do CTB dá prazo máximo de 30 dias para expedir a notificação da autuação. Passado esse prazo, o auto perde o valor, mesmo que a infração tenha ocorrido.",
+  "pegadinha": "Achar que a demora só aumenta o prazo de defesa.",
+  "conhecimento": "Prazo de 30 dias para a notificação da autuação (art. 281, § 1º, II, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-08-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Prazo da notificação da autuação",
+  "dificuldade": 5,
+  "raciocinio": "Olhe a data em que saiu do órgão, não a data em que chegou à casa.",
+  "enunciado": "O prazo de 30 dias da notificação da autuação é cumprido se, dentro dele, o proprietário do veículo receber a notificação em seu endereço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O que conta é a expedição da notificação, e não o recebimento (art. 281, § 1º, II, do CTB). Se o órgão a expede no 29º dia e a carta chega no 35º, o prazo foi respeitado.",
+  "pegadinha": "Trocar “expedida” por “recebida”.",
+  "conhecimento": "Marco do prazo: expedição da notificação (art. 281, § 1º, II, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-09-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Desconto no pagamento da multa",
+  "dificuldade": 5,
+  "raciocinio": "Paga 60 de cada 100; o desconto é de 40.",
+  "enunciado": "O infrator que opta pela notificação eletrônica, reconhece a infração e abre mão de defesa e de recurso pode pagar a multa com desconto de 60% do seu valor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 284, § 1º, do CTB permite pagar 60% do valor. O desconto, portanto, é de 40%. O item trocou o valor que se paga pelo valor que se abate.",
+  "pegadinha": "Confundir “pagar por 60%” com “desconto de 60%”.",
+  "conhecimento": "Pagamento por 60% com notificação eletrônica (art. 284, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-09-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Desconto no pagamento da multa",
+  "dificuldade": 5,
+  "raciocinio": "Aderiu + reconheceu + sem defesa nem recurso = 60%.",
+  "enunciado": "Um infrator aderiu ao sistema de notificação eletrônica antes do envio da notificação da autuação, reconheceu a infração e renunciou à defesa e ao recurso. Até o vencimento, ele pode pagar por R$ 120 uma multa de R$ 200.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nessa situação, o art. 284, § 1º, do CTB permite pagar 60% do valor: 0,60 × 200 = 120. Sem a adesão e o reconhecimento, o pagamento até o vencimento seria de 80%, ou R$ 160.",
+  "pegadinha": "Calcular com 80%, que é a regra comum do caput.",
+  "conhecimento": "Diferença entre 60% (§ 1º) e 80% (caput) no art. 284 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-10-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Recurso em segunda instância",
+  "dificuldade": 5,
+  "raciocinio": "Quem multou? União = colegiado especial.",
+  "enunciado": "Negado pela Jari o recurso contra multa aplicada pela PRF, o novo recurso deve ser julgado pelo Cetran do estado em que ocorreu a infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF é órgão da União. O art. 289, I, do CTB manda o recurso a um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que julgou o recurso e por mais um Presidente de Junta. O Cetran julga recurso contra penalidade de órgão estadual ou municipal.",
+  "pegadinha": "Escolher o órgão pelo local da infração, e não por quem aplicou a multa.",
+  "conhecimento": "Segunda instância nas multas da União (art. 289, I, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-10-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Recurso em segunda instância",
+  "dificuldade": 5,
+  "raciocinio": "Segunda instância: 30 dias, para os dois lados.",
+  "enunciado": "Contra a decisão da Jari cabe recurso no prazo de trinta dias, contado da publicação ou da notificação da decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 288 do CTB. O prazo é o mesmo para o responsável pela infração e para a autoridade que aplicou a penalidade, pois os dois podem recorrer.",
+  "pegadinha": "Pensar que só o infrator pode recorrer ou que o prazo é menor na segunda instância.",
+  "conhecimento": "Recurso contra a decisão da Jari (art. 288 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-11-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Leilão de veículo removido",
+  "dificuldade": 5,
+  "raciocinio": "Dois leilões sem comprador = sucata.",
+  "enunciado": "O veículo removido e classificado como conservado que for levado a leilão por duas vezes, sem arrematação, passa a ser tratado como sucata e não pode voltar a circular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 328, § 3º, do CTB manda leiloar como sucata o conservado que passou por dois leilões sem comprador. A Resolução 1.025/2026 do Contran repete a regra e veda o retorno à circulação.",
+  "pegadinha": "Achar que o veículo conservado vai a leilão sem limite de tentativas.",
+  "conhecimento": "Reclassificação do conservado em sucata (art. 328, § 3º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-11-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Leilão de veículo removido",
+  "dificuldade": 5,
+  "raciocinio": "Leilão só depois de 60 dias no depósito.",
+  "enunciado": "O veículo apreendido ou removido e não reclamado pelo proprietário pode ser avaliado e levado a leilão depois de trinta dias do recolhimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo do art. 328 do CTB é de sessenta dias, contados da data do recolhimento. Antes disso, o dono ainda pode pagar o que deve e retirar o veículo.",
+  "pegadinha": "Trocar sessenta por trinta dias.",
+  "conhecimento": "Prazo para levar a leilão o veículo não reclamado (art. 328 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-12-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Auto que vale como notificação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem assinou: dono ou principal condutor? Se não, notifica-se o dono.",
+  "enunciado": "O auto de infração assinado por um amigo do proprietário, que dirigia o carro emprestado, vale como notificação da autuação se trouxer a data do fim do prazo para a defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O auto só vale como notificação se quem assina é o proprietário ou o principal condutor previamente identificado (art. 3º, § 5º, da Resolução 918/2022 do Contran). Com outro condutor ao volante, a notificação deve ser expedida ao proprietário em até 30 dias.",
+  "pegadinha": "Achar que a assinatura de qualquer condutor serve como notificação.",
+  "conhecimento": "Quando o auto vale como notificação da autuação (Resolução 918/2022, art. 3º, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-12-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Auto que vale como notificação",
+  "dificuldade": 5,
+  "raciocinio": "Principal condutor registrado + data da defesa no auto = já notificado.",
+  "enunciado": "O auto de infração assinado na abordagem pelo principal condutor previamente identificado do veículo vale como notificação da autuação, desde que traga a data do fim do prazo para a defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, § 5º, da Resolução 918/2022 do Contran aceita a assinatura do proprietário condutor e também a do principal condutor já registrado. Ele foi avisado na hora, com a data para se defender.",
+  "pegadinha": "Pensar que só a assinatura do dono transforma o auto em notificação.",
+  "conhecimento": "Principal condutor e notificação da autuação (Resolução 918/2022, art. 3º, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-13-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Prazo da defesa da autuação",
+  "dificuldade": 5,
+  "raciocinio": "Conte os dias desde a expedição: menos de 30 é irregular.",
+  "enunciado": "É irregular a notificação da autuação expedida em 2 de maio que fixa em 20 de maio o fim do prazo para a defesa da autuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo da defesa não pode ser inferior a 30 dias, contados da expedição da notificação (art. 4º, § 2º, da Resolução 918/2022 do Contran). De 2 a 20 de maio são só 18 dias.",
+  "pegadinha": "Supor que o órgão pode marcar qualquer data, desde que ela conste na notificação.",
+  "conhecimento": "Prazo mínimo da defesa da autuação (Resolução 918/2022, art. 4º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-14-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Indicação de condutor sem habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Um dirigiu sem poder; o outro entregou o veículo. São duas infrações.",
+  "enunciado": "Uma empresa indica como condutor infrator um empregado sem habilitação. Nesse caso, deve ser lavrado auto apenas contra o empregado, por dirigir sem habilitação, pois a empresa cumpriu o dever de indicar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução 918/2022 do Contran (art. 5º, § 2º), são lavrados dois autos: um contra o condutor indicado, pelo art. 162 do CTB, e outro contra o proprietário, pelo art. 163, por entregar a direção a pessoa sem habilitação.",
+  "pegadinha": "Achar que a indicação correta livra a empresa de qualquer autuação.",
+  "conhecimento": "Efeitos da indicação de condutor inabilitado (Resolução 918/2022, art. 5º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-14-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Indicação de condutor sem habilitação",
+  "dificuldade": 5,
+  "raciocinio": "O órgão descobriu no protocolo; o prazo nasce no protocolo.",
+  "enunciado": "Se o condutor indicado não tiver habilitação, o prazo para expedir as notificações dos novos autos é contado da data do protocolo do formulário de indicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 5º, § 3º, da Resolução 918/2022 do Contran. Só com a indicação o órgão fica sabendo quem dirigia, por isso o prazo não faria sentido contar da infração original.",
+  "pegadinha": "Contar o prazo das novas notificações desde a infração original.",
+  "conhecimento": "Início do prazo após a indicação do condutor (Resolução 918/2022, art. 5º, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-15-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Possuidor registrado",
+  "dificuldade": 5,
+  "raciocinio": "Veja o prazo do contrato: menos de 180 dias, quem recebe é a locadora.",
+  "enunciado": "O locatário registrado como possuidor do veículo recebe as notificações de infração no lugar da locadora, qualquer que seja a duração do contrato de aluguel.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As notificações só vão ao possuidor quando o contrato tem vigência igual ou superior a 180 dias (art. 8º, parágrafo único, da Resolução 918/2022 do Contran). Em contrato mais curto, seguem para a locadora.",
+  "pegadinha": "A frase “qualquer que seja a duração” apaga o prazo mínimo.",
+  "conhecimento": "Vigência mínima de 180 dias para notificar o possuidor (Resolução 918/2022, art. 8º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-16-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Prazo da notificação da penalidade",
+  "dificuldade": 5,
+  "raciocinio": "Houve defesa no prazo? 360 dias. O relógio começa na infração.",
+  "enunciado": "Um condutor é autuado em flagrante em 10 de janeiro, e a defesa prévia, apresentada no prazo, é indeferida em julho. A notificação da penalidade pode ser expedida em até 360 dias, contados da data da infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com defesa prévia apresentada no prazo, o limite sobe de 180 para 360 dias. O marco não muda: os dois prazos contam da data da infração (art. 9º, § 3º, da Resolução 918/2022 do Contran).",
+  "pegadinha": "Contar o prazo a partir do indeferimento da defesa.",
+  "conhecimento": "Prazos de 180 e 360 dias para a notificação da penalidade (Resolução 918/2022, art. 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-16-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Prazo da notificação da penalidade",
+  "dificuldade": 5,
+  "raciocinio": "Sem defesa para julgar, o prazo é o menor: 180 dias.",
+  "enunciado": "Se o proprietário não apresentar defesa prévia, a notificação da penalidade de multa deve ser expedida em até 360 dias, contados da data da infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem defesa prévia, o prazo é de 180 dias, contados da infração. Os 360 dias só valem quando a defesa foi apresentada no prazo, porque o órgão precisa de tempo para julgá-la.",
+  "pegadinha": "Usar o prazo maior em um caso sem defesa.",
+  "conhecimento": "Prazo da notificação da penalidade sem defesa prévia (Resolução 918/2022, art. 9º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-17-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Multa ainda não vencida",
+  "dificuldade": 5,
+  "raciocinio": "Não venceu, não bloqueia.",
+  "enunciado": "Enquanto não chegar a data de vencimento indicada na notificação da penalidade, a multa não pode impedir a transferência da propriedade do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 da Resolução 918/2022 do Contran proíbe qualquer restrição no registro do veículo até o vencimento da multa, inclusive para licenciamento e transferência. A dívida só trava o registro depois de vencida.",
+  "pegadinha": "Achar que a multa bloqueia o veículo desde a notificação.",
+  "conhecimento": "Multa não vencida e restrição no registro (Resolução 918/2022, art. 13).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-17-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Multa ainda não vencida",
+  "dificuldade": 5,
+  "raciocinio": "Efeito suspensivo = nenhuma restrição no registro.",
+  "enunciado": "Durante o efeito suspensivo do recurso, a multa não impede o licenciamento do veículo, mas impede a transferência da sua propriedade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proteção do art. 13 da Resolução 918/2022 do Contran vale para os dois atos: licenciamento e transferência. Com o efeito suspensivo, a multa fica sem produzir efeitos até a decisão.",
+  "pegadinha": "Separar licenciamento e transferência, que recebem o mesmo tratamento.",
+  "conhecimento": "Efeito suspensivo e registro do veículo (Resolução 918/2022, art. 13).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-18-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Pagamento em atraso",
+  "dificuldade": 5,
+  "raciocinio": "Venceu em março, pagou em abril: só 1%.",
+  "enunciado": "Uma multa de R$ 195,23 venceu em 10 de março e foi paga em 20 de abril do mesmo ano, sem recurso. Nesse caso, o valor devido é de R$ 197,18, já arredondado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O pagamento feito até o último dia do mês seguinte ao vencimento tem só o acréscimo de 1% (art. 22 da Resolução 918/2022 do Contran): 195,23 × 1,01 = 197,18. A Selic acumulada só entra nos atrasos maiores.",
+  "pegadinha": "Somar multa de mora ou 1% por cada mês.",
+  "conhecimento": "Acréscimo no pagamento até o mês seguinte ao vencimento (Resolução 918/2022, art. 22).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-19-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Registro da penalidade no Renach",
+  "dificuldade": 5,
+  "raciocinio": "Ainda cabe recurso? Então ainda não vai para o Renach.",
+  "enunciado": "Negado o recurso pela Jari, a penalidade já pode ser cadastrada no Renach, ainda que esteja aberto o prazo para recurso à segunda instância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cadastro no Renach só pode ocorrer depois de esgotados os recursos nas duas instâncias (art. 18 da Resolução 918/2022 do Contran). Enquanto há prazo para recorrer, a penalidade não é definitiva.",
+  "pegadinha": "Achar que a decisão da Jari encerra o processo.",
+  "conhecimento": "Cadastro da penalidade depois de esgotados os recursos (Resolução 918/2022, art. 18).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-20-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Arrecadação de multas da PRF",
+  "dificuldade": 5,
+  "raciocinio": "Multa de órgão da União = GRU ou PagTesouro.",
+  "enunciado": "As multas aplicadas pela PRF podem ser arrecadadas por Guia de Recolhimento da União do tipo Cobrança ou pela plataforma digital PagTesouro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 25 da Resolução 918/2022 do Contran, com a redação da Resolução 991/2023, para os órgãos autuadores da União. O dinheiro é federal, então usa os meios de pagamento do Tesouro.",
+  "pegadinha": "Aplicar à PRF o documento de arrecadação dos órgãos estaduais e municipais.",
+  "conhecimento": "Meios de arrecadação das multas da União (Resolução 918/2022, art. 25).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-21-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Indicação sem assinatura do condutor",
+  "dificuldade": 5,
+  "raciocinio": "Falta a assinatura? Contrato com cláusula + prova da posse resolvem.",
+  "enunciado": "Se a locadora não conseguir colher a assinatura do cliente que dirigia o veículo, a indicação do condutor infrator não poderá ser aceita pelo órgão autuador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 918/2022 do Contran (art. 5º, § 1º) traz uma saída: a empresa pode juntar cópia do contrato que tenha cláusula de responsabilidade por infrações e prove quem estava com o veículo na hora. Sem essa saída, bastaria o cliente sumir para escapar.",
+  "pegadinha": "Tratar a assinatura do condutor como exigência sem exceção.",
+  "conhecimento": "Indicação do condutor por pessoa jurídica sem assinatura (Resolução 918/2022, art. 5º, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-22-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Advertência por escrito",
+  "subassunto": "Requisitos",
+  "dificuldade": 5,
+  "raciocinio": "Advertência só cabe em leve e média.",
+  "enunciado": "Se o infrator não cometeu nenhuma outra infração nos últimos doze meses, a autoridade de trânsito deverá impor a advertência por escrito à infração de natureza leve, média ou grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “deverá” está certo, mas a lista de infrações, não. O art. 267 do CTB só alcança as infrações leves e médias. A grave gera multa, mesmo para quem tem histórico limpo.",
+  "pegadinha": "O item acerta o dever da autoridade e acrescenta a infração grave.",
+  "conhecimento": "Infrações que admitem advertência por escrito (art. 267 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-22-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Advertência por escrito",
+  "subassunto": "Requisitos",
+  "dificuldade": 5,
+  "raciocinio": "“Deverá” tira a escolha da autoridade.",
+  "enunciado": "Cumpridos os requisitos legais, a substituição da multa pela advertência por escrito não fica a critério da autoridade de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde a Lei 14.071/2020, o art. 267 do CTB diz “deverá ser imposta”. Antes, o texto dizia “poderá”. Com a mudança, a autoridade só confere os requisitos e aplica a advertência.",
+  "pegadinha": "Lembrar do texto antigo, que deixava a escolha à autoridade.",
+  "conhecimento": "Advertência por escrito como ato obrigatório (art. 267 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-23-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Arquivamento do auto",
+  "dificuldade": 5,
+  "raciocinio": "Auto com defeito ou notificação fora do prazo = arquivo.",
+  "enunciado": "O auto de infração deve ser arquivado se for considerado inconsistente ou irregular, ou se a notificação da autuação não for expedida em até trinta dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São as duas hipóteses do art. 281, § 1º, do CTB. Na primeira, o próprio auto tem defeito. Na segunda, o auto estava certo, mas o órgão demorou demais.",
+  "pegadinha": "Achar que o auto só cai por defeito de preenchimento.",
+  "conhecimento": "Hipóteses de arquivamento do auto (art. 281, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-23-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Arquivamento do auto",
+  "dificuldade": 5,
+  "raciocinio": "“Será arquivado” é ordem para a autoridade.",
+  "enunciado": "O auto de infração cuja notificação da autuação não foi expedida no prazo legal só pode ser arquivado se o infrator alegar o atraso na defesa prévia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 281, § 1º, do CTB manda arquivar o auto, sem depender de pedido. A própria autoridade, ao julgar a consistência do auto, deve reconhecer que o prazo acabou.",
+  "pegadinha": "Exigir a alegação do infrator para um dever da autoridade.",
+  "conhecimento": "Arquivamento de ofício do auto (art. 281, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-24-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Prazos da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Pontos: 6 meses a 1 ano. Reincidência: 8 meses a 2 anos.",
+  "enunciado": "A suspensão do direito de dirigir por acúmulo de pontos dura de seis meses a um ano e, se houver reincidência em doze meses, de oito meses a dois anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São os prazos do art. 261, § 1º, I, do CTB. Os prazos menores, de dois a oito meses, são da suspensão por infração que já prevê essa punição, quando o próprio artigo não fixa outro prazo.",
+  "pegadinha": "Confundir os prazos da suspensão por pontos com os da infração específica.",
+  "conhecimento": "Prazos da suspensão por pontos (art. 261, § 1º, I, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-24-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Prazos da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Infração que já suspende: 2 a 8 meses. Pontos: 6 meses a 1 ano.",
+  "enunciado": "Se a infração já prevê a suspensão do direito de dirigir e não fixa o prazo, a suspensão será de seis meses a um ano, o mesmo prazo aplicado a quem acumula pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso, o prazo é de dois a oito meses (art. 261, § 1º, II, do CTB). O prazo de seis meses a um ano vale para a suspensão por pontos.",
+  "pegadinha": "Igualar os dois tipos de suspensão.",
+  "conhecimento": "Prazo da suspensão por infração específica (art. 261, § 1º, II, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q34-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem",
+  "subassunto": "Hipóteses",
+  "dificuldade": 5,
+  "raciocinio": "Cada inciso do art. 268 basta sozinho.",
+  "enunciado": "O infrator condenado judicialmente por delito de trânsito será submetido a curso de reciclagem, independentemente da pontuação que tenha acumulado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 268 do CTB lista a condenação judicial por delito de trânsito como hipótese própria de reciclagem. Ela não depende de suspensão nem de pontos.",
+  "pegadinha": "Ligar a reciclagem só à soma de pontos.",
+  "conhecimento": "Hipóteses do curso de reciclagem (art. 268 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q34-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem",
+  "subassunto": "Hipóteses",
+  "dificuldade": 5,
+  "raciocinio": "Reciclagem é penalidade: só recai em quem deu causa.",
+  "enunciado": "O curso de reciclagem é obrigatório para todo condutor que se envolver em sinistro grave, tenha ou não contribuído para ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 268, III, do CTB exige que o condutor tenha contribuído para o sinistro grave, independentemente de processo judicial. Quem foi apenas vítima não é punido com a reciclagem.",
+  "pegadinha": "Trocar “ter contribuído” por “ter se envolvido”.",
+  "conhecimento": "Reciclagem por contribuição em sinistro grave (art. 268, III, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q35-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Advertência por escrito",
+  "subassunto": "Caso concreto",
+  "dificuldade": 5,
+  "raciocinio": "Leve + histórico limpo em 12 meses = advertência.",
+  "enunciado": "Um motorista sem outra infração nos últimos doze meses usa a buzina em local proibido pela sinalização. Por essa infração leve, deve receber a penalidade de advertência por escrito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração do art. 227 do CTB é leve e punida com multa. Com doze meses sem outra infração, o art. 267 obriga a autoridade a trocar a multa pela advertência por escrito.",
+  "pegadinha": "Aplicar a multa por achar que a advertência é um favor.",
+  "conhecimento": "Advertência por escrito em infração leve (arts. 227 e 267 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q36-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Diferença para penalidades",
+  "dificuldade": 5,
+  "raciocinio": "O agente faz isso na rodovia? Medida. Precisa de processo? Penalidade.",
+  "enunciado": "São medidas administrativas previstas no CTB a remoção do veículo, o transbordo do excesso de carga e a suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão do direito de dirigir é penalidade (art. 256, III, do CTB). A remoção e o transbordo são, de fato, medidas administrativas (art. 269). A medida resolve o problema na hora; a penalidade pune depois do processo.",
+  "pegadinha": "Esconder uma penalidade no fim de uma lista de medidas.",
+  "conhecimento": "Penalidades (art. 256) e medidas administrativas (art. 269) do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q36-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Caráter complementar",
+  "dificuldade": 5,
+  "raciocinio": "Medida corrige; penalidade pune. As duas convivem.",
+  "enunciado": "A aplicação de medida administrativa pelo agente de trânsito não impede que a autoridade imponha, depois, a penalidade prevista para a mesma infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 269, § 2º, do CTB diz que as medidas têm caráter complementar às penalidades. O veículo pode ser retido na hora e o dono, multado ao fim do processo.",
+  "pegadinha": "Achar que medida e penalidade juntas seriam punição dupla.",
+  "conhecimento": "Caráter complementar das medidas administrativas (art. 269, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q37-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Prova da infração",
+  "dificuldade": 5,
+  "raciocinio": "Declaração do agente também é prova.",
+  "enunciado": "A infração de trânsito só pode ser comprovada por aparelho eletrônico ou por equipamento audiovisual previamente regulamentado pelo Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 280, § 2º, do CTB aceita também a declaração da autoridade ou do agente de trânsito. Se só valesse o aparelho, o agente que vê a infração não poderia autuar.",
+  "pegadinha": "A palavra “só” elimina a declaração do agente.",
+  "conhecimento": "Meios de comprovação da infração (art. 280, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q37-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Autuação sem abordagem",
+  "dificuldade": 5,
+  "raciocinio": "Não deu para parar o veículo? Relata-se no auto.",
+  "enunciado": "Se não for possível a autuação em flagrante, o agente de trânsito relatará o fato à autoridade no próprio auto de infração, com os dados do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 280, § 3º, do CTB. O agente registra no auto o que viu e os dados do veículo, e o processo segue com a notificação do proprietário.",
+  "pegadinha": "Supor que sem abordagem não existe autuação.",
+  "conhecimento": "Autuação sem flagrante (art. 280, § 3º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q38-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Desconto no pagamento da multa",
+  "dificuldade": 5,
+  "raciocinio": "80% = pode recorrer. 60% = renunciou.",
+  "enunciado": "O pagamento da multa até o vencimento, por 80% do seu valor, impede que o infrator recorra da penalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pagar por 80% até o vencimento não tira o direito de recorrer. Se o recurso for aceito, o valor pago é devolvido (art. 286, § 2º, do CTB). Só o pagamento por 60%, do art. 284, § 1º, exige abrir mão da defesa e do recurso.",
+  "pegadinha": "Aplicar ao desconto comum a renúncia que só existe no desconto maior.",
+  "conhecimento": "Pagamento da multa e direito de recorrer (arts. 284 e 286 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q39-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Recurso à Jari",
+  "dificuldade": 5,
+  "raciocinio": "Entrega na autoridade, julgamento na Jari.",
+  "enunciado": "O recurso contra a penalidade é interposto perante a autoridade que a impôs, embora seja julgado pela Jari.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 285 do CTB manda entregar o recurso à autoridade que aplicou a penalidade. Ela o envia à Jari, que é quem decide. São dois papéis: um recebe, o outro julga.",
+  "pegadinha": "Confundir quem recebe o recurso com quem o julga.",
+  "conhecimento": "Interposição e julgamento do recurso em primeira instância (art. 285 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q39-2",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Processo administrativo",
+  "subassunto": "Efeito suspensivo",
+  "dificuldade": 5,
+  "raciocinio": "Só o recurso no prazo e de parte legítima suspende a multa.",
+  "enunciado": "O recurso contra a penalidade de multa tem efeito suspensivo, ainda que seja interposto fora do prazo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O efeito suspensivo do art. 285 do CTB não alcança o recurso intempestivo nem o interposto por parte ilegítima (§ 1º). Se alcançasse, bastaria recorrer a qualquer tempo para travar a cobrança.",
+  "pegadinha": "A regra está certa; a exceção do recurso fora do prazo foi negada.",
+  "conhecimento": "Efeito suspensivo do recurso e suas exceções (art. 285 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-01-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação",
+  "subassunto": "Habilitação vencida",
+  "dificuldade": 5,
+  "raciocinio": "30 dias = ainda pode. Mais de 30 = gravíssima.",
+  "enunciado": "Na abordagem, constata-se que a CNH do condutor venceu há exatos 30 dias. Nesse caso, ele comete infração gravíssima, com retenção do veículo até a apresentação de condutor habilitado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 162, V, do CTB só pune quem dirige com a CNH vencida há mais de 30 dias. No 30º dia, ainda não há infração. A natureza gravíssima e a retenção estão certas, mas só valem a partir do 31º dia.",
+  "pegadinha": "Contar o 30º dia como se já fosse “mais de 30 dias”.",
+  "conhecimento": "Dirigir com CNH vencida (art. 162, V, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-01-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação",
+  "subassunto": "Multas do art. 162",
+  "dificuldade": 5,
+  "raciocinio": "Sem habilitação, 3 vezes. Categoria errada, 2 vezes.",
+  "enunciado": "A multa por dirigir sem possuir habilitação é maior que a multa por dirigir com habilitação de categoria diferente da exigida para o veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas infrações são gravíssimas, mas o multiplicador muda. Sem habilitação, a multa é de três vezes (art. 162, I, do CTB). Com categoria diferente, é de duas vezes (inciso III).",
+  "pegadinha": "Pensar que, por serem ambas gravíssimas, as multas são iguais.",
+  "conhecimento": "Multiplicadores das multas do art. 162 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-02-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação",
+  "subassunto": "Entrega da direção",
+  "dificuldade": 5,
+  "raciocinio": "Sem CNH: art. 163. Com CNH, mas sem condições: art. 166.",
+  "enunciado": "O dono do veículo que entrega a direção a pessoa habilitada, mas embriagada, não comete infração, pois a responsabilidade é só de quem dirige.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 166 do CTB pune quem confia ou entrega a direção a pessoa que, mesmo habilitada, não está em condições físicas ou psíquicas de dirigir com segurança. É infração gravíssima, com multa. Quem dirige responde pela sua própria infração.",
+  "pegadinha": "Achar que a CNH válida de quem recebe o carro livra o dono.",
+  "conhecimento": "Entrega da direção a pessoa sem condições (art. 166 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-03-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de velocidade",
+  "subassunto": "Faixas de excesso",
+  "dificuldade": 5,
+  "raciocinio": "Excesso ÷ máxima. Até 20%, média; até 50%, grave; acima, gravíssima.",
+  "enunciado": "Em trecho com velocidade máxima de 80 km/h, o condutor flagrado com velocidade considerada de 110 km/h comete infração grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O excesso é de 30 km/h. Comparado à máxima, 30 ÷ 80 = 37,5%. O art. 218, II, do CTB classifica como grave o excesso de mais de 20% até 50%.",
+  "pegadinha": "Achar que 30 km/h de excesso é o mesmo que 30%.",
+  "conhecimento": "Faixas de excesso de velocidade (art. 218 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-03-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de velocidade",
+  "subassunto": "Faixas de excesso",
+  "dificuldade": 5,
+  "raciocinio": "Até 50%, inclusive, é grave. Só acima disso é gravíssima.",
+  "enunciado": "Em via com máxima de 60 km/h, a velocidade considerada de 90 km/h caracteriza infração gravíssima, com multa de três vezes e suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O excesso é de 30 km/h, e 30 ÷ 60 = 50%. A infração só é gravíssima quando o excesso passa de 50% (art. 218, III, do CTB). Com exatos 50%, ela ainda é grave, com multa simples.",
+  "pegadinha": "Tratar 50% exatos como “mais de 50%”.",
+  "conhecimento": "Limite entre a infração grave e a gravíssima (art. 218 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-04-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Contramão",
+  "dificuldade": 5,
+  "raciocinio": "Sentido único = surpresa total = gravíssima.",
+  "enunciado": "Transitar pela contramão em via com sinalização de sentido único é infração grave, enquanto transitar pela contramão em via de duplo sentido, fora de ultrapassagem, é infração gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As naturezas estão trocadas. No sentido único, a infração é gravíssima (art. 186, II, do CTB). No duplo sentido, é grave (inciso I). Na rua de sentido único, ninguém espera um carro vindo de frente, por isso o perigo é maior.",
+  "pegadinha": "Inverter as duas naturezas.",
+  "conhecimento": "Contramão em sentido único e em duplo sentido (art. 186 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-05-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Ultrapassagem pela contramão",
+  "dificuldade": 5,
+  "raciocinio": "Faixa contínua: gravíssima × 5, dobro na reincidência, sem suspensão.",
+  "enunciado": "Ultrapassar pela contramão em trecho com linha dupla contínua amarela é infração gravíssima, com multa de cinco vezes, dobrada em caso de reincidência em até doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 203, V e parágrafo único, do CTB. A lei não prevê, nesse caso, a suspensão do direito de dirigir como penalidade própria.",
+  "pegadinha": "Desconfiar do item por ele não citar a suspensão, que de fato não existe aqui.",
+  "conhecimento": "Ultrapassagem em faixa contínua (art. 203 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-05-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Ultrapassagem pela contramão",
+  "dificuldade": 5,
+  "raciocinio": "Ultrapassou em local proibido: só multa × 5. Forçou passagem: há suspensão.",
+  "enunciado": "A ultrapassagem pela contramão em curva sem visibilidade suficiente é punida com multa de cinco vezes e suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A multa de cinco vezes está certa, mas o art. 203 do CTB não prevê suspensão. Ela aparece, por exemplo, no art. 191, que pune forçar passagem entre veículos que vêm em sentidos opostos.",
+  "pegadinha": "Somar ao art. 203 a suspensão que é do art. 191.",
+  "conhecimento": "Penalidades do art. 203 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-06-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Uso do acostamento",
+  "dificuldade": 5,
+  "raciocinio": "Andar = 3 vezes. Ultrapassar = 5 vezes.",
+  "enunciado": "Transitar pelo acostamento e ultrapassar pelo acostamento são infrações gravíssimas punidas com o mesmo valor de multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas são gravíssimas, mas a multa muda. Transitar pelo acostamento gera multa de três vezes (art. 193 do CTB). Ultrapassar por ele gera multa de cinco vezes (art. 202, I), porque a manobra é mais perigosa.",
+  "pegadinha": "A natureza igual leva a achar que a multa também é igual.",
+  "conhecimento": "Acostamento: trânsito (art. 193) e ultrapassagem (art. 202, I).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-07-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de fiscalização",
+  "subassunto": "Bloqueio viário",
+  "dificuldade": 5,
+  "raciocinio": "Bloqueio da polícia = gravíssima. Bloqueio comum = grave.",
+  "enunciado": "Transpor sem autorização um bloqueio viário policial é infração mais grave que transpor sem autorização um bloqueio viário que não seja policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O bloqueio policial é o art. 210 do CTB: infração gravíssima, com multa, apreensão do veículo e suspensão. O bloqueio comum é o art. 209: infração grave, só com multa.",
+  "pegadinha": "Achar que furar bloqueio é sempre a mesma infração.",
+  "conhecimento": "Diferença entre os arts. 209 e 210 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-07-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de fiscalização",
+  "subassunto": "Fuga da balança",
+  "dificuldade": 5,
+  "raciocinio": "Fugiu da balança: grave, só multa.",
+  "enunciado": "O condutor que deixa de entrar na área destinada à pesagem de veículos comete infração gravíssima, com suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A fuga da pesagem está no art. 209 do CTB, ao lado do bloqueio viário comum: é infração grave, com multa. A suspensão é do art. 210, que trata do bloqueio policial.",
+  "pegadinha": "Aplicar à balança a punição do bloqueio policial.",
+  "conhecimento": "Evasão da área de pesagem (art. 209 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-08-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações com motocicletas",
+  "subassunto": "Transporte de criança",
+  "dificuldade": 5,
+  "raciocinio": "Menor de 10 anos nunca vai na moto.",
+  "enunciado": "É permitido transportar criança de 8 anos na garupa de motocicleta se ela usar capacete, viajar no assento suplementar e tiver condições de cuidar da própria segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 244, V, do CTB proíbe transportar criança menor de 10 anos, sem exceção. A condição de cuidar da própria segurança é uma segunda exigência, para quem já tem 10 anos ou mais. A infração é gravíssima, com suspensão.",
+  "pegadinha": "Tratar o capacete e a maturidade da criança como se liberassem a idade menor.",
+  "conhecimento": "Idade mínima para passageiro de motocicleta (art. 244, V, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-08-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações com motocicletas",
+  "subassunto": "Transporte de criança",
+  "dificuldade": 5,
+  "raciocinio": "Veja a idade e depois a condição da criança.",
+  "enunciado": "Transportar em motocicleta uma criança de 11 anos que, nas circunstâncias, não tenha condições de cuidar da própria segurança é infração gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 244, V, do CTB traz duas proibições: a criança menor de 10 anos e a que não tem condições de cuidar da própria segurança. A segunda vale mesmo depois dos 10 anos, como no caso de uma criança com o braço engessado.",
+  "pegadinha": "Achar que, passados os 10 anos, o transporte está sempre liberado.",
+  "conhecimento": "As duas hipóteses do art. 244, V, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-09-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Motorista profissional",
+  "subassunto": "Descumprimento do descanso",
+  "dificuldade": 5,
+  "raciocinio": "Primeira vez, média. Repetiu em 12 meses, grave.",
+  "enunciado": "O descumprimento do tempo de descanso pelo motorista de ônibus é infração média, convertida em grave se ele cometeu infração igual nos últimos doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 230, XXIII, do CTB prevê infração média, com retenção do veículo para cumprir o descanso. O § 1º manda converter em grave quando há repetição em doze meses.",
+  "pegadinha": "Achar que a repetição dobra a multa, como em outras infrações.",
+  "conhecimento": "Infração por falta de descanso e sua conversão (art. 230, XXIII e § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-10-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações na direção do veículo",
+  "subassunto": "Uso do celular",
+  "dificuldade": 5,
+  "raciocinio": "Celular na mão = gravíssima. Fone no ouvido = média.",
+  "enunciado": "O condutor que segura o telefone celular com uma das mãos enquanto dirige comete infração gravíssima, e o que dirige com fones nos ouvidos ligados a aparelho sonoro comete infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 252 do CTB torna gravíssima a conduta de segurar ou manusear o celular. O uso de fones está no inciso VI e continua sendo infração média.",
+  "pegadinha": "Nivelar as duas condutas por estarem no mesmo artigo.",
+  "conhecimento": "Celular na mão e fones nos ouvidos (art. 252 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-10-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações na direção do veículo",
+  "subassunto": "Uma só mão no volante",
+  "dificuldade": 5,
+  "raciocinio": "Marcha, sinal de braço e equipamento do carro: pode uma mão só.",
+  "enunciado": "Dirigir com apenas uma das mãos é infração média, mesmo quando a outra mão está sendo usada para mudar a marcha do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 252, V, do CTB abre exceções: fazer sinais regulamentares de braço, mudar a marcha e acionar equipamentos e acessórios do veículo. Nesses casos não há infração.",
+  "pegadinha": "Negar a exceção da troca de marcha.",
+  "conhecimento": "Exceções ao dever de manter as duas mãos no volante (art. 252, V, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-11-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de fiscalização",
+  "subassunto": "Interrupção deliberada da via",
+  "dificuldade": 5,
+  "raciocinio": "Participou, 20 vezes. Organizou, 60 vezes.",
+  "enunciado": "Quem organiza a interrupção deliberada de uma rodovia com veículos, sem autorização, recebe multa de vinte vezes, e os demais participantes, multa de dez vezes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 253-A do CTB prevê multa de vinte vezes para quem usa o veículo na interrupção e de sessenta vezes para os organizadores (§ 1º). Há ainda suspensão do direito de dirigir por doze meses.",
+  "pegadinha": "Guardar a ideia de que o organizador paga mais, mas trocar os números.",
+  "conhecimento": "Multas do art. 253-A do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-11-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de fiscalização",
+  "subassunto": "Interrupção deliberada da via",
+  "dificuldade": 5,
+  "raciocinio": "Empresa que fecha a via também é multada.",
+  "enunciado": "As penalidades por usar veículo para interromper deliberadamente a circulação na via podem ser aplicadas a pessoas físicas e a pessoas jurídicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 253-A, § 3º, do CTB. Sem essa regra, uma empresa poderia mandar seus caminhões fechar a via e deixar a punição só para os motoristas.",
+  "pegadinha": "Supor que só o condutor pode ser punido por infração de trânsito.",
+  "conhecimento": "Alcance das penalidades do art. 253-A, § 3º, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-12-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações em sinistros",
+  "subassunto": "Dever de socorro",
+  "dificuldade": 5,
+  "raciocinio": "Envolvido = gravíssima. Terceiro solicitado = grave.",
+  "enunciado": "O condutor não envolvido no sinistro que recusa socorro à vítima, depois de solicitado pelo agente de trânsito, comete a mesma infração do condutor envolvido que deixa de prestar socorro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São infrações diferentes. O envolvido comete infração gravíssima, com multa de cinco vezes e suspensão (art. 176, I, do CTB). Quem não se envolveu e recusa o pedido do agente comete infração grave (art. 177).",
+  "pegadinha": "Igualar quem participou do sinistro a quem só passava pelo local.",
+  "conhecimento": "Diferença entre os arts. 176 e 177 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-12-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações em sinistros",
+  "subassunto": "Deveres do condutor envolvido",
+  "dificuldade": 5,
+  "raciocinio": "Socorrer, evitar perigo, preservar, remover quando mandado e identificar-se.",
+  "enunciado": "Comete infração gravíssima o condutor envolvido em sinistro com vítima que presta socorro, mas deixa de se identificar ao policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 176 do CTB traz vários deveres, e descumprir um só já basta. Identificar-se ao policial e prestar as informações para o boletim é o inciso V, com a mesma natureza da falta de socorro.",
+  "pegadinha": "Achar que o socorro prestado compensa os outros deveres.",
+  "conhecimento": "Deveres do condutor envolvido em sinistro com vítima (art. 176 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-13-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Álcool ao volante",
+  "subassunto": "Penalidades do art. 165",
+  "dificuldade": 5,
+  "raciocinio": "10 vezes; repetiu em 12 meses, 20 vezes.",
+  "enunciado": "A reincidência, em até doze meses, na infração de dirigir sob a influência de álcool faz dobrar a multa, que já é multiplicada por dez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 165 do CTB prevê multa de dez vezes e, no parágrafo único, a aplicação em dobro na reincidência em até doze meses. Além disso, essa reincidência gera a cassação da habilitação (art. 263, II).",
+  "pegadinha": "Achar que a multa de dez vezes já é o teto da punição.",
+  "conhecimento": "Multa em dobro na reincidência do art. 165 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-13-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Álcool ao volante",
+  "subassunto": "Medidas administrativas do art. 165",
+  "dificuldade": 5,
+  "raciocinio": "Chegou condutor habilitado e sóbrio? O veículo segue com ele.",
+  "enunciado": "No caso de direção sob a influência de álcool, o veículo será removido ao depósito, ainda que se apresente no local um condutor habilitado em condições de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A medida do art. 165 do CTB é a retenção do veículo, e não a remoção. Se aparece condutor habilitado, o veículo é liberado a ele. A ida ao depósito só ocorre quando ninguém habilitado se apresenta (art. 270, § 4º).",
+  "pegadinha": "Trocar retenção por remoção.",
+  "conhecimento": "Retenção do veículo na infração do art. 165 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-14-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de velocidade",
+  "subassunto": "Suspensão por velocidade",
+  "dificuldade": 5,
+  "raciocinio": "O artigo não diz o prazo? Use 2 a 8 meses.",
+  "enunciado": "Transitar em velocidade superior à máxima em mais de 50% é infração gravíssima, com multa de três vezes e suspensão do direito de dirigir por doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 218, III, do CTB prevê a suspensão, mas não fixa o prazo. Vale, então, a regra geral do art. 261, § 1º, II: de dois a oito meses. O prazo de doze meses é, por exemplo, o do art. 165.",
+  "pegadinha": "Levar para a velocidade o prazo da infração por álcool.",
+  "conhecimento": "Prazo da suspensão quando o artigo não o fixa (arts. 218, III, e 261, § 1º, II, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-15-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Álcool ao volante",
+  "subassunto": "Recusa ao teste",
+  "dificuldade": 5,
+  "raciocinio": "Recusar já é a infração.",
+  "enunciado": "O condutor que se recusa a fazer o teste do etilômetro sofre as mesmas penalidades de quem dirige sob a influência de álcool, ainda que não mostre sinais de embriaguez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 165-A do CTB pune a própria recusa: infração gravíssima, multa de dez vezes e suspensão por doze meses. Não é preciso provar a embriaguez, porque a infração é não se submeter ao teste.",
+  "pegadinha": "Achar que, sem sinais de álcool, a recusa não gera punição.",
+  "conhecimento": "Infração de recusa ao teste (art. 165-A do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-15-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Álcool ao volante",
+  "subassunto": "Recusa ao teste",
+  "dificuldade": 5,
+  "raciocinio": "Recusa = infração. Alteração provada = crime.",
+  "enunciado": "A recusa ao teste do etilômetro configura, por si só, o crime de embriaguez ao volante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A recusa é infração administrativa (art. 165-A do CTB). O crime do art. 306 exige capacidade psicomotora alterada, que pode ser provada por sinais, vídeo, testemunhas e outros meios. A recusa sozinha não prova essa alteração.",
+  "pegadinha": "Misturar a infração administrativa com o crime.",
+  "conhecimento": "Diferença entre o art. 165-A e o art. 306 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-16-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Faixas exclusivas",
+  "dificuldade": 5,
+  "raciocinio": "Direita, leve. Esquerda, grave. Transporte coletivo, gravíssima.",
+  "enunciado": "Transitar com automóvel na faixa exclusiva do transporte público coletivo de passageiros, sem autorização nem força maior, é infração mais grave que transitar na faixa da esquerda exclusiva para outro tipo de veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A faixa do transporte coletivo é o art. 184, III, do CTB: infração gravíssima, com remoção do veículo. A faixa da esquerda exclusiva é o inciso II: grave. A da direita é o inciso I: leve.",
+  "pegadinha": "Tratar toda faixa exclusiva como se tivesse a mesma natureza.",
+  "conhecimento": "Natureza das infrações do art. 184 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-17-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de parada e estacionamento",
+  "subassunto": "Faixa de pedestres",
+  "dificuldade": 5,
+  "raciocinio": "Parada, leve. Sinal, média. Estacionar, grave.",
+  "enunciado": "Parar o veículo sobre a faixa de pedestres na mudança do sinal luminoso é infração leve, a mesma natureza de parar sobre a faixa para o desembarque de um passageiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ficar sobre a faixa na mudança do sinal é infração média (art. 183 do CTB). A parada para embarque ou desembarque sobre a faixa é que é leve (art. 182, VI). E estacionar sobre ela é grave (art. 181, VIII).",
+  "pegadinha": "Nivelar por baixo duas condutas de artigos diferentes.",
+  "conhecimento": "As três infrações sobre a faixa de pedestres (arts. 181, 182 e 183 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-17-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de parada e estacionamento",
+  "subassunto": "Faixa de pedestres",
+  "dificuldade": 5,
+  "raciocinio": "Saiu para comprar? É estacionamento.",
+  "enunciado": "O condutor que deixa o carro sobre a faixa de pedestres enquanto faz uma compra rápida comete infração grave, sujeita à remoção do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ficar além do tempo de embarque ou desembarque é estacionar, mesmo que a compra leve poucos minutos. Estacionar sobre a faixa é o art. 181, VIII, do CTB: infração grave, com remoção.",
+  "pegadinha": "Chamar de parada o que é estacionamento, por ter durado pouco.",
+  "conhecimento": "Diferença entre parada e estacionamento aplicada ao art. 181, VIII, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-18-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de parada e estacionamento",
+  "subassunto": "Vagas reservadas",
+  "dificuldade": 5,
+  "raciocinio": "Vaga reservada sem credencial = gravíssima.",
+  "enunciado": "Estacionar em vaga reservada a idoso, sem a credencial que comprove essa condição, é infração grave, com remoção do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 181, XX, do CTB classifica a conduta como gravíssima. A remoção do veículo está certa. A mesma regra vale para a vaga reservada à pessoa com deficiência.",
+  "pegadinha": "Baixar a natureza da infração para a que é comum no art. 181.",
+  "conhecimento": "Vagas reservadas a idoso e a pessoa com deficiência (art. 181, XX, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-18-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de parada e estacionamento",
+  "subassunto": "Fila dupla",
+  "dificuldade": 5,
+  "raciocinio": "Motorista dentro do carro não muda a infração.",
+  "enunciado": "Estacionar em fila dupla é infração grave, ainda que o condutor permaneça dentro do veículo com o motor ligado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 181, XI, do CTB pune o estacionamento ao lado de outro veículo, em fila dupla, com infração grave. O que define o estacionamento é o tempo além do embarque e desembarque, e não a presença do motorista ou o motor ligado.",
+  "pegadinha": "Achar que ficar ao volante transforma o estacionamento em parada.",
+  "conhecimento": "Estacionamento em fila dupla (art. 181, XI, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-19-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações na direção do veículo",
+  "subassunto": "Direção sem atenção",
+  "dificuldade": 5,
+  "raciocinio": "Sem atenção, em geral = leve. Com celular na mão = gravíssima.",
+  "enunciado": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 169 do CTB traz infração leve, só com multa. Ela funciona como regra geral para a distração que não se encaixa em artigo mais específico, como o do celular.",
+  "pegadinha": "Supor que a falta de atenção tem natureza maior pelo perigo que pode causar.",
+  "conhecimento": "Direção sem atenção (art. 169 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-20-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de parada e estacionamento",
+  "subassunto": "Reparo na via",
+  "dificuldade": 5,
+  "raciocinio": "Não dava para tirar + estava sinalizado = sem infração.",
+  "enunciado": "Não comete infração o condutor que repara o veículo na pista de uma rodovia quando há impedimento absoluto de removê-lo e o veículo está devidamente sinalizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 179 do CTB abre essa exceção, mas pede as duas condições juntas: impossibilidade total de remover e sinalização adequada. Faltando uma delas, há infração grave na rodovia.",
+  "pegadinha": "Achar que o reparo na pista de rodovia é sempre infração.",
+  "conhecimento": "Exceção ao art. 179 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-21-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Marcha interceptada",
+  "dificuldade": 5,
+  "raciocinio": "Gente a pé = gravíssima. Veículos = grave.",
+  "enunciado": "Deixar de parar o veículo quando a marcha é interceptada por uma passeata é infração grave, e quando é interceptada por formação militar de veículos, gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário. O agrupamento de pessoas é o art. 213, I, do CTB: gravíssima. O agrupamento de veículos é o inciso II: grave. Pessoas a pé estão mais expostas, por isso a punição é maior.",
+  "pegadinha": "Inverter as naturezas por achar que a formação militar merece mais proteção.",
+  "conhecimento": "Interceptação por pessoas e por veículos (art. 213 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-22-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações contra pedestres e ciclistas",
+  "subassunto": "Preferência ao pedestre",
+  "dificuldade": 5,
+  "raciocinio": "Criança, idoso, gestante ou pessoa com deficiência = gravíssima.",
+  "enunciado": "Deixar de dar preferência a um idoso que atravessa uma via sem faixa de pedestres é infração gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 214, III, do CTB protege pessoas com deficiência física, crianças, idosos e gestantes com a infração gravíssima, haja ou não faixa. Para o adulto que já iniciou a travessia sem sinalização, a infração é grave (inciso IV).",
+  "pegadinha": "Achar que, sem faixa, a infração é sempre grave.",
+  "conhecimento": "Grupos protegidos no art. 214, III, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-22-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações contra pedestres e ciclistas",
+  "subassunto": "Preferência ao pedestre",
+  "dificuldade": 5,
+  "raciocinio": "Quem começou a atravessar, termina.",
+  "enunciado": "O pedestre que ainda não terminou a travessia perde a preferência quando o sinal fica verde para os veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 214, II, do CTB protege quem não concluiu a travessia, mesmo que o sinal abra para o veículo. O condutor deve esperar, e avançar sobre o pedestre é infração gravíssima.",
+  "pegadinha": "Pensar que o sinal verde dá passagem imediata ao veículo.",
+  "conhecimento": "Pedestre em travessia na mudança do sinal (art. 214, II, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-23-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Uso da luz alta",
+  "dificuldade": 5,
+  "raciocinio": "Via iluminada + luz alta = leve. Ofuscou = grave.",
+  "enunciado": "Usar a luz alta em via com iluminação pública só é infração se o facho perturbar a visão de outro condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 224 do CTB pune o uso da luz alta em via iluminada, mesmo sem ofuscar ninguém: é infração leve. Se o facho perturba a visão de outro condutor, a infração é outra, a do art. 223, de natureza grave.",
+  "pegadinha": "Exigir o ofuscamento para uma infração que não depende dele.",
+  "conhecimento": "Diferença entre os arts. 223 e 224 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-23-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Farol desregulado",
+  "dificuldade": 5,
+  "raciocinio": "Ofusca os outros? Grave, com retenção.",
+  "enunciado": "Transitar com o farol desregulado, de forma a perturbar a visão de outro condutor, é infração grave, com retenção do veículo para regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o texto do art. 223 do CTB. A retenção faz sentido porque o defeito continua ofuscando os outros enquanto não for corrigido.",
+  "pegadinha": "Confundir com a lâmpada queimada, que é infração média.",
+  "conhecimento": "Farol desregulado (art. 223 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-24-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Lâmpada queimada",
+  "dificuldade": 5,
+  "raciocinio": "Queimou = média. Alterou = grave.",
+  "enunciado": "Conduzir veículo com uma das luzes de freio queimada é infração média, enquanto conduzi-lo com equipamento do sistema de iluminação alterado é infração grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lâmpada queimada está no art. 230, XXII, do CTB: média. O sistema de iluminação alterado está no inciso XIII: grave, com retenção. Queimar é um defeito; alterar é uma escolha do dono.",
+  "pegadinha": "Juntar defeito e alteração na mesma natureza.",
+  "conhecimento": "Iluminação com defeito e iluminação alterada (art. 230, XIII e XXII, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-24-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Placa ilegível",
+  "dificuldade": 5,
+  "raciocinio": "Não dá para identificar o veículo? Gravíssima.",
+  "enunciado": "Conduzir veículo com a placa traseira sem condições de legibilidade é infração grave, com retenção do veículo para regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 230, VI, do CTB trata a placa ilegível como infração gravíssima, com remoção do veículo. A lei dá à placa que não se lê o mesmo peso da falta de placa (inciso IV), pois nos dois casos o veículo não pode ser identificado.",
+  "pegadinha": "Usar a punição comum dos defeitos de equipamento.",
+  "conhecimento": "Placa sem legibilidade (art. 230, VI, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-25-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de fiscalização",
+  "subassunto": "Conduta diante do agente",
+  "dificuldade": 5,
+  "raciocinio": "Desobedeceu a uma ordem = grave. Negou o documento = gravíssima.",
+  "enunciado": "Recusar-se a entregar ao agente, mediante recibo, os documentos exigidos por lei é infração grave, a mesma natureza da desobediência às ordens do agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A recusa em entregar documentos é infração gravíssima (art. 238 do CTB), com remoção do veículo. A desobediência às ordens do agente é que é grave (art. 195).",
+  "pegadinha": "Tratar a recusa de documento como uma desobediência comum.",
+  "conhecimento": "Diferença entre os arts. 195 e 238 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-25-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de fiscalização",
+  "subassunto": "Veículo retido",
+  "dificuldade": 5,
+  "raciocinio": "Levou o veículo retido = gravíssima.",
+  "enunciado": "Retirar do local, sem permissão, veículo legalmente retido para regularização é infração gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 239 do CTB pune com infração gravíssima e remoção do veículo. Quem leva o veículo retido volta a circular com o defeito que motivou a retenção.",
+  "pegadinha": "Achar que a conduta é só desobediência, que é infração grave.",
+  "conhecimento": "Retirada de veículo retido (art. 239 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-26-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Pontuação e multas",
+  "subassunto": "Infrações sem pontos",
+  "dificuldade": 5,
+  "raciocinio": "Cor alterada: multa sem pontos. Sem atenção: 3 pontos.",
+  "enunciado": "O condutor autuado por dirigir veículo com a cor alterada e por dirigir sem atenção, na mesma abordagem, recebe três pontos ao todo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cor alterada está no art. 230, VII, do CTB, e o art. 259, § 4º, II, tira os pontos dessa infração. Dirigir sem atenção é leve: três pontos. As duas multas continuam.",
+  "pegadinha": "Somar cinco pontos pela cor alterada, por ser infração grave.",
+  "conhecimento": "Infrações que não geram pontos (art. 259, § 4º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-26-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Pontuação e multas",
+  "subassunto": "Infrações sem pontos",
+  "dificuldade": 5,
+  "raciocinio": "Suspende direto? Não pontua.",
+  "enunciado": "As infrações punidas de forma específica com a suspensão do direito de dirigir somam sete pontos no prontuário do condutor, além de gerar a própria suspensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 259, § 4º, III, do CTB exclui a pontuação dessas infrações. Como elas já levam direto à suspensão, a lei evita contar os pontos para uma segunda suspensão pelo mesmo fato.",
+  "pegadinha": "Dar sete pontos a toda infração gravíssima.",
+  "conhecimento": "Infração que já suspende não gera pontos (art. 259, § 4º, III, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-27-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Veículos de emergência",
+  "dificuldade": 5,
+  "raciocinio": "Travou a ambulância = gravíssima. Foi atrás dela = grave.",
+  "enunciado": "Seguir uma ambulância em serviço de urgência, com alarme sonoro e iluminação intermitente ligados, é infração gravíssima, a mesma natureza de não lhe dar passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Seguir o veículo em urgência é infração grave (art. 190 do CTB). Não dar passagem é gravíssima (art. 189), porque atrasa diretamente o socorro.",
+  "pegadinha": "Igualar quem se aproveita do caminho aberto a quem fecha o caminho.",
+  "conhecimento": "Infrações diante do veículo de emergência (arts. 189 e 190 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-28-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações com motocicletas",
+  "subassunto": "Natureza das infrações",
+  "dificuldade": 5,
+  "raciocinio": "Suspensão só nos incisos I, II, III e V.",
+  "enunciado": "Conduzir motocicleta sem segurar o guidom com as duas mãos, fora da indicação de manobras, é infração gravíssima, com suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 244, VII, do CTB traz infração grave, sem suspensão. A suspensão aparece nos incisos I, II, III e V: falta de capacete, passageiro irregular, malabarismo e transporte de criança.",
+  "pegadinha": "Estender a suspensão a todos os incisos do art. 244.",
+  "conhecimento": "Infrações graves e gravíssimas do art. 244 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-28-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações com motocicletas",
+  "subassunto": "Uso do capacete",
+  "dificuldade": 5,
+  "raciocinio": "Sem capacete = gravíssima. Sem viseira = média.",
+  "enunciado": "O condutor de motocicleta que usa capacete sem viseira e sem óculos de proteção comete infração média, e não a infração gravíssima de conduzir sem capacete.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 244, X, do CTB trata do capacete sem viseira ou óculos: infração média, com retenção até a regularização. Sem capacete, a infração é a do inciso I, gravíssima, com suspensão.",
+  "pegadinha": "Tratar a falta de viseira como falta de capacete.",
+  "conhecimento": "Capacete sem viseira (art. 244, X, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-29-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Ultrapassagem pela direita",
+  "dificuldade": 5,
+  "raciocinio": "Sem refúgio = gravíssima. Com refúgio = fora do art. 200.",
+  "enunciado": "Ultrapassar pela direita um ônibus de transporte coletivo parado para desembarque de passageiros não é a infração gravíssima do CTB se houver refúgio de segurança para o pedestre.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 200 do CTB ressalva os locais com refúgio de segurança. A infração existe para proteger quem desce do ônibus; com o refúgio, o passageiro não fica exposto aos veículos.",
+  "pegadinha": "Achar que a proibição não tem exceção.",
+  "conhecimento": "Exceção do refúgio de segurança (art. 200 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-29-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Ultrapassagem pela direita",
+  "dificuldade": 5,
+  "raciocinio": "O da frente vai virar à esquerda? Pode passar pela direita.",
+  "enunciado": "Comete infração média o condutor que ultrapassa pela direita o veículo que está na faixa apropriada e sinaliza que vai entrar à esquerda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa é justamente a exceção do art. 199 do CTB. O veículo da frente vai sair para a esquerda, então passar pela direita é o caminho seguro e permitido.",
+  "pegadinha": "Punir a situação que a lei libera.",
+  "conhecimento": "Exceção à proibição de ultrapassar pela direita (art. 199 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-30-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação",
+  "subassunto": "Retorno e conversão",
+  "dificuldade": 5,
+  "raciocinio": "Retorno = gravíssima. Conversão = grave.",
+  "enunciado": "Retornar em local proibido pela sinalização e converter à esquerda em local proibido pela sinalização são infrações de mesma natureza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O retorno proibido é infração gravíssima (art. 206, I, do CTB). A conversão proibida é grave (art. 207). No retorno, o veículo cruza mais faixas e fica mais tempo atravessado na via.",
+  "pegadinha": "Juntar as duas manobras por serem parecidas.",
+  "conhecimento": "Retorno (art. 206) e conversão (art. 207) proibidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-31-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações contra pedestres e ciclistas",
+  "subassunto": "Infração do pedestre",
+  "dificuldade": 5,
+  "raciocinio": "Pedestre = metade da leve.",
+  "enunciado": "O pedestre que anda pela pista de rolamento, sem estar atravessando, comete infração leve, punida com o mesmo valor da multa leve aplicada ao condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A natureza está certa, mas o art. 254 do CTB manda aplicar 50% do valor da infração leve. Como a multa leve é de R$ 88,38, a do pedestre é de R$ 44,19.",
+  "pegadinha": "Esquecer que a multa do pedestre é pela metade.",
+  "conhecimento": "Valor da multa do pedestre (art. 254 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-32-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Sinalização de emergência",
+  "dificuldade": 5,
+  "raciocinio": "Sinalizou e esqueceu o cone = média.",
+  "enunciado": "O condutor que termina um reparo e vai embora deixando na via os cones que usou na sinalização temporária comete infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 226 do CTB pune quem deixa de retirar da via o objeto usado na sinalização temporária. O cone esquecido vira, ele mesmo, um obstáculo para os outros.",
+  "pegadinha": "Confundir com a falta de sinalização, que é infração mais grave.",
+  "conhecimento": "Retirada dos objetos de sinalização temporária (art. 226 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-32-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Obstáculo na via",
+  "dificuldade": 5,
+  "raciocinio": "Obstáculo sem sinal: gravíssima, agravada em até 5 vezes.",
+  "enunciado": "A empresa que deixa material de obra na pista, sem sinalização, fica sujeita a multa agravada em até dez vezes, conforme o risco à segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 246 do CTB permite agravar a multa em até cinco vezes, a critério da autoridade, conforme o risco. A infração é gravíssima e pode atingir a pessoa jurídica responsável pela obstrução.",
+  "pegadinha": "Trocar o limite de cinco por dez vezes.",
+  "conhecimento": "Agravamento da multa por obstáculo não sinalizado (art. 246 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-33-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação",
+  "subassunto": "Restrições na habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Colocou os óculos? Segue viagem, mas com a multa.",
+  "enunciado": "O condutor que dirige sem as lentes corretoras exigidas em sua habilitação comete infração gravíssima, mas pode ter o veículo liberado se sanar a irregularidade no local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 162, VI, do CTB prevê a retenção do veículo até o saneamento da irregularidade ou a apresentação de condutor habilitado. Se ele coloca os óculos que estavam no carro, o perigo acaba; a multa permanece.",
+  "pegadinha": "Achar que só outro condutor pode liberar o veículo.",
+  "conhecimento": "Dirigir sem as lentes exigidas (art. 162, VI, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-34-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de velocidade",
+  "subassunto": "Redução da velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Passeata, ciclista e local com pedestres = gravíssima. O resto = grave.",
+  "enunciado": "Deixar de reduzir a velocidade sob chuva ou neblina é infração gravíssima, a mesma natureza de não reduzi-la nas proximidades de escolas e hospitais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sob chuva, neblina ou ventos fortes, a infração é grave (art. 220, VIII, do CTB). Perto de escolas, hospitais e locais com muitos pedestres, é gravíssima (inciso XIV), pois há pessoas a pé em risco.",
+  "pegadinha": "Dar a mesma natureza a todos os incisos do art. 220.",
+  "conhecimento": "Infrações gravíssimas do art. 220 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-35-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações contra pedestres e ciclistas",
+  "subassunto": "Ultrapassagem de bicicleta",
+  "dificuldade": 5,
+  "raciocinio": "Ciclista à frente: reduza e afaste 1,50 m.",
+  "enunciado": "O condutor que ultrapassa um ciclista sem reduzir a velocidade comete infração gravíssima, ainda que guarde a distância lateral de um metro e cinquenta centímetros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São dois deveres separados. A distância de 1,50 m está no art. 201 do CTB (infração média). A redução da velocidade está no art. 220, XIII (gravíssima). Cumprir um não dispensa o outro.",
+  "pegadinha": "Achar que manter a distância basta.",
+  "conhecimento": "Deveres ao ultrapassar ciclista (arts. 201 e 220, XIII, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-35-2",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações contra pedestres e ciclistas",
+  "subassunto": "Bicicleta no passeio",
+  "dificuldade": 5,
+  "raciocinio": "Bicicleta no passeio proibido = média, com remoção.",
+  "enunciado": "A condução de bicicleta em passeio onde isso não é permitido não gera punição, pois o CTB só aplica multa a condutores de veículos automotores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 255 do CTB prevê infração média, com multa e remoção da bicicleta mediante recibo. A bicicleta é veículo, e o ciclista também tem deveres no trânsito.",
+  "pegadinha": "Achar que ciclista e pedestre ficam fora das infrações.",
+  "conhecimento": "Infração do ciclista no passeio (art. 255 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q32-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de equipamentos e luzes",
+  "subassunto": "Veículo sem licenciamento",
+  "dificuldade": 5,
+  "raciocinio": "Precisa dos dois: registro e licenciamento.",
+  "enunciado": "Conduzir veículo registrado, mas não licenciado, é infração grave, pois o veículo pode ser identificado pela placa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 230, V, do CTB exige que o veículo esteja registrado e licenciado. Faltando qualquer um dos dois, a infração é gravíssima, com remoção do veículo. A placa legível não muda isso.",
+  "pegadinha": "Uma justificativa que parece lógica, mas que a lei não traz.",
+  "conhecimento": "Veículo não registrado ou não licenciado (art. 230, V, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q33-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações contra pedestres e ciclistas",
+  "subassunto": "Arremesso de água",
+  "dificuldade": 5,
+  "raciocinio": "Jogou água da poça em alguém = média.",
+  "enunciado": "Usar o veículo para arremessar água sobre pedestres é infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 171 do CTB pune quem usa o veículo para arremessar água ou detritos sobre pedestres ou outros veículos. A penalidade é a multa.",
+  "pegadinha": "Achar que se trata só de falta de educação, sem punição.",
+  "conhecimento": "Arremesso de água ou detritos (art. 171 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-01-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes: disposições gerais",
+  "subassunto": "Socorro à vítima",
+  "dificuldade": 5,
+  "raciocinio": "Socorreu de verdade? Sem flagrante e sem fiança, qualquer que seja o resultado.",
+  "enunciado": "O condutor envolvido em sinistro com vítima fatal pode ser preso em flagrante, ainda que tenha prestado pronto e integral socorro, pois o benefício do CTB só vale para lesões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 301 do CTB fala em sinistros que resultem em vítima, sem separar morte de lesão. Quem presta pronto e integral socorro não é preso em flagrante nem paga fiança. A regra incentiva a pessoa a ficar e ajudar.",
+  "pegadinha": "Criar uma restrição para o caso de morte, que a lei não traz.",
+  "conhecimento": "Efeitos do socorro à vítima (art. 301 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-01-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes: disposições gerais",
+  "subassunto": "Socorro à vítima",
+  "dificuldade": 5,
+  "raciocinio": "Socorro evita a prisão na hora, não o processo.",
+  "enunciado": "A prestação de pronto e integral socorro à vítima impede a prisão em flagrante do condutor, mas não impede que ele responda pelo crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 301 do CTB só afasta o flagrante e a fiança. O fato continua sendo investigado, e o condutor pode ser processado e condenado em liberdade.",
+  "pegadinha": "Achar que o socorro apaga o crime.",
+  "conhecimento": "Alcance do art. 301 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-02-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Homicídio culposo no trânsito",
+  "subassunto": "Causas de aumento",
+  "dificuldade": 5,
+  "raciocinio": "Profissional do transporte de passageiros = aumento de 1/3 à metade.",
+  "enunciado": "O motorista de ônibus de passageiros que, em serviço e por culpa, mata um pedestre no acostamento tem a pena aumentada de um terço à metade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 302, § 1º, IV, do CTB aumenta a pena de quem, no exercício da profissão, conduz veículo de transporte de passageiros. Não importa que a vítima seja um pedestre fora do ônibus, nem que o fato ocorra no acostamento.",
+  "pegadinha": "Achar que o aumento depende de a vítima ser passageira.",
+  "conhecimento": "Causas de aumento do homicídio culposo (art. 302, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-02-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Homicídio culposo no trânsito",
+  "subassunto": "Causas de aumento",
+  "dificuldade": 5,
+  "raciocinio": "Aumentos do art. 302: sempre de 1/3 à metade.",
+  "enunciado": "No homicídio culposo na direção de veículo, a falta de habilitação do autor é causa de aumento da pena de um sexto a dois terços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A falta de permissão ou habilitação é mesmo causa de aumento (art. 302, § 1º, I, do CTB), mas a fração é de um terço à metade. É a mesma fração para todas as hipóteses do § 1º.",
+  "pegadinha": "Acertar a causa e errar a fração.",
+  "conhecimento": "Fração de aumento do art. 302, § 1º, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-03-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Lesão corporal culposa no trânsito",
+  "subassunto": "Forma qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Álcool + lesão grave ou gravíssima = reclusão de 2 a 5 anos.",
+  "enunciado": "Na lesão corporal culposa na direção de veículo, a embriaguez do condutor leva à pena de reclusão de dois a cinco anos, qualquer que seja a gravidade da lesão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 303, § 2º, do CTB pede duas condições juntas: a capacidade psicomotora alterada e a lesão grave ou gravíssima. Se a lesão for leve, a reclusão desse parágrafo não se aplica.",
+  "pegadinha": "Esquecer a exigência sobre o resultado.",
+  "conhecimento": "Forma qualificada da lesão culposa (art. 303, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-04-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes: disposições gerais",
+  "subassunto": "Aplicação da Lei 9.099/1995",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia: 115 − 60 = 55. Passou de 50 km/h, perde os benefícios.",
+  "enunciado": "O condutor sóbrio que, fora de disputa, causa lesão corporal culposa ao transitar a 115 km/h em via com máxima de 60 km/h não tem direito à composição civil e à transação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O excesso é de 55 km/h. O art. 291, § 1º, III, do CTB afasta os benefícios dos arts. 74, 76 e 88 da Lei 9.099/1995 quando a velocidade passa da máxima em 50 km/h. Nesse caso, há inquérito policial (§ 2º).",
+  "pegadinha": "Fazer a conta em porcentagem, e não em km/h.",
+  "conhecimento": "Exceções aos benefícios da Lei 9.099/1995 (art. 291, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-05-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Omissão de socorro",
+  "subassunto": "Socorro por terceiros",
+  "dificuldade": 5,
+  "raciocinio": "Outra pessoa ajudou? O condutor que se omitiu ainda responde.",
+  "enunciado": "O condutor envolvido no sinistro que podia socorrer a vítima e não o fez fica livre do crime de omissão de socorro se outras pessoas a tiverem socorrido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 304, parágrafo único, do CTB manda punir o condutor ainda que a omissão seja suprida por terceiros, que a morte seja instantânea ou que os ferimentos sejam leves. O dever é dele.",
+  "pegadinha": "Achar que a ajuda dos outros apaga a omissão.",
+  "conhecimento": "Omissão de socorro no trânsito (art. 304, parágrafo único, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-05-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Omissão de socorro",
+  "subassunto": "Sujeito do crime",
+  "dificuldade": 5,
+  "raciocinio": "Sem culpa e não socorreu: art. 304. Com culpa: aumento de pena.",
+  "enunciado": "O crime de omissão de socorro do CTB pode ser praticado pelo condutor envolvido no sinistro que não teve culpa por ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 304 do CTB pune o condutor que deixa de prestar socorro ou de pedir auxílio, sem exigir culpa no sinistro. Se ele for culpado pela morte ou lesão, a omissão vira causa de aumento da pena.",
+  "pegadinha": "Pensar que só quem causou o sinistro tem o dever de socorrer.",
+  "conhecimento": "Quem pratica o crime do art. 304 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-06-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Omissão de socorro",
+  "subassunto": "Omissão e homicídio culposo",
+  "dificuldade": 5,
+  "raciocinio": "Culpado pela morte que se omite = pena aumentada, um crime só.",
+  "enunciado": "O condutor que mata um pedestre por culpa e deixa de socorrê-lo, podendo fazê-lo sem risco, responde por homicídio culposo e também pelo crime autônomo de omissão de socorro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A omissão já é causa de aumento do homicídio culposo (art. 302, § 1º, III, do CTB). Punir de novo pelo art. 304 seria punir duas vezes o mesmo fato. O art. 304 só vale se a conduta não for parte de crime mais grave.",
+  "pegadinha": "Somar dois crimes quando a lei manda aumentar a pena de um.",
+  "conhecimento": "Relação entre os arts. 302, § 1º, III, e 304 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-07-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante",
+  "subassunto": "Meios de prova",
+  "dificuldade": 5,
+  "raciocinio": "Sem sopro, ainda há sinais, vídeo e testemunhas.",
+  "enunciado": "A recusa do condutor ao etilômetro não impede a prova do crime de embriaguez ao volante, que pode ser feita por vídeo e por testemunhas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 306, § 2º, do CTB aceita teste, exame clínico, perícia, vídeo, prova testemunhal e outros meios admitidos em direito. O condutor tem direito à contraprova.",
+  "pegadinha": "Achar que, sem o número do aparelho, não há prova.",
+  "conhecimento": "Meios de prova do crime do art. 306 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-07-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante",
+  "subassunto": "Consumação",
+  "dificuldade": 5,
+  "raciocinio": "Art. 306 não exige perigo concreto. Art. 309 exige.",
+  "enunciado": "O crime de conduzir veículo com capacidade psicomotora alterada pelo álcool só se consuma se o condutor expuser alguém a perigo concreto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 306 do CTB não pede perigo concreto. Basta conduzir com a capacidade alterada pelo álcool. É o contrário do art. 309 (dirigir sem habilitação), que exige gerar perigo de dano.",
+  "pegadinha": "Levar para a embriaguez a exigência do art. 309.",
+  "conhecimento": "Crime de perigo abstrato no art. 306 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-08-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Penas nos crimes de trânsito",
+  "subassunto": "Entrega da habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Juiz mandou entregar: 48 horas ou art. 307.",
+  "enunciado": "O condenado que, intimado após o trânsito em julgado, não entrega a habilitação à autoridade judiciária em 48 horas comete crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 293, § 1º, do CTB dá 48 horas para a entrega. O art. 307, parágrafo único, aplica a quem descumpre as mesmas penas de quem viola a suspensão.",
+  "pegadinha": "Achar que o atraso gera só nova intimação ou multa.",
+  "conhecimento": "Crime por não entregar a habilitação no prazo (arts. 293, § 1º, e 307 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-08-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Penas nos crimes de trânsito",
+  "subassunto": "Suspensão judicial da habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Preso não dirige; por isso a suspensão só começa depois.",
+  "enunciado": "A suspensão da habilitação aplicada pelo juiz nos crimes de trânsito dura de dois meses a cinco anos e corre durante o tempo em que o condenado estiver preso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A duração está certa (art. 293 do CTB). Mas o § 2º diz que a penalidade não se inicia enquanto o condenado estiver recolhido a estabelecimento prisional. Se corresse na prisão, a suspensão não teria efeito prático.",
+  "pegadinha": "Acertar a duração e errar o momento em que ela começa.",
+  "conhecimento": "Duração e início da suspensão judicial (art. 293 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-09-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Corrida não autorizada",
+  "subassunto": "Resultado morte",
+  "dificuldade": 5,
+  "raciocinio": "Racha + lesão grave: 3 a 6. Racha + morte: 5 a 10.",
+  "enunciado": "Se do racha resulta morte, sem que o agente a tenha querido nem assumido o risco de causá-la, a pena é de reclusão de três a seis anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A reclusão de 3 a 6 anos é para a lesão corporal grave (art. 308, § 1º, do CTB). Para a morte, a pena é de reclusão de 5 a 10 anos (§ 2º).",
+  "pegadinha": "Trocar a pena da lesão grave pela da morte.",
+  "conhecimento": "Penas do racha com resultado (art. 308, §§ 1º e 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-10-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Direção sem habilitação",
+  "subassunto": "Infração e crime",
+  "dificuldade": 5,
+  "raciocinio": "Sem perigo, só infração. Com perigo, infração e crime.",
+  "enunciado": "O condutor não habilitado que dirige em velocidade compatível, sem gerar perigo de dano, comete infração de trânsito, mas não o crime de direção sem habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 309 do CTB exige gerar perigo de dano. A infração do art. 162, I, não exige: basta dirigir sem habilitação.",
+  "pegadinha": "Achar que dirigir sem habilitação é sempre crime.",
+  "conhecimento": "Diferença entre o art. 162, I, e o art. 309 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-11-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Entrega da direção",
+  "subassunto": "Súmula 575 do STJ",
+  "dificuldade": 5,
+  "raciocinio": "Quem dirige sem habilitação: precisa de perigo. Quem entrega: não precisa.",
+  "enunciado": "Para haver o crime de entregar a direção de veículo a pessoa não habilitada, é preciso que o condutor tenha gerado perigo de dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 575 do STJ diz que o crime do art. 310 do CTB existe independentemente de lesão ou de perigo concreto na condução. O perigo de dano é exigência do art. 309, para quem dirige.",
+  "pegadinha": "Aplicar a quem entrega a exigência que é de quem dirige.",
+  "conhecimento": "Crime do art. 310 do CTB e Súmula 575 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-12-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Penas nos crimes de trânsito",
+  "subassunto": "Multa reparatória",
+  "dificuldade": 5,
+  "raciocinio": "Multa reparatória = adiantamento do prejuízo à vítima.",
+  "enunciado": "O valor pago a título de multa reparatória é descontado da indenização civil devida à vítima do crime de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 297, § 3º, do CTB manda descontar esse valor na indenização civil. A multa reparatória já paga parte do prejuízo da vítima, e ninguém recebe duas vezes pelo mesmo dano.",
+  "pegadinha": "Pensar que a multa é uma punição extra, somada à indenização.",
+  "conhecimento": "Multa reparatória (art. 297 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-12-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Penas nos crimes de trânsito",
+  "subassunto": "Multa reparatória",
+  "dificuldade": 5,
+  "raciocinio": "Multa reparatória: só prejuízo material e provado.",
+  "enunciado": "A multa reparatória pode ser aplicada para compensar o dano moral sofrido pela vítima do crime de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 297 do CTB só admite a multa reparatória quando há prejuízo material resultante do crime. O valor não pode passar do prejuízo demonstrado no processo (§ 1º). O dano moral se discute na ação civil.",
+  "pegadinha": "Trocar prejuízo material por dano moral.",
+  "conhecimento": "Cabimento da multa reparatória (art. 297 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-13-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Fraude processual no trânsito",
+  "subassunto": "Momento da conduta",
+  "dificuldade": 5,
+  "raciocinio": "Mexeu para enganar? Já é crime, com ou sem inquérito.",
+  "enunciado": "O condutor que, em sinistro com vítima, muda o veículo de posição para enganar o perito comete crime, mesmo que o inquérito ainda não tenha sido instaurado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 312, parágrafo único, do CTB aplica o crime ainda que não tenham começado o procedimento, o inquérito ou o processo. É justamente nos primeiros minutos que a cena costuma ser alterada.",
+  "pegadinha": "Exigir inquérito aberto para haver o crime.",
+  "conhecimento": "Inovação artificiosa no local do sinistro (art. 312 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-13-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Fraude processual no trânsito",
+  "subassunto": "Intenção de enganar",
+  "dificuldade": 5,
+  "raciocinio": "Sem intenção de enganar, não há esse crime.",
+  "enunciado": "Comete o crime de inovação artificiosa o condutor que, depois de um sinistro com vítima, move o veículo só para retirá-lo do meio da pista e evitar nova colisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 312 do CTB exige o fim de induzir a erro o agente policial, o perito ou o juiz. Quem move o carro para evitar outro sinistro não quer enganar ninguém.",
+  "pegadinha": "Olhar só para o ato de mover o veículo e esquecer a intenção.",
+  "conhecimento": "Finalidade exigida no art. 312 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-14-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes: disposições gerais",
+  "subassunto": "Aplicação da Lei 9.099/1995",
+  "dificuldade": 5,
+  "raciocinio": "Crime usa km/h. Infração usa porcentagem.",
+  "enunciado": "Não se aplica a transação penal à lesão corporal culposa cometida por condutor que transitava em velocidade superior à máxima da via em mais de 50%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 291, § 1º, III, do CTB usa km/h, e não porcentagem: a exceção é para velocidade superior à máxima em 50 km/h. Em via de 40 km/h, por exemplo, andar a 70 km/h passa de 50%, mas o excesso é só de 30 km/h.",
+  "pegadinha": "Trocar 50 km/h por 50%. A porcentagem é da infração do art. 218.",
+  "conhecimento": "Exceção de velocidade do art. 291, § 1º, III, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-15-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante",
+  "subassunto": "Concentração de álcool",
+  "dificuldade": 5,
+  "raciocinio": "Sangue: 6 decigramas. Ar: 0,3 miligrama.",
+  "enunciado": "Constata-se a embriaguez ao volante, entre outros meios, por concentração igual ou superior a 0,6 miligrama de álcool por litro de ar alveolar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No ar alveolar, o limite é de 0,3 miligrama por litro. O número 6 é do sangue: 6 decigramas por litro (art. 306, § 1º, I, do CTB).",
+  "pegadinha": "Misturar o número do sangue com a medida do ar.",
+  "conhecimento": "Concentrações do art. 306, § 1º, I, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-15-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante",
+  "subassunto": "Concentração de álcool",
+  "dificuldade": 5,
+  "raciocinio": "Número ou sinais: um dos dois basta.",
+  "enunciado": "O exame que aponta 5 decigramas de álcool por litro de sangue não alcança a concentração do crime do art. 306 do CTB, mas pode haver crime se houver sinais de alteração da capacidade psicomotora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A concentração do crime é de 6 decigramas por litro de sangue ou mais. Só que o art. 306, § 1º, II, do CTB traz um segundo caminho: os sinais de alteração, definidos pelo Contran.",
+  "pegadinha": "Achar que, abaixo do número, nunca há crime.",
+  "conhecimento": "As duas formas de constatar o crime (art. 306, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-10-16-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes: disposições gerais",
+  "subassunto": "Socorro à vítima",
+  "dificuldade": 5,
+  "raciocinio": "Nem flagrante, nem fiança.",
+  "enunciado": "Prestado pronto e integral socorro à vítima, o condutor não será preso em flagrante, mas a autoridade policial poderá arbitrar fiança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 301 do CTB afasta as duas coisas: a prisão em flagrante e a fiança. Não faz sentido cobrar fiança de quem nem pode ser preso em flagrante.",
+  "pegadinha": "Acertar a primeira metade e trocar a segunda.",
+  "conhecimento": "Dupla proteção do art. 301 do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-042-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Homicídio culposo no trânsito",
+  "subassunto": "Influência de álcool",
+  "dificuldade": 5,
+  "raciocinio": "Álcool + morte = reclusão de 5 a 8 anos.",
+  "enunciado": "O condutor que, sob a influência de álcool, mata uma pessoa por culpa responde por homicídio culposo com pena de detenção de dois a quatro anos, aumentada de um terço à metade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A embriaguez não é causa de aumento do § 1º. Ela leva a uma pena própria e mais alta: reclusão de 5 a 8 anos (art. 302, § 3º, do CTB).",
+  "pegadinha": "Tratar a embriaguez como um dos aumentos de 1/3 à metade.",
+  "conhecimento": "Homicídio culposo sob influência de álcool (art. 302, § 3º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-042-2",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Homicídio culposo no trânsito",
+  "subassunto": "Substituição da pena",
+  "dificuldade": 5,
+  "raciocinio": "Culposo em geral: pode trocar a pena. Com álcool no trânsito: não pode por essa regra.",
+  "enunciado": "No homicídio culposo na direção de veículo sob a influência de álcool, o CTB afasta a regra que permite substituir a prisão por pena restritiva de direitos em qualquer crime culposo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 312-B do CTB diz que o art. 44, I, do Código Penal não se aplica ao art. 302, § 3º, nem ao art. 303, § 2º. A intenção foi endurecer a punição de quem mata ou fere gravemente depois de beber.",
+  "pegadinha": "Lembrar que crime culposo admite a substituição e esquecer a exceção do CTB.",
+  "conhecimento": "Vedação do art. 312-B do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-043-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante",
+  "subassunto": "Meios de prova",
+  "dificuldade": 5,
+  "raciocinio": "Vários meios de prova + direito à contraprova.",
+  "enunciado": "A alteração da capacidade psicomotora pode ser provada por exame clínico, garantido ao condutor o direito à contraprova.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 306, § 2º, do CTB lista o exame clínico entre os meios de prova e assegura a contraprova. Com ela, o condutor pode contestar o resultado.",
+  "pegadinha": "Achar que só valem provas com número, como etilômetro e sangue.",
+  "conhecimento": "Provas e contraprova no art. 306, § 2º, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q40-1",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Lesão corporal culposa no trânsito",
+  "subassunto": "Causas de aumento",
+  "dificuldade": 5,
+  "raciocinio": "Faixa ou calçada = aumento de 1/3 à metade.",
+  "enunciado": "O condutor que fere um pedestre por culpa na faixa de pedestres tem a pena aumentada, ainda que socorra a vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 303, § 1º, do CTB usa as mesmas causas de aumento do homicídio culposo, e uma delas é praticar o crime na faixa de pedestres ou na calçada (art. 302, § 1º, II). Socorrer evita outro aumento, o da omissão, mas não apaga este.",
+  "pegadinha": "Achar que o socorro anula o aumento pelo local.",
+  "conhecimento": "Causas de aumento da lesão culposa (art. 303, § 1º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-01-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Etilômetro",
+  "dificuldade": 5,
+  "raciocinio": "Até 0,04, nada. De 0,05 a 0,33, infração. De 0,34 em diante, crime também.",
+  "enunciado": "O condutor sem sinais de alteração que sopra o etilômetro e registra medição de 0,20 mg/L comete infração de trânsito, mas não o crime de embriaguez ao volante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran 1.031/2026, medições a partir de 0,05 mg/L já caracterizam a infração. O crime, pelo etilômetro, começa em 0,34 mg/L medidos, que viram 0,30 depois do desconto do erro do aparelho.",
+  "pegadinha": "Achar que todo etilômetro positivo é crime.",
+  "conhecimento": "Faixas do etilômetro (arts. 8º e 9º da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-01-2",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Etilômetro",
+  "dificuldade": 5,
+  "raciocinio": "Desconte 0,032 e corte na segunda casa, sem arredondar.",
+  "enunciado": "A medição de 0,33 mg/L no etilômetro caracteriza o crime de embriaguez ao volante, pois é superior aos 0,30 mg/L previstos no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O que vale é o valor considerado, depois do desconto do erro máximo do aparelho. De 0,33 tiram-se 0,032, e sobra 0,298, que vira 0,29. Fica abaixo de 0,30: pelo etilômetro, há só infração.",
+  "pegadinha": "Comparar a medição bruta com o limite da lei.",
+  "conhecimento": "Valor considerado no etilômetro (Anexo I da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-02-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Recusa ao teste",
+  "dificuldade": 5,
+  "raciocinio": "Recusa sem dois sinais: 165-A. Recusa com dois sinais: 165.",
+  "enunciado": "Se o condutor recusa o etilômetro e apresenta dois sinais de alteração da capacidade psicomotora, a autuação deve ser feita só pela recusa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com pelo menos dois sinais, a Resolução Contran 1.031/2026 (art. 8º, § 2º) manda aplicar o art. 165 do CTB, e o caso ainda pode seguir como crime. O art. 165-A fica para a recusa sem esses dois sinais (§ 1º).",
+  "pegadinha": "Aplicar o art. 165-A a toda recusa.",
+  "conhecimento": "Enquadramento da recusa ao teste (art. 8º da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-03-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Recusa ao teste",
+  "dificuldade": 5,
+  "raciocinio": "Quem escolhe o teste é o agente.",
+  "enunciado": "Não há recusa quando o condutor nega o etilômetro oferecido pelo agente, mas se dispõe a fazer exame de sangue.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran 1.031/2026 (art. 8º, § 3º) deixa a escolha do procedimento com a fiscalização. Negar o teste oferecido de forma regular já é recusa, mesmo com a oferta de outro exame. Até o exame de sangue ficar pronto, o álcool pode cair.",
+  "pegadinha": "Achar que oferecer outro exame, até mais preciso, afasta a recusa.",
+  "conhecimento": "Escolha do meio de verificação (art. 8º, § 3º, da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-04-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Teste passivo",
+  "dificuldade": 5,
+  "raciocinio": "Teste passivo aponta; não prova.",
+  "enunciado": "O resultado positivo no teste passivo de álcool não autoriza, sozinho, a autuação do condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º da Resolução Contran 1.031/2026 trata o pré-teste como triagem: ele só indica que vale a pena fazer o teste de verdade. Para autuar, é preciso o etilômetro ou os sinais de alteração.",
+  "pegadinha": "Tratar o pré-teste como se fosse o próprio etilômetro.",
+  "conhecimento": "Pré-teste ou teste passivo (art. 4º da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-04-2",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Teste passivo",
+  "dificuldade": 5,
+  "raciocinio": "Pode pular o pré-teste.",
+  "enunciado": "Antes de aplicar o etilômetro, o agente deve fazer o teste passivo de álcool, para confirmar a suspeita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O pré-teste é opcional (art. 4º da Resolução Contran 1.031/2026). O agente pode ir direto ao etilômetro, e não precisa ter visto nenhum sinal antes: qualquer condutor pode ser fiscalizado.",
+  "pegadinha": "Transformar uma etapa opcional em obrigatória.",
+  "conhecimento": "Caráter opcional do pré-teste (Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-05-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Sinais de alteração",
+  "dificuldade": 5,
+  "raciocinio": "Um sinal não basta. São pelo menos dois.",
+  "enunciado": "O odor de álcool no hálito, registrado em vídeo pelo agente, é suficiente para caracterizar a infração de dirigir sob a influência de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º da Resolução Contran 1.031/2026 exige pelo menos dois sinais, que juntos comprovem a situação do condutor. O vídeo ajuda na prova, mas não transforma um sinal em dois.",
+  "pegadinha": "Achar que o vídeo compensa a falta do segundo sinal.",
+  "conhecimento": "Número mínimo de sinais (art. 7º da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-05-2",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Sinais de alteração",
+  "dificuldade": 5,
+  "raciocinio": "Viu dois sinais? Escreva no auto ou no termo.",
+  "enunciado": "O agente que autua o condutor com base em sinais de alteração da capacidade psicomotora deve descrevê-los no auto de infração ou em termo específico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que manda o art. 7º da Resolução Contran 1.031/2026. Sem a descrição, o condutor não saberia do que se defender, e a autoridade não teria como avaliar a prova.",
+  "pegadinha": "Achar que a palavra do agente dispensa o registro.",
+  "conhecimento": "Registro dos sinais (art. 7º da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-06-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Outras substâncias",
+  "dificuldade": 5,
+  "raciocinio": "Etilômetro zero = sem álcool. Pode haver outra substância.",
+  "enunciado": "O resultado zero no etilômetro impede a autuação do condutor que apresenta fala alterada e dificuldade de equilíbrio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O etilômetro só detecta álcool. O condutor pode estar sob efeito de outra substância, e a Resolução Contran 1.031/2026 permite comprovar isso por aparelho próprio ou por sinais. Aqui já há dois sinais.",
+  "pegadinha": "Achar que o zero no etilômetro prova que o condutor está bem.",
+  "conhecimento": "Meios de verificação de outras substâncias (art. 3º da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-07-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Reteste",
+  "dificuldade": 5,
+  "raciocinio": "Reteste é por problema no teste, não por discordância.",
+  "enunciado": "O condutor que discorda do resultado do etilômetro tem direito a um segundo teste no aparelho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 5º, § 2º, da Resolução Contran 1.031/2026, o reteste só é necessário quando o resultado válido ficou prejudicado por motivo técnico ou operacional. A simples discordância não obriga o agente a repetir.",
+  "pegadinha": "Confundir o reteste com o direito de defesa e de contraprova.",
+  "conhecimento": "Cabimento do reteste (art. 5º, § 2º, da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-08-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Destino do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Recebeu o veículo? Responde por ele.",
+  "enunciado": "Quem recebe o veículo do condutor embriagado e o devolve a ele, ainda sem condições de dirigir, pode responder pela infração e pelo crime de entrega da direção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran 1.031/2026 (art. 11, § 3º) liga essa devolução ao art. 166 do CTB, que é a infração, e ao art. 310, que é o crime. Por isso quem recebe o veículo é avisado dessa responsabilidade.",
+  "pegadinha": "Achar que a responsabilidade de quem recebe acaba ao sair do local.",
+  "conhecimento": "Responsabilidade de quem recebe o veículo (art. 11 da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-08-2",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Destino do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Primeira vez: chama outro condutor. Repetiu: depósito.",
+  "enunciado": "Flagrado de novo ao volante logo após a autuação por álcool, o condutor pode evitar a ida do veículo ao depósito se apresentar outro condutor habilitado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso, o art. 11, § 4º, da Resolução Contran 1.031/2026 manda recolher o veículo ao depósito, sem a possibilidade de chamar outro condutor. A primeira chance já foi dada e foi desrespeitada.",
+  "pegadinha": "Repetir a regra da primeira abordagem na segunda.",
+  "conhecimento": "Repetição da infração com o mesmo veículo (art. 11, § 4º, da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-09-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Documento de habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Pela resolução: não recolhe na hora.",
+  "enunciado": "Segundo a regulamentação do Contran, o agente que autua o condutor por dirigir sob a influência de álcool não recolhe o documento de habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 da Resolução Contran 1.031/2026 diz que o agente não promove o recolhimento. A suspensão do direito de dirigir vem depois, em processo próprio, com direito de defesa.",
+  "pegadinha": "Responder pelo texto do art. 165 do CTB quando o item pede a norma do Contran.",
+  "conhecimento": "Documento de habilitação na fiscalização de álcool (art. 12 da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-10-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Auto de infração",
+  "dificuldade": 5,
+  "raciocinio": "No auto: aparelho, número do teste, medição e valor considerado.",
+  "enunciado": "No auto de infração baseado em etilômetro, basta registrar a medição realizada, pois o valor considerado é calculado depois pela autoridade de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da Resolução Contran 1.031/2026 exige os dois valores no auto: a medição realizada e o valor considerado. Pede também a identificação do aparelho e o número do teste.",
+  "pegadinha": "Deixar para depois um dado que precisa estar no auto.",
+  "conhecimento": "Dados do auto com etilômetro (art. 10 da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-10-2",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Auto de infração",
+  "dificuldade": 5,
+  "raciocinio": "O limite é sempre zero; não precisa escrever.",
+  "enunciado": "O auto de infração por álcool lavrado com base em etilômetro pode deixar de informar o limite regulamentado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para a infração, o limite é sempre 0,00, pois qualquer concentração de álcool é proibida. Como não varia, a Resolução Contran 1.031/2026 dispensa essa informação no auto.",
+  "pegadinha": "Comparar com o auto de velocidade, em que o limite da via muda e precisa aparecer.",
+  "conhecimento": "Limite regulamentado para álcool (art. 10 da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-11-11-1",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Fiscalização de álcool",
+  "subassunto": "Sinistro com morte",
+  "dificuldade": 5,
+  "raciocinio": "Houve morte? O exame é obrigatório.",
+  "enunciado": "Em sinistro de trânsito com óbito, o exame para detectar álcool ou outra substância depende da autorização da família da pessoa morta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 da Resolução Contran 1.031/2026 torna obrigatório o exame de sangue ou outro exame de laboratório nesses casos. Os dados servem à perícia e ajudam a planejar a segurança no trânsito, respeitada a proteção de dados.",
+  "pegadinha": "Supor que a proteção de dados impede o exame.",
+  "conhecimento": "Exame obrigatório em sinistro com óbito (art. 13 da Resolução Contran 1.031/2026).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-01-1",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário de licenciamento",
+  "subassunto": "Veículo fora da UF de registro",
+  "dificuldade": 5,
+  "raciocinio": "Fora da UF: tabela do Contran. Dentro: calendário local.",
+  "enunciado": "Veículo com placa de final 7, abordado em outubro fora da UF de registro, não pode ser autuado por falta do licenciamento do ano, ainda que o calendário da UF de registro já tenha vencido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Fora da UF de registro, a fiscalização usa a tabela da Resolução Contran 110/2000 (art. 2º). Nela, os finais 6, 7 e 8 vão até novembro. Assim, o agente não precisa conhecer o calendário de cada estado.",
+  "pegadinha": "Aplicar o calendário local do veículo em qualquer lugar.",
+  "conhecimento": "Prazos para autuar fora da UF de registro (art. 2º da Resolução Contran 110/2000).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-02-1",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário de licenciamento",
+  "subassunto": "Limites do calendário local",
+  "dificuldade": 5,
+  "raciocinio": "Antes do limite, pode. Depois, não.",
+  "enunciado": "O Detran pode fixar o prazo de licenciamento dos veículos de placa final 9 até janeiro do ano seguinte, desde que avise os proprietários com antecedência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tabela da Resolução Contran 110/2000 traz um limite máximo. Para os finais 9 e 0, esse limite é dezembro. O Detran pode antecipar o prazo, mas nunca passar dele.",
+  "pegadinha": "Achar que o aviso prévio permite estender o prazo.",
+  "conhecimento": "Limite do calendário estadual (art. 1º da Resolução Contran 110/2000).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-02-2",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário de licenciamento",
+  "subassunto": "Limites do calendário local",
+  "dificuldade": 5,
+  "raciocinio": "A tabela é o teto, não a data obrigatória.",
+  "enunciado": "É válido o calendário estadual que exige até abril o licenciamento dos veículos de placa final 1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O limite dos finais 1 e 2 é setembro (Resolução Contran 110/2000). Abril vem antes, então o Estado respeitou a tabela. A norma só proíbe prazo posterior.",
+  "pegadinha": "Achar que o Estado tem de copiar o mês da tabela.",
+  "conhecimento": "Prazo estadual anterior ao limite da tabela (Resolução Contran 110/2000).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-03-1",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário de licenciamento",
+  "subassunto": "Tabela por final de placa",
+  "dificuldade": 5,
+  "raciocinio": "1-2 setembro; 3-4-5 outubro; 6-7-8 novembro; 9-0 dezembro.",
+  "enunciado": "Pela tabela do Contran, os veículos de placa final 0 devem renovar o licenciamento no primeiro grupo, até setembro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O final 0 fica com o final 9, no último grupo, até dezembro. O primeiro grupo é o dos finais 1 e 2, até setembro.",
+  "pegadinha": "Pensar que o zero vem antes do um na ordem da tabela.",
+  "conhecimento": "Tabela da Resolução Contran 110/2000.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-03-2",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário de licenciamento",
+  "subassunto": "Tabela por final de placa",
+  "dificuldade": 5,
+  "raciocinio": "O 5 fecha outubro; o 6 abre novembro.",
+  "enunciado": "Na tabela do Contran, os veículos de placa final 5 e os de placa final 6 têm limites de licenciamento em meses diferentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O final 5 está no grupo 3, 4 e 5, até outubro. O final 6 abre o grupo seguinte, 6, 7 e 8, até novembro.",
+  "pegadinha": "Juntar finais vizinhos no mesmo grupo.",
+  "conhecimento": "Tabela da Resolução Contran 110/2000.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-04-1",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário de licenciamento",
+  "subassunto": "Veículo na UF de registro",
+  "dificuldade": 5,
+  "raciocinio": "Em casa, vale a regra da casa.",
+  "enunciado": "Veículo de placa final 1, com calendário local vencido em maio, não pode ser autuado em junho na própria UF de registro, pois o limite nacional é setembro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dentro da UF de registro vale o calendário que ela fixou. Se venceu em maio, em junho o veículo já está sem licenciamento. A tabela nacional só é usada na fiscalização fora dessa UF.",
+  "pegadinha": "Usar a tabela nacional dentro da própria UF.",
+  "conhecimento": "Prazo aplicável na UF de registro (Resolução Contran 110/2000).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-05-1",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Licenciamento",
+  "subassunto": "Quitação de débitos",
+  "dificuldade": 5,
+  "raciocinio": "A multa segue o veículo: sem pagar, não licencia.",
+  "enunciado": "O proprietário pode licenciar o veículo sem pagar a multa vinculada a ele se provar que a infração foi cometida por outra pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 131, § 2º, do CTB só considera licenciado o veículo com tributos, encargos e multas quitados, seja quem for o responsável pela infração. O dono pode cobrar depois de quem dirigia.",
+  "pegadinha": "Achar que indicar o condutor libera o licenciamento.",
+  "conhecimento": "Quitação de débitos para licenciar (art. 131, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-05-2",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Licenciamento",
+  "subassunto": "Quitação de débitos",
+  "dificuldade": 5,
+  "raciocinio": "Tributos, encargos, multas de trânsito e multas ambientais.",
+  "enunciado": "A existência de multa ambiental vinculada ao veículo e ainda não paga impede que ele seja considerado licenciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 131, § 2º, do CTB exige a quitação dos débitos de tributos, encargos e multas de trânsito e ambientais vinculados ao veículo.",
+  "pegadinha": "Achar que só as multas de trânsito contam.",
+  "conhecimento": "Débitos que impedem o licenciamento (art. 131, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-12-06-1",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Licenciamento",
+  "subassunto": "Mudança de domicílio",
+  "dificuldade": 5,
+  "raciocinio": "Mudou de estado: o licenciamento vale até o fim do ano.",
+  "enunciado": "O proprietário que muda de domicílio para outro estado em março, com o licenciamento do ano em dia, não precisa refazê-lo no mesmo exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 130, § 2º, do CTB mantém válido, durante o exercício, o licenciamento de origem. Mas isso não dispensa outra obrigação: atualizar o registro do veículo no novo endereço.",
+  "pegadinha": "Confundir o licenciamento, que continua válido, com o registro, que precisa ser atualizado.",
+  "conhecimento": "Validade do licenciamento de origem (art. 130, § 2º, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-01-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Veículo registrado em outro país",
+  "dificuldade": 5,
+  "raciocinio": "Circula aqui, segue a regra daqui, salvo acordo.",
+  "enunciado": "O veículo registrado em outro país fica dispensado dos equipamentos obrigatórios fixados pelo Contran enquanto circular temporariamente em território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º da Resolução Contran 993/2023 manda esse veículo atender à norma. A exceção é a dispensa prevista em convenção ou acordo internacional ratificado. O fato de ser estrangeiro, sozinho, não dispensa nada.",
+  "pegadinha": "Transformar a exceção dos acordos em regra geral.",
+  "conhecimento": "Equipamentos do veículo registrado em outro país (art. 6º da Resolução Contran 993/2023).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-02-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Alcance da norma",
+  "dificuldade": 5,
+  "raciocinio": "Vai para fora? Segue as regras de lá.",
+  "enunciado": "O veículo destinado à exportação não precisa atender à resolução do Contran sobre equipamentos obrigatórios da frota em circulação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º da Resolução Contran 993/2023 afasta a norma para veículos destinados à exportação. Eles vão circular em outro país, que tem as próprias exigências.",
+  "pegadinha": "Achar que todo veículo fabricado no país segue a norma.",
+  "conhecimento": "Veículos fora do alcance da Resolução Contran 993/2023 (art. 7º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-03-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Infração",
+  "dificuldade": 5,
+  "raciocinio": "Faltou ou não funciona: dá no mesmo.",
+  "enunciado": "O caminhão que tem velocímetro instalado, mas sem funcionar, está sujeito à mesma infração do caminhão que não tem esse equipamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 230, IX, do CTB pune quem conduz sem equipamento obrigatório ou com ele ineficiente ou inoperante. É infração grave, com multa e retenção para regularização. Equipamento que não funciona não protege ninguém.",
+  "pegadinha": "Achar que ter o equipamento, mesmo quebrado, já cumpre a lei.",
+  "conhecimento": "Equipamento obrigatório ausente ou inoperante (art. 230, IX, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-03-2",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Infração",
+  "dificuldade": 5,
+  "raciocinio": "Falta equipamento? Retém para arrumar.",
+  "enunciado": "Conduzir veículo sem equipamento obrigatório é infração grave, com remoção do veículo ao depósito como medida administrativa prevista para essa infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A natureza está certa, mas a medida do art. 230, IX, do CTB é a retenção do veículo para regularização. O condutor pode corrigir o problema e seguir viagem.",
+  "pegadinha": "Trocar retenção por remoção.",
+  "conhecimento": "Medida administrativa do art. 230, IX, do CTB.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-04-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Estepe, macaco e chave de roda",
+  "dificuldade": 5,
+  "raciocinio": "Pneu que roda vazio não precisa de estepe.",
+  "enunciado": "O automóvel com pneus capazes de rodar sem ar deve portar roda sobressalente, pois a dispensa desse item só alcança veículos de empresas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran 993/2023 dispensa roda sobressalente, macaco e chave de roda do veículo com pneus que rodam sem ar, sem exigir que seja de empresa. A condição de ser de empresa com equipe própria vale para outros casos, como ônibus urbano e caminhão de lixo.",
+  "pegadinha": "Levar a condição dos ônibus e caminhões para os pneus especiais.",
+  "conhecimento": "Dispensa de estepe, macaco e chave de roda (Anexo I da Resolução Contran 993/2023).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-05-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Bicicletas",
+  "dificuldade": 5,
+  "raciocinio": "Bicicleta: espelho só do lado esquerdo.",
+  "enunciado": "Entre os equipamentos obrigatórios da bicicleta estão a campainha, a sinalização noturna e os espelhos retrovisores nos dois lados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 105, VI, do CTB exige o espelho retrovisor só do lado esquerdo, que é o lado por onde os veículos ultrapassam. A campainha e a sinalização noturna dianteira, traseira, lateral e nos pedais estão certas.",
+  "pegadinha": "Estender à bicicleta os dois espelhos da motocicleta.",
+  "conhecimento": "Equipamentos da bicicleta (art. 105, VI, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-05-2",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Bicicletas",
+  "dificuldade": 5,
+  "raciocinio": "Frente, trás, lados e pedais.",
+  "enunciado": "A sinalização noturna exigida da bicicleta deve estar também nos pedais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 105, VI, do CTB pede sinalização noturna dianteira, traseira, lateral e nos pedais. O movimento dos pedais ajuda o motorista a perceber que à frente há um ciclista.",
+  "pegadinha": "Lembrar só da frente e de trás.",
+  "conhecimento": "Sinalização noturna da bicicleta (art. 105, VI, do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-06-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Ciclomotor e motocicleta",
+  "dificuldade": 5,
+  "raciocinio": "Moto = lista do ciclomotor + freio, setas e luz da placa.",
+  "enunciado": "Pela lista de equipamentos obrigatórios do Contran, a lanterna de freio é exigida da motocicleta, mas não do ciclomotor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista do ciclomotor, no Anexo I da Resolução Contran 993/2023, é mais curta. Ela não traz lanterna de freio, indicadores de direção nem iluminação da placa traseira, itens exigidos da motocicleta.",
+  "pegadinha": "Supor que os dois veículos têm a mesma lista.",
+  "conhecimento": "Equipamentos do ciclomotor e da motocicleta (Resolução Contran 993/2023).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-13-06-2",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Ciclomotor e motocicleta",
+  "dificuldade": 5,
+  "raciocinio": "Ciclomotor tem velocímetro; não tem luz de freio obrigatória.",
+  "enunciado": "O ciclomotor é dispensado do velocímetro, por desenvolver baixa velocidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O velocímetro está na lista do ciclomotor (Anexo I da Resolução Contran 993/2023), ao lado de espelhos, farol, lanterna traseira e buzina. A dispensa é de outros itens, como a lanterna de freio.",
+  "pegadinha": "Uma justificativa que parece lógica, mas não está na norma.",
+  "conhecimento": "Equipamentos do ciclomotor (Resolução Contran 993/2023).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q35-1",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios",
+  "subassunto": "Bicicleta elétrica",
+  "dificuldade": 5,
+  "raciocinio": "Bicicleta comum + controle de velocidade + pneus seguros.",
+  "enunciado": "A bicicleta elétrica deve ter indicador ou limitador eletrônico de velocidade e espelho retrovisor do lado esquerdo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º da Resolução Contran 996/2023 exige esses itens, além de campainha, sinalização noturna dianteira, traseira, lateral e nos pedais, e pneus em condições mínimas de segurança.",
+  "pegadinha": "Achar que a bicicleta elétrica só precisa do que a bicicleta comum tem.",
+  "conhecimento": "Equipamentos da bicicleta elétrica (Resolução Contran 996/2023).",
+  "origem": "inedita"
  }
 ];

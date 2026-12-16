@@ -7663,5 +7663,1085 @@ export const CE_PT: QuestaoCurso[] = [
   "pegadinha": "Colocar uma regra verdadeira no fim (“até à” facultativo) e inverter a avaliação de “foi a reuniões”, aproveitando o impulso de achar que “ir” sempre exige crase antes de palavra feminina.",
   "conhecimento": "“A” no singular diante de substantivo plural é apenas preposição e nunca recebe crase; após “até”, a crase diante de palavra feminina determinada é facultativa.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-01-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Retomada de dois termos com “este” e “aquele”",
+  "dificuldade": 5,
+  "raciocinio": "Na correlação “este... aquele”, ambos os pronomes retomam os dois termos do par coordenado: “este” pega o último e “aquele” pega o primeiro, não um terceiro termo fora do par.",
+  "enunciado": "Considerando o trecho: “Durante a abordagem no posto de fiscalização, o agente ouviu separadamente o motorista e o passageiro sobre a manobra proibida: este sustentou que a sinalização estava encoberta pela neblina, e aquele assumiu que ignorou a placa de redução de velocidade.”, julgue o item.\n\nPelas relações de coesão referencial estabelecidas no período, o pronome “este” retoma o último elemento do par coordenado (“o passageiro”), enquanto “aquele” recupera o sujeito da oração anterior (“o agente”), pois se trata do termo mais distante no enunciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O pronome “este” realmente retoma “o passageiro”, que é o termo mais próximo dentro do par “o motorista e o passageiro”. Porém, “aquele” retoma o outro integrante desse mesmo par — “o motorista” —, e não “o agente”. O agente apenas ouviu os dois envolvidos; quem assumiu ter ignorado a placa de velocidade foi o motorista.",
+  "pegadinha": "Aceitar a afirmação porque “o agente” aparece antes de todos os nomes na frase, esquecendo que “este” e “aquele” dividem apenas o par de termos contrastados.",
+  "conhecimento": "Quando “este” e “aquele” retomam um par de elementos já citados, “este” aponta para o segundo do par e “aquele”, para o primeiro do par.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-02-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Anáfora encapsuladora e catáfora",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a direção de cada demonstrativo dentro do texto: “disso” olha para trás (anáfora) e “isto” olha para frente (catáfora).",
+  "enunciado": "Considerando o trecho: “A carga circulava sem nota fiscal e sem lona de proteção; diante disso, os fiscais registraram apenas isto no auto: que o veículo permaneceria retido até a regularização completa.”, julgue o item.\n\nNo trecho, os pronomes demonstrativos “disso” e “isto” desempenham funções coesivas endofóricas opostas: o primeiro opera anaforicamente, encapsulando toda a situação descrita na oração anterior, enquanto o segundo atua cataforicamente, antecipando a informação expressa após os dois-pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois pronomes apontam para informações que estão dentro do próprio texto (referência endofórica), mas em direções contrárias. “Disso” resume e retoma o fato anterior de a carga circular sem nota fiscal e sem lona, exercendo papel anafórico. Já “isto” anuncia o que virá logo depois dos dois-pontos, exercendo papel catafórico.",
+  "pegadinha": "Desconfiar dos termos “endofóricas opostas” e “encapsulando”, achando que um pronome só pode retomar uma única palavra e não uma frase inteira.",
+  "conhecimento": "Anáfora retoma algo dito antes (uma palavra ou uma ideia inteira) e catáfora anuncia algo que vem depois; ambas são relações internas ao texto (endofóricas).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-02-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Referência exofórica (dêixis) × catáfora",
+  "dificuldade": 5,
+  "raciocinio": "Catáfora aponta para algo escrito depois no texto; palavras como “amanhã” dependem do dia da fala e apontam para fora do texto (referência exofórica).",
+  "enunciado": "Considerando o trecho: “O chefe da equipe comunicou no rádio que amanhã os bloqueios começarão mais cedo e que lá a visibilidade costuma cair ao entardecer.”, julgue o item.\n\nNo trecho, o advérbio “amanhã” constitui um elemento de coesão catafórica, uma vez que projeta a referência para um tempo posterior ao momento da enunciação, diferentemente de “lá”, que exige referência externa ao texto quando não há lugar mencionado antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “amanhã” não anuncia nenhuma informação escrita depois no texto, logo não é catáfora. Para saber que dia é “amanhã”, o leitor precisa conhecer o dia em que a frase foi falada, ou seja, um dado de fora do texto (referência externa ou exofórica). Nesse trecho, tanto “amanhã” quanto “lá” dependem da situação de fala para fazer sentido.",
+  "pegadinha": "Confundir tempo futuro na vida real (“amanhã”) com catáfora, que significa apontar para frente dentro das palavras do próprio texto.",
+  "conhecimento": "Catáfora refere-se a um trecho posterior no próprio texto; termos cujo sentido depende do dia ou do lugar de quem fala fazem referência externa (dêixis ou exófora).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-03-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Hiperônimo × hipônimo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o rótulo combina com a definição dada: sentido mais amplo é hiperônimo, nunca hipônimo.",
+  "enunciado": "Considerando o trecho: “Uma carreta bitrem tombou na alça de acesso ao viaduto durante a madrugada. O veículo bloqueou totalmente a faixa da esquerda, atrasando o escoamento do tráfego por quase três horas.”, julgue o item.\n\nPara evitar a repetição literal do termo “carreta bitrem” e manter a progressão referencial entre os períodos, o substantivo “veículo” foi empregado como um hipônimo, uma vez que apresenta extensão semântica mais ampla e engloba a classe do referente anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Toda carreta bitrem é um veículo, mas nem todo veículo é uma carreta bitrem. Por ter sentido mais amplo e englobar a categoria do termo anterior, “veículo” é um hiperônimo, e não um hipônimo. A afirmação descreve corretamente o mecanismo, mas troca o nome do conceito pelo seu oposto.",
+  "pegadinha": "A frase traz toda a explicação correta (“extensão semântica mais ampla e engloba a classe”), escondendo o erro na troca de “hiperônimo” por “hipônimo”.",
+  "conhecimento": "Hiperônimo é a palavra de sentido mais geral (veículo) e hipônimo é a palavra de sentido mais específico dentro desse grupo (carreta bitrem).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-03-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Retomada por nominalização",
+  "dificuldade": 5,
+  "raciocinio": "Observar se um substantivo no segundo período resume uma ação expressa antes por um verbo.",
+  "enunciado": "Considerando o trecho: “A carreta tombou na curva fechada da serra sob forte chuva. O tombamento interrompeu o fluxo nos dois sentidos e exigiu o desvio imediato dos motoristas.”, julgue o item.\n\nNa passagem de um período para o outro, a coesão referencial é assegurada por meio de nominalização, recurso pelo qual a ação expressa anteriormente pelo verbo “tombou” é condensada e retomada como substantivo (“O tombamento”), dispensando a repetição integral da oração precedente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nominalização acontece quando uma ação dita antes por meio de um verbo vira um substantivo para dar continuidade ao texto. No trecho, “O tombamento” resume tudo o que foi dito na frase anterior a partir do verbo “tombou”, mantendo a ligação entre os períodos sem repetir a oração inteira.",
+  "pegadinha": "Achar que só pronomes ou sinônimos fazem coesão referencial, deixando de reconhecer que transformar um verbo em substantivo também retoma a ideia anterior.",
+  "conhecimento": "A nominalização retoma uma ação verbal ou frase anterior na forma de substantivo, garantindo economia e continuidade textual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-04-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Reescrita de concessiva por coordenada adversativa",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a reescrita mantém a oposição e se o item reconhece corretamente as mudanças de sintaxe e de modo verbal.",
+  "enunciado": "Considerando o trecho: “Embora a pista estivesse escorregadia e sem iluminação, o condutor manteve a velocidade acima do permitido.”, julgue o item.\n\nA reescrita “A pista estava escorregadia e sem iluminação, mas o condutor manteve a velocidade acima do permitido” preserva a correção gramatical e a relação lógico-semântica de oposição do período original, ainda que altere a estrutura sintática de subordinação para coordenação e o modo verbal da primeira oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A frase original usa “Embora” para mostrar um obstáculo que não impediu a ação (concessão, com verbo no subjuntivo “estivesse”). Ao reescrever com “mas”, a ideia central de oposição continua a mesma, e a gramática permanece correta. A afirmação também acerta ao apontar que a estrutura mudou de subordinação para coordenação e o verbo passou do subjuntivo (“estivesse”) para o indicativo (“estava”).",
+  "pegadinha": "Marcar errado por lembrar que “embora” e “mas” têm classificações sintáticas diferentes, sem notar que o próprio enunciado já admite essa alteração estrutural.",
+  "conhecimento": "Uma oração subordinada concessiva (“embora” + subjuntivo) pode ser reescrita como coordenada adversativa (“mas” + indicativo), preservando o sentido de oposição com outra estrutura sintática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-04-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Concessão (“embora”) × causa (“como” anteposto)",
+  "dificuldade": 5,
+  "raciocinio": "Testar o valor do conectivo “como” no início do período: ele indica causa (= porque), e não obstáculo (= embora).",
+  "enunciado": "Considerando o trecho: “Embora o acostamento estivesse bloqueado por cones, o caminhoneiro insistiu em realizar a ultrapassagem pela direita.”, julgue o item.\n\nSem prejuízo para o sentido original do período, a conjunção “Embora” poderia ser substituída por “Como”, desde que o verbo “estivesse” fosse flexionado no modo indicativo (“estava”), mantendo-se a ideia de que o bloqueio representou um obstáculo vencido pelo motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A conjunção “Como”, colocada no início do período com verbo no indicativo (“Como o acostamento estava bloqueado...”), tem valor de causa, equivalente a “Porque”. Essa troca muda totalmente o sentido da frase: o bloqueio deixa de ser um obstáculo (concessão) e passa a ser o motivo que levou o caminhoneiro a ultrapassar pela direita.",
+  "pegadinha": "Acertar o ajuste verbal (“estivesse” para “estava”) para parecer uma reescrita técnica válida, enquanto troca uma relação de oposição por uma relação de causa.",
+  "conhecimento": "“Embora” introduz concessão (obstáculo), ao passo que “como” no início de período com indicativo introduz causa (motivo).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-05-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Relação causal implícita em orações justapostas",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se há coesão mesmo sem conjunção e se os dois-pontos introduzem a causa do fato anterior.",
+  "enunciado": "Considerando o trecho: “A operação de escolta foi suspensa imediatamente: a cabeceira da ponte cedeu após a enxurrada.”, julgue o item.\n\nEmbora não haja conjunção explícita ligando as duas orações, existe coesão sequencial entre elas, de modo que os dois-pontos podem ser substituídos por vírgula seguida da conjunção “porque” sem prejuízo à correção gramatical nem à relação de causa e efeito sugerida pelo contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo sem uma palavra de ligação visível, a ordem das frases e os dois-pontos já criam coesão sequencial ao mostrar que o segundo fato é o motivo do primeiro. Trocar os dois-pontos por “, porque” deixa essa relação de causa explícita (“A operação de escolta foi suspensa imediatamente, porque a cabeceira da ponte cedeu após a enxurrada”), mantendo a gramática correta e o mesmo sentido.",
+  "pegadinha": "Acreditar que só existe coesão sequencial quando há uma conjunção escrita na frase, ou achar proibido usar vírgula antes de “porque”.",
+  "conhecimento": "Orações justapostas (ligadas só por pontuação) também mantêm coesão sequencial, podendo ter sua relação causal explicitada por conectivos como “porque” ou “pois”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-05-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Inversão de causa e conclusão na justaposição",
+  "dificuldade": 5,
+  "raciocinio": "Verificar qual oração é a causa e qual é o resultado antes de aceitar um conectivo conclusivo (“portanto”).",
+  "enunciado": "Considerando o trecho: “O trecho da rodovia permaneceu interditado durante toda a manhã: um deslizamento de encosta cobriu as duas pistas.”, julgue o item.\n\nAo explicitar o nexo lógico subjacente aos dois-pontos por meio de um conectivo, preserva-se o sentido original do período ao reescrevê-lo como “O trecho da rodovia permaneceu interditado durante toda a manhã; portanto, um deslizamento de encosta cobriu as duas pistas.”",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, o deslizamento é a causa, e a interdição da rodovia é a consequência. Ao inserir “portanto”, que introduz conclusão, a lógica se inverte e a frase passa a sugerir que a pista ter ficado interditada provocou o deslizamento de encosta. Para preservar o sentido, o conectivo adequado seria um causal, como “porque” ou “já que”.",
+  "pegadinha": "Ver a pontuação perfeita com “; portanto,” e confundir relação de causa com relação de conclusão.",
+  "conhecimento": "“Portanto” introduz a consequência ou conclusão, nunca a causa do fato dito antes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-06-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência",
+  "subassunto": "Incoerência lógica em frase gramaticalmente correta",
+  "dificuldade": 5,
+  "raciocinio": "Separar correção gramatical (regras de escrita, concordância e pontuação) de coerência (sentido lógico entre as ideias).",
+  "enunciado": "Considerando o trecho: “A pista principal continuava totalmente interditada por causa do tombamento; logo, o tráfego de veículos seguia fluindo sem qualquer restrição.”, julgue o item.\n\nO período apresenta desvio de coerência interna, mas não de correção gramatical, pois a estrutura sintática e a pontuação atendem à norma-padrão, enquanto o conectivo conclusivo “logo” estabelece uma consequência logicamente incompatível com a premissa anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Do ponto de vista das regras da língua (concordância, regência e pontuação com “; logo,”), a frase não tem erro gramatical. O problema está na lógica das ideias, ou seja, na coerência: se a pista principal continuava totalmente interditada, não se pode concluir (“logo”) que o tráfego fluía sem restrição. Uma frase pode estar correta na gramática e, ainda assim, ser incoerente.",
+  "pegadinha": "Achar que o mau uso lógico do conectivo “logo” torna a frase gramaticalmente incorreta e, por isso, rejeitar a primeira parte do item.",
+  "conhecimento": "Correção gramatical e coerência textual são planos distintos: um enunciado pode seguir a norma-padrão e mesmo assim quebrar a lógica entre as ideias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-12-06-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência",
+  "subassunto": "Oposição válida × contradição textual",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir oposição (dois fatos reais que contrastam, ligados por “mas”) de contradição (fatos que se anulam).",
+  "enunciado": "Considerando o trecho: “A pista principal seguia totalmente interditada após a colisão, mas a equipe de apoio liberou o desvio pelo acostamento.”, julgue o item.\n\nAssim como ocorre quando se emprega um conectivo conclusivo entre ideias opostas, o uso da conjunção “mas” no trecho gera quebra de coerência textual, já que a liberação do tráfego pelo acostamento contradiz a afirmação inicial de que a pista principal permanecia interditada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Não há contradição no trecho, porque a pista principal ficar interditada não impede que os carros passem por um desvio no acostamento. A conjunção “mas” tem justamente a função de ligar ideias contrastantes ou uma solução encontrada diante de um problema, preservando a lógica da frase. Quebra de coerência ocorreria se o conectivo usado indicasse conclusão (“logo”) entre ideias que se opõem.",
+  "pegadinha": "Tratar toda relação de oposição como se fosse contradição lógica e igualar o efeito de “mas” ao de um conectivo conclusivo.",
+  "conhecimento": "Oposição não é contradição: conectivos adversativos e concessivos articulam contrastes de forma plenamente coerente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-050-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Desambiguação de pronome relativo por concordância e por sentido",
+  "dificuldade": 5,
+  "raciocinio": "Quando a concordância verbal não indica qual é o antecedente do pronome relativo “que”, quem decide o referente é o sentido, e não apenas a proximidade.",
+  "enunciado": "Considerando o trecho: “O condutor estacionou no posto rodoviário pouco antes da meia-noite. Apresentou a carteira de habilitação do cunhado, que estava vencida havia dois anos, e o certificado da carreta, que a transportadora emitira na véspera.”, julgue o item.\n\nNo segundo período, o primeiro pronome relativo “que” retoma “a carteira de habilitação”, o que se confirma pela concordância de gênero no predicativo “vencida”, ao passo que o segundo pronome relativo “que” retoma o termo imediatamente anterior, “a carreta”, já que a forma verbal “emitira” não oferece marca morfológica capaz de afastá-lo desse referente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O adjetivo feminino “vencida” realmente mostra que o primeiro “que” retoma “a carteira de habilitação”, e não “o cunhado”. Porém, no segundo caso, embora “emitira” concorde com seu sujeito (“a transportadora”) e não dê pista de gênero sobre o objeto, quem decide o referente é o sentido. A transportadora emite o certificado (documento), e não a carreta; logo, o segundo “que” retoma “o certificado da carreta”.",
+  "pegadinha": "Acertar a análise gramatical da primeira metade e do verbo “emitira” para induzir o candidato a escolher o substantivo mais próximo (“a carreta”) como referente.",
+  "conhecimento": "Para identificar o antecedente de um pronome relativo, usa-se a concordância de gênero e número e, quando a forma não decide, o sentido da frase — não a simples proximidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-050-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Pronomes oblíquos átonos e sujeito elíptico",
+  "dificuldade": 5,
+  "raciocinio": "Rastrear o referente de cada pronome oblíquo (inclusive masculino plural retomando gêneros diferentes) e do verbo sem sujeito escrito.",
+  "enunciado": "Considerando o trecho: “O motorista parou no posto de fiscalização à noite. Trazia a carteira de habilitação do irmão e o documento da carreta. O agente examinou-os com atenção e, em seguida, conduziu-o à sala de atendimento.”, julgue o item.\n\nNo trecho, o pronome oblíquo “-os” (em “examinou-os”) retoma conjuntamente dois termos de gêneros gramaticais distintos — “a carteira de habilitação” e “o documento da carreta” — com flexão no masculino plural, enquanto o pronome “-o” (em “conduziu-o”) recupera o referente “O motorista”, também mantido por elipse como sujeito de “Trazia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na norma-padrão, quando um pronome retoma ao mesmo tempo um substantivo feminino (“a carteira de habilitação”) e um masculino (“o documento da carreta”), usa-se o masculino plural (“-os”). Já “conduziu-o” refere-se a “O motorista”, pois é ele quem está no posto e é levado à sala de atendimento. Esse mesmo referente (“O motorista”) aparece omitido por elipse como sujeito do verbo “Trazia”.",
+  "pegadinha": "Achar que “-os” só poderia retomar dois termos masculinos (como “o motorista” e “o irmão”) ou que “-o” em “conduziu-o” retomaria o termo masculino mais recente (“o documento”).",
+  "conhecimento": "Termos de gêneros diferentes são retomados no masculino plural, e a leitura do contexto define qual referente humano ou documental é recuperado por cada pronome oblíquo e pela elipse.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q04-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Expressão de realce “É que” × pronome relativo “que”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir todas as ocorrências de “que” desde a primeira palavra do trecho: “É que” é expressão de realce e não tem função anafórica.",
+  "enunciado": "Considerando o trecho: “É que a nossa população — nascida e criada neste fecundo clima de calor e umidade, que tanto beneficia as plantas como os homens — possui uma inteligência viva e pronta, que se mostra nos momentos de crise.”, julgue o item.\n\nNo trecho, as duas primeiras ocorrências da palavra “que” exercem função coesiva anafórica como pronomes relativos: a primeira retoma “a nossa população”, e a segunda retoma “neste fecundo clima de calor e umidade”, concordando no singular com o núcleo “clima”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira ocorrência de “que” está logo na abertura do trecho, formando a expressão de realce “É que” (que poderia até ser retirada sem quebrar a frase). Por ser uma partícula expletiva de realce, esse primeiro “que” não é pronome relativo e não retoma “a nossa população”. Apenas o segundo “que” (em “que tanto beneficia”) e o terceiro (“que se mostra”) atuam como pronomes relativos anafóricos.",
+  "pegadinha": "Ignorar o “que” inicial de “É que” na contagem e ler o trecho como se os dois primeiros “que” fossem os dois pronomes relativos do período.",
+  "conhecimento": "A expressão “é que” funciona como partícula de realce (expletiva), sem papel de pronome relativo nem valor coesivo referencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q04-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Correlação aditiva “tanto... como”",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o par correlativo “tanto... como” como estrutura de soma (adição), sem confundi-lo com pronome relativo ou advérbio de intensidade.",
+  "enunciado": "Considerando o trecho: “É que a nossa população — nascida e criada neste fecundo clima de calor e umidade, que tanto beneficia as plantas como os homens — possui uma inteligência viva e pronta.”, julgue o item.\n\nNa oração intercalada entre travessões, os vocábulos “tanto” e “como” integram uma estrutura correlativa de valor aditivo que conecta os termos “as plantas” e “os homens”, não atuando “como” como pronome relativo nem “tanto” como advérbio de intensidade ligado a “calor”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As palavras “tanto” e “como” trabalham em dupla com o sentido de soma, equivalendo a “não só as plantas, mas também os homens”. Por isso, elas formam uma correlação aditiva que liga esses dois termos. “Como” não retoma nenhum substantivo anterior como pronome relativo, e “tanto” não modifica nem intensifica a palavra “calor”.",
+  "pegadinha": "Ficar em dúvida ao ler “tanto” e associá-lo automaticamente a advérbio de intensidade, ou achar que “como” sempre indica comparação.",
+  "conhecimento": "O par correlativo “tanto... como” funciona como conector aditivo, somando dois termos ou orações sem valor de pronome relativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-061-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Coesão lexical por hiperonímia e determinação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a retomada usa termo mais abrangente acompanhado de artigo definido (hiperonímia correferencial) e se o sujeito está expresso (sem elipse).",
+  "enunciado": "Considerando o trecho: “Durante a revista veicular, os agentes localizaram um revólver calibre 38 oculto sob o banco traseiro. A arma, com a numeração suprimida, foi imediatamente encaminhada à perícia.”, julgue o item.\n\nA articulação referencial entre os dois períodos ocorre por coesão lexical via hiperonímia — e não por elipse —, pois o sintagma “A arma” retoma o referente específico introduzido por “um revólver calibre 38” mediante um termo de sentido mais abrangente acompanhado de artigo definido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, o objeto novo é apresentado com artigo indefinido e nome específico (“um revólver calibre 38”). No segundo, ele é retomado com artigo definido e uma palavra de sentido mais geral (“A arma”), o que caracteriza a coesão lexical por hiperonímia. Não há elipse entre os períodos porque o sujeito “A arma” aparece escrito de forma explícita.",
+  "pegadinha": "Desconfiar de que um termo mais genérico (“arma”) possa retomar um objeto específico já citado, esquecendo o papel do artigo definido nessa correferência.",
+  "conhecimento": "Na coesão lexical, um hiperônimo acompanhado de artigo definido retoma o referente específico introduzido antes, evitando repetição sem apagar o termo (como ocorreria na elipse).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-062-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Anáfora associativa (indireta)",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o termo anterior (“acidente”) ativa o conhecimento de mundo que torna elementos não citados (“condutor”, “para-brisa”) identificáveis com artigo definido.",
+  "enunciado": "Considerando o trecho: “A equipe de resgate chegou ao local do acidente poucos minutos depois da colisão. O condutor permanecia preso às ferragens, e o para-brisa estava completamente estilhaçado.”, julgue o item.\n\nEmbora “condutor” e “para-brisa” não tenham sido mencionados literalmente no primeiro período, o emprego do artigo definido antes desses termos justifica-se por um mecanismo de anáfora associativa, visto que o substantivo “acidente” ativa um domínio semântico no qual tais elementos já são previsíveis e identificáveis pelo leitor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na anáfora associativa (ou indireta), uma palavra nova aparece já com artigo definido porque faz parte do cenário ativado por um termo anterior. Como a primeira frase fala em “acidente” e “colisão”, o leitor imediatamente associa essa cena a um veículo com condutor e para-brisa. Por já serem identificáveis pelo contexto, esses substantivos admitem o artigo definido logo na primeira menção.",
+  "pegadinha": "Rejeitar o termo “anáfora” por pensar que ela só existe quando a mesma palavra ou o mesmo objeto já foi nomeado literalmente antes.",
+  "conhecimento": "A anáfora associativa permite introduzir elementos novos com artigo definido quando eles pertencem ao universo de sentido ativado por um termo anterior do texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-062-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Artigo definido × indefinido na referenciação",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o valor referencial do artigo definido (identificável pelo contexto) com o do indefinido (novo ou indeterminado).",
+  "enunciado": "Considerando o trecho: “Os policiais chegaram ao local do acidente pouco depois das 22h. O motorista estava preso às ferragens, e o para-brisa tinha se partido.”, julgue o item.\n\nA substituição dos artigos definidos por indefinidos em “Um motorista” e “um para-brisa” não produziria alteração de efeito referencial no texto, pois o artigo definido, nesse contexto, serve apenas para indicar substantivos masculinos genéricos ainda não apresentados ao leitor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Trocar o artigo definido pelo indefinido muda sim o modo como o leitor enxerga os elementos da cena. O artigo definido (“O motorista”, “o para-brisa”) apresenta esses itens como conhecidos e ligados diretamente ao acidente recém-citado; já o indefinido (“Um motorista”, “um para-brisa”) os trata como indeterminados ou novos, sem a mesma força de identificação. Além disso, o artigo definido não serve para marcar elementos genéricos desconhecidos, papel típico do indefinido.",
+  "pegadinha": "Misturar a noção de que os termos ainda não apareceram no texto com a ideia falsa de que o artigo definido marca o que é desconhecido e genérico.",
+  "conhecimento": "O artigo definido marca referentes conhecidos ou identificáveis pelo contexto (inclusive por anáfora associativa), enquanto o indefinido costuma introduzir referentes novos ou indeterminados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-09-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Critérios de textualidade",
+  "subassunto": "Situacionalidade × aceitabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar qual critério de textualidade explica a adequação de um texto ao ambiente/contexto em que aparece: situacionalidade, e não aceitabilidade.",
+  "enunciado": "O aviso “Desvio a 200 m” cumpre plenamente sua função comunicativa numa placa à margem de uma rodovia em obras, mas perde o sentido se impresso na capa de um livro de receitas; o fator de textualidade que explica diretamente essa dependência do contexto de uso é a aceitabilidade, e não a situacionalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto das duas situações é idêntico; o que muda é o lugar e o contexto em que ele circula. O critério de textualidade que liga o sentido do texto à situação comunicativa é a situacionalidade. A aceitabilidade refere-se à disposição do leitor ou ouvinte de acolher a mensagem como um texto coerente e útil, sendo consequência — e não a causa direta — dessa adequação ao contexto.",
+  "pegadinha": "Inverter dois critérios vizinhos (situacionalidade e aceitabilidade), aproveitando o fato de o leitor do livro de receitas não aceitar o aviso como algo que faz sentido.",
+  "conhecimento": "Situacionalidade é a adequação do texto à situação de comunicação; aceitabilidade é a expectativa e a disposição do receptor em compreender a mensagem como texto coerente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-09-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Critérios de textualidade",
+  "subassunto": "Situacionalidade, informatividade e intertextualidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir, um a um, se cada critério de textualidade está associado à definição exata, sem troca entre eles.",
+  "enunciado": "Enquanto a situacionalidade diz respeito à pertinência de um texto em relação às circunstâncias em que ele circula, a informatividade refere-se ao grau de previsibilidade ou novidade das informações veiculadas, e a intertextualidade trata do diálogo estabelecido entre o texto e outros textos previamente conhecidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os três critérios pragmáticos de textualidade estão definidos corretamente. A situacionalidade relaciona o texto ao contexto em que ele ocorre; a informatividade mede o quanto o conteúdo traz de novidade ou previsibilidade para o leitor; e a intertextualidade envolve a relação de um texto com outros textos já existentes.",
+  "pegadinha": "Reunir três definições técnicas num único período longo para induzir a suspeita de que um dos pares foi invertido.",
+  "conhecimento": "Além da coesão e da coerência, a textualidade envolve situacionalidade (contexto), informatividade (grau de novidade), intertextualidade (relação com outros textos), intencionalidade e aceitabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-06-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Elipse verbal (zeugma) marcada por vírgula",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o termo omitido no lugar da vírgula e verificar que a omissão de palavra já dita antes é elipse (especificamente zeugma).",
+  "enunciado": "Considerando o trecho: “O agente chegou cedo, e o supervisor, tarde.”, julgue o item.\n\nNo trecho, a vírgula empregada logo após “o supervisor” marca a elipse do verbo “chegou” — caso específico denominado zeugma por omitir termo já mencionado antes —, funcionando como mecanismo de coesão que evita repetição sem prejuízo à clareza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na segunda parte da frase, o leitor subentende o verbo já dito antes (“e o supervisor chegou tarde”), substituído graficamente pela vírgula. Omitir um termo recuperável pelo contexto chama-se elipse, e quando esse termo já apareceu escrito antes no período, recebe também o nome mais específico de zeugma. Esse recurso mantém a ligação entre as partes da frase e evita repetição desnecessária.",
+  "pegadinha": "Desconfiar do termo técnico “zeugma” ou achar que a vírgula após o sujeito “o supervisor” seria erro gramatical por separar sujeito de predicado.",
+  "conhecimento": "A vírgula que marca a omissão de um verbo já expresso antes sinaliza elipse (zeugma), recurso legítimo de coesão textual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-06-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Anáfora, catáfora e “este”/“aquele” no mesmo período",
+  "dificuldade": 5,
+  "raciocinio": "Conferir separadamente cada uma das três retomadas afirmadas no item; um único referente invertido invalida tudo.",
+  "enunciado": "Considerando o trecho: “A viatura oficial apresentou falha mecânica na subida da serra. Ela ficou parada sob o recado do chefe, que fora este: ninguém deixaria o trecho sem o laudo. Logo chegaram o mecânico e o perito; este fotografou os freios, e aquele isolou a pista.”, julgue o item.\n\nNo trecho, o pronome “Ela” retoma anaforicamente “A viatura oficial”, o primeiro “este” (em “que fora este”) anuncia cataforicamente a determinação seguinte, e o segundo “este” retoma “o mecânico”, atribuindo a esse profissional o registro fotográfico dos freios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas primeiras análises procedem: “Ela” olha para trás e retoma “A viatura oficial” (anáfora), e o primeiro “este” anuncia a ordem que vem depois dos dois-pontos (catáfora). O erro está no final: no par “o mecânico e o perito”, o segundo “este” aponta para o termo mais próximo (“o perito”), e não para “o mecânico”, que é retomado por “aquele”. Logo, quem fotografou os freios foi o perito.",
+  "pegadinha": "Colocar duas afirmações corretas seguidas (anáfora e catáfora) para baixar a guarda do candidato antes de inverter a referência do segundo “este”.",
+  "conhecimento": "Na retomada dupla com “este” e “aquele”, “este” sempre recupera o último elemento citado do par, mesmo quando há outras ocorrências de “este” com valor catafórico no texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-07-1",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Adversativa (“não obstante”) × concessiva (“conquanto”)",
+  "dificuldade": 5,
+  "raciocinio": "Nem todo conector de contraste cabe na mesma estrutura: “não obstante” aqui é coordenativo adversativo (indicativo), enquanto “conquanto” é subordinativo concessivo (exige subjuntivo).",
+  "enunciado": "Considerando o trecho: “A fiscalização integrada foi planejada durante meses; não obstante, apresentou falhas operacionais logo no primeiro dia.”, julgue o item.\n\nPor expressarem igualmente a noção lógico-semântica de contraste, a expressão “não obstante” poderia ser substituída diretamente por “conquanto”, mantendo-se inalteradas a pontuação, a forma verbal “apresentou” e a correção gramatical do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho, “não obstante” equivale a “todavia” ou “mas”, ligando orações coordenadas com verbo no indicativo (“apresentou”). Embora “conquanto” também transmita ideia de contraste, ele é uma conjunção concessiva (equivalente a “embora”), que introduz oração subordinada e exige verbo no subjuntivo (como “tenha apresentado”). Trocar um pelo outro sem mexer na pontuação nem no verbo gera erro gramatical.",
+  "pegadinha": "Apoiar-se na ideia verdadeira de que ambos indicam contraste, ignorando que conjunção adversativa e conjunção concessiva não são intercambiáveis sem reestruturar a frase.",
+  "conhecimento": "Conectivos adversativos (“não obstante”, “todavia”, “contudo”) não podem ser trocados diretamente por concessivos (“conquanto”, “embora”) sem ajuste de estrutura e de modo verbal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-07-2",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Valores semânticos de conectores cultos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o valor exato de cada conector culto na ordem dada: todavia (oposição), porquanto (causa), outrossim (adição) e destarte (conclusão).",
+  "enunciado": "Considerando o trecho: “A operação de bloqueio foi planejada por meses; não obstante, enfrentou gargalos logo nas primeiras horas.”, julgue o item.\n\nSem prejuízo para a correção gramatical nem para o sentido original do período, a locução “não obstante” pode ser substituída por “todavia”, mas não por “porquanto”, “outrossim” ou “destarte”, conectivos que introduzem, respectivamente, ideias de causa, adição e conclusão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase, “não obstante” funciona como conector adversativo de oposição e pode ser trocado por “todavia” no mesmo lugar, sem mudar o sentido nem quebrar a gramática. Os outros três termos não cabem porque expressam relações diferentes, exatamente na ordem citada: “porquanto” equivale a “porque” (causa), “outrossim” equivale a “além disso” (adição) e “destarte” equivale a “portanto” (conclusão).",
+  "pegadinha": "Reunir quatro conectores formais menos comuns na mesma frase, levando o candidato a suspeitar que a ordem “respectivamente” tenha trocado dois deles.",
+  "conhecimento": "Valores dos conectores cultos mais cobrados: todavia/não obstante (oposição), porquanto (causa), outrossim (adição) e destarte (conclusão).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-01-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Sinônimos e antônimos",
+  "subassunto": "Oposição criada pelo contexto",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a oposição entre os dois verbos nasce da frase e não existe no dicionário fora dela.",
+  "enunciado": "Considerando a frase “Diante da irritação do condutor, não grite no atendimento: respire e apresente os fatos com objetividade”, julgue o item. Os verbos “grite” e “respire” estabelecem, nessa passagem, uma relação de oposição semântica construída pelo contexto, embora não formem par de antônimos no léxico da língua fora dessa situação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No dicionário, “gritar” e “respirar” não têm sentidos opostos. Na frase, porém, o contexto cria o contraste entre perder o controle (“grite”) e recobrar a calma (“respire”). Por isso, a oposição existe apenas na situação comunicativa, e não fora dela.",
+  "pegadinha": "Desconfiar da parte final e achar que, se duas palavras não são antônimas no dicionário, não podem se opor no texto.",
+  "conhecimento": "O contexto pode criar oposição semântica entre palavras que não constituem antônimos lexicais fora da frase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-02-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Polissemia e sinônimos",
+  "subassunto": "Sentidos figurados distintos do mesmo verbo",
+  "dificuldade": 5,
+  "raciocinio": "Checar se dois usos figurados do verbo “apertar” possuem exatamente o mesmo sentido.",
+  "enunciado": "Considerando os períodos “A fiscalização apertou o cerco às fraudes rodoviárias” e “O orçamento apertou, inviabilizando a compra de novas viaturas”, julgue o item. Em ambos os períodos, o verbo “apertar” foi empregado em sentido conotativo e com a mesma acepção semântica, equivalendo à ideia de tornar algo mais rigoroso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora “apertar” apareça em sentido figurado nos dois períodos, o significado muda de um para o outro. No primeiro, significa tornar o controle mais rigoroso; no segundo, significa ficar escasso ou insuficiente. Estar em sentido figurado não garante que a palavra tenha a mesma acepção.",
+  "pegadinha": "A primeira metade é verdadeira — ambos os usos são conotativos —, o que induz a aceitar que o sentido seja igual.",
+  "conhecimento": "Na polissemia, a mesma palavra pode assumir diferentes sentidos figurados conforme o contexto e os complementos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-03-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Ambiguidade",
+  "subassunto": "Ambiguidade com possessivo e substituição por “dele”",
+  "dificuldade": 5,
+  "raciocinio": "Testar se “dele” continua podendo remeter aos dois referentes masculinos citados antes.",
+  "enunciado": "Considerando o período “O agente abordou o motorista e informou que seu veículo havia sido recolhido ao pátio”, julgue o item. A substituição de “seu veículo” por “o veículo dele” elimina a ambiguidade da frase original, deixando inequívoco que o automóvel pertence ao motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A troca do possessivo “seu” pela expressão “dele” não resolve a dúvida quando há dois referentes masculinos no singular antes do termo. Em “o veículo dele”, o automóvel continua podendo pertencer tanto ao agente quanto ao motorista. Para desfazer a ambiguidade, seria preciso reformular a estrutura ou usar o discurso direto.",
+  "pegadinha": "Acreditar que trocar “seu” por “dele” sempre elimina a ambiguidade causada por possessivos de terceira pessoa.",
+  "conhecimento": "“Dele” só desfaz ambiguidade quando os possíveis possuidores diferem em gênero ou número; com dois referentes masculinos singulares, a dúvida persiste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-03-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Ambiguidade",
+  "subassunto": "Desambiguação por discurso direto e por “o próprio”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a quem remete “Seu” no discurso direto e a quem remete “o próprio” no discurso indireto.",
+  "enunciado": "Considerando o período “O agente abordou o motorista e informou que seu veículo havia sido recolhido ao pátio”, julgue o item. A reescrita “Ao abordar o motorista, o agente lhe disse: ‘Seu veículo foi recolhido ao pátio’” elimina a ambiguidade e atribui o carro ao motorista, enquanto trocar “seu veículo” por “o próprio veículo” na frase original atribuiria a posse ao agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na fala direta, o agente conversa diretamente com o motorista, de modo que “Seu veículo” só pode indicar o carro de quem ouve. Já a expressão “o próprio veículo”, mantida no discurso indireto, remete ao sujeito da frase, transferindo a posse do carro para o agente. Ambas as mudanças desfazem a dúvida, mas com donos diferentes.",
+  "pegadinha": "Achar que “o próprio veículo” também apontaria para o motorista ou que manteria a ambiguidade.",
+  "conhecimento": "No discurso direto, “seu” dirige-se ao interlocutor; no indireto, “o próprio” tem valor reflexivo e retoma o sujeito da oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-04-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Distinção entre homônimos homófonos e parônimos",
+  "dificuldade": 5,
+  "raciocinio": "Separar palavras de som idêntico (homófonas) de palavras de som apenas parecido (parônimas).",
+  "enunciado": "Os pares “sessão” (reunião) / “seção” (setor) e “tráfego” (fluxo de veículos) / “tráfico” (comércio ilegal) classificam-se igualmente como homônimos homófonos, pois combinam grafias diferentes com a mesma pronúncia na língua falada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas “sessão” e “seção” são homônimos homófonos, porque têm exatamente o mesmo som e escrita diferente. Já “tráfego” e “tráfico” são parônimos: possuem escrita e pronúncia apenas parecidas, e não idênticas. Som igual gera homofonia; som parecido gera paronímia.",
+  "pegadinha": "Misturar um par clássico de homófonos com um par famoso de parônimos sob o mesmo rótulo.",
+  "conhecimento": "Homônimos homófonos têm pronúncia idêntica e grafia distinta; parônimos têm grafia e pronúncia apenas semelhantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-04-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Homônimos homógrafos versus homônimos perfeitos",
+  "dificuldade": 5,
+  "raciocinio": "Pronunciar em voz alta o timbre da vogal tônica de cada par para diferenciar homógrafos de perfeitos.",
+  "enunciado": "Os pares “acordo” (substantivo, combinação) / “acordo” (verbo “acordar”) e “cedo” (advérbio) / “cedo” (verbo “ceder”) recebem classificações distintas: o primeiro é formado por homônimos homógrafos, devido à diferença de timbre na vogal tônica, e o segundo, por homônimos perfeitos, por coincidir na grafia e na pronúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O substantivo “acordo” tem o som fechado de “ô”, enquanto a forma verbal “acordo” tem o som aberto de “ó”; grafia igual com som diferente caracteriza homônimos homógrafos. Já o advérbio “cedo” e a forma verbal “cedo” (do verbo “ceder”) são escritos e pronunciados da mesma maneira, ambos com “ê” fechado. Grafia e som idênticos caracterizam homônimos perfeitos.",
+  "pegadinha": "Supor que, por mudarem de classe gramatical, ambos os pares teriam a mesma classificação ou diferença de timbre.",
+  "conhecimento": "Homógrafos têm grafia igual e som diferente (acôrdo × acórdo); homônimos perfeitos têm grafia e som idênticos (cêdo advérbio × cêdo verbo).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-05-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Parônimos em contexto: infligir e deferir/diferir",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o sentido exato dos dois parônimos na frase, sem se contentar em validar apenas o primeiro.",
+  "enunciado": "No período “Após lavrar o auto, o servidor infligiu a multa ao transportador e deferiu a entrega do laudo técnico para a semana seguinte”, os termos “infligiu” e “deferiu” foram empregados de acordo com seu sentido na norma-padrão, equivalendo, respectivamente, a “aplicou” e “adiou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “infligir” significa aplicar pena ou sanção e foi usado corretamente com “a multa”. O erro está em “deferiu”, que significa conceder ou atender a um pedido. Para indicar o ato de adiar a entrega para outra data, a palavra adequada seria “diferiu”.",
+  "pegadinha": "Validar “infligiu” (parônimo difícil que está correto) e deixar passar a troca de “diferiu” por “deferiu” logo em seguida.",
+  "conhecimento": "Infligir significa aplicar pena (infringir é violar); deferir significa conceder (diferir é adiar ou divergir).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-06-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Ambiguidade",
+  "subassunto": "Ambiguidade estrutural com gerúndio e reescrituras",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a frase original é gramatical e se ambas as reescritas prendem a corrida apenas ao motorista.",
+  "enunciado": "Considerando a frase “O agente viu o motorista correndo pela pista”, julgue o item. Embora gramaticalmente correta, a frase apresenta ambiguidade estrutural quanto ao sujeito da ação expressa pelo gerúndio, sendo possível atribuir a corrida exclusivamente ao motorista por meio das reescritas “O agente viu o motorista que corria pela pista” ou “O agente viu correr pela pista o motorista”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, não se sabe se o agente corria quando viu o motorista ou se era o motorista quem corria, embora não haja erro de gramática. A oração adjetiva “que corria pela pista” prende a ação diretamente ao termo “motorista”. Da mesma forma, em “viu correr pela pista o motorista”, o infinitivo deixa claro que o motorista executava a corrida.",
+  "pegadinha": "Pensar que frase ambígua é gramaticalmente incorreta ou duvidar da construção com infinitivo “viu correr”.",
+  "conhecimento": "A ambiguidade do gerúndio posposto ao objeto desfaz-se com oração adjetiva restritiva ou com infinitivo junto a verbo sensitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-13-06-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Ambiguidade",
+  "subassunto": "Anteposição da oração reduzida de gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a qual sujeito se vincula a oração reduzida de gerúndio quando deslocada para o início da frase.",
+  "enunciado": "Na frase “Correndo pela pista, o agente avistou o motorista na curva”, a anteposição da oração reduzida de gerúndio mantém a mesma ambiguidade estrutural observada em “O agente avistou o motorista correndo pela pista”, permanecendo indeterminado quem praticava a ação de correr.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a oração com gerúndio abre a frase, ela se liga diretamente ao sujeito da oração principal que vem logo depois. Assim, em “Correndo pela pista, o agente avistou o motorista”, fica claro que quem corria era o agente. A inversão da ordem desfaz a dupla leitura da frase original.",
+  "pegadinha": "Achar que apenas trocar a posição do gerúndio não altera a referência do sujeito da ação.",
+  "conhecimento": "A oração reduzida de gerúndio anteposta ao período vincula-se sintaticamente ao sujeito da oração principal, eliminando a ambiguidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-038-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Parônimos em sequência: iminente, ratificar e surtir",
+  "dificuldade": 5,
+  "raciocinio": "Testar individualmente cada um dos três parônimos contra seu par concorrente no contexto.",
+  "enunciado": "Na frase “Diante do risco iminente de deslizamento, a chefia ratificou a interdição da rodovia, medida que surtiu efeito imediato na redução de sinistros”, os parônimos “iminente”, “ratificou” e “surtiu” estão empregados com precisão semântica, equivalendo, respectivamente, a “prestes a ocorrer”, “confirmou” e “produziu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Iminente” indica algo prestes a acontecer, diferentemente de “eminente”, que significa ilustre. “Ratificar” equivale a confirmar ou validar uma decisão, enquanto corrigir seria “retificar”. Por fim, “surtir” significa produzir efeito, ao passo que “sortir” quer dizer abastecer.",
+  "pegadinha": "Reunir três parônimos campeões de pegadinha na mesma frase para induzir o candidato a enxergar um erro inexistente.",
+  "conhecimento": "Iminente = prestes a acontecer; ratificar = confirmar; surtir = produzir efeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-038-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Parônimos: mandado/mandato e infringir/infligir",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a ordem judicial é “mandado” ou “mandato” sem se distrair com o uso correto de “infringir”.",
+  "enunciado": "No período “O juiz expediu o mandato de busca e apreensão após o condutor infringir reiteradamente as normas de trânsito”, tanto o substantivo “mandato” quanto o verbo “infringir” foram empregados em conformidade com o sentido exigido pelo contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “infringir” está correto porque significa desrespeitar ou violar uma norma. Entretanto, “mandato” designa uma procuração ou o tempo de exercício de um cargo eletivo. Para se referir a uma ordem expedida pelo juiz, o termo adequado é “mandado”.",
+  "pegadinha": "Acertar o uso de “infringir” e esconder a troca de uma única letra em “mandato” no lugar de “mandado”.",
+  "conhecimento": "Mandado é ordem judicial (mandado de busca, de prisão); mandato é delegação, procuração ou período de cargo eletivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-039-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Homônimos: sessão, cessão, seção e incipiente",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se cada um dos quatro homônimos corresponde exatamente ao sentido da frase.",
+  "enunciado": "No período “Na sessão extraordinária do conselho, aprovou-se a cessão do imóvel para a nova seção regional, cuja reforma ainda se encontra em estágio incipiente”, os termos “sessão”, “cessão”, “seção” e “incipiente” estão empregados de acordo com seu sentido contextual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Sessão” indica a reunião do órgão colegiado, “cessão” expressa o ato de ceder o imóvel e “seção” designa um setor ou divisão administrativa. Além disso, “incipiente” significa algo que está no começo, diferentemente de “insipiente”, que quer dizer ignorante. Os quatro homônimos estão adequados ao contexto.",
+  "pegadinha": "Empilhar quatro homônimos clássicos na mesma frase para fazer o candidato duvidar especialmente de “incipiente” ou da tríade sessão/cessão/seção.",
+  "conhecimento": "Sessão = reunião; cessão = ato de ceder; seção = divisão ou setor; incipiente = inicial (insipiente = ignorante).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-039-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Homônimos: senso, concerto/conserto e cela",
+  "dificuldade": 5,
+  "raciocinio": "Checar cada homônimo da lista em busca de uma única grafia trocada para o sentido de reparo.",
+  "enunciado": "No período “Com bom senso, o gestor suspendeu o concerto das viaturas até que a equipe concluísse a vistoria da cela do posto”, todos os homônimos destacados — “senso”, “concerto” e “cela” — foram empregados em conformidade com o sentido exigido pelo contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Senso” (juízo, discernimento) e “cela” (compartimento destinado a presos) foram usados de forma adequada. O deslize ocorre em “concerto”, que designa apresentação musical ou acordo. Para indicar o reparo mecânico das viaturas, a grafia correta é “conserto”, com a letra “s”.",
+  "pegadinha": "Cercar um homônimo errado (“concerto”) por dois corretos (“senso” e “cela”) para passar despercebido na leitura rápida.",
+  "conhecimento": "Conserto (com s) é reparo; concerto (com c) é apresentação musical ou ajuste/harmonia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-040-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Denotação em contexto emotivo versus conotação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a palavra “coração” em si designa o órgão físico ou assume sentido figurado em cada frase.",
+  "enunciado": "Considerando as frases “Ao ouvir a freada brusca, o agente sentiu o coração disparar dentro do peito” e “O posto de fiscalização fica no coração da floresta, longe de áreas urbanas”, julgue o item. Em ambas as ocorrências, o substantivo “coração” foi empregado em sentido conotativo, pois a primeira frase traduz intensa reação emocional e a segunda indica a parte central de uma área.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas em “no coração da floresta” a palavra assume sentido figurado (conotativo), indicando o centro ou o interior da mata. Na primeira frase, ainda que o contexto seja emotivo e o verbo “disparar” seja figurado, o substantivo “coração” nomeia literalmente o órgão que bate no peito. Trata-se, portanto, de emprego denotativo na primeira ocorrência.",
+  "pegadinha": "Confundir o sentido figurado do verbo “disparar” e o tom emotivo da frase com uso conotativo do substantivo “coração”.",
+  "conhecimento": "O sentido é denotativo sempre que a palavra remete ao seu referente literal, mesmo inserida em frase emotiva ou junto a verbo figurado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-046-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Polissemia do verbo “ganhar” em diferentes construções",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a acepção de “ganhar” como receber com as acepções de alcançar um lugar e protelar.",
+  "enunciado": "Considerando os períodos “Com a nova portaria, a fiscalização de cargas perigosas ganhou reforço nas rodovias federais” e “O posto avançado ganhou duas viaturas novas neste trimestre”, julgue o item. O verbo “ganhar” apresenta a mesma acepção contextual em ambos os períodos — a de receber ou passar a contar com algo —, distinta tanto do sentido de alcançar um local, em “o motorista ganhou o acostamento”, quanto do valor da expressão “ganhar tempo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos dois primeiros períodos, “ganhar” significa receber ou passar a dispor de algo (o reforço e as viaturas). Em “ganhou o acostamento”, o verbo muda de sentido e passa a indicar alcançar ou chegar a um lugar. Já “ganhar tempo” é uma expressão fixa usada no sentido de protelar ou conseguir adiamento.",
+  "pegadinha": "Achar que “ganhar tempo” equivale simplesmente a receber algo, igualando-o ao sentido dos dois primeiros períodos.",
+  "conhecimento": "Polissemia altera o valor de “ganhar” conforme o complemento: receber (ganhar reforço/viaturas), alcançar (ganhar o acostamento) e protelar (ganhar tempo).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q13-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Sentido contextual de “línguas” e “território”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar no texto se “território” é usado em sentido geográfico literal ou em sentido figurado ligado ao falante.",
+  "enunciado": "Considerando o trecho: “A língua é o espaço que forma o escritor. (...) A questão é que há tantas línguas — e isso no universo do mesmo idioma — quanto há escritores. (...) A língua em que circula o escritor jamais é uma entidade unitária. Porque a matéria da literatura não é um sistema abstrato de regras e relações, uma análise combinatória de fonemas ou um conjunto de universais semânticos. (...) O falante, o homem que tem a palavra, é portanto o verdadeiro território do escritor: a língua real é ele. (...) É nessa diversidade imensa e imediata que se move quem escreve, o ouvido atento.”, julgue o item. Ao afirmar que “há tantas línguas [...] quanto há escritores” e que o falante é “o verdadeiro território do escritor”, o autor emprega os vocábulos “línguas” e “território” para vincular a literatura às variedades geográficas de um idioma determinadas pelo espaço físico de cada autor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho, a palavra “território” está em sentido figurado e designa o próprio falante, e não um espaço físico ou geográfico. Além disso, ao falar em “tantas línguas [...] no universo do mesmo idioma”, o autor se refere aos diversos modos de uso e expressão de cada escritor, e não a variantes regionais. Associar os dois termos à localização geográfica contraria a ideia do texto.",
+  "pegadinha": "Tomar a metáfora “território” no sentido literal de espaço geográfico para distorcer o sentido contextual de “línguas”.",
+  "conhecimento": "Em textos teórico-reflexivos, vocábulos concretos como “território” frequentemente ganham valor metafórico definido pelo próprio parágrafo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q13-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Sentido contextual de “línguas” no interior do mesmo idioma",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o que o texto rejeita e o que afirma sobre a matéria da literatura e a pluralidade de “línguas”.",
+  "enunciado": "Considerando o trecho: “A questão é que há tantas línguas — e isso no universo do mesmo idioma — quanto há escritores. (...) A língua em que circula o escritor jamais é uma entidade unitária. Porque a matéria da literatura não é um sistema abstrato de regras e relações, uma análise combinatória de fonemas ou um conjunto de universais semânticos. (...) O falante, o homem que tem a palavra, é portanto o verdadeiro território do escritor: a língua real é ele. (...) É nessa diversidade imensa e imediata que se move quem escreve, o ouvido atento.”, julgue o item. No segmento “há tantas línguas [...] no universo do mesmo idioma”, o termo “línguas” não designa idiomas estrangeiros nem um sistema abstrato de regras, mas remete às variadas formas de uso da mesma língua moldadas pela experiência dos falantes e pela expressão de cada escritor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O autor afasta explicitamente a ideia de língua como um sistema abstrato de regras e especifica que as “tantas línguas” existem dentro do mesmo idioma. Para ele, a língua real reside no falante e na diversidade viva dos usos cotidianos. Assim, “línguas” nomeia os diferentes modos de realização expressiva construídos por cada escritor a partir dessa diversidade.",
+  "pegadinha": "A estrutura negativa dupla (“não designa... nem...”) faz parecer uma restrição exagerada, mas reproduz fielmente o argumento do texto.",
+  "conhecimento": "A polissemia permite usar “línguas” no sentido de estilos e usos individuais dentro de um único idioma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q07-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Polissemia do advérbio “já”: anterioridade versus mudança de estado",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o “já” de situação anterior preexistente do “já” que marca mudança no momento da fala.",
+  "enunciado": "Considerando o trecho: “Os resultados indicam uma tendência preocupante: os insetos vetores devem expandir sua distribuição, especialmente em áreas já vulneráveis. Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia.”, julgue o item. Em “populações que já enfrentam desigualdades”, o vocábulo “já” apresenta o mesmo valor semântico verificado em “Eu já nem sei o que ia dizer”, expressando, em ambos os casos, mudança de estado no momento da fala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho, “já” indica uma condição que existia antes do problema novo: as populações sofriam com desigualdades antes mesmo da expansão dos insetos vetores. Na frase “Eu já nem sei o que ia dizer”, o advérbio indica uma mudança ocorrida no momento da fala, equivalendo a “a esta altura”. Os dois usos têm sentidos diferentes.",
+  "pegadinha": "Como ambos os usos de “já” se referem a um estado presente, o candidato tende a ignorar a diferença entre condição preexistente e mudança no ato da fala.",
+  "conhecimento": "“Já” é polissêmico: pode indicar anterioridade/preexistência, mudança de estado (“a esta altura”), imediatidade (“agora”) ou valor causal em “já que”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q07-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Sentido de “já” como situação anterior e preexistente",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o “já” nas duas frases marca um estado que existia antes do evento novo.",
+  "enunciado": "Considerando o trecho: “Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia.”, julgue o item. O advérbio “já” empregado na passagem expressa situação anterior e preexistente ao novo risco sanitário, mantendo o mesmo sentido observado em “A equipe aprimorou um protocolo que já era eficiente”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na passagem, “já” marca um estado prévio: a desigualdade existia antes da ameaça descrita. Em “um protocolo que já era eficiente”, o termo cumpre exatamente a mesma função, indicando que a eficiência precedia o aprimoramento feito pela equipe. Nos dois casos, predomina o sentido de anterioridade.",
+  "pegadinha": "A diferença de tempo verbal (“enfrentam” no presente versus “era” no pretérito imperfeito) pode levar o candidato a crer que o valor de “já” mudou.",
+  "conhecimento": "O sentido de anterioridade de “já” depende da relação entre um estado preexistente e um fato novo, independentemente de o verbo estar no presente ou no pretérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-014-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Sinonímia contextual versus paronímia",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se “depoimento”/“testemunho” admitem sinonímia aproximada e se “flagrante”/“fragrante” são parônimos.",
+  "enunciado": "No vocabulário dos registros policiais, “depoimento” e “testemunho” podem funcionar como sinônimos aproximados ao designarem o relato prestado à autoridade, ainda que não sejam intercambiáveis em toda situação processual; já “flagrante” e “fragrante” não mantêm relação de sinonímia, mas de paronímia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Depoimento” e “testemunho” aproximam-se no sentido geral de relato feito perante a autoridade, formando sinonímia contextual, embora cada termo tenha nuances próprias no processo. Já “flagrante” (ato evidente, no momento em que ocorre) e “fragrante” (perfumado) têm grafia e pronúncia parecidas, com sentidos totalmente distintos. Por isso, formam par de parônimos, e não de sinônimos.",
+  "pegadinha": "A ressalva de que sinônimos aproximados não se substituem em todo contexto técnico parece invalidar a sinonímia, mas apenas a descreve com rigor.",
+  "conhecimento": "A sinonímia na língua costuma ser aproximada e dependente do contexto; parônimos têm forma parecida e sentidos sem equivalência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-015-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Antonímia versus simples distinção conceitual",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se termos apenas distintos ou complementares no vocabulário técnico configuram antônimos.",
+  "enunciado": "Assim como “culpado” e “inocente” constituem antônimos por expressarem noções contrárias, os pares “autoridade” / “agente” e “vestígio” / “indício” também formam relações de antonímia no léxico policial, em razão de designarem funções ou categorias probatórias juridicamente distintas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas “culpado” e “inocente” são antônimos, porque representam ideias opostas. Ser diferente ou ter definição jurídica própria não transforma duas palavras em contrárias. “Autoridade” e “agente” designam papéis distintos dentro da corporação, e “vestígio” e “indício” são conceitos próximos na área pericial, sem relação de oposição.",
+  "pegadinha": "Confundir diferença técnica ou hierárquica entre dois conceitos jurídicos com oposição semântica (antonímia).",
+  "conhecimento": "Antonímia exige oposição de significado, e não mera distinção de função, categoria ou grau técnico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-018-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Ambiguidade estrutural por sintagma preposicionado",
+  "dificuldade": 5,
+  "raciocinio": "Checar as duas funções sintáticas possíveis de “com o binóculo” e se sua anteposição desfaz a dúvida.",
+  "enunciado": "Na frase “O agente observou o suspeito com o binóculo”, ocorre ambiguidade estrutural porque o termo “com o binóculo” pode atuar como adjunto adverbial de instrumento de “observou” ou como adjunto adnominal de “suspeito”, dúvida que se desfaz — atribuindo o objeto ao agente — na reescrita “Com o binóculo, o agente observou o suspeito”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, não fica claro se o binóculo era usado pelo agente para observar (adjunto adverbial de instrumento) ou se estava em posse do suspeito (adjunto adnominal). Ao deslocar “Com o binóculo” para o início da frase, separado por vírgula, o termo passa a se ligar exclusivamente ao verbo “observou”. Com isso, fica evidente que o agente utilizava o equipamento.",
+  "pegadinha": "Misturar nomenclatura sintática (adjunto adverbial versus adjunto adnominal) com desambiguação por deslocamento para testar dois pontos de uma vez.",
+  "conhecimento": "Sintagma preposicionado posposto ao objeto pode gerar ambiguidade entre adjunto adverbial e adjunto adnominal; antepô-lo ao verbo liga-o ao predicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-01-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Parônimos: discrição, iminente, infringir e diferir",
+  "dificuldade": 5,
+  "raciocinio": "Checar o significado exato dos quatro parônimos sem se deixar enganar pela semelhança com seus pares.",
+  "enunciado": "No período “O servidor atuou com discrição durante a vigilância, pois era iminente a tentativa de o transportador infringir as normas de fiscalização, o que levou a chefia a diferir o encerramento da operação”, os parônimos “discrição”, “iminente”, “infringir” e “diferir” foram empregados de acordo com seu sentido na norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Discrição” indica cautela e reserva, não se confundindo com “descrição” (ato de descrever). “Iminente” significa prestes a ocorrer, “infringir” equivale a violar uma regra e “diferir” significa adiar para momento posterior. Os quatro termos correspondem exatamente ao sentido exigido pela frase.",
+  "pegadinha": "Enfileirar quatro parônimos muito confundidos — especialmente “diferir” (adiar) e “infringir” (violar) — para provocar desconfiança sobre um item totalmente correto.",
+  "conhecimento": "Discrição = reserva; iminente = prestes a ocorrer; infringir = violar norma; diferir = adiar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-02-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Homônimos homófonos versus homônimos homógrafos",
+  "dificuldade": 5,
+  "raciocinio": "Pronunciar “colher” como substantivo e como verbo para perceber a diferença de timbre que impede a homonímia perfeita.",
+  "enunciado": "Assim como “concerto” (apresentação musical) e “conserto” (reparo) constituem homônimos homófonos por apresentarem a mesma pronúncia e grafias distintas, os vocábulos “colher” (substantivo) e “colher” (verbo) classificam-se como homônimos perfeitos por possuírem grafia e pronúncia idênticas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Concerto” e “conserto” são mesmo homônimos homófonos, porque têm som igual e escrita diferente. O erro está em “colher”: o substantivo (talher) é pronunciado com “é” aberto, enquanto o verbo (apanhar) é pronunciado com “ê” fechado. Palavras com a mesma escrita e pronúncia diferente são homônimos homógrafos, e não perfeitos.",
+  "pegadinha": "Olhar apenas para a escrita idêntica de “colher” e esquecer de conferir o som aberto e fechado em voz alta.",
+  "conhecimento": "Homônimos perfeitos exigem grafia e pronúncia iguais; quando apenas a grafia é idêntica e o som muda (colhér × colhêr), são homógrafos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-05-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Ambiguidade do possessivo na voz passiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a voz passiva elimina ou mantém os dois possíveis possuidores do pronome “seu”.",
+  "enunciado": "Considerando o período “O inspetor avisou o motorista de que seu veículo seria guinchado”, julgue o item. A passagem da oração principal para a voz passiva analítica — “O motorista foi avisado pelo inspetor de que seu veículo seria guinchado” — desfaz a ambiguidade da frase original, pois coloca “o motorista” na função de sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Mudar a frase para a voz passiva não impede que o possessivo “seu” continue podendo se referir aos dois homens citados. Mesmo sendo sujeito da frase, “o motorista” divide espaço com “o inspetor” como possível dono do veículo. Para eliminar a dúvida, seria necessário usar o discurso direto ou reformular a referência ao proprietário.",
+  "pegadinha": "Supor que promover “o motorista” a sujeito da oração vincula automaticamente o possessivo “seu” a ele.",
+  "conhecimento": "A simples transposição para a voz passiva não desfaz a ambiguidade do possessivo de terceira pessoa quando ambos os referentes permanecem no período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a03-05-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Desambiguação com pronome relativo “cujo” e mudança de referente",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual substantivo antecede o pronome “cujo” para descobrir a quem a posse fica atribuída.",
+  "enunciado": "Considerando o período “O inspetor avisou o motorista de que seu veículo seria guinchado”, julgue o item. A reescrita “O inspetor, cujo veículo seria guinchado, avisou o motorista do fato” elimina a ambiguidade do período original, mas não expressa que o carro pertence ao motorista, porque o pronome relativo “cujo” vincula a posse ao antecedente “inspetor”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O pronome relativo “cujo” indica posse em relação ao substantivo que vem imediatamente antes dele. Na reescrita, o termo antecedente é “inspetor”, de modo que a dúvida sobre o dono desaparece, mas o veículo passa a ser do inspetor. Logo, a frase deixa de ser ambígua sem atender à ideia de que o carro era do motorista.",
+  "pegadinha": "Ver que a reescrita com “cujo” elimina a ambiguidade e esquecer de conferir se ela atribuiu o bem ao dono pretendido.",
+  "conhecimento": "O pronome “cujo” concorda com o termo seguinte, mas atribui a relação de posse ao substantivo imediatamente antecedente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-01-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Derivação parassintética versus prefixal e sufixal",
+  "dificuldade": 5,
+  "raciocinio": "Retirar separadamente o prefixo e o sufixo de cada palavra para testar se as formas intermediárias existem na língua.",
+  "enunciado": "Os vocábulos “deslealdade”, “infelizmente” e “entardecer” originam-se do mesmo processo de formação de palavras — a derivação parassintética —, uma vez que todos apresentam acréscimo de prefixo e sufixo a um radical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ter prefixo e sufixo ao mesmo tempo não basta para caracterizar a parassíntese. Só há derivação parassintética quando os dois afixos precisam entrar juntos, como em “entardecer”, pois não existem “entarde” nem “tardecer”. Em “deslealdade” e “infelizmente”, cada afixo funciona isoladamente com a base (“desleal”, “lealdade”, “infeliz”, “felizmente”), o que caracteriza derivação prefixal e sufixal.",
+  "pegadinha": "Confundir a simples presença simultânea de prefixo e sufixo na palavra pronta com a entrada obrigatória e simultânea dos dois afixos.",
+  "conhecimento": "Na parassíntese, a retirada do prefixo ou do sufixo gera forma inexistente; na derivação prefixal e sufixal, pelo menos uma das formas parciais existe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-01-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Parassíntese, derivação prefixal e sufixal e composição por aglutinação",
+  "dificuldade": 5,
+  "raciocinio": "Classificar separadamente os três processos de formação citados para confirmar se cada exemplo corresponde ao seu rótulo.",
+  "enunciado": "Diferentemente de “deslealdade” — formada por derivação prefixal e sufixal — e de “pernalta” — formada por composição por aglutinação —, o vocábulo “empobrecer” resulta de derivação parassintética, pois o prefixo e o sufixo aderem simultaneamente à base, não existindo formas autônomas com apenas um deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “deslealdade”, existem as palavras “desleal” e “lealdade”, o que mostra derivação prefixal e sufixal. Em “pernalta”, há união de dois radicais (“perna” + “alta”) com perda fonética, caracterizando composição por aglutinação. Já em “empobrecer”, nem “empobre” nem “pobrecer” existem sozinhos, confirmando a derivação parassintética.",
+  "pegadinha": "Reunir três processos diferentes de formação de palavras numa mesma frase longa para testar se o candidato confunde algum dos pares.",
+  "conhecimento": "Composição por aglutinação une radicais com perda fonética; derivação prefixal e sufixal admite formas parciais; parassíntese exige acréscimo simultâneo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-02-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Derivação regressiva versus formação de verbo denominal",
+  "dificuldade": 5,
+  "raciocinio": "Checar qual substantivo da lista designa um objeto concreto (primitivo) e não uma ação derivada de verbo.",
+  "enunciado": "Os substantivos “resgate”, “combate” e “âncora” resultam do mesmo processo de derivação regressiva (ou deverbal), pois todos se formam pela redução da terminação dos verbos correspondentes “resgatar”, “combater” e “ancorar”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Resgate” e “combate” realmente vêm dos verbos “resgatar” e “combater” por derivação regressiva, pois nomeiam ações. Com “âncora”, acontece o inverso: trata-se de um substantivo primitivo que designa um objeto concreto. Foi o verbo “ancorar” que nasceu do substantivo pelo acréscimo de sufixo.",
+  "pegadinha": "Esconder um substantivo primitivo (“âncora”) no fim de uma lista de deverbais clássicos aproveitando a existência do verbo “ancorar”.",
+  "conhecimento": "Na derivação regressiva, o substantivo de ação deriva do verbo; quando o substantivo nomeia um objeto, em regra é o verbo que deriva dele por sufixação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-02-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Critério semântico na derivação regressiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a direção da derivação está correta para substantivo de ação (verbo -> substantivo) e de objeto (substantivo -> verbo).",
+  "enunciado": "Para distinguir derivação regressiva de derivação sufixal em pares de verbo e substantivo, o critério semântico aponta, em regra, que o substantivo indicativo de ação — como “ataque” diante de “atacar” — deriva do verbo por redução de sua terminação, ao passo que o substantivo indicativo de objeto — como “âncora” diante de “ancorar” — constitui a forma primitiva que dá origem ao verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o substantivo expressa uma ação, em geral ele nasceu do verbo após a retirada da terminação verbal, como ocorre em “atacar” gerando “ataque”. Quando o substantivo nomeia um objeto concreto, como “âncora”, a tendência é que ele tenha existido primeiro, dando origem ao verbo “ancorar” por sufixação. Esse critério semântico ajuda a identificar a direção da derivação.",
+  "pegadinha": "Inverter mentalmente qual lado é primitivo e qual é derivado durante a leitura de uma frase longa com dois exemplos contrapostos.",
+  "conhecimento": "Em regra, substantivo de ação vem do verbo (regressiva), enquanto substantivo de objeto origina o verbo (sufixal).",
+  "origem": "inedita"
  }
 ];

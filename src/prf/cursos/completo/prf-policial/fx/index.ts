@@ -3362,5 +3362,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Acertar as três formas difíceis iniciais e deixar passar despercebido o particípio incorreto “intervido” no fim do período.",
   "conhecimento": "Os derivados de “vir”, como “intervir” e “sobrevir”, acompanham “vir” inclusive no particípio, cuja forma correta é “intervindo” e “sobrevindo”.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-01",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Funções do “que”",
+  "subassunto": "Advérbio de intensidade e pronome indefinido",
+  "dificuldade": 5,
+  "raciocinio": "Veja a palavra logo após “que”: se for adjetivo ou advérbio, “que” intensifica (advérbio); se for substantivo, “que” o acompanha indicando indeterminação (pronome indefinido).",
+  "enunciado": "Nas frases “Que extenso ficou o laudo pericial após a revisão!” e “Que transtorno enorme surgiu durante a escolta!”, o vocábulo “que” desempenha funções morfossintáticas distintas: na primeira, classifica-se como advérbio de intensidade, exercendo função de adjunto adverbial; na segunda, atua como pronome indefinido, por acompanhar um substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “que” reforça a característica “extenso” (um adjetivo), valendo o mesmo que “quão” ou “muito”, por isso é advérbio de intensidade e funciona como adjunto adverbial. Na segunda frase, “que” acompanha o nome “transtorno” (um substantivo) sem defini-lo com precisão, atuando como pronome indefinido. Assim, a mesma palavra muda de classe conforme o termo a que se liga.",
+  "pegadinha": "Como as duas frases são exclamativas e começam com “Que”, o candidato desatento tende a classificar ambas da mesma forma.",
+  "conhecimento": "O “que” intensificador de adjetivo ou advérbio é advérbio de intensidade; acompanhando substantivo em sentido vago, é pronome indefinido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-02",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Funções do “que”",
+  "subassunto": "Preposição acidental e partícula expletiva",
+  "dificuldade": 5,
+  "raciocinio": "Tente retirar “que” da frase: em “ter que”, ele liga os verbos no lugar de “de” (preposição acidental) e é indispensável, ao contrário da partícula de realce.",
+  "enunciado": "No período “Os inspetores tinham que conferir o lacre da carga antes da liberação do veículo”, o vocábulo “que” classifica-se como partícula expletiva de realce, razão pela qual poderia ser suprimido sem prejuízo à correção gramatical nem à estrutura sintática da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na locução “tinham que conferir”, a palavra “que” ocupa o lugar da preposição “de” (“tinham de conferir”), funcionando como preposição acidental. Se ela for apagada, a frase fica quebrada (“tinham conferir”), o que prova que não se trata de partícula de realce. A partícula expletiva só existe quando serve apenas para dar ênfase e pode sair sem estragar a estrutura.",
+  "pegadinha": "Confundir o “que” usado como ponte obrigatória em “ter que” com um “que” de enfeite que pode ser retirado da frase.",
+  "conhecimento": "Quando equivale a “a”, “de” ou “para” ligando termos, “que” é preposição acidental e não pode ser suprimido como partícula expletiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-03",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Funções do “que”",
+  "subassunto": "Substantivo e pronome interrogativo",
+  "dificuldade": 5,
+  "raciocinio": "Com determinante antes, “quê” vira substantivo tônico acentuado; em pergunta indireta equivalendo a “qual”, o “que” é pronome interrogativo.",
+  "enunciado": "Em “A versão apresentada pelo condutor tinha certo quê de improviso”, o vocábulo “quê” é um substantivo tônico, acentuado por vir acompanhado de determinante e equivaler a “alguma coisa”; já em “O chefe perguntou que rota a viatura seguiu na madrugada”, o vocábulo “que” funciona como pronome interrogativo em frase interrogativa indireta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “quê” vem precedido pelo pronome “certo” (um determinante) e tem sentido de “alguma coisa”, tornando-se substantivo monossílabo tônico e exigindo acento circunflexo. Na segunda, mesmo sem ponto de interrogação, há uma pergunta embutida (“perguntou qual rota”), na qual “que” equivale a “qual” e atua como pronome interrogativo. Ambas as classificações correspondem exatamente à norma-padrão.",
+  "pegadinha": "Achar que “quê” só vira substantivo depois do artigo “um” ou pensar que pronome interrogativo só aparece com ponto de interrogação.",
+  "conhecimento": "Qualquer determinante substantiva e acentua “quê”, e o pronome interrogativo “que” (= “qual”) ocorre tanto em perguntas diretas quanto indiretas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-04",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Funções do “que”",
+  "subassunto": "Conjunções coordenativas do “que”",
+  "dificuldade": 5,
+  "raciocinio": "Após ordem (imperativo), “que” igual a “porque” é coordenativa explicativa; entre verbos repetidos indicando soma ou insistência, “que” é coordenativa aditiva, e não integrante.",
+  "enunciado": "Nos períodos “Reduzam a velocidade na descida, que a pista está encharcada” e “O fiscal conferiu que conferiu os lacres, mas não achou irregularidade”, a palavra “que” classifica-se, respectivamente, como conjunção coordenativa explicativa e como conjunção subordinativa integrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, o verbo no imperativo (“Reduzam”) traz uma orientação seguida de justificativa, então “que” equivale a “porque” ou “pois” e é conjunção coordenativa explicativa. No segundo período, porém, “que” liga o mesmo verbo repetido (“conferiu que conferiu”) para somar e reforçar a ação, funcionando como conjunção coordenativa aditiva. Não se trata de conjunção integrante, pois não dá para trocar a segunda parte por “isso”.",
+  "pegadinha": "Validar o item inteiro porque a primeira análise (explicativa) está exata, deixando passar a troca da coordenativa aditiva por subordinativa integrante.",
+  "conhecimento": "O “que” coordenativo pode ser explicativo (= “porque”) ou aditivo (somando ações em verbos repetidos), distinto do “que” integrante substituível por “isso”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Funções do “se”",
+  "subassunto": "Conjunção causal e conjunção concessiva",
+  "dificuldade": 5,
+  "raciocinio": "Teste a substituição do “se” por “já que” (motivo já confirmado) e por “embora” (obstáculo superado), lembrando que a conjunção “se” vai além da condição.",
+  "enunciado": "O vocábulo “se” não se restringe ao valor condicional quando atua como conjunção adverbial: em “Se o laudo já apontava falha nos freios, por que o caminhão seguiu viagem?”, apresenta valor causal, equivalente a “já que”; já em “Se exausto após o plantão noturno, o servidor concluiu a escolta”, assume valor concessivo, equivalente a “embora”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, a falha nos freios não é uma hipótese, mas um fato já dado que motiva a pergunta, por isso “se” equivale a “já que” e expressa causa. Na segunda frase, o cansaço era um obstáculo que não impediu o término da tarefa, de modo que “se” equivale a “embora” (concessão). Assim, a conjunção “se” pode ir além do sentido condicional tradicional.",
+  "pegadinha": "Reduzir toda conjunção adverbial “se” ao valor de condição e rejeitar os usos causal e concessivo menos comuns.",
+  "conhecimento": "Além de condicional, a conjunção “se” pode ser causal (= “já que”), concessiva (= “embora”) ou temporal (= “quando”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-06",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Funções do “se”",
+  "subassunto": "Partícula expletiva e parte integrante do verbo",
+  "dificuldade": 5,
+  "raciocinio": "Apague o “se” nas duas frases: com verbo intransitivo de realce a frase continua certa, mas com verbo essencialmente pronominal o pronome é obrigatório.",
+  "enunciado": "Nas orações “Passaram-se três dias desde a interdição da ponte” e “O perito absteve-se de emitir parecer sem a análise completa”, a partícula “se” desempenha a mesma função expletiva de realce, podendo ser suprimida em ambos os períodos sem prejuízo à correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “passar” indica tempo decorrido e o “se” serve apenas para dar realce, podendo ser retirado sem erro (“Passaram três dias desde a interdição da ponte”). Já na segunda frase, “abster-se” é um verbo pronominal que exige o pronome para existir na conjugação, sendo o “se” parte integrante do verbo. Retirá-lo (“O perito absteve de emitir parecer”) torna a frase gramaticalmente incorreta.",
+  "pegadinha": "Estender a possibilidade de retirada da partícula expletiva ao pronome obrigatório de um verbo essencialmente pronominal.",
+  "conhecimento": "A partícula expletiva “se” pode ser suprimida sem prejuízo, enquanto a parte integrante do verbo pronominal é indispensável à conjugação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-07",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Funções do “se”",
+  "subassunto": "Pronome reflexivo como objeto indireto e pronome recíproco",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o verbo já tem objeto direto (o reflexivo vira objeto indireto, “a si mesmo”) e se a ação é trocada mutuamente entre dois sujeitos (recíproco).",
+  "enunciado": "Na oração “A servidora impôs-se metas rígidas durante a fiscalização”, o pronome reflexivo “se” exerce a função sintática de objeto indireto, pois o verbo já apresenta objeto direto explícito; já em “Os dois colegas elogiaram-se mutuamente após o encerramento da operação”, o “se” tem valor recíproco, indicando ação praticada e sofrida mutuamente pelos sujeitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro exemplo, quem impõe, impõe algo (“metas rígidas”, objeto direto) a alguém (“a si mesma”, representado por “se”), motivo pelo qual o pronome reflexivo atua como objeto indireto. No segundo exemplo, um colega elogiou o outro e vice-versa, o que caracteriza o pronome recíproco, responsável por marcar essa troca mútua de ações entre os sujeitos.",
+  "pegadinha": "Presumir que o pronome reflexivo “se” exerce sempre a função de objeto direto, esquecendo o caso com verbo transitivo direto e indireto.",
+  "conhecimento": "O pronome reflexivo “se” pode ser objeto direto, objeto indireto ou sujeito de infinitivo, e assume valor recíproco quando os sujeitos trocam ações entre si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Funções do “como”",
+  "subassunto": "Pronome relativo e função sintática",
+  "dificuldade": 5,
+  "raciocinio": "Quando “como” vem depois de “modo”, “maneira”, “jeito” ou “forma”, ele retoma esse substantivo como pronome relativo e exerce função de adjunto adverbial na oração adjetiva.",
+  "enunciado": "No período “A maneira como o motorista estacionou o caminhão bloqueou o acostamento”, o vocábulo “como” atua como pronome relativo, pois retoma o substantivo antecedente “maneira” e exerce, dentro da oração subordinada adjetiva, a função sintática de adjunto adverbial de modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sempre que aparece retomando palavras como “modo”, “maneira”, “jeito” ou “forma”, o termo “como” funciona como pronome relativo, introduzindo uma oração adjetiva (“como o motorista estacionou o caminhão”). Dentro dessa oração, ele substitui a expressão “dessa maneira”, indicando o modo como o caminhão foi estacionado, ou seja, exercendo a função de adjunto adverbial de modo.",
+  "pegadinha": "Classificar “como” apenas como conjunção conformativa ou advérbio de modo sem notar que ele retoma o substantivo antecedente “maneira”.",
+  "conhecimento": "Retomando “modo”, “maneira”, “jeito” ou “forma”, o “como” é pronome relativo e desempenha função sintática de adjunto adverbial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Funções do “como”",
+  "subassunto": "Conjunção comparativa e conjunção conformativa",
+  "dificuldade": 5,
+  "raciocinio": "Observe a estrutura “tão... como”: ela cria comparação entre dois elementos, e não ideia de acordo ou conformidade substituível por “conforme”.",
+  "enunciado": "Na frase “Nenhum equipamento detecta falhas tão depressa como os sensores instalados naquele trecho”, o termo “como” é classificado como conjunção subordinativa conformativa, podendo ser substituído por “conforme” sem alteração do sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “tão depressa como” coloca dois elementos lado a lado para compará-los em velocidade (nenhum equipamento e os sensores daquele trecho), com o verbo “detectam” subentendido no final. Por isso, “como” é conjunção subordinativa comparativa, e não conformativa. Trocar “como” por “conforme” destruiria a comparação e tornaria a frase incorreta.",
+  "pegadinha": "Confundir o valor comparativo de “como” com o valor conformativo (= “conforme”), dois dos usos mais cobrados dessa conjunção.",
+  "conhecimento": "Em correlações como “tão... como”, o “como” é conjunção comparativa e não admite substituição por “conforme”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-10",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Funções do “como”",
+  "subassunto": "Preposição acidental",
+  "dificuldade": 5,
+  "raciocinio": "Se “como” equivale a “na qualidade de” ou “por” e introduz uma característica do sujeito sem iniciar nova oração verbal, classifica-se como preposição acidental.",
+  "enunciado": "Em “Maria atuou como coordenadora da equipe durante a operação na rodovia”, o vocábulo “como” funciona como preposição acidental equivalente a “na qualidade de”, introduzindo um termo com valor de predicativo do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase, não há comparação nem segunda oração com verbo: “como” significa “na qualidade de” ou “na condição de” (“Maria atuou na qualidade de coordenadora”). Nesse papel, ele é chamado de preposição acidental e liga o verbo ao termo “coordenadora da equipe”, que atribui uma função/estado ao sujeito “Maria” (predicativo do sujeito).",
+  "pegadinha": "Enxergar “como” sempre como conjunção comparativa ou advérbio de modo e desconhecer seu uso como preposição acidental.",
+  "conhecimento": "Com o sentido de “por”, “na qualidade de” ou “na condição de”, o “como” é preposição acidental e pode introduzir predicativo, aposto ou adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-11",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Funções do “como”",
+  "subassunto": "Conjunção coordenativa aditiva",
+  "dificuldade": 5,
+  "raciocinio": "Na dupla correlativa “não só... como...”, o “como” soma termos com o valor de “e também” (conjunção aditiva), sem estabelecer comparação.",
+  "enunciado": "No período “A vistoria inspecionou não só os freios, como o sistema elétrico do veículo”, a palavra “como” atua como conjunção subordinativa comparativa, estabelecendo cotejo de igualdade entre os dois complementos verbais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A construção “não só... como...” serve para somar dois itens inspecionados (os freios e também o sistema elétrico), sem comparar um ao outro. Nesse contexto, “como” equivale a “e também” e classifica-se como conjunção coordenativa aditiva, e não subordinativa comparativa.",
+  "pegadinha": "Associar automaticamente o “como” entre dois substantivos à ideia de comparação, ignorando a correlação aditiva iniciada por “não só”.",
+  "conhecimento": "Em pares correlativos como “não só... como” e “tanto... como”, o vocábulo “como” atua como conjunção aditiva (= “e também”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-07-12",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Funções do “como”",
+  "subassunto": "Advérbio de intensidade e substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Antes de adjetivo em exclamação, “como” vale “quão” (advérbio de intensidade); já precedido de artigo (“o como”), muda de classe e vira substantivo.",
+  "enunciado": "Em “Como ficou perigosa a travessia depois da chuva!” e “A chefia exigiu que a equipe explicasse o como daquela interdição repentina”, a palavra “como” mantém em ambos os casos a classe de advérbio, expressando intensidade na primeira frase e modo na segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “como” intensifica o adjetivo “perigosa” e equivale a “quão” ou “quanto”, classificando-se realmente como advérbio de intensidade. Na segunda frase, porém, a presença do artigo “o” antes de “como” (“o como daquela interdição”) transforma a palavra em substantivo, que funciona como núcleo do objeto direto, deixando de ser advérbio.",
+  "pegadinha": "Acertar o valor de intensidade na primeira frase e achar que “o como” continua advérbio de modo apenas por lembrar a ideia de maneira.",
+  "conhecimento": "Precedido de determinante (como artigo), o vocábulo “como” passa à classe de substantivo, deixando de ser advérbio.",
+  "origem": "inedita"
  }
 ];
