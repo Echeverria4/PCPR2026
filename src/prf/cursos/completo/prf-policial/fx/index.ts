@@ -7802,5 +7802,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Acreditar que um lucro de 60% sobre o custo permite desconto de até 60% sobre o preço de venda sem prejuízo.",
   "conhecimento": "Com lucro de 60% sobre o custo (V = 1,60 × C), o desconto máximo sobre a venda sem prejuízo é 0,60 ÷ 1,60 = 3/8 = 37,5%.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-01",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Séries e sequências",
+  "subassunto": "Sequências numéricas intercaladas",
+  "dificuldade": 5,
+  "raciocinio": "Separar as posições ímpares e as posições pares em duas progressões independentes antes de localizar o 11º e o 12º termos.",
+  "enunciado": "Na sequência numérica (4, 30, 9, 26, 14, 22, ...), mantida a lei de formação, a soma do 11º termo com o 12º termo é igual a 38.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine duas filas andando lado a lado na mesma pista: enquanto a fila da esquerda avança sempre 5 passos, a da direita recua sempre 4 passos, e os números aparecem alternando uma fila e outra.\nFórmula: separe as posições ímpares e as posições pares. Em cada fila vale o termo geral da PA, an = a1 + (k − 1) × r, onde k é a posição dentro daquela fila e r é a variação fixa.\nPasso 1: na fila das posições ímpares (1º, 3º, 5º, 7º, 9º, 11º), começa em 4 e soma 5. O 11º termo é o 6º dessa fila: 4 + 5 × 5 = 4 + 25 = 29.\nPasso 2: na fila das posições pares (2º, 4º, 6º, 8º, 10º, 12º), começa em 30 e tira 4. O 12º termo é o 6º dessa fila: 30 − 5 × 4 = 30 − 20 = 10.\nPasso 3: somar os dois termos encontrados. 29 + 10 = 39.\nConclusão: a soma correta é 39, e não 38. O número 38 aparece quando se para um passo antes, somando o 9º termo (24) com o 10º termo (14).\nRegra rápida: quando os números sobem e descem sem padrão único, divida em posições ímpares e pares e conte a posição em cada fila.",
+  "pegadinha": "Apresenta 38, que é a soma do 9º com o 10º termo, capturando quem erra a contagem das posições ao estender as duas sub-sequências.",
+  "conhecimento": "Sequências intercaladas combinam duas leis de formação independentes nas posições ímpares e pares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-02",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Séries e sequências",
+  "subassunto": "Lei de formação com operações alternadas",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o ciclo alternado (+2 e ×2) entre termos consecutivos e avançar até o 8º e o 10º termos sem trocar a ordem das operações.",
+  "enunciado": "Na sucessão numérica (1, 3, 6, 8, 16, 18, ...), que obedece a uma lei de formação fixa, o 10º termo supera o 8º termo em exatamente 40 unidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num caixa que alterna dois comandos fixos na mesma ordem: primeiro soma 2 reais ao saldo e, na jogada seguinte, dobra tudo o que está lá, repetindo esse par de ações sem parar.\nFórmula: não há uma única fórmula de PA ou PG; aplica-se a regra de recorrência alternada: da posição ímpar para a par soma-se 2, e da posição par para a ímpar multiplica-se por 2.\nPasso 1: conferir a regra nos termos dados. 1 + 2 = 3; 3 × 2 = 6; 6 + 2 = 8; 8 × 2 = 16; 16 + 2 = 18.\nPasso 2: calcular do 7º ao 10º termo mantendo a alternância. 7º = 18 × 2 = 36; 8º = 36 + 2 = 38; 9º = 38 × 2 = 76; 10º = 76 + 2 = 78.\nPasso 3: calcular a diferença entre o 10º e o 8º termo. 78 − 38 = 40.\nConclusão: o 10º termo (78) supera o 8º termo (38) em exatamente 40 unidades, confirmando a afirmação.\nRegra rápida: teste a passagem de cada termo para o seguinte; se a conta alterna entre duas operações, anote a posição de cada termo para não inverter o ciclo.",
+  "pegadinha": "Quem inverte a operação após o 6º termo (somando 2 em vez de multiplicar por 2) ou erra a posição do 8º termo obtém diferença diferente de 40.",
+  "conhecimento": "Uma lei de formação pode alternar operações distintas a cada passo entre posições ímpares e pares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-03",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "PA decrescente e quantidade de termos a partir de termo intermediário",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o termo geral genérico an = ap + (n − p) × r com p = 8 e r = −3, somando 8 ao número de intervalos.",
+  "enunciado": "Em uma progressão aritmética decrescente de razão −3, o 8º termo é igual a 94 e o último termo é igual a 40. Nessas condições, essa progressão possui exatamente 19 termos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine descer uma escada de 3 em 3 degraus a partir do 8º patamar até chegar ao chão; os degraus descidos mostram quantos passos faltavam depois do 8º patamar, mas os 8 primeiros já existiam antes.\nFórmula: an = ap + (n − p) × r, onde an é o último termo, ap é um termo conhecido de posição p, n é o total de termos e r é a razão. Serve aqui porque conhecemos o 8º termo, e não o 1º.\nPasso 1: substituir an = 40, ap = 94, p = 8 e r = −3. 40 = 94 + (n − 8) × (−3).\nPasso 2: isolar o bloco com n. 40 − 94 = −54, então −54 = −3 × (n − 8).\nPasso 3: dividir por −3 e somar 8. n − 8 = (−54) ÷ (−3) = 18, logo n = 18 + 8 = 26 termos.\nConclusão: a PA tem 26 termos, e não 19. O valor 19 vem do descuido de usar (n − 1) no lugar de (n − 8), tratando o 8º termo como se fosse o 1º.\nRegra rápida: ao partir de um termo intermediário ap, use (n − p) na fórmula; usar (n − 1) só vale quando o ponto de partida é o 1º termo.",
+  "pegadinha": "Induz ao erro de substituir a8 no lugar de a1 na fórmula an = a1 + (n − 1) × r, obtendo 18 + 1 = 19 em vez de 18 + 8 = 26.",
+  "conhecimento": "Na PA decrescente (r < 0), o termo geral genérico an = ap + (n − p) × r determina a posição final sem precisar calcular a1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-04",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Termo geral genérico sem o primeiro termo",
+  "dificuldade": 5,
+  "raciocinio": "Obter a razão pela diferença entre o 14º e o 5º termos dividida por 9, e depois recuar 4 passos até a1 e avançar 11 passos até a25.",
+  "enunciado": "Em uma progressão aritmética em que o 5º termo vale 23 e o 14º termo vale 59, o 1º termo é 7 e o 25º termo é igual a 103.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense nos marcos de uma rodovia em linha reta igualmente espaçados: se você sabe onde fica o 5º marco e o 14º marco, divide a distância entre eles pelos 9 intervalos que os separam para achar o tamanho de cada passo.\nFórmula: an = ap + (n − p) × r, onde an e ap são dois termos quaisquer, n e p são suas posições e r é a razão. Serve para achar r e qualquer outro termo sem precisar ter o 1º de início.\nPasso 1: achar a razão entre o 5º e o 14º termo. 59 = 23 + (14 − 5) × r, logo 36 = 9 × r e r = 36 ÷ 9 = 4.\nPasso 2: voltar do 5º para o 1º termo (4 passos para trás). a1 = 23 − 4 × 4 = 23 − 16 = 7.\nPasso 3: avançar do 14º para o 25º termo (11 passos à frente). a25 = 59 + 11 × 4 = 59 + 44 = 103.\nConclusão: tanto o 1º termo (7) quanto o 25º termo (103) batem exatamente com o que foi afirmado.\nRegra rápida: em qualquer PA, a razão é a diferença entre os valores dividida pela diferença entre as posições.",
+  "pegadinha": "Exige conferir simultaneamente dois valores (a1 e a25); subtrair 5 razões em vez de 4 para voltar de a5 a a1 derruba o candidato.",
+  "conhecimento": "A forma genérica an = ap + (n − p) × r relaciona quaisquer dois termos da PA pela diferença de suas posições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-05",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Termos equidistantes e soma dos n termos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que 4 + 17 = 1 + 20 = 21, o que garante a1 + a20 = a4 + a17 = 54 e permite calcular S20 sem conhecer a razão.",
+  "enunciado": "Em uma progressão aritmética finita de 20 termos na qual a soma do 4º com o 17º termo é igual a 54, o cálculo da soma de todos os 20 termos prescinde do valor da razão e resulta em 540.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em 20 pesos em ordem crescente numa prateleira, formando 10 duplas das pontas para o centro: enquanto um peso da dupla cresce um passo, seu par diminui o mesmo passo, mantendo o peso de toda dupla igual.\nFórmula: Sn = (a1 + an) × n ÷ 2, onde Sn é a soma dos n termos, a1 é o primeiro e an é o último. Pela propriedade dos termos equidistantes, se p + k = 1 + n, então ap + ak = a1 + an.\nPasso 1: conferir se o 4º e o 17º termo são equidistantes dos extremos em 20 termos. 4 + 17 = 21 e 1 + 20 = 21, então a1 + a20 = a4 + a17 = 54.\nPasso 2: substituir a1 + a20 = 54 e n = 20 na soma. S20 = 54 × 20 ÷ 2 = 54 × 10 = 540.\nConclusão: não é preciso conhecer a razão (prescindir significa dispensar), e a soma vale exatamente 540, confirmando o item.\nRegra rápida: se as posições de dois termos somam n + 1, a soma deles já vale a1 + an e entra direto na fórmula da soma.",
+  "pegadinha": "Parece faltar dados por não informar a1 nem r, além de usar o verbo prescinde, que costuma confundir quem o lê como precisa.",
+  "conhecimento": "Em toda PA finita, a soma de dois termos equidistantes dos extremos é igual à soma do primeiro com o último termo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-06",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Regra das posições nos termos equidistantes",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que em 15 termos a soma constante das posições é 1 + 15 = 16, logo o par equidistante de a5 é a11, e não a10.",
+  "enunciado": "Em qualquer progressão aritmética crescente de 15 termos cuja soma do primeiro com o último termo seja 60, o 8º termo vale 30 e a soma do 5º com o 10º termo também é igual a 60.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine 15 cadeiras numeradas de 1 a 15 em fila e pares espelhados a partir das pontas: a cadeira 1 faz par com a 15, a 2 com a 14, e assim por diante; repare que os números de cada par sempre somam 16, e não 15.\nFórmula: numa PA finita de n termos, dois termos são equidistantes quando suas posições somam n + 1. O termo central de uma PA com quantidade ímpar de termos é a metade da soma dos extremos.\nPasso 1: achar a soma de posições dos pares equidistantes para n = 15. 1 + 15 = 16.\nPasso 2: testar o 8º termo (termo central). 8 + 8 = 16, logo 2 × a8 = 60 e a8 = 60 ÷ 2 = 30.\nPasso 3: testar o 5º e o 10º termo. 5 + 10 = 15, que é diferente de 16; o par correto do 5º termo é o 11º (5 + 11 = 16). Como a PA é crescente (r > 0), a10 é menor que a11, logo a5 + a10 é menor que 60.\nConclusão: o 8º termo realmente vale 30, mas a5 + a10 não é 60. O erro nasce de igualar a soma das posições a n (15) em vez de n + 1 (16).\nRegra rápida: em uma PA de n termos, a soma das posições equidistantes é sempre n + 1, nunca n.",
+  "pegadinha": "Traz o cálculo correto do termo central (a8 = 30) e esconde o erro no fim, trocando a soma das posições n + 1 (16) por n (15).",
+  "conhecimento": "Em uma PA finita de n termos, a propriedade ap + ak = a1 + an exige que p + k = n + 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-07",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Classificação da PG decrescente e oscilante",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que na PG o crescimento depende do sinal de a1 junto com q: com a1 < 0 e q > 1 os termos ficam mais negativos (decrescente), e com q < 0 e a1 ≠ 0 os sinais alternam (oscilante).",
+  "enunciado": "Uma progressão geométrica com razão maior que 1 será decrescente sempre que seu primeiro termo for negativo, enquanto qualquer progressão geométrica de primeiro termo não nulo e razão negativa será oscilante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma dívida no banco que dobra todo mês (razão 2): o saldo vai de −100 para −200, −400 e −800, ficando cada vez menor na reta numérica. Já se cada valor multiplicar por um número negativo, o sinal vive trocando entre positivo e negativo como um pêndulo.\nRegra: a classificação da PG depende do sinal do primeiro termo (a1) e do valor da razão (q). Com a1 < 0 e q > 1, multiplicar por q afasta os valores ainda mais para baixo de zero (a2 < a1), tornando a PG decrescente. Com a1 diferente de zero e q < 0, o sinal inverte a cada multiplicação, gerando uma PG oscilante.\nConclusão: as duas afirmações descrevem com exatidão os tipos de PG, sem nenhuma exceção, porque o texto já excluiu o primeiro termo nulo no segundo caso.\nRegra rápida: na PG, razão maior que 1 só cresce se o primeiro termo for positivo; com primeiro termo negativo ela decresce, e com razão negativa (e a1 diferente de zero) ela oscila.",
+  "pegadinha": "Usa termos gerais como sempre e qualquer numa tese contra a intuição (q > 1 gerando PG decrescente), levando quem associa q > 1 apenas a crescimento a marcar errado.",
+  "conhecimento": "A classificação da PG (crescente, decrescente, constante ou oscilante) depende simultaneamente da razão q e do sinal do primeiro termo a1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-08",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "PG oscilante e termo geral genérico",
+  "dificuldade": 5,
+  "raciocinio": "Achar a razão negativa q = −2 por a5 = a2 × q³, verificar o sinal de a1 e aplicar o expoente ímpar (−2)³ ao ir de a5 para a8.",
+  "enunciado": "Em uma progressão geométrica cujo 2º termo é −12 e o 5º termo é 96, o 1º termo é positivo e o 8º termo é igual a 768.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa máquina que multiplica o número por −2 a cada etapa: o valor dobra de tamanho, mas o sinal vira positivo e negativo alternadamente a cada passo dado.\nFórmula: an = ap × q elevado a (n − p), onde an e ap são termos das posições n e p e q é a razão da PG. Serve para ir de um termo conhecido a outro sem precisar começar pelo 1º.\nPasso 1: achar a razão usando o 2º e o 5º termo. 96 = (−12) × q³, logo q³ = 96 ÷ (−12) = −8, o que dá q = −2.\nPasso 2: achar o 1º termo dividindo o 2º pela razão. a1 = (−12) ÷ (−2) = 6 (positivo).\nPasso 3: achar o 8º termo a partir do 5º (3 passos). a8 = 96 × (−2)³ = 96 × (−8) = −768.\nConclusão: o 1º termo é mesmo positivo (6), mas o 8º termo vale −768, e não 768. O erro vem de ignorar o sinal negativo na potência ímpar (−2)³ = −8.\nRegra rápida: em PG de razão negativa, expoente ímpar mantém o sinal negativo e inverte o sinal do termo de partida.",
+  "pegadinha": "Acerta o sinal de a1 e erra apenas o sinal final de a8, omitindo o menos resultante de (−2)³ = −8.",
+  "conhecimento": "Na PG oscilante, a paridade da diferença de posições (n − p) determina se o sinal do termo se mantém ou se inverte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-09",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Termos equidistantes e termo médio na PG",
+  "dificuldade": 5,
+  "raciocinio": "Usar a soma de posições 3 + 7 = 1 + 9 = 5 + 5 = 10 para obter a1 × a9 = 144 e a5 = √144 = 12, multiplicando-os sem precisar da razão.",
+  "enunciado": "Em uma progressão geométrica finita de 9 termos positivos na qual o produto do 3º pelo 7º termo vale 144, o produto do 1º, do 5º e do 9º termos independe da razão e é igual a 1.728.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma balança de multiplicação com 9 peças ordenadas: ao andar para o meio, uma peça multiplica pela razão e a peça espelhada do outro lado divide pela mesma razão, então o produto das duplas espelhadas nunca muda.\nFórmula: numa PG finita de n termos, pares com soma de posições igual a n + 1 têm o mesmo produto (ap × ak = a1 × an). O termo central satisfaz am² = a1 × an.\nPasso 1: verificar a soma das posições para n = 9. 3 + 7 = 10, 1 + 9 = 10 e 5 + 5 = 10, logo a1 × a9 = a3 × a7 = 144 e a5² = 144.\nPasso 2: calcular o 5º termo sabendo que todos são positivos. a5 = √144 = 12.\nPasso 3: multiplicar o produto dos extremos pelo termo central. a1 × a5 × a9 = (a1 × a9) × a5 = 144 × 12 = 1.728.\nConclusão: o produto realmente independe da razão e resulta em 1.728, validando a afirmação.\nRegra rápida: na PG, pares de posições com soma n + 1 têm sempre o mesmo produto, e esse produto equivale ao quadrado do termo central.",
+  "pegadinha": "Parece impossível calcular o produto de três termos sem conhecer a1 nem q, levando o candidato a julgar o item errado por suposta falta de dados.",
+  "conhecimento": "Em uma PG finita de n termos positivos, o produto de termos equidistantes é constante e igual ao quadrado do termo médio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-10",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Soma finita da PG com razão fracionária",
+  "dificuldade": 5,
+  "raciocinio": "Calcular q = 1/3 e aplicar Sn = a1 × (1 − q elevado a n) ÷ (1 − q) usando expoente n = 4, e não n − 1 = 3.",
+  "enunciado": "Na progressão geométrica (2/3, 2/9, 2/27, ...), a razão é igual a 1/3 e a soma dos seus 4 primeiros termos corresponde a 26/27.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma torta fatiada em partes cada vez menores, sempre ficando com um terço do pedaço anterior; somar 4 fatias dá um pouco mais do que somar só 3, e o expoente da fórmula precisa contar todas as 4 fatias.\nFórmula: Sn = a1 × (1 − q elevado a n) ÷ (1 − q), onde a1 é o primeiro termo, q é a razão e n é a quantidade de termos somados. Serve para somar um número finito de termos de PG sem somar fração por fração.\nPasso 1: achar a razão dividindo o 2º termo pelo 1º. q = (2/9) ÷ (2/3) = (2/9) × (3/2) = 1/3.\nPasso 2: substituir a1 = 2/3, q = 1/3 e n = 4 na fórmula. S4 = (2/3) × (1 − (1/3)⁴) ÷ (1 − 1/3).\nPasso 3: simplificar, pois 1 − 1/3 = 2/3 cancela com 2/3, e 3⁴ = 81. S4 = 1 − 1/81 = 80/81.\nConclusão: a razão é 1/3, mas a soma dos 4 termos é 80/81, e não 26/27. O valor 26/27 surge ao usar expoente n − 1 = 3 em vez de n = 4, calculando só S3.\nRegra rápida: na soma finita da PG o expoente é n (e não n − 1 como no termo geral).",
+  "pegadinha": "Traz a razão correta (1/3) e apresenta 26/27, resultado exato de quem troca o expoente n por n − 1 na fórmula da soma finita.",
+  "conhecimento": "Na soma dos n primeiros termos de uma PG com q diferente de 1, o expoente da razão é o próprio número de termos n.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-11",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Soma dos infinitos termos da PG",
+  "dificuldade": 5,
+  "raciocinio": "Encontrar a razão q = 72 ÷ 120 = 0,6, confirmar que 0 < q < 1 e aplicar S = a1 ÷ (1 − q).",
+  "enunciado": "Em um ensaio de frenagem simulada, os deslocamentos sucessivos formam uma progressão geométrica infinita de primeiro termo 120 m e segundo termo 72 m. Nessas condições, a soma de todos os infinitos deslocamentos converge para 300 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma bola quicando cada vez mais baixo, subindo sempre uma fração da altura anterior: mesmo com infinitos quiques, os saltos ficam tão minúsculos que a distância total nunca passa de um limite fixo.\nFórmula: S = a1 ÷ (1 − q), onde a1 é o primeiro termo (em metros) e q é a razão (sem unidade). Serve para somar infinitos termos de uma PG quando a razão está entre 0 e 1.\nPasso 1: encontrar a razão dividindo o 2º termo pelo 1º. q = 72 ÷ 120 = 0,6 (como 0 < 0,6 < 1, a soma converge).\nPasso 2: calcular o denominador 1 − q. 1 − 0,6 = 0,4.\nPasso 3: dividir o primeiro termo pelo resultado do passo anterior. S = 120 ÷ 0,4 = 1.200 ÷ 4 = 300 m.\nConclusão: a soma infinita converge exatamente para 300 m, confirmando o enunciado.\nRegra rápida: na soma infinita de PG com 0 < q < 1, sempre subtraia a razão de 1 antes de dividir a1.",
+  "pegadinha": "Quem esquece de subtrair q de 1 e divide 120 por 0,6 encontra 200 m e marca o item como errado.",
+  "conhecimento": "A soma dos infinitos termos de uma PG com 0 < q < 1 converge para S = a1 ÷ (1 − q).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-10-12",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Equação com soma dos infinitos termos da PG",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a1 = x e q = 3/5, substituir em S = a1 ÷ (1 − q) e resolver 30 = x ÷ (2/5), chegando a x = 12.",
+  "enunciado": "Na equação x + (3/5)x + (9/25)x + ... = 30, cujo primeiro membro representa a soma dos infinitos termos de uma progressão geométrica, a razão é igual a 3/5 e a solução real é x = 18.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa caixa d'água que recebe um balde cheio de volume x e depois infinitos baldes cada vez menores, cada um com 3/5 do anterior, até totalizar 30 litros; o primeiro balde precisa ser menor que a metade do total para caber o resto.\nFórmula: S = a1 ÷ (1 − q), onde S é a soma infinita, a1 é o primeiro termo e q é a razão (com 0 < q < 1). Serve para transformar a soma infinita numa equação simples de uma incógnita.\nPasso 1: achar a razão dividindo o 2º termo pelo 1º. q = (3/5)x ÷ x = 3/5.\nPasso 2: calcular 1 − q. 1 − 3/5 = 5/5 − 3/5 = 2/5.\nPasso 3: substituir S = 30 e a1 = x na fórmula e isolar x. 30 = x ÷ (2/5), logo x = 30 × (2/5) = 60 ÷ 5 = 12.\nConclusão: a razão é de fato 3/5, mas a solução correta é x = 12, e não 18. O valor 18 aparece quando se multiplica 30 direto por q (3/5) em vez de multiplicar por 1 − q (2/5).\nRegra rápida: para achar o 1º termo a partir da soma infinita, multiplique a soma por (1 − q), nunca por q.",
+  "pegadinha": "Mantém a razão correta (3/5) e oferece x = 18, resultado de quem usa q no denominador da fórmula em vez de 1 − q.",
+  "conhecimento": "Em equações com soma infinita de PG convergente, o primeiro termo satisfaz a1 = S × (1 − q).",
+  "origem": "inedita"
  }
 ];

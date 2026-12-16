@@ -4383,5 +4383,285 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Achar que “apenas 4” denuncia erro, esquecer de inverter o sinal ≥ ou usar a condição mais frouxa x > −1.",
   "conhecimento": "Com 0 < base < 1, a desigualdade entre logaritmandos inverte e deve ser cruzada com todas as condições de existência.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-01-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Termo geral a partir de dois termos",
+  "dificuldade": 5,
+  "raciocinio": "Ache a razão dividindo a distância do 1º ao 4º posto por 3 espaços e avance 19 espaços até o 20º posto.",
+  "enunciado": "Em uma rodovia federal, postos de fiscalização foram instalados em progressão aritmética, estando o 1º no km 24 e o 4º no km 108. Nessas condições, o 20º posto localiza-se no km 584.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em postes de luz numa avenida reta. Do 1º ao 4º poste há 3 espaços entre eles, e não 4; do 1º ao 20º há 19 espaços.\nFórmula: aₙ = a₁ + (n − 1) × r, em que aₙ é o quilômetro do posto desejado, a₁ é o 1º posto, n é a posição e r é a distância fixa entre postos (em km). Ela serve porque a distância avança sempre igual.\nPasso 1: achar a distância r usando o 1º e o 4º postos. 108 − 24 = 84 km em 3 espaços; r = 84 ÷ 3 = 28 km.\nPasso 2: calcular os 19 espaços do 1º ao 20º posto. 19 × 28 = 532 km.\nPasso 3: somar com o quilômetro inicial. a₂₀ = 24 + 532 = 556 km.\nConclusão: o 20º posto fica no km 556, e não no km 584. O valor 584 surge ao multiplicar 28 por 20 espaços em vez de 19 (24 + 560).\nRegra rápida: o número de passos numa PA é sempre a diferença entre as posições (n − 1).",
+  "pegadinha": "Usar 20 intervalos em vez de 19 ao calcular o 20º termo, obtendo exatamente 584.",
+  "conhecimento": "Em uma PA, a razão entre aₖ e aₙ divide a diferença por n − k, e o termo geral é aₙ = a₁ + (n − 1) × r.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-01-2",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Número de termos até um limite",
+  "dificuldade": 5,
+  "raciocinio": "Desconte o km inicial de 450, divida pela razão 26 para achar os vãos inteiros e some 1 para incluir a 1ª câmera.",
+  "enunciado": "Em um trecho rodoviário, câmeras de monitoramento foram instaladas nos km 17, 43 e 69, mantendo-se sempre o mesmo espaçamento entre equipamentos consecutivos. Nesse padrão, até o km 450, há exatamente 17 câmeras instaladas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em estacas fincadas numa cerca com espaçamento igual. Para contar todas as estacas, você vê quantos vãos inteiros cabem e soma 1 para incluir a primeira estaca.\nFórmula: aₙ = a₁ + (n − 1) × r, em que a₁ = 17 km é a 1ª câmera, r é o espaçamento fixo e n é o total de câmeras. Ela permite achar até qual posição a sequência cabe no limite de 450 km.\nPasso 1: encontrar o espaçamento r. 43 − 17 = 26 km (e 69 − 43 = 26 km).\nPasso 2: descontar o ponto inicial do limite. 450 − 17 = 433 km disponíveis para os vãos.\nPasso 3: dividir pelos 26 km de cada vão. 433 ÷ 26 = 16 vãos inteiros (16 × 26 = 416, sobram 17 km).\nPasso 4: somar 1 para incluir a 1ª câmera. n = 16 + 1 = 17 câmeras (a 17ª fica no km 433 e a 18ª iria para o km 459).\nConclusão: há exatamente 17 câmeras até o km 450, confirmando a afirmação.\nRegra rápida: número de elementos = número de intervalos inteiros + 1.",
+  "pegadinha": "Parar nos 16 vãos inteiros e julgar errado o número 17, esquecendo de contar a 1ª câmera no km 17.",
+  "conhecimento": "Para achar quantos termos de uma PA cabem até um limite L, calcula-se a parte inteira de (L − a₁) ÷ r e soma-se 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-02-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Contagem e soma de múltiplos em intervalo",
+  "dificuldade": 5,
+  "raciocinio": "Encontre o primeiro (126) e o último (297) múltiplos de 9 no intervalo, conte n com + 1 e calcule a soma da PA.",
+  "enunciado": "No controle de lotes numerados sequencialmente de 120 a 300, há exatamente 20 lotes com número múltiplo de 9, e a soma desses números é superior a 4.200.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma prateleira de caixas numeradas onde você separa só as que pulam de 9 em 9. Ao juntar a menor caixa com a maior, todos os pares somam o mesmo valor.\nFórmula: n = (aₙ − a₁) ÷ r + 1 e Sₙ = (a₁ + aₙ) × n ÷ 2, em que a₁ é o menor múltiplo, aₙ é o maior, r = 9 é o salto e n é a quantidade. Elas contam e somam a PA sem listar tudo.\nPasso 1: achar os extremos múltiplos de 9 entre 120 e 300. 120 ÷ 9 dá 13 e sobra, então a₁ = 14 × 9 = 126; 300 ÷ 9 dá 33 e sobra, então aₙ = 33 × 9 = 297.\nPasso 2: contar quantos múltiplos existem. n = (297 − 126) ÷ 9 + 1 = 171 ÷ 9 + 1 = 19 + 1 = 20 lotes.\nPasso 3: calcular a soma da PA. S₂₀ = (126 + 297) × 20 ÷ 2 = 423 × 10 = 4.230.\nConclusão: são exatamente 20 lotes e a soma 4.230 supera 4.200, confirmando integralmente a afirmação.\nRegra rápida: em múltiplos num intervalo, ajuste os extremos antes de contar e nunca esqueça o + 1.",
+  "pegadinha": "Usar 120 e 300 na fórmula da soma dá exatos 4.200 (não superior), e esquecer o + 1 dá 19 lotes e soma 4.018,5.",
+  "conhecimento": "Os múltiplos de r num intervalo formam uma PA de razão r cujos extremos são o menor e o maior múltiplos contidos nele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-02-2",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Soma dos múltiplos em intervalo",
+  "dificuldade": 5,
+  "raciocinio": "Ajuste os extremos para 104 e 256, inclua o + 1 para achar 20 termos e aplique a soma da PA.",
+  "enunciado": "Considerando os números inteiros compreendidos entre 100 e 260, o maior múltiplo de 8 é 256, e a soma de todos os múltiplos de 8 desse intervalo é igual a 3.420.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em assentos numerados num auditório onde só entram os que saltam de 8 em 8. Se você contar só os saltos entre o primeiro e o último, esquece de incluir o primeiro assento.\nFórmula: n = (aₙ − a₁) ÷ r + 1 e Sₙ = (a₁ + aₙ) × n ÷ 2, em que a₁ é o menor múltiplo, aₙ é o maior, r = 8 é a razão e n é o total de termos. Servem para contar e somar a PA.\nPasso 1: achar o menor e o maior múltiplo de 8 entre 100 e 260. 13 × 8 = 104 e 32 × 8 = 256.\nPasso 2: calcular a quantidade de termos. n = (256 − 104) ÷ 8 + 1 = 152 ÷ 8 + 1 = 19 + 1 = 20.\nPasso 3: somar os 20 termos. S₂₀ = (104 + 256) × 20 ÷ 2 = 360 × 10 = 3.600.\nConclusão: o maior múltiplo é mesmo 256, mas a soma real é 3.600, não 3.420. O número 3.420 aparece quando se esquece o + 1 e se usa n = 19 (360 × 19 ÷ 2).\nRegra rápida: diferença dividida pela razão dá os espaços; some 1 para ter a quantidade de termos.",
+  "pegadinha": "Primeira parte verdadeira (256) baixa a guarda para o erro clássico de usar 19 termos em vez de 20 na soma.",
+  "conhecimento": "A quantidade de termos de uma PA finita é (aₙ − a₁) ÷ r + 1, e a soma é (a₁ + aₙ) × n ÷ 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-03-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Termo geral e soma dos termos",
+  "dificuldade": 5,
+  "raciocinio": "Confira o 6º termo (4 × 3⁵) e depois a soma acumulada sem esquecer o − 1 em q⁶ − 1 nem a divisão por q − 1.",
+  "enunciado": "Em uma operação rodoviária, 4 avisos foram enviados no 1º dia e, a cada dia seguinte, o número diário de avisos triplicou. Nesse ritmo, no 6º dia foram enviados 972 avisos, totalizando exatamente 1.458 avisos nos seis primeiros dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma corrente de mensagens em que cada pessoa repassa o recado para 3 novas pessoas no dia seguinte. O total acumulado junta todos os dias, não só o último.\nFórmula: aₙ = a₁ × qⁿ⁻¹ e Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), em que a₁ = 4 é o 1º dia, q = 3 é o fator que multiplica e n = 6 são os dias. Elas dão o valor de um dia e o total acumulado da PG.\nPasso 1: conferir o 6º dia. a₆ = 4 × 3⁵ = 4 × 243 = 972 avisos.\nPasso 2: calcular 3⁶ para a soma. 3⁶ = 729.\nPasso 3: aplicar a soma da PG. S₆ = 4 × (729 − 1) ÷ (3 − 1) = 4 × 728 ÷ 2 = 1.456 avisos.\nConclusão: o 6º dia tem mesmo 972 avisos, mas o total em seis dias é 1.456, e não 1.458. O valor 1.458 nasce ao esquecer o − 1 dentro dos parênteses (4 × 729 ÷ 2).\nRegra rápida: na soma de PG, nunca esqueça o − 1 em qⁿ − 1 nem a divisão por q − 1.",
+  "pegadinha": "O valor do 6º dia (972) está certo e o total 1.458 fica a apenas 2 unidades do real (1.456), exatamente pelo esquecimento do − 1.",
+  "conhecimento": "Na PG finita de razão q ≠ 1, o termo geral é aₙ = a₁ × qⁿ⁻¹ e a soma dos n primeiros termos é Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-03-2",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Comparação entre termo e soma acumulada",
+  "dificuldade": 5,
+  "raciocinio": "Calcule separadamente o 8º termo (a₈ = 5 × 2⁷) e a soma das sete primeiras horas (S₇ = 5 × (2⁷ − 1)).",
+  "enunciado": "Um sistema de monitoramento registrou 5 ocorrências na 1ª hora e, em cada hora seguinte, o dobro de ocorrências da hora anterior. Nessas condições, a quantidade registrada apenas na 8ª hora superou a soma acumulada das sete primeiras horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num cofrinho em que você dobra o depósito a cada hora. O crescimento é tão rápido que um único depósito lá na frente consegue superar tudo o que foi guardado antes.\nFórmula: aₙ = a₁ × qⁿ⁻¹ e Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), em que a₁ = 5, q = 2 e n é o número de horas. Elas permitem comparar o registro isolado da 8ª hora com o acumulado das 7 anteriores.\nPasso 1: calcular 2⁷. 2⁷ = 128.\nPasso 2: achar as ocorrências da 8ª hora. a₈ = 5 × 2⁷ = 5 × 128 = 640.\nPasso 3: achar o total acumulado das 7 primeiras horas. S₇ = 5 × (2⁷ − 1) ÷ (2 − 1) = 5 × 127 = 635.\nConclusão: os 640 registros da 8ª hora superam os 635 somados nas 7 primeiras horas, confirmando a afirmação.\nRegra rápida: numa PG positiva de razão 2, cada termo sozinho supera a soma de todos os anteriores em exatamente a₁.",
+  "pegadinha": "A intuição sugere que uma hora sozinha não vence sete horas somadas, e a palavra “apenas” parece armadilha.",
+  "conhecimento": "Em toda PG positiva de razão q = 2, Sₙ₋₁ = a₁ × (2ⁿ⁻¹ − 1) = aₙ − a₁, logo aₙ é sempre maior que Sₙ₋₁.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-04-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Três termos com soma e produto",
+  "dificuldade": 5,
+  "raciocinio": "Divida a soma 24 por 3 para achar o termo central (8), use o produto 440 para obter r = 3 e compare 11 com o dobro de 5.",
+  "enunciado": "Três equipes registraram atendimentos em progressão aritmética crescente de soma 24 e produto 440. Nessas condições, a razão da sequência é 3 e a maior marca supera o dobro da menor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em três irmãos com idades igualmente espaçadas numa balança. A idade do irmão do meio é sempre a média dos três, então dividir a soma por 3 já revela o número central.\nFórmula: representamos três termos em PA como (x − r), x e (x + r), em que x é o termo do meio e r é a razão. Na soma, − r e + r se anulam; no produto, (x − r) × (x + r) = x² − r².\nPasso 1: achar o termo central pela soma. 3 × x = 24, logo x = 24 ÷ 3 = 8.\nPasso 2: usar o produto para achar r. 8 × (8² − r²) = 440; dividindo por 8, temos 64 − r² = 55; r² = 9, logo r = 3 (PA crescente).\nPasso 3: montar os três números. 8 − 3 = 5, 8 e 8 + 3 = 11.\nConclusão: a razão é 3 e a maior marca (11) supera o dobro da menor (2 × 5 = 10), confirmando a afirmação.\nRegra rápida: em 3 termos de PA, divida a soma por 3 para achar o do meio e use x² − r² no produto.",
+  "pegadinha": "Parar no termo central (8) ou achar que “supera o dobro” é exagero sem montar os extremos 5 e 11.",
+  "conhecimento": "Três termos em PA podem ser escritos como (x − r, x, x + r), facilitando a resolução conjunta de soma e produto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-04-2",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Três termos com soma, produto e termo futuro",
+  "dificuldade": 5,
+  "raciocinio": "Ache a₂ = 10 pela soma, r = 3 pelo produto, recue para a₁ = 7 e só então avance quatro passos até a₅.",
+  "enunciado": "Os três primeiros termos de uma progressão aritmética crescente têm soma igual a 30 e produto igual a 910. Nessas condições, o quinto termo dessa progressão é igual a 22.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine três degraus seguidos de uma escada cuja soma das alturas você conhece. A média dá o degrau do meio, mas para calcular degraus futuros é preciso partir do primeiro degrau.\nFórmula: escrevemos os três primeiros termos como (x − r), x e (x + r) e depois usamos aₙ = a₁ + (n − 1) × r para avançar até o 5º termo.\nPasso 1: achar o 2º termo pela soma. 3 × x = 30, logo x = 10.\nPasso 2: usar o produto para achar r. 10 × (10² − r²) = 910; 100 − r² = 91; r² = 9, logo r = 3.\nPasso 3: identificar o 1º termo e calcular o 5º. a₁ = 10 − 3 = 7; a₅ = 7 + 4 × 3 = 7 + 12 = 19.\nConclusão: o 5º termo é 19, e não 22. O erro de 22 ocorre ao tomar o termo do meio (10) como se fosse o 1º (10 + 4 × 3) ou ao multiplicar 3 por 5 passos em vez de 4.\nRegra rápida: o x achado pela soma de três termos é sempre o 2º termo (a₂), nunca o 1º.",
+  "pegadinha": "Tratar o termo central (10) como 1º termo ou usar 5 passos a partir de 7 leva exatamente a 22 em vez de 19.",
+  "conhecimento": "Na representação simétrica (x − r, x, x + r) dos três primeiros termos, o 1º termo é x − r e o n-ésimo é a₁ + (n − 1) × r.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-05-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Termo geral com razão de sinal duplo",
+  "dificuldade": 5,
+  "raciocinio": "Note que entre a₂ e a₄ há 2 saltos (expoente par), então q² = 9 admite tanto q = 3 quanto q = −3.",
+  "enunciado": "Em uma progressão geométrica de termos reais na qual o segundo termo é 8 e o quarto termo é 72, o quinto termo é necessariamente igual a 216.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa gangorra que inverte de lado a cada passo. Dois saltos multiplicando pelo mesmo número escondem o sinal, porque tanto multiplicar por +3 duas vezes quanto por −3 duas vezes dá 9.\nFórmula: aₙ = aₖ × qⁿ⁻ᵏ, em que aₙ e aₖ são dois termos conhecidos e n − k é o número de passos entre eles. Quando o expoente é par, a raiz aceita valor positivo e negativo.\nPasso 1: achar q² entre o 2º e o 4º termo. q² = 72 ÷ 8 = 9.\nPasso 2: extrair as duas raízes reais possíveis. q = 3 ou q = −3 (o enunciado fala em termos reais, não apenas positivos).\nPasso 3: calcular o 5º termo nos dois casos. Com q = 3, a₅ = 72 × 3 = 216; com q = −3, a₅ = 72 × (−3) = −216.\nConclusão: o 5º termo pode ser 216 ou −216, o que invalida o termo “necessariamente”. O erro nasce ao ignorar a razão negativa numa PG alternada.\nRegra rápida: expoente par em q exige conferir se a PG admite razão negativa.",
+  "pegadinha": "Supor que a PG só tem termos positivos e descartar q = −3, que gera a PG real válida (−8/3, 8, −24, 72, −216).",
+  "conhecimento": "Quando n − k é par em aₙ = aₖ × qⁿ⁻ᵏ e a PG não restringe o sinal dos termos, existem duas razões reais opostas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-05-2",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Termo geral a partir de dois termos",
+  "dificuldade": 5,
+  "raciocinio": "Ache q³ = 324 ÷ 12 = 27 (q = 3), recue para a₁ = 4 e avance dois saltos de a₅ até a₇.",
+  "enunciado": "Em uma progressão geométrica de termos positivos cujo segundo termo é 12 e cujo quinto termo é 324, a soma dos dois primeiros termos é 16 e o sétimo termo supera 2.900.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa massa com fermento que multiplica de tamanho sempre pelo mesmo fator a cada hora. Sabendo o fator, você avança multiplicando para achar o futuro ou volta dividindo para achar o início.\nFórmula: aₙ = aₖ × qⁿ⁻ᵏ, em que q é a razão e n − k é a quantidade de saltos entre os termos. Serve para achar q sem precisar conhecer a₁ antes.\nPasso 1: achar a razão entre a₂ e a₅ (3 saltos). q³ = 324 ÷ 12 = 27, logo q = 3 (pois 3³ = 27 e os termos são positivos).\nPasso 2: voltar um salto para achar a₁ e somar com a₂. a₁ = 12 ÷ 3 = 4; soma = 4 + 12 = 16.\nPasso 3: avançar dois saltos a partir de a₅ para achar a₇. a₇ = 324 × 3² = 324 × 9 = 2.916.\nConclusão: a soma dos dois primeiros termos é 16 e o 7º termo (2.916) supera 2.900, confirmando a afirmação.\nRegra rápida: na PG, avance multiplicando por q e recue dividindo por q, contando só os saltos entre posições.",
+  "pegadinha": "Tomar o 12 como 1º termo (dando soma 48) ou parar no 6º termo (972) faz julgar o item errado.",
+  "conhecimento": "Em uma PG, aₙ = aₖ × qⁿ⁻ᵏ permite encontrar q entre quaisquer dois termos e caminhar nos dois sentidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-06-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Condição de PG e soma dos termos",
+  "dificuldade": 5,
+  "raciocinio": "Aplique b² = a × c para achar x = 3, monte 2, 6, 18, multiplique pela razão 3 para obter a₄ = 54 e some os quatro termos.",
+  "enunciado": "Se os números reais x − 1, x + 3 e x + 15 formam, nessa ordem, uma progressão geométrica, então o quarto termo dessa sequência é 54 e a soma dos quatro primeiros termos é 80.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense no zoom de uma foto no celular que multiplica o tamanho pelo mesmo fator a cada toque. Em três tamanhos seguidos, o do meio ao quadrado sempre iguala o primeiro multiplicado pelo terceiro.\nFórmula: em uma PG de três termos a, b e c, vale b² = a × c. Ela transforma a proporção b ÷ a = c ÷ b numa equação simples para descobrir x.\nPasso 1: aplicar a condição da PG. (x + 3)² = (x − 1) × (x + 15), que dá x² + 6x + 9 = x² + 14x − 15.\nPasso 2: cancelar x² e isolar x. 9 + 15 = 14x − 6x; 24 = 8x, logo x = 3.\nPasso 3: substituir x = 3 para montar a PG. a₁ = 2, a₂ = 6 e a₃ = 18, logo a razão é q = 6 ÷ 2 = 3.\nPasso 4: calcular o 4º termo e a soma dos quatro. a₄ = 18 × 3 = 54; S₄ = 2 + 6 + 18 + 54 = 80.\nConclusão: o 4º termo é 54 e a soma dos quatro primeiros termos é 80, confirmando a afirmação.\nRegra rápida: em três termos de PG, monte b² = a × c e multiplique pela razão, nunca pelas diferenças.",
+  "pegadinha": "Errar o sinal ao expandir (x − 1)(x + 15) ou continuar a sequência somando a última diferença (18 + 12 = 30).",
+  "conhecimento": "Três termos consecutivos a, b, c formam PG quando b² = a × c, mantendo razão constante por multiplicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-14-06-2",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Condição de PG com duas soluções",
+  "dificuldade": 5,
+  "raciocinio": "Resolva a equação do 2º grau gerada por b² = a × c para verificar se existe uma segunda raiz real válida.",
+  "enunciado": "Para que os números reais x + 2, x + 4 e 2x + 5 formem, nessa ordem, uma progressão geométrica, existe apenas um valor real possível para x, o qual gera uma sequência crescente de razão 1,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um pêndulo que pode tanto aumentar de tamanho para o mesmo lado quanto inverter o lado a cada batida. Quando a condição vira equação do 2º grau, dois valores diferentes podem funcionar.\nFórmula: numa PG de termos a, b e c, vale b² = a × c; para ax² + bx + c = 0, usamos Δ = b² − 4ac e x = (−b ± √Δ) ÷ (2a). Isso evita perder soluções negativas.\nPasso 1: aplicar b² = a × c. (x + 4)² = (x + 2) × (2x + 5), logo x² + 8x + 16 = 2x² + 9x + 10.\nPasso 2: passar tudo para um lado. x² + x − 6 = 0.\nPasso 3: resolver a equação do 2º grau. Δ = 1² − 4 × 1 × (−6) = 25; x = (−1 ± 5) ÷ 2, dando x = 2 ou x = −3.\nPasso 4: testar os dois valores. x = 2 gera (4, 6, 9), com q = 1,5; x = −3 gera (−1, 1, −1), PG válida com q = −1.\nConclusão: existem dois valores reais para x, e não apenas um. O erro ocorre ao testar só números positivos por tentativa e parar em x = 2.\nRegra rápida: se x² não se cancelar na condição de PG, resolva a equação completa para não perder a segunda raiz.",
+  "pegadinha": "Achar x = 2 por tentativa, confirmar que (4, 6, 9) é PG crescente de razão 1,5 e esquecer a raiz negativa x = −3.",
+  "conhecimento": "Quando a condição b² = a × c produz equação do 2º grau, todas as raízes que geram termos não nulos de razão constante são válidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q11-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Soma de naturais consecutivos até esgotar estoque",
+  "dificuldade": 5,
+  "raciocinio": "Ache o maior n cuja soma n × (n + 1) ÷ 2 não passa de 100 (n = 13 dá 91) e jogue a sobra (9) para o 14º dia.",
+  "enunciado": "Um posto iniciou o mês com 100 lacres, usando 1 no 1º dia e sempre um a mais a cada dia seguinte, até consumir todos os restantes quando não houve o suficiente para manter o padrão. Nessas condições, o estoque acabou no 14º dia, com o uso de exatamente 9 lacres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine montar uma pirâmide de tijolos colocando 1 na primeira fileira, 2 na segunda, 3 na terceira e assim por diante. Você completa fileiras inteiras até faltar tijolo, e na última fileira usa o que sobrou.\nFórmula: Sₙ = n × (n + 1) ÷ 2, em que n é o número de dias completos seguindo o padrão 1, 2, 3... Ela soma rapidamente todos os inteiros de 1 até n.\nPasso 1: testar quantos dias completos cabem em 100 lacres. Para n = 13: S₁₃ = 13 × 14 ÷ 2 = 91 lacres.\nPasso 2: verificar o dia seguinte. Para n = 14: S₁₄ = 14 × 15 ÷ 2 = 105 lacres, que passa do estoque de 100.\nPasso 3: achar a sobra usada no 14º dia. 100 − 91 = 9 lacres (precisaria de 14, mas só restam 9).\nConclusão: o estoque terminou no 14º dia com o uso exato de 9 lacres, confirmando a afirmação.\nRegra rápida: ache o maior n com n × (n + 1) ÷ 2 abaixo do estoque; o resto vai inteiro para o dia n + 1.",
+  "pegadinha": "Subtrair 105 − 100 = 5 em vez de 100 − 91 = 9, ou confundir o 13º dia completo com o dia em que o estoque acaba.",
+  "conhecimento": "A soma dos n primeiros números naturais é n × (n + 1) ÷ 2; o que falta para completar o dia seguinte é usado integralmente nele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q14-1",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Redução pela metade e retorno dobrando",
+  "dificuldade": 5,
+  "raciocinio": "Conte as retiradas de segunda a sábado incluindo os dois dias (6 cortes) e volte multiplicando 5 por 2⁶ = 64.",
+  "enunciado": "Em uma campanha rodoviária, uma equipe distribuiu, na segunda-feira, metade dos folhetos de um lote e, a cada dia seguinte, metade do restante do dia anterior. Se no sábado, após a distribuição do dia, restaram exatamente 5 folhetos, então o lote inicial tinha menos de 300 unidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num bolo cortado sempre ao meio todo dia. Para descobrir o tamanho do bolo inteiro a partir da última fatia, você faz o filme ao contrário, dobrando o pedaço uma vez para cada corte feito.\nFórmula: V₀ = Vₙ × 2ⁿ, em que V₀ é o lote inicial, Vₙ = 5 é o que sobrou no fim e n é o total de dias com corte pela metade. Serve porque o inverso de dividir por 2 é multiplicar por 2.\nPasso 1: contar todos os dias de distribuição, incluindo os extremos. Segunda, terça, quarta, quinta, sexta e sábado somam n = 6 dias.\nPasso 2: calcular 2⁶. 2⁶ = 64.\nPasso 3: voltar dobrando seis vezes. V₀ = 5 × 64 = 320 folhetos (5 → 10 → 20 → 40 → 80 → 160 → 320).\nConclusão: o lote inicial tinha 320 folhetos, mais que 300, contrariando a afirmação. O erro vem de contar só 5 retiradas de segunda a sábado (5 × 2⁵ = 160).\nRegra rápida: em dias consecutivos com retirada no primeiro e no último dia, conte ambos no expoente.",
+  "pegadinha": "Contar 5 intervalos entre segunda e sábado em vez de 6 distribuições, chegando a 160 unidades (menos de 300).",
+  "conhecimento": "Reduzir à metade por n etapas consecutivas equivale a dividir por 2ⁿ; o valor inicial é obtido multiplicando o resto por 2ⁿ.",
+  "origem": "inedita"
  }
 ];
