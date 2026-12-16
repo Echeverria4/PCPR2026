@@ -8282,5 +8282,725 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Assumir que um domínio com 5 elementos gera uma imagem com 5 elementos sem verificar valores de x que empatam em f(x).",
   "conhecimento": "O conjunto imagem reúne apenas os valores distintos assumidos por f(x) para x pertencente ao domínio.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-01",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Condição da base na definição e crescimento",
+  "dificuldade": 5,
+  "raciocinio": "Exigir base maior que 1 para função exponencial crescente, descartando base igual a 1 ou entre 0 e 1.",
+  "enunciado": "Para que f(x) = (k² − 3)ˣ defina uma função exponencial real crescente, é condição suficiente que k seja um número real estritamente maior que √3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa receita que multiplica o volume a cada hora; para crescer, o fator precisa ser maior que 1, pois multiplicar por 1 mantém parado e multiplicar por menos de 1 encolhe.\nFórmula: em f(x) = bˣ (b é a base e x é o expoente), a exponencial exige b > 0 e b ≠ 1; para ser crescente, ela exige b > 1.\nPasso 1: impor a condição de crescimento na base b = k² − 3. Fazemos k² − 3 > 1, o que dá k² > 4.\nPasso 2: resolver k² > 4 para valores positivos de k. Obtemos k > 2 (pois 2² = 4).\nPasso 3: testar um número maior que √3 (≈ 1,73), como k = 2. A base fica 2² − 3 = 1, violando b ≠ 1; com k = 1,8, a base fica 0,24, que é decrescente.\nConclusão: k > √3 não garante função exponencial crescente, pois inclui base 1 e base entre 0 e 1; o erro vem de testar só b > 0 e esquecer b > 1.\nRegra rápida: exponencial crescente exige base estritamente maior que 1, nunca apenas maior que 0.",
+  "pegadinha": "Confundir a condição de base positiva (b > 0) com a condição de crescimento (b > 1) e esquecer que b = 1 é proibido.",
+  "conhecimento": "A função exponencial f(x) = bˣ existe para b > 0 e b ≠ 1, sendo crescente somente quando b > 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-02",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Comparação de gráficos de bases diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a interseção em (0, 1) e inverter a desigualdade entre bases maiores que 1 quando x é negativo.",
+  "enunciado": "No plano cartesiano, os gráficos de f(x) = 3ˣ e g(x) = 9ˣ se interceptam apenas no ponto (0, 1), e a curva de f(x) permanece acima da curva de g(x) para todo x real negativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine dois carros que cruzam a linha de largada juntos; depois da linha o mais potente dispara na frente, mas antes da linha ele vinha mais atrás.\nFórmula: para b > 1, o gráfico de bˣ passa por (0, 1); com expoente negativo, b⁻ⁿ = 1 ÷ bⁿ, então base maior gera denominador maior e resultado menor.\nPasso 1: achar onde as curvas se encontram igualando 3ˣ = 9ˣ. Como 9 = 3², temos 3ˣ = 3²ˣ, logo x = 2x, o que só ocorre em x = 0, com y = 3⁰ = 1.\nPasso 2: testar um expoente negativo, como x = −1. Temos f(−1) = 3⁻¹ = 1 ÷ 3 ≈ 0,33 e g(−1) = 9⁻¹ = 1 ÷ 9 ≈ 0,11.\nPasso 3: comparar para qualquer x < 0. Como x < 0, vale 2x < x; com base 3 > 1, resulta 3²ˣ < 3ˣ, ou seja, 9ˣ < 3ˣ.\nConclusão: as curvas se cruzam somente em (0, 1) e 3ˣ fica acima de 9ˣ em todo o semieixo negativo, exatamente como afirmado.\nRegra rápida: com bases maiores que 1, a menor base fica por cima para x < 0 e por baixo para x > 0.",
+  "pegadinha": "Achar que, por 9 ser maior que 3, o gráfico de 9ˣ fica sempre acima do gráfico de 3ˣ, inclusive para x negativo.",
+  "conhecimento": "Gráficos de exponenciais crescentes cruzam-se em (0, 1) e invertem sua posição relativa quando o expoente muda de sinal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-03",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Imagem, intercepto e assíntota com translação vertical",
+  "dificuldade": 5,
+  "raciocinio": "Deslocar a imagem de 2ˣ (y > 0) em −5 unidades e calcular f(0) lembrando que 2⁰ = 1.",
+  "enunciado": "A função real f(x) = 2ˣ − 5 tem imagem dada por {y ∈ ℝ | y > −5}, intercepta o eixo das ordenadas no ponto (0, −4) e nunca atinge o valor −5, qualquer que seja o número real x.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num elevador com um batente no andar −5; ele pode descer muito perto desse nível, mas o batente nunca deixa a cabine encostar no −5.\nFórmula: na exponencial pura 2ˣ, o resultado é sempre positivo (2ˣ > 0); somar ou subtrair uma constante desloca toda a imagem e o ponto de corte no eixo y.\nPasso 1: obter a imagem partindo de 2ˣ > 0. Subtraindo 5 dos dois lados, obtemos 2ˣ − 5 > −5, logo y > −5.\nPasso 2: achar onde corta o eixo y substituindo x = 0. Calculamos f(0) = 2⁰ − 5 = 1 − 5 = −4, dando o ponto (0, −4).\nPasso 3: testar se f(x) pode valer −5. Fazendo 2ˣ − 5 = −5, obtemos 2ˣ = 0, que não tem solução real porque potência de base positiva nunca zera.\nConclusão: a imagem é {y ∈ ℝ | y > −5}, o corte no eixo y ocorre em (0, −4) e o valor −5 nunca é atingido.\nRegra rápida: em aˣ + b (com a > 0 e a ≠ 1), a imagem fica acima de b e o corte no eixo y é sempre (0, 1 + b).",
+  "pegadinha": "Trocar o corte no eixo y para (0, −5) como se fosse função do 1º grau, esquecendo que 2⁰ vale 1.",
+  "conhecimento": "A translação vertical em f(x) = aˣ + b desloca a assíntota para y = b, a imagem para y > b e o intercepto para (0, 1 + b).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-04",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Sinal negativo multiplicando a potência e crescimento",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que multiplicar uma exponencial decrescente por −1 inverte seu comportamento para crescente.",
+  "enunciado": "Por possuir base compreendida entre 0 e 1, a função real f(x) = −(1/2)ˣ é estritamente decrescente em todo o seu domínio e tem conjunto imagem formado apenas por números reais negativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma dívida no banco que cai pela metade todo mês (de −100 para −50 e depois −25); embora o valor continue negativo, seu saldo está subindo em direção a zero.\nFórmula: uma função é crescente quando, ao aumentar x, o valor de f(x) também aumenta; o sinal de menos fora da potência espelha o gráfico abaixo do eixo x.\nPasso 1: calcular valores crescentes de x em f(x) = −(1/2)ˣ. Para x = 0, f(0) = −1; para x = 1, f(1) = −0,5; para x = 2, f(2) = −0,25.\nPasso 2: observar a ordem dos resultados. Como −1 < −0,5 < −0,25, os valores de f(x) aumentam quando x aumenta, logo a função é estritamente crescente.\nPasso 3: checar a imagem. Como (1/2)ˣ é sempre positivo, −(1/2)ˣ é sempre negativo, então a imagem é mesmo {y ∈ ℝ | y < 0}.\nConclusão: a imagem está correta, mas a função é crescente, não decrescente; o erro nasce de olhar só a base 1/2 e ignorar que o sinal negativo inverte o crescimento.\nRegra rápida: sinal negativo na frente da exponencial troca crescente por decrescente e vice-versa.",
+  "pegadinha": "Olhar apenas para a base 1/2 entre 0 e 1 e classificar como decrescente, ignorando o fator −1 externo.",
+  "conhecimento": "Multiplicar uma função exponencial por número negativo reflete seu gráfico no eixo x, invertendo a monotonia e o sinal da imagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-05",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Constante e e expoente negativo",
+  "dificuldade": 5,
+  "raciocinio": "Usar e ≈ 2,718 > 1 para identificar decrescimento em e⁻ˣ e aplicar a regra de sinais no cálculo de f(−1).",
+  "enunciado": "Considere f(x) = 5 · e⁻ˣ, em que e ≈ 2,718 é a constante matemática de base natural. Essa função é estritamente decrescente em ℝ, corta o eixo das ordenadas em (0, 5) e satisfaz f(−1) < 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num café esfriando com o tempo; se você avança no relógio ele fica mais frio, mas se voltar no tempo para antes de agora ele estava muito mais quente.\nFórmula: com e ≈ 2,718 > 1, temos e⁻ˣ = (1 ÷ e)ˣ, cuja base 1 ÷ e ≈ 0,368 fica entre 0 e 1, indicando decrescimento; além disso, −(−1) = +1.\nPasso 1: confirmar o comportamento e o corte no eixo y. Como a base efetiva 1 ÷ e está entre 0 e 1, a função decresce; em x = 0, f(0) = 5 × e⁰ = 5 × 1 = 5.\nPasso 2: substituir x = −1 em f(x) = 5 · e⁻ˣ, cuidando do duplo sinal negativo. Fica f(−1) = 5 × e⁻⁽⁻¹⁾ = 5 × e¹.\nPasso 3: multiplicar usando e ≈ 2,718. Obtemos f(−1) ≈ 5 × 2,718 = 13,59.\nConclusão: o valor de f(−1) é cerca de 13,59, bem acima de 2; o número menor que 2 surge quando se esquece o jogo de sinais e se calcula 5 ÷ 2,718 ≈ 1,84.\nRegra rápida: em expoente −x, substituir x negativo deixa o expoente positivo e faz o valor crescer.",
+  "pegadinha": "Esquecer o jogo de sinais ao substituir x = −1 em e⁻ˣ e calcular 5 ÷ e ≈ 1,84 em vez de 5 × e ≈ 13,59.",
+  "conhecimento": "A constante e ≈ 2,718 é maior que 1, tornando e⁻ˣ decrescente, e o sinal negativo no expoente inverte o sinal da entrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-06",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Definição, condição da base e casos especiais",
+  "dificuldade": 5,
+  "raciocinio": "Usar a definição e b > 0 para achar b = 2, calcular os logaritmos negativos e respeitar o sinal na subtração.",
+  "enunciado": "Se o logaritmo de 16 na base b vale 4, então, adotando-se a base 10 quando omitida, o valor de (log de 0,125 na base b) − log 0,01 + (log de 1 na base b) é igual a −1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa escada com térreo e subsolo; o logaritmo conta quantos degraus de potência você subiu ou desceu, dando negativo abaixo de 1 e zero no próprio 1.\nFórmula: log de a na base b vale c quando bᶜ = a (a é o logaritmando, b é a base com b > 0 e b ≠ 1, e c é o expoente); ela serve para achar a base e cada termo.\nPasso 1: achar a base b em b⁴ = 16. Como 2⁴ = 16 e a base não pode ser negativa (descarta-se −2), temos b = 2.\nPasso 2: calcular cada termo. 0,125 = 1 ÷ 8 = 2⁻³, logo log₂ 0,125 = −3; 0,01 = 1 ÷ 100 = 10⁻², logo log 0,01 = −2; e log₂ 1 = 0.\nPasso 3: juntar os termos respeitando os sinais. (−3) − (−2) + 0 = −3 + 2 + 0 = −1.\nConclusão: a expressão vale exatamente −1, confirmando a afirmação; quem esquece de trocar o sinal em −(−2) acha −5.\nRegra rápida: transforme decimais em potências de expoente negativo e redobre a atenção ao subtrair um número negativo.",
+  "pegadinha": "Errar o sinal ao subtrair log 0,01 = −2 (fazendo −3 − 2 = −5) ou confundir log₂ 1 com 1.",
+  "conhecimento": "Pela definição bᶜ = a (com b > 0 e b ≠ 1), logaritmos de números entre 0 e 1 em base maior que 1 são negativos e log de 1 é 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-07",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Estimativa de logaritmos não exatos por intervalos",
+  "dificuldade": 5,
+  "raciocinio": "Enquadrar cada logaritmo entre potências inteiras consecutivas de sua própria base antes de comparar.",
+  "enunciado": "Os números reais a = log₃ 100 e b = log₂ 40 não são inteiros; além disso, a está compreendido entre 4 e 5 e é estritamente maior que b.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em empilhar caixas para atingir uma altura; caixas menores (base 2) precisam de mais unidades empilhadas do que caixas maiores (base 3), mesmo para uma altura menor.\nFórmula: se bⁿ < x < bⁿ⁺¹ (com base b > 1), então o logaritmo de x na base b fica estritamente entre os inteiros n e n + 1.\nPasso 1: enquadrar a = log₃ 100 usando potências de 3. Como 3⁴ = 81 e 3⁵ = 243, e 81 < 100 < 243, concluímos que 4 < a < 5.\nPasso 2: enquadrar b = log₂ 40 usando potências de 2. Como 2⁵ = 32 e 2⁶ = 64, e 32 < 40 < 64, concluímos que 5 < b < 6.\nPasso 3: comparar os dois intervalos. Como a < 5 e b > 5, temos necessariamente a < b.\nConclusão: o valor de a realmente fica entre 4 e 5, mas é menor que b, não maior; o descuido vem de comparar apenas 100 > 40 ignorando que as bases são diferentes.\nRegra rápida: nunca compare logaritmos de bases diferentes só pelo tamanho do logaritmando; enquadre cada um nas potências da própria base.",
+  "pegadinha": "Julgar que log₃ 100 > log₂ 40 apenas porque 100 é maior que 40, ignorando a diferença entre as bases 3 e 2.",
+  "conhecimento": "Logaritmos não exatos são enquadrados identificando as duas potências consecutivas da base que cercam o logaritmando.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-08",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Propriedade do quociente e expoente fracionário",
+  "dificuldade": 5,
+  "raciocinio": "Converter a subtração de logaritmos em razão x ÷ y, calcular 27^(2/3) = 9 e resolver o sistema com x − y = 40.",
+  "enunciado": "Se dois números reais positivos x e y satisfazem simultaneamente log₂₇ x − log₂₇ y = 2/3 e x − y = 40, então a soma x + y é igual a 50.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine dividir uma verba entre duas equipes em que uma recebe 9 partes e a outra 1 parte; a diferença entre elas equivale a 8 partes iguais.\nFórmula: logₐ x − logₐ y = logₐ(x ÷ y) (a é a base comum, x e y são números positivos); ela serve para juntar dois logaritmos na razão x ÷ y.\nPasso 1: juntar os logaritmos em uma fração. log₂₇(x ÷ y) = 2/3.\nPasso 2: aplicar a definição escrevendo 27 = 3³. Temos x ÷ y = 27 elevado a 2/3 = (3³) elevado a 2/3 = 3² = 9, logo x = 9y.\nPasso 3: substituir x = 9y em x − y = 40. Fica 9y − y = 40, então 8y = 40, dando y = 5 e x = 9 × 5 = 45.\nPasso 4: calcular a soma pedida. x + y = 45 + 5 = 50.\nConclusão: a soma é exatamente 50; quem confunde potência com multiplicação faz 27 × 2 ÷ 3 = 18 e chega a um valor errado.\nRegra rápida: subtração de logaritmos de mesma base vira divisão; em expoente fracionário, fatore a base para cortar o denominador.",
+  "pegadinha": "Calcular 27 elevado a 2/3 multiplicando 27 por 2/3 (= 18) em vez de extrair a raiz cúbica e elevar ao quadrado (= 9).",
+  "conhecimento": "A diferença de logaritmos de mesma base corresponde ao logaritmo do quociente dos logaritmandos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-09",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Desdobramento log 5 = 1 − log 2 e composição decimal",
+  "dificuldade": 5,
+  "raciocinio": "Usar log 5 = 1 − log 2 e decompor 250 = 1.000 ÷ 4 (ou 5² × 10) sem esquecer de multiplicar log 2 por 2.",
+  "enunciado": "Adotando-se a aproximação log 2 = 0,30 na base decimal, conclui-se que log 5 = 0,70 e que o valor aproximado de log 250 é 2,70.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em trocar uma nota de 10 reais em duas de 5; saber o valor de 2 permite achar o de 5 tirando do 10, mas ao dividir por 4 é preciso descontar o 2 duas vezes.\nFórmula: na base 10, log 10 = 1, log(b ÷ c) = log b − log c e log(bⁿ) = n × log b; daí vem o atalho log 5 = log(10 ÷ 2) = 1 − log 2.\nPasso 1: conferir log 5. Fazemos log 5 = 1 − 0,30 = 0,70 (primeira parte correta).\nPasso 2: reescrever 250 usando potências de 10 e 2. Como 250 = 1.000 ÷ 4 = 10³ ÷ 2², aplicamos quociente e potência: log 250 = log 10³ − log 2² = 3 − 2 × log 2.\nPasso 3: substituir log 2 = 0,30. Obtemos log 250 = 3 − 2 × 0,30 = 3 − 0,60 = 2,40.\nConclusão: o valor aproximado de log 250 é 2,40, e não 2,70; o número 2,70 é o valor de log 500 e aparece quando se subtrai log 2 apenas uma vez em vez de duas.\nRegra rápida: em 250 = 1.000 ÷ 4, lembre que 4 = 2², então subtraia duas vezes o log 2 do número 3.",
+  "pegadinha": "Fazer log 250 = 3 − 0,30 = 2,70, esquecendo que 1.000 ÷ 250 = 4 = 2² exige subtrair 2 × log 2.",
+  "conhecimento": "Na base 10, log 5 = 1 − log 2 e números compostos por 5 e potências de 10 podem ser escritos em função de log 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-10",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Combinação de produto/quociente e erro da soma no logaritmando",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que a soma/subtração externa vira produto/quociente interno, mas não existe regra para abrir log(a + b).",
+  "enunciado": "A expressão log₂ 20 + log₂ 6 − log₂ 15 − log₂ 2 equivale a 2; contudo, pelo mesmo raciocínio aditivo, log₂(12 + 4) pode ser decomposto como log₂ 12 + log₂ 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em cupons que multiplicam e dividem o valor de uma compra; somar ou tirar cupons combina os fatores por multiplicação e divisão, nunca somando os preços dentro de um só cupom.\nFórmula: logₐ b + logₐ c − logₐ d − logₐ e = logₐ((b × c) ÷ (d × e)); atenção: não existe propriedade para abrir logₐ(b + c).\nPasso 1: calcular a primeira expressão colocando os termos somados no numerador e os subtraídos no denominador. (20 × 6) ÷ (15 × 2) = 120 ÷ 30 = 4.\nPasso 2: achar o logaritmo de 4 na base 2. Como 2² = 4, a primeira parte vale 2 (correta).\nPasso 3: testar a segunda igualdade. De um lado, log₂(12 + 4) = log₂ 16 = 4; do outro, log₂ 12 + log₂ 4 = log₂(12 × 4) = log₂ 48, que fica entre 5 e 6 (pois 2⁵ = 32 e 2⁶ = 64).\nConclusão: 4 é diferente de log₂ 48, tornando falsa a decomposição final; o erro é estender a regra do produto para uma soma dentro dos parênteses.\nRegra rápida: soma fora do logaritmo vira multiplicação dentro; soma dentro do logaritmo não se separa.",
+  "pegadinha": "Aceitar a falsa distributiva log(a + b) = log a + log b após confirmar corretamente a primeira conta.",
+  "conhecimento": "Logaritmo converte multiplicação em soma e divisão em subtração, mas não se distribui sobre adição no logaritmando.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-11",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Propriedade da potência na base e no logaritmando",
+  "dificuldade": 5,
+  "raciocinio": "Fatorar base e logaritmando na mesma potência prima e aplicar expoente do logaritmando dividido pelo expoente da base.",
+  "enunciado": "Sendo x = log₈(1/32) e y = log₂₅ 125, conclui-se que x é um número racional negativo, y supera 1 e o produto x · y é exatamente igual a −5/2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em duas engrenagens ligadas; quando você mede o giro das duas usando a mesma referência de dentes, a razão entre os giros sai direta.\nFórmula: quando base e logaritmando são potências do mesmo número, log de aⁿ na base aᵐ vale n ÷ m (expoente de cima dividido pelo expoente da base).\nPasso 1: calcular x = log₈(1/32) na base comum 2. Como 8 = 2³ e 1/32 = 2⁻⁵, temos x = (−5) ÷ 3 = −5/3 (racional negativo).\nPasso 2: calcular y = log₂₅ 125 na base comum 5. Como 25 = 5² e 125 = 5³, temos y = 3 ÷ 2 = 1,5 (maior que 1).\nPasso 3: multiplicar x por y. (−5/3) × (3/2) = (−15) ÷ 6 = −5/2 (os fatores 3 se cancelam).\nConclusão: todas as três partes batem com o enunciado; quem inverte a fração e põe o expoente da base em cima acha (−3/5) × (2/3) = −2/5.\nRegra rápida: expoente do logaritmando sobe no numerador; expoente da base desce para o denominador.",
+  "pegadinha": "Inverter a razão dos expoentes (colocando o expoente da base no numerador) ou esquecer o sinal negativo de 1/32 = 2⁻⁵.",
+  "conhecimento": "Pelo desdobramento da propriedade da potência, o logaritmo de aⁿ na base aᵐ equivale a n ÷ m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-12-12",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmos",
+  "subassunto": "Mudança de base combinada com produto e potência",
+  "dificuldade": 5,
+  "raciocinio": "Passar log₆ 20 para a base 5, fatorar 20 = 2² × 5 e 6 = 2 × 3 e usar log₅ 5 = 1.",
+  "enunciado": "Admitindo-se que log₅ 2 = a e log₅ 3 = b, é correto expressar log₆ 20 em função de a e b por meio da razão (2a + 1) ÷ (a + b).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine medir uma receita numa xícara desconhecida usando uma xícara padrão que você tem em casa; você divide o ingrediente desejado pela capacidade da xícara nova.\nFórmula: log de N na base B = (log de N na base C) ÷ (log de B na base C), em que N é o logaritmando, B a base antiga e C a base nova; ela passa tudo para a base 5.\nPasso 1: trocar log₆ 20 para a base 5 (a mesma dos dados). Fica log₆ 20 = (log₅ 20) ÷ (log₅ 6).\nPasso 2: abrir o numerador fatorando 20 = 2² × 5. Temos log₅ 20 = log₅ 2² + log₅ 5 = 2 × log₅ 2 + 1 = 2a + 1.\nPasso 3: abrir o denominador fatorando 6 = 2 × 3. Temos log₅ 6 = log₅ 2 + log₅ 3 = a + b.\nPasso 4: montar a razão final. log₆ 20 = (2a + 1) ÷ (a + b).\nConclusão: a expressão algébrica está exatamente correta; os erros comuns são inverter a fração ou esquecer o +1 vindo de log₅ 5.\nRegra rápida: na mudança de base, o logaritmando vai em cima, a base antiga vai embaixo e log da base na própria base vale 1.",
+  "pegadinha": "Esquecer o termo +1 correspondente a log₅ 5 ao fatorar 20 = 2² × 5 ou inverter numerador e denominador na mudança de base.",
+  "conhecimento": "A mudança de base permite reescrever qualquer logaritmo na base fornecida nos dados, combinando-se com fatoração e propriedades operatórias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-01",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Definição de logaritmo",
+  "subassunto": "Logaritmo negativo com logaritmando decimal e expressão algébrica",
+  "dificuldade": 5,
+  "raciocinio": "Transformar cada decimal em potência de expoente negativo da base e substituir com cuidado nos sinais.",
+  "enunciado": "Considere os números reais x = log₅ 0,04 e y = log₂ 0,125. Nessas condições, o valor numérico da expressão x² − y é estritamente igual a 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um termômetro abaixo de zero. Quando você precisa dividir 1 pela base repetidas vezes para chegar a um número decimal pequeno, o expoente desce para o lado negativo.\nFórmula: log de a na base b = c significa b elevado a c = a, em que b é a base, a é o logaritmando e c é o expoente procurado. Ela transforma cada logaritmo em uma potência conhecida.\nPasso 1: transformar os decimais em frações. 0,04 = 4 ÷ 100 = 1 ÷ 25 = 5⁻² e 0,125 = 125 ÷ 1.000 = 1 ÷ 8 = 2⁻³.\nPasso 2: achar x e y pela definição. x = log₅ 5⁻² = −2 e y = log₂ 2⁻³ = −3.\nPasso 3: substituir na expressão x² − y cuidando dos sinais. (−2)² − (−3) = 4 + 3 = 7.\nConclusão: o resultado final é 7, exatamente o que a frase afirmou.\nRegra rápida: decimal menor que 1 em base maior que 1 gera logaritmo negativo; ao substituir, proteja o sinal com parênteses.",
+  "pegadinha": "Errar o sinal ao elevar −2 ao quadrado ou ao subtrair o valor negativo −3.",
+  "conhecimento": "Pela definição, log de a na base b = c equivale a b elevado a c = a, admitindo expoentes negativos quando 0 < a < 1 e b > 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-02",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Definição e condição de existência",
+  "subassunto": "Determinação da base desconhecida com descarte de raiz negativa",
+  "dificuldade": 5,
+  "raciocinio": "Resolver b² = 16 pela definição e aplicar a condição de existência da base (b > 0 e b ≠ 1).",
+  "enunciado": "No conjunto dos números reais, a igualdade log de 16 na base b = 2 admite exatamente dois valores válidos para a base b, cuja soma resulta em zero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em achar o lado de um piso quadrado de 16 m². A conta do quadrado gera +4 e −4, mas um piso real não pode ter lado negativo; na base do logaritmo existe a mesma trava.\nFórmula: log de a na base b = c equivale a b elevado a c = a, com condição de existência obrigatória: a > 0, b > 0 e b ≠ 1. Ela impede bases negativas ou iguais a 1.\nPasso 1: aplicar a definição na igualdade. b² = 16.\nPasso 2: resolver a equação do segundo grau. b = 4 ou b = −4.\nPasso 3: testar a condição de existência da base (b > 0 e b ≠ 1). O valor b = 4 serve, mas b = −4 é proibido e deve ser descartado.\nConclusão: existe apenas um valor válido para b (o 4), e não dois. Quem afirmou dois valores com soma zero esqueceu a restrição b > 0.\nRegra rápida: achou raiz negativa para a base do logaritmo, descarte na hora pela condição de existência.",
+  "pegadinha": "Aceitar b = −4 como solução de b² = 16 e somar 4 + (−4) = 0, esquecendo que a base precisa ser positiva.",
+  "conhecimento": "A base de um logaritmo real deve satisfazer simultaneamente b > 0 e b ≠ 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-03",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Casos especiais de logaritmos",
+  "subassunto": "Identidades log de b na base b = 1 e log de 1 na base b = 0 com restrição na base",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que k > 1 garante a existência da base e substituir os dois casos especiais na expressão.",
+  "enunciado": "Para qualquer número real k estritamente maior que 1, o valor da expressão (log de k na base k + log de 1 na base k) × log₁₀ 100 independe de k e é sempre igual a 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma régua que marca 0 no ponto de partida e 1 no primeiro passo padrão. Qualquer que seja o tamanho do passo escolhido acima de 1, essas duas marcas nunca mudam de lugar.\nFórmula: para qualquer base b > 0 e b ≠ 1, valem os casos especiais log de b na base b = 1 e log de 1 na base b = 0, além da definição 10 elevado a c = 100. Elas resolvem sem precisar saber k.\nPasso 1: conferir a condição de existência da base. Como k > 1, garante-se k > 0 e k ≠ 1, então todos os logaritmos existem.\nPasso 2: aplicar os casos especiais dentro dos parênteses. log de k na base k = 1 e log de 1 na base k = 0; somando, 1 + 0 = 1.\nPasso 3: calcular o logaritmo decimal e multiplicar. Como 10² = 100, log₁₀ 100 = 2; logo, 1 × 2 = 2.\nConclusão: o resultado dá 2 para todo k > 1, confirmando a afirmação.\nRegra rápida: base igual ao logaritmando vale 1 e logaritmo de 1 vale 0, desde que a base seja positiva e diferente de 1.",
+  "pegadinha": "Desconfiar das palavras “qualquer” e “sempre”, sem notar que k > 1 já exclui o caso proibido k = 1.",
+  "conhecimento": "Para toda base válida (b > 0 e b ≠ 1), tem-se sempre log de b na base b = 1 e log de 1 na base b = 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-04",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmo não exato",
+  "subassunto": "Enquadramento de dois logaritmos entre inteiros consecutivos e soma de intervalos",
+  "dificuldade": 5,
+  "raciocinio": "Cercar cada logaritmando entre duas potências consecutivas da respectiva base e somar os extremos.",
+  "enunciado": "Sem recorrer a aproximações decimais prontas, conclui-se que o número real M = log₃ 50 + log₄ 20 situa-se estritamente entre os números inteiros 5 e 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine saber apenas entre quais andares duas pessoas moram, sem o número exato. Se uma está entre o 3º e o 4º e a outra entre o 2º e o 3º, a soma fica entre 5 e 7.\nFórmula: se a base b > 1 e b elevado a n < a < b elevado a (n + 1), então n < log de a na base b < n + 1. Essa regra enquadra logaritmos não exatos entre dois inteiros vizinhos.\nPasso 1: enquadrar log₃ 50 usando potências de 3. Como 3³ = 27 e 3⁴ = 81, temos 27 < 50 < 81, logo 3 < log₃ 50 < 4.\nPasso 2: enquadrar log₄ 20 usando potências de 4. Como 4² = 16 e 4³ = 64, temos 16 < 20 < 64, logo 2 < log₄ 20 < 3.\nPasso 3: somar os menores extremos e os maiores extremos. 3 + 2 < M < 4 + 3, resultando em 5 < M < 7.\nConclusão: M está mesmo estritamente entre 5 e 7, validando a afirmação.\nRegra rápida: para logaritmo não exato, cerque o número entre duas potências seguidas da base e opere os extremos.",
+  "pegadinha": "Tentar somar as bases ou os logaritmandos diretamente, ou errar as potências de 3 e de 4.",
+  "conhecimento": "Quando um logaritmo em base b > 1 não é exato, seu valor fica entre os dois expoentes inteiros consecutivos cujas potências cercam o logaritmando.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-05",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Logaritmo não exato",
+  "subassunto": "Enquadramento de logaritmo decimal e comparação com logaritmo exato",
+  "dificuldade": 5,
+  "raciocinio": "Enquadrar log₁₀ 5.000 entre 3 e 4, calcular log₂ 16 = 4 e verificar o sinal da diferença.",
+  "enunciado": "No conjunto dos números reais, a diferença log₁₀ 5.000 − log₂ 16 resulta em um valor estritamente positivo, compreendido entre 0 e 1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em encher um balde de 4 litros usando um galão que tem mais de 3 litros, mas menos de 4 litros. Sempre vai faltar água para completar o balde, deixando a diferença negativa.\nFórmula: na base b > 1, se b elevado a n < a < b elevado a (n + 1), então n < log de a na base b < n + 1; e log₂ a = c significa 2 elevado a c = a. Isso permite comparar os dois termos.\nPasso 1: enquadrar log₁₀ 5.000 entre potências de 10. Como 10³ = 1.000 e 10⁴ = 10.000, temos 3 < log₁₀ 5.000 < 4.\nPasso 2: calcular log₂ 16 pela definição. Como 2⁴ = 16, temos log₂ 16 = 4.\nPasso 3: subtrair 4 dos extremos do intervalo. 3 − 4 < log₁₀ 5.000 − 4 < 4 − 4, ou seja, entre −1 e 0.\nConclusão: a diferença é negativa (entre −1 e 0), não positiva. O erro nasce de contar os 4 algarismos de 5.000 e achar que log₁₀ 5.000 passa de 4.\nRegra rápida: número com 4 algarismos fica abaixo de 10⁴, então seu logaritmo na base 10 está entre 3 e 4.",
+  "pegadinha": "Confundir a quantidade de algarismos de 5.000 (quatro) com o inteiro imediatamente inferior ao seu logaritmo decimal.",
+  "conhecimento": "Na base 10, qualquer número entre 1.000 e 10.000 possui logaritmo estritamente entre 3 e 4.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-06",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedade do quociente e potência",
+  "subassunto": "Subtração de logaritmos na mesma base seguida de desdobramento do expoente da base",
+  "dificuldade": 5,
+  "raciocinio": "Unir a subtração em um quociente único (192 ÷ 6 = 32) e converter base e logaritmando para potências de 2.",
+  "enunciado": "Ao simplificar a expressão K = log₁₆ 192 − log₁₆ 6 pelas propriedades operatórias dos logaritmos, obtém-se exatamente o número racional 5/4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em medir duas peças com réguas diferentes. Primeiro você junta a diferença em uma única divisão; depois converte tudo para a mesma unidade (potências de 2) para comparar os expoentes.\nFórmula: log de b − log de c = log de (b ÷ c) na mesma base, e log na base (a elevado a m) de (b elevado a n) = (n ÷ m) × log de b na base a. Elas reduzem a conta a uma fração.\nPasso 1: aplicar a propriedade do quociente na base 16. log₁₆ 192 − log₁₆ 6 = log₁₆ (192 ÷ 6) = log₁₆ 32.\nPasso 2: reescrever 16 e 32 como potências de 2. 16 = 2⁴ e 32 = 2⁵.\nPasso 3: aplicar o desdobramento da potência. log na base 2⁴ de 2⁵ = (5 ÷ 4) × log₂ 2 = (5 ÷ 4) × 1 = 5/4.\nConclusão: o valor da expressão é 5/4, exatamente o que o enunciado afirmou.\nRegra rápida: expoente do logaritmando vai no numerador e expoente da base vai no denominador.",
+  "pegadinha": "Inverter os expoentes ao retirar da base e do logaritmando, chegando erroneamente a 4/5.",
+  "conhecimento": "A diferença de logaritmos de mesma base vira logaritmo do quociente, e expoentes na base e no logaritmando saem multiplicando como razão n ÷ m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-07",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedade do quociente",
+  "subassunto": "Relação algébrica entre variáveis com expoente fracionário",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a propriedade do quociente para obter x ÷ y = 27 elevado a 2/3 e calcular a potência fracionária, sem multiplicar 27 por 2/3.",
+  "enunciado": "Se x e y são números reais estritamente positivos que satisfazem a equação log₂₇ x − log₂₇ y = 2/3, então se verifica necessariamente a relação x = 18y.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no crescimento por juros compostos em vez de parcelas fixas. O valor do logaritmo funciona como expoente que aplica raízes e potências na base, nunca como um multiplicador simples.\nFórmula: log de x − log de y = log de (x ÷ y) na mesma base, e log de z na base a = c equivale a a elevado a c = z. Elas transformam a subtração em uma potência da base 27.\nPasso 1: juntar os logaritmos pela propriedade do quociente. log₂₇ (x ÷ y) = 2/3.\nPasso 2: aplicar a definição de logaritmo. x ÷ y = 27 elevado a 2/3.\nPasso 3: calcular a potência fracionária escrevendo 27 = 3³. (3³) elevado a 2/3 = 3² = 9; logo x ÷ y = 9 e x = 9y.\nConclusão: a relação verdadeira é x = 9y, não x = 18y. O número 18 vem do erro de multiplicar 27 × (2 ÷ 3) = 18 em vez de elevar 27 a 2/3.\nRegra rápida: ao tirar o logaritmo, a base sempre recebe o resultado como expoente, jamais como fator de multiplicação.",
+  "pegadinha": "Multiplicar a base 27 pela fração 2/3 (achando 18) em vez de calcular a potência 27 elevado a 2/3 (= 9).",
+  "conhecimento": "Após reunir a diferença em log de (x ÷ y) na base b = c, obtém-se x ÷ y = b elevado a c.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-08",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedade do quociente na base 10",
+  "subassunto": "Desdobramento envolvendo log 5 = 1 − log 2 aplicado a múltiplos de 5",
+  "dificuldade": 5,
+  "raciocinio": "Escrever 250 como 1.000 ÷ 4 (ou 10 × 5²) e aplicar quociente e potência na base 10.",
+  "enunciado": "Adotando a base 10 e considerando que log 2 = a, conclui-se que o valor de log 250, expresso unicamente em função de a, corresponde a 3 − 2a.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine calcular o preço de 250 gramas quando você só sabe o preço do quilo (1.000 g) e de um quarto dele. Em vez de quebrar em vários pedacinhos difíceis, você divide 1.000 por 4.\nFórmula: na base 10, log (b ÷ c) = log b − log c e log (b elevado a n) = n × log b, ou ainda log 5 = 1 − log 2. Elas permitem escrever 250 usando apenas potências de 10 e de 2.\nPasso 1: reescrever 250 como quociente de potências de 10 e 2. 250 = 1.000 ÷ 4 = 10³ ÷ 2².\nPasso 2: aplicar as propriedades do quociente e da potência. log 250 = log 10³ − log 2² = 3 × log 10 − 2 × log 2.\nPasso 3: substituir log 10 = 1 e log 2 = a. 3 × 1 − 2 × a = 3 − 2a.\nConclusão: o valor de log 250 em função de a é realmente 3 − 2a.\nRegra rápida: sempre que aparecer 5, 25 ou 250 na base 10, troque por frações de potências de 10 divididas por potências de 2.",
+  "pegadinha": "Fatorar 250 = 2 × 5³ e travar por não substituir log 5 por 1 − log 2, ou errar o sinal ao distribuir.",
+  "conhecimento": "Na base 10, log 5 = log (10 ÷ 2) = 1 − log 2, o que permite expressar logaritmos de potências e múltiplos de 5 em função de log 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-09",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedades do produto e do quociente",
+  "subassunto": "Combinação de múltiplas somas e subtrações de logaritmos na mesma base",
+  "dificuldade": 5,
+  "raciocinio": "Colocar todos os logaritmandos dos termos somados no numerador e todos os dos termos subtraídos no denominador.",
+  "enunciado": "Aplicando as propriedades operatórias dos logaritmos na mesma base, verifica-se que o valor da expressão log₂ 12 + log₂ 20 − log₂ 15 − log₂ 4 é igual a 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no caixa de um posto com duas entradas e duas retiradas. Cada sinal de menos representa uma saída que divide o resultado; nenhuma retirada pode virar entrada por descuido de sinal.\nFórmula: log b + log c − log d − log e = log [(b × c) ÷ (d × e)] na mesma base. Todos os termos com sinal de mais multiplicam em cima, e todos os termos com sinal de menos multiplicam embaixo.\nPasso 1: agrupar os termos positivos no numerador e os negativos no denominador. (12 × 20) ÷ (15 × 4) = 240 ÷ 60 = 4.\nPasso 2: aplicar a base 2 ao resultado único. log₂ 4.\nPasso 3: achar o expoente pela definição. Como 2² = 4, temos log₂ 4 = 2.\nConclusão: a expressão vale 2, e não 6. O valor 6 surge quando se troca o sinal do último termo (−log₂ 4 virando +log₂ 4), somando 4 + 2 = 6.\nRegra rápida: em uma mistura de somas e subtrações na mesma base, todo termo com sinal de menos vai para o denominador.",
+  "pegadinha": "Tratar − log₂ 15 − log₂ 4 como −(log₂ 15 − log₂ 4), invertendo o 4 para o numerador e obtendo log₂ 64 = 6.",
+  "conhecimento": "Na combinação de somas e subtrações de logaritmos de mesma base, o produto dos termos positivos divide-se pelo produto de todos os termos negativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-10",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedade do produto",
+  "subassunto": "Distinção entre log(a + b) e log a + log b e existência de contraexemplo",
+  "dificuldade": 5,
+  "raciocinio": "Usar log₁₀ a + log₁₀ b = log₁₀ (a × b) e testar se existe par positivo com a + b = a × b (como a = 2 e b = 2).",
+  "enunciado": "Para quaisquer números reais estritamente positivos a e b, o valor de log₁₀ (a + b) nunca coincide com a soma log₁₀ a + log₁₀ b, independentemente dos valores atribuídos a essas variáveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na afirmação de que somar dois números nunca dá o mesmo que multiplicá-los. Quase sempre são resultados distintos, mas 2 + 2 e 2 × 2 dão 4, derrubando qualquer regra com “nunca”.\nFórmula: log₁₀ a + log₁₀ b = log₁₀ (a × b), para a > 0 e b > 0. Logo, log₁₀ (a + b) coincide com log₁₀ a + log₁₀ b sempre que a + b for igual a a × b.\nPasso 1: testar o contraexemplo simples a = 2 e b = 2, ambos positivos.\nPasso 2: calcular o primeiro lado. log₁₀ (2 + 2) = log₁₀ 4.\nPasso 3: calcular o segundo lado pela propriedade do produto. log₁₀ 2 + log₁₀ 2 = log₁₀ (2 × 2) = log₁₀ 4.\nConclusão: os dois lados coincidem para a = b = 2 (e para todo par com a + b = a × b). O item exagera ao afirmar que eles nunca coincidem, confundindo “não vale sempre” com “nunca vale”.\nRegra rápida: log (a + b) não é igual a log a + log b em geral, mas pode coincidir em casos específicos como a = b = 2.",
+  "pegadinha": "Decorar que log(a + b) ≠ log a + log b como proibição absoluta e marcar Certo, ignorando o contraexemplo a = b = 2.",
+  "conhecimento": "A identidade geral é log a + log b = log (a × b), de modo que a igualdade com log (a + b) não é regra geral, mas ocorre sempre que a + b = a × b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-11",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedade da mudança de base",
+  "subassunto": "Mudança de base combinada com decomposição de produto",
+  "dificuldade": 5,
+  "raciocinio": "Passar log₃ 35 para a base 7 colocando o logaritmando 35 em cima e a base 3 embaixo, depois abrir 35 = 7 × 5.",
+  "enunciado": "Sabendo que log₇ 5 = p e log₇ 3 = q, conclui-se, pela propriedade da mudança de base, que o valor de log₃ 35 equivale à razão q ÷ (1 + p).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em comparar o peso de duas caixas usando um peso-padrão único na balança. A caixa que você quer medir fica no topo da divisão, e a nova referência (a base antiga) fica embaixo.\nFórmula: log de b na base a = (log de b na base c) ÷ (log de a na base c) e log de (x × y) = log x + log y. Elas trazem log₃ 35 para a base 7, que é a base dos dados.\nPasso 1: aplicar a mudança para a base 7. log₃ 35 = (log₇ 35) ÷ (log₇ 3).\nPasso 2: decompor 35 = 7 × 5 no numerador. log₇ 35 = log₇ 7 + log₇ 5 = 1 + p.\nPasso 3: substituir log₇ 3 = q no denominador. log₃ 35 = (1 + p) ÷ q.\nConclusão: a razão correta é (1 + p) ÷ q, não q ÷ (1 + p). O resultado errado do item aparece quando se inverte numerador e denominador na mudança de base.\nRegra rápida: na mudança de base, o logaritmando antigo sobe para o numerador e a base antiga desce para o denominador.",
+  "pegadinha": "Inverter a fórmula da mudança de base, colocando log₇ 3 no numerador e log₇ 35 no denominador.",
+  "conhecimento": "Na mudança de base, log de b na base a é a razão entre o logaritmo do logaritmando b e o logaritmo da base a na nova base escolhida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-13-12",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedade da mudança de base e potência",
+  "subassunto": "Produto de logaritmos com bases trocadas e cancelamento de fatores",
+  "dificuldade": 5,
+  "raciocinio": "Passar ambos os logaritmos para a base 10, fatorar 8, 9 e 27 em potências de 2 e 3 e cancelar log 2 e log 3.",
+  "enunciado": "Mesmo sem conhecer os valores decimais de log 2 e log 3, é possível determinar exatamente o produto log₉ 8 × log₂ 27, cujo resultado é igual a 4,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma receita que converte xícaras para colheres e depois colheres de volta para xícaras. A unidade intermediária entra uma vez em cima e outra embaixo, cancelando-se no final.\nFórmula: log de b na base a = (log b) ÷ (log a) na base 10 e log (x elevado a n) = n × log x. Elas colocam todos os termos na mesma base para cortar os logaritmos desconhecidos.\nPasso 1: mudar os dois fatores para a base 10. (log 8 ÷ log 9) × (log 27 ÷ log 2).\nPasso 2: reescrever 8 = 2³, 9 = 3² e 27 = 3³ usando a propriedade da potência. ((3 × log 2) ÷ (2 × log 3)) × ((3 × log 3) ÷ log 2).\nPasso 3: cancelar log 2 e log 3 e multiplicar os números. (3 ÷ 2) × 3 = 9 ÷ 2 = 4,5.\nConclusão: o produto vale exatamente 4,5, sem depender de tabelas decimais, confirmando a frase.\nRegra rápida: ao multiplicar logaritmos com bases trocadas, passe tudo para a base 10, fatore as potências e corte os fatores repetidos.",
+  "pegadinha": "Achar impossível calcular sem valores decimais ou esquecer de baixar o expoente 2 da base 9 (= 3²), encontrando 9 em vez de 4,5.",
+  "conhecimento": "A mudança de base combinada com a propriedade da potência permite simplificar produtos de logaritmos cujas bases e logaritmandos compartilham fatores primos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-01",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Ângulos",
+  "subassunto": "Graus, minutos, segundos e ângulos replementares",
+  "dificuldade": 5,
+  "raciocinio": "Converter 360° em 359° 59’ 60” antes de subtrair e lembrar que 1° que sobra na divisão vira 60’, não 100’.",
+  "enunciado": "Um radar de fiscalização girou exatamente 142° 36’ 40” a partir de sua posição inicial. Nesse caso, a metade da medida do replemento desse ângulo equivale a 109° 12’ 10”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Medir ângulos em graus, minutos e segundos funciona como um relógio. Cada 1° vale 60’, e cada 1’ vale 60”, nunca 100.\nFórmula: Replemento = 360° − ângulo. Serve porque ângulos replementares completam uma volta inteira de 360°.\nPasso 1: reescrever 360° emprestando 1° e 1’. 360° = 359° 59’ 60”.\nPasso 2: calcular o replemento subtraindo unidade por unidade. 359° − 142° = 217°; 59’ − 36’ = 23’; 60” − 40” = 20”. Replemento = 217° 23’ 20”.\nPasso 3: dividir por 2 trocando o 1° que sobra por 60’ e o 1’ que sobra por 60”. 217° 23’ 20” = 216° 83’ 20” = 216° 82’ 80”. Dividindo por 2: 108° 41’ 40”.\nConclusão: O valor correto é 108° 41’ 40”, diferente de 109° 12’ 10”. O erro do item surge ao fazer 360° − 142° = 218°, 60’ − 36’ = 24’ e 60” − 40” = 20” sem descontar os empréstimos, e depois dividir por 2.\nRegra rápida: Ao subtrair de 360°, transforme sempre em 359° 59’ 60” antes de começar a conta.",
+  "pegadinha": "Esquecer de descontar 1° e 1’ no empréstimo ao subtrair de 360° leva exatamente a 218° 24’ 20”, cuja metade é 109° 12’ 10”.",
+  "conhecimento": "Ângulos replementares somam 360°, e as operações com graus, minutos e segundos seguem base 60 (1° = 60’ e 1’ = 60”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-02",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Teorema de Tales",
+  "subassunto": "Proporcionalidade entre segmentos de transversais cortadas por paralelas",
+  "dificuldade": 5,
+  "raciocinio": "Comparar cada segmento (ou a diferença deles) com o comprimento total da transversal usando o Teorema de Tales.",
+  "enunciado": "Três vias paralelas são cortadas por duas transversais. Na primeira, os trechos entre as vias medem 12 km e 18 km; na segunda, o percurso total entre as vias externas mede 45 km. Independentemente da inclinação, a diferença entre os dois trechos da segunda via é de 9 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma escada encostada entre andares de alturas fixas. Mesmo que você deite mais a escada, a proporção entre o pedaço de baixo e o de cima continua igual.\nFórmula: a ÷ total₁ = x ÷ total₂, onde a e x são trechos correspondentes nas transversais (em km). Pelo Teorema de Tales, paralelas mantêm a mesma razão entre segmentos correspondentes, sem depender da inclinação.\nPasso 1: somar os trechos da primeira transversal para achar o total. 12 + 18 = 30 km.\nPasso 2: calcular o maior trecho (x) da segunda transversal. x ÷ 45 = 18 ÷ 30 → x = (45 × 18) ÷ 30 = 810 ÷ 30 = 27 km.\nPasso 3: achar o menor trecho da segunda transversal e a diferença entre eles. Menor = 45 − 27 = 18 km. Diferença = 27 − 18 = 9 km.\nConclusão: A diferença entre os dois trechos é realmente 9 km, e a inclinação das transversais não altera a proporção.\nRegra rápida: No Teorema de Tales, você pode relacionar qualquer parte, soma ou diferença de uma transversal com a correspondente da outra.",
+  "pegadinha": "Pensar que mudar o ângulo de inclinação das transversais altera a proporção ou esquecer de usar a soma (30 km) para relacionar com o total de 45 km.",
+  "conhecimento": "Pelo Teorema de Tales, um feixe de paralelas determina segmentos proporcionais em quaisquer transversais, independentemente da inclinação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-03",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Polígonos regulares",
+  "subassunto": "Ângulo interno, ângulo externo e número de diagonais",
+  "dificuldade": 5,
+  "raciocinio": "Usar aᵢ + aₑ = 180° com aᵢ − aₑ = 108° para achar aₑ = 36°, n = 10 e então d = n × (n − 3) ÷ 2 = 35.",
+  "enunciado": "Em um polígono regular cujo ângulo interno supera o ângulo externo adjacente em 108°, o total de diagonais traçadas por seu interior é igual a 70.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em cada esquina de uma cerca fechada, o giro para fora (ângulo externo) e o canto de dentro (ângulo interno) completam meia volta (180°). As diagonais são cordas esticadas entre estacas que não são vizinhas.\nFórmula: aᵢ + aₑ = 180°, n = 360° ÷ aₑ e d = n × (n − 3) ÷ 2, onde aᵢ é o ângulo interno, aₑ o externo, n o número de lados e d o de diagonais. Usamos essas relações porque o polígono é regular.\nPasso 1: achar o ângulo externo sabendo que aᵢ + aₑ = 180° e aᵢ − aₑ = 108°. Subtraindo as duas: 2 × aₑ = 72° → aₑ = 36°.\nPasso 2: descobrir o número de lados dividindo 360° pelo ângulo externo. n = 360° ÷ 36° = 10 lados.\nPasso 3: calcular o número de diagonais. d = 10 × (10 − 3) ÷ 2 = 10 × 7 ÷ 2 = 35 diagonais.\nConclusão: O polígono tem 35 diagonais, não 70. O número 70 surge quando se esquece de dividir por 2 na fórmula, contando cada diagonal duas vezes (ida e volta).\nRegra rápida: Na fórmula de diagonais, nunca esqueça de dividir por 2, pois ligar A a B é a mesma diagonal que ligar B a A.",
+  "pegadinha": "Calcular corretamente n = 10, mas esquecer de dividir por 2 em n × (n − 3) ÷ 2, chegando a 70 em vez de 35.",
+  "conhecimento": "Em polígonos regulares, aᵢ + aₑ = 180°, n = 360° ÷ aₑ e o número de diagonais é d = n × (n − 3) ÷ 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-04",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulos",
+  "subassunto": "Classificação quanto aos lados e quanto aos ângulos",
+  "dificuldade": 5,
+  "raciocinio": "Achar o 1º ângulo pelo complemento (90° − 65° = 25°), o 2º pelo dobro (50°) e o 3º por 180° − 75° = 105°.",
+  "enunciado": "Se um triângulo possui um ângulo interno cujo complemento mede 65° e um segundo ângulo igual ao dobro do primeiro, esse triângulo classifica-se, simultaneamente, como escaleno e obtusângulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense nos três ângulos do triângulo como três fatias que precisam preencher exatamente meio prato (180°). Se uma fatia passa da metade desse espaço (90°), o triângulo fica aberto, ou seja, obtusângulo.\nFórmula: Complemento = 90° − ângulo; e a + b + c = 180°, onde a, b e c são os ângulos internos em graus. Isso permite descobrir os três ângulos e classificar o triângulo.\nPasso 1: achar o primeiro ângulo usando o complemento. a = 90° − 65° = 25°.\nPasso 2: calcular o segundo ângulo, que é o dobro do primeiro. b = 2 × 25° = 50°.\nPasso 3: encontrar o terceiro ângulo descontando os dois primeiros de 180°. c = 180° − (25° + 50°) = 180° − 75° = 105°.\nConclusão: Como existe um ângulo maior que 90° (105°), o triângulo é obtusângulo. Como os três ângulos são diferentes (25°, 50° e 105°), os três lados também têm medidas diferentes, logo é escaleno.\nRegra rápida: Três ângulos diferentes garantem triângulo escaleno, e um único ângulo acima de 90° já o torna obtusângulo.",
+  "pegadinha": "Trocar o ângulo pelo seu complemento (usando 65° no lugar de 25°) ou achar que um triângulo obtusângulo não pode ser escaleno.",
+  "conhecimento": "A soma dos ângulos internos do triângulo é 180°; lados e ângulos diferentes caracterizam o escaleno, e um ângulo maior que 90° define o obtusângulo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-05",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulo equilátero",
+  "subassunto": "Relação entre altura, lado, perímetro e área",
+  "dificuldade": 5,
+  "raciocinio": "Usar h = L × √3 ÷ 2 para achar L = 12 dm, conferir P = 36 dm e calcular A = L² × √3 ÷ 4 = 36√3 dm².",
+  "enunciado": "Uma placa de sinalização em formato de triângulo equilátero tem altura igual a 6√3 dm. Nesse caso, o seu perímetro mede 36 dm e a sua área corresponde a 72√3 dm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine a frente triangular de uma barraca com os três lados iguais. O mastro do meio é a altura, o contorno de fora é o perímetro e o tecido da frente é a área.\nFórmula: h = (L × √3) ÷ 2, P = 3 × L e A = (L² × √3) ÷ 4 (ou A = base × altura ÷ 2), onde L é o lado (em dm), h é a altura (em dm), P é o perímetro e A é a área (em dm²).\nPasso 1: achar o lado L igualando a altura dada à fórmula. (L × √3) ÷ 2 = 6√3 → cancelando √3 dos dois lados: L ÷ 2 = 6 → L = 12 dm.\nPasso 2: calcular o perímetro somando os três lados iguais. P = 3 × 12 = 36 dm.\nPasso 3: calcular a área usando base e altura. A = (12 × 6√3) ÷ 2 = 72√3 ÷ 2 = 36√3 dm².\nConclusão: O perímetro de 36 dm está certo, mas a área é 36√3 dm², não 72√3 dm². O valor 72√3 aparece quando se multiplica a base pela altura (12 × 6√3) esquecendo de dividir por 2.\nRegra rápida: Área de qualquer triângulo sempre divide por 2 no final; sem dividir por 2, você acha o dobro da área.",
+  "pegadinha": "Acertar o lado (12 dm) e o perímetro (36 dm), mas multiplicar base pela altura sem dividir por 2 na área (chegando a 72√3 dm²).",
+  "conhecimento": "No triângulo equilátero de lado L, a altura mede (L × √3) ÷ 2, o perímetro vale 3L e a área vale (L² × √3) ÷ 4.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-06",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Quadriláteros",
+  "subassunto": "Propriedades das diagonais e relação entre quadrado, retângulo e losango",
+  "dificuldade": 5,
+  "raciocinio": "Todo quadrado é retângulo e losango; num retângulo, diagonais perpendiculares forçam os 4 lados a ficarem iguais.",
+  "enunciado": "Todo quadrado reúne, simultaneamente, as propriedades do retângulo e do losango; contudo, apenas quando um retângulo apresenta diagonais perpendiculares entre si ele pode ser classificado como quadrado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense nos quadriláteros como caixas de regras encaixadas. O retângulo exige quatro cantos retos; o losango exige quatro lados iguais; o quadrado é o único que cumpre os dois pacotes ao mesmo tempo.\nRegra: No retângulo, os quatro ângulos são retos e as diagonais têm o mesmo tamanho e se cortam no meio. No losango, os quatro lados são iguais e as diagonais se cruzam no meio formando 90° (perpendiculares). No quadrado, valem todas essas características juntas.\nConclusão: Um retângulo comum não tem diagonais perpendiculares porque seus lados vizinhos têm tamanhos diferentes. Quando as diagonais de um retângulo passam a formar 90°, os quatro lados ficam obrigados a ter a mesma medida, transformando-o em quadrado. Portanto, as duas partes do item são verdadeiras.\nRegra rápida: Quadrado = retângulo + losango; se o retângulo ganhar diagonais perpendiculares, vira quadrado.",
+  "pegadinha": "Desconfiar da palavra “apenas” ou acreditar que retângulo e losango são figuras que nunca podem coincidir no quadrado.",
+  "conhecimento": "O quadrado acumula as propriedades do retângulo e do losango, distinguindo-se do retângulo comum por ter diagonais perpendiculares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-07",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Paralelogramo",
+  "subassunto": "Altura pelo Teorema de Pitágoras, perímetro e área",
+  "dificuldade": 5,
+  "raciocinio": "Achar a altura perpendicular (h = 8 m) por Pitágoras em vez de multiplicar a base pelo lado inclinado (10 m).",
+  "enunciado": "Um terreno em formato de paralelogramo tem bases de 15 m e lados laterais inclinados de 10 m; a projeção de cada lado lateral sobre a reta da base mede 6 m. Nessas condições, o perímetro do terreno é de 50 m e a sua área mede 150 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma pilha de cartas de baralho empurrada de lado. A borda inclinada fica mais comprida, mas a área da frente continua dependendo da altura em pé, nunca do lado torto.\nFórmula: P = 2 × (base + lado), a² = b² + c² (Pitágoras, onde a é a hipotenusa e b, c são os catetos) e A = base × altura, tudo em metros e m². Usamos Pitágoras para achar a altura vertical.\nPasso 1: calcular o perímetro somando os quatro lados. P = 15 + 15 + 10 + 10 = 50 m.\nPasso 2: achar a altura (h) no triângulo retângulo de hipotenusa 10 m e cateto 6 m. 10² = h² + 6² → 100 = h² + 36 → h² = 64 → h = 8 m.\nPasso 3: calcular a área multiplicando a base pela altura vertical. A = 15 × 8 = 120 m².\nConclusão: O perímetro é mesmo 50 m, mas a área correta é 120 m², e não 150 m². O erro de 150 m² vem de multiplicar a base pelo lado inclinado (15 × 10), ignorando a altura.\nRegra rápida: Em paralelogramo, a área usa sempre a altura em ângulo reto com a base, nunca o lado inclinado.",
+  "pegadinha": "Acertar o perímetro (50 m) e multiplicar a base pelo lado lateral (15 × 10 = 150 m²) em vez de achar a altura por Pitágoras.",
+  "conhecimento": "A área do paralelogramo é base × altura perpendicular, enquanto o perímetro soma os dois pares de lados paralelos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-08",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Hexágono regular",
+  "subassunto": "Decomposição em 6 triângulos equiláteros e comparação de áreas com mesmo perímetro",
+  "dificuldade": 5,
+  "raciocinio": "Achar L = 8 m no hexágono (A = 96√3 m²) e L = 16 m no triângulo equilátero (A = 64√3 m²), depois subtrair.",
+  "enunciado": "Um pátio em formato de hexágono regular e outro em formato de triângulo equilátero têm, ambos, 48 m de perímetro. Nessa situação, a área do pátio hexagonal supera a do pátio triangular em exatamente 32√3 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Com o mesmo rolo de 48 m de arame, quanto mais lados iguais você faz no cercado, mais ele se aproxima de um círculo e mais área útil cabe lá dentro.\nFórmula: Área do triângulo equilátero = (L² × √3) ÷ 4; Área do hexágono regular = 6 × (L² × √3) ÷ 4, pois o hexágono regular é formado por 6 triângulos equiláteros colados (L em metros, área em m²).\nPasso 1: achar o lado e a área do hexágono regular. L = 48 ÷ 6 = 8 m. Área = 6 × (8² × √3) ÷ 4 = 6 × (64√3 ÷ 4) = 6 × 16√3 = 96√3 m².\nPasso 2: achar o lado e a área do triângulo equilátero. L = 48 ÷ 3 = 16 m. Área = (16² × √3) ÷ 4 = 256√3 ÷ 4 = 64√3 m².\nPasso 3: subtrair as duas áreas. 96√3 − 64√3 = 32√3 m².\nConclusão: A área do hexágono (96√3 m²) supera a do triângulo (64√3 m²) em exatamente 32√3 m², confirmando a afirmação.\nRegra rápida: Hexágono regular são 6 triângulos equiláteros iguais, mas atenção ao lado de cada figura quando o perímetro é o mesmo.",
+  "pegadinha": "Achar que figuras com mesmo perímetro têm a mesma área ou usar o mesmo lado para o triângulo e para o hexágono.",
+  "conhecimento": "O hexágono regular decompõe-se em 6 triângulos equiláteros de lado P ÷ 6, gerando área 1,5 vez maior que a do triângulo equilátero de mesmo perímetro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-09",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Figuras circulares e ângulos",
+  "subassunto": "Conversão de radianos para graus (π rad = 180°) com complemento e suplemento",
+  "dificuldade": 5,
+  "raciocinio": "Trocar π rad por 180° para achar 72°, depois comparar seu suplemento (108°) com seu complemento (18°).",
+  "enunciado": "Um ângulo central mede 2π/5 radianos. Nessa condição, a medida do seu suplemento equivale exatamente ao sêxtuplo da medida do seu complemento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Medir ângulos em graus ou em radianos é como expressar o mesmo preço em duas moedas diferentes. A taxa de câmbio fixa é simples: π radiano vale exatamente 180°.\nFórmula: π rad = 180°; Complemento = 90° − ângulo; Suplemento = 180° − ângulo. Primeiro passamos para graus e depois achamos o complemento e o suplemento.\nPasso 1: converter 2π/5 radianos para graus trocando π por 180°. (2 × 180°) ÷ 5 = 360° ÷ 5 = 72°.\nPasso 2: calcular o complemento de 72°. 90° − 72° = 18°.\nPasso 3: calcular o suplemento de 72° e comparar com o complemento. 180° − 72° = 108°. Dividindo: 108° ÷ 18° = 6.\nConclusão: O suplemento (108°) é exatamente 6 vezes (o sêxtuplo) o complemento (18°), exatamente como o item afirmou.\nRegra rápida: Em ângulos, troque π rad por 180° (nunca por 3,14 nem por 360°) para trabalhar em graus sem errar.",
+  "pegadinha": "Substituir π rad por 360° (chegando a 144°) ou por 3,14 em vez de usar a equivalência π rad = 180°.",
+  "conhecimento": "Na medição angular, π rad corresponde a 180°; ângulos complementares somam 90° e suplementares somam 180°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-10",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Setor circular",
+  "subassunto": "Área e perímetro do setor circular a partir do diâmetro",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o diâmetro por 2 para achar o raio (10 m), calcular a área do setor (62,8 m²) e somar os dois raios ao arco no perímetro.",
+  "enunciado": "Um dispositivo de monitoramento cobre um setor circular de ângulo central igual a 72° em uma região circular de 20 m de diâmetro. Adotando-se π = 3,14, a área coberta é de 62,8 m² e o perímetro desse setor mede 12,56 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Um setor circular é uma fatia de pizza. A área é a massa que você come, mas o contorno completo (perímetro) inclui a borda curva e também os dois cortes retos até o centro.\nFórmula: r = diâmetro ÷ 2; Área do círculo = π × r²; Comprimento da circunferência = 2 × π × r; fração do setor = ângulo ÷ 360° (r em metros, área em m²).\nPasso 1: achar o raio e a fração do círculo. r = 20 ÷ 2 = 10 m. Fração = 72° ÷ 360° = 1 ÷ 5.\nPasso 2: calcular a área do setor. Área total = 3,14 × 10² = 314 m². Área do setor = 314 ÷ 5 = 62,8 m².\nPasso 3: calcular o arco e o perímetro do setor. Circunferência = 2 × 3,14 × 10 = 62,8 m. Arco = 62,8 ÷ 5 = 12,56 m. Perímetro do setor = arco + 2 raios = 12,56 + 10 + 10 = 32,56 m.\nConclusão: A área (62,8 m²) está certa, mas o perímetro é 32,56 m. O valor 12,56 m mede só o arco curvo, esquecendo os dois raios que fecham a fatia.\nRegra rápida: Perímetro de setor circular é sempre arco + 2 raios, nunca só o comprimento do arco.",
+  "pegadinha": "Confundir o comprimento do arco (12,56 m) com o perímetro total do setor circular, esquecendo de somar os dois raios (20 m).",
+  "conhecimento": "O raio equivale à metade do diâmetro, e o perímetro de um setor circular soma o arco correspondente ao ângulo central com dois raios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-11",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Área do retângulo",
+  "subassunto": "Área de faixa externa uniforme (diferença entre retângulos)",
+  "dificuldade": 5,
+  "raciocinio": "Somar 2 m em cada extremidade (+4 m no comprimento e +4 m na largura) antes de subtrair a área interna da externa.",
+  "enunciado": "Um pátio retangular de 20 m por 14 m receberá, ao redor de toda a sua parte externa, uma calçada de 2 m de largura uniforme, formando um retângulo maior. A área ocupada exclusivamente pela calçada será de 152 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Colocar uma calçada em volta de um pátio é como pôr uma moldura em um quadro. A moldura aumenta o tamanho para a esquerda e para a direita, para cima e para baixo, cobrindo também os quatro cantos.\nFórmula: Área do retângulo = comprimento × largura (em m²). Para achar só a faixa, calculamos a área do retângulo de fora e subtraímos a área do retângulo de dentro.\nPasso 1: calcular a área do pátio interno. 20 × 14 = 280 m².\nPasso 2: achar as medidas do retângulo externo somando 2 m de cada lado (total +4 m em cada dimensão). Comprimento = 20 + 2 + 2 = 24 m. Largura = 14 + 2 + 2 = 18 m.\nPasso 3: calcular a área externa e subtrair a interna. Área externa = 24 × 18 = 432 m². Área da calçada = 432 − 280 = 152 m².\nConclusão: A calçada ocupa exatamente 152 m². Quem multiplica o perímetro pela largura (68 × 2 = 136 m²) esquece os quatro quadradinhos dos cantos (4 × 4 = 16 m²).\nRegra rápida: Faixa uniforme em volta de retângulo sempre soma o dobro da largura em cada dimensão antes de multiplicar.",
+  "pegadinha": "Multiplicar o perímetro interno pela largura (68 × 2 = 136 m²) esquecendo os quatro cantos, ou somar 2 m apenas uma vez em cada lado.",
+  "conhecimento": "Uma borda externa uniforme de largura d acrescenta 2d a cada dimensão do retângulo; sua área exclusiva é a diferença entre a área externa e a interna.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-14-12",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Área de triângulo e Pitágoras",
+  "subassunto": "Altura e área do triângulo isósceles a partir do perímetro",
+  "dificuldade": 5,
+  "raciocinio": "Achar os lados iguais (13 m), dividir a base ao meio (5 m), achar a altura por Pitágoras (12 m) e fazer 10 × 12 ÷ 2 = 60 m².",
+  "enunciado": "Um canteiro em formato de triângulo isósceles possui 36 m de perímetro, sendo sua base o lado de medida diferente, igual a 10 m. Nessas condições, a área desse canteiro é igual a 65 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na frente triangular de um telhado com duas águas iguais. Para saber a área da parede, você precisa da altura do poste vertical no meio, não do tamanho da telha inclinada.\nFórmula: Perímetro = soma dos lados; a² = b² + c² (Pitágoras, onde a é a hipotenusa e b, c os catetos); Área do triângulo = (base × altura) ÷ 2 (medidas em m e m²).\nPasso 1: achar cada lado igual descontando a base do perímetro e dividindo por 2. (36 − 10) ÷ 2 = 26 ÷ 2 = 13 m.\nPasso 2: traçar a altura do topo até o meio da base (10 ÷ 2 = 5 m) e aplicar Pitágoras. 13² = h² + 5² → 169 = h² + 25 → h² = 144 → h = 12 m.\nPasso 3: calcular a área usando a base inteira e a altura vertical. Área = (10 × 12) ÷ 2 = 120 ÷ 2 = 60 m².\nConclusão: A área correta é 60 m², e não 65 m². O valor 65 m² surge ao usar o lado inclinado (13 m) como se fosse a altura: (10 × 13) ÷ 2 = 65 m².\nRegra rápida: No triângulo isósceles, a altura corta a base ao meio e forma um triângulo retângulo para aplicar Pitágoras.",
+  "pegadinha": "Achar corretamente o lado de 13 m e colocá-lo no lugar da altura na fórmula da área: (10 × 13) ÷ 2 = 65 m².",
+  "conhecimento": "A área de um triângulo é metade do produto da base pela altura perpendicular; no isósceles, a altura relativa à base divide-a ao meio.",
+  "origem": "inedita"
  }
 ];

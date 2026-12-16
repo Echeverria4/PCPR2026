@@ -4663,5 +4663,785 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Contar 5 intervalos entre segunda e sábado em vez de 6 distribuições, chegando a 160 unidades (menos de 300).",
   "conhecimento": "Reduzir à metade por n etapas consecutivas equivale a dividir por 2ⁿ; o valor inicial é obtido multiplicando o resto por 2ⁿ.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-01-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Ângulos",
+  "subassunto": "Complemento e suplemento",
+  "dificuldade": 5,
+  "raciocinio": "Montar a equação com 180 − x e 90 − x, achar x e calcular o suplemento pedido no final.",
+  "enunciado": "Considere um ângulo agudo cujo suplemento supera em 30° o quádruplo do seu complemento. Nessa situação, o suplemento desse ângulo mede exatamente 110°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine abrir uma porta — 90° forma um canto reto e 180° deixa a porta encostada na parede oposta; o que falta para completar cada abertura é o complemento ou o suplemento.\nFórmula: complemento = 90° − x e suplemento = 180° − x, onde x é o ângulo em graus. Ela serve para transformar frases com “complemento” e “suplemento” em uma conta direta.\nPasso 1: montar a equação com o excesso de 30°. 180 − x = 4 × (90 − x) + 30.\nPasso 2: multiplicar o 4 pelos dois termos dos parênteses e somar 30. 180 − x = 360 − 4x + 30, logo 180 − x = 390 − 4x.\nPasso 3: juntar x de um lado e números do outro. 4x − x = 390 − 180, dando 3x = 210 e x = 210 ÷ 3 = 70°.\nPasso 4: calcular o suplemento pedido no final. 180° − 70° = 110°.\nConclusão: o suplemento mede exatamente 110°, confirmando a afirmação; quem para em x = 70° sem reler o pedido acha que a frase errou.\nRegra rápida: ache x primeiro e, antes de marcar, confira se a frase pede x, 90° − x ou 180° − x.",
+  "pegadinha": "Achar x = 70° e marcar errado por esquecer que o item afirmou o valor do suplemento, e não do ângulo.",
+  "conhecimento": "O complemento de x é 90° − x e o suplemento de x é 180° − x.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-02-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Polígonos",
+  "subassunto": "Diagonais e soma dos ângulos internos",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir o número de lados n pela fórmula das diagonais e aplicar (n − 2) × 180°.",
+  "enunciado": "Um polígono convexo possui exatamente 27 diagonais distintas. Com base nessa informação, a soma das medidas dos seus ângulos internos equivale a 1.080°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em uma cerca fechada com vários postes; as diagonais são barbantes ligando postes que não são vizinhos, e dividir o terreno em triângulos a partir de um canto revela a soma dos ângulos.\nFórmula: d = n × (n − 3) ÷ 2 para diagonais e S = (n − 2) × 180° para a soma interna, com n sendo o número de lados. Usamos a primeira para achar n e a segunda para somar os ângulos.\nPasso 1: substituir d = 27 na fórmula das diagonais. n × (n − 3) ÷ 2 = 27, logo n × (n − 3) = 54.\nPasso 2: testar o número inteiro que multiplicado por ele menos 3 dá 54. Como 9 × 6 = 54, o polígono tem n = 9 lados.\nPasso 3: calcular a soma dos ângulos internos com n − 2. S = (9 − 2) × 180° = 7 × 180° = 1.260°.\nConclusão: a soma real é 1.260°, não 1.080°; o número 1.080° surge quando se confunde o n − 2 da soma com o n − 3 das diagonais (6 × 180° = 1.080°).\nRegra rápida: diagonais usam n − 3 porque excluem o próprio vértice e dois vizinhos; soma de ângulos usa n − 2.",
+  "pegadinha": "Trocar (n − 2) × 180° por (n − 3) × 180° após achar n = 9, chegando a 1.080°.",
+  "conhecimento": "Em polígono convexo de n lados, d = n × (n − 3) ÷ 2 e a soma interna é (n − 2) × 180°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-02-2",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Polígonos",
+  "subassunto": "Polígono regular e diagonais",
+  "dificuldade": 5,
+  "raciocinio": "Achar o ângulo externo (180° − 150°), descobrir n dividindo 360° por ele e calcular as diagonais.",
+  "enunciado": "Se cada ângulo interno de um polígono regular convexo mede 150°, então esse polígono possui mais de 50 diagonais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ao caminhar dando a volta completa por fora de uma praça cercada, todas as curvas feitas nas esquinas sempre somam uma volta inteira de 360°, o que revela quantos lados a praça tem.\nFórmula: ângulo externo = 180° − interno, n = 360° ÷ externo e d = n × (n − 3) ÷ 2, com n sendo o total de lados. O ângulo externo evita equações longas para achar n.\nPasso 1: achar o ângulo externo. 180° − 150° = 30°.\nPasso 2: descobrir quantos lados o polígono regular tem. n = 360° ÷ 30° = 12 lados.\nPasso 3: calcular o número de diagonais. d = 12 × (12 − 3) ÷ 2 = 12 × 9 ÷ 2 = 108 ÷ 2 = 54 diagonais.\nConclusão: o polígono tem 54 diagonais, valor realmente maior que 50; quem estima no olhômetro acha que 12 lados geram poucas diagonais e erra.\nRegra rápida: em polígono regular, ache primeiro o ângulo externo (180° − interno) e divida 360° por ele para descobrir n.",
+  "pegadinha": "Subestimar a quantidade de diagonais de um dodecágono ou travar tentando resolver a fórmula do ângulo interno.",
+  "conhecimento": "Em todo polígono convexo, a soma dos ângulos externos é 360°; no regular, n = 360° ÷ ângulo externo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-03-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulos",
+  "subassunto": "Semelhança e conversão de unidades",
+  "dificuldade": 5,
+  "raciocinio": "Converter 75 cm para 0,75 m antes de aplicar a proporção de semelhança entre alturas e sombras.",
+  "enunciado": "No mesmo instante, um cone de sinalização de 75 cm de altura projeta sombra de 1,2 m em um pátio plano, enquanto uma torre de comunicação próxima projeta sombra de 19,2 m. Nessa condição, a altura da torre é superior a 11,5 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quando o sol ilumina dois objetos ao mesmo tempo, funciona como ampliar uma foto sem esticar demais para um lado só — se a sombra ficou 16 vezes maior, a altura também é 16 vezes maior.\nFórmula: altura₁ ÷ sombra₁ = altura₂ ÷ sombra₂, todas na mesma unidade (metros). Ela vale porque os raios solares paralelos formam triângulos semelhantes.\nPasso 1: passar a altura do cone para metros, dividindo por 100. 75 ÷ 100 = 0,75 m.\nPasso 2: descobrir quantas vezes a sombra da torre é maior que a do cone. 19,2 ÷ 1,2 = 16 vezes.\nPasso 3: multiplicar a altura do cone por esse fator. 0,75 × 16 = 12 m.\nConclusão: a torre mede 12 m, valor superior a 11,5 m; quem esquece de converter 75 cm ou tenta somar a diferença entre altura e sombra chega a um número sem sentido.\nRegra rápida: em sombras no mesmo instante, iguale as unidades e multiplique a altura pelo fator de crescimento da sombra.",
+  "pegadinha": "Misturar centímetros com metros na proporção ou desconfiar do limite próximo de 11,5 m sem fazer a conta exata.",
+  "conhecimento": "Triângulos semelhantes mantêm razão constante entre lados correspondentes na mesma unidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-04-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Quadriláteros",
+  "subassunto": "Perímetro, Pitágoras e área do losango",
+  "dificuldade": 5,
+  "raciocinio": "Achar o lado (52 ÷ 4), aplicar Pitágoras com as metades das diagonais e dobrar o resultado antes da área.",
+  "enunciado": "Um canteiro em formato de losango tem 52 m de perímetro e uma de suas diagonais mede 24 m. Nessas condições, a área desse canteiro equivale a 60 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma pipa feita com duas varetas cruzadas em ângulo reto bem no centro — o cruzamento divide a pipa em quatro triângulos retângulos iguais, onde cada lado da borda é a hipotenusa.\nFórmula: L² = (D ÷ 2)² + (d ÷ 2)² e A = D × d ÷ 2, sendo L o lado e D e d as diagonais inteiras, em metros. Pitágoras acha a metade da segunda diagonal e a outra fórmula dá a área.\nPasso 1: achar o lado dividindo o perímetro por 4. 52 ÷ 4 = 13 m.\nPasso 2: tomar metade da diagonal conhecida. 24 ÷ 2 = 12 m.\nPasso 3: aplicar Pitágoras para achar a metade m da outra diagonal. 13² = 12² + m², logo 169 = 144 + m², m² = 25 e m = 5 m.\nPasso 4: dobrar m para obter a diagonal inteira e calcular a área. d = 2 × 5 = 10 m; A = 24 × 10 ÷ 2 = 120 m².\nConclusão: a área real é 120 m², não 60 m²; o erro de 60 m² ocorre ao jogar a metade (5 m) direto na fórmula (24 × 5 ÷ 2 = 60).\nRegra rápida: no losango, Pitágoras usa meias diagonais, mas a fórmula da área exige as diagonais inteiras.",
+  "pegadinha": "Usar a meia diagonal (5 m) encontrada por Pitágoras como se fosse a diagonal inteira na fórmula da área.",
+  "conhecimento": "No losango, os 4 lados são iguais e as diagonais são perpendiculares e se cortam ao meio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-05-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Inscrição e circunscrição",
+  "subassunto": "Quadrado inscrito na circunferência",
+  "dificuldade": 5,
+  "raciocinio": "Extrair r² = 50 da área do círculo e aplicar área do quadrado inscrito = 2 × r².",
+  "enunciado": "Um quadrado está inscrito em uma circunferência cuja área é igual a 50π cm². Nessas condições, a área desse quadrado equivale exatamente a 100 cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: encaixe uma bandeja quadrada dentro de uma mesa redonda até os quatro cantos encostarem na borda — a linha de um canto oposto ao outro da bandeja tem exatamente o tamanho do diâmetro da mesa.\nFórmula: área do círculo = π × r² e área do quadrado = d² ÷ 2, sendo r o raio e d a diagonal, em cm. Como d = 2r, a área do quadrado inscrito vira (2r)² ÷ 2 = 2 × r².\nPasso 1: igualar a área do círculo a 50π para achar r². π × r² = 50π, cortando π sobra r² = 50 cm².\nPasso 2: usar r² = 50 direto na expressão da área do quadrado, sem precisar tirar raiz. Área = 2 × r² = 2 × 50 = 100 cm².\nConclusão: a área do quadrado mede exatamente 100 cm², confirmando o item; quem confunde o quadrado inscrito com o circunscrito faz 4 × r² = 200 cm² e julga errado.\nRegra rápida: quadrado inscrito no círculo tem diagonal igual ao diâmetro (2r) e área sempre igual a 2 × r².",
+  "pegadinha": "Travar porque √50 não é inteiro ou usar o diâmetro como lado (quadrado circunscrito), achando 200 cm².",
+  "conhecimento": "No quadrado inscrito em circunferência de raio r, a diagonal mede 2r e a área vale 2 × r².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-05-2",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Inscrição e circunscrição",
+  "subassunto": "Relação entre quadrado circunscrito e inscrito",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as duas áreas em função do raio r: circunscrito vale 4 × r² e inscrito vale 2 × r².",
+  "enunciado": "Para qualquer circunferência de raio positivo, a área do quadrado a ela circunscrito corresponde ao quádruplo da área do quadrado nela inscrito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: compare uma caixa quadrada que abraça um bolo redondo por fora com um guardanapo quadrado encaixado por dentro — os quatro cantos que sobram fora do guardanapo têm juntos a mesma área que ele.\nFórmula: quadrado circunscrito tem lado L = 2r (área = 4 × r²) e quadrado inscrito tem diagonal d = 2r (área = d² ÷ 2 = 2 × r²), onde r é o raio.\nPasso 1: testar com um raio simples, como r = 1 m. O diâmetro vale 2 × 1 = 2 m.\nPasso 2: calcular a área do quadrado circunscrito (por fora). Lado = 2 m, logo área = 2² = 4 m².\nPasso 3: calcular a área do quadrado inscrito (por dentro). Diagonal = 2 m, logo área = 2² ÷ 2 = 4 ÷ 2 = 2 m².\nPasso 4: dividir uma área pela outra. 4 ÷ 2 = 2 (o dobro).\nConclusão: a área do circunscrito é o dobro, e não o quádruplo; o erro vem de imaginar que o lado dobra, quando o lado externo é apenas √2 vezes o interno.\nRegra rápida: no mesmo círculo, o quadrado circunscrito tem exatamente o dobro da área do quadrado inscrito.",
+  "pegadinha": "Supor que o lado do quadrado circunscrito é o dobro do inscrito e concluir que a área quadruplica.",
+  "conhecimento": "Em um círculo de raio r, o quadrado circunscrito tem área 4 × r² e o inscrito tem área 2 × r².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-15-06-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Círculo",
+  "subassunto": "Coroa circular",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o diâmetro por 2 para achar r = 8 m, somar a largura para achar R = 12 m e aplicar π × (R² − r²).",
+  "enunciado": "Uma rotatória rodoviária tem canteiro central circular de 16 m de diâmetro, cercado por uma pista pavimentada em formato de coroa circular com 4 m de largura constante. Considerando π = 3,14, a área pavimentada dessa pista é inferior a 240 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em cortar um furo redondo no meio de uma pizza para fazer uma rosquinha — a massa que sobra é a área do disco grande menos a área do furo, nunca uma pizza feita só com a largura da borda.\nFórmula: A = π × (R² − r²), com R sendo o raio externo e r o raio interno, em metros. Subtraímos a área do círculo menor da área do maior.\nPasso 1: achar o raio interno dividindo o diâmetro por 2. r = 16 ÷ 2 = 8 m.\nPasso 2: somar a largura da pista ao raio interno para achar o raio externo. R = 8 + 4 = 12 m.\nPasso 3: elevar cada raio ao quadrado e subtrair. 12² − 8² = 144 − 64 = 80 m².\nPasso 4: multiplicar por π = 3,14. 3,14 × 80 = 251,2 m².\nConclusão: a pista mede 251,2 m², superando 240 m²; valores menores saem ao fazer π × (12 − 8)² = 50,24 m² ou ao dividir a largura por 2 por engano.\nRegra rápida: na coroa circular, eleve cada raio ao quadrado antes de subtrair — nunca faça (R − r)².",
+  "pegadinha": "Subtrair os raios antes de elevar ao quadrado ou usar π = 3 na estimativa (3 × 80 = 240), errando a comparação.",
+  "conhecimento": "A área da coroa circular é π × (R² − r²), onde R = r + largura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-02-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulos",
+  "subassunto": "Desigualdade triangular e classificação",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar |a − b| < c < a + b para contar os inteiros e retirar 9 e 15 pela exigência de triângulo escaleno.",
+  "enunciado": "Um triângulo escaleno tem lados cujas medidas, em centímetros, são todas números inteiros, sendo dois deles iguais a 9 cm e 15 cm. Nessas condições, existem exatamente 15 valores possíveis para a medida do terceiro lado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: tente fechar um triângulo usando três réguas — se a régua maior for igual ou maior que as outras duas encostadas ponta com ponta, ela fica reta e não forma ponta nenhuma.\nFórmula: diferença < c < soma, ou seja, |a − b| < c < a + b, com os lados em cm. Além disso, em um triângulo escaleno, os três lados precisam ter medidas diferentes.\nPasso 1: achar o limite mínimo e o máximo para o terceiro lado c. 15 − 9 = 6 e 15 + 9 = 24, logo 6 < c < 24.\nPasso 2: contar os números inteiros entre 6 e 24, sem incluir 6 nem 24 (vão de 7 até 23). 23 − 7 + 1 = 17 valores.\nPasso 3: retirar os valores repetidos 9 e 15 porque o triângulo é escaleno. 17 − 2 = 15 valores.\nConclusão: restam exatamente 15 valores possíveis, confirmando a afirmação; quem esquece a palavra “escaleno” encontra 17 e marca errado.\nRegra rápida: na desigualdade triangular, os extremos não entram, e “escaleno” proíbe repetir qualquer lado já dado.",
+  "pegadinha": "Contar os 17 inteiros entre 6 e 24 e esquecer de excluir 9 e 15 porque o triângulo é escaleno.",
+  "conhecimento": "Na desigualdade triangular vale |a − b| < c < a + b, e no triângulo escaleno os três lados são distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-03-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Quadriláteros",
+  "subassunto": "Pitágoras e área do retângulo",
+  "dificuldade": 5,
+  "raciocinio": "Usar Pitágoras para achar o outro lado do retângulo antes de calcular metade da área.",
+  "enunciado": "Um pátio retangular de pesagem possui 34 m de diagonal e 16 m de largura. Se exatamente metade da área total desse pátio for destinada a veículos retidos, a área reservada corresponderá a 272 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ao atravessar um quintal retangular cortando caminho pela diagonal, essa linha inclinada é sempre mais comprida do que os muros laterais e serve apenas para descobrir o lado que falta, não para multiplicar na área.\nFórmula: d² = a² + b² (Pitágoras) e A = a × b, onde d é a diagonal e a e b são os lados, em metros. A diagonal divide o retângulo em dois triângulos retângulos.\nPasso 1: usar Pitágoras para achar o comprimento b. 34² = 16² + b², logo 1.156 = 256 + b².\nPasso 2: subtrair e tirar a raiz quadrada. b² = 1.156 − 256 = 900, então b = √900 = 30 m.\nPasso 3: calcular a área total do pátio e dividir por 2. A = 16 × 30 = 480 m²; metade = 480 ÷ 2 = 240 m².\nConclusão: a área reservada mede 240 m², não 272 m²; o erro de 272 m² aparece ao multiplicar a diagonal pela largura e dividir por 2 (34 × 16 ÷ 2 = 272).\nRegra rápida: a diagonal do retângulo é hipotenusa — ache o outro lado por Pitágoras antes de calcular a área.",
+  "pegadinha": "Multiplicar a diagonal pela largura e dividir por 2 (34 × 16 ÷ 2 = 272), tratando a diagonal como lado.",
+  "conhecimento": "A diagonal do retângulo é a hipotenusa de um triângulo retângulo formado pelos dois lados perpendiculares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-04-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulos",
+  "subassunto": "Ângulos do triângulo isósceles (ângulo agudo)",
+  "dificuldade": 5,
+  "raciocinio": "Testar o ângulo de 50° nas duas posições possíveis (base e vértice) para checar se há resposta única.",
+  "enunciado": "Se um triângulo isósceles possui um ângulo interno de 50°, então a medida do maior ângulo interno desse triângulo é necessariamente igual a 80°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em um cabide simétrico com dois braços iguais — quando informam só um ângulo de 50° sem dizer onde ele fica, ele pode estar tanto no bico de cima quanto em um dos dois cantos iguais da base.\nFórmula: soma dos ângulos internos = 180° e, no triângulo isósceles, dois ângulos têm medidas iguais. Testamos as duas posições possíveis para 50°.\nPasso 1: testar 50° como ângulo da base (repetido duas vezes). 180° − (50° + 50°) = 80°; os ângulos são 50°, 50° e 80° (maior = 80°).\nPasso 2: testar 50° como ângulo do vértice (único). Sobram 180° − 50° = 130° para dois cantos iguais: 130° ÷ 2 = 65°; os ângulos são 50°, 65° e 65° (maior = 65°).\nConclusão: o maior ângulo pode ser 80° ou 65°, então não é necessariamente 80°; o erro vem de testar só o caso em que 50° está na base.\nRegra rápida: em triângulo isósceles com ângulo agudo dado sem posição, sempre há duas configurações possíveis.",
+  "pegadinha": "Assumir que 50° está na base e esquecer o caso em que 50° fica no vértice (gerando 50°, 65° e 65°).",
+  "conhecimento": "Em um triângulo isósceles, um ângulo agudo dado sem posição pode ser tanto da base quanto do vértice.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-04-2",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulos",
+  "subassunto": "Ângulos do triângulo isósceles (ângulo obtuso)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que dois ângulos de 104° superam 180°, obrigando 104° a ficar no vértice único.",
+  "enunciado": "Em um triângulo isósceles que apresenta um ângulo interno de 104°, os outros dois ângulos internos medem, necessariamente, 38° cada um.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine dividir R$ 180 entre três pessoas em que duas recebem partes iguais — se uma delas já pegou R$ 104, nenhuma outra pode pegar R$ 104 também, pois o total passaria de R$ 180.\nFórmula: soma dos ângulos internos = 180°, com dois ângulos iguais no triângulo isósceles. Como 104° é maior que 90°, ele só pode ocupar a posição única do vértice.\nPasso 1: testar se 104° poderia repetir na base. 104° + 104° = 208°, que já supera 180° (impossível).\nPasso 2: subtrair 104° de 180° para ver o que sobra para os dois ângulos iguais da base. 180° − 104° = 76°.\nPasso 3: dividir o restante por 2. 76° ÷ 2 = 38° para cada ângulo da base.\nConclusão: só existe uma configuração possível (104°, 38° e 38°), validando a palavra “necessariamente”; quem acha que todo isósceles tem dois casos marca errado.\nRegra rápida: se o ângulo dado no triângulo isósceles for de 90° ou mais, ele é obrigatoriamente o ângulo único do vértice.",
+  "pegadinha": "Desconfiar da palavra “necessariamente” achando que há dois casos, sem notar que 104° não pode repetir.",
+  "conhecimento": "Um triângulo não pode ter dois ângulos maiores ou iguais a 90°, pois a soma interna é 180°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-05-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Círculo",
+  "subassunto": "Área e comprimento da circunferência",
+  "dificuldade": 5,
+  "raciocinio": "Dividir a área por π, tirar a raiz para obter o raio e aplicar C = 2 × π × r.",
+  "enunciado": "Um piso circular de inspeção apresenta área igual a 200,96 m². Adotando π = 3,14, o comprimento da circunferência que delimita esse piso equivale a 25,12 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em cercar uma piscina redonda sabendo quantos metros quadrados de piso cobrem o fundo — primeiro descobrimos a distância do centro até a borda e só depois medimos o tamanho da cerca em volta.\nFórmula: A = π × r² (área em m²) e C = 2 × π × r (contorno em m), onde r é o raio. O raio liga as duas fórmulas.\nPasso 1: dividir a área por π para achar r². r² = 200,96 ÷ 3,14 = 64.\nPasso 2: tirar a raiz quadrada para obter o raio. r = √64 = 8 m.\nPasso 3: calcular o comprimento do contorno. C = 2 × 3,14 × 8 = 6,28 × 8 = 50,24 m.\nConclusão: o contorno mede 50,24 m, e não 25,12 m; o valor 25,12 m surge ao fazer π × r (3,14 × 8 = 25,12), esquecendo o fator 2 na fórmula da circunferência.\nRegra rápida: contorno do círculo usa o diâmetro inteiro (2 × π × r), enquanto a área usa o raio ao quadrado (π × r²).",
+  "pegadinha": "Calcular π × r (25,12 m) em vez de 2 × π × r (50,24 m) após encontrar corretamente o raio de 8 m.",
+  "conhecimento": "No círculo de raio r, a área é π × r² e o comprimento da circunferência é 2 × π × r.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-06-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Círculo",
+  "subassunto": "Ângulo inscrito e arco suplementar",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o arco maior (360° − 116° = 244°) e dividir por 2, pois o vértice está no arco menor.",
+  "enunciado": "Em uma circunferência, dois pontos distintos A e B definem um arco menor de medida angular igual a 116°. Nessas condições, qualquer ângulo inscrito com vértice no arco menor AB, que enxergue o arco maior AB, mede 122°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine olhar para um palco redondo a partir de um assento encostado na parede de trás — como o observador está na borda, a abertura do seu olhar vale sempre metade do arco que fica à sua frente.\nFórmula: arco maior = 360° − arco menor e ângulo inscrito = arco enxergado ÷ 2, tudo em graus. Ela mostra que o ângulo depende só do arco à frente, não da posição exata do vértice.\nPasso 1: achar a medida do arco maior AB, completando a volta de 360°. 360° − 116° = 244°.\nPasso 2: dividir o arco enxergado por 2 para achar o ângulo inscrito. 244° ÷ 2 = 122°.\nConclusão: qualquer ponto no arco menor enxerga o arco maior de 244° sob um ângulo de 122°, confirmando a afirmação; quem divide 116° por 2 (achando 58°) calcula o ângulo que olha para o arco errado.\nRegra rápida: no ângulo inscrito, confira sempre qual dos dois arcos (menor ou maior) está à frente do vértice antes de dividir por 2.",
+  "pegadinha": "Dividir 116° por 2 (achando 58°) sem perceber que o vértice no arco menor enxerga o arco maior de 244°.",
+  "conhecimento": "O ângulo inscrito mede metade do arco que enxerga, e os arcos menor e maior somam 360°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-07-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Quadriláteros",
+  "subassunto": "Perímetro, Pitágoras e área do trapézio isósceles",
+  "dificuldade": 5,
+  "raciocinio": "Achar o lado inclinado pelo perímetro, calcular a altura por Pitágoras com (B − b) ÷ 2 e aplicar a área.",
+  "enunciado": "Um terreno em forma de trapézio isósceles tem 70 m de perímetro e bases medindo 26 m e 10 m. Nessas condições, a área desse terreno equivale a 306 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense na lateral de uma tenda simétrica — a altura real é o poste fincado em pé do chão ao teto, nunca o comprimento da lona inclinada na lateral.\nFórmula: A = (B + b) × h ÷ 2 e L² = p² + h², com bases B e b, lado inclinado L, sobra lateral p = (B − b) ÷ 2 e altura h, em metros.\nPasso 1: achar cada lado inclinado pelo perímetro. 70 − (26 + 10) = 34 m; cada lado mede 34 ÷ 2 = 17 m.\nPasso 2: dividir a diferença das bases ao meio para achar a sobra lateral. p = (26 − 10) ÷ 2 = 16 ÷ 2 = 8 m.\nPasso 3: usar Pitágoras para descobrir a altura. 17² = 8² + h², logo 289 = 64 + h², h² = 225 e h = 15 m.\nPasso 4: calcular a área do trapézio. A = (26 + 10) × 15 ÷ 2 = 36 × 15 ÷ 2 = 270 m².\nConclusão: a área correta é 270 m², não 306 m²; o erro de 306 m² sai ao usar o lado inclinado (17 m) como altura: 36 × 17 ÷ 2 = 306.\nRegra rápida: no trapézio isósceles, nunca use o lado inclinado como altura — ache h com Pitágoras usando metade da diferença das bases.",
+  "pegadinha": "Usar o lado inclinado de 17 m diretamente como altura na fórmula da área, chegando a 306 m².",
+  "conhecimento": "No trapézio isósceles, a projeção lateral mede (B − b) ÷ 2 e forma triângulo retângulo com a altura e o lado inclinado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-08-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Ângulos",
+  "subassunto": "Retas paralelas e ângulos colaterais externos",
+  "dificuldade": 5,
+  "raciocinio": "Somar as expressões dos colaterais externos igualando a 180°, achar x = 25° e substituir em 4x − 15°.",
+  "enunciado": "Duas retas paralelas são cortadas por uma transversal, formando dois ângulos colaterais externos cujas medidas são expressas por 4x − 15° e 2x + 45°. Nessa situação, o ângulo expresso por 4x − 15° mede 105°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma avenida cruzando duas ruas paralelas — dois ângulos do mesmo lado da avenida, pelo lado de fora das ruas, completam juntos uma linha reta de 180°, como duas fatias formando meia pizza.\nFórmula: ângulo₁ + ângulo₂ = 180° para colaterais (mesmo lado da transversal), em graus. Só ângulos alternos ou correspondentes são iguais entre si.\nPasso 1: somar as duas expressões e igualar a 180°. (4x − 15) + (2x + 45) = 180, logo 6x + 30 = 180.\nPasso 2: isolar x. 6x = 180 − 30 = 150, dando x = 150 ÷ 6 = 25°.\nPasso 3: substituir x = 25° na expressão pedida. 4 × 25° − 15° = 100° − 15° = 85°.\nConclusão: o ângulo mede 85°, e não 105°; o valor 105° aparece quando se igualam as expressões (4x − 15 = 2x + 45, dando x = 30°), aplicando a regra dos alternos no lugar dos colaterais.\nRegra rápida: alternos e correspondentes são iguais; colaterais (internos ou externos) somam sempre 180°.",
+  "pegadinha": "Igualar as duas expressões como se fossem ângulos alternos externos, achando x = 30° e ângulo de 105°.",
+  "conhecimento": "Ângulos colaterais externos em retas paralelas cortadas por transversal são suplementares (somam 180°).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-09-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Áreas",
+  "subassunto": "Variação percentual de dimensões e área",
+  "dificuldade": 5,
+  "raciocinio": "Multiplicar os fatores percentuais das duas dimensões (1,25 × 0,80 = 1,00) em vez de subtrair 25% − 20%.",
+  "enunciado": "Ao ampliar em 25% o comprimento de um pátio retangular e reduzir em 20% a sua largura, a área total desse pátio permanece exatamente inalterada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: estique uma massa de pão num sentido e encolha no outro — aumentar 25% e depois tirar 20% não deixa 5% de sobra, porque os 20% são descontados sobre o tamanho já maior.\nFórmula: fator da nova área = fator do comprimento × fator da largura, usando números decimais (1 + aumento e 1 − desconto). Na área, as mudanças percentuais sempre se multiplicam.\nPasso 1: escrever os fatores de cada lado. Aumento de 25% dá 1 + 0,25 = 1,25; redução de 20% dá 1 − 0,20 = 0,80.\nPasso 2: multiplicar os dois fatores. 1,25 × 0,80 = 1,00.\nPasso 3: conferir com um exemplo de 10 m por 10 m (100 m²). Os novos lados ficam 12,5 m e 8 m, com área 12,5 × 8 = 100 m².\nConclusão: o fator 1,00 significa 0% de mudança, confirmando que a área fica intacta; quem apenas subtrai 25% − 20% acha sobra de 5% e marca errado.\nRegra rápida: em variação de área, nunca some ou subtraia porcentagens — multiplique os fatores (1,25 × 0,80 = 1).",
+  "pegadinha": "Subtrair 25% − 20% no instinto e acreditar que a área aumentaria 5%.",
+  "conhecimento": "A variação percentual da área de um retângulo resulta do produto dos fatores de variação de cada dimensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-10-1",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Áreas",
+  "subassunto": "Área do losango e conversão de unidades de área",
+  "dificuldade": 5,
+  "raciocinio": "Converter as diagonais para centímetros (ou multiplicar a área em m² por 10.000) e aplicar D × d ÷ 2.",
+  "enunciado": "Uma placa refletiva em formato de losango tem diagonais medindo 0,6 m e 0,25 m. Nessas condições, a área dessa placa corresponde exatamente a 750 cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em um tabuleiro quadrado de 1 m de lado coberto por quadradinhos de 1 cm — cabem 100 quadradinhos na largura e 100 no comprimento, totalizando 100 × 100 = 10.000 cm² em cada metro quadrado.\nFórmula: A = D × d ÷ 2 (com diagonais D e d) e 1 m² = 10.000 cm². Converter as diagonais para centímetros antes da conta evita erros com vírgulas.\nPasso 1: converter as duas diagonais de metros para centímetros, multiplicando por 100. 0,6 × 100 = 60 cm e 0,25 × 100 = 25 cm.\nPasso 2: multiplicar as diagonais e dividir por 2. A = 60 × 25 ÷ 2 = 1.500 ÷ 2 = 750 cm².\nPasso 3: conferir pela área em m². 0,6 × 0,25 ÷ 2 = 0,075 m²; multiplicando por 10.000 obtém-se 0,075 × 10.000 = 750 cm².\nConclusão: a área mede exatamente 750 cm², confirmando o item; quem multiplica 0,075 m² por 100 acha 7,5 cm² e julga a afirmação errada.\nRegra rápida: em área, cada degrau de unidade vale 100 (1 m² = 10.000 cm²), nunca 10.",
+  "pegadinha": "Converter 0,075 m² para cm² multiplicando por 100 (achando 7,5 cm²) em vez de 10.000.",
+  "conhecimento": "A área do losango vale D × d ÷ 2 e 1 m² equivale a 10.000 cm².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-10-2",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Círculo",
+  "subassunto": "Escala de comprimento e área do círculo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que triplicar o raio multiplica o contorno por 3 (+200%) e a área por 3² = 9 (+800%).",
+  "enunciado": "Se o raio de um círculo for triplicado, o comprimento de sua circunferência aumentará 200%, enquanto a sua área aumentará 600%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: amplie o desenho de uma moeda na copiadora para o triplo do tamanho — a linha da borda cresce 3 vezes, mas a tinta para preencher o miolo cresce 3 vezes na largura e 3 vezes na altura, totalizando 9 vezes.\nFórmula: C = 2 × π × r e A = π × r², sendo r o raio. Multiplicar uma medida linear por k multiplica o contorno por k e a área por k²; o aumento percentual é o fator menos 100%.\nPasso 1: calcular o novo contorno ao trocar r por 3r. C novo = 2 × π × 3r = 3 × C (300% do inicial).\nPasso 2: achar o aumento do contorno. 300% − 100% = 200% (primeira parte certa).\nPasso 3: calcular a nova área com raio 3r. A nova = π × (3r)² = 9 × π × r² = 9 × A (900% da inicial).\nPasso 4: achar o aumento da área. 900% − 100% = 800%.\nConclusão: a área aumenta 800%, e não 600%; o erro de 600% vem de multiplicar o aumento de 200% por 3 ou de fazer 3 × 2 em vez de 3².\nRegra rápida: triplicar o raio multiplica o contorno por 3 (+200%) e a área por 3² = 9 (+800%).",
+  "pegadinha": "Validar a primeira parte (+200%) e multiplicar 200% por 3 na área, esquecendo que o fator é 3² = 9 (+800%).",
+  "conhecimento": "Quando o raio é multiplicado por k, o comprimento multiplica-se por k e a área multiplica-se por k².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-01-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Prismas",
+  "subassunto": "Nível de água em paralelepípedo",
+  "dificuldade": 5,
+  "raciocinio": "Converter litros para metros cúbicos, dividir pela área da base e somar ao nível inicial.",
+  "enunciado": "Um reservatório em forma de paralelepípedo reto-retângulo, com base interna de 2,5 m por 0,8 m e altura de 80 cm, contém água até a altura de 60 cm. Ao receber mais 360 litros, esse reservatório transbordará.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: despejar água em uma piscina retangular faz o nível subir pouco quando o fundo é largo, porque o líquido se espalha por toda a área da base.\nFórmula: V = A × h, onde V é o volume em m³, A é a área da base em m² e h é a altura da coluna de água em metros. Ela serve porque um paralelepípedo empilha camadas iguais à base.\nPasso 1: calcular a área da base. A = 2,5 × 0,8 = 2 m².\nPasso 2: passar os litros para m³, lembrando que 1 m³ = 1.000 litros. 360 ÷ 1.000 = 0,36 m³.\nPasso 3: dividir o volume pela área da base para achar quanto o nível sobe. h = 0,36 ÷ 2 = 0,18 m.\nPasso 4: converter a subida para centímetros e somar ao nível atual. 0,18 m = 18 cm; 60 + 18 = 78 cm.\nConclusão: como o reservatório tem 80 cm de altura e a água chega a 78 cm, ele não transborda. Quem esquece de dividir pela área da base acha subida de 36 cm e conclui que transbordaria.\nRegra rápida: converta litros para m³ dividindo por 1.000 e depois divida pela área da base.",
+  "pegadinha": "Esquecer de dividir o volume acrescentado pela área da base ou errar a conversão de litros para metros cúbicos, achando que 360 L ultrapassam os 20 cm livres.",
+  "conhecimento": "1 m³ equivale a 1.000 litros e a variação de altura em um prisma reto é igual ao volume dividido pela área da base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-02-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cilindro",
+  "subassunto": "Variação percentual de raio e altura",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar os fatores 1,5 ao quadrado no raio e 0,5 na altura sobre o volume do cilindro.",
+  "enunciado": "Caso o raio da base de um reservatório cilíndrico reto seja aumentado em 50% e sua altura seja reduzida em 50%, a capacidade total desse reservatório sofrerá um acréscimo de 12,5%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma lata larga guarda bem mais líquido do que uma lata fina e alta, pois aumentar o raio faz o círculo do fundo crescer em duas direções ao mesmo tempo.\nFórmula: V = π × r² × h, onde V é o volume, r é o raio da base e h é a altura, nas mesmas unidades de medida. Ela serve porque mostra que o raio entra ao quadrado e a altura entra apenas uma vez.\nPasso 1: transformar os aumentos e reduções em fatores multiplicativos. Aumentar 50% equivale a multiplicar por 1,5; reduzir 50% equivale a multiplicar por 0,5.\nPasso 2: elevar ao quadrado o fator do raio. 1,5² = 1,5 × 1,5 = 2,25.\nPasso 3: multiplicar o fator da base pelo fator da altura. 2,25 × 0,5 = 1,125.\nPasso 4: tirar 1 do resultado para ver a variação percentual. 1,125 − 1 = 0,125 = 12,5% de aumento.\nConclusão: o volume realmente cresce 12,5%, pois o ganho no raio ao quadrado supera a perda na altura.\nRegra rápida: no cilindro, qualquer mudança no raio entra ao quadrado antes de multiplicar pela mudança da altura.",
+  "pegadinha": "Achar que aumentar 50% no raio e reduzir 50% na altura se anulam ou geram queda de 25%, esquecendo que o raio está elevado ao quadrado.",
+  "conhecimento": "No volume do cilindro (V = πr²h), o raio tem efeito quadrático e a altura tem efeito linear.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-03-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Esfera",
+  "subassunto": "Conservação de volume em fundição",
+  "dificuldade": 5,
+  "raciocinio": "Igualar o volume da esfera ao do cilindro, lembrando de dividir o diâmetro do cilindro por 2.",
+  "enunciado": "Uma esfera metálica maciça de raio 6 cm é fundida, sem perda de material, para moldar um cilindro circular reto de diâmetro igual a 8 cm. Nessas condições, a altura do cilindro obtido será inferior a 15 cm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: derreter uma bola de massinha para moldar um rolinho muda a forma, mas a quantidade total de material continua exatamente a mesma.\nFórmula: na esfera, V = 4 × π × r³ ÷ 3; no cilindro, V = π × R² × h, onde r e R são os raios e h é a altura, tudo em cm. Elas servem porque o volume antes e depois da fundição é igual.\nPasso 1: calcular o volume da esfera com raio 6 cm. 6³ = 6 × 6 × 6 = 216; V = 4 × π × 216 ÷ 3 = 4 × π × 72 = 288π cm³.\nPasso 2: achar o raio do cilindro dividindo o diâmetro por 2. R = 8 ÷ 2 = 4 cm.\nPasso 3: igualar os volumes e cortar π dos dois lados. π × 4² × h = 288π → 16 × h = 288.\nPasso 4: dividir para encontrar a altura. h = 288 ÷ 16 = 18 cm.\nConclusão: a altura real é 18 cm, e não inferior a 15 cm. O erro surge quando se usa o diâmetro 8 cm como raio (dando 4,5 cm) ou se esquece o fator 4/3 da esfera (dando 13,5 cm).\nRegra rápida: ao fundir sólidos, iguale os volumes e converta todo diâmetro em raio logo no início.",
+  "pegadinha": "Usar o diâmetro de 8 cm diretamente na fórmula do cilindro ou esquecer o fator 4/3 no volume da esfera, obtendo alturas abaixo de 15 cm.",
+  "conhecimento": "Na fusão sem perdas, o volume se conserva: (4/3)πr³ = πR²h, com R igual à metade do diâmetro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-04-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Pirâmide",
+  "subassunto": "Área total de pirâmide quadrangular regular",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o apótema da pirâmide por Pitágoras antes de somar as quatro faces triangulares à base.",
+  "enunciado": "Uma pirâmide quadrangular regular tem aresta da base igual a 10 m e altura de 12 m. Para revestir toda a superfície externa desse sólido, incluída a base, são necessários exatamente 340 m² de material.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para cobrir uma barraca com lona, o tecido acompanha a parede inclinada, que é mais comprida do que o mastro vertical no meio da barraca.\nFórmula: g² = h² + m² (Pitágoras), onde g é a altura inclinada da face (apótema), h é a altura da pirâmide e m é metade da aresta da base, em metros; área do triângulo = base × g ÷ 2. Ela serve porque cada face lateral é um triângulo inclinado.\nPasso 1: achar metade da aresta da base. m = 10 ÷ 2 = 5 m.\nPasso 2: calcular o apótema g por Pitágoras. g² = 12² + 5² = 144 + 25 = 169 → g = √169 = 13 m.\nPasso 3: calcular a área das 4 faces laterais. 4 × (10 × 13 ÷ 2) = 4 × 65 = 260 m².\nPasso 4: somar a área da base quadrada. Base = 10² = 100 m²; total = 260 + 100 = 360 m².\nConclusão: são necessários 360 m², e não 340 m². O número 340 m² aparece quando se usa a altura 12 m no lugar do apótema 13 m nas faces laterais.\nRegra rápida: na área lateral da pirâmide, nunca use a altura central; ache sempre o apótema por Pitágoras.",
+  "pegadinha": "Usar a altura da pirâmide (12 m) como altura dos triângulos das faces laterais em vez do apótema (13 m), chegando a 340 m².",
+  "conhecimento": "A altura de cada face lateral de uma pirâmide regular é o apótema, obtido por g² = h² + (a ÷ 2)².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-05-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cone",
+  "subassunto": "Geratriz, área lateral e área total",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o diâmetro por 2, achar a geratriz por Pitágoras e calcular πrg e πrg + πr².",
+  "enunciado": "Um cone circular reto tem diâmetro da base de 16 cm e altura de 15 cm. A área lateral desse cone corresponde a 136π cm², enquanto sua área total equivale a 200π cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ao abrir um chapéu cônico de papel, a borda inclinada que vai da ponta até a base funciona como o comprimento do leque, maior que a altura reta do chapéu.\nFórmula: g² = r² + h², área lateral = π × r × g e área da base = π × r², onde r é o raio, h é a altura e g é a geratriz, em cm. Elas servem porque o cone reto forma um triângulo retângulo interno.\nPasso 1: encontrar o raio dividindo o diâmetro por 2. r = 16 ÷ 2 = 8 cm.\nPasso 2: calcular a geratriz por Pitágoras. g² = 8² + 15² = 64 + 225 = 289 → g = √289 = 17 cm.\nPasso 3: calcular a área lateral. A lateral = π × 8 × 17 = 136π cm².\nPasso 4: somar a área da base circular para achar a área total. Base = π × 8² = 64π cm²; total = 136π + 64π = 200π cm².\nConclusão: tanto a área lateral (136π cm²) quanto a área total (200π cm²) confirmam exatamente o enunciado.\nRegra rápida: no cone, passe o diâmetro para raio, ache a geratriz por Pitágoras e some πr² só na área total.",
+  "pegadinha": "Usar o diâmetro 16 cm como raio ou substituir a geratriz (17 cm) pela altura (15 cm) na fórmula πrg.",
+  "conhecimento": "No cone reto, g² = r² + h², a área lateral vale πrg e a área total vale πrg + πr².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-06-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Inscrição de sólidos",
+  "subassunto": "Volume restante de cubo com esfera inscrita",
+  "dificuldade": 5,
+  "raciocinio": "Tomar o raio da esfera como metade da aresta do cubo e subtrair o volume da esfera do volume do cubo.",
+  "enunciado": "Considere uma esfera inscrita em uma caixa cúbica de aresta interna igual a 10 cm e adote π = 3,14. O volume do espaço vazio entre a esfera e a caixa é superior a 500 cm³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: colocar uma bola justa dentro de uma caixa cúbica deixa os oito cantos vazios, mas a bola ocupa um pouco mais da metade de todo o espaço interno.\nFórmula: cubo V = a³ e esfera V = 4 × π × r³ ÷ 3, onde a é a aresta e r é o raio, em cm. Elas servem porque o espaço vazio é o volume da caixa menos o volume da bola.\nPasso 1: calcular o volume do cubo. V cubo = 10³ = 10 × 10 × 10 = 1.000 cm³.\nPasso 2: achar o raio da esfera, que é metade da aresta do cubo. r = 10 ÷ 2 = 5 cm.\nPasso 3: calcular o volume da esfera. 5³ = 125; V esfera = 4 × 3,14 × 125 ÷ 3 = 1.570 ÷ 3 = 523,33 cm³.\nPasso 4: subtrair para achar o espaço vazio. 1.000 − 523,33 = 476,67 cm³.\nConclusão: o volume vazio é de 476,67 cm³, ou seja, inferior a 500 cm³. Quem esquece o fator 4/3 (achando 607,5 cm³) ou usa a área da esfera (achando 686 cm³) marca acima de 500 cm³.\nRegra rápida: numa esfera inscrita em cubo, o raio é metade da aresta e a esfera ocupa mais da metade do cubo.",
+  "pegadinha": "Achar intuitivamente que sobra mais da metade da caixa vazia, ou esquecer o fator 4/3 no volume da esfera.",
+  "conhecimento": "Na esfera inscrita no cubo, 2r = a, e a esfera ocupa cerca de 52,3% do volume total do cubo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-16-06-2",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Inscrição de sólidos",
+  "subassunto": "Razão entre esfera inscrita e cubo",
+  "dificuldade": 5,
+  "raciocinio": "Substituir r = a ÷ 2 no volume da esfera e dividir pelo volume do cubo a³ para cancelar a aresta.",
+  "enunciado": "A razão entre o volume de qualquer esfera inscrita em um cubo e o volume desse cubo independe da medida da aresta e corresponde sempre à fração π/6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: guardar uma bola de gude numa caixinha justa ou uma bola grande numa caixa grande deixa sempre a mesma fração de espaço preenchido, pois tudo cresce na mesma escala.\nFórmula: V esfera = 4 × π × r³ ÷ 3 e V cubo = a³, onde r é o raio e a é a aresta. Elas servem para comparar os dois volumes usando a relação r = a ÷ 2.\nPasso 1: trocar r por a ÷ 2 no cubo do raio. r³ = (a ÷ 2)³ = a³ ÷ 8.\nPasso 2: substituir esse valor na fórmula do volume da esfera. V esfera = 4 × π × (a³ ÷ 8) ÷ 3 = 4 × π × a³ ÷ 24.\nPasso 3: simplificar a fração 4 ÷ 24 dividindo em cima e embaixo por 4. V esfera = π × a³ ÷ 6.\nPasso 4: dividir pelo volume do cubo (a³), cancelando a³ em cima e embaixo. Razão = π/6.\nConclusão: a aresta desaparece na divisão, provando que a razão vale sempre π/6 para qualquer tamanho de cubo.\nRegra rápida: esfera inscrita em cubo sempre ocupa a fração π/6 do volume do cubo, sem depender da aresta.",
+  "pegadinha": "Desconfiar das palavras “qualquer” e “sempre” ou esquecer de elevar o denominador 2 ao cubo ao fazer r = a ÷ 2.",
+  "conhecimento": "Ao substituir r = a ÷ 2 em (4/3)πr³, obtém-se (π/6)a³, razão constante independente da aresta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-01-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Paralelepípedo, unidades e litros",
+  "dificuldade": 5,
+  "raciocinio": "Converter todas as medidas para metros, calcular o volume em m³, passar para litros e dividir por 20.",
+  "enunciado": "Um reservatório em forma de paralelepípedo reto-retângulo possui medidas internas de 1,8 m de comprimento, 120 cm de largura e 50 cm de altura. Para enchê-lo completamente, são necessários exatamente 54 galões de 20 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: medir uma caixa d'água com metros num lado e centímetros no outro é como somar reais com centavos; primeiro colocamos tudo na mesma unidade para depois contar os galões.\nFórmula: V = c × l × h, onde c é comprimento, l é largura e h é altura, todos em metros para gerar volume em m³. Ela serve porque o paralelepípedo tem ângulos retos em todas as bordas.\nPasso 1: converter as medidas em centímetros para metros dividindo por 100. 120 cm = 1,2 m e 50 cm = 0,5 m.\nPasso 2: multiplicar as três dimensões. V = 1,8 × 1,2 × 0,5 = 1,8 × 0,6 = 1,08 m³.\nPasso 3: transformar m³ em litros multiplicando por 1.000. 1,08 × 1.000 = 1.080 litros.\nPasso 4: dividir a capacidade total pelo volume de cada galão. 1.080 ÷ 20 = 54 galões.\nConclusão: são necessários exatamente 54 galões de 20 litros, confirmando a afirmação.\nRegra rápida: passe todas as medidas para metros, multiplique as três e multiplique por 1.000 para ter litros.",
+  "pegadinha": "Multiplicar metros diretamente por centímetros sem converter unidades antes, ou errar a passagem de m³ para litros.",
+  "conhecimento": "1 m = 100 cm, V = c × l × h e 1 m³ = 1.000 litros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-02-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Relação de Euler e contagem de arestas",
+  "dificuldade": 5,
+  "raciocinio": "Somar os lados de todas as faces, dividir por 2 para achar as arestas e aplicar V − A + F = 2.",
+  "enunciado": "Um poliedro convexo é formado exclusivamente por 12 faces pentagonais e 20 faces hexagonais. Nessas condições, esse poliedro possui exatamente 90 arestas e 56 vértices.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ao costurar gomos de couro para montar uma bola de futebol, cada linha de costura une dois gomos vizinhos, então contar os lados de todos os gomos conta cada costura duas vezes.\nFórmula: 2 × A = soma dos lados das faces e V − A + F = 2 (Relação de Euler), onde V são vértices, A são arestas e F são faces. Elas servem para qualquer poliedro convexo fechado.\nPasso 1: somar o total de faces. F = 12 + 20 = 32 faces.\nPasso 2: contar o total de lados (pentágono tem 5, hexágono tem 6) e dividir por 2. (12 × 5 + 20 × 6) ÷ 2 = (60 + 120) ÷ 2 = 180 ÷ 2 = 90 arestas.\nPasso 3: aplicar a Relação de Euler para achar os vértices. V − 90 + 32 = 2 → V − 58 = 2 → V = 60 vértices.\nConclusão: o número de arestas (90) está correto, mas o de vértices é 60, não 56. O erro 56 vem de trocar o sinal da fórmula e fazer V + F = A − 2.\nRegra rápida: divida a soma dos lados por 2 para achar arestas e use V + F = A + 2.",
+  "pegadinha": "Acertar o número de arestas (90) no início e errar o sinal na Relação de Euler (usando A − 2 em vez de A + 2), gerando 56 vértices.",
+  "conhecimento": "Em poliedros convexos, 2A equivale à soma dos lados das faces e V + F = A + 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-03-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Volume parcial de cilindro em litros",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o diâmetro por 2 para obter o raio, calcular o volume em litros e tomar 75% do total.",
+  "enunciado": "Um reservatório cilíndrico reto, com 6 m de diâmetro interno e 2 m de altura, encontra-se preenchido com água até 75% de sua altura. Adotando-se π = 3,14, o volume de água armazenado é inferior a 40.000 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: encher um tambor redondo até 75% da altura equivale a dividir o tambor em quatro fatias horizontais iguais e ficar com três delas cheias.\nFórmula: V = π × r² × h, onde r é o raio em metros, h é a altura em metros e V é o volume em m³. Ela serve porque a área do círculo do fundo se repete igual até o topo.\nPasso 1: achar o raio dividindo o diâmetro por 2. r = 6 ÷ 2 = 3 m.\nPasso 2: calcular a capacidade total em m³. V = 3,14 × 3² × 2 = 3,14 × 9 × 2 = 3,14 × 18 = 56,52 m³.\nPasso 3: passar para litros multiplicando por 1.000. 56,52 × 1.000 = 56.520 litros.\nPasso 4: calcular 75% (três quartos) desse total. 56.520 ÷ 4 = 14.130; 14.130 × 3 = 42.390 litros.\nConclusão: há 42.390 litros no tanque, valor superior a 40.000 litros. Quem usa a fórmula da área lateral (2πrh) acha 28.260 L e quem calcula só o que falta (25%) acha 14.130 L.\nRegra rápida: no cilindro, use sempre o raio ao quadrado e lembre que 1 m³ vale 1.000 litros.",
+  "pegadinha": "Trocar o volume pela área lateral (2πrh), esquecer de elevar o raio ao quadrado ou calcular os 25% vazios em vez dos 75% cheios.",
+  "conhecimento": "O volume do cilindro é πr²h (com r = diâmetro ÷ 2) e 1 m³ corresponde a 1.000 litros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-04-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Razão entre volumes de cilindro e cone",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o volume do cilindro pelo volume do cone, usando raios (metade dos diâmetros) e o fator 1/3 do cone.",
+  "enunciado": "Um recipiente cônico tem 8 cm de diâmetro na boca e 15 cm de altura, enquanto um tambor cilíndrico reto tem 24 cm de diâmetro interno e 30 cm de altura. Para encher completamente o tambor, são necessários exatamente 54 recipientes cônicos cheios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: encher um balde largo usando uma casquinha fina dá muitas viagens, porque além de ser bem mais estreita, a ponta afunilada carrega só um terço de um copo reto.\nFórmula: cilindro V = π × R² × H e cone V = π × r² × h ÷ 3, com raios e alturas em cm. Elas servem para comparar quantas vezes o volume menor cabe no maior.\nPasso 1: achar os raios dividindo cada diâmetro por 2. Cone: r = 8 ÷ 2 = 4 cm; tambor: R = 24 ÷ 2 = 12 cm.\nPasso 2: calcular o volume do cone. V cone = π × 4² × 15 ÷ 3 = π × 16 × 5 = 80π cm³.\nPasso 3: calcular o volume do tambor cilíndrico. V tambor = π × 12² × 30 = π × 144 × 30 = 4.320π cm³.\nPasso 4: dividir o volume do tambor pelo do cone, cortando π. 4.320 ÷ 80 = 54 recipientes.\nConclusão: são necessários exatamente 54 recipientes cônicos cheios para encher o tambor.\nRegra rápida: quando o raio triplica (3² = 9), a altura dobra (× 2) e passa de cone para cilindro (× 3), multiplique 9 × 2 × 3 = 54.",
+  "pegadinha": "Esquecer o fator 1/3 do cone (obtendo 18) ou deixar de elevar ao quadrado a razão entre os raios (obtendo 18 ou 6).",
+  "conhecimento": "O volume do cone equivale a um terço do volume do cilindro de mesma base e altura: V = πr²h ÷ 3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-05-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Redução percentual do cubo",
+  "dificuldade": 5,
+  "raciocinio": "Elevar o fator restante (0,8) ao cubo para achar o novo volume e subtrair de 100% para ter a redução.",
+  "enunciado": "Se a medida de cada aresta de uma caixa cúbica for reduzida em 20%, a redução percentual em seu volume interno será superior a 50%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: encolher uma caixa de mudança na largura, no comprimento e na altura ao mesmo tempo reduz o espaço interno em três etapas seguidas, sempre sobre o que sobrou da etapa anterior.\nFórmula: V novo = k³ × V inicial, onde k é a fração que resta de cada aresta (sem unidade). Ela serve porque o volume do cubo multiplica a aresta por ela mesma três vezes.\nPasso 1: achar o fator que sobra após tirar 20%. 100% − 20% = 80% = 0,8.\nPasso 2: elevar esse fator ao cubo. 0,8³ = 0,8 × 0,8 × 0,8 = 0,64 × 0,8 = 0,512.\nPasso 3: passar 0,512 para porcentagem: o novo volume é 51,2% do original.\nPasso 4: calcular a redução subtraindo de 100%. 100% − 51,2% = 48,8%.\nConclusão: a redução real é de 48,8%, que é inferior a 50%. Quem soma 20% três vezes acha 60% e quem confunde o que sobrou (51,2%) com o que caiu marca acima de 50%.\nRegra rápida: em redução de volume, eleve o que sobrou ao cubo e depois subtraia de 100%.",
+  "pegadinha": "Multiplicar 20% por 3 (achando 60%) ou confundir o volume restante (51,2%) com o percentual de redução (48,8%).",
+  "conhecimento": "Se cada aresta é multiplicada por k, o volume é multiplicado por k³, e a redução vale 1 − k³.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-06-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Volume da esfera em litros",
+  "dificuldade": 5,
+  "raciocinio": "Converter diâmetro para raio, calcular (4/3)πr³ em m³ e multiplicar por 1.000 para obter litros.",
+  "enunciado": "Um reservatório esférico com diâmetro interno de 1,8 m comporta mais de 3.000 litros de líquido, considerando-se π = 3,14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: descobrir quantos litros cabem num tanque redondo depende de multiplicar o raio três vezes por ele mesmo, pois a bola cresce para a frente, para o lado e para cima.\nFórmula: V = 4 × π × r³ ÷ 3, onde r é o raio em metros e V sai em m³. Ela serve para calcular a capacidade interna exata de qualquer esfera.\nPasso 1: achar o raio dividindo o diâmetro por 2. r = 1,8 ÷ 2 = 0,9 m.\nPasso 2: elevar o raio ao cubo. 0,9³ = 0,9 × 0,9 × 0,9 = 0,81 × 0,9 = 0,729 m³.\nPasso 3: aplicar a fórmula do volume. V = 4 × 3,14 × 0,729 ÷ 3 = 4 × 3,14 × 0,243 = 0,972 × 3,14 = 3,05208 m³.\nPasso 4: converter m³ para litros multiplicando por 1.000. 3,05208 × 1.000 = 3.052,08 litros.\nConclusão: a capacidade é de 3.052,08 litros, superando realmente a marca de 3.000 litros.\nRegra rápida: na esfera, divida o diâmetro por 2 antes de elevar ao cubo e nunca esqueça o fator 4/3.",
+  "pegadinha": "Esquecer o fator 4/3 no volume da esfera (obtendo 2.289 litros, abaixo de 3.000) ou errar o cubo de número decimal.",
+  "conhecimento": "O volume da esfera é V = (4/3)πr³, sendo r metade do diâmetro e 1 m³ = 1.000 litros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-06-2",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Aumento percentual da área e do volume da esfera",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o fator multiplicativo (4× e 8×) do aumento percentual efetivo (300% e 700%).",
+  "enunciado": "Se o raio de uma esfera maciça dobrar de medida, a área de sua superfície aumentará em 300%, enquanto seu volume aumentará em 800%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: inflar uma bexiga até dobrar seu raio estica a borracha da casca (área) bem menos do que o espaço para o ar lá dentro (volume), e o aumento é só a parte nova que se somou ao que já havia.\nFórmula: área A = 4 × π × r² e volume V = 4 × π × r³ ÷ 3, onde r é o raio. Elas mostram que a área varia com o quadrado do raio e o volume com o cubo.\nPasso 1: calcular o fator da área ao dobrar o raio. 2² = 4 (a nova área é 4 vezes a inicial).\nPasso 2: transformar 4 vezes em aumento percentual, descontando os 100% iniciais. 400% − 100% = 300% de aumento.\nPasso 3: calcular o fator do volume ao dobrar o raio. 2³ = 8 (o novo volume é 8 vezes o inicial).\nPasso 4: descontar os 100% originais para achar o aumento do volume. 800% − 100% = 700%.\nConclusão: o aumento da área (300%) está certo, mas o volume aumenta 700%, e não 800%. O erro 800% confunde “passar para 8 vezes” com “aumentar em 800%”.\nRegra rápida: passar para N vezes significa aumentar (N − 1) × 100%.",
+  "pegadinha": "Acertar o desconto dos 100% iniciais na área (300%), mas esquecer de descontá-los no volume (afirmando 800% em vez de 700%).",
+  "conhecimento": "Dobrar o raio quadruplica a área (+300%) e octuplica o volume (+700%).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-07-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Poliedros regulares convexos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a lista taxativa dos cinco poliedros de Platão e o formato das faces de cada um.",
+  "enunciado": "Existem apenas cinco poliedros regulares convexos, e somente três deles — tetraedro, octaedro e icosaedro — têm todas as faces triangulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: dados de tabuleiro totalmente simétricos são raros; só existem cinco formatos fechados no espaço em que todas as faces e todos os cantos são idênticos.\nRegra: os cinco poliedros regulares convexos (de Platão) são o tetraedro (4 faces triangulares), o hexaedro ou cubo (6 faces quadradas), o octaedro (8 faces triangulares), o dodecaedro (12 faces pentagonais) e o icosaedro (20 faces triangulares). Nenhum outro polígono regular consegue fechar um sólido convexo com o mesmo número de faces em cada vértice, pois a soma dos ângulos em cada vértice precisa ser menor que 360°.\nConclusão: há exatamente cinco poliedros regulares convexos e apenas três deles (tetraedro, octaedro e icosaedro) possuem faces triangulares, confirmando integralmente a afirmação.\nRegra rápida: decore os 5 poliedros regulares: 3 de triângulos (4, 8, 20), 1 de quadrados (6) e 1 de pentágonos (12).",
+  "pegadinha": "Desconfiar dos termos restritivos “apenas” e “somente” ou achar que o dodecaedro também possui faces triangulares.",
+  "conhecimento": "Os cinco poliedros regulares convexos são tetraedro (triângulos), cubo (quadrados), octaedro (triângulos), dodecaedro (pentágonos) e icosaedro (triângulos).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-07-2",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Arestas e vértices do dodecaedro e do icosaedro",
+  "dificuldade": 5,
+  "raciocinio": "Calcular as arestas e aplicar a Relação de Euler no dodecaedro (12 pentágonos) e no icosaedro (20 triângulos).",
+  "enunciado": "O dodecaedro regular e o icosaedro regular possuem o mesmo número de arestas, igual a 30, mas o dodecaedro tem 12 faces pentagonais e 12 vértices.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: dodecaedro e icosaedro funcionam como figuras espelhadas entre si: eles têm a mesma quantidade de vincos (arestas), mas trocam o número de faces pelo número de pontas (vértices).\nFórmula: A = (F × n) ÷ 2 e V + F = A + 2, onde F é o total de faces, n é o número de lados de cada face, A são arestas e V são vértices. Elas servem para conferir os elementos sem decorar tudo.\nPasso 1: achar as arestas do dodecaedro (12 pentágonos, n = 5). A = 12 × 5 ÷ 2 = 60 ÷ 2 = 30 arestas.\nPasso 2: achar as arestas do icosaedro (20 triângulos, n = 3). A = 20 × 3 ÷ 2 = 60 ÷ 2 = 30 arestas.\nPasso 3: aplicar Euler no dodecaedro para achar seus vértices. V + 12 = 30 + 2 → V = 32 − 12 = 20 vértices.\nConclusão: ambos têm 30 arestas e o dodecaedro tem 12 faces pentagonais, mas ele possui 20 vértices, e não 12. Quem tem 12 vértices é o icosaedro (V + 20 = 32 → V = 12).\nRegra rápida: dodecaedro e icosaedro têm 30 arestas, mas trocam 12 e 20 entre faces e vértices.",
+  "pegadinha": "Acertar as 30 arestas e as 12 faces pentagonais, mas trocar no final o número de vértices do dodecaedro (20) pelo do icosaedro (12).",
+  "conhecimento": "O dodecaedro regular tem 12 faces, 30 arestas e 20 vértices; o icosaedro regular tem 20 faces, 30 arestas e 12 vértices.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-08-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Área lateral da pirâmide pela área da base",
+  "dificuldade": 5,
+  "raciocinio": "Tirar a raiz da área da base para achar a aresta, calcular o apótema por Pitágoras e somar as 4 faces.",
+  "enunciado": "Uma pirâmide quadrangular regular possui base de área igual a 324 m² e altura de 12 m. Nessas condições, a área lateral dessa pirâmide corresponde exatamente a 540 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para pintar os quatro lados inclinados de um telhado em forma de pirâmide, descobrimos primeiro o lado do chão quadrado e depois o comprimento da rampa de cada lado.\nFórmula: lado a = √(área da base), apótema g² = h² + (a ÷ 2)² e área lateral = 4 × (a × g ÷ 2), com medidas em metros e área em m². Elas servem porque as 4 faces são triângulos iguais.\nPasso 1: achar a aresta da base quadrada. a = √324 = 18 m.\nPasso 2: calcular metade da aresta da base. 18 ÷ 2 = 9 m.\nPasso 3: encontrar o apótema g por Pitágoras. g² = 12² + 9² = 144 + 81 = 225 → g = √225 = 15 m.\nPasso 4: calcular a área das 4 faces laterais. 4 × (18 × 15 ÷ 2) = 4 × 135 = 540 m².\nConclusão: a área lateral vale exatamente 540 m², confirmando a afirmação (sem incluir os 324 m² da base).\nRegra rápida: dada a área da base quadrada, tire a raiz para achar a aresta, divida por 2 e faça Pitágoras para o apótema.",
+  "pegadinha": "Usar a altura (12 m) no lugar do apótema (15 m), esquecer de dividir o triângulo por 2 ou somar a área da base à área lateral.",
+  "conhecimento": "Na pirâmide quadrangular regular, a = √Ab, g² = h² + (a ÷ 2)² e Al = 4 × (a × g ÷ 2).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-08-2",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Volume da pirâmide a partir do apótema",
+  "dificuldade": 5,
+  "raciocinio": "Usar Pitágoras para descobrir a altura real a partir do apótema e só então calcular Ab × h ÷ 3.",
+  "enunciado": "Uma pirâmide quadrangular regular tem aresta da base igual a 16 m e apótema da pirâmide igual a 17 m. Nessas condições, o volume dessa pirâmide é superior a 1.400 m³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: medir o volume de ar dentro de uma tenda piramidal exige a altura vertical do mastro central, e não o comprimento da lona inclinada na lateral.\nFórmula: h² + (a ÷ 2)² = g² e V = a² × h ÷ 3, onde a é a aresta da base, g é o apótema e h é a altura vertical, em metros. Elas servem porque o volume depende sempre da altura reta.\nPasso 1: achar metade da aresta da base. 16 ÷ 2 = 8 m.\nPasso 2: usar Pitágoras para achar a altura vertical h. h² + 8² = 17² → h² + 64 = 289 → h² = 225 → h = √225 = 15 m.\nPasso 3: calcular a área da base quadrada. Ab = 16² = 256 m².\nPasso 4: calcular o volume dividindo por 3. V = 256 × 15 ÷ 3 = 256 × 5 = 1.280 m³.\nConclusão: o volume é de 1.280 m³, inferior a 1.400 m³. Quem usa o apótema 17 m direto como altura acha 1.450,67 m³, e quem esquece de dividir por 3 acha 3.840 m³.\nRegra rápida: apótema vai na área lateral; altura vertical vai no volume, sempre dividindo por 3.",
+  "pegadinha": "Usar o apótema (17 m) diretamente como altura no cálculo do volume (chegando a 1.450,67 m³) ou esquecer a divisão por 3.",
+  "conhecimento": "O volume da pirâmide usa a altura perpendicular à base (h² = g² − m²), com V = Ab × h ÷ 3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-09-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Fração intermediária de um recipiente",
+  "dificuldade": 5,
+  "raciocinio": "Converter o volume em cm³ para litros e calcular a diferença percentual entre 85% e 3/5 (60%).",
+  "enunciado": "Um recipiente em forma de paralelepípedo reto-retângulo mede, internamente, 80 cm por 50 cm por 60 cm de altura e contém água até 3/5 de sua altura. Para atingir 85% da capacidade total, devem ser acrescentados exatamente 60 litros de água.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: completar um aquário até uma marca desenhada no vidro exige olhar só para a faixa entre o nível atual da água e a marca desejada, não até a borda.\nFórmula: V = c × l × h, com medidas em cm para obter cm³, e 1.000 cm³ = 1 litro. Ela serve porque, num tanque reto, a altura da água é proporcional ao volume.\nPasso 1: calcular o volume total em cm³. V = 80 × 50 × 60 = 4.000 × 60 = 240.000 cm³.\nPasso 2: converter cm³ para litros dividindo por 1.000. 240.000 ÷ 1.000 = 240 litros.\nPasso 3: transformar a fração 3/5 em porcentagem. 3 ÷ 5 = 0,60 = 60%.\nPasso 4: achar a porcentagem que falta até 85% e aplicar sobre 240 litros. 85% − 60% = 25%; 25% de 240 = 240 ÷ 4 = 60 litros.\nConclusão: faltam exatamente 60 litros (para passar de 144 L para 204 L), confirmando a afirmação.\nRegra rápida: converta cm³ para litros dividindo por 1.000 e subtraia as porcentagens antes de multiplicar.",
+  "pegadinha": "Calcular o que falta para 100% (96 litros) ou o volume já presente no tanque (144 litros), em vez da faixa de 60% até 85%.",
+  "conhecimento": "1.000 cm³ equivalem a 1 litro, e 3/5 correspondem a 60% da capacidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a07-10-1",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Sólidos",
+  "subassunto": "Área total e volume do prisma triangular reto",
+  "dificuldade": 5,
+  "raciocinio": "Achar a hipotenusa por Pitágoras, somar a área lateral com as duas bases para a área total e multiplicar uma base pela altura para o volume.",
+  "enunciado": "Um prisma reto tem altura de 15 m e base formada por um triângulo retângulo de catetos 6 m e 8 m. A área total desse prisma é igual a 408 m², e seu volume equivale a 360 m³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: embrulhar uma caixa triangular de chocolate exige papel para os três lados retangulares e também para as duas tampas triangulares, uma em cima e outra embaixo.\nFórmula: área total = perímetro da base × h + 2 × área da base; volume = área da base × h, com medidas em metros. Elas servem porque o prisma reto tem faces laterais retangulares e duas bases iguais.\nPasso 1: achar a hipotenusa do triângulo da base por Pitágoras. c² = 6² + 8² = 36 + 64 = 100 → c = √100 = 10 m.\nPasso 2: calcular a área lateral usando o perímetro da base. Perímetro = 6 + 8 + 10 = 24 m; lateral = 24 × 15 = 360 m².\nPasso 3: calcular uma base e somar as duas à lateral. Base = 6 × 8 ÷ 2 = 24 m²; total = 360 + 2 × 24 = 408 m².\nPasso 4: calcular o volume. V = 24 × 15 = 360 m³.\nConclusão: a área total é 408 m² e o volume é 360 m³, confirmando ambos os valores do enunciado.\nRegra rápida: no prisma, some as duas bases na área total e use apenas uma base vezes a altura no volume.",
+  "pegadinha": "Esquecer uma das bases na área total (achando 384 m²) ou desconfiar do item por a área lateral (360 m²) coincidir numericamente com o volume (360 m³).",
+  "conhecimento": "No prisma reto, a área total soma a área lateral com duas vezes a área da base, e o volume é Ab × h.",
+  "origem": "inedita"
  }
 ];
