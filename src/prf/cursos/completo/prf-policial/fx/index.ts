@@ -9482,5 +9482,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Combina a definição da esfera de revolução com diâmetro (não raio) e o cálculo do raio da secção plana antes da área.",
   "conhecimento": "Toda secção plana de uma esfera de raio R a distância d do centro é um círculo de raio r tal que R² = d² + r².",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-01",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Representação de conjuntos",
+  "subassunto": "Propriedade para enumeração nos inteiros e número de subconjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Enumerar todos os inteiros no intervalo incluindo o zero e o extremo com ≤, para depois calcular 2ⁿ.",
+  "enunciado": "Considere o conjunto P = {x ∈ Z / −2 ≤ x < 4}, expresso por propriedade. Ao escrevê-lo por enumeração, constata-se que P é finito e admite exatamente 32 subconjuntos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense nos andares de um prédio que vai do 2º subsolo (−2) ao 3º andar, passando pelo térreo (0). Se você pular o térreo na contagem, errará quantos andares existem no prédio.\nFórmula: Total de subconjuntos = 2ⁿ, em que n é a quantidade de elementos distintos do conjunto. Ela serve aqui porque cada elemento pode entrar ou ficar fora de um subconjunto.\nPasso 1: listar os inteiros que satisfazem −2 ≤ x < 4 (o sinal ≤ inclui o −2, e o sinal < deixa o 4 de fora). P = {−2, −1, 0, 1, 2, 3}.\nPasso 2: contar os elementos de P. São 6 elementos ao todo, logo n = 6.\nPasso 3: calcular o total de subconjuntos. 2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.\nConclusão: P é finito, mas possui 64 subconjuntos, e não 32. O número 32 (2⁵) aparece quando se esquece o zero ou se exclui o −2 da contagem.\nRegra rápida: Nos inteiros, sempre conte o zero e confira se os extremos têm sinal de igual antes de aplicar 2ⁿ.",
+  "pegadinha": "Esquecer o zero ou excluir o −2 ao enumerar o intervalo, achando 5 elementos e 2⁵ = 32.",
+  "conhecimento": "Um conjunto finito com n elementos distintos possui 2ⁿ subconjuntos, e o zero pertence ao conjunto Z.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-02",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Pertinência e inclusão",
+  "subassunto": "Relações de pertinência e inclusão nos conjuntos numéricos N, Z, Q e I",
+  "dificuldade": 5,
+  "raciocinio": "Simplificar a fração para verificar pertinência em Z e conferir a hierarquia N ⊂ Z ⊂ Q com Q e I disjuntos.",
+  "enunciado": "Considere os conjuntos numéricos N, Z, Q e I. Embora a fração −12/3 pertença a Z, nenhum elemento de Q pertence a I, de modo que N ⊂ Z ⊂ Q e Q ⊄ I são relações simultaneamente verdadeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine caixas encaixadas: os naturais ficam dentro dos inteiros, que ficam dentro dos racionais. Já os irracionais ficam em outra caixa separada, sem dividir nenhum item com os racionais.\nFórmula: Usa-se ∈ entre elemento e conjunto e ⊂ entre dois conjuntos. Simplificar uma fração mostra em qual conjunto o número realmente está.\nPasso 1: efetuar a divisão da fração. −12 ÷ 3 = −4.\nPasso 2: classificar o resultado. Como −4 é um inteiro negativo, temos −12/3 ∈ Z.\nPasso 3: checar as relações entre conjuntos. Vale N ⊂ Z ⊂ Q, e nenhum elemento de Q pertence a I, logo Q ⊄ I.\nConclusão: Todas as relações descritas na frase se confirmam ao simplificar −12/3 e aplicar a hierarquia de N, Z, Q e I.\nRegra rápida: Simplifique frações antes de julgar a pertinência e lembre que Q e I não têm nenhum elemento em comum.",
+  "pegadinha": "Achar que toda fração fica fora de Z sem perceber que −12 ÷ 3 resulta no inteiro −4.",
+  "conhecimento": "Uma fração com divisão exata representa um número inteiro, vale N ⊂ Z ⊂ Q e racionais não pertencem a I.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-03",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Igualdade de conjuntos",
+  "subassunto": "Inclusão recíproca, elementos repetidos na enumeração e número de subconjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Desconsiderar ordem e repetição em B, verificar se A ⊂ B e B ⊂ A e calcular 2ⁿ com os elementos distintos.",
+  "enunciado": "Se A = {x ∈ N / 1 ≤ x ≤ 3} e B = {3, 1, 2, 1}, então A ⊂ B e B ⊂ A ocorrem simultaneamente, de modo que A e B são conjuntos iguais e possuem, cada um, exatamente 8 subconjuntos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se o nome de uma mesma pessoa aparecer escrito duas vezes na lista de presença, o grupo não ganha um integrante extra. Trocar a ordem dos nomes também não muda quem faz parte da lista.\nFórmula: A = B se, e somente se, A ⊂ B e B ⊂ A. O total de subconjuntos é 2ⁿ, com n sendo a quantidade de elementos distintos do conjunto.\nPasso 1: escrever A por enumeração com os naturais de 1 até 3. A = {1, 2, 3}, logo n = 3.\nPasso 2: limpar repetições e ordenar B. O número 1 repetido conta só uma vez, então B = {1, 2, 3}, também com n = 3.\nPasso 3: comparar inclusão e subconjuntos. Como todo elemento de A está em B e vice-versa, vale A ⊂ B e B ⊂ A (A = B), e cada conjunto tem 2³ = 2 × 2 × 2 = 8 subconjuntos.\nConclusão: As duas inclusões ocorrem juntas, os conjuntos são iguais e ambos possuem 8 subconjuntos, exatamente como afirmado.\nRegra rápida: Elemento repetido em chaves conta uma única vez, e todo conjunto está sempre contido em si mesmo.",
+  "pegadinha": "Contar o número 1 duas vezes em B e achar que B tem 4 elementos ou que A ⊂ B e B ⊂ A não podem valer juntos.",
+  "conhecimento": "Dois conjuntos são iguais se, e somente se, um está contido no outro, independentemente de ordem ou repetição na listagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-04",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Inclusão e pertinência",
+  "subassunto": "Transitividade da relação de inclusão versus não transitividade da pertinência",
+  "dificuldade": 5,
+  "raciocinio": "Separar a transitividade de ⊂ (sempre válida) da relação ∈ (não transitiva em conjuntos de conjuntos).",
+  "enunciado": "Considere três conjuntos quaisquer A, B e C. Se A ⊂ B e B ⊂ C, conclui-se necessariamente que A ⊂ C; analogamente, se A ∈ B e B ∈ C, conclui-se necessariamente que A ∈ C.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Coloque uma moeda dentro de um saquinho e o saquinho dentro de uma mochila fechada. Quem abre a mochila enxerga um saquinho, não uma moeda solta lá dentro; por isso, pertencer a um grupo que pertence a outro não garante pertencer ao último.\nRegra: A inclusão (⊂) é transitiva: se A ⊂ B e B ⊂ C, então A ⊂ C sempre vale. Já a pertinência (∈) não é transitiva, pois um conjunto pode ser um único bloco inteiro dentro de outro. Por exemplo, com A = {1}, B = {{1}} e C = {{{1}}}, temos A ∈ B e B ∈ C, mas o único elemento de C é {{1}}, logo A ∉ C.\nConclusão: A primeira parte da frase é verdadeira, mas a segunda falha porque trata a pertinência como se fosse transitiva.\nRegra rápida: Inclusão (⊂) sempre atravessa níveis por transitividade; pertinência (∈) vale apenas de um nível para o imediatamente seguinte.",
+  "pegadinha": "Estender por analogia a propriedade transitiva da inclusão para a relação de pertinência.",
+  "conhecimento": "A inclusão entre conjuntos é transitiva, mas a relação de pertinência não é necessariamente transitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-05",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Número de subconjuntos",
+  "subassunto": "Exclusão do conjunto vazio e do próprio conjunto na fórmula 2ⁿ",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 2⁶ e descontar os dois subconjuntos extremos proibidos pelo enunciado (o vazio e o conjunto completo).",
+  "enunciado": "Uma chefia dispõe de 6 agentes para formar uma equipe que tenha pelo menos 1 e no máximo 5 integrantes. Nessas condições, o total de equipes distintas possíveis, desconsiderada a ordem de escolha, é igual a 63.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar uma salada escolhendo entre 6 ingredientes disponíveis. Se a regra proíbe o prato vazio e também proíbe colocar todos os 6 ingredientes juntos, você precisa descartar essas duas opções extremas do total.\nFórmula: Total de subconjuntos = 2ⁿ, onde n é o número de elementos. Essa contagem inclui sempre o conjunto vazio (0 elementos) e o próprio conjunto inteiro (n elementos).\nPasso 1: calcular todos os subconjuntos possíveis com 6 agentes. 2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.\nPasso 2: retirar a equipe com 0 integrantes (conjunto vazio), proibida por “pelo menos 1”. 64 − 1 = 63.\nPasso 3: retirar a equipe com todos os 6 agentes (o próprio conjunto), proibida por “no máximo 5”. 63 − 1 = 62.\nConclusão: São possíveis 62 equipes, e não 63. O valor 63 vem do descuido de descontar apenas o conjunto vazio e esquecer que o conjunto completo também faz parte de 2⁶.\nRegra rápida: A fórmula 2ⁿ sempre inclui o vazio e o conjunto completo; se o enunciado vetar ambos, subtraia 2.",
+  "pegadinha": "Descontar apenas o conjunto vazio (64 − 1 = 63) e esquecer de excluir também o próprio conjunto com todos os 6 agentes.",
+  "conhecimento": "O conjunto vazio e o próprio conjunto são sempre subconjuntos e entram na contagem de 2ⁿ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-06",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos disjuntos",
+  "subassunto": "Ausência de elementos comuns, subconjunto vazio comum e diferença A − B",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir elemento comum (inexistente em disjuntos) de subconjunto comum (o vazio) e aplicar a definição de A − B.",
+  "enunciado": "Se dois conjuntos não vazios A e B são disjuntos, eles não compartilham nenhum elemento, mas ainda assim possuem o conjunto vazio como subconjunto comum, sendo A − B sempre igual a A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas prateleiras de supermercado sem nenhum produto igual entre elas: uma só com frutas e outra só com ferramentas. Se você tentar tirar da prateleira de frutas tudo o que existe na de ferramentas, não tira nada, e as frutas ficam inteiras.\nRegra: Conjuntos disjuntos não têm nenhum elemento em comum. Ainda assim, o conjunto vazio (∅) é subconjunto de todo e qualquer conjunto, logo ∅ ⊂ A e ∅ ⊂ B sempre valem. Na diferença A − B, retiramos de A só o que também está em B; como nada se repete, A − B = A.\nConclusão: Mesmo sem elementos em comum, A e B compartilham o subconjunto vazio e mantêm A − B = A, confirmando a afirmação inteira.\nRegra rápida: Conjuntos disjuntos não têm elemento em comum, mas sempre dividem o subconjunto ∅ e têm A − B = A.",
+  "pegadinha": "Achar que conjuntos disjuntos não têm nem subconjunto em comum ou que a diferença A − B resulta em ∅.",
+  "conhecimento": "Conjuntos disjuntos não têm elementos comuns, têm ∅ como subconjunto comum e satisfazem A − B = A.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-07",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos disjuntos e subconjuntos",
+  "subassunto": "Número de subconjuntos da união de dois conjuntos disjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir a quantidade de elementos de A e de B separadamente, somá-las na união e só então aplicar 2ⁿ.",
+  "enunciado": "Considere dois conjuntos disjuntos A e B tais que A admita exatamente 16 subconjuntos e B admita exatamente 8 subconjuntos. Nessas condições, a união A ∪ B admite exatamente 24 subconjuntos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se uma lanchonete tem 4 tipos de pão e outra tem 3 tipos de recheio diferentes, juntar tudo no mesmo balcão não apenas soma as opções separadas: permite combinar pães com recheios, multiplicando as escolhas.\nFórmula: Total de subconjuntos = 2ⁿ, onde n é a quantidade de elementos. Para conjuntos disjuntos, n(A ∪ B) = n(A) + n(B), pois nada se repete na união.\nPasso 1: achar quantos elementos tem A. Como 2⁴ = 16, o conjunto A tem 4 elementos.\nPasso 2: achar quantos elementos tem B. Como 2³ = 8, o conjunto B tem 3 elementos.\nPasso 3: somar os elementos na união, pois A e B são disjuntos. n(A ∪ B) = 4 + 3 = 7 elementos.\nPasso 4: calcular os subconjuntos da união. 2⁷ = 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128.\nConclusão: A união admite 128 subconjuntos, e não 24. O número 24 nasce do erro de somar 16 + 8 direto, esquecendo os subconjuntos que misturam elementos de A e de B.\nRegra rápida: Primeiro descubra quantos elementos há na união e só depois aplique 2ⁿ; nunca some quantidades de subconjuntos.",
+  "pegadinha": "Somar diretamente os totais de subconjuntos (16 + 8 = 24) em vez de somar os números de elementos (4 + 3 = 7) e calcular 2⁷.",
+  "conhecimento": "Na união de conjuntos disjuntos somam-se os elementos, o que multiplica as quantidades de subconjuntos (2⁴ × 2³ = 2⁷).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-08",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjunto complementar",
+  "subassunto": "Dependência do conjunto complementar em relação ao conjunto universo U",
+  "dificuldade": 5,
+  "raciocinio": "Enumerar U₁ e U₂ separadamente, calcular U − A em cada contexto e verificar a inclusão do zero em U₂.",
+  "enunciado": "Considere o conjunto A = {2, 4, 6}. Se o conjunto universo mudar de U₁ = {x ∈ N / 1 ≤ x ≤ 8} para U₂ = {x ∈ Z / −2 ≤ x ≤ 8}, o complementar de A passará de 5 para 8 elementos, incluindo o zero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: O complementar de um conjunto é como a sobra de uma folha de papel depois de recortar uma figura. Se você recorta a mesma figura de uma folha maior, a sobra fica maior e ganha pedaços que antes não existiam.\nFórmula: Complementar de A no universo U é Aᶜ = U − A (todos os elementos de U que não estão em A). O resultado muda sempre que U muda.\nPasso 1: listar U₁ e calcular Aᶜ nele. U₁ = {1, 2, 3, 4, 5, 6, 7, 8} (8 elementos); retirando {2, 4, 6}, sobram {1, 3, 5, 7, 8}, com 5 elementos.\nPasso 2: listar U₂ com os inteiros de −2 até 8. U₂ = {−2, −1, 0, 1, 2, 3, 4, 5, 6, 7, 8}, com 11 elementos.\nPasso 3: calcular Aᶜ em U₂. Retirando {2, 4, 6}, sobram {−2, −1, 0, 1, 3, 5, 7, 8}, com 11 − 3 = 8 elementos, incluindo o 0.\nConclusão: Ao trocar U₁ por U₂, o complementar passa mesmo de 5 para 8 elementos e passa a conter o zero.\nRegra rápida: O complementar Aᶜ depende sempre do universo U; calcule U − A de novo toda vez que o contexto mudar.",
+  "pegadinha": "Esquecer o zero ao contar os inteiros de −2 a 8 e achar 10 elementos em U₂ (o que daria 7 elementos em Aᶜ).",
+  "conhecimento": "O complementar de um conjunto é sempre relativo ao conjunto universo adotado (Aᶜ = U − A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-09",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjunto complementar",
+  "subassunto": "Inversão da relação de inclusão ao passar para os complementares",
+  "dificuldade": 5,
+  "raciocinio": "Testar com um exemplo pequeno que, quando A está dentro de B, o que fica fora de A é maior do que o que fica fora de B.",
+  "enunciado": "Se A e B são subconjuntos de um mesmo conjunto universo U, com A ⊂ B e A ≠ B, então todo elemento de A pertence também a B, o que implica necessariamente que o complementar Aᶜ esteja contido em Bᶜ.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um terreno grande (U) com um jardim (B) e, dentro do jardim, um pequeno canteiro (A). A área que fica fora do canteiro (Aᶜ) é maior do que a área que fica fora do jardim inteiro (Bᶜ), pois inclui o resto do jardim.\nRegra: O complementar Aᶜ reúne tudo o que está em U fora de A. Quanto menor o conjunto, maior o seu complementar. Por isso, se A ⊂ B, a inclusão se inverte nos complementares: vale Bᶜ ⊂ Aᶜ. Por exemplo, com U = {1, 2, 3}, A = {1} e B = {1, 2}, temos Aᶜ = {2, 3} e Bᶜ = {3}, logo Bᶜ ⊂ Aᶜ, mas Aᶜ ⊄ Bᶜ.\nConclusão: A primeira parte é verdadeira, mas o final erra ao manter a direção da inclusão em vez de invertê-la para Bᶜ ⊂ Aᶜ.\nRegra rápida: Quando um conjunto está contido no outro (A ⊂ B), passar para o complementar inverte o sentido (Bᶜ ⊂ Aᶜ).",
+  "pegadinha": "Manter o mesmo sentido da inclusão (Aᶜ ⊂ Bᶜ) sem perceber que o conjunto menor deixa uma sobra maior no universo.",
+  "conhecimento": "Em um mesmo conjunto universo, se A ⊂ B, então o complementar de B está contido no complementar de A (Bᶜ ⊂ Aᶜ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-10",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Complemento relativo (diferença)",
+  "subassunto": "Condição para A − B ser vazio e dependência da ordem na diferença",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que A − B só zera quando todo elemento de A está em B e que inverter a ordem muda o conjunto resultante.",
+  "enunciado": "Dados dois conjuntos A e B, a diferença A − B resulta no conjunto vazio somente quando A ⊂ B; nesse caso, se B possuir algum elemento fora de A, a diferença B − A será não vazia e distinta de A − B.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine riscar da sua lista de compras (A) tudo o que já existe na despensa (B). Sua lista só zera completamente se todos os itens dela já estiverem na despensa; porém, na despensa ainda podem sobrar outros produtos que não estavam na lista.\nRegra: A diferença A − B guarda os elementos de A que não pertencem a B. Para não sobrar nada (A − B = ∅), cada elemento de A precisa estar em B, o que significa A ⊂ B. Além disso, a ordem altera a diferença: havendo algum item em B fora de A, esse item entra em B − A, tornando B − A ≠ ∅ e diferente de A − B.\nConclusão: As duas partes da afirmação descrevem com exatidão quando a diferença zera e por que a ordem dos conjuntos muda o resultado.\nRegra rápida: A diferença A − B só dá vazio quando A ⊂ B, e em geral A − B é diferente de B − A.",
+  "pegadinha": "Desconfiar da palavra “somente” ou achar que A − B = ∅ exige A = B ou que A e B sejam disjuntos.",
+  "conhecimento": "A diferença A − B é vazia se, e somente se, A ⊂ B, e a operação depende da ordem dos conjuntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-11",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Operações com dois conjuntos",
+  "subassunto": "Cálculo da diferença E − D com elementos fora da união",
+  "dificuldade": 5,
+  "raciocinio": "Descontar primeiro os veículos sem falha para achar a união, descobrir a intersecção e só então calcular E − D.",
+  "enunciado": "Em uma fiscalização de 140 veículos, 90 tiveram falha de equipamento (E), 70 tiveram falha documental (D) e 20 não tiveram nenhuma das duas. Nesse caso, o conjunto E − D possui exatamente 70 veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em uma oficina, alguns carros entram só para conserto mecânico, outros só para elétrica, outros para os dois e alguns apenas para revisão sem defeito. Para achar quem teve só o primeiro defeito, primeiro descobrimos quantos tiveram os dois.\nFórmula: n(E ∪ D) = n(E) + n(D) − n(E ∩ D), onde n indica a quantidade, ∪ é a união (pelo menos uma falha) e ∩ é a intersecção (as duas). Já E − D fica só com quem está em E.\nPasso 1: achar quantos veículos tiveram pelo menos uma falha. 140 − 20 = 120.\nPasso 2: somar os dois conjuntos e achar a intersecção (duas falhas). 90 + 70 = 160; excedente = 160 − 120 = 40.\nPasso 3: retirar a intersecção de E para obter E − D. 90 − 40 = 50 veículos.\nConclusão: O conjunto E − D tem 50 veículos, e não 70. O valor 70 surge quando se esquece de descontar os 20 veículos sem falha, achando intersecção errada de 160 − 140 = 20 e fazendo 90 − 20 = 70.\nRegra rápida: Tire primeiro quem está fora dos dois conjuntos; só depois compare a soma com a união para achar a intersecção.",
+  "pegadinha": "Usar o total de 140 em vez da união de 120, achando intersecção de 20 e chegando erroneamente a 90 − 20 = 70.",
+  "conhecimento": "A diferença E − D corresponde aos elementos exclusivos de E, obtidos após descontar os de fora e achar a intersecção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-12",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Operações com três conjuntos",
+  "subassunto": "Descoberta da intersecção dos três conjuntos a partir do total e dos de fora",
+  "dificuldade": 5,
+  "raciocinio": "Retirar quem não concluiu nenhum módulo para obter a união e aplicar inclusão-exclusão para isolar a intersecção tripla.",
+  "enunciado": "Em um curso com 190 agentes, 90 concluíram o módulo A, 80 o B e 60 o C; concluíram A e B 30 agentes, A e C 25, B e C 20, e 20 não concluíram nenhum. Assim, exatamente 15 agentes concluíram os três módulos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine somar as listas de três clubes esportivos de uma escola. Quem está em dois clubes entra duplicado na soma, e quem está nos três entra triplicado; ao descontar as duplas, tiramos demais quem está nos três e precisamos devolver esse grupo no final.\nFórmula: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + g, onde n é a quantidade, ∪ é a união, ∩ são as duplas e g é quem fez os três módulos.\nPasso 1: achar a união (quem concluiu pelo menos um módulo). 190 − 20 = 170.\nPasso 2: somar os três conjuntos e subtrair as três duplas. (90 + 80 + 60) − (30 + 25 + 20) = 230 − 75 = 155.\nPasso 3: encontrar a intersecção tripla comparando com a união. 155 + g = 170, logo g = 170 − 155 = 15.\nConclusão: Exatamente 15 agentes concluíram os três módulos, confirmando a afirmação.\nRegra rápida: Em três conjuntos, tire primeiro os de fora, some os individuais, subtraia as duplas e o que faltar para a união é a intersecção dos três.",
+  "pegadinha": "Esquecer de subtrair os 20 que não concluíram nenhum módulo ou inverter o sinal da intersecção tripla na fórmula.",
+  "conhecimento": "Na inclusão-exclusão de três conjuntos, soma-se a intersecção tripla após somar os conjuntos individuais e subtrair as duplas.",
+  "origem": "inedita"
  }
 ];
