@@ -5282,5 +5282,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Sugerir que trocar vocabulário jurídico-técnico por termos comuns enfraqueceria a força da proibição ou quebraria a norma-padrão.",
   "conhecimento": "A flexibilidade linguística permite reformular uma mesma mensagem em registros distintos conforme o público-alvo, mantendo precisão e correção.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-01",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Hiperonímia e hiponímia",
+  "subassunto": "Hierarquia lexical relativa entre termos englobantes e englobados",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o termo do meio é mais específico que o primeiro (hipônimo) e mais abrangente que o terceiro (hiperônimo).",
+  "enunciado": "Na organização hierárquica do léxico, uma mesma palavra pode exercer papéis semânticos distintos conforme o termo com o qual se relaciona; por isso, o vocábulo “árvore” funciona como hipônimo em relação a “planta” e como hiperônimo em relação a “ipê”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A hiperonímia e a hiponímia organizam as palavras em níveis, do sentido mais geral para o mais específico. Como toda árvore é uma planta, “árvore” está contida em “planta”, sendo seu hipônimo. Ao mesmo tempo, “árvore” engloba espécies como “ipê”, atuando como hiperônimo em relação a ela.",
+  "pegadinha": "Pensar que uma palavra só pode ser classificada de forma fixa como hiperônimo ou como hipônimo, ignorando a comparação entre níveis.",
+  "conhecimento": "Hiperônimo é o termo mais abrangente (englobante) e hipônimo é o mais específico (englobado), e essa classificação depende sempre do termo de referência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-02",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Sinonímia",
+  "subassunto": "Inexistência de sinonímia perfeita e diferenças estilísticas ou variacionais",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a afirmação atribui sinonímia perfeita a termos que diferem em intensidade, registro ou variação linguística.",
+  "enunciado": "Dois vocábulos são classificados como sinônimos perfeitos sempre que um puder substituir o outro em um mesmo contexto comunicativo sem perda da informação básica, ainda que a troca altere o grau de intensidade, o nível de linguagem ou reflita variação histórica ou geográfica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na língua, não existe sinonímia perfeita, pois palavras de sentido parecido sempre carregam diferenças sutis. Mesmo quando um termo pode substituir outro numa frase, a escolha pode mudar o grau de intensidade, o nível de formalidade ou refletir marcas regionais e históricas. Por isso, a substituição possível em certo contexto caracteriza sinonímia aproximada, nunca perfeita.",
+  "pegadinha": "Usar a definição verdadeira de sinônimo no início da frase para mascarar a afirmação falsa de que existe sinonímia perfeita apesar das diferenças de registro e intensidade.",
+  "conhecimento": "Sinônimos têm sentido semelhante e podem alternar em determinado contexto, mas não há sinonímia perfeita devido a matizes estilísticos, intensidade, nível de linguagem e variação histórica ou geográfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-03",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Antonímia",
+  "subassunto": "Oposição contraditória, contrária e correlativa",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir oposição que exclui o outro termo (contraditória) da oposição em que um termo pressupõe o outro (correlativa).",
+  "enunciado": "Na classificação das relações de antonímia, pares como “comprador” e “vendedor” exemplificam oposição contraditória, ao passo que pares como “presença” e “ausência” ilustram oposição correlativa, pois os dois termos se pressupõem mutuamente no contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A classificação está invertida entre os dois pares citados. Em “comprador” e “vendedor”, um papel depende do outro para existir, o que define a oposição correlativa. Já “presença” e “ausência” excluem-se mutuamente sem meio-termo, caracterizando a oposição contraditória.",
+  "pegadinha": "Trocar os rótulos técnicos de oposição contraditória e oposição correlativa mantendo uma justificativa que soa coerente.",
+  "conhecimento": "A antonímia pode estabelecer oposição contraditória (exclusão mútua, como presença/ausência), contrária (direções ou polos opostos) ou correlativa (termos que se pressupõem, como comprador/vendedor).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-04",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homonímia",
+  "subassunto": "Homônimos homógrafos versus homônimos perfeitos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os pares têm apenas a mesma escrita (homógrafos) ou se coincidem também na pronúncia e nos fonemas (perfeitos).",
+  "enunciado": "Os vocábulos “acordo” (substantivo, em “firmaram um acordo”) e “acordo” (verbo, em “eu acordo às seis”) são homônimos homógrafos, e não perfeitos, pela diferença fônica na vogal tônica; já “rio” (curso de água) e “rio” (verbo rir) são homônimos perfeitos por coincidirem na escrita e na pronúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Homônimos homógrafos têm exatamente as mesmas letras, mas mudam o som de algum fonema: no substantivo “acordo”, o “o” tônico é fechado, enquanto no verbo “acordo” ele é aberto. Já os homônimos perfeitos são idênticos tanto na grafia quanto na pronúncia e nos fonemas, exatamente como ocorre entre o substantivo “rio” e a forma verbal “rio”.",
+  "pegadinha": "Confundir qualquer par de palavras com a mesma grafia com homônimos perfeitos, esquecendo que a mudança no timbre da vogal tônica caracteriza homonímia homógrafa.",
+  "conhecimento": "Homônimos homógrafos coincidem na grafia mas diferem em algum fonema; homônimos perfeitos coincidem integralmente na grafia, na pronúncia e nos fonemas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-05",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Parônimos",
+  "subassunto": "Emprego contextual de diferimento e descriminar",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o sentido exato de cada parônimo na frase: diferimento é adiamento, mas especificar itens é discriminar, não descriminar.",
+  "enunciado": "No período “A autoridade concedeu o diferimento da inspeção para a semana seguinte e exigiu que o transportador descriminasse, item por item, a carga retida no pátio”, os vocábulos “diferimento” e “descriminasse” foram empregados de acordo com seu sentido próprio e com o contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “diferimento” está bem empregada, pois significa adiamento, combinando com a transferência da inspeção para a semana seguinte. Contudo, “descriminasse” significa retirar a culpa ou deixar de considerar crime, sentido inadequado ao contexto. Para expressar a ação de separar ou especificar os itens da carga, a forma correta é “discriminasse”.",
+  "pegadinha": "Colocar “diferimento” corretamente no início da frase para desviar a atenção do erro em “descriminasse” no lugar de “discriminasse”.",
+  "conhecimento": "Diferimento significa adiamento (diferente de deferimento, que é concessão), e discriminar significa distinguir ou especificar (diferente de descriminar, que é isentar de crime).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Paronomásia e polissemia",
+  "subassunto": "Aproximação sonora de vocábulos distintos versus multiplicidade de sentidos de uma mesma forma",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se há palavras diferentes de som parecido (paronomásia) e se isso se diferencia corretamente de uma só forma com vários sentidos (polissemia).",
+  "enunciado": "No verso “Quem mede o medo muda o modo”, a aproximação deliberada de vocábulos com sonoridade semelhante e sentidos distintos exemplifica a paronomásia, recurso comum em textos poéticos que se diferencia da polissemia por envolver formas diferentes em vez de uma só forma com vários significados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A paronomásia explora o jogo sonoro entre palavras parecidas na forma e no som, mas com significados diferentes, como “mede/medo” e “muda/modo”, recurso muito usado na poesia. Isso é diferente da polissemia, que acontece quando uma única palavra acumula vários significados conforme o contexto.",
+  "pegadinha": "Misturar paronomásia com polissemia ou achar que a proximidade sonora entre palavras parecidas caracteriza multiplicidade de sentidos de um único termo.",
+  "conhecimento": "Paronomásia é o emprego estilístico de palavras de sonoridade semelhante e sentidos distintos, enquanto polissemia reúne múltiplos significados em um único significante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-07",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Polissemia",
+  "subassunto": "Natureza precisa e determinada dos significados unitários",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a afirmação confunde multiplicidade de significados (polissemia) com sentidos vagos ou indeterminados.",
+  "enunciado": "A polissemia caracteriza-se pela vinculação de uma única forma linguística a significados essencialmente imprecisos e indeterminados, motivo pelo qual, diferentemente da homonímia, os sentidos de um termo polissêmico não podem ser delimitados com precisão nem mesmo quando inseridos em um contexto específico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ter mais de um significado não torna uma palavra vaga ou imprecisa. Na polissemia, cada um dos sentidos ligados à mesma forma é unitário, preciso e bem determinado em campos semânticos diferentes. Quando a palavra aparece numa frase, o contexto permite identificar exatamente qual desses significados está sendo usado.",
+  "pegadinha": "Associar a ideia de múltiplos significados à falsa noção de que o sentido da palavra polissêmica seria vago ou indefinido.",
+  "conhecimento": "Na polissemia, uma só forma reúne significados distintos, mas cada significado é unitário, preciso e determinado pelo contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-08",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Semântica, denotação e conhecimento prévio",
+  "subassunto": "Conhecimento linguístico e extralinguístico e sentido denotativo com referentes imaginários",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a decifração do sentido mobiliza conhecimentos linguístico e extralinguístico e que a denotação alcança objetos reais ou imaginários.",
+  "enunciado": "Na análise semântica, a apreensão do sentido das palavras depende do contexto e dos conhecimentos linguístico e extralinguístico do leitor; além disso, o sentido denotativo ocorre quando o termo é usado em sua acepção usual e referencial, ainda que remeta a um objeto imaginário, e não apenas a elementos reais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para compreender o significado de um termo num texto, o leitor combina o que sabe sobre a língua (conhecimento linguístico) com o que sabe sobre o mundo (conhecimento extralinguístico), sempre atento ao contexto. Já a denotação corresponde ao sentido próprio, literal e estável da palavra, que aponta para um referente do mundo extralinguístico, seja ele real ou imaginário.",
+  "pegadinha": "Acreditar que toda referência a seres ou objetos imaginários pertenceria automaticamente à conotação, e não ao sentido literal da palavra.",
+  "conhecimento": "A interpretação semântica envolve contexto e conhecimentos linguístico e extralinguístico, e o sentido denotativo (literal) refere-se a objetos reais ou imaginários sem caráter figurado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-09",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Substantivo, adjetivo e locução adjetiva",
+  "subassunto": "Mudança contextual de classe morfológica e formação de locução adjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Analisar a função de “jovem” em cada frase (caracterizar ou nomear) e confirmar se “de prata” une preposição e substantivo com valor de adjetivo.",
+  "enunciado": "Um mesmo vocábulo pode receber classificações morfológicas distintas conforme o contexto, como ocorre com “jovem”, adjetivo em “o condutor jovem respeitou o limite” e substantivo em “o jovem recebeu a notificação”; além disso, em “medalha de prata”, “de prata” constitui locução adjetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “jovem” qualifica o substantivo “condutor”, atuando como adjetivo; na segunda, vem determinado pelo artigo “o” e nomeia a pessoa, funcionando como substantivo. Em “medalha de prata”, a junção da preposição “de” com o substantivo “prata” restringe e caracteriza “medalha”, formando uma locução adjetiva equivalente a um adjetivo.",
+  "pegadinha": "Supor que a classe gramatical de uma palavra é imutável ou confundir uma locução adjetiva com simples sequência nominal sem valor qualificativo.",
+  "conhecimento": "O contexto pode alterar a classe morfológica de um termo entre substantivo e adjetivo, e a locução adjetiva forma-se por preposição mais substantivo (ou equivalente) com função de adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-10",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Preposição",
+  "subassunto": "Preposições essenciais versus acidentais e valor semântico de “com”",
+  "dificuldade": 5,
+  "raciocinio": "Checar o sentido de “com” na frase (causa) e conferir se tanto “durante” quanto “perante” pertencem ao grupo das preposições acidentais.",
+  "enunciado": "Enquanto a preposição “com” expressa valor semântico de causa no período “O condutor estacionou no acostamento com receio da neblina”, os vocábulos “durante” e “perante” classificam-se ambos como preposições acidentais por derivarem de outras classes gramaticais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No exemplo citado, “com” realmente indica causa, pois o receio da neblina foi o motivo de o condutor parar no acostamento. Quanto à classificação, “durante” é de fato uma preposição acidental, mas “perante” integra o grupo das preposições essenciais, que funcionam originalmente como preposição.",
+  "pegadinha": "Aproximar “durante” e “perante” pela terminação parecida para induzir o erro de classificá-las juntas como preposições acidentais.",
+  "conhecimento": "A preposição “com” pode indicar causa, companhia, modo, instrumento ou oposição; “durante” é preposição acidental, enquanto “perante” é preposição essencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-11",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Conjunções",
+  "subassunto": "Conjunções coordenativas entre termos e subordinativas de consequência e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as três regras reunidas: alcance das coordenativas, valor consecutivo de “que” após intensificador e valor final de “a fim de que”.",
+  "enunciado": "As conjunções coordenativas podem ligar não apenas orações, mas também termos de mesma natureza gramatical; já entre as conjunções subordinativas, a palavra “que” assume valor de consequência quando antecedida por termo intensificador como “tão” ou “tamanho”, enquanto “a fim de que” expressa finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As conjunções coordenativas conseguem unir palavras ou expressões com o mesmo papel gramatical dentro da frase, como dois substantivos ou dois adjetivos. Entre as subordinativas, o conectivo “que” indica consequência quando retoma palavras intensificadoras na oração principal (como “tão”, “tal”, “tanto” ou “tamanho”), e a locução “a fim de que” indica objetivo ou finalidade.",
+  "pegadinha": "Achar que conjunções coordenativas ligam exclusivamente orações inteiras ou confundir o valor consecutivo de “tão... que” com comparação ou causa.",
+  "conhecimento": "Conjunções coordenativas também ligam termos de mesma função gramatical; nas subordinativas, “que” após intensificador expressa consequência e “a fim de que” expressa finalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-12",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbio de dúvida e classificação semântica de interjeição de desejo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o valor de “quiçá” (dúvida) e checar se “oxalá” expressa incredulidade ou desejo.",
+  "enunciado": "Nos períodos “Quiçá o motorista desconhecesse o desvio” e “Oxalá a obra termine ainda neste mês!”, o termo “quiçá” atua como advérbio de dúvida, mas “oxalá” classifica-se como interjeição de incredulidade, usada para exprimir espanto diante de algo improvável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “quiçá” é um advérbio invariável que realmente indica dúvida, com sentido equivalente a “talvez”. Porém, “oxalá” não expressa incredulidade, e sim desejo, equivalendo a “tomara”. Interjeições de incredulidade expressam descrença, como “ora!” ou “qual!”.",
+  "pegadinha": "Acertar a classificação menos óbvia de “quiçá” como advérbio de dúvida para fazer passar despercebida a troca de “desejo” por “incredulidade” em “oxalá”.",
+  "conhecimento": "“Quiçá” é advérbio de dúvida, enquanto “oxalá” é interjeição que exprime desejo, e não incredulidade.",
+  "origem": "inedita"
  }
 ];

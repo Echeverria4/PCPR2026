@@ -1783,5 +1783,1465 @@ export const CE_DH: QuestaoCurso[] = [
   "pegadinha": "Supor que a Declaração criou um tribunal internacional.",
   "conhecimento": "Recurso efetivo: tribunais nacionais.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-01-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Pena de morte",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar primeiro se o Estado já aboliu a pena.",
+  "enunciado": "O Estado-Parte da Convenção Americana que aboliu a pena de morte pode restabelecê-la, desde que o faça por lei anterior ao fato e somente para os delitos mais graves.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, 3, proíbe restabelecer a pena de morte nos Estados que a tenham abolido. Os requisitos da lei anterior e dos delitos mais graves valem só para os países que nunca a aboliram (art. 4º, 2).",
+  "pegadinha": "Usar os requisitos de quem mantém a pena para quem já a aboliu.",
+  "conhecimento": "Abolida a pena de morte, não há volta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-02-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Prisão por dívida",
+  "dificuldade": 5,
+  "raciocinio": "Comparar com a Constituição, que cita duas hipóteses.",
+  "enunciado": "A Convenção Americana ressalva da proibição de prisão por dívida apenas os mandados judiciais expedidos por inadimplemento de obrigação alimentar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, 7, proíbe deter alguém por dívidas e ressalva só a obrigação alimentar. O depositário infiel não foi ressalvado. Por isso, o STF considera ilícita a prisão dele (Súmula Vinculante 25).",
+  "pegadinha": "Incluir o depositário infiel entre as ressalvas da Convenção.",
+  "conhecimento": "Única ressalva da Convenção: obrigação alimentar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-03-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Apresentação ao juiz",
+  "dificuldade": 5,
+  "raciocinio": "Separar a base convencional do prazo da lei interna.",
+  "enunciado": "A audiência de custódia encontra base na Convenção Americana, que manda conduzir toda pessoa detida, sem demora, à presença de um juiz ou de outra autoridade autorizada por lei a exercer funções judiciais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Esse é o texto do art. 7º, 5. A expressão é “sem demora”, e a Convenção não fixa um número de horas. O prazo de 24 horas vem do direito interno.",
+  "pegadinha": "Procurar na Convenção o prazo de 24 horas.",
+  "conhecimento": "Convenção: sem demora. Direito interno: 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-03-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Apresentação ao juiz",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se quem recebeu o preso julga.",
+  "enunciado": "A entrega do preso em flagrante ao delegado de polícia esgota a exigência da Convenção Americana de condução da pessoa detida, sem demora, à presença de autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Convenção exige um juiz ou outra autoridade autorizada por lei a exercer funções judiciais (art. 7º, 5). O delegado lavra o flagrante, mas não exerce função judicial. Por isso, ainda é necessária a apresentação ao juiz.",
+  "pegadinha": "Tratar qualquer autoridade como suficiente.",
+  "conhecimento": "A autoridade da Convenção deve exercer funções judiciais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-04-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Intérprete",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a Convenção fala em condição financeira.",
+  "enunciado": "O réu estrangeiro que não fala o idioma do tribunal tem direito a intérprete, mas deve pagar por ele, se tiver condições, segundo a Convenção Americana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, 2, a, garante a assistência gratuita de tradutor ou intérprete a quem não compreende ou não fala o idioma do juízo. O texto não condiciona a gratuidade à falta de recursos.",
+  "pegadinha": "Criar uma condição de pobreza que o texto não traz.",
+  "conhecimento": "Intérprete gratuito para quem não compreende o idioma do juízo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-05-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Suspensão de garantias",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a lista antes de olhar o prazo.",
+  "enunciado": "Em caso de guerra, a Convenção Americana autoriza o Estado-Parte a suspender os direitos políticos, desde que pelo tempo estritamente necessário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os direitos políticos (art. 23) estão na lista dos que não podem ser suspensos, mesmo em guerra (art. 27, 2). O limite de tempo vale para os direitos que podem ser suspensos.",
+  "pegadinha": "Achar que o prazo curto permite suspender qualquer direito.",
+  "conhecimento": "Na Convenção Americana, direitos políticos são insuspensíveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-05-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Suspensão de garantias",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar o que garante, na prática, o direito protegido.",
+  "enunciado": "A Convenção Americana impede, mesmo em emergência, a suspensão das garantias judiciais indispensáveis à proteção dos direitos que ela declara insuspensíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 27, 2, protege a lista de direitos e também as garantias judiciais indispensáveis para protegê-los. Sem uma ação na Justiça, como o habeas corpus, a proteção ficaria só no papel.",
+  "pegadinha": "Lembrar só da lista de direitos e esquecer as garantias.",
+  "conhecimento": "As garantias judiciais dos direitos insuspensíveis também não se suspendem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-06-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Comunicação da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o controle é feito durante a suspensão.",
+  "enunciado": "O Estado-Parte que suspende garantias da Convenção Americana só precisa comunicar o fato aos demais depois de encerrada a situação de emergência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A comunicação deve ser imediata e informar as disposições suspensas, os motivos e a data em que a suspensão terminou (art. 27, 3). Ela é feita por intermédio do Secretário-Geral da organização regional.",
+  "pegadinha": "Trocar “imediatamente” por “ao final”.",
+  "conhecimento": "Suspensão de garantias exige aviso imediato aos outros Estados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-07-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Composição",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar de “título pessoal”.",
+  "enunciado": "Os membros da Comissão Interamericana de Direitos Humanos são eleitos a título pessoal, e não como representantes do governo que os indicou, para mandato de quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Comissão tem sete membros, eleitos a título pessoal pela Assembleia Geral da organização regional. O mandato é de quatro anos, com uma só reeleição (arts. 34 a 37).",
+  "pegadinha": "Tratar o membro como representante do seu país.",
+  "conhecimento": "Comissão: sete membros, quatro anos, uma reeleição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-07-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Mandato",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os dois dados em separado.",
+  "enunciado": "A Comissão e a Corte Interamericana têm o mesmo número de integrantes e o mesmo tempo de mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas têm sete integrantes, mas os mandatos são diferentes: quatro anos na Comissão (art. 37) e seis anos na Corte (art. 54). Nas duas, cabe uma só reeleição.",
+  "pegadinha": "Estender a igualdade do número ao mandato.",
+  "conhecimento": "Comissão, quatro anos. Corte, seis anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-08-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Petição individual",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem denuncia: uma pessoa ou um Estado.",
+  "enunciado": "A petição de uma pessoa à Comissão Interamericana só é aceita contra Estado que tenha declarado reconhecer a competência dela para receber petições individuais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A competência para petições de pessoas, grupos e entidades não governamentais decorre da própria ratificação da Convenção (art. 44). A declaração especial é exigida nas comunicações de um Estado contra outro (art. 45).",
+  "pegadinha": "Trocar as regras da petição individual e da comunicação entre Estados.",
+  "conhecimento": "Petição individual não depende de declaração especial do Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-08-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Legitimados para a petição",
+  "dificuldade": 5,
+  "raciocinio": "Notar a expressão “qualquer pessoa”.",
+  "enunciado": "A petição à Comissão Interamericana pode ser apresentada por pessoa diferente da vítima, inclusive por entidade não governamental legalmente reconhecida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 44 permite a petição de qualquer pessoa, grupo de pessoas ou entidade não governamental reconhecida em um ou mais Estados-membros. O texto não exige que o autor seja a própria vítima.",
+  "pegadinha": "Exigir que só a vítima possa peticionar.",
+  "conhecimento": "A petição pode vir de terceiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-09-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Admissibilidade da petição",
+  "dificuldade": 5,
+  "raciocinio": "Seguir a ordem: violação, recursos internos, decisão definitiva e petição.",
+  "enunciado": "O prazo de seis meses para apresentar petição à Comissão Interamericana conta-se, em regra, da data em que ocorreu a violação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo conta-se da data em que o prejudicado foi notificado da decisão definitiva (art. 46, 1, b). Isso combina com a outra exigência, que é esgotar antes os recursos internos.",
+  "pegadinha": "Contar o prazo do fato, e não da notificação.",
+  "conhecimento": "Seis meses da notificação da decisão definitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-09-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Litispendência internacional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o caso já corre em outra instância internacional.",
+  "enunciado": "É inadmissível, em regra, a petição à Comissão Interamericana cuja matéria esteja pendente de outro processo de solução internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 46, 1, c, exige que a matéria não esteja pendente de outro processo internacional. A regra evita duas decisões sobre o mesmo caso em órgãos diferentes.",
+  "pegadinha": "Achar que a vítima pode levar o caso a vários órgãos ao mesmo tempo.",
+  "conhecimento": "A pendência em outro órgão internacional impede a petição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-10-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Comissão Interamericana",
+  "subassunto": "Dispensa do esgotamento",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o sistema interno funcionou de fato.",
+  "enunciado": "A demora injustificada na decisão dos recursos internos permite peticionar à Comissão Interamericana antes do fim do processo no País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 46, 2, dispensa o esgotamento dos recursos internos em três casos: falta de devido processo legal, falta de acesso aos recursos ou impedimento de esgotá-los e demora injustificada na decisão.",
+  "pegadinha": "Tratar o esgotamento como exigência absoluta.",
+  "conhecimento": "Três exceções: sem devido processo, sem acesso e com demora injustificada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-11-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Acesso à Corte",
+  "dificuldade": 5,
+  "raciocinio": "Separar quando o caso pode ir de quem pode levá-lo.",
+  "enunciado": "Encerrado o procedimento na Comissão Interamericana, a vítima passa a ter legitimidade para submeter o próprio caso à Corte Interamericana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só os Estados-Partes e a Comissão podem submeter caso à Corte (art. 61). O fim do procedimento na Comissão é condição para isso, mas não dá essa legitimidade à vítima.",
+  "pegadinha": "Achar que o fim da primeira fase abre a Corte à vítima.",
+  "conhecimento": "Corte: só Estados-Partes e Comissão submetem casos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-11-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Reconhecimento da competência",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se, além de ratificar, o Estado aceitou a Corte.",
+  "enunciado": "A ratificação da Convenção Americana, sozinha, não submete o Estado à competência contenciosa da Corte Interamericana, que depende de reconhecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 62 exige que o Estado reconheça a competência da Corte, por declaração especial ou convenção especial. A declaração pode ser feita na ratificação ou depois.",
+  "pegadinha": "Confundir ser parte da Convenção com aceitar a Corte.",
+  "conhecimento": "A competência contenciosa da Corte depende de reconhecimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-12-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Composição",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem elege, e não só o tempo.",
+  "enunciado": "Os juízes da Corte Interamericana são eleitos pelos membros da Comissão Interamericana, para mandato de seis anos, com uma reeleição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O mandato e a reeleição estão certos, mas quem elege são os Estados-Partes na Convenção, em votação secreta e por maioria absoluta, na Assembleia Geral da organização regional (art. 53).",
+  "pegadinha": "Aceitar o item pelo prazo certo.",
+  "conhecimento": "Os Estados-Partes elegem os sete juízes da Corte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-13-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Medidas provisórias",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o assunto já está na Corte.",
+  "enunciado": "A Corte Interamericana pode tomar medidas provisórias em assunto ainda não submetido a ela, mas, nesse caso, somente a pedido da Comissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 63, 2, exige extrema gravidade, urgência e risco de dano irreparável às pessoas. Nos assuntos que já examina, a Corte pode agir. Nos que ainda não chegaram a ela, depende do pedido da Comissão.",
+  "pegadinha": "Achar que a Corte só age em casos já submetidos.",
+  "conhecimento": "Antes do caso chegar à Corte, a medida depende da Comissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-14-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Efeitos da sentença",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o pedido é para mudar ou para esclarecer a decisão.",
+  "enunciado": "Da sentença da Corte Interamericana cabe apelação à Assembleia Geral da organização regional, no prazo de noventa dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A sentença é definitiva e inapelável (art. 67). O que cabe, em até noventa dias da notificação, é pedido de interpretação, se houver divergência sobre o sentido ou o alcance da decisão.",
+  "pegadinha": "Transformar o pedido de interpretação em recurso.",
+  "conhecimento": "Sentença da Corte: definitiva e inapelável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-14-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Função consultiva",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há caso com vítima ou só dúvida de interpretação.",
+  "enunciado": "Além de julgar casos, a Corte Interamericana pode ser consultada sobre a interpretação da Convenção Americana e de outros tratados de direitos humanos aplicáveis aos Estados americanos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa é a função consultiva, prevista no art. 64. Os Estados-membros podem fazer a consulta e também pedir parecer sobre a compatibilidade entre suas leis internas e esses tratados.",
+  "pegadinha": "Limitar a Corte à função de julgar.",
+  "conhecimento": "A Corte tem função contenciosa e função consultiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-15-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Corte Interamericana",
+  "subassunto": "Casos do País",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar qual órgão decidiu cada caso.",
+  "enunciado": "A primeira condenação do País pela Corte Interamericana decorreu de violência doméstica e deu origem à lei que criou mecanismos para coibir a violência contra a mulher.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira condenação pela Corte, em 2006, tratou da morte de paciente em clínica psiquiátrica. O caso de violência doméstica foi examinado pela Comissão, que fez recomendações em 2001, e não pela Corte.",
+  "pegadinha": "Trocar Comissão por Corte no caso de violência doméstica.",
+  "conhecimento": "Violência doméstica, Comissão. Paciente de clínica psiquiátrica, Corte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-16-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Protocolo Adicional",
+  "dificuldade": 5,
+  "raciocinio": "Separar ter o direito de ter a petição por ele.",
+  "enunciado": "Pelo Protocolo Adicional à Convenção Americana sobre direitos econômicos, sociais e culturais, a violação do direito à saúde não abre, por si só, o sistema de petições individuais nele previsto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Protocolo só abre esse sistema para os direitos sindicais e o direito à educação, quando violados por ação imputável diretamente ao Estado (art. 19, 6). O direito à saúde está no texto, mas fora dessa via.",
+  "pegadinha": "Achar que todo direito do Protocolo permite petição individual.",
+  "conhecimento": "Petição pelo Protocolo: direitos sindicais e educação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-17-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Censura prévia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o controle vem antes ou depois da publicação.",
+  "enunciado": "A Convenção Americana admite que a lei submeta reportagens sobre operações policiais a aprovação prévia de órgão público, se o fim for proteger a segurança nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 13, 2, não admite censura prévia. A segurança nacional pode justificar responsabilidades posteriores, fixadas em lei, mas nunca a aprovação da notícia antes da divulgação.",
+  "pegadinha": "Usar a segurança nacional para autorizar a censura.",
+  "conhecimento": "Sem censura prévia, só responsabilidades posteriores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-18-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Proibição de devolução",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o risco no destino, e não os documentos.",
+  "enunciado": "A situação irregular do estrangeiro no País não autoriza a sua entrega a Estado onde sua liberdade corra risco por causa de suas opiniões políticas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, 8, proíbe expulsar ou entregar o estrangeiro a país, de origem ou não, onde sua vida ou liberdade corra risco por raça, nacionalidade, religião, condição social ou opiniões políticas. O texto não exige situação regular.",
+  "pegadinha": "Achar que a proteção é só para quem está regular.",
+  "conhecimento": "Não se entrega a pessoa a país onde ela corre risco de perseguição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-05-18-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Convenção Americana",
+  "subassunto": "Expulsão coletiva",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a medida olha cada pessoa ou o grupo.",
+  "enunciado": "A Convenção Americana admite a expulsão coletiva de estrangeiros, desde que todos estejam em situação irregular e a decisão seja da autoridade judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, 9, proíbe a expulsão coletiva de estrangeiros, sem exceção. A expulsão, quando cabível, depende da análise de cada caso, conforme a lei.",
+  "pegadinha": "Aceitar a medida coletiva porque há decisão de juiz.",
+  "conhecimento": "É proibida a expulsão coletiva de estrangeiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-001-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Papel da Comissão",
+  "dificuldade": 5,
+  "raciocinio": "Seguir as fases do procedimento.",
+  "enunciado": "Recebida a petição de uma vítima, a Comissão Interamericana é obrigada a encaminhá-la à Corte, que decidirá sobre a admissibilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É a própria Comissão que examina a admissibilidade, pede informações ao Estado e busca solução amistosa. O envio à Corte é uma possibilidade posterior, se o caso não for resolvido e o Estado aceitar a competência dela.",
+  "pegadinha": "Ver a Comissão como simples protocolo da Corte.",
+  "conhecimento": "A Comissão analisa, tenta acordo e só depois pode levar à Corte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-01-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Pena de morte e idade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a idade e o momento em que ela é medida.",
+  "enunciado": "Mesmo nos países que mantêm a pena de morte, a Convenção Americana proíbe aplicá-la a quem tinha mais de setenta anos no momento da prática do delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, 5, afasta a pena de morte para quem, no momento do delito, tinha menos de dezoito ou mais de setenta anos, e proíbe aplicá-la à mulher grávida. A idade é medida na data do delito.",
+  "pegadinha": "Medir a idade na data do julgamento.",
+  "conhecimento": "Menor de 18, maior de 70 e mulher grávida ficam fora da pena de morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-01-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Pena de morte e delito político",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a ligação com o delito político.",
+  "enunciado": "Nos países que não a aboliram, a pena de morte pode ser aplicada a delitos comuns conexos com delitos políticos, segundo a Convenção Americana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, 4, diz que em nenhum caso a pena de morte pode ser aplicada a delitos políticos nem a delitos comuns conexos com delitos políticos.",
+  "pegadinha": "Achar que a proibição alcança só o delito político puro.",
+  "conhecimento": "Delito político e comum conexo ficam fora da pena de morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-02-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Depositário infiel",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar de “qualquer que seja a modalidade”.",
+  "enunciado": "Segundo o STF, é ilícita a prisão do depositário infiel fundada em contrato, mas continua possível a do depositário judicial, por descumprir ordem do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 25 considera ilícita a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito. Isso inclui o depósito judicial.",
+  "pegadinha": "Criar diferença entre depósito contratual e judicial.",
+  "conhecimento": "Nenhum depositário infiel pode ser preso por dívida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-03-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Direito de reunião em emergência",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a lista do art. 27, 2.",
+  "enunciado": "Em emergência que ameace a segurança do Estado, o direito de reunião previsto na Convenção Americana pode ser suspenso, ao contrário do direito ao nome.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito ao nome (art. 18) está na lista dos que não se suspendem (art. 27, 2). O direito de reunião (art. 15) não está nela e, por isso, pode ser suspenso na medida e pelo tempo estritamente necessários.",
+  "pegadinha": "Supor que os direitos mais conhecidos são sempre insuspensíveis.",
+  "conhecimento": "Nome não se suspende, e reunião pode ser suspensa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-04-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Confissão sob coação",
+  "dificuldade": 5,
+  "raciocinio": "Olhar como a confissão foi obtida.",
+  "enunciado": "Na Convenção Americana, a confissão obtida sob coação é válida quando confirmada por outras provas do processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A confissão só é válida se feita sem coação de nenhuma natureza (art. 8º, 3). As outras provas podem sustentar a condenação por si mesmas, mas não tornam válida a confissão forçada.",
+  "pegadinha": "Achar que a confirmação corrige o defeito da confissão.",
+  "conhecimento": "Confissão só vale sem coação de nenhuma natureza.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-04-2",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Publicidade do processo penal",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual é a regra e qual é a exceção.",
+  "enunciado": "A Convenção Americana tem a publicidade como regra do processo penal e admite restringi-la no que for necessário para preservar os interesses da justiça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 8º, 5: o processo penal deve ser público, salvo no que for necessário para preservar os interesses da justiça. O sigilo é exceção.",
+  "pegadinha": "Inverter a regra e a exceção.",
+  "conhecimento": "Processo penal público é a regra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-05-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Associação e polícia",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a regra especial para a categoria.",
+  "enunciado": "A lei que impõe restrições ao direito de associação de membros da polícia viola a Convenção Americana, que garante esse direito a todos sem ressalva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Convenção faz a ressalva. O art. 16, 3, permite que a lei imponha restrições, e até a privação do exercício do direito de associação, aos membros das forças armadas e da polícia.",
+  "pegadinha": "Ler “todas as pessoas” sem ver a ressalva.",
+  "conhecimento": "Polícia e forças armadas podem ter a associação restringida por lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-06-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Espetáculos públicos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o objeto e a finalidade da exceção.",
+  "enunciado": "A Convenção Americana permite que a lei submeta espetáculos públicos a censura prévia, com o fim exclusivo de regular o acesso a eles para proteger a moral da infância e da adolescência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a exceção do art. 13, 4. A regra continua sendo a proibição da censura prévia (item 2). A exceção vale só para espetáculos públicos e só para regular o acesso de crianças e adolescentes.",
+  "pegadinha": "Levar a proibição da censura prévia até o caso ressalvado.",
+  "conhecimento": "Única exceção à censura prévia: acesso a espetáculos, para proteger a infância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-07-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Adolescente apreendido",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o texto abriu exceção. Não abriu.",
+  "enunciado": "A Convenção Americana admite que o menor processado fique na mesma cela dos adultos envolvidos no fato, se isso facilitar a apuração conjunta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, 5, manda separar dos adultos os menores que possam ser processados e levá-los a tribunal especializado, com a maior rapidez possível. A conveniência da apuração não afasta a regra.",
+  "pegadinha": "Aceitar a conveniência da investigação como exceção.",
+  "conhecimento": "Menores separados dos adultos e levados a tribunal especializado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-08-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Asilo por delito conexo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a conexão entre os delitos.",
+  "enunciado": "Na Convenção Americana, a perseguição por delito comum pode dar direito a asilo, se esse delito for conexo com delito político.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, 7, garante o asilo em caso de perseguição por delitos políticos ou comuns conexos com delitos políticos. O delito comum sem essa ligação não dá direito a asilo.",
+  "pegadinha": "Excluir todo delito comum.",
+  "conhecimento": "Delito comum só permite asilo se for conexo com o político.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-09-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Direitos políticos",
+  "dificuldade": 5,
+  "raciocinio": "Notar a palavra “exclusivamente” no texto.",
+  "enunciado": "A Convenção Americana permite que a lei restrinja o exercício dos direitos políticos por motivo de condição econômica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lista do art. 23, 2, é fechada: idade, nacionalidade, residência, idioma, instrução, capacidade civil ou mental e condenação, por juiz competente, em processo penal. Condição econômica não está nela.",
+  "pegadinha": "Achar que a lista é só de exemplos.",
+  "conhecimento": "A lei só regula os direitos políticos pelos motivos da lista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-dh-a02-10-1",
+  "materia": "dh",
+  "aula": "dh-05",
+  "topico": "Sistema Interamericano",
+  "subassunto": "Direito à nacionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição “se não tiver direito a outra”.",
+  "enunciado": "Pela Convenção Americana, a criança que nasce em um Estado e não tem direito a outra nacionalidade tem direito à do Estado em cujo território nasceu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 20, 2, que evita a apatridia, ou seja, a situação de quem não tem nacionalidade. Se a criança tiver direito a outra nacionalidade, essa garantia não se aplica.",
+  "pegadinha": "Entender que o nascimento sempre dá a nacionalidade.",
+  "conhecimento": "A regra do local de nascimento vale para quem não teria outra nacionalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-01-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Dimensões dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Associar os dois anos a trabalho e igualdade.",
+  "enunciado": "As Constituições mexicana de 1917 e de Weimar de 1919 são marcos dos direitos de primeira dimensão, ligados à liberdade e à abstenção do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Elas são marcos da segunda dimensão, ligada à igualdade e aos direitos sociais. Marcam a passagem do Estado Liberal, que se abstinha, para o Estado Social, que presta serviços.",
+  "pegadinha": "Ligar qualquer Constituição antiga à primeira dimensão.",
+  "conhecimento": "1917 e 1919: direitos sociais, segunda dimensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-02-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Garantia institucional",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar o que a norma protege em primeiro lugar.",
+  "enunciado": "A garantia institucional protege diretamente uma estrutura do Estado, como o Poder Judiciário independente, e só por meio dela os direitos das pessoas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A garantia institucional preserva instituições necessárias ao Estado Democrático de Direito. Um Judiciário independente protege todos os direitos, até contra violações do próprio Estado.",
+  "pegadinha": "Achar que a garantia institucional é um privilégio dos juízes.",
+  "conhecimento": "Garantia institucional protege a estrutura que protege os direitos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-03-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Sentença da Corte Interamericana",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem decidiu: um tribunal internacional ou o juiz de outro país.",
+  "enunciado": "A sentença da Corte Interamericana que condena o País a indenizar só pode ser cumprida depois de homologada pelo STJ, como ocorre com as sentenças estrangeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Prevalece que a homologação é dispensada. Sentença internacional, de tribunal que o País aceitou, não se confunde com sentença estrangeira, proferida pela Justiça de outro Estado. A indenização segue o processo interno de execução (art. 68, 2, da Convenção).",
+  "pegadinha": "Tratar sentença internacional como estrangeira.",
+  "conhecimento": "Sentença da Corte dispensa homologação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-04-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Objetivos fundamentais",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a expressão indica base ou meta.",
+  "enunciado": "A redução das desigualdades sociais e regionais é um objetivo a ser alcançado pela República, e não um dos seus fundamentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Reduzir as desigualdades sociais e regionais está no art. 3º, III, entre os objetivos. Fundamento é a base já existente, como a dignidade da pessoa humana (art. 1º, III).",
+  "pegadinha": "Trocar o que se quer alcançar pelo que sustenta o Estado.",
+  "conhecimento": "Fundamento é base, e objetivo é meta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-05-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Suspensão na Convenção e no Pacto",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as duas listas pelo que falta em cada uma.",
+  "enunciado": "O direito de votar integra o núcleo insuspensível tanto da Convenção Americana quanto do Pacto Internacional de Direitos Civis e Políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só a Convenção Americana põe os direitos políticos entre os que não se suspendem (art. 27, 2). A lista do Pacto (art. 4º, 2) é menor e não os inclui.",
+  "pegadinha": "Achar que as duas listas são iguais.",
+  "conhecimento": "Direitos políticos: insuspensíveis na Convenção, e não no Pacto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-05-2",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Suspensão na Convenção e no Pacto",
+  "dificuldade": 5,
+  "raciocinio": "Marcar o art. 11 como item próprio da lista do Pacto.",
+  "enunciado": "A proibição de prender alguém apenas por não poder cumprir obrigação contratual está no núcleo insuspensível do Pacto Internacional de Direitos Civis e Políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 11 do Pacto está na lista do art. 4º, 2, e não pode ser suspenso nem em situação excepcional. Na Convenção Americana, o art. 7º, que trata da prisão por dívida, não aparece na lista do art. 27, 2.",
+  "pegadinha": "Esquecer esse item por não aparecer na lista da Convenção.",
+  "conhecimento": "No Pacto, a proibição de prisão por obrigação contratual é insuspensível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-06-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Asilo",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o item em dois e conferir cada parte.",
+  "enunciado": "A Constituição trata a concessão de asilo político como objetivo fundamental da República, enquanto a Convenção Americana o admite para qualquer delito comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas partes estão erradas. Na Constituição, o asilo é princípio das relações internacionais (art. 4º, X). Na Convenção, ele cabe em caso de delitos políticos ou comuns conexos com políticos (art. 22, 7).",
+  "pegadinha": "Conferir só uma das partes do item.",
+  "conhecimento": "Asilo: art. 4º, X, da Constituição e art. 22, 7, da Convenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-07-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Relatividade dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Usar a exceção para provar a relatividade.",
+  "enunciado": "A possibilidade constitucional de pena de morte em caso de guerra declarada é usada como exemplo de que nem o direito à vida é absoluto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XLVII, a, proíbe a pena de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX. Se até a vida admite restrição prevista na Constituição, não há direito fundamental absoluto.",
+  "pegadinha": "Dizer que a Constituição proíbe a pena de morte sem exceção.",
+  "conhecimento": "Pena de morte só em guerra declarada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-08-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Titularidade dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se aquele direito combina com uma empresa.",
+  "enunciado": "Como os direitos fundamentais nasceram para proteger o indivíduo, a pessoa jurídica não pode ser titular de nenhum deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pessoa jurídica tem os direitos compatíveis com a sua natureza, como a propriedade, o nome e a honra objetiva. Até o Poder Público pode invocar alguns, como o contraditório e a ampla defesa em processo.",
+  "pegadinha": "Passar da origem histórica para uma exclusão total.",
+  "conhecimento": "Pessoa jurídica tem os direitos compatíveis com a sua natureza.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-09-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Tribunal internacional de direitos humanos",
+  "dificuldade": 5,
+  "raciocinio": "Ver o nome do tribunal e onde está a norma.",
+  "enunciado": "O Ato das Disposições Constitucionais Transitórias prevê que o País propugnará pela formação de um tribunal internacional dos direitos humanos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 7º do ADCT, do texto de 1988. Já a submissão ao Tribunal Penal Internacional está no art. 5º, § 4º, da Constituição e veio com a Emenda Constitucional 45/2004.",
+  "pegadinha": "Confundir o tribunal do ADCT com o Tribunal Penal Internacional.",
+  "conhecimento": "ADCT, art. 7º: tribunal dos direitos humanos. Art. 5º, § 4º: tribunal penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-10-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Conteúdo da Convenção Americana",
+  "dificuldade": 5,
+  "raciocinio": "Ligar saúde e educação ao Protocolo.",
+  "enunciado": "A Convenção Americana detalha, em capítulo extenso, os direitos econômicos, sociais e culturais, como saúde, previdência e educação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Convenção trata desses direitos em um só artigo, o 26, que fala em desenvolvimento progressivo. O detalhamento veio no Protocolo Adicional, de 1988. O forte da Convenção são os direitos civis e políticos.",
+  "pegadinha": "Atribuir à Convenção o conteúdo do Protocolo.",
+  "conhecimento": "Direitos sociais: art. 26 da Convenção e Protocolo Adicional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-11-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Deslocamento de competência",
+  "dificuldade": 5,
+  "raciocinio": "Procurar no caso o risco de descumprir tratado.",
+  "enunciado": "No incidente de deslocamento de competência, o caso de grave violação de direitos humanos passa à Justiça Federal para assegurar o cumprimento de obrigações assumidas em tratados de que o País seja parte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa é a finalidade prevista no art. 109, § 5º, da Constituição. Como é a União que responde no plano internacional, o caso pode passar à Justiça Federal, a pedido do Procurador-Geral da República, por decisão do STJ.",
+  "pegadinha": "Ver o incidente como punição à Justiça estadual.",
+  "conhecimento": "O fim do incidente é cumprir obrigações de tratados de direitos humanos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-06-12-1",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Revisão",
+  "subassunto": "Relatórios do Protocolo Adicional",
+  "dificuldade": 5,
+  "raciocinio": "Separar acompanhamento por relatório de julgamento de caso.",
+  "enunciado": "Os relatórios periódicos previstos no Protocolo Adicional à Convenção Americana são entregues pelos Estados diretamente à Corte Interamericana, que aplica sanção em caso de atraso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os relatórios vão ao Secretário-Geral da organização regional, que os encaminha aos conselhos interamericanos competentes. A Corte não recebe esses relatórios nem aplica sanção por atraso.",
+  "pegadinha": "Dar à Corte uma função administrativa.",
+  "conhecimento": "Relatórios do Protocolo: Secretário-Geral e conselhos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-01-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Suspensão no Pacto civil",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o direito está na lista do art. 4º, § 2º.",
+  "enunciado": "Em situação excepcional proclamada oficialmente, o Pacto dos Direitos Civis e Políticos permite suspender a liberdade de pensamento, de consciência e de religião.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa liberdade (art. 18) está entre os direitos que não se suspendem (art. 4º, § 2º), ao lado da vida, da proibição da tortura e da escravidão, da legalidade penal e da personalidade jurídica.",
+  "pegadinha": "Achar que a emergência alcança qualquer liberdade.",
+  "conhecimento": "Pensamento, consciência e religião não se suspendem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-01-2",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Suspensão no Pacto civil",
+  "dificuldade": 5,
+  "raciocinio": "Ver três pontos: proclamação oficial, medida estrita e lista de exceções.",
+  "enunciado": "O direito de reunião pacífica pode ser suspenso, na estrita medida exigida pela situação, pelo Estado que proclama oficialmente emergência que ameaça a existência da nação, nos termos do Pacto dos Direitos Civis e Políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º do Pacto permite a suspensão nessa situação, e o direito de reunião (art. 21) não está na lista dos insuspensíveis. A medida não pode ir além do que a situação exige nem gerar discriminação.",
+  "pegadinha": "Supor que a reunião pacífica é insuspensível.",
+  "conhecimento": "Reunião pacífica pode ser suspensa em emergência proclamada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-02-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Comunicação da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Pensar no controle do tempo: quando começa e quando termina.",
+  "enunciado": "O Estado que suspende obrigações do Pacto dos Direitos Civis e Políticos faz uma única comunicação, ao proclamar a emergência, sem dever de avisar o seu término.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São duas comunicações. A primeira é imediata e traz as disposições suspensas e os motivos. A segunda, pela mesma via, informa a data em que a suspensão terminou (art. 4º, § 3º).",
+  "pegadinha": "Esquecer a segunda comunicação.",
+  "conhecimento": "Comunica-se o início e também o fim da suspensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-03-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Pena de morte",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os dois textos pelo que um tem a mais.",
+  "enunciado": "O Pacto dos Direitos Civis e Políticos proíbe, de modo expresso, a pena de morte para quem tinha mais de setenta anos no momento do crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proibição expressa para o maior de setenta anos está só na Convenção Americana (art. 4º, 5). O Pacto veda impor a pena por crime cometido por menor de dezoito anos e aplicá-la a mulheres grávidas (art. 6º, § 5º).",
+  "pegadinha": "Levar para o Pacto a regra da Convenção.",
+  "conhecimento": "Maior de setenta anos: só na Convenção Americana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-04-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Indulto e comutação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o item fala em pedir ou em obter.",
+  "enunciado": "Pelo Pacto dos Direitos Civis e Políticos, qualquer condenado à morte tem o direito de pedir indulto ou comutação da pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, § 4º, garante o direito de pedir. A anistia, o indulto e a comutação podem ser concedidos em todos os casos. O Pacto garante o pedido, e não a concessão.",
+  "pegadinha": "Confundir direito de pedir com direito de receber.",
+  "conhecimento": "Todo condenado à morte pode pedir indulto ou comutação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-05-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Prisão preventiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a gravidade, sozinha, não muda a regra.",
+  "enunciado": "O Pacto dos Direitos Civis e Políticos estabelece a prisão preventiva como regra para quem aguarda julgamento por crime grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º, § 3º, diz que a prisão preventiva de quem aguarda julgamento não deve ser a regra geral, sem exceção para crime grave. A soltura pode depender de garantias de que a pessoa comparecerá aos atos do processo.",
+  "pegadinha": "Inverter a regra nos crimes graves.",
+  "conhecimento": "Preventiva é exceção também no Pacto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-06-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Processados e condenados",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra tem ressalva no texto.",
+  "enunciado": "A separação entre processados e condenados, prevista no Pacto dos Direitos Civis e Políticos, admite exceção em circunstâncias excepcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, § 2º, separa processados de condenados, salvo em circunstâncias excepcionais. O processado recebe tratamento próprio, de pessoa não condenada.",
+  "pegadinha": "Tratar a separação como regra sem exceção.",
+  "conhecimento": "Processados separados dos condenados, salvo circunstâncias excepcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-06-2",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Regime penitenciário",
+  "dificuldade": 5,
+  "raciocinio": "Buscar a palavra do texto, e não a opinião.",
+  "enunciado": "Segundo o Pacto dos Direitos Civis e Políticos, o objetivo principal do regime penitenciário é o castigo proporcional ao crime cometido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, § 3º, diz que o regime penitenciário tem como objetivo principal a reforma e a reabilitação moral dos presos. O texto não fala em castigo.",
+  "pegadinha": "Responder pelo senso comum sobre a pena.",
+  "conhecimento": "Objetivo do regime penitenciário no Pacto: reforma e reabilitação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-07-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Obrigação contratual",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 11 está na lista.",
+  "enunciado": "Nem durante emergência que ameace a existência da nação o Estado pode prender alguém apenas por não poder cumprir obrigação contratual, segundo o Pacto dos Direitos Civis e Políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra está no art. 11 e aparece na lista dos direitos que não se suspendem (art. 4º, § 2º). Por isso, vale mesmo em situação excepcional.",
+  "pegadinha": "Achar que a regra sobre dívidas é menos importante e pode ser suspensa.",
+  "conhecimento": "Art. 11 do Pacto: proibição insuspensível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-08-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Garantias do acusado",
+  "dificuldade": 5,
+  "raciocinio": "Comparar com o intérprete, que é gratuito sem essa condição.",
+  "enunciado": "O Pacto dos Direitos Civis e Políticos garante defensor gratuito a todo acusado, ainda que ele tenha meios para pagar advogado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A gratuidade é para quem não tem meios suficientes para remunerar o defensor, sempre que o interesse da justiça exigir (art. 14, § 3º, d). Quem pode pagar tem direito a defensor de sua escolha.",
+  "pegadinha": "Confundir direito à defesa com defesa sempre gratuita.",
+  "conhecimento": "Defensor gratuito no Pacto: para quem não tem meios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-08-2",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Duplo grau",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o recurso vale para a culpa e para a pena.",
+  "enunciado": "O direito de recorrer da condenação e da pena a uma instância superior, conforme a lei, é garantia expressa do Pacto dos Direitos Civis e Políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 5º, garante esse direito a toda pessoa declarada culpada. O recurso alcança a condenação e também a pena.",
+  "pegadinha": "Achar que o duplo grau não está nos tratados.",
+  "conhecimento": "Duplo grau em matéria penal: art. 14, § 5º, do Pacto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-09-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Lei penal mais leve",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a lei nova ajuda ou prejudica.",
+  "enunciado": "O Pacto dos Direitos Civis e Políticos proíbe aplicar lei penal posterior ao fato, mesmo que ela traga pena mais leve.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15, § 1º, proíbe a pena mais grave que a da época, mas manda que o condenado se beneficie da lei posterior que traga pena mais leve.",
+  "pegadinha": "Transformar a proibição de piorar em proibição de melhorar.",
+  "conhecimento": "No Pacto, a lei posterior mais leve beneficia o condenado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-10-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Apologia do ódio",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o Pacto manda proibir, e não apenas permite.",
+  "enunciado": "O Pacto dos Direitos Civis e Políticos manda que a lei proíba a propaganda em favor da guerra e a apologia do ódio racial que incite à discriminação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20 traz as duas proibições. A segunda alcança a apologia do ódio nacional, racial ou religioso que constitua incitamento à discriminação, à hostilidade ou à violência.",
+  "pegadinha": "Achar que a liberdade de expressão do Pacto protege essas falas.",
+  "conhecimento": "Art. 20: proibição da propaganda de guerra e da apologia do ódio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-11-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Comitê de Direitos Humanos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição e a conclusão em separado.",
+  "enunciado": "O Comitê de Direitos Humanos do Pacto dos Direitos Civis e Políticos pode ter dois membros do mesmo Estado, se ambos forem eleitos em votação secreta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Comitê tem dezoito membros e não pode ter mais de um nacional do mesmo Estado (art. 31). A eleição é mesmo secreta, e o mandato é de quatro anos, mas isso não afasta o limite.",
+  "pegadinha": "Aceitar o item porque a votação secreta está certa.",
+  "conhecimento": "Comitê: dezoito membros, sem dois nacionais do mesmo Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-12-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Relatórios dos Estados",
+  "dificuldade": 5,
+  "raciocinio": "Ver de que data o prazo começa.",
+  "enunciado": "O primeiro relatório sobre as medidas adotadas para cumprir o Pacto dos Direitos Civis e Políticos deve ser apresentado em um ano do início da vigência do Pacto para o Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 40, § 1º. Depois do primeiro, os relatórios são apresentados sempre que o Comitê solicitar.",
+  "pegadinha": "Contar o prazo da criação do Pacto, e não da vigência para o Estado.",
+  "conhecimento": "Primeiro relatório em um ano, e depois a pedido do Comitê.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-13-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Comunicação entre Estados",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a declaração de quem reclama e de quem é reclamado.",
+  "enunciado": "Basta que o Estado denunciado tenha aceitado a competência do Comitê para que outro Estado Parte, que não a aceitou, apresente comunicação contra ele, segundo o Pacto dos Direitos Civis e Políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 41 exige a aceitação dos dois lados. A comunicação só é recebida se o Estado que reclama também tiver feito a declaração. É uma regra de reciprocidade.",
+  "pegadinha": "Olhar só para o Estado denunciado.",
+  "conhecimento": "Comunicação entre Estados exige aceitação dos dois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-14-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Progressividade",
+  "dificuldade": 5,
+  "raciocinio": "Procurar no texto o dever de agir.",
+  "enunciado": "O Pacto dos Direitos Econômicos, Sociais e Culturais admite que os direitos sejam assegurados de forma progressiva, mas exige que o Estado use até o máximo dos recursos disponíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, junta os dois pontos: realização progressiva e uso do máximo dos recursos disponíveis. Progressivo não quer dizer facultativo, pois o Estado deve agir.",
+  "pegadinha": "Entender “progressivo” como “quando quiser”.",
+  "conhecimento": "Direitos sociais: progressividade com o máximo dos recursos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-14-2",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Diferença entre os dois Pactos",
+  "dificuldade": 5,
+  "raciocinio": "Ver de qual dos Pactos o item trata.",
+  "enunciado": "Nos dois Pactos de 1966, o Estado assume a mesma obrigação: assegurar os direitos progressivamente, conforme os recursos disponíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A progressividade é do Pacto dos Direitos Econômicos, Sociais e Culturais. No dos Direitos Civis e Políticos, o Estado se compromete a respeitar e garantir os direitos desde logo.",
+  "pegadinha": "Estender a progressividade aos direitos civis e políticos.",
+  "conhecimento": "Pacto civil: desde logo. Pacto social: progressivamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-15-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Educação",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada nível de ensino à sua regra.",
+  "enunciado": "O Pacto dos Direitos Econômicos, Sociais e Culturais exige que a educação superior seja obrigatória e acessível a todos, sem considerar a capacidade de cada um.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A obrigatoriedade é da educação primária, que também é gratuita. A superior deve ser acessível a todos com base na capacidade de cada um, com implantação progressiva do ensino gratuito (art. 13, § 2º).",
+  "pegadinha": "Levar a obrigatoriedade para o ensino superior.",
+  "conhecimento": "Primária obrigatória e gratuita, superior pela capacidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-08-16-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Direito de greve",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a regra e a ressalva do § 2º.",
+  "enunciado": "O Pacto dos Direitos Econômicos, Sociais e Culturais garante o direito de greve, exercido conforme as leis de cada país, e admite que a lei restrinja esse direito para membros da polícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º garante a greve nesses termos. O § 2º permite restrições legais ao exercício dos direitos sindicais por membros das forças armadas, da polícia ou da administração pública.",
+  "pegadinha": "Achar que o Pacto garante a greve a todos, sem restrição.",
+  "conhecimento": "Greve conforme a lei do país, com restrições possíveis para a polícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-007-1",
+  "materia": "dh",
+  "aula": "dh-08",
+  "topico": "Pactos Internacionais",
+  "subassunto": "Pactos de 1966",
+  "dificuldade": 5,
+  "raciocinio": "Separar o conjunto da natureza de cada texto.",
+  "enunciado": "Os dois Pactos de 1966 têm a mesma natureza jurídica da Declaração Universal, pois também foram adotados apenas como recomendação aos Estados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os Pactos são tratados e obrigam os Estados que os ratificam. A Declaração foi adotada como resolução. Juntos, os três textos formam a chamada Carta Internacional de Direitos Humanos.",
+  "pegadinha": "Achar que textos do mesmo conjunto têm a mesma natureza.",
+  "conhecimento": "Declaração é resolução, e Pactos são tratados.",
+  "origem": "inedita"
  }
 ];
