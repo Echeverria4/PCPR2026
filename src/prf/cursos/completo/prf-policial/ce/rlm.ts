@@ -1443,5 +1443,485 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Confundir decâmetro (dam = 10 m) com hectômetro (hm = 100 m) ou dividir os metros quadrados por 1.000 em vez de 10.000, chegando a 117 hectares.",
   "conhecimento": "1 km = 1.000 m, 1 dam = 10 m e 1 hectare = 10.000 m² (equivalente a 1 hm²).",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-01-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Frações",
+  "subassunto": "Fração do restante na determinação do total",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique as frações que permanecem no tanque em cada etapa antes de igualar aos 28 litros finais.",
+  "enunciado": "Durante um plantão em rodovia federal, uma viatura consumiu 2/5 do combustível do tanque no primeiro deslocamento e 1/3 do volume restante na ronda seguinte, encerrando o serviço com exatamente 28 litros no tanque. Nessa situação, o volume de combustível que havia inicialmente no tanque era superior a 75 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após consumir 2/5 no primeiro deslocamento, restaram 3/5 do volume inicial. Na ronda seguinte, o gasto foi de 1/3 desses 3/5, sobrando 2/3 de 3/5, isto é, 2/5 do total inicial. Como 2/5 correspondem a 28 litros, cada 1/5 vale 14 litros e o volume inicial era de 70 litros, valor inferior a 75 litros.",
+  "pegadinha": "Somar 2/5 com 1/3 como se ambos incidissem sobre o total inicial leva a 105 litros e faz marcar o item como certo.",
+  "conhecimento": "Em gastos sucessivos sobre o que resta, a fração final que sobra é o produto das frações remanescentes de cada etapa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-01-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Frações",
+  "subassunto": "Comparação entre etapas com fração do restante",
+  "dificuldade": 5,
+  "raciocinio": "Encontre o estoque inicial pelo caminho inverso a partir dos 54 lacres finais e compare os gastos da manhã e da tarde.",
+  "enunciado": "Em uma fiscalização de rotina, uma equipe utilizou 1/4 do estoque inicial de lacres no turno da manhã e 2/5 do que restou no turno da tarde, encerrando o dia com 54 lacres intactos. Nessas condições, a quantidade de lacres utilizada no turno da tarde superou em 6 unidades a quantidade utilizada no turno da manhã.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois da manhã restaram 3/4 do estoque, e à tarde foram usados 2/5 desse restante, o que equivale a 3/10 do total, sobrando 9/20 do estoque inicial. Como 9/20 valem 54 lacres, o total inicial era de 120 lacres. Assim, a equipe usou 30 lacres pela manhã (1/4 de 120) e 36 à tarde (2/5 de 90), diferença exata de 6 unidades a mais à tarde.",
+  "pegadinha": "Subtrair 1/4 de 2/5 diretamente, sem converter a segunda fração para a base do todo inicial, distorce a diferença entre os turnos.",
+  "conhecimento": "Para comparar frações de etapas sucessivas, expresse cada gasto como fração do todo inicial ou calcule as quantidades absolutas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-02-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Alteração de razão parte para parte após transferência",
+  "dificuldade": 5,
+  "raciocinio": "Descubra as quantidades iniciais somando os termos da razão (3 + 7 = 10) e lembre-se de somar 7 a um grupo e subtrair 7 do outro.",
+  "enunciado": "Em uma operação rodoviária, foram fiscalizados 210 veículos, registrando-se a razão de 3 para 7 entre o número de veículos autuados e o número de veículos não autuados. Caso 7 veículos inicialmente não autuados passem a ser autuados após conferência documental, a nova razão entre autuados e não autuados será exatamente 1/2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A razão 3 para 7 divide os 210 veículos em 10 partes iguais de 21 veículos cada, resultando em 63 autuados e 147 não autuados. Com a transferência de 7 veículos de um grupo para o outro, os autuados sobem para 70 e os não autuados caem para 140. A nova razão passa a ser 70/140, que simplifica exatamente para 1/2.",
+  "pegadinha": "Esquecer de subtrair os 7 veículos do grupo de não autuados gera 70/147 e leva o candidato a rejeitar um resultado exato.",
+  "conhecimento": "Quando elementos mudam de grupo em uma razão parte para parte, o total permanece fixo: soma-se em um termo e subtrai-se no outro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-02-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Distinção entre razão parte-parte e parte-todo",
+  "dificuldade": 5,
+  "raciocinio": "Some os termos 2 e 9 para dividir o total de 198 em 11 partes, sem tratar o 9 como se fosse o total de abordados.",
+  "enunciado": "Em uma fiscalização de alcoolemia, foram abordados 198 motoristas, registrando-se a razão de 2 para 9 entre os motoristas autuados e os motoristas não autuados. Com base nesses dados, mais de 40 motoristas foram autuados nessa operação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como a razão compara autuados com não autuados, o total de 198 motoristas corresponde a 2 + 9 = 11 partes iguais. Cada parte vale 198 dividido por 11, isto é, 18 motoristas. Portanto, os autuados representam 2 partes, totalizando 36 motoristas, quantidade inferior a 40.",
+  "pegadinha": "Aplicar 2/9 diretamente sobre 198 resulta em 44 motoristas e induz a marcar a afirmação como certa.",
+  "conhecimento": "Na razão a para b entre duas partes complementares, o total de partes é a + b, e não b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-03-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Cálculo de área real com escala cartográfica",
+  "dificuldade": 5,
+  "raciocinio": "Converta cada lado do retângulo para quilômetros usando a escala linear antes de multiplicar os dois lados.",
+  "enunciado": "Em uma carta topográfica construída na escala 1:25.000, uma zona retangular de isolamento ambiental mede 8 cm de comprimento por 6 cm de largura. Nessa situação, a área real dessa zona é inferior a 2,5 km².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na escala 1:25.000, cada 1 cm no mapa corresponde a 25.000 cm na realidade, o que equivale a 250 metros ou 0,25 km. Convertendo cada dimensão, o comprimento real mede 8 vezes 0,25 km = 2 km, e a largura real mede 6 vezes 0,25 km = 1,5 km. Multiplicando as medidas reais, obtém-se uma área de 3 km², que é superior a 2,5 km².",
+  "pegadinha": "Multiplicar a área do mapa (48 cm²) pela escala linear sem elevá-la ao quadrado ou errar uma casa na conversão de unidades leva a um valor menor que 2,5 km².",
+  "conhecimento": "A escala cartográfica relaciona comprimentos lineares; para áreas, deve-se converter cada dimensão separadamente ou elevar o fator de escala ao quadrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-03-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Proporção quadrática de áreas entre escalas diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Converta a escala linear para área (1 cm² em m²) e lembre que dobrar o denominador da escala reduz a área no mapa a um quarto.",
+  "enunciado": "Um terreno plano de 600.000 m² foi representado em um mapa A, na escala 1:20.000, e em um mapa B, na escala 1:40.000. Nessa situação, a área ocupada pelo terreno no mapa A mede 15 cm², o que corresponde ao quádruplo da área que esse mesmo terreno ocupa no mapa B.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No mapa A, 1 cm representa 200 metros, de modo que 1 cm² no desenho equivale a 200 vezes 200 = 40.000 m² reais; dividindo 600.000 por 40.000, obtêm-se exatos 15 cm². No mapa B, 1 cm representa 400 metros, logo 1 cm² equivale a 160.000 m² reais, e o terreno ocupa 3,75 cm². Como 15 dividido por 3,75 é igual a 4, a área no mapa A é de fato o quádruplo da área no mapa B.",
+  "pegadinha": "Pensar que a relação entre 20.000 e 40.000 gera apenas o dobro da área, esquecendo que a razão de semelhança de áreas é o quadrado da razão linear.",
+  "conhecimento": "Quando uma escala linear é o dobro de outra, a área desenhada da mesma superfície será quatro vezes maior na escala de menor denominador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-04-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Velocidade média em percurso de ida e volta",
+  "dificuldade": 5,
+  "raciocinio": "Em distâncias iguais, use a média harmônica das velocidades (2 · v₁ · v₂ ÷ (v₁ + v₂)) e compare com o patamar de 74 km/h.",
+  "enunciado": "Em um patrulhamento de ida e volta por um mesmo trecho retilíneo de rodovia, uma viatura desenvolveu velocidade média de 90 km/h na ida e de 60 km/h no retorno, sem paradas. Nessas condições, a velocidade média da viatura no percurso completo de ida e volta foi superior a 74 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como a distância percorrida na ida é igual à da volta, a viatura passa mais tempo no trecho mais lento, puxando a média para baixo. Usando um trecho de 180 km em cada sentido (360 km ao todo), a ida leva 2 horas e a volta leva 3 horas, somando 5 horas. A velocidade média total é 360 dividido por 5, igual a 72 km/h, que é inferior a 74 km/h.",
+  "pegadinha": "Calcular a média aritmética de 90 e 60 dá 75 km/h e faz o candidato julgar verdadeiro o limite de 74 km/h.",
+  "conhecimento": "Quando dois trechos têm a mesma distância, a velocidade média é a média harmônica das velocidades, sempre menor que a média aritmética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-04-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Velocidade média com frações distintas de distância",
+  "dificuldade": 5,
+  "raciocinio": "Atribua uma distância total conveniente (como 120 km) para calcular o tempo de cada etapa antes de dividir a distância total pelo tempo total.",
+  "enunciado": "Uma viatura percorreu um trecho de rodovia em duas etapas consecutivas sem paradas: no primeiro terço da distância total, manteve velocidade média de 40 km/h e, nos dois terços restantes, manteve velocidade média de 80 km/h. Nessa situação, a velocidade média em todo o percurso foi exatamente igual a 60 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Supondo um percurso total de 120 km, o primeiro terço mede 40 km e é percorrido em 1 hora a 40 km/h. Os dois terços restantes medem 80 km e também são percorridos em 1 hora a 80 km/h. Somando tudo, a viatura percorre 120 km em 2 horas, alcançando velocidade média exata de 60 km/h.",
+  "pegadinha": "Descartar 60 km/h automaticamente por ser a média aritmética de 40 e 80 sem notar que, neste caso, os tempos gastos nas duas etapas foram iguais.",
+  "conhecimento": "A velocidade média coincide com a média aritmética das velocidades sempre que os tempos gastos em cada etapa são iguais, independentemente de as distâncias serem diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-05-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Conversão entre km/h e m/s em deslocamento simultâneo",
+  "dificuldade": 5,
+  "raciocinio": "Converta 108 km/h para m/s dividindo por 3,6 e multiplique a diferença de velocidades pelos 12 segundos.",
+  "enunciado": "Em uma rodovia de pista dupla, um automóvel trafega a 108 km/h constantes e uma motocicleta desloca-se no mesmo sentido a 25 m/s constantes. Se ambos mantiverem essas velocidades durante 12 segundos, a distância percorrida pelo automóvel nesse intervalo superará em 60 metros a distância percorrida pela motocicleta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para passar 108 km/h para m/s, divide-se por 3,6, obtendo 30 m/s para o automóvel. Em 12 segundos, o automóvel percorre 30 vezes 12 = 360 metros, enquanto a motocicleta percorre 25 vezes 12 = 300 metros. A diferença entre as distâncias percorridas é exatamente 360 menos 300, ou seja, 60 metros.",
+  "pegadinha": "Multiplicar por 3,6 em vez de dividir, ou subtrair 25 de 108 sem igualar as unidades, gera valores incoerentes.",
+  "conhecimento": "Para converter km/h em m/s divide-se por 3,6; com ambas as velocidades na mesma unidade, a diferença de distância é a velocidade relativa vezes o tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-06-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Vazões opostas com reservatório parcialmente cheio",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia as vazões por hora para achar a taxa líquida de enchimento e aplique-a somente aos 2/3 que ainda faltam encher.",
+  "enunciado": "Um reservatório possui uma bomba capaz de enchê-lo completamente, partindo do vazio, em 6 horas, e um ralo capaz de esvaziá-lo por completo, quando cheio, em 10 horas. Se o reservatório já estiver com 1/3 de sua capacidade preenchida e ambos forem acionados simultaneamente, o tempo necessário para que o reservatório fique totalmente cheio será superior a 12 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A bomba enche 1/6 do reservatório por hora e o ralo esvazia 1/10 por hora, gerando um ganho líquido de 1/6 menos 1/10 = 1/15 da capacidade a cada hora. Para encher do vazio, seriam necessárias 15 horas, mas já existe 1/3 cheio, faltando preencher apenas 2/3. Dividindo 2/3 por 1/15, o enchimento se completa em exatamente 10 horas, tempo inferior a 12 horas.",
+  "pegadinha": "Achar 15 horas para o tanque inteiro e esquecer de descontar o 1/3 que já estava cheio faz o candidato marcar o item como certo.",
+  "conhecimento": "Com vazões opostas, a taxa líquida é a diferença entre a vazão de entrada e a de saída, aplicada apenas à fração de volume que falta preencher.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-06-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razões especiais",
+  "subassunto": "Combinação de múltiplas vazões de entrada e saída",
+  "dificuldade": 5,
+  "raciocinio": "Some as vazões das duas bombas (1/3 + 1/6) e subtraia a vazão da válvula de escape (1/4) para obter a fração cheia por hora.",
+  "enunciado": "Um tanque de água conta com duas bombas de abastecimento — que, operando isoladamente, enchem o tanque vazio em 3 horas e em 6 horas, respectivamente — e uma válvula de escape que esvazia o tanque cheio em 4 horas. Com o tanque vazio e os três dispositivos funcionando simultaneamente, o reservatório ficará completamente cheio em exatamente 4 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em cada hora, a primeira bomba contribui com 1/3 do tanque, a segunda com 1/6 e a válvula retira 1/4. Reduzindo ao denominador comum 12, o saldo horário é 4/12 + 2/12 menos 3/12, que resulta em 3/12, ou 1/4 do tanque por hora. Como enche 1/4 a cada hora, o tanque vazio fica totalmente cheio em exatas 4 horas.",
+  "pegadinha": "Desconfiar do resultado de 4 horas por ser igual ao tempo da válvula de escape, ou tentar operar diretamente com os tempos 3, 6 e 4 em vez de suas vazões inversas.",
+  "conhecimento": "Em problemas de torneiras e ralos simultâneos, somam-se as vazões de entrada (1/t) e subtraem-se as de saída, invertendo o resultado final para achar o tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-07-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Diferença entre partes inversamente proporcionais",
+  "dificuldade": 5,
+  "raciocinio": "Inverta os números 2, 3 e 4, leve ao MMC (12) para obter pesos 6, 4 e 3, e calcule a diferença entre a maior e a menor parte.",
+  "enunciado": "Uma bonificação de R$ 13.000,00 foi rateada entre três equipes em partes inversamente proporcionais ao número de ocorrências com atraso registradas no mês, que foram 2, 3 e 4, respectivamente. Nessa divisão, a diferença entre o maior e o menor valor recebido corresponde a R$ 3.000,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Dividir de modo inversamente proporcional a 2, 3 e 4 equivale a dividir diretamente por 1/2, 1/3 e 1/4, que na base 12 correspondem aos pesos 6, 4 e 3. A soma dos pesos é 13, logo cada unidade de peso vale R$ 13.000,00 divididos por 13, isto é, R$ 1.000,00. Assim, as equipes recebem R$ 6.000,00, R$ 4.000,00 e R$ 3.000,00, sendo a diferença entre a maior e a menor parte exatamente R$ 3.000,00.",
+  "pegadinha": "Fazer a divisão diretamente proporcional a 2, 3 e 4 gera partes quebradas e leva a crer que o valor exato de R$ 3.000,00 estaria incorreto.",
+  "conhecimento": "Na divisão inversamente proporcional a a, b e c, multiplica-se 1/a, 1/b e 1/c pelo MMC dos denominadores para obter pesos inteiros proporcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-05-07-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Divisão composta direta e inversamente proporcional",
+  "dificuldade": 5,
+  "raciocinio": "Monte o peso de cada equipe dividindo o critério direto (abordagens) pelo critério inverso (erros) antes de repartir os R$ 17.000,00.",
+  "enunciado": "Um recurso de R$ 17.000,00 será distribuído entre as equipes A, B e C em partes diretamente proporcionais ao número de abordagens concluídas (60, 45 e 50, respectivamente) e inversamente proporcionais ao número de erros registrados (3, 5 e 10, respectivamente). Nesse rateio, a equipe C receberá mais de R$ 3.000,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Combinando a proporcionalidade direta e inversa, o peso de cada equipe é a razão entre abordagens e erros: 60/3 = 20 para A, 45/5 = 9 para B e 50/10 = 5 para C. A soma dos pesos é 20 + 9 + 5 = 34, de modo que cada unidade de peso vale R$ 17.000,00 divididos por 34, isto é, R$ 500,00. Logo, a equipe C recebe 5 vezes R$ 500,00 = R$ 2.500,00, valor inferior a R$ 3.000,00.",
+  "pegadinha": "Considerar apenas o número de abordagens ou multiplicar os dois critérios em vez de dividir o direto pelo inverso infla a parcela da equipe C para além de R$ 3.000,00.",
+  "conhecimento": "Na divisão simultaneamente direta a x e inversa a y, o peso proporcional de cada participante é obtido pela razão x/y.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-028-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Frações e porcentagens sucessivas sobre o restante",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique o que permaneceu com a equipe em cada ponto (4/5, 5/8 e 3/4) e iguale aos 90 cones que voltaram à base.",
+  "enunciado": "Uma equipe de apoio saiu da base levando certa quantidade de cones de sinalização. No primeiro posto, deixou 1/5 do total; no segundo, 3/8 do que havia restado; e, no terceiro, 25% do que ainda carregava. Sabendo que a equipe retornou à base com exatamente 90 cones, é correto afirmar que ela saiu da base com mais de 250 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após deixar 1/5 no primeiro posto, restaram 4/5 do total; após deixar 3/8 do restante, sobraram 5/8 de 4/5, isto é, 1/2 do total. No terceiro posto, deixou 25% (1/4) desse restante, permanecendo com 3/4 de 1/2, que equivale a 3/8 da carga inicial. Como 3/8 correspondem a 90 cones, o total inicial era 90 vezes 8 dividido por 3 = 240 cones, menos de 250.",
+  "pegadinha": "Usar 25% como a fração que ficou com a equipe ou somar 1/5 + 3/8 + 1/4 diretamente gera totais muito acima de 250 cones.",
+  "conhecimento": "Quando o problema informa o que foi retirado em cada etapa sucessiva, trabalhe com o complemento (o que sobra) e multiplique as frações etapa a etapa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q33-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Razão entre subgrupo e total com determinada característica",
+  "dificuldade": 5,
+  "raciocinio": "Escolha números proporcionais a 4 e 5 que deixem as frações inteiras (como 8 e 10) e divida os efetivos habilitados pelo total de habilitados.",
+  "enunciado": "Em uma unidade administrativa, a razão entre o número de servidores efetivos e o número de servidores terceirizados é de 4 para 5. Sabe-se que 3/8 dos efetivos e 2/5 dos terceirizados possuem habilitação para condução de veículos de emergência. Nessa unidade, entre todos os servidores habilitados para esse tipo de condução, a razão entre os efetivos e o total de habilitados é igual a 3/7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Atribuindo valores proporcionais que facilitam o cálculo, podemos considerar 8 efetivos e 10 terceirizados, preservando a razão 4 para 5. Nesse grupo, há 3/8 de 8 = 3 efetivos habilitados e 2/5 de 10 = 4 terceirizados habilitados, somando 7 servidores habilitados. Portanto, a razão entre os efetivos habilitados e o total de habilitados é exatamente 3/7.",
+  "pegadinha": "Comparar efetivos habilitados apenas com terceirizados habilitados resulta em 3/4 e leva a rejeitar o gabarito correto.",
+  "conhecimento": "Em razões com frações aplicadas a grupos proporcionais, atribuir múltiplos convenientes dos denominadores elimina incógnitas sem alterar as razões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q33-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Troca do universo de referência na razão de subgrupos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique com atenção qual é o denominador pedido: o enunciado compara os veteranos com curso ao total do efetivo, não ao total com curso.",
+  "enunciado": "Em um efetivo de fiscalização, a razão entre agentes veteranos e agentes recém-empossados é de 2 para 3. Sabe-se que 1/2 dos veteranos e 1/3 dos recém-empossados concluíram curso de direção defensiva neste ano. Nessas condições, a razão entre o número de veteranos que concluíram o curso e o número total de agentes do efetivo é igual a 1/2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Supondo 20 veteranos e 30 recém-empossados (razão 2 para 3), o efetivo total tem 50 agentes. Concluíram o curso 1/2 de 20 = 10 veteranos e 1/3 de 30 = 10 recém-empossados, somando 20 agentes capacitados. Assim, a razão entre os veteranos com curso e o total do efetivo é 10/50 = 1/5, enquanto 1/2 representa apenas a razão sobre os 20 que fizeram o curso.",
+  "pegadinha": "Trocar o denominador “total de agentes do efetivo” pelo “total de agentes que concluíram o curso” produz exatamente 1/2 e induz ao erro.",
+  "conhecimento": "Antes de montar a razão final, confira rigorosamente qual conjunto foi definido no enunciado como termo de comparação (denominador).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-01-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Escala linear combinada com tempo em horas decimais",
+  "dificuldade": 5,
+  "raciocinio": "Converta os 23,4 cm pela escala (1 cm = 5 km), ache o tempo em horas decimais e multiplique a parte decimal por 60 minutos.",
+  "enunciado": "Em um mapa rodoviário construído na escala 1:500.000, o trajeto entre dois postos de fiscalização mede 23,4 cm. Caso uma viatura percorra integralmente esse trajeto à velocidade média constante de 90 km/h, o tempo total de viagem será superior a 1 hora e 25 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na escala 1:500.000, cada 1 cm no mapa equivale a 500.000 cm reais, ou seja, 5 km. Assim, 23,4 cm correspondem a 23,4 vezes 5 = 117 km de percurso real. Dividindo 117 km por 90 km/h, obtém-se 1,3 hora; como 0,3 hora equivale a 0,3 vezes 60 = 18 minutos, o tempo total é de 1 hora e 18 minutos, inferior a 1 hora e 25 minutos.",
+  "pegadinha": "Interpretar 1,3 hora como “1 hora e 30 minutos” faz o candidato julgar o tempo superior a 1 hora e 25 minutos.",
+  "conhecimento": "O sistema de tempo é sexagesimal: para transformar décimos de hora em minutos, multiplica-se a parte decimal por 60.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-05-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Regra de sociedade composta (capital e tempo)",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique o capital pelo tempo de cada sócio para achar os pesos proporcionais antes de comparar Ana e Bruno.",
+  "enunciado": "Ana, Bruno e Carla constituíram uma sociedade comercial aplicando, respectivamente, R$ 24.000,00 por 15 meses, R$ 40.000,00 por 8 meses e R$ 30.000,00 por 10 meses. Ao apurar um lucro líquido de R$ 49.000,00 a ser dividido proporcionalmente ao capital e ao tempo de aplicação de cada um, Ana receberá R$ 2.000,00 a mais do que Bruno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Multiplicando capital (em milhares) por tempo, obtêm-se os pesos 24 vezes 15 = 360 para Ana, 40 vezes 8 = 320 para Bruno e 30 vezes 10 = 300 para Carla. A soma dos pesos é 980, e cada unidade de peso corresponde a R$ 49.000,00 divididos por 980, ou R$ 50,00. Logo, Ana recebe R$ 18.000,00 e Bruno recebe R$ 16.000,00, diferença exata de R$ 2.000,00 a favor de Ana.",
+  "pegadinha": "Olhar apenas para o valor investido e achar improvável que Ana (R$ 24.000,00) receba mais do que Bruno (R$ 40.000,00).",
+  "conhecimento": "Na regra de sociedade composta, a participação no lucro é proporcional ao produto capital × tempo, podendo o prazo maior compensar um aporte menor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-05-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Regra de sociedade com aporte adicional no decorrer do prazo",
+  "dificuldade": 5,
+  "raciocinio": "Some os produtos capital × tempo de cada parcela de Pedro: os R$ 30.000,00 ficam os 12 meses inteiros e os R$ 20.000,00 ficam 8 meses.",
+  "enunciado": "Pedro e João abriram um empreendimento que durou 12 meses: João manteve R$ 50.000,00 aplicados durante todo o período, enquanto Pedro iniciou com R$ 30.000,00 e, ao completar 4 meses, acrescentou mais R$ 20.000,00 ao seu capital, permanecendo assim até o encerramento. Se o lucro de R$ 56.000,00 for rateado proporcionalmente ao capital e ao tempo de aplicação de cada quantia, caberá a Pedro quantia inferior a R$ 25.000,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em milhares de reais-mês, João acumula peso 50 vezes 12 = 600. Pedro mantém R$ 30.000,00 nos primeiros 4 meses e R$ 50.000,00 nos 8 meses seguintes, somando 30 vezes 4 + 50 vezes 8 = 520. O total de pesos é 1.120, valendo R$ 50,00 cada unidade (56.000 ÷ 1.120); assim, Pedro recebe 520 vezes 50 = R$ 26.000,00, quantia superior a R$ 25.000,00.",
+  "pegadinha": "Multiplicar o novo aporte por 4 meses em vez dos 8 meses restantes, ou esquecer que os R$ 30.000,00 iniciais continuaram aplicados, reduz falsamente a parte de Pedro para menos de R$ 25.000,00.",
+  "conhecimento": "Quando há aporte adicional no meio da sociedade, calcula-se o peso somando cada faixa de capital pelo tempo em que ela efetivamente permaneceu aplicada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-06-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Propriedades das proporções com combinação linear de três termos",
+  "dificuldade": 5,
+  "raciocinio": "Escreva x = 5k, y = 7k e z = 11k, substitua na relação 2x + y − z = 42 para achar k e calcule a soma 23k.",
+  "enunciado": "Três quantidades inteiras positivas, x, y e z, são diretamente proporcionais a 5, 7 e 11, respectivamente. Sabendo-se que a soma do dobro de x com y supera z em 42 unidades, a soma x + y + z é superior a 160.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Representando as grandezas como x = 5k, y = 7k e z = 11k, a condição do enunciado fica 2(5k) + 7k menos 11k = 42, o que simplifica para 6k = 42 e fornece k = 7. A soma das três quantidades é (5 + 7 + 11)k = 23k. Substituindo k = 7, obtém-se 23 vezes 7 = 161, valor superior a 160.",
+  "pegadinha": "O patamar muito apertado (161 contra 160) penaliza qualquer erro de sinal ao montar 2x + y − z ou arredondamentos apressados.",
+  "conhecimento": "Em proporções múltiplas, toda combinação linear dos termos preserva a mesma constante de proporcionalidade k.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-07-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Comparação de preço unitário e economia acumulada",
+  "dificuldade": 5,
+  "raciocinio": "Calcule o preço por litro de cada frasco e multiplique a diferença pelos 6 litros da compra.",
+  "enunciado": "Um almoxarifado precisa adquirir exatamente 6 litros de um produto de limpeza vendido em dois tamanhos de frasco: o de 400 mL custa R$ 15,60 e o de 750 mL custa R$ 27,75. Caso opte exclusivamente pelos frascos de 750 mL em vez dos de 400 mL, o almoxarifado economizará mais de R$ 15,00 na compra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O litro no frasco de 400 mL (0,4 L) custa R$ 15,60 divididos por 0,4 = R$ 39,00, enquanto no de 750 mL (0,75 L) custa R$ 27,75 divididos por 0,75 = R$ 37,00. A economia é de R$ 2,00 por litro, o que totaliza R$ 12,00 em 6 litros (R$ 222,00 contra R$ 234,00). Portanto, a economia não ultrapassa R$ 15,00.",
+  "pegadinha": "Estimar a vantagem da embalagem maior sem calcular o preço exato por litro leva a superestimar a economia acima de R$ 15,00.",
+  "conhecimento": "Para comparar embalagens de volumes diferentes, converta ambos os preços para a mesma unidade (1 litro) antes de calcular a economia total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-07-2",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão, proporção e frações",
+  "subassunto": "Preço por quilograma em embalagem maior mais cara",
+  "dificuldade": 5,
+  "raciocinio": "Não presuma que o pacote maior é mais vantajoso; leve ambos os preços para 1 kg e compare o gasto para 3 kg.",
+  "enunciado": "Um mesmo tipo de café é vendido em pacotes de 250 g por R$ 11,50 e em pacotes de 600 g por R$ 28,20. Nessas condições, o pacote de 250 g apresenta menor preço por quilograma, permitindo uma economia de R$ 3,00 na compra de 3 kg do produto em comparação com a compra em pacotes de 600 g.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No pacote de 250 g (0,25 kg), o quilograma custa R$ 11,50 vezes 4 = R$ 46,00; no pacote de 600 g (0,6 kg), o quilograma custa R$ 28,20 divididos por 0,6 = R$ 47,00. Assim, o pacote menor é R$ 1,00 mais barato por quilograma. Na compra de 3 kg (12 pacotes de 250 g por R$ 138,00 contra 5 pacotes de 600 g por R$ 141,00), a economia é de exatamente R$ 3,00.",
+  "pegadinha": "Confiar no senso comum de que embalagens maiores sempre têm menor preço por quilo faz descartar o item sem fazer a conta.",
+  "conhecimento": "A vantagem econômica de uma embalagem só se confirma calculando a razão preço ÷ quantidade na mesma unidade de medida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q15-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Frações",
+  "subassunto": "Acúmulo fracionário mensal e conversão de anos decimais",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique 5,2 por 15 para achar o total de meses e converta corretamente 6,5 anos em anos e meses.",
+  "enunciado": "Em um plano de poupança pessoal sem rendimentos, Lucas reservou a cada mês exatamente 1/15 de seu salário mensal fixo. Ao encerrar o plano, o saldo acumulado equivalia a 5,2 salários mensais. Nessa situação, Lucas contribuiu para esse plano por exatamente 6 anos e 5 meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como cada mês acumula 1/15 de salário, 1 salário completo exige 15 meses de contribuição. Para acumular 5,2 salários, foram necessários 5,2 vezes 15 = 78 meses. Dividindo 78 por 12 meses por ano, obtêm-se 6,5 anos, que correspondem a 6 anos e 6 meses (72 + 6 meses), e não a 6 anos e 5 meses.",
+  "pegadinha": "Dividir 78 por 12, achar 6,5 anos e ler o dígito “,5” como se fossem 5 meses em vez de meio ano (6 meses).",
+  "conhecimento": "Para passar a parte decimal de anos para meses, multiplica-se a fração decimal por 12; meio ano (0,5) equivale a 6 meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q13-1",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Frações",
+  "subassunto": "Parte que deixou de acontecer em duas intervenções sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Atenção à troca de referencial: na primeira etapa 3/10 permaneceram, e na segunda houve redução de 1/3 sobre esses restantes.",
+  "enunciado": "Em um trecho crítico de rodovia federal, registravam-se 150 sinistros de trânsito por ano. Após o reforço na sinalização, apenas 3/10 dos sinistros continuaram ocorrendo; em seguida, com a implantação de iluminação noturna, os sinistros restantes sofreram nova redução de 1/3. Nessas condições, em relação ao cenário inicial, o número de sinistros anuais que deixaram de acontecer após as duas intervenções foi igual a 120.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Após a primeira intervenção, continuaram ocorrendo 3/10 de 150, ou seja, 45 sinistros por ano (já deixando de acontecer 105). Na segunda intervenção, esses 45 sinistros caíram em 1/3, reduzindo-se em mais 15 casos e passando para 30 sinistros anuais. Comparando os 30 atuais com os 150 iniciais, deixaram de acontecer exatamente 120 sinistros por ano.",
+  "pegadinha": "Confundir “3/10 continuaram ocorrendo” com “redução de 3/10”, ou somar 3/10 + 1/3 diretamente, gera 80 ou 95 casos evitados em vez de 120.",
+  "conhecimento": "Em reduções sucessivas, distinga com precisão quando o enunciado informa a fração que permanece daquela que foi eliminada.",
+  "origem": "inedita"
  }
 ];

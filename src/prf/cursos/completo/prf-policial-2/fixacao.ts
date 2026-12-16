@@ -863,5 +863,41 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-pt-16-10",
   "fx-pt-16-11",
   "fx-pt-16-12"
+ ],
+ "rlm-01": [
+  "pol-rlm-05-01",
+  "pol-rlm-08-01",
+  "pol-canaa25-q15",
+  "pol-marica23-q13",
+  "cmp-adm-prf-rlm-cnu25-q32",
+  "fx-rlm-01-01",
+  "fx-rlm-01-02",
+  "fx-rlm-01-03",
+  "fx-rlm-01-04",
+  "fx-rlm-01-05",
+  "fx-rlm-01-06",
+  "fx-rlm-01-07",
+  "fx-rlm-01-08",
+  "fx-rlm-01-09",
+  "fx-rlm-01-10",
+  "fx-rlm-01-11",
+  "fx-rlm-01-12"
+ ],
+ "rlm-02": [
+  "pol-rlm-05-01",
+  "pol-canaa25-q14",
+  "pol-rlm-08-01",
+  "fx-rlm-02-01",
+  "fx-rlm-02-02",
+  "fx-rlm-02-03",
+  "fx-rlm-02-04",
+  "fx-rlm-02-05",
+  "fx-rlm-02-06",
+  "fx-rlm-02-07",
+  "fx-rlm-02-08",
+  "fx-rlm-02-09",
+  "fx-rlm-02-10",
+  "fx-rlm-02-11",
+  "fx-rlm-02-12"
  ]
 };

@@ -5762,5 +5762,485 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Achar que o correio eletrônico sem certificação digital oficial é sempre nulo de imediato, ignorando a aceitação condicionada à ausência de questionamento.",
   "conhecimento": "E-mail sem certificação oficial pode ser aceito pelo destinatário, mas questionamentos obrigam repetir o ato por via certificada ou física assinada.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Simplificação e equivalência de frações",
+  "subassunto": "Adição de constante ao numerador e ao denominador",
+  "dificuldade": 5,
+  "raciocinio": "Só multiplicar ou dividir numerador e denominador pelo mesmo número não nulo mantém a fração equivalente; somar o mesmo valor altera a proporção.",
+  "enunciado": "Em um levantamento de tráfego, 36 dos 84 veículos abordados apresentaram irregularidade documental. Simplificando essa fração até a forma irredutível, obtém-se 3/7, e, ao somar 12 unidades tanto ao numerador quanto ao denominador da fração original, obtém-se uma nova fração equivalente à primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dividindo 36 e 84 por 12, chega-se de fato à fração irredutível 3/7. Porém, somar o mesmo número em cima e embaixo não preserva a equivalência quando numerador e denominador são diferentes: (36 + 12)/(84 + 12) resulta em 48/96, que equivale a 1/2. Como 3/7 é menor que a metade (seria 3,5/7), a nova fração não é equivalente à original.",
+  "pegadinha": "Mistura uma simplificação verdadeira na primeira parte com a falsa ideia de que somar o mesmo valor ao numerador e ao denominador gera fração equivalente.",
+  "conhecimento": "Frações equivalentes só são obtidas multiplicando ou dividindo o numerador e o denominador por um mesmo número diferente de zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Frações decimais e números decimais",
+  "subassunto": "Conversão de decimal em fração e divisão de frações",
+  "dificuldade": 5,
+  "raciocinio": "Converter 0,375 em 375/1.000, multiplicar pelo inverso de 15/1.000 e simplificar 375 ÷ 15.",
+  "enunciado": "Ao dividir o número decimal 0,375 pela fração decimal 15/1.000, o quociente obtido é exatamente um número inteiro igual a 25.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como 0,375 tem três casas depois da vírgula, ele equivale à fração decimal 375/1.000. Para dividir 375/1.000 por 15/1.000, multiplica-se a primeira fração pelo inverso da segunda: (375/1.000) × (1.000/15). Os fatores 1.000 se cancelam e resta a divisão exata 375 ÷ 15, que resulta exatamente em 25.",
+  "pegadinha": "Quem erra a quantidade de zeros na conversão de 0,375 costuma encontrar 2,5 ou 250 em vez de 25.",
+  "conhecimento": "Um número decimal exato vira fração decimal colocando no denominador o algarismo 1 seguido de tantos zeros quantas forem as casas decimais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Comparação de frações",
+  "subassunto": "Redução ao mesmo denominador entre frações próximas",
+  "dificuldade": 5,
+  "raciocinio": "Reduzir 7/12, 11/18 e 5/8 ao denominador comum 72 para comparar os numeradores sem depender de estimativa visual.",
+  "enunciado": "Em uma operação simultânea, três postos rodoviários cumpriram, respectivamente, as frações 7/12, 11/18 e 5/8 de suas metas diárias de abordagem. Ordenando essas frações da menor para a maior, obtém-se 7/12 < 5/8 < 11/18, de modo que o segundo posto alcançou a maior parcela cumprida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para comparar frações com numeradores e denominadores diferentes, reduz-se todas ao mesmo denominador pelo MMC de 12, 18 e 8, que é 72. Assim, 7/12 = 42/72, 11/18 = 44/72 e 5/8 = 45/72. A ordem crescente correta é 7/12 < 11/18 < 5/8, portanto o terceiro posto (5/8) alcançou a maior parcela, e não o segundo.",
+  "pegadinha": "A diferença entre 11/18 e 5/8 é de apenas 1/72, levando quem compara apenas pelo tamanho dos números a achar que 11/18 supera 5/8.",
+  "conhecimento": "Frações com numeradores e denominadores distintos devem ser transformadas em frações equivalentes de mesmo denominador antes da comparação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Adição e subtração de frações",
+  "subassunto": "Denominadores distintos com parênteses e sinal negativo",
+  "dificuldade": 5,
+  "raciocinio": "Resolver primeiro 7/8 − 11/12 = −1/24, aplicar a troca de sinal do menos antes dos parênteses e simplificar 15/24.",
+  "enunciado": "O valor numérico da expressão 5/6 − (7/8 − 11/12) − 1/4, escrito na forma de fração irredutível, é igual a 5/8, cujo equivalente decimal corresponde a 0,625.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Usando o denominador comum 24, a subtração dentro dos parênteses fica 21/24 − 22/24 = −1/24. Como há um sinal de menos antes dos parênteses, subtrair −1/24 equivale a somar 1/24, resultando em 20/24 + 1/24 − 6/24 = 15/24. Dividindo numerador e denominador por 3, obtém-se a fração irredutível 5/8, que corresponde ao decimal 0,625.",
+  "pegadinha": "Esquecer de inverter o sinal ao eliminar os parênteses com resultado negativo transforma +1/24 em −1/24 e leva a 13/24.",
+  "conhecimento": "Na adição e subtração de frações de denominadores distintos, igualam-se os denominadores pelo MMC e respeita-se rigorosamente o jogo de sinais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Complementação e multiplicação de frações",
+  "subassunto": "Fração do restante versus fração do total",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 3/5 do que sobrou (5/7), achar que restam 2/7 do total para os 84 autos e não somar 2/7 + 3/5 diretamente.",
+  "enunciado": "Durante um mutirão de conferência de autos, uma equipe analisou 2/7 do lote pela manhã, 3/5 do restante à tarde e concluiu os últimos 84 autos no turno da noite. Nessas condições, o lote completo era composto por exatamente 735 autos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após conferir 2/7 do lote pela manhã, restaram 5/7. À tarde, a equipe analisou 3/5 desse restante, ou seja, (3/5) × (5/7) = 3/7 do total, deixando para a noite os 2/7 finais (5/7 − 3/7). Se 2/7 correspondem a 84 autos, cada 1/7 vale 42 autos e o lote inteiro tinha 7 × 42 = 294 autos, e não 735.",
+  "pegadinha": "O valor 735 aparece exatamente quando se soma 2/7 + 3/5 = 31/35 como se ambas fossem frações do total, ignorando a expressão “do restante”.",
+  "conhecimento": "Uma fração aplicada sobre o restante é calculada multiplicando-se a nova fração pelo complemento que sobrou da etapa anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão de frações",
+  "subassunto": "Ordem dos parênteses em divisões sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Resolver cada divisão respeitando os parênteses (a divisão não é associativa) e subtrair os dois resultados.",
+  "enunciado": "A diferença entre os resultados das expressões (3/4 ÷ 9/10) ÷ 5/6 e 3/4 ÷ (9/10 ÷ 5/6), nessa ordem, é igual à fração irredutível 11/36.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira expressão, faz-se primeiro (3/4) × (10/9) = 30/36 = 5/6, e em seguida (5/6) ÷ (5/6) = 1. Na segunda, os parênteses dão (9/10) × (6/5) = 54/50 = 27/25, e então (3/4) × (25/27) = 75/108 = 25/36. A diferença 1 − 25/36 equivale a 36/36 − 25/36 = 11/36, que já está na forma irredutível.",
+  "pegadinha": "Assumir que a divisão de frações pode ser agrupada em qualquer ordem leva erroneamente à diferença igual a zero.",
+  "conhecimento": "Dividir frações consiste em multiplicar a primeira pelo inverso da segunda, e a posição dos parênteses altera o resultado porque a divisão não é associativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-07",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação de frações",
+  "subassunto": "Expoente negativo na base negativa e apenas no denominador",
+  "dificuldade": 5,
+  "raciocinio": "O expoente negativo inverte a fração sem trocar o sinal da base, e 2⁻² no denominador sobe multiplicando como 2².",
+  "enunciado": "O produto de (−2/3)⁻³ pela fração de numerador 3 e denominador 2⁻² resulta no número racional positivo 81/2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na potência (−2/3)⁻³, o expoente negativo inverte a fração mantendo o sinal da base, ficando (−3/2)³ = −27/8, pois base negativa elevada a expoente ímpar continua negativa. Já na fração 3/2⁻², o expoente negativo está só no denominador, que sobe multiplicando como 2² = 4, gerando 3 × 4 = 12. Multiplicando (−27/8) por 12, obtém-se −324/8 = −81/2, valor negativo.",
+  "pegadinha": "Induz o candidato a achar que o sinal negativo do expoente cancela o sinal negativo da base da fração.",
+  "conhecimento": "Expoente negativo inverte a posição da base (fração ou termo) para tornar o expoente positivo, mas nunca altera o sinal da base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-08",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Radiciação de frações",
+  "subassunto": "Raiz de decimal, raiz cúbica de fração e potência negativa",
+  "dificuldade": 5,
+  "raciocinio": "Transformar 0,0064 em 64/10.000 para extrair a raiz, resolver a multiplicação antes da soma e igualar denominadores.",
+  "enunciado": "O resultado da expressão √0,0064 + ∛(27/125) × (5/2)⁻², simplificado na forma de fração irredutível, é igual a 22/125.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Convertendo 0,0064 em 64/10.000, sua raiz quadrada é 8/100, que simplifica para 2/25. A raiz cúbica de 27/125 é ∛27/∛125 = 3/5, e (5/2)⁻² equivale a (2/5)² = 4/25. Fazendo a multiplicação antes da soma, (3/5) × (4/25) = 12/125; somando com 2/25 (= 10/125), obtém-se a fração irredutível 22/125.",
+  "pegadinha": "Quem calcula √0,0064 como 0,008 ou soma antes de multiplicar erra o denominador e o numerador finais.",
+  "conhecimento": "A raiz de uma fração é obtida aplicando-se o radical ao numerador e ao denominador separadamente, podendo-se converter decimais exatos em frações decimais antes da extração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-09",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Mínimo múltiplo comum (MMC)",
+  "subassunto": "Ciclos periódicos simultâneos e contagem de reencontros",
+  "dificuldade": 5,
+  "raciocinio": "Calcular MMC(45, 60, 72) = 360 min = 6 h e somar 3 ciclos (18 h) após a partida às 7 h de segunda-feira.",
+  "enunciado": "Três viaturas partem simultaneamente de um posto rodoviário às 7 h de uma segunda-feira e retornam ao mesmo posto periodicamente: a primeira a cada 45 minutos, a segunda a cada 60 minutos e a terceira a cada 72 minutos. Mantidos esses intervalos, o terceiro reencontro simultâneo das três viaturas no posto após a partida ocorrerá à 1 h da madrugada de terça-feira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ciclo de reencontro das três viaturas é dado pelo MMC de 45, 60 e 72: fatorando, tem-se 45 = 3² × 5, 60 = 2² × 3 × 5 e 72 = 2³ × 3², logo MMC = 2³ × 3² × 5 = 360 minutos, ou 6 horas. Partindo às 7 h de segunda-feira, os reencontros após a saída ocorrem às 13 h (1º), às 19 h (2º) e 6 horas depois, à 1 h da madrugada de terça-feira (3º). Assim, o horário indicado coincide com o terceiro reencontro.",
+  "pegadinha": "Contar a própria partida como primeiro encontro leva erroneamente às 19 h de segunda-feira.",
+  "conhecimento": "Problemas de encontros futuros em ciclos periódicos são resolvidos pelo MMC dos intervalos, lembrando que múltiplos comuns sucessivos repetem esse ciclo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-10",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Propriedade entre MMC e MDC",
+  "subassunto": "Limitação da igualdade MMC × MDC = produto a dois números",
+  "dificuldade": 5,
+  "raciocinio": "Testar a fórmula com três números simples que compartilham fatores em pares, como 4, 6 e 8.",
+  "enunciado": "A propriedade segundo a qual o produto do mínimo múltiplo comum pelo máximo divisor comum de dois números naturais positivos é igual ao produto desses números estende-se, de forma idêntica, a quaisquer três números naturais positivos, de modo que MMC(a, b, c) × MDC(a, b, c) = a × b × c.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A igualdade MMC(a, b) × MDC(a, b) = a × b é sempre verdadeira para dois números naturais positivos, mas falha em geral para três ou mais números. Tomando o contraexemplo 4, 6 e 8, tem-se MMC(4, 6, 8) = 24 e MDC(4, 6, 8) = 2, cujo produto é 48, enquanto 4 × 6 × 8 resulta em 192. A regra só coincidiria com três números se eles não tivessem nenhum fator primo comum dois a dois.",
+  "pegadinha": "Generaliza indevidamente uma propriedade famosa de dois números para três números usando o termo absoluto “quaisquer”.",
+  "conhecimento": "A relação MMC(a, b) × MDC(a, b) = a × b vale para dois números naturais positivos, não podendo ser estendida indistintamente a três ou mais valores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-11",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Relação entre MMC e MDC",
+  "subassunto": "Determinação de dois números a partir de MMC, MDC e restrição",
+  "dificuldade": 5,
+  "raciocinio": "Escrever a = 12x e b = 12y com MDC(x, y) = 1, achar xy = 180 ÷ 12 = 15 e descartar o par (12, 180) pela restrição > 20.",
+  "enunciado": "Se dois números naturais positivos, ambos maiores que 20, têm máximo divisor comum igual a 12 e mínimo múltiplo comum igual a 180, então a soma desses dois números é necessariamente igual a 96.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como o MDC é 12, os dois números são múltiplos de 12 e podem ser escritos como 12x e 12y, onde x e y não têm divisores comuns além de 1. Pela propriedade MMC × MDC = produto, obtém-se 12x × 12y = 180 × 12, simplificando para x × y = 15. Os pares de divisores de 15 são (1, 15), que gera 12 e 180 (descartado porque 12 não supera 20), e (3, 5), que gera 36 e 60, cuja soma é exatamente 96.",
+  "pegadinha": "Quem acha apenas o par óbvio (12, 180) esquece que existem outros pares com o mesmo MMC e MDC e não testa a decomposição de 15 em 3 × 5.",
+  "conhecimento": "Dois números naturais com dado MDC podem ser expressos como múltiplos desse MDC por fatores primos entre si, cujo produto equivale a MMC ÷ MDC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-12",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Máximo divisor comum (MDC)",
+  "subassunto": "Diferença entre itens por caixa e total de caixas sem mistura",
+  "dificuldade": 5,
+  "raciocinio": "Calcular MDC(108, 144, 180) = 36 (itens por caixa) e dividir cada estoque por 36 para achar o total de caixas.",
+  "enunciado": "Um almoxarifado dispõe de 108 cones, 144 bastões luminosos e 180 coletes refletivos, que serão acondicionados em caixas contendo a mesma quantidade de itens, sem misturar tipos diferentes na mesma caixa e sem sobras. Para empregar o menor número possível de caixas, serão necessárias exatamente 36 caixas ao todo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para usar a menor quantidade de caixas sem misturar os tipos de material, cada caixa deve comportar o maior número possível de itens, que é o MDC de 108, 144 e 180. Fatorando simultaneamente, obtém-se MDC = 2² × 3² = 36, mas esse valor representa a quantidade de itens em cada caixa, e não o total de caixas. Dividindo cada estoque por 36, resultam 3 caixas de cones, 4 de bastões e 5 de coletes, somando 12 caixas ao todo.",
+  "pegadinha": "Troca o significado do resultado do MDC (36 itens por caixa) pela quantidade final de caixas (12), erro típico de quem para a conta no MDC.",
+  "conhecimento": "Em divisões de estoques sem mistura de tipos, o MDC indica a capacidade máxima de cada pacote, devendo-se somar os quocientes de cada lote para obter o total de pacotes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Inversão das operações e da ordem das etapas",
+  "dificuldade": 5,
+  "raciocinio": "No cálculo regressivo, invertem-se tanto as operações quanto a ordem das etapas, da última para a primeira.",
+  "enunciado": "Para resolver um problema sem valor inicial informado e com valor final conhecido por meio do Princípio da Regressão, basta trocar cada operação aritmética descrita pela sua operação inversa e aplicá-las a partir do valor final, preservando a mesma ordem em que as etapas aparecem no enunciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Aplicar o Princípio da Regressão exige duas inversões simultâneas: trocar cada operação pela sua inversa e percorrer as etapas de trás para frente, da última até a primeira. Se a ordem original for mantida, o resultado costuma sair errado, porque a adição e a multiplicação não se desfazem na mesma sequência em que foram feitas. Por exemplo, multiplicar um número por 2 e somar 4 para obter 10 exige primeiro subtrair 4 e só depois dividir por 2, chegando a 3.",
+  "pegadinha": "Troca a ordem reversa pela ordem direta das etapas, mantendo corretos todos os demais requisitos do método.",
+  "conhecimento": "A reversão desfaz sempre a última operação executada antes das anteriores, combinando operações inversas com ordem inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-02",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Operações inversas fundamentais em cadeia",
+  "dificuldade": 5,
+  "raciocinio": "Parta de 11 e desfaça da última para a primeira operação: some 4, multiplique por 6, subtraia 18 e divida por 3.",
+  "enunciado": "Em um exercício de cálculo mental, um candidato partiu de um número inteiro desconhecido, multiplicou-o por 3, adicionou 18 ao resultado, dividiu o total por 6 e, por fim, subtraiu 4, chegando exatamente ao número 11. Nessa situação, o número inicial escolhido é maior que 23 e menor que 26.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo do valor final 11 e invertendo as operações da última para a primeira, primeiro somamos 4 e obtemos 15. Em seguida, multiplicamos 15 por 6, chegando a 90, e subtraímos 18, obtendo 72. Por último, dividimos 72 por 3 e encontramos o número inicial 24, que realmente está entre 23 e 26.",
+  "pegadinha": "Exige inverter corretamente todas as quatro operações básicas na ordem reversa e conferir o resultado em um intervalo estreito.",
+  "conhecimento": "As operações inversas são adição com subtração e multiplicação com divisão, aplicadas sempre do fim para o começo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Metades sucessivas intercaladas com gastos fixos",
+  "dificuldade": 5,
+  "raciocinio": "Devolva cada gasto fixo antes de dobrar o valor, sempre caminhando da última parada para a primeira.",
+  "enunciado": "Um agente levou certa quantia em dinheiro para uma viagem de serviço. Na primeira parada, gastou metade do que possuía e, em seguida, pagou R$ 35,00 por uma refeição; na segunda parada, gastou metade do que ainda lhe restava e pagou R$ 25,00 de pedágio, encerrando a viagem com exatamente R$ 40,00. Nessas condições, a quantia levada inicialmente pelo agente era inferior a R$ 300,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Começando pelos R$ 40,00 finais, devolvemos primeiro os R$ 25,00 do pedágio e obtemos R$ 65,00. Como esse valor era a metade que sobrou na segunda parada, multiplicamos por 2 e chegamos a R$ 130,00. Devolvendo os R$ 35,00 da refeição, temos R$ 165,00, e multiplicando novamente por 2 encontramos R$ 330,00, valor superior a R$ 300,00.",
+  "pegadinha": "Quem dobra antes de somar o gasto fixo em cada parada encontra R$ 245,00 e julga a afirmação como verdadeira.",
+  "conhecimento": "Em etapas mistas, a última subtração fixa deve ser desfeita antes da multiplicação que recompõe a metade gasta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Frações unitárias do restante com retiradas fixas",
+  "dificuldade": 5,
+  "raciocinio": "Após devolver cada retirada fixa, associe o saldo à fração que sobrou (3/4 e depois 2/3), e não à fração gasta.",
+  "enunciado": "Um posto de fiscalização iniciou o mês com certo estoque de formulários. Na primeira semana, consumiu um terço do estoque inicial e encaminhou mais 12 formulários a uma equipe de apoio; na segunda semana, consumiu um quarto do que havia sobrado e separou outros 9 formulários para arquivo, restando exatamente 36 formulários no estoque. Com base nesses dados, o estoque inicial contava com 108 formulários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo dos 36 formulários finais, somamos os 9 separados para arquivo e obtemos 45, que representam os 3/4 que sobraram após o consumo de 1/4 na segunda semana. Dividindo 45 por 3 e multiplicando por 4, chegamos a 60 formulários antes da segunda semana. Somando os 12 encaminhados à equipe de apoio, temos 72, que equivalem a 2/3 do estoque inicial; dividindo 72 por 2 e multiplicando por 3, obtemos exatamente 108 formulários.",
+  "pegadinha": "Induz a multiplicar o saldo diretamente por 4 e por 3, esquecendo que o restante corresponde a 3/4 e a 2/3.",
+  "conhecimento": "Quando se retira 1/n de uma quantia, o que resta equivale a (n − 1)/n, de modo que a volta divide por (n − 1) e multiplica por n.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Regressão a partir do valor final zero com acréscimo intermediário",
+  "dificuldade": 5,
+  "raciocinio": "Parta de zero, devolva 28, recomponha os 2/3, subtraia os 6 cones recolhidos e dobre o resultado.",
+  "enunciado": "Uma viatura saiu da base transportando certa quantidade de cones de sinalização. No primeiro trecho, descarregou metade dos cones e, logo depois, recolheu 6 cones extras em um posto avançado; no segundo trecho, descarregou um terço da quantidade que carregava naquele momento; no terceiro trecho, descarregou os últimos 28 cones, ficando sem nenhum cone na carroceria. Nessa situação, a viatura partiu inicialmente com 72 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo com valor final igual a zero, a regressão começa somando os 28 cones descarregados no terceiro trecho, o que dá 28. Esse total equivale aos 2/3 que restaram após descarregar 1/3 no segundo trecho, logo antes havia 28 ÷ 2 × 3 = 42 cones. Como 6 cones haviam sido recolhidos no posto avançado, a operação inversa é subtrair 6, chegando a 36, e dobrando essa metade obtemos os 72 cones iniciais.",
+  "pegadinha": "Mistura valor final nulo com uma adição intermediária que precisa virar subtração na volta, punindo quem soma todos os valores fixos no automático.",
+  "conhecimento": "O valor final zero serve perfeitamente como ponto de partida da regressão, e cada acréscimo na ida torna-se subtração no retorno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Contraste entre fração do valor inicial e fração do restante",
+  "dificuldade": 5,
+  "raciocinio": "No primeiro servidor, some 1/4 + 1/3 sobre o inicial; no segundo, faça a reversão passo a passo sobre o restante.",
+  "enunciado": "Dois servidores encerraram uma viagem de serviço com exatamente R$ 100,00 restantes cada um. O primeiro gastou um quarto da quantia inicial e, depois, um terço dessa mesma quantia inicial; o segundo gastou um quarto da quantia inicial e, depois, um terço do valor que havia sobrado. Nessas condições, o segundo servidor partiu com R$ 40,00 a mais do que o primeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No primeiro caso, as duas frações incidem sobre o valor inicial, somando 1/4 + 1/3 = 7/12 gastos, logo os R$ 100,00 finais equivalem a 5/12 e a quantia inicial era 100 ÷ 5 × 12 = R$ 240,00. No segundo caso, aplicamos a regressão passo a passo: R$ 100,00 correspondem a 2/3 do que sobrou da primeira despesa, dando R$ 150,00, que por sua vez equivalem a 3/4 do início, totalizando R$ 200,00. Portanto, foi o primeiro servidor quem partiu com R$ 40,00 a mais, e não o segundo.",
+  "pegadinha": "Inverte qual dos dois servidores começou com a maior quantia, mantendo exata a diferença numérica de R$ 40,00.",
+  "conhecimento": "Frações aplicadas sobre o valor inicial somam-se diretamente antes da inversão, enquanto frações sucessivas sobre o restante são revertidas uma a uma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Frações sucessivas sobre o restante com numerador maior que um",
+  "dificuldade": 5,
+  "raciocinio": "Se 3/7 foram revisados à tarde, sobraram 4/7 = 48; se 2/5 foram revisados de manhã, sobraram 3/5.",
+  "enunciado": "Durante a conferência de um lote de autos de infração, uma equipe revisou dois quintos do lote pela manhã e três sétimos do que restou à tarde, permanecendo 48 autos sem revisão ao término do expediente. A partir desses dados, conclui-se que o lote original continha mais de 150 autos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ao revisar 3/7 do restante à tarde, sobraram 4/7 sem revisão, que correspondem aos 48 autos finais. Dividindo 48 por 4 e multiplicando por 7, descobrimos que havia 84 autos ao fim da manhã. Como pela manhã foram revisados 2/5 do lote original, esses 84 autos equivalem a 3/5, o que dá 84 ÷ 3 × 5 = 140 autos inicialmente, quantidade inferior a 150.",
+  "pegadinha": "Quem soma 2/5 + 3/7 como se fossem sobre o lote inteiro encontra 280 autos e marca o item como verdadeiro.",
+  "conhecimento": "Com numerador maior que 1, a fração restante é obtida subtraindo o numerador do denominador antes de inverter a operação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Três etapas combinando frações do restante e retiradas fixas",
+  "dificuldade": 5,
+  "raciocinio": "Volte da terceira para a primeira equipe: recomponha 4/5, devolva 6, recomponha 2/3, devolva 6 e recomponha 3/4.",
+  "enunciado": "Um inspetor distribuiu um pacote de lacres entre três equipes de vistoria. À primeira equipe entregou um quarto do total inicial e descartou 6 lacres danificados; à segunda entregou um terço do que havia sobrado e mais 6 lacres; à terceira entregou um quinto do que ainda restava, permanecendo ao final com 24 lacres. Nesse caso, o pacote continha inicialmente exatamente 80 lacres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo dos 24 lacres finais, que equivalem aos 4/5 restantes após a terceira equipe, obtemos 24 ÷ 4 × 5 = 30 lacres antes da última entrega. Devolvendo os 6 lacres extras entregues à segunda equipe, temos 36, valor correspondente aos 2/3 que sobraram após o terço entregue a ela, o que resulta em 36 ÷ 2 × 3 = 54 lacres. Por fim, somando os 6 lacres descartados, chegamos a 60, que representam 3/4 do pacote inicial, totalizando 60 ÷ 3 × 4 = 80 lacres.",
+  "pegadinha": "Exige controlar três etapas sucessivas sem trocar a ordem entre devolver a parcela fixa e recompor a fração complementar.",
+  "conhecimento": "Em cada etapa com fração seguida de retirada fixa, a volta sempre devolve primeiro a retirada fixa e depois recompõe o inteiro pela fração restante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Cálculo de quantidades intermediárias após três frações sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Regrida até o início (48 → 72 → 120) e calcule separadamente quanto foi feito de manhã (48) e no início da tarde (24).",
+  "enunciado": "Em um mutirão de conferência de processos, um servidor analisou dois quintos do total pela manhã, um terço do que restou no início da tarde e um quarto do que ainda faltava no fim da tarde, encerrando o dia com 36 processos pendentes. Nessa situação, a quantidade de processos analisados pela manhã superou em exatamente 24 unidades a quantidade analisada no início da tarde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os 36 processos pendentes equivalem aos 3/4 que sobraram no fim da tarde, indicando que havia 36 ÷ 3 × 4 = 48 processos antes desse período. Esses 48 processos correspondem aos 2/3 restantes após o início da tarde, logo havia 48 ÷ 2 × 3 = 72 processos após a manhã, o que significa que 72 − 48 = 24 foram analisados no início da tarde. Por fim, 72 equivalem a 3/5 do total inicial de 120 processos, de modo que 120 − 72 = 48 foram analisados pela manhã, exatamente 24 unidades a mais do que os 24 do início da tarde.",
+  "pegadinha": "Cobra a diferença entre duas etapas intermediárias em vez do total inicial, exigindo atenção ao que cada passo da regressão representa.",
+  "conhecimento": "A regressão fornece não apenas o valor inicial, mas também o saldo exato em cada transição entre etapas do problema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-10",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Multiplicação e subtração repetidas em rodadas sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Desfaça rodada por rodada (soma 16 e divide por 2) três vezes; não junte os descontos em um único bloco.",
+  "enunciado": "Em uma simulação composta por três rodadas consecutivas, a pontuação de um participante sempre dobra no início de cada rodada e, ao final dela, sofre o desconto fixo de 16 pontos. Se o participante concluiu a terceira rodada com exatamente 32 pontos, então sua pontuação antes de iniciar a primeira rodada era igual a 10 pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desfazendo a terceira rodada de trás para frente, somamos 16 a 32 e dividimos 48 por 2, chegando a 24 pontos ao fim da segunda rodada. Repetindo o processo na segunda rodada, somamos 16 a 24 e dividimos 40 por 2, obtendo 20 pontos ao fim da primeira rodada. Por último, na primeira rodada, somamos 16 a 20 e dividimos 36 por 2, encontrando 18 pontos iniciais, e não 10.",
+  "pegadinha": "Tenta induzir o erro de somar os três descontos de 16 ao final (32 + 48 = 80) e dividir por 8, o que gera exatamente 10.",
+  "conhecimento": "Quando uma subtração ocorre antes de novas multiplicações, cada etapa precisa ser revertida individualmente porque os descontos também deixam de ser multiplicados nas rodadas seguintes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Equivalência com a equação do 1º grau e condição de uso direto",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se estão presentes os três sinais da regressão (sem inicial, operações sucessivas sobre o resultado anterior, com final) e a equivalência com a equação do 1º grau.",
+  "enunciado": "Em problemas modeláveis por equação do 1º grau que omitem o valor inicial, informam o valor final e aplicam operações aritméticas sucessivas sempre sobre o resultado imediatamente anterior, o Princípio da Regressão determina o valor inicial mediante a aplicação das operações inversas em ordem reversa, conduzindo exatamente ao mesmo resultado da resolução algébrica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Princípio da Regressão é uma forma prática de resolver de trás para frente problemas clássicos de equação do 1º grau em que não se conhece o valor inicial, mas se conhecem as operações realizadas e o resultado final. Como cada operação incide sobre o resultado imediatamente anterior, desfazer a última operação e recuar até a primeira isola a incógnita exatamente como ocorre na resolução algébrica tradicional. Assim, ambos os métodos conduzem necessariamente ao mesmo valor inicial.",
+  "pegadinha": "A precisão na condição de cada operação agir sobre o resultado imediatamente anterior pode fazer o candidato duvidar de uma regra verdadeira.",
+  "conhecimento": "A regressão direta resolve problemas de equação do 1º grau sempre que as operações formam uma cadeia contínua do valor inicial até o valor final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Combinação de frações do valor inicial, fração do restante e retirada fixa",
+  "dificuldade": 5,
+  "raciocinio": "Regrida o segundo dia (75 + 15 = 90 → 120) e só então use 5/12 = 120, pois as duas frações do primeiro dia incidem sobre o total inicial.",
+  "enunciado": "De um depósito de suprimentos, foram retirados um quarto do total inicial pela manhã e um terço desse mesmo total inicial à tarde; no dia seguinte, retirou-se um quarto do que havia sobrado e descartaram-se 15 unidades avariadas, restando exatamente 75 unidades no depósito. Diante desses dados, o depósito continha inicialmente 240 unidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Voltando pelo segundo dia, somamos as 15 unidades descartadas às 75 restantes e obtemos 90, que representam 3/4 do que sobrou do primeiro dia, indicando 90 ÷ 3 × 4 = 120 unidades ao fim do primeiro dia. No primeiro dia, tanto 1/4 quanto 1/3 incidiram sobre o total inicial, somando 1/4 + 1/3 = 7/12 retirados e deixando 5/12 do estoque original. Como 5/12 equivalem a 120 unidades, o depósito tinha inicialmente 120 ÷ 5 × 12 = 288 unidades, e não 240.",
+  "pegadinha": "Apresenta 240, exatamente o valor obtido por quem aplica a regressão cega tratando o terço da tarde como fração do restante em vez de fração do total inicial.",
+  "conhecimento": "Quando um mesmo problema mistura frações do total inicial com frações do restante, a reversão etapa a etapa para no bloco de mesma base inicial, que é somado antes da etapa final.",
+  "origem": "inedita"
  }
 ];
