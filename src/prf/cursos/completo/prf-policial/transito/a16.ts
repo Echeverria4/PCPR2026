@@ -224,7 +224,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Condutor estrangeiro",
-        faz: "O veículo só é liberado depois de paga ou depositada a multa, em juízo ou na via administrativa.",
+        faz: "O motorista recebe multa, e o veículo fica retido pelo tempo de descanso que faltou. Se o condutor é estrangeiro, o veículo só é liberado depois de paga ou depositada a multa, em juízo ou na via administrativa.",
         pista: "Art. 230, § 2º.",
       },
       {
