@@ -72,6 +72,28 @@ function comProvasTreino(banco: BancoCurso): BancoCurso {
 }
 
 /**
+ * O treino mostra um item de Certo/Errado por vez, mas o comando das provas fala em "itens" no plural e dá ideia de várias opções
+ * (pedido de 16/12/26). Aqui o comando vai para o singular; o resto do enunciado fica como na prova.
+ */
+const NO_SINGULAR: [RegExp, string][] = [
+  [/julgue os itens a seguir/gi, "julgue o item a seguir"],
+  [/julgue os itens que se seguem/gi, "julgue o item que se segue"],
+  [/julgue os seguintes itens/gi, "julgue o seguinte item"],
+  [/julgue os próximos itens/gi, "julgue o próximo item"],
+  [/julgue os itens seguintes/gi, "julgue o item seguinte"],
+  [/julgue os itens subsequentes/gi, "julgue o item subsequente"],
+  [/julgue os itens subsecutivos/gi, "julgue o item subsecutivo"],
+  [/julgue os itens consecutivos/gi, "julgue o item consecutivo"],
+  [/(julgue o [^.,:]{0,30}, (?:acerca dos quais )?)(relativo|referente|relacionado|pertinente|concernente)s\b/gi, "$1$2"],
+];
+function umItemSo(q: BancoCurso["questoes"][number]): BancoCurso["questoes"][number] {
+  if (q.alternativas.length !== 2 || !/julgue os/i.test(q.enunciado)) return q;
+  let enunciado = q.enunciado;
+  for (const [de, para] of NO_SINGULAR) enunciado = enunciado.replace(de, para);
+  return { ...q, enunciado: enunciado.replace(/(^|[.!?:”"\n]\s*)julgue o /g, "$1Julgue o ") };
+}
+
+/**
  * Banco todo em Certo/Errado nível 5 (pedido de 11/12/26): a questão que já ganhou itens C/E nível 5 (ids ce-<id da original>-N,
  * fila do Gemini) sai do treino e dos simulados, e entram só os itens. Vale para as nossas questões (múltipla escolha e C/E abaixo do nível 5).
  * Item de prova real (origem "prova") fica sempre, em qualquer nível, junto com os itens C/E feitos a partir dele (decisão do usuário, 11/12/26).
@@ -83,7 +105,7 @@ function soCertoErrado(banco: BancoCurso): BancoCurso {
     const m = /^ce-(.+)-\d+$/.exec(q.id);
     if (m) trocadas.add(m[1]);
   }
-  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)) };
+  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)).map(umItemSo) };
 }
 
 /** Cada matéria entra aqui quando o lote dela fica pronto. */

@@ -4082,5 +4082,965 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Achar que orações intercaladas sempre exercem função sintática subordinada ou que só podem ser separadas por vírgulas.",
   "conhecimento": "A exclamação isola vocativos enfáticos e interjeições; orações intercaladas são justapostas, em regra sem função sintática externa, isoladas por vírgulas, travessões, parênteses ou colchetes.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-01",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Adjetivo “possível” em expressões superlativas e flexão de “dado” e “visto”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se “dado/visto” concorda com o substantivo e se “possível” acompanha o número do artigo em “o mais” (singular) ou “os/as mais” (plural).",
+  "enunciado": "Na frase “Dadas as inconsistências apuradas na vistoria, a coordenação expediu orientações o mais claras possíveis”, a concordância nominal das palavras “Dadas” e “possíveis” atende integralmente à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “Dadas” está bem empregada, pois funciona como adjetivo e concorda em gênero e número com o substantivo feminino plural “inconsistências”. Já o adjetivo “possível” deve permanecer no singular quando acompanha expressões com artigo no singular, como “o mais”, “o melhor” ou “o maior”. Para ficar no plural (“possíveis”), o artigo antes de “mais” também precisaria estar no plural (“as mais claras possíveis”). Assim, a forma adequada na frase seria “o mais claras possível”.",
+  "pegadinha": "O plural em “orientações” e “claras” induz a flexionar “possíveis”, escondendo o artigo singular “o” na expressão “o mais”.",
+  "conhecimento": "“Dado” e “visto” concordam com o substantivo a que se referem, enquanto “possível” acompanha o número do artigo em “o mais... possível” ou “os/as mais... possíveis”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-02",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Flexão de “tal qual” e invariabilidade de “somenos”",
+  "dificuldade": 5,
+  "raciocinio": "Em “tal qual”, “tal” concorda com o termo anterior e “qual” com o posterior; já “somenos” nunca varia em gênero ou número.",
+  "enunciado": "Na frase “O novo regulamento de fiscalização não era tal quais as normas antigas, marcadas por exigências somenos”, tanto a concordância assimétrica de “tal quais” quanto a forma invariável de “somenos” respeitam a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na locução “tal qual” com valor predicativo, cada termo concorda com o elemento a que se refere: “tal” fica no singular para acompanhar “O novo regulamento”, e “quais” vai ao plural para concordar com “as normas antigas”. Já o termo “somenos”, que significa de menor importância ou valor, é invariável, exatamente como “menos”, não recebendo marca de plural mesmo ao lado de “exigências”. Portanto, os dois empregos seguem a norma-padrão.",
+  "pegadinha": "A forma “tal quais” parece estranha por combinar singular e plural, e “somenos” ao lado de um substantivo plural faz muitos acharem que falta flexão.",
+  "conhecimento": "Em “tal qual”, “tal” concorda com o referente anterior e “qual” com o posterior; “somenos” e “menos” são sempre invariáveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-03",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Numerais cardinais por ordinais e substantivos após numerais terminados em “um”",
+  "dificuldade": 5,
+  "raciocinio": "Cardinais usados como ordinais não variam em textos comuns, mas substantivos após numerais compostos terminados em “um” ou “uma” vão preferencialmente ao plural.",
+  "enunciado": "Na redação não jurídica, o numeral cardinal empregado com valor de ordinal após o substantivo permanece invariável, como em “página um” e “seção trinta e dois”; todavia, quando um numeral composto terminado em “um” antecede o substantivo, a norma-padrão exige o nome no singular, como em “vinte e um dia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte segue a gramática: fora da linguagem jurídica (em que se usa “a folhas vinte e duas”), o cardinal empregado no lugar do ordinal fica sem flexão, como em “página um” e “seção trinta e dois”. O problema está na segunda metade da afirmação. Quando o substantivo vem depois de um numeral composto terminado em “um” ou “uma”, a preferência atual da norma-padrão é colocar o nome no plural, como em “vinte e um dias” ou “trinta e uma horas”, e não exigir o singular.",
+  "pegadinha": "A presença da palavra “um” logo antes do substantivo faz o candidato achar que o nome precisa ficar no singular por atração.",
+  "conhecimento": "Cardinais usados como ordinais não flexionam fora da linguagem jurídica, e substantivos precedidos de numeral composto terminado em “um/uma” vão preferencialmente ao plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-04",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito composto com núcleos sinônimos ou em gradação",
+  "dificuldade": 5,
+  "raciocinio": "Embora a regra geral do sujeito composto anteposto seja o plural, admite-se o singular quando seus núcleos são sinônimos ou formam gradação.",
+  "enunciado": "Na frase “A calma, a serenidade e a tranquilidade da equipe orientava o atendimento na rodovia”, o verbo no singular contraria a norma-padrão, pois o sujeito composto anteposto ao verbo impõe, sem exceção, a concordância no plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o sujeito composto que vem antes do verbo leva o verbo ao plural, mas existem exceções previstas na gramática. Quando os núcleos do sujeito são palavras sinônimas ou quase sinônimas — como “calma”, “serenidade” e “tranquilidade” — ou quando formam uma gradação, o verbo pode concordar apenas com o núcleo mais próximo, ficando no singular, ou ir para o plural. Portanto, tanto “orientava” quanto “orientavam” são formas aceitas pela norma-padrão.",
+  "pegadinha": "A expressão absoluta “sem exceção” esconde os casos em que o sujeito composto anteposto admite o verbo no singular, como núcleos sinônimos ou em gradação.",
+  "conhecimento": "Com sujeito composto formado por termos sinônimos ou em gradação, ou ainda quando posposto ao verbo, a concordância pode ser feita com o núcleo mais próximo ou com a totalidade dos núcleos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-05",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito resumitivo, “um e outro” e “nem um, nem outro”",
+  "dificuldade": 5,
+  "raciocinio": "Sujeito resumitivo (“tudo”, “nada”, “ninguém”) e “nem um, nem outro” exigem singular; já “um e outro” pede substantivo no singular e admite verbo no singular ou no plural.",
+  "enunciado": "Enquanto nas frases “Sinais, barreiras e viaturas, nada impediu a fuga” e “Nem um, nem outro condutor assumiu a infração” o verbo deve ficar no singular, na construção “Um e outro relatório apontam falhas no trecho” o substantivo mantém-se no singular, mas o verbo pode ir ao singular ou ao plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando uma lista de termos é resumida por palavras como “tudo”, “nada” ou “ninguém”, forma-se o sujeito resumitivo, que exige o verbo no singular (“nada impediu”). A mesma obrigatoriedade do singular vale para as locuções “um ou outro” e “nem um, nem outro” (“assumiu”). Já a expressão “um e outro” deixa o substantivo seguinte no singular (“relatório”), mas permite que o verbo fique tanto no singular (“aponta”) quanto no plural (“apontam”).",
+  "pegadinha": "É comum confundir “um e outro” (que admite verbo no plural) com “nem um, nem outro” (que exige singular) ou achar que o substantivo após “um e outro” precisa ir ao plural.",
+  "conhecimento": "Sujeito resumitivo e as locuções “um ou outro” e “nem um, nem outro” exigem verbo no singular; “um e outro” pede substantivo no singular e verbo no singular ou no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-06",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito oracional e exceção de ideias de contraste",
+  "dificuldade": 5,
+  "raciocinio": "O sujeito oracional leva o verbo ao singular em regra, mas exige o plural quando dois sujeitos oracionais exprimem ideias opostas ou de contraste.",
+  "enunciado": "No período “Agir com impulsividade e decidir com prudência são posturas inconciliáveis na fiscalização”, a substituição da forma verbal “são” por “é” é obrigatória pela norma-padrão, já que o sujeito formado por orações impõe o verbo no singular em todos os contextos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em geral, quando o sujeito é uma oração — ou mesmo duas orações de ideias próximas —, o verbo principal fica na terceira pessoa do singular. Contudo, há uma exceção importante: se os sujeitos oracionais exprimirem ideias de contraste ou oposição, como “agir com impulsividade” e “decidir com prudência”, o verbo deve ser empregado no plural. Por isso, a forma “são” está plenamente adequada, e não há obrigação de trocá-la por “é”.",
+  "pegadinha": "Quem decora apenas a regra geral do sujeito oracional no singular cai na generalização “em todos os contextos” e esquece a exceção das ideias contrastantes.",
+  "conhecimento": "O sujeito oracional leva o verbo ao singular em regra, mas exige o plural quando composto por orações que expressam ideias de contraste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-07",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Títulos de obras e nomes próprios no plural",
+  "dificuldade": 5,
+  "raciocinio": "Com artigo no plural o verbo vai ao plural, mas sem artigo vai ao singular; em títulos de obras com o verbo “ser” e predicativo no singular, admite-se também o singular.",
+  "enunciado": "Considerando uma obra fictícia intitulada “Os Relatos da Estrada”, a norma-padrão exige o plural em “Os Relatos da Estrada retratam a rotina das rodovias”, mas admite o singular tanto sem o artigo — “Relatos da Estrada retrata a rotina das rodovias” — quanto com o verbo “ser” seguido de predicativo no singular — “Os Relatos da Estrada é um livro marcante”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com nomes próprios de lugar ou títulos de obras no plural, a concordância segue a presença do artigo: se houver artigo no plural antes do nome, o verbo vai ao plural (“Os Relatos da Estrada retratam”); se não houver artigo, o verbo fica no singular (“Relatos da Estrada retrata”). Entretanto, quando o título de uma obra é seguido do verbo “ser” e de um predicativo no singular (“um livro marcante”), a norma-padrão também aceita o verbo no singular, mesmo mantendo o artigo no plural.",
+  "pegadinha": "A presença do artigo plural “Os” em “Os Relatos da Estrada é um livro marcante” induz a marcar erro, esquecendo a exceção do verbo “ser” com predicativo no singular.",
+  "conhecimento": "Títulos de obras no plural concordam com a presença ou ausência do artigo plural, mas admitem verbo no singular quando ligados pelo verbo “ser” a um predicativo singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-08",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Pronomes de tratamento, “não só... mas também” e acento de plural em “manter” e “ter”",
+  "dificuldade": 5,
+  "raciocinio": "Pronomes de tratamento levam o verbo à 3ª pessoa conforme o número do pronome, e derivados de “ter” recebem circunflexo no plural (“mantêm”), não agudo (“mantém”).",
+  "enunciado": "Na frase “Vossas Senhorias mantém o plantão reforçado, pois não só a equipe da manhã, mas também os agentes da noite têm novas atribuições”, todas as formas verbais respeitam a concordância e a acentuação exigidas pela norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pronomes de tratamento exigem o verbo na terceira pessoa, mas concordando em número com o pronome: “Vossa Senhoria” pede singular e “Vossas Senhorias” pede plural. Como “manter” tem a mesma pronúncia na terceira pessoa do singular e do plural, a diferença aparece no acento gráfico: “mantém” (acento agudo) marca singular, enquanto “mantêm” (acento circunflexo) marca plural. Na segunda parte, a locução “não só... mas também” leva corretamente o verbo ao plural com circunflexo (“têm”), mas o erro em “Vossas Senhorias mantém” invalida a frase.",
+  "pegadinha": "Como “mantém” e “mantêm” têm a mesma pronúncia e “têm” está certo no fim da frase, o erro no acento agudo de singular passa despercebido.",
+  "conhecimento": "Pronomes de tratamento no plural exigem verbo na 3ª pessoa do plural, e verbos como “ter” e “manter” diferenciam singular e plural pelo acento gráfico (“tem/têm”, “mantém/mantêm”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-09",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Expressões “um dos... que” e “mais de um” com reciprocidade",
+  "dificuldade": 5,
+  "raciocinio": "“Um dos + plural + que” aceita singular ou plural; já “mais de um” fica no singular em regra, mas exige plural quando expressa ação recíproca.",
+  "enunciado": "No período “Aquele trecho foi um dos pontos que registrou aumento de autuações, e mais de um condutor se ofenderam mutuamente durante a abordagem”, tanto o singular em “registrou” quanto o plural em “ofenderam” atendem à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na estrutura “um dos + substantivo no plural + que”, o verbo pode ficar tanto no singular quanto no plural, de modo que “um dos pontos que registrou” está adequado. Já com expressões numéricas aproximativas como “mais de”, o verbo costuma concordar com o numeral — deixando “mais de um” no singular —, mas vai ao plural quando indica ação recíproca, praticada uns contra os outros. Como “se ofenderam mutuamente” expressa reciprocidade, o plural “ofenderam” é exigido pela norma-padrão.",
+  "pegadinha": "As duas formas contrariam a intuição apressada, que espera plural após “pontos que” e singular após “mais de um”.",
+  "conhecimento": "“Um dos + plural + que” admite verbo no singular ou no plural, e “mais de um” exige verbo no plural quando exprime reciprocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-10",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Concordância com o verbo “parecer” seguido de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Na locução “parecer” + infinitivo com sujeito no plural, flexiona-se apenas “parecer” ou apenas o infinitivo, nunca os dois juntos.",
+  "enunciado": "Quando o verbo “parecer” acompanha outro verbo no infinitivo com sujeito no plural, a norma-padrão admite flexionar apenas o primeiro verbo, apenas o infinitivo ou ambos simultaneamente, estando corretas as formas “Os agentes pareciam conhecer o risco”, “Os agentes parece conhecerem o risco” e “Os agentes pareciam conhecerem o risco”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com o verbo “parecer” seguido de infinitivo, existem apenas duas possibilidades corretas de concordância quando o sujeito está no plural: flexionar o verbo “parecer” e deixar o infinitivo invariável (“Os agentes pareciam conhecer”) ou deixar “parecer” na terceira pessoa do singular e flexionar o infinitivo (“Os agentes parece conhecerem”). O que a norma-padrão não permite é flexionar os dois verbos ao mesmo tempo. Assim, a terceira construção (“pareciam conhecerem”) apresenta desvio de concordância.",
+  "pegadinha": "As duas primeiras frases estão rigorosamente corretas, induzindo o candidato a aceitar a terceira opção como se a flexão dupla também fosse facultativa.",
+  "conhecimento": "Com o verbo “parecer” seguido de infinitivo, flexiona-se ou “parecer” ou o infinitivo, jamais ambos simultaneamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-11",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Verbos “bater”, “soar” e “dar” na indicação de horas",
+  "dificuldade": 5,
+  "raciocinio": "Sem sujeito expresso como relógio ou sinos, esses verbos concordam com o numeral das horas; quando há sujeito determinado, concordam com esse sujeito.",
+  "enunciado": "Na indicação de horas, os verbos “bater”, “soar” e “dar” concordam com o numeral quando não há outro sujeito expresso, mas passam a concordar com o sujeito determinado quando este aparece na oração; por isso, respeitam a norma-padrão tanto “Bateram duas horas no pátio” quanto “O relógio da guarita deu quatro horas” e “Os sinos soaram uma hora”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando indicam horas sem um sujeito específico como relógio, torre ou sino, os verbos “bater”, “soar” e “dar” concordam diretamente com o número de horas (“Bateram duas horas”). Porém, se houver um sujeito determinado praticando a ação de marcar o horário, o verbo abandona o numeral e concorda com esse sujeito. É por isso que ficam corretas as formas “O relógio da guarita deu quatro horas” (sujeito singular) e “Os sinos soaram uma hora” (sujeito plural).",
+  "pegadinha": "O contraste entre sujeito singular com hora no plural e sujeito plural com hora no singular confunde quem tenta concordar o verbo sempre com o numeral.",
+  "conhecimento": "Na indicação de horas, “bater”, “soar” e “dar” concordam com o numeral na ausência de outro sujeito, mas concordam com o sujeito determinado quando ele está expresso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-10-12",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância ideológica",
+  "subassunto": "Conceito de concordância ideológica (silepse) e tratamento pela gramática normativa",
+  "dificuldade": 5,
+  "raciocinio": "A concordância ideológica ajusta o verbo ao sentido do sujeito, e não à sua forma; é estudada na Estilística e vista como desvio pela gramática normativa.",
+  "enunciado": "Na frase “A equipe chegaram cedo ao posto para iniciar a operação”, verifica-se um caso de concordância ideológica, em que o verbo concorda com a ideia coletiva contida no sujeito, e não com sua forma no singular — recurso estudado na Estilística, mas considerado desvio pela gramática normativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na concordância gramatical comum, o verbo “chegar” deveria ficar no singular para acompanhar a forma do substantivo “A equipe” (“A equipe chegou”). Quando o falante coloca o verbo no plural pensando nos vários integrantes do grupo, ocorre a concordância ideológica (também chamada de silepse), feita com o sentido, e não com a forma da palavra. Esse fenômeno é objeto de estudo da Estilística, mas a gramática normativa o trata como desvio gramatical.",
+  "pegadinha": "Ver a frase “A equipe chegaram” com erro evidente leva o leitor a marcar Errado, sem notar que o enunciado classifica exatamente o fenômeno como desvio na gramática normativa.",
+  "conhecimento": "A concordância ideológica faz o ajuste com o sentido do termo, sendo estudada na Estilística e considerada desvio pela gramática normativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-01",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e contração de preposição",
+  "subassunto": "Proibição de contrair a preposição “de” com o sujeito do infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o artigo ou o pronome que vem depois da preposição “de” funciona como sujeito de um verbo seguinte; se for sujeito, não se faz a contração.",
+  "enunciado": "Na frase “A liberação da carga apreendida depende do fiscal assinar o termo de vistoria e dele arquivar o boletim”, o emprego das contrações “do” e “dele” respeita a norma-padrão de regência, pois o verbo “depender” exige a preposição “de” antes de seus complementos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na norma-padrão, não se deve juntar a preposição “de” com o artigo que começa o sujeito de um verbo nem com os pronomes “ele”, “ela”, “eles” e “elas” quando eles praticam a ação verbal. Na frase, “o fiscal” é quem vai assinar e “ele” é quem vai arquivar, logo ambos funcionam como sujeito. Assim, mesmo que o verbo “depender” exija a preposição “de”, o correto é escrever “de o fiscal assinar” e “de ele arquivar”.",
+  "pegadinha": "Usar a regência correta de “depender de” como distração para fazer o candidato aceitar a contração proibida antes do sujeito.",
+  "conhecimento": "Não se contrai a preposição “de” com artigo ou pronome pessoal reto que funcione como sujeito de verbo no infinitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-02",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e preposições",
+  "subassunto": "Emprego adequado de “entre” e “dentre”",
+  "dificuldade": 5,
+  "raciocinio": "Só use “dentre” quando o verbo pedir as preposições “de” e “entre” ao mesmo tempo, como “surgir”, “sair” ou “retirar”.",
+  "enunciado": "Considerando as normas de regência, o período “Surgira, dentre os motoristas abordados na barreira, uma testemunha que estava entre os ocupantes do ônibus” está gramaticalmente correto, pois “dentre” liga-se a verbo que admite as duas preposições, ao passo que “entre” dispensa a ideia de extração ou origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A forma “dentre” junta as preposições “de” e “entre”, devendo ser empregada apenas com verbos que pedem essas duas ideias juntas, como “surgir”, “sair” e “retirar”. Na frase, a testemunha surgiu “de entre” os motoristas, o que justifica “dentre”. Já o verbo “estar” não pede a preposição “de”, exigindo apenas “entre os ocupantes”.",
+  "pegadinha": "Colocar “dentre” e “entre” no mesmo período com o sujeito depois do verbo para levar o candidato a achar que uma das formas está trocada.",
+  "conhecimento": "Emprega-se “dentre” apenas com verbos que exigem as preposições “de” e “entre” simultaneamente; nos demais casos, usa-se “entre”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-03",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência e acepções do verbo “custar”",
+  "dificuldade": 5,
+  "raciocinio": "Separe o sentido de “ser difícil” (pede preposição “a” e o que custa é a ação) do sentido de “acarretar/exigir” (o prejuízo vem sem preposição).",
+  "enunciado": "Na norma-padrão, o verbo “custar” está empregado corretamente nos dois trechos a seguir: “Custou à equipe localizar o veículo furtado” e “A negligência na manutenção custou ao condutor uma multa elevada”, ainda que apenas no primeiro caso o verbo exprima dificuldade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro trecho, “custar” significa ser difícil ou custoso; nesse sentido, o que é difícil (“localizar o veículo furtado”) é o sujeito, e quem sente a dificuldade vem com a preposição “a” (“à equipe”). No segundo trecho, o verbo significa acarretar ou exigir, trazendo sem preposição aquilo que se exige (“uma multa elevada”) e com preposição “a” quem sofre o prejuízo (“ao condutor”). As duas construções obedecem perfeitamente à norma-padrão.",
+  "pegadinha": "Fazer o candidato estranhar a estrutura culta “Custou à equipe localizar”, já que na fala cotidiana costuma-se dizer “A equipe custou a localizar”.",
+  "conhecimento": "No sentido de ser difícil, “custar” rege a preposição “a” e tem sujeito oracional; no sentido de acarretar, traz o complemento de coisa sem preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-04",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal e variação linguística",
+  "subassunto": "Emprego de “para com” e diferença de registro entre “para” e “pra”",
+  "dificuldade": 5,
+  "raciocinio": "Confira tanto a regência nominal (“intolerante para com”) quanto o nível de linguagem exigido no texto (“pra” é coloquial, não formal).",
+  "enunciado": "Em um documento oficial redigido conforme a norma culta, a frase “O chefe foi intolerante para com os atrasos, mas correu pra entregar o parecer” está inteiramente adequada ao registro formal, uma vez que tanto “para com” quanto “pra” cumprem as mesmas funções da preposição “para” nesse nível de linguagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora a regência nominal “intolerante para com” seja aceita pela norma-padrão, a forma reduzida “pra” pertence ao uso coloquial ou a textos poéticos. Mesmo exercendo as mesmas funções de sentido que “para”, ela não é adequada a um documento oficial redigido na norma culta. Nesse registro formal, deve-se empregar obrigatoriamente “para entregar”.",
+  "pegadinha": "Misturar a locução formal “para com” com a redução coloquial “pra” para induzir o candidato a aprovar toda a frase ou a focar no termo errado.",
+  "conhecimento": "A preposição “para” marca o uso culto, enquanto “pra” desempenha as mesmas funções apenas em contexto coloquial ou poético.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-05",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Dupla regência dos verbos “visar” e “aspirar”",
+  "dificuldade": 5,
+  "raciocinio": "Ligue o sentido à preposição: “visar” (pôr visto) não pede preposição, mas “aspirar” (almejar/desejar) exige a preposição “a”.",
+  "enunciado": "Em “O perito visou os documentos apreendidos antes de aspirar o cargo de chefia”, os verbos “visou” e “aspirar” respeitam a regência da norma-padrão, pois o primeiro significa pôr visto e o segundo equivale a almejar, dispensando a preposição “a” nos dois contextos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “visar” está bem empregado sem preposição porque significa pôr visto ou rubricar os documentos. Contudo, o verbo “aspirar”, quando significa desejar ou almejar algo, exige a preposição “a”, de modo que o correto seria “aspirar ao cargo de chefia”. Sem preposição, “aspirar” indica apenas o ato físico de respirar ou sorver.",
+  "pegadinha": "Apresentar primeiro uma acepção correta e menos lembrada de “visar” (sem preposição) para mascarar a falta da preposição obrigatória em “aspirar”.",
+  "conhecimento": "“Visar” (pôr visto/mirar) e “aspirar” (respirar) não pedem preposição; no sentido de almejar ou pretender, ambos exigem a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-06",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Múltiplas acepções do verbo “assistir” e regência de “chegar”",
+  "dificuldade": 5,
+  "raciocinio": "Cheque cada sentido separadamente: morar (“assistir em”), ir a um lugar (“chegar a”), socorrer (“assistir” com ou sem “a”) e caber direito (“assistir a”).",
+  "enunciado": "Obedece integralmente à regência verbal da norma-padrão o período: “A médica que assiste em bairro vizinho chegou ao hospital para assistir os feridos, pois o direito ao socorro assiste a qualquer cidadão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No período apresentado, o verbo “assistir” aparece corretamente em três sentidos distintos: no sentido de morar ou residir, exige a preposição “em” (“assiste em bairro vizinho”); no sentido de prestar socorro, aceita complemento sem preposição ou com “a” (“assistir os feridos”); e no sentido de caber ou pertencer, exige a preposição “a” (“assiste a qualquer cidadão”). Além disso, o verbo “chegar” indicando lugar pede corretamente a preposição “a” (“chegou ao hospital”).",
+  "pegadinha": "Acumular três acepções diferentes de “assistir” na mesma frase para gerar desconfiança quanto a “assiste em” e “assistir os feridos”.",
+  "conhecimento": "“Assistir” rege “em” (morar), “a” (presenciar ou caber) e aceita objeto com ou sem “a” (socorrer); “chegar” rege a preposição “a” para lugar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-07",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal e pronomes oblíquos",
+  "subassunto": "Mudança de sentido e regência do verbo “agradar”",
+  "dificuldade": 5,
+  "raciocinio": "Confira o sentido de “agradar”: ser agradável pede preposição “a” (troca por “lhe/lhes”), enquanto acariciar não pede preposição (troca por “o/a/os/as”).",
+  "enunciado": "Caso se reescreva a frase “A nova escala de plantão não agradou aos agentes” como “A nova escala de plantão não os agradou”, preserva-se a correção gramatical e o sentido original, uma vez que o verbo “agradar”, no sentido de satisfazer ou ser agradável, admite complemento direto sem preposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No sentido de ser agradável ou satisfazer, o verbo “agradar” exige sempre a preposição “a”, sendo classificado como transitivo indireto. Por isso, quando o complemento é trocado por um pronome, deve-se usar “lhe” ou “lhes” (“não lhes agradou”), e nunca “os”. Usado sem preposição, com pronome direto, “agradar” muda de sentido e passa a significar acariciar ou fazer carinho.",
+  "pegadinha": "Apoiar-se na fala informal, em que é comum dizer “agradar alguém”, para propor uma troca pronominal que altera o sentido e fere a norma-padrão.",
+  "conhecimento": "“Agradar” exige a preposição “a” (e o pronome “lhe”) no sentido de ser agradável, e dispensa preposição (usando “o/a”) no sentido de acariciar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-08",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência dos verbos “pagar” e “responder” conforme o tipo de complemento",
+  "dificuldade": 5,
+  "raciocinio": "Observe a natureza do complemento: “pagar” não usa preposição para coisa e usa “a” para pessoa; “responder” usa “a” quando se refere à pergunta.",
+  "enunciado": "Na frase “O devedor pagou o boleto atrasado, pagou ao fornecedor e respondeu com clareza ao questionamento do auditor”, todas as regências verbais seguem a norma-padrão, pois “pagar” dispensa preposição quando o complemento é coisa, mas a exige quando é pessoa, assim como “responder” exige a preposição “a” ao referir-se à pergunta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “pagar” muda de regência conforme o tipo de complemento: quando indica a coisa paga (“o boleto atrasado”), vem sem preposição; quando indica a pessoa que recebe (“ao fornecedor”), exige a preposição “a”. De forma semelhante, o verbo “responder” exige a preposição “a” quando aponta para a pergunta ou ofensa respondida (“ao questionamento”), dispensando preposição apenas quando apresenta o próprio conteúdo da resposta.",
+  "pegadinha": "Levar o candidato habituado ao uso coloquial a achar estranhas as formas “pagou ao fornecedor” e “respondeu ao questionamento”.",
+  "conhecimento": "“Pagar” e “perdoar” não levam preposição diante de coisa, mas exigem “a” diante de pessoa; “responder” exige “a” ao se referir à pergunta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-09",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Acepções do verbo “proceder” e dupla regência do verbo “atender”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as três regências de “proceder” (ter fundamento = sem preposição; originar-se = “de”; executar = “a”) e que “atender” aceita com ou sem “a”.",
+  "enunciado": "Em “As suspeitas procedem de dados confiáveis, motivo pelo qual a autoridade procedeu à instauração do inquérito e atendeu ao pedido da defesa”, a substituição de “atendeu ao pedido” por “atendeu o pedido” manteria a correção gramatical, e os dois empregos de “proceder” já atendem à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “proceder” exige a preposição “de” quando significa originar-se (“procedem de dados confiáveis”) e exige a preposição “a” quando significa dar início ou executar (“procedeu à instauração”). Já o verbo “atender”, nesse contexto, admite tanto o uso com a preposição “a” quanto sem preposição. Portanto, trocar “atendeu ao pedido” por “atendeu o pedido” conserva a correção gramatical.",
+  "pegadinha": "Sugerir a retirada da preposição de “atender” para fazer o candidato pensar em erro de regência ou confundir as duas acepções de “proceder”.",
+  "conhecimento": "“Proceder” rege “de” (originar-se) e “a” (dar início/executar); “atender” pode ser usado com a preposição “a” ou sem preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-10",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência de “chamar por”, “implicar” e “simpatizar com”",
+  "dificuldade": 5,
+  "raciocinio": "No sentido de acarretar ou causar, o verbo “implicar” nunca leva a preposição “em”.",
+  "enunciado": "No trecho “A vítima chamou pela equipe de resgate durante o temporal, pois o desabamento implicou em sérios danos, embora os moradores simpatizassem com o trabalho dos voluntários”, todos os verbos da frase obedecem à regência prevista na norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de “chamar por” estar certo no sentido de invocar pedindo auxílio (“chamou pela equipe”) e de “simpatizar” exigir corretamente a preposição “com” (“simpatizassem com o trabalho”), há erro no verbo “implicar”. Quando significa causar ou acarretar, “implicar” não admite preposição, devendo-se escrever “implicou sérios danos”. Ele só pede preposição (“com”) quando significa antipatizar.",
+  "pegadinha": "Esconder o erro clássico “implicou em” no meio de duas regências menos usuais e corretas (“chamou pela equipe” e “simpatizassem com”).",
+  "conhecimento": "“Implicar” é usado sem preposição quando significa acarretar e com “com” quando significa antipatizar; “chamar por” indica pedido de auxílio e “simpatizar” exige “com”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-11",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal e pronome relativo",
+  "subassunto": "Preposições “por”, “contra”, “sobre” e “entre” na regência nominal",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o nome regente de cada preposição, inclusive o adjetivo “responsável”, que joga a preposição “por” para antes do pronome relativo.",
+  "enunciado": "No período “As falhas no registro, pelas quais o servidor era responsável, motivaram uma queixa contra a gestão e dúvidas sobre o convênio entre os órgãos”, as preposições “contra”, “sobre” e “entre”, bem como a contração “pelas” anteposta ao pronome relativo, atendem integralmente à regência nominal da norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Todas as preposições estão corretas segundo a regência dos nomes a que se ligam. O adjetivo “responsável” exige a preposição “por”, que passa para antes do pronome relativo “as quais” e se contrai em “pelas quais”. Além disso, o substantivo “queixa” rege “contra”, o substantivo “dúvidas” rege “sobre” e o substantivo “convênio” rege “entre”.",
+  "pegadinha": "Afastar o adjetivo “responsável” do pronome relativo “pelas quais” para dificultar a percepção de que a preposição “por” vem da regência nominal.",
+  "conhecimento": "A preposição exigida por um nome (“responsável por”) deve anteceder o pronome relativo; “queixa” rege “contra”, “dúvida” rege “sobre” e “convênio” rege “entre”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-12",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Preposições exigidas por “perito”, “ávido”, “insensível” e “avesso”",
+  "dificuldade": 5,
+  "raciocinio": "Confira a preposição de cada adjetivo na frase: quem é insensível é insensível “a” algo, e não “por” algo.",
+  "enunciado": "Está inteiramente de acordo com a regência nominal da norma-padrão o seguinte trecho de relatório: “O suspeito, perito em fraudes eletrônicas e ávido de lucro fácil, mostrou-se insensível pelos prejuízos causados e avesso a qualquer acordo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O adjetivo “insensível” exige a preposição “a”, e não “por”, de modo que o trecho correto seria “insensível aos prejuízos causados”. Os outros três nomes foram bem empregados: “perito” pede a preposição “em”, “ávido” pede “de” e “avesso” pede “a”. Um único desvio de preposição torna o período incorreto na norma-padrão.",
+  "pegadinha": "Inserir o erro sutil “insensível pelos” cercado por três regências nominais corretas e menos corriqueiras (“perito em”, “ávido de” e “avesso a”).",
+  "conhecimento": "Na regência nominal, “perito” rege “em”, “ávido” rege “de”, e tanto “insensível” quanto “avesso” regem a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-01",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Locuções femininas e produção de sentido (sujeito × adjunto adverbial)",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a função sintática da expressão feminina: só há crase quando ela indica circunstância (locução adverbial), nunca quando é o sujeito do verbo.",
+  "enunciado": "Em “A guarda reforçou a vigilância à tarde, mas a tarde transcorreu sem ocorrências”, a inserção do sinal indicativo de crase na segunda ocorrência de “a tarde” manteria a correção gramatical do período, alterando apenas a ênfase temporal da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira parte, “à tarde” indica o momento em que a vigilância foi reforçada, funcionando como locução adverbial feminina de tempo, por isso leva crase. Já na segunda parte, “a tarde” é quem realiza a ação do verbo “transcorreu”, ou seja, é o sujeito da oração. O sujeito nunca recebe preposição, então o “a” ali é apenas artigo definido. Colocar crase na segunda ocorrência quebraria a correção gramatical da frase.",
+  "pegadinha": "Fazer o candidato achar que a expressão “a tarde” sempre leva crase por ser conhecida como locução adverbial, ignorando que ela pode atuar como sujeito.",
+  "conhecimento": "Uma expressão feminina só recebe acento grave como locução adverbial quando exerce valor de circunstância, e jamais quando funciona como sujeito ou objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-02",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Exceção antes de palavra masculina (“à moda de” subentendida)",
+  "dificuldade": 5,
+  "raciocinio": "Antes de palavra masculina a crase é proibida, salvo quando está subentendida a expressão feminina “à moda de” ou “à maneira de”.",
+  "enunciado": "Em uma oficina literária, um colega chamado João ficou conhecido pelas frases curtas; assim, embora o acento grave seja vedado antes de nomes masculinos em regra geral, seu emprego é obrigatório em “O novato redige relatos à João”, porque há elipse da locução prepositiva feminina “à maneira de” ou “à moda de”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, não existe crase antes de nomes masculinos, porque eles não aceitam o artigo feminino “a”. A exceção ocorre quando a expressão “à moda de” ou “à maneira de” fica subentendida no texto, mesmo que o nome seguinte seja masculino. Na frase, “redige relatos à João” significa “redige relatos à maneira de João”, o que torna o acento grave obrigatório.",
+  "pegadinha": "Aplicar de forma automática a proibição antes de palavras masculinas e esquecer a exceção da expressão feminina oculta “à moda de”.",
+  "conhecimento": "O acento grave é obrigatório antes de nomes masculinos quando está subentendida a locução feminina “à moda de” ou “à maneira de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-03",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase após preposição (“desde” proibida × “até” facultativa)",
+  "dificuldade": 5,
+  "raciocinio": "Após preposição a crase é proibida, mesmo antes de hora exata; a única preposição que admite crase facultativa depois dela é “até”.",
+  "enunciado": "Em “A equipe permaneceu no posto desde as seis horas e acompanhou o comboio até à divisa do município”, as construções “desde as” e “até à” exemplificam a regra de crase facultativa após preposição, de modo que o acento grave pode ser inserido na primeira ou retirado da segunda sem prejuízo à correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Depois da preposição “até”, a crase realmente é facultativa antes de palavra feminina que aceita artigo, podendo-se escrever “até a divisa” ou “até à divisa”. Porém, depois de outras preposições — como “desde”, “para” e “perante” —, a crase é proibida, pois já existe outra preposição no lugar do “a”. Por isso, mesmo antes de hora exata, escreve-se “desde as seis horas”, sem acento grave.",
+  "pegadinha": "Misturar a preposição “até” (única que admite crase facultativa) com “desde” diante de hora exata para induzir o uso indevido de “desde às”.",
+  "conhecimento": "Não se usa crase após preposições como “desde”, “para” e “perante”, inclusive antes de horas exatas; apenas após “até” o acento grave é facultativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-04",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase facultativa antes de nome próprio feminino",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o termo anterior exige preposição “a” e se o nome seguinte é próprio feminino de pessoa; se for, o artigo e a crase são opcionais.",
+  "enunciado": "No período “O chefe entregou a escala revisada à Maria antes do início do turno”, a supressão do sinal indicativo de crase preservaria a correção gramatical e o sentido original, uma vez que o artigo definido feminino é opcional diante de nomes próprios femininos de pessoas com quem se mantém proximidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem entrega, entrega alguma coisa “a” alguém, logo o verbo exige a preposição “a”. Antes de nomes próprios femininos de pessoas próximas, usar o artigo definido “a” é uma escolha do falante, não uma obrigação. Assim, tanto “entregou a Maria” (só preposição) quanto “entregou à Maria” (preposição mais artigo) são corretos e têm o mesmo sentido.",
+  "pegadinha": "Ver um verbo que pede preposição “a” seguido de nome feminino e achar que a crase é obrigatória, esquecendo que nomes próprios femininos tornam o artigo opcional.",
+  "conhecimento": "Diante de nomes próprios femininos de pessoas próximas, a crase é facultativa quando o termo anterior exige a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-05",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase proibida entre palavras repetidas",
+  "dificuldade": 5,
+  "raciocinio": "Entre palavras idênticas repetidas, mesmo que sejam substantivos femininos, não existe artigo e a crase é sempre proibida.",
+  "enunciado": "Em “Os fiscais percorreram a rodovia de ponta a ponta e conversaram frente a frente com os condutores”, o emprego do acento grave em “frente à frente” seria facultativo, porque o substantivo “frente” é feminino e compõe uma locução adverbial de modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Entre palavras repetidas — como “ponta a ponta”, “frente a frente” e “gota a gota” —, a crase é sempre proibida, nunca facultativa. Nessas expressões não existe artigo definido antes da segunda palavra, aparecendo apenas a preposição “a”. O fato de “frente” ser um substantivo feminino não muda essa proibição.",
+  "pegadinha": "Aproximar a expressão “frente a frente” das locuções adverbiais femininas (como “à frente”) para sugerir que o acento grave seria permitido ou opcional.",
+  "conhecimento": "Não se emprega sinal indicativo de crase entre palavras repetidas, ainda que sejam femininas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-06",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase proibida antes de pronomes de tratamento iniciados por “Vossa” ou “Sua”",
+  "dificuldade": 5,
+  "raciocinio": "Pronomes de tratamento iniciados por “Vossa” ou “Sua” não admitem artigo definido, seja qual for o gênero da autoridade.",
+  "enunciado": "Caso o destinatário de um ofício seja uma autoridade do sexo feminino, torna-se obrigatório o emprego do sinal indicativo de crase no trecho “Encaminho à Vossa Senhoria o relatório mensal de ocorrências”, em razão da concordância de gênero com a pessoa a quem se dirige a comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os pronomes de tratamento iniciados por “Vossa” ou “Sua” não aceitam artigo definido antes deles, mesmo quando se referem a uma mulher. Por isso, existe apenas a preposição “a” exigida pelo verbo “encaminhar”, sem fusão com artigo. O correto é sempre “Encaminho a Vossa Senhoria”, sem acento grave.",
+  "pegadinha": "Vincular o pronome de tratamento a uma autoridade do sexo feminino para sugerir que a concordância de gênero passaria a exigir o artigo feminino e a crase.",
+  "conhecimento": "A crase é proibida antes de pronomes de tratamento iniciados por “Vossa” ou “Sua”, independentemente do gênero do destinatário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-07",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Palavras especiais: “distância” determinada e “terra” em oposição a bordo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “distância” vem especificada por medida (exige crase) e se “terra” significa chão firme sem especificação (proíbe crase).",
+  "enunciado": "Estão corretos quanto ao emprego do sinal indicativo de crase ambos os períodos a seguir: “O posto móvel foi posicionado à distância de trezentos metros do trevo” e “Após horas de patrulhamento fluvial, os agentes retornaram a terra antes do anoitecer”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, a palavra “distância” aparece determinada por uma medida exata (“de trezentos metros”), situação em que a crase é obrigatória. No segundo período, “terra” está empregada no sentido de chão firme, em oposição a estar embarcado no rio, e não vem especificada por nenhum termo. Quando “terra” tem esse sentido geral de chão firme sem especificação, não há artigo e a crase não ocorre.",
+  "pegadinha": "Usar “patrulhamento fluvial” em vez de mencionar “mar” literalmente, testando se o candidato reconhece o sentido de “terra” como chão firme em oposição a estar a bordo.",
+  "conhecimento": "Usa-se crase em “distância” quando ela vem determinada por número ou medida, e não se usa crase em “terra” quando equivale a chão firme sem especificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-08",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase em “à que” (preposição “a” + pronome demonstrativo “a”)",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o “a” antes de “que” equivale ao pronome demonstrativo “aquela”; se equivaler e o termo anterior pedir preposição “a”, a crase é obrigatória.",
+  "enunciado": "No período “A multa aplicada hoje é semelhante à que foi lavrada na semana passada”, o sinal indicativo de crase é obrigatório e resulta da fusão da preposição exigida pelo adjetivo “semelhante” com o pronome demonstrativo “a”, equivalente a “aquela”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O adjetivo “semelhante” pede a preposição “a” (algo é semelhante a outra coisa). Logo depois, aparece o pronome demonstrativo “a”, que retoma a palavra “multa” sem repeti-la e tem o mesmo sentido de “aquela” (“semelhante àquela que foi lavrada”). A junção dessa preposição “a” com o pronome demonstrativo “a” torna o acento grave obrigatório em “à que”.",
+  "pegadinha": "Induzir o candidato a lembrar apenas da proibição de crase antes do pronome relativo “que” e deixar passar que há um pronome demonstrativo “a” (= “aquela”) entre a preposição e o “que”.",
+  "conhecimento": "Há crase obrigatória em “à que” quando ocorre a fusão da preposição “a” com o pronome demonstrativo “a”, equivalente a “aquela”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-09",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Ausência de crase em “a que” (preposição + pronome relativo)",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o substantivo feminino já apareceu antes com seu artigo e “que” é apenas pronome relativo; sem demonstrativo “a” (= “aquela”), a crase é proibida.",
+  "enunciado": "No trecho “A norma a que o coordenador se referiu durante a reunião entrará em vigor amanhã”, deve-se empregar o sinal indicativo de crase em “a que”, pois o verbo “referir-se” exige a preposição “a” e o termo antecedente “norma” é um substantivo feminino definido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “referir-se” realmente exige a preposição “a”, mas o pronome relativo “que” não admite artigo nem existe pronome demonstrativo “a” nesse trecho, porque a palavra “norma” já veio antes com seu artigo. Assim, o “a” em “a que” é somente a preposição exigida pelo verbo, não havendo dois “a” para se fundirem. A crase só ocorreria se trocássemos “que” por “a qual” (“A norma à qual o coordenador se referiu”).",
+  "pegadinha": "Confundir “a que” (apenas preposição + pronome relativo, sem crase) com “à que” (com demonstrativo) ou com “à qual” (que admite artigo).",
+  "conhecimento": "Antes do pronome relativo “que”, sem pronome demonstrativo “a” (= “aquela”), ocorre apenas a preposição “a”, sendo proibida a crase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-10",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Paralelismo sintático no emprego da crase",
+  "dificuldade": 5,
+  "raciocinio": "Em pares ligados por “de... a...” ou “da... à...”, se o primeiro termo não tem artigo, o segundo também não leva crase; se o primeiro tem artigo, o segundo exige crase.",
+  "enunciado": "Por exigência de paralelismo sintático, é correto escrever “O posto funciona de terça a sexta-feira”, sem acento grave, mas torna-se obrigatório o uso da crase na construção “O posto funciona da terça à sexta-feira”, porque a presença do artigo definido no primeiro termo impõe o mesmo determinante no segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro exemplo, “de” aparece sozinho, sem artigo definido antes de “terça”, então o segundo termo também recebe apenas a preposição “a” (“a sexta-feira”), sem crase. Já no segundo exemplo, “da” junta a preposição “de” com o artigo feminino “a”, determinando o primeiro dia. Para manter o equilíbrio da estrutura (paralelismo), o segundo termo também recebe artigo, fundindo-se com a preposição em “à sexta-feira”.",
+  "pegadinha": "Pensar que “sexta-feira”, por ser palavra feminina, exigiria crase em qualquer construção, sem observar se o primeiro termo da sequência traz ou não artigo definido.",
+  "conhecimento": "O paralelismo sintático exige simetria de determinantes: sem artigo no primeiro termo (“de... a...”) não há crase no segundo; com artigo no primeiro (“da... à...”), a crase no segundo é obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-11",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Substantivo feminino singular em sentido genérico ou indeterminado (manchetes)",
+  "dificuldade": 5,
+  "raciocinio": "Quando o substantivo feminino singular aparece em sentido genérico, sem artigo (como em manchetes), há só preposição “a”, e a crase não é obrigatória.",
+  "enunciado": "Na manchete “Excesso de velocidade leva a revisão de limites em rodovias movimentadas”, a inserção do acento indicativo de crase em “a revisão” é obrigatória para corrigir erro gramatical, pois o verbo “levar”, nesse sentido, exige a preposição “a” antes de qualquer substantivo feminino singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “levar”, no sentido de resultar em, exige a preposição “a”, mas a crase só é obrigatória quando o substantivo feminino seguinte vem acompanhado de artigo definido. Na manchete, “revisão” está empregada de forma genérica e indeterminada, sem artigo, razão pela qual a frase está correta apenas com a preposição “a”. Portanto, não existe erro gramatical a corrigir, e é falso afirmar que a crase é obrigatória antes de qualquer substantivo feminino singular.",
+  "pegadinha": "Combinar a regência correta do verbo “levar” com a generalização de que todo substantivo feminino singular exigiria crase, ignorando o uso indeterminado típico de manchetes.",
+  "conhecimento": "Diante de substantivo feminino singular tomado em sentido genérico e sem artigo, como ocorre em manchetes, emprega-se apenas a preposição “a”, sem acento grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-12",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Contraste entre “daqui a” (futuro), artigo indefinido “uma” e hora exata “à uma hora”",
+  "dificuldade": 5,
+  "raciocinio": "Separe as três situações de “a uma”: tempo futuro (“daqui a”) e artigo indefinido não levam crase; apenas hora exata do relógio leva crase.",
+  "enunciado": "No período “A escolta partirá daqui a uma hora, pois o agente compareceu a uma reunião de alinhamento à uma hora da tarde”, todos os empregos de “a” e “à” seguem a norma-padrão, porque a crase ocorre apenas na indicação de hora exata, sendo vedada na expressão de tempo futuro e diante de artigo indefinido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “daqui a uma hora”, indica-se um prazo no futuro (duração de sessenta minutos), caso em que se usa apenas a preposição “a”, sem crase e sem “há”. Em “compareceu a uma reunião”, “uma” é artigo indefinido, o que impede o uso do artigo definido e proíbe a crase. Já em “à uma hora da tarde”, trata-se de hora exata determinada no relógio, situação em que ocorre fusão da preposição com o artigo feminino e o acento grave é obrigatório.",
+  "pegadinha": "Reunir três ocorrências visualmente parecidas com “uma” na mesma frase para testar se o aluno diferencia duração futura, artigo indefinido e hora exata.",
+  "conhecimento": "Não há crase em expressões de tempo futuro (“daqui a”) nem antes do artigo indefinido “uma”, mas o acento grave é obrigatório na indicação de hora exata (“à uma hora”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-01",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Infinitivo impessoal regido de preposição com fator de próclise",
+  "dificuldade": 5,
+  "raciocinio": "Verbo no infinitivo sem flexão e antecedido de preposição aceita pronome antes ou depois, mesmo com palavra negativa.",
+  "enunciado": "Na frase “Para não expor-se ao risco na pista, o condutor parou no acostamento”, a colocação do pronome oblíquo viola a norma-padrão, pois a palavra negativa “não” torna obrigatória a próclise e exige exclusivamente a forma “Para não se expor”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o verbo está no infinitivo sem flexão (terminado em -r, como “expor”) e vem depois de uma preposição como “para”, “de” ou “a”, o pronome pode ficar antes ou depois do verbo. Essa liberdade vale até mesmo quando existe uma palavra negativa, como “não”, no meio do caminho. Por isso, tanto “Para não expor-se” quanto “Para não se expor” seguem a norma-padrão.",
+  "pegadinha": "Afirmar que a palavra negativa sempre obriga a próclise, ignorando a exceção do infinitivo impessoal preposicionado.",
+  "conhecimento": "O infinitivo impessoal regido de preposição admite próclise ou ênclise mesmo na presença de fator atrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-02",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Infinitivo flexionado preposicionado e ênclise por eufonia com preposição “a”",
+  "dificuldade": 5,
+  "raciocinio": "Infinitivo flexionado com preposição admite próclise; já “a” + infinitivo não flexionado + “o/a/os/as” exige ênclise por eufonia.",
+  "enunciado": "O infinitivo flexionado regido de preposição admite próclise — como em “Por nos apresentarmos cedo, evitamos atrasos” —, mas o infinitivo não flexionado com a preposição “a” e o pronome “o” exige ênclise por eufonia, sendo correta “a orientá-lo” e incorreta “a o orientar”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro caso, “apresentarmos” é um infinitivo flexionado (conjugado para a pessoa “nós”) ligado à preposição “por”, contexto em que a próclise (“nos apresentarmos”) é adequada. No segundo caso, o infinitivo não flexionado (“orientar”) vem depois da preposição “a” com o pronome “o”. Para evitar o choque sonoro desagradável de “a o orientar” (eufonia), a norma-padrão determina a ênclise, gerando “a orientá-lo”.",
+  "pegadinha": "Achar que todo infinitivo preposicionado tem colocação sempre facultativa e esquecer a exigência de ênclise por eufonia com a preposição “a” e os pronomes “o(s)” e “a(s)”.",
+  "conhecimento": "O infinitivo flexionado regido de preposição admite próclise, mas o infinitivo não flexionado com a preposição “a” e pronomes “o(s)/a(s)” impõe ênclise por eufonia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-03",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Colocação com gerúndio precedido ou não da preposição “em”",
+  "dificuldade": 5,
+  "raciocinio": "Preposição “em” + gerúndio obriga próclise; gerúndio sem “em” (ainda mais após vírgula) pede ênclise.",
+  "enunciado": "No período “Em se tratando de carga perigosa, a equipe redobrou a cautela, mantendo-se atenta ao perímetro”, trocar “Em se tratando” por “Em tratando-se” e “mantendo-se” por “se mantendo” preserva a correção gramatical, pois o gerúndio admite indiferentemente próclise ou ênclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O gerúndio (verbo terminado em -ndo) segue duas regras opostas conforme a presença da preposição “em”. Quando aparece a preposição “em” antes do gerúndio, o pronome deve vir antes do verbo (“Em se tratando”), tornando errada a forma “Em tratando-se”. Sem a preposição “em” — e ainda logo após uma vírgula —, o pronome vai depois do verbo (“mantendo-se”), de modo que “se mantendo” também desrespeita a norma-padrão.",
+  "pegadinha": "Generalizar que o gerúndio sempre permite escolha livre entre próclise e ênclise, misturando os dois casos opostos.",
+  "conhecimento": "Usa-se próclise obrigatória em “em” + gerúndio e ênclise no gerúndio sem a preposição “em”, especialmente após vírgula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-04",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Advérbio com e sem vírgula combinado com verbo no futuro do pretérito",
+  "dificuldade": 5,
+  "raciocinio": "Advérbio sem vírgula exige próclise; vírgula neutraliza a atração e, como verbo no futuro não aceita ênclise, impõe-se mesóclise.",
+  "enunciado": "As frases “Ontem nos entregaram o laudo” e “Possivelmente, enviar-nos-iam o laudo amanhã” seguem a norma-padrão: na primeira, o advérbio sem vírgula impõe próclise; na segunda, a vírgula neutraliza a atração e, por haver verbo no futuro, impõe-se a mesóclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O advérbio sem pausa atrai o pronome para antes do verbo, como em “Ontem nos entregaram”. Já quando há vírgula depois do advérbio, essa pausa afasta o pronome e impede a próclise. Como o verbo “enviariam” está no futuro do pretérito — tempo que não aceita pronome no final —, a única colocação possível segundo a norma-padrão é colocar o pronome no meio do verbo, em mesóclise (“enviar-nos-iam”).",
+  "pegadinha": "Achar que a vírgula após o advérbio libera a ênclise em qualquer verbo, esquecendo que verbos no futuro rejeitam ênclise e exigem mesóclise.",
+  "conhecimento": "A vírgula neutraliza a atração do advérbio; se o verbo seguinte estiver no futuro do presente ou do pretérito, impõe-se a mesóclise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-05",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Orações coordenadas alternativas e pronomes indefinidos como fatores atrativos",
+  "dificuldade": 5,
+  "raciocinio": "Conjunções alternativas (“ou... ou...”) e pronomes indefinidos (“alguém”, “ninguém”, “todos”) atraem o pronome obrigatoriamente.",
+  "enunciado": "Nas frases “Ou o motorista reduz a marcha, ou expõe-se a uma colisão” e “Alguém entregou-lhe a notificação no posto”, a ênclise segue a norma-padrão, pois nem conjunções coordenativas nem pronomes na função de sujeito funcionam como palavras atrativas de próclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas frases violam a norma-padrão porque exigem próclise obrigatória. Nas orações coordenadas alternativas, marcadas por pares como “ou... ou...”, o pronome precisa vir antes do verbo (“ou se expõe”). Da mesma forma, pronomes indefinidos como “alguém”, “ninguém” e “todos” atraem o pronome mesmo quando são o sujeito da frase, exigindo “Alguém lhe entregou”.",
+  "pegadinha": "Confundir conjunções coordenativas alternativas com aditivas ou adversativas e tratar pronome indefinido sujeito como se fosse um substantivo comum.",
+  "conhecimento": "Orações coordenadas alternativas e pronomes indefinidos são fatores obrigatórios de próclise, ainda que o pronome indefinido seja o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-06",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Próclise com pronomes demonstrativos e interrogativos prevalecendo sobre a mesóclise",
+  "dificuldade": 5,
+  "raciocinio": "Pronome demonstrativo e pronome interrogativo atraem o pronome, e a próclise obrigatória sempre prevalece sobre a mesóclise.",
+  "enunciado": "Em “Isso me preocuparia durante a operação” e “Quem nos orientará no desvio?”, a próclise é obrigatória e impede a mesóclise, ainda que os verbos estejam no futuro, pois pronomes demonstrativos e interrogativos atraem o pronome oblíquo átono.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Verbos no futuro do presente (“orientará”) ou no futuro do pretérito (“preocuparia”) só aceitam mesóclise quando não existe nenhuma palavra atrativa antes deles. Como “Isso” é pronome demonstrativo e “Quem” é pronome interrogativo, ambos puxam o pronome oblíquo para antes do verbo. Diante de fator atrativo, a próclise sempre vence a mesóclise, tornando incorretas formas como “Isso preocupar-me-ia” e “Quem orientar-nos-á?”.",
+  "pegadinha": "Achar que verbo no futuro impõe mesóclise mesmo depois de “isso” ou “quem”, esquecendo que demonstrativos e interrogativos atraem o pronome.",
+  "conhecimento": "Pronomes demonstrativos e interrogativos obrigam a próclise, que prevalece sobre a mesóclise nos verbos no futuro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-07",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Futuro do subjuntivo com conjunção subordinativa e limites da mesóclise",
+  "dificuldade": 5,
+  "raciocinio": "Futuro do subjuntivo com “quando” exige próclise e nunca admite mesóclise, que só existe no futuro do presente e no futuro do pretérito.",
+  "enunciado": "No período “Quando concluir-se a perícia, a pista será liberada”, o desvio de colocação pronominal ocorre exclusivamente porque o verbo está conjugado no futuro sem palavra negativa anterior, o que exigiria o emprego da mesóclise em vez da ênclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase realmente tem erro de colocação pronominal, mas o motivo é outro: a conjunção subordinativa “quando” exige próclise obrigatória antes do verbo no futuro do subjuntivo (“Quando se concluir a perícia”). Além disso, a mesóclise só existe no futuro do presente e no futuro do pretérito do indicativo, nunca no futuro do subjuntivo. Também é incorreto limitar a próclise apenas às palavras negativas, pois várias outras classes atuam como fatores atrativos.",
+  "pegadinha": "Confundir o futuro do subjuntivo com os futuros do indicativo e afirmar que o erro seria falta de mesóclise, quando na verdade falta próclise.",
+  "conhecimento": "O futuro do subjuntivo antecedido de conjunções como “quando” ou “se” exige próclise obrigatória e nunca admite mesóclise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-08",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Próclise em orações optativas e exclamativas",
+  "dificuldade": 5,
+  "raciocinio": "Frases que expressam desejo (optativas) e frases exclamativas pedem próclise mesmo sem negação ou conjunção subordinativa.",
+  "enunciado": "Em “Bons ventos te acompanhem na jornada!” e “Que alívio nos trouxe aquela notícia!”, a próclise atende à norma-padrão mesmo sem palavra negativa ou conjunção subordinativa, pois orações optativas e exclamativas exigem o pronome antes do verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira frase é uma oração optativa, ou seja, expressa um desejo, e a segunda é uma oração exclamativa. Nesses dois tipos de frase, a norma-padrão determina o uso do pronome oblíquo átono antes do verbo (próclise), mesmo sem haver “não”, advérbio ou conjunção subordinativa. Assim, “te acompanhem” e “nos trouxe” obedecem rigorosamente à gramática.",
+  "pegadinha": "Julgar que a ausência de palavra negativa, advérbio ou conjunção impediria a próclise em frases com sujeito nominal como “Bons ventos”.",
+  "conhecimento": "Orações optativas (de desejo) e orações exclamativas exigem o emprego da próclise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-09",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Frases imperativas afirmativas e negativas",
+  "dificuldade": 5,
+  "raciocinio": "Imperativo afirmativo sem atrativo exige ênclise; imperativo negativo traz palavra negativa e obriga próclise.",
+  "enunciado": "Nas frases imperativas, a norma-padrão impõe sempre a ênclise para reforçar a ordem dirigida ao interlocutor, razão pela qual tanto “Aproxime-se do balcão” quanto “Não aproxime-se da faixa interditada” obedecem às regras de colocação pronominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ênclise é obrigatória apenas no imperativo afirmativo sem palavra atrativa, como em “Aproxime-se do balcão”, que ainda começa a frase pelo verbo. Quando o comando é negativo, a presença da palavra “não” funciona como fator atrativo e obriga a próclise. Por isso, a segunda frase está incorreta e deveria ser escrita como “Não se aproxime da faixa interditada”.",
+  "pegadinha": "Usar a generalização “sempre” para estender a regra do imperativo afirmativo ao imperativo negativo.",
+  "conhecimento": "O imperativo afirmativo exige ênclise, mas o imperativo negativo impõe próclise por causa da palavra negativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-10",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Locução verbal com verbo auxiliar + preposição + infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Sem começar por verbo, cabem três posições (antes do auxiliar, antes ou depois do infinitivo); começando por verbo, não se inicia com pronome.",
+  "enunciado": "Na frase “O servidor se há de empenhar no serviço”, cabem também “O servidor há de se empenhar” e “O servidor há de empenhar-se”; contudo, suprimindo-se o sujeito para iniciar o período pelo auxiliar, apenas as duas últimas colocações permanecem corretas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando a frase não começa pelo verbo e não há palavra atrativa, a locução com preposição (“há de empenhar”) permite três posições para o pronome: antes do auxiliar (“se há de empenhar”), antes do infinitivo (“há de se empenhar”) ou depois do infinitivo (“há de empenhar-se”). Se retirarmos o sujeito “O servidor”, a primeira opção vira “Se há de empenhar”, o que é proibido porque não se inicia oração com pronome oblíquo átono. Restam, portanto, somente “Há de se empenhar” e “Há de empenhar-se”.",
+  "pegadinha": "Achar que a preposição “de” impede o pronome antes do infinitivo ou esquecer que a supressão do sujeito inviabiliza a próclise ao verbo auxiliar.",
+  "conhecimento": "Em auxiliar + preposição + infinitivo, a próclise ao auxiliar só é admitida se a oração não começar pelo pronome oblíquo átono.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-11",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Locução verbal com particípio e mesóclise no verbo auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Verbo no particípio nunca admite ênclise; com auxiliar no futuro em início de frase, usa-se mesóclise no auxiliar.",
+  "enunciado": "Nas locuções verbais formadas por verbo auxiliar e particípio, admite-se a ênclise ao particípio quando a frase começa pelo auxiliar no futuro, motivo pelo qual “Terão concluído-se as vistorias” equivale em correção a “Ter-se-ão concluído as vistorias”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Verbos no particípio (como “concluído”, “feito” ou “aberto”) nunca admitem ênclise na norma-padrão, independentemente do tempo do verbo auxiliar. Por isso, “Terão concluído-se” é sempre incorreta. Como a frase começa pelo auxiliar “terão”, no futuro do presente, e não há palavra atrativa, a forma adequada é a mesóclise no verbo auxiliar: “Ter-se-ão concluído as vistorias”.",
+  "pegadinha": "Estender ao particípio a regra que permite ênclise ao verbo principal no infinitivo ou no gerúndio.",
+  "conhecimento": "O particípio nunca admite ênclise; em locução iniciada por auxiliar no futuro sem fator atrativo, emprega-se a mesóclise no auxiliar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-12",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Locução verbal com verbo auxiliar + gerúndio e proibição de pronome no início da frase",
+  "dificuldade": 5,
+  "raciocinio": "Em auxiliar + gerúndio sem atrativo, cabem próclise ao auxiliar, ênclise ao auxiliar e ênclise ao gerúndio; iniciando por verbo, não se inicia com pronome.",
+  "enunciado": "Em “O tráfego estava-se normalizando”, cabem também “O tráfego se estava normalizando” e “O tráfego estava normalizando-se”; já ao suprimir o sujeito e iniciar pelo auxiliar, proíbe-se a próclise ao auxiliar, sendo corretas “Estava se normalizando” e “Estava normalizando-se”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na locução formada por verbo auxiliar mais gerúndio, quando a frase tem sujeito antes do verbo e não há palavra atrativa, o pronome pode ficar antes do auxiliar (“se estava normalizando”), depois do auxiliar com hífen (“estava-se normalizando”) ou depois do gerúndio (“estava normalizando-se”). Já quando o período começa diretamente pelo verbo, a norma-padrão proíbe abrir a frase com pronome oblíquo átono (“Se estava normalizando”). Nesse caso, aceitam-se formas como “Estava se normalizando” e “Estava normalizando-se”.",
+  "pegadinha": "Achar que o pronome solto entre auxiliar e gerúndio seria proibido no início de frase ou esquecer que a próclise ao auxiliar deixa de valer sem o sujeito anteposto.",
+  "conhecimento": "Em auxiliar + gerúndio sem fator atrativo, a próclise ao auxiliar só é admitida se a frase não começar pelo pronome oblíquo átono.",
+  "origem": "inedita"
  }
 ];

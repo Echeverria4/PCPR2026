@@ -2305,6 +2305,86 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "ce-pol-transito-04-12-1",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Motorista profissional",
+  "subassunto": "Responsabilidade pelos dados do tacógrafo",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem é dono do aparelho de quem responde pelas informações.",
+  "enunciado": "Ainda que o caminhão e o registrador instantâneo inalterável de velocidade e tempo pertençam a uma transportadora, o CTB atribui ao condutor a guarda, a preservação e a exatidão das informações contidas nesse equipamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 67-E, § 4º, do CTB diz que essas três tarefas são “de responsabilidade do condutor”. A lei não olha quem comprou o aparelho. Quem está ao volante é quem produz os dados e pode evitar que sejam perdidos ou adulterados.",
+  "pegadinha": "Achar que o dono do equipamento responde pelos dados.",
+  "conhecimento": "Guarda, preservação e exatidão dos dados do tacógrafo são do condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-04-14-1",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Motorista profissional",
+  "subassunto": "Fracionamento do descanso no ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar o prazo e depois desconfiar do “único período”.",
+  "enunciado": "No transporte rodoviário coletivo de passageiros, os 30 minutos de descanso devidos a cada 4 horas de condução devem ser cumpridos em um único período, pois o fracionamento é próprio do transporte de carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 67-C, § 1º-A, do CTB prevê os 30 minutos a cada 4 horas na condução do veículo de passageiros e permite fracionar tanto o descanso quanto o tempo de direção. O fracionamento também existe no transporte de carga (§ 1º), mas não é exclusivo dele.",
+  "pegadinha": "Dar o prazo certo do ônibus e negar o fracionamento.",
+  "conhecimento": "No ônibus, 30 minutos a cada 4 horas, com fracionamento permitido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-04-15-1",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Motorista profissional",
+  "subassunto": "Conceito de tempo de direção",
+  "dificuldade": 5,
+  "raciocinio": "Somar apenas os trechos em que ele dirigiu.",
+  "enunciado": "Um motorista profissional de carga dirigiu por 3 horas até um depósito, ficou 2 horas acompanhando a conferência da mercadoria e dirigiu por mais 2 horas até o destino. Nessa situação, seu tempo de direção, para os fins do CTB, foi de 7 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tempo de direção é apenas o período em que o condutor está efetivamente ao volante, em curso entre a origem e o destino (art. 67-C, § 4º, do CTB). São 3 + 2 = 5 horas. As 2 horas no depósito podem ser tempo de trabalho, mas não são tempo de direção.",
+  "pegadinha": "Somar toda a jornada como se fosse tempo ao volante.",
+  "conhecimento": "Só conta como tempo de direção o período ao volante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-04-18-1",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Motorista profissional",
+  "subassunto": "Veículos alcançados pela infração de tempo de direção",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o tipo de veículo, e não só a profissão.",
+  "enunciado": "Um motorista contratado por uma empresa para conduzir automóvel de passeio dirigiu por 6 horas seguidas em rodovia. Nessa situação, não se configura a infração do CTB por desrespeito ao tempo de permanência ao volante, que pressupõe veículo de transporte de carga ou coletivo de passageiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração do art. 230, XXIII, do CTB só existe “quando se tratar de veículo de transporte de carga ou coletivo de passageiros”. Ser pago para dirigir não basta, porque a lei olha também o tipo de veículo. O automóvel de passeio fica fora dessa regra, embora dirigir cansado seja sempre perigoso.",
+  "pegadinha": "Achar que basta ser motorista contratado para valer o limite de 5 horas e meia.",
+  "conhecimento": "A infração de tempo ao volante exige veículo de carga ou coletivo de passageiros.",
+  "origem": "inedita"
+ },
+ {
   "id": "ce-pol-transito-05-01-1",
   "materia": "transito",
   "aula": "transito-05",
@@ -5125,6 +5205,66 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "ce-pol-transito-08-25-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Excesso de tempo ao volante em veículo alheio",
+  "dificuldade": 5,
+  "raciocinio": "Separar autoria da infração de pagamento da multa.",
+  "enunciado": "Um motorista empregado excedeu o tempo máximo de direção ao conduzir o caminhão de seu empregador. Nessa situação, a infração é de responsabilidade do condutor, embora a notificação da multa seja enviada ao proprietário, a quem cabe o pagamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O excesso de tempo é ato praticado na direção do veículo, e por ele responde o condutor (arts. 257, § 3º, e 67-E, § 1º, do CTB). Já a notificação da multa imposta ao condutor vai para o proprietário, que é o responsável pelo pagamento (art. 282, § 3º). São duas coisas diferentes: responder pela infração e pagar a multa.",
+  "pegadinha": "Achar que quem paga a multa é quem cometeu a infração.",
+  "conhecimento": "O condutor responde pela infração, e o proprietário recebe a notificação e paga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-26-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Conservação do veículo emprestado",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a falta é do carro ou do jeito de dirigir.",
+  "enunciado": "Um carro emprestado foi flagrado com os pneus gastos, enquanto era conduzido por pessoa habilitada que não era a dona. Nessa situação, a responsabilidade pela infração é do condutor, que aceitou dirigir o veículo em mau estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ao proprietário cabe sempre a responsabilidade pela infração referente à conservação do veículo (art. 257, § 2º, do CTB). Emprestar o carro não muda isso. O condutor responde pelos atos que pratica na direção, como o excesso de velocidade (§ 3º).",
+  "pegadinha": "Passar ao condutor uma infração que é da conservação do veículo.",
+  "conhecimento": "Conservação do veículo é sempre do proprietário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-08-27-1",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "Falta de indicação do condutor",
+  "dificuldade": 5,
+  "raciocinio": "Seguir a ordem da lei: primeiro o principal condutor.",
+  "enunciado": "Não sendo identificado o infrator e vencido o prazo de 30 dias sem indicação do condutor, a responsabilidade pela infração recai sobre o principal condutor registrado do veículo e só alcança o proprietário se não houver principal condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 257, § 7º, do CTB dá 30 dias, contados da notificação da autuação, para apresentar o condutor. Sem a indicação, responde pela infração o principal condutor ou, em sua ausência, o proprietário. O principal condutor é quem o dono cadastrou como motorista habitual.",
+  "pegadinha": "Achar que a responsabilidade vai direto para o proprietário.",
+  "conhecimento": "Sem indicação em 30 dias: principal condutor e, na falta dele, o proprietário.",
+  "origem": "inedita"
+ },
+ {
   "id": "ce-pol-transito-09-01-1",
   "materia": "transito",
   "aula": "transito-09",
@@ -6282,6 +6422,26 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "explicacao": "O art. 171 do CTB pune quem usa o veículo para arremessar água ou detritos sobre pedestres ou outros veículos. A penalidade é a multa.",
   "pegadinha": "Achar que se trata só de falta de educação, sem punição.",
   "conhecimento": "Arremesso de água ou detritos (art. 171 do CTB).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-09-37-1",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Motorista profissional",
+  "subassunto": "Reincidência no excesso de tempo ao volante",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a repetição sobe só um degrau.",
+  "enunciado": "Um motorista profissional de carga autuado por exceder o tempo de direção, e que havia cometido infração igual oito meses antes, terá a nova infração convertida de média em gravíssima, mantida a retenção do veículo para cumprimento do descanso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A infração do art. 230, XXIII, do CTB nasce média. Se o condutor cometeu infração igual nos últimos 12 meses, ela é convertida automaticamente em grave, e não em gravíssima (art. 230, § 1º). A retenção do veículo para cumprir o descanso continua valendo.",
+  "pegadinha": "Aumentar dois degraus de uma vez: de média para gravíssima.",
+  "conhecimento": "Excesso de tempo ao volante repetido em 12 meses vira infração grave.",
   "origem": "inedita"
  },
  {
@@ -10302,6 +10462,1986 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "explicacao": "As autoridades podem consultar o livro, mas não retirar os registros físicos do estabelecimento (Res. 969 do Contran). O livro precisa ficar ali para as anotações de cada saída.",
   "pegadinha": "O poder de fiscalizar inclui examinar, mas não levar o livro embora.",
   "conhecimento": "Livro da PIV-Exp: consulta sim, retirada não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-01-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Cobertura da carga",
+  "dificuldade": 5,
+  "raciocinio": "A cobertura é obrigação própria. O derramamento é outra infração, mais grave. Aqui falta a lona, então já há infração.",
+  "enunciado": "Um caminhão com guardas laterais fechadas transporta calcário solto, sem lona. Ainda que nenhum grão caia na via, a conduta é infração, pois a carga a granel deve viajar totalmente coberta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, da Resolução 946 manda cobrir toda a carga com lona ou dispositivo similar. A falta da cobertura já é infração do art. 230, IX ou X. Se a carga também cair na via, entra o art. 231, II.",
+  "pegadinha": "Achar que a infração só nasce quando a carga cai na pista.",
+  "conhecimento": "Dever de cobrir totalmente a carga a granel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-01-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Cobertura da carga",
+  "dificuldade": 5,
+  "raciocinio": "A norma exige resultado: carga toda coberta e lona presa. O modo de puxar a lona é livre entre os três tipos.",
+  "enunciado": "No transporte de sólidos a granel, a lona deve ter acionamento mecânico ou automático, vedado o manual, por não garantir a cobertura total da carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, I, da Resolução 946 aceita os três tipos de acionamento: manual, mecânico ou automático. O que importa é a lona cobrir toda a carga, estar presa à carroceria e em bom estado.",
+  "pegadinha": "A proibição do acionamento manual foi inventada.",
+  "conhecimento": "Tipos de acionamento da lona.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-02-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Limites da carroceria",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte duas coisas: passou da carroceria? Passou das dimensões? Só a primeira: art. 235. As duas: art. 231, IV.",
+  "enunciado": "Um caminhão leva cascalho acima dos limites da carroceria, mas o conjunto não passa de nenhum limite de dimensões do Contran. Nesse caso, a infração é a de transitar com dimensões superiores às permitidas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se a carga passa só dos limites da carroceria, a infração é a do art. 235 do CTB. A do art. 231, IV, exige que também seja superado um limite de dimensões. É o que separa os incisos do art. 4º da Resolução 946.",
+  "pegadinha": "Trocar o art. 235 pelo art. 231, IV.",
+  "conhecimento": "Diferença entre exceder a carroceria e exceder as dimensões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-02-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Limites da carroceria",
+  "dificuldade": 5,
+  "raciocinio": "Excesso duplo leva ao art. 231, IV. A medida desse inciso é a retenção para regularização.",
+  "enunciado": "Se a carga a granel ultrapassa ao mesmo tempo os limites da carroceria e um dos limites de dimensões do Contran, o enquadramento é o do art. 231, IV, do CTB, com retenção do veículo para regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º da Resolução 946 leva os dois excessos juntos ao art. 231, IV, infração grave. Se o excesso fosse só na carroceria, seria o art. 235, com retenção para transbordo.",
+  "pegadinha": "Confundir a retenção para regularização com a retenção para transbordo.",
+  "conhecimento": "Enquadramento do excesso duplo no granel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-03-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Cana-de-açúcar",
+  "dificuldade": 5,
+  "raciocinio": "A cana de 2,80 m fica entre 1,50 m e 3,00 m. A distância de 1,40 m é menor que 1,50 m. Tudo certo.",
+  "enunciado": "Uma carga de cana inteira, com 2,80 m de comprimento, presa por cordas a cada 1,40 m, atende às medidas da regra especial de amarração da cana-de-açúcar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º da Resolução 946 aceita corda só para a cana inteira, de 1,50 m a 3,00 m. A distância entre as cordas é de no máximo 1,50 m. As duas medidas do caso estão dentro do limite.",
+  "pegadinha": "Inverter a medida da cana com a distância entre as cordas.",
+  "conhecimento": "Medidas da cana inteira e da amarração com corda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-03-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Cana-de-açúcar",
+  "dificuldade": 5,
+  "raciocinio": "A exceção depende do tamanho da cana. Picada, ela vira carga fragmentada comum, e corda não segura pedaço solto.",
+  "enunciado": "A cana-de-açúcar picada pode ser transportada apenas com amarração por cordas, desde que a distância entre elas não ultrapasse 1,50 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A corda é permitida só para a cana inteira, de 1,50 m a 3,00 m (art. 3º da Resolução 946). A cana picada segue a regra geral do granel: carroceria que segure os pedaços e cobertura total.",
+  "pegadinha": "Aplicar à cana picada a regra feita para a cana inteira.",
+  "conhecimento": "Alcance da exceção da cana inteira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-04-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Conceito de granel",
+  "dificuldade": 5,
+  "raciocinio": "Procure a embalagem. Se há saco, caixa ou fardo, não é granel, mesmo que o produto seja grão.",
+  "enunciado": "O milho em grãos, ensacado e empilhado sobre a carroceria, é considerado sólido a granel, pois a resolução define esse tipo de carga pela natureza do produto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O que define o granel é o modo de transporte: a carga vai solta, direto na carroceria e sem embalagem (art. 2º, § 3º, da Resolução 946). Ensacado, o milho deixa de ser granel e segue as regras de amarração.",
+  "pegadinha": "Olhar para o produto e esquecer a embalagem.",
+  "conhecimento": "Conceito de sólido a granel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-04-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Transporte de carga a granel",
+  "subassunto": "Conceito de granel",
+  "dificuldade": 5,
+  "raciocinio": "Tanto faz se o produto foi processado. Como ele vai solto e sem embalagem, é granel.",
+  "enunciado": "O adubo industrializado, levado solto e diretamente na carroceria, é sólido a granel, embora não seja um produto em estado natural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 3º, da Resolução 946 inclui a carga transformada e a carga in natura. Basta ser sólida, fragmentada ou em grãos e ir na carroceria sem embalagem.",
+  "pegadinha": "Pensar que granel é só o produto que vem direto da natureza.",
+  "conhecimento": "Carga transformada também pode ser granel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-05-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Uso de corda",
+  "dificuldade": 5,
+  "raciocinio": "O fator de 2 vezes o peso vale para os dispositivos permitidos. A corda é proibida antes mesmo de se medir a resistência.",
+  "enunciado": "Na falta de cintas, o transportador pode amarrar caixas de ferragens com cordas, desde que elas sejam novas, estejam tensionadas e suportem o dobro do peso da carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 3º, da Resolução 945 proíbe a corda como dispositivo de amarração, seja qual for a resistência dela. O uso vai ao art. 230, IX, do CTB. Os dispositivos aceitos são cintas, correntes ou cabos de aço.",
+  "pegadinha": "Usar o fator de segurança de 2 vezes o peso para salvar a corda.",
+  "conhecimento": "Proibição da corda na amarração de carga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-05-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Uso de corda",
+  "dificuldade": 5,
+  "raciocinio": "Separe as funções: segurar a carga, não pode. Prender a lona, pode.",
+  "enunciado": "A corda, proibida como dispositivo de amarração de carga, pode ser usada para fixar a lona de cobertura, quando essa lona for exigível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a ressalva do art. 4º, § 3º, da Resolução 945. A corda não segura a carga, mas pode prender a lona.",
+  "pegadinha": "Entender que a proibição da corda é total.",
+  "conhecimento": "Única função da corda na Resolução 945.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-06-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Tensionamento",
+  "dificuldade": 5,
+  "raciocinio": "Cinta frouxa não é cinta ausente nem estragada. Frouxa: art. 169. Ausente ou em mau estado: art. 230, IX.",
+  "enunciado": "Um caminhão é parado com cintas em bom estado, mas frouxas depois de 150 km de viagem. A conduta é infração leve, e o dever de reapertá-las no percurso era do condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 2º, da Resolução 945 manda o condutor conferir e reapertar os dispositivos durante a viagem. Circular com eles frouxos leva ao art. 169 do CTB, infração leve (art. 11, I).",
+  "pegadinha": "Levar a cinta frouxa ao art. 230, IX, que é grave.",
+  "conhecimento": "Dever do condutor e enquadramento da amarração frouxa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-06-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Tensionamento",
+  "dificuldade": 5,
+  "raciocinio": "O item erra duas vezes: na pessoa e no momento. Quem está com a carga durante a viagem é o condutor.",
+  "enunciado": "O dever de verificar o aperto dos dispositivos de amarração se esgota na saída do veículo, momento em que o embarcador confere a carga e responde por ela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A conferência é periódica, durante o percurso, e cabe ao condutor (art. 4º, § 2º, da Resolução 945). A trepidação da viagem afrouxa as cintas, por isso não basta olhar na saída.",
+  "pegadinha": "Trocar o condutor pelo embarcador e o percurso pela saída.",
+  "conhecimento": "Quem confere a amarração e quando.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-07-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Guardas laterais rebatíveis",
+  "dificuldade": 5,
+  "raciocinio": "Existe espaço interno? Cinta por dentro. Não existe? A passagem por fora é aceita.",
+  "enunciado": "Em carroceria aberta de guardas laterais rebatíveis, as cintas podem passar pelo lado externo quando a carga ocupa todo o espaço interno e não deixa passagem por dentro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é passar o dispositivo pelo lado de dentro das guardas. O art. 6º, § 2º, da Resolução 945 abre exceção para a carga que ocupa todo o espaço e impede essa passagem.",
+  "pegadinha": "Tratar a proibição do lado externo como absoluta.",
+  "conhecimento": "Exceção para a passagem externa das cintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-07-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Guardas laterais rebatíveis",
+  "dificuldade": 5,
+  "raciocinio": "A guarda rebatível pode ceder com a força da cinta. Por isso, o lado externo só vale quando não há passagem interna.",
+  "enunciado": "Havendo espaço livre entre a carga e as guardas laterais rebatíveis, as cintas podem passar pelo lado externo, desde que estejam tensionadas e presas ao chassi.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com espaço entre a carga e as guardas, a cinta deve passar por dentro (art. 6º, § 1º, da Resolução 945). Passar por fora leva ao art. 230, X, do CTB. Apertar bem a cinta não corrige a passagem errada.",
+  "pegadinha": "O bom tensionamento é usado para esconder a passagem proibida.",
+  "conhecimento": "Regra do lado interno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-08-1",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Sider e baú",
+  "dificuldade": 5,
+  "raciocinio": "Lona cede, parede rígida não. O sider depende da amarração, e o baú pode contar com as paredes.",
+  "enunciado": "No veículo do tipo sider, as lonas laterais bem tensionadas funcionam como contenção da carga, o que torna opcionais os pontos internos de amarração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º da Resolução 945 diz que a lona lateral do sider não é estrutura de contenção. Por isso, ele precisa de pontos de amarração em número suficiente. Pontos opcionais são os do baú fechado (art. 10).",
+  "pegadinha": "Aplicar ao sider a regra do baú de paredes rígidas.",
+  "conhecimento": "Diferença entre sider e carroceria fechada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-22-08-2",
+  "materia": "transito",
+  "aula": "transito-22",
+  "topico": "Amarração de carga",
+  "subassunto": "Sider e baú",
+  "dificuldade": 5,
+  "raciocinio": "O baú frigorífico tem paredes rígidas dos lados. Elas seguram a carga, então o ponto interno é opcional.",
+  "enunciado": "Em um baú frigorífico, as paredes podem servir de contenção da carga, e a existência de pontos internos de amarração é opcional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da Resolução 945 trata assim as carrocerias inteiramente fechadas: furgão de carga geral, baú isotérmico e baú frigorífico.",
+  "pegadinha": "Exigir do baú os pontos obrigatórios do sider.",
+  "conhecimento": "Contenção em carroceria inteiramente fechada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-01-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Prazo de circulação",
+  "dificuldade": 5,
+  "raciocinio": "A nota tem data de saída? Conte dela. Só na falta dela você usa a emissão.",
+  "enunciado": "Um carro novo, vendido a cliente final, sai de uma concessionária da Região Sul com DANFe emitido no dia 2 e saída anotada no dia 5. O prazo de 15 dias consecutivos para circular sem registro começa no dia 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo conta da data de saída anotada no DANFe, aqui o dia 5 (art. 4º, § 2º, da Resolução 911). A data de emissão só serve quando a nota não traz a data de saída (§ 7º).",
+  "pegadinha": "Trocar a data de saída pela data de emissão.",
+  "conhecimento": "Início do prazo do veículo novo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-01-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Prazo de circulação",
+  "dificuldade": 5,
+  "raciocinio": "Regra geral: 15. Região Norte: 30. Os dois prazos são em dias corridos, e 30 é o dobro de 15.",
+  "enunciado": "Nos Estados da Região Norte, o veículo novo vendido a cliente final pode circular antes do registro por 30 dias consecutivos, o dobro do prazo previsto para o restante do País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º da Resolução 911 fixa 15 dias consecutivos como regra e 30 dias consecutivos na Região Norte. As distâncias e as condições de acesso explicam o prazo maior.",
+  "pegadinha": "Pensar em dias úteis ou aplicar 15 dias em todo lugar.",
+  "conhecimento": "Prazos de 15 e 30 dias consecutivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-02-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Veículo inacabado",
+  "dificuldade": 5,
+  "raciocinio": "O DANFe resolve o documento, não o horário. Às 21h é noite, então há infração.",
+  "enunciado": "Um chassi novo inacabado circula às 21h, do fabricante ao encarroçador, com DANFe regular. A conduta é infração, pois o veículo inacabado só pode circular durante o dia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, da Resolução 911 só admite o inacabado em período diurno. À noite, a infração é a do art. 187, I, do CTB, de natureza média (art. 11, II).",
+  "pegadinha": "Achar que a nota fiscal regular libera qualquer horário.",
+  "conhecimento": "Horário de circulação do veículo inacabado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-02-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Veículo inacabado",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro classifique: acabado ou inacabado? O acabado sai pronto da fábrica e tem luzes e equipamentos, por isso roda também à noite.",
+  "enunciado": "O veículo novo acabado, sem registro e com DANFe regular, só pode seguir ao Município de destino durante o dia, pois a restrição de horário alcança todo veículo novo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A restrição ao período diurno é do veículo inacabado e da remonta. O veículo novo acabado, com o documento e dentro do prazo, não tem essa trava de horário na Resolução 911.",
+  "pegadinha": "Estender ao acabado a regra do inacabado.",
+  "conhecimento": "Diferença entre veículo acabado e inacabado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-03-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Transporte remunerado",
+  "dificuldade": 5,
+  "raciocinio": "O prazo e o tempo da prorrogação estão certos. O erro está no motivo exigido.",
+  "enunciado": "A ATV, que permite o transporte remunerado em veículo novo antes do registro, vale 15 dias e pode ser prorrogada por igual período, a simples pedido do comprador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A prorrogação só cabe por motivo de força maior, pelo mesmo órgão que emitiu a autorização (art. 6º, I, da Resolução 911). O simples pedido não basta.",
+  "pegadinha": "Trocar a força maior pela vontade do comprador.",
+  "conhecimento": "Prazo e prorrogação da ATV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-03-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Transporte remunerado",
+  "dificuldade": 5,
+  "raciocinio": "A ATV tem dois requisitos: veículo novo e acabado. O chassi inacabado não cumpre o segundo.",
+  "enunciado": "Um chassi novo inacabado não pode levar carga de forma remunerada antes do registro, nem mesmo com autorização obtida pelo comprador final no órgão de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º da Resolução 911 só permite o transporte remunerado ao veículo novo acabado, com a ATV. O inacabado ainda depende de complemento e fica de fora.",
+  "pegadinha": "Pensar que a ATV serve para qualquer veículo novo.",
+  "conhecimento": "Transporte remunerado só no veículo acabado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-04-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Inacabado sem cabine",
+  "dificuldade": 5,
+  "raciocinio": "São exigências somadas: capacete, dia claro e tempo bom. Faltando uma delas, não pode circular.",
+  "enunciado": "Ainda que seja dia e o condutor use capacete com viseira, é vedado o trânsito de chassi novo inacabado sem cabine sob chuva ou neblina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, § 5º, da Resolução 911 exige o capacete com viseira ou óculos e, além disso, proíbe a circulação com chuva, neblina ou cerração e à noite.",
+  "pegadinha": "Achar que o capacete libera a circulação com tempo ruim.",
+  "conhecimento": "Condições para o inacabado sem cabine.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-04-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Inacabado sem cabine",
+  "dificuldade": 5,
+  "raciocinio": "O art. 244 descreve veículos de duas rodas. Chassi de caminhão não está lá, e a resolução manda para o art. 169.",
+  "enunciado": "Quem conduz, sem capacete, um chassi novo de caminhão inacabado e sem cabine comete a mesma infração gravíssima prevista para o condutor de motocicleta sem capacete.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 11, I, da Resolução 911 leva essa falta ao art. 169 do CTB, infração leve. O art. 244, I, é gravíssimo, mas trata de motocicleta, motoneta e ciclomotor.",
+  "pegadinha": "A palavra “capacete” puxa para o art. 244.",
+  "conhecimento": "Enquadramento da falta de capacete no inacabado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-05-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Veículo novo sem registro",
+  "subassunto": "Exportação",
+  "dificuldade": 5,
+  "raciocinio": "Veja o verbo da norma. Quem comunica não precisa esperar resposta. Quem pede autorização precisa.",
+  "enunciado": "Para levar ônibus novos rodando até a fronteira, com fim de exportação, a montadora depende de autorização dos órgãos do trajeto, pedida com 5 dias úteis de antecedência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º da Resolução 911 exige uma comunicação aos órgãos do trajeto, com pelo menos 5 dias úteis de antecedência. Comunicar é avisar, não é pedir autorização. O veículo ainda leva o DANFe ou a fatura.",
+  "pegadinha": "O prazo está certo, mas “autorização” entrou no lugar de “comunicação”.",
+  "conhecimento": "Comunicação prévia na exportação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-06-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Autuação sem veículo",
+  "subassunto": "Alcance da Resolução 926",
+  "dificuldade": 5,
+  "raciocinio": "O CTB também obriga quem usa a via sem dirigir. Aqui, o infrator é a própria empresa.",
+  "enunciado": "Uma construtora deposita areia no acostamento de uma rodovia, sem autorização e sem nenhum veículo ligado ao fato. Mesmo assim, o auto de infração pode ser lavrado contra a empresa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 245 do CTB pune o uso da via como depósito sem autorização. A Resolução 926 regula o auto e as notificações das infrações de pessoa física ou jurídica cometidas sem veículo.",
+  "pegadinha": "Pensar que toda infração de trânsito depende de placa.",
+  "conhecimento": "Infrações de pessoas sem uso de veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-06-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Autuação sem veículo",
+  "subassunto": "Identificação do infrator",
+  "dificuldade": 5,
+  "raciocinio": "Há dois caminhos para identificar: na hora ou depois. O item nega o segundo, que a norma permite.",
+  "enunciado": "Na infração cometida sem uso de veículo, se o infrator não puder ser identificado no ato, o auto deve ser arquivado, vedada a identificação por diligência posterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 4º, da Resolução 926 admite a identificação no ato ou por diligência complementar. Sem placa para consultar, essa busca posterior é o que permite chegar ao responsável.",
+  "pegadinha": "Transformar uma possibilidade da norma em proibição.",
+  "conhecimento": "Identificação do infrator sem veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-07-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Autuação sem veículo",
+  "subassunto": "AIT assinado",
+  "dificuldade": 5,
+  "raciocinio": "São duas condições: assinatura e prazo de defesa no auto. O item dispensa a segunda.",
+  "enunciado": "Nas infrações sem uso de veículo, o auto assinado pelo infrator vale como notificação da autuação, ainda que o documento não informe o prazo de defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º da Resolução 926 só dá esse valor ao auto assinado se ele trouxer o prazo de defesa, de no mínimo 30 dias. Sem o prazo, a pessoa não foi avisada de como se defender.",
+  "pegadinha": "Lembrar do efeito e esquecer a condição.",
+  "conhecimento": "Auto assinado como notificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-07-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Autuação sem veículo",
+  "subassunto": "AIT assinado",
+  "dificuldade": 5,
+  "raciocinio": "Assinar quer dizer “fui avisado”. Não quer dizer “aceito a culpa”.",
+  "enunciado": "A assinatura do infrator no auto, em infração sem uso de veículo, não vale como confissão nem impede a apresentação de defesa da autuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução 926, a assinatura serve para dar ciência. Quem assina continua podendo se defender até a data fixada no auto (arts. 4º e 5º).",
+  "pegadinha": "Confundir ciência com confissão.",
+  "conhecimento": "Efeito da assinatura no auto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-08-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Autuação sem veículo",
+  "subassunto": "Contagem de prazo",
+  "dificuldade": 5,
+  "raciocinio": "Março tem 31 dias. Faça 31 menos 2: são 29 dias em março. Falta 1 dia, que é 1º de abril.",
+  "enunciado": "Uma notificação de autuação por infração sem uso de veículo saiu em edital de 2 de março, com prazo de defesa de 30 dias. Sendo dia útil, o prazo termina em 1º de abril.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Exclui-se o dia 2 e começa-se a contar no dia 3 (art. 12 da Resolução 926). De 3 a 31 de março são 29 dias. O 30º dia é 1º de abril.",
+  "pegadinha": "Contar o dia da publicação e chegar a 31 de março.",
+  "conhecimento": "Exclui o início e inclui o vencimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-08-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Autuação sem veículo",
+  "subassunto": "Contagem de prazo",
+  "dificuldade": 5,
+  "raciocinio": "Conte todos os dias, inclusive fins de semana. Só olhe o dia útil para ver se o último dia serve.",
+  "enunciado": "Os prazos de defesa e de recurso nas autuações sem uso de veículo contam-se em dias úteis, excluído o dia da notificação e incluído o do vencimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 da Resolução 926 manda contar em dias consecutivos. O dia útil só importa no fim: se o prazo vencer em sábado, domingo ou feriado, passa ao primeiro dia útil.",
+  "pegadinha": "Misturar contagem em dias úteis com prorrogação para dia útil.",
+  "conhecimento": "Contagem em dias consecutivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-09-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Prazo de pagamento",
+  "dificuldade": 5,
+  "raciocinio": "O usuário só consegue pagar o que já aparece no sistema. Por isso, o prazo começa na confirmação.",
+  "enunciado": "No free flow, o prazo de 30 dias para pagar a tarifa conta da passagem pelo pórtico, mesmo que o registro só seja confirmado na Senatran dias depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desde a Resolução 1.028/2026, os 30 dias contam da confirmação do registro da passagem na Senatran (art. 7º da Resolução 1.013/2024). Contar da passagem era a regra antiga.",
+  "pegadinha": "Usar a redação anterior da norma.",
+  "conhecimento": "Início do prazo da tarifa do free flow.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-09-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Prazo de pagamento",
+  "dificuldade": 5,
+  "raciocinio": "Domingo não é dia útil. O vencimento vai para a segunda-feira, se ela não for feriado.",
+  "enunciado": "Se o último dia do prazo para pagar a tarifa do free flow cair em um domingo, o pagamento feito no próximo dia útil ainda está dentro do prazo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º da Resolução 1.013/2024 passa o vencimento para o próximo dia útil quando o último dia não for útil. Então não há a infração do art. 209-A.",
+  "pegadinha": "Pensar que o pagamento eletrônico elimina a prorrogação.",
+  "conhecimento": "Vencimento em dia não útil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-10-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Identificação do veículo",
+  "dificuldade": 5,
+  "raciocinio": "O semirreboque pode trocar de trator a cada viagem. Quem faz a passagem é o trator, então vale a placa dele.",
+  "enunciado": "Quando um caminhão-trator passa pelo pórtico do free flow puxando dois semirreboques, a placa que vale para a identificação é a da unidade tratora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º da Resolução 1.013/2024 usa a placa da unidade tratora nas combinações de veículos. É ela que conduz o conjunto.",
+  "pegadinha": "Pensar na placa traseira, do último semirreboque.",
+  "conhecimento": "Placa usada na combinação de veículos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-10-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Identificação do veículo",
+  "dificuldade": 5,
+  "raciocinio": "A tag pode estar em outro carro ou ter falha. Por isso, a norma exige placa, classe e imagem.",
+  "enunciado": "A etiqueta eletrônica (tag) instalada no veículo basta para identificá-lo no free flow, dispensando a leitura da placa e o registro de imagens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º da Resolução 1.013/2024 exige ao mesmo tempo placa, classificação do veículo e imagens. A tag é só um complemento.",
+  "pegadinha": "Trazer a lógica da cancela automática para o free flow.",
+  "conhecimento": "Dados obrigatórios na identificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-11-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Regra de transição",
+  "dificuldade": 5,
+  "raciocinio": "Se o processo de infração é cancelado, nada dele sobra. Sem infração, não há ponto.",
+  "enunciado": "Na transição do free flow aprovada em 2026, quem pagou as tarifas antigas dentro do prazo de regularização teve a multa cancelada, mas manteve os pontos no prontuário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.028/2026 mandou cancelar os processos de infração de quem pagou no prazo. O cancelamento alcança a multa e também os pontos.",
+  "pegadinha": "Separar a multa dos pontos, quando os dois caem juntos.",
+  "conhecimento": "Efeito do pagamento na transição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-12-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Evasão de pedágio",
+  "dificuldade": 5,
+  "raciocinio": "Pense em duas contas com causas diferentes: uma pelo uso, outra pelo atraso. Cada uma é paga à parte.",
+  "enunciado": "O proprietário que paga a multa por não ter quitado no prazo a tarifa do free flow continua devendo a própria tarifa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Não pagar no prazo é a infração do art. 209-A do CTB. A multa é a punição, e a tarifa é o preço do uso da via. Pagar uma não quita a outra (art. 9º da Resolução 1.013/2024).",
+  "pegadinha": "Achar que a multa substitui a tarifa.",
+  "conhecimento": "Multa e tarifa são dívidas separadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-12-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Free flow",
+  "subassunto": "Veículo estrangeiro",
+  "dificuldade": 5,
+  "raciocinio": "Depois que o veículo sai, cobrar fica muito difícil. Por isso, a norma exige o pagamento antes.",
+  "enunciado": "O veículo licenciado no exterior com tarifa de free flow pendente pode deixar o País, ficando a cobrança para a próxima entrada no território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, § 6º, da Resolução 1.013/2024 proíbe a saída do País antes do pagamento. O veículo ainda fica sujeito a retenção até regularizar.",
+  "pegadinha": "Inverter o momento da cobrança.",
+  "conhecimento": "Saída do País com tarifa pendente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-13-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Execução extrajudicial de veículo",
+  "subassunto": "Notificação do devedor",
+  "dificuldade": 5,
+  "raciocinio": "Antes da apreensão: 20 dias. Depois dela: 5 dias úteis. O caso fala da notificação.",
+  "enunciado": "Na execução extrajudicial de veículo com alienação fiduciária, o devedor notificado tem 20 dias para pagar, provar que a cobrança é indevida ou entregar o bem voluntariamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São as três saídas do art. 2º da Resolução 1.018/2025, todas no mesmo prazo de 20 dias. Se o devedor não fizer nada, o credor pede a Certidão de Busca e Apreensão Extrajudicial.",
+  "pegadinha": "Confundir os 20 dias da notificação com os 5 dias úteis depois da apreensão.",
+  "conhecimento": "Prazo de 20 dias do devedor notificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-14-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Execução extrajudicial de veículo",
+  "subassunto": "Diligência de apreensão",
+  "dificuldade": 5,
+  "raciocinio": "Terça é dia útil, certo. Mas 19h30 passa das 18h. Falta uma das condições.",
+  "enunciado": "Em uma terça-feira, às 19h30, o localizador contratado pelo credor pode fazer a diligência de apreensão extrajudicial do veículo em via pública, por se tratar de dia útil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º da Resolução 1.018/2025 exige as duas coisas: dia útil e horário das 6h às 18h. Às 19h30, a diligência não pode ocorrer, mesmo em via pública.",
+  "pegadinha": "Conferir o dia e esquecer o horário.",
+  "conhecimento": "Dia e hora da diligência extrajudicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-14-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Execução extrajudicial de veículo",
+  "subassunto": "Diligência de apreensão",
+  "dificuldade": 5,
+  "raciocinio": "Particular não pode usar a força para tomar bens. Sem acordo do devedor, ele não leva o veículo.",
+  "enunciado": "Na execução extrajudicial, a diligência feita pelo localizador particular depende da concordância do devedor, pois a certidão não autoriza o uso da força.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, §§ 2º e 3º, da Resolução 1.018/2025 diz que a diligência do particular não é ato coativo. Se o veículo não for entregue, ele pode pedir apoio policial.",
+  "pegadinha": "Tratar a certidão como uma ordem judicial de busca.",
+  "conhecimento": "Diligência particular sem coação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-15-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Execução extrajudicial de veículo",
+  "subassunto": "Consolidação da propriedade",
+  "dificuldade": 5,
+  "raciocinio": "Leia o item em duas partes. A passagem da propriedade ocorre, mas ainda há uma última chance.",
+  "enunciado": "Lavrado o Auto de Apreensão Extrajudicial, a propriedade do veículo passa ao credor, e o devedor não tem mais como reaver o bem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa. Mas o art. 7º da Resolução 1.018/2025 ainda dá ao devedor 5 dias úteis para pagar toda a dívida e ter o veículo de volta.",
+  "pegadinha": "A metade verdadeira do item esconde o prazo que sobra.",
+  "conhecimento": "Prazo de 5 dias úteis para reaver o veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-16-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Contran",
+  "subassunto": "Câmaras Temáticas",
+  "dificuldade": 5,
+  "raciocinio": "Câmara estuda e sugere. Conselho decide. O item troca os papéis.",
+  "enunciado": "As Câmaras Temáticas são órgãos executivos do SNT e têm competência para aprovar, por maioria, as resoluções sobre os temas que estudam.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Elas são órgãos técnicos vinculados ao Contran, que estudam temas e dão base às decisões dele (art. 13 do CTB). Quem edita as resoluções é o próprio Contran.",
+  "pegadinha": "Dar às câmaras o poder de decidir, que é do Contran.",
+  "conhecimento": "Função das Câmaras Temáticas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-16-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Contran",
+  "subassunto": "Câmaras Temáticas",
+  "dificuldade": 5,
+  "raciocinio": "“Esforço legal” é fazer cumprir a lei. Fiscalizar e punir entram aí.",
+  "enunciado": "Os estudos do Contran sobre fiscalização, policiamento e crimes de trânsito cabem à Câmara Temática de Esforço Legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.019/2025 reúne nessa câmara os temas de fiscalização e policiamento, crimes, processo administrativo e competência dos órgãos. É a câmara mais ligada ao trabalho da PRF.",
+  "pegadinha": "Pensar na câmara de Engenharia de Tráfego e Sinalização.",
+  "conhecimento": "Temas da Câmara de Esforço Legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-17-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Modificação de veículo",
+  "subassunto": "Motor elétrico auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Confira primeiro o ano: 2012 vem antes de 2014. O veículo já está fora, mesmo com CAT.",
+  "enunciado": "Um caminhão fabricado em 2012 pode receber motor elétrico auxiliar, desde que a instalação seja homologada e acompanhada de CAT.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.021/2026 só permite a instalação em caminhão e caminhão-trator fabricados a partir de 1º/1/2014. A homologação e o CAT também são exigidos, mas não dispensam a data.",
+  "pegadinha": "As exigências citadas são verdadeiras e distraem do ano de fabricação.",
+  "conhecimento": "Ano mínimo para o motor elétrico auxiliar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-17-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Modificação de veículo",
+  "subassunto": "Motor elétrico auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Dois tipos de motor no mesmo veículo: híbrido. Elétrico seria só com motor elétrico.",
+  "enunciado": "O caminhão-trator a diesel fabricado em 2018 que recebe motor elétrico auxiliar homologado passa a ser considerado veículo híbrido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O motor a diesel continua, e o elétrico ajuda. Por isso, os arts. 3º e 4º da Resolução 1.021/2026 tratam o veículo como híbrido, com observação no CRV.",
+  "pegadinha": "Chamar o veículo de elétrico.",
+  "conhecimento": "Classificação do veículo depois da modificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-18-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Renave",
+  "subassunto": "Saída do estoque",
+  "dificuldade": 5,
+  "raciocinio": "O Renave é o “livro” da loja em versão digital. Livro de loja não muda o dono no registro.",
+  "enunciado": "O registro de saída feito pela loja no Renave transfere a propriedade do veículo ao comprador e dispensa o procedimento próprio no Detran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Renave só registra a entrada e a saída do estoque, no lugar dos livros físicos (Resolução 1.026/2026 e art. 330 do CTB). A transferência de propriedade segue o caminho normal no Detran.",
+  "pegadinha": "Confundir controle de estoque com transferência de propriedade.",
+  "conhecimento": "O que o Renave faz e o que ele não faz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-18-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Renave",
+  "subassunto": "Infração do estabelecimento",
+  "dificuldade": 5,
+  "raciocinio": "O atraso está na lista do § 5º ao lado da fraude. A multa é a mesma para todos.",
+  "enunciado": "A loja de veículos que atrasa a escrituração das entradas e saídas no Renave fica sujeita a multa de infração gravíssima, aplicada pelo Detran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 330, § 5º, do CTB pune a falta, o atraso, a fraude na escrituração e a recusa em mostrá-la. A Resolução 1.026/2026 dá ao Detran a aplicação da multa (art. 25).",
+  "pegadinha": "Achar que só a fraude é punida, e não o simples atraso.",
+  "conhecimento": "Penalidade por falha na escrituração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-19-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Habilitação",
+  "subassunto": "Prorrogação da validade da CNH",
+  "dificuldade": 5,
+  "raciocinio": "O vencimento, em 20/10, fica entre 5/6 e 8/12. Então ele entra na prorrogação e não há infração.",
+  "enunciado": "Em 25 de novembro de 2026, a PRF aborda condutor sem restrições, com CNH vencida em 20 de outubro do mesmo ano. Pela prorrogação excepcional do Contran, a CNH ainda é válida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.033/2026 ampliou a prorrogação da Resolução 1.029/2026 aos documentos vencidos entre 5/6 e 8/12/2026. Os órgãos do SNT devem respeitar isso na fiscalização, sem exigir documento novo.",
+  "pegadinha": "Contar os 30 dias do art. 162, V, desde a data impressa na CNH.",
+  "conhecimento": "Prorrogação excepcional da CNH em 2026.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-20-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Habilitação",
+  "subassunto": "Prorrogação da validade da CNH",
+  "dificuldade": 5,
+  "raciocinio": "São problemas diferentes: prazo do documento e punição do condutor. A prorrogação só resolve o primeiro.",
+  "enunciado": "A prorrogação excepcional da validade da CNH em 2026 também alcançou o condutor com o direito de dirigir suspenso, pois a regra trata apenas da data de vencimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.029/2026 deixou de fora quem está com o direito de dirigir suspenso ou cassado. Prorrogar a validade do documento não apaga uma penalidade.",
+  "pegadinha": "Confundir documento vencido com direito suspenso.",
+  "conhecimento": "Quem fica fora da prorrogação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-21-1",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Equipamentos proibidos",
+  "subassunto": "Telas de entretenimento",
+  "dificuldade": 5,
+  "raciocinio": "Se depender da vontade do condutor, ele pode deixar o filme ligado. Por isso, tem de ser automático.",
+  "enunciado": "É permitida a tela de filmes na parte dianteira do veículo, desde que o próprio condutor possa desligá-la quando o veículo estiver em movimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, I, da Resolução 242/2007 exige um mecanismo automático, que desliga a tela ou a troca para a orientação do condutor. A norma não deixa isso na vontade de quem está no carro.",
+  "pegadinha": "Trocar o desligamento automático pelo manual.",
+  "conhecimento": "Condição da tela dianteira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-23-21-2",
+  "materia": "transito",
+  "aula": "transito-23",
+  "topico": "Equipamentos proibidos",
+  "subassunto": "Telas de entretenimento",
+  "dificuldade": 5,
+  "raciocinio": "O perigo é distrair quem dirige. Se o condutor não consegue ver a tela, a norma permite.",
+  "enunciado": "Com o veículo em movimento, é regular a tela que exibe filme ao passageiro do banco dianteiro, se a tecnologia impedir a visão do condutor em qualquer ajuste do banco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a exceção do art. 3º, II, da Resolução 242/2007, na redação da Resolução 1.030/2026. Fora das exceções, a tela é equipamento proibido do art. 230, XII, do CTB.",
+  "pegadinha": "Achar que todo filme na parte da frente é proibido.",
+  "conhecimento": "Tela que só os passageiros veem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-01-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Limite regulamentar com AET",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os dois valores e ficar com o menor.",
+  "enunciado": "Uma combinação de veículos de carga circula com AET que autoriza 74 t, mas o fabricante fixou em 70 t o PBTC máximo do conjunto. Nessa situação, o limite regulamentar a ser observado na fiscalização é de 70 t.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para quem tem AET ou AE, o limite regulamentar é o menor valor entre o autorizado e o técnico, que é o do fabricante (art. 3º, XI, da Resolução Contran 882/2021). Entre 74 t e 70 t, vale 70 t. A autorização do órgão não aumenta a resistência do veículo.",
+  "pegadinha": "Achar que a AET passa por cima do limite do fabricante.",
+  "conhecimento": "Com AET, vale o menor entre o limite autorizado e o limite técnico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-01-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Limite regulamentar sem AET",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se existe caso em que o fabricante é ignorado. Não existe.",
+  "enunciado": "Para o veículo que circula sem autorização especial, o limite regulamentar de peso coincide com o limite legal da resolução do Contran, pois o limite técnico do fabricante só entra na comparação quando há AET ou AE.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite do fabricante entra sempre na conta. Sem AET ou AE, o limite regulamentar é o menor entre o legal e o técnico (arts. 2º, parágrafo único, e 3º, XI, da Resolução Contran 882/2021). O que muda com a AET é só o outro lado da comparação, que passa a ser o limite autorizado.",
+  "pegadinha": "Limitar o valor do fabricante aos casos com autorização.",
+  "conhecimento": "O limite técnico do fabricante nunca pode ser ultrapassado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-02-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Tara e lotação",
+  "dificuldade": 5,
+  "raciocinio": "Ler a lista até o fim e procurar o item estranho.",
+  "enunciado": "Integram a tara do veículo de carga o combustível, o estepe, o extintor, o fluido de arrefecimento e o peso do condutor, ficando na lotação apenas a carga transportada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tara é o peso do próprio veículo com carroçaria, equipamentos, combustível, ferramentas, estepe, extintor e fluido de arrefecimento (art. 3º, XV, da Resolução Contran 882/2021). O condutor e os passageiros entram na lotação, que é a carga útil máxima (art. 3º, IV). Por isso, o peso do motorista consome parte da lotação.",
+  "pegadinha": "Encaixar o condutor no meio de uma lista verdadeira da tara.",
+  "conhecimento": "Condutor e passageiros contam na lotação, não na tara.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-02-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Conceito de caminhão",
+  "dificuldade": 5,
+  "raciocinio": "Somar tara e lotação e comparar com 3.500 kg.",
+  "enunciado": "Um automotor de carga com tara de 2.000 kg, lotação de 1.400 kg e CMT de 5.000 kg não se enquadra no conceito de caminhão da Resolução Contran 882/2021, pois o que define esse enquadramento é o PBT, e não a CMT.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Caminhão é o automotor de carga com PBT acima de 3.500 kg (art. 3º, I, da Resolução Contran 882/2021). O PBT é a tara mais a lotação: 2.000 + 1.400 = 3.400 kg. Esse valor não passa de 3.500 kg. A CMT mede quanto o veículo consegue puxar e não serve para essa classificação.",
+  "pegadinha": "Usar a CMT de 5.000 kg para chamar o veículo de caminhão.",
+  "conhecimento": "PBT é tara mais lotação, e caminhão tem PBT acima de 3.500 kg.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-03-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Comprimento do caminhão-trator com semirreboque",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o caso é nacional ou viagem internacional.",
+  "enunciado": "Em rodovia federal, um caminhão-trator com semirreboque de 19,10 m de comprimento, em transporte nacional e sem AET, está irregular, porque o comprimento máximo desse conjunto é de 18,60 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No transporte nacional, o limite desse conjunto é de 19,30 m (art. 4º, III, da Resolução Contran 882/2021, com a mudança da Deliberação 270/2023). O conjunto de 19,10 m está dentro da regra. Os 18,60 m eram o limite antigo e hoje só aparecem na regra da viagem internacional (art. 34).",
+  "pegadinha": "Usar o limite antigo de 18,60 m.",
+  "conhecimento": "Caminhão-trator com semirreboque pode ter até 19,30 m sem AET.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-03-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Largura máxima",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o veículo está na lista de tratores da exceção.",
+  "enunciado": "A largura de 2,75 m, admitida sem autorização especial em um trator destinado a trabalho de construção, é excessiva em um caminhão comum de carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A largura máxima geral é de 2,60 m. Os tratores que fazem trabalho agrícola, de construção, de pavimentação ou que puxam máquinas podem ter até 2,80 m (art. 4º, I, da Resolução Contran 882/2021, com a Resolução 994/2023). O trator de 2,75 m cabe nessa exceção, o caminhão não.",
+  "pegadinha": "Achar que a largura máxima é igual para todo veículo.",
+  "conhecimento": "Largura geral de 2,60 m e de 2,80 m para certos tratores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-04-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Balanço traseiro de veículo de carga",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 60% da distância entre eixos antes de olhar o teto.",
+  "enunciado": "Um caminhão não articulado, com 5,00 m de distância entre os eixos extremos e balanço traseiro de 3,30 m, atende à norma do Contran, pois esse balanço não ultrapassa 3,50 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No não articulado de carga, o balanço traseiro tem dois limites ao mesmo tempo: até 60% da distância entre os eixos e nunca mais de 3,50 m (art. 4º, § 2º, I, da Resolução Contran 882/2021). Aqui, 60% de 5,00 m são 3,00 m. Os 3,30 m passam desse valor, mesmo ficando abaixo de 3,50 m.",
+  "pegadinha": "Conferir só o teto de 3,50 m e esquecer os 60%.",
+  "conhecimento": "O balanço traseiro de carga respeita 60% do entre-eixos e o teto de 3,50 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-04-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Dispositivos que não contam na largura",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o que sobra está na lista do Anexo I e se não passa de 100 mm.",
+  "enunciado": "Um caminhão com 2,60 m de largura não passa a ser irregular por ter lanternas delimitadoras e sensores laterais que, somados, avançam 90 mm além dessa medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Lanternas, sensores e outros dispositivos listados no Anexo I não contam na largura do veículo. Somados, eles podem passar até 100 mm da largura máxima (art. 4º, §§ 6º e 7º, da Resolução Contran 882/2021). Como são 90 mm, o caminhão continua regular.",
+  "pegadinha": "Somar os 90 mm aos 2,60 m e concluir que houve excesso.",
+  "conhecimento": "Os dispositivos do Anexo I não entram na largura e podem somar até 100 mm.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-05-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "PBTC de caminhão-trator com semirreboque",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o comprimento antes de aplicar o limite maior.",
+  "enunciado": "Um caminhão-trator com semirreboque de 15,50 m de comprimento, dotado de três eixos em tandem na traseira, pode atingir PBTC de 54,5 t, uma vez que esse limite decorre do número de eixos, e não do comprimento do conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 54,5 t para o conjunto com tandem triplo exige comprimento acima de 16 m. Com menos de 16 m, o limite é de 45 t (art. 6º, I, da Resolução Contran 882/2021). Conjunto curto concentra o peso em um trecho menor da pista e das pontes, por isso o comprimento também conta.",
+  "pegadinha": "Dizer que só os eixos definem o PBTC.",
+  "conhecimento": "Caminhão-trator com semirreboque abaixo de 16 m tem limite de 45 t.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-05-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "PBTC de caminhão com reboque",
+  "dificuldade": 5,
+  "raciocinio": "Comparar cada comprimento com 17,5 m.",
+  "enunciado": "Respeitada a capacidade máxima de tração, o PBTC de um caminhão com reboque pode chegar a 57 t se a combinação medir 18 m, mas fica limitado a 45 t se ela medir 17 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O caminhão com reboque tem limite de 57 t quando a combinação mede 17,5 m ou mais, e de 45 t quando mede menos que isso (art. 6º, I, da Resolução Contran 882/2021). Com 18 m vale o primeiro limite, e com 17 m vale o segundo.",
+  "pegadinha": "Estranhar que um metro a menos derrube tanto o limite de peso.",
+  "conhecimento": "O marco do caminhão com reboque é 17,5 m: 57 t ou 45 t.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-06-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Combinação modificada sem inspeção",
+  "dificuldade": 5,
+  "raciocinio": "Guardar os três degraus e ver em qual o caso cai.",
+  "enunciado": "O caminhão-trator com semirreboque de quatro eixos, modificado para essa configuração sem cumprir a inspeção exigida pelo Contran, tem o PBTC reduzido a 48,5 t, mas recupera o limite de 58,5 t se a unidade tratora tiver dois eixos direcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A falta de inspeção derruba o limite de 58,5 t para 48,5 t (art. 6º, § 1º, da Resolução Contran 882/2021). Os dois eixos direcionais na unidade que puxa melhoram a situação, mas só até 54,5 t (art. 6º, § 2º). O limite cheio de 58,5 t depende do CAT de fábrica ou da inspeção.",
+  "pegadinha": "Fazer o limite voltar ao valor cheio, quando ele só volta em parte.",
+  "conhecimento": "58,5 t com tudo em ordem, 48,5 t sem inspeção, 54,5 t com dois eixos direcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-07-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Acréscimo para veículo a combustível alternativo",
+  "dificuldade": 5,
+  "raciocinio": "Partir das 29 t e somar 1 t.",
+  "enunciado": "Respeitado o limite do fabricante, um caminhão não articulado movido a biometano pode ter PBT de até 30 t, uma tonelada a mais que o limite geral previsto para veículos não articulados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O limite geral do veículo não articulado é de 29 t (art. 6º, I, da Resolução Contran 882/2021). Os veículos a gás natural, biometano, hidrogênio, elétricos e híbridos ganham mais 1 t no PBT ou no PBTC (art. 6º, § 4º, incluído pela Resolução 1.015/2024). A soma dá 30 t. A folga existe porque baterias e cilindros pesam mais.",
+  "pegadinha": "Achar que o bônus vale só para o elétrico.",
+  "conhecimento": "Veículos de energia alternativa têm mais 1 t no PBT ou PBTC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-07-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Dois eixos fora de tandem",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “esteja ou não” e lembrar a função do tandem.",
+  "enunciado": "O conjunto de dois eixos de quatro pneus cada, com 1,50 m entre os centros das rodas, tem limite de 17 t, esteja ou não ligado por suspensão em tandem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 17 t é só para os dois eixos em tandem, com distância acima de 1,20 m e até 2,40 m. Na mesma distância, se os eixos não estão em tandem, o limite cai para 15 t (art. 6º, V e VI, da Resolução Contran 882/2021). No tandem, a suspensão reparte o peso entre os eixos, e por isso o limite é maior.",
+  "pegadinha": "Igualar os eixos em tandem aos que não são.",
+  "conhecimento": "Dois eixos em tandem: 17 t. Fora de tandem: 15 t.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-08-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Limites por eixo do ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Separar ônibus rodoviário de ônibus urbano.",
+  "enunciado": "O limite de 7 t para o eixo simples de dois pneus, previsto para os ônibus rodoviários, não se estende aos ônibus de característica urbana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º da Resolução Contran 882/2021 traz limites por eixo próprios do ônibus rodoviário, como 7 t no eixo simples de dois pneus. O parágrafo único desse artigo diz que esses limites não valem para o ônibus de característica urbana.",
+  "pegadinha": "Achar que a regra vale para qualquer ônibus.",
+  "conhecimento": "Os limites do art. 7º são só do ônibus rodoviário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-08-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Capacidade dos pneus",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o que o pneu aguenta com o limite do eixo.",
+  "enunciado": "Se os pneus do eixo simples de quatro pneus de um ônibus rodoviário somam capacidade máxima de 10 t, esse eixo ainda assim pode ser carregado até 11 t, que é o limite fixado pelo Contran para essa configuração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A soma da capacidade máxima de carga dos pneus do eixo prevalece sobre os limites por eixo (art. 8º, parágrafo único, da Resolução Contran 882/2021). Se os pneus aguentam 10 t, esse é o máximo, mesmo que a norma admita 11 t para o eixo. Carregar além do pneu traz risco de estouro.",
+  "pegadinha": "Dar o limite certo da norma e esquecer a capacidade dos pneus.",
+  "conhecimento": "A capacidade dos pneus prevalece sobre o limite por eixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-09-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Diferença de peso no tandem",
+  "dificuldade": 5,
+  "raciocinio": "Fazer duas contas: a soma e a diferença.",
+  "enunciado": "Em um par de eixos em tandem, com quatro pneus em cada eixo e 1,40 m entre os centros das rodas, a balança registrou 9,1 t em um eixo e 7,6 t no outro. Nessa situação, estão atendidos tanto o limite do conjunto quanto a diferença máxima de peso admitida entre os eixos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A soma é de 16,7 t, abaixo das 17 t do par de eixos em tandem (art. 6º, V, da Resolução Contran 882/2021). A diferença entre os eixos é de 1,5 t, e a norma admite até 1,7 t (art. 9º, § 2º). As duas condições foram cumpridas.",
+  "pegadinha": "Achar que os dois eixos precisam marcar o mesmo peso.",
+  "conhecimento": "Tandem duplo: até 17 t no conjunto e até 1,7 t de diferença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-09-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Eixos distanciados",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a distância com 2,40 m.",
+  "enunciado": "Dois eixos de um semirreboque separados por 2,60 m entre os centros das rodas formam conjunto em tandem, sujeito ao limite único de 17 t.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a distância entre os centros das rodas passa de 2,40 m, cada eixo é considerado distanciado (art. 9º, § 1º, da Resolução Contran 882/2021). Ele conta sozinho, com seu próprio limite. O limite de 17 t do tandem só vale para distâncias acima de 1,20 m e até 2,40 m (art. 6º, V).",
+  "pegadinha": "Passar a distância em 20 cm e manter a regra do tandem.",
+  "conhecimento": "Acima de 2,40 m, cada eixo conta como distanciado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-10-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "AE para balanço traseiro de veículo antigo",
+  "dificuldade": 5,
+  "raciocinio": "Separar o caso do balanço (art. 14) do caso das dimensões (art. 13).",
+  "enunciado": "O semirreboque registrado em 1994, com balanço traseiro de 4,00 m e dentro de 60% da distância entre eixos, faz jus a autorização específica definitiva, válida até o sucateamento sem necessidade de renovação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o veículo registrado até 13/11/1996 com balanço acima de 3,5 m e até 4,2 m, a AE tem validade de até 1 ano e pode ser renovada até o sucateamento (art. 14 da Resolução Contran 882/2021). A AE definitiva é de outro caso: o do veículo antigo com dimensões acima do art. 4º, na forma do art. 13.",
+  "pegadinha": "Trocar a AE renovável de 1 ano pela AE definitiva.",
+  "conhecimento": "Balanço de 3,5 m a 4,2 m: AE de até 1 ano, renovável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-10-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "AET do boiadeiro articulado",
+  "dificuldade": 5,
+  "raciocinio": "Reparar no tipo de carga: animais vivos têm regra própria.",
+  "enunciado": "Uma combinação articulada de 24 m, registrada em 2022 e usada no transporte de animais vivos, pode receber AET e circular também à noite, sem precisar comprovar registro anterior a 3 de fevereiro de 2006.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O veículo articulado de animais vivos de até 25 m pode ter AET sem cumprir a data de registro exigida das outras combinações e pode ter trânsito diuturno (art. 17, § 2º, da Resolução Contran 882/2021, com a Deliberação 250/2021). Rodar à noite poupa os animais do calor e de esperas longas.",
+  "pegadinha": "Aplicar ao boiadeiro a data limite de 2006 das outras combinações.",
+  "conhecimento": "O boiadeiro articulado de até 25 m dispensa a data de registro e roda dia e noite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-11-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Quando a CVC precisa de AET",
+  "dificuldade": 5,
+  "raciocinio": "Testar as duas condições, porque a lei usa “ou”.",
+  "enunciado": "Ressalvada a dispensa publicada pelo órgão rodoviário, uma combinação com caminhão-trator e dois semirreboques, de 22 m de comprimento e PBTC de 56 t, circula sem AET, pois não ultrapassa 57 t.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A CVC com mais de duas unidades precisa de AET quando passa de 57 t ou quando mede mais de 19,80 m (art. 18 da Resolução Contran 882/2021). Basta um dos dois. Com 22 m, a autorização é exigida pelo comprimento, mesmo com peso menor que 57 t.",
+  "pegadinha": "Olhar só o peso e esquecer o comprimento.",
+  "conhecimento": "AET para CVC: mais de 57 t ou mais de 19,80 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-11-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Comprimento mínimo da CVC pesada",
+  "dificuldade": 5,
+  "raciocinio": "Ver a faixa de peso e depois o comprimento exigido.",
+  "enunciado": "Uma combinação de três unidades com 23 m de comprimento, cujos semirreboques foram registrados em 2022, pode receber AET para PBTC de 55 t, mas não para PBTC de 65 t.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com PBTC de até 57 t, a CVC com AET pode medir mais de 19,80 m e até 30 m. Acima de 57 t, precisa medir de 25 m a 30 m (art. 19, I, da Resolução Contran 882/2021). Com 23 m, só cabe o primeiro caso. A exceção para combinações mais curtas e pesadas exige unidades registradas até 3/2/2006 (art. 17).",
+  "pegadinha": "Achar estranho exigir comprimento mínimo de um veículo já longo.",
+  "conhecimento": "CVC acima de 57 t precisa ter no mínimo 25 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-12-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Troca de unidade rebocada na AET",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a nova unidade é equivalente em tudo.",
+  "enunciado": "Vinculadas as unidades rebocadas na AET, o transportador pode substituir um dos semirreboques por outro mais comprido, desde que a capacidade máxima de tração do caminhão-trator continue compatível com o conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A troca é permitida, mas por unidade de mesma configuração, mesmas dimensões, mesmo peso e compatível com a CMT (art. 19, § 4º, da Resolução Contran 882/2021, com a Deliberação 250/2021). Um semirreboque mais comprido muda o comprimento autorizado na AET. A CMT compatível não basta.",
+  "pegadinha": "Reduzir as exigências da troca à CMT.",
+  "conhecimento": "A unidade trocada precisa ter mesma configuração, dimensões, peso e CMT compatível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-12-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Tração da unidade tratora",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o PBTC com 58,5 t.",
+  "enunciado": "Uma combinação de veículos de carga com PBTC de 58 t pode ser puxada por caminhão-trator de tração simples, do tipo 6x2, embora a tração dupla seja a regra para as combinações que dependem de AET.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A tratora da CVC com AET tem, em regra, tração dupla 6x4 (art. 19, § 1º, da Resolução Contran 882/2021). A norma abre exceção para a CVC de até 58,5 t, que pode ser puxada por tratora 4x2 ou 6x2 (art. 19, § 2º). Com 58 t, a exceção se aplica.",
+  "pegadinha": "Achar que toda CVC com AET exige 6x4.",
+  "conhecimento": "Até 58,5 t, o caminhão-trator pode ter tração simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-13-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Trânsito noturno em pista simples",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra da exceção e conferir os requisitos.",
+  "enunciado": "O trânsito noturno de combinação de veículos de carga com AET em pista simples pode ser autorizado em casos especiais, desde que haja tráfego noturno compatível, traçado seguro para ultrapassagens e placas que avisem da presença de veículos longos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é circular do amanhecer ao pôr do sol. Na pista simples, a noite só é admitida em casos especiais justificados, com três requisitos: tráfego noturno até o nível de serviço C, traçado seguro para ultrapassagens e sinalização em todo o trecho (art. 20, § 2º, da Resolução Contran 882/2021).",
+  "pegadinha": "Achar que a pista simples proíbe a noite sem nenhuma exceção.",
+  "conhecimento": "Na pista simples, a CVC com AET roda à noite só em casos especiais, com três requisitos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-13-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Velocidade da CVC com AET",
+  "dificuldade": 5,
+  "raciocinio": "Entre dois limites de velocidade, vale o menor.",
+  "enunciado": "Como a resolução do Contran fixa em 80 km/h a velocidade máxima da combinação de veículos de carga com AET, essa velocidade pode ser mantida em trecho de rodovia sinalizado com limite de 60 km/h para todos os veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 80 km/h são um teto, e a própria norma manda respeitar a placa que traga limite menor (art. 20 da Resolução Contran 882/2021). No trecho de 60 km/h, a combinação também fica em 60 km/h. A autorização especial trata de peso e dimensões e não libera o veículo da sinalização.",
+  "pegadinha": "Transformar um teto em direito de rodar a 80 km/h.",
+  "conhecimento": "A CVC com AET vai até 80 km/h, respeitada a placa com limite menor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-14-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Responsabilidade por danos à via",
+  "dificuldade": 5,
+  "raciocinio": "Separar autorização para rodar de responsabilidade pelo dano.",
+  "enunciado": "Uma combinação de veículos com AET válida danificou a estrutura de um viaduto durante o percurso autorizado. Nessa situação, o órgão que concedeu a autorização assume a responsabilidade pelo dano, porque aprovou previamente o trajeto e o projeto técnico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A AET não livra o condutor e o proprietário da responsabilidade por danos causados à via ou a terceiros (art. 23 da Resolução Contran 882/2021 e art. 101, § 2º, do CTB). O órgão analisa e autoriza, mas quem põe o veículo na pista continua respondendo pelo que ele causa.",
+  "pegadinha": "Achar que a aprovação do trajeto transfere o prejuízo ao órgão.",
+  "conhecimento": "Com ou sem AET, dono e condutor respondem pelos danos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-14-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Vistoria para a AET",
+  "dificuldade": 5,
+  "raciocinio": "Reparar no verbo “pode” da norma.",
+  "enunciado": "A vistoria da combinação de veículos de carga, na emissão ou na renovação da AET, depende de o órgão rodoviário considerá-la necessária, não sendo etapa obrigatória de todo pedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O órgão pode vistoriar a CVC para emitir ou renovar a AET sempre que achar necessário (art. 22, parágrafo único, da Resolução Contran 882/2021). É uma faculdade. O que não pode faltar é a análise e a aprovação de toda a documentação antes de o conjunto circular (art. 21, § 1º).",
+  "pegadinha": "Confundir a vistoria, que é opcional, com a aprovação dos documentos, que é obrigatória.",
+  "conhecimento": "A vistoria da CVC é facultativa, a critério do órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-15-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Sinalização traseira bipartida",
+  "dificuldade": 5,
+  "raciocinio": "Aceitar o uso da bipartida e depois conferir a medida.",
+  "enunciado": "Um furgão com portas traseiras e comprimento excedente usa sinalização especial bipartida, com as duas metades separadas por 8 cm. Nessa situação, a sinalização atende à norma, já que a leitura do conjunto não ficou prejudicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O furgão com portas atrás pode usar a sinalização bipartida (art. 27, parágrafo único, da Resolução Contran 882/2021). Mas as duas partes devem ficar a no máximo 5 cm uma da outra (Anexo II). Com 8 cm, o limite foi desrespeitado, mesmo que ainda dê para ler.",
+  "pegadinha": "Trocar a medida exata por uma avaliação de leitura.",
+  "conhecimento": "As metades da sinalização bipartida ficam a até 5 cm.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-15-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Inscrições na sinalização traseira",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar que tipo de dado é permitido, e não só o tamanho.",
+  "enunciado": "A empresa que aproveitar o espaço de identificação da película, na sinalização especial traseira, para pôr o próprio telefone de contato descumprirá a norma, ainda que respeite o tamanho desse espaço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No canto inferior esquerdo do quadro branco cabem só os dados da película: fabricante, entidade certificadora, número e data do certificado. Nenhuma outra inscrição é permitida (art. 24 e Anexo II da Resolução Contran 882/2021). A placa serve para avisar do perigo, e outra informação distrai quem vem atrás.",
+  "pegadinha": "Achar que basta caber no espaço de 3 cm por 10 cm.",
+  "conhecimento": "A sinalização especial não aceita nenhuma informação além da prevista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-16-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Altura das unidades na CVR",
+  "dificuldade": 5,
+  "raciocinio": "Ver que são dois limites, e os dois valem.",
+  "enunciado": "Na composição de veículo de carga remontada, as unidades transportadas podem ficar acima do painel dianteiro, desde que a altura total do conjunto não passe de 4,40 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As unidades transportadas não podem ficar acima do painel dianteiro (art. 31 da Resolução Contran 882/2021). Essa regra se soma ao limite geral de altura de 4,40 m, não é trocada por ele. O painel protege a cabine se a carga se deslocar em uma freada.",
+  "pegadinha": "Usar a altura geral de 4,40 m para escapar da regra própria da CVR.",
+  "conhecimento": "Na CVR, as unidades levadas em cima não passam do painel dianteiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-16-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Cintas de amarração da CVR",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três dados: quantidade, resistência e gancho.",
+  "enunciado": "Na composição remontada que leva duas unidades sobre as outras, a amarração exige duas cintas, cada uma com resistência de 7 t de ruptura e gancho do tipo delta, não bastando uma única cinta com essa resistência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A norma pede duas cintas por composição, e cada uma resiste a 7 t de ruptura e usa gancho tipo delta. A cinta do meio prende a unidade de trás, e a da frente prende a do meio (art. 32, §§ 1º e 2º, da Resolução Contran 882/2021). Com uma só, parte da carga fica sem amarração.",
+  "pegadinha": "Guardar as 7 t e esquecer que são duas cintas.",
+  "conhecimento": "CVR com unidades em cima: duas cintas de 7 t com gancho delta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-17-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Comprimento na viagem internacional",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar cada limite ao seu tipo de viagem.",
+  "enunciado": "Um caminhão-trator com semirreboque de 19 m de comprimento respeita o limite geral da resolução do Contran para o transporte nacional, mas excede o limite previsto para a viagem internacional de carga entre os países do acordo regional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No transporte nacional, o conjunto pode medir até 19,30 m (art. 4º, III, da Resolução Contran 882/2021). Na viagem internacional pelo acordo do bloco, o limite continua em 18,60 m (art. 34, § 4º, I). A mudança para 19,30 m só alcançou o art. 4º.",
+  "pegadinha": "Achar que o novo limite nacional também mudou a regra internacional.",
+  "conhecimento": "Conjunto com semirreboque: 19,30 m no nacional e 18,60 m no internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-17-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Altura na viagem internacional",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o tipo de veículo antes do limite.",
+  "enunciado": "Um ônibus de longa distância registrado em país vizinho, com 4,25 m de altura, atende ao limite de altura da viagem internacional, que é de 4,30 m para ônibus e caminhões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na viagem internacional, a altura máxima é de 4,1 m para o ônibus de longa distância e de 4,3 m para o caminhão (art. 34, § 4º, III, da Resolução Contran 882/2021). O ônibus de 4,25 m passa do limite dele. A medida só estaria regular em um caminhão.",
+  "pegadinha": "Usar para o ônibus a altura do caminhão.",
+  "conhecimento": "Altura internacional: ônibus 4,1 m e caminhão 4,3 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-18-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "AE para ônibus articulado",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar onde o ônibus está rodando.",
+  "enunciado": "O ônibus articulado de 22 m que opera em faixa própria dispensa autorização específica e mantém essa dispensa quando é deslocado para uma linha fora desse trajeto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dispensa vale para o articulado que roda em faixa própria ou em trajeto definido para a operação (art. 40 da Resolução Contran 882/2021). Fora do trajeto próprio, ele só circula com AE que traga o percurso aprovado pelo órgão da via (art. 41). A dispensa é do trajeto, não do veículo.",
+  "pegadinha": "Levar a dispensa junto com o ônibus para outra linha.",
+  "conhecimento": "Articulado acima de 19,80 m fora do trajeto próprio precisa de AE.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-18-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Ônibus articulado de até 19,80 m",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o comprimento com 19,80 m.",
+  "enunciado": "O ônibus articulado com 19,50 m de comprimento e 2,60 m de largura não depende de autorização específica nem se submete à restrição de horário imposta aos articulados maiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O articulado de até 19,80 m com largura normal não precisa de AE (art. 40 da Resolução Contran 882/2021). Também não tem restrição de horário (art. 42, § 1º). A regra de circular do amanhecer ao pôr do sol é para os maiores, com algumas exceções.",
+  "pegadinha": "Achar que todo articulado precisa de AE e só roda de dia.",
+  "conhecimento": "Articulado de até 19,80 m roda sem AE e em qualquer horário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-19-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Inscrição do peso por eixo",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o ano de fabricação com a data da regra.",
+  "enunciado": "O caminhão fabricado em 2020 cuja inscrição técnica não informe o peso por eixo está em desacordo com a resolução do Contran, que passou a exigir esse dado de toda a frota de carga em circulação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A inscrição do peso por eixo só é obrigatória para os veículos fabricados a partir de 1º/7/2022 (art. 63 da Resolução Contran 882/2021, com a Deliberação 250/2021). O caminhão de 2020 não precisa trazer esse dado. A exigência não voltou atrás para alcançar a frota antiga.",
+  "pegadinha": "Estender a toda a frota uma exigência que vale só para os mais novos.",
+  "conhecimento": "Peso por eixo inscrito: só para fabricados a partir de 1º/7/2022.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-19-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Divergência entre AET e inscrição técnica",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a autorização não aumenta a capacidade do veículo.",
+  "enunciado": "Se a AET indicar capacidade de peso maior que a registrada na inscrição técnica do veículo, prevalecem os valores da inscrição técnica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Havendo diferença entre a AET ou a AE e a inscrição técnica, valem os pesos e as capacidades da inscrição (art. 45 da Resolução Contran 882/2021). A inscrição mostra o que o veículo suporta de verdade, segundo quem o fabricou ou modificou.",
+  "pegadinha": "Achar que o documento do órgão público prevalece sobre a plaqueta.",
+  "conhecimento": "Na divergência, vale a inscrição técnica do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-20-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Fiscalização de veículos de até 50 t",
+  "dificuldade": 5,
+  "raciocinio": "Calcular os 5% e ver se o peso passou.",
+  "enunciado": "Uma combinação com PBTC regulamentar de 45 t marcou 48 t em balança certificada. Nessa situação, como a tolerância do peso total foi ultrapassada, o conjunto também deve ser fiscalizado por eixo, e as multas apuradas se somam.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na balança, a tolerância do PBTC é de 5%: 45 t mais 5% dá 47,25 t. As 48 t passaram desse valor. Até 50 t, a fiscalização começa só pelo peso total. Passando da tolerância, o peso por eixo também é verificado, e as multas são somadas (art. 50, §§ 1º e 2º, da Resolução Contran 882/2021).",
+  "pegadinha": "Guardar que até 50 t não se fiscaliza o eixo e esquecer a condição.",
+  "conhecimento": "Até 50 t, o eixo só é verificado quando o peso total passa dos 5%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-20-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Fiscalização pelo documento fiscal",
+  "dificuldade": 5,
+  "raciocinio": "Ver primeiro como o peso foi apurado.",
+  "enunciado": "Sem balança no local, a equipe verificou pela nota fiscal que o caminhão, de PBT regulamentar igual a 29.000 kg, estava com 29.900 kg. Nessa situação, não cabe autuação, porque o excesso está dentro da tolerância de 5%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o peso é apurado pelo documento fiscal, não existe tolerância nenhuma (art. 49, § 3º, da Resolução Contran 882/2021). Os 900 kg acima do limite já geram autuação. Os 5% existem por causa da margem de erro da balança, e a nota fiscal não tem essa margem.",
+  "pegadinha": "Aplicar ao documento fiscal a tolerância da balança.",
+  "conhecimento": "Tolerância de 5% só na balança. Na nota fiscal, zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-21-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Base da multa por excesso no eixo",
+  "dificuldade": 5,
+  "raciocinio": "Somar 12,5% ao limite e só então subtrair.",
+  "enunciado": "Em uma combinação de 57 t com peso total regular, um eixo isolado com limite de 10.000 kg marcou 11.600 kg na balança. Nessa situação, ultrapassada a tolerância, a multa incide sobre os 1.600 kg que excedem o limite do eixo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tolerância por eixo na balança é de 12,5%: 10.000 kg viram 11.250 kg (art. 50 da Resolução Contran 882/2021). A multa incide só sobre o que passou da tolerância: 11.600 − 11.250 = 350 kg (art. 52). Passar da tolerância não faz a multa voltar a contar desde o limite.",
+  "pegadinha": "Achar que quem passa da tolerância perde o desconto dela.",
+  "conhecimento": "A multa conta só a parte acima da tolerância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-21-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Dispensa do transbordo",
+  "dificuldade": 5,
+  "raciocinio": "Separar medida administrativa de penalidade.",
+  "enunciado": "Constatado excesso de peso em veículo que transporta carga viva, o agente pode dispensar o transbordo, mas essa dispensa não afasta a multa pelo excesso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O agente pode dispensar o remanejamento ou o transbordo de produtos perigosos, perecíveis, cargas vivas e passageiros (art. 54, § 1º, da Resolução Contran 882/2021). A multa continua, porque nem a correção da irregularidade apaga a penalidade (art. 54, § 3º). Mexer nesses tipos de carga na estrada pode ser pior que seguir viagem.",
+  "pegadinha": "Confundir a dispensa da medida com o perdão da multa.",
+  "conhecimento": "O transbordo pode ser dispensado a critério do agente, a multa não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-22-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Cálculo da multa por excesso de peso",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada excesso por 200 e subir para o inteiro seguinte.",
+  "enunciado": "Descontadas as tolerâncias, apurou-se excesso de 620 kg no PBTC e de 410 kg em um eixo. Nessa situação, o valor da infração média é aplicado uma única vez, e os acréscimos correspondem a quatro e a três frações de 200 kg, respectivamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A média entra uma vez só, mesmo com excesso no total e no eixo. Os acréscimos são calculados em separado e depois somados (art. 57, §§ 1º a 3º, da Resolução Contran 882/2021). Cada fração de 200 kg se arredonda para cima: 620 ÷ 200 = 3,1, que vira 4. E 410 ÷ 200 = 2,05, que vira 3.",
+  "pegadinha": "Arredondar para baixo ou cobrar a infração média duas vezes.",
+  "conhecimento": "Frações de 200 kg arredondadas para cima, com a média cobrada uma vez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-22-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Excesso da capacidade máxima de tração",
+  "dificuldade": 5,
+  "raciocinio": "Separar excesso de peso de excesso de tração.",
+  "enunciado": "O excesso de 800 kg em relação à capacidade máxima de tração configura infração média, acrescida de valor por fração de 200 kg, conforme o mesmo critério usado no excesso de peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O excesso de CMT tem escala própria: até 600 kg é média, de 601 a 1.000 kg é grave, e acima de 1.000 kg é gravíssima, aplicada a cada 500 kg ou fração (art. 231, X, do CTB e art. 58 da Resolução Contran 882/2021). Com 800 kg, a infração é grave. As frações de 200 kg são do excesso de peso do art. 231, V.",
+  "pegadinha": "Levar a conta das frações de 200 kg para a CMT.",
+  "conhecimento": "Excesso de CMT de 601 a 1.000 kg é infração grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-23-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "AET vencida",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a autorização existe e está valendo.",
+  "enunciado": "O transporte com dimensões excedentes sob AET vencida recebe o mesmo enquadramento da falta de porte de AET regularmente expedida, pois nos dois casos o condutor não apresenta documento válido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Circular com a AET vencida ou em desacordo com ela é a infração do art. 231, VI, do CTB. Ter a AET em ordem e só não levar o documento é a do art. 232 (art. 60, VI, VII e X, da Resolução Contran 882/2021). No primeiro caso não há autorização. No segundo ela existe, e falta apenas o papel.",
+  "pegadinha": "Tratar falta de autorização e falta de porte como a mesma coisa.",
+  "conhecimento": "AET vencida: art. 231, VI. AET não portada: art. 232.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-23-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Restrição de horário não prevista na AET",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a restrição está ou não coberta pela autorização.",
+  "enunciado": "A combinação com AET válida que circula em horário proibido pela sinalização do órgão da via, sem que essa circulação conste da autorização, comete a infração de transitar em local ou horário não permitido, do art. 187, I, do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A AET não libera o que a placa proíbe, a não ser que a própria autorização diga isso. Peso ou dimensão acima do limite em local ou horário com restrição do órgão da via, fora do que consta na AET, cai no art. 187, I, do CTB (art. 60, I, da Resolução Contran 882/2021).",
+  "pegadinha": "Achar que a AET válida afasta qualquer restrição local.",
+  "conhecimento": "Restrição de horário não prevista na AET gera a infração do art. 187, I.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-24-1",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Falta de inscrição técnica em ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Ver o tipo de veículo antes do enquadramento.",
+  "enunciado": "A ausência da inscrição dos dados técnicos recebe o mesmo enquadramento no CTB tanto no caminhão de carga quanto no ônibus: conduzir veículo de carga com falta de inscrição da tara e demais inscrições, do art. 230, XXI.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 230, XXI, do CTB trata só do veículo de carga (art. 60, III, da Resolução Contran 882/2021). O ônibus e o veículo de tração sem as inscrições técnicas entram no art. 237 do CTB (art. 60, XIII). O próprio nome da infração do art. 230, XXI, já fala em veículo de carga.",
+  "pegadinha": "Levar para o ônibus uma infração que é só do veículo de carga.",
+  "conhecimento": "Sem inscrição técnica: carga no art. 230, XXI, e ônibus ou tração no art. 237.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-24-24-2",
+  "materia": "transito",
+  "aula": "transito-24",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Falta da sinalização traseira especial",
+  "dificuldade": 5,
+  "raciocinio": "Separar a autorização da sinalização, porque as duas são exigidas.",
+  "enunciado": "A combinação com comprimento excedente que circula com AET em vigor, mas sem a sinalização especial de advertência na traseira, comete infração de trânsito, enquadrada no art. 237 do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Estar com dimensões acima do limite sem a sinalização traseira, ou com ela fora do padrão, é infração do art. 237 do CTB (art. 60, XIV, da Resolução Contran 882/2021). A AET autoriza o tamanho, mas não dispensa o aviso a quem vem atrás.",
+  "pegadinha": "Achar que a AET em dia resolve toda a situação.",
+  "conhecimento": "Falta da sinalização traseira especial: art. 237 do CTB.",
   "origem": "inedita"
  }
 ];

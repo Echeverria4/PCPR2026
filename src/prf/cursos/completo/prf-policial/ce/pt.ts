@@ -9683,5 +9683,1085 @@ export const CE_PT: QuestaoCurso[] = [
   "pegadinha": "Cair na estrutura negativa dupla (“Nem… nem…”) achando que etapas em sequência geram narração ou que percentuais geram argumentação.",
   "conhecimento": "A exposição pode apresentar o passo a passo de um processo técnico e dados estatísticos informativos sem se tornar narração ou argumentação.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-02-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Do discurso direto para o indireto",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se todos os elementos de tempo, lugar, pessoa e demonstrativo mudaram, e não apenas o verbo.",
+  "enunciado": "Considerando o trecho: “No posto de fiscalização, o agente afirmou ao condutor: ‘Amanhã eu devolverei este certificado a você aqui mesmo.’”, julgue o item. A passagem dessa fala para o discurso indireto preserva integralmente a adequação dos tempos verbais e dos elementos dêiticos na reescrita: “No posto de fiscalização, o agente afirmou ao condutor que, no dia seguinte, devolveria este certificado a ele ali mesmo.”",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na mudança da fala direta para a relatada por outra pessoa, as palavras que apontam para quem fala, para o lugar e para o tempo precisam ser ajustadas. A reescrita trocou bem o verbo (“devolveria”), o tempo (“no dia seguinte”), a pessoa (“a ele”) e o lugar (“ali”), mas deixou escapar o pronome “este”. Como o documento já não está sendo mostrado no momento da fala original, o correto seria trocar “este” por “aquele”.",
+  "pegadinha": "Ajustar corretamente o verbo, o tempo, a pessoa e o lugar para esconder o único erro no pronome demonstrativo “este”.",
+  "conhecimento": "Na passagem do discurso direto para o indireto com verbo introdutor no passado, o demonstrativo “este” passa para “aquele”, além das trocas de tempo verbal, pessoa e advérbios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-02-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Do discurso direto para o indireto",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a correspondência entre presente do indicativo e pretérito imperfeito junto com os ajustes de tempo, pessoa e espaço.",
+  "enunciado": "Considerando o trecho: “Na sala de atendimento, o servidor informou à cidadã: ‘Hoje eu analiso este requerimento aqui com você.’”, julgue o item. Ao passar a fala para o discurso indireto, a correção gramatical e a correspondência de tempo, pessoa e espaço são mantidas na reescrita: “Na sala de atendimento, o servidor informou à cidadã que, naquele dia, analisava aquele requerimento ali com ela.”",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o verbo que anuncia a fala está no passado (“informou”), o verbo no presente da fala direta (“analiso”) passa para o pretérito imperfeito (“analisava”), que indica uma ação em curso naquele momento. Todos os outros termos que dependem da cena da fala também mudam de forma coerente: “hoje” vira “naquele dia”, “este” vira “aquele”, “aqui” vira “ali” e “com você” vira “com ela”. A pontuação e a crase em “à cidadã” permanecem inteiramente adequadas.",
+  "pegadinha": "Fazer o candidato duvidar de “analisava” (achando que deveria ser “analisaria”) ou estranhar a proximidade entre “naquele dia” e “aquele requerimento”.",
+  "conhecimento": "No discurso indireto introduzido por verbo no passado, o presente do indicativo passa a pretérito imperfeito, acompanhado da troca de “hoje”, “este”, “aqui” e “você”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-03-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Discurso indireto livre",
+  "dificuldade": 5,
+  "raciocinio": "Checar o sentido de “prescindir” (dispensar) e identificar a mistura entre a voz do narrador e o pensamento da personagem.",
+  "enunciado": "Considerando o trecho: “A inspetora conferiu o relógio no painel da viatura. Ainda faltavam três horas de plantão. E o reforço da outra equipe, chegaria antes da chuva?”, julgue o item. A passagem exemplifica o discurso indireto livre, pois mescla marcas do discurso direto, como a entonação interrogativa do pensamento da personagem, a traços do discurso indireto, como o emprego da terceira pessoa e do verbo no passado, prescindindo de verbo de elocução e de sinais gráficos delimitadores de fala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois de narrar a ação da inspetora olhando o relógio, o texto traz os pensamentos dela diretamente, sem aviso prévio. Há traços da fala direta, como a pergunta solta no fim, misturados a marcas do relato indireto, como a terceira pessoa e os verbos no passado (“faltavam” e “chegaria”). A palavra “prescindindo” significa “dispensando”, e o discurso indireto livre realmente dispensa verbos de dizer (como “pensou” ou “perguntou”), aspas e travessão.",
+  "pegadinha": "Usar o verbo “prescindindo” (dispensando) para confundir quem o lê com o sentido oposto de “precisando”.",
+  "conhecimento": "O discurso indireto livre funde a voz do narrador à da personagem em terceira pessoa e no passado, mantendo a expressividade da fala sem verbo de elocução, aspas ou travessão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-03-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Discurso indireto livre",
+  "dificuldade": 5,
+  "raciocinio": "Observar se existe verbo de elocução seguido de conjunção (“perguntou se”), marca típica do discurso indireto comum.",
+  "enunciado": "Considerando o trecho: “O agente perguntou ao colega se a equipe de apoio já havia assumido o turno no posto avançado.”, julgue o item. Por empregar a terceira pessoa e dispensar o uso de aspas e de travessão na reprodução da pergunta, o segmento configura discurso indireto livre.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Usar terceira pessoa e não colocar aspas nem travessão acontece tanto no discurso indireto comum quanto no indireto livre. O trecho citado traz um verbo de dizer (“perguntou”) ligado à fala pela palavra “se”, o que deixa bem clara a separação entre quem narra e o que foi perguntado. Essa estrutura subordinada caracteriza o discurso indireto comum, e não o indireto livre.",
+  "pegadinha": "Usar características verdadeiras (terceira pessoa e ausência de aspas e travessão) como se fossem suficientes para definir o discurso indireto livre.",
+  "conhecimento": "O discurso indireto comum utiliza verbo de elocução e conjunção subordinativa (“que” ou “se”), elementos ausentes no discurso indireto livre.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-04-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Evidência das provas",
+  "dificuldade": 5,
+  "raciocinio": "Separar a definição correta de ilustração da função secundária que ela exerce dentro da argumentação.",
+  "enunciado": "No texto dissertativo-argumentativo, a ilustração consiste em um exemplo desenvolvido sob a forma de breve narrativa para concretizar determinado raciocínio e, por seu elevado apelo persuasivo, deve predominar na extensão do texto sobre os demais recursos probatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem a ilustração: ela é um exemplo contado como uma pequena história para deixar a ideia mais concreta para o leitor. O problema está no final da afirmação, pois a ilustração serve apenas como apoio ao argumento e não deve dominar o espaço do texto. Se a história ocupar a maior parte da redação, o texto perde a força argumentativa e passa a parecer uma narração.",
+  "pegadinha": "Acertar a definição técnica de ilustração na primeira metade para fazer o erro sobre sua predominância passar despercebido no final.",
+  "conhecimento": "Na argumentação, a ilustração é um recurso auxiliar de concretização e não deve predominar sobre a defesa da tese e as demais provas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-04-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Evidência das provas",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as condições que dão credibilidade ao dado estatístico (fonte e período) e ao testemunho (especialidade no tema).",
+  "enunciado": "Na construção de um texto argumentativo, a força probatória dos dados estatísticos depende da indicação de sua fonte e do recorte temporal da pesquisa, assim como o valor persuasivo do testemunho vincula-se à reconhecida qualificação técnica ou especializada de quem o emite no assunto em debate.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Números soltos não convencem o leitor, pois ninguém sabe de onde vieram nem se ainda valem hoje; por isso, informar quem fez a pesquisa e em qual período ela ocorreu dá credibilidade ao dado estatístico. Da mesma forma, citar a opinião de alguém só funciona como prova forte quando essa pessoa realmente entende do assunto discutido. Juntos, esses cuidados evitam argumentos frágeis na dissertação.",
+  "pegadinha": "Reunir dois requisitos diferentes no mesmo período longo, induzindo o candidato a achar que algum deles é exagerado.",
+  "conhecimento": "Dados estatísticos exigem fonte e período para convencer, e o testemunho de autoridade só tem alto valor quando parte de especialista no tema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-05-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Dedução e indução",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a direção do raciocínio (de casos particulares para regra geral) sem se deixar enganar pelo conectivo “portanto”.",
+  "enunciado": "Considerando o trecho: “Em quatro trechos de rodovia onde foram instalados radares fixos, o número de colisões graves caiu acentuadamente. Portanto, a instalação de radares fixos reduz colisões graves em qualquer rodovia do País.”, julgue o item. O raciocínio desenvolvido é de natureza dedutiva, uma vez que o conectivo conclusivo “portanto” introduz uma tese geral que decorre necessariamente das premissas apresentadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho observa apenas quatro casos particulares (quatro trechos de rodovia) e, a partir deles, cria uma regra para todas as rodovias do País. Sair de casos isolados para chegar a uma regra geral é o caminho da indução, e não da dedução. Além disso, a conclusão vai além do que foi observado e não decorre necessariamente das premissas, mesmo vindo acompanhada da palavra “portanto”.",
+  "pegadinha": "Usar o conectivo “portanto” e uma conclusão categórica para induzir o candidato a classificar a indução como dedução.",
+  "conhecimento": "A indução vai do particular para o geral e produz conclusão provável; a dedução vai do geral para o particular com consequência lógica necessária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-05-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Dedução e indução",
+  "dificuldade": 5,
+  "raciocinio": "Checar o sentido de cada método (dedução = geral → particular; indução = particular → geral) e o risco de usar poucos casos.",
+  "enunciado": "Enquanto o raciocínio dedutivo parte de uma premissa geral para alcançar uma conclusão aplicável a um caso particular, o raciocínio indutivo percorre o trajeto inverso e, quando apoiado em número restrito de ocorrências particulares, expõe a argumentação ao vício da generalização excessiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na dedução, começa-se por uma regra ampla para aplicá-la a uma situação específica. Na indução, faz-se exatamente o caminho contrário: reúnem-se exemplos particulares para formular uma conclusão geral. Se esses exemplos forem poucos ou mal escolhidos, a indução falha e cai no defeito da generalização excessiva.",
+  "pegadinha": "Conectar dois métodos argumentativos a uma falácia na mesma frase, levando o leitor a desconfiar de uma inversão inexistente.",
+  "conhecimento": "Dedução vai do geral ao particular; indução vai do particular ao geral e, com base em poucos casos, tende à generalização excessiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-06-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Simplificação exagerada",
+  "dificuldade": 5,
+  "raciocinio": "Observar que “basta” propõe uma solução única para problema complexo, sem partir de exemplos particulares.",
+  "enunciado": "Considerando o trecho: “Basta ampliar o número de postos de fiscalização em todas as rodovias federais para eliminar definitivamente o contrabando no País.”, julgue o item. O defeito argumentativo presente na afirmação caracteriza-se como generalização excessiva, evidenciada pelo emprego do quantificador totalizante “todas” ao tratar das rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação apresenta uma única providência (“ampliar o número de postos”) como se fosse capaz de acabar sozinha com um crime complexo e de muitas causas. Esse erro de raciocínio é a simplificação exagerada, frequentemente anunciada por expressões como “basta” ou “é só”. Não há generalização excessiva porque o trecho não tira uma regra geral a partir de poucos exemplos; a palavra “todas” apenas indica o alcance da medida sugerida.",
+  "pegadinha": "Usar a palavra “todas” como isca para fazer o candidato confundir simplificação exagerada com generalização excessiva.",
+  "conhecimento": "Simplificação exagerada propõe solução simples para problema complexo (com marcas como “basta”); generalização excessiva extrai regra geral de poucos casos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-07-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Falácias",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir ataque pessoal contra quem argumenta de comparação indevida entre situações diferentes.",
+  "enunciado": "Considerando o trecho: “Você questiona o rigor das multas de trânsito, mas já teve a própria carteira suspensa por excesso de velocidade.”, julgue o item. O trecho exemplifica a falácia conhecida como argumento contra a pessoa, uma vez que ataca a conduta do interlocutor para desacreditar sua crítica sem enfrentar o mérito do raciocínio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em vez de responder se as multas são ou não rigorosas demais, quem fala aponta uma falha pessoal do interlocutor (ter tido a carteira suspensa) para desqualificar a opinião dele. Desviar o foco do argumento para atacar quem fala é a marca do argumento contra a pessoa. Não se trata de falsa analogia porque não há comparação entre duas situações distintas para provar uma ideia.",
+  "pegadinha": "Fazer o candidato enxergar uma comparação entre a conduta do motorista e o sistema de multas, pensando em falsa analogia.",
+  "conhecimento": "O argumento contra a pessoa desqualifica quem fala em vez de refutar a ideia apresentada, diferindo da falsa analogia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-07-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Falácias",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o trecho I extrai consequência catastrófica de uma hipótese (apelo ao absurdo) ou regra de poucos casos (generalização).",
+  "enunciado": "Considerando os trechos a seguir, julgue o item. I. “Se a administração flexibilizar o horário de entrada dos servidores, em poucos meses ninguém mais comparecerá ao trabalho e o serviço público entrará em colapso.” II. “Um cantor famoso garantiu em entrevista que esse suplemento previne doenças cardíacas; logo, sua eficácia está comprovada.” Enquanto o trecho I exemplifica a generalização excessiva, por estender uma previsão negativa a todo o serviço público, o trecho II configura apelo à autoridade irrelevante, pois invoca opinião de celebridade sem especialidade na área discutida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A análise do trecho II está correta: ser um cantor famoso não torna alguém especialista em medicina, o que caracteriza apelo à autoridade irrelevante. Já o trecho I foi classificado de forma equivocada, porque não parte de poucos exemplos observados para criar uma regra geral. Ele pega uma hipótese simples (flexibilizar o horário) e tira dela uma consequência catastrófica exagerada, o que define o apelo ao absurdo.",
+  "pegadinha": "Acertar a classificação do trecho II e usar “todo o serviço público” para disfarçar o apelo ao absurdo como generalização excessiva no trecho I.",
+  "conhecimento": "Apelo ao absurdo extrai consequência exagerada de uma hipótese; apelo à autoridade irrelevante invoca pessoa conhecida sem especialidade no assunto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-08-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Gêneros jornalísticos",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que editorial e artigo de opinião são argumentativos e verificar de quem é a voz em cada gênero.",
+  "enunciado": "Embora o editorial e o artigo de opinião compartilhem o predomínio do tipo dissertativo-argumentativo na esfera jornalística, distinguem-se quanto à responsabilidade enunciativa: o primeiro expressa o posicionamento institucional do veículo de comunicação e, em regra, dispensa assinatura, ao passo que o segundo manifesta o ponto de vista pessoal de quem o assina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Tanto o editorial quanto o artigo de opinião defendem um ponto de vista sobre temas atuais, por isso predominam neles os traços da dissertação argumentativa. A diferença está em quem assume a opinião: o editorial fala em nome do próprio jornal ou revista e normalmente não traz assinatura individual. Já o artigo de opinião é assinado e representa as ideias do autor, que nem sempre coincidem com a posição do veículo.",
+  "pegadinha": "Misturar semelhança tipológica com diferença de autoria e usar a ressalva “em regra” para testar se o candidato troca editorial por artigo de opinião.",
+  "conhecimento": "Editorial expressa a posição do veículo de comunicação e costuma não ser assinado; artigo de opinião expressa a posição de quem o assina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-08-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Gêneros jornalísticos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar qual gênero jornalístico aprofunda o fato (reportagem) e qual se restringe ao relato breve e imediato (notícia).",
+  "enunciado": "Na esfera jornalística, a notícia e a reportagem têm em comum o compromisso com o relato de fatos de interesse público, mas diferem quanto ao grau de profundidade: a notícia desenvolve investigação mais extensa e contextualizada do tema, enquanto a reportagem limita-se ao registro breve e imediato do acontecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte acerta ao aproximar os dois gêneros pelo relato de fatos relevantes para a sociedade. Depois dos dois-pontos, porém, os conceitos foram trocados: quem registra o fato de maneira breve, direta e imediata é a notícia. A reportagem é que vai além do ocorrido, aprofundando o tema com contexto, dados, desdobramentos e entrevistas.",
+  "pegadinha": "Acertar a característica comum no início da frase e inverter exatamente os rótulos de notícia e reportagem na explicação final.",
+  "conhecimento": "Notícia é o relato objetivo, breve e imediato de um fato; reportagem é mais extensa, investigativa e aprofundada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-09-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Tipo × gênero",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os critérios estruturais/linguísticos estão ligados a tipo textual e os critérios comunicativos/sociais a gênero textual.",
+  "enunciado": "Os tipos textuais constituem um conjunto restrito de categorias definidas por propriedades estruturais e linguísticas, como tempos verbais, relações lógicas e seleção lexical, ao passo que os gêneros textuais são numerosos e historicamente variáveis, identificados pela finalidade comunicativa, pelo suporte, pelos participantes e pelo estilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Tipo textual é o modo interno como o texto se organiza na língua (narrar, descrever, expor, argumentar, instruir), por isso existem poucos tipos, reconhecidos por marcas como verbos, conectivos e vocabulário. Já os gêneros são os formatos concretos usados no dia a dia (notícia, bula, e-mail, relatório), que são inúmeros e mudam com o tempo conforme as necessidades sociais. Eles são reconhecidos pela finalidade, por quem participa da comunicação, pelo meio onde circulam e pelo estilo.",
+  "pegadinha": "Empregar termos técnicos como “seleção lexical” e “historicamente variáveis” para testar se o candidato domina a fronteira entre tipo e gênero.",
+  "conhecimento": "Tipos textuais são poucos e definidos pela estrutura linguística; gêneros são numerosos e ligados às práticas concretas de comunicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-09-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Tipo × gênero",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a predominância de um tipo em um gênero não exclui a presença de outras sequências tipológicas.",
+  "enunciado": "Em razão de sua finalidade precípua de orientar a conduta do leitor, gêneros como a bula de medicamento e o manual de instruções classificam-se como predominantemente injuntivos, o que impede a presença de sequências descritivas ou expositivas em sua composição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Bulas de remédio e manuais realmente têm o objetivo principal de orientar ações do leitor, razão pela qual predomina neles o tipo injuntivo. Contudo, predominar não significa existir sozinho: um mesmo gênero costuma misturar diferentes sequências textuais. A bula, por exemplo, descreve a aparência e a composição do medicamento e explica como ele age no organismo, unindo descrição e exposição às instruções.",
+  "pegadinha": "Partir da classificação correta (“predominantemente injuntivos”) para transformar predominância em exclusividade absoluta com “impede”.",
+  "conhecimento": "Um mesmo gênero reúne várias sequências tipológicas e é classificado pela que predomina, sem excluir as demais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-10-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Descrição objetiva × subjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o verbo cria uma sequência de fatos no tempo (narração) ou apenas uma imagem figurada que caracteriza o objeto (descrição subjetiva).",
+  "enunciado": "Considerando o trecho: “A antiga ponte metálica, exausta sob o peso constante dos caminhões, parecia suspirar a cada passagem de carreta pela rodovia.”, julgue o item. A presença da locução verbal “parecia suspirar” configura ação atribuída a um sujeito e determina o predomínio da tipologia narrativa no fragmento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora haja verbos no trecho, não existe uma história com fatos encadeados em sequência temporal. A expressão “parecia suspirar” e o adjetivo “exausta” atribuem características humanas à ponte (personificação) para transmitir uma impressão pessoal de desgaste. Trata-se, portanto, de descrição subjetiva, e não de narração.",
+  "pegadinha": "Usar um verbo de ação em sentido figurado (“parecia suspirar”) para levar o candidato a confundir descrição subjetiva com narração.",
+  "conhecimento": "A descrição subjetiva retrata o ser por meio de impressões pessoais, adjetivos avaliativos e figuras de linguagem, sem encadeamento de fatos narrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-10-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Descrição objetiva × subjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Separar seleção neutra de detalhes concretos (objetiva) da presença de juízos pessoais e linguagem figurada (subjetiva).",
+  "enunciado": "Considerando os trechos a seguir, julgue o item. I. “O posto de pesagem dispõe de duas balanças eletrônicas, cobertura metálica cinza e quatro faixas sinalizadas.” II. “O posto de pesagem, sombrio e acolhedor na madrugada fria, guardava o silêncio pesado da estrada.” O trecho I caracteriza descrição objetiva, ainda que o autor selecione os atributos retratados, enquanto o trecho II exemplifica descrição subjetiva, marcada por adjetivos avaliativos e impressões sensoriais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No trecho I, são listados elementos concretos que qualquer observador veria da mesma forma; o simples fato de o autor escolher quais detalhes mencionar não torna a descrição subjetiva. Já o trecho II traz palavras que revelam sentimento e ponto de vista pessoal (“sombrio”, “acolhedor”, “silêncio pesado”), características claras da descrição subjetiva. Assim, a análise dos dois fragmentos está adequada.",
+  "pegadinha": "Inserir a concessão “ainda que o autor selecione os atributos retratados” para induzir o candidato a pensar que toda seleção torna a descrição subjetiva.",
+  "conhecimento": "A descrição objetiva apresenta o ser de modo concreto e imparcial; a subjetiva incorpora impressões pessoais, adjetivos avaliativos e figuras de linguagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q2-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Texto injuntivo: ordem ou conselho",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o verbo no imperativo que orienta diretamente o leitor (injuntivo) de uma frase opinativa no indicativo (argumentativo).",
+  "enunciado": "Considerando os trechos a seguir, julgue o item. I. “Não conduza o veículo após ingerir bebida alcoólica.” II. “É irresponsável conduzir um veículo após ingerir bebida alcoólica.” Apenas o trecho I caracteriza sequência injuntiva, pois recorre ao modo imperativo negativo para orientar diretamente a conduta do interlocutor, ao passo que o trecho II expressa juízo de valor sem formular ordem, instrução ou conselho direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto injuntivo serve para orientar o comportamento de quem lê ou ouve, por meio de ordem, instrução ou conselho, geralmente com o verbo no modo imperativo. É o que ocorre no trecho I com o imperativo negativo “não conduza”, que diz diretamente o que o leitor não deve fazer. O trecho II apenas emite uma opinião crítica (“é irresponsável”), típica de sequência argumentativa, sem dar comando direto ao interlocutor.",
+  "pegadinha": "Iniciar a afirmação com o termo restritivo “Apenas”, fazendo o candidato suspeitar de generalização indevida ao ver duas frases sobre a mesma conduta proibida.",
+  "conhecimento": "O texto injuntivo orienta diretamente a ação do leitor (ordem, instrução ou conselho), diferindo do argumentativo, que expressa ponto de vista ou juízo de valor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-01-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Inferência",
+  "subassunto": "Pressuposto e extrapolação causal",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que o verbo “deixar de” garante (uso anterior) da causa das multas, que o trecho não informa.",
+  "enunciado": "Considerando o trecho: “O motorista deixou de usar o telefone ao volante depois da terceira multa.”, julgue o item.\n\nA construção do período permite concluir com segurança não apenas que o motorista utilizava o telefone ao volante anteriormente, mas também que as três multas foram aplicadas em razão dessa mesma infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação é verdadeira, pois a expressão “deixou de usar” indica que o motorista usava o aparelho antes. O problema está na segunda parte: o trecho informa apenas quando a mudança ocorreu, sem dizer qual foi o motivo das três multas. Ligar automaticamente as multas ao uso do telefone é acrescentar uma causa que o texto não garante.",
+  "pegadinha": "Mistura um pressuposto verdadeiro logo no início com uma extrapolação causal plausível no final.",
+  "conhecimento": "Um pressuposto nasce das próprias palavras do texto, enquanto uma relação de causa apenas sugerida não pode ser dada como certa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-01-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Inferência",
+  "subassunto": "Pressuposto marcado por verbo",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o teste da negação: se a informação implícita sobrevive na forma negativa, trata-se de pressuposto.",
+  "enunciado": "Considerando o trecho: “O motorista deixou de usar o telefone ao volante depois da terceira multa.”, julgue o item.\n\nAinda que o período fosse reescrito na forma negativa — “O motorista não deixou de usar o telefone ao volante depois da terceira multa.” —, permaneceria mantido o pressuposto de que ele utilizava o aparelho antes desse marco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pressuposto é uma informação implícita que está presa às próprias palavras da frase e não desaparece quando o verbo é negado. Ao dizer que o motorista “não deixou de usar” o telefone, continua valendo a ideia de que ele já usava o aparelho antes da terceira multa. Essa resistência à negação é justamente o que caracteriza verbos como “deixar de”, “parar de” e “continuar”.",
+  "pegadinha": "Faz parecer que colocar o “não” na frase anularia tudo o que ela implica sobre o passado.",
+  "conhecimento": "O pressuposto continua válido mesmo quando a oração principal é colocada na forma negativa ou interrogativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-02-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Inferência",
+  "subassunto": "Subentendido dependente da situação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a crítica nasce da situação (subentendido) e se pode ser negada pelo falante sem contradição literal.",
+  "enunciado": "Considere a seguinte situação: um agente chega ao posto rodoviário meia hora após o início do plantão, e o chefe comenta: “Que bom que o senhor decidiu aparecer hoje.” Julgue o item.\n\nA crítica ao atraso presente no comentário não decorre do sentido literal das palavras escolhidas, mas do contexto da cena, o que permite ao chefe, caso questionado, alegar que apenas demonstrou satisfação pela presença do agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No subentendido, a mensagem escondida não vem do dicionário das palavras, e sim da situação em que elas são ditas. Literalmente, a fala parece gentil, mas o atraso de meia hora revela a crítica irônica. Como a insinuação não está escrita nas palavras, quem fala pode negá-la e se apoiar apenas no sentido literal.",
+  "pegadinha": "O tom defensivo de que o chefe poderia negar a crítica soa estranho, mas é exatamente a marca do subentendido.",
+  "conhecimento": "Diferentemente do pressuposto, o subentendido depende da situação e pode ser negado por quem fala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-02-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Inferência",
+  "subassunto": "Distinção entre pressuposto e subentendido",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir pressuposto linguístico (preso às palavras) de subentendido situacional (nascido do contexto).",
+  "enunciado": "Considere a seguinte situação: um agente chega ao posto rodoviário meia hora após o início do plantão, e o chefe comenta: “Que bom que o senhor decidiu aparecer hoje.” Julgue o item.\n\nA censura ao atraso do agente configura um pressuposto linguístico da fala do chefe, motivo pelo qual este não poderia desmenti-la sem incorrer em contradição com o conteúdo literal do que enunciou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A censura ao atraso é um subentendido, e não um pressuposto linguístico. Pressuposto é aquilo que fica garantido pelas próprias palavras usadas, como ocorre em “ele parou de se atrasar”. Na fala do chefe, as palavras literais expressam contentamento, logo ele poderia desmentir a crítica sem contradizer o que disse textualmente.",
+  "pegadinha": "Usa a regra verdadeira do pressuposto (não poder ser negado sem contradição), mas aplicada ao fenômeno errado.",
+  "conhecimento": "Pressuposto vem das marcas linguísticas e não pode ser negado; subentendido vem do contexto e é negável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-03-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão de texto",
+  "subassunto": "Paráfrase e extrapolação por termo absoluto",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se verbos fortes como “eliminar” ou restrições absolutas ultrapassam o limite do texto.",
+  "enunciado": "Considerando o trecho: “Nas rodovias federais, boa parte das mortes ocorre em colisões frontais, e muitas delas acontecem em trechos de pista simples. Duplicar esses trechos custa caro, mas separar os sentidos do tráfego reduz esse tipo de acidente.”, julgue o item.\n\nEmbora o texto reconheça o elevado custo financeiro da duplicação de pistas simples, infere-se dele que a separação dos sentidos do tráfego é capaz de eliminar os óbitos provocados por colisões frontais nas rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz fielmente a ideia de que duplicar pistas simples custa caro. Contudo, a segunda parte ultrapassa o que o texto afirma ao trocar “reduz” por “eliminar”. Diminuir a quantidade de um tipo de acidente não significa acabar completamente com as mortes provocadas por ele.",
+  "pegadinha": "Começa com uma concessão fiel ao texto para baixar a guarda e troca “reduz” por “eliminar” no trecho decisivo.",
+  "conhecimento": "Em compreensão de texto, termos absolutos como “eliminar”, “sempre” ou “somente” costumam caracterizar extrapolação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-04-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão de texto",
+  "subassunto": "Erro por redução na síntese textual",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o resumo omite elementos essenciais do original, reduzindo o alcance da informação.",
+  "enunciado": "Considerando o trecho: “A sonolência e o consumo de álcool estão entre as principais causas de saída de pista.” e a síntese proposta: “O álcool causa as saídas de pista.”, julgue o item.\n\nA síntese altera o sentido original por meio de redução indevida, pois não apenas suprime a referência à sonolência, mas também apaga a indicação de que os fatores citados figuram entre outras causas principais desse tipo de ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Redução é o erro de deixar de fora partes essenciais do texto, diminuindo o que foi dito. A síntese retira a sonolência e também elimina a expressão “estão entre as principais”, que mostra existirem outras causas relevantes além das duas citadas. Assim, o resumo não contradiz o papel do álcool, mas empobrece e distorce o sentido original por omissão.",
+  "pegadinha": "O aluno que vê a palavra “álcool” mantida no resumo pode achar que a síntese é fiel ou confundi-la com contradição.",
+  "conhecimento": "Redução ocorre quando o resumo omite informações essenciais do trecho, alterando seu alcance sem negar o que sobrou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-05-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão de texto",
+  "subassunto": "Ideia central e função do conectivo adversativo",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o que vem após o conectivo adversativo “porém” e distinguir a ideia principal dos exemplos.",
+  "enunciado": "Considerando o trecho: “Muitos associam o trabalho do policial rodoviário apenas às multas. A rotina, porém, vai muito além: socorro a vítimas, combate ao tráfico, escolta e educação para o trânsito ocupam boa parte do plantão.”, julgue o item.\n\nA conjunção “porém” introduz o eixo central do parágrafo, cujo propósito é ampliar a visão restrita comumente ligada às multas, desempenhando as atividades enumeradas após os dois-pontos o papel de exemplos que sustentam essa ideia principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Palavras de contraste como “porém” costumam apontar qual é a tese que o autor quer destacar. O parágrafo começa com uma imagem limitada (só aplicar multas) justamente para contrapô-la à amplitude real da rotina policial. Os itens listados depois dos dois-pontos não são, isoladamente, a ideia central, mas exemplos que comprovam que o trabalho vai muito além das autuações.",
+  "pegadinha": "Usa nomenclatura analítica (“eixo central”, “exemplos que sustentam”) que pode induzir o candidato a desconfiar de uma leitura exata.",
+  "conhecimento": "A ideia central costuma aparecer após conectivos adversativos, enquanto enumerações posteriores atuam como suporte argumentativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-06-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão de texto",
+  "subassunto": "Paráfrase de hipótese contrária ao fato",
+  "dificuldade": 5,
+  "raciocinio": "Observar o tempo verbal: hipótese contrária a um fato passado não equivale a condição futura eventual.",
+  "enunciado": "Considerando o trecho: “Não fosse a rápida ação da equipe, o incêndio teria alcançado o posto de combustíveis.”, julgue o item.\n\nA reescritura “Se a equipe agir rapidamente, o incêndio não alcançará o posto de combustíveis.” preserva o sentido original do período, visto que ambas as formulações expressam uma relação condicional vinculada à rapidez da intervenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte da frase até acerta ao dizer que existe uma relação de condição nos dois períodos. Entretanto, o sentido muda completamente quanto ao tempo e aos fatos: “Não fosse... teria alcançado” fala de um acontecimento passado que já foi evitado pela ação rápida da equipe. Já “Se agir... não alcançará” projeta uma situação futura e incerta, em que nada ocorreu ainda.",
+  "pegadinha": "Mantém a ideia de condição e o resultado positivo (fogo longe do posto), escondendo a mudança de fato passado para hipótese futura.",
+  "conhecimento": "Construções com “não fosse” e futuro do pretérito (“teria alcançado”) tratam de fatos já ocorridos, não de condições futuras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-16-06-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão de texto",
+  "subassunto": "Valor afirmativo implícito em “não fosse”",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que “Não fosse X, teria ocorrido Y” afirma que X aconteceu e que Y não aconteceu.",
+  "enunciado": "Considerando o trecho: “Não fosse a rápida ação da equipe, o incêndio teria alcançado o posto de combustíveis.”, julgue o item.\n\nApesar de iniciar-se pelo advérbio de negação “Não”, o período pressupõe factualmente que a equipe atuou com rapidez e que, graças a essa intervenção, o posto de combustíveis não foi atingido pelo incêndio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão “Não fosse” equivale a “se não tivesse ocorrido” e serve para imaginar o contrário do que de fato aconteceu. Se o incêndio só teria alcançado o posto caso faltasse a ação rápida, conclui-se que a ação rápida ocorreu de verdade. Por consequência direta dessa atuação, o fogo foi contido antes de atingir o posto.",
+  "pegadinha": "Destacar o advérbio “Não” logo no começo faz parecer contraditório afirmar que a ação efetivamente aconteceu.",
+  "conhecimento": "Em hipóteses irreais no passado, negar a causa (“não fosse X”) implica afirmar que a causa X ocorreu na realidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-001-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Inferência entre períodos encadeados",
+  "dificuldade": 5,
+  "raciocinio": "Ligar a ideia de cansaço “mal percebido” ao conectivo conclusivo “Por isso” no período final.",
+  "enunciado": "Considerando o trecho: “Nas rodovias federais, o cansaço ao volante raramente aparece nos boletins de ocorrência como causa principal de um acidente, porque é difícil comprová-lo depois do fato. Isso não significa que ele seja raro, e sim que é mal medido. Também é mal percebido: quem dirige costuma notar o sono quando a atenção já caiu. Por isso, as campanhas mais recentes deixaram de perguntar ao condutor se ele se sente cansado e passaram a perguntar há quanto tempo ele está dirigindo.”, julgue o item.\n\nInfere-se do trecho que a pergunta adotada pelas campanhas mais recentes recorre a um critério que independe de o motorista perceber o próprio sono, justamente porque essa percepção costuma ocorrer quando a atenção já sofreu queda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto explica que o cansaço é “mal percebido”, pois o condutor geralmente só nota o sono depois que a atenção já diminuiu. Logo em seguida, o conectivo “Por isso” liga esse problema à troca da pergunta nas campanhas. Perguntar há quanto tempo a pessoa dirige usa um dado objetivo de tempo, em vez de depender da sensação subjetiva de sono.",
+  "pegadinha": "Exige conectar duas frases seguidas para extrair uma conclusão que não está repetida com as mesmas palavras no texto.",
+  "conhecimento": "Inferência válida resulta da articulação lógica entre informações explícitas do texto, como uma causa e seu efeito introduzido por “por isso”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-001-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Troca de causa dentro do mesmo parágrafo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar exatamente qual problema anterior é retomado pelo conectivo “Por isso”.",
+  "enunciado": "Considerando o trecho: “Nas rodovias federais, o cansaço ao volante raramente aparece nos boletins de ocorrência como causa principal de um acidente, porque é difícil comprová-lo depois do fato. Isso não significa que ele seja raro, e sim que é mal medido. Também é mal percebido: quem dirige costuma notar o sono quando a atenção já caiu. Por isso, as campanhas mais recentes deixaram de perguntar ao condutor se ele se sente cansado e passaram a perguntar há quanto tempo ele está dirigindo.”, julgue o item.\n\nDe acordo com o encadeamento causal do parágrafo, as campanhas mais recentes mudaram a pergunta dirigida ao condutor porque a dificuldade de comprovar o cansaço após o acidente impede que esse fator seja adequadamente medido nos boletins de ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto de fato menciona que é difícil comprovar o cansaço depois do acidente e que ele é mal medido nos boletins, mas essa não é a causa da mudança nas campanhas. O conectivo “Por isso” retoma o período imediatamente anterior, que trata de outro problema: o cansaço ser mal percebido por quem dirige. A afirmação mistura duas informações reais do parágrafo em uma relação de causa errada.",
+  "pegadinha": "Usa uma causa verdadeira citada no início do parágrafo para explicar uma consequência que decorre apenas da frase vizinha.",
+  "conhecimento": "Em leitura de parágrafo único, é essencial conferir a qual frase exatamente um conectivo conclusivo (“por isso”) se refere.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-002-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Dado verdadeiro insuficiente versus dado falso",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar criticar um indicador que esconde desigualdades de chamá-lo de falso ou afirmar que a fila piorou.",
+  "enunciado": "Considerando o trecho: “O novo sistema de protocolo eletrônico reduziu o tempo médio de tramitação dos pedidos de 40 para 12 dias. A queda, porém, não foi uniforme: os pedidos simples passaram a ser resolvidos em poucas horas, enquanto os que dependem de parecer técnico continuam presos à mesma fila de antes, agora apenas digital. Comemorar a média, nesse caso, é esconder justamente os processos que mais demoravam.”, julgue o item.\n\nO autor desqualifica o dado de 12 dias como estatisticamente falso, sustentando que a digitalização do protocolo ampliou o atraso dos processos que dependem de parecer técnico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho não chama a média de 12 dias de falsa, apenas mostra que ela é insuficiente porque mistura pedidos muito rápidos com outros que seguem lentos. Além disso, o texto não afirma que a digitalização aumentou o atraso dos processos com parecer técnico. Ele diz que esses pedidos “continuam presos à mesma fila de antes”, ou seja, a demora persistiu sem piorar.",
+  "pegadinha": "Troca “esconder” por “ser falso” e transforma “continuam na mesma fila” em “ampliou o atraso”.",
+  "conhecimento": "Um indicador pode ser matematicamente verdadeiro e, ainda assim, criticado por ocultar diferenças importantes dentro do grupo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-002-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Identificação do alvo da crítica",
+  "dificuldade": 5,
+  "raciocinio": "Localizar o termo efetivamente avaliado no último período (“Comemorar a média”) e o motivo apresentado.",
+  "enunciado": "Considerando o trecho: “O novo sistema de protocolo eletrônico reduziu o tempo médio de tramitação dos pedidos de 40 para 12 dias. A queda, porém, não foi uniforme: os pedidos simples passaram a ser resolvidos em poucas horas, enquanto os que dependem de parecer técnico continuam presos à mesma fila de antes, agora apenas digital. Comemorar a média, nesse caso, é esconder justamente os processos que mais demoravam.”, julgue o item.\n\nA crítica formulada no período final não recai sobre a rapidez obtida nos pedidos simples, mas sobre a celebração isolada da média como indicador, por encobrir a demora persistente dos processos que exigem parecer técnico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto reconhece como real o ganho de velocidade nos pedidos simples, que passaram a ser resolvidos em poucas horas. O alvo da crítica final está expresso em “Comemorar a média”, justamente porque esse número único mascara a situação dos pedidos complexos. Assim, o problema apontado é o uso enganoso do indicador, e não o avanço nos casos simples.",
+  "pegadinha": "Começa negando um alvo possível (“não recai sobre...”) para testar se o candidato identificou com precisão o foco da crítica.",
+  "conhecimento": "Para determinar o alvo de uma crítica textual, observa-se exatamente qual objeto recebe a avaliação negativa do autor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-003-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Função argumentativa de refutação e delimitação",
+  "dificuldade": 5,
+  "raciocinio": "Analisar a dupla operação do período final: recusar a conclusão extrema e fixar o limite real dos radares.",
+  "enunciado": "Considerando o trecho: “A fiscalização eletrônica de velocidade é eficaz nos pontos em que está instalada: ali, o número de atropelamentos cai de forma consistente. O efeito, contudo, costuma desaparecer poucos quilômetros depois, quando o motorista volta a acelerar. Daí não se segue que os radares sejam inúteis, mas que, sozinhos, transformam trechos perigosos em trechos vigiados — o que não é a mesma coisa que trechos seguros.”, julgue o item.\n\nNo desenvolvimento do argumento, o último período desempenha simultaneamente o papel de afastar uma conclusão extrema que poderia decorrer do período anterior e o de delimitar o alcance da fiscalização eletrônica isolada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao mostrar que o motorista volta a acelerar depois do radar, o segundo período poderia levar o leitor a concluir que o equipamento não serve para nada. O período final trava essa conclusão extrema ao dizer “Daí não se segue que os radares sejam inúteis”. Em seguida, ele delimita o que a medida de fato faz sozinha: cria trechos vigiados, o que não equivale automaticamente a trechos seguros.",
+  "pegadinha": "Combina duas funções argumentativas no mesmo enunciado, exigindo conferir se ambas realmente ocorrem no período final.",
+  "conhecimento": "Uma estratégia comum de argumentação é rejeitar uma inferência exagerada e, logo depois, fixar o alcance exato de uma medida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-003-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Distinção entre relativização e contradição",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o segundo período desmente o primeiro ou apenas restringe o alcance espacial do efeito.",
+  "enunciado": "Considerando o trecho: “A fiscalização eletrônica de velocidade é eficaz nos pontos em que está instalada: ali, o número de atropelamentos cai de forma consistente. O efeito, contudo, costuma desaparecer poucos quilômetros depois, quando o motorista volta a acelerar. Daí não se segue que os radares sejam inúteis, mas que, sozinhos, transformam trechos perigosos em trechos vigiados — o que não é a mesma coisa que trechos seguros.”, julgue o item.\n\nO segundo período contradiz a eficácia afirmada na abertura do texto, levando o autor a concluir que os radares falham na redução de atropelamentos mesmo nos pontos em que estão instalados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Relativizar um efeito não é o mesmo que contradizê-lo. O texto mantém integralmente a afirmação inicial de que, no ponto onde o radar está instalado, os atropelamentos caem de forma consistente. O que o segundo período mostra é apenas que esse resultado se limita ao local vigiado e desaparece poucos quilômetros depois.",
+  "pegadinha": "Aproveita o conectivo adversativo “contudo” para fazer o candidato confundir limitação de alcance com contradição total.",
+  "conhecimento": "Um período adversativo pode apenas delimitar ou ressalvar uma afirmação anterior sem negá-la nem contradizê-la.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-004-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Polifonia e identificação da voz do autor",
+  "dificuldade": 5,
+  "raciocinio": "Notar que “Há quem veja” introduz opinião de terceiros que o autor logo em seguida refuta.",
+  "enunciado": "Considerando o trecho: “Há quem veja no aumento das multas a solução para a violência no trânsito. A experiência mostra outra coisa: o valor da multa pesa menos na decisão do motorista do que a chance de ser flagrado. Uma multa alta e improvável assusta pouco; uma multa moderada e quase certa muda comportamentos. Não se trata, portanto, de punir mais, e sim de punir com mais regularidade.”, julgue o item.\n\nEmbora defenda maior constância na fiscalização, a frase inicial do trecho indica que o autor endossa a tese de que elevar o valor das multas soluciona a violência no trânsito, especialmente em trechos onde o flagrante é menos provável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “Há quem veja” apresenta a opinião de outras pessoas, e não o ponto de vista do autor — recurso conhecido como polifonia, que é a presença de diferentes vozes no texto. Logo na frase seguinte, o autor rejeita essa visão ao dizer que “a experiência mostra outra coisa”. Além disso, o texto afirma exatamente o oposto sobre flagrantes raros: uma multa alta e improvável “assusta pouco”.",
+  "pegadinha": "Usa uma concessão verdadeira (“Embora defenda maior constância...”) para mascarar a confusão entre a voz alheia e a tese do autor.",
+  "conhecimento": "Expressões como “há quem diga” ou “há quem veja” introduzem pontos de vista externos frequentemente apresentados para serem refutados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-004-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Aplicação prática da conclusão do texto",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a tese central do autor: a certeza e regularidade do flagrante pesam mais que o valor da penalidade.",
+  "enunciado": "Considerando o trecho: “Há quem veja no aumento das multas a solução para a violência no trânsito. A experiência mostra outra coisa: o valor da multa pesa menos na decisão do motorista do que a chance de ser flagrado. Uma multa alta e improvável assusta pouco; uma multa moderada e quase certa muda comportamentos. Não se trata, portanto, de punir mais, e sim de punir com mais regularidade.”, julgue o item.\n\nEm consonância com a conclusão defendida no trecho, ampliar a fiscalização regular nas rodovias sem alterar os valores vigentes das multas é medida mais coerente para mudar comportamentos do que dobrar penalidades mantendo a fiscalização esporádica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto conclui que o fator decisivo para mudar a conduta do motorista é a chance real de ser flagrado, e não o peso financeiro da multa. Ampliar a fiscalização regular aumenta justamente a probabilidade do flagrante, alinhando-se à ideia de uma punição “moderada e quase certa”. Por outro lado, dobrar multas com fiscalização esporádica repete o modelo ineficaz criticado pelo autor.",
+  "pegadinha": "Exige aplicar a lógica do texto a duas políticas práticas que não estão escritas literalmente no trecho.",
+  "conhecimento": "Questões de aplicação cobram identificar qual medida concreta decorre da regra ou conclusão defendida pelo autor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-005-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Pressuposto e antecipação de leitura alternativa",
+  "dificuldade": 5,
+  "raciocinio": "Conferir separadamente o papel de “Não por descaso” e o pressuposto trazido por “Desta vez”.",
+  "enunciado": "Considerando o trecho: “Os servidores do setor receberam o novo manual de procedimentos na segunda-feira. Até a sexta, ninguém havia aberto o arquivo. Não por descaso: o manual anterior também tinha sido distribuído com entusiasmo e esquecido em poucas semanas, porque ninguém explicou o que mudava na rotina de cada um. Desta vez, a chefia decidiu reunir as equipes antes de cobrar o cumprimento das novas regras.”, julgue o item.\n\nA expressão “Não por descaso” antecipa e rejeita uma explicação plausível para o comportamento narrado no período anterior, ao passo que a locução “Desta vez” aciona o pressuposto de que, em ocasião precedente, a chefia agiu de maneira diversa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o leitor vê que ninguém abriu o arquivo em cinco dias, a suposição mais natural seria pensar em desinteresse dos servidores. Ao escrever “Não por descaso”, o autor se adianta a essa leitura e a descarta antes de apontar a verdadeira causa. Já “Desta vez” só faz sentido porque houve uma vez anterior com conduta diferente, o que constitui um pressuposto marcado pelo próprio texto.",
+  "pegadinha": "Reúne dois conceitos distintos no mesmo item longo, testando se o candidato mantém precisão nos dois julgamentos.",
+  "conhecimento": "Estruturas como “Não por X: Y” afastam interpretações prévias, e marcadores como “desta vez” pressupõem uma situação anterior contrastante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-005-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Negação de causa aparente (“Não por X: Y”)",
+  "dificuldade": 5,
+  "raciocinio": "Perceber que a estrutura “Não por X: Y” exclui X em vez de somá-lo a Y.",
+  "enunciado": "Considerando o trecho: “Os servidores do setor receberam o novo manual de procedimentos na segunda-feira. Até a sexta, ninguém havia aberto o arquivo. Não por descaso: o manual anterior também tinha sido distribuído com entusiasmo e esquecido em poucas semanas, porque ninguém explicou o que mudava na rotina de cada um. Desta vez, a chefia decidiu reunir as equipes antes de cobrar o cumprimento das novas regras.”, julgue o item.\n\nO texto atribui o esquecimento do manual anterior à combinação entre a falta de interesse dos servidores pelo conteúdo e a ausência de explicação sobre o que mudaria na rotina de cada um.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte da frase está de acordo com o texto, pois ninguém explicou o que mudava na rotina. No entanto, o trecho não soma esse fator à falta de interesse dos servidores; pelo contrário, a expressão “Não por descaso” descarta justamente a hipótese de desinteresse. A afirmação erra ao transformar uma causa negada em parte da explicação.",
+  "pegadinha": "Mistura a causa real com a causa rejeitada pelo autor usando “combinação entre”, para enganar quem lê rápido e reconhece as palavras do texto.",
+  "conhecimento": "Na estrutura “Não por X: Y”, o elemento X é expressamente descartado, restando apenas Y como explicação validada pelo texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-053-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Estrutura argumentativa e posicionamento do autor",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o autor se mantém neutro ou se refuta a opinião inicial e formula proposta própria.",
+  "enunciado": "Considerando o trecho: “Há quem defenda que multas mais caras bastam para reduzir os acidentes nas rodovias. Os dados de fiscalização, porém, mostram que trechos com multas pesadas e pouca presença policial continuam violentos, e que a chance real de ser flagrado pesa mais na decisão do motorista do que o valor da punição. Por isso, mais do que endurecer as penalidades, é preciso tornar a fiscalização constante e visível.”, julgue o item.\n\nO texto estrutura-se de modo expositivo e imparcial, contrapondo duas visões sobre a redução de acidentes — o aumento do valor das multas e a ampliação da presença policial — sem que o autor adote posicionamento em favor de nenhuma delas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto não é neutro nem meramente expositivo, pois o autor toma partido de forma explícita. Ele inicia citando uma opinião alheia (“Há quem defenda”), contesta essa visão com dados introduzidos por “porém” e encerra defendendo sua própria proposta (“Por isso... é preciso tornar a fiscalização constante e visível”). Há, portanto, refutação e defesa clara de tese.",
+  "pegadinha": "Cita corretamente os dois elementos em debate no texto para dar aparência de equilíbrio e neutralidade à afirmação falsa.",
+  "conhecimento": "Textos argumentativos costumam apresentar uma opinião alheia para refutá-la com dados e, ao final, propor a tese do próprio autor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q10-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Modalizadores de necessidade versus obrigação legal",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir necessidade argumentativa (“deve começar”) de obrigação jurídica e conferir se o texto promete eliminar acidentes.",
+  "enunciado": "Considerando o trecho: “A educação no trânsito desempenha um papel crucial na prevenção de acidentes, especialmente os causados pelo consumo de álcool. A conscientização sobre os riscos da combinação de álcool e direção deve começar desde a infância, em casa, nas escolas e nas instituições. O objetivo é cultivar uma mentalidade de que dirigir sob efeito de álcool não é apenas perigoso, mas também socialmente inaceitável. Programas de educação para adultos também são fundamentais, incluindo campanhas em massa, palestras e treinamentos. Estas ações ajudam os motoristas a entender os impactos negativos do álcool no comportamento, nas habilidades de direção e nas capacidades cognitivas, como a redução do tempo de reação e perda de coordenação motora. É essencial também promover alternativas seguras de transporte, como o uso do transporte público, táxis ou aplicativos de mobilidade, além de reforçar a importância de não dirigir após consumir álcool.”, julgue o item.\n\nNo desenvolvimento argumentativo do texto, as expressões “deve começar”, “são fundamentais” e “é essencial” atribuem caráter legalmente obrigatório às ações educativas descritas e asseguram que essas campanhas eliminam os acidentes provocados pelo consumo de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Modalizadores são palavras que mostram o grau de importância ou necessidade que o autor dá a uma ideia. Num texto educativo-argumentativo, expressões como “deve começar”, “são fundamentais” e “é essencial” destacam recomendações necessárias, e não criam obrigação imposta por lei. Além disso, o texto diz apenas que essas ações “ajudam” os motoristas, sem garantir que elas eliminam os acidentes.",
+  "pegadinha": "Aproveita o tema ligado à fiscalização de trânsito para induzir a leitura de “deve” como dever legal e ainda insere o termo absoluto “eliminam”.",
+  "conhecimento": "Verbos e adjetivos modalizadores indicam juízo de necessidade ou relevância na argumentação, o que não se confunde com imposição jurídica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q10-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Papel argumentativo dos modalizadores de necessidade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o efeito argumentativo das expressões de necessidade e confirmar se há ou não ordem cronológica rígida no texto.",
+  "enunciado": "Considerando o trecho: “A educação no trânsito desempenha um papel crucial na prevenção de acidentes, especialmente os causados pelo consumo de álcool. A conscientização sobre os riscos da combinação de álcool e direção deve começar desde a infância, em casa, nas escolas e nas instituições. O objetivo é cultivar uma mentalidade de que dirigir sob efeito de álcool não é apenas perigoso, mas também socialmente inaceitável. Programas de educação para adultos também são fundamentais, incluindo campanhas em massa, palestras e treinamentos. Estas ações ajudam os motoristas a entender os impactos negativos do álcool no comportamento, nas habilidades de direção e nas capacidades cognitivas, como a redução do tempo de reação e perda de coordenação motora. É essencial também promover alternativas seguras de transporte, como o uso do transporte público, táxis ou aplicativos de mobilidade, além de reforçar a importância de não dirigir após consumir álcool.”, julgue o item.\n\nAs expressões “deve começar”, “são fundamentais” e “é essencial” funcionam como modalizadores que enfatizam a necessidade de ações educativas e preventivas contra a combinação de álcool e direção, sem estabelecer ordem cronológica rígida entre as medidas voltadas a diferentes públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três expressões marcam o ponto de vista do autor ao classificar como necessárias a educação infantil, os programas para adultos e as alternativas de transporte. O texto recomenda iniciar a conscientização na infância e, ao mesmo tempo, investir em programas para adultos (“também são fundamentais”), sem impor uma sequência obrigatória ou rígida de etapas. Trata-se de um conjunto de ações preventivas apresentadas como complementares.",
+  "pegadinha": "A ressalva final (“sem estabelecer ordem cronológica rígida”) pode parecer falsa a quem lê “desde a infância” como se fosse um cronograma fixo.",
+  "conhecimento": "Modalizadores de necessidade reforçam a importância de medidas argumentadas pelo autor sem necessariamente fixar sequência rígida de execução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q14-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Relação causal explícita no fecho argumentativo",
+  "dificuldade": 5,
+  "raciocinio": "Localizar o trecho final após os dois-pontos para identificar por que tratar a sorte como habilidade leva ao vício.",
+  "enunciado": "Considerando o trecho: “Talvez a psicologia consiga compreender quando o lazer vira hábito e quando o hábito vira vício. Bem como, quais são as motivações, as faltas ou o vazio que faz um indivíduo a mergulhar em uma rotina que o destrói fisicamente e psicologicamente. Surpreendente é perceber que para muitos a ideia de sorte vem como uma habilidade humana, fugindo de uma concepção de crença, ou seja, é como se o azar fosse não uma maldição e sim, a ausência total de um talento, tal qual correr maratonas, acertar o alvo com uma flecha ou realizar cálculos de forma rápida sem uma ferramenta de apoio. É possível, ainda, refletir se a habilidade ou talento sem treinamento frequente tornar-se-á um fruto azedo ante a sua possível natureza doce. É nessa lógica que, ao entender a sorte como habilidade, que mora o obscuro e nefasto caminho do vício: para aumentar o sucesso, é preciso colocar a sorte em uma prática rotineira.”, julgue o item.\n\nSegundo a lógica exposta no texto, conceber a sorte como uma habilidade favorece o caminho do vício porque alimenta a expectativa de que a prática frequente aperfeiçoará os resultados, incentivando a repetição rotineira do comportamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto compara a sorte a talentos como correr maratonas ou acertar um alvo, que dependem de treino frequente para não se perderem. No último período, ele explica diretamente como isso abre caminho para o vício: se a pessoa acredita que a sorte é uma habilidade, conclui que precisa exercitá-la em uma “prática rotineira” para aumentar o sucesso. É exatamente essa expectativa que estimula a repetição constante.",
+  "pegadinha": "Exige ligar a reflexão sobre “treinamento frequente” ao fecho após os dois-pontos sem se distrair com os exemplos intermediários.",
+  "conhecimento": "Em compreensão textual, a relação de causa e consequência deve ser extraída do mecanismo explicitamente descrito pelo autor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q14-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Extrapolação e inversão de causa textual",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o texto liga o vício à prova de capacidade intelectual ou ao abandono de práticas com treinamento.",
+  "enunciado": "Considerando o trecho: “Talvez a psicologia consiga compreender quando o lazer vira hábito e quando o hábito vira vício. Bem como, quais são as motivações, as faltas ou o vazio que faz um indivíduo a mergulhar em uma rotina que o destrói fisicamente e psicologicamente. Surpreendente é perceber que para muitos a ideia de sorte vem como uma habilidade humana, fugindo de uma concepção de crença, ou seja, é como se o azar fosse não uma maldição e sim, a ausência total de um talento, tal qual correr maratonas, acertar o alvo com uma flecha ou realizar cálculos de forma rápida sem uma ferramenta de apoio. É possível, ainda, refletir se a habilidade ou talento sem treinamento frequente tornar-se-á um fruto azedo ante a sua possível natureza doce. É nessa lógica que, ao entender a sorte como habilidade, que mora o obscuro e nefasto caminho do vício: para aumentar o sucesso, é preciso colocar a sorte em uma prática rotineira.”, julgue o item.\n\nDe acordo com o texto, compreender a sorte como habilidade conduz ao vício porque transforma resultados aleatórios em provas objetivas da capacidade intelectual do indivíduo e o leva a abandonar práticas baseadas no treinamento frequente em favor da crença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação traz dois desvios em relação ao que está escrito. Primeiro, o texto não diz que resultados aleatórios viram prova objetiva de inteligência; o vício nasce da ideia de repetir a prática para aumentar o sucesso. Segundo, o trecho afirma o oposto sobre crença e treinamento: ver a sorte como habilidade afasta a pessoa da concepção de crença e a aproxima da ideia de treinamento frequente.",
+  "pegadinha": "Mistura palavras realmente presentes no texto (“crença”, “treinamento frequente”, “habilidade”) invertendo a relação entre elas.",
+  "conhecimento": "Não basta reconhecer termos do texto na afirmação; é preciso checar se a relação lógica entre eles foi preservada ou invertida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q16-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Função do parágrafo de método na divulgação científica",
+  "dificuldade": 5,
+  "raciocinio": "Observar a estrutura do texto de divulgação científica: primeiro os resultados sintetizados, depois o método que os sustenta.",
+  "enunciado": "Considerando o trecho de texto de divulgação científica: “Dormir menos pode ter impactos no ganho de peso. É isso o que aponta um estudo científico recente. De acordo com a pesquisa, adultos que reduziram o sono em cerca de 80 minutos durante seis semanas ganharam, em média, meio quilo e passaram mais tempo inativos. O estudo incluiu 95 adultos que normalmente dormiam entre 7 e 8 horas por noite. Durante um período de seis semanas, os participantes atrasaram o horário habitual de dormir em 90 minutos. Em outro período equivalente, mantiveram a rotina normal de sono. Ao longo das duas fases, os voluntários usaram monitores de pulso para registro de sono e atividade física. Os pesquisadores também acompanharam peso corporal, circunferência da cintura, composição corporal e níveis em jejum de hormônios relacionados à regulação do apetite.”, julgue o item.\n\nNo gênero divulgação científica, a parte iniciada em “O estudo incluiu 95 adultos” cumpre a função de detalhar os procedimentos de comparação, registro e acompanhamento que fundamentam os resultados sintetizados na abertura do trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos textos de divulgação científica, é comum apresentar primeiro a descoberta principal e, em seguida, explicar como a pesquisa foi feita. A abertura resume o resultado (menos sono, ganho médio de meio quilo e mais inatividade). Já a partir de “O estudo incluiu 95 adultos”, o texto descreve o método: comparação entre duas fases de seis semanas, registro com monitores de pulso e acompanhamento de medidas corporais e hormonais.",
+  "pegadinha": "Exige identificar a função estrutural da passagem (“comparação, registro e acompanhamento”) em vez de apenas repetir dados isolados.",
+  "conhecimento": "Na divulgação científica, o parágrafo de método confere base empírica aos resultados anunciados na introdução do texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q16-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Função do grupo de referência versus relativização",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o padrão anterior de sono (7 a 8 horas) relativiza o resultado ou apenas define a linha de base da comparação.",
+  "enunciado": "Considerando o trecho de texto de divulgação científica: “Dormir menos pode ter impactos no ganho de peso. É isso o que aponta um estudo científico recente. De acordo com a pesquisa, adultos que reduziram o sono em cerca de 80 minutos durante seis semanas ganharam, em média, meio quilo e passaram mais tempo inativos. O estudo incluiu 95 adultos que normalmente dormiam entre 7 e 8 horas por noite. Durante um período de seis semanas, os participantes atrasaram o horário habitual de dormir em 90 minutos. Em outro período equivalente, mantiveram a rotina normal de sono. Ao longo das duas fases, os voluntários usaram monitores de pulso para registro de sono e atividade física. Os pesquisadores também acompanharam peso corporal, circunferência da cintura, composição corporal e níveis em jejum de hormônios relacionados à regulação do apetite.”, julgue o item.\n\nA referência ao padrão prévio de sono dos voluntários (“normalmente dormiam entre 7 e 8 horas por noite”) tem a finalidade de relativizar as conclusões anunciadas no início do texto, indicando que o ganho de peso decorreu dos hábitos anteriores dos participantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Informar que os participantes costumavam dormir de 7 a 8 horas serve apenas para mostrar o ponto de partida saudável do grupo analisado e permitir a comparação com a fase de sono reduzido. O texto não usa esse dado para enfraquecer ou relativizar os resultados da pesquisa. Pelo contrário, o ganho de peso é associado à redução do sono durante o experimento, e não aos hábitos anteriores.",
+  "pegadinha": "Faz um dado neutro de perfil da amostra parecer uma ressalva crítica que invalidaria a relação causal do estudo.",
+  "conhecimento": "Em relatos científicos, a descrição das características iniciais dos voluntários estabelece a base de comparação do experimento, não uma refutação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q17-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Oposição forçada e inversão causal em texto poético",
+  "dificuldade": 5,
+  "raciocinio": "Checar se “objeto sujeito” aproxima ou opõe os termos e se os tempos verbais causam ou apenas representam a saudade.",
+  "enunciado": "Considerando o trecho de poema: “Objeto sujeito / Você nunca vai saber / quanto custa uma saudade / o peso agudo no peito / de carregar uma cidade / pelo lado dentro / como fazer de um verso / um objeto sujeito / como passar do presente / para o pretérito perfeito / nunca saber direito”, julgue o item.\n\nNa construção do poema, a aproximação das palavras “objeto” e “sujeito” opõe de modo inconciliável a passividade à ação, enquanto a menção ao “pretérito perfeito” indica que a saudade decorre do emprego de tempos verbais ligados ao passado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois pontos da afirmação distorcem o sentido poético do trecho. Ao juntar “objeto” e “sujeito” na expressão “fazer de um verso / um objeto sujeito”, o poema aproxima e funde essas categorias — tornando o verso algo vivo — em vez de separá-las de modo inconciliável. Além disso, a saudade não nasce dos tempos verbais: os tempos verbais é que são usados como imagem para representar a passagem do presente para a lembrança.",
+  "pegadinha": "Reúne palavras reais do poema (“saudade”, “objeto”, “sujeito”, “pretérito perfeito”) invertendo a relação de causa e o sentido da aproximação.",
+  "conhecimento": "Na poesia, termos técnicos podem ser fundidos e empregados de forma figurada para representar sentimentos, sem estabelecer relação literal de causa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q17-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Ressignificação poética de termos gramaticais",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o deslocamento de termos da gramática para o plano figurado da criação poética e da memória.",
+  "enunciado": "Considerando o trecho de poema: “Objeto sujeito / Você nunca vai saber / quanto custa uma saudade / o peso agudo no peito / de carregar uma cidade / pelo lado dentro / como fazer de um verso / um objeto sujeito / como passar do presente / para o pretérito perfeito / nunca saber direito”, julgue o item.\n\nO emprego das expressões “objeto sujeito”, “presente” e “pretérito perfeito” desloca termos próprios do vocabulário gramatical para o plano figurado, ressignificando-os como imagens da criação poética e da transformação da vivência atual em lembrança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Palavras como “objeto”, “sujeito”, “presente” e “pretérito perfeito” pertencem normalmente às aulas de gramática, mas no poema ganham sentido novo e figurado. Transformar um verso em “objeto sujeito” sugere dar vida própria à criação poética. Do mesmo modo, “passar do presente / para o pretérito perfeito” funciona como imagem da passagem do tempo que converte o agora em saudade e memória.",
+  "pegadinha": "A mistura de termos gramaticais com linguagem literária pode levar o candidato a achar que o poema explica regras objetivas de escrita.",
+  "conhecimento": "Ressignificar consiste em retirar um termo técnico de seu sentido estrito para usá-lo como metáfora ou imagem poética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q22-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Distinção entre intertextualidade e discurso indireto livre",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a referência ao Lobo Mau é retomada de outro texto (intertextualidade) ou fusão da voz do narrador com a personagem.",
+  "enunciado": "Considerando o excerto literário: “Zélia, a vizinha da casa ao lado. Zélia era uma mulher de muitas frustrações. A maior delas era não ser uma entidade onisciente, para tudo ver e tudo saber. Zélia estava na verdade mais para Lobo Mau do que para ser onisciente, porque tinha olhos grandes para ver melhor, ouvidos grandes para ouvir melhor, e uma boca muito grande, que distribuía entre os vizinhos as principais notícias do bairro. Zélia também tinha um pescoço de tartaruga, que parecia expandir-se por dentro da gola toda vez que alguém de seu interesse passava pela frente de casa. Aquela mulher era mais esquisita que um ornitorrinco, e um tipo como aquele só não causava mais estranheza porque Zélia era apenas uma entre tantas da mesma laia que habitavam aquele tempo e lugar.”, julgue o item.\n\nA caracterização de Zélia por meio da alusão ao Lobo Mau e às expressões “olhos grandes para ver melhor, ouvidos grandes para ouvir melhor” exemplifica o discurso indireto livre, pois funde a voz do narrador aos pensamentos íntimos da personagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No discurso indireto livre, a voz do narrador se mistura diretamente aos pensamentos ou falas internas da personagem, sem aspas nem travessão. No excerto, porém, o narrador descreve e ironiza Zélia do lado de fora, sem reproduzir o pensamento dela. O recurso empregado ao retomar o Lobo Mau e suas falas clássicas de um conto conhecido é a intertextualidade, e não o discurso indireto livre.",
+  "pegadinha": "Apresenta uma definição correta de discurso indireto livre na segunda metade, mas aplicada a um trecho que exemplifica outro recurso (intertextualidade).",
+  "conhecimento": "Intertextualidade é a referência a outros textos ou personagens conhecidos; discurso indireto livre é a fusão da voz do narrador com a da personagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q22-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Intertextualidade versus metalinguagem",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a alusão a personagem e falas de conto tradicional caracteriza intertextualidade e difere de metalinguagem.",
+  "enunciado": "Considerando o excerto literário: “Zélia, a vizinha da casa ao lado. Zélia era uma mulher de muitas frustrações. A maior delas era não ser uma entidade onisciente, para tudo ver e tudo saber. Zélia estava na verdade mais para Lobo Mau do que para ser onisciente, porque tinha olhos grandes para ver melhor, ouvidos grandes para ouvir melhor, e uma boca muito grande, que distribuía entre os vizinhos as principais notícias do bairro. Zélia também tinha um pescoço de tartaruga, que parecia expandir-se por dentro da gola toda vez que alguém de seu interesse passava pela frente de casa. Aquela mulher era mais esquisita que um ornitorrinco, e um tipo como aquele só não causava mais estranheza porque Zélia era apenas uma entre tantas da mesma laia que habitavam aquele tempo e lugar.”, julgue o item.\n\nA mobilização da figura do Lobo Mau e da estrutura “olhos grandes para ver melhor, ouvidos grandes para ouvir melhor” na construção da personagem Zélia constitui um caso de intertextualidade, que se distingue da metalinguagem por dialogar com outro texto culturalmente conhecido, e não com o próprio código linguístico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Intertextualidade acontece quando um texto dialoga com outro texto ou personagem já conhecido pelo público, como o conto do Lobo Mau retomado na descrição de Zélia. Já a metalinguagem ocorre quando a linguagem fala de si mesma, como um dicionário explicando palavras ou um poema falando sobre escrever poesia. O item diferencia corretamente os dois conceitos ao classificar o trecho.",
+  "pegadinha": "Cruza dois termos parecidos de teoria textual (intertextualidade e metalinguagem) para testar precisão conceitual.",
+  "conhecimento": "Intertextualidade remete a outros textos e repertórios culturais, enquanto metalinguagem trata do próprio funcionamento da linguagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q23-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Contraste e pergunta problematizadora",
+  "dificuldade": 5,
+  "raciocinio": "Analisar como o contraste do segundo parágrafo prepara a pergunta final que formula um dilema, sem propor mercado livre.",
+  "enunciado": "Considerando o trecho: “A economia costuma estudar mercados de bens, serviços e fatores de produção. Mas existem alguns mercados que desafiam os pressupostos tradicionais da teoria econômica. O mercado de órgãos humanos talvez seja o exemplo mais emblemático. Ao contrário de automóveis, computadores ou alimentos, órgãos não podem ser produzidos ou estocados. A oferta depende de circunstâncias biológicas, decisões familiares, instituições hospitalares, sistemas de coordenação e normas éticas. O resultado é uma escassez persistente que possui consequências dramáticas: vidas humanas perdidas em listas de espera. Sob essa perspectiva, o problema dos transplantes pode ser interpretado como uma questão clássica de economia da saúde: como alocar eficientemente um recurso extremamente escasso quando o mecanismo tradicional de preços é moral e legalmente limitado?”, julgue o item.\n\nA articulação entre o contraste estabelecido com bens passíveis de produção e estoque e a pergunta que encerra o trecho permite ao autor formular um dilema alocativo em que a busca por eficiência encontra limites éticos e jurídicos, sem propor a adoção de um mercado livre de preços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Primeiro, o autor contrapõe órgãos humanos a bens comuns (automóveis, computadores, alimentos) para explicar por que a escassez de órgãos é estrutural e persistente. Depois, a pergunta final junta esse fato às barreiras éticas e legais sobre a venda de órgãos, formulando um problema econômico difícil de resolver. O autor apenas problematiza esse conflito, sem defender a criação de um comércio livre de órgãos.",
+  "pegadinha": "O uso de termos econômicos como “mercado de órgãos” e “mecanismo tradicional de preços” pode sugerir falsamente que o autor defende a venda de órgãos.",
+  "conhecimento": "Distinguir problematizar uma questão (expor um dilema por meio de contraste e pergunta) de defender uma solução específica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q23-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Confusão entre problematização e defesa de tese",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o autor defende flexibilizar restrições morais e legais ou apenas as reconhece como parte do problema.",
+  "enunciado": "Considerando o trecho: “A economia costuma estudar mercados de bens, serviços e fatores de produção. Mas existem alguns mercados que desafiam os pressupostos tradicionais da teoria econômica. O mercado de órgãos humanos talvez seja o exemplo mais emblemático. Ao contrário de automóveis, computadores ou alimentos, órgãos não podem ser produzidos ou estocados. A oferta depende de circunstâncias biológicas, decisões familiares, instituições hospitalares, sistemas de coordenação e normas éticas. O resultado é uma escassez persistente que possui consequências dramáticas: vidas humanas perdidas em listas de espera. Sob essa perspectiva, o problema dos transplantes pode ser interpretado como uma questão clássica de economia da saúde: como alocar eficientemente um recurso extremamente escasso quando o mecanismo tradicional de preços é moral e legalmente limitado?”, julgue o item.\n\nPor meio do contraste com bens comuns e da pergunta final, o autor defende que as restrições morais e legais devem ser flexibilizadas para que a eficiência econômica prevaleça sobre os demais critérios na distribuição de órgãos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto reconhece que o mecanismo de preços é limitado moral e legalmente, mas em nenhum momento sugere que essas barreiras devam ser derrubadas ou flexibilizadas. A pergunta final serve para expor a dificuldade de alocar um recurso escasso dentro desses limites, e não para colocar a eficiência econômica acima da ética ou da lei. A afirmação atribui ao autor uma tese que ele não sustenta.",
+  "pegadinha": "Converte uma pergunta problematizadora em uma suposta defesa de flexibilização ética e jurídica.",
+  "conhecimento": "Quando um autor apresenta um dilema em forma de pergunta, não se pode presumir que ele defende eliminar um dos lados do conflito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q24-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Leitura literal equivocada de imagem bem-humorada na crônica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir no texto se as crianças não sabiam a resposta ou se perguntavam justamente para ouvir a brincadeira do pai.",
+  "enunciado": "Considerando o trecho de crônica: “Quatrocentos e trinta quilômetros, contudo, são quatrocentos e trinta quilômetros, de modo que mais cedo ou mais tarde aquele nosso velho amigo, o tédio, se aboletava no banco de trás. Com as vozes arrastadas, perguntávamos: ‘Pai, falta muito?’. Sabíamos a resposta, mas não nos importávamos. Queríamos justamente ouvi-lo dizer quanto faltava, pois meu pai tinha inventado uma unidade de medida muito mais interessante do que quilômetros, horas ou minutos para quantificar a duração de uma viagem: ‘Acho que faltam uns… dezesseis banhos’.”, julgue o item.\n\nA menção aos “dezesseis banhos” evidencia a incapacidade infantil de compreender unidades convencionais de tempo e distância, razão pela qual o pai recorria a respostas imprecisas para encerrar as perguntas repetitivas feitas durante a viagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O próprio narrador desmente a ideia de incompreensão ao afirmar: “Sabíamos a resposta, mas não nos importávamos.” As crianças entendiam quanto faltava em medidas comuns, mas faziam a pergunta justamente porque adoravam ouvir a unidade criativa inventada pelo pai. Portanto, a resposta dele não tinha o objetivo de fugir das perguntas nem compensava incapacidade infantil, mas funcionava como brincadeira afetiva.",
+  "pegadinha": "Toma a medida inventada “dezesseis banhos” como sinal de imprecisão ou falta de entendimento, contrariando a frase “Sabíamos a resposta”.",
+  "conhecimento": "Em crônicas de humor e afeto, imagens criativas devem ser interpretadas à luz das pistas explícitas do narrador, evitando leituras rígidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q24-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Personificação e afetividade na crônica",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer a personificação do tédio (“velho amigo”) e o efeito afetivo e bem-humorado da cena cotidiana.",
+  "enunciado": "Considerando o trecho de crônica: “Quatrocentos e trinta quilômetros, contudo, são quatrocentos e trinta quilômetros, de modo que mais cedo ou mais tarde aquele nosso velho amigo, o tédio, se aboletava no banco de trás. Com as vozes arrastadas, perguntávamos: ‘Pai, falta muito?’. Sabíamos a resposta, mas não nos importávamos. Queríamos justamente ouvi-lo dizer quanto faltava, pois meu pai tinha inventado uma unidade de medida muito mais interessante do que quilômetros, horas ou minutos para quantificar a duração de uma viagem: ‘Acho que faltam uns… dezesseis banhos’.”, julgue o item.\n\nNa elaboração literária dessa cena cotidiana, a personificação do tédio como “nosso velho amigo” e a invenção da medida em “dezesseis banhos” recriam uma lembrança familiar por meio de imagens afetivas e bem-humoradas, sem transformar o episódio em narrativa fantástica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Personificação é dar traços humanos a algo que não é pessoa, como tratar o tédio de “velho amigo” que se acomoda no banco de trás. Somada à medida divertida dos “dezesseis banhos”, essa figura de linguagem traz humor e carinho à recordação de uma viagem comum em família. Embora use linguagem figurada, a cena continua perfeitamente realista e cotidiana, sem nada de fantástico.",
+  "pegadinha": "O fecho “sem transformar o episódio em narrativa fantástica” testa se o candidato diferencia linguagem figurada cotidiana de fantasia literária.",
+  "conhecimento": "Na crônica, figuras de linguagem como a personificação reforçam o humor e a afetividade sem tirar o texto do plano cotidiano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q25-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Construção da ironia por contraste",
+  "dificuldade": 5,
+  "raciocinio": "Localizar o contraste entre afirmar que formar palavras é “facílimo” e exibir um exemplo tão longo que provoca vertigem.",
+  "enunciado": "Considerando o trecho: “Em certos idiomas, existe uma palavra própria para o desejo de ir para longe. Mas aí é fácil: eles têm palavra para tudo. Por um motivo: é facílimo inventar termo novo, bastando aglomerar uma frase inteira sem espaços. Há, por exemplo, uma única palavra de mais de sessenta letras para designar a associação de funcionários subordinados ao chefe de administração de serviços elétricos a vapor. Só de olhar para o termo já dá vertigem. Custava colocar espaço? Toda palavra assim parece uma hashtag.”, julgue o item.\n\nA ironia do texto constrói-se principalmente pela tensão entre a suposta facilidade atribuída ao processo de formação de palavras e o efeito desconcertante da extensão exagerada do exemplo, que provoca vertigem e é comparado a uma hashtag.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ironia ocorre quando existe um contraste entre o que o autor diz e o que ele realmente mostra ou sugere. O narrador declara que “é facílimo” criar palavras bastando juntar uma frase inteira sem espaços, mas logo apresenta um termo de mais de sessenta letras que causa vertigem e parece uma hashtag. É exatamente esse choque entre a facilidade anunciada e o exagero absurdo do exemplo que produz o humor irônico.",
+  "pegadinha": "Exige apontar com precisão os dois polos que criam a ironia, em vez de confundir o recurso com o tom informal do texto.",
+  "conhecimento": "A ironia textual nasce do contraste intencional entre uma afirmação aparente e os elementos que a contradizem ou ridicularizam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q25-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Traço real do texto versus causa real da ironia",
+  "dificuldade": 5,
+  "raciocinio": "Perceber que o registro coloquial existe no texto, mas não é o gerador da ironia, e que o texto traduz os termos em vez de dizê-los intraduzíveis.",
+  "enunciado": "Considerando o trecho: “Em certos idiomas, existe uma palavra própria para o desejo de ir para longe. Mas aí é fácil: eles têm palavra para tudo. Por um motivo: é facílimo inventar termo novo, bastando aglomerar uma frase inteira sem espaços. Há, por exemplo, uma única palavra de mais de sessenta letras para designar a associação de funcionários subordinados ao chefe de administração de serviços elétricos a vapor. Só de olhar para o termo já dá vertigem. Custava colocar espaço? Toda palavra assim parece uma hashtag.”, julgue o item.\n\nA ironia presente no trecho decorre essencialmente do contraste entre o registro coloquial adotado pelo narrador e a suposta impossibilidade de traduzir palavras compostas tão extensas para o português.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto de fato usa linguagem coloquial e descontraída, como em “Mas aí é fácil” e “Custava colocar espaço?”, mas não é esse estilo que cria a ironia. Além disso, o narrador em nenhum momento afirma ser impossível traduzir esses termos para o português — ao contrário, ele mesmo traduz e explica o significado das duas expressões citadas. A ironia nasce do choque entre dizer que o processo é “facílimo” e mostrar um resultado exagerado que dá vertigem.",
+  "pegadinha": "Usa uma característica verdadeira do texto (o registro coloquial) somada a uma extrapolação falsa (impossibilidade de tradução) como suposta causa da ironia.",
+  "conhecimento": "Identificar um recurso estilístico verdadeiro no texto não basta: é preciso verificar se ele é realmente o elemento responsável pelo efeito de sentido cobrado.",
+  "origem": "inedita"
  }
 ];
