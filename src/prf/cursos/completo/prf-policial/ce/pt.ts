@@ -5063,5 +5063,2605 @@ export const CE_PT: QuestaoCurso[] = [
   "pegadinha": "Apresentar duas orações visualmente idênticas com “de que” e afirmar que têm classificações distintas testa se o candidato realmente olha o termo regente.",
   "conhecimento": "“Depender de que...” gera oração objetiva indireta (completa verbo); “esperança de que...” gera completiva nominal (completa substantivo).",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-04-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Adjetiva restritiva × explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Colocar vírgulas antes e depois da oração adjetiva não gera erro gramatical, mas muda o sentido de parte para o todo.",
+  "enunciado": "Considere o período: “Os agentes que entregaram o relatório fora do prazo responderam a procedimento disciplinar.” A inserção de uma vírgula logo após “agentes” e de outra logo após “prazo” preservaria a correção gramatical do período, mas alteraria seu sentido original, pois passaria a indicar que a totalidade dos agentes mencionada se atrasou na entrega e respondeu ao procedimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem vírgulas, a frase separa só o grupo que se atrasou, deixando entender que outros entregaram no prazo. Ao colocar as duas vírgulas, a frase continua certa na gramática, mas passa a dizer que todos os agentes mencionados atrasaram o relatório. Na linguagem da gramática, a oração deixa de ser subordinada adjetiva restritiva e passa a ser explicativa.",
+  "pegadinha": "Misturar preservação gramatical com mudança de sentido faz o candidato achar que a vírgula estaria proibida.",
+  "conhecimento": "Trocar adjetiva restritiva por explicativa (colocando duas vírgulas) mantém a gramática correta, mas muda o sentido de parte para totalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-04-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Adjetiva restritiva × explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Retirar as duas vírgulas de uma adjetiva explicativa altera o sentido, mas não causa erro gramatical nem suprime pausa obrigatória.",
+  "enunciado": "Considere o período: “Os motoristas, que ultrapassaram o limite de velocidade no trecho sinalizado, foram autuados pela equipe.” A retirada das duas vírgulas que isolam a oração iniciada por “que” alteraria o sentido original da frase — restringindo a autuação apenas aos infratores — e prejudicaria a correção gramatical do período, por suprimir pausa obrigatória entre o sujeito e o predicado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação está de acordo com a norma: tirar as duas vírgulas realmente muda o sentido, pois só os motoristas que correram demais seriam autuados. Porém, a frase sem vírgulas continua gramaticalmente perfeita, transformando a oração adjetiva explicativa em restritiva. Além disso, não existe pausa obrigatória com vírgula separando sujeito de predicado.",
+  "pegadinha": "Acertar o efeito de sentido no começo da afirmação para esconder o erro gramatical no final.",
+  "conhecimento": "Retirar as duas vírgulas de uma oração adjetiva explicativa modifica o sentido, mas preserva a correção gramatical quando o antecedente admite restrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-05-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Pronome relativo e preposição",
+  "dificuldade": 5,
+  "raciocinio": "“Cujo” proíbe artigo depois, mas exige preposição antes sempre que o verbo ou nome posterior pedir essa preposição.",
+  "enunciado": "Considere o período: “O protocolo de cujas diretrizes depende o sucesso da fiscalização foi atualizado recentemente.” A retirada da preposição “de” que antecede “cujas” preservaria a correção gramatical do período, uma vez que o pronome relativo “cujo” não admite preposição anteposta, devendo apenas concordar em gênero e número com o substantivo seguinte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem depende, depende de algo: o sucesso da fiscalização depende das diretrizes do protocolo. Por causa dessa exigência do verbo “depender”, a preposição “de” precisa vir antes de “cujas”, e tirá-la deixa a frase errada. O que o pronome relativo “cujo” proíbe é artigo depois dele (como “cujo o”), e não preposição antes dele.",
+  "pegadinha": "Confundir a proibição de artigo após “cujo” com uma falsa proibição de preposição antes dele.",
+  "conhecimento": "O pronome relativo “cujo” concorda com o termo seguinte, recusa artigo posposto e exige preposição anteposta quando a regência pedir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-05-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Pronome relativo e preposição",
+  "dificuldade": 5,
+  "raciocinio": "“Aspirar” no sentido de desejar pede preposição “a”, que se contrai com “o qual” formando “ao qual” em concordância com “cargo”.",
+  "enunciado": "Considere o período: “O cargo público a que o servidor sempre aspirou exige dedicação integral nas rodovias.” A substituição do segmento “a que” por “ao qual” preservaria a correção gramatical e o sentido original do período, mantendo-se a regência exigida pela forma verbal “aspirou” e a concordância com o termo antecedente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com o sentido de desejar ou almejar, quem aspira, aspira a algo: o servidor sempre aspirou ao cargo público. Por isso a preposição “a” é obrigatória antes do pronome relativo. Ao trocar “que” por “o qual” (que concorda com o masculino singular “cargo”), a preposição “a” se junta ao artigo “o” e forma “ao qual”, mantendo o sentido e a correção.",
+  "pegadinha": "Fazer o candidato duvidar da regência de “aspirar” ou desconfiar da contração “ao qual” no lugar de “a que”.",
+  "conhecimento": "O relativo “o qual” substitui “que” concordando com o antecedente e se contrai com a preposição exigida pelo verbo (“a” + “o qual” = “ao qual”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-06-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Orações adverbiais",
+  "dificuldade": 5,
+  "raciocinio": "“Como” no início da frase indicando motivo é causal; depois da principal com sentido de acordo é conformativo.",
+  "enunciado": "Considere os períodos: (I) “Como o condutor não portava o documento obrigatório, a equipe lavrou o auto de infração” e (II) “A equipe lavrou o auto como determina a legislação”. A conjunção “como” introduz oração adverbial causal em I — substituível por “Uma vez que” — e conformativa em II — equivalente a “conforme”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A palavra “como” muda de sentido conforme a posição e o contexto da frase. No primeiro período, ela vem no início e mostra o motivo da autuação (por isso vale “uma vez que” e forma oração adverbial causal). No segundo período, indica acordo com a lei (por isso vale “conforme” e forma oração adverbial conformativa).",
+  "pegadinha": "Reunir dois valores diferentes do mesmo conectivo “como” para induzir o candidato a achar que um deles está invertido.",
+  "conhecimento": "“Como” anteposto com valor de “porque” introduz adverbial causal; com valor de “de acordo com”, introduz adverbial conformativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-06-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Orações adverbiais",
+  "dificuldade": 5,
+  "raciocinio": "“À medida que” indica proporção simultânea, enquanto “Na medida em que” indica causa; trocar uma pela outra altera o sentido.",
+  "enunciado": "Considere o período: “À medida que a visibilidade na rodovia diminuía por causa da neblina, os agentes reduziam o fluxo de veículos no posto.” A substituição da locução conjuntiva “À medida que” por “Na medida em que” manteria a correção gramatical e preservaria a relação semântica original estabelecida entre as duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas expressões parecem iguais, mas carregam ideias diferentes. “À medida que” mostra dois fatos avançando ao mesmo tempo e na mesma proporção (oração subordinada adverbial proporcional). Já “Na medida em que” equivale a “porque” ou “visto que” (oração adverbial causal), de modo que a troca muda a relação de sentido original.",
+  "pegadinha": "Trocar uma locução proporcional por uma locução causal quase idêntica na escrita e comum como sinônimo na fala informal.",
+  "conhecimento": "“À medida que” (com crase) expressa proporção; “na medida em que” expressa causa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-07-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Concessiva × adversativa",
+  "dificuldade": 5,
+  "raciocinio": "“Conquanto” equivale a “embora” e mantém a lógica de oposição, mas exige obrigatoriamente o verbo no modo subjuntivo.",
+  "enunciado": "Considere o período: “A pista estava escorregadia devido à chuva intensa, mas o motorista não reduziu a velocidade.” Sem prejuízo da correção gramatical nem do sentido geral de oposição, o período poderia ser reescrito da seguinte forma: “Conquanto a pista estava escorregadia devido à chuva intensa, o motorista não reduziu a velocidade.”",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “conquanto” significa “embora” e até encaixa na parte certa da frase para manter a ideia de oposição. O problema está na forma verbal: conjunções concessivas como “conquanto” e “embora” exigem o verbo no modo subjuntivo, que indica hipótese ou concessão. Assim, o correto na norma-padrão seria “Conquanto a pista estivesse escorregadia”, e não “estava”.",
+  "pegadinha": "Acertar a escolha e a posição do conectivo “conquanto”, escondendo o erro no verbo mantido no indicativo (“estava”).",
+  "conhecimento": "Conjunções subordinativas concessivas como “embora”, “conquanto” e “ainda que” exigem o verbo no modo subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-07-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Concessiva × adversativa",
+  "dificuldade": 5,
+  "raciocinio": "Trocar “mas” na 2ª oração por “Ainda que” + subjuntivo na 1ª mantém a oposição e a gramática, mudando coordenação para subordinação.",
+  "enunciado": "Considere o período: “O trecho apresentava sinalização precária, mas os condutores mantiveram a velocidade compatível com a segurança.” A reescrita “Ainda que o trecho apresentasse sinalização precária, os condutores mantiveram a velocidade compatível com a segurança” preserva a correção gramatical e o sentido geral de oposição, embora altere a relação sintática de coordenação para subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, “mas” liga duas orações independentes em oposição (período composto por coordenação, com oração adversativa). Ao passar o conectivo para a primeira parte com “Ainda que” e pôr o verbo no subjuntivo (“apresentasse”), a ideia geral de contraste continua igual e a gramática fica certa. Apenas a estrutura sintática muda, virando subordinação com oração adverbial concessiva anteposta.",
+  "pegadinha": "Mencionar a mudança de coordenação para subordinação para fazer o candidato pensar que a reescrita viola a gramática ou o sentido.",
+  "conhecimento": "Uma coordenada adversativa (“mas”) pode ser reescrita como subordinada concessiva (“ainda que” + subjuntivo) no termo oposto, alterando a sintaxe sem perder a oposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-08-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Funções do “que”",
+  "dificuldade": 5,
+  "raciocinio": "Teste da substituição: “de que o bloqueio...” troca por “disso” (conjunção integrante / completiva nominal), não por “da qual”.",
+  "enunciado": "Considere o período: “A equipe tinha plena convicção de que o bloqueio temporário evitaria novos acidentes na rodovia.” O vocábulo “que” classifica-se como pronome relativo, retomando o substantivo “convicção” e introduzindo uma oração subordinada adjetiva restritiva que delimita o sentido do termo antecedente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de vir logo depois do substantivo “convicção” e de ter a preposição “de” antes, esse “que” não pode ser trocado por “a qual”. Em vez disso, toda a oração pode virar “disso”: a equipe tinha plena convicção disso. Portanto, “que” é conjunção integrante e introduz uma oração subordinada substantiva completiva nominal, e não adjetiva restritiva.",
+  "pegadinha": "Posicionar “de que” logo após um substantivo sem vírgula para imitar uma oração adjetiva restritiva regida por preposição.",
+  "conhecimento": "Quando “preposição + que + oração” equivale a “preposição + isso” completando um nome, o “que” é conjunção integrante de oração completiva nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-08-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Funções do “que”",
+  "dificuldade": 5,
+  "raciocinio": "1º “que” troca a oração por “isso” (integrante, sem função sintática); 2º “que” troca por “a qual” (relativo, sujeito de “cedeu”).",
+  "enunciado": "Considere o período: “O inspetor informou que a ponte que cedeu durante a tempestade passará por vistoria técnica.” Os dois vocábulos “que” desempenham papéis morfossintáticos distintos: o primeiro é conjunção integrante, desprovido de função sintática na oração que introduz, enquanto o segundo é pronome relativo que retoma “a ponte” e atua como sujeito de “cedeu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O primeiro “que” apenas liga o verbo “informou” ao conteúdo informado (o inspetor informou isso), sendo uma conjunção integrante que não ocupa papel de sujeito nem de objeto dentro da oração. Já o segundo “que” substitui “a ponte” e equivale a “a qual” (a ponte a qual cedeu). Como foi a ponte que cedeu, esse pronome relativo exerce a função de sujeito do verbo “cedeu”.",
+  "pegadinha": "Misturar classificação morfológica e função sintática de dois “que” próximos no mesmo período, além de afirmar que conjunção não tem função sintática interna.",
+  "conhecimento": "Conjunção integrante liga orações sem exercer função sintática interna; pronome relativo retoma um antecedente e desempenha função sintática na oração adjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-09-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Tipos de coordenadas",
+  "dificuldade": 5,
+  "raciocinio": "“Que” depois de verbo no imperativo introduz coordenada explicativa e pode ser trocado por “pois” anteposto ao verbo.",
+  "enunciado": "Considere o período: “Redobrem a atenção no trecho em obras, que a pista está parcialmente interditada.” A oração iniciada por “que” classifica-se como coordenada sindética explicativa — por apresentar a justificativa da recomendação expressa no modo imperativo — e admite a substituição do conectivo “que” por “pois”, na mesma posição, sem alteração de sentido nem prejuízo gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte traz um pedido ou aviso no modo imperativo (“Redobrem”), e a segunda explica por que esse cuidado deve ser tomado. Sempre que “que” justifica uma ordem ou recomendação assim, ele introduz uma oração coordenada sindética explicativa. Trocar esse “que” por “pois” antes do verbo mantém exatamente o mesmo sentido explicativo e a correção da frase.",
+  "pegadinha": "Fazer o candidato confundir “pois” anteposto ao verbo (explicativo) com “pois” posposto ao verbo (conclusivo), ou achar que o “que” seria causal.",
+  "conhecimento": "Após verbo no imperativo, “que” introduz oração coordenada explicativa e equivale a “pois” antes do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-09-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Tipos de coordenadas",
+  "dificuldade": 5,
+  "raciocinio": "A estrutura “não apenas... mas também” expressa soma (aditiva), mesmo contendo a palavra “mas” e verbos como “ampliou” e “reduziu”.",
+  "enunciado": "Considere o período: “A nova equipe de fiscalização não apenas ampliou o patrulhamento noturno, mas também reduziu o tempo de resposta às ocorrências.” O segmento introduzido pela expressão “mas também” configura uma oração coordenada sindética adversativa, visto que o conectivo “mas” estabelece contraste entre a ampliação do patrulhamento e a redução do tempo de resposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de conter a palavra “mas” e verbos de ideias contrárias (“ampliou” e “reduziu”), a frase não apresenta oposição, e sim a soma de dois resultados positivos da equipe. A dupla “não apenas... mas também” funciona sempre como conectivo de adição. Por isso, a oração introduzida por “mas também” é coordenada sindética aditiva, e não adversativa.",
+  "pegadinha": "Usar “mas” junto de palavras antônimas (“ampliou” e “reduziu”) para fabricar uma falsa ideia de contraste adversativo.",
+  "conhecimento": "Expressões correlativas como “não só... mas também” e “não apenas... como também” introduzem oração coordenada sindética aditiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-10-1",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Subjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Antes do verbo de ligação “é” já existe sujeito (“A exigência do comando”); logo, a oração com “que” é predicativa, não subjetiva.",
+  "enunciado": "Considere o período: “A exigência do comando é que todos os agentes utilizem o colete balístico durante a abordagem.” A oração introduzida pela conjunção integrante “que” exerce a função sintática de sujeito da forma verbal “é”, classificando-se como oração subordinada substantiva subjetiva, o que justifica o verbo no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O “que” é mesmo conjunção integrante, mas a oração não é o sujeito do verbo “é”, porque esse verbo já tem sujeito explícito antes dele: “A exigência do comando”. O que vem depois do verbo de ligação “é” explica o conteúdo desse sujeito. Por isso, trata-se de oração subordinada substantiva predicativa, e não subjetiva.",
+  "pegadinha": "Acertar que “que” é conjunção integrante e explorar a semelhança entre “É exigido que...” (subjetiva) e “A exigência é que...” (predicativa).",
+  "conhecimento": "Quando o verbo de ligação já possui sujeito anterior, a oração substantiva que o segue classifica-se como predicativa, e não subjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a09-10-2",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Subjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Verbo transitivo direto + “se” apassivador + oração com “que” forma oração subjetiva, exigindo verbo principal sempre no singular.",
+  "enunciado": "Considere o período: “Determinou-se que todos os agentes passassem por reciclagem técnica antes da operação.” A oração iniciada pela conjunção “que” atua como sujeito de “Determinou-se”, classificando-se como subordinada substantiva subjetiva e exigindo o verbo principal na terceira pessoa do singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A frase equivale a dizer que “isso foi determinado”, mostrando que o “se” coloca o verbo “determinar” na voz passiva e transforma a oração inteira no sujeito da frase. Na gramática, trata-se de uma oração subordinada substantiva subjetiva. Sempre que o sujeito de um verbo é uma oração inteira (sujeito oracional), o verbo principal fica obrigatoriamente na terceira pessoa do singular, mesmo havendo palavras no plural dentro da segunda oração.",
+  "pegadinha": "Fazer o candidato ler “Determinou-se que...” como objeto direto ou desconfiar do singular obrigatório diante do plural “todos os agentes”.",
+  "conhecimento": "Verbo transitivo direto com pronome apassivador “se” acompanhado de oração integrante forma oração subordinada substantiva subjetiva, mantendo o verbo principal no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-01-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Proibição de vírgula entre sujeito extenso e verbo",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o sujeito completo até o verbo principal e lembrar que sujeito longo não admite vírgula única antes do verbo.",
+  "enunciado": "Considerando o período “Ainda na madrugada chuvosa de domingo, os servidores da unidade instalada no trecho de serra apreenderam a carga sem nota fiscal.”, julgue o item. A inserção de uma vírgula imediatamente após “serra” preservaria a correção gramatical do período, pois o sujeito apresenta longa extensão e admite pausa marcada antes do verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “os servidores da unidade instalada no trecho de serra” funciona inteira como sujeito do verbo “apreenderam”. Na norma-padrão, não se separa o sujeito do verbo com uma única vírgula, mesmo quando o sujeito é comprido e pede pausa na fala. A vírgula serve para marcar relações sintáticas, e não lugares onde o leitor respira.",
+  "pegadinha": "Induzir o candidato a aceitar vírgula antes do verbo usando como desculpa o tamanho do sujeito e a pausa na leitura.",
+  "conhecimento": "Não se emprega vírgula isolada entre o sujeito e o verbo, independentemente da extensão do sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-01-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Adjunto adverbial intercalado e pronome relativo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se as vírgulas isolam termo intercalado e checar que o pronome relativo não se separa da oração que introduz.",
+  "enunciado": "Considerando o período “A carga que a equipe apreendeu na rodovia, logo após a vistoria, seguiu para o pátio do posto.”, julgue o item. As vírgulas que isolam “logo após a vistoria” estão corretas, mas a inserção de uma vírgula imediatamente após o pronome relativo “que” comprometeria a correção do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entre o sujeito “A carga que a equipe apreendeu na rodovia” e o verbo “seguiu”, existe uma expressão de tempo deslocada (“logo após a vistoria”), que fica bem isolada por duas vírgulas. Duas vírgulas isolando um termo intercalado não separam indevidamente o sujeito do verbo. Por outro lado, colocar vírgula logo depois do pronome relativo “que” quebraria a oração adjetiva e tornaria a frase incorreta.",
+  "pegadinha": "Fazer o candidato achar que as vírgulas ao redor de “logo após a vistoria” separam indevidamente o sujeito do verbo.",
+  "conhecimento": "Termo adverbial intercalado entre sujeito e verbo fica entre duas vírgulas, mas não se põe vírgula logo após o pronome relativo para separá-lo do restante da oração adjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-02-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Oração intercalada e inversão de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Retirar a oração entre vírgulas para ver quem pratica a ação principal e quem apenas fala.",
+  "enunciado": "No período “O chefe, afirmou o inspetor, alterou a escala sem aviso prévio.”, a substituição das vírgulas por travessões preservaria a correção gramatical, mas o enunciado permite concluir que foi o chefe quem comunicou a alteração feita pelo inspetor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa, porque a oração intercalada “afirmou o inspetor” realmente pode vir entre travessões em vez de vírgulas. O erro está na leitura do sentido: tirando o trecho entre vírgulas, sobra “O chefe alterou a escala sem aviso prévio”. Portanto, quem falou foi o inspetor, e quem mudou a escala foi o chefe, exatamente o contrário do afirmado.",
+  "pegadinha": "Acertar a regra da troca de vírgulas por travessões no início para baixar a guarda e inverter quem falou e quem agiu no final.",
+  "conhecimento": "A oração intercalada (entre vírgulas, travessões ou parênteses) indica quem fala ou comenta e fica fora da sequência direta do sujeito e do verbo principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-02-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Oração intercalada e reescritura sem perda de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a passagem da oração intercalada para a posição principal preserva quem fala, quem age e a pontuação correta.",
+  "enunciado": "O período “O condutor, declarou a testemunha, avançou o sinal vermelho no cruzamento.” pode ser reescrito, mantendo-se a correção gramatical e o sentido original, como “A testemunha declarou que o condutor avançou o sinal vermelho no cruzamento.”, pois a sequência entre vírgulas é oração intercalada que indica a autoria da fala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No período original, “declarou a testemunha” interrompe a frase apenas para avisar quem fez a afirmação. Sem essa intercalação, a frase principal diz que o condutor avançou o sinal vermelho. A reescrita coloca quem falou no começo e transforma a fala em complemento do verbo “declarou”, sem precisar de vírgula antes de “que”, preservando o sentido e a correção.",
+  "pegadinha": "A ausência total de vírgulas na reescrita leva o candidato a desconfiar de perda de pontuação ou de alteração de sentido.",
+  "conhecimento": "Uma oração intercalada declarativa pode ser convertida em oração principal com discurso indireto sem alterar o sentido original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-03-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Omissão do verbo (zeugma)",
+  "dificuldade": 5,
+  "raciocinio": "Procurar se existe verbo na segunda oração; se ele foi omitido, a vírgula após o sujeito marca essa omissão.",
+  "enunciado": "No período “A primeira equipe fiscalizou o trecho da serra; a segunda, o acesso ao trevo.”, embora a vírgula apareça imediatamente após o sujeito da segunda oração, seu emprego é gramaticalmente correto porque assinala a elipse da forma verbal já expressa anteriormente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte da frase equivale a “a segunda [equipe fiscalizou] o acesso ao trevo”. O verbo “fiscalizou” não foi repetido para evitar redundância, e a vírgula ocupa exatamente o lugar desse verbo escondido (recurso chamado zeugma ou elipse verbal). Como o verbo não está escrito ali, não há erro de separar sujeito de verbo.",
+  "pegadinha": "Usar a expressão “imediatamente após o sujeito” para ativar o reflexo automático de que vírgula depois do sujeito é sempre erro.",
+  "conhecimento": "A vírgula é legítima logo após o sujeito quando marca a omissão de um verbo já mencionado anteriormente (zeugma).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-04-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Impossibilidade de deslocamento da conjunção mas",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a conjunção adversativa deslocada é “mas”, pois ela é a única que só pode iniciar a oração.",
+  "enunciado": "O período “A chuva cessou no fim da tarde, mas a pista permaneceu interditada.” manteria a correção gramatical e o sentido original caso fosse reescrito como “A chuva cessou no fim da tarde; a pista, mas, permaneceu interditada.”, visto que as conjunções adversativas podem ser deslocadas no interior da oração quando isoladas por vírgulas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A maioria das palavras de oposição (“porém”, “todavia”, “contudo”, “entretanto”) pode ir para o meio da oração entre duas vírgulas. A conjunção “mas”, porém, é uma exceção rígida: ela só pode ficar no começo da oração que introduz. Por isso, colocar “mas” depois de “a pista” entre vírgulas torna a frase gramaticalmente errada.",
+  "pegadinha": "Estender a regra válida para “porém” e “todavia” à conjunção “mas”, apresentando uma generalização aparentemente lógica.",
+  "conhecimento": "Entre as conjunções adversativas, “mas” é a única que não admite deslocamento para o interior da oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-04-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Conjunção adversativa deslocada e par obrigatório de vírgulas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a conjunção deslocada está no meio da oração (entre sujeito e verbo), onde as duas vírgulas são obrigatórias.",
+  "enunciado": "No período “A chuva cessou no fim da tarde; a pista, porém, permaneceu interditada.”, a supressão de apenas uma das vírgulas que ladeiam “porém” tornaria o período gramaticalmente incorreto, visto que a conjunção adversativa deslocada para o interior da oração exige isolamento duplo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase, a palavra “porém” saiu do início da oração e entrou entre o sujeito (“a pista”) e o verbo (“permaneceu”). Quando uma conjunção fica intercalada assim, ela precisa estar presa por duas vírgulas: uma para abrir e outra para fechar. Se o escritor apagar apenas uma delas, o par fica incompleto e uma vírgula solta acaba separando o sujeito do verbo.",
+  "pegadinha": "Confundir a vírgula facultativa após “porém” em posição inicial com o isolamento obrigatório de duas vírgulas quando ele está deslocado.",
+  "conhecimento": "Conjunção deslocada para o interior da oração deve vir obrigatoriamente entre duas vírgulas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-05-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Facultatividade da vírgula antes de e com sujeitos diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir entre vírgula permitida/recomendada e vírgula obrigatória antes do “e” com sujeitos diferentes.",
+  "enunciado": "No período “O agente conferiu a documentação do veículo, e o motorista aguardou as instruções no acostamento.”, a retirada da vírgula antes da conjunção “e” acarretaria erro gramatical, já que a presença desse sinal é obrigatória sempre que orações coordenadas aditivas apresentarem sujeitos distintos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas orações têm de fato sujeitos diferentes: “o agente” e “o motorista”. Nessa situação, a vírgula antes de “e” é permitida e até ajuda na clareza, mas não é obrigatória. Retirar a vírgula mantém a frase gramaticalmente correta, o que torna falsa a afirmação de obrigatoriedade com a palavra “sempre”.",
+  "pegadinha": "Transformar um caso clássico de vírgula facultativa em exigência obrigatória usando o termo absolutizante “sempre”.",
+  "conhecimento": "Antes da conjunção “e” ligando orações de sujeitos diferentes, a vírgula é facultativa, e não obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-05-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Vírgula antes de e com valor adversativo e no sujeito composto",
+  "dificuldade": 5,
+  "raciocinio": "Checar os dois casos juntos: proibição dentro do sujeito composto e exceção do “e” com sentido de “mas”.",
+  "enunciado": "Embora a vírgula antes de “e” seja indevida para separar núcleos de um sujeito composto, como ocorreria em “O condutor, e o passageiro compareceram ao posto.”, esse sinal é gramaticalmente admitido mesmo entre orações de mesmo sujeito quando a conjunção assume valor adversativo, como em “O motorista reduziu a marcha, e ainda assim perdeu o controle do caminhão.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Não se coloca vírgula para separar partes de um sujeito composto ligado por “e”, por isso “O condutor, e o passageiro” seria erro. Já na segunda frase, quem reduziu a marcha e quem perdeu o controle é o mesmo motorista, mas o “e” equivale a “mas” (ideia de oposição). Quando o “e” tem valor adversativo, a gramática admite a vírgula antes dele mesmo com o mesmo sujeito.",
+  "pegadinha": "Levar o candidato a marcar erro por lembrar apenas da regra geral de não pôr vírgula antes de “e” quando o sujeito é o mesmo.",
+  "conhecimento": "A vírgula antes de “e” é proibida entre núcleos do sujeito composto, mas é admitida com o mesmo sujeito quando a conjunção tem sentido adversativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-06-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Dois-pontos e ponto e vírgula",
+  "subassunto": "Valor de consequência dos dois-pontos e inversão causal",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual oração é a causa e qual é a consequência antes de testar a conjunção substituta.",
+  "enunciado": "Considerando o período “A pista estava totalmente alagada: o comboio não conseguiu atravessar o trecho.”, julgue o item. Os dois-pontos introduzem uma relação de consequência, razão pela qual o período pode ser reescrito, sem prejuízo do sentido original e da correção gramatical, como “A pista estava totalmente alagada, porque o comboio não conseguiu atravessar o trecho.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação está correta: o comboio não atravessou como consequência do alagamento. Porém, trocar os dois-pontos por “, porque” inverte completamente a lógica da frase, passando a dizer que a pista ficou alagada por causa de o comboio não ter passado. Para manter o sentido, seria preciso uma conjunção conclusiva, como “portanto” ou “logo”.",
+  "pegadinha": "Acertar a classificação semântica dos dois-pontos no início e propor uma conjunção causal que inverte causa e consequência.",
+  "conhecimento": "Quando os dois-pontos introduzem consequência, equivalem a conectivos conclusivos (portanto, logo), e não causais (porque).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-06-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Dois-pontos e ponto e vírgula",
+  "subassunto": "Substituição de dois-pontos por ponto e vírgula e conjunção conclusiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segunda oração conclui ou decorre da primeira e se a pontuação com “; portanto,” está correta.",
+  "enunciado": "No período “A ponte apresentava risco iminente de desabamento: a fiscalização interditou os dois sentidos da via.”, a substituição dos dois-pontos por “; portanto,” preserva tanto a correção gramatical quanto a relação lógica original entre as orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O risco de desabamento foi o motivo que levou à interdição da via, logo a segunda oração expressa a consequência ou conclusão da primeira. Os dois-pontos podem marcar exatamente essa passagem de causa para efeito. Substituí-los por ponto e vírgula seguido de “portanto,” explicita essa mesma relação lógica e respeita a pontuação da norma-padrão.",
+  "pegadinha": "Fazer o candidato pensar que dois-pontos só anunciam enumeração, citação ou explicação com “pois”, rejeitando o valor conclusivo.",
+  "conhecimento": "Os dois-pontos podem ligar causa e consequência, admitindo substituição por ponto e vírgula seguido de conjunção conclusiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-07-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Aspas e outros sinais",
+  "subassunto": "Distinção entre aspas metalinguísticas e irônicas",
+  "dificuldade": 5,
+  "raciocinio": "Analisar separadamente cada par de aspas no contexto, sem assumir que todos têm o mesmo valor.",
+  "enunciado": "Considere o período: O laudo pericial recorreu ao termo “aquaplanagem” para descrever a saída de pista provocada pelo “condutor exemplar” que trafegava a 180 km/h sob chuva intensa. Nesse período, as aspas empregadas em “aquaplanagem” e em “condutor exemplar” desempenham a mesma função discursiva, pois ambas indicam o emprego irônico das expressões destacadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas ocorrências de aspas têm funções diferentes no texto. Em “aquaplanagem”, as aspas destacam uma palavra técnica citada como termo próprio do laudo (função metalinguística), sem nenhuma ironia. Já em “condutor exemplar”, há clara ironia, porque quem dirige a 180 km/h sob chuva intensa age exatamente contra o que seria um exemplo.",
+  "pegadinha": "Aproveitar uma ironia evidente na segunda expressão e estender essa classificação à primeira ocorrência de aspas da mesma frase.",
+  "conhecimento": "As aspas assumem valores distintos conforme o contexto, podendo marcar metalinguagem (palavra citada como termo) em um trecho e ironia em outro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-07-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Aspas e outros sinais",
+  "subassunto": "Aspas em estrangeirismo e em citação de registro",
+  "dificuldade": 5,
+  "raciocinio": "Observar o contexto de cada termo entre aspas: origem estrangeira no primeiro e fala/registro citado no segundo.",
+  "enunciado": "Considere o período: O relatório registrou que o motorista utilizou um “app” de rotas para contornar a fiscalização e “não soube esclarecer” a origem da mercadoria transportada. Nesse período, as aspas cumprem papéis distintos em cada ocorrência: na primeira, assinalam um vocábulo de origem estrangeira; na segunda, indicam a reprodução literal de expressão constante de registro ou declaração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A palavra “app” é uma abreviação vinda do inglês, e as aspas servem justamente para marcar estrangeirismo ainda não aportuguesado. Já “não soube esclarecer” reproduz literalmente os termos anotados no relatório, funcionando como citação de trecho do documento. As duas justificativas descritas no item correspondem perfeitamente aos usos das aspas.",
+  "pegadinha": "O contexto de tentativa de fuga leva o candidato a achar que “não soube esclarecer” foi posto entre aspas por ironia, e não como reprodução do registro.",
+  "conhecimento": "As aspas podem marcar tanto estrangeirismos quanto a reprodução literal de falas ou expressões de documentos oficiais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-08-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Vírgula facultativa em adjunto adverbial curto deslocado",
+  "dificuldade": 5,
+  "raciocinio": "Medir a extensão do adjunto adverbial deslocado: quando é curto (uma palavra), a vírgula é facultativa.",
+  "enunciado": "No período “Ontem, a equipe de plantão apreendeu duas cargas irregulares no pátio da balança.”, a supressão da vírgula após “Ontem” preservaria tanto a correção gramatical quanto o sentido original da frase, por se tratar de adjunto adverbial de curta extensão deslocado para o início do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A palavra “Ontem” indica tempo (adjunto adverbial) e aparece no começo da frase, fora de sua posição mais comum no fim. Como se trata de um termo bem curto, formado por apenas uma palavra, a vírgula depois dele é opcional. Tirar essa vírgula não cria erro gramatical nem muda o significado da frase.",
+  "pegadinha": "Induzir quem decorou que todo adjunto adverbial deslocado exige vírgula a considerar a retirada incorreta.",
+  "conhecimento": "Adjunto adverbial curto deslocado admite vírgula facultativa, cuja supressão mantém a correção e o sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-09-08-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Vírgula",
+  "subassunto": "Obrigatoriedade da vírgula em oração reduzida anteposta",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o termo inicial contém verbo (oração reduzida de particípio), pois oração adverbial anteposta exige vírgula obrigatória.",
+  "enunciado": "No período “Apreendidas as cargas irregulares, a equipe retornou ao posto rodoviário.”, a vírgula empregada após “irregulares” é facultativa, à semelhança do que ocorre com adjuntos adverbiais curtos antepostos, podendo ser suprimida sem prejuízo da correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Apreendidas as cargas irregulares” não é um simples adjunto adverbial curto, e sim uma oração com verbo no particípio (“Apreendidas”), equivalente a “Depois que as cargas irregulares foram apreendidas”. Quando uma oração adverbial (desenvolvida ou reduzida) vem antes da oração principal, a vírgula é obrigatória. Retirar esse sinal torna o período gramaticalmente incorreto.",
+  "pegadinha": "Comparar uma oração reduzida de particípio anteposta a um adjunto adverbial curto para sugerir facultatividade da vírgula.",
+  "conhecimento": "Orações subordinadas adverbiais antepostas à principal — inclusive as reduzidas de particípio — exigem vírgula obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-027-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Proibição de vírgula antes de oração subordinada substantiva",
+  "dificuldade": 5,
+  "raciocinio": "Trocar a oração iniciada por “que” por “isso”: se for objeto direto do verbo, não cabe vírgula antes de “que”.",
+  "enunciado": "No período “O servidor comunicou aos motoristas que o trecho da rodovia seria bloqueado às 18h.”, a inserção de uma vírgula imediatamente antes de “que” manteria a correção gramatical, pois a oração iniciada pela conjunção integrante é extensa e vem precedida de objeto indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem comunica, comunica algo a alguém: “aos motoristas” é o objeto indireto, e “que o trecho da rodovia seria bloqueado às 18h” é o objeto direto em forma de oração (substantiva objetiva direta). Assim como não se separa o verbo de um complemento simples, não se coloca vírgula antes de uma oração que completa diretamente o verbo. O tamanho da oração ou a presença do objeto indireto antes dela não autorizam essa vírgula.",
+  "pegadinha": "Colocar o objeto indireto “aos motoristas” antes de “que” para criar pausa natural na fala e dar aparência de correção à vírgula proibida.",
+  "conhecimento": "Não se emprega vírgula entre a oração principal e a oração subordinada substantiva objetiva direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-027-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Vírgula antes de e com sujeitos diferentes e oração explicativa intercalada",
+  "dificuldade": 5,
+  "raciocinio": "Conferir separadamente cada vírgula da frase: a primeira separa orações de sujeitos distintos e as duas últimas fecham uma intercalação.",
+  "enunciado": "No período “Os servidores chegaram ao posto, e o condutor, que dormia na cabine, acordou sobressaltado.”, todas as vírgulas estão empregadas de acordo com a norma-padrão: a primeira justifica-se pela mudança de sujeito entre as orações coordenadas, e as duas últimas isolam uma oração adjetiva explicativa intercalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira parte, os sujeitos são diferentes (“Os servidores” e “o condutor”), o que torna adequada a vírgula antes de “e”. Depois, a oração “que dormia na cabine” acrescenta uma informação extra sobre o condutor no meio da frase (oração adjetiva explicativa intercalada), exigindo exatamente o par de vírgulas. Todas as três vírgulas têm justificativa sintática correta.",
+  "pegadinha": "Acumular três vírgulas em uma frase curta — uma antes de “e” e outra logo após “o condutor” — para induzir o candidato a enxergar erro inexistente.",
+  "conhecimento": "A vírgula antes de “e” é legítima com sujeitos diferentes, e a oração adjetiva explicativa intercalada entre sujeito e verbo deve vir entre duas vírgulas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-028-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Vocativo intercalado confundido com aposto explicativo",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o termo entre vírgulas explica o sujeito anterior ou chama a pessoa com quem se fala.",
+  "enunciado": "No período “O relatório final da operação, senhor inspetor, já foi encaminhado para conferência.”, as vírgulas isolam um aposto explicativo que especifica o núcleo do sujeito da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “senhor inspetor” não explica o que é “o relatório final da operação”; ela serve para chamar ou interpelar a pessoa com quem se está falando. Um termo usado para chamar o interlocutor é chamado de vocativo, e não de aposto explicativo. Embora ambos venham entre vírgulas no meio da frase, suas funções sintáticas são completamente diferentes.",
+  "pegadinha": "Trocar vocativo por aposto explicativo aproveitando que o vocativo aparece intercalado logo após o sujeito.",
+  "conhecimento": "O vocativo chama o interlocutor e não se refere a nenhum termo da oração, enquanto o aposto explicativo esclarece um termo anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-028-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Contraste entre aposto explicativo e vocativo intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Comparar quem o termo intercalado retoma em cada frase: o sujeito na primeira e o ouvinte na segunda.",
+  "enunciado": "Enquanto em “O superintendente, chefe da unidade, assinou o despacho.” as vírgulas isolam um aposto explicativo vinculado ao sujeito, em “O despacho, senhor superintendente, aguarda assinatura.” o par de vírgulas isola um vocativo, termo sintaticamente independente que interpela o interlocutor e exige pontuação obrigatória em qualquer posição da frase.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “chefe da unidade” esclarece quem é “O superintendente”, funcionando como aposto explicativo ligado ao sujeito. Na segunda frase, “senhor superintendente” chama a pessoa a quem a mensagem se dirige, exercendo papel de vocativo. Por ser independente do sujeito e do predicado, o vocativo exige vírgula obrigatória no início, no meio ou no fim da frase.",
+  "pegadinha": "Usar o termo “obrigatória em qualquer posição da frase” em uma afirmação longa e técnica para despertar suspeita de generalização falsa.",
+  "conhecimento": "O vocativo é termo independente e exige isolamento obrigatório por vírgula(s) em qualquer posição, diferindo do aposto explicativo, que se vincula a um termo da oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-029-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Ponto e vírgula em enumeração com vírgula interna",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se há vírgula dentro de algum item da lista; havendo, o ponto e vírgula (inclusive antes do “e”) é adequado.",
+  "enunciado": "O período “Três itens foram reprovados na vistoria: os pneus, que estavam excessivamente desgastados; os faróis; e o sistema de freios.” está pontuado conforme a norma-padrão, sendo admissível o emprego do ponto e vírgula — inclusive antes da conjunção “e” — em razão da presença de vírgula interna em um dos elementos enumerados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois-pontos abrem corretamente a lista dos três itens reprovados. Como o primeiro item já traz uma vírgula interna (“os pneus, que estavam excessivamente desgastados”), o ponto e vírgula entra para separar os elementos da lista sem confundir o leitor. Nesse tipo de enumeração, a norma-padrão admite inclusive o uso de ponto e vírgula antes do “e” que fecha a sequência.",
+  "pegadinha": "Fazer o candidato estranhar o sinal “; e” e a mistura de vírgula com ponto e vírgula na mesma lista.",
+  "conhecimento": "Em enumerações que contêm vírgula interna em algum item, o ponto e vírgula separa os elementos e pode preceder a conjunção “e” antes do último termo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-029-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Discurso indireto sem dois-pontos e simetria de travessão",
+  "dificuldade": 5,
+  "raciocinio": "Checar dois pontos: discurso indireto não leva dois-pontos, e intercalação aberta por travessão no meio da frase fecha com travessão.",
+  "enunciado": "A pontuação está corretamente empregada no período “O agente perguntou: se o condutor — que dirigia sem habilitação, havia consumido bebida alcoólica.”, pois os dois-pontos introduzem a indagação e a vírgula encerra adequadamente a intercalação aberta pelo travessão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase apresenta dois erros de pontuação. Primeiro, quando a pergunta vem em discurso indireto, ligada ao verbo pela palavra “se”, não se usam dois-pontos depois de “perguntou”. Segundo, a informação intercalada “que dirigia sem habilitação” foi aberta com travessão no meio do período e, por simetria, deveria ser fechada com outro travessão, e não com vírgula.",
+  "pegadinha": "Apresentar justificativas aparentemente plausíveis para esconder simultaneamente o erro nos dois-pontos do discurso indireto e a quebra de par do travessão.",
+  "conhecimento": "O discurso indireto dispensa dois-pontos antes da conjunção integrante, e a intercalação aberta por travessão no interior do período deve ser fechada por travessão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-030-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Distinção entre adjunto adverbial deslocado e zeugma",
+  "dificuldade": 5,
+  "raciocinio": "Analisar a função sintática do termo antes de cada vírgula separadamente: tempo na primeira, sujeito com verbo omitido na segunda.",
+  "enunciado": "Considerando o período “Na operação de ontem, o inspetor preferiu o plantão noturno; a colega, o turno da manhã.”, julgue o item. As vírgulas empregadas após “ontem” e após “colega” justificam-se pela mesma regra sintática, pois ambas isolam termos deslocados com valor adverbial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas a primeira vírgula isola uma expressão de tempo deslocada para o início da frase (“Na operação de ontem”). Na segunda oração, “a colega” não indica tempo nem circunstância: é o sujeito da ação de preferir, cujo verbo (“preferiu”) foi omitido para evitar repetição. Assim, a vírgula após “colega” marca a omissão do verbo (zeugma), e não um adjunto adverbial.",
+  "pegadinha": "Juntar duas vírgulas posicionadas no começo de cada oração e atribuir às duas a justificativa que vale apenas para a primeira.",
+  "conhecimento": "A vírgula após termo temporal inicial isola adjunto adverbial deslocado, enquanto a vírgula após o sujeito sem verbo expresso marca zeugma (elipse verbal).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-049-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Objeto direto antecipado retomado por pronome",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o sujeito do verbo (“o agente”) e notar que o pronome “os” retoma o termo inicial como objeto direto.",
+  "enunciado": "No período “Os documentos do veículo, o agente os conferiu um a um antes da liberação.”, a vírgula empregada após “veículo” é incorreta, pois separa o sujeito da oração de seu respectivo predicado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem realizou a ação de conferir foi “o agente”, que é o verdadeiro sujeito da frase. O termo “Os documentos do veículo” é o objeto direto (aquilo que foi conferido), puxado para o início da frase para ganhar ênfase e retomado logo depois pelo pronome “os” (objeto direto pleonástico). A vírgula marca esse deslocamento do objeto e está correta na norma-padrão.",
+  "pegadinha": "Fazer o objeto direto que abre a frase parecer o sujeito para levar o candidato a condenar a vírgula como separação entre sujeito e predicado.",
+  "conhecimento": "Quando o objeto direto é antecipado e retomado por pronome oblíquo (objeto pleonástico), a vírgula que marca a antecipação é admitida pela norma-padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-049-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Legitimidade do objeto direto pleonástico",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que pleonasmo sintático de objeto antecipado com vírgula não é erro, mas recurso de ênfase aceito na norma-padrão.",
+  "enunciado": "No período “As guias de transporte, o servidor as conferiu ainda no pátio.”, a pontuação está de acordo com a norma-padrão, uma vez que a vírgula demarca a antecipação do objeto direto, retomado pleonasticamente pelo pronome oblíquo “as”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na ordem direta, a frase seria “O servidor conferiu as guias de transporte ainda no pátio”. Ao trazer “As guias de transporte” para o começo e repetir esse complemento com o pronome “as”, forma-se o objeto direto pleonástico, construção legítima para dar destaque ao termo. A vírgula depois do objeto antecipado marca corretamente essa inversão sintática.",
+  "pegadinha": "Usar a palavra “pleonasticamente” para sugerir vício de linguagem e fazer o candidato julgar a construção incorreta.",
+  "conhecimento": "O objeto direto pleonástico antecipado e separado por vírgula é recurso expressivo aceito pela norma-padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q09-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Travessões duplos isolando adendo intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Ler a frase pulando o trecho entre travessões para verificar se sujeito e verbo se ligam diretamente sem perda sintática.",
+  "enunciado": "Considerando o trecho “É que o nosso povo — nascido e criado neste fecundo clima de calor e umidade, que tanto beneficia as plantas como os homens — tem uma inteligência nativa, exuberante e pronta.”, julgue o item. Os travessões delimitam um adendo explicativo intercalado entre o sujeito e o verbo da oração, de modo que a supressão conjunta dos travessões e do trecho por eles isolado preserva a integridade sintática da estrutura restante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho colocado entre os dois travessões acrescenta uma explicação sobre “o nosso povo” bem no meio da frase, entre o sujeito e o verbo “tem”. Retirando os travessões junto com esse adendo, sobra “É que o nosso povo tem uma inteligência nativa, exuberante e pronta.”, frase completa e sem nenhuma falha gramatical. Isso comprova que os travessões isolam uma intercalação acessória.",
+  "pegadinha": "A presença de uma oração explicativa com vírgula dentro dos travessões faz o trecho parecer essencial à ligação com o verbo “tem”.",
+  "conhecimento": "Travessões duplos isolam adendos intercalados cuja retirada integral mantém intacta a estrutura sintática da oração principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q09-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Função sintática dos travessões em intercalação",
+  "dificuldade": 5,
+  "raciocinio": "Testar na prática a troca do primeiro travessão por ponto-final e verificar se o trecho anterior fica sem verbo principal.",
+  "enunciado": "Considerando o trecho “É que o nosso povo — nascido e criado neste fecundo clima de calor e umidade, que tanto beneficia as plantas como os homens — tem uma inteligência nativa, exuberante e pronta.”, julgue o item. Os travessões são empregados para destacar uma síntese conclusiva independente do restante do período, razão pela qual o primeiro travessão poderia ser substituído por ponto-final sem prejuízo da correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O segmento entre travessões não conclui a ideia anterior nem forma frase independente: ele apenas comenta uma característica do sujeito “o nosso povo”. Se o primeiro travessão fosse trocado por ponto-final, o início “É que o nosso povo.” ficaria abandonado, sem verbo principal (“tem”), quebrando a estrutura sintática do período.",
+  "pegadinha": "Usar rótulo técnico sedutor (“síntese conclusiva independente”) para mascarar a dependência entre o sujeito anterior e o verbo posterior ao segundo travessão.",
+  "conhecimento": "Travessões que isolam intercalação entre sujeito e verbo não podem ser substituídos por ponto-final sem fragmentar a oração principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-005-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Oração adjetiva explicativa intercalada e vírgula dupla",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a oração explicativa intercalada entre sujeito e verbo tem vírgula de abertura e vírgula de fechamento.",
+  "enunciado": "O período “O motorista, que desrespeitou a ordem de parada no posto fiscal foi detido poucos quilômetros adiante.” está pontuado corretamente, pois a vírgula após “motorista” basta para indicar que a oração adjetiva tem valor explicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A oração “que desrespeitou a ordem de parada no posto fiscal” está no meio da frase, entre o sujeito (“O motorista”) e o verbo (“foi detido”). Para dar sentido explicativo a essa oração intercalada, são obrigatórias duas vírgulas: uma antes de “que” e outra depois de “fiscal”. Com apenas uma vírgula, o isolamento fica incompleto e o período se torna gramaticalmente incorreto.",
+  "pegadinha": "Reconhecer a intenção explicativa da oração e ignorar a ausência da segunda vírgula antes do verbo principal.",
+  "conhecimento": "A oração subordinada adjetiva explicativa intercalada entre sujeito e verbo exige obrigatoriamente um par de vírgulas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-005-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Substituição de vírgulas por travessões em oração explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se travessões duplos podem isolar oração adjetiva explicativa intercalada preservando correção e valor semântico.",
+  "enunciado": "No período “O réu, que confessou a fraude durante o depoimento, foi condenado.”, a substituição das duas vírgulas por travessões duplos manteria a correção gramatical e o valor explicativo da oração adjetiva intercalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A oração “que confessou a fraude durante o depoimento” traz uma informação adicional sobre o réu, sem restringir de qual réu se fala (oração adjetiva explicativa). Na norma-padrão, intercalações explicativas podem ser isoladas por duas vírgulas, por travessões duplos ou por parênteses. Trocar as vírgulas pelos travessões apenas dá mais destaque ao comentário, preservando a correção e o sentido explicativo.",
+  "pegadinha": "Fazer o candidato acreditar que apenas vírgulas servem para marcar orações adjetivas explicativas ou que os travessões alteram o valor sintático da oração.",
+  "conhecimento": "Orações subordinadas adjetivas explicativas intercaladas podem ser isoladas por vírgulas, travessões duplos ou parênteses mantendo correção e valor explicativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-023-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Mudança de sentido entre oração adjetiva restritiva e explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Checar separadamente dois critérios pedidos pela banca: correção gramatical (mantida) e sentido original (alterado).",
+  "enunciado": "No período “Os servidores que estavam de plantão atenderam à ocorrência.”, o isolamento da oração “que estavam de plantão” por meio de vírgulas preservaria tanto a correção gramatical quanto os sentidos originais do texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem vírgulas, “que estavam de plantão” restringe o grupo: apenas os servidores de plantão atenderam à ocorrência (havia outros que não estavam de plantão). Colocando vírgulas, a frase continua gramaticalmente correta, mas o sentido muda: passa a afirmar que todos os servidores estavam de plantão e todos atenderam. Como o sentido original é alterado, a afirmação está errada.",
+  "pegadinha": "Acertar que a frase continua gramaticalmente correta e juntar a isso a afirmação falsa de que o sentido original se mantém.",
+  "conhecimento": "Isolar por vírgulas uma oração adjetiva restritiva mantém a correção gramatical, mas transforma seu sentido em explicativo (generalizando para todo o antecedente).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-023-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Supressão de vírgulas em oração adjetiva explicativa",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a retirada das duas vírgulas gera erro (não gera) e qual é o efeito exato sobre o conjunto do antecedente (restringe).",
+  "enunciado": "No período “Os policiais, que portavam equipamento de proteção, controlaram o incêndio na pista.”, a supressão das duas vírgulas manteria a correção gramatical, mas alteraria o sentido original, restringindo a ação a apenas parte dos policiais mencionados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com as vírgulas, entende-se que todos os policiais portavam equipamento de proteção e que todos controlaram o incêndio (oração adjetiva explicativa). Ao retirar as duas vírgulas, a frase segue correta na gramática, mas a oração passa a ser restritiva. Isso muda o sentido para indicar que somente os policiais equipados controlaram o incêndio, sugerindo a existência de outros sem equipamento.",
+  "pegadinha": "Induzir quem acha que tirar vírgulas de oração explicativa causa erro gramatical a rejeitar a primeira parte da afirmação.",
+  "conhecimento": "A retirada das duas vírgulas de uma oração adjetiva explicativa com antecedente genérico preserva a correção gramatical, mas a torna restritiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-09-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Proibição de vírgula antes do agente da passiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o agente da passiva é termo integrante ligado diretamente ao verbo na voz passiva e não pode ser separado dele por vírgula.",
+  "enunciado": "No período “Na madrugada de sábado, a apreensão da carga foi realizada pelos servidores da equipe.”, a inserção de uma vírgula após “realizada” manteria a correção gramatical, uma vez que o agente da passiva exerce função acessória semelhante à do adjunto adverbial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na voz passiva, “pelos servidores da equipe” indica quem praticou a ação (agente da passiva) e se liga diretamente à locução verbal “foi realizada”. Ele é termo integrante da oração, e não adjunto adverbial acessório. Por isso, colocar vírgula entre “realizada” e “pelos servidores” quebra a ordem direta e provoca erro gramatical.",
+  "pegadinha": "Equiparar o agente da passiva a um adjunto adverbial (ambos começam por preposição) para tentar legitimar a vírgula antes dele.",
+  "conhecimento": "Não se separa por vírgula o verbo na voz passiva de seu agente da passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-09-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Vocativo obrigatório e proibição entre verbo e objeto",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas regras em paralelo: vocativo exige vírgula, enquanto verbo e objeto direto na ordem direta não aceitam vírgula.",
+  "enunciado": "Enquanto em “Agente, encaminhe o relatório ao posto central.” a vírgula é obrigatória para isolar o vocativo, em “O inspetor entregou o relatório ao chefe do posto.” a inserção de uma vírgula imediatamente após “entregou” comprometeria a correção gramatical por separar o verbo de seu complemento direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “Agente” chama a pessoa que deve cumprir a ordem, funcionando como vocativo, que sempre exige vírgula. Na segunda frase, “o relatório” completa diretamente o sentido do verbo “entregou” (objeto direto). Inserir uma vírgula logo depois de “entregou” separaria o verbo de seu complemento e geraria erro gramatical.",
+  "pegadinha": "Combinar duas regras distintas em um só período comparativo para levar o candidato a desconfiar de erro oculto em uma das metades.",
+  "conhecimento": "O vocativo requer vírgula obrigatória, ao passo que é vedado separar por vírgula o verbo de seu objeto direto na ordem direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-10-1",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Ponto e vírgula em coordenadas assindéticas e travessão duplo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as duas funções: ponto e vírgula entre orações coordenadas sem conjunção e travessões duplos isolando explicação intercalada.",
+  "enunciado": "No período “Os veículos leves seguiram pelo desvio; os caminhões — cuja altura excedia o limite da passarela — aguardaram a liberação da faixa principal.”, o ponto e vírgula separa adequadamente orações coordenadas não ligadas por conjunção, e os travessões duplos isolam, com destaque, uma oração explicativa intercalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas orações principais não têm conjunção entre si (coordenadas assindéticas) e o ponto e vírgula marca adequadamente uma pausa maior que a da vírgula, evitando confusão com a intercalação seguinte. Dentro da segunda oração, o trecho “cuja altura excedia o limite da passarela” explica uma característica dos caminhões e está corretamente destacado entre travessões duplos.",
+  "pegadinha": "Reunir ponto e vírgula, travessões duplos e o pronome relativo “cuja” no mesmo período para provocar sensação de excesso ou erro de pontuação.",
+  "conhecimento": "O ponto e vírgula separa orações coordenadas sem conjunção com pausa maior que a da vírgula, e os travessões duplos isolam com ênfase orações explicativas intercaladas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-10-2",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Pontuação",
+  "subassunto": "Impossibilidade de substituir dois-pontos por ponto e vírgula no anúncio de enumeração",
+  "dificuldade": 5,
+  "raciocinio": "Separar dois papéis: dois-pontos anunciam a enumeração; ponto e vírgula separa os itens dentro dela.",
+  "enunciado": "No anúncio de uma enumeração logo após o termo anunciador — como em “A fiscalização exigiu três documentos; carteira de habilitação, certificado do veículo e nota fiscal.” —, o ponto e vírgula substitui legitimamente os dois-pontos, preservando a correção gramatical e o valor explicativo do sinal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para anunciar uma lista ou um esclarecimento logo após o termo que o introduz (“três documentos”), o sinal adequado são os dois-pontos. O ponto e vírgula serve para separar os itens uns dos outros dentro de uma enumeração já aberta, especialmente quando são extensos ou têm vírgula interna, e não para abrir a lista no lugar dos dois-pontos.",
+  "pegadinha": "Confundir o uso do ponto e vírgula entre os itens de uma enumeração com o papel dos dois-pontos de anunciar a enumeração.",
+  "conhecimento": "Os dois-pontos anunciam enumerações e esclarecimentos; o ponto e vírgula não os substitui nessa função anunciadora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-01-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "“Haver” auxiliar e locução com “existir”",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o verbo principal da locução é pessoal ou impessoal antes de julgar o auxiliar.",
+  "enunciado": "Considere o período: “Durante o feriado prolongado, já haviam sido instaladas novas barreiras na rodovia, mas ainda pode existir trechos críticos sem cobertura policial.” Nesse período, as duas locuções verbais respeitam a norma-padrão de concordância, pois o verbo “haver”, como auxiliar, flexiona-se para concordar com “novas barreiras”, e o verbo “existir”, impessoal nesse contexto, mantém o auxiliar “pode” no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira locução está certa porque “haver” funciona apenas como auxiliar (= tinham sido instaladas) e concorda com o sujeito “novas barreiras”. O erro está na segunda parte: diferente de “haver”, o verbo “existir” tem sujeito e não é impessoal. Por isso, o verbo auxiliar precisa ir ao plural para combinar com “trechos críticos”: o correto é “podem existir trechos críticos”.",
+  "pegadinha": "Acertar a regra difícil do “haver” auxiliar no plural para baixar a guarda e chamar “existir” de impessoal no final.",
+  "conhecimento": "“Haver” como auxiliar de tempo composto varia normalmente; já “existir” é sempre pessoal e exige a flexão do auxiliar com o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-01-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "“Fazer” impessoal em locução e “haver” auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Veja se “fazer” indica tempo decorrido (impessoal) e se “haver” acompanha outro verbo no particípio (auxiliar).",
+  "enunciado": "No período “Vai fazer cinco anos que haviam sido desativados os postos antigos daquela rodovia”, a concordância verbal está inteiramente de acordo com a norma-padrão: a primeira locução permanece no singular por ser impessoal o verbo principal “fazer” indicando tempo decorrido, enquanto a segunda vai ao plural porque “haver” atua apenas como verbo auxiliar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando indica tempo passado, o verbo “fazer” não tem sujeito e passa essa regra para o verbo auxiliar, mantendo “Vai fazer cinco anos” no singular. Na segunda oração, “haviam” acompanha “sido desativados” como auxiliar, e não no sentido de existir. Como o sujeito “os postos antigos daquela rodovia” está no plural, “haviam sido desativados” está plenamente adequado.",
+  "pegadinha": "Desconfiar de “Vai fazer cinco anos” no singular e de “haviam” no plural, quando ambos seguem exatamente a regra culta.",
+  "conhecimento": "Em locuções verbais, o verbo auxiliar acompanha o comportamento do verbo principal: fica no singular com “fazer” de tempo e varia quando “haver” é auxiliar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-02-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Exceção de reciprocidade em “mais de um”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a regra geral de “mais de um” no singular tem duas exceções clássicas: repetição e reciprocidade.",
+  "enunciado": "Com a expressão “mais de um”, a norma-padrão impõe que o verbo permaneça obrigatoriamente no singular em qualquer contexto, em concordância com o numeral “um”, motivo pelo qual está incorreta a flexão plural em “Mais de um condutor se acusaram mutuamente após a colisão no trevo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, “mais de um” leva o verbo ao singular, seguindo o numeral “um”. Porém, existem duas exceções importantes: quando a expressão se repete (“Mais de um fiscal, mais de um perito assinaram”) e quando a ação é recíproca, feita um ao outro. Como os condutores se acusaram mutuamente, o verbo vai ao plural, tornando falsa a afirmação de singular obrigatório em qualquer contexto.",
+  "pegadinha": "Generalizar a regra de “mais de um” com “em qualquer contexto” e ignorar a exceção da reciprocidade.",
+  "conhecimento": "“Mais de um” pede singular em regra, mas exige plural quando há ideia de reciprocidade ou repetição da expressão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-02-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Porcentagem com artigo e expressão partitiva",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se há artigo antes da porcentagem (obrigatório concordar com ele) e se a expressão partitiva tem especificador no plural.",
+  "enunciado": "Em “Os 20% da frota apreendida voltaram às ruas após a vistoria”, o verbo deve obrigatoriamente ir ao plural devido ao artigo que determina a porcentagem; já em “A metade dos condutores autuados recorreu da multa”, a substituição de “recorreu” por “recorreram” manteria a correção gramatical do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando uma porcentagem vem precedida de artigo ou pronome determinante, como em “Os 20%”, o verbo precisa concordar com esse determinante no plural, mesmo que o substantivo seguinte (“da frota”) esteja no singular. Já com expressões que indicam parte de um todo seguidas de termo no plural, como “A metade dos condutores”, o verbo aceita tanto o singular quanto o plural. Assim, tanto “recorreu” quanto “recorreram” respeitam a norma-padrão.",
+  "pegadinha": "Achar que “da frota apreendida” no singular puxaria o verbo para o singular em “Os 20%”, esquecendo a força do artigo “Os”.",
+  "conhecimento": "Porcentagem antecedida de artigo concorda obrigatoriamente com ele; expressão partitiva com especificador plural admite singular ou plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-03-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Troca do relativo “quem” por “que”",
+  "dificuldade": 5,
+  "raciocinio": "Observe que “quem” aceita a 3ª pessoa do singular, mas “que” obriga o verbo a seguir o antecedente.",
+  "enunciado": "Considere a frase: “Fomos nós quem conferiu a carga do caminhão antes da liberação do trecho.” A substituição do pronome “quem” por “que” manteria a correção gramatical e o sentido original do período, sem exigir qualquer ajuste na flexão do verbo “conferir”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com o pronome “quem”, o verbo fica de preferência na terceira pessoa do singular, por isso “Fomos nós quem conferiu” está adequado. Contudo, o pronome “que” não aceita essa forma: ele obriga o verbo a concordar diretamente com o termo anterior (“nós”). Para manter a frase correta após a troca, seria indispensável alterar o verbo para “conferimos”.",
+  "pegadinha": "Tratar “que” e “quem” como intercambiáveis sem ajustar a pessoa verbal ao antecedente “nós”.",
+  "conhecimento": "O pronome relativo “que” impõe concordância obrigatória com o antecedente; apenas “quem” admite a 3ª pessoa do singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-03-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Dupla concordância com o pronome “quem”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que “quem” prefere a 3ª pessoa do singular, mas também admite concordar com o antecedente.",
+  "enunciado": "Na frase “Fui eu quem assinou o termo de apreensão na saída do posto”, a flexão verbal na terceira pessoa do singular está correta e corresponde à forma preferida pela norma-padrão, mas a substituição de “assinou” por “assinei” também seria gramaticalmente admitida, em concordância com o pronome antecedente “eu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois do pronome relativo “quem”, a norma culta dá preferência à terceira pessoa do singular (“quem assinou”), pois o próprio “quem” funciona como sujeito de terceira pessoa. Apesar disso, a gramática também aceita que o verbo concorde com o pronome que vem antes dele (“eu”), formando “Fui eu quem assinei”. As duas possibilidades são válidas.",
+  "pegadinha": "Achar que, por ser a 3ª pessoa do singular a forma preferida com “quem”, a concordância com “eu” (“assinei”) seria proibida.",
+  "conhecimento": "Com o relativo “quem”, o verbo vai preferencialmente à 3ª pessoa do singular, mas também pode concordar com o antecedente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-04-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito composto ligado por “ou” excludente",
+  "dificuldade": 5,
+  "raciocinio": "Analise o sentido da frase para saber se os dois núcleos podem realizar a ação juntos ou se um exclui o outro.",
+  "enunciado": "No período “Carlos ou Marcos assumirão a chefia única do posto rodoviário no próximo mês”, o emprego do verbo no plural justifica-se pela regra geral de concordância com o sujeito composto anteposto, não cabendo a flexão no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como a chefia do posto é única, apenas um dos dois agentes poderá ocupar o cargo — se Carlos assumir, Marcos não assume. Quando a conjunção “ou” expressa essa ideia de exclusão, o verbo deve ficar obrigatoriamente no singular. A forma adequada ao padrão culto é “Carlos ou Marcos assumirá”.",
+  "pegadinha": "Invocar a regra geral do sujeito composto anteposto para validar o plural diante de um “ou” claramente excludente.",
+  "conhecimento": "Se a conjunção “ou” indicar exclusão entre os núcleos do sujeito composto, o verbo permanece no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-04-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "“Ou” inclusivo e “ou” retificativo",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie o “ou” que soma efeitos (plural) do “ou” que corrige o termo anterior (concorda com o último núcleo).",
+  "enunciado": "Em “O calor intenso ou o frio extremo castigam os agentes em qualquer barreira”, o plural está correto porque a conjunção “ou” exprime ideia de inclusão, já que ambos os fenômenos podem produzir o efeito indicado; já em “O inspetor, ou melhor, os inspetores assinaram a escala”, o verbo concorda com o núcleo retificador “os inspetores”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, tanto o calor quanto o frio podem castigar os agentes, o que dá à conjunção “ou” valor de soma ou inclusão e justifica o verbo no plural. Na segunda, a expressão “ou melhor” corrige o termo anterior, fazendo o verbo combinar com o último núcleo. Como o termo que faz a correção (“os inspetores”) está no plural, o verbo “assinaram” também vai corretamente ao plural.",
+  "pegadinha": "Decorar que “ou melhor” pede sempre singular e estranhar o plural quando o termo retificador é plural.",
+  "conhecimento": "“Ou” inclusivo pede plural; “ou” retificativo leva o verbo a concordar em número com o último núcleo, que corrige o anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-05-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Verbo “ser” com distância e expressão de quantidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe distância/horas (verbo “ser” segue o número) de quantidades avaliadas por “pouco/muito/demais” (verbo fica no singular).",
+  "enunciado": "Na frase “Da barreira até o posto são quinze quilômetros de pista simples, mas cem litros de combustível são pouco para toda a equipe”, o verbo “ser” respeita a norma-padrão nas duas ocorrências, pois concorda com o numeral na indicação de distância e com o sujeito plural “cem litros” na segunda oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na indicação de distância, o verbo “ser” concorda normalmente com o número, então “são quinze quilômetros” está certo. Porém, quando o sujeito indica uma quantidade, medida ou valor seguida de expressões como “pouco”, “muito”, “demais” ou “suficiente”, a quantidade é vista como um bloco único e o verbo fica invariável no singular. O correto na segunda oração é “cem litros de combustível é pouco”.",
+  "pegadinha": "Começar acertando a concordância de distância para disfarçar o erro na expressão de quantidade com “pouco”.",
+  "conhecimento": "Com indicação de quantidade ou medida seguida de “é pouco/muito/demais/bastante”, o verbo “ser” fica no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-05-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Verbo “ser” com “tudo” e “quem” interrogativo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o verbo “ser” frequentemente deixa o sujeito singular para concordar com o predicativo no plural.",
+  "enunciado": "Nos períodos “Nem tudo são falhas no relatório entregue pela equipe” e “Quem foram os agentes escalados para o plantão noturno?”, o verbo “ser” concorda corretamente com o predicativo no plural, constituindo exceções à regra geral de concordância com o sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “ser” tem regras próprias que fogem ao padrão comum de concordar apenas com o sujeito. Quando o sujeito é um pronome indefinido como “tudo” ou um pronome interrogativo como “quem” e o predicativo está no plural (“falhas” e “os agentes”), o verbo concorda com esse predicativo. Por isso, tanto “são falhas” quanto “Quem foram os agentes” seguem a norma-padrão.",
+  "pegadinha": "Achar que “tudo” e “quem” obrigam o verbo “ser” a ficar sempre na terceira pessoa do singular.",
+  "conhecimento": "Com sujeito formado por “tudo”, “isso”, “o que” ou “quem” interrogativo, o verbo “ser” concorda com o predicativo no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-06-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "“Meio”, “só” e “quite” no mesmo período",
+  "dificuldade": 5,
+  "raciocinio": "Teste o sentido de cada palavra: “meio” (= um pouco) não varia; “só” (= sozinho) e “quite” variam.",
+  "enunciado": "No período “A motorista ficou meio preocupada quando percebeu que as duas fiscais permaneceram só no posto, mas logo se acalmou ao confirmar que estava quite com as multas”, todas as concordâncias nominais destacadas — “meio”, “só” e “quite” — atendem à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Meio preocupada” está certo, porque “meio” equivale a “um pouco” e funciona como advérbio invariável; “estava quite” também está certo, concordando no singular com “a motorista”. O erro está em “permaneceram só”: nesse trecho, a palavra significa “sozinhas”, atuando como adjetivo ligado a “as duas fiscais”. Assim, ela precisa variar para o plural: “permaneceram sós no posto”.",
+  "pegadinha": "Colocar “meio preocupada” e “quite” corretos nas pontas para esconder o erro no uso de “só” sem plural no meio da frase.",
+  "conhecimento": "“Só” equivale a “apenas” quando é advérbio invariável, mas vai ao plural (“sós”) quando significa “sozinho”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-06-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "“Bastante” variável e invariável, “sós” e “quites”",
+  "dificuldade": 5,
+  "raciocinio": "Troque “bastante” por “muito(s)” para descobrir se acompanha substantivo (varia) ou adjetivo (fica fixo).",
+  "enunciado": "Na frase “Havia bastantes viaturas estacionadas no pátio, porém os agentes, bastante exaustos, ficaram sós até estarem quites com os relatórios do plantão”, todas as flexões de concordância nominal respeitam integralmente a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “bastantes viaturas”, a palavra acompanha um substantivo com sentido de “muitas” e por isso vai ao plural; já em “bastante exaustos”, modifica um adjetivo com sentido de “muito” e permanece invariável. Além disso, “sós” (= sozinhos) e “quites” (= livres de pendência) são adjetivos que concordam corretamente no plural com “os agentes”. Todas as formas estão de acordo com a norma culta.",
+  "pegadinha": "Desconfiar do uso de “bastantes” e “bastante” na mesma frase, ou achar que “sós” e “quites” soam artificiais.",
+  "conhecimento": "A classe gramatical decide a flexão: diante de substantivo, “bastante” varia; diante de adjetivo, verbo ou advérbio, fica fixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-07-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Adjetivo composto e exceção de “azul-marinho”",
+  "dificuldade": 5,
+  "raciocinio": "Confira se algum adjetivo composto da lista pertence às exceções invariáveis (“azul-marinho” e “azul-celeste”).",
+  "enunciado": "Seguindo a regra geral de que, nos adjetivos compostos formados por dois adjetivos, apenas o segundo elemento varia em gênero e número, estão igualmente corretas as expressões “equipes técnico-administrativas”, “uniformes verde-escuros” e “viaturas azul-marinhas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra geral citada está certa e valida “equipes técnico-administrativas” e “uniformes verde-escuros”, nos quais apenas o último elemento muda. Contudo, os adjetivos compostos “azul-marinho” e “azul-celeste” são exceções consagradas e nunca variam em gênero nem em número. O correto na última expressão é “viaturas azul-marinho”.",
+  "pegadinha": "Misturar duas expressões corretas com “azul-marinhas” no final, aplicando a regra geral a uma exceção invariável.",
+  "conhecimento": "Nos adjetivos compostos de dois adjetivos, só o segundo varia, exceto em formas invariáveis como “azul-marinho” e “azul-celeste”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-07-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Cores com substantivo e “zero-quilômetro”",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o segundo termo do composto de cor é um substantivo; quando for, nada varia.",
+  "enunciado": "Em “Os coletes amarelo-limão foram distribuídos aos condutores dos veículos zero-quilômetro”, a ausência de flexão nos dois termos compostos atende à norma-padrão, pois compostos designativos de cor que contêm substantivo e o adjetivo “zero-quilômetro” permanecem invariáveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando um adjetivo composto que indica cor traz um substantivo em sua formação, como “limão” em “amarelo-limão”, toda a expressão fica sem variação no plural. O mesmo ocorre com o adjetivo composto “zero-quilômetro”, que não muda para o plural ao acompanhar “veículos”. Assim, manter os dois compostos invariáveis respeita plenamente a norma culta.",
+  "pegadinha": "Sentir falta do plural em “coletes amarelo-limão” ou “veículos zero-quilômetro” por estarem ligados a substantivos no plural.",
+  "conhecimento": "Adjetivos compostos de cor que incluem substantivo (amarelo-limão, verde-oliva) e “zero-quilômetro” são invariáveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-08-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Adjetivo posposto a substantivos de gêneros diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Cheque se o adjetivo posposto concordou com o mais próximo, com todos ou (erro!) apenas com o mais distante.",
+  "enunciado": "Na frase “A equipe vistoriou a carga e o reboque danificada na colisão”, a concordância nominal está correta porque o adjetivo posposto a substantivos de gêneros diferentes pode concordar com qualquer um dos núcleos para especificar a qual deles se refere.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando vem depois de dois substantivos de gêneros diferentes, o adjetivo só tem duas opções válidas: concordar com o substantivo mais próximo (“o reboque danificado”) ou ir ao masculino plural para abranger ambos (“danificados”). Concordar apenas com o núcleo mais distante (“a carga”) passando por cima de “o reboque” é erro gramatical. Para qualificar somente a carga, seria preciso inverter a ordem: “o reboque e a carga danificada”.",
+  "pegadinha": "Apresentar uma justificativa semântica sedutora (“para especificar a qual núcleo se refere”) para legitimar a concordância com o termo mais distante.",
+  "conhecimento": "Adjetivo posposto a substantivos de gêneros distintos concorda com o mais próximo ou vai ao masculino plural, nunca apenas com o mais distante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-10-08-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Adjunto adnominal anteposto × predicativo anteposto",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a função do adjetivo anteposto: adjunto adnominal segue o mais próximo; predicativo pode ir ao plural.",
+  "enunciado": "Enquanto na frase “A equipe recebeu novo manual e normas de segurança” o adjetivo anteposto “novo”, como adjunto adnominal, concorda com o substantivo mais próximo, em “Estavam apreendidos a carga e o reboque no pátio” o predicativo anteposto “apreendidos” concorda corretamente no masculino plural com ambos os núcleos do sujeito composto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando vem antes de substantivos de gêneros diferentes como adjunto adnominal (ligado diretamente ao nome), o adjetivo concorda com o substantivo mais próximo, por isso “novo manual e normas” está certo. Já quando exerce função de predicativo ligado ao sujeito composto por meio de um verbo (“Estavam apreendidos a carga e o reboque”), a norma-padrão admite o masculino plural abrangendo os dois núcleos. A distinção feita no enunciado está correta.",
+  "pegadinha": "Confundir a regra restritiva do adjunto adnominal anteposto com a regra mais flexível do predicativo anteposto.",
+  "conhecimento": "Adjunto adnominal anteposto a substantivos comuns concorda com o mais próximo; predicativo anteposto a sujeito composto pode ir ao plural ou concordar com o mais próximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-031-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Verbo “bater” na indicação de horas",
+  "dificuldade": 5,
+  "raciocinio": "Veja se “relógio” está sem preposição (sujeito) ou preposicionado (“no relógio” = adjunto adverbial).",
+  "enunciado": "Na frase “Bateu dez horas no relógio da base quando a equipe saiu para a ronda”, a forma verbal no singular está correta, pois o verbo concorda com o núcleo “relógio”, que designa o instrumento responsável pela marcação do horário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O termo “no relógio da base” vem introduzido pela preposição “em” (em + o), funcionando como adjunto adverbial de lugar, e um termo preposicionado não pode ser sujeito. Sem “o relógio” como sujeito, o sujeito do verbo “bater” passa a ser “dez horas”, que está no plural. Portanto, o verbo deve ir ao plural: “Bateram dez horas no relógio da base”.",
+  "pegadinha": "Induzir o candidato a enxergar “relógio” como sujeito de “bater”, ignorando a preposição em “no relógio”.",
+  "conhecimento": "Nos verbos “bater”, “dar” e “soar” indicando horas, o verbo concorda com o número de horas quando o objeto (“no relógio”) vem preposicionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-031-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "“Haver” auxiliar e verbo “faltar” com sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Localize o sujeito que aparece depois do verbo em cada oração e confira se o verbo concorda com ele.",
+  "enunciado": "A frase “Haviam ocorrido três acidentes no trecho antes da chegada da equipe, e ainda faltavam dez dias para o término do prazo de defesa” respeita integralmente a norma-padrão, pois tanto a locução com o auxiliar “haver” quanto o verbo “faltar” concordam com seus respectivos sujeitos pospostos no plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, “haviam” é auxiliar de “ocorrido” (equivale a “tinham ocorrido”) e concorda normalmente no plural com o sujeito “três acidentes”, que vem depois do verbo. Na segunda, “faltar” é um verbo pessoal cujo sujeito é “dez dias”, exigindo a forma plural “faltavam”. Ambas as concordâncias atendem rigorosamente à norma culta.",
+  "pegadinha": "Tratar “haviam ocorrido” ou “faltavam dez dias” como verbos impessoais só porque o sujeito aparece depois do verbo.",
+  "conhecimento": "“Haver” auxiliar e verbos como “faltar”, “bastar” e “restar” são pessoais e concordam com o sujeito, mesmo posposto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-032-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "“É necessário” e “é proibido” com e sem determinante",
+  "dificuldade": 5,
+  "raciocinio": "Olhe se existe artigo ou pronome antes do substantivo feminino; com determinante varia, sem determinante fica fixo.",
+  "enunciado": "No período “É necessária a apresentação do documento funcional, porém é proibido entrada de pessoas não autorizadas na sala de rádio”, a diferença de flexão entre “necessária” e “proibido” atende à norma-padrão, sendo determinada pela presença ou ausência de determinante antes do substantivo feminino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em expressões como “é necessário”, “é proibido” e “é bom”, a presença de um artigo ou pronome antes do substantivo obriga o adjetivo a concordar com ele: como há o artigo “a” em “a apresentação”, usa-se “É necessária”. Sem nenhum artigo antes de “entrada”, o substantivo fica em sentido geral e a expressão permanece invariável no masculino singular (“é proibido entrada”). A variação distinta nas duas orações está totalmente certa.",
+  "pegadinha": "Achar que usar feminino em uma oração e masculino na outra dentro da mesma frase seria falta de paralelismo.",
+  "conhecimento": "Com determinante antes do substantivo, “é proibido/necessário” varia; sem determinante, fica no masculino singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-032-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "“Anexo” variável × locução “em anexo” invariável",
+  "dificuldade": 5,
+  "raciocinio": "Separe o adjetivo “anexo” (sempre variável) da locução “em anexo” (invariável).",
+  "enunciado": "Na frase “Seguem anexo ao processo as cópias dos laudos solicitados pela chefia”, o emprego de “anexo” no masculino singular é facultativo, uma vez que a palavra admite uso invariável tanto isolada quanto na locução “em anexo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas a locução adverbial “em anexo” é invariável (“Seguem em anexo as cópias”). Quando usado isoladamente, “anexo” é um adjetivo e precisa concordar obrigatoriamente em gênero e número com o substantivo a que se refere. Como o sujeito é “as cópias”, a única forma correta sem a preposição “em” é “Seguem anexas ao processo as cópias”.",
+  "pegadinha": "Estender a invariabilidade da locução “em anexo” para o adjetivo “anexo” usado sozinho, chamando o erro de facultativo.",
+  "conhecimento": "“Anexo” (assim como “incluso” e “obrigado”) é adjetivo e concorda obrigatoriamente; somente “em anexo” é invariável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-033-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Pronome “se” com verbo transitivo indireto e transitivo direto",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a transitividade de cada verbo acompanhado de “se”: VTI fica no singular; VTD concorda com o sujeito paciente.",
+  "enunciado": "No período “Assistiu-se a cenas de imprudência na serra e, imediatamente, fizeram-se novas barreiras de fiscalização”, a concordância verbal está correta, porque no primeiro verbo o “se” atua como índice de indeterminação do sujeito e, no segundo, como pronome apassivador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No sentido de ver ou presenciar, “assistir” exige a preposição “a” (verbo transitivo indireto); com o “se”, o sujeito fica indeterminado e o verbo permanece obrigatoriamente na terceira pessoa do singular (“Assistiu-se”). Já “fazer” liga-se diretamente a “novas barreiras” (verbo transitivo direto), formando voz passiva sintética (= novas barreiras foram feitas). Por isso, “fizeram-se” vai corretamente ao plural concordando com esse sujeito paciente.",
+  "pegadinha": "Estranhar que dois verbos com “se” na mesma frase fiquem um no singular e outro no plural, ignorando a transitividade de cada um.",
+  "conhecimento": "VTI + “se” gera sujeito indeterminado (verbo no singular); VTD + “se” gera voz passiva sintética (verbo concorda com o sujeito paciente).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-033-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Verbo transitivo direto e indireto (VTDI) com pronome “se”",
+  "dificuldade": 5,
+  "raciocinio": "Não se engane pela presença de um termo preposicionado: se o verbo também tiver objeto direto, há voz passiva e concordância.",
+  "enunciado": "Na frase “Concedeu-se aos servidores da regional novos equipamentos de proteção”, o verbo permanece corretamente na terceira pessoa do singular, pois a presença do complemento preposicionado “aos servidores da regional” caracteriza o “se” como índice de indeterminação do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem concede, concede algo a alguém: o verbo “conceder” tem objeto indireto (“aos servidores da regional”) e também um termo sem preposição (“novos equipamentos de proteção”). Com o pronome “se”, essa frase está na voz passiva sintética (= novos equipamentos de proteção foram concedidos aos servidores). Logo, “novos equipamentos de proteção” é sujeito paciente no plural, exigindo a forma “Concederam-se”.",
+  "pegadinha": "Ver um termo com preposição logo depois do verbo (“aos servidores”) e concluir automaticamente que o sujeito é indeterminado.",
+  "conhecimento": "Verbo transitivo direto e indireto acompanhado de “se” forma voz passiva sintética e concorda com o sujeito paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-034-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito composto posposto e oração adjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o sujeito composto vem depois do verbo (admite singular com o 1º núcleo) e qual termo o relativo “que” retoma.",
+  "enunciado": "No período “Faltou à reunião o diretor e a secretária, que estavam em viagem a serviço”, a concordância verbal está de acordo com a norma-padrão, pois o sujeito composto posposto admite o verbo no singular em concordância com o núcleo mais próximo, enquanto a oração adjetiva concorda no plural com ambos os antecedentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o sujeito composto aparece depois do verbo, a norma culta permite duas construções: colocar o verbo no plural (“Faltaram”) ou fazê-lo concordar apenas com o núcleo mais próximo (“Faltou... o diretor”). Na sequência, o pronome “que” retoma as duas pessoas mencionadas (“o diretor e a secretária”), levando corretamente o verbo “estavam” ao plural. A frase e a justificativa estão corretas.",
+  "pegadinha": "Achar contraditório o primeiro verbo ficar no singular (“Faltou”) e o segundo ir ao plural (“estavam”) referindo-se às mesmas pessoas.",
+  "conhecimento": "Com sujeito composto posposto, o verbo pode concordar com o núcleo mais próximo ou ir ao plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-034-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "“Cada um dos” e coletivo no singular",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o núcleo do sujeito: “cada um” e coletivo sem especificador plural exigem verbo no singular.",
+  "enunciado": "Tanto em “Cada um dos agentes receberam o colete novo antes da ronda” quanto em “O pessoal da base ficaram satisfeitos com a escala”, a flexão verbal no plural é admitida pela norma-padrão como concordância atrativa com a ideia de pluralidade expressa pelo sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, o núcleo do sujeito é a expressão singular “cada um”, que obriga o verbo a ficar no singular (“recebeu”), sem aceitar concordância com “dos agentes”. Na segunda, “O pessoal da base” é um substantivo coletivo no singular sem nenhum especificador no plural, exigindo também o singular (“ficou satisfeito”). Nenhuma das duas frases aceita o plural na norma culta.",
+  "pegadinha": "Confundir “cada um dos” e coletivo singular com expressões partitivas como “a maioria dos”, que admitem dupla concordância.",
+  "conhecimento": "“Cada um de” e substantivo coletivo no singular (sem especificador plural) levam o verbo obrigatoriamente ao singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-047-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Substituição de “haver” por “ocorrer” e mudança sintática",
+  "dificuldade": 5,
+  "raciocinio": "Avalie além da correção e do sentido: trocar verbo impessoal por pessoal transforma o objeto direto em sujeito.",
+  "enunciado": "A substituição de “Haverá novas operações no feriado” por “Ocorrerão novas operações no feriado” preserva o sentido original e a correção gramatical do período, mas altera a classificação sintática do termo “novas operações”, que passa de objeto direto a sujeito da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “Haverá novas operações”, o verbo “haver” no sentido de acontecer é impessoal (oração sem sujeito), e “novas operações” funciona como objeto direto. Ao trocá-lo por “ocorrer”, que é verbo pessoal, a ideia e a correção se mantêm, desde que o verbo vá ao plural (“Ocorrerão”). Com essa mudança, “novas operações” deixa de ser objeto direto e passa a exercer a função de sujeito da oração.",
+  "pegadinha": "Achar que, por manter o sentido e a correção gramatical, a troca entre “haver” e “ocorrer” também manteria a mesma análise sintática.",
+  "conhecimento": "O complemento de “haver” existencial é objeto direto (oração sem sujeito); ao trocá-lo por “existir” ou “ocorrer”, esse termo vira sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-047-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Reescritura de “haver” por “fazer” e “existir”",
+  "dificuldade": 5,
+  "raciocinio": "Confira as duas trocas separadamente: “haver” de tempo vira “fazer” (singular), mas “pode haver” vira “podem existir” (plural).",
+  "enunciado": "Mantêm-se o sentido original e a correção gramatical caso se substitua “Havia meses que a placa estava caída, e ainda pode haver erros no relatório” por “Fazia meses que a placa estava caída, e ainda pode existir erros no relatório”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira troca está correta: “haver” indicando tempo decorrido pode ser substituído por “fazer” mantendo ambos no singular (“Fazia meses”). O erro aparece na segunda metade da reescritura: ao trocar o impessoal “haver” pelo pessoal “existir”, o sujeito “erros no relatório” obriga o verbo auxiliar a ir para o plural. A forma correta seria “ainda podem existir erros no relatório”.",
+  "pegadinha": "Validar corretamente “Havia meses” por “Fazia meses” no início e esconder o erro de concordância do auxiliar em “pode existir erros”.",
+  "conhecimento": "Na locução verbal, “pode haver erros” fica no singular, mas a substituição por “existir” exige flexão do auxiliar: “podem existir erros”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q10-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Locução verbal com “se” apassivador em reescritura",
+  "dificuldade": 5,
+  "raciocinio": "Teste a passagem para a voz passiva analítica: se o sujeito paciente está no plural, o auxiliar da locução vai ao plural.",
+  "enunciado": "Considerando o trecho: “Esses dados permitem direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais, antes que a transmissão da doença se intensifique nessas regiões.”, julgue o item. A reescritura “Com esses dados, pode-se direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais, antes que ocorra a intensificação da transmissão da doença nessas regiões” preserva a correção gramatical, pois o auxiliar “poder” permanece corretamente no singular diante do infinitivo “direcionar”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “pode-se direcionar ações preventivas”, o verbo principal “direcionar” é transitivo direto e está ligado à partícula apassivadora “se” (= ações preventivas podem ser direcionadas). Segundo a norma-padrão tradicional, o verbo auxiliar da locução deve concordar em número com o sujeito paciente “ações preventivas”. Por isso, a reescritura tem erro de concordância e deveria trazer “podem-se direcionar ações preventivas”.",
+  "pegadinha": "Reescrever a frase inteira com fluência e acertar o final (“antes que ocorra a intensificação”), escondendo o desvio em “pode-se direcionar ações”.",
+  "conhecimento": "Em locuções verbais com “se” apassivador, o verbo auxiliar concorda com o sujeito paciente: “podem-se direcionar ações”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q10-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Voz passiva analítica com aposto intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a voz passiva concorda com “ações preventivas” e se os travessões apenas isolam o trecho intercalado.",
+  "enunciado": "Considerando o trecho: “Esses dados permitem direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais, antes que a transmissão da doença se intensifique nessas regiões.”, julgue o item. Mantêm-se a correção gramatical e a coerência do trecho original ao reescrevê-lo como “Esses dados permitem que ações preventivas — como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais — sejam direcionadas antes que a transmissão da doença se intensifique nessas regiões”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na reescritura, a locução verbal na voz passiva analítica (“sejam direcionadas”) concorda corretamente em gênero e número com o sujeito paciente “ações preventivas”. Os dois travessões apenas isolam a enumeração explicativa que está no meio da frase, sem cometer o erro de separar o sujeito do verbo com uma vírgula solta. O restante do período preserva integralmente a concordância e o sentido original.",
+  "pegadinha": "Achar que os travessões entre “ações preventivas” e “sejam direcionadas” quebrariam a ligação entre sujeito e verbo.",
+  "conhecimento": "Na voz passiva analítica, auxiliar e particípio concordam com o sujeito paciente, e termos intercalados podem ser isolados por travessões duplos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-010-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "“Meio” adverbial e predicativo de sujeito composto",
+  "dificuldade": 5,
+  "raciocinio": "Não confunda adjunto adnominal com predicativo: com verbo no plural e sujeito composto, o predicativo não fica no singular.",
+  "enunciado": "No período “Os agentes, meio cansados após o plantão, verificaram que a prova pericial e o depoimento foram considerados relevante para a decisão”, todas as concordâncias nominais respeitam a norma-padrão, pois “meio” tem valor adverbial e “relevante” pode concordar com o substantivo masculino singular mais próximo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O termo “meio cansados” está correto, porque “meio” equivale a “um pouco” e funciona como advérbio invariável. O erro está no predicativo “relevante”: como o sujeito composto (“a prova pericial e o depoimento”) vem antes do verbo no plural (“foram considerados”), o predicativo também precisa ir ao masculino plural (“relevantes”). A opção de concordar só com o mais próximo não vale para predicativo nessa posição.",
+  "pegadinha": "Aplicar ao predicativo posposto a regra do adjunto adnominal posposto, depois de acertar o uso de “meio cansados”.",
+  "conhecimento": "Predicativo posposto a sujeito composto com verbo no plural deve flexionar-se no plural, prevalecendo o masculino se houver gêneros diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-025-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Análise sintática e concordância com a partícula “se”",
+  "dificuldade": 5,
+  "raciocinio": "Compare o papel do termo seguinte ao verbo nas duas frases: sem preposição (sujeito paciente) × com preposição (objeto indireto).",
+  "enunciado": "Compare os períodos: (I) “Vendem-se armas de fogo apreendidas em leilão” e (II) “Precisa-se de agentes qualificados para a diligência”. Enquanto em (I) o termo “armas de fogo apreendidas” desempenha a função de sujeito paciente e obriga a flexão plural do verbo, em (II) o termo preposicionado é objeto indireto e impede a flexão do verbo no plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, o verbo “vender” não pede preposição e o “se” indica voz passiva (= armas de fogo apreendidas são vendidas), fazendo de “armas de fogo apreendidas” o sujeito paciente que leva o verbo ao plural. Na segunda, “precisar” exige a preposição “de”, o que torna “de agentes qualificados” objeto indireto e transforma o “se” em índice de indeterminação do sujeito. Nessa construção, o verbo fica obrigatoriamente na terceira pessoa do singular.",
+  "pegadinha": "Confundir o sujeito paciente da voz passiva sintética com objeto direto e duvidar da classificação técnica do termo.",
+  "conhecimento": "Na voz passiva sintética (VTD + “se”), o termo sem preposição é sujeito paciente; com VTI + “se”, o termo preposicionado é objeto indireto e o verbo não vai ao plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-045-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Concordância na expressão “o mais... possível”",
+  "dificuldade": 5,
+  "raciocinio": "Olhe para o artigo que vem antes de “mais”: artigo singular exige “possível”; artigo plural exige “possíveis”.",
+  "enunciado": "Na frase “Os agentes cumpriram os mandados o mais rápido possíveis, usando apenas recursos os mais econômicos possível”, a concordância do adjetivo “possível” atende à norma-padrão nos dois trechos, pois esse termo concorda ora com o sujeito “os agentes”, ora com o advérbio “mais”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nas expressões do tipo “o mais... possível” ou “os mais... possíveis”, a palavra “possível” deve concordar sempre em número com o artigo que acompanha “mais”. Como o primeiro trecho traz o artigo no singular (“o mais rápido”), o correto é “possível”, no singular. Já no segundo trecho, o artigo está no plural (“os mais econômicos”), o que exige “possíveis” no plural — o enunciado inverteu as duas concordâncias.",
+  "pegadinha": "Fazer “possíveis” concordar com “os agentes” ou “mandados” e deixar “possível” no singular depois de “os mais”.",
+  "conhecimento": "Em “o mais... possível” e “os mais... possíveis”, o termo “possível” concorda em número com o artigo que precede “mais”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-045-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "“Menos”, “bastante” e a locução “a sós”",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “menos” e “a sós” estão invariáveis e se “bastante” varia por acompanhar substantivo.",
+  "enunciado": "Na frase “Embora houvesse menos viaturas no pátio, os fiscais reuniram bastantes provas e conversaram a sós com a testemunha”, a concordância verbal e a concordância nominal estão inteiramente corretas, inclusive quanto ao emprego invariável de “menos” e da locução “a sós”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “houvesse” está corretamente no singular por indicar existência, e a palavra “menos” é sempre invariável, nunca aceitando forma feminina. Em “bastantes provas”, o termo acompanha um substantivo com o sentido de “muitas” e varia corretamente no plural. Por fim, a locução adverbial “a sós” mantém sempre essa forma fixa com “s”, tanto no singular quanto no plural.",
+  "pegadinha": "Achar que “a sós” só poderia ser usado com sujeito plural por ser variável, ou estranhar “bastantes provas” no plural.",
+  "conhecimento": "“Menos” e a locução “a sós” são invariáveis; “bastante” varia quando acompanha substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-01-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "“Fazer” impessoal e “existir” com sujeito posposto intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Retire mentalmente o termo intercalado entre vírgulas para enxergar o sujeito posposto de “existir”.",
+  "enunciado": "No período “Faz dois anos que o posto foi desativado, e ainda existe, segundo o relatório técnico, falhas graves no sistema de comunicação”, a concordância verbal está correta, pois tanto “fazer” indicando tempo decorrido quanto “existir” com sujeito posposto admitem a forma no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, “Faz dois anos” está certo porque “fazer” indicando tempo passado não tem sujeito e permanece na terceira pessoa do singular. Contudo, “existir” é verbo pessoal e precisa concordar com o seu sujeito, mesmo quando esse sujeito vem depois do verbo e afastado por um termo entre vírgulas. Como o sujeito é “falhas graves no sistema de comunicação”, a forma obrigatória é “existem”.",
+  "pegadinha": "Intercalar “segundo o relatório técnico” entre o verbo “existe” e o sujeito plural “falhas graves” para disfarçar o erro.",
+  "conhecimento": "Diferente de “haver” e “fazer” de tempo, o verbo “existir” é pessoal e concorda obrigatoriamente com o sujeito, ainda que posposto e distante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-01-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Porcentagem com parte inteira inferior a dois e especificador plural",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a porcentagem tem especificador no plural: com número menor que 2, o verbo pode seguir o numeral (singular) ou o especificador (plural).",
+  "enunciado": "Em “Apenas 1,5% dos motoristas abordados apresentou irregularidade grave”, o verbo está corretamente flexionado no singular por concordar com a parte inteira do percentual inferior a dois, sendo igualmente aceita pela norma-padrão a forma plural “apresentaram”, em concordância com o termo especificador “dos motoristas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com números decimais inferiores a dois (como 1,5%), a concordância com o numeral se faz no singular, seguindo a parte inteira “1”. Quando o percentual vem seguido de um especificador no plural (“dos motoristas”), a norma-padrão também admite que o verbo vá ao plural para combinar com esse termo. Por isso, tanto “apresentou” quanto “apresentaram” são corretos nessa frase.",
+  "pegadinha": "Achar que “1,5%”, por ser maior que 1, já exigiria obrigatoriamente o verbo no plural, invalidando “apresentou”.",
+  "conhecimento": "Em porcentagens com número menor que 2 seguido de especificador plural, o verbo pode concordar no singular com a parte inteira ou no plural com o especificador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-02-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito composto ligado por “com” e núcleos precedidos de “cada”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que “com” sem vírgulas admite plural, mas “cada” repetido antes dos núcleos exige obrigatoriamente o singular.",
+  "enunciado": "No período “O comandante com seus oficiais decidiram adiar a operação, mas cada agente, cada inspetor e cada supervisor receberam a nova escala de plantão”, ambas as flexões verbais no plural respeitam a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, o sujeito ligado por “com” sem vírgulas aproxima-se da ideia de “e”, o que permite o verbo no plural (“decidiram”). Já na segunda oração, os núcleos do sujeito composto vêm precedidos do pronome “cada” (“cada agente, cada inspetor e cada supervisor”), caso em que a norma-padrão impõe o verbo no singular. Assim, o correto seria “recebeu a nova escala de plantão”.",
+  "pegadinha": "Acertar a concordância plural menos intuitiva (“O comandante com seus oficiais decidiram”) e esconder o erro no sujeito composto com “cada”.",
+  "conhecimento": "Quando os núcleos do sujeito composto são precedidos de “cada” (ou resumidos por “tudo”, “nada”, “ninguém”), o verbo fica obrigatoriamente no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-02-2",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Sujeito composto formado por verbos no infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se os infinitivos estão nus (verbo no singular) ou determinados por artigo (verbo no plural).",
+  "enunciado": "Em “Correr e nadar faz bem ao preparo físico dos agentes”, o verbo no singular respeita a norma-padrão por se tratar de sujeito composto formado por infinitivos sem determinante; contudo, o verbo iria ao plural caso os infinitivos fossem precedidos de artigo, como em “O correr e o nadar fazem bem ao preparo físico”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o sujeito composto é formado por dois ou mais verbos no infinitivo sem artigo e sem ideias contrárias, a regra leva o verbo para o singular (“Correr e nadar faz bem”). Porém, se esses infinitivos forem determinados por artigo — passando a atuar como substantivos —, o verbo vai ao plural (“O correr e o nadar fazem bem”). As duas regras descritas no item estão corretas.",
+  "pegadinha": "Achar que dois infinitivos ligados por “e” exigiriam plural desde o início, ou pensar que o artigo não alteraria a concordância.",
+  "conhecimento": "Sujeito composto de infinitivos leva o verbo ao singular em regra, mas vai ao plural quando os infinitivos são determinados por artigo ou exprimem ideias opostas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-03-1",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Adjetivo anteposto como adjunto adnominal",
+  "dificuldade": 5,
+  "raciocinio": "Observe a posição do adjetivo: antes de dois substantivos comuns, o adjunto adnominal segue o mais próximo.",
+  "enunciado": "Na expressão “conhecidas gramáticas e dicionários de consulta obrigatória”, a concordância do adjetivo “conhecidas” com o substantivo feminino “gramáticas” configura desvio da norma-padrão, devendo o termo ser flexionado no masculino plural (“conhecidos”) para abranger também “dicionários”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o adjetivo vem antes de dois ou mais substantivos comuns de gêneros diferentes, exercendo função de adjunto adnominal, a regra manda concordar apenas com o substantivo mais próximo. Como o substantivo imediatamente seguinte é “gramáticas” (feminino plural), a forma correta é mesmo “conhecidas”. Flexionar no masculino plural antes de substantivos comuns contraria a regra dessa posição.",
+  "pegadinha": "Aplicar ao adjetivo anteposto a regra da prevalência do masculino plural, que só vale quando o adjetivo vem depois dos substantivos.",
+  "conhecimento": "Adjunto adnominal anteposto a substantivos comuns de gêneros diferentes concorda obrigatoriamente com o substantivo mais próximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-01-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Verbos com mais de um sentido: aspirar",
+  "dificuldade": 5,
+  "raciocinio": "Separar os dois sentidos de “aspirar”: inalar não pede preposição; desejar pede a preposição “a”.",
+  "enunciado": "Na frase “Durante o incêndio, o agente aspirou a fumaça tóxica, embora aspirasse à pronta chegada do reforço”, ambas as ocorrências do verbo “aspirar” estão corretas conforme a norma-padrão: a primeira dispensa preposição por indicar o ato de inalar, enquanto a segunda exige a preposição “a” — fundida ao artigo em “à” — por expressar o sentido de desejar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “aspirar” muda de comportamento conforme o sentido na frase. Quando significa respirar ou inalar, ele se liga direto ao complemento, sem preposição (“aspirou a fumaça”). Quando significa desejar ou almejar, exige a preposição “a”, que se junta ao artigo “a” de “pronta chegada” e forma a crase (“aspirasse à pronta chegada”).",
+  "pegadinha": "Ver o mesmo verbo sem crase e com crase na mesma frase e imaginar que uma das formas deve estar errada.",
+  "conhecimento": "“Aspirar” no sentido de inalar é transitivo direto; no sentido de desejar, é transitivo indireto e pede a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-01-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência do verbo preferir",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que “preferir” exige a preposição “a” e rejeita tanto “mais” quanto “do que”.",
+  "enunciado": "Na frase “A servidora prefere o turno noturno ao diurno”, a substituição de “ao diurno” por “do que o diurno” manteria a correção gramatical, desde que não se inserisse o advérbio “mais” antes do objeto direto, evitando-se apenas o pleonasmo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na norma-padrão, quem prefere sempre prefere uma coisa a outra, usando a preposição “a” (“prefere o turno noturno ao diurno”). A expressão “do que” nunca é aceita com esse verbo, mesmo quando não há a palavra “mais” na frase. Retirar “mais” evita a repetição de ideia, mas não torna “do que” correto.",
+  "pegadinha": "Acertar que “mais” gera pleonasmo com “preferir” e usar isso para disfarçar o erro de aceitar “do que”.",
+  "conhecimento": "O verbo “preferir” exige a preposição “a” e não admite palavras de intensidade (“mais”, “muito”) nem comparativos (“que”, “do que”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-02-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Pronome relativo com preposição e crase em “à qual”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que “a qual” já traz o artigo feminino “a”, que se funde à preposição exigida por “referir-se”.",
+  "enunciado": "Na reescrita da frase “A norma a que o relatório se refere foi revogada” por “A norma à qual o relatório se refere foi revogada”, ocorre erro de emprego do sinal indicativo de crase, pois o verbo “referir-se” exige apenas a preposição “a”, sem admitir o artigo definido feminino antes do pronome relativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem se refere, se refere a algo; por isso o verbo exige a preposição “a” antes do pronome relativo. Com o relativo “que”, aparece apenas a preposição (“a que”), mas o relativo feminino “a qual” já vem acompanhado do artigo “a”. Ao juntar a preposição “a” com o artigo de “a qual”, o acento grave em “à qual” é obrigatório e totalmente correto.",
+  "pegadinha": "Confundir a ausência de crase em “a que” com a regra de “à qual”, esquecendo que “a qual” contém artigo feminino.",
+  "conhecimento": "Quando o verbo pede a preposição “a” antes do relativo feminino “a qual” ou “as quais”, ocorre crase obrigatória (“à qual”, “às quais”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-02-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Emprego de “cujo” e preposição antes de relativo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir duas regras juntas: “cujo” repele artigo logo depois, e “obedecer” exige “a” antes de “que”.",
+  "enunciado": "Na frase “O laudo cujo resultado saiu ontem embasou as diretrizes a que os agentes devem obedecer”, estão corretas tanto a ausência de artigo após o pronome relativo “cujo” quanto a antecipação da preposição “a” antes do relativo “que”, exigida pela transitividade indireta do verbo “obedecer”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O pronome “cujo” já carrega a ideia de posse e nunca pode ser seguido de artigo (“cujo resultado”, e jamais “cujo o resultado”). Na segunda parte, quem obedece, obedece a algo, então a preposição “a” exigida pelo verbo “obedecer” precisa vir antes do pronome “que” (“as diretrizes a que devem obedecer”). As duas construções respeitam a norma-padrão.",
+  "pegadinha": "Estranhar “cujo resultado” sem artigo ou achar que “obedecer” aceita “que” sem preposição como na fala do dia a dia.",
+  "conhecimento": "“Cujo” nunca aceita artigo depois de si, e a preposição pedida pelo verbo da oração seguinte deve anteceder o pronome relativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-03-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Restrição ao pronome oblíquo “lhe” com “assistir” e “aspirar”",
+  "dificuldade": 5,
+  "raciocinio": "Checar se verbos transitivos indiretos regidos por “a” sempre aceitam “lhe” — “assistir” (ver) e “aspirar” (desejar) são exceções.",
+  "enunciado": "No período “O inspetor soube da solenidade, mas decidiu não lhe assistir; tampouco quis disputar o cargo, embora muitos servidores lhe aspirem”, o emprego do pronome oblíquo “lhe” em ambas as ocorrências atende à norma-padrão, uma vez que tanto “assistir” (no sentido de presenciar) quanto “aspirar” (no sentido de desejar) são transitivos indiretos regidos pela preposição “a”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora “assistir” (no sentido de presenciar) e “aspirar” (no sentido de desejar) realmente peçam a preposição “a”, eles são exceções e não aceitam o pronome “lhe” como complemento. Pela norma-padrão, quando queremos substituir o complemento desses verbos por um pronome, devemos usar “a ele” ou “a ela” (“assistir a ela”, “aspirar a ele”). Por isso, o uso de “lhe” nas duas ocorrências está incorreto.",
+  "pegadinha": "Apresentar uma justificativa verdadeira no final (ambos são transitivos indiretos com “a”) para esconder que esses verbos rejeitam “lhe”.",
+  "conhecimento": "Os verbos “assistir” (ver), “aspirar” (desejar) e “visar” (objetivar) rejeitam o pronome “lhe”, exigindo as formas “a ele(s)” ou “a ela(s)”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-03-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Pronomes oblíquos “a” e “lhe” como complementos verbais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a transitividade de cada verbo: “ouvir” pede complemento sem preposição (“a”); “entregar” pede pessoa com preposição (“lhe”).",
+  "enunciado": "Em “O supervisor convocou a testemunha, ouviu-a com atenção e entregou-lhe o termo de ocorrência”, os pronomes oblíquos “a” e “lhe” exercem, respectivamente, as funções de objeto direto e objeto indireto, não sendo gramaticalmente admissível a troca de um pelo outro sem violar a regência dos verbos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem ouve, ouve alguém, sem preposição; por isso, “a” em “ouviu-a” completa o verbo diretamente (objeto direto). Já quem entrega, entrega alguma coisa (“o termo de ocorrência”) a alguém (“à testemunha”), então “lhe” substitui esse complemento com preposição (objeto indireto). Trocar “a” por “lhe” ou vice-versa desrespeitaria o que cada verbo exige.",
+  "pegadinha": "Confundir a função de “a” e “lhe” por ambos retomarem a mesma pessoa (“a testemunha”) na mesma frase.",
+  "conhecimento": "Os pronomes “o/a(s)” exercem função de objeto direto, enquanto “lhe(s)” atua como objeto indireto regido pela preposição “a” ou “para”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-04-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Dupla regência de verbos bitransitivos como “cientificar”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se há um objeto direto e um indireto em cada versão: a preposição pode ficar na pessoa ou na oração.",
+  "enunciado": "No período “O agente cientificou os motoristas de que a pista estava bloqueada”, é gramaticalmente correto substituir a construção por “cientificou aos motoristas que a pista estava bloqueada”, deslocando-se a preposição do complemento oracional para o termo referente às pessoas, sem alteração de sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Verbos como “cientificar”, “informar” e “avisar” pedem dois complementos: um sem preposição e outro com preposição. Na frase original, “os motoristas” está sem preposição e a informação vem com “de” (“de que a pista estava bloqueada”). Na reescrita, a preposição passou para “aos motoristas” e a informação ficou sem preposição (“que a pista estava bloqueada”), mantendo a frase totalmente correta e com o mesmo sentido.",
+  "pegadinha": "Achar que retirar o “de” antes de “que” gera erro, sem notar que a preposição foi compensada em “aos motoristas”.",
+  "conhecimento": "Informar, avisar, notificar, prevenir e cientificar admitem duas construções corretas: alguém de algo ou algo a alguém.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-04-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Erro de dois objetos diretos com o verbo “informar”",
+  "dificuldade": 5,
+  "raciocinio": "Checar se existe preposição em pelo menos um dos dois complementos de “informar”.",
+  "enunciado": "Na frase “A chefia informou o servidor que o plantão fora cancelado”, a construção atende à norma-padrão, pois o verbo “informar” admite o uso simultâneo de dois objetos diretos quando o segundo complemento vem sob a forma de oração subordinada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “informar” exige sempre um complemento sem preposição e outro com preposição, mesmo quando a informação vem em forma de oração. Na frase apresentada, tanto “o servidor” quanto “que o plantão fora cancelado” estão sem preposição, o que viola a norma-padrão. O correto seria “informou o servidor de que o plantão fora cancelado” ou “informou ao servidor que o plantão fora cancelado”.",
+  "pegadinha": "Inventar uma exceção para oração subordinada com o fim de validar um erro muito frequente na linguagem falada.",
+  "conhecimento": "Verbos como “informar” e “avisar” nunca admitem dois objetos diretos nem dois objetos indiretos ao mesmo tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-05-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Preposições exigidas por “apto” e “alheio”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada adjetivo separadamente: “alheio a” está certo, mas “apto” exige “a” ou “para”, nunca “em”.",
+  "enunciado": "No período “O condutor mostrou-se apto em conduzir carga perigosa, mas agiu alheio à sinalização da via”, a regência nominal está integralmente de acordo com a norma-padrão, visto que os adjetivos “apto” e “alheio” regem, respectivamente, as preposições “em” e “a”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte da frase está correta, pois quem está alheio, está alheio a alguma coisa (“alheio à sinalização”). Porém, a primeira parte tem erro de regência: o adjetivo “apto” pede as preposições “a” ou “para”, e não “em”. O correto, pela norma-padrão, seria “apto a conduzir” ou “apto para conduzir”.",
+  "pegadinha": "Colocar a segunda regência (“alheio à”) perfeitamente correta para fazer o candidato aceitar “apto em” sem desconfiar.",
+  "conhecimento": "Na norma-padrão, o adjetivo “apto” rege “a” ou “para”, e “alheio” rege a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-05-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Preposições exigidas por “passível”, “compatível” e “aversão”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a regência dos três nomes: “passível de”, “compatível com” e “aversão a/por”.",
+  "enunciado": "Na frase “A conduta verificada na abordagem é passível de autuação e compatível com a hipótese de retenção prevista no regulamento”, os adjetivos “passível” e “compatível” estão corretamente empregados com as preposições exigidas pela norma-padrão, diferentemente do substantivo “aversão”, que exige preposição como “a” ou “por”, e não “com”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem pratica uma conduta sujeita a pena pratica conduta “passível de” autuação, e algo que combina com uma regra é “compatível com” ela. Já a palavra “aversão” indica repulsa e pede “a” ou “por” (“aversão ao trabalho”, “aversão por atrasos”), não aceitando a preposição “com”. Todas as informações da afirmação seguem a norma-padrão.",
+  "pegadinha": "Reunir três nomes distintos na mesma afirmação para induzir a dúvida sobre “aversão por” ou “compatível com”.",
+  "conhecimento": "Na regência nominal, usa-se “passível de”, “compatível com” e “aversão a” ou “por”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-06-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Hora exata com “uma” e proibição antes de palavra masculina",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a exceção de “uma”: como numeral de hora exata, integra locução feminina e exige crase.",
+  "enunciado": "Na frase “A equipe de fiscalização chegou ao posto à uma hora da tarde, após percorrer três quilômetros a pé”, o emprego do acento grave diante de “uma” e sua ausência diante de “pé” atendem rigorosamente à norma-padrão, pois a indicação de hora exata exige o sinal indicativo de crase mesmo antes do numeral “uma”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, não se usa crase antes da palavra “uma” quando ela é artigo indefinido. Contudo, na indicação de hora exata, “uma” funciona como numeral dentro de uma expressão feminina de tempo, tornando o acento grave obrigatório (“à uma hora da tarde”). Já antes de “pé”, que é palavra masculina, a crase é proibida (“a pé”).",
+  "pegadinha": "Aplicar a proibição de crase antes do artigo “uma” ao numeral que marca hora exata e achar que “à uma hora” está errado.",
+  "conhecimento": "Antes de “uma”, não há crase quando ela é artigo indefinido, mas o acento grave é obrigatório na indicação de hora exata (“à uma hora”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-06-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Múltiplas proibições: pronome pessoal e palavras repetidas",
+  "dificuldade": 5,
+  "raciocinio": "Testar todas as ocorrências da frase sem parar na primeira errada que chama atenção.",
+  "enunciado": "Na frase “A partir das nove horas, o motorista pagou a multa à vista e apresentou a documentação à ela, ficando frente à frente com o supervisor”, apenas a última ocorrência do acento grave viola a norma-padrão, por se tratar de locução formada por palavras repetidas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase contém dois erros de crase, e não apenas um. Além de “frente à frente” estar errado (pois não há crase entre palavras repetidas), o trecho “à ela” também viola a norma-padrão, porque pronomes pessoais como “ela” não aceitam artigo antes de si. Apenas “A partir” (sem crase antes de verbo) e “à vista” (locução feminina) estão corretos.",
+  "pegadinha": "Usar a palavra restritiva “apenas” e destacar um erro real no final (“frente à frente”) para mascarar o erro anterior (“à ela”).",
+  "conhecimento": "É proibida a crase antes de verbo, antes de pronome pessoal (“a ela”) e entre palavras repetidas (“frente a frente”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-07-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Especificação das palavras “distância” e “casa”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se “distância” e “casa” vêm especificadas na frase: sem especificação, não há artigo nem crase.",
+  "enunciado": "Na frase “A viatura permaneceu à distância de cem metros da barreira e, encerrada a operação, o agente retornou à casa”, ambas as ocorrências do sinal indicativo de crase são obrigatórias segundo a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “distância” só leva crase quando vem determinada; como na frase ela está especificada (“de cem metros”), o acento em “à distância de cem metros” é obrigatório. Já a palavra “casa”, quando usada no sentido do próprio lar e sem nenhuma especificação, não aceita artigo e proíbe a crase. O correto na segunda parte seria “retornou a casa”.",
+  "pegadinha": "Misturar um caso obrigatório de palavra especificada (“à distância de cem metros”) com um caso proibido de palavra não especificada (“à casa”).",
+  "conhecimento": "“Casa” (no sentido de lar) e “distância” só recebem crase quando vêm determinadas por um especificador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-07-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase facultativa após “até” e antes de possessivo feminino",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os dois casos são facultativos: depois da preposição “até” e antes de possessivo feminino acompanhado de substantivo.",
+  "enunciado": "Em “A escolta acompanhou a carga até à sede regional, onde o relatório foi entregue à sua chefe”, a supressão simultânea dos dois acentos indicativos de crase manteria a frase plenamente correta segundo a norma-padrão, sem provocar alteração de sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos dois pontos da frase, o acento grave é facultativo. Depois da preposição “até” diante de palavra feminina determinada, tanto “até à sede” quanto “até a sede” são corretos. Da mesma forma, antes de pronome possessivo feminino no singular que acompanha um substantivo expresso (“sua chefe”), o artigo é opcional, permitindo “à sua chefe” ou “a sua chefe” sem mudar o sentido.",
+  "pegadinha": "Pensar que, por haver um substantivo feminino determinado (“sede regional” e “chefe”), ao menos um dos acentos seria obrigatório.",
+  "conhecimento": "A crase é facultativa depois da preposição “até” e antes de pronome possessivo feminino singular que acompanha substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-11-08-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase no plural e proibição antes do pronome “todas”",
+  "dificuldade": 5,
+  "raciocinio": "Observar o “à” no singular diante de “todas”: pronome indefinido plural nunca aceita artigo “a” antes de si.",
+  "enunciado": "No período “O relatório fez alusão às falhas apontadas e a equipes da fronteira, mas não à todas as ocorrências registradas”, a substituição de “a equipes” por “às equipes” é gramaticalmente possível com alteração no grau de determinação, ao passo que o acento grave em “à todas” é obrigatório por força da regência do substantivo “alusão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação está correta: “a equipes” fala de forma genérica (só preposição), enquanto “às equipes” acrescenta o artigo plural e torna o termo mais determinado. O erro está no final, porque o pronome indefinido “todas” não aceita artigo antes de si, além de nunca existir “à” no singular antes de palavra no plural. O correto seria “mas não a todas as ocorrências”.",
+  "pegadinha": "Validar uma análise sofisticada na primeira metade para induzir o candidato a aceitar “à todas” pela regência de “alusão”.",
+  "conhecimento": "“A” no singular diante de palavra no plural nunca recebe crase, e o pronome “todas” não admite artigo antes de si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-020-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Paralelismo sintático, pronome relativo e demonstrativo",
+  "dificuldade": 5,
+  "raciocinio": "Checar o paralelismo em “de segunda à sexta”: sem artigo em “de”, não pode haver artigo em “a”.",
+  "enunciado": "Na frase “O posto atende de segunda à sexta, das 8h às 18h, e a norma à qual o ofício se refere foi aplicada àquele condutor”, todas as ocorrências do sinal indicativo de crase obedecem à norma-padrão, inclusive a primeira, por indicar intervalo temporal entre dias da semana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três últimas ocorrências estão corretas: “das 8h às 18h” mantém o artigo nos dois lados, “à qual” funde a preposição de “referir-se” com o “a” do relativo, e “àquele” une a preposição de “aplicar” ao “a” inicial do demonstrativo. Porém, “de segunda à sexta” quebra o paralelismo: se o primeiro termo vem sem artigo (“de”), o segundo também deve ficar sem artigo (“de segunda a sexta”), ou ambos levam artigo (“da segunda à sexta”).",
+  "pegadinha": "Reunir três crases corretas e mais complexas no fim da frase para esconder a quebra de paralelismo logo no início.",
+  "conhecimento": "Em expressões de intervalo, o paralelismo exige “de ... a” (sem artigo) ou “da ... à” / “das ... às” (com artigo nos dois termos).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-020-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Crase antes de pronomes de tratamento e suas exceções",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que pronomes de tratamento rejeitam artigo, exceto “senhora”, “senhorita” e “dona”.",
+  "enunciado": "Em “O ofício foi encaminhado a Vossa Senhoria, mas a convocação oficial foi dirigida à senhora coordenadora”, a ausência do acento grave antes de “Vossa Senhoria” e sua presença antes de “senhora” estão de acordo com a norma-padrão, porque a regra geral que veda a crase antes de pronomes de tratamento excepciona formas que admitem artigo definido feminino, como “senhora”, “senhorita” e “dona”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em geral, pronomes de tratamento como “Vossa Senhoria” e “Vossa Excelência” não admitem artigo antes de si, motivo pelo qual não levam crase (“a Vossa Senhoria”). Contudo, formas como “senhora”, “senhorita” e “dona” são exceções porque aceitam o artigo feminino “a”. Assim, em “dirigida à senhora coordenadora”, a preposição “a” se funde ao artigo e o acento grave está correto.",
+  "pegadinha": "Aplicar de forma absoluta a regra de que não existe crase antes de pronome de tratamento, esquecendo as exceções.",
+  "conhecimento": "Pronomes de tratamento rejeitam crase, exceto “senhora”, “senhorita” e “dona”, que admitem artigo definido feminino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-021-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Locuções femininas, verbo e artigo indefinido “uma” antes de “distância”",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o artigo indefinido “uma” em “a uma distância segura” impede o artigo definido “a” e proíbe a crase.",
+  "enunciado": "Na frase “À medida que a fila crescia, os fiscais passaram a liberar os veículos às pressas, mantendo a viatura a uma distância segura”, o emprego e a omissão do acento indicativo de crase estão inteiramente corretos: há crase nas duas locuções de núcleo feminino, mas não antes de verbo no infinitivo nem antes do artigo indefinido “uma”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“À medida que” e “às pressas” são expressões formadas com palavras femininas e exigem o acento indicativo de crase. Antes do verbo “liberar”, não há artigo feminino, ficando apenas a preposição (“passaram a liberar”). Em “a uma distância segura”, mesmo com a distância especificada, o artigo indefinido “uma” impede a presença do artigo definido “a”, não havendo crase.",
+  "pegadinha": "Lembrar que “distância” especificada pede crase e achar que falta acento em “a uma distância segura”, ignorando o artigo indefinido “uma”.",
+  "conhecimento": "Locuções de núcleo feminino levam crase (“à medida que”, “às pressas”), mas o artigo indefinido “uma” impede a crase mesmo antes de “distância”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-021-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Crase antes de numeral cardinal e de palavra masculina",
+  "dificuldade": 5,
+  "raciocinio": "Conferir todas as ocorrências: além de “à prazo”, há erro também em “à cento e vinte” (numeral sem artigo).",
+  "enunciado": "Na frase “O veículo, flagrado à cento e vinte quilômetros por hora, teve o pagamento da multa efetuado à vista, recusando-se o parcelamento à prazo”, a única inadequação quanto ao emprego da crase está em “à prazo”, já que “prazo” é substantivo masculino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Há dois erros de crase na frase, e não apenas um. Realmente “à prazo” está incorreto porque “prazo” é palavra masculina (“a prazo”), ao contrário de “à vista”, que está correto. Contudo, “à cento e vinte quilômetros por hora” também é erro, pois não há artigo feminino antes do numeral cardinal fora da indicação de hora exata; o correto é “a cento e vinte quilômetros por hora”.",
+  "pegadinha": "Destacar um erro evidente no fim (“à prazo”) com a palavra “única” para fazer passar despercebido o erro antes do numeral.",
+  "conhecimento": "Não há crase antes de substantivo masculino (“a prazo”) nem antes de numeral cardinal que não indique hora exata (“a cento e vinte”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-022-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Crase com a palavra “terra” em oposição a bordo",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir “terra” sem especificador (oposta a bordo = sem crase) de “terra” especificada (“terra natal” = com crase).",
+  "enunciado": "Na frase “Após dez dias embarcados, os tripulantes desceram à terra ao amanhecer e seguiram rumo à terra natal de seus pais”, ambas as ocorrências do sinal indicativo de crase estão corretas, pois o substantivo “terra” é feminino e, no contexto, exige o artigo definido após os termos regentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “terra”, quando significa chão firme em oposição a estar a bordo de um navio ou aeronave e aparece sem especificação, não admite artigo nem crase; o correto é “desceram a terra”. Na segunda parte, porém, “terra” vem especificada (“terra natal de seus pais”), o que exige o artigo e torna correta a crase em “à terra natal”. Portanto, apenas a segunda ocorrência está certa.",
+  "pegadinha": "Juntar dois empregos da mesma palavra “terra” na frase para levar o candidato a aplicar a mesma regra aos dois casos.",
+  "conhecimento": "“Terra”, em oposição a bordo e sem determinação, não leva crase (“descer a terra”); quando especificada, leva (“à terra natal”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-022-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Especificação de topônimos e da palavra “casa”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o efeito do especificador: tanto topônimos sem artigo quanto “casa” (lar) passam a exigir artigo quando determinados.",
+  "enunciado": "Na norma-padrão, um nome próprio feminino de localidade que normalmente rejeita o artigo definido — dispensando o acento grave após verbos de movimento regidos pela preposição “a” — passa a exigir o sinal indicativo de crase quando vier especificado por um adjunto adnominal, comportamento análogo ao do substantivo “casa” tomado no sentido de lar próprio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nomes femininos de lugares que não aceitam artigo ficam sem crase quando usados sozinhos. No entanto, se vierem acompanhados de uma característica que os especifique (por exemplo, “dos anos 1960” ou “dos tempos coloniais”), passam a aceitar o artigo e a exigir a crase. O mesmo acontece com a palavra “casa” no sentido de lar: sozinha não leva crase (“voltou a casa”), mas especificada leva (“voltou à casa dos pais”).",
+  "pegadinha": "Achar que um nome de lugar que rejeita artigo nunca poderá receber crase em nenhuma circunstância.",
+  "conhecimento": "Nomes de lugar que rejeitam artigo e o substantivo “casa” (lar) passam a exigir crase quando vêm determinados por um especificador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-023-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Possessivo adjetivo versus possessivo substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir “sua” acompanhando substantivo (crase facultativa) de “sua” substituindo substantivo oculto (crase obrigatória).",
+  "enunciado": "Nos períodos “A proposta da equipe técnica é semelhante à sua” e “O relatório foi entregue à sua coordenadora”, o sinal indicativo de crase é igualmente facultativo, podendo ser suprimido em ambas as ocorrências sem prejuízo à correção gramatical, por preceder o pronome possessivo feminino singular “sua”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A crase só é facultativa antes de pronome possessivo feminino singular quando ele acompanha um substantivo escrito na frase, como em “à sua coordenadora” (pode ser “a sua coordenadora”). Em “semelhante à sua”, o pronome substitui a palavra oculta “proposta” (“semelhante à sua proposta”). Nesse caso de substituição, o artigo é obrigatório e a crase não pode ser retirada.",
+  "pegadinha": "Colocar o mesmo pronome “sua” nas duas frases para fazer o candidato esquecer a diferença entre acompanhar e substituir o substantivo.",
+  "conhecimento": "Antes de possessivo feminino singular acompanhando substantivo, a crase é facultativa; quando o possessivo substitui o substantivo, a crase é obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-035-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência de “proceder” (realizar) e “implicar” (acarretar)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os sentidos: “proceder” (= realizar) pede “a”; “implicar” (= acarretar) é transitivo direto, sem “em”.",
+  "enunciado": "Em “O perito procedeu ao exame pericial, ciente de que qualquer atraso implicaria sanções disciplinares”, tanto o emprego da preposição “a” após “proceder” (no sentido de realizar) quanto a ausência da preposição “em” após “implicar” (no sentido de acarretar) seguem rigorosamente a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando “proceder” significa realizar ou dar início a algo, ele exige a preposição “a” (“procedeu ao exame”). Já o verbo “implicar”, no sentido de causar ou acarretar consequência, liga-se diretamente ao complemento, sem a preposição “em” (“implicaria sanções”). Embora na fala seja comum dizer “implicar em”, a norma-padrão rejeita essa preposição.",
+  "pegadinha": "Estranhar a falta da preposição “em” depois de “implicaria”, por ser muito usada na linguagem cotidiana.",
+  "conhecimento": "“Proceder” (realizar) é transitivo indireto com preposição “a”; “implicar” (acarretar) é transitivo direto e dispensa “em”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-035-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência pronominal e não pronominal de “esquecer”",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o par rígido: sem pronome, sem preposição (“esqueceu o número”); com pronome, com “de” (“esqueceu-se do número”).",
+  "enunciado": "Na frase “O agente esqueceu-se o número da placa durante o registro da ocorrência”, a correção gramatical seria restabelecida com a inserção da preposição “de” antes de “o número”, sendo igualmente correta a forma “esqueceu do número” caso se opte por suprimir o pronome “se”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira sugestão corrige a frase, pois com o pronome “se” o verbo exige a preposição “de” (“esqueceu-se do número”). Contudo, a segunda parte está errada: sem o pronome, “esquecer” liga-se diretamente ao complemento, sem preposição (“esqueceu o número”). A construção “esqueceu do número”, apesar de comum na fala, contraria a norma-padrão.",
+  "pegadinha": "Começar com uma correção verdadeira (“esqueceu-se do número”) e emendar uma forma coloquial incorreta (“esqueceu do número”) no final.",
+  "conhecimento": "“Esquecer” e “lembrar” não levam preposição sem pronome (“esquecer algo”), mas exigem “de” quando pronominais (“esquecer-se de algo”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-036-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Preposição exigida pelo verbo antes de “quem” e de “cujo”",
+  "dificuldade": 5,
+  "raciocinio": "Testar o verbo de cada oração: “confia no supervisor” pede “em”; “obedecem às determinações” pede “a” antes de “cujas”.",
+  "enunciado": "No período “Trata-se do supervisor em quem a equipe confia e a cujas determinações todos os servidores obedecem”, o emprego das preposições “em” e “a” imediatamente antes dos pronomes relativos “quem” e “cujas” atende à norma-padrão, pois essas preposições são regidas, respectivamente, pelos verbos “confiar” e “obedecer”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para conferir a preposição antes do pronome relativo, basta reconstruir a frase na ordem comum: a equipe confia “no” supervisor (preposição “em” → “em quem confia”) e os servidores obedecem “às” determinações dele (preposição “a” → “a cujas determinações obedecem”). Mesmo antes de “cujo”, a preposição exigida pelo verbo da oração seguinte deve ser mantida. A construção segue integralmente a norma-padrão.",
+  "pegadinha": "Desconfiar de “a cujas determinações” por soar muito formal e pensar que “cujo” não aceita preposição antes de si.",
+  "conhecimento": "A preposição exigida pelo verbo ou nome da oração subordinada antecede qualquer pronome relativo, inclusive “quem” e “cujo”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-036-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Uso de “onde” com “residir” e regência de “falar de”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os dois relativos trocados: “onde” funciona com lugar fixo (“residir”), mas “falar” sobre assunto exige “de que”, não “a que”.",
+  "enunciado": "A reescrita do período “O município em que o agente reside publicou o documento de que lhe falei” por “O município onde o agente reside publicou o documento a que lhe falei” preserva a correção gramatical e o sentido original do texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira troca está correta, pois “residir” indica lugar fixo e aceita o pronome “onde” no lugar de “em que” (“o município onde reside”). O erro está na segunda parte: no sentido de comentar ou tratar de um assunto, quem fala, fala “de” alguma coisa (“o documento de que lhe falei”). A substituição por “a que” viola a regência do verbo “falar”, já que o destinatário da fala está indicado por “lhe”.",
+  "pegadinha": "Fazer uma troca correta com “onde” no início para levar o candidato a não perceber a troca indevida de “de que” por “a que”.",
+  "conhecimento": "“Onde” substitui “em que” para lugar fixo; “falar” sobre assunto pede a preposição “de” (ou “sobre”), e não “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-037-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência de “residente” e “contrário”",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que “residente” (assim como “situado”) exige a preposição “em”, nunca “a”.",
+  "enunciado": "Na frase “Os moradores residentes à avenida central receberam notificação contrária ao parecer técnico anterior”, o emprego das preposições em “residentes à” e “contrária ao” segue a norma-padrão, estando o primeiro caso justificado pela tradição da redação formal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “contrária ao parecer” está correta, pois o adjetivo “contrário” pede a preposição “a”. No entanto, “residente” exige a preposição “em” (quem reside, reside em algum lugar), e não “a”. Apesar de “residente à” aparecer com frequência em documentos antigos ou informais, a norma-padrão exige “residentes na avenida central”.",
+  "pegadinha": "Usar a justificativa sedutora da “tradição da redação formal” para validar um erro clássico de regência nominal.",
+  "conhecimento": "Os adjetivos “residente”, “situado” e “sito” regem a preposição “em” (“residente na rua”, “situado na avenida”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-037-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência de “situado”, “sito”, “passível” e “alusão”",
+  "dificuldade": 5,
+  "raciocinio": "Checar cada nome regente: “situado em” / “sito em”, “passível de” e “alusão a”.",
+  "enunciado": "Em “O posto situado na divisa registrou a infração passível de multa e fez alusão à falha na sinalização”, todos os nomes regentes estão acompanhados das preposições exigidas pela norma-padrão, mantendo-se a correção gramatical caso o termo “situado” seja substituído por “sito”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Todas as combinações da frase seguem a norma-padrão: “situado” pede a preposição “em” (“na divisa”), “passível” pede “de” (“de multa”) e “alusão” pede “a” (“à falha”, com crase por causa do artigo feminino). Além disso, “sito” é sinônimo de “situado” e também exige a preposição “em” (“sito na divisa”), mantendo a frase correta.",
+  "pegadinha": "Desconfiar da substituição por “sito”, acreditando que esse adjetivo formal exigiria a preposição “a” (“sito à”).",
+  "conhecimento": "Na norma-padrão, usa-se “situado em”, “sito em”, “passível de” e “alusão a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q04-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência de “acarretar” e “implicar”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se “implicar” (= causar) exige “em”: assim como “acarretar”, ele é transitivo direto e rejeita “em”.",
+  "enunciado": "Considerando o trecho: “Florestas em chamas, perigo à vida, danos econômicos. Os incêndios florestais são verdadeiras catástrofes ambientais. De fácil ocorrência, quando a área está muito seca, qualquer lixo jogado pelo homem pode acarretar em um grande desastre.”, julgue o item. A substituição da expressão “acarretar em um grande desastre” por “implicar em um grande desastre” corrige o desvio de regência verbal do trecho original e preserva o sentido do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho original, há erro porque o verbo “acarretar” (no sentido de causar) não pede a preposição “em” (“acarretar um grande desastre”). Contudo, trocar “acarretar em” por “implicar em” não corrige o problema, pois “implicar” com sentido de ter como consequência também é transitivo direto e rejeita a preposição “em”. O correto seria “implicar um grande desastre”.",
+  "pegadinha": "Trocar o verbo errado por um sinônimo muito usado na fala com exatamente o mesmo vício de regência (“implicar em”).",
+  "conhecimento": "Tanto “acarretar” quanto “implicar” (no sentido de causar ou produzir consequência) são transitivos diretos e não admitem a preposição “em”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q04-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Correção de “acarretar em” por “resultar em” ou “provocar”",
+  "dificuldade": 5,
+  "raciocinio": "Checar os dois sinônimos propostos: “resultar” exige “em” e “provocar” é transitivo direto (sem preposição).",
+  "enunciado": "Considerando o trecho: “De fácil ocorrência, quando a área está muito seca, qualquer lixo jogado pelo homem pode acarretar em um grande desastre.”, julgue o item. Embora a forma “acarretar em” contrarie a norma-padrão por se tratar de verbo transitivo direto, a substituição de “acarretar em um grande desastre” por “resultar em um grande desastre” ou por “provocar um grande desastre” restabeleceria a correção gramatical, preservando o sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “acarretar” realmente dispensa preposição, de modo que “acarretar em” desrespeita a norma-padrão. Ao trocar a expressão por “resultar em um grande desastre”, a frase fica correta porque “resultar” (no sentido de ter como efeito) exige a preposição “em”. A outra opção, “provocar um grande desastre”, também corrige o trecho, pois “provocar” se liga diretamente ao complemento sem preposição.",
+  "pegadinha": "Desconfiar de “resultar em” por associar a proibição da preposição “em” em “acarretar” e “implicar” a todos os verbos de consequência.",
+  "conhecimento": "“Acarretar” e “provocar” são transitivos diretos (sem preposição), enquanto “resultar” (no sentido de ter como consequência) exige a preposição “em”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-pcpr26-q07-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Mecanismo geral da crase e casos proibidos (verbo e “você”)",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o motivo da crase (preposição de adjetivo + artigo feminino) com as proibições antes de verbo e de “você”.",
+  "enunciado": "Considerando o trecho: “Por ocasião da campanha nacional dedicada à conscientização para a redução de sinistros de trânsito, o órgão viário convida você a assumir o compromisso pela vida.”, julgue o item. O acento indicativo de crase em “dedicada à conscientização” justifica-se pelo mesmo mecanismo gramatical que exige o sinal em “favorável à adoção de medidas preventivas”, mas não autoriza seu emprego antes de “assumir” nem em eventual construção como “encaminhadas a você”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “dedicada à conscientização”, o adjetivo “dedicada” pede a preposição “a” e o substantivo feminino “conscientização” aceita o artigo “a”, formando a crase. O mesmo acontece em “favorável à adoção” (“favorável a” + “a adoção”). Já antes do verbo “assumir” e antes do pronome de tratamento “você”, não existe artigo feminino, de modo que o uso da crase é proibido.",
+  "pegadinha": "Testar quatro pontos diferentes no mesmo período para ver se o candidato hesita diante da comparação entre dois adjetivos e duas proibições.",
+  "conhecimento": "Há crase na fusão da preposição “a” com o artigo feminino “a(s)”, mas é proibido o acento antes de verbos e do pronome “você”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q10-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência culta de “entrega em domicílio”",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir verbos de movimento (“levar a domicílio”) de verbos estáticos/de entrega (“entregar em domicílio”).",
+  "enunciado": "Considerando o trecho: “No labirinto urbano persegue a morte com o trim-trim da campainha: entrega sem derreter sorvete a domicílio.”, julgue o item. De acordo com a norma-padrão, o emprego da preposição em “entrega [...] a domicílio” é plenamente adequado, visto que o verbo “entregar” indica deslocamento físico e exige a mesma preposição usada em “chegar ao destino”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pela norma culta tradicional, a preposição “a” em “a domicílio” só se usa com verbos que indicam movimento ou direção, como “ir” ou “levar” (“levar a domicílio”). Com o verbo “entregar” (e o substantivo “entrega”), a norma-padrão exige a preposição “em”, porque a entrega se realiza no local (“entrega em domicílio”). Portanto, o trecho apresenta um desvio em relação à norma culta.",
+  "pegadinha": "Aceitar a expressão “entrega a domicílio” por ser consagrada no comércio e no uso cotidiano, reforçada por uma analogia falsa com “chegar a”.",
+  "conhecimento": "Na norma culta, usa-se “entregar em domicílio” (preposição “em”) e reserva-se “a domicílio” para verbos de movimento como “levar” ou “ir”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q10-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência de “chegar a”, “falar de” e “opor a”",
+  "dificuldade": 5,
+  "raciocinio": "Checar os três verbos e a ressalva sobre registro: na norma culta, “chegar” exige “a” e não admite “em”.",
+  "enunciado": "Na frase “O agente chegou ao posto de fiscalização, falou das irregularidades constatadas e opôs os registros eletrônicos à versão apresentada pelo condutor”, todas as regências verbais atendem à norma-padrão, sendo admissível substituir “ao posto” por “no posto” apenas em registros informais, e não na norma culta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na norma culta, quem chega, chega “a” algum lugar (“chegou ao posto”), quem fala sobre um assunto fala “de” algo (“falou das irregularidades”) e quem opõe, opõe uma coisa “a” outra (“opôs os registros à versão”). O uso de “chegou no posto” é muito frequente na fala cotidiana, mas é considerado inadequado na norma culta. Assim, a afirmação está inteiramente correta.",
+  "pegadinha": "Desconfiar da parte final que menciona “registros informais” e pensar que “chegar no” seria erro absoluto até na fala coloquial ou que seria aceito na norma culta.",
+  "conhecimento": "Na norma culta, “chegar” rege a preposição “a”, “falar” (tratar) rege “de” e “opor” exige objeto direto e indireto com “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q12-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Crase obrigatória em locução adverbial feminina (“à luz”)",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer “à luz” como expressão adverbial de núcleo feminino, cujo acento grave é obrigatório.",
+  "enunciado": "Considerando o trecho: “Os conversadores, à luz rebrilhante do gás e da eletricidade, iam apontando os prédios.”, julgue o item. O sinal indicativo de crase em “à luz” é obrigatório por integrar expressão adverbial de núcleo feminino formada pela fusão da preposição “a” com o artigo definido feminino, não podendo ser eliminado sem violar a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão “à luz rebrilhante do gás e da eletricidade” indica a circunstância em que a cena ocorre, funcionando como expressão adverbial com palavra central feminina (“luz”). Pela norma-padrão, esse tipo de locução feminina exige a fusão da preposição “a” com o artigo definido “a”, tornando o acento grave obrigatório. Retirar o sinal causaria erro gramatical.",
+  "pegadinha": "Achar que o adjetivo “rebrilhante” após “luz” mudaria a regra ou tornaria o acento facultativo.",
+  "conhecimento": "Locuções adverbiais e prepositivas com núcleo feminino (“à luz de”, “à noite”, “à vista”) exigem acento indicativo de crase obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q12-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Aspecto verbal (“iam apontando”) e acentuação de monossílabo tônico",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os dois pontos: “iam apontando” é passado contínuo (não presente), e “gás” é monossílabo tônico (não oxítona).",
+  "enunciado": "Considerando o trecho: “Os conversadores, à luz rebrilhante do gás e da eletricidade, iam apontando os prédios.”, julgue o item. A substituição da locução verbal “iam apontando” por “apontam” preserva o sentido e o valor temporal do período, e o vocábulo “gás” recebe acento agudo pela regra das palavras oxítonas terminadas em “a” seguido de “s”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação traz dois erros clássicos. Primeiro, “iam apontando” indica uma ação em andamento no passado, enquanto “apontam” joga a ação para o presente e perde a ideia de continuidade. Segundo, “gás” tem apenas uma sílaba e é acentuada pela regra dos monossílabos tônicos terminados em “a” seguido de “s”, e não pela regra das oxítonas, que vale apenas para palavras com duas ou mais sílabas.",
+  "pegadinha": "Confundir a regra de acentuação dos monossílabos tônicos com a das oxítonas, que compartilham as mesmas terminações (“a”, “e”, “o”).",
+  "conhecimento": "“Iam apontando” expressa ação progressiva no pretérito, e palavras de uma única sílaba tônica como “gás” não se classificam como oxítonas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q08-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Proibição de “à” singular antes de palavra no plural",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a combinação “à alterações”: sem artigo plural, o “a” fica sem crase; com artigo plural, vira “às”.",
+  "enunciado": "Considerando o trecho: “As frequentes secas e enchentes podem levar ao surgimento de novas enfermidades, representando um desafio para o sistema público de saúde em virtude das alterações realizadas nas paisagens.”, julgue o item. A substituição da expressão “em virtude das alterações” por “devido à alterações” mantém a correção gramatical, desde que se preserve a noção genérica das mudanças ambientais sem o uso do artigo definido no plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Usar “à” no singular antes de uma palavra no plural (“alterações”) é sempre erro de crase. Se a intenção for falar de alterações de modo genérico, sem artigo, deve-se empregar apenas a preposição sem acento (“devido a alterações”). Caso se queira manter o artigo definido no plural, o correto é “devido às alterações”.",
+  "pegadinha": "Usar o argumento verdadeiro da “noção genérica sem artigo” para tentar justificar justamente o acento que exige a presença do artigo.",
+  "conhecimento": "Antes de substantivo feminino no plural, usa-se “a” (só preposição, sem acento) ou “às” (preposição + artigo plural), nunca “à”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q08-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Crase com “dar margem a”, “referir-se a” e ausência diante de objeto direto e masculino",
+  "dificuldade": 5,
+  "raciocinio": "Testar cada “a/à/às” da frase: dois pedem preposição + artigo feminino; um é só artigo (OD); o último antecede masculino plural.",
+  "enunciado": "Na frase “O aquecimento global pode dar margem à expansão de vetores, especialmente no que se refere às áreas vulneráveis, expondo a população a graves riscos”, o emprego e a omissão do acento indicativo de crase atendem integralmente à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Todas as ocorrências da frase estão corretas. Em “dar margem à expansão” e “no que se refere às áreas”, há a preposição “a” pedida pela regência somada ao artigo feminino (“a expansão”, “as áreas”), exigindo a crase. Em “expondo a população”, há apenas artigo antes do objeto direto; e em “a graves riscos”, há apenas preposição antes de palavras masculinas no plural, casos em que não existe crase.",
+  "pegadinha": "Colocar quatro ocorrências seguidas com “a” (duas com crase e duas sem) para testar se o candidato confunde objeto direto feminino com crase.",
+  "conhecimento": "A crase só ocorre quando coexistem a preposição “a” exigida pelo termo regente e o artigo definido feminino “a(s)”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q09-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Pronome relativo sem preposição obrigatória (relativo cortador)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a regência de “submetidas”: quem é submetido é submetido “a” algo, logo a preposição tem de vir antes do relativo.",
+  "enunciado": "Considerando o trecho: “O cenário ambiental pode representar novamente um desafio para o sistema de saúde em virtude das alterações que estão sendo realizadas nas paisagens.”, julgue o item. A reescrita do segmento “que estão sendo realizadas nas paisagens” por “que as paisagens estão sendo submetidas” preserva a correção gramatical, pois o pronome relativo “que” dispensa preposição quando retoma substantivo feminino plural já antecedido de preposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem é submetido é sempre submetido “a” alguma coisa. Por isso, na norma-padrão, a preposição “a” exigida por “submetidas” precisa aparecer antes do pronome relativo: “alterações a que (ou às quais) as paisagens estão sendo submetidas”. O fato de o substantivo “alterações” já vir depois de “das” não elimina a preposição exigida pelo verbo da oração seguinte.",
+  "pegadinha": "Inventar uma regra falsa de economia de preposição para validar o erro coloquial de omitir a preposição antes de “que”.",
+  "conhecimento": "A preposição exigida pelo verbo ou adjetivo da oração adjetiva deve obrigatoriamente anteceder o pronome relativo (“alterações a que estão submetidas”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q09-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Reescrita com “às quais” (“sujeitas a”) e “pelas quais” (“passar por”)",
+  "dificuldade": 5,
+  "raciocinio": "Testar a regência de cada reescrita: “sujeitas a + as alterações = às quais”; “passando por + as alterações = pelas quais”.",
+  "enunciado": "Considerando o trecho: “O cenário ambiental pode representar novamente um desafio para o sistema de saúde em virtude das alterações que estão sendo realizadas nas paisagens.”, julgue o item. A correção gramatical seria mantida caso o segmento “que estão sendo realizadas nas paisagens” fosse reescrito tanto como “às quais as paisagens estão sujeitas” quanto como “pelas quais as paisagens estão passando”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas reescritas respeitam rigorosamente a regência da norma-padrão. No primeiro caso, o adjetivo “sujeitas” pede a preposição “a”, que se junta a “as quais” e forma “às quais” (“as paisagens estão sujeitas às alterações”). No segundo caso, o verbo “passar” (no sentido de sofrer ou atravessar) pede a preposição “por”, que se contrai com “as quais” e forma “pelas quais” (“estão passando pelas alterações”).",
+  "pegadinha": "Exigir a validação simultânea de duas reescritas com preposições diferentes (“a” e “por”) ligadas ao relativo plural “as quais”.",
+  "conhecimento": "A preposição antes de “as quais” varia conforme o termo regente da oração adjetiva: “sujeitas a” gera “às quais”, e “passar por” gera “pelas quais”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-024-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Locução adverbial feminina (“à paisana”) e casos proibidos",
+  "dificuldade": 5,
+  "raciocinio": "Checar os quatro casos da frase: locução feminina (“à paisana”) exige crase; repetidas, verbo e numeral indeterminado proíbem.",
+  "enunciado": "Na frase “O agente trabalhou à paisana durante a operação, ficou cara a cara com o suspeito e recusou-se a entregar o documento a duas testemunhas”, o emprego e a omissão do acento indicativo de crase obedecem integralmente à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão “à paisana” é uma locução adverbial feminina (no sentido de vestir trajes civis) e exige o acento indicativo de crase. Nas demais ocorrências, a crase é proibida: “cara a cara” é formada por palavras repetidas, “a entregar” antecede um verbo no infinitivo e “a duas testemunhas” traz “a” no singular antes de um numeral plural sem artigo definido. Toda a frase está correta.",
+  "pegadinha": "Testar quatro situações distintas na mesma frase, incluindo a locução “à paisana”, que muitos confundem por não lembrar sua origem feminina.",
+  "conhecimento": "Usa-se crase em locuções adverbiais femininas (“à paisana”), mas nunca entre palavras repetidas, antes de verbo ou de numeral plural indeterminado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-024-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Proibição de crase antes de masculino de instrumento (“a lápis”) e pronome pessoal",
+  "dificuldade": 5,
+  "raciocinio": "Separar as duas partes: “à ela” está errado (certo!), mas “à lápis” também está errado porque “lápis” é masculino.",
+  "enunciado": "Na frase “O termo de declaração foi redigido à lápis pelo servidor e entregue à ela logo após a oitiva”, a primeira ocorrência do acento grave é legítima por indicar o instrumento da escrita, enquanto a segunda viola a norma-padrão por anteceder pronome pessoal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora a segunda parte esteja certa ao apontar erro em “à ela” (pois pronomes pessoais não admitem artigo), a primeira parte está errada. A palavra “lápis” é substantivo masculino e, portanto, proíbe o acento grave (“redigido a lápis”). A crase em locuções de instrumento só aparece diante de palavras femininas, como em “escrito à mão” ou “datilografado à máquina”.",
+  "pegadinha": "Misturar a regra real de crase em locução de instrumento feminino (“à mão”) com o substantivo masculino “lápis”, apoiada numa segunda metade correta.",
+  "conhecimento": "Não há crase antes de palavra masculina como “lápis” (“a lápis”), salvo quando está subentendida a expressão feminina “à moda de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-04-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Regência de “chegar a”, “aspirar a” e “obedecer a”",
+  "dificuldade": 5,
+  "raciocinio": "Checar cada verbo da frase: “aspirava ao” e “obedecia às” estão certos, mas “chegar” exige “a” (“ao posto”), nunca “em”.",
+  "enunciado": "No período “O servidor chegou no posto antes do horário previsto, pois aspirava ao cargo de chefia e obedecia às normas internas”, todas as regências verbais atendem à norma-padrão, estando o primeiro verbo corretamente regido pela preposição “em” por indicar permanência no destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As regências de “aspirar” no sentido de desejar (“aspirava ao cargo”) e de “obedecer” (“obedecia às normas”) estão corretas. Contudo, o verbo “chegar” indica movimento em direção a um ponto e exige, pela norma-padrão, a preposição “a”, e não “em”. A construção correta é “chegou ao posto”, e a justificativa de “permanência” não se aplica a esse verbo.",
+  "pegadinha": "Colocar duas regências cultas impecáveis no fim e inventar uma justificativa semântica para a forma popular “chegou no”.",
+  "conhecimento": "Na norma-padrão, verbos de movimento como “ir” e “chegar” exigem a preposição “a” (“chegar ao posto”), e não “em”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-07-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Crase no demonstrativo “àquela” versus proibições antes de numeral e verbo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três “a” da frase: só “àquela” funde preposição + “a” inicial do demonstrativo; os outros antecedem numeral e verbo.",
+  "enunciado": "Na frase “O agente se referiu àquela ocorrência registrada graças a dois servidores que começaram a perseguir o veículo”, apenas o pronome demonstrativo exige o acento indicativo de crase, pois resulta da fusão da preposição regida por “referir-se” com o “a” inicial de “aquela”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem se refere, se refere “a” algo; essa preposição “a” se junta ao “a” inicial do pronome demonstrativo “aquela”, formando “àquela” com acento grave obrigatório. Nas outras duas ocorrências, a crase é proibida: “dois servidores” é expressão masculina no plural sem artigo (“graças a dois servidores”), e “perseguir” é verbo no infinitivo (“começaram a perseguir”).",
+  "pegadinha": "Usar o termo restritivo “apenas” para dar aparência de erro a uma afirmação totalmente verdadeira.",
+  "conhecimento": "Há crase em “àquele(s)”, “àquela(s)” e “àquilo” quando o termo anterior exige a preposição “a”, independentemente do gênero do substantivo seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-08-1",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Alteração sintática e semântica pela retirada da crase (“à sombra” × “a sombra”)",
+  "dificuldade": 5,
+  "raciocinio": "Analisar a função do verbo “ficar” nos dois casos: com crase indica lugar (verbo intransitivo); sem crase indica estado/transformação (verbo de ligação).",
+  "enunciado": "Nos períodos “O viajante ficou à sombra da árvore” e “O viajante ficou a sombra da árvore”, a retirada do acento indicativo de crase altera radicalmente a estrutura sintática e o sentido da oração, pois o termo deixa de funcionar como expressão adverbial de lugar e passa a atuar como predicativo do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com o acento grave (“ficou à sombra da árvore”), o verbo “ficar” indica permanência em um lugar, significando que o viajante permaneceu debaixo da sombra (expressão adverbial de lugar). Sem o acento (“ficou a sombra da árvore”), não há preposição, apenas o artigo feminino, e “ficar” passa a indicar transformação: o sentido muda para a ideia de que o viajante se tornou a própria sombra da árvore (predicativo do sujeito).",
+  "pegadinha": "Achar que tirar a crase causaria apenas um erro de pontuação ou ortografia, sem perceber que a frase continua gramaticalmente possível com outra sintaxe e outro sentido.",
+  "conhecimento": "A presença ou ausência do acento grave pode alterar a função sintática dos termos e transformar completamente o sentido da oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a10-08-2",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "“A” singular antes de plural sem artigo e crase facultativa após “até”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a primeira parte: “foi a reuniões” está correto (sem artigo, sem crase); a segunda parte (“até à sala”) é realmente facultativa.",
+  "enunciado": "Na frase “O servidor foi a reuniões durante toda a semana e depois dirigiu-se até à sala de Maria”, a ausência do acento grave antes de “reuniões” constitui desvio da norma-padrão, ao passo que o emprego da crase após a preposição “até” é facultativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte da afirmação está correta, pois depois da preposição “até” antes de palavra feminina determinada a crase é facultativa (“até à sala” ou “até a sala”). O erro está na primeira metade: em “foi a reuniões”, o substantivo feminino está no plural e sem artigo, havendo apenas a preposição “a”. Por isso, a ausência de crase está perfeitamente correta — colocar “à reuniões” seria erro.",
+  "pegadinha": "Colocar uma regra verdadeira no fim (“até à” facultativo) e inverter a avaliação de “foi a reuniões”, aproveitando o impulso de achar que “ir” sempre exige crase antes de palavra feminina.",
+  "conhecimento": "“A” no singular diante de substantivo plural é apenas preposição e nunca recebe crase; após “até”, a crase diante de palavra feminina determinada é facultativa.",
+  "origem": "inedita"
  }
 ];

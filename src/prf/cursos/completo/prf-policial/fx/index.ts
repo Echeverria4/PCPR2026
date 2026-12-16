@@ -2162,5 +2162,965 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Acerto nas duas primeiras conclusões aliado à falsa impressão de que negar uma conjunção (A ∧ B) obrigaria tanto A quanto B a serem falsas.",
   "conhecimento": "Ao concluir pela falsidade de uma conjunção (A ∧ B) pela negação do consequente, só se pode afirmar (~A ∨ ~B), não sendo válido garantir isoladamente que ~A é verdadeira.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-01",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Texto preditivo e seus traços linguísticos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o texto preditivo aceita o modo imperativo e a forma de tratamento “você” além do futuro do indicativo.",
+  "enunciado": "O texto preditivo tem por finalidade antecipar acontecimentos futuros segundo a perspectiva do enunciador e, em razão dessa natureza prospectiva, restringe-se ao emprego de verbos no futuro do indicativo, rejeitando o modo imperativo e a forma de tratamento direta ao leitor em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto preditivo busca antecipar eventos que, segundo quem escreve, deverão acontecer no futuro, como ocorre em horóscopos e profecias. Além de verbos de ação no futuro do indicativo, esse tipo textual também admite o modo imperativo e costuma adotar o tratamento “você”, pois se dirige ao leitor em geral. Por isso, restringi-lo apenas ao futuro do indicativo contraria os traços próprios da predição.",
+  "pegadinha": "Associar o modo imperativo exclusivamente ao texto injuntivo e aceitar a restrição absoluta “restringe-se” sobre os tempos verbais da predição.",
+  "conhecimento": "O texto preditivo combina verbos de ação, futuro do indicativo, modo imperativo e tratamento “você” voltado ao público geral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-02",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Texto dialogal e heterogeneidade tipológica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o número mínimo de interlocutores no texto dialogal, o uso habitual do discurso direto e a mistura de tipologias num mesmo texto.",
+  "enunciado": "O texto dialogal apoia-se na alternância de falas entre, no mínimo, dois interlocutores, geralmente apresentadas em discurso direto, e pode intercalar-se com outras sequências tipológicas numa mesma produção discursiva, já que raramente um texto se manifesta em estado tipológico puro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para existir diálogo, o texto precisa de pelo menos dois participantes que se alternam nas falas, quase sempre reproduzidas em discurso direto. Além disso, os tipos textuais não costumam aparecer isolados: um mesmo texto pode misturar diálogo, narração, descrição e outras sequências. A afirmação descreve com precisão tanto o texto dialogal quanto a mistura de tipologias.",
+  "pegadinha": "Desconfiar da presença do diálogo junto a outros tipos textuais ou achar que o texto dialogal só ocorre em gêneros exclusivamente conversacionais.",
+  "conhecimento": "O texto dialogal exige ao menos dois interlocutores em falas alternadas (em regra no discurso direto) e pode coexistir com outros tipos textuais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-03",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Texto prescritivo versus texto injuntivo e seus gêneros",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a orientação como método/passo a passo (injunção) da regra obrigatória a cumprir à risca (prescrição) e associar os gêneros corretos.",
+  "enunciado": "Embora tanto o texto injuntivo quanto o prescritivo orientem ações do destinatário, distinguem-se quanto à obrigatoriedade: o injuntivo expõe o método ou o passo a passo para executar uma tarefa, como na receita culinária e na bula de remédio, enquanto o prescritivo impõe conduta a ser cumprida à risca, como em portarias, editais e leis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A diferença central entre injunção e prescrição está na força do comando. O texto injuntivo ensina como fazer algo passo a passo, dando instruções práticas — caso da receita culinária, do manual e da bula. Já o texto prescritivo determina uma conduta obrigatória que deve ser obedecida rigorosamente, como acontece em leis, portarias, editais e despachos.",
+  "pegadinha": "Confundir injunção com prescrição por ambos orientarem ações, ou julgar que a bula de remédio seria estritamente prescritiva como uma lei.",
+  "conhecimento": "Injunção instrui o método para realizar uma ação (receita, manual, bula), enquanto prescrição determina ação obrigatória (leis, editais, portarias).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-04",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Distinção, critérios de classificação e estabilidade relativa dos gêneros",
+  "dificuldade": 5,
+  "raciocinio": "Checar cada atributo de tipo e gênero até o fim da frase, em especial se os gêneros são relativamente estáveis ou rigidamente fixos.",
+  "enunciado": "Diferentemente dos tipos textuais, que compõem um conjunto limitado de categorias teóricas ligadas à macroestrutura, os gêneros textuais constituem um conjunto aberto classificado conforme objetivo, linguagem e conteúdo, mas caracterizado por estruturas rigidamente fixas e imutáveis na sua forma composicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os gêneros textuais nascem do uso cotidiano da língua e atendem a necessidades sociais diversas, formando um conjunto aberto classificado por objetivo, linguagem e conteúdo. Justamente por acompanharem a comunicação real, eles se moldam em estruturas relativamente estáveis — e não rigidamente fixas nem imutáveis. A primeira parte da afirmação reproduz bem a diferença em relação aos tipos, mas a parte final invalida o item.",
+  "pegadinha": "Confiar na primeira metade impecável sobre macroestrutura, conjunto aberto e critérios de classificação, deixando passar o exagero “rigidamente fixas e imutáveis”.",
+  "conhecimento": "Tipos textuais formam conjunto limitado (macroestrutura); gêneros formam conjunto aberto (microestrutura) moldado em estruturas relativamente estáveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-05",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Editorial versus notícia na esfera jornalística",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o caráter opinativo do editorial impede totalmente qualquer grau de objetividade.",
+  "enunciado": "Na esfera jornalística, enquanto a notícia tem caráter informativo e relata acontecimentos reais ou temas atuais com objetividade e sem exprimir a opinião do redator, o editorial, por ser um gênero opinativo e subjetivo, exclui qualquer traço de objetividade ao tratar dos assuntos do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A notícia de fato relata acontecimentos atuais ou fatos reais buscando clareza e objetividade, sem expor o ponto de vista de quem a redige. O editorial, por sua vez, é realmente um texto opinativo e de caráter subjetivo que costuma abrir as colunas do jornal. Contudo, ele pode apresentar certa objetividade, justamente por indicar os assuntos que serão tratados nas diferentes seções do veículo, o que torna falsa a exclusão absoluta afirmada no item.",
+  "pegadinha": "Supor que, por ser opinativo e subjetivo, o editorial nunca apresenta traços de objetividade.",
+  "conhecimento": "A notícia informa sem opinião do redator; o editorial é opinativo e subjetivo, mas pode conter certa objetividade ao apresentar os temas das seções do jornal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-06",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Artigo de opinião e artigo de divulgação científica",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a função persuasiva e refutativa do artigo de opinião e o caráter duplo (expositivo e argumentativo) da divulgação científica.",
+  "enunciado": "Enquanto o artigo de opinião, de base dissertativo-argumentativa, visa persuadir o leitor e influenciar seus valores mediante a defesa de um ponto de vista e a refutação de ideias divergentes, o artigo de divulgação científica reúne traços expositivos e argumentativos ao reproduzir resultados de pesquisas para tornar a ciência mais acessível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O artigo de opinião defende uma posição sobre determinado tema para convencer o leitor, usando argumentos a favor da própria tese e rebatendo possíveis opiniões contrárias. Já o artigo de divulgação científica leva resultados de pesquisas ao público amplo com o objetivo de popularizar a ciência. Para cumprir esse papel, esse gênero combina caráter expositivo e argumentativo, exatamente como descreve o item.",
+  "pegadinha": "Achar que o artigo de divulgação científica é puramente expositivo e rejeitar a presença de caráter argumentativo nesse gênero.",
+  "conhecimento": "O artigo de opinião defende tese e refuta divergências; o artigo de divulgação científica une exposição e argumentação para popularizar a ciência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-07",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Estrutura e características do conto",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se os cinco elementos de concentração narrativa (conflito único, ação única, unidade de tempo, espaço limitado e poucos personagens) definem o conto.",
+  "enunciado": "Classificado como narrativa literária breve e concisa, o conto caracteriza-se pela concentração estrutural: desenvolve um único conflito e uma só ação, apresenta unidade de tempo, limita o espaço geralmente a um ambiente e reúne número restrito de personagens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O conto se destaca pela economia de elementos em comparação a narrativas mais longas, como o romance. Ele condensa a história em torno de um só conflito e de uma única ação, mantendo unidade de tempo e poucos personagens. O espaço também costuma ficar restrito a um ambiente, o que reforça a brevidade e a concisão desse gênero literário.",
+  "pegadinha": "Desconfiar das expressões “um único conflito” e “uma só ação” por parecerem restritivas demais, quando são traços clássicos do conto.",
+  "conhecimento": "O conto é narrativa literária breve e concisa, com conflito único, ação única, unidade de tempo, espaço geralmente limitado e poucos personagens.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-08",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Crônica versus piada/anedota",
+  "dificuldade": 5,
+  "raciocinio": "Separar os traços comuns às duas narrativas breves daqueles que pertencem somente à anedota (informalidade exclusiva e ausência habitual de autor).",
+  "enunciado": "Tanto a crônica quanto a anedota constituem narrativas breves ligadas a situações cotidianas e redigidas em linguagem próxima da oralidade, razão pela qual ambas circulam apenas em ambientes informais e, em regra, dispensam autoria identificável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A anedota realmente circula em ambientes informais, tem caráter popular e, em geral, não possui um autor conhecido. A crônica, porém, embora seja breve, explore fatos do cotidiano e adote linguagem simples próxima da fala, é publicada especialmente em jornais e revistas para produzir reflexão crítica, sátira ou ironia, apresentando autoria definida. Atribuir às duas a circulação restrita a ambientes informais e a falta de autor torna a afirmação falsa.",
+  "pegadinha": "Transferir para a crônica a ausência de autoria e a circulação exclusiva em meios informais, que são características próprias da piada ou anedota.",
+  "conhecimento": "A piada/anedota é popular, informal e geralmente anônima; a crônica é autoral, circula sobretudo em jornais e revistas e traz visão crítica ou irônica do cotidiano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-09",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Cartaz publicitário: função informativa e função apelativa",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o cartaz desempenha apenas a função apelativa ou se também pode exercer a função informativa.",
+  "enunciado": "Por integrar a esfera publicitária, o cartaz limita-se ao exercício da função apelativa, voltada a persuadir o receptor a adquirir determinado produto, não cabendo atribuir-lhe função meramente informativa sobre a realização de um evento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cartaz tem como meta interagir com o público e comunicar uma mensagem, o que pode acontecer de duas maneiras principais. Quando procura convencer o leitor a comprar um produto ou adotar certa atitude, predomina a função apelativa, muito frequente na publicidade. Quando apenas comunica dados sobre um evento, porém, ele emprega a função informativa, de modo que não se limita à persuasão.",
+  "pegadinha": "Acreditar que o adjetivo “publicitário” elimina a possibilidade de o cartaz cumprir função informativa.",
+  "conhecimento": "O cartaz pode usar a função informativa (comunicar um evento) ou a função apelativa (convencer o receptor a adquirir um produto).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-10",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Charge, tira e meme",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o traço diferenciador de cada gênero: atualidade/caricatura na charge, três ou quatro quadrinhos com personagens recorrentes na tira e imitação viral na internet no meme.",
+  "enunciado": "Enquanto a charge recorre com frequência à caricatura em ilustração humorística para satirizar acontecimento da atualidade com viés crítico, a tira organiza-se em três ou quatro quadrinhos, geralmente com recorrência de personagens e mistura de linguagem verbal e visual, distinguindo-se do meme, que se difunde rapidamente na internet como forma de imitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A charge usa o desenho e a caricatura para fazer humor crítico sobre um fato atual. A tira aparece em três ou quatro quadrinhos, misturando texto e imagem, normalmente com os mesmos personagens e abordando assuntos variados, de humor a política. Já o meme circula em alta velocidade na internet em diversos formatos — como imagem, vídeo, frase ou música — funcionando como imitação com humor ou sátira.",
+  "pegadinha": "Confundir o vínculo da charge com a atualidade ou duvidar de que a tira costuma manter personagens recorrentes e o meme atua como forma de imitação.",
+  "conhecimento": "Charge satiriza fato atual em ilustração crítica; tira reúne 3 ou 4 quadrinhos com linguagem verbal e visual; meme é imitação de rápida difusão na internet.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-11",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Esfera acadêmica: resumo, resenha e artigo científico",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o ponto exato que separa o resumo da resenha: a presença de avaliação crítica na resenha.",
+  "enunciado": "Na esfera acadêmica, tanto o resumo quanto a resenha restringem-se à síntese impessoal dos pontos essenciais de uma obra ou pesquisa, sem emissão de juízo crítico, distinguindo-se do artigo científico, que apresenta resultado de investigação com referencial teórico, análise de dados e estrutura composta de resumo, introdução, desenvolvimento, conclusão e referências.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O resumo apresenta apenas a síntese fiel e concisa das ideias principais de outro texto ou pesquisa, selecionando os pontos essenciais. A resenha, muito pedida na graduação e na pós-graduação, vai além dessa síntese porque também envolve leitura crítica da obra examinada. Embora a descrição do artigo científico esteja fiel, igualar a resenha ao resumo pela ausência de crítica torna o item falso.",
+  "pegadinha": "Distrair-se com a longa e fiel descrição das partes do artigo científico no final e ignorar a falsa equiparação entre resumo e resenha no começo.",
+  "conhecimento": "Resumo traz síntese concisa dos pontos essenciais sem crítica; resenha une entendimento, síntese e crítica; artigo científico relata pesquisa com partes definidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-02-12",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Verbete, carta e discurso",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os traços essenciais de cada um dos três gêneros: explicação de termo (verbete), variação de linguagem conforme interlocutores (carta) e exposição metódica atenta ao público e finalidade (discurso).",
+  "enunciado": "O verbete explica por escrito o significado ou conceito de um termo; a carta, correspondência de assunto variado, adapta a linguagem à relação entre emissor e receptor; já o discurso faz exposição metódica de um tema, exigindo atenção ao público-alvo e ao seu caráter de informação ou de resposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada um desses gêneros cumpre um papel bem definido na comunicação. O verbete é um texto escrito e informativo que esclarece o sentido ou conceito de uma palavra. A carta cobre assuntos amplos e muda o grau de formalidade segundo a proximidade entre quem escreve e quem recebe, enquanto o discurso expõe um tema de modo metódico, sendo importante observar a quem se destina e se funciona como informação ou resposta.",
+  "pegadinha": "Achar que o discurso serve apenas para informar (e não também para responder) ou que a carta exige sempre registro formal fixo.",
+  "conhecimento": "Verbete define termos por escrito; carta varia linguagem e assunto conforme os interlocutores; discurso faz exposição metódica atenta ao destinatário e ao papel de informação ou resposta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-01",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Texto preditivo: função e traços linguísticos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o texto preditivo se restringe ao futuro do indicativo em terceira pessoa ou se admite imperativo e tratamento “você”.",
+  "enunciado": "O texto preditivo tem por finalidade antecipar acontecimentos futuros segundo a perspectiva do enunciador, razão pela qual se constrói exclusivamente com verbos no futuro do indicativo em terceira pessoa, excluindo o modo imperativo e a forma de tratamento “você” para preservar o distanciamento em relação ao leitor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto preditivo realmente serve para fazer previsões e antecipar fatos que devem acontecer no futuro, como ocorre em horóscopos e profecias. Porém, ele não fica preso apenas ao futuro do indicativo nem à terceira pessoa. Entre seus traços comuns estão os verbos de ação, o futuro do indicativo combinado com o modo imperativo e o tratamento “você”, usado justamente porque a mensagem se dirige ao leitor em geral.",
+  "pegadinha": "Usar uma definição inicial verdadeira e depois restringir os traços verbais com “exclusivamente”, eliminando o imperativo e o pronome “você”.",
+  "conhecimento": "A tipologia preditiva antecipa eventos futuros e emprega verbos de ação, futuro do indicativo, modo imperativo e tratamento “você”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-02",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Texto dialogal e heterogeneidade tipológica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os requisitos do texto dialogal (dois ou mais interlocutores, alternância de falas e discurso direto) e a possibilidade de mistura de tipos.",
+  "enunciado": "O texto dialogal exige a presença de, no mínimo, dois interlocutores que se alternam em falas, usualmente apresentadas em discurso direto, podendo essas sequências dialogais aparecer combinadas com outras tipologias, como a narração e a descrição, no interior de um mesmo gênero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para existir um texto dialogal, é preciso haver pelo menos duas pessoas trocando falas em sequência, quase sempre mostradas de forma direta, como numa conversa transcrita. Além disso, os textos reais raramente aparecem em estado puro. Por isso, é comum que sequências de diálogo se misturem com trechos narrativos e descritivos dentro de gêneros como o conto ou a crônica.",
+  "pegadinha": "Fazer o candidato duvidar se um texto dialogal pode coexistir com narração e descrição dentro do mesmo gênero ou se exige sempre texto puro.",
+  "conhecimento": "A tipologia dialogal pressupõe alternância de falas entre ao menos dois interlocutores, geralmente em discurso direto, e admite mescla com outros tipos textuais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-03",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Editorial e notícia na esfera jornalística",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o editorial, apesar de opinativo e subjetivo, pode apresentar certa objetividade, distinguindo-se da notícia informativa.",
+  "enunciado": "Diferentemente da notícia, que busca relatar acontecimentos reais e atuais com objetividade e sem manifestar a opinião do redator, o editorial é um gênero jornalístico de caráter opinativo e subjetivo, mas pode exibir certa objetividade ao apresentar os assuntos tratados nas diversas seções do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A notícia tem o foco de informar fatos recentes de modo claro e objetivo, sem colocar o ponto de vista de quem escreve. Já o editorial expressa uma opinião, sendo por natureza mais subjetivo. Ainda assim, ele pode trazer uma dose de objetividade quando apresenta os temas que aparecem nas diferentes seções do jornal, como economia, cultura ou esporte.",
+  "pegadinha": "Induzir o candidato a marcar como incorreta a possibilidade de haver certa objetividade dentro de um gênero jornalístico opinativo.",
+  "conhecimento": "A notícia privilegia a informação objetiva sem opinião do redator, enquanto o editorial é opinativo e subjetivo, admitindo traços de objetividade ao introduzir os temas das seções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-04",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Artigo de divulgação científica e artigo de opinião",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o propósito e o caráter tipológico do artigo de divulgação científica em relação ao artigo de opinião.",
+  "enunciado": "Embora o artigo de opinião empregue a tipologia dissertativo-argumentativa para defender um ponto de vista e refutar posições divergentes, o artigo de divulgação científica restringe-se à exposição neutra de pesquisas para especialistas da área acadêmica, sem incorporar caráter argumentativo nem finalidade de popularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O artigo de opinião de fato defende uma ideia e procura rebater visões contrárias para convencer o leitor. O erro está na descrição do artigo de divulgação científica: ele não é feito apenas para especialistas nem exclui a argumentação. Esse gênero combina caráter expositivo e argumentativo justamente para apresentar resultados de pesquisas de forma acessível, com o objetivo de popularizar a ciência.",
+  "pegadinha": "Apresentar corretamente o artigo de opinião na primeira metade e trocar o artigo de divulgação científica pelo artigo científico restrito a especialistas.",
+  "conhecimento": "O artigo de divulgação científica tem caráter expositivo e argumentativo e visa popularizar resultados de pesquisas científicas, enquanto o artigo de opinião defende tese e refuta divergências.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-05",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Artigo científico na esfera acadêmica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os traços do artigo científico: esfera acadêmica, linguagem impessoal, dados, referencial teórico e estrutura em seções.",
+  "enunciado": "Inserido na esfera acadêmica — ao lado de gêneros como ensaio, entrevista e resenha —, o artigo científico comunica resultados de pesquisa em periódicos ou anais, usando linguagem impessoal, referencial teórico e discussão de dados em seções como resumo, introdução, desenvolvimento, conclusão e referências.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na esfera acadêmica circulam gêneros voltados à produção e ao debate de conhecimento, como artigo científico, resumo, resenha, ensaio, entrevista e editorial. O artigo científico apresenta resultados de uma pesquisa com linguagem impessoal, apoio em teoria e análise de dados, sendo publicado em revistas científicas, actas ou anais. Sua organização segue partes bem definidas: resumo, introdução, desenvolvimento, conclusão e referências.",
+  "pegadinha": "Incluir entrevista e ensaio como gêneros da esfera acadêmica para testar se o candidato limita esse espaço apenas a trabalhos com estrutura rígida.",
+  "conhecimento": "O artigo científico é gênero da esfera acadêmica, publicado em revistas ou anais, com linguagem impessoal, referencial teórico, análise de dados e estrutura padronizada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-06",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Resumo e resenha na esfera acadêmica",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o resumo, focado na síntese concisa de ideias principais, da resenha, que reúne entendimento, síntese e crítica.",
+  "enunciado": "Na esfera acadêmica, tanto o resumo quanto a resenha exigem leitura atenta, seleção de ideias e concisão para expor os pontos essenciais de um livro, artigo, filme ou pesquisa, motivo pelo qual ambos vedam a manifestação crítica de quem escreve, sob pena de descaracterização do gênero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O resumo realmente condensa as ideias centrais e os fatos mais importantes de outro trabalho, exigindo escolha cuidadosa das informações e texto enxuto. A resenha, porém, vai além de apenas resumir a obra analisada. Muito pedida em cursos superiores, ela desenvolve ao mesmo tempo a leitura, o entendimento, a síntese e a avaliação crítica do autor.",
+  "pegadinha": "Acertar as características do resumo e estender à resenha uma proibição de juízo crítico que contradiz sua própria finalidade.",
+  "conhecimento": "Enquanto o resumo concentra-se na síntese concisa das ideias essenciais de outro texto, a resenha associa síntese e apreciação crítica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-07",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Conto e crônica como narrativas breves",
+  "dificuldade": 5,
+  "raciocinio": "Checar os elementos estruturais do conto literário (único conflito, unidade de tempo, poucos personagens) frente ao foco cotidiano e crítico da crônica.",
+  "enunciado": "Embora o conto e a crônica sejam narrativas breves, o conto literário centra-se em um único conflito e uma só ação, com unidade de tempo, espaço geralmente limitado e poucos personagens, ao passo que a crônica parte do cotidiano para propor reflexão crítica, sátira ou ironia em linguagem simples e próxima da oralidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois gêneros contam histórias curtas, mas funcionam de maneiras próprias. O conto literário é enxuto e gira em torno de um só conflito, normalmente num mesmo ambiente, em tempo concentrado e com poucos personagens. Já a crônica, muito comum em jornais e revistas, pega situações do dia a dia e usa linguagem simples, parecida com a fala, para fazer uma crítica, sátira ou ironia.",
+  "pegadinha": "Testar se o candidato confunde a concisão estrutural do conto com o caráter cotidiano e coloquial próprio da crônica.",
+  "conhecimento": "O conto caracteriza-se pela narrativa literária breve de conflito único e poucos personagens, enquanto a crônica explora o cotidiano com linguagem próxima da oralidade e viés crítico ou irônico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-08",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Charge e tira: estrutura e propósito",
+  "dificuldade": 5,
+  "raciocinio": "Conferir qual gênero usa caricatura voltada à atualidade com viés crítico (charge) e qual se organiza em três ou quatro quadrinhos com personagens recorrentes (tira).",
+  "enunciado": "No campo dos gêneros que articulam humor e crítica social, a tira distingue-se da charge por consistir em uma ilustração única, frequentemente caricaturesca, voltada a satirizar acontecimentos imediatos da atualidade, enquanto a charge desenvolve-se em três ou quatro quadrinhos com recorrência de personagens e abordagem de temas gerais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As definições dos dois gêneros foram trocadas no enunciado. A charge é a ilustração humorística, muitas vezes com caricatura de personagens, criada para satirizar algum fato da atualidade com olhar crítico. Já a tira costuma ter três ou quatro quadrinhos, junta texto e imagem, traz personagens que se repetem e pode tratar de assuntos gerais em tom humorístico, social, político ou até metafísico.",
+  "pegadinha": "Manter todas as características verdadeiras de ambos os gêneros, mas inverter os nomes de “charge” e “tira”.",
+  "conhecimento": "A charge satiriza fatos atuais em ilustração crítica e caricaturesca, enquanto a tira combina texto e imagem em três ou quatro quadrinhos, geralmente com personagens recorrentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-09",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Piada (anedota) e meme",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os traços da piada (narrativa popular simples, informal e geralmente anônima) e do meme (multiformato digital, imitação, rápida propagação, humor e sátira).",
+  "enunciado": "A anedota é uma narrativa popular simples — com enredo, personagens, tempo e espaço, geralmente anônima e contada em contextos informais —, enquanto o meme surge em formatos variados, como imagens, vídeos ou frases, atuando como imitação que se espalha rapidamente na internet com humor e sátira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A piada, também chamada de anedota, é uma história curta e simples que passa de boca em boca em situações informais, tem personagens e enredo e quase sempre não tem autor conhecido. O meme, por sua vez, é um gênero ligado à circulação rápida na internet e pode aparecer como imagem, vídeo, música, frase ou ideia. Ele funciona por imitação e costuma explorar humor e sátira para ganhar popularidade.",
+  "pegadinha": "Levar o candidato a restringir o meme apenas a imagens estáticas com legenda ou a negar que a anedota possua elementos narrativos completos.",
+  "conhecimento": "A anedota é narrativa popular informal e geralmente anônima; o meme é gênero de rápida difusão digital baseado em imitação, humor e sátira, em múltiplos formatos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-10",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Cartaz publicitário: função informativa e função apelativa",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o cartaz publicitário admite apenas a função apelativa ou se também pode cumprir função informativa.",
+  "enunciado": "Por integrar a esfera da publicidade e buscar interação direta com o receptor da mensagem, o cartaz publicitário restringe-se ao emprego da função apelativa voltada à persuasão para a compra de produtos, descaracterizando-se como gênero quando utiliza a função informativa para divulgar um evento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cartaz realmente busca interagir com quem lê e usa bastante a função apelativa quando quer convencer o público a comprar um produto ou adotar uma atitude. Entretanto, essa não é a sua única função possível. Quando o cartaz apenas comunica dados sobre um evento ao receptor, ele emprega a função informativa sem deixar de pertencer ao gênero.",
+  "pegadinha": "Generalizar o uso mais frequente da publicidade (função apelativa) para excluir a função informativa também própria do cartaz.",
+  "conhecimento": "O cartaz publicitário promove interação com o receptor e pode operar tanto na função informativa (divulgação de eventos) quanto na função apelativa (persuasão).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-11",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Carta e discurso: linguagem, finalidade e destinatário",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a carta varia de linguagem conforme a relação entre emissor e receptor e se o discurso é exposição metódica cujo sentido depende do público e de ser informação ou resposta.",
+  "enunciado": "Enquanto a carta constitui correspondência de assunto amplo cuja linguagem varia conforme a relação estabelecida entre emissor e receptor, o discurso caracteriza-se como exposição metódica sobre determinado tema, exigindo que se observe o grupo a que se dirige e se consiste em uma informação ou em uma resposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A carta não tem um único padrão rígido de fala: o jeito de escrever muda para mais formal ou mais informal dependendo de quem envia e de quem recebe, e o tema pode ser bem variado. O discurso, por sua vez, é uma exposição organizada sobre um assunto. Para analisá-lo bem, é importante perceber para qual público ele foi feito e se seu papel é informar algo ou responder a uma questão.",
+  "pegadinha": "Fazer o candidato achar que a carta exige sempre formalidade fixa ou que o discurso se limita a falas meramente informativas.",
+  "conhecimento": "A carta adapta a linguagem à relação entre remetente e destinatário; o discurso é exposição metódica que varia conforme o público-alvo e o propósito de informar ou responder.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-03-12",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Critérios de classificação dos gêneros, verbete e receita culinária",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os critérios de classificação dos gêneros (objetivo, linguagem, conteúdo) e distinguir a finalidade informativa do verbete da instrução passo a passo da receita culinária.",
+  "enunciado": "Os gêneros textuais classificam-se conforme o objetivo, a linguagem e o conteúdo, moldando-se em estruturas relativamente estáveis; sob esses critérios, tanto o verbete quanto a receita culinária têm por finalidade principal orientar passo a passo a execução de uma ação prática, predominando em ambos a tipologia injuntiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os gêneros textuais realmente se organizam em estruturas relativamente estáveis e são classificados pelo objetivo, pela linguagem e pelo conteúdo, assim como a receita culinária instrui o preparo de um prato passo a passo com tipologia injuntiva. O erro está em colocar o verbete nessa mesma categoria. O verbete tem caráter informativo e escrito, e sua função é explicar um conceito ou o significado de uma palavra, como nos dicionários.",
+  "pegadinha": "Unir uma premissa teórica impecável e a definição correta da receita culinária a uma classificação incorreta do verbete como texto injuntivo.",
+  "conhecimento": "Os gêneros se definem por objetivo, linguagem e conteúdo em estruturas relativamente estáveis: a receita é injuntiva (passo a passo), enquanto o verbete é informativo e explica significados ou conceitos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-01",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Maiúsculas e minúsculas",
+  "subassunto": "Pontos cardeais, estações do ano e disciplinas escolares",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a regra generaliza o uso exclusivo de minúsculas para disciplinas e pontos cardeais.",
+  "enunciado": "Em um documento oficial, os nomes dos pontos cardeais, das estações do ano e das disciplinas escolares devem ser grafados sempre com letra inicial minúscula, admitindo-se a maiúscula apenas nas abreviaturas desses pontos cardeais e no início de período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Conforme a Base XIX do Acordo Ortográfico (Decreto nº 6.583/2008), as estações do ano escrevem-se com minúscula, mas os nomes de domínios do saber, cursos e disciplinas admitem opcionalmente a inicial maiúscula, como em “português” ou “Português”. Além disso, os pontos cardeais recebem inicial maiúscula não só nas abreviaturas, mas também quando empregados de modo absoluto para designar regiões, como “Norte” ou “Ocidente”.",
+  "pegadinha": "Generalizar com “sempre” e “apenas” oculta a opção da maiúscula em disciplinas e o uso absoluto dos pontos cardeais.",
+  "conhecimento": "Domínios do saber aceitam maiúscula facultativa, e pontos cardeais em sentido absoluto e abreviaturas levam maiúscula obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-02",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Maiúsculas e minúsculas",
+  "subassunto": "Uso facultativo em logradouros, templos, edifícios e termos reverenciais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais categorias admitem inicial maiúscula opcional segundo o Acordo Ortográfico.",
+  "enunciado": "Na redação de atos administrativos, admite-se como facultativo o emprego de inicial maiúscula nos substantivos que categorizam logradouros públicos, templos e edifícios, bem como em termos empregados de modo reverencial ou hierárquico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "De acordo com a Base XIX, item 2º, do Acordo Ortográfico (Decreto nº 6.583/2008), é opcional usar inicial maiúscula em palavras usadas de forma reverencial, áulica ou hierárquica. O mesmo caráter facultativo aplica-se aos substantivos que nomeiam a categoria de logradouros públicos, templos e edifícios, como “rua” ou “Rua”, “igreja” ou “Igreja”, e “edifício” ou “Edifício”.",
+  "pegadinha": "Muitos candidatos confundem essa facultatividade com a obrigatoriedade exigida para nomes próprios e altos conceitos políticos.",
+  "conhecimento": "Categorizações de logradouros, templos, edifícios e palavras reverenciais ou hierárquicas têm maiúscula opcional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-03",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Emprego de letras",
+  "subassunto": "Uso de “x” e “ch” após ditongo e após “en-”",
+  "dificuldade": 5,
+  "raciocinio": "Checar a origem das palavras iniciadas por “en-” para saber se mantêm “ch”.",
+  "enunciado": "Na grafia oficial, emprega-se a letra “x” após ditongos e após a sílaba inicial “en-”, regra que alcança igualmente os vocábulos “enxarcar” e “enxente”, por não derivarem de termos originalmente grafados com “ch”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, escreve-se “x” após ditongo e após a sílaba inicial “en-”, como em “caixa” e “enxada”. Contudo, palavras derivadas de outras que já possuem “ch” conservam esse dígrafo, motivo pelo qual a grafia correta é “encharcar” (de “charco”) e “enchente” (de “cheio”), e não com “x”.",
+  "pegadinha": "O item inventa uma justificativa etimológica falsa para aplicar a regra geral do “x” às duas exceções mais cobradas.",
+  "conhecimento": "Após “en-”, usa-se “x”, salvo quando o vocábulo deriva de palavra grafada com “ch”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Emprego de letras",
+  "subassunto": "Uso de “g” e “j” em sufixo “-gem” e verbos em “-jar” / “-jear”",
+  "dificuldade": 5,
+  "raciocinio": "Separar as exceções do sufixo “-gem” e verificar a manutenção do “j” nas flexões verbais.",
+  "enunciado": "Embora os substantivos formados com o sufixo “-gem” recebam a letra “g”, vocábulos como “laje” e “pajem” mantêm o “j” na grafia, assim como todas as formas flexionadas dos verbos terminados em “-jar” e “-jear”, a exemplo de “despeje” e “homenageie”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Substantivos com o sufixo “-gem” escrevem-se com “g”, como “coragem” e “paisagem”, mas “laje”, “pajem” e “lambujem” são exceções grafadas com “j”. Já os verbos terminados em “-jar” e “-jear” conservam o “j” do infinitivo em toda a conjugação, razão pela qual “despeje” (de “despejar”) e “homenageie” (de “homenagear”) estão corretos.",
+  "pegadinha": "O som idêntico antes de “e” e “i” leva o candidato a trocar o “j” por “g” em “pajem” ou em formas como “homenageie”.",
+  "conhecimento": "“Laje”, “pajem” e “lambujem” escrevem-se com “j”, e verbos em “-jar” ou “-jear” mantêm o “j” em todas as flexões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-05",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Emprego de letras",
+  "subassunto": "Uso de “e” e “i” em verbos terminados em “-iar” e “-uar”",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se os verbos em “-iar” pertencem ao grupo irregular que recebe “ei” nas formas rizotônicas.",
+  "enunciado": "Na conjugação do presente do subjuntivo, os verbos terminados em “-iar” seguem padrão uniforme de grafia sem a vogal “e” antes da desinência, razão pela qual se escreve “incendie” e “medie”, diferentemente do que ocorre nos verbos terminados em “-uar”, que recebem “e” final, como em “habitue”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos terminados em “-uar” realmente recebem “e” na sílaba final do presente do subjuntivo, como em “habitue”. Porém, os verbos em “-iar” não são uniformes: cinco exceções (“mediar”, “ansiar”, “remediar”, “incendiar” e “odiar”) recebem “ei” nas formas em que o acento recai no radical, grafando-se corretamente “incendeie” e “medeie”.",
+  "pegadinha": "Misturar uma forma correta em “-uar” (“habitue”) com a falsa uniformidade dos verbos em “-iar” disfarça o erro.",
+  "conhecimento": "“Mediar”, “ansiar”, “remediar”, “incendiar” e “odiar” formam exceção entre os verbos em “-iar” e levam “ei” nas formas rizotônicas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-06",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Emprego de letras",
+  "subassunto": "Uso de “k”, “w”, “y” e emprego do “h” em interjeições",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as hipóteses de uso de “k”, “w” e “y” e a diferença entre “oh!” e “ó”.",
+  "enunciado": "Na escrita oficial da língua portuguesa, as letras “k”, “w” e “y” são admitidas em siglas, símbolos e unidades de medida de curso internacional, ao passo que a letra “h” aparece ao final de determinadas interjeições exclamativas, como “oh!”, mas não integra a interjeição de chamamento “ó”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo a Base I do Acordo Ortográfico (Decreto nº 6.583/2008), as letras “k”, “w” e “y” empregam-se em casos especiais, entre eles siglas, símbolos e unidades de medida internacionais, como “kg”, “km” e “W”. Quanto ao “h”, ele ocorre ao fim de interjeições como “ah!”, “ih!” e “oh!”, mas nunca na interjeição de apelo ou chamamento “ó”.",
+  "pegadinha": "A proximidade sonora entre a interjeição exclamativa “oh!” e a de chamamento “ó” induz à troca das grafias.",
+  "conhecimento": "“K”, “w” e “y” são aceitas em siglas, símbolos e unidades internacionais; “oh!” leva “h”, enquanto o vocativo “ó” dispensa essa letra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-07",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Emprego de letras",
+  "subassunto": "Sufixo diminutivo “-sinho” e “-zinho”",
+  "dificuldade": 5,
+  "raciocinio": "Observar se o substantivo primitivo já termina com “s” no radical.",
+  "enunciado": "Na formação do diminutivo, quando o substantivo primitivo não traz a letra “s” em sua sílaba final, emprega-se o sufixo “-zinho”, como em “motorzinho”; já nos termos que apresentam “s” no radical final, como “gás” e “lápis”, também se adota o sufixo “-zinho”, resultando nas formas “gazinho” e “lapizinho”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a palavra primitiva não tem “s” no final do radical, acrescenta-se o sufixo com “z”, como em “motorzinho”. Contudo, quando o radical já termina em “s”, essa consoante é mantida e junta-se apenas “-inho”, formando corretamente “gasinho” e “lapisinho”.",
+  "pegadinha": "O som de /z/ entre vogais nas formas “gasinho” e “lapisinho” engana quem esquece que o “s” pertence ao radical original.",
+  "conhecimento": "Palavras com “s” no final do radical mantêm o “s” no diminutivo (“-sinho”), reservando-se o “z” (“-zinho”) às demais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-08",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Dificuldades ortográficas",
+  "subassunto": "“À medida que” × “na medida em que” e “ao encontro de” × “de encontro a”",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o sentido de proporcionalidade em “à medida que” e o de concordância em “ao encontro de”.",
+  "enunciado": "Considere o período: “À medida que a operação avançava pela rodovia, o plano tático foi ao encontro das metas da corporação.” Nesse contexto, a primeira expressão destacada indica proporcionalidade simultânea e a segunda expressa concordância ou alinhamento com tais metas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A locução “à medida que” equivale a “à proporção que” e indica fatos que progridem simultaneamente, ao contrário de “na medida em que”, que expressa causa ou condição. Já “ao encontro de” significa ser favorável ou estar alinhado a algo, em oposição a “de encontro a”, que indica choque ou discordância.",
+  "pegadinha": "Trocar “ao encontro de” por “de encontro a” é armadilha frequente porque as duas locuções diferem apenas na preposição.",
+  "conhecimento": "“À medida que” indica proporção, “na medida em que” indica causa ou condição, e “ao encontro de” indica favorabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-09",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Dificuldades ortográficas",
+  "subassunto": "“Ao invés de” × “em vez de” e “a par” × “ao par”",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se “ao invés de” equivale sempre a substituição e se “ao par” indica ciência de fatos.",
+  "enunciado": "Na norma-padrão, as expressões “ao invés de” e “em vez de” são intercambiáveis em qualquer contexto de substituição, assim como “ficar ao par” e “ficar a par” equivalem igualmente ao ato de tomar conhecimento de um fato administrativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Em vez de” indica simples substituição (“no lugar de”), enquanto “ao invés de” significa “ao contrário de” e só cabe quando há oposição entre as ações. Da mesma forma, quem toma conhecimento de algo fica “a par” do assunto, pois “ao par” refere-se exclusivamente à equivalência cambial ou de valor entre moedas.",
+  "pegadinha": "O uso coloquial mistura as duas duplas, mas a norma culta restringe “ao invés de” à oposição e “ao par” ao câmbio.",
+  "conhecimento": "“Ao invés de” exige ideia contrária e “ao par” trata de câmbio; para substituição e ciência usam-se “em vez de” e “a par”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-10",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Dificuldades ortográficas",
+  "subassunto": "“Por ora” × “por hora” e “em domicílio” × “a domicílio”",
+  "dificuldade": 5,
+  "raciocinio": "Checar o sentido temporal de “por ora” e a regência de movimento em “em/a domicílio”.",
+  "enunciado": "Em “Por ora, a equipe entregará as notificações em domicílio e receberá apenas as solicitações enviadas a domicílio”, a grafia das expressões temporais e espaciais está correta, pois “por ora” equivale a “por enquanto” e o emprego de “em” ou “a” antes de “domicílio” varia conforme o verbo indique ou não movimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Por ora” escreve-se sem “h” e significa “por enquanto” ou “neste momento”, enquanto “por hora” indica o período de sessenta minutos. Quanto a “domicílio”, emprega-se “em domicílio” com verbos que não expressam deslocamento, como “entregar”, e “a domicílio” com verbos de movimento, como “enviar”.",
+  "pegadinha": "O uso comercial generalizou “entregar a domicílio”, levando o candidato a estranhar a forma tradicional “entregar em domicílio”.",
+  "conhecimento": "“Por ora” significa por enquanto; verbos sem movimento pedem “em domicílio” e verbos de movimento pedem “a domicílio”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-11",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Emprego do hífen",
+  "subassunto": "Exceções de “co-”, “pro-” e “re-” com vogal igual e “mal” antes de “h”",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as exceções da regra da mesma vogal e o tratamento do “h” após o advérbio “mal”.",
+  "enunciado": "De acordo com o Acordo Ortográfico vigente, sempre que o prefixo terminar em vogal e o segundo elemento começar pela mesma vogal, emprega-se o hífen — razão por que se grafam com hífen “auto-observação”, “anti-inflamatório”, “co-ordenar” e “re-estruturar” —, dispensando-se o sinal diante de palavras iniciadas por “h”, como em “malhumorado”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora prefixos terminados em vogal levem hífen diante de vogal idêntica, como em “auto-observação” e “anti-inflamatório”, a Base XVI do Acordo Ortográfico (Decreto nº 6.583/2008) exclui dessa regra os prefixos “co-”, “pro-” e “re-”, devendo-se escrever “coordenar” e “reestruturar”. Além disso, o advérbio “mal” exige hífen antes de vogal ou “h”, sendo correto “mal-humorado”.",
+  "pegadinha": "Incluir “co-ordenar” e “re-estruturar” após exemplos certos faz o leitor aplicar a regra geral sem notar as exceções.",
+  "conhecimento": "Os prefixos “co-”, “pro-” e “re-” aglutinam-se mesmo diante de vogal igual; antes de “h”, usa-se hífen com prefixos e com “mal”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-04-12",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Acentuação gráfica",
+  "subassunto": "Formas rizotônicas e arrizotônicas e prosódia de palavras sem ou com acento",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a definição de rizotônica/arrizotônica e a posição da sílaba tônica de cada palavra.",
+  "enunciado": "Quanto à tonicidade, são rizotônicas as formas verbais com acento tônico no radical e arrizotônicas as que o têm nas terminações; já “rubrica”, “recorde” e “gratuito” são paroxítonas não acentuadas graficamente, ao contrário da proparoxítona “ínterim”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Formas verbais cujo acento tônico recai no radical são chamadas rizotônicas, enquanto aquelas em que a tonicidade vai para a terminação são arrizotônicas. Já “rubrica”, “recorde” e “gratuito” têm a penúltima sílaba tônica e terminam em “a”, “e” e “o”, não recebendo acento; por fim, “ínterim” é proparoxítona e leva acento obrigatório.",
+  "pegadinha": "A pronúncia popular errada de “rubrica”, “recorde” e “gratuito” como proparoxítonas ou hiatos leva muitos a acentuá-las.",
+  "conhecimento": "Rizotônica tem acento no radical e arrizotônica na terminação; “rubrica”, “recorde” e “gratuito” são paroxítonas sem acento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-01",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e coesão",
+  "subassunto": "Conceito de coerência, coesão e repetição lexical",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o texto coeso pode ser incoerente e se a repetição de palavras serve como recurso coesivo.",
+  "enunciado": "Um texto que apresenta encadeamento gramatical impecável, com uso regular de conectivos e retomadas lexicais por repetição de substantivos, pode ainda assim carecer de coerência caso suas afirmações violem o princípio da não contradição; contudo, a mera repetição intencional de uma palavra-chave ao longo de períodos consecutivos jamais constitui mecanismo de coesão textual, configurando sempre vício de linguagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação é verdadeira porque coesão trata da ligação entre as palavras e frases, enquanto coerência exige lógica e ausência de contradição entre as ideias. Já a segunda parte falha ao afirmar que a repetição nunca funciona como recurso coesivo. Quando usada de forma consciente para manter o foco no assunto, a repetição de um termo é reconhecida como um dos processos legítimos de coesão textual, e não necessariamente um vício de linguagem.",
+  "pegadinha": "Mistura uma definição precisa de coerência com uma generalização absoluta (“jamais”, “sempre”) que nega a coesão por repetição.",
+  "conhecimento": "Coesão e coerência são planos distintos, e a repetição intencional de termos é um mecanismo válido de coesão textual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-02",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Referência exofórica (dêitica) e endofórica anafórica",
+  "dificuldade": 5,
+  "raciocinio": "Identifique um termo que aponta para fora do texto (tempo da fala) e outro que retoma palavra já escrita.",
+  "enunciado": "No trecho “Durante a inspeção realizada hoje na rodovia, o agente lavrou o auto e o entregou ao condutor”, coexistem um elemento de referência exofórica — também denominada dêitica —, que remete à situação externa de produção do discurso, e um elemento de referência endofórica anafórica, que retoma termo já expresso na superfície textual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O advérbio “hoje” só ganha data exata se o leitor souber quando o texto foi produzido, ou seja, aponta para fora do texto (referência exofórica ou dêitica). Já o pronome “o”, em “o entregou”, recupera a expressão “o auto”, que apareceu antes na própria frase (referência endofórica anafórica). Os dois tipos de referenciação aparecem juntos no período.",
+  "pegadinha": "Não destaca quais palavras exercem cada papel, exigindo que o leitor reconheça “hoje” como dêitico e “o” como anáfora.",
+  "conhecimento": "A referência exofórica (dêitica) liga o texto ao contexto externo, enquanto a endofórica anafórica retoma termo já mencionado no texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-03",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão referencial",
+  "subassunto": "Hiperônimo genérico resumidor e distinção frente à sinonímia",
+  "dificuldade": 5,
+  "raciocinio": "Observe se “fenômeno” resume a ideia inteira por abrangência (hiperonímia) ou se apenas troca uma palavra por sinônimo equivalente.",
+  "enunciado": "No período “O excesso de velocidade em trechos de neblina elevou o número de colisões no feriado, fenômeno que levou a equipe a ampliar o patrulhamento ostensivo”, o substantivo “fenômeno” atua como hiperônimo genérico na coesão referencial, sintetizando toda a situação descrita na oração anterior, em mecanismo distinto da sinonímia estrita entre vocábulos de mesma extensão semântica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Palavras muito abrangentes, como “fenômeno”, “fato” e “acontecimento”, funcionam como hiperônimos genéricos capazes de resumir uma situação inteira já apresentada no texto. No exemplo, “fenômeno” engloba todo o aumento de colisões causado pelo excesso de velocidade na neblina. Esse recurso difere da sinonímia estrita, em que uma palavra substitui outra de significado equivalente ou muito próximo, sem relação de inclusão mais ampla.",
+  "pegadinha": "Pode levar o candidato a confundir qualquer retomada por outro substantivo com simples sinonímia.",
+  "conhecimento": "Hiperônimos genéricos como “fato”, “fenômeno” e “acontecimento” retomam e sintetizam ideias anteriores na coesão referencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-04",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão por elipse",
+  "subassunto": "Elipse nominal versus elipse verbal marcada por vírgula",
+  "dificuldade": 5,
+  "raciocinio": "Separe o apagamento de nomes (que não exige vírgula) do apagamento de verbo (que deve ser marcado por vírgula).",
+  "enunciado": "No período “A primeira viatura recolheu os cones da pista e guardou no compartimento traseiro”, a coesão por elipse alcança tanto o sujeito quanto o complemento do segundo verbo, sendo obrigatório o emprego da vírgula antes de “guardou” para sinalizar o apagamento nominal do sujeito subentendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho citado, realmente há omissão de dois termos nominais facilmente recuperáveis pelo contexto: o sujeito (“a primeira viatura”) e o objeto (“os cones”). Entretanto, a regra de marcar a elipse com vírgula vale para o apagamento de um verbo, como em “A primeira viatura patrulhou o viaduto; a segunda, o posto de pesagem”. Colocar vírgula antes de “guardou” para marcar elipse do sujeito seria erro de pontuação, e não exigência gramatical.",
+  "pegadinha": "Transfere para a elipse nominal a regra da vírgula que se aplica apenas à elipse verbal.",
+  "conhecimento": "A elipse pode omitir nomes ou verbos para evitar repetição, mas a marcação por vírgula aplica-se à elipse verbal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-05",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Conjunções na coesão sequencial",
+  "subassunto": "Valores semânticos e posição da conjunção “como”",
+  "dificuldade": 5,
+  "raciocinio": "Teste se “como” equivale a “conforme” (conformidade) e lembre que “como” causal inicia a oração anteposta.",
+  "enunciado": "No período “O bloqueio foi mantido por duas horas, como determinou o chefe da equipe”, a conjunção “como” introduz ideia de causa — à semelhança de “porque” —, podendo ser substituída sem alteração de sentido por “já que”, uma vez que o valor causal dessa conjunção independe de sua posição no período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No período apresentado, “como” indica acordo com uma ordem dada, equivalendo a “conforme” ou “segundo”, ou seja, tem valor de conformidade. Trocar por “já que” altera o sentido original para causa. Além disso, para expressar causa, a conjunção “como” precisa iniciar a oração anteposta à principal, e não vir deslocada depois dela.",
+  "pegadinha": "Explora a leitura apressada de causa e nega a exigência de posição inicial para o “como” causal.",
+  "conhecimento": "A conjunção “como” assume valor de causa quando inicia a oração anteposta; em frases como “como determinou o chefe”, indica conformidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-06",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Conjunções na coesão sequencial",
+  "subassunto": "Conjunção “e” com valor adversativo",
+  "dificuldade": 5,
+  "raciocinio": "Avalie se a segunda oração contraria a expectativa gerada pela primeira, permitindo trocar “e” por “mas” ou “entretanto”.",
+  "enunciado": "No período “A sinalização de emergência foi reforçada em toda a curva, e os condutores continuaram a trafegar acima do limite”, a conjunção “e” não expressa mera adição, assumindo valor semântico adversativo que admite substituição por “entretanto”, mantidos o sentido global e a correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Embora a conjunção “e” seja mais conhecida pela ideia de soma, o contexto pode atribuir-lhe sentido de contraste ou quebra de expectativa. Reforçar a sinalização faz esperar que os motoristas reduzam a velocidade; como eles mantiveram o excesso, o “e” liga ideias opostas. Por isso, a troca por “entretanto” preserva tanto o sentido quanto a correção da frase.",
+  "pegadinha": "Induz quem decora que “e” é sempre aditivo a rejeitar a substituição por uma conjunção adversativa.",
+  "conhecimento": "A conjunção “e” assume valor adversativo quando conecta ideias em contraste, equivalendo a “mas” ou “entretanto”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-07",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Conjunções na coesão sequencial",
+  "subassunto": "Conjunções de finalidade e comparação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se “a fim de que” expressa objetivo (= para que) e se “qual” precedido de “tal” estabelece comparação.",
+  "enunciado": "No período “O posto móvel foi deslocado para o trevo a fim de que o atendimento às ocorrências ficasse mais ágil, tal qual ocorreu na operação anterior”, os conectivos “a fim de que” e “qual” estabelecem, respectivamente, relações semânticas de finalidade e de comparação, podendo o primeiro ser substituído por “para que” sem prejuízo ao sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão “a fim de que” apresenta o objetivo do deslocamento do posto móvel e equivale perfeitamente a “para que”, mantendo o verbo no subjuntivo (“ficasse”) e o mesmo sentido de finalidade. Já o vocábulo “qual”, quando antecedido por “tal”, funciona como conector comparativo, aproximando o resultado atual ao da operação anterior.",
+  "pegadinha": "Testa dois conectivos no mesmo período, apostando na dúvida sobre o valor comparativo de “qual” após “tal”.",
+  "conhecimento": "“A fim de que” e “para que” introduzem finalidade; “qual” antecedido por “tal” expressa comparação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-08",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Conjunções na coesão sequencial",
+  "subassunto": "Alternância (“quer... quer”) versus conclusão (“por conseguinte”)",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o valor de “quer... quer” (alternância) e diferencie conclusão (“por conseguinte”) de explicação.",
+  "enunciado": "No período “A carga será retida no pátio, quer falte a nota fiscal, quer o peso exceda o limite; por conseguinte, a transportadora arcará com a estadia”, a correlação “quer... quer” estabelece valor semântico de alternância, enquanto a locução “por conseguinte” introduz uma explicação destinada a justificar a regra anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A repetição “quer... quer” realmente marca alternância, indicando hipóteses que levam ao mesmo resultado. O erro está na classificação de “por conseguinte”: essa expressão não explica o motivo da retenção, mas apresenta a conclusão lógica decorrente dela, com o mesmo sentido de “portanto” ou “logo”.",
+  "pegadinha": "Acerta na classificação de “quer... quer” para disfarçar a troca de conclusão por explicação em “por conseguinte”.",
+  "conhecimento": "“Quer... quer” indica alternância; “por conseguinte” é conector de conclusão, e não de explicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-09",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Coesão por pronomes relativos e preposições",
+  "subassunto": "Obrigatoriedade da preposição antes do pronome relativo",
+  "dificuldade": 5,
+  "raciocinio": "Cheque qual preposição cada verbo pede (“referir-se a”, “concordar com”) e se ela pode ser apagada antes do relativo.",
+  "enunciado": "No período “A norma a que os agentes se referiram na palestra difere da resolução com a qual a chefia concordou”, as preposições “a” e “com” desempenham papel coesivo ao ligar o verbo de cada oração ao respectivo pronome relativo, podendo ser suprimidas sem prejuízo à correção gramatical porque os relativos “que” e “a qual” já garantem sozinhos a retomada dos antecedentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem se refere, refere-se a algo; quem concorda, concorda com algo. Por isso, as preposições “a” e “com” são exigidas pelos verbos e precisam acompanhar obrigatoriamente os pronomes relativos “que” e “a qual”. Retirá-las quebra a ligação correta entre o verbo e seu complemento, gerando erro gramatical mesmo que o leitor entenda qual palavra foi retomada.",
+  "pegadinha": "Apresenta uma justificativa aparentemente razoável (a retomada pelo relativo) para autorizar a retirada ilegal de preposições obrigatórias.",
+  "conhecimento": "Quando o verbo exige preposição, ela deve preceder obrigatoriamente o pronome relativo, atuando junto dele na coesão do período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-10",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Coesão por pronomes relativos",
+  "subassunto": "Emprego e concordância do pronome relativo variável “cujo”",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “cujo” retoma o possuidor anterior, indica posse e concorda com a coisa possuída que vem depois.",
+  "enunciado": "Ao unir os períodos “Carlos dirige um caminhão-tanque” e “O tacógrafo do caminhão-tanque apresentou falha” sob a forma “Carlos dirige um caminhão-tanque cujo tacógrafo apresentou falha”, o pronome relativo variável “cujo” promove a coesão referencial ao retomar o termo anterior e estabelecer relação de posse com o substantivo seguinte, concordando em gênero e número com este último.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O pronome relativo “cujo” evita a repetição de “caminhão-tanque” ao unir as duas ideias numa só frase e mostrar que o tacógrafo pertence ao veículo. Ele é um pronome variável porque muda para o feminino ou plural (“cuja”, “cujos”, “cujas”) conforme o substantivo que vem logo depois dele — no caso, “tacógrafo”, que está no masculino singular.",
+  "pegadinha": "Induz o candidato a achar que “cujo” deveria concordar com o termo anterior, e não com o substantivo seguinte.",
+  "conhecimento": "O pronome relativo “cujo” retoma o antecedente com ideia de posse e concorda em gênero e número com o substantivo posterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-11",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão por pronomes possessivos",
+  "subassunto": "Retomada anafórica por pronome possessivo",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o possessivo “seu” aponta para quem já foi citado antes (“Maria”) ou se antecipa termo posterior.",
+  "enunciado": "No período “Maria concluiu o curso de direção defensiva na semana passada e seu instrutor elogiou a atenção da aluna”, o pronome possessivo “seu” exerce coesão referencial catafórica, pois antecipa a expressão “da aluna” que surge somente no encerramento da frase, não mantendo vínculo anafórico com o sujeito da primeira oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O pronome possessivo “seu”, em “seu instrutor”, significa “o instrutor de Maria” e, portanto, retoma um nome já apresentado no início do período. Quando uma palavra recupera algo dito anteriormente, ocorre anáfora, e não catáfora. A expressão “da aluna”, no fim da frase, apenas retoma novamente a mesma pessoa, sem transformar “seu” em elemento catafórico.",
+  "pegadinha": "Aproveita a presença de outra retomada no fim da frase (“da aluna”) para inverter o conceito de anáfora pelo de catáfora.",
+  "conhecimento": "Pronomes possessivos realizam coesão referencial anafórica quando remetem a um ser já mencionado anteriormente no texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-05-12",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Tipos de coesão textual",
+  "subassunto": "Coesão sequencial (enumeração, igualdade e exclusão) versus referencial",
+  "dificuldade": 5,
+  "raciocinio": "Verifique os valores dos operadores sequenciais na ordem dada e contraste a função da coesão sequencial com a da referencial.",
+  "enunciado": "No período “Em primeiro lugar, a fiscalização reduziu as ultrapassagens proibidas; de igual forma, o controle de velocidade diminuiu colisões, não se podendo atribuir a queda das mortes tão somente à melhora do asfalto”, as expressões “Em primeiro lugar”, “de igual forma” e “tão somente” atuam na coesão sequencial — promovendo a progressão semântica com valores de enumeração, igualdade e exclusão, respectivamente —, mecanismo distinto da coesão referencial, cuja função precípua é estabelecer vínculos de retomada ou antecipação de termos no texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A coesão sequencial faz o texto avançar de forma organizada, mostrando como cada ideia se conecta à seguinte: “Em primeiro lugar” abre uma enumeração, “de igual forma” estabelece igualdade entre ações e “tão somente” indica exclusão ou restrição. Já a coesão referencial trabalha com a retomada ou antecipação de palavras e expressões dentro do texto, como ocorre com pronomes, sinônimos e hiperônimos.",
+  "pegadinha": "Exige conferir três valores sequenciais em sequência e ainda distinguir corretamente coesão sequencial de coesão referencial.",
+  "conhecimento": "A coesão sequencial promove a progressão semântica do texto por conectores e operadores; a referencial cria laços de retomada ou antecipação.",
+  "origem": "inedita"
  }
 ];
