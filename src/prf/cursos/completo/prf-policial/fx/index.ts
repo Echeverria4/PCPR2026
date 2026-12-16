@@ -6242,5 +6242,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Apresenta 240, exatamente o valor obtido por quem aplica a regressão cega tratando o terço da tarde como fração do restante em vez de fração do total inicial.",
   "conhecimento": "Quando um mesmo problema mistura frações do total inicial com frações do restante, a reversão etapa a etapa para no bloco de mesma base inicial, que é somado antes da etapa final.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Coeficientes da equação do 2º grau",
+  "subassunto": "Forma reduzida fora de ordem e condição a ≠ 0",
+  "dificuldade": 5,
+  "raciocinio": "Juntar todos os termos de um lado só antes de olhar o coeficiente de x².",
+  "enunciado": "Na equação real (k − 3)x² + 2k = 2x² + 4x − 1, o valor k = 3 é o único número real que impede a expressão de ser uma equação do 2º grau.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa balança de dois pratos com pesos espalhados dos dois lados; só dá para saber o peso real de cada item depois de juntar tudo no mesmo prato.\nFórmula: Forma reduzida ax² + bx + c = 0, em que a é o número que multiplica x², b multiplica x e c é o termo livre. Para ser do 2º grau, a precisa ser diferente de zero (a ≠ 0).\nPasso 1: Passar todos os termos da direita para a esquerda, trocando os sinais. (k − 3)x² − 2x² − 4x + 2k + 1 = 0.\nPasso 2: Juntar os termos com x². (k − 3 − 2)x² = (k − 5)x², logo a = k − 5.\nPasso 3: Igualar a a zero para achar o valor proibido. k − 5 = 0 dá k = 5.\nConclusão: Quando k = 3, temos a = 3 − 5 = −2, então a equação continua sendo do 2º grau. O item afirma k = 3 porque olhou apenas para (k − 3)x² e esqueceu de subtrair o 2x² do outro lado.\nRegra rápida: Antes de identificar a, b e c, jogue tudo para um lado só e iguale a zero.",
+  "pegadinha": "Olhar só para o parêntese (k − 3)x² e esquecer o 2x² do lado direito da igualdade.",
+  "conhecimento": "Uma expressão só é equação do 2º grau quando o coeficiente de x² na forma reduzida é diferente de zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-02",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau completa",
+  "subassunto": "Fórmula resolutiva com a ≠ 1 e diferença entre raízes de sinais opostos",
+  "dificuldade": 5,
+  "raciocinio": "Reduzir a equação a zero, achar as duas raízes e cuidar do sinal ao subtrair a raiz negativa.",
+  "enunciado": "Considere a equação do 2º grau 6x² − 22x = 8 no conjunto dos números reais. A diferença entre a maior e a menor de suas raízes é igual a 13/3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Medir a diferença entre um valor positivo e um negativo é como medir a distância entre 4 °C acima de zero e 1/3 °C abaixo de zero no termômetro: os dois trechos se somam.\nFórmula: Δ = b² − 4 × a × c e x = (−b ± √Δ) ÷ (2 × a), em que a, b e c são os coeficientes da forma ax² + bx + c = 0. Ela entrega as duas raízes da equação completa.\nPasso 1: Passar o 8 para a esquerda e simplificar dividindo tudo por 2. 6x² − 22x − 8 = 0 vira 3x² − 11x − 4 = 0 (a = 3, b = −11, c = −4).\nPasso 2: Calcular o discriminante. Δ = (−11)² − 4 × 3 × (−4) = 121 + 48 = 169, e √169 = 13.\nPasso 3: Achar as raízes. x₁ = (11 + 13) ÷ 6 = 4 e x₂ = (11 − 13) ÷ 6 = −2/6 = −1/3.\nPasso 4: Subtrair a menor da maior. 4 − (−1/3) = 4 + 1/3 = 12/3 + 1/3 = 13/3.\nConclusão: A diferença entre a maior e a menor raiz é exatamente 13/3, confirmando a afirmação.\nRegra rápida: Ao subtrair uma raiz negativa, menos com menos vira mais e os valores se somam.",
+  "pegadinha": "Fazer 4 − 1/3 = 11/3 esquecendo que a segunda raiz é negativa, ou dividir por 2 em vez de 2a.",
+  "conhecimento": "Na equação completa ax² + bx + c = 0, as raízes vêm de x = (−b ± √Δ) ÷ (2a), e a diferença entre elas considera seus sinais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Discriminante",
+  "subassunto": "Duas raízes reais e iguais (Δ = 0) com parâmetro no coeficiente b",
+  "dificuldade": 5,
+  "raciocinio": "Igualar Δ a zero e lembrar que k² = 144 gera duas soluções reais, uma positiva e uma negativa.",
+  "enunciado": "Para que a equação 4x² + kx + 9 = 0 admita duas raízes reais e iguais, o coeficiente real k deve assumir um único valor possível, igual a 12.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dois caminhos opostos a partir do mesmo marco, 12 km ao norte ou 12 km ao sul, têm exatamente a mesma distância ao quadrado.\nFórmula: Δ = b² − 4 × a × c, em que a é o coeficiente de x², b o de x e c o termo livre. Para duas raízes reais e iguais, o discriminante precisa ser zero (Δ = 0).\nPasso 1: Identificar os coeficientes em 4x² + kx + 9 = 0. Temos a = 4, b = k e c = 9.\nPasso 2: Igualar o discriminante a zero. Δ = k² − 4 × 4 × 9 = k² − 144 = 0.\nPasso 3: Isolar k². k² = 144, o que dá dois resultados reais: k = 12 ou k = −12.\nConclusão: Existem dois valores possíveis para k (12 e −12), não um único valor. O erro do item vem do descuido de tirar √144 e lembrar apenas do número positivo.\nRegra rápida: Quando a incógnita está ao quadrado (k² = número positivo), sempre há duas soluções, uma positiva e outra negativa.",
+  "pegadinha": "Extrair √144 = 12 e esquecer que (−12)² também resulta em 144.",
+  "conhecimento": "A condição Δ = 0 com o parâmetro em b produz equação do tipo k² = constante, admitindo valores opostos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-04",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Discriminante",
+  "subassunto": "Duas raízes reais e distintas (Δ > 0) com parâmetro no termo independente",
+  "dificuldade": 5,
+  "raciocinio": "Impor Δ > 0 estritamente (sem o igual) e distribuir o sinal de −4 sobre todo o termo c = m + 2.",
+  "enunciado": "Na equação x² − 6x + (m + 2) = 0, em que m é um número inteiro, o maior valor de m para que existam duas raízes reais e distintas é igual a 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa ponte com limite estritamente abaixo de 7 toneladas: um caminhão de 7 toneladas exatas já não passa, então o maior peso inteiro permitido é 6.\nFórmula: Δ = b² − 4 × a × c, com a = 1, b = −6 e c = m + 2. Para duas raízes reais e distintas, é obrigatório ter Δ > 0 (estritamente maior que zero).\nPasso 1: Substituir os coeficientes na fórmula do discriminante. Δ = (−6)² − 4 × 1 × (m + 2).\nPasso 2: Aplicar a multiplicação nos dois termos dentro dos parênteses. Δ = 36 − 4m − 8 = 28 − 4m.\nPasso 3: Impor Δ > 0. 28 − 4m > 0 dá 28 > 4m, logo m < 7.\nPasso 4: Como m é inteiro e precisa ser menor que 7, o maior valor possível é m = 6.\nConclusão: Para m = 6, Δ = 4 > 0 (raízes 2 e 4); já para m = 7, Δ = 0 e as raízes ficam iguais. A afirmação confere.\nRegra rápida: Raízes distintas exigem Δ > 0 sem incluir o zero; quando m < 7, o maior inteiro é 6.",
+  "pegadinha": "Usar Δ ≥ 0 e aceitar m = 7, caso em que Δ zera e as raízes deixam de ser distintas.",
+  "conhecimento": "Duas raízes reais e distintas exigem Δ > 0 estritamente, excluindo o valor que anula o discriminante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Discriminante",
+  "subassunto": "Ausência de raízes reais (Δ < 0) com coeficientes negativos",
+  "dificuldade": 5,
+  "raciocinio": "Controlar os três sinais negativos em −4ac para não inverter o sinal de 8k na desigualdade Δ < 0.",
+  "enunciado": "A equação −2x² + 6x − k = 0 não possui nenhuma raiz real somente quando o parâmetro real k é estritamente maior que 4,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma conta bancária que começa com R$ 36 e perde R$ 8 por tarifa; ela só fica no vermelho quando o total de tarifas passa de 36.\nFórmula: Δ = b² − 4 × a × c, em que a = −2, b = 6 e c = −k. Uma equação do 2º grau não possui raízes reais quando Δ < 0.\nPasso 1: Calcular o produto 4 × a × c com cuidado nos sinais. 4 × (−2) × (−k) = +8k.\nPasso 2: Montar o discriminante subtraindo esse valor de b². Δ = 6² − (+8k) = 36 − 8k.\nPasso 3: Impor Δ < 0. 36 − 8k < 0 dá 36 < 8k, logo k > 36 ÷ 8, ou seja, k > 4,5.\nConclusão: Para k = 4,5, Δ = 0 e existe raiz real; para k < 4,5, Δ > 0 e existem duas raízes reais. Logo, não há raiz real somente quando k > 4,5.\nRegra rápida: Com três sinais de menos em −4ac, o resultado continua negativo; confira cada sinal passo a passo.",
+  "pegadinha": "Errar o jogo de sinais em −4 × (−2) × (−k) e trocar −8k por +8k, além de desconfiar da palavra “somente”.",
+  "conhecimento": "A equação não admite raiz real se, e somente se, Δ < 0, respeitando os sinais de a e c no cálculo de −4ac.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-06",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Raiz e coeficiente desconhecido",
+  "subassunto": "Substituição da raiz conhecida e determinação da segunda raiz",
+  "dificuldade": 5,
+  "raciocinio": "Substituir x = −2 para descobrir p e, depois, manter o sinal negativo ao calcular a segunda raiz pelo produto.",
+  "enunciado": "Se −2 é uma das raízes reais da equação 2x² − px + 6 = 0, então o coeficiente real p vale −7 e a outra raiz da equação é igual a 1,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Saber uma raiz é ter uma chave que abre a fechadura: ao colocá-la no lugar de x, a equação zera e revela o coeficiente escondido.\nFórmula: Na equação ax² + bx + c = 0, a raiz zera a expressão e o produto das raízes vale x₁ × x₂ = c ÷ a.\nPasso 1: Trocar x por −2 em 2x² − px + 6 = 0. 2 × (−2)² − p × (−2) + 6 = 0.\nPasso 2: Resolver os sinais e achar p. 2 × 4 + 2p + 6 = 0 vira 14 + 2p = 0, logo p = −7.\nPasso 3: Reescrever a equação com p = −7. 2x² − (−7)x + 6 = 0 vira 2x² + 7x + 6 = 0.\nPasso 4: Usar o produto das raízes para achar x₂. (−2) × x₂ = 6 ÷ 2 = 3, logo x₂ = 3 ÷ (−2) = −1,5.\nConclusão: A primeira parte (p = −7) bate, mas a outra raiz é −1,5, e não 1,5. O número 1,5 surge ao dividir 3 por 2 esquecendo o sinal negativo de −2.\nRegra rápida: Quando o produto das raízes é positivo e uma raiz é negativa, a outra raiz também é negativa.",
+  "pegadinha": "Confirmar corretamente que p = −7 e baixar a guarda no sinal da segunda raiz, aceitando 1,5 em vez de −1,5.",
+  "conhecimento": "Substituir uma raiz conhecida determina o coeficiente faltante, e o produto c ÷ a preserva o sinal da segunda raiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-07",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau incompleta",
+  "subassunto": "Equação sem termo independente (c = 0) e perda da raiz nula",
+  "dificuldade": 5,
+  "raciocinio": "Expandir, passar tudo para o mesmo lado e colocar x em evidência, sem dividir os dois lados por x.",
+  "enunciado": "No conjunto dos números reais, a equação 3x(x − 2) = 9x admite como solução exclusivamente o valor x = 5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Cortar x dos dois lados de uma equação é como fechar uma porta sem conferir se havia alguém atrás dela: você joga fora a resposta x = 0.\nFórmula: Equação incompleta sem termo independente (ax² + bx = 0) se resolve colocando x em evidência: x(ax + b) = 0, dando x = 0 ou x = −b ÷ a.\nPasso 1: Multiplicar o parêntese. 3x(x − 2) = 9x vira 3x² − 6x = 9x.\nPasso 2: Trazer tudo para o lado esquerdo. 3x² − 6x − 9x = 0 vira 3x² − 15x = 0.\nPasso 3: Colocar 3x em evidência. 3x(x − 5) = 0.\nPasso 4: Igualar cada fator a zero. 3x = 0 dá x = 0; x − 5 = 0 dá x = 5.\nConclusão: O conjunto solução real é {0, 5}, não apenas 5. O erro do item ocorre ao dividir os dois lados por x logo no início, apagando a raiz nula.\nRegra rápida: Nunca corte a incógnita x dos dois lados; passe tudo para um lado e fatore.",
+  "pegadinha": "Cancelar o x dos dois lados de 3x(x − 2) = 9x, perdendo a raiz x = 0.",
+  "conhecimento": "Toda equação do 2º grau incompleta com c = 0 possui obrigatoriamente zero como uma de suas raízes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau incompleta",
+  "subassunto": "Equação sem termo em x (b = 0) e simetria das raízes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a e c com sinais contrários tornam −c ÷ a sempre positivo, gerando raízes opostas.",
+  "enunciado": "Toda equação do 2º grau incompleta da forma ax² + c = 0, com a e c reais não nulos e de sinais contrários, possui sempre duas raízes reais opostas cuja soma é nula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa gangorra equilibrada bem no centro: dois pesos iguais em lados opostos ficam à mesma distância do meio e, juntos, têm soma zero.\nRegra: Na equação incompleta ax² + c = 0 (onde b = 0), isolar x² resulta em x² = −c ÷ a. Quando a e c são não nulos e têm sinais contrários, a divisão c ÷ a é negativa, então −c ÷ a fica sempre positivo. Ao extrair a raiz quadrada de um número positivo, obtemos exatamente dois valores reais opostos, +√(−c ÷ a) e −√(−c ÷ a), cuja soma é nula.\nConclusão: Como a e c não podem ser zero e têm sinais opostos, não há exceção: as duas raízes reais sempre existem, são simétricas e somam zero.\nRegra rápida: Em ax² + c = 0, a e c com sinais contrários garantem duas raízes opostas; com sinais iguais, não há raiz real.",
+  "pegadinha": "Confundir a condição de sinais contrários com sinais iguais ou desconfiar dos termos “Toda” e “sempre”.",
+  "conhecimento": "Em ax² + c = 0 com a e c não nulos de sinais opostos, x² = −c ÷ a > 0 produz duas raízes simétricas de soma zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-09",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau incompleta",
+  "subassunto": "Equação sem termo em x (b = 0) sem solução real",
+  "dificuldade": 5,
+  "raciocinio": "Isolar x² respeitando a troca de sinais ao mudar de lado e observar que x² negativo não tem raiz real.",
+  "enunciado": "A equação incompleta 5x² + 12 = x² − 4 admite, no conjunto dos números reais, duas raízes simétricas, iguais a −2 e 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine tentar montar um piso quadrado com área negativa: no mundo real, multiplicar qualquer número por ele mesmo nunca gera resultado negativo.\nFórmula: Na equação incompleta ax² + c = 0, isolamos x² = −c ÷ a. Só existem raízes reais quando −c ÷ a ≥ 0.\nPasso 1: Juntar os termos com x² à esquerda e os números à direita, trocando o sinal de quem muda de lado. 5x² − x² = −4 − 12.\nPasso 2: Simplificar os dois lados. 4x² = −16.\nPasso 3: Dividir por 4. x² = −16 ÷ 4 = −4.\nConclusão: Nenhum número real ao quadrado vale −4, logo não existe raiz real. As raízes −2 e 2 só aparecem para quem erra o sinal ao passar o 12 ou o −4 de lado e chega em 4x² = 16.\nRegra rápida: Depois de isolar x², olhe o sinal do outro lado: se for negativo, pare, pois não há raiz real.",
+  "pegadinha": "Trocar o sinal de −4 ou esquecer de trocar o de +12 ao isolar x², obtendo x² = 4 em vez de x² = −4.",
+  "conhecimento": "Na equação incompleta ax² + c = 0, se o isolamento resulta em x² < 0, o conjunto solução nos reais é vazio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-10",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Soma e produto das raízes",
+  "subassunto": "Soma dos inversos das raízes em equação fora de ordem",
+  "dificuldade": 5,
+  "raciocinio": "Organizar na forma reduzida, confirmar Δ > 0 e usar S ÷ P para achar 1/x₁ + 1/x₂ sem calcular as raízes.",
+  "enunciado": "Na equação 2x² + 5 = 9x, cujas raízes reais são x₁ e x₂, o valor da soma dos inversos 1/x₁ + 1/x₂ é igual a 1,8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Somar os inversos de dois valores desconhecidos é como somar duas frações sem abrir o pacote de cada número: o atalho junta a soma em cima e o produto embaixo.\nFórmula: Em ax² + bx + c = 0, a soma é S = −b ÷ a, o produto é P = c ÷ a, e 1/x₁ + 1/x₂ = (x₁ + x₂) ÷ (x₁ × x₂) = S ÷ P.\nPasso 1: Colocar 2x² + 5 = 9x na forma reduzida. 2x² − 9x + 5 = 0 (a = 2, b = −9, c = 5).\nPasso 2: Conferir que as raízes são reais e não nulas. Δ = (−9)² − 4 × 2 × 5 = 41 > 0 e c = 5 ≠ 0.\nPasso 3: Achar soma e produto. S = −(−9) ÷ 2 = 9/2 e P = 5 ÷ 2 = 5/2.\nPasso 4: Dividir S por P. (9/2) ÷ (5/2) = 9/5 = 1,8.\nConclusão: A soma dos inversos resulta exatamente em 1,8, confirmando o enunciado.\nRegra rápida: Para 1/x₁ + 1/x₂, não precisa achar cada raiz: faça S ÷ P, que equivale a −b ÷ c.",
+  "pegadinha": "Usar b = +9 sem passar 9x para o lado esquerdo, chegando ao resultado negativo −1,8.",
+  "conhecimento": "A soma dos inversos das raízes não nulas de ax² + bx + c = 0 vale S ÷ P = −b ÷ c.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Montagem da equação do 2º grau",
+  "subassunto": "Construção de equação com coeficientes inteiros a partir de raízes fracionárias",
+  "dificuldade": 5,
+  "raciocinio": "Calcular S e P das frações, montar x² − Sx + P = 0 sem esquecer o sinal negativo em S, e multiplicar pelo denominador.",
+  "enunciado": "A equação do 2º grau com coeficientes inteiros que tem os números 2/3 e −1/2 como raízes pode ser escrita na forma reduzida 6x² + x − 2 = 0.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Montar a equação a partir das raízes é seguir uma receita de trás para frente: o cuidado está no sinal do termo do meio, que entra invertido.\nFórmula: Conhecendo a soma S = x₁ + x₂ e o produto P = x₁ × x₂, a equação fica x² − Sx + P = 0. Podemos multiplicar tudo pelo mesmo número para tirar frações.\nPasso 1: Somar as raízes 2/3 e −1/2. S = 2/3 − 1/2 = 4/6 − 3/6 = 1/6.\nPasso 2: Multiplicar as raízes. P = (2/3) × (−1/2) = −2/6 = −1/3.\nPasso 3: Montar x² − Sx + P = 0. x² − (1/6)x − 1/3 = 0.\nPasso 4: Multiplicar todos os termos por 6. 6x² − x − 2 = 0.\nConclusão: A equação correta é 6x² − x − 2 = 0, e não 6x² + x − 2 = 0. O sinal de + antes do x surge quando se esquece o sinal de menos da fórmula x² − Sx + P = 0.\nRegra rápida: Na hora de montar a equação pelas raízes, troque o sinal da soma e mantenha o sinal do produto.",
+  "pegadinha": "Escrever x² + Sx + P = 0 em vez de x² − Sx + P = 0, invertendo o sinal do coeficiente b.",
+  "conhecimento": "A equação do 2º grau de raízes conhecidas segue x² − Sx + P = 0, podendo ser multiplicada por constante não nula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-12",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas com equação do 2º grau",
+  "subassunto": "Modelagem de repartição e interpretação da raiz positiva",
+  "dificuldade": 5,
+  "raciocinio": "Equacionar a diferença de cones por posto, resolver a equação do 2º grau e calcular 120 ÷ n ao final.",
+  "enunciado": "Em uma operação rodoviária, 120 cones foram repartidos igualmente entre n postos de fiscalização. Se houvesse 2 postos a mais, cada posto receberia 3 cones a menos. Nessa situação, cada posto recebeu inicialmente 15 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Repartir 120 cones entre postos é como dividir uma pizza: se chegam 2 pessoas a mais, cada uma ganha menos fatias, e essa diferença monta a equação.\nFórmula: No início, cada posto recebe 120 ÷ n cones; com n + 2 postos, recebe 120 ÷ (n + 2). A equação final usa Δ = b² − 4ac e n = (−b ± √Δ) ÷ (2a).\nPasso 1: Escrever a diferença de 3 cones. 120 ÷ n − 120 ÷ (n + 2) = 3.\nPasso 2: Multiplicar tudo por n(n + 2). 120(n + 2) − 120n = 3n(n + 2), logo 3n² + 6n − 240 = 0.\nPasso 3: Dividir por 3. n² + 2n − 80 = 0.\nPasso 4: Achar n. Δ = 4 + 320 = 324 (√324 = 18); n₁ = (−2 + 18) ÷ 2 = 8 e n₂ = −10 (descartado).\nPasso 5: Achar os cones iniciais por posto. 120 ÷ 8 = 15 cones.\nConclusão: Com 8 postos são 15 cones cada e, com 10 postos, 12 cones (3 a menos), confirmando o enunciado.\nRegra rápida: Após achar a raiz positiva, confira se o item pede x ou uma conta feita com x.",
+  "pegadinha": "Parar na raiz n = 8 e achar que o item errou ao dizer 15, ou confundir os 15 cones iniciais com os 12 da hipótese.",
+  "conhecimento": "Problemas modelados por equação do 2º grau exigem descartar raízes incompatíveis com o contexto e retornar à grandeza pedida.",
+  "origem": "inedita"
  }
 ];

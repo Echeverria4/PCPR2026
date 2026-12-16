@@ -4623,5 +4623,965 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "pegadinha": "Criar uma ordem que a lei não criou.",
   "conhecimento": "Fronteira e prevenção: as duas são prioridade.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-01-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Fontes das competências",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma substitui ou acrescenta.",
+  "enunciado": "O Decreto 11.348/2023 reuniu todas as competências da PRF e, por isso, substituiu as previstas no CTB e no Decreto 1.655/1995.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58 do Anexo I manda a PRF exercer as competências da CF, do art. 20 do CTB e do Decreto 1.655/1995 e, depois, lista outras. As fontes se somam.",
+  "pegadinha": "Pensar que o decreto mais novo apaga os demais.",
+  "conhecimento": "Competências da PRF: CF, CTB e dois decretos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-02-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Termo circunstanciado",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do art. 58 do decreto de 2023.",
+  "enunciado": "O Decreto 11.348/2023 atribui à PRF a lavratura do termo circunstanciado nas infrações de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 58 do Anexo I cita o termo do art. 69 da Lei 9.099/1995 entre as competências específicas da PRF. O termo segue para o Juizado Especial Criminal.",
+  "pegadinha": "Achar que só o delegado pode lavrar o termo.",
+  "conhecimento": "PRF pode lavrar termo circunstanciado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-03-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Identidade funcional",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que vale sempre do que vale em serviço.",
+  "enunciado": "A identidade funcional garante ao policial rodoviário federal, mesmo de folga, prioridade em todos os tipos de transporte e comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º do Decreto 1.655/1995 dá essa prioridade só quando o policial está em serviço. O livre porte de arma não traz essa condição no texto, embora siga a legislação em vigor.",
+  "pegadinha": "Esquecer a expressão “quando em serviço”.",
+  "conhecimento": "Prioridade de transporte: só em serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-04-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Suspensão do direito de dirigir",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a suspensão vem da infração ou dos pontos.",
+  "enunciado": "A PRF aplica a suspensão do direito de dirigir quando a infração já traz essa penalidade de forma específica, e comunica a medida ao órgão máximo executivo de trânsito da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a competência do art. 20, XII, do CTB, incluída pela Lei 14.071/2020. A suspensão por soma de pontos não está nesse inciso.",
+  "pegadinha": "Achar que só o DETRAN suspende.",
+  "conhecimento": "Suspensão específica: a PRF aplica e comunica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-05-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Sinistros",
+  "dificuldade": 5,
+  "raciocinio": "Ver de que tipo de perícia se fala.",
+  "enunciado": "Nos sinistros em rodovia federal, a PRF faz o socorro e o levantamento do local, mas não pode realizar perícia, que é tarefa só da polícia judiciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, XIII, do CTB atribui à PRF a perícia administrativa nos locais de sinistros. Ela também coleta dados e estuda as causas (VII).",
+  "pegadinha": "Confundir perícia administrativa com perícia criminal.",
+  "conhecimento": "PRF: socorro, levantamento, estudo e perícia administrativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-06-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Direito de vizinhança",
+  "dificuldade": 5,
+  "raciocinio": "Ver o local e a falta de autorização.",
+  "enunciado": "A PRF pode promover a interdição de um quiosque erguido sem autorização junto à pista de rodovia federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, VI, do CTB manda a PRF zelar pelas normas do direito de vizinhança e promover a interdição de construções e instalações não autorizadas. O Decreto 1.655/1995 repete a regra.",
+  "pegadinha": "Achar que só o Município pode agir.",
+  "conhecimento": "Obra sem autorização na rodovia: a PRF promove a interdição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-07-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Escolta de autoridades",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a lista do inciso VIII.",
+  "enunciado": "As escoltas da PRF nos deslocamentos de autoridades alcançam só as nacionais, ficando os chefes de Estado estrangeiros a cargo de outros órgãos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, VIII, do Decreto 1.655/1995 cita também chefes de Estado e diplomatas estrangeiros. A PRF atua quando necessário e sob a coordenação do órgão competente.",
+  "pegadinha": "Limitar a lista ao Presidente e aos ministros.",
+  "conhecimento": "Escolta da PRF: autoridades nacionais e estrangeiras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-08-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Tráfico de menores",
+  "dificuldade": 5,
+  "raciocinio": "Ligar a rodovia federal à proteção da criança.",
+  "enunciado": "Cabe à PRF fiscalizar e controlar o tráfico de menores nas rodovias federais, adotando as providências do ECA.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A competência está no art. 1º, IX, do Decreto 1.655/1995. Ela se aplica, por exemplo, à fiscalização de ônibus com criança sem autorização de viagem.",
+  "pegadinha": "Deixar o assunto só para o Conselho Tutelar.",
+  "conhecimento": "PRF fiscaliza o tráfico de menores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-09-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Escolta de carga",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os verbos do inciso V.",
+  "enunciado": "Pelo CTB, o credenciamento dos serviços de escolta de carga indivisível nas rodovias federais cabe ao órgão rodoviário, e à PRF só resta fiscalizar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, V, do CTB atribui à PRF credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança no transporte de carga indivisível.",
+  "pegadinha": "Entregar o credenciamento ao órgão rodoviário.",
+  "conhecimento": "PRF credencia e fiscaliza a escolta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-10-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Repressão ao contrabando",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a lista do inciso X.",
+  "enunciado": "A apreensão, pela PRF, de cigarros estrangeiros proibidos em rodovia federal está de acordo com a sua atuação na prevenção e na repressão ao contrabando.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, X, do Decreto 1.655/1995 manda a PRF colaborar e atuar contra vários crimes, entre eles o contrabando, o descaminho e o tráfico de drogas.",
+  "pegadinha": "Limitar a PRF às infrações de trânsito.",
+  "conhecimento": "PRF atua também contra crimes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-11-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Emissão de poluentes",
+  "dificuldade": 5,
+  "raciocinio": "Separar fiscalização de apoio.",
+  "enunciado": "A PRF só pode fiscalizar a fumaça excessiva de um caminhão se um órgão ambiental pedir o seu apoio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Fiscalizar o nível de poluentes e ruído dos veículos é competência da própria PRF (art. 20, XI, do CTB). O pedido só é necessário para o apoio às ações específicas dos órgãos ambientais.",
+  "pegadinha": "Estender a exigência do pedido a toda a fiscalização.",
+  "conhecimento": "Fiscaliza por conta própria; apoia quando pedem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-12-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Previsão constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada palavra do § 2º.",
+  "enunciado": "A CF define a PRF como órgão permanente, organizado e mantido pela União e estruturado em carreira, voltado ao patrulhamento ostensivo das rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o texto do art. 144, § 2º, da CF. Ele fala em patrulhamento ostensivo, e não em investigação de crimes.",
+  "pegadinha": "Trocar patrulhamento por polícia judiciária.",
+  "conhecimento": "PRF: permanente, da União, em carreira, ostensiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-10-13-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Áreas de interesse da União",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lista está completa.",
+  "enunciado": "Pelo Decreto 11.348/2023, a atuação da PRF contra crimes limita-se às rodovias e estradas federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, I, do Anexo I inclui também as áreas de interesse da União. Nelas, a PRF pode planejar, coordenar e executar policiamento, prevenção e repressão de crimes.",
+  "pegadinha": "Ficar só com a parte das rodovias.",
+  "conhecimento": "Rodovias, estradas federais e áreas de interesse da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-009-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Excesso de peso no CTB",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as duas listas.",
+  "enunciado": "No CTB, a competência para fiscalizar e autuar o excesso de peso aparece de forma expressa para os órgãos executivos rodoviários, mas não na lista da PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A previsão está no art. 21, VIII. O art. 20, que trata da PRF, não traz inciso igual. A questão compara só o texto dos dois artigos.",
+  "pegadinha": "Procurar o peso no art. 20.",
+  "conhecimento": "Peso e dimensões: art. 21, VIII.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-010-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Estudos de sinistros",
+  "dificuldade": 5,
+  "raciocinio": "Separar operação de obra.",
+  "enunciado": "Ao descobrir que os sinistros de um trecho vêm do traçado da curva, a PRF deve refazer a sinalização e a pista, segundo o CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF elabora o estudo, adota ou indica medidas operacionais preventivas e o encaminha ao órgão rodoviário federal (art. 20, VII, do CTB). Quem corrige o traçado e a sinalização é esse órgão.",
+  "pegadinha": "Dar à PRF a tarefa de fazer obras.",
+  "conhecimento": "PRF estuda e encaminha; o órgão rodoviário corrige.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-011-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Suspensão por pontos",
+  "dificuldade": 5,
+  "raciocinio": "Ver de onde veio a suspensão.",
+  "enunciado": "A PRF aplica a suspensão do direito de dirigir sempre que o condutor atinge o limite de pontos com infrações cometidas em rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, XII, do CTB só dá à PRF a suspensão prevista de forma específica para a infração. A suspensão por pontos cabe ao órgão de trânsito do Estado que registra a habilitação.",
+  "pegadinha": "Juntar os dois tipos de suspensão.",
+  "conhecimento": "PRF: suspensão específica, e não por pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-011-2",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Suspensão pelos órgãos rodoviários",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os dois artigos.",
+  "enunciado": "A competência para aplicar a suspensão prevista de forma específica na infração foi dada à PRF e também aos órgãos executivos rodoviários, cada um na sua circunscrição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.071/2020 incluiu a mesma regra no art. 20, XII, e no art. 21, XV, do CTB. Nos dois casos, a aplicação é comunicada ao órgão máximo executivo de trânsito da União.",
+  "pegadinha": "Achar que a competência é só da PRF.",
+  "conhecimento": "Suspensão específica: arts. 20 e 21.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-012-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Perícia administrativa",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a palavra “perícia” em cada artigo.",
+  "enunciado": "O CTB atribui de forma expressa à PRF a perícia administrativa nos locais de sinistros, sem repetir essa tarefa na lista dos órgãos executivos rodoviários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A perícia está no art. 20, XIII. O art. 21, IV, fala em coletar dados e elaborar estudos sobre os sinistros, mas não em perícia no local.",
+  "pegadinha": "Igualar estudo de sinistros a perícia no local.",
+  "conhecimento": "Perícia administrativa: art. 20, da PRF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-013-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Valores arrecadados",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a lista está inteira.",
+  "enunciado": "Pelo CTB, a PRF arrecada os valores de escolta de veículos com cargas superdimensionadas, mas não os de cargas perigosas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, III, inclui a escolta de veículos de cargas superdimensionadas ou perigosas. Também cita as multas que a PRF aplica e os valores de estadia e remoção.",
+  "pegadinha": "Retirar uma parte da lista.",
+  "conhecimento": "Escolta: cargas superdimensionadas ou perigosas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-014-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Medidas emergenciais",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem pede e quem faz.",
+  "enunciado": "Quando a erosão toma parte da pista de rodovia federal, a PRF pode solicitar ao órgão rodoviário medidas emergenciais para garantir a livre circulação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 20, VI, do CTB, repetida no art. 1º, VII, do Decreto 1.655/1995. A PRF solicita, e o órgão rodoviário executa a obra.",
+  "pegadinha": "Achar que a PRF deve consertar a pista.",
+  "conhecimento": "PRF solicita; o órgão rodoviário executa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-015-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Carga especial e vistoria",
+  "dificuldade": 5,
+  "raciocinio": "Dividir as tarefas entre os dois artigos.",
+  "enunciado": "Na viagem de uma turbina por rodovia federal, cabe à PRF vistoriar o veículo com autorização especial e fixar os requisitos técnicos da circulação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A vistoria e os requisitos técnicos cabem ao órgão executivo rodoviário (art. 21, XIV, do CTB). A PRF credencia a escolta e adota medidas de segurança (art. 20, V).",
+  "pegadinha": "Passar toda a operação para a PRF.",
+  "conhecimento": "Escolta: PRF. Vistoria técnica: órgão rodoviário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-016-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Apoio aos órgãos ambientais",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão “quando solicitado”.",
+  "enunciado": "O CTB condiciona o apoio da PRF às ações específicas dos órgãos ambientais à existência de solicitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, XI, fala em dar apoio “quando solicitado”. Já a fiscalização de poluentes e ruído dos veículos é tarefa direta da PRF, sem depender de pedido.",
+  "pegadinha": "Aplicar ao apoio a regra da fiscalização.",
+  "conhecimento": "Apoio ambiental: quando solicitado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-017-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Escolta de autoridades",
+  "dificuldade": 5,
+  "raciocinio": "Procurar as condições no inciso.",
+  "enunciado": "As medidas de segurança e as escoltas da PRF nos deslocamentos de ministros de Estado são obrigatórias em toda viagem e feitas sob a coordenação da própria PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, VIII, do Decreto 1.655/1995 diz “quando necessário” e “sob a coordenação do órgão competente”. A medida não é automática em toda viagem.",
+  "pegadinha": "Ignorar as duas condições do texto.",
+  "conhecimento": "Escolta: se necessária, com coordenação do órgão competente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-018-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Tráfico de menores",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as duas listas.",
+  "enunciado": "A fiscalização e o controle do tráfico de menores nas rodovias federais estão no Decreto 1.655/1995, e não na lista de competências da PRF no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A previsão está no art. 1º, IX, do decreto, que remete às providências do ECA. O art. 20 do CTB trata do trânsito e não traz inciso igual.",
+  "pegadinha": "Procurar no CTB o que está só no decreto.",
+  "conhecimento": "Tráfico de menores: Decreto 1.655/1995.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-019-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Franco acesso",
+  "dificuldade": 5,
+  "raciocinio": "Ver o limite escrito no texto.",
+  "enunciado": "A identidade funcional dá ao policial rodoviário federal franco acesso aos locais sob fiscalização do órgão, nos termos da legislação em vigor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 2º do Decreto 1.655/1995, ao lado do livre porte de arma. O acesso se refere aos locais sob fiscalização do órgão, e não a qualquer lugar.",
+  "pegadinha": "Ampliar o acesso a todo lugar.",
+  "conhecimento": "Franco acesso: locais fiscalizados pelo órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-020-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Investigações sobre sinistros",
+  "dificuldade": 5,
+  "raciocinio": "Ver a finalidade escrita no inciso.",
+  "enunciado": "Ao citar “investigações”, o Decreto 1.655/1995 deu à PRF a função de polícia judiciária nos crimes cometidos em rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As investigações do art. 1º, V, servem para esclarecer os acidentes de trânsito. A função de polícia judiciária é da polícia federal e das polícias civis (art. 144, §§ 1º, IV, e 4º, da CF).",
+  "pegadinha": "Ler a palavra “investigações” fora do contexto.",
+  "conhecimento": "Investigação do decreto: esclarecer acidentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-021-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Lista de crimes",
+  "dificuldade": 5,
+  "raciocinio": "Ler o final do inciso.",
+  "enunciado": "A PRF não pode atuar contra crime que não esteja citado no Decreto 1.655/1995, pois a lista do art. 1º, X, é fechada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso termina com “demais crimes previstos em leis”, o que deixa a lista aberta. Os crimes citados, como o tráfico e o roubo de veículos, são exemplos.",
+  "pegadinha": "Ver a lista como completa.",
+  "conhecimento": "Inciso X: lista aberta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-021-2",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Crimes contra os costumes",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a data do decreto com a da lei.",
+  "enunciado": "Os crimes “contra os costumes”, citados no Decreto 1.655/1995, correspondem hoje aos crimes contra a dignidade sexual do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.015/2009 mudou o nome desse grupo de crimes no Código Penal. O decreto é de 1995 e ficou com a expressão antiga.",
+  "pegadinha": "Achar que a competência sumiu com a mudança do nome.",
+  "conhecimento": "Costumes virou dignidade sexual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-022-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Obra não autorizada",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma exige ordem judicial.",
+  "enunciado": "Diante de um galpão erguido sem autorização rente à rodovia federal, a PRF deve esperar ordem judicial, pois não lhe cabe promover a interdição de obras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, VII, do Decreto 1.655/1995 e o art. 20, VI, do CTB mandam a PRF promover a interdição de construções, obras e instalações não autorizadas. Os textos não condicionam isso a uma ordem judicial.",
+  "pegadinha": "Criar uma condição que o texto não traz.",
+  "conhecimento": "Obra não autorizada: a PRF promove a interdição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-023-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Data do decreto",
+  "dificuldade": 5,
+  "raciocinio": "Pôr as normas em ordem de data.",
+  "enunciado": "O Decreto 1.655/1995 é posterior ao CTB e, por isso, já chama os acidentes de sinistros de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O CTB é de 1997, e o decreto veio dois anos antes. A palavra “sinistro” entrou no CTB com a Lei 14.599/2023, e o decreto ainda fala em acidentes.",
+  "pegadinha": "Não comparar as datas.",
+  "conhecimento": "Decreto 1995, CTB 1997, “sinistro” 2023.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-024-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Arrecadação de valores",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o que é igual e o que muda.",
+  "enunciado": "Tanto o CTB quanto o Decreto 1.655/1995 preveem que a PRF arrecade valores de estadia e remoção de veículos, objetos e animais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A previsão está no inciso III do art. 20 do CTB e no inciso III do art. 1º do decreto. Na escolta, o decreto fala em cargas “excepcionais”, e o CTB, em “superdimensionadas ou perigosas”.",
+  "pegadinha": "Achar que a diferença na escolta vale para a estadia e a remoção.",
+  "conhecimento": "Estadia e remoção: nos dois textos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-prf14-q56-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Atendimento e salvamento",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o inciso IV das duas normas.",
+  "enunciado": "Executar serviços de prevenção, atendimento de acidentes e salvamento de vítimas nas rodovias federais é competência da PRF prevista no Decreto 1.655/1995.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A previsão está no art. 1º, IV. O art. 20, IV, do CTB traz tarefa parecida: levantamento dos locais de sinistros, atendimento, socorro e salvamento de vítimas.",
+  "pegadinha": "Achar que o socorro é tarefa só dos bombeiros.",
+  "conhecimento": "PRF também atende e salva vítimas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-prf14-q57-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Política Nacional de Trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o verbo da competência.",
+  "enunciado": "Pelo CTB, cabe à PRF estabelecer a Política Nacional de Trânsito e fiscalizar o seu cumprimento pelos demais órgãos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF implementa as medidas da Política Nacional de Segurança e Educação de Trânsito (art. 20, VIII). Quem cria as diretrizes da Política Nacional de Trânsito é o Contran (art. 12).",
+  "pegadinha": "Trocar implementar por estabelecer.",
+  "conhecimento": "Contran define; PRF implementa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-leg-prf14-q59-1",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Multas, estadia e remoção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o inciso III inteiro.",
+  "enunciado": "Além de aplicar e arrecadar multas, a PRF arrecada os valores de estadia e remoção de veículos nas rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, III, do CTB e o art. 1º, III, do Decreto 1.655/1995 trazem essa competência. Ela inclui também a remoção de objetos e animais.",
+  "pegadinha": "Limitar a arrecadação às multas.",
+  "conhecimento": "Multas, estadia, remoção e escolta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-01-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Menor potencial ofensivo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a pena máxima do crime.",
+  "enunciado": "Dirigir sem habilitação gerando perigo de dano é infração de menor potencial ofensivo, sujeita a termo circunstanciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 309 do CTB tem pena máxima de um ano. A Lei 9.099/1995 considera de menor potencial as contravenções e os crimes com pena máxima de até 2 anos (art. 61).",
+  "pegadinha": "Achar que todo crime de trânsito gera auto de prisão.",
+  "conhecimento": "Pena máxima de até 2 anos: menor potencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-02-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Prisão e fiança",
+  "dificuldade": 5,
+  "raciocinio": "Ver se ele assumiu o compromisso.",
+  "enunciado": "Lavrado o termo circunstanciado, o autor que se compromete a comparecer ao Juizado só é liberado depois de pagar fiança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Assumido o compromisso ou feito o encaminhamento imediato, não se impõe prisão em flagrante nem se exige fiança (art. 69, parágrafo único, da Lei 9.099/1995).",
+  "pegadinha": "Trazer a fiança do procedimento comum.",
+  "conhecimento": "Compromisso de comparecer: sem prisão e sem fiança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-03-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Composição dos danos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve homologação.",
+  "enunciado": "Na lesão culposa no trânsito sem álcool, racha ou grande excesso de velocidade, o acordo homologado sobre a indenização faz a vítima perder o direito de representar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O acordo homologado vale como renúncia à representação (art. 74 da Lei 9.099/1995, aplicado pelo art. 291, § 1º, do CTB). Se não for pago, a vítima o executa no juízo cível.",
+  "pegadinha": "Achar que a falta de pagamento reabre a ação penal.",
+  "conhecimento": "Acordo homologado: renúncia e título para cobrar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-04-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Lesão culposa com álcool",
+  "dificuldade": 5,
+  "raciocinio": "Procurar uma das três exceções.",
+  "enunciado": "O motorista alcoolizado que causa lesão corporal culposa só pode ser processado se a vítima representar contra ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com álcool, racha ou velocidade superior à máxima em mais de 50 km/h, não se aplicam a composição, a transação nem a representação (art. 291, § 1º, do CTB). Deve haver inquérito policial (§ 2º).",
+  "pegadinha": "Usar a regra geral da lesão culposa.",
+  "conhecimento": "Álcool: sem representação e com inquérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-05-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Representação na audiência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o prazo legal terminou.",
+  "enunciado": "A vítima que não representa na audiência preliminar ainda pode fazê-lo depois, enquanto não terminar o prazo legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 75, parágrafo único, da Lei 9.099/1995 diz que o silêncio na audiência não gera decadência. O direito pode ser exercido no prazo previsto em lei.",
+  "pegadinha": "Tratar a audiência como a última chance.",
+  "conhecimento": "Não representou na audiência: ainda pode, no prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-06-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Nova transação penal",
+  "dificuldade": 5,
+  "raciocinio": "Contar o tempo desde a primeira.",
+  "enunciado": "Quem aceitou transação penal há três anos pode receber outra, desde que tenha pagado a multa da primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 76, § 2º, II, da Lei 9.099/1995 impede nova transação a quem já teve o benefício nos últimos cinco anos. Pagar a multa não reduz esse prazo.",
+  "pegadinha": "Achar que o pagamento libera um novo benefício.",
+  "conhecimento": "Transação: uma a cada 5 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-07-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Efeitos da transação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que não houve julgamento de culpa.",
+  "enunciado": "A pena aplicada na transação penal não gera reincidência, e o registro dela serve só para impedir novo benefício no prazo de cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que dizem os §§ 4º e 6º do art. 76 da Lei 9.099/1995. Ela também não tem efeitos civis: a vítima deve buscar a reparação no juízo cível.",
+  "pegadinha": "Tratar a transação como condenação.",
+  "conhecimento": "Transação: sem reincidência e sem efeito civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-08-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Denúncia oral",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Juizado busca simplicidade.",
+  "enunciado": "No Juizado Especial Criminal, a denúncia por lesão corporal só pode ser oferecida depois do exame de corpo de delito feito por perito oficial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 77, § 1º, da Lei 9.099/1995 dispensa o exame quando a materialidade estiver provada por boletim médico ou prova equivalente. A denúncia é oral e se baseia no termo, sem inquérito.",
+  "pegadinha": "Aplicar a exigência do procedimento comum.",
+  "conhecimento": "Boletim médico basta para a denúncia no Juizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-09-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Acusado não encontrado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a citação pessoal foi possível.",
+  "enunciado": "Se o acusado não é encontrado para a citação, o juiz do Juizado envia as peças ao juízo comum, já que ali não se usa o edital.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 66 da Lei 9.099/1995 prevê citação pessoal, no próprio Juizado ou por mandado. Sem encontrar o acusado, o caso segue para o juízo comum.",
+  "pegadinha": "Pensar em citação por edital no Juizado.",
+  "conhecimento": "Juizado não cita por edital.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-10-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Apelação",
+  "dificuldade": 5,
+  "raciocinio": "Ver onde o processo corre.",
+  "enunciado": "No Juizado Especial Criminal, a apelação é apresentada em cinco dias, e as razões podem ser entregues depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo é de dez dias, com petição escrita que já traz as razões e o pedido (art. 82, § 1º, da Lei 9.099/1995). Cinco dias é o prazo da apelação no CPP.",
+  "pegadinha": "Usar o prazo do procedimento comum.",
+  "conhecimento": "Juizado: 10 dias, já com as razões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-11-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Suspensão do processo",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual pena cada benefício considera.",
+  "enunciado": "A embriaguez ao volante admite, em tese, a suspensão condicional do processo, embora não seja infração de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A suspensão depende da pena mínima de até um ano (art. 89 da Lei 9.099/1995), e o art. 306 do CTB tem mínima de seis meses. A pena máxima é de três anos, acima do limite do menor potencial.",
+  "pegadinha": "Usar a pena máxima para a suspensão do processo.",
+  "conhecimento": "Suspensão: mínima até 1 ano. Menor potencial: máxima até 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-12-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Revogação da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Trocar “será” por “poderá” e conferir.",
+  "enunciado": "A suspensão condicional do processo é revogada obrigatoriamente se o acusado passa a ser processado por contravenção penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso a revogação é facultativa (art. 89, § 4º, da Lei 9.099/1995). Ela é obrigatória quando há processo por outro crime ou falta de reparação do dano sem motivo justificado (§ 3º).",
+  "pegadinha": "Igualar crime e contravenção.",
+  "conhecimento": "Crime: será revogada. Contravenção: poderá ser.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-13-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Violência doméstica",
+  "dificuldade": 5,
+  "raciocinio": "Ver o contexto antes da pena.",
+  "enunciado": "O crime com pena máxima de até dois anos praticado com violência doméstica contra a mulher não admite transação penal nem termo circunstanciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 41 da Lei 11.340/2006 afasta a Lei 9.099/1995 nesses crimes, qualquer que seja a pena. Também não cabe a suspensão condicional do processo.",
+  "pegadinha": "Olhar só a pena máxima.",
+  "conhecimento": "Violência doméstica contra a mulher: sem Lei 9.099.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-11-14-1",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Juizados Especiais Criminais",
+  "subassunto": "Contravenção contra a União",
+  "dificuldade": 5,
+  "raciocinio": "Ver se é crime ou contravenção.",
+  "enunciado": "A contravenção penal praticada contra serviço da União é julgada pelo Juizado Especial Federal, por ser infração de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 109, IV, da CF exclui as contravenções da competência da Justiça Federal, mesmo quando atingem bens ou serviços da União. O julgamento cabe à Justiça Estadual.",
+  "pegadinha": "Ligar a União à Justiça Federal sem ver a exceção.",
+  "conhecimento": "Contravenção: sempre na Justiça Estadual, salvo foro especial.",
+  "origem": "inedita"
  }
 ];

@@ -899,5 +899,21 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-02-10",
   "fx-rlm-02-11",
   "fx-rlm-02-12"
+ ],
+ "rlm-04": [
+  "pol-rlm-08-03",
+  "pol-rlm-08-04",
+  "fx-rlm-04-01",
+  "fx-rlm-04-02",
+  "fx-rlm-04-03",
+  "fx-rlm-04-04",
+  "fx-rlm-04-05",
+  "fx-rlm-04-06",
+  "fx-rlm-04-07",
+  "fx-rlm-04-08",
+  "fx-rlm-04-09",
+  "fx-rlm-04-10",
+  "fx-rlm-04-11",
+  "fx-rlm-04-12"
  ]
 };
