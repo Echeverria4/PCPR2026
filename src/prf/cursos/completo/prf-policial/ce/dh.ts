@@ -1,0 +1,1227 @@
+// Arquivo gerado: não editar à mão (gerar_ce.py, fila do Gemini).
+// Itens Certo/Errado no estilo Cebraspe, nível 5, feitos a partir das questões de múltipla escolha do banco.
+
+import type { QuestaoCurso } from "../../tipos";
+
+export const CE_DH: QuestaoCurso[] = [
+ {
+  "id": "ce-pol-dh-01-01-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Direitos humanos e direitos fundamentais",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar onde o direito está escrito, e não o que ele protege.",
+  "enunciado": "A distinção mais aceita entre direitos humanos e direitos fundamentais está no conteúdo: aqueles protegem a dignidade da pessoa, enquanto estes se limitam a organizar a relação entre o cidadão e o Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois têm o mesmo conteúdo, que é concretizar a dignidade da pessoa. O que muda é onde estão escritos. Direitos humanos são os reconhecidos na ordem internacional, e direitos fundamentais são os positivados na ordem interna de um Estado.",
+  "pegadinha": "Procurar a diferença no conteúdo, e não no plano de positivação.",
+  "conhecimento": "Humanos no plano internacional, fundamentais no plano interno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-02-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Liberdades públicas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o direito pede abstenção ou prestação do Estado.",
+  "enunciado": "O direito de exigir do Estado vaga em hospital não se enquadra no sentido próprio da expressão “liberdades públicas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Liberdades públicas são os direitos da pessoa contra a intervenção do Estado, isto é, uma esfera em que ele não deve interferir. Pedir vaga em hospital é exigir uma prestação, típica dos direitos sociais, que ficam fora dessa expressão.",
+  "pegadinha": "Tratar “liberdades públicas” como sinônimo perfeito de direitos humanos.",
+  "conhecimento": "A expressão “liberdades públicas” deixa de fora os direitos sociais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-03-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Teoria dos quatro status",
+  "dificuldade": 5,
+  "raciocinio": "Ligar “ativo” a voto e “positivo” a prestação.",
+  "enunciado": "Pela teoria dos quatro status, o condutor que obedece à ordem de parada está em status passivo, e o ferido que exige atendimento em hospital público está em status ativo, pois pede uma ação do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Exigir uma prestação do Estado é status positivo, também chamado de civitatis. O status ativo é o de quem participa da formação da vontade do Estado, como no voto. A primeira parte está certa: obedecer é status passivo.",
+  "pegadinha": "Confundir “pedir uma ação” com “status ativo”.",
+  "conhecimento": "Passivo é obedecer, negativo é ter liberdade, positivo é pedir prestação e ativo é participar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-03-2",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Status negativo",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a pessoa está livre do Estado ou obedecendo a ele.",
+  "enunciado": "Na teoria dos quatro status, a pessoa que professa sua religião sem que o Estado interfira exemplifica o status negativo, e não o passivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No status negativo, a pessoa tem um espaço de liberdade em que o Estado não pode interferir. No status passivo, ocorre o contrário: ela está sujeita às ordens do Estado, como quem cumpre uma determinação legal.",
+  "pegadinha": "Confundir negativo com passivo, porque os dois parecem falta de ação.",
+  "conhecimento": "Status negativo é liberdade diante do Estado, e passivo é sujeição a ele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-04-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Direitos de participação",
+  "dificuldade": 5,
+  "raciocinio": "Procurar no exemplo o “não impedir” e o “organizar”.",
+  "enunciado": "O direito ao voto tem natureza mista, porque exige que o Estado não impeça o eleitor de votar e, ao mesmo tempo, que organize eleições periódicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os direitos de participação política pedem duas condutas do Estado. A primeira é a abstenção, que é não atrapalhar o voto. A segunda é a prestação, que é preparar a eleição. Daí a natureza mista.",
+  "pegadinha": "Classificar o voto só como direito de defesa.",
+  "conhecimento": "Direitos de participação exigem abstenção e prestação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-05-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Caso Lüth",
+  "dificuldade": 5,
+  "raciocinio": "Associar Lüth a “valores para toda a ordem jurídica”.",
+  "enunciado": "O caso Lüth é lembrado por ter fixado que os direitos fundamentais são apenas direitos subjetivos de defesa contra o Estado, sem efeito nas relações entre particulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O caso Lüth é conhecido pelo oposto. O tribunal reconheceu a dimensão objetiva dos direitos fundamentais, como valores que se espalham por toda a ordem jurídica. Por isso, aplicou a liberdade de expressão a um conflito entre particulares.",
+  "pegadinha": "Atribuir ao caso a tese que ele superou.",
+  "conhecimento": "Caso Lüth: dimensão objetiva e efeito entre particulares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-06-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Faceta negativa e positiva dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que predomina e o que o exemplo mostra.",
+  "enunciado": "Quando policiais organizam o trânsito para proteger uma manifestação pacífica às margens da rodovia, atendem à faceta positiva de um direito classificado, pela carga predominante, como de defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A liberdade de reunião é direito de defesa, pois o principal é o Estado não impedir. Mas ela também pede proteção, que é a faceta positiva. Na leitura objetiva, todo direito tem as duas facetas, e só muda a que predomina.",
+  "pegadinha": "Achar que direito de defesa nunca exige ação do Estado.",
+  "conhecimento": "Todo direito tem faceta negativa e positiva, em graus diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-06-2",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Diferença entre defesa e prestação",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar da separação rígida entre os dois grupos.",
+  "enunciado": "Na leitura objetiva dos direitos, a diferença entre direitos de defesa e direitos prestacionais é de natureza, de modo que os primeiros não geram custo para o Estado nem dever de agir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A diferença é de grau, não de natureza. Os direitos de defesa têm carga maior de abstenção, mas também exigem proteção e gastam recursos, como no policiamento de uma reunião pública.",
+  "pegadinha": "Trocar “grau” por “natureza”.",
+  "conhecimento": "A diferença entre os dois grupos está na carga que predomina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-07-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Estrutura dos direitos humanos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma protege contra interferência ou se garante uma prestação.",
+  "enunciado": "A garantia de que ninguém será preso senão em flagrante ou por ordem escrita e fundamentada da autoridade judiciária é exemplo de direito-pretensão, pois exige do Estado uma prestação material.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O exemplo é de direito-imunidade. A norma impede o Estado de interferir na pessoa fora das hipóteses autorizadas (art. 5º, LXI, da Constituição). O direito-pretensão é outro tipo: nele, a pessoa pode exigir algo de alguém, como a educação básica.",
+  "pegadinha": "Trocar a imunidade pela pretensão.",
+  "conhecimento": "Direito-imunidade impede a interferência de terceiros ou do Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-08-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Fundamento positivista",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que a corrente diz do que os críticos dizem.",
+  "enunciado": "Para o fundamento positivista, os valores ainda não reconhecidos em normas do Estado não são direitos humanos, o que leva à crítica de que a proteção da pessoa fica dependente da vontade do legislador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O positivismo só aceita como direito o que está escrito na norma estatal. A crítica comum é que, se a lei se calar ou for injusta, a pessoa fica sem proteção.",
+  "pegadinha": "Confundir a tese positivista com a crítica feita a ela.",
+  "conhecimento": "No positivismo, o direito depende da norma estatal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-08-2",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Fundamento jusnaturalista",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a lei cria ou só reconhece o direito.",
+  "enunciado": "Para o jusnaturalismo, os direitos humanos nascem com a norma estatal que os reconhece, razão pela qual não podem ser invocados contra lei injusta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O jusnaturalismo diz que esses direitos são anteriores e superiores ao Estado. A lei só os reconhece, não os cria. Por isso, eles podem ser invocados contra lei injusta. O item descreveu o positivismo.",
+  "pegadinha": "Colar o nome de uma corrente na ideia da outra.",
+  "conhecimento": "Jusnaturalismo: direitos anteriores e superiores ao Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-09-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Corrente negativista",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que a corrente nega: o fundamento, e não o direito.",
+  "enunciado": "A corrente que nega um fundamento único para os direitos humanos apoia-se na evolução histórica desses direitos e no fato de eles formarem um conjunto heterogêneo, sujeito a conflitos internos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os negativistas dão três razões: não há acordo sobre quais direitos entram na lista, eles mudam com a história e formam um conjunto variado, que exige ponderação. Eles negam o fundamento único, e não a existência dos direitos.",
+  "pegadinha": "Achar que negar o fundamento é negar os direitos.",
+  "conhecimento": "Historicidade e heterogeneidade são os argumentos contra o fundamento único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-10-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Elementos da dignidade",
+  "dificuldade": 5,
+  "raciocinio": "Ligar “negativo” a “não fazer” e “positivo” a “fornecer”.",
+  "enunciado": "Da dignidade da pessoa humana extraem-se um elemento positivo, que proíbe o tratamento degradante ou discriminatório, e um elemento negativo, que assegura o mínimo existencial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os nomes estão trocados. O elemento negativo é a proibição: não pode haver tratamento degradante ou discriminatório. O elemento positivo é a garantia de condições mínimas de vida, o mínimo existencial.",
+  "pegadinha": "Inverter os dois elementos.",
+  "conhecimento": "Negativo proíbe, positivo garante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-11-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Súmula Vinculante 11",
+  "dificuldade": 5,
+  "raciocinio": "Procurar primeiro a situação excepcional e só depois o documento.",
+  "enunciado": "O uso de algemas em preso que não resiste, não oferece risco de fuga nem perigo, adotado por rotina da equipe, é ilícito, mesmo que a rotina conste por escrito no registro da ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 11 só admite algemas em caso de resistência, de fundado receio de fuga ou de perigo à integridade física própria ou alheia. O escrito serve para justificar uma dessas situações. A rotina não é uma delas.",
+  "pegadinha": "Achar que basta registrar por escrito.",
+  "conhecimento": "Algemas exigem uma das três situações e a justificativa por escrito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-11-2",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Consequências do uso indevido de algemas",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “apenas” e lembrar do fim da súmula.",
+  "enunciado": "O uso injustificado de algemas gera apenas responsabilidade disciplinar do agente, sem reflexo sobre a validade da prisão nem sobre a responsabilidade civil do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 11 prevê mais: responsabilidade disciplinar, civil e penal do agente ou da autoridade, nulidade da prisão ou do ato processual e responsabilidade civil do Estado.",
+  "pegadinha": "Reduzir as consequências a uma só.",
+  "conhecimento": "Algema indevida: punição do agente, nulidade e responsabilidade do Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-12-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Regras e princípios",
+  "dificuldade": 5,
+  "raciocinio": "Aceitar que é princípio e negar que deixe de ser norma.",
+  "enunciado": "A razoável duração do processo, por não indicar prazo em dias, é princípio, e não norma jurídica, servindo apenas de orientação ao intérprete.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Princípio também é norma jurídica e obriga. A diferença está no modo de aplicar. Regras valem no tudo ou nada, por subsunção. Princípios são cumpridos na maior medida possível, por ponderação.",
+  "pegadinha": "Opor princípio a norma, como se princípio não obrigasse.",
+  "conhecimento": "Regras e princípios são espécies de norma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-12-2",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Conflito entre princípios",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma que cedeu continua valendo depois.",
+  "enunciado": "No conflito entre dois princípios de direitos humanos, um deles pode ceder no caso concreto sem perder a validade, ao contrário do que, em geral, ocorre no conflito entre regras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Princípios em conflito são ponderados, e o que cede continua válido para outros casos. Já no conflito entre regras, em geral uma delas é inválida ou precisa de uma exceção.",
+  "pegadinha": "Achar que o princípio afastado deixa de existir.",
+  "conhecimento": "Colisão de princípios se resolve por ponderação, e conflito de regras, no plano da validade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-01-13-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Pós-positivismo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que ele supera as duas correntes, sem voltar a nenhuma.",
+  "enunciado": "O pós-positivismo, fortalecido depois da Segunda Guerra Mundial, abandonou o direito positivo e retomou o jusnaturalismo como fundamento dos direitos humanos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O pós-positivismo reaproxima o Direito da moral, mas não abandona o direito escrito nem volta ao jusnaturalismo. Ele trata os princípios como normas que obrigam.",
+  "pegadinha": "Achar que aproximar Direito e moral é voltar ao direito natural.",
+  "conhecimento": "Pós-positivismo: Direito e moral próximos, com princípios vinculantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-021-1",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Teoria Geral",
+  "subassunto": "Plano de positivação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o item mudou o conteúdo ou só o lugar da previsão.",
+  "enunciado": "O direito à vida pode ser chamado de direito humano, quando previsto em tratado internacional, e de direito fundamental, quando inscrito na Constituição, sem que isso altere o seu conteúdo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A distinção mais aceita é de plano de positivação. O mesmo direito recebe um nome na ordem internacional e outro na ordem interna. O conteúdo é, em regra, o mesmo.",
+  "pegadinha": "Pensar que nomes diferentes indicam direitos diferentes.",
+  "conhecimento": "O nome muda conforme a ordem, internacional ou interna, em que o direito está escrito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-01-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Fundamentos, objetivos e princípios",
+  "dificuldade": 5,
+  "raciocinio": "Classificar cada expressão no seu artigo.",
+  "enunciado": "Na Constituição, a erradicação da pobreza e a prevalência dos direitos humanos são objetivos fundamentais da República, ao passo que a dignidade da pessoa humana é um de seus fundamentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II), e não objetivo fundamental. A erradicação da pobreza é objetivo (art. 3º, III), e a dignidade é fundamento (art. 1º, III).",
+  "pegadinha": "Pôr um princípio do art. 4º na lista do art. 3º.",
+  "conhecimento": "Art. 1º, fundamentos; art. 3º, objetivos; art. 4º, relações internacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-02-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Relações internacionais",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que os objetivos do art. 3º começam com verbo.",
+  "enunciado": "A concessão de asilo político e a não intervenção figuram entre os princípios que regem o País nas relações internacionais, e não entre os objetivos fundamentais da República.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A não intervenção está no art. 4º, IV, e a concessão de asilo político, no art. 4º, X. Os objetivos fundamentais ficam no art. 3º e começam com verbos, como construir, garantir, erradicar e promover.",
+  "pegadinha": "Confundir a lista do art. 4º com a do art. 3º.",
+  "conhecimento": "Asilo político e não intervenção são princípios do art. 4º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-02-2",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Integração latino-americana",
+  "dificuldade": 5,
+  "raciocinio": "Contar os cinco fundamentos e ver se a integração aparece.",
+  "enunciado": "A busca da integração econômica, política, social e cultural dos povos da América Latina está entre os fundamentos da República, ao lado da soberania e do pluralismo político.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa integração está no parágrafo único do art. 4º, que trata das relações internacionais. Os fundamentos são cinco: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político (art. 1º).",
+  "pegadinha": "Misturar o parágrafo único do art. 4º com o art. 1º.",
+  "conhecimento": "A integração latino-americana é tema das relações internacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-03-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Constituições anteriores",
+  "dificuldade": 5,
+  "raciocinio": "Associar 1934 a direitos trabalhistas.",
+  "enunciado": "A primeira Constituição nacional a tratar da ordem econômica e social, com direitos trabalhistas como a jornada de 8 horas e as férias remuneradas, foi a de 1946.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Foi a Constituição de 1934. Ela trouxe a ordem econômica e social e direitos como salário mínimo, jornada de 8 horas e férias anuais remuneradas. A de 1946 veio depois e retomou a democracia.",
+  "pegadinha": "Trocar 1934 por 1946.",
+  "conhecimento": "A Constituição de 1934 inaugurou a ordem econômica e social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-04-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Catálogo aberto",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da cláusula aberta do § 2º.",
+  "enunciado": "O juiz pode reconhecer em favor do preso um direito previsto em tratado de que o País é parte, mesmo que esse direito não apareça no texto do art. 5º da Constituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, § 2º, diz que os direitos expressos não excluem outros que venham do regime e dos princípios da Constituição ou dos tratados de que o País seja parte. Por isso, fala-se em catálogo aberto.",
+  "pegadinha": "Achar que só vale o que está escrito no art. 5º.",
+  "conhecimento": "O rol de direitos da Constituição não é fechado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-05-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Cláusulas pétreas fora do art. 5º",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “apenas” ligado ao art. 5º.",
+  "enunciado": "Segundo o STF, a proteção das cláusulas pétreas alcança apenas os direitos e garantias individuais listados no art. 5º, o que permite a uma emenda afastar a anterioridade tributária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No julgamento da ADI 939, o STF decidiu que a anterioridade tributária (art. 150, III, b) é garantia individual do contribuinte. Mesmo fora do art. 5º, ela é cláusula pétrea. A emenda não podia afastá-la.",
+  "pegadinha": "Limitar as cláusulas pétreas ao art. 5º.",
+  "conhecimento": "Há garantias individuais protegidas fora do art. 5º, como a anterioridade tributária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-06-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Alcance da cláusula pétrea",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a emenda abole, esvazia ou só altera.",
+  "enunciado": "A cláusula pétrea dos direitos e garantias individuais não impede emenda que altere a redação de um desses direitos, desde que a mudança não tenda a aboli-lo nem esvazie o seu núcleo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 60, § 4º, IV, proíbe a proposta “tendente a abolir” direitos e garantias individuais. Mudar a redação ou ampliar o direito é possível. O que não se aceita é abolir ou esvaziar.",
+  "pegadinha": "Achar que o texto do direito é intocável.",
+  "conhecimento": "A barreira é contra a abolição, e não contra toda mudança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-06-2",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Deliberação de proposta que abole direito",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da expressão “não será objeto de deliberação”.",
+  "enunciado": "A proposta de emenda tendente a abolir direito individual pode ser discutida e votada pelo Congresso Nacional, cabendo o controle apenas depois da promulgação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição diz que essa proposta nem será objeto de deliberação (art. 60, § 4º). O STF admite, inclusive, mandado de segurança de parlamentar para barrar a tramitação, antes de qualquer promulgação.",
+  "pegadinha": "Deixar o controle só para depois da promulgação.",
+  "conhecimento": "Proposta que tende a abolir cláusula pétrea não pode nem ser deliberada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-07-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Efeito cliquet",
+  "dificuldade": 5,
+  "raciocinio": "Procurar no caso a perda de algo já concretizado.",
+  "enunciado": "Uma lei que esvazia, sem medida compensatória, um direito social concretizado há anos contraria a proibição do retrocesso, também chamada de efeito cliquet.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proibição do retrocesso impede que o nível já alcançado de um direito seja suprimido ou esvaziado. O nome cliquet vem do alpinismo: depois de certo ponto, só se sobe.",
+  "pegadinha": "Confundir o efeito cliquet com a irretroatividade da lei.",
+  "conhecimento": "Efeito cliquet protege o patamar já conquistado de um direito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-08-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Emenda Constitucional 45/2004",
+  "dificuldade": 5,
+  "raciocinio": "Separar o § 2º, de 1988, dos §§ 3º e 4º, de 2004.",
+  "enunciado": "A Emenda Constitucional 45/2004 acrescentou ao art. 5º a cláusula que admite outros direitos decorrentes dos tratados de que o País seja parte, bem como a possibilidade de equivalência de tratados a emendas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A cláusula aberta do § 2º é do texto original de 1988. A EC 45/2004 trouxe os §§ 3º e 4º, que tratam dos tratados equivalentes a emendas e do Tribunal Penal Internacional, além do incidente de deslocamento de competência.",
+  "pegadinha": "Pôr o § 2º, que é original, na conta da emenda.",
+  "conhecimento": "EC 45/2004: §§ 3º e 4º do art. 5º e deslocamento de competência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-09-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Incidente de deslocamento de competência",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem pede, a quem pede e quando pede.",
+  "enunciado": "O incidente de deslocamento de competência para a Justiça Federal, em caso de grave violação de direitos humanos, é suscitado pelo Procurador-Geral da República perante o STF, depois de encerrado o inquérito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O pedido é feito ao STJ, e não ao STF, e cabe em qualquer fase do inquérito ou do processo (art. 109, § 5º, da Constituição). Só a autoria do pedido está certa no item.",
+  "pegadinha": "Trocar o STJ pelo STF e limitar o momento do pedido.",
+  "conhecimento": "PGR pede, STJ julga, em qualquer fase do inquérito ou processo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-10-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Requisitos do deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três requisitos no caso.",
+  "enunciado": "A gravidade da violação de direitos humanos não basta para deslocar a competência à Justiça Federal quando as autoridades locais estão investigando o caso de forma efetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ exige três pontos: grave violação de direitos humanos, risco de responsabilização internacional do País e incapacidade das autoridades locais de dar resposta efetiva. Se elas estão agindo bem, falta o último. A medida é excepcional.",
+  "pegadinha": "Achar que a gravidade sozinha resolve.",
+  "conhecimento": "O deslocamento exige também a inércia ou a incapacidade das autoridades locais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-11-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Espécies de garantias",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a garantia é uma ação ou uma instituição.",
+  "enunciado": "Na classificação das garantias fundamentais, o habeas corpus é garantia institucional, e a independência do Poder Judiciário, garantia processual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário. O habeas corpus é instrumento processual que protege a locomoção. A independência do Judiciário é garantia institucional, pois protege uma instituição que assegura todos os direitos.",
+  "pegadinha": "Inverter as duas espécies.",
+  "conhecimento": "Remédio constitucional é garantia processual, e independência do Judiciário é garantia institucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-12-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Estrangeiro não residente",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da interpretação ampla do STF.",
+  "enunciado": "O turista estrangeiro preso em rodovia federal pode valer-se de habeas corpus, ainda que o caput do art. 5º da Constituição mencione apenas os estrangeiros residentes no País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF lê o art. 5º de forma ampla. O estrangeiro de passagem também tem direitos fundamentais, como o habeas corpus, o contraditório e o devido processo legal. A dignidade não depende de residência.",
+  "pegadinha": "Ler o caput do art. 5º ao pé da letra.",
+  "conhecimento": "O estrangeiro não residente também é titular de direitos fundamentais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-13-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Imprescritibilidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar o direito da cobrança em dinheiro.",
+  "enunciado": "A imprescritibilidade dos direitos humanos não impede que, em regra, prescreva a pretensão de indenização pela violação deles, embora o STJ afaste a prescrição no caso de perseguição política durante o regime militar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito em si não se perde com o tempo. Já o pedido de indenização, em regra, tem prazo. A Súmula 647 do STJ abre a exceção: são imprescritíveis as ações por atos de perseguição política com violação de direitos fundamentais no regime militar.",
+  "pegadinha": "Estender a imprescritibilidade a todo pedido de indenização.",
+  "conhecimento": "O direito não prescreve, mas a indenização, em regra, prescreve.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-14-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Eficácia diagonal",
+  "dificuldade": 5,
+  "raciocinio": "Ver primeiro se o Estado está na relação.",
+  "enunciado": "A incidência dos direitos fundamentais na relação entre uma transportadora e o motorista que ela emprega é exemplo de eficácia vertical, dada a posição de superioridade do empregador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A eficácia vertical é a da relação entre o Estado e a pessoa. Entre empregador e empregado, há dois particulares em posição desigual, e o nome é eficácia diagonal.",
+  "pegadinha": "Associar “superioridade” a “vertical”.",
+  "conhecimento": "Vertical: Estado e pessoa. Horizontal: particulares. Diagonal: particulares em desigualdade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-15-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Reserva legal qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a finalidade escrita na própria Constituição.",
+  "enunciado": "A norma que permite a quebra do sigilo das comunicações telefônicas, por ordem judicial, para fins de investigação criminal ou instrução processual penal é exemplo de reserva legal qualificada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na reserva legal qualificada, a Constituição autoriza a lei a restringir o direito e já fixa a finalidade ou as condições. É o que faz o art. 5º, XII. Na reserva simples, ela só remete à lei, sem dizer o fim.",
+  "pegadinha": "Confundir a reserva qualificada com a simples.",
+  "conhecimento": "Reserva qualificada: a Constituição já diz para que fim a lei pode restringir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-02-15-2",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Finalidade da interceptação telefônica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a finalidade, e não só a ordem.",
+  "enunciado": "O juiz de uma ação civil de indenização pode autorizar a interceptação telefônica do réu, pois o art. 5º, XII, da Constituição exige apenas ordem judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ordem judicial é só uma das exigências. A interceptação serve para investigação criminal ou instrução processual penal, nas hipóteses e na forma da lei. Um processo civil não pode determiná-la.",
+  "pegadinha": "Reduzir as exigências à ordem judicial.",
+  "conhecimento": "Interceptação telefônica só para fins criminais, por ordem do juiz e na forma da lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-003-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Tratado pelo rito comum",
+  "dificuldade": 5,
+  "raciocinio": "Ver o tema do tratado e o rito de aprovação.",
+  "enunciado": "Os tratados de direitos humanos não aprovados pelo rito especial do art. 5º, § 3º, da Constituição têm, segundo o STF, a mesma hierarquia da lei ordinária, podendo ser revogados por lei posterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STF (RE 466.343), esses tratados são supralegais: ficam acima das leis e abaixo da Constituição. Uma lei posterior não os revoga. Se for contrária a eles, ela é que perde a eficácia.",
+  "pegadinha": "Aplicar ao tratado de direitos humanos a regra dos tratados comuns.",
+  "conhecimento": "Tratado de direitos humanos pelo rito comum é supralegal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-006-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Indivisibilidade dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Ligar indivisibilidade à falta de hierarquia.",
+  "enunciado": "A Declaração e Programa de Ação de 1993 afirma que os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados, o que afasta a ideia de que os direitos civis e políticos valham mais que os sociais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Declaração aprovada na Conferência Mundial de 1993 pede que todos os direitos sejam tratados em pé de igualdade e com a mesma ênfase. Assim, não há hierarquia entre direitos civis e políticos e direitos sociais.",
+  "pegadinha": "Pensar que a ordem das gerações indica importância.",
+  "conhecimento": "Os direitos humanos são indivisíveis e não têm hierarquia entre si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-010-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Convenção das Pessoas com Deficiência",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir primeiro a hierarquia do tratado.",
+  "enunciado": "Uma lei ordinária que contrarie a Convenção sobre os Direitos das Pessoas com Deficiência pode ser objeto de controle concentrado de constitucionalidade perante o STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa Convenção foi aprovada pelo rito do art. 5º, § 3º, e promulgada pelo Decreto 6.949/2009. Ela equivale a emenda constitucional e serve de parâmetro para ação direta de inconstitucionalidade.",
+  "pegadinha": "Achar que tratado só serve de parâmetro para o controle de convencionalidade difuso.",
+  "conhecimento": "Tratado aprovado pelo rito do § 3º equivale a emenda e é parâmetro de constitucionalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-022-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Direitos decorrentes",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a lista do art. 5º é fechada. Ela não é.",
+  "enunciado": "Os direitos decorrentes do regime e dos princípios adotados pela Constituição só podem ser reconhecidos depois de incluídos no art. 5º por emenda constitucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O § 2º do art. 5º dispensa essa inclusão. O direito decorrente do regime, dos princípios ou de tratado pode ser reconhecido mesmo sem estar escrito na lista. Não é preciso emenda.",
+  "pegadinha": "Exigir uma formalidade que o § 2º não pede.",
+  "conhecimento": "A cláusula de abertura dispensa emenda para reconhecer novos direitos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-023-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Rito do art. 5º, § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três dados: onde, quantas vezes e com quantos votos.",
+  "enunciado": "Para equivaler a emenda constitucional, o tratado de direitos humanos deve ser aprovado pelo Congresso Nacional em sessão conjunta, em dois turnos, por três quintos dos votos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A votação ocorre em cada Casa do Congresso, separadamente, em dois turnos, por três quintos dos votos dos respectivos membros (art. 5º, § 3º). Não há sessão conjunta.",
+  "pegadinha": "Acertar os turnos e o quórum e trocar “em cada Casa” por “sessão conjunta”.",
+  "conhecimento": "Cada Casa, dois turnos, três quintos dos membros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-024-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Tribunal Penal Internacional",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar dos dois parágrafos trazidos pela EC 45/2004.",
+  "enunciado": "A submissão do País à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão está prevista no próprio art. 5º da Constituição, por obra de emenda constitucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, § 4º, traz essa regra, incluída pela EC 45/2004. Esse tribunal julga pessoas, por crimes como o genocídio, e não se confunde com a Corte Interamericana, que julga Estados.",
+  "pegadinha": "Achar que a submissão vem só do tratado.",
+  "conhecimento": "O art. 5º, § 4º, prevê a submissão ao Tribunal Penal Internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-025-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Eficácia horizontal",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem está na relação: dois particulares.",
+  "enunciado": "A exclusão de um associado por entidade privada sem direito de defesa pode ser questionada com base na eficácia horizontal dos direitos fundamentais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Associação e associado são particulares, e os direitos fundamentais também valem nessa relação. O STF já decidiu que a exclusão de associado exige ampla defesa e contraditório (RE 201.819).",
+  "pegadinha": "Achar que ampla defesa só vale contra o Estado.",
+  "conhecimento": "Eficácia horizontal é a aplicação dos direitos fundamentais entre particulares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-027-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Prevalência dos direitos humanos",
+  "dificuldade": 5,
+  "raciocinio": "Separar “dignidade da pessoa humana” de “prevalência dos direitos humanos”.",
+  "enunciado": "A prevalência dos direitos humanos, por orientar toda a atuação do Estado, foi inscrita pela Constituição entre os fundamentos da República, junto com a cidadania.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ela está no art. 4º, II, entre os princípios das relações internacionais. Entre os fundamentos, no art. 1º, está a dignidade da pessoa humana, que é o ponto mais parecido e causa a confusão.",
+  "pegadinha": "Trocar a dignidade, que é fundamento, pela prevalência dos direitos humanos.",
+  "conhecimento": "Prevalência dos direitos humanos é princípio das relações internacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-028-1",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Direitos Humanos na CF",
+  "subassunto": "Quórum e cláusula pétrea",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o problema é de votos ou de conteúdo.",
+  "enunciado": "A proposta de emenda tendente a abolir garantia individual é admissível quando aprovada, em dois turnos, pela unanimidade dos membros de cada Casa do Congresso Nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite é material, e não de número de votos. Nenhum quórum, nem a unanimidade, permite abolir direitos e garantias individuais (art. 60, § 4º, IV).",
+  "pegadinha": "Achar que um quórum maior vence a cláusula pétrea.",
+  "conhecimento": "Cláusula pétrea é limite de conteúdo, e nenhum quórum o supera.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-01-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Irretroatividade dos tratados",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da regra e procurar a ressalva.",
+  "enunciado": "Um tratado de direitos humanos pode alcançar fatos anteriores à sua entrada em vigor para o Estado, se dele se evidenciar essa intenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é a irretroatividade: o tratado não obriga quanto a fato anterior. A Convenção sobre o Direito dos Tratados ressalva a intenção diferente que se evidencie do próprio tratado (art. 28).",
+  "pegadinha": "Tomar a irretroatividade como regra sem exceção.",
+  "conhecimento": "O tratado não retroage, salvo intenção diferente evidenciada nele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-02-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Tratados sucessivos sobre o mesmo assunto",
+  "dificuldade": 5,
+  "raciocinio": "Procurar o tratado em comum.",
+  "enunciado": "Se um Estado é parte dos tratados X e Y, sobre o mesmo assunto, e outro Estado é parte só do tratado X, que é o mais antigo, as relações entre os dois serão regidas pelo tratado Y, por ser o mais recente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Vale o tratado de que os dois são partes, ou seja, o X (art. 30, 4, b, da Convenção sobre o Direito dos Tratados). Um tratado não obriga quem não faz parte dele.",
+  "pegadinha": "Aplicar a ideia de que o mais novo sempre vence.",
+  "conhecimento": "Entre dois Estados, rege o tratado que ambos assumiram.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-03-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Meios suplementares de interpretação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar dos dois usos do art. 32.",
+  "enunciado": "Os trabalhos preparatórios de um tratado podem ser usados tanto para confirmar o sentido obtido pela regra geral de interpretação quanto para determinar o sentido, quando ele continua ambíguo ou leva a resultado absurdo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 da Convenção sobre o Direito dos Tratados prevê os dois usos. Os trabalhos preparatórios e as circunstâncias da conclusão são meios suplementares, ou seja, vêm depois da regra geral.",
+  "pegadinha": "Achar que eles só servem quando há ambiguidade.",
+  "conhecimento": "Meios suplementares confirmam ou determinam o sentido do tratado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-04-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Contexto do tratado",
+  "dificuldade": 5,
+  "raciocinio": "Separar o art. 31, que trata do contexto, do art. 32, dos meios suplementares.",
+  "enunciado": "Na interpretação de um tratado, o preâmbulo e os anexos não integram o contexto, sendo considerados apenas como meios suplementares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O contexto inclui, além do texto, o preâmbulo e os anexos, bem como os acordos ligados à conclusão do tratado (art. 31, 2). Meios suplementares são os trabalhos preparatórios e as circunstâncias da conclusão (art. 32).",
+  "pegadinha": "Mudar o preâmbulo de grupo.",
+  "conhecimento": "Preâmbulo e anexos fazem parte do contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-05-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Princípio pro homine",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar qual das normas é melhor para a pessoa.",
+  "enunciado": "Pelo princípio pro homine, havendo conflito entre lei interna e tratado de direitos humanos sobre a mesma garantia, aplica-se sempre o tratado, ainda que a lei seja mais benéfica à pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O princípio manda aplicar a norma mais favorável à pessoa, seja ela a lei ou o tratado. Se a lei interna protege mais, vale a lei.",
+  "pegadinha": "Transformar a regra da norma mais favorável em vitória automática do tratado.",
+  "conhecimento": "Pro homine: vence a norma que protege mais, de qualquer origem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-06-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Incorporação de tratado",
+  "dificuldade": 5,
+  "raciocinio": "Seguir a ordem das etapas.",
+  "enunciado": "O decreto legislativo do Congresso Nacional que aprova um tratado não é suficiente para vincular o País no plano internacional, o que só ocorre com a ratificação e o depósito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O decreto legislativo autoriza a ratificação. É a ratificação, com o depósito, que obriga o País perante os outros Estados. Depois, o decreto presidencial de promulgação dá execução interna ao tratado.",
+  "pegadinha": "Confundir a aprovação do Congresso com a ratificação.",
+  "conhecimento": "Assinatura, aprovação do Congresso, ratificação e depósito, promulgação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-07-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Duplo estatuto",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o rito da aprovação, e não só a data.",
+  "enunciado": "Os tratados de direitos humanos ratificados antes da Emenda Constitucional 45/2004 pelo rito comum passaram, com a emenda, a equivaler automaticamente a normas constitucionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A emenda não mudou sozinha a hierarquia dos tratados antigos. Para o STF, eles são supralegais (RE 466.343). Só equivale a emenda o tratado aprovado pelo rito do art. 5º, § 3º.",
+  "pegadinha": "Imaginar uma conversão automática.",
+  "conhecimento": "Tratado aprovado pelo rito comum é supralegal, antes ou depois da EC 45/2004.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-08-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Depositário infiel",
+  "dificuldade": 5,
+  "raciocinio": "Ver sobre qual norma o tratado age: a lei, e não a Constituição.",
+  "enunciado": "A previsão constitucional da prisão civil do depositário infiel não foi revogada pela Convenção Americana, que apenas retirou a eficácia das leis que regulavam essa prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Convenção é supralegal e, por isso, não revoga a Constituição. Ela paralisou as leis que permitiam a prisão. Sem lei aplicável, a prisão ficou inviável. Daí a Súmula Vinculante 25, que a considera ilícita em qualquer modalidade de depósito.",
+  "pegadinha": "Dizer que o tratado revogou o texto da Constituição.",
+  "conhecimento": "O tratado supralegal paralisa a lei, sem revogar a Constituição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-08-2",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Prisão civil por dívida",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da exceção mantida pela Convenção Americana.",
+  "enunciado": "Com a Súmula Vinculante 25, deixou de existir no País qualquer hipótese de prisão civil por dívida, inclusive a do devedor de pensão alimentícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A súmula trata só do depositário infiel. A prisão civil por dívida alimentar continua possível na Constituição (art. 5º, LXVII) e na própria Convenção Americana (art. 7º, 7).",
+  "pegadinha": "Estender a súmula ao devedor de alimentos.",
+  "conhecimento": "Resta apenas a prisão civil do devedor de alimentos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-09-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Tratados equivalentes a emenda",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o rito de cada tratado.",
+  "enunciado": "A Convenção Americana sobre Direitos Humanos e a Convenção Interamericana contra o Racismo têm, no País, a mesma hierarquia, por terem sido aprovadas pelo rito do art. 5º, § 3º, da Constituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Convenção Interamericana contra o Racismo passou pelo rito do § 3º e equivale a emenda. A Convenção Americana foi aprovada pelo rito comum, em 1992, e é supralegal.",
+  "pegadinha": "Juntar no mesmo grupo dois tratados regionais com ritos diferentes.",
+  "conhecimento": "Convenção Americana é supralegal, e a contra o Racismo equivale a emenda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-10-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Tratado supralegal e lei posterior",
+  "dificuldade": 5,
+  "raciocinio": "Comparar primeiro a hierarquia e só depois a data.",
+  "enunciado": "A lei ordinária posterior que contraria tratado de direitos humanos aprovado pelo rito comum não o revoga, pois tem hierarquia inferior à dele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O tratado supralegal fica acima das leis, inclusive das que vierem depois. A lei contrária perde a aplicação. O tratado só cede diante da Constituição.",
+  "pegadinha": "Aplicar a regra de que lei posterior revoga a anterior.",
+  "conhecimento": "A regra da lei posterior só vale entre normas da mesma hierarquia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-11-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Convenções sobre trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Classificar o assunto do tratado e depois a hierarquia.",
+  "enunciado": "As convenções internacionais sobre trabalho forçado aprovadas pelo rito comum têm hierarquia de lei ordinária, pois os direitos trabalhistas não integram os direitos humanos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os direitos do trabalho são espécie de direitos humanos. Por isso, a convenção internacional do trabalho aprovada pelo rito comum é supralegal. Pelo rito do § 3º, equivaleria a emenda.",
+  "pegadinha": "Tirar o trabalho do grupo dos direitos humanos.",
+  "conhecimento": "Convenção sobre direitos do trabalho é tratado de direitos humanos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-12-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Controle difuso de convencionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três pontos: quem faz, se precisa de pedido e qual é o parâmetro.",
+  "enunciado": "O controle difuso de convencionalidade pode ser feito por juiz de primeiro grau, de ofício, tendo como parâmetro tratado de direitos humanos de hierarquia supralegal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Qualquer juiz ou tribunal pode deixar de aplicar, no caso concreto, a lei contrária a tratado de direitos humanos incorporado. Não é preciso pedido da parte, e o tratado não precisa equivaler a emenda.",
+  "pegadinha": "Achar que o controle é só do STF ou só com tratado equivalente a emenda.",
+  "conhecimento": "Todo juiz faz o controle difuso de convencionalidade, até de ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-dh-03-13-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Controle internacional subsidiário",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a vítima pode escolher. Ela não pode.",
+  "enunciado": "A Corte Interamericana pode ser acionada em lugar da Justiça nacional, à escolha da vítima, pois o controle internacional de convencionalidade é alternativo ao interno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O controle internacional é subsidiário, ou seja, só entra quando os mecanismos internos não bastam. Por isso, em regra, exige-se o esgotamento dos recursos internos. Além disso, a vítima não leva o caso direto à Corte: ela apresenta petição à Comissão Interamericana.",
+  "pegadinha": "Trocar “subsidiário” por “alternativo”.",
+  "conhecimento": "Primeiro os recursos internos, depois o sistema internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-005-1",
+  "materia": "dh",
+  "aula": "dh-03",
+  "topico": "Tratados Internacionais",
+  "subassunto": "Proibição da tortura",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que jus cogens não aceita derrogação.",
+  "enunciado": "Nem mesmo o estado de guerra ou outra emergência pública autoriza a tortura, cuja proibição é norma imperativa de direito internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proibição da tortura é norma de jus cogens, de caráter absoluto. Ela não admite exceção em guerra, em instabilidade política interna nem em qualquer outra emergência.",
+  "pegadinha": "Procurar uma exceção para situações extremas.",
+  "conhecimento": "A proibição da tortura é absoluta.",
+  "origem": "inedita"
+ }
+];

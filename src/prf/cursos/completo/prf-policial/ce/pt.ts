@@ -10763,5 +10763,685 @@ export const CE_PT: QuestaoCurso[] = [
   "pegadinha": "Usa uma característica verdadeira do texto (o registro coloquial) somada a uma extrapolação falsa (impossibilidade de tradução) como suposta causa da ironia.",
   "conhecimento": "Identificar um recurso estilístico verdadeiro no texto não basta: é preciso verificar se ele é realmente o elemento responsável pelo efeito de sentido cobrado.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q01-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Ponto de vista do cronista e tese da crônica",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a segunda parte da frase mantém ou inverte a opinião do cronista sobre a velha cidade colonial.",
+  "enunciado": "Considerando o trecho: “Mas o que há de mais interessante na vida dessa mó de povo que se está comprimindo e revoluteando na Avenida [...] é o tom das conversas, que o ouvido de um observador apanha aqui e ali, neste ou naquele grupo. Não falo das conversas da gente culta, dos ‘doutores’ que se julgam doutos. Falo das conversas do povo – do povo rude, que contempla e critica a arquitetura dos prédios [...]. E, pela Avenida em fora, acotovelando outros grupos, fui pensando na revolução moral e intelectual que se vai operar na população, em virtude da reforma material da cidade. [...] Que não será quando da velha cidade colonial, estupidamente conservada até agora como um pesadelo do passado, apenas restar a lembrança?”, julgue o item.\n\nO cronista posiciona-se como um transeunte que observa a população diante da reforma urbana e prevê uma transformação moral e intelectual, mas ressalva que a preservação de referências da antiga cidade colonial ainda é necessária para orientar o gosto popular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira metade da afirmação coincide com o texto, pois o narrador caminha entre os grupos e associa a reforma da cidade a uma mudança moral e intelectual. A parte final, porém, contradiz a crônica. O autor chama a velha cidade colonial de “pesadelo do passado”, diz que ela foi “estupidamente conservada” e deseja que dela reste apenas a lembrança.",
+  "pegadinha": "Mistura uma abertura totalmente verdadeira sobre o transeunte e a revolução moral com uma inversão no final sobre a conservação colonial.",
+  "conhecimento": "Em itens longos de interpretação, uma única ressalva oposta ao posicionamento explícito do autor invalida toda a afirmação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q01-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Relação entre reforma urbana e senso estético popular",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o texto atribui o despertar do bom gosto ao contato visual imediato com os novos prédios.",
+  "enunciado": "Considerando o trecho: “[...] aquela simples e rude gente, que nunca vira palácios, que nunca recebera a noção mais rudimentar da arte da arquitetura, estava ali discernindo entre o bom e o mau, e discernindo com clarividência e precisão, separando o trigo do joio, e distinguindo do vidro ordinário o diamante puro. [...] E, pela Avenida em fora, acotovelando outros grupos, fui pensando na revolução moral e intelectual que se vai operar na população, em virtude da reforma material da cidade. A melhor educação é a que entra pelos olhos. Bastou que, deste solo coberto de baiucas e taperas, surgissem alguns palácios, para que imediatamente nas almas mais incultas brotasse de súbito a fina flor do bom gosto: olhos, que só haviam contemplado até então betesgas, compreenderam logo o que é a arquitetura.”, julgue o item.\n\nNa perspectiva do cronista, o simples contato visual com as novas construções desperta imediatamente o discernimento estético em pessoas sem instrução formal em arquitetura, razão pela qual ele vincula a renovação material da cidade a uma transformação moral e intelectual da população.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto afirma expressamente que pessoas sem nenhuma noção prévia de arquitetura passaram a distinguir o bom do mau assim que viram os palácios. A frase “A melhor educação é a que entra pelos olhos” e o advérbio “imediatamente” confirmam o efeito rápido do contato visual. Além disso, o narrador liga de modo direto a reforma física da cidade à futura revolução moral e intelectual.",
+  "pegadinha": "Palavras fortes como “simples” e “imediatamente” dão cara de exagero falso, mas reproduzem fielmente “Bastou que” e “imediatamente” do trecho.",
+  "conhecimento": "Termos enfáticos não tornam um item errado quando o próprio texto-base sustenta essa intensidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q02-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Ponto de vista do narrador-observador",
+  "dificuldade": 5,
+  "raciocinio": "Observe como o segmento citado funciona como filtro de percepção entre a cena e o leitor.",
+  "enunciado": "Considerando o trecho: “Já lá se vão cinco dias. E ainda não houve aclamações, ainda não houve delírio. O choque foi rude demais. A calma ainda não renasceu. Mas o que há de mais interessante na vida dessa mó de povo que se está comprimindo e revoluteando na Avenida [...] é o tom das conversas, que o ouvido de um observador apanha aqui e ali, neste ou naquele grupo. Não falo das conversas da gente culta, dos ‘doutores’ que se julgam doutos. Falo das conversas do povo – do povo rude, que contempla e critica a arquitetura dos prédios: ‘Não gosto deste... Gosto mais daquele... Este é mais rico... Aquele tem mais arte...’.”, julgue o item.\n\nA passagem “que o ouvido de um observador apanha aqui e ali, neste ou naquele grupo” delimita o filtro perceptivo pelo qual a cena urbana chega ao leitor, evidenciando que a narrativa se constrói como recorte seletivo das falas populares, e não como registro das opiniões da elite letrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão destacada mostra que o leitor só conhece a cena por meio do olhar e da escuta de um observador que recolhe fragmentos de conversas espalhadas pela multidão. Esse procedimento revela uma escolha deliberada do narrador. Logo depois, ele confirma o recorte ao descartar as falas da “gente culta” e focar apenas as conversas do “povo rude”.",
+  "pegadinha": "A expressão “recorte seletivo” pode parecer uma crítica inventada ao texto, mas traduz exatamente o ato de apanhar conversas “aqui e ali” excluindo a gente culta.",
+  "conhecimento": "O foco narrativo define o filtro pelo qual os fatos e as falas das personagens são apresentados ao leitor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q03-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Referente da palavra “povo” na crônica",
+  "dificuldade": 5,
+  "raciocinio": "Cheque se o autor reúne ou separa a gente culta e o povo rude ao longo do texto.",
+  "enunciado": "Considerando o trecho: “Mas o que há de mais interessante na vida dessa mó de povo que se está comprimindo e revoluteando na Avenida [...] é o tom das conversas, que o ouvido de um observador apanha aqui e ali, neste ou naquele grupo. Não falo das conversas da gente culta, dos ‘doutores’ que se julgam doutos. Falo das conversas do povo – do povo rude, que contempla e critica a arquitetura dos prédios [...]. [...] aquela simples e rude gente, que nunca vira palácios, que nunca recebera a noção mais rudimentar da arte da arquitetura, estava ali discernindo entre o bom e o mau [...]. É que o nosso povo – nascido e criado neste fecundo clima de calor e umidade, que tanto beneficia as plantas como os homens – tem uma inteligência nativa, exuberante e pronta [...]”, julgue o item.\n\nAo empregar a expressão “o nosso povo”, o cronista amplia o referente do substantivo “povo” para abranger indistintamente todos os habitantes do País, reunindo tanto a gente culta quanto as camadas menos favorecidas sob uma mesma identidade nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No trecho, o cronista opõe expressamente a “gente culta”, formada pelos “doutores”, ao “povo rude”, que nunca havia visto palácios nem recebido noções de arquitetura. Quando usa “o nosso povo” para explicar a inteligência nativa de quem discutia na avenida, ele continua retomando esse mesmo grupo popular. Portanto, a palavra não reúne indistintamente todos os habitantes do País.",
+  "pegadinha": "O possessivo “nosso” em “o nosso povo” induz a pensar em generalização para toda a população nacional, mas o referente anterior exclui os “doutores”.",
+  "conhecimento": "O sentido de uma palavra repetida no texto deve ser confirmado pela cadeia de retomadas do próprio parágrafo, e não pelo uso mais amplo do dicionário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q03-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Dimensão social e coletiva do termo “povo”",
+  "dificuldade": 5,
+  "raciocinio": "Avalie se o texto combina recorte de classe menos favorecida com imagem de multidão urbana.",
+  "enunciado": "Considerando o trecho: “Mas o que há de mais interessante na vida dessa mó de povo que se está comprimindo e revoluteando na Avenida [...] é o tom das conversas, que o ouvido de um observador apanha aqui e ali, neste ou naquele grupo. Não falo das conversas da gente culta, dos ‘doutores’ que se julgam doutos. Falo das conversas do povo – do povo rude, que contempla e critica a arquitetura dos prédios [...]. [...] aquela simples e rude gente, que nunca vira palácios, que nunca recebera a noção mais rudimentar da arte da arquitetura, estava ali discernindo entre o bom e o mau [...]”, julgue o item.\n\nNo texto, o vocábulo “povo”, embora designe especificamente a parcela social menos favorecida e apartada do acesso prévio às obras arquitetônicas de prestígio, compõe, pela imagem da multidão distribuída em grupos pela avenida, uma representação plural e expressiva da cidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O cronista caracteriza o “povo” como a “simples e rude gente” que nunca havia visto palácios nem estudado arquitetura, o que indica a camada social menos favorecida. Ao mesmo tempo, expressões como “mó de povo” (multidão), “se está comprimindo e revoluteando” e “neste ou naquele grupo” retratam uma coletividade ampla e variada circulando pela cidade. As duas características coexistem na crônica.",
+  "pegadinha": "A concessão “embora designe especificamente” parece criar contradição com “representação plural”, levando o candidato a rejeitar um item verdadeiro.",
+  "conhecimento": "Um termo pode delimitar uma parcela social específica e, ao mesmo tempo, representar uma coletividade numerosa e plural no espaço urbano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q05-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Tema social e ritmo narrativo do conto",
+  "dificuldade": 5,
+  "raciocinio": "Compare o tema social da personagem com o ritmo real das frases do conto.",
+  "enunciado": "Considerando o trecho: “Curvado no guidão lá vai ele numa chispa. Na esquina dá com o sinal vermelho e não se perturba – levanta voo bem na cara do guarda crucificado. No labirinto urbano persegue a morte com o trim-trim da campainha: entrega sem derreter sorvete a domicílio. É a sua lâmpada de Aladino a bicicleta e, ao sentar-se no selim, liberta o gênio acorrentado ao pedal. Indefeso homem, frágil máquina, arremete impávido colosso, desvia de fininho o poste e o caminhão; o ciclista por muito favor derrubou o boné. [...] Opõe o peito magro ao para-choque do ônibus. Salta a poça d’água no asfalto. Num só corpo, touro e toureiro, golpeia ferido o ar nos cornos do guidão.”, julgue o item.\n\nO conto retrata a rotina arriscada de um trabalhador inserido no subemprego urbano e emprega uma escrita lenta e minuciosa, estruturada em períodos extensos que retardam o ritmo das ações para enfatizar a vulnerabilidade do entregador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira informação está certa: o ciclista é um entregador de sorvete a domicílio que arrisca a vida no trânsito, remetendo ao trabalho precário na cidade. O erro está na descrição do estilo. A narrativa usa frases curtas, ágeis e sintéticas, como “Curvado no guidão lá vai ele numa chispa” e “Salta a poça d’água no asfalto”, produzindo um ritmo veloz, e não lento.",
+  "pegadinha": "Acerta em cheio a leitura social do subemprego e da vulnerabilidade para esconder a inversão completa do ritmo da escrita.",
+  "conhecimento": "Na análise de estilo, frases curtas com sucessão rápida de verbos de ação criam ritmo acelerado, compatível com o movimento da bicicleta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q05-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Construção multifacetada da personagem",
+  "dificuldade": 5,
+  "raciocinio": "Confira se as metáforas do texto sobrepõem fragilidade cotidiana e grandeza heroica ou mítica.",
+  "enunciado": "Considerando o trecho: “Curvado no guidão lá vai ele numa chispa. Na esquina dá com o sinal vermelho e não se perturba – levanta voo bem na cara do guarda crucificado. No labirinto urbano persegue a morte com o trim-trim da campainha: entrega sem derreter sorvete a domicílio. É a sua lâmpada de Aladino a bicicleta e, ao sentar-se no selim, liberta o gênio acorrentado ao pedal. Indefeso homem, frágil máquina, arremete impávido colosso, desvia de fininho o poste e o caminhão; o ciclista por muito favor derrubou o boné. [...] Opõe o peito magro ao para-choque do ônibus. Salta a poça d’água no asfalto. Num só corpo, touro e toureiro, golpeia ferido o ar nos cornos do guidão.”, julgue o item.\n\nNa construção da personagem, o narrador funde em uma mesma imagem a fragilidade do trabalhador comum no trânsito hostil e traços grandiosos associados ao universo esportivo, heroico e mítico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto apresenta o protagonista como um entregador vulnerável (“indefeso homem”, “peito magro”, “frágil máquina”), mas o eleva por meio de metáforas grandiosas. Ele “levanta voo”, liberta o gênio da “lâmpada de Aladino”, “arremete impávido colosso” e reúne “touro e toureiro” no mesmo corpo. Desse modo, a narrativa entrecruza o trabalhador simples com a figura do esportista e do ser mítico ou semideus.",
+  "pegadinha": "Misturar “fragilidade” com “traços grandiosos” pode soar contraditório em uma leitura rápida, mas é exatamente o contraste construído pelas metáforas do conto.",
+  "conhecimento": "A linguagem figurada em contos literários permite sobrepor características opostas na mesma personagem para ampliar seu valor simbólico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q06-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Sentido figurado no desfecho do conto",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a cena final representa a morte do ciclista ou o momento em que ele dorme e sonha.",
+  "enunciado": "Considerando o trecho: “No labirinto urbano persegue a morte com o trim-trim da campainha: entrega sem derreter sorvete a domicílio. [...] Guerreiros inimigos trituram com chio de pneus o seu diáfano esqueleto. [...] Opõe o peito magro ao para-choque do ônibus. Salta a poça d’água no asfalto. Num só corpo, touro e toureiro, golpeia ferido o ar nos cornos do guidão. Ao fim do dia, José guarda no canto da casa o pássaro de viagem. Enfrenta o sono trim-trim a pé e, na primeira esquina, avança pelo céu na contramão, trim-trim.”, julgue o item.\n\nA imagem final de José avançando “pelo céu na contramão” simboliza a morte do trabalhador como única via para escapar às injustiças do trânsito urbano e transgredir as normas cotidianas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora o texto mencione “persegue a morte” nos parágrafos anteriores para mostrar o perigo das ruas, o desfecho não retrata o falecimento da personagem. No fim do dia, José volta para casa, guarda a bicicleta (“o pássaro de viagem”) e “enfrenta o sono”. Portanto, avançar “pelo céu na contramão” representa a liberdade vivida no sonho, e não na morte.",
+  "pegadinha": "Explora a associação imediata entre “morte” (citada no início) e “céu” (citado no fim) para levar o candidato a ler o sonho como morte literal.",
+  "conhecimento": "Para interpretar uma metáfora de fechamento, é preciso ler as ações imediatas que a introduzem: guardar a bicicleta em casa e enfrentar o sono apontam para o sonho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q06-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Oposição entre trabalho real e dimensão libertária do sonho",
+  "dificuldade": 5,
+  "raciocinio": "Verifique como o sonho se opõe às restrições enfrentadas pelo ciclista durante o trabalho.",
+  "enunciado": "Considerando o trecho: “No labirinto urbano persegue a morte com o trim-trim da campainha: entrega sem derreter sorvete a domicílio. [...] Guerreiros inimigos trituram com chio de pneus o seu diáfano esqueleto. [...] Opõe o peito magro ao para-choque do ônibus. Salta a poça d’água no asfalto. Num só corpo, touro e toureiro, golpeia ferido o ar nos cornos do guidão. Ao fim do dia, José guarda no canto da casa o pássaro de viagem. Enfrenta o sono trim-trim a pé e, na primeira esquina, avança pelo céu na contramão, trim-trim.”, julgue o item.\n\nNo fechamento do conto, o sonho assume dimensão libertária em contraposição à realidade opressiva do trabalho nas ruas, pois permite à personagem deslocar-se sem os limites físicos e as regras que a ameaçam durante o dia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Durante o expediente, José enfrenta um “labirinto urbano” hostil, cheio de pneus, ônibus e perigos constantes. Ao chegar em casa e pegar no sono, porém, ele já não depende da bicicleta real e segue livremente “pelo céu na contramão”. Essa imagem opõe a liberdade do sonho à dureza imposta pelo trabalho cotidiano.",
+  "pegadinha": "O candidato pode desconfiar de “dimensão libertária” por não haver essa expressão no texto, mas o conceito sintetiza com precisão a imagem de voar na contramão no sonho.",
+  "conhecimento": "Interpretar é ir além da repetição de palavras e captar o contraste de sentido entre dois planos da narrativa (o trabalho diurno e o sonho noturno).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-prf14-q07-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Distinção entre ação do ciclista e tratamento recebido no trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Separe qual frase mostra o que o ciclista faz e qual frase mostra o que o trânsito faz contra ele.",
+  "enunciado": "Considerando o trecho: “Curvado no guidão lá vai ele numa chispa. Na esquina dá com o sinal vermelho e não se perturba – levanta voo bem na cara do guarda crucificado. No labirinto urbano persegue a morte com o trim-trim da campainha: entrega sem derreter sorvete a domicílio. [...] Atropela gentilmente e, vespa furiosa que morde, ei-lo defunto ao perder o ferrão. Guerreiros inimigos trituram com chio de pneus o seu diáfano esqueleto. Se não se estrebucha ali mesmo, bate o pó da roupa e – uma perna mais curta – foge por entre nuvens, a bicicleta no ombro.”, julgue o item.\n\nDiferentemente do período “Guerreiros inimigos trituram com chio de pneus o seu diáfano esqueleto”, o segmento “No labirinto urbano persegue a morte com o trim-trim da campainha” evidencia de modo mais direto o tratamento hostil que os veículos motorizados dispensam ao ciclista no trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Há uma inversão entre o papel das duas passagens. Em “No labirinto urbano persegue a morte com o trim-trim da campainha”, o foco está na conduta arriscada do próprio ciclista, que se lança no tráfego para fazer entregas. Já em “Guerreiros inimigos trituram com chio de pneus o seu diáfano esqueleto”, os carros aparecem como agressores que esmagam o ciclista, retratando diretamente o tratamento violento que ele recebe do trânsito.",
+  "pegadinha": "A inversão com “Diferentemente de” troca exatamente as duas frases que o candidato precisa comparar: quem age e quem sofre a agressão.",
+  "conhecimento": "Para identificar quem pratica e quem sofre a ação em linguagem metafórica, verifique o sujeito do verbo: “trituram” tem como sujeito os veículos (“guerreiros inimigos”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q01-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Relação causal e distinção entre origem histórica e surtos futuros",
+  "dificuldade": 5,
+  "raciocinio": "Cheque se o texto diz que secas causam enchentes e se confunde a origem antiga da doença com o risco futuro.",
+  "enunciado": "Considerando o trecho: “As frequentes secas, enchentes, desmatamentos e demais problemas ambientais podem levar ao surgimento de novas doenças ou ao avanço de doenças já controladas. [...] O aquecimento global pode facilitar a expansão dos barbeiros, vetores da doença de Chagas, para novas áreas da floresta. A doença, causada pelo protozoário Trypanosoma cruzi, é transmitida principalmente por insetos conhecidos como barbeiros. A doença de Chagas existe há milhões de anos como uma doença em animais silvestres, que passou a ser transmitida ao homem, de forma acidental, a partir da invasão dos ambientes silvestres por populações humanas. [...] Os barbeiros devem expandir sua distribuição [...], afetando populações que já enfrentam desigualdades e condições precárias de moradia.”, julgue o item.\n\nDe acordo com o texto, o risco de surtos futuros da doença de Chagas resulta de uma cadeia causal na qual as secas provocam enchentes e estas intensificam a invasão de ambientes silvestres, reproduzindo o mecanismo histórico da transmissão acidental ao ser humano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto enumera secas, enchentes e desmatamentos lado a lado como problemas ambientais, sem afirmar que um desses fenômenos provoque o outro. Além disso, a invasão dos ambientes silvestres explica como a doença chegou ao ser humano no passado, e não a causa específica dos surtos futuros. O risco futuro apontado pelo estudo decorre da expansão dos barbeiros pelo aquecimento global somada à precariedade das moradias.",
+  "pegadinha": "Reaproveita termos reais do texto (secas, enchentes, invasão de ambientes silvestres) para fabricar uma cadeia de causa e efeito que não existe ali.",
+  "conhecimento": "Enumeração de fenômenos não significa relação de causa entre eles, e explicação histórica de origem não se confunde com projeção de risco futuro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q01-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Combinação de fatores ambientais e socioeconômicos",
+  "dificuldade": 5,
+  "raciocinio": "Confirme se os dois fatores citados no item aparecem articulados no trecho para explicar o risco de surtos.",
+  "enunciado": "Considerando o trecho: “O aquecimento global pode facilitar a expansão dos barbeiros, vetores da doença de Chagas, para novas áreas da floresta. [...] Os resultados indicam uma tendência preocupante: os barbeiros devem expandir sua distribuição na floresta, especialmente em áreas já vulneráveis. Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia. [...] Esses dados permitem direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais, antes que a transmissão da doença se intensifique nessas regiões.”, julgue o item.\n\nSegundo o texto, a possível emergência de surtos da doença de Chagas associa-se à convergência entre um fator climático — a expansão dos insetos vetores favorecida pelo aquecimento global — e condições socioeconômicas, como a precariedade habitacional de populações vulneráveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho relaciona expressamente dois fatores ao avanço do risco. O primeiro é ambiental: o aquecimento global facilita a expansão dos barbeiros para novas áreas. O segundo é social: esse deslocamento atinge populações que já convivem com desigualdades e moradias precárias, tanto que o texto cita melhorias habitacionais entre as ações preventivas.",
+  "pegadinha": "O termo “condições socioeconômicas” não aparece literalmente no texto, o que pode gerar dúvida, mas sintetiza “desigualdades e condições precárias de moradia”.",
+  "conhecimento": "Em questões de compreensão, uma paráfrase fiel troca expressões concretas do texto por categorias equivalentes sem acrescentar ideias estranhas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q02-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Benefício potencial da pesquisa científica relatada",
+  "dificuldade": 5,
+  "raciocinio": "Confira se todos os benefícios citados na afirmação constam no trecho ou se há algum inventado no final.",
+  "enunciado": "Considerando o trecho: “Nosso estudo analisou mais de 11 mil registros de ocorrência de 55 espécies de barbeiros. Utilizamos uma técnica chamada modelagem de nicho ecológico, que cruza dados biológicos e ambientais, para prever como esses vetores podem se deslocar até 2080 sob diferentes cenários climáticos. [...] Um dos principais dados gerados pelo estudo é o mapeamento das áreas da floresta que podem ter aumento na presença de barbeiros vetores da doença de Chagas até 2080 [...]. Esses dados permitem direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais, antes que a transmissão da doença se intensifique nessas regiões. Trata-se de uma ferramenta estratégica para antecipar riscos e evitar surtos futuros.”, julgue o item.\n\nDe acordo com o texto, os resultados da modelagem de nicho ecológico trazem como benefícios potenciais não apenas orientar investimentos e ações preventivas nas áreas de risco, mas também refutar o negacionismo climático ao demonstrar as origens do aquecimento global.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação corresponde ao trecho, pois o mapeamento gerado pelo estudo serve para direcionar vigilância, campanhas educativas e melhorias habitacionais antes de novos surtos. No entanto, o texto não trata de negacionismo climático nem investiga as origens do aquecimento global. Acrescentar um objetivo que não está no texto torna a afirmação incorreta.",
+  "pegadinha": "Usa a estrutura “não apenas X, mas também Y” com X verdadeiro e Y plausível no debate público, porém ausente do texto-base.",
+  "conhecimento": "Em interpretação de texto, informações verdadeiras fora do texto não validam uma afirmação que diz “de acordo com o texto”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q03-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Inferência lexical de “saúde climática”",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “saúde climática” trata da saúde dos ecossistemas ou da saúde humana afetada pelo clima.",
+  "enunciado": "Considerando o trecho: “As mudanças climáticas estão alterando silenciosamente o cenário da saúde pública na região florestal. [...] Os barbeiros devem expandir sua distribuição [...], especialmente em áreas já vulneráveis. Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia. [...] Precisamos colocar a saúde climática no centro das discussões. A crise ambiental também é uma crise de saúde e justiça social. E a ciência tem muito a contribuir com soluções baseadas em dados e equidade.”, julgue o item.\n\nPelas pistas contextuais do trecho, infere-se que a expressão “saúde climática” designa especificamente a saúde dos ecossistemas silvestres afetados pela expansão dos barbeiros, e não a saúde de populações humanas impactada pelas mudanças climáticas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho gira em torno da “saúde pública”, dos “sistemas de saúde despreparados” e das populações humanas atingidas por doenças em razão das alterações do clima. Ao concluir que “a crise ambiental também é uma crise de saúde”, os autores ligam o clima diretamente ao bem-estar humano. Assim, “saúde climática” refere-se à saúde de populações humanas sob impacto do clima, e não à saúde dos ecossistemas silvestres.",
+  "pegadinha": "Troca o foco humano do texto (“saúde pública”) por uma ideia ecológica parecida (“saúde dos ecossistemas silvestres”) e nega justamente o sentido correto.",
+  "conhecimento": "O significado de uma expressão nova no texto deve ser deduzido das palavras vizinhas que formam o mesmo campo de sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q03-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Pistas contextuais para inferência de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Confira se as expressões citadas no item realmente servem de pista para o sentido humano de “saúde climática”.",
+  "enunciado": "Considerando o trecho: “As mudanças climáticas estão alterando silenciosamente o cenário da saúde pública na região florestal. [...] Os barbeiros devem expandir sua distribuição [...], especialmente em áreas já vulneráveis. Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia. [...] Precisamos colocar a saúde climática no centro das discussões. A crise ambiental também é uma crise de saúde e justiça social. E a ciência tem muito a contribuir com soluções baseadas em dados e equidade.”, julgue o item.\n\nEmbora o texto não traga uma definição explícita para “saúde climática”, pistas contextuais como “saúde pública”, “sistemas de saúde despreparados” e “crise de saúde” permitem inferir que a expressão se refere à saúde de populações humanas impactada pelas alterações do clima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho não apresenta um verbete ou definição formal de “saúde climática”, mas oferece várias marcas que apontam seu significado. Todas essas pistas — saúde pública, sistemas de saúde e populações afetadas por desigualdades — tratam do atendimento e do adoecimento de seres humanos diante das mudanças climáticas. Logo, a inferência proposta é plenamente autorizada pelo contexto.",
+  "pegadinha": "A admissão inicial “Embora o texto não traga uma definição explícita” faz parecer que a inferência seria extrapolação indevida.",
+  "conhecimento": "Inferir significa chegar a uma conclusão segura apoiada em pistas concretas deixadas pelo texto, mesmo sem definição formal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q04-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Extrapolação externa na relação entre crise ambiental e justiça social",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a responsabilidade histórica de nações industrializadas aparece no trecho ou vem de conhecimento externo.",
+  "enunciado": "Considerando o trecho: “Os resultados indicam uma tendência preocupante: os barbeiros devem expandir sua distribuição na floresta, especialmente em áreas já vulneráveis. Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia. [...] Esses dados permitem direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais [...]. Precisamos colocar a saúde climática no centro das discussões. A crise ambiental também é uma crise de saúde e justiça social. E a ciência tem muito a contribuir com soluções baseadas em dados e equidade.”, julgue o item.\n\nInfere-se do texto que a relação entre crise ambiental e justiça social fundamenta-se tanto no impacto mais severo sobre populações em condição precária de moradia quanto na responsabilidade histórica das nações industrializadas pelo aquecimento global.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O primeiro motivo citado realmente se apoia no texto, que destaca populações vulneráveis marcadas por desigualdades e moradia precária. O segundo motivo, porém, é conhecimento externo ao texto: em nenhum momento o trecho atribui responsabilidade histórica a nações industrializadas. Como a estrutura “tanto... quanto...” exige que ambas as partes sejam sustentadas pelo texto, a afirmação está errada.",
+  "pegadinha": "Mistura uma inferência real do texto com um argumento famoso do debate climático que não aparece no trecho.",
+  "conhecimento": "Construções somativas como “tanto X quanto Y” exigem que os dois elementos estejam validados pelo texto-base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q04-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Justiça social e desigualdade na exposição ao risco",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a ligação com justiça social se baseia na exposição desigual de grupos vulneráveis.",
+  "enunciado": "Considerando o trecho: “Os resultados indicam uma tendência preocupante: os barbeiros devem expandir sua distribuição na floresta, especialmente em áreas já vulneráveis. Esse movimento pode surpreender os sistemas de saúde despreparados, afetando populações que já enfrentam desigualdades e condições precárias de moradia. [...] Esses dados permitem direcionar ações preventivas, como o fortalecimento da vigilância entomológica, campanhas educativas em comunidades vulneráveis e melhorias nas condições habitacionais [...]. Precisamos colocar a saúde climática no centro das discussões. A crise ambiental também é uma crise de saúde e justiça social. E a ciência tem muito a contribuir com soluções baseadas em dados e equidade.”, julgue o item.\n\nA vinculação entre crise ambiental e justiça social justifica-se, no texto, pela distribuição desigual dos impactos sanitários, uma vez que a expansão dos vetores tende a atingir de forma mais intensa populações já submetidas a vulnerabilidade social e precariedade habitacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho mostra que o avanço dos insetos transmissores ocorre “especialmente em áreas já vulneráveis” e atinge quem já convive com “desigualdades e condições precárias de moradia”. Por essa razão, os autores defendem soluções pautadas em “equidade” e melhorias habitacionais em comunidades vulneráveis. Fica claro, portanto, que a injustiça social reside no peso maior da crise sobre os mais pobres.",
+  "pegadinha": "Substitui termos simples do texto por vocabulário mais formal (“distribuição desigual dos impactos sanitários”), testando se o candidato reconhece a equivalência de sentido.",
+  "conhecimento": "Justiça social, nesse contexto, significa perceber que os danos ambientais não atingem todos por igual, mas recaem com mais força sobre os mais vulneráveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-cnu25-q05-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Organização do parágrafo: do geral para o particular",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual período traz a ideia ampla e qual detalha exemplos concretos dessa ideia.",
+  "enunciado": "Considerando o trecho: “[As mudanças climáticas estão alterando silenciosamente o cenário da saúde pública na região florestal.] [As frequentes secas, enchentes, desmatamentos e demais problemas ambientais podem levar ao surgimento de novas doenças ou ao avanço de doenças já controladas.]”, julgue o item.\n\nQuanto à organização argumentativa, o parágrafo estrutura-se do particular para o geral, pois o primeiro período delimita a alteração sanitária de uma região específica, ao passo que o segundo amplia o alcance da afirmação ao mencionar o surgimento de novas doenças e o avanço de enfermidades já controladas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ordem real do parágrafo é do geral para o particular, e não o contrário. O primeiro período apresenta uma afirmação abrangente: as mudanças climáticas alteram a saúde pública na região. O segundo período especifica essa ideia ampla ao citar exemplos concretos de problemas ambientais (secas, enchentes, desmatamentos) e detalhar seus efeitos (novas doenças ou avanço de doenças já controladas).",
+  "pegadinha": "Usa a menção à “região específica” no primeiro período como isca para convencer o candidato de que o texto começa pelo particular.",
+  "conhecimento": "Em parágrafos dissertativos, abrir com uma ideia ampla (tópico frasal) e depois detalhá-la com causas, exemplos ou efeitos configura progressão do geral para o particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-006-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Valor explicativo/causal da conjunção “pois” e substituição",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que “porquanto” equivale a “porque/pois” explicativo ou causal, não a “embora” nem a “portanto”.",
+  "enunciado": "Considerando o período: “A perícia técnica constitui etapa essencial da investigação criminal, pois fornece elementos objetivos que auxiliam na elucidação dos fatos, reduzindo a margem de erro decorrente de depoimentos contraditórios.”, julgue o item.\n\nA substituição da conjunção “pois” por “porquanto” manteria a correção gramatical e a relação lógico-semântica de justificativa estabelecida entre as duas primeiras orações do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, “pois” aparece antes do verbo e introduz a razão que justifica por que a perícia técnica é essencial, funcionando com valor explicativo ou causal. A conjunção “porquanto” tem esse mesmo sentido de “porque” ou “já que” e também pede o verbo no modo indicativo (“fornece”). Assim, a troca preserva tanto a gramática quanto o sentido original.",
+  "pegadinha": "Confundir “porquanto” (que significa “porque”) com “conquanto” (que significa “embora”) ou “portanto” (que significa “logo”).",
+  "conhecimento": "“Porquanto” é conjunção causal/explicativa equivalente a “porque” e “visto que”, diferente de “conquanto” (concessiva) e “portanto” (conclusiva).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-006-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Troca de conectivo explicativo por concessivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o sentido e o modo verbal exigidos pela conjunção “conquanto”.",
+  "enunciado": "Considerando o período: “A perícia técnica constitui etapa essencial da investigação criminal, pois fornece elementos objetivos que auxiliam na elucidação dos fatos, reduzindo a margem de erro decorrente de depoimentos contraditórios.”, julgue o item.\n\nMantendo-se a correção gramatical e o sentido original do período, a conjunção “pois” poderia ser substituída por “conquanto”, preservando-se a ideia de que o fornecimento de elementos objetivos justifica a essencialidade da perícia técnica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A conjunção “pois”, posicionada antes do verbo, liga uma afirmação à sua justificativa. Já “conquanto” expressa oposição branda (concessão), com o mesmo valor de “embora” ou “ainda que”, o que destruiria a relação de causa e justificativa. Além disso, “conquanto” exigiria o verbo no subjuntivo (“forneça”), tornando a frase incorreta também na gramática.",
+  "pegadinha": "Aproveita a semelhança sonora entre “porquanto” (explicativo/causal) e “conquanto” (concessivo) para enganar quem lê rápido.",
+  "conhecimento": "“Conquanto” equivale sempre a “embora” (ideia de ressalva/oposição) e exige o verbo no modo subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-019-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Modalização epistêmica de certeza e posicionamento do enunciador",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que todo modalizador revela a avaliação de quem fala, mesmo quando expressa certeza.",
+  "enunciado": "Considerando o enunciado: “Certamente, o réu será condenado.”, julgue o item.\n\nO advérbio “Certamente” funciona como modalizador que expressa elevado grau de convicção quanto ao conteúdo declarado e, por inscrever no enunciado a avaliação de quem fala, afasta a neutralidade estrita do discurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Modalizadores são palavras que mostram a postura ou o julgamento do falante diante daquilo que ele diz (como certeza, dúvida ou obrigação). Ao escolher “Certamente”, o enunciador manifesta forte convicção sobre a futura condenação do réu — o que a gramática chama de modalizador epistêmico de certeza. Justamente por expor esse grau de confiança pessoal, o termo quebra a neutralidade pura da frase.",
+  "pegadinha": "Achar que expressar “certeza” torna o texto neutro e objetivo, quando na verdade revelar convicção é uma forma de posicionamento subjetivo do falante.",
+  "conhecimento": "Palavras como “certamente”, “provavelmente” e “felizmente” são modalizadores porque marcam a atitude do enunciador em relação ao fato enunciado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-021-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Intertextualidade: paródia × paráfrase",
+  "dificuldade": 5,
+  "raciocinio": "Compare o rótulo usado no item (“paráfrase”) com a transformação crítica do sentido descrita na frase.",
+  "enunciado": "Uma reportagem sobre desvios funcionais inicia com o período: “Ser ou não ser corrupto, eis a questão que assombra a corporação.” Considerando essa construção em relação ao célebre verso literário “Ser ou não ser, eis a questão”, julgue o item.\n\nO trecho exemplifica intertextualidade por paráfrase, visto que retoma a estrutura do verso original e o reelabora em outro contexto com tom crítico, mantendo integralmente sua orientação semântica primitiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase da reportagem constitui paródia, e não paráfrase. Na paráfrase, um texto é reescrito com outras palavras para preservar o mesmo sentido original. Aqui ocorre o contrário: o enunciado aproveita o molde de um verso famoso e o adapta com efeito crítico para falar de corrupção policial, deslocando o sentido existencial original para outro contexto.",
+  "pegadinha": "Descreve características típicas da paródia (“reelabora em outro contexto com tom crítico”), mas aplica o rótulo de “paráfrase” e acrescenta a falsa manutenção do sentido original.",
+  "conhecimento": "Paráfrase reescreve preservando o sentido original; paródia retoma a forma conhecida para subverter ou redirecionar o sentido com efeito crítico ou irônico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-066-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Organização argumentativa por contra-argumentação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique onde está a opinião de terceiros, onde ela é refutada e onde aparece a tese do próprio autor.",
+  "enunciado": "Considerando o trecho: “Há quem diga que aumentar as penas é a forma mais eficaz de reduzir a criminalidade. Os dados, no entanto, mostram que localidades com penas mais duras não registram, necessariamente, menos crimes, e que a chance real de ser preso pesa mais na decisão do criminoso do que o tamanho da pena. Por isso, investir em investigação e em esclarecimento de crimes tende a ser mais eficaz do que apenas endurecer a lei.”, julgue o item.\n\nO autor estrutura a argumentação de modo que a tese por ele efetivamente defendida aparece somente no fechamento do parágrafo, precedida pela enunciação distanciada de um ponto de vista contrário e pela apresentação de dados que o enfraquecem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo começa atribuindo a primeira ideia a terceiros (“Há quem diga...”), o que marca distanciamento do autor em relação a essa opinião. Em seguida, o conectivo de oposição “no entanto” introduz dados que contestam a eficácia isolada de penas mais duras. Só na frase final, aberta por “Por isso”, o autor apresenta a tese que realmente defende: investir em investigação e esclarecimento de crimes.",
+  "pegadinha": "O advérbio restritivo “somente” faz o item parecer falso, mas a tese do autor de fato surge apenas no último período.",
+  "conhecimento": "Na contra-argumentação, é comum abrir o texto com a tese contrária, enfraquecê-la com provas ou dados e deixar a tese do autor para a conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-066-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Posicionamento do enunciador e atenuação modal",
+  "dificuldade": 5,
+  "raciocinio": "Distinga cautela na afirmação (“tende a ser”) de neutralidade ou ausência de posicionamento.",
+  "enunciado": "Considerando o trecho: “Há quem diga que aumentar as penas é a forma mais eficaz de reduzir a criminalidade. Os dados, no entanto, mostram que localidades com penas mais duras não registram, necessariamente, menos crimes, e que a chance real de ser preso pesa mais na decisão do criminoso do que o tamanho da pena. Por isso, investir em investigação e em esclarecimento de crimes tende a ser mais eficaz do que apenas endurecer a lei.”, julgue o item.\n\nO parágrafo configura exposição imparcial de duas teses concorrentes sobre segurança pública, sem que o enunciador tome partido por qualquer delas, o que é corroborado pelo emprego da expressão atenuadora “tende a ser” no período conclusivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O autor não permanece neutro diante das duas ideias: ele refuta a primeira visão usando dados precedidos de “no entanto” e conclui a favor da investigação com “Por isso”. A expressão “tende a ser” apenas suaviza a conclusão para evitar um tom absoluto demais, tornando o argumento mais cauteloso. Atenuar uma tese não significa deixar de defendê-la.",
+  "pegadinha": "Usa uma pista real do texto (“tende a ser”, que realmente atenua a frase) para sustentar a conclusão falsa de que o texto é imparcial.",
+  "conhecimento": "Atenuadores como “tende a” e “geralmente” deixam o argumento mais ponderado, sem apagar o posicionamento assumido pelo autor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-067-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Marca linguística de limitação perceptiva e sentido de “mal”",
+  "dificuldade": 5,
+  "raciocinio": "Confira o contraste entre os detalhes nítidos da cena e o sentido de “mal” em “mal se distinguiam”.",
+  "enunciado": "Considerando o trecho: “Às 23h, a equipe estacionou a viatura na esquina da rua. Dali, os agentes viam o portão azul da casa 112, a moto vermelha encostada no muro e, no fundo do quintal, vultos que mal se distinguiam na penumbra.”, julgue o item.\n\nA passagem “vultos que mal se distinguiam na penumbra” estabelece um contraste com a nitidez visual dos elementos descritos antes, assinalando uma limitação na percepção dos agentes em que o advérbio “mal” equivale semanticamente a “com dificuldade” ou “quase não”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Primeiro, o texto lista detalhes vistos com clareza pelos agentes: a cor azul do portão, o número 112 da casa e a moto vermelha no muro. Na sequência, as palavras “vultos” (formas indefinidas), “penumbra” (meia-luz) e “mal se distinguiam” marcam o ponto em que a visão falha. Nesse contexto, “mal” não indica tempo (“assim que”), e sim dificuldade, equivalendo a “quase não se distinguiam”.",
+  "pegadinha": "Exige validar simultaneamente o contraste descritivo e o valor semântico exato de “mal”, que muitos confundem com a conjunção temporal “assim que”.",
+  "conhecimento": "A palavra “mal” pode ser advérbio de modo/intensidade (“com dificuldade”, “quase não”) ou conjunção temporal (“logo que”), dependendo do contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-073-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Modalização verbal com futuro do pretérito composto",
+  "dificuldade": 5,
+  "raciocinio": "Avalie o efeito combinado de “Segundo a polícia” com o tempo verbal “teria fugido”.",
+  "enunciado": "Considerando a frase jornalística: “Segundo a polícia, o suspeito teria fugido para o exterior na madrugada de domingo.”, julgue o item.\n\nO emprego da locução verbal no futuro do pretérito composto “teria fugido”, associado à expressão “Segundo a polícia”, cumpre função modalizadora de distanciamento enunciativo, sinalizando que o veículo de imprensa atribui a informação à fonte sem assumir compromisso com sua veracidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No jornalismo, usar o futuro do pretérito composto (“teria fugido”) junto com a indicação da fonte (“Segundo a polícia”) serve para relatar uma hipótese ou versão ainda não confirmada pelo próprio jornal. Essa escolha verbal funciona como um modalizador de distanciamento: o redator informa o que a polícia disse, sem garantir que a fuga realmente aconteceu e sem afirmar que a notícia seja falsa.",
+  "pegadinha": "A terminologia densa (“futuro do pretérito composto”, “distanciamento enunciativo”) assusta o candidato, embora descreva com exatidão o recurso usado na frase.",
+  "conhecimento": "O futuro do pretérito (“teria feito”, “seria”) é muito usado na imprensa para marcar incerteza e atribuir a responsabilidade pela informação a terceiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-073-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Alteração de sentido ao trocar futuro do pretérito por pretérito perfeito",
+  "dificuldade": 5,
+  "raciocinio": "Separe correção gramatical de manutenção do grau de certeza e distanciamento do enunciador.",
+  "enunciado": "Considerando a frase jornalística: “Segundo a polícia, o suspeito teria fugido para o exterior na madrugada de domingo.”, julgue o item.\n\nA substituição de “teria fugido” por “fugiu” manteria a correção gramatical e o mesmo grau de distanciamento do enunciador em relação à veracidade do fato, visto que a expressão “Segundo a polícia” já bastaria para conservar a fuga no plano da hipótese incerta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Trocar “teria fugido” por “fugiu” mantém a frase correta na gramática, mas altera o efeito de sentido. O pretérito perfeito (“fugiu”) apresenta a fuga como fato dado por certo pela fonte, eliminando a marca verbal de hipótese e dúvida contida em “teria fugido”. Embora “Segundo a polícia” continue atribuindo a fala à fonte, perde-se o duplo distanciamento que o futuro do pretérito criava.",
+  "pegadinha": "Como a frase reescrita fica gramaticalmente perfeita e ainda cita a fonte, parece que o sentido de dúvida não mudou.",
+  "conhecimento": "A mudança de tempo verbal (de futuro do pretérito para pretérito perfeito) altera a modalização do enunciado, trocando hipótese por asserção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-01-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Pressuposto × extrapolação não afirmada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se parar de reclamar significa necessariamente que o barulho acabou.",
+  "enunciado": "Considerando o período: “Os moradores deixaram de reclamar do barulho depois que a fiscalização passou a atuar também à noite.”, julgue o item.\n\nA construção “passou a atuar também à noite” permite pressupor que, antes dessa mudança, a fiscalização atuava apenas em outro período, bem como assegura que o barulho foi eliminado após a ampliação do horário fiscalizatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação está correta: dizer que a fiscalização “passou a atuar também à noite” traz como pressuposto (ideia já embutida nas palavras) que ela antes não trabalhava à noite e já atuava em outro horário. O erro está no trecho final: o enunciado diz apenas que os moradores pararam de reclamar, e não assegura que o barulho acabou. Eles poderiam ter deixado de reclamar por desânimo ou outro motivo.",
+  "pegadinha": "Une um pressuposto real bem construído à conclusão mais intuitiva do senso comum (se pararam de reclamar, o barulho acabou), que o texto não garante.",
+  "conhecimento": "Pressupostos decorrem de marcas linguísticas seguras (“passou a”, “também”); conclusões prováveis pelo senso comum não são garantidas pelo texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-01-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Marcas linguísticas de pressuposição e teste da negação",
+  "dificuldade": 5,
+  "raciocinio": "Teste se a negação da frase principal apaga ou mantém o fato anterior de que havia reclamações.",
+  "enunciado": "Considerando o período: “Os moradores deixaram de reclamar do barulho depois que a fiscalização passou a atuar também à noite.”, julgue o item.\n\nA informação de que os moradores reclamavam do barulho anteriormente constitui um pressuposto acionado pela locução “deixaram de reclamar”, razão pela qual essa ideia prévia continuaria implícita mesmo que a oração principal fosse reescrita na forma negativa (“Os moradores não deixaram de reclamar do barulho...”).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Só é possível deixar de fazer algo — ou não deixar de fazer algo — se essa ação já vinha ocorrendo antes. Por isso, a locução “deixaram de reclamar” carrega o pressuposto de que os moradores reclamavam anteriormente. A prova prática de um pressuposto é justamente o teste da negação: mesmo ao negar a frase (“não deixaram de reclamar”), a ideia de que já havia reclamações permanece verdadeira.",
+  "pegadinha": "O candidato tende a pensar que colocar “não” na frase cancela todas as informações contidas nela, inclusive as pressupostas.",
+  "conhecimento": "O pressuposto vem preso a marcas como “deixar de”, “voltar a” e “continuar” e sobrevive intacto quando a frase principal é negada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-02-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Distinção entre pressuposto e subentendido na ironia",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que está preso às palavras (“voltou a funcionar”) do que depende da situação de atraso.",
+  "enunciado": "Um servidor chega às 9h40 a uma reunião marcada para as 9h, e a chefia comenta: “Que bom que o relógio da sua casa voltou a funcionar.” Considerando essa situação comunicativa, julgue o item.\n\nNa fala irônica, a crítica ao atraso do servidor configura um pressuposto acionado pela expressão “voltou a”, enquanto a informação de que o relógio esteve parado corresponde a um subentendido dependente exclusivamente do contexto situacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Há uma inversão exata entre os dois conceitos. A informação de que o relógio esteve parado é um pressuposto, porque nasce diretamente da marca linguística “voltou a funcionar” (só volta a funcionar o que parou). Já a crítica ao atraso não está escrita em nenhuma palavra da frase: ela é um subentendido, deduzido da situação e da ironia, tanto que a chefia poderia negá-la dizendo que só falou do relógio.",
+  "pegadinha": "Inversão limpa de conceitos gêmeos: mantém definições reais de pressuposto e subentendido, mas troca qual informação pertence a cada categoria.",
+  "conhecimento": "Pressuposto decorre de marcas linguísticas na frase; subentendido nasce do contexto e da interpretação do ouvinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-02-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Coexistência de pressuposto e subentendido em enunciado irônico",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a ironia elimina o pressuposto ou se os dois tipos de implícito convivem na mesma frase.",
+  "enunciado": "Um servidor chega às 9h40 a uma reunião marcada para as 9h, e a chefia comenta: “Que bom que o relógio da sua casa voltou a funcionar.” Considerando essa situação comunicativa, julgue o item.\n\nO caráter irônico do comentário não impede a coexistência de dois tipos distintos de conteúdo implícito na mesma fala: o pressuposto de que o relógio estivera parado, ligado à expressão “voltou a funcionar”, e o subentendido de reprovação ao atraso, inferido do contexto e passível de negação pelo falante sem contradição literal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo em uma frase irônica, pressuposto e subentendido podem aparecer juntos. A locução “voltou a funcionar” marca na própria frase o pressuposto de que o relógio ficou parado antes, algo que não pode ser negado sem contradição. Paralelamente, a bronca pelo atraso de 40 minutos é um subentendido criado pelo contexto, de modo que quem falou poderia alegar literalmente que apenas comemorou o conserto do relógio.",
+  "pegadinha": "Muitos candidatos acreditam que toda frase irônica contém apenas subentendidos ou desconfiam da expressão “passível de negação pelo falante”.",
+  "conhecimento": "Diferentemente do pressuposto, o subentendido fica por conta da leitura do ouvinte e permite ao falante negar a intenção sem contradizer o sentido literal das palavras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-06-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Paródia e intertextualidade implícita",
+  "dificuldade": 5,
+  "raciocinio": "Confirme dois critérios: se o sentido é invertido (paródia) e se a fonte original fica oculta (implícita).",
+  "enunciado": "Uma crônica sobre longas filas em postos de saúde recebe o título “Quem espera sempre cansa”. Considerando a relação desse título com o provérbio popular “Quem espera sempre alcança”, julgue o item.\n\nO título estabelece uma relação de intertextualidade implícita do tipo paródia, pois reproduz o molde sintático do provérbio conhecido sem citar expressamente a fonte, com o propósito de subverter-lhe o sentido original por meio de uma crítica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O título imita quase integralmente a forma do ditado popular, trocando apenas o verbo final para inverter a mensagem: em vez de recompensa pela espera, há apenas desgaste. Essa subversão crítica do sentido original caracteriza a paródia, e não a paráfrase. Além disso, a intertextualidade é implícita porque o autor não indica a fonte, contando com o repertório do leitor para reconhecer o provérbio.",
+  "pegadinha": "Mistura duas classificações (intertextualidade implícita + paródia), fazendo o candidato duvidar se a retomada quase literal do provérbio tornaria a relação “explícita”.",
+  "conhecimento": "A intertextualidade implícita ocorre quando o texto de origem não é mencionado expressamente; se houver inversão crítica do sentido, trata-se de paródia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-08-1",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Deslocamento do termo restritivo “apenas”",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual termo fica imediatamente depois de “apenas” em cada versão da frase.",
+  "enunciado": "Considerando a frase: “Apenas a equipe de perícia analisou o laudo ontem.”, julgue o item.\n\nA reescrita “A equipe de perícia apenas analisou o laudo ontem.” manteria a correção gramatical e o sentido original do período, preservando a restrição quanto à exclusividade do agente responsável pela análise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A nova frase continua correta na gramática, mas muda totalmente o sentido original. Na versão inicial, “apenas” antecede “a equipe de perícia”, restringindo quem fez a ação (ninguém mais analisou o laudo). Quando “apenas” vai para antes do verbo “analisou”, a restrição passa para a ação executada: a equipe só analisou o laudo e não realizou nenhuma outra tarefa sobre ele.",
+  "pegadinha": "A reescrita soa natural e mantém a correção gramatical, mas altera o elemento restringido por “apenas”.",
+  "conhecimento": "Palavras restritivas como “apenas” e “só” incidem sobre o termo que acompanham de perto; mudar sua posição na frase muda o sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a01-08-2",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Compreensão e interpretação",
+  "subassunto": "Equivalência semântica e mudança de escopo restritivo",
+  "dificuldade": 5,
+  "raciocinio": "Teste separadamente se a primeira reescrita mantém o foco no agente e se a segunda desloca o foco para o tempo.",
+  "enunciado": "Considerando a frase: “Apenas a equipe de perícia analisou o laudo ontem.”, julgue o item.\n\nA reescrita “Ninguém além da equipe de perícia analisou o laudo ontem.” preserva o sentido original do enunciado, ao passo que a formulação “A equipe de perícia analisou o laudo apenas ontem.” altera esse sentido ao deslocar o efeito restritivo para a circunstância temporal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, “apenas” limita o sujeito, indicando que nenhum outro grupo ou pessoa analisou o laudo — ideia reproduzida com exatidão por “Ninguém além da equipe de perícia”. Já na segunda reescrita, colocar “apenas” diante de “ontem” transfere a restrição para o momento da ação, sugerindo que a análise ocorreu somente ontem (por exemplo, de forma tardia). Portanto, a comparação feita no item está integralmente correta.",
+  "pegadinha": "Combina duas reescritas opostas no mesmo item, exigindo que o candidato avalie com precisão o escopo de “apenas” em ambas antes de julgar.",
+  "conhecimento": "Reescrever mantendo o sentido exige conservar o mesmo foco da restrição; deslocar “apenas” para antes de um advérbio de tempo restringe a data, e não o sujeito.",
+  "origem": "inedita"
  }
 ];

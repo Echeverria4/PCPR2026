@@ -5042,5 +5042,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Achar que o pronome solto entre auxiliar e gerúndio seria proibido no início de frase ou esquecer que a próclise ao auxiliar deixa de valer sem o sujeito anteposto.",
   "conhecimento": "Em auxiliar + gerúndio sem fator atrativo, a próclise ao auxiliar só é admitida se a frase não começar pelo pronome oblíquo átono.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-01",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Eliminação de redundâncias versus perda de informação",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que repete ideia já contida no verbo do que traz informação nova sobre tempo ou gravidade.",
+  "enunciado": "Na frase “O comando decidiu adiar a operação para uma data posterior, após receber novos informes de inteligência que apontavam risco iminente de emboscada”, a reescrita “O comando decidiu adiar a operação após receber informes de inteligência que apontavam risco de emboscada” limita-se a eliminar redundâncias, preservando integralmente o sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “para uma data posterior” repete a ideia do verbo “adiar”, por isso pode ser retirada sem prejuízo. Já as palavras “novos” e “iminente” acrescentam informações importantes sobre a atualização dos informes e a urgência do risco. Como a reescrita apaga dados relevantes além da redundância, há perda de sentido.",
+  "pegadinha": "Misturar uma redundância verdadeira com dois adjetivos informativos para fazer parecer que toda a redução apenas limpou repetições.",
+  "conhecimento": "Eliminar redundâncias significa retirar apenas repetições desnecessárias, sem apagar termos que acrescentam sentido novo à frase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-02",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Eliminação de redundâncias e concisão",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a troca de expressões prolixas e redundantes por verbos diretos mantém todas as informações essenciais e a correção.",
+  "enunciado": "A frase “Os agentes fizeram uma breve síntese resumida dos fatos no trecho interditado e elaboraram um relato detalhado com pormenores das avarias” pode ser reescrita como “Os agentes sintetizaram os fatos no trecho interditado e relataram pormenorizadamente as avarias”, obtendo-se maior concisão e eliminação de redundâncias, sem prejuízo do sentido essencial nem da correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As expressões “breve síntese resumida” e “detalhado com pormenores” repetem a mesma ideia sem necessidade. Ao trocar esses blocos longos por “sintetizaram” e “relataram pormenorizadamente”, o texto fica mais enxuto e direto. Todas as informações importantes continuam presentes e a gramática permanece adequada.",
+  "pegadinha": "Fazer o candidato desconfiar de que a forte redução de palavras e a troca de substantivos por verbos teriam apagado informações essenciais.",
+  "conhecimento": "A concisão e a eliminação de redundâncias reduzem o número de palavras sem sacrificar a essência do significado nem a correção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-03",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Simplificação da linguagem e exigência do contexto",
+  "dificuldade": 5,
+  "raciocinio": "Observar se o item generaliza a simplificação e ignora a exceção dos contextos que exigem termos técnicos.",
+  "enunciado": "Como a estratégia de simplificação na reescrita tem por finalidade tornar a mensagem mais acessível ao público em geral, a substituição de termos técnicos e jargões por expressões de uso comum constitui procedimento obrigatório em qualquer documento oficial ou laudo pericial, independentemente do destinatário e da finalidade comunicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Evitar o excesso de termos técnicos ajuda o leitor leigo a entender melhor o texto, mas essa regra admite exceção. Quando o contexto e o público-alvo exigem precisão especializada, como em um laudo pericial técnico, o vocabulário próprio da área deve ser mantido. A boa reescrita adapta a linguagem à situação comunicativa, em vez de simplificar tudo de forma automática.",
+  "pegadinha": "Partir de uma definição verdadeira da simplificação e depois generalizar a regra com “obrigatório em qualquer documento”, apagando a exceção do contexto.",
+  "conhecimento": "Na reescrita, a simplificação deve evitar termos técnicos e construções complexas, salvo quando o contexto e o público exigirem seu uso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-04",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Simplificação e acessibilidade para público leigo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a linguagem foi tornada acessível ao público-alvo sem distorcer a ideia central nem violar a norma-padrão.",
+  "enunciado": "Em cartilha para condutores leigos, reescrever “A inobservância da distância de segurança em relação ao veículo à frente potencializa colisões traseiras em frenagens abruptas” como “Não manter distância segura do veículo da frente aumenta o risco de batidas traseiras em freadas bruscas” aplica adequadamente a simplificação e a flexibilidade linguística, preservando a ideia central e a correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nova frase troca expressões formais e distantes, como “inobservância” e “frenagens abruptas”, por palavras claras do dia a dia, adequadas a uma cartilha para motoristas. A mensagem principal continua a mesma: ficar perto demais do carro da frente aumenta o perigo de batida traseira. Além disso, a concordância com o sujeito oracional “Não manter...” está correta no singular em “aumenta”.",
+  "pegadinha": "Induzir o leitor a julgar a frase como informal demais para a norma-padrão só porque substituiu vocabulário rebuscado por palavras simples.",
+  "conhecimento": "Simplificar construções complexas e adaptar o vocabulário ao público-alvo torna o texto mais claro sem violar a norma-padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-05",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Reescrita textual",
+  "subassunto": "Agrupamento de ideias relacionadas em período único",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se todas as informações dos períodos originais foram reunidas de forma organizada, clara e gramaticalmente correta.",
+  "enunciado": "Os períodos “O excesso de velocidade reduz o tempo de reação do condutor. Essa conduta aumenta a distância de frenagem. Além disso, agrava as lesões em caso de impacto.” podem ser reunidos em “O excesso de velocidade, além de reduzir o tempo de reação do condutor e aumentar a distância de frenagem, agrava as lesões em caso de impacto.”, aplicando-se o agrupamento de ideias com manutenção do sentido e da correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três frases originais tratam das consequências do mesmo fator, que é o excesso de velocidade. A reescrita junta essas informações relacionadas em um único período, eliminando a repetição de sujeito e deixando a ligação entre os fatos mais fluida. As vírgulas isolam corretamente o trecho intercalado, mantendo o sentido completo e a norma-padrão.",
+  "pegadinha": "Fazer o candidato achar que a intercalação entre vírgulas separou indevidamente o sujeito do verbo principal “agrava”.",
+  "conhecimento": "Agrupar ideias relacionadas em uma única estrutura bem conectada melhora a organização, a concisão e a clareza do texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-06",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Reescrita textual",
+  "subassunto": "Agrupamento de ideias e manutenção da relação lógica",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a conexão lógica entre as frases originais e a relação criada pelo conectivo usado na fusão dos períodos.",
+  "enunciado": "A fusão dos períodos “A fiscalização eletrônica inibiu o excesso de velocidade no trecho urbano. Ainda assim, os atropelamentos continuaram frequentes. A falta de passarelas explica grande parte dessas ocorrências.” em “Como a fiscalização eletrônica inibiu o excesso de velocidade no trecho urbano, os atropelamentos continuaram frequentes, explicados em grande parte pela falta de passarelas.” aplica o agrupamento de ideias sem alterar o sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No texto original, a expressão “Ainda assim” mostra que os atropelamentos continuaram apesar de a fiscalização ter reduzido o excesso de velocidade. Ao trocar essa ligação pela palavra “Como” no início da frase, a reescrita cria uma falsa relação de causa, sugerindo que a fiscalização teria provocado a continuidade dos atropelamentos. Agrupar frases em um só período exige preservar a relação de sentido entre elas.",
+  "pegadinha": "Apresentar um período único bem pontuado e fluente, escondendo a troca da ideia de ressalva por uma ideia de causa.",
+  "conhecimento": "O agrupamento de ideias só é válido quando reorganiza informações relacionadas sem distorcer a ligação lógica original entre elas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-07",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Reescrita textual",
+  "subassunto": "Mudança de estrutura entre voz passiva e voz ativa",
+  "dificuldade": 5,
+  "raciocinio": "Checar a conversão correta do verbo irregular na passagem para a voz ativa e o deslocamento de ênfase da frase.",
+  "enunciado": "Reescrever “Centenas de veículos irregulares foram retidos pelas equipes de patrulhamento no feriado” como “As equipes de patrulhamento retiveram centenas de veículos irregulares no feriado” exemplifica a mudança de estrutura da voz passiva para a ativa, deslocando a ênfase para o agente da ação e mantendo a correção gramatical e o sentido factual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, o foco recai sobre os veículos retidos; na reescrita, o sujeito passa a ser quem realizou a ação, destacando as equipes de patrulhamento. A forma verbal “retiveram” corresponde corretamente ao passado do verbo “reter”, conjugado como “ter”. Assim, o fato comunicado continua o mesmo, mudando apenas a estrutura e a ênfase.",
+  "pegadinha": "Levar o candidato a duvidar da forma correta “retiveram” ou a pensar que mudar a ênfase já constituiria alteração do fato narrado.",
+  "conhecimento": "Alternar entre voz passiva e voz ativa é uma estratégia de mudança de estrutura que ajusta a ênfase sem alterar o fato essencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-08",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Mudança de estrutura de afirmativa para interrogativa",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se mudar uma frase afirmativa para interrogativa altera o impacto da mensagem e se depende do contexto.",
+  "enunciado": "A transformação de uma frase afirmativa em interrogativa constitui estratégia de mudança de estrutura que preserva inalterados a ênfase e o impacto comunicativo da mensagem, sendo igualmente recomendada em boletins de ocorrência, relatórios técnicos objetivos e textos argumentativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Mudar a estrutura de uma frase de afirmativa para interrogativa altera justamente a ênfase e o efeito sobre o leitor, chamando sua atenção ou convidando à reflexão. Além disso, essa mudança só deve ser usada quando combina com o contexto e o gênero do texto. Em boletins de ocorrência e relatórios técnicos objetivos, perguntas costumam ser inadequadas, pois esses textos pedem declarações diretas dos fatos.",
+  "pegadinha": "Associar corretamente a passagem de afirmativa para interrogativa à mudança de estrutura, mas negar seu efeito na ênfase e ignorar o limite do contexto.",
+  "conhecimento": "A mudança de estrutura influencia a ênfase e o impacto da mensagem e só deve ser aplicada conforme a adequação ao contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-09",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Reescrita textual",
+  "subassunto": "Variedade lexical e matizes de significado dos sinônimos",
+  "dificuldade": 5,
+  "raciocinio": "Testar se a palavra escolhida para evitar repetição mantém exatamente o mesmo sentido no contexto ou introduz ideia diferente.",
+  "enunciado": "Para promover variedade lexical e evitar repetição no período “O parecer recomendou a adequação das escalas de plantão, destacando que essa adequação preserva a saúde dos servidores”, a substituição da segunda ocorrência de “adequação” por “padronização” mantém integralmente o sentido original do trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Trocar uma palavra repetida ajuda a variar o texto, mas o termo substituto precisa ter sentido equivalente naquele contexto. “Adequação” significa ajustar as escalas às necessidades de cada situação, enquanto “padronização” significa tornar todas as escalas iguais segundo um modelo único. Como as duas palavras têm matizes diferentes, a troca modifica a ideia original.",
+  "pegadinha": "Usar dois termos muito comuns na rotina administrativa para sugerir que seriam sinônimos perfeitos na hora de evitar repetição.",
+  "conhecimento": "Sinônimos e termos próximos nem sempre são intercambiáveis; na reescrita, a busca por variedade exige respeitar o matiz de sentido no contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-10",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Reescrita textual",
+  "subassunto": "Variedade, concisão e substituição contextual",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a eliminação das repetições com termos equivalentes mantém cada elemento informativo do período original.",
+  "enunciado": "No período “A equipe inspecionou a carga do caminhão e, após inspecionar a carga do caminhão, liberou o caminhão para seguir viagem pela rodovia”, a reescrita “Após vistoriar a carga do caminhão, a equipe liberou o veículo para seguir viagem pela rodovia” promove variedade e concisão sem perda de informação nem prejuízo à correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A frase original repete sem necessidade as palavras “inspecionar”, “carga” e “caminhão”. Na reescrita, o uso do sinônimo “vistoriar” e do termo equivalente “veículo” elimina as repetições e reduz o tamanho do texto. A sequência temporal dos fatos, o agente e o objeto da ação continuam exatamente os mesmos, seguindo a norma-padrão.",
+  "pegadinha": "Fazer o candidato achar que a troca de “caminhão” por “veículo” tornaria a frase vaga, quando o termo retoma claramente o caminhão citado antes.",
+  "conhecimento": "Combinar eliminação de repetições, sinônimos adequados ao contexto e enxugamento estrutural gera reescrita variada, concisa e fiel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-11",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Capacidade de síntese sem perda da essência",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o resumo mantém a ressalva principal do trecho original ou se generaliza e inverte a ideia.",
+  "enunciado": "Considere o trecho: “Embora os radares fixos contribuam para reduzir a velocidade média em pontos críticos das rodovias federais, estudos mostram que seu efeito preventivo diminui quando não há fiscalização ostensiva complementar e campanhas educativas contínuas.” A frase “Estudos comprovam que os radares fixos têm baixo efeito preventivo nas rodovias federais, pois apenas a fiscalização ostensiva e as campanhas educativas reduzem a velocidade média” sintetiza fielmente a essência do original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Resumir bem exige encurtar o texto sem distorcer a ideia principal. O trecho original reconhece que os radares ajudam a diminuir a velocidade e afirma apenas que seu efeito cai quando faltam ações complementares. A síntese proposta altera esse sentido ao generalizar que os radares têm baixo efeito e ao usar “apenas”, excluindo a contribuição dos equipamentos.",
+  "pegadinha": "Aproveitar quase todas as palavras-chave do trecho original em uma frase curta, mas introduzir restrição com “apenas” que contradiz a primeira parte do texto.",
+  "conhecimento": "A capacidade de síntese na reescrita consiste em condensar informações preservando a essência, sem generalizações nem distorções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-12",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Flexibilidade linguística e reformulação de registro",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o valor proibitivo, a causa e a correção gramatical ao adaptar um texto formal para um público mais amplo.",
+  "enunciado": "Reformular “Fica vedada a permanência de veículos imobilizados na pista de rolamento sem sinalização de advertência, pois tal conduta compromete a fluidez e a segurança viária” como “É proibido manter veículos parados na pista sem sinalização de alerta, pois essa conduta prejudica a circulação e a segurança no trânsito” evidencia flexibilidade linguística, preservando a proibição, a causa e a correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A reescrita adapta um texto técnico e formal para uma linguagem mais direta, acessível a qualquer motorista, mantendo a norma-padrão. A proibição (“Fica vedada” e “É proibido”) e a explicação causal introduzida por “pois” permanecem intactas. Assim, o trecho comprova domínio da língua e capacidade de ajustar o registro ao público-alvo sem perder precisão.",
+  "pegadinha": "Sugerir que trocar vocabulário jurídico-técnico por termos comuns enfraqueceria a força da proibição ou quebraria a norma-padrão.",
+  "conhecimento": "A flexibilidade linguística permite reformular uma mesma mensagem em registros distintos conforme o público-alvo, mantendo precisão e correção.",
+  "origem": "inedita"
  }
 ];
