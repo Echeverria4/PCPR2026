@@ -11,17 +11,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Ação penal",
   "subassunto": "Requisitos da denúncia",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se o réu sabe do que precisa se defender.",
-  "enunciado": "Na denúncia por homicídio culposo de trânsito, basta afirmar que o acusado causou o acidente, pois a forma da imprudência pode ser esclarecida durante a instrução.",
+  "raciocinio": "Perguntar o que falta na peça: o nome do crime ou a história do que aconteceu.",
+  "enunciado": "É inepta a denúncia por homicídio culposo de trânsito que não descreve em que consistiu a imprudência, omissão que o juiz pode suprir na sentença, por se tratar de simples ajuste da classificação do crime.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 41 do CPP exige a exposição do fato com todas as suas circunstâncias. No crime culposo, isso inclui dizer em que consistiu a imprudência, a negligência ou a imperícia. Sem essa descrição, a denúncia é inepta e deve ser rejeitada (art. 395, I).",
-  "pegadinha": "Deixar para a instrução o que a denúncia precisa descrever.",
-  "conhecimento": "Crime culposo: a denúncia descreve a conduta culposa.",
+  "explicacao": "A primeira parte está certa: o art. 41 do CPP exige o fato com todas as suas circunstâncias, e a falta leva à rejeição (art. 395, I). O juiz pode corrigir a classificação, isto é, o artigo de lei (art. 383). Mas não pode acrescentar um fato que a denúncia não narrou.",
+  "pegadinha": "Tratar a falta de um fato como se fosse erro no artigo de lei.",
+  "conhecimento": "Classificação, o juiz corrige. Fato não descrito, só o Ministério Público acrescenta.",
   "origem": "inedita"
  },
  {
@@ -111,17 +111,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Arquivamento",
   "subassunto": "Provas novas",
   "dificuldade": 5,
-  "raciocinio": "Ver o motivo do arquivamento e se a prova é nova.",
-  "enunciado": "O inquérito arquivado por falta de provas da autoria não impede a ação penal, se depois surgirem provas novas que liguem o investigado ao fato.",
+  "raciocinio": "Separar a retomada da investigação do início da ação penal.",
+  "enunciado": "Arquivado o inquérito por falta de provas da autoria, a notícia de outras provas autoriza novas pesquisas da polícia, mas a ação penal só pode ser iniciada se surgirem provas novas.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A Súmula 524 do STF só proíbe a ação penal iniciada sem novas provas. O art. 18 do CPP permite novas pesquisas da polícia quando há notícia de outras provas.",
-  "pegadinha": "Tratar todo arquivamento como decisão definitiva.",
-  "conhecimento": "Arquivou por falta de prova: prova nova reabre.",
+  "explicacao": "São dois momentos. Para voltar a pesquisar, basta a notícia de outras provas (art. 18 do CPP). Para iniciar a ação penal, é preciso ter as provas novas na mão (Súmula 524 do STF).",
+  "pegadinha": "Exigir a prova nova já para reabrir a pesquisa ou achar que a simples notícia basta para denunciar.",
+  "conhecimento": "Notícia de prova: volta a investigar. Prova nova: pode haver ação penal.",
   "origem": "inedita"
  },
  {
@@ -311,17 +311,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Ação penal",
   "subassunto": "Ação pública incondicionada",
   "dificuldade": 5,
-  "raciocinio": "Ver se a lei exige representação para o crime.",
-  "enunciado": "Na ação penal pública incondicionada, o Ministério Público deve consultar a vítima antes de denunciar e respeitar a sua vontade de não processar o autor.",
+  "raciocinio": "Testar o que acontece antes e o que acontece depois da denúncia.",
+  "enunciado": "Na ação penal pública incondicionada, o Ministério Público não depende da vontade da vítima para oferecer a denúncia e, depois de oferecê-la, pode desistir da ação se a vítima não tiver mais interesse.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Na ação incondicionada, o MP age sem depender da vontade da vítima. A representação só é exigida quando a lei a prevê, na ação pública condicionada.",
-  "pegadinha": "Estender a todo crime a exigência da representação.",
-  "conhecimento": "Incondicionada: a vontade da vítima não impede a ação.",
+  "explicacao": "O Ministério Público age mesmo sem o pedido da vítima. Porém, o art. 42 do CPP diz que ele não poderá desistir da ação penal. O que ele pode é pedir a absolvição, se entender que faltam provas.",
+  "pegadinha": "Conferir a primeira parte, que está certa, e aceitar a desistência.",
+  "conhecimento": "Ação pública: o MP não pode desistir (art. 42 do CPP), mas pode pedir a absolvição.",
   "origem": "inedita"
  },
  {
@@ -611,17 +611,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Princípios da prova",
   "subassunto": "Comunhão da prova",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se o depoimento já foi colhido.",
-  "enunciado": "O Ministério Público pode exigir que o juiz desconsidere o depoimento da testemunha que ele mesmo arrolou, se ela beneficiar o réu.",
+  "raciocinio": "Ver em que momento vem a desistência: antes ou depois do depoimento.",
+  "enunciado": "Ouvida em juízo a testemunha arrolada apenas pelo Ministério Público, a defesa pode usar o depoimento em favor do réu, salvo se a acusação desistir da testemunha antes da sentença.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Pelo princípio da comunhão, a prova produzida pertence ao processo e serve a todos. O juiz e a defesa podem usar o depoimento, não importa quem indicou a testemunha.",
-  "pegadinha": "Tratar a prova como propriedade de quem a pediu.",
-  "conhecimento": "Prova produzida é do processo.",
+  "explicacao": "Pelo princípio da comunhão, a prova já produzida pertence ao processo e serve a todos. A desistência só faz sentido antes de a testemunha ser ouvida. Depois disso, o depoimento fica nos autos e pode ajudar qualquer das partes.",
+  "pegadinha": "Aceitar a ressalva da desistência sem notar que a testemunha já foi ouvida.",
+  "conhecimento": "Prova produzida é do processo, e não de quem a pediu.",
   "origem": "inedita"
  },
  {
@@ -651,17 +651,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Teoria geral da prova",
   "subassunto": "Frutos da árvore envenenada",
   "dificuldade": 5,
-  "raciocinio": "Voltar até a primeira prova da cadeia.",
-  "enunciado": "Pela teoria dos frutos da árvore envenenada, a droga apreendida com mandado regular é sempre válida, ainda que o mandado se baseie somente em uma confissão obtida sob tortura.",
+  "raciocinio": "Voltar um passo e perguntar de onde saiu o motivo do mandado.",
+  "enunciado": "A droga apreendida por força de mandado judicial regular é prova válida, ainda que o único fundamento da ordem tenha sido confissão obtida sob tortura, pois a decisão do juiz rompe o nexo com a ilicitude anterior.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A apreensão nasceu de uma prova ilícita, e a contaminação passa para ela, mesmo com mandado. Só a falta de nexo ou uma fonte independente salvaria a prova (art. 157, § 1º, do CPP).",
-  "pegadinha": "Achar que o mandado limpa a origem ilegal.",
-  "conhecimento": "Árvore envenenada, fruto envenenado.",
+  "explicacao": "A ordem judicial não limpa a origem. O mandado só existiu por causa da confissão ilícita, e a apreensão nasceu dele. É prova derivada da ilícita, inadmissível pelo art. 157, § 1º, do CPP, salvo falta de nexo ou fonte independente.",
+  "pegadinha": "Achar que o carimbo do juiz apaga a ilicitude que veio antes.",
+  "conhecimento": "Mandado baseado só em prova ilícita também fica contaminado.",
   "origem": "inedita"
  },
  {
@@ -671,17 +671,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Teoria geral da prova",
   "subassunto": "Exceções à contaminação",
   "dificuldade": 5,
-  "raciocinio": "Conferir a lista do art. 157.",
-  "enunciado": "A boa-fé do policial que produziu a prova ilícita está entre as exceções que o CPP prevê para aproveitar a prova derivada.",
+  "raciocinio": "Contar as exceções da lei e comparar com as do item.",
+  "enunciado": "O CPP admite a prova derivada da ilícita quando não há nexo causal entre elas, quando pode ser obtida por fonte independente e quando o agente que produziu a prova originária atuou de boa-fé.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 157 do CPP trata da falta de nexo causal e da fonte independente, cuja definição alcança a descoberta inevitável. A boa-fé do agente não aparece na lei como exceção.",
-  "pegadinha": "Trazer para o CPP uma exceção do direito estrangeiro.",
-  "conhecimento": "Exceções: sem nexo, fonte independente, descoberta inevitável.",
+  "explicacao": "O art. 157, § 1º, do CPP só traz as duas primeiras exceções. A boa-fé do agente não está na lei. O policial que erra sem má intenção também produz prova ilícita.",
+  "pegadinha": "Conferir as duas primeiras hipóteses e aceitar a terceira, que foi acrescentada.",
+  "conhecimento": "Exceções do CPP: falta de nexo e fonte independente. Boa-fé, não.",
   "origem": "inedita"
  },
  {
@@ -691,17 +691,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Teoria geral da prova",
   "subassunto": "Convencimento motivado",
   "dificuldade": 5,
-  "raciocinio": "Separar os dois lados da regra.",
-  "enunciado": "O juiz criminal não está preso a um valor fixo para cada prova, mas precisa expor na decisão as razões que o convenceram.",
+  "raciocinio": "Ligar cada exemplo ao sistema de avaliação da prova.",
+  "enunciado": "O convencimento motivado é a regra para o juiz criminal, mas o processo penal conserva traços da prova tarifada, na exigência do exame de corpo de delito, e da íntima convicção, no voto dos jurados.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "Esse é o convencimento motivado, ou persuasão racional. O juiz aprecia as provas com liberdade e fundamenta a decisão com base nos autos. A exceção é o voto dos jurados no Tribunal do Júri.",
-  "pegadinha": "Confundir liberdade para avaliar com liberdade para não explicar.",
-  "conhecimento": "Livre para avaliar, obrigado a fundamentar.",
+  "explicacao": "O juiz aprecia a prova com liberdade e explica a decisão (art. 155 do CPP). Quando o crime deixa vestígios, a lei exige o exame (art. 158), o que lembra a prova tarifada. Já o jurado vota em segredo, sem dar os motivos.",
+  "pegadinha": "Achar que o sistema do convencimento motivado é o único presente no CPP.",
+  "conhecimento": "Regra: convencimento motivado. Exceções: corpo de delito (tarifada) e jurados (íntima convicção).",
   "origem": "inedita"
  },
  {
@@ -931,17 +931,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Reconhecimento",
   "subassunto": "Várias vítimas",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se um pode influenciar o outro.",
-  "enunciado": "Quando três vítimas vão reconhecer o mesmo suspeito, o CPP permite que façam o ato juntas, se cada uma assinar o auto.",
+  "raciocinio": "Testar a dispensa do final com as etapas do art. 226.",
+  "enunciado": "Havendo mais de uma vítima, cada uma fará o reconhecimento em separado, evitada a comunicação entre elas, dispensada a descrição prévia do suspeito quando o ato ocorrer logo após o crime.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 228 do CPP manda que cada pessoa faça o reconhecimento em separado, sem comunicação entre elas. A assinatura no auto não corrige a influência de uma sobre a outra.",
-  "pegadinha": "Trocar a separação das pessoas pela assinatura de todas.",
-  "conhecimento": "Vários reconhecedores: cada um em separado.",
+  "explicacao": "O reconhecimento em separado é regra do art. 228 do CPP. Mas o art. 226, I, manda que a pessoa primeiro descreva quem vai reconhecer, e a lei não dispensa essa etapa pela proximidade do crime.",
+  "pegadinha": "Confirmar a regra do ato em separado e aceitar uma dispensa que a lei não traz.",
+  "conhecimento": "Reconhecimento: primeiro descreve, depois aponta; cada pessoa em separado.",
   "origem": "inedita"
  },
  {
@@ -991,17 +991,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Reconhecimento",
   "subassunto": "Formalidades do art. 226",
   "dificuldade": 5,
-  "raciocinio": "Conferir a descrição prévia, as pessoas parecidas e a confirmação em juízo.",
-  "enunciado": "Para o STJ, as formalidades do art. 226 do CPP são simples recomendação, e o reconhecimento feito só por fotografia basta para condenar.",
+  "raciocinio": "Perguntar se o STJ separou a condenação das outras decisões; não separou.",
+  "enunciado": "Para o STJ, as formalidades do art. 226 do CPP são obrigatórias, e o reconhecimento feito sem elas, embora não sirva de base para a condenação, pode sustentar a prisão preventiva.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O STJ passou a tratar as formalidades do art. 226 como obrigatórias. O reconhecimento fotográfico isolado, sem confirmação em juízo segundo o rito legal, não sustenta sozinho a condenação.",
-  "pegadinha": "Usar o entendimento antigo, que via no artigo uma recomendação.",
-  "conhecimento": "Art. 226: rito obrigatório, e não sugestão.",
+  "explicacao": "O STJ decidiu que o reconhecimento inválido não serve para condenar nem para decisões que pedem prova menos forte, como a prisão preventiva, o recebimento da denúncia e a pronúncia (Tema 1.258). Outras provas independentes ainda podem ser usadas.",
+  "pegadinha": "Pensar que a prova inválida para condenar ainda vale para prender.",
+  "conhecimento": "Reconhecimento sem o rito do art. 226: não condena, não prende e não sustenta denúncia.",
   "origem": "inedita"
  },
  {
@@ -1011,17 +1011,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Cadeia de custódia",
   "subassunto": "Finalidade",
   "dificuldade": 5,
-  "raciocinio": "Lembrar o começo e o fim do caminho.",
-  "enunciado": "A cadeia de custódia documenta a história do vestígio do reconhecimento ao descarte, o que permite saber quem teve contato com ele em cada momento.",
+  "raciocinio": "Conferir o começo e o fim da cadeia, um de cada vez.",
+  "enunciado": "A cadeia de custódia vai do reconhecimento ao descarte do vestígio e pode ter início tanto com a preservação do local do crime quanto com procedimento policial ou pericial em que se detecte o vestígio.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 158-A do CPP define a cadeia de custódia como o conjunto de procedimentos que mantém e documenta a história cronológica do vestígio, para rastrear sua posse e seu manuseio até o descarte.",
-  "pegadinha": "Pensar que a cadeia termina com a entrega do laudo.",
-  "conhecimento": "Cadeia de custódia: do reconhecimento ao descarte.",
+  "explicacao": "O art. 158-A do CPP define a cadeia de custódia como a história documentada do vestígio, do reconhecimento ao descarte. O § 1º diz que ela começa com a preservação do local ou com procedimentos policiais ou periciais em que se detecte o vestígio.",
+  "pegadinha": "Achar que a cadeia só começa quando o perito chega ou quando o vestígio entra no laboratório.",
+  "conhecimento": "Início: local preservado ou vestígio detectado. Fim: descarte.",
   "origem": "inedita"
  },
  {
@@ -1031,17 +1031,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Cadeia de custódia",
   "subassunto": "Quebra da cadeia",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se dá para reconstruir o caminho do vestígio.",
-  "enunciado": "O manuseio sem registro pode comprometer o valor de um vestígio autêntico, porque deixa dúvida sobre alteração, troca ou contaminação.",
+  "raciocinio": "Trocar a ideia de nulidade automática pela pergunta: ainda dá para confiar no vestígio?",
+  "enunciado": "Segundo entendimento do STJ, a quebra da cadeia de custódia não leva, por si só, à inadmissibilidade da prova, devendo o juiz avaliar a falha em conjunto com os demais elementos do processo.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A cadeia de custódia dá confiança à prova. Sem registro de quem mexeu no vestígio, não se sabe se ele é o mesmo e se está no mesmo estado. O juiz avalia o efeito dessa falha no caso.",
-  "pegadinha": "Achar que o vestígio autêntico dispensa o registro.",
-  "conhecimento": "Sem rastreio, a prova perde confiança.",
+  "explicacao": "O STJ já decidiu que a irregularidade na cadeia de custódia deve ser pesada pelo juiz com tudo o que foi produzido na instrução. Se a falha impede confiar na prova, ela perde o valor. Não há, porém, nulidade automática.",
+  "pegadinha": "Supor que toda falha no registro anula a prova de imediato.",
+  "conhecimento": "Quebra da cadeia de custódia: efeito avaliado no caso concreto.",
   "origem": "inedita"
  },
  {
@@ -1051,17 +1051,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Cadeia de custódia",
   "subassunto": "Etapas do art. 158-B",
   "dificuldade": 5,
-  "raciocinio": "Ver se o vestígio está no local ou já na perícia.",
-  "enunciado": "Na cadeia de custódia, a descrição detalhada do vestígio no local, com fotos ou croqui, corresponde à etapa do processamento.",
+  "raciocinio": "Ligar cada verbo à sua etapa: descrever, recolher, embalar.",
+  "enunciado": "Na cadeia de custódia, a descrição detalhada do vestígio no local do crime corresponde à fixação, e o ato de recolhê-lo, respeitadas as suas características e a sua natureza, ao acondicionamento.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Essa descrição é a fixação (art. 158-B, III, do CPP). O processamento é o exame pericial em si, formalizado em laudo (inciso VIII).",
-  "pegadinha": "Trocar o registro no local pelo exame da perícia.",
-  "conhecimento": "Fixação descreve; processamento examina.",
+  "explicacao": "A fixação está certa (art. 158-B, III, do CPP). Recolher o vestígio é a coleta (inciso IV). O acondicionamento vem depois: é embalar cada vestígio de forma individual, com anotação da data, da hora e de quem fez (inciso V).",
+  "pegadinha": "Trocar a coleta pelo acondicionamento, que são etapas vizinhas.",
+  "conhecimento": "Reconhecer, isolar, fixar, coletar, acondicionar, transportar.",
   "origem": "inedita"
  },
  {
@@ -1251,17 +1251,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Prisão",
   "subassunto": "Uso de algemas",
   "dificuldade": 5,
-  "raciocinio": "Procurar um dos três motivos no caso.",
-  "enunciado": "O uso de algemas no preso em flagrante é a regra, por segurança da equipe, e só precisa de justificativa se o preso reclamar.",
+  "raciocinio": "Conferir se algum dos motivos recebeu uma exigência que não está na súmula.",
+  "enunciado": "O fundado receio de fuga e o perigo à integridade física autorizam o uso de algemas, ao passo que a resistência do preso só o autoriza quando acompanhada de violência contra os policiais.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Súmula Vinculante 11 trata as algemas como exceção: resistência, fundado receio de fuga ou perigo à integridade física. A justificativa deve ser feita por escrito, com ou sem reclamação.",
-  "pegadinha": "Inverter a regra e a exceção.",
-  "conhecimento": "Algema: exceção justificada por escrito.",
+  "explicacao": "A Súmula Vinculante 11 coloca a resistência como motivo próprio, sem exigir violência. Também valem o fundado receio de fuga e o perigo à integridade física, do preso ou de outra pessoa. Em todos os casos, a justificativa é por escrito.",
+  "pegadinha": "Aceitar uma condição a mais para a resistência, que a súmula não prevê.",
+  "conhecimento": "Algemas: resistência, receio de fuga ou perigo, sempre com justificativa escrita.",
   "origem": "inedita"
  },
  {
@@ -1391,17 +1391,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Audiência de custódia",
   "subassunto": "Excludente de ilicitude",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que ainda não houve julgamento.",
-  "enunciado": "Se o auto de prisão em flagrante mostrar que o preso agiu em legítima defesa, o juiz deve absolvê-lo na própria audiência de custódia.",
+  "raciocinio": "Conferir a condição que acompanha a liberdade.",
+  "enunciado": "Se o auto de prisão em flagrante indicar que o preso agiu em legítima defesa, o juiz poderá, em decisão fundamentada, conceder-lhe liberdade provisória, sem o compromisso de comparecer aos atos do processo.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 310, § 1º, do CPP permite ao juiz conceder liberdade provisória, com termo de comparecimento obrigatório a todos os atos do processo. A absolvição exige processo.",
-  "pegadinha": "Trocar a liberdade provisória pela absolvição.",
-  "conhecimento": "Legítima defesa no auto: liberdade com termo.",
+  "explicacao": "O art. 310, § 1º, do CPP permite a liberdade provisória nessa situação, mas com termo de comparecimento obrigatório a todos os atos processuais, sob pena de revogação. O preso sai, porém continua ligado ao processo.",
+  "pegadinha": "Achar que a provável legítima defesa afasta qualquer obrigação.",
+  "conhecimento": "Excludente no flagrante: liberdade provisória com termo de comparecimento.",
   "origem": "inedita"
  },
  {
@@ -1511,17 +1511,17 @@ export const CE_PROC: QuestaoCurso[] = [
   "topico": "Audiência de custódia",
   "subassunto": "Finalidades",
   "dificuldade": 5,
-  "raciocinio": "Listar as três decisões possíveis.",
-  "enunciado": "Na audiência de custódia, o juiz pode relaxar a prisão ilegal, convertê-la em preventiva ou conceder liberdade provisória, mas não julga se o preso é culpado.",
+  "raciocinio": "Perguntar primeiro se a prisão foi legal.",
+  "enunciado": "Na audiência de custódia, o juiz relaxa a prisão ilegal; se ela for legal, pode convertê-la em preventiva, quando insuficientes as medidas cautelares diversas, ou conceder liberdade provisória, com ou sem fiança.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "São as decisões do art. 310 do CPP. A audiência serve para verificar a legalidade e a necessidade da prisão e possíveis maus-tratos. A culpa é discutida no processo.",
-  "pegadinha": "Tratar a audiência de custódia como um julgamento rápido.",
-  "conhecimento": "Custódia avalia a prisão, e não a culpa.",
+  "explicacao": "São as três decisões do art. 310 do CPP. A prisão ilegal é relaxada. A legal só vira preventiva se houver os requisitos do art. 312 e se as outras cautelares não bastarem. Nos demais casos, cabe a liberdade provisória.",
+  "pegadinha": "Confundir relaxamento, que é para prisão ilegal, com liberdade provisória, que é para prisão legal.",
+  "conhecimento": "Ilegal, relaxa. Legal, converte em preventiva ou dá liberdade provisória.",
   "origem": "inedita"
  },
  {

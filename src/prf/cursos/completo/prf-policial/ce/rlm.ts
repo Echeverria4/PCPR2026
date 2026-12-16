@@ -2823,5 +2823,1565 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Acreditar que a diferença em pontos percentuais permaneceria igual a 16 mesmo após retirar os votos brancos e nulos da base.",
   "conhecimento": "Ao reduzir a base total de 100% para 80% (votos válidos), tanto os percentuais individuais quanto a diferença entre eles são divididos por 0,80.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-01-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Fração do restante",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a segunda fração apenas sobre o que sobrou da primeira etapa e igualar a sobra final aos 48 km.",
+  "enunciado": "Durante um patrulhamento, uma viatura percorreu 1/3 de um trecho pela manhã e 2/5 do restante à tarde, faltando ainda 48 km para o fim da rota. Nessa situação, a extensão total do trecho é superior a 150 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um bolo do qual você come 1/3 no almoço e, à tarde, come 2/5 apenas do pedaço que sobrou na travessa, e não do bolo inteiro.\nFórmula: Fração restante final = (1 − f₁) × (1 − f₂), em que f₁ é a fração da manhã e f₂ é a fração tirada do restante, tudo em relação ao total T (em km). Serve para achar qual parte do todo corresponde aos 48 km finais.\nPasso 1: achar o que sobrou após a manhã. 1 − 1/3 = 2/3 do trecho.\nPasso 2: achar o que sobrou após a tarde (se foram 2/5 do restante, sobram 3/5 desse restante). (3/5) × (2/3) = 6/15 = 2/5 do total.\nPasso 3: igualar essa fração aos 48 km e achar T. (2/5) × T = 48 → T = (48 × 5) ÷ 2 = 240 ÷ 2 = 120 km.\nConclusão: o trecho mede 120 km, e não mais de 150 km. Quem soma 1/3 + 2/5 = 11/15 ignora a expressão “do restante”, acha que faltam 4/15 e chega ao valor errado de 180 km.\nRegra rápida: quando aparecer “do restante”, multiplique as frações que sobram em cada etapa em vez de somá-las.",
+  "pegadinha": "Somar 1/3 + 2/5 como se ambas incidissem sobre o total, obtendo 180 km em vez de 120 km.",
+  "conhecimento": "Frações sucessivas sobre o restante multiplicam as parcelas que sobram em cada etapa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-02-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Duas quantidades com valores diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Resolver o sistema 2×2 para achar as quantidades e, depois, calcular o subtotal financeiro de cada tipo de autuação.",
+  "enunciado": "Em uma fiscalização rodoviária, foram lavrados 34 autos de infração, uns de R$ 195,00 e outros de R$ 130,00, somando R$ 5.330,00. Nessa operação, o valor total das autuações de R$ 195,00 superou o das de R$ 130,00, embora estas tenham sido mais numerosas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num caixa com 34 notas de dois valores; se todas fossem da menor, faltaria dinheiro, e cada troca pela maior cobre a diferença de preço.\nFórmula: g + m = 34 e 195 × g + 130 × m = 5.330, sendo g os autos de R$ 195,00 e m os de R$ 130,00. Serve para descobrir duas quantidades ao mesmo tempo.\nPasso 1: isolar m. m = 34 − g.\nPasso 2: substituir e resolver. 195 × g + 130 × (34 − g) = 5.330 → 65 × g + 4.420 = 5.330 → 65 × g = 910 → g = 910 ÷ 65 = 14.\nPasso 3: calcular m e os subtotais. m = 34 − 14 = 20. Total de R$ 195,00: 14 × 195 = R$ 2.730,00. Total de R$ 130,00: 20 × 130 = R$ 2.600,00.\nConclusão: os autos de R$ 130,00 foram mais numerosos (20 contra 14), mas os de R$ 195,00 arrecadaram mais (R$ 2.730,00 contra R$ 2.600,00), confirmando a afirmação.\nRegra rápida: menos unidades de valor maior podem render mais que muitas unidades de valor menor; faça o subtotal de cada grupo.",
+  "pegadinha": "Supor que o tipo mais numeroso obrigatoriamente arrecadou mais, sem calcular os subtotais após resolver o sistema.",
+  "conhecimento": "Sistema linear de duas equações combinado com a comparação dos valores parciais de cada grupo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-03-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau",
+  "subassunto": "Soma dos quadrados das raízes",
+  "dificuldade": 5,
+  "raciocinio": "Dividir os coeficientes por a = 2 para obter soma e produto das raízes e aplicar S² − 2P.",
+  "enunciado": "Sendo x₁ e x₂ as raízes reais da equação 2x² − 8x + 3 = 0, o valor de x₁² + x₂² é inferior a 15.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num quadrado grande feito de dois pedaços; para sobrar só a soma dos dois quadrados menores, você precisa descontar os dois retângulos do meio.\nFórmula: em a × x² + b × x + c = 0, S = −b ÷ a é a soma das raízes, P = c ÷ a é o produto e x₁² + x₂² = S² − 2 × P. Serve para achar o resultado sem resolver raízes quebradas.\nPasso 1: conferir se existem raízes reais. Δ = (−8)² − 4 × 2 × 3 = 64 − 24 = 40 (como Δ > 0, existem).\nPasso 2: achar S e P dividindo por a = 2. S = 8 ÷ 2 = 4 e P = 3 ÷ 2 = 1,5.\nPasso 3: calcular a soma dos quadrados. x₁² + x₂² = 4² − 2 × 1,5 = 16 − 3 = 13.\nConclusão: o valor encontrado é 13, realmente inferior a 15. Quem esquece de subtrair 2 × P obtém 16 e quem esquece de dividir por a = 2 chega a 58.\nRegra rápida: sempre divida por a para achar S e P, e depois tire 2 × P de S².",
+  "pegadinha": "Esquecer de dividir b e c por a = 2 ou confundir a soma dos quadrados com o quadrado da soma (16).",
+  "conhecimento": "Relações de Girard (S = −b/a e P = c/a) junto à identidade x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-03-2",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau",
+  "subassunto": "Existência de raízes reais e soma dos quadrados",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o discriminante Δ antes de aplicar soma e produto para verificar se existem raízes reais.",
+  "enunciado": "A equação x² − 6x + 11 = 0 admite duas raízes reais cuja soma dos quadrados é igual a 14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: tentar calcular propriedades de raízes reais que não existem é como dividir o troco de uma compra que nunca foi feita; primeiro é preciso conferir se há solução real.\nFórmula: Δ = b² − 4 × a × c, em que a, b e c são os coeficientes de a × x² + b × x + c = 0. Serve para testar se a equação possui raízes reais (só existem quando Δ ≥ 0).\nPasso 1: identificar os coeficientes em x² − 6x + 11 = 0. a = 1, b = −6 e c = 11.\nPasso 2: calcular o discriminante Δ. Δ = (−6)² − 4 × 1 × 11 = 36 − 44 = −8.\nPasso 3: interpretar o sinal de Δ. Como −8 < 0, a equação não possui raízes reais.\nConclusão: a afirmação falha porque não existem raízes reais. Quem pula o teste do Δ calcula S = 6, P = 11 e faz 6² − 2 × 11 = 14, caindo na armadilha.\nRegra rápida: antes de usar soma e produto em questão sobre raízes reais, confira se Δ ≥ 0.",
+  "pegadinha": "Aplicar S² − 2P = 14 automaticamente sem perceber que Δ = −8 < 0 impede a existência de raízes reais.",
+  "conhecimento": "Uma equação do 2º grau só admite raízes reais quando o discriminante Δ = b² − 4ac é maior ou igual a zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-04-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau",
+  "subassunto": "Problema de área e perímetro",
+  "dificuldade": 5,
+  "raciocinio": "Achar os lados positivos pela área, calcular o perímetro dos quatro lados e multiplicar pelo custo unitário.",
+  "enunciado": "Um pátio retangular destinado à retenção de veículos tem área de 96 m², e seu comprimento supera a largura em 4 m. Para cercar todo o perímetro desse pátio com tela a R$ 45,00 o metro linear, o gasto total será inferior a R$ 1.500,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: cercar um quintal exige tela nos quatro lados; a área mede o chão por dentro, enquanto o perímetro mede toda a volta.\nFórmula: Área = x × (x + 4) e Perímetro = 2 × (largura + comprimento), em metros (m) e m². Serve para achar os lados e calcular o contorno completo.\nPasso 1: montar a equação. x × (x + 4) = 96 → x² + 4x − 96 = 0.\nPasso 2: achar a largura positiva. Δ = 4² − 4 × 1 × (−96) = 16 + 384 = 400 (raiz = 20). x = (−4 + 20) ÷ 2 = 8 m (descarta-se −12).\nPasso 3: calcular lados e perímetro. Largura = 8 m e comprimento = 12 m. Perímetro = 2 × (8 + 12) = 40 m.\nPasso 4: multiplicar pelo preço do metro. 40 × 45 = R$ 1.800,00.\nConclusão: o gasto é R$ 1.800,00, e não inferior a R$ 1.500,00. Quem usa só dois lados (20 m) acha R$ 900,00 e quem faz 4 × 8 m (32 m) acha R$ 1.440,00.\nRegra rápida: descarte raízes negativas em medidas e lembre de dobrar a soma dos lados no perímetro.",
+  "pegadinha": "Parar no semiperímetro (20 m → R$ 900,00) ou usar quatro vezes apenas a largura (32 m → R$ 1.440,00).",
+  "conhecimento": "Modelagem de área por equação do 2º grau com descarte de raiz negativa e cálculo do perímetro completo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-05-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau",
+  "subassunto": "Raiz que zera o denominador",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a condição x ≠ 3 antes de resolver e descartar a única raiz encontrada por zerar o denominador.",
+  "enunciado": "Considerando o conjunto dos números reais, a equação (x² − 5x + 6) ÷ (x − 3) = 1 não possui nenhuma solução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: dividir uma conta entre zero pessoas não existe; numa equação com x no denominador, o número que zera a parte de baixo fica proibido desde o início.\nFórmula: condição de existência (denominador ≠ 0) e multiplicação dos dois lados por (x − 3). Serve para encontrar candidatas à solução e filtrar valores proibidos.\nPasso 1: anotar a restrição do denominador. x − 3 ≠ 0 → x ≠ 3.\nPasso 2: multiplicar os dois lados por (x − 3). x² − 5x + 6 = x − 3 → x² − 6x + 9 = 0.\nPasso 3: resolver a equação do 2º grau. (x − 3)² = 0 → x = 3 (única candidata).\nPasso 4: testar a candidata na restrição. Como x = 3 zera o denominador (3 − 3 = 0), esse valor é proibido.\nConclusão: descartada a única candidata, o conjunto solução fica vazio, confirmando que não há nenhuma solução real. Quem esquece a restrição aceita x = 3.\nRegra rápida: em equação com fração, escreva a proibição do denominador antes de começar e confira a resposta no final.",
+  "pegadinha": "Multiplicar em cruz, achar a raiz dupla x = 3 em x² − 6x + 9 = 0 e desconfiar do termo “nenhuma”.",
+  "conhecimento": "Qualquer candidata a raiz que anule o denominador de uma equação fracionária deve ser excluída do conjunto solução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-05-2",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau",
+  "subassunto": "Descarte parcial de raiz falsa",
+  "dificuldade": 5,
+  "raciocinio": "Encontrar as duas raízes da equação obtida, descartar x = 2 por anular o denominador e somar apenas as válidas.",
+  "enunciado": "No conjunto dos números reais, a soma de todas as soluções da equação (x² − 4x) ÷ (x − 2) = (3x − 10) ÷ (x − 2) é igual a 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dois candidatos que passam na conta, mas um é barrado na portaria por zerar o denominador; só quem entra conta na soma final.\nFórmula: condição x − 2 ≠ 0 e igualdade de numeradores com o mesmo denominador. Serve para achar as candidatas e excluir a raiz falsa.\nPasso 1: anotar a restrição. x − 2 ≠ 0 → x ≠ 2.\nPasso 2: igualar os numeradores. x² − 4x = 3x − 10 → x² − 7x + 10 = 0.\nPasso 3: achar as raízes. Δ = (−7)² − 4 × 1 × 10 = 49 − 40 = 9 (raiz = 3). Candidatas: x = (7 + 3) ÷ 2 = 5 e x = (7 − 3) ÷ 2 = 2.\nPasso 4: filtrar pela restrição. x = 2 zera o denominador e sai fora; só x = 5 serve.\nConclusão: a soma das soluções válidas é 5, e não 7. O erro de achar 7 vem de somar as duas raízes (5 + 2) ou usar −b ÷ a sem descartar x = 2.\nRegra rápida: em equação com x no denominador, encontre cada raiz e elimine a proibida antes de somar soluções.",
+  "pegadinha": "Aplicar a fórmula da soma das raízes (−b ÷ a = 7) direto em x² − 7x + 10 = 0 sem verificar que x = 2 anula o denominador.",
+  "conhecimento": "Relações de Girard não filtram raízes estranhas que violam a condição de existência da equação original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-06-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Sistema com infinitas soluções",
+  "dificuldade": 5,
+  "raciocinio": "Exigir proporcionalidade entre os coeficientes de x, os de y (com sinal) e os termos independentes.",
+  "enunciado": "O sistema linear formado pelas equações 3x − 2y = 5 e 6x + ky = m admite infinitas soluções somente quando k = −4 e m = 10, caso em que k + m = 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine dobrar uma receita de cozinha; para o prato continuar sendo exatamente o mesmo, todos os ingredientes e o rendimento precisam ser multiplicados pelo mesmo número.\nFórmula: a₂ ÷ a₁ = b₂ ÷ b₁ = c₂ ÷ c₁, em que a, b são os coeficientes de x e y e c é o termo independente. Serve para identificar quando as duas equações são a mesma reta (infinitas soluções).\nPasso 1: achar o fator de multiplicação pelos coeficientes de x. 6 ÷ 3 = 2.\nPasso 2: aplicar o mesmo fator ao coeficiente de y e ao termo independente. k = (−2) × 2 = −4 e m = 5 × 2 = 10.\nPasso 3: somar k e m. k + m = −4 + 10 = 6.\nConclusão: apenas o par k = −4 e m = 10 torna a segunda equação múltipla exata da primeira, dando k + m = 6, o que confirma a afirmação. Esquecer o sinal negativo em −2 levaria a k = 4 e soma 14.\nRegra rápida: para infinitas soluções, multiplique a equação inteira (incluindo sinais e termo independente) pelo mesmo fator.",
+  "pegadinha": "Desconfiar da palavra “somente” ou errar o sinal negativo de −2y ao dobrar a primeira equação.",
+  "conhecimento": "Um sistema 2×2 é possível e indeterminado se e somente se coeficientes e termos independentes mantiverem a mesma razão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-08-06-2",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Distinção entre sistema impossível e indeterminado",
+  "dificuldade": 5,
+  "raciocinio": "Comparar não só a razão entre os coeficientes de x e y, mas também a razão entre os termos independentes.",
+  "enunciado": "Para que o sistema linear formado por 2x + 3y = 7 e 4x + ky = 14 não possua nenhuma solução real, o valor da constante k deve ser igual a 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine duas estradas retas; para não se cruzarem nunca (sem solução), precisam ser paralelas e separadas, e não exatamente a mesma estrada desenhada em cima da outra.\nFórmula: para não haver solução, a₂ ÷ a₁ = b₂ ÷ b₁ ≠ c₂ ÷ c₁ (proporção igual em x e y, mas diferente no termo independente). Serve para distinguir retas paralelas de retas coincidentes.\nPasso 1: achar a razão entre os coeficientes de x. 4 ÷ 2 = 2.\nPasso 2: testar k = 6 nos coeficientes de y. 6 ÷ 3 = 2 (mesma razão).\nPasso 3: conferir a razão dos termos independentes. 14 ÷ 7 = 2 (também deu 2!).\nConclusão: com k = 6, as três razões ficam iguais a 2, logo a segunda equação é o dobro exato da primeira e o sistema tem infinitas soluções, e não nenhuma. O descuido comum é olhar só x e y e esquecer de conferir o termo independente.\nRegra rápida: coeficientes proporcionais com termo independente também proporcional geram infinitas soluções, nunca sistema impossível.",
+  "pegadinha": "Zerar o determinante principal (2k − 12 = 0 → k = 6) e concluir que o sistema é impossível sem conferir que 14 ÷ 7 também vale 2.",
+  "conhecimento": "Quando o determinante dos coeficientes se anula, o termo independente define se o sistema é impossível ou indeterminado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-prf14-q21-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equações e sistemas",
+  "subassunto": "Sistema de numeração decimal e equação do 1º grau",
+  "dificuldade": 5,
+  "raciocinio": "Decompor os números em dezenas e unidades (10A + 4 e 40 + A), achar A e calcular o triplo de AAA.",
+  "enunciado": "Um número natural de dois algarismos tem o algarismo A nas dezenas e 4 nas unidades. Se a diferença entre o dobro desse número e o número formado ao inverter seus algarismos é igual ao número original mais 27, o triplo do número de três algarismos AAA é superior a 2.300.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num pagamento com notas de R$ 10 e moedas de R$ 1; o número formado pelos algarismos A e 4 não vale A × 4, e sim A dezenas (10 × A) mais 4 unidades.\nFórmula: número A4 = 10 × A + 4 e número invertido 4A = 40 + A, sendo A um algarismo de 1 a 9. Serve para traduzir a posição dos dígitos em equação do 1º grau.\nPasso 1: escrever a condição do enunciado. 2 × (10 × A + 4) − (40 + A) = (10 × A + 4) + 27.\nPasso 2: abrir os parênteses e juntar termos. 20 × A + 8 − 40 − A = 10 × A + 31 → 19 × A − 32 = 10 × A + 31.\nPasso 3: isolar A. 19 × A − 10 × A = 31 + 32 → 9 × A = 63 → A = 63 ÷ 9 = 7.\nPasso 4: montar AAA e multiplicar por 3. AAA = 777; 3 × 777 = 2.331.\nConclusão: como 2.331 é maior que 2.300, a afirmação se confirma (original = 74, invertido = 47, e 2 × 74 − 47 = 101 = 74 + 27).\nRegra rápida: em problemas de algarismos invertidos, sempre escreva o dígito da dezena multiplicado por 10.",
+  "pegadinha": "Tratar A4 como produto 4A ou errar o sinal ao abrir os parênteses da subtração −(40 + A).",
+  "conhecimento": "Valor posicional no sistema decimal: um número de dígitos xy vale 10x + y.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q34-1",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equações e sistemas",
+  "subassunto": "Encontro de móveis com partidas em horários diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o tempo de viagem da primeira viatura, descontar os 15 minutos de atraso da segunda e dividir a distância pelo tempo restante.",
+  "enunciado": "Dois postos rodoviários, A e B, distam 250 km entre si. Uma viatura sai de A rumo a B a 90 km/h constantes e, 15 minutos depois, outra sai de B rumo a A em velocidade constante. Se o encontro ocorre a 130 km de B, a velocidade da segunda viatura é inferior a 110 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: dois corredores saem de pontas opostas da pista; quem larga 15 minutos depois corre menos tempo até o encontro, precisando de velocidade maior.\nFórmula: v = d ÷ t, em que v é velocidade (km/h), d é distância (km) e t é tempo (h). Serve para achar o tempo de A e depois a velocidade de B.\nPasso 1: calcular quanto A percorreu. 250 − 130 = 120 km.\nPasso 2: achar o tempo de A em minutos. t = 120 ÷ 90 = 4/3 h → (4 × 60) ÷ 3 = 80 min.\nPasso 3: descontar os 15 min de atraso de B e converter em horas. 80 − 15 = 65 min → 65 ÷ 60 = 13/12 h.\nPasso 4: calcular a velocidade de B. v = 130 ÷ (13/12) = (130 × 12) ÷ 13 = 120 km/h.\nConclusão: a velocidade real é 120 km/h, acima de 110 km/h. Quem ignora os 15 min acha 97,5 km/h e quem soma os 15 min acha 82,1 km/h.\nRegra rápida: quem parte depois fica menos tempo na estrada; subtraia esse atraso do tempo do primeiro.",
+  "pegadinha": "Ignorar a defasagem de 15 minutos (97,5 km/h) ou somá-la ao tempo da segunda viatura (82,1 km/h) em vez de subtrair.",
+  "conhecimento": "Em encontros com saídas defasadas, o tempo de viagem do móvel que sai depois é menor na exata diferença das partidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q34-2",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equações e sistemas",
+  "subassunto": "Posição de encontro com partidas em horários diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o trecho percorrido sozinha pela primeira viatura antes de usar a velocidade relativa para achar o local do encontro.",
+  "enunciado": "Dois postos rodoviários, A e B, distam 310 km entre si. Uma viatura parte de A rumo a B a 80 km/h e, 30 minutos depois, outra parte de B rumo a A a 100 km/h, ambas em velocidade constante. Nessa situação, o encontro ocorre mais próximo do posto B do que do posto A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas pessoas pintam um muro pelas pontas opostas; a mais lenta começa meia hora antes, adianta um trecho sozinha e só depois as duas avançam juntas.\nFórmula: d = v × t (km, km/h e h) e t = distância restante ÷ (v₁ + v₂). Serve porque em sentidos opostos as velocidades se somam.\nPasso 1: passar 30 min para horas e achar o avanço de A. 30 ÷ 60 = 0,5 h → 80 × 0,5 = 40 km.\nPasso 2: achar quanto falta quando B sai. 310 − 40 = 270 km.\nPasso 3: dividir pela soma das velocidades. t = 270 ÷ (80 + 100) = 270 ÷ 180 = 1,5 h.\nPasso 4: achar as distâncias finais. B percorre 100 × 1,5 = 150 km; A percorre 40 + 80 × 1,5 = 40 + 120 = 160 km.\nConclusão: o encontro fica a 150 km de B e a 160 km de A, portanto mais próximo de B, confirmando o item. Sem os 30 min de dianteira, ficaria mais perto de A.\nRegra rápida: com partidas em horários diferentes, desconte primeiro o trecho andado sozinho e depois some as velocidades.",
+  "pegadinha": "Assumir no olhômetro que a viatura mais rápida (100 km/h) sempre percorre maior distância, ignorando os 30 minutos de dianteira da outra.",
+  "conhecimento": "A distância percorrida por cada móvel até o encontro depende tanto da velocidade quanto do tempo efetivo de deslocamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-01-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Plano cartesiano",
+  "subassunto": "Sinais das coordenadas e módulo",
+  "dificuldade": 5,
+  "raciocinio": "Definir os sinais de a e b no 4º quadrante e aplicar |a| < |b| na soma e no produto com sinal invertido.",
+  "enunciado": "Considere um ponto P(a, b) pertencente ao 4º quadrante do plano cartesiano, com |a| < |b|. Nessas condições, o ponto Q(a + b, −a · b) pertence necessariamente ao 2º quadrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um mapa dividido em 4 setores (quadrantes) e um saldo em que o ganho positivo a é menor que a dívida negativa b, deixando a soma sempre no vermelho.\nFórmula: no 4º quadrante, a > 0 e b < 0; no 2º quadrante, x < 0 e y > 0. O módulo |x| mede o tamanho do número sem sinal.\nPasso 1: testar um exemplo válido, como a = 2 e b = −5, pois 2 > 0, −5 < 0 e |2| < |−5|.\nPasso 2: calcular a primeira coordenada de Q: a + b = 2 + (−5) = −3. Como o negativo b tem tamanho maior, a + b é sempre negativo.\nPasso 3: calcular a segunda coordenada: −(a × b) = −(2 × (−5)) = −(−10) = +10. Produto de sinais diferentes dá negativo, e o sinal de menos na frente inverte para positivo.\nConclusão: Q tem x negativo e y positivo, logo fica sempre no 2º quadrante, exatamente como o item afirma.\nRegra rápida: o sinal de menos antes de uma letra ou produto apenas troca o sinal do resultado; não garante número negativo.",
+  "pegadinha": "Ver −a · b com sinal de menos na frente e supor que a segunda coordenada seja negativa, esquecendo que b já é negativo.",
+  "conhecimento": "No 4º quadrante, a > 0 e b < 0; o sinal de menos inverte o sinal da expressão inteira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-01-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Plano cartesiano",
+  "subassunto": "Pontos sobre os eixos e origem",
+  "dificuldade": 5,
+  "raciocinio": "Zerar a segunda coordenada para pertencer ao eixo das abscissas e descartar o valor de k que leva o ponto à origem.",
+  "enunciado": "Se o ponto M(2k − 6, k² − 9) pertence ao eixo das abscissas e não coincide com a origem do plano cartesiano, então o valor de k é igual a 3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa avenida principal horizontal (eixo das abscissas) com um marco zero no centro (a origem); ficar na avenida exige altura zero, mas sair do marco zero exige posição diferente de zero.\nFórmula: um ponto (x, y) está no eixo das abscissas (eixo x) quando y = 0; não coincidir com a origem (0, 0) exige x ≠ 0.\nPasso 1: igualar a segunda coordenada a zero: k² − 9 = 0, logo k² = 9, o que dá k = 3 ou k = −3.\nPasso 2: testar k = 3 na primeira coordenada: x = 2 × 3 − 6 = 0, formando M(0, 0), que é a origem e precisa ser descartado.\nPasso 3: testar k = −3 na primeira coordenada: x = 2 × (−3) − 6 = −12, formando M(−12, 0), válido.\nConclusão: o único valor aceito é k = −3, não 3. O erro de marcar 3 surge ao esquecer a raiz negativa ou ao zerar x em vez de y.\nRegra rápida: no eixo das abscissas, y = 0; sempre teste todas as raízes para evitar cair na origem (0, 0).",
+  "pegadinha": "Confundir eixo das abscissas com eixo das ordenadas ou achar k = 3 sem verificar que esse valor zera também a primeira coordenada.",
+  "conhecimento": "Pontos sobre o eixo x têm ordenada nula (y = 0), e equações do tipo k² = 9 possuem duas raízes reais opostas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-02-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Definição de função",
+  "subassunto": "Relação constante e relação inversa",
+  "dificuldade": 5,
+  "raciocinio": "Checar se todo elemento de A tem imagem única em B e se a relação inversa R⁻¹ mantém essa propriedade de B para A.",
+  "enunciado": "Dados A = {1, 2, 3} e B = {4, 5, 6}, a relação R = {(1, 5), (2, 5), (3, 5)} define uma função de A em B com imagem unitária, mas sua relação inversa R⁻¹ não define função de B em A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine três clientes (conjunto A) escolhendo pratos num cardápio com três opções (conjunto B). Todos podem pedir o mesmo prato 5, e os pratos 4 e 6 podem sobrar, sem problema algum.\nRegra: uma relação de A em B é função quando cada elemento de A se liga a exatamente um elemento de B. Repetir o destino ou deixar elementos sobrando em B é permitido. Na relação inversa R⁻¹, invertem-se os pares (x, y) para (y, x).\nConclusão: em R, os elementos 1, 2 e 3 têm uma única imagem (o 5), logo R é função de A em B com imagem {5}. Já R⁻¹ = {(5, 1), (5, 2), (5, 3)} falha de B em A porque 4 e 6 ficam sem destino e o 5 aponta para três elementos. A afirmação está inteiramente de acordo com a definição.\nRegra rápida: em uma função, nunca pode sobrar elemento nem sair duas setas do domínio; no contradomínio, pode sobrar e podem chegar várias setas.",
+  "pegadinha": "Achar que o termo “unitária” ou a repetição da imagem 5 impedem que R seja função, desconfiando de uma frase verdadeira.",
+  "conhecimento": "A definição de função exige correspondência única para todo elemento do domínio, sem impedir imagens repetidas ou sobras no contradomínio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-02-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Definição de função",
+  "subassunto": "Verificação de pares no produto cartesiano",
+  "dificuldade": 5,
+  "raciocinio": "Calcular y = x² + 1 para todos os elementos de A e verificar se todos os resultados pertencem a B.",
+  "enunciado": "Considere os conjuntos A = {−1, 0, 1, 2} e B = {0, 1, 2, 3, 4} e a relação R = {(x, y) ∈ A × B | y = x² + 1}. Nessas condições, R define uma função de A em B.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense na entrega de chaves de armários (conjunto B) para quatro funcionários (conjunto A). Se a regra manda entregar a chave 5 para o último funcionário, mas o quadro só vai até a chave 4, ele fica sem armário.\nFórmula: para R em A × B ser função de A em B, todo x de A deve gerar exatamente um y que pertença a B, seguindo y = x² + 1.\nPasso 1: testar x = −1: y = (−1)² + 1 = 1 + 1 = 2 (está em B).\nPasso 2: testar x = 0: y = 0² + 1 = 1 (está em B), e testar x = 1: y = 1² + 1 = 2 (está em B).\nPasso 3: testar x = 2: y = 2² + 1 = 4 + 1 = 5 (não está em B, pois B vai só até 4).\nConclusão: como o elemento 2 de A fica sem par em A × B, R não define função de A em B. O erro vem de testar só os primeiros valores ou de calcular 2² = 4 e esquecer de somar 1.\nRegra rápida: para conferir se uma lei gera função de A em B, teste até o último elemento de A e veja se a imagem cabe em B.",
+  "pegadinha": "Testar apenas os primeiros valores ou esquecer de somar 1 em 2² + 1, acreditando que o resultado 4 está dentro de B.",
+  "conhecimento": "Para uma relação em A × B definir função de A em B, nenhum elemento de A pode ficar sem imagem pertencente a B.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-03-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Domínio",
+  "subassunto": "Raiz no numerador e denominador quadrático",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar 6 − 2x ≥ 0 e x² − 4 ≠ 0, contando apenas os inteiros estritamente maiores que zero.",
+  "enunciado": "O domínio máximo nos números reais da função f(x) = √(6 − 2x) ÷ (x² − 4) contém exatamente três números inteiros positivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma máquina de suco que trava com quantidade negativa de fruta dentro da raiz e quebra se tentar dividir a jarra para zero copos.\nFórmula: em função real, o conteúdo de raiz quadrada no numerador exige radicando ≥ 0, e o denominador exige valor ≠ 0. Inteiros positivos começam em 1 (o zero é neutro).\nPasso 1: resolver a condição da raiz: 6 − 2x ≥ 0, logo 6 ≥ 2x, ou seja, x ≤ 3.\nPasso 2: resolver a condição do denominador: x² − 4 ≠ 0, logo x² ≠ 4, o que exclui x = 2 e x = −2.\nPasso 3: listar os inteiros positivos até 3: são 1, 2 e 3. Retirando o 2, que zera o denominador, restam apenas 1 e 3 (dois números).\nConclusão: há apenas dois inteiros positivos no domínio, não três. O número 3 aparece para quem esquece de excluir o 2 ou inclui o 0 como positivo.\nRegra rápida: zero não é positivo; sempre corte do domínio qualquer valor que zere o denominador.",
+  "pegadinha": "Incluir o 0 entre os inteiros positivos ou esquecer de retirar o x = 2 que zera o denominador x² − 4.",
+  "conhecimento": "Inteiros positivos são {1, 2, 3, ...}; o domínio real exige radicando não negativo na raiz par e denominador não nulo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-03-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Domínio",
+  "subassunto": "Raiz no numerador versus raiz no denominador",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir radicando ≥ 0 no numerador de radicando > 0 no denominador e fazer a interseção dos intervalos.",
+  "enunciado": "Na função real g(x) = √(8 − x) ÷ √(x − 3), o conjunto de todos os valores reais de x que pertencem ao domínio é dado por 3 < x ≤ 8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dois filtros numa esteira: o de cima aceita peso zero sem problema, mas o de baixo fica na divisão e trava completamente se o resultado der zero.\nFórmula: raiz quadrada no numerador aceita radicando ≥ 0 (pois √0 = 0 existe); raiz quadrada no denominador exige radicando > 0 (pois não existe divisão por zero).\nPasso 1: aplicar a regra no numerador: 8 − x ≥ 0, logo 8 ≥ x, ou seja, x ≤ 8 (o 8 entra no domínio).\nPasso 2: aplicar a regra no denominador: x − 3 > 0, logo x > 3 (o 3 fica fora do domínio).\nPasso 3: juntar as duas condições ao mesmo tempo: x precisa ser maior que 3 e menor ou igual a 8, isto é, 3 < x ≤ 8.\nConclusão: o intervalo 3 < x ≤ 8 corresponde exatamente ao domínio real da função, confirmando a afirmação.\nRegra rápida: raiz quadrada em cima usa ≥ 0; raiz quadrada embaixo usa > 0, sem o sinal de igual.",
+  "pegadinha": "Achar estranho um lado ter < e o outro ter ≤ e presumir que ambos os extremos deveriam estar abertos ou ambos fechados.",
+  "conhecimento": "A raiz de zero é admitida no numerador, mas proibida no denominador por gerar divisão por zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-04-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Valor da função",
+  "subassunto": "Expressão interna e jogo de sinais",
+  "dificuldade": 5,
+  "raciocinio": "Igualar 3x − 2 a −5 para descobrir x e aplicar esse valor com cuidado nos sinais da expressão quadrática.",
+  "enunciado": "Considere uma função real f definida pela lei f(3x − 2) = 2x² − 5x + 1 para todo x real. Nessas condições, o valor de f(−5) é inferior a 5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma caixa fechada identificada pela etiqueta 3x − 2; para abrir a caixa de etiqueta −5, primeiro você descobre qual chave x gera essa etiqueta e só depois usa essa chave no cálculo.\nFórmula: em f(expressão) = fórmula, iguale a expressão interna ao número pedido para achar x e substitua esse x na fórmula.\nPasso 1: igualar a expressão interna a −5: 3x − 2 = −5, logo 3x = −5 + 2 = −3, então x = −3 ÷ 3 = −1.\nPasso 2: substituir x = −1 na lei: f(−5) = 2 × (−1)² − 5 × (−1) + 1.\nPasso 3: resolver potência e multiplicações com os sinais: (−1)² = +1 e −5 × (−1) = +5. Assim, f(−5) = 2 × 1 + 5 + 1 = 8.\nConclusão: como f(−5) = 8 e 8 não é inferior a 5, a afirmação falha. Resultados menores que 5 (como 4 ou −2) vêm de errar (−1)² = −1 ou −5 × (−1) = −5.\nRegra rápida: nunca troque x direto pelo número entre parênteses e use parênteses ao substituir valores negativos.",
+  "pegadinha": "Errar o jogo de sinais em (−1)² ou em −5 × (−1), obtendo 4 ou −2 e marcando o item como certo.",
+  "conhecimento": "Em f(3x − 2), encontra-se primeiro o x que iguala 3x − 2 ao argumento pedido, respeitando as regras de sinais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-04-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Valor da função",
+  "subassunto": "Determinação da entrada a partir da imagem",
+  "dificuldade": 5,
+  "raciocinio": "Igualar 5x + 4 a 24 para achar x e depois calcular a = 2x − 3, sem confundir a com x.",
+  "enunciado": "Considere a função real definida por f(2x − 3) = 5x + 4 para todo x real. O único número real a que satisfaz a igualdade f(a) = 24 é igual a 5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num bilhete de sorteio cujo código impresso é 2x − 3 e o prêmio pago é 5x + 4; sabendo que o prêmio foi 24, você descobre o número interno x e depois traduz para o código do bilhete.\nFórmula: quando f(expressão) = resultado, o número a que entra na função é o valor da expressão inteira (2x − 3), e não o valor isolado de x.\nPasso 1: igualar o resultado da função a 24: 5x + 4 = 24, logo 5x = 24 − 4 = 20, então x = 20 ÷ 5 = 4.\nPasso 2: calcular o valor de a dentro dos parênteses usando x = 4: a = 2 × 4 − 3 = 8 − 3 = 5.\nPasso 3: conferir: para x = 4, temos f(2 × 4 − 3) = f(5) = 5 × 4 + 4 = 24, solução única pois a equação é de 1º grau.\nConclusão: de fato, apenas a = 5 satisfaz f(a) = 24. Quem para no Passo 1 acha x = 4 e marca errado por engano.\nRegra rápida: em f(2x − 3), o valor de x é só uma ponte; o argumento real da função é sempre a expressão dentro dos parênteses.",
+  "pegadinha": "Parar a conta ao encontrar x = 4 e achar que a deveria valer 4, além de desconfiar da palavra “único”.",
+  "conhecimento": "Se f(2x − 3) = 5x + 4 e f(a) = 24, determina-se x pela imagem e depois obtém-se a substituindo x em 2x − 3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-05-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Função composta",
+  "subassunto": "Ordem da composição e diferença de valores",
+  "dificuldade": 5,
+  "raciocinio": "Calcular primeiro a função interna em cada termo e cuidar do sinal ao subtrair um número negativo.",
+  "enunciado": "Dadas as funções reais f(x) = 3x − 4 e g(x) = x² − 2x, o valor numérico da expressão g(f(1)) − f(g(1)) é igual a −4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: colocar meias e depois tênis dá um resultado totalmente diferente de tentar colocar tênis e depois meias; na função composta, a ordem em que você aplica as regras muda tudo.\nFórmula: em g(f(1)), calcule f(1) primeiro e jogue o resultado dentro de g; em f(g(1)), calcule g(1) primeiro e jogue o resultado dentro de f.\nPasso 1: achar g(f(1)): f(1) = 3 × 1 − 4 = −1. Agora, g(−1) = (−1)² − 2 × (−1) = 1 + 2 = 3.\nPasso 2: achar f(g(1)): g(1) = 1² − 2 × 1 = −1. Agora, f(−1) = 3 × (−1) − 4 = −3 − 4 = −7.\nPasso 3: subtrair o segundo resultado do primeiro: 3 − (−7) = 3 + 7 = 10.\nConclusão: o resultado correto é 10, não −4. O valor −4 surge exatamente de quem esquece o sinal de menos antes do −7 e faz 3 − 7 = −4.\nRegra rápida: na composta, resolva de dentro para fora e coloque parênteses ao subtrair um resultado negativo.",
+  "pegadinha": "Esquecer que subtrair −7 equivale a somar 7, fazendo 3 − 7 = −4.",
+  "conhecimento": "A composição é resolvida da função interna para a externa, e a − (−b) = a + b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-05-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Função composta",
+  "subassunto": "Comutatividade entre funções afins",
+  "dificuldade": 5,
+  "raciocinio": "Montar as expressões algébricas de f(g(x)) e g(f(x)) e igualar os termos independentes para achar k.",
+  "enunciado": "Considere as funções reais f(x) = 2x + 3 e g(x) = 4x + k, com k real. A igualdade f(g(x)) = g(f(x)) verifica-se para todo x real somente quando k = 9.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em aplicar duas regras seguidas numa fatura, como dobrar o valor e somar uma taxa; quase sempre a ordem muda o total, mas existe um valor exato da taxa que empata os dois caminhos.\nFórmula: para obter f(g(x)), troque o x de f pela fórmula inteira de g(x); para obter g(f(x)), troque o x de g pela fórmula inteira de f(x).\nPasso 1: montar f(g(x)) = 2 × (4x + k) + 3 = 8x + 2k + 3.\nPasso 2: montar g(f(x)) = 4 × (2x + 3) + k = 8x + 12 + k.\nPasso 3: igualar as duas expressões: 8x + 2k + 3 = 8x + 12 + k. Cortando 8x nos dois lados, fica 2k − k = 12 − 3, logo k = 9.\nConclusão: como a equação gera solução única k = 9, a igualdade vale para todo x real somente nesse valor, exatamente como afirma o item.\nRegra rápida: para duas funções compostas serem iguais para todo x, monte as duas fórmulas e iguale os termos correspondentes.",
+  "pegadinha": "Desconfiar da palavra “somente” e supor que funções compostas nunca comutam ou que haveria mais de um valor para k.",
+  "conhecimento": "Duas expressões afins ax + b e cx + d são idênticas para todo x real quando a = c e b = d.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-06-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Função inversa",
+  "subassunto": "Cálculo pontual da inversa em função racional",
+  "dificuldade": 5,
+  "raciocinio": "Usar a equivalência f⁻¹(4) = x ⇔ f(x) = 4 sem precisar isolar a lei geral da inversa.",
+  "enunciado": "Seja a função bijetora f: ℝ − {2} → ℝ − {3}, definida por f(x) = (3x + 1) ÷ (x − 2). Nessas condições, o valor de f⁻¹(4) é igual a 9.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa receita de bolo lida de trás para frente: em vez de pôr a medida de farinha para ver quantas fatias rendem, você já sabe que rendeu 4 fatias e volta atrás para achar a medida usada.\nFórmula: f⁻¹(b) = x significa exatamente f(x) = b. Assim, você não precisa descobrir a fórmula da inversa; resolve direto igualando f(x) a 4.\nPasso 1: montar a equação f(x) = 4, ou seja, (3x + 1) ÷ (x − 2) = 4.\nPasso 2: multiplicar os dois lados por (x − 2): 3x + 1 = 4 × (x − 2), que dá 3x + 1 = 4x − 8.\nPasso 3: isolar x passando 3x para a direita e −8 para a esquerda: 1 + 8 = 4x − 3x, logo x = 9.\nConclusão: como f(9) = (3 × 9 + 1) ÷ (9 − 2) = 28 ÷ 7 = 4, confirma-se que f⁻¹(4) = 9.\nRegra rápida: para calcular f⁻¹(número), iguale a fórmula original ao número e encontre x.",
+  "pegadinha": "Tentar calcular f(4) = 6,5 ou 1 ÷ f(4), ou ainda esquecer de multiplicar −2 por 4 na distributiva.",
+  "conhecimento": "Em funções bijetoras, determinar f⁻¹(b) equivale a resolver a equação f(x) = b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-06-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Função inversa",
+  "subassunto": "Diferença entre função inversa e inverso multiplicativo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular f(1) e f⁻¹(1) separadamente e multiplicar os resultados, sem confundir f⁻¹ com 1 ÷ f.",
+  "enunciado": "Sendo f: ℝ → ℝ a função bijetora definida por f(x) = (3x + 5) ÷ 2, o produto f(1) · f⁻¹(1) é igual a 1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ir de uma cidade a outra e fazer o caminho de volta desfaz a viagem, mas multiplicar o quilômetro de ida pelo de volta não dá 1; função inversa desfaz a regra, não vira fração 1 sobre f.\nFórmula: f(1) troca x por 1 na lei; já f⁻¹(1) é o x que faz f(x) = 1. O expoente −1 em f⁻¹ indica função inversa, não divisão.\nPasso 1: calcular f(1) = (3 × 1 + 5) ÷ 2 = 8 ÷ 2 = 4.\nPasso 2: calcular f⁻¹(1) igualando a função a 1: (3x + 5) ÷ 2 = 1, logo 3x + 5 = 2, então 3x = 2 − 5 = −3 e x = −1.\nPasso 3: multiplicar os dois resultados: f(1) × f⁻¹(1) = 4 × (−1) = −4.\nConclusão: o produto vale −4, e não 1. O número 1 engana quem lê f⁻¹ como 1 ÷ f ou confunde a multiplicação f(1) × f⁻¹(1) com a composição f(f⁻¹(1)) = 1.\nRegra rápida: f⁻¹ não é 1 ÷ f; só a composição f(f⁻¹(x)) devolve x, nunca o produto.",
+  "pegadinha": "Interpretar f⁻¹(1) como 1 ÷ f(1) e concluir sem conta que o produto de um número pelo seu inverso sempre resulta em 1.",
+  "conhecimento": "A notação f⁻¹ designa a função inversa, distinta do inverso multiplicativo 1 ÷ f(x) e da composição f(f⁻¹(x)).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-07-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Classificação de funções",
+  "subassunto": "Restrição de domínio e contradomínio na bijetividade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a restrição do domínio a x ≤ 0 impede imagens repetidas e se a imagem coincide com [2, +∞).",
+  "enunciado": "A função f: (−∞, 0] → [2, +∞), definida por f(x) = x² + 2, é bijetora, admitindo função inversa em todo o seu contradomínio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num estacionamento onde só entram carros numerados de zero para baixo e cada vaga a partir do número 2 recebe exatamente um carro, sem sobrar vaga nem haver disputa de lugar.\nRegra: uma função é injetora quando entradas diferentes nunca geram a mesma saída, sobrejetora quando a imagem iguala o contradomínio, e bijetora (e inversível) quando cumpre as duas condições juntas.\nConclusão: como o domínio só aceita x ≤ 0, não existem dois números opostos (como 2 e −2) disputando o mesmo resultado, então f é injetora. Além disso, conforme x varia de 0 até −∞, x² + 2 percorre todos os números de 2 até +∞, preenchendo todo o contradomínio [2, +∞), logo é sobrejetora. Sendo bijetora, admite função inversa em todo o contradomínio.\nRegra rápida: uma função quadrática pode virar bijetora e ter inversa se o domínio ficar só de um lado do vértice e o contradomínio igualar a imagem.",
+  "pegadinha": "Associar automaticamente x² a função não injetora sem observar que os valores positivos foram removidos do domínio.",
+  "conhecimento": "A classificação de uma função depende da lei, do domínio e do contradomínio; toda função bijetora admite inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-09-07-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Classificação de funções",
+  "subassunto": "Papel do conjunto numérico na sobrejetividade",
+  "dificuldade": 5,
+  "raciocinio": "Observar que o contradomínio é ℤ, enquanto 2x + 1 com x inteiro só gera números ímpares.",
+  "enunciado": "A função f: ℤ → ℤ, definida pela lei f(x) = 2x + 1, é classificada como bijetora, tendo seu conjunto imagem igual ao contradomínio ℤ.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um elevador de prédio com todos os andares inteiros que só consegue parar nos andares ímpares; cada botão leva a um andar diferente, mas todos os andares pares ficam sem acesso.\nRegra: para ser bijetora, a função precisa ser injetora (sem repetir saídas) e sobrejetora (todo elemento do contradomínio precisa ser atingido por algum x do domínio).\nConclusão: em f: ℤ → ℤ com f(x) = 2x + 1, o dobro de qualquer inteiro é par e, somando 1, o resultado é sempre ímpar. Logo, nenhum número par de ℤ (como 0 ou 2) entra na imagem, pois 2x + 1 = 2 exigiria x = 0,5, que não é inteiro. Ela é injetora, mas não é sobrejetora nem bijetora. O erro vem de aplicar a regra dos reais (ℝ → ℝ) no conjunto dos inteiros.\nRegra rápida: sempre olhe o domínio e o contradomínio antes de classificar; 2x + 1 é bijetora em ℝ, mas falha como sobrejetora em ℤ.",
+  "pegadinha": "Generalizar a bijetividade da função afim f(x) = 2x + 1 de ℝ em ℝ para o conjunto dos inteiros ℤ.",
+  "conhecimento": "Uma função só é sobrejetora quando sua imagem coincide com o contradomínio informado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q18-1",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Plano cartesiano",
+  "subassunto": "Coordenadas de vértice em quadrado inclinado",
+  "dificuldade": 5,
+  "raciocinio": "Obter o deslocamento de A para B, girar 90 graus para manter os novos vértices no 1º quadrante e somar ao ponto B.",
+  "enunciado": "Os pontos A(3, 0) e B(0, 4) são vértices consecutivos de um quadrado ABCD cujos demais vértices pertencem ao 1º quadrante. Nessas condições, o vértice C, oposto a A, é o ponto (4, 7).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine caminhar num quarteirão inclinado; se um lado anda 3 passos para a esquerda e 4 para cima, virar 90 graus mantendo o mesmo tamanho significa trocar os números e andar 4 para a direita e 3 para cima.\nFórmula: o deslocamento de A(x₁, y₁) até B(x₂, y₂) é (x₂ − x₁, y₂ − y₁). Para girar 90 graus mantendo o mesmo comprimento, troque os dois valores de posição e inverta o sinal de um deles.\nPasso 1: calcular o deslocamento de A(3, 0) até B(0, 4): em x, 0 − 3 = −3; em y, 4 − 0 = +4, formando (−3, +4).\nPasso 2: girar 90 graus para ficar no 1º quadrante (coordenadas positivas): trocar (−3, +4) para (+4, +3), pois (−4, −3) geraria números negativos.\nPasso 3: partir de B(0, 4) para chegar ao vértice C: C = (0 + 4, 4 + 3) = (4, 7). O vértice D fica em A + (4, 3) = (7, 3).\nConclusão: C é oposto a A na sequência ABCD e possui exatamente coordenadas (4, 7), confirmando o item.\nRegra rápida: para achar o lado perpendicular do quadrado, troque os passos horizontais pelos verticais, ajuste o sinal para o quadrante pedido e some ao vértice.",
+  "pegadinha": "Trocar o deslocamento de forma errada (usando +3 e +4) ou confundir o vértice C(4, 7) com o vértice D(7, 3).",
+  "conhecimento": "Dois vetores (a, b) e (b, −a) ou (−b, a) são perpendiculares e têm o mesmo comprimento no plano cartesiano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q18-2",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Plano cartesiano",
+  "subassunto": "Área do quadrado a partir de vértices opostos",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que a distância entre vértices opostos é a diagonal d do quadrado, aplicando área = d² ÷ 2.",
+  "enunciado": "No plano cartesiano, os pontos P(1, 2) e Q(7, 4) representam dois vértices opostos de um quadrado cujos lados não são paralelos aos eixos. Nessas condições, a área desse quadrado equivale a 40 unidades de área.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em medir uma folha quadrada de ponta a ponta pela diagonal em vez de medir a borda; quem eleva essa diagonal ao quadrado obtém o dobro da área real da folha.\nFórmula: a distância ao quadrado entre (x₁, y₁) e (x₂, y₂) é d² = (x₂ − x₁)² + (y₂ − y₁)². Como vértices opostos formam a diagonal d do quadrado, vale d² = 2 × L², logo Área = L² = d² ÷ 2.\nPasso 1: achar a variação das coordenadas de P(1, 2) até Q(7, 4): diferença em x = 7 − 1 = 6 e diferença em y = 4 − 2 = 2.\nPasso 2: calcular a diagonal ao quadrado: d² = 6² + 2² = 36 + 4 = 40.\nPasso 3: dividir por 2 para obter a área do quadrado: Área = 40 ÷ 2 = 20 unidades de área.\nConclusão: a área correta é 20, e não 40. O número 40 é o descuido de tratar vértices opostos como se fossem vértices consecutivos (lado em vez de diagonal).\nRegra rápida: vértices consecutivos dão o lado (Área = L²); vértices opostos dão a diagonal (Área = d² ÷ 2).",
+  "pegadinha": "Calcular a distância ao quadrado entre P e Q e usá-la diretamente como área, ignorando que vértices opostos determinam a diagonal.",
+  "conhecimento": "A área de um quadrado em função da diagonal d é dada por d² ÷ 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-01-1",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Lei da função a partir de dois pontos e raiz",
+  "dificuldade": 5,
+  "raciocinio": "Encontrar a e b pelos dois pontos, verificar o sinal de a e resolver ax + b = 0 para comparar a raiz com 2.",
+  "enunciado": "Considere uma função do 1º grau cujo gráfico passa pelos pontos (−2, 13) e (4, −5). Essa função é decrescente e possui raiz inferior a 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num termômetro que esfria sempre no mesmo ritmo. Com duas leituras, descobrimos a queda por hora e o momento exato em que ele cruza o zero.\nFórmula: f(x) = ax + b, em que a é a variação por passo e b é o valor quando x = 0. A raiz é o valor de x que faz f(x) = 0.\nPasso 1: achar a entre (−2, 13) e (4, −5). a = (−5 − 13) ÷ (4 − (−2)) = −18 ÷ 6 = −3. Como a < 0, a função é decrescente.\nPasso 2: achar b usando (4, −5). −5 = (−3) × 4 + b dá −5 = −12 + b, logo b = 7 e f(x) = −3x + 7.\nPasso 3: achar a raiz igualando a zero. −3x + 7 = 0 dá 3x = 7, logo x = 7 ÷ 3 ≈ 2,33.\nConclusão: a função é decrescente, mas a raiz (≈ 2,33) é maior que 2, não inferior. O erro comum é trocar o sinal da raiz e achar −2,33.\nRegra rápida: ache a, depois b, e resolva ax + b = 0 conferindo o sinal no final.",
+  "pegadinha": "A primeira parte (ser decrescente) é verdadeira para baixar a guarda, enquanto a raiz 7/3 ≈ 2,33 supera 2; quem troca o sinal da raiz acha −2,33 e erra.",
+  "conhecimento": "A raiz de f(x) = ax + b é x = −b ÷ a, e o sinal negativo de a exige atenção dupla na divisão final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-01-2",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Intercepto vertical e sinal a partir de dois pontos",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a e b com atenção aos sinais negativos dos pontos, identificar o corte em (0, b) e resolver f(x) > 0.",
+  "enunciado": "Considere a função do 1º grau cujo gráfico passa pelos pontos (−3, −1) e (2, 9). Esse gráfico corta o eixo vertical no ponto (0, 5), e a função assume valores estritamente positivos para qualquer x superior a −2,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma rampa reta que começa no subsolo, cruza o nível do chão e segue subindo. O ponto onde ela cruza a linha de partida mostra a altura inicial, e depois do chão ela só fica acima.\nFórmula: f(x) = ax + b, em que a indica quanto y sobe a cada passo de x e b é onde a reta corta o eixo vertical (x = 0). Com a > 0, a função é positiva depois da raiz.\nPasso 1: achar a entre (−3, −1) e (2, 9). a = (9 − (−1)) ÷ (2 − (−3)) = 10 ÷ 5 = 2.\nPasso 2: achar b usando o ponto (2, 9). 9 = 2 × 2 + b dá 9 = 4 + b, logo b = 5. Assim, f(x) = 2x + 5 e a reta corta o eixo vertical em (0, 5).\nPasso 3: achar onde f(x) > 0. 2x + 5 > 0 dá 2x > −5, logo x > −2,5.\nConclusão: as duas afirmações batem exatamente com a conta: intercepto em (0, 5) e valores positivos para qualquer x acima de −2,5.\nRegra rápida: o corte no eixo vertical é sempre (0, b), e com a > 0 a função é positiva à direita da raiz.",
+  "pegadinha": "Usar “qualquer” e coordenadas negativas faz parecer armadilha, mas a reta é crescente (a = 2), corta o eixo y em (0, 5) e fica positiva para todo x > −2,5.",
+  "conhecimento": "O coeficiente linear b define o ponto (0, b) no eixo vertical, e a função crescente é positiva à direita da raiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-02-1",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Taxa fixa e valor por unidade com conversão",
+  "dificuldade": 5,
+  "raciocinio": "Converter o preço por 500 m para preço por km, subtrair a taxa fixa do total e dividir para achar a distância.",
+  "enunciado": "Um guincho rodoviário cobra taxa fixa de R$ 95,00 mais R$ 3,20 a cada 500 metros percorridos. Se uma remoção custou R$ 287,00, a distância percorrida nesse atendimento foi inferior a 32 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: funciona como um táxi com bandeirada. Você paga um valor fixo só por chamar o serviço e mais um tanto a cada trecho rodado; para saber a distância, é preciso tirar a parte fixa primeiro.\nFórmula: C = a × x + b, onde C é o custo total em reais, b é a taxa fixa, a é o preço por km e x é a distância em km. Ela modela custos com parcela fixa e parcela variável.\nPasso 1: converter o preço de 500 metros para 1 km. Como 1 km tem dois trechos de 500 m, a = 3,20 × 2 = R$ 6,40 por km.\nPasso 2: descontar a taxa fixa do valor total. 287 − 95 = R$ 192,00 pagos só pela distância.\nPasso 3: dividir o valor variável pelo preço por km. x = 192 ÷ 6,40 = 30 km.\nConclusão: a distância foi de 30 km, que é inferior a 32 km, confirmando o item. Esquecer a conversão de 500 m daria 60 km, e não tirar a taxa fixa daria 44,84 km.\nRegra rápida: antes de dividir pelo preço unitário, acerte a unidade e subtraia a taxa fixa.",
+  "pegadinha": "Esquecer de converter 500 m para 1 km (achando 60 km) ou dividir 287 sem tirar a taxa fixa (achando 44,84 km) leva a marcar errado um item verdadeiro.",
+  "conhecimento": "Na modelagem afim C = ax + b, as unidades de a e x devem coincidir e a parte fixa deve ser subtraída antes da divisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-02-2",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Taxa fixa e taxa unitária a partir de dois serviços",
+  "dificuldade": 5,
+  "raciocinio": "Achar o valor por hora pela diferença entre os dois serviços, descobrir a taxa fixa e só então calcular o custo para 6 horas.",
+  "enunciado": "Uma oficina cobra taxa fixa de vistoria mais valor constante por hora trabalhada. Se um reparo de 3 horas custou R$ 260,00 e um de 7 horas custou R$ 460,00, um reparo de 6 horas custará mais de R$ 450,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa entrega com frete fixo mais um valor por quilo. Se você dobra o peso do pedido, a conta não dobra, porque o frete fixo continua sendo cobrado só uma vez.\nFórmula: C = a × x + b, onde C é o preço em reais, x é o tempo em horas, a é o valor por hora e b é a taxa fixa. Serve porque a cobrança cresce num ritmo constante.\nPasso 1: achar o valor da hora pela diferença entre os dois serviços. a = (460 − 260) ÷ (7 − 3) = 200 ÷ 4 = R$ 50,00 por hora.\nPasso 2: achar a taxa fixa usando o serviço de 3 horas. 260 = 50 × 3 + b dá 260 = 150 + b, logo b = R$ 110,00.\nPasso 3: calcular o reparo de 6 horas. C = 50 × 6 + 110 = 300 + 110 = R$ 410,00.\nConclusão: o serviço custará R$ 410,00, que é menor que R$ 450,00. O erro comum é fazer regra de três dobrando o preço de 3 horas (2 × 260 = R$ 520,00), ignorando a taxa fixa.\nRegra rápida: quando existe taxa fixa, nunca use regra de três; ache primeiro o valor por unidade e depois a parte fixa.",
+  "pegadinha": "Dobrar o valor de 3 horas por regra de três leva a R$ 520,00 (acima de R$ 450,00), ignorando que a taxa fixa de R$ 110,00 não dobra.",
+  "conhecimento": "Em custos com taxa fixa (b ≠ 0), a diferença entre dois serviços fornece a taxa unitária a, e não há proporcionalidade direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-03-1",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Crescimento e decrescimento",
+  "subassunto": "Coeficiente com parâmetro e cálculo da raiz",
+  "dificuldade": 5,
+  "raciocinio": "Resolver 5 − 2k < 0 invertendo o sinal, tomar o menor inteiro k = 3 e calcular a raiz da função resultante.",
+  "enunciado": "A função real f(x) = (5 − 2k)x + 8 é decrescente somente para k > 5/2, e, para o menor valor inteiro de k que atende a essa condição, a raiz dessa função é −8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma escada cuja inclinação depende de um ajuste k. Para a escada descer, a inclinação precisa ficar negativa; e, ao dividir uma desigualdade por número negativo, a balança vira de lado.\nFórmula: f(x) = ax + b é decrescente quando a < 0, e sua raiz vem de ax + b = 0. Aqui a = 5 − 2k e b = 8, sem unidades.\nPasso 1: impor a < 0 para a função ser decrescente. 5 − 2k < 0 dá −2k < −5. Dividindo por −2, o sinal inverte: k > 5/2 (ou k > 2,5).\nPasso 2: escolher o menor número inteiro acima de 2,5, que é k = 3.\nPasso 3: substituir k = 3 na função. f(x) = (5 − 2 × 3)x + 8 = −1x + 8 = −x + 8.\nPasso 4: achar a raiz fazendo f(x) = 0. −x + 8 = 0 dá x = 8.\nConclusão: a condição k > 5/2 está correta, mas a raiz para k = 3 é 8, e não −8. O valor −8 surge de quem esquece o sinal negativo na frente do x ao isolar a raiz.\nRegra rápida: dividir desigualdade por negativo inverte o sinal, e em −x + b = 0 a raiz é +b.",
+  "pegadinha": "A primeira parte acerta a inversão da desigualdade (k > 5/2), mas o final troca o sinal da raiz de −x + 8 = 0 para −8 em vez de 8.",
+  "conhecimento": "Função afim é decrescente se e somente se a < 0, e a raiz de −x + b = 0 é positiva quando b > 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-03-2",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Crescimento e decrescimento",
+  "subassunto": "Anulação do coeficiente angular com parâmetro",
+  "dificuldade": 5,
+  "raciocinio": "Igualar o coeficiente de x a zero para achar k e verificar se o termo independente b fica diferente de zero.",
+  "enunciado": "Na função real f(x) = (2k − 6)x + (k + 4), existe exatamente um valor real de k para o qual a função se torna constante e, para esse valor de k, ela não possui nenhuma raiz real.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num estacionamento de tarifa única de R$ 7,00. Não importa quantas horas o carro fique parado, o valor cobrado não muda e nunca chega a zero.\nFórmula: em f(x) = ax + b, a função fica constante quando a = 0, virando f(x) = b. Se b ≠ 0, não existe nenhum x que faça f(x) = 0.\nPasso 1: igualar o coeficiente de x a zero. 2k − 6 = 0 dá 2k = 6, logo k = 3. Como é equação do 1º grau, existe apenas esse valor real de k.\nPasso 2: substituir k = 3 no termo independente b = k + 4. b = 3 + 4 = 7, então f(x) = 7 para todo x real.\nPasso 3: procurar uma raiz fazendo f(x) = 0. Fica 7 = 0, o que é impossível.\nConclusão: há de fato um único k (k = 3) que torna a função constante e, como b = 7 não zera, ela não tem nenhuma raiz real.\nRegra rápida: função constante exige a = 0; se o b que sobrar for diferente de zero, não existe raiz.",
+  "pegadinha": "Expressões restritivas como “exatamente um” e “nenhuma” parecem exagero, mas são verdadeiras porque k = 3 zera a e deixa b = 7 ≠ 0.",
+  "conhecimento": "Quando a = 0 em f(x) = ax + b, a função torna-se constante e só não possui raiz se o coeficiente linear b for não nulo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-04-1",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Ponto de encontro de duas retas e valor pago",
+  "dificuldade": 5,
+  "raciocinio": "Igualar as duas funções para achar a distância de empate e substituir na lei completa, incluindo a taxa fixa.",
+  "enunciado": "Duas empresas cobram pelo transporte: a primeira, R$ 120,00 fixos mais R$ 1,80 por km; a segunda, R$ 75,00 fixos mais R$ 2,70 por km. As cobranças se igualam aos 50 km, quando o valor pago é de R$ 135,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dois carros largando de marcos diferentes em velocidades diferentes. Para achar onde se encontram, igualamos as posições; depois, conferimos qual valor total foi atingido naquele ponto.\nFórmula: C1(x) = 120 + 1,80x e C2(x) = 75 + 2,70x, onde C é o valor pago em reais e x é a distância em km. O empate ocorre quando C1(x) = C2(x).\nPasso 1: igualar as duas cobranças. 120 + 1,80x = 75 + 2,70x dá 120 − 75 = 2,70x − 1,80x, logo 45 = 0,90x.\nPasso 2: achar a quilometragem de empate. x = 45 ÷ 0,90 = 50 km.\nPasso 3: substituir x = 50 em uma das funções para achar o valor pago. C2(50) = 75 + 2,70 × 50 = 75 + 135 = R$ 210,00.\nConclusão: as empresas empatam mesmo aos 50 km, mas o valor pago é R$ 210,00, e não R$ 135,00. O número 135 vem de calcular 2,70 × 50 e esquecer de somar a taxa fixa de R$ 75,00.\nRegra rápida: no encontro de duas tarifas, ache x e substitua na fórmula inteira, com a taxa fixa incluída.",
+  "pegadinha": "O item acerta a distância de empate (50 km), mas informa apenas a parcela variável da segunda empresa (2,70 × 50 = R$ 135,00), omitindo a taxa fixa de R$ 75,00.",
+  "conhecimento": "A ordenada do ponto de interseção de duas retas exige substituir x na expressão completa ax + b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-04-2",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Comparação de duas retas após a interseção",
+  "dificuldade": 5,
+  "raciocinio": "Resolver a inequação CA(x) < CB(x) e verificar que, exatamente no ponto de empate, nenhum plano é mais econômico.",
+  "enunciado": "Um plano de dados A cobra R$ 64,00 fixos mais R$ 1,20 por gigabyte adicional, e o plano B cobra R$ 40,00 fixos mais R$ 2,00 por gigabyte adicional. O plano A passa a ser mais econômico do que o plano B somente acima de 30 gigabytes adicionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num clube com mensalidade mais alta e ingresso mais barato comparado a outro de mensalidade menor e ingresso mais caro. O plano de entrada cara só compensa depois de passar do ponto de empate.\nFórmula: CA(x) = 64 + 1,20x e CB(x) = 40 + 2,00x, com C em reais e x em gigabytes adicionais. O plano A é mais barato quando CA(x) < CB(x).\nPasso 1: montar a desigualdade CA(x) < CB(x). 64 + 1,20x < 40 + 2,00x.\nPasso 2: separar números de um lado e termos com x do outro. 64 − 40 < 2,00x − 1,20x dá 24 < 0,80x.\nPasso 3: dividir por 0,80. x > 24 ÷ 0,80, logo x > 30 gigabytes adicionais.\nPasso 4: conferir o ponto exato x = 30. CA(30) = 64 + 36 = R$ 100,00 e CB(30) = 40 + 60 = R$ 100,00; em 30 GB eles empatam.\nConclusão: o plano A só fica mais econômico estritamente acima de 30 gigabytes adicionais, confirmando o item.\nRegra rápida: o plano de taxa fixa maior e preço unitário menor só vence depois do ponto de igualdade.",
+  "pegadinha": "A palavra “somente” tenta induzir erro, mas em x = 30 os dois planos empatam em R$ 100,00, logo A só é mais barato para x > 30.",
+  "conhecimento": "Na comparação entre duas funções afins, a reta de menor inclinação fica abaixo da outra somente após o ponto de interseção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-05-1",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Estudo do sinal",
+  "subassunto": "Positividade com coeficiente negativo e simplificação",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a distributiva cuidando do sinal negativo, reduzir a ax + b e inverter a desigualdade ao dividir por a < 0.",
+  "enunciado": "Considere a função real f(x) = 3(4 − x) − 2(x − 1). Essa função assume valores estritamente positivos somente para x < 2,8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma caixa d'água cheia que esvazia em vazão constante. Enquanto não chega ao instante exato em que ela seca, o nível é positivo; nesse instante vira zero e, depois, falta água.\nFórmula: após simplificar para f(x) = ax + b, buscamos f(x) > 0. Como a ficará negativo, dividir por a inverte o sinal da desigualdade.\nPasso 1: abrir os parênteses cuidando do sinal negativo em −2(x − 1). f(x) = 12 − 3x − 2x + 2 = 14 − 5x.\nPasso 2: montar a condição de positividade. 14 − 5x > 0 dá −5x > −14.\nPasso 3: dividir os dois lados por −5 e inverter o sinal. x < (−14) ÷ (−5) dá x < 2,8.\nConclusão: em x = 2,8 a função vale zero (não é positiva), então ela é estritamente positiva somente para x < 2,8. O descuido comum é errar −2 × (−1) ou esquecer de virar a desigualdade.\nRegra rápida: com coeficiente angular negativo, a função do 1º grau é positiva apenas à esquerda da raiz.",
+  "pegadinha": "Errar o jogo de sinais em −2(x − 1) leva a x < 2, e esquecer de inverter a desigualdade leva a x > 2,8, fazendo o candidato descartar um item correto.",
+  "conhecimento": "Uma função afim com a < 0 é estritamente positiva se e somente se x for estritamente menor que a raiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-05-2",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Estudo do sinal",
+  "subassunto": "Contagem de inteiros positivos com coeficiente negativo",
+  "dificuldade": 5,
+  "raciocinio": "Montar f(x) = −2,5x + 15, resolver f(x) > 0 para achar x < 6 e contar os inteiros positivos sem incluir a raiz.",
+  "enunciado": "Uma função do 1º grau f tem coeficiente angular igual a −2,5 e intercepta o eixo das ordenadas no ponto (0, 15). Nessa função, existem exatamente 6 valores inteiros positivos de x para os quais f(x) é positiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num vale-refeição de R$ 15,00 em que você gasta R$ 2,50 por dia. O saldo só é positivo nos dias em que ainda sobra dinheiro; no dia exato em que zera, não existe saldo positivo.\nFórmula: f(x) = ax + b, onde a é o coeficiente angular e b é o valor no corte do eixo vertical (0, b). Positiva significa f(x) > 0.\nPasso 1: montar a lei com a = −2,5 e b = 15. f(x) = −2,5x + 15.\nPasso 2: resolver f(x) > 0. −2,5x + 15 > 0 dá −2,5x > −15. Dividindo por −2,5 e invertendo o sinal, temos x < 6.\nPasso 3: listar os inteiros positivos menores que 6. São 1, 2, 3, 4 e 5, totalizando 5 valores.\nConclusão: existem 5 valores inteiros positivos, e não 6. O erro de contar 6 ocorre quando se inclui a raiz x = 6 (onde f(6) = 0, valor nulo) ou o zero entre os positivos.\nRegra rápida: a raiz zera a função; para f(x) > 0, nunca inclua a própria raiz na contagem.",
+  "pegadinha": "A raiz é exatamente 6, o que induz a contar 6 inteiros positivos esquecendo que f(6) = 0 não é positivo e que 0 não é inteiro positivo.",
+  "conhecimento": "No estudo do sinal, a raiz anula a função (f(x) = 0), ficando fora do conjunto onde f(x) > 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-06-1",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Extrapolação por taxa de variação constante",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a razão de variação entre x = 4 e x = 10, achar f(0) e obter f(20) sem usar regra de três.",
+  "enunciado": "Considere uma função do 1º grau f tal que f(4) = 21 e f(10) = 45. Nessa função, o valor de f(0) é positivo e o valor de f(20) é superior a 88.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine subir uma escada começando de um patamar já acima do chão. Cada degrau soma a mesma altura, mas dobrar os degraus não dobra a altura total, porque o patamar inicial só entra uma vez.\nFórmula: f(x) = ax + b, onde a = (f(x2) − f(x1)) ÷ (x2 − x1) é o ganho por passo e b = f(0) é o ponto de partida. Serve para achar qualquer valor da reta sem usar regra de três.\nPasso 1: calcular o ganho por passo entre x = 4 e x = 10. a = (45 − 21) ÷ (10 − 4) = 24 ÷ 6 = 4.\nPasso 2: achar b = f(0) usando f(4) = 21. 21 = 4 × 4 + b dá 21 = 16 + b, logo f(0) = 5 (positivo).\nPasso 3: calcular f(20) com a lei f(x) = 4x + 5. f(20) = 4 × 20 + 5 = 80 + 5 = 85.\nConclusão: f(0) é positivo, mas f(20) vale 85, que não supera 88. Quem usa regra de três dobra f(10) = 45 para achar 90 e cai na armadilha.\nRegra rápida: função do 1º grau com b ≠ 0 não aceita regra de três; some o ganho a em cada passo.",
+  "pegadinha": "A primeira parte acerta que f(0) = 5 é positivo, mas quem dobra f(10) = 45 por regra de três acha 90 (acima de 88), quando o valor real é 85.",
+  "conhecimento": "Numa função afim, os valores crescem em progressão aritmética de razão a, e a regra de três falha sempre que b ≠ 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-10-06-2",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Taxa de variação constante e condição de proporcionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Expandir f(x + 5) − f(x) para verificar o cancelamento de x e b, e testar f(2x) = 2f(x) para isolar b = 0.",
+  "enunciado": "Em qualquer função do 1º grau f(x) = ax + b, com a ≠ 0, a diferença f(x + 5) − f(x) é sempre igual a 5a e independe de x e de b; todavia, a igualdade f(2x) = 2f(x) vale para todo x real somente quando b = 0.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa régua apoiada em cima de um degrau. A diferença de altura entre dois pontos separados por 5 degraus é sempre igual, mas a altura total só dobra com o dobro de degraus se não houver base inicial.\nFórmula: f(x) = ax + b, com a ≠ 0. A variação entre dois pontos depende só do passo em x e de a; já a proporcionalidade direta f(2x) = 2f(x) exige que a reta passe pela origem (b = 0).\nPasso 1: calcular f(x + 5) − f(x). Substituindo na lei: (a × (x + 5) + b) − (ax + b) = ax + 5a + b − ax − b = 5a. Tanto x quanto b se cancelam.\nPasso 2: comparar f(2x) com 2f(x). Temos f(2x) = 2ax + b e 2f(x) = 2(ax + b) = 2ax + 2b.\nPasso 3: igualar os dois lados. 2ax + b = 2ax + 2b dá b = 2b, o que só ocorre quando b = 0.\nConclusão: as duas partes da afirmação estão corretas: a diferença de 5 passos vale sempre 5a, e dobrar x só dobra f(x) quando b = 0.\nRegra rápida: variações na função afim independem de x e b, mas proporcionalidade só existe quando b = 0.",
+  "pegadinha": "O acúmulo de termos como “qualquer”, “sempre”, “independe” e “somente” dá cara de afirmação errada, mas ambas as propriedades algébricas são exatas.",
+  "conhecimento": "Na função afim, f(x + h) − f(x) = ah sempre, mas a propriedade linear f(2x) = 2f(x) só vigora quando b = 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-01-1",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Vértice da parábola",
+  "subassunto": "Modelagem e valor máximo",
+  "dificuldade": 5,
+  "raciocinio": "Modelar a receita R(x) = (20 + x)(1.000 − 25x), achar xᵥ = 10 para a tarifa ótima e multiplicar tarifa nova pelo fluxo novo.",
+  "enunciado": "Em um pedágio com tarifa de R$ 20,00 e fluxo diário de 1.000 veículos, cada aumento de R$ 1,00 reduz o fluxo em 25 veículos. Nessa situação, a arrecadação diária máxima ocorre com tarifa de R$ 30,00 e ultrapassa R$ 23.000,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na venda de ingressos de um show: subir demais o preço afasta o público, mas cobrar pouco rende pouco. Há um ponto ideal que gera o maior caixa.\nFórmula: R(x) = (20 + x) × (1.000 − 25x), onde x é o aumento em reais. Em ax² + bx + c, o pico fica em xᵥ = −b ÷ (2 × a), útil porque a receita forma uma parábola com topo.\nPasso 1: abrir o produto. R(x) = −25x² + 500x + 20.000.\nPasso 2: achar o aumento ótimo. xᵥ = −500 ÷ (2 × (−25)) = −500 ÷ (−50) = 10 reais.\nPasso 3: achar tarifa e fluxo novos. Tarifa: 20 + 10 = 30 reais. Fluxo: 1.000 − 25 × 10 = 750 veículos.\nPasso 4: multiplicar os dois. 30 × 750 = 22.500 reais.\nConclusão: A tarifa de R$ 30,00 confere, mas o máximo é R$ 22.500,00, abaixo de R$ 23.000,00. O erro de passar de R$ 23.000,00 surge ao multiplicar R$ 30,00 pelos 1.000 veículos iniciais sem descontar a perda de fluxo.\nRegra rápida: Ao achar o preço ótimo, aplique a queda na quantidade antes de calcular a receita máxima.",
+  "pegadinha": "Acertar a tarifa ótima de R$ 30,00 na primeira parte e esquecer de reduzir o fluxo para 750 veículos ao calcular o máximo.",
+  "conhecimento": "Na maximização de receita quadrática, xᵥ dá a variação ótima e o máximo é R(xᵥ) com preço e quantidade já atualizados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-01-2",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Vértice da parábola",
+  "subassunto": "Unicidade do máximo e yᵥ",
+  "dificuldade": 5,
+  "raciocinio": "Calcular xᵥ = −b ÷ (2a) = 12 e substituir em R(12) sem omitir o termo independente −400.",
+  "enunciado": "A receita R(x) = −5x² + 120x − 400, definida para todo x real, atinge seu valor máximo exclusivamente em x = 12, sendo esse máximo inferior a 350.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine jogar uma bola para o alto. Ela sobe até alcançar um único ponto mais alto no ar e depois só desce; nenhum outro instante iguala aquela altura.\nFórmula: Em R(x) = ax² + bx + c, o ponto do topo é xᵥ = −b ÷ (2 × a) e a altura máxima é R(xᵥ). Serve aqui porque a = −5 é negativo, então a curva tem um único pico.\nPasso 1: identificar os coeficientes da função. a = −5, b = 120 e c = −400.\nPasso 2: achar o valor de x no topo. xᵥ = −120 ÷ (2 × (−5)) = −120 ÷ (−10) = 12.\nPasso 3: substituir x = 12 na função. R(12) = −5 × 12² + 120 × 12 − 400 = −5 × 144 + 1.440 − 400.\nPasso 4: fechar a conta. R(12) = −720 + 1.440 − 400 = 320.\nConclusão: Como a parábola aponta para baixo, o máximo ocorre em um único ponto (x = 12) e vale 320, que é menor que 350. Quem esquece de subtrair 400 acha 720 e marca errado por engano.\nRegra rápida: Em parábola com a negativo, o valor máximo é único, ocorre em xᵥ e sempre inclui o termo c na conta.",
+  "pegadinha": "Desconfiar do advérbio “exclusivamente” ou esquecer o termo −400 ao calcular R(12), obtendo 720 em vez de 320.",
+  "conhecimento": "Uma função quadrática com a < 0 possui máximo global único em xᵥ = −b ÷ (2a), com valor igual a R(xᵥ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-02-1",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Coeficientes da parábola",
+  "subassunto": "Sinais de a, b e c pelo vértice",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a < 0 pela concavidade, c < 0 pelo corte no eixo y e o sinal de b por xᵥ = −b ÷ (2a) > 0.",
+  "enunciado": "Se o gráfico da função f(x) = ax² + bx + c tem concavidade voltada para baixo, intercepta o eixo das ordenadas abaixo da origem e possui vértice à direita desse eixo, então a < 0, c < 0 e b < 0.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma ladeira em formato de arco virado para baixo passando por um poste central (o eixo vertical y). Se o topo desse arco fica à direita do poste, a curva ainda precisa estar subindo quando cruza o poste.\nRegra: Na parábola f(x) = ax² + bx + c, o sinal de a indica a concavidade (a < 0 aponta para baixo); c indica onde a curva corta o eixo vertical y (abaixo da origem dá c < 0); e o lado do vértice segue xᵥ = −b ÷ (2 × a). Como a < 0, o denominador 2 × a é negativo; para xᵥ ficar positivo (à direita), o numerador −b também precisa ser negativo, o que obriga b > 0.\nConclusão: As duas primeiras partes conferem (a < 0 e c < 0), mas o final erra ao afirmar b < 0, pois o correto é b > 0. O descuido comum é decorar que vértice à direita significa b negativo, regra que só funciona quando a é positivo.\nRegra rápida: O sinal de xᵥ depende de a e b juntos: com a < 0, vértice à direita exige b > 0.",
+  "pegadinha": "Assumir que vértice à direita do eixo y sempre implica b < 0, esquecendo que a < 0 inverte o sinal na razão −b ÷ (2a).",
+  "conhecimento": "Em xᵥ = −b ÷ (2a), vértice à direita (xᵥ > 0) exige sinais opostos para a e b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-02-2",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Coeficientes da parábola",
+  "subassunto": "Relação entre sinais de a, c e raízes",
+  "dificuldade": 5,
+  "raciocinio": "Associar concavidade para cima (a > 0) e corte abaixo da origem (c < 0) ao sinal de Δ = b² − 4ac > 0.",
+  "enunciado": "Em qualquer função quadrática f(x) = ax² + bx + c com concavidade voltada para cima que intercepte o eixo das ordenadas abaixo da origem, o gráfico necessariamente corta o eixo das abscissas em dois pontos distintos, independentemente do sinal de b.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma tigela funda cuja marca central já começa abaixo do nível da água (o eixo horizontal x). Como as duas bordas da tigela sobem sem parar, elas obrigatoriamente furam a superfície em dois pontos, não importa o quanto a tigela esteja inclinada.\nRegra: Na função f(x) = ax² + bx + c, concavidade para cima significa a > 0, e corte no eixo vertical y abaixo da origem significa c < 0. O número de cortes no eixo horizontal x depende do discriminante Δ = b² − 4 × a × c. Como a é positivo e c é negativo, o produto a × c é negativo, logo −4 × a × c é sempre positivo. Somado a b² (que nunca é negativo, qualquer que seja b), garante Δ > 0.\nConclusão: Com Δ sempre maior que zero, existem necessariamente duas raízes reais distintas, ou seja, dois cortes no eixo x, mesmo sem conhecer o sinal de b.\nRegra rápida: Se a e c têm sinais opostos, −4 × a × c vira positivo e garante Δ > 0 e duas raízes reais.",
+  "pegadinha": "Marcar errado por causa dos termos categóricos “qualquer”, “necessariamente” e “independentemente”, sem testar Δ = b² − 4ac.",
+  "conhecimento": "Quando a e c têm sinais opostos, −4ac > 0 e b² ≥ 0 asseguram Δ > 0 e duas raízes reais distintas para todo b real.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-03-1",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Forma fatorada",
+  "subassunto": "Determinação de a e valor mínimo",
+  "dificuldade": 5,
+  "raciocinio": "Montar f(x) = a(x + 2)(x − 6), achar a = 3 usando (0, −36) e calcular f(2) = −48.",
+  "enunciado": "Uma função quadrática possui raízes −2 e 6, e seu gráfico intercepta o eixo das ordenadas no ponto (0, −36). Nessa situação, o vértice dessa parábola tem abscissa igual a 2 e o valor mínimo da função é igual a −16.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma rede de balanço presa em duas árvores (as raízes). Só saber a distância entre as árvores não diz o quanto a rede afunda no meio; um ponto extra mostra essa fundura.\nFórmula: f(x) = a × (x − x₁) × (x − x₂), onde x₁ e x₂ são as raízes e a mede a abertura da curva. O meio entre as raízes dá xᵥ = (x₁ + x₂) ÷ 2. Serve aqui porque conhecemos as duas raízes e um ponto.\nPasso 1: achar a usando o ponto (0, −36). −36 = a × (0 + 2) × (0 − 6) = −12 × a, logo a = (−36) ÷ (−12) = 3.\nPasso 2: achar a abscissa do vértice. xᵥ = (−2 + 6) ÷ 2 = 4 ÷ 2 = 2.\nPasso 3: achar o mínimo substituindo x = 2. f(2) = 3 × (2 + 2) × (2 − 6) = 3 × 4 × (−4) = −48.\nConclusão: A abscissa 2 está certa, mas o valor mínimo é −48, e não −16. O número −16 surge quando se esquece de calcular a e se usa a = 1 (4 × (−4) = −16).\nRegra rápida: Na forma fatorada, nunca assuma a = 1; use sempre o ponto extra para descobrir a antes de calcular o vértice.",
+  "pegadinha": "Confirmar corretamente xᵥ = 2 e calcular o valor mínimo supondo a = 1, obtendo −16 em vez de −48.",
+  "conhecimento": "A forma fatorada f(x) = a(x − x₁)(x − x₂) exige determinar o coeficiente a por um terceiro ponto conhecido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-03-2",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Forma fatorada",
+  "subassunto": "Corte no eixo y a partir das raízes e do máximo",
+  "dificuldade": 5,
+  "raciocinio": "Achar xᵥ = 5 pela média das raízes, obter a = −2 por g(5) = 18 e calcular g(0) = −32.",
+  "enunciado": "Se uma função do 2º grau tem raízes iguais a 2 e 8 e atinge valor máximo igual a 18, então seu gráfico tem concavidade voltada para baixo e intercepta o eixo das ordenadas no ponto (0, −32).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em ampliar uma foto mantendo as bordas fixas no chão. As duas raízes marcam onde a curva corta o eixo horizontal, e a altura do topo revela o fator que estica a curva para cima ou para baixo.\nFórmula: g(x) = a × (x − x₁) × (x − x₂), onde x₁ e x₂ são as raízes e a define a concavidade e a abertura. O vértice fica na média xᵥ = (x₁ + x₂) ÷ 2. Serve aqui porque temos as raízes e o topo.\nPasso 1: achar o x do topo. xᵥ = (2 + 8) ÷ 2 = 10 ÷ 2 = 5.\nPasso 2: usar g(5) = 18 para achar a. 18 = a × (5 − 2) × (5 − 8) = a × 3 × (−3) = −9 × a, logo a = 18 ÷ (−9) = −2.\nPasso 3: calcular o corte no eixo y fazendo x = 0. g(0) = (−2) × (0 − 2) × (0 − 8) = (−2) × (−2) × (−8) = −32.\nConclusão: Como a = −2 é negativo, a concavidade aponta para baixo e o corte no eixo y é (0, −32). Quem perde um sinal de menos na última multiplicação encontra +32 e duvida do item.\nRegra rápida: Achado o fator a pelo vértice, substitua x = 0 cuidando de cada sinal negativo na multiplicação.",
+  "pegadinha": "Errar um dos três sinais negativos em g(0) = (−2) × (−2) × (−8), obtendo +32 e julgando o item errado.",
+  "conhecimento": "Conhecidas as raízes e o valor extremo no vértice xᵥ = (x₁ + x₂) ÷ 2, determina-se a e o termo independente g(0).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-04-1",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Domínio e imagem",
+  "subassunto": "Imagem com concavidade para baixo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular xᵥ = 3 e yᵥ = 7 e notar que a = −2 < 0 fecha a imagem para baixo em (−∞, 7].",
+  "enunciado": "A função f(x) = −2x² + 12x − 11, definida para todo x real, atinge seu extremo em x = 3 e tem como conjunto imagem o intervalo [7, +∞).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no termômetro de uma câmara fria regulada para nunca passar de um teto de temperatura. Os valores possíveis ficam todos desse teto para baixo, nunca acima dele.\nFórmula: Em f(x) = ax² + bx + c, o vértice fica em xᵥ = −b ÷ (2 × a) e yᵥ = f(xᵥ). Se a > 0, a imagem é [yᵥ, +∞); se a < 0, a imagem é (−∞, yᵥ]. Serve aqui para achar o limite dos valores de y.\nPasso 1: achar o x do vértice. xᵥ = −12 ÷ (2 × (−2)) = −12 ÷ (−4) = 3.\nPasso 2: calcular o y do vértice. yᵥ = −2 × 3² + 12 × 3 − 11 = −2 × 9 + 36 − 11 = −18 + 36 − 11 = 7.\nPasso 3: olhar o sinal de a para definir o intervalo. Como a = −2 é negativo, 7 é o teto (valor máximo), então a imagem é (−∞, 7].\nConclusão: O extremo ocorre mesmo em x = 3 e vale 7, mas o conjunto imagem é (−∞, 7], e não [7, +∞). O erro de marcar [7, +∞) vem de ignorar o sinal negativo de a e tratar o topo como se fosse o fundo.\nRegra rápida: Antes de escrever o conjunto imagem, confira o sinal de a: negativo fecha para baixo, (−∞, yᵥ].",
+  "pegadinha": "Calcular corretamente xᵥ = 3 e yᵥ = 7 e aceitar o intervalo [7, +∞) sem observar que a < 0 inverte o sentido da imagem.",
+  "conhecimento": "Para domínio ℝ, a imagem é [yᵥ, +∞) quando a > 0 e (−∞, yᵥ] quando a < 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-04-2",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Domínio e imagem",
+  "subassunto": "Imagem em domínio restrito",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se xᵥ = 3 pertence a [1, 6] e comparar f(3) = 1, f(1) = 5 e f(6) = 10.",
+  "enunciado": "Restringindo-se o domínio da função f(x) = x² − 6x + 10 ao intervalo fechado [1, 6], o seu conjunto imagem corresponde exatamente ao intervalo [1, 10].",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma trilha em formato de vale que começa em uma encosta, desce até o fundo e depois sobe até um mirante. O ponto mais baixo do passeio fica lá no fundo, não na saída nem na chegada.\nFórmula: Em f(x) = ax² + bx + c com domínio restrito [p, q], calculamos xᵥ = −b ÷ (2 × a). Se xᵥ cai dentro do intervalo, comparamos f(xᵥ), f(p) e f(q) para achar o menor e o maior valor de y.\nPasso 1: achar o x do vértice. xᵥ = −(−6) ÷ (2 × 1) = 6 ÷ 2 = 3. Como 3 está entre 1 e 6, ele entra na análise.\nPasso 2: calcular f nos três pontos. f(3) = 3² − 6 × 3 + 10 = 9 − 18 + 10 = 1; f(1) = 1 − 6 + 10 = 5; f(6) = 36 − 36 + 10 = 10.\nPasso 3: pegar o menor e o maior resultado. O menor valor é 1 e o maior é 10, formando a imagem [1, 10].\nConclusão: O intervalo [1, 10] confere exatamente. Quem testa só as pontas do domínio encontra [5, 10] e esquece que o fundo do vale fica em x = 3.\nRegra rápida: Em domínio fechado, verifique sempre se xᵥ está dentro do intervalo antes de decidir o mínimo e o máximo.",
+  "pegadinha": "Avaliar apenas as extremidades do domínio (f(1) = 5 e f(6) = 10), concluindo erroneamente que a imagem seria [5, 10].",
+  "conhecimento": "Em domínio fechado [p, q], se xᵥ ∈ [p, q], o vértice entra na comparação com f(p) e f(q) para definir a imagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-05-1",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Estudo do sinal",
+  "subassunto": "Expressão estritamente positiva e fronteira Δ = 0",
+  "dificuldade": 5,
+  "raciocinio": "Exigir a > 0 e Δ < 0 estrito, resolvendo 36 − 4(2k − 1) < 0 para obter k > 5 (excluindo k = 5).",
+  "enunciado": "A expressão quadrática x² − 6x + (2k − 1) assume valores estritamente positivos para qualquer número real x se, e somente se, k ≥ 5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um drone que precisa voar sempre acima do solo. Se em um único instante ele encostar no chão (altura zero), já deixou de ficar o tempo todo acima; esse limite tem de ficar de fora.\nFórmula: Para ax² + bx + c > 0 para todo x real, exigem-se duas condições: a > 0 (curva para cima) e Δ = b² − 4 × a × c < 0 (sem encostar no zero). Serve aqui porque a expressão precisa ficar acima de zero sem exceção.\nPasso 1: conferir o sinal de a. Aqui a = 1 > 0, primeira condição atendida.\nPasso 2: montar Δ < 0 com b = −6 e c = 2k − 1. (−6)² − 4 × 1 × (2k − 1) < 0 dá 36 − 8k + 4 < 0.\nPasso 3: resolver a inequação. 40 − 8k < 0 dá 40 < 8k, logo k > 5.\nConclusão: A condição correta é k > 5, e não k ≥ 5. O erro de incluir k = 5 vem de aceitar Δ = 0: com k = 5, a expressão vira x² − 6x + 9, que zera em x = 3 e deixa de ser estritamente positiva.\nRegra rápida: Estritamente positiva exige Δ < 0 (sinal aberto), pois Δ = 0 faz a expressão tocar no zero.",
+  "pegadinha": "Acertar o valor-limite 5 e aceitar a igualdade k = 5, ignorando que Δ = 0 gera uma raiz real onde a expressão vale zero.",
+  "conhecimento": "Uma expressão quadrática é estritamente positiva para todo x real se, e somente se, a > 0 e Δ < 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-05-2",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Estudo do sinal",
+  "subassunto": "Expressão estritamente negativa com parâmetro em a",
+  "dificuldade": 5,
+  "raciocinio": "Impor simultaneamente a = m < 0 e Δ = 16 + 4m < 0, chegando a m < −4.",
+  "enunciado": "A função f(x) = mx² − 4x − 1, com m real, assume valores estritamente negativos para todo x real se, e somente se, m < −4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um submarino que precisa navegar o tempo todo debaixo da água. O casco em arco precisa apontar para baixo e o ponto mais alto dele não pode nem tocar a superfície.\nFórmula: Para ax² + bx + c < 0 para todo x real, exigem-se a < 0 (curva para baixo) e Δ = b² − 4 × a × c < 0 (sem raízes reais). Serve aqui porque a curva deve ficar inteira abaixo do eixo x.\nPasso 1: exigir a < 0. Como a = m, precisamos de m < 0 (com m = 0, a função vira reta e assume valores positivos).\nPasso 2: montar Δ < 0 com a = m, b = −4 e c = −1. (−4)² − 4 × m × (−1) < 0 dá 16 + 4m < 0.\nPasso 3: resolver a inequação. 4m < −16 dá m < −4.\nPasso 4: cruzar as duas exigências (m < 0 e m < −4). Vale a mais restritiva: m < −4.\nConclusão: A afirmação confere integralmente. Quem erra o sinal em −4 × m × (−1) acha 16 − 4m < 0 (m > 4) e esquece que m positivo vira a parábola para cima.\nRegra rápida: Expressão sempre negativa pede dois sinais negativos ao mesmo tempo: a < 0 e Δ < 0.",
+  "pegadinha": "Errar o jogo de sinais em −4 × m × (−1) ou acreditar que expressão sempre negativa exigiria Δ > 0.",
+  "conhecimento": "Uma função quadrática é estritamente negativa para todo x real se, e somente se, a < 0 e Δ < 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-06-1",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Vértice da parábola",
+  "subassunto": "Área máxima com um lado livre",
+  "dificuldade": 5,
+  "raciocinio": "Modelar 2x + y = 240, maximizar A(x) = −2x² + 240x em xᵥ = 60 e verificar 60 × 120 = 7.200 > 7.000.",
+  "enunciado": "Com 240 m de tela para cercar um pátio retangular de veículos aproveitando um muro reto existente em um dos lados, a maior área cercável é superior a 7.000 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em cercar um canteiro encostado no muro da casa. Como o muro faz um lado de graça, vale deixar o lado da frente maior que as laterais, em vez de forçar os três lados iguais.\nFórmula: Com duas laterais x e um lado paralelo y, temos 2x + y = 240 e área A(x) = x × y. Em ax² + bx + c, o máximo ocorre em xᵥ = −b ÷ (2 × a). Serve aqui porque a área forma uma parábola com topo.\nPasso 1: isolar y na soma da tela. y = 240 − 2x.\nPasso 2: montar a função da área. A(x) = x × (240 − 2x) = −2x² + 240x.\nPasso 3: achar a lateral ótima. xᵥ = −240 ÷ (2 × (−2)) = −240 ÷ (−4) = 60 m.\nPasso 4: calcular o outro lado e a área máxima. y = 240 − 2 × 60 = 120 m; área = 60 × 120 = 7.200 m².\nConclusão: A maior área é 7.200 m², superior a 7.000 m². Quem divide 240 por 3 lados iguais (80 m) acha 80 × 80 = 6.400 m² e marca errado por engano.\nRegra rápida: Com um muro fazendo um lado de graça, o lado paralelo ao muro sempre fica com o dobro de cada lateral.",
+  "pegadinha": "Dividir os 240 m igualmente entre três lados (80 m cada), obtendo 6.400 m² e julgando o item errado.",
+  "conhecimento": "Com um lado aproveitado no muro (2x + y = L), a área máxima ocorre em x = L ÷ 4 e y = L ÷ 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-11-06-2",
+  "materia": "rlm",
+  "aula": "rlm-11",
+  "topico": "Vértice da parábola",
+  "subassunto": "Área máxima com divisória interna",
+  "dificuldade": 5,
+  "raciocinio": "Modelar 3x + 2y = 300, maximizar A(x) = −1,5x² + 150x em xᵥ = 50 e verificar 50 × 75 = 3.750 < 4.000.",
+  "enunciado": "Dispondo de 300 m de tela para cercar os quatro lados de um pátio retangular e ainda dividi-lo ao meio em dois setores iguais por uma tela paralela a um dos lados, a área total máxima obtida é superior a 4.000 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em repartir um rolo de fita entre três tiras verticais (dois lados e a divisória) e duas horizontais. Para cercar o maior espaço, metade do rolo vai para o grupo de três e metade para o grupo de dois.\nFórmula: Com três segmentos x e dois segmentos y, temos 3x + 2y = 300 e área A(x) = x × y. O máximo fica em xᵥ = −b ÷ (2 × a). Serve aqui porque a divisória consome tela extra e reduz a área livre.\nPasso 1: isolar y. 2y = 300 − 3x, logo y = 150 − 1,5x.\nPasso 2: montar a área. A(x) = x × (150 − 1,5x) = −1,5x² + 150x.\nPasso 3: achar o x ótimo. xᵥ = −150 ÷ (2 × (−1,5)) = −150 ÷ (−3) = 50 m.\nPasso 4: achar y e a área máxima. y = 150 − 1,5 × 50 = 75 m; área = 50 × 75 = 3.750 m².\nConclusão: A área total máxima é 3.750 m², inferior a 4.000 m². Quem passa de 4.000 m² costuma esquecer a divisória interna e fazer um quadrado de lado 75 m (75 × 75 = 5.625 m²).\nRegra rápida: Com divisória interna, inclua todos os trechos de tela na equação do perímetro antes de maximizar a área.",
+  "pegadinha": "Ignorar o gasto de tela da divisória interna (tratando como 2x + 2y = 300), obtendo 5.625 m² em vez de 3.750 m².",
+  "conhecimento": "Com divisória paralela a um lado (3x + 2y = L), a área máxima ocorre em 3x = 2y = L ÷ 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-01-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Equação exponencial",
+  "subassunto": "Igualar as bases com distributiva no expoente",
+  "dificuldade": 5,
+  "raciocinio": "Reescreva 16 e 8 na base 2, aplique a distributiva no expoente inteiro de cada lado e só então iguale os expoentes para achar x.",
+  "enunciado": "A equação exponencial 16 elevado a (x + 1) = 8 elevado a (2x − 3) admite como única solução real um número inteiro par.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em comparar duas pilhas feitas com caixas de tamanhos diferentes. Para saber se têm a mesma altura, trocamos tudo por um mesmo bloco pequeno de base 2.\nFórmula: (aᵐ)ⁿ = a elevado a (m × n), onde a é a base comum e o expoente de fora multiplica todo o expoente de dentro. Serve para deixar os dois lados na mesma base e comparar só os expoentes.\nPasso 1: escrever 16 e 8 como potências de 2. 16 = 2⁴ e 8 = 2³.\nPasso 2: multiplicar o novo expoente por toda a expressão entre parênteses. Lado esquerdo: 4 × (x + 1) = 4x + 4. Lado direito: 3 × (2x − 3) = 6x − 9.\nPasso 3: igualar os expoentes e resolver. 4x + 4 = 6x − 9 dá 4 + 9 = 6x − 4x, logo 2x = 13 e x = 13 ÷ 2 = 6,5.\nConclusão: A solução única é 6,5, que não é um número inteiro. O erro de achar um inteiro par (x = 2) vem de multiplicar só o x pelo expoente, montando 4x + 1 = 6x − 3.\nRegra rápida: Ao trocar a base, multiplique o novo expoente por todos os termos que já estavam lá em cima, inclusive o número sem x.",
+  "pegadinha": "Esquecer a distributiva no número solto do expoente leva a 4x + 1 = 6x − 3 e resulta no falso inteiro par x = 2.",
+  "conhecimento": "Em (aᵐ)ⁿ = a elevado a (m × n), o expoente m multiplica toda a expressão do expoente original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-01-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Equação exponencial",
+  "subassunto": "Igualar bases com fração e expoente negativo",
+  "dificuldade": 5,
+  "raciocinio": "Inverta 1/9 usando expoente negativo na base 3, distribua o sinal negativo por todo o parêntese e verifique que a raiz real x pode ser negativa.",
+  "enunciado": "A equação exponencial (1/9) elevado a (x + 2) = 27 elevado a (x + 1) é satisfeita exclusivamente por um número real negativo compreendido entre −2 e −1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma escada em que subir degraus multiplica por 3 e descer divide por 3. A fração 1/9 apenas indica dois degraus para baixo na mesma escada.\nFórmula: 1 ÷ aⁿ = a⁻ⁿ e (aᵐ)ⁿ = a elevado a (m × n), onde a é a base positiva e o sinal negativo inverte a fração. Serve para unir base fracionária e inteira na mesma base.\nPasso 1: converter as duas bases para potências de 3. 1/9 = 1 ÷ 3² = 3⁻² e 27 = 3³.\nPasso 2: distribuir os expoentes com atenção ao sinal. Lado esquerdo: (−2) × (x + 2) = −2x − 4. Lado direito: 3 × (x + 1) = 3x + 3.\nPasso 3: igualar os expoentes e isolar x. −2x − 4 = 3x + 3 dá −7 = 5x, logo x = −7 ÷ 5 = −1,4.\nConclusão: A única solução real é x = −1,4, que é negativa e fica entre −2 e −1. Na exponencial, a potência é positiva, mas o expoente x pode ser negativo.\nRegra rápida: Inverter fração coloca sinal negativo no expoente, e esse sinal multiplica todo o parêntese.",
+  "pegadinha": "Descartar solução negativa por confundi-la com a restrição da potência positiva, ou errar o sinal em −2(x + 2) e obter x = 0,2.",
+  "conhecimento": "1/aⁿ = a⁻ⁿ permite igualar bases fracionárias e inteiras; o expoente x pode assumir qualquer valor real, inclusive negativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-02-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Equação exponencial",
+  "subassunto": "Substituição de variável e soma das soluções",
+  "dificuldade": 5,
+  "raciocinio": "Separe 2 elevado a (x + 1) em 2 × 2ˣ, substitua 2ˣ por y para resolver o 2º grau e volte para x antes de somar as soluções.",
+  "enunciado": "Considere a equação exponencial 4ˣ − 5 · 2 elevado a (x + 1) + 16 = 0. A soma de todas as suas soluções reais é igual a 10.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em trocar fichas de um parque por pontos para facilitar uma conta. Se você esquecer de converter o resultado de volta no fim, entrega o valor na unidade errada.\nFórmula: a elevado a (m + n) = aᵐ × aⁿ e (2ˣ)² = 4ˣ, usando o apelido y = 2ˣ para transformar a exponencial em equação do 2º grau.\nPasso 1: reescrever os termos em função de 2ˣ. 4ˣ = (2ˣ)² e 5 × 2 elevado a (x + 1) = 5 × 2 × 2ˣ = 10 × 2ˣ.\nPasso 2: trocar 2ˣ por y. Fica y² − 10y + 16 = 0. Procuramos dois números que somam 10 e multiplicam 16: y = 2 e y = 8.\nPasso 3: desfazer a troca usando 2ˣ = y. Para y = 2, temos 2ˣ = 2¹, logo x = 1. Para y = 8, temos 2ˣ = 2³, logo x = 3.\nPasso 4: somar as soluções reais de x. 1 + 3 = 4.\nConclusão: A soma real das soluções é 4, e não 10. O número 10 surge quando o candidato para na metade da conta e soma os valores de y (2 + 8 = 10) sem voltar para x.\nRegra rápida: A letra y é só uma ponte temporária; nunca some ou responda usando y antes de calcular x.",
+  "pegadinha": "Parar na variável auxiliar y e somar suas raízes (2 + 8 = 10) em vez de voltar pela relação 2ˣ = y para achar x = 1 e x = 3.",
+  "conhecimento": "Na substituição y = aˣ, as soluções da equação original são os valores de x obtidos após resolver aˣ = y.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-02-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Equação exponencial",
+  "subassunto": "Substituição por y com descarte de raiz negativa",
+  "dificuldade": 5,
+  "raciocinio": "Resolva a equação do 2º grau em y = 3ˣ, descarte a raiz negativa por ser impossível para 3ˣ e verifique a paridade da única raiz x restante.",
+  "enunciado": "A equação exponencial 9ˣ − 8 · 3ˣ − 9 = 0 admite apenas uma solução no conjunto dos números reais, sendo essa raiz um número par.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma balança de supermercado: mesmo que uma conta no papel produza um número negativo, nenhum saco de arroz pesa menos que zero, então esse valor é descartado.\nFórmula: 9ˣ = (3ˣ)² e aˣ > 0 para toda base a > 0 e qualquer x real. Serve para montar o 2º grau em y = 3ˣ e filtrar só resultados positivos.\nPasso 1: substituir 3ˣ por y na equação. Como 9ˣ = y², obtemos y² − 8y − 9 = 0.\nPasso 2: resolver o 2º grau. Buscamos dois números com soma 8 e produto −9: obtemos y = 9 e y = −1.\nPasso 3: testar cada valor em 3ˣ = y. Para y = −1, temos 3ˣ = −1, que não tem solução real, pois potência de 3 é sempre positiva. Para y = 9, temos 3ˣ = 3², logo x = 2.\nConclusão: Sobrou apenas uma solução real, x = 2, que é um número par. Mesmo a equação em y tendo duas raízes, a raiz negativa é eliminada na volta para x.\nRegra rápida: Toda potência de base positiva resulta em número positivo; ao substituir y = aˣ, descarte qualquer y menor ou igual a zero.",
+  "pegadinha": "Ver duas raízes distintas na equação do 2º grau em y (discriminante positivo) e assumir que haverá duas soluções reais para x.",
+  "conhecimento": "Como aˣ > 0 para todo x real quando a > 0, valores y ≤ 0 obtidos na substituição não geram raízes reais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-03-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Decaimento exponencial e tempo de redução",
+  "dificuldade": 5,
+  "raciocinio": "Divida o valor final pelo inicial para achar quantas reduções pela metade ocorrem e multiplique esse número de ciclos por 3 anos.",
+  "enunciado": "O valor de uma viatura rodoviária, em reais, é modelado por V(t) = 160.000 · (1/2) elevado a (t/3), em que t é o tempo em anos. Nessa modelagem, o tempo necessário para que o valor da viatura se reduza a R$ 10.000,00 é superior a 10 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em dobrar uma folha de papel ao meio várias vezes. A cada 3 anos completos, o valor da viatura é cortado pela metade, até chegar ao valor desejado.\nFórmula: V(t) = V₀ × (1/2) elevado a (t ÷ T), onde V₀ é o valor inicial em reais, T = 3 anos é o tempo de cada metade e t ÷ T conta quantas metades se passaram.\nPasso 1: trocar V(t) por 10.000 e dividir pelo valor inicial. 10.000 ÷ 160.000 = 1/16.\nPasso 2: escrever 1/16 como potência de 1/2. Como 2 × 2 × 2 × 2 = 16, temos 1/16 = (1/2)⁴.\nPasso 3: igualar os expoentes e achar t. t ÷ 3 = 4, então t = 4 × 3 = 12 anos.\nConclusão: São necessários 12 anos para o valor cair a R$ 10.000,00, tempo realmente superior a 10 anos. Quem para no expoente 4 acha apenas 4 anos e erra a comparação.\nRegra rápida: O expoente conta o número de ciclos de metade; multiplique esse número pelo tempo de um ciclo para achar o tempo total.",
+  "pegadinha": "Parar no valor do expoente (4 ciclos) e achar que o prazo é de apenas 4 anos, esquecendo de multiplicar pelos 3 anos de cada ciclo.",
+  "conhecimento": "Em V(t) = V₀ · (1/2) elevado a (t/T), igualar a razão V(t)/V₀ a (1/2)ⁿ dá o número de ciclos n = t/T, exigindo calcular t = n · T.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-03-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Depreciação acumulada em função exponencial",
+  "dificuldade": 5,
+  "raciocinio": "Calcule o número de ciclos em 15 anos, ache a fração restante usando potência (1/2)³ e subtraia de 100% para obter a desvalorização acumulada.",
+  "enunciado": "O valor de um equipamento rodoviário, em reais, segue a lei V(t) = 120.000 · (1/2) elevado a (t/5), com t em anos. Ao completar 15 anos de uso, a desvalorização acumulada desse equipamento será inferior a 85% do seu valor inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um bolo na geladeira do qual você come metade na primeira semana, metade do que sobrou na segunda e metade do resto na terceira. Sobra só uma fatia pequena de 8, pois quase todo o bolo já acabou.\nFórmula: V(t) = 120.000 × (1/2) elevado a (t ÷ 5), com t em anos. Calcula o valor restante; depois comparamos o que se perdeu com o valor inicial.\nPasso 1: achar o número de ciclos em 15 anos. 15 ÷ 5 = 3 ciclos.\nPasso 2: calcular a fração que resta após 3 ciclos. (1/2)³ = 1 ÷ (2 × 2 × 2) = 1/8 = 0,125, ou seja, 12,5% do valor inicial (R$ 15.000,00).\nPasso 3: calcular a desvalorização acumulada (o que se perdeu). 100% − 12,5% = 87,5% (R$ 105.000,00).\nConclusão: A desvalorização acumulada é de 87,5%, portanto superior a 85%. O erro surge ao confundir (1/2)³ com 1/6 (dando perda de 83,3%) ou ao confundir o valor restante (12,5%) com a perda.\nRegra rápida: A fórmula entrega quanto ainda vale; para achar a desvalorização, subtraia esse percentual de 100%.",
+  "pegadinha": "Trocar o valor restante (12,5%) pela desvalorização acumulada (87,5%) ou errar 2³ como 2 × 3 = 6, obtendo perda aparente de 83,3%.",
+  "conhecimento": "Após n ciclos de meia-vida, resta (1/2)ⁿ do valor inicial e a perda acumulada corresponde a 1 − (1/2)ⁿ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-04-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Inequação exponencial",
+  "subassunto": "Inversão da desigualdade com base entre 0 e 1",
+  "dificuldade": 5,
+  "raciocinio": "Reescreva 1/81 como (1/3)⁴, inverta o sinal de ≥ para ≤ porque a base está entre 0 e 1 e verifique se 2 é o maior ou o menor valor do intervalo.",
+  "enunciado": "No conjunto dos números reais, a inequação exponencial (1/3) elevado a (3x − 2) ≥ 1/81 é satisfeita por infinitos valores, sendo 2 o menor número real de seu conjunto solução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em dividir uma barra de chocolate em cada vez mais pedaços iguais. Quanto maior o número de cortes no expoente, menor fica cada pedaço; por isso a comparação inverte.\nFórmula: Se 0 < a < 1, então aᵐ ≥ aⁿ equivale a m ≤ n. Como a base 1/3 fica entre 0 e 1, a função é decrescente e o sinal da desigualdade vira ao contrário.\nPasso 1: escrever 1/81 na base 1/3. Como 3 × 3 × 3 × 3 = 81, temos 1/81 = (1/3)⁴.\nPasso 2: comparar os expoentes invertendo o sinal de ≥ para ≤. 3x − 2 ≤ 4.\nPasso 3: resolver a inequação do 1º grau. 3x ≤ 4 + 2 dá 3x ≤ 6, logo x ≤ 6 ÷ 3, ou seja, x ≤ 2.\nConclusão: O conjunto solução tem infinitos valores, mas 2 é o maior número real que satisfaz a inequação, e não o menor. Quem esquece de inverter o sinal obtém x ≥ 2 e conclui erradamente que 2 é o menor.\nRegra rápida: Base entre 0 e 1 é gangorra invertida: ao cortar as bases na inequação, vire imediatamente o sinal da desigualdade.",
+  "pegadinha": "A primeira metade é verdadeira (infinitos valores), mas esquecer de inverter o sinal gera x ≥ 2 e faz 2 parecer o menor elemento.",
+  "conhecimento": "Em inequações exponenciais com base entre 0 e 1, a função é decrescente e a desigualdade entre expoentes tem sentido oposto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-04-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Inequação exponencial",
+  "subassunto": "Inequação com base fracionária e base inteira",
+  "dificuldade": 5,
+  "raciocinio": "Converta 1/4 e 8 para a base 2 (que mantém o sinal por ser maior que 1), resolva para x e conte apenas os inteiros estritamente positivos.",
+  "enunciado": "A inequação exponencial (1/4) elevado a (x − 2) > 8 elevado a (x − 3) é satisfeita por apenas dois números inteiros positivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas pessoas medindo alturas com réguas diferentes. Se passarmos as duas medidas para uma mesma régua que cresce para cima (base 2), quem tiver número maior no topo realmente é maior.\nFórmula: 1 ÷ 4 = 2⁻² e 8 = 2³. Como a base escolhida é 2 (maior que 1), a desigualdade mantém o mesmo sentido ao comparar os expoentes.\nPasso 1: colocar os dois lados na base 2. (1/4) elevado a (x − 2) = 2 elevado a (−2x + 4), e 8 elevado a (x − 3) = 2 elevado a (3x − 9).\nPasso 2: manter o sinal > e resolver. −2x + 4 > 3x − 9 dá 4 + 9 > 3x + 2x, logo 13 > 5x e x < 13 ÷ 5 = 2,6.\nPasso 3: listar os números inteiros positivos menores que 2,6. São apenas 1 e 2, pois o zero não é positivo.\nConclusão: Existem realmente apenas dois inteiros positivos (1 e 2) que satisfazem a inequação. Se alguém inverte o sinal sem precisar ou inclui o zero como positivo, erra a contagem.\nRegra rápida: Passando tudo para uma base maior que 1, o sinal da inequação se mantém; lembre ainda que zero não é positivo.",
+  "pegadinha": "Inverter o sinal por ver a fração 1/4 mesmo após trocar tudo para base 2, ou contar o zero entre os inteiros positivos.",
+  "conhecimento": "O sentido da desigualdade depende da base final escolhida: base > 1 mantém o sinal; inteiros positivos começam em 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-05-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Lei da função a partir de dois pontos",
+  "dificuldade": 5,
+  "raciocinio": "Use f(0) para achar k, use f(3) para descobrir a base a por raiz cúbica e depois calcule f(5) para compará-lo com f(3).",
+  "enunciado": "Considere uma função exponencial da forma f(x) = k · aˣ, com a > 0, tal que f(0) = 5 e f(3) = 40. Nessas condições, o valor de f(5) é igual ao quádruplo de f(3).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense num jogo em que cada fase multiplica seus pontos pelo mesmo número. Se em 3 fases seus pontos aumentaram 8 vezes, cada fase dobrou a pontuação (2 × 2 × 2 = 8).\nFórmula: f(x) = k × aˣ, onde k é o valor inicial em x = 0 e a é o fator multiplicador de cada passo. Serve para achar a lei da função a partir de dois pontos.\nPasso 1: usar f(0) = 5 para achar k. Como a⁰ = 1, temos k × 1 = 5, logo k = 5.\nPasso 2: usar f(3) = 40 para descobrir a. 5 × a³ = 40 dá a³ = 40 ÷ 5 = 8. Como 2³ = 8, temos a = 2.\nPasso 3: calcular f(5). f(5) = 5 × 2⁵ = 5 × 32 = 160.\nPasso 4: comparar f(5) com o quádruplo de f(3). 4 × 40 = 160.\nConclusão: O valor f(5) = 160 é exatamente o quádruplo de f(3) = 40. De x = 3 para x = 5 há dois passos extras, multiplicando por 2² = 4.\nRegra rápida: Quando x avança n unidades numa função exponencial, o valor da função é multiplicado por aⁿ, nunca somado.",
+  "pegadinha": "Tratar o crescimento como linear (achando que dois passos a mais somam pouco) ou tomar a = 8 sem tirar a raiz cúbica dos 3 passos.",
+  "conhecimento": "Em f(x) = k · aˣ, k = f(0) e a razão f(x + n)/f(x) equivale a aⁿ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-05-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Valor inicial f(0) a partir de dois pontos sem x = 0",
+  "dificuldade": 5,
+  "raciocinio": "Divida f(4) por f(2) para achar a², encontre a base a e recue dois passos (dividindo por a²) a partir de f(2) para obter f(0).",
+  "enunciado": "Se uma função exponencial da forma f(x) = k · aˣ, com a > 0, satisfaz f(2) = 18 e f(4) = 162, então o seu valor inicial f(0) é igual a 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine rebobinar um vídeo de uma planta que triplica de altura a cada dia. Se no dia 2 ela tem 18 cm, voltar até o dia 0 exige dividir por 3 duas vezes seguidas, e não apenas uma.\nFórmula: f(x) = k × aˣ, onde k = f(0) é o valor inicial e a é a base positiva. Dividir dois valores elimina k e revela a potência da base.\nPasso 1: dividir f(4) por f(2). (k × a⁴) ÷ (k × a²) = a² = 162 ÷ 18 = 9.\nPasso 2: extrair a raiz quadrada positiva. Como a > 0 e 3² = 9, temos a = 3.\nPasso 3: substituir a = 3 em f(2) = 18 para achar k = f(0). k × 3² = 18 dá 9k = 18, logo k = 18 ÷ 9 = 2.\nConclusão: O valor inicial f(0) é 2, e não 6. O número 6 corresponde a f(1) = 18 ÷ 3 e aparece quando o candidato recua só um passo em vez de dois.\nRegra rápida: Para voltar de f(2) até f(0) na exponencial, divida pela base elevada ao quadrado (a²), pois são dois passos para trás.",
+  "pegadinha": "Encontrar a = 3 corretamente, mas dividir f(2) = 18 por 3 em vez de 3² = 9, achando f(1) = 6 no lugar de f(0) = 2.",
+  "conhecimento": "A divisão f(x₂)/f(x₁) fornece a elevado a (x₂ − x₁); conhecido a, o coeficiente inicial k = f(0) sai de k = f(x₁) ÷ (a elevado a x₁).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-06-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Condição da base para função decrescente",
+  "dificuldade": 5,
+  "raciocinio": "Imponha a condição dupla 0 < 2k − 5 < 1, resolva para k e confira se há algum número inteiro dentro do intervalo aberto encontrado.",
+  "enunciado": "Não existe nenhum número inteiro k para o qual f(x) = (2k − 5)ˣ seja uma função exponencial decrescente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em procurar um andar inteiro de prédio entre o andar 2,5 e o andar 3, sem poder usar o 2 nem o 3. Não cabe nenhum número inteiro dentro desse espaço apertado.\nFórmula: f(x) = aˣ é exponencial decrescente somente quando 0 < a < 1. A base precisa ser estritamente maior que zero e menor que um ao mesmo tempo.\nPasso 1: montar a desigualdade dupla com a base 2k − 5. 0 < 2k − 5 < 1.\nPasso 2: somar 5 nos três trechos para isolar 2k. 0 + 5 < 2k < 1 + 5, logo 5 < 2k < 6.\nPasso 3: dividir tudo por 2 para achar k. 2,5 < k < 3.\nConclusão: Só valores reais entre 2,5 e 3 tornam a função exponencial decrescente, e não existe nenhum número inteiro nesse intervalo. Para k = 2 a base vira −1 (inválida) e para k = 3 vira 1 (constante).\nRegra rápida: Na exponencial decrescente, exija sempre as duas travas juntas: base maior que 0 e base menor que 1.",
+  "pegadinha": "Exigir só 2k − 5 < 1 (aceitando k = 2, que gera base negativa) ou incluir k = 3 (que gera base 1, função constante).",
+  "conhecimento": "Uma função f(x) = aˣ é exponencial decrescente se, e somente se, 0 < a < 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-12-06-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Função exponencial",
+  "subassunto": "Condição de existência da base e crescimento",
+  "dificuldade": 5,
+  "raciocinio": "Teste o valor extremo k = 4 na base k − 3 e verifique se base igual a 1 caracteriza função exponencial crescente com imagem nos reais positivos.",
+  "enunciado": "Para qualquer número real k maior ou igual a 4, a lei f(x) = (k − 3)ˣ define uma função exponencial crescente cuja imagem é o conjunto dos números reais positivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa esteira rolante parada: multiplicar um valor por 1 quantas vezes você quiser nunca faz o resultado subir nem descer, deixando tudo travado no mesmo lugar.\nFórmula: A função f(x) = aˣ só é exponencial crescente quando a > 1, de forma estrita, pois a definição exige base positiva e diferente de 1 (a > 0 e a ≠ 1). Só assim a imagem abrange todos os reais positivos.\nPasso 1: aplicar a condição a > 1 na base k − 3. k − 3 > 1 resulta em k > 4 (estritamente maior que 4).\nPasso 2: testar o valor extremo k = 4 incluído no enunciado. A base fica 4 − 3 = 1, gerando f(x) = 1ˣ = 1 para todo x.\nConclusão: Quando k = 4, a função é constante (sempre igual a 1), não é crescente e sua imagem tem apenas o número 1. O erro está na expressão “ou igual a 4”, que aceita base igual a 1.\nRegra rápida: Base igual a 1 não gera função exponencial crescente; o sinal de maior na condição a > 1 nunca leva o traço de igual.",
+  "pegadinha": "Aceitar a igualdade em “maior ou igual a 4”, esquecendo que k = 4 torna a base igual a 1 e transforma a função em constante.",
+  "conhecimento": "Função exponencial crescente exige base estritamente maior que 1 (a > 1); para a = 1, f(x) = 1 é constante com imagem {1}.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q42-1",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Exponencial",
+  "subassunto": "Crescimento por duplicação e potências de 2",
+  "dificuldade": 5,
+  "raciocinio": "Calcule quantos ciclos de 15 minutos há em 8 horas, separe 2³² em 2² × (2¹⁰)³ usando 2¹⁰ ≅ 10³ e converta 10¹¹ para bilhões.",
+  "enunciado": "Em condições ideais, uma cultura de bactérias dobra de tamanho a cada 15 minutos. Iniciada às 8 h com 25 bactérias e adotando-se a aproximação 2¹⁰ ≅ 10³, a população dessa cultura às 16 h do mesmo dia será superior a 1 trilhão de bactérias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dobrar um monte de moedas a cada 15 minutos e, a cada 10 dobras, trocar tudo por um pacote que multiplica o total por mil. Isso evita fazer 32 multiplicações uma por uma.\nFórmula: N = N₀ × 2ⁿ, onde N₀ = 25 é a quantidade inicial e n é o total de duplicações. Usamos 2¹⁰ ≅ 10³ (mil) para estimar grandes potências de 2.\nPasso 1: calcular o tempo total e o número de duplicações. Das 8 h às 16 h há 8 horas. Em cada hora cabem 60 ÷ 15 = 4 ciclos, logo n = 8 × 4 = 32 duplicações.\nPasso 2: decompor 2³² em grupos de 2¹⁰. 2³² = 2² × 2³⁰ = 4 × (2¹⁰)³ ≅ 4 × (10³)³ = 4 × 10⁹.\nPasso 3: multiplicar pela população inicial. N ≅ 25 × 4 × 10⁹ = 100 × 10⁹ = 100 bilhões (o valor exato é cerca de 107 bilhões).\nConclusão: A população fica perto de 100 bilhões, bem abaixo de 1 trilhão (1.000 bilhões). O erro vem de confundir 10⁹ (bilhão) com trilhão ou de errar a conta de zeros.\nRegra rápida: Lembre a escala de potências de 10: 10⁶ é milhão, 10⁹ é bilhão e 10¹² é trilhão.",
+  "pegadinha": "Confundir 100 × 10⁹ (100 bilhões) com 1 trilhão (10¹²) ou errar a decomposição de (2¹⁰)³ = 10⁹.",
+  "conhecimento": "Com duplicação a cada T minutos, N = N₀ · 2 elevado a (t/T), e 2¹⁰ ≅ 10³ permite converter blocos de 10 dobras em fatores de 10³.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q42-2",
+  "materia": "rlm",
+  "aula": "rlm-12",
+  "topico": "Exponencial",
+  "subassunto": "Tempo de duplicação usando 2¹⁰ ≅ 10³",
+  "dificuldade": 5,
+  "raciocinio": "Divida 50 milhões por 50 para achar o fator 10⁶, relacione 10⁶ com (2¹⁰)² = 2²⁰ para obter 20 ciclos e converta 20 × 20 minutos em horas.",
+  "enunciado": "Uma colônia inicia com 50 microrganismos que se duplicam a cada 20 minutos. Adotando-se a aproximação 2¹⁰ ≅ 10³, o tempo necessário para que essa população atinja 50 milhões de microrganismos é superior a 6 horas e inferior a 7 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um cofre cujo saldo dobra a cada 20 minutos: a cada 10 dobras ele fica cerca de mil vezes maior. Para crescer 1 milhão de vezes (mil vezes mil), só precisa de dois blocos de 10 dobras.\nFórmula: N = N₀ × 2ⁿ, onde N₀ = 50 é o total inicial, N = 50.000.000 é a meta e n é o número de duplicações. A regra 2¹⁰ ≅ 10³ troca potências de 10 por potências de 2.\nPasso 1: achar quantas vezes a população precisa crescer. 50.000.000 ÷ 50 = 1.000.000 = 10⁶.\nPasso 2: converter 10⁶ em potência de 2. Como 10³ ≅ 2¹⁰, temos 10⁶ = (10³)² ≅ (2¹⁰)² = 2²⁰, ou seja, cerca de 20 duplicações.\nPasso 3: transformar 20 duplicações em minutos e depois em horas. 20 × 20 = 400 minutos. Como 6 horas = 360 minutos e 7 horas = 420 minutos, 400 minutos equivalem a 6 horas e 40 minutos.\nConclusão: O tempo necessário é de cerca de 6 horas e 40 minutos, ficando entre 6 horas e 7 horas.\nRegra rápida: Crescer 1 milhão de vezes (10⁶) exige cerca de 20 duplicações, pois 2¹⁰ vale aproximadamente mil e 2²⁰ vale aproximadamente 1 milhão.",
+  "pegadinha": "Intuir que passar de 50 para 50 milhões levaria dezenas de horas ou dias, subestimando a velocidade do crescimento exponencial.",
+  "conhecimento": "Como 2¹⁰ ≅ 10³, cada aumento de 10³ equivale a cerca de 10 duplicações; logo, multiplicar por 10⁶ demanda aproximadamente 20 ciclos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-01-1",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedades dos logaritmos",
+  "subassunto": "Decomposição com quociente e log 5",
+  "dificuldade": 5,
+  "raciocinio": "Fatorar 72 em 2³ × 3², escrever 5 como 10 ÷ 2 para achar log 5 e subtrair log 5 de log 72.",
+  "enunciado": "Em um cálculo técnico no qual se adotam log 2 = 0,30 e log 3 = 0,48, o valor encontrado para log (72 ÷ 5), na base decimal, é igual a 1,08.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Calcular logaritmo com valores dados é como trocar uma nota grande em moedas que você já conhece. Aqui, desmontamos 72 e 5 usando apenas 2, 3 e 10.\nFórmula: log(a × b) = log a + log b, log(a ÷ b) = log a − log b e log(aⁿ) = n × log a, onde a e b são positivos e n é o expoente. Servem para trocar produto, divisão e potência por contas simples.\nPasso 1: fatorar 72 e achar log 72. 72 = 2³ × 3², então log 72 = 3 × 0,30 + 2 × 0,48 = 0,90 + 0,96 = 1,86.\nPasso 2: escrever 5 como 10 ÷ 2 para achar log 5. Como log 10 = 1, temos log 5 = 1 − 0,30 = 0,70.\nPasso 3: aplicar a regra da divisão. log(72 ÷ 5) = log 72 − log 5 = 1,86 − 0,70 = 1,16.\nConclusão: O valor correto é 1,16, e não 1,08. O número 1,08 surge do erro clássico de calcular log 5 como log 2 + log 3 = 0,78 e fazer 1,86 − 0,78.\nRegra rápida: Para achar log 5 sem tabela, faça sempre 1 − log 2; nunca some log 2 com log 3.",
+  "pegadinha": "Calcular log 5 como log(2 + 3) = log 2 + log 3 = 0,78 em vez de usar 5 = 10 ÷ 2.",
+  "conhecimento": "Log do produto vira soma, log do quociente vira subtração e log 5 = 1 − log 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-01-2",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Propriedades dos logaritmos",
+  "subassunto": "Raiz quadrada e logaritmo negativo",
+  "dificuldade": 5,
+  "raciocinio": "Reescrever 0,0072 como 72 ÷ 10⁴, calcular o log negativo e dividir por 2 por causa da raiz quadrada.",
+  "enunciado": "Em um modelo de escala logarítmica no qual se adotam log 2 = 0,30 e log 3 = 0,48, o logaritmo decimal de √0,0072 corresponde a −1,07.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Como um termômetro abaixo de zero, o resultado do log fica negativo quando o número está entre 0 e 1, e a raiz quadrada divide esse valor ao meio.\nFórmula: log(√a) = (log a) ÷ 2 e log(a ÷ 10ⁿ) = log a − n, sendo a > 0 e n o expoente de 10. Servem para lidar com a raiz e com as casas decimais.\nPasso 1: reescrever 0,0072 como fração decimal. 0,0072 = 72 ÷ 10.000 = (2³ × 3²) ÷ 10⁴.\nPasso 2: calcular log 72. log 72 = 3 × 0,30 + 2 × 0,48 = 0,90 + 0,96 = 1,86.\nPasso 3: descontar log 10⁴, que vale 4. log(0,0072) = 1,86 − 4 = −2,14.\nPasso 4: aplicar a raiz quadrada dividindo por 2. log(√0,0072) = (−2,14) ÷ 2 = −1,07.\nConclusão: O cálculo leva exatamente a −1,07, confirmando a afirmação. O resultado pode ser negativo sem problema, pois √0,0072 é positivo.\nRegra rápida: Raiz quadrada vira divisão do log por 2, e número entre 0 e 1 sempre gera log negativo na base 10.",
+  "pegadinha": "Achar que logaritmo não pode ter resultado negativo ou esquecer de dividir o −4 também por 2.",
+  "conhecimento": "Log de raiz quadrada é metade do log, e o resultado de um logaritmo pode ser negativo quando 0 < a < 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-02-1",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Equação logarítmica",
+  "subassunto": "Raiz positiva fora da condição de existência",
+  "dificuldade": 5,
+  "raciocinio": "Resolver o 2º grau e testar cada raiz nos dois parênteses originais, pois até raiz positiva pode negativar o logaritmando.",
+  "enunciado": "No conjunto dos números reais, a equação log₂(x − 3) + log₂(x − 4) = 1 admite duas soluções distintas, ambas positivas, cuja soma é igual a 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Equação com logaritmo é como catraca com altura mínima: achar dois números na conta não garante que ambos possam entrar na equação original.\nFórmula: log₂ a + log₂ b = log₂(a × b) e log₂ N = c equivale a N = 2 elevado a c, com a > 0 e b > 0. Serve para unir os logs e achar x, testando depois a condição de existência.\nPasso 1: unir a soma em produto e aplicar a definição. (x − 3) × (x − 4) = 2¹ = 2.\nPasso 2: desenvolver a equação do 2º grau. x² − 7x + 12 = 2 vira x² − 7x + 10 = 0.\nPasso 3: encontrar as raízes (soma 7 e produto 10). Obtemos x = 5 e x = 2.\nPasso 4: testar x − 3 > 0 e x − 4 > 0. Com x = 5 dá 2 e 1 (serve); com x = 2 dá −1 e −2 (inválido).\nConclusão: Existe só uma solução real (x = 5), e não duas com soma 7. O valor 7 surge ao aceitar x = 2 só por ser positivo, sem testar o logaritmando.\nRegra rápida: Raiz positiva também pode negativar o parêntese; teste sempre cada valor na equação original.",
+  "pegadinha": "Validar x = 2 apenas por ser positivo, esquecendo que 2 − 3 e 2 − 4 são negativos.",
+  "conhecimento": "A condição de existência exige cada logaritmando positivo, não apenas x positivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-02-2",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Equação logarítmica",
+  "subassunto": "Conjunto solução vazio após teste de existência",
+  "dificuldade": 5,
+  "raciocinio": "Transformar a subtração em quociente, resolver o 2º grau e perceber que nenhuma das raízes obtidas satisfaz x − 3 > 0.",
+  "enunciado": "Considere a equação log₃(x² − 7) − log₃(x − 3) = 1, definida no conjunto dos números reais. Nessas condições, essa equação não admite nenhuma solução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma chave pode abrir o rascunho e falhar na porta real. Ao juntar dois logaritmos numa fração, as respostas achadas podem ser proibidas na equação inicial.\nFórmula: log₃ a − log₃ b = log₃(a ÷ b) e log₃ N = c dá N = 3 elevado a c, exigindo a > 0 e b > 0. Serve para eliminar o log e testar as candidatas.\nPasso 1: aplicar a regra da divisão. (x² − 7) ÷ (x − 3) = 3¹ = 3.\nPasso 2: multiplicar por (x − 3) e igualar a zero. x² − 7 = 3x − 9 vira x² − 3x + 2 = 0.\nPasso 3: encontrar as raízes (soma 3 e produto 2). Resulta em x = 1 e x = 2.\nPasso 4: checar x² − 7 > 0 e x − 3 > 0. Com x = 1 dá −6 e −2; com x = 2 dá −3 e −1. Ambas falham.\nConclusão: Nenhuma candidata respeita a condição de existência, então a equação não admite solução real, exatamente como afirmado.\nRegra rápida: Se todas as raízes achadas deixarem algum logaritmando menor ou igual a zero, a equação não tem solução.",
+  "pegadinha": "Desconfiar de “nenhuma solução” ao encontrar duas raízes inteiras e positivas (1 e 2) na equação do 2º grau.",
+  "conhecimento": "Equações logarítmicas podem ter conjunto solução vazio mesmo quando a equação algébrica associada tem raízes reais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-03-1",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Equação exponencial com logaritmo",
+  "subassunto": "Crescimento percentual composto",
+  "dificuldade": 5,
+  "raciocinio": "Montar 1,25 elevado a t = 3, calcular log 1,25 como log(10 ÷ 8) e dividir log 3 por log 1,25.",
+  "enunciado": "Se o volume de registros de um sistema de monitoramento rodoviário crescer à taxa constante de 25% ao ano, então, adotando-se log 2 = 0,30 e log 3 = 0,48, esse volume triplicará em menos de 5 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Crescimento percentual constante age como bola de neve: cada ano soma 25% sobre o total já ampliado, fazendo o valor triplicar bem mais depressa.\nFórmula: (1 + i) elevado a t = M, onde i é a taxa em decimal (0,25), t é o tempo em anos e M é o fator final (3). Aplicamos log porque t está no expoente.\nPasso 1: montar a equação para triplicar. 1,25 elevado a t = 3.\nPasso 2: aplicar log dos dois lados para descer o expoente. t × log 1,25 = log 3.\nPasso 3: achar log 1,25 usando 1,25 = 10 ÷ 8 = 10 ÷ 2³. log 1,25 = 1 − 3 × 0,30 = 1 − 0,90 = 0,10.\nPasso 4: isolar t dividindo os logs. t = 0,48 ÷ 0,10 = 4,8 anos.\nConclusão: Como 4,8 anos é inferior a 5 anos, o enunciado acerta. O erro comum é dividir 200% por 25% e achar 8 anos, ignorando o efeito composto.\nRegra rápida: Para achar log 1,25 só com log 2, escreva 1,25 = 10 ÷ 8 e faça 1 − 3 × log 2.",
+  "pegadinha": "Usar crescimento linear (200% ÷ 25% = 8 anos) ou travar por o enunciado não fornecer log 1,25 pronto.",
+  "conhecimento": "Crescimento à taxa fixa é exponencial e resolve-se aplicando logaritmo nos dois lados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-03-2",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Equação exponencial com logaritmo",
+  "subassunto": "Decaimento percentual composto",
+  "dificuldade": 5,
+  "raciocinio": "Montar 0,8 elevado a t = 0,25, calcular log 0,8 e log 0,25 apenas com log 2 e dividir os resultados.",
+  "enunciado": "Se o total anual de infrações graves em um trecho rodoviário diminuir à taxa constante de 20% ao ano, então, adotando-se log 2 = 0,30, esse total cairá para um quarto do valor inicial em menos de 4 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Queda de 20% ao ano age como desconto sobre desconto: cada corte reduz um valor menor que o anterior, demorando mais para chegar a um quarto.\nFórmula: (1 − i) elevado a t = F, sendo i a taxa (0,20), t os anos e F a fração final (0,25). Aplicamos log porque a incógnita t está no expoente.\nPasso 1: usar o que sobra a cada ano (1 − 0,20 = 0,8). 0,8 elevado a t = 0,25.\nPasso 2: aplicar log dos dois lados. t × log 0,8 = log 0,25.\nPasso 3: calcular log 0,8 (= log(2³ ÷ 10)). log 0,8 = 3 × 0,30 − 1 = −0,10.\nPasso 4: calcular log 0,25 (= log(1 ÷ 2²)). log 0,25 = 0 − 2 × 0,30 = −0,60.\nPasso 5: dividir os dois resultados. t = (−0,60) ÷ (−0,10) = 6 anos.\nConclusão: O tempo real é 6 anos, acima dos 4 anos afirmados. O descuido comum é dividir 75% por 20% ao ano e achar 3,75 anos (conta linear).\nRegra rápida: Em redução percentual, ponha na base o que sobra (1 − taxa) e nunca divida o total de queda pela taxa anual.",
+  "pegadinha": "Dividir a redução total de 75% por 20% ao ano (3,75 anos) ou usar 0,2 na base em vez de 0,8.",
+  "conhecimento": "Redução percentual periódica segue (1 − i) elevado a t e exige logaritmo quando o tempo está no expoente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-04-1",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Mudança de base",
+  "subassunto": "Base fracionária e potências de mesma base",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1/4 em 2⁻² (sinal negativo) para achar −2,5 na primeira parcela e somar com 1,5 da segunda.",
+  "enunciado": "Considere a expressão numérica S = log de 32 na base 1/4 + log de 27 na base 9. Nesse caso, o valor de S corresponde ao número inteiro 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Com base fracionária menor que 1, como 1/4, multiplicar várias vezes faz o número encolher. Para fazê-lo crescer até 32, o expoente precisa ser negativo, invertendo a fração.\nFórmula: log de a na base b = (log a) ÷ (log b) numa base comum, ou b elevado a x = a. Serve para reescrever base e número como potências de um mesmo valor (2 ou 3).\nPasso 1: calcular log de 32 na base 1/4 passando para a base 2. 32 = 2⁵ e 1/4 = 2⁻², logo log₂ 32 ÷ log₂(1/4) = 5 ÷ (−2) = −2,5.\nPasso 2: calcular log de 27 na base 9 passando para a base 3. 27 = 3³ e 9 = 3², logo log₃ 27 ÷ log₃ 9 = 3 ÷ 2 = 1,5.\nPasso 3: somar os dois resultados. S = −2,5 + 1,5 = −1.\nConclusão: A expressão vale −1, e não 4. O número 4 aparece quando se esquece o sinal negativo do expoente de 1/4 (= 2⁻²), somando 2,5 + 1,5.\nRegra rápida: Fração 1/4 vira potência de expoente negativo (2⁻²); nunca corte o sinal de menos ao mudar de base.",
+  "pegadinha": "Tratar log de 32 na base 1/4 como se fosse log₄ 32 (+2,5), esquecendo o sinal negativo de 1/4 = 2⁻².",
+  "conhecimento": "Na mudança de base com potências, 1/bⁿ = b elevado a −n gera expoente negativo no denominador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-04-2",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Mudança de base",
+  "subassunto": "Passagem para a base decimal com log 5",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar log₅ 18 = log 18 ÷ log 5, fatorar 18 = 2 × 3², usar log 5 = 1 − log 2 e dividir 1,26 por 0,70.",
+  "enunciado": "Em um problema no qual se adotam as aproximações log 2 = 0,30 e log 3 = 0,48, o valor obtido para log₅ 18 é exatamente igual a 1,8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Mudar a base de um logaritmo é como trocar duas moedas estrangeiras por uma moeda comum antes de comparar: passamos ambos para a base 10 e dividimos um pelo outro.\nFórmula: log de a na base b = log a ÷ log b (ambos na base 10), onde a é o logaritmando (18) e b é a base original (5). Serve porque só temos valores na base 10.\nPasso 1: aplicar a mudança para a base 10. log₅ 18 = log 18 ÷ log 5.\nPasso 2: fatorar 18 = 2 × 3² para achar o numerador. log 18 = 0,30 + 2 × 0,48 = 0,30 + 0,96 = 1,26.\nPasso 3: escrever 5 = 10 ÷ 2 para achar o denominador. log 5 = log 10 − log 2 = 1 − 0,30 = 0,70.\nPasso 4: dividir o numerador pelo denominador. 1,26 ÷ 0,70 = 12,6 ÷ 7 = 1,8.\nConclusão: O quociente dá exatamente 1,8, confirmando o enunciado. Quem inverte a fração (0,70 ÷ 1,26) ou subtrai os logs (1,26 − 0,70) chega a valores bem menores.\nRegra rápida: Na mudança de base, o número de cima vai para o numerador e a base vai para baixo; depois divida os dois valores.",
+  "pegadinha": "Achar 1,8 suspeito por lembrar 18 ÷ 10, ou subtrair log 18 − log 5 em vez de dividir.",
+  "conhecimento": "log de a na base b = log a ÷ log b na base 10, combinando com decomposição em fatores e log 5 = 1 − log 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-05-1",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Condições de existência",
+  "subassunto": "Domínio com base variável e restrição b ≠ 1",
+  "dificuldade": 5,
+  "raciocinio": "Impor as três condições juntas (9 − x > 0, 2x − 3 > 0 e 2x − 3 ≠ 1) e excluir x = 2 da contagem de inteiros.",
+  "enunciado": "Considerada a função real definida por f(x) = log de (9 − x) na base (2x − 3), há exatamente 7 números inteiros pertencentes ao seu domínio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Achar o domínio de um logaritmo é como passar números por três peneiras seguidas. Se um valor escapar das duas primeiras mas travar na terceira, ele fica de fora.\nFórmula: Para log de a na base b existir, exigem-se três condições juntas: a > 0, b > 0 e b ≠ 1. Servem para filtrar todos os valores de x permitidos.\nPasso 1: exigir logaritmando positivo. 9 − x > 0 dá x < 9.\nPasso 2: exigir base positiva. 2x − 3 > 0 dá 2x > 3, ou seja, x > 1,5.\nPasso 3: exigir base diferente de 1. 2x − 3 ≠ 1 dá 2x ≠ 4, logo x ≠ 2.\nPasso 4: listar os inteiros entre 1,5 e 9 e tirar o 2. Os candidatos são 2, 3, 4, 5, 6, 7 e 8; excluindo o 2, sobram 3, 4, 5, 6, 7 e 8 (6 inteiros).\nConclusão: Há apenas 6 números inteiros no domínio, e não 7. A conta errada de 7 inteiros acontece quando se esquece a regra de que a base não pode ser 1 (x ≠ 2).\nRegra rápida: Em domínio de log com x na base, cheque sempre as três travas: interior > 0, base > 0 e base ≠ 1.",
+  "pegadinha": "Esquecer a restrição base ≠ 1 e contar x = 2 (que deixa a base 2x − 3 igual a 1) entre os inteiros válidos.",
+  "conhecimento": "Log de a na base b só existe quando a > 0, b > 0 e b ≠ 1 simultaneamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-05-2",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Condições de existência",
+  "subassunto": "Base variável entre 0 e 1 e sinal da imagem",
+  "dificuldade": 5,
+  "raciocinio": "Substituir x = −0,5 para confirmar base 0,5 (válida) e logaritmando 3,75 (> 0), notando que base entre 0 e 1 com interior > 1 gera imagem negativa.",
+  "enunciado": "Para a função real g(x) = log de (4 − x²) na base (x + 1), o valor x = −0,5 pertence ao seu domínio e produz imagem g(−0,5) negativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: O x pode ser negativo se, após a conta, a base e o logaritmando ficarem positivos — como um pequeno débito numa conta que ainda termina com saldo positivo.\nFórmula: log de a na base b exige a > 0, b > 0 e b ≠ 1, e equivale a b elevado a y = a. Serve para validar x = −0,5 e achar o sinal de y.\nPasso 1: testar o logaritmando. 4 − (−0,5)² = 4 − 0,25 = 3,75 > 0 (válido).\nPasso 2: testar a base. −0,5 + 1 = 0,5 (positivo e diferente de 1, logo válido).\nPasso 3: ver o sinal de y em 0,5 elevado a y = 3,75. Expoente positivo encolhe 0,5 abaixo de 1; para chegar a 3,75, y tem de ser negativo.\nConclusão: Assim, x = −0,5 está no domínio e produz imagem negativa, confirmando o enunciado. Quem erra acha que x negativo ou base menor que 1 são proibidos.\nRegra rápida: A trava é no resultado da base (b > 0 e b ≠ 1) e do logaritmando (> 0), nunca no sinal isolado de x.",
+  "pegadinha": "Rejeitar x = −0,5 por ser negativo ou achar que a base precisa ser maior que 1.",
+  "conhecimento": "A base pode estar entre 0 e 1, e o logaritmo de número maior que 1 nessa base é negativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-06-1",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Inequação logarítmica",
+  "subassunto": "Base entre 0 e 1 com condição de existência",
+  "dificuldade": 5,
+  "raciocinio": "Inverter o sinal ao remover a base 1/2 (obtendo x < 5,5) e cruzar com a condição de existência 2x − 3 > 0 (x > 1,5).",
+  "enunciado": "No conjunto dos números reais, a inequação log de (2x − 3) na base 1/2 > −3 tem como conjunto solução todos os valores de x estritamente inferiores a 5,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Inequação com log é como um corredor entre duas paredes: a desigualdade acha o teto de x, mas a condição de existência impõe o piso mínimo.\nFórmula: Com base b entre 0 e 1, log de a na base b > c vira a < b elevado a c (sinal invertido), junto com a > 0. Serve para delimitar x dos dois lados.\nPasso 1: calcular a potência da base 1/2. (1/2)⁻³ = 2³ = 8.\nPasso 2: inverter o sinal (pois 0 < 1/2 < 1). 2x − 3 < 8 dá 2x < 11, ou seja, x < 5,5.\nPasso 3: impor a condição de existência. 2x − 3 > 0 dá 2x > 3, ou seja, x > 1,5.\nPasso 4: fazer a interseção dos resultados. Fica 1,5 < x < 5,5.\nConclusão: Valores menores ou iguais a 1,5 (como x = 1) não entram na solução. O item erra ao parar em x < 5,5 e esquecer a condição de existência.\nRegra rápida: Em inequação logarítmica, nunca pare no primeiro resultado; cruze sempre com logaritmando > 0.",
+  "pegadinha": "Acertar a inversão do sinal (x < 5,5) e parar ali, esquecendo a condição de existência x > 1,5.",
+  "conhecimento": "A solução de uma inequação logarítmica é sempre a interseção da desigualdade resolvida com a condição de existência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-13-06-2",
+  "materia": "rlm",
+  "aula": "rlm-13",
+  "topico": "Inequação logarítmica",
+  "subassunto": "Comparação de dois logaritmos com base entre 0 e 1",
+  "dificuldade": 5,
+  "raciocinio": "Inverter ≥ para ≤ por causa da base 1/3 (x ≤ 6), impor a condição mais restritiva (x > 2,5) e contar os inteiros em 2,5 < x ≤ 6.",
+  "enunciado": "No conjunto dos números reais, a inequação log de (2x − 5) na base 1/3 ≥ log de (x + 1) na base 1/3 é satisfeita por apenas 4 números inteiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Com base entre 0 e 1, o logaritmo funciona como escada rolante ao contrário: quanto maior o número interno, menor o resultado, invertendo a comparação.\nFórmula: Para 0 < b < 1, log de A na base b ≥ log de B na base b vira A ≤ B, com A > 0 e B > 0. Serve para retirar os logs e achar o intervalo de x.\nPasso 1: inverter ≥ para ≤ (pois 0 < 1/3 < 1). 2x − 5 ≤ x + 1 dá x ≤ 6.\nPasso 2: checar as condições de existência. 2x − 5 > 0 dá x > 2,5 e x + 1 > 0 dá x > −1; vale a mais restritiva, x > 2,5.\nPasso 3: juntar os dois limites. O intervalo solução é 2,5 < x ≤ 6.\nPasso 4: contar os inteiros em 2,5 < x ≤ 6. São 3, 4, 5 e 6 (o 6 entra pelo ≤), somando 4 inteiros.\nConclusão: Apenas 4 inteiros satisfazem a inequação, confirmando o enunciado. Sem inverter o sinal ou sem impor x > 2,5, haveria infinitos inteiros.\nRegra rápida: Base entre 0 e 1 vira o sinal da desigualdade; depois, cruze sempre com a condição de existência mais forte.",
+  "pegadinha": "Achar que “apenas 4” denuncia erro, esquecer de inverter o sinal ≥ ou usar a condição mais frouxa x > −1.",
+  "conhecimento": "Com 0 < base < 1, a desigualdade entre logaritmandos inverte e deve ser cruzada com todas as condições de existência.",
+  "origem": "inedita"
  }
 ];

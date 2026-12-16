@@ -1251,17 +1251,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Declaração Universal",
   "subassunto": "Conteúdo",
   "dificuldade": 5,
-  "raciocinio": "Lembrar de trabalho, férias e instrução, que estão na Declaração.",
-  "enunciado": "Por ter sido escrita logo depois da guerra, a Declaração Universal tratou só dos direitos civis e políticos, deixando os sociais para os Pactos de 1966.",
+  "raciocinio": "Conferir duas coisas: o que o documento diz e que tipo de documento ele é.",
+  "enunciado": "A Declaração Universal reuniu em um só texto direitos civis, políticos e sociais, depois detalhados nos dois Pactos de 1966, que foram adotados, como ela, sem a natureza de tratado.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Declaração reúne os dois grupos no mesmo texto: direitos civis e políticos e direitos econômicos, sociais e culturais. Os Pactos de 1966 depois detalharam cada grupo em um tratado.",
-  "pegadinha": "Confundir a divisão dos Pactos com o conteúdo da Declaração.",
-  "conhecimento": "A Declaração traz direitos civis, políticos e sociais.",
+  "explicacao": "A Declaração é uma resolução e reúne os dois grupos de direitos. Os Pactos de 1966, um de direitos civis e políticos e outro de direitos econômicos, sociais e culturais, são tratados e obrigam os Estados que os ratificam.",
+  "pegadinha": "Conferir o conteúdo e não notar a troca na natureza dos Pactos.",
+  "conhecimento": "Declaração: resolução. Pactos de 1966: tratados.",
   "origem": "inedita"
  },
  {
@@ -1311,17 +1311,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Declaração Universal",
   "subassunto": "Prisão arbitrária",
   "dificuldade": 5,
-  "raciocinio": "Notar os três verbos do art. 9º.",
-  "enunciado": "Manter alguém detido por horas só por desconfiança, sem flagrante nem ordem, não contraria a Declaração Universal, que trata apenas da prisão decorrente de condenação.",
+  "raciocinio": "Perguntar em qual dos dois documentos está cada garantia.",
+  "enunciado": "A Declaração Universal proíbe a prisão, a detenção e o exílio arbitrários e garante, de forma expressa, que a pessoa detida seja conduzida, sem demora, à presença de um juiz.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 9º diz que ninguém será arbitrariamente preso, detido ou exilado. A palavra “detido” alcança também a restrição curta da liberdade, sem condenação.",
-  "pegadinha": "Limitar a proteção à prisão por sentença.",
-  "conhecimento": "A Declaração protege contra prisão, detenção e exílio arbitrários.",
+  "explicacao": "O art. 9º da Declaração só diz que ninguém será arbitrariamente preso, detido ou exilado. A condução sem demora à presença de um juiz está na Convenção Americana (art. 7º, 5) e é a base da audiência de custódia.",
+  "pegadinha": "Atribuir à Declaração uma garantia que está na Convenção Americana.",
+  "conhecimento": "Apresentação do preso ao juiz: Convenção Americana, e não a Declaração.",
   "origem": "inedita"
  },
  {
@@ -1431,17 +1431,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Declaração Universal",
   "subassunto": "Liberdade de associação",
   "dificuldade": 5,
-  "raciocinio": "Ver se houve escolha ou imposição.",
-  "enunciado": "A filiação obrigatória de todos os policiais de uma unidade à associação da categoria é compatível com a Declaração Universal, desde que a entidade defenda os interesses deles.",
+  "raciocinio": "Procurar no artigo a ressalva do final do item.",
+  "enunciado": "A Declaração Universal garante a liberdade de reunião e de associação pacíficas e proíbe que alguém seja obrigado a associar-se, ressalvada a filiação imposta por lei a categorias profissionais.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 20 garante a liberdade de associação e diz que ninguém pode ser obrigado a fazer parte de uma associação. A boa finalidade da entidade não autoriza a obrigação.",
-  "pegadinha": "Aceitar a obrigação por causa do bom objetivo.",
-  "conhecimento": "A liberdade de associação inclui a de não se associar.",
+  "explicacao": "O art. 20 garante a reunião e a associação pacíficas e diz que ninguém pode ser obrigado a fazer parte de uma associação. O texto não traz ressalva para categorias profissionais.",
+  "pegadinha": "Aceitar uma exceção razoável que o texto não prevê.",
+  "conhecimento": "Declaração, art. 20: ninguém é obrigado a se associar, sem exceção escrita.",
   "origem": "inedita"
  },
  {
@@ -1731,17 +1731,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Declaração Universal",
   "subassunto": "Liberdade de expressão",
   "dificuldade": 5,
-  "raciocinio": "Comparar o art. 13, que fala em fronteiras, com o art. 19.",
-  "enunciado": "A liberdade de expressão prevista na Declaração Universal permite transmitir informações e ideias só dentro das fronteiras do país em que a pessoa vive.",
+  "raciocinio": "Separar o que está em cada documento.",
+  "enunciado": "A liberdade de expressão, na Declaração Universal, inclui receber e transmitir informações por quaisquer meios e independentemente de fronteiras, ressalvada a censura prévia de espetáculos para proteger a infância.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 19 garante procurar, receber e transmitir informações e ideias por quaisquer meios e independentemente de fronteiras. O limite territorial não existe no texto.",
-  "pegadinha": "Colar na expressão o limite de fronteiras da regra de residência.",
-  "conhecimento": "A liberdade de expressão vale sem limite de fronteiras.",
+  "explicacao": "O art. 19 da Declaração garante a liberdade de opinião e expressão sem falar em censura prévia. A regra dos espetáculos públicos, para proteger a infância e a adolescência, está na Convenção Americana (art. 13, 4).",
+  "pegadinha": "Misturar a regra da Convenção Americana com o texto da Declaração.",
+  "conhecimento": "Censura prévia de espetáculos: Convenção Americana, art. 13. A Declaração não trata dela.",
   "origem": "inedita"
  },
  {
@@ -1751,17 +1751,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Declaração Universal",
   "subassunto": "Jornada de trabalho",
   "dificuldade": 5,
-  "raciocinio": "Desconfiar de número exato em texto de princípios.",
-  "enunciado": "A Declaração Universal fixa em oito horas diárias o limite da jornada e em trinta dias o período de férias anuais.",
+  "raciocinio": "Desconfiar de números atribuídos à Declaração Universal.",
+  "enunciado": "A Declaração Universal prevê o repouso e o lazer, a limitação razoável das horas de trabalho e as férias remuneradas periódicas, estas com a duração mínima de trinta dias.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Declaração não traz números. O art. 24 garante repouso e lazer, com limitação razoável das horas de trabalho e férias remuneradas periódicas. As quantidades ficam para a lei de cada país.",
-  "pegadinha": "Trazer para a Declaração os números da lei interna.",
-  "conhecimento": "A Declaração fala em limitação razoável, sem números.",
+  "explicacao": "O art. 24 traz o repouso, o lazer, a limitação razoável das horas de trabalho e as férias remuneradas periódicas. Ele não fixa número de dias nem de horas. As quantidades ficam para a lei de cada país.",
+  "pegadinha": "Conferir a lista e aceitar o número colocado no final.",
+  "conhecimento": "A Declaração não fixa jornada em horas nem férias em dias.",
   "origem": "inedita"
  },
  {
@@ -2251,17 +2251,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Convenção Americana",
   "subassunto": "Censura prévia",
   "dificuldade": 5,
-  "raciocinio": "Ver se o controle vem antes ou depois da publicação.",
-  "enunciado": "A Convenção Americana admite que a lei submeta reportagens sobre operações policiais a aprovação prévia de órgão público, se o fim for proteger a segurança nacional.",
+  "raciocinio": "Perguntar se a medida vem antes ou depois da publicação.",
+  "enunciado": "A Convenção Americana veda, em regra, a censura prévia das publicações, mas a admite, desde que prevista em lei, quando necessária para proteger a segurança nacional ou a ordem pública.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 13, 2, não admite censura prévia. A segurança nacional pode justificar responsabilidades posteriores, fixadas em lei, mas nunca a aprovação da notícia antes da divulgação.",
-  "pegadinha": "Usar a segurança nacional para autorizar a censura.",
-  "conhecimento": "Sem censura prévia, só responsabilidades posteriores.",
+  "explicacao": "Para proteger a segurança nacional ou a ordem pública, o art. 13, 2, só permite responsabilidades posteriores, fixadas em lei. Ou seja, a pessoa publica e depois responde por eventual abuso. A única censura prévia admitida é a de espetáculos, para proteger a infância e a adolescência.",
+  "pegadinha": "Trocar a responsabilidade posterior por censura prévia, mantendo os motivos certos.",
+  "conhecimento": "Segurança nacional: responde depois. Censura prévia: só espetáculos e só para proteger crianças e adolescentes.",
   "origem": "inedita"
  },
  {
@@ -2491,17 +2491,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Sistema Interamericano",
   "subassunto": "Adolescente apreendido",
   "dificuldade": 5,
-  "raciocinio": "Ver se o texto abriu exceção. Não abriu.",
-  "enunciado": "A Convenção Americana admite que o menor processado fique na mesma cela dos adultos envolvidos no fato, se isso facilitar a apuração conjunta.",
+  "raciocinio": "Testar o “sem exceção” na regra a que ele se refere.",
+  "enunciado": "A Convenção Americana manda separar dos adultos os menores que possam ser processados e proíbe, sem exceção, que os processados fiquem no mesmo local que os condenados.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 5º, 5, manda separar dos adultos os menores que possam ser processados e levá-los a tribunal especializado, com a maior rapidez possível. A conveniência da apuração não afasta a regra.",
-  "pegadinha": "Aceitar a conveniência da investigação como exceção.",
-  "conhecimento": "Menores separados dos adultos e levados a tribunal especializado.",
+  "explicacao": "A primeira parte está no art. 5º, 5. Já a separação entre processados e condenados admite exceção: o art. 5º, 4, traz a ressalva “salvo em circunstâncias excepcionais”.",
+  "pegadinha": "Estender a regra firme dos menores aos presos processados.",
+  "conhecimento": "Processados e condenados: separados, salvo circunstâncias excepcionais.",
   "origem": "inedita"
  },
  {
@@ -2531,17 +2531,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Sistema Interamericano",
   "subassunto": "Direitos políticos",
   "dificuldade": 5,
-  "raciocinio": "Notar a palavra “exclusivamente” no texto.",
-  "enunciado": "A Convenção Americana permite que a lei restrinja o exercício dos direitos políticos por motivo de condição econômica.",
+  "raciocinio": "Comparar item por item com a lista fechada do art. 23.",
+  "enunciado": "A Convenção Americana admite que a lei regule o exercício dos direitos políticos por motivo de idade, residência, idioma ou instrução, bem como por condenação de juiz competente em processo civil ou penal.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A lista do art. 23, 2, é fechada: idade, nacionalidade, residência, idioma, instrução, capacidade civil ou mental e condenação, por juiz competente, em processo penal. Condição econômica não está nela.",
-  "pegadinha": "Achar que a lista é só de exemplos.",
-  "conhecimento": "A lei só regula os direitos políticos pelos motivos da lista.",
+  "explicacao": "O art. 23, 2, traz uma lista fechada: idade, nacionalidade, residência, idioma, instrução, capacidade civil ou mental e condenação, por juiz competente, em processo penal. A condenação em processo civil não está nela.",
+  "pegadinha": "Conferir os primeiros motivos e não notar a inclusão do processo civil.",
+  "conhecimento": "Direitos políticos na Convenção: condenação só em processo penal.",
   "origem": "inedita"
  },
  {
@@ -2731,17 +2731,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Revisão",
   "subassunto": "Titularidade dos direitos",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se aquele direito combina com uma empresa.",
-  "enunciado": "Como os direitos fundamentais nasceram para proteger o indivíduo, a pessoa jurídica não pode ser titular de nenhum deles.",
+  "raciocinio": "Separar as duas pessoas jurídicas e testar o “nenhum” do final.",
+  "enunciado": "A pessoa jurídica de direito privado é titular dos direitos fundamentais compatíveis com a sua natureza, ao passo que a de direito público, por ser destinatária desses direitos, não pode invocar nenhum deles.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A pessoa jurídica tem os direitos compatíveis com a sua natureza, como a propriedade, o nome e a honra objetiva. Até o Poder Público pode invocar alguns, como o contraditório e a ampla defesa em processo.",
-  "pegadinha": "Passar da origem histórica para uma exclusão total.",
-  "conhecimento": "Pessoa jurídica tem os direitos compatíveis com a sua natureza.",
+  "explicacao": "A primeira parte está certa: a empresa tem, por exemplo, direito ao nome e à propriedade. A segunda está errada, porque o Poder Público também pode invocar alguns direitos, sobretudo os de processo, como o contraditório e a ampla defesa.",
+  "pegadinha": "Aceitar que quem deve respeitar os direitos nunca possa usá-los.",
+  "conhecimento": "Ente público pode invocar direitos processuais, como contraditório e ampla defesa.",
   "origem": "inedita"
  },
  {
@@ -2771,17 +2771,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Revisão",
   "subassunto": "Conteúdo da Convenção Americana",
   "dificuldade": 5,
-  "raciocinio": "Ligar saúde e educação ao Protocolo.",
-  "enunciado": "A Convenção Americana detalha, em capítulo extenso, os direitos econômicos, sociais e culturais, como saúde, previdência e educação.",
+  "raciocinio": "Conferir o modo de cumprir a obrigação: já ou aos poucos.",
+  "enunciado": "A Convenção Americana trata dos direitos econômicos, sociais e culturais em um único artigo, no qual os Estados assumem o compromisso de assegurar, de imediato, a sua plena efetividade.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Convenção trata desses direitos em um só artigo, o 26, que fala em desenvolvimento progressivo. O detalhamento veio no Protocolo Adicional, de 1988. O forte da Convenção são os direitos civis e políticos.",
-  "pegadinha": "Atribuir à Convenção o conteúdo do Protocolo.",
-  "conhecimento": "Direitos sociais: art. 26 da Convenção e Protocolo Adicional.",
+  "explicacao": "É mesmo um só artigo, o 26. Mas ele fala em conseguir a plena efetividade de forma progressiva, na medida dos recursos disponíveis. O detalhamento desses direitos veio depois, no Protocolo Adicional de 1988.",
+  "pegadinha": "Confirmar o artigo único e aceitar a troca de “progressivamente” por “de imediato”.",
+  "conhecimento": "Convenção Americana, art. 26: desenvolvimento progressivo.",
   "origem": "inedita"
  },
  {
@@ -2931,17 +2931,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Pactos Internacionais",
   "subassunto": "Prisão preventiva",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que a gravidade, sozinha, não muda a regra.",
-  "enunciado": "O Pacto dos Direitos Civis e Políticos estabelece a prisão preventiva como regra para quem aguarda julgamento por crime grave.",
+  "raciocinio": "Conferir a regra e, depois, a condição que o texto admite.",
+  "enunciado": "Pelo Pacto dos Direitos Civis e Políticos, a prisão preventiva de quem aguarda julgamento não deve constituir a regra geral, vedado condicionar a soltura a garantias de comparecimento aos atos do processo.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 9º, § 3º, diz que a prisão preventiva de quem aguarda julgamento não deve ser a regra geral, sem exceção para crime grave. A soltura pode depender de garantias de que a pessoa comparecerá aos atos do processo.",
-  "pegadinha": "Inverter a regra nos crimes graves.",
-  "conhecimento": "Preventiva é exceção também no Pacto.",
+  "explicacao": "A regra geral está certa (art. 9º, § 3º). O mesmo dispositivo, porém, permite que a soltura dependa de garantias de que a pessoa comparecerá à audiência e aos demais atos do processo.",
+  "pegadinha": "Achar que a preferência pela liberdade impede qualquer condição.",
+  "conhecimento": "Pacto: preventiva não é regra, mas a soltura pode ter garantias.",
   "origem": "inedita"
  },
  {
@@ -2971,17 +2971,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Pactos Internacionais",
   "subassunto": "Regime penitenciário",
   "dificuldade": 5,
-  "raciocinio": "Buscar a palavra do texto, e não a opinião.",
-  "enunciado": "Segundo o Pacto dos Direitos Civis e Políticos, o objetivo principal do regime penitenciário é o castigo proporcional ao crime cometido.",
+  "raciocinio": "Ver qual finalidade o texto chama de principal.",
+  "enunciado": "No Pacto dos Direitos Civis e Políticos, o regime penitenciário tem por objetivo principal a retribuição pelo crime, sem prejuízo da reforma e da reabilitação moral dos presos, tratadas como objetivo secundário.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 10, § 3º, diz que o regime penitenciário tem como objetivo principal a reforma e a reabilitação moral dos presos. O texto não fala em castigo.",
-  "pegadinha": "Responder pelo senso comum sobre a pena.",
-  "conhecimento": "Objetivo do regime penitenciário no Pacto: reforma e reabilitação.",
+  "explicacao": "A ordem está trocada. O art. 10, § 3º, diz que o objetivo principal do regime penitenciário é a reforma e a reabilitação moral dos presos. O texto não fala em retribuição.",
+  "pegadinha": "Aceitar a reabilitação como algo secundário, porque ela aparece no item.",
+  "conhecimento": "Pacto: objetivo principal da prisão é a reforma e a reabilitação moral.",
   "origem": "inedita"
  },
  {
@@ -3011,17 +3011,17 @@ export const CE_DH: QuestaoCurso[] = [
   "topico": "Pactos Internacionais",
   "subassunto": "Garantias do acusado",
   "dificuldade": 5,
-  "raciocinio": "Comparar com o intérprete, que é gratuito sem essa condição.",
-  "enunciado": "O Pacto dos Direitos Civis e Políticos garante defensor gratuito a todo acusado, ainda que ele tenha meios para pagar advogado.",
+  "raciocinio": "Separar as duas garantias e ver a condição de cada uma.",
+  "enunciado": "O Pacto dos Direitos Civis e Políticos assegura ao acusado sem defensor a designação de um de ofício, sempre que o interesse da justiça o exigir, com gratuidade em todos os casos.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A gratuidade é para quem não tem meios suficientes para remunerar o defensor, sempre que o interesse da justiça exigir (art. 14, § 3º, d). Quem pode pagar tem direito a defensor de sua escolha.",
-  "pegadinha": "Confundir direito à defesa com defesa sempre gratuita.",
-  "conhecimento": "Defensor gratuito no Pacto: para quem não tem meios.",
+  "explicacao": "A designação de ofício está certa (art. 14, § 3º, d). A gratuidade, porém, é só para quem não tem meios suficientes para pagar o defensor.",
+  "pegadinha": "Juntar a designação do defensor com uma gratuidade geral.",
+  "conhecimento": "Defensor de ofício: se a justiça exigir. De graça: só para quem não pode pagar.",
   "origem": "inedita"
  },
  {

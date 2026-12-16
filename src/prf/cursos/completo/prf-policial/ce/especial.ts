@@ -11,17 +11,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes contra a fauna",
   "subassunto": "Transporte de animais silvestres",
   "dificuldade": 5,
-  "raciocinio": "Procurar o verbo da conduta na lista da lei.",
-  "enunciado": "O passageiro que transporta aves silvestres vindas de criadouro não autorizado só responde por crime ambiental se ficar provado que ele mesmo as capturou.",
+  "raciocinio": "Conferir primeiro se a conduta está equiparada; depois, se o aumento vale também para a ameaça local.",
+  "enunciado": "O transporte de aves silvestres provenientes de criadouro não autorizado sujeita o agente às mesmas penas da caça ilegal, aumentadas de metade se a espécie for considerada ameaçada de extinção, ainda que somente no local da infração.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
-  "correta": 1,
+  "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 29, § 1º, III, da Lei 9.605/1998 pune com as mesmas penas quem vende, guarda ou transporta espécimes sem a devida autorização. A captura pode ter sido feita por outra pessoa.",
-  "pegadinha": "Reduzir o crime à caça e à captura.",
-  "conhecimento": "Transportar sem autorização já é crime.",
+  "explicacao": "O art. 29, § 1º, III, da Lei 9.605/1998 pune quem transporta com as mesmas penas de quem caça. O § 4º, I, aumenta a pena de metade para espécie rara ou ameaçada, “ainda que somente no local da infração”. Não é preciso que a ameaça exista no País inteiro.",
+  "pegadinha": "Achar que a espécie precisa estar ameaçada em todo o País ou que só a captura é punida.",
+  "conhecimento": "Transportar sem autorização equivale a caçar; espécie rara ou ameaçada, mesmo só no local, aumenta a pena de metade.",
   "origem": "inedita"
  },
  {
@@ -111,17 +111,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes contra a flora",
   "subassunto": "Incêndio em vegetação",
   "dificuldade": 5,
-  "raciocinio": "Conferir o texto atual do artigo.",
-  "enunciado": "Atear fogo, de propósito, à vegetação da faixa de domínio da rodovia não configura o crime de incêndio da Lei 9.605/1998 quando a área não é floresta.",
+  "raciocinio": "Separar o item em duas partes e testar a palavra “apenas”.",
+  "enunciado": "Provocar incêndio na vegetação rasteira da faixa de domínio de uma rodovia configura o crime de incêndio da Lei nº 9.605/1998, que não se limita às florestas e é punido apenas quando praticado de forma dolosa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Desde a Lei 14.944/2024, o art. 41 pune o incêndio em floresta ou em demais formas de vegetação. A pena é de reclusão de 2 a 4 anos e multa.",
-  "pegadinha": "Usar a redação antiga, que falava em mata ou floresta.",
-  "conhecimento": "Incêndio: floresta ou qualquer outra vegetação.",
+  "explicacao": "O começo está de acordo com a lei: desde a Lei 14.944/2024, o art. 41 alcança a floresta e as demais formas de vegetação. O erro está no fim. O parágrafo único pune também o incêndio culposo, com detenção de seis meses a um ano e multa.",
+  "pegadinha": "Aceitar o item inteiro porque a parte sobre a vegetação está atualizada.",
+  "conhecimento": "Art. 41: incêndio em floresta ou em qualquer vegetação; há forma dolosa e forma culposa.",
   "origem": "inedita"
  },
  {
@@ -151,17 +151,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Poluição",
   "subassunto": "Produto tóxico",
   "dificuldade": 5,
-  "raciocinio": "Ver se a lei descreve a conduta ou um resultado.",
-  "enunciado": "Abandonar tambores de agrotóxico à beira da rodovia só é crime ambiental se ficar provado o dano ao solo, à água ou à saúde de alguém.",
+  "raciocinio": "Duas afirmações ligadas por “mas”: julgar cada uma em separado.",
+  "enunciado": "O abandono de tambores com resíduos de agrotóxico às margens de rodovia, em desacordo com as normas de segurança, é crime ambiental que dispensa a prova de dano efetivo, mas só admite a modalidade dolosa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 56, § 1º, I, da Lei 9.605/1998 pune o próprio ato de abandonar produto tóxico, perigoso ou nocivo. A lei não exige resultado de dano.",
-  "pegadinha": "Pedir um dano que a lei não menciona.",
-  "conhecimento": "Abandonar produto tóxico já é crime.",
+  "explicacao": "O art. 56, § 1º, I, da Lei 9.605/1998 pune o próprio abandono, sem exigir dano. Até aí, tudo certo. Mas o § 3º do mesmo artigo prevê a forma culposa, com detenção de seis meses a um ano e multa.",
+  "pegadinha": "Concordar com a dispensa do dano e não testar a parte sobre o dolo.",
+  "conhecimento": "Art. 56: abandonar produto perigoso é crime, sem precisar de dano; há também a forma culposa.",
   "origem": "inedita"
  },
  {
@@ -231,17 +231,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Outros crimes ambientais",
   "subassunto": "Falta de licença",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que as esferas são independentes.",
-  "enunciado": "O funcionamento de posto de combustível sem a licença ambiental exigida é só infração administrativa, punida com multa e interdição.",
+  "raciocinio": "Conferir se a lei fala em potencial ou em resultado.",
+  "enunciado": "Colocar em funcionamento um posto de combustível sem a licença ambiental exigida constitui crime ambiental, cuja configuração depende da demonstração de que a atividade causou poluição.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 60 da Lei 9.605/1998 define essa conduta como crime. Com a Lei 15.190/2025, a pena passou a ser detenção de 6 meses a 2 anos, ou multa, ou ambas cumulativamente. As sanções administrativas podem ser aplicadas também.",
-  "pegadinha": "Parar na infração administrativa.",
-  "conhecimento": "Funcionar sem licença ambiental: crime do art. 60.",
+  "explicacao": "O art. 60 da Lei 9.605/1998 pune o funcionamento, sem licença, de atividade potencialmente poluidora. Basta o potencial de poluir, que o posto tem. Se houver poluição de verdade, pode surgir outro crime, o do art. 54.",
+  "pegadinha": "Confundir “potencialmente poluidor” com poluição já causada.",
+  "conhecimento": "Art. 60: funcionar sem licença é crime de perigo; não se exige dano.",
   "origem": "inedita"
  },
  {
@@ -331,17 +331,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Uso pessoal",
   "subassunto": "Outras drogas",
   "dificuldade": 5,
-  "raciocinio": "Ver qual é a droga.",
-  "enunciado": "Com a decisão do STF no Tema 506, portar dois gramas de cocaína para uso próprio deixou de ser crime.",
+  "raciocinio": "Ver qual é o alcance da decisão antes de conferir o número.",
+  "enunciado": "No julgamento do Tema 506, o STF afastou a natureza criminal do porte de drogas para consumo pessoal, fixando a presunção de uso em 40 gramas para a maconha e deixando ao juiz a avaliação da quantidade no caso das demais substâncias.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O Tema 506 trata só da maconha. Para as demais drogas, o art. 28 da Lei 11.343/2006 continua sendo crime, sem prisão em flagrante: lavra-se o termo circunstanciado (art. 48, § 2º).",
-  "pegadinha": "Estender a decisão a todas as drogas.",
-  "conhecimento": "Tema 506: só maconha.",
+  "explicacao": "A decisão do STF no Tema 506 alcançou só a maconha. O porte de cocaína, crack e outras drogas para uso próprio continua sendo o crime do art. 28 da Lei de Drogas. Os 40 gramas, ou seis plantas fêmeas, são presunção de uso que admite prova em contrário.",
+  "pegadinha": "O item cita o número certo, 40 gramas, e amplia a decisão para todas as drogas.",
+  "conhecimento": "Tema 506: só maconha deixou de ser crime no porte para uso; as demais drogas seguem no art. 28.",
   "origem": "inedita"
  },
  {
@@ -431,17 +431,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Procedimento",
   "subassunto": "Laudo de constatação",
   "dificuldade": 5,
-  "raciocinio": "Ver em que fase o laudo é pedido.",
-  "enunciado": "Sem o laudo toxicológico definitivo, não se pode lavrar o auto de prisão em flagrante por tráfico.",
+  "raciocinio": "Desconfiar do “desde que” e lembrar se há alternativa na lei.",
+  "enunciado": "Para a lavratura do auto de prisão em flagrante por tráfico de drogas, é suficiente o laudo de constatação da natureza e da quantidade da substância, desde que firmado por perito oficial.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 50, § 1º, da Lei 11.343/2006 diz que basta o laudo de constatação da natureza e da quantidade da droga, firmado por perito oficial ou, na falta dele, por pessoa idônea. O laudo definitivo vem depois.",
-  "pegadinha": "Trocar o laudo inicial pelo definitivo.",
-  "conhecimento": "Flagrante: basta o laudo de constatação.",
+  "explicacao": "O art. 50, § 1º, da Lei 11.343/2006 aceita o laudo de constatação firmado por perito oficial ou, na falta dele, por pessoa idônea. Assim, a assinatura do perito oficial não é condição indispensável. O laudo definitivo fica para depois.",
+  "pegadinha": "A primeira parte é a letra da lei; a exigência do fim elimina a saída que a lei deu.",
+  "conhecimento": "Flagrante por tráfico: laudo de constatação por perito oficial ou, na falta, por pessoa idônea.",
   "origem": "inedita"
  },
  {
@@ -531,17 +531,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Uso pessoal",
   "subassunto": "Penas do art. 28",
   "dificuldade": 5,
-  "raciocinio": "Lembrar as três penas do artigo.",
-  "enunciado": "O crime de porte de droga para uso pessoal não tem pena de prisão, mesmo em caso de reincidência.",
+  "raciocinio": "Identificar a reincidência e aplicar o prazo maior, sem mudar o tipo de pena.",
+  "enunciado": "Na hipótese de reincidência específica no porte de cocaína para consumo pessoal, a prestação de serviços à comunidade pode ser aplicada por até dez meses, continuando vedada a pena privativa de liberdade.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 28 da Lei 11.343/2006 prevê advertência, prestação de serviços à comunidade e medida educativa. A reincidência só aumenta o prazo máximo das medidas, de cinco para dez meses (§ 4º).",
-  "pegadinha": "Supor que a repetição leva à prisão.",
-  "conhecimento": "Art. 28: nunca há pena de prisão.",
+  "explicacao": "O art. 28 da Lei 11.343/2006 não prevê prisão em nenhum caso. A prestação de serviços e o curso educativo duram até cinco meses (§ 3º). Na reincidência, o prazo máximo sobe para dez meses (§ 4º).",
+  "pegadinha": "Trocar cinco por dez meses ou imaginar que o reincidente vai preso.",
+  "conhecimento": "Art. 28: até 5 meses; reincidente, até 10 meses; prisão, nunca.",
   "origem": "inedita"
  },
  {
@@ -551,17 +551,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Tráfico de drogas",
   "subassunto": "Requisitos do privilégio",
   "dificuldade": 5,
-  "raciocinio": "Contar os requisitos da frase.",
-  "enunciado": "Para a redução do tráfico privilegiado, basta que o agente seja primário e tenha bons antecedentes.",
+  "raciocinio": "Conferir a lista e depois testar a frase sobre a ação em curso.",
+  "enunciado": "A redução de pena do tráfico privilegiado exige que o agente seja primário, tenha bons antecedentes, não se dedique a atividades criminosas nem integre organização criminosa, podendo ser negada com base em ação penal ainda em curso.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 33, § 4º, da Lei 11.343/2006 exige também que ele não se dedique a atividades criminosas nem integre organização criminosa. Os quatro requisitos são cumulativos.",
-  "pegadinha": "Parar nos dois primeiros requisitos.",
-  "conhecimento": "Privilégio: quatro requisitos juntos.",
+  "explicacao": "Os quatro requisitos estão no art. 33, § 4º, da Lei de Drogas. O erro está na parte final. No Tema 1139, o STJ decidiu que inquéritos e ações penais em andamento não servem para negar a redução, por causa da presunção de inocência.",
+  "pegadinha": "Reconhecer os quatro requisitos e marcar o item sem ler o final.",
+  "conhecimento": "Tráfico privilegiado: quatro requisitos juntos; processo em curso não afasta a redução (STJ, Tema 1139).",
   "origem": "inedita"
  },
  {
@@ -691,17 +691,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Procedimento",
   "subassunto": "Prazo do inquérito",
   "dificuldade": 5,
-  "raciocinio": "Julgar o prazo e a prorrogação.",
-  "enunciado": "Na Lei de Drogas, o inquérito com indiciado preso termina em 30 dias, prazo que não pode ser prorrogado.",
+  "raciocinio": "Conferir os números e, depois, o alcance da duplicação.",
+  "enunciado": "Na Lei de Drogas, o inquérito policial deve ser concluído em 30 dias, se o indiciado estiver preso, e em 90 dias, se estiver solto, podendo o juiz duplicar apenas o segundo desses prazos.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 51 da Lei 11.343/2006 fixa 30 dias para o preso e 90 para o solto. O juiz pode duplicar os dois prazos, ouvido o MP, a pedido justificado do delegado.",
-  "pegadinha": "Aceitar o prazo certo e não ver a duplicação.",
-  "conhecimento": "Drogas: 30 preso, 90 solto, e pode dobrar.",
+  "explicacao": "Os prazos estão certos: 30 dias para o preso e 90 para o solto (art. 51 da Lei 11.343/2006). Mas o parágrafo único permite duplicar os dois. O juiz decide, depois de ouvir o Ministério Público, a pedido justificado da polícia judiciária.",
+  "pegadinha": "Achar que o prazo do preso não pode ser duplicado, como se a prisão impedisse a prorrogação.",
+  "conhecimento": "Drogas: 30 dias (preso) e 90 (solto); os dois podem ser duplicados.",
   "origem": "inedita"
  },
  {
@@ -791,17 +791,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Outros crimes",
   "subassunto": "Financiador e informante",
   "dificuldade": 5,
-  "raciocinio": "Pensar em quem sustenta o crime.",
-  "enunciado": "Quem custeia a compra das drogas de um grupo recebe pena menor que a do traficante, por não ter contato com a droga.",
+  "raciocinio": "Colocar as três penas mínimas em ordem e comparar com o texto.",
+  "enunciado": "Quem custeia a compra de drogas de um grupo, sem participar da venda, responde por crime próprio da Lei de Drogas, cuja pena mínima é superior à da associação para o tráfico e igual à do tráfico do art. 33, caput.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 36 da Lei 11.343/2006 pune quem financia ou custeia o tráfico com reclusão de 8 a 20 anos, mais que os 5 a 15 anos do art. 33. O informante que não integra o grupo responde pelo art. 37, com 2 a 6 anos.",
-  "pegadinha": "Ver o financiador como simples ajudante.",
-  "conhecimento": "Financiar: 8 a 20 anos. Informar: 2 a 6 anos.",
+  "explicacao": "O financiamento está no art. 36 da Lei 11.343/2006, com reclusão de 8 a 20 anos. O tráfico do art. 33 vai de 5 a 15 anos, e a associação do art. 35, de 3 a 10. A pena mínima do financiador é maior que as outras duas.",
+  "pegadinha": "Acertar que o crime é autônomo e não conferir a comparação entre as penas.",
+  "conhecimento": "Mínimas: associação, 3 anos; tráfico, 5; financiamento, 8.",
   "origem": "inedita"
  },
  {
@@ -811,17 +811,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Abuso de autoridade",
   "subassunto": "Finalidade específica",
   "dificuldade": 5,
-  "raciocinio": "Procurar a intenção do policial.",
-  "enunciado": "O policial que, de boa-fé, retém um veículo com base em interpretação da lei depois considerada errada comete abuso de autoridade na forma culposa.",
+  "raciocinio": "Ver se a lei prevê a forma culposa; sem previsão, ela não existe.",
+  "enunciado": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade, mas o agente público responde a título de culpa se a interpretação por ele adotada for depois considerada errada pelo tribunal.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Lei 13.869/2019 exige finalidade específica: prejudicar alguém, beneficiar a si ou a terceiro, capricho ou satisfação pessoal (art. 1º, § 1º). A divergência na interpretação da lei não é abuso (§ 2º), e não existe abuso culposo.",
-  "pegadinha": "Chamar de crime todo erro do agente.",
-  "conhecimento": "Abuso: sempre doloso e com finalidade específica.",
+  "explicacao": "O art. 1º, § 2º, da Lei 13.869/2019 diz que a divergência de interpretação não configura abuso. E a lei não traz nenhum crime culposo: o § 1º exige a finalidade específica de prejudicar, de obter benefício ou de agir por capricho ou satisfação pessoal.",
+  "pegadinha": "Trocar o dolo com finalidade específica por uma responsabilidade por culpa que não existe na lei.",
+  "conhecimento": "Abuso de autoridade: só doloso e com finalidade específica; divergência de interpretação não é crime.",
   "origem": "inedita"
  },
  {
@@ -851,17 +851,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Abuso de autoridade",
   "subassunto": "Ação penal",
   "dificuldade": 5,
-  "raciocinio": "Perguntar para que serve o prazo.",
-  "enunciado": "Nos crimes de abuso de autoridade, a vítima deve representar contra o agente em seis meses, sob pena de o Ministério Público não poder denunciar.",
+  "raciocinio": "Conferir três dados em separado: tipo de ação, prazo e começo da contagem.",
+  "enunciado": "Os crimes de abuso de autoridade são de ação penal pública incondicionada, admitindo-se a ação privada subsidiária, que deve ser proposta em três meses, contados do esgotamento do prazo para o oferecimento da denúncia.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 3º da Lei 13.869/2019 prevê ação penal pública incondicionada: o MP não depende da vítima. Os seis meses são o prazo da queixa subsidiária, quando o MP fica inerte.",
-  "pegadinha": "Ligar o prazo de seis meses à representação.",
-  "conhecimento": "Abuso: incondicionada; seis meses, só na subsidiária.",
+  "explicacao": "A ação é mesmo pública incondicionada, e a queixa subsidiária cabe quando o Ministério Público fica inerte. O prazo, porém, é de seis meses, contados do fim do prazo da denúncia (art. 3º, § 2º, da Lei 13.869/2019).",
+  "pegadinha": "O item acerta a ação e o início da contagem e troca só o número.",
+  "conhecimento": "Abuso de autoridade: ação pública incondicionada; queixa subsidiária em 6 meses.",
   "origem": "inedita"
  },
  {
@@ -1271,17 +1271,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Tortura",
   "subassunto": "Omissão",
   "dificuldade": 5,
-  "raciocinio": "Ver se havia o dever de agir.",
-  "enunciado": "O agente público que tem o dever de evitar a tortura e se omite responde só por infração administrativa, porque não praticou a violência.",
+  "raciocinio": "Depois de achar a pena, conferir se a regra do regime tem exceção.",
+  "enunciado": "O agente público que se omite diante da tortura, quando tinha o dever de evitá-la ou de apurá-la, comete crime punido com detenção, e o início do cumprimento da pena deve ocorrer em regime fechado.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 1º, § 2º, da Lei 9.455/1997 pune como crime a omissão de quem tinha o dever de evitar ou apurar a tortura. A punição administrativa pode existir ao lado da penal.",
-  "pegadinha": "Achar que só a ação é punida.",
-  "conhecimento": "Omitir-se diante da tortura é crime.",
+  "explicacao": "A omissão é mesmo crime, com detenção de um a quatro anos (art. 1º, § 2º, da Lei 9.455/1997). Mas o § 7º, ao tratar do regime inicial fechado, deixa essa hipótese de fora: “salvo a hipótese do § 2º”.",
+  "pegadinha": "Aplicar ao omisso a regra de regime que a lei reservou a quem tortura.",
+  "conhecimento": "Tortura por omissão: detenção de 1 a 4 anos, sem regime inicial fechado obrigatório.",
   "origem": "inedita"
  },
  {
@@ -1391,17 +1391,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Tortura",
   "subassunto": "Aumento de pena",
   "dificuldade": 5,
-  "raciocinio": "Conferir o número.",
-  "enunciado": "A pena da tortura é aumentada quando a vítima tem mais de 55 anos, pela proteção especial dada à pessoa idosa.",
+  "raciocinio": "Verificar se a segunda hipótese tem o mesmo aumento da primeira.",
+  "enunciado": "A pena da tortura é aumentada de um sexto a um terço quando a vítima é gestante, pessoa com deficiência, adolescente ou maior de 60 anos, e é aplicada em dobro quando o crime é cometido mediante sequestro.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 1º, § 4º, II, da Lei 9.455/1997 fala em maior de 60 anos. A lista traz ainda criança, adolescente, gestante e pessoa com deficiência.",
-  "pegadinha": "Trocar a idade prevista na lei.",
-  "conhecimento": "Tortura: aumento para maior de 60 anos.",
+  "explicacao": "A lista de vítimas está certa (art. 1º, § 4º, II, da Lei 9.455/1997). O sequestro também aparece no § 4º, no inciso III, com o mesmo aumento de um sexto a um terço. A lei não prevê pena em dobro para esse caso.",
+  "pegadinha": "Conferir a lista de vítimas e deixar passar o “em dobro” do final.",
+  "conhecimento": "Tortura, aumento de 1/6 a 1/3: agente público, vítimas especiais e sequestro.",
   "origem": "inedita"
  },
  {
@@ -1671,17 +1671,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Abuso de autoridade",
   "subassunto": "Direito ao silêncio",
   "dificuldade": 5,
-  "raciocinio": "Ver se a pessoa já fez a escolha.",
-  "enunciado": "Se o preso decidir ficar calado, o delegado pode continuar as perguntas, desde que registre no termo cada recusa em responder.",
+  "raciocinio": "Procurar no artigo se a segunda situação também está na lista.",
+  "enunciado": "Comete abuso de autoridade quem prossegue com o interrogatório de pessoa que decidiu exercer o direito ao silêncio, mas não quem prossegue com o interrogatório de quem optou por ser assistido por advogado que ainda não chegou à delegacia.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 15, parágrafo único, I, da Lei 13.869/2019 pune quem prossegue com o interrogatório de quem decidiu exercer o direito ao silêncio. O registro da recusa não autoriza insistir.",
-  "pegadinha": "Achar que anotar a recusa resolve.",
-  "conhecimento": "Escolheu o silêncio: o interrogatório para.",
+  "explicacao": "O art. 15, parágrafo único, da Lei 13.869/2019 pune as duas condutas. O inciso I trata de quem escolheu o silêncio. O inciso II, de quem optou por advogado ou defensor público e é interrogado sem a presença dele.",
+  "pegadinha": "Achar que o atraso do advogado autoriza a continuar o interrogatório.",
+  "conhecimento": "Silêncio escolhido ou advogado escolhido e ausente: o interrogatório para.",
   "origem": "inedita"
  },
  {
@@ -2011,17 +2011,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Estatuto do Desarmamento",
   "subassunto": "Posse e porte",
   "dificuldade": 5,
-  "raciocinio": "Perguntar onde a arma estava.",
-  "enunciado": "A diferença entre posse irregular e porte ilegal está no registro: com arma registrada há posse e, sem registro, há porte.",
+  "raciocinio": "Lembrar quantos artigos tratam de cada tipo de arma.",
+  "enunciado": "A distinção entre posse irregular e porte ilegal, que o Estatuto do Desarmamento faz para a arma de fogo de uso permitido com base no local em que ela é mantida, não se repete para a arma de uso restrito, cuja posse e cujo porte estão no mesmo tipo penal.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
-  "correta": 1,
+  "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A diferença está no lugar e na forma de ter a arma. A posse é mantê-la em casa ou no local de trabalho de que se é titular ou responsável; o porte é levá-la fora desses locais.",
-  "pegadinha": "Trocar o critério do lugar pelo do registro.",
-  "conhecimento": "Em casa: posse. Na rua: porte.",
+  "explicacao": "Para a arma de uso permitido há dois crimes: a posse em casa ou no trabalho (art. 12) e o porte (art. 14). Para a arma de uso restrito, o art. 16 reúne tudo: possuir, deter, portar, transportar e outras condutas têm a mesma pena, de três a seis anos.",
+  "pegadinha": "Procurar um crime mais leve para quem guarda arma de uso restrito em casa.",
+  "conhecimento": "Uso permitido: posse (art. 12) e porte (art. 14). Uso restrito: posse e porte no art. 16.",
   "origem": "inedita"
  },
  {
@@ -2051,17 +2051,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Estatuto do Desarmamento",
   "subassunto": "Registro e porte",
   "dificuldade": 5,
-  "raciocinio": "Ver qual autorização a pessoa tem.",
-  "enunciado": "O registro da arma em nome do motorista não o autoriza a levá-la no veículo em viagem de trabalho.",
+  "raciocinio": "Separar onde o documento vale e o que ele permite fazer.",
+  "enunciado": "O certificado de registro de arma de fogo, expedido pela Polícia Federal após autorização do Sinarm, vale em todo o território nacional, mas não autoriza o motorista empregado a manter a arma no caminhão da empresa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O registro permite manter a arma em casa ou no local de trabalho de que a pessoa é titular ou responsável. Para levá-la na rua ou no veículo é preciso autorização de porte.",
-  "pegadinha": "Confundir o registro com o porte.",
-  "conhecimento": "Registro guarda; porte leva.",
+  "explicacao": "O art. 5º da Lei 10.826/2003 dá validade nacional ao registro. Ele só permite guardar a arma em casa ou no local de trabalho de quem é titular ou responsável legal pela empresa. O empregado não é, e o caminhão em viagem não é residência.",
+  "pegadinha": "Confundir a validade nacional do registro com permissão para circular armado.",
+  "conhecimento": "Registro: vale no País todo, mas só para guardar a arma; para circular, é preciso porte.",
   "origem": "inedita"
  },
  {
@@ -2131,17 +2131,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Estatuto do Desarmamento",
   "subassunto": "Disparo de arma de fogo",
   "dificuldade": 5,
-  "raciocinio": "Separar levar a arma de usá-la.",
-  "enunciado": "Quem tem porte regular não comete crime ao atirar para cima em via pública para comemorar, pois a arma está legalizada.",
+  "raciocinio": "Julgar a primeira parte pelo porte e a segunda pela ressalva da lei.",
+  "enunciado": "O disparo de arma de fogo em via pública é crime ainda que o atirador tenha porte regular, mas a conduta deixa de ser punida pelo art. 15 do Estatuto do Desarmamento quando tem por finalidade a prática de outro crime.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
-  "correta": 1,
+  "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 15 da Lei 10.826/2003 pune disparar arma em lugar habitado ou em via pública, se não houver a finalidade de outro crime. O porte regular não autoriza o disparo.",
-  "pegadinha": "Achar que o porte libera o uso em qualquer situação.",
-  "conhecimento": "Porte não autoriza disparo em via pública.",
+  "explicacao": "O porte autoriza a andar armado, não a atirar para o alto. O art. 15 da Lei 10.826/2003 pune o disparo, “desde que essa conduta não tenha como finalidade a prática de outro crime”. Se a intenção era matar, por exemplo, o agente responde pelo homicídio, tentado ou consumado.",
+  "pegadinha": "Esquecer a ressalva do final do art. 15 ou achar que o porte libera o disparo.",
+  "conhecimento": "Art. 15: disparo em local habitado ou via pública é crime, salvo se for meio para outro crime.",
   "origem": "inedita"
  },
  {
@@ -2231,17 +2231,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Estatuto do Desarmamento",
   "subassunto": "Entrega a adolescente",
   "dificuldade": 5,
-  "raciocinio": "Procurar “ainda que gratuitamente”.",
-  "enunciado": "Entregar de graça munição de uso permitido a um adolescente não é crime do Estatuto do Desarmamento, porque não houve venda.",
+  "raciocinio": "Ver quem recebeu a munição antes de olhar o tipo dela.",
+  "enunciado": "Entregar gratuitamente a adolescente munição de uso permitido é crime do Estatuto do Desarmamento, punido com a mesma pena do porte ilegal de arma de fogo de uso permitido.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 16, § 1º, V, da Lei 10.826/2003 pune quem vende, entrega ou fornece, ainda que gratuitamente, arma, acessório, munição ou explosivo a criança ou adolescente.",
-  "pegadinha": "Ler só o verbo “vender”.",
-  "conhecimento": "Entregar a menor, mesmo de graça, é crime.",
+  "explicacao": "A entrega de graça já basta para o crime. Mas a conduta está no art. 16, § 1º, V, da Lei 10.826/2003, com reclusão de três a seis anos. O porte de arma de uso permitido (art. 14) tem pena de dois a quatro anos.",
+  "pegadinha": "Olhar para “munição de uso permitido” e aplicar a pena do art. 14.",
+  "conhecimento": "Arma ou munição entregue a criança ou adolescente: pena do art. 16, de 3 a 6 anos, mesmo de graça.",
   "origem": "inedita"
  },
  {
@@ -2291,17 +2291,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes do ECA",
   "subassunto": "Comunicação da apreensão",
   "dificuldade": 5,
-  "raciocinio": "Conferir a quem e quando se avisou.",
-  "enunciado": "A autoridade policial que apreende adolescente em flagrante cumpre a lei se avisar o juiz no dia seguinte, ficando a comunicação à família a seu critério.",
+  "raciocinio": "Separar o dever da consequência e conferir os dois.",
+  "enunciado": "A apreensão de adolescente em flagrante de ato infracional deve ser comunicada de imediato ao juiz competente e à família do apreendido ou à pessoa por ele indicada, e a falta dessa comunicação pela autoridade policial é punida como infração administrativa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 231 do ECA pune quem deixa de comunicar imediatamente a apreensão ao juiz e à família ou à pessoa indicada pelo adolescente. A lei exige as duas comunicações, sem demora.",
-  "pegadinha": "Aceitar o aviso tardio e só ao juiz.",
-  "conhecimento": "Comunicação imediata: juiz e família.",
+  "explicacao": "O dever de comunicar está certo (art. 107 do ECA). Só que a falta da comunicação é crime, e não infração administrativa: o art. 231 prevê detenção de seis meses a dois anos para a autoridade policial que deixa de fazê-la.",
+  "pegadinha": "Reconhecer o dever e aceitar a natureza errada da punição.",
+  "conhecimento": "Não comunicar a apreensão ao juiz e à família é crime do ECA (art. 231).",
   "origem": "inedita"
  },
  {
@@ -2371,17 +2371,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes do ECA",
   "subassunto": "Bebida alcoólica",
   "dificuldade": 5,
-  "raciocinio": "Separar a venda do consumo.",
-  "enunciado": "A pena de quem vende bebida alcoólica a adolescente é maior quando ele chega a consumir o produto.",
+  "raciocinio": "Ver o que consuma o crime e o que só aumenta a pena.",
+  "enunciado": "O crime de vender bebida alcoólica a adolescente consuma-se ainda que o produto não seja ingerido; havendo o consumo, a pena é aumentada de um terço até a metade.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A Lei 15.234/2025 incluiu no art. 243 do ECA o aumento de 1/3 até a metade se a vítima usar ou consumir o produto. Sem o consumo, o crime já existe, com detenção de 2 a 4 anos e multa.",
-  "pegadinha": "Achar que o consumo não muda nada.",
-  "conhecimento": "Vendeu: crime. Consumiu: pena maior.",
+  "explicacao": "O art. 243 do ECA pune a venda e a entrega, com detenção de dois a quatro anos e multa. O consumo não é necessário para haver crime. Se ele ocorre, aplica-se o aumento de um terço até a metade, criado pela Lei 15.234/2025.",
+  "pegadinha": "Achar que o crime depende do consumo ou desconhecer o aumento criado em 2025.",
+  "conhecimento": "Art. 243: vender já é crime; se a vítima consome, aumento de 1/3 até 1/2.",
   "origem": "inedita"
  },
  {
@@ -2551,17 +2551,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes do ECA",
   "subassunto": "Bebida alcoólica gratuita",
   "dificuldade": 5,
-  "raciocinio": "Ler todos os verbos do artigo.",
-  "enunciado": "Servir cerveja de graça a um adolescente de 16 anos é só infração administrativa, pois o crime do ECA exige a venda da bebida.",
+  "raciocinio": "Conferir a gratuidade e, depois, se há previsão de culpa.",
+  "enunciado": "Servir cerveja, ainda que gratuitamente, a adolescente de 16 anos é crime previsto no ECA, punível também na forma culposa quando o agente deixa de conferir a idade do cliente.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 243 do ECA pune vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente. A pena é de detenção de 2 a 4 anos e multa, se não houver crime mais grave.",
-  "pegadinha": "Reduzir o crime à venda.",
-  "conhecimento": "Servir de graça também é crime.",
+  "explicacao": "O art. 243 do ECA alcança quem vende, fornece ou serve, “ainda que gratuitamente”. Mas a lei não prevê a forma culposa. Sem previsão expressa, só há crime se o agente sabe que é adolescente ou assume esse risco.",
+  "pegadinha": "Aceitar a forma culposa porque o descuido do vendedor parece grave.",
+  "conhecimento": "Crime culposo só existe se a lei disser; o art. 243 do ECA só pune o dolo.",
   "origem": "inedita"
  },
  {
@@ -2591,17 +2591,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Identificação criminal",
   "subassunto": "Civilmente identificado",
   "dificuldade": 5,
-  "raciocinio": "Procurar uma das exceções do art. 3º.",
-  "enunciado": "Todo preso em flagrante deve passar pela identificação criminal, mesmo que apresente CNH válida e sem dúvida sobre os seus dados.",
+  "raciocinio": "Partir da regra e procurar no caso o fato que aciona a exceção.",
+  "enunciado": "O preso em flagrante que apresenta carteira de habilitação válida e sem rasura pode, ainda assim, ser submetido à identificação criminal, se constar de registros policiais o uso de outros nomes por ele.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
-  "correta": 1,
+  "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A CF (art. 5º, LVIII) e a Lei 12.037/2009 protegem o civilmente identificado, salvo nos casos previstos em lei. A CNH é documento público que serve para identificar (art. 2º, VI).",
-  "pegadinha": "Ligar o flagrante à identificação automática.",
-  "conhecimento": "Documento regular: em regra, sem identificação criminal.",
+  "explicacao": "A regra é não identificar criminalmente quem já tem identificação civil (CF, art. 5º, LVIII). Uma das exceções está no art. 3º, V, da Lei 12.037/2009: registros policiais com outros nomes ou qualificações diferentes. O documento em ordem não impede a medida nesse caso.",
+  "pegadinha": "Parar na regra da CF e esquecer a lista de exceções da lei.",
+  "conhecimento": "Documento válido afasta a identificação criminal, salvo as hipóteses do art. 3º, como o uso de outros nomes.",
   "origem": "inedita"
  },
  {
@@ -2811,17 +2811,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Infiltração de agentes",
   "subassunto": "Excessos do infiltrado",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se ele tinha outra saída.",
-  "enunciado": "O policial infiltrado com autorização judicial não responde por nenhum crime praticado durante a infiltração, pois a ordem do juiz o protege.",
+  "raciocinio": "Conferir as duas metades: a proteção e o limite dela.",
+  "enunciado": "O agente infiltrado não é punido pelo crime que pratica no curso da investigação quando dele não se podia exigir conduta diversa, mas responde pelos excessos se não guardar proporcionalidade com a finalidade da apuração.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
-  "correta": 1,
+  "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A lei só afasta a punição quando não se podia exigir dele outra conduta (art. 13, parágrafo único, da Lei 12.850/2013). Pelos excessos desproporcionais ele responde, como em uma agressão gratuita.",
-  "pegadinha": "Ver na autorização uma licença sem limites.",
-  "conhecimento": "Infiltrado responde pelos excessos.",
+  "explicacao": "O art. 13 da Lei 12.850/2013 manda o agente agir com proporcionalidade e responder pelos excessos. O parágrafo único afasta a punição quando era inexigível outra conduta. A autorização judicial, sozinha, não libera qualquer crime.",
+  "pegadinha": "Imaginar proteção total ou, no outro extremo, punição por todo crime praticado.",
+  "conhecimento": "Infiltrado: sem punição se inexigível outra conduta; responde pelo excesso desproporcional.",
   "origem": "inedita"
  },
  {
@@ -3049,19 +3049,19 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "materia": "especial",
   "aula": "especial-06",
   "topico": "Colaboração premiada",
-  "subassunto": "Provas de confirmação",
+  "subassunto": "Papel do juiz no acordo de colaboração",
   "dificuldade": 5,
-  "raciocinio": "Procurar a outra prova.",
-  "enunciado": "As declarações do colaborador precisam de confirmação por outras provas para sustentar uma condenação.",
+  "raciocinio": "Separar dois momentos: a negociação e a homologação.",
+  "enunciado": "Na colaboração premiada, o juiz não participa das negociações entre as partes, mas pode recusar a homologação da proposta que não atenda aos requisitos legais, devolvendo-a para as adequações necessárias.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 4º, § 16, III, da Lei 12.850/2013 proíbe a sentença condenatória baseada só nelas. A colaboração é meio de obtenção de prova: indica o caminho, mas não basta sozinha.",
-  "pegadinha": "Tratar a delação como prova completa.",
-  "conhecimento": "Delação precisa de confirmação.",
+  "explicacao": "O art. 4º, § 6º, da Lei 12.850/2013 afasta o juiz das negociações, para manter a sua imparcialidade. Depois, ele confere se o acordo é legal, regular e voluntário. Se faltar requisito, o § 8º permite recusar e devolver às partes.",
+  "pegadinha": "Pensar que o juiz ajuda a negociar ou que ele é obrigado a homologar o que recebe.",
+  "conhecimento": "Colaboração: o juiz não negocia; ele homologa ou devolve para ajuste.",
   "origem": "inedita"
  },
  {
@@ -3071,17 +3071,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Colaboração premiada",
   "subassunto": "Requisitos",
   "dificuldade": 5,
-  "raciocinio": "Conferir a vontade e o resultado.",
-  "enunciado": "Basta a vontade livre do colaborador para que ele tenha direito aos benefícios da lei, ainda que nada do que disse traga resultado.",
+  "raciocinio": "Ver se a palavra usada no item é a da lei ou uma parecida.",
+  "enunciado": "Os benefícios da colaboração premiada dependem de colaboração efetiva, da qual resulte ao menos um dos resultados previstos em lei, e exigem que a iniciativa do acordo tenha partido espontaneamente do próprio investigado.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 4º da Lei 12.850/2013 exige colaboração efetiva e voluntária. Dela deve vir ao menos um resultado, como identificar coautores ou recuperar o produto do crime.",
-  "pegadinha": "Esquecer a efetividade.",
-  "conhecimento": "Colaboração: voluntária e efetiva.",
+  "explicacao": "O art. 4º da Lei 12.850/2013 exige colaboração efetiva e voluntária, com pelo menos um resultado. Voluntária quer dizer sem coação. Espontânea quer dizer por ideia própria, o que a lei não pede: a proposta pode vir da polícia, do Ministério Público ou do advogado.",
+  "pegadinha": "Tratar “voluntária” e “espontânea” como se fossem a mesma coisa.",
+  "conhecimento": "Colaboração: basta ser voluntária; não precisa ser espontânea.",
   "origem": "inedita"
  },
  {
@@ -3151,17 +3151,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Facção criminosa",
   "subassunto": "Atos preparatórios",
   "dificuldade": 5,
-  "raciocinio": "Procurar regra especial na lei.",
-  "enunciado": "Os atos preparatórios do domínio social estruturado não são punidos, pois a lei penal só alcança quem inicia a execução do crime.",
+  "raciocinio": "Confirmar a exceção e, em seguida, a pena aplicada a ela.",
+  "enunciado": "A Lei nº 15.358/2026 pune os atos preparatórios do domínio social estruturado praticados com propósito inequívoco de consumar o crime, aplicando a eles a mesma pena do crime consumado.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Lei 15.358/2026 abriu exceção: com propósito inequívoco de consumar o crime, aplica-se a pena do consumado reduzida de 1/3 até a metade (art. 2º, § 5º).",
-  "pegadinha": "Usar a regra geral sem ver a exceção.",
-  "conhecimento": "Domínio social: a preparação é punida.",
+  "explicacao": "A lei pune mesmo esses atos preparatórios, o que é exceção no Direito Penal. A pena, porém, não é igual: é a do crime consumado reduzida de um terço até a metade (art. 2º, § 5º).",
+  "pegadinha": "Reconhecer a exceção e não notar que falta a redução da pena.",
+  "conhecimento": "Atos preparatórios do domínio social estruturado: punidos, com redução de 1/3 até 1/2.",
   "origem": "inedita"
  },
  {
@@ -3751,17 +3751,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes hediondos",
   "subassunto": "Fiança e liberdade",
   "dificuldade": 5,
-  "raciocinio": "Separar fiança de liberdade provisória.",
-  "enunciado": "A proibição de fiança nos crimes hediondos obriga o juiz a manter preso o acusado até o fim do processo.",
+  "raciocinio": "Separar fiança de liberdade provisória: são coisas diferentes.",
+  "enunciado": "Os crimes hediondos são inafiançáveis, e essa vedação, prevista na própria CF, impede a concessão de liberdade provisória ao preso em flagrante, ainda que ausentes os motivos da prisão preventiva.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A lei veda a fiança, e não a liberdade provisória. Sem os requisitos da preventiva (art. 312 do CPP), o acusado responde solto, sem pagar fiança.",
-  "pegadinha": "Tirar da falta de fiança uma prisão automática.",
-  "conhecimento": "Sem fiança, mas com liberdade possível.",
+  "explicacao": "A fiança é mesmo proibida (CF, art. 5º, XLIII). Mas a liberdade provisória sem fiança é possível. Desde a Lei 11.464/2007, a Lei 8.072/1990 não a proíbe mais, e o STF não aceita prisão automática. Sem motivo para a preventiva, o juiz solta, com ou sem outras cautelares.",
+  "pegadinha": "Tirar da proibição da fiança uma proibição de soltar que não existe.",
+  "conhecimento": "Hediondo: sem fiança, mas com liberdade provisória possível.",
   "origem": "inedita"
  },
  {
@@ -3771,17 +3771,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes hediondos",
   "subassunto": "Rol taxativo",
   "dificuldade": 5,
-  "raciocinio": "Procurar o crime na lista, sem julgar a crueldade.",
-  "enunciado": "Um crime muito grave, mas fora da lista da Lei 8.072/1990, não pode ser tratado como hediondo por decisão do juiz.",
+  "raciocinio": "Testar as duas proibições: incluir e excluir.",
+  "enunciado": "O sistema adotado pela Lei nº 8.072/1990 impede o juiz tanto de considerar hediondo crime que não esteja no rol legal quanto de afastar, pela pouca gravidade do caso concreto, a hediondez de crime nele previsto.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O rol é taxativo: só a lei diz quais crimes são hediondos ou equiparados. Não cabe analogia contra o acusado.",
-  "pegadinha": "Medir a hediondez pela gravidade do caso.",
-  "conhecimento": "Fora da lista, não é hediondo.",
+  "explicacao": "Vale o critério legal: é hediondo o que a lei lista, nada mais e nada menos. O juiz não acrescenta crimes ao rol, por mais graves que sejam. Também não retira um crime listado porque o caso parece leve.",
+  "pegadinha": "Aceitar só a metade mais conhecida, a de que o juiz não pode acrescentar.",
+  "conhecimento": "Critério legal: quem diz o que é hediondo é a lei, nos dois sentidos.",
   "origem": "inedita"
  },
  {
@@ -3791,17 +3791,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes hediondos",
   "subassunto": "Equiparados",
   "dificuldade": 5,
-  "raciocinio": "Conferir os três nomes.",
-  "enunciado": "São equiparados a hediondos a tortura, o tráfico de drogas e o racismo.",
+  "raciocinio": "Conferir cada proibição da lista; a última é a que não pertence a ela.",
+  "enunciado": "A CF submete a tortura, o tráfico ilícito de drogas e o terrorismo ao mesmo tratamento dos crimes hediondos, considerando todos eles inafiançáveis, insuscetíveis de graça ou anistia e imprescritíveis.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Os equiparados são a tortura, o tráfico de drogas e o terrorismo (art. 5º, XLIII, da CF e art. 2º da Lei 8.072/1990). O racismo é inafiançável e imprescritível, mas não é equiparado a hediondo.",
-  "pegadinha": "Trocar o terrorismo pelo racismo.",
-  "conhecimento": "3T: tortura, tráfico e terrorismo.",
+  "explicacao": "O art. 5º, XLIII, da CF proíbe fiança, graça e anistia para esses crimes, mas não fala em imprescritibilidade. Só são imprescritíveis o racismo (XLII) e a ação de grupos armados contra a ordem constitucional (XLIV).",
+  "pegadinha": "Juntar em uma lista só as proibições de incisos diferentes da CF.",
+  "conhecimento": "Hediondos e equiparados prescrevem; racismo e ação de grupos armados, não.",
   "origem": "inedita"
  },
  {
@@ -3811,17 +3811,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes hediondos",
   "subassunto": "Roubo com arma de uso permitido",
   "dificuldade": 5,
-  "raciocinio": "Ver se a arma é de fogo.",
-  "enunciado": "O roubo com revólver de uso permitido é hediondo, ainda que ninguém fique ferido.",
+  "raciocinio": "Passar o caso da faca pelas três hipóteses e ver que nenhuma se encaixa.",
+  "enunciado": "O roubo com emprego de arma de fogo de uso permitido é hediondo, ao passo que o roubo com emprego de faca, do qual resulte lesão corporal leve e sem restrição da liberdade da vítima, não integra o rol da Lei nº 8.072/1990.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 1º, II, “b”, da Lei 8.072/1990 inclui o roubo com arma de fogo de uso permitido, restrito ou proibido. A lesão grave e a morte são outra hipótese da lista.",
-  "pegadinha": "Exigir arma restrita ou vítima ferida.",
-  "conhecimento": "Roubo com qualquer arma de fogo: hediondo.",
+  "explicacao": "O art. 1º, II, da lei traz três casos de roubo: com restrição da liberdade da vítima, com arma de fogo e com resultado lesão grave ou morte. A arma branca aumenta a pena do roubo, mas não o torna hediondo. A lesão leve também não.",
+  "pegadinha": "Achar que qualquer arma torna o roubo hediondo.",
+  "conhecimento": "Roubo hediondo: arma de fogo, restrição da liberdade, lesão grave ou morte.",
   "origem": "inedita"
  },
  {
@@ -3911,17 +3911,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Crimes hediondos",
   "subassunto": "Prorrogação da temporária",
   "dificuldade": 5,
-  "raciocinio": "Procurar quem decide e por qual motivo.",
-  "enunciado": "A prisão temporária por crime hediondo pode ser prorrogada por mais 30 dias sempre que o delegado pedir, sem outra exigência.",
+  "raciocinio": "Verificar três dados: prazo, condição para prorrogar e quem pode pedir.",
+  "enunciado": "Nos crimes hediondos, a prisão temporária tem prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade, e pode ser decretada de ofício pelo juiz no curso do inquérito.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 2º, § 4º, da Lei 8.072/1990 exige extrema e comprovada necessidade, e quem decide é o juiz. O prazo de 30 dias, prorrogável por igual período, está certo.",
-  "pegadinha": "Aceitar a frase por causa dos 30 dias.",
-  "conhecimento": "Prorrogar: juiz e extrema necessidade comprovada.",
+  "explicacao": "O prazo e a prorrogação estão certos (art. 2º, § 4º, da Lei 8.072/1990). Mas o juiz não age por conta própria. A Lei 7.960/1989 exige representação da autoridade policial ou requerimento do Ministério Público (art. 2º).",
+  "pegadinha": "Conferir os prazos e não perceber o “de ofício”.",
+  "conhecimento": "Temporária em hediondo: 30 + 30 dias, sempre a pedido da polícia ou do MP.",
   "origem": "inedita"
  },
  {
@@ -4111,17 +4111,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Susp",
   "subassunto": "Competência dos Conselhos",
   "dificuldade": 5,
-  "raciocinio": "Procurar verbos de ordem ou de punição.",
-  "enunciado": "O Conselho Estadual de Segurança Pública pode obrigar a polícia a mudar a escala de serviço e punir o comandante que se recusar.",
+  "raciocinio": "Comparar o efeito “vinculam” com as palavras “consultiva” e “sugestiva”.",
+  "enunciado": "Os Conselhos de Segurança Pública e Defesa Social têm natureza de colegiado, com competência consultiva, sugestiva e de acompanhamento social, e as suas recomendações vinculam os órgãos policiais do respectivo ente.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A competência dos Conselhos é consultiva, sugestiva e de acompanhamento social (art. 20, § 2º, da Lei 13.675/2018). Eles recomendam providências, mas não mandam nem punem.",
-  "pegadinha": "Dar ao Conselho o poder de chefe.",
-  "conhecimento": "Conselho recomenda; não ordena.",
+  "explicacao": "A natureza e as competências estão no art. 20, § 2º, da Lei 13.675/2018. O mesmo dispositivo manda respeitar as instâncias decisórias e a organização da Administração. Por isso, o conselho sugere e acompanha, mas não obriga a polícia.",
+  "pegadinha": "Ler a primeira parte, que é da lei, e aceitar o efeito obrigatório do final.",
+  "conhecimento": "Conselhos do Susp: consultam, sugerem e acompanham; não mandam.",
   "origem": "inedita"
  },
  {
@@ -4229,19 +4229,19 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "materia": "especial",
   "aula": "especial-08",
   "topico": "Política Nacional de Segurança",
-  "subassunto": "Dever e responsabilidade",
+  "subassunto": "Integrantes estratégicos e operacionais do Susp",
   "dificuldade": 5,
-  "raciocinio": "Comparar com o art. 144 da CF.",
-  "enunciado": "A segurança pública é dever do Estado e responsabilidade de todos, cabendo a cada ente agir nos limites das suas competências.",
+  "raciocinio": "Perguntar se é um ente que planeja ou um órgão que executa.",
+  "enunciado": "Na estrutura do Susp, os Municípios são integrantes estratégicos, por intermédio dos respectivos Poderes Executivos, ao passo que as guardas municipais figuram entre os integrantes operacionais.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 2º da Lei 13.675/2018 repete a ideia do art. 144 da CF e inclui a União, os Estados e os Municípios, cada um nas suas atribuições.",
-  "pegadinha": "Achar que a segurança é só dos Estados.",
-  "conhecimento": "Dever do Estado, responsabilidade de todos.",
+  "explicacao": "O art. 9º, § 1º, da Lei 13.675/2018 põe os entes federativos e os Conselhos como integrantes estratégicos. O § 2º traz os operacionais, que atuam na ponta: as polícias, os bombeiros e também as guardas municipais.",
+  "pegadinha": "Excluir o Município do Susp ou colocar a guarda municipal no grupo errado.",
+  "conhecimento": "Estratégicos: entes federativos e Conselhos. Operacionais: órgãos que atuam na ponta.",
   "origem": "inedita"
  },
  {
@@ -4411,17 +4411,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Controle e transparência",
   "subassunto": "Ouvidoria e corregedoria",
   "dificuldade": 5,
-  "raciocinio": "Ver se a tarefa é ouvir ou apurar.",
-  "enunciado": "A ouvidoria que recebe reclamação contra policial deve abrir o processo disciplinar e aplicar a punição cabível.",
+  "raciocinio": "Dividir a frase no “bem como” e ver de quem é cada tarefa.",
+  "enunciado": "No âmbito do Susp, compete às ouvidorias receber e tratar representações, elogios e sugestões sobre a atuação dos profissionais, bem como apurar a responsabilidade funcional por meio de sindicância e processo disciplinar.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A ouvidoria recebe, trata e encaminha a reclamação, garantindo a resposta ao cidadão (art. 34 da Lei 13.675/2018). Apurar a responsabilidade funcional é tarefa da corregedoria (art. 33).",
-  "pegadinha": "Juntar ouvir e punir no mesmo órgão.",
-  "conhecimento": "Ouvidoria ouve; corregedoria apura.",
+  "explicacao": "Receber e tratar as manifestações é tarefa da ouvidoria (art. 34 da Lei 13.675/2018). Apurar a responsabilidade funcional, com sindicância e processo disciplinar, cabe à corregedoria (art. 33). O item juntou as duas em um só órgão.",
+  "pegadinha": "Aceitar a soma de funções porque a primeira está certa.",
+  "conhecimento": "Ouvidoria ouve e encaminha; corregedoria apura.",
   "origem": "inedita"
  },
  {
@@ -4611,17 +4611,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Plano Nacional de Segurança",
   "subassunto": "Prioridades",
   "dificuldade": 5,
-  "raciocinio": "Ver se a lei põe uma acima da outra.",
-  "enunciado": "Na elaboração do Plano Nacional, a fiscalização de fronteiras tem prioridade sobre as ações de prevenção à criminalidade, que ficam em segundo plano.",
+  "raciocinio": "Conferir o prazo e, depois, qual ação a lei põe na frente.",
+  "enunciado": "O Plano Nacional de Segurança Pública e Defesa Social tem duração de dez anos, e na sua elaboração devem ser consideradas prioritárias as ações de repressão qualificada, em relação às de prevenção à criminalidade.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Lei 13.675/2018 dá prioridade às duas: ações preventivas e fiscalizatórias em divisas, fronteiras, portos e aeroportos (art. 22, IV) e ações de prevenção à criminalidade (§ 3º).",
-  "pegadinha": "Criar uma ordem que a lei não criou.",
-  "conhecimento": "Fronteira e prevenção: as duas são prioridade.",
+  "explicacao": "A duração de dez anos está certa (art. 22, § 2º, da Lei 13.675/2018). A prioridade, não: o § 3º do mesmo artigo manda considerar prioritárias as ações de prevenção à criminalidade na elaboração do plano.",
+  "pegadinha": "Confirmar os dez anos e deixar passar a inversão entre repressão e prevenção.",
+  "conhecimento": "Plano Nacional: 10 anos e prioridade para a prevenção.",
   "origem": "inedita"
  },
  {
@@ -4811,17 +4811,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Competências da PRF",
   "subassunto": "Repressão ao contrabando",
   "dificuldade": 5,
-  "raciocinio": "Lembrar a lista do inciso X.",
-  "enunciado": "A apreensão, pela PRF, de cigarros estrangeiros proibidos em rodovia federal está de acordo com a sua atuação na prevenção e na repressão ao contrabando.",
+  "raciocinio": "Perguntar se a tarefa é de trânsito ou de combate ao crime.",
+  "enunciado": "A atuação da PRF na prevenção e na repressão ao contrabando e ao descaminho está prevista de forma expressa no Decreto nº 1.655/1995, e não no rol de competências que o art. 20 do CTB atribui ao órgão.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 1º, X, do Decreto 1.655/1995 manda a PRF colaborar e atuar contra vários crimes, entre eles o contrabando, o descaminho e o tráfico de drogas.",
-  "pegadinha": "Limitar a PRF às infrações de trânsito.",
-  "conhecimento": "PRF atua também contra crimes.",
+  "explicacao": "O art. 1º, X, do Decreto 1.655/1995 cita o contrabando e o descaminho, ao lado do tráfico de drogas e dos furtos e roubos de veículos. O art. 20 do CTB trata de trânsito: patrulhar, multar, levantar sinistros, escoltar e outras tarefas ligadas à via.",
+  "pegadinha": "Achar que todas as competências da PRF estão no CTB.",
+  "conhecimento": "CTB, art. 20: trânsito. Decreto 1.655/1995: também a prevenção e a repressão a crimes.",
   "origem": "inedita"
  },
  {
@@ -5331,17 +5331,17 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "topico": "Juizados Especiais Criminais",
   "subassunto": "Prisão e fiança",
   "dificuldade": 5,
-  "raciocinio": "Ver se ele assumiu o compromisso.",
-  "enunciado": "Lavrado o termo circunstanciado, o autor que se compromete a comparecer ao Juizado só é liberado depois de pagar fiança.",
+  "raciocinio": "Completar a frase da lei: depois do flagrante, ela também cita a fiança.",
+  "enunciado": "Ao autor do fato que, após a lavratura do termo circunstanciado, assume o compromisso de comparecer ao Juizado Especial Criminal não se impõe prisão em flagrante, podendo a autoridade, contudo, exigir-lhe fiança.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Assumido o compromisso ou feito o encaminhamento imediato, não se impõe prisão em flagrante nem se exige fiança (art. 69, parágrafo único, da Lei 9.099/1995).",
-  "pegadinha": "Trazer a fiança do procedimento comum.",
-  "conhecimento": "Compromisso de comparecer: sem prisão e sem fiança.",
+  "explicacao": "O art. 69, parágrafo único, da Lei 9.099/1995 afasta as duas coisas: “não se imporá prisão em flagrante, nem se exigirá fiança”. Isso vale para quem é logo encaminhado ao Juizado ou assume o compromisso de comparecer.",
+  "pegadinha": "Aceitar a fiança porque a parte sobre a prisão em flagrante está certa.",
+  "conhecimento": "Termo circunstanciado com compromisso: sem flagrante e sem fiança.",
   "origem": "inedita"
  },
  {

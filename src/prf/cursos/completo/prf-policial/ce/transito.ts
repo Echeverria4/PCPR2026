@@ -11,17 +11,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Disposições preliminares",
   "subassunto": "Responsabilidade dos órgãos do SNT",
   "dificuldade": 5,
-  "raciocinio": "Procurar no art. 1º, § 3º, se a omissão está na lista.",
-  "enunciado": "Um órgão do Sistema Nacional de Trânsito sabia de um buraco em rodovia sob sua responsabilidade e não fez o reparo. Nessa situação, o condutor que sofreu dano no veículo só será indenizado se provar a culpa do agente que se omitiu, já que a responsabilidade objetiva prevista no CTB alcança as ações, e não as omissões.",
+  "raciocinio": "Conferir se a regra da primeira parte vale também para a segunda; aqui, vale.",
+  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito respondem objetivamente pelos danos causados aos cidadãos em virtude de erro na execução de projetos de trânsito seguro, ao passo que a responsabilidade por omissão na manutenção desses projetos depende da comprovação de culpa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 1º, § 3º, do CTB diz que os órgãos respondem objetivamente por danos causados por ação, omissão ou erro. Objetiva é a responsabilidade que dispensa prova de culpa. Basta mostrar o dano e a ligação dele com a falta de manutenção.",
-  "pegadinha": "Dizer que a omissão fica fora da responsabilidade objetiva; o CTB cita ação, omissão e erro juntos.",
-  "conhecimento": "No CTB, o órgão de trânsito responde sem prova de culpa por ação, omissão ou erro.",
+  "explicacao": "A primeira parte está na lei. O erro está no fim: o art. 1º, § 3º, do CTB põe a ação, a omissão e o erro no mesmo regime. Nos três casos a responsabilidade é objetiva, ou seja, não é preciso provar culpa. Basta mostrar o dano e a ligação dele com a falha do órgão.",
+  "pegadinha": "Separar a omissão do erro, como se a lei tratasse cada um de um jeito.",
+  "conhecimento": "Ação, omissão ou erro do órgão de trânsito: responsabilidade objetiva nos três.",
   "origem": "inedita"
  },
  {
@@ -31,17 +31,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Disposições preliminares",
   "subassunto": "Responsabilidade dos órgãos do SNT",
   "dificuldade": 5,
-  "raciocinio": "Comparar a frase com o art. 1º, § 3º, do CTB.",
-  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito respondem, objetivamente, por danos causados aos cidadãos em virtude de erro na execução de programas que garantam o exercício do direito do trânsito seguro.",
+  "raciocinio": "Trocar “prescinde” por “dispensa” e aplicar o art. 1º, § 3º.",
+  "enunciado": "A placa de parada obrigatória de um cruzamento caiu, e o órgão municipal de trânsito, avisado, não a repôs. Dias depois, dois veículos colidiram no local por falta da sinalização. Nessa situação, a responsabilidade do órgão pelos danos prescinde da prova de culpa, ainda que se trate de omissão.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O texto segue o art. 1º, § 3º, do CTB. A lei inclui a ação, a omissão e o erro na execução e na manutenção de programas, projetos e serviços. A palavra “objetivamente” quer dizer que não é preciso provar culpa.",
-  "pegadinha": "Achar que “erro na execução” exigiria prova de culpa do servidor.",
-  "conhecimento": "Ação, omissão ou erro em programas, projetos e serviços geram responsabilidade objetiva.",
+  "explicacao": "“Prescinde” quer dizer “dispensa”. O art. 1º, § 3º, do CTB diz que os órgãos respondem objetivamente por ação, omissão ou erro. O art. 90, § 1º, completa: quem tem circunscrição sobre a via responde pela falta de sinalização. Por isso, não é preciso provar culpa.",
+  "pegadinha": "Ler “prescinde” como “precisa” ou achar que a omissão exige prova de culpa.",
+  "conhecimento": "Prescindir é dispensar. A omissão do órgão de trânsito também gera responsabilidade objetiva.",
   "origem": "inedita"
  },
  {
@@ -51,16 +51,16 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Disposições preliminares",
   "subassunto": "Vias terrestres por equiparação",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se o uso é coletivo, e não quem é o dono.",
-  "enunciado": "Um condutor que dirige dentro do estacionamento de um supermercado aberto ao público está sujeito às regras do CTB, ainda que o terreno pertença a particular e não exista convênio entre o dono e o órgão de trânsito.",
+  "raciocinio": "Primeiro ver se o local é via terrestre; depois ver se a conduta é infração.",
+  "enunciado": "No estacionamento de um supermercado particular, aberto aos clientes, um condutor deixa o automóvel em vaga reservada a idoso, sem a credencial. Ainda que não haja convênio entre o supermercado e o órgão de trânsito, essa conduta é infração de trânsito.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 2º do CTB trata como via terrestre a área de estacionamento de estabelecimento privado de uso coletivo. O que importa é o uso coletivo, e não quem é o dono. A lei também não pede convênio.",
-  "pegadinha": "Pensar que propriedade particular fica fora do CTB.",
+  "explicacao": "O parágrafo único do art. 2º do CTB trata como via terrestre a área de estacionamento de estabelecimento privado de uso coletivo. A lei não pede convênio. O art. 181, XX, prevê a infração gravíssima para quem ocupa a vaga de idoso sem a credencial.",
+  "pegadinha": "Achar que terreno particular fica fora do CTB ou que a fiscalização depende de convênio.",
   "conhecimento": "Estacionamento privado de uso coletivo é via terrestre para o CTB.",
   "origem": "inedita"
  },
@@ -151,17 +151,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Velocidades",
   "subassunto": "Velocidade mínima",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que o art. 62 já traz a regra da metade.",
-  "enunciado": "Em rodovia, a velocidade mínima só pode ser exigida do condutor quando houver placa que indique esse valor.",
+  "raciocinio": "Depois da conta, procurar no caso o detalhe que aciona a exceção.",
+  "enunciado": "Em rodovia de pista dupla sem placa de velocidade, com tempo bom e pista livre, um automóvel segue a 50 km/h pela faixa da direita e retarda o fluxo. Por transitar abaixo da metade da velocidade máxima, o condutor comete infração média.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A própria lei fixa a mínima. O art. 62 do CTB diz que ela não pode ser inferior à metade da máxima estabelecida, respeitadas as condições de trânsito e da via. Não é preciso placa própria.",
-  "pegadinha": "Pensar que a mínima só vale com placa, como se a lei não a fixasse.",
-  "conhecimento": "O art. 62 do CTB fixa a velocidade mínima, mesmo sem placa.",
+  "explicacao": "A conta está certa: a máxima é de 110 km/h e a metade é 55 km/h. Só que o art. 219 do CTB, que pune quem anda devagar demais, traz uma ressalva: “salvo se estiver na faixa da direita”. Como o condutor estava na direita, essa infração não se configura.",
+  "pegadinha": "Fazer a conta da metade e esquecer a ressalva da faixa da direita.",
+  "conhecimento": "Art. 219: andar abaixo da metade da máxima é infração média, salvo na faixa da direita.",
   "origem": "inedita"
  },
  {
@@ -351,17 +351,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Velocidades",
   "subassunto": "Velocidade mínima",
   "dificuldade": 5,
-  "raciocinio": "Lembrar da ressalva final do art. 62.",
-  "enunciado": "A velocidade mínima não pode ser inferior à metade da velocidade máxima estabelecida para a via, mas essa regra cede quando as condições operacionais de trânsito e da via não permitirem.",
+  "raciocinio": "Calcular a mínima e depois ver se o trânsito permitia alcançá-la.",
+  "enunciado": "Em via arterial sem placa de velocidade, um congestionamento faz os veículos seguirem a 20 km/h. Embora a velocidade mínima prevista para essa via seja de 30 km/h, esses condutores não descumprem a regra do CTB sobre velocidade mínima.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "É o que diz o art. 62 do CTB, com a expressão “respeitadas as condições operacionais de trânsito e da via”. Num congestionamento, por exemplo, ninguém é multado por andar devagar.",
-  "pegadinha": "Achar que a mínima é absoluta e vale até no congestionamento.",
-  "conhecimento": "A mínima é metade da máxima, salvo se o trânsito ou a via não permitirem.",
+  "explicacao": "A via arterial sem placa tem máxima de 60 km/h, e a mínima é a metade: 30 km/h. O art. 62 do CTB, porém, manda respeitar “as condições operacionais de trânsito e da via”. No congestionamento, não há como andar mais rápido, e a regra cede.",
+  "pegadinha": "Parar na conta da metade e ignorar o congestionamento.",
+  "conhecimento": "A mínima é a metade da máxima, respeitadas as condições do trânsito e da via.",
   "origem": "inedita"
  },
  {
@@ -471,17 +471,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Preferência de passagem",
   "subassunto": "Cruzamento não sinalizado",
   "dificuldade": 5,
-  "raciocinio": "Ver se há rodovia ou rotatória antes de usar a regra da direita.",
-  "enunciado": "Em cruzamento sem sinalização, um veículo vem por uma rodovia e outro chega por uma via secundária, à direita do primeiro. Nesse caso, tem preferência o veículo da via secundária, por vir pela direita.",
+  "raciocinio": "Perguntar primeiro quem vem de rodovia; só depois olhar o lado.",
+  "enunciado": "Em cruzamento sem sinalização entre uma rodovia e uma estrada, aproximam-se um caminhão, pela estrada, e um automóvel, pela rodovia, à esquerda do caminhão. Nessa situação, a preferência de passagem é do caminhão.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 29, III, do CTB segue uma ordem. Quando só um dos fluxos vem de rodovia, quem está nela tem preferência. A regra da direita é a última e só vale nos demais casos.",
-  "pegadinha": "Aplicar a regra da direita antes de olhar se há rodovia.",
-  "conhecimento": "Sem placa: primeiro a rodovia, depois a rotatória, e só então a direita.",
+  "explicacao": "O art. 29, III, do CTB segue uma ordem. Se só um dos fluxos vem de rodovia, a preferência é de quem está nela, não importa o lado. A regra da direita só vale nos demais casos. Por isso, passa primeiro o automóvel, que vem pela rodovia.",
+  "pegadinha": "Ver o caminhão à direita do automóvel e aplicar logo a regra da direita.",
+  "conhecimento": "Sem placa: primeiro a rodovia, depois a rotatória e, só então, a direita.",
   "origem": "inedita"
  },
  {
@@ -531,17 +531,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Veículos de emergência",
   "subassunto": "Condição para a prerrogativa",
   "dificuldade": 5,
-  "raciocinio": "Conferir as duas condições: o serviço e os dispositivos.",
-  "enunciado": "As viaturas de polícia gozam de livre circulação, estacionamento e parada mesmo fora de serviço de urgência, desde que estejam com os dispositivos de alarme sonoro e iluminação intermitente acionados.",
+  "raciocinio": "Lembrar a lista completa do inciso VII antes de aceitar a exclusão.",
+  "enunciado": "As viaturas de polícia gozam de livre circulação, estacionamento e parada quando em serviço de urgência, prerrogativas que não alcançam as atividades de policiamento ostensivo e de preservação da ordem pública.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 29, VII, do CTB só dá a prerrogativa quando o veículo está em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública. Ligar os dispositivos fora dessas situações não cria o direito.",
-  "pegadinha": "Achar que basta ligar a sirene e a luz.",
-  "conhecimento": "A prerrogativa exige serviço de urgência, policiamento ostensivo ou preservação da ordem, além dos dispositivos.",
+  "explicacao": "O art. 29, VII, do CTB cita as três situações: serviço de urgência, policiamento ostensivo e preservação da ordem pública. A viatura em patrulha também tem as prerrogativas, observadas as exigências de som e luz que a lei faz para cada uma.",
+  "pegadinha": "Achar que só a urgência garante a livre circulação, o estacionamento e a parada.",
+  "conhecimento": "Urgência, policiamento ostensivo e preservação da ordem pública: as três dão a prerrogativa.",
   "origem": "inedita"
  },
  {
@@ -551,17 +551,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Uso de luzes",
   "subassunto": "Farol em rodovia de dia",
   "dificuldade": 5,
-  "raciocinio": "Procurar três condições: pista simples, fora do perímetro urbano e sem luz diurna.",
-  "enunciado": "O condutor de veículo sem luz de rodagem diurna deve manter os faróis acesos durante o dia em todas as rodovias, de pista simples ou dupla, inclusive nos trechos urbanos.",
+  "raciocinio": "Conferir as duas condições no caso: o tipo de pista e o local.",
+  "enunciado": "Às 14 horas, com tempo bom, um automóvel sem luzes de rodagem diurna transita com os faróis apagados em rodovia de pista dupla situada fora do perímetro urbano. Nessa situação, o condutor descumpre a regra do CTB sobre o uso dos faróis durante o dia.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 40, § 2º, do CTB limita a obrigação às rodovias de pista simples situadas fora dos perímetros urbanos. Na pista dupla e no trecho urbano, essa regra do dia não se aplica.",
-  "pegadinha": "Estender a regra a qualquer rodovia, como era antes da mudança na lei.",
-  "conhecimento": "Farol de dia é obrigatório em rodovia de pista simples, fora da cidade, para quem não tem luz de rodagem diurna.",
+  "explicacao": "O art. 40, § 2º, do CTB obriga o carro sem luz de rodagem diurna a acender os faróis de dia só nas rodovias de pista simples fora do perímetro urbano. A rodovia do caso é de pista dupla. Como não havia chuva, neblina nem túnel, o farol não era obrigatório.",
+  "pegadinha": "Lembrar do “fora do perímetro urbano” e esquecer que a pista precisa ser simples.",
+  "conhecimento": "Farol de dia sem DRL: rodovia de pista simples e fora do perímetro urbano, as duas condições juntas.",
   "origem": "inedita"
  },
  {
@@ -591,17 +591,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Parada e estacionamento",
   "subassunto": "Carga e descarga",
   "dificuldade": 5,
-  "raciocinio": "Lembrar: parada é para passageiros; carga é estacionamento.",
-  "enunciado": "A operação de carga ou descarga é considerada parada, quando durar o tempo estritamente necessário, e deve ser regulamentada pelo Contran.",
+  "raciocinio": "Separar as duas afirmações: o que é e quem regulamenta.",
+  "enunciado": "A operação de carga ou descarga é considerada estacionamento, ainda que dure poucos minutos, e é regulamentada, em cada via, pelo Contran.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 47 do CTB considera a carga ou descarga como estacionamento, seja qual for o tempo. Quem regulamenta é o órgão com circunscrição sobre a via, e não o Contran.",
-  "pegadinha": "Aplicar à carga o “tempo estritamente necessário”, que é da parada para embarque de passageiros.",
-  "conhecimento": "Carga e descarga são estacionamento e são regulamentadas pelo órgão da via.",
+  "explicacao": "A primeira parte está certa, pelo parágrafo único do art. 47 do CTB. O erro está em quem regulamenta: é o órgão ou entidade com circunscrição sobre a via. O Contran faz normas gerais para todo o País e não cuida do horário de descarga de cada rua.",
+  "pegadinha": "Aceitar o Contran porque a primeira parte da frase está certa.",
+  "conhecimento": "Carga ou descarga é estacionamento, regulamentado pelo órgão com circunscrição sobre a via.",
   "origem": "inedita"
  },
  {
@@ -1271,17 +1271,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Preferência de passagem",
   "subassunto": "Cruzamento não sinalizado",
   "dificuldade": 5,
-  "raciocinio": "Afastar rodovia e rotatória e aplicar a regra da direita.",
-  "enunciado": "Em cruzamento sem sinalização, formado por duas vias locais, terá preferência de passagem o veículo que vier pela esquerda do condutor.",
+  "raciocinio": "Ver se há rodovia ou rotatória; não havendo, usar a direita.",
+  "enunciado": "Uma via arterial e uma via local se cruzam sem nenhuma sinalização. Nesse cruzamento, o condutor que circula pela via arterial tem preferência de passagem, ainda que o outro veículo venha pela sua direita.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Não há rodovia nem rotatória no caso, então vale a última regra do art. 29, III, do CTB. A preferência é de quem vem pela direita do condutor.",
-  "pegadinha": "Trocar direita por esquerda no final da regra.",
-  "conhecimento": "Nos demais casos, sem placa, passa primeiro quem vem pela direita.",
+  "explicacao": "O CTB não dá preferência à via urbana “mais importante”. Sem placa, o art. 29, III, só olha três coisas: rodovia, rotatória e, nos demais casos, quem vem pela direita. Entre a arterial e a local vale a direita, então passa primeiro o veículo da via local.",
+  "pegadinha": "Dar a preferência à via maior por costume, sem previsão na lei.",
+  "conhecimento": "Entre duas vias urbanas sem placa, passa primeiro quem vem pela direita.",
   "origem": "inedita"
  },
  {
@@ -1291,17 +1291,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Veículos de emergência",
   "subassunto": "Prioridade de passagem",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que prioridade não é autorização para se arriscar.",
-  "enunciado": "Em serviço de urgência e com os dispositivos acionados, a viatura policial tem prioridade de passagem na via e no cruzamento e, por isso, não precisa reduzir a velocidade.",
+  "raciocinio": "Desconfiar do “fica restrito” e lembrar a expressão “na via e no cruzamento”.",
+  "enunciado": "A viatura policial em serviço de urgência, com o alarme sonoro e a iluminação intermitente acionados, tem prioridade de passagem, e o dever de usar velocidade reduzida fica restrito aos cruzamentos.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 29, VII, d, do CTB manda passar com velocidade reduzida e com os devidos cuidados de segurança, obedecidas as demais normas. A prioridade não libera o condutor da viatura dos cuidados.",
-  "pegadinha": "Concluir que prioridade significa passagem livre em qualquer velocidade.",
-  "conhecimento": "A prioridade no cruzamento exige velocidade reduzida e cuidado.",
+  "explicacao": "O art. 29, VII, d, do CTB diz que a prioridade de passagem “na via e no cruzamento” deve ocorrer com velocidade reduzida e com os devidos cuidados de segurança. O dever vale nos dois lugares, e não só no cruzamento.",
+  "pegadinha": "Achar que a exigência de velocidade reduzida só existe no cruzamento.",
+  "conhecimento": "Prioridade de passagem: velocidade reduzida e cuidado na via e no cruzamento.",
   "origem": "inedita"
  },
  {
@@ -1351,17 +1351,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Preferência de passagem",
   "subassunto": "Rotatória",
   "dificuldade": 5,
-  "raciocinio": "Perguntar quem já estava circulando na rotatória.",
-  "enunciado": "Em rotatória sem sinalização, quem já circula por ela deve ceder a passagem a quem pretende entrar, por vir este pela direita.",
+  "raciocinio": "Antes de usar o art. 29, III, ver se existe placa no local.",
+  "enunciado": "Em uma rotatória, o órgão de trânsito instalou a placa “dê a preferência” voltada para quem já circula por ela, antes de uma das entradas. Nesse ponto, a preferência continua a ser do veículo que está na rotatória, conforme a regra geral do CTB.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 29, III, b, do CTB dá a preferência a quem já circula na rotatória. Quem quer entrar deve esperar. A regra da direita só vale nos casos em que não há rotatória nem rodovia.",
-  "pegadinha": "Dar um motivo conhecido, a regra da direita, para um caso em que ela não se aplica.",
-  "conhecimento": "Quem entra na rotatória espera; quem já circula passa.",
+  "explicacao": "A regra do art. 29, III, b, do CTB só vale para local não sinalizado. Havendo placa, vale a placa, porque o art. 89, III, põe as indicações dos sinais acima das demais normas de trânsito. Quem circula na rotatória deve ceder a passagem naquele ponto.",
+  "pegadinha": "Aplicar a regra da rotatória sem notar que o local tem sinalização.",
+  "conhecimento": "A preferência de quem está na rotatória vale quando não há sinalização em contrário.",
   "origem": "inedita"
  },
  {
@@ -1431,17 +1431,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Veículos de emergência",
   "subassunto": "Veículos com prerrogativa",
   "dificuldade": 5,
-  "raciocinio": "Contar os quatro grupos do inciso VII.",
-  "enunciado": "Os veículos de fiscalização e operação de trânsito não têm a livre circulação, o estacionamento e a parada assegurados às ambulâncias e aos veículos de polícia, mesmo em serviço de urgência.",
+  "raciocinio": "Lembrar a lista do inciso VII e ver se a lei faz diferença entre os quatro.",
+  "enunciado": "Os veículos de fiscalização e operação de trânsito, em serviço de urgência e devidamente identificados, têm prioridade no trânsito, mas não gozam de livre circulação e de livre parada, reservadas aos veículos de polícia, às ambulâncias e aos de socorro de incêndio.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 29, VII, do CTB põe todos na mesma lista: socorro de incêndio e salvamento, polícia, fiscalização e operação de trânsito e ambulâncias. Em serviço de urgência, todos têm a mesma prerrogativa.",
-  "pegadinha": "Deixar de fora um dos quatro grupos da lista.",
-  "conhecimento": "Bombeiro, polícia, fiscalização de trânsito e ambulância têm a mesma prerrogativa.",
+  "explicacao": "O art. 29, VII, do CTB põe os quatro na mesma lista: socorro de incêndio e salvamento, polícia, fiscalização e operação de trânsito, e ambulâncias. Todos têm prioridade e também livre circulação, estacionamento e parada, nas condições da lei.",
+  "pegadinha": "Achar que o carro do órgão de trânsito tem menos prerrogativas que a viatura policial.",
+  "conhecimento": "Bombeiro, polícia, fiscalização de trânsito e ambulância têm as mesmas prerrogativas.",
   "origem": "inedita"
  },
  {
@@ -1751,17 +1751,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Contran e Cetran",
   "subassunto": "Conflito de competência",
   "dificuldade": 5,
-  "raciocinio": "Ver quem está em conflito: município, estado ou União.",
-  "enunciado": "O conflito de circunscrição entre dois municípios do mesmo estado, sobre a fiscalização de uma avenida, deve ser resolvido pelo Contran, a quem cabe dirimir todo conflito de trânsito.",
+  "raciocinio": "Ver quem está em conflito e subir um nível na organização do sistema.",
+  "enunciado": "Dois municípios do mesmo estado disputam a circunscrição sobre uma avenida que os liga. Nessa situação, compete ao Contran dirimir o conflito, depois de ouvido o conselho estadual de trânsito.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 14 do CTB dá ao Cetran os conflitos de circunscrição e competência no âmbito dos municípios. O Contran, pelo art. 12, cuida dos conflitos no âmbito da União, dos estados e do ente distrital.",
-  "pegadinha": "Dar ao Contran todo conflito, só por ser o órgão mais alto.",
-  "conhecimento": "Conflito entre municípios: Cetran. Conflito no âmbito da União ou entre estados: Contran.",
+  "explicacao": "O art. 14, IX, do CTB dá ao Cetran a tarefa de resolver conflitos de circunscrição e de competência no âmbito dos municípios. O Contran resolve os conflitos no âmbito da União, dos estados e do ente distrital. Aqui o Cetran decide, e não apenas opina.",
+  "pegadinha": "Confundir o nível do conflito: entre municípios, quem resolve é o conselho do estado.",
+  "conhecimento": "Conflito entre municípios: Cetran. Conflito no âmbito da União e dos estados: Contran.",
   "origem": "inedita"
  },
  {
@@ -2131,17 +2131,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Pedestres",
   "subassunto": "Travessia com semáforo",
   "dificuldade": 5,
-  "raciocinio": "Pensar em quem está no meio da rua.",
-  "enunciado": "Onde houver semáforo, a preferência será do pedestre que não tenha iniciado a travessia, mesmo que o sinal abra para os veículos.",
+  "raciocinio": "Achar a conduta no art. 214 e separar os incisos I a III (gravíssima) dos incisos IV e V (grave).",
+  "enunciado": "O semáforo abre para os veículos quando um pedestre ainda está no meio da faixa. Um condutor avança e o obriga a recuar. Essa conduta caracteriza infração grave, punida com multa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 70 do CTB protege o pedestre que não tenha concluído a travessia. É quem já está atravessando quando o sinal muda. Quem ainda não começou deve esperar.",
-  "pegadinha": "Trocar “concluído” por “iniciado”.",
-  "conhecimento": "Semáforo que abre para os carros: termina a travessia quem já estava nela.",
+  "explicacao": "O art. 70, parágrafo único, do CTB garante a preferência ao pedestre que não terminou a travessia, mesmo com o sinal verde para os veículos. Quem desrespeita essa regra comete infração gravíssima, pelo art. 214, II. A grave fica para o pedestre que atravessa onde não há sinalização para ele ou na via transversal.",
+  "pegadinha": "Reconhecer a infração, mas errar a natureza dela.",
+  "conhecimento": "Pedestre na faixa ou que não terminou a travessia: não dar preferência é infração gravíssima.",
   "origem": "inedita"
  },
  {
@@ -2391,17 +2391,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Ordem de prevalência dos sinais",
   "subassunto": "Agente, semáforo e placa",
   "dificuldade": 5,
-  "raciocinio": "Procurar primeiro se há agente no local.",
-  "enunciado": "Em cruzamento com semáforo verde, um policial rodoviário faz gesto de parada. Nessa situação, o condutor deve seguir, pois a indicação do semáforo prevalece sobre os demais sinais.",
+  "raciocinio": "Montar a ordem de cabeça antes de ler a frase e comparar posição por posição.",
+  "enunciado": "Na ordem de prevalência da sinalização prevista no CTB, vêm primeiro as indicações do semáforo, depois as ordens do agente de trânsito e, em seguida, as indicações dos demais sinais, que prevalecem sobre as normas de trânsito.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O semáforo prevalece sobre os outros sinais, mas não sobre o agente. O art. 89, I, do CTB põe a ordem do agente acima das normas de circulação e dos outros sinais. Por isso, o condutor deve parar.",
-  "pegadinha": "Usar a regra do semáforo, que é verdadeira, e esquecer que o agente está acima dele.",
-  "conhecimento": "A ordem é: agente, semáforo, placas e, por fim, normas gerais.",
+  "explicacao": "O art. 89 do CTB começa pelas ordens do agente, que valem mais que as normas e que os outros sinais. Depois vêm o semáforo, os demais sinais e, por último, as demais normas. A frase trocou os dois primeiros lugares.",
+  "pegadinha": "Aceitar a ordem porque o final da frase está certo.",
+  "conhecimento": "Ordem: agente, semáforo, demais sinais e normas de trânsito.",
   "origem": "inedita"
  },
  {
@@ -2411,17 +2411,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Ordem de prevalência dos sinais",
   "subassunto": "Agente, semáforo e placa",
   "dificuldade": 5,
-  "raciocinio": "Lembrar do topo da lista do art. 89.",
-  "enunciado": "A ordem do agente de trânsito prevalece sobre as normas de circulação e sobre outros sinais, ainda que contrarie a placa existente no local.",
+  "raciocinio": "Ver qual comando prevalece e depois a natureza da infração de quem o descumpre.",
+  "enunciado": "Um agente de trânsito manda avançar o veículo que está parado diante do semáforo vermelho. O condutor entende a ordem, mas permanece parado para não desrespeitar o sinal. Essa recusa caracteriza infração grave.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 89, I, do CTB põe a ordem do agente no topo. Ela serve para situações que a placa não previu, como um sinistro ou uma via bloqueada.",
-  "pegadinha": "Pensar que o agente não pode contrariar uma placa regular.",
-  "conhecimento": "No trânsito, a ordem do agente vale mais que placa, semáforo e regra geral.",
+  "explicacao": "Pelo art. 89, I, do CTB, a ordem do agente vale mais que o semáforo. Quem avança por ordem do agente não comete avanço de sinal. Já quem desobedece à ordem comete a infração grave do art. 195.",
+  "pegadinha": "Achar que ficar parado no vermelho é sempre a conduta segura e correta.",
+  "conhecimento": "Desobedecer ao agente de trânsito é infração grave; a ordem dele vale mais que o semáforo.",
   "origem": "inedita"
  },
  {
@@ -2551,17 +2551,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Tipos de sinalização vertical",
   "subassunto": "Regulamentação, advertência e indicação",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se a placa ordena, avisa ou informa.",
-  "enunciado": "A placa que avisa de curva acentuada adiante é de regulamentação, porque obriga o condutor a reduzir a velocidade.",
+  "raciocinio": "Classificar cada placa e só então ver se a desobediência gera infração.",
+  "enunciado": "Tanto a placa que fixa a velocidade máxima quanto a que avisa de curva acentuada à frente impõem obrigação ao condutor, de modo que a desobediência à mensagem de qualquer uma delas configura, por si só, infração.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Placa que avisa de perigo à frente é de advertência. A de regulamentação traz proibição, obrigação ou restrição, como o limite de velocidade. A de curva apenas alerta.",
-  "pegadinha": "Confundir o cuidado que o aviso pede com uma ordem da placa.",
-  "conhecimento": "Regulamentação manda ou proíbe; advertência avisa; indicação informa.",
+  "explicacao": "A placa de velocidade é de regulamentação: traz uma ordem, e desobedecer a ela é infração. A placa de curva é de advertência: avisa do perigo, e sua mensagem tem caráter de recomendação. O descumprimento do aviso, sozinho, não é infração.",
+  "pegadinha": "Estender à placa de advertência o efeito que só a de regulamentação tem.",
+  "conhecimento": "Regulamentação obriga, advertência recomenda e indicação informa.",
   "origem": "inedita"
  },
  {
@@ -2791,17 +2791,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Ordem de prevalência dos sinais",
   "subassunto": "Placa e semáforo",
   "dificuldade": 5,
-  "raciocinio": "Recitar a ordem do art. 89 e comparar.",
-  "enunciado": "As indicações das placas prevalecem sobre as do semáforo, porque a placa é um sinal permanente e o semáforo pode falhar.",
+  "raciocinio": "Ir do mais específico, que é o semáforo, para o mais geral, que é a norma.",
+  "enunciado": "Na falta de agente no local, as normas gerais de preferência do CTB prevalecem sobre as indicações das placas, e estas prevalecem sobre as indicações do semáforo.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 89, II, do CTB põe o semáforo acima dos demais sinais. A placa só vence as normas gerais de circulação. O motivo dado no item não está na lei.",
-  "pegadinha": "Inverter semáforo e placa com uma explicação que parece razoável.",
-  "conhecimento": "Agente, semáforo, placa e norma geral: nessa ordem.",
+  "explicacao": "A ordem do art. 89 do CTB é a contrária. Sem o agente, vale primeiro o semáforo, depois as placas e os demais sinais e, por último, as normas gerais. As normas de preferência só entram quando não há nenhum sinal.",
+  "pegadinha": "Pensar que a regra do Código, por ser lei, vence a placa.",
+  "conhecimento": "Semáforo vence a placa, e a placa vence a norma geral.",
   "origem": "inedita"
  },
  {
@@ -2831,17 +2831,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Tipos de sinalização vertical",
   "subassunto": "Placa de regulamentação",
   "dificuldade": 5,
-  "raciocinio": "Ligar o círculo vermelho a uma ordem.",
-  "enunciado": "As placas de regulamentação têm, em regra, forma quadrada com uma das diagonais na vertical e fundo amarelo.",
+  "raciocinio": "Ver se a placa manda ou avisa; quem manda é de regulamentação.",
+  "enunciado": "O sinal de parada obrigatória, de forma octogonal, e o de “dê a preferência”, de forma triangular, são exceções à forma padrão das placas de advertência.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Essa é a descrição da placa de advertência. A de regulamentação é, em regra, circular, com fundo branco e borda vermelha. Há exceções, como a de parada obrigatória, que tem oito lados.",
-  "pegadinha": "Dar à placa de regulamentação a forma da placa de advertência.",
-  "conhecimento": "Regulamentação: em regra, redonda, branca com borda vermelha.",
+  "explicacao": "As formas estão certas, mas o grupo está errado. Os dois sinais dão ordem ao condutor e, por isso, são de regulamentação, cuja forma padrão é a circular. A placa de advertência tem como forma padrão a quadrada, com uma diagonal na vertical.",
+  "pegadinha": "Conferir só as formas e não notar a troca do grupo de placas.",
+  "conhecimento": "Parada obrigatória e “dê a preferência” são placas de regulamentação com forma própria.",
   "origem": "inedita"
  },
  {
@@ -2931,17 +2931,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Obras e eventos na via",
   "subassunto": "Aviso à comunidade",
   "dificuldade": 5,
-  "raciocinio": "Conferir quem avisa, quando e com que informação.",
-  "enunciado": "Salvo em caso de emergência, a autoridade de trânsito com circunscrição sobre a via deve avisar a comunidade com 48 horas de antecedência de qualquer interdição, com a indicação de caminhos alternativos.",
+  "raciocinio": "Ver no caso se a interdição era programada ou de emergência.",
+  "enunciado": "O rompimento de uma tubulação obriga a autoridade de trânsito a interditar de imediato uma avenida. Nesse caso, a interdição feita sem o aviso de quarenta e oito horas à comunidade não contraria o CTB.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "É a regra do art. 95, § 2º, do CTB. O aviso é feito pelos meios de comunicação social. Na emergência, não há tempo para o aviso prévio.",
-  "pegadinha": "Confundir o prazo com 24 ou 72 horas.",
-  "conhecimento": "Interdição programada: aviso com 48 horas e rotas alternativas.",
+  "explicacao": "O art. 95, § 2º, do CTB manda avisar com quarenta e oito horas de antecedência qualquer interdição da via, mas ressalva os casos de emergência. Um rompimento de tubulação não se programa, e a via precisa ser fechada na hora.",
+  "pegadinha": "Aplicar o prazo de quarenta e oito horas sem lembrar a ressalva da emergência.",
+  "conhecimento": "Interdição da via: aviso com 48 horas, salvo em emergência.",
   "origem": "inedita"
  },
  {
@@ -3191,17 +3191,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Obras e eventos na via",
   "subassunto": "Aviso à comunidade",
   "dificuldade": 5,
-  "raciocinio": "Procurar a ressalva no começo do parágrafo.",
-  "enunciado": "O aviso à comunidade sobre a interdição de uma via, com 48 horas de antecedência, é exigido também nos casos de emergência.",
+  "raciocinio": "Sempre que houver número, comparar com o da lei.",
+  "enunciado": "Para interditar uma via em razão de evento esportivo programado, a autoridade de trânsito deve avisar a comunidade com setenta e duas horas de antecedência e indicar os caminhos alternativos.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 95, § 2º, do CTB começa com “salvo em casos de emergência”. Quando uma ponte ameaça cair, por exemplo, a via é fechada na hora, sem aviso prévio.",
-  "pegadinha": "Acertar o prazo e apagar a exceção da emergência.",
-  "conhecimento": "Emergência dispensa o aviso prévio de 48 horas.",
+  "explicacao": "O aviso e a indicação dos caminhos alternativos estão no art. 95, § 2º, do CTB. O prazo é que foi trocado: a lei fixa quarenta e oito horas. O evento programado não é emergência, então o aviso é obrigatório.",
+  "pegadinha": "Conferir o dever de avisar e deixar passar a troca do prazo.",
+  "conhecimento": "Aviso de interdição da via: quarenta e oito horas de antecedência.",
   "origem": "inedita"
  },
  {
@@ -3211,17 +3211,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Segurança dos veículos",
   "subassunto": "Modificação de características",
   "dificuldade": 5,
-  "raciocinio": "Procurar a palavra “prévia” no art. 98.",
-  "enunciado": "O proprietário pode mudar características de fábrica do veículo e regularizar a alteração depois, em até 30 dias, no órgão de trânsito.",
+  "raciocinio": "Contar os limites que a lei impõe e ver se a frase tirou algum.",
+  "enunciado": "No veículo da espécie misto, do tipo utilitário e de carroçaria jipe, o diâmetro externo do conjunto de roda e pneu pode ser alterado, observadas as exigências do Contran, ainda que o novo diâmetro contrarie restrição do fabricante.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 98 do CTB exige prévia autorização da autoridade competente. A autorização vem antes da mudança, e a lei não prevê esse prazo para regularizar depois.",
-  "pegadinha": "Trocar a autorização prévia por uma regularização posterior.",
-  "conhecimento": "Modificar característica de fábrica só com autorização prévia.",
+  "explicacao": "O art. 98, § 2º, do CTB permite essa alteração no jipe, mas com dois limites: as restrições do fabricante e as exigências do Contran. Os dois precisam ser respeitados ao mesmo tempo.",
+  "pegadinha": "Aceitar a permissão da lei e não notar que o limite do fabricante foi descartado.",
+  "conhecimento": "Roda e pneu do jipe: vale o limite do fabricante e também a exigência do Contran.",
   "origem": "inedita"
  },
  {
@@ -3251,17 +3251,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Obras e eventos na via",
   "subassunto": "Permissão prévia",
   "dificuldade": 5,
-  "raciocinio": "Perguntar quem tem circunscrição sobre a via.",
-  "enunciado": "A obra que possa perturbar a livre circulação de veículos e pedestres depende de permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via.",
+  "raciocinio": "Ver se o caso tem perturbação ou risco; qualquer um dos dois já exige a permissão.",
+  "enunciado": "Uma empresa vai trocar a tubulação sob a calçada, sem interromper a circulação, mas com risco à segurança dos pedestres. O início dessa obra depende de permissão prévia do órgão de trânsito com circunscrição sobre a via.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "É o que manda o art. 95 do CTB. A regra vale também para evento e para o que puser em risco a segurança. O responsável pela obra tem ainda a obrigação de sinalizar.",
-  "pegadinha": "Achar que a licença de construção do município basta.",
-  "conhecimento": "Obra ou evento que afeta a via precisa de permissão prévia do órgão de trânsito.",
+  "explicacao": "O art. 95 do CTB exige a permissão prévia em duas situações: quando a obra pode perturbar ou interromper a livre circulação e quando pode colocar em risco a segurança. Basta uma delas.",
+  "pegadinha": "Achar que a permissão só é exigida quando a via é interditada.",
+  "conhecimento": "Obra que perturba a circulação ou põe em risco a segurança precisa de permissão prévia.",
   "origem": "inedita"
  },
  {
@@ -3271,17 +3271,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Obras e eventos na via",
   "subassunto": "Responsabilidade pela sinalização",
   "dificuldade": 5,
-  "raciocinio": "Separar quem autoriza de quem executa.",
-  "enunciado": "A obrigação de sinalizar a obra que perturba a circulação na via é do órgão de trânsito que a autorizou, e não do responsável por sua execução.",
+  "raciocinio": "Separar as funções: o órgão autoriza, e o executor sinaliza.",
+  "enunciado": "Concedida a permissão para a obra que interrompe a circulação, a obrigação de sinalizar o local passa do responsável pela execução para o órgão de trânsito com circunscrição sobre a via.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 95, § 1º, do CTB diz que a obrigação de sinalizar é do responsável pela execução ou manutenção da obra ou do evento. O órgão de trânsito dá a permissão e fiscaliza.",
-  "pegadinha": "Passar ao órgão que autoriza o dever de quem executa.",
-  "conhecimento": "Quem faz a obra é quem sinaliza.",
+  "explicacao": "O art. 95, § 1º, do CTB diz que a obrigação de sinalizar é do responsável pela execução ou manutenção da obra ou do evento. A permissão do órgão de trânsito não transfere esse dever.",
+  "pegadinha": "Pensar que quem autoriza a obra assume a sinalização dela.",
+  "conhecimento": "Quem faz a obra sinaliza a obra.",
   "origem": "inedita"
  },
  {
@@ -3311,17 +3311,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Segurança dos veículos",
   "subassunto": "Equipamentos obrigatórios",
   "dificuldade": 5,
-  "raciocinio": "Conferir para quais bancos a lei exige o equipamento.",
-  "enunciado": "O CTB prevê, como equipamento obrigatório, o airbag para o condutor e para os passageiros dos bancos dianteiro e traseiro.",
+  "raciocinio": "Ler o final da frase como uma afirmação separada.",
+  "enunciado": "O CTB inclui entre os equipamentos obrigatórios o air bag frontal para o condutor e para o passageiro do banco dianteiro, exigência que alcança também os veículos destinados à exportação.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 105, VII, do CTB fala em equipamento suplementar de retenção, o airbag frontal, para o condutor e o passageiro do banco dianteiro. O banco traseiro não está incluído.",
-  "pegadinha": "Estender a exigência ao banco de trás.",
-  "conhecimento": "Airbag obrigatório: frontal, para condutor e passageiro da frente.",
+  "explicacao": "A primeira parte está no art. 105, VII, do CTB. A segunda contraria o § 6º do mesmo artigo, que dispensa do air bag os veículos destinados à exportação.",
+  "pegadinha": "Validar a frase pela primeira parte, que está certa.",
+  "conhecimento": "O air bag frontal é obrigatório, mas não nos veículos fabricados para exportação.",
   "origem": "inedita"
  },
  {
@@ -3551,17 +3551,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Habilitação",
   "subassunto": "Tempo para a categoria E",
   "dificuldade": 5,
-  "raciocinio": "Ligar cada prazo à categoria de origem.",
-  "enunciado": "Para habilitar-se na categoria E, o condutor deve estar habilitado há no mínimo dois anos na categoria C.",
+  "raciocinio": "Achar de qual categoria o condutor sai e para qual vai antes de aplicar o prazo.",
+  "enunciado": "Um condutor de 30 anos, sem infrações e habilitado há quatorze meses na categoria C, ainda não cumpre o tempo exigido pelo CTB para habilitar-se na categoria E.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 145, II, c, do CTB exige, para a categoria E, no mínimo um ano na categoria C. Os dois anos aparecem na regra de quem sai da categoria B para a D.",
-  "pegadinha": "Trocar o prazo de um ano pelo de dois.",
-  "conhecimento": "Para a categoria E: 1 ano na C.",
+  "explicacao": "O art. 145, II, b, do CTB pede no mínimo um ano na categoria C para chegar à categoria E. Com quatorze meses, o condutor já passou desse tempo. O prazo de dois anos é o da passagem da categoria B para a D.",
+  "pegadinha": "Usar na categoria E o prazo de dois anos, que é da B para a D.",
+  "conhecimento": "De B para D: dois anos. De C para D ou de C para E: um ano.",
   "origem": "inedita"
  },
  {
@@ -4011,17 +4011,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Habilitação",
   "subassunto": "Permissão para Dirigir",
   "dificuldade": 5,
-  "raciocinio": "Ver a natureza da infração e quantas foram.",
-  "enunciado": "O condutor com Permissão para Dirigir que comete uma única infração média durante o ano perde o direito à CNH.",
+  "raciocinio": "Separar as infrações por natureza e contar só as que a lei considera.",
+  "enunciado": "No ano da Permissão para Dirigir, um condutor cometeu duas infrações leves e uma média. Ao fim do período, ele não receberá a CNH, por ser reincidente.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 148, § 3º, do CTB impede a CNH quando há infração grave ou gravíssima, ou reincidência em infração média. Uma só infração média não impede.",
-  "pegadinha": "Esquecer que, na infração média, é preciso repetir.",
-  "conhecimento": "Uma média não impede a CNH; duas, sim. Uma grave ou gravíssima já impede.",
+  "explicacao": "O art. 148, § 3º, do CTB barra a CNH de quem cometeu infração grave ou gravíssima ou é reincidente em infração média. A repetição de infrações leves não conta. Com uma única média, o condutor recebe a CNH.",
+  "pegadinha": "Contar as infrações leves como reincidência.",
+  "conhecimento": "Na Permissão, impedem a CNH: uma grave, uma gravíssima ou a reincidência em média.",
   "origem": "inedita"
  },
  {
@@ -4071,17 +4071,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Registro e transferência",
   "subassunto": "Venda do veículo",
   "dificuldade": 5,
-  "raciocinio": "Ver quem deve agir em cada prazo.",
-  "enunciado": "Na compra de um veículo, o novo proprietário tem 30 dias para providenciar a expedição do novo Certificado de Registro de Veículo.",
+  "raciocinio": "Contar os dias e separar o dever de cada um.",
+  "enunciado": "Um veículo foi comprado em 3 de março, e o vendedor comunicou a venda no mesmo mês. O comprador que só toma as providências para o novo Certificado de Registro de Veículo em 10 de abril está fora do prazo do CTB.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "É o prazo do art. 123, § 1º, do CTB. Se ele não cumprir, o antigo proprietário tem 60 dias para enviar o comprovante de transferência ao órgão de trânsito, pelo art. 134.",
-  "pegadinha": "Trocar os 30 dias do novo dono pelos 60 dias do antigo.",
-  "conhecimento": "Novo dono: 30 dias. Antigo dono: 60 dias.",
+  "explicacao": "O art. 123, § 1º, do CTB dá trinta dias ao novo proprietário. De 3 de março a 10 de abril passaram trinta e oito dias. A comunicação feita pelo vendedor o protege da solidariedade, mas não aumenta o prazo do comprador.",
+  "pegadinha": "Achar que a comunicação do vendedor resolve a obrigação do comprador.",
+  "conhecimento": "Comprador: trinta dias para o novo registro. Vendedor: comunica a venda se o comprador não fizer a transferência.",
   "origem": "inedita"
  },
  {
@@ -4091,17 +4091,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Licenciamento",
   "subassunto": "Porte do certificado",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se havia acesso ao sistema.",
-  "enunciado": "O porte do Certificado de Licenciamento Anual é obrigatório em meio físico, mesmo que a fiscalização consiga consultar o sistema informatizado.",
+  "raciocinio": "Procurar a exceção da regra e ver se o caso se encaixa nela.",
+  "enunciado": "É obrigatório o porte do Certificado de Licenciamento Anual, exigência que se mantém mesmo quando o agente consegue, no momento da fiscalização, verificar no sistema informatizado que o veículo está licenciado.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 133 do CTB dispensa o porte quando, no momento da fiscalização, for possível consultar o sistema e ver se o veículo está licenciado. Além disso, o documento pode ser digital.",
-  "pegadinha": "Usar a regra geral e ignorar a dispensa do parágrafo único.",
-  "conhecimento": "Se o agente consegue consultar o sistema, o porte do certificado é dispensado.",
+  "explicacao": "A regra do porte está no art. 133 do CTB. O parágrafo único, porém, dispensa o porte quando o sistema informatizado pode ser consultado na hora para confirmar o licenciamento.",
+  "pegadinha": "Aceitar a regra geral e não notar que a frase nega a exceção.",
+  "conhecimento": "O porte do licenciamento é dispensado quando o sistema pode ser consultado na fiscalização.",
   "origem": "inedita"
  },
  {
@@ -5071,17 +5071,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Medidas administrativas",
   "subassunto": "Diferença para penalidades",
   "dificuldade": 5,
-  "raciocinio": "O agente faz isso na rodovia? Medida. Precisa de processo? Penalidade.",
-  "enunciado": "São medidas administrativas previstas no CTB a remoção do veículo, o transbordo do excesso de carga e a suspensão do direito de dirigir.",
+  "raciocinio": "Perguntar, em cada item, se é ato do agente na via ou punição aplicada depois.",
+  "enunciado": "São medidas administrativas previstas no CTB a retenção e a remoção do veículo, o recolhimento da CNH, o transbordo do excesso de carga e a frequência obrigatória em curso de reciclagem.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A suspensão do direito de dirigir é penalidade (art. 256, III, do CTB). A remoção e o transbordo são, de fato, medidas administrativas (art. 269). A medida resolve o problema na hora; a penalidade pune depois do processo.",
-  "pegadinha": "Esconder uma penalidade no fim de uma lista de medidas.",
-  "conhecimento": "Penalidades (art. 256) e medidas administrativas (art. 269) do CTB.",
+  "explicacao": "As quatro primeiras são medidas administrativas, aplicadas pelo agente na via. O curso de reciclagem é penalidade, prevista no art. 256, VII, do CTB, e quem aplica penalidade é a autoridade de trânsito.",
+  "pegadinha": "Aceitar a lista porque os primeiros itens estão certos.",
+  "conhecimento": "Penalidades: advertência, multa, suspensão, cassação e curso de reciclagem.",
   "origem": "inedita"
  },
  {
@@ -5111,17 +5111,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Processo administrativo",
   "subassunto": "Prova da infração",
   "dificuldade": 5,
-  "raciocinio": "Declaração do agente também é prova.",
-  "enunciado": "A infração de trânsito só pode ser comprovada por aparelho eletrônico ou por equipamento audiovisual previamente regulamentado pelo Contran.",
+  "raciocinio": "Notar o “ou” da lei: são meios alternativos, e não cumulativos.",
+  "enunciado": "A declaração do agente da autoridade de trânsito só comprova a infração quando confirmada por aparelho eletrônico ou por equipamento audiovisual.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 280, § 2º, do CTB aceita também a declaração da autoridade ou do agente de trânsito. Se só valesse o aparelho, o agente que vê a infração não poderia autuar.",
-  "pegadinha": "A palavra “só” elimina a declaração do agente.",
-  "conhecimento": "Meios de comprovação da infração (art. 280, § 2º, do CTB).",
+  "explicacao": "O art. 280, § 2º, do CTB lista os meios de prova com a palavra “ou”: declaração da autoridade ou do agente, aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio tecnológico. A declaração do agente basta sozinha.",
+  "pegadinha": "Exigir a soma de provas que a lei apresenta como opções.",
+  "conhecimento": "A declaração do agente é meio de prova suficiente da infração.",
   "origem": "inedita"
  },
  {
@@ -5151,17 +5151,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Processo administrativo",
   "subassunto": "Desconto no pagamento da multa",
   "dificuldade": 5,
-  "raciocinio": "80% = pode recorrer. 60% = renunciou.",
-  "enunciado": "O pagamento da multa até o vencimento, por 80% do seu valor, impede que o infrator recorra da penalidade.",
+  "raciocinio": "Separar os dois descontos: o comum permite recorrer; o do sistema eletrônico exige abrir mão do recurso.",
+  "enunciado": "O infrator que paga a multa até o vencimento, por 80% do valor, mantém o direito de recorrer da penalidade, desde que complete os 20% restantes antes de apresentar o recurso.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Pagar por 80% até o vencimento não tira o direito de recorrer. Se o recurso for aceito, o valor pago é devolvido (art. 286, § 2º, do CTB). Só o pagamento por 60%, do art. 284, § 1º, exige abrir mão da defesa e do recurso.",
-  "pegadinha": "Aplicar ao desconto comum a renúncia que só existe no desconto maior.",
-  "conhecimento": "Pagamento da multa e direito de recorrer (arts. 284 e 286 do CTB).",
+  "explicacao": "O art. 284, § 2º, do CTB diz que o pagamento não é renúncia ao questionamento administrativo. A lei não pede que o infrator complete o valor. Quem perde o direito de recorrer é quem opta pelo desconto maior, de 40%, reconhecendo a infração no sistema eletrônico.",
+  "pegadinha": "Aceitar uma condição que a lei não prevê, só porque a primeira parte está certa.",
+  "conhecimento": "Pagar com 20% de desconto não impede o recurso nem exige complemento.",
   "origem": "inedita"
  },
  {
@@ -5191,17 +5191,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Processo administrativo",
   "subassunto": "Efeito suspensivo",
   "dificuldade": 5,
-  "raciocinio": "Só o recurso no prazo e de parte legítima suspende a multa.",
-  "enunciado": "O recurso contra a penalidade de multa tem efeito suspensivo, ainda que seja interposto fora do prazo.",
+  "raciocinio": "Ver se o recurso foi apresentado no prazo antes de aplicar as regras de julgamento.",
+  "enunciado": "O recurso contra a penalidade de multa apresentado fora do prazo não tem efeito suspensivo, mas deve ser remetido à Jari e por ela julgado no prazo de vinte e quatro meses.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O efeito suspensivo do art. 285 do CTB não alcança o recurso intempestivo nem o interposto por parte ilegítima (§ 1º). Se alcançasse, bastaria recorrer a qualquer tempo para travar a cobrança.",
-  "pegadinha": "A regra está certa; a exceção do recurso fora do prazo foi negada.",
-  "conhecimento": "Efeito suspensivo do recurso e suas exceções (art. 285 do CTB).",
+  "explicacao": "A falta do efeito suspensivo está no art. 285, § 1º, do CTB. O erro está no destino: pelo § 5º, o recurso intempestivo, ou seja, apresentado fora do prazo, é arquivado. A remessa à Jari e o prazo de vinte e quatro meses valem para o recurso apresentado a tempo.",
+  "pegadinha": "Achar que o recurso atrasado ainda é julgado, só que sem suspender a multa.",
+  "conhecimento": "Recurso fora do prazo: sem efeito suspensivo e arquivado.",
   "origem": "inedita"
  },
  {
@@ -5311,17 +5311,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Infrações de habilitação",
   "subassunto": "Entrega da direção",
   "dificuldade": 5,
-  "raciocinio": "Sem CNH: art. 163. Com CNH, mas sem condições: art. 166.",
-  "enunciado": "O dono do veículo que entrega a direção a pessoa habilitada, mas embriagada, não comete infração, pois a responsabilidade é só de quem dirige.",
+  "raciocinio": "Separar a conduta de quem entrega da conduta de quem dirige.",
+  "enunciado": "O proprietário que entrega a direção do veículo a pessoa habilitada, mas visivelmente embriagada, comete infração gravíssima, punida com multa e com a suspensão do seu direito de dirigir.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 166 do CTB pune quem confia ou entrega a direção a pessoa que, mesmo habilitada, não está em condições físicas ou psíquicas de dirigir com segurança. É infração gravíssima, com multa. Quem dirige responde pela sua própria infração.",
-  "pegadinha": "Achar que a CNH válida de quem recebe o carro livra o dono.",
-  "conhecimento": "Entrega da direção a pessoa sem condições (art. 166 do CTB).",
+  "explicacao": "A natureza está certa, mas a punição foi aumentada. O art. 166 do CTB prevê só a multa para quem entrega o veículo a pessoa sem condições físicas ou psíquicas de dirigir. A suspensão é penalidade de quem dirige embriagado, no art. 165.",
+  "pegadinha": "Estender ao dono do veículo a suspensão que é do condutor embriagado.",
+  "conhecimento": "Entregar o veículo a quem não está em condições de dirigir: gravíssima, só com multa.",
   "origem": "inedita"
  },
  {
@@ -5571,17 +5571,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Infrações na direção do veículo",
   "subassunto": "Uma só mão no volante",
   "dificuldade": 5,
-  "raciocinio": "Marcha, sinal de braço e equipamento do carro: pode uma mão só.",
-  "enunciado": "Dirigir com apenas uma das mãos é infração média, mesmo quando a outra mão está sendo usada para mudar a marcha do veículo.",
+  "raciocinio": "Lembrar que as condutas estão no mesmo artigo e recebem a mesma natureza.",
+  "enunciado": "Dirigir com fones nos ouvidos ligados a aparelho sonoro é infração média, ao passo que dirigir com o braço do lado de fora do veículo é infração leve.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 252, V, do CTB abre exceções: fazer sinais regulamentares de braço, mudar a marcha e acionar equipamentos e acessórios do veículo. Nesses casos não há infração.",
-  "pegadinha": "Negar a exceção da troca de marcha.",
-  "conhecimento": "Exceções ao dever de manter as duas mãos no volante (art. 252, V, do CTB).",
+  "explicacao": "As duas condutas estão no art. 252 do CTB e têm a mesma natureza: infração média. Desse artigo, só muda a natureza o caso de quem segura ou manuseia o telefone celular, que é gravíssima.",
+  "pegadinha": "Julgar o braço para fora como algo menor e deduzir que a infração é leve.",
+  "conhecimento": "As condutas do art. 252 são médias; segurar ou manusear o celular é gravíssima.",
   "origem": "inedita"
  },
  {
@@ -5751,17 +5751,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Álcool ao volante",
   "subassunto": "Recusa ao teste",
   "dificuldade": 5,
-  "raciocinio": "Recusa = infração. Alteração provada = crime.",
-  "enunciado": "A recusa ao teste do etilômetro configura, por si só, o crime de embriaguez ao volante.",
+  "raciocinio": "Lembrar que a recusa e a direção sob álcool têm penalidades iguais, inclusive na reincidência.",
+  "enunciado": "A recusa ao teste do etilômetro sujeita o condutor a multa multiplicada por dez e à suspensão do direito de dirigir por doze meses, mas a repetição dessa recusa em até doze meses não dobra a multa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A recusa é infração administrativa (art. 165-A do CTB). O crime do art. 306 exige capacidade psicomotora alterada, que pode ser provada por sinais, vídeo, testemunhas e outros meios. A recusa sozinha não prova essa alteração.",
-  "pegadinha": "Misturar a infração administrativa com o crime.",
-  "conhecimento": "Diferença entre o art. 165-A e o art. 306 do CTB.",
+  "explicacao": "As penalidades estão certas. O final, não: o parágrafo único do art. 165-A do CTB aplica a multa em dobro quando há reincidência em até doze meses. É o mesmo tratamento dado a quem dirige sob a influência de álcool.",
+  "pegadinha": "Achar que a multa em dobro só existe para quem foi flagrado com álcool.",
+  "conhecimento": "Recusa ao teste: multa dez vezes, suspensão por doze meses e multa em dobro na reincidência.",
   "origem": "inedita"
  },
  {
@@ -5871,17 +5871,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Infrações na direção do veículo",
   "subassunto": "Direção sem atenção",
   "dificuldade": 5,
-  "raciocinio": "Sem atenção, em geral = leve. Com celular na mão = gravíssima.",
-  "enunciado": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração média.",
+  "raciocinio": "Em item com duas infrações, checar natureza e penalidade de cada uma.",
+  "enunciado": "Dirigir sem os cuidados indispensáveis à segurança é infração leve, enquanto dirigir ameaçando os demais veículos é infração gravíssima, ambas punidas apenas com multa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 169 do CTB traz infração leve, só com multa. Ela funciona como regra geral para a distração que não se encaixa em artigo mais específico, como o do celular.",
-  "pegadinha": "Supor que a falta de atenção tem natureza maior pelo perigo que pode causar.",
-  "conhecimento": "Direção sem atenção (art. 169 do CTB).",
+  "explicacao": "As duas naturezas estão certas. A punição da segunda está incompleta: o art. 170 do CTB prevê multa e suspensão do direito de dirigir para quem ameaça pedestres ou outros veículos. Só a falta de atenção, do art. 169, é punida apenas com multa.",
+  "pegadinha": "Conferir a natureza das infrações e não conferir a penalidade.",
+  "conhecimento": "Dirigir sem atenção: leve. Dirigir ameaçando: gravíssima, com suspensão.",
   "origem": "inedita"
  },
  {
@@ -5951,17 +5951,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Infrações contra pedestres e ciclistas",
   "subassunto": "Preferência ao pedestre",
   "dificuldade": 5,
-  "raciocinio": "Quem começou a atravessar, termina.",
-  "enunciado": "O pedestre que ainda não terminou a travessia perde a preferência quando o sinal fica verde para os veículos.",
+  "raciocinio": "Ver quem é o pedestre e se ele está na faixa, e só então definir a natureza.",
+  "enunciado": "Deixar de dar preferência a um adulto sem deficiência que já iniciou a travessia em local sem sinalização a ele destinada é infração gravíssima, a mesma natureza prevista para o pedestre que está sobre a faixa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 214, II, do CTB protege quem não concluiu a travessia, mesmo que o sinal abra para o veículo. O condutor deve esperar, e avançar sobre o pedestre é infração gravíssima.",
-  "pegadinha": "Pensar que o sinal verde dá passagem imediata ao veículo.",
-  "conhecimento": "Pedestre em travessia na mudança do sinal (art. 214, II, do CTB).",
+  "explicacao": "O art. 214 do CTB separa os casos. É gravíssima quando o pedestre está na faixa, não terminou a travessia ou é pessoa com deficiência, criança, idoso ou gestante. Quando ele iniciou a travessia em local sem sinalização, a infração é grave.",
+  "pegadinha": "Dar a mesma natureza a todos os casos de desrespeito ao pedestre.",
+  "conhecimento": "Pedestre sem faixa, fora dos grupos protegidos: infração grave. Na faixa: gravíssima.",
   "origem": "inedita"
  },
  {
@@ -6371,17 +6371,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Infrações contra pedestres e ciclistas",
   "subassunto": "Bicicleta no passeio",
   "dificuldade": 5,
-  "raciocinio": "Bicicleta no passeio proibido = média, com remoção.",
-  "enunciado": "A condução de bicicleta em passeio onde isso não é permitido não gera punição, pois o CTB só aplica multa a condutores de veículos automotores.",
+  "raciocinio": "Conferir os três pontos: natureza, penalidade e medida administrativa.",
+  "enunciado": "Conduzir bicicleta em passeio onde isso não é permitido é infração média, sujeita a multa, sem medida administrativa prevista no CTB.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 255 do CTB prevê infração média, com multa e remoção da bicicleta mediante recibo. A bicicleta é veículo, e o ciclista também tem deveres no trânsito.",
-  "pegadinha": "Achar que ciclista e pedestre ficam fora das infrações.",
-  "conhecimento": "Infração do ciclista no passeio (art. 255 do CTB).",
+  "explicacao": "A infração e a multa estão certas. O art. 255 do CTB, porém, prevê uma medida administrativa: a remoção da bicicleta, mediante recibo para o pagamento da multa.",
+  "pegadinha": "Achar que a bicicleta, por não ter placa, não pode ser removida.",
+  "conhecimento": "Bicicleta em passeio proibido: infração média, multa e remoção da bicicleta.",
   "origem": "inedita"
  },
  {
@@ -6391,17 +6391,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Infrações de equipamentos e luzes",
   "subassunto": "Veículo sem licenciamento",
   "dificuldade": 5,
-  "raciocinio": "Precisa dos dois: registro e licenciamento.",
-  "enunciado": "Conduzir veículo registrado, mas não licenciado, é infração grave, pois o veículo pode ser identificado pela placa.",
+  "raciocinio": "Achar a regra da liberação e depois conferir a lista de exceções dela.",
+  "enunciado": "Um veículo registrado é flagrado sem o licenciamento em dia. Por oferecer condições de segurança, ele pode ser liberado a condutor habilitado, com prazo de até quinze dias para a regularização.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 230, V, do CTB exige que o veículo esteja registrado e licenciado. Faltando qualquer um dos dois, a infração é gravíssima, com remoção do veículo. A placa legível não muda isso.",
-  "pegadinha": "Uma justificativa que parece lógica, mas que a lei não traz.",
-  "conhecimento": "Veículo não registrado ou não licenciado (art. 230, V, do CTB).",
+  "explicacao": "A liberação com prazo de até quinze dias existe no art. 271, § 9º-A, do CTB. Só que o § 9º-B exclui dela a infração do art. 230, V, que é conduzir veículo não registrado ou não licenciado. Nesse caso, se a falha não for sanada no local, o veículo vai para o depósito.",
+  "pegadinha": "Aplicar a regra da liberação sem lembrar que o veículo não licenciado ficou de fora.",
+  "conhecimento": "Veículo sem licenciamento não tem direito à liberação com prazo de quinze dias.",
   "origem": "inedita"
  },
  {
@@ -6451,17 +6451,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Crimes: disposições gerais",
   "subassunto": "Socorro à vítima",
   "dificuldade": 5,
-  "raciocinio": "Socorreu de verdade? Sem flagrante e sem fiança, qualquer que seja o resultado.",
-  "enunciado": "O condutor envolvido em sinistro com vítima fatal pode ser preso em flagrante, ainda que tenha prestado pronto e integral socorro, pois o benefício do CTB só vale para lesões.",
+  "raciocinio": "Ver se a lei separa os casos; se ela não separa, a exceção é inventada.",
+  "enunciado": "Nos sinistros de trânsito com vítima, o CTB afasta a prisão em flagrante do condutor que presta pronto e integral socorro, regra que não se aplica quando a vítima morre no local.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 301 do CTB fala em sinistros que resultem em vítima, sem separar morte de lesão. Quem presta pronto e integral socorro não é preso em flagrante nem paga fiança. A regra incentiva a pessoa a ficar e ajudar.",
-  "pegadinha": "Criar uma restrição para o caso de morte, que a lei não traz.",
-  "conhecimento": "Efeitos do socorro à vítima (art. 301 do CTB).",
+  "explicacao": "O art. 301 do CTB fala em sinistros “que resultem em vítima”, sem separar ferida de morta. Se o condutor prestou pronto e integral socorro, não será preso em flagrante nem pagará fiança. Ele ainda pode responder pelo crime depois.",
+  "pegadinha": "Criar uma exceção para a morte que a lei não traz.",
+  "conhecimento": "Pronto e integral socorro: sem flagrante e sem fiança, ainda que haja morte.",
   "origem": "inedita"
  },
  {
@@ -6571,17 +6571,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Omissão de socorro",
   "subassunto": "Socorro por terceiros",
   "dificuldade": 5,
-  "raciocinio": "Outra pessoa ajudou? O condutor que se omitiu ainda responde.",
-  "enunciado": "O condutor envolvido no sinistro que podia socorrer a vítima e não o fez fica livre do crime de omissão de socorro se outras pessoas a tiverem socorrido.",
+  "raciocinio": "Lembrar os três casos do parágrafo único antes de afastar o crime.",
+  "enunciado": "O condutor envolvido em sinistro que, podendo agir, vai embora sem prestar nem pedir socorro não comete o crime de omissão de socorro do CTB se a vítima teve morte instantânea.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 304, parágrafo único, do CTB manda punir o condutor ainda que a omissão seja suprida por terceiros, que a morte seja instantânea ou que os ferimentos sejam leves. O dever é dele.",
-  "pegadinha": "Achar que a ajuda dos outros apaga a omissão.",
-  "conhecimento": "Omissão de socorro no trânsito (art. 304, parágrafo único, do CTB).",
+  "explicacao": "O parágrafo único do art. 304 do CTB mantém o crime em três casos que parecem afastá-lo: quando outra pessoa socorre, quando a vítima morre na hora e quando os ferimentos são leves. O condutor envolvido tem de agir de qualquer forma.",
+  "pegadinha": "Pensar que não há omissão porque o socorro não salvaria a vítima.",
+  "conhecimento": "Omissão de socorro no CTB existe mesmo com morte instantânea, ferimento leve ou ajuda de terceiros.",
   "origem": "inedita"
  },
  {
@@ -6631,17 +6631,17 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "topico": "Embriaguez ao volante",
   "subassunto": "Meios de prova",
   "dificuldade": 5,
-  "raciocinio": "Sem sopro, ainda há sinais, vídeo e testemunhas.",
-  "enunciado": "A recusa do condutor ao etilômetro não impede a prova do crime de embriaguez ao volante, que pode ser feita por vídeo e por testemunhas.",
+  "raciocinio": "Separar a infração da recusa do crime e ver se há outra prova da embriaguez.",
+  "enunciado": "Um condutor recusa o etilômetro, e o agente registra em vídeo sinais claros de alteração da capacidade psicomotora. Nessa situação, é possível a prisão em flagrante pelo crime de embriaguez ao volante, apesar da falta do teste.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 306, § 2º, do CTB aceita teste, exame clínico, perícia, vídeo, prova testemunhal e outros meios admitidos em direito. O condutor tem direito à contraprova.",
-  "pegadinha": "Achar que, sem o número do aparelho, não há prova.",
-  "conhecimento": "Meios de prova do crime do art. 306 do CTB.",
+  "explicacao": "O art. 306, § 1º, II, do CTB aceita os sinais de alteração como forma de constatar o crime. O § 2º admite vídeo, testemunhas, exame clínico e outros meios de prova. A recusa do teste gera a infração do art. 165-A, mas não impede a prova do crime.",
+  "pegadinha": "Achar que, sem o número do etilômetro, só resta a infração administrativa.",
+  "conhecimento": "O crime do art. 306 pode ser provado sem etilômetro, por sinais, vídeo e testemunhas.",
   "origem": "inedita"
  },
  {

@@ -831,17 +831,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Teoria do crime",
   "subassunto": "Excesso",
   "dificuldade": 5,
-  "raciocinio": "Separar os tiros de antes e os de depois.",
-  "enunciado": "Se a agressão começou de forma injusta, a legítima defesa cobre também os disparos feitos contra o agressor já caído, desarmado e sem reação.",
+  "raciocinio": "Dividir a cena em dois momentos e perguntar se, no segundo, os tiros foram intencionais.",
+  "enunciado": "Cessada a agressão injusta, os disparos efetuados contra o agressor já caído e desarmado configuram excesso, pelo qual o agente responde apenas na forma culposa, por ter agido inicialmente em legítima defesa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Cessada a agressão, não há mais defesa. O art. 23, parágrafo único, do CP pune o excesso doloso ou culposo, e os tiros finais, intencionais, são crime doloso.",
-  "pegadinha": "Estender a defesa ao que vem depois da agressão.",
-  "conhecimento": "Acabou a agressão, acabou a defesa.",
+  "explicacao": "Sem agressão, não há mais o que defender, e os tiros seguintes são excesso. O art. 23, parágrafo único, do CP pune o excesso doloso e o culposo. Quem atira de propósito em pessoa caída e sem reação age com dolo, mesmo que o começo da reação tenha sido legítimo.",
+  "pegadinha": "Reconhecer o excesso e aceitar que o início em legítima defesa transforme o dolo em culpa.",
+  "conhecimento": "Excesso nas excludentes: punível se doloso ou culposo.",
   "origem": "inedita"
  },
  {
@@ -891,17 +891,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Teoria do crime",
   "subassunto": "Legítima defesa",
   "dificuldade": 5,
-  "raciocinio": "Ver o tempo da agressão.",
-  "enunciado": "Age em legítima defesa quem usa moderadamente dos meios necessários para repelir agressão futura, anunciada para a semana seguinte.",
+  "raciocinio": "Ver o que a lei exige da agressão, e não de quem agride.",
+  "enunciado": "Como a legítima defesa pressupõe agressão injusta, atual ou iminente, não pode invocá-la, segundo a doutrina majoritária, quem reage moderadamente ao ataque de pessoa inimputável, que não comete crime.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 25 do CP exige agressão injusta, atual ou iminente. A agressão prometida para dias depois não é iminente, e a pessoa pode procurar a polícia.",
-  "pegadinha": "Confundir “iminente” com “possível no futuro”.",
-  "conhecimento": "Iminente = prestes a acontecer.",
+  "explicacao": "O art. 25 do CP pede agressão injusta, e não agressão criminosa. O ataque de quem tem doença mental ou de menor de idade também é injusto, porque ninguém é obrigado a suportá-lo. Presentes os demais requisitos, cabe a legítima defesa.",
+  "pegadinha": "Confundir “injusta” com “criminosa” ou “culpável”.",
+  "conhecimento": "Legítima defesa cabe contra ataque de inimputável: basta que a agressão seja injusta.",
   "origem": "inedita"
  },
  {
@@ -911,17 +911,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Teoria do crime",
   "subassunto": "Tentativa e desistência",
   "dificuldade": 5,
-  "raciocinio": "Descobrir por que o crime parou.",
-  "enunciado": "Há tentativa quando o agente inicia a execução e, podendo continuar, desiste por vontade própria antes de consumar o crime.",
+  "raciocinio": "Perguntar por que o crime parou: se o agente podia seguir e não quis, não há tentativa.",
+  "enunciado": "Quem inicia a execução de um homicídio e, podendo prosseguir, desiste por vontade própria, ainda que a conselho de terceiro, responde por tentativa de homicídio, com a pena reduzida no grau máximo.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Isso é desistência voluntária (art. 15 do CP), e o agente responde só pelos atos já praticados. Na tentativa, o crime não se consuma por circunstâncias alheias à vontade dele (art. 14, II).",
-  "pegadinha": "Olhar só para a falta de consumação.",
-  "conhecimento": "Não quis mais: desistência. Não conseguiu: tentativa.",
+  "explicacao": "É a desistência voluntária do art. 15 do CP. O agente só responde pelos atos já praticados, como a lesão corporal, e não pela tentativa. O conselho de outra pessoa não atrapalha: a lei exige vontade própria, não que a ideia tenha nascido dele.",
+  "pegadinha": "Achar que o conselho de terceiro tira o caráter voluntário ou que a desistência só reduz a pena.",
+  "conhecimento": "Desistência voluntária: responde só pelos atos praticados; não precisa ser espontânea.",
   "origem": "inedita"
  },
  {
@@ -931,17 +931,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Teoria do crime",
   "subassunto": "Legítima defesa na atuação policial",
   "dificuldade": 5,
-  "raciocinio": "Conferir a lista do art. 25.",
-  "enunciado": "Em confronto armado, a legítima defesa do policial não depende de ordem superior nem de autorização judicial prévia, e sim dos requisitos do art. 25 do CP.",
+  "raciocinio": "Perguntar se a lei manda fazer aquilo ou se o agente apenas reagiu a um ataque.",
+  "enunciado": "Segundo a doutrina majoritária, o policial que, em confronto armado, atira no agressor para repelir injusta agressão iminente age em legítima defesa, e não em estrito cumprimento do dever legal.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "Os requisitos são agressão injusta, atual ou iminente, direito próprio ou alheio, meios necessários e uso moderado. A lei não exige ordem ou autorização para a defesa.",
-  "pegadinha": "Criar requisito que o artigo não traz.",
-  "conhecimento": "Legítima defesa: injusta, atual ou iminente, necessária e moderada.",
+  "explicacao": "A lei não impõe a ninguém o dever de matar ou ferir. Por isso, o disparo do policial se apoia na legítima defesa do art. 25 do CP: agressão injusta, atual ou iminente, com uso moderado dos meios necessários. O estrito cumprimento serve para atos como prender e revistar.",
+  "pegadinha": "Pensar que todo ato do policial em serviço é estrito cumprimento do dever legal.",
+  "conhecimento": "Disparo em confronto: legítima defesa. Prisão e busca dentro da lei: estrito cumprimento do dever legal.",
   "origem": "inedita"
  },
  {
@@ -951,17 +951,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Teoria do crime",
   "subassunto": "Estrito cumprimento do dever legal",
   "dificuldade": 5,
-  "raciocinio": "Procurar sinal de excesso na conduta.",
-  "enunciado": "O estrito cumprimento do dever legal protege o agente público mesmo quando ele ultrapassa os limites da lei, se a finalidade era cumprir a função.",
+  "raciocinio": "Lembrar que o parágrafo único do art. 23 traz duas formas de excesso.",
+  "enunciado": "O agente público que atua em estrito cumprimento do dever legal não pratica fato ilícito e, se ultrapassar os limites fixados em lei, responde pelo excesso somente quando este for doloso.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A palavra “estrito” indica atuação dentro dos limites legais. O excesso doloso ou culposo é punível, conforme o art. 23, parágrafo único, do CP.",
-  "pegadinha": "Deixar a boa finalidade justificar o excesso.",
-  "conhecimento": "Estrito = dentro dos limites.",
+  "explicacao": "A excludente está no art. 23, III, do CP e só cobre a atuação dentro da lei. O parágrafo único do mesmo artigo manda punir o excesso doloso ou culposo. O agente que passa do limite por imprudência também pode responder.",
+  "pegadinha": "Conferir a primeira parte e não testar o “somente”.",
+  "conhecimento": "Excesso em qualquer excludente: doloso ou culposo.",
   "origem": "inedita"
  },
  {
@@ -991,17 +991,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Teoria do crime",
   "subassunto": "Culpa consciente",
   "dificuldade": 5,
-  "raciocinio": "Ver se o agente aceitou ou afastou o resultado.",
-  "enunciado": "Há culpa consciente quando a pessoa prevê o dano como possível, mas age por acreditar de verdade que ele não vai acontecer.",
+  "raciocinio": "Conferir a definição e depois perguntar se o CP trata as duas de forma diferente.",
+  "enunciado": "O Código Penal não prevê penas diferentes para a culpa consciente e para a inconsciente, embora apenas na primeira o agente tenha previsto a possibilidade do resultado.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "Na culpa consciente existe previsão, com confiança sincera de que o resultado não virá. Se houvesse aceitação do risco, seria dolo eventual.",
-  "pegadinha": "Achar que toda previsão significa dolo.",
-  "conhecimento": "Previu e confiou: culpa consciente.",
+  "explicacao": "Na culpa consciente, a pessoa prevê o resultado e confia que ele não virá. Na inconsciente, ela nem prevê o que era previsível. O CP não separa as penas das duas; a diferença pode pesar só na fixação da pena pelo juiz.",
+  "pegadinha": "Achar que a culpa consciente é um crime mais grave, com pena própria.",
+  "conhecimento": "Culpa consciente: prevê e confia. Inconsciente: não prevê. A pena prevista na lei é a mesma.",
   "origem": "inedita"
  },
  {
@@ -1171,17 +1171,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Erro e culpabilidade",
   "subassunto": "Coação",
   "dificuldade": 5,
-  "raciocinio": "Ver se a ameaça podia ser resistida.",
-  "enunciado": "O caminhoneiro que transporta droga sob ameaça real e iminente de morte da família não é punido, e o crime é atribuído a quem o coagiu.",
+  "raciocinio": "Ver se a vontade existe, mesmo forçada: se existe, a discussão é sobre a culpabilidade.",
+  "enunciado": "O caminhoneiro que transporta droga sob ameaça real e iminente de morte da sua família, à qual não podia resistir, pratica fato típico e ilícito, mas não é punido, por falta de culpabilidade.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "É a coação moral irresistível do art. 22 do CP: só é punível o autor da coação. Não se podia exigir do caminhoneiro outra conduta.",
-  "pegadinha": "Punir quem dirigia por ter “escolhido” obedecer.",
-  "conhecimento": "Coação moral irresistível: pune-se o coator.",
+  "explicacao": "É a coação moral irresistível do art. 22 do CP. Ele ainda age com vontade, só que pressionada, e por isso o fato continua típico e ilícito. O que falta é a culpabilidade, porque não se podia exigir outra conduta. Quem responde é o autor da ameaça.",
+  "pegadinha": "Dizer que o fato é atípico, o que só acontece na coação física irresistível.",
+  "conhecimento": "Coação moral irresistível exclui a culpabilidade; a física, a conduta e a tipicidade.",
   "origem": "inedita"
  },
  {
@@ -1191,17 +1191,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Erro e culpabilidade",
   "subassunto": "Obediência hierárquica",
   "dificuldade": 5,
-  "raciocinio": "Ver se a ilegalidade salta aos olhos.",
-  "enunciado": "O subordinado que põe droga no carro de um inocente por ordem do chefe fica isento de pena, pois a hierarquia afasta a sua culpabilidade.",
+  "raciocinio": "Conferir o tipo de ordem e, depois, o tipo de relação entre as pessoas.",
+  "enunciado": "A obediência hierárquica afasta a culpabilidade do subordinado apenas quando a ordem do superior não é manifestamente ilegal, regra que se aplica também ao empregado em relação ao patrão na empresa privada.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 22 do CP só protege quem cumpre ordem não manifestamente ilegal. Forjar flagrante é ilegalidade evidente, e os dois respondem. Pode haver a atenuante do art. 65, III, “c”.",
-  "pegadinha": "Achar que toda ordem do superior isenta.",
-  "conhecimento": "Ordem manifestamente ilegal: não se cumpre.",
+  "explicacao": "A primeira parte é o art. 22 do CP. A segunda está errada: a hierarquia de que fala a lei é a do serviço público. A relação entre patrão e empregado não gera essa excludente, embora outra defesa possa existir conforme o caso.",
+  "pegadinha": "Estender a hierarquia do serviço público às relações de emprego.",
+  "conhecimento": "Obediência hierárquica: ordem não manifestamente ilegal e relação de direito público.",
   "origem": "inedita"
  },
  {
@@ -1311,17 +1311,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Extinção da punibilidade",
   "subassunto": "Início da prescrição",
   "dificuldade": 5,
-  "raciocinio": "Perguntar quando a conduta parou.",
-  "enunciado": "Antes do trânsito em julgado, a prescrição do crime permanente começa a correr no dia em que se inicia a conduta.",
+  "raciocinio": "Ligar cada tipo de crime ao seu marco inicial.",
+  "enunciado": "Antes do trânsito em julgado, a prescrição do crime permanente começa a correr no dia em que cessa a permanência, e a da tentativa, no dia em que o resultado deveria ter ocorrido.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "No crime permanente, o prazo corre do dia em que cessou a permanência (art. 111, III, do CP). No sequestro, por exemplo, ele começa quando a vítima é solta.",
-  "pegadinha": "Usar o primeiro dia da conduta.",
-  "conhecimento": "Crime permanente: conta do fim.",
+  "explicacao": "A regra do crime permanente está certa (art. 111, III, do CP). Na tentativa, o prazo corre do dia em que cessou a atividade criminosa (inciso II). Não importa quando o resultado viria, porque ele não aconteceu.",
+  "pegadinha": "Confirmar a parte do crime permanente e aceitar a data inventada para a tentativa.",
+  "conhecimento": "Art. 111: consumação; na tentativa, fim da atividade; no permanente, fim da permanência.",
   "origem": "inedita"
  },
  {
@@ -1531,17 +1531,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Extinção da punibilidade",
   "subassunto": "Regras gerais da prescrição",
   "dificuldade": 5,
-  "raciocinio": "Conferir as duas palavras-chave.",
-  "enunciado": "Antes do trânsito em julgado, a prescrição é calculada pela pena mínima prevista para o crime, e o oferecimento da denúncia interrompe o prazo.",
+  "raciocinio": "Perguntar quem pratica o ato: o que interrompe é o do juiz.",
+  "enunciado": "Antes do trânsito em julgado da condenação, a prescrição é calculada pelo máximo da pena de prisão prevista para o crime, e o seu curso é interrompido pelo oferecimento da denúncia ou da queixa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O cálculo usa a pena máxima (art. 109 do CP), e o que interrompe o prazo é o recebimento da denúncia ou da queixa (art. 117, I), não o oferecimento.",
-  "pegadinha": "Trocar recebimento por oferecimento.",
-  "conhecimento": "Pena máxima e recebimento da denúncia.",
+  "explicacao": "O cálculo pela pena máxima está certo (art. 109 do CP). O que interrompe o prazo é o recebimento da denúncia ou da queixa pelo juiz (art. 117, I), e não o oferecimento pelo Ministério Público ou pela vítima.",
+  "pegadinha": "Trocar recebimento por oferecimento, que são atos de pessoas diferentes.",
+  "conhecimento": "Interrompe a prescrição: recebimento da denúncia ou da queixa.",
   "origem": "inedita"
  },
  {
@@ -1891,17 +1891,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra a pessoa",
   "subassunto": "Homicídio privilegiado",
   "dificuldade": 5,
-  "raciocinio": "Ver se a lei fala em reduzir ou em isentar.",
-  "enunciado": "O homicídio cometido sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, isenta o autor de pena.",
+  "raciocinio": "Procurar no item as duas exigências do privilégio: intensidade e tempo.",
+  "enunciado": "A pena do homicídio é reduzida de um sexto a um terço quando o agente mata sob o domínio ou sob a influência de violenta emoção provocada por ato injusto da vítima, ainda que a reação não seja imediata.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "É causa de diminuição de pena, de um sexto a um terço (art. 121, § 1º, do CP), chamada de privilégio. O crime e a pena continuam a existir.",
-  "pegadinha": "Transformar diminuição em isenção.",
-  "conhecimento": "Privilégio: reduz de 1/6 a 1/3.",
+  "explicacao": "A redução do art. 121, § 1º, do CP exige o domínio da violenta emoção e reação logo em seguida à provocação. A simples influência da emoção, sem essa exigência de tempo, é só atenuante genérica (art. 65, III, “c”).",
+  "pegadinha": "Tratar “domínio” e “influência” como iguais e esquecer o “logo em seguida”.",
+  "conhecimento": "Domínio + logo em seguida: reduz de 1/6 a 1/3. Influência: atenuante.",
   "origem": "inedita"
  },
  {
@@ -1911,17 +1911,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra a pessoa",
   "subassunto": "Feminicídio",
   "dificuldade": 5,
-  "raciocinio": "Lembrar a mudança de 2024.",
-  "enunciado": "Desde a Lei 14.994/2024, o feminicídio tem artigo próprio no CP, deixando de ser qualificadora do homicídio.",
+  "raciocinio": "Ver se a lei nova é mais grave; se for, ela só vale dali em diante.",
+  "enunciado": "A Lei nº 14.994/2024 transformou o feminicídio em crime autônomo, com reclusão de 20 a 40 anos, pena que não se aplica aos casos ocorridos quando a conduta ainda era qualificadora do homicídio.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A lei criou o art. 121-A, com tipo e pena próprios. Antes, o feminicídio estava no art. 121, § 2º, VI, como qualificadora.",
-  "pegadinha": "Procurar o feminicídio na lista das qualificadoras.",
-  "conhecimento": "Feminicídio: art. 121-A.",
+  "explicacao": "O crime está hoje no art. 121-A do CP. Antes, era qualificadora do art. 121, com pena de 12 a 30 anos. Como a lei nova é mais grave, ela não volta para atingir fatos antigos (CF, art. 5º, XL). Quem matou antes responde pela regra anterior.",
+  "pegadinha": "Aplicar a pena nova a fatos antigos ou achar que eles deixaram de ser crime.",
+  "conhecimento": "Feminicídio: art. 121-A, 20 a 40 anos, só para fatos a partir da lei nova.",
   "origem": "inedita"
  },
  {
@@ -1931,17 +1931,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra a pessoa",
   "subassunto": "Feminicídio",
   "dificuldade": 5,
-  "raciocinio": "Procurar a razão ligada ao gênero.",
-  "enunciado": "Toda morte dolosa de mulher é feminicídio, crime hediondo com pena de 20 a 40 anos.",
+  "raciocinio": "Trocar o “e, ao mesmo tempo” por “ou” e comparar com a lei.",
+  "enunciado": "Configura feminicídio matar mulher por razões da condição do sexo feminino, o que exige que o crime envolva violência doméstica e familiar e, ao mesmo tempo, menosprezo ou discriminação à condição de mulher.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O crime exige razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher (art. 121-A, § 1º, do CP). A pena e a hediondez estão certas no item.",
-  "pegadinha": "Ver a pena correta e aceitar o resto.",
-  "conhecimento": "Não basta a vítima ser mulher.",
+  "explicacao": "As duas situações do art. 121-A, § 1º, do CP são alternativas. Basta a violência doméstica e familiar ou, fora de casa, o menosprezo ou a discriminação à condição de mulher. A lei não pede as duas juntas.",
+  "pegadinha": "Ler como soma o que a lei traz como alternativas.",
+  "conhecimento": "Feminicídio: violência doméstica OU menosprezo à condição de mulher.",
   "origem": "inedita"
  },
  {
@@ -2071,17 +2071,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra a pessoa",
   "subassunto": "Omissão de socorro",
   "dificuldade": 5,
-  "raciocinio": "Perguntar se havia risco em ajudar.",
-  "enunciado": "Quem pode ajudar sem risco pessoal não pode escolher livremente entre prestar o socorro e apenas chamar a autoridade.",
+  "raciocinio": "Perguntar se havia risco: sem ele, a ajuda direta vem primeiro.",
+  "enunciado": "Na omissão de socorro, o pedido de auxílio à autoridade pública só afasta o crime quando a assistência direta não era possível ou traria risco pessoal a quem podia socorrer.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "No art. 135 do CP, pedir o socorro da autoridade é o caminho para quando a assistência direta traz risco pessoal ou não é possível. O primeiro dever é ajudar.",
-  "pegadinha": "Achar que um telefonema sempre basta.",
-  "conhecimento": "Primeiro, ajudar; se não der, chamar.",
+  "explicacao": "O art. 135 do CP manda prestar assistência quando é possível fazê-lo sem risco pessoal. Se não dá, é preciso pedir o socorro da autoridade. Quem podia ajudar sem risco não cumpre o dever apenas telefonando, se a vítima precisava da ajuda direta.",
+  "pegadinha": "Tratar as duas opções como livres, à escolha da pessoa.",
+  "conhecimento": "Primeiro, ajudar; se houver risco ou impossibilidade, chamar a autoridade.",
   "origem": "inedita"
  },
  {
@@ -2251,17 +2251,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra a pessoa",
   "subassunto": "Infanticídio",
   "dificuldade": 5,
-  "raciocinio": "Conferir o momento no texto do artigo.",
-  "enunciado": "O infanticídio só ocorre depois do parto, de modo que a mãe que mata o filho durante o parto responde por homicídio.",
+  "raciocinio": "Lembrar que a forma culposa precisa estar escrita na lei.",
+  "enunciado": "Comete infanticídio a mãe que, sob a influência do estado puerperal, mata o próprio filho durante o parto ou logo após, crime que o Código Penal pune nas formas dolosa e culposa.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 123 do CP abrange a morte do próprio filho durante o parto ou logo após, sob a influência do estado puerperal.",
-  "pegadinha": "Esquecer a expressão “durante o parto”.",
-  "conhecimento": "Infanticídio: durante o parto ou logo após.",
+  "explicacao": "O art. 123 do CP traz a definição da primeira parte, mas só prevê a forma dolosa, com detenção de dois a seis anos. Não existe infanticídio culposo. Se a morte vem de descuido, discute-se o homicídio culposo.",
+  "pegadinha": "Reconhecer a definição do art. 123 e não conferir a forma culposa.",
+  "conhecimento": "Infanticídio: durante o parto ou logo após, estado puerperal e só com dolo.",
   "origem": "inedita"
  },
  {
@@ -2391,17 +2391,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra a pessoa",
   "subassunto": "Perseguição",
   "dificuldade": 5,
-  "raciocinio": "Contar quantas vezes o fato ocorreu.",
-  "enunciado": "Uma única mensagem ameaçadora enviada por rede social basta para configurar o crime de perseguição.",
+  "raciocinio": "Conferir a exclusão do final com as formas previstas no caput.",
+  "enunciado": "O crime de perseguição exige conduta reiterada e tem a pena aumentada de metade se praticado por duas ou mais pessoas, não se configurando, contudo, quando a ameaça atinge só a integridade psicológica da vítima.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 147-A do CP exige perseguir alguém reiteradamente, por qualquer meio. Uma mensagem isolada pode configurar ameaça (art. 147).",
-  "pegadinha": "Confundir ameaça com perseguição.",
-  "conhecimento": "Perseguição: conduta repetida.",
+  "explicacao": "A reiteração e o aumento de metade pelo concurso de pessoas estão no art. 147-A do CP. Mas o caput fala em ameaça à integridade física ou psicológica. Também valem a restrição da locomoção e a invasão da liberdade ou da privacidade.",
+  "pegadinha": "Exigir ameaça física, como no senso comum sobre perseguição.",
+  "conhecimento": "Perseguição: reiterada; basta atingir a integridade física ou a psicológica.",
   "origem": "inedita"
  },
  {
@@ -2751,17 +2751,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Roubo",
   "dificuldade": 5,
-  "raciocinio": "Lembrar os três meios do art. 157.",
-  "enunciado": "Há roubo quando o agente coloca remédio na bebida da vítima, deixando-a sem condições de resistir, para subtrair seus bens.",
+  "raciocinio": "Ver em que momento o meio foi usado: antes ou depois da subtração.",
+  "enunciado": "Colocar sonífero na bebida da vítima para subtrair-lhe os bens é roubo; se, porém, a substância for dada apenas depois da subtração, para garantir a posse da coisa, não se configura, segundo a doutrina majoritária, o roubo impróprio.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "O art. 157 do CP traz três meios: grave ameaça, violência ou redução da vítima, por qualquer meio, à impossibilidade de resistência. O remédio se encaixa no terceiro.",
-  "pegadinha": "Exigir agressão ou ameaça para haver roubo.",
-  "conhecimento": "Tirar a resistência da vítima também é roubo.",
+  "explicacao": "O caput do art. 157 do CP aceita três meios: violência, grave ameaça ou reduzir a vítima à impossibilidade de resistência. O § 1º, do roubo impróprio, só cita os dois primeiros. Por isso, o sonífero dado depois da subtração não se encaixa nele.",
+  "pegadinha": "Achar que os três meios do caput valem também para o roubo impróprio.",
+  "conhecimento": "Roubo próprio: violência, ameaça ou sonífero. Roubo impróprio: só violência ou ameaça.",
   "origem": "inedita"
  },
  {
@@ -2771,17 +2771,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Latrocínio",
   "dificuldade": 5,
-  "raciocinio": "Ver em que título do CP o crime está.",
-  "enunciado": "O latrocínio é crime doloso contra a vida, porque a morte da vítima é o seu resultado mais grave.",
+  "raciocinio": "Olhar o bem protegido pelo capítulo da lei, e não só o resultado morte.",
+  "enunciado": "O latrocínio pode decorrer de morte provocada com dolo ou com culpa, sendo julgado pelo tribunal do júri na primeira hipótese e pelo juiz singular na segunda.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O latrocínio está no art. 157, § 3º, II, do CP, entre os crimes contra o patrimônio. Por isso, é julgado por juiz singular (Súmula 603 do STF).",
-  "pegadinha": "Classificar pela gravidade da morte.",
-  "conhecimento": "Latrocínio: crime patrimonial.",
+  "explicacao": "A morte no latrocínio pode mesmo ser dolosa ou culposa, desde que venha da violência do roubo. O julgamento, porém, é sempre do juiz singular (Súmula 603 do STF). O crime está entre os crimes contra o patrimônio (art. 157, § 3º, II, do CP).",
+  "pegadinha": "Ligar toda morte dolosa ao júri.",
+  "conhecimento": "Latrocínio: crime contra o patrimônio, sempre julgado por juiz singular.",
   "origem": "inedita"
  },
  {
@@ -2811,17 +2811,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Furto privilegiado",
   "dificuldade": 5,
-  "raciocinio": "Contar as opções do parágrafo.",
-  "enunciado": "Reconhecido o furto privilegiado, o único benefício possível é a redução da pena de um a dois terços.",
+  "raciocinio": "Depois da lista, perguntar se a qualificadora é objetiva ou subjetiva.",
+  "enunciado": "No furto privilegiado, o juiz pode trocar a reclusão por detenção, reduzir a pena de um a dois terços ou aplicar apenas a multa, benefícios que não alcançam o furto qualificado, ainda que a qualificadora seja de ordem objetiva.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 155, § 2º, do CP traz três caminhos: trocar a reclusão por detenção, reduzir a pena de um a dois terços ou aplicar só a multa.",
-  "pegadinha": "Lembrar só da redução.",
-  "conhecimento": "Privilégio: detenção, redução ou só multa.",
+  "explicacao": "Os três benefícios estão no art. 155, § 2º, do CP. A Súmula 511 do STJ permite aplicá-los também ao furto qualificado, se o agente é primário, a coisa é de pequeno valor e a qualificadora é objetiva, como o arrombamento.",
+  "pegadinha": "Conferir a lista de benefícios e aceitar a proibição que a súmula afastou.",
+  "conhecimento": "Furto privilegiado-qualificado é possível com qualificadora objetiva (Súmula 511 do STJ).",
   "origem": "inedita"
  },
  {
@@ -2831,17 +2831,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Furto e reincidência",
   "dificuldade": 5,
-  "raciocinio": "Conferir o passado do réu antes do valor.",
-  "enunciado": "O reincidente que furta bens de um supermercado pode receber o benefício do furto privilegiado, desde que todos os bens sejam recuperados.",
+  "raciocinio": "Contar os requisitos da lei e comparar com os do item.",
+  "enunciado": "O benefício do furto privilegiado é aplicável quando a coisa furtada é de pequeno valor e, além de primário, o agente tem bons antecedentes, requisito expresso do Código Penal.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 155, § 2º, do CP exige que o criminoso seja primário e que a coisa seja de pequeno valor. A recuperação dos bens não substitui a primariedade.",
-  "pegadinha": "Trocar o requisito da primariedade pela recuperação.",
-  "conhecimento": "Privilégio exige primariedade.",
+  "explicacao": "O art. 155, § 2º, do CP só pede duas coisas: agente primário e coisa de pequeno valor. Os bons antecedentes aparecem em outras regras, como a do tráfico privilegiado, mas não nessa.",
+  "pegadinha": "Trazer para o furto o requisito que a Lei de Drogas exige no tráfico privilegiado.",
+  "conhecimento": "Furto privilegiado: primário + pequeno valor. Só isso.",
   "origem": "inedita"
  },
  {
@@ -2911,17 +2911,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Latrocínio",
   "dificuldade": 5,
-  "raciocinio": "Trocar a pergunta: a vítima morreu?",
-  "enunciado": "O latrocínio depende da subtração do bem para se consumar, ainda que a vítima tenha morrido em razão do disparo.",
+  "raciocinio": "Acompanhar a vida da vítima, e não o destino dos bens.",
+  "enunciado": "No latrocínio, há crime consumado quando a vítima morre, ainda que o agente não consiga levar os bens, e há tentativa quando a subtração se completa, mas a vítima, alvejada com intenção de matar, sobrevive.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
-  "correta": 1,
+  "correta": 0,
   "ordemFixa": true,
-  "explicacao": "A Súmula 610 do STF diz o oposto: com a morte consumada, há latrocínio consumado, ainda que o agente não realize a subtração.",
-  "pegadinha": "Usar a lógica do furto no latrocínio.",
-  "conhecimento": "Latrocínio acompanha a morte.",
+  "explicacao": "A morte é que manda na consumação. A Súmula 610 do STF diz que há latrocínio consumado com a morte, mesmo sem subtração. Se houve intenção de matar e a vítima sobrevive, há tentativa de latrocínio, ainda que os bens tenham sido levados.",
+  "pegadinha": "Olhar para a subtração dos bens, e não para a morte, para decidir a consumação.",
+  "conhecimento": "Latrocínio: morreu, consumado; sobreviveu a quem quis matar, tentado.",
   "origem": "inedita"
  },
  {
@@ -3031,17 +3031,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Cessão de conta bancária",
   "dificuldade": 5,
-  "raciocinio": "Lembrar a mudança da Lei 15.397/2026.",
-  "enunciado": "Quem só aluga a própria conta para a passagem de valores de golpes, sem participar da fraude, não comete crime previsto no CP.",
+  "raciocinio": "Testar o “desde que” e ver se a lei faz essa exigência.",
+  "enunciado": "A cessão de conta bancária para o trânsito de recursos ligados a atividade criminosa é punida pelo Código Penal com as penas do estelionato, desde que o titular receba pagamento por ela.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A cessão de conta bancária, gratuita ou onerosa, para o trânsito de recursos de atividade criminosa está no art. 171, § 2º, VII, do CP, com as penas do estelionato.",
-  "pegadinha": "Exigir participação direta no golpe.",
-  "conhecimento": "Ceder a conta já é crime.",
+  "explicacao": "O art. 171, § 2º, VII, do CP, incluído pela Lei 15.397/2026, pune a cessão gratuita ou onerosa. O pagamento não é exigido. Quem empresta a conta de graça, sabendo do uso criminoso, responde do mesmo jeito.",
+  "pegadinha": "Aceitar a condição do pagamento, comum nos casos reais, mas ausente da lei.",
+  "conhecimento": "Conta emprestada ou alugada para golpe: crime nos dois casos.",
   "origem": "inedita"
  },
  {
@@ -3071,17 +3071,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Crimes contra o patrimônio",
   "subassunto": "Fraude com ativos virtuais",
   "dificuldade": 5,
-  "raciocinio": "Ler a lista completa do artigo.",
-  "enunciado": "O crime de fraude com ativos virtuais restringe-se às criptomoedas, não alcançando valores mobiliários nem outros ativos financeiros.",
+  "raciocinio": "Conferir duas listas: a dos ativos e a das condutas.",
+  "enunciado": "A fraude com ativos virtuais alcança também as operações com valores mobiliários e outros ativos financeiros, mas só pode ser praticada por quem organiza ou gere as carteiras, e não por quem apenas intermedeia as operações.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O art. 171-A do CP cita ativos virtuais, valores mobiliários ou quaisquer ativos financeiros. A pena é de reclusão de 4 a 8 anos e multa.",
-  "pegadinha": "Reduzir o crime ao caso mais conhecido.",
-  "conhecimento": "Art. 171-A: virtual, mobiliário ou financeiro.",
+  "explicacao": "O art. 171-A do CP cita ativos virtuais, valores mobiliários ou quaisquer ativos financeiros. E pune quem organiza, gere, oferta ou distribui carteiras e também quem intermedeia as operações, sempre com o fim de obter vantagem ilícita por meio de fraude.",
+  "pegadinha": "Acertar o objeto do crime e deixar de conferir a lista de condutas.",
+  "conhecimento": "Art. 171-A: organizar, gerir, ofertar, distribuir ou intermediar, com fraude.",
   "origem": "inedita"
  },
  {
@@ -3251,17 +3251,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Dignidade sexual e incolumidade",
   "subassunto": "Divulgação de cena íntima",
   "dificuldade": 5,
-  "raciocinio": "Perguntar o que ela autorizou.",
-  "enunciado": "Publicar por vingança vídeo íntimo da ex-namorada adulta não é crime se ela havia autorizado a gravação.",
+  "raciocinio": "Perguntar se o crime existiria sem a vingança; existiria.",
+  "enunciado": "Divulgar vídeo íntimo da ex-namorada adulta, sem o consentimento dela, é crime ainda que a gravação tenha sido autorizada, desde que a divulgação seja motivada por vingança ou pela intenção de humilhar.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O que importa no art. 218-C do CP é a falta de consentimento para divulgar. A pena é de 4 a 10 anos, com aumento de um a dois terços pela relação íntima de afeto ou pela vingança (§ 1º).",
-  "pegadinha": "Estender a autorização de gravar à de divulgar.",
-  "conhecimento": "Gravar e divulgar exigem autorizações separadas.",
+  "explicacao": "O art. 218-C do CP pune a divulgação sem consentimento, e a autorização para gravar não serve para divulgar. A vingança e a humilhação não são exigidas para haver crime: elas só aumentam a pena de um a dois terços (§ 1º).",
+  "pegadinha": "Transformar em requisito do crime o que a lei trata como aumento de pena.",
+  "conhecimento": "Divulgar sem consentimento já é crime; vingança ou relação de afeto aumentam a pena.",
   "origem": "inedita"
  },
  {
@@ -3371,17 +3371,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Dignidade sexual e incolumidade",
   "subassunto": "Estupro de vulnerável",
   "dificuldade": 5,
-  "raciocinio": "Conferir a idade e aplicar a regra.",
-  "enunciado": "A experiência sexual anterior da vítima de 13 anos permite ao juiz afastar a presunção de vulnerabilidade.",
+  "raciocinio": "Conferir sempre se o limite de idade inclui ou não o próprio número.",
+  "enunciado": "No estupro de vulnerável, são irrelevantes o consentimento, a experiência sexual anterior e o relacionamento amoroso da vítima com o agente, quando ela tem idade igual ou inferior a 14 anos.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Lei 15.353/2026 deixou claro que a presunção é absoluta e que sua relativização é inadmissível (art. 217-A, § 4º-A, do CP). A pena é de 10 a 18 anos.",
-  "pegadinha": "Trazer o debate antigo dos tribunais.",
-  "conhecimento": "Vulnerabilidade não se relativiza.",
+  "explicacao": "A irrelevância desses fatos está certa (art. 217-A, §§ 4º-A e 5º, do CP). O erro está na idade: a lei protege a vítima menor de 14 anos. Quem já completou 14 não é mais vulnerável só pela idade.",
+  "pegadinha": "Ler “igual ou inferior a 14” como se fosse “menor de 14”.",
+  "conhecimento": "Vulnerável pela idade: menor de 14 anos. Aos 14 completos, não mais.",
   "origem": "inedita"
  },
  {
@@ -3651,17 +3651,17 @@ export const CE_PENAL: QuestaoCurso[] = [
   "topico": "Fé pública",
   "subassunto": "Falsa identidade",
   "dificuldade": 5,
-  "raciocinio": "Separar silêncio de falsa identidade.",
-  "enunciado": "Dar nome falso à PRF para esconder mandado de prisão é exercício de autodefesa e não configura crime.",
+  "raciocinio": "Separar o direito de ficar calado do ato de se passar por outra pessoa.",
+  "enunciado": "A atribuição de falsa identidade perante autoridade policial é crime, exceto quando praticada por foragido que pretende apenas evitar a própria prisão, situação amparada pelo direito de não produzir prova contra si.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A Súmula 522 do STJ considera típica a atribuição de falsa identidade perante autoridade policial, mesmo em alegada autodefesa. O crime está no art. 307 do CP.",
-  "pegadinha": "Confundir o direito ao silêncio com o direito de mentir o nome.",
-  "conhecimento": "Pode calar; não pode dar nome falso.",
+  "explicacao": "A Súmula 522 do STJ não abre essa exceção: a conduta é típica “ainda que em situação de alegada autodefesa”. A pessoa pode ficar calada sobre os fatos, mas não pode mentir sobre quem é. O crime está no art. 307 do CP.",
+  "pegadinha": "Esticar o direito ao silêncio até a mentira sobre a identidade.",
+  "conhecimento": "Calar sobre os fatos, pode; dar nome falso, não (Súmula 522 do STJ).",
   "origem": "inedita"
  },
  {

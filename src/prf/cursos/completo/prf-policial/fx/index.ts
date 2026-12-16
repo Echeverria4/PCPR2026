@@ -6244,6 +6244,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-rlm-03-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Forma geral ax + b = 0 e condição de existência da raiz única",
+  "dificuldade": 5,
+  "raciocinio": "Reescreva a equação na forma ax + b = 0 e exija a ≠ 0 para haver raiz única.",
+  "enunciado": "Na equação real (2m − 6)x + 15 = 3x + 3, na incógnita x, existe solução real única somente quando o parâmetro real m é diferente de 4,5; além disso, para m = 6, a raiz da equação é igual a −4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa balança de dois pratos em que o parâmetro m controla quantos pesos x ficam no prato esquerdo. Se o total de x dos dois lados empatar, o x desaparece e não dá para achar um valor único.\nFórmula: ax + b = 0, em que a é o número que multiplica x e b é o termo fixo. Só existe raiz única x = −b ÷ a quando a ≠ 0.\nPasso 1: juntar x à esquerda e números à direita. (2m − 6)x − 3x = 3 − 15 → (2m − 9)x = −12.\nPasso 2: exigir coeficiente de x diferente de zero. 2m − 9 ≠ 0 → 2m ≠ 9 → m ≠ 4,5. Se m = 4,5, fica 0 × x = −12, impossível.\nPasso 3: substituir m = 6. (2 × 6 − 9)x = −12 → 3x = −12 → x = −12 ÷ 3 = −4.\nConclusão: a solução única só existe para m ≠ 4,5 e, com m = 6, a raiz vale −4, exatamente como afirma o item.\nRegra rápida: agrupe todos os termos com x primeiro; equação de 1º grau exige coeficiente de x diferente de zero.",
+  "pegadinha": "A palavra somente leva quem desconfia de termos restritivos a marcar Errado, e quem não passa 3x para o lado esquerdo acha m ≠ 3.",
+  "conhecimento": "Na equação ax + b = 0, a solução única x = −b/a exige primeiro agrupar os termos em x e garantir a ≠ 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-02",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Propriedade distributiva com sinal negativo fora dos parênteses",
+  "dificuldade": 5,
+  "raciocinio": "Aplique a distributiva levando o sinal negativo de −4 para os dois termos dentro dos parênteses.",
+  "enunciado": "Ao resolver a equação do 1º grau 5(2x − 3) − 4(x − 6) = 3(x + 7) − 18 no conjunto dos números reais, obtém-se como raiz única um número inteiro positivo igual a 14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine abrir caixas lacradas onde um sinal negativo na frente inverte o sinal de tudo o que está lá dentro, como cancelar uma dívida que vira crédito.\nFórmula: propriedade distributiva c(u − v) = c × u − c × v, multiplicando o número externo (com seu sinal) por cada termo interno.\nPasso 1: abrir todos os parênteses com cuidado no sinal. 10x − 15 − 4x + 24 = 3x + 21 − 18.\nPasso 2: reduzir os termos semelhantes de cada lado. 6x + 9 = 3x + 3.\nPasso 3: isolar x e resolver. 6x − 3x = 3 − 9 → 3x = −6 → x = −6 ÷ 3 = −2.\nConclusão: a raiz real é −2, número negativo, e não 14. O valor 14 surge de quem esquece de inverter o sinal em −4 × (−6) e escreve −24 no lugar de +24, obtendo 6x − 39 = 3x + 3.\nRegra rápida: menos com menos dá mais; ao distribuir fator negativo, inverta o sinal de todos os termos dos parênteses.",
+  "pegadinha": "Quem distribui −4 em (x − 6) sem inverter o segundo sinal obtém −4x − 24 e chega exatamente ao valor falso x = 14.",
+  "conhecimento": "Na propriedade distributiva, o sinal negativo antes dos parênteses multiplica e inverte o sinal de cada termo interno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Equação com frações, MMC e sinal negativo antes de numerador composto",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique todos os termos pelo MMC, mantenha parênteses no numerador após o sinal de menos e depois calcule 3x − 4.",
+  "enunciado": "O valor real de x que satisfaz a equação (2x + 1)/3 − (x − 5)/4 = 2, quando substituído na expressão 3x − 4, resulta em 17.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para somar ou subtrair pedaços de pizzas cortadas em 3 e em 4 fatias, primeiro cortamos tudo em 12 fatias iguais; o sinal de menos antes da segunda pizza vale para o pedaço inteiro dela.\nFórmula: multiplicar todos os termos pelo MMC dos denominadores elimina as frações sem alterar a igualdade.\nPasso 1: usar MMC(3, 4) = 12 em todos os termos, inclusive no 2. 4(2x + 1) − 3(x − 5) = 24.\nPasso 2: aplicar a distributiva nos parênteses. 8x + 4 − 3x + 15 = 24 → 5x + 19 = 24.\nPasso 3: isolar x. 5x = 24 − 19 → 5x = 5 → x = 1.\nPasso 4: substituir x = 1 em 3x − 4. 3 × 1 − 4 = 3 − 4 = −1.\nConclusão: a expressão vale −1, não 17. O resultado 17 vem do descuido de escrever −3x − 15 em vez de −3x + 15, achando x = 7 e 3 × 7 − 4 = 17.\nRegra rápida: sempre coloque parênteses no numerador quando houver sinal de menos antes da fração.",
+  "pegadinha": "O sinal negativo antes de (x − 5)/4 vale para todo o numerador; quem esquece de inverter −5 acha x = 7 e obtém exatamente 17.",
+  "conhecimento": "Ao eliminar denominadores pelo MMC, todo termo da equação é multiplicado e numeradores precedidos de menos exigem parênteses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-04",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Equação na forma de proporção e multiplicação cruzada",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique em cruz mantendo parênteses nos numeradores, isole x e confira o valor dos dois lados.",
+  "enunciado": "A única raiz real da equação (3x − 5)/4 = (5x + 1)/6 é x = −17, valor para o qual cada um dos dois membros da igualdade resulta exatamente em −14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma proporção funciona como duas receitas de cozinha na mesma medida; se o resultado das duas panelas é igual, multiplicar o numerador de uma pelo denominador da outra mantém o equilíbrio.\nFórmula: se A ÷ B = C ÷ D (com B e D diferentes de zero), então A × D = B × C.\nPasso 1: multiplicar em cruz com parênteses. 6(3x − 5) = 4(5x + 1).\nPasso 2: aplicar a distributiva. 18x − 30 = 20x + 4.\nPasso 3: isolar x. −30 − 4 = 20x − 18x → −34 = 2x → x = −34 ÷ 2 = −17.\nPasso 4: conferir os dois lados com x = −17. Esquerdo: (3 × (−17) − 5) ÷ 4 = −56 ÷ 4 = −14. Direito: (5 × (−17) + 1) ÷ 6 = −84 ÷ 6 = −14.\nConclusão: tanto a raiz x = −17 quanto o valor comum −14 nos dois membros coincidem com o que o item afirma.\nRegra rápida: na multiplicação cruzada, cada denominador multiplica o numerador inteiro do outro lado.",
+  "pegadinha": "A raiz negativa grande (−17) leva candidatos a desconfiarem da conta e presumirem erro de sinal, além de exigir a verificação dos dois membros.",
+  "conhecimento": "Na igualdade de frações, a multiplicação cruzada transforma a proporção em equação linear e a substituição confirma os dois lados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Frações com termos inteiros e equações equivalentes",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique todos os termos da primeira equação por 10 para achar x e substitua esse x na segunda para encontrar k.",
+  "enunciado": "Para que as equações 3x/5 − 4 = x/2 − 1 e 4(x − 25) − 3k = −1 admitam a mesma raiz real x, o parâmetro real k deve ser obrigatoriamente igual a 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em duas fechaduras que precisam abrir com a mesma chave. Primeiro descobrimos qual chave (valor de x) abre a primeira fechadura e depois ajustamos o pino k da segunda para ela aceitar essa mesma chave.\nFórmula: equações equivalentes têm o mesmo valor de x; para tirar frações, multiplicam-se todos os termos pelo MMC dos denominadores.\nPasso 1: usar MMC(5, 2) = 10 em toda a primeira equação. 6x − 40 = 5x − 10.\nPasso 2: isolar x. 6x − 5x = −10 + 40 → x = 30.\nPasso 3: substituir x = 30 na segunda equação. 4(30 − 25) − 3k = −1 → 4 × 5 − 3k = −1 → 20 − 3k = −1.\nPasso 4: isolar k. 20 + 1 = 3k → 21 = 3k → k = 21 ÷ 3 = 7.\nConclusão: a raiz comum é x = 30 e exige k = 7, confirmando integralmente a afirmação.\nRegra rápida: ao aplicar o MMC, nunca deixe os números inteiros sem fração de fora da multiplicação.",
+  "pegadinha": "O advérbio obrigatoriamente tenta induzir marcação de Errado, e quem esquece de multiplicar −4 e −1 por 10 encontra x = 3 e k = −29.",
+  "conhecimento": "Duas equações são equivalentes quando compartilham a mesma raiz; ao eliminar denominadores, todo termo inteiro também é multiplicado pelo MMC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-06",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Fração de um total com acréscimo ou desconto e restante conhecido",
+  "dificuldade": 5,
+  "raciocinio": "Monte a equação somando a parte da equipe A (3/8 de x menos 10) com os 60 da equipe B e igualando ao total x.",
+  "enunciado": "Na conferência de um lote de autos de infração, a equipe A analisou 10 autos a menos que 3/8 do total do lote, e a equipe B analisou os 60 autos restantes. Nessa situação, o lote possuía exatamente 112 autos de infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um tanque dividido entre duas pessoas. Se a primeira pega 10 litros a menos que sua cota, esses 10 litros sobram dentro da parte da segunda pessoa; logo a cota da segunda vale menos que o que ela recebeu.\nFórmula: parte A + parte B = total x, traduzindo “10 a menos que 3/8 do total” como (3 ÷ 8) × x − 10.\nPasso 1: montar a equação. (3x ÷ 8) − 10 + 60 = x → (3x ÷ 8) + 50 = x.\nPasso 2: agrupar os termos com x. 50 = x − (3x ÷ 8) → 50 = 5x ÷ 8.\nPasso 3: resolver para x. 5x = 50 × 8 = 400 → x = 400 ÷ 5 = 80 autos.\nConclusão: o lote tinha 80 autos (20 na equipe A e 60 na B), não 112. O valor 112 vem de quem soma 10 a 60 em vez de subtrair, calculando 5x ÷ 8 = 70.\nRegra rápida: nunca chute se soma ou subtrai o ajuste; escreva a soma das partes igual ao total x.",
+  "pegadinha": "A frase 10 autos a menos faz o aluno somar 10 aos 60 restantes e igualar 5/8 a 70, chegando exatamente ao distrator inteiro 112.",
+  "conhecimento": "Em problemas de fração com acréscimo ou desconto, somar todas as expressões das partes e igualar a x evita inverter o sinal do ajuste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-07",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Frações sucessivas sobre o restante",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique as frações que sobram em cada etapa para igualar ao resto final de 36 cones e depois calcule o segundo bloqueio.",
+  "enunciado": "Uma viatura saiu com um estoque de cones e empregou 1/4 do total no primeiro bloqueio, 2/5 do restante no segundo e 1/3 do que ainda sobrou no terceiro, restando 36 cones. Logo, o estoque inicial era de 120 cones, tendo sido usados exatamente 36 cones no segundo bloqueio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em fazer três compras na viagem usando sempre uma fração do dinheiro que ainda está na carteira. Cada etapa reduz o que sobrou antes, e não o valor inicial.\nFórmula: sobra final = total x × (fração restante 1) × (fração restante 2) × (fração restante 3).\nPasso 1: achar o que sobra em cada etapa. Gastou 1/4, sobram 3/4; gastou 2/5 do resto, sobram 3/5; gastou 1/3 do novo resto, sobram 2/3.\nPasso 2: multiplicar as frações que sobram. (3 ÷ 4) × (3 ÷ 5) × (2 ÷ 3) = 18 ÷ 60 = 3 ÷ 10.\nPasso 3: igualar à sobra de 36 cones. (3 ÷ 10) × x = 36 → 3x = 360 → x = 120 cones.\nPasso 4: conferir o segundo bloqueio. Após usar 1/4 de 120 (30), restaram 90; no segundo usou 2/5 de 90 = 36 cones.\nConclusão: o estoque inicial era 120 e o segundo bloqueio usou 36 cones, exatamente como afirmado.\nRegra rápida: em frações do restante, multiplique as frações complementares (o que sobra) em sequência.",
+  "pegadinha": "Somar as frações 1/4 + 2/5 + 1/3 diretamente sobre o total, sem aplicar sobre o restante, leva a erro imediato na montagem da equação.",
+  "conhecimento": "Quando cada fração incide sobre o restante da etapa anterior, a sobra final corresponde ao produto sucessivo das frações complementares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Problemas de idades no passado e no futuro",
+  "dificuldade": 5,
+  "raciocinio": "Escreva a idade atual de Bruno como x e a de Carlos como x + 12, ajuste os tempos (+5 e −3) e use parênteses no dobro.",
+  "enunciado": "Atualmente, Carlos é 12 anos mais velho que Bruno, e a idade que Carlos terá daqui a 5 anos corresponde ao dobro da idade que Bruno tinha há 3 anos. Com base nessas informações, a idade atual de Carlos é igual a 32 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine duas marcas num calendário separadas por 12 anos. Daqui a 5 anos você avança 5 casas na idade de Carlos; há 3 anos você volta 3 casas na de Bruno, e o dobro vale para a idade inteira dele naquele passado.\nFórmula: se Bruno tem x hoje, Carlos tem x + 12; daqui a t anos soma-se t e há t anos subtrai-se t.\nPasso 1: escrever as idades nos tempos pedidos. Carlos daqui a 5 anos = (x + 12) + 5 = x + 17. Bruno há 3 anos = x − 3.\nPasso 2: montar a equação com parênteses no dobro. x + 17 = 2(x − 3).\nPasso 3: distribuir e resolver. x + 17 = 2x − 6 → 17 + 6 = 2x − x → x = 23 anos (Bruno).\nPasso 4: achar Carlos hoje. 23 + 12 = 35 anos.\nConclusão: Carlos tem 35 anos hoje, não 32. O número 32 sai de quem escreve 2x − 3 sem parênteses, achando x = 20 e Carlos = 32.\nRegra rápida: em problemas de idade, sempre coloque entre parênteses a expressão do passado ou futuro antes de multiplicar.",
+  "pegadinha": "Esquecer os parênteses ao dobrar (x − 3) gera 2x − 3 em vez de 2x − 6, produzindo x = 20 e a idade falsa de 32 anos para Carlos.",
+  "conhecimento": "Em problemas de idades, o fator multiplicativo (dobro, triplo) incide sobre toda a expressão temporal entre parênteses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-09",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Distribuição em grupos iguais com relação proporcional",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia os 8 agentes da central, multiplique o número de equipes g por 3g igualando a 147 e depois calcule 3g.",
+  "enunciado": "De um efetivo de 155 agentes, 8 permaneceram na central de comando e os demais foram distribuídos igualmente em equipes de patrulhamento, de modo que cada equipe ficou com o triplo do número total de equipes formadas. Nessa distribuição, cada equipe contou com exatamente 21 agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine arrumar cadeiras em fileiras iguais num auditório depois de separar 8 cadeiras para a mesa principal. O total de cadeiras nas fileiras é o número de fileiras vezes quantas cadeiras cabem em cada uma.\nFórmula: total nas equipes = (número de equipes g) × (agentes por equipe), com agentes por equipe = 3g.\nPasso 1: descontar os 8 agentes da central. 155 − 8 = 147 agentes nas equipes.\nPasso 2: montar a equação com g equipes e 3g agentes em cada. g × 3g = 147 → 3g² = 147.\nPasso 3: dividir por 3 e extrair a raiz positiva. g² = 147 ÷ 3 = 49 → g = 7 equipes.\nPasso 4: calcular agentes por equipe. 3 × 7 = 21 agentes.\nConclusão: foram 7 equipes com 21 agentes cada (7 × 21 + 8 = 155), exatamente como o item descreve.\nRegra rápida: após achar g, releia o pedido para não confundir número de grupos com quantidade em cada grupo.",
+  "pegadinha": "O enunciado exige separar primeiro os 8 agentes da central e lembrar ao final que o valor pedido é 3g (21), e não g (7).",
+  "conhecimento": "Na distribuição em grupos iguais com relação de proporcionalidade, o produto do número de grupos pelo tamanho de cada grupo iguala o efetivo distribuído.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-10",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Tradução algébrica de relações encadeadas entre três partes",
+  "dificuldade": 5,
+  "raciocinio": "Expresse os três turnos em função da manhã x, dividindo toda a expressão da tarde por 2 ao montar o turno da noite.",
+  "enunciado": "Em três turnos, uma unidade registrou 142 autuações, de modo que a tarde teve 8 autuações a menos que o dobro da manhã e a noite teve 10 autuações a mais que a metade da tarde. Nessa operação, o turno da manhã registrou exatamente 37 autuações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dividir uma conta de 142 reais entre três amigos escrevendo o valor de todos a partir do primeiro. Ao calcular metade da parte do segundo amigo, a divisão por 2 vale para tudo o que compõe o valor dele.\nFórmula: manhã + tarde + noite = 142, chamando a manhã de x.\nPasso 1: traduzir cada turno. Manhã = x; tarde = 2x − 8; noite = (2x − 8) ÷ 2 + 10.\nPasso 2: simplificar a noite dividindo os dois termos por 2. (2x − 8) ÷ 2 = x − 4; somando 10, noite = x + 6.\nPasso 3: somar os três turnos. x + (2x − 8) + (x + 6) = 142 → 4x − 2 = 142.\nPasso 4: isolar x. 4x = 144 → x = 144 ÷ 4 = 36 autuações.\nConclusão: a manhã teve 36 autuações (tarde 64 e noite 42), não 37. O valor 37 surge de dividir só 2x por 2 e esquecer de dividir −8 por 2, montando 4x − 6 = 142.\nRegra rápida: metade de uma soma ou diferença divide cada termo dela por 2.",
+  "pegadinha": "Ao calcular metade de (2x − 8), dividir apenas 2x por 2 e manter −8 sem dividir produz a equação falsa 4x − 6 = 142 e x = 37.",
+  "conhecimento": "Na tradução algébrica, dividir uma expressão composta por 2 exige dividir todos os seus termos, nunca apenas o termo com incógnita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Equação fracionária com múltiplos denominadores e raiz racional não inteira",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique toda a equação pelo MMC de 4, 6 e 3 (12), aplique distributiva cuidando do sinal negativo e simplifique.",
+  "enunciado": "A única solução real da equação (3x − 2)/4 − (x + 4)/6 = (x − 1)/3 é uma fração irredutível igual a 10/3, situada estritamente entre os inteiros 3 e 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: somar medidas vindas de réguas diferentes fica simples quando convertemos tudo para a mesma unidade. Aqui o 12 serve de régua comum para quartos, sextos e terços.\nFórmula: multiplicar ambos os lados pelo MMC dos denominadores conserva a raiz da equação.\nPasso 1: multiplicar todos os termos por MMC(4, 6, 3) = 12. 3(3x − 2) − 2(x + 4) = 4(x − 1).\nPasso 2: abrir os parênteses com atenção ao sinal de −2. 9x − 6 − 2x − 8 = 4x − 4.\nPasso 3: reduzir e isolar x. 7x − 14 = 4x − 4 → 7x − 4x = −4 + 14 → 3x = 10 → x = 10 ÷ 3.\nPasso 4: conferir o intervalo. 10 ÷ 3 = 3,33..., entre 3 e 4, e 10 e 3 não têm divisor comum além de 1 (fração irredutível).\nConclusão: a raiz é mesmo 10/3, entre 3 e 4. Quem erra o sinal em −2 × (+4) acha o inteiro falso −2 e rejeita 10/3.\nRegra rápida: raiz em fração não indica erro; revise o sinal antes dos parênteses.",
+  "pegadinha": "Quem erra o sinal em −2(x + 4) escrevendo −2x + 8 encontra a solução inteira x = −2 e julga erroneamente que a fração 10/3 está incorreta.",
+  "conhecimento": "Uma equação do 1º grau com coeficientes inteiros pode ter raiz racional não inteira, e o sinal negativo antes da fração afeta todo o numerador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-12",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Conceitos de aritmética e álgebra e restrição a ≠ 0 em ax + b = 0",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a fórmula x = −b/a funciona para todo a real, testando o caso limite a = 0.",
+  "enunciado": "Enquanto a aritmética trata das operações entre números, a álgebra ocupa-se da manipulação formal de equações e estruturas algébricas; nesse contexto, toda expressão da forma ax + b = 0, com a e b reais quaisquer, constitui equação do 1º grau com raiz real única dada por x = −b/a.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a aritmética é como somar suas compras no caixa com valores conhecidos, enquanto a álgebra cria uma regra com letras para qualquer valor. Mas nenhuma regra permite dividir uma conta por zero pessoas.\nRegra: a forma geral ax + b = 0 só define equação do 1º grau e só admite a fórmula x = −b ÷ a quando o coeficiente a é diferente de zero (a ≠ 0). A primeira parte sobre aritmética e álgebra está correta, mas a segunda falha ao permitir a = 0. Com a = 0 e b ≠ 0 (ex.: 0x + 5 = 0), não existe solução; com a = 0 e b = 0 (0x + 0 = 0), qualquer número real é solução.\nConclusão: nem toda expressão ax + b = 0 com a e b reais quaisquer é equação do 1º grau com raiz única, pois falta a exigência a ≠ 0. O erro comum é memorizar x = −b ÷ a sem conferir se o denominador pode zerar.\nRegra rápida: em ax + b = 0, o coeficiente b pode ser zero, mas o coeficiente a nunca pode ser zero.",
+  "pegadinha": "A primeira metade correta sobre aritmética e álgebra disfarça a generalização indevida de permitir a = 0 em ax + b = 0.",
+  "conhecimento": "Para que ax + b = 0 seja equação do 1º grau com raiz única x = −b/a, é indispensável que a ≠ 0, pois não existe divisão por zero.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-rlm-04-01",
   "materia": "rlm",
   "aula": "rlm-08",
@@ -6481,6 +6721,1086 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Ideia: Repartir 120 cones entre postos é como dividir uma pizza: se chegam 2 pessoas a mais, cada uma ganha menos fatias, e essa diferença monta a equação.\nFórmula: No início, cada posto recebe 120 ÷ n cones; com n + 2 postos, recebe 120 ÷ (n + 2). A equação final usa Δ = b² − 4ac e n = (−b ± √Δ) ÷ (2a).\nPasso 1: Escrever a diferença de 3 cones. 120 ÷ n − 120 ÷ (n + 2) = 3.\nPasso 2: Multiplicar tudo por n(n + 2). 120(n + 2) − 120n = 3n(n + 2), logo 3n² + 6n − 240 = 0.\nPasso 3: Dividir por 3. n² + 2n − 80 = 0.\nPasso 4: Achar n. Δ = 4 + 320 = 324 (√324 = 18); n₁ = (−2 + 18) ÷ 2 = 8 e n₂ = −10 (descartado).\nPasso 5: Achar os cones iniciais por posto. 120 ÷ 8 = 15 cones.\nConclusão: Com 8 postos são 15 cones cada e, com 10 postos, 12 cones (3 a menos), confirmando o enunciado.\nRegra rápida: Após achar a raiz positiva, confira se o item pede x ou uma conta feita com x.",
   "pegadinha": "Parar na raiz n = 8 e achar que o item errou ao dizer 15, ou confundir os 15 cones iniciais com os 12 da hipótese.",
   "conhecimento": "Problemas modelados por equação do 2º grau exigem descartar raízes incompatíveis com o contexto e retornar à grandeza pedida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão diretamente proporcional com frações",
+  "subassunto": "Redução ao mesmo denominador para repartição proporcional a três frações",
+  "dificuldade": 5,
+  "raciocinio": "Igualar os denominadores pelo MMC antes de somar os pesos, sem usar apenas os numeradores.",
+  "enunciado": "Um lote de 138 cones de sinalização será distribuído entre três postos rodoviários em partes diretamente proporcionais a 1/2, 2/3 e 3/4. Nessa repartição, o posto correspondente à maior fração receberá exatamente 69 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Somar frações com denominadores diferentes é como juntar fatias de pizzas cortadas em tamanhos distintos; primeiro precisamos cortar tudo em fatias iguais.\nFórmula: Na divisão diretamente proporcional a frações, igualamos os denominadores pelo MMC e usamos a parte de cima como peso: k = Total ÷ soma dos pesos, e cada cota = peso × k.\nPasso 1: igualar os denominadores de 1/2, 2/3 e 3/4 usando o MMC de 2, 3 e 4, que é 12. Obtemos 6/12, 8/12 e 9/12.\nPasso 2: somar os pesos de cima e achar o valor de uma parte. 6 + 8 + 9 = 23; k = 138 ÷ 23 = 6 cones por peso.\nPasso 3: multiplicar o maior peso (9, referente a 3/4) por k. 9 × 6 = 54 cones.\nConclusão: O posto da maior fração recebe 54 cones, e não 69. O número 69 vem do erro de ignorar os denominadores e dividir 138 apenas pelos numeradores 1, 2 e 3 (138 ÷ 6 = 23; 3 × 23 = 69).\nRegra rápida: Frações diferentes na divisão proporcional exigem denominador comum antes de somar os pesos.",
+  "pegadinha": "Usar apenas os numeradores 1, 2 e 3 como pesos leva exatamente a 69 cones.",
+  "conhecimento": "Na divisão diretamente proporcional a frações, os pesos reais surgem após reduzir todas ao mesmo denominador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão diretamente proporcional com frações",
+  "subassunto": "Repartição com número inteiro e frações combinada com diferença entre cotas",
+  "dificuldade": 5,
+  "raciocinio": "Converter o inteiro para o mesmo denominador das frações, achar as três cotas e comparar a maior com a soma das demais.",
+  "enunciado": "Um total de 390 horas de patrulhamento será repartido entre três equipes em partes diretamente proporcionais a 2, 3/4 e 1/2. Nesse caso, a equipe de maior cota receberá 90 horas a mais que a soma das horas atribuídas às outras duas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dividir horas usando um número inteiro e frações é como medir ingredientes com xícara inteira, três quartos e meia xícara; tudo fica claro ao passar para a menor medida.\nFórmula: Transformamos todos os índices em frações de mesmo denominador pelo MMC e aplicamos k = Total ÷ soma dos pesos, sendo cada cota = peso × k (em horas).\nPasso 1: escrever 2, 3/4 e 1/2 com denominador 4. Ficam 8/4, 3/4 e 2/4, gerando pesos 8, 3 e 2.\nPasso 2: somar os pesos e calcular k. 8 + 3 + 2 = 13; k = 390 ÷ 13 = 30 horas por peso.\nPasso 3: achar a cota de cada equipe. Maior: 8 × 30 = 240 h; segunda: 3 × 30 = 90 h; menor: 2 × 30 = 60 h.\nPasso 4: comparar a maior cota com a soma das outras duas. 90 + 60 = 150 h; 240 − 150 = 90 h.\nConclusão: A maior cota realmente supera a soma das outras duas em exatamente 90 horas, confirmando a afirmação.\nRegra rápida: Converta inteiros para o mesmo denominador das frações e depois divida o total pela soma dos numeradores.",
+  "pegadinha": "Tratar o inteiro 2 como peso 2 sem convertê-lo para 8/4 distorce completamente todas as cotas.",
+  "conhecimento": "Um número inteiro deve ser escrito sobre o mesmo denominador das frações para manter a proporção correta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão em duas partes inversamente proporcionais",
+  "subassunto": "Troca de índices e diferença entre as duas cotas",
+  "dificuldade": 5,
+  "raciocinio": "Inverter os dois índices entre os participantes, achar cada cota e calcular a diferença entre elas.",
+  "enunciado": "Uma remessa de 260 processos administrativos será distribuída entre Ana e Bruno em partes inversamente proporcionais às pendências de cada um, que são 5 e 8, respectivamente. Assim, Ana receberá 60 processos a mais que Bruno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dividir serviço de forma inversa às pendências é como distribuir caixas entre dois carregadores: quem já carrega mais peso recebe menos caixas novas.\nFórmula: Para duas partes inversamente proporcionais a a e b, trocamos os índices de lugar e dividimos diretamente proporcional a b e a. Assim, k = Total ÷ (a + b).\nPasso 1: trocar os índices 5 (Ana) e 8 (Bruno). Ana fica com peso 8 e Bruno fica com peso 5.\nPasso 2: somar os pesos e achar k. 8 + 5 = 13; k = 260 ÷ 13 = 20 processos por peso.\nPasso 3: calcular cada cota. Ana = 8 × 20 = 160 processos; Bruno = 5 × 20 = 100 processos.\nPasso 4: calcular a diferença entre as duas cotas. 160 − 100 = 60 processos.\nConclusão: Ana recebe 160 processos e Bruno recebe 100, ou seja, Ana fica com exatamente 60 processos a mais que Bruno.\nRegra rápida: Na divisão inversa entre apenas duas pessoas, inverta os dois índices e faça uma divisão direta comum.",
+  "pegadinha": "Atribuir o maior peso a quem tem o maior índice (8) inverte quem recebe mais processos.",
+  "conhecimento": "Em divisão inversamente proporcional a dois valores, a menor referência sempre recebe a maior parcela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão em duas partes inversamente proporcionais",
+  "subassunto": "Conversão de horas e minutos antes da divisão inversa",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1 h 30 min para 90 minutos (nunca 1,3 h nem 130) antes de inverter os índices.",
+  "enunciado": "Uma verba de R$ 22.100,00 será dividida entre dois postos em partes inversamente proporcionais aos seus tempos médios de atendimento: 1 h 30 min no posto A e 40 min no posto B. Nessa divisão, caberá ao posto B o valor de R$ 16.900,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Comparar 1 h 30 min com 40 min sem converter é como somar reais com centavos sem ajustar a vírgula; é preciso colocar ambos na mesma unidade de tempo.\nFórmula: Convertemos os tempos para minutos e, como a divisão é inversa entre dois postos, trocamos os valores de posição: k = Total ÷ (peso A + peso B).\nPasso 1: converter 1 h 30 min para minutos. 60 + 30 = 90 min (posto A), contra 40 min (posto B). Simplificando por 10, os índices são 9 e 4.\nPasso 2: trocar os índices por ser divisão inversa. Posto A fica com peso 4 e posto B fica com peso 9.\nPasso 3: somar os pesos e achar k. 4 + 9 = 13; k = 22.100 ÷ 13 = R$ 1.700,00 por peso.\nPasso 4: achar a parte do posto B. 9 × 1.700 = R$ 15.300,00.\nConclusão: O posto B recebe R$ 15.300,00, e não R$ 16.900,00. O erro de R$ 16.900,00 surge ao ler 1 h 30 min como 130 (ou 1,3 h), somando 13 + 4 = 17 e fazendo 13 × 1.300.\nRegra rápida: Converta horas em minutos (1 h = 60 min) antes de montar qualquer proporção.",
+  "pegadinha": "Ler 1 h 30 min como 130 min (ou 1,3 h) leva exatamente a R$ 16.900,00 para o posto B.",
+  "conhecimento": "Grandezas em unidades mistas precisam ser convertidas para a mesma unidade antes de calcular a divisão proporcional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão simultaneamente proporcional",
+  "subassunto": "Partes diretamente proporcionais a um critério e inversamente a outro com inteiros",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada índice direto pelo respectivo índice inverso, igualar denominadores e subtrair a menor cota da maior.",
+  "enunciado": "Uma verba de R$ 33.000,00 será dividida entre três delegacias em partes diretamente proporcionais às extensões de seus trechos (30 km, 40 km e 50 km) e inversamente proporcionais às falhas registradas (2, 3 e 6, respectivamente). A maior parcela superará a menor em R$ 6.000,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Repartir verba por dois critérios é como premiar vendas descontando atrasos: o critério direto sobe a cota e o inverso reduz.\nFórmula: Na divisão simultânea, cada grupo recebe o peso (índice direto ÷ índice inverso). Igualamos denominadores e fazemos k = Total ÷ soma dos pesos.\nPasso 1: dividir extensão por falhas. Grupo 1: 30 ÷ 2 = 15; Grupo 2: 40 ÷ 3; Grupo 3: 50 ÷ 6 = 25/3.\nPasso 2: igualar o denominador para 3 e simplificar por 5. 45/3, 40/3 e 25/3 viram pesos 9, 8 e 5.\nPasso 3: somar os pesos e calcular k. 9 + 8 + 5 = 22; k = 33.000 ÷ 22 = R$ 1.500,00.\nPasso 4: achar maior e menor cota e subtrair. 9 × 1.500 = 13.500; 5 × 1.500 = 7.500; 13.500 − 7.500 = R$ 6.000,00.\nConclusão: A maior parcela supera a menor em exatamente R$ 6.000,00, confirmando a afirmação.\nRegra rápida: Em divisão simultânea, divida o índice direto pelo inverso e simplifique os pesos.",
+  "pegadinha": "Supor que o maior trecho (50 km) garante a maior verba ignora o peso penalizador das 6 falhas.",
+  "conhecimento": "Na divisão composta (direta e inversa), o peso final de cada parte resulta do quociente entre o índice direto e o inverso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão simultaneamente proporcional",
+  "subassunto": "Divisão direta por inteiros e inversa por frações",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada inteiro pela fração inversa correspondente (multiplicando pelo inverso dela), sem multiplicar direto pela fração.",
+  "enunciado": "Ao repartir 209 relatórios entre três equipes em partes diretamente proporcionais a 2, 3 e 6 e, simultaneamente, inversamente proporcionais a 1/3, 3/5 e 3/4, nessa ordem, a segunda equipe receberá exatamente 54 relatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando o segundo critério é inverso, ele atua como divisor; se esse divisor for uma fração menor que 1, dividir por ela faz a cota crescer em vez de encolher.\nFórmula: Na divisão simultânea, peso = índice direto ÷ índice inverso. Dividir por uma fração equivale a multiplicar pela fração invertida. Depois, k = Total ÷ soma dos pesos.\nPasso 1: calcular cada peso invertendo as frações. Equipe 1: 2 × 3/1 = 6; Equipe 2: 3 × 5/3 = 5; Equipe 3: 6 × 4/3 = 8.\nPasso 2: somar os pesos e achar k. 6 + 5 + 8 = 19; k = 209 ÷ 19 = 11 relatórios por peso.\nPasso 3: calcular a cota da segunda equipe. 5 × 11 = 55 relatórios.\nConclusão: A segunda equipe recebe 55 relatórios, e não 54. O valor 54 surge do descuido de multiplicar os índices pelas frações (2/3, 9/5 e 9/2, que dão pesos 20, 54 e 135).\nRegra rápida: Inversamente proporcional a uma fração significa multiplicar o valor direto pela fração virada de ponta-cabeça.",
+  "pegadinha": "Multiplicar diretamente pelos valores fracionários em vez de dividir por eles produz o número enganoso 54.",
+  "conhecimento": "Na divisão simultânea com frações na parte inversa, deve-se multiplicar cada índice direto pelo inverso da fração correspondente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Três vazões simultâneas com sinais opostos e conversão em horas e minutos",
+  "dificuldade": 5,
+  "raciocinio": "Somar os inversos das duas bombas, subtrair o inverso do dreno, inverter o resultado e converter os décimos de hora em minutos.",
+  "enunciado": "Um reservatório vazio dispõe de duas bombas, que o enchem isoladamente em 6 horas e 8 horas, e de um dreno, que o esvazia em 12 horas. Acionados os três simultaneamente, o reservatório ficará cheio em exatamente 4 horas e 48 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Encher um reservatório com duas bombas ligadas e um dreno aberto é como depositar água com dois baldes enquanto um furo no fundo deixa parte dela escorrer.\nFórmula: Somamos o que cada bomba enche em 1 hora e subtraímos o que o dreno retira: 1/T = 1/t1 + 1/t2 − 1/t3, onde T é o tempo total em horas.\nPasso 1: montar a fração preenchida por hora com MMC de 6, 8 e 12, que é 24. 1/6 + 1/8 − 1/12 = (4 + 3 − 2) ÷ 24 = 5/24 por hora.\nPasso 2: inverter a fração para achar o tempo total T em horas. T = 24 ÷ 5 = 4,8 horas.\nPasso 3: transformar a parte decimal (0,8 hora) em minutos multiplicando por 60. 0,8 × 60 = 48 minutos.\nConclusão: O reservatório enche em 4 horas e 48 minutos, exatamente como afirma o enunciado.\nRegra rápida: Em torneiras simultâneas, some as frações de quem enche, subtraia quem esvazia e inverta o resultado.",
+  "pegadinha": "Confundir 4,8 horas com 4 horas e 80 minutos (ou 4 horas e 8 minutos) ou somar o dreno em vez de subtrair.",
+  "conhecimento": "Vazões que enchem somam taxas positivas e vazões que esvaziam entram com sinal negativo na fórmula dos inversos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Três agentes trabalhando juntos e conversão de fração decimal de hora",
+  "dificuldade": 5,
+  "raciocinio": "Somar as três taxas por hora, inverter para achar 2,4 horas e converter 0,4 hora em 24 minutos (não 40).",
+  "enunciado": "Três servidores conferem um lote de documentos em 4 horas, 10 horas e 15 horas, respectivamente, quando atuam sozinhos. Trabalhando juntos e mantendo seus ritmos constantes, os três concluirão a conferência desse lote em 2 horas e 40 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando três pessoas fazem o mesmo serviço juntas, cada uma conclui uma fatia em 1 hora; somamos essas fatias para descobrir quanto tempo leva para completar o todo.\nFórmula: Para três agentes trabalhando juntos, 1/T = 1/t1 + 1/t2 + 1/t3, onde t1, t2 e t3 são os tempos individuais em horas e T é o tempo conjunto em horas.\nPasso 1: somar o trabalho feito em 1 hora usando MMC de 4, 10 e 15, que é 60. 1/4 + 1/10 + 1/15 = (15 + 6 + 4) ÷ 60 = 25/60 = 5/12 por hora.\nPasso 2: inverter o resultado para achar o tempo total em horas. T = 12 ÷ 5 = 2,4 horas.\nPasso 3: converter 0,4 hora em minutos multiplicando por 60. 0,4 × 60 = 24 minutos.\nConclusão: O tempo real é 2 horas e 24 minutos, e não 2 horas e 40 minutos. O erro de 2 h 40 min acontece quando se lê 0,4 hora como 40 minutos sem multiplicar por 60.\nRegra rápida: Fração decimal de hora sempre se multiplica por 60 para virar minutos (0,4 h = 24 min, nunca 40 min).",
+  "pegadinha": "Converter 2,4 horas direto para 2 h 40 min em vez de multiplicar 0,4 por 60 minutos.",
+  "conhecimento": "No sistema sexagesimal de tempo, a parte decimal da hora deve ser multiplicada por 60 para obter os minutos exatos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Serviço executado em etapas (início individual seguido de trabalho conjunto)",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a fração feita nas 2 horas iniciais, dividir o restante pela soma das taxas e somar as 2 horas ao tempo em dupla.",
+  "enunciado": "Sozinho, Lucas revisa um arquivo de ocorrências em 12 horas, enquanto Marta realiza o mesmo serviço em 18 horas. Se Lucas trabalhar sozinho por 2 horas e, em seguida, Marta se juntar a ele até o término, toda a revisão será concluída em 8 horas contadas do início.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando uma pessoa adianta parte de uma limpeza sozinha e outra entra depois, primeiro descontamos o pedaço já limpo e só então calculamos o tempo em dupla para o que faltou.\nFórmula: Trabalho feito = taxa por hora × tempo. Em conjunto, a taxa é 1/t1 + 1/t2, e o tempo restante é fração restante ÷ taxa conjunta (em horas).\nPasso 1: calcular a fração feita por Lucas em 2 horas. 2 × 1/12 = 2/12 = 1/6 do serviço; faltam 1 − 1/6 = 5/6.\nPasso 2: somar as taxas por hora dos dois juntos usando MMC de 12 e 18, que é 36. 1/12 + 1/18 = (3 + 2) ÷ 36 = 5/36 por hora.\nPasso 3: dividir o que falta pela taxa conjunta. (5/6) ÷ (5/36) = (5/6) × (36/5) = 6 horas trabalhando juntos.\nPasso 4: somar as 2 horas iniciais às 6 horas em dupla. 2 + 6 = 8 horas no total.\nConclusão: Toda a revisão termina exatamente em 8 horas contadas do início, confirmando o item.\nRegra rápida: Em trabalho por etapas, subtraia a fração já pronta, calcule o tempo do resto e some o tempo inicial.",
+  "pegadinha": "Parar nas 6 horas do trabalho em dupla e esquecer de somar as 2 horas iniciais trabalhadas por Lucas.",
+  "conhecimento": "O método do tempo padrão permite descontar frações já concluídas antes de aplicar a taxa conjunta ao serviço remanescente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Vazões opostas com reservatório parcialmente preenchido",
+  "dificuldade": 5,
+  "raciocinio": "Achar a taxa líquida (1/6 − 1/8 = 1/24) e aplicá-la sobre os 2/3 vazios do tanque, não sobre o 1/3 já cheio.",
+  "enunciado": "Um reservatório encontra-se com um terço de sua capacidade preenchida. Uma bomba enche o reservatório vazio em 6 horas, e um dreno o esvazia completamente em 8 horas. Acionados juntos a partir desse nível, o reservatório ficará cheio em 8 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Completar uma caixa-d'água que já tem um terço cheio enquanto um ralo drena água significa encher apenas os dois terços vazios usando o saldo líquido entre entrada e saída.\nFórmula: A taxa líquida por hora é 1/t1 − 1/t2 (t1 enche e t2 esvazia, em horas). O tempo necessário é igual à fração vazia dividida pela taxa líquida.\nPasso 1: achar a fração que entra por hora descontando o dreno (MMC de 6 e 8 é 24). 1/6 − 1/8 = (4 − 3) ÷ 24 = 1/24 do tanque por hora.\nPasso 2: calcular quanto falta encher. Se já há 1/3 cheio, falta 1 − 1/3 = 2/3 do tanque.\nPasso 3: dividir a fração vazia pela taxa líquida (ou multiplicar 2/3 pelo tempo cheio de 24 h). (2/3) ÷ (1/24) = (2/3) × 24 = 16 horas.\nConclusão: O reservatório leva 16 horas para completar, e não 8 horas. O número 8 sai do erro de multiplicar 24 horas pela fração já cheia (1/3 × 24 = 8) em vez da parte vazia.\nRegra rápida: Quando o tanque já tem água, aplique o tempo total sobre a fração que ainda está vazia.",
+  "pegadinha": "Multiplicar o tempo de enchimento total (24 h) pela fração já cheia (1/3) gera 8 horas, valor que parece plausível.",
+  "conhecimento": "Com volume inicial já presente, o tempo para completar o reservatório corresponde à razão entre a fração vazia e a vazão líquida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-11",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Conceito de divisão proporcional",
+  "subassunto": "Produto constante na divisão inversamente proporcional e equivalência aos inversos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que parte × índice = k é sempre constante na divisão inversa e equivale a dividir diretamente pelos inversos.",
+  "enunciado": "Na repartição de uma grandeza positiva em partes inversamente proporcionais a números reais positivos distintos, o produto de cada parcela pelo respectivo índice de referência é sempre constante e equivale a dividir a grandeza em partes diretamente proporcionais aos inversos desses índices.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa gangorra em equilíbrio: quanto maior o peso em um lado, menor precisa ser a distância dele até o centro, de modo que peso × distância permanece sempre igual.\nRegra: Na divisão inversamente proporcional a índices positivos a, b e c, as parcelas x, y e z satisfazem x × a = y × b = z × c = k (produto constante). Dividir cada parcela pelo inverso do índice (x ÷ 1/a) gera exatamente esse mesmo produto x × a.\nConclusão: As duas formas descrevem a mesma relação matemática e valem sempre para quaisquer índices reais positivos, sejam inteiros ou frações, confirmando integralmente a afirmação.\nRegra rápida: Divisão inversa significa produto constante (parte × índice = k) e equivale à divisão direta pelos inversos.",
+  "pegadinha": "A palavra “sempre” e a menção a “produto” levam muitos candidatos a suspeitar erroneamente de uma afirmação restritiva falsa.",
+  "conhecimento": "Dividir em partes inversamente proporcionais a índices positivos é matematicamente idêntico a dividir em partes diretamente proporcionais aos seus inversos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Limitação do atalho produto dividido pela soma para dois tempos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que a soma dos inversos vale para qualquer número de agentes, mas o atalho produto ÷ soma vale apenas para dois tempos.",
+  "enunciado": "Quando três agentes executam a mesma tarefa com ritmos constantes e tempos individuais distintos, o inverso do tempo conjunto equivale à soma dos inversos dos tempos individuais, podendo esse tempo conjunto ser calculado diretamente dividindo o produto dos três tempos pela soma deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se três caixas de supermercado atendem a mesma fila juntos, somamos quantos clientes cada caixa atende por hora; um atalho criado para apenas dois caixas quebra ao tentar usá-lo com três.\nRegra: A fórmula geral 1/T = 1/t1 + 1/t2 + 1/t3 vale para qualquer quantidade de agentes. Já o atalho (produto ÷ soma) resulta da simplificação de 1/t1 + 1/t2 e só funciona para exatamente dois tempos.\nConclusão: A primeira parte está correta, mas a segunda falha ao estender o atalho para três agentes. Exemplo: com 2 h, 3 h e 6 h, a soma dos inversos dá 1 hora, enquanto (2 × 3 × 6) ÷ (2 + 3 + 6) dá 36 ÷ 11, mais de 3 horas.\nRegra rápida: Use produto ÷ soma somente para dois tempos; com três ou mais, some sempre os inversos.",
+  "pegadinha": "A primeira metade é verdadeira e técnica, escondendo no final a generalização indevida do atalho de dois tempos para três.",
+  "conhecimento": "O atalho produto dos tempos dividido pela soma dos tempos aplica-se exclusivamente a dois tempos, ainda que com sinais contrários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Conceito de razão e alteração ao somar constante igual aos termos",
+  "dificuldade": 5,
+  "raciocinio": "Testar a soma de constante igual com um exemplo concreto da razão 3/5 e conferir se o quociente se mantém.",
+  "enunciado": "Em um turno de fiscalização, a razão entre caminhões e automóveis abordados foi 3/5. Se, no turno seguinte, cada uma dessas duas quantidades aumentar em exatamente 10 unidades, a nova razão entre caminhões e automóveis permanecerá igual a 3/5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma jarra com 3 copos de suco e 5 de água. Jogar 10 copos de suco e 10 de água deixa a mistura mais forte, pois soma partes iguais ao que era desigual.\nFórmula: Razão é A ÷ B, e duas razões são iguais quando A × D = B × C. Serve para testar se a fração nova equivale à antiga.\nPasso 1: escolher um caso com razão 3/5, como 30 caminhões e 50 automóveis (30 ÷ 50 = 3/5).\nPasso 2: somar 10 em cada quantidade. Caminhões = 30 + 10 = 40; automóveis = 50 + 10 = 60.\nPasso 3: simplificar a nova razão. 40 ÷ 60 = 2/3, diferente de 3/5.\nConclusão: A razão mudou para 2/3, logo o enunciado está equivocado. O erro comum é confundir somar um valor igual com multiplicar pelo mesmo fator.\nRegra rápida: Somar o mesmo número positivo aos dois termos sempre muda a razão quando ela não é 1.",
+  "pegadinha": "Induzir o candidato a achar que somar o mesmo valor aos dois termos mantém a proporção intacta.",
+  "conhecimento": "Uma razão A/B diferente de 1 só se preserva ao multiplicar ou dividir ambos os termos pelo mesmo fator não nulo, nunca ao somar a mesma constante positiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Propriedade fundamental da proporção com expressões algébricas",
+  "dificuldade": 5,
+  "raciocinio": "Montar (x + 8) ÷ (2x − 4) = 5 ÷ 6, multiplicar em cruz usando distributiva e somar os valores dos dois setores.",
+  "enunciado": "Dois setores têm, respectivamente, (x + 8) e (2x − 4) processos pendentes, em uma razão de 5 para 6, nessa ordem. Nessas condições, os dois setores somam exatamente 55 processos pendentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma balança de dois pratos com caixas de peso desconhecido x e pesos soltos. Multiplicar em cruz nivela tudo na mesma linha e revela quanto pesa cada caixa.\nFórmula: Na proporção A ÷ B = C ÷ D, vale A × D = B × C, em que A e B seguem a ordem do texto. Serve para transformar a igualdade de frações em equação simples.\nPasso 1: montar a proporção na ordem dada. (x + 8) ÷ (2x − 4) = 5 ÷ 6.\nPasso 2: multiplicar em cruz com distributiva. 6 × (x + 8) = 5 × (2x − 4), logo 6x + 48 = 10x − 20.\nPasso 3: isolar x. 48 + 20 = 10x − 6x, logo 68 = 4x e x = 68 ÷ 4 = 17.\nPasso 4: substituir x em cada setor e somar. Primeiro = 17 + 8 = 25; segundo = 2 × 17 − 4 = 30; total = 25 + 30 = 55.\nConclusão: A soma real é 55 processos, confirmando exatamente o que foi afirmado.\nRegra rápida: Multiplique em cruz distribuindo o fator por toda a soma ou subtração, e sempre cheque o que a questão pediu no fim.",
+  "pegadinha": "Esquecer de aplicar a distributiva ao multiplicar em cruz ou parar no valor de x = 17 sem somar os dois setores.",
+  "conhecimento": "Pela propriedade fundamental das proporções, o produto dos extremos é igual ao produto dos meios, mantendo-se a ordem dos termos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Cálculo de uma parte a partir da outra parte conhecida e comparação ponderada",
+  "dificuldade": 5,
+  "raciocinio": "Usar 84 como a parte correspondente ao peso 7 (não como total), achar os 60 autos graves e comparar os totais de pontos.",
+  "enunciado": "Em uma fiscalização, a razão entre autos graves e leves lavrados foi de 5 para 7, nessa ordem, sendo 84 o total de autos leves. Se cada auto grave equivale a 5 pontos e cada leve a 3 pontos, a soma de pontos dos autos leves superou a dos graves.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas pilhas de moedas, uma de R$ 5 e outra de R$ 3. Mesmo com menos moedas na pilha de R$ 5, ela pode somar mais dinheiro no total.\nFórmula: Na proporção G ÷ L = 5 ÷ 7, G é a quantidade de autos graves e L a de leves. Serve para achar uma parte usando a outra parte conhecida.\nPasso 1: substituir L = 84 na razão, respeitando a ordem. G ÷ 84 = 5 ÷ 7.\nPasso 2: multiplicar em cruz para achar G. 7 × G = 5 × 84 = 420, logo G = 420 ÷ 7 = 60 autos graves.\nPasso 3: calcular os pontos de cada grupo. Graves = 60 × 5 = 300 pontos; leves = 84 × 3 = 252 pontos.\nConclusão: Os autos graves somaram 300 pontos e superaram os 252 dos leves, contradizendo o texto. O descuido comum é somar 5 + 7 = 12 e dividir 84 por 12, tratando 84 como o total em vez de só os leves.\nRegra rápida: Antes de somar as partes da razão, confirme se o número dado no enunciado é o total ou apenas uma das partes.",
+  "pegadinha": "Tratar o número 84 como total geral e dividir por 5 + 7 = 12, achando 35 autos graves (175 pontos) em vez de 60 (300 pontos).",
+  "conhecimento": "Quando o enunciado fornece o valor de uma das partes da razão, iguala-se esse valor ao termo correspondente na proporção, e não à soma dos termos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Conversão de razão parte/total em razão parte/parte e cálculo do total",
+  "dificuldade": 5,
+  "raciocinio": "Achar que os irregulares correspondem a 3/8 do total, descobrir 1 parte = 15 e confirmar razão 3/5 e total 120.",
+  "enunciado": "Em uma blitz, 45 veículos estavam irregulares e os demais regulares, sendo de 5/8 a razão entre regulares e o total abordado. Nesse caso, a razão entre irregulares e regulares foi de 3/5, e o total de veículos abordados foi de 120.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma barra de chocolate com 8 quadradinhos iguais. Se 5 são de chocolate ao leite, os outros 3 só podem ser amargos, dando 3 amargos para cada 5 ao leite.\nFórmula: Razão parte/total = parte ÷ total; a outra parte é o complemento (total − parte). Serve para achar cada fatia e comparar uma parte com a outra.\nPasso 1: achar a fração dos irregulares sobre o total. 8 − 5 = 3 partes de 8, ou seja, 3/8 do total.\nPasso 2: achar quanto vale 1 parte (k). Como 3 partes equivalem a 45 veículos, 1 parte = 45 ÷ 3 = 15 veículos.\nPasso 3: calcular regulares e o total. Regulares = 5 × 15 = 75; total = 8 × 15 = 120 veículos.\nPasso 4: montar a razão entre irregulares e regulares. 45 ÷ 75 = 3/5.\nConclusão: A razão é 3/5 e o total é 120, confirmando integralmente a afirmação.\nRegra rápida: Se uma parte vale a/b do total, a outra vale (b − a)/b, e a razão entre elas é (b − a)/a.",
+  "pegadinha": "Usar os 45 veículos irregulares diretamente sobre 5/8 ou inverter a ordem para 5/3 ao montar a razão entre irregulares e regulares.",
+  "conhecimento": "A razão entre uma parte e o todo define a fração complementar da outra parte e permite obter diretamente a razão parte/parte e o total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Alteração da razão após acréscimo em uma única parte",
+  "dificuldade": 5,
+  "raciocinio": "Montar 4k ÷ (3k + 18) = 2 ÷ 3 para achar k = 6 e somar os 18 utilitários novos ao total inicial de 42.",
+  "enunciado": "Em um pátio, a razão entre caminhonetes e utilitários era de 4 para 3, nessa ordem. Com a entrada de 18 novos utilitários, sem mudança nas caminhonetes, a razão passou a 2 para 3. Nessas condições, o pátio passou a abrigar 42 veículos ao todo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma caixa com 4 canetas azuis para cada 3 pretas. Se você só acrescenta canetas pretas, a proporção muda e o total final precisa incluir as canetas novas.\nFórmula: Escrevemos C = 4k e U = 3k, em que k é o tamanho de cada parte, e montamos C ÷ (U + 18) = 2 ÷ 3. Serve para ligar a situação antiga à nova.\nPasso 1: substituir C e U na nova razão. 4k ÷ (3k + 18) = 2 ÷ 3.\nPasso 2: multiplicar em cruz. 3 × 4k = 2 × (3k + 18), logo 12k = 6k + 36, 6k = 36 e k = 6.\nPasso 3: achar as quantidades iniciais. Caminhonetes = 4 × 6 = 24; utilitários antes = 3 × 6 = 18.\nPasso 4: somar os 18 utilitários que entraram. Utilitários depois = 18 + 18 = 36; total final = 24 + 36 = 60.\nConclusão: O total final é 60, e não 42. O número 42 vem do descuido de somar 24 + 18 e esquecer os 18 novos utilitários.\nRegra rápida: Quando entram itens novos, confira se o enunciado pede o total inicial ou o total após o acréscimo.",
+  "pegadinha": "Apresentar 42 (o total inicial antes da entrada dos 18 utilitários) como se fosse o total final do pátio.",
+  "conhecimento": "Ao acrescentar elementos a apenas uma das partes de uma razão, resolve-se a nova proporção pela constante k e atualiza-se o total com o acréscimo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Alteração da razão por transferência entre duas partes com total constante",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair 12 de Alfa e somar 12 em Beta na proporção (5k − 12) ÷ (3k + 12) = 7 ÷ 9 para achar k = 8 e total 8k = 64.",
+  "enunciado": "A razão entre os efetivos dos postos Alfa e Beta era de 5 para 3, nessa ordem. Após a transferência de 12 agentes de Alfa para Beta, sem outras alterações, a razão entre os efetivos de Alfa e Beta passou a 7 para 9. Assim, os dois postos somam exatamente 64 agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em tirar 12 moedas do bolso esquerdo e pôr no bolso direito. A quantia total não muda, mas um bolso perde 12 e o outro ganha 12 ao mesmo tempo.\nFórmula: Com Alfa = 5k e Beta = 3k, a transferência gera (5k − 12) ÷ (3k + 12) = 7 ÷ 9. Serve para achar o valor de cada parte k quando há troca entre grupos.\nPasso 1: multiplicar em cruz. 9 × (5k − 12) = 7 × (3k + 12), logo 45k − 108 = 21k + 84.\nPasso 2: juntar termos com k e números. 45k − 21k = 84 + 108, logo 24k = 192 e k = 192 ÷ 24 = 8.\nPasso 3: achar os efetivos iniciais e a soma. Alfa = 5 × 8 = 40; Beta = 3 × 8 = 24; total = 40 + 24 = 64.\nPasso 4: conferir depois da troca. (40 − 12) ÷ (24 + 12) = 28 ÷ 36 = 7/9.\nConclusão: A soma dos dois efetivos é exatamente 64 agentes, confirmando a afirmação.\nRegra rápida: Em transferência entre dois grupos, subtraia o valor de quem envia e some o mesmo valor em quem recebe.",
+  "pegadinha": "Alterar apenas um dos termos da razão na transferência, esquecendo que a saída de um grupo é entrada no outro.",
+  "conhecimento": "Em transferências internas entre dois grupos, a soma total permanece constante enquanto um termo diminui e o outro aumenta na mesma quantidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Aplicação de razão sobre subconjunto restante após exclusão de parcela do total",
+  "dificuldade": 5,
+  "raciocinio": "Descontar os 34 veículos fora da carga dos 210, dividir 176 por 11 partes (k = 16) e achar a diferença (7 − 4) × 16 = 48.",
+  "enunciado": "Em uma operação com 210 veículos abordados, 34 não pertenciam ao transporte de carga, e os demais dividiam-se entre carga seca e tanque na razão de 7 para 4, nessa ordem. Nessas condições, o número de veículos de carga seca superou o de tanque em exatamente 48 unidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na conta de um lanche em que uma pessoa paga separado o próprio item e duas amigas dividem o resto. Primeiro você desconta a parte avulsa, só depois divide o que sobrou.\nFórmula: Restante = total − excluídos; cada parte k = restante ÷ (a + b), onde a e b são os termos da razão. Serve para aplicar a proporção apenas ao grupo certo.\nPasso 1: descontar os veículos que não são de carga. 210 − 34 = 176 veículos.\nPasso 2: dividir o restante pela soma das partes da razão (7 + 4 = 11). k = 176 ÷ 11 = 16.\nPasso 3: calcular cada tipo. Carga seca = 7 × 16 = 112; tanque = 4 × 16 = 64.\nPasso 4: achar a diferença entre os dois. 112 − 64 = 48 unidades.\nConclusão: A diferença é de 48 veículos, exatamente como afirma o enunciado.\nRegra rápida: Sempre retire do total o grupo que está fora da razão antes de dividir pela soma das partes.",
+  "pegadinha": "Aplicar a razão 7 para 4 diretamente sobre o total de 210 sem antes subtrair os 34 veículos excluídos.",
+  "conhecimento": "Quando uma razão refere-se apenas ao restante de um conjunto, deve-se subtrair previamente a parcela excluída antes de dividir pela soma das partes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Proporção múltipla diretamente proporcional com condição de diferença e ordem da citação",
+  "dificuldade": 5,
+  "raciocinio": "Montar A/3 = B/5 = C/8 = k, usar C − A = 5k = 45 para achar k = 9 e calcular B = 5 × 9 = 45.",
+  "enunciado": "As unidades A, B e C receberam cones em quantidades diretamente proporcionais a 3, 5 e 8, nessa ordem. Se a unidade C recebeu 45 cones a mais que a unidade A, então a unidade B recebeu exatamente 75 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três tábuas medindo 3, 5 e 8 palmos. Se você sabe quantos centímetros a maior supera a menor, divide essa diferença pela diferença de palmos para achar o tamanho de 1 palmo.\nFórmula: Na proporção A ÷ 3 = B ÷ 5 = C ÷ 8 = k, cada letra vale seu peso vezes k. Serve para ligar qualquer diferença entre partes ao valor de k.\nPasso 1: escrever a diferença entre C e A em função de k. C − A = 8k − 3k = 5k.\nPasso 2: igualar a 45 e achar k. 5k = 45, logo k = 45 ÷ 5 = 9.\nPasso 3: calcular os cones da unidade B. B = 5 × 9 = 45 cones.\nConclusão: A unidade B recebeu 45 cones, e não 75. O número 75 surge do descuido de dividir 45 por 3 (usando C − B = 3k ou o peso 3 de A), achando k = 15 e fazendo 5 × 15 = 75.\nRegra rápida: Respeite a ordem dos nomes e divida a diferença dada exatamente pela diferença dos pesos correspondentes.",
+  "pegadinha": "Dividir 45 por 3 (diferença entre C e B ou peso de A) em vez de 5 (diferença entre 8 e 3), obtendo k = 15 e B = 75.",
+  "conhecimento": "Em proporções múltiplas A/a = B/b = C/c = k, a diferença entre dois termos equivale ao produto de k pela diferença de seus respectivos pesos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Proporção múltipla diretamente proporcional com soma parcial dada",
+  "dificuldade": 5,
+  "raciocinio": "Dividir 390 pela soma apenas dos pesos de Alfa e Gama (4 + 9 = 13) para achar k = 30, depois calcular Beta (210) e o total (600).",
+  "enunciado": "As abordagens feitas pelas equipes Alfa, Beta e Gama foram proporcionais a 4, 7 e 9, respectivamente. Se Alfa e Gama somaram 390 abordagens, então a equipe Beta realizou 210 abordagens e o total das três equipes foi de 600.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três amigos que compraram 4, 7 e 9 rifas iguais. Se você sabe quanto pagaram juntos o primeiro e o terceiro, divide esse valor pelas 13 rifas deles para descobrir o preço de cada rifa.\nFórmula: Alfa ÷ 4 = Beta ÷ 7 = Gama ÷ 9 = k, onde k é o valor de uma parte. Serve para achar k usando a soma apenas das partes informadas.\nPasso 1: somar as partes de Alfa e Gama. 4k + 9k = 13k.\nPasso 2: igualar a 390 e achar k. 13k = 390, logo k = 390 ÷ 13 = 30.\nPasso 3: calcular Beta. Beta = 7 × 30 = 210 abordagens.\nPasso 4: calcular o total das três equipes. (4 + 7 + 9) × 30 = 20 × 30 = 600 abordagens.\nConclusão: Beta fez 210 abordagens e o total foi 600, confirmando os dois valores do enunciado.\nRegra rápida: Divida uma soma parcial apenas pela soma dos pesos das partes que entraram nessa soma, nunca pelo total de pesos.",
+  "pegadinha": "Dividir 390 pela soma dos três pesos (20) em vez de somar apenas os pesos de Alfa e Gama (4 + 9 = 13).",
+  "conhecimento": "Na proporção múltipla, a constante k é obtida dividindo a soma de quaisquer parcelas pela soma dos respectivos coeficientes proporcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Retirada de elementos de uma parte para atingir nova razão-alvo",
+  "dificuldade": 5,
+  "raciocinio": "Achar 100 cones e 40 cavaletes no início, calcular que devem restar 60 cones para a razão 3/2 e subtrair 100 − 60 = 40 retirados.",
+  "enunciado": "Um depósito guarda 140 itens entre cones e cavaletes, na razão de 5 para 2, nessa ordem. Sem alterar a quantidade de cavaletes, para que a razão entre cones e cavaletes passe a 3 para 2, deverão ser retirados exatamente 60 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma estante com 5 livros de capa azul para cada 2 de capa verde. Para reduzir os azuis até ficar 3 para 2 sem mexer nos verdes, você acha quantos devem ficar e subtrai do que havia.\nFórmula: Primeiro, k = total ÷ (5 + 2) acha as quantidades iniciais; depois, cones finais ÷ cavaletes = 3 ÷ 2 acha quantos cones restam. Serve para ligar o antes e o depois mantendo os cavaletes fixos.\nPasso 1: achar a situação inicial. k = 140 ÷ 7 = 20; cones = 5 × 20 = 100; cavaletes = 2 × 20 = 40.\nPasso 2: calcular quantos cones devem ficar para a razão ser 3/2 com 40 cavaletes. Cones finais ÷ 40 = 3 ÷ 2, logo cones finais = (40 × 3) ÷ 2 = 60.\nPasso 3: calcular quantos cones saem. Retirados = 100 − 60 = 40 cones.\nConclusão: Devem sair 40 cones, e não 60. O erro comum é responder 60, que é a quantidade que fica no depósito, esquecendo a subtração final.\nRegra rápida: Quando a questão pedir quantos itens retirar ou acrescentar, faça a diferença entre a quantidade final e a inicial.",
+  "pegadinha": "Trocar o número de cones retirados (40) pelo número de cones que permanecem no depósito (60).",
+  "conhecimento": "Para atingir uma nova razão alterando apenas uma das partes, calcula-se a nova quantidade proporcional à parte fixa e determina-se a diferença em relação à quantidade inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-01",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas diretamente proporcionais",
+  "subassunto": "Razão constante versus crescimento simultâneo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o aumento simultâneo garante por si só razão constante entre valores correspondentes.",
+  "enunciado": "Duas grandezas positivas são diretamente proporcionais somente quando a razão entre seus valores correspondentes permanece constante, de modo que o mero aumento simultâneo de ambas não assegura proporcionalidade direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine comprar maçãs por quilo na feira: se você dobra o peso, o valor dobra. Já numa corrida com taxa fixa de partida mais valor por quilômetro, a distância e o preço sobem juntos, mas dobrar a distância não dobra a conta.\nRegra: Duas grandezas positivas A e B são diretamente proporcionais apenas quando a divisão A ÷ B resulta sempre no mesmo número (razão constante). Crescer juntas ocorre em muitas relações que não mantêm essa razão.\nConclusão: A afirmação coincide com a definição matemática: apenas subir junto não garante proporcionalidade direta, sendo indispensável a razão constante.\nRegra rápida: Para ser diretamente proporcional, dobrar uma grandeza precisa dobrar a outra, mantendo A ÷ B constante.",
+  "pegadinha": "Desconfiar da palavra “somente” ou achar que duas grandezas que crescem juntas são sempre diretamente proporcionais.",
+  "conhecimento": "Grandezas diretamente proporcionais exigem razão constante entre pares correspondentes, não apenas variação no mesmo sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-02",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas inversamente proporcionais",
+  "subassunto": "Soma constante versus produto constante",
+  "dificuldade": 5,
+  "raciocinio": "Testar se dobrar o volume consumido reduz o volume restante à metade.",
+  "enunciado": "Em um reservatório com capacidade fixa de 100 litros, totalmente cheio, o volume de combustível já consumido e o volume ainda restante constituem grandezas inversamente proporcionais, pois o aumento de uma acarreta a diminuição da outra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa pizza de 8 fatias: quanto mais fatias você come, menos fatias sobram na caixa. Se você dobra o que come de 2 para 4 fatias, o que sobra cai de 6 para 4, e não para a metade de 6 (que seria 3).\nRegra: Duas grandezas são inversamente proporcionais quando o produto entre elas permanece constante (dobrar uma reduz a outra à metade). No reservatório de 100 litros, o que fica fixo é a soma: consumido + restante = 100. Com 20 L consumidos restam 80 L (20 × 80 = 1.600); dobrando para 40 L restam 60 L (40 × 60 = 2.400).\nConclusão: O volume consumido e o restante não são inversamente proporcionais. O erro do enunciado nasce de confundir “uma sobe e a outra desce” com proporcionalidade inversa.\nRegra rápida: Na proporção inversa o produto é constante; quando a soma é fixa, as grandezas não são inversamente proporcionais.",
+  "pegadinha": "Aceitar o motivo verdadeiro no fim da frase (“uma aumenta e a outra diminui”) como suficiente para proporcionalidade inversa.",
+  "conhecimento": "Grandezas inversamente proporcionais mantêm produto constante; quando a soma é constante, não há proporcionalidade inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-03",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples direta",
+  "subassunto": "Conversão de horas e minutos na proporção direta",
+  "dificuldade": 5,
+  "raciocinio": "Converter ambos os tempos para minutos antes de montar a regra de três direta.",
+  "enunciado": "Em um posto de fiscalização, uma equipe lavra 24 autos de infração em 1 h 20 min. Mantido o mesmo ritmo constante, em 3 h 20 min essa equipe lavrará exatamente 64 autos de infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa torneira enchendo garrafas sempre no mesmo ritmo: quanto mais minutos ela fica aberta, mais garrafas se enchem na mesma proporção. Antes de comparar tempos com horas e minutos, é preciso colocar tudo em minutos.\nFórmula: A1 ÷ T1 = A2 ÷ T2, em que A é o total de autos (unidade) e T é o tempo (em minutos). Serve porque, em ritmo constante, autos e tempo são diretamente proporcionais.\nPasso 1: converter os tempos para minutos. 1 h 20 min = 60 + 20 = 80 min; 3 h 20 min = 3 × 60 + 20 = 200 min.\nPasso 2: montar a proporção direta e multiplicar cruzado. 24 ÷ 80 = x ÷ 200 → 80 × x = 24 × 200 → 80 × x = 4.800.\nPasso 3: isolar x dividindo por 80. x = 4.800 ÷ 80 = 60 autos.\nConclusão: A equipe lavrará 60 autos, e não 64. O número 64 surge do erro de escrever 1 h 20 min como 1,2 e 3 h 20 min como 3,2 (24 × 3,2 ÷ 1,2 = 64), ignorando que a hora tem 60 minutos.\nRegra rápida: Nunca troque horas e minutos por vírgula direto; converta tudo para minutos antes da regra de três.",
+  "pegadinha": "Escrever 1 h 20 min como 1,2 h e 3 h 20 min como 3,2 h, o que produz exatamente o valor falso 64.",
+  "conhecimento": "Tempos em horas e minutos devem ser convertidos para a mesma unidade (1 h = 60 min) antes da regra de três.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-04",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples direta",
+  "subassunto": "Grandeza constante e cálculo de acréscimo",
+  "dificuldade": 5,
+  "raciocinio": "Ignorar o prazo fixo de 15 dias, calcular o novo total de viaturas e subtrair as 16 iniciais.",
+  "enunciado": "Um estoque de 2.400 litros de combustível abastece 16 viaturas por 15 dias, em consumo diário igual e constante. Elevando-se o estoque para 6.000 litros, para manter os mesmos 15 dias no idêntico padrão de consumo, poderão operar 24 viaturas a mais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Num acampamento de duração fixa, aumentar o estoque de marmitas permite atender mais pessoas na mesma proporção. Como os 15 dias não mudam, o prazo não entra no cálculo.\nFórmula: C1 ÷ V1 = C2 ÷ V2, onde C é o combustível (litros) e V é o número de viaturas. Combustível e viaturas são diretamente proporcionais com prazo e consumo diário fixos.\nPasso 1: montar a proporção direta, mantendo os 15 dias fora da conta. 2.400 ÷ 16 = 6.000 ÷ x.\nPasso 2: multiplicar cruzado. 2.400 × x = 16 × 6.000 → 2.400 × x = 96.000.\nPasso 3: isolar x. x = 96.000 ÷ 2.400 = 40 viaturas no total.\nPasso 4: subtrair a frota inicial para obter o acréscimo. 40 − 16 = 24 viaturas a mais.\nConclusão: Com 6.000 litros operam 40 viaturas ao todo, ou seja, 24 a mais do que antes, confirmando o item.\nRegra rápida: Grandeza constante não entra na regra de três, e “a mais” pede a diferença no último passo.",
+  "pegadinha": "Parar no total de 40 viaturas e achar que 24 está errado por esquecer a expressão “a mais”.",
+  "conhecimento": "Grandeza mantida constante não interfere na proporção simples, e o pedido “a mais” exige subtrair o efetivo original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-05",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples direta",
+  "subassunto": "Amostra proporcional e complemento",
+  "dificuldade": 5,
+  "raciocinio": "Obter primeiro o número de caminhões sem falha no lote inicial antes de aplicar a proporção à amostra.",
+  "enunciado": "Em uma operação de fiscalização, entre 450 caminhões vistoriados, 135 apresentaram falha no sistema de freios. Mantida a mesma proporção em uma amostra de 60 caminhões, o número esperado de veículos sem essa falha será igual a 18.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um pote grande com balas de dois sabores: se você pega um punhado menor na mesma proporção, a fração de cada sabor se repete. Para achar o sabor que falta, é preciso usar o complemento do total, não o outro grupo.\nFórmula: R1 ÷ T1 = R2 ÷ T2, em que R é o número de caminhões sem falha (regulares) e T é o total vistoriado. Como a proporção se mantém, parte e todo são diretamente proporcionais.\nPasso 1: calcular quantos caminhões não tinham falha no grupo inicial. 450 − 135 = 315 caminhões regulares.\nPasso 2: montar a proporção direta com a nova amostra de 60 caminhões. 315 ÷ 450 = x ÷ 60.\nPasso 3: multiplicar cruzado e dividir. 450 × x = 315 × 60 = 18.900 → x = 18.900 ÷ 450 = 42 caminhões.\nConclusão: O esperado sem falha é 42, não 18. O número 18 é o de caminhões COM falha (135 × 60 ÷ 450 = 18), erro de quem esqueceu de pegar o complemento.\nRegra rápida: Antes de armar a regra de três, confira se o enunciado pede o grupo citado ou o que sobra dele.",
+  "pegadinha": "Aplicar a proporção diretamente sobre os 135 caminhões com falha e aceitar 18 como se fosse o total sem falha.",
+  "conhecimento": "Em amostras proporcionais, a regra de três deve usar o complemento do total quando o item pergunta sobre o grupo oposto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-06",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas inversamente proporcionais",
+  "subassunto": "Sequências inversamente proporcionais com duas incógnitas",
+  "dificuldade": 5,
+  "raciocinio": "Determinar o produto constante pelo par completo e achar x e y antes de somá-los.",
+  "enunciado": "Considere que a sequência numérica (18, x, 45) seja inversamente proporcional à sequência (20, 24, y), nessa ordem. Nessas condições, a soma x + y é igual a 23.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa conta fixa de restaurante dividida entre amigos: quanto mais pessoas racham a despesa, menor a parte de cada um, mas o número de pessoas multiplicado pelo valor individual dá sempre o mesmo total.\nFórmula: A × B = k, em que A e B são os termos correspondentes das sequências (números puros) e k é a constante de proporcionalidade. Serve porque, em sequências inversamente proporcionais, o produto de cada par é igual.\nPasso 1: achar a constante k com o par completo (18 e 20). k = 18 × 20 = 360.\nPasso 2: calcular x usando o segundo par. x × 24 = 360 → x = 360 ÷ 24 = 15.\nPasso 3: calcular y usando o terceiro par. 45 × y = 360 → y = 360 ÷ 45 = 8.\nPasso 4: somar os dois valores achados. x + y = 15 + 8 = 23.\nConclusão: A soma x + y vale exatamente 23, confirmando a afirmação.\nRegra rápida: Em sequências inversamente proporcionais, multiplique o par completo e use esse produto igual em todos os outros pares.",
+  "pegadinha": "Montar divisão constante em vez de produto constante entre termos correspondentes das duas sequências.",
+  "conhecimento": "Duas sequências são inversamente proporcionais quando o produto de cada par de termos na mesma posição é constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-07",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas diretamente proporcionais",
+  "subassunto": "Sequências diretamente proporcionais versus diferença constante",
+  "dificuldade": 5,
+  "raciocinio": "Usar a razão constante 12 ÷ 18 = 2 ÷ 3 para calcular x e y, evitando somar ou subtrair uma diferença fixa.",
+  "enunciado": "Sabendo-se que os números da sequência (12, x, 24) são diretamente proporcionais aos da sequência (18, 27, y), respectivamente, conclui-se que a soma x + y é igual a 51.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa receita de bolo ampliada: se a farinha dobra, o açúcar também dobra, mantendo a divisão entre eles sempre igual. Você nunca soma um valor fixo aos ingredientes; você mantém a mesma razão.\nFórmula: A ÷ B = k, onde A e B são termos correspondentes das sequências e k é a razão constante. Essa igualdade vale sempre que duas sequências são diretamente proporcionais.\nPasso 1: achar a razão constante com o par completo (12 e 18). 12 ÷ 18 = 2 ÷ 3 (simplificando por 6).\nPasso 2: calcular x no segundo par. x ÷ 27 = 2 ÷ 3 → 3 × x = 54 → x = 54 ÷ 3 = 18.\nPasso 3: calcular y no terceiro par. 24 ÷ y = 2 ÷ 3 → 2 × y = 72 → y = 72 ÷ 2 = 36.\nPasso 4: somar x e y. 18 + 36 = 54.\nConclusão: A soma correta é 54, e não 51. O valor 51 vem do erro de manter a diferença fixa de 6 entre os termos (27 − 6 = 21 e 24 + 6 = 30; 21 + 30 = 51) em vez da razão constante.\nRegra rápida: Em sequências diretamente proporcionais, o que se mantém igual é a divisão entre os pares, nunca a diferença.",
+  "pegadinha": "Usar a diferença fixa 18 − 12 = 6 para obter x = 21 e y = 30, chegando exatamente ao valor falso 51.",
+  "conhecimento": "Em sequências diretamente proporcionais, a razão entre termos correspondentes é constante, e não a diferença entre eles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-08",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples inversa",
+  "subassunto": "Mudança de prazo no meio do serviço e reforço de equipe",
+  "dificuldade": 5,
+  "raciocinio": "Descontar os 5 dias já trabalhados, calcular os agentes necessários para o saldo em 10 dias e subtrair os 12 iniciais.",
+  "enunciado": "Doze agentes concluem um inventário em 20 dias. Após 5 dias no ritmo previsto, exigiu-se finalizar o trabalho restante em apenas 10 dias. Mantido o ritmo individual, será preciso incorporar exatamente 6 agentes a mais à equipe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine pintar um muro grande: depois de cinco dias trabalhando, uma parte já está pronta. Para acelerar o que falta e terminar em menos dias, é preciso chamar mais pintores considerando apenas o serviço restante.\nFórmula: N1 × D1 = N2 × D2, onde N é o número de agentes e D é o prazo em dias para o serviço restante. Como mais agentes terminam em menos dias, a proporção é inversa (produto constante).\nPasso 1: calcular quantos dias faltariam para a equipe original. 20 − 5 = 15 dias restantes para 12 agentes.\nPasso 2: igualar o produto para o novo prazo de 10 dias. 12 × 15 = x × 10 → 180 = 10 × x.\nPasso 3: isolar o total necessário de agentes. x = 180 ÷ 10 = 18 agentes.\nPasso 4: descontar os 12 agentes que já estão na equipe. 18 − 12 = 6 agentes a mais.\nConclusão: São necessários 18 agentes no total, ou seja, 6 agentes a mais, exatamente o que o enunciado afirma.\nRegra rápida: Quando o prazo muda no meio da tarefa, desconte os dias já trabalhados antes de montar a regra de três inversa.",
+  "pegadinha": "Esquecer de descontar os 5 dias já trabalhados ou parar no total de 18 agentes sem subtrair os 12 iniciais.",
+  "conhecimento": "Na alteração de prazo durante a execução de um serviço, a regra de três inversa aplica-se somente ao tempo restante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-09",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples inversa",
+  "subassunto": "Rendimento de combustível e consumo no mesmo trajeto",
+  "dificuldade": 5,
+  "raciocinio": "Usar o produto constante rendimento × litros para a distância fixa, evitando reduzir o consumo na mesma fração do aumento.",
+  "enunciado": "Para cumprir determinado percurso, uma viatura com rendimento constante de 12 km/L consome 48 litros de combustível. Outra viatura com rendimento constante de 16 km/L, percorrendo o mesmo trajeto, consumirá exatamente 32 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine atravessar uma sala dando passadas maiores: quanto mais longa a passada, menos passos você dá, mas o comprimento da passada multiplicado pelo número de passos dá sempre a mesma distância.\nFórmula: R1 × L1 = R2 × L2, onde R é o rendimento (em km/L) e L é o consumo (em litros). Serve porque, num trajeto fixo, rendimento maior exige menos combustível na proporção inversa.\nPasso 1: calcular a distância fixa do percurso pelo produto inicial. 12 × 48 = 576 km.\nPasso 2: igualar o produto para a segunda viatura. 16 × x = 576.\nPasso 3: dividir para encontrar o consumo. x = 576 ÷ 16 = 36 litros.\nConclusão: A segunda viatura consumirá 36 litros, e não 32. O número 32 nasce da armadilha de notar que 16 é um terço maior que 12 e descontar um terço de 48 (48 − 16 = 32), esquecendo que a proporção inversa usa o produto constante.\nRegra rápida: Na proporção inversa, aumentar uma grandeza em 1/3 não reduz a outra em 1/3; calcule sempre pelo produto constante.",
+  "pegadinha": "Notar que 16 é 1/3 maior que 12 e descontar 1/3 de 48 litros, achando 32 em vez de aplicar o produto constante.",
+  "conhecimento": "Para distância fixa, rendimento (km/L) e consumo (L) são inversamente proporcionais, mantendo constante o produto entre eles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-10",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples direta",
+  "subassunto": "Velocidade e distância com tempo constante",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que, com tempo fixo, velocidade e distância são diretamente proporcionais e depois calcular a diferença.",
+  "enunciado": "Em certo intervalo de tempo, uma viatura a velocidade constante de 75 km/h percorre 30 km. Mantido exatamente o mesmo tempo de deslocamento, outra viatura a velocidade constante de 105 km/h percorrerá 12 km a mais do que a primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dois corredores largando juntos e parando no mesmo apito: quem corre mais rápido percorre uma distância maior na mesma proporção. Velocidade só é inversamente proporcional ao tempo; com tempo fixo, ela é diretamente proporcional à distância.\nFórmula: V1 ÷ D1 = V2 ÷ D2, onde V é a velocidade (em km/h) e D é a distância (em km). Serve porque, mantendo o tempo constante, velocidade e distância crescem na mesma razão.\nPasso 1: montar a proporção direta entre velocidade e distância. 75 ÷ 30 = 105 ÷ x.\nPasso 2: multiplicar cruzado. 75 × x = 30 × 105 → 75 × x = 3.150.\nPasso 3: dividir por 75 para achar a distância da segunda viatura. x = 3.150 ÷ 75 = 42 km.\nPasso 4: subtrair a distância da primeira para achar o excedente. 42 − 30 = 12 km a mais.\nConclusão: A segunda viatura percorre 42 km, isto é, 12 km a mais do que a primeira, confirmando o item.\nRegra rápida: Não decore “velocidade é sempre inversa”; com tempo fixo, velocidade e distância são diretamente proporcionais.",
+  "pegadinha": "Associar automaticamente a palavra “velocidade” à proporção inversa ou esquecer de subtrair os 30 km iniciais.",
+  "conhecimento": "Com tempo de deslocamento constante, velocidade média e distância percorrida são grandezas diretamente proporcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-11",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas proporcionais",
+  "subassunto": "Transitividade entre proporcionalidade direta e inversa",
+  "dificuldade": 5,
+  "raciocinio": "Testar o efeito de dobrar C sobre B e, em seguida, sobre A para verificar se A × C permanece constante.",
+  "enunciado": "Se três grandezas positivas A, B e C são tais que A é diretamente proporcional a B e B é inversamente proporcional a C, então A e C são necessariamente inversamente proporcionais, mantendo constante o produto A × C.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine que o pagamento A dobra quando o número de viagens B dobra (direta), e o número de viagens B cai pela metade quando a capacidade C do caminhão dobra (inversa). Logo, ao dobrar a capacidade C, tanto B quanto A caem pela metade.\nRegra: Se A é diretamente proporcional a B, temos A ÷ B = k1 (constante). Se B é inversamente proporcional a C, temos B × C = k2 (constante). Como A acompanha exatamente o sentido de B, dobrar C reduz B à metade e, por consequência, reduz A à metade, mantendo fixo o produto A × C = k1 × k2.\nConclusão: As grandezas positivas A e C variam sempre na razão inversa uma da outra, com produto A × C constante, o que confirma integralmente o item.\nRegra rápida: Direta com inversa resulta em inversa; só inversa com inversa volta a ser direta.",
+  "pegadinha": "Desconfiar da palavra “necessariamente” ou confundir a composição de direta com inversa com o caso de duas inversas.",
+  "conhecimento": "A composição de uma relação diretamente proporcional com uma inversamente proporcional produz proporcionalidade inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-12",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples direta",
+  "subassunto": "Conversão de comprimento e desconto de estoque inicial",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1,2 km para 1.200 m, achar o consumo total por regra de três direta e descontar os 14 litros em estoque.",
+  "enunciado": "Para demarcar 360 metros de faixa viária, uma equipe consome 15 litros de tinta. Mantida essa proporção, para demarcar 1,2 km de faixa, dispondo já de 14 litros em estoque, a equipe precisará adquirir exatamente 50 litros adicionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em comprar tecido para cortinas maiores sabendo quanto gasta numa pequena: primeiro você iguala a unidade de medida, calcula o total necessário e depois desconta o que já está no armário.\nFórmula: M1 ÷ L1 = M2 ÷ L2, onde M é o comprimento (em metros) e L é a tinta (em litros). Comprimento e tinta são diretamente proporcionais.\nPasso 1: converter quilômetros para metros. 1,2 km × 1.000 = 1.200 m.\nPasso 2: montar a proporção direta. 360 ÷ 15 = 1.200 ÷ x → 360 × x = 15 × 1.200 = 18.000.\nPasso 3: dividir para achar o total necessário. x = 18.000 ÷ 360 = 50 litros.\nPasso 4: descontar os 14 litros em estoque. 50 − 14 = 36 litros adicionais.\nConclusão: Faltam 36 litros, e não 50. O número 50 é o total da faixa, erro de quem esquece de subtrair o estoque existente.\nRegra rápida: Com estoque inicial, iguale as unidades, calcule o total e subtraia o que já há disponível.",
+  "pegadinha": "Encontrar o consumo total de 50 litros na regra de três e marcar certo sem descontar os 14 litros em estoque.",
+  "conhecimento": "Antes da regra de três, convertem-se comprimentos para a mesma unidade e, ao final, abate-se o estoque já disponível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-01",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Serviço constante e diferença entre efetivo total e acréscimo",
+  "dificuldade": 5,
+  "raciocinio": "Igualar o esforço total (agentes × horas/dia × dias) e subtrair a equipe inicial para achar o acréscimo.",
+  "enunciado": "Em um posto rodoviário, 12 agentes, em jornadas de 6 horas diárias, concluem a triagem de um lote de autos em 15 dias. Mantido o ritmo individual, concluir o mesmo lote em 9 dias, trabalhando 8 horas por dia, exige acrescentar exatamente 15 agentes à equipe inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa mudança com um monte fixo de caixas. Diminuir os dias exige mais carregadores, mas aumentar as horas por dia alivia a equipe.\nFórmula: E = A × h × d, onde E é o esforço total (horas-agente), A são os agentes, h são as horas por dia e d são os dias. Serve porque o lote de autos é o mesmo nos dois casos.\nPasso 1: calcular o esforço total inicial. 12 × 6 × 15 = 1.080 horas-agente.\nPasso 2: calcular quantas horas cada agente faz no novo prazo. 8 × 9 = 72 horas.\nPasso 3: dividir o esforço total pelas horas de cada agente. 1.080 ÷ 72 = 15 agentes no total.\nPasso 4: subtrair a equipe inicial para achar o acréscimo. 15 − 12 = 3 agentes adicionais.\nConclusão: Serão acrescentados 3 agentes, e não 15. O número 15 vem do descuido de responder o total da nova equipe em vez da diferença.\nRegra rápida: Com o serviço fixo, iguale (agentes × horas/dia × dias) e confira se o item pede o total ou o acréscimo.",
+  "pegadinha": "Apresentar o tamanho total da nova equipe (15) como se fosse o número de agentes a acrescentar (3).",
+  "conhecimento": "Em serviço constante, o produto das grandezas inversas (efetivo × jornada × dias) se conserva, exigindo atenção ao que o comando pede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-02",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Cálculo da jornada diária com conversão de horas decimais em minutos",
+  "dificuldade": 5,
+  "raciocinio": "Achar a jornada em horas decimais pela proporção composta e multiplicar a parte decimal por 60 minutos.",
+  "enunciado": "Se 6 técnicos, atuando 4 horas por dia durante 10 dias, revisam 300 laudos, então, mantida a mesma produtividade individual, 8 técnicos deverão cumprir jornada de exatamente 7 horas e 30 minutos por dia para revisar 450 laudos em 6 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine lavar pratos depois de um almoço. Mais pratos exigem mais trabalho total; mais gente ajudando reduz a carga de cada um, e menos dias obriga a trabalhar mais horas por dia.\nFórmula: P ÷ (T × h × d) = r, onde P são os laudos, T os técnicos, h as horas/dia, d os dias e r o ritmo (laudos por hora-técnico). Serve porque o ritmo individual é constante.\nPasso 1: achar o esforço inicial. 6 × 4 × 10 = 240 horas-técnico para 300 laudos.\nPasso 2: achar o ritmo por hora-técnico. 300 ÷ 240 = 1,25 laudo por hora.\nPasso 3: achar o esforço para 450 laudos. 450 ÷ 1,25 = 360 horas-técnico.\nPasso 4: dividir pelos técnicos e dias novos. 360 ÷ (8 × 6) = 360 ÷ 48 = 7,5 horas por dia.\nPasso 5: converter a parte decimal em minutos. 0,5 × 60 = 30 minutos, dando 7 h 30 min.\nConclusão: A jornada necessária é exatamente 7 horas e 30 minutos por dia, confirmando a afirmação.\nRegra rápida: Divida o serviço pelo esforço (pessoas × horas/dia × dias) e multiplique a parte decimal da hora por 60.",
+  "pegadinha": "Confundir 7,5 horas com 7 horas e 50 minutos ou errar o sentido inverso de técnicos e dias em relação à jornada.",
+  "conhecimento": "A jornada diária é diretamente proporcional à produção e inversamente proporcional ao número de técnicos e de dias, convertendo-se 0,5 h em 30 min.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-03",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Produto constante com grandeza desconhecida em termos relativos",
+  "dificuldade": 5,
+  "raciocinio": "Usar uma letra para a grandeza omitida e igualar o total de caracteres (páginas × linhas × caracteres).",
+  "enunciado": "Um manual ocupa 24 páginas quando formatado com certo número de linhas por página e 80 caracteres por linha. Mantido o mesmo texto, se o número de linhas por página dobrar e cada linha passar a comportar 60 caracteres, o documento passará a ocupar exatamente 9 páginas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em dividir um volume fixo de sorvete em potes. Dobrar a altura do pote reduz a quantidade de potes, mas estreitar o pote aumenta a quantidade necessária.\nFórmula: T = P × L × C, onde T é o total de caracteres, P as páginas, L as linhas por página e C os caracteres por linha. Serve porque o texto não muda.\nPasso 1: calcular o total inicial de caracteres. T = 24 × L × 80 = 1.920 × L.\nPasso 2: montar o total novo com 2 × L linhas e 60 caracteres. T = P × 2 × L × 60 = 120 × L × P.\nPasso 3: igualar os totais e cancelar L. 120 × P = 1.920.\nPasso 4: dividir para achar P. P = 1.920 ÷ 120 = 16 páginas.\nConclusão: O manual ocupará 16 páginas, e não 9. O valor 9 surge do erro de tratar caracteres por linha como grandeza direta (12 × 60 ÷ 80 = 9), quando na verdade menos caracteres por linha gera mais páginas.\nRegra rápida: Em um mesmo texto, o produto (páginas × linhas/página × caracteres/linha) é sempre constante.",
+  "pegadinha": "Tratar a redução de caracteres por linha como se diminuísse o número de páginas, obtendo 9 em vez de 16.",
+  "conhecimento": "Quando o total do texto é fixo, tanto linhas por página quanto caracteres por linha são inversamente proporcionais ao número de páginas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-04",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Mudança de equipe, jornada e carga no meio da execução",
+  "dificuldade": 5,
+  "raciocinio": "Descontar os autos já analisados nos 4 primeiros dias, somar os 80 novos e calcular os dias restantes com a nova equipe.",
+  "enunciado": "Dez agentes, trabalhando 6 horas diárias, analisam 600 autos em 12 dias. Após 4 dias, dois agentes saem, a jornada sobe para 8 horas diárias e são acrescidos 80 autos ao saldo restante. Mantido o ritmo individual, o trabalho total levará exatamente 13 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine pintar um muro em duas fases. Primeiro você calcula o trecho já pintado, soma um trecho extra e descobre quantos dias a nova equipe leva no restante.\nFórmula: E = A × h × d (horas-agente = agentes × horas/dia × dias). Serve porque o tempo gasto por auto continua o mesmo nas duas fases.\nPasso 1: achar o tempo por auto. 10 × 6 × 12 = 720 horas-agente para 600 autos; logo, 720 ÷ 600 = 1,2 hora-agente por auto.\nPasso 2: calcular o que foi feito em 4 dias. Como 4 é um terço de 12, fizeram 600 ÷ 3 = 200 autos.\nPasso 3: atualizar o saldo restante. (600 − 200) + 80 = 480 autos.\nPasso 4: achar o esforço para o restante. 480 × 1,2 = 576 horas-agente.\nPasso 5: dividir pela nova produção diária (8 × 8 = 64 horas-agente/dia). 576 ÷ 64 = 9 dias.\nPasso 6: somar as duas fases. 4 + 9 = 13 dias.\nConclusão: O trabalho total levará exatamente 13 dias, confirmando a afirmação.\nRegra rápida: Quando a equipe muda no meio, calcule o saldo restante e lembre de somar os dias já trabalhados.",
+  "pegadinha": "Esquecer de somar os 4 dias iniciais (achando 9) ou aplicar a nova equipe sobre o total de 680 autos sem descontar os 200 já feitos.",
+  "conhecimento": "Em problemas de duas etapas com mudança de efetivo, jornada e carga, aplica-se a regra de três composta ao saldo restante e soma-se o prazo decorrido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-05",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Cinco grandezas com produção bidimensional (extensão e largura)",
+  "dificuldade": 5,
+  "raciocinio": "Tratar a área recapeada (extensão × largura) como produção total e relacioná-la com máquinas, horas/dia e dias.",
+  "enunciado": "Seis máquinas, operando 8 horas por dia durante 10 dias, recapeiam 4 km de uma pista com 6 m de largura. Mantido o mesmo rendimento, 8 máquinas iguais, operando 6 horas diárias, recapeiam 6 km de pista com 8 m de largura em exatamente 15 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em cobrir um chão com tapetes. Se a pista fica mais comprida e mais larga, a área cresce pelos dois lados, exigindo muito mais serviço.\nFórmula: A ÷ (M × h × d) = r, onde A é a área (extensão × largura), M as máquinas, h as horas/dia, d os dias e r o rendimento. Serve porque o serviço depende da área total.\nPasso 1: converter e achar a área inicial (4 km = 4.000 m). 4.000 × 6 = 24.000 m².\nPasso 2: achar o rendimento por hora-máquina. Esforço = 6 × 8 × 10 = 480; 24.000 ÷ 480 = 50 m²/h.\nPasso 3: converter e achar a nova área (6 km = 6.000 m). 6.000 × 8 = 48.000 m².\nPasso 4: achar o esforço novo e dividir pela capacidade diária (8 × 6 = 48 h/dia). 48.000 ÷ 50 = 960; 960 ÷ 48 = 20 dias.\nConclusão: O recapeamento levará 20 dias, não 15. O valor 15 vem do descuido de olhar só a extensão (10 × 6 ÷ 4 = 15) e esquecer o aumento da largura de 6 m para 8 m.\nRegra rápida: Em obras de pista ou terreno, inclua comprimento e largura como duas grandezas ligadas à produção.",
+  "pegadinha": "Cancelar máquinas com horas por dia (6 × 8 = 8 × 6) e aplicar apenas a razão da extensão (6 ÷ 4), esquecendo a largura.",
+  "conhecimento": "Quando o serviço envolve duas dimensões (extensão e largura), ambas são diretamente proporcionais ao tempo necessário para a execução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-06",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Variações proporcionais simultâneas sem valores numéricos iniciais",
+  "dificuldade": 5,
+  "raciocinio": "Multiplicar o fator da produção pelo inverso dos fatores de jornada e de prazo em dias.",
+  "enunciado": "Mantida a produtividade individual, para dobrar a quantidade de veículos fiscalizados em uma operação, reduzindo-se à metade a jornada diária e à terça parte o número de dias disponíveis, será necessário multiplicar por doze o efetivo inicial de agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine fazer marmitas para uma festa. Dobrar os pedidos enquanto cada cozinheiro trabalha metade do turno e tem só um terço dos dias obriga a multiplicar muito a equipe.\nFórmula: A = V ÷ (r × h × d), com A agentes, V veículos, h horas/dia, d dias e r ritmo fixo. Serve porque V é direta com A, enquanto h e d são inversas.\nPasso 1: aplicar o dobro de veículos (direta). O efetivo multiplica por 2.\nPasso 2: aplicar a metade da jornada diária (inversa: menos horas por dia exige o dobro de gente). Multiplica por 2.\nPasso 3: aplicar a terça parte dos dias (inversa: um terço do prazo exige o triplo de gente). Multiplica por 3.\nPasso 4: multiplicar os três fatores. 2 × 2 × 3 = 12 vezes o efetivo inicial.\nConclusão: Será necessário multiplicar por doze o efetivo inicial, confirmando o enunciado.\nRegra rápida: Sem valores absolutos, multiplique os fatores de variação e inverta toda grandeza de tempo reduzida.",
+  "pegadinha": "Somar os fatores (2 + 2 + 3 = 7) ou deixar de inverter a redução do prazo e da jornada, achando que 12 é alto demais.",
+  "conhecimento": "Na regra de três composta sem dados numéricos, o fator resultante sobre o efetivo é o produto dos fatores diretos pelos inversos dos fatores inversos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-07",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Cinco grandezas com variação de velocidade ou rendimento dos equipamentos",
+  "dificuldade": 5,
+  "raciocinio": "Incluir a velocidade dobrada como grandeza inversamente proporcional aos dias junto com máquinas e horas diárias.",
+  "enunciado": "Em uma unidade administrativa, 6 impressoras antigas, operando 6 horas diárias durante 12 dias, emitem 4.320 guias. Quatro impressoras novas, cada uma com o dobro da velocidade das antigas, operando 8 horas por dia, emitirão 5.760 guias em exatamente 16 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em cortar grama com máquinas que têm o dobro da potência. Cada máquina nova equivale a duas antigas trabalhando ao mesmo tempo.\nFórmula: G = I × v × h × d × r, com G guias, I impressoras, v velocidade relativa, h horas/dia, d dias e r produção base por hora. Serve porque a velocidade multiplica o rendimento de cada máquina.\nPasso 1: achar a taxa de 1 impressora antiga. Esforço = 6 × 6 × 12 = 432 horas; 4.320 ÷ 432 = 10 guias por hora.\nPasso 2: dobrar a taxa para 1 impressora nova. 10 × 2 = 20 guias por hora.\nPasso 3: achar a produção diária das 4 novas em 8 horas. 4 × 8 × 20 = 640 guias por dia.\nPasso 4: dividir o lote novo pela produção diária. 5.760 ÷ 640 = 9 dias.\nConclusão: Serão gastos 9 dias, não 16. O erro 16 nasce de tratar horas por dia como grandeza direta (usando 8 ÷ 6 em vez de 6 ÷ 8 na proporção).\nRegra rápida: Converta a velocidade maior em produção por hora e confira se mais horas por dia reduzem os dias.",
+  "pegadinha": "Inverter a relação das horas diárias com os dias (multiplicar por 8 ÷ 6 em vez de 6 ÷ 8), chegando a 16 dias no lugar de 9.",
+  "conhecimento": "A velocidade de cada equipamento entra como quinta grandeza, inversamente proporcional ao prazo necessário para cumprir a mesma produção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-08",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Compensação entre grandezas diretas e inversas e independência dos valores iniciais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o produto dos fatores diretos e inversos que atuam sobre o efetivo resulta exatamente em 1.",
+  "enunciado": "Em uma rotina com rendimento individual constante, se o volume de processos a analisar dobrar, o prazo em dias cair à metade e a jornada diária quadruplicar, o efetivo de servidores necessário para concluir a tarefa independe das quantidades iniciais e permanecerá inalterado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine encher uma caixa d'água. Dobrar o volume e cortar os dias à metade exige 4 vezes mais trabalho diário, mas quadruplicar as horas por dia compensa esse aumento.\nFórmula: S = P ÷ (r × d × h), onde S são os servidores, P os processos, d os dias, h a jornada diária e r o ritmo fixo. Serve porque P é direta com S, enquanto d e h são inversas.\nPasso 1: dobrar os processos (direta). O efetivo multiplica por 2.\nPasso 2: cortar os dias à metade (inversa: metade do prazo exige o dobro de gente). Multiplica por 2.\nPasso 3: quadruplicar a jornada diária (inversa: jornada 4 vezes maior divide o efetivo por 4). Divide por 4.\nPasso 4: combinar os fatores. 2 × 2 ÷ 4 = 4 ÷ 4 = 1, logo o efetivo não muda.\nConclusão: Como o fator final é 1, o efetivo permanece igual independentemente dos números iniciais, confirmando o enunciado.\nRegra rápida: Quando o produto dos fatores diretos e inversos resulta em 1, a grandeza procurada fica inalterada.",
+  "pegadinha": "Tratar a redução do prazo como fator 0,5 em vez de 2, concluindo erroneamente que o efetivo cairia para um quarto.",
+  "conhecimento": "Na regra de três composta, variações simultâneas em sentidos opostos podem se cancelar totalmente, mantendo a incógnita inalterada para quaisquer dados iniciais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-09",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Cálculo da produção com conversão de horas e minutos",
+  "dificuldade": 5,
+  "raciocinio": "Converter 2 h 30 min para 2,5 horas (nunca 2,3) antes de calcular o esforço total e as abordagens.",
+  "enunciado": "Quatro equipes de fiscalização, atuando 2 horas por dia durante 15 dias, realizam 600 abordagens. Mantido o mesmo ritmo individual, 6 equipes atuando 2 horas e 30 minutos por dia durante 9 dias realizarão exatamente 621 abordagens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em contar horas de um turno no relógio. Como 1 hora tem 60 minutos, 30 minutos valem metade de uma hora (0,5), e nunca 0,30 como se fosse dinheiro em reais e centavos.\nFórmula: A = E × h × d × r, onde A são as abordagens, E as equipes, h as horas por dia, d os dias e r o ritmo (abordagens por hora-equipe). Serve porque todas as grandezas de tempo e equipe aumentam diretamente a produção.\nPasso 1: achar o ritmo por hora-equipe na situação inicial. Esforço = 4 × 2 × 15 = 120 horas-equipe; 600 ÷ 120 = 5 abordagens por hora-equipe.\nPasso 2: converter 2 horas e 30 minutos para horas decimais. 30 ÷ 60 = 0,5, logo 2 h 30 min = 2,5 horas.\nPasso 3: calcular o novo esforço total. 6 × 2,5 × 9 = 135 horas-equipe.\nPasso 4: multiplicar pelo ritmo individual. 135 × 5 = 675 abordagens.\nConclusão: As equipes realizarão 675 abordagens, não 621. O valor 621 vem do descuido de escrever 2 h 30 min como 2,3 horas na conta (6 × 2,3 × 9 × 5 = 621).\nRegra rápida: Sempre divida os minutos por 60 antes de multiplicar na regra de três composta.",
+  "pegadinha": "Converter 2 horas e 30 minutos como 2,3 horas no sistema decimal em vez de 2,5 horas, obtendo 621 em vez de 675.",
+  "conhecimento": "Antes de multiplicar grandezas de tempo na regra de três composta, é obrigatório converter minutos em fração de hora dividindo por 60.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-08-10",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Cálculo de autonomia máxima em dias com quatro grandezas",
+  "dificuldade": 5,
+  "raciocinio": "Relacionar os dias diretamente ao estoque de combustível e inversamente ao número de viaturas e à distância diária.",
+  "enunciado": "Cinco viaturas idênticas, rodando 120 km diários cada uma durante 6 dias, consomem juntas 450 litros de combustível. Mantido o mesmo rendimento por quilômetro, 8 dessas viaturas rodando 150 km diários cada uma terão autonomia para operar por, no máximo, 8 dias com 1.200 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em levar um galão de água numa trilha. Quanto mais caminhantes e quanto mais água cada um bebe por dia, menos dias o galão dura; se o galão for maior, dura mais dias.\nFórmula: d = (L × r) ÷ (V × k), onde d são os dias, L o combustível (litros), r o rendimento (km por litro), V as viaturas e k os km diários de cada uma. Serve porque o combustível total limita a quilometragem total da frota.\nPasso 1: achar a distância total inicial. 5 × 120 × 6 = 3.600 km.\nPasso 2: calcular o rendimento por litro. 3.600 ÷ 450 = 8 km por litro.\nPasso 3: achar a autonomia total de 1.200 litros. 1.200 × 8 = 9.600 km.\nPasso 4: achar quanto a nova frota roda por dia. 8 × 150 = 1.200 km por dia.\nPasso 5: dividir a autonomia total pela distância diária. 9.600 ÷ 1.200 = 8 dias.\nConclusão: O estoque de 1.200 litros sustenta exatamente 8 dias de operação, portanto permite operar por no máximo 8 dias, confirmando o enunciado.\nRegra rápida: Transforme combustível em distância total e divida pela quilometragem diária de toda a frota.",
+  "pegadinha": "Desconfiar da expressão “no máximo” achando que denuncia erro, ou errar a relação inversa da quilometragem diária.",
+  "conhecimento": "A autonomia em dias é diretamente proporcional ao volume disponível de combustível e inversamente proporcional ao número de veículos e à distância diária percorrida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-01",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Definição de porcentagem e frações",
+  "subassunto": "Equivalência fração-porcentagem e fração do restante",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1/8 e 1/5 em fatores sobre o que resta, sem somar as taxas diretamente.",
+  "enunciado": "Em uma operação de fiscalização, 1/8 dos 480 veículos abordados apresentava irregularidade documental e, dentre os regulares, 1/5 recebeu orientação preventiva; logo, exatamente 70% do total abordado foi liberado sem autuação nem orientação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em fatiar um bolo: primeiro sai uma fatia do todo e depois corta-se um pedaço só do que sobrou na bandeja.\nFórmula: Porcentagem = (Parte ÷ Total) × 100. Com taxas sobre o que resta, multiplicamos o que permanece: F = (1 − i₁) × (1 − i₂), com i₁ e i₂ em decimal. Serve porque a orientação recai só nos regulares.\nPasso 1: achar os irregulares (1/8 = 12,5%). 480 ÷ 8 = 60 veículos.\nPasso 2: achar os regulares. 480 − 60 = 420 veículos.\nPasso 3: achar 1/5 (20%) dos regulares. 420 ÷ 5 = 84 veículos.\nPasso 4: achar os liberados sem nada. 420 − 84 = 336 veículos.\nPasso 5: dividir pelo total. 336 ÷ 480 = 0,70 = 70%.\nConclusão: Exatamente 70% foram liberados, confirmando a afirmação. Somar 12,5% + 20% daria o erro de 67,5%.\nRegra rápida: Em retiradas sobre o restante, multiplique o que fica: 7/8 × 4/5 = 7/10 = 70%.",
+  "pegadinha": "Somar 12,5% + 20% = 32,5% sobre o total e achar que sobraram 67,5%, marcando o item como errado.",
+  "conhecimento": "A fração 1/8 equivale a 12,5% e 1/5 a 20%; quando a segunda fração incide sobre o restante, multiplicam-se os fatores remanescentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-02",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Taxa unitária e fator de capitalização",
+  "subassunto": "Conversão de taxa percentual decimal para taxa unitária",
+  "dificuldade": 5,
+  "raciocinio": "Dividir 4,5 por 100 para obter 0,045 (fator 1,045) antes de aplicar os reajustes sucessivos.",
+  "enunciado": "Um equipamento de radiocomunicação cujo preço inicial era de R$ 2.000,00 sofreu acréscimo de 4,5% no primeiro reajuste e novo acréscimo de 10% sobre o valor atualizado, passando a custar R$ 3.190,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa etiqueta de preço: 4,5% significa R$ 4,50 a mais a cada R$ 100,00, e não R$ 45,00 a cada R$ 100,00.\nFórmula: Valor final = V₀ × (1 + i₁) × (1 + i₂), em que V₀ é o preço inicial em reais e i₁, i₂ são as taxas unitárias (taxa dividida por 100). Serve para aplicar aumentos em sequência.\nPasso 1: achar a taxa unitária de 4,5%. 4,5 ÷ 100 = 0,045; fator = 1 + 0,045 = 1,045.\nPasso 2: aplicar o primeiro aumento. 2.000 × 1,045 = R$ 2.090,00.\nPasso 3: achar o fator de 10%. 10 ÷ 100 = 0,10; fator = 1 + 0,10 = 1,10.\nPasso 4: aplicar o segundo aumento. 2.090 × 1,10 = R$ 2.299,00.\nConclusão: O preço correto é R$ 2.299,00, bem abaixo de R$ 3.190,00. O valor errado surge ao trocar 4,5% por 0,45 (45%), fazendo 2.000 × 1,45 × 1,10 = 3.190.\nRegra rápida: Taxa abaixo de 10% sempre ganha um zero depois da vírgula no fator: 4,5% vira 1,045.",
+  "pegadinha": "Escrever a taxa unitária de 4,5% como 0,45 (fator 1,45), o que representa aumento de 45% e gera R$ 3.190,00.",
+  "conhecimento": "A taxa unitária resulta da divisão da porcentagem por 100, de modo que 4,5% corresponde a 0,045 e fator de capitalização 1,045.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-03",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Fator de capitalização",
+  "subassunto": "Acréscimo superior a 100% seguido de redução",
+  "dificuldade": 5,
+  "raciocinio": "Somar 1 à taxa unitária 2,40 para formar o fator 3,40 antes de multiplicar pelo fator 0,50.",
+  "enunciado": "Se o número mensal de autuações por excesso de velocidade em determinado trecho rodoviário aumentou 240% no período de férias e, no mês seguinte, reduziu 50% sobre o pico atingido, o volume final equivale a 120% do patamar inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma planta no vaso que cresce 240%: além da altura que já tinha (100%), ela ganha mais 240%, chegando a 340% do tamanho inicial.\nFórmula: Fator de aumento = 1 + i e fator de redução = 1 − d, com i e d em taxa unitária (dividida por 100). Multiplicamos os fatores para achar o patamar final em relação ao início.\nPasso 1: converter 240% em taxa unitária. 240 ÷ 100 = 2,40.\nPasso 2: montar o fator de capitalização. 1 + 2,40 = 3,40 (340% do inicial).\nPasso 3: montar o fator de redução de 50%. 1 − 0,50 = 0,50.\nPasso 4: multiplicar os fatores. 3,40 × 0,50 = 1,70 = 170%.\nConclusão: O volume final equivale a 170% do inicial, e não 120%. O erro de 120% vem de esquecer de somar 1 no fator de aumento, fazendo 2,40 × 0,50 = 1,20.\nRegra rápida: Todo fator de aumento soma 1 à taxa unitária, mesmo quando ela passa de 100%.",
+  "pegadinha": "Usar 2,40 como fator para um aumento de 240%, esquecendo os 100% iniciais, e obter 2,40 × 0,50 = 120%.",
+  "conhecimento": "Um acréscimo de 240% eleva a grandeza para 340% (fator 3,40), pois o fator de capitalização é sempre 1 mais a taxa unitária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-04",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculos rápidos de porcentagem",
+  "subassunto": "Decomposição em 10%, 5% e 1% aplicada em etapas sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Decompor 16% em 10% + 5% + 1% sobre o bruto e aplicar 5% (metade de 10%) sobre o valor já descontado.",
+  "enunciado": "Em um pregão para 40 coletes balísticos cotados a R$ 850,00 cada, a aplicação de desconto de 16% seguida de incidência de frete equivalente a 5% do valor já descontado resulta em custo total de R$ 29.988,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em pagar um valor usando notas trocadas: em vez de fazer uma conta difícil de 16%, separamos em pedaços fáceis de 10%, 5% e 1%.\nFórmula: Desconto de d% usa fator (1 − d) e acréscimo de i% usa fator (1 + i), com taxas em decimal; 10% move a vírgula uma casa à esquerda, 5% é a metade de 10% e 1% move duas casas. Serve para calcular etapas sem erro.\nPasso 1: achar o valor bruto dos coletes. 40 × 850 = R$ 34.000,00.\nPasso 2: calcular 16% (10% + 5% + 1%). 3.400 + 1.700 + 340 = R$ 5.440,00.\nPasso 3: subtrair o desconto. 34.000 − 5.440 = R$ 28.560,00.\nPasso 4: calcular o frete de 5% (metade de 10%). 2.856 ÷ 2 = R$ 1.428,00.\nPasso 5: somar o frete. 28.560 + 1.428 = R$ 29.988,00.\nConclusão: O custo total fecha em R$ 29.988,00, exatamente como afirmado. Subtrair 16% − 5% = 11% sobre o bruto daria o valor falso de R$ 30.260,00.\nRegra rápida: Quebre percentuais em 10%, 5% e 1%, e aplique cada etapa sobre o valor atualizado.",
+  "pegadinha": "Compensar as taxas diretamente (−16% + 5% = −11%) sobre R$ 34.000,00, obtendo R$ 30.260,00 e marcando errado.",
+  "conhecimento": "Os cálculos rápidos de 10%, 5% e 1% permitem decompor qualquer taxa, respeitando a base atualizada em cada operação sucessiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-05",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Complemento percentual e valor total",
+  "subassunto": "Descoberta do total a partir do restante após duas retiradas",
+  "dificuldade": 5,
+  "raciocinio": "Multiplicar os fatores remanescentes (0,80 × 0,70 = 0,56) e dividir os 42 litros por 0,56.",
+  "enunciado": "Uma viatura consumiu 20% do combustível de seu tanque cheio no primeiro deslocamento e 30% do volume remanescente no segundo; restando exatamente 42 litros no reservatório, a capacidade total do tanque é de 84 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma caixa-d’água esvaziando em duas etapas: na segunda abertura da torneira, sai água apenas do nível que ainda restava, e não da caixa cheia.\nFórmula: Resto = T × (1 − d₁) × (1 − d₂), em que T é a capacidade total em litros e d₁, d₂ são as taxas gastas em decimal. Serve porque o segundo consumo incide sobre o volume remanescente.\nPasso 1: achar o fator que sobra após gastar 20%. 1 − 0,20 = 0,80.\nPasso 2: achar o fator que sobra após gastar 30% do resto. 1 − 0,30 = 0,70.\nPasso 3: multiplicar os fatores restantes. 0,80 × 0,70 = 0,56 (sobram 56% do tanque).\nPasso 4: descobrir a capacidade total T. 42 ÷ 0,56 = 75 litros.\nConclusão: O tanque comporta 75 litros, e não 84 litros. O número 84 aparece ao somar 20% + 30% = 50% de gasto e dobrar os 42 litros (42 ÷ 0,50 = 84).\nRegra rápida: Consumo sobre o restante exige multiplicar os fatores que sobram, nunca somar os percentuais gastos.",
+  "pegadinha": "Somar 20% + 30% = 50% de consumo total e concluir que os 42 litros restantes são metade do tanque (84 litros).",
+  "conhecimento": "Quando uma retirada incide sobre o volume remanescente, o percentual que sobra do total é o produto dos fatores de descapitalização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-06",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Fator de descapitalização",
+  "subassunto": "Recuperação do valor original antes de descontos sucessivos",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o valor final pelo produto dos fatores de descapitalização (0,80 × 0,75 = 0,60), nunca multiplicar por 1,40.",
+  "enunciado": "Um lote de rádios comunicadores recebeu dois descontos sucessivos, de 20% e de 25%, sendo faturado ao final por R$ 18.000,00; nessas condições, o valor original do lote antes dos descontos era de R$ 25.200,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa roupa que passou por duas etiquetas de liquidação: para descobrir o preço antigo, dividimos o preço final pelo fator que sobrou, sem aplicar o percentual de volta para frente.\nFórmula: V_f = V₀ × (1 − d₁) × (1 − d₂), logo V₀ = V_f ÷ [(1 − d₁) × (1 − d₂)], em que V₀ é o preço inicial e V_f é o faturado, em reais. Serve para voltar ao valor antes de descontos sucessivos.\nPasso 1: achar os fatores de descapitalização. Para 20%: 1 − 0,20 = 0,80; para 25%: 1 − 0,25 = 0,75.\nPasso 2: multiplicar os fatores. 0,80 × 0,75 = 0,60 (desconto acumulado de 40%).\nPasso 3: dividir o valor faturado pelo fator total. 18.000 ÷ 0,60 = R$ 30.000,00.\nConclusão: O preço original era R$ 30.000,00, e não R$ 25.200,00. Esse valor errado surge ao multiplicar 18.000 por 1,40, achando que somar 40% desfaz um desconto de 40%.\nRegra rápida: Para achar o valor antes do desconto, divida pelo fator de descapitalização, nunca some a taxa ao preço final.",
+  "pegadinha": "Acertar que o desconto acumulado é de 40%, mas multiplicar R$ 18.000,00 por 1,40 em vez de dividir por 0,60.",
+  "conhecimento": "O valor anterior a descontos sucessivos é obtido dividindo o preço final pelo produto dos fatores de descapitalização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-07",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Aumentos e descontos sucessivos",
+  "subassunto": "Comutatividade dos fatores e retorno exato ao valor inicial",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que 1,25 × 0,80 = 0,80 × 1,25 = 1,00 independentemente da ordem de aplicação.",
+  "enunciado": "Sobre um mesmo valor inicial positivo, o resultado financeiro final de um acréscimo de 25% e de um desconto de 20% aplicados sucessivamente independe da ordem em que incidem, resultando sempre no retorno exato ao valor de origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine passar um valor por dois portões multiplicadores no caixa: tanto faz passar primeiro pelo portão × 1,25 e depois pelo × 0,80 ou na ordem inversa, pois a ordem dos fatores não altera o produto.\nFórmula: V_f = V₀ × (1 + i) × (1 − d), com V₀ > 0, i = 0,25 (acréscimo) e d = 0,20 (desconto). Como a multiplicação é comutativa, (1 + i) × (1 − d) = (1 − d) × (1 + i).\nPasso 1: calcular o fator de capitalização de 25%. 1 + 0,25 = 1,25.\nPasso 2: calcular o fator de descapitalização de 20%. 1 − 0,20 = 0,80.\nPasso 3: multiplicar na primeira ordem. 1,25 × 0,80 = 1,00 (100% de V₀).\nPasso 4: multiplicar na ordem inversa. 0,80 × 1,25 = 1,00 (100% de V₀).\nConclusão: Nas duas ordens o fator final é 1,00, devolvendo sempre o valor de origem, o que confirma a afirmação.\nRegra rápida: Aumentos e descontos sucessivos são multiplicações de fatores, por isso a ordem não muda o resultado final.",
+  "pegadinha": "Desconfiar dos termos “independe” e “sempre”, ou achar que a ordem muda o resultado porque o valor intermediário em reais muda.",
+  "conhecimento": "A multiplicação de fatores de capitalização e descapitalização é comutativa, e o produto 1,25 × 0,80 igual a 1 devolve exatamente o valor original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-08",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Aumentos e descontos sucessivos",
+  "subassunto": "Redução constante repetida por três períodos",
+  "dificuldade": 5,
+  "raciocinio": "Elevar o fator de descapitalização 0,80 ao cubo (0,512) e subtrair de 1 para obter 48,8%.",
+  "enunciado": "Se o número anual de sinistros graves em uma rodovia federal sofrer redução constante de 20% ao ano em relação ao ano imediatamente anterior durante três anos consecutivos, a redução acumulada no triênio será inferior a 50%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma bola quicando que perde 20% da altura a cada salto: como ela sobe menos a cada vez, os 20% perdidos no segundo e no terceiro saltos são cada vez menores.\nFórmula: F_total = (1 − d)³, em que d é a taxa anual de redução em decimal e o expoente 3 representa os três anos seguidos. A redução acumulada é 1 − F_total.\nPasso 1: achar o fator anual de descapitalização. 1 − 0,20 = 0,80.\nPasso 2: multiplicar o fator pelos três anos. 0,80 × 0,80 = 0,64; depois 0,64 × 0,80 = 0,512.\nPasso 3: transformar o restante em porcentagem. 0,512 × 100 = 51,2% ainda permanecem.\nPasso 4: calcular a redução acumulada. 100% − 51,2% = 48,8%.\nConclusão: A queda real no triênio é de 48,8%, portanto inferior a 50%, como afirma o item. Quem soma 20% + 20% + 20% acha 60% e erra.\nRegra rápida: Quedas repetidas à mesma taxa sempre acumulam menos que a soma simples dos percentuais.",
+  "pegadinha": "Somar 20% três vezes (60%) e acreditar que a redução acumulada supera 50%, marcando o item como errado.",
+  "conhecimento": "Reduções percentuais sucessivas de 20% durante três anos geram fator 0,80³ = 0,512, correspondendo a queda acumulada de 48,8%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-09",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Fator de descapitalização",
+  "subassunto": "Comparação entre descontos sucessivos e desconto único decimal",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o fator composto 0,85 × 0,90 = 0,765 com o fator único 1 − 0,245 = 0,755.",
+  "enunciado": "Para uma compra de R$ 4.000,00, a proposta de um fornecedor que concede dois descontos sucessivos de 15% e 10% gera economia de R$ 20,00 em relação à proposta concorrente que oferece desconto único de 24,5%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em usar dois cupons na mesma compra: o segundo só vale sobre o preço já reduzido pelo primeiro, rendendo menos que a soma direta.\nFórmula: V_f = V₀ × (1 − d), com V₀ em reais e d em taxa unitária. Em descontos sucessivos, multiplicamos os fatores: V_f = V₀ × (1 − d₁) × (1 − d₂).\nPasso 1: fator dos descontos de 15% e 10%. 0,85 × 0,90 = 0,765 (desconto real de 23,5%).\nPasso 2: preço final na primeira proposta. 4.000 × 0,765 = R$ 3.060,00.\nPasso 3: fator do desconto único de 24,5%. 1 − 0,245 = 0,755.\nPasso 4: preço final na segunda proposta. 4.000 × 0,755 = R$ 3.020,00.\nPasso 5: comparar os preços. 3.060 − 3.020 = R$ 40,00 mais caro nos descontos sucessivos.\nConclusão: A proposta única é R$ 40,00 mais barata. A falsa economia de R$ 20,00 vem de somar 15% + 10% = 25% e calcular 0,5% de 4.000 = 20.\nRegra rápida: Descontos sucessivos sempre rendem menos que a soma direta das taxas.",
+  "pegadinha": "Somar 15% + 10% = 25%, concluir que supera 24,5% em 0,5% e calcular 0,5% de R$ 4.000,00 = R$ 20,00.",
+  "conhecimento": "Descontos sucessivos de 15% e 10% equivalem a desconto único de 23,5% (fator 0,765), inferior ao desconto único de 24,5% (fator 0,755).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-09-10",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Lucro sobre o custo e desconto limite",
+  "subassunto": "Preço de custo via fator de capitalização e desconto máximo sobre a venda",
+  "dificuldade": 5,
+  "raciocinio": "Dividir a venda por 1,60 para achar o custo (R$ 400,00) e calcular o abatimento sobre o preço de venda (240 ÷ 640).",
+  "enunciado": "Um equipamento vendido por R$ 640,00 embute lucro de 60% sobre o preço de custo; nessa situação, o desconto máximo que pode ser concedido sobre o preço de venda sem gerar prejuízo é de 37,5%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em subir uma escada e voltar ao térreo: o mesmo valor em reais pesa mais sobre o degrau baixo (custo) do que sobre o topo (venda).\nFórmula: V = C × (1 + L), com V (venda) e C (custo) em reais e L (lucro sobre o custo) em decimal; desconto máximo sem prejuízo é d = (V − C) ÷ V. Serve porque o desconto incide sobre a venda.\nPasso 1: montar o fator de lucro de 60%. 1 + 0,60 = 1,60.\nPasso 2: descobrir o preço de custo C. 640 ÷ 1,60 = R$ 400,00.\nPasso 3: achar o lucro em reais (limite do desconto). 640 − 400 = R$ 240,00.\nPasso 4: dividir o abatimento pela venda. 240 ÷ 640 = 3/8 = 0,375 = 37,5%.\nConclusão: O desconto máximo sem prejuízo é 37,5%, confirmando o item. Achar que o limite é 60% troca a base do custo pela base da venda.\nRegra rápida: Lucro sobre o custo usa C na base; desconto sobre a venda usa V na base, gerando percentual menor.",
+  "pegadinha": "Acreditar que um lucro de 60% sobre o custo permite desconto de até 60% sobre o preço de venda sem prejuízo.",
+  "conhecimento": "Com lucro de 60% sobre o custo (V = 1,60 × C), o desconto máximo sobre a venda sem prejuízo é 0,60 ÷ 1,60 = 3/8 = 37,5%.",
   "origem": "inedita"
  }
 ];

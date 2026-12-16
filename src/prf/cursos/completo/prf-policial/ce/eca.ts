@@ -151,17 +151,17 @@ export const CE_ECA: QuestaoCurso[] = [
   "topico": "Direitos fundamentais",
   "subassunto": "Comunicação de maus-tratos",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que o art. 13 diz “suspeita ou confirmação”.",
-  "enunciado": "Em uma abordagem, policiais notam marcas de agressão em uma criança, que relata surras frequentes do padrasto. Como ainda não há confirmação pericial, a comunicação ao Conselho Tutelar é facultativa nesse momento.",
+  "raciocinio": "Ver se a lei separa a suspeita da confirmação; não separa.",
+  "enunciado": "A suspeita de castigo físico contra criança deve ser comunicada ao Conselho Tutelar da localidade, ao passo que os casos já confirmados são comunicados diretamente à autoridade judiciária.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A comunicação é obrigatória já na suspeita. O art. 13 fala em casos de suspeita ou confirmação de castigo físico, tratamento cruel ou degradante e maus-tratos. Não é preciso esperar laudo.",
-  "pegadinha": "Condicionar a comunicação à confirmação do fato.",
-  "conhecimento": "Basta a suspeita de maus-tratos para comunicar o Conselho Tutelar.",
+  "explicacao": "O art. 13 do ECA manda comunicar ao Conselho Tutelar os casos de suspeita e também os de confirmação. A comunicação é obrigatória e não impede outras providências legais.",
+  "pegadinha": "Criar um destino diferente para os casos confirmados.",
+  "conhecimento": "Suspeita ou confirmação: Conselho Tutelar.",
   "origem": "inedita"
  },
  {
@@ -1771,17 +1771,17 @@ export const CE_ECA: QuestaoCurso[] = [
   "topico": "Apuração de ato infracional",
   "subassunto": "Liberação aos pais",
   "dificuldade": 5,
-  "raciocinio": "Desconfiar do “sempre”.",
-  "enunciado": "Com a presença da mãe na repartição policial, o adolescente apreendido em flagrante será sempre liberado, sob termo de compromisso, qualquer que seja o ato infracional.",
+  "raciocinio": "Separar dois temas: qual documento lavrar e quando liberar.",
+  "enunciado": "Comparecendo os pais, o adolescente apreendido em flagrante é liberado sob termo de compromisso, salvo no ato praticado com violência ou grave ameaça, em que a lei impõe que ele permaneça detido.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A liberação é a regra, mas há exceção. O adolescente pode continuar detido quando, pela gravidade do ato e por sua repercussão social, deva ficar internado para garantia de sua segurança pessoal ou da ordem pública (art. 174).",
-  "pegadinha": "Transformar a regra da liberação em regra absoluta.",
-  "conhecimento": "A liberação aos pais cede diante de gravidade e repercussão social.",
+  "explicacao": "A violência não gera, sozinha, a permanência obrigatória. O art. 174 do ECA pede outra análise: a gravidade do ato, a sua repercussão social e a necessidade de garantir a segurança do adolescente ou a ordem pública.",
+  "pegadinha": "Usar na liberação o critério da violência, que o ECA usa para a lavratura do auto de apreensão.",
+  "conhecimento": "Não libera: gravidade + repercussão social + segurança pessoal ou ordem pública.",
   "origem": "inedita"
  },
  {
@@ -2151,17 +2151,17 @@ export const CE_ECA: QuestaoCurso[] = [
   "topico": "Crimes",
   "subassunto": "Posse por particular",
   "dificuldade": 5,
-  "raciocinio": "Ver se a pessoa está na lista e se o fim é comunicar.",
-  "enunciado": "Qualquer pessoa que armazene material de violência sexual infantil alegando pesquisa pessoal fica livre de punição, pois a lei só pune a venda e a divulgação.",
+  "raciocinio": "Conferir dois pontos: para que guarda e quem guarda.",
+  "enunciado": "A posse de material de violência sexual infantil não é crime quando serve para comunicar o fato às autoridades, exceção que o ECA estende a qualquer pessoa, seja qual for a sua função ou atividade.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A posse e o armazenamento também são crime (art. 241-B). A exceção vale só para quem guarda o material com o fim de comunicar o crime às autoridades e está entre as pessoas listadas no § 2º, como o agente público em serviço.",
-  "pegadinha": "Pensar que só vender ou divulgar é punido.",
-  "conhecimento": "Guardar esse material já é crime.",
+  "explicacao": "O fim de comunicar está certo, mas não basta. O art. 241-B, § 2º, só protege as pessoas que ele lista, como o agente público no exercício das funções. Quem está fora da lista deve denunciar sem guardar o material.",
+  "pegadinha": "Pensar que a boa intenção protege qualquer pessoa.",
+  "conhecimento": "Exceção da posse: fim de comunicar + pessoa listada na lei.",
   "origem": "inedita"
  },
  {
@@ -2171,17 +2171,17 @@ export const CE_ECA: QuestaoCurso[] = [
   "topico": "Crimes",
   "subassunto": "Simulação com inteligência artificial",
   "dificuldade": 5,
-  "raciocinio": "Lembrar que o verbo do crime é “simular”.",
-  "enunciado": "A montagem de vídeo sexual com o rosto de adolescente real, feita por inteligência artificial, é fato atípico, porque nenhum adolescente participou da cena.",
+  "raciocinio": "Ver qual é a ação do tipo: simular, e não divulgar.",
+  "enunciado": "A montagem de cena sexual com o rosto de adolescente real, feita com inteligência artificial, só configura crime do ECA se o material for divulgado ou vendido a terceiros.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A simulação é crime próprio. O art. 241-C pune quem simula a participação de criança ou adolescente por adulteração, montagem ou modificação de imagem, inclusive com inteligência artificial.",
-  "pegadinha": "Exigir a participação real da vítima na cena.",
-  "conhecimento": "Simular a participação já é crime do art. 241-C.",
+  "explicacao": "O art. 241-C pune quem simula a participação de criança ou adolescente em cena sexual por adulteração, montagem ou modificação de imagem. Fazer a montagem já é crime. Não é preciso divulgar nem vender.",
+  "pegadinha": "Exigir a divulgação, como se a simulação fosse apenas preparação.",
+  "conhecimento": "Simular já é crime (art. 241-C); divulgar e vender também são punidos.",
   "origem": "inedita"
  },
  {

@@ -131,17 +131,17 @@ export const CE_CARREIRA: QuestaoCurso[] = [
   "topico": "História e Constituição",
   "subassunto": "Forças Armadas e PRF",
   "dificuldade": 5,
-  "raciocinio": "Conferir no § 6º quem é força auxiliar.",
-  "enunciado": "A PRF, por usar farda e armamento e ter estrutura hierarquizada, é força auxiliar e reserva do Exército.",
+  "raciocinio": "Conferir quem está no § 6º do art. 144.",
+  "enunciado": "Embora seja órgão civil, a PRF constitui, por disposição constitucional, força auxiliar e reserva do Exército, condição que divide com as polícias militares e os corpos de bombeiros militares.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Forças auxiliares e reserva do Exército são as polícias militares e os corpos de bombeiros militares (art. 144, § 6º). A PRF é órgão civil de segurança pública, mantido pela União.",
-  "pegadinha": "Concluir pela farda que o órgão é militar.",
-  "conhecimento": "Reserva do Exército: PM e bombeiros militares.",
+  "explicacao": "O art. 144, § 6º, da Constituição dá essa condição só às polícias militares e aos corpos de bombeiros militares. A PRF é mesmo órgão civil, mas não é força auxiliar do Exército.",
+  "pegadinha": "Confirmar que a PRF é civil e aceitar a inclusão dela na lista dos militares.",
+  "conhecimento": "Força auxiliar e reserva: só PM e bombeiros militares.",
   "origem": "inedita"
  },
  {
@@ -151,17 +151,17 @@ export const CE_CARREIRA: QuestaoCurso[] = [
   "topico": "História e Constituição",
   "subassunto": "Caput do art. 144",
   "dificuldade": 5,
-  "raciocinio": "Conferir as três expressões do caput.",
-  "enunciado": "Nos termos da Constituição, a segurança pública é dever do Estado e direito de todos, mas a responsabilidade por ela recai somente sobre os órgãos policiais.",
+  "raciocinio": "Comparar o final do item com o caput do art. 144.",
+  "enunciado": "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas, não abrangida a do patrimônio.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "O caput do art. 144 diz que a segurança pública é dever do Estado, direito e responsabilidade de todos. Os órgãos policiais a exercem, mas a responsabilidade é de toda a sociedade.",
-  "pegadinha": "Tirar do texto a palavra “responsabilidade” de todos.",
-  "conhecimento": "Dever do Estado, direito e responsabilidade de todos.",
+  "explicacao": "O caput do art. 144 fala na preservação da ordem pública e da incolumidade das pessoas e do patrimônio. O patrimônio também está no texto. O começo do item repete a Constituição.",
+  "pegadinha": "Confirmar o começo, que é literal, e não notar a exclusão do final.",
+  "conhecimento": "Segurança pública: ordem pública, pessoas e patrimônio.",
   "origem": "inedita"
  },
  {
@@ -231,17 +231,17 @@ export const CE_CARREIRA: QuestaoCurso[] = [
   "topico": "História e Constituição",
   "subassunto": "Polícia judiciária",
   "dificuldade": 5,
-  "raciocinio": "Separar prevenir de investigar.",
-  "enunciado": "A apuração dos crimes ocorridos em rodovias federais, com a condução do inquérito policial, integra o patrulhamento ostensivo que a Constituição atribui à PRF.",
+  "raciocinio": "Separar patrulhar, que é prevenir, de investigar, que é polícia judiciária.",
+  "enunciado": "Compete à PRF, além do patrulhamento ostensivo das rodovias federais, exercer com exclusividade as funções de polícia judiciária da União quanto aos crimes nelas praticados.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "Apurar crimes e conduzir inquérito é polícia judiciária, tarefa da polícia federal e das polícias civis (art. 144, §§ 1º e 4º). O patrulhamento ostensivo é atividade preventiva.",
-  "pegadinha": "Definir a função pelo lugar do crime.",
-  "conhecimento": "PRF: ostensiva. Inquérito: PF e polícias civis.",
+  "explicacao": "As funções de polícia judiciária da União são exclusivas da Polícia Federal (art. 144, § 1º, IV). A PRF patrulha as rodovias federais e prende em flagrante, mas não preside inquérito policial.",
+  "pegadinha": "Achar que o lugar do crime, a rodovia federal, muda o órgão que investiga.",
+  "conhecimento": "Polícia judiciária da União: Polícia Federal, com exclusividade.",
   "origem": "inedita"
  },
  {
