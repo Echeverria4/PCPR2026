@@ -9722,5 +9722,685 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Esquecer de subtrair os 20 que não concluíram nenhum módulo ou inverter o sinal da intersecção tripla na fórmula.",
   "conhecimento": "Na inclusão-exclusão de três conjuntos, soma-se a intersecção tripla após somar os conjuntos individuais e subtrair as duplas.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-01",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Fatorial",
+  "subassunto": "Subtração, simplificação de fatoriais e 0! = 1",
+  "dificuldade": 5,
+  "raciocinio": "Abrir os fatoriais maiores até 5! para simplificar e lembrar que 0! vale 1, não zero.",
+  "enunciado": "O resultado da expressão numérica (7! − 6!) ÷ [5! × (1! + 0!)], em que o símbolo ! indica o fatorial de um número natural, é igual a 36.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no fatorial como uma escada que multiplica todos os degraus até o 1, enquanto 0! é o chão firme que vale 1, e não zero.\nFórmula: n! = n × (n − 1) × ... × 1, sendo n um número natural, com os casos especiais 1! = 1 e 0! = 1. Ela permite abrir os fatoriais maiores até aparecer o menor para simplificar a divisão.\nPasso 1: abrir 7! e 6! usando 5! como base. 7! = 7 × 6 × 5! = 42 × 5! e 6! = 6 × 5!.\nPasso 2: subtrair o numerador. 42 × 5! − 6 × 5! = 36 × 5!.\nPasso 3: calcular os parênteses do denominador com 1! = 1 e 0! = 1. 1! + 0! = 2, logo o denominador vale 5! × 2.\nPasso 4: dividir numerador por denominador cancelando 5!. (36 × 5!) ÷ (2 × 5!) = 36 ÷ 2 = 18.\nConclusão: O valor correto é 18, e não 36. O erro 36 aparece quando se troca 0! = 1 por 0! = 0, deixando o denominador igual a 5! × 1.\nRegra rápida: Por definição, 0! vale sempre 1; na soma ou subtração de fatoriais, abra os maiores até o menor para colocar em evidência.",
+  "pegadinha": "Assumir que 0! = 0 faz o denominador virar 5! × 1 e conduz exatamente ao valor errado 36.",
+  "conhecimento": "Por definição, 0! = 1 e 1! = 1, e fatoriais em soma ou diferença simplificam-se evidenciando o menor fatorial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-02",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Fatorial",
+  "subassunto": "Simplificação algébrica de fatoriais e validade para n = 1",
+  "dificuldade": 5,
+  "raciocinio": "Colocar n! em evidência no numerador, abrir até (n − 1)! e confirmar que 0! = 1 valida n = 1.",
+  "enunciado": "Para qualquer número natural n maior ou igual a 1, o quociente entre a diferença (n + 1)! − n! e o fatorial (n − 1)! é sempre igual a n².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine pilhas de caixas em que cada pilha tem um fator multiplicador a mais que a anterior; ao comparar pilhas vizinhas, a parte comum se corta inteira na divisão.\nFórmula: n! = n × (n − 1)!, sendo n um natural maior ou igual a 1, e 0! = 1. Essa relação serve para reescrever os fatoriais maiores em função de (n − 1)! e cancelar o denominador.\nPasso 1: escrever (n + 1)! em função de n!. (n + 1)! = (n + 1) × n!.\nPasso 2: subtrair n! colocando-o em evidência. (n + 1) × n! − 1 × n! = n × n!.\nPasso 3: abrir n! como n × (n − 1)!. O numerador vira n × n × (n − 1)! = n² × (n − 1)!.\nPasso 4: dividir por (n − 1)!, que nunca zera, pois para n = 1 temos 0! = 1. [n² × (n − 1)!] ÷ (n − 1)! = n².\nConclusão: A igualdade vale para todo natural n ≥ 1 (por exemplo, para n = 1, (2! − 1!) ÷ 0! = 1 ÷ 1 = 1 = 1²), confirmando o enunciado.\nRegra rápida: Quando um fatorial maior aparece com (n − 1)! no denominador, abra todos até (n − 1)! e lembre que 0! = 1 não anula a fração.",
+  "pegadinha": "Desconfiar das palavras “qualquer” e “sempre” ou achar que n = 1 zera o denominador por gerar 0!.",
+  "conhecimento": "A relação recorrente (n + 1)! = (n + 1) × n! permite fatorar diferenças de fatoriais, e 0! = 1 garante a divisão para n = 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-03",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação simples",
+  "subassunto": "Anagramas com restrição de vogais nas duas extremidades",
+  "dificuldade": 5,
+  "raciocinio": "Preencher primeiro o início e o fim com vogais sem repetição (3 × 2) e depois permutar as 5 letras restantes.",
+  "enunciado": "Um sistema gera códigos de acesso utilizando anagramas da palavra GUINCHO. Nessa situação, a quantidade de códigos distintos que começam e terminam por vogal é igual a 360.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar uma fila de 7 cadeiras escolhendo primeiro quem senta nas duas pontas e só depois embaralhando quem sobrou no meio.\nFórmula: Princípio multiplicativo nas pontas e Pₙ = n! nas vagas do meio, sendo n o total de letras restantes. Serve para impor regras de posição sem repetir letras.\nPasso 1: listar as 7 letras distintas de GUINCHO: 3 vogais (U, I, O) e 4 consoantes (G, N, C, H).\nPasso 2: escolher as vogais das pontas: 3 opções no início e 2 no fim. 3 × 2 = 6.\nPasso 3: embaralhar as 5 letras que sobraram no meio. 5! = 5 × 4 × 3 × 2 × 1 = 120.\nPasso 4: multiplicar as etapas. 6 × 120 = 720.\nConclusão: O total é 720, não 360. O valor 360 surge ao usar combinação (3) nas pontas, esquecendo que trocar a vogal inicial pela final gera outro código.\nRegra rápida: Preencha primeiro as casas com restrição e depois faça o fatorial das letras restantes.",
+  "pegadinha": "Usar combinação C(3, 2) = 3 para as extremidades, ignorando que a ordem entre a primeira e a última vogal altera o anagrama.",
+  "conhecimento": "Em permutações com restrição nas extremidades, a ordem entre a primeira e a última posição importa e deve ser contada por arranjo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-04",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação simples",
+  "subassunto": "Contagem complementar para três elementos não ficarem todos juntos",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o total de filas (6!) e descontar o caso em que as três blindadas formam um bloco (4! × 3!).",
+  "enunciado": "Em um comboio formado por seis viaturas distintas, das quais três são blindadas, existem exatamente 576 maneiras de organizá-las em fila única sem que as três viaturas blindadas fiquem todas juntas, em posições consecutivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em vez de contar todas as filas permitidas uma a uma, pense em contar o estacionamento inteiro e tirar apenas os casos em que as três blindadas grudam como um único vagão.\nFórmula: Total permitido = P(total) − [P(blocos) × P(interna)], em que P(n) = n! embaralha todos os elementos. A subtração evita ter de somar separadamente os casos com duas juntas e nenhuma junta.\nPasso 1: calcular todas as filas possíveis com 6 viaturas distintas. 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.\nPasso 2: colar as 3 blindadas em 1 bloco. Somadas às outras 3 viaturas, formam 4 peças na fila: 4! = 24.\nPasso 3: permutar as 3 blindadas dentro do bloco e multiplicar. 3! = 6; casos proibidos = 24 × 6 = 144.\nPasso 4: subtrair os proibidos do total. 720 − 144 = 576.\nConclusão: Há 576 filas válidas, confirmando a afirmação; esquecer o 3! interno levaria ao erro 696.\nRegra rápida: Para “não ficarem todos juntos”, calcule o total e desconte o bloco multiplicado pela permutação interna.",
+  "pegadinha": "Esquecer de permutar as três viaturas dentro do bloco (obtendo 696) ou confundir “não todas juntas” com “nenhuma vizinha”.",
+  "conhecimento": "O complementar de “três elementos todos juntos” admite que dois fiquem juntos e o terceiro separado, sendo obtido por total menos bloco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-05",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação com repetição",
+  "subassunto": "Anagramas com duas letras diferentes repetidas",
+  "dificuldade": 5,
+  "raciocinio": "Dividir 8! pelo produto dos fatoriais de cada letra repetida: 3! dos R e 2! dos A.",
+  "enunciado": "Para codificar etiquetas de uma operação viária, utilizam-se todos os anagramas distintos da palavra BARREIRA. Nesse caso, é possível formar exatamente 6.720 etiquetas diferentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine trocar duas notas iguais de 10 reais de bolso: você mexeu nas notas, mas o resultado visual é idêntico, então essas trocas repetidas precisam ser descontadas.\nFórmula: Permutação com repetição = n! ÷ (a! × b!), em que n é o total de letras e a, b são as quantidades de cada letra repetida. Divide-se pelos fatoriais para eliminar ordens idênticas.\nPasso 1: contar as letras de BARREIRA. São 8 letras: R aparece 3 vezes, A aparece 2 vezes, e B, E, I aparecem 1 vez.\nPasso 2: calcular o fatorial do total. 8! = 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40.320.\nPasso 3: calcular os descontos das repetições. 3! = 6 e 2! = 2; multiplicando, 6 × 2 = 12.\nPasso 4: dividir o total pelo desconto. 40.320 ÷ 12 = 3.360.\nConclusão: São 3.360 etiquetas, não 6.720. O erro 6.720 ocorre ao dividir por 6 (esquecendo o 2! dos dois A ou usando 3 × 2 sem fatorial).\nRegra rápida: Em anagramas com repetição, divida o fatorial total pelo produto dos fatoriais de cada letra repetida.",
+  "pegadinha": "Dividir por 3 × 2 = 6 sem aplicar o fatorial (ou descontar apenas os três R e esquecer os dois A), chegando a 6.720.",
+  "conhecimento": "Na permutação com repetição, cada grupo de elementos idênticos gera um divisor fatorial próprio no denominador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-06",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação com repetição",
+  "subassunto": "Anagramas com repetição e restrição na letra inicial",
+  "dificuldade": 5,
+  "raciocinio": "Separar em dois casos (iniciar com A e iniciar com E), pois fixar A reduz sua repetição restante.",
+  "enunciado": "Considerando todos os anagramas distintos formados com as letras da palavra CARRETA, exatamente 540 deles começam por uma vogal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em tirar uma camisa de uma gaveta antes de arrumar o resto: se você tira uma das duas camisas azuis iguais, sobra só uma azul; se tira a branca, as duas azuis continuam repetidas.\nFórmula: Permutação com repetição = n! ÷ (a! × b!), aplicada separadamente a cada letra distinta que pode iniciar o anagrama, pois fixar uma letra repetida altera o desconto do restante.\nPasso 1: identificar as vogais de CARRETA (7 letras: A repete 2 vezes, R repete 2 vezes, e E aparece 1 vez).\nPasso 2: fixar A no início. Sobram 6 letras (C, A, R, R, E, T), com apenas R repetido 2 vezes: 6! ÷ 2! = 720 ÷ 2 = 360.\nPasso 3: fixar E no início. Sobram 6 letras (C, A, A, R, R, T), com A e R repetidos 2 vezes cada: 6! ÷ (2! × 2!) = 720 ÷ 4 = 180.\nPasso 4: somar os dois casos excludentes. 360 + 180 = 540.\nConclusão: Existem exatamente 540 anagramas começando por vogal, confirmando o enunciado.\nRegra rápida: Se a posição fixa puder receber letra repetida ou letra única, separe em casos antes de descontar as repetições.",
+  "pegadinha": "Contar os dois A iniciais como opções distintas (multiplicando 360 por 2) ou aplicar o mesmo divisor nos dois casos.",
+  "conhecimento": "Ao fixar um elemento repetido em uma posição, restam menos repetições dele para o cálculo da permutação do restante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-07",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação com repetição",
+  "subassunto": "Ordens cronológicas de eventos com tipos repetidos",
+  "dificuldade": 5,
+  "raciocinio": "Modelar a sequência de tipos de autuação como anagrama de 9 posições com repetições 5, 2 e 2.",
+  "enunciado": "Em um plantão, foram registradas, uma por vez, 9 autuações: 5 por velocidade, 2 por embriaguez e 2 por ultrapassagem. Considerando apenas o tipo de infração em cada momento, existem exatamente 756 ordens cronológicas distintas para esses registros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em registrar cada tipo de infração com uma letra (VVVVVEEUU): contar ordens cronológicas diferentes é exatamente o mesmo que contar quantos anagramas essa palavra forma.\nFórmula: Permutação com repetição = n! ÷ (a! × b! × c!), sendo n o total de eventos e a, b, c as repetições de cada tipo. Serve porque trocar dois registros do mesmo tipo não muda a sequência.\nPasso 1: montar a fração com 9 eventos e repetições 5, 2 e 2. 9! ÷ (5! × 2! × 2!).\nPasso 2: abrir 9! até 5! para cortar 5!. (9 × 8 × 7 × 6 × 5!) ÷ (5! × 2 × 2) = (9 × 8 × 7 × 6) ÷ 4.\nPasso 3: simplificar 8 ÷ 4 = 2 e multiplicar. 9 × 2 × 7 × 6 = 18 × 42 = 756.\nConclusão: São exatamente 756 ordens cronológicas distintas, confirmando a afirmação.\nRegra rápida: Sequência de eventos com tipos repetidos resolve-se como anagrama com repetição: fatorial do total dividido pelos fatoriais de cada grupo.",
+  "pegadinha": "Tentar usar arranjo ou combinação em vez de enxergar uma permutação com repetição de três categorias.",
+  "conhecimento": "A contagem de sequências temporais distintas entre eventos agrupados por tipo equivale à permutação com repetição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-08",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação circular",
+  "subassunto": "Disposição em círculo com dois elementos que não podem ficar lado a lado",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair de PC₆ = 5! os casos em que o par fica junto em bloco (PC₅ × 2! = 4! × 2).",
+  "enunciado": "Seis policiais devem sentar-se em torno de uma mesa circular, de modo que o chefe da equipe e seu substituto não fiquem lado a lado. Desconsideradas as rotações equivalentes, há exatamente 96 disposições distintas possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Numa roda de cadeiras, girar todo mundo junto não cria uma arrumação nova; para evitar que dois colegas sentem colados, calculamos todas as rodas e tiramos as que têm o par grudado.\nFórmula: PCₙ = (n − 1)!, em que n é o número de elementos no círculo. Usa-se (n − 1)! porque um elemento fica fixo como referência para descontar as rotações repetidas.\nPasso 1: calcular todas as arrumações circulares dos 6 policiais. PC₆ = (6 − 1)! = 5! = 120.\nPasso 2: unir chefe e substituto em 1 bloco, formando 5 peças no círculo. PC₅ = (5 − 1)! = 4! = 24.\nPasso 3: multiplicar pelas 2 trocas entre chefe e substituto dentro do bloco. 24 × 2! = 48.\nPasso 4: descontar do total. 120 − 48 = 72.\nConclusão: Há 72 disposições válidas, e não 96. O valor 96 vem de fazer 120 − 24, esquecendo que chefe e substituto podem inverter os lados entre si.\nRegra rápida: Na roda com bloco junto, faça (blocos − 1)! e multiplique sempre pela permutação interna do bloco.",
+  "pegadinha": "Descontar apenas PC₅ = 24 sem multiplicar por 2! pela troca de posição entre o chefe e o substituto, chegando a 96.",
+  "conhecimento": "Na permutação circular com bloco, o bloco reduz o número de elementos no ciclo, mas seus integrantes continuam permutando entre si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-09",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Combinação",
+  "subassunto": "Combinação complementar e método prático de cálculo",
+  "dificuldade": 5,
+  "raciocinio": "Usar C(14, 11) = C(14, 3) pela propriedade complementar e calcular (14 × 13 × 12) ÷ 3!.",
+  "enunciado": "Em uma unidade com 14 agentes, a quantidade de maneiras distintas de escalar 11 deles para uma operação, sem distinção de funções, é igual à quantidade de maneiras de escolher 3 deles para permanecer na base e corresponde a 364 possibilidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando você separa frutas de uma cesta em dois montes (as que vão para a sacola e as que ficam), escolher quais 11 saem define automaticamente quais 3 ficam.\nFórmula: C(n, p) = n! ÷ [(n − p)! × p!] e propriedade complementar C(n, p) = C(n, n − p), sendo n o total e p o tamanho do grupo. Serve porque não há cargos e reduz drasticamente a conta.\nPasso 1: trocar C(14, 11) pela complementar C(14, 3), pois 11 + 3 = 14.\nPasso 2: aplicar o método prático descendo 3 fatores a partir de 14 e dividindo por 3!. (14 × 13 × 12) ÷ (3 × 2 × 1).\nPasso 3: simplificar 12 ÷ 6 = 2 e multiplicar. 14 × 13 × 2 = 182 × 2 = 364.\nConclusão: As duas escolhas têm exatamente o mesmo número de formas e resultam em 364 possibilidades, confirmando o enunciado.\nRegra rápida: Quando o grupo escolhido for quase do tamanho do total, troque pela combinação de quem fica de fora: C(n, p) = C(n, n − p).",
+  "pegadinha": "Duvidar que escolher 11 gere o mesmo total que escolher 3 ou esquecer de dividir por 3! no cálculo prático.",
+  "conhecimento": "Combinações de mesmo total n com quantidades p e n − p são complementares e têm resultados idênticos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-10",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Combinação",
+  "subassunto": "Combinações em etapas independentes pelo princípio multiplicativo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular separadamente C(6, 3), C(5, 2) e C(4, 1), dividindo por p! em cada uma, e multiplicar os resultados.",
+  "enunciado": "Para uma fiscalização, serão escolhidos, sem distinção de função, 3 agentes dentre 6 disponíveis, 2 viaturas dentre 5 e 1 radar dentre 4. Nessas condições, existem 1.600 configurações distintas possíveis para a equipe e seus equipamentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar um kit escolar escolhendo 3 cadernos, 2 canetas e 1 estojo: dentro de cada categoria a ordem não muda o kit, mas cada escolha de categoria multiplica as opções das outras.\nFórmula: C(n, p) = n! ÷ [(n − p)! × p!] em cada categoria e princípio multiplicativo entre etapas independentes. Serve porque os escolhidos dentro de cada grupo não têm hierarquia.\nPasso 1: escolher 3 agentes dentre 6. C(6, 3) = (6 × 5 × 4) ÷ (3 × 2 × 1) = 120 ÷ 6 = 20.\nPasso 2: escolher 2 viaturas dentre 5. C(5, 2) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nPasso 3: escolher 1 radar dentre 4. C(4, 1) = 4.\nPasso 4: multiplicar as três etapas. 20 × 10 × 4 = 800.\nConclusão: O total é 800, e não 1.600. O erro 1.600 nasce ao dividir C(6, 3) por 3 em vez de 3! = 6, achando 40 em vez de 20 (40 × 10 × 4 = 1.600).\nRegra rápida: Calcule uma combinação para cada grupo sem ordem e multiplique os resultados; no denominador sempre entra p!, nunca apenas p.",
+  "pegadinha": "Dividir por 3 em vez de 3! = 6 ao calcular C(6, 3), duplicando o resultado de 800 para 1.600.",
+  "conhecimento": "Quando uma escolha combina múltiplos subgrupos sem ordem de categorias distintas, multiplicam-se as combinações de cada etapa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-11",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Princípio fundamental da contagem",
+  "subassunto": "Números pares com algarismos distintos e conflito do zero",
+  "dificuldade": 5,
+  "raciocinio": "Separar o caso que termina em 0 dos que terminam em 2 ou 4, pois o 0 não pode ocupar a primeira casa.",
+  "enunciado": "Utilizando apenas os algarismos de 0 a 5, é possível formar exatamente 48 números naturais pares de três algarismos distintos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine montar senhas de 3 dígitos com duas regras que brigam pelo número 0: ele pode ficar no final (para ser par), mas nunca no começo (senão vira número de 2 dígitos).\nFórmula: Princípio multiplicativo separado em casos excludentes (etapa 1 × etapa 2 × etapa 3). Separar o zero no final é indispensável porque ele muda quantas opções sobram para a primeira casa.\nPasso 1: contar os pares que terminam em 0 (1 opção no fim). Restam 5 opções para a 1ª casa e 4 para a 2ª: 5 × 4 × 1 = 20.\nPasso 2: contar os pares que terminam em 2 ou 4 (2 opções no fim). Na 1ª casa não entram o 0 nem o dígito usado (4 opções); na 2ª casa o 0 volta a valer (4 opções): 4 × 4 × 2 = 32.\nPasso 3: somar os dois casos. 20 + 32 = 52.\nConclusão: São 52 números, e não 48. O erro 48 ocorre ao não separar o zero, calculando 4 × 4 × 3 = 48 (ou contando os ímpares por engano).\nRegra rápida: Quando o 0 puder aparecer na última casa e for proibido na primeira, separe sempre em dois casos: termina em 0 e não termina em 0.",
+  "pegadinha": "Resolver em conta única sem separar o caso terminado em zero, chegando a 4 × 4 × 3 = 48.",
+  "conhecimento": "Quando duas restrições envolvem o mesmo elemento (como o zero), o princípio multiplicativo exige a separação em casos disjuntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-12",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Arranjo e combinação",
+  "subassunto": "Formação de equipe mista com cargos distintos e vagas sem hierarquia",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar arranjo para os 2 cargos distintos (8 × 7) e combinação para os 2 auxiliares dentre os 6 restantes.",
+  "enunciado": "A partir de um efetivo de 8 policiais, pretende-se formar uma equipe composta por 1 coordenador, 1 relator e 2 auxiliares sem distinção de função entre si. Nessas condições, há exatamente 840 maneiras distintas de compor essa equipe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa chapa de condomínio com síndico, tesoureiro e dois conselheiros comuns: trocar síndico com tesoureiro muda a diretoria, mas trocar os dois conselheiros entre si dá a mesma dupla.\nFórmula: Arranjo A(n, p) = n! ÷ (n − p)! para cargos distintos e Combinação C(n, p) = n! ÷ [(n − p)! × p!] para vagas iguais, multiplicados pelo princípio da contagem.\nPasso 1: escolher os cargos com ordem (coordenador e relator) dentre 8 policiais. 8 × 7 = 56.\nPasso 2: escolher 2 auxiliares sem ordem dentre os 6 policiais restantes. C(6, 2) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\nPasso 3: multiplicar as duas etapas. 56 × 15 = 840.\nConclusão: Existem 840 equipes distintas, confirmando a afirmação; quem esquece de dividir por 2! nos auxiliares encontra o dobro (1.680).\nRegra rápida: Em equipes mistas, multiplique as vagas com cargo distinto (arranjo) pela combinação das vagas sem distinção escolhidas entre quem sobrou.",
+  "pegadinha": "Aplicar arranjo nas quatro vagas (obtendo 1.680) ou combinação nas quatro (obtendo 70), misturando vagas com e sem ordem.",
+  "conhecimento": "Quando uma mesma equipe mistura cargos hierarquizados e funções equivalentes, combinam-se arranjo e combinação sobre os elementos remanescentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-01",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Conceito básico de probabilidade",
+  "subassunto": "Intervalo fechado [0, 1], evento vazio e evento certo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o espaço amostral é finito e equiprovável: só nesse caso P = 0 equivale exclusivamente ao evento vazio e P = 1 ao espaço inteiro.",
+  "enunciado": "Em um experimento aleatório com espaço amostral finito e resultados equiprováveis, a probabilidade de qualquer evento pertence sempre ao intervalo fechado de 0 a 1, sendo nula somente para o evento vazio e igual a 1 somente quando o evento coincide com todo o espaço amostral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na probabilidade como uma régua de chances que vai de 0 a 1. Tirar uma bola azul de uma sacola que só tem bolas vermelhas marca 0 na régua; tirar uma bola vermelha dessa mesma sacola marca 1.\nRegra: Em um sorteio com quantidade finita de resultados igualmente prováveis, a probabilidade é a fração entre o número de casos desejados e o total de casos possíveis. Como os casos desejados vão de 0 até o total, o resultado fica sempre entre 0 e 1, valendo 0 somente quando não há nenhum caso favorável (conjunto vazio) e 1 somente quando todos os resultados servem (espaço amostral inteiro).\nConclusão: A afirmação descreve com exatidão os limites e extremos da probabilidade em espaços finitos equiprováveis.\nRegra rápida: Probabilidade nunca é negativa nem passa de 1; em sorteio finito equiprovável, 0 é só o vazio e 1 é só o espaço todo.",
+  "pegadinha": "Palavras restritivas como “sempre” e “somente” induzem o candidato a marcar errado mesmo quando a propriedade matemática é exata.",
+  "conhecimento": "Em espaço amostral finito e equiprovável, 0 ≤ P(E) ≤ 1 sempre, sendo P(E) = 0 somente para o conjunto vazio e P(E) = 1 somente para todo o espaço amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-02",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de um evento",
+  "subassunto": "Problema inverso com alteração do espaço amostral",
+  "dificuldade": 5,
+  "raciocinio": "Achar primeiro a quantidade inicial pela porcentagem e depois somar os novos veículos tanto no numerador quanto no denominador.",
+  "enunciado": "Em um pátio com 250 veículos apreendidos, a probabilidade de sortear ao acaso um veículo com licenciamento vencido é de 18%. Se mais 50 veículos, todos com licenciamento vencido, derem entrada nesse pátio, a probabilidade de sortear um veículo nessa condição passará a ser superior a 32%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma jarra com água e suco concentrado. Quando você despeja mais concentrado na jarra, aumenta a parte de suco, mas o volume total de líquido também cresce junto.\nFórmula: P = F ÷ T, em que F é a quantidade de casos favoráveis e T é o total de casos possíveis. Ela serve aqui porque a entrada de novos veículos altera tanto F quanto T.\nPasso 1: achar quantos veículos vencidos havia no início. 18% de 250 = 0,18 × 250 = 45 veículos.\nPasso 2: somar os 50 novos veículos tanto aos vencidos quanto ao total. Favoráveis: 45 + 50 = 95. Total: 250 + 50 = 300.\nPasso 3: dividir os novos favoráveis pelo novo total. 95 ÷ 300 = 0,3166..., ou cerca de 31,67%.\nConclusão: A nova probabilidade é de 31,67%, que é menor que 32%. Quem esquece de somar os 50 veículos no total divide 95 por 250 e cai no valor errado de 38%.\nRegra rápida: Quando entram novos elementos no grupo, atualize o numerador e também o denominador.",
+  "pegadinha": "Esquecer de acrescentar os 50 novos veículos ao total de 250 e dividir 95 por 250, obtendo 38%.",
+  "conhecimento": "A entrada de novos elementos favoráveis aumenta igualmente os casos favoráveis e o tamanho do espaço amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-03",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de um evento",
+  "subassunto": "Distribuição de frequências com dupla fronteira",
+  "dificuldade": 5,
+  "raciocinio": "Separar exatamente os valores incluídos por “pelo menos 1” e “menos de 3” (apenas 1 e 2) antes de dividir pelo total.",
+  "enunciado": "Em 80 veículos vistoriados, registraram-se 0 infrações em 28 deles, 1 infração em 22, 2 em 14, 3 em 10 e 4 em 6. Sorteando-se ao acaso um desses veículos, a probabilidade de ele apresentar pelo menos 1 e menos de 3 infrações é igual a 45%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em gavetas numeradas de 0 a 4 guardando fichas de veículos. Pedir pelo menos 1 e menos de 3 significa abrir apenas as gavetas 1 e 2, deixando fechadas a 0 e a 3.\nFórmula: P = F ÷ T, em que F é a soma dos veículos nas faixas pedidas e T é o total de veículos vistoriados. Serve para transformar contagens de tabela em percentual.\nPasso 1: identificar quais quantidades atendem à condição. Pelo menos 1 inclui o 1; menos de 3 exclui o 3. Logo, servem apenas 1 ou 2 infrações.\nPasso 2: somar os veículos dessas duas faixas. F = 22 + 14 = 36 veículos.\nPasso 3: dividir pelo total de 80 veículos e passar para porcentagem. 36 ÷ 80 = 0,45 = 45%.\nConclusão: A probabilidade exata é de 45%, confirmando o valor afirmado. Incluir o 3 por descuido levaria a 46 ÷ 80 = 57,5%.\nRegra rápida: “Pelo menos” inclui o número citado; “menos de” deixa o número citado de fora.",
+  "pegadinha": "Incluir a faixa de 3 infrações em “menos de 3” ou excluir a faixa de 1 infração em “pelo menos 1”.",
+  "conhecimento": "Em eventos definidos por desigualdades em tabelas de frequência, “pelo menos k” inclui k e “menos de m” exclui m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-04",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de mais de um evento",
+  "subassunto": "Retiradas sucessivas sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Contar os múltiplos de 4 de 1 a 20 e reduzir em 1 tanto o numerador quanto o denominador na segunda retirada.",
+  "enunciado": "Retirando-se sucessivamente e sem reposição dois lacres de uma urna que contém 20 lacres numerados de 1 a 20, a probabilidade de ambos exibirem números múltiplos de 4 é igual a 1/16.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em puxar duas cartas de um baralho sem devolver a primeira ao monte. Na segunda puxada, o monte ficou menor e também sobrou uma carta a menos do tipo que já saiu.\nFórmula: P(A e B) = P(A) × P(B), multiplicando as chances de cada etapa porque os dois eventos precisam ocorrer juntos.\nPasso 1: contar os múltiplos de 4 de 1 a 20. São 4, 8, 12, 16 e 20, ou seja, 5 lacres.\nPasso 2: calcular a chance na 1ª retirada. 5 ÷ 20 = 1/4.\nPasso 3: calcular a chance na 2ª retirada, sem devolver o 1º lacre. Sobram 4 múltiplos em 19 lacres: 4 ÷ 19.\nPasso 4: multiplicar as duas etapas. (1/4) × (4/19) = 4 ÷ 76 = 1/19.\nConclusão: O valor correto é 1/19, e não 1/16. O resultado 1/16 surge quando se calcula (1/4) × (1/4), esquecendo que não houve reposição.\nRegra rápida: Sem reposição, cada retirada reduz em 1 o total e também o grupo de onde o item saiu.",
+  "pegadinha": "Calcular (5/20) × (5/20) = 1/16 como se o primeiro lacre fosse devolvido à urna.",
+  "conhecimento": "Em retiradas sucessivas sem reposição de elementos do mesmo tipo, diminuem-se 1 caso favorável e 1 caso possível a cada nova retirada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-05",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de mais de um evento",
+  "subassunto": "Imposição de ordem em três sorteios sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a probabilidade de uma sequência fixa sem reposição e multiplicar pelas 3 posições possíveis do agente não perito.",
+  "enunciado": "Em um posto rodoviário com 10 agentes, dos quais 4 são peritos, sorteiam-se ao acaso e sem reposição 3 agentes para uma diligência. Nessa situação, a probabilidade de exatamente 2 dos escolhidos serem peritos é inferior a 15%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine sortear três nomes para três cadeiras em fila. O único agente que não é perito pode cair na 1ª, na 2ª ou na 3ª cadeira, gerando três ordens diferentes que precisam ser somadas.\nFórmula: P = N × (P1 × P2 × P3), multiplicando as frações de cada retirada (sem reposição) e multiplicando por N, o número de ordens possíveis.\nPasso 1: calcular uma ordem fixa, como perito, perito e não perito. (4 ÷ 10) × (3 ÷ 9) × (6 ÷ 8) = 72 ÷ 720 = 0,10 = 10%.\nPasso 2: contar quantas ordens existem para 2 peritos e 1 não perito. São 3 ordens: PPN, PNP e NPP.\nPasso 3: multiplicar a chance de uma ordem pelas 3 ordens. 3 × 10% = 30%.\nConclusão: A probabilidade real é de 30%, muito acima de 15%. O erro de achar menos de 15% vem de calcular só uma ordem (10%) e esquecer de multiplicar por 3.\nRegra rápida: Em sorteio com resultados mistos, calcule uma ordem e multiplique por quantas ordens existem.",
+  "pegadinha": "Calcular apenas a sequência (perito, perito, não perito) = 10% e concluir que é inferior a 15%, esquecendo as outras duas ordens equiprováveis.",
+  "conhecimento": "Ao impor ordem em múltiplos eventos com elementos de tipos distintos, deve-se somar todas as ordenações equiprováveis possíveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-06",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “OU”",
+  "subassunto": "União de eventos com desconto da interseção (múltiplos e primos)",
+  "dificuldade": 5,
+  "raciocinio": "Somar múltiplos de 3 e números primos de 1 a 20 e descontar o 3, que aparece nos dois grupos, sem contar o 1 como primo.",
+  "enunciado": "Ao se sortear ao acaso um número inteiro de 1 a 20, inclusive, a probabilidade de que o número sorteado seja múltiplo de 3 ou número primo é igual a 65%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas listas de convidados. Quem aparece nas duas listas ao mesmo tempo acaba contado duas vezes quando somamos os totais, por isso precisamos descontar essa repetição uma vez.\nFórmula: P(A ou B) = P(A) + P(B) − P(A e B), em que A e B são os dois eventos e (A e B) é o que pertence aos dois juntos.\nPasso 1: contar os múltiplos de 3 de 1 a 20. São 3, 6, 9, 12, 15 e 18: 6 números.\nPasso 2: contar os primos de 1 a 20 (lembrando que 1 não é primo e 2 é primo). São 2, 3, 5, 7, 11, 13, 17 e 19: 8 números.\nPasso 3: achar a interseção (múltiplo de 3 e primo ao mesmo tempo). Só o número 3: 1 número.\nPasso 4: aplicar a fórmula. (6 ÷ 20) + (8 ÷ 20) − (1 ÷ 20) = 13 ÷ 20 = 0,65 = 65%.\nConclusão: A probabilidade exata é 65%, exatamente como afirmado.\nRegra rápida: Na regra do “ou”, some as chances e sempre desconte quem pertence aos dois grupos.",
+  "pegadinha": "Esquecer de descontar o número 3 (obtendo 70%), contar o 1 como primo ou deixar o 2 de fora dos primos.",
+  "conhecimento": "A probabilidade da união é P(A ou B) = P(A) + P(B) − P(A e B), e 2 é o único número primo par enquanto 1 não é primo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-07",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “OU”",
+  "subassunto": "Cálculo da interseção a partir do complementar da união",
+  "dificuldade": 5,
+  "raciocinio": "Achar a união fazendo 100% − 38% = 62% e então subtrair 62% da soma 42% + 35% para encontrar a interseção.",
+  "enunciado": "Em um lote de veículos fiscalizados, 42% tinham falha nos pneus, 35% tinham falha na iluminação e 38% não apresentavam nenhuma dessas duas falhas. Sorteando-se ao acaso um veículo desse lote, a probabilidade de ele ter ambas as falhas é superior a 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas toalhas sobre uma mesa deixando 38% dela descoberta. As toalhas cobrem 62% da mesa; tudo o que a soma das duas ultrapassar de 62% é a faixa onde uma sobrepõe a outra.\nFórmula: P(A ou B) = P(A) + P(B) − P(A e B), usada aqui para descobrir a interseção P(A e B) a partir da união.\nPasso 1: achar o percentual de veículos com pelo menos uma falha (união). 100% − 38% = 62%.\nPasso 2: somar os percentuais individuais das duas falhas. 42% + 35% = 77%.\nPasso 3: descontar a união para achar quem tem as duas falhas juntas. 77% − 62% = 15%.\nConclusão: Apenas 15% têm ambas as falhas, e não mais de 20%. Quem faz 100% − 77% acha 23%, e quem usa 38% direto sem tirar de 100% acha 39%, caindo no erro.\nRegra rápida: Primeiro ache a união (100% menos “nenhum”); depois, o excesso da soma é a interseção.",
+  "pegadinha": "Subtrair 77% de 100% (achando 23%) ou colocar 38% no lugar da união na fórmula (achando 39%).",
+  "conhecimento": "Conhecendo o percentual fora dos dois eventos, a união vale 100% menos esse valor, e a interseção é o excesso de P(A) + P(B) sobre a união.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-08",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Lançamento de dados",
+  "subassunto": "Espaço amostral de três dados (6³ = 216) com imposição de ordem",
+  "dificuldade": 5,
+  "raciocinio": "Usar espaço amostral 6³ = 216 e contar todas as ordens dos dois trios que somam 16: {6,6,4} e {6,5,5}.",
+  "enunciado": "No lançamento simultâneo de três dados comuns e honestos, com faces numeradas de 1 a 6, a probabilidade de que a soma dos três resultados obtidos seja exatamente igual a 16 é de 1/36.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um cadeado com três rodinhas numeradas de 1 a 6. Mesmo girando todas juntas, cada rodinha tem posição própria, então 6-6-4 e 4-6-6 são senhas diferentes.\nFórmula: P = F ÷ 6³, em que 6³ = 216 é o total de resultados ordenados de três dados e F é a quantidade de trios ordenados que somam 16.\nPasso 1: calcular o espaço amostral de 3 dados. 6³ = 6 × 6 × 6 = 216 resultados.\nPasso 2: listar os trios com soma 16 usando {6, 6, 4}. São 3 ordens: (6,6,4), (6,4,6) e (4,6,6).\nPasso 3: listar os trios com soma 16 usando {6, 5, 5}. São 3 ordens: (6,5,5), (5,6,5) e (5,5,6).\nPasso 4: somar os casos favoráveis e dividir pelo total. F = 3 + 3 = 6. P = 6 ÷ 216 = 1/36.\nConclusão: A chance exata é 1/36, confirmando a afirmação. Esquecer a ordem levaria a 2 ÷ 216 = 1/108.\nRegra rápida: Em lançamento de vários dados, use 6 elevado ao número de dados no total e trate sempre um dado de cada vez.",
+  "pegadinha": "Ignorar a ordem no lançamento simultâneo (contando só 2 casos em 216) ou multiplicar cada trio por 6 ordens mesmo havendo faces repetidas.",
+  "conhecimento": "Para n dados honestos, o espaço amostral ordenado tem 6ⁿ resultados e os casos favoráveis devem considerar todas as ordenações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-09",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “Pelo Menos Uma Vez”",
+  "subassunto": "Complementar em dois lançamentos de dado com desigualdade estrita",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a chance de não sair face maior que 4 em nenhum dos dois lançamentos (2/3 × 2/3) e descontar de 1.",
+  "enunciado": "Em dois lançamentos consecutivos de um dado comum e honesto, a probabilidade de ocorrer uma face com número maior que 4 em pelo menos um dos lançamentos é igual a 2/3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas tentativas de abrir um cofre com senha sorteada. Para achar a chance de acertar pelo menos uma vez, fica mais direto calcular a chance de errar nas duas e descontar de 1.\nFórmula: P(pelo menos uma) = 1 − P(nenhuma). Serve para evitar contar duas vezes o caso em que o resultado desejado sai nos dois lançamentos.\nPasso 1: achar as faces que NÃO são maiores que 4. São 1, 2, 3 e 4 (o 4 entra na negação): 4 ÷ 6 = 2/3.\nPasso 2: calcular a chance de não sair face maior que 4 em nenhum dos dois lançamentos. (2/3) × (2/3) = 4/9.\nPasso 3: descontar de 1 para obter pelo menos uma face maior que 4. 1 − 4/9 = 5/9.\nConclusão: A probabilidade correta é 5/9 (cerca de 55,6%), menor que 2/3 (66,7%). O erro de achar 2/3 vem de somar 1/3 + 1/3 sem descontar a chance de sair maior que 4 nas duas vezes.\nRegra rápida: Em “pelo menos um”, nunca some as chances diretas; faça 1 menos a chance de “nenhum”.",
+  "pegadinha": "Somar diretamente 2/6 + 2/6 = 2/3 sem descontar a interseção de sair face maior que 4 nos dois lançamentos.",
+  "conhecimento": "A probabilidade de ocorrer um evento ao menos uma vez em repetições independentes é dada por 1 − P(não ocorrer em nenhuma vez).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-10",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “Pelo Menos Uma Vez”",
+  "subassunto": "Complementar combinado com retiradas sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Usar 1 − P(todos os 3 válidos), atualizando numerador e denominador em cada uma das três retiradas sem reposição.",
+  "enunciado": "De um lote com 8 coletes balísticos, dos quais 2 estão fora da validade, retiram-se ao acaso e sem reposição 3 unidades. Nessa situação, a probabilidade de que pelo menos um colete retirado esteja fora da validade é igual a 9/14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine escolher 3 frutas de um cesto com 8 frutas, sendo 2 estragadas. Em vez de somar os casos de pegar 1 ou 2 estragadas, calculamos a chance de as 3 saírem boas e tiramos de 1.\nFórmula: P(pelo menos um) = 1 − P(nenhum), usando multiplicação sem reposição para achar P(nenhum vencido), isto é, todos os 3 válidos.\nPasso 1: contar os coletes válidos no lote. 8 − 2 = 6 coletes válidos.\nPasso 2: calcular a chance de retirar 3 coletes válidos seguidos, sem reposição. (6 ÷ 8) × (5 ÷ 7) × (4 ÷ 6) = 120 ÷ 336 = 5/14.\nPasso 3: descontar de 1 para obter a chance de pelo menos um vencido. 1 − 5/14 = 9/14.\nConclusão: A probabilidade exata é 9/14 (cerca de 64,3%), confirmando a afirmação.\nRegra rápida: Junte “pelo menos um” com “sem reposição” calculando 1 menos a chance de todos serem do grupo oposto.",
+  "pegadinha": "Tentar calcular o caso de 1 vencido esquecendo o caso de 2 vencidos, ou manter o denominador fixo em 8 como se houvesse reposição.",
+  "conhecimento": "Em sorteios sem reposição, P(pelo menos um do grupo A) = 1 − P(todos fora de A), reduzindo os totais a cada retirada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-01",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Amplitude total",
+  "subassunto": "Dados agrupados em intervalos de classe",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair o limite inferior da primeira classe do limite superior da última classe, ignorando frequências e pontos médios.",
+  "enunciado": "Em um levantamento de velocidades agrupadas em quatro classes — 40 ⊢ 60, 60 ⊢ 80, 80 ⊢ 100 e 100 ⊢ 120 km/h —, com frequências respectivas de 5, 12, 9 e 4 veículos, a amplitude total da distribuição é igual a 60 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em medir a altura total de uma estante de quatro prateleiras: você mede da borda mais baixa da primeira até a borda mais alta da última, e não do meio de cada prateleira.\nFórmula: A = Lsup − Linf, onde A é a amplitude total (km/h), Lsup é o limite superior da última classe e Linf é o limite inferior da primeira. Serve para medir toda a faixa coberta pelos dados agrupados.\nPasso 1: identificar o limite inferior da primeira classe (40 ⊢ 60). Linf = 40 km/h.\nPasso 2: identificar o limite superior da última classe (100 ⊢ 120). Lsup = 120 km/h.\nPasso 3: subtrair os dois extremos, sem usar as frequências. A = 120 − 40 = 80 km/h.\nConclusão: a amplitude total é 80 km/h, e não 60 km/h. O valor 60 km/h vem do erro de subtrair os pontos médios das classes extremas (110 − 50 = 60) ou os limites inferiores (100 − 40 = 60).\nRegra rápida: em tabela com classes, amplitude total é sempre limite superior da última classe menos limite inferior da primeira.",
+  "pegadinha": "Subtrair os pontos médios das classes extremas (110 − 50) ou os limites inferiores (100 − 40) para chegar a 60 km/h.",
+  "conhecimento": "Em dados agrupados em classes, a amplitude total equivale à diferença entre o limite superior da última classe e o limite inferior da primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-02",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Amplitude total e desvio absoluto",
+  "subassunto": "Efeito da alteração de valores intermediários",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a amplitude depende só dos extremos, enquanto a média e os desvios absolutos mudam com os termos do meio.",
+  "enunciado": "No conjunto de tempos de atendimento 4, 6, 6, 8 e 16 minutos, a substituição dos três termos intermediários por 5, 10 e 15 altera o maior desvio absoluto em relação à média, mas mantém inalterada a amplitude total do conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um elástico preso entre dois pregos fixos. Mesmo movendo nós marcados no meio dele, a distância entre as pontas não muda, mas o ponto de equilíbrio se desloca.\nFórmula: A = Xmáx − Xmín e Di = |xi − média|, onde Xmáx e Xmín são os extremos e Di é a distância sem sinal de cada valor xi até a média (em minutos). Servem para comparar alcance total e afastamento da média.\nPasso 1: calcular a média e o maior desvio iniciais. Média = (4 + 6 + 6 + 8 + 16) ÷ 5 = 40 ÷ 5 = 8 min. Maior desvio = |16 − 8| = 8 min.\nPasso 2: calcular a média e o maior desvio novos. Média = (4 + 5 + 10 + 15 + 16) ÷ 5 = 50 ÷ 5 = 10 min. Maior desvio = |4 − 10| = |16 − 10| = 6 min.\nPasso 3: conferir a amplitude nos dois casos. A = 16 − 4 = 12 min antes e depois.\nConclusão: o maior desvio absoluto cai de 8 para 6 min, enquanto a amplitude fica em 12 min, confirmando a afirmação.\nRegra rápida: a amplitude ignora os termos intermediários, mas a média e os desvios absolutos mudam quando esses termos são alterados.",
+  "pegadinha": "Supor que manter os valores mínimo e máximo fixos preserva também o maior desvio em relação à média.",
+  "conhecimento": "A amplitude total usa apenas o maior e o menor valor do rol, enquanto o desvio absoluto depende da média de todos os elementos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-03",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio absoluto",
+  "subassunto": "Maior desvio absoluto com valor muito abaixo da média",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a média e aplicar o módulo em todos os desvios, inclusive nos negativos, antes de escolher o maior.",
+  "enunciado": "Durante cinco plantões, um posto registrou 2, 11, 13, 14 e 15 ocorrências. Nesse conjunto, o maior desvio absoluto em relação à média aritmética é igual a 4 ocorrências.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense na distância até um marco na estrada: quem está 9 km antes do marco fica mais longe dele do que quem está 4 km depois, pois distância nunca é negativa.\nFórmula: Di = |xi − média|, onde xi é cada registro (ocorrências) e as barras | | tiram o sinal negativo. Serve para medir o afastamento real de cada dado em relação à média.\nPasso 1: calcular a média dos cinco plantões. (2 + 11 + 13 + 14 + 15) ÷ 5 = 55 ÷ 5 = 11 ocorrências.\nPasso 2: calcular os desvios absolutos de cada valor. |2 − 11| = 9; |11 − 11| = 0; |13 − 11| = 2; |14 − 11| = 3; |15 − 11| = 4.\nPasso 3: escolher o maior valor obtido entre 9, 0, 2, 3 e 4, que é 9.\nConclusão: o maior desvio absoluto é 9 ocorrências, e não 4. O erro de marcar 4 surge ao esquecer o módulo e olhar apenas para o maior desvio positivo (15 − 11 = 4), desprezando o desvio −9.\nRegra rápida: no desvio absoluto, sempre transforme resultados negativos em positivos antes de comparar os afastamentos.",
+  "pegadinha": "Descartar o desvio negativo (−9) e responder com o maior desvio positivo (15 − 11 = 4).",
+  "conhecimento": "O desvio absoluto é o módulo da diferença entre o elemento e a média, sendo sempre maior ou igual a zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-04",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio absoluto médio",
+  "subassunto": "Dados agrupados sem classes (com frequências)",
+  "dificuldade": 5,
+  "raciocinio": "Usar as frequências como pesos tanto no cálculo da média quanto na média dos módulos dos desvios.",
+  "enunciado": "Em dez veículos fiscalizados, apuraram-se 0 infração em 4 deles, 2 infrações em 2, 3 infrações em 2 e 5 infrações nos outros 2. O desvio absoluto médio do número de infrações por veículo nessa distribuição é igual a 1,6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa turma onde vários alunos tiram a mesma nota: para saber o afastamento médio em relação à média da sala, cada nota precisa entrar na conta tantas vezes quanto ela se repetiu.\nFórmula: DM = soma de (fi × |xi − média|) ÷ n, onde xi é o número de infrações, fi é a frequência (peso) e n é o total de veículos. Serve para achar o afastamento médio em dados agrupados.\nPasso 1: achar a média ponderada. (0 × 4 + 2 × 2 + 3 × 2 + 5 × 2) ÷ 10 = (0 + 4 + 6 + 10) ÷ 10 = 20 ÷ 10 = 2 infrações.\nPasso 2: multiplicar o módulo de cada desvio pela frequência. |0 − 2| × 4 = 8; |2 − 2| × 2 = 0; |3 − 2| × 2 = 2; |5 − 2| × 2 = 6.\nPasso 3: somar os produtos e dividir pelo total de veículos. (8 + 0 + 2 + 6) ÷ 10 = 16 ÷ 10 = 1,6.\nConclusão: o desvio absoluto médio é exatamente 1,6 infração por veículo, confirmando a afirmação.\nRegra rápida: em tabela de frequências, use as frequências como pesos tanto para achar a média quanto para achar o desvio médio.",
+  "pegadinha": "Tratar os valores 0, 2, 3 e 5 como se ocorressem uma única vez cada, achando 1,5 em vez de 1,6.",
+  "conhecimento": "Para dados agrupados com frequências, o desvio absoluto médio é a média ponderada dos módulos dos desvios em relação à média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-05",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio absoluto médio",
+  "subassunto": "Dados agrupados em intervalos de classe",
+  "dificuldade": 5,
+  "raciocinio": "Substituir cada classe pelo seu ponto médio e ponderar tanto a média quanto os desvios absolutos pelas frequências.",
+  "enunciado": "Os tempos de dez atendimentos, em minutos, foram distribuídos nas classes 0 ⊢ 10 (4 casos), 10 ⊢ 20 (4 casos), 20 ⊢ 30 (1 caso) e 30 ⊢ 40 (1 caso). Adotando-se os pontos médios das classes, o desvio absoluto médio dessa distribuição é igual a 10 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine caixas de frutas separadas por faixa de peso: sem pesar cada fruta, usamos o peso central da faixa, mas multiplicando pela quantidade de frutas de cada caixa.\nFórmula: DM = soma de (fi × |pm − média|) ÷ n, onde pm é o ponto médio da classe (minutos), fi é a frequência e n é o total de casos. Serve para estimar o desvio médio em intervalos.\nPasso 1: achar os pontos médios das classes: 5, 15, 25 e 35 min.\nPasso 2: calcular a média ponderada. (5 × 4 + 15 × 4 + 25 × 1 + 35 × 1) ÷ 10 = 140 ÷ 10 = 14 min.\nPasso 3: ponderar os módulos dos desvios e dividir por 10. (9 × 4 + 1 × 4 + 11 × 1 + 21 × 1) ÷ 10 = 72 ÷ 10 = 7,2 min.\nConclusão: o desvio absoluto médio é 7,2 min, e não 10 min. O valor 10 surge ao ignorar as frequências e tirar o desvio médio simples dos pontos médios 5, 15, 25 e 35.\nRegra rápida: em dados agrupados por classe, represente cada faixa pelo ponto médio, mas nunca dispense o peso da frequência.",
+  "pegadinha": "Desprezar as frequências das classes e calcular o desvio médio simples dos quatro pontos médios (5, 15, 25 e 35), obtendo 10.",
+  "conhecimento": "Em dados agrupados em classes, o desvio médio utiliza os pontos médios das classes ponderados pelas respectivas frequências.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-06",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância amostral",
+  "subassunto": "Divisão por n − 1 em oposição à variância populacional",
+  "dificuldade": 5,
+  "raciocinio": "Identificar que se trata de amostra e dividir a soma dos quadrados dos desvios por n − 1, não por n.",
+  "enunciado": "Em uma amostra aleatória de quatro plantões, registraram-se 7, 9, 9 e 15 retenções de veículos. A variância amostral do número de retenções por plantão é igual a 9.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: provar apenas algumas colheres de uma panela para julgar o tempero inteiro costuma esconder parte da variação real; por isso, na amostra, dividimos por um número menor (n − 1) para corrigir a estimativa.\nFórmula: s² = soma de (xi − média)² ÷ (n − 1), onde xi é cada dado, n é o tamanho da amostra e s² é a variância amostral. Serve para estimar a dispersão da população a partir de uma amostra.\nPasso 1: calcular a média. (7 + 9 + 9 + 15) ÷ 4 = 40 ÷ 4 = 10 retenções.\nPasso 2: elevar cada desvio ao quadrado e somar. (−3)² + (−1)² + (−1)² + 5² = 9 + 1 + 1 + 25 = 36.\nPasso 3: dividir por n − 1 = 3. s² = 36 ÷ 3 = 12.\nConclusão: a variância amostral é 12, e não 9. O número 9 é a variância populacional, obtida pelo descuido de dividir 36 por n = 4 em vez de n − 1 = 3.\nRegra rápida: falou em amostra, o denominador da variância é sempre n − 1, nunca n.",
+  "pegadinha": "Dividir a soma dos quadrados dos desvios (36) por n = 4 em vez de n − 1 = 3, confundindo variância amostral com populacional.",
+  "conhecimento": "Na variância amostral, a soma dos quadrados dos desvios em relação à média é dividida por n − 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-07",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio padrão amostral",
+  "subassunto": "Cálculo em duas etapas com divisor n − 1 e raiz quadrada",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a variância amostral dividindo por n − 1 e, depois, extrair a raiz quadrada preservando a unidade original.",
+  "enunciado": "Em uma amostra aleatória de cinco dias de fiscalização, as massas apreendidas de mercadoria irregular foram 13 kg, 19 kg, 20 kg, 21 kg e 27 kg. O desvio padrão amostral dessas apreensões é igual a 5 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine conferir o peso de cinco sacos de café tirados de um lote grande para medir a variação em torno da média; elevamos os desvios ao quadrado, corrigimos pela amostra e tiramos a raiz para voltar a quilos.\nFórmula: s = √[soma de (xi − média)² ÷ (n − 1)], onde xi é cada massa (kg) e n é o total da amostra. Serve para obter a dispersão amostral na mesma unidade dos dados.\nPasso 1: calcular a média. (13 + 19 + 20 + 21 + 27) ÷ 5 = 100 ÷ 5 = 20 kg.\nPasso 2: somar os quadrados dos desvios. (−7)² + (−1)² + 0² + 1² + 7² = 49 + 1 + 0 + 1 + 49 = 100 kg².\nPasso 3: dividir por n − 1 = 4 para achar a variância amostral. s² = 100 ÷ 4 = 25 kg².\nPasso 4: extrair a raiz quadrada. s = √25 = 5 kg.\nConclusão: o desvio padrão amostral é exatamente 5 kg, confirmando a afirmação (quem divide por 5 acha √20 e erra).\nRegra rápida: desvio padrão amostral é a raiz quadrada da variância dividida por n − 1, mantendo a unidade original.",
+  "pegadinha": "Usar o denominador populacional (n = 5) e encontrar √20 kg, rejeitando indevidamente o valor exato 5 kg.",
+  "conhecimento": "O desvio padrão amostral resulta da raiz quadrada da variância amostral e tem a mesma unidade de medida das observações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-08",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância e desvio padrão",
+  "subassunto": "Unidade de medida ao quadrado e desvio padrão menor que 1",
+  "dificuldade": 5,
+  "raciocinio": "Elevar ao quadrado tanto o número quanto a unidade de medida ao passar do desvio padrão para a variância.",
+  "enunciado": "Em uma série de tempos de frenagem medidos em segundos, se o desvio padrão populacional for igual a 0,4 s, a variância populacional será numericamente inferior ao desvio padrão, correspondendo a 0,16 s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num ladrilho quadrado pequeno, com lado de 0,4 metro: ao calcular a área, multiplicamos 0,4 por 0,4 e achamos 0,16 metro quadrado. O número diminui, e a unidade ganha expoente 2.\nFórmula: σ² = (σ)², onde σ é o desvio padrão (em s) e σ² é a variância (em s²). Serve para obter a variância a partir do desvio padrão, lembrando que a unidade também vai ao quadrado.\nPasso 1: elevar o valor numérico ao quadrado. 0,4 × 0,4 = 0,16.\nPasso 2: comparar os números. 0,16 é menor que 0,4, então essa parte confere.\nPasso 3: elevar a unidade de medida ao quadrado. s × s = s².\nConclusão: a variância correta é 0,16 s², e não 0,16 s. O erro está no detalhe final da unidade: quem repete a unidade original confunde variância com desvio padrão.\nRegra rápida: a variância sempre tem unidade ao quadrado (s², m², kg²); só o desvio padrão mantém a unidade original.",
+  "pegadinha": "Acertar a conta contra a intuição (0,4² = 0,16 < 0,4) e deixar passar a unidade linear (s) no lugar da unidade quadrática (s²).",
+  "conhecimento": "A variância equivale ao quadrado do desvio padrão e sua unidade de medida é o quadrado da unidade original dos dados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-09",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Parâmetro populacional e estimador amostral",
+  "subassunto": "Relação de grandeza entre variância amostral e populacional",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os denominadores n − 1 e n sobre uma soma de quadrados estritamente positiva quando há variação nos dados.",
+  "enunciado": "Em um conjunto finito de observações com pelo menos dois valores distintos, a variância amostral, utilizada como estimador da dispersão, é sempre estritamente maior que a variância populacional calculada sobre os mesmos dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em repartir a mesma quantia de dinheiro entre menos pessoas: quanto menor o número de pessoas na divisão, maior é a parte que cada uma recebe.\nRegra: a variância populacional (parâmetro) divide a soma dos quadrados dos desvios por n, enquanto a variância amostral (estimador) divide exatamente a mesma soma por n − 1. Havendo pelo menos dois valores distintos no conjunto, essa soma é sempre positiva (maior que zero), o que garante que dividir por n − 1 produza um resultado estritamente maior do que dividir por n.\nConclusão: para qualquer conjunto finito com valores não todos iguais, a variância amostral supera sempre a populacional (só empatam em zero se todos os dados forem idênticos), confirmando a afirmação.\nRegra rápida: com dados variados, o divisor menor (n − 1) faz a variância amostral ser sempre maior que a populacional.",
+  "pegadinha": "Desconfiar da palavra “sempre” ou esquecer que a ressalva de pelo menos dois valores distintos exclui o caso de variância nula.",
+  "conhecimento": "Para um mesmo conjunto não constante, o estimador amostral (divisor n − 1) excede sempre o parâmetro populacional (divisor n).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-10",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Propriedades da variância e do desvio padrão",
+  "subassunto": "Subtração e divisão de todos os dados por constantes",
+  "dificuldade": 5,
+  "raciocinio": "Ignorar a subtração de constante, dividir a variância pelo quadrado do divisor e extrair a raiz para o desvio padrão.",
+  "enunciado": "Um conjunto de medições tem variância populacional igual a 144. Se cada valor do conjunto for diminuído em 10 unidades e, em seguida, dividido por 3, a nova variância será igual a 16 e o novo desvio padrão será igual a 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine pessoas em fila sobre um degrau: se todas descem juntas o mesmo degrau, a distância entre elas não muda; mas se você reduz a foto dessa fila a um terço, a distância encolhe 3 vezes e a área quadrada encolhe 9 vezes.\nFórmula: Var(X − k) = Var(X), Var(X ÷ k) = Var(X) ÷ k² e σ = √(σ²), onde k é a constante aplicada a todos os dados. Servem para atualizar a dispersão sem refazer os desvios um a um.\nPasso 1: aplicar a subtração de 10 em todos os valores. A variância permanece 144.\nPasso 2: aplicar a divisão por 3 elevando o divisor ao quadrado. 144 ÷ 3² = 144 ÷ 9 = 16.\nPasso 3: extrair a raiz quadrada para obter o novo desvio padrão. σ = √16 = 4.\nConclusão: a nova variância é 16 e o novo desvio padrão é 4, exatamente como afirmado (quem divide 144 por 3 sem elevar ao quadrado acha 48 e erra).\nRegra rápida: somar ou subtrair constante não altera variância nem desvio padrão; dividir por k divide a variância por k² e o desvio padrão por k.",
+  "pegadinha": "Subtrair 10 da variância ou dividi-la por 3 em vez de 3² = 9, obtendo 48 em vez de 16.",
+  "conhecimento": "Subtrair uma constante não altera a variância, mas dividir todos os dados por k divide a variância por k² e o desvio padrão por k.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-11",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Coeficiente de variação",
+  "subassunto": "Efeito da soma de constante sobre o desvio padrão e o CV",
+  "dificuldade": 5,
+  "raciocinio": "Somar constante preserva o desvio padrão, mas aumenta a média e altera o coeficiente de variação (σ ÷ média).",
+  "enunciado": "Um conjunto de registros positivos apresenta média 20 e variância populacional 16. Caso se somem 20 unidades a cada elemento do conjunto, o desvio padrão e o coeficiente de variação permanecerão inalterados, equivalendo, respectivamente, a 4 e a 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma oscilação de R$ 4 num lanche de R$ 20 pesa muito no bolso, mas os mesmos R$ 4 numa compra de R$ 40 pesam bem menos em proporção. O espalhamento absoluto ficou igual, mas a variação relativa caiu.\nFórmula: σ = √(σ²) e CV = (σ ÷ média) × 100%, onde σ é o desvio padrão e CV é o coeficiente de variação (sem unidade, em %). Serve para comparar o desvio em relação ao tamanho da média.\nPasso 1: achar o desvio padrão inicial. σ = √16 = 4 (e CV inicial = 4 ÷ 20 = 0,20 = 20%).\nPasso 2: somar 20 a todos os elementos. O desvio padrão continua 4, mas a média sobe: 20 + 20 = 40.\nPasso 3: recalcular o coeficiente de variação. CV = (4 ÷ 40) × 100% = 0,10 × 100% = 10%.\nConclusão: o desvio padrão segue em 4, mas o CV cai para 10%, e não 20%. O erro vem de esquecer que somar uma constante aumenta a média e altera a razão σ ÷ média.\nRegra rápida: somar constante positiva não muda o desvio padrão, mas aumenta a média e reduz o coeficiente de variação.",
+  "pegadinha": "Estender ao coeficiente de variação a invariância por translação que vale para a variância e para o desvio padrão.",
+  "conhecimento": "O coeficiente de variação é a razão adimensional entre desvio padrão e média; ao somar constante positiva, a média cresce e o CV diminui.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-12",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância e regularidade",
+  "subassunto": "Comparação entre amplitude total e variância em conjuntos de mesma média",
+  "dificuldade": 5,
+  "raciocinio": "Calcular média, amplitude total e variância populacional de ambos os conjuntos sem presumir que maior amplitude implica maior variância.",
+  "enunciado": "Em cinco dias, o posto A registrou 5, 10, 10, 10 e 15 abordagens, e o posto B registrou 6, 6, 10, 14 e 14. Embora apresente maior amplitude total, o posto A possui menor variância populacional, sendo mais regular que o posto B sob esse critério.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dois jogadores de dardos com a mesma média no alvo: um acerta quase sempre no centro e desvia um pouco em dois lances; o outro espalha quase todos os lances longe do centro, mesmo sem ir tão ao extremo.\nFórmula: A = Xmáx − Xmín e σ² = soma de (xi − média)² ÷ n, onde A é a amplitude e σ² é a variância populacional. Servem para comparar alcance extremo e regularidade de todos os dados juntos.\nPasso 1: achar médias e amplitudes. Média A = 50 ÷ 5 = 10 e A = 15 − 5 = 10. Média B = 50 ÷ 5 = 10 e A = 14 − 6 = 8.\nPasso 2: calcular a variância de A. [(−5)² + 0² + 0² + 0² + 5²] ÷ 5 = (25 + 25) ÷ 5 = 50 ÷ 5 = 10.\nPasso 3: calcular a variância de B. [(−4)² + (−4)² + 0² + 4² + 4²] ÷ 5 = (16 + 16 + 16 + 16) ÷ 5 = 64 ÷ 5 = 12,8.\nConclusão: A tem amplitude maior (10 > 8), mas variância menor (10 < 12,8), sendo mais regular por esse critério, confirmando a afirmação.\nRegra rápida: maior amplitude não garante maior variância, pois a amplitude só olha os extremos e a variância considera todos os dados.",
+  "pegadinha": "Achar que maior amplitude total obriga o conjunto a ter maior variância, deixando de calcular os desvios de todos os elementos.",
+  "conhecimento": "Entre conjuntos de mesma média, o de menor variância é o mais regular, mesmo que apresente maior amplitude total.",
+  "origem": "inedita"
  }
 ];
