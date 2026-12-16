@@ -7543,5 +7543,2765 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "pegadinha": "Achar que a bicicleta elétrica só precisa do que a bicicleta comum tem.",
   "conhecimento": "Equipamentos da bicicleta elétrica (Resolução Contran 996/2023).",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-01-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Monobloco",
+  "dificuldade": 5,
+  "raciocinio": "3 SIM + 3 NA = 6 → faixa de 2 a 6 → média monta.",
+  "enunciado": "No relatório de avarias de um automóvel com estrutura em monobloco, o agente marcou três itens como danificados (SIM) e três como não avaliados (NA). Com esse resultado, o dano é classificado como de média monta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Res. 810 do Contran, no monobloco somam-se os itens SIM e NA. Até 1 item é pequena monta, de 2 a 6 é média e acima de 6 é grande. Aqui o total é 6, ainda dentro da média monta.",
+  "pegadinha": "Achar que 6 itens já é grande monta. A grande monta começa no sétimo item.",
+  "conhecimento": "Conta do monobloco: SIM + NA; média monta de 2 a 6 itens.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-01-2",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Item não avaliado",
+  "dificuldade": 5,
+  "raciocinio": "O item diz que o NA fica de fora; a norma manda incluir. Afirmação falsa.",
+  "enunciado": "No relatório de avarias de veículo acidentado, o item marcado como não avaliado (NA) fica fora da classificação do dano até que uma nova vistoria confirme a avaria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário. Pela segurança do trânsito, o item NA vale como danificado até prova em contrário e entra na conta junto com os itens SIM (Res. 810 do Contran).",
+  "pegadinha": "Pensar que a dúvida favorece o dono. Na Res. 810, a dúvida pesa a favor da segurança.",
+  "conhecimento": "NA conta como dano até prova em contrário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-02-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Ofício e restrição",
+  "dificuldade": 5,
+  "raciocinio": "Quem faz o boletim tem o prazo maior; quem só lança a restrição tem o menor.",
+  "enunciado": "Em sinistro com dano de média monta, o órgão responsável pelo boletim tem até dez dias úteis para enviar o ofício ao órgão de registro, e este tem até sessenta dias para incluir a restrição no cadastro do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os prazos estão trocados. O ofício sai em até 60 dias da data do sinistro (art. 4º da Res. 810), e a restrição entra em até 10 dias úteis do recebimento (art. 5º).",
+  "pegadinha": "Os dois números estão certos, mas invertidos. Confira sempre a quem pertence cada prazo.",
+  "conhecimento": "Ofício: 60 dias do sinistro. Restrição: 10 dias úteis do recebimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-02-2",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Ofício e restrição",
+  "dificuldade": 5,
+  "raciocinio": "O órgão de registro depende do ofício → o prazo dele começa quando o papel chega.",
+  "enunciado": "O prazo de dez dias úteis para o órgão de registro incluir a restrição administrativa do veículo sinistrado começa a correr do recebimento da documentação, e não da data do sinistro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O órgão de registro só pode agir depois de saber do dano. Por isso o art. 5º da Res. 810 do Contran conta os 10 dias úteis a partir do recebimento da documentação.",
+  "pegadinha": "Confundir com o prazo do ofício, que é o contado da data do sinistro.",
+  "conhecimento": "Termo inicial: ofício conta do sinistro; restrição conta do recebimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-03-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Circulação com restrição",
+  "dificuldade": 5,
+  "raciocinio": "Reparado sem desbloqueio → restrição continua → não circula.",
+  "enunciado": "Enquanto durar a restrição administrativa por dano de média monta, o veículo não pode ser vendido, mas pode circular normalmente em via pública se já tiver sido reparado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A restrição proíbe justamente a circulação. Não basta consertar: é preciso fazer o desbloqueio no órgão de registro. Quem roda antes disso responde pelo art. 230, VIII, do CTB (infração grave).",
+  "pegadinha": "O conserto parece resolver tudo. Só o desbloqueio, com os documentos exigidos, libera o veículo.",
+  "conhecimento": "Restrição ativa = circulação proibida (art. 5º, § 2º, da Res. 810).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-04-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Desbloqueio da média monta",
+  "dificuldade": 5,
+  "raciocinio": "Venda e mudança de registro não são baixa → anotação permanece.",
+  "enunciado": "O veículo recuperado de dano de média monta e vendido, anos depois, a comprador de outra unidade da Federação continua com a anotação do sinistro no documento e no cadastro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, § 3º, da Res. 810 do Contran manda manter a anotação (“Sinistrado” ou “DMM”) mesmo depois de mudança de dono, de município ou de unidade da Federação. Ela só sai com a baixa definitiva.",
+  "pegadinha": "Supor que o documento novo, emitido na transferência, sai “limpo”.",
+  "conhecimento": "A anotação do sinistro acompanha o veículo até a baixa definitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-05-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Recurso contra a classificação",
+  "dificuldade": 5,
+  "raciocinio": "Grande → no máximo média. O item fala em pequena → falso.",
+  "enunciado": "O dono de veículo com dano de grande monta, sem item marcado como não avaliado, pode conseguir o reenquadramento direto para pequena monta, desde que apresente laudo de engenheiro com anotação de responsabilidade técnica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O laudo é exigido, mas o art. 9º da Res. 810 só permite descer um degrau: de grande para média ou de média para pequena. Pular categoria não é possível nesse caso.",
+  "pegadinha": "O item acerta a exigência do laudo e erra no salto de duas categorias.",
+  "conhecimento": "O recurso reenquadra só na categoria imediatamente inferior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-05-2",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Recurso contra a classificação",
+  "dificuldade": 5,
+  "raciocinio": "Prazo certo, início certo e ressalva prevista → afirmação verdadeira.",
+  "enunciado": "O prazo de noventa dias para o proprietário contestar a classificação do dano do seu veículo conta da lavratura do boletim de ocorrência de trânsito, ressalvados caso fortuito e força maior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º da Res. 810 do Contran conta os 90 dias da lavratura do BAT. A ressalva de caso fortuito ou força maior, quando comprovados, também está na regra.",
+  "pegadinha": "Trocar o início do prazo pela data do sinistro ou pela notificação do dono.",
+  "conhecimento": "Recurso da monta: 90 dias da lavratura do BAT.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-06-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Transferência",
+  "dificuldade": 5,
+  "raciocinio": "Grande monta + empresa → combinação não permitida.",
+  "enunciado": "O dono de veículo sem seguro, com dano de grande monta, pode vendê-lo a empresa que tenha como atividade principal a compra e venda de veículos sinistrados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14 da Res. 810 do Contran só abre essa venda para dano de média monta. O veículo de grande monta é irrecuperável e só pode ser transferido à seguradora que indenizou o dono.",
+  "pegadinha": "A empresa descrita existe na norma, mas só recebe veículos de média monta.",
+  "conhecimento": "Grande monta: só à seguradora. Média monta: seguradora ou empresa de sinistrados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-06-2",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Transferência",
+  "dificuldade": 5,
+  "raciocinio": "Indenizou → assume os direitos → pode receber o veículo, qualquer que seja a monta.",
+  "enunciado": "A seguradora que paga a indenização integral pode receber por transferência o veículo com dano de grande monta, pois assume os direitos do proprietário sobre ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a chamada sub-rogação: ao pagar a indenização, a seguradora entra no lugar do dono. O art. 14 da Res. 810 admite essa transferência tanto na média quanto na grande monta.",
+  "pegadinha": "Pensar que o veículo irrecuperável não pode ser transferido a ninguém.",
+  "conhecimento": "Sub-rogação: a seguradora assume o lugar do dono indenizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-07-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Veículos transportados",
+  "dificuldade": 5,
+  "raciocinio": "Cinco automóveis + caminhão → relatórios separados.",
+  "enunciado": "Se um caminhão que transporta cinco automóveis se acidenta e todos sofrem danos, cada automóvel deve ter o seu próprio relatório de avarias, separado do relatório do caminhão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 da Res. 810 do Contran exige relatório individual para cada veículo transportado. Faz sentido: cada um tem registro próprio e pode ter uma monta diferente.",
+  "pegadinha": "Achar que um sinistro só gera um relatório só. O boletim é único, mas os relatórios são por veículo.",
+  "conhecimento": "Relatório de avarias é individual, inclusive para veículo transportado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-14-08-1",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Veículos sinistrados",
+  "subassunto": "Danos considerados",
+  "dificuldade": 5,
+  "raciocinio": "Corte do resgate = dano do atendimento → entra na avaliação.",
+  "enunciado": "Na classificação do dano de veículo acidentado, não se consideram as colunas cortadas pela equipe de resgate para retirar a vítima, pois esse dano não decorreu do impacto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, § 5º, da Res. 810 manda considerar também os danos do atendimento, como os do resgate, da remoção e da desobstrução da via. A coluna cortada enfraquece o veículo do mesmo jeito.",
+  "pegadinha": "A justificativa parece lógica, mas a norma olha o estado final do veículo, e não só o impacto.",
+  "conhecimento": "Contam os danos do sinistro, do atendimento e os preexistentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-01-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Autorização especial de trânsito",
+  "dificuldade": 5,
+  "raciocinio": "4,80 m está na faixa do meio → depende do órgão → com dispensa, regular.",
+  "enunciado": "Uma combinação para transporte de veículos com 4,80 m de altura pode circular sem autorização especial de trânsito (AET) se o órgão executivo rodoviário tiver decidido pela dispensa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 1º, § 4º, da Res. 735 do Contran, entre 4,71 m e 4,95 m a dispensa da AET depende de decisão do órgão rodoviário. Com 4,80 m e dispensa decidida, a circulação é regular.",
+  "pegadinha": "Achar que acima de 4,70 m a AET é sempre obrigatória.",
+  "conhecimento": "AET pela altura: até 4,70 m dispensada; de 4,71 m a 4,95 m, a critério do órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-01-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Autorização especial de trânsito",
+  "dificuldade": 5,
+  "raciocinio": "O item junta o limite máximo com a dispensa automática → falso.",
+  "enunciado": "Para a combinação de transporte de veículos, a dispensa da autorização especial de trânsito em razão da altura é automática até o limite máximo de 4,95 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dispensa automática vai só até 4,70 m. De 4,71 m a 4,95 m, ela depende de decisão do órgão rodoviário (Res. 735, art. 1º, § 4º).",
+  "pegadinha": "O número 4,95 m existe na norma, mas é a altura máxima, e não o teto da dispensa automática.",
+  "conhecimento": "4,70 m = fim da dispensa automática; 4,95 m = altura máxima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-02-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Circulação à noite",
+  "dificuldade": 5,
+  "raciocinio": "22 m > 19,80 m + pista simples + duas plataformas cheias → proibido.",
+  "enunciado": "Às 21 h, em rodovia de pista simples, uma combinação de transporte de veículos com 22 m pode circular carregada nas duas plataformas, desde que mantenha toda a sinalização ligada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Acima de 19,80 m, em pista simples, a circulação à noite só vale com o veículo vazio ou com carga apenas na plataforma inferior, ancorada e com a sinalização ligada (Res. 735, art. 4º).",
+  "pegadinha": "A sinalização ligada é mesmo exigida, mas sozinha não basta.",
+  "conhecimento": "Noite em pista simples, acima de 19,80 m: vazia ou só plataforma inferior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-03-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Circulação à noite",
+  "dificuldade": 5,
+  "raciocinio": "19 m < 19,80 m → sem restrição → madrugada liberada.",
+  "enunciado": "A combinação de transporte de veículos com 19 m de comprimento pode circular de madrugada em pista simples, mesmo carregada nas duas plataformas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 1º, da Res. 735 do Contran afasta a restrição de horário para combinações de até 19,80 m. Com 19 m, ela pode rodar a qualquer hora.",
+  "pegadinha": "Aplicar a todas as combinações a regra da noite, que só alcança as maiores que 19,80 m.",
+  "conhecimento": "Até 19,80 m: sem restrição de horário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-04-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Limites de dimensão",
+  "dificuldade": 5,
+  "raciocinio": "Carga = automóveis → limite 2,60 m → 2,90 m passa.",
+  "enunciado": "Uma combinação que transporta automóveis de passeio pode ter 2,90 m de largura, pois o limite aplicável às combinações de transporte de veículos é de 3,00 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra geral do art. 3º da Res. 735 é de 2,60 m. O limite de 3,00 m só vale no transporte de ônibus, chassis de ônibus e de caminhões, e automóvel de passeio não está nessa lista.",
+  "pegadinha": "Transformar a exceção (3,00 m) em regra para toda combinação.",
+  "conhecimento": "Largura: 2,60 m; 3,00 m só para ônibus, chassis de ônibus e de caminhões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-04-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Limites de dimensão",
+  "dificuldade": 5,
+  "raciocinio": "Chassis de ônibus está na exceção → até 3,00 m.",
+  "enunciado": "Admite-se largura de até 3,00 m na combinação de transporte de veículos que leva chassis de ônibus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, II, da Res. 735 do Contran abre essa exceção porque ônibus, chassis de ônibus e de caminhões são mais largos. Nos demais casos, o limite é de 2,60 m.",
+  "pegadinha": "Decorar só os 2,60 m e esquecer a exceção ligada ao tipo de carga.",
+  "conhecimento": "A carga transportada é que abre a exceção dos 3,00 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-05-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Carga permitida",
+  "dificuldade": 5,
+  "raciocinio": "Permissão separada não é permissão conjunta.",
+  "enunciado": "Mesmo a combinação de transporte de veículos autorizada a levar paletes não pode carregar, ao mesmo tempo e no mesmo espaço, automóveis e carga paletizada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 11 da Res. 735 permite paletes em certas combinações, mas o § 1º proíbe dividir o espaço, ao mesmo tempo, entre veículos e outra carga. É uma coisa ou outra em cada viagem.",
+  "pegadinha": "Concluir que, se pode levar cada carga, pode levar as duas juntas.",
+  "conhecimento": "CTV com paletes: veículos ou paletes, nunca os dois ao mesmo tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-06-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Responsabilidade e validade",
+  "dificuldade": 5,
+  "raciocinio": "Quem explora o veículo e escolhe a rota é o dono → ele responde.",
+  "enunciado": "Pelos danos causados à via e a terceiros na operação da combinação, responde o engenheiro que assinou o laudo técnico da autorização especial, e não o proprietário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º da Res. 735 do Contran põe a responsabilidade pelos danos à via, à sinalização e a terceiros no proprietário. O engenheiro responde pelo projeto e pelo laudo, mas não toma o lugar do dono.",
+  "pegadinha": "O laudo técnico parece transferir o risco da operação ao engenheiro.",
+  "conhecimento": "Danos na operação da CTV ou CTVP: responde o proprietário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-06-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "Responsabilidade e validade",
+  "dificuldade": 5,
+  "raciocinio": "8 meses cabem no teto de 12 → possível.",
+  "enunciado": "A autorização especial de trânsito da combinação de transporte de veículos pode ser expedida com validade de oito meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º da Res. 735 do Contran fixa validade máxima de 1 ano. Como é um teto, o órgão pode dar prazo menor, como 8 meses.",
+  "pegadinha": "Ler “até 1 ano” como se fosse “sempre 1 ano”.",
+  "conhecimento": "AET da CTV: validade de até 1 ano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-07-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Tolerância na balança",
+  "dificuldade": 5,
+  "raciocinio": "40 t × 1,05 = 42 t; 41,5 t < 42 t → sem multa.",
+  "enunciado": "Uma combinação com peso bruto total combinado regulamentar de 40 t é pesada em balança aferida com 41,5 t, e um de seus eixos passa 14% do limite. Nessa situação, não cabe multa por excesso de peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Até 50 t, a fiscalização começa só pelo peso total, com tolerância de 5% (Res. 882, art. 50). O teto com tolerância é 42 t, e 41,5 t cabem nele. Por isso o eixo nem chega a ser fiscalizado.",
+  "pegadinha": "O excesso de 14% no eixo chama atenção, mas só seria cobrado se o total passasse da tolerância.",
+  "conhecimento": "Veículo de até 50 t: primeiro o total; o eixo só se o total passar dos 5%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-08-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Cálculo do excesso",
+  "dificuldade": 5,
+  "raciocinio": "20 × 1,05 = 21; 22 − 21 = 1 t.",
+  "enunciado": "Um caminhão com peso bruto total regulamentar de 20 t é pesado em balança aferida com 22 t. A multa pelo excesso no peso total incide sobre 1 t.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A multa recai só sobre o que passa da tolerância de 5% (Res. 882, art. 53). Com 20 t, o teto tolerado é 21 t. O caminhão tem 22 t, então o excesso multado é de 1 t.",
+  "pegadinha": "Calcular a multa sobre as 2 t que passam do limite, sem descontar a tolerância.",
+  "conhecimento": "Multa do peso total: só sobre a parte acima da tolerância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-08-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Veículos de até 50 t",
+  "dificuldade": 5,
+  "raciocinio": "“Ainda que ultrapasse a tolerância” é exatamente o caso em que o eixo entra.",
+  "enunciado": "O veículo com peso bruto total regulamentar de até 50 t não pode ser autuado por excesso de peso nos eixos, ainda que ultrapasse a tolerância do peso total.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se o total passa da tolerância de 5%, o art. 50, § 2º, da Res. 882 manda fiscalizar também os eixos, e as multas se somam. A proteção só existe enquanto o total está dentro da tolerância.",
+  "pegadinha": "A regra dos 50 t é verdadeira, mas cai quando o total estoura a tolerância.",
+  "conhecimento": "Passou dos 5% no total → fiscaliza eixo também, com multas somadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-09-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Peso pelo documento fiscal",
+  "dificuldade": 5,
+  "raciocinio": "Sem balança não há erro de medição → sem tolerância.",
+  "enunciado": "Na fiscalização do peso pela nota fiscal, aplica-se a mesma tolerância de 5% sobre o peso bruto total admitida na pesagem em balança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 49, § 3º, da Res. 882 do Contran permite fiscalizar pelo documento, sem nenhuma tolerância. A folga de 5% existe por causa da imprecisão da balança, o que não ocorre com o peso declarado.",
+  "pegadinha": "Estender a tolerância do equipamento ao papel.",
+  "conhecimento": "Tolerância só na pesagem em equipamento; no documento, zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-09-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Peso pelo documento fiscal",
+  "dificuldade": 5,
+  "raciocinio": "Medição real > peso declarado.",
+  "enunciado": "Quando a nota fiscal indica um peso e a balança aferida registra outro, prevalece, para fins de fiscalização, o resultado da balança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 882 do Contran admite a fiscalização pelo documento, mas dá preferência à pesagem em equipamento aferido, que mede a carga que está de fato no veículo.",
+  "pegadinha": "Pensar que o documento fiscal, por ser oficial, vale mais que a pesagem.",
+  "conhecimento": "Balança aferida prevalece sobre o peso do documento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-10-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Remanejamento e transbordo",
+  "dificuldade": 5,
+  "raciocinio": "Fabricante menor → ele é a base do cálculo.",
+  "enunciado": "Para saber se a combinação com excesso em um conjunto de eixos pode seguir sem transbordo, o percentual de 12,5% é sempre calculado sobre o limite fixado pelo Contran, mesmo que a capacidade indicada pelo fabricante seja menor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 55 da Res. 882 usa o menor valor entre o limite do Contran e a capacidade do fabricante. Se o eixo foi feito para 16 t, não adianta a norma admitir 17 t: a peça continua aguentando 16 t.",
+  "pegadinha": "A palavra “sempre” esconde o erro. Vale o menor dos dois limites.",
+  "conhecimento": "12,5% do menor valor entre Contran e fabricante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-11-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Dispensa do transbordo",
+  "dificuldade": 5,
+  "raciocinio": "A dispensa resolve o risco com os animais, e não o excesso já praticado.",
+  "enunciado": "Ao dispensar o transbordo de caminhão com carga viva e excesso de peso, o agente também deixa de aplicar a multa correspondente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 54, § 1º, da Res. 882 dispensa só o transbordo, depois de avaliados os riscos. A infração continua existindo, e a multa é aplicada normalmente.",
+  "pegadinha": "Confundir a dispensa da medida (transbordo) com o perdão da infração.",
+  "conhecimento": "Dispensa do transbordo não apaga a multa por excesso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-11-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Dispensa do transbordo",
+  "dificuldade": 5,
+  "raciocinio": "Perecível está na lista + avaliação de risco feita → pode dispensar.",
+  "enunciado": "Constatado excesso de peso em veículo com produtos perecíveis, o agente pode dispensar o transbordo depois de avaliar os riscos e as condições de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 54, § 1º, da Res. 882 permite essa dispensa, a critério do agente, para produtos perigosos, perecíveis, cargas vivas e passageiros. São casos em que mexer na carga pode ser pior.",
+  "pegadinha": "Achar que a dispensa vale só para produtos perigosos.",
+  "conhecimento": "Dispensa possível: perigosos, perecíveis, cargas vivas e passageiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-12-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Embarcador",
+  "dificuldade": 5,
+  "raciocinio": "O destinatário só recebe e paga → não embarcou nada.",
+  "enunciado": "No frete a pagar, o destinatário que paga o transporte na entrega é considerado o embarcador da carga para fins de responsabilidade pelo excesso de peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embarcador é o remetente ou expedidor da carga, mesmo com frete a pagar (Res. 882, art. 56). Quem carregou e declarou o peso foi o remetente, e é ele quem pode responder.",
+  "pegadinha": "Ligar a figura do embarcador a quem paga o frete.",
+  "conhecimento": "Embarcador = remetente ou expedidor, seja quem for que pague o frete.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-13-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Limite por eixo",
+  "dificuldade": 5,
+  "raciocinio": "2,60 m > 2,40 m → isolado → 4 pneus → 10 t.",
+  "enunciado": "Dois eixos traseiros vizinhos, com quatro pneus cada e 2,60 m de distância entre os centros das rodas, são tratados como eixos isolados, com limite de 10 t para cada um.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se a distância passa de 2,40 m, cada eixo é considerado isolado (Res. 882, art. 9º, § 1º). O eixo isolado com quatro pneus suporta até 10 t (art. 6º).",
+  "pegadinha": "Aplicar o limite de conjunto em tandem, que só vale para eixos mais próximos.",
+  "conhecimento": "Mais de 2,40 m entre eixos → cada um é isolado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-14-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Tandem triplo",
+  "dificuldade": 5,
+  "raciocinio": "9 − 7 = 2 t > 1,7 t → irregular.",
+  "enunciado": "Um tandem triplo com quatro pneus por eixo registra 9 t, 7 t e 8,4 t, do primeiro ao terceiro eixo. Como a soma cabe no limite de 25,5 t do conjunto, a distribuição do peso é regular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Além do total, o art. 9º, § 2º, da Res. 882 limita a diferença entre eixos próximos a 1,7 t. Entre o primeiro e o segundo a diferença é de 2 t, o que torna a distribuição irregular.",
+  "pegadinha": "Conferir só a soma (24,4 t) e parar por aí.",
+  "conhecimento": "No tandem: total dentro do limite e diferença de até 1,7 t entre eixos próximos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-15-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Balanço traseiro",
+  "dificuldade": 5,
+  "raciocinio": "4 × 0,6 = 2,4 m; 2,6 m > 2,4 m → irregular.",
+  "enunciado": "Um caminhão não articulado com 4 m de distância entre os eixos extremos pode ter balanço traseiro de 2,6 m, pois o limite para veículos de carga é de 3,50 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite é de 60% da distância entre os eixos, sem passar de 3,50 m (Res. 882, art. 4º). Com 4 m, o máximo é 2,40 m, e 2,6 m já passa dele.",
+  "pegadinha": "Usar só os 3,50 m, que são o teto, e esquecer o percentual.",
+  "conhecimento": "Balanço traseiro de carga: 60% do entre-eixos, com teto de 3,50 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-15-2",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Balanço traseiro",
+  "dificuldade": 5,
+  "raciocinio": "6 × 0,6 = 3,6 m > 3,5 m → vale 3,5 m.",
+  "enunciado": "No caminhão não articulado com 6 m de distância entre os eixos extremos, o balanço traseiro máximo é de 3,50 m, embora 60% dessa distância resultem em valor maior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O cálculo de 60% daria 3,60 m, mas o art. 4º, § 2º, da Res. 882 também fixa um teto de 3,50 m. Vale o menor dos dois.",
+  "pegadinha": "Fazer só a conta do percentual e esquecer o teto.",
+  "conhecimento": "Duas travas juntas: 60% e 3,50 m. Vale a menor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-15-16-1",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Pesos e dimensões",
+  "subassunto": "Circulação de combinações longas",
+  "dificuldade": 5,
+  "raciocinio": "As três condições aparecem no item → exceção aplicada.",
+  "enunciado": "A combinação de veículos de carga com autorização especial pode circular à noite em rodovia de pista dupla com separador físico e duas ou mais faixas em cada sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é circular do amanhecer ao pôr do sol. O art. 20, § 1º, da Res. 882 libera o dia todo nas vias de pista dupla com separador e duas ou mais faixas por sentido, porque ali a ultrapassagem é segura.",
+  "pegadinha": "Tratar a regra do horário como absoluta.",
+  "conhecimento": "Noite liberada: pista dupla + separador físico + duas ou mais faixas por sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-01-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Meios de prova",
+  "dificuldade": 5,
+  "raciocinio": "Registrador funcionando → é ele que vale.",
+  "enunciado": "O motorista profissional empregado pode escolher entre o registrador do veículo e o diário de bordo para comprovar o tempo de direção, ainda que o registrador esteja funcionando.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Não há escolha livre. O art. 2º, § 1º, da Res. 525 só admite diário, papeleta ou ficha quando o registrador não permite a comprovação. Ele vem primeiro porque grava os dados sem interferência do motorista.",
+  "pegadinha": "Os dois meios são válidos, mas existe ordem entre eles.",
+  "conhecimento": "Primeiro o registrador; diário, papeleta ou ficha só se ele não comprovar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-02-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Intervalo de descanso",
+  "dificuldade": 5,
+  "raciocinio": "Parada involuntária → não descansa → não conta.",
+  "enunciado": "O tempo em que o caminhão fica parado em engarrafamento conta como intervalo de descanso, desde que a parada tenha trinta minutos ou mais e seja anotada pelo motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Parada involuntária, como a do engarrafamento e a do semáforo, não é descanso (Res. 525, art. 1º, parágrafo único). O motorista segue atento ao volante, e a anotação não muda isso.",
+  "pegadinha": "A condição dos 30 minutos dá aparência de regra ao que a norma exclui.",
+  "conhecimento": "Engarrafamento, semáforo e sinalização não contam como descanso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-03-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Desconto do registrador",
+  "dificuldade": 5,
+  "raciocinio": "Período curto, desconto curto: 24 h → 2; 7 dias → 10.",
+  "enunciado": "Na leitura dos dados do registrador, admite-se desconto de até dois minutos em cada período de vinte e quatro horas e de até dez minutos em cada período de sete dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 4º, da Res. 525 traz esses descontos para compensar o erro do equipamento. São margens pequenas: 2 minutos por dia e 10 por semana.",
+  "pegadinha": "Trocar os pares, como 10 minutos por dia.",
+  "conhecimento": "Desconto do registrador: 2 min em 24 h; 10 min em 7 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-03-2",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Desconto do registrador",
+  "dificuldade": 5,
+  "raciocinio": "5 h 34 − 2 min = 5 h 32 > 5 h 30 → descumpriu.",
+  "enunciado": "O registrador indica que, em um período de 24 horas, o motorista de caminhão dirigiu 5 h 34 min sem parar. Descontada a margem de erro do equipamento, ele respeitou o limite de direção ininterrupta do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em 24 horas, o desconto é de só 2 minutos (Res. 525). Sobram 5 h 32 min, acima das 5 h 30 min que o art. 67-C do CTB permite.",
+  "pegadinha": "Usar o desconto de 10 minutos, que vale para a análise de sete dias.",
+  "conhecimento": "Limite do CTB: 5 h 30 min seguidas ao volante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-04-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Retenção do veículo",
+  "dificuldade": 5,
+  "raciocinio": "A retenção serve para garantir o descanso; trocado o motorista, perde a razão.",
+  "enunciado": "Na falta de cumprimento do descanso diário, a retenção do veículo não se aplica se outro condutor habilitado, que tenha respeitado seus próprios tempos de direção e descanso, seguir a viagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, § 3º, da Res. 525 afasta a retenção nesse caso. O problema é o cansaço do motorista, e não o veículo: com outro condutor descansado, o risco acaba.",
+  "pegadinha": "Pensar que a retenção é castigo para o veículo e sempre acontece.",
+  "conhecimento": "Condutor substituto descansado → sem retenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-04-2",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Retenção do veículo",
+  "dificuldade": 5,
+  "raciocinio": "São duas condições juntas; o item dispensa uma → falso.",
+  "enunciado": "Para evitar a retenção por descumprimento do descanso, basta que o condutor substituto tenha a categoria de habilitação exigida, sem necessidade de verificar o tempo de direção dele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O substituto precisa ser habilitado e também ter observado o tempo de direção e de descanso (Res. 525, art. 6º, § 3º). Trocar um motorista cansado por outro cansado não resolve nada.",
+  "pegadinha": "O item cita um requisito verdadeiro e nega o outro com a palavra “basta”.",
+  "conhecimento": "Substituto: habilitado e com os tempos respeitados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-05-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Retenção do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Ônibus com passageiros + intervalo de 30 min → cabe a opção.",
+  "enunciado": "Se o motorista de ônibus com passageiros não cumpriu o intervalo de trinta minutos, o agente pode deixar de fazer a retenção imediata do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, § 6º, da Res. 525 dá essa opção ao agente para coletivo de passageiros, carga perecível e produtos perigosos. Parar na hora, nesses casos, pode trazer mais risco. A autuação continua cabível.",
+  "pegadinha": "Achar que a retenção é sempre imediata.",
+  "conhecimento": "Sem retenção imediata, a critério do agente: passageiros, perecíveis e perigosos (caso dos 30 min).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-05-2",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Tempo de direção e descanso",
+  "subassunto": "Retenção do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Descanso de 11 h descumprido → a exceção não se aplica.",
+  "enunciado": "A opção do agente de não reter de imediato o veículo com carga perecível vale tanto para o intervalo de trinta minutos quanto para o descanso diário de onze horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A opção do art. 6º, § 6º, da Res. 525 vale só para a falta do intervalo de 30 minutos. Se o motorista não cumpriu as 11 horas, o cansaço é muito maior, e essa folga não existe.",
+  "pegadinha": "Estender a exceção do intervalo curto ao descanso longo.",
+  "conhecimento": "A exceção do § 6º alcança apenas a retenção de 30 minutos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-06-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Passageiros em veículo de carga",
+  "subassunto": "Autorização",
+  "dificuldade": 5,
+  "raciocinio": "Não fazem divisa → falta um requisito → não autoriza.",
+  "enunciado": "A falta de linha regular de ônibus basta para que a autoridade autorize o transporte de passageiros em caminhão adaptado entre dois municípios, ainda que eles não façam divisa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Res. 508 do Contran junta dois requisitos: não haver linha regular e o trajeto ficar no mesmo município ou entre municípios limítrofes, isto é, que fazem divisa.",
+  "pegadinha": "O primeiro requisito está certo. O erro é dizer que ele basta.",
+  "conhecimento": "Sem linha regular + mesmo município ou municípios limítrofes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-07-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Passageiros em veículo de carga",
+  "subassunto": "Lotação",
+  "dificuldade": 5,
+  "raciocinio": "8,4 m² → 840 dm² → ÷ 35 → 24.",
+  "enunciado": "Uma carroceria adaptada para passageiros, com 8,4 m² de espaço útil, pode levar até 24 pessoas, contado nesse número o encarregado da cobrança ou do atendimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 508 exige 35 dm² por pessoa. Como 8,4 m² são 840 dm², a conta é 840 ÷ 35 = 24. O encarregado ocupa lugar e entra nesse total.",
+  "pegadinha": "Somar o encarregado por fora, chegando a 25 pessoas.",
+  "conhecimento": "35 dm² por pessoa, incluído o encarregado; 1 m² = 100 dm².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-08-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Passageiros em veículo de carga",
+  "subassunto": "Vedações",
+  "dificuldade": 5,
+  "raciocinio": "9 anos < 10 anos → proibido, com ou sem cinto.",
+  "enunciado": "Com autorização válida e veículo adaptado, é regular levar criança de nove anos na carroceria do caminhão, desde que ela viaje sentada e com o cinto de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º da Res. 508 proíbe passageiro com menos de 10 anos no compartimento de carga, mesmo com autorização. A conduta cai no art. 168 do CTB, infração gravíssima.",
+  "pegadinha": "Banco e cinto são exigências verdadeiras, mas não afastam o limite de idade.",
+  "conhecimento": "Menor de 10 anos nunca vai no compartimento de carga adaptado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-09-1",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Passageiros em veículo de carga",
+  "subassunto": "Habilitação do condutor",
+  "dificuldade": 5,
+  "raciocinio": "12 > 8 → D, seja qual for o peso.",
+  "enunciado": "O condutor de veículo de carga com peso bruto total de 3.000 kg, adaptado para levar doze passageiros, precisa de habilitação na categoria D e de curso especializado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo peso, bastaria a categoria B. Mas a lotação passa de 8 lugares, sem contar o condutor, e o art. 6º da Res. 508 exige então a categoria D e o curso de transporte coletivo.",
+  "pegadinha": "Olhar só o peso e responder categoria B.",
+  "conhecimento": "Mais de 8 lugares, fora o condutor → categoria D + curso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-16-09-2",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Passageiros em veículo de carga",
+  "subassunto": "Habilitação do condutor",
+  "dificuldade": 5,
+  "raciocinio": "7 lugares ≤ 8 → olha o peso → 5.000 kg → C.",
+  "enunciado": "Para conduzir veículo de carga adaptado com peso bruto total de 5.000 kg e sete lugares de passageiros, exige-se a categoria D, por se tratar de transporte de pessoas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A categoria D só entra quando a lotação passa de 8 lugares, sem contar o condutor. Com 7 lugares, decide o peso: acima de 3.500 kg, a Res. 508 pede a categoria C.",
+  "pegadinha": "Supor que todo transporte de pessoas em veículo de carga pede categoria D.",
+  "conhecimento": "Até 8 lugares: B até 3.500 kg; C acima de 3.500 kg.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-01-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Luz vermelha e azul",
+  "dificuldade": 5,
+  "raciocinio": "Escolta → utilidade pública → âmbar.",
+  "enunciado": "O veículo de escolta de carga superdimensionada pode usar lanterna especial vermelha, por prestar serviço ligado à segurança do trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A luz vermelha ou azul é só de veículos de emergência: bombeiros, salvamento, polícia, fiscalização de trânsito e ambulâncias (Res. 970, art. 5º). A escolta presta serviço de utilidade pública e usa a luz âmbar.",
+  "pegadinha": "O motivo parece bom, mas a lista da luz vermelha é fechada.",
+  "conhecimento": "Vermelha e azul: emergência. Âmbar: utilidade pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-02-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Uso fora do serviço",
+  "dificuldade": 5,
+  "raciocinio": "Sem chamado → sem urgência → uso indevido.",
+  "enunciado": "O condutor de ambulância que aciona a luz vermelha só para vencer o congestionamento, sem atendimento em curso, comete a infração leve de dirigir sem atenção ou sem os cuidados indispensáveis à segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 970 do Contran enquadra no art. 169 do CTB, infração leve, quem aciona a luz de emergência sem estar em efetivo serviço. A prioridade é da urgência, e não do veículo.",
+  "pegadinha": "Pensar que a ambulância tem prioridade em qualquer deslocamento.",
+  "conhecimento": "Luz de emergência sem efetivo serviço → art. 169 do CTB (leve).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-02-2",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Uso fora do serviço",
+  "dificuldade": 5,
+  "raciocinio": "Sem chamado não há urgência → sem prioridade.",
+  "enunciado": "No retorno à base sem chamado, a viatura pode usar a prioridade de passagem, desde que acione a luz de emergência junto com o alarme sonoro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Som e luz só podem ser acionados durante a efetiva prestação do serviço de urgência (CTB, art. 29, VII). Acionar os dois juntos não cria uma urgência que não existe.",
+  "pegadinha": "Som e luz juntos são mesmo exigidos, mas para quem está em serviço de urgência.",
+  "conhecimento": "Primeiro a urgência; depois, som e luz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-03-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Serviço de urgência",
+  "dificuldade": 5,
+  "raciocinio": "O item afrouxa a exigência → falso.",
+  "enunciado": "Para caracterizar o serviço de urgência que autoriza o uso da luz vermelha, basta que a demora no deslocamento gere risco abstrato à vida de terceiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Res. 970, art. 5º, § 4º, exige risco concreto à vida de terceiros ou grande prejuízo à incolumidade pública. Risco abstrato, apenas imaginável, não serve.",
+  "pegadinha": "Uma palavra trocada: “concreto” virou “abstrato”.",
+  "conhecimento": "Urgência: risco concreto à vida ou grande prejuízo à incolumidade pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-04-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Prerrogativas dos veículos de emergência",
+  "dificuldade": 5,
+  "raciocinio": "Estacionamento → a luz basta.",
+  "enunciado": "Para exercer a prerrogativa de livre estacionamento no local do atendimento, o veículo de emergência deve manter acionados, em conjunto, o alarme sonoro e a luz intermitente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No livre estacionamento basta a luz intermitente ou rotativa (Res. 970, art. 5º, § 3º). O som junto com a luz é exigido para a livre circulação e a parada. Com o veículo já estacionado, a sirene só atrapalharia.",
+  "pegadinha": "Levar para o estacionamento a exigência que é da circulação.",
+  "conhecimento": "Circular e parar: som + luz. Estacionar: só a luz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-04-2",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Prerrogativas dos veículos de emergência",
+  "dificuldade": 5,
+  "raciocinio": "Circulação em urgência → os dois dispositivos.",
+  "enunciado": "Na livre circulação, o veículo de emergência em serviço de urgência deve acionar o dispositivo sonoro em conjunto com a lanterna especial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 970, art. 5º, § 2º, pede som e luz ao mesmo tempo na livre circulação. Assim, quem não vê a luz ouve a sirene e abre passagem.",
+  "pegadinha": "Achar que um dos dois basta para pedir passagem.",
+  "conhecimento": "Livre circulação: som e luz juntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-05-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Luz âmbar",
+  "dificuldade": 5,
+  "raciocinio": "Obra particular → sem Administração → sem âmbar.",
+  "enunciado": "O veículo que faz a sinalização viária de obra particular em condomínio é considerado de utilidade pública e pode usar lanterna especial âmbar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Manutenção e sinalização viária só entram na lista da utilidade pública quando prestadas a serviço da Administração Pública (Res. 970, art. 6º, § 1º). Obra particular fica de fora.",
+  "pegadinha": "O serviço é igual ao da lista, mas falta a ligação com a Administração.",
+  "conhecimento": "Manutenção viária e lixo: só a serviço da Administração Pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-05-2",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Luz âmbar",
+  "dificuldade": 5,
+  "raciocinio": "Contratada pela prefeitura → a serviço da Administração → enquadra.",
+  "enunciado": "O caminhão de empresa privada contratada pela prefeitura para recolher lixo pode ser considerado veículo prestador de serviço de utilidade pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O recolhimento de lixo entra na lista quando prestado a serviço da Administração Pública (Res. 970, art. 6º, § 1º). Não importa que o caminhão seja de empresa privada, e sim para quem ela trabalha.",
+  "pegadinha": "Pensar que só veículo do próprio poder público entra na lista.",
+  "conhecimento": "Importa o serviço prestado à Administração, e não o dono do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-06-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Âmbar em deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Carro-forte fora da exceção → âmbar só parado em serviço.",
+  "enunciado": "O carro-forte em transporte de valores pode trafegar com a lanterna âmbar acionada durante todo o percurso, já que é veículo prestador de serviço de utilidade pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ele é mesmo de utilidade pública, mas o art. 7º, parágrafo único, da Res. 970 proíbe acionar o âmbar em deslocamento. A exceção é para guincho e plataforma de socorro, escolta e recolhimento de lixo.",
+  "pegadinha": "A justificativa é verdadeira e a conclusão é falsa.",
+  "conhecimento": "Âmbar em movimento: só guincho e plataforma, escolta e lixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-06-2",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Âmbar em deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Guincho em socorro → está na exceção.",
+  "enunciado": "A proibição de acionar a lanterna âmbar durante o deslocamento não alcança o guincho que segue para socorrer um veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, parágrafo único, da Res. 970 abre exceção para guindastes, guinchos e plataformas de socorro, escolta de carga superdimensionada e recolhimento de lixo.",
+  "pegadinha": "Aplicar a proibição geral sem lembrar as exceções.",
+  "conhecimento": "Exceções do âmbar em movimento: guincho e plataforma, escolta e lixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-07-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Luz âmbar",
+  "dificuldade": 5,
+  "raciocinio": "O equipamento muda o veículo → decide quem cuida do registro dele.",
+  "enunciado": "A instalação da lanterna âmbar em veículo de concessionária de água depende de autorização prévia da autoridade com circunscrição sobre a via em que o serviço será prestado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A autorização é mesmo prévia, mas vem do órgão executivo de trânsito estadual ou distrital onde o veículo está registrado (Res. 970, art. 6º, § 2º). Sem ela, aplica-se o art. 230, XIII, do CTB.",
+  "pegadinha": "A troca está em quem autoriza: é o órgão do registro, e não o da via.",
+  "conhecimento": "Âmbar: autorização prévia do órgão de registro do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-08-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Limite de faróis",
+  "dificuldade": 5,
+  "raciocinio": "10 − 2 = 8 → no limite → regular.",
+  "enunciado": "Está regular, quanto ao número de faróis, o caminhão que circula com dez deles acesos ao mesmo tempo, dos quais dois são de rodagem diurna.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, IV, da Res. 970 proíbe mais de oito faróis funcionando juntos, sem contar os de rodagem diurna. Tirando esses dois, restam oito, que é o máximo permitido.",
+  "pegadinha": "Contar todos os dez e concluir que passou do limite.",
+  "conhecimento": "Máximo de 8 faróis, fora os de rodagem diurna.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-09-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Iluminação e sinalização do veículo",
+  "subassunto": "Troca de lâmpadas",
+  "dificuldade": 5,
+  "raciocinio": "Tecnologia diferente + sem previsão → infração.",
+  "enunciado": "O condutor pode trocar as lâmpadas do farol por outras de tecnologia diferente sem previsão do fabricante, desde que mantenha a cor e a potência originais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Res. 970, art. 11, exige previsão no manual ou na literatura do fabricante para mudar a potência ou a tecnologia. Manter a cor e a potência não resolve: sem a previsão, a conduta cai no art. 230, XIII, do CTB (grave).",
+  "pegadinha": "A condição inventada (mesma cor e potência) parece razoável, mas não está na norma.",
+  "conhecimento": "Mudou potência ou tecnologia → precisa de previsão do fabricante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-10-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Videomonitoramento",
+  "subassunto": "Autuação remota",
+  "dificuldade": 5,
+  "raciocinio": "Os três requisitos aparecem → autuação válida.",
+  "enunciado": "O agente que vê ao vivo, pela câmera, uma ultrapassagem proibida em via sinalizada para videomonitoramento pode autuar sem abordar o condutor, desde que informe no auto a forma de constatação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 909 do Contran admite a autuação remota de infrações às normas de circulação vistas online. O agente registra no campo “observação” que a infração foi constatada por videomonitoramento.",
+  "pegadinha": "Achar que a autuação sempre exige a abordagem.",
+  "conhecimento": "Autuação por câmera: infração vista online + via sinalizada + registro no campo “observação”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-17-11-1",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Videomonitoramento",
+  "subassunto": "Via sinalizada",
+  "dificuldade": 5,
+  "raciocinio": "Sem sinalização → sem autuação remota, para qualquer natureza.",
+  "enunciado": "Em rodovia sem sinalização de videomonitoramento, a autuação remota por câmera só é válida se a infração flagrada for de natureza gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem a sinalização da via, a fiscalização por videomonitoramento não é admitida, seja qual for a gravidade da infração (Res. 909, art. 3º). A norma não abre exceção para a gravíssima.",
+  "pegadinha": "A exceção para infração gravíssima foi inventada pelo item.",
+  "conhecimento": "Videomonitoramento só em via sinalizada para esse fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-01-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Processos concomitantes",
+  "dificuldade": 5,
+  "raciocinio": "Infração específica → competência do autuador. Condutor não é o dono → dois processos juntos.",
+  "enunciado": "Em 2026, um condutor que dirige veículo de outra pessoa é autuado pela PRF por infração que, sozinha, já prevê a suspensão do direito de dirigir. Nessa situação, a multa e a suspensão serão tratadas em processos que correm ao mesmo tempo, ambos no órgão autuador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nas infrações específicas cometidas desde 12/04/2021, quem aplica a multa aplica também a suspensão (Res. 723 do Contran). Se o infrator é o proprietário, há um processo único. Se não é, a multa vai para o dono e a suspensão para o condutor, em processos concomitantes.",
+  "pegadinha": "Achar que a PRF só multa e manda a suspensão para o órgão de registro da habilitação. Isso vale para a soma de pontos.",
+  "conhecimento": "Infração específica: quem multa suspende. Proprietário = processo único; não proprietário = processos ao mesmo tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-01-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Competência por pontos",
+  "dificuldade": 5,
+  "raciocinio": "Suspensão por pontos → olhar o prontuário → órgão de registro. O item fala no último autuador: falso.",
+  "enunciado": "Quando o condutor atinge o limite de pontos em doze meses, a suspensão do direito de dirigir é aplicada pelo órgão que lavrou a última autuação, pois foi ela que completou a soma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A soma de pontos reúne multas de vários órgãos, e só o órgão de registro da habilitação enxerga o prontuário inteiro. Por isso a Res. 723 do Contran dá a ele a suspensão por pontos.",
+  "pegadinha": "Misturar com a infração específica, em que quem multa também suspende.",
+  "conhecimento": "Pontos e toxicológico: órgão de registro da habilitação. Infração específica: órgão autuador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-02-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Limite de pontos",
+  "dificuldade": 5,
+  "raciocinio": "7 + 5 + 5 + 5 + 4 + 3 = 29. Uma gravíssima → limite 30. 29 < 30 → sem suspensão.",
+  "enunciado": "Em doze meses, um condutor que não exerce atividade remunerada ao volante recebeu uma multa gravíssima comum, três graves, uma média e uma leve. Encerrados os recursos, ele ainda não atingiu o limite de pontos para a suspensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A soma é 7 + 15 + 4 + 3 = 29 pontos. Com uma única gravíssima na conta, o limite do art. 261 do CTB é de 30 pontos. Falta 1 ponto para a suspensão.",
+  "pegadinha": "Usar o limite de 20 pontos só porque existe gravíssima. Ele exige duas ou mais.",
+  "conhecimento": "Limites: 20 (duas ou mais gravíssimas), 30 (uma), 40 (nenhuma).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-02-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Pontos que não contam",
+  "dificuldade": 5,
+  "raciocinio": "Já há suspensão direta → não soma de novo. Afirmação falsa.",
+  "enunciado": "A infração que já prevê, por si só, a suspensão do direito de dirigir também soma sete pontos na contagem que leva à suspensão por pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Res. 723 do Contran deixa essa infração fora da soma. O condutor já responde por ela com a suspensão própria, e contar os pontos de novo seria punir duas vezes pelo mesmo fato.",
+  "pegadinha": "Lembrar que toda gravíssima vale 7 pontos e esquecer essa exceção.",
+  "conhecimento": "Infração autossuspensiva não entra na soma de pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-03-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Notificação devolvida",
+  "dificuldade": 5,
+  "raciocinio": "A falha foi do condutor → ele não pode se beneficiar dela → a notificação vale.",
+  "enunciado": "A notificação de instauração do processo de suspensão que volta ao órgão porque o condutor não atualizou o endereço só produz efeito depois de repetida por edital.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Manter o endereço em dia é dever do condutor. Por isso a notificação devolvida por endereço desatualizado é considerada válida para todos os efeitos (art. 10, § 6º, da Res. 723 do Contran).",
+  "pegadinha": "O edital existe, mas serve para quando se esgotam as tentativas de envio. Não é condição aqui.",
+  "conhecimento": "Endereço desatualizado pelo próprio condutor: notificação válida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-03-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Prazo de defesa",
+  "dificuldade": 5,
+  "raciocinio": "“Não inferior a trinta dias” repete a norma → afirmação verdadeira.",
+  "enunciado": "No processo de suspensão do direito de dirigir, o prazo para o condutor apresentar defesa, contado da notificação da instauração, não pode ser inferior a trinta dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, § 5º, da Res. 723 do Contran, com a redação da 844/2021, fixa o mínimo de 30 dias. O órgão pode dar mais tempo, mas nunca menos.",
+  "pegadinha": "Trocar por 15 dias, que é o prazo ligado ao início do cumprimento da penalidade.",
+  "conhecimento": "Defesa na suspensão: no mínimo 30 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-04-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Curso preventivo de reciclagem",
+  "dificuldade": 5,
+  "raciocinio": "36 está entre 30 e 39 → atividade remunerada → recurso pendente não impede.",
+  "enunciado": "O motorista que exerce atividade remunerada ao volante e soma trinta e seis pontos em doze meses pode pedir o curso preventivo de reciclagem mesmo que parte das multas ainda esteja em recurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O curso preventivo cabe de 30 a 39 pontos para quem trabalha dirigindo. A Res. 723 do Contran dispensa o fim dos recursos e o lançamento dos pontos no Renach, para o motorista se antecipar à suspensão.",
+  "pegadinha": "Exigir o trânsito em julgado das multas. Isso é para aplicar a suspensão, não para o curso.",
+  "conhecimento": "Curso preventivo: atividade remunerada, 30 a 39 pontos, sem esperar o fim dos recursos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-04-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Curso preventivo de reciclagem",
+  "dificuldade": 5,
+  "raciocinio": "O item diz “todo condutor” → a lei restringe → falso.",
+  "enunciado": "Todo condutor que atinja trinta pontos em doze meses, seja qual for a sua atividade, pode fazer o curso preventivo de reciclagem para eliminar a pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O curso preventivo é um benefício só de quem exerce atividade remunerada ao volante (art. 261, § 5º, do CTB). A ideia é proteger o sustento de quem passa mais tempo dirigindo e fica mais exposto a multas.",
+  "pegadinha": "A expressão “seja qual for a sua atividade” alarga o benefício sem apoio na lei.",
+  "conhecimento": "Curso preventivo só para atividade remunerada ao volante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-05-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Início do cumprimento",
+  "dificuldade": 5,
+  "raciocinio": "Pergunta é sobre o início da pena → 15 dias, não 30.",
+  "enunciado": "Se o condutor notificado da suspensão não recorre nem entrega o documento físico, o cumprimento da penalidade começa trinta dias corridos após o fim do prazo para o recurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O intervalo é de 15 dias corridos, contados do fim do prazo de recurso não usado (art. 16, I, da Res. 723 do Contran). Vale também para quem tem só o documento eletrônico.",
+  "pegadinha": "O número 30 parece familiar porque é o prazo mínimo de defesa e de recurso.",
+  "conhecimento": "Sem recurso: cumprimento em 15 dias corridos após o prazo recursal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-05-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão do direito de dirigir",
+  "subassunto": "Início do cumprimento",
+  "dificuldade": 5,
+  "raciocinio": "A entrega veio antes do fim do prazo → vale a data da entrega.",
+  "enunciado": "Um condutor suspenso entrega o documento físico de habilitação antes de terminar o prazo para recorrer. Nesse caso, o cumprimento da suspensão começa na data da entrega.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Das datas previstas no art. 16 da Res. 723 do Contran, a entrega do documento vale quando acontece antes das outras. Assim, quem quer cumprir logo a pena pode adiantar o início.",
+  "pegadinha": "Achar que é preciso esperar o fim do prazo de recurso em qualquer caso.",
+  "conhecimento": "Entrega antecipada do documento físico antecipa o início da suspensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-06-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Curso de reciclagem",
+  "subassunto": "Prazo cumprido sem o curso",
+  "dificuldade": 5,
+  "raciocinio": "Prazo acabou → não está suspenso → pendência é de documento → art. 232.",
+  "enunciado": "Abordado com documento eletrônico depois de terminar o prazo da suspensão, mas sem ter feito o curso de reciclagem, o condutor deve ser autuado por dirigir com o direito de dirigir suspenso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo da suspensão já acabou, e por isso não cabe o art. 162, II, do CTB. Falta só o curso, e a Res. 723 do Contran manda autuar pelo art. 232, observado o art. 270, § 4º.",
+  "pegadinha": "Pensar que a suspensão continua correndo enquanto o curso não é feito.",
+  "conhecimento": "Prazo vencido sem reciclagem: art. 232, e não art. 162, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-07-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Infração sem abordagem",
+  "dificuldade": 5,
+  "raciocinio": "Cassação exige prova de direção → o auto só mostra dever do dono → não basta.",
+  "enunciado": "Durante a suspensão do seu direito de dirigir, o dono de um veículo é autuado, sem abordagem, por infração que a lei atribui ao próprio proprietário. Esse auto, sozinho, não autoriza a abertura de processo de cassação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cassação pune quem dirige suspenso. Sem abordagem e com infração originalmente do proprietário, o auto não prova quem estava ao volante (art. 19, § 1º, da Res. 723 do Contran).",
+  "pegadinha": "Concluir que, se o carro foi multado, o dono estava dirigindo.",
+  "conhecimento": "Sem abordagem + infração do proprietário = não cassa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-08-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Reincidência em doze meses",
+  "dificuldade": 5,
+  "raciocinio": "A segunda autuação gera cassação (art. 263, II) → a pena mais grave substitui a suspensão.",
+  "enunciado": "O condutor que repete, em dez meses, a infração de dirigir sob a influência de álcool sofre, pela segunda autuação, a suspensão do direito de dirigir e, terminado o prazo dela, a cassação da habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na infração que configura a reincidência, a suspensão deixa de ser aplicada por causa da cassação (art. 19, § 2º, da Res. 723 do Contran). A multa continua. A suspensão fica só para a primeira infração.",
+  "pegadinha": "Somar as duas penalidades na mesma infração.",
+  "conhecimento": "Infração reincidente: multa + cassação, sem suspensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-08-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Data da reincidência",
+  "dificuldade": 5,
+  "raciocinio": "Datas dos fatos → diferença menor que 12 meses → reincidência, com ou sem decisão.",
+  "enunciado": "Para verificar a reincidência em doze meses que leva à cassação da habilitação, comparam-se as datas em que as infrações foram cometidas, mesmo que o processo da primeira ainda não tenha terminado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 723 do Contran manda olhar a data do cometimento, em qualquer fase do processo da primeira infração. Se valesse a data da decisão, bastaria recorrer para fugir da reincidência.",
+  "pegadinha": "Trocar a data da infração pela data da decisão final.",
+  "conhecimento": "Reincidência: conta a data do cometimento, não a da decisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-09-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Exame toxicológico",
+  "subassunto": "Mudança de categoria",
+  "dificuldade": 5,
+  "raciocinio": "A suspensão nasceu na categoria D → mudar depois não apaga o resultado positivo.",
+  "enunciado": "O condutor da categoria D suspenso por resultado positivo no exame toxicológico periódico pode livrar-se da suspensão mudando para a categoria B, que não exige esse exame.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A mudança para A, B ou AB não dispensa o resultado negativo em novo exame para levantar a suspensão (art. 8º-A, § 6º, da Res. 723 do Contran). A norma fecha essa saída de propósito.",
+  "pegadinha": "O raciocínio parece lógico, já que a categoria B não faz o periódico, mas a norma o afasta.",
+  "conhecimento": "Rebaixar a categoria não levanta a suspensão do toxicológico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-09-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Exame toxicológico",
+  "subassunto": "Recurso sem efeito suspensivo",
+  "dificuldade": 5,
+  "raciocinio": "Há defesa (sim) e há efeito suspensivo (não) → o item traz as duas partes certas.",
+  "enunciado": "O condutor com resultado positivo no exame toxicológico periódico tem direito a contraprova e a recurso administrativo, mas nenhum dos dois impede, enquanto corre, a aplicação da suspensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 148-A, § 4º, do CTB garante a contraprova e o recurso sem efeito suspensivo. Ou seja, a defesa existe, mas a suspensão não fica esperando o resultado dela.",
+  "pegadinha": "Pensar que todo recurso segura a penalidade. Aqui a lei diz o contrário.",
+  "conhecimento": "Toxicológico: contraprova e recurso sem efeito suspensivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-10-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Crimes do art. 278-A",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o crime na lista → furto não está → não se aplica.",
+  "enunciado": "O motorista condenado em definitivo por furto, crime em que usou o próprio veículo, terá a habilitação cassada por cinco anos com base no art. 278-A do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 278-A só trata de receptação, descaminho e contrabando. Furto não está na lista, e regra que pune não se estende a outros crimes.",
+  "pegadinha": "O prazo de 5 anos e o uso do veículo estão certos. O erro está no crime.",
+  "conhecimento": "Art. 278-A: receptação, descaminho e contrabando; 5 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-18-10-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "Cautelar do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Flagrante + crime da lista + ordem pública → o juiz pode suspender já.",
+  "enunciado": "Preso em flagrante por contrabando praticado com o uso de veículo, o condutor pode ter a habilitação suspensa pelo juiz ainda na fase de investigação, como medida cautelar, para a garantia da ordem pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 278-A, § 2º, do CTB autoriza essa suspensão cautelar em qualquer fase da investigação ou da ação penal, em decisão motivada. A cassação por 5 anos é que depende da condenação definitiva.",
+  "pegadinha": "Confundir a cautelar, que pode vir cedo, com a cassação, que exige trânsito em julgado.",
+  "conhecimento": "Cautelar: antes da condenação. Cassação do art. 278-A: só depois do trânsito em julgado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q38-1",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Pontuação e multas",
+  "subassunto": "Soma de pontos",
+  "dificuldade": 5,
+  "raciocinio": "2 × 5 = 10; 2 × 4 = 8; 2 × 3 = 6; total 24.",
+  "enunciado": "O condutor que comete, no mesmo mês, duas infrações graves, duas médias e duas leves acumula vinte e quatro pontos no prontuário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 259 do CTB, a grave vale 5 pontos, a média 4 e a leve 3. A conta é 10 + 8 + 6 = 24.",
+  "pegadinha": "Trocar o valor da média (4) pelo da leve (3).",
+  "conhecimento": "Pontos: gravíssima 7, grave 5, média 4, leve 3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q38-2",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Pontuação e multas",
+  "subassunto": "Comparação de pontos",
+  "dificuldade": 5,
+  "raciocinio": "7 < 8 → a afirmação é falsa.",
+  "enunciado": "No sistema de pontos do CTB, uma única infração gravíssima pesa mais no prontuário do que uma grave e uma leve somadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A gravíssima vale 7 pontos. A grave (5) e a leve (3) juntas somam 8, um ponto a mais. São os valores do art. 259 do CTB.",
+  "pegadinha": "A gravíssima parece sempre pesar mais. Aqui só a conta resolve.",
+  "conhecimento": "7 (gravíssima) é menor que 5 + 3 (grave + leve).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-01-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Licenciamento",
+  "subassunto": "CRLV-e na fiscalização",
+  "dificuldade": 5,
+  "raciocinio": "O agente já viu a regularidade → o documento não é necessário → não há infração.",
+  "enunciado": "Mesmo que o sistema do agente mostre o veículo regular e licenciado, o condutor que não consegue abrir o CRLV-e no celular comete infração por falta de documento de porte obrigatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O CRLV-e só é exigido quando o agente não consegue acessar os dados pelos sistemas (art. 2º, § 6º, da Res. 1.027 do Contran). O art. 133 do CTB segue a mesma linha e dispensa o porte nesse caso.",
+  "pegadinha": "Lembrar só da regra geral do porte obrigatório e esquecer a dispensa.",
+  "conhecimento": "Sistema no ar e veículo licenciado: não se exige o CRLV-e.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-01-2",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Licenciamento",
+  "subassunto": "Falta do documento de porte",
+  "dificuldade": 5,
+  "raciocinio": "Sistema fora + sem documento → porte exigido e descumprido → art. 232.",
+  "enunciado": "Com os sistemas de consulta fora do ar e sem o condutor apresentar o CRLV-e, digital ou impresso, cabem a autuação por infração leve e a retenção do veículo até a apresentação do documento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem acesso aos dados, volta a valer o dever de porte. A falta cai no art. 232 do CTB: infração leve, multa e retenção até apresentar o documento.",
+  "pegadinha": "Achar que a falta de sistema sempre beneficia o condutor.",
+  "conhecimento": "Art. 232: leve, multa e retenção até a apresentação do documento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-02-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Licenciamento",
+  "subassunto": "CRLV-e impresso",
+  "dificuldade": 5,
+  "raciocinio": "Legível (sim) + QRCode validável (sim) → aceito.",
+  "enunciado": "Numa rodovia sem sinal de internet, o condutor entrega ao agente uma folha comum com o CRLV-e impresso, legível e com QRCode que pode ser validado. O documento deve ser aceito, sem exigência de autenticação em cartório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O documento nasce digital, mas a versão impressa vale se der para ler e validar pelo QRCode (art. 2º, §§ 3º e 7º, da Res. 1.027 do Contran). Quem garante a autenticidade é o QRCode, não o carimbo.",
+  "pegadinha": "“Exclusivamente digital” fala da emissão do documento. Não proíbe levar a impressão.",
+  "conhecimento": "CRLV-e impresso vale com legibilidade e QRCode validável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-03-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "CRV em papel",
+  "dificuldade": 5,
+  "raciocinio": "Proibição é para o futuro → o papel antigo segue válido → item falso.",
+  "enunciado": "Com a regra de que o novo CRV só sai em meio digital, os CRVs em papel expedidos antes dela perderam a validade na data em que a norma foi publicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Res. 1.027 do Contran proíbe novas emissões em papel, mas respeita os documentos regularmente expedidos antes (arts. 4º e 59). Eles valem até serem desmaterializados.",
+  "pegadinha": "Confundir “não se emite mais” com “não vale mais”.",
+  "conhecimento": "CRV antigo em papel continua válido até a desmaterialização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-03-2",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Segunda via do CRV",
+  "dificuldade": 5,
+  "raciocinio": "Documento antigo vale, mas emissão nova é só digital → segunda via no CRLV-e.",
+  "enunciado": "O proprietário que perde o CRV em papel, expedido regularmente em 2018, recebe a segunda via apenas em meio digital, por meio do CRLV-e.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Res. 1.027 do Contran veda a emissão do CRV físico, e isso inclui a segunda via. O pedido ainda desmaterializa o papel antigo, que perde a validade de vez.",
+  "pegadinha": "Achar que, se o papel era válido, dá para pedir outro em papel.",
+  "conhecimento": "Segunda via do CRV: sempre digital, e o papel antigo é desmaterializado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-04-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Assinaturas da ATPV-e",
+  "dificuldade": 5,
+  "raciocinio": "Falta a assinatura do comprador → documento incompleto → sem efeito.",
+  "enunciado": "A ATPV-e assinada eletronicamente apenas pelo vendedor já vale como comunicação de venda, de modo que as infrações cometidas a partir daí ficam por conta do comprador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ATPV-e só se completa com as assinaturas eletrônicas dos dois, registradas no Renavam (art. 27, § 3º, da Res. 1.027 do Contran). Antes disso, não vale como comunicação de venda nem como transferência.",
+  "pegadinha": "O vendedor fez a parte dele, mas o documento depende dos dois.",
+  "conhecimento": "ATPV-e só produz efeito com as duas assinaturas registradas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-05-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "ATPV-e ativa",
+  "dificuldade": 5,
+  "raciocinio": "Já existe uma ativa → a segunda não pode conviver com ela.",
+  "enunciado": "Se o dono de um veículo gera uma ATPV-e para um comprador e depois quer vendê-lo a outra pessoa, não poderá manter as duas autorizações ativas ao mesmo tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Só pode haver uma ATPV-e ativa por veículo (art. 27, § 5º, da Res. 1.027 do Contran). Isso evita que o mesmo veículo seja vendido a duas pessoas.",
+  "pegadinha": "Pensar que o limite é de uma autorização por comprador.",
+  "conhecimento": "Uma ATPV-e ativa por veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-05-2",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Geração da ATPV-e",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem gera (União) e como assina (eletrônica) → as duas partes falham.",
+  "enunciado": "A ATPV-e é gerada pelo órgão executivo de trânsito do estado em que o veículo está registrado, admitida a assinatura manuscrita das partes com firma reconhecida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São dois erros. A geração é exclusiva do órgão máximo executivo de trânsito da União (art. 27, § 1º, da Res. 1.027 do Contran). E a assinatura manuscrita é vedada: só vale a eletrônica (art. 28, § 1º).",
+  "pegadinha": "O órgão estadual cuida do registro do veículo, o que torna a frase convincente.",
+  "conhecimento": "ATPV-e: gerada pela União e assinada só em meio eletrônico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-06-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Modalidades de transferência",
+  "dificuldade": 5,
+  "raciocinio": "Única etapa presencial = vistoria → ressalvada → modalidade eletrônica.",
+  "enunciado": "A vistoria presencial do veículo faz com que a transferência seja classificada como convencional, ainda que todas as outras etapas tenham ocorrido em meio digital.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14 da Res. 1.027 do Contran ressalva a vistoria de identificação veicular. Ela precisa do carro de verdade, então não tira da transferência a natureza eletrônica.",
+  "pegadinha": "A regra geral diz que etapa presencial torna a transferência convencional. A vistoria é a exceção.",
+  "conhecimento": "Vistoria presencial não descaracteriza a transferência eletrônica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-06-2",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Modalidades de transferência",
+  "dificuldade": 5,
+  "raciocinio": "Firma em papel não é vistoria → sem ressalva → convencional.",
+  "enunciado": "Em uma venda quase toda digital, o comprador reconheceu firma em papel no cartório. Só por essa etapa, a transferência passa a ser da modalidade convencional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Basta uma etapa presencial, física, manual ou com firma em papel para a transferência ser convencional (art. 14 da Res. 1.027 do Contran). A única ressalva é a vistoria do veículo.",
+  "pegadinha": "Achar que vale a maioria das etapas. Uma só já muda a modalidade.",
+  "conhecimento": "Uma etapa em papel = transferência convencional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-07-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Novo CRV",
+  "dificuldade": 5,
+  "raciocinio": "Mudou só o bairro → basta comunicar → item falso.",
+  "enunciado": "Ao mudar de um bairro para outro dentro do mesmo Município, o proprietário deve providenciar imediatamente a expedição de novo CRV.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Novo CRV só é exigido quando muda o Município. Dentro do mesmo Município, o dono comunica o novo endereço em 30 dias e espera o próximo licenciamento (art. 123, § 2º, do CTB).",
+  "pegadinha": "Há um dever nos dois casos, mas são deveres diferentes: comunicar o endereço não é tirar novo CRV.",
+  "conhecimento": "Mesmo Município: comunicar em 30 dias. Outro Município: novo CRV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-07-2",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Novo CRV",
+  "dificuldade": 5,
+  "raciocinio": "A hipótese está na resolução e não no art. 123 → as duas partes do item conferem.",
+  "enunciado": "A remarcação da numeração do motor obriga à expedição de novo CRV, embora essa hipótese não apareça na lista do art. 123 do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 123 do CTB traz quatro casos: transferência, mudança de Município, alteração de característica e mudança de categoria. A remarcação de chassi ou motor foi acrescentada pelo art. 6º da Res. 1.027 do Contran.",
+  "pegadinha": "Procurar a resposta só no CTB. Aqui a resolução completa a lista.",
+  "conhecimento": "Novo CRV: quatro casos do art. 123 + remarcação de chassi ou motor (Res. 1.027).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-08-1",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Desmaterialização do CRV",
+  "dificuldade": 5,
+  "raciocinio": "Novo documento digital → o papel antigo não pode continuar valendo → automático.",
+  "enunciado": "A expedição de novo CRV provoca, de forma automática, a desmaterialização do documento físico anterior, que perde a validade em definitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A desmaterialização é a inutilização definitiva do papel. Ela pode ser pedida pelo dono, mas também acontece sozinha quando sai um novo CRV (art. 8º da Res. 1.027 do Contran).",
+  "pegadinha": "Achar que sempre depende de pedido do proprietário.",
+  "conhecimento": "Novo CRV desmaterializa o papel antigo automaticamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-19-08-2",
+  "materia": "transito",
+  "aula": "transito-19",
+  "topico": "Registro e transferência",
+  "subassunto": "Desmaterialização do CRV",
+  "dificuldade": 5,
+  "raciocinio": "O item mantém o papel válido → contraria o conceito → falso.",
+  "enunciado": "A desmaterialização do CRV consiste em digitalizar o documento em papel, que continua válido e pode ser usado, se o dono preferir, para transferir a propriedade do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desmaterializar não é escanear. É inutilizar o papel de vez (art. 8º da Res. 1.027 do Contran). Até a firma reconhecida nesse papel depois disso fica sem efeito.",
+  "pegadinha": "A palavra sugere passar o papel para o computador. A norma dá outro sentido.",
+  "conhecimento": "Desmaterialização = fim da validade do papel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-01-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Vidro traseiro",
+  "dificuldade": 5,
+  "raciocinio": "Vidro fora da área indispensável + dois retrovisores → pode ficar abaixo de 70%.",
+  "enunciado": "Um automóvel com retrovisores externos nos dois lados e película não refletiva no vidro traseiro, com transmitância luminosa de quinze por cento no conjunto, está regular quanto à visibilidade desse vidro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O mínimo de 70% vale para o para-brisa e as áreas indispensáveis à direção. Nos demais vidros, a transmitância pode ser menor se houver retrovisores dos dois lados. O antigo mínimo de 28% foi retirado pela Res. 989 do Contran.",
+  "pegadinha": "Aplicar o mínimo de 28%, que já não existe.",
+  "conhecimento": "Vidro traseiro: sem mínimo, desde que haja retrovisor externo nos dois lados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-01-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Retrovisores externos",
+  "dificuldade": 5,
+  "raciocinio": "Falta o retrovisor direito → cai a liberação → vidro irregular.",
+  "enunciado": "Um veículo que só tem retrovisor externo do lado esquerdo pode circular com quarenta por cento de transmitância luminosa no vidro traseiro, pois esse vidro não interfere na direção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A liberação do vidro traseiro depende de retrovisores externos nos dois lados (art. 4º, II, da Res. 960 do Contran). Se o motorista não enxerga bem por trás, ele precisa dos dois espelhos para compensar.",
+  "pegadinha": "O vidro traseiro realmente fica fora da área indispensável, mas a condição dos espelhos não foi cumprida.",
+  "conhecimento": "Abaixo de 70% nos demais vidros só com os dois retrovisores externos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-02-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Valor considerado",
+  "dificuldade": 5,
+  "raciocinio": "61 + 7 = 68 → 68 < 70 → há infração.",
+  "enunciado": "O medidor aprovado marcou 61% de transmitância luminosa na lateral dianteira de um automóvel. Mesmo com a margem prevista para esse tipo de medição, a infração está caracterizada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O valor considerado é a medição mais 7% (art. 19 da Res. 960 do Contran). Aqui dá 61% + 7% = 68%, abaixo do mínimo de 70% para a lateral dianteira.",
+  "pegadinha": "Parar em 61% dá a resposta certa pelo caminho errado. Com 63% medidos, o resultado já seria regular.",
+  "conhecimento": "Valor considerado = medição + 7%. Compara-se esse valor com 70%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-02-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Margem da medição",
+  "dificuldade": 5,
+  "raciocinio": "Quanto maior a transmitância, melhor para o condutor → margem a favor = soma.",
+  "enunciado": "Para autuar por excesso de escurecimento do vidro, o agente subtrai 7% do valor lido no medidor e compara o resultado com o limite mínimo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A margem é somada, e não subtraída (art. 19 da Res. 960 do Contran). Ela cobre a imprecisão do aparelho a favor do condutor. Subtrair tornaria a medição mais rigorosa contra ele.",
+  "pegadinha": "No radar, a margem é descontada da velocidade. Na transmitância, ela é somada. Nos dois casos, favorece o condutor.",
+  "conhecimento": "Transmitância: soma 7%. A margem sempre favorece o condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-03-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Danos no para-brisa",
+  "dificuldade": 5,
+  "raciocinio": "12 cm > 10 cm → acima do limite → item falso.",
+  "enunciado": "Uma trinca de doze centímetros no para-brisa de um automóvel, fora da área crítica de visão e longe das bordas, está dentro do limite tolerado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No automóvel, a trinca pode ter até 10 cm, com no máximo 2 danos (art. 16 da Res. 960 do Contran). O limite de 20 cm é de ônibus, micro-ônibus e caminhão.",
+  "pegadinha": "Usar no carro o limite do caminhão.",
+  "conhecimento": "Trinca: 10 cm no automóvel; 20 cm em ônibus e caminhão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-03-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Danos no para-brisa",
+  "dificuldade": 5,
+  "raciocinio": "1 + 2 = 3 danos; 18 < 20; 3 < 4; fora da área crítica → regular.",
+  "enunciado": "O para-brisa de um ônibus com uma trinca de dezoito centímetros e duas fraturas circulares de três centímetros, todas fora da área crítica e da faixa das bordas, atende aos limites de danos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em ônibus e caminhões são aceitos até 3 danos, com trinca de até 20 cm e fratura circular de até 4 cm (art. 15 da Res. 960 do Contran). O caso tem 3 danos dentro das medidas.",
+  "pegadinha": "Aplicar ao ônibus o limite de 2 danos, que é dos demais veículos.",
+  "conhecimento": "Ônibus e caminhão: até 3 danos, trinca de 20 cm, fratura de 4 cm.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-04-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Área crítica de visão",
+  "dificuldade": 5,
+  "raciocinio": "Local da trinca = área crítica → nenhum dano → tamanho e conserto não importam.",
+  "enunciado": "Uma trinca de dois centímetros na área crítica de visão do condutor é aceita desde que passe por recuperação em oficina especializada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na área crítica não pode haver dano, e a recuperação também é proibida (art. 14 da Res. 960 do Contran). Mesmo consertado, o ponto pode distorcer a visão. A saída é trocar o para-brisa.",
+  "pegadinha": "O tamanho pequeno faz pensar em tolerância. Nessa área, o limite é zero.",
+  "conhecimento": "Área crítica e faixa de 2,5 cm das bordas: sem dano e sem recuperação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-04-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Faixa das bordas",
+  "dificuldade": 5,
+  "raciocinio": "“Dois centímetros e meio” confere com a norma → afirmação verdadeira.",
+  "enunciado": "Além da área crítica de visão, a faixa de dois centímetros e meio junto às bordas do para-brisa também não admite trincas nem fraturas circulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A borda é onde o vidro se prende à carroceria, e uma trinca ali se espalha com facilidade. Por isso o art. 14 da Res. 960 do Contran não aceita dano nessa faixa.",
+  "pegadinha": "Trocar a medida para 3,5 cm é o erro mais cobrado.",
+  "conhecimento": "Faixa das bordas: 2,5 cm sem danos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-05-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Chancela da película",
+  "dificuldade": 5,
+  "raciocinio": "Índice em ordem, mas chancela ilegível → ainda há infração.",
+  "enunciado": "A película não refletiva com transmitância dentro do limite, mas com a chancela ilegível, sujeita o infrator a multa por infração grave e à retenção do veículo para regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A chancela traz a marca do instalador e o índice de transmitância, e deve ser lida pelo lado de fora. Sem ela ou com ela ilegível, cabe o art. 230, XVI, do CTB: grave, multa e retenção (art. 21 da Res. 960 do Contran).",
+  "pegadinha": "Achar que basta a película deixar passar luz suficiente.",
+  "conhecimento": "Chancela ausente ou ilegível: art. 230, XVI, grave, com retenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-06-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Tipo de vidro",
+  "dificuldade": 5,
+  "raciocinio": "A escolha existe só fora do para-brisa → item falso.",
+  "enunciado": "O para-brisa dos veículos automotores pode ser de vidro laminado ou temperado, à escolha do fabricante, pois ambos são vidros de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O para-brisa tem de ser laminado. Quando quebra, os cacos ficam presos na camada plástica e o motorista ainda enxerga. Nas demais partes é que se pode usar temperado ou laminado (art. 3º da Res. 960 do Contran).",
+  "pegadinha": "Os dois são vidros de segurança, mas não servem para o mesmo lugar.",
+  "conhecimento": "Para-brisa: laminado. Outros vidros: temperado ou laminado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-06-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Falta de vidro",
+  "dificuldade": 5,
+  "raciocinio": "O vidro não existe → mau estado → art. 230, XVIII, grave.",
+  "enunciado": "Circular com o automóvel sem o vidro de uma das portas traseiras configura infração grave, com previsão de retenção do veículo para regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A falta de qualquer vidro de segurança cai no art. 230, XVIII, do CTB, que pune o veículo em mau estado: grave, multa e retenção (art. 21 da Res. 960 do Contran).",
+  "pegadinha": "Levar o caso ao art. 237, que é para o vidro presente, mas fora da especificação.",
+  "conhecimento": "Vidro faltando: art. 230, XVIII. Vidro em desacordo: art. 237.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-07-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Cortinas e persianas",
+  "dificuldade": 5,
+  "raciocinio": "Existe exceção → “qualquer dos vidros” é absoluto demais → falso.",
+  "enunciado": "Com o veículo em movimento, é proibido manter cortina fechada em qualquer dos vidros, ainda que haja retrovisores externos nos dois lados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proibição tem exceção: nas áreas que não são indispensáveis à direção, a cortina pode ficar fechada se houver retrovisores dos dois lados (art. 10, IV, da Res. 960 do Contran). É o caso dos vidros laterais de trás.",
+  "pegadinha": "A palavra “qualquer” apaga a exceção.",
+  "conhecimento": "Cortina fechada em movimento: só fora da área indispensável e com dois retrovisores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-20-07-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Adesivos",
+  "dificuldade": 5,
+  "raciocinio": "Área indispensável + adesivo → vedado, sem olhar tamanho ou conteúdo.",
+  "enunciado": "Colar um adesivo pequeno, sem propaganda, na área indispensável à dirigibilidade do vidro lateral dianteiro é conduta proibida, por menor que seja o adesivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nas áreas indispensáveis é vedada qualquer inscrição, adesivo, legenda ou símbolo (art. 10 da Res. 960 do Contran). A norma não abre exceção por tamanho nem por falta de propaganda.",
+  "pegadinha": "Procurar caráter publicitário. Ele não é requisito dessa proibição.",
+  "conhecimento": "Área indispensável: nenhum adesivo, com ou sem publicidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q36-1",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Conjunto vidro e película",
+  "dificuldade": 5,
+  "raciocinio": "Película escurece → tem de entrar na conta → item falso.",
+  "enunciado": "O mínimo de 70% de transmitância luminosa no para-brisa refere-se apenas ao vidro de fábrica, de modo que a película aplicada depois não entra na medição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O que precisa atingir 70% é o conjunto vidro e película. A medição é feita com a película aplicada, porque é assim que o motorista enxerga (Res. 960 do Contran).",
+  "pegadinha": "O vidro sozinho pode passar dos 70%, e a soma com a película ficar abaixo.",
+  "conhecimento": "Mede-se o conjunto vidro + película.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q36-2",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Para-brisa",
+  "dificuldade": 5,
+  "raciocinio": "Norma atual não separa por cor → 70% nos dois.",
+  "enunciado": "O limite mínimo de 70% de transmitância luminosa aplica-se ao para-brisa incolor e também ao colorido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra antiga separava 75% para o incolor e 70% para o colorido. A Res. 960 do Contran unificou: 70% para todo para-brisa e para as demais áreas indispensáveis à direção.",
+  "pegadinha": "Lembrar dos 75% do para-brisa incolor, que eram da norma revogada.",
+  "conhecimento": "Todo para-brisa: mínimo de 70%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-01-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Marcação dos vidros",
+  "dificuldade": 5,
+  "raciocinio": "17 = VIN completo; vidro = VIS → item falso.",
+  "enunciado": "A marcação obrigatória nos vidros do automóvel deve trazer os dezessete caracteres do VIN.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos vidros vai só o VIS, a última parte do VIN, com 8 caracteres (art. 9º da Res. 968 do Contran). Ele basta para ligar o vidro ao veículo, pois é a parte que separa um carro do outro na produção.",
+  "pegadinha": "Trocar o VIN inteiro (17) pela sua terceira seção (8).",
+  "conhecimento": "Vidros: VIS, com 8 caracteres.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-01-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Seções do VIN",
+  "dificuldade": 5,
+  "raciocinio": "Fabricante = 3 (menor); individualização = 8 (maior) → confere.",
+  "enunciado": "No número de identificação do veículo (VIN), a seção que identifica o fabricante é a mais curta, e a que distingue um veículo de outro na produção é a mais longa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O VIN tem 17 caracteres: WMI (3, fabricante), VDS (6, características) e VIS (8, individualiza o veículo). A menor é a do fabricante e a maior é a que individualiza.",
+  "pegadinha": "Confundir VDS, que descreve o modelo, com VIS, que separa cada unidade.",
+  "conhecimento": "WMI 3 + VDS 6 + VIS 8 = 17.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-02-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Ano-modelo",
+  "dificuldade": 5,
+  "raciocinio": "2025 + 1 = 2026 → 2027 passa do limite.",
+  "enunciado": "Um veículo fabricado em 2025 pode receber 2027 como ano-modelo, se o fabricante já tiver lançado a nova versão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ano-modelo só pode ser o ano anterior, o mesmo ou o seguinte ao de fabricação (art. 5º, § 4º, da Res. 968 do Contran). Para 2025, o máximo é 2026.",
+  "pegadinha": "O lançamento da versão nova não muda o limite de um ano.",
+  "conhecimento": "Ano-modelo: um ano antes, o mesmo ou um ano depois da fabricação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-02-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Décimo caractere",
+  "dificuldade": 5,
+  "raciocinio": "Posição 10 → ano-modelo → pode variar um ano em relação à fabricação.",
+  "enunciado": "O décimo caractere do VIN indica o ano-modelo do veículo, que pode ser diferente do seu ano de fabricação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A norma reserva a décima posição para o ano-modelo, em letra ou número. O ano de fabricação é gravado à parte, com 4 algarismos, perto do VIN (Res. 968 do Contran).",
+  "pegadinha": "Ler o décimo caractere como ano de fabricação.",
+  "conhecimento": "Décimo caractere = ano-modelo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-03-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Erro de gravação na fábrica",
+  "dificuldade": 5,
+  "raciocinio": "Erro do fabricante → ele mesmo corrige → A + RF.",
+  "enunciado": "O fabricante que percebe ter gravado errado o VIN pode corrigir o próprio erro: anula a gravação incorreta com a letra “A” no início e no fim e grava o número certo seguido de “RF”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 15 da Res. 968 do Contran. A sigla RF avisa que a remarcação veio da fábrica, e o “A” mostra que a gravação velha não vale mais.",
+  "pegadinha": "Trocar RF (erro de fábrica) por R (regravação por empresa credenciada) ou RM (motor remanufaturado).",
+  "conhecimento": "A = anulada. RF = corrigida pela fábrica. R = regravada por credenciada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-04-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Prazos na troca de peças",
+  "dificuldade": 5,
+  "raciocinio": "Motor é mais complexo de regularizar → prazo maior. O item diz o contrário.",
+  "enunciado": "O proprietário que troca o motor tem trinta dias para regularizar a nova numeração, e o que troca a caixa de câmbio tem sessenta dias para entregar a nota fiscal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os prazos estão invertidos. O motor tem 60 dias (art. 27 da Res. 968 do Contran), e o comprovante do câmbio vai em até 30 dias (art. 16).",
+  "pegadinha": "Os dois números existem na norma, só que trocados de lugar.",
+  "conhecimento": "Motor: 60 dias. Câmbio e outros agregados: 30 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-05-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Motor com número removido",
+  "dificuldade": 5,
+  "raciocinio": "Quem mandou regularizar foi o juiz → DJ/UF.",
+  "enunciado": "Motor com a numeração removida leva o veículo de imediato à autoridade policial. Se a regularização vier por ordem judicial, o cadastro recebe o diferencial DJ, seguido da sigla da unidade federativa, após o número do motor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Número removido é indício de crime, e o caso sai da esfera do trânsito (art. 31 da Res. 968 do Contran). Depois, o art. 32 separa os caminhos: DA para a liberação policial e DJ para a decisão do juiz.",
+  "pegadinha": "Trocar DA (via administrativa, polícia) por DJ (Justiça).",
+  "conhecimento": "DA = autoridade policial. DJ = decisão judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-06-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Número dado pelo órgão",
+  "dificuldade": 5,
+  "raciocinio": "2 + 7 = 9, em superfície virgem → confere com o art. 34.",
+  "enunciado": "O número de motor atribuído pelo órgão de trânsito é formado pela sigla da unidade federativa mais sete algarismos em sequência, gravados em superfície virgem do bloco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São 9 dígitos ao todo: 2 da sigla e 7 do sequencial (art. 34 da Res. 968 do Contran). A superfície virgem evita gravar por cima do número antigo e esconder uma fraude.",
+  "pegadinha": "Contar só os 7 algarismos e dizer que o número tem 7 dígitos.",
+  "conhecimento": "Número do órgão: UF (2) + sequencial (7) = 9.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-06-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Bloco raspado",
+  "dificuldade": 5,
+  "raciocinio": "Raspagem = suspeita de crime → perícia obrigatória → a nota não substitui.",
+  "enunciado": "Se o número original do motor foi raspado, a apresentação da nota fiscal do bloco dispensa a perícia policial antes da nova gravação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com a numeração removida de forma mecânica, a nova gravação só é autorizada depois de perícia da autoridade policial (art. 34, § 2º, da Res. 968 do Contran). A nota prova a compra, mas não explica a raspagem.",
+  "pegadinha": "A nota fiscal ajuda em outros casos, como o do bloco novo sem número.",
+  "conhecimento": "Número raspado: perícia antes da nova gravação, sempre.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-07-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Identificação do veículo",
+  "subassunto": "Troca de etiqueta",
+  "dificuldade": 5,
+  "raciocinio": "O item pula a vistoria e a concessionária → falso.",
+  "enunciado": "Danificada a etiqueta de identificação da coluna da porta, o dono deve pedir outra diretamente ao fabricante, que a entrega sem necessidade de vistoria do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Primeiro vem a vistoria. Depois, o órgão de registro dá uma autorização válida por 60 dias, e o pedido segue por uma concessionária da marca escolhida pelo dono (arts. 18 a 24 da Res. 968 do Contran).",
+  "pegadinha": "O fabricante é quem fornece a peça, mas não por pedido direto do dono.",
+  "conhecimento": "Troca de ETA: vistoria → autorização de 60 dias → concessionária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-08-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Placa só traseira",
+  "dificuldade": 5,
+  "raciocinio": "Na lista: quadriciclo e guindaste. Fora: caminhão-trator → duas placas.",
+  "enunciado": "Um quadriciclo e um guindaste registrados podem circular apenas com a placa traseira, mas um caminhão-trator precisa das placas dianteira e traseira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, da Res. 969 do Contran lista quem usa só a placa traseira, e nela estão o quadriciclo e o guindaste. O caminhão-trator fica fora da lista e segue a regra geral das duas placas.",
+  "pegadinha": "Achar que só os veículos de duas e três rodas dispensam a placa dianteira.",
+  "conhecimento": "Só traseira: rebocados, veículos de duas, três e quatro rodas do tipo moto, e guindastes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-08-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Placa só traseira",
+  "dificuldade": 5,
+  "raciocinio": "Rebocado → está na lista da placa única → regular.",
+  "enunciado": "O semirreboque com placa apenas na traseira está irregular, pois o veículo de carga rebocado deve ter placa nas duas extremidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reboques e semirreboques usam só a placa traseira (art. 2º, § 1º, da Res. 969 do Contran). A frente deles fica voltada para o veículo que puxa, e uma placa ali nem seria vista.",
+  "pegadinha": "A regra geral é de duas placas, mas os rebocados são exceção.",
+  "conhecimento": "Reboque e semirreboque: só placa traseira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-09-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "QR Code desgastado",
+  "dificuldade": 5,
+  "raciocinio": "Desgaste natural → fora da especificação → art. 221.",
+  "enunciado": "A placa cujo QR Code se desgastou com o tempo e não pode mais ser lido pelo aplicativo oficial configura infração de natureza média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O QR Code gasto, arranhado ou com defeito cai no art. 221 do CTB, infração média (art. 60 da Res. 969 do Contran). O dono tem de manter a placa em ordem, mesmo sem ter estragado nada de propósito.",
+  "pegadinha": "Pensar que, sem culpa, não há infração, ou que qualquer falha no QR Code é gravíssima.",
+  "conhecimento": "QR Code gasto: art. 221, média. Violado de propósito: art. 230, I, gravíssima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-09-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "QR Code raspado",
+  "dificuldade": 5,
+  "raciocinio": "Ato proposital → adulteração → art. 230, I, e não art. 221.",
+  "enunciado": "Raspar de propósito o QR Code da placa configura a mesma infração média aplicada à placa com o código desgastado pelo uso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Raspar é violar o lacre eletrônico da placa. O caso vai para o art. 230, I, do CTB: infração gravíssima, com remoção do veículo (art. 60 da Res. 969 do Contran).",
+  "pegadinha": "O resultado visível é o mesmo, um código ilegível. O que muda é a intenção.",
+  "conhecimento": "QR Code = lacre. Violação proposital: gravíssima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-10-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Segunda placa traseira",
+  "dificuldade": 5,
+  "raciocinio": "Segunda placa = caso do art. 56 → PIV obrigatória → item falso.",
+  "enunciado": "O dono de um automóvel que ainda usa a placa antiga, de três letras e quatro números, pode instalar uma segunda placa traseira desse mesmo modelo para o suporte de bicicletas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A necessidade de segunda placa traseira é um dos casos em que a troca para o modelo novo (PIV) é obrigatória (art. 56, § 1º, III, da Res. 969 do Contran). Não se emite mais placa antiga.",
+  "pegadinha": "A placa antiga continua válida no carro, mas não pode ser duplicada.",
+  "conhecimento": "Precisou da segunda placa → o veículo passa para a PIV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-10-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Placa encoberta",
+  "dificuldade": 5,
+  "raciocinio": "Encobriu parte + sem segunda placa → equivale a estar sem placa → gravíssima.",
+  "enunciado": "Comete infração gravíssima quem transporta bicicletas em suporte traseiro que encobre parte da placa do automóvel, sem instalar a segunda placa traseira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Basta encobrir uma parte. A Res. 969 do Contran leva o caso ao art. 230, IV, do CTB, o mesmo do veículo sem uma das placas: infração gravíssima, com remoção.",
+  "pegadinha": "Achar que só há infração quando a placa fica toda escondida.",
+  "conhecimento": "Placa traseira encoberta, no todo ou em parte, sem segunda placa: art. 230, IV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-11-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Placa perdida em viagem",
+  "dificuldade": 5,
+  "raciocinio": "Condutor pode pedir (sim) + outra UF (sim) → confere.",
+  "enunciado": "Durante viagem longe de casa, o condutor que não é dono do veículo perde a placa traseira. Ele próprio pode pedir a substituição na unidade federativa em que está circulando.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 25 da Res. 969 do Contran deixa o proprietário, o possuidor ou o condutor pedir a troca em qualquer unidade onde o veículo circule. Assim, ninguém precisa rodar irregular até em casa.",
+  "pegadinha": "Limitar o pedido ao dono ou ao local de registro do veículo.",
+  "conhecimento": "Extravio, furto ou roubo da placa: pede o dono, o possuidor ou o condutor, em qualquer UF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-12-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Troca obrigatória da placa",
+  "dificuldade": 5,
+  "raciocinio": "Novo dono, mesmo Município → fora da lista → placa antiga continua.",
+  "enunciado": "A venda do veículo a outro morador do mesmo Município obriga à troca da placa antiga pelo modelo novo de placa de identificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A mudança de dono dentro do mesmo Município não está entre os casos do art. 56 da Res. 969 do Contran. Exigem a troca: mudança de categoria, furto, extravio, roubo ou dano da placa, mudança de Município ou de UF e segunda placa.",
+  "pegadinha": "A venda exige novo CRV, e isso leva a pensar que exige também nova placa.",
+  "conhecimento": "Só a venda não obriga a trocar a placa antiga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-12-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Troca obrigatória da placa",
+  "dificuldade": 5,
+  "raciocinio": "Município diferente → caso do art. 56 → troca obrigatória.",
+  "enunciado": "A transferência do registro de um Município para outro, ainda que no mesmo estado, obriga o veículo com placa antiga a adotar o novo modelo de placa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A mudança de Município é um dos casos de troca obrigatória (art. 56, § 1º, da Res. 969 do Contran). A placa antiga trazia o nome do Município na tarjeta, que deixaria de ser verdadeiro.",
+  "pegadinha": "Achar que só a mudança de estado obriga à troca.",
+  "conhecimento": "Mudou de Município ou de UF: placa nova.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-13-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Placa de experiência",
+  "dificuldade": 5,
+  "raciocinio": "Outra UF → fora do alcance → livro não resolve.",
+  "enunciado": "A revendedora de veículos pode usar a placa de experiência em viagem de demonstração a outra unidade federativa, desde que anote a saída no livro de registro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A placa de experiência só vale nas vias da unidade federativa do órgão que a expediu (art. 42 da Res. 969 do Contran). A anotação no livro é obrigatória, mas não amplia essa área.",
+  "pegadinha": "O livro é mesmo exigido. O erro está no alcance da placa.",
+  "conhecimento": "PIV-Exp: só na UF que expediu.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-13-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Placa de fabricante",
+  "dificuldade": 5,
+  "raciocinio": "Lugar e hora livres (certo) + só técnicos (certo) → verdadeiro.",
+  "enunciado": "O uso da placa de fabricante em veículo de teste não depende de horário nem de região, mas a direção cabe só a técnicos ou engenheiros do fabricante ou de empresas parceiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 36 da Res. 969 do Contran libera o uso a qualquer hora e lugar, porque o teste precisa de condições variadas. Em troca, restringe quem dirige a pessoal técnico, com registro de nome, dia e hora.",
+  "pegadinha": "Juntar as regras: quem tem limite de área é a placa de experiência.",
+  "conhecimento": "PIV-Fab: sem limite de hora e lugar, com limite de quem dirige.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-14-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Veículo clonado",
+  "dificuldade": 5,
+  "raciocinio": "O Renavam antigo acumula atos do clone → precisa ser trocado também.",
+  "enunciado": "Comprovada a clonagem, o carro original recebe nova placa, mas mantém o mesmo número de Renavam, pois continua sendo o mesmo veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O original ganha um registro novo, com novo Renavam e nova placa. O registro antigo recebe “CL” no fim do VIN e do número do motor e é baixado por clonagem (art. 53 da Res. 969 do Contran).",
+  "pegadinha": "O carro é o mesmo, mas o número antigo ficou comprometido pelo clone.",
+  "conhecimento": "Clonagem: novo Renavam + nova placa; registro antigo com CL é baixado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-15-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Credenciamento de empresas",
+  "dificuldade": 5,
+  "raciocinio": "5 anos (certo) + “uma única vez” (sem base) → falso.",
+  "enunciado": "O credenciamento das empresas de placas de identificação vale por cinco anos e só pode ser renovado uma única vez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A validade é mesmo de 5 anos, mas a norma não limita o número de renovações, desde que a empresa mantenha os requisitos (Res. 969 do Contran).",
+  "pegadinha": "A primeira metade é verdadeira e dá confiança. O limite de uma renovação foi inventado.",
+  "conhecimento": "Credenciamento: 5 anos, renovável sem limite de vezes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-16-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Troca voluntária da placa",
+  "dificuldade": 5,
+  "raciocinio": "Mudança no segundo número (certo) + consulta pelas duas placas (certo) → verdadeiro.",
+  "enunciado": "Quem troca por vontade própria a placa antiga pelo modelo novo tem alterado apenas o segundo caractere numérico, e a combinação antiga continua servindo para consultas do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O segundo número vira letra, conforme o Anexo II da Res. 969 do Contran. Os caracteres antigos ficam no cadastro e no campo “placa anterior” do CRLV-e, e a consulta funciona pelas duas combinações.",
+  "pegadinha": "Trocar o segundo pelo primeiro número, ou achar que a combinação antiga é apagada.",
+  "conhecimento": "ABC-1234 vira ABC1C34: muda só o segundo número.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-17-1",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Livro da placa de experiência",
+  "dificuldade": 5,
+  "raciocinio": "Recusa está na lista do art. 49 → multa gravíssima.",
+  "enunciado": "O estabelecimento que se recusa a mostrar ao agente o livro de uso das placas de experiência sujeita-se à multa prevista para as infrações gravíssimas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 49 da Res. 969 do Contran trata da mesma forma a falta de escrituração, o atraso, a fraude e a recusa de mostrar o livro. Sem ele, não há como saber quem dirigia cada veículo.",
+  "pegadinha": "Achar que só a fraude é punida com a multa das gravíssimas.",
+  "conhecimento": "Livro sem escrituração, atrasado, fraudado ou não mostrado: multa das gravíssimas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-21-17-2",
+  "materia": "transito",
+  "aula": "transito-21",
+  "topico": "Placas de identificação",
+  "subassunto": "Livro da placa de experiência",
+  "dificuldade": 5,
+  "raciocinio": "Agente examina no local → levar contraria a norma → falso.",
+  "enunciado": "Durante a fiscalização da revendedora, o agente pode recolher o livro físico das placas de experiência e levá-lo para conferência na unidade policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As autoridades podem consultar o livro, mas não retirar os registros físicos do estabelecimento (Res. 969 do Contran). O livro precisa ficar ali para as anotações de cada saída.",
+  "pegadinha": "O poder de fiscalizar inclui examinar, mas não levar o livro embora.",
+  "conhecimento": "Livro da PIV-Exp: consulta sim, retirada não.",
+  "origem": "inedita"
  }
 ];

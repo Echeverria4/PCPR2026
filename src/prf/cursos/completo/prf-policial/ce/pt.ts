@@ -8743,5 +8743,945 @@ export const CE_PT: QuestaoCurso[] = [
   "pegadinha": "Inverter mentalmente qual lado é primitivo e qual é derivado durante a leitura de uma frase longa com dois exemplos contrapostos.",
   "conhecimento": "Em regra, substantivo de ação vem do verbo (regressiva), enquanto substantivo de objeto origina o verbo (sufixal).",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-03-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Justaposição × aglutinação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se há perda ou fusão de sons em cada palavra da lista, e não apenas se os radicais ainda são visíveis.",
+  "enunciado": "Os vocábulos “passatempo”, “girassol” e “aguardente” resultam do processo de composição por justaposição, uma vez que preservam integralmente os fonemas de seus radicais formadores, ainda que exijam ajuste ortográfico ou junção sem hífen.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “aguardente” nasce da junção de “água” com “ardente” e perde um som de “a”, além de ficar sob um único acento tônico. Quando há perda ou mudança de sons na junção dos elementos, o processo é a composição por aglutinação, e não por justaposição. Apenas “passatempo” e “girassol” são justaposições, pois em “girassol” a letra “s” é dobrada só por regra de escrita, sem perda de som.",
+  "pegadinha": "Misturar “girassol” (que parece alterado na escrita, mas é justaposição) com “aguardente” (que deixa ver os dois radicais, mas perde som e é aglutinação).",
+  "conhecimento": "Na justaposição não há perda nem alteração de fonemas; na aglutinação os elementos se fundem com perda sonora e um único acento tônico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-03-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Justaposição × aglutinação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se ambos os vocábulos sofreram fusão sonora e passaram a ter um único acento tônico, independentemente da facilidade de reconhecer a origem.",
+  "enunciado": "Tanto “embora” quanto “planalto” formam-se por composição por aglutinação, pois ambos resultam da fusão de elementos que sofreram perda fonética e passaram a subordinar-se a um único acento tônico, ainda que o reconhecimento dos vocábulos originais seja imediato em apenas um deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vocábulo “embora” vem da fusão da expressão “em boa hora”, com forte perda de sons, o que esconde sua origem à primeira vista. Já “planalto” nasce de “plano” mais “alto”, perdendo o som de “o” e reunindo tudo em um só acento tônico, embora os dois elementos continuem fáceis de identificar. Como ambos tiveram perda sonora na união, os dois exemplificam a aglutinação.",
+  "pegadinha": "A ressalva final sobre o reconhecimento imediato faz a frase parecer suspeita, mas justamente mostra que a aglutinação pode ser transparente (“planalto”) ou opaca (“embora”).",
+  "conhecimento": "A aglutinação caracteriza-se pela perda ou alteração fonética e pela subordinação a um único acento tônico, como em “embora”, “planalto” e “aguardente”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-04-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Derivação imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a primeira palavra muda de classe sem mudar a forma e se a segunda ganha sufixo para formar novo vocábulo.",
+  "enunciado": "Considerando o trecho: “Após o longo debate, o sim definitivo do comandante salvou o planejamento da operação”, julgue o item. O vocábulo “sim” exemplifica a derivação imprópria por assumir valor substantivo sem mudança de forma, ao passo que “planejamento” resulta de derivação sufixal, com acréscimo de morfema derivacional ao radical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No trecho, “sim” deixa de ser advérbio e passa a funcionar como substantivo por vir acompanhado do artigo “o” e do adjetivo “definitivo”, sem sofrer nenhuma mudança na sua forma. Essa troca de classe gramatical sem acréscimo de pedaços novos chama-se derivação imprópria. Já “planejamento” vem do verbo “planejar” com o acréscimo do sufixo “-mento”, configurando derivação sufixal.",
+  "pegadinha": "Juntar dois processos morfológicos diferentes no mesmo período para testar se o candidato confunde conversão (sem afixo) com derivação por sufixo.",
+  "conhecimento": "Na derivação imprópria a palavra muda de classe sem alterar sua forma; na derivação sufixal há acréscimo de sufixo após o radical.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-04-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Derivação imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar de termos restritivos (“somente”, “obrigatória”) e testar outros casos de mudança de classe sem alteração formal.",
+  "enunciado": "A derivação imprópria ocorre somente quando um verbo no infinitivo ou um advérbio passa a exercer função de substantivo mediante a anteposição obrigatória de artigo definido, como em “o olhar” e “o não”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A derivação imprópria acontece em qualquer troca de classe gramatical sem mudança na forma da palavra, e não apenas quando um verbo ou um advérbio vira substantivo. Um adjetivo pode atuar como advérbio sem nenhum artigo antes, como em “falar alto” ou “custar caro”, e um adjetivo também pode virar substantivo, como em “os inocentes”. Além disso, mesmo na substantivação, o artigo definido não é obrigatório, pois cabem outros determinantes, como em “um sim” ou “esse não”.",
+  "pegadinha": "Transformar o exemplo mais comum da derivação imprópria (artigo definido + verbo ou advérbio) em regra exclusiva e obrigatória.",
+  "conhecimento": "A derivação imprópria abrange diversas conversões de classe sem alteração formal, incluindo adjetivos usados como advérbios ou substantivos e substantivações com vários determinantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-05-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Morfemas do verbo",
+  "dificuldade": 5,
+  "raciocinio": "Separar com precisão radical, vogal temática e tema antes de conferir as duas desinências verbais.",
+  "enunciado": "Na forma verbal “venderíamos”, o segmento “vend-” corresponde ao tema verbal, “-e-” atua como vogal de ligação, “-ria-” indica modo e tempo e “-mos” assinala número e pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na forma “venderíamos”, o pedaço “vend-” é apenas o radical, que guarda o sentido básico do verbo, enquanto o tema é a junção do radical com a vogal temática (“vende-”). Além disso, o “-e-” não é vogal de ligação, e sim a vogal temática que identifica a segunda conjugação. Apenas a parte final da afirmação acerta ao classificar “-ria-” (modo e tempo) e “-mos” (número e pessoa).",
+  "pegadinha": "Acertar as duas desinências no final da frase para baixar a guarda e esconder a troca de “radical” por “tema” e de “vogal temática” por “vogal de ligação” no começo.",
+  "conhecimento": "No verbo, o radical traz a base de sentido, a vogal temática indica a conjugação e a soma dos dois forma o tema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-05-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Morfemas do verbo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o tema inclui a vogal temática da 3ª conjugação e se a ordem das desinências (modo-tempo antes de número-pessoa) está preservada.",
+  "enunciado": "Na forma verbal “partiríamos”, o segmento “parti-” constitui o tema — formado pela união do radical com a vogal temática da terceira conjugação —, enquanto “-ria-” e “-mos” exercem, respectivamente, as funções de desinência modo-temporal e desinência número-pessoal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No verbo “partiríamos”, o radical é “part-” e o “-i-” é a vogal temática dos verbos da terceira conjugação; juntos, eles formam o tema “parti-”. Em seguida, “-ria-” marca o futuro do pretérito do indicativo (modo e tempo) e “-mos” indica a primeira pessoa do plural (número e pessoa). Todas as classificações e a ordem dos elementos correspondem exatamente à estrutura verbal.",
+  "pegadinha": "Apresentar “parti-” como tema pode parecer erro para quem confunde tema com radical e espera ver apenas “part-”.",
+  "conhecimento": "A estrutura canônica da forma verbal segue a ordem tema (radical + vogal temática) + desinência modo-temporal + desinência número-pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-06-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Vogal temática e gênero",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, na análise mórfica descritiva, o masculino não tem desinência própria e apenas o feminino recebe a marca “-a”.",
+  "enunciado": "Na análise mórfica descritiva, a vogal final “-o” de “cachorro” funciona como vogal temática — e não como desinência de gênero masculino, que não possui marca própria —, ao passo que o “-a” de “cantora” constitui desinência de gênero feminino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na análise estrutural da língua portuguesa, o gênero masculino não recebe uma desinência específica, funcionando como a forma básica sem marca. Por isso, o “-o” final de “cachorro” é classificado como vogal temática nominal, e não como marca de masculino. Já em “cantora”, o “-a” acrescentado a “cantor” existe justamente para indicar o feminino, sendo desinência de gênero.",
+  "pegadinha": "A simetria intuitiva faz parecer que “-o” marca o masculino assim como “-a” marca o feminino, levando o candidato a rejeitar um item verdadeiro.",
+  "conhecimento": "Na análise mórfica dos nomes, o masculino é o termo não marcado, o “-o” átono final atua como vogal temática e o “-a” em oposição ao masculino é desinência de gênero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-06-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Vogal temática e gênero",
+  "dificuldade": 5,
+  "raciocinio": "Testar se o substantivo admite flexão de gênero: sem par masculino, a vogal final “-a” é vogal temática, não desinência.",
+  "enunciado": "Nos vocábulos “cantora” e “mesa”, a vogal final “-a” desempenha a mesma função morfológica, atuando em ambos os casos como desinência de gênero feminino, assim como ocorre com o “-a-” em verbos da primeira conjugação, que identifica a classe flexional do verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “cantora”, o “-a” é desinência de gênero feminino porque flexiona o substantivo “cantor” para o feminino. Em “mesa”, porém, não existe uma forma masculina correspondente; o gênero é próprio da palavra, e o “-a” final funciona apenas como vogal temática nominal. Embora a parte final sobre o “-a-” dos verbos da primeira conjugação seja verdadeira, a equiparação entre “cantora” e “mesa” torna a afirmação falsa.",
+  "pegadinha": "Usar dois substantivos femininos terminados em “-a” e fechar o período com uma informação verdadeira sobre os verbos para disfarçar o erro na classificação de “mesa”.",
+  "conhecimento": "Só há desinência de gênero feminino quando o “-a” estabelece oposição de flexão (cantor/cantora); em nomes de gênero único como “mesa”, o “-a” é vogal temática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-07-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Hibridismo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a origem linguística de cada radical da lista para detectar o vocábulo cujos dois elementos vêm do mesmo idioma.",
+  "enunciado": "Assim como “automóvel” e “sociologia”, o vocábulo “fotografia” constitui exemplo de hibridismo, visto que todos eles são formados pela reunião de radicais eruditos provenientes de línguas clássicas distintas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O hibridismo exige que os pedaços da palavra venham de línguas diferentes, como ocorre em “automóvel” (grego e latim) e em “sociologia” (latim e grego). Já “fotografia” junta dois radicais vindos da mesma língua, ambos de origem grega: um com sentido de luz e outro com sentido de escrita ou registro. Por reunir elementos de um único idioma, “fotografia” não é um hibridismo.",
+  "pegadinha": "Inserir uma palavra erudita com aparência parecida à de “sociologia”, mas cujos dois radicais pertencem à mesma língua clássica.",
+  "conhecimento": "Hibridismo ocorre apenas quando se combinam elementos de línguas diferentes (automóvel, sociologia, televisão, burocracia), não em compostos eruditos de uma só língua (fotografia, democracia).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-07-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Hibridismo",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar o critério definidor do hibridismo (origem etimológica mista) e confirmar a origem heterogênea dos dois exemplos citados.",
+  "enunciado": "O hibridismo define-se pela heterogeneidade etimológica dos elementos formadores da palavra — e não pela exclusão de outros processos morfológicos —, razão pela qual “automóvel” e “televisão” combinam elementos de línguas distintas no mesmo vocábulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Classificar uma palavra como híbrida significa olhar para a origem diferente de seus pedaços, e isso não impede que ela também seja analisada como composição ou derivação. Tanto “automóvel” quanto “televisão” reúnem um primeiro elemento de origem grega (“auto-” e “tele-”) e um segundo elemento de origem latina (“móvel” e “visão”). Por isso, a definição e os dois exemplos estão plenamente adequados.",
+  "pegadinha": "O uso de vocabulário técnico (“heterogeneidade etimológica”) e a ressalva sobre outros processos morfológicos podem induzir o candidato a achar que hibridismo exclui composição ou derivação.",
+  "conhecimento": "O hibridismo diz respeito à mistura de elementos de idiomas diferentes e pode coexistir com processos de composição ou de derivação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-08-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Abreviatura, sigla e símbolo",
+  "dificuldade": 5,
+  "raciocinio": "Checar ponto, maiúscula e plural em cada abreviatura e em cada símbolo de unidade de medida do trecho.",
+  "enunciado": "Considere o trecho de relatório: “A viatura percorreu 120 km até o posto, onde o cel. conferiu as págs. 12 e 13 do volume às 10 h. e registrou a apreensão de 50 kg de carga.” O emprego das abreviaturas e dos símbolos de unidade de medida nesse trecho está integralmente de acordo com a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As abreviaturas “cel.” e “págs.” levam ponto abreviativo e estão grafadas de modo adequado, assim como os símbolos “120 km” e “50 kg”, escritos em minúsculas, sem ponto e sem plural. Contudo, “h” também é símbolo de unidade de tempo, e símbolos nunca recebem ponto abreviativo. O registro correto seria “10 h”, sem ponto, o que invalida a afirmação.",
+  "pegadinha": "Acertar quatro ocorrências difíceis (“120 km”, “cel.”, “págs.”, “50 kg”) e esconder um único ponto indevido em “10 h.” no meio da frase.",
+  "conhecimento": "Abreviaturas levam ponto e admitem plural (cel., págs.), enquanto símbolos de unidades de medida dispensam ponto e nunca vão para o plural (km, kg, h, m).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-08-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Abreviatura, sigla e símbolo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o plural de siglas usa apenas “s” minúsculo sem apóstrofo e se o símbolo “kg” permanece invariável e sem ponto.",
+  "enunciado": "Na frase “As CPIs analisaram relatórios sobre 300 kg de mercadorias apreendidas e 40 CNHs retidas em fiscalizações”, o plural das siglas e a invariabilidade do símbolo de massa atendem integralmente às convenções da norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na língua padrão, siglas formam o plural simplesmente com o acréscimo da letra “s” minúscula ao final, sem apóstrofo e sem ponto, como em “CPIs” e “CNHs”. Já “kg” é o símbolo oficial do quilograma, que deve ser escrito em letras minúsculas, sem ponto abreviativo e sem marca de plural, mesmo após um número grande como “300”. Portanto, todas as formas da frase seguem as regras vigentes.",
+  "pegadinha": "O candidato habituado ao erro comum do apóstrofo em siglas (“CPI's”, “CNH's”) ou ao “Kg” com maiúscula tende a desconfiar da frase correta.",
+  "conhecimento": "Siglas recebem “s” minúsculo no plural sem apóstrofo; o símbolo de quilograma grafa-se “kg”, em minúsculas, sem ponto e sem plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-09-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Processos de derivação",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o teste de retirada isolada de cada afixo para separar parassíntese de derivação prefixal e sufixal.",
+  "enunciado": "Os vocábulos “deslealdade” e “enraivecer” formam-se pelo mesmo processo morfológico — a derivação parassintética —, uma vez que ambos apresentam acréscimo de prefixo e de sufixo a um radical primitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ter prefixo e sufixo ao mesmo tempo não basta para caracterizar a derivação parassintética. Em “enraivecer”, o prefixo “en-” e o sufixo “-ecer” precisam entrar juntos porque não existem “enraiva” nem “raivecer”, caracterizando a parassíntese. Já em “deslealdade”, existem isoladamente tanto “desleal” quanto “lealdade”, o que comprova tratar-se de derivação prefixal e sufixal, e não parassintética.",
+  "pegadinha": "A justificativa final é verdadeira (ambas têm prefixo e sufixo), mas omite a exigência de simultaneidade que define a parassíntese.",
+  "conhecimento": "Na parassíntese, retirar o prefixo ou o sufixo gera forma inexistente; na derivação prefixal e sufixal, ao menos uma forma intermediária existe na língua.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-09-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Processos de derivação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir verbo substantivado sem perda de forma (derivação imprópria) de substantivo de ação formado por redução do verbo (derivação regressiva).",
+  "enunciado": "Considerando o trecho: “O olhar atento do agente foi decisivo no combate ao crime organizado”, julgue o item. Embora os vocábulos “olhar” e “combate” tenham origem verbal e atuem como substantivos, o primeiro resulta de derivação imprópria, por manter intacta a forma do infinitivo, enquanto o segundo decorre de derivação regressiva, caracterizada pela redução estrutural do verbo de origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No trecho, “olhar” passa de verbo para substantivo graças ao artigo “o”, conservando exatamente a mesma forma do infinitivo, o que define a derivação imprópria. Por outro lado, “combate” indica uma ação e nasce do verbo “combater” pela perda da terminação verbal, o que caracteriza a derivação regressiva ou deverbal. Assim, os dois substantivos de origem verbal resultam de processos diferentes.",
+  "pegadinha": "Como ambos os substantivos derivam de verbos e aparecem na mesma frase, quem não verifica se houve perda de forma tende a enquadrar os dois no mesmo processo.",
+  "conhecimento": "Na derivação imprópria não há mudança formal (“o olhar”); na derivação regressiva o substantivo de ação nasce da redução de um verbo (“combater” → “combate”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a04-10-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Flexão × derivação",
+  "dificuldade": 5,
+  "raciocinio": "Analisar todos os elementos acrescentados após o radical em cada palavra, sem se deixar enganar apenas pelo “-s” de plural no final.",
+  "enunciado": "Em “cantoras” e “pedreiros”, os segmentos finais acrescentados aos radicais desempenham papel estritamente flexional, limitando-se a indicar variações gramaticais de gênero e de número sem criar novas palavras no léxico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “cantoras”, os acréscimos “-a” (feminino) e “-s” (plural) apenas flexionam o substantivo “cantor”, sem formar uma palavra nova. Já em “pedreiros”, embora exista o “-s” de plural no fim, antes dele há o sufixo derivacional “-eiro”, que transforma “pedra” no nome de uma profissão (“pedreiro”). Como esse sufixo cria uma nova palavra no léxico, o acréscimo em “pedreiros” não é apenas flexional.",
+  "pegadinha": "Colocar “pedreiros” no plural para que o “-s” final chame a atenção e faça o candidato ignorar o sufixo derivacional “-eiro” logo antes.",
+  "conhecimento": "Flexão marca gênero, número ou categorias verbais sem criar novo verbete; derivação acrescenta afixos que formam novas palavras no vocabulário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q6-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Perífrase: “nos braços de Morfeu” é dormir",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o recurso estilístico (rodeio caracterizador no lugar do termo direto) e confirmar o sentido ligado ao deus mitológico dos sonhos.",
+  "enunciado": "Considerando o trecho: “Após doze horas de plantão intenso, João deitou-se e, em poucos minutos, entregou-se aos braços de Morfeu”, julgue o item. A expressão “aos braços de Morfeu” configura uma perífrase empregada para designar o ato de dormir, substituindo a denominação direta por uma referência caracterizadora ligada ao universo dos sonhos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A perífrase consiste em trocar uma palavra ou ação direta por uma expressão descritiva que a identifica por uma marca conhecida. Na mitologia clássica, Morfeu representa o deus dos sonhos; por isso, entregar-se aos seus braços significa adormecer. Tanto a classificação da figura quanto a interpretação de sentido estão perfeitamente alinhadas ao contexto.",
+  "pegadinha": "Testar se o candidato conhece o significado exato da expressão mitológica e se distingue a perífrase de outras figuras de linguagem.",
+  "conhecimento": "Perífrase é a substituição de um nome ou ação por uma expressão caracterizadora; “estar nos braços de Morfeu” equivale a dormir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q6-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Perífrase: “nos braços de Morfeu” é dormir",
+  "dificuldade": 5,
+  "raciocinio": "Conferir individualmente o sentido de cada perífrase mencionada, pois uma costuma estar certa para mascarar o erro da outra.",
+  "enunciado": "Considerando o trecho: “Durante o festival dedicado à sétima arte, o espectador exausto acabou caindo nos braços de Morfeu antes mesmo do desfecho da sessão”, julgue o item. As expressões “sétima arte” e “braços de Morfeu” constituem perífrases que substituem, respectivamente, a referência direta ao cinema e a uma situação de entusiasmo e diversão intensa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, ambas as expressões são perífrases, e “sétima arte” refere-se ao cinema. Contudo, “cair nos braços de Morfeu” significa dormir ou pegar no sono, ideia reforçada no próprio trecho pela palavra “exausto”, e não viver um momento de entusiasmo ou diversão. A inversão do sentido da segunda expressão torna a assertiva falsa.",
+  "pegadinha": "Acertar a classificação das duas figuras e o referente da primeira (“sétima arte” = cinema) para esconder a troca de sentido na segunda expressão.",
+  "conhecimento": "“Sétima arte” é perífrase para o cinema, enquanto “braços de Morfeu” remete ao sono e ao ato de dormir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q7-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Comparação: o traço que une os dois termos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a presença de termos comparativos explícitos e identificar a qualidade real partilhada pelos dois elementos em cada imagem.",
+  "enunciado": "Considerando o trecho: “As mãos calejadas do operário pareciam feitas de pedra, mas sua voz soava suave como uma carícia”, julgue o item. O período apresenta duas comparações explícitas cujos fundamentos semânticos — isto é, os traços que aproximam os elementos comparados — correspondem, respectivamente, à rigidez ou aspereza e à delicadeza, e não às dimensões físicas da mão nem à ideia de massagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho traz duas comparações marcadas por elementos comparativos explícitos: o verbo “pareciam” e a conjunção “como”. Ao aproximar “mãos calejadas” e “pedra”, o traço comum é a dureza ou a aspereza, e não o tamanho; já ao aproximar “voz suave” e “carícia”, o ponto de contato é a delicadeza, e não a ideia literal de massagem. Desse modo, tanto a identificação das figuras quanto o motivo semântico de cada uma estão adequados.",
+  "pegadinha": "As negações no final da frase dão aparência de extrapolação ou pegadinha, mas apenas descartam associações equivocadas sobre o motivo da comparação.",
+  "conhecimento": "A comparação usa termo comparativo explícito (como, parecer) e apoia-se em um atributo comum inferido pelo contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q10-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Família de palavras: “paciente” não vem de “paz”",
+  "dificuldade": 5,
+  "raciocinio": "Checar a origem do radical de cada vocábulo sem se deixar levar pela semelhança de som ou pela proximidade de uso cotidiano.",
+  "enunciado": "Os vocábulos “paz”, “pacífico” e “paciente” são cognatos — isto é, integram a mesma família de palavras —, visto que derivam de um mesmo radical latino associado à ideia de calma e ausência de conflito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Palavras cognatas precisam compartilhar o mesmo radical de origem, e não apenas sons parecidos. Enquanto “paz” e “pacífico” vêm do latim “pax” (ligado à ideia de paz), “paciente” nasce de outro verbo latino, “pati”, que significa sofrer ou suportar — a mesma origem de “paciência” e “padecer”. Logo, “paciente” não integra a família de “paz”.",
+  "pegadinha": "Aproximar “pacífico” e “paciente” pela aparência do início “pac-” e pela ideia cotidiana de tranquilidade, escondendo que os radicais etimológicos são distintos.",
+  "conhecimento": "Palavras cognatas (da mesma família) compartilham o mesmo radical etimológico; “paz” e “pacífico” vêm de “pax”, enquanto “paciente” vem de “pati”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q10-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Significação das palavras",
+  "subassunto": "Família de palavras: “paciente” não vem de “paz”",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o critério etimológico (radical comum) mesmo quando o significado atual parece distante do termo primitivo.",
+  "enunciado": "Apesar do distanciamento semântico no uso contemporâneo, “lunático” pertence à mesma família de palavras de “lua” e “lunar”, assim como “desterrar” é cognato de “terra” e “terreno”, pois o pertencimento a uma família lexical define-se pelo compartilhamento de um mesmo radical de origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma família de palavras reúne vocábulos que nascem do mesmo radical, ainda que o sentido mude bastante ao longo do tempo. “Lunático” vem do mesmo radical latino de “lua” e “lunar” (“luna”), por conta da antiga crença de que a lua afetava o comportamento humano. Da mesma forma, “desterrar” (expulsar da própria terra) conserva o radical de “terra” e “terreno”.",
+  "pegadinha": "Levar o candidato a rejeitar o item por achar que “lunático” (louco) e “desterrar” (banir) se distanciaram demais de “lua” e “terra” para serem cognatos.",
+  "conhecimento": "O critério de família de palavras é o radical comum, e não a proximidade imediata de significado no uso atual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q5-1",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Formação de palavras",
+  "subassunto": "Prefixo des- (negação ou reversão)",
+  "dificuldade": 5,
+  "raciocinio": "Retirar o segmento “des-” de cada vocábulo e confirmar se resta uma base existente cujo sentido é negado ou revertido.",
+  "enunciado": "Considerando o trecho: “Medidas de fiscalização rigorosas buscam desestimular a desordem viária e coibir desmandos, evitando que atos administrativos regulares sejam desconstituídos”, julgue o item. Em “desestimular”, “desordem”, “desmandos” e “desconstituídos”, o segmento inicial “des-” atua como prefixo derivacional com valor de negação, oposição ou reversão da ideia expressa pela base.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em todas as quatro palavras, retirar o prefixo “des-” revela uma base independente na língua: “estimular”, “ordem”, “mandos” e “constituídos”. O acréscimo do prefixo inverte, nega ou desfaz o sentido original de cada uma dessas bases — como tirar o estímulo, negar a ordem ou desfazer o que foi constituído. Por isso, trata-se de derivação prefixal legítima nos quatro casos.",
+  "pegadinha": "A presença de “desmandos” (menos transparente no dia a dia) e “desconstituídos” (termo técnico) pode gerar dúvida sobre a existência do prefixo em toda a série.",
+  "conhecimento": "O prefixo “des-” indica negação, oposição ou ação contrária quando se une a uma base autônoma da língua.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q5-2",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Formação de palavras",
+  "subassunto": "Prefixo des- (negação ou reversão)",
+  "dificuldade": 5,
+  "raciocinio": "Listar todas as palavras do trecho que começam com “des-” e testar se esse segmento é mesmo prefixo em cada uma delas.",
+  "enunciado": "Considerando o trecho: “Desde a criação da norma, o órgão combate a desordem e pune a prática desses desmandos nas rodovias”, julgue o item. Todas as palavras iniciadas pela sequência “des-” no trecho são formadas por derivação prefixal, uma vez que esse morfema acrescenta valor negativo ou restritivo às respectivas bases.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora “desordem” e “desmandos” tragam o prefixo “des-” com valor de negação ou oposição, o trecho também contém “Desde” e “desses”, que apenas começam com as mesmas letras. “Desde” é uma preposição inteira, sem prefixo, e “desses” resulta da contração da preposição “de” com o pronome “esses”. Assim, nem toda palavra iniciada por “des-” no texto decorre de derivação prefixal.",
+  "pegadinha": "Usar “Todas” para incluir falsas ocorrências do prefixo (“Desde” e “desses”) ao lado de ocorrências verdadeiras (“desordem” e “desmandos”) no mesmo trecho.",
+  "conhecimento": "Sequência inicial idêntica não garante derivação prefixal: “desde” é preposição primitiva e “desses” é contração de preposição com pronome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-01-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Tipo predominante em trecho misto",
+  "dificuldade": 5,
+  "raciocinio": "Confira se os verbos no pretérito imperfeito apenas ambientam a cena enquanto o pretérito perfeito faz os fatos avançarem no tempo.",
+  "enunciado": "Considerando o trecho: “Naquela madrugada, a equipe saiu do posto às quatro horas. A neblina cobria a serra, e a pista estava escorregadia. Perto do quilômetro 80, os agentes avistaram a carreta tombada, desviaram o tráfego e chamaram o socorro.”, julgue o item. Embora o segundo período interrompa a progressão temporal para caracterizar o cenário por meio de verbos no pretérito imperfeito, a tipologia predominante no trecho é a narrativa, sustentada pela sucessão cronológica de ações expressas no pretérito perfeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No segundo período, os verbos no pretérito imperfeito (“cobria” e “estava”) congelam a cena para retratar como a serra e a pista se encontravam, formando uma pequena descrição. Mesmo assim, o foco principal do texto é contar ações que acontecem uma após a outra no tempo (“saiu”, “avistaram”, “desviaram” e “chamaram”), todas no pretérito perfeito. Quando descrição e narração aparecem juntas, classifica-se o trecho pelo tipo que predomina, que aqui é o narrativo.",
+  "pegadinha": "Desconfiar da afirmação por ela admitir uma pausa descritiva no meio da narração ou citar os tempos verbais exatos.",
+  "conhecimento": "Uma sequência descritiva no pretérito imperfeito pode aparecer dentro de uma narração sem alterar o predomínio narrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-02-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos textuais",
+  "subassunto": "Injunção com verbos no infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a finalidade do trecho é orientar o comportamento do leitor, independentemente de o verbo estar no imperativo ou no infinitivo.",
+  "enunciado": "Considerando o trecho de uma cartilha para motoristas: “Reduzir a velocidade. Acender os faróis baixos. Manter distância do veículo à frente.”, julgue o item. A ausência de formas verbais no modo imperativo impede a classificação do trecho como predominantemente injuntivo, razão pela qual o emprego do infinitivo impessoal atribui às frases caráter expositivo, voltado apenas à apresentação impessoal de condutas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O modo imperativo é muito comum em textos injuntivos, mas não é obrigatório. Em cartilhas, manuais e receitas, o infinitivo impessoal (“Reduzir”, “Acender”, “Manter”) cumpre exatamente a mesma função de orientar o leitor sobre o que fazer. Como o objetivo central das frases é guiar a conduta do motorista, e não explicar um assunto, o trecho continua sendo predominantemente injuntivo.",
+  "pegadinha": "Associar o texto injuntivo exclusivamente ao modo imperativo e confundir o uso do infinitivo com linguagem expositiva.",
+  "conhecimento": "A injunção se define pela finalidade de orientar ou instruir o leitor e pode ser construída com verbos no imperativo ou no infinitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-03-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto e indireto",
+  "subassunto": "Discurso indireto livre",
+  "dificuldade": 5,
+  "raciocinio": "Observe se existe um verbo de dizer subordinando a fala do personagem ou se o pensamento dele se funde diretamente à narrativa.",
+  "enunciado": "Considerando o trecho: “O agente olhou o relógio e suspirou. Mais duas horas de plantão. Será que a chuva pararia antes do amanhecer? Ajeitou a capa e voltou à pista.”, julgue o item. O período “Será que a chuva pararia antes do amanhecer?” exemplifica o discurso indireto, uma vez que a voz do personagem é incorporada ao relato do narrador sem uso de travessão ou aspas, sendo introduzida pela conjunção subordinativa “que”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dúvida pertence ao agente e entra no meio da narração sem aspas, sem travessão e sem verbo de dizer (como “perguntou se”). Essa fusão direta entre a voz do narrador e o pensamento do personagem caracteriza o discurso indireto livre, e não o discurso indireto comum. Além disso, a palavra “que” faz parte da expressão de dúvida “Será que”, não funcionando como conjunção subordinativa ligada a um verbo de fala.",
+  "pegadinha": "Ver a palavra “que” e a ausência de travessão ou aspas e concluir que se trata de discurso indireto subordinado.",
+  "conhecimento": "No discurso indireto livre, falas ou pensamentos do personagem surgem mesclados à narração sem verbo de dizer nem sinais de separação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-04-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto e indireto",
+  "subassunto": "Passagem do direto ao indireto",
+  "dificuldade": 5,
+  "raciocinio": "Confira todos os ajustes exigidos na passagem para o indireto: pessoa verbal, tempo do verbo e palavras de lugar e tempo.",
+  "enunciado": "Considerando o trecho: “— Eu voltarei aqui amanhã — disse o motorista ao agente.”, julgue o item. Na transposição dessa fala para o discurso indireto, preservando-se o sentido e a correção gramatical, impõe-se a conversão do futuro do presente em futuro do pretérito e o ajuste dos dêiticos espaciais e temporais, resultando em “O motorista disse ao agente que voltaria ali no dia seguinte.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao passar uma fala do discurso direto para o indireto com o verbo introdutor no passado (“disse”), é preciso adaptar a pessoa, o tempo verbal e as palavras que apontam para o lugar e o tempo da fala (os chamados dêiticos). Assim, “Eu voltarei” (futuro do presente em primeira pessoa) passa para “voltaria” (futuro do pretérito em terceira pessoa), “aqui” vira “ali” e “amanhã” vira “no dia seguinte”. Todos esses ajustes foram aplicados corretamente na frase proposta.",
+  "pegadinha": "Estranhar o termo técnico “dêiticos” ou achar que a mudança simultânea de verbo, lugar e tempo exagerou na reescrita.",
+  "conhecimento": "Na passagem do discurso direto ao indireto, ajustam-se a pessoa, o tempo verbal (futuro do presente para futuro do pretérito) e as referências de lugar e tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-05-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Dissertação",
+  "subassunto": "Modalizador em texto expositivo",
+  "dificuldade": 5,
+  "raciocinio": "Separe uma palavra isolada que revela sentimento do autor da finalidade principal do texto, que é informar ou convencer.",
+  "enunciado": "Considerando o trecho: “O número de acidentes, infelizmente, subiu 5% no último ano, segundo o boletim do órgão. Os motociclistas respondem por quase metade dos casos.”, julgue o item. Embora o advérbio modalizador “infelizmente” explicite um posicionamento avaliativo de quem escreve, tal marca subjetiva não descaracteriza o predomínio da tipologia expositiva no trecho, cuja finalidade central permanece informativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A palavra “infelizmente” é um modalizador, ou seja, um termo que deixa escapar a avaliação ou o sentimento de quem escreve sobre o fato. Mesmo com esse toque de subjetividade, o trecho não defende uma tese nem apresenta argumentos para convencer o leitor de uma opinião. Seu objetivo central continua sendo apenas informar dados do boletim, o que mantém o predomínio da tipologia expositiva.",
+  "pegadinha": "Acreditar que qualquer palavra com carga opinativa ou emocional transforma automaticamente o texto em dissertativo-argumentativo.",
+  "conhecimento": "Modalizadores avaliativos podem surgir em textos expositivos sem alterar a finalidade informativa predominante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-06-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Gêneros textuais",
+  "subassunto": "Relação entre tipo e gênero",
+  "dificuldade": 5,
+  "raciocinio": "Lembre qual conceito forma uma lista pequena e fechada (tipo) e qual forma uma lista imensa e em constante criação (gênero).",
+  "enunciado": "A respeito da distinção entre tipos e gêneros textuais, julgue o item. Enquanto os gêneros textuais constituem um conjunto limitado de sequências definidas por propriedades linguísticas estáveis, os tipos textuais formam um inventário aberto e dinâmico, que se amplia conforme surgem novas necessidades comunicativas na sociedade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação inverte exatamente as definições dos dois conceitos. Os tipos textuais é que formam um conjunto pequeno e estável de modos de organizar a linguagem (narração, descrição, exposição, argumentação e injunção). Já os gêneros textuais são inúmeros, dinâmicos e mudam conforme as necessidades do dia a dia social, como notícias, relatórios, ofícios e mensagens digitais.",
+  "pegadinha": "Inversão limpa de conceitos gêmeos, atribuindo ao gênero a definição do tipo e ao tipo a definição do gênero.",
+  "conhecimento": "Tipos textuais formam um conjunto limitado de sequências linguísticas; gêneros textuais formam um conjunto aberto ligado às práticas sociais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-14-07-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Dissertação",
+  "subassunto": "Recursos do desenvolvimento",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o número citado no trecho mede um fenômeno (estatística) ou apenas qualifica a experiência de quem fala (autoridade).",
+  "enunciado": "Considerando o trecho: “Reduzir a velocidade salva vidas. Para a chefe da perícia, com vinte anos de estrada, quase toda colisão grave que ela atendeu teria sido evitada com um pouco mais de cautela.”, julgue o item. O primeiro período atua como tópico frasal do parágrafo, sendo sustentado, no período seguinte, pelo recurso de dados estatísticos, evidenciado pela quantificação exata do tempo em que as colisões graves foram registradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira frase realmente funciona como tópico frasal, pois resume a ideia central do parágrafo. Porém, o segundo período não apresenta dados estatísticos sobre acidentes: o número “vinte anos” apenas indica o tempo de experiência profissional da chefe da perícia. O recurso usado para sustentar a ideia é o argumento de autoridade, apoiado na opinião de uma especialista no assunto.",
+  "pegadinha": "Acertar a função do tópico frasal no início e induzir o candidato a confundir o número “vinte anos” com dado estatístico.",
+  "conhecimento": "Tópico frasal é a frase-síntese do parágrafo; a opinião de um especialista experiente configura argumento de autoridade, não estatística.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-006-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Injunção e exposição versus narração",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie ações que acontecem numa história com personagens de instruções e efeitos técnicos gerais.",
+  "enunciado": "Considerando o trecho: “Antes de iniciar a viagem, confira a calibragem dos pneus, inclusive a do estepe, sempre com os pneus frios. A pressão recomendada pelo fabricante costuma vir indicada na coluna da porta do motorista ou no manual do veículo. Pneus com pressão abaixo da indicada aquecem mais, desgastam-se de forma irregular e aumentam o consumo de combustível.”, julgue o item. A presença do marcador temporal “Antes de iniciar a viagem” e o encadeamento de ações no último período (“aquecem”, “desgastam-se” e “aumentam”) caracterizam a organização predominantemente narrativa do trecho, marcada por sucessão cronológica de acontecimentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora haja uma expressão de tempo (“Antes de iniciar a viagem”) e verbos que indicam processos (“aquecem”, “desgastam-se”, “aumentam”), o texto não narra fatos vividos por personagens. O primeiro período orienta o leitor sobre o que fazer (injunção), e os demais explicam informações técnicas e consequências da pressão baixa (exposição). Uma lista de efeitos físicos gerais não forma uma história nem caracteriza narração.",
+  "pegadinha": "Tomar um marcador temporal de instrução e uma enumeração de efeitos físicos como sinais de sequência narrativa.",
+  "conhecimento": "Narração relata fatos concretos numa linha do tempo com personagens; instruções e relações gerais de causa e efeito pertencem à injunção e à exposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-006-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Trecho injuntivo e trecho expositivo no mesmo texto",
+  "dificuldade": 5,
+  "raciocinio": "Analise a função separada de cada período: o primeiro manda ou orienta, e os outros dois informam onde conferir e por que fazê-lo.",
+  "enunciado": "Considerando o trecho: “Antes de iniciar a viagem, confira a calibragem dos pneus, inclusive a do estepe, sempre com os pneus frios. A pressão recomendada pelo fabricante costuma vir indicada na coluna da porta do motorista ou no manual do veículo. Pneus com pressão abaixo da indicada aquecem mais, desgastam-se de forma irregular e aumentam o consumo de combustível.”, julgue o item. O trecho articula tipologias distintas ao inaugurar-se com uma sequência injuntiva, voltada à orientação direta do leitor, seguida por períodos de natureza expositiva que especificam o meio de cumprimento da instrução e explicam as consequências técnicas de seu descumprimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, o verbo no imperativo (“confira”) dirige-se diretamente ao leitor para orientar uma conduta, o que define a sequência injuntiva. Em seguida, o segundo período informa onde encontrar a pressão correta, e o terceiro explica o que acontece quando os pneus rodam murchos (aquecimento, desgaste e maior consumo). Esses dois períodos finais são expositivos porque informam e explicam causas e consequências que sustentam a instrução inicial.",
+  "pegadinha": "Achar que o último período descreve os pneus em vez de expor relações de causa e consequência, ou duvidar da mistura de dois tipos num texto curto.",
+  "conhecimento": "Um mesmo texto pode combinar uma sequência injuntiva inicial com sequências expositivas que dão o meio e a razão para seguir a orientação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-007-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Marcas da descrição: estados simultâneos, sem avanço no tempo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as ações citadas mudam a situação do início ao fim ou se apenas se repetem como parte do retrato do ambiente.",
+  "enunciado": "Considerando o trecho: “A sala do protocolo era estreita e comprida. Pelas duas janelas altas entrava uma luz amarelada, que mal alcançava o balcão. Atrás dele, três servidores se revezavam entre o telefone e as pilhas de pastas, e o relógio da parede, parado havia meses, marcava sempre dez e quinze.”, julgue o item. Ainda que apresente verbo de ação (“se revezavam”) e referência temporal (“parado havia meses”), o trecho mantém caráter predominantemente descritivo, uma vez que retrata estados e ações habituais simultâneos, sem progressão cronológica que altere a cena inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho funciona como uma fotografia da sala do protocolo, mostrando características e situações que ocorrem ao mesmo tempo. O verbo “se revezavam” indica uma rotina que se repetia continuamente no ambiente, e “parado havia meses” apenas detalha o estado do relógio, sem criar um enredo. Como nenhum acontecimento transforma a situação do começo ao fim do parágrafo, predomina a descrição.",
+  "pegadinha": "Pensar que a presença de um verbo de ação (“se revezavam”) ou de uma marca de tempo (“havia meses”) basta para transformar descrição em narração.",
+  "conhecimento": "A descrição admite ações habituais e simultâneas no pretérito imperfeito, desde que não haja progressão temporal que transforme a situação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-008-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Heterogeneidade tipológica dos gêneros",
+  "dificuldade": 5,
+  "raciocinio": "Atenção ao verbo “prescinde” (dispensa) e à regra de que um gênero pode misturar tipos diferentes, prevalecendo o predominante.",
+  "enunciado": "A respeito da relação entre gêneros e sequências tipológicas, julgue o item. Um mesmo gênero textual, como o relatório de acidente, prescinde de exclusividade tipológica, podendo articular sequências narrativas e descritivas em seu interior, hipótese em que a tipologia do texto é identificada pela sequência predominante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “prescinde” significa “dispensa” ou “não precisa de”. De fato, um gênero concreto como o relatório de acidente não precisa ficar preso a um único tipo textual: ele costuma narrar como o acidente ocorreu e descrever os veículos e o local. Quando diferentes sequências convivem no mesmo texto, a classificação tipológica observa qual delas predomina.",
+  "pegadinha": "Confundir “prescinde” (dispensa) com “exige” e julgar a afirmação como errada por causa do vocabulário técnico.",
+  "conhecimento": "Os gêneros textuais são tipologicamente heterogêneos, podendo combinar várias sequências sob o critério da predominância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-008-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Mesmo tipo predominante não implica mesmo gênero",
+  "dificuldade": 5,
+  "raciocinio": "Separe a semelhança de tipo textual (injunção) da identidade de gênero, que depende da função social e da esfera de circulação.",
+  "enunciado": "A respeito da classificação de textos em tipos e gêneros, julgue o item. Por compartilharem o predomínio da sequência injuntiva e a orientação prática voltada à execução de etapas pelo leitor, a receita culinária e o manual de instruções constituem variações de um mesmo gênero textual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa, pois tanto a receita culinária quanto o manual de instruções usam principalmente o tipo injuntivo para guiar o leitor passo a passo. No entanto, ter o mesmo tipo predominante não faz dois textos pertencerem ao mesmo gênero. Receita e manual são gêneros distintos, porque circulam em situações sociais diferentes e possuem estruturas e finalidades próprias.",
+  "pegadinha": "Partir de uma premissa verdadeira (ambos são predominantemente injuntivos) para puxar uma conclusão falsa (pertencem ao mesmo gênero).",
+  "conhecimento": "Gêneros diferentes podem compartilhar o mesmo tipo textual predominante sem deixarem de ser gêneros distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-058-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Narração predominante em registro de ocorrência",
+  "dificuldade": 5,
+  "raciocinio": "Não confunda linguagem neutra e impessoal com exposição: verifique se o texto explica um conceito geral ou relata fatos em sequência.",
+  "enunciado": "Considerando o trecho de um registro de ocorrência: “Por volta das 14h, a equipe abordou um caminhão-baú branco, com a lona lateral rasgada e a placa traseira parcialmente encoberta por barro. O condutor desceu, apresentou a habilitação e informou que vinha de um depósito na cidade vizinha. Durante a vistoria, os agentes encontraram, sob a carga declarada, quarenta caixas de cigarros sem nota fiscal. Diante disso, o veículo foi retido e o condutor, encaminhado à delegacia.”, julgue o item. Embora o primeiro período incorpore uma sequência descritiva voltada à caracterização do veículo, a impessoalidade e a ausência de juízo de valor do redator conferem ao trecho natureza predominantemente expositiva, destinada apenas a informar dados objetivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O primeiro período traz mesmo detalhes descritivos do caminhão, mas ser impessoal e neutro não transforma o texto em expositivo. A exposição explica assuntos ou conceitos gerais, enquanto este trecho conta acontecimentos concretos um após o outro (“abordou”, “desceu”, “apresentou”, “encontraram”, “foi retido”), alterando a situação inicial. Por relatar fatos encadeados no tempo, o registro de ocorrência é predominantemente narrativo.",
+  "pegadinha": "Associar neutralidade e linguagem formal de relatório à tipologia expositiva, ignorando a sequência temporal de acontecimentos.",
+  "conhecimento": "A objetividade não define a exposição; um relato neutro de acontecimentos em ordem cronológica é predominantemente narrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-059-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Dissertativo-expositivo sobre riscos sem defesa de tese",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o texto apenas explica uma relação física de causa e efeito ou se defende uma opinião sobre o que deveria ser feito.",
+  "enunciado": "Considerando o trecho: “O cinto de segurança prende o corpo ao banco e distribui a força da freada brusca pelo tórax e pela bacia, as partes mais resistentes do esqueleto. Sem ele, o passageiro do banco traseiro é lançado para a frente e pode atingir quem está sentado à sua frente.”, julgue o item. Ao evidenciar o risco de o passageiro sem cinto ser arremessado contra quem viaja à sua frente, o texto assume caráter predominantemente dissertativo-argumentativo, valendo-se de informações técnicas como prova para defender uma tese.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Citar uma consequência perigosa não basta para tornar um texto argumentativo. O trecho limita-se a explicar como o cinto funciona no corpo e o que ocorre fisicamente sem ele, sem emitir juízo de valor nem defender uma proposta sobre o que deveria mudar. Como a finalidade principal é apenas explicar e informar, predomina o tipo dissertativo-expositivo.",
+  "pegadinha": "Confundir a explicação de um risco real com a defesa persuasiva de uma tese argumentativa.",
+  "conhecimento": "O texto dissertativo-expositivo pode apresentar riscos e efeitos técnicos sem se tornar argumentativo, desde que não defenda uma tese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-059-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Dissertativo-argumentativo com avaliação e tese conclusiva",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a opinião avaliativa do autor (“Engano perigoso”, “deveria ser”) e veja se o risco citado serve de argumento para a conclusão.",
+  "enunciado": "Considerando o trecho: “Ainda há quem acredite que o banco de trás dispensa o cinto. Engano perigoso: numa colisão, quem viaja atrás sem cinto vira projétil dentro do carro. Por isso, a fiscalização do cinto no banco traseiro deveria ser tão rigorosa quanto a do banco da frente.”, julgue o item. O trecho classifica-se como predominantemente dissertativo-argumentativo, uma vez que emprega marcas avaliativas e a explicação do risco em colisões como estratégia para sustentar a tese conclusiva introduzida pela expressão “Por isso”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Diferentemente de um texto meramente informativo, aqui o autor toma posição clara ao julgar a ideia contrária como “Engano perigoso” e defender o que “deveria ser” feito. O risco de o passageiro virar projétil funciona como argumento para convencer o leitor da tese final, introduzida por “Por isso” (que a fiscalização no banco traseiro precisa ter o mesmo rigor). Essa estrutura voltada ao convencimento define o tipo dissertativo-argumentativo.",
+  "pegadinha": "Ver a explicação sobre o que acontece numa colisão e classificar o texto como expositivo, deixando de notar a tese e a avaliação do autor.",
+  "conhecimento": "No texto dissertativo-argumentativo, explicações e dados servem de argumentos para sustentar a opinião (tese) defendida pelo autor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-060-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Injuntivo instrucional versus prescritivo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte-se o que acontece se o leitor não seguir o texto: há punição obrigatória (prescritivo) ou apenas conselho de segurança (injuntivo)?",
+  "enunciado": "Considerando o trecho: “Antes de pegar a estrada, descanse bem. Em viagens longas, faça uma pausa a cada duas horas e, se sentir sono, pare num local seguro.”, julgue o item. Em razão do emprego direto de verbos no modo imperativo (“descanse”, “faça” e “pare”), o trecho enquadra-se especificamente como texto prescritivo, pois impõe condutas obrigatórias cujo descumprimento acarreta sanção ao motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos estão mesmo no modo imperativo, mas a forma de ordem não cria, por si só, uma obrigação legal com castigo. O trecho apenas recomenda boas práticas para uma viagem segura: quem ignora os conselhos corre risco, mas não sofre punição formal prevista no texto. Por aconselhar sem impor sanção coercitiva, trata-se de texto injuntivo instrucional, e não prescritivo.",
+  "pegadinha": "Confundir o tom direto do modo imperativo com obrigatoriedade coercitiva própria do texto prescritivo.",
+  "conhecimento": "Enquanto o texto injuntivo instrucional recomenda ou orienta condutas, o prescritivo impõe regras obrigatórias vinculadas a sanção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-060-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Texto prescritivo sem uso do modo imperativo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a regra cria obrigação com penalidade, mesmo usando verbos no presente do indicativo em terceira pessoa.",
+  "enunciado": "Considerando o trecho: “O motorista profissional não pode dirigir por mais de cinco horas e meia seguidas sem descanso. Quem descumpre a regra fica sujeito a multa e à retenção do veículo até completar o tempo de descanso.”, julgue o item. Apesar de empregar verbos no presente do indicativo em terceira pessoa e prescindir do modo imperativo, o trecho apresenta caráter prescritivo, por estabelecer regra coercitiva associada a sanções em caso de descumprimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo escrito em terceira pessoa com verbos no presente do indicativo (“pode”, “descumpre”, “fica”) e sem nenhum verbo no imperativo (“prescindir” significa dispensar), o texto impõe uma proibição obrigatória. Além disso, prevê punições claras para quem desobedece, como multa e retenção do veículo. A presença de norma obrigatória com sanção é exatamente o que define o caráter prescritivo.",
+  "pegadinha": "Exigir verbos no imperativo para reconhecer o caráter prescritivo ou se confundir com o sentido do verbo “prescindir”.",
+  "conhecimento": "Textos prescritivos, como leis e regulamentos, costumam dispensar o imperativo e se definem pela imposição de regras com sanção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-061-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Descrição objetiva versus subjetiva em relatório",
+  "dificuldade": 5,
+  "raciocinio": "Teste cada adjetivo retirado: ele expressa opinião pessoal (deve sair) ou um estado físico que qualquer pessoa vê (deve ficar)?",
+  "enunciado": "Considerando o trecho de um relatório de vistoria: “O ônibus estava num estado lamentável: os bancos, rasgados e imundos, tinham espuma exposta, e a saída de emergência, para espanto de todos, não abria.”, julgue o item. Para adequar o texto à descrição estritamente objetiva sem perda de informações verificáveis, devem-se eliminar os adjetivos “lamentável”, “rasgados” e “imundos”, além da expressão “para espanto de todos”, reduzindo o registro a “Os bancos do ônibus tinham espuma exposta, e a saída de emergência não abria.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, “lamentável”, “imundos” e “para espanto de todos” exprimem impressões pessoais de quem escreve e precisam ser retirados de um relatório técnico. Contudo, o adjetivo “rasgados” não é opinião: descreve um defeito físico concreto que qualquer pessoa pode conferir olhando para os bancos. Ao eliminar “rasgados”, a reescrita perde um dado verificável importante da vistoria.",
+  "pegadinha": "Incluir um adjetivo objetivo (“rasgados”) no meio de uma lista de termos subjetivos para induzir a exclusão de todos os adjetivos.",
+  "conhecimento": "Na descrição objetiva, eliminam-se adjetivos avaliativos e comentários pessoais, preservando-se todas as características físicas verificáveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-062-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Narrador observador versus narrador onisciente",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o narrador em terceira pessoa mostra apenas o que se vê de fora ou se entra na mente do personagem.",
+  "enunciado": "Considerando o trecho: “O caminhoneiro reduziu a marcha ao avistar o posto da PRF. Sabia que o tacógrafo denunciaria as horas seguidas ao volante e, por um instante, pensou em seguir direto. A lembrança da filha, que o esperava em casa naquela noite, fez com que acionasse a seta e entrasse no pátio.”, julgue o item. Por relatar os acontecimentos em terceira pessoa sem integrar a cena como personagem, o narrador caracteriza-se como observador, limitando-se a registrar comportamentos perceptíveis de fora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O narrador realmente conta a história em terceira pessoa e não participa da cena como personagem. Entretanto, ele não se limita ao que seria visível de fora: revela o que se passa na mente do motorista ao dizer que ele “sabia” do tacógrafo, “pensou” em seguir direto e agiu movido pela “lembrança da filha”. O narrador externo que conhece pensamentos e sentimentos íntimos é o onisciente, e não o observador.",
+  "pegadinha": "Acertar que a narração está em terceira pessoa fora da história e concluir automaticamente que se trata de narrador observador.",
+  "conhecimento": "Tanto o narrador observador quanto o onisciente narram em terceira pessoa, mas apenas o onisciente acessa pensamentos e sentimentos dos personagens.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-063-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Concessão versus tese no texto argumentativo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o par “É verdade que… Ainda assim…”: o que vem primeiro é o limite admitido (concessão), e o que vem depois é a tese.",
+  "enunciado": "Considerando o trecho: “É verdade que o radar fixo, sozinho, não resolve a violência no trânsito: muitos motoristas freiam diante do equipamento e voltam a acelerar logo depois. Ainda assim, ele precisa continuar nas rodovias. Nos trechos em que foi instalado, o número de mortes caiu de forma consistente, e nenhum outro meio de fiscalização funciona vinte e quatro horas por dia.”, julgue o item. O primeiro período enuncia a tese central do autor acerca da limitação do radar fixo, ao passo que a locução “Ainda assim” introduz uma concessão secundária que relativiza o argumento principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação inverte o papel das duas primeiras frases do parágrafo. A expressão “É verdade que” introduz uma concessão, isto é, um limite que o autor admite antes de defender a própria opinião. A tese central aparece logo depois de “Ainda assim”, quando o autor afirma que o radar precisa continuar nas rodovias, posição defendida pelos argumentos do último período.",
+  "pegadinha": "Assumir que a primeira frase do texto é sempre a tese principal, invertendo concessão e tese.",
+  "conhecimento": "Estruturas como “É verdade que… Ainda assim…” colocam primeiro a concessão (ponto contrário admitido) e depois a tese realmente defendida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-063-2",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Tese, concessão e argumentos de sustentação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se admitir um ponto fraco torna o texto neutro ou se reforça a argumentação antes da tese e de seus argumentos.",
+  "enunciado": "Considerando o trecho: “É verdade que o radar fixo, sozinho, não resolve a violência no trânsito: muitos motoristas freiam diante do equipamento e voltam a acelerar logo depois. Ainda assim, ele precisa continuar nas rodovias. Nos trechos em que foi instalado, o número de mortes caiu de forma consistente, e nenhum outro meio de fiscalização funciona vinte e quatro horas por dia.”, julgue o item. O reconhecimento inicial de uma limitação do equipamento não confere caráter neutro ou expositivo ao texto, operando como estratégia concessiva que prepara a afirmação da tese — a manutenção dos radares —, sustentada em seguida por dois argumentos distintos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Admitir uma falha ou um limite do radar no início não torna o texto neutro, porque o autor logo toma partido ao defender que o equipamento precisa permanecer nas rodovias. Esse movimento de reconhecer parcialmente o lado contrário chama-se concessão e fortalece a credibilidade da tese. Em seguida, o último período sustenta essa posição com dois argumentos distintos: a queda consistente de mortes e o funcionamento ininterrupto durante vinte e quatro horas.",
+  "pegadinha": "Pensar que citar um ponto negativo e pontos positivos transforma o texto em uma exposição imparcial sem tomada de posição.",
+  "conhecimento": "A concessão é um recurso argumentativo em que o autor admite uma objeção para depois reafirmar sua tese com argumentos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-011-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Descrição com verbo no passado",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o verbo no passado indica um evento em sequência (narração) ou apenas um estado permanente que caracteriza alguém (descrição).",
+  "enunciado": "Considerando o trecho: “O suspeito tinha estatura mediana, cabelos curtos e uma cicatriz visível na face esquerda.”, julgue o item. Apesar de o verbo “tinha” situar o enunciado no passado, o trecho é predominantemente descritivo, pois se limita a elencar traços físicos simultâneos e estáticos do indivíduo, sem encadeamento de ações que promovam avanço temporal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Estar no passado não transforma uma frase em narração. O verbo “tinha” está no pretérito imperfeito, tempo muito usado na descrição para retratar como uma pessoa ou coisa era em determinado momento. Como o trecho apenas enumera características físicas que existiam ao mesmo tempo (estatura, cabelos e cicatriz), sem contar nenhuma ação em sequência, trata-se de descrição.",
+  "pegadinha": "Achar que o emprego de verbo no passado indica automaticamente sucessão temporal narrativa.",
+  "conhecimento": "A descrição no passado emprega frequentemente o pretérito imperfeito para retratar atributos simultâneos sem progressão de eventos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-012-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Transposição para o discurso indireto",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o tempo verbal da locução (“vou confessar”) foi ajustado ao passado do verbo introdutor (“disse”) e do advérbio (“naquele momento”).",
+  "enunciado": "Considerando o trecho: “— Vou confessar tudo agora — disse o suspeito.”, julgue o item. A transposição dessa fala para o discurso indireto, preservando a correlação temporal e o ajuste das referências dêiticas ao relato no passado, é corretamente efetuada em “O suspeito disse que vai confessar tudo naquele momento.”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na reescrita proposta, a expressão de tempo “agora” foi corretamente trocada por “naquele momento”, mas o verbo da fala não foi adaptado ao passado. Como o verbo que introduz o relato está no passado (“disse”), a locução “vou confessar” (presente com sentido de futuro imediato) deve passar para o passado correspondente, ficando “iria confessar” (ou “ia confessar”). Manter “vai confessar” gera ainda choque direto com “naquele momento”, que aponta para um instante já passado.",
+  "pegadinha": "Ajustar corretamente o advérbio de tempo (“agora” para “naquele momento”) para distrair o leitor do erro no tempo verbal (“vai” em vez de “iria”).",
+  "conhecimento": "Ao passar uma fala ao discurso indireto com verbo introdutor no passado, o presente do indicativo com valor de futuro converte-se em futuro do pretérito ou pretérito imperfeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-065-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Adjetivos avaliativos versus observáveis em relatório técnico",
+  "dificuldade": 5,
+  "raciocinio": "Separe adjetivos que dependem do gosto ou repulsa do observador dos adjetivos que registram cor ou estado físico verificável.",
+  "enunciado": "Considerando o trecho de um relatório técnico: “O imóvel tinha dois quartos e uma cozinha. As paredes, imundas e repugnantes, exibiam manchas escuras próximas ao rodapé, e a janela dos fundos estava aberta.”, julgue o item. Embora “imundas”, “repugnantes”, “escuras” e “aberta” desempenhem papel caracterizador na sequência descritiva, apenas os dois primeiros revelam juízo de valor subjetivo inadequado ao gênero relatório técnico, enquanto os dois últimos traduzem atributos objetivamente observáveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Todos os quatro termos citados caracterizam elementos do imóvel dentro de uma descrição, mas não têm o mesmo grau de objetividade. “Imundas” e “repugnantes” mostram nojo e julgamento pessoal do redator, o que foge da imparcialidade exigida em um relatório técnico. Já “escuras” (cor das manchas) e “aberta” (estado físico da janela) descrevem fatos concretos que qualquer observador pode confirmar.",
+  "pegadinha": "Desconfiar da palavra restritiva “apenas” ou acreditar que todo adjetivo em um relatório traz carga subjetiva.",
+  "conhecimento": "Nem todo adjetivo é subjetivo: relatórios técnicos admitem adjetivos descritivos verificáveis e rejeitam adjetivos avaliativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-pt-a02-01-1",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Tipos e gêneros textuais",
+  "subassunto": "Expositivo com processo técnico e dado estatístico",
+  "dificuldade": 5,
+  "raciocinio": "Observe se as etapas descrevem um funcionamento geral sem personagens e se o percentual apenas informa sem sustentar uma opinião.",
+  "enunciado": "Considerando o trecho: “O radar fixo mede a velocidade por sensores instalados no asfalto. Quando o veículo passa acima do limite, uma câmera fotografa a placa e a imagem segue para o órgão de trânsito, que confere os dados antes de emitir a notificação. No último ano, segundo o órgão, 4% das imagens foram descartadas por falta de nitidez.”, julgue o item. Nem o encadeamento das etapas operacionais do equipamento configura narração, nem a menção ao percentual de imagens descartadas converte o trecho em argumentativo, razão pela qual predomina a tipologia dissertativo-expositiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sequência de ações (“mede”, “passa”, “fotografa”, “segue”, “confere”) explica como o sistema funciona de modo geral, sem personagens nem história específica, o que afasta a narração. Da mesma forma, o dado de 4% apenas acrescenta uma informação objetiva atribuída ao órgão, sem servir de prova para defender uma opinião controversa. Como o texto se dedica integralmente a explicar um processo e informar um resultado em terceira pessoa, predomina a tipologia dissertativo-expositiva.",
+  "pegadinha": "Cair na estrutura negativa dupla (“Nem… nem…”) achando que etapas em sequência geram narração ou que percentuais geram argumentação.",
+  "conhecimento": "A exposição pode apresentar o passo a passo de um processo técnico e dados estatísticos informativos sem se tornar narração ou argumentação.",
+  "origem": "inedita"
  }
 ];

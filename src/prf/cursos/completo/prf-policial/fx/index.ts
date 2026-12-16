@@ -3602,5 +3602,485 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Acertar o valor de intensidade na primeira frase e achar que “o como” continua advérbio de modo apenas por lembrar a ideia de maneira.",
   "conhecimento": "Precedido de determinante (como artigo), o vocábulo “como” passa à classe de substantivo, deixando de ser advérbio.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-01",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Período composto",
+  "subassunto": "Coordenação, subordinação e período misto",
+  "dificuldade": 5,
+  "raciocinio": "Identificar todas as orações e verificar se alguma depende sintaticamente de outra antes de classificar o período.",
+  "enunciado": "No período “A viatura parou no acostamento quando a neblina fechou a pista, mas o condutor manteve o alerta ligado”, há três orações organizadas em um período composto exclusivamente por coordenação, porque todas apresentam verbos flexionados e sentido completo quando lidas em sequência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O período tem mesmo três orações, organizadas em torno dos verbos “parou”, “fechou” e “manteve”, mas nem todas são independentes entre si. A oração “quando a neblina fechou a pista” depende sintaticamente da primeira, marcando o tempo da ação, o que a torna subordinada. Como o período reúne uma oração subordinada e outra ligada por coordenação (“mas o condutor manteve o alerta ligado”), trata-se de um período composto misto, e não exclusivamente coordenado.",
+  "pegadinha": "A presença da conjunção coordenativa “mas” e de três verbos flexionados leva a ignorar a oração subordinada temporal no meio do período.",
+  "conhecimento": "Período composto misto combina orações coordenadas (independentes) e subordinadas (dependentes sintaticamente de outra).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-02",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicação verbal",
+  "subassunto": "Verbo intransitivo com predicativo formando predicado verbo-nominal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o verbo indica ação física ou estado antes de classificá-lo como de ligação ou intransitivo.",
+  "enunciado": "Na frase “O inspetor andou apressado pelo pátio durante a vistoria”, o verbo “andou” indica deslocamento físico, atuando como intransitivo, razão pela qual o predicado da oração é verbo-nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “andar” só funciona como verbo de ligação quando expressa estado, como em “ele anda cansado”. Na frase apresentada, “andou pelo pátio” mostra a ação concreta de caminhar, sendo portanto um verbo intransitivo com sentido completo. Como o termo “apressado” atribui uma característica ao sujeito durante essa ação, o predicado reúne um núcleo verbal e um núcleo nominal, formando um predicado verbo-nominal.",
+  "pegadinha": "Muitos memorizam “andar” como verbo de ligação fixo e classificam o predicado automaticamente como nominal sem observar o sentido de movimento.",
+  "conhecimento": "Verbos como “andar”, “ficar” e “continuar” só são de ligação quando indicam estado; quando expressam ação acompanhada de predicativo, formam predicado verbo-nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-03",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complementos verbais",
+  "subassunto": "Substituição de objeto direto e objeto indireto por pronomes pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Separar o complemento sem preposição (objeto direto) do complemento com preposição (objeto indireto) para conferir qual deles foi trocado pelo pronome.",
+  "enunciado": "Em “O chefe comunicou o novo roteiro aos motoristas”, a substituição do objeto direto pelo pronome oblíquo adequado produz a estrutura “O chefe comunicou-lhes o novo roteiro”, mantendo-se a função sintática original do termo substituído.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No período, quem comunica algo a alguém usa dois complementos: “o novo roteiro” (sem preposição, objeto direto) e “aos motoristas” (com preposição, objeto indireto). Na reescrita “O chefe comunicou-lhes o novo roteiro”, a frase está bem construída, porém o pronome “lhes” substituiu o objeto indireto (“aos motoristas”), e não o objeto direto. Para trocar o objeto direto, o pronome adequado seria “o”, resultando em “O chefe comunicou-o aos motoristas”.",
+  "pegadinha": "A reescrita proposta está gramaticalmente certa, o que distrai da troca falsa de rótulo entre objeto direto e objeto indireto.",
+  "conhecimento": "O pronome “lhe(s)” substitui objeto indireto, enquanto os pronomes “o, a, lo, la, no, na” exercem função de objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-04",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Colocação dos termos na oração",
+  "subassunto": "Ordem indireta com predicativo anteposto ao sujeito",
+  "dificuldade": 5,
+  "raciocinio": "Reorganizar a frase na ordem direta (sujeito + verbo + predicativo) para confirmar a função de cada termo e o tipo de predicado.",
+  "enunciado": "A frase “Ficou impecável a sinalização da rodovia após o reparo” está estruturada em ordem indireta, com o predicativo do sujeito anteposto ao sujeito, sem que essa inversão altere a classificação do predicado como nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na ordem direta, a frase ficaria “A sinalização da rodovia ficou impecável após o reparo”, seguindo a sequência sujeito, verbo e predicativo. Ao colocar “Ficou impecável” antes do sujeito “a sinalização da rodovia”, o período assume a ordem indireta ou inversa. Essa mudança de posição não muda o papel sintático dos termos: “ficou” segue como verbo de ligação de estado e “impecável” como predicativo do sujeito, mantendo o predicado nominal.",
+  "pegadinha": "A inversão do sujeito e a presença do adjunto adverbial “após o reparo” levam a duvidar se o predicado continua sendo nominal.",
+  "conhecimento": "A inversão da ordem direta não altera a função sintática dos termos nem a classificação do predicado nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-05",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto",
+  "subassunto": "Diferença entre aposto resumidor e aposto distributivo",
+  "dificuldade": 5,
+  "raciocinio": "Observar se o pronome condensa toda a lista em uma palavra (resumidor) ou retoma cada termo separadamente (distributivo).",
+  "enunciado": "Em “Cones, coletes e lanternas, tudo foi conferido antes da saída da equipe”, o termo “tudo” funciona como aposto distributivo, pois retoma separadamente cada elemento citado anteriormente por meio de pronome.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “tudo” não separa nem reparte os itens listados antes dela; ao contrário, ela reúne “cones, coletes e lanternas” em um único pronome indefinido. Esse papel de condensar uma sequência anterior caracteriza o aposto resumidor ou recapitulativo, que exige pontuação antes do pronome. O aposto distributivo, por sua vez, retoma elementos separadamente com demonstrativos como “este” e “aquele”.",
+  "pegadinha": "O enunciado usa a ideia verdadeira de retomada por pronome para trocar o nome técnico de aposto resumidor pelo de aposto distributivo.",
+  "conhecimento": "O aposto resumidor condensa uma sequência com pronomes indefinidos como “tudo”, “nada” ou “nenhum”; o distributivo separa os termos retomados com demonstrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-06",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto",
+  "subassunto": "Aposto oracional sem conjunção integrante",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o trecho explicativo após os dois-pontos contém verbo, independentemente de começar ou não pela conjunção “que”.",
+  "enunciado": "No período “O protocolo exige uma única providência: isolar imediatamente a área do sinistro”, o trecho após os dois-pontos constitui aposto oracional, classificação que se mantém mesmo com a ausência da conjunção integrante “que”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O segmento “isolar imediatamente a área do sinistro” esclarece exatamente qual é a “única providência” mencionada antes dos dois-pontos, cumprindo a função de aposto. Como há um verbo em seu interior (“isolar”), esse aposto forma uma oração e recebe o nome de aposto oracional. Embora costume aparecer com a conjunção integrante “que”, ele também pode vir sem conectivo, com o verbo no infinitivo.",
+  "pegadinha": "Associar aposto oracional apenas às construções introduzidas pela conjunção “que” leva a descartar a forma sem conectivo no infinitivo.",
+  "conhecimento": "O aposto oracional possui verbo em sua estrutura e pode ocorrer com a conjunção integrante “que” ou sem conectivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações subordinadas adjetivas",
+  "subassunto": "Oração adjetiva reduzida de particípio e preposição antes de pronome relativo",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o particípio pode ser desenvolvido em “que foram...” e conferir qual verbo exige a preposição antes do pronome relativo.",
+  "enunciado": "No período “Os veículos apreendidos no pátio pertencem a condutores com cujas justificativas a perícia não concordou”, há duas orações subordinadas adjetivas: a primeira está na forma reduzida de particípio e a segunda exige a preposição “com” antes do pronome relativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho “apreendidos no pátio” restringe o sentido de “veículos” e equivale a “que foram apreendidos no pátio”, configurando uma oração subordinada adjetiva reduzida de particípio. Já “com cujas justificativas a perícia não concordou” qualifica “condutores” e constitui uma segunda oração adjetiva, agora desenvolvida. Nela, a preposição “com” é obrigatória antes do pronome relativo “cujas” porque quem concorda ou não concorda sempre concorda com algo.",
+  "pegadinha": "A ausência de pronome relativo na primeira oração e a preposição deslocada antes de “cujas” na segunda escondem que ambas são subordinadas adjetivas.",
+  "conhecimento": "As orações adjetivas podem aparecer em forma reduzida (como de particípio) ou desenvolvida, e exigem preposição antes do pronome relativo quando o verbo subordinado a pede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações subordinadas substantivas",
+  "subassunto": "Oração subordinada substantiva agente da passiva versus completiva nominal",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se a oração principal está na voz passiva e se a oração subordinada indica quem praticou a ação verbal.",
+  "enunciado": "No período “O laudo pericial foi contestado por quem presenciou a colisão”, a oração “por quem presenciou a colisão” classifica-se como subordinada substantiva completiva nominal, uma vez que completa, por meio de preposição, o sentido do adjetivo “contestado”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na oração principal, “foi contestado” não traz um adjetivo isolado, mas uma locução verbal na voz passiva, em que o laudo sofre a ação de ser contestado. A oração “por quem presenciou a colisão”, iniciada pela preposição “por” seguida de pronome indefinido, mostra quem praticou essa ação. Por isso, ela exerce a função de agente da passiva da oração principal, e não de complemento nominal.",
+  "pegadinha": "O particípio “contestado” lembra um adjetivo e a preposição “por” induz a classificar a oração seguinte como completiva nominal.",
+  "conhecimento": "Existe a classificação de oração subordinada substantiva agente da passiva, introduzida por pronomes indefinidos como “quem”, “quantos” ou “qualquer” precedidos de “por” ou “de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações subordinadas substantivas reduzidas",
+  "subassunto": "Restrição das substantivas reduzidas ao infinitivo versus adjetiva de gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que orações substantivas reduzidas ocorrem somente no infinitivo e verificar a que termo a oração de gerúndio se refere.",
+  "enunciado": "Na frase “A equipe encontrou o veículo circulando sem placas na rodovia”, a oração “circulando sem placas na rodovia” classifica-se como subordinada substantiva objetiva direta reduzida de gerúndio, pois completa diretamente o sentido do verbo “encontrou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As orações subordinadas substantivas só podem aparecer reduzidas na forma de infinitivo, nunca de gerúndio nem de particípio. Na frase dada, o objeto direto do verbo “encontrou” é o substantivo “o veículo”, e o trecho “circulando sem placas na rodovia” caracteriza esse veículo, equivalendo a “que circulava sem placas na rodovia”. Trata-se, portanto, de uma oração subordinada adjetiva reduzida de gerúndio, e não de uma substantiva.",
+  "pegadinha": "Como a oração de gerúndio vem logo após o objeto direto de um verbo transitivo direto, parece fazer parte de uma substantiva objetiva direta.",
+  "conhecimento": "Orações subordinadas substantivas reduzidas só admitem verbo no infinitivo; orações reduzidas de gerúndio ligadas a um substantivo classificam-se como adjetivas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais e coordenadas",
+  "subassunto": "Distinção entre oração coordenada explicativa e subordinada adverbial causal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segunda oração justifica uma ordem/conselho (explicativa) ou indica a causa real de um acontecimento (causal).",
+  "enunciado": "Em “Reduza a velocidade, porque a pista está molhada”, a segunda oração é coordenada explicativa, ao passo que em “O veículo derrapou porque a pista estava molhada”, a segunda oração é subordinada adverbial causal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, o verbo no imperativo (“Reduza”) expressa uma orientação, e a oração seguinte apenas explica o motivo pelo qual essa ordem está sendo dada, formando uma coordenada explicativa. No segundo período, a pista molhada é a causa real que provocou o fato de o veículo derrapar, tanto que a frase pode ser invertida com “como” (“Como a pista estava molhada, o veículo derrapou”). Assim, o mesmo conectivo “porque” introduz uma explicativa no primeiro caso e uma causal no segundo.",
+  "pegadinha": "Ver a mesma conjunção “porque” e a mesma oração “a pista está/estava molhada” induz a achar que ambas têm a mesma classificação sintática.",
+  "conhecimento": "A conjunção “porque” introduz oração coordenada explicativa quando justifica uma ordem ou afirmação, e subordinada adverbial causal quando aponta a causa efetiva de um fato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações subordinadas adverbiais",
+  "subassunto": "Distinção entre oração adverbial final e consecutiva",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar objetivo ou propósito (“para que”, “a fim de que”) de consequência efetiva ligada a uma intensidade (“tão... que”, “tanto... que”).",
+  "enunciado": "No período “A barreira foi instalada no quilômetro vinte para que os motoristas reduzissem a marcha antes da ponte”, a oração introduzida por “para que” classifica-se como subordinada adverbial consecutiva, por expressar o resultado pretendido com a instalação da barreira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho introduzido por “para que” indica o objetivo ou a intenção da instalação da barreira, e não um efeito já produzido por intensidade na oração principal. Quando uma oração exprime propósito ou finalidade, classifica-se como subordinada adverbial final, marcada por conectivos como “para que” e “a fim de que”. A oração consecutiva, diferente disso, expressa uma consequência real, geralmente ligada a termos intensificadores como “tão... que” ou “tanto... que”.",
+  "pegadinha": "Usar a expressão “resultado pretendido” tenta mascarar a ideia de finalidade como se fosse consequência.",
+  "conhecimento": "Orações adverbiais finais exprimem objetivo ou propósito (“para que”, “a fim de que”), enquanto consecutivas indicam efeito ou resultado decorrente da oração principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-08-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações subordinadas adverbiais reduzidas",
+  "subassunto": "Oração adverbial temporal reduzida de particípio e desenvolvimento",
+  "dificuldade": 5,
+  "raciocinio": "Checar a forma nominal do verbo (particípio), o valor semântico dado pelo tempo do verbo principal e a equivalência na forma desenvolvida.",
+  "enunciado": "No período “Concluída a vistoria da carga, o agente liberou o caminhão para seguir viagem”, a oração “Concluída a vistoria da carga” é subordinada adverbial temporal reduzida de particípio e pode ser desenvolvida como “Assim que a vistoria da carga foi concluída”, mantendo-se a correção gramatical e o sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A oração “Concluída a vistoria da carga” não tem conjunção e traz o verbo no particípio (“concluída”), caracterizando uma oração reduzida de particípio. Como o verbo principal está no passado (“liberou”), ela indica o momento em que a liberação aconteceu, exercendo valor temporal. Ao desenvolvê-la com a conjunção temporal “Assim que” e o verbo flexionado “foi concluída”, o período permanece gramaticalmente correto e preserva o sentido de tempo.",
+  "pegadinha": "Confundir o particípio com simples adjetivo ou suspeitar que a oração reduzida tenha valor condicional em vez de temporal.",
+  "conhecimento": "Orações subordinadas adverbiais reduzidas de particípio não trazem conjunção e podem ser desenvolvidas com conectivo subordinativo e verbo flexionado equivalente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-01",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Uso da vírgula",
+  "subassunto": "Proibição de vírgula entre o núcleo verbal passivo e o agente da passiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o termo isolado por vírgulas é o agente da passiva ligado diretamente ao verbo na voz passiva.",
+  "enunciado": "Na frase “O relatório técnico de vistoria foi assinado, pelo chefe da equipe de fiscalização, após o encerramento do plantão”, as vírgulas que isolam o trecho “pelo chefe da equipe de fiscalização” são facultativas, pois esse segmento acrescenta informação acessória à oração na voz passiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na voz passiva, o termo que indica quem praticou a ação (o agente da passiva) liga-se diretamente ao verbo composto por auxiliar e particípio. Em “foi assinado pelo chefe da equipe de fiscalização”, não se pode separar o núcleo verbal “foi assinado” do agente “pelo chefe da equipe de fiscalização” por vírgula. Por isso, o emprego das vírgulas nesse trecho não é facultativo, mas sim proibido pela norma-padrão.",
+  "pegadinha": "Cercar o agente da passiva com duas vírgulas para fazê-lo parecer um termo intercalado ou acessório.",
+  "conhecimento": "Não se emprega vírgula entre o núcleo verbal passivo e o agente da passiva na ordem direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-02",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Uso da vírgula",
+  "subassunto": "Predicativo anteposto com verbo significativo versus verbo de ligação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o verbo é de ação (exige vírgula após o predicativo anteposto) ou de ligação (proíbe vírgula entre predicativo e sujeito).",
+  "enunciado": "Enquanto na construção “Exaustos, os agentes concluíram o balanço da operação” a vírgula isola adequadamente o predicativo de valor explicativo anteposto, na frase “Exaustos os agentes permaneciam” a ausência de vírgula após o adjetivo inicial está correta, pois não se separa o sujeito do predicativo na presença de verbo de ligação, mesmo deslocado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O predicativo é a característica atribuída ao sujeito. Quando o verbo indica uma ação (“concluíram”) e essa característica vem deslocada para o início da frase com valor explicativo, a vírgula é obrigatória. Já quando o verbo apenas liga o sujeito à sua característica (“permaneciam”, verbo de ligação), a vírgula não deve ser usada para separá-los, ainda que a ordem esteja invertida.",
+  "pegadinha": "Achar que todo adjetivo deslocado para o começo da frase exige vírgula, esquecendo a exceção do verbo de ligação.",
+  "conhecimento": "Isola-se por vírgula o predicativo explicativo anteposto com verbo significativo, mas não se separa sujeito e predicativo quando há verbo de ligação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-03",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Uso da vírgula",
+  "subassunto": "Oração reduzida adverbial de particípio e polissíndeto em coordenadas aditivas",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o valor adverbial da oração reduzida anteposta e a repetição enfática da conjunção “e” (polissíndeto).",
+  "enunciado": "No período “Encerrada a vistoria noturna, o servidor conferiu os lacres, e registrou as ocorrências, e encaminhou o boletim à chefia”, a primeira vírgula separa uma oração reduzida de particípio equivalente a uma adverbial, e as duas seguintes justificam-se pelo polissíndeto entre orações coordenadas aditivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expressão “Encerrada a vistoria noturna” equivale a “Quando a vistoria noturna foi encerrada”, sendo uma oração reduzida de particípio com sentido de tempo (valor adverbial), por isso vem separada por vírgula. Em seguida, a conjunção “e” aparece repetida de propósito para dar ênfase à sequência de ações, recurso chamado polissíndeto. Embora em regra não se ponha vírgula antes do “e” com o mesmo sujeito, o polissíndeto autoriza e justifica essas vírgulas.",
+  "pegadinha": "Aplicar mecanicamente a ideia de que nunca há vírgula antes de “e” quando o sujeito é o mesmo.",
+  "conhecimento": "Usa-se vírgula para separar orações reduzidas de valor adverbial e elementos coordenados ligados por polissíndeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-04",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Uso da vírgula",
+  "subassunto": "Topônimo em datas e proibição entre substantivo e complemento nominal",
+  "dificuldade": 5,
+  "raciocinio": "Checar as duas partes da frase: a regra de datas está certa, mas nunca se separa o substantivo do seu complemento nominal.",
+  "enunciado": "Em cabeçalhos de documentos oficiais, a vírgula que separa o topônimo da data completa obedece à norma-padrão; porém, em períodos declarativos comuns, também é adequado empregar vírgula simples entre um substantivo extenso e o complemento nominal que o especifica, a fim de evitar ambiguidade na leitura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nas datas, realmente se emprega vírgula para separar o nome do lugar (topônimo) da indicação do dia, mês e ano. O erro está na segunda parte, pois a vírgula não pode separar um substantivo do seu complemento nominal nem do seu adjunto adnominal, já que eles formam um bloco sintático indivisível. A admissão excepcional de vírgula por extensão aplica-se ao sujeito extenso em relação ao predicado, e não entre nome e complemento.",
+  "pegadinha": "Misturar uma regra verdadeira (topônimo em datas) com a extensão indevida da exceção do sujeito extenso para o complemento nominal.",
+  "conhecimento": "Separa-se o topônimo da data por vírgula, mas é proibido separar por vírgula o substantivo de seu complemento nominal ou adjunto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-05",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Ponto e vírgula",
+  "subassunto": "Orações coordenadas com vírgulas internas, “pois” conclusivo deslocado e ênfase",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar o valor conclusivo de “pois” após o verbo e os casos de emprego do ponto e vírgula entre orações coordenadas.",
+  "enunciado": "No período “A pista, segundo o laudo pericial, oferece risco iminente; deve a equipe, pois, interditar o trecho de imediato”, o ponto e vírgula separa adequadamente orações coordenadas com vírgulas internas e conectivo conclusivo deslocado, sinal que também pode preceder conjunção adversativa explícita por motivo de ênfase.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira oração já contém vírgulas internas para isolar “segundo o laudo pericial”, e a segunda traz o conectivo “pois” deslocado para depois do verbo e entre vírgulas, o que lhe confere sentido de conclusão (equivalente a “portanto”). Nesse cenário, o ponto e vírgula organiza a pausa maior entre as orações coordenadas com clareza. Além disso, esse sinal também pode ser usado antes de uma conjunção explícita, como “mas”, quando o autor quer dar ênfase ao contraste.",
+  "pegadinha": "Achar que o ponto e vírgula só serve para orações sem conjunção ou confundir “pois” conclusivo com explicativo.",
+  "conhecimento": "O ponto e vírgula separa orações coordenadas com vírgulas internas ou conectivo conclusivo/adversativo deslocado, e pode preceder conjunção explícita para ênfase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-06",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Dois-pontos",
+  "subassunto": "Usos dos dois-pontos e emprego de letra maiúscula após o sinal",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quando a letra inicial depois dos dois-pontos deve ser maiúscula (não é obrigatória em apositivas nem em resumos comuns).",
+  "enunciado": "Os dois-pontos servem tanto para marcar a invocação em correspondências quanto para introduzir enumerações após expressões como “por exemplo” e “a saber”; todavia, sempre que antecedem uma oração subordinada substantiva apositiva ou um resumo do que foi dito, a norma-padrão exige que a primeira palavra seguinte leve inicial maiúscula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Realmente se usam dois-pontos após a saudação de uma carta ou ofício e depois de expressões explicativas como “por exemplo” e “a saber”. Contudo, não é obrigatório usar letra maiúscula depois deles em orações apositivas ou resumos comuns. A inicial maiúscula após dois-pontos só ocorre quando a palavra já exige maiúscula (nomes próprios, siglas, lugares), no início de citações ou após expressões de aviso como “nota:” e “obs.:”.",
+  "pegadinha": "Generalizar com “sempre” a exigência de letra maiúscula após os dois-pontos.",
+  "conhecimento": "Após dois-pontos, usa-se inicial maiúscula apenas em nomes próprios, siglas, citações ou expressões de adendo, e não em apositivas ou resumos comuns.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-07",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Reticências",
+  "subassunto": "Funções expressivas e supressão de trechos em citações e textos legais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o item reúne corretamente os empregos expressivos (hesitação, suspense, interrupção) e o emprego de supressão textual das reticências.",
+  "enunciado": "Além de assinalar hesitação, suspense ou interrupção do pensamento na fala de um interlocutor, as reticências desempenham função documental quando, normalmente entre parênteses, indicam a supressão de trechos no interior de citações ou de dispositivos legais transcritos parcialmente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As reticências não servem apenas para mostrar emoção, dúvida ou corte no raciocínio durante uma conversa. Elas também são muito usadas para avisar o leitor de que uma parte de um texto original ou de um artigo de lei foi retirada da citação, caso em que costumam aparecer dentro de parênteses.",
+  "pegadinha": "Achar que reticências só têm papel literário ou expressivo, ignorando seu uso para marcar trechos suprimidos em leis e citações.",
+  "conhecimento": "As reticências indicam interrupção de pensamento, hesitação ou suspense, bem como partes suprimidas em citações e textos legais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-08",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Aspas",
+  "subassunto": "Posição do ponto final quando a frase não começa por aspas",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir frase que começa e termina entre aspas (ponto dentro) de frase que não começa por aspas (ponto final fora).",
+  "enunciado": "Quando um período declarativo não começa por aspas, mas se encerra com uma citação entre aspas — como em O chefe declarou: “A fiscalização seguirá até o amanhecer” —, o ponto final deve ficar obrigatoriamente dentro das aspas de fechamento, regra idêntica à aplicada quando a frase inteira começa e termina entre aspas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A posição do ponto final depende de onde as aspas começam. Se a frase inteira abre e fecha com aspas, o ponto final fica dentro delas. Quando a frase começa fora das aspas e só termina com uma citação declarativa, o ponto final deve ser colocado do lado de fora das aspas de fechamento, encerrando o período completo.",
+  "pegadinha": "Igualar as duas situações e exigir ponto final dentro das aspas quando o período começou fora delas.",
+  "conhecimento": "Se a frase não começa por aspas, o ponto final fica fora das aspas de fechamento; só fica dentro quando a frase começa e termina entre aspas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-09",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Aspas",
+  "subassunto": "Aspas simples dentro de aspas duplas e posição do ponto de interrogação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o recurso das aspas simples em destaque interno e a posição externa do ponto de interrogação quando não integra a citação.",
+  "enunciado": "Quando uma citação colocada entre aspas duplas contém um termo que também precisa ser realçado, empregam-se aspas simples nesse termo interno; além disso, se um ponto de interrogação pertencer à frase externa e não ao trecho citado, esse sinal deve ser grafado depois das aspas de fechamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para destacar uma palavra ou conceito dentro de um texto que já está entre aspas duplas, usam-se aspas simples para evitar confusão visual. Quanto ao ponto de interrogação (assim como exclamação e reticências), ele só fica dentro das aspas quando faz parte da própria frase citada; se a pergunta pertence a quem está citando, o sinal vem depois das aspas.",
+  "pegadinha": "Pensar que qualquer sinal de pontuação final deve sempre ser puxado para dentro das aspas.",
+  "conhecimento": "Usam-se aspas simples no interior de aspas duplas, e sinais como a interrogação ficam fora das aspas quando pertencem à frase externa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-10",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Parênteses e travessão",
+  "subassunto": "Usos dos parênteses e repetição do travessão nos verbos dicendi em diálogos",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar os usos dos parênteses (teatro e bibliografia) e a obrigatoriedade do segundo travessão quando a fala da personagem continua após o narrador.",
+  "enunciado": "Nos textos narrativos e técnicos, embora os parênteses sejam adequados para indicar marcações cênicas no teatro e dados bibliográficos em citações, o travessão que introduz a intervenção do narrador com verbo dicendi no meio da fala de uma personagem não deve ser repetido ao término dessa intervenção, ainda que a fala da personagem prossiga logo depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os parênteses realmente servem para indicar ações de cena em peças de teatro e referências bibliográficas (autor, obra, ano e página), além de destacar comentários. No entanto, quando o narrador interrompe a fala de uma personagem com um verbo que indica fala (como “disse” ou “perguntou”) e a fala continua depois, o travessão deve ser repetido ao final da intervenção do narrador para marcar a retomada da fala.",
+  "pegadinha": "Combinar duas informações corretas sobre parênteses com a negação da regra de repetição do travessão no diálogo.",
+  "conhecimento": "Em diálogos, o travessão repete-se antes do verbo dicendi e ao final da intervenção do narrador sempre que a fala da personagem prossegue.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-11",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Ponto e ponto de interrogação",
+  "subassunto": "Ponto continuativo, abreviaturas, recurso estilístico e interrogativa indireta",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as funções do ponto e lembrar que o ponto de interrogação não se emprega em frases interrogativas indiretas.",
+  "enunciado": "Enquanto o ponto, além de encerrar abreviaturas, funciona como ponto continuativo ao fechar um período seguido de outro no mesmo parágrafo — podendo atuar como recurso estilístico antes de conectivos como “Contudo” —, o ponto de interrogação é exigido tanto nas interrogativas diretas quanto nas indiretas, como em “O inspetor perguntou quando a rodovia seria liberada?”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ponto realmente fecha abreviaturas, atua como ponto continuativo quando o texto segue no mesmo parágrafo e pode ser usado por estilo antes de palavras como “Contudo”. Porém, o ponto de interrogação só se emprega em perguntas diretas (como “Quando a rodovia será liberada?”). Quando a pergunta é apenas relatada dentro de uma frase declarativa (interrogativa indireta), o período termina com ponto final, e não com interrogação.",
+  "pegadinha": "Colocar ponto de interrogação numa frase com verbo de pergunta (“perguntou”) que, na verdade, é uma interrogativa indireta.",
+  "conhecimento": "O ponto de interrogação aplica-se apenas a frases interrogativas diretas; as interrogativas indiretas encerram-se com ponto final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-09-12",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Ponto de exclamação e orações intercaladas",
+  "subassunto": "Vocativo enfático, interjeição e estatuto sintático das orações intercaladas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a exclamação substitui a vírgula em vocativo enfático e se orações intercaladas são justapostas sem função sintática externa.",
+  "enunciado": "O ponto de exclamação pode substituir a vírgula em vocativos enfáticos e acompanhar interjeições; já as orações intercaladas, que inserem comentário de valor como ressalva, desejo ou permissão, são justapostas, em regra sem função sintática externa, e admitem isolamento por vírgulas, travessões, parênteses ou colchetes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando chamamos alguém com forte ênfase emocional (vocativo enfático, como em “Companheiros!”), o ponto de exclamação pode substituir a vírgula, além de ser o sinal típico das interjeições. Já as orações intercaladas entram no meio da frase para trazer um comentário paralelo (como um pedido de licença, uma desculpa ou um desejo), não têm papel sintático em relação às outras orações na maioria dos casos e podem ser separadas por vírgulas, travessões, parênteses ou colchetes.",
+  "pegadinha": "Achar que orações intercaladas sempre exercem função sintática subordinada ou que só podem ser separadas por vírgulas.",
+  "conhecimento": "A exclamação isola vocativos enfáticos e interjeições; orações intercaladas são justapostas, em regra sem função sintática externa, isoladas por vírgulas, travessões, parênteses ou colchetes.",
+  "origem": "inedita"
  }
 ];
