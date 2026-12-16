@@ -3184,7 +3184,7 @@ export const LIGACOES: Record<string, Ligacao> = {
   "tipo": "ctb",
   "titulo": "CTB, art. 67-C",
   "sub": "Tempo ao volante",
-  "texto": "Motorista profissional de ônibus ou de carga: no máximo 5 horas e meia seguidas ao volante. A cada 24 horas, 11 horas de descanso, que podem ser fracionadas, com 8 horas seguidas no primeiro período (§ 3º). Regras da Lei 13.103/2015.",
+  "texto": "Motorista profissional de ônibus ou de carga: no máximo 5 horas e meia seguidas ao volante. A cada 24 horas, 11 horas seguidas de descanso (§ 3º). O texto da lei ainda fala em dividir esse tempo, mas o STF derrubou essa parte (ADI 5.322). Regras da Lei 13.103/2015.",
   "art": "art-67-c",
   "cap": "cap-iii-a"
  },
