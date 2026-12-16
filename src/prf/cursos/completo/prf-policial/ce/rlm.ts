@@ -6083,5 +6083,1085 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Calcular o percentual sobre o percurso total (2.000 ÷ 4.600 ≈ 43,5%) ou esquecer de subtrair os 600 m ao norte no cálculo da hipotenusa.",
   "conhecimento": "Deslocamento resultante com terno pitagórico 5-12-13 combinado com variação percentual sobre o valor de referência.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-01-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Tipos de variável",
+  "subassunto": "Nominal, ordinal, discreta e contínua",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se os números 1, 2 e 3 medem quantidade real ou apenas rotulam categorias ordenadas.",
+  "enunciado": "Em um registro de sinistros rodoviários, a gravidade da ocorrência é codificada como 1 (leve), 2 (moderada) ou 3 (grave), enquanto o número de veículos envolvidos é anotado por contagem. Nessa situação, ambas as variáveis classificam-se como quantitativas discretas, por assumirem exclusivamente valores inteiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense nos números nas camisas de jogadores de um time. Embora sejam números inteiros, eles só servem como etiquetas e não faz sentido somar a camisa 1 com a camisa 2 para obter a camisa 3.\nRegra: Variável quantitativa expressa quantidade real, na qual contas fazem sentido. Quando usamos números apenas para representar categorias com ordem de intensidade, a variável continua sendo qualitativa ordinal.\nConclusão: A gravidade (leve, moderada ou grave) é qualitativa ordinal, mesmo codificada como 1, 2 e 3, pois o código 3 não vale o triplo do código 1. Apenas o número de veículos envolvidos, obtido por contagem, é quantitativa discreta. O erro vem de olhar o formato numérico do código e ignorar o significado da variável.\nRegra rápida: Código numérico que só rotula categoria nunca transforma variável qualitativa em quantitativa.",
+  "pegadinha": "Confundir codificação numérica de categorias ordenadas (1, 2, 3) com variável quantitativa discreta.",
+  "conhecimento": "A classificação da variável depende do significado do atributo, não do símbolo usado para registrá-lo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-01-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Tipos de variável",
+  "subassunto": "Nominal, ordinal, discreta e contínua",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que arredondar uma medição não altera a natureza contínua da variável.",
+  "enunciado": "No levantamento de sinistros em rodovias federais, o tempo de atendimento medido por cronômetro permanece como variável quantitativa contínua, ainda que a equipe o registre arredondado para minutos inteiros, ao passo que o número de feridos por ocorrência é variável quantitativa discreta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na temperatura de uma pessoa medida no termômetro. Mesmo que alguém anote só o número inteiro, como 37 °C ou 38 °C, a temperatura real pode assumir qualquer valor quebrado no meio, como 37,4 °C.\nRegra: A classificação depende da natureza do fenômeno, não da precisão do aparelho nem do arredondamento. Variável quantitativa contínua nasce de medição em escala sem saltos (tempo, massa, velocidade). Variável quantitativa discreta nasce de contagem de unidades inteiras (feridos, veículos).\nConclusão: O tempo de atendimento provém de medição contínua, por isso permanece quantitativa contínua mesmo registrado em minutos inteiros. Já o número de feridos resulta de contagem exata, sendo quantitativa discreta. As duas partes da afirmação estão de acordo com a teoria.\nRegra rápida: Arredondar uma medida não a torna discreta; pergunte sempre se o dado vem de medição (contínua) ou de contagem (discreta).",
+  "pegadinha": "Achar que o arredondamento para valores inteiros transforma uma variável contínua em discreta.",
+  "conhecimento": "Contínua refere-se à escala teórica de medição; discreta refere-se a valores enumeráveis de contagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-02-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Distribuição de frequências",
+  "subassunto": "Frequência relativa acumulada",
+  "dificuldade": 5,
+  "raciocinio": "Somar todas as frequências desde o zero até 2 infrações e dividir pelo total de 50 veículos.",
+  "enunciado": "Em 50 abordagens, registrou-se o número de infrações por veículo: 0 em 14 veículos, 1 em 16, 2 em 11, 3 em 6 e 4 em 3. Com base nesses dados, a frequência relativa acumulada correspondente a até 2 infrações é inferior a 80%, sendo a frequência relativa de veículos com pelo menos 2 infrações igual a 40%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no extrato acumulado de gastos até o dia 20 do mês: ele junta tudo o que você gastou desde o dia 1, sem deixar o começo de fora.\nFórmula: Frequência relativa acumulada até k = (soma das frequências absolutas de 0 até k) ÷ N, onde N é o total de veículos (50). Ela mede a parcela acumulada do grupo.\nPasso 1: conferir o total de veículos. 14 + 16 + 11 + 6 + 3 = 50.\nPasso 2: somar os veículos com até 2 infrações (0, 1 e 2). 14 + 16 + 11 = 41 veículos.\nPasso 3: calcular a frequência relativa acumulada até 2. 41 ÷ 50 = 0,82 = 82%.\nPasso 4: somar os veículos com pelo menos 2 infrações (2, 3 e 4). 11 + 6 + 3 = 20; 20 ÷ 50 = 0,40 = 40%.\nConclusão: A segunda parte (40%) confere, mas a acumulada até 2 infrações é 82%, e não inferior a 80%. O erro típico é esquecer os 14 veículos com 0 infração (27 ÷ 50 = 54%) ou parar em 1 infração (60%).\nRegra rápida: Frequência acumulada sempre começa na primeira linha (incluindo o zero) e soma tudo até o limite pedido.",
+  "pegadinha": "Misturar uma segunda afirmação verdadeira (40%) com uma acumulada falsa (82% contra inferior a 80%) que pega quem esquece a linha do zero.",
+  "conhecimento": "Frequência relativa acumulada soma todas as frequências desde o menor valor até o ponto de interesse.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-03-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "População e amostra",
+  "subassunto": "Parâmetro e estatística",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir estatística amostral de parâmetro populacional e lembrar que aleatoriedade não elimina erro amostral.",
+  "enunciado": "Para estimar a velocidade média de todos os veículos que trafegam em um trecho de rodovia federal em determinado mês, fiscalizaram-se 800 veículos selecionados aleatoriamente, obtendo-se média de 92 km/h. Esse valor constitui um parâmetro populacional, pois a seleção aleatória elimina o erro amostral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em provar uma colherada bem mexida de uma panela de sopa. Mexer bem evita pegar só o fundo, mas o gosto da colher ainda é uma estimativa, não a panela inteira.\nRegra: Parâmetro é a medida calculada com toda a população. Estatística é a medida calculada na amostra para estimar o parâmetro. A seleção aleatória reduz o viés (tendência torta), mas o erro amostral só desaparece no censo.\nConclusão: Os 800 veículos são apenas uma amostra dos veículos do mês, logo 92 km/h é uma estatística amostral, e não um parâmetro populacional. Além disso, sortear aleatoriamente não elimina o erro amostral; apenas permite medi-lo e controlá-lo. O erro está em confundir amostra bem sorteada com população inteira.\nRegra rápida: Parâmetro pertence à população inteira; estatística vem da amostra, e erro amostral só zera no censo.",
+  "pegadinha": "Usar o tamanho expressivo (800) e a seleção aleatória para disfarçar a troca de estatística por parâmetro e a falsa eliminação do erro amostral.",
+  "conhecimento": "Amostragem aleatória combate o viés de seleção, mas não transforma estatística em parâmetro nem zera o erro amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-03-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "População e amostra",
+  "subassunto": "Parâmetro e estatística",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a palavra somente é exata na definição de parâmetro populacional e censo.",
+  "enunciado": "A média aritmética obtida em um levantamento classifica-se como parâmetro populacional somente quando calculada a partir da totalidade dos elementos da população de interesse, configurando censo; obtida de uma fração desses elementos, ainda que volumosa, classifica-se como estatística amostral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine conferir o estoque de uma loja contando cada produto em todas as prateleiras (censo) versus contar só três prateleiras grandes para ter uma ideia (amostra).\nRegra: Por definição estatística, o levantamento que inclui 100% da população é um censo, e qualquer medida resumo obtida nele (como a média) é um parâmetro. Qualquer subconjunto da população, por maior que seja, forma uma amostra, e a medida calculada nele é uma estatística.\nConclusão: A restrição indicada por “somente” é rigorosamente verdadeira: a média só recebe a classificação técnica de parâmetro quando calculada sobre toda a população (censo). Em qualquer fração dela, mesmo muito grande, trata-se de estatística amostral.\nRegra rápida: População inteira (censo) gera parâmetro; parte da população (amostra, grande ou pequena) gera estatística.",
+  "pegadinha": "Desconfiar automaticamente da palavra “somente” em uma definição técnica realmente restritiva.",
+  "conhecimento": "Parâmetro e estatística são conceitos mutuamente exclusivos definidos pela abrangência do levantamento (censo ou amostra).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-04-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Séries estatísticas",
+  "subassunto": "Identificar o que varia",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual dos três elementos (tempo, espaço, espécie) muda de linha para linha na tabela.",
+  "enunciado": "Uma tabela que informa, por unidade da federação, o total de autuações por excesso de velocidade registradas no ano de 2025 configura série estatística geográfica, e não série temporal nem conjugada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um quadro que mostra quantas entregas de um único produto foram feitas em cada bairro em uma mesma sexta-feira. O dia e o produto não mudam; só o lugar muda.\nRegra: Toda série estatística envolve três elementos: tempo (época), espaço (local) e espécie (fato). A série recebe o nome do elemento que varia. Se só o local muda, é geográfica; se dois ou mais mudam ao mesmo tempo, é conjugada (mista).\nConclusão: Na tabela citada, o ano é fixo (2025) e o fato é fixo (excesso de velocidade). Apenas o local varia (cada unidade da federação). Por isso, trata-se exclusivamente de série geográfica, não sendo temporal nem conjugada.\nRegra rápida: Aparecer um ano único no título não torna a série temporal; só olhe o que muda de uma linha para outra.",
+  "pegadinha": "Ver o ano de 2025 e o tipo de infração citados na tabela e achar que a série é temporal ou conjugada.",
+  "conhecimento": "Na série geográfica (espacial ou territorial), tempo e espécie permanecem constantes enquanto varia o espaço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-05-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Histograma",
+  "subassunto": "Densidade de frequência",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a densidade de cada classe dividindo frequência pela largura e fazer a razão na ordem pedida (2ª ÷ 1ª).",
+  "enunciado": "Em um histograma de velocidades cuja área de cada barra é proporcional à frequência absoluta, a classe 70 ⊢ 80 km/h contém 24 veículos e a classe 80 ⊢ 110 km/h contém 48 veículos. Nessas condições, a altura da barra da segunda classe equivale a 150% da altura da barra da primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em dois pátios de estacionamento: um estreito com 24 carros e outro três vezes mais largo com 48 carros. Apesar de ter mais carros no total, o pátio largo fica menos lotado por metro.\nFórmula: d = f ÷ h, onde d é a densidade (altura da barra, em veículos por km/h), f é a frequência (veículos) e h é a amplitude da classe (km/h). Serve porque barras de larguras diferentes usam a área para mostrar a quantidade.\nPasso 1: amplitude e altura da 1ª classe. h1 = 80 − 70 = 10 km/h; d1 = 24 ÷ 10 = 2,4.\nPasso 2: amplitude e altura da 2ª classe. h2 = 110 − 80 = 30 km/h; d2 = 48 ÷ 30 = 1,6.\nPasso 3: razão da 2ª em relação à 1ª. 1,6 ÷ 2,4 = 2/3 ≈ 66,7%.\nConclusão: A 2ª barra é mais baixa (66,7% da 1ª), não 150%. O valor 150% vem do descuido de inverter a divisão (2,4 ÷ 1,6 = 1,5 = 150%).\nRegra rápida: Com classes de larguras diferentes, altura é frequência dividida pela largura; verifique sempre qual barra vai no numerador.",
+  "pegadinha": "Inverter a razão entre as densidades (1ª ÷ 2ª = 150%) em vez de calcular a 2ª em relação à 1ª (66,7%).",
+  "conhecimento": "Em histogramas com amplitudes desiguais, a altura da barra representa a densidade de frequência (f ÷ h).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-19-06-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Gráfico de setores",
+  "subassunto": "Do ângulo à quantidade",
+  "dificuldade": 5,
+  "raciocinio": "Converter 63° em fração de 360°, multiplicar por 320 e subtrair os 12,5% de 320.",
+  "enunciado": "Em um gráfico de setores que representa 320 ocorrências de um posto rodoviário, o setor de ultrapassagem proibida mede 63° e o de embriaguez ao volante corresponde a 12,5% do total. Nessa situação, o número de ocorrências de ultrapassagem proibida supera o de embriaguez em exatamente 16 registros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma pizza cortada em 360 fatias bem fininhas representando todas as 320 ocorrências. Um setor de 63° pega 63 dessas 360 fatias.\nFórmula: Quantidade = (ângulo ÷ 360°) × N, onde ângulo está em graus e N é o total de ocorrências (320). Ela converte a abertura do setor na parcela real do total.\nPasso 1: achar a fração de ultrapassagem proibida. 63 ÷ 360 = 0,175 (ou 17,5%).\nPasso 2: calcular as ocorrências de ultrapassagem. 0,175 × 320 = 56 ocorrências.\nPasso 3: calcular as ocorrências de embriaguez. 12,5% = 0,125; 0,125 × 320 = 40 ocorrências.\nPasso 4: fazer a diferença entre os dois tipos. 56 − 40 = 16 registros.\nConclusão: Ultrapassagem (56) supera embriaguez (40) em exatamente 16 registros, confirmando a afirmação.\nRegra rápida: No gráfico de setores, divida os graus sempre por 360° para achar a fração antes de multiplicar pelo total.",
+  "pegadinha": "Ler 63° como 63 ocorrências ou dividir por 180° em vez de 360°, obtendo diferença falsa.",
+  "conhecimento": "A proporção de um setor equivale à razão entre seu ângulo central e 360°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-01-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Tipos de variável",
+  "dificuldade": 5,
+  "raciocinio": "Conferir todas as quatro classificações em sequência e notar que escolaridade possui ordem natural.",
+  "enunciado": "No cadastro de servidores públicos federais, as variáveis nível de escolaridade, número de dependentes, massa corporal e tipo sanguíneo classificam-se, respectivamente, como qualitativa nominal, quantitativa discreta, quantitativa contínua e qualitativa nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na diferença entre a cor da camiseta de uma equipe (não existe cor “maior” que outra) e as medalhas de um pódio (ouro, prata e bronze seguem uma ordem clara).\nRegra: Variável qualitativa nominal agrupa categorias sem hierarquia natural. Qualitativa ordinal agrupa categorias com ordem definida. Quantitativa discreta vem de contagem; quantitativa contínua vem de medição.\nConclusão: Número de dependentes (discreta), massa corporal (contínua) e tipo sanguíneo (nominal) estão corretos, mas o nível de escolaridade possui progressão natural (fundamental, médio, superior), sendo qualitativa ordinal, e não nominal. O descuido está em achar que toda variável em palavras é nominal.\nRegra rápida: Toda variável em categorias pede uma segunda pergunta: existe ordem natural? Se sim, é ordinal; se não, é nominal.",
+  "pegadinha": "Acertar três das quatro variáveis e esconder o erro na primeira, chamando escolaridade (ordinal) de nominal.",
+  "conhecimento": "Nível de escolaridade possui ordenação intrínseca, caracterizando variável qualitativa ordinal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-07-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Tabela de frequências",
+  "dificuldade": 5,
+  "raciocinio": "Calcular média ponderada, mediana pelas posições 25ª e 26ª na frequência acumulada e moda pela maior frequência.",
+  "enunciado": "Em uma unidade com 50 servidores, o número de dependentes distribui-se em: 0 (10 servidores), 1 (15), 2 (12), 3 (8) e 4 (5). Nesse conjunto, a média aritmética supera a mediana, a qual é estritamente maior que a moda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em 50 pessoas numa fila por número de dependentes. A média divide o total igualmente; a mediana fica no meio exato da fila; a moda é o valor mais repetido.\nFórmula: Média = soma de (x × f) ÷ N, onde x é o valor, f é a frequência e N = 50. Para N par, a mediana é a média das posições N ÷ 2 e (N ÷ 2) + 1.\nPasso 1: calcular a soma ponderada e a média. (0 × 10) + (1 × 15) + (2 × 12) + (3 × 8) + (4 × 5) = 0 + 15 + 24 + 24 + 20 = 83; média = 83 ÷ 50 = 1,66.\nPasso 2: montar a acumulada para achar o 25º e o 26º valores. Até 0: 10; até 1: 10 + 15 = 25 (25º é 1); até 2: 25 + 12 = 37 (26º é 2). Mediana = (1 + 2) ÷ 2 = 1,5.\nPasso 3: identificar a moda. O valor com maior frequência (15 servidores) é 1 dependente.\nConclusão: Temos média 1,66 > mediana 1,5 > moda 1, confirmando exatamente a ordem afirmada.\nRegra rápida: Em tabela, a moda é o valor da 1ª coluna (nunca a frequência), e na mediana com N par confira os dois termos centrais.",
+  "pegadinha": "Trocar a moda pelo número 15 (sua frequência) ou tomar a mediana como 2 (ignorando as frequências), invertendo a desigualdade.",
+  "conhecimento": "Em tabelas de frequências, as frequências funcionam como pesos na média e determinam a posição acumulada da mediana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-07-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Tabela de frequências",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a média ponderada e lembrar que, para N = 40 (par), a mediana exige a média entre o 20º e o 21º termos.",
+  "enunciado": "Em 40 plantões de fiscalização, o número de veículos retidos por turno foi: 0 em 6 plantões, 1 em 14, 2 em 9, 3 em 7 e 4 em 4. Nessa distribuição, a média é 1,725 veículos por plantão e a mediana é igual a 1 veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma fila com 40 pessoas em ordem crescente: não existe uma pessoa única bem no meio; o centro fica exatamente entre a 20ª e a 21ª pessoa.\nFórmula: Média = soma de (x × f) ÷ N, com N = 40 plantões. Para N par, a mediana é (valor da posição 20 + valor da posição 21) ÷ 2.\nPasso 1: calcular a soma ponderada e a média. (0 × 6) + (1 × 14) + (2 × 9) + (3 × 7) + (4 × 4) = 0 + 14 + 18 + 21 + 16 = 69; média = 69 ÷ 40 = 1,725.\nPasso 2: calcular a frequência acumulada. Até 0: 6 plantões; até 1: 6 + 14 = 20 plantões; até 2: 20 + 9 = 29 plantões.\nPasso 3: achar a mediana. O 20º valor é 1 e o 21º valor já está na linha do 2. Mediana = (1 + 2) ÷ 2 = 1,5.\nConclusão: A média (1,725) está correta, mas a mediana é 1,5, e não 1. O erro vem de parar na posição N ÷ 2 = 20 (que cai no limite exato do valor 1) sem tirar a média com o 21º termo.\nRegra rápida: Se N ÷ 2 bater exatamente no fim de uma linha da acumulada, a mediana será a média desse valor com o da linha seguinte.",
+  "pegadinha": "Acertar a média exata (1,725) e usar só a posição N ÷ 2 (20º termo = 1) como mediana quando o corte cai na fronteira entre dois valores.",
+  "conhecimento": "Para total par de observações, a mediana é sempre a média aritmética dos termos de posições N ÷ 2 e (N ÷ 2) + 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-01-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Séries estatísticas",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quantos elementos variam na tabela: ano (tempo) e região (espaço) variam juntos.",
+  "enunciado": "Uma tabela que exibe o número de roubos de veículos no País entre 2020 e 2025, detalhado simultaneamente por ano e por região, constitui série estatística especificativa, já que o fenômeno analisado é um tipo determinado de crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense num calendário de chuvas que mostra ao mesmo tempo cada mês nas linhas e cada bairro nas colunas. O tipo de dado (chuva) não muda; o que muda são o tempo e o lugar juntos.\nRegra: A série especificativa ocorre quando tempo e local ficam fixos e varia apenas o tipo do fenômeno (espécie). Quando dois ou mais elementos variam ao mesmo tempo, forma-se uma série conjugada (também chamada mista).\nConclusão: Como o tipo de crime está fixo (só roubo de veículos) e variam simultaneamente o ano (tempo) e a região (espaço), a tabela é uma série conjugada (temporal e geográfica), e não especificativa. O erro nasce de confundir ter um fenômeno específico fixo com variar o tipo de fenômeno.\nRegra rápida: Na série especificativa, o tipo de fato muda de linha em linha; se dois fatores mudam juntos, a série é conjugada.",
+  "pegadinha": "Usar a expressão “tipo determinado de crime” como falso motivo para classificar uma série conjugada como especificativa.",
+  "conhecimento": "Séries com variação simultânea de dois elementos (tempo e espaço) classificam-se como conjugadas ou mistas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-01-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Séries estatísticas",
+  "dificuldade": 5,
+  "raciocinio": "Checar o elemento variável de cada tabela e lembrar que cronológica é sinônimo de série temporal.",
+  "enunciado": "Enquanto uma tabela com o total de ocorrências registradas no País em 2025, discriminadas por natureza da infração, configura série especificativa, outra que apresenta o total mensal de abordagens em um posto rodoviário ao longo de 2025 configura série cronológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa nota fiscal que separa o total de um único dia por tipo de produto (muda a espécie) e numa conta de luz que mostra o consumo da mesma casa mês a mês (muda o tempo).\nRegra: Na série especificativa (ou específica), tempo e lugar ficam fixos enquanto varia a espécie do fato. Na série temporal — também chamada histórica ou cronológica —, lugar e fato ficam fixos enquanto varia o tempo.\nConclusão: Na primeira tabela, o local (o País) e o ano (2025) são fixos e varia a natureza da infração: série especificativa. Na segunda, o local (um posto) e o fato (abordagens) são fixos e variam os meses de 2025: série temporal ou cronológica. Ambas as classificações estão corretas.\nRegra rápida: Série temporal também aparece na prova como histórica ou cronológica; verifique se apenas o tempo varia.",
+  "pegadinha": "Trocar o nome usual “temporal” pelo sinônimo técnico “cronológica” e colocar “2025” nas duas tabelas para gerar dúvida.",
+  "conhecimento": "Série cronológica é sinônimo de série temporal ou histórica, caracterizada pela variação exclusiva do fator tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-02-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Gráfico de setores",
+  "dificuldade": 5,
+  "raciocinio": "Converter 54° em porcentagem dividindo por 360°, achar o percentual restante e converter de volta em graus.",
+  "enunciado": "Em um gráfico de setores sobre sinistros rodoviários, colisão traseira corresponde a 38%, saída de pista a 22%, atropelamento a um setor de 54° e o restante a outros sinistros. Nessas condições, o setor relativo a outros sinistros possui ângulo central inferior a 85°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma torta inteira de 100% que também pode ser medida como um relógio de 360 marcas. Antes de somar pedaços, tudo precisa estar na mesma unidade.\nFórmula: Percentual = (ângulo ÷ 360°) × 100% e Ângulo = percentual × 360°. Serve para alternar entre graus e porcentagem na volta completa.\nPasso 1: converter 54° de atropelamento em percentual. 54 ÷ 360 = 0,15 = 15%.\nPasso 2: somar os três setores conhecidos. 38% + 22% + 15% = 75%.\nPasso 3: achar o percentual de outros sinistros. 100% − 75% = 25%.\nPasso 4: converter 25% em graus. 0,25 × 360° = 90°.\nConclusão: O setor de outros sinistros mede 90°, e não menos que 85°. Quem divide 54° por 180° (achando 30%) calcula apenas 10% (36°) para o restante e cai na armadilha.\nRegra rápida: Nunca some porcentagem com graus; converta os graus dividindo por 360° e, no final, multiplique o resto por 360°.",
+  "pegadinha": "Usar 180° como volta completa ao converter 54° (ou confundir 54° diretamente) e concluir que o ângulo restante fica abaixo de 85°.",
+  "conhecimento": "A volta completa do gráfico de setores equivale a 100% e a 360°, permitindo converter qualquer fração entre as duas escalas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-03-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Número e amplitude das classes",
+  "dificuldade": 5,
+  "raciocinio": "Calcular k = √64 e dividir a amplitude total (máximo − mínimo), não o valor máximo isolado, por k.",
+  "enunciado": "Em um levantamento de 64 tempos de atendimento, com mínimo de 16 minutos e máximo de 80 minutos, o histograma construído com número de classes igual à raiz quadrada do total de observações e classes de igual amplitude cobrindo todo o intervalo observado terá 8 classes de amplitude igual a 10 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine medir uma fita colocada na régua da marca 16 cm até a marca 80 cm. O tamanho dela não é 80 cm, mas sim a distância entre onde começa e onde termina.\nFórmula: k = √n (número de classes, com n = 64 dados), AT = máximo − mínimo (amplitude total, em minutos) e h = AT ÷ k (amplitude de cada classe). Serve para repartir o intervalo real em faixas iguais.\nPasso 1: achar o número de classes. k = √64 = 8 classes.\nPasso 2: calcular a amplitude total. AT = 80 − 16 = 64 minutos.\nPasso 3: dividir pela quantidade de classes. h = 64 ÷ 8 = 8 minutos.\nConclusão: O histograma tem 8 classes, mas a amplitude de cada classe é 8 minutos, e não 10 minutos. O número 10 surge do descuido de dividir o valor máximo (80 ÷ 8 = 10) sem descontar o mínimo (16).\nRegra rápida: Amplitude total é sempre maior menos menor; nunca divida só o maior valor pelo número de classes.",
+  "pegadinha": "Acertar o número de classes (8) e obter a amplitude 10 dividindo apenas o valor máximo (80) por 8.",
+  "conhecimento": "A amplitude de classe em distribuição uniforme é dada pela razão entre a amplitude total (máx − mín) e o número de classes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-03-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Número e amplitude das classes",
+  "dificuldade": 5,
+  "raciocinio": "Calcular k = √49, amplitude de classe (122 − 52) ÷ 7, montar até a 3ª classe e tirar seu ponto médio.",
+  "enunciado": "Ao distribuir 49 medições de velocidade, variando de 52 km/h a 122 km/h, em classes de mesma amplitude cujo número equivale à raiz quadrada do total de dados, cobrindo exatamente do menor ao maior valor, a terceira classe apresenta ponto médio igual a 77 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa estante que começa na altura 52 cm e termina em 122 cm, dividida em prateleiras iguais. Para saber o meio da 3ª prateleira, primeiro descobrimos a altura de cada degrau.\nFórmula: k = √n, h = (máximo − mínimo) ÷ k e ponto médio = (limite inferior + limite superior) ÷ 2, todos em km/h. Elas definem as faixas e o centro de cada uma.\nPasso 1: número de classes. k = √49 = 7 classes.\nPasso 2: amplitude total e de cada classe. AT = 122 − 52 = 70 km/h; h = 70 ÷ 7 = 10 km/h.\nPasso 3: listar as três primeiras classes. 1ª: 52 a 62; 2ª: 62 a 72; 3ª: 72 a 82 km/h.\nPasso 4: calcular o ponto médio da 3ª classe. (72 + 82) ÷ 2 = 154 ÷ 2 = 77 km/h.\nConclusão: O ponto médio da terceira classe é exatamente 77 km/h, confirmando a afirmação.\nRegra rápida: Ache k = √n, descubra a largura h com (máximo − mínimo) ÷ k e avance os degraus até a classe pedida.",
+  "pegadinha": "Errar o limite da 3ª classe ao somar 3 × h em vez de 2 × h no limite inferior ou esquecer de descontar 52 na amplitude.",
+  "conhecimento": "O ponto médio de uma classe é a média aritmética de seus limites inferior e superior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-04-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Densidade de frequência",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a área (largura × altura) de cada barra para obter a frequência relativa e multiplicar por 200.",
+  "enunciado": "Em um histograma de densidade de frequência relativa referente a 200 medições, há três classes: de 0 a 10 com altura 0,025; de 10 a 30 com altura 0,020; e de 30 a 65 com altura 0,010. Nesse conjunto, a classe com a barra mais baixa reúne 20 medições a mais do que a classe com a barra mais alta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em dois tapetes retangulares no chão: um estreito e comprido pode cobrir menos área do que outro bem largo e curtinho. No histograma, quem manda é a área, não a altura.\nFórmula: Frequência relativa = largura × altura (área da barra) e quantidade = frequência relativa × N, com N = 200 medições.\nPasso 1: barra mais alta (0 a 10, altura 0,025). Largura = 10 − 0 = 10; área = 10 × 0,025 = 0,25 (25%); quantidade = 0,25 × 200 = 50 medições.\nPasso 2: barra mais baixa (30 a 65, altura 0,010). Largura = 65 − 30 = 35; área = 35 × 0,010 = 0,35 (35%); quantidade = 0,35 × 200 = 70 medições.\nPasso 3: conferir a classe do meio (10 a 30) e a diferença. Meio = 20 × 0,020 = 0,40 (80 medições; soma 50 + 80 + 70 = 200). Diferença = 70 − 50 = 20 medições.\nConclusão: A classe de barra mais baixa tem 70 medições e a de barra mais alta tem 50, ou seja, 20 medições a mais.\nRegra rápida: Em histograma de densidade, sempre multiplique largura pela altura; a barra mais alta pode ter menos dados.",
+  "pegadinha": "Julgar pelo senso comum visual que a barra mais baixa jamais poderia reunir mais observações do que a barra mais alta.",
+  "conhecimento": "No histograma de densidade de frequência relativa, a frequência relativa de cada classe corresponde à área do retângulo (base × altura).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-04-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Densidade de frequência",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a soma igual a 1 pertence às áreas das barras, não às suas alturas.",
+  "enunciado": "Em qualquer histograma construído com densidade de frequência relativa no eixo vertical, a soma das alturas das barras é sempre igual a 1, independentemente de as classes possuírem amplitudes iguais ou distintas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em vários tanques retangulares que, somados, guardam exatamente 1 litro de água. Se você alargar os tanques, o nível da água baixa; o volume total continua 1 litro, mas a soma das alturas muda.\nRegra: No histograma de densidade de frequência relativa, a área de cada barra (largura × altura) representa a frequência relativa da classe. Por isso, a soma das áreas de todas as barras é sempre igual a 1 (100%), e não a soma das alturas.\nConclusão: A soma das alturas só igualaria 1 no caso particular de todas as classes terem largura igual a 1. Com amplitudes maiores (como 10 ou 20), a soma das alturas fica bem menor que 1. O erro está em trocar “áreas” por “alturas”.\nRegra rápida: Em histograma de densidade relativa, o que sempre soma 1 é a área total das barras, nunca a soma das alturas.",
+  "pegadinha": "Trocar a palavra “áreas” por “alturas” numa propriedade geral muito cobrada sobre histogramas de densidade.",
+  "conhecimento": "A soma das áreas (e não das alturas) de um histograma de densidade de frequência relativa é sempre igual a 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-05-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Ramos e folhas",
+  "dificuldade": 5,
+  "raciocinio": "Ler os 16 valores ordenados, fazer a média entre o 8º e o 9º termos (que mudam de ramo) e identificar o valor mais repetido.",
+  "enunciado": "O diagrama de ramos e folhas a seguir representa o total mensal de autuações de 16 equipes, sendo o ramo a dezena e a folha a unidade: 1 | 3 6 9; 2 | 1 4 4 8 9; 3 | 2 5 7 7 7; 4 | 1 4 8. Nesse conjunto, a mediana equivale a 30,5 e a moda é igual a 37.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense num arquivo com quatro gavetas numeradas pelas dezenas (10, 20, 30 e 40), em que cada ficha dentro da gaveta traz a unidade em ordem crescente.\nFórmula: Para N = 16 dados (par), mediana = (8º valor + 9º valor) ÷ 2. A moda é o número completo (ramo + folha) que mais se repete.\nPasso 1: listar os 16 valores em ordem. 13, 16, 19, 21, 24, 24, 28, 29, 32, 35, 37, 37, 37, 41, 44, 48.\nPasso 2: localizar o 8º e o 9º termos. O 8º é a última folha do ramo 2 (29) e o 9º é a primeira folha do ramo 3 (32).\nPasso 3: calcular a mediana. (29 + 32) ÷ 2 = 61 ÷ 2 = 30,5.\nPasso 4: identificar a moda. A folha 7 aparece três vezes no ramo 3, indicando três valores iguais a 37.\nConclusão: A mediana é 30,5 e a moda é 37, exatamente como afirma o enunciado.\nRegra rápida: No diagrama de ramos e folhas, conte cada folha como um dado e junte sempre o ramo com a folha ao ler o valor.",
+  "pegadinha": "Pegar só o 8º termo (29) ou só o 9º (32) porque eles estão em ramos diferentes, ou ler a moda como 7 em vez de 37.",
+  "conhecimento": "O diagrama de ramos e folhas preserva todos os dados ordenados, facilitando a leitura direta de mediana e moda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-05-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Ramos e folhas",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a amplitude (maior − menor) e contar todas as folhas (inclusive repetidas) acima de 30 sobre o total de 20 folhas.",
+  "enunciado": "No diagrama de ramos e folhas 1 | 2 5 5 8; 2 | 0 3 6 7 9; 3 | 1 4 4 4 6 8; 4 | 0 2 5 7 9, no qual o ramo indica a dezena e a folha a unidade, a amplitude total dos dados é 37 e exatamente 50% das observações superam o valor 30.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em quatro caixas de ferramentas onde cada caixa guarda quantidades diferentes de peças. Duas caixas não significam metade das peças se elas estiverem mais cheias que as outras duas.\nFórmula: Amplitude total = maior − menor. Percentual = (folhas acima de 30 ÷ total de folhas) × 100%.\nPasso 1: achar a amplitude total. Menor = 12; maior = 49; amplitude = 49 − 12 = 37.\nPasso 2: contar o total de observações (todas as folhas, inclusive repetidas). 4 + 5 + 6 + 5 = 20 observações.\nPasso 3: contar as observações maiores que 30 (ramos 3 e 4). 6 + 5 = 11 observações.\nPasso 4: calcular o percentual. 11 ÷ 20 = 0,55 = 55%.\nConclusão: A amplitude (37) está certa, mas 55% dos dados superam 30, e não 50%. O erro vem de olhar 2 ramos em 4 (2 ÷ 4 = 50%) ou ignorar as folhas repetidas do 34.\nRegra rápida: Em ramos e folhas, conte sempre as folhas uma a uma (inclusive repetições), nunca a quantidade de ramos.",
+  "pegadinha": "Olhar que 2 dos 4 ramos estão acima de 30 e assumir 50%, ignorando que os ramos têm quantidades desiguais de folhas.",
+  "conhecimento": "Cada folha representa uma observação individual; proporções devem ser calculadas sobre o total de folhas, não de ramos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-06-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Frequência acumulada",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair as acumuladas (88% − 36%), aplicar sobre 250 motoristas e localizar onde a curva cruza 50%.",
+  "enunciado": "A ogiva de uma pesquisa com 250 motoristas sobre o tempo de viagem indica frequências relativas acumuladas de 12% até 2 h, 36% até 4 h, 68% até 6 h, 88% até 8 h e 100% até 10 h. Nessa distribuição, 130 motoristas registraram tempo entre 4 h e 8 h, e a mediana situa-se na faixa de 4 h a 6 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no hodômetro do carro marcando a distância acumulada desde a saída. Para saber quanto você rodou entre o ponto das 4 h e o das 8 h, você subtrai a marca menor da maior.\nFórmula: Frequência da faixa = acumulada no limite superior − acumulada no limite inferior; quantidade = percentual × N (N = 250). A mediana fica na faixa em que a acumulada cruza 50%.\nPasso 1: achar o percentual entre 4 h e 8 h. 88% − 36% = 52%.\nPasso 2: converter 52% em número de motoristas. 0,52 × 250 = 130 motoristas.\nPasso 3: localizar a classe mediana (50% acumulado). Até 4 h há 36% (ainda não chegou a 50%); até 6 h há 68% (ultrapassou 50%). Logo, a mediana está entre 4 h e 6 h.\nConclusão: Tanto a quantidade de 130 motoristas quanto a faixa mediana de 4 h a 6 h conferem com a ogiva.\nRegra rápida: Na ogiva, para isolar uma faixa subtraia as acumuladas das pontas; a mediana fica onde a curva passa pelos 50%.",
+  "pegadinha": "Ler 88% direto em vez de subtrair 36%, ou confundir a faixa mediana com o meio geométrico do eixo (entre 4 h e 6 h versus 50% acumulado).",
+  "conhecimento": "A ogiva apresenta frequências acumuladas; intervalos intermediários exigem subtração, e a mediana corresponde ao acumulado de 50%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-09-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Escolha do gráfico",
+  "dificuldade": 5,
+  "raciocinio": "Verificar qual gráfico suporta múltiplos valores no eixo vertical para um mesmo valor no eixo horizontal.",
+  "enunciado": "Enquanto o histograma é adequado para representar a distribuição de estaturas agrupadas em intervalos contínuos de classe, o gráfico de linhas constitui a representação mais apropriada para analisar a relação entre idade e remuneração de servidores, mesmo quando vários servidores de mesma idade recebem valores distintos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na diferença entre o traço de um batimento cardíaco no monitor (um único valor a cada segundo) e um céu estrelado com vários pontos espalhados numa mesma coluna vertical.\nRegra: O histograma retrata a distribuição de uma variável quantitativa contínua agrupada em classes. Já para analisar a relação entre duas variáveis quantitativas com vários valores possíveis de Y para o mesmo X (como idade e remuneração), usa-se o gráfico de dispersão, e não o gráfico de linhas.\nConclusão: A primeira parte sobre o histograma está certa, mas ligar vários salários diferentes de uma mesma idade com um gráfico de linhas geraria zigue-zagues verticais sem sentido; o gráfico correto é o de dispersão. O erro está em confundir gráfico de linhas com dispersão.\nRegra rápida: Evolução de um valor por período pede gráfico de linhas; relação entre duas variáveis quantitativas pede gráfico de dispersão.",
+  "pegadinha": "Iniciar com a definição correta de histograma e trocar gráfico de dispersão por gráfico de linhas na segunda metade.",
+  "conhecimento": "O gráfico de dispersão é o instrumento adequado para visualizar a correlação entre duas variáveis quantitativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-09-2",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Escolha do gráfico",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a finalidade exclusiva do gráfico de setores (partes de um todo) e o formato contíguo das barras do histograma.",
+  "enunciado": "O gráfico de setores é inadequado para representar a evolução mensal de uma série temporal, devendo restringir-se à visualização da participação proporcional de categorias mutuamente exclusivas em um todo, enquanto o histograma emprega retângulos contíguos para retratar frequências de variáveis quantitativas agrupadas em classes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine o orçamento doméstico dividido em fatias de uma pizza (cada despesa ocupa sua parte de 100%, sem sobrepor outra) versus tijolos encostados sem espaço numa parede representando faixas contínuas de medida.\nRegra: O gráfico de setores exibe partes proporcionais de um único total (categorias mutuamente exclusivas que somam 100%), sendo inadequado para séries temporais (que pedem gráfico de linhas). O histograma usa retângulos encostados (contíguos) justamente para indicar continuidade entre as classes.\nConclusão: As duas afirmações descrevem com rigor as propriedades técnicas: setores não servem para evolução mensal, e o histograma emprega barras contíguas para variáveis quantitativas em classes.\nRegra rápida: Setores mostram partes de um todo (100%); linhas mostram evolução no tempo; histograma tem barras encostadas para classes contínuas.",
+  "pegadinha": "Desconfiar da restrição categórica (“inadequado”, “restringir-se”) sobre o gráfico de setores ao misturá-la com a definição formal de histograma.",
+  "conhecimento": "Gráfico de setores exige partes mutuamente exclusivas de um todo; histograma usa retângulos contíguos por retratar intervalos contínuos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-10-1",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva",
+  "subassunto": "Completar a tabela",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair as acumuladas para achar a faixa 20 a 40 e aplicar a regra do intervalo fechado à esquerda e aberto à direita.",
+  "enunciado": "Em uma tabela de 50 atendimentos em minutos (fi = frequência; Fac = acumulada), tem-se: 0 ⊢ 10 (fi = 6; Fac = 6), 10 ⊢ 20 (Fac = 15), 20 ⊢ 30 (fi = 13), 30 ⊢ 40 (Fac = 40) e 40 ⊢ 50 (fi = 10; Fac = 50). Nessa tabela, 50% dos atendimentos duraram de 20 a menos de 40 minutos, e um registro de exatamente 30 minutos pertence à quarta classe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa fila de entrada dividida por faixas de horário (9h às 10h e 10h às 11h): quem chega exatamente às 10h entra na turma que começa às 10h, não na que encerrou antes.\nFórmula: fi = Fac da classe − Fac anterior; percentual = (frequência da faixa ÷ N) × 100%, com N = 50. No símbolo a ⊢ b, o limite esquerdo entra e o direito fica fora.\nPasso 1: completar a 3ª classe (20 ⊢ 30). Fac = 15 + 13 = 28.\nPasso 2: achar fi da 4ª classe (30 ⊢ 40). fi = 40 − 28 = 12.\nPasso 3: somar as duas classes de 20 a menos de 40 minutos. 13 + 12 = 25 atendimentos (ou Fac 40 − Fac 15 = 25); 25 ÷ 50 = 0,50 = 50%.\nPasso 4: enquadrar o valor exato 30. Como 20 ⊢ 30 exclui 30 e 30 ⊢ 40 inclui 30, ele pertence à 4ª classe.\nConclusão: O percentual é 50% e o valor 30 cai na 4ª classe, confirmando integralmente a afirmação.\nRegra rápida: No símbolo a ⊢ b, a barra vertical fica do lado fechado (entra) e o lado sem barra é aberto (não entra).",
+  "pegadinha": "Incluir o valor 30 na terceira classe (20 ⊢ 30) ou ler Fac = 40 como se fosse 80% dos atendimentos nessa faixa.",
+  "conhecimento": "Na notação a ⊢ b, o limite inferior é incluído e o superior excluído; frequências de faixas são obtidas pela diferença de acumuladas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-20-01-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média aritmética",
+  "subassunto": "Retirada de valores e novo divisor",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique a média inicial pela frota total, subtraia a quilometragem retirada e divida pelo novo número de viaturas (14).",
+  "enunciado": "Uma unidade operacional conta com 16 viaturas cuja quilometragem média é de 54.000 km. Se duas dessas viaturas, que juntas acumulam 136.000 km, forem retiradas de circulação, a quilometragem média da frota remanescente passará a ser inferior a 51.500 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma bandeja com 16 frutas na balança. Ao retirar duas frutas mais pesadas que a média, o peso médio cai, mas o peso restante passa a ser dividido apenas pelas 14 frutas que ficaram.\nFórmula: Soma = M × n, em que M é a média em km e n é a quantidade de viaturas. Ela serve para recuperar o total rodado antes de subtrair os veículos retirados.\nPasso 1: achar a quilometragem total inicial das 16 viaturas. 16 × 54.000 = 864.000 km.\nPasso 2: descontar a soma das duas viaturas retiradas. 864.000 − 136.000 = 728.000 km.\nPasso 3: atualizar a quantidade de viaturas e dividir. 16 − 2 = 14 viaturas; 728.000 ÷ 14 = 52.000 km.\nConclusão: a nova média é 52.000 km, que é superior a 51.500 km, contrariando a afirmação. Quem esquece de diminuir o divisor e divide 728.000 por 16 encontra 45.500 km e cai na armadilha.\nRegra rápida: saiu item do grupo, subtraia o valor da soma e diminua também o divisor.",
+  "pegadinha": "Manter o divisor antigo (16 em vez de 14), o que derruba falsamente a média para 45.500 km.",
+  "conhecimento": "A soma dos elementos equivale ao produto da média pela quantidade, e a retirada altera tanto a soma quanto o divisor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-20-02-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média ponderada",
+  "subassunto": "Cálculo de valor faltante com pesos",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique a meta pela soma dos pesos (10), subtraia os pontos ponderados já obtidos e divida o restante pelo peso da terceira prova (5).",
+  "enunciado": "Em um curso de formação, a média final resulta de três provas com pesos 2, 3 e 5, nessa ordem. Um candidato que tirou 9,0 na primeira e 5,4 na segunda somente alcançará média final de 7,2 se obtiver nota superior a 7,5 na terceira prova.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa compra de pacotes de tamanhos diferentes no mercado — 2 do primeiro tipo, 3 do segundo e 5 do terceiro. O valor médio por pacote depende de quantos pacotes existem de cada tipo.\nFórmula: Mp = (v₁×p₁ + v₂×p₂ + v₃×p₃) ÷ (p₁ + p₂ + p₃), onde v é cada nota e p é o respectivo peso (sem unidade). Ela serve porque as provas têm importâncias diferentes.\nPasso 1: somar os pesos e achar o total ponderado exigido. 2 + 3 + 5 = 10; 7,2 × 10 = 72,0 pontos.\nPasso 2: calcular os pontos ponderados das duas primeiras provas. 2 × 9,0 = 18,0 e 3 × 5,4 = 16,2; soma parcial = 18,0 + 16,2 = 34,2.\nPasso 3: achar quanto falta e dividir pelo peso 5 da última prova. 72,0 − 34,2 = 37,8; 37,8 ÷ 5 = 7,56.\nConclusão: a nota exata necessária é 7,56, logo superior a 7,5. Quem ignora os pesos e faz média simples encontra 7,2 e erra o julgamento.\nRegra rápida: em média ponderada, multiplique a meta pela soma dos pesos antes de isolar a nota que falta.",
+  "pegadinha": "Ignorar os pesos e usar média aritmética simples, o que resulta em 7,2 e induz a marcar a afirmação como incorreta.",
+  "conhecimento": "Na média ponderada, o denominador é a soma dos pesos, e cada nota entra multiplicada pelo seu respectivo peso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-20-03-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Propriedades da média",
+  "subassunto": "Ordem entre soma e multiplicação por constante",
+  "dificuldade": 5,
+  "raciocinio": "Aplique à média exatamente a mesma sequência feita em cada valor: primeiro some R$ 60,00 e só depois multiplique por 1,15.",
+  "enunciado": "O valor médio das diárias pagas a uma equipe de fiscalização é de R$ 240,00. Se cada diária receber primeiro um acréscimo fixo de R$ 60,00 e, sobre o novo montante, incidir reajuste de 15%, a média das diárias passará a ser de R$ 336,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma etiqueta de preço em uma loja. Se o gerente soma R$ 60,00 primeiro e depois aplica 15% de aumento sobre o valor atualizado, os 15% incidem também sobre esses R$ 60,00.\nFórmula: Mnova = (M + b) × a, em que M é a média inicial em reais, b é o acréscimo fixo em reais e a é o fator de reajuste (1 + taxa). A média acompanha soma e multiplicação feitas igualmente em todos os dados.\nPasso 1: aplicar o acréscimo fixo de R$ 60,00 à média inicial. 240 + 60 = R$ 300,00.\nPasso 2: converter o reajuste de 15% em fator multiplicativo. 1 + 0,15 = 1,15.\nPasso 3: multiplicar o novo valor por 1,15. 300 × 1,15 = R$ 345,00.\nConclusão: a nova média é R$ 345,00, e não R$ 336,00. O número 336,00 surge quando se troca a ordem das operações (240 × 1,15 = 276 e 276 + 60 = 336), deixando os R$ 60,00 sem o reajuste de 15%.\nRegra rápida: a média repete as operações dos dados na exata ordem em que elas acontecem.",
+  "pegadinha": "Inverter a ordem das operações, aplicando 15% antes de somar R$ 60,00 e obtendo R$ 336,00.",
+  "conhecimento": "Transformações lineares aplicadas a todos os elementos reproduzem-se na média aritmética respeitando rigorosamente a ordem das operações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-20-04-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média harmônica",
+  "subassunto": "Velocidade média em três trechos iguais",
+  "dificuldade": 5,
+  "raciocinio": "Em trechos de mesma extensão, a distância se cancela e a velocidade média equivale à média harmônica das três velocidades.",
+  "enunciado": "Uma viatura percorre três trechos rodoviários de mesmo comprimento às velocidades constantes de 40 km/h, 60 km/h e 120 km/h, respectivamente. Nessas condições, a velocidade média no percurso total independe da extensão dos trechos e equivale exatamente a 60 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em caminhar três quarteirões iguais, um bem devagar, um normal e um correndo. Você passa muito mais tempo no quarteirão lento, por isso a velocidade menor puxa a média para baixo.\nFórmula: Mh = n ÷ (1÷v₁ + 1÷v₂ + 1÷v₃), onde n é o número de trechos iguais e v são as velocidades em km/h. Ela serve porque a distância de cada trecho é igual e se cancela na razão distância total ÷ tempo total.\nPasso 1: escrever a soma dos inversos usando denominador comum 120. 1÷40 = 3÷120, 1÷60 = 2÷120 e 1÷120 = 1÷120.\nPasso 2: somar as frações obtidas. (3 + 2 + 1) ÷ 120 = 6 ÷ 120 = 1 ÷ 20.\nPasso 3: dividir a quantidade de trechos (3) por essa soma. 3 ÷ (1÷20) = 3 × 20 = 60 km/h.\nConclusão: qualquer que seja a extensão igual dos trechos, a velocidade média é exatamente 60 km/h, confirmando a afirmação. Quem faz média aritmética acha 73,3 km/h e desconfia do resultado.\nRegra rápida: velocidades em distâncias iguais exigem média harmônica, que sempre fica abaixo da média aritmética.",
+  "pegadinha": "Achar que falta a distância do trajeto ou calcular a média aritmética (73,3 km/h) no lugar da média harmônica.",
+  "conhecimento": "A velocidade média em n percursos de igual comprimento independe da distância e corresponde à média harmônica das velocidades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-20-05-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média geométrica",
+  "subassunto": "Taxa média equivalente em variações sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Transforme as variações em fatores multiplicativos (1,60 e 0,90), multiplique-os e extraia a raiz quadrada para achar a taxa média anual.",
+  "enunciado": "O volume de apreensões em uma rodovia aumentou 60% no primeiro ano e recuou 10% no segundo. Para produzir esse mesmo resultado acumulado ao fim do biênio, uma taxa anual constante de crescimento precisaria ser superior a 22%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em um dinheiro aplicado cujo saldo sobe num período e cai no outro. Cada porcentagem age sobre o saldo atualizado daquele momento, como juros compostos, e não sobre o valor inicial.\nFórmula: F = √(f₁ × f₂), em que f₁ e f₂ são os fatores multiplicativos de cada ano (1 + aumento ou 1 − queda, sem unidade) e F é o fator anual médio. Ela serve porque variações sucessivas se acumulam por multiplicação.\nPasso 1: converter as duas taxas em fatores. Aumento de 60% dá 1 + 0,60 = 1,60; recuo de 10% dá 1 − 0,10 = 0,90.\nPasso 2: multiplicar os fatores para obter o fator do biênio. 1,60 × 0,90 = 1,44.\nPasso 3: tirar a raiz quadrada e subtrair 1. √1,44 = 1,20; 1,20 − 1 = 0,20, ou seja, 20% ao ano.\nConclusão: a taxa média anual é 20%, portanto inferior a 22%. O erro vem de fazer a média aritmética das taxas, (60% − 10%) ÷ 2 = 25%, que supera 22%.\nRegra rápida: taxa média de variações sucessivas usa média geométrica dos fatores, nunca média simples das porcentagens.",
+  "pegadinha": "Tirar a média aritmética entre +60% e −10%, obtendo 25% e marcando a afirmação como certa.",
+  "conhecimento": "A taxa média equivalente de variações percentuais sucessivas obtém-se pela média geométrica dos fatores multiplicativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-20-06-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média de dados agrupados",
+  "subassunto": "Média estimada pelos pontos médios",
+  "dificuldade": 5,
+  "raciocinio": "Calcule o ponto médio de cada classe, multiplique pela frequência correspondente, some os produtos e divida pelo total de 20 casos.",
+  "enunciado": "Os tempos de 20 abordagens rodoviárias distribuíram-se nas classes 0 ⊢ 8 min (5 casos), 8 ⊢ 16 min (9 casos), 16 ⊢ 24 min (4 casos) e 24 ⊢ 32 min (2 casos). Estimada pelos pontos médios de cada classe, a média dessas durações é superior a 14 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine quatro gavetas de peças separadas por faixa de valor. Sem saber o valor individual de cada peça, você usa o valor central da gaveta multiplicado por quantas peças estão lá dentro.\nFórmula: M = Σ(pm × f) ÷ N, onde pm é o ponto médio da classe em minutos, f é a frequência (número de casos) e N é o total de casos. Ela serve para ponderar cada intervalo pela sua quantidade de registros.\nPasso 1: achar o ponto médio de cada classe somando os extremos e dividindo por 2. 4, 12, 20 e 28 minutos.\nPasso 2: multiplicar cada ponto médio pela sua frequência e somar. 4×5 = 20; 12×9 = 108; 20×4 = 80; 28×2 = 56; total = 20 + 108 + 80 + 56 = 264.\nPasso 3: dividir a soma pelo total de abordagens. 264 ÷ 20 = 13,2 minutos.\nConclusão: a média estimada é 13,2 minutos, logo inferior a 14 minutos. Quem ignora as frequências faz (4 + 12 + 20 + 28) ÷ 4 = 16 minutos, ou usa os limites superiores e acha 17,2 minutos, errando o item.\nRegra rápida: em tabela de classes, o ponto médio é o valor e a frequência é o peso.",
+  "pegadinha": "Ignorar as frequências (achando 16 min) ou usar os limites superiores das classes (achando 17,2 min), superando 14 minutos.",
+  "conhecimento": "A média de dados agrupados em intervalos é a média ponderada dos pontos médios das classes pelas suas respectivas frequências.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-02-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média ponderada",
+  "subassunto": "Aprovação com soma de pesos diferente de 10",
+  "dificuldade": 5,
+  "raciocinio": "Some os pesos (12), calcule os pontos ponderados com a nota 7,6 e verifique se o total atinge o mínimo exigido (7,0 × 12 = 84).",
+  "enunciado": "Em um curso de formação com três avaliações de pesos 3, 4 e 5, respectivamente, exige-se média ponderada mínima de 7,0. Um candidato com notas 5,5 na primeira e 7,5 na segunda obterá aprovação caso tire 7,6 na terceira avaliação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em um torneio de três fases com multiplicadores crescentes (×3, ×4 e ×5). Um bom desempenho na fase final, cujo peso é maior, compensa uma nota baixa na primeira etapa.\nFórmula: Mp = (v₁×p₁ + v₂×p₂ + v₃×p₃) ÷ (p₁ + p₂ + p₃), em que v são as notas e p os pesos (sem unidade). Ela serve para checar se a soma ponderada atinge o piso exigido.\nPasso 1: somar os pesos e calcular a pontuação mínima necessária. 3 + 4 + 5 = 12; 7,0 × 12 = 84,0 pontos.\nPasso 2: calcular os pontos ponderados obtidos com nota 7,6 na última prova. 3 × 5,5 = 16,5; 4 × 7,5 = 30,0; 5 × 7,6 = 38,0.\nPasso 3: somar os pontos e dividir pela soma dos pesos. 16,5 + 30,0 + 38,0 = 84,5; 84,5 ÷ 12 = 7,04 (arredondado).\nConclusão: como 7,04 supera 7,0 (a nota mínima exata seria 7,5), o candidato é aprovado. Quem calcula média simples acha que ele precisaria de 8,0 e marca errado por engano.\nRegra rápida: nunca assuma que a soma dos pesos vale 10; some todos os pesos antes de multiplicar pela meta.",
+  "pegadinha": "Usar média simples (que exige 8,0) ou inverter os pesos, levando a crer que 7,6 seria insuficiente.",
+  "conhecimento": "Na média ponderada, a nota mínima resulta da comparação entre a soma dos produtos nota × peso e a meta multiplicada pela soma total dos pesos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-03-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Propriedades das medidas de posição",
+  "subassunto": "Transformação linear na mediana e na moda",
+  "dificuldade": 5,
+  "raciocinio": "Aplique o aumento de 20% e depois o abono de R$ 300,00 diretamente sobre a mediana e a moda, pois ambas acompanham transformações lineares.",
+  "enunciado": "Em um setor cujos vencimentos têm mediana de R$ 3.800,00 e moda única de R$ 3.500,00, se todos os servidores receberem reajuste de 20% seguido de abono fixo de R$ 300,00, a nova mediana e a nova moda passarão a ser, respectivamente, R$ 4.860,00 e R$ 4.500,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine uma fila de corredores ordenados pelo tempo de chegada. Se todos os tempos forem multiplicados por 1,20 e somados a 300, ninguém troca de lugar na fila, logo o valor do meio e o mais repetido sofrem a mesma conta.\nFórmula: Novo valor = (Valor inicial × a) + b, onde a é o fator de reajuste (1,20) e b é o abono fixo em reais (300). Essa regra vale para média, mediana e moda quando a é positivo.\nPasso 1: transformar o aumento de 20% em fator multiplicativo. 1 + 0,20 = 1,20.\nPasso 2: recalcular a mediana na ordem pedida. 3.800 × 1,20 = 4.560; 4.560 + 300 = R$ 4.860,00.\nPasso 3: recalcular a moda na mesma ordem. 3.500 × 1,20 = 4.200; 4.200 + 300 = R$ 4.500,00.\nConclusão: os dois valores obtidos (R$ 4.860,00 e R$ 4.500,00) conferem com a afirmação. Quem acha que a propriedade vale só para a média ou soma R$ 300 antes dos 20% acaba errando.\nRegra rápida: multiplicar por fator positivo e somar constante altera média, mediana e moda do mesmo modo.",
+  "pegadinha": "Supor que a transformação linear se aplica apenas à média aritmética ou somar o abono antes de aplicar os 20%.",
+  "conhecimento": "Ao aplicar uma transformação linear y = a × x + b (a > 0) a todo o conjunto, média, mediana e moda sofrem exatamente a mesma transformação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-03-2",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Propriedades das medidas de posição",
+  "subassunto": "Efeito da multiplicação sobre a diferença entre medidas",
+  "dificuldade": 5,
+  "raciocinio": "A taxa fixa se cancela na diferença entre média e mediana, mas o reajuste de 15% multiplica essa distância de R$ 60,00 para R$ 69,00.",
+  "enunciado": "Os valores das multas aplicadas em um posto têm média de R$ 500,00 e mediana de R$ 440,00. Se todos os valores forem reajustados em 15% e, depois, acrescidos de taxa fixa de R$ 25,00, a diferença entre a nova média e a nova mediana permanecerá igual a R$ 60,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine dois pontos marcados em um elástico. Se você apenas empurra o elástico para o lado (somar taxa fixa), a distância entre os pontos não muda; mas se você estica o elástico em 15% (multiplicar), a distância também cresce 15%.\nFórmula: Novo valor = (Valor inicial × a) + b, com a = 1,15 e b = 25 reais. Na subtração entre duas medidas, o termo b se anula, mas o fator a multiplica a diferença.\nPasso 1: calcular a nova média. 500 × 1,15 = 575; 575 + 25 = R$ 600,00.\nPasso 2: calcular a nova mediana. 440 × 1,15 = 506; 506 + 25 = R$ 531,00.\nPasso 3: subtrair a nova mediana da nova média. 600 − 531 = R$ 69,00.\nConclusão: a diferença sobe para R$ 69,00, e não permanece em R$ 60,00. O erro ocorre ao pensar que um reajuste igual para todos preserva a diferença absoluta, quando na verdade ele aumenta essa diferença em 15% (60 × 1,15 = 69).\nRegra rápida: somar constante mantém a distância entre medidas; multiplicar por fator amplia a distância na mesma proporção.",
+  "pegadinha": "Acreditar que um reajuste percentual igual para todos os dados preserva a diferença absoluta entre média e mediana.",
+  "conhecimento": "Em uma transformação linear y = a × x + b, a diferença entre média e mediana independe de b, mas fica multiplicada por a.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-04-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média aritmética",
+  "subassunto": "Média de subgrupo em grupos reunidos",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a soma total dos 60 agentes, subtraia a soma dos 24 da turma A e divida o restante pelos 36 agentes da turma B.",
+  "enunciado": "Em um teste de aptidão aplicado a 60 agentes, a média geral foi de 72 pontos. Sabendo-se que a turma A, composta por 24 agentes, alcançou média de 81 pontos, a média obtida pela turma B, formada pelos demais participantes, foi superior a 65 pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em misturar dois baldes de água de tamanhos diferentes, um pequeno mais quente e um maior mais frio. Como o balde maior tem mais água, a temperatura final fica mais perto dele, e não exatamente no meio das duas.\nFórmula: Soma = M × n, onde M é a média em pontos e n é o número de agentes. Ela permite passar das médias para os totais de pontos, que podem ser somados e subtraídos.\nPasso 1: achar o total de pontos dos 60 agentes. 60 × 72 = 4.320 pontos.\nPasso 2: achar o total de pontos da turma A e subtrair do total geral. 24 × 81 = 1.944; 4.320 − 1.944 = 2.376 pontos.\nPasso 3: contar os agentes da turma B e dividir. 60 − 24 = 36 agentes; 2.376 ÷ 36 = 66 pontos.\nConclusão: a média da turma B foi 66 pontos, realmente superior a 65 pontos. Quem supõe que 72 está no meio exato faz 2 × 72 − 81 = 63 pontos e julga o item errado.\nRegra rápida: nunca tire média simples das médias de grupos com tamanhos diferentes; converta tudo em somas totais.",
+  "pegadinha": "Tratar a média geral como ponto médio exato entre as duas turmas (2 × 72 − 81 = 63), ignorando que a turma B é maior.",
+  "conhecimento": "A soma do grupo completo equivale à soma das médias parciais ponderadas pelo número de elementos de cada subgrupo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-09-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média de dados agrupados",
+  "subassunto": "Intervalos semiabertos e ponto médio",
+  "dificuldade": 5,
+  "raciocinio": "Encontre os pontos médios (3, 9, 15 e 21), multiplique cada um pela quantidade de agentes da classe, some e divida por 25.",
+  "enunciado": "O tempo de serviço de 25 agentes distribui-se em quatro classes de anos, sendo 0 ⊢ 6 (4 agentes), 6 ⊢ 12 (7), 12 ⊢ 18 (9) e 18 ⊢ 24 (5). Usando-se o ponto médio de cada classe, o tempo médio de serviço estimado para esse grupo é inferior a 12,5 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine caixas de livros separadas em quatro prateleiras por faixa de peso. A prateleira com mais caixas pesa mais na média, usando o valor central de cada faixa.\nFórmula: M = Σ(pm × f) ÷ N, onde pm é o ponto médio da classe em anos, f é a frequência e N é o total de agentes (25). Mesmo sem incluir o limite superior, o ponto médio segue sendo a metade entre os extremos.\nPasso 1: achar os pontos médios das classes. (0+6)÷2 = 3; (6+12)÷2 = 9; (12+18)÷2 = 15; (18+24)÷2 = 21 anos.\nPasso 2: multiplicar cada ponto médio pela frequência e somar. 4×3 = 12; 7×9 = 63; 9×15 = 135; 5×21 = 105; soma = 315.\nPasso 3: dividir a soma pelo total de agentes. 315 ÷ 25 = 12,6 anos.\nConclusão: a média é 12,6 anos, superior a 12,5 anos. Quem ignora os pesos acha 12,0 anos, e quem usa os limites inferiores acha 9,6 anos.\nRegra rápida: em classes semiabertas, use (início + fim) ÷ 2 e multiplique sempre pela frequência.",
+  "pegadinha": "Calcular a média simples dos pontos médios (12,0 anos) ou usar os limites inferiores (9,6 anos), ficando abaixo de 12,5 anos.",
+  "conhecimento": "Na estimativa da média por classes semiabertas, o ponto médio é a semissoma dos limites e deve ser ponderado pelas frequências.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q17-1",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média aritmética",
+  "subassunto": "Média do todo a partir das médias das partes",
+  "dificuldade": 5,
+  "raciocinio": "A média total depende só das somas parciais (4 × 11,5 e 3 × 22,0), dispensando os valores individuais, e fecha exatamente em 16,0.",
+  "enunciado": "Em um conjunto de 7 registros numéricos, a média dos quatro menores valores é 11,5 e a dos três maiores é 22,0. O cálculo da média aritmética de todo o conjunto prescinde do conhecimento individual de cada registro e resulta exatamente em 16,0.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa conta de restaurante dividida em duas mesas, uma com 4 pessoas e outra com 3. Para achar o gasto médio por pessoa no total, você não precisa ver cada prato — só a conta total de cada mesa.\nFórmula: Mtotal = (n₁×M₁ + n₂×M₂) ÷ (n₁ + n₂), onde n é a quantidade e M é a média de cada parte. Ela serve porque a soma geral depende só das somas parciais, prescindindo (dispensando) dos valores isolados.\nPasso 1: calcular a soma dos 4 menores registros. 4 × 11,5 = 46,0.\nPasso 2: calcular a soma dos 3 maiores registros. 3 × 22,0 = 66,0.\nPasso 3: somar as duas partes e dividir por 7. 46,0 + 66,0 = 112,0; 112,0 ÷ 7 = 16,0.\nConclusão: a média dispensa os valores individuais e vale exatamente 16,0. Quem confunde “prescinde” com “precisa” ou tira média simples entre 11,5 e 22,0 (16,75) erra o item.\nRegra rápida: “prescinde” quer dizer dispensa; para juntar grupos, ache a soma de cada parte e divida pelo total.",
+  "pegadinha": "Confundir “prescinde” (dispensa) com “precisa”, ou fazer média simples das duas médias (16,75).",
+  "conhecimento": "A média aritmética de um conjunto partido em subgrupos independe dos elementos individuais e equivale à soma total dividida pela quantidade total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-01-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana de dados brutos",
+  "subassunto": "Quantidade par de valores",
+  "dificuldade": 5,
+  "raciocinio": "Ordenar os 8 valores antes de achar a mediana e conferir a média aritmética.",
+  "enunciado": "Em oito aferições de radar, em km/h, registraram-se 94, 72, 118, 86, 68, 102, 82 e 114; nesse conjunto, a média aritmética é igual a 92 km/h, mas a mediana das velocidades é inferior a 85 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em oito pessoas de alturas diferentes entrando numa sala fora de ordem. Para achar a altura do meio, você primeiro coloca todo mundo em fila do menor para o maior.\nFórmula: Média = soma de todos os valores ÷ quantidade de valores (em km/h). Mediana com quantidade par = média dos dois valores centrais do rol ordenado. Serve aqui porque há 8 velocidades fora de ordem.\nPasso 1: Somar as velocidades e dividir por 8 para a média. (94 + 72 + 118 + 86 + 68 + 102 + 82 + 114) ÷ 8 = 736 ÷ 8 = 92 km/h.\nPasso 2: Ordenar as 8 velocidades do menor para o maior: 68, 72, 82, 86, 94, 102, 114, 118.\nPasso 3: Pegar a 4ª e a 5ª posições (86 e 94) e tirar a média. (86 + 94) ÷ 2 = 180 ÷ 2 = 90 km/h.\nConclusão: A média é mesmo 92 km/h, mas a mediana vale 90 km/h, que não é inferior a 85 km/h. Quem esquece de ordenar pega 86 e 68 da lista bruta e acha 77 km/h.\nRegra rápida: Mediana sem ordenar a lista antes é armadilha certa.",
+  "pegadinha": "Acerta a média aritmética e induz a calcular a mediana pelos termos centrais da lista sem ordenar (77 km/h).",
+  "conhecimento": "Em amostra com n par, a mediana é a média dos termos n/2 e n/2 + 1 somente após colocar os dados em ordem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-02-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana e média",
+  "subassunto": "Efeito de um valor extremo",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se aumentar só o último termo do rol altera a posição central ou apenas a soma.",
+  "enunciado": "Em um rol de nove aferições de velocidade, o aumento exclusivo do nono termo eleva necessariamente a média aritmética e mantém a mediana sempre inalterada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine nove caixas enfileiradas da mais leve para a mais pesada. Se você colocar ainda mais peso só na última caixa da fila, o peso médio sobe, mas a caixa que está no meio nem sai do lugar.\nRegra: A média aritmética depende da soma de todos os valores dividida pela quantidade. A mediana de 9 valores depende apenas do 5º termo quando a lista está ordenada. Como o 9º termo já é o maior, aumentá-lo ainda mais não muda sua posição na fila nem altera o 5º termo.\nConclusão: A soma total cresce, então a média sobe obrigatoriamente, enquanto o 5º valor continua exatamente o mesmo, mantendo a mediana sempre igual. Mesmo com palavras fortes como “necessariamente” e “sempre”, a afirmação descreve a regra exata.\nRegra rápida: Aumentar ainda mais o maior valor do rol puxa a média para cima, mas nunca move a mediana.",
+  "pegadinha": "Usa termos fortes como “necessariamente” e “sempre” para fazer uma regra verdadeira parecer generalização falsa.",
+  "conhecimento": "Elevar exclusivamente o maior elemento de um rol aumenta a soma (média) sem alterar o termo central (mediana).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-02-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana e média",
+  "subassunto": "Efeito de um valor extremo",
+  "dificuldade": 5,
+  "raciocinio": "Reordenar a lista após reduzir o maior valor para ver se ele cruzou a posição central.",
+  "enunciado": "Em cinco medições de tempo, em minutos, iguais a 10, 14, 18, 22 e 46, a retificação do maior valor para 12 reduz a média aritmética em 6,8 minutos e mantém a mediana invariante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em cinco corredores em fila do mais rápido ao mais lento. Se o último colocado melhora muito o tempo e ultrapassa vários colegas, quem ocupava o meio da fila muda.\nFórmula: Média = soma dos tempos ÷ 5 (em minutos). Mediana de 5 valores = 3º termo do rol ordenado. Serve aqui porque um dado mudou de posição na fila.\nPasso 1: Calcular a média e a mediana antes. Soma = 10 + 14 + 18 + 22 + 46 = 110; média = 110 ÷ 5 = 22 min; 3º termo (mediana) = 18 min.\nPasso 2: Trocar 46 por 12 e reordenar o rol: 10, 12, 14, 18, 22.\nPasso 3: Calcular a nova média e a nova mediana. Nova soma = 76; nova média = 76 ÷ 5 = 15,2 min (queda de 22 − 15,2 = 6,8 min). Novo 3º termo (mediana) = 14 min.\nConclusão: A média caiu mesmo 6,8 minutos, mas a mediana mudou de 18 para 14 minutos. O erro vem de decorar que alterar o maior valor nunca mexe na mediana.\nRegra rápida: A mediana só fica igual se o valor alterado não cruzar o centro do rol.",
+  "pegadinha": "Explora o mito de que corrigir o valor extremo nunca altera a mediana, mesmo quando o novo valor cai abaixo do centro.",
+  "conhecimento": "A mediana permanece invariante apenas quando a alteração de um extremo não o faz atravessar a posição central.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-03-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana de dados agrupados",
+  "subassunto": "Dados sem classes",
+  "dificuldade": 5,
+  "raciocinio": "Montar a frequência acumulada até 40 e notar que o 20º e o 21º termos ficam em linhas distintas.",
+  "enunciado": "Em fiscalização de 40 caminhões, registraram-se 0 irregularidades em 12 veículos, 1 em 8, 2 em 9, 3 em 6 e 4 em 5; nessa distribuição, a mediana de irregularidades por veículo é igual a 1,5 e supera a moda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine 40 fichas empilhadas em ordem crescente de irregularidades: primeiro 12 fichas com 0, depois 8 com 1, depois 9 com 2. Para achar a mediana, olhamos as duas fichas bem do meio da pilha.\nFórmula: Com total n = 40 (par), a mediana é a média dos valores na 20ª e na 21ª posições, localizadas pela frequência acumulada. Moda é o valor que mais se repete.\nPasso 1: Somar as frequências acumuladas. Valor 0: até a 12ª posição. Valor 1: 12 + 8 = até a 20ª posição. Valor 2: 20 + 9 = até a 29ª posição.\nPasso 2: Identificar os termos centrais. A 20ª posição tem valor 1 e a 21ª posição já entra na linha do valor 2.\nPasso 3: Calcular a mediana e a moda. Mediana = (1 + 2) ÷ 2 = 1,5. Moda = 0, pois aparece 12 vezes (maior frequência).\nConclusão: A mediana é 1,5 e supera a moda (0). Quem para na linha em que a acumulada bate 20 acha mediana igual a 1 e erra.\nRegra rápida: Com n par em tabela, se a acumulada empatar exatamente em n/2, a mediana fica entre essa linha e a próxima.",
+  "pegadinha": "Induz a parar na linha cuja frequência acumulada iguala n/2 (achando 1) ou a confundir a moda com a frequência 12.",
+  "conhecimento": "Em tabela de frequências com n par, se uma acumulada iguala n/2, o termo n/2 + 1 pertence à linha seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-04-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana de dados agrupados",
+  "subassunto": "Dados com classes",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a fórmula de interpolação usando a frequência acumulada anterior (20), não a simples (12).",
+  "enunciado": "Em 50 ocorrências rodoviárias, os tempos de atendimento, em minutos, distribuíram-se nas classes 10 ⊢ 20 (8), 20 ⊢ 30 (12), 30 ⊢ 40 (20) e 40 ⊢ 50 (10); por interpolação linear, a mediana desses tempos é superior a 35 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa estrada dividida em trechos de 10 minutos onde os 50 registros estão distribuídos. Sabemos em qual trecho está o 25º registro e avançamos proporcionalmente dentro dele como numa régua.\nFórmula: Md = l + ((n ÷ 2 − F) ÷ f) × h, em minutos, onde l é o início da classe mediana, n é o total, F é a frequência acumulada antes da classe, f é a frequência da classe e h é a largura da classe.\nPasso 1: Achar a posição central e a classe mediana. n ÷ 2 = 50 ÷ 2 = 25. Acumuladas: 8, depois 8 + 12 = 20, depois 20 + 20 = 40. A 25ª posição cai na classe 30 ⊢ 40.\nPasso 2: Separar os dados da classe 30 ⊢ 40. l = 30, F = 20, f = 20 e h = 40 − 30 = 10.\nPasso 3: Calcular a mediana. Md = 30 + ((25 − 20) ÷ 20) × 10 = 30 + (5 ÷ 20) × 10 = 30 + 0,25 × 10 = 32,5 minutos.\nConclusão: A mediana é 32,5 minutos, logo não supera 35 minutos. Quem usa a frequência simples anterior (12) no lugar da acumulada (20) calcula 36,5 minutos e cai no erro.\nRegra rápida: Na interpolação da mediana, F é sempre a soma de todas as classes anteriores, nunca só a da linha de cima.",
+  "pegadinha": "Esconde o erro clássico de substituir a frequência acumulada anterior (20) pela frequência simples da classe anterior (12), que levaria a 36,5 min.",
+  "conhecimento": "Na interpolação linear em classes, Md = l + ((n/2 − F) ÷ f) × h exige a frequência acumulada anterior F.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-04-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana de dados agrupados",
+  "subassunto": "Dados com classes",
+  "dificuldade": 5,
+  "raciocinio": "Recordar a hipótese de uniformidade na classe mediana e o sentido exato de prescindir.",
+  "enunciado": "Na estimativa da mediana de dados agrupados em intervalos de classe por interpolação linear, pressupõe-se distribuição uniforme dos valores no interior da classe mediana, e o resultado obtido prescinde do conhecimento da dispersão interna das demais classes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine carros estacionados em quatro quarteirões de uma avenida. Para estimar onde está o carro do meio dentro do terceiro quarteirão, supomos que os carros ali estão igualmente espaçados e só precisamos saber quantos carros existem nos outros quarteirões, não a posição exata de cada um deles.\nRegra: A interpolação linear aplica uma regra de três proporcional dentro da classe mediana, o que equivale a assumir distribuição uniforme nesse intervalo. Já das demais classes a fórmula utiliza apenas a contagem de frequências para achar o total n e a acumulada anterior F, dispensando (prescindindo de) como os valores se espalham lá dentro.\nConclusão: Ambas as exigências técnicas estão corretas. A palavra “prescinde” significa “dispensa”, e não “exige”, o que costuma derrubar quem lê apressado.\nRegra rápida: Interpolação linear supõe uniformidade só na classe mediana e dispensa a posição interna dos dados nas outras classes.",
+  "pegadinha": "Combina o vocábulo “prescinde” (dispensa) com uma afirmação contraintuitiva sobre ignorar a dispersão interna das demais classes.",
+  "conhecimento": "A interpolação linear pressupõe uniformidade na classe mediana e depende apenas das contagens das outras classes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-05-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Separatrizes",
+  "subassunto": "Quartis, decis e percentis",
+  "dificuldade": 5,
+  "raciocinio": "Converter cada separatriz para porcentagem acumulada e conferir se os pares coincidem.",
+  "enunciado": "Em uma distribuição contínua de valores distintos, o segundo quartil coincide simultaneamente com o quinto decil e o quinquagésimo percentil, ao passo que o terceiro quartil equivale ao sétimo decil e ao septuagésimo quinto percentil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um bolo dividido em fatias iguais: quartis cortam em 4 pedaços de 25%, decis cortam em 10 pedaços de 10% e percentis cortam em 100 fatias de 1%. Duas marcas só coincidem quando juntam a mesma porcentagem do bolo.\nFórmula: Quartil k = k × 25%. Decil k = k × 10%. Percentil k = k × 1%. Serve aqui para traduzir todas as medidas para porcentagem e comparar.\nPasso 1: Converter o primeiro grupo. Q₂ = 2 × 25% = 50%; D₅ = 5 × 10% = 50%; P₅₀ = 50%. Todos coincidem com a mediana.\nPasso 2: Converter o segundo grupo. Q₃ = 3 × 25% = 75% e P₇₅ = 75%, mas o sétimo decil vale D₇ = 7 × 10% = 70%.\nConclusão: A primeira parte da frase acerta, porém o terceiro quartil (75%) não equivale ao sétimo decil (70%), ficando entre D₇ e D₈. O erro nasce de associar o número 7 de D₇ ao 75%.\nRegra rápida: Passe sempre quartis (×25%), decis (×10%) e percentis (×1%) para porcentagem antes de comparar.",
+  "pegadinha": "Abre com uma equivalência clássica correta (Q₂ = D₅ = P₅₀) e infiltra D₇ (70%) junto a Q₃ e P₇₅ (75%).",
+  "conhecimento": "Q₃ corresponde a 75% (P₇₅), situando-se entre D₇ (70%) e D₈ (80%).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-06-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Propriedades da mediana",
+  "subassunto": "Aumento seguido de abono",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar primeiro o reajuste percentual e só depois somar o abono fixo sobre a mediana.",
+  "enunciado": "A mediana das remunerações de quinze servidores é igual a R$ 6.000; caso todos recebam reajuste linear de 15% e, em seguida, acréscimo fixo de R$ 400 sobre o valor já reajustado, a nova mediana passará a ser de R$ 7.360.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa compra online: primeiro a loja aplica um reajuste de 15% no preço de cada produto e só no fim cobra um frete fixo de R$ 400. O frete não entra na conta dos 15%.\nFórmula: Nova mediana = (mediana antiga × 1,15) + 400, em reais. Multiplicar por 1,15 equivale a somar 15%. Como todos sofrem a mesma regra crescente, quem estava no meio continua no meio.\nPasso 1: Calcular o reajuste de 15% sobre R$ 6.000. 6.000 × 0,15 = 900. Novo valor = 6.000 + 900 = R$ 6.900.\nPasso 2: Somar o acréscimo fixo de R$ 400 ao valor já reajustado. 6.900 + 400 = R$ 7.300.\nConclusão: A nova mediana é R$ 7.300, e não R$ 7.360. O valor R$ 7.360 surge do descuido de somar R$ 400 antes do reajuste: (6.000 + 400) × 1,15 = 6.400 × 1,15 = 7.360.\nRegra rápida: A mediana acompanha as operações na ordem exata em que ocorrem; abono posterior não recebe percentual.",
+  "pegadinha": "Apresenta R$ 7.360, resultado exato de inverter a ordem das operações e aplicar 15% também sobre o abono fixo.",
+  "conhecimento": "Transformações crescentes aplicam-se diretamente à mediana, respeitando a ordem entre multiplicação e adição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-21-06-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Propriedades da mediana",
+  "subassunto": "Transformação linear decrescente",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a transformação P = 2 × (60 − T) inverte o rol, mas preserva os termos centrais.",
+  "enunciado": "Em doze ocorrências atendidas dentro do limite de 60 minutos, o tempo mediano de resposta foi de 24 minutos; se a pontuação de cada atendimento corresponder ao dobro dos minutos economizados em relação a esse limite, a mediana das pontuações será exatamente igual a 72 pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa prova com prazo de 60 minutos. Quem termina mais rápido economiza mais minutos, invertendo a fila do primeiro ao último, mas os dois participantes do meio da fila continuam exatamente no meio.\nFórmula: P = 2 × (60 − T), onde T é o tempo em minutos e P é a pontuação em pontos. Para qualquer transformação linear do tipo a × X + b (mesmo com sinal negativo), a nova mediana é a × Md(X) + b.\nPasso 1: Calcular os minutos economizados na mediana. 60 − 24 = 36 minutos.\nPasso 2: Multiplicar os minutos economizados por 2 para obter a pontuação mediana. 2 × 36 = 72 pontos.\nConclusão: Mesmo sem conhecer os doze tempos individuais, a mediana das pontuações é exatamente 72 pontos. A armadilha é achar que inverter a ordem dos dados impede o cálculo.\nRegra rápida: A mediana acompanha qualquer transformação linear (a × X + b), inclusive quando o sinal negativo inverte a fila.",
+  "pegadinha": "Faz o candidato acreditar que faltam os dados individuais porque a subtração 60 − T inverte a ordenação do rol.",
+  "conhecimento": "Para qualquer função afim Y = aX + b, inclusive com a negativo, vale Md(Y) = a × Md(X) + b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-05-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Efeito de um valor extremo",
+  "dificuldade": 5,
+  "raciocinio": "Recalcular média, mediana e moda após inserir o 7º termo e verificar se a mediana se deslocou.",
+  "enunciado": "Um posto rodoviário registrou 4, 6, 6, 8, 10 e 14 apreensões em seis plantões e 43 apreensões no sétimo; com a inclusão do sétimo registro, a média aritmética sobe de 8 para 13, ao passo que a mediana e a moda permanecem inalteradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em seis amigos em fila por peso e um sétimo amigo muito pesado entrando no final. O peso médio do grupo dispara, e o ponto exato do meio da fila também dá um pequeno passo para o lado.\nFórmula: Média = soma ÷ quantidade. Mediana com 6 dados = média do 3º e 4º termos; com 7 dados = 4º termo. Moda = valor mais frequente.\nPasso 1: Calcular antes (6 dados ordenados: 4, 6, 6, 8, 10, 14). Média = 48 ÷ 6 = 8. Mediana = (6 + 8) ÷ 2 = 7. Moda = 6.\nPasso 2: Incluir 43 (7 dados: 4, 6, 6, 8, 10, 14, 43) e recalcular. Nova soma = 48 + 43 = 91; nova média = 91 ÷ 7 = 13.\nPasso 3: Conferir nova mediana e moda. O 4º termo agora é 8 (a mediana subiu de 7 para 8); a moda continua 6.\nConclusão: A média sobe de 8 para 13 e a moda fica em 6, mas a mediana muda de 7 para 8. Quem confunde “robusta” com “imutável” cai na armadilha.\nRegra rápida: Mediana robusta muda pouco quando entra um novo dado extremo, mas pode mudar.",
+  "pegadinha": "Confunde robustez com imutabilidade: acerta a média e a moda para esconder o pequeno deslocamento da mediana (7 para 8).",
+  "conhecimento": "Incluir um novo elemento extremo altera a quantidade n e pode deslocar a mediana, ainda que muito menos que a média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-05-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Efeito de um valor extremo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular média e mediana antes e depois e observar o empate entre o 3º e o 4º termos.",
+  "enunciado": "No conjunto de seis registros de autuações iguais a 5, 8, 10, 10, 13 e 14, o acréscimo de um sétimo registro igual a 80 dobra a média aritmética e mantém a mediana rigorosamente igual à anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine seis notas em ordem com dois alunos empatados com nota 10 bem no meio. Se entrar um sétimo aluno com nota 80 na ponta, a média dobra, mas a nota do meio continua sendo 10 por causa do empate.\nFórmula: Média = soma ÷ n. Mediana para n = 6 é a média entre o 3º e o 4º termos; para n = 7 é o 4º termo.\nPasso 1: Calcular média e mediana antes. Soma = 5 + 8 + 10 + 10 + 13 + 14 = 60. Média = 60 ÷ 6 = 10. Mediana = (10 + 10) ÷ 2 = 10.\nPasso 2: Acrescentar 80 e recalcular a média. Nova soma = 60 + 80 = 140. Nova média = 140 ÷ 7 = 20 (dobrou de 10 para 20).\nPasso 3: Achar a nova mediana no rol 5, 8, 10, 10, 13, 14, 80. O 4º termo é 10, exatamente igual à mediana anterior.\nConclusão: A média dobra de 10 para 20 e a mediana segue rigorosamente em 10. Quem desconfia do termo “rigorosamente” sem conferir os termos centrais empatados erra.\nRegra rápida: Quando os dois termos centrais do rol par são iguais, incluir um valor maior acima deles mantém a mediana intacta.",
+  "pegadinha": "Usa a expressão enfática “rigorosamente igual” num caso real de empate central, testando quem só generaliza sem fazer a conta.",
+  "conhecimento": "Se os termos nas posições n/2 e n/2 + 1 são iguais, o acréscimo de um valor superior mantém a mediana idêntica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-06-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Quantidade par de dados",
+  "dificuldade": 5,
+  "raciocinio": "Ordenar os 9 dados conhecidos e testar todas as posições possíveis de x para que a mediana dê 13,5.",
+  "enunciado": "Em dez atendimentos cujos tempos, em minutos, foram 16, 8, 14, 22, 10, 19, 12, 8, 25 e x, para que a mediana da amostra seja exatamente igual a 13,5 minutos, o valor de x deverá ser necessariamente igual a 13.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em nove livros já arrumados na estante por número de páginas e um décimo livro escondido. Para que a média das páginas dos dois livros do meio seja 13,5, existe só um tamanho que encaixa na vaga certa.\nFórmula: Com 10 valores ordenados, mediana = (5º termo + 6º termo) ÷ 2, em minutos. Serve aqui para descobrir onde x precisa entrar.\nPasso 1: Ordenar os 9 tempos conhecidos: 8, 8, 10, 12, 14, 16, 19, 22, 25.\nPasso 2: Testar x nas faixas extremas. Se x for menor ou igual a 12, o 5º e o 6º termos serão 12 e 14, dando mediana = (12 + 14) ÷ 2 = 13. Se x for maior ou igual a 14, o 5º termo será 14 e o 6º será no mínimo 14, dando mediana maior ou igual a 14.\nPasso 3: Testar x entre 12 e 14. Os termos centrais viram x e 14. Então (x + 14) ÷ 2 = 13,5 → x + 14 = 27 → x = 13.\nConclusão: Somente x = 13 produz mediana igual a 13,5 minutos, validando a palavra “necessariamente”.\nRegra rápida: Para achar um dado desconhecido pela mediana, ordene os conhecidos e teste os intervalos ao redor do centro.",
+  "pegadinha": "Emprega “necessariamente” para testar se o candidato confere todos os intervalos possíveis de inserção de x no rol.",
+  "conhecimento": "Em amostra de tamanho par com incógnita, a mediana fixa de forma única a incógnita quando ela ocupa uma das duas posições centrais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-10-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Conceitos",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir dois termos centrais (em n par) da existência de uma única mediana.",
+  "enunciado": "Multiplicando-se por uma constante positiva todos os valores de um rol finito, a média aritmética, a mediana e eventual moda ficam multiplicadas por essa constante; contudo, assim como ocorre com a moda, um conjunto com quantidade par de valores distintos admite duas medianas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dar zoom de 2 vezes numa foto de quatro pessoas em fila. Todas as distâncias dobram, mas o ponto exato do centro da fila continua sendo um único ponto entre as duas pessoas do meio, nunca dois centros.\nRegra: Ao multiplicar todos os valores por uma constante positiva k, a média, a mediana e eventual moda também ficam multiplicadas por k. Porém, diferente da moda (que pode não existir ou ter mais de um valor), a mediana de um conjunto finito é sempre única: quando há quantidade par de dados, calcula-se a média aritmética dos dois termos centrais para obter um só número.\nConclusão: A primeira parte está correta, mas a segunda erra ao chamar os dois termos centrais de “duas medianas”.\nRegra rápida: Moda pode ter zero, um ou vários valores; mediana de um conjunto finito é sempre um único valor.",
+  "pegadinha": "Mistura a propriedade correta da mudança de escala com a confusão clássica entre “dois termos centrais” e “duas medianas”.",
+  "conhecimento": "Mesmo quando n é par e os dois termos centrais são distintos, a mediana é única (a média aritmética entre eles).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a08-10-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Conceitos",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar unicidade da mediana em conjunto amodal e sua maior robustez frente à média.",
+  "enunciado": "Todo conjunto numérico finito e não vazio possui exatamente uma mediana, mesmo quando é amodal, e essa medida apresenta maior resistência a valores discrepantes do que a média aritmética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um grupo de cinco pessoas em que ninguém tem a mesma idade. Não existe uma idade campeã de repetições (sem moda), mas ainda existe exatamente uma idade bem no meio da fila, que quase não se abala se entrar um centenário na ponta.\nRegra: Um conjunto amodal é aquele sem valor mais frequente que os demais. Ainda assim, todo conjunto numérico finito e não vazio pode ser ordenado e terá sempre uma única mediana (o termo central se n for ímpar, ou a média dos dois centrais se n for par). Como depende da posição e não da soma de todos os números, a mediana resiste muito mais a valores discrepantes (extremos) do que a média aritmética.\nConclusão: Todas as afirmações do enunciado são verdadeiras, apesar do uso de “Todo” e “exatamente uma”.\nRegra rápida: Todo conjunto finito não vazio tem uma única mediana, mesmo sendo amodal, e ela é mais resistente que a média.",
+  "pegadinha": "Usa termos absolutos (“Todo”, “exatamente uma”) e o termo técnico “amodal” para induzir dúvida numa regra verdadeira.",
+  "conhecimento": "Conjuntos amodais não têm moda, mas todo conjunto numérico finito não vazio possui mediana única e mais robusta que a média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-07-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Box plot",
+  "dificuldade": 5,
+  "raciocinio": "Calcular IIQ = Q₃ − Q₁ e o limite superior Q₃ + 1,5 × IIQ sem esquecer o fator 1,5.",
+  "enunciado": "Em um box plot das idades de servidores, com primeiro quartil igual a 28, mediana igual a 34 e terceiro quartil igual a 44, o intervalo interquartílico é 16 e, pelo critério padrão de valores atípicos, uma idade igual a 62 classifica-se como atípica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa faixa de temperatura normal de um aparelho com uma margem extra de tolerância antes de tocar o alarme. Só dispara o alarme de valor atípico o que passar dessa margem completa.\nFórmula: IIQ = Q₃ − Q₁, onde IIQ é o intervalo interquartílico (largura da caixa, em anos). Limite superior = Q₃ + 1,5 × IIQ. Serve aqui para testar se 62 anos passa do limite.\nPasso 1: Calcular o intervalo interquartílico. IIQ = 44 − 28 = 16 anos.\nPasso 2: Calcular a margem de 1,5 vez o IIQ. 1,5 × 16 = 24 anos.\nPasso 3: Somar a margem ao terceiro quartil. Limite superior = 44 + 24 = 68 anos.\nConclusão: O IIQ vale mesmo 16, mas 62 está abaixo de 68 anos, logo não é atípico. O erro vem de esquecer de multiplicar por 1,5 e fazer 44 + 16 = 60, julgando 62 fora do limite.\nRegra rápida: No box plot, a margem de atípico é sempre 1,5 × IIQ a partir de Q₁ e Q₃, nunca 1 × IIQ.",
+  "pegadinha": "Acerta o IIQ (16) e testa o valor 62 para derrubar quem esquece o fator 1,5 e calcula o teto errado de 44 + 16 = 60.",
+  "conhecimento": "O limite superior de valores atípicos no box plot é Q₃ + 1,5 × IIQ, onde IIQ = Q₃ − Q₁.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-07-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Box plot",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar os 50% dentro da caixa e calcular o limite inferior Q₁ − 1,5 × IIQ a partir de Q₁.",
+  "enunciado": "Em um box plot cujos quartis são Q₁ = 30, Q₂ = 35 e Q₃ = 42, a caixa central concentra 50% das observações e, pelo critério padrão de valores atípicos, um registro igual a 14 não se classifica como atípico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa caixa de ferramentas que guarda a metade central das peças (de 25% até 75%) e tem uma folga de segurança para baixo antes de chamar uma peça de fora do padrão.\nFórmula: IIQ = Q₃ − Q₁. Limite inferior = Q₁ − 1,5 × IIQ. Essa fórmula mede até onde os valores podem descer sem virar atípicos.\nPasso 1: Conferir o percentual dentro da caixa. De Q₁ (25%) até Q₃ (75%) há 75% − 25% = 50% dos dados.\nPasso 2: Calcular o IIQ e a margem. IIQ = 42 − 30 = 12. Margem = 1,5 × 12 = 18.\nPasso 3: Subtrair a margem de Q₁. Limite inferior = 30 − 18 = 12.\nConclusão: A caixa reúne 50% dos dados e 14 está acima do limite inferior (12), então 14 realmente não é atípico. Quem subtrai a margem da mediana (35 − 18 = 17) ou esquece o 1,5 (30 − 12 = 18) acha erroneamente que 14 é atípico.\nRegra rápida: O limite inferior do box plot parte sempre de Q₁ menos 1,5 × IIQ, nunca da mediana.",
+  "pegadinha": "Escolhe o valor 14 para derrubar tanto quem subtrai 1,5 × IIQ da mediana (17) quanto quem esquece o fator 1,5 (18).",
+  "conhecimento": "A caixa do box plot contém 50% dos dados (de Q₁ a Q₃) e o limite inferior de outliers é Q₁ − 1,5 × IIQ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-08-1",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Quartis, decis e percentis",
+  "dificuldade": 5,
+  "raciocinio": "Checar o número de partes formadas pelos 3 quartis e o sentido abaixo/acima de Q₃.",
+  "enunciado": "Em uma série ordenada de valores contínuos distintos, os três quartis dividem o rol em quatro partes de mesma proporção, sendo que o terceiro quartil delimita 75% das observações acima dele e 25% abaixo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa corrida com 100 atletas em fila. Quando você marca a posição dos 75% do pelotão (terceiro quartil), já deixou 75 atletas para trás (abaixo) e restam apenas 25 na frente (acima).\nRegra: Os três quartis (Q₁, Q₂ e Q₃) funcionam como três cortes que dividem o rol ordenado em quatro faixas de 25% cada. Por definição, as separatrizes medem a porcentagem acumulada abaixo do ponto: Q₁ deixa 25% abaixo, Q₂ deixa 50% abaixo e Q₃ deixa 75% abaixo e 25% acima.\nConclusão: A primeira parte acerta ao dizer que três quartis geram quatro partes, mas a segunda inverte o sentido de Q₃, trocando “abaixo” por “acima”.\nRegra rápida: O número da separatriz indica sempre a fatia que fica abaixo dela: Q₃ deixa 75% abaixo e 25% acima.",
+  "pegadinha": "Acerta que 3 quartis formam 4 partes para baixar a guarda e inverte os 75% abaixo/acima de Q₃ no fim da frase.",
+  "conhecimento": "Três quartis dividem o rol em quatro partes de 25%, e Q₃ deixa 75% das observações abaixo dele e 25% acima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a09-08-2",
+  "materia": "rlm",
+  "aula": "rlm-21",
+  "topico": "Mediana",
+  "subassunto": "Quartis, decis e percentis",
+  "dificuldade": 5,
+  "raciocinio": "Converter D₁ (10%) e D₉ (90%) para porcentagens acumuladas e subtrair para achar a faixa interna.",
+  "enunciado": "Em uma distribuição contínua de valores distintos, os nove decis dividem o rol em dez partes de igual proporção, e o intervalo compreendido entre o primeiro decil e o nono decil concentra exatamente 80% das observações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma pista de corrida dividida em 10 trechos iguais por 9 cones numerados de 1 a 9. Se você descartar o trecho antes do cone 1 e o trecho depois do cone 9, sobram 8 trechos no meio, ou seja, 80% da pista.\nFórmula: Cada decil Dk acumula k × 10% dos dados abaixo dele. A fatia entre dois decis é a diferença entre suas porcentagens acumuladas.\nPasso 1: Conferir o número de partes. Nove marcos (D₁ até D₉) fazem 9 cortes e geram 10 faixas de 10% cada.\nPasso 2: Converter D₁ e D₉ em porcentagem acumulada. D₁ = 1 × 10% = 10% e D₉ = 9 × 10% = 90%.\nPasso 3: Subtrair para achar o intervalo entre eles. 90% − 10% = 80% das observações.\nConclusão: Tanto a divisão em dez partes quanto a concentração de 80% entre D₁ e D₉ estão corretas. Quem confunde D₉ com 9% ou acha que 9 decis geram 9 partes erra.\nRegra rápida: Nove decis formam 10 faixas de 10%; entre Da e Db ficam (b − a) × 10% dos dados.",
+  "pegadinha": "Testa a confusão entre quantidade de marcos (9) e quantidade de partes (10), além da armadilha de associar D₉ a 9%.",
+  "conhecimento": "Os nove decis dividem o rol em dez partes de 10%, e o intervalo de D₁ (10%) a D₉ (90%) contém 80% dos dados.",
+  "origem": "inedita"
  }
 ];
