@@ -785,6 +785,26 @@ export const CE_RLM: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "ce-pol-rlm-02-06-2",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Números racionais",
+  "subassunto": "Posição de algarismo em dízima composta",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair a quantidade de algarismos do antiperíodo antes de dividir a posição pelo tamanho do período.",
+  "enunciado": "Na dízima periódica composta 0,23147147…, o algarismo que ocupa a 100ª casa decimal após a vírgula é igual a 1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa dízima, os dois primeiros algarismos após a vírgula (2 e 3) não se repetem, e só a partir da 3ª casa começa o período 147, de tamanho 3. Descontando as 2 casas do antiperíodo, a 100ª casa total corresponde à 98ª posição dentro da parte periódica. Dividindo 98 por 3, temos 98 = 3 · 32 + 2, de modo que o resto 2 aponta para o 2º algarismo do período 147, que é 4, e não 1.",
+  "pegadinha": "Dividir 100 diretamente por 3 sem descontar as duas casas do antiperíodo dá resto 1 e aponta falsamente para o algarismo 1.",
+  "conhecimento": "Em dízimas compostas, é obrigatório subtrair o número de casas do antiperíodo antes de aplicar a divisão pelo tamanho do período.",
+  "origem": "inedita"
+ },
+ {
   "id": "ce-cmp-adm-prf-rlm-cnu25-q32-1",
   "materia": "rlm",
   "aula": "rlm-02",
@@ -902,6 +922,526 @@ export const CE_RLM: QuestaoCurso[] = [
   "explicacao": "A interseção X ∩ Y reúne os números reais que são ao mesmo tempo menores ou iguais a 2 e pertencentes a [−1, 6), resultando no intervalo fechado [−1, 2]. Nesse intervalo há exatamente quatro números inteiros: −1, 0, 1 e 2. Já a diferença Y − X retira de Y todos os números menores ou iguais a 2, inclusive o próprio 2 (que pertence a X), deixando o intervalo aberto (2, 6), já que o 6 também não pertence a Y.",
   "pegadinha": "Esquecer o zero na contagem de inteiros em [−1, 2] ou achar que o extremo 2 continua fechado em Y − X induz a marcar errado.",
   "conhecimento": "Na notação de intervalos, colchete inclui o extremo e parêntese o exclui; ao subtrair X de Y, todo extremo pertencente a X é removido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-01-1",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação",
+  "subassunto": "Sinal em base negativa e expoente zero",
+  "dificuldade": 5,
+  "raciocinio": "Separar potências com e sem parênteses, lembrar que a⁰ = 1 e checar se o resultado é estritamente maior que 25.",
+  "enunciado": "O valor numérico da expressão −4² + (−2)⁴ − (−3)³ − 7⁰ + (−1)⁵ é superior a 25.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem parênteses, o sinal negativo fica fora da potência, então −4² vale −16 e −7⁰ vale −1. Com parênteses, (−2)⁴ resulta em +16, (−3)³ resulta em −27 e (−1)⁵ resulta em −1. Substituindo na expressão, temos −16 + 16 − (−27) − 1 + (−1) = 0 + 27 − 1 − 1 = 25. Como 25 é igual a 25, e não superior a 25, a afirmação não se sustenta.",
+  "pegadinha": "Tratar −4² ou −7⁰ como positivos e esquecer que “superior a 25” exige um valor estritamente maior que 25.",
+  "conhecimento": "Sem parênteses, o expoente age só sobre o número, nunca sobre o sinal negativo que vem antes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-01-2",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação",
+  "subassunto": "Sinal externo em potência com expoente zero",
+  "dificuldade": 5,
+  "raciocinio": "Resolver a potência antes de aplicar o sinal de menos externo em −(−3)⁰ e comparar o valor final de A e B.",
+  "enunciado": "Considere as expressões A = −3² − (−3)⁰ e B = (−3)³ + (−2)⁴ + 1⁰. Nessas condições, os valores numéricos de A e de B são iguais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na expressão A, calculamos −3² = −9 e (−3)⁰ = 1; aplicando o sinal de menos que vem antes dos parênteses, fica −9 − 1 = −10. Na expressão B, temos (−3)³ = −27, (−2)⁴ = +16 e 1⁰ = 1, o que dá −27 + 16 + 1 = −10. Como ambas as expressões resultam em −10, os dois valores são exatamente iguais.",
+  "pegadinha": "Fazer jogo de sinal em −(−3)⁰ antes de elevar a zero, transformando o termo em +1 em vez de −1.",
+  "conhecimento": "A potenciação tem prioridade sobre o sinal negativo externo, e qualquer número diferente de zero elevado a zero vale 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-02-1",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação",
+  "subassunto": "Troca de base e soma no expoente",
+  "dificuldade": 5,
+  "raciocinio": "Reescrever 9 como 3², separar os expoentes somados em produtos e substituir 3ˣ por 4.",
+  "enunciado": "Em um estudo de variação de registros em postos de fiscalização rodoviária, determinada variável satisfaz a igualdade 3ˣ = 4. Nessas condições, o valor da expressão 9ˣ⁺¹ − 3ˣ⁺² é superior a 105.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Podemos separar a soma nos expoentes em multiplicações: 9ˣ⁺¹ = 9 · 9ˣ e 3ˣ⁺² = 3² · 3ˣ = 9 · 3ˣ. Como 9 = 3², temos 9ˣ = (3²)ˣ = (3ˣ)² = 4² = 16, o que faz 9ˣ⁺¹ = 9 · 16 = 144. Já 3ˣ⁺² vale 9 · 4 = 36, e a diferença 144 − 36 resulta em 108. Como 108 é maior que 105, a afirmação está de acordo com o cálculo.",
+  "pegadinha": "Trocar 9ˣ por 3 · 3ˣ (obtendo 12) em vez de (3ˣ)² (que vale 16), o que derrubaria o resultado para 72.",
+  "conhecimento": "Valem as propriedades aᵐ⁺ⁿ = aᵐ · aⁿ e (aᵐ)ⁿ = aᵐⁿ para transformar bases e expoentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-02-2",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação",
+  "subassunto": "Divisão de potências com bases múltiplas e subtração no expoente",
+  "dificuldade": 5,
+  "raciocinio": "Passar 8ˣ e 4ˣ⁻¹ para a base 2 multiplicando todo o expoente (x − 1) por 2, sem esquecer os parênteses.",
+  "enunciado": "Em um modelo de projeção usado no controle de fluxo rodoviário, determinada grandeza satisfaz a igualdade 2ˣ = 6. Nessas condições, o resultado da divisão de 8ˣ por 4ˣ⁻¹ é igual a 12.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reescrevendo as potências na base 2, temos 8ˣ = (2³)ˣ = 2³ˣ e 4ˣ⁻¹ = (2²)ˣ⁻¹ = 2²ˣ⁻², multiplicando o 2 tanto por x quanto por −1. Na divisão de mesma base, subtraímos os expoentes: 3x − (2x − 2) = 3x − 2x + 2 = x + 2. Assim, o quociente vale 2ˣ⁺² = 2ˣ · 2² = 6 · 4 = 24, e não 12.",
+  "pegadinha": "Escrever 4ˣ⁻¹ como 2²ˣ⁻¹ (esquecendo de multiplicar −1 por 2) e chegar ao falso resultado 2ˣ⁺¹ = 12.",
+  "conhecimento": "Ao aplicar (aᵐ)ⁿ = aᵐⁿ com expoente composto, o fator m multiplica todos os termos de n.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-03-1",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Produtos notáveis",
+  "subassunto": "Aplicação sucessiva do quadrado da soma com inverso",
+  "dificuldade": 5,
+  "raciocinio": "Elevar ao quadrado duas vezes seguidas, lembrando de subtrair 2 em cada etapa por causa do termo do meio.",
+  "enunciado": "Considere um número real não nulo x tal que x + 1/x = 3. Nessa situação, o valor da expressão x⁴ + 1/x⁴ é igual a 47.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Elevando os dois lados de x + 1/x = 3 ao quadrado, obtemos x² + 2 · x · (1/x) + 1/x² = 9, ou seja, x² + 2 + 1/x² = 9, de onde sai x² + 1/x² = 7. Elevando essa nova igualdade ao quadrado, temos x⁴ + 2 · x² · (1/x²) + 1/x⁴ = 49, isto é, x⁴ + 2 + 1/x⁴ = 49. Subtraindo 2 dos dois lados, encontramos x⁴ + 1/x⁴ = 47.",
+  "pegadinha": "Desconfiar do valor 47 por achar que deveria ficar próximo de 3⁴ = 81 ou esquecer de subtrair 2 na segunda etapa e obter 49.",
+  "conhecimento": "No desenvolvimento de (a + 1/a)² = a² + 2 + 1/a², o produto a · (1/a) sempre vale 1 e o termo central vale 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-03-2",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Produtos notáveis",
+  "subassunto": "Quadrado da diferença com inverso",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolver (x − 1/x)² com o termo central negativo (−2) e passar esse −2 somando para o outro lado.",
+  "enunciado": "Se x é um número real não nulo que satisfaz a igualdade x − 1/x = 4, então o valor de x² + 1/x² é inferior a 16.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Elevando os dois lados de x − 1/x = 4 ao quadrado, aplicamos o quadrado da diferença: x² − 2 · x · (1/x) + 1/x² = 16. Como x · (1/x) = 1, a igualdade vira x² − 2 + 1/x² = 16. Passando o −2 para o outro lado somando, obtemos x² + 1/x² = 18, valor superior a 16.",
+  "pegadinha": "Aplicar no piloto automático a regra “eleva ao quadrado e tira 2” do quadrado da soma, chegando a 14 e julgando o item verdadeiro.",
+  "conhecimento": "Em (a − b)² = a² − 2ab + b², o termo do meio é negativo, então ele passa somando para o outro lado da igualdade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-04-1",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Produtos notáveis",
+  "subassunto": "Diferença de quadrados versus quadrado da diferença",
+  "dificuldade": 5,
+  "raciocinio": "Fatorar o numerador como (a + b)(a − b) e dividir por (a − b)², sem cancelar o expoente do denominador por engano.",
+  "enunciado": "O resultado da expressão numérica (1.005² − 995²) ÷ (1.005 − 995)² é igual a 2.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No numerador, usamos a diferença de quadrados: 1.005² − 995² = (1.005 + 995) · (1.005 − 995) = 2.000 · 10 = 20.000. No denominador, primeiro fazemos a subtração dentro dos parênteses e depois elevamos ao quadrado: (1.005 − 995)² = 10² = 100. Dividindo 20.000 por 100, chegamos a 200, e não a 2.000.",
+  "pegadinha": "Simplificar (a² − b²) ÷ (a − b)² como se fosse (a² − b²) ÷ (a − b) = a + b, esquecendo que sobra um fator (a − b) = 10 no denominador.",
+  "conhecimento": "A diferença de quadrados a² − b² = (a + b)(a − b) não se confunde com o quadrado da diferença (a − b)².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-04-2",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Produtos notáveis",
+  "subassunto": "Subtração entre duas diferenças de quadrados",
+  "dificuldade": 5,
+  "raciocinio": "Calcular separadamente cada diferença de quadrados por (a + b)(a − b), sem assumir proporcionalidade falsa entre os dois pares.",
+  "enunciado": "O valor da expressão (2.026² − 2.024²) − (1.013² − 1.011²) é superior a 4.050.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Aplicando a² − b² = (a + b)(a − b) ao primeiro bloco, temos (2.026 + 2.024) · (2.026 − 2.024) = 4.050 · 2 = 8.100. No segundo bloco, temos (1.013 + 1.011) · (1.013 − 1.011) = 2.024 · 2 = 4.048. Fazendo a subtração final, 8.100 − 4.048 = 4.052, número que ultrapassa 4.050 por duas unidades.",
+  "pegadinha": "Supor que o primeiro bloco é exatamente o dobro do segundo por causa de 2.026 = 2 · 1.013, o que levaria a estimar 4.048 (menor que 4.050).",
+  "conhecimento": "Fatorar a² − b² = (a + b)(a − b) permite obter o valor exato com duas multiplicações simples, evitando estimativas enganosas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-05-1",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Expressões numéricas",
+  "subassunto": "Ordem da esquerda para a direita entre divisão e multiplicação",
+  "dificuldade": 5,
+  "raciocinio": "Resolver 24 ÷ 6 · 2 da esquerda para a direita (igual prioridade) e respeitar parênteses, colchetes e chaves.",
+  "enunciado": "Ao calcular a expressão 50 − 2 · {18 − [24 ÷ 6 · 2 + (10 − 3²)]}, obtém-se resultado igual a 20.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos parênteses, fazemos primeiro a potência: 10 − 3² = 10 − 9 = 1. Nos colchetes, divisão e multiplicação têm a mesma prioridade e devem ser feitas na ordem em que aparecem, da esquerda para a direita: 24 ÷ 6 = 4, depois 4 · 2 = 8 e, somando 1, obtemos 9. Nas chaves, 18 − 9 = 9; por fim, multiplicamos antes de subtrair: 50 − 2 · 9 = 50 − 18 = 32, e não 20.",
+  "pegadinha": "Multiplicar 6 · 2 antes de dividir 24 por 6, transformando 24 ÷ 6 · 2 em 24 ÷ 12 = 2 e chegando exatamente a 20.",
+  "conhecimento": "Divisão e multiplicação ocupam o mesmo nível de prioridade e devem ser executadas da esquerda para a direita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-05-2",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Expressões numéricas",
+  "subassunto": "Sinais negativos, prioridades e comparação na reta numérica",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 3² antes de multiplicar por 2, manter o sinal negativo na divisão e lembrar que −17 é menor que −15.",
+  "enunciado": "O resultado da expressão numérica 4 − 3 · [5 − (14 − 2 · 3²) ÷ 2] é um número inteiro negativo menor que −15.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Dentro dos parênteses, fazemos a potência e depois a multiplicação: 3² = 9, 2 · 9 = 18 e 14 − 18 = −4. Nos colchetes, dividimos antes de subtrair: (−4) ÷ 2 = −2, e então 5 − (−2) = 5 + 2 = 7. Por fora, multiplicamos primeiro: 3 · 7 = 21 e 4 − 21 = −17. Na reta numérica, −17 fica à esquerda de −15, logo é realmente menor que −15.",
+  "pegadinha": "Fazer (2 · 3)² em vez de 2 · 3², errar o sinal duplo em 5 − (−2) ou confundir a ordem dos negativos achando que −17 é maior que −15.",
+  "conhecimento": "A potência precede a multiplicação, subtrair um número negativo equivale a somar seu oposto e, entre negativos, o de maior módulo é o menor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-06-1",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Radiciação",
+  "subassunto": "Simplificação de radicais semelhantes e reagrupamento na raiz",
+  "dificuldade": 5,
+  "raciocinio": "Fatorar cada radicando para extrair quadrados perfeitos, somar os coeficientes de √3 e reinserir o coeficiente na raiz.",
+  "enunciado": "A expressão √108 − √75 + √48 − √12 é equivalente a √27.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Fatorando cada número para tirar os quadrados perfeitos da raiz, obtemos √108 = 6√3, √75 = 5√3, √48 = 4√3 e √12 = 2√3. Como todos ficaram com o mesmo radicando √3, operamos só os coeficientes: 6 − 5 + 4 − 2 = 3, chegando a 3√3. Para voltar o 3 para dentro da raiz quadrada, elevamos ao quadrado: 3√3 = √(9 · 3) = √27.",
+  "pegadinha": "Fazer a conta diretamente dentro de uma raiz só (108 − 75 + 48 − 12 = 69) e rejeitar √27 achando que a resposta seria √69.",
+  "conhecimento": "Radicais só podem ser somados ou subtraídos quando têm o mesmo índice e o mesmo radicando, e a√b = √(a² · b) para a ≥ 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-03-06-2",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Radiciação",
+  "subassunto": "Impossibilidade de somar radicandos distintos",
+  "dificuldade": 5,
+  "raciocinio": "Simplificar os radicais em √2 e √3 separadamente e verificar que √18 + √3 não pode ser somado dentro de uma mesma raiz.",
+  "enunciado": "Ao simplificar e efetuar as operações indicadas na expressão √98 − √32 + √27 − √12, obtém-se valor equivalente a √21.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Simplificando cada radical, temos √98 = 7√2, √32 = 4√2, √27 = 3√3 e √12 = 2√3. Juntando apenas os radicais semelhantes, resulta em (7 − 4)√2 + (3 − 2)√3 = 3√2 + √3, o que equivale a √18 + √3. Não se pode somar 18 com 3 dentro de uma única raiz, pois √18 + √3 vale cerca de 5,97, enquanto √21 é menor que 5.",
+  "pegadinha": "Converter 3√2 em √18 e depois somar os radicandos em √18 + √3 como se fosse √(18 + 3) = √21.",
+  "conhecimento": "Para números positivos, √a + √b nunca é igual a √(a + b); radicais de radicandos distintos não se fundem na adição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-01-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Potências de 10",
+  "subassunto": "Expressão com números muito pequenos e grandes",
+  "dificuldade": 5,
+  "raciocinio": "Reescreva cada fator em potência de 10 e lembre-se de que dividir por 10 elevado a expoente negativo soma esse valor ao expoente.",
+  "enunciado": "O valor da expressão numérica (0,00045 × 80.000) ÷ (0,00006 × 500) é inferior a 1.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No numerador, 0,00045 equivale a 4,5 × 10⁻⁴ e 80.000 equivale a 8 × 10⁴, cujo produto resulta em 36 × 10⁰ = 36. No denominador, 0,00006 equivale a 6 × 10⁻⁵ e 500 equivale a 5 × 10², gerando 30 × 10⁻³ = 3 × 10⁻² = 0,03. Na divisão 36 ÷ (3 × 10⁻²), divide-se 36 por 3 e subtrai-se o expoente negativo, obtendo 12 × 10² = 1.200. Como 1.200 supera 1.000, a afirmação não se sustenta.",
+  "pegadinha": "Contar uma casa decimal a menos em 0,00006 (tomando 10⁻⁴ em vez de 10⁻⁵) ou errar o sinal ao subtrair o expoente negativo, o que derruba o resultado para 120 ou 0,12.",
+  "conhecimento": "Na multiplicação de potências de 10 somam-se os expoentes e na divisão subtraem-se, de modo que subtrair um expoente negativo aumenta a potência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-01-2",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Potências de 10",
+  "subassunto": "Potenciação e quociente com expoentes negativos",
+  "dificuldade": 5,
+  "raciocinio": "Eleve tanto o número quanto o expoente da potência de 10 ao quadrado antes de simplificar o numerador com o denominador.",
+  "enunciado": "O resultado da expressão [(0,0005)² × 40.000] ÷ (0,000025 × 200) é um número inteiro superior a 1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Primeiro, escreve-se 0,0005 como 5 × 10⁻⁴ e eleva-se tudo ao quadrado, obtendo 25 × 10⁻⁸. Multiplicando esse valor por 40.000 (4 × 10⁴), o numerador vira 100 × 10⁻⁴ = 10⁻². No denominador, 0,000025 (25 × 10⁻⁶) vezes 200 (2 × 10²) dá 50 × 10⁻⁴ = 5 × 10⁻³. Por fim, 10⁻² ÷ (5 × 10⁻³) = 0,2 × 10¹ = 2, que é inteiro e maior que 1.",
+  "pegadinha": "Desconfiar de que vários números decimais muito pequenos possam resultar em um inteiro maior que 1, ou somar 2 ao expoente −4 em vez de multiplicá-lo por 2 ao elevar ao quadrado.",
+  "conhecimento": "Ao elevar (a × 10ⁿ) ao quadrado, eleva-se o fator a ao quadrado e multiplica-se o expoente n por 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-02-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Notação científica",
+  "subassunto": "Requisito da mantissa na notação científica",
+  "dificuldade": 5,
+  "raciocinio": "Verifique não apenas a igualdade numérica, mas também se o coeficiente antes da potência de 10 é maior ou igual a 1 e estritamente menor que 10.",
+  "enunciado": "O produto 0,0025 × (4 × 10⁻³) tem valor equivalente a 10 × 10⁻⁶, sendo esta a sua representação correta em notação científica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Transformando 0,0025 em 2,5 × 10⁻³ e multiplicando por 4 × 10⁻³, chega-se de fato a 10 × 10⁻⁶, mantendo o valor numérico igual a 0,00001. Contudo, a notação científica exige a forma A × 10ⁿ com 1 ≤ A < 10, ou seja, o número antes da potência não pode ser igual a 10. Para cumprir a regra, desloca-se a vírgula uma casa à esquerda e soma-se 1 ao expoente, obtendo 1 × 10⁻⁵.",
+  "pegadinha": "Confirmar que 2,5 × 4 = 10 e −3 + (−3) = −6 e aceitar 10 × 10⁻⁶ como notação científica válida, esquecendo que o limite superior 10 é aberto.",
+  "conhecimento": "Na notação científica A × 10ⁿ, o fator A pode ser igual a 1, mas precisa ser estritamente menor que 10.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-02-2",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Notação científica",
+  "subassunto": "Ajuste de expoente negativo e soma de potências",
+  "dificuldade": 5,
+  "raciocinio": "Iguale as potências de 10 antes de somar os coeficientes e ajuste o expoente final ao deslocar a vírgula para deixar o coeficiente entre 1 e 10.",
+  "enunciado": "A soma 75.000 × 10⁻⁹ + 2,5 × 10⁻⁵, quando expressa corretamente em notação científica, equivale a 1 × 10⁻⁴.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para somar termos em potências de 10, ambos precisam ter o mesmo expoente. Reescrevendo 75.000 como 7,5 × 10⁴, o primeiro termo torna-se 7,5 × 10⁴ × 10⁻⁹ = 7,5 × 10⁻⁵. Somando 7,5 × 10⁻⁵ com 2,5 × 10⁻⁵, obtém-se 10 × 10⁻⁵. Ajustando a vírgula uma casa para a esquerda, soma-se 1 ao expoente (−5 + 1 = −4), o que resulta em 1 × 10⁻⁴, forma válida pois 1 atende à condição 1 ≤ A < 10.",
+  "pegadinha": "Subtrair 4 de −9 em vez de somar ao converter 75.000, ou diminuir o expoente para −6 ao passar de 10 × 10⁻⁵ para 1 × 10ⁿ.",
+  "conhecimento": "Deslocar a vírgula para a esquerda soma unidades ao expoente de 10, mesmo quando o expoente é negativo, e na soma mantêm-se potências de mesmo expoente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-03-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Área em hectares e fração útil",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a área total em metros quadrados, converta para hectares dividindo por 10.000 e aplique o percentual efetivamente disponível (75%).",
+  "enunciado": "Um pátio retangular destinado à guarda de veículos apreendidos mede 320 m de comprimento por 175 m de largura. Sabendo-se que 25% dessa área é reservada à circulação interna, a área efetivamente destinada ao estacionamento dos veículos é superior a 4 hectares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A área total do pátio é 320 × 175 = 56.000 m². Como 1 hectare equivale a 10.000 m², a superfície total mede 5,6 hectares. Retirando 25% para circulação, restam 75% para o estacionamento, o que corresponde a 0,75 × 5,6 = 4,2 hectares. Como 4,2 supera 4 hectares, a afirmação está de acordo com os dados.",
+  "pegadinha": "Calcular apenas os 25% da circulação (1,4 ha) em vez dos 75% restantes, ou errar a conversão do hectare dividindo por 100 ou por 1.000.",
+  "conhecimento": "Cada hectare corresponde a um quadrado de 100 m por 100 m, totalizando 10.000 m².",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-03-2",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Relação entre quilômetro quadrado e hectare",
+  "dificuldade": 5,
+  "raciocinio": "Converta quilômetros quadrados em hectares multiplicando por 100 (e não por 1.000) antes de descontar a faixa em metros quadrados.",
+  "enunciado": "Uma zona de patrulhamento ambiental junto a uma rodovia federal possui 0,035 km². Após a reserva de uma faixa retangular de 400 m por 35 m para obras de alargamento da pista, a área remanescente será superior a 3 hectares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como 1 km² equivale a 100 hectares (1.000.000 m²), a área inicial de 0,035 km² corresponde a 3,5 hectares, ou 35.000 m². A faixa reservada para a obra mede 400 × 35 = 14.000 m², o que equivale a 1,4 hectare. Subtraindo 1,4 de 3,5 hectares, a área remanescente fica em 2,1 hectares, valor inferior a 3 hectares.",
+  "pegadinha": "Usar a relação linear do quilômetro (1.000) para achar que 0,035 km² seriam 35 hectares, o que levaria falsamente a 33,6 hectares remanescentes.",
+  "conhecimento": "1 km² equivale a 1.000.000 m², ou seja, exatamente 100 hectares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-04-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Volume e capacidade com unidades misturadas",
+  "dificuldade": 5,
+  "raciocinio": "Passe comprimento, largura e altura para decímetros (pois 1 dm³ = 1 litro) e considere apenas 80% da altura preenchida.",
+  "enunciado": "Um tanque auxiliar em formato de paralelepípedo reto-retângulo possui dimensões internas de 2,4 m de comprimento, 12 dm de largura e 75 cm de altura. Estando preenchido com combustível até 80% de sua altura interna, esse tanque armazena mais de 1.800 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Convertendo todas as medidas para decímetros, obtêm-se 24 dm de comprimento, 12 dm de largura e 7,5 dm de altura. O volume total do tanque é 24 × 12 × 7,5 = 2.160 dm³, que correspondem a 2.160 litros porque 1 dm³ equivale a 1 litro. Como o combustível ocupa 80% da altura, o volume armazenado é 0,8 × 2.160 = 1.728 litros, quantidade menor que 1.800 litros.",
+  "pegadinha": "Parar na capacidade total (2.160 L) esquecendo o preenchimento parcial de 80%, ou multiplicar as medidas originais sem convertê-las para a mesma unidade.",
+  "conhecimento": "Todas as dimensões devem estar na mesma unidade antes da multiplicação, sendo 1 m³ = 1.000 L e 1 dm³ = 1 L.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-04-2",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Conversão entre metro cúbico e centímetro cúbico",
+  "dificuldade": 5,
+  "raciocinio": "Lembre-se de que cada salto em unidades de volume multiplica ou divide por 1.000, fazendo 1 m³ equivaler a 1.000.000 cm³.",
+  "enunciado": "Em uma fiscalização rodoviária, apreendeu-se um lote de 0,045 m³ de aditivo líquido irregular, que será totalmente transferido para frascos idênticos de 300 cm³ cada um. Nessas condições, serão necessários exatamente 150 frascos para acondicionar todo o volume apreendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como 1 m³ equivale a 1.000 dm³ e cada dm³ equivale a 1.000 cm³, tem-se 1 m³ = 1.000.000 cm³. Multiplicando 0,045 por 1.000.000, o lote apreendido corresponde a 45.000 cm³ (ou 45 litros, já que 300 cm³ equivalem a 0,3 litro). Dividindo 45.000 cm³ por 300 cm³ por frasco, obtêm-se exatamente 150 frascos.",
+  "pegadinha": "Multiplicar 0,045 por 100 ou por 1.000 ao passar de m³ para cm³, esquecendo que são dois saltos cúbicos (10³ × 10³ = 10⁶).",
+  "conhecimento": "Em unidades de volume, cada degrau da escala varia por fator 1.000: 1 m³ = 1.000 L = 1.000.000 cm³.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-05-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Massa em toneladas, quilogramas e gramas",
+  "dificuldade": 5,
+  "raciocinio": "Passe caminhão, pacotes em gramas e embalagens para quilogramas, some tudo e compare com o limite da balança em quilogramas.",
+  "enunciado": "Um caminhão com massa vazia de 9,65 t transporta 840 caixas idênticas, cada uma contendo 16 pacotes de 750 g de mercadoria, além de 250 kg referentes ao peso das embalagens vazias. Ao passar por uma balança rodoviária cujo limite máximo permitido para esse veículo é de 19,5 t, o conjunto apresentará excesso de peso superior a 450 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada caixa contém 16 × 0,75 kg = 12 kg de mercadoria, totalizando 840 × 12 = 10.080 kg nas 840 caixas. Somando os 250 kg das embalagens vazias com os 9.650 kg do caminhão vazio (9,65 t), a massa total do conjunto atinge 19.980 kg. Como o limite permitido de 19,5 t equivale a 19.500 kg, há um excesso de 19.980 − 19.500 = 480 kg, que supera 450 kg.",
+  "pegadinha": "Esquecer de somar os 250 kg das embalagens vazias (o que reduziria o excesso para 230 kg) ou errar a conversão de 750 g e de 9,65 t para quilogramas.",
+  "conhecimento": "1 tonelada equivale a 1.000 kg e 1 kg equivale a 1.000 g.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-06-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Comprimento e contagem em linha aberta",
+  "dificuldade": 5,
+  "raciocinio": "Converta km e dm para metros, encontre o número de intervalos e some 1 porque há cone nas duas extremidades da linha aberta.",
+  "enunciado": "Para isolar um trecho retilíneo de 1,35 km de uma rodovia federal, agentes instalam cones espaçados regularmente a cada 45 dm, posicionando um cone exatamente no início e outro exatamente no final do trecho. Nessa operação, serão empregados exatamente 300 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Convertendo para metros, o trecho mede 1.350 m (1,35 × 1.000) e o espaçamento entre cones consecutivos mede 4,5 m (45 ÷ 10). Dividindo 1.350 por 4,5, encontram-se 300 intervalos ao longo da via. Como o trecho é uma linha aberta com um cone em cada extremidade, soma-se 1 ao total de intervalos, resultando em 301 cones, e não 300.",
+  "pegadinha": "Tomar o resultado exato da divisão (300 intervalos) como sendo a quantidade de cones, ignorando o cone adicional da segunda extremidade.",
+  "conhecimento": "Em uma linha aberta com as duas pontas ocupadas, o número de pontos equivale ao número de intervalos mais um.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-04-06-2",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Comprimento e contagem em percurso fechado",
+  "dificuldade": 5,
+  "raciocinio": "Converta hm e cm para metros, calcule o perímetro do retângulo e lembre-se de que em circuito fechado o número de postes é igual ao de intervalos.",
+  "enunciado": "Ao longo de todo o perímetro de um pátio retangular que mede 1,8 hm de comprimento por 95 m de largura, serão instalados postes de iluminação espaçados regularmente a cada 250 cm, de modo que haja um poste em cada um dos quatro cantos. Nesse caso, serão necessários exatamente 220 postes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em metros, o comprimento mede 180 m (1,8 × 100), a largura mede 95 m e o espaçamento mede 2,5 m (250 ÷ 100), valor que divide exatamente 180 e 95, garantindo postes nos quatro cantos. O perímetro total do pátio é 2 × (180 + 95) = 550 m. Dividindo 550 por 2,5, obtêm-se 220 intervalos. Por se tratar de um contorno fechado, em que o último intervalo reencontra o primeiro poste, não se soma 1, sendo necessários exatamente 220 postes.",
+  "pegadinha": "Aplicar mecanicamente a regra de somar 1 (achando 221 postes) em um percurso fechado, ou confundir hectômetro (100 m) com decâmetro (10 m).",
+  "conhecimento": "Em percursos fechados, o número de pontos igualmente espaçados coincide com o número de intervalos; 1 hm = 100 m e 1 m = 100 cm.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q40-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Conversão de libras e onças para gramas",
+  "dificuldade": 5,
+  "raciocinio": "Converta as onças para libras dividindo por 16 (nunca por 100), divida o total de libras por 2,2 para obter quilogramas e multiplique por 1.000.",
+  "enunciado": "Em determinado sistema não decimal de medidas de massa, 1 libra equivale a 16 onças e 1 quilograma equivale a 2,2 libras. Nessa conversão, um volume apreendido cuja etiqueta indica massa de 4 libras e 12 onças possui massa inferior a 2.100 gramas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como 1 libra possui 16 onças, 12 onças correspondem a 12/16 = 0,75 libra, de modo que o volume pesa 4,75 libras. Dividindo 4,75 por 2,2 para passar a quilogramas, encontra-se 95/44 ≈ 2,159 kg. Multiplicando por 1.000, a massa equivale a aproximadamente 2.159 gramas, valor superior a 2.100 gramas.",
+  "pegadinha": "Tratar 4 libras e 12 onças como 4,12 libras (base decimal), o que gera 4,12 ÷ 2,2 ≈ 1.873 g e induz ao erro de marcar o item como certo.",
+  "conhecimento": "Em sistemas não decimais, a subunidade converte-se pela razão própria (12 onças = 12/16 libra) antes de aplicar o fator de mudança para o sistema métrico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q40-2",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Conversão inversa de gramas para libras e onças",
+  "dificuldade": 5,
+  "raciocinio": "Passe gramas para quilogramas, multiplique por 2,2 para achar libras e multiplique apenas a parte decimal restante por 16 para obter as onças.",
+  "enunciado": "Em determinado sistema não decimal de medidas de massa, 1 libra equivale a 16 onças e 1 quilograma equivale a 2,2 libras. Adotando-se essas equivalências, uma encomenda de 3.125 gramas corresponde exatamente a 6 libras e 14 onças.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Primeiro, 3.125 gramas equivalem a 3,125 quilogramas. Multiplicando 3,125 por 2,2, obtêm-se 6,875 libras, ou seja, 6 libras inteiras mais 0,875 libra. Como 0,875 corresponde a 7/8 e cada libra tem 16 onças, multiplica-se 0,875 × 16 = 14 onças. Assim, a equivalência de 6 libras e 14 onças é exata.",
+  "pegadinha": "Desconfiar do termo “exatamente” diante de um número quebrado ou ler 0,875 libra diretamente como cerca de 8 ou 9 onças em vez de multiplicar por 16.",
+  "conhecimento": "Para converter quilogramas em libras e onças, multiplica-se por 2,2 e transforma-se a parte fracionária da libra em onças multiplicando-a por 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a06-01-1",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida",
+  "subassunto": "Área em hectares com unidades lineares distintas",
+  "dificuldade": 5,
+  "raciocinio": "Converta quilômetros e decâmetros para a mesma unidade (metros ou hectômetros) antes de multiplicar e lembre-se de que 1 ha = 10.000 m².",
+  "enunciado": "Um terreno retangular destinado à construção de uma unidade operacional rodoviária mede 0,65 km de frente por 18 dam de fundo. A área total desse terreno é superior a 12 hectares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Passando ambas as dimensões para metros, a frente mede 650 m (0,65 × 1.000) e o fundo mede 180 m (18 × 10, pois 1 decâmetro equivale a 10 metros). A área retangular é 650 × 180 = 117.000 m². Dividindo 117.000 por 10.000 m² por hectare, obtêm-se 11,7 hectares, valor inferior a 12 hectares.",
+  "pegadinha": "Confundir decâmetro (dam = 10 m) com hectômetro (hm = 100 m) ou dividir os metros quadrados por 1.000 em vez de 10.000, chegando a 117 hectares.",
+  "conhecimento": "1 km = 1.000 m, 1 dam = 10 m e 1 hectare = 10.000 m² (equivalente a 1 hm²).",
   "origem": "inedita"
  }
 ];

@@ -5522,5 +5522,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Acertar a classificação menos óbvia de “quiçá” como advérbio de dúvida para fazer passar despercebida a troca de “desejo” por “incredulidade” em “oxalá”.",
   "conhecimento": "“Quiçá” é advérbio de dúvida, enquanto “oxalá” é interjeição que exprime desejo, e não incredulidade.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-01",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Conceito e atributos da redação oficial",
+  "subassunto": "Impessoalidade, publicidade e clareza nos atos oficiais",
+  "dificuldade": 5,
+  "raciocinio": "A impessoalidade exige abstrair a vontade pessoal, mas a publicidade não se esgota na mera publicação: o texto também precisa ser claro.",
+  "enunciado": "Segundo o Manual de Redação da Presidência da República, o atributo da impessoalidade decorre de princípio constitucional e impõe que a comunicação oficial traduza apenas a vontade estatal, razão pela qual o princípio da publicidade se considera plenamente atendido com a simples publicação formal do texto, ainda que sua redação dificulte a compreensão pelos cidadãos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 37 da Constituição Federal e pelo Manual, a impessoalidade realmente exige que o expediente expresse apenas a vontade do Estado e o interesse público, sem marcas pessoais do servidor. Porém, o princípio da publicidade não se esgota na simples publicação formal do documento. Para haver transparência no Estado de Direito, o texto oficial precisa ser claro e permitir compreensão imediata pelos cidadãos.",
+  "pegadinha": "Acertar a definição de impessoalidade na primeira parte e concluir falsamente que a publicidade se satisfaz só com a publicação formal, sem clareza.",
+  "conhecimento": "O princípio constitucional da publicidade exige não apenas a publicação do ato oficial, mas também clareza para que o cidadão compreenda seu conteúdo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-02",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Atributos da redação oficial",
+  "subassunto": "Precisão, objetividade e concisão",
+  "dificuldade": 5,
+  "raciocinio": "Precisão evita sinônimos só por estilo para impedir duplo sentido; concisão corta excessos sem eliminar informações essenciais.",
+  "enunciado": "Na elaboração de expedientes oficiais, o atributo da precisão orienta que uma mesma ideia seja expressa com as mesmas palavras, evitando-se o uso de sinônimos com finalidade meramente estilística, ao passo que a concisão busca transmitir o máximo de informações com o mínimo de palavras, sem eliminar passagens substanciais apenas para reduzir a extensão do texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na redação oficial, a precisão complementa a clareza e recomenda manter os mesmos termos para a mesma ideia, evitando trocas por sinônimos apenas para enfeitar o estilo, pois isso pode gerar ambiguidade. Já a concisão consiste em cortar palavras inúteis, redundâncias e excessos de adjetivos ou advérbios, indo direto ao ponto. Ela não significa economia de pensamento nem autoriza apagar partes essenciais do conteúdo só para deixar o texto mais curto.",
+  "pegadinha": "Achar errado evitar sinônimos por estilo, confundindo a precisão oficial com a recomendação escolar de variar o vocabulário.",
+  "conhecimento": "A precisão evita sinonímia meramente estilística, e a concisão elimina excessos sem suprimir conteúdo substancial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-03",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes de tratamento e vocativo",
+  "subassunto": "Chefes de Poder, Vice-Presidente e abreviatura de Vossa Excelência",
+  "dificuldade": 5,
+  "raciocinio": "No Manual, Excelentíssimo e a vedação à abreviatura valem só para os três Chefes de Poder, não para o Vice-Presidente.",
+  "enunciado": "Conforme a tabela de formas de tratamento do Manual de Redação da Presidência da República, em expediente oficial dirigido ao Vice-Presidente da República, emprega-se o vocativo “Excelentíssimo Senhor Vice-Presidente da República,” e veda-se, no corpo do texto, o uso da abreviatura “V. Exa.”, assim como ocorre nas comunicações dirigidas aos Chefes de Poder.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No Manual de Redação da Presidência da República, o vocativo “Excelentíssimo Senhor” seguido do cargo e a proibição de abreviar “Vossa Excelência” aplicam-se exclusivamente aos três Chefes de Poder: Presidente da República, Presidente do Congresso Nacional e Presidente do Supremo Tribunal Federal. Para o Vice-Presidente da República e demais autoridades tratadas por “Vossa Excelência”, o vocativo correto é apenas “Senhor” seguido do cargo, com vírgula ao final. Além disso, para essas demais autoridades admite-se no corpo do texto a abreviatura “V. Exa.”, estando abolidas formas como “Digníssimo” e “Ilustríssimo”.",
+  "pegadinha": "Estender ao Vice-Presidente da República o vocativo “Excelentíssimo” e a proibição de abreviatura, que são exclusivos dos três Chefes de Poder.",
+  "conhecimento": "Pelo Manual, apenas os Presidentes da República, do Congresso Nacional e do Supremo Tribunal Federal recebem “Excelentíssimo” e não admitem a abreviatura “V. Exa.”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Grafia de cargos compostos",
+  "subassunto": "Emprego do hífen em cargos com geral, vice e elemento preposicionado",
+  "dificuldade": 5,
+  "raciocinio": "Cargos com geral ou vice levam hífen, mas postos com elemento de ligação preposicionado ficam sem hífen.",
+  "enunciado": "De acordo com o Manual de Redação da Presidência da República, cargos compostos formados com o adjetivo “geral” ou com o prefixo “vice”, como “procurador-geral” e “vice-diretor”, escrevem-se com hífen, enquanto postos compostos ligados por preposição, como “general de divisão” e “capitão de fragata”, grafam-se sem hífen.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual determina o uso do hífen em cargos compostos formados pelo adjetivo “geral”, pelos prefixos “ex” e “vice”, por numerais, por gradações diplomáticas, por hierarquia empresarial e por postos militares sem elemento preposicionado. Entretanto, quando o nome composto traz elemento de ligação com preposição, o hífen não é utilizado, como ocorre em “general de divisão” e “capitão de fragata”. Na indicação do signatário, o cargo também observa a marcação de gênero e admite as palavras “interino” ou “substituto”.",
+  "pegadinha": "Supor que todo posto da hierarquia militar leva hífen e ignorar a exceção dos compostos ligados por preposição.",
+  "conhecimento": "Cargos com “geral” e “vice” usam hífen, mas compostos com elemento de ligação preposicionado escrevem-se sem hífen.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-05",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Formatação e diagramação do padrão ofício",
+  "subassunto": "Numeração de parágrafos e de páginas, fontes e impressão frente e verso",
+  "dificuldade": 5,
+  "raciocinio": "Parágrafos só são numerados com três ou mais parágrafos (nunca a partir de dois), e páginas só a partir da segunda.",
+  "enunciado": "Na diagramação do padrão ofício segundo o Manual de Redação da Presidência da República, admite-se a impressão em ambas as faces com inversão das margens esquerda e direita nas páginas pares, devendo os parágrafos ser numerados desde o primeiro sempre que o texto tiver dois ou mais parágrafos, excluídos o vocativo e o fecho, e as páginas numeradas a partir da segunda em fonte Calibri ou Carlito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No padrão ofício, a impressão frente e verso é permitida com margem espelho nas páginas pares, e a numeração de páginas é obrigatória a partir da segunda página, centralizada no rodapé, em fonte Calibri ou Carlito. Contudo, a numeração dos parágrafos do texto só ocorre quando o documento tiver três ou mais parágrafos, contando-se desde o primeiro e sem numerar o vocativo nem o fecho. O corpo do texto usa alinhamento justificado, espaçamento simples entre linhas, seis pontos após cada parágrafo, recuo de 2,5 cm e tamanho 12, ficando citações recuadas em 11 e notas de rodapé em 10.",
+  "pegadinha": "Trocar o limite mínimo de três parágrafos por dois no meio de regras corretas sobre margem espelho, fontes e numeração de páginas.",
+  "conhecimento": "No padrão ofício, os parágrafos são numerados desde o primeiro apenas quando o documento possui três ou mais parágrafos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Siglas e acrônimos na redação oficial",
+  "subassunto": "Grafia de siglas e exceção da primeira citação por extenso",
+  "dificuldade": 5,
+  "raciocinio": "Partidos políticos e empresas comerciais dispensam o extenso quando consagrados, exceto empresas públicas ou estatais.",
+  "enunciado": "De acordo com o Manual de Redação da Presidência da República, siglas com mais de três letras pronunciadas como uma palavra grafam-se sem pontos e apenas com a inicial maiúscula, dispensando-se a escrita por extenso na primeira citação tanto para partidos políticos quanto para empresas comerciais e empresas públicas cuja forma abreviada já se tornou sinônimo do próprio nome.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As siglas e os acrônimos não levam pontos e, quando têm mais de três letras lidas como uma palavra, levam apenas a inicial maiúscula; até três letras ou lidas letra por letra ficam todas em maiúsculas. Na primeira citação, o nome deve vir por extenso antes da sigla, separado por travessão. O Manual dispensa o nome por extenso unicamente para partidos políticos e empresas comerciais cuja forma abreviada virou sinônimo do nome, mas faz exceção expressa para empresas públicas ou estatais, que exigem a grafia por extenso na primeira menção.",
+  "pegadinha": "Incluir empresas públicas na dispensa da primeira menção por extenso, desrespeitando a exceção expressa do Manual para estatais.",
+  "conhecimento": "A dispensa do nome por extenso na primeira citação de siglas vale só para partidos políticos e empresas comerciais, nunca para empresas públicas ou estatais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-07",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Padrão ofício: unificação, cabeçalho e identificação",
+  "subassunto": "Substituição de aviso e memorando e ordem hierárquica das siglas",
+  "dificuldade": 5,
+  "raciocinio": "O cabeçalho vai da maior para a menor hierarquia; a identificação do expediente (epígrafe) vai da menor para a maior.",
+  "enunciado": "Com a unificação do padrão ofício pelo Manual de Redação da Presidência da República em substituição ao aviso e ao memorando, os nomes dos órgãos secundários no cabeçalho devem figurar da maior para a menor hierarquia, enquanto as siglas do setor expedidor na identificação do expediente aparecem da menor para a maior hierarquia, separadas por barra e alinhadas à margem esquerda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A edição vigente do Manual aboliu a distinção entre aviso, ofício e memorando, adotando apenas o termo “ofício” para as três finalidades, inclusive na comunicação interna entre unidades do mesmo órgão. No cabeçalho, abaixo do brasão de Armas da República e do órgão principal, os órgãos secundários são listados da maior para a menor hierarquia, com espaçamento simples. Já na identificação do expediente, alinhada à esquerda, vêm o tipo por extenso em maiúsculas, a abreviatura “Nº”, o número, o ano com quatro dígitos e as siglas do setor expedidor da menor para a maior hierarquia, separadas por barra.",
+  "pegadinha": "Confundir a ordem hierárquica invertida entre o cabeçalho (maior para menor) e a identificação do expediente (menor para maior).",
+  "conhecimento": "No padrão ofício, o cabeçalho segue da maior para a menor hierarquia, mas a epígrafe ordena as siglas da menor para a maior hierarquia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-08",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Partes do padrão ofício",
+  "subassunto": "Assunto e local e data do documento",
+  "dificuldade": 5,
+  "raciocinio": "Em local e data, nunca se usa a sigla da unidade da federação após o nome do município.",
+  "enunciado": "No padrão ofício previsto pelo Manual de Redação da Presidência da República, a seção “Assunto” deve ser alinhada à esquerda, destacada integralmente em negrito, redigida sem verbos e finalizada com ponto final, enquanto a indicação de local e data, alinhada à direita, deve registrar o município seguido da sigla da unidade federativa, sem zero à esquerda nos dias de um dígito e com o mês em inicial minúscula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A seção “Assunto” realmente fica alinhada à esquerda, toda em negrito inclusive o título seguido de dois-pontos, com inicial maiúscula, sem verbos e com ponto final. Na linha de local e data, alinhada à direita, o primeiro dia do mês vai em ordinal, os demais em cardinal sem zero à esquerda, o mês leva inicial minúscula e há ponto final ao término. O erro está em incluir a sigla da unidade federativa após o município, pois o Manual proíbe colocar essa sigla no local e data do documento.",
+  "pegadinha": "Colocar a sigla da unidade federativa em local e data, onde ela é proibida, confundindo com a segunda linha do endereçamento.",
+  "conhecimento": "Em local e data do ofício, escreve-se o nome do município seguido de vírgula, sem a sigla da unidade federativa, com ponto final e alinhamento à direita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-09",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Fechos e identificação do signatário",
+  "subassunto": "Uso de Atenciosamente e dispensa da assinatura identificada para o Presidente",
+  "dificuldade": 5,
+  "raciocinio": "Atenciosamente serve para mesma hierarquia ou inferior; a identificação do signatário é dispensada para o Presidente da República e não leva linha acima do nome.",
+  "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho “Atenciosamente,” é adequado a autoridades de mesma hierarquia ou de hierarquia inferior à do remetente, e a identificação do signatário — dispensada nos expedientes assinados pelo Presidente da República — vem centralizada, sem linha acima do nome, com o nome em maiúsculas sem negrito e o cargo em iniciais maiúsculas com preposições em minúsculas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual fixa apenas dois fechos: “Respeitosamente,” para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, e “Atenciosamente,” para mesma hierarquia, hierarquia inferior ou demais casos, sempre alinhado à esquerda, com recuo de 2,5 cm e sem numeração. Quanto ao signatário, apenas as comunicações assinadas pelo Presidente da República dispensam essa identificação. Nos demais casos, o bloco fica centralizado, sem linha acima, trazendo o nome completo em maiúsculas sem negrito e o cargo com iniciais maiúsculas, mantendo-se as preposições em minúsculas.",
+  "pegadinha": "Achar que toda comunicação exige linha para assinatura ou identificação do signatário, esquecendo a exceção do Presidente da República.",
+  "conhecimento": "Expedientes assinados pelo Presidente da República dispensam a identificação do signatário; nos demais, ela é centralizada e sem linha acima do nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-10",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Variações de expediente e estrutura do texto",
+  "subassunto": "Ofício circular, conjunto e conjunto circular e encaminhamento de documentos",
+  "dificuldade": 5,
+  "raciocinio": "No circular, a epígrafe traz só a sigla do remetente (receptores podem ir no rodapé); no conjunto, entram as siglas dos remetentes; mero encaminhamento dispensa introdução, desenvolvimento e conclusão.",
+  "enunciado": "Conforme o Manual de Redação da Presidência da República, no ofício circular a epígrafe registra apenas a sigla do órgão remetente, podendo as siglas ou os nomes dos órgãos receptores constar do rodapé, ao passo que no ofício conjunto as siglas dos órgãos remetentes figuram na epígrafe, dispensando-se a estrutura padronizada de introdução, desenvolvimento e conclusão apenas nos casos de mero encaminhamento de documentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ofício circular é expedido por um único órgão para vários receptores, razão pela qual só a sigla do remetente aparece na epígrafe, admitindo-se listar os destinatários no rodapé. Já no ofício conjunto (mais de um órgão para um receptor) e no conjunto circular (mais de um órgão para mais de um receptor), as siglas de todos os órgãos remetentes constam da epígrafe. Além disso, o texto oficial segue a estrutura de introdução, desenvolvimento e conclusão, exceto quando o expediente se limita a encaminhar documentos.",
+  "pegadinha": "Trocar onde vão as siglas dos receptores no ofício circular ou achar que o encaminhamento de documentos exige desenvolvimento e conclusão.",
+  "conhecimento": "Ofício circular traz só o remetente na epígrafe, ofício conjunto reúne as siglas dos remetentes, e mero encaminhamento dispensa introdução, desenvolvimento e conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-11",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Exposição de motivos e mensagem",
+  "subassunto": "Competência de redação final, destinatários e pedido de ausência do País",
+  "dificuldade": 5,
+  "raciocinio": "Ministérios podem enviar minuta de mensagem, mas a redação final cabe às assessorias da Presidência; ausência superior a 15 dias exige Mensagem ao Congresso.",
+  "enunciado": "De acordo com o Manual de Redação da Presidência da República, embora a exposição de motivos possa ser dirigida ao Presidente ou ao Vice-Presidente da República para propor medidas ou submeter projetos de atos normativos, o pedido de autorização para que o Chefe do Executivo se ausente do País por mais de quinze dias deve ser enviado ao Congresso Nacional por meio de mensagem, cuja redação final compete exclusivamente ao ministério que elaborar a respectiva minuta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exposição de motivos é realmente dirigida ao Presidente ou ao Vice-Presidente da República por um Ministro de Estado para informar assunto, propor medida ou submeter projeto de ato normativo. Além disso, o pedido de licença ao Congresso Nacional para ausência do Presidente ou do Vice-Presidente do País por mais de quinze dias (art. 83 da Constituição Federal) formaliza-se por mensagem. O erro está na parte final: os ministérios podem encaminhar minuta de mensagem à Presidência da República, mas a redação final cabe às assessorias da própria Presidência.",
+  "pegadinha": "Acertar exposição de motivos e o prazo constitucional de quinze dias, mas atribuir ao ministério a redação final da mensagem.",
+  "conhecimento": "Ministérios podem enviar minuta de mensagem à Presidência da República, mas a redação final pertence às assessorias da Presidência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-12",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Correio eletrônico oficial",
+  "subassunto": "Valor documental, certificação digital e recomendações de forma",
+  "dificuldade": 5,
+  "raciocinio": "Sem certificação digital oficial o destinatário pode aceitar o e-mail, mas havendo questionamento o ato precisa ser repetido; e-mail oficial evita imagens, logotipos e caixa alta para destaque.",
+  "enunciado": "Segundo o Manual de Redação da Presidência da República e a Medida Provisória nº 2.200-2/2001, o destinatário pode reconhecer como válido um correio eletrônico sem certificação digital oficial, mas, em caso de questionamento, torna-se obrigatória a repetição do ato por documento físico assinado ou por meio eletrônico certificado na forma legal, devendo-se evitar no corpo do e-mail o uso de caixa alta para destaques e a inserção de imagens ou logotipos junto à assinatura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do art. 10, §§ 1º e 2º, da Medida Provisória nº 2.200-2/2001 e do Manual, para ter valor documental pleno como original, o correio eletrônico exige certificação digital na infraestrutura oficial de chaves públicas; sem ela, o destinatário até pode aceitá-lo, mas qualquer questionamento impõe repetir o ato em papel assinado ou em meio eletrônico oficialmente certificado. Além disso, salvo lei específica, o ente público não pode impor a aceitação de documento eletrônico fora desse padrão. Por sobriedade e padrão oficial, recomenda-se ainda evitar caixa alta para destaques, pois denota agressividade, bem como imagens, brasão e logotipos no corpo ou na assinatura do e-mail.",
+  "pegadinha": "Achar que o correio eletrônico sem certificação digital oficial é sempre nulo de imediato, ignorando a aceitação condicionada à ausência de questionamento.",
+  "conhecimento": "E-mail sem certificação oficial pode ser aceito pelo destinatário, mas questionamentos obrigam repetir o ato por via certificada ou física assinada.",
+  "origem": "inedita"
  }
 ];
