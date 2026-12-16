@@ -104,12 +104,13 @@ export const AULA: AulaEscrita = {
         faz: "Dentro de cada 24 h, o condutor descansa no mínimo 11 h.",
       },
       {
-        termo: "Como as 11 h podem ser cumpridas",
-        faz: "Podem ser divididas, cumpridas no próprio veículo e coincidir com os intervalos de 30 min.",
+        termo: "As 11 h não se dividem",
+        faz: "O STF (ADI 5.322) derrubou a divisão das 11 h e a soma delas com os intervalos de 30 min. Hoje são 11 h seguidas.",
+        pista: "O art. 67-C, § 3º, do CTB e a Resolução 525 ainda trazem o texto da divisão, mas esse trecho não vale mais.",
       },
       {
-        termo: "Primeiro período: 8 h",
-        faz: "Se as 11 h forem divididas, o primeiro período tem de ter 8 h seguidas.",
+        termo: "E as 8 h do primeiro período?",
+        faz: "Eram a regra de quem dividia as 11 h: 8 h seguidas primeiro e o resto depois. Caiu junto com a divisão.",
       },
       {
         termo: "Início de viagem",
@@ -126,15 +127,16 @@ export const AULA: AulaEscrita = {
       {
         parte: "6. Dois motoristas",
         termo: "Repouso com o veículo andando",
-        faz: "Se o empregador põe dois motoristas no mesmo veículo, o repouso pode ser feito com o veículo em movimento.",
+        faz: "Não vale mais. O STF (ADI 5.322) derrubou o repouso com o veículo em movimento, mesmo com dois motoristas no revezamento.",
+        pista: "O motivo: com o veículo andando, o corpo não descansa de verdade, e o risco passa para todos na via.",
       },
       {
-        termo: "Mínimo de 6 h seguidas",
-        faz: "Mesmo com dois motoristas, cada um tem 6 h seguidas de repouso: fora do veículo, em alojamento externo, ou na cabine leito com o veículo estacionado.",
+        termo: "As 6 h seguidas",
+        faz: "Faziam parte da regra que caiu: 6 h seguidas fora do veículo ou na cabine leito, com o veículo estacionado. Hoje cada motorista tem as suas 11 h.",
       },
       {
         termo: "A cada 72 h",
-        faz: "É o prazo para esse repouso mínimo de 6 h seguidas na regra dos dois motoristas.",
+        faz: "Era o prazo dessas 6 h seguidas na regra antiga dos dois motoristas. Se a prova citar esse prazo como regra atual, desconfie.",
       },
       {
         parte: "7. Quem responde",
@@ -432,8 +434,12 @@ export const AULA: AulaEscrita = {
         faz: "Errado: 2 min por 24 h e 10 min por 7 dias.",
       },
       {
-        termo: "“Dois motoristas não repousam andando”",
-        faz: "Errado: com dois motoristas, o repouso pode ser com o veículo em movimento.",
+        termo: "“Dois motoristas repousam andando”",
+        faz: "Errado hoje: o STF derrubou o repouso com o veículo em movimento.",
+      },
+      {
+        termo: "“As 11 h podem ser divididas”",
+        faz: "Errado hoje: o STF derrubou a divisão. São 11 h seguidas em cada 24 h.",
       },
       {
         termo: "“Toda carga pede descanso pela 525”",
