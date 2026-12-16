@@ -5803,5 +5803,285 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Esquecer que T aparece duas vezes em TRÂNSITO ou somar 31 × 2 = 62 deixando de contar o T que abre o resto de 2 letras.",
   "conhecimento": "A frequência de um símbolo em N posições cíclicas combina os ciclos completos multiplicados pela frequência interna com a checagem do resto.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-01-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Deslocamento",
+  "subassunto": "Saldo em cada direção e teorema de Pitágoras",
+  "dificuldade": 5,
+  "raciocinio": "Converter km para m, abater sentidos opostos em cada eixo e calcular a hipotenusa com Pitágoras.",
+  "enunciado": "Uma viatura parte de um posto e percorre 1,2 km ao norte, 1,9 km ao leste, 400 m ao sul e 400 m ao oeste. Ao término do trajeto, a distância em linha reta entre a viatura e o posto de partida é superior a 2 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em caminhar por quarteirões: avançar e depois voltar cancela parte do trajeto, e a distância direta é o atalho em diagonal.\nFórmula: d² = v² + h², onde d é a distância direta, v é o saldo norte-sul e h é o saldo leste-oeste (em metros). Vale porque os dois eixos formam ângulo reto.\nPasso 1: passar quilômetros para metros. 1,2 km = 1.200 m e 1,9 km = 1.900 m.\nPasso 2: subtrair sentidos opostos. Norte-sul: 1.200 − 400 = 800 m. Leste-oeste: 1.900 − 400 = 1.500 m.\nPasso 3: calcular a diagonal. d² = 800² + 1.500² = 640.000 + 2.250.000 = 2.890.000, logo d = 1.700 m = 1,7 km.\nConclusão: A distância final é 1,7 km, inferior a 2 km, invalidando o item. Achar mais de 2 km vem de somar os saldos (0,8 + 1,5 = 2,3 km) ou esquecer os 400 m ao oeste.\nRegra rápida: Unifique as unidades, abata sentidos opostos e aplique Pitágoras.",
+  "pegadinha": "Somar os dois saldos perpendiculares (0,8 + 1,5 = 2,3 km) ou omitir o trecho ao oeste faz parecer que a distância ultrapassa 2 km.",
+  "conhecimento": "Deslocamento resultante usa saldos ortogonais como catetos no teorema de Pitágoras (terno 8-15-17).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-01-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Deslocamento",
+  "subassunto": "Comutatividade de trechos cardeais e distância resultante",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que trechos em direções cardeais fixas são comutativos e calcular a hipotenusa dos saldos.",
+  "enunciado": "Uma equipe percorre, a partir da base, 1,5 km ao sul, 2,9 km ao oeste, 800 m ao norte e 500 m ao leste. A inversão da ordem desses trechos mantém inalterada a distância em linha reta até a base, que é exatamente de 2,5 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Guardar e tirar valores de um cofre em ordens diferentes deixa sempre o mesmo saldo no fim; o mesmo ocorre com trechos feitos em direções fixas do mapa.\nFórmula: d² = v² + h², onde d é a distância direta, v é o saldo vertical (norte-sul) e h é o saldo horizontal (leste-oeste), em metros. Como a soma de saldos não depende da ordem, o ponto final não muda.\nPasso 1: converter para metros. 1,5 km = 1.500 m e 2,9 km = 2.900 m.\nPasso 2: calcular os saldos. Sul-norte: 1.500 − 800 = 700 m ao sul. Oeste-leste: 2.900 − 500 = 2.400 m ao oeste.\nPasso 3: aplicar Pitágoras. d² = 700² + 2.400² = 490.000 + 5.760.000 = 6.250.000, logo d = √6.250.000 = 2.500 m = 2,5 km.\nConclusão: Inverter a ordem de direções cardeais fixas preserva o ponto final e a distância exata de 2,5 km, confirmando o item.\nRegra rápida: Em direções fixas (N, S, L, O), a ordem dos trechos não altera o deslocamento final.",
+  "pegadinha": "Desconfiar de que inverter a ordem dos trechos altere o ponto final, confundindo direções fixas com giros relativos.",
+  "conhecimento": "Soma de deslocamentos em direções cardeais fixas é comutativa e segue o terno pitagórico 7-24-25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-02-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Pontos cardeais",
+  "subassunto": "Giros em sequência e referencial lateral do observador",
+  "dificuldade": 5,
+  "raciocinio": "Somar giros à direita (horário), subtrair à esquerda (anti-horário) e achar 90° no sentido anti-horário da direção final.",
+  "enunciado": "Um agente voltado para o oeste gira 135° à direita, depois 270° à esquerda e, por fim, 90° à direita. Ao concluir os giros, ele estará voltado para o sudoeste, tendo exatamente o sudeste à sua esquerda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine girar numa cadeira em cima de um relógio no chão: virar à direita segue os ponteiros, e virar à esquerda vai contra eles, sempre a partir de onde você olha.\nFórmula: Cada um dos 8 pontos da rosa dos ventos fica a 45° do vizinho (N = 0°, NE = 45°, L = 90°, SE = 135°, S = 180°, SO = 225°, O = 270°, NO = 315°). Direita soma ângulo; esquerda subtrai.\nPasso 1: partir do oeste (270°) e girar 135° à direita. 270° + 135° = 405°; tirando uma volta (360°), chega a 45° (nordeste).\nPasso 2: girar 270° à esquerda. 45° − 270° = −225°; somando 360°, chega a 135° (sudeste).\nPasso 3: girar 90° à direita. 135° + 90° = 225° (sudoeste). Olhando para 225°, a esquerda fica 90° no sentido anti-horário: 225° − 90° = 135° (sudeste).\nConclusão: Ele termina voltado ao sudoeste com o sudeste à esquerda, exatamente como o item afirma.\nRegra rápida: Direita soma no relógio e esquerda subtrai, inclusive para achar o que fica ao lado do observador.",
+  "pegadinha": "Usar a esquerda do mapa em vez da esquerda do agente: de frente para o sudoeste, o sudeste fica à esquerda dele, embora apareça à direita no papel.",
+  "conhecimento": "Referencial próprio em rotações na rosa dos ventos: direita é sentido horário (+), esquerda é sentido anti-horário (−).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-02-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Pontos cardeais",
+  "subassunto": "Equivalência de giros a partir do sul",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a rotação anti-horária no primeiro giro a partir do sul (leste, não oeste) e somar o giro total.",
+  "enunciado": "Um agente voltado para o sul gira 90° à esquerda, depois 45° à direita e, por fim, faz meia-volta de 180°. Essa sequência produz o mesmo resultado final de um único giro de 45° à esquerda a partir do sul, deixando o agente voltado para o sudeste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dar comandos a alguém virado de frente para você inverte os lados: a esquerda de quem olha para o sul fica do lado direito de quem olha o mapa de cima.\nFórmula: Na rosa dos ventos (N = 0°, L = 90°, S = 180°, O = 270°), girar à direita soma graus (sentido horário) e girar à esquerda subtrai graus (anti-horário). Serve para acompanhar giros seguidos sem confundir os lados.\nPasso 1: sair do sul (180°) e girar 90° à esquerda. 180° − 90° = 90° (leste).\nPasso 2: girar 45° à direita. 90° + 45° = 135° (sudeste).\nPasso 3: dar meia-volta de 180°. 135° + 180° = 315° (noroeste).\nConclusão: A sequência termina no noroeste, e não no sudeste, o que torna a afirmação falsa. O erro de achar sudeste nasce de ir para o oeste no primeiro giro usando a esquerda do mapa.\nRegra rápida: De frente para o sul, sua esquerda é o leste, nunca o oeste.",
+  "pegadinha": "Trocar a esquerda de quem olha para o sul pela esquerda do mapa (oeste), o que faz toda a conta fechar falsamente em sudeste.",
+  "conhecimento": "Um giro à esquerda a partir do sul (180°) segue no sentido anti-horário rumo ao leste (90°).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-03-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Pontos colaterais",
+  "subassunto": "Menor ângulo versus giro no sentido horário",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir menor ângulo (caminho ≤ 180°) de giro com sentido horário obrigatório.",
+  "enunciado": "Na rosa dos ventos de oito direções igualmente espaçadas, o menor ângulo entre nordeste e oeste equivale ao ângulo percorrido em um giro no sentido horário de leste até noroeste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa pizza cortada em 8 fatias iguais: entre duas bordas há sempre um caminho curto e um caminho comprido dando a volta pelo outro lado.\nFórmula: Cada fatia entre direções vizinhas mede 360° ÷ 8 = 45°. O menor ângulo escolhe o caminho mais curto (até 180°), enquanto um giro com sentido fixo obriga a seguir só naquela direção.\nPasso 1: achar o menor ângulo entre nordeste (45°) e oeste (270°). Indo no sentido anti-horário (NE → N → NO → O), são 3 fatias: 3 × 45° = 135°.\nPasso 2: achar o giro horário de leste (90°) até noroeste (315°). Seguindo os ponteiros (L → SE → S → SO → O → NO), são 5 fatias: 5 × 45° = 225°.\nConclusão: Os ângulos são 135° e 225°, portanto diferentes, tornando o item falso. O descuido comum é ignorar o sentido horário no segundo caso (achando 135°) ou medir o primeiro pelo lado maior (225°).\nRegra rápida: Menor ângulo usa o atalho (≤ 180°); giro horário obriga a seguir os ponteiros.",
+  "pegadinha": "Medir os dois pares pelo mesmo critério (ambos pelo menor ângulo = 135°, ou ambos no sentido horário = 225°) e concluir falsamente pela igualdade.",
+  "conhecimento": "A rosa dos ventos divide 360° em 8 setores de 45°, e um giro com sentido determinado pode superar 180°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-03-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Pontos colaterais",
+  "subassunto": "Ângulos possíveis entre pontos cardeais e colaterais",
+  "dificuldade": 5,
+  "raciocinio": "Observar que cardeais e colaterais se alternam a cada 45°, limitando o menor ângulo entre eles a múltiplos ímpares de 45° até 180°.",
+  "enunciado": "Na rosa dos ventos de oito direções, o menor ângulo formado entre um ponto cardeal e um ponto colateral qualquer assume sempre apenas os valores de 45° ou 135°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine oito postes numa praça circular alternando cor azul (cardeal) e branca (colateral): de um azul até qualquer branco, pelo caminho mais curto, você anda sempre 1 ou 3 espaços.\nFórmula: Cada espaço entre direções vizinhas mede 360° ÷ 8 = 45°. Como os 4 cardeais e os 4 colaterais se alternam, a distância curta entre eles é sempre ímpar.\nPasso 1: do norte (0°) até os colaterais próximos (NE e NO), há 1 espaço: 1 × 45° = 45°.\nPasso 2: do norte até os colaterais distantes (SE e SO), pelo lado menor, há 3 espaços: 3 × 45° = 135°.\nPasso 3: pela simetria da rosa dos ventos, a mesma conta vale para leste, sul e oeste.\nConclusão: O menor ângulo entre um cardeal e qualquer colateral só pode ser 45° ou 135°, validando o item apesar de “sempre” e “apenas”.\nRegra rápida: Cardeal com colateral dá só 45° ou 135°; 90° e 180° só aparecem entre pontos do mesmo tipo.",
+  "pegadinha": "Desconfiar das palavras “qualquer”, “sempre” e “apenas” ou supor que um ponto cardeal possa ficar a 90° ou 180° de um colateral.",
+  "conhecimento": "Na rosa dos ventos de 8 direções, pontos cardeais e colaterais alternam-se em intervalos de 45°.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-04-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Vistas de sólidos",
+  "subassunto": "Suficiência das vistas ortogonais e identificação do sólido",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se outro sólido possui vistas frontal e lateral triangulares e lembrar que prescindir significa dispensar.",
+  "enunciado": "Apenas a informação de que um sólido apoiado em plano horizontal apresenta vistas frontal e lateral triangulares permite identificá-lo necessariamente como um cone, prescindindo da análise da vista superior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na sombra de dois objetos numa parede iluminada por uma lanterna: um chapéu de festa (cone) e uma barraca de base quadrada (pirâmide) fazem a mesma sombra triangular de frente e de lado.\nRegra: Vista ortogonal é o contorno plano do sólido visto exatamente de frente, de lado ou de cima. Tanto o cone em pé quanto a pirâmide de base quadrada têm vistas frontal e lateral triangulares; só a vista superior os separa (círculo no cone, quadrado na pirâmide). Além disso, “prescindir” significa dispensar, não precisar.\nConclusão: Não é possível dispensar a vista superior para garantir que o sólido seja um cone, tornando o item falso. O erro comum é lembrar só do cone ou confundir “prescindir” com “precisar”.\nRegra rápida: Cone e pirâmide quadrada empatam de frente e de lado; só a vista de cima desempata.",
+  "pegadinha": "Esquecer a pirâmide de base quadrada ou ler “prescindindo” como se significasse “precisando”.",
+  "conhecimento": "Cone reto e pirâmide reta de base quadrada possuem vistas frontal e lateral triangulares, distinguindo-se pela vista superior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-04-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Vistas de sólidos",
+  "subassunto": "Vistas ortogonais de sólido rotacionado",
+  "dificuldade": 5,
+  "raciocinio": "Acompanhar para onde apontam as bases circulares do cilindro deitado para localizar qual vista fica circular.",
+  "enunciado": "Um cilindro circular reto apoiado deitado sobre uma mesa, com as bases circulares voltadas para a esquerda e para a direita de quem o observa de frente, apresenta vistas frontal e superior retangulares e vista lateral circular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Coloque uma lata de refrigerante deitada sobre a mesa, com as tampas apontando para a esquerda e para a direita: olhando de frente ou de cima você vê o corpo reto da lata, e olhando de lado vê a tampa redonda.\nRegra: Um cilindro circular reto alinhado aos planos de projeção sempre gera uma vista circular (no sentido em que suas bases apontam) e duas vistas retangulares (nas direções perpendiculares ao eixo). Quando o cilindro deita, o círculo apenas troca de vista.\nConclusão: Com as bases voltadas para os lados, a vista lateral mostra o círculo, enquanto as vistas frontal e superior mostram retângulos, confirmando o item. Quem decora o cilindro só em pé cai na dúvida.\nRegra rápida: No cilindro alinhado, a vista voltada para a tampa é círculo e as outras duas são retângulos.",
+  "pegadinha": "Decorar mecanicamente que o cilindro tem vista superior circular, esquecendo que a posição deitada muda qual plano enxerga a base.",
+  "conhecimento": "As projeções ortogonais dependem da orientação do sólido em relação aos planos frontal, lateral e superior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-05-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Deslocamento",
+  "subassunto": "Distância e direção do caminho de volta",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o saldo de posição, obter a distância com Pitágoras e inverter o sentido para determinar o retorno.",
+  "enunciado": "Um drone parte do ponto P e voa 7 km ao norte, 1,5 km ao leste, 4 km ao sul e 4,5 km ao oeste. Para retornar ao ponto P em linha reta, o equipamento deverá percorrer 3√2 km na direção noroeste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se você sai de casa andando para a frente e para a esquerda, o caminho de volta exige andar para trás e para a direita: a volta tem o mesmo tamanho, mas sentido exatamente oposto.\nFórmula: d² = v² + h², onde d é a distância direta, v é o saldo norte-sul e h é o saldo leste-oeste (em km). Ela dá o tamanho da reta; para o sentido da volta, inverte-se cada direção do saldo final.\nPasso 1: achar o saldo de posição. Norte-sul: 7 − 4 = 3 km ao norte. Leste-oeste: 4,5 − 1,5 = 3 km ao oeste. O drone está a noroeste de P.\nPasso 2: calcular a distância. d² = 3² + 3² = 9 + 9 = 18, logo d = √18 = √(9 × 2) = 3√2 km.\nPasso 3: inverter o sentido para voltar a P. De 3 km norte e 3 km oeste, precisa ir 3 km sul e 3 km leste: direção sudeste.\nConclusão: A distância (3√2 km) está correta, mas a direção de volta é sudeste, e não noroeste (que é onde o drone está), tornando o item falso.\nRegra rápida: Posição final e direção de volta são sempre opostas na rosa dos ventos.",
+  "pegadinha": "Acertar a conta exata da distância (3√2 km) e deixar passar que noroeste é a posição onde o drone parou, e não o sentido do retorno.",
+  "conhecimento": "O vetor de retorno à origem tem o mesmo módulo do deslocamento resultante e direção exatamente oposta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-05-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Deslocamento",
+  "subassunto": "Retorno à origem com comparação de distância irracional",
+  "dificuldade": 5,
+  "raciocinio": "Unificar unidades, somar trechos de mesmo sentido, inverter a direção final e comparar √32 com 5,5 elevando ao quadrado.",
+  "enunciado": "Uma viatura sai da base e percorre 900 m ao sul, 2,3 km ao leste, 4,9 km ao norte e 1,7 km ao leste. Para voltar à base em linha reta, ela deve seguir na direção sudoeste por distância superior a 5,5 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Estique um barbante da saída até onde você parou: o barbante mede a distância direta, e voltar por ele segue o sentido oposto ao da sua posição.\nFórmula: d² = v² + h², com d, v e h em km. Ela mede a reta entre origem e fim; para comparar uma raiz com um número, eleve os dois ao quadrado.\nPasso 1: converter 900 m para km. 900 ÷ 1.000 = 0,9 km.\nPasso 2: calcular os saldos. Norte-sul: 4,9 − 0,9 = 4 km ao norte. Leste (mesmo sentido, soma): 2,3 + 1,7 = 4 km ao leste. Posição: nordeste.\nPasso 3: inverter para a volta (sudoeste) e achar d² = 4² + 4² = 32, logo d = √32 km.\nPasso 4: testar 5,5 km ao quadrado. 5,5² = 30,25. Como 32 > 30,25, vale √32 > 5,5 km (≈ 5,66 km).\nConclusão: A volta é para sudoeste e passa de 5,5 km, confirmando o item.\nRegra rápida: Sentidos iguais se somam, a volta inverte a direção e elevar ao quadrado compara raízes.",
+  "pegadinha": "Subtrair os dois trechos ao leste por automatismo ou estimar √32 abaixo de 5,5 sem testar 5,5² = 30,25.",
+  "conhecimento": "Soma vetorial em eixos ortogonais, direção oposta de retorno e comparação de radicais pelo quadrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-06-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Vistas de sólidos",
+  "subassunto": "Projeções frontal e superior de cubos empilhados",
+  "dificuldade": 5,
+  "raciocinio": "Contar colunas ocupadas na base para a vista superior e somar a maior altura de cada coluna para a vista frontal.",
+  "enunciado": "Sobre uma mesa, três cubos iguais formam uma fila frontal; logo atrás do cubo central há uma pilha de dois cubos e, atrás do da direita, um cubo isolado. Nessa montagem, a vista frontal exibe 4 quadrados e a vista superior exibe 6 quadrados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Olhe caixas empilhadas num estoque vistas do teto: duas caixas uma sobre a outra ocupam a mesma marca no piso e aparecem como um único quadrado.\nFórmula: Vista superior = casas ocupadas na base. Vista frontal = soma da maior altura em cada coluna (esquerda, meio, direita). Vale porque blocos menores atrás ou abaixo ficam tampados.\nPasso 1: contar casas ocupadas na vista superior. 3 na frente + 2 atrás (meio e direita) = 5 quadrados.\nPasso 2: ver a maior altura por coluna na vista frontal. Esquerda = 1; meio = maior entre 1 e 2 = 2; direita = maior entre 1 e 1 = 1.\nPasso 3: somar as alturas frontais. 1 + 2 + 1 = 4 quadrados.\nConclusão: A vista frontal tem 4 quadrados, mas a superior tem 5, e não 6, o que invalida o item. O erro de responder 6 vem de contar o total de cubos.\nRegra rápida: Na vista superior conte casas da base; na frontal some a altura máxima de cada coluna.",
+  "pegadinha": "Validar a parte difícil (vista frontal = 4) e contar o total de cubos (6) em vez de colunas ocupadas (5) na vista superior.",
+  "conhecimento": "Na vista superior, cada pilha vertical projeta um único quadrado; na vista frontal, prevalece a maior altura de cada coluna.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-18-06-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Vistas de sólidos",
+  "subassunto": "Quantidade mínima de cubos compatível com as três vistas",
+  "dificuldade": 5,
+  "raciocinio": "Preencher as 4 casas da base e posicionar 2 cubos na 2ª camada em diagonal oposta para manter todas as linhas e colunas com altura 2.",
+  "enunciado": "Um empilhamento de cubos idênticos apoiados sobre uma mesa cujas vistas frontal, lateral e superior formam, cada uma, um quadrado 2 × 2 pode ser montado com apenas 6 cubos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar blocos num tabuleiro 2 por 2: dois blocos altos em cantos opostos tampam os vãos atrás deles para quem olha de frente e de lado.\nFórmula: Mínimo de cubos = casas da base + cubos extras na 2ª camada para dar altura 2 em toda linha e coluna.\nPasso 1: montar a vista superior 2 × 2. As 4 casas da base exigem 1 cubo cada: 4 cubos na 1ª camada.\nPasso 2: alcançar altura 2 nas 2 colunas (frontal) e 2 linhas (lateral). Pondo 2 cubos na 2ª camada em cantos diagonais opostos, cada linha e coluna fica com altura 2.\nPasso 3: somar as camadas. 4 + 2 = 6 cubos, todos apoiados sem flutuar.\nConclusão: Mesmo com “apenas” 6 cubos, as três vistas permanecem quadrados 2 × 2, confirmando o item. Achar que só 8 servem é o descuido clássico.\nRegra rápida: Três vistas 2 × 2 comportam de 6 até 8 cubos.",
+  "pegadinha": "Presumir que três vistas 2 × 2 exigem obrigatoriamente um bloco maciço de 8 cubos, desconsiderando espaços ocultos na 2ª camada.",
+  "conhecimento": "Três vistas ortogonais nem sempre determinam unicamente o total de cubos de um empilhamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-029-1",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Deslocamento",
+  "subassunto": "Diferença entre distância percorrida e deslocamento resultante",
+  "dificuldade": 5,
+  "raciocinio": "Somar o trajeto do desvio, calcular a distância direta pelos saldos ortogonais e subtrair os dois valores.",
+  "enunciado": "Para ir do ponto A ao ponto B desviando de uma interdição, uma viatura percorre 1,4 km ao norte, 1,2 km ao oeste e 500 m ao sul. A diferença entre o trajeto percorrido e a distância em linha reta de A até B não supera 1,5 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao contornar uma obra, o odômetro soma tudo o que a roda girou, enquanto a linha reta seria voar direto da saída ao destino.\nFórmula: d² = v² + h² (em metros) dá a linha reta; diferença = trajeto total − d. Serve para medir quanto o desvio alongou o caminho.\nPasso 1: converter para metros e somar o desvio. 1.400 + 1.200 + 500 = 3.100 m.\nPasso 2: achar os saldos. Norte-sul: 1.400 − 500 = 900 m ao norte. Leste-oeste: 1.200 m ao oeste.\nPasso 3: calcular a linha reta. d² = 900² + 1.200² = 810.000 + 1.440.000 = 2.250.000, logo d = 1.500 m.\nPasso 4: calcular a diferença. 3.100 − 1.500 = 1.600 m = 1,6 km.\nConclusão: A diferença real é 1,6 km, que supera 1,5 km, tornando o item falso. Parar em 1,5 km confunde a linha reta com a diferença pedida.\nRegra rápida: Calcule o total e a linha reta, depois subtraia um do outro.",
+  "pegadinha": "Parar na distância em linha reta (1,5 km) ou esquecer de abater os 500 m ao sul, levando a um valor que não supera 1,5 km.",
+  "conhecimento": "Distância percorrida soma todos os trechos, enquanto deslocamento resultante usa Pitágoras sobre os saldos (terno 3-4-5).",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-029-2",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Deslocamento",
+  "subassunto": "Excesso percentual do desvio sobre o deslocamento resultante",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o trajeto total, obter a distância direta pelo terno 5-12-13 e comparar o excesso com 75% da distância direta.",
+  "enunciado": "Em um desvio rodoviário, uma viatura percorre 1,6 km ao sul, 2,4 km ao leste e 600 m ao norte até chegar ao destino. Nessa situação, a distância total percorrida excedeu em mais de 75% a distância em linha reta entre a origem e o destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Medir quanto o desvio passou da linha reta é como calcular juros sobre o preço à vista: o acréscimo é sempre comparado ao valor de referência.\nFórmula: d² = v² + h² (em metros) dá a linha reta; excesso = total − d. O percentual de excesso é sempre calculado sobre d, que é a referência.\nPasso 1: passar para metros e somar o trajeto. 1.600 + 2.400 + 600 = 4.600 m.\nPasso 2: achar os saldos. Sul-norte: 1.600 − 600 = 1.000 m ao sul. Leste: 2.400 m.\nPasso 3: achar a linha reta. d² = 1.000² + 2.400² = 1.000.000 + 5.760.000 = 6.760.000, logo d = 2.600 m.\nPasso 4: comparar o excesso com 75% de d. Excesso: 4.600 − 2.600 = 2.000 m. 75% de 2.600 = 0,75 × 2.600 = 1.950 m. Como 2.000 > 1.950, supera 75% (≈ 76,9%).\nConclusão: O trajeto excedeu em mais de 75% a linha reta, confirmando o item.\nRegra rápida: Em “excede em X%”, aplique X% sobre a distância direta, nunca sobre o total.",
+  "pegadinha": "Calcular o percentual sobre o percurso total (2.000 ÷ 4.600 ≈ 43,5%) ou esquecer de subtrair os 600 m ao norte no cálculo da hipotenusa.",
+  "conhecimento": "Deslocamento resultante com terno pitagórico 5-12-13 combinado com variação percentual sobre o valor de referência.",
+  "origem": "inedita"
  }
 ];

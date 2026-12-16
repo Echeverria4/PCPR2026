@@ -9242,5 +9242,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Usar os 60 m como se fossem a distância total até a base do mastro ou confundir tg 30° com tg 60°.",
   "conhecimento": "Duas observações alinhadas de um objeto vertical formam dois triângulos retângulos com a mesma altura, resolvidos por sistema com tangentes.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-01",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Geometria Espacial",
+  "subassunto": "Conceitos primitivos e classificação de sólidos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se todas as faces do cone são planas (poliedro) ou se há superfície curva (corpo redondo).",
+  "enunciado": "Na geometria espacial, edificada sobre os conceitos primitivos de ponto, reta, plano e espaço, o cone de revolução classifica-se como poliedro, pois possui vértice definido e base formada por face plana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa caixa de sapato e num chapéu de festa. A caixa só tem paredes retinhas e chatas; já o chapéu tem uma volta arredondada que rola na mesa.\nRegra: A geometria espacial parte dos conceitos primitivos ponto, reta, plano e espaço. Os sólidos dividem-se em poliedros, que têm todas as faces planas em forma de polígono, e corpos redondos, que têm superfície curva. Ter base plana e vértice não torna o cone um poliedro, porque sua lateral é curva.\nConclusão: A primeira parte sobre os conceitos primitivos está certa, mas classificar o cone como poliedro está errado, pois ele é corpo redondo junto com cilindro e esfera.\nRegra rápida: Se o sólido tem parte curva que rola, como cone, cilindro ou esfera, é corpo redondo e nunca poliedro.",
+  "pegadinha": "Mistura a lista correta dos conceitos primitivos com uma justificativa sedutora (ter base plana e vértice) para classificar o cone como poliedro.",
+  "conhecimento": "Poliedros possuem exclusivamente faces poligonais planas; cone, cilindro e esfera são corpos redondos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-02",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cubo (hexaedro regular)",
+  "subassunto": "Volume em litros e diagonal do cubo",
+  "dificuldade": 5,
+  "raciocinio": "Converter litros em dm³, extrair a raiz cúbica para achar a aresta em cm e multiplicar por √3 (não por √2).",
+  "enunciado": "Um reservatório interno com formato de hexaedro regular apresenta capacidade máxima de 125 litros; nessas condições, a medida de sua diagonal interna equivale a 50√2 centímetros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um aquário em forma de dado de jogo. A diagonal da face cruza apenas o vidro do fundo; já a diagonal do cubo atravessa o meio da água de um canto de baixo até o canto oposto de cima.\nFórmula: Volume do cubo é V = a³ (a é a aresta; em dm, o volume sai em dm³, e 1 dm³ = 1 litro). Diagonal do cubo é D = a × √3. Usamos V para achar a aresta e depois D para medir de um canto ao oposto.\nPasso 1: transformar capacidade em volume. 125 litros = 125 dm³.\nPasso 2: achar a aresta tirando a raiz cúbica. a³ = 125, então a = 5 dm, pois 5 × 5 × 5 = 125.\nPasso 3: converter a aresta para centímetros. 5 dm × 10 = 50 cm.\nPasso 4: calcular a diagonal do cubo. D = 50 × √3 = 50√3 cm.\nConclusão: A diagonal mede 50√3 cm, e não 50√2 cm. O valor 50√2 cm surge do descuido de calcular a diagonal de uma face (a × √2) em vez da diagonal interna do cubo.\nRegra rápida: No cubo, a diagonal da face usa √2, mas a diagonal do cubo inteiro usa √3.",
+  "pegadinha": "Usa o termo técnico hexaedro regular e troca a diagonal do cubo (a√3) pela diagonal da face (a√2).",
+  "conhecimento": "No cubo de aresta a, o volume é a³, 1 dm³ equivale a 1 litro e a diagonal interna mede a√3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-03",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cubo (hexaedro regular)",
+  "subassunto": "Diagonal do cubo e área total com conversão de unidade",
+  "dificuldade": 5,
+  "raciocinio": "Extrair a aresta da diagonal a√3, converter dm para m antes de elevar ao quadrado e multiplicar por 6 faces.",
+  "enunciado": "Uma caixa metálica em formato de cubo cuja diagonal interna mede 4√3 decímetros possui área total exatamente igual a 0,96 metro quadrado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em forrar com papel de presente todas as 6 tampas quadradas iguais de uma caixa em forma de dado. Primeiro descobrimos o tamanho da borda e depois somamos a área dos 6 quadrados.\nFórmula: Diagonal do cubo é D = a × √3 e área total é At = 6 × a², em que a é a aresta. A diagonal entrega a aresta, e a área total soma as 6 faces quadradas.\nPasso 1: achar a aresta pela diagonal. 4√3 = a × √3, logo a = 4 dm.\nPasso 2: converter a aresta para metros. 4 dm ÷ 10 = 0,4 m.\nPasso 3: calcular a área de uma face. 0,4 × 0,4 = 0,16 m².\nPasso 4: multiplicar pelas 6 faces do cubo. At = 6 × 0,16 = 0,96 m².\nConclusão: A área total equivale exatamente a 0,96 m², confirmando a afirmação. Quem converte área dividindo por 10 em vez de 100 acha 9,6 m² por engano.\nRegra rápida: Converta a aresta antes de elevar ao quadrado e lembre que 1 m² vale 100 dm².",
+  "pegadinha": "A conversão de dm² para m² divide por 100, fazendo o valor correto 0,96 m² parecer pequeno demais para quem divide por 10.",
+  "conhecimento": "A área total do cubo é 6a², e cada casa na escala de áreas altera a unidade por fator 100.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-04",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Paralelepípedo reto-retângulo",
+  "subassunto": "Volume com unidades mistas e número mínimo de viagens",
+  "dificuldade": 5,
+  "raciocinio": "Converter cm para m, multiplicar as três dimensões para achar o volume por viagem e arredondar o quociente para cima.",
+  "enunciado": "Uma caçamba em forma de paralelepípedo reto-retângulo mede 4 metros de comprimento, 2,5 metros de largura e 80 centímetros de altura; para transportar 122 metros cúbicos de areia, exigem-se, no mínimo, 16 viagens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine encher um balde de 8 litros várias vezes para levar 122 litros de água até uma caixa. Se sobrar um restinho de água no chão, você precisa fazer mais uma ida só para buscá-lo.\nFórmula: Volume do paralelepípedo é V = c × l × h, com comprimento (c), largura (l) e altura (h) na mesma unidade, em metros, para dar volume em m³.\nPasso 1: converter a altura de centímetros para metros. 80 cm ÷ 100 = 0,8 m.\nPasso 2: calcular o volume de uma viagem. V = 4 × 2,5 × 0,8 = 10 × 0,8 = 8 m³.\nPasso 3: dividir a carga total pelo volume da caçamba. 122 ÷ 8 = 15,25 viagens.\nPasso 4: arredondar para cima. Em 15 viagens cabem 15 × 8 = 120 m³, faltando 2 m³, o que exige a 16ª viagem.\nConclusão: São necessárias no mínimo 16 viagens, exatamente como afirmado. Arredondar 15,25 para 15 deixaria 2 m³ de areia para trás.\nRegra rápida: Em número mínimo de viagens, qualquer sobra depois da vírgula força arredondar para cima.",
+  "pegadinha": "O quociente 15,25 induz ao arredondamento comum para 15, quando o transporte integral exige sempre o inteiro imediatamente superior.",
+  "conhecimento": "O volume do paralelepípedo reto-retângulo é o produto de suas três dimensões na mesma unidade, e restos positivos demandam uma viagem adicional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-05",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Prismas",
+  "subassunto": "Definição, paralelepípedo e classificação reto ou oblíquo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que retângulos são paralelogramos e que tanto prismas retos quanto oblíquos mantêm bases congruentes paralelas e faces laterais paralelogramos.",
+  "enunciado": "Todo paralelepípedo constitui espécie de prisma, podendo ser reto ou oblíquo, e em qualquer prisma as bases são sempre congruentes e paralelas, sendo suas faces laterais invariavelmente paralelogramos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa pilha de folhas retangulares bem alinhada sobre a mesa e depois empurre o topo de leve para o lado. A pilha inclina, mas o teto e o chão continuam iguais e paralelos, e as laterais só viram paralelogramos inclinados.\nRegra: Prisma é o poliedro com duas bases congruentes e paralelas ligadas por faces laterais em forma de paralelogramo. Se as arestas laterais formam 90° com a base, é reto; se inclinam, é oblíquo. Todo paralelepípedo é um prisma de bases paralelogramos, podendo ser reto ou oblíquo.\nConclusão: Mesmo no prisma oblíquo, as faces laterais continuam sendo paralelogramos (pois retângulos também são paralelogramos) e as bases seguem congruentes e paralelas, tornando a afirmação verdadeira.\nRegra rápida: Todo retângulo é paralelogramo; por isso, todo prisma, reto ou oblíquo, sempre tem laterais paralelogramos.",
+  "pegadinha": "Termos fortes como sempre e invariavelmente induzem o candidato a marcar errado por confundir paralelogramo com retângulo.",
+  "conhecimento": "Todo prisma tem duas bases congruentes paralelas e faces laterais paralelogramos, e o paralelepípedo é o prisma cujas bases são paralelogramos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-06",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Prismas",
+  "subassunto": "Planificação e volume de prisma reto triangular",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer o triângulo retângulo 6-8-10, calcular a área de uma só base (÷ 2) e multiplicar pela altura do prisma.",
+  "enunciado": "A planificação de um prisma reto compõe-se de dois triângulos congruentes de lados 6 cm, 8 cm e 10 cm e de três retângulos de altura 15 cm; logo, o volume desse sólido é igual a 720 cm³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine montar uma embalagem triangular de chocolate a partir do papelão aberto. As duas tampas triangulares fecham as pontas, e o espaço de dentro depende só da área de uma tampa vezes o comprimento.\nFórmula: Volume do prisma é V = Sb × H, em que Sb é a área de uma base (em cm²) e H é a altura (em cm). Para triângulo retângulo, Sb = (cateto × cateto) ÷ 2.\nPasso 1: verificar se o triângulo da base é retângulo. 6² + 8² = 36 + 64 = 100 = 10², então os catetos são 6 cm e 8 cm.\nPasso 2: calcular a área de uma base. Sb = (6 × 8) ÷ 2 = 48 ÷ 2 = 24 cm².\nPasso 3: multiplicar a área de uma base pela altura. V = 24 × 15 = 360 cm³.\nConclusão: O volume correto é 360 cm³, não 720 cm³. O valor 720 cm³ aparece quando se esquece de dividir por 2 a área do triângulo ou quando se usam as duas bases da planificação na conta.\nRegra rápida: No volume do prisma, multiplique a altura pela área de apenas uma base.",
+  "pegadinha": "A menção aos dois triângulos na planificação induz a somar as duas bases ou esquecer a divisão por 2 na área do triângulo, dobrando o volume.",
+  "conhecimento": "O volume de qualquer prisma é o produto da área de uma única base pela altura do sólido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-07",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Pirâmides",
+  "subassunto": "Apótema da pirâmide, altura e volume",
+  "dificuldade": 5,
+  "raciocinio": "Usar metade da aresta da base com o apótema da pirâmide para achar a altura e dividir o produto Sb × H por 3 no volume.",
+  "enunciado": "Uma pirâmide quadrangular regular com aresta da base de 10 cm e apótema da pirâmide de 13 cm apresenta altura igual a 12 cm e volume correspondente a 1.200 cm³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma barraca de acampamento com chão quadrado e teto em ponta. A lona inclinada da parede é mais comprida que o poste central que fica em pé no meio, e o ar dentro da barraca é só um terço do de uma caixa da mesma altura.\nFórmula: No triângulo interno, Ap² = H² + ap², com Ap = apótema da pirâmide, H = altura e ap = metade da aresta da base (em cm). O volume é V = (Sb × H) ÷ 3, pois a pirâmide afunila até o topo.\nPasso 1: achar o apótema da base quadrada. ap = 10 ÷ 2 = 5 cm.\nPasso 2: achar a altura H. 13² = H² + 5² → 169 = H² + 25 → H² = 144 → H = 12 cm.\nPasso 3: calcular a área da base. Sb = 10 × 10 = 100 cm².\nPasso 4: calcular o volume da pirâmide. V = (100 × 12) ÷ 3 = 1.200 ÷ 3 = 400 cm³.\nConclusão: A altura realmente vale 12 cm, mas o volume é 400 cm³. O número 1.200 cm³ vem do descuido de esquecer de dividir por 3.\nRegra rápida: Sólido com ponta, como pirâmide e cone, sempre divide por 3 no volume.",
+  "pegadinha": "Traz a altura correta (12 cm) para ganhar confiança e esconde no final o volume sem o fator de um terço (volume do prisma).",
+  "conhecimento": "Na pirâmide regular, Ap² = H² + ap² e o volume equivale a um terço do produto da área da base pela altura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-08",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Pirâmides",
+  "subassunto": "Relação entre aresta lateral, apótema da pirâmide e altura",
+  "dificuldade": 5,
+  "raciocinio": "Comparar hipotenusas e catetos nos dois triângulos retângulos da pirâmide regular: Al > Ap > H.",
+  "enunciado": "Em qualquer pirâmide regular, independentemente do polígono da base, a medida da aresta lateral é sempre maior que a do apótema da pirâmide, o qual supera invariavelmente a altura do sólido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa tenda em forma de pirâmide com um poste central vertical. A distância do topo até o meio da parede já é inclinada e maior que o poste; e a viga que desce até a quina do chão desce ainda mais inclinada e longa.\nRegra: Em qualquer pirâmide regular, a altura H e o apótema da base ap formam os catetos de um triângulo retângulo cuja hipotenusa é o apótema da pirâmide Ap, logo Ap > H. Na face lateral, Ap e metade da aresta da base formam os catetos cuja hipotenusa é a aresta lateral Al, logo Al > Ap.\nConclusão: Como a hipotenusa é sempre o maior lado do triângulo retângulo, a ordem Al > Ap > H vale sem exceção para qualquer pirâmide regular, confirmando a afirmação.\nRegra rápida: Na pirâmide regular, a ordem do maior para o menor é sempre aresta lateral > apótema > altura.",
+  "pegadinha": "Emprega palavras absolutas (qualquer, sempre, invariavelmente) em uma desigualdade geométrica que de fato não admite exceção.",
+  "conhecimento": "Em toda pirâmide regular, a aresta lateral é hipotenusa frente ao apótema da pirâmide, que é hipotenusa frente à altura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-09",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cilindro",
+  "subassunto": "Cilindro equilátero: área total e volume",
+  "dificuldade": 5,
+  "raciocinio": "Usar h = 2r no cilindro equilátero para achar r = 5 cm, somar área lateral com duas bases e calcular π × r² × h.",
+  "enunciado": "Um cilindro equilátero cuja geratriz mede 10 centímetros apresenta área total igual a 150π centímetros quadrados e volume correspondente a 250π centímetros cúbicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa lata redonda cuja altura é exatamente igual à largura da tampa de ponta a ponta. Para achar a área total, somamos o rótulo em volta com as duas tampas redondas.\nFórmula: No cilindro equilátero, a altura (geratriz h) vale o diâmetro (h = 2 × r). Área total é At = 2 × π × r × h + 2 × π × r² e volume é V = π × r² × h, com r e h em cm.\nPasso 1: achar o raio da base. 10 = 2 × r, logo r = 5 cm.\nPasso 2: calcular a área lateral (rótulo). Al = 2 × π × 5 × 10 = 100π cm².\nPasso 3: somar as duas bases para ter a área total. At = 100π + 2 × π × 5² = 100π + 50π = 150π cm².\nPasso 4: calcular o volume. V = π × 5² × 10 = π × 25 × 10 = 250π cm³.\nConclusão: Ambos os resultados (150π cm² e 250π cm³) batem com a afirmação. O erro comum é confundir raio com altura ou esquecer uma das tampas.\nRegra rápida: Cilindro equilátero significa altura igual ao dobro do raio (h = 2r), não igual ao raio.",
+  "pegadinha": "Exige saber que geratriz de cilindro reto equivale à altura, que no equilátero h = 2r e que a área total soma as duas bases.",
+  "conhecimento": "No cilindro equilátero, altura e geratriz coincidem com o diâmetro da base (h = g = 2r).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-10",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cilindro",
+  "subassunto": "Cilindro de revolução a partir de retângulo",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o lado do eixo de rotação como a altura (h = 6 cm) e o outro lado como o raio (r = 4 cm).",
+  "enunciado": "A rotação completa de um retângulo de lados 4 cm e 6 cm em torno do seu lado maior gera um cilindro de revolução cujo volume equivale a 144π cm³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Segure um cartão de visita em pé pelo lado maior e gire como uma porta giratória. O lado preso no eixo vira a altura do cilindro, e o lado livre que varre o ar vira o raio do círculo.\nFórmula: O volume do cilindro de revolução é V = π × r² × h, com raio (r) e altura (h) em cm. O lado que funciona como eixo de giro é sempre a altura h, e o outro lado é o raio r.\nPasso 1: identificar altura e raio. Giro em torno do lado maior significa h = 6 cm e r = 4 cm.\nPasso 2: elevar o raio ao quadrado. r² = 4² = 16 cm².\nPasso 3: calcular o volume. V = π × 16 × 6 = 96π cm³.\nConclusão: O volume correto é 96π cm³, não 144π cm³. O valor 144π cm³ nasce do descuido de inverter os papéis, usando 6 cm como raio e 4 cm como altura (π × 6² × 4 = 144π).\nRegra rápida: Na rotação do retângulo, o lado fixo no eixo é a altura; o lado livre é o raio.",
+  "pegadinha": "Apresenta exatamente o volume obtido ao trocar raio por altura, fazendo girar em torno do lado errado.",
+  "conhecimento": "No cilindro de revolução gerado por um retângulo, o lado tomado como eixo é a altura e o lado perpendicular é o raio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-11",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cone",
+  "subassunto": "Volume do cone a partir de diâmetro e geratriz",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o diâmetro por 2 para obter o raio, achar a altura pela relação g² = h² + r² e só então aplicar o volume do cone.",
+  "enunciado": "Um cone de revolução cujo diâmetro da base mede 12 metros e cuja geratriz mede 10 metros tem volume igual a 120π metros cúbicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense num funil de cozinha. A parede inclinada do funil (geratriz) é mais comprida que a altura reta por dentro dele; para saber quanto líquido cabe, precisamos da altura reta, não da parede inclinada.\nFórmula: No cone reto, g² = h² + r² (g = geratriz, h = altura, r = raio, todos em m) e o volume é V = (π × r² × h) ÷ 3. Primeiro achamos h com o triângulo retângulo interno.\nPasso 1: achar o raio dividindo o diâmetro por 2. r = 12 ÷ 2 = 6 m.\nPasso 2: achar a altura h. 10² = h² + 6² → 100 = h² + 36 → h² = 64 → h = 8 m.\nPasso 3: calcular o volume do cone. V = (π × 6² × 8) ÷ 3 = (π × 36 × 8) ÷ 3 = 12 × 8 × π = 96π m³.\nConclusão: O volume mede 96π m³, não 120π m³. O valor 120π m³ surge do erro de jogar a geratriz 10 m direto no lugar da altura: (π × 36 × 10) ÷ 3 = 120π.\nRegra rápida: No volume do cone, nunca use a geratriz no lugar da altura; ache h antes.",
+  "pegadinha": "Substitui a altura pela geratriz diretamente na fórmula do volume, mantendo o raio correto e a divisão por 3.",
+  "conhecimento": "No cone reto, a geratriz é hipotenusa de um triângulo retângulo com altura e raio, e o volume usa a altura, não a geratriz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-12",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Esfera",
+  "subassunto": "Revolução de semicírculo e área da secção plana",
+  "dificuldade": 5,
+  "raciocinio": "Obter o raio da esfera pela metade do diâmetro, calcular o raio da secção com R² = d² + r² e aplicar a área do círculo π × r².",
+  "enunciado": "Uma esfera gerada pela rotação de um semicírculo de 26 cm de diâmetro em torno de seu diâmetro, ao ser seccionada por um plano distante 5 cm do centro, origina secção plana com área de 144π cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine cortar uma laranja com uma faca reta sem passar pelo miolo. A fatia aberta forma um círculo menor que a metade da laranja, e quanto mais longe do centro você corta, menor fica o raio da fatia.\nFórmula: Girar um semicírculo em torno do diâmetro gera uma esfera de mesmo diâmetro. Na secção plana, R² = d² + r² (R = raio da esfera, d = distância do corte ao centro, r = raio da fatia, em cm) e a área da fatia é A = π × r².\nPasso 1: achar o raio da esfera. R = 26 ÷ 2 = 13 cm.\nPasso 2: achar o raio da secção. 13² = 5² + r² → 169 = 25 + r² → r² = 144 → r = 12 cm.\nPasso 3: calcular a área da secção circular. A = π × 12² = 144π cm².\nConclusão: A área da secção mede exatamente 144π cm², confirmando a afirmação. O erro mais comum é esquecer de dividir o diâmetro por 2.\nRegra rápida: No corte plano da esfera, o raio da esfera é sempre a hipotenusa (R² = d² + r²).",
+  "pegadinha": "Combina a definição da esfera de revolução com diâmetro (não raio) e o cálculo do raio da secção plana antes da área.",
+  "conhecimento": "Toda secção plana de uma esfera de raio R a distância d do centro é um círculo de raio r tal que R² = d² + r².",
+  "origem": "inedita"
  }
 ];
