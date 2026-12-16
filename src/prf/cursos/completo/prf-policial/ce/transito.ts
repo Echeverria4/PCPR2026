@@ -3245,6 +3245,646 @@ export const CE_TRANSITO: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "ce-pol-transito-07-01-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Registro e transferência",
+  "subassunto": "Venda do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar o marco final: a comunicação, e não a transferência.",
+  "enunciado": "Passados os prazos legais sem a transferência pelo comprador e sem a comunicação da venda pelo vendedor, este responde solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 134 do CTB põe essa consequência para quem vende e não avisa o órgão de trânsito. A comunicação faz cessar a responsabilidade dali em diante. Por isso, vale a pena comunicar mesmo com atraso.",
+  "pegadinha": "Achar que a responsabilidade só termina com a transferência feita pelo comprador.",
+  "conhecimento": "A responsabilidade do vendedor vai até a data da comunicação da venda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-01-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Registro e transferência",
+  "subassunto": "Venda do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o vendedor cumpriu a parte dele.",
+  "enunciado": "O vendedor que comunica a venda ao órgão de trânsito no prazo legal continua solidário pelas multas do comprador até que este faça a transferência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 134 do CTB só mantém a solidariedade até a data da comunicação. Feito o aviso no prazo, o vendedor não responde pelas infrações cometidas depois. O atraso do comprador não volta para o vendedor.",
+  "pegadinha": "Ligar o fim da responsabilidade à transferência feita pelo comprador.",
+  "conhecimento": "Comunicou a venda, o vendedor deixa de responder pelas infrações futuras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-02-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Baixa do registro",
+  "subassunto": "Débitos do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Separar dois atos: baixa e novo certificado.",
+  "enunciado": "A existência de multas e de débitos fiscais não impede a baixa do registro de veículo irrecuperável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 126, § 2º, do CTB diz isso de forma expressa. A baixa tira o veículo de circulação, o que interessa à segurança de todos. A dívida continua existindo e pode ser cobrada.",
+  "pegadinha": "Aplicar à baixa a regra do novo certificado de registro, que exige quitação.",
+  "conhecimento": "Débito não impede a baixa, mas impede o novo CRV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-02-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Baixa do registro",
+  "subassunto": "Débitos do veículo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir todos os débitos citados no art. 128.",
+  "enunciado": "A expedição de novo Certificado de Registro de Veículo não depende da quitação de multas, desde que os débitos fiscais estejam pagos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 128 do CTB proíbe novo CRV enquanto houver débitos fiscais e de multas de trânsito e ambientais vinculados ao veículo. A regra inclui as multas, seja quem for o responsável pelas infrações.",
+  "pegadinha": "Separar os débitos fiscais das multas, que a lei junta.",
+  "conhecimento": "Novo CRV exige quitar tributos e multas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-03-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Licenciamento",
+  "subassunto": "Chamamento do fabricante",
+  "dificuldade": 5,
+  "raciocinio": "Conferir duas condições: débitos quitados e recall atendido.",
+  "enunciado": "O veículo cujo certificado de licenciamento já traz a informação de campanha de chamamento não atendida só será licenciado com a comprovação do atendimento, mesmo que não tenha débitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 131 do CTB trata do recall, que é o chamado do fabricante para corrigir um defeito de segurança. Depois que a informação entra no certificado, o § 5º exige a prova do atendimento para licenciar.",
+  "pegadinha": "Achar que basta pagar os débitos para licenciar.",
+  "conhecimento": "Recall anotado no certificado e não atendido impede o licenciamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-04-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Condução de escolares",
+  "subassunto": "Requisitos do condutor",
+  "dificuldade": 5,
+  "raciocinio": "Testar cada um dos requisitos do art. 138.",
+  "enunciado": "Uma empresa não pode contratar para o transporte de escolares um condutor de 24 anos, categoria D e curso especializado em dia, que cometeu duas infrações gravíssimas nos últimos doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 138, IV, do CTB exige que o condutor não tenha cometido mais de uma infração gravíssima nos doze últimos meses. Com duas, ele não atende a esse requisito, ainda que cumpra os demais.",
+  "pegadinha": "Conferir idade, categoria e curso e esquecer as infrações.",
+  "conhecimento": "Duas gravíssimas em 12 meses impedem a condução de escolares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-05-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Moto-frete",
+  "subassunto": "Cargas proibidas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição que acompanha a exceção.",
+  "enunciado": "No transporte remunerado de mercadorias em motocicleta, o CTB permite levar gás de cozinha e galões de água mineral, com ou sem o auxílio de side-car.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 139-A, § 2º, do CTB proíbe combustíveis, inflamáveis, tóxicos e galões. A exceção alcança o gás de cozinha e os galões de água mineral, mas só com o auxílio de side-car, que é o carro lateral.",
+  "pegadinha": "Esconder a condição da exceção com a expressão “com ou sem”.",
+  "conhecimento": "Gás e galão de água na moto-frete: só com side-car.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-05-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Moto-frete",
+  "subassunto": "Cargas proibidas",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a moto tem side-car.",
+  "enunciado": "É irregular o transporte remunerado de galões de água mineral em motocicleta sem side-car, ainda que o condutor tenha curso especializado e colete de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 139-A, § 2º, do CTB só libera os galões de água mineral com o auxílio de side-car. O curso e o colete são outras exigências, que não substituem essa.",
+  "pegadinha": "Achar que cumprir as outras exigências libera a carga.",
+  "conhecimento": "Cada exigência da moto-frete deve ser cumprida em separado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-06-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Categoria B e veículo elétrico",
+  "dificuldade": 5,
+  "raciocinio": "Ver o tipo de propulsão antes de usar o limite.",
+  "enunciado": "O condutor da categoria B pode dirigir furgão de propulsão elétrica com peso bruto total de 4.100 kg, observados eventuais critérios do Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 143, § 2º-A, do CTB, incluído pela Lei nº 15.503/2026, autoriza a categoria B para veículo elétrico de até 4.250 kg. As baterias deixam o veículo mais pesado, e a lei compensou esse peso.",
+  "pegadinha": "Aplicar o limite geral de 3.500 kg ao veículo elétrico.",
+  "conhecimento": "Categoria B: até 3.500 kg em regra e até 4.250 kg no elétrico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-06-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Categoria B e veículo elétrico",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o veículo é elétrico.",
+  "enunciado": "O condutor da categoria B pode dirigir caminhão leve a diesel com peso bruto total de até 4.250 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 4.250 kg é só para o veículo elétrico ou para o híbrido com tração predominantemente elétrica. No veículo a diesel, vale o limite geral de 3.500 kg. Acima disso, para carga, é preciso a categoria C.",
+  "pegadinha": "Levar para o veículo comum o limite maior do elétrico.",
+  "conhecimento": "Carga a diesel acima de 3.500 kg exige categoria C.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-07-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Tempo para a categoria D",
+  "dificuldade": 5,
+  "raciocinio": "Comparar 18 meses com 12 e com 24.",
+  "enunciado": "Com 25 anos e sem infrações, um condutor habilitado há 18 meses na categoria C cumpre o tempo exigido para a categoria D, mas não o cumpriria se os 18 meses fossem na categoria B.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 145, II, a, do CTB exige dois anos na categoria B ou um ano na categoria C. Dezoito meses passam de um ano, mas não chegam a dois.",
+  "pegadinha": "Usar o mesmo tempo para as duas categorias de origem.",
+  "conhecimento": "Para a categoria D: 2 anos na B ou 1 ano na C.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-07-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Tempo para a categoria E",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada prazo à categoria de origem.",
+  "enunciado": "Para habilitar-se na categoria E, o condutor deve estar habilitado há no mínimo dois anos na categoria C.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 145, II, c, do CTB exige, para a categoria E, no mínimo um ano na categoria C. Os dois anos aparecem na regra de quem sai da categoria B para a D.",
+  "pegadinha": "Trocar o prazo de um ano pelo de dois.",
+  "conhecimento": "Para a categoria E: 1 ano na C.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-08-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Validade do exame de aptidão",
+  "dificuldade": 5,
+  "raciocinio": "Achar a faixa da idade na data do exame.",
+  "enunciado": "O condutor de 52 anos que faz hoje o exame de aptidão física e mental terá de renová-lo em dez anos, pois o prazo só diminui a partir dos 70 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 147, § 2º, do CTB fixa dez anos para quem tem menos de 50. De 50 até menos de 70, o prazo é de cinco anos. A partir de 70, é de três anos.",
+  "pegadinha": "Pular a faixa do meio, de 50 a 69 anos.",
+  "conhecimento": "Menos de 50: 10 anos. De 50 a 69: 5 anos. A partir de 70: 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-08-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Validade do exame de aptidão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que os prazos da lei são máximos.",
+  "enunciado": "Quem faz o exame de aptidão física e mental aos 70 anos completos deve renová-lo em até três anos, prazo que o perito examinador pode reduzir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A partir dos 70 anos, o prazo é de três anos, pelo art. 147, § 2º, do CTB. O § 4º permite ao perito diminuir o prazo se houver indício de doença ou deficiência que possa afetar a capacidade de conduzir.",
+  "pegadinha": "Achar que os prazos são fixos e nunca podem ser menores.",
+  "conhecimento": "70 anos ou mais: renovação a cada 3 anos, ou menos, se o perito decidir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-09-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Permissão para Dirigir",
+  "dificuldade": 5,
+  "raciocinio": "Contar as infrações médias.",
+  "enunciado": "Ao fim do ano da Permissão para Dirigir, o condutor que cometeu duas infrações médias recebe a CNH, já que nenhuma delas é grave ou gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 148, § 3º, do CTB também barra quem é reincidente em infração média. Duas médias no período configuram a reincidência, e a CNH não é concedida.",
+  "pegadinha": "Lembrar só das graves e gravíssimas.",
+  "conhecimento": "Três obstáculos à CNH: grave, gravíssima ou reincidência em média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-09-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Permissão para Dirigir",
+  "dificuldade": 5,
+  "raciocinio": "Testar as três hipóteses do § 3º.",
+  "enunciado": "O condutor que, no ano da Permissão para Dirigir, cometeu uma infração média e uma leve tem direito à CNH ao fim do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nenhuma das duas é grave ou gravíssima, e não houve repetição de infração média. Por isso, o art. 148, § 3º, do CTB garante a CNH.",
+  "pegadinha": "Pensar que duas infrações de qualquer tipo já impedem a CNH.",
+  "conhecimento": "Uma média e uma leve não impedem a CNH.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-10-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Porte da CNH",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o agente conseguiu consultar o sistema.",
+  "enunciado": "O condutor que esqueceu a CNH em casa não comete infração por falta de porte se, no momento da fiscalização, o agente conseguir verificar no sistema que ele está habilitado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 159, § 1º-A, do CTB dispensa o porte quando for possível acessar o sistema informatizado. O que importa é confirmar a habilitação.",
+  "pegadinha": "Achar que só a CNH física ou digital serve como prova.",
+  "conhecimento": "Com acesso ao sistema, o porte da CNH é dispensado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-10-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação",
+  "subassunto": "Porte da CNH",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “desde que”.",
+  "enunciado": "A consulta ao sistema que confirma a habilitação dispensa o porte da CNH, desde que o condutor tenha a versão digital instalada em seu celular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 159, § 1º-A, do CTB não faz essa exigência. Basta que o agente consiga, na fiscalização, verificar no sistema se o condutor está habilitado.",
+  "pegadinha": "Juntar à dispensa uma condição que a lei não traz.",
+  "conhecimento": "A dispensa do porte depende do acesso do agente ao sistema, e não do celular do condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-11-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Exame de direção",
+  "subassunto": "Pontuação",
+  "dificuldade": 5,
+  "raciocinio": "Somar os pesos e comparar com dez.",
+  "enunciado": "No exame de direção veicular, o candidato que comete uma infração gravíssima e uma grave, e nenhuma outra, pode ser aprovado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran nº 1.020/2025, a gravíssima vale seis pontos e a grave, quatro. A soma dá dez. O art. 47 aprova quem tem nota não superior a dez pontos, então dez ainda passa.",
+  "pegadinha": "Achar que a gravíssima elimina sozinha ou que a nota precisa ser menor que dez.",
+  "conhecimento": "Exame de direção: aprova quem soma até dez pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-11-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Exame de direção",
+  "subassunto": "Pontuação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a questão fala do exame ou da CNH.",
+  "enunciado": "No exame de direção veicular, os pontos das infrações são os mesmos da CNH: sete para a gravíssima, cinco para a grave, quatro para a média e três para a leve.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esses são os pontos do prontuário do condutor, no art. 259 do CTB. No exame, a Resolução Contran nº 1.020/2025 usa outros pesos: seis na gravíssima e quatro na grave, por exemplo.",
+  "pegadinha": "Levar para o exame a tabela de pontos da CNH.",
+  "conhecimento": "Exame de direção e prontuário usam tabelas diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-12-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Exame de direção",
+  "subassunto": "Nova tentativa",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é regra nova do que é regra antiga.",
+  "enunciado": "O candidato reprovado no exame de direção pode tentar de novo no mesmo dia, se houver disponibilidade operacional, e a segunda tentativa não tem cobrança de taxa adicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 47, §§ 2º e 3º, da Resolução Contran nº 1.020/2025 traz essas regras. O número de tentativas não tem limite.",
+  "pegadinha": "Usar a regra antiga, que fazia o candidato esperar quinze dias.",
+  "conhecimento": "Nova tentativa pode ser no mesmo dia, e a segunda não tem taxa extra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-12-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Exame de direção",
+  "subassunto": "Nova tentativa",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar de número que não aparece na norma.",
+  "enunciado": "O candidato pode repetir o exame de direção até três vezes, e a terceira reprovação o obriga a reiniciar o processo de habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 47, § 2º, da Resolução Contran nº 1.020/2025 permite novas avaliações sem limite de tentativas. A reprovação não obriga a recomeçar o processo.",
+  "pegadinha": "Criar um número máximo de tentativas.",
+  "conhecimento": "No exame de direção, não há limite de tentativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-13-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Ordem das etapas",
+  "dificuldade": 5,
+  "raciocinio": "Guardar a ordem das primeiras etapas.",
+  "enunciado": "No processo de habilitação, a abertura do formulário Renach, com a coleta dos dados biométricos, vem antes do curso teórico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pela ordem do art. 12 da Resolução Contran nº 1.020/2025, o curso teórico vem logo depois do requerimento. O Renach com a biometria vem em seguida e, depois dele, a avaliação psicológica.",
+  "pegadinha": "Pensar que a coleta de dados é sempre o primeiro passo.",
+  "conhecimento": "Requerimento, curso teórico, Renach com biometria, avaliação psicológica e exames.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-14-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Carga horária",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a resolução de 2025 reduziu as exigências.",
+  "enunciado": "O curso teórico para a primeira habilitação não tem carga horária mínima predefinida, ao passo que as aulas práticas devem somar, no mínimo, duas horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São as regras dos arts. 21 e 38 da Resolução Contran nº 1.020/2025. As duas horas práticas podem ser seguidas ou divididas.",
+  "pegadinha": "Usar as cargas antigas, de 45 horas teóricas e 20 práticas.",
+  "conhecimento": "Teórico sem mínimo; prática com mínimo de duas horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-14-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Carga horária",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o modo de cumprir a carga, e não só o número.",
+  "enunciado": "As duas horas mínimas de aulas práticas de direção devem ser cumpridas de uma só vez, sem fracionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 38 da Resolução Contran nº 1.020/2025 permite que as duas horas sejam contínuas ou fracionadas. O candidato pode dividir as aulas.",
+  "pegadinha": "Criar uma proibição de dividir as aulas.",
+  "conhecimento": "As duas horas práticas podem ser divididas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-15-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Requisitos do candidato",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os quatro requisitos.",
+  "enunciado": "Para iniciar o processo de habilitação, o candidato deve ser penalmente imputável, saber ler e escrever, ter documento de identificação reconhecido por lei e estar inscrito no CPF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a lista do art. 17 da Resolução Contran nº 1.020/2025. Ser penalmente imputável significa poder responder por crime, o que em regra ocorre aos 18 anos.",
+  "pegadinha": "Procurar na lista uma escolaridade mínima, que não existe.",
+  "conhecimento": "Candidato: imputável, alfabetizado, com documento e CPF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-16-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Exame teórico",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o número de acertos na norma atual.",
+  "enunciado": "O exame teórico tem trinta questões de múltipla escolha, e é aprovado o candidato que acerta no mínimo vinte e uma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 1.020/2025 fixa trinta questões com quatro alternativas. A aprovação exige no mínimo vinte acertos, pelo art. 34. Vinte e um era o número da regra antiga, de 70%.",
+  "pegadinha": "Usar o mínimo da regra anterior.",
+  "conhecimento": "Exame teórico: 30 questões e mínimo de 20 acertos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-17-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Aulas práticas",
+  "dificuldade": 5,
+  "raciocinio": "Analisar duas coisas: quem ensina e de quem é o veículo.",
+  "enunciado": "As aulas práticas podem ser dadas por instrutor autônomo em veículo do próprio candidato, observados os requisitos da norma do Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 36 da Resolução Contran nº 1.020/2025 admite instrutor autônomo. O art. 39 permite usar veículo do instrutor ou do candidato.",
+  "pegadinha": "Achar que a aula prática só pode ser feita em autoescola.",
+  "conhecimento": "O instrutor pode ser autônomo, e o carro pode ser do candidato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-17-2",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Aulas práticas",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se há supervisão do instrutor.",
+  "enunciado": "O candidato com Licença de Aprendizagem pode treinar sozinho em via de pouco movimento, desde que use o próprio veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Licença de Aprendizagem, do art. 35 da Resolução Contran nº 1.020/2025, só permite aulas práticas com supervisão direta do instrutor. O tipo de via e o dono do carro não afastam essa exigência.",
+  "pegadinha": "Confundir a licença para aprender com autorização para dirigir sozinho.",
+  "conhecimento": "Licença de Aprendizagem exige o instrutor ao lado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-18-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Exame de direção",
+  "subassunto": "Interrupção",
+  "dificuldade": 5,
+  "raciocinio": "Separar “não concluído” de “reprovado”.",
+  "enunciado": "O exame de direção interrompido por imperícia reiterada do candidato é considerado não concluído, sem atribuição de nota, e a comissão registra o motivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 46 da Resolução Contran nº 1.020/2025. Imperícia é a falta de habilidade. A interrupção protege o candidato, o examinador e os outros usuários da via.",
+  "pegadinha": "Achar que a interrupção equivale a uma reprovação com nota.",
+  "conhecimento": "Exame interrompido: não concluído, sem nota e com motivo registrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-19-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Licença de Aprendizagem",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três dados: quem expede, o meio e a validade.",
+  "enunciado": "A Licença de Aprendizagem é expedida pelo Detran, em meio físico ou digital, e vale por um ano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 35 da Resolução Contran nº 1.020/2025 diz que ela é expedida pelo órgão máximo executivo de trânsito da União, só em meio digital. A validade vai até o fim do processo de formação.",
+  "pegadinha": "Dar à licença as regras da Permissão para Dirigir, que vale um ano.",
+  "conhecimento": "Licença de Aprendizagem: da União, só digital, até o fim da formação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-transito-07-20-1",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação",
+  "subassunto": "Permissão para Dirigir",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o registro no Renach já dispara a expedição.",
+  "enunciado": "A Permissão para Dirigir é expedida a partir do registro da aprovação no exame de direção no Renach, sem necessidade de pedido do candidato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 48 da Resolução Contran nº 1.020/2025 torna a expedição automática. A versão digital é feita pela União, e a física, pelo órgão estadual.",
+  "pegadinha": "Achar que o candidato precisa fazer um requerimento.",
+  "conhecimento": "Passou no exame de direção, a Permissão sai sem pedido.",
+  "origem": "inedita"
+ },
+ {
   "id": "ce-pol-transito-07-21-1",
   "materia": "transito",
   "aula": "transito-07",

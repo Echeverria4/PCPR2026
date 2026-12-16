@@ -3122,5 +3122,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Exige conferir três valores sequenciais em sequência e ainda distinguir corretamente coesão sequencial de coesão referencial.",
   "conhecimento": "A coesão sequencial promove a progressão semântica do texto por conectores e operadores; a referencial cria laços de retomada ou antecipação.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-01",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Presente do indicativo",
+  "subassunto": "Presente histórico versus fato permanente e atemporal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a data passada ancora o verbo no presente histórico, e não em uma verdade atemporal.",
+  "enunciado": "Na frase “Em 1928, um decreto institui a polícia encarregada do patrulhamento das rodovias federais”, a forma verbal “institui” exemplifica o presente do indicativo com valor permanente e atemporal, equivalente ao observado em “O som se propaga pelo ar”, o que impede a sua substituição pelo pretérito perfeito “instituiu” sem prejuízo à correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão temporal “Em 1928” situa o acontecimento no passado, de modo que “institui” não expressa uma verdade permanente e atemporal, mas sim o chamado presente histórico, usado para dar mais vivacidade a um fato passado. Diferentemente de leis da natureza como “O som se propaga pelo ar”, o verbo relata um evento histórico datado. Além disso, a troca de “institui” pelo pretérito perfeito “instituiu” mantém a frase plenamente gramatical, apenas retirando o efeito estilístico do presente histórico.",
+  "pegadinha": "Confundir o presente histórico, que narra fato passado com vivacidade, com o presente atemporal usado em verdades permanentes.",
+  "conhecimento": "O presente histórico emprega o presente do indicativo para relatar fatos passados e admite substituição gramatical pelo pretérito perfeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-02",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Presente do indicativo",
+  "subassunto": "Ação iniciada que dura até o presente e futuro próximo",
+  "dificuldade": 5,
+  "raciocinio": "Observar os marcadores de tempo “desde fevereiro” e “na sexta-feira que vem” definindo dois usos do presente.",
+  "enunciado": "Nos enunciados “A comissão técnica examina o projeto da nova ponte desde fevereiro” e “Na sexta-feira que vem, o posto inaugura a balança eletrônica”, o presente do indicativo afasta-se da simples indicação de um ato restrito ao instante da fala para expressar, respectivamente, uma ação iniciada anteriormente que se prolonga até o presente e um evento situado em futuro próximo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O presente do indicativo não serve apenas para ações que acontecem no exato segundo da fala. No primeiro exemplo, o trecho “desde fevereiro” mostra que o exame já começou antes e continua ocorrendo até o momento da declaração. No segundo, “na sexta-feira que vem” mostra o uso do presente com valor de futuro próximo, recurso muito comum na língua quando o falante trata o evento futuro como certo.",
+  "pegadinha": "Achar que o presente do indicativo só pode indicar o instante exato da fala ou que o segundo exemplo exigiria obrigatoriamente o futuro do presente.",
+  "conhecimento": "O presente do indicativo pode expressar tanto um fato iniciado antes que perdura até o presente quanto um evento de futuro próximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-03",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Pretérito imperfeito e pretérito perfeito",
+  "subassunto": "Ação contínua interrompida por ação pontual no indicativo",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o verbo de ação em curso no passado (imperfeito) do verbo de ação instantânea e concluída (perfeito).",
+  "enunciado": "No período “Enquanto a viatura escoltava o comboio pela serra, um caminhão invadiu a pista contrária”, o contraste entre o pretérito imperfeito (“escoltava”) e o pretérito perfeito (“invadiu”) distingue uma ação passada contínua de um evento pontual que ocorreu durante o seu curso, mantendo-se ambos os verbos no modo indicativo por apresentarem os fatos como certos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase, “escoltava” mostra uma ação que estava em andamento e durava no passado, função típica do pretérito imperfeito. Já “invadiu” marca um acontecimento rápido, com início e fim bem definidos, que surgiu no meio daquela escolta, o que define o pretérito perfeito. Mesmo com tempos diferentes do passado, os dois verbos permanecem no modo indicativo, pois retratam fatos reais e certos.",
+  "pegadinha": "Associar a noção de ação contínua ou inacabada do imperfeito à ideia de dúvida do modo subjuntivo.",
+  "conhecimento": "O pretérito imperfeito do indicativo expressa ação contínua no passado durante a qual sobrevém um fato pontual no pretérito perfeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-04",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Pretérito imperfeito do indicativo",
+  "subassunto": "Ação planejada ou esperada que não ocorreu",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o pretérito imperfeito também indica intenção ou plano frustrado no passado, não apenas hábito.",
+  "enunciado": "Na frase “O inspetor ia divulgar o relatório ainda na sexta-feira, mas a perícia solicitou nova conferência dos dados”, o emprego do pretérito imperfeito em “ia” caracteriza um desvio em relação ao valor temporal desse tempo verbal, pois o imperfeito do indicativo restringe-se a fatos habituais ou durativos efetivamente realizados no passado, não servindo para indicar ação planejada que deixou de acontecer.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora o pretérito imperfeito do indicativo seja muito conhecido por indicar hábitos e ações durativas no passado, ele não se limita a esses usos. Um de seus empregos plenamente aceitos pela língua é justamente expressar uma ação planejada ou esperada que acabou não se realizando, como ocorre em “ia divulgar..., mas a perícia solicitou nova conferência”. Portanto, não há desvio no uso da forma verbal “ia”.",
+  "pegadinha": "Restringir o pretérito imperfeito apenas a hábitos passados e considerá-lo inadequado para expressar planos que não se concretizaram.",
+  "conhecimento": "O pretérito imperfeito do indicativo admite o valor de ação planejada ou esperada que não chegou a ocorrer.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-05",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Pretérito mais-que-perfeito do indicativo",
+  "subassunto": "Emprego com valor optativo em frases de desejo",
+  "dificuldade": 5,
+  "raciocinio": "Separar a classificação morfológica do verbo (indicativo) do sentido de desejo que ele assume na frase.",
+  "enunciado": "Na frase “Quisera eu acompanhar o treinamento completo no posto!”, a forma verbal “quisera” pertence ao pretérito mais-que-perfeito do modo indicativo, embora seja empregada com valor optativo de desejo, e não com o sentido prototípico de fato concluído antes de outro passado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A forma “quisera” é, na morfologia verbal, a primeira pessoa do singular do pretérito mais-que-perfeito do indicativo do verbo “querer”. No uso mais comum, esse tempo indica um passado anterior a outro passado, mas também aparece em frases exclamativas chamadas optativas para expressar vontade ou desejo. Assim, o verbo continua sendo do modo indicativo quanto à forma, mesmo ganhando sentido de desejo no contexto.",
+  "pegadinha": "Julgar que toda expressão de desejo pertence obrigatoriamente ao modo subjuntivo e negar que “quisera” seja mais-que-perfeito do indicativo.",
+  "conhecimento": "O pretérito mais-que-perfeito do indicativo pode ser usado com valor optativo para exprimir desejo ou vontade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-06",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Futuro do presente do indicativo",
+  "subassunto": "Valor de imperativo e expressão de dúvida sem mudança de modo",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o valor de sentido na frase (ordem ou dúvida) da flexão morfológica real do verbo (indicativo).",
+  "enunciado": "Nos períodos “Cumprirás integralmente as normas de segurança viária” e “Conseguirá o reboque remover a carreta ainda hoje?”, as formas verbais “cumprirás” e “conseguirá” deixam o modo indicativo para flexionar-se, respectivamente, no modo imperativo e no modo subjuntivo, em virtude dos valores de ordem e de dúvida presentes nos enunciados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas formas verbais continuam flexionadas no futuro do presente do modo indicativo, independentemente do sentido que assumem no contexto. Em “Cumprirás”, o futuro do presente é usado com valor de imperativo para dar uma ordem firme, mas sua forma não muda para o modo imperativo. Em “Conseguirá”, o mesmo tempo verbal expressa dúvida em uma pergunta, sem deixar de ser indicativo e sem passar ao modo subjuntivo.",
+  "pegadinha": "Misturar o valor semântico da frase (ordem e dúvida) com a classificação morfológica do modo verbal.",
+  "conhecimento": "O futuro do presente do indicativo pode expressar ordem ou dúvida em perguntas sem perder a flexão de modo indicativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-07",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Presente do subjuntivo",
+  "subassunto": "Possibilidade projetada para o futuro",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que o presente do subjuntivo abrange possibilidades tanto no presente quanto no futuro.",
+  "enunciado": "No período “Os engenheiros receiam que a ponte apresente fissuras durante a vistoria da próxima semana”, o verbo “apresente” está flexionado no presente do subjuntivo, tempo que, apesar da denominação, admite expressar possibilidade projetada para o futuro, em conformidade com o caráter incerto e hipotético desse modo verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Apesar de se chamar “presente”, o presente do subjuntivo serve para indicar fatos incertos ou possíveis tanto no momento atual quanto no futuro. Na frase, a expressão “da próxima semana” projeta o receio dos engenheiros para um momento posterior, e a forma “apresente” cumpre exatamente esse papel. O emprego está de acordo com a função geral do modo subjuntivo, que retrata hipóteses e possibilidades.",
+  "pegadinha": "Acreditar que a referência à “próxima semana” proíbe o presente do subjuntivo e obriga o uso do futuro do subjuntivo.",
+  "conhecimento": "O presente do subjuntivo expressa possibilidade ou fato incerto tanto no presente quanto no futuro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-08",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Pretérito imperfeito do subjuntivo",
+  "subassunto": "Ação posterior a outro fato na oração principal",
+  "dificuldade": 5,
+  "raciocinio": "Checar a ordem cronológica real entre o verbo da oração principal (“exigiu”) e o da subordinada (“regularizasse”).",
+  "enunciado": "No período “O inspetor exigiu que a transportadora regularizasse a carga antes de seguir viagem”, a forma verbal “regularizasse”, conjugada no pretérito imperfeito do subjuntivo, situa a regularização como um fato obrigatoriamente anterior ao ato de exigir, uma vez que esse tempo verbal indica apenas eventos passados já encerrados antes da oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ação de regularizar a carga não acontece antes da exigência, mas depois dela: primeiro o inspetor faz a exigência, para que, em seguida, a transportadora regularize a carga. Um dos usos clássicos do pretérito imperfeito do subjuntivo é justamente indicar uma ação posterior a outro fato expresso na oração principal. Além disso, esse tempo verbal também serve para hipóteses, condições e desejos, e não apenas para fatos encerrados antes da ação principal.",
+  "pegadinha": "Deixar-se levar pelo nome “pretérito” e inverter a ordem dos fatos, tratando uma ação posterior como se fosse anterior.",
+  "conhecimento": "O pretérito imperfeito do subjuntivo expressa ação posterior a um verbo passado da oração principal, além de hipóteses, condições e desejos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-09",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Futuro do subjuntivo",
+  "subassunto": "Ação eventual ou hipotética em oração adjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o sentido eventual do futuro do subjuntivo (“desrespeitarem”) com o sentido real do presente do indicativo (“desrespeitam”).",
+  "enunciado": "No período “Os motoristas que desrespeitarem o bloqueio da pista responderão pela infração”, o emprego do futuro do subjuntivo em “desrespeitarem”, no interior de uma oração adjetiva, atribui à conduta caráter eventual e hipotético no futuro, distinguindo-se do presente do indicativo “desrespeitam”, que apresentaria a transgressão como um fato real e constatado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A oração “que desrespeitarem o bloqueio da pista” funciona como um adjetivo que especifica quais motoristas serão punidos, sendo chamada de oração adjetiva. Nela, o verbo “desrespeitarem” está no futuro do subjuntivo e mostra que a infração é apenas uma hipótese ou eventualidade futura. Se o verbo fosse trocado por “desrespeitam”, no presente do indicativo, a frase passaria a tratar o desrespeito como algo que de fato ocorre.",
+  "pegadinha": "Confundir “desrespeitarem” com infinitivo pessoal ou supor que o futuro do subjuntivo não ocorre em orações adjetivas.",
+  "conhecimento": "O futuro do subjuntivo ocorre também em orações adjetivas para indicar ação eventual ou hipotética no futuro, em contraste com a certeza do indicativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-10",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Modo imperativo",
+  "subassunto": "Formação do imperativo afirmativo versus imperativo negativo em “vós”",
+  "dificuldade": 5,
+  "raciocinio": "Checar a origem de cada imperativo: só “tu” e “vós” no afirmativo vêm do presente do indicativo sem “-s”; o negativo vem todo do subjuntivo.",
+  "enunciado": "Ao transpor a orientação “Observe a sinalização e não arrisque uma ultrapassagem” para a segunda pessoa do plural (“vós”), obtém-se, segundo a norma-padrão, “Observai a sinalização e não arriscai uma ultrapassagem”, visto que, na segunda pessoa do singular e do plural, tanto o imperativo afirmativo quanto o negativo derivam do presente do indicativo sem a desinência “-s”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na segunda pessoa do plural (“vós”), a primeira forma está certa: de “vós observais” (presente do indicativo), retira-se o “-s” e obtém-se “observai”. O erro está na forma negativa “não arriscai”, porque o imperativo negativo nunca vem do presente do indicativo, mas sim inteiro do presente do subjuntivo, sem retirar letra alguma. Como o presente do subjuntivo é “que vós arrisqueis”, o correto é “Observai a sinalização e não arrisqueis uma ultrapassagem”.",
+  "pegadinha": "Estender ao imperativo negativo a regra do corte do “-s” do presente do indicativo, que só vale para “tu” e “vós” no imperativo afirmativo.",
+  "conhecimento": "No imperativo afirmativo, “tu” e “vós” derivam do presente do indicativo sem “-s”; já o imperativo negativo deriva integralmente do presente do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-11",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Conjugação de verbos irregulares e derivados",
+  "subassunto": "Derivados de “pôr”, “ter” e “fazer” no passado e no subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada derivado trocando mentalmente pelo verbo primitivo correspondente (“puseram”, “tiveram”, “tivesse”, “fizesse”).",
+  "enunciado": "No período “As testemunhas depuseram no inquérito e confirmaram que os agentes retiveram o caminhão antes que o condutor se abstivesse de prestar esclarecimentos ou refizesse a rota”, as formas “depuseram”, “retiveram”, “abstivesse” e “refizesse” respeitam integralmente a flexão normativa dos verbos primitivos “pôr”, “ter” e “fazer” no pretérito perfeito do indicativo e no pretérito imperfeito do subjuntivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os verbos derivados seguem exatamente o modelo de conjugação dos verbos de origem. Assim, de “pôr” (puseram) forma-se “depuseram”, e não “deporam”; de “ter” (tiveram e tivesse) formam-se “retiveram” e “abstivesse”, e não “reteram” nem “abstesse”; e de “fazer” (fizesse) forma-se “refizesse”, e não “refazesse”. Todas as quatro formas estão de acordo com a norma-padrão nos tempos indicados.",
+  "pegadinha": "Estranhar formas corretas menos usadas no dia a dia, como “depuseram” e “abstivesse”, e trocá-las por formas regularizadas incorretas.",
+  "conhecimento": "Verbos derivados de “pôr”, “ter” e “fazer” acompanham rigorosamente a flexão irregular dos respectivos verbos primitivos em todos os tempos e modos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-06-12",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Conjugação de verbos irregulares e derivados",
+  "subassunto": "Derivados de “vir” e “ver” no passado e particípio de “intervir”",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o particípio de “vir” é “vindo” e, por isso, o de “intervir” é “intervindo”, nunca “intervido”.",
+  "enunciado": "No período “Assim que os fiscais intervieram no bloqueio e reviram as autorizações, sobrevieram novas ocorrências, mas a chefia já havia intervido no ponto crítico”, todas as formas verbais derivadas de “vir” e “ver” estão flexionadas em plena conformidade com a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três primeiras formas estão de acordo com a norma-padrão: “intervieram” e “sobrevieram” seguem “vir” (vieram), e “reviram” segue “ver” (viram). O erro aparece no final da frase, em “havia intervido”, pois a forma “intervido” não existe na norma culta. Como o particípio de “vir” é “vindo”, o verbo derivado “intervir” também forma o particípio igual ao gerúndio, devendo-se escrever “havia intervindo”.",
+  "pegadinha": "Acertar as três formas difíceis iniciais e deixar passar despercebido o particípio incorreto “intervido” no fim do período.",
+  "conhecimento": "Os derivados de “vir”, como “intervir” e “sobrevir”, acompanham “vir” inclusive no particípio, cuja forma correta é “intervindo” e “sobrevindo”.",
+  "origem": "inedita"
  }
 ];
