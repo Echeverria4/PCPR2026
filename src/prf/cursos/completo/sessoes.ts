@@ -151,10 +151,11 @@ function indiceDo(b: BancoCurso): IndiceBanco {
 /**
  * Questões de uma lista de ids (fixação escolhida pelo conteúdo da aula). A questão de múltipla escolha que já
  * virou Certo/Errado entra pelos itens C/E, no estilo da banca; sem eles, entra ela mesma. Sem repetir.
+ * Id com "-" na frente tira o item: ele cobra conteúdo de outra aula.
  */
 export function questoesDaLista(b: BancoCurso, ids: readonly string[]): QuestaoCurso[] {
   const { porId, cePorOriginal } = indiceDo(b);
-  const vistos = new Set<string>();
+  const vistos = new Set(ids.filter((id) => id.startsWith("-")).map((id) => id.slice(1)));
   const out: QuestaoCurso[] = [];
   for (const id of ids) {
     const ce = cePorOriginal.get(id);
