@@ -803,5 +803,3825 @@ export const CE_ESPECIAL: QuestaoCurso[] = [
   "pegadinha": "Ver o financiador como simples ajudante.",
   "conhecimento": "Financiar: 8 a 20 anos. Informar: 2 a 6 anos.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-01-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Finalidade específica",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a intenção do policial.",
+  "enunciado": "O policial que, de boa-fé, retém um veículo com base em interpretação da lei depois considerada errada comete abuso de autoridade na forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.869/2019 exige finalidade específica: prejudicar alguém, beneficiar a si ou a terceiro, capricho ou satisfação pessoal (art. 1º, § 1º). A divergência na interpretação da lei não é abuso (§ 2º), e não existe abuso culposo.",
+  "pegadinha": "Chamar de crime todo erro do agente.",
+  "conhecimento": "Abuso: sempre doloso e com finalidade específica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-02-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Particular participante",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o particular sabia da função do autor.",
+  "enunciado": "O particular que ajuda um policial, sabendo da função dele, a invadir uma casa para prejudicar o morador também responde pelo crime de abuso de autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ser agente público é elementar do crime e se comunica a quem participa sabendo dela (art. 30 do Código Penal). Sozinho, o particular não cometeria esse crime.",
+  "pegadinha": "Achar que o crime próprio nunca alcança o particular.",
+  "conhecimento": "Elementar se comunica a quem a conhece.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-03-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar para que serve o prazo.",
+  "enunciado": "Nos crimes de abuso de autoridade, a vítima deve representar contra o agente em seis meses, sob pena de o Ministério Público não poder denunciar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º da Lei 13.869/2019 prevê ação penal pública incondicionada: o MP não depende da vítima. Os seis meses são o prazo da queixa subsidiária, quando o MP fica inerte.",
+  "pegadinha": "Ligar o prazo de seis meses à representação.",
+  "conhecimento": "Abuso: incondicionada; seis meses, só na subsidiária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-04-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Efeitos da condenação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se é a primeira condenação.",
+  "enunciado": "O policial primário condenado por abuso de autoridade não perde o cargo com base na Lei 13.869/2019, pois esse efeito exige reincidência no mesmo tipo de crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, parágrafo único, condiciona a inabilitação e a perda do cargo à reincidência em crime de abuso de autoridade. Os dois efeitos não são automáticos e precisam de motivação na sentença.",
+  "pegadinha": "Achar que toda condenação por abuso tira o cargo.",
+  "conhecimento": "Perda do cargo por abuso: só reincidente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-05-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Penas restritivas de direitos",
+  "dificuldade": 5,
+  "raciocinio": "Julgar o prazo e o efeito no salário.",
+  "enunciado": "A suspensão do exercício do cargo, prevista como pena restritiva na Lei 13.869/2019, dura de um a seis meses e mantém os vencimentos do agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo está certo, mas o art. 5º, II, prevê a perda dos vencimentos e das vantagens no período. A outra pena restritiva da lei é a prestação de serviços à comunidade.",
+  "pegadinha": "Aceitar a frase por causa do prazo correto.",
+  "conhecimento": "Suspensão: 1 a 6 meses, sem vencimentos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-06-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Identificação ao preso",
+  "dificuldade": 5,
+  "raciocinio": "Ver a conduta e a finalidade.",
+  "enunciado": "Comete abuso de autoridade o policial que, para dificultar futura reclamação, esconde do preso o próprio nome no momento da captura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 16 da Lei 13.869/2019 pune quem deixa de se identificar ou se identifica falsamente ao preso na captura. A CF garante ao preso a identificação dos responsáveis por sua prisão (art. 5º, LXIV).",
+  "pegadinha": "Tratar a recusa como simples falta disciplinar.",
+  "conhecimento": "Preso tem direito de saber quem o prendeu.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-07-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Ingresso em domicílio",
+  "dificuldade": 5,
+  "raciocinio": "Listar o que a equipe viu antes de entrar.",
+  "enunciado": "O policial que vê o suspeito jogar fora tabletes de cocaína e entrar em uma casa comete abuso se o seguir até lá dentro sem mandado judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, § 2º, da Lei 13.869/2019 afasta o crime quando há fundados indícios que indiquem a necessidade do ingresso em razão de flagrante. A equipe viu o descarte da droga e a fuga, o que forma as fundadas razões exigidas pelo STF.",
+  "pegadinha": "Exigir mandado mesmo em flagrante.",
+  "conhecimento": "Flagrante com fundadas razões permite entrar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-08-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Horário do mandado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a hora e a finalidade.",
+  "enunciado": "Cumprir mandado de busca domiciliar às 21h40, para expor o morador aos vizinhos, é crime de abuso de autoridade, embora a ordem judicial seja válida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, § 1º, III, da Lei 13.869/2019 pune quem cumpre o mandado de busca domiciliar após as 21 horas ou antes das 5 horas. A finalidade de expor o morador completa o crime.",
+  "pegadinha": "Achar que o mandado válido permite qualquer horário.",
+  "conhecimento": "Busca em casa: das 5h às 21h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-09-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Interrogatório noturno",
+  "dificuldade": 5,
+  "raciocinio": "Ver como a pessoa foi presa.",
+  "enunciado": "É crime de abuso interrogar às duas da madrugada, sem o seu consentimento, a pessoa capturada em flagrante horas antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 da Lei 13.869/2019 proíbe o interrogatório policial durante o repouso noturno, mas ressalva o preso capturado em flagrante. O consentimento assistido é a outra exceção.",
+  "pegadinha": "Exigir consentimento também no flagrante.",
+  "conhecimento": "Repouso noturno: flagrante é exceção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-10-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Violência institucional",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem fez a intimidação.",
+  "enunciado": "Na violência institucional, a pena é aplicada em dobro se o agente público permitir que um terceiro intimide a vítima de crime violento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se o agente permite a intimidação por terceiro, a pena é aumentada de dois terços (art. 15-A, § 1º, da Lei 13.869/2019). A pena em dobro é para o agente que intimida a vítima ele mesmo (§ 2º).",
+  "pegadinha": "Trocar os dois aumentos.",
+  "conhecimento": "Permite: mais 2/3. Intimida: dobro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-11-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Uso indevido do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Ver para que o cargo foi usado.",
+  "enunciado": "O policial de folga que mostra a carteira funcional e exige não ser autuado em uma blitz comete abuso de autoridade, embora não esteja em serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 33, parágrafo único, da Lei 13.869/2019 pune quem invoca a condição de agente público para se livrar de obrigação legal ou obter vantagem indevida. A lei não exige que ele esteja de serviço.",
+  "pegadinha": "Afastar o crime por causa da folga.",
+  "conhecimento": "“Carteirada” é crime, mesmo de folga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-12-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tortura para obter informação",
+  "dificuldade": 5,
+  "raciocinio": "Ver o meio, o sofrimento e a finalidade.",
+  "enunciado": "O policial que asfixia o preso para descobrir onde está a droga comete tortura, com a pena aumentada por ele ser agente público, mesmo sem lesão grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.455/1997 pune quem causa sofrimento físico ou mental, com violência, para obter informação ou confissão (art. 1º, I, “a”). O agente público tem aumento de 1/6 a 1/3 (§ 4º, I). A lesão grave só muda a pena.",
+  "pegadinha": "Exigir lesão grave para haver tortura.",
+  "conhecimento": "Tortura: sofrimento com finalidade, sem exigir lesão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-13-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Omissão",
+  "dificuldade": 5,
+  "raciocinio": "Separar ação de omissão.",
+  "enunciado": "O chefe de equipe que assiste à tortura sem intervir, quando devia impedi-la, recebe a mesma pena do torturador e inicia o cumprimento em regime fechado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, da Lei 9.455/1997 tem pena própria e menor para a omissão: detenção de 1 a 4 anos. O § 7º exclui essa hipótese da regra do regime inicial fechado.",
+  "pegadinha": "Igualar quem se omite a quem tortura.",
+  "conhecimento": "Omissão: detenção de 1 a 4 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-14-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Perda do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual lei foi aplicada.",
+  "enunciado": "A perda do cargo do agente condenado por tortura é automática, e a interdição para exercer função pública dura o dobro da pena aplicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 1º, § 5º, da Lei 9.455/1997. Os tribunais superiores entendem que esse efeito não precisa de fundamentação específica. Com pena de 3 anos, a interdição é de 6.",
+  "pegadinha": "Trazer para a tortura as regras da Lei de Abuso de Autoridade.",
+  "conhecimento": "Tortura: perda automática. Abuso: depende de reincidência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-03-15-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tratamento constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada característica.",
+  "enunciado": "A CF considera a tortura crime inafiançável, imprescritível e insuscetível de graça ou anistia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tortura é inafiançável e não admite graça nem anistia (art. 5º, XLIII), mas prescreve. Imprescritíveis, na CF, são o racismo e a ação de grupos armados contra a ordem constitucional e o Estado democrático.",
+  "pegadinha": "Colocar “imprescritível” no meio de itens certos.",
+  "conhecimento": "Tortura prescreve; racismo, não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-076-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Finalidade específica",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a lista completa.",
+  "enunciado": "Para haver abuso de autoridade, o agente precisa ter a finalidade de prejudicar alguém ou de obter benefício, o que deixa de fora o ato praticado por mero capricho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 1º, da Lei 13.869/2019 inclui também o mero capricho e a satisfação pessoal. Basta uma das finalidades da lista.",
+  "pegadinha": "Esquecer as duas últimas finalidades.",
+  "conhecimento": "Prejudicar, beneficiar, capricho ou satisfação pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-077-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Queixa subsidiária",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o tipo de ação na origem.",
+  "enunciado": "Proposta a queixa subsidiária em crime de abuso de autoridade, o Ministério Público pode aditá-la ou repudiá-la e oferecer denúncia substitutiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, § 1º, da Lei 13.869/2019 garante esses poderes ao MP, que também intervém em todos os termos do processo. O crime continua de ação pública.",
+  "pegadinha": "Achar que a vítima passa a ser a única dona da ação.",
+  "conhecimento": "Na subsidiária, o MP continua presente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-078-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Efeitos da condenação",
+  "dificuldade": 5,
+  "raciocinio": "Separar o inciso I dos incisos II e III.",
+  "enunciado": "A obrigação de indenizar a vítima do abuso de autoridade depende de o agente ser reincidente, como ocorre com a perda do cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tornar certa a obrigação de indenizar é efeito da condenação sem exigir reincidência (art. 4º, I, da Lei 13.869/2019). Só a inabilitação e a perda do cargo dependem de reincidência e de motivação.",
+  "pegadinha": "Aplicar a condição a todos os efeitos.",
+  "conhecimento": "Indenizar: já na primeira. Cargo: só na reincidência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-079-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Penas restritivas de direitos",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a palavra “cumulativa” na lei.",
+  "enunciado": "No abuso de autoridade, o juiz pode aplicar juntas a prestação de serviços à comunidade e a suspensão do exercício do cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, parágrafo único, da Lei 13.869/2019 permite aplicar as penas restritivas de forma autônoma ou cumulativa.",
+  "pegadinha": "Supor que o juiz precisa escolher só uma.",
+  "conhecimento": "Restritivas do abuso: sozinhas ou juntas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-083-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Violência institucional",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem foi ouvido e se havia necessidade.",
+  "enunciado": "A violência institucional protege também a testemunha de crime violento submetida, sem necessidade, a repetir o relato que a faz reviver a violência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15-A da Lei 13.869/2019 cita a vítima de infração penal e a testemunha de crimes violentos. A conduta é submetê-las a procedimentos desnecessários, repetitivos ou invasivos.",
+  "pegadinha": "Limitar a proteção à vítima.",
+  "conhecimento": "Art. 15-A: vítima e testemunha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-085-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Antecipação de culpa",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento e o conteúdo da publicação.",
+  "enunciado": "O responsável pela investigação que publica em rede social pessoal que o preso “é o autor do crime” só comete abuso se usar canal oficial do órgão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 38 da Lei 13.869/2019 pune a atribuição de culpa por meio de comunicação, inclusive rede social, antes de concluída a apuração e formalizada a acusação. A lei não exige canal oficial.",
+  "pegadinha": "Criar uma exigência que não está na lei.",
+  "conhecimento": "Antecipar culpa em rede social é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-086-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Nota de culpa",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as três informações da nota.",
+  "enunciado": "Deixar de entregar ao preso, em 24 horas, a nota de culpa com o motivo da prisão e os nomes do condutor e das testemunhas pode configurar abuso de autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A conduta está no art. 12, parágrafo único, III, da Lei 13.869/2019, com a mesma pena de quem não comunica o flagrante ao juiz. Também é preciso haver uma das finalidades do art. 1º, § 1º.",
+  "pegadinha": "Ver a falta da nota só como erro de papelada.",
+  "conhecimento": "Nota de culpa: até 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-089-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Agente público",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa exerce função pública.",
+  "enunciado": "Quem exerce função pública de forma temporária e sem remuneração não pode ser autor de crime de abuso de autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, parágrafo único, da Lei 13.869/2019 considera agente público quem exerce a função ainda que transitoriamente ou sem remuneração, por qualquer forma de vínculo.",
+  "pegadinha": "Exigir cargo efetivo e salário.",
+  "conhecimento": "Temporário e sem salário também é agente público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-dh-017-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Omissão",
+  "dificuldade": 5,
+  "raciocinio": "Ver se havia o dever de agir.",
+  "enunciado": "O agente público que tem o dever de evitar a tortura e se omite responde só por infração administrativa, porque não praticou a violência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, da Lei 9.455/1997 pune como crime a omissão de quem tinha o dever de evitar ou apurar a tortura. A punição administrativa pode existir ao lado da penal.",
+  "pegadinha": "Achar que só a ação é punida.",
+  "conhecimento": "Omitir-se diante da tortura é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-01-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tortura por discriminação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as três alíneas do inciso I.",
+  "enunciado": "Causar sofrimento físico a alguém, com violência, por ódio à sua religião configura tortura, mesmo que o agressor não busque confissão nem informação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, I, “c”, da Lei 9.455/1997 pune a tortura em razão de discriminação racial ou religiosa. A busca de confissão ou informação é outra hipótese, a da alínea “a”.",
+  "pegadinha": "Limitar a tortura à busca de confissão.",
+  "conhecimento": "Tortura também por raça ou religião.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-02-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Castigo e maus-tratos",
+  "dificuldade": 5,
+  "raciocinio": "Medir o sofrimento, e não a idade.",
+  "enunciado": "O que separa a tortura-castigo dos maus-tratos do Código Penal é a idade da vítima, pois a primeira só se aplica a crianças e adolescentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, II, da Lei 9.455/1997 exige vítima sob guarda, poder ou autoridade, de qualquer idade, e intenso sofrimento físico ou mental. Nos maus-tratos, o excesso expõe a perigo a vida ou a saúde, sem esse sofrimento intenso.",
+  "pegadinha": "Trocar a intensidade do sofrimento pela idade.",
+  "conhecimento": "Tortura-castigo: sofrimento intenso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-03-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Dever de apurar",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que a pessoa ainda podia fazer.",
+  "enunciado": "O delegado que fica sabendo da tortura praticada por sua equipe e não manda apurá-la comete crime, ainda que só tenha tomado conhecimento depois do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, da Lei 9.455/1997 alcança quem tinha o dever de evitar ou de apurar a tortura. Quem soube depois não podia evitá-la, mas podia apurar.",
+  "pegadinha": "Esquecer o dever de apurar.",
+  "conhecimento": "Omissão na tortura: evitar ou apurar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-04-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Resultado morte",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a intenção dos agentes.",
+  "enunciado": "Agentes que torturam um suspeito para obter confissão e causam, sem querer, a sua morte respondem por homicídio qualificado pela tortura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como a morte não era desejada, aplica-se a tortura com resultado morte, de 8 a 16 anos (art. 1º, § 3º, da Lei 9.455/1997), com aumento por serem agentes públicos. O homicídio qualificado pela tortura exige intenção de matar ou aceitação desse risco.",
+  "pegadinha": "Escolher o homicídio só porque houve morte.",
+  "conhecimento": "Quis matar: homicídio. Não quis: tortura com morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-05-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Interdição para função pública",
+  "dificuldade": 5,
+  "raciocinio": "Multiplicar a pena por dois.",
+  "enunciado": "O policial condenado a três anos por tortura perde o cargo e fica impedido de exercer função pública por prazo igual ao da pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 5º, da Lei 9.455/1997 fixa a interdição no dobro do prazo da pena. Com três anos de pena, são seis anos de interdição.",
+  "pegadinha": "Trocar o dobro pelo mesmo prazo.",
+  "conhecimento": "Interdição: dobro da pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-06-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Aumento de pena",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o número.",
+  "enunciado": "A pena da tortura é aumentada quando a vítima tem mais de 55 anos, pela proteção especial dada à pessoa idosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 4º, II, da Lei 9.455/1997 fala em maior de 60 anos. A lista traz ainda criança, adolescente, gestante e pessoa com deficiência.",
+  "pegadinha": "Trocar a idade prevista na lei.",
+  "conhecimento": "Tortura: aumento para maior de 60 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-07-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Crime no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Ver a vítima e o lugar onde está o autor.",
+  "enunciado": "A Lei de Tortura vale para o crime cometido fora do País quando a vítima é nacional, ainda que o autor seja estrangeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 9.455/1997 aplica a lei mesmo quando o crime não ocorre no território nacional, se a vítima for nacional ou se o agente estiver em local sob a nossa jurisdição.",
+  "pegadinha": "Aplicar a lei só ao que acontece no território.",
+  "conhecimento": "Vítima nacional: a lei alcança o exterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-08-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Violência doméstica reiterada",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a repetição e a intensidade.",
+  "enunciado": "Desde 2026, submeter mulher, várias vezes, a intenso sofrimento físico ou mental em contexto de violência doméstica é tortura, sem prejuízo da punição pelas lesões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.410/2026 incluiu o inciso III no art. 1º da Lei 9.455/1997. A pena é de reclusão de 2 a 8 anos, somada às penas das outras infrações.",
+  "pegadinha": "Achar que a tortura absorve as lesões.",
+  "conhecimento": "Tortura doméstica: reiterada, intensa e somada às lesões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-09-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tortura do preso",
+  "dificuldade": 5,
+  "raciocinio": "Ler o § 1º sem somar requisitos.",
+  "enunciado": "Submeter pessoa presa a sofrimento físico por ato não previsto em lei só é tortura se houver violência ou grave ameaça e sofrimento intenso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 1º, da Lei 9.455/1997 não traz essas exigências. Basta o sofrimento físico ou mental do preso por ato não previsto em lei ou não resultante de medida legal.",
+  "pegadinha": "Trazer para o preso as exigências de outros incisos.",
+  "conhecimento": "Preso: basta sofrimento por ato fora da lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a02-10-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Crime comum e indulto",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que cada lei proíbe.",
+  "enunciado": "A tortura para obter confissão pode ser praticada por particular, e a vedação do indulto a esse crime vem da Lei 8.072/1990.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso I do art. 1º da Lei 9.455/1997 não exige que o autor seja agente público. O § 6º da lei veda fiança, graça e anistia, e o art. 2º da Lei dos Crimes Hediondos acrescenta o indulto.",
+  "pegadinha": "Achar que só agente público comete tortura.",
+  "conhecimento": "Tortura do inciso I: crime comum.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-01-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Divergência de interpretação",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a intenção de prejudicar.",
+  "enunciado": "A soltura do preso pelo juiz, por entender que o fato não era crime, não prova abuso de autoridade do delegado que o autuou em flagrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, da Lei 13.869/2019 diz que a divergência na interpretação da lei ou na avaliação de fatos não configura abuso. Falta também uma das finalidades do § 1º.",
+  "pegadinha": "Concluir que o delegado errou de propósito.",
+  "conhecimento": "Divergência de interpretação não é abuso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-02-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Efeitos da condenação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas condições.",
+  "enunciado": "Basta a reincidência em crime de abuso de autoridade para o agente perder o cargo, sem que a sentença precise tratar do assunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, parágrafo único, da Lei 13.869/2019 exige as duas coisas: reincidência em abuso e declaração motivada na sentença. O efeito não é automático.",
+  "pegadinha": "Cumprir a primeira exigência e esquecer a segunda.",
+  "conhecimento": "Reincidência e motivação, juntas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-03-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Interrogatório noturno",
+  "dificuldade": 5,
+  "raciocinio": "Ver o flagrante e depois a assistência.",
+  "enunciado": "O preso por mandado que, sozinho e sem advogado, aceita falar às duas da madrugada pode ser interrogado, pois o seu consentimento afasta o abuso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 da Lei 13.869/2019 só aceita o consentimento do preso devidamente assistido. Sem flagrante e sem assistência, o interrogatório no repouso noturno é proibido.",
+  "pegadinha": "Aceitar qualquer consentimento.",
+  "conhecimento": "Consentir de madrugada: só com assistência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-04-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Horário do mandado",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a hora com o limite.",
+  "enunciado": "O cumprimento de mandado de busca domiciliar às 4h30, para prejudicar o morador, é abuso de autoridade, se não houver flagrante nem desastre.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, § 1º, III, da Lei 13.869/2019 pune o cumprimento antes das 5 horas ou após as 21 horas. O mandado não libera o policial de respeitar o horário.",
+  "pegadinha": "Achar que meia hora de diferença não importa.",
+  "conhecimento": "Antes das 5h não se cumpre busca em casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-05-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Violência institucional",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem intimidou.",
+  "enunciado": "O policial que faz a vítima repetir o relato sem necessidade e ainda a intimida responde por violência institucional com a pena em dobro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15-A, § 2º, da Lei 13.869/2019 dobra a pena quando o próprio agente público intimida a vítima de crime violento. Se ele só permitisse a intimidação por outro, o aumento seria de dois terços.",
+  "pegadinha": "Aplicar o aumento de dois terços ao próprio agente.",
+  "conhecimento": "Agente intimida: pena em dobro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-06-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Uso indevido do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Ver a finalidade, e não o resultado.",
+  "enunciado": "O servidor que invoca o cargo para não ser multado só comete abuso de autoridade se conseguir escapar da autuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 33, parágrafo único, da Lei 13.869/2019 pune o ato de invocar a condição de agente público para se livrar de obrigação legal. O crime não depende do sucesso.",
+  "pegadinha": "Exigir que a vantagem seja obtida.",
+  "conhecimento": "Basta invocar o cargo com esse fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-07-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Prisão temporária",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há outro motivo legal para a prisão.",
+  "enunciado": "Acabado o prazo da prisão temporária, manter a pessoa presa sem motivo justo pode ser abuso de autoridade, mesmo que o juiz não tenha expedido ordem de soltura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, parágrafo único, IV, da Lei 13.869/2019 pune quem prolonga a prisão temporária ou deixa de soltar o preso após o prazo, sem motivo justo. A soltura não depende de nova ordem do juiz.",
+  "pegadinha": "Esperar um alvará que não é necessário.",
+  "conhecimento": "Venceu a temporária: solta, salvo nova prisão decretada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-08-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Acesso do advogado",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que está pronto do que está em curso.",
+  "enunciado": "A existência de uma interceptação em andamento autoriza o delegado a negar ao advogado o acesso a todo o inquérito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 da Lei 13.869/2019 ressalva só as peças sobre diligências em curso ou futuras cujo sigilo seja imprescindível. Os depoimentos já juntados devem ser mostrados, como garante a Súmula Vinculante 14.",
+  "pegadinha": "Estender o sigilo de uma diligência ao inquérito inteiro.",
+  "conhecimento": "Reserva-se a diligência, e não os autos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-09-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Antecipação de culpa",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a apuração terminou e se há acusação formal.",
+  "enunciado": "Antes de formalizada a acusação, o delegado responsável não pode apresentar o investigado como culpado em sua rede social, sob pena de crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 38 da Lei 13.869/2019 pune o responsável pela investigação que antecipa a atribuição de culpa por meio de comunicação. A pena é de detenção de 6 meses a 2 anos e multa.",
+  "pegadinha": "Confundir informar o andamento com declarar a culpa.",
+  "conhecimento": "Investigado não pode ser anunciado como culpado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a06-10-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Direito ao silêncio",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa já fez a escolha.",
+  "enunciado": "Se o preso decidir ficar calado, o delegado pode continuar as perguntas, desde que registre no termo cada recusa em responder.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15, parágrafo único, I, da Lei 13.869/2019 pune quem prossegue com o interrogatório de quem decidiu exercer o direito ao silêncio. O registro da recusa não autoriza insistir.",
+  "pegadinha": "Achar que anotar a recusa resolve.",
+  "conhecimento": "Escolheu o silêncio: o interrogatório para.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a11-03-1",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Exposição do preso",
+  "dificuldade": 5,
+  "raciocinio": "Ver o meio usado e a finalidade.",
+  "enunciado": "Obrigar o preso, com grave ameaça, a posar algemado para as câmeras é abuso de autoridade, ainda que o policial só queira aparecer no noticiário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13, I, da Lei 13.869/2019 pune quem constrange o preso a exibir-se à curiosidade pública. A vontade de aparecer é satisfação pessoal, uma das finalidades do art. 1º, § 1º.",
+  "pegadinha": "Pensar que só a vontade de prejudicar serve.",
+  "conhecimento": "Satisfação pessoal também conta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-01-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Arma na cabine do caminhão",
+  "dificuldade": 5,
+  "raciocinio": "Ver onde a arma estava.",
+  "enunciado": "O caminhoneiro que leva na cabine um revólver registrado em seu nome, sem ter porte, comete posse irregular, porque a cabine é o seu local de trabalho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ, o caminhão não é extensão da casa nem local de trabalho para esse fim. O registro só permite manter a arma na residência ou no local de trabalho de que a pessoa é titular ou responsável (art. 5º da Lei 10.826/2003). A conduta é porte ilegal (art. 14).",
+  "pegadinha": "Tratar o veículo como local de trabalho.",
+  "conhecimento": "Arma no caminhão sem porte: porte ilegal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-02-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Arma sem munição",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a arma funciona.",
+  "enunciado": "O porte sem autorização de pistola desmuniciada, mas apta a disparar, já configura o crime de porte ilegal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para os tribunais superiores, o crime é de perigo abstrato: a lei presume o risco. Não é preciso provar perigo concreto nem encontrar munição.",
+  "pegadinha": "Exigir munição para haver crime.",
+  "conhecimento": "Arma apta, mesmo vazia: há crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-03-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Arma inapta",
+  "dificuldade": 5,
+  "raciocinio": "Comparar arma vazia com arma que não funciona.",
+  "enunciado": "Como o porte de arma é crime de perigo abstrato, portar um revólver que o laudo declara totalmente incapaz de disparar também é crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ, a arma comprovadamente inapta não oferece risco, e a conduta é atípica. O perigo abstrato dispensa a prova do risco, mas exige uma arma que possa disparar.",
+  "pegadinha": "Estender o perigo abstrato a um objeto sem função.",
+  "conhecimento": "Laudo de total ineficácia: conduta atípica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-04-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Registro e porte vencidos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se é posse ou porte.",
+  "enunciado": "Para o STJ, manter em casa arma de uso permitido com o registro vencido é irregularidade administrativa, mas portá-la na rua com a autorização de porte vencida é crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem já registrou a arma mostrou ao Estado que a tem; a falta de renovação leva à apreensão e à multa. Esse entendimento não se estende ao porte, que continua no art. 14 da Lei 10.826/2003.",
+  "pegadinha": "Aplicar à rua a regra que vale para a casa.",
+  "conhecimento": "Registro vencido em casa: infração. Porte vencido: crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-05-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Numeração raspada",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a identificação antes do calibre.",
+  "enunciado": "O porte de revólver de uso permitido com a numeração raspada é punido pelo art. 14 do Estatuto do Desarmamento, já que o calibre é permitido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 16, § 1º, IV, pune com reclusão de 3 a 6 anos quem porta ou possui arma com a identificação raspada, qualquer que seja o calibre. O STJ não considera hedionda essa conduta com arma de uso permitido.",
+  "pegadinha": "Olhar só o calibre da arma.",
+  "conhecimento": "Numeração raspada: pena do art. 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-06-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Armas de tipos diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Ver se as armas são da mesma categoria.",
+  "enunciado": "Apreendidas no mesmo porta-malas uma pistola de uso permitido e um fuzil de uso restrito, o condutor responde pelos dois crimes em concurso formal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os tribunais superiores não admitem que um crime absorva o outro, pois os arts. 14 e 16 da Lei 10.826/2003 punem situações de gravidade diferente. Uma só conduta, dois crimes: concurso formal.",
+  "pegadinha": "Aplicar só o crime mais grave.",
+  "conhecimento": "Permitida e restrita juntas: concurso formal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-07-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Arma de uso proibido",
+  "dificuldade": 5,
+  "raciocinio": "Julgar a pena e a hediondez.",
+  "enunciado": "O porte de arma de uso proibido tem pena de três a seis anos, igual à da arma de uso restrito, com a diferença de ser hediondo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A arma de uso proibido tem pena maior: reclusão de 4 a 12 anos (art. 16, § 2º, da Lei 10.826/2003). A parte do crime hediondo está certa.",
+  "pegadinha": "Repetir a pena do caput do art. 16.",
+  "conhecimento": "Restrito: 3 a 6. Proibido: 4 a 12 e hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-08-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Disparo de arma de fogo",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar para que o tiro foi dado.",
+  "enunciado": "Quem atira para matar e acerta só a lataria do outro carro responde por tentativa de homicídio, sem responder à parte pelo disparo em via pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 da Lei 10.826/2003 só se aplica quando o disparo não tem como finalidade a prática de outro crime. Aqui a finalidade era matar.",
+  "pegadinha": "Somar os dois crimes.",
+  "conhecimento": "Disparo do art. 15 é subsidiário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-09-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Reincidência específica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a fração.",
+  "enunciado": "No porte ilegal de arma, a reincidência específica leva a pena a ser aplicada em dobro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20 da Lei 10.826/2003 aumenta a pena da metade para o reincidente específico nos crimes dos arts. 14 a 18. O mesmo aumento vale para os integrantes dos órgãos e empresas dos arts. 6º, 7º e 8º.",
+  "pegadinha": "Trocar a metade pelo dobro.",
+  "conhecimento": "Reincidente específico: mais metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-10-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Agente disfarçado",
+  "dificuldade": 5,
+  "raciocinio": "Procurar as provas anteriores.",
+  "enunciado": "Entregar pistolas, sem autorização, a policial disfarçado configura comércio ilegal de arma quando já havia elementos razoáveis de conduta criminal anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 17, § 2º, da Lei 10.826/2003, incluído em 2019, pune essa venda com a pena do comércio ilegal. A conduta anterior mostra que a polícia não criou o crime.",
+  "pegadinha": "Ver flagrante preparado em toda compra feita pela polícia.",
+  "conhecimento": "Agente disfarçado: conduta criminal preexistente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-11-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Omissão de cautela",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento da consumação.",
+  "enunciado": "O dono que esquece a pistola no sofá só responde por omissão de cautela se o sobrinho adolescente que a pegou chegar a atirar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 13 da Lei 10.826/2003 se consuma quando o menor de 18 anos se apodera da arma, por falta de cautela do responsável. O disparo não é exigido.",
+  "pegadinha": "Esperar um dano para reconhecer o crime.",
+  "conhecimento": "Omissão de cautela: basta o menor pegar a arma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-12-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Porte do policial",
+  "dificuldade": 5,
+  "raciocinio": "Ver o órgão e o registro da arma.",
+  "enunciado": "O policial rodoviário federal de folga pode portar, em todo o território nacional, a arma particular registrada em seu nome.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, II e § 1º, da Lei 10.826/2003 garante o porte da arma da corporação ou particular, mesmo fora de serviço e com validade nacional, nos termos do regulamento.",
+  "pegadinha": "Limitar o porte ao horário de serviço.",
+  "conhecimento": "PRF: porte nacional, inclusive de folga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-13-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Retenção na portaria",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o documento ficou retido.",
+  "enunciado": "A portaria de órgão público pode reter a identidade do visitante até a saída, se lhe entregar um crachá em troca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 5.553/1968 manda anotar os dados e devolver o documento imediatamente (art. 2º, § 2º). Reter documento de identificação é contravenção penal (art. 3º), com ou sem crachá.",
+  "pegadinha": "Ver no crachá uma troca permitida.",
+  "conhecimento": "Anota os dados e devolve na hora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-14-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Responsável pela retenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver de quem partiu a retenção.",
+  "enunciado": "O recepcionista que retém documento contra instrução expressa da empresa responde ele mesmo pela contravenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, parágrafo único, da Lei 5.553/1968 responsabiliza, em regra, quem ordenou o ato. Se o executante desobedeceu a ordens ou instruções expressas, o infrator é ele.",
+  "pegadinha": "Culpar sempre a empresa ou o chefe.",
+  "conhecimento": "Desobedeceu à instrução: responde o executante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-04-15-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Munição isolada",
+  "dificuldade": 5,
+  "raciocinio": "Ver a quantidade, a arma e o contexto.",
+  "enunciado": "Os tribunais superiores admitem, em caráter excepcional, a insignificância no porte de um único cartucho sem arma, se não houver ligação com outro crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A quantidade ínfima de munição, sem arma apta a disparar, pode não oferecer risco à segurança pública. Se houver ligação com outro crime, como o tráfico, a tese não se aplica.",
+  "pegadinha": "Achar que o perigo abstrato impede qualquer exceção.",
+  "conhecimento": "Um cartucho sem arma: insignificância possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-014-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Posse e porte",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar onde a arma estava.",
+  "enunciado": "A diferença entre posse irregular e porte ilegal está no registro: com arma registrada há posse e, sem registro, há porte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A diferença está no lugar e na forma de ter a arma. A posse é mantê-la em casa ou no local de trabalho de que se é titular ou responsável; o porte é levá-la fora desses locais.",
+  "pegadinha": "Trocar o critério do lugar pelo do registro.",
+  "conhecimento": "Em casa: posse. Na rua: porte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-099-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Local de trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Ver a função da pessoa no estabelecimento.",
+  "enunciado": "O frentista que leva para o posto a arma registrada em seu nome, sem porte, comete porte ilegal, pois não é titular nem responsável pelo estabelecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 da Lei 10.826/2003 só trata como posse a arma no local de trabalho quando a pessoa é titular ou responsável legal do estabelecimento. O empregado não tem essa condição.",
+  "pegadinha": "Achar que basta trabalhar no local.",
+  "conhecimento": "Local de trabalho: só do titular ou responsável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-01-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Registro e porte",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual autorização a pessoa tem.",
+  "enunciado": "O registro da arma em nome do motorista não o autoriza a levá-la no veículo em viagem de trabalho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O registro permite manter a arma em casa ou no local de trabalho de que a pessoa é titular ou responsável. Para levá-la na rua ou no veículo é preciso autorização de porte.",
+  "pegadinha": "Confundir o registro com o porte.",
+  "conhecimento": "Registro guarda; porte leva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-02-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Numeração raspada em casa",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a numeração antes do lugar.",
+  "enunciado": "Manter em casa uma pistola de uso permitido com a numeração raspada é posse irregular do art. 12, com pena de detenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 16, § 1º, IV, da Lei 10.826/2003 alcança quem possui, e não só quem porta, arma com a identificação raspada. A pena é de reclusão de 3 a 6 anos, mesmo dentro de casa.",
+  "pegadinha": "Achar que estar em casa leva sempre ao art. 12.",
+  "conhecimento": "Raspada em casa também é art. 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-03-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Registro vencido",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a arma já foi registrada um dia.",
+  "enunciado": "Segundo o STJ, quem deixa vencer o registro da arma de uso permitido guardada em casa passa a cometer o crime de posse irregular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STJ trata o caso como irregularidade administrativa, com apreensão da arma e multa. O Estado já sabia quem tinha a arma e onde ela ficava.",
+  "pegadinha": "Tratar registro vencido como falta de registro.",
+  "conhecimento": "Registro vencido em casa: sem crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-04-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Porte só de munição",
+  "dificuldade": 5,
+  "raciocinio": "Ver o objeto e a quantidade.",
+  "enunciado": "Levar na rua, sem autorização, várias caixas de munição de uso permitido só é crime se houver uma arma compatível por perto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14 da Lei 10.826/2003 cita arma, acessório ou munição. Como o crime é de perigo abstrato, a munição em quantidade relevante já configura o porte ilegal, sem arma.",
+  "pegadinha": "Ligar o crime de munição à presença da arma.",
+  "conhecimento": "Art. 14: arma, acessório ou munição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-05-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Disparo de arma de fogo",
+  "dificuldade": 5,
+  "raciocinio": "Separar levar a arma de usá-la.",
+  "enunciado": "Quem tem porte regular não comete crime ao atirar para cima em via pública para comemorar, pois a arma está legalizada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 da Lei 10.826/2003 pune disparar arma em lugar habitado ou em via pública, se não houver a finalidade de outro crime. O porte regular não autoriza o disparo.",
+  "pegadinha": "Achar que o porte libera o uso em qualquer situação.",
+  "conhecimento": "Porte não autoriza disparo em via pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-06-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Comércio em residência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há habitualidade na venda.",
+  "enunciado": "A venda habitual e clandestina de armas feita na garagem de casa é comércio ilegal de arma de fogo, crime hediondo, mesmo sem loja nem empresa aberta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 17, § 1º, da Lei 10.826/2003 equipara à atividade comercial o comércio irregular ou clandestino, inclusive em residência. A pena é de 6 a 12 anos.",
+  "pegadinha": "Exigir loja para haver comércio.",
+  "conhecimento": "Vender em casa também é comércio ilegal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-07-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Ligação com o tráfico",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a ligação entre a arma e a droga.",
+  "enunciado": "A pena do porte ilegal de arma aumenta em dois terços quando a arma é usada para garantir a venda de drogas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 21-A da Lei 10.826/2003, incluído pela Lei 15.358/2026, vale para os arts. 12, 14 e 16 quando o crime está ligado ao tráfico de drogas.",
+  "pegadinha": "Usar o aumento de metade do art. 20.",
+  "conhecimento": "Arma ligada ao tráfico: mais 2/3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-08-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Idade mínima",
+  "dificuldade": 5,
+  "raciocinio": "Ver o cargo da pessoa.",
+  "enunciado": "O policial rodoviário federal com 23 anos precisa esperar os 25 para comprar arma de fogo, pois a idade mínima do Estatuto vale para todos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 28 da Lei 10.826/2003 proíbe a compra por menor de 25 anos, mas ressalva, entre outros, os integrantes dos órgãos do art. 144, I a V, da CF, como a PRF.",
+  "pegadinha": "Esquecer a exceção dos órgãos de segurança.",
+  "conhecimento": "25 anos, salvo os policiais ressalvados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-09-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Empresa de segurança",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem tinha o dever de avisar.",
+  "enunciado": "O dono de empresa de segurança que deixa passar 24 horas sem registrar ocorrência e avisar a Polícia Federal do furto de armas pode responder por crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13, parágrafo único, da Lei 10.826/2003 pune essa conduta com detenção de 1 a 2 anos. Vale para perda, furto, roubo ou extravio de arma, acessório ou munição.",
+  "pegadinha": "Ver nisso só uma infração administrativa.",
+  "conhecimento": "Furto de arma da empresa: PF em 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a03-10-1",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Estatuto do Desarmamento",
+  "subassunto": "Entrega a adolescente",
+  "dificuldade": 5,
+  "raciocinio": "Procurar “ainda que gratuitamente”.",
+  "enunciado": "Entregar de graça munição de uso permitido a um adolescente não é crime do Estatuto do Desarmamento, porque não houve venda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 16, § 1º, V, da Lei 10.826/2003 pune quem vende, entrega ou fornece, ainda que gratuitamente, arma, acessório, munição ou explosivo a criança ou adolescente.",
+  "pegadinha": "Ler só o verbo “vender”.",
+  "conhecimento": "Entregar a menor, mesmo de graça, é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-01-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Lei 9.099 e ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem é a vítima antes de ver a pena.",
+  "enunciado": "O acusado de crime do ECA com pena máxima de dois anos, praticado contra adolescente, tem direito à transação penal, por se tratar de infração de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 226, § 1º, do ECA afasta a Lei 9.099/1995 nos crimes cometidos contra criança e adolescente, qualquer que seja a pena. A ação é pública incondicionada (art. 227).",
+  "pegadinha": "Olhar só a pena máxima de dois anos.",
+  "conhecimento": "Vítima criança ou adolescente: sem Lei 9.099.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-02-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Apreensão ilegal",
+  "dificuldade": 5,
+  "raciocinio": "Procurar uma das duas hipóteses.",
+  "enunciado": "Comete crime do ECA o agente que leva adolescente à delegacia “para averiguação”, sem flagrante de ato infracional e sem ordem escrita do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 230 do ECA pune com detenção de 6 meses a 2 anos quem priva criança ou adolescente de liberdade fora dessas duas hipóteses. A averiguação não autoriza a apreensão.",
+  "pegadinha": "Ver a averiguação como motivo válido.",
+  "conhecimento": "Adolescente: só flagrante ou ordem judicial escrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-03-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Comunicação da apreensão",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a quem e quando se avisou.",
+  "enunciado": "A autoridade policial que apreende adolescente em flagrante cumpre a lei se avisar o juiz no dia seguinte, ficando a comunicação à família a seu critério.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 231 do ECA pune quem deixa de comunicar imediatamente a apreensão ao juiz e à família ou à pessoa indicada pelo adolescente. A lei exige as duas comunicações, sem demora.",
+  "pegadinha": "Aceitar o aviso tardio e só ao juiz.",
+  "conhecimento": "Comunicação imediata: juiz e família.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-04-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Perda do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Ver primeiro se há reincidência.",
+  "enunciado": "O servidor reincidente em crime do ECA praticado com abuso de autoridade pode perder o cargo mesmo se a nova pena for de oito meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 227-A do ECA condiciona a perda do cargo à reincidência. Cumprida essa condição, a perda não depende da quantidade de pena aplicada (parágrafo único).",
+  "pegadinha": "Exigir a pena mínima de um ano do Código Penal.",
+  "conhecimento": "ECA: exige reincidência, e a pena não importa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-04-2",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Perda do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a regra especial do ECA.",
+  "enunciado": "A primeira condenação de servidor público por crime do ECA praticado com abuso de autoridade já autoriza a perda do cargo, se a pena for de pelo menos um ano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 227-A do ECA só admite a perda do cargo, nesses crimes, quando há reincidência. Na primeira condenação, a quantidade de pena não muda isso.",
+  "pegadinha": "Aplicar a regra geral do Código Penal.",
+  "conhecimento": "Primeira condenação: sem perda do cargo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-05-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Venda de arma a adolescente",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o tipo de arma.",
+  "enunciado": "Vender um punhal a adolescente é crime do ECA, ao passo que lhe entregar um revólver é crime do Estatuto do Desarmamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Estatuto do Desarmamento, lei posterior, trata de arma de fogo, acessório, munição e explosivo (art. 16, § 1º, V). O art. 242 do ECA ficou para as demais armas, como as brancas.",
+  "pegadinha": "Usar o ECA para qualquer arma.",
+  "conhecimento": "Arma branca: ECA. Arma de fogo: Estatuto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-06-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Bebida alcoólica",
+  "dificuldade": 5,
+  "raciocinio": "Separar a venda do consumo.",
+  "enunciado": "A pena de quem vende bebida alcoólica a adolescente é maior quando ele chega a consumir o produto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.234/2025 incluiu no art. 243 do ECA o aumento de 1/3 até a metade se a vítima usar ou consumir o produto. Sem o consumo, o crime já existe, com detenção de 2 a 4 anos e multa.",
+  "pegadinha": "Achar que o consumo não muda nada.",
+  "conhecimento": "Vendeu: crime. Consumiu: pena maior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-07-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Corrupção de menores",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o adulto praticou a infração com o adolescente.",
+  "enunciado": "O adulto que rouba junto com adolescente já envolvido em outros atos infracionais não comete corrupção de menores, porque não há mais o que corromper.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A corrupção de menores é crime formal e não depende de prova da corrupção efetiva (Súmula 500 do STJ). As passagens anteriores do adolescente não afastam o crime do art. 244-B do ECA.",
+  "pegadinha": "Exigir que o adolescente seja “inocente”.",
+  "conhecimento": "Súmula 500: crime formal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-08-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Corrupção de dois adolescentes",
+  "dificuldade": 5,
+  "raciocinio": "Contar as vítimas e depois as condutas.",
+  "enunciado": "O adulto que furta, em uma única ação, na companhia de dois adolescentes pratica duas corrupções de menores em concurso formal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ, cada adolescente é uma vítima, e por isso há dois crimes do art. 244-B do ECA. Como vieram de uma só conduta, o concurso é formal.",
+  "pegadinha": "Contar um crime só, porque o furto foi um só.",
+  "conhecimento": "Dois adolescentes: duas corrupções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-09-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Envio ao exterior",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a fraude no caso.",
+  "enunciado": "Levar criança para fora do País, por dinheiro, com autorização de viagem falsificada, tem a mesma pena do envio feito sem fraude: reclusão de quatro a seis anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com fraude, violência ou grave ameaça, a pena do art. 239 do ECA sobe para reclusão de 6 a 8 anos (parágrafo único). A autorização falsificada é a fraude.",
+  "pegadinha": "Parar na pena do caput.",
+  "conhecimento": "Envio: 4 a 6 anos. Com fraude: 6 a 8.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-10-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Subtração para lar substituto",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a finalidade de quem levou a criança.",
+  "enunciado": "Tirar criança de quem tem a sua guarda judicial para entregá-la a casal que quer criá-la como filha é crime do ECA, e não a subtração de incapazes do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 237 do ECA pune a subtração com o fim de colocação em lar substituto, com reclusão de 2 a 6 anos e multa. Essa finalidade especial afasta o crime geral.",
+  "pegadinha": "Ficar com o crime geral do Código Penal.",
+  "conhecimento": "Fim de lar substituto: art. 237 do ECA.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-11-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Entrega de filho mediante paga",
+  "dificuldade": 5,
+  "raciocinio": "Ler os verbos: prometer ou efetivar.",
+  "enunciado": "Se a polícia impede a entrega do bebê que o pai prometeu em troca de dinheiro, não há crime consumado, e o casal que pagou não responde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 238 do ECA pune quem promete ou efetiva a entrega: a promessa já consuma o crime. O parágrafo único aplica as mesmas penas a quem oferece ou efetiva a paga.",
+  "pegadinha": "Exigir a entrega da criança.",
+  "conhecimento": "Prometer já consuma; quem paga também responde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-12-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Penas proibidas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pena se resume a pagar.",
+  "enunciado": "Na violência doméstica contra criança, o juiz não pode trocar a pena de prisão pelo pagamento isolado de multa nem por cesta básica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 226, § 2º, do ECA, incluído pela Lei 14.344/2022, proíbe cesta básica, outras prestações pecuniárias e a substituição que resulte só em multa.",
+  "pegadinha": "Achar que a proibição só protege a mulher.",
+  "conhecimento": "Violência doméstica contra criança: sem pena só em dinheiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-13-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Exploração sexual",
+  "dificuldade": 5,
+  "raciocinio": "Separar efeito obrigatório de facultativo.",
+  "enunciado": "O gerente que sabe da exploração sexual de adolescentes no seu estabelecimento só perde a licença de funcionamento se o juiz achar conveniente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A cassação da licença é efeito obrigatório da condenação (art. 244-A, § 2º, do ECA). O proprietário, o gerente ou o responsável pelo local recebe as mesmas penas (§ 1º).",
+  "pegadinha": "Tratar a cassação como escolha do juiz.",
+  "conhecimento": "Cassação da licença: efeito obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-05-14-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Desaparecimento não comunicado",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem se omitiu e se houve intenção.",
+  "enunciado": "A mãe que, de propósito, não comunica a nenhuma autoridade o desaparecimento da filha de 13 anos comete crime punido com reclusão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 244-C do ECA, incluído pela Lei 14.811/2024, pune o pai, a mãe ou o responsável legal que, com dolo, deixa de comunicar o desaparecimento. A pena é de reclusão de 2 a 4 anos e multa.",
+  "pegadinha": "Ver na omissão só uma falha moral.",
+  "conhecimento": "Não comunicar o sumiço, com dolo, é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a11-07-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Bebida alcoólica gratuita",
+  "dificuldade": 5,
+  "raciocinio": "Ler todos os verbos do artigo.",
+  "enunciado": "Servir cerveja de graça a um adolescente de 16 anos é só infração administrativa, pois o crime do ECA exige a venda da bebida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 243 do ECA pune vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente. A pena é de detenção de 2 a 4 anos e multa, se não houver crime mais grave.",
+  "pegadinha": "Reduzir o crime à venda.",
+  "conhecimento": "Servir de graça também é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a11-08-1",
+  "materia": "especial",
+  "aula": "especial-05",
+  "topico": "Crimes do ECA",
+  "subassunto": "Corrupção de menores",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o crime praticado está na lista.",
+  "enunciado": "Na corrupção de menores, a pena do adulto aumenta de um terço se o crime praticado com o adolescente for roubo com emprego de arma de fogo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 244-B, § 2º, do ECA prevê o aumento quando a infração está na lista dos crimes hediondos. O roubo com emprego de arma de fogo faz parte dela.",
+  "pegadinha": "Esquecer o aumento ligado à hediondez.",
+  "conhecimento": "Crime hediondo com adolescente: mais 1/3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-01-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Civilmente identificado",
+  "dificuldade": 5,
+  "raciocinio": "Procurar uma das exceções do art. 3º.",
+  "enunciado": "Todo preso em flagrante deve passar pela identificação criminal, mesmo que apresente CNH válida e sem dúvida sobre os seus dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A CF (art. 5º, LVIII) e a Lei 12.037/2009 protegem o civilmente identificado, salvo nos casos previstos em lei. A CNH é documento público que serve para identificar (art. 2º, VI).",
+  "pegadinha": "Ligar o flagrante à identificação automática.",
+  "conhecimento": "Documento regular: em regra, sem identificação criminal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-02-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Documentos conflitantes",
+  "dificuldade": 5,
+  "raciocinio": "Ver em qual inciso o caso se encaixa.",
+  "enunciado": "O preso que porta duas identidades com dados diferentes pode ser identificado criminalmente, sem necessidade de despacho do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, III, da Lei 12.037/2009 autoriza a medida quando os documentos trazem informações conflitantes. O despacho judicial só é exigido no caso do inciso IV, quando a identificação é essencial às investigações.",
+  "pegadinha": "Exigir ordem do juiz em todas as hipóteses.",
+  "conhecimento": "Documentos conflitantes: dispensa despacho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-03-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Essencial às investigações",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem decide nesse inciso.",
+  "enunciado": "Quando a identificação criminal é essencial às investigações, o próprio delegado pode determiná-la, desde que fundamente a decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, IV, da Lei 12.037/2009 exige despacho da autoridade judiciária. O juiz age de ofício ou a pedido do delegado, do Ministério Público ou da defesa.",
+  "pegadinha": "Trocar o juiz pelo delegado.",
+  "conhecimento": "Essencial às investigações: despacho do juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-04-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Perfil genético no flagrante",
+  "dificuldade": 5,
+  "raciocinio": "Ver o crime e o momento.",
+  "enunciado": "O preso em flagrante por roubo com grave violência contra a pessoa é identificado criminalmente, com coleta de material para o perfil genético, mesmo se tiver documento regular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.295/2025 incluiu esses crimes no art. 3º, VII, da Lei 12.037/2009 e estendeu a medida à prisão em flagrante (art. 5º, § 2º).",
+  "pegadinha": "Achar que o documento regular impede sempre.",
+  "conhecimento": "Grave violência em flagrante: identificação e DNA.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-05-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Exclusão do perfil genético",
+  "dificuldade": 5,
+  "raciocinio": "Separar absolvição de condenação.",
+  "enunciado": "O condenado pode pedir a retirada do seu perfil genético do banco de dados assim que terminar de cumprir a pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º-A da Lei 12.037/2009 exige que tenham passado 20 anos do cumprimento da pena. Em caso de absolvição, a exclusão não depende dessa espera.",
+  "pegadinha": "Ligar o fim da pena à exclusão imediata.",
+  "conhecimento": "Condenado: 20 anos depois da pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-06-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Pena máxima das infrações",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a pena máxima do crime planejado.",
+  "enunciado": "Cinco pessoas com chefe e funções definidas, unidas só para furtos simples dentro do País, formam associação criminosa, e não organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A organização criminosa exige crimes com pena máxima superior a 4 anos ou de caráter transnacional (art. 1º, § 1º, da Lei 12.850/2013). O furto simples tem pena máxima de exatos 4 anos. Sobra o art. 288 do Código Penal.",
+  "pegadinha": "Olhar só para o número de pessoas e a estrutura.",
+  "conhecimento": "Exatos 4 anos não bastam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-07-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Caráter transnacional",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o crime passa de um país para outro.",
+  "enunciado": "Quatro pessoas estruturadas para o descaminho na fronteira não formam organização criminosa, pois a pena máxima desse crime é de quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.850/2013 aceita duas situações: pena máxima superior a 4 anos ou caráter transnacional. Trazer mercadorias do exterior tem caráter transnacional, e isso basta.",
+  "pegadinha": "Esquecer a palavra “ou” da lei.",
+  "conhecimento": "Crime transnacional dispensa a pena superior a 4 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-08-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Efeitos para o funcionário",
+  "dificuldade": 5,
+  "raciocinio": "Ver a partir de quando o prazo corre.",
+  "enunciado": "O funcionário público condenado por integrar organização criminosa fica proibido de exercer cargo público por oito anos, contados do trânsito em julgado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 8 anos são contados do cumprimento da pena (art. 2º, § 6º, da Lei 12.850/2013). Com o trânsito em julgado, ele já perde o cargo.",
+  "pegadinha": "Trocar o início da contagem.",
+  "conhecimento": "Interdição: 8 anos depois de cumprir a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-09-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Líder da organização",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as três exigências juntas.",
+  "enunciado": "O líder da organização criminosa, mesmo sendo o primeiro a colaborar, não pode receber o benefício de não ser denunciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 4º, da Lei 12.850/2013 exige infração desconhecida das autoridades, colaborador que não seja o líder e que seja o primeiro a colaborar. O líder ainda pode ter outros benefícios, como a redução da pena.",
+  "pegadinha": "Olhar só para quem chegou primeiro.",
+  "conhecimento": "Não denúncia: nunca para o líder.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-10-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Palavra do colaborador",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as três proibições.",
+  "enunciado": "A palavra do colaborador, sozinha, não permite condenar, mas basta para decretar a prisão preventiva e receber a denúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 16, da Lei 12.850/2013 proíbe as três decisões com base só nessas declarações: medidas cautelares, recebimento da denúncia ou queixa e condenação.",
+  "pegadinha": "Limitar a proibição à sentença.",
+  "conhecimento": "Só a delação não prende, não processa, não condena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-11-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Ação controlada",
+  "subassunto": "Comunicação ao juiz",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual lei rege a investigação.",
+  "enunciado": "Na Lei das Organizações Criminosas, o retardamento da abordagem para prender todos os envolvidos deve ser comunicado antes ao juiz, que pode fixar limites.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, § 1º, da Lei 12.850/2013 exige comunicação prévia ao juiz, que avisa o Ministério Público. A lei fala em comunicar, e não em pedir autorização.",
+  "pegadinha": "Trocar a comunicação por autorização.",
+  "conhecimento": "Crime organizado: comunica antes ao juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-12-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Excessos do infiltrado",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se ele tinha outra saída.",
+  "enunciado": "O policial infiltrado com autorização judicial não responde por nenhum crime praticado durante a infiltração, pois a ordem do juiz o protege.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei só afasta a punição quando não se podia exigir dele outra conduta (art. 13, parágrafo único, da Lei 12.850/2013). Pelos excessos desproporcionais ele responde, como em uma agressão gratuita.",
+  "pegadinha": "Ver na autorização uma licença sem limites.",
+  "conhecimento": "Infiltrado responde pelos excessos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-13-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Dados cadastrais",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem é a pessoa do que ela movimentou.",
+  "enunciado": "O delegado que investiga organização criminosa pode pedir ao banco, sem ordem judicial, o endereço do investigado, mas não os extratos da conta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 da Lei 12.850/2013 libera só os dados cadastrais de qualificação pessoal, filiação e endereço. Os extratos são protegidos pelo sigilo bancário.",
+  "pegadinha": "Estender o acesso livre a todos os dados do banco.",
+  "conhecimento": "Cadastro: sem juiz. Extrato: com juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-06-14-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Obstrução de ações",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a ameaça chegou a ocorrer.",
+  "enunciado": "O chefe que, de dentro do presídio, manda ameaçar testemunha do processo contra o seu grupo responde pela obstrução e também pela ameaça praticada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 21-A da Lei 12.850/2013, incluído pela Lei 15.245/2025, pune com reclusão de 4 a 12 anos e multa. Se a ameaça é tentada ou consumada, soma-se a pena dela (§ 2º).",
+  "pegadinha": "Achar que a obstrução absorve a ameaça.",
+  "conhecimento": "Obstrução mais o crime praticado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-015-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Conceito legal",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada requisito.",
+  "enunciado": "A organização criminosa exige pelo menos quatro pessoas, divisão formal de tarefas e o objetivo de obter vantagem financeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A divisão de tarefas pode ser informal, e a vantagem pode ser de qualquer natureza (art. 1º, § 1º, da Lei 12.850/2013). Só o número de pessoas está certo na frase.",
+  "pegadinha": "Aceitar a frase pelo número correto.",
+  "conhecimento": "Divisão até informal; vantagem de qualquer tipo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-027-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Associação criminosa",
+  "subassunto": "Contratação de crime",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem foi contratado e para quê.",
+  "enunciado": "Quem contrata integrante de associação criminosa para praticar um crime recebe a pena da associação, mesmo sem fazer parte do grupo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.245/2025 incluiu essa regra no art. 288, § 2º, do Código Penal. A pena é de reclusão de 1 a 3 anos e não depende da pena do crime contratado.",
+  "pegadinha": "Exigir que a pessoa seja membro do grupo.",
+  "conhecimento": "Contratou membro: pena da associação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-028-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Preso provisório",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei fala do preso provisório.",
+  "enunciado": "O acusado de obstruir ações contra o crime organizado só vai para presídio federal de segurança máxima depois da condenação definitiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 21-A, § 4º, da Lei 12.850/2013 manda recolher também o preso provisório a estabelecimento penal federal de segurança máxima. O § 3º trata do condenado.",
+  "pegadinha": "Limitar a regra a quem já foi condenado.",
+  "conhecimento": "Obstrução: presídio federal até para o provisório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-006-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Rasura no documento",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o documento é confiável.",
+  "enunciado": "Rasura ou indício de falsificação no documento apresentado autoriza a identificação criminal de quem já tem identificação civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a primeira exceção do art. 3º da Lei 12.037/2009. Também autorizam a medida o documento insuficiente, os documentos conflitantes e o uso de outros nomes registrado pela polícia.",
+  "pegadinha": "Achar que qualquer documento afasta a medida.",
+  "conhecimento": "Documento rasurado não protege.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-013-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Perfil genético",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar da palavra “toda” e buscar o inciso.",
+  "enunciado": "Toda identificação criminal prevista na Lei 12.037/2009 inclui a coleta de material biológico para o perfil genético.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A coleta só entra nos casos dos incisos IV e VII do art. 3º e na prisão em flagrante pelos crimes do inciso VII (art. 5º, §§ 1º e 2º). Nos demais, bastam as impressões digitais e a fotografia.",
+  "pegadinha": "Trocar uma parte dos casos por “toda”.",
+  "conhecimento": "DNA: incisos IV e VII.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-070-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Perfil genético do condenado",
+  "dificuldade": 5,
+  "raciocinio": "Ver a pena e o regime.",
+  "enunciado": "O condenado à reclusão em regime inicial fechado tem o perfil genético colhido ao entrar no presídio, qualquer que seja o crime praticado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º-A da LEP, com a redação da Lei 15.295/2025, passou a olhar a pena e o regime, e não mais o tipo de crime. A coleta é obrigatória e feita por técnica indolor.",
+  "pegadinha": "Usar a regra antiga, ligada à violência do crime.",
+  "conhecimento": "Reclusão e regime fechado: DNA na entrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-074-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Documentos aceitos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se é documento público que identifica.",
+  "enunciado": "Para a Lei 12.037/2009, a identificação funcional e a identidade militar não comprovam a identificação civil do indiciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º inclui a carteira de identificação funcional, e o parágrafo único equipara aos documentos civis os de identificação militar. Também servem a identidade, a carteira de trabalho, a profissional e o passaporte.",
+  "pegadinha": "Achar que só o RG vale.",
+  "conhecimento": "Funcional e militar também identificam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-leg-075-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Organização criminosa armada",
+  "dificuldade": 5,
+  "raciocinio": "Procurar as armas no caso.",
+  "enunciado": "Recebida a denúncia por organização criminosa que tem armas de fogo à disposição, o acusado pode ser identificado criminalmente, mesmo com documento civil regular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, VII, da Lei 12.037/2009, incluído pela Lei 15.295/2025, traz essa hipótese. A organização sem armas de fogo não está na lista desse inciso.",
+  "pegadinha": "Estender a regra a toda organização criminosa.",
+  "conhecimento": "Inciso VII: organização com armas de fogo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-007-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Conceito legal",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual lei foi citada.",
+  "enunciado": "A Lei 15.358/2026 exige pelo menos quatro pessoas para caracterizar a facção criminosa, o mesmo número da organização criminosa comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 2º, dessa lei fala em 3 ou mais pessoas que usam violência, grave ameaça ou coação para impor controle territorial ou social, entre outros fins. As 4 pessoas são da Lei 12.850/2013.",
+  "pegadinha": "Repetir o número da lei mais antiga.",
+  "conhecimento": "Facção: 3 ou mais. Organização: 4 ou mais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-020-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Provas de confirmação",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a outra prova.",
+  "enunciado": "As declarações do colaborador precisam de confirmação por outras provas para sustentar uma condenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 16, III, da Lei 12.850/2013 proíbe a sentença condenatória baseada só nelas. A colaboração é meio de obtenção de prova: indica o caminho, mas não basta sozinha.",
+  "pegadinha": "Tratar a delação como prova completa.",
+  "conhecimento": "Delação precisa de confirmação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-027-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Requisitos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a vontade e o resultado.",
+  "enunciado": "Basta a vontade livre do colaborador para que ele tenha direito aos benefícios da lei, ainda que nada do que disse traga resultado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º da Lei 12.850/2013 exige colaboração efetiva e voluntária. Dela deve vir ao menos um resultado, como identificar coautores ou recuperar o produto do crime.",
+  "pegadinha": "Esquecer a efetividade.",
+  "conhecimento": "Colaboração: voluntária e efetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-028-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Benefícios",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os três benefícios.",
+  "enunciado": "O acordo de colaboração premiada pode levar ao perdão judicial, à redução da pena em até dois terços ou à sua troca por pena restritiva de direitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São os benefícios do art. 4º, caput, da Lei 12.850/2013, concedidos pelo juiz a pedido das partes. O acordo precisa de homologação judicial.",
+  "pegadinha": "Achar que a lei só permite reduzir a pena.",
+  "conhecimento": "Perdão, redução até 2/3 ou restritiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-031-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Domínio social estruturado",
+  "dificuldade": 5,
+  "raciocinio": "Procurar “sem prejuízo” na lei.",
+  "enunciado": "Quem põe barricadas para impedir a entrada da polícia, a mando de facção que domina a área, responde só pelo domínio social estruturado, que absorve os demais crimes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.358/2026 pune a conduta com reclusão de 20 a 40 anos, sem prejuízo das penas da violência, da ameaça e de outros crimes (art. 2º). As penas se somam.",
+  "pegadinha": "Achar que a pena alta absorve o resto.",
+  "conhecimento": "Domínio social: 20 a 40 anos mais os outros crimes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-032-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Vedações legais",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei estende a regra.",
+  "enunciado": "O favorecimento ao domínio social estruturado é crime hediondo e não admite fiança, indulto nem livramento condicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 4º, da Lei 15.358/2026 traz as vedações, que o art. 3º, parágrafo único, estende ao favorecimento. O art. 4º torna os dois crimes hediondos.",
+  "pegadinha": "Limitar as vedações ao crime principal.",
+  "conhecimento": "Domínio e favorecimento: mesmas vedações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-033-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Atos preparatórios",
+  "dificuldade": 5,
+  "raciocinio": "Procurar regra especial na lei.",
+  "enunciado": "Os atos preparatórios do domínio social estruturado não são punidos, pois a lei penal só alcança quem inicia a execução do crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.358/2026 abriu exceção: com propósito inequívoco de consumar o crime, aplica-se a pena do consumado reduzida de 1/3 até a metade (art. 2º, § 5º).",
+  "pegadinha": "Usar a regra geral sem ver a exceção.",
+  "conhecimento": "Domínio social: a preparação é punida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-037-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Julgamento de homicídio",
+  "dificuldade": 5,
+  "raciocinio": "Notar a expressão “pelo texto da lei”.",
+  "enunciado": "Pelo texto da Lei 15.358/2026, o homicídio praticado por integrante de facção e conexo ao domínio social estruturado é julgado por Vara Criminal Colegiada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 2º, § 8º, que remete à Lei 12.694/2012. Há debate sobre a compatibilidade dessa regra com a competência do júri na CF, mas o item cobra o texto da lei.",
+  "pegadinha": "Aplicar o júri sem ver o que o item pede.",
+  "conhecimento": "Texto da lei: Vara Criminal Colegiada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-039-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Ameaça qualificada pelo contexto",
+  "dificuldade": 5,
+  "raciocinio": "Ver o contexto da ameaça.",
+  "enunciado": "A ameaça feita no contexto do domínio social estruturado tem a pena comum desse crime, de detenção de um a seis meses ou multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.358/2026 criou crime próprio no art. 147-C do Código Penal, com reclusão de 1 a 3 anos. A pena de 1 a 6 meses ou multa é da ameaça comum.",
+  "pegadinha": "Usar a pena do art. 147.",
+  "conhecimento": "Ameaça de facção: reclusão de 1 a 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pp-046-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Facção criminosa",
+  "subassunto": "Tráfico por integrante",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem traficou e em que contexto.",
+  "enunciado": "O tráfico praticado por integrante de facção no contexto do domínio social estruturado tem a pena aplicada em dobro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 40-A da Lei 11.343/2006, incluído pela Lei 15.358/2026, vale para os crimes dos arts. 33 a 37. Com emprego de arma de fogo, aplica-se ainda o concurso material.",
+  "pegadinha": "Usar o aumento comum de 1/6 a 2/3.",
+  "conhecimento": "Tráfico de facção nesse contexto: dobro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-01-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Pena máxima das infrações",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o número com a palavra da lei.",
+  "enunciado": "Um grupo estável de quatro pessoas que pratica, só no País, crimes com pena máxima de quatro anos atende aos requisitos da organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.850/2013 exige pena máxima superior a 4 anos ou caráter transnacional. Com pena máxima de exatos 4 anos, há associação criminosa (art. 288 do Código Penal).",
+  "pegadinha": "Ler “superior a” como “a partir de”.",
+  "conhecimento": "Superior a 4 anos não inclui 4 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-02-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Comando e arma de fogo",
+  "dificuldade": 5,
+  "raciocinio": "Tratar cada ponto em separado.",
+  "enunciado": "O chefe da organização tem a pena agravada pelo comando, mesmo sem participar dos roubos, e aumentada até a metade se o grupo usa arma de fogo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 3º, da Lei 12.850/2013 agrava a pena de quem comanda, ainda que não pratique atos de execução. O § 2º aumenta as penas até a metade pelo emprego de arma de fogo.",
+  "pegadinha": "Livrar o chefe por não estar na cena.",
+  "conhecimento": "Comando agrava; arma aumenta até a metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-03-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Colaboração após a sentença",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento da colaboração.",
+  "enunciado": "Se a colaboração ocorrer depois da sentença, a pena ainda pode ser reduzida em até dois terços, o mesmo limite do acordo feito antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Depois da sentença, a redução vai até a metade, ou se admite a progressão de regime sem os requisitos objetivos (art. 4º, § 5º, da Lei 12.850/2013). Os dois terços valem para o acordo anterior.",
+  "pegadinha": "Manter o limite de dois terços.",
+  "conhecimento": "Antes: até 2/3. Depois: até a metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-04-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Palavra do colaborador",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há prova além da delação.",
+  "enunciado": "Sem outra prova, a fala do colaborador que aponta o tesoureiro do grupo não autoriza o bloqueio dos bens nem o recebimento da denúncia contra ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 16, da Lei 12.850/2013 alcança medidas cautelares reais, como o bloqueio de bens, e pessoais, como a prisão. Alcança ainda o recebimento da denúncia e a condenação.",
+  "pegadinha": "Esquecer as cautelares sobre bens.",
+  "conhecimento": "Cautelar real ou pessoal: exige outra prova.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-05-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Não oferecimento de denúncia",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as três condições.",
+  "enunciado": "O Ministério Público pode deixar de denunciar o integrante que não é líder e que, antes de todos, revela infração desconhecida das autoridades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 4º, da Lei 12.850/2013 reúne essas condições, e a colaboração precisa ser efetiva. Se já houver inquérito aberto sobre o fato, considera-se que ele era conhecido.",
+  "pegadinha": "Pensar que o MP nunca pode deixar de denunciar.",
+  "conhecimento": "Fato novo, não líder e primeiro a colaborar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-06-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Ação controlada",
+  "subassunto": "Organização e drogas",
+  "dificuldade": 5,
+  "raciocinio": "Separar as duas leis.",
+  "enunciado": "A ação controlada depende de autorização do juiz tanto na Lei das Organizações Criminosas quanto na Lei de Drogas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na Lei 12.850/2013 basta a comunicação prévia ao juiz (art. 8º, § 1º). Na Lei de Drogas é que se exige autorização judicial, ouvido o Ministério Público (art. 53, II).",
+  "pegadinha": "Juntar as duas leis em uma regra só.",
+  "conhecimento": "Organização: comunica. Drogas: autoriza.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-07-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Infiltração virtual",
+  "dificuldade": 5,
+  "raciocinio": "Separar o prazo inicial do total.",
+  "enunciado": "A infiltração policial pela internet pode ser renovada, mas o total não pode passar de 720 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10-A, § 4º, da Lei 12.850/2013 autoriza a infiltração virtual por até 6 meses, com renovações, respeitado o total de 720 dias e provada a necessidade.",
+  "pegadinha": "Achar que as renovações não têm limite.",
+  "conhecimento": "Virtual: até 6 meses por vez, 720 dias no total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-08-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Dados cadastrais",
+  "dificuldade": 5,
+  "raciocinio": "Julgar cada item da lista.",
+  "enunciado": "Sem ordem judicial, o delegado pode obter da empresa telefônica o nome, o endereço e o conteúdo das mensagens do investigado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 da Lei 12.850/2013 só libera a qualificação pessoal, a filiação e o endereço. O conteúdo das mensagens depende de ordem judicial.",
+  "pegadinha": "Aceitar a lista por causa dos dois primeiros itens.",
+  "conhecimento": "Sem juiz: só o cadastro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-09-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Obstrução de ações",
+  "dificuldade": 5,
+  "raciocinio": "Ler o verbo do crime: ordenar.",
+  "enunciado": "O preso que ordena a outro que ameace uma testemunha, para atrapalhar o processo contra a organização, comete crime mesmo sem executar a ameaça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 21-A da Lei 12.850/2013, incluído em 2025, pune quem solicita, com promessa de vantagem, ou ordena a violência ou a grave ameaça. A pena é de 4 a 12 anos e multa.",
+  "pegadinha": "Punir só quem fez a ameaça.",
+  "conhecimento": "Ordenar já é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-10-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Afastamento do servidor",
+  "dificuldade": 5,
+  "raciocinio": "Separar medida cautelar de condenação.",
+  "enunciado": "O juiz pode afastar do cargo o funcionário suspeito de integrar organização criminosa, com suspensão do salário durante a investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 5º, da Lei 12.850/2013 permite o afastamento cautelar sem prejuízo da remuneração. A perda do cargo só vem com a condenação definitiva (§ 6º).",
+  "pegadinha": "Tratar o afastamento como punição.",
+  "conhecimento": "Afastamento cautelar: com salário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a05-10-2",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Organização criminosa",
+  "subassunto": "Presídio de segurança máxima",
+  "dificuldade": 5,
+  "raciocinio": "Ver a posição da pessoa e se há armas.",
+  "enunciado": "As lideranças de organizações criminosas que têm armas à disposição devem começar a cumprir a pena em estabelecimento penal de segurança máxima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 2º, § 8º, da Lei 12.850/2013, incluída pela Lei 13.964/2019. Ela vale para as lideranças de organizações armadas ou com armas à disposição.",
+  "pegadinha": "Estender a regra a todos os integrantes.",
+  "conhecimento": "Liderança de organização armada: segurança máxima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a11-02-1",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "Identidade do colaborador",
+  "dificuldade": 5,
+  "raciocinio": "Ver a forma da autorização.",
+  "enunciado": "Com autorização verbal do colaborador, a imprensa pode divulgar a identidade dele sem que haja crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 da Lei 12.850/2013 exige autorização prévia e por escrito. Revelar a identidade, fotografar ou filmar o colaborador sem ela leva à reclusão de 1 a 3 anos e multa.",
+  "pegadinha": "Aceitar a autorização dada só de boca.",
+  "conhecimento": "Autorização do colaborador: prévia e escrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-01-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Lesão contra policial",
+  "dificuldade": 5,
+  "raciocinio": "Ver a vítima, o serviço e o grau da lesão.",
+  "enunciado": "É hedionda a lesão corporal gravíssima causada, de propósito, a policial rodoviário federal em serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, I-A, da Lei 8.072/1990 inclui a lesão dolosa gravíssima e a lesão seguida de morte contra agentes dos arts. 142 e 144 da CF, no exercício da função ou em razão dela. A PRF está no art. 144.",
+  "pegadinha": "Achar que só o homicídio do policial é hediondo.",
+  "conhecimento": "Policial: lesão gravíssima ou com morte é hedionda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-02-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Lesão grave contra policial",
+  "dificuldade": 5,
+  "raciocinio": "Classificar a lesão antes de olhar a vítima.",
+  "enunciado": "A lesão corporal que deixa o policial rodoviário federal 40 dias sem poder trabalhar é crime hediondo, por ter sido praticada contra agente de segurança em serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A incapacidade por mais de 30 dias é lesão grave (art. 129, § 1º, do Código Penal), que está fora da lista. Só a gravíssima e a seguida de morte são hediondas.",
+  "pegadinha": "Igualar lesão grave e gravíssima.",
+  "conhecimento": "Lesão grave não é hedionda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-03-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Roubo com faca",
+  "dificuldade": 5,
+  "raciocinio": "Procurar uma das três situações.",
+  "enunciado": "O roubo praticado com faca por duas pessoas é hediondo, pois a Lei 8.072/1990 inclui o roubo cometido com arma ou em concurso de pessoas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lista traz o roubo com arma de fogo, com restrição da liberdade da vítima ou com resultado lesão grave ou morte (art. 1º, II). Arma branca e concurso de pessoas ficam de fora.",
+  "pegadinha": "Ler “arma” onde a lei diz “arma de fogo”.",
+  "conhecimento": "Roubo hediondo: arma de fogo, restrição de liberdade, lesão grave ou morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-04-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Latrocínio tentado",
+  "dificuldade": 5,
+  "raciocinio": "Dar nome ao crime e lembrar do “tentado”.",
+  "enunciado": "Atirar no motorista para levar a carga, sem conseguir matá-lo nem roubar nada, é crime hediondo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O fato é tentativa de latrocínio. O art. 1º da Lei 8.072/1990 alcança os crimes da lista consumados ou tentados.",
+  "pegadinha": "Exigir a morte ou a subtração para haver hediondez.",
+  "conhecimento": "Tentado também é hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-05-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Homicídio qualificado-privilegiado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há privilégio no caso.",
+  "enunciado": "O homicídio cometido com emboscada é sempre hediondo, mesmo quando se reconhece que o autor agiu sob violenta emoção, logo após injusta provocação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O privilégio pode existir junto com a emboscada, que é qualificadora objetiva. Para o STJ, o homicídio qualificado-privilegiado não é hediondo, pois essa figura não está na lista da Lei 8.072/1990.",
+  "pegadinha": "Olhar só a qualificadora.",
+  "conhecimento": "Qualificado-privilegiado não é hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-06-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Furto com explosivo",
+  "dificuldade": 5,
+  "raciocinio": "Ver o meio usado no furto.",
+  "enunciado": "Furtar o dinheiro de caixa eletrônico com explosivo que causa perigo comum é hediondo, mas o furto com arrombamento da porta não é.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O furto com explosivo (art. 155, § 4º-A, do Código Penal) entrou na lista com a Lei 13.964/2019. O rompimento de obstáculo é só uma qualificadora do furto.",
+  "pegadinha": "Achar que furto nunca é hediondo.",
+  "conhecimento": "Furto hediondo: com explosivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-07-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Tráfico privilegiado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve a redução do § 4º.",
+  "enunciado": "O tráfico com a redução de pena do § 4º do art. 33 da Lei de Drogas continua equiparado a hediondo para a progressão de regime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, § 5º, da LEP diz que esse tráfico não é hediondo nem equiparado. O STF já tinha a mesma posição.",
+  "pegadinha": "Aplicar a regra geral do tráfico.",
+  "conhecimento": "Tráfico privilegiado: fora da hediondez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-08-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Liberdade provisória",
+  "dificuldade": 5,
+  "raciocinio": "Procurar os requisitos da preventiva.",
+  "enunciado": "O preso em flagrante por extorsão mediante sequestro não pode pagar fiança, mas pode receber liberdade provisória se não houver motivo para a preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 8.072/1990 proíbe a fiança, a anistia, a graça e o indulto (art. 2º). A proibição da liberdade provisória saiu do texto com a Lei 11.464/2007.",
+  "pegadinha": "Confundir “sem fiança” com “sem liberdade”.",
+  "conhecimento": "Inafiançável não quer dizer preso até o fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-09-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Prisão temporária",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o crime é hediondo.",
+  "enunciado": "Na extorsão mediante sequestro, a prisão temporária dura cinco dias, prorrogáveis por mais cinco em caso de extrema e comprovada necessidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos crimes hediondos e equiparados, o prazo é de 30 dias, prorrogável por igual período (art. 2º, § 4º, da Lei 8.072/1990). Os 5 dias são da regra geral da Lei 7.960/1989.",
+  "pegadinha": "Usar o prazo comum.",
+  "conhecimento": "Hediondo: 30 mais 30.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-10-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Regime inicial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que cada pena é individual.",
+  "enunciado": "O juiz não pode fixar o regime inicial fechado só porque o crime é hediondo; precisa olhar a pena e as circunstâncias do caso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF declarou inconstitucional o regime inicial fechado obrigatório, por ferir a individualização da pena. Valem as regras dos arts. 33 e 59 do Código Penal.",
+  "pegadinha": "Seguir o texto da lei sem conhecer a decisão do STF.",
+  "conhecimento": "Hediondo não obriga regime fechado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-11-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Progressão do reincidente",
+  "dificuldade": 5,
+  "raciocinio": "Ver a data do crime e a reincidência.",
+  "enunciado": "O condenado por roubo com arma de fogo cometido em dezembro de 2026, já condenado antes por estupro, progride de regime após cumprir 60% da pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, VII, da LEP, na redação de 2026, exige 80% do reincidente em crime hediondo ou equiparado. Os dois crimes são hediondos. O percentual de 60% é da regra anterior.",
+  "pegadinha": "Usar o percentual antigo.",
+  "conhecimento": "Reincidente em hediondo, regra nova: 80%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-12-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Progressão e lei mais grave",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a data do fato com a da lei.",
+  "enunciado": "A regra de progressão mais dura, criada em 2026, não alcança quem praticou o crime hediondo antes dela, mesmo que a pena só comece a ser cumprida depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A progressão tem natureza penal, e a lei mais grave não volta no tempo (art. 5º, XL, da CF). Vale a lei da data do crime, e não a do início da pena.",
+  "pegadinha": "Olhar a data em que a pena começou.",
+  "conhecimento": "Conta a data do crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-13-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Associação e delação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o tamanho do benefício.",
+  "enunciado": "Na associação criminosa formada para crimes hediondos, o participante que denuncia o grupo e permite o seu desmantelamento fica isento de pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, parágrafo único, da Lei 8.072/1990 prevê redução da pena de 1/3 a 2/3, e não isenção. A associação, nesse caso, tem pena de 3 a 6 anos.",
+  "pegadinha": "Trocar a redução pela isenção.",
+  "conhecimento": "Delator do grupo: menos 1/3 a 2/3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-07-14-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Sequestro de menor",
+  "dificuldade": 5,
+  "raciocinio": "Ver a idade da vítima.",
+  "enunciado": "Manter adolescente de 16 anos trancada no baú de um caminhão, privada da liberdade, é crime hediondo desde 2024.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.811/2024 incluiu na lista o sequestro e cárcere privado contra menor de 18 anos (art. 148, § 1º, IV, do Código Penal). Contra adulto, esse crime não é hediondo.",
+  "pegadinha": "Esquecer que a idade da vítima muda a resposta.",
+  "conhecimento": "Sequestro hediondo: vítima menor de 18 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-018-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Fiança e liberdade",
+  "dificuldade": 5,
+  "raciocinio": "Separar fiança de liberdade provisória.",
+  "enunciado": "A proibição de fiança nos crimes hediondos obriga o juiz a manter preso o acusado até o fim do processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei veda a fiança, e não a liberdade provisória. Sem os requisitos da preventiva (art. 312 do CPP), o acusado responde solto, sem pagar fiança.",
+  "pegadinha": "Tirar da falta de fiança uma prisão automática.",
+  "conhecimento": "Sem fiança, mas com liberdade possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-019-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Rol taxativo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar o crime na lista, sem julgar a crueldade.",
+  "enunciado": "Um crime muito grave, mas fora da lista da Lei 8.072/1990, não pode ser tratado como hediondo por decisão do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O rol é taxativo: só a lei diz quais crimes são hediondos ou equiparados. Não cabe analogia contra o acusado.",
+  "pegadinha": "Medir a hediondez pela gravidade do caso.",
+  "conhecimento": "Fora da lista, não é hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pen-020-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Equiparados",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três nomes.",
+  "enunciado": "São equiparados a hediondos a tortura, o tráfico de drogas e o racismo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os equiparados são a tortura, o tráfico de drogas e o terrorismo (art. 5º, XLIII, da CF e art. 2º da Lei 8.072/1990). O racismo é inafiançável e imprescritível, mas não é equiparado a hediondo.",
+  "pegadinha": "Trocar o terrorismo pelo racismo.",
+  "conhecimento": "3T: tortura, tráfico e terrorismo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-01-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Roubo com arma de uso permitido",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a arma é de fogo.",
+  "enunciado": "O roubo com revólver de uso permitido é hediondo, ainda que ninguém fique ferido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, II, “b”, da Lei 8.072/1990 inclui o roubo com arma de fogo de uso permitido, restrito ou proibido. A lesão grave e a morte são outra hipótese da lista.",
+  "pegadinha": "Exigir arma restrita ou vítima ferida.",
+  "conhecimento": "Roubo com qualquer arma de fogo: hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-02-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Parente por afinidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver o cargo do parente e o tipo de parentesco.",
+  "enunciado": "A lesão gravíssima contra o cunhado de um policial rodoviário federal, por causa do cargo deste, é hedionda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para os policiais, a lei protege cônjuge, companheiro e parente consanguíneo até o terceiro grau. O cunhado é parente por afinidade, que só está incluído para autoridades como juízes e membros do MP.",
+  "pegadinha": "Aplicar ao policial a regra das outras autoridades.",
+  "conhecimento": "Policial: só parente de sangue, além do cônjuge ou companheiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-03-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Grupo de extermínio",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a atividade típica de extermínio.",
+  "enunciado": "O homicídio simples pode ser hediondo quando praticado em atividade típica de grupo de extermínio, mesmo por uma única pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 1º, I, da Lei 8.072/1990: “ainda que cometido por um só agente”. Fora dessa situação, só o homicídio qualificado é hediondo.",
+  "pegadinha": "Achar que o simples nunca é hediondo.",
+  "conhecimento": "Homicídio simples hediondo: grupo de extermínio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-04-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Indulto",
+  "dificuldade": 5,
+  "raciocinio": "Ler a CF junto com a Lei 8.072/1990.",
+  "enunciado": "O condenado por estupro não pode receber anistia nem graça, mas pode ser beneficiado pelo indulto, que a CF não cita na sua proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 8.072/1990 proíbe expressamente o indulto nos crimes hediondos (art. 2º, I). O STF aceita essa vedação, pois entende que a graça da CF inclui o indulto.",
+  "pegadinha": "Parar no texto da CF.",
+  "conhecimento": "Hediondo: sem anistia, graça, indulto e fiança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-05-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Regime semiaberto",
+  "dificuldade": 5,
+  "raciocinio": "Usar a pena e a primariedade.",
+  "enunciado": "A condenada primária a seis anos por crime hediondo, com circunstâncias favoráveis, pode começar a cumprir a pena no regime semiaberto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF afastou o regime inicial fechado obrigatório. Pelo art. 33 do Código Penal, a pena acima de 4 e até 8 anos permite o semiaberto a quem não é reincidente.",
+  "pegadinha": "Ligar crime hediondo a regime fechado.",
+  "conhecimento": "Mais de 4 até 8 anos: cabe semiaberto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-06-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Prorrogação da temporária",
+  "dificuldade": 5,
+  "raciocinio": "Procurar quem decide e por qual motivo.",
+  "enunciado": "A prisão temporária por crime hediondo pode ser prorrogada por mais 30 dias sempre que o delegado pedir, sem outra exigência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 4º, da Lei 8.072/1990 exige extrema e comprovada necessidade, e quem decide é o juiz. O prazo de 30 dias, prorrogável por igual período, está certo.",
+  "pegadinha": "Aceitar a frase por causa dos 30 dias.",
+  "conhecimento": "Prorrogar: juiz e extrema necessidade comprovada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-07-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Comércio ilegal de arma",
+  "dificuldade": 5,
+  "raciocinio": "Ver se é porte ou comércio.",
+  "enunciado": "O comércio ilegal de arma de fogo é hediondo mesmo que as armas sejam de uso permitido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, parágrafo único, III, da Lei 8.072/1990 cita o crime do art. 17 do Estatuto do Desarmamento sem distinguir o tipo de arma. O tráfico internacional de arma segue a mesma regra.",
+  "pegadinha": "Exigir arma de uso restrito ou proibido.",
+  "conhecimento": "Vender arma ilegalmente: hediondo com qualquer arma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-08-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Pena da associação",
+  "dificuldade": 5,
+  "raciocinio": "Ver que crimes o grupo quer praticar.",
+  "enunciado": "A associação criminosa formada para praticar extorsões mediante sequestro tem pena de três a seis anos, maior que a da associação comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º da Lei 8.072/1990 fixa essa pena quando o grupo busca crimes hediondos, tortura, tráfico ou terrorismo. A pena comum do art. 288 do Código Penal é de 1 a 3 anos.",
+  "pegadinha": "Usar a pena do Código Penal.",
+  "conhecimento": "Associação para hediondos: 3 a 6 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-09-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Extorsão e tráfico de pessoas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição de cada crime.",
+  "enunciado": "São hediondos a extorsão simples, praticada só com grave ameaça, e o tráfico de pessoas contra vítima adulta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A extorsão só é hedionda quando há restrição da liberdade da vítima, lesão corporal ou morte. O tráfico de pessoas só entra na lista quando a vítima é criança ou adolescente.",
+  "pegadinha": "Reconhecer o nome do crime e esquecer a condição.",
+  "conhecimento": "Alguns crimes só são hediondos em certas formas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-09-2",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Tentativa de estupro de vulnerável",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do caput do art. 1º.",
+  "enunciado": "A tentativa de estupro de vulnerável é crime hediondo, assim como o estupro de vulnerável consumado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O estupro de vulnerável está no art. 1º, VI, da Lei 8.072/1990, e o caput alcança os crimes consumados ou tentados. A tentativa diminui a pena, mas não retira a hediondez.",
+  "pegadinha": "Achar que a tentativa tira o crime da lista.",
+  "conhecimento": "Consumado ou tentado: hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a01-10-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Progressão do primário",
+  "dificuldade": 5,
+  "raciocinio": "Ver a data do crime.",
+  "enunciado": "O primário condenado por crime hediondo sem morte, cometido em dezembro de 2026, progride de regime ao cumprir 40% da pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, V, da LEP, na redação de 2026, exige ao menos 70% da pena. Também são exigidos boa conduta e exame criminológico. O percentual de 40% é da regra anterior.",
+  "pegadinha": "Usar o percentual antigo.",
+  "conhecimento": "Primário em hediondo, regra nova: 70%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a11-09-1",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Apelar em liberdade",
+  "dificuldade": 5,
+  "raciocinio": "Julgar as duas partes da frase.",
+  "enunciado": "O condenado por crime hediondo não pode apelar em liberdade, e o terrorismo fica fora das vedações da Lei 8.072/1990.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O juiz decide, com fundamentação, se o réu pode apelar em liberdade (art. 2º, § 3º). O terrorismo está entre os equiparados e recebe as mesmas vedações do art. 2º.",
+  "pegadinha": "Achar que ter lei própria afasta as vedações.",
+  "conhecimento": "Apelar solto: o juiz decide e fundamenta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-leg-a11-09-2",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Presídios federais",
+  "dificuldade": 5,
+  "raciocinio": "Procurar as duas condições.",
+  "enunciado": "A União deve manter presídios de segurança máxima para condenados de alta periculosidade cuja permanência em presídio estadual ponha em risco a ordem pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 3º da Lei 8.072/1990. Ela olha o perigo da permanência do condenado no presídio estadual para a ordem ou a incolumidade pública.",
+  "pegadinha": "Achar que todo condenado por crime hediondo vai para presídio federal.",
+  "conhecimento": "Presídio federal: alta periculosidade e risco à ordem pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-01-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Integrantes do Susp",
+  "dificuldade": 5,
+  "raciocinio": "Ver se é órgão de atuação ou de direção.",
+  "enunciado": "Pela Lei 13.675/2018, a Polícia Rodoviária Federal é integrante estratégica do Susp, ao lado dos Conselhos de Segurança Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF é integrante operacional (art. 9º, § 2º). Os estratégicos são os entes federativos, por seus Poderes Executivos, e os Conselhos de Segurança Pública e Defesa Social (§ 1º).",
+  "pegadinha": "Trocar estratégico por operacional.",
+  "conhecimento": "Estratégico planeja; operacional atua.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-02-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Separar a lista do art. 9º da lista do art. 21.",
+  "enunciado": "O Ministério Público não é integrante do Susp, embora tenha representante nos Conselhos de Segurança Pública e Defesa Social.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista do art. 9º, § 2º, da Lei 13.675/2018 traz polícias, guardas municipais e agentes de trânsito, entre outros, mas não o MP. O lugar dele é nos Conselhos (art. 21).",
+  "pegadinha": "Confundir a vaga no Conselho com fazer parte do Susp.",
+  "conhecimento": "MP: no Conselho, sim; no Susp, não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-03-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Competência dos Conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Procurar verbos de ordem ou de punição.",
+  "enunciado": "O Conselho Estadual de Segurança Pública pode obrigar a polícia a mudar a escala de serviço e punir o comandante que se recusar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A competência dos Conselhos é consultiva, sugestiva e de acompanhamento social (art. 20, § 2º, da Lei 13.675/2018). Eles recomendam providências, mas não mandam nem punem.",
+  "pegadinha": "Dar ao Conselho o poder de chefe.",
+  "conhecimento": "Conselho recomenda; não ordena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-04-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Mandato nos Conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Contar os mandatos seguidos.",
+  "enunciado": "O representante já eleito duas vezes seguidas para Conselho de Segurança Pública não pode concorrer a um terceiro mandato seguido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O mandato é de 2 anos, e a Lei 13.675/2018 só permite uma recondução ou reeleição (art. 21, § 3º). Com duas eleições seguidas, o limite acabou.",
+  "pegadinha": "Contar a primeira eleição como se não valesse.",
+  "conhecimento": "2 anos, mais uma única reeleição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-05-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Local de atuação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a competência e a integração.",
+  "enunciado": "No Susp, a PRF só pode atuar em rodovias e estradas federais, sendo proibida a sua presença em terminal rodoviário municipal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 16 da Lei 13.675/2018 permite atuar em vias urbanas, rodovias e terminais, entre outros locais, inclusive municipais. Cada órgão age nas suas competências e integrado ao órgão local.",
+  "pegadinha": "Ver na rodovia federal o único lugar possível.",
+  "conhecimento": "Susp: atua em outros locais, com integração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-06-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Registro de ocorrência",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Susp integra os órgãos.",
+  "enunciado": "A delegacia não pode recusar o registro de ocorrência feito em posto da PRF e obrigar a vítima a registrar tudo de novo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.675/2018 prevê a aceitação mútua de registro de ocorrência policial entre os órgãos do Susp (art. 10, III).",
+  "pegadinha": "Achar que só vale o registro da delegacia.",
+  "conhecimento": "Registro de um órgão vale para o outro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-07-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Aferição de metas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a forma de apurar foi informada.",
+  "enunciado": "Na aferição das metas da polícia judiciária, os crimes esclarecidos por flagrante e os esclarecidos por investigação podem ser somados em um número só, sem distinção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 2º, da Lei 13.675/2018 manda distinguir as autorias obtidas por prisão em flagrante das que resultaram de investigação. Assim se mede o trabalho de investigar.",
+  "pegadinha": "Achar que só importa o total.",
+  "conhecimento": "Flagrante e investigação: contas separadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-08-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Política Nacional de Segurança",
+  "subassunto": "Princípios e diretrizes",
+  "dificuldade": 5,
+  "raciocinio": "Princípio é valor; diretriz é caminho de ação.",
+  "enunciado": "Na Lei 13.675/2018, o atendimento imediato ao cidadão é princípio, e o uso comedido e proporcional da força é diretriz da política nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário: o uso comedido e proporcional da força é princípio (art. 4º), e o atendimento imediato ao cidadão é diretriz (art. 5º).",
+  "pegadinha": "Aceitar a frase porque os dois itens estão na lei.",
+  "conhecimento": "Força proporcional: princípio. Atendimento imediato: diretriz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-09-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Política Nacional de Segurança",
+  "subassunto": "Dever e responsabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Comparar com o art. 144 da CF.",
+  "enunciado": "A segurança pública é dever do Estado e responsabilidade de todos, cabendo a cada ente agir nos limites das suas competências.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 13.675/2018 repete a ideia do art. 144 da CF e inclui a União, os Estados e os Municípios, cada um nas suas atribuições.",
+  "pegadinha": "Achar que a segurança é só dos Estados.",
+  "conhecimento": "Dever do Estado, responsabilidade de todos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-10-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Política Nacional de Segurança",
+  "subassunto": "Política municipal",
+  "dificuldade": 5,
+  "raciocinio": "Ver a lista de entes do art. 3º.",
+  "enunciado": "O Município não pode criar a sua própria política de segurança pública, pois a Lei 13.675/2018 reservou essa tarefa à União e aos Estados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º da lei atribui também aos Municípios a criação das suas políticas. Eles devem observar as diretrizes da política nacional.",
+  "pegadinha": "Esquecer o papel do Município na prevenção.",
+  "conhecimento": "Cada ente faz a sua política, com as diretrizes nacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-11-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Operações combinadas",
+  "dificuldade": 5,
+  "raciocinio": "Procurar quem planeja a operação.",
+  "enunciado": "Nas operações combinadas do Susp, o planejamento e a coordenação são feitos em conjunto pelos órgãos participantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 10, § 3º, da Lei 13.675/2018. Podem participar também órgãos que não são da segurança pública, como os de fiscalização (§ 2º).",
+  "pegadinha": "Supor que um só órgão comanda os demais.",
+  "conhecimento": "Operação combinada: coordenação conjunta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-12-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Política Nacional de Segurança",
+  "subassunto": "Sinesp",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar do nome completo do sistema.",
+  "enunciado": "O Sinesp reúne só dados de ocorrências policiais, ficando as informações prisionais e de rastreamento de armas em sistemas sem ligação com ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Sinesp reúne informações de segurança pública, prisionais, de rastreabilidade de armas e munições, de material genético, de digitais e de drogas (art. 8º da Lei 13.675/2018).",
+  "pegadinha": "Reduzir o Sinesp a um banco de boletins.",
+  "conhecimento": "Sinesp: ocorrências, presos, armas, genética, digitais e drogas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-13-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Composição dos Conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Pensar no papel de acompanhamento social.",
+  "enunciado": "Os Conselhos de Segurança Pública e Defesa Social contam com representantes da OAB, da Defensoria Pública e de entidades de profissionais de segurança pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 21 da Lei 13.675/2018 inclui ainda os órgãos do Susp, o Judiciário, o MP e entidades da sociedade ligadas ao tema. A ideia é reunir visões diferentes.",
+  "pegadinha": "Achar que só policiais participam.",
+  "conhecimento": "Conselho reúne órgãos, Justiça e sociedade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-08-14-1",
+  "materia": "especial",
+  "aula": "especial-08",
+  "topico": "Susp",
+  "subassunto": "Criação dos Conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Ver em que fase o decreto aparece.",
+  "enunciado": "O governador pode criar por decreto o Conselho Estadual de Segurança Pública e Defesa Social, sem passar pelo Legislativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A criação depende de proposta do chefe do Executivo enviada ao Poder Legislativo (art. 20 da Lei 13.675/2018). O ato do Executivo serve para regulamentar o funcionamento (§ 6º).",
+  "pegadinha": "Confundir criar com regulamentar.",
+  "conhecimento": "Cria com o Legislativo; regulamenta por ato do Executivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-01-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional de Segurança",
+  "subassunto": "Plano estadual",
+  "dificuldade": 5,
+  "raciocinio": "Ligar o prazo à perda do repasse.",
+  "enunciado": "O Estado que não elabora o seu plano de segurança pública em até dois anos da publicação do plano nacional pode ficar sem recursos da União para ações da área.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a consequência prevista no art. 22, § 5º, da Lei 13.675/2018. A regra vale também para os Municípios.",
+  "pegadinha": "Achar que o prazo não tem consequência.",
+  "conhecimento": "Sem plano em 2 anos: sem recurso federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-02-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional de Segurança",
+  "subassunto": "Prazos",
+  "dificuldade": 5,
+  "raciocinio": "Guardar a ordem 10, 5 e 1.",
+  "enunciado": "O Plano Nacional de Segurança Pública dura cinco anos, e as conferências que debatem as suas diretrizes ocorrem a cada dez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário: o plano dura 10 anos (art. 22, § 2º, da Lei 13.675/2018), e as conferências são feitas a cada 5 (art. 45). As avaliações são anuais (art. 23).",
+  "pegadinha": "Trocar os dois prazos.",
+  "conhecimento": "Plano 10, conferência 5, avaliação 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-03-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional de Segurança",
+  "subassunto": "Integração com outras áreas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a ação ajuda a prevenir o crime.",
+  "enunciado": "O plano municipal de segurança pública pode incluir melhorias na iluminação pública e ações de esporte e cultura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.675/2018 manda integrar aos planos ações de saúde, educação, cultura, desporto e lazer (art. 24, II). Ela cita o reforço da iluminação pública como exemplo de prevenção (art. 24, XII).",
+  "pegadinha": "Reduzir segurança a policiamento.",
+  "conhecimento": "Segurança também se faz com prevenção social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-04-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Controle e transparência",
+  "subassunto": "Ouvidoria e corregedoria",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a tarefa é ouvir ou apurar.",
+  "enunciado": "A ouvidoria que recebe reclamação contra policial deve abrir o processo disciplinar e aplicar a punição cabível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ouvidoria recebe, trata e encaminha a reclamação, garantindo a resposta ao cidadão (art. 34 da Lei 13.675/2018). Apurar a responsabilidade funcional é tarefa da corregedoria (art. 33).",
+  "pegadinha": "Juntar ouvir e punir no mesmo órgão.",
+  "conhecimento": "Ouvidoria ouve; corregedoria apura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-05-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Sinesp",
+  "subassunto": "Falta de atualização",
+  "dificuldade": 5,
+  "raciocinio": "Separar o efeito para o ente e para o servidor.",
+  "enunciado": "O ente que deixa de atualizar os seus dados no Sinesp pode perder recursos da União, e o agente que se omitiu responde administrativamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas consequências estão no art. 37, §§ 2º e 4º, da Lei 13.675/2018. O ente também pode ficar impedido de celebrar parcerias com a União.",
+  "pegadinha": "Pensar que só o ente ou só o agente responde.",
+  "conhecimento": "Sinesp parado: ente sem verba e agente responsável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-06-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Sinesp",
+  "subassunto": "Violência contra a mulher",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da mudança de 2024.",
+  "enunciado": "O Sinesp não trata de violência doméstica contra a mulher, pois esses dados ficam em registro próprio, sem integração com ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.899/2024 incluiu esse enfrentamento entre os objetivos do Sinesp (art. 35, VI, da Lei 13.675/2018). Também previu a interoperabilidade com o registro unificado sobre violência contra as mulheres.",
+  "pegadinha": "Achar que ter registro próprio impede a integração.",
+  "conhecimento": "Sinesp conversa com o registro de violência contra a mulher.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-07-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Sinesp",
+  "subassunto": "Vitimização de profissionais",
+  "dificuldade": 5,
+  "raciocinio": "Procurar “inclusive fora do horário de trabalho”.",
+  "enunciado": "O policial ferido em assalto durante a folga entra nos dados de vitimização dos profissionais de segurança pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde a Lei 14.531/2023, o Sinesp registra a vitimização desses profissionais inclusive fora do horário de trabalho (art. 36, VI, da Lei 13.675/2018). O Pró-Vida publica os dados todo ano.",
+  "pegadinha": "Contar só o que ocorre em serviço.",
+  "conhecimento": "Vitimização: em serviço e na folga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-08-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Valorização profissional",
+  "subassunto": "Identidade funcional",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei limita o território.",
+  "enunciado": "A identidade funcional do policial tem fé pública só no Estado em que ele está lotado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 43 da Lei 13.675/2018 dá fé pública e validade em todo o território nacional aos documentos de identificação funcional dos profissionais de segurança pública.",
+  "pegadinha": "Ligar o documento ao local de lotação.",
+  "conhecimento": "Funcional: fé pública em todo o País.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-09-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Valorização profissional",
+  "subassunto": "Matriz curricular nacional",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a ressalva das peculiaridades.",
+  "enunciado": "A matriz curricular nacional deve ser observada nos cursos de formação policial, respeitadas as peculiaridades de cada instituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 39 da Lei 13.675/2018 inclui cursos de ingresso, aperfeiçoamento, atualização, capacitação e especialização, presenciais ou a distância. A matriz se baseia nos direitos humanos.",
+  "pegadinha": "Ler a matriz como um curso igual para todos.",
+  "conhecimento": "Matriz: base comum, com adaptação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-10-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Valorização profissional",
+  "subassunto": "Rede EaD e Renaesp",
+  "dificuldade": 5,
+  "raciocinio": "Usar o nome: EaD é ensino a distância.",
+  "enunciado": "A Renaesp é a escola virtual que oferece cursos a distância aos profissionais, e a Rede EaD-Senasp reúne universidades que oferecem pós-graduação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário: a Rede EaD-Senasp é a escola virtual (art. 41 da Lei 13.675/2018), e a Renaesp reúne instituições de ensino superior (art. 40).",
+  "pegadinha": "Trocar os dois programas.",
+  "conhecimento": "EaD-Senasp: virtual. Renaesp: ensino superior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-11-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional de Segurança",
+  "subassunto": "Escolha de avaliadores",
+  "dificuldade": 5,
+  "raciocinio": "Contar os graus: pai, avô, tio.",
+  "enunciado": "O sobrinho do titular do órgão avaliado não pode ser designado avaliador do Plano Nacional de Segurança Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32, parágrafo único, da Lei 13.675/2018 proíbe designar quem tem parentesco até o terceiro grau com titulares ou servidores do órgão avaliado. Tio e sobrinho são parentes de terceiro grau.",
+  "pegadinha": "Errar a conta do grau de parentesco.",
+  "conhecimento": "Sobrinho: terceiro grau, vedado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-12-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional de Segurança",
+  "subassunto": "Participação na avaliação",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem participa e quem acompanha.",
+  "enunciado": "A avaliação do Plano Nacional de Segurança Pública é feita só pelo Executivo, e o Legislativo recebe o resultado pronto, sem acompanhar o processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Participam representantes do Legislativo, do Executivo, do Judiciário, do MP, da Defensoria e dos Conselhos (art. 29 da Lei 13.675/2018). O Legislativo acompanha as avaliações do seu ente (art. 30).",
+  "pegadinha": "Achar que quem executa avalia sozinho.",
+  "conhecimento": "Avaliação com vários Poderes e os Conselhos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-13-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Sinesp",
+  "subassunto": "Convênio com o Judiciário",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o objeto e o sigilo.",
+  "enunciado": "O ministério responsável pela segurança pública pode firmar convênio com tribunal de justiça para integrar dados voltados à prevenção e à repressão da violência, respeitado o sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, § 3º, da Lei 13.675/2018 autoriza convênios com o Judiciário, com o MP e com órgãos do Executivo fora do Susp. O objeto principal deve ser prevenir e reprimir a violência.",
+  "pegadinha": "Achar que a separação dos Poderes impede o convênio.",
+  "conhecimento": "Convênio de dados: permitido, com sigilo protegido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-especial-09-14-1",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional de Segurança",
+  "subassunto": "Prioridades",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei põe uma acima da outra.",
+  "enunciado": "Na elaboração do Plano Nacional, a fiscalização de fronteiras tem prioridade sobre as ações de prevenção à criminalidade, que ficam em segundo plano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.675/2018 dá prioridade às duas: ações preventivas e fiscalizatórias em divisas, fronteiras, portos e aeroportos (art. 22, IV) e ações de prevenção à criminalidade (§ 3º).",
+  "pegadinha": "Criar uma ordem que a lei não criou.",
+  "conhecimento": "Fronteira e prevenção: as duas são prioridade.",
+  "origem": "inedita"
  }
 ];

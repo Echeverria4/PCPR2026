@@ -1923,5 +1923,905 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Confundir “3/10 continuaram ocorrendo” com “redução de 3/10”, ou somar 3/10 + 1/3 diretamente, gera 80 ou 95 casos evitados em vez de 120.",
   "conhecimento": "Em reduções sucessivas, distinga com precisão quando o enunciado informa a fração que permanece daquela que foi eliminada.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-01-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples",
+  "subassunto": "Mudança da equipe no meio do serviço",
+  "dificuldade": 5,
+  "raciocinio": "Calcule os dias restantes pela proporção inversa após a saída dos agentes e some os 6 dias iniciais ao resultado.",
+  "enunciado": "Considere que 15 agentes, atuando no mesmo ritmo individual, concluiriam uma auditoria operacional em 18 dias. Se, após exatamente 6 dias de trabalho, 5 agentes forem remanejados para outra missão e os demais mantiverem o mesmo rendimento diário, então o prazo total para a conclusão completa da auditoria, contado desde o início, será inferior a 23 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A auditoria completa exige 15 × 18 = 270 agente-dias de trabalho. Nos 6 primeiros dias, os 15 agentes cumpriram 15 × 6 = 90 agente-dias, restando 180 agente-dias de serviço. Com a saída de 5 agentes, sobram 10 agentes, que levam 180 ÷ 10 = 18 dias para finalizar o restante. Somando os 6 dias iniciais aos 18 finais, o prazo total chega a 24 dias, que não é inferior a 23 dias.",
+  "pegadinha": "Parar nos 18 dias finais ou somar apenas um terço aos 12 dias restantes (o que daria 22 dias), esquecendo que reduzir a equipe em um terço aumenta o tempo restante em metade.",
+  "conhecimento": "Quando a equipe muda no meio da tarefa, aplica-se a proporção inversa apenas ao serviço restante e soma-se o tempo já decorrido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-01-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples",
+  "subassunto": "Reforço de equipe para cumprir prazo restante",
+  "dificuldade": 5,
+  "raciocinio": "Compare o serviço restante com o já executado e o tempo restante com o já gasto para achar o total de agentes, subtraindo depois os 12 iniciais.",
+  "enunciado": "Uma equipe de 12 agentes deveria concluir uma vistoria em 15 dias, mantendo ritmo constante. Se, passados 6 dias de trabalho, apenas dois sétimos da vistoria tiverem sido realizados, então, mantido o rendimento individual observado, o acréscimo necessário para finalizar o serviço exatamente no prazo inicialmente previsto será inferior a 9 novos agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos 6 primeiros dias, os 12 agentes acumularam 12 × 6 = 72 agente-dias para executar dois sétimos da vistoria, o que equivale a 36 agente-dias por sétimo. Para os cinco sétimos restantes, serão necessários 5 × 36 = 180 agente-dias nos 9 dias que ainda faltam do prazo. Dividindo 180 por 9, chega-se a 20 agentes no total. Como 12 já atuam na equipe, bastam 20 − 12 = 8 novos agentes, quantidade inferior a 9.",
+  "pegadinha": "Confundir o total de agentes necessários (20) com o acréscimo de novos agentes (8) e descartar a afirmação por achar o patamar de 9 muito baixo.",
+  "conhecimento": "Para cumprir um prazo com atraso acumulado, calcula-se a equipe total necessária para o saldo de serviço e desconta-se o efetivo já alocado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-02-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Grandezas com sentidos diferentes e eficiência",
+  "dificuldade": 5,
+  "raciocinio": "Converta as 4 máquinas mais eficientes em máquinas-padrão (4 × 1,25 = 5) e relacione máquinas e horas de forma inversa aos dias, e quilômetros de forma direta.",
+  "enunciado": "Em um serviço de sinalização rodoviária, 6 máquinas idênticas, operando 8 horas por dia, pintam 16 km de faixas em 5 dias. Se forem empregadas 4 máquinas com eficiência 25% superior à das anteriores, operando 6 horas por dia, o tempo necessário para pintar 22 km de faixas será inferior a 12 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No cenário inicial, o serviço consome 6 × 8 × 5 = 240 máquina-horas para 16 km, ou seja, 15 máquina-horas por quilômetro. Para pintar 22 km, serão precisas 22 × 15 = 330 máquina-horas padrão. Como as 4 novas máquinas têm eficiência 25% maior, elas equivalem a 4 × 1,25 = 5 máquinas padrão, entregando 5 × 6 = 30 máquina-horas por dia. Assim, o serviço leva 330 ÷ 30 = 11 dias, tempo inferior a 12 dias.",
+  "pegadinha": "Desconsiderar o ganho de 25% na eficiência ou aplicá-lo como grandeza direta aos dias, o que levaria a 13,75 dias ou 17,1875 dias.",
+  "conhecimento": "Eficiência maior reduz o tempo necessário, sendo inversamente proporcional aos dias na regra de três composta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-02-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Cálculo da jornada diária com sentidos mistos",
+  "dificuldade": 5,
+  "raciocinio": "Isole as horas por dia comparando cada grandeza separadamente: menos máquinas exigem mais horas, mais quilômetros exigem mais horas e mais dias exigem menos horas.",
+  "enunciado": "Considere que 10 máquinas iguais, operando 6 horas por dia, pintam 12 km de faixas rodoviárias em 5 dias. Nessas condições, para que 6 dessas máquinas pintem 15 km de faixas em 8 dias, mantendo-se o mesmo ritmo operacional, cada máquina precisará trabalhar mais de 8 horas por dia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As 10 máquinas acumulam 10 × 6 × 5 = 300 máquina-horas para pintar 12 km, resultando em 25 máquina-horas por quilômetro. Para 15 km, serão necessárias 15 × 25 = 375 máquina-horas. Como 6 máquinas operarão por 8 dias (48 máquina-dias), a jornada diária será de 375 ÷ 48 = 7,8125 horas, que corresponde a 7 horas, 48 minutos e 45 segundos. Esse valor fica abaixo de 8 horas por dia.",
+  "pegadinha": "Estimar o resultado por aproximação sem fechar a conta exata, já que 7,8125 horas fica muito próximo do limite de 8 horas, ou inverter a razão dos dias.",
+  "conhecimento": "Na regra de três composta, a jornada diária é inversamente proporcional ao número de máquinas e de dias, e diretamente proporcional à produção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-03-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Consumo de frota com redução de veículos",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia 3 viaturas do total inicial (ficam 12) e multiplique o consumo pelas razões diretas de viaturas, horas diárias e dias.",
+  "enunciado": "Uma frota de 15 viaturas, rodando 8 horas por dia durante 6 dias, consome 2.160 litros de combustível. Se a frota operar com 3 viaturas a menos, rodando 10 horas por dia durante 9 dias, mantendo-se o mesmo consumo horário por viatura, o gasto total de combustível será superior a 3.300 litros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No regime inicial, a frota roda 15 × 8 × 6 = 720 viatura-horas e consome 2.160 ÷ 720 = 3 litros por viatura-hora. Com 3 viaturas a menos, passam a rodar 12 viaturas por 10 horas diárias durante 9 dias, totalizando 12 × 10 × 9 = 1.080 viatura-horas. O gasto total será de 1.080 × 3 = 3.240 litros, valor inferior a 3.300 litros.",
+  "pegadinha": "Manter as 15 viaturas no cálculo (obtendo 4.050 litros) ou somar 3 em vez de subtrair, além de subestimar a compensação exata entre menos 20% de viaturas e mais 25% de horas diárias.",
+  "conhecimento": "Quando todas as grandezas variam no mesmo sentido da incógnita, o consumo final é proporcional ao produto de viaturas, horas diárias e dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-03-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Autonomia de dias conforme cota de combustível",
+  "dificuldade": 5,
+  "raciocinio": "Encontre o consumo por viatura-hora no cenário inicial, calcule o consumo diário da nova operação e divida a cota disponível por esse consumo diário.",
+  "enunciado": "Em patrulhamento rodoviário, 12 viaturas, operando 10 horas por dia, consomem 1.800 litros de combustível em 5 dias. Caso o comando disponha de uma cota máxima de 2.520 litros para manter 14 viaturas em atividade por 6 horas diárias, no mesmo padrão de consumo, o estoque disponível será suficiente para exatamente 10 dias completos de operação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Inicialmente, 12 × 10 × 5 = 600 viatura-horas consomem 1.800 litros, o que dá 3 litros por viatura-hora. Na nova escala, 14 viaturas rodando 6 horas por dia acumulam 84 viatura-horas diárias e consomem 84 × 3 = 252 litros por dia. Dividindo a cota de 2.520 litros por 252 litros diários, obtêm-se exatamente 10 dias completos de operação.",
+  "pegadinha": "Desconfiar do advérbio “exatamente” ou tratar horas diárias e viaturas como grandezas diretas aos dias, quando ambas são inversas à autonomia do estoque.",
+  "conhecimento": "Os dias de autonomia crescem com a cota de combustível, mas variam de forma inversa ao número de veículos e à carga horária diária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-04-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas proporcionais",
+  "subassunto": "Critério real de proporcionalidade inversa",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o produto das duas grandezas permanece constante; soma constante não caracteriza proporcionalidade inversa.",
+  "enunciado": "Em um deslocamento rodoviário de extensão fixa, a distância já percorrida por uma viatura e a distância que ainda falta percorrer até o destino são grandezas inversamente proporcionais, pois o aumento de uma acarreta necessariamente a diminuição da outra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Duas grandezas só são inversamente proporcionais quando o produto entre elas permanece constante, de modo que dobrar uma reduz a outra à metade. Em um trajeto de extensão fixa, o que permanece constante é a soma entre a distância percorrida e a distância restante, e não o produto. Por exemplo, em um trecho de 100 km, passar de 20 km para 40 km percorridos altera o restante de 80 km para 60 km, e não para 40 km.",
+  "pegadinha": "Acreditar que basta uma grandeza diminuir quando a outra aumenta para haver proporcionalidade inversa.",
+  "conhecimento": "Grandezas inversamente proporcionais exigem produto constante (x · y = k), e não apenas sentidos opostos de variação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-04-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas proporcionais",
+  "subassunto": "Relação quadrática versus proporcionalidade direta e inversa",
+  "dificuldade": 5,
+  "raciocinio": "Confirme os dois julgamentos: razão área/lado varia conforme o lado (não é direta), enquanto velocidade × tempo é igual à distância fixa (é inversa).",
+  "enunciado": "Embora a área de um quadrado cresça sempre que seu lado aumenta, essas grandezas não são diretamente proporcionais, pois a razão entre elas varia; já em um trecho fixo, velocidade média e tempo gasto são inversamente proporcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No quadrado, a área é igual ao lado multiplicado por ele mesmo, de modo que a razão entre a área e o lado equivale ao próprio lado e muda quando o quadrado cresce. Ao dobrar o lado, a área quadruplica, caracterizando relação quadrática, e não proporcionalidade direta. Já em um percurso fixo, o produto da velocidade média pelo tempo gasto é sempre igual à distância total, confirmando a proporcionalidade inversa.",
+  "pegadinha": "Assumir que área e lado são diretamente proporcionais apenas porque crescem juntos, ou desconfiar de afirmação longa que combina dois conceitos distintos.",
+  "conhecimento": "Na proporcionalidade direta a razão y/x é constante; na inversa o produto x · y é constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-05-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples",
+  "subassunto": "Conversão de horas e minutos na proporção inversa",
+  "dificuldade": 5,
+  "raciocinio": "Passe 3 h 20 min para 200 minutos antes de aplicar a proporção inversa com 75/90 e converta o resultado de volta para horas, minutos e segundos.",
+  "enunciado": "Um comboio percorre determinado trecho rodoviário em 3 horas e 20 minutos, mantendo velocidade média de 75 km/h. Se o mesmo trecho for percorrido à velocidade média de 90 km/h, o tempo total de viagem será inferior a 2 horas e 45 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Convertendo 3 horas e 20 minutos para minutos, têm-se 200 minutos. Como velocidade e tempo são inversamente proporcionais no mesmo trecho, o novo tempo é 200 × 75 ÷ 90 = 166,66… minutos, que equivalem a 2 horas, 46 minutos e 40 segundos. Esse resultado supera 2 horas e 45 minutos.",
+  "pegadinha": "Tratar 3 h 20 min como 3,2 horas ou descontar 20% do tempo porque a velocidade subiu 20%: ambos os erros levam exatamente a 2 h 40 min, abaixo do limite indicado.",
+  "conhecimento": "Em contas de tempo, deve-se converter tudo para minutos ou frações de hora (20 min = 1/3 de hora), nunca para decimais diretos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-05-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três simples",
+  "subassunto": "Variação percentual em grandezas inversas",
+  "dificuldade": 5,
+  "raciocinio": "Divida 1 pelo fator da nova velocidade (0,8) para encontrar o fator do novo tempo (1,25) e identificar o acréscimo percentual exato.",
+  "enunciado": "Em um trajeto rodoviário de extensão fixa, se uma viatura reduzir sua velocidade média em 20% em relação ao padrão habitual, o tempo necessário para completar o mesmo percurso aumentará exatamente 25%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Reduzir a velocidade em 20% equivale a multiplicá-la por 0,8, isto é, por quatro quintos. Como velocidade e tempo são inversamente proporcionais em um percurso fixo, o tempo passa a ser multiplicado pelo inverso dessa fração, ou seja, cinco quartos, que é 1,25. Multiplicar por 1,25 significa aumentar exatamente 25%.",
+  "pegadinha": "Supor que uma redução de 20% na velocidade provoca aumento simétrico de 20% no tempo e rejeitar o termo “exatamente 25%”.",
+  "conhecimento": "Em grandezas inversamente proporcionais, se uma é multiplicada pelo fator f, a outra é multiplicada por 1/f.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-06-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Ritmo individual quando tempo difere da equipe",
+  "dificuldade": 5,
+  "raciocinio": "Ache o tempo de um agente para um veículo (12 minutos) e verifique quantos veículos 8 agentes conseguem inspecionar em 72 minutos.",
+  "enunciado": "Considere que 8 agentes, atuando simultaneamente e no mesmo ritmo individual, inspecionam 8 veículos em 12 minutos. Mantido esse ritmo, essa mesma equipe de 8 agentes será suficiente para inspecionar 72 veículos em 72 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se 8 agentes trabalham juntos e inspecionam 8 veículos em 12 minutos, cada agente inspeciona 1 veículo a cada 12 minutos. Em 72 minutos, que equivalem a seis ciclos de 12 minutos, cada agente inspeciona 6 veículos. Logo, a equipe de 8 agentes inspeciona apenas 8 × 6 = 48 veículos nesse intervalo, sendo necessários 72 ÷ 6 = 12 agentes para atingir 72 veículos.",
+  "pegadinha": "Aplicar mecanicamente o atalho do clássico problema “5 fiscais, 5 autos, 5 minutos”, sem notar que o tempo inicial (12 minutos) não coincide com o número de veículos (8).",
+  "conhecimento": "A equipe só permanece inalterada quando a produção e o tempo são multiplicados pela mesma razão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-06-06-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três composta",
+  "subassunto": "Ritmo coletivo versus ritmo individual",
+  "dificuldade": 5,
+  "raciocinio": "Calcule o ritmo de um único fiscal (6 × 18 ÷ 9 = 12 minutos por auto) e confira se multiplicar autos e tempo por 4 preserva a equipe de 6 fiscais.",
+  "enunciado": "Considere que 6 fiscais, no mesmo ritmo individual, lavram 9 autos em 18 minutos. Se o tempo disponível e a quantidade de autos forem ambos quadruplicados, a mesma equipe de 6 fiscais cumprirá a meta, mantendo cada fiscal o ritmo de 1 auto a cada 12 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No cenário inicial, os 6 fiscais somam 6 × 18 = 108 fiscal-minutos para lavrar 9 autos, o que dá 108 ÷ 9 = 12 minutos para cada fiscal lavrar 1 auto. Quando o tempo sobe para 72 minutos (4 vezes maior) e a meta sobe para 36 autos (também 4 vezes maior), cada fiscal lavra 72 ÷ 12 = 6 autos. Os 6 fiscais produzem juntos 6 × 6 = 36 autos, cumprindo exatamente o prazo.",
+  "pegadinha": "Confundir o ritmo coletivo da equipe (1 auto a cada 2 minutos) com o ritmo individual (1 auto a cada 12 minutos) e julgar o número 12 como erro grosseiro.",
+  "conhecimento": "O tempo individual por unidade é o tempo coletivo por unidade multiplicado pelo número de integrantes trabalhando em paralelo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-pcpr26-q26-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Trabalho acumulado em múltiplas etapas com máquinas",
+  "dificuldade": 5,
+  "raciocinio": "Some o trabalho em servidor-horas de cada etapa sobre o total de 120 servidor-horas e converta o tempo decimal final (15,5 h) para horas e minutos.",
+  "enunciado": "Em uma central, 10 servidores idênticos processam um lote de dados em 12 horas, no mesmo ritmo. Se os 10 iniciarem o trabalho juntos, 4 forem desligados após 3 horas e, passadas mais 5 horas, 2 dos desligados forem religados até o fim sem perda do serviço feito, o tempo total desde o início superará 15 horas e 20 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O lote inteiro requer 10 × 12 = 120 servidor-horas. Nas 3 primeiras horas, os 10 servidores executam 30 servidor-horas; nas 5 horas seguintes, os 6 servidores restantes executam mais 30 servidor-horas, restando 60 servidor-horas. Com o religamento de 2 máquinas, passam a operar 8 servidores, que levam 60 ÷ 8 = 7,5 horas para encerrar o lote. O tempo total é de 3 + 5 + 7,5 = 15,5 horas, ou 15 horas e 30 minutos, que supera 15 horas e 20 minutos.",
+  "pegadinha": "Ler 15,5 horas como “15 horas e 5 minutos” (que seria menor que 15 h 20 min) ou errar a contagem de servidores ativos ao religar 2 deles (6 + 2 = 8).",
+  "conhecimento": "Em problemas com várias trocas de equipe, somar o trabalho em máquina-horas por fase evita erros de encadeamento; meia hora equivale a 30 minutos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-pcpr26-q26-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Impacto relativo da perda de máquinas no tempo restante",
+  "dificuldade": 5,
+  "raciocinio": "Calcule o tempo restante com dois terços das máquinas (9 × 3/2 = 13,5 h) e compare o aumento percentual (50%) com o terço afirmado.",
+  "enunciado": "Se 9 equipamentos idênticos concluem o processamento de um lote em 12 horas e, após 3 horas de funcionamento simultâneo, um terço deles é definitivamente desligado sem perda do trabalho já realizado, então o tempo restante necessário para finalizar o lote passa a ser um terço maior que as 9 horas que faltavam antes do desligamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após 3 horas com os 9 equipamentos, faltariam 9 horas de trabalho com o grupo completo, equivalentes a 9 × 9 = 81 equipamento-horas. Com o desligamento definitivo de um terço dos equipamentos, restam 6 unidades, que precisam de 81 ÷ 6 = 13,5 horas para concluir o saldo. Em relação às 9 horas que faltavam, o acréscimo é de 4,5 horas, o que representa metade (50%) a mais, e não um terço (que resultaria em 12 horas).",
+  "pegadinha": "Achar que perder um terço das máquinas aumenta o tempo restante na mesma fração de um terço.",
+  "conhecimento": "Reduzir a equipe para dois terços multiplica o tempo restante pelo inverso (três meios), elevando o prazo em 50%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q39-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Efeito multiplicativo de três grandezas diretas",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique os três fatores de aumento (1,2 × 1,2 × 1,2 = 1,728) em vez de somar os percentuais.",
+  "enunciado": "Em uma operação de fiscalização em que o número de veículos vistoriados é diretamente proporcional à quantidade de agentes, à carga horária diária e ao número de dias de atuação, o aumento simultâneo de 20% em cada uma dessas três grandezas eleva a produção total em mais de 70%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando a produção é diretamente proporcional ao produto de três grandezas, cada aumento de 20% multiplica o resultado por 1,2. Aplicando o fator às três grandezas simultaneamente, a nova produção passa a ser 1,2 × 1,2 × 1,2 = 1,728 vez a inicial. Isso representa um acréscimo de 72,8%, que é superior a 70%.",
+  "pegadinha": "Somar 20% + 20% + 20% = 60% e julgar o item errado por acreditar que o aumento não alcançaria 70%.",
+  "conhecimento": "Variações percentuais simultâneas em grandezas diretamente proporcionais à produção compõem-se por multiplicação de fatores, e não por soma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q39-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Regra de três composta com variações opostas em fatores diretos",
+  "dificuldade": 5,
+  "raciocinio": "Todas as três grandezas são diretamente proporcionais à área: multiplique 3.600 por (5/4) × (7/6) × (9/10) e compare com 4.800.",
+  "enunciado": "Considere que 4 operários, trabalhando 6 horas por dia durante 10 dias, preparam 3.600 m² de terreno junto a uma rodovia. Mantido o mesmo ritmo individual, 5 operários, trabalhando 7 horas por dia durante 9 dias, prepararão uma área superior a 4.800 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na situação inicial, os 4 operários acumulam 4 × 6 × 10 = 240 operário-horas para preparar 3.600 m², rendendo 15 m² por operário-hora. No segundo cenário, 5 operários trabalhando 7 horas por dia durante 9 dias somam 5 × 7 × 9 = 315 operário-horas. Multiplicando 315 por 15 m², obtém-se uma área de 4.725 m², que é inferior a 4.800 m².",
+  "pegadinha": "Tratar a redução de 10 para 9 dias como grandeza inversa (o que levaria a 5.833 m²) ou esquecer de incluir a queda nos dias no cálculo (o que daria 5.250 m²).",
+  "conhecimento": "Quando a incógnita é a produção (área), operários, horas diárias e dias são todos diretamente proporcionais a ela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-02-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Regra de três composta com complexidade e arredondamento inteiro",
+  "dificuldade": 5,
+  "raciocinio": "Inclua a complexidade 20% maior como fator direto sobre os agentes e arredonde o resultado fracionário (10,8) para o inteiro imediatamente superior.",
+  "enunciado": "Uma equipe de 12 agentes, atuando 6 horas por dia durante 10 dias, analisa 1.800 ocorrências de complexidade padrão. Para analisar 2.160 ocorrências 20% mais complexas em 12 dias, com jornadas de 8 horas diárias no mesmo ritmo, serão necessários no mínimo 11 agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Inicialmente, 12 × 6 × 10 = 720 agente-horas atendem 1.800 ocorrências padrão, ou 2,5 ocorrências padrão por agente-hora. As 2.160 novas ocorrências, com complexidade 20% maior, equivalem a 2.160 × 1,2 = 2.592 ocorrências padrão, exigindo 2.592 ÷ 2,5 = 1.036,8 agente-horas. Como cada agente trabalha 12 × 8 = 96 horas no período, são necessários 1.036,8 ÷ 96 = 10,8 agentes. Como não existe fração de agente, 10 não bastam e o mínimo necessário é 11.",
+  "pegadinha": "Esquecer o acréscimo de 20% na complexidade (que resulta em exatamente 9 agentes) ou hesitar diante do resultado não inteiro 10,8.",
+  "conhecimento": "Maior complexidade exige mais trabalho (direta ao efetivo), e quantidades indivisíveis como pessoas devem ser arredondadas para cima para garantir a meta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-02-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Compensação percentual exata e limite estrito de dias",
+  "dificuldade": 5,
+  "raciocinio": "Verifique que reduzir a equipe em 20% e ampliar a jornada em 25% mantém a capacidade diária idêntica (0,8 × 1,25 = 1) e cheque a desigualdade estrita “inferior a 12”.",
+  "enunciado": "Considere que 10 agentes, atuando 6 horas por dia, auditam 1.500 registros em 8 dias. Se a equipe for reduzida em 20% e a jornada diária for ampliada em 25%, mantido o rendimento individual por hora, o tempo necessário para auditar 2.250 registros será inferior a 12 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No regime inicial, a equipe entrega 10 × 6 = 60 agente-horas por dia. Com 20% menos agentes (8 agentes) e jornada 25% maior (7,5 horas por dia), a capacidade diária continua sendo 8 × 7,5 = 60 agente-horas por dia. Como a quantidade de registros cresceu na razão de 2.250 ÷ 1.500 = 1,5, o prazo também se multiplica por 1,5, passando de 8 para exatamente 12 dias. Como 12 não é inferior a 12, a afirmação está incorreta.",
+  "pegadinha": "Achar que menos 20% somado a mais 25% gera ganho líquido de 5% na produção diária, levando a cerca de 11,4 dias e induzindo ao erro na fronteira “inferior a 12”.",
+  "conhecimento": "Uma queda de 20% seguida de alta de 25% no fator complementar anula-se exatamente (0,8 × 1,25 = 1), e “inferior a 12” exclui o próprio 12.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-08-1",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Tempo sexagesimal no cálculo de velocidade média",
+  "dificuldade": 5,
+  "raciocinio": "Converta 2 h 40 min para 160 minutos (ou 8/3 de hora), ache a distância de 216 km e divida pelas 2 horas pretendidas.",
+  "enunciado": "Se uma viatura percorre determinado trecho rodoviário em 2 horas e 40 minutos à velocidade média de 81 km/h, então, para cumprir o mesmo trecho em exatamente 2 horas, a velocidade média necessária será inferior a 105 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como 40 minutos correspondem a dois terços de hora, 2 horas e 40 minutos equivalem a 8/3 de hora (ou 160 minutos). A extensão do trecho é 81 × 8 ÷ 3 = 216 km. Para percorrer 216 km em exatamente 2 horas, a viatura precisa manter velocidade média de 216 ÷ 2 = 108 km/h, que não é inferior a 105 km/h.",
+  "pegadinha": "Ler 2 h 40 min como 2,4 horas, o que levaria a 81 × 2,4 ÷ 2 = 97,2 km/h e faria a afirmação parecer verdadeira.",
+  "conhecimento": "Minutos estão na base 60, não na base 10: 40 minutos equivalem a 2/3 de hora (0,666… h), e não a 0,4 hora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-08-2",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Regra de três",
+  "subassunto": "Compensação de velocidade na segunda metade do percurso",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a extensão total (180 km), desconte o tempo gasto na primeira metade (1 h 30 min) do prazo habitual e ache a velocidade para os 90 km restantes em 45 minutos.",
+  "enunciado": "Uma viatura cumpre certo trecho em 2 horas e 15 minutos à velocidade média de 80 km/h. Se percorrer a primeira metade da distância a 60 km/h, para terminar o percurso no tempo habitual, a velocidade média na segunda metade deverá superar 110 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como 2 horas e 15 minutos equivalem a 2,25 horas, a extensão total do percurso é 80 × 2,25 = 180 km, e cada metade mede 90 km. Percorrer os primeiros 90 km a 60 km/h consome 90 ÷ 60 = 1,5 hora, ou 1 hora e 30 minutos. Restam apenas 45 minutos (0,75 hora) para os 90 km finais, exigindo velocidade média de 90 ÷ 0,75 = 120 km/h, valor superior a 110 km/h.",
+  "pegadinha": "Usar média aritmética simples e pensar que 20 km/h a menos na primeira metade se compensam com 20 km/h a mais (100 km/h) na segunda metade.",
+  "conhecimento": "Quando o percurso se divide em distâncias iguais, a velocidade média global não é a média aritmética das velocidades, pois o trecho mais lento consome mais tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-01-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Aumentos e descontos",
+  "subassunto": "Desconto único que desfaz aumentos sucessivos",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique os fatores de aumento e divida o valor reduzido pelo valor já majorado, nunca pelo inicial.",
+  "enunciado": "Uma tarifa administrativa sofreu dois reajustes consecutivos: primeiro subiu 20% e, meses depois, subiu mais 25% sobre o valor já reajustado. Para que a tarifa retorne exatamente ao patamar anterior aos dois reajustes, deverá incidir sobre o valor atual um desconto único superior a 35%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Imagine que a tarifa inicial era de R$ 100,00: após subir 20% foi para R$ 120,00 e, com mais 25% sobre R$ 120,00, chegou a R$ 150,00. Para voltar de R$ 150,00 para R$ 100,00, é preciso tirar R$ 50,00, que correspondem a 50 dividido por 150, ou seja, aproximadamente 33,33% de desconto. Como 33,33% é menor do que 35%, a afirmação de que seria necessário um desconto superior a 35% não se sustenta.",
+  "pegadinha": "Somar 20% + 25% (45%) ou repetir o aumento acumulado de 50% como se o desconto incidisse sobre a base inicial.",
+  "conhecimento": "Para desfazer um fator acumulado f, o desconto necessário equivale a 1 − (1 ÷ f), sempre menor que a taxa de aumento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-02-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Variação acumulada",
+  "subassunto": "Três variações sucessivas com compensação parcial",
+  "dificuldade": 5,
+  "raciocinio": "Converta cada taxa em fator multiplicativo e multiplique os três em sequência.",
+  "enunciado": "Em um trecho monitorado de rodovia federal, o registro anual de sinistros diminuiu 20% no primeiro ano, aumentou 25% no segundo ano em relação ao primeiro e diminuiu 15% no terceiro ano em relação ao segundo. Ao término desse triênio, a redução acumulada no número de sinistros, em comparação com o início do período, foi exatamente igual a 15%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Variações percentuais seguidas sempre se multiplicam por meio de fatores: queda de 20% multiplica por 0,80, aumento de 25% multiplica por 1,25 e queda de 15% multiplica por 0,85. Nos dois primeiros anos, 0,80 × 1,25 resulta em 1,00, o que significa que o total voltou exatamente ao número inicial. Aplicando o terceiro fator, 1,00 × 0,85 = 0,85, o que confirma uma redução acumulada exata de 15% ao fim dos três anos.",
+  "pegadinha": "Desconfiar do termo “exatamente igual a 15%” ou somar as taxas (−20 + 25 − 15 = −10%) sem perceber que −20% e +25% se anulam pelo produto.",
+  "conhecimento": "Na variação acumulada, uma queda de 20% (fator 0,80) e um aumento de 25% (fator 1,25) se compensam exatamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-03-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculo de porcentagem",
+  "subassunto": "Porcentagem ponderada de subgrupos",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a fração irregular dentro de cada grupo separadamente usando o peso de cada categoria no total.",
+  "enunciado": "Durante uma operação de fiscalização em rodovia federal, 70% dos veículos abordados eram automóveis de passeio e 30% eram veículos de carga. Verificou-se que 10% dos automóveis de passeio e 30% dos veículos de carga apresentavam alguma irregularidade documental. Nessa operação, mais de 18% do total de veículos abordados estavam com irregularidade documental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Supondo 100 veículos abordados para facilitar, havia 70 automóveis de passeio e 30 veículos de carga. Entre os automóveis, 10% de 70 equivalem a 7 veículos irregulares; entre os de carga, 30% de 30 equivalem a 9 veículos irregulares. Somando os dois grupos, apenas 16 dos 100 veículos (16%) apresentavam irregularidade, percentual inferior aos 18% afirmados.",
+  "pegadinha": "Tirar a média simples de 10% e 30% (20%) ou inverter os pesos dos grupos (24%), chegando nos dois casos a um valor acima de 18%.",
+  "conhecimento": "Quando grupos têm tamanhos diferentes, a taxa global é a média ponderada das taxas de cada grupo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-03-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculo de porcentagem",
+  "subassunto": "Proporção de um subgrupo dentro da parte irregular",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro ache o total de irregulares de cada categoria e depois mude a base para dividir apenas pelo total de irregulares.",
+  "enunciado": "Em uma fiscalização de trânsito, 60% dos veículos inspecionados são automóveis e 40% são motocicletas, constatando-se irregularidades em 5% dos automóveis e em 20% das motocicletas. Considerando-se apenas o grupo de veículos que apresentaram irregularidades nessa fiscalização, as motocicletas correspondem a mais de 70% desse grupo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Usando uma base de 1.000 veículos inspecionados, temos 600 automóveis e 400 motocicletas. Estão irregulares 5% dos 600 automóveis (30 veículos) e 20% das 400 motocicletas (80 veículos), totalizando 110 veículos irregulares. Olhando somente para esses 110 veículos, a participação das motocicletas é 80 dividido por 110, que dá cerca de 72,73%, portanto superior a 70%.",
+  "pegadinha": "Achar o percentual de 70% alto demais porque as motocicletas representam só 40% do total de veículos da fiscalização.",
+  "conhecimento": "Ao restringir a análise a um subconjunto (apenas os irregulares), esse subconjunto passa a ser o novo 100% da divisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-04-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Aumentos e descontos",
+  "subassunto": "Recuperação do valor inicial após duas variações",
+  "dificuldade": 5,
+  "raciocinio": "Encontre o fator acumulado das duas variações e divida o preço final por esse fator.",
+  "enunciado": "Após sofrer dois reajustes sucessivos — um aumento de 20% seguido de um desconto de 10% sobre o preço reajustado —, o litro de combustível passou a ser vendido por R$ 6,48. Antes dessas alterações, o preço do litro desse combustível era exatamente R$ 6,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Um aumento de 20% multiplica o preço por 1,20 e um desconto posterior de 10% multiplica o novo valor por 0,90, gerando o fator acumulado 1,20 × 0,90 = 1,08. Para descobrir o preço original, divide-se o preço final pelo fator acumulado: 6,48 ÷ 1,08 = 6,00. Conferindo na ida, R$ 6,00 com mais 20% vai para R$ 7,20 e, com 10% de desconto (menos R$ 0,72), fecha exatamente em R$ 6,48.",
+  "pegadinha": "Somar as taxas (+20% − 10% = +10%) e dividir por 1,10, ou subtrair 8% diretamente de R$ 6,48 em vez de dividir por 1,08.",
+  "conhecimento": "O valor anterior a variações sucessivas é sempre o valor final dividido pelo produto dos fatores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-05-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Variação percentual",
+  "subassunto": "Base correta na variação entre taxas",
+  "dificuldade": 5,
+  "raciocinio": "Divida a diferença entre as taxas pela taxa inicial, jamais pela taxa final.",
+  "enunciado": "Em determinado período, o índice de retenção de veículos em um posto de fiscalização passou de 12% para 15% do total abordado. Nessa situação, o referido índice registrou um crescimento percentual de 20% em relação ao patamar anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando uma taxa sobe de 12% para 15%, o aumento absoluto é de 3 pontos percentuais (15 − 12). Para medir o crescimento percentual relativo, compara-se esse ganho de 3 pontos com o valor de partida, que era 12: 3 ÷ 12 = 0,25, ou seja, 25% de crescimento. O valor de 20% só aparece quando se divide erradamente 3 pela taxa nova (15).",
+  "pegadinha": "Evitar o erro básico de responder 3%, mas dividir a diferença pela taxa final (3 ÷ 15 = 20%) em vez da inicial.",
+  "conhecimento": "Variação percentual entre taxas é sempre (taxa final − taxa inicial) ÷ taxa inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-05-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Variação percentual",
+  "subassunto": "Diferença entre pontos percentuais e queda relativa",
+  "dificuldade": 5,
+  "raciocinio": "Separe a subtração direta (pontos percentuais) da divisão pela taxa original (redução percentual relativa).",
+  "enunciado": "Se a taxa de inadimplência de um órgão arrecadador recuar de 20% para 16% em um trimestre, essa mudança corresponderá a uma queda de 4 pontos percentuais e, simultaneamente, a uma redução relativa de 20% na taxa inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A diferença em pontos percentuais vem da subtração simples entre os dois percentuais: 20 − 16 = 4 pontos percentuais. Já a redução relativa mede que fatia da taxa antiga desapareceu: 4 dividido pelos 20 iniciais resulta em 0,20, isto é, 20% de redução. Assim, as duas medidas descritas na afirmação descrevem exatamente a mesma queda sob óticas diferentes.",
+  "pegadinha": "Achar estranho que a redução relativa dê os mesmos 20% da taxa inicial, ou dividir 4 por 16 e achar 25%.",
+  "conhecimento": "Pontos percentuais medem a diferença absoluta entre taxas; variação relativa divide essa diferença pela taxa inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-06-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculo de porcentagem",
+  "subassunto": "Acréscimo de soluto puro em mistura",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o volume acrescentado aumenta tanto a quantidade de etanol quanto o volume total do tanque.",
+  "enunciado": "Um reservatório contém 300 litros de uma mistura combustível composta por 20% de etanol anidro e 80% de gasolina. Para elevar a concentração de etanol anidro dessa mistura para 40%, será suficiente acrescentar 60 litros de etanol puro ao reservatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Inicialmente há 60 litros de etanol (20% de 300) e 240 litros de gasolina, que não mudam de quantidade. Se colocarmos mais 60 litros de etanol, o etanol sobe para 120 litros, mas o volume total do reservatório também cresce para 360 litros, deixando a concentração em 120 ÷ 360 = 33,33%. Para chegar a 40% de etanol, os 240 litros fixos de gasolina devem ser 60% do total final (400 litros), exigindo o acréscimo de 100 litros de etanol puro.",
+  "pegadinha": "Calcular 40% dos 300 litros originais (120 litros) e subtrair os 60 iniciais, esquecendo que o volume total deixa de ser 300 litros.",
+  "conhecimento": "Em problemas de mistura, acompanhar o componente que permanece com quantidade fixa simplifica o cálculo do novo total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-07-06-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculo de porcentagem",
+  "subassunto": "Diluição de mistura por acréscimo de solvente",
+  "dificuldade": 5,
+  "raciocinio": "Mantenha fixa a quantidade absoluta do aditivo e divida esse valor pelo novo volume total após a adição de água.",
+  "enunciado": "Considere um tanque com 150 litros de uma solução contendo 40% de aditivo concentrado e 60% de água. Caso sejam adicionados 50 litros de água pura a esse tanque, sem retirada de líquido, a concentração do aditivo passará a ser exatamente 30% da nova mistura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No início, o aditivo ocupa 40% de 150 litros, o que equivale a 60 litros puros de aditivo. Como apenas água é acrescentada, a quantidade de aditivo continua sendo exatamente 60 litros, enquanto o volume total do tanque passa de 150 para 200 litros. Dividindo 60 litros de aditivo pelo novo total de 200 litros, encontra-se 0,30, ou seja, exatamente 30%.",
+  "pegadinha": "Estimar que aumentar o volume em um terço (50 litros sobre 150) reduziria a concentração em um terço, levando a cerca de 26,7%.",
+  "conhecimento": "Ao diluir uma solução com solvente puro, a nova concentração é a quantidade fixa do soluto dividida pelo novo volume total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-038-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Três variações percentuais sucessivas em fluxo viário",
+  "dificuldade": 5,
+  "raciocinio": "Aplique cada variação sobre o resultado do feriado anterior, multiplicando os três fatores.",
+  "enunciado": "Em um posto de rodovia federal, o fluxo médio de veículos no primeiro feriado do ano superou em 20% o movimento de um dia útil. No segundo feriado, o fluxo foi 25% maior que o do primeiro; no terceiro feriado, porém, houve retração de 30% em relação ao segundo. Nessas condições, o fluxo do terceiro feriado superou em 15% o movimento de um dia útil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tomando 100 veículos como base de um dia útil, o primeiro feriado (+20%) registrou 120 veículos e o segundo (+25% sobre 120) atingiu 150 veículos. No terceiro feriado, a queda de 30% incide sobre 150 (redução de 45 veículos), levando o movimento para 105 veículos. Assim, o terceiro feriado ficou apenas 5% acima do dia útil, e não 15%.",
+  "pegadinha": "Somar algebricamente as três taxas (+20% + 25% − 30% = +15%) como se todas tivessem a mesma base.",
+  "conhecimento": "Porcentagens aplicadas em cadeia atuam sobre bases sempre atualizadas e se combinam pelo produto dos fatores: 1,20 × 1,25 × 0,70 = 1,05.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q37-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Saldo devedor com juros compostos mês a mês",
+  "dificuldade": 5,
+  "raciocinio": "Atualize a dívida após o primeiro mês, abata a primeira parcela e só então aplique os juros do segundo mês.",
+  "enunciado": "João adquiriu um equipamento de R$ 800,00 para pagamento em duas parcelas mensais, com a primeira vencendo um mês após a compra, sob juros compostos de 5% ao mês incidindo sobre o saldo devedor. Sabendo que a primeira parcela paga por João foi de R$ 440,00, a segunda parcela necessária para quitar integralmente a dívida foi de R$ 420,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao completar um mês, os R$ 800,00 iniciais sofrem 5% de juros (R$ 40,00) e sobem para R$ 840,00. Com o pagamento de R$ 440,00 na primeira parcela, o saldo devedor cai para R$ 400,00. No segundo mês, os 5% de juros incidem apenas sobre esses R$ 400,00 restantes (mais R$ 20,00), fixando a segunda parcela em exatos R$ 420,00.",
+  "pegadinha": "Aplicar 5% por dois meses sobre o valor total de R$ 800,00 (R$ 882,00) e depois subtrair R$ 440,00, obtendo o valor incorreto de R$ 442,00.",
+  "conhecimento": "Em financiamentos parcelados, os juros de cada período incidem apenas sobre o saldo que ainda permanece em aberto após o pagamento anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q37-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Acréscimo total pago sobre o preço à vista no parcelamento",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a segunda parcela sobre o saldo restante e compare a soma das duas parcelas com o valor à vista.",
+  "enunciado": "Maria financiou uma compra no valor à vista de R$ 1.000,00 em duas parcelas mensais consecutivas, sendo a primeira paga um mês após a compra no valor de R$ 600,00, com incidência mensal de 10% de juros compostos sobre o saldo devedor. Ao quitar o financiamento com a segunda parcela, o valor total desembolsado por Maria superou em mais de 18% o preço à vista do produto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após o primeiro mês, os R$ 1.000,00 viram R$ 1.100,00 (com 10% de juros) e, descontados os R$ 600,00 pagos, restam R$ 500,00 de saldo devedor. No segundo mês, 10% sobre R$ 500,00 geram mais R$ 50,00 de juros, de modo que a segunda parcela é de R$ 550,00. Somando R$ 600,00 e R$ 550,00, Maria desembolsou R$ 1.150,00 no total, ou seja, 15% acima do valor à vista — percentual abaixo dos 18% afirmados.",
+  "pegadinha": "Assumir que 10% ao mês em dois meses gera 21% (ou 20%) de acréscimo total, ignorando que grande parte da dívida foi amortizada já no primeiro mês.",
+  "conhecimento": "Quando há pagamento intermediário, o percentual total de juros sobre o valor à vista é menor que a taxa composta acumulada do prazo inteiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q41-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Distinção entre grandezas decrescentes e inversamente proporcionais",
+  "dificuldade": 5,
+  "raciocinio": "Teste se o produto entre altitude e pressão permanece constante em todos os pares fornecidos.",
+  "enunciado": "Em um experimento sobre variação da pressão atmosférica com a altitude, registraram-se os seguintes valores: a 1 km, 0,89 atm; a 2 km, 0,80 atm; a 4 km, 0,62 atm; e a 8 km, 0,34 atm. Com base nesses dados, no intervalo observado, a pressão atmosférica e a altitude comportam-se como grandezas inversamente proporcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para que duas grandezas sejam inversamente proporcionais, não basta uma diminuir enquanto a outra aumenta: o produto entre elas precisa ser sempre o mesmo número. Multiplicando cada par da tabela, temos 1 × 0,89 = 0,89, 2 × 0,80 = 1,60, 4 × 0,62 = 2,48 e 8 × 0,34 = 2,72. Como os produtos variam — e ao dobrar a altitude de 2 km para 4 km a pressão não cai pela metade —, não há proporcionalidade inversa.",
+  "pegadinha": "Confundir o comportamento simplesmente decrescente (“quando uma sobe, a outra desce”) com proporcionalidade inversa.",
+  "conhecimento": "Grandezas inversamente proporcionais exigem produto constante; ao dobrar uma, a outra reduz-se exatamente à metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-rlm-cnu25-q41-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Comparação de reduções percentuais em tabela de medições",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a queda percentual em cada trecho usando o valor inicial de cada intervalo e não confunda o que restou com o que caiu.",
+  "enunciado": "De acordo com medições atmosféricas, a pressão é de 1,00 atm ao nível do mar (0 km), 0,80 atm a 2 km de altitude, 0,40 atm a 7 km e 0,28 atm a 9 km. Considerando esses registros, a redução percentual da pressão quando a altitude passa de 2 km para 7 km é inferior à redução percentual observada quando a altitude passa do nível do mar para 7 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na passagem de 2 km (0,80 atm) para 7 km (0,40 atm), a pressão cai pela metade, o que representa uma redução de 50%. Já do nível do mar (1,00 atm) para 7 km (0,40 atm), a pressão cai 0,60 atm em relação a 1,00 atm, ou seja, uma redução de 60% — pois 0,40 atm é o que restou, não o que caiu. Como 50% é menor que 60%, a comparação apresentada está de acordo com os dados.",
+  "pegadinha": "Ler 0,40 atm como se fosse “redução de 40%” em relação ao nível do mar, o que inverteria a comparação para 50% > 40%.",
+  "conhecimento": "Redução percentual mede o quanto diminuiu em relação ao valor inicial, não o percentual que restou no final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-012-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Aumento seguido de redução percentual em reavaliação",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique o fator de acréscimo pelo fator de redução para obter a variação líquida exata.",
+  "enunciado": "Um lote de mercadorias apreendidas em fiscalização rodoviária foi reavaliado com acréscimo de 25% e, posteriormente, sofreu depreciação de 12% sobre o valor reavaliado. Ao final dessas duas etapas, a valorização líquida do lote em relação à estimativa original foi exatamente igual a 10%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo de um valor hipotético de R$ 1.000,00, o acréscimo de 25% eleva o lote para R$ 1.250,00. Em seguida, a depreciação de 12% sobre R$ 1.250,00 retira R$ 150,00 (pois 10% são R$ 125,00 e 2% são R$ 25,00), deixando o valor final em R$ 1.100,00. Como R$ 1.100,00 supera R$ 1.000,00 em R$ 100,00, a valorização líquida fecha em exatamente 10%.",
+  "pegadinha": "Subtrair 12% de 25% e achar 13%, desconfiando do valor redondo “exatamente igual a 10%”.",
+  "conhecimento": "Um aumento de 25% seguido de queda de 12% equivale ao fator 1,25 × 0,88 = 1,10, isto é, +10% líquidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-03-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Ordem das variações sucessivas e resultado líquido",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a ordem dos fatores altera o produto e calcule se o fator final fica acima ou abaixo de 1.",
+  "enunciado": "O custo de manutenção de uma viatura passou por três reajustes sucessivos: aumento de 20%, desconto de 25% e novo aumento de 10%. Caso a ordem desses três percentuais tivesse sido invertida — aplicando-se primeiro o aumento de 10%, depois o desconto de 25% e por último o aumento de 20% —, o custo final seria diferente, ficando acima do valor inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Variações percentuais sucessivas correspondem à multiplicação dos seus fatores: 1,20 × 0,75 × 1,10 = 0,99. Como a ordem dos números em uma multiplicação não muda o resultado, inverter a sequência (1,10 × 0,75 × 1,20) leva exatamente ao mesmo fator 0,99. Portanto, além de o custo final não mudar, ele fica 1% abaixo do valor inicial em ambas as ordens.",
+  "pegadinha": "Acreditar que a ordem das porcentagens altera o resultado final ou somar as taxas (+20 − 25 + 10 = +5%) para concluir que o valor subiria.",
+  "conhecimento": "A multiplicação de fatores percentuais é comutativa: a ordem em que aumentos e descontos sucessivos ocorrem não altera o valor final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-04-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Porcentagem de porcentagem com pesos desiguais",
+  "dificuldade": 5,
+  "raciocinio": "Converta a taxa de cada grupo para o efetivo total antes de somar os percentuais.",
+  "enunciado": "Em uma superintendência regional, 35% dos servidores são mulheres e 65% são homens. Sabe-se que 40% das mulheres e 20% dos homens atuam exclusivamente em atividades administrativas. Nessas condições, o percentual do efetivo total que atua exclusivamente em atividades administrativas é igual a 27%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Imaginando um efetivo de 1.000 servidores, existem 350 mulheres e 650 homens. Atuam nas atividades administrativas 40% das 350 mulheres (140 servidoras) e 20% dos 650 homens (130 servidores). Somando 140 + 130, obtêm-se 270 servidores em 1.000, o que corresponde exatamente a 27% do efetivo total.",
+  "pegadinha": "Calcular a média simples entre 40% e 20% (30%) ou trocar os pesos (33%) e julgar o número 27% como incorreto.",
+  "conhecimento": "Para obter o percentual global de uma característica dividida em subgrupos, multiplica-se a taxa de cada subgrupo pela sua fatia no total e somam-se os resultados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-04-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Participação relativa dentro de um setor específico",
+  "dificuldade": 5,
+  "raciocinio": "Calcule quantos homens e mulheres do total entram no setor e depois divida o grupo feminino pelo total do setor.",
+  "enunciado": "Em uma unidade operacional com efetivo formado por 40% de mulheres e 60% de homens, 30% das mulheres e 20% dos homens trabalham na central de monitoramento. Considerando-se apenas os servidores lotados nessa central de monitoramento, as mulheres representam mais de 55% desse setor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Adotando 100 servidores no efetivo total, há 40 mulheres e 60 homens. Na central de monitoramento trabalham 30% das 40 mulheres (12 pessoas) e 20% dos 60 homens (também 12 pessoas), somando 24 servidores no setor. Como são 12 mulheres em um total de 24 pessoas, elas correspondem exatamente a 50% da central, e não a mais de 55%.",
+  "pegadinha": "Comparar diretamente as taxas de 30% e 20% sem ponderar pelo tamanho dos grupos, calculando 30 ÷ (30 + 20) = 60%.",
+  "conhecimento": "Uma taxa maior aplicada a um grupo menor pode gerar exatamente a mesma quantidade absoluta que uma taxa menor em um grupo maior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-09-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Assimetria percentual na queda e no retorno ao valor inicial",
+  "dificuldade": 5,
+  "raciocinio": "Verifique separadamente a base da queda no primeiro ano e a base do aumento no segundo ano.",
+  "enunciado": "O número anual de ocorrências em um posto de fiscalização rodoviária caiu de 400 para 320 em um ano e retornou a 400 no ano seguinte. Nessa situação, o percentual de redução no primeiro ano e o percentual de crescimento no segundo ano foram ambos iguais a 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos dois anos a variação em quantidade foi de 80 ocorrências, mas a base de cálculo mudou de um ano para o outro. No primeiro ano, a queda de 80 ocorreu sobre 400 ocorrências (80 ÷ 400 = 20%); no segundo ano, o aumento de 80 ocorreu sobre a base menor de 320 (80 ÷ 320 = 25%). Como o crescimento do segundo ano foi de 25%, não procede dizer que ambos os percentuais foram de 20%.",
+  "pegadinha": "Validar “ambos iguais a 20%” por ver a mesma diferença absoluta de 80 ocorrências e acertar o primeiro cálculo.",
+  "conhecimento": "Uma queda e um retorno de mesmo valor absoluto geram porcentagens diferentes porque o aumento parte de uma base menor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-09-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Regra geral para queda e aumento de mesma taxa",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique os fatores (1 − p/100) e (1 + p/100) pelo produto notável da diferença de quadrados.",
+  "enunciado": "Sempre que uma grandeza positiva sofre uma redução de p% e, em seguida, um aumento de p% sobre o valor reduzido, sendo p maior que 0 e menor que 100, o valor final fica abaixo do original, com uma queda líquida diretamente proporcional ao quadrado de p.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Aplicar queda de p% e depois aumento de p% equivale a multiplicar o valor original por (1 − p/100) × (1 + p/100), que resulta em 1 − p²/10.000. Como p é positivo e menor que 100, o termo p²/10.000 é sempre positivo, garantindo que o valor final fique sempre abaixo do original. Por exemplo, com 10% a queda líquida é 1% (10² ÷ 100) e com 20% é 4% (20² ÷ 100), confirmando a proporcionalidade direta ao quadrado de p.",
+  "pegadinha": "Desconfiar do termo absoluto “Sempre” ou acreditar que reduzir e aumentar a mesma porcentagem devolve o valor inicial.",
+  "conhecimento": "Uma redução de p% seguida de aumento de p% (ou vice-versa) produz sempre queda líquida igual a (p² ÷ 100)%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-10-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Conversão de lucro sobre venda para lucro sobre custo",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia o lucro do preço de venda para descobrir o custo e depois divida o lucro pelo custo.",
+  "enunciado": "Um fornecedor comercializa determinado equipamento de sinalização por R$ 500,00, obtendo lucro equivalente a 20% do preço de venda. Calculado sobre o preço de custo, esse mesmo lucro equivale a uma margem inferior a 22%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como o lucro é de 20% sobre o preço de venda de R$ 500,00, o ganho em reais vale R$ 100,00. Subtraindo esse lucro do preço de venda, descobre-se que o equipamento custou R$ 400,00 (500 − 100). Calculando o percentual sobre o custo, temos 100 dividido por 400, o que resulta em 25% — margem superior, e não inferior, a 22%.",
+  "pegadinha": "Inverter a direção da conta (fazer 20 ÷ 120 ≈ 16,67%, que seria passar do custo para a venda) ou repetir os 20%.",
+  "conhecimento": "Como o preço de custo é menor que o preço de venda em operações lucrativas, a taxa de lucro sobre o custo é sempre maior que a taxa sobre a venda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pmpr-pm-rlm-a01-10-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Porcentagem",
+  "subassunto": "Lucro sobre custo após desconto no preço de venda",
+  "dificuldade": 5,
+  "raciocinio": "Aplique o desconto sobre o preço já acrescido da margem, não sobre o custo original.",
+  "enunciado": "Um comerciante precificou um acessório automotivo com lucro de 50% sobre o preço de custo. Caso conceda um desconto de 20% sobre esse preço de venda ao cliente, o comerciante ainda obterá lucro igual a 20% sobre o preço de custo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Supondo que o acessório custou R$ 100,00, o preço de venda com 50% de lucro sobre o custo é R$ 150,00. Um desconto de 20% sobre R$ 150,00 retira R$ 30,00 (0,20 × 150), reduzindo o preço final para R$ 120,00. Comparando os R$ 120,00 recebidos com o custo de R$ 100,00, o lucro restante é de R$ 20,00, exatamente 20% sobre o preço de custo.",
+  "pegadinha": "Subtrair as porcentagens (50% − 20% = 30%) e concluir que o lucro ainda seria de 30% sobre o custo.",
+  "conhecimento": "O desconto incide sobre o preço de venda (base maior), reduzindo o lucro sobre o custo em mais pontos percentuais do que a taxa de desconto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q13-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Aumentos e descontos",
+  "subassunto": "Total da compra com desconto e acréscimo sucessivos",
+  "dificuldade": 5,
+  "raciocinio": "Some todos os itens da compra, aplique o fator de desconto de 8% e só então acrescente 5% sobre o novo subtotal.",
+  "enunciado": "O setor de compras de um órgão público adquiriu 25 pacotes de papel por R$ 12,00 cada, 20 caixas de canetas por R$ 7,50 cada e 10 cartuchos de tinta por R$ 80,00 cada. O fornecedor concedeu desconto de 8% sobre o valor total do pedido e, sobre o montante já com desconto, incidiu taxa de entrega de 5%. Nessas condições, o gasto final do órgão superou R$ 1.200,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os gastos brutos são R$ 300,00 de papel (25 × 12), R$ 150,00 de canetas (20 × 7,50) e R$ 800,00 de cartuchos (10 × 80), somando R$ 1.250,00. Com 8% de desconto (menos R$ 100,00), o subtotal cai para R$ 1.150,00. Aplicando 5% de taxa de entrega sobre R$ 1.150,00, acrescentam-se R$ 57,50, chegando ao gasto final de R$ 1.207,50, que realmente supera R$ 1.200,00.",
+  "pegadinha": "Parar no valor com desconto (R$ 1.150,00) ou errar por margem pequena a conta final, já que o valor ultrapassa o limite por apenas R$ 7,50.",
+  "conhecimento": "Um desconto de 8% seguido de acréscimo de 5% equivale ao fator 0,92 × 1,05 = 0,966 sobre o valor bruto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q19-1",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculo de porcentagem",
+  "subassunto": "Percentual do vencedor sobre os votos válidos",
+  "dificuldade": 5,
+  "raciocinio": "Some apenas os votos das chapas para achar a base de votos válidos e divida a votação da vencedora por essa base.",
+  "enunciado": "Na eleição para a diretoria de uma associação de servidores, com apenas duas chapas concorrentes, a chapa vencedora obteve 44% do total de votos apurados e a chapa derrotada recebeu 36%, sendo os demais votos brancos ou nulos. Considerando-se exclusivamente os votos válidos, a chapa vencedora alcançou mais de 56% da votação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Votos válidos incluem apenas os votos dados às chapas concorrentes, somando 44% + 36% = 80% do total (os outros 20% foram brancos ou nulos). Para saber a parcela da chapa vencedora entre os válidos, divide-se 44 por 80, obtendo 0,55, isto é, exatamente 55%. Como 55% fica abaixo do patamar de 56%, a afirmação não corresponde ao resultado real.",
+  "pegadinha": "Chutar por aproximação que 44% em uma base reduzida passaria de 56%, quando a divisão exata fecha em 55%.",
+  "conhecimento": "Ao excluir brancos e nulos, a soma dos votos nominais passa a ser o novo 100% para o cálculo do percentual de cada concorrente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-canaa25-q19-2",
+  "materia": "rlm",
+  "aula": "rlm-07",
+  "topico": "Cálculo de porcentagem",
+  "subassunto": "Vantagem em pontos percentuais no total e nos votos válidos",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a diferença de pontos no total e refaça as taxas de cada opção dividindo pelos votos válidos.",
+  "enunciado": "Em uma consulta interna com duas opções de escala de serviço, 48% do total de participantes votaram na opção A, 32% votaram na opção B e os demais registraram voto em branco ou nulo. Nesse cenário, a vantagem da opção A sobre a opção B foi de 16 pontos percentuais no total de participantes, mas correspondeu a 20 pontos percentuais quando computados apenas os votos válidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sobre o total de participantes, a diferença entre as opções é direta: 48 − 32 = 16 pontos percentuais. Excluindo os 20% de brancos e nulos, os votos válidos somam 80% do total (48% + 32%), de modo que a opção A obteve 48 ÷ 80 = 60% dos válidos e a opção B ficou com 32 ÷ 80 = 40%. A diferença entre 60% e 40% resulta exatamente nos 20 pontos percentuais afirmados.",
+  "pegadinha": "Acreditar que a diferença em pontos percentuais permaneceria igual a 16 mesmo após retirar os votos brancos e nulos da base.",
+  "conhecimento": "Ao reduzir a base total de 100% para 80% (votos válidos), tanto os percentuais individuais quanto a diferença entre eles são divididos por 0,80.",
+  "origem": "inedita"
  }
 ];
