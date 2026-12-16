@@ -244,6 +244,1246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-fisica-01-01",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Aceleração média",
+  "subassunto": "Média e distância no movimento variado",
+  "dificuldade": 5,
+  "raciocinio": "Converter, dividir a variação pelo tempo e usar a média das velocidades na distância.",
+  "enunciado": "Um veículo passa de 36 km/h para 108 km/h em 8 s, com aceleração constante. Nesse intervalo, sua aceleração é de 2,5 m/s², e a distância percorrida é de 160 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: acelerar é como encher um balde: importa quanto entra a cada segundo. Aqui, o que “entra” é velocidade.\nFórmula: a = Δv ÷ Δt. a é a aceleração em m/s², Δv é quanto a velocidade mudou em m/s e Δt é o tempo em s. Para a distância, d = média das velocidades × tempo, que vale quando a aceleração é constante.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s e 108 ÷ 3,6 = 30 m/s.\nPasso 2: aceleração. (30 − 10) ÷ 8 = 20 ÷ 8 = 2,5 m/s².\nPasso 3: média das velocidades. (10 + 30) ÷ 2 = 20 m/s.\nPasso 4: distância. 20 × 8 = 160 m.\nConclusão: 2,5 m/s² e 160 m, como diz o item. Quem não converte acha 72 ÷ 8 = 9 e erra tudo dali para a frente.\nRegra rápida: antes de qualquer conta com m/s², divida os km/h por 3,6.",
+  "pegadinha": "Usar km/h direto na fórmula da aceleração.",
+  "conhecimento": "No movimento uniformemente variado, a velocidade média é a média entre a inicial e a final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-02",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Aceleração vetorial",
+  "subassunto": "Componentes tangencial e centrípeta",
+  "dificuldade": 5,
+  "raciocinio": "Separar valor e direção da velocidade.",
+  "enunciado": "Um veículo percorre uma curva circular com o velocímetro fixo em 80 km/h. Nesse trecho, tanto a aceleração tangencial quanto a aceleração centrípeta do veículo são nulas, já que o módulo da velocidade não varia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em um carrossel que gira sempre no mesmo ritmo, você sente o corpo ser puxado. A rapidez não muda, mas a direção muda o tempo todo.\nRegra: a velocidade é um vetor: tem valor, direção e sentido. A aceleração tangencial muda o valor. A aceleração centrípeta muda a direção e aponta para o centro da curva.\nPasso 1: o velocímetro está parado em 80 km/h. O valor não muda, então a tangencial é zero.\nPasso 2: o veículo está em curva. A direção muda, então a centrípeta não é zero. Ela vale v² ÷ r, com v em m/s e r, o raio, em m.\nConclusão: só a tangencial é nula. O item acerta na primeira e erra na segunda, por tratar a velocidade como se fosse só um número.\nRegra rápida: fez curva, tem aceleração centrípeta, mesmo com o velocímetro parado.",
+  "pegadinha": "Achar que velocímetro fixo significa aceleração zero.",
+  "conhecimento": "A aceleração tangencial altera o módulo da velocidade; a centrípeta altera a direção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-03",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade vetorial",
+  "subassunto": "Vetor constante e trajetória",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que fica preso em cada caso: só o valor ou também a direção.",
+  "enunciado": "Se a velocidade vetorial de um móvel é constante e não nula, sua trajetória é, necessariamente, retilínea; se apenas a velocidade escalar é constante, a trajetória pode ser curvilínea.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “ande sempre a 5 km/h” é uma ordem diferente de “ande sempre a 5 km/h para o norte”. A primeira deixa fazer curva. A segunda, não.\nRegra: velocidade escalar é só o valor. Velocidade vetorial é valor + direção + sentido. Vetor constante quer dizer que nenhuma das três coisas muda.\nPasso 1: vetor constante. A direção não muda. Sem mudar de direção, só se anda em linha reta.\nPasso 2: escalar constante. Só o valor está preso. A direção fica livre, como em uma rotatória feita sempre a 30 km/h.\nConclusão: as duas partes do item estão de acordo com a regra. A palavra “necessariamente” assusta, mas aqui ela está certa.\nRegra rápida: vetor constante = linha reta no mesmo ritmo; escalar constante = mesmo ritmo, com ou sem curva.",
+  "pegadinha": "Desconfiar de “necessariamente” e marcar como falso.",
+  "conhecimento": "No movimento circular uniforme, a velocidade escalar é constante e a vetorial varia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-04",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Equação de Torricelli",
+  "subassunto": "Velocidade e distância",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar Torricelli nas duas distâncias e comparar.",
+  "enunciado": "Um veículo parte do repouso e mantém aceleração constante de 2 m/s². Ao completar 100 m, sua velocidade é de 72 km/h, e, ao completar 200 m, é de 144 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quanto mais rápido o carro vai, menos tempo ele gasta em cada trecho de 100 m. Com menos tempo acelerando, ganha menos velocidade no segundo trecho.\nFórmula: v² = v₀² + 2 × a × d (Torricelli). v é a velocidade final e v₀ a inicial, em m/s; a é a aceleração em m/s²; d é a distância em m. Serve porque o item não dá o tempo.\nPasso 1: em 100 m. v² = 0 + 2 × 2 × 100 = 400, logo v = 20 m/s.\nPasso 2: converter. 20 × 3,6 = 72 km/h. A primeira parte confere.\nPasso 3: em 200 m. v² = 2 × 2 × 200 = 800, logo v ≈ 28,3 m/s.\nPasso 4: converter. 28,3 × 3,6 ≈ 102 km/h.\nConclusão: aos 200 m são cerca de 102 km/h, e não 144. O 144 vem de achar que dobrar a distância dobra a velocidade.\nRegra rápida: saindo do repouso, para dobrar a velocidade é preciso percorrer 4 vezes a distância.",
+  "pegadinha": "Tratar velocidade e distância como proporcionais.",
+  "conhecimento": "Em Torricelli, quem cresce junto com a distância é o quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-05",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Conversão de unidades",
+  "subassunto": "Excesso percentual sobre o limite",
+  "dificuldade": 5,
+  "raciocinio": "Converter, achar a diferença e dividir pelo limite.",
+  "enunciado": "Um veículo que percorre 1,8 km por minuto, em ritmo constante, trafega a 30 m/s e excede em 18% o limite de uma via de 90 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: se um lanche de 90 reais passa a custar 108, o aumento foi de 18 reais, mas não de 18%. Diferença e porcentagem são coisas distintas.\nFórmula: excesso em % = (velocidade − limite) ÷ limite × 100. A divisão é pelo limite porque ele é o ponto de comparação.\nPasso 1: passar para m/s. 1,8 km = 1.800 m e 1 min = 60 s. 1.800 ÷ 60 = 30 m/s.\nPasso 2: passar para km/h. 30 × 3,6 = 108 km/h.\nPasso 3: diferença. 108 − 90 = 18 km/h.\nPasso 4: porcentagem. 18 ÷ 90 = 0,20 = 20%.\nConclusão: o excesso é de 20%. O 18 do item é a diferença em km/h, e não em porcentagem.\nRegra rápida: porcentagem de excesso é a diferença dividida pelo limite.",
+  "pegadinha": "Confundir a diferença em km/h com o excesso percentual.",
+  "conhecimento": "Para ir de m/s a km/h, multiplica-se por 3,6; para voltar, divide-se.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-06",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Função horária do espaço",
+  "subassunto": "Distância em um segundo específico",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o espaço até 5 s e até 4 s e subtrair.",
+  "enunciado": "Um veículo a 54 km/h passa a acelerar a 2 m/s², de modo constante. Durante o quinto segundo dessa aceleração, ele percorre 24 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “quinto segundo” é como “quinto andar”: é um pedaço só, entre o fim do quarto e o fim do quinto. Não é a soma dos cinco.\nFórmula: d = v₀ × t + a × t² ÷ 2. d é a distância em m, v₀ é a velocidade inicial em m/s, a é a aceleração em m/s² e t é o tempo em s.\nPasso 1: converter. 54 ÷ 3,6 = 15 m/s.\nPasso 2: distância em 5 s. 15 × 5 + 2 × 25 ÷ 2 = 75 + 25 = 100 m.\nPasso 3: distância em 4 s. 15 × 4 + 2 × 16 ÷ 2 = 60 + 16 = 76 m.\nPasso 4: o quinto segundo é a diferença. 100 − 76 = 24 m.\nConclusão: 24 m, como diz o item. Quem responde 100 m somou os cinco segundos; quem responde 20 m dividiu 100 por 5.\nRegra rápida: distância “no enésimo segundo” = distância até ele menos distância até o anterior.",
+  "pegadinha": "Entender “durante o quinto segundo” como “durante cinco segundos”.",
+  "conhecimento": "No movimento acelerado, cada segundo rende mais metros que o anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-07",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Frenagem uniforme",
+  "subassunto": "Distância em cada metade do tempo",
+  "dificuldade": 5,
+  "raciocinio": "Achar a velocidade no meio do tempo e usar a média no primeiro trecho.",
+  "enunciado": "Um veículo a 108 km/h freia com desaceleração constante e para em 6 s. Ele percorre, ao todo, 90 m, dos quais 45 m nos 3 primeiros segundos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na freada, o começo é a parte rápida. É como beber um copo de suco: os primeiros goles são os maiores.\nFórmula: distância = média das velocidades × tempo. Serve porque a desaceleração é constante. Velocidades em m/s e tempo em s.\nPasso 1: converter. 108 ÷ 3,6 = 30 m/s.\nPasso 2: total. Média = (30 + 0) ÷ 2 = 15 m/s. 15 × 6 = 90 m. Essa parte confere.\nPasso 3: velocidade aos 3 s. Perde 30 em 6 s, então perde 15 em 3 s. Sobram 15 m/s.\nPasso 4: primeiros 3 s. Média = (30 + 15) ÷ 2 = 22,5 m/s. 22,5 × 3 = 67,5 m.\nConclusão: são 67,5 m na primeira metade do tempo e só 22,5 m na segunda. O 45 vem de dividir os 90 m ao meio.\nRegra rápida: na frenagem até parar, a primeira metade do tempo gasta três quartos da distância.",
+  "pegadinha": "Dividir a distância em partes iguais porque o tempo foi dividido em partes iguais.",
+  "conhecimento": "Com velocidade variável, tempos iguais não rendem distâncias iguais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-08",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Referencial",
+  "subassunto": "Movimento relativo entre três veículos",
+  "dificuldade": 5,
+  "raciocinio": "Comparar primeiro os dois que andam juntos e depois somar a velocidade do que vem de frente.",
+  "enunciado": "Dois veículos trafegam lado a lado, no mesmo sentido, a 90 km/h. Um terceiro, 1 km à frente deles, vem em sentido contrário, também a 90 km/h. Os dois primeiros estão em repouso um em relação ao outro e cruzarão com o terceiro em 20 s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no metrô, quem está sentado ao seu lado está parado para você, embora os dois corram pelo túnel. Já o trem que vem de frente parece passar voando.\nRegra: no mesmo sentido, as velocidades se subtraem. Em sentidos contrários, elas se somam. O tempo é a distância dividida por essa velocidade relativa.\nPasso 1: os dois lado a lado. 90 − 90 = 0. Um está em repouso em relação ao outro.\nPasso 2: contra o terceiro. 90 + 90 = 180 km/h.\nPasso 3: converter. 180 ÷ 3,6 = 50 m/s.\nPasso 4: tempo. 1 km = 1.000 m. 1.000 ÷ 50 = 20 s.\nConclusão: repouso entre os dois e encontro em 20 s, como diz o item. Quem usa só 90 km/h (25 m/s) acha 40 s.\nRegra rápida: de frente, some as velocidades; no mesmo sentido, subtraia.",
+  "pegadinha": "Achar que um veículo a 90 km/h não pode estar em repouso, ou esquecer de somar as velocidades.",
+  "conhecimento": "Repouso e movimento dependem do referencial escolhido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-01",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Movimento circular uniforme",
+  "subassunto": "Rodas de raios diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Fixar v igual e olhar onde o raio aparece em cada fórmula.",
+  "enunciado": "Um trator tem rodas traseiras com o dobro do raio das dianteiras. Em velocidade constante e sem deslizamento, as dianteiras giram com o dobro da frequência das traseiras, e a aceleração centrípeta na borda é a mesma nas quatro rodas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um adulto e uma criança andam de mãos dadas. Os dois avançam igual, mas a criança dá mais passos. A roda pequena é a criança.\nFórmula: v = 2 × π × r × f e a = v² ÷ r. v é a velocidade da borda em m/s, r é o raio em m, f é a frequência em voltas por segundo e a é a aceleração centrípeta em m/s².\nPasso 1: sem deslizar, a borda das quatro rodas tem a mesma velocidade v, a do trator.\nPasso 2: frequência. Com v igual, metade do raio pede o dobro das voltas. Essa parte confere.\nPasso 3: aceleração. a = v² ÷ r. Com v igual e metade do raio, o resultado é o dobro.\nConclusão: na borda das dianteiras a aceleração é o dobro, e não a mesma. O erro é achar que, se a velocidade é igual, a aceleração também é.\nRegra rápida: mesma velocidade na borda, roda menor gira mais e tem aceleração centrípeta maior.",
+  "pegadinha": "Estender para a aceleração a igualdade que só vale para a velocidade da borda.",
+  "conhecimento": "Com a mesma velocidade linear, a aceleração centrípeta é inversamente proporcional ao raio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-02",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Aceleração centrípeta",
+  "subassunto": "Dois pontos do mesmo corpo",
+  "dificuldade": 5,
+  "raciocinio": "Usar a fórmula com ω, que é o que não muda.",
+  "enunciado": "Em uma hélice que gira com velocidade angular constante, um ponto A está a 20 cm do eixo e um ponto B, a 60 cm. Nesse caso, a velocidade linear de B é o triplo da de A, e a aceleração centrípeta de B é nove vezes a de A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma fila de mãos dadas que gira em torno de um poste, quem está na ponta corre mais. Mas todos completam a volta juntos.\nFórmula: v = ω × r e a = ω² × r. ω é a velocidade angular em rad/s, igual para todos os pontos do mesmo corpo. r é a distância ao eixo em m.\nPasso 1: comparar os raios. 60 ÷ 20 = 3. B está 3 vezes mais longe.\nPasso 2: velocidade linear. v = ω × r, com ω igual. B tem 3 vezes a de A. Essa parte confere.\nPasso 3: aceleração. a = ω² × r. O ω² é igual para os dois, e só o r muda. B tem 3 vezes a de A.\nConclusão: a aceleração é o triplo, e não nove vezes. O 9 sai de usar a = v² ÷ r e esquecer de dividir pelo raio, que também triplicou: 9 ÷ 3 = 3.\nRegra rápida: no mesmo corpo girando, tudo cresce na mesma proporção do raio.",
+  "pegadinha": "Elevar ao quadrado a razão das velocidades e esquecer que o raio também mudou.",
+  "conhecimento": "Pontos do mesmo corpo em rotação têm a mesma velocidade angular, o mesmo período e a mesma frequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-03",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Aceleração centrípeta",
+  "subassunto": "Velocidade para reduzir a aceleração",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a aceleração na velocidade proposta e comparar.",
+  "enunciado": "Em uma curva de raio 125 m, um veículo a 90 km/h tem aceleração centrípeta de 5 m/s². Para que essa aceleração caia à metade, na mesma curva, a velocidade deve ser reduzida para 45 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na massa de pizza, metade do diâmetro não dá metade da pizza: dá um quarto. Onde há quadrado, metade vira um quarto.\nFórmula: a = v² ÷ r. a é a aceleração centrípeta em m/s², v é a velocidade em m/s e r é o raio da curva em m.\nPasso 1: converter. 90 ÷ 3,6 = 25 m/s.\nPasso 2: aceleração a 90 km/h. 25² ÷ 125 = 625 ÷ 125 = 5 m/s². Confere.\nPasso 3: testar 45 km/h. 45 ÷ 3,6 = 12,5 m/s. 12,5² ÷ 125 = 156,25 ÷ 125 = 1,25 m/s².\nPasso 4: comparar. 1,25 é um quarto de 5, e não a metade.\nConclusão: a 45 km/h a aceleração cai para um quarto. Para cair à metade (2,5 m/s²), a velocidade seria de cerca de 64 km/h.\nRegra rápida: metade da velocidade, um quarto da aceleração centrípeta.",
+  "pegadinha": "Tratar velocidade e aceleração centrípeta como proporcionais.",
+  "conhecimento": "Com raio fixo, a aceleração centrípeta varia com o quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-04",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Período, frequência e velocidade linear",
+  "subassunto": "Disco em rotação",
+  "dificuldade": 5,
+  "raciocinio": "Converter rpm e cm, depois aplicar as três fórmulas em ordem.",
+  "enunciado": "Um disco gira a 1.200 rotações por minuto. Considerado π = 3, seu período é de 0,05 s, e um ponto a 10 cm do centro tem velocidade linear de 12 m/s e aceleração centrípeta de 1.440 m/s².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a roda da bicicleta dá tantas voltas por segundo. Sabendo isso, dá para achar o tempo de uma volta e a rapidez de um ponto do aro.\nFórmula: T = 1 ÷ f, v = 2 × π × r × f e a = v² ÷ r. T é o período em s, f é a frequência em Hz (voltas por segundo), r é o raio em m, v é a velocidade em m/s.\nPasso 1: voltas por segundo. 1.200 ÷ 60 = 20 Hz.\nPasso 2: período. 1 ÷ 20 = 0,05 s.\nPasso 3: raio em metros. 10 cm = 0,1 m.\nPasso 4: velocidade. 2 × 3 × 0,1 × 20 = 12 m/s.\nPasso 5: aceleração. 12² ÷ 0,1 = 144 ÷ 0,1 = 1.440 m/s².\nConclusão: os três valores conferem. O número 1.440 parece exagerado, mas é comum em peças que giram rápido.\nRegra rápida: rpm ÷ 60 = Hz, e o período é o inverso do Hz.",
+  "pegadinha": "Estranhar a aceleração alta e marcar como falso, ou esquecer de passar rpm para Hz.",
+  "conhecimento": "A aceleração centrípeta pode ser muito maior que a da gravidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-05",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Velocidade linear das rodas",
+  "subassunto": "Pneu menor e velocímetro",
+  "dificuldade": 5,
+  "raciocinio": "Manter a rotação fixa e aplicar a redução do raio.",
+  "enunciado": "O velocímetro de um veículo calcula a velocidade a partir da rotação das rodas. Se os pneus originais forem trocados por outros de raio 5% menor, sem novo ajuste do aparelho, a velocidade real será de 95 km/h quando o velocímetro indicar 100 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você mede a sala contando passos. Se uma criança contar no seu lugar, ela dará mais passos, e você pensará que a sala cresceu. A roda menor engana o velocímetro do mesmo jeito.\nFórmula: v = 2 × π × r × f. v é a velocidade em m/s, r é o raio da roda em m e f é o número de voltas por segundo. O aparelho só enxerga f e usa o raio antigo.\nPasso 1: marcando 100 km/h, o número de voltas f é o mesmo de antes.\nPasso 2: o raio agora é 5% menor, ou seja, 0,95 do antigo.\nPasso 3: com f igual, v muda na mesma proporção do raio. 0,95 × 100 = 95 km/h.\nConclusão: a velocidade real é de 95 km/h, menor que a indicada, como diz o item. Com pneu maior seria o contrário: o aparelho marcaria menos que o real.\nRegra rápida: pneu menor, velocímetro marca a mais; pneu maior, marca a menos.",
+  "pegadinha": "Inverter o efeito e achar que a velocidade real ficaria maior.",
+  "conhecimento": "Para a mesma rotação, a velocidade linear é diretamente proporcional ao raio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-06",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento horizontal",
+  "subassunto": "Tempo e velocidade de impacto",
+  "dificuldade": 5,
+  "raciocinio": "Separar vertical e horizontal e só depois juntar as velocidades.",
+  "enunciado": "Da mesma altura e no mesmo instante, um projétil é disparado na horizontal e outro é solto do repouso. Desprezada a resistência do ar, os dois atingem o solo plano ao mesmo tempo e com velocidades de mesmo módulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas bolinhas saem juntas da beira da mesa, uma empurrada e outra só solta. As duas tocam o chão no mesmo instante, mas a empurrada chega mais rápida.\nRegra: no lançamento horizontal há dois movimentos ao mesmo tempo. Na vertical, uma queda comum. Na horizontal, velocidade constante. Um não atrapalha o outro.\nPasso 1: tempo. Só a vertical decide. A altura é a mesma, então o tempo é igual. Essa parte confere.\nPasso 2: velocidade vertical no impacto. v = g × t, com t igual. É a mesma para os dois.\nPasso 3: velocidade horizontal. O solto tem zero. O disparado mantém a do disparo.\nPasso 4: velocidade total. No disparado, a horizontal se junta à vertical, e o valor fica maior.\nConclusão: tempos iguais, velocidades diferentes. O item erra só no fim, ao igualar as velocidades.\nRegra rápida: a altura decide o tempo; a velocidade horizontal só aumenta o alcance e a rapidez no impacto.",
+  "pegadinha": "Concluir que, por chegarem juntos, chegam com a mesma velocidade.",
+  "conhecimento": "No lançamento horizontal, a velocidade de impacto reúne a componente horizontal e a vertical.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-07",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento vertical",
+  "subassunto": "Efeito de dobrar a velocidade inicial",
+  "dificuldade": 5,
+  "raciocinio": "Testar com números fáceis e comparar antes e depois.",
+  "enunciado": "Em um lançamento vertical para cima, desprezada a resistência do ar, dobrar a velocidade inicial faz o tempo total de voo dobrar e a altura máxima quadruplicar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem joga a bola para cima com o dobro da rapidez vê a bola subir por mais tempo e também mais depressa. Os dois efeitos se multiplicam na altura.\nFórmula: t = 2 × v₀ ÷ g, tempo de ida e volta, e h = v₀² ÷ (2 × g), altura máxima. v₀ é a velocidade de lançamento em m/s e g é a gravidade em m/s².\nPasso 1: teste com v₀ = 10 m/s e g = 10. t = 20 ÷ 10 = 2 s. h = 100 ÷ 20 = 5 m.\nPasso 2: agora com o dobro, v₀ = 20 m/s. t = 40 ÷ 10 = 4 s. h = 400 ÷ 20 = 20 m.\nPasso 3: comparar. O tempo foi de 2 para 4 s, o dobro. A altura foi de 5 para 20 m, o quádruplo.\nConclusão: o item está de acordo com as duas contas. Quem esquece o quadrado da velocidade diz que a altura só dobra.\nRegra rápida: o tempo segue v; a altura segue v².",
+  "pegadinha": "Achar que tempo e altura crescem na mesma proporção.",
+  "conhecimento": "A altura máxima é proporcional ao quadrado da velocidade de lançamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-08",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento oblíquo",
+  "subassunto": "Altura máxima e alcance",
+  "dificuldade": 5,
+  "raciocinio": "Decompor, achar o tempo pela vertical e usá-lo na horizontal.",
+  "enunciado": "Um objeto é lançado do solo plano a 25 m/s, sob um ângulo de seno 0,6 e cosseno 0,8. Desprezada a resistência do ar e considerado g = 10 m/s², ele atinge altura máxima de 11,25 m e alcance de 60 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o chute para o gol sobe e avança ao mesmo tempo. Separe as duas coisas: uma conta para a subida e outra para o avanço.\nFórmula: vy = v × sen e vx = v × cos. vy é a parte da velocidade que sobe e vx é a parte que avança, em m/s. Altura h = vy² ÷ (2 × g). Alcance = vx × tempo de voo.\nPasso 1: parte vertical. 25 × 0,6 = 15 m/s.\nPasso 2: parte horizontal. 25 × 0,8 = 20 m/s.\nPasso 3: altura. 15² ÷ 20 = 225 ÷ 20 = 11,25 m.\nPasso 4: tempo. Sobe em 15 ÷ 10 = 1,5 s e desce em mais 1,5 s. Total de 3 s.\nPasso 5: alcance. 20 × 3 = 60 m.\nConclusão: 11,25 m e 60 m, como diz o item. Quem usa só o tempo de subida acha 30 m de alcance.\nRegra rápida: seno para subir, cosseno para avançar, e o tempo conta ida e volta.",
+  "pegadinha": "Usar o tempo de subida no alcance ou trocar seno por cosseno.",
+  "conhecimento": "No lançamento oblíquo, a componente horizontal é constante e a vertical sofre a gravidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-09",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento vertical",
+  "subassunto": "Peça que se solta durante a subida",
+  "dificuldade": 5,
+  "raciocinio": "Incluir a velocidade de subida na equação da altura.",
+  "enunciado": "Um drone sobe na vertical a 10 m/s quando, a 40 m do solo, uma peça se solta dele. Desprezada a resistência do ar e considerado g = 10 m/s², a peça atinge o solo 4 s depois de se soltar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem salta de um elevador de carga que sobe ainda sobe um pouquinho antes de cair. A peça também leva com ela a velocidade do drone.\nFórmula: h = h₀ + v₀ × t − g × t² ÷ 2. h₀ é a altura inicial em m, v₀ é a velocidade para cima em m/s, g é a gravidade em m/s² e t é o tempo em s.\nPasso 1: colocar os dados. No solo, h = 0. 0 = 40 + 10t − 5t².\nPasso 2: dividir por 5 e arrumar. t² − 2t − 8 = 0.\nPasso 3: achar dois números com soma 2 e produto −8. São 4 e −2.\nPasso 4: tempo negativo não serve. Fica t = 4 s.\nPasso 5: conferir. 40 + 10 × 4 − 5 × 16 = 40 + 40 − 80 = 0.\nConclusão: 4 s, como diz o item. Quem esquece a velocidade inicial faz 5t² = 40 e acha cerca de 2,8 s.\nRegra rápida: o que se solta de algo em movimento começa com a velocidade desse algo.",
+  "pegadinha": "Tratar a peça como se partisse do repouso.",
+  "conhecimento": "Pela inércia, o corpo que se desprende mantém, no início, a velocidade do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-01",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força normal",
+  "subassunto": "Elevador que desce freando",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir o sentido da aceleração antes de somar ou subtrair.",
+  "enunciado": "Uma pessoa de 80 kg está sobre uma balança, em um elevador que desce e reduz a velocidade à razão de 2 m/s² para parar em um andar. Considerado g = 10 m/s², a balança, graduada em newtons, indica 960 N nesse trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no fim da descida, quando o elevador freia, as pernas pesam. O piso empurra você com mais força para conseguir parar a descida.\nFórmula: N − P = m × a. N é a força do piso (a marca da balança) em N, P é o peso em N, m é a massa em kg e a é a aceleração em m/s². Vale porque a resultante causa a aceleração.\nPasso 1: direção da aceleração. O elevador desce e freia. Frear na descida é acelerar para cima.\nPasso 2: peso. 80 × 10 = 800 N.\nPasso 3: força extra. 80 × 2 = 160 N.\nPasso 4: balança. N = 800 + 160 = 960 N.\nConclusão: 960 N, como diz o item. Quem só vê que o elevador desce faz 800 − 160 = 640 N, o valor do começo da descida.\nRegra rápida: não olhe se sobe ou desce; olhe para onde aponta a aceleração.",
+  "pegadinha": "Associar descida a balança marcando menos.",
+  "conhecimento": "A aceleração para cima aumenta a normal, tanto na subida acelerada quanto na descida freada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-02",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Plano inclinado",
+  "subassunto": "Aceleração e força normal",
+  "dificuldade": 5,
+  "raciocinio": "Decompor o peso e ver qual parte a superfície equilibra.",
+  "enunciado": "Um bloco desce, sem atrito, uma rampa com inclinação de 30° (sen 30° = 0,5). Considerado g = 10 m/s², a aceleração do bloco é de 5 m/s², qualquer que seja sua massa, e a força normal sobre ele tem o mesmo módulo do peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: deitar em uma cama reta é diferente de deitar em um escorregador. No escorregador, parte do seu peso serve para descer, e a superfície segura só o resto.\nFórmula: na rampa, o peso se divide em dois. Px = P × sen, que puxa rampa abaixo, e Py = P × cos, que aperta a rampa. A normal equilibra só o Py.\nPasso 1: força que puxa. Px = m × 10 × 0,5 = 5 × m.\nPasso 2: aceleração. a = Px ÷ m = 5 × m ÷ m = 5 m/s². A massa some da conta. Essa parte confere.\nPasso 3: normal. N = P × cos 30°, e cos 30° é cerca de 0,87. Logo, N é 87% do peso.\nConclusão: a normal é menor que o peso. Ela só se iguala ao peso em piso horizontal, sem outra força na vertical.\nRegra rápida: na rampa, o seno desce e o cosseno aperta.",
+  "pegadinha": "Levar para a rampa a igualdade entre normal e peso do piso horizontal.",
+  "conhecimento": "No plano inclinado sem atrito, a = g × sen do ângulo, sem depender da massa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-03",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Atrito estático",
+  "subassunto": "Valor do atrito com o corpo parado",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o limite, ver se o corpo anda e, se não andar, igualar as forças.",
+  "enunciado": "Uma caixa de 50 kg, em repouso sobre piso horizontal, é empurrada por uma força horizontal de 200 N. Os coeficientes de atrito estático e cinético são 0,6 e 0,4, e g = 10 m/s². A caixa permanece em repouso, e a força de atrito sobre ela é de 300 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em um cabo de guerra empatado, os dois lados puxam igual. Enquanto a caixa não anda, o atrito só responde na medida do empurrão.\nFórmula: atrito máximo = μe × N. μe é o coeficiente estático (um número sem unidade) e N é a normal em N. Esse valor é o limite, e não a força que age o tempo todo.\nPasso 1: normal. Em piso horizontal, 50 × 10 = 500 N.\nPasso 2: limite do atrito. 0,6 × 500 = 300 N.\nPasso 3: comparar. O empurrão de 200 N é menor que 300 N. A caixa não sai do lugar.\nPasso 4: atrito real. Parada, as forças se anulam. O atrito é de 200 N.\nConclusão: a caixa fica parada, mas o atrito é de 200 N. Os 300 N do item são o máximo que ele poderia atingir.\nRegra rápida: com o corpo parado, atrito = força aplicada; μ × N é só o teto.",
+  "pegadinha": "Confundir o atrito máximo com o atrito que está agindo.",
+  "conhecimento": "O atrito estático varia de zero até o limite μe × N.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-04",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Freios ABS",
+  "subassunto": "Atrito estático e cinético na frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada situação ao seu coeficiente e calcular as duas distâncias.",
+  "enunciado": "Em pista plana, os coeficientes de atrito estático e cinético entre pneus e asfalto são 0,8 e 0,6, e g = 10 m/s². A 86,4 km/h, um veículo com ABS, que usa o atrito estático máximo, para em 12 m a menos que outro que trava as rodas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: empurrar um armário é mais difícil antes de ele começar a deslizar. Depois que desliza, fica mais fácil. O pneu que não desliza “agarra” mais.\nFórmula: d = v² ÷ (2 × μ × g). d é a distância até parar em m, v é a velocidade em m/s, μ é o coeficiente de atrito e g é a gravidade em m/s². A massa não aparece.\nPasso 1: converter. 86,4 ÷ 3,6 = 24 m/s. 24² = 576.\nPasso 2: com ABS, o pneu não desliza e vale o 0,8. 576 ÷ (2 × 0,8 × 10) = 576 ÷ 16 = 36 m.\nPasso 3: com rodas travadas, o pneu desliza e vale o 0,6. 576 ÷ 12 = 48 m.\nPasso 4: diferença. 48 − 36 = 12 m.\nConclusão: 12 m a menos, como diz o item. Quem troca os coeficientes acha que a roda travada freia melhor.\nRegra rápida: roda girando = atrito estático, maior; roda travada = atrito cinético, menor.",
+  "pegadinha": "Achar que roda travada freia em menos espaço.",
+  "conhecimento": "O ABS evita o travamento das rodas e mantém o controle da direção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-05",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força centrípeta",
+  "subassunto": "Veículo no topo de uma lombada",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a força centrípeta e comparar com o peso.",
+  "enunciado": "Um veículo de 1.000 kg passa a 36 km/h pelo ponto mais alto de uma lombada circular de raio 20 m. Considerado g = 10 m/s², a força normal sobre ele é metade do peso, e, a 54 km/h, ele perderia o contato com o solo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na montanha-russa, no alto do morrinho, o corpo quase sai do assento. Quanto mais rápido, menos o assento empurra você.\nFórmula: no alto, P − N = m × v² ÷ r. P é o peso e N é a normal, em N; m é a massa em kg; v é a velocidade em m/s; r é o raio em m. Parte do peso é usada para fazer a curva.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s.\nPasso 2: força para a curva. 1.000 × 10² ÷ 20 = 5.000 N.\nPasso 3: normal. O peso é 10.000 N. 10.000 − 5.000 = 5.000 N, metade do peso.\nPasso 4: a 54 km/h são 15 m/s. 1.000 × 225 ÷ 20 = 11.250 N.\nPasso 5: comparar. 11.250 N é mais que o peso. Nem o peso inteiro segura o veículo na curva.\nConclusão: as duas partes do item conferem. O limite é v² = g × r = 200, ou seja, cerca de 51 km/h.\nRegra rápida: no alto da lombada, o veículo “voa” quando v² passa de g × r.",
+  "pegadinha": "Igualar a normal ao peso só porque a pista parece plana no topo.",
+  "conhecimento": "No topo da lombada, a resultante aponta para baixo, para o centro da curva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-06",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força centrípeta",
+  "subassunto": "Lombada e depressão",
+  "dificuldade": 5,
+  "raciocinio": "Escrever a normal nos dois pontos e comparar só a parte m × v² ÷ r.",
+  "enunciado": "Um veículo passa, com a mesma velocidade, pelo topo de uma lombada e pelo fundo de uma depressão, ambas circulares e de mesmo raio, sem perder o contato com a pista. A normal é menor que o peso na lombada e maior que ele na depressão, mas a resultante tem o mesmo módulo nos dois pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no balanço, no ponto mais baixo, você afunda no assento. No alto do morrinho da montanha-russa, quase flutua. São curvas iguais, uma virada para cima e outra para baixo.\nFórmula: resultante = m × v² ÷ r, sempre para o centro da curva. m é a massa em kg, v é a velocidade em m/s e r é o raio em m.\nPasso 1: lombada. O centro está embaixo. O peso ganha da normal: N = P − m × v² ÷ r.\nPasso 2: depressão. O centro está em cima. A normal ganha do peso: N = P + m × v² ÷ r.\nPasso 3: resultante. Massa, velocidade e raio são iguais nos dois pontos. Então m × v² ÷ r também é igual.\nConclusão: a normal muda, mas a resultante tem o mesmo valor. Só o sentido dela troca, como diz o item.\nRegra rápida: lombada tira da normal, depressão soma na normal, e a centrípeta é a mesma.",
+  "pegadinha": "Achar que, se a normal muda, a resultante também muda.",
+  "conhecimento": "A resultante centrípeta depende de massa, velocidade e raio, e não da forma para cima ou para baixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-07",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força centrípeta",
+  "subassunto": "Velocidade mínima no globo da morte",
+  "dificuldade": 5,
+  "raciocinio": "Igualar o peso à força centrípeta e ver o que é cortado.",
+  "enunciado": "Uma motocicleta percorre, na vertical, o interior de um globo de raio 3,6 m. Considerado g = 10 m/s², a menor velocidade com que ela passa pelo ponto mais alto, sem cair, é de 21,6 km/h, valor que será maior se a massa do conjunto aumentar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: gire um balde com água por cima da cabeça. Se girar rápido, a água não cai, seja meio balde ou um balde cheio.\nFórmula: v² = g × r. v é a velocidade mínima em m/s, g é a gravidade em m/s² e r é o raio em m. No limite, a parede não empurra, e só o peso faz a curva: m × g = m × v² ÷ r.\nPasso 1: a massa aparece dos dois lados e é cortada.\nPasso 2: conta. v² = 10 × 3,6 = 36, logo v = 6 m/s.\nPasso 3: converter. 6 × 3,6 = 21,6 km/h. Essa parte confere.\nConclusão: o número está certo, mas o final, não. Com mais massa, o peso cresce, e a força necessária para a curva cresce igual. A velocidade mínima não muda.\nRegra rápida: no ponto mais alto, velocidade mínima = raiz de g × r, sem massa.",
+  "pegadinha": "Aceitar o final do item porque o cálculo da velocidade está certo.",
+  "conhecimento": "Na velocidade mínima, a normal é zero no ponto mais alto, e o peso é a própria força centrípeta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-08",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Segunda lei de Newton",
+  "subassunto": "Força de contato entre blocos",
+  "dificuldade": 5,
+  "raciocinio": "Achar a aceleração do conjunto e ver qual bloco é movido pelo contato.",
+  "enunciado": "Em piso horizontal sem atrito, um bloco de 6 kg está encostado em outro de 4 kg. Uma força horizontal de 50 N, aplicada no de 6 kg, empurra os dois. A força de contato entre eles é de 20 N, valor que se mantém se os 50 N forem aplicados, em sentido oposto, no bloco de 4 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem empurra dois carrinhos encaixados faz mais força “entre” eles quando o mais pesado é o que vai na frente.\nFórmula: F = m × a. F é a força em N, m é a massa em kg e a é a aceleração em m/s². Para os dois juntos, usa-se a massa total; para o contato, só a massa de quem é empurrado por ele.\nPasso 1: aceleração do conjunto. 50 ÷ (6 + 4) = 5 m/s².\nPasso 2: empurrando no de 6 kg, o contato move o de 4 kg. 4 × 5 = 20 N. Confere.\nPasso 3: empurrando no de 4 kg, a aceleração é a mesma, mas o contato agora move o de 6 kg. 6 × 5 = 30 N.\nConclusão: no segundo caso são 30 N, e não 20 N. O erro é pensar que o contato depende só da força total.\nRegra rápida: força de contato = massa do bloco da frente × aceleração do conjunto.",
+  "pegadinha": "Achar que inverter o lado do empurrão não muda nada, já que a aceleração é a mesma.",
+  "conhecimento": "A aceleração é comum ao conjunto, mas a força interna depende da massa que ela precisa mover.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-09",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força de tração",
+  "subassunto": "Cabo que iça um veículo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a tração nos dois casos e comparar com o limite.",
+  "enunciado": "Um cabo que suporta tração de até 12.000 N iça, na vertical, um veículo de 1.000 kg. Considerado g = 10 m/s², o cabo resiste se o veículo subir com velocidade constante, mas se rompe se ele subir com aceleração de 2,5 m/s².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: erguer devagar uma sacola cheia é tranquilo. Dar um puxão para cima pode arrebentar a alça, com o mesmo peso dentro.\nFórmula: T = P + m × a, na subida acelerada. T é a tração no cabo em N, P é o peso em N, m é a massa em kg e a é a aceleração em m/s².\nPasso 1: peso. 1.000 × 10 = 10.000 N.\nPasso 2: velocidade constante. A aceleração é zero, então T = 10.000 N. Fica abaixo de 12.000 N, e o cabo resiste.\nPasso 3: subida acelerada. 1.000 × 2,5 = 2.500 N a mais. T = 10.000 + 2.500 = 12.500 N.\nPasso 4: comparar. 12.500 N passa de 12.000 N, e o cabo se rompe.\nConclusão: os dois resultados conferem com o item. A velocidade de subida não importa; o que pesa no cabo é a aceleração.\nRegra rápida: subir em ritmo constante, T = P; acelerar para cima, T maior que P.",
+  "pegadinha": "Achar que qualquer subida exige tração maior que o peso.",
+  "conhecimento": "Com velocidade constante, a resultante é nula, mesmo com o corpo em movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-10",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Terceira lei de Newton",
+  "subassunto": "Peso e normal",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar em qual corpo cada força age.",
+  "enunciado": "Em um veículo parado sobre pista horizontal, o peso e a força normal exercida pela pista têm o mesmo módulo, a mesma direção e sentidos opostos, mas não constituem um par de ação e reação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ação e reação são como um aperto de mãos: cada pessoa aperta a mão da outra. Nunca são dois apertos na mesma mão.\nRegra: as forças de ação e reação agem em corpos diferentes. Se as duas forças agem no mesmo corpo, elas não formam esse par, mesmo que sejam iguais e opostas.\nPasso 1: peso. É a Terra que puxa o veículo. A reação é o veículo puxando a Terra.\nPasso 2: normal. É a pista que empurra o veículo. A reação é o veículo empurrando a pista.\nPasso 3: comparar. Peso e normal agem, as duas, no veículo. Então não são par uma da outra.\nConclusão: elas são iguais porque o veículo está parado e as forças se equilibram, e não por causa da terceira lei. O item está de acordo com isso.\nRegra rápida: mesmas forças no mesmo corpo é equilíbrio; em corpos diferentes, ação e reação.",
+  "pegadinha": "Ver duas forças iguais e opostas e concluir que são ação e reação.",
+  "conhecimento": "Forças de ação e reação nunca se anulam, porque agem em corpos diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-11",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Atrito em curvas",
+  "subassunto": "Velocidade máxima e raio",
+  "dificuldade": 5,
+  "raciocinio": "Testar com números antes e depois de dobrar o raio.",
+  "enunciado": "Em uma curva plana, com o mesmo coeficiente de atrito, a velocidade máxima para não derrapar independe da massa do veículo e dobra quando o raio da curva dobra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: curva aberta permite andar mais rápido, mas não tanto quanto parece. Dobrar o raio não dá direito a dobrar o velocímetro.\nFórmula: v² = μ × g × r. v é a velocidade máxima em m/s, μ é o coeficiente de atrito, g é a gravidade em m/s² e r é o raio em m. Vem de igualar o atrito máximo à força que faz a curva. A massa é cortada.\nPasso 1: massa. Ela não aparece na fórmula. A primeira parte confere.\nPasso 2: teste com μ = 0,5, g = 10 e r = 80 m. v² = 0,5 × 10 × 80 = 400, logo v = 20 m/s.\nPasso 3: dobrar o raio, r = 160 m. v² = 800, logo v ≈ 28,3 m/s.\nPasso 4: comparar. 28,3 ÷ 20 ≈ 1,41. A velocidade cresceu 41%, e não 100%.\nConclusão: para dobrar a velocidade, o raio teria de ser 4 vezes maior. O item esquece o quadrado.\nRegra rápida: raio 4 vezes maior, velocidade máxima 2 vezes maior.",
+  "pegadinha": "Trocar a relação com o quadrado por uma proporção simples.",
+  "conhecimento": "Na curva plana, é o atrito estático lateral que faz o papel de força centrípeta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho de uma força",
+  "subassunto": "Trabalho da resultante e do atrito",
+  "dificuldade": 5,
+  "raciocinio": "Usar a velocidade constante para achar o atrito e depois o sinal de cada trabalho.",
+  "enunciado": "Uma caixa é arrastada por 8 m, com velocidade constante, em piso horizontal, por uma força horizontal de 100 N. Nesse deslocamento, o trabalho da força de atrito é de −800 J, e o trabalho da resultante é nulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma conta de banco, você deposita 800 e gasta 800. Houve movimento de dinheiro, mas o saldo não mudou. Aqui, o saldo é a resultante.\nFórmula: W = F × d × cos do ângulo. W é o trabalho em J, F é a força em N, d é o deslocamento em m. O ângulo é entre a força e o movimento: 0° dá +1 e 180° dá −1.\nPasso 1: velocidade constante quer dizer forças equilibradas. Logo, o atrito é de 100 N, para trás.\nPasso 2: trabalho de quem puxa. 100 × 8 × 1 = +800 J.\nPasso 3: trabalho do atrito. 100 × 8 × (−1) = −800 J.\nPasso 4: soma. 800 − 800 = 0.\nConclusão: −800 J para o atrito e zero para a resultante, como diz o item. Trabalho total zero não quer dizer que ninguém trabalhou.\nRegra rápida: velocidade constante, trabalho da resultante zero.",
+  "pegadinha": "Achar que trabalho nulo da resultante exige corpo parado.",
+  "conhecimento": "O trabalho é negativo quando a força se opõe ao deslocamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho de uma força",
+  "subassunto": "Ângulo e sinal do trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o cosseno nos dois ângulos e comparar.",
+  "enunciado": "Uma força de 500 N, que forma 60° com o deslocamento (cos 60° = 0,5), age sobre um corpo que se desloca 20 m. O trabalho dessa força é de 5.000 J; se o ângulo fosse de 120°, o trabalho teria o mesmo módulo, mas sinal negativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: puxar uma mala de rodinhas pela alça inclinada gasta parte da força para cima. Só a parte que aponta para a frente faz a mala andar.\nFórmula: W = F × d × cos do ângulo. W é o trabalho em J, F é a força em N e d é o deslocamento em m. O cosseno separa a parte da força que está na direção do movimento.\nPasso 1: com 60°. 500 × 20 × 0,5 = 5.000 J.\nPasso 2: com 120°. O cosseno de 120° vale −0,5, porque a força passa a apontar um pouco para trás.\nPasso 3: conta. 500 × 20 × (−0,5) = −5.000 J.\nConclusão: mesmo valor, sinal trocado, como diz o item. Quem esquece o cosseno acha 10.000 J.\nRegra rápida: menos de 90° ajuda (positivo), 90° não faz nada (zero), mais de 90° atrapalha (negativo).",
+  "pegadinha": "Multiplicar só força por distância e esquecer o ângulo.",
+  "conhecimento": "O sinal do trabalho depende do ângulo entre a força e o deslocamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho de força variável",
+  "subassunto": "Área do gráfico força × deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Desenhar o gráfico, separar triângulo e retângulo e somar as áreas.",
+  "enunciado": "A intensidade de uma força cresce uniformemente de 0 a 400 N nos primeiros 10 m de deslocamento e permanece em 400 N nos 5 m seguintes. Se a força tem sempre a direção e o sentido do movimento, seu trabalho nesses 15 m é de 6.000 J.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: abrir a torneira aos poucos enche menos o balde do que abrir toda de uma vez. No começo, a força ainda é pequena.\nFórmula: o trabalho é a área do gráfico força × deslocamento. Força em N na vertical, deslocamento em m na horizontal e área em J. Serve porque a força muda no caminho.\nPasso 1: primeiros 10 m. A força sobe em linha reta, e a figura é um triângulo. 10 × 400 ÷ 2 = 2.000 J.\nPasso 2: últimos 5 m. A força fica parada em 400 N, e a figura é um retângulo. 5 × 400 = 2.000 J.\nPasso 3: somar. 2.000 + 2.000 = 4.000 J.\nConclusão: são 4.000 J. Os 6.000 J do item vêm de 400 × 15, como se a força fosse de 400 N desde o início.\nRegra rápida: força que cresce do zero em linha reta vale a metade: área de triângulo.",
+  "pegadinha": "Usar a força máxima em todo o percurso.",
+  "conhecimento": "A fórmula W = F × d só vale direto para força constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Potência e rendimento",
+  "subassunto": "Guincho em cavalos-vapor",
+  "dificuldade": 5,
+  "raciocinio": "Achar a potência útil, converter em cv e dividir pelo rendimento.",
+  "enunciado": "Um guincho ergue, com velocidade constante, um veículo de 1.470 kg a 10 m de altura em 20 s. Considerados g = 10 m/s² e 1 cv = 735 W, a potência útil é de 10 cv; se o rendimento do motor for de 80%, a potência total que ele recebe será de 8 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: de cada 10 reais do seu salário, 2 ficam em descontos. Para ter 8 na mão, você precisa ganhar 10. O motor também precisa receber mais do que entrega.\nFórmula: P = m × g × h ÷ t e rendimento = útil ÷ total. P é a potência em W, m é a massa em kg, h é a altura em m e t é o tempo em s.\nPasso 1: peso. 1.470 × 10 = 14.700 N.\nPasso 2: trabalho. 14.700 × 10 = 147.000 J.\nPasso 3: potência útil. 147.000 ÷ 20 = 7.350 W. Em cv, 7.350 ÷ 735 = 10 cv. Confere.\nPasso 4: potência total. 10 ÷ 0,8 = 12,5 cv.\nConclusão: o motor recebe 12,5 cv. Os 8 cv do item vêm de multiplicar 10 por 0,8, o que daria uma entrada menor que a saída, coisa impossível.\nRegra rápida: da útil para a total, divida pelo rendimento. A total é sempre a maior.",
+  "pegadinha": "Multiplicar pelo rendimento quando deveria dividir.",
+  "conhecimento": "O rendimento é sempre menor que 1, pois parte da energia se perde em calor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Unidades de potência",
+  "subassunto": "Cavalo-vapor e horse-power",
+  "dificuldade": 5,
+  "raciocinio": "Converter as duas potências para watt.",
+  "enunciado": "Considerados 1 cv = 735 W e 1 HP = 746 W, um motor de 150 HP é mais potente que um motor de 152 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: 150 notas de 5 reais valem mais que 152 notas de 2. Antes de comparar a quantidade, é preciso ver quanto vale cada unidade.\nFórmula: potência em W = quantidade × valor da unidade em W. Passar as duas para watt deixa tudo na mesma medida.\nPasso 1: motor em HP. 150 × 746 = 111.900 W.\nPasso 2: motor em cv. 152 × 735 = 111.720 W.\nPasso 3: comparar. 111.900 − 111.720 = 180 W a mais para o motor de 150 HP.\nConclusão: o de 150 HP ganha por pouco, como diz o item. Quem compara só os números 150 e 152 responde o contrário.\nRegra rápida: o HP vale um pouco mais que o cv. Na dúvida, passe os dois para watt.",
+  "pegadinha": "Tratar HP e cv como a mesma unidade.",
+  "conhecimento": "Cavalo-vapor e horse-power são unidades práticas de potência; no Sistema Internacional, a unidade é o watt.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Potência em aclive",
+  "subassunto": "Peso e resistências na subida",
+  "dificuldade": 5,
+  "raciocinio": "Somar as forças contrárias e multiplicar pela velocidade em m/s.",
+  "enunciado": "Um veículo de 1.000 kg sobe, a 72 km/h constantes, uma rampa cujo ângulo de inclinação tem seno 0,1. Se as resistências ao movimento somam 500 N e g = 10 m/s², a potência desenvolvida nas rodas é de 20 kW.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pedalar na subida contra o vento cansa por dois motivos: a ladeira e o vento. A perna paga os dois.\nFórmula: P = F × v. P é a potência em W, F é a força das rodas em N e v é a velocidade em m/s. Serve porque a velocidade é constante.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: força da ladeira. É a parte do peso que puxa para trás. 1.000 × 10 × 0,1 = 1.000 N.\nPasso 3: força total. Velocidade constante pede equilíbrio. 1.000 + 500 = 1.500 N.\nPasso 4: potência. 1.500 × 20 = 30.000 W = 30 kW.\nConclusão: são 30 kW. Os 20 kW do item saem de 1.000 × 20, sem contar as resistências.\nRegra rápida: na subida com velocidade constante, some a parte do peso e as resistências.",
+  "pegadinha": "Vencer só a ladeira e esquecer as resistências, ou o contrário.",
+  "conhecimento": "Com velocidade constante, a força motriz equilibra todas as forças contrárias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho do peso",
+  "subassunto": "Rampa e subida vertical",
+  "dificuldade": 5,
+  "raciocinio": "Comparar força e distância nos dois caminhos.",
+  "enunciado": "Para levar uma carga do solo a uma plataforma, desprezado o atrito e com velocidade constante, a força necessária ao longo de uma rampa é menor que a exigida no içamento vertical, e, por isso, também é menor o trabalho realizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pagar em dez parcelas pequenas ou em uma vez só: cada parcela é menor, mas o total é o mesmo. A rampa é o parcelamento da subida.\nFórmula: W = F × d. W é o trabalho em J, F é a força em N e d é a distância em m. Sem atrito, o trabalho para subir é m × g × h, e só a altura h conta.\nPasso 1: exemplo. Carga de 20 kg, altura de 3 m, rampa de 6 m, g = 10.\nPasso 2: na vertical. Força = 20 × 10 = 200 N. Trabalho = 200 × 3 = 600 J.\nPasso 3: na rampa. A inclinação é 3 ÷ 6 = 0,5. Força = 200 × 0,5 = 100 N. Trabalho = 100 × 6 = 600 J.\nConclusão: a força cai, mas a distância cresce na mesma medida. O trabalho é o mesmo. O item acerta na força e erra no trabalho.\nRegra rápida: a rampa diminui a força, nunca o trabalho.",
+  "pegadinha": "Concluir que menos força significa menos trabalho.",
+  "conhecimento": "O trabalho do peso depende só do desnível, e não do caminho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Potência média",
+  "subassunto": "Arrancada de um veículo",
+  "dificuldade": 5,
+  "raciocinio": "Achar a energia cinética final, dividir pelo tempo e converter em cv.",
+  "enunciado": "Um veículo de 1.200 kg parte do repouso e atinge 90 km/h em 10 s. Desprezadas as resistências e considerado 1 cv = 735 W, a potência média desenvolvida nesse intervalo é superior a 50 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas pessoas sobem a mesma escada; a mais potente é a que sobe em menos tempo. Potência é energia entregue por segundo.\nFórmula: P = energia ÷ tempo. A energia que o veículo ganha é Ec = m × v² ÷ 2, em J. m é a massa em kg, v é a velocidade em m/s e o tempo é em s.\nPasso 1: converter. 90 ÷ 3,6 = 25 m/s.\nPasso 2: energia ganha. 1.200 × 25² ÷ 2 = 1.200 × 625 ÷ 2 = 375.000 J.\nPasso 3: potência. 375.000 ÷ 10 = 37.500 W.\nPasso 4: em cv. 37.500 ÷ 735 ≈ 51 cv.\nConclusão: cerca de 51 cv, um pouco acima de 50, como diz o item. Quem esquece o quadrado da velocidade acha um valor muito menor.\nRegra rápida: potência média da arrancada = energia cinética final ÷ tempo.",
+  "pegadinha": "Esquecer de converter km/h ou de elevar a velocidade ao quadrado.",
+  "conhecimento": "O trabalho da força resultante é igual à variação da energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Comparação com a quantidade de movimento",
+  "dificuldade": 5,
+  "raciocinio": "Testar com números que respeitem as proporções do item.",
+  "enunciado": "Um caminhão tem quatro vezes a massa de um carro e trafega com metade da velocidade dele. Nessa situação, os dois têm a mesma energia cinética, mas a quantidade de movimento do caminhão é o dobro da do carro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma bola de boliche devagar e uma bola de tênis muito rápida podem ter a mesma energia, mas não são iguais de parar com a mão.\nFórmula: Ec = m × v² ÷ 2 e Q = m × v. Ec é a energia cinética em J, Q é a quantidade de movimento em kg·m/s, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: dar números. Carro: 1.000 kg a 20 m/s. Caminhão: 4.000 kg a 10 m/s.\nPasso 2: energia do carro. 1.000 × 400 ÷ 2 = 200.000 J.\nPasso 3: energia do caminhão. 4.000 × 100 ÷ 2 = 200.000 J. Iguais.\nPasso 4: quantidade de movimento. Carro: 1.000 × 20 = 20.000. Caminhão: 4.000 × 10 = 40.000. O dobro.\nConclusão: as duas partes do item conferem. Na energia, a velocidade entra ao quadrado; na quantidade de movimento, não.\nRegra rápida: para comparar, invente números fáceis e faça as duas contas.",
+  "pegadinha": "Achar que energia igual leva a quantidade de movimento igual.",
+  "conhecimento": "A energia cinética é escalar e depende de v²; a quantidade de movimento é vetorial e depende de v.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Redução percentual da velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a razão, elevar ao quadrado e ver quanto falta para 1.",
+  "enunciado": "Quando um veículo reduz sua velocidade de 100 km/h para 80 km/h, sua quantidade de movimento diminui 20%, e sua energia cinética diminui na mesma proporção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um tapete quadrado com lado 20% menor não perde só 20% do tecido. Perde mais, porque os dois lados encolhem. Na energia, a velocidade conta duas vezes.\nFórmula: Q = m × v e Ec = m × v² ÷ 2. m é a massa em kg e v é a velocidade em m/s. Como só se pede proporção, dá para usar a razão entre as velocidades.\nPasso 1: razão. 80 ÷ 100 = 0,8.\nPasso 2: quantidade de movimento. Fica 0,8 do que era. Cai 20%. Confere.\nPasso 3: energia cinética. 0,8² = 0,64. Sobram 64% do que havia.\nPasso 4: queda. 100% − 64% = 36%.\nConclusão: a energia cai 36%, e não 20%. O item repete para a energia o que só vale para a quantidade de movimento.\nRegra rápida: na energia cinética, eleve ao quadrado a razão das velocidades.",
+  "pegadinha": "Aplicar à energia a mesma porcentagem da velocidade.",
+  "conhecimento": "A energia cinética é proporcional ao quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Energia para ganhar velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a diferença entre os quadrados das velocidades.",
+  "enunciado": "Desprezadas as perdas, é necessária mais energia para elevar a velocidade de um veículo de 60 km/h para 90 km/h do que para levá-lo do repouso a 60 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: os primeiros andares de um prédio saem baratos; os últimos custam caro. Na velocidade, cada degrau novo custa mais que o anterior.\nFórmula: energia gasta = Ec final − Ec inicial, com Ec = m × v² ÷ 2. m é a massa e v é a velocidade. Como m ÷ 2 é igual nos dois casos, compare só os v².\nPasso 1: do repouso a 60. 60² − 0² = 3.600.\nPasso 2: de 60 a 90. 90² − 60² = 8.100 − 3.600 = 4.500.\nPasso 3: comparar. 4.500 é maior que 3.600. Custa 25% a mais.\nConclusão: o aumento de 30 km/h gastou mais que o aumento de 60 km/h, como diz o item. Quem olha só a diferença de velocidade responde o contrário.\nRegra rápida: subtraia os quadrados, e nunca eleve a diferença ao quadrado.",
+  "pegadinha": "Fazer (90 − 60)² = 900 e concluir que custa menos.",
+  "conhecimento": "O trabalho da resultante é igual à variação da energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Teorema da energia cinética",
+  "subassunto": "Velocidade no meio da frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Usar o trabalho da força para achar a energia que resta.",
+  "enunciado": "Um veículo freia com desaceleração constante e para depois de 40 m. Ao completar os primeiros 20 m, sua velocidade é metade da inicial, e sua energia cinética, um quarto da inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o freio “come” energia por metro, sempre a mesma quantidade. É como pagar uma dívida em prestações iguais: na metade das prestações, falta metade da dívida.\nFórmula: trabalho do freio = F × d = energia retirada. F é a força em N, d é a distância em m e a energia é em J. Com força constante, metade da distância tira metade da energia.\nPasso 1: em 40 m, o freio tira toda a energia. Em 20 m, tira metade.\nPasso 2: sobra metade da energia, e não um quarto.\nPasso 3: velocidade. Como a energia depende de v², v² também cai à metade. A raiz de 0,5 é cerca de 0,71.\nPasso 4: exemplo. De 100 km/h, o veículo ainda estaria a 71 km/h no meio da frenagem.\nConclusão: sobram 50% da energia e 71% da velocidade. O item seria verdadeiro no meio do tempo, e não no meio da distância.\nRegra rápida: metade do tempo, metade da velocidade; metade da distância, metade da energia.",
+  "pegadinha": "Trocar a metade da distância pela metade do tempo.",
+  "conhecimento": "Com força constante, a perda de energia é proporcional à distância, e a perda de velocidade é proporcional ao tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia dissipada",
+  "subassunto": "Descida com atrito",
+  "dificuldade": 5,
+  "raciocinio": "Calcular as duas energias por quilograma e comparar.",
+  "enunciado": "Um veículo com o motor desligado parte do repouso, desce uma ladeira e chega à base, 20 m abaixo, a 54 km/h. Considerado g = 10 m/s², mais de 40% da energia potencial perdida na descida foi dissipada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você tira 200 reais do banco e chega em casa com 112. O que falta ficou no caminho. Aqui, o que falta virou calor.\nFórmula: Ep = m × g × h e Ec = m × v² ÷ 2. m é a massa em kg, g é a gravidade em m/s², h é a altura em m e v é a velocidade em m/s. A massa aparece nas duas e pode ser cortada.\nPasso 1: converter. 54 ÷ 3,6 = 15 m/s.\nPasso 2: energia que havia, para cada kg. 10 × 20 = 200 J.\nPasso 3: energia que chegou, para cada kg. 15² ÷ 2 = 225 ÷ 2 = 112,5 J.\nPasso 4: perda. 200 − 112,5 = 87,5 J. Em %, 87,5 ÷ 200 = 43,75%.\nConclusão: 43,75% passa de 40%, como diz o item. Não dar a massa não impede a conta, porque ela é cortada.\nRegra rápida: dissipada = energia do começo menos energia do fim.",
+  "pegadinha": "Achar que faltam dados porque a massa não foi dada.",
+  "conhecimento": "Em sistema com atrito, a energia mecânica diminui, e a diferença vira calor e som.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Dependência do referencial",
+  "dificuldade": 5,
+  "raciocinio": "Achar a velocidade em cada referencial e aplicar a fórmula.",
+  "enunciado": "Um passageiro de 70 kg viaja sentado em um ônibus que trafega a 72 km/h. A energia cinética desse passageiro é de 14 kJ em relação à pista e nula em relação ao ônibus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para quem viaja ao lado, você está parado e conversa numa boa. Para quem está na calçada, você passa a 72 km/h. O mesmo corpo, dois pontos de vista.\nFórmula: Ec = m × v² ÷ 2. Ec é a energia cinética em J, m é a massa em kg e v é a velocidade em m/s, medida em relação a quem observa.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: em relação à pista. 70 × 20² ÷ 2 = 70 × 400 ÷ 2 = 14.000 J = 14 kJ.\nPasso 3: em relação ao ônibus. A velocidade é zero. 70 × 0 ÷ 2 = 0.\nConclusão: os dois valores conferem. Se a velocidade depende do referencial, a energia cinética também depende.\nRegra rápida: antes de calcular a energia cinética, pergunte “velocidade em relação a quê?”.",
+  "pegadinha": "Pensar que a energia cinética tem um valor único para todos os observadores.",
+  "conhecimento": "O referencial muda a velocidade e, com ela, a energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Conservação da energia mecânica",
+  "subassunto": "Rampas de inclinações diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Usar energia para a velocidade e pensar na inclinação para o tempo.",
+  "enunciado": "Dois blocos, de 1 kg e 2 kg, são soltos do repouso do alto de duas rampas sem atrito, de mesma altura e inclinações diferentes. Os dois chegam à base com velocidades de mesmo módulo e gastam o mesmo tempo na descida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: dois tobogãs saem da mesma altura, um íngreme e outro comprido. Os dois deixam você na água com a mesma rapidez, mas no comprido a viagem demora mais.\nFórmula: m × g × h = m × v² ÷ 2. g é a gravidade em m/s², h é a altura em m e v é a velocidade em m/s. Sem atrito, a energia da altura vira toda energia de movimento.\nPasso 1: cortar a massa. Sobra v² = 2 × g × h. Só a altura importa.\nPasso 2: velocidade. Alturas iguais, velocidades iguais. Confere.\nPasso 3: tempo. Na rampa mais íngreme, a aceleração é maior e o caminho é mais curto. Ela termina antes.\nConclusão: velocidades iguais, tempos diferentes. O item erra ao levar a igualdade até o tempo.\nRegra rápida: sem atrito, a altura decide a velocidade final; a inclinação decide o tempo.",
+  "pegadinha": "Achar que chegar com a mesma velocidade é chegar no mesmo tempo.",
+  "conhecimento": "A conservação da energia informa a velocidade, mas não o tempo do percurso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Teorema da energia cinética",
+  "subassunto": "Velocidade final",
+  "dificuldade": 5,
+  "raciocinio": "Somar o trabalho à energia inicial e só então voltar para a velocidade.",
+  "enunciado": "Sobre um veículo de 1.500 kg, que trafega a 36 km/h, a força resultante realiza trabalho de 225 kJ. Em consequência, sua velocidade passa a ser de 72 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o tanque já tinha alguma coisa quando você começou a abastecer. No fim, conta o que havia mais o que entrou.\nFórmula: W = Ec final − Ec inicial, com Ec = m × v² ÷ 2. W é o trabalho da resultante em J, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s e 225 kJ = 225.000 J.\nPasso 2: energia inicial. 1.500 × 10² ÷ 2 = 75.000 J.\nPasso 3: energia final. 75.000 + 225.000 = 300.000 J.\nPasso 4: velocidade. v² = 2 × 300.000 ÷ 1.500 = 400, logo v = 20 m/s.\nPasso 5: converter. 20 × 3,6 = 72 km/h.\nConclusão: 72 km/h, como diz o item. Quem esquece a energia inicial acha cerca de 62 km/h.\nRegra rápida: energia final = energia inicial + trabalho da resultante.",
+  "pegadinha": "Ignorar que o veículo já estava em movimento.",
+  "conhecimento": "O trabalho positivo da resultante aumenta a energia cinética; o negativo diminui.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-09",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética e potencial",
+  "subassunto": "Colisão comparada com queda",
+  "dificuldade": 5,
+  "raciocinio": "Igualar as duas energias e calcular a altura em cada velocidade.",
+  "enunciado": "Desprezada a resistência do ar e considerado g = 10 m/s², a energia de um veículo a 72 km/h equivale à que ele teria ao cair de uma altura de 20 m. A 108 km/h, a altura equivalente passa a ser de 30 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: bater de frente a certa velocidade é como cair de um prédio. A cada aumento de velocidade, o prédio cresce muito mais depressa.\nFórmula: h = v² ÷ (2 × g). h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s². Vem de igualar a energia do movimento à energia da altura. A massa é cortada.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s e 108 ÷ 3,6 = 30 m/s.\nPasso 2: a 72 km/h. 20² ÷ 20 = 400 ÷ 20 = 20 m. Confere.\nPasso 3: a 108 km/h. 30² ÷ 20 = 900 ÷ 20 = 45 m.\nConclusão: são 45 m, e não 30. Os 30 m do item vêm de aumentar a altura 50%, como a velocidade. O certo é multiplicar por 1,5² = 2,25.\nRegra rápida: velocidade 1,5 vez maior, altura equivalente 2,25 vezes maior.",
+  "pegadinha": "Usar proporção simples entre velocidade e altura.",
+  "conhecimento": "A altura de queda equivalente cresce com o quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia potencial elástica",
+  "subassunto": "Força e energia na mola",
+  "dificuldade": 5,
+  "raciocinio": "Achar o k com o primeiro dado e usá-lo nas duas fórmulas.",
+  "enunciado": "Uma mola, dentro de seu limite elástico, precisa de uma força de 200 N para ser comprimida 10 cm. Para ser comprimida 20 cm, ela exige 400 N e armazena 40 J de energia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no elástico de academia, cada palmo a mais fica mais duro. A força cresce aos poucos, e não começa no máximo.\nFórmula: F = k × x e E = k × x² ÷ 2. F é a força em N, k é a dureza da mola em N/m, x é a deformação em m e E é a energia guardada em J.\nPasso 1: dureza da mola. 10 cm = 0,1 m. 200 ÷ 0,1 = 2.000 N/m.\nPasso 2: força em 20 cm. 2.000 × 0,2 = 400 N.\nPasso 3: energia em 20 cm. 2.000 × 0,2² ÷ 2 = 2.000 × 0,04 ÷ 2 = 40 J.\nConclusão: 400 N e 40 J, como diz o item. Quem faz 400 × 0,2 acha 80 J, pois usa a força máxima do início ao fim.\nRegra rápida: dobrou a deformação, dobra a força e quadruplica a energia.",
+  "pegadinha": "Multiplicar a força final pela deformação e esquecer de dividir por 2.",
+  "conhecimento": "A energia elástica é a área do triângulo no gráfico força × deformação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Conservação da energia mecânica",
+  "subassunto": "Bloco que comprime uma mola",
+  "dificuldade": 5,
+  "raciocinio": "Igualar as energias e fazer a conta nas duas velocidades.",
+  "enunciado": "Em piso sem atrito, um bloco de 2 kg, a 3 m/s, atinge uma mola de constante elástica 200 N/m, presa a uma parede. A compressão máxima da mola é de 30 cm; se a velocidade do bloco fosse o dobro, essa compressão seria quatro vezes maior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pular no colchão com mais velocidade afunda mais. Mas quanto mais ele afunda, mais duro fica, e isso segura o exagero.\nFórmula: m × v² ÷ 2 = k × x² ÷ 2. m é a massa em kg, v é a velocidade em m/s, k é a constante da mola em N/m e x é a compressão em m. Na compressão máxima, o bloco para, e toda a energia está na mola.\nPasso 1: cortar o ÷ 2 e colocar os dados. 2 × 9 = 200 × x².\nPasso 2: x² = 18 ÷ 200 = 0,09, logo x = 0,3 m = 30 cm. Confere.\nPasso 3: com 6 m/s. 2 × 36 = 72. x² = 72 ÷ 200 = 0,36, logo x = 0,6 m = 60 cm.\nConclusão: 60 cm é o dobro, e não quatro vezes. A energia quadruplica, mas a compressão também está ao quadrado na fórmula.\nRegra rápida: quadrado dos dois lados: dobra a velocidade, dobra a compressão.",
+  "pegadinha": "Levar o “quatro vezes” da energia para a compressão.",
+  "conhecimento": "A energia do bloco passa toda para a mola quando não há atrito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia potencial gravitacional",
+  "subassunto": "Nível de referência",
+  "dificuldade": 5,
+  "raciocinio": "Testar o mesmo corpo com dois pontos zero diferentes.",
+  "enunciado": "Conforme o nível de referência adotado, a energia potencial gravitacional de um corpo pode ser positiva, nula ou negativa, ao passo que a variação dessa energia entre dois pontos independe do nível escolhido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no prédio, o térreo é zero, o segundo andar é +2 e a garagem é −1. Quem muda o ponto zero muda os números, mas a distância entre os andares continua igual.\nFórmula: Ep = m × g × h. Ep é a energia potencial em J, m é a massa em kg, g é a gravidade em m/s² e h é a altura em m, medida a partir do nível escolhido.\nPasso 1: corpo de 1 kg, g = 10, que vai de uma mesa a 1 m até uma prateleira a 3 m do chão.\nPasso 2: zero no chão. 10 J na mesa e 30 J na prateleira. Diferença de 20 J.\nPasso 3: zero na prateleira. −20 J na mesa e 0 J na prateleira. Diferença de 20 J.\nConclusão: os valores mudaram, e um deles ficou negativo, mas a diferença é a mesma, como diz o item.\nRegra rápida: o zero da altura é escolha sua; o que tem efeito é a diferença.",
+  "pegadinha": "Achar que energia potencial nunca pode ser negativa.",
+  "conhecimento": "Só a variação da energia potencial entra no trabalho do peso, e ela depende do desnível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia dissipada",
+  "subassunto": "Subida sem motor",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a energia do começo com a do fim, por quilograma.",
+  "enunciado": "Um veículo a 72 km/h, com o motor desligado, sobe uma ladeira e para quando está 15 m acima do ponto inicial. Considerado g = 10 m/s², 25% da energia cinética inicial foi dissipada na subida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você sai com dinheiro para 20 pães e volta com 15. O que falta é um quarto. Sem perdas, o veículo chegaria a 20 m de altura; parou em 15.\nFórmula: Ec = m × v² ÷ 2 e Ep = m × g × h. m é a massa em kg, v é a velocidade em m/s, g é a gravidade em m/s² e h é a altura em m. Como a massa está nas duas, a conta pode ser feita para 1 kg.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: energia no começo, para 1 kg. 20² ÷ 2 = 200 J.\nPasso 3: energia no fim, para 1 kg. 10 × 15 = 150 J.\nPasso 4: perda. 200 − 150 = 50 J. 50 ÷ 200 = 0,25 = 25%.\nConclusão: 25%, como diz o item. Quem divide 50 por 150 acha 33% e usa a base errada.\nRegra rápida: porcentagem dissipada = perda ÷ energia do começo.",
+  "pegadinha": "Dividir a perda pela energia final.",
+  "conhecimento": "Ao parar no alto, toda a energia mecânica restante é potencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Conservação da energia mecânica",
+  "subassunto": "Corpo na metade da altura",
+  "dificuldade": 5,
+  "raciocinio": "Calcular v² nos dois pontos e comparar as raízes.",
+  "enunciado": "Um corpo é solto do repouso, e a resistência do ar é desprezível. Na metade da altura inicial, suas energias cinética e potencial, em relação ao solo, são iguais, e sua velocidade é metade da que ele terá ao chegar ao solo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no meio do caminho, metade do dinheiro já foi trocada por outra moeda. Mas a velocidade não é trocada na mesma proporção que a energia.\nFórmula: Ep = m × g × h, Ec = m × v² ÷ 2 e v² = 2 × g × queda. h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s².\nPasso 1: exemplo com altura de 20 m e g = 10.\nPasso 2: na metade, caiu 10 m. v² = 2 × 10 × 10 = 200, logo v ≈ 14,1 m/s.\nPasso 3: no solo, caiu 20 m. v² = 400, logo v = 20 m/s.\nPasso 4: energias na metade, para 1 kg. Ec = 200 ÷ 2 = 100 J e Ep = 10 × 10 = 100 J. Iguais. Confere.\nPasso 5: velocidades. 14,1 ÷ 20 ≈ 0,71. São 71%, e não 50%.\nConclusão: as energias são iguais, mas a velocidade já passou da metade. O erro é esquecer que a energia depende de v².\nRegra rápida: metade da energia quer dizer 71% da velocidade.",
+  "pegadinha": "Ligar metade da altura a metade da velocidade.",
+  "conhecimento": "Sem resistência do ar, a soma das energias cinética e potencial não muda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia mecânica",
+  "subassunto": "Descida com velocidade constante",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que acontece com cada parcela da energia mecânica.",
+  "enunciado": "Um caminhão de 20 toneladas desce um trecho de serra a 36 km/h constantes. Como a energia cinética do caminhão não varia nesse trecho, sua energia mecânica se conserva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você gasta da poupança todo mês, mas mantém a carteira sempre com o mesmo valor. A carteira não muda, e mesmo assim o total diminui.\nRegra: energia mecânica = energia cinética + energia potencial. A cinética depende da velocidade. A potencial depende da altura. Para a soma ficar igual, uma tem de subir quando a outra desce.\nPasso 1: velocidade constante. A cinética não muda.\nPasso 2: o caminhão desce. A altura diminui, então a potencial diminui.\nPasso 3: soma. Uma parte parada e outra caindo: o total cai.\nPasso 4: tamanho da perda em 300 m de desnível, com g = 10. 20.000 × 10 × 300 = 60.000.000 J, que viram calor nos freios e no motor.\nConclusão: a energia mecânica diminui. O item olha só para a cinética e esquece a altura.\nRegra rápida: descer com velocidade constante é sinal de energia sendo dissipada.",
+  "pegadinha": "Concluir pela conservação só porque a velocidade não muda.",
+  "conhecimento": "O aquecimento dos freios na serra é a energia potencial transformada em calor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia elástica e gravitacional",
+  "subassunto": "Esfera lançada por mola",
+  "dificuldade": 5,
+  "raciocinio": "Converter as unidades, achar a energia da mola e dividir pelo peso.",
+  "enunciado": "Uma mola de constante elástica 800 N/m, comprimida 10 cm, lança na vertical uma esfera de 50 g. Desprezadas as perdas e considerado g = 10 m/s², a esfera atinge 8 m acima da posição em que estava com a mola comprimida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o brinquedo de mola guarda energia quando você aperta e devolve tudo quando solta. A energia muda de lugar: sai da mola e vira altura.\nFórmula: k × x² ÷ 2 = m × g × h. k é a constante da mola em N/m, x é a compressão em m, m é a massa em kg, g é a gravidade em m/s² e h é a altura em m. No ponto mais alto, a esfera para, e toda a energia está na altura.\nPasso 1: converter. 10 cm = 0,1 m e 50 g = 0,05 kg.\nPasso 2: energia da mola. 800 × 0,1² ÷ 2 = 800 × 0,01 ÷ 2 = 4 J.\nPasso 3: peso da esfera. 0,05 × 10 = 0,5 N.\nPasso 4: altura. 4 ÷ 0,5 = 8 m.\nConclusão: 8 m, como diz o item. Quem esquece de elevar a compressão ao quadrado ou de converter os gramas chega a valores absurdos.\nRegra rápida: energia da mola ÷ peso = altura alcançada.",
+  "pegadinha": "Usar centímetros e gramas direto na conta.",
+  "conhecimento": "Sem perdas, a energia elástica se transforma em cinética e depois em potencial gravitacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia dissipada",
+  "subassunto": "Bola que quica",
+  "dificuldade": 5,
+  "raciocinio": "Calcular as duas velocidades pelas duas alturas.",
+  "enunciado": "Solta do repouso a 5 m de altura, uma bola perde, no choque com o piso, 36% de sua energia mecânica. Desprezada a resistência do ar e considerado g = 10 m/s², ela volta a 3,2 m de altura, e o módulo da velocidade logo após o choque é 36% menor que o de logo antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a bola que quica devolve só parte do que recebeu. Essa parte aparece de um jeito na altura e de outro na velocidade.\nFórmula: Ep = m × g × h e v² = 2 × g × h. h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s². A altura acompanha a energia; a velocidade acompanha a raiz.\nPasso 1: energia que sobra. 100% − 36% = 64%.\nPasso 2: nova altura. 0,64 × 5 = 3,2 m. Confere.\nPasso 3: velocidade antes do choque. v² = 2 × 10 × 5 = 100, logo 10 m/s.\nPasso 4: velocidade depois. v² = 2 × 10 × 3,2 = 64, logo 8 m/s.\nPasso 5: queda. De 10 para 8 são 20%.\nConclusão: a velocidade cai 20%, e não 36%. O item copia para a velocidade a porcentagem da energia.\nRegra rápida: sobrou 64% da energia, sobra a raiz disso, 80%, da velocidade.",
+  "pegadinha": "Usar a mesma porcentagem para energia e velocidade.",
+  "conhecimento": "A altura do retorno é proporcional à energia que restou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-01",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Impulso e quantidade de movimento",
+  "subassunto": "Choque com inversão de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Dar sinal às velocidades e calcular a variação.",
+  "enunciado": "Uma bola de 0,4 kg atinge perpendicularmente uma parede a 15 m/s e retorna, na mesma direção, a 10 m/s. O módulo do impulso exercido pela parede sobre a bola é de 10 N·s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a parede faz dois serviços: primeiro para a bola, depois a empurra de volta. É como sair do negativo no banco: cobre a dívida e ainda deposita.\nFórmula: I = m × v final − m × v inicial. I é o impulso em N·s, m é a massa em kg e v é a velocidade em m/s, com sinal. Um sentido é positivo e o contrário é negativo.\nPasso 1: escolher os sinais. Ida: +15 m/s. Volta: −10 m/s.\nPasso 2: quantidade de movimento antes. 0,4 × 15 = 6.\nPasso 3: depois. 0,4 × (−10) = −4.\nPasso 4: impulso. −4 − 6 = −10. O módulo é 10 N·s.\nConclusão: 10 N·s, como diz o item. Quem esquece o sinal da volta faz 6 − 4 e acha 2 N·s.\nRegra rápida: se o corpo volta, some as duas velocidades antes de multiplicar pela massa.",
+  "pegadinha": "Subtrair as velocidades como se o sentido não tivesse mudado.",
+  "conhecimento": "A quantidade de movimento é um vetor, por isso o sentido entra na conta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-02",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Impulso de força variável",
+  "subassunto": "Área do gráfico força × tempo",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer o triângulo, achar a área e dividir pela massa.",
+  "enunciado": "Em uma colisão, a força sobre um ocupante de 75 kg cresce uniformemente de zero a 6.000 N em 0,05 s e volta a zero, também uniformemente, em mais 0,05 s. O impulso dessa força é de 600 N·s, e a variação da velocidade do ocupante, de 8 m/s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a luz que acende aos poucos e apaga aos poucos gasta menos que a luz acesa no máximo o tempo todo. A força também não ficou no máximo o tempo todo.\nFórmula: impulso = área do gráfico força × tempo. Depois, Δv = I ÷ m. I é o impulso em N·s, Δv é a mudança de velocidade em m/s e m é a massa em kg.\nPasso 1: figura. Sobe em linha reta e desce em linha reta. É um triângulo.\nPasso 2: base. 0,05 + 0,05 = 0,1 s. Altura: 6.000 N.\nPasso 3: área. 0,1 × 6.000 ÷ 2 = 300 N·s.\nPasso 4: variação da velocidade. 300 ÷ 75 = 4 m/s.\nConclusão: 300 N·s e 4 m/s. Os valores do item são o dobro, porque ele esquece de dividir por 2 na área do triângulo.\nRegra rápida: força que sobe e desce em linha reta: base × altura ÷ 2.",
+  "pegadinha": "Multiplicar a força máxima pelo tempo total.",
+  "conhecimento": "O impulso da resultante é igual à variação da quantidade de movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-03",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Colisão perfeitamente inelástica",
+  "subassunto": "Colisão frontal com quantidades iguais",
+  "dificuldade": 5,
+  "raciocinio": "Somar as quantidades de movimento com sinal.",
+  "enunciado": "Um carro de 1.000 kg, a 72 km/h, colide de frente com um caminhão de 4.000 kg, que vinha em sentido contrário a 18 km/h, e os dois ficam presos um ao outro. Desprezadas as forças externas, o conjunto para, e toda a energia cinética inicial é dissipada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no cabo de guerra, uma pessoa forte empata com quatro fracas, e ninguém sai do lugar. Aqui, quem empata são as quantidades de movimento.\nFórmula: Q = m × v. Q é a quantidade de movimento em kg·m/s, m é a massa em kg e v é a velocidade em m/s, com sinal. Sem força externa, o total antes é igual ao total depois.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s e 18 ÷ 3,6 = 5 m/s.\nPasso 2: carro. 1.000 × 20 = +20.000.\nPasso 3: caminhão, em sentido contrário. 4.000 × (−5) = −20.000.\nPasso 4: total. 20.000 − 20.000 = 0. Presos e com total zero, os dois param.\nPasso 5: energia. Velocidade final zero, energia cinética final zero. Tudo virou deformação, calor e som.\nConclusão: o conjunto para e perde toda a energia cinética, como diz o item. A quantidade de movimento se conservou: era zero e continuou zero.\nRegra rápida: de frente, com m × v iguais, e presos no fim, o resultado é parada total.",
+  "pegadinha": "Achar que o caminhão, por ser mais pesado, sempre empurra o carro.",
+  "conhecimento": "A colisão perfeitamente inelástica conserva a quantidade de movimento, mas não a energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-04",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Colisão elástica",
+  "subassunto": "Corpos de mesma massa",
+  "dificuldade": 5,
+  "raciocinio": "Testar as duas conservações com números simples.",
+  "enunciado": "Em uma colisão frontal perfeitamente elástica, um corpo em movimento atinge outro, de mesma massa, que estava em repouso. Depois da colisão, os dois seguem no mesmo sentido, cada um com metade da velocidade inicial do primeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na sinuca, em uma batida bem no centro, a bola branca para e a outra sai com a velocidade dela. A velocidade passa inteira de uma para a outra.\nRegra: na colisão elástica, duas coisas se conservam: a quantidade de movimento (m × v) e a energia cinética (m × v² ÷ 2). As duas contas precisam fechar.\nPasso 1: exemplo. Corpos de 1 kg, o primeiro a 10 m/s. Antes: m × v = 10 e energia = 50 J.\nPasso 2: testar o item. Cada um com 5 m/s. m × v = 5 + 5 = 10. Fecha.\nPasso 3: energia no item. 12,5 + 12,5 = 25 J. Não fecha, pois metade sumiu.\nPasso 4: testar a troca. O primeiro para e o segundo sai a 10 m/s. m × v = 10 e energia = 50 J. Tudo fecha.\nConclusão: na colisão elástica entre massas iguais, há troca de velocidades. O que o item descreve é a colisão em que os corpos seguem juntos.\nRegra rápida: massas iguais e choque elástico de frente: um para e o outro leva a velocidade.",
+  "pegadinha": "Conferir só a quantidade de movimento e não testar a energia.",
+  "conhecimento": "Na colisão perfeitamente elástica, o coeficiente de restituição vale 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-05",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Coeficiente de restituição",
+  "subassunto": "Velocidade relativa em colisão frontal",
+  "dificuldade": 5,
+  "raciocinio": "Achar a velocidade de aproximação conforme os sentidos e multiplicar pelo coeficiente.",
+  "enunciado": "Dois veículos trafegam em sentidos opostos, a 20 m/s e 10 m/s, e colidem de frente. Se o coeficiente de restituição da colisão é de 0,2, eles se afastam um do outro, logo depois dela, com velocidade relativa de 2 m/s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas pessoas que correm uma contra a outra se aproximam muito depressa. O que conta na batida é essa rapidez conjunta.\nFórmula: e = velocidade de afastamento ÷ velocidade de aproximação. e é o coeficiente de restituição, sem unidade, que vai de 0 (seguem juntos) a 1 (elástica). As velocidades são uma em relação à outra, em m/s.\nPasso 1: aproximação. Sentidos opostos, então soma. 20 + 10 = 30 m/s.\nPasso 2: afastamento. 0,2 × 30 = 6 m/s.\nConclusão: eles se afastam a 6 m/s. Os 2 m/s do item vêm de subtrair as velocidades, 20 − 10 = 10, e multiplicar por 0,2. Isso só valeria se os dois fossem no mesmo sentido.\nRegra rápida: de frente, some; no mesmo sentido, subtraia. Só depois use o coeficiente.",
+  "pegadinha": "Subtrair as velocidades em uma colisão frontal.",
+  "conhecimento": "Quanto menor o coeficiente de restituição, maior a energia cinética dissipada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-06",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Quantidade de movimento e energia",
+  "subassunto": "Variações percentuais",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir o fator da velocidade e elevá-lo ao quadrado.",
+  "enunciado": "Se a quantidade de movimento de um veículo de massa constante aumenta 10%, a energia cinética dele aumenta 21%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um terreno quadrado cujo lado cresce 10% ganha mais que 10% de área, porque cresce nas duas direções. Na energia, a velocidade também entra duas vezes.\nFórmula: Q = m × v e Ec = m × v² ÷ 2. Q é a quantidade de movimento em kg·m/s, Ec é a energia cinética em J, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: a massa não muda. Se Q cresceu 10%, foi a velocidade que cresceu 10%. Ela ficou 1,1 vez maior.\nPasso 2: energia. O v está ao quadrado. 1,1² = 1,21.\nPasso 3: traduzir. 1,21 quer dizer 121% do que era, ou seja, 21% a mais.\nConclusão: 21%, como diz o item. Quem responde 10% esquece o quadrado; quem responde 20% apenas dobra a porcentagem.\nRegra rápida: some 1, eleve ao quadrado e tire 1: 1,1² − 1 = 0,21.",
+  "pegadinha": "Dobrar a porcentagem em vez de elevar o fator ao quadrado.",
+  "conhecimento": "Com massa constante, a energia cinética é proporcional ao quadrado da quantidade de movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-07",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Conservação da quantidade de movimento",
+  "subassunto": "Dois corpos que se empurram",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada total em separado, com sinal em um e sem sinal no outro.",
+  "enunciado": "Em piso sem atrito, dois patinadores em repouso, de 60 kg e 40 kg, empurram-se mutuamente. Se o mais leve sai a 3 m/s, o mais pesado sai a 2 m/s em sentido oposto, e, depois do empurrão, são nulas a quantidade de movimento total e a energia cinética total do sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma dança de salão sobre o gelo, um empurra e os dois deslizam para lados opostos. O “saldo” dos sentidos é zero, mas os dois estão em movimento.\nFórmula: Q = m × v, com sinal, e Ec = m × v² ÷ 2, sem sinal. m é a massa em kg e v é a velocidade em m/s. Antes, com os dois parados, Q total é zero.\nPasso 1: quantidade de movimento do mais leve. 40 × 3 = 120.\nPasso 2: o outro precisa de −120. 120 ÷ 60 = 2 m/s, para o lado oposto. Confere.\nPasso 3: total. 120 − 120 = 0. Confere.\nPasso 4: energia do leve. 40 × 9 ÷ 2 = 180 J. Do pesado: 60 × 4 ÷ 2 = 120 J.\nPasso 5: energia total. 180 + 120 = 300 J.\nConclusão: a energia total é de 300 J, e não zero. Ela veio dos músculos de quem empurrou.\nRegra rápida: quantidade de movimento pode se anular, porque tem sentido; energia cinética só soma.",
+  "pegadinha": "Achar que, se uma grandeza total é nula, a outra também é.",
+  "conhecimento": "Forças internas não mudam a quantidade de movimento do sistema, mas podem mudar a energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-08",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Teorema do impulso",
+  "subassunto": "Tempo e distância de frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Inventar duas massas com o mesmo m × v e calcular tempo e distância.",
+  "enunciado": "Dois veículos de massas diferentes têm a mesma quantidade de movimento e são freados, até parar, por forças resultantes constantes e iguais. Os dois gastam o mesmo tempo para parar, mas o de menor massa percorre a maior distância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem tem a mesma quantidade de movimento com menos massa vem mais rápido. Os dois param juntos, mas o rápido deixa mais pista para trás.\nFórmula: F × t = m × v, o impulso tira toda a quantidade de movimento. A distância é d = média das velocidades × tempo. F é a força em N, t é o tempo em s, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: exemplo. A: 1.000 kg a 20 m/s. B: 2.000 kg a 10 m/s. Os dois têm m × v = 20.000.\nPasso 2: força de 5.000 N nos dois. Tempo = 20.000 ÷ 5.000 = 4 s para ambos.\nPasso 3: distância de A. Média de 10 m/s. 10 × 4 = 40 m.\nPasso 4: distância de B. Média de 5 m/s. 5 × 4 = 20 m.\nConclusão: mesmo tempo, e o mais leve anda mais, como diz o item. A intuição de que o mais pesado sempre anda mais não vale aqui.\nRegra rápida: o tempo para parar depende de m × v; a distância depende da energia.",
+  "pegadinha": "Achar que o veículo de maior massa sempre percorre a maior distância.",
+  "conhecimento": "Com a mesma quantidade de movimento, o corpo de menor massa tem mais energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-09",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Colisão perfeitamente inelástica",
+  "subassunto": "Colisão traseira",
+  "dificuldade": 5,
+  "raciocinio": "Somar os produtos massa × velocidade e dividir pela massa total.",
+  "enunciado": "Um veículo de 1.200 kg, a 90 km/h, atinge a traseira de outro, de 800 kg, que seguia no mesmo sentido a 40 km/h. Desprezadas as forças externas, se os dois seguirem unidos, a velocidade do conjunto, logo após a colisão, será de 65 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: misturar café quente com leite frio não dá a média exata se a quantidade de cada um for diferente. Quem tem mais quantidade puxa o resultado para perto de si.\nFórmula: m₁ × v₁ + m₂ × v₂ = (m₁ + m₂) × v. As massas são em kg, e as velocidades podem ficar em km/h, porque estão todas na mesma unidade. Serve porque a quantidade de movimento se conserva.\nPasso 1: veículo de trás. 1.200 × 90 = 108.000.\nPasso 2: veículo da frente. 800 × 40 = 32.000.\nPasso 3: somar. 108.000 + 32.000 = 140.000.\nPasso 4: dividir pela massa total. 140.000 ÷ 2.000 = 70 km/h.\nConclusão: são 70 km/h. Os 65 km/h do item são a média simples entre 90 e 40, que só serviria para massas iguais.\nRegra rápida: seguem unidos, média ponderada pelas massas.",
+  "pegadinha": "Fazer a média simples das velocidades.",
+  "conhecimento": "Na colisão em que os corpos seguem unidos, a quantidade de movimento se conserva, mas parte da energia cinética se perde.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-info-01-01",
   "materia": "info",
   "aula": "info-01",
@@ -481,6 +1721,1206 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Webmails são aplicações remotas para gerenciar e-mails e as suítes de escritório em nuvem realmente permitem criar documentos direto no navegador, sem instalar programas no computador. Porém, esses serviços são exemplos de SaaS (Software como serviço), pois o usuário usa um programa pronto do provedor; no PaaS (Plataforma como serviço), o foco é oferecer ambiente para o cliente criar e hospedar suas próprias aplicações.",
   "pegadinha": "Descrever corretamente webmails e suítes em nuvem, mas trocar o modelo SaaS pelo modelo vizinho PaaS no final.",
   "conhecimento": "Webmails e suítes de escritório executadas no navegador pertencem ao modelo SaaS, não ao PaaS.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-01",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Histórico da web e busca no próprio registro",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o histórico da web permite pesquisar atividades anteriores on-line ou se limita a rolagem cronológica.",
+  "enunciado": "O histórico da web mantém uma linha do tempo com os sites visitados e as ações do usuário, porém restringe a consulta à rolagem cronológica, sendo vedada a realização de pesquisas on-line dentro desse próprio registro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O histórico da web realmente registra os sites visitados e organiza uma linha do tempo com as ações feitas pelo usuário. No entanto, esse recurso não obriga ninguém a rolar tudo manualmente por data. O próprio usuário pode fazer buscas diretamente dentro do seu histórico on-line para localizar páginas ou consultas antigas com rapidez.",
+  "pegadinha": "Mistura a definição verdadeira da linha do tempo com uma proibição falsa de pesquisar dentro do histórico on-line.",
+  "conhecimento": "O histórico da web armazena os sites visitados e as ações do usuário em linha do tempo e permite pesquisar esse registro on-line.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-02",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Corretor ortográfico e indiferença a maiúsculas e minúsculas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o buscador ignora a caixa das letras e corrige automaticamente erros de ortografia para a escrita mais comum.",
+  "enunciado": "Caso um servidor digite uma consulta com erro ortográfico e letras maiúsculas alternadas, o mecanismo de busca independe da caixa das letras e padroniza automaticamente o termo para sua escrita mais comum, prescindindo de nova digitação prévia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os mecanismos de busca na Internet não diferenciam letras maiúsculas de minúsculas, entregando os mesmos resultados em ambos os casos. Além disso, o corretor ortográfico integrado identifica erros de digitação e ajusta automaticamente a pesquisa para a grafia mais comum da palavra. Assim, o usuário não precisa digitar a consulta de novo antes de ver os resultados corrigidos.",
+  "pegadinha": "O uso de termos formais como independe e prescindindo pode levar o candidato a desconfiar de uma regra verdadeira e simples.",
+  "conhecimento": "O buscador não diferencia maiúsculas de minúsculas e padroniza automaticamente palavras digitadas incorretamente para a grafia mais comum.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-03",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Pesquisa de frase exata com aspas e exclusão de resultados relevantes",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar o efeito colateral das aspas: exigir ordem e sequência exatas descarta páginas com palavra intermediária.",
+  "enunciado": "Em um mecanismo de busca na Internet, a pesquisa pela expressão “João Silva” entre aspas impõe a correspondência exata na ordem digitada e pode excluir páginas relevantes que contenham o registro João Carlos Silva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Colocar uma expressão entre aspas faz o buscador procurar exatamente aquelas palavras, juntas e na mesma ordem. Por ser uma regra rígida, páginas que tenham um nome ou palavra no meio da expressão ficam de fora dos resultados. Por isso, pesquisar “João Silva” entre aspas pode deixar de exibir páginas úteis que tragam o nome João Carlos Silva.",
+  "pegadinha": "Quem associa aspas apenas a resultados melhores pode achar falso que elas excluam páginas relevantes sobre a mesma pessoa.",
+  "conhecimento": "As aspas impõem correspondência literal na ordem exata dos termos e podem excluir resultados relevantes que possuam palavras intermediárias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-04",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Inclusão de palavras comuns com aspas e exclusão com sinal de menos",
+  "dificuldade": 5,
+  "raciocinio": "Checar o papel das aspas para forçar palavras comuns essenciais e do sinal de menos para retirar termos indesejados.",
+  "enunciado": "Para buscar o título de uma obra em que palavras comuns como “o” e “e” sejam indispensáveis, o usuário deve envolvê-las entre aspas, podendo ainda antepor o sinal de menos a outro termo para excluí-lo dos resultados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Palavras muito curtas e comuns, como artigos e conjunções, costumam receber pouca atenção do buscador, mas podem ser forçadas na pesquisa quando colocadas entre aspas. Esse recurso ajuda muito ao procurar títulos exatos de livros ou filmes. Ao mesmo tempo, colocar o sinal de menos antes de uma palavra diz ao buscador para esconder páginas que contenham aquele termo.",
+  "pegadinha": "Muitos candidatos acreditam que aspas só funcionam em frases longas e duvidam do seu uso para destacar palavras comuns isoladas.",
+  "conhecimento": "Aspas destacam palavras comuns indispensáveis na pesquisa, enquanto o sinal de menos anteposto a um termo o exclui dos resultados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-05",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Inclusão de palavras comuns versus pontuação ignorada",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o sinal de menos (válido para exclusão) dos parênteses (pontuação ignorada que não força inclusão de termos).",
+  "enunciado": "Na consulta a um buscador web, antepor o sinal de menos a uma palavra elimina páginas que a contenham, enquanto envolver uma palavra comum entre parênteses obriga o mecanismo a considerá-la nos resultados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está de acordo com o funcionamento do buscador, pois o sinal de menos antes de um termo remove resultados que contenham aquela palavra. O problema está na segunda metade: parênteses fazem parte da pontuação ignorada na pesquisa comum e não forçam a inclusão de palavras. Para destacar uma palavra comum essencial, o recurso adequado são as aspas.",
+  "pegadinha": "Traz a regra correta do sinal de menos no início e troca aspas por parênteses na regra de destaque de palavras comuns.",
+  "conhecimento": "Parênteses são ignorados na pesquisa comum; para forçar a inclusão de palavras comuns essenciais, utilizam-se aspas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-06",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Desconsideração de pontuação e caracteres especiais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que o buscador ignora sinais de pontuação comuns em vez de exigir sua presença literal nas páginas.",
+  "enunciado": "Embora o buscador desconsidere diferenças entre maiúsculas e minúsculas, a inclusão de sinais de pontuação comuns, como parênteses, colchetes ou barra invertida, restringe os resultados às páginas que reproduzam literalmente esses caracteres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O mecanismo de busca realmente não faz diferença entre letras maiúsculas e minúsculas. Contudo, ele também ignora sinais de pontuação e diversos caracteres especiais na pesquisa comum, como parênteses, colchetes, sinal de igualdade e barra invertida. Inserir esses símbolos não limita os resultados a páginas que contenham tais sinais escritos literalmente.",
+  "pegadinha": "Usa uma concessão verdadeira sobre maiúsculas e minúsculas para dar aparência de verdade à afirmação falsa sobre pontuação literal.",
+  "conhecimento": "A pesquisa comum na web ignora sinais de pontuação e caracteres especiais como parênteses, colchetes e barra invertida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-07",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Combinação de aspas, site: por tipo de domínio e filetype:",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se site: aceita apenas a extensão de domínio (.edu) combinada com frase exata e filetype:ppt.",
+  "enunciado": "A consulta “normas de segurança” site:edu filetype:ppt restringe a busca a arquivos de apresentação que contenham a frase exata indicada, limitados a domínios educacionais, prescindindo da indicação de um endereço de site específico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nessa consulta combinada, as aspas exigem a frase exata “normas de segurança” e o operador filetype:ppt filtra apenas arquivos de apresentação com essa extensão de três letras. Já o operador site: não obriga o usuário a digitar o endereço completo de um único portal, aceitando também tipos de domínio como edu ou org. Assim, os três filtros funcionam juntos exatamente como descrito.",
+  "pegadinha": "Induz a pensar que o operador site: exigiria um domínio completo e não aceitaria apenas a extensão genérica edu.",
+  "conhecimento": "O operador site: pode filtrar apenas por tipo de domínio, como edu ou org, e combina-se com aspas e filetype: seguido da extensão de três letras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-08",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Sintaxe e posicionamento do operador define:",
+  "dificuldade": 5,
+  "raciocinio": "Observar a posição exigida para o operador define: na consulta: sempre antes da palavra, nunca após ela.",
+  "enunciado": "Para exibir a definição de uma palavra em um mecanismo de busca na Internet, utiliza-se o operador define: ao final da consulta, imediatamente após o termo pesquisado, sem distinção entre maiúsculas e minúsculas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O operador define: serve mesmo para mostrar o significado de uma palavra, e a pesquisa não diferencia letras maiúsculas de minúsculas. O erro está na posição indicada: o comando define: deve ser escrito na frente da palavra pesquisada, e não ao final dela. Colocá-lo depois do termo descaracteriza a sintaxe do operador.",
+  "pegadinha": "Inverte a posição de define: para o fim da consulta e termina com uma informação verdadeira sobre maiúsculas e minúsculas para disfarçar o erro.",
+  "conhecimento": "Para obter a definição de uma palavra, deve-se digitar o operador define: imediatamente antes do termo consultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-09",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Pesquisa de endereço ou localidade com a palavra mapa",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a busca por mapa aceita tanto o nome da cidade quanto o CEP seguido da palavra mapa.",
+  "enunciado": "Para mapear qualquer localidade em um buscador web, o usuário prescinde de digitar o nome da cidade, bastando informar o respectivo código postal seguido da palavra “mapa” para visualizar o mapa clicável do lugar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para localizar um endereço ou uma cidade no mapa, o usuário pode digitar o nome do lugar ou o seu código postal (CEP), sempre acompanhado da palavra “mapa”. O buscador exibe então uma miniatura do mapa daquela região. Ao clicar nessa visualização, a pessoa abre o local diretamente no serviço de mapas on-line.",
+  "pegadinha": "O verbo prescinde (que significa dispensa) costuma confundir quem lê apressadamente e acha que o nome da cidade seria obrigatório.",
+  "conhecimento": "Digitar o nome da cidade ou o CEP seguido da palavra mapa exibe o mapa clicável da localidade no buscador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-10",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Pesquisa por voz em caixa de busca e dispositivos móveis",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a pesquisa por voz em telefones móveis exige digitar um operador prévio ou se é acionada por microfone ou botão.",
+  "enunciado": "Em mecanismos de busca na Internet, a pesquisa por voz independe de digitação ao ser acionada pelo ícone de microfone na caixa de busca, mas exige, em telefones móveis, a inserção prévia do operador voice: antes da fala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pesquisa por voz existe justamente para permitir que o usuário fale o que procura sem precisar digitar nada. Ela pode ser iniciada tocando no botão de microfone da caixa de pesquisa ou mantendo pressionado o botão de pesquisa do telefone para abrir a tela de comando de voz. Não existe exigência de digitar um operador voice: antes de falar.",
+  "pegadinha": "Aproveita o padrão de operadores com dois-pontos para inventar um falso operador voice: obrigatório em celulares.",
+  "conhecimento": "A pesquisa por voz é acionada pelo ícone de microfone na caixa de busca ou pressionando o botão de pesquisa do telefone, sem uso de operador digitado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-11",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Combinação de filetype: com exclusão de domínio (-site:)",
+  "dificuldade": 5,
+  "raciocinio": "Atentar ao sinal de menos antes de site:org, que exclui esses domínios em vez de limitar a busca a eles.",
+  "enunciado": "Ao digitar a consulta “relatório anual” filetype:xls -site:org em um buscador web, o usuário restringe os resultados a planilhas publicadas em domínios de extensão .org que contenham a frase exata indicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As aspas realmente buscam a frase exata “relatório anual”, e filetype:xls limita os resultados a arquivos de planilha com essa extensão. O problema está no sinal de menos colado antes de site:org: esse sinal manda excluir todas as páginas de domínios .org. Para restringir a busca somente a sites .org, o usuário deveria escrever site:org sem o hífen.",
+  "pegadinha": "O leitor desatento foca em filetype:xls e site:org e deixa passar o sinal de menos que inverte o efeito do filtro de domínio.",
+  "conhecimento": "O sinal de menos anteposto ao operador site: exclui o domínio indicado dos resultados, em vez de restringir a pesquisa a ele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-02-12",
+  "materia": "info",
+  "aula": "info-05",
+  "topico": "Pesquisa na Internet",
+  "subassunto": "Operador define: e caracteres de pontuação ignorados",
+  "dificuldade": 5,
+  "raciocinio": "Validar simultaneamente a sintaxe correta de define: antes da palavra e a regra de que pontuação comum é ignorada.",
+  "enunciado": "Em um mecanismo de busca na Internet, o comando define: anteposto a qualquer palavra exibe sua definição, ao passo que caracteres de pontuação como parênteses, colchetes e barra invertida são desconsiderados na pesquisa comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Escrever define: na frente de qualquer palavra faz o buscador mostrar o significado dela nos resultados. Já os sinais de pontuação comuns e vários caracteres especiais, incluindo parênteses, colchetes e barra invertida, são ignorados durante uma pesquisa normal. Por isso, as duas afirmações apresentadas refletem exatamente o comportamento do buscador.",
+  "pegadinha": "O uso da palavra qualquer e a menção a símbolos técnicos como colchetes e barra invertida fazem o candidato duvidar de uma afirmação totalmente verdadeira.",
+  "conhecimento": "O operador define: antes de qualquer palavra retorna sua definição, e sinais de pontuação comuns são ignorados pela busca.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-01",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook — confirmações",
+  "subassunto": "Confirmação de entrega versus confirmação de leitura",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que a confirmação de entrega garante (chegada à caixa postal) do que exige confirmação de leitura (abertura da mensagem).",
+  "enunciado": "Ao redigir uma mensagem no Outlook, o usuário pode solicitar, na guia Opções, grupo Controle, confirmação de entrega, cujo retorno na Caixa de Entrada atesta que o e-mail alcançou a caixa postal do destinatário e foi por ele aberto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No Outlook, tanto a confirmação de entrega quanto a de leitura são marcadas na mensagem aberta, na guia Opções, grupo Controle, gerando notificação na Caixa de Entrada. Entretanto, a confirmação de entrega indica apenas que o e-mail chegou à caixa de correio do destinatário, sem informar se ele viu ou abriu o conteúdo. Para saber se a mensagem foi aberta, é necessário solicitar a confirmação de leitura.",
+  "pegadinha": "Acerta o caminho exato na guia Opções, grupo Controle, mas atribui à confirmação de entrega um efeito que pertence somente à confirmação de leitura.",
+  "conhecimento": "A confirmação de entrega atesta apenas o recebimento na caixa postal; a abertura da mensagem depende da confirmação de leitura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-02",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook — regras e pastas",
+  "subassunto": "Regras de entrada e saída e redirecionamento da Caixa de Entrada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que regras do Outlook atuam tanto na entrada quanto na saída e podem desviar mensagens da Caixa de Entrada.",
+  "enunciado": "No Outlook, uma regra de e-mail pode ser configurada para executar ações automáticas tanto na entrada quanto na saída de mensagens, sendo possível redirecionar uma mensagem recebida para outra pasta antes mesmo de sua exibição na Caixa de Entrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No Outlook, as regras executam ações automáticas sobre mensagens que chegam ou saem, conforme critérios de organização ou notificação definidos pelo usuário. Embora as mensagens recebidas sigam normalmente para a Caixa de Entrada, uma regra configurada pode redirecioná-las diretamente para outra pasta. O mesmo desvio ocorre quando a mensagem é identificada como lixo eletrônico.",
+  "pegadinha": "Pode parecer errado afirmar que regras atuam também na saída de mensagens ou que desviam e-mails antes da Caixa de Entrada, mas ambos os comportamentos existem no Outlook.",
+  "conhecimento": "As regras de e-mail do Outlook operam na entrada e na saída e podem redirecionar mensagens recebidas para pastas distintas da Caixa de Entrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-03",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook — Etapas Rápidas",
+  "subassunto": "Atalho personalizado e ações das etapas padrão",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a etapa padrão Concluído (move para pasta especificada, marca concluída e lida) da etapa Responder e Excluir.",
+  "enunciado": "No Outlook, é possível atribuir uma tecla de atalho personalizada a uma Etapa Rápida na tela de gerenciamento desse recurso; porém, ao acionar a etapa padrão Concluído, o programa marca a mensagem como lida e a encaminha automaticamente para Itens Excluídos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em Gerenciar Etapas Rápidas, o usuário realmente pode modificar ações, escolher um ícone e atribuir uma tecla de atalho para agilizar tarefas repetitivas. Contudo, a etapa padrão Concluído move a mensagem para uma pasta de e-mail especificada pelo usuário, marca o item como concluído e depois como lido, sem excluí-lo. A exclusão da mensagem original é própria da etapa padrão Responder e Excluir.",
+  "pegadinha": "Mistura a permissão real de definir tecla de atalho com uma troca entre as ações das etapas padrão Concluído e Responder e Excluir.",
+  "conhecimento": "A Etapa Rápida Concluído move a mensagem para uma pasta escolhida e a marca como concluída e lida; apenas Responder e Excluir apaga a original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-04",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook — Respostas Automáticas",
+  "subassunto": "Contas POP ou IMAP e exigência do aplicativo aberto",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a exceção das contas POP/IMAP sem suporte nativo às Respostas Automáticas, cuja regra substituta depende de o Outlook ficar aberto.",
+  "enunciado": "Em contas POP ou IMAP sem suporte ao recurso nativo de Respostas Automáticas do Outlook, a alternativa de configurar uma regra para responder às mensagens recebidas somente produzirá efeito enquanto o aplicativo permanecer em execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando a opção Respostas Automáticas não aparece na guia Arquivo, a conta provavelmente usa POP ou IMAP sem suporte nativo a esse recurso no servidor. Nessa situação, o usuário pode criar uma regra local para responder automaticamente às mensagens recebidas. Por ser executada pelo cliente local, essa regra só funciona se o Outlook ficar aberto.",
+  "pegadinha": "A palavra “somente” induz a marcar errado por parecer restrição exagerada, mas a exigência de manter o Outlook em execução é real nesse contorno.",
+  "conhecimento": "Sem suporte nativo do servidor às Respostas Automáticas, uma regra local de resposta no Outlook só atua com o programa aberto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-05",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Thunderbird — Barra de Filtragem",
+  "subassunto": "Filtros combinados e persistência ao alternar pastas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os critérios da Barra de Filtragem do Thunderbird e a opção específica de manter os filtros ativos ao mudar de pasta.",
+  "enunciado": "No Thunderbird, cliente local de correio eletrônico classificado como software livre, a Barra de Filtragem permite restringir a exibição apenas a mensagens com anexos provenientes de contatos do catálogo de endereços e manter esses filtros ativos ao alternar entre pastas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Thunderbird é um cliente local de e-mail e feeds de notícias, multiplataforma e de código aberto. Sua Barra de Filtragem, exibida acima da lista de mensagens, permite filtrar itens não lidos, com estrela, com tags, com anexos ou enviados por pessoas do catálogo de endereços. Ela também oferece um botão próprio para manter os filtros selecionados ao trocar de pasta.",
+  "pegadinha": "O uso de “apenas” e a ideia de conservar o filtro ao trocar de pasta parecem armadilha, mas ambos correspondem exatamente às opções da Barra de Filtragem.",
+  "conhecimento": "A Barra de Filtragem do Thunderbird combina filtros como anexos e catálogo de endereços e permite mantê-los aplicados ao alternar pastas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-06",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Thunderbird — Filtros de Mensagens",
+  "subassunto": "Ordem de execução em relação ao antispam",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o Thunderbird permite escolher filtrar novas mensagens antes ou após a atuação do antispam.",
+  "enunciado": "Nos Filtros de Mensagens do Thunderbird, acessados pelo menu Ferramentas, cada critério combina propriedade, teste e valor, mas o processamento de novas mensagens recebidas ocorre exclusivamente após a atuação do antispam, sendo vedada a filtragem prévia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os Filtros de Mensagens são criados pelo menu Ferramentas e estruturam cada regra com uma propriedade, um teste e um valor, como “Assunto” que “contém” determinada palavra. Ao configurar a aplicação do filtro no recebimento de novas mensagens, o programa permite escolher entre filtrar antes de aplicar o antispam ou filtrar após aplicar o antispam. Portanto, não existe proibição à filtragem prévia.",
+  "pegadinha": "Apresenta corretamente o menu e a estrutura propriedade-teste-valor, mas restringe falsamente a ordem de execução para depois do antispam.",
+  "conhecimento": "Nos Filtros de Mensagens do Thunderbird, o usuário escolhe se novas mensagens serão filtradas antes ou depois do antispam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-07",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Internet Explorer — exibição e URL",
+  "subassunto": "Modo de Exibição de Compatibilidade e Realce de Domínio",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a memorização automática do Modo de Exibição de Compatibilidade e a função visual do Realce de Domínio.",
+  "enunciado": "No Internet Explorer, ativado o Modo de Exibição de Compatibilidade para um sítio, prescinde-se de nova ativação em visitas futuras até sua desabilitação, enquanto o realce de domínio destaca o nome do domínio em preto na barra de endereços contra URLs enganosas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o usuário ativa o Modo de Exibição de Compatibilidade no menu Página para corrigir problemas de visualização, o navegador memoriza a escolha e passa a abrir aquele sítio automaticamente nesse modo nas próximas visitas, até que o botão seja clicado novamente. Já o realce de domínio exibe o domínio principal em preto e o restante do endereço em cinza claro, facilitando perceber endereços falsos.",
+  "pegadinha": "A expressão “prescinde-se” pode confundir quem imagina ser necessário ativar o Modo de Exibição de Compatibilidade a cada nova visita ao site.",
+  "conhecimento": "O Modo de Exibição de Compatibilidade permanece ativo para o sítio até ser desmarcado, e o realce de domínio destaca o domínio em preto na barra de endereços.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-08",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Internet Explorer — segurança",
+  "subassunto": "Filtragem ActiveX e Proteção contra Rastreamento",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a Proteção contra Rastreamento no Internet Explorer exige a instalação de uma Lista de Proteção contra Rastreamento.",
+  "enunciado": "No Internet Explorer, a Filtragem ActiveX permite bloquear controles ActiveX em todos os sítios e liberá-los apenas nos confiáveis, ao passo que a Proteção contra Rastreamento independe da instalação de lista específica para bloquear conteúdo de terceiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Filtragem ActiveX realmente permite bloquear esses controles em todos os sítios e habilitá-los apenas nos confiáveis, reduzindo riscos à segurança e à velocidade do computador. Entretanto, a Proteção contra Rastreamento não funciona sozinha sem preparação prévia: para ativá-la, é preciso instalar uma Lista de Proteção contra Rastreamento que indica quais conteúdos de terceiros serão bloqueados.",
+  "pegadinha": "Começa com uma afirmação exata sobre a Filtragem ActiveX e esconde o erro na palavra “independe”, pois a Proteção contra Rastreamento exige lista instalada.",
+  "conhecimento": "A Proteção contra Rastreamento do Internet Explorer depende da instalação de uma Lista de Proteção contra Rastreamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-09",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Internet Explorer — Opções da Internet",
+  "subassunto": "Distribuição de recursos nas guias Geral, Segurança e Privacidade",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que cookies e Bloqueador de Pop-ups ficam na guia Privacidade das Opções da Internet, e não na guia Segurança.",
+  "enunciado": "Nas Opções da Internet do Internet Explorer, a definição das páginas iniciais e a restauração das guias da última sessão ficam na guia Geral, enquanto o controle de manipulação de cookies e o Bloqueador de Pop-ups são configurados na guia Segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na janela Opções da Internet, a guia Geral concentra realmente a definição das páginas iniciais, a opção de abrir as guias da última sessão e o gerenciamento do histórico de navegação. Já o controle de manipulação de cookies e o Bloqueador de Pop-ups ficam na guia Privacidade. A guia Segurança serve para configurar zonas e níveis de segurança aplicados aos sítios.",
+  "pegadinha": "Troca a guia Privacidade pela guia Segurança, aproveitando a associação intuitiva entre bloqueio de pop-ups e segurança.",
+  "conhecimento": "Em Opções da Internet, cookies e Bloqueador de Pop-ups pertencem à guia Privacidade; a guia Segurança configura zonas e níveis de segurança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-10",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Edge — base e atalhos",
+  "subassunto": "Chromium, janela InPrivate e Gerenciador de Tarefas do navegador",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a mudança do atalho InPrivate no Edge baseado em Chromium (Ctrl+Shift+N) e o atalho do Gerenciador de Tarefas próprio (Shift+Esc).",
+  "enunciado": "Na versão do Edge baseada no projeto Chromium, a abertura de uma janela de navegação InPrivate passou a ser acionada pelo atalho Ctrl+Shift+N, e o Gerenciador de Tarefas próprio do navegador pode ser aberto mediante o atalho Shift+Esc.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Após adotar a base do projeto Chromium, o Edge alterou o atalho da janela InPrivate para Ctrl+Shift+N, diferentemente do Internet Explorer, que utilizava Ctrl+Shift+P. Além disso, o navegador dispõe de um Gerenciador de Tarefas próprio para acompanhar o consumo de suas guias e extensões, acionado pelo atalho Shift+Esc.",
+  "pegadinha": "Quem associa InPrivate automaticamente a Ctrl+Shift+P ou confunde Shift+Esc com o atalho do Gerenciador de Tarefas do sistema tende a marcar errado.",
+  "conhecimento": "No Edge baseado em Chromium, Ctrl+Shift+N abre a janela InPrivate e Shift+Esc abre o Gerenciador de Tarefas do navegador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-11",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Firefox — recursos e atalhos",
+  "subassunto": "URL interna about:preferences, Pocket e atalho da Janela Privativa",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o atalho da Janela Privativa do Firefox (Ctrl+Shift+P), que difere do atalho adotado no Chrome e no Edge.",
+  "enunciado": "No Firefox, as configurações do navegador são exibidas sob o endereço interno about:preferences e o recurso Pocket permite salvar páginas e vídeos em visualização livre de distrações mediante conta gratuita, sendo a Janela Privativa acionada pelo atalho Ctrl+Shift+N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No Firefox, o menu de configurações abre em aba própria no endereço interno about:preferences, e o Pocket salva páginas e vídeos em formato limpo para acesso posterior mediante conta gratuita e conexão à internet. O erro está no atalho: a Janela Privativa do Firefox é aberta com Ctrl+Shift+P, e não com Ctrl+Shift+N.",
+  "pegadinha": "Traz dois detalhes corretos e específicos do Firefox, mas troca o atalho da Janela Privativa (Ctrl+Shift+P) pelo atalho do Chrome e do Edge (Ctrl+Shift+N).",
+  "conhecimento": "No Firefox, as configurações usam about:preferences, o Pocket exige conta gratuita e a Janela Privativa é aberta com Ctrl+Shift+P.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-03-12",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Chrome — privacidade e guias",
+  "subassunto": "Navegação anônima versus Modo Visitante e atalho Pesquisar Guias",
+  "dificuldade": 5,
+  "raciocinio": "Separar a visibilidade dos dados do perfil na navegação anônima (visíveis) e no Modo Visitante (ocultos), além de conferir o atalho Ctrl+Shift+A no Chrome.",
+  "enunciado": "No Chrome, diferentemente do Modo Visitante, a janela de navegação anônima permite ao usuário visualizar suas próprias informações e configurações do perfil sem gravar o histórico de navegação, enquanto o atalho Ctrl+Shift+A aciona o recurso Pesquisar Guias entre as abas abertas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No Modo Visitante, quem usa o navegador não vê nem altera informações de outros perfis do Chrome, e a atividade é apagada ao sair. Já na navegação anônima, o próprio dono do perfil continua vendo suas informações e configurações, como favoritos, mas sem salvar o histórico da sessão. Além disso, Ctrl+Shift+A abre o recurso Pesquisar Guias, que localiza abas abertas por palavras-chave.",
+  "pegadinha": "Muita gente imagina que a navegação anônima oculta os próprios favoritos e configurações do perfil ou não reconhece Ctrl+Shift+A como Pesquisar Guias no Chrome.",
+  "conhecimento": "Na navegação anônima do Chrome o usuário vê suas informações do perfil sem salvar o histórico, e Ctrl+Shift+A aciona Pesquisar Guias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-01",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Características gerais do Windows",
+  "subassunto": "Conceito de multiusuário em versões pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar a criação de várias contas independentes do uso simultâneo por múltiplos usuários na mesma máquina.",
+  "enunciado": "Por ser um sistema operacional proprietário e multitarefa que admite múltiplas contas independentes, o Windows 10, em suas edições voltadas a computadores pessoais, permite que vários usuários operem a mesma estação simultaneamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Windows 10 para computadores pessoais é realmente proprietário, multitarefa e permite criar várias contas de usuário com arquivos e configurações separados. Contudo, ele não permite que vários usuários utilizem o computador ao mesmo tempo. Esse uso simultâneo existe apenas em versões específicas voltadas para servidores e uso em rede.",
+  "pegadinha": "Misturar a ideia de ter várias contas no computador com a possibilidade de vários usuários trabalharem ao mesmo tempo na versão pessoal.",
+  "conhecimento": "Nas edições pessoais do Windows 10 há suporte a múltiplas contas independentes, mas não ao uso simultâneo por vários usuários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-02",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Janelas no Windows 10",
+  "subassunto": "Redimensionamento de janela maximizada e recurso Shake",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se janela maximizada aceita redimensionamento direto pelas bordas e se repetir o Shake restaura as janelas minimizadas.",
+  "enunciado": "No Windows 10, é vedado redimensionar uma janela maximizada pelas bordas sem prévia restauração, ao passo que o recurso Shake minimiza todas as demais janelas abertas e permite restaurá-las ao agitar novamente a barra de título da janela ativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Enquanto uma janela está maximizada, ocupando toda a tela, não dá para arrastar suas bordas ou cantos para mudar o tamanho; primeiro é preciso restaurá-la ao tamanho anterior. Já o recurso Shake funciona ao clicar e sacudir a barra de título da janela em uso, minimizando todas as outras. Se o usuário sacudir novamente a mesma barra de título, todas as janelas minimizadas voltam a aparecer.",
+  "pegadinha": "Fazer o candidato duvidar de que o segundo movimento no Shake restaura as janelas ou achar que toda janela pode ser redimensionada pelas bordas.",
+  "conhecimento": "Janelas maximizadas só podem ser redimensionadas após restauradas, e o Shake alterna entre minimizar e restaurar as demais janelas abertas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-03",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Área de trabalho e atalhos",
+  "subassunto": "Propriedade Destino, personalização e exclusão de atalho",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o funcionamento do atalho depende da propriedade Destino, não do nome nem do ícone, e que apagá-lo não apaga o original.",
+  "enunciado": "No Windows 10, a renomeação e a troca do ícone de um atalho na área de trabalho prescindem de ajuste na propriedade Destino para manter seu funcionamento, e a exclusão desse atalho remove somente o vínculo, preservando o item original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Um atalho é apenas um ponteiro para o programa, pasta ou arquivo original, identificado pela pequena seta no canto do ícone. Mudar o nome do atalho ou trocar a imagem do ícone não quebra o link, pois o sistema continua abrindo o caminho salvo na propriedade Destino. Pelo mesmo motivo, excluir o atalho apaga apenas esse acesso rápido e mantém intacto o item original.",
+  "pegadinha": "Usar “prescindem” e “somente” em um item verdadeiro para levar o candidato a achar que renomear o atalho altera ou rompe o arquivo original.",
+  "conhecimento": "O atalho funciona pela propriedade Destino, aceita novo nome e ícone sem quebrar o acesso e pode ser excluído sem remover o arquivo original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-04",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Menu Iniciar e contas de usuário",
+  "subassunto": "Bloquear estação versus Sair do perfil",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o que permanece aberto ao bloquear ou alternar usuário do encerramento total causado pela opção Sair.",
+  "enunciado": "Um servidor que aciona a tecla do logotipo do Windows combinada com L bloqueia a estação mantendo programas e arquivos abertos; efeito idêntico ocorre ao selecionar a opção Sair na conta ativa para trocar de perfil sem encerrar as aplicações em uso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pressionar a tecla do Windows junto com L realmente bloqueia o computador mantendo todos os programas e arquivos abertos em segundo plano. O mesmo acontece quando o usuário apenas alterna para outra conta clicando no nome dela. Porém, escolher a opção Sair (antigo Fazer Logoff) encerra todos os programas e fecha a sessão atual.",
+  "pegadinha": "Atribuir à opção Sair o comportamento de manter programas abertos, que na verdade pertence apenas a Bloquear e a alternar entre perfis.",
+  "conhecimento": "Bloquear (Win + L) e alternar de conta preservam os programas abertos, enquanto a opção Sair encerra todas as aplicações da sessão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-05",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Atalhos de teclado do Windows 10",
+  "subassunto": "Áreas de trabalho virtuais e Central de Ações",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a função exata de Win + Ctrl + D e diferenciar Win + A (Central de Ações) de Win + S (Pesquisa).",
+  "enunciado": "No Windows 10, o acionamento conjunto das teclas logotipo do Windows + Ctrl + D cria uma nova área de trabalho virtual, enquanto a combinação logotipo do Windows + A abre a caixa de pesquisa do sistema diretamente na barra de tarefas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: pressionar a tecla do Windows junto com Ctrl e D cria uma nova área de trabalho virtual. O erro está no segundo atalho, pois a combinação tecla do Windows + A abre a Central de Ações, na lateral direita da tela. Para abrir a pesquisa do sistema, o atalho correto é tecla do Windows + S.",
+  "pegadinha": "Iniciar com um atalho verdadeiro de área de trabalho virtual e trocar a função de Win + A pela de Win + S no final.",
+  "conhecimento": "Win + Ctrl + D cria área de trabalho virtual, Win + A abre a Central de Ações e Win + S abre a pesquisa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-06",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Bibliotecas do Windows",
+  "subassunto": "Funcionamento e locais compatíveis com bibliotecas",
+  "dificuldade": 5,
+  "raciocinio": "Recordar que bibliotecas não movem arquivos e verificar as regras específicas de inclusão para pastas de rede e mídias ópticas.",
+  "enunciado": "No Windows 10, uma biblioteca exibe arquivos de pastas distintas sem movê-los da origem, sendo admissível incluir pasta de rede desde que o local esteja indexado ou disponível offline, mas vedada a inclusão de mídia removível como CD ou DVD.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As bibliotecas funcionam como vitrines organizadas: elas mostram em um só lugar arquivos espalhados em várias pastas, sem tirar esses arquivos de onde estão gravados. Uma pasta em rede pode entrar em uma biblioteca, desde que o endereço esteja indexado ou marcado para uso offline. Já mídias removíveis como CDs e DVDs não são aceitas nas bibliotecas.",
+  "pegadinha": "Combinar duas exceções pouco lembradas sobre compatibilidade de locais (rede indexada ou offline e proibição de CD ou DVD) em um item verdadeiro.",
+  "conhecimento": "Bibliotecas agrupam arquivos sem movê-los, aceitam pastas de rede indexadas ou offline e não aceitam mídias como CD ou DVD.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-07",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Explorador de Arquivos",
+  "subassunto": "Painel de visualização e modos de exibição Conteúdo e Detalhes",
+  "dificuldade": 5,
+  "raciocinio": "Separar o modo Conteúdo (duas colunas sem cabeçalho) do modo Detalhes (várias colunas com cabeçalho para ordenar).",
+  "enunciado": "No Explorador de Arquivos do Windows 10, o painel de visualização permite inspecionar o conteúdo de um documento sem abri-lo no aplicativo associado, e o modo de exibição Conteúdo apresenta os itens em duas colunas com cabeçalho clicável para ordenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O painel de visualização serve exatamente para mostrar uma prévia do arquivo selecionado sem precisar abrir o programa editor. O modo de exibição Conteúdo também organiza cada item em duas colunas, uma com ícone e nome e outra com dados extras. Entretanto, ele não traz cabeçalhos de coluna para ordenar os itens; esse recurso de classificação pelo cabeçalho pertence ao modo Detalhes.",
+  "pegadinha": "Descrever corretamente o painel de visualização e as duas colunas do modo Conteúdo, inserindo no final o cabeçalho clicável que só existe no modo Detalhes.",
+  "conhecimento": "O modo Conteúdo exibe duas colunas sem cabeçalho de ordenação, enquanto o modo Detalhes oferece colunas com cabeçalho classificável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-08",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Pesquisa e nomenclatura de arquivos",
+  "subassunto": "Caracteres curingas e limite de 260 caracteres",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar ? para um único caractere e * para qualquer quantidade, e lembrar que o limite de 260 caracteres conta o caminho inteiro.",
+  "enunciado": "Na pesquisa de arquivos do Windows 10, o filtro “doc_?.txt” encontra “doc_1.txt” e descarta “doc_12.txt”, ao passo que “doc_*.txt” abrange ambos; ademais, o limite de 260 caracteres para o nome de um arquivo inclui todo o caminho completo até ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na busca do Windows, o ponto de interrogação (?) vale por um único caractere, por isso “doc_?.txt” casa com “doc_1.txt”, mas não com “doc_12.txt”, que tem dois dígitos no lugar do símbolo. Já o asterisco (*) substitui qualquer quantidade de caracteres, englobando os dois nomes. Além disso, o limite de 260 caracteres conta não só o nome do arquivo, mas também a letra da unidade e todas as pastas do caminho até ele.",
+  "pegadinha": "Fazer o candidato confundir o alcance de ? com * ou achar que o limite de 260 caracteres vale apenas para o nome isolado do arquivo.",
+  "conhecimento": "Na busca, ? substitui um caractere e * substitui vários; o limite de 260 caracteres do Windows considera o caminho completo do arquivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-09",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Programas nativos do Windows",
+  "subassunto": "Extensões padrão e compatibilidade de Paint e WordPad",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o padrão atual do Paint (.PNG) e os formatos suportados pelo WordPad (.RTF padrão, além de .DOCX e .ODT).",
+  "enunciado": "Entre os acessórios nativos do Windows 10, o Paint adota “.PNG” como extensão padrão ao salvar imagens e o WordPad, cujo formato padrão é “.RTF”, admite incorporação de objetos gráficos, bem como leitura e salvamento nas extensões “.DOCX” e “.ODT”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No Windows 10, o Paint salva imagens por padrão no formato “.PNG”, embora também ofereça outros formatos como “.BMP” e “.JPG”. Já o WordPad é um editor com formatação mais rica que o Bloco de Notas, permitindo inserir imagens e objetos gráficos, com salvamento padrão em “.RTF”. Além disso, o WordPad lê e salva documentos em “.TXT”, “.DOCX” e “.ODT”.",
+  "pegadinha": "Explorar a crença antiga de que o Paint salva por padrão em .BMP e de que o WordPad não lê nem salva arquivos .DOCX e .ODT.",
+  "conhecimento": "O Paint salva por padrão em .PNG, e o WordPad salva por padrão em .RTF, suportando objetos gráficos e os formatos .DOCX e .ODT.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-10",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Ferramentas administrativas do Windows",
+  "subassunto": "Informações do Sistema (msinfo32.exe) e Desfragmentação de disco",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que msinfo32.exe mostra hardware e software, mas a desfragmentação reorganiza dados no volume físico sem mudar pastas.",
+  "enunciado": "No Windows 10, o utilitário Informações do Sistema (“msinfo32.exe”) exibe dados de hardware, drivers e ambiente de software, enquanto a desfragmentação de disco altera a árvore de pastas exibida no Explorador de Arquivos para reunir fragmentos no volume.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O utilitário Informações do Sistema, acessado por “msinfo32.exe”, realmente reúne detalhes sobre o hardware, os componentes, os drivers e o ambiente de software do computador. Já o Desfragmentador reorganiza apenas onde os pedaços dos arquivos ficam gravados fisicamente no disco, para acelerar a leitura. Ele nunca muda o lugar nem a árvore de pastas em que os arquivos aparecem no Explorador de Arquivos.",
+  "pegadinha": "Acertar na descrição do msinfo32.exe e confundir a reorganização física dos fragmentos no disco com mudança lógica de pastas no Explorador.",
+  "conhecimento": "A desfragmentação consolida pedaços dispersos fisicamente no volume, sem alterar o local lógico em que os arquivos aparecem nas pastas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-11",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Central de Facilidade de Acesso",
+  "subassunto": "Teclas de Alternância, Teclas de Aderência e Teclas de Filtro",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir Aderência (teclas modificadoras uma por vez), Alternância (alerta sonoro) e Filtro (ignorar toques repetidos ou acidentais).",
+  "enunciado": "Na Central de Facilidade de Acesso do Windows 10, o recurso Teclas de Alternância emite alertas ao pressionar Caps Lock, Num Lock ou Scroll Lock, enquanto o recurso Teclas de Filtro permite acionar combinações como Ctrl + Alt + Delete uma tecla por vez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As Teclas de Alternância servem mesmo para emitir um aviso sonoro sempre que o usuário aperta Caps Lock, Num Lock ou Scroll Lock. Já o recurso que permite apertar uma tecla de cada vez em atalhos combinados, como Ctrl + Alt + Delete, chama-se Teclas de Aderência. As Teclas de Filtro têm outra finalidade: ignorar toques rápidos repetidos ou teclas mantidas pressionadas sem querer.",
+  "pegadinha": "Trocar Teclas de Aderência por Teclas de Filtro, mantendo correta a definição inicial de Teclas de Alternância.",
+  "conhecimento": "Teclas de Aderência mantêm modificadoras ativas uma por vez; Teclas de Filtro ignoram toques repetidos ou prolongados involuntários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-04-12",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Segurança e criptografia no Windows 10",
+  "subassunto": "BitLocker com e sem módulo TPM",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o BitLocker funciona mesmo sem TPM 1.2+, usando USB ou senha de volume, mas sem verificação de integridade de pré-inicialização.",
+  "enunciado": "No Windows 10, o BitLocker pode criptografar a unidade do sistema mesmo sem módulo de hardware TPM 1.2 ou posterior, mediante chave de inicialização USB ou senha de volume, hipótese em que inexiste verificação de integridade de pré-inicialização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O BitLocker oferece proteção máxima quando trabalha com o chip TPM 1.2 ou superior, que verifica se o computador foi violado antes de iniciar o sistema. Mesmo sem esse chip, o Windows 10 ainda permite criptografar a unidade do sistema usando uma chave gravada em pendrive USB ou uma senha de volume. A limitação, nesse caso, é perder a verificação de integridade de pré-inicialização garantida pelo TPM.",
+  "pegadinha": "Levar o candidato a marcar errado por acreditar que o BitLocker exige obrigatoriamente o chip TPM ou que a senha de volume substitui todas as funções dele.",
+  "conhecimento": "O BitLocker opera sem TPM usando chave USB ou senha de volume, mas somente com TPM há verificação de integridade de pré-inicialização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-01",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Conceitos gerais de segurança da informação",
+  "subassunto": "Ativos de informação e relação segurança versus desempenho",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segurança da informação cobre apenas dados digitais e qual o efeito do aumento de controles no desempenho.",
+  "enunciado": "A segurança da informação abrange qualquer ativo dotado de valor para a instituição, o que independe de suporte eletrônico e alcança documentos em papel e comunicações faladas, ao passo que o aumento dos controles tende a reduzir o desempenho operacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ativo de informação é todo dado com valor para a organização, esteja em arquivo digital, papel, ligação telefônica ou conversa falada. Além disso, existe uma relação de custo e benefício entre proteção e agilidade: quanto mais camadas de segurança são aplicadas, menor tende a ser o desempenho dos processos. Por isso, a política de segurança calibra os controles conforme os objetivos da instituição.",
+  "pegadinha": "Induzir o candidato a achar que a segurança da informação só trata de arquivos eletrônicos ou que reforçar controles sempre melhora o desempenho.",
+  "conhecimento": "A segurança da informação protege ativos em qualquer meio e envolve um equilíbrio direto entre maior proteção e menor desempenho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-02",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Mecanismos de segurança",
+  "subassunto": "Controles físicos e controles lógicos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a confidencialidade depende exclusivamente de controles lógicos em software ou se também pode ser assegurada por controles físicos.",
+  "enunciado": "Embora os controles físicos previnam danos às instalações e impeçam o acesso presencial indevido aos equipamentos, a confidencialidade dos ativos de informação somente pode ser garantida por controles lógicos implementados em software, como a criptografia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A confidencialidade pode ser garantida tanto por controles lógicos, como a criptografia em software, quanto por controles físicos, como guardar documentos ou mídias em compartimentos trancados e áreas de acesso restrito. A primeira parte descreve adequadamente os controles físicos, mas a restrição final descaracteriza o papel deles na proteção do sigilo.",
+  "pegadinha": "Associar confidencialidade exclusivamente à criptografia e limitar os controles físicos à proteção contra danos materiais.",
+  "conhecimento": "Controles físicos e controles lógicos são complementares e ambos podem implementar o princípio da confidencialidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-03",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Biometria",
+  "subassunto": "Finalidade, tipos de características e comparação de perfis",
+  "dificuldade": 5,
+  "raciocinio": "Checar qual princípio a biometria garante, se abrange traços comportamentais e como ocorre a verificação.",
+  "enunciado": "A autenticação biométrica visa assegurar a autenticidade do usuário mediante a comparação de padrões capturados com perfis previamente armazenados, abrangendo tanto medidas fisiológicas quanto características comportamentais, como a pressão da assinatura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A biometria serve para confirmar a identidade de uma pessoa, garantindo o princípio da autenticidade. Ela funciona comparando as características coletadas no momento do acesso com um conjunto de perfis já cadastrados no sistema. Além de traços físicos ou fisiológicos, como impressão digital, face, íris e retina, engloba aspectos comportamentais, como a voz e a pressão ou o movimento da assinatura.",
+  "pegadinha": "Fazer parecer que a biometria se limita a características físicas e que a pressão da assinatura não integra esse método.",
+  "conhecimento": "A biometria garante autenticidade comparando medidas biológicas ou comportamentais com perfis previamente armazenados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-04",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Criptografia simétrica e assimétrica",
+  "subassunto": "Troca da chave secreta e classificação dos algoritmos",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra operacional da criptografia simétrica da classificação correta dos algoritmos citados ao final.",
+  "enunciado": "Na criptografia de chave simétrica, quando a cifragem e a decifragem são realizadas por interlocutores distintos, o compartilhamento prévio da chave secreta exige um canal de comunicação seguro, sendo AES, 3DES e RSA exemplos de algoritmos dessa categoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na criptografia simétrica, usa-se uma única chave secreta para cifrar e decifrar, o que realmente exige combiná-la antes por um canal seguro quando há partes diferentes envolvidas. Contudo, entre os exemplos listados, apenas AES e 3DES são simétricos, junto a Blowfish, RC4 e IDEA. O RSA é um algoritmo de criptografia assimétrica, assim como DSA, ECC e Diffie-Hellman.",
+  "pegadinha": "Apresentar uma primeira parte tecnicamente rigorosa para esconder um algoritmo assimétrico (RSA) no meio dos exemplos de chave simétrica.",
+  "conhecimento": "AES, 3DES, Blowfish, RC4 e IDEA são algoritmos simétricos; RSA, DSA, ECC e Diffie-Hellman são assimétricos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-05",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Gestão de segurança da informação",
+  "subassunto": "Evento versus incidente de segurança da informação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a definição técnica de evento de segurança da definição de incidente de segurança.",
+  "enunciado": "Toda ocorrência identificada em um sistema ou rede que indique possível falha de controles configura, por si só, um incidente de segurança da informação, o qual prescinde de elevada probabilidade de comprometimento das operações do negócio para se caracterizar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Uma ocorrência identificada em sistema, serviço ou rede que indique possível violação de política ou falha de controles é um evento de segurança da informação, e não automaticamente um incidente. O incidente corresponde a um evento ou a uma série de eventos indesejados ou inesperados com grande probabilidade de comprometer as operações do negócio e ameaçar a segurança da informação.",
+  "pegadinha": "Usar o verbo prescindir para inverter o requisito que diferencia um simples evento de um incidente de segurança.",
+  "conhecimento": "Nem todo evento de segurança é um incidente: o incidente exige grande probabilidade de comprometer as operações e ameaçar a segurança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-06",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataques à segurança da informação",
+  "subassunto": "Desfiguração de página (defacement) e ataque ativo versus passivo",
+  "dificuldade": 5,
+  "raciocinio": "Classificar o ataque pelo nome correto e verificar se a alteração não autorizada de conteúdo torna o ataque ativo ou passivo.",
+  "enunciado": "A invasão de um portal público para modificar textos e inserir imagens sem autorização caracteriza o ataque de desfiguração de página (defacement), classificado como ataque passivo quando não há furto de credenciais ou interrupção do servidor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Modificar ou inserir conteúdos em uma página web sem autorização realmente caracteriza a desfiguração de página, conhecida como defacement ou pichação virtual. Porém, como há alteração de dados, trata-se de um ataque ativo, e não passivo. O ataque passivo ocorre quando o invasor apenas acessa ou obtém dados de forma não autorizada, sem modificá-los.",
+  "pegadinha": "Acertar o nome do ataque (defacement) e criar a falsa condição de ausência de furto ou queda do servidor para sugerir caráter passivo.",
+  "conhecimento": "Todo ataque que resulta em alteração de dados, como o defacement, é ativo; o ataque passivo limita-se à exposição ou ao acesso indevido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-07",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Vulnerabilidade e ameaça",
+  "subassunto": "Relação entre vulnerabilidade, ameaça e falha de controle",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a vulnerabilidade gera dano sozinha e se um controle de segurança mal usado pode constituir vulnerabilidade.",
+  "enunciado": "Uma vulnerabilidade somente acarreta prejuízo quando explorada por uma ameaça, embora um controle de segurança com funcionamento defeituoso ou uso incorreto possa, por si só, configurar uma vulnerabilidade a ser monitorada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A simples existência de uma vulnerabilidade não produz dano enquanto não houver uma ameaça que a explore, razão pela qual ela deve ser reconhecida e monitorada para o caso de o cenário mudar. Além disso, um controle de segurança mal configurado, defeituoso ou usado de modo incorreto, como um antivírus desatualizado, já representa uma vulnerabilidade por si mesmo.",
+  "pegadinha": "Usar a palavra restritiva somente em afirmação verdadeira e juntá-la à ideia aparentemente paradoxal de um controle de segurança gerar vulnerabilidade.",
+  "conhecimento": "Vulnerabilidade exige ameaça para causar prejuízo, e controles de segurança defeituosos ou mal empregados configuram vulnerabilidades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-08",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataques e golpes",
+  "subassunto": "Boato (hoax)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o hoax depende de código malicioso e qual é o mecanismo pelo qual causa prejuízo à rede.",
+  "enunciado": "O ataque de boato (hoax) prescinde de código malicioso para causar transtornos à rede, valendo-se de mensagens falsas e alarmantes atribuídas a fontes supostamente confiáveis que levam usuários a repassá-las em corrente e sobrecarregar o tráfego.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O boato, ou hoax, consiste no envio de mensagens com histórias falsas ou alarmantes, frequentemente atribuídas a instituições conhecidas ou órgãos públicos para gerar credibilidade. Mesmo sem anexar nenhum programa malicioso, o repasse massivo dessas correntes pelos usuários provoca congestionamento, sobrecarga na rede e outros transtornos decorrentes do crédito dado ao conteúdo falso.",
+  "pegadinha": "Levar o candidato a marcar errado por imaginar que todo ataque na rede precisa conter um código malicioso.",
+  "conhecimento": "O hoax dispensa malware e prejudica a rede pelo congestionamento gerado pelo repasse em corrente de mensagens falsas e alarmistas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-09",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataques em redes",
+  "subassunto": "Varredura em redes (scan) versus interceptação de tráfego (sniffing)",
+  "dificuldade": 5,
+  "raciocinio": "Separar o mapeamento de portas e serviços (scan) da captura de senhas em trânsito na rede (sniffing).",
+  "enunciado": "Na fase preparatória de uma invasão, a técnica de varredura em redes (scan) mapeia equipamentos ativos, portas abertas e sistemas operacionais para associar vulnerabilidades, sendo igualmente responsável pela interceptação direta de senhas em trânsito nos pacotes da rede.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A varredura em redes, ou scan, tem mesmo por finalidade mapear equipamentos ativos, sistemas operacionais, portas abertas e serviços disponíveis para identificar possíveis vulnerabilidades. No entanto, inspecionar os pacotes que trafegam pela rede para capturar informações sensíveis em trânsito, como senhas, caracteriza a interceptação de tráfego, conhecida como sniffing.",
+  "pegadinha": "Começar com a definição exata de scan e atribuir a ele, no final da frase, a função típica do sniffing.",
+  "conhecimento": "Scan mapeia ativos, portas e serviços para localizar vulnerabilidades; sniffing inspeciona o tráfego de rede para capturar dados em trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-10",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Técnicas de falsificação (spoofing)",
+  "subassunto": "E-mail spoofing e IP spoofing versus alteração de DNS",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o elemento adulterado no e-mail spoofing e no IP spoofing e diferenciá-los da corrupção do DNS.",
+  "enunciado": "No e-mail spoofing e no IP spoofing, o atacante altera campos de cabeçalho — da mensagem eletrônica, no primeiro caso, e do pacote IP, no segundo — para dissimular a origem real do envio, sem que isso exija, por si só, alteração no sistema de resolução de nomes (DNS).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No e-mail spoofing, o atacante modifica campos do cabeçalho de uma mensagem de correio eletrônico para fazê-la parecer vinda de outra origem; no IP spoofing, a modificação recai sobre o cabeçalho IP do pacote de rede com finalidade semelhante. Nenhuma dessas duas técnicas depende de corromper o DNS, característica típica do ataque de pharming.",
+  "pegadinha": "Misturar a referência ao DNS no fim do item para confundir spoofing com pharming.",
+  "conhecimento": "E-mail spoofing e IP spoofing falsificam a origem alterando campos de cabeçalho, sem depender de corrupção do DNS.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-11",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Malwares",
+  "subassunto": "Vírus de boot, vírus de macro e bomba relógio (time bomb)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se cada tipo específico de vírus corresponde à sua característica técnica real.",
+  "enunciado": "Enquanto o vírus de boot infecta o setor de inicialização e pode interferir no antivírus ao ser ativado com o sistema operacional, o vírus de macro caracteriza-se pela contagem regressiva programada para disparar sua ação maliciosa em momento específico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O vírus de boot realmente infecta o setor de inicialização e, ao ser carregado junto com o sistema operacional, pode interferir na atuação do antivírus. Já a ação disparada por contagem regressiva em momento programado define a bomba relógio, ou time bomb, e não o vírus de macro, que se propaga em documentos, planilhas e apresentações por meio de linguagens de macro embutidas.",
+  "pegadinha": "Combinar uma afirmação verdadeira e pouco lembrada sobre o vírus de boot com a troca da definição de time bomb pela de vírus de macro.",
+  "conhecimento": "Vírus de boot atinge a inicialização; vírus de macro infecta documentos com macros; time bomb dispara em momento programado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-05-12",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Malwares",
+  "subassunto": "Spyware lícito versus malicioso, screenlogger e adware",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o spyware pode ter uso legítimo com consentimento e conferir as funções de screenlogger e adware.",
+  "enunciado": "O spyware pode ser lícito quando autorizado com consentimento explícito do usuário; quando malicioso, inclui tipos como o screenlogger, que captura telas e posição do cursor em teclados virtuais, e o adware, que exibe anúncios não autorizados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Um programa spyware monitora atividades e envia dados a terceiros, podendo ser considerado lícito quando instalado com conhecimento e consentimento explícito do usuário. Quando age sem autorização, configura malware e apresenta subtipos como o screenlogger, usado para registrar imagens da tela e a posição do cursor em teclados virtuais, e o adware, voltado à exibição indesejada de propagandas.",
+  "pegadinha": "Tentar levar o candidato a rejeitar o item por acreditar que todo spyware é necessariamente ilícito e malicioso.",
+  "conhecimento": "Spyware com consentimento explícito é lícito; na forma maliciosa, abrange keylogger, screenlogger e adware.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-01",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Blockchain",
+  "subassunto": "Encadeamento por hash, descentralização e imutabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a cadeia de hashes protege os registros contra alteração retroativa até dos operadores dos nós, sem autoridade central.",
+  "enunciado": "Na arquitetura blockchain, o encadeamento de blocos mediante a inclusão do hash criptográfico do bloco anterior assegura a ordem cronológica e protege os registros contra alteração retroativa até mesmo pelos operadores dos nós da rede, independentemente de autoridade central.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O blockchain funciona como um livro de registros distribuído entre vários computadores (nós), sem depender de um banco ou órgão central para validar tudo. Cada bloco guarda o código criptográfico (hash) do bloco anterior, formando uma corrente em ordem cronológica que impede mudanças escondidas no passado. Por causa dessa estrutura distribuída e encadeada, os dados ficam protegidos contra adulteração retroativa inclusive por quem opera os próprios nós da rede.",
+  "pegadinha": "A expressão “até mesmo pelos operadores dos nós” leva o candidato a achar que a afirmação exagerou e marcá-la como errada.",
+  "conhecimento": "Blockchain garante descentralização, ordem cronológica por encadeamento de hashes e imutabilidade dos registros até frente aos operadores dos nós.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-02",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Inteligência Artificial",
+  "subassunto": "Conceito de antropomorfismo na IA",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir antropomorfismo (tendência humana de atribuir traços humanos a máquinas) da modelagem bioinspirada de redes neurais.",
+  "enunciado": "No contexto da inteligência artificial, denomina-se antropomorfismo a técnica computacional de modelar algoritmos com base na estrutura biológica do cérebro humano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Antropomorfismo não é uma técnica de programação nem um método para construir algoritmos. Esse termo indica a tendência das pessoas de enxergar ou tratar objetos e máquinas como se eles tivessem características humanas. Já a modelagem computacional inspirada no funcionamento do cérebro humano corresponde ao conceito de redes neurais artificiais.",
+  "pegadinha": "Associar a palavra “antropomorfismo” à inspiração biológica no cérebro humano para confundir o conceito com o de redes neurais.",
+  "conhecimento": "Antropomorfismo é a tendência humana de atribuir características humanas a máquinas ou objetos, e não uma técnica algorítmica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-03",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Processamento de Linguagem Natural",
+  "subassunto": "Reconhecimento de entidades nominativas, análise sintática e análise semântica",
+  "dificuldade": 5,
+  "raciocinio": "Separar o papel da análise sintática (estrutura gramatical) do papel da análise semântica (significado no contexto e polissemia).",
+  "enunciado": "No processamento de linguagem natural aplicado a textos não estruturados, o reconhecimento de entidades nominativas classifica nomes de pessoas, locais e datas, enquanto a resolução da polissemia pelo contexto da frase compete primordialmente à análise sintática.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O reconhecimento de entidades nominativas realmente identifica e classifica elementos como nomes de pessoas, organizações, locais e datas em textos sem formato fixo. No entanto, resolver a polissemia — quando uma mesma palavra ou expressão tem mais de um significado — depende de compreender o sentido no contexto, tarefa própria da análise semântica. A análise sintática ocupa-se apenas da estrutura gramatical e da relação entre as palavras na frase.",
+  "pegadinha": "Trazer uma primeira parte verdadeira sobre entidades nominativas e trocar análise semântica por análise sintática no trecho final.",
+  "conhecimento": "No PLN, a análise sintática trata da estrutura gramatical, enquanto a análise semântica interpreta o significado no contexto e resolve a polissemia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-04",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Visão Computacional",
+  "subassunto": "Etapas de pré-processamento, segmentação e reconhecimento óptico de caracteres",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar o encaixe correto de cada técnica nas etapas da visão computacional antes do reconhecimento (OCR).",
+  "enunciado": "Na visão computacional voltada à leitura de placas veiculares, a redução de ruído compõe o pré-processamento, enquanto a limiarização e a detecção de bordas são técnicas de segmentação prévias ao reconhecimento óptico de caracteres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois que a câmera captura a imagem, o pré-processamento melhora sua qualidade por meio de operações como redução de ruído, correção de distorções e normalização de cores. Em seguida, a segmentação separa as regiões ou objetos de interesse usando técnicas como limiarização e detecção de bordas. Só depois de extrair as características dessas regiões ocorre o reconhecimento e a classificação, etapa em que se enquadra a leitura de caracteres (OCR).",
+  "pegadinha": "Confundir limiarização e detecção de bordas como tarefas de pré-processamento ou achar que o OCR pertence apenas ao processamento de texto.",
+  "conhecimento": "Na visão computacional, redução de ruído integra o pré-processamento, limiarização e detecção de bordas integram a segmentação, e o OCR compõe o reconhecimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-05",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Chatbot",
+  "subassunto": "Características e alcance operacional dos chatbots",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se chatbots baseados em IA ficam limitados a responder dúvidas ou também executam tarefas e transações automatizadas.",
+  "enunciado": "Um chatbot baseado em inteligência artificial pode atender simultaneamente a grande volume de usuários por texto ou voz e aprender com interações anteriores para personalizar respostas, mas permanece restrito a consultas informativas, sem executar transações automatizadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Chatbots modernos conseguem conversar por texto ou voz, lidar com muitos atendimentos ao mesmo tempo (escalabilidade) e personalizar respostas com base em interações passadas. O erro da afirmação está na restrição final, porque esses programas não servem apenas para responder perguntas simples. Eles também podem ser programados para executar tarefas específicas e até concluir transações complexas de forma automatizada.",
+  "pegadinha": "Apresentar três características verdadeiras dos chatbots e inserir uma limitação falsa no encerramento do enunciado.",
+  "conhecimento": "Chatbots baseados em IA oferecem escalabilidade, interação por texto ou voz, personalização e capacidade de executar tarefas e transações automatizadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-06",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Redes Neurais Artificiais",
+  "subassunto": "Ajuste de pesos e diferença entre redes feedforward e recorrentes",
+  "dificuldade": 5,
+  "raciocinio": "Conferir qual arquitetura de rede neural possui conexões cíclicas voltadas a dados sequenciais e séries temporais.",
+  "enunciado": "Nas redes neurais artificiais, os pesos associados às conexões entre neurônios são ajustados durante o treinamento; quanto à topologia, as redes feedforward apresentam conexões cíclicas que preservam informações ao longo do tempo, sendo indicadas para séries temporais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Durante o treinamento de uma rede neural, os pesos das conexões realmente são ajustados para melhorar o desempenho do modelo. Contudo, nas redes do tipo feedforward a informação flui em uma única direção, da camada de entrada até a camada de saída, sem formar ciclos. As redes que possuem conexões cíclicas para levar informações ao longo do tempo e tratar dados sequenciais, como séries temporais, são as redes neurais recorrentes.",
+  "pegadinha": "Atribuir às redes feedforward o funcionamento cíclico e sequencial que pertence às redes neurais recorrentes (RNNs).",
+  "conhecimento": "Redes feedforward têm fluxo unidirecional sem ciclos; redes recorrentes formam ciclos adequados a dados sequenciais e séries temporais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-07",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Aprendizado de Máquina",
+  "subassunto": "Aprendizado não supervisionado e aprendizado por reforço",
+  "dificuldade": 5,
+  "raciocinio": "Checar o sentido de “prescinde” (dispensa) no aprendizado não supervisionado e a lógica de recompensa cumulativa no reforço.",
+  "enunciado": "O aprendizado não supervisionado prescinde de dados rotulados para identificar agrupamentos intrínsecos, ao passo que o aprendizado por reforço orienta decisões sequenciais em ambiente dinâmico por meio de feedback visando maximizar uma recompensa cumulativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No aprendizado não supervisionado, os algoritmos recebem dados sem rótulos de resposta pronta — ou seja, dispensam (prescindem de) dados rotulados — e procuram padrões naturais, como grupos (clusters) de itens parecidos. Já no aprendizado por reforço, o agente interage com um ambiente que muda ao longo do tempo, toma decisões em sequência e recebe retornos positivos ou negativos para maximizar a recompensa acumulada.",
+  "pegadinha": "O verbo “prescinde” costuma ser confundido com “exige”, induzindo o candidato a inverter o sentido da primeira parte.",
+  "conhecimento": "O aprendizado não supervisionado opera com dados não rotulados (clusters), enquanto o aprendizado por reforço maximiza recompensas cumulativas por feedback em ambiente dinâmico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-08",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Deep Learning",
+  "subassunto": "Redes profundas, representações hierárquicas e paradigmas de treinamento",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que o deep learning não se limita a dados rotulados, podendo atuar tanto no modo supervisionado quanto no não supervisionado.",
+  "enunciado": "Empregando redes neurais com múltiplas camadas para aprender representações hierárquicas, o deep learning não se restringe a dados rotulados, sendo aplicável também ao aprendizado não supervisionado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O aprendizado profundo (deep learning) utiliza redes neurais com várias camadas sucessivas, permitindo extrair automaticamente características cada vez mais complexas e abstratas dos dados. Embora seja muito conhecido em tarefas com dados rotulados (aprendizado supervisionado), também é aplicado em tarefas de aprendizado não supervisionado, quando os dados de entrada não possuem rótulos.",
+  "pegadinha": "A ideia intuitiva de que redes profundas só aprendem a partir de exemplos rotulados leva o candidato a rejeitar o uso no aprendizado não supervisionado.",
+  "conhecimento": "O deep learning usa redes neurais de múltiplas camadas para representações hierárquicas e aplica-se tanto ao aprendizado supervisionado quanto ao não supervisionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-09",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Automação de Processos Robotizados (RPA)",
+  "subassunto": "Integração de sistemas legados via interface e auditoria por logs",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a RPA integra sistemas heterogêneos pelas interfaces de usuário sem exigir criação de APIs personalizadas e mantém logs.",
+  "enunciado": "A automação de processos robotizados (RPA) permite integrar sistemas legados e heterogêneos por meio de robôs de software que operam diretamente sobre interfaces de usuário, prescindindo do desenvolvimento de APIs personalizadas e possibilitando o registro de logs para auditoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na RPA, robôs de software executam tarefas repetitivas em sistemas digitais de modo parecido ao de um usuário humano, interagindo com telas, formulários e aplicativos. Por atuar na camada de interface, a tecnologia integra sistemas antigos e diferentes entre si sem precisar programar APIs sob medida. Além disso, as atividades podem ser acompanhadas em tempo real e gravadas em registros (logs) para fins de auditoria e conformidade.",
+  "pegadinha": "O verbo “prescindindo” combinado com a dispensa de APIs personalizadas parece incorreto para quem associa integração de sistemas apenas à programação de APIs.",
+  "conhecimento": "A RPA integra sistemas legados e heterogêneos operando interfaces de usuário sem exigir APIs personalizadas e gera logs para monitoramento e auditoria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-10",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Overfitting e Underfitting",
+  "subassunto": "Diagnóstico de overfitting e medidas de mitigação",
+  "dificuldade": 5,
+  "raciocinio": "Diagnosticar o fenômeno pelos sintomas e conferir se a medida indicada combate overfitting ou underfitting.",
+  "enunciado": "Um modelo de aprendizado de máquina que alcança alta acurácia nos dados de treinamento, mas apresenta queda acentuada de desempenho em novos dados, caracteriza o fenômeno de overfitting, cuja mitigação exige aumentar a complexidade da arquitetura e elevar o número de parâmetros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando um modelo acerta muito nos dados usados no treino, mas vai mal em dados novos, ocorre de fato o overfitting (sobreajuste), porque ele decorou peculiaridades e ruídos em vez de generalizar. O erro está na solução proposta: aumentar a complexidade e o número de parâmetros serve para corrigir o underfitting (modelo simples demais) e piora o overfitting. Para evitar o overfitting, deve-se simplificar o modelo, usar regularização (como L1 e L2), validação cruzada, aumento de dados ou seleção de recursos.",
+  "pegadinha": "Acertar o diagnóstico de overfitting na primeira parte, mas aplicar a ele a solução típica do underfitting.",
+  "conhecimento": "Overfitting ocorre por ajuste excessivo ao treino e baixa generalização, sendo mitigado por simplificação, regularização, validação cruzada, aumento de dados ou seleção de recursos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-11",
+  "materia": "info",
+  "aula": "info-18",
+  "topico": "Inteligências Artificiais Generativas",
+  "subassunto": "Arquiteturas de texto (RNNs/Transformers) e funcionamento das GANs",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a arquitetura das GANs (duas redes competidoras) da abordagem probabilística em espaço latente (VAEs).",
+  "enunciado": "Na inteligência artificial generativa, arquiteturas recorrentes e de transformadores são usadas na geração de sequências textuais, ao passo que as redes generativas adversariais (GANs) utilizam uma única rede probabilística para gerar amostras no espaço latente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Redes recorrentes (RNNs) e modelos de transformadores realmente são muito empregados para gerar sequências de texto coerentes. Porém, as redes generativas adversariais (GANs) não usam uma única rede: elas funcionam com duas redes neurais competidoras — o gerador, que cria amostras sintéticas, e o discriminador, que tenta distinguir dados reais dos sintéticos. Já o uso de abordagem probabilística para gerar amostras contínuas no espaço latente caracteriza os modelos variacionais (VAEs).",
+  "pegadinha": "Misturar a definição correta de arquiteturas para texto com a troca do funcionamento das GANs pelo dos modelos variacionais (VAEs).",
+  "conhecimento": "GANs combinam duas redes competidoras (gerador e discriminador), enquanto modelos variacionais (VAEs) aplicam modelagem probabilística no espaço latente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-06-12",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Analytics e Data Science",
+  "subassunto": "Análise exploratória de dados (EDA) e tipos de analytics",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a ordem da EDA após a limpeza na ciência de dados e confirmar se somente o analytics prescritivo recomenda ações.",
+  "enunciado": "Na ciência de dados, a análise exploratória usa estatísticas descritivas para detectar padrões e anomalias após a limpeza da base; quanto aos tipos de analytics, apenas o prescritivo recomenda ações específicas para otimizar resultados futuros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No processo de ciência de dados, depois de coletar e limpar os dados (retirando duplicatas, erros e inconsistências), faz-se a análise exploratória (EDA), que usa gráficos, tabelas e estatísticas descritivas para descobrir padrões, relações e anomalias. Quanto aos tipos de analytics, o descritivo explica o passado e o preditivo estima eventos futuros; somente o prescritivo vai além da previsão e recomenda ações específicas para melhorar resultados futuros.",
+  "pegadinha": "A presença da palavra “apenas” tenta induzir o candidato a marcar errado por desconfiança de termos restritivos.",
+  "conhecimento": "A EDA ocorre após a limpeza para detectar padrões e anomalias, e entre os tipos de analytics (descritivo, preditivo e prescritivo), apenas o prescritivo recomenda ações.",
   "origem": "inedita"
  },
  {
