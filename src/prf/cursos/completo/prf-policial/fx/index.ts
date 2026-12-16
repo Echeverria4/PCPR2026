@@ -9002,5 +9002,245 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "pegadinha": "Achar corretamente o lado de 13 m e colocá-lo no lugar da altura na fórmula da área: (10 × 13) ÷ 2 = 65 m².",
   "conhecimento": "A área de um triângulo é metade do produto da base pela altura perpendicular; no isósceles, a altura relativa à base divide-a ao meio.",
   "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-01",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Composição do triângulo retângulo",
+  "subassunto": "Ângulos agudos complementares e relação seno-cosseno",
+  "dificuldade": 5,
+  "raciocinio": "Somar 90° nos dois ângulos agudos e perceber que o cateto oposto a um é o adjacente ao outro.",
+  "enunciado": "Em qualquer triângulo retângulo, os dois ângulos internos não retos são necessariamente agudos e complementares, de modo que o seno de um deles coincide invariavelmente com o cosseno do outro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas pessoas repartindo exatamente R$ 90,00: nenhuma pode ficar com R$ 90,00 ou mais sozinha, e o valor de uma é o que falta para a outra. Numa esquina em L, a parede à frente de quem olha de um canto é a parede ao lado de quem olha do outro.\nRegra: Os três ângulos internos de um triângulo somam 180°. Como um já mede 90°, os outros dois somam 90°, sendo ambos menores que 90° (agudos) e complementares. Além disso, o cateto oposto a um ângulo agudo é o cateto adjacente ao outro; como a hipotenusa é a mesma, o seno de um iguala o cosseno do outro.\nConclusão: As duas afirmações valem para todo triângulo retângulo, sem exceção.\nRegra rápida: No triângulo retângulo, os ângulos agudos somam 90° e trocam de papel entre seno e cosseno.",
+  "pegadinha": "Usar termos absolutos como “qualquer”, “necessariamente” e “invariavelmente” em uma afirmação verdadeira.",
+  "conhecimento": "Em todo triângulo retângulo, os ângulos agudos são complementares e satisfazem sen α = cos β.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-02",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Relações trigonométricas",
+  "subassunto": "Limites de seno, cosseno e tangente de ângulos agudos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quais razões dividem pela hipotenusa e qual divide cateto por cateto.",
+  "enunciado": "Em qualquer triângulo retângulo, as razões seno, cosseno e tangente de um ângulo interno agudo assumem invariavelmente valores positivos e estritamente menores que 1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Compare dois irmãos com o pai mais alto da casa: cada filho é sempre menor que o pai, mas um irmão pode ter a mesma altura ou ser mais alto que o outro.\nRegra: No triângulo retângulo, a hipotenusa é sempre o maior lado. Por isso, seno (cateto oposto ÷ hipotenusa) e cosseno (cateto adjacente ÷ hipotenusa) ficam sempre entre 0 e 1. Já a tangente divide um cateto pelo outro (cateto oposto ÷ cateto adjacente), sem usar a hipotenusa, podendo valer 1 (em 45°) ou superar 1 (em 60°, vale √3 ≈ 1,73).\nConclusão: A limitação abaixo de 1 vale para seno e cosseno, mas falha para a tangente; o descuido comum é estender a regra da hipotenusa às três razões.\nRegra rápida: Seno e cosseno de ângulo agudo são sempre menores que 1; a tangente pode ser menor, igual ou maior que 1.",
+  "pegadinha": "Misturar duas razões que realmente ficam abaixo de 1 (seno e cosseno) com a tangente, que não depende da hipotenusa.",
+  "conhecimento": "Para ângulo agudo no triângulo retângulo, 0 < sen α < 1 e 0 < cos α < 1, mas tg α pode ser menor, igual ou maior que 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-03",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Teorema de Pitágoras",
+  "subassunto": "Cálculo de cateto e conversão de unidade",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1.500 cm para 15 m, colocar o cabo de 25 m na hipotenusa e subtrair os quadrados.",
+  "enunciado": "Um cabo retilíneo de 25 m liga o topo de uma torre vertical de 1.500 cm de altura ao solo horizontal, totalmente esticado. Nessas condições, a distância no solo entre a base da torre e a fixação do cabo é superior a 28 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um fio esticado do alto de um poste até o chão: o fio inclinado é sempre o lado mais comprido do triângulo, então para achar o chão você desconta a parte da parede em vez de somar.\nFórmula: a² = b² + c², em que a é a hipotenusa (cabo, em m) e b e c são os catetos (torre e distância no solo, em m). Serve porque a torre vertical forma 90° com o solo.\nPasso 1: converter a altura da torre de cm para m. 1.500 ÷ 100 = 15 m.\nPasso 2: montar Pitágoras com 25 m na hipotenusa. 25² = 15² + x², logo 625 = 225 + x².\nPasso 3: subtrair e tirar a raiz quadrada. x² = 625 − 225 = 400, então x = √400 = 20 m.\nConclusão: A distância real é 20 m, não superior a 28 m. O valor acima de 28 m vem de somar 625 + 225 = 850 (√850 ≈ 29,15 m), tratando o cabo como cateto.\nRegra rápida: Para achar um cateto em Pitágoras, subtraia os quadrados; nunca some.",
+  "pegadinha": "Tratar o cabo inclinado de 25 m como cateto e somar 25² + 15², chegando a cerca de 29,15 m.",
+  "conhecimento": "No Teorema de Pitágoras, a hipotenusa fica isolada antes do sinal de igual e todas as medidas precisam estar na mesma unidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-04",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Teorema de Pitágoras",
+  "subassunto": "Aplicação sucessiva em triângulos retângulos acoplados",
+  "dificuldade": 5,
+  "raciocinio": "Unificar as medidas em metros, achar a primeira hipotenusa e usá-la como cateto no segundo triângulo.",
+  "enunciado": "Dois triângulos retângulos compartilham um lado: no primeiro, os catetos medem 60 cm e 80 cm; no segundo, a hipotenusa do primeiro atua como cateto e o outro cateto mede 2,4 m. Logo, a hipotenusa do segundo triângulo mede exatamente 2,6 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa fábrica em duas etapas, onde a peça pronta da primeira máquina vira a matéria-prima da segunda, usando sempre a mesma unidade de medida.\nFórmula: a² = b² + c², onde a é a hipotenusa e b e c são os catetos, todos em metros. Serve nos dois triângulos por serem retângulos.\nPasso 1: converter os catetos do primeiro triângulo para metros. 60 ÷ 100 = 0,6 m e 80 ÷ 100 = 0,8 m.\nPasso 2: achar a hipotenusa do primeiro triângulo. h₁² = 0,6² + 0,8² = 0,36 + 0,64 = 1, então h₁ = √1 = 1 m.\nPasso 3: usar 1 m como cateto no segundo triângulo com 2,4 m. h₂² = 1² + 2,4² = 1 + 5,76 = 6,76.\nPasso 4: tirar a raiz quadrada. h₂ = √6,76 = 2,6 m.\nConclusão: A hipotenusa final mede exatamente 2,6 m, confirmando o enunciado.\nRegra rápida: Unifique as unidades primeiro e resolva um triângulo retângulo de cada vez.",
+  "pegadinha": "Misturar centímetros com metros ou somar os lados diretamente sem elevar ao quadrado.",
+  "conhecimento": "A hipotenusa obtida em um triângulo retângulo pode atuar como cateto de outro triângulo retângulo adjacente, exigindo duas aplicações de Pitágoras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-05",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Relações trigonométricas",
+  "subassunto": "Tangente do ângulo complementar a partir do seno via Pitágoras",
+  "dificuldade": 5,
+  "raciocinio": "Achar o cateto restante por Pitágoras (5-12-13) e inverter oposto e adjacente para o outro ângulo agudo.",
+  "enunciado": "Em um triângulo retângulo, se o seno de um ângulo interno agudo equivale a 5/13, então a tangente do outro ângulo agudo desse mesmo triângulo é igual a 5/12.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Numa sala retangular vista de dois cantos opostos, a parede à frente de quem está num canto é a parede ao lado de quem vai para o outro, invertendo a divisão da tangente.\nFórmula: sen α = cateto oposto ÷ hipotenusa, a² = b² + c² e tg β = cateto oposto a β ÷ cateto adjacente a β (razões sem unidade). Servem para achar o cateto que falta e montar a tangente do outro ângulo.\nPasso 1: usar sen α = 5/13 para adotar cateto oposto a α = 5 e hipotenusa = 13.\nPasso 2: achar o outro cateto por Pitágoras. 13² = 5² + c², logo c² = 169 − 25 = 144 e c = √144 = 12.\nPasso 3: inverter a referência para o outro ângulo agudo β: oposto a β = 12 e adjacente a β = 5, logo tg β = 12 ÷ 5 = 12/5.\nConclusão: A tangente do outro ângulo é 12/5, não 5/12. O valor 5/12 é a tangente do próprio ângulo α, erro de quem esquece de trocar de vértice.\nRegra rápida: Ao mudar para o outro ângulo agudo do triângulo retângulo, a tangente se inverte.",
+  "pegadinha": "Calcular corretamente o cateto 12, mas responder a tangente do próprio ângulo inicial (5/12) em vez da do outro ângulo agudo (12/5).",
+  "conhecimento": "Conhecendo o seno de um ângulo agudo, Pitágoras determina o outro cateto, e a tangente do ângulo complementar é o inverso da tangente do primeiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-06",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Ângulos notáveis (30°)",
+  "subassunto": "Seno e cosseno de 30° em trajetória inclinada com conversão de unidade",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1,6 km para 1.600 m, achar altura por sen 30°, avanço por cos 30° e subtrair os resultados.",
+  "enunciado": "Um drone de monitoramento sobe em linha reta formando ângulo constante de 30° com o solo plano. Após percorrer 1,6 km nessa trajetória, a diferença entre o avanço horizontal sobre o solo e a altura atingida supera 550 m, adotando √3 = 1,73.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Subir numa escada rolante faz você avançar para frente no piso e subir para o andar acima ao mesmo tempo; a trajetória inclinada é a hipotenusa que se divide nessas duas direções.\nFórmula: sen 30° = altura ÷ hipotenusa = 1/2 e cos 30° = avanço ÷ hipotenusa = √3 ÷ 2, todas as medidas em metros. Servem porque o ângulo de 30° é formado com o solo horizontal.\nPasso 1: converter a trajetória de km para m. 1,6 × 1.000 = 1.600 m.\nPasso 2: calcular a altura com sen 30°. Altura = 1.600 × 1 ÷ 2 = 800 m.\nPasso 3: calcular o avanço horizontal com cos 30°. Avanço = 1.600 × 1,73 ÷ 2 = 800 × 1,73 = 1.384 m.\nPasso 4: achar a diferença entre avanço e altura. 1.384 − 800 = 584 m.\nConclusão: A diferença obtida é 584 m, que supera 550 m, confirmando o enunciado.\nRegra rápida: Com 30° em relação ao chão, a altura vale metade da hipotenusa e o avanço vale metade vezes √3.",
+  "pegadinha": "Trocar sen 30° por cos 30° ou errar a conversão de quilômetros para metros antes de comparar com 550 m.",
+  "conhecimento": "Em trajetória sob 30° com a horizontal, o deslocamento vertical usa sen 30° = 1/2 e o horizontal usa cos 30° = √3/2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-07",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Ângulos notáveis (60°)",
+  "subassunto": "Tangente de 60° somada à altura do instrumento de medição",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o cateto oposto com tg 60° = √3 e somar os 1,5 m de altura do teodolito ao final.",
+  "enunciado": "Um agente posiciona um teodolito a 1,5 m do solo plano e a 40 m da base de uma antena vertical, mirando o topo sob ângulo de elevação de 60°. Adotando √3 = 1,73, a altura total dessa antena em relação ao solo é inferior a 70 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Medir a altura de um muro olhando de cima de um banquinho mostra só quanto o muro passa da altura dos seus olhos; no final, você precisa somar a altura do banquinho para medir desde o chão.\nFórmula: tg 60° = cateto oposto ÷ cateto adjacente = √3, com distâncias em metros. A tangente serve porque conhecemos o chão (adjacente) e buscamos a altura vertical (oposto), sem ter a hipotenusa.\nPasso 1: calcular o trecho da antena acima do aparelho. Trecho = 40 × tg 60° = 40 × 1,73 = 69,2 m.\nPasso 2: somar a altura do teodolito em relação ao solo. Altura total = 69,2 + 1,5 = 70,7 m.\nConclusão: A antena mede 70,7 m, não menos que 70 m. O valor menor que 70 m (69,2 m) nasce de esquecer os 1,5 m do aparelho ou de trocar tangente por seno.\nRegra rápida: Quando o observador ou o aparelho tem altura acima do solo, some essa medida ao resultado da tangente.",
+  "pegadinha": "Obter 69,2 m na tangente de 60° e concluir que é menor que 70 m, esquecendo de somar os 1,5 m do aparelho.",
+  "conhecimento": "Em problemas de ângulo de elevação, tg α fornece apenas o desnível acima da linha de visão, exigindo somar a altura do observador ou aparelho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-08",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulo retângulo 30°–60°–90°",
+  "subassunto": "Proporção especial entre lados e cálculo do perímetro",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o maior cateto como o oposto a 60° (x√3), obter x = 12 e 2x = 24 e fatorar a soma.",
+  "enunciado": "Em um triângulo retângulo cujos ângulos agudos medem 30° e 60°, se o maior cateto mede 12√3 cm, então o perímetro desse triângulo equivale exatamente a 12(3 + √3) cm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa receita de pão com proporção fixa entre os ingredientes: descobrindo a medida exata de um deles, você acha todos os outros e soma o peso final da massa.\nFórmula: No triângulo 30°–60°–90°, se o menor cateto (frente a 30°) vale x cm, o maior cateto (frente a 60°) vale x√3 cm e a hipotenusa vale 2x cm. Serve porque 60° é maior que 30°, logo seu cateto oposto é o maior cateto.\nPasso 1: igualar o maior cateto ao dado. x√3 = 12√3, então o menor cateto é x = 12 cm.\nPasso 2: achar a hipotenusa dobrando x. Hipotenusa = 2 × 12 = 24 cm.\nPasso 3: somar os três lados para obter o perímetro. 12 + 24 + 12√3 = 36 + 12√3 = 12(3 + √3) cm.\nConclusão: O perímetro equivale exatamente a 12(3 + √3) cm, como afirma o enunciado.\nRegra rápida: No triângulo 30°–60°–90°, os lados seguem sempre a proporção x, x√3 e 2x, do menor para o maior.",
+  "pegadinha": "Associar 12√3 cm ao cateto oposto a 30° ou não reconhecer 36 + 12√3 na forma fatorada 12(3 + √3).",
+  "conhecimento": "No triângulo retângulo 30°–60°–90°, o cateto oposto a 60° é o maior cateto (x√3), o oposto a 30° é x e a hipotenusa é 2x.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-09",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Triângulo retângulo isósceles",
+  "subassunto": "Encadeamento de triângulos 45°–45°–90°",
+  "dificuldade": 5,
+  "raciocinio": "Multiplicar por √2 a cada triângulo sucessivo, lembrando que √2 × √2 = 2.",
+  "enunciado": "Em uma sequência de três triângulos retângulos isósceles, a hipotenusa de cada triângulo serve de cateto para o seguinte. Se cada cateto do primeiro mede 5 cm, então a hipotenusa do terceiro mede exatamente 10√2 cm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine ampliar uma folha na copiadora três vezes seguidas, sempre pelo mesmo fator: cada nova cópia parte do tamanho alcançado na etapa anterior.\nFórmula: No triângulo retângulo isósceles (45°–45°–90°), os catetos são iguais (x cm) e a hipotenusa mede x√2 cm. Serve porque a hipotenusa de um vira o cateto do próximo.\nPasso 1: achar a hipotenusa do primeiro triângulo. h₁ = 5 × √2 = 5√2 cm.\nPasso 2: multiplicar por √2 para o segundo triângulo. h₂ = 5√2 × √2 = 5 × 2 = 10 cm.\nPasso 3: multiplicar por √2 para o terceiro triângulo. h₃ = 10 × √2 = 10√2 cm.\nConclusão: A terceira hipotenusa mede exatamente 10√2 cm, confirmando a afirmação.\nRegra rápida: No triângulo retângulo isósceles, a hipotenusa é sempre o cateto multiplicado por √2.",
+  "pegadinha": "Errar a multiplicação sucessiva de √2 ou contar apenas duas etapas em vez de três.",
+  "conhecimento": "Em qualquer triângulo retângulo isósceles (45°–45°–90°), a hipotenusa equivale ao cateto multiplicado por √2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-10",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Ângulos notáveis (45° e 30°)",
+  "subassunto": "Comparação de alturas em rampa com mudança de inclinação",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a altura a 45° (10 × √2/2) e a 30° (10 × 1/2) mantendo a hipotenusa de 10 m, depois subtrair.",
+  "enunciado": "Uma rampa retilínea de 10 m de comprimento vence um desnível formando ângulo de 45° com o solo plano. Adotando √2 = 1,41, a altura alcançada por essa rampa excede em mais de 3 m a altura que ela alcançaria se o ângulo com o solo fosse reduzido para 30°.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa prancha de carga apoiada na carroceria de um caminhão: a prancha mantém os mesmos 10 m, mas quanto menor o ângulo com o chão, mais baixa fica a ponta erguida.\nFórmula: sen α = altura ÷ hipotenusa, com medidas em metros, usando sen 45° = √2 ÷ 2 e sen 30° = 1 ÷ 2. Serve porque a altura está oposta ao ângulo com o chão e a rampa é a hipotenusa.\nPasso 1: calcular a altura com 45°. h₁ = 10 × √2 ÷ 2 = 5 × 1,41 = 7,05 m.\nPasso 2: calcular a altura com 30°. h₂ = 10 × 1 ÷ 2 = 5 m.\nPasso 3: subtrair as duas alturas. 7,05 − 5 = 2,05 m.\nConclusão: A diferença real é 2,05 m, menor que 3 m. Um valor acima de 3 m surge de esquecer a divisão por 2 em sen 45° (10 × 1,41 = 14,1 m) ou usar tangente no lugar do seno.\nRegra rápida: No seno de 45°, não esqueça o denominador 2: multiplique a hipotenusa por √2 ÷ 2.",
+  "pegadinha": "Esquecer o denominador 2 de sen 45° = √2/2 ou usar tg 45° = 1, superestimando a altura inicial.",
+  "conhecimento": "Mantida a hipotenusa fixa, o desnível vertical varia proporcionalmente ao seno do ângulo com a horizontal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-11",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Razões trigonométricas de ângulo não notável",
+  "subassunto": "Escolha entre seno e cosseno quando o ângulo encosta na vertical",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que o ângulo de 70° está com a parede vertical, logo 6,8 m é o cateto adjacente e usa cosseno.",
+  "enunciado": "Uma escada apoiada em uma parede vertical alcança 6,8 m de altura, formando ângulo de 70° com a parede. Adotando sen 70° = 0,94, cos 70° = 0,34 e tg 70° = 2,75, o comprimento dessa escada é inferior a 10 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao encostar uma vassoura na parede, o lado que toca diretamente o ângulo medido é sempre o vizinho dele (adjacente), mesmo que esse lado esteja em pé na vertical.\nFórmula: cos 70° = cateto adjacente ÷ hipotenusa, em metros. Serve porque o ângulo de 70° fica encostado na parede, tornando a altura de 6,8 m o cateto adjacente e a escada a hipotenusa.\nPasso 1: substituir os valores na fórmula do cosseno. 0,34 = 6,8 ÷ L.\nPasso 2: isolar o comprimento L dividindo 6,8 por 0,34. L = 6,8 ÷ 0,34 = 680 ÷ 34 = 20 m.\nConclusão: A escada mede 20 m, não menos que 10 m. O resultado abaixo de 10 m (6,8 ÷ 0,94 ≈ 7,23 m) vem de usar seno no piloto automático só por se tratar de altura.\nRegra rápida: Antes de escolher seno ou cosseno, confira em qual lado o ângulo dado realmente encosta.",
+  "pegadinha": "Associar automaticamente altura ao seno e dividir 6,8 por 0,94, obtendo 7,23 m, sem notar que 70° é formado com a parede.",
+  "conhecimento": "Cateto oposto e cateto adjacente dependem da posição do ângulo de referência, e não de o lado ser vertical ou horizontal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-15-12",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Aplicações da tangente",
+  "subassunto": "Duas visadas sob ângulos de 30° e 60° para a mesma altura",
+  "dificuldade": 5,
+  "raciocinio": "Montar tg 60° = h ÷ x e tg 30° = h ÷ (x + 60), eliminar h para achar x = 30 m e obter h = 30√3 m.",
+  "enunciado": "De um ponto A no solo plano, vê-se o topo de um mastro vertical sob ângulo de elevação de 30°; avançando 60 m em linha reta até um ponto B rumo à base, o ângulo sobe para 60°. Sem contar a altura do observador, o mastro mede exatamente 30√3 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando você caminha em direção a um poste alto, precisa erguer mais a cabeça para ver a ponta; comparando os dois ângulos e os metros andados, descobre-se a altura sem medir a parede.\nFórmula: tg α = cateto oposto ÷ cateto adjacente, em metros, com tg 60° = √3 e tg 30° = √3 ÷ 3. Serve porque ambos os triângulos compartilham a altura h e têm bases ligadas pelos 60 m.\nPasso 1: chamar de x a distância de B à base e aplicar tg 60°. √3 = h ÷ x, logo h = x√3.\nPasso 2: aplicar tg 30° no triângulo maior, de base x + 60. √3 ÷ 3 = h ÷ (x + 60), logo x + 60 = h√3.\nPasso 3: trocar h por x√3. x + 60 = x√3 × √3 = 3x, então 2x = 60 e x = 30 m.\nPasso 4: substituir x em h = x√3. h = 30√3 m.\nConclusão: A altura do mastro mede exatamente 30√3 m, confirmando o enunciado.\nRegra rápida: Com visadas de 30° e 60° rumo à base, a distância final vale metade do trecho andado e a altura é esse valor vezes √3.",
+  "pegadinha": "Usar os 60 m como se fossem a distância total até a base do mastro ou confundir tg 30° com tg 60°.",
+  "conhecimento": "Duas observações alinhadas de um objeto vertical formam dois triângulos retângulos com a mesma altura, resolvidos por sistema com tangentes.",
+  "origem": "inedita"
  }
 ];

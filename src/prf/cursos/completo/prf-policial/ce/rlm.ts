@@ -5443,5 +5443,365 @@ export const CE_RLM: QuestaoCurso[] = [
   "pegadinha": "Esquecer uma das bases na área total (achando 384 m²) ou desconfiar do item por a área lateral (360 m²) coincidir numericamente com o volume (360 m³).",
   "conhecimento": "No prisma reto, a área total soma a área lateral com duas vezes a área da base, e o volume é Ab × h.",
   "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-01-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências numéricas",
+  "subassunto": "Diferenças crescentes (PA de 2ª ordem)",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a regra vale em todos os termos dados (diferenças +1, +2, +3, +4, +5) e avance até o 9º termo.",
+  "enunciado": "Em uma escala crescente de fiscalização, o número de veículos abordados por hora seguiu a sequência 2, 3, 5, 8, 12, 17, ... Mantido esse padrão, o total de abordagens na 9ª hora será superior a 40.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em degraus de uma escada que ficam um pouco mais altos a cada passo. Primeiro você sobe 1, depois 2, depois 3, e assim o salto sempre aumenta em 1.\nFórmula: Próximo termo = termo anterior + salto atual, onde o salto aumenta de 1 em 1 a cada posição (em veículos por hora). Essa regra serve porque a diferença entre termos vizinhos cresce de forma fixa.\nPasso 1: conferir os saltos nos termos dados. 3 − 2 = 1; 5 − 3 = 2; 8 − 5 = 3; 12 − 8 = 4; 17 − 12 = 5.\nPasso 2: achar o 7º e o 8º termos somando os próximos saltos. 7º = 17 + 6 = 23; 8º = 23 + 7 = 30.\nPasso 3: achar o 9º termo somando o salto seguinte. 9º = 30 + 8 = 38 veículos.\nConclusão: Na 9ª hora haverá 38 abordagens, valor menor que 40. Quem afirma ser superior a 40 costuma errar somando os dois termos anteriores (regra que falha no 12) ou calculando o 10º termo (47) no lugar do 9º.\nRegra rápida: Teste a regra em todos os termos dados antes de avançar na sequência.",
+  "pegadinha": "Assumir a soma dos dois termos anteriores pelos quatro primeiros valores (que falha em 12) ou avançar até o 10º termo (47).",
+  "conhecimento": "Em sequências de diferenças crescentes, a lei de formação precisa fechar em todos os termos fornecidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-01-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências numéricas",
+  "subassunto": "Diferença entre termos distantes com saltos em PA",
+  "dificuldade": 5,
+  "raciocinio": "Calcule os saltos consecutivos do 7º ao 12º termo (+7, +8, +9, +10, +11) e some esse intervalo.",
+  "enunciado": "Na sequência numérica 2, 3, 5, 8, 12, 17, ..., mantida a lei de formação, a diferença entre o 12º e o 7º termos é exatamente igual a 45.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um cofrinho em que cada depósito novo tem 1 real a mais que o anterior. A diferença entre dois momentos é a soma de todos os depósitos feitos nesse intervalo.\nFórmula: Diferença entre termos = soma dos saltos no intervalo, onde cada salto cresce de 1 em 1. Como os saltos formam uma PA, somá-los em sequência mede o avanço exato entre as duas posições.\nPasso 1: achar os saltos já dados. 3 − 2 = 1; 5 − 3 = 2; 8 − 5 = 3; 12 − 8 = 4; 17 − 12 = 5.\nPasso 2: avançar até o 7º e o 12º termos. 7º = 17 + 6 = 23; 8º = 30; 9º = 38; 10º = 47; 11º = 57; 12º = 57 + 11 = 68.\nPasso 3: subtrair o 7º do 12º termo. 68 − 23 = 45 (igual à soma dos saltos 7 + 8 + 9 + 10 + 11 = 45).\nConclusão: A diferença entre o 12º e o 7º termos é 45, confirmando a afirmação.\nRegra rápida: A distância entre dois termos de uma sequência é sempre a soma dos saltos entre eles.",
+  "pegadinha": "Desconfiar do termo “exatamente” ou incluir o salto +6 (que leva do 6º ao 7º termo) dentro da diferença pedida.",
+  "conhecimento": "A diferença entre dois termos de uma sequência equivale à soma dos acréscimos ocorridos entre suas posições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-02-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências cíclicas",
+  "subassunto": "Dias da semana com contagem inclusiva",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia 1 do dia pedido (150 − 1 = 149 passos), divida por 7 e avance apenas o resto a partir de quinta-feira.",
+  "enunciado": "Uma operação rodoviária ininterrupta iniciou-se em uma quinta-feira, contabilizada como seu 1º dia. Nessas condições, o 150º dia dessa operação recairá em um domingo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no rodízio semanal de tarefas colado na geladeira. A cada 7 dias o dia da semana se repete, então o que muda o resultado são apenas os dias que sobram depois das semanas inteiras.\nFórmula: Passos = dia desejado − 1; depois dividimos os passos por 7 (dias da semana) e avançamos o resto a partir do dia inicial. Usamos N − 1 porque o 1º dia já está no ponto de partida.\nPasso 1: contar quantos avanços há do 1º ao 150º dia. 150 − 1 = 149 passos.\nPasso 2: dividir 149 por 7 para tirar as semanas completas. 149 ÷ 7 = 21 semanas e resto 2 (pois 7 × 21 = 147 e 149 − 147 = 2).\nPasso 3: avançar 2 dias a partir de quinta-feira. 1º avanço = sexta-feira; 2º avanço = sábado.\nConclusão: O 150º dia cai em um sábado, e não em um domingo. O domingo vem do erro comum de dividir 150 por 7 (resto 3) e somar 3 dias depois de quinta-feira.\nRegra rápida: Do 1º ao dia N há N − 1 avanços; divida N − 1 por 7 e some o resto ao dia inicial.",
+  "pegadinha": "Dividir 150 diretamente por 7 (obtendo resto 3) e avançar 3 dias após quinta-feira, chegando erroneamente ao domingo.",
+  "conhecimento": "Quando o dia de início conta como 1º dia, o deslocamento até o dia N é de N − 1 passos no ciclo de 7 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-02-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências cíclicas",
+  "subassunto": "Contagem de dias da semana em período contínuo",
+  "dificuldade": 5,
+  "raciocinio": "Divida 100 por 7 (14 semanas e resto 2) e verifique que só os 2 primeiros dias do ciclo (terça e quarta) ganham uma 15ª ocorrência.",
+  "enunciado": "Uma operação ininterrupta de 100 dias começou em uma terça-feira, considerada o 1º dia. Ao longo de toda essa operação, ocorrerão exatamente 15 quartas-feiras e apenas 14 quintas-feiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Olhe para uma folhinha de calendário: cada semana inteira entrega um exemplar de cada dia da semana, e os dias extras do final repetem apenas os primeiros dias do ciclo.\nFórmula: Total de dias = (semanas completas × 7) + resto, tudo em dias. Cada dia aparece ao menos o total de semanas completas, e só os dias do resto ganham 1 aparição extra.\nPasso 1: dividir 100 dias por 7. 100 ÷ 7 = 14 semanas completas e resto 2 (pois 7 × 14 = 98 e 100 − 98 = 2).\nPasso 2: identificar os 2 dias extras do final, que repetem o início da operação. Dia 99 = terça-feira; dia 100 = quarta-feira.\nPasso 3: contar as ocorrências. Terça e quarta ganham 1 extra (14 + 1 = 15 vezes cada); quinta e os demais ficam em 14 vezes.\nConclusão: Haverá exatamente 15 quartas-feiras e apenas 14 quintas-feiras, confirmando a afirmação.\nRegra rápida: Em períodos contínuos, apenas os dias que caem no resto da divisão por 7 aparecem 1 vez a mais.",
+  "pegadinha": "Achar que o resto 2 de 100 ÷ 7 faz o 100º dia cair em quinta-feira (o que daria 15 quintas) ou desconfiar de “exatamente” e “apenas”.",
+  "conhecimento": "Em N dias consecutivos, o quociente de N ÷ 7 dá as ocorrências mínimas de cada dia, e o resto indica quantos dias iniciais ganham mais uma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-03-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências de figuras",
+  "subassunto": "Máximo de quadrados em fileira e sobra de peças",
+  "dificuldade": 5,
+  "raciocinio": "Use a regra 3n + 1 ≤ 110: subtraia a barra inicial antes de dividir por 3 para achar o máximo de quadrados e a sobra real.",
+  "enunciado": "Barras idênticas formam quadrados em uma única fileira com um lado comum entre vizinhos: 1 quadrado usa 4 barras, 2 usam 7 e 3 usam 10. Com 110 barras, formam-se no máximo 36 quadrados e sobra apenas 1 barra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um cercado de madeira em linha reta. O primeiro quadrado precisa de 4 tábuas para fechar, mas cada novo quadrado colado ao lado aproveita 1 tábua do vizinho e pede só mais 3.\nFórmula: B = 3 × n + 1, onde B é o total de barras e n é o número de quadrados na fileira. Serve porque há 1 barra inicial fixa mais 3 barras novas para cada quadrado formado.\nPasso 1: tirar a barra inicial fixa do total disponível. 110 − 1 = 109 barras para os grupos de 3.\nPasso 2: dividir 109 por 3 para achar quantos quadrados completos cabem. 109 ÷ 3 = 36 quadrados inteiros (pois 3 × 36 = 108).\nPasso 3: conferir as barras usadas e a sobra. Usadas = 108 + 1 = 109 barras; sobra = 110 − 109 = 1 barra.\nConclusão: Com 110 barras montam-se no máximo 36 quadrados e sobra apenas 1 barra, confirmando o enunciado.\nRegra rápida: Em quadrados em fileira (3n + 1), subtraia 1 antes de dividir por 3 para não errar a sobra.",
+  "pegadinha": "Dividir 110 direto por 3 (achando resto 2) sem descontar a barra inicial, ou dividir 110 por 4 ignorando o lado compartilhado.",
+  "conhecimento": "Na formação de quadrados em fileira, a expressão 3n + 1 exige descontar o termo fixo +1 antes de calcular o quociente e o resto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-03-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências de figuras",
+  "subassunto": "Duas fileiras independentes de quadrados",
+  "dificuldade": 5,
+  "raciocinio": "Calcule 3n + 1 separadamente para cada fileira de 40 quadrados (121 cada) e some os dois totais.",
+  "enunciado": "Usando palitos para montar quadrados em fileira com um lado comum entre vizinhos (4 palitos para 1 quadrado, 7 para 2 e 10 para 3), exatamente 241 palitos são suficientes para montar duas fileiras separadas de 40 quadrados cada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas composições de trem em trilhos separados. Cada composição precisa da sua própria parede inicial, sem poder aproveitar a parede da outra fileira.\nFórmula: P = 3 × n + 1 por fileira, onde P é o total de palitos e n é o número de quadrados na fileira. Como são duas fileiras separadas, aplicamos a regra em cada uma e somamos.\nPasso 1: calcular os palitos de uma fileira de 40 quadrados. 3 × 40 + 1 = 120 + 1 = 121 palitos.\nPasso 2: multiplicar por 2 para achar o total das duas fileiras separadas. 121 × 2 = 242 palitos.\nPasso 3: comparar com o estoque citado. 241 − 242 = −1 (falta 1 palito para fechar o último quadrado).\nConclusão: São necessários 242 palitos, logo 241 não são suficientes. O número 241 vem do erro de somar 40 + 40 = 80 numa única fileira (3 × 80 + 1 = 241), esquecendo o palito inicial da segunda fileira.\nRegra rápida: Cada fileira separada de quadrados exige o seu próprio “+ 1” inicial na regra 3n + 1.",
+  "pegadinha": "Juntar as duas fileiras em 80 quadrados e aplicar 3 × 80 + 1 = 241, ignorando que a segunda fileira não compartilha lado com a primeira.",
+  "conhecimento": "Quando uma estrutura sequencial se divide em blocos independentes, o termo inicial fixo da fórmula se repete em cada bloco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-04-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências de letras",
+  "subassunto": "Saltos crescentes no alfabeto cíclico",
+  "dificuldade": 5,
+  "raciocinio": "Converta A, D, H, M para 1, 4, 8, 13, avance com saltos +6, +7, +8 e subtraia 26 ao ultrapassar Z.",
+  "enunciado": "Considerando o alfabeto de 26 letras em ordem cíclica, no qual a letra A sucede imediatamente a letra Z, a 7ª letra da sequência A, D, H, M, ... é a letra H.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma roda-gigante com 26 cadeiras numeradas de A até Z. Quando o giro passa da cadeira 26 (Z), a contagem recomeça imediatamente na cadeira 1 (A).\nFórmula: Posição seguinte = posição atual + salto, trocando cada letra pelo seu número no alfabeto (A = 1 até Z = 26). Se o valor passar de 26, subtraímos 26 para dar a volta completa.\nPasso 1: converter as letras dadas e achar os saltos. A = 1, D = 4 (+3), H = 8 (+4), M = 13 (+5).\nPasso 2: continuar aumentando o salto de 1 em 1 até a 7ª letra. 5ª = 13 + 6 = 19 (S); 6ª = 19 + 7 = 26 (Z); 7ª = 26 + 8 = 34.\nPasso 3: ajustar a posição 34 ao ciclo de 26 letras. 34 − 26 = 8, que corresponde à letra H.\nConclusão: A 7ª letra da sequência é de fato H, coincidindo com a 3ª letra, confirmando o enunciado.\nRegra rápida: Converta letras em números de 1 a 26 e, ao passar de 26, subtraia 26 para achar a letra após a volta.",
+  "pegadinha": "Desconfiar que a 7ª letra possa repetir a 3ª (H) ou esquecer as letras K, W e Y ao contar até Z.",
+  "conhecimento": "Sequências alfabéticas com saltos crescentes se resolvem pela conversão numérica de 1 a 26 com redução modular de 26.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-05-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências numéricas",
+  "subassunto": "Soma alternada de múltiplos pares",
+  "dificuldade": 5,
+  "raciocinio": "Conte primeiro quantos termos pares existem de 2 a 200 (100 termos), forme 50 pares de valor −2 e multiplique.",
+  "enunciado": "O valor da soma alternada dos múltiplos positivos de 2 até 200, expressa por 2 − 4 + 6 − 8 + 10 − 12 + ... + 198 − 200, é igual a −200.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine que a cada ida ao caixa você recebe um valor par e logo paga 2 reais a mais. Cada dupla de movimentos deixa exatamente um saldo fixo de menos 2 reais no bolso.\nFórmula: Soma = número de pares × valor de cada par. Como a sequência só traz números pares de 2 até 200, primeiro contamos quantos termos há e só depois dividimos por 2 para formar os pares.\nPasso 1: contar quantos números pares existem de 2 até 200. 200 ÷ 2 = 100 termos.\nPasso 2: agrupar os 100 termos em duplas. 100 ÷ 2 = 50 pares, e cada par vale −2 (2 − 4 = −2; 6 − 8 = −2; ...; 198 − 200 = −2).\nPasso 3: multiplicar a quantidade de pares pelo valor de cada par. 50 × (−2) = −100.\nConclusão: A soma real é −100, e não −200. O erro −200 nasce de dividir 200 por 2 e usar 100 como se fosse o número de pares, esquecendo que os ímpares não entram na conta.\nRegra rápida: Em somas alternadas só com pares, conte os termos primeiro e só depois divida por 2 para achar os pares.",
+  "pegadinha": "Dividir 200 por 2 pensando obter 100 pares (em vez de 100 termos e 50 pares), o que leva a 100 × (−2) = −200.",
+  "conhecimento": "Antes de agrupar termos em pares numa soma alternada, é obrigatório determinar a quantidade exata de termos da sequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-05-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências numéricas",
+  "subassunto": "Soma alternada com quantidade ímpar de termos",
+  "dificuldade": 5,
+  "raciocinio": "Agrupe os 150 primeiros termos em 75 pares de −1 (soma −75) e adicione o último termo positivo (+151).",
+  "enunciado": "Na expressão numérica 1 − 2 + 3 − 4 + 5 − 6 + ... + 149 − 150 + 151, a soma de todos os termos é um número positivo superior a 75.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em pessoas entrando e saindo de uma sala em duplas onde sai 1 a mais do que entra, mas no final uma última pessoa entra sozinha sem ninguém para sair depois dela.\nFórmula: Soma = (número de pares × valor de cada par) + termo que sobrou sozinho. Essa separação funciona sempre que a quantidade total de termos é ímpar e um número fica fora dos pares.\nPasso 1: separar os 150 primeiros termos em pares. 150 ÷ 2 = 75 pares, e cada par vale −1 (1 − 2 = −1; 3 − 4 = −1; ...; 149 − 150 = −1).\nPasso 2: calcular o resultado desses 75 pares. 75 × (−1) = −75.\nPasso 3: somar o último termo positivo que ficou sozinho (+151). −75 + 151 = +76.\nConclusão: A soma total é +76, valor positivo e superior a 75, confirmando a afirmação.\nRegra rápida: Quando a soma 1 − 2 + 3 − ... termina em número ímpar positivo, agrupe até o par anterior e some o último termo no fim.",
+  "pegadinha": "Achar que toda soma alternada começando em 1 − 2 resulta em número negativo ou errar por 1 unidade e obter +75 em vez de +76.",
+  "conhecimento": "Em somas alternadas com número ímpar de termos, o último termo sem par pode inverter o sinal do resultado acumulado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-06-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Lei de formação",
+  "subassunto": "Cálculo de termo por recorrência",
+  "dificuldade": 5,
+  "raciocinio": "Aplique a regra (3 × anterior − 1) passo a passo até o 5º termo, sem confundir a sequência com uma PG.",
+  "enunciado": "Considere uma sequência numérica em que o primeiro termo é igual a 2 e cada termo seguinte equivale ao triplo do anterior subtraído de 1. Nessa sequência, o 5º termo supera 150.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma conta que triplica o saldo todo mês, mas cobra 1 real de tarifa antes do mês seguinte. Essa tarifa descontada deixa de ser multiplicada nos meses futuros e reduz muito o saldo final.\nFórmula: Próximo termo = (3 × termo anterior) − 1, aplicada uma etapa por vez a partir de 2. Não serve a fórmula da PG porque o “− 1” altera a base multiplicada em todo passo.\nPasso 1: achar o 2º e o 3º termos. 2º = (3 × 2) − 1 = 5; 3º = (3 × 5) − 1 = 14.\nPasso 2: achar o 4º termo. 4º = (3 × 14) − 1 = 42 − 1 = 41.\nPasso 3: achar o 5º termo. 5º = (3 × 41) − 1 = 123 − 1 = 122.\nConclusão: O 5º termo vale 122, portanto não supera 150. Quem obtém mais de 150 costuma usar PG (2 × 3⁴ = 162), tirar 1 só no fim (162 − 4 = 158) ou calcular o 6º termo (365).\nRegra rápida: Em regra de recorrência com soma ou subtração, calcule termo por termo sem usar fórmula de PG.",
+  "pegadinha": "Tratar a sequência como PG de razão 3 (2 × 3⁴ = 162) ou subtrair 1 apenas no final (162 − 4 = 158), ambos acima de 150.",
+  "conhecimento": "Em leis de recorrência afins, o ajuste constante a cada passo se propaga multiplicativamente para todos os termos posteriores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-rlm-17-06-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Lei de formação",
+  "subassunto": "Recorrência e PG das diferenças consecutivas",
+  "dificuldade": 5,
+  "raciocinio": "Calcule os cinco primeiros termos (2, 5, 14, 41, 122), teste a razão entre eles e depois teste a razão entre suas diferenças (3, 9, 27, 81).",
+  "enunciado": "Na sequência em que o primeiro termo é 2 e cada termo seguinte é o triplo do anterior menos 1, os termos não formam uma progressão geométrica, mas as diferenças entre termos consecutivos formam uma progressão geométrica de razão 3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma planta cujo crescimento mensal sempre triplica, embora a altura total na régua não triplique exatamente por causa de uma poda fixa de 1 cm feita todo mês.\nFórmula: Razão = próximo valor ÷ valor anterior. Uma sequência só é PG quando essa divisão dá sempre o mesmo número; aplicamos o teste nos termos e depois nas diferenças entre eles.\nPasso 1: calcular os termos pela regra (3 × anterior) − 1. 1º = 2; 2º = 5; 3º = 14; 4º = 41; 5º = 122.\nPasso 2: testar os próprios termos. 5 ÷ 2 = 2,5 e 14 ÷ 5 = 2,8; como diferem, os termos não formam PG.\nPasso 3: achar as diferenças e testar a razão. 5 − 2 = 3; 14 − 5 = 9; 41 − 14 = 27; 122 − 41 = 81. Temos 9 ÷ 3 = 3, 27 ÷ 9 = 3 e 81 ÷ 27 = 3.\nConclusão: Os termos não formam PG, mas as diferenças consecutivas formam PG de razão 3, confirmando o item.\nRegra rápida: Ao multiplicar por q e somar ou subtrair uma constante a cada passo, as diferenças formam PG de razão q.",
+  "pegadinha": "Supor que, se a sequência original não é uma PG, suas diferenças consecutivas também não poderiam formar uma PG.",
+  "conhecimento": "Em recorrências do tipo multiplicar por q e somar constante, o termo fixo se cancela na subtração e gera diferenças em PG de razão q.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-004-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências numéricas",
+  "subassunto": "Termo geral de produto de consecutivos",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o padrão n × (n + 1) nos termos 2, 6, 12, 20, 30 e aplique para n = 11.",
+  "enunciado": "Em um programa de treinamento, o número de exercícios realizados em cada semana seguiu a sequência 2, 6, 12, 20, 30, ... Mantido esse padrão, o número 132 aparecerá exatamente na 11ª semana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em ladrilhos formando retângulos cada vez maiores no chão: na 1ª semana é 1 × 2, na 2ª é 2 × 3, na 3ª é 3 × 4, sempre com a largura 1 unidade maior que a altura.\nFórmula: Termo da posição n = n × (n + 1), onde n é o número da semana. Essa fórmula serve porque cada valor dado equivale à posição multiplicada pelo número inteiro seguinte.\nPasso 1: conferir a regra nos termos dados. 1 × 2 = 2; 2 × 3 = 6; 3 × 4 = 12; 4 × 5 = 20; 5 × 6 = 30.\nPasso 2: aplicar a regra para n = 11. 11 × (11 + 1) = 11 × 12 = 132 exercícios.\nPasso 3: conferir pelos saltos pares crescentes (12, 14, 16, 18, 20, 22). 30 + 12 + 14 + 16 + 18 + 20 + 22 = 132.\nConclusão: Na 11ª semana o total é exatamente 132, confirmando a afirmação do item.\nRegra rápida: Na sequência 2, 6, 12, 20, 30, ..., o termo de posição n é sempre n × (n + 1).",
+  "pegadinha": "Trocar n × (n + 1) por n × (n − 1), achando 110 na 11ª semana, ou repetir o último salto (+10) como se fosse uma PA simples.",
+  "conhecimento": "Reconhecer a forma fechada n × (n + 1) evita erros de soma acumulada ao buscar termos mais distantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-004-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências numéricas",
+  "subassunto": "Diferença entre termos distantes com saltos pares",
+  "dificuldade": 5,
+  "raciocinio": "Calcule o 6º termo (6 × 7 = 42) e o 10º termo (10 × 11 = 110) e compare a diferença (68) com o limite 65.",
+  "enunciado": "Considere a sequência numérica 2, 6, 12, 20, 30, ..., mantida sua lei de formação. Nessa sequência, a diferença entre o 10º e o 6º termos é inferior a 65.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um placar cujos saltos crescem de 2 em 2 a cada rodada: entre duas rodadas distantes, o avanço total é a soma de todos os saltos crescentes que ocorrem no caminho.\nFórmula: Termo de posição n = n × (n + 1), onde n é a posição na sequência. Serve para achar direto o 6º e o 10º termos sem risco de pular nenhum salto.\nPasso 1: calcular o 6º termo (n = 6). 6 × 7 = 42.\nPasso 2: calcular o 10º termo (n = 10). 10 × 11 = 110.\nPasso 3: subtrair o 6º termo do 10º termo. 110 − 42 = 68 (também igual à soma dos saltos 14 + 16 + 18 + 20 = 68).\nConclusão: A diferença vale 68, que não é inferior a 65. Quem acha menos de 65 costuma repetir o salto +10 quatro vezes (40) ou deslocar as posições para 9º − 5º (90 − 30 = 60).\nRegra rápida: Quando os saltos crescem em PA, nunca repita o último salto; ache os termos pela regra ou some cada salto novo.",
+  "pegadinha": "Deslocar os índices em uma unidade (90 − 30 = 60) ou manter constante a última diferença observada (4 × 10 = 40), ficando abaixo de 65.",
+  "conhecimento": "Em sequências de diferenças em PA, o intervalo entre termos distantes cresce mais depressa do que o último salto visível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-015-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Progressão geométrica",
+  "subassunto": "Termo geral da PG",
+  "dificuldade": 5,
+  "raciocinio": "Confirme a PG de 1º termo 3 e razão 2 e use expoente n − 1 = 9 (e não 10) para achar o 10º dia.",
+  "enunciado": "Em um sistema de monitoramento de alertas, o número de registros diários seguiu a sequência 3, 6, 12, 24, 48, ... Mantido esse padrão de crescimento, o total de registros no 10º dia será igual a 3.072.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa mensagem em grupo que dobra de leitores todo dia. No 1º dia ela ainda não dobrou nenhuma vez; até o 10º dia, ela só passa por 9 dobras, e não 10.\nFórmula: Termo da posição n = 1º termo × razão elevada a (n − 1), onde o 1º termo é 3 registros, a razão é 2 e n é o dia desejado (10). Usamos n − 1 porque o 1º dia é o ponto de partida.\nPasso 1: confirmar a razão dividindo termos vizinhos. 6 ÷ 3 = 2; 12 ÷ 6 = 2; 24 ÷ 12 = 2; 48 ÷ 24 = 2.\nPasso 2: achar o expoente para o 10º dia e calcular a potência. 10 − 1 = 9 dobras, e 2 multiplicado por si mesmo 9 vezes vale 512.\nPasso 3: multiplicar o 1º termo por 512. 3 × 512 = 1.536 registros.\nConclusão: No 10º dia haverá 1.536 registros, e não 3.072. O número 3.072 é o 11º dia e vem do erro clássico de elevar a razão a 10 (3 × 1.024) em vez de 9.\nRegra rápida: Na fórmula do termo geral da PG, o expoente da razão é sempre a posição menos 1.",
+  "pegadinha": "Usar expoente n = 10 em vez de n − 1 = 9 na fórmula da PG, calculando 3 × 1.024 = 3.072 (que é o 11º termo).",
+  "conhecimento": "Na progressão geométrica, do 1º ao termo de posição n ocorrem exatamente n − 1 multiplicações pela razão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-015-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Progressão geométrica",
+  "subassunto": "Soma dos termos da PG comparada ao termo seguinte",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a soma dos 8 primeiros termos pela fórmula da PG (765) e compare com o 9º termo (768).",
+  "enunciado": "Na sequência numérica 3, 6, 12, 24, 48, ..., mantida a lei de formação, a soma dos 8 primeiros termos é inferior ao valor do 9º termo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma caixa d’água que recebe todo dia o dobro de litros do dia anterior. O crescimento é tão rápido que o volume de amanhã sozinho supera tudo o que entrou antes somado.\nFórmula: Soma dos n primeiros termos da PG = a₁ × (q elevado a n − 1) ÷ (q − 1), com a₁ = 3, q = 2 e n = 8. Ela soma todos os termos de uma vez sem precisar somar um por um.\nPasso 1: calcular a soma dos 8 primeiros termos. 2 multiplicado 8 vezes = 256; depois 3 × (256 − 1) ÷ (2 − 1) = 3 × 255 ÷ 1 = 765.\nPasso 2: calcular o 9º termo com 8 dobras. 3 × 256 = 768.\nPasso 3: comparar a soma dos 8 primeiros termos com o 9º termo. 765 é menor que 768 (diferença exata de 3).\nConclusão: A soma dos 8 primeiros termos (765) é de fato inferior ao 9º termo (768), confirmando a afirmação.\nRegra rápida: Em qualquer PG positiva de razão 2, a soma dos n primeiros termos é sempre igual ao termo seguinte menos o 1º termo.",
+  "pegadinha": "Confiar na intuição de que a soma de oito números positivos teria de superar um único termo posterior.",
+  "conhecimento": "Em toda PG positiva de razão 2, a soma dos n primeiros termos vale sempre o termo de posição n + 1 subtraído do 1º termo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-rlm-016-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências de letras",
+  "subassunto": "Números triangulares no alfabeto cíclico",
+  "dificuldade": 5,
+  "raciocinio": "Converta A, C, F, J, O para 1, 3, 6, 10, 15, aplique saltos +6 e +7 (21 e 28) e subtraia 26 para achar a letra B.",
+  "enunciado": "Em um código baseado no alfabeto cíclico de 26 letras, em que A sucede imediatamente Z, a sequência A, C, F, J, O, ... tem a letra A como seu 7º termo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no mostrador circular de um cofre com as 26 letras do alfabeto em volta. Quando o giro ultrapassa a letra Z, o ponteiro continua contando a partir da letra A.\nFórmula: Nova posição = posição atual + salto, usando A = 1 até Z = 26. Quando o resultado passa de 26, subtraímos 26 para saber em que letra o ponteiro parou após completar a volta.\nPasso 1: transformar as letras dadas em números e ver os saltos. A = 1, C = 3 (+2), F = 6 (+3), J = 10 (+4), O = 15 (+5).\nPasso 2: calcular a 6ª e a 7ª posições aumentando o salto de 1 em 1. 6ª = 15 + 6 = 21 (U); 7ª = 21 + 7 = 28.\nPasso 3: descontar uma volta inteira de 26 letras. 28 − 26 = 2, que corresponde à letra B.\nConclusão: O 7º termo é a letra B, e não A. A letra A aparece para quem repete o salto +6 (21 + 6 = 27, voltando para 1) ou subtrai 27 em vez de 26 ao passar de Z.\nRegra rápida: No alfabeto cíclico de 26 letras, subtraia sempre 26 (nunca 27) quando a contagem passar de Z.",
+  "pegadinha": "Repetir o salto +6 na passagem do 6º para o 7º termo (chegando a 27 → A) ou subtrair 27 ao dar a volta após Z.",
+  "conhecimento": "Na volta completa do alfabeto de 26 letras, o ajuste é subtrair 26 da posição obtida, mantendo A = 1 e B = 2.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q11-1",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências cíclicas",
+  "subassunto": "Posição de resto zero em palavra repetida",
+  "dificuldade": 5,
+  "raciocinio": "Divida 2.030 pelo tamanho do ciclo (7 letras) e lembre que resto 0 aponta a última letra da palavra (O), não a primeira.",
+  "enunciado": "Ao escrever repetidamente e sem espaços a palavra TRÁFEGO, formando a sequência TRÁFEGOTRÁFEGOTRÁFEGO..., a letra que ocupará a 2.030ª posição será a letra T.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um carimbo giratório com 7 faces na ordem T, R, Á, F, E, G, O. Quando ele completa voltas inteiras sem sobra nenhuma, a batida final sempre cai na última face do ciclo, nunca na primeira.\nFórmula: Posição ÷ tamanho do ciclo (7 letras) = ciclos inteiros e resto. Resto 1 aponta a 1ª letra, resto 2 a 2ª, e resto 0 indica ciclo fechado na última letra (7ª).\nPasso 1: contar as letras da palavra TRÁFEGO. T(1), R(2), Á(3), F(4), E(5), G(6), O(7) = 7 letras por ciclo.\nPasso 2: dividir a posição 2.030 por 7. 2.030 ÷ 7 = 290 ciclos completos e resto 0 (pois 7 × 290 = 2.030).\nPasso 3: associar o resto 0 à letra correspondente. Resto 0 fecha o ciclo na 7ª letra, que é O.\nConclusão: A 2.030ª letra é O, e não T. Quem marca T confunde resto 0 com início de ciclo (que só ocorre na posição 2.031, com resto 1).\nRegra rápida: Em sequências cíclicas, resto 0 sempre devolve o último elemento do ciclo, jamais o primeiro.",
+  "pegadinha": "Associar divisão exata (resto 0) à primeira letra da palavra (T) em vez de associá-la à última letra do ciclo (O).",
+  "conhecimento": "Em ciclos de tamanho k, restos de 1 até k − 1 apontam as posições 1 até k − 1, enquanto resto 0 aponta sempre a posição k.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-marica23-q11-2",
+  "materia": "rlm",
+  "aula": "rlm-17",
+  "topico": "Sequências cíclicas",
+  "subassunto": "Frequência de letra repetida em ciclos",
+  "dificuldade": 5,
+  "raciocinio": "Divida 250 por 8 (31 ciclos e resto 2), multiplique 31 pelas 2 letras T de TRÂNSITO e some o T que aparece nas 2 letras restantes.",
+  "enunciado": "Ao escrever sem espaços e de forma contínua a palavra TRÂNSITO, formando TRÂNSITOTRÂNSITO..., a letra T aparecerá exatamente 63 vezes entre as 250 primeiras letras dessa sequência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma fita estampada com a palavra TRÂNSITO repetida sem espaço. Para contar os T em 250 letras, vemos quantas palavras inteiras cabem e conferimos o pedaço que sobrou no fim.\nFórmula: Total da letra = (ciclos completos × vezes na palavra) + aparições no resto. Serve porque todo ciclo completo repete a mesma quantidade de letras.\nPasso 1: contar o ciclo e as letras T em TRÂNSITO. São 8 letras no total, com 2 letras T (1ª e 7ª posições).\nPasso 2: dividir 250 por 8. 250 ÷ 8 = 31 ciclos completos e resto 2 (pois 8 × 31 = 248 e 250 − 248 = 2).\nPasso 3: somar os T dos ciclos inteiros com os do resto. Nos 31 ciclos = 31 × 2 = 62; nas 2 letras extras (T e R) há mais 1 letra T. Total = 62 + 1 = 63.\nConclusão: A letra T aparece exatamente 63 vezes nas 250 primeiras letras, confirmando a afirmação.\nRegra rápida: Conte quantas vezes a letra se repete em um ciclo e confira uma a uma as letras do resto.",
+  "pegadinha": "Esquecer que T aparece duas vezes em TRÂNSITO ou somar 31 × 2 = 62 deixando de contar o T que abre o resto de 2 letras.",
+  "conhecimento": "A frequência de um símbolo em N posições cíclicas combina os ciclos completos multiplicados pela frequência interna com a checagem do resto.",
+  "origem": "inedita"
  }
 ];

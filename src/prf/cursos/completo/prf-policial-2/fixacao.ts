@@ -1157,5 +1157,19 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-14-10",
   "fx-rlm-14-11",
   "fx-rlm-14-12"
+ ],
+ "rlm-15": [
+  "fx-rlm-15-01",
+  "fx-rlm-15-02",
+  "fx-rlm-15-03",
+  "fx-rlm-15-04",
+  "fx-rlm-15-05",
+  "fx-rlm-15-06",
+  "fx-rlm-15-07",
+  "fx-rlm-15-08",
+  "fx-rlm-15-09",
+  "fx-rlm-15-10",
+  "fx-rlm-15-11",
+  "fx-rlm-15-12"
  ]
 };
