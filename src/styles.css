@@ -1625,6 +1625,12 @@ button {
   color: var(--ouro-forte);
 }
 
+/* Explicação em passos (exatas): cada linha do texto aparece em uma linha da tela. */
+.explicacao,
+.caderno-explicacao {
+  white-space: pre-line;
+}
+
 /* Explicação das alternativas erradas: uma linha em branco abaixo da explicação da certa. */
 .explicacao-erradas,
 .caderno-explicacao.explicacao-erradas {
