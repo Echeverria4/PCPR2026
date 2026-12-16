@@ -1204,6 +1204,966 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-etica-02-01",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Lei nº 8.112/1990 — Dever de moralidade",
+  "subassunto": "Art. 116, IX e gradação das sanções disciplinares (arts. 129 e 132, IV)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se toda violação ao dever de moralidade do art. 116, IX gera demissão imediata ou se a pena varia conforme a gravidade da falta.",
+  "enunciado": "A violação do dever de manter conduta compatível com a moralidade administrativa, previsto na Lei nº 8.112/1990, enseja de imediato a pena de demissão, ainda que o fato não caracterize improbidade administrativa nem possua gravidade suficiente para afastar a advertência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na Lei nº 8.112/1990, as punições disciplinares servem para educar e punir, e mudam conforme o peso da falta cometida. O desrespeito a um dever funcional do art. 116, como o de moralidade administrativa (inciso IX), pode gerar apenas advertência por escrito quando a conduta for mais leve (art. 129). A demissão fica reservada para hipóteses mais graves listadas na lei, como a prática de ato de improbidade administrativa (art. 132, IV).",
+  "pegadinha": "Fazer o candidato associar automaticamente qualquer quebra do dever de moralidade administrativa à pena máxima de demissão.",
+  "conhecimento": "A violação do art. 116, IX da Lei nº 8.112/1990 admite gradação sancionatória (da advertência à demissão), reservando-se a demissão aos casos graves como a improbidade (art. 132, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-02",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Lei nº 8.112/1990 — Dever de moralidade",
+  "subassunto": "Conexão entre o art. 116, IX, a advertência (art. 129) e a demissão por improbidade (art. 132, IV)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o descumprimento do art. 116 pode sair da regra da advertência e alcançar a demissão quando a conduta caracterizar improbidade.",
+  "enunciado": "Embora a inobservância de dever funcional previsto no art. 116 da Lei nº 8.112/1990 comporte, em regra, advertência, a conduta do servidor que viola a moralidade administrativa mediante ato de improbidade enseja a penalidade de demissão, nos termos do art. 132 do mesmo estatuto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Lei nº 8.112/1990, descumprir um dever do art. 116 costuma resultar em advertência por escrito, desde que o fato não exija punição mais severa (art. 129). Contudo, quando a quebra da moralidade administrativa (art. 116, IX) é grave a ponto de configurar improbidade administrativa, a própria lei determina a aplicação da demissão (art. 132, IV). As sanções disciplinares equilibram a gravidade do erro para educar o servidor e punir desvios sérios.",
+  "pegadinha": "Induzir o candidato a achar que violar um dever do art. 116 só pode resultar em advertência ou suspensão, nunca em demissão.",
+  "conhecimento": "A ofensa à moralidade administrativa do art. 116, IX da Lei nº 8.112/1990 enseja demissão quando configurar improbidade administrativa (art. 132, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-03",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "LINDB e moralidade administrativa",
+  "subassunto": "Art. 20, caput e parágrafo único — consequências práticas e motivação qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Checar os requisitos do art. 20 da LINDB: proibição de decidir só por valores abstratos sem consequências práticas e dever de motivar necessidade, adequação e alternativas.",
+  "enunciado": "Ao punir servidor por ofensa à moralidade administrativa, a autoridade não pode decidir com base em valores jurídicos abstratos sem considerar as consequências práticas, devendo a motivação demonstrar a necessidade e a adequação da medida inclusive face às possíveis alternativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como o dever de moralidade administrativa envolve certa subjetividade, a decisão que pune sua violação precisa ser bem fundamentada. O art. 20, caput, da LINDB (Decreto-Lei nº 4.657/1942) proíbe decidir apenas com base em valores jurídicos abstratos sem avaliar os efeitos práticos da medida. Além disso, o parágrafo único exige que a motivação mostre por que a medida é necessária e adequada, comparando-a inclusive com outras alternativas possíveis.",
+  "pegadinha": "Fazer parecer exagero a exigência de demonstrar a necessidade e a adequação da medida em face das possíveis alternativas.",
+  "conhecimento": "O art. 20, caput e parágrafo único, da LINDB impõe análise das consequências práticas e motivação sobre necessidade, adequação e alternativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-04",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "LINDB e moralidade administrativa",
+  "subassunto": "Art. 20, caput — alcance às esferas administrativa, controladora e judicial",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quais esferas estão expressamente vinculadas à regra do art. 20, caput, da LINDB.",
+  "enunciado": "A vedação legal de decidir com base em valores jurídicos abstratos sem considerar as consequências práticas aplica-se exclusivamente às esferas administrativa e controladora, não vinculando a esfera judicial quando o magistrado analisa ofensa à moralidade administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, caput, da LINDB (Decreto-Lei nº 4.657/1942) alcança expressamente três esferas: a administrativa, a controladora e também a judicial. Assim, juízes, gestores e órgãos de controle ficam igualmente impedidos de decidir com apoio apenas em valores jurídicos abstratos sem levar em conta os efeitos práticos da decisão. Restringir essa regra somente às esferas administrativa e controladora contraria o texto expresso da lei.",
+  "pegadinha": "Explorar a falsa impressão de que as regras da Lei nº 13.655/2018 na LINDB vinculam apenas a Administração e os órgãos de controle, deixando o Judiciário de fora.",
+  "conhecimento": "O art. 20, caput, da LINDB vincula expressamente as esferas administrativa, controladora e judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-05",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Moralidade e improbidade na Constituição Federal",
+  "subassunto": "Art. 37, § 4º — sanções constitucionais (suspensão × perda dos direitos políticos)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir letra por letra as quatro consequências previstas no art. 37, § 4º, da Constituição Federal.",
+  "enunciado": "Conforme a Constituição Federal, os atos de improbidade administrativa importam a perda dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, § 4º, da Constituição Federal prevê a suspensão dos direitos políticos, e não a sua perda definitiva. As demais consequências citadas estão corretas: perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação definidas em lei, sem impedir a ação penal cabível. Em prova, a troca de “suspensão” por “perda” ou “cassação” dos direitos políticos torna a frase falsa.",
+  "pegadinha": "Trocar “suspensão dos direitos políticos” por “perda dos direitos políticos” no meio de uma transcrição quase idêntica do art. 37, § 4º, da Constituição.",
+  "conhecimento": "O art. 37, § 4º, da Constituição Federal comina suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-06",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Moralidade e improbidade na Constituição Federal",
+  "subassunto": "Art. 37, caput e § 4º — abrangência do princípio da moralidade e independência da ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o princípio da moralidade alcança administração direta e indireta de todos os Poderes e entes e se a improbidade convive com a ação penal.",
+  "enunciado": "O princípio da moralidade impõe-se à administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do ente distrital e dos Municípios, e as sanções constitucionais por improbidade aplicam-se na forma e gradação legais, sem prejuízo da ação penal cabível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, caput, da Constituição Federal determina que a moralidade — junto com legalidade, impessoalidade, publicidade e eficiência — deve ser obedecida pela administração direta e indireta de qualquer dos Poderes em todas as esferas federativas. Já o § 4º do mesmo artigo estabelece que as punições por improbidade seguem a forma e a gradação da lei, sem afastar o processo criminal correspondente.",
+  "pegadinha": "Usar “qualquer dos Poderes” e incluir a administração indireta para induzir dúvida sobre a amplitude do art. 37, caput, da Constituição.",
+  "conhecimento": "O art. 37, caput e § 4º, da Constituição Federal vincula a administração direta e indireta de todos os Poderes e entes e ressalva a ação penal cabível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-07",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Lei nº 9.784/1999 — Processo administrativo e padrões éticos",
+  "subassunto": "Art. 2º, caput e parágrafo único, IV — rol exemplificativo e critério de probidade, decoro e boa-fé",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se o rol do art. 2º, caput, é exemplificativo, se contém moralidade, motivação e proporcionalidade e se o parágrafo único, IV traz probidade, decoro e boa-fé.",
+  "enunciado": "No processo administrativo federal, a Lei nº 9.784/1999 consagra rol exemplificativo de princípios — no qual inclui expressamente a moralidade, a motivação e a proporcionalidade — e impõe como critério a atuação segundo padrões éticos de probidade, decoro e boa-fé.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, caput, da Lei nº 9.784/1999 usa a expressão “dentre outros”, o que torna aberta a lista de princípios do processo administrativo federal, na qual figuram expressamente a moralidade, a motivação e a proporcionalidade. Além disso, o art. 2º, parágrafo único, IV, exige que a atuação nos processos siga padrões éticos de probidade, decoro e boa-fé.",
+  "pegadinha": "Exigir do candidato a conferência simultânea da natureza do rol, de três princípios específicos do caput e da tríade exata do inciso IV do parágrafo único.",
+  "conhecimento": "A Lei nº 9.784/1999 prevê rol exemplificativo de princípios no art. 2º, caput, e o critério ético de probidade, decoro e boa-fé no parágrafo único, IV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-08",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Lei nº 9.784/1999 — Processo administrativo e padrões éticos",
+  "subassunto": "Art. 2º, caput — natureza exemplificativa × taxativa do rol de princípios",
+  "dificuldade": 5,
+  "raciocinio": "Analisar a segunda parte do enunciado e lembrar a expressão “dentre outros” no art. 2º, caput, da Lei nº 9.784/1999.",
+  "enunciado": "Embora a Lei nº 9.784/1999 imponha nos processos administrativos federais a atuação segundo padrões éticos de probidade, decoro e boa-fé, o rol de princípios enumerados no caput de seu art. 2º tem natureza taxativa, restringindo-se aos expressamente listados naquele dispositivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está de acordo com o art. 2º, parágrafo único, IV, da Lei nº 9.784/1999, que realmente exige padrões éticos de probidade, decoro e boa-fé. Porém, o erro está no final: o art. 2º, caput, afirma que a Administração obedecerá, “dentre outros”, aos princípios ali citados. Logo, o rol é exemplificativo, e não taxativo.",
+  "pegadinha": "Apresentar uma primeira metade perfeitamente fiel ao parágrafo único, IV, para disfarçar a troca de “exemplificativo” por “taxativa” no desfecho.",
+  "conhecimento": "O art. 2º, caput, da Lei nº 9.784/1999 traz rol exemplificativo (“dentre outros”), admitindo a incidência de princípios além dos ali enumerados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-09",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Conceito de moralidade administrativa",
+  "subassunto": "Alcance ao administrado e distinção em relação à legalidade formal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar dois pontos-chave: se a moralidade administrativa também vincula o administrado em relação jurídica com a Administração e se independe de ilegalidade formal.",
+  "enunciado": "A ofensa ao princípio da moralidade administrativa pode decorrer não apenas de conduta da Administração, mas também do comportamento do administrado que com ela se relaciona juridicamente, ainda que o ato praticado esteja em consonância formal com a lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A moralidade administrativa não se limita ao cumprimento formal do texto da lei: um ato aparentemente legal ainda pode ferir a honestidade, a justiça, a equidade e as regras de boa administração. Além de vincular os agentes públicos, esse princípio também alcança o particular que mantém relação jurídica com a Administração Pública. Por isso, tanto a Administração quanto o administrado podem ofender a moralidade administrativa mesmo sem descumprir a letra fria da lei.",
+  "pegadinha": "Tentar levar o candidato a marcar errado por pensar que o princípio da moralidade administrativa obriga somente o agente público e nunca o administrado.",
+  "conhecimento": "A moralidade administrativa vincula a Administração e o administrado em relação jurídica com ela, podendo ser violada mesmo em atos formalmente legais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-10",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Manifestações do ato imoral no serviço público",
+  "subassunto": "Impropriedade, violação ao decoro e desnecessidade de dano financeiro ou ilegalidade formal",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se cumprir a forma legal e não desviar dinheiro afasta a ofensa à moralidade diante de favorecimento a terceiro e quebra do decoro.",
+  "enunciado": "Caso um servidor público federal pratique ato de favorecimento a terceiro que fira o decoro e a boa administração, mas observe rigorosamente as formalidades previstas em lei e não cause desvio de recursos públicos, restará afastada a ofensa ao dever de moralidade administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dever de moralidade administrativa (art. 116, IX, da Lei nº 8.112/1990) exige mais do que cumprir formalidades legais ou evitar desvios de dinheiro. Atos de impropriedade, como o favorecimento de terceiros ou o nepotismo, e condutas que ferem o decoro e a boa administração ofendem diretamente a ética e a moralidade no serviço público. Mesmo sem prejuízo financeiro direto e com aparência de legalidade, a violação ao dever de moralidade permanece caracterizada.",
+  "pegadinha": "Reduzir a ofensa à moralidade administrativa apenas a ilegalidade formal ou a desvio financeiro, ignorando a impropriedade e a violação ao decoro.",
+  "conhecimento": "A moralidade administrativa é violada por desonestidade, impropriedade ou quebra do decoro, independentemente de formalidade legal ou dano financeiro direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-11",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Lei nº 8.429/1992 — Improbidade contra os princípios",
+  "subassunto": "Art. 11 — exigência de dolo, deveres específicos e rol taxativo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três requisitos cumulativos do art. 11 da Lei nº 8.429/1992 vigente: conduta dolosa, violação a honestidade/imparcialidade/legalidade e enquadramento em inciso taxativo.",
+  "enunciado": "Segundo o art. 11 da Lei nº 8.429/1992, somente configura improbidade por ofensa aos princípios da administração pública a ação ou omissão dolosa que viole deveres de honestidade, imparcialidade e legalidade e se amolde a conduta taxativa prevista em seus incisos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 11 da Lei nº 8.429/1992, com a redação atual dada pela Lei nº 14.230/2021, exige ação ou omissão dolosa — ou seja, praticada com intenção consciente — que viole os deveres de honestidade, de imparcialidade e de legalidade. Além disso, a conduta precisa se encaixar em uma das hipóteses previstas em lista fechada (rol taxativo) nos incisos desse artigo. Sem dolo ou sem previsão expressa nos incisos, não há improbidade fundada no art. 11.",
+  "pegadinha": "Usar “somente” e “taxativa” em item verdadeiro para confundir quem ainda lembra da antiga redação exemplificativa do art. 11 da Lei de Improbidade.",
+  "conhecimento": "O art. 11 da Lei nº 8.429/1992 exige ação ou omissão dolosa violadora de honestidade, imparcialidade e legalidade enquadrada em rol taxativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-02-12",
+  "materia": "etica",
+  "aula": "etica-06",
+  "topico": "Lei nº 8.429/1992 × Lei nº 8.112/1990",
+  "subassunto": "Diferença entre violação do art. 116, IX e improbidade do art. 11 da LIA (dolo e taxatividade)",
+  "dificuldade": 5,
+  "raciocinio": "Separar a parte correta sobre a Lei nº 8.112/1990 do erro final sobre culpa e rol exemplificativo no art. 11 da Lei nº 8.429/1992.",
+  "enunciado": "Embora o desvio de recursos públicos em proveito próprio viole o dever de moralidade administrativa da Lei nº 8.112/1990, a caracterização de improbidade pelo art. 11 da Lei nº 8.429/1992 admite modalidade culposa e rol exemplificativo, bastando a ofensa genérica a princípios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desviar recursos públicos em benefício próprio realmente desrespeita o dever de moralidade administrativa (art. 116, IX, da Lei nº 8.112/1990) e configura improbidade. O erro está na descrição do art. 11 da Lei nº 8.429/1992: após a reforma da Lei nº 14.230/2021, esse artigo só pune condutas dolosas e adota rol taxativo em seus incisos. Assim, não se admite punição por culpa nem enquadramento por ofensa genérica a princípios sem previsão nos incisos.",
+  "pegadinha": "Misturar um exemplo verdadeiro de desvio de recursos com regras antigas já revogadas da Lei de Improbidade (culpa e rol exemplificativo).",
+  "conhecimento": "O art. 11 da Lei nº 8.429/1992 não admite modalidade culposa nem rol exemplificativo, exigindo dolo e enquadramento em conduta taxativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-01",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Estrutura do Decreto nº 1.171/1994",
+  "subassunto": "Divisão em capítulos e seções do Código de Ética",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a qual capítulo pertencem as vedações ao servidor público no Anexo do decreto.",
+  "enunciado": "O Anexo do Decreto nº 1.171/1994 organiza-se em dois capítulos, cabendo ao primeiro disciplinar as regras deontológicas e os principais deveres, e ao segundo tratar das vedações ao servidor público e das Comissões de Ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Anexo do Decreto nº 1.171/1994 realmente tem dois capítulos, mas as vedações ficam no Capítulo I, e não no Capítulo II. O Capítulo I reúne três seções: Regras Deontológicas (Seção I), Principais Deveres (Seção II) e Vedações ao Servidor Público (Seção III). Já o Capítulo II possui seção única dedicada exclusivamente às Comissões de Ética.",
+  "pegadinha": "Mistura a informação verdadeira de que existem dois capítulos com o deslocamento das vedações para o Capítulo II.",
+  "conhecimento": "No Decreto nº 1.171/1994, o Capítulo I abrange regras deontológicas, deveres e vedações; o Capítulo II trata apenas das Comissões de Ética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-02",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Dever de divulgar a existência do Código de Ética",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a divulgação do Código é dever fundamental do próprio servidor e se alcança quem não é efetivo.",
+  "enunciado": "Conforme o Decreto nº 1.171/1994, constitui dever fundamental do servidor divulgar e informar a todos os integrantes de sua classe sobre a existência do Código de Ética, estimulando seu integral cumprimento, dever que não se restringe a ocupantes de cargo efetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo do Decreto nº 1.171/1994, Capítulo I, Seção II, inciso XIV, alínea “v”, lista entre os deveres fundamentais divulgar e informar a todos os integrantes da classe sobre o Código de Ética, estimulando seu cumprimento integral. Além disso, pelo inciso XXIV, o conceito de servidor para fins éticos não se limita a quem tem cargo efetivo, alcançando empregados públicos, temporários, estagiários e terceirizados no ambiente de trabalho.",
+  "pegadinha": "Faz parecer que divulgar o Código seria tarefa exclusiva da chefia ou da Comissão de Ética, ou restrita a servidores efetivos.",
+  "conhecimento": "Divulgar o Código de Ética e estimular seu cumprimento é dever fundamental de todo agente abrangido pelo Decreto nº 1.171/1994, sem distinção de vínculo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-03",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Elemento ético da conduta e critério principal",
+  "dificuldade": 5,
+  "raciocinio": "Checar qual distinção o inciso II do Anexo coloca como principal na decisão do servidor.",
+  "enunciado": "Segundo as regras deontológicas do Decreto nº 1.171/1994, ao decidir sobre o elemento ético de sua conduta, o servidor orienta-se primordialmente pelo binômio legal e ilegal, reservando-se caráter subsidiário à distinção entre o honesto e o desonesto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra do Decreto nº 1.171/1994 inverte essa prioridade. Pelo Capítulo I, Seção I, inciso II, o servidor jamais pode desprezar o elemento ético de sua conduta e não decide apenas entre o legal e o ilegal, o justo e o injusto, o conveniente e o inconveniente ou o oportuno e o inoportuno, mas principalmente entre o honesto e o desonesto. Essa distinção é o critério central, nunca subsidiário.",
+  "pegadinha": "Apoia-se na força do princípio da legalidade na Administração para inverter a prioridade prevista no inciso II.",
+  "conhecimento": "No Decreto nº 1.171/1994, o servidor deve decidir principalmente entre o honesto e o desonesto, sem se limitar ao que é apenas legal ou ilegal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-04",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Primados maiores e alcance fora do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar os cinco primados maiores do inciso I e se eles incidem fora do exercício do cargo.",
+  "enunciado": "A dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores do Decreto nº 1.171/1994 que vinculam o servidor mesmo fora do exercício do cargo ou função pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Capítulo I, Seção I, inciso I, do Anexo do Decreto nº 1.171/1994 estabelece exatamente esses cinco valores — dignidade, decoro, zelo, eficácia e consciência dos princípios morais — como primados maiores que devem nortear o servidor público. O mesmo dispositivo determina de forma expressa que essa orientação vale tanto no exercício do cargo ou função quanto fora dele.",
+  "pegadinha": "Tenta induzir o candidato a rejeitar “eficácia” como primado ético ou a achar que esses deveres cessam fora do expediente.",
+  "conhecimento": "Dignidade, decoro, zelo, eficácia e consciência dos princípios morais norteiam o servidor dentro e fora do exercício do cargo ou função.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-05",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética",
+  "subassunto": "Formalidade do parecer na aplicação de censura",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem deve assinar o parecer fundamentado da pena de censura no inciso XXII.",
+  "enunciado": "Apurada infração ética contra João, servidor federal, a Comissão de Ética pode aplicar-lhe a pena de censura, cuja fundamentação constará do respectivo parecer, com ciência do faltoso, bastando a assinatura da maioria absoluta dos integrantes do colegiado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo Capítulo II, inciso XXII, do Anexo do Decreto nº 1.171/1994, a pena de censura exige parecer fundamentado com ciência do faltoso, mas não basta a assinatura da maioria absoluta dos membros. A norma determina expressamente que o parecer deve ser assinado por todos os integrantes da Comissão de Ética.",
+  "pegadinha": "Traz toda a regra da censura correta e troca “todos os seus integrantes” por um quórum plausível em colegiados (“maioria absoluta”).",
+  "conhecimento": "O parecer que fundamenta a censura aplicada pela Comissão de Ética deve ser assinado por todos os seus integrantes, com ciência do faltoso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-06",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética",
+  "subassunto": "Taxatividade da pena de censura",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a reincidência ou gravidade autoriza a Comissão de Ética a aplicar outra pena além da censura.",
+  "enunciado": "Ainda que constate violação reiterada ao Decreto nº 1.171/1994 por servidor público civil federal, a Comissão de Ética poderá aplicar-lhe apenas a pena de censura, cuja fundamentação constará do respectivo parecer, com ciência do faltoso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do Capítulo II, inciso XXII, do Anexo do Decreto nº 1.171/1994, a única penalidade que a Comissão de Ética pode aplicar é a censura, fundamentada em parecer assinado por todos os integrantes e com ciência do faltoso. Mesmo diante de faltas reiteradas, a Comissão de Ética não aplica advertência, suspensão ou demissão, que pertencem à esfera disciplinar própria.",
+  "pegadinha": "Combina “violação reiterada” com a palavra restritiva “apenas” para levar o candidato a imaginar uma pena mais grave.",
+  "conhecimento": "A censura é a única sanção aplicável pela Comissão de Ética prevista no Decreto nº 1.171/1994.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-07",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Conceito de servidor para fins éticos",
+  "subassunto": "Serviço excepcional sem retribuição em entidade paraestatal",
+  "dificuldade": 5,
+  "raciocinio": "Checar os requisitos do conceito amplo de servidor público no inciso XXIV do Anexo.",
+  "enunciado": "Maria presta serviço de natureza excepcional, sem retribuição financeira, por força de ato jurídico em entidade paraestatal onde prevalece o interesse estatal; para fins de apuração ética no Decreto nº 1.171/1994, ela enquadra-se no conceito de servidor público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Capítulo II, inciso XXIV, do Anexo do Decreto nº 1.171/1994 adota um conceito bem amplo de servidor público para apuração do comprometimento ético. Ele abrange todo aquele que, por lei, contrato ou qualquer ato jurídico, preste serviço permanente, temporário ou excepcional, ainda que sem retribuição financeira, ligado direta ou indiretamente a órgão estatal, inclusive entidades paraestatais ou qualquer setor em que prevaleça o interesse do Estado.",
+  "pegadinha": "Reúne condições incomuns (serviço excepcional, gratuito e em entidade paraestatal) que parecem afastar a ideia tradicional de servidor público.",
+  "conhecimento": "Para fins éticos, o Decreto nº 1.171/1994 considera servidor público até quem presta serviço excepcional e gratuito em entidade paraestatal ou setor de interesse estatal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-08",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Conceito de servidor para fins éticos",
+  "subassunto": "Inclusão de empresas públicas e sociedades de economia mista",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se empregados de empresas públicas e sociedades de economia mista estão incluídos no inciso XXIV.",
+  "enunciado": "Para fins de apuração do comprometimento ético pelo Decreto nº 1.171/1994, o conceito de servidor público alcança prestadores temporários sem remuneração em autarquias e fundações, mas exclui os vinculados a empresas públicas e sociedades de economia mista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Capítulo II, inciso XXIV, do Anexo do Decreto nº 1.171/1994 inclui expressamente os agentes ligados direta ou indiretamente a autarquias, fundações públicas, entidades paraestatais, empresas públicas e sociedades de economia mista. Mesmo que na administração indireta esses trabalhadores sejam regidos por contrato trabalhista, eles se submetem à apuração ética prevista no decreto.",
+  "pegadinha": "Explora a diferença do Direito Administrativo entre servidor estatutário e empregado público de estatais para excluir quem o inciso XXIV inclui expressamente.",
+  "conhecimento": "O conceito ético de servidor do Decreto nº 1.171/1994 inclui os vinculados a empresas públicas e sociedades de economia mista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-09",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética",
+  "subassunto": "Obrigatoriedade de criação nos órgãos e entidades",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais órgãos e entidades são obrigados a criar Comissão de Ética no inciso XVI.",
+  "enunciado": "Nos termos do Decreto nº 1.171/1994, a criação de Comissão de Ética é obrigatória nos órgãos da Administração Pública Federal direta e nas autarquias, sendo facultativa nas fundações públicas e nas entidades que exerçam atribuições delegadas pelo poder público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Capítulo II, inciso XVI, do Anexo do Decreto nº 1.171/1994 determina que deverá ser criada uma Comissão de Ética em todos os órgãos e entidades da Administração Pública Federal direta, indireta autárquica e fundacional, bem como em qualquer órgão ou entidade que exerça atribuições delegadas pelo poder público. A criação é obrigatória para todos esses entes, e não facultativa.",
+  "pegadinha": "Reconhece a obrigatoriedade na direta e nas autarquias, mas torna facultativa a exigência justamente nas fundações e entidades delegatárias.",
+  "conhecimento": "A criação de Comissão de Ética é obrigatória na Administração Federal direta, autárquica, fundacional e em entes com atribuições delegadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-10",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética",
+  "subassunto": "Registros de conduta ética e procedimentos de carreira",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a destinação dos registros de conduta ética fornecidos pela Comissão de Ética no inciso XVIII.",
+  "enunciado": "Ao analisar promoção funcional de Carlos, o organismo encarregado do quadro de carreira pode fundamentar sua decisão em registros de conduta ética fornecidos pela Comissão de Ética do órgão, que também subsidiam os demais procedimentos próprios da carreira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "De acordo com o Capítulo II, inciso XVIII, do Anexo do Decreto nº 1.171/1994, cabe à Comissão de Ética fornecer aos organismos encarregados da execução do quadro de carreira os registros sobre a conduta ética dos servidores. Esses dados servem exatamente para instruir e fundamentar promoções e todos os demais procedimentos próprios da carreira do servidor público.",
+  "pegadinha": "Leva a pensar que os registros éticos serviriam apenas para punições internas, sem reflexo em promoções ou atos de gestão de carreira.",
+  "conhecimento": "Os registros de conduta ética fornecidos pela Comissão de Ética instruem e fundamentam promoções e demais procedimentos da carreira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-11",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Princípios éticos no Decreto nº 1.171/1994",
+  "subassunto": "Imparcialidade, lealdade institucional e legalidade formal",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a legalidade formal sem ganho patrimonial afasta a violação à imparcialidade e à lealdade institucional em conflito de interesses.",
+  "enunciado": "Preserva a imparcialidade e a lealdade institucional exigidas no serviço público federal o servidor que decide em situação de conflito de interesses, desde que observe a legalidade formal e não aufira vantagem patrimonial direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ética no serviço público federal exige imparcialidade — evitando conflitos de interesse e favorecimentos indevidos — e lealdade institucional, que coloca o interesse público acima de qualquer interesse pessoal. Pelo Capítulo I, Seção I, inciso II, do Decreto nº 1.171/1994, cumprir apenas a legalidade formal ou deixar de obter ganho financeiro direto não basta para tornar ética uma decisão tomada sob conflito de interesses.",
+  "pegadinha": "Usa a legalidade formal e a ausência de lucro direto para tentar validar uma atuação contaminada por conflito de interesses.",
+  "conhecimento": "Atuar sob conflito de interesses viola a imparcialidade e a lealdade institucional mesmo quando há legalidade formal e sem vantagem patrimonial direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-03-12",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Princípios éticos e base constitucional",
+  "subassunto": "Hierarquia, transparência e vinculação ao art. 37, caput e § 4º, da CF",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se o Decreto nº 1.171/1994 remete expressamente ao art. 37, caput e § 4º, da Constituição Federal.",
+  "enunciado": "O respeito à hierarquia e à disciplina, aliado à transparência com prestação de contas, orienta a conduta no Executivo federal, cujo elemento ético vincula-se expressamente, no Decreto nº 1.171/1994, ao art. 37, caput e § 4º, da Constituição Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O servidor público federal deve atuar com respeito à hierarquia e à disciplina, além de transparência e responsabilidade ao prestar contas de seus atos e decisões. Além disso, o Capítulo I, Seção I, inciso II, do Anexo do Decreto nº 1.171/1994 determina que o servidor jamais pode desprezar o elemento ético de sua conduta, citando expressamente as regras do art. 37, caput e § 4º, da Constituição Federal.",
+  "pegadinha": "Testa se o candidato desconfia da citação expressa ao § 4º do art. 37 da Constituição (improbidade administrativa) dentro do Código de Ética.",
+  "conhecimento": "O inciso II do Anexo do Decreto nº 1.171/1994 vincula expressamente o elemento ético da conduta ao art. 37, caput e § 4º, da Constituição Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-01",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Sistema de Gestão da Ética",
+  "subassunto": "Composição e abrangência do SGEP",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o Decreto nº 6.029/2007 alcança apenas o Poder Executivo federal ou também os demais Poderes da União.",
+  "enunciado": "O Sistema de Gestão da Ética do Poder Executivo Federal compreende a Comissão de Ética Pública, as comissões setoriais previstas no Decreto nº 1.171/1994 e, em caráter integrativo, as comissões de ética instituídas nos demais Poderes da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Sistema de Gestão da Ética foi instituído pelo art. 1º do Decreto nº 6.029/2007 exclusivamente para o âmbito do Poder Executivo federal. Segundo o art. 2º, integram esse sistema a Comissão de Ética Pública, as comissões do Decreto nº 1.171/1994 e as demais comissões equivalentes nos órgãos e entidades do Executivo federal. As comissões dos Poderes Legislativo e Judiciário não fazem parte desse sistema.",
+  "pegadinha": "Usar a expressão “em caráter integrativo” para tornar verossímil a inclusão indevida dos demais Poderes da União no sistema.",
+  "conhecimento": "O SGEP limita-se ao Poder Executivo federal e reúne a CEP, as comissões do Decreto nº 1.171/1994 e demais comissões equivalentes desse Poder (arts. 1º e 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-02",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Sistema de Gestão da Ética",
+  "subassunto": "Competências do SGEP",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a implementação de políticas públicas e o incremento do desempenho institucional constam entre as competências legais do SGEP.",
+  "enunciado": "No âmbito do Decreto nº 6.029/2007, a atuação do Sistema de Gestão da Ética abrange a contribuição para a implementação de políticas públicas e a articulação de procedimentos voltados ao incremento do desempenho institucional na gestão da ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, parágrafo único, inciso II, do Decreto nº 6.029/2007 estabelece que compete ao sistema contribuir para a implementação de políticas públicas, usando a transparência e o acesso à informação como instrumentos fundamentais. Além disso, o inciso IV prevê a articulação de ações para criar e efetivar procedimentos de incentivo e incremento ao desempenho institucional na gestão da ética pública. As duas atribuições constam expressamente na norma.",
+  "pegadinha": "Misturar termos que parecem próprios de gestão ou governança, como políticas públicas e desempenho institucional, para induzir o candidato a marcar errado.",
+  "conhecimento": "Entre as competências do SGEP estão contribuir para políticas públicas com transparência e articular ações de incentivo e incremento ao desempenho institucional (art. 1º, parágrafo único, II e IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-03",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "CEP e Comissões Setoriais",
+  "subassunto": "Competência para dirimir dúvidas de interpretação",
+  "dificuldade": 5,
+  "raciocinio": "Checar se dirimir dúvidas sobre o Decreto nº 1.171/1994 é exclusividade da CEP ou também compete às comissões setoriais.",
+  "enunciado": "Na qualidade de órgão central do Sistema de Gestão da Ética, compete privativamente à Comissão de Ética Pública dirimir dúvidas acerca da interpretação do Decreto nº 1.171/1994, vedada tal atuação às comissões de ética setoriais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Comissão de Ética Pública de fato tem competência para dirimir dúvidas de interpretação sobre o Código de Ética do Decreto nº 1.171/1994, conforme o art. 4º, inciso III, do Decreto nº 6.029/2007. Contudo, essa atribuição não é exclusiva dela nem proibida às comissões dos órgãos e entidades. O art. 7º, inciso II, alínea “b”, autoriza as comissões setoriais a dirimir dúvidas de interpretação dessas normas e a deliberar sobre casos omissos no âmbito de sua atuação.",
+  "pegadinha": "Iniciar com uma atribuição verdadeira da CEP e acrescentar exclusividade e vedação inexistentes às comissões setoriais.",
+  "conhecimento": "Tanto a CEP (art. 4º, III) quanto as comissões de ética setoriais (art. 7º, II, “b”) têm competência para dirimir dúvidas de interpretação sobre o Decreto nº 1.171/1994.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-04",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Rede de Ética",
+  "subassunto": "Representação dos órgãos e coordenação pela CEP",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem representa os órgãos na Rede de Ética e quem coordena as reuniões dessa rede.",
+  "enunciado": "Os órgãos e entidades do Poder Executivo federal são representados na Rede de Ética pelas respectivas comissões setoriais, reunindo-se os integrantes dessa rede sob a coordenação da Comissão de Ética Pública para cooperação técnica e avaliação da gestão ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 7º, inciso III, do Decreto nº 6.029/2007, cabe a cada comissão de ética representar o respectivo órgão ou entidade na Rede de Ética do Poder Executivo Federal. O art. 9º define que essa rede tem como objetivo promover a cooperação técnica e a avaliação em gestão da ética. Já o parágrafo único do mesmo artigo prevê que os integrantes se reúnem sob a coordenação da Comissão de Ética Pública, pelo menos uma vez por ano.",
+  "pegadinha": "Levar o candidato a duvidar se a representação na Rede de Ética cabe ao dirigente máximo do órgão em vez de sua comissão de ética.",
+  "conhecimento": "As comissões setoriais representam seus órgãos na Rede de Ética, cujas reuniões são coordenadas pela CEP para cooperação técnica e avaliação da gestão ética (arts. 7º, III, e 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-05",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Banco de Sanções Éticas",
+  "subassunto": "Abrangência e finalidade de consulta",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se o banco mantido pela CEP inclui sanções das comissões setoriais e para que serve a consulta.",
+  "enunciado": "O banco de dados de sanções administrado pela Comissão de Ética Pública consolida tanto as penalidades por ela impostas quanto as aplicadas pelas comissões setoriais, servindo à consulta de órgãos federais em nomeações para cargo em comissão ou de alta relevância pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22 do Decreto nº 6.029/2007 determina que a Comissão de Ética Pública manterá um banco de dados com suas próprias sanções e com aquelas aplicadas pelas comissões de ética dos órgãos e entidades. Esse cadastro existe para ser consultado pelos órgãos e entidades da administração pública federal antes de nomeações para cargos em comissão ou de alta relevância pública. Assim, o banco unifica os registros éticos de todo o sistema.",
+  "pegadinha": "Fazer parecer que a CEP só registra sanções aplicadas por ela mesma à alta administração, excluindo as penalidades das comissões setoriais.",
+  "conhecimento": "A CEP mantém o banco de sanções próprias e das comissões setoriais para consulta federal em nomeações para cargo em comissão ou de alta relevância pública (art. 22).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-06",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissões de Ética Setoriais",
+  "subassunto": "Disseminação e capacitação ética no órgão",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o papel da CEP na Rede de Ética da competência das comissões setoriais para ações de capacitação interna.",
+  "enunciado": "Caso a comissão de ética de uma autarquia federal recomende, acompanhe e avalie a oferta de oficina interna sobre ética pública para seus agentes, haverá usurpação de competência, pois o Decreto nº 6.029/2007 reserva exclusivamente à CEP as ações de capacitação ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Não há usurpação de competência na conduta descrita. O art. 7º, inciso II, alínea “d”, do Decreto nº 6.029/2007 atribui expressamente às comissões de ética dos órgãos e entidades a tarefa de recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento sobre ética no âmbito da própria instituição. Embora a CEP promova a capacitação de membros da Rede de Ética, a atuação educativa interna pertence às comissões setoriais.",
+  "pegadinha": "Explorar o papel da CEP na capacitação da Rede de Ética para sugerir, de forma falsa, que a comissão setorial não pode atuar em treinamentos internos.",
+  "conhecimento": "As comissões setoriais têm competência própria para recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento no respectivo órgão ou entidade (art. 7º, II, “d”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-07",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissões de Ética Setoriais",
+  "subassunto": "Alcance das ações de capacitação (ética e disciplina)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o texto do Decreto nº 6.029/2007 inclui tanto ética quanto disciplina nas ações educativas acompanhadas pela comissão setorial.",
+  "enunciado": "Incumbe à comissão de ética setorial recomendar, acompanhar e avaliar, no âmbito do órgão ou entidade a que estiver vinculada, o desenvolvimento de ações voltadas à disseminação, capacitação e treinamento sobre normas de ética e disciplina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A redação reproduz fielmente o art. 7º, inciso II, alínea “d”, do Decreto nº 6.029/2007. A norma inclui tanto as normas de ética quanto as de disciplina nas ações preventivas de disseminação, capacitação e treinamento que a comissão setorial deve recomendar, acompanhar e avaliar. Embora a comissão não aplique penalidades disciplinares estatutárias, o decreto prevê sua atuação educativa sobre ambos os conjuntos de normas.",
+  "pegadinha": "A menção a “disciplina” no fim da frase leva o candidato a achar que houve confusão indevida com a esfera correcional disciplinar.",
+  "conhecimento": "Compete às comissões de ética recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento sobre normas de ética e disciplina no órgão (art. 7º, II, “d”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-08",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissões de Ética Setoriais",
+  "subassunto": "Instância consultiva e instauração de ofício",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem pode consultar a comissão setorial e se ela depende de denúncia para iniciar apuração.",
+  "enunciado": "No âmbito do respectivo órgão federal, a comissão de ética setorial atua como instância consultiva tanto de servidores quanto de dirigentes e prescinde de denúncia formal para apurar conduta em desacordo com as normas éticas, podendo agir de ofício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, inciso I, do Decreto nº 6.029/2007 define que a comissão de ética atua como instância consultiva de dirigentes e servidores dentro do órgão ou entidade a que pertence. Além disso, o art. 7º, inciso II, alínea “c”, autoriza a apuração de infrações éticas mediante denúncia ou de ofício. Isso significa que a comissão não precisa aguardar provocação externa quando toma ciência de possível falta ética.",
+  "pegadinha": "Induzir o candidato a pensar que dirigentes consultam apenas a CEP ou que a apuração ética exigiria sempre denúncia prévia.",
+  "conhecimento": "A comissão de ética setorial é instância consultiva de dirigentes e servidores do órgão e pode apurar infrações mediante denúncia ou de ofício (art. 7º, I e II, “c”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-09",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Princípios dos Trabalhos Éticos",
+  "subassunto": "Proteção à honra do investigado e reserva da identidade do denunciante",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a reserva da identidade do denunciante é imposta em qualquer caso ou depende da vontade dele.",
+  "enunciado": "Os trabalhos das comissões de ética do Poder Executivo federal regem-se pela proteção à honra e à imagem do investigado e impõem a manutenção da identidade do denunciante sob reserva obrigatória, independentemente da manifestação de vontade deste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proteção à honra e à imagem da pessoa investigada é de fato um dos princípios previstos no art. 10, inciso I, do Decreto nº 6.029/2007. Porém, o inciso II do mesmo artigo estabelece que a identidade do denunciante será mantida sob reserva apenas se ele assim o desejar. Portanto, o sigilo da identidade é uma garantia facultada ao denunciante, e não uma imposição que desconsidere sua vontade.",
+  "pegadinha": "Misturar um princípio verdadeiro no início com a transformação da reserva facultativa da identidade do denunciante em regra obrigatória.",
+  "conhecimento": "A proteção à identidade do denunciante deve ser mantida sob reserva somente se este assim o desejar (art. 10, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-10",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Responsabilização Ética",
+  "subassunto": "Censura ética e limites punitivos da comissão setorial",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se a comissão de ética setorial pode aplicar penalidade disciplinar de suspensão em caso de falta grave ou reincidência.",
+  "enunciado": "Concluída a apuração de denúncia contra servidor federal por violação grave ao código de ética profissional, a comissão de ética setorial, além de aplicar censura ética, detém competência para impor diretamente a penalidade de suspensão em caso de reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A penalidade aplicável pela comissão de ética ao servidor público pelo descumprimento do código de ética profissional é a censura, conforme o inciso XXII do anexo do Decreto nº 1.171/1994. Quando a conduta configurar possível transgressão disciplinar, o art. 12, § 5º, inciso II, do Decreto nº 6.029/2007 determina que a comissão encaminhe o caso à Controladoria-Geral da União ou à unidade do Sistema de Correição. Mesmo diante de falta grave ou reincidência, a comissão de ética não tem poder para aplicar suspensão.",
+  "pegadinha": "Inserir a hipótese de falta grave e reincidência para tornar aceitável o agravamento da censura para suspensão pela própria comissão.",
+  "conhecimento": "A comissão de ética aplica a pena de censura e encaminha eventuais infrações disciplinares ao órgão correcional competente, sem poder impor suspensão (Decreto nº 1.171/1994, XXII; Decreto nº 6.029/2007, art. 12, § 5º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-11",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Decreto nº 6.029/2007 e Decreto nº 1.171/1994",
+  "subassunto": "Integração normativa e preservação das comissões setoriais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o Decreto nº 6.029/2007 revogou as comissões do Decreto nº 1.171/1994 ou as incorporou ao SGEP.",
+  "enunciado": "Com a instituição do Sistema de Gestão da Ética do Poder Executivo Federal, o Decreto nº 6.029/2007 revogou as comissões de ética previstas no Decreto nº 1.171/1994, substituindo-as por colegiados subordinados diretamente à Comissão de Ética Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 6.029/2007 não revogou o Decreto nº 1.171/1994 nem extinguiu suas comissões de ética. Pelo contrário, o art. 2º, inciso II, incorporou expressamente essas comissões ao Sistema de Gestão da Ética do Poder Executivo Federal, e o art. 7º, inciso II, incumbiu-as de aplicar o código de 1994. Os dois decretos atuam de forma complementar, sob coordenação sistêmica da CEP, sem transformar as comissões setoriais em órgãos diretamente subordinados a ela.",
+  "pegadinha": "Usar a ideia de norma mais recente e órgão central para sugerir revogação das comissões de 1994 e subordinação hierárquica direta à CEP.",
+  "conhecimento": "O Decreto nº 6.029/2007 integra e complementa o Decreto nº 1.171/1994, mantendo as comissões de ética dos órgãos como componentes do SGEP (arts. 2º, II, e 7º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-12",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissão de Ética Pública",
+  "subassunto": "Coordenação, avaliação e supervisão do SGEP",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a coordenação do SGEP pela CEP limita-se ao Executivo federal e inclui orientar o funcionamento das comissões setoriais.",
+  "enunciado": "A competência da Comissão de Ética Pública para coordenar, avaliar e supervisionar o Sistema de Gestão da Ética circunscreve-se exclusivamente ao âmbito do Poder Executivo federal, abrangendo a expedição de orientações sobre o funcionamento das comissões setoriais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos dos arts. 1º e 4º, inciso IV, do Decreto nº 6.029/2007, cabe à Comissão de Ética Pública coordenar, avaliar e supervisionar o Sistema de Gestão da Ética do Poder Executivo Federal, sem alcance sobre outros Poderes ou entes federativos. Dentro desse papel de coordenação e supervisão sistêmica, a CEP expede orientações voltadas ao funcionamento das comissões de ética setoriais e aos procedimentos de apuração ética. A restrição de âmbito e a atribuição orientadora estão corretas.",
+  "pegadinha": "Empregar o advérbio “exclusivamente” em uma afirmação correta para testar quem descarta automaticamente termos restritivos.",
+  "conhecimento": "A CEP coordena, avalia e supervisiona o SGEP apenas no Poder Executivo federal, orientando o funcionamento das comissões setoriais (arts. 1º e 4º, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-01",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Origem histórica e acepções de ethos",
+  "subassunto": "Aproximação ontológica de ethos como morada do ser",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o campo filosófico associado a “morada do ser”: ontológico (estudo do ser), e não deontológico (estudo do dever).",
+  "enunciado": "Na Antiguidade Clássica, os termos que deram origem à ética e à moral eram empregados como sinônimos, mas a acepção posterior de ethos como “morada do ser” desloca a análise do plano meramente normativo para o campo deontológico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na Antiguidade Clássica, ética e moral realmente eram usadas como sinônimos ligados aos costumes. Porém, interpretar ethos como “morada do ser” aproxima a ética do campo ontológico, que estuda a existência e o modo de ser humano. Já o campo deontológico trata dos deveres e obrigações, não do ser.",
+  "pegadinha": "Troca o campo ontológico (modo de ser) pelo campo deontológico (dever), que tem grafia parecida e também pertence ao estudo da ética.",
+  "conhecimento": "A leitura de ethos como “morada do ser” confere dimensão existencial e ontológica à ética, diferenciando-se da deontologia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-02",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Campo de estudo da ética",
+  "subassunto": "Antropocentrismo, ética ambiental e responsabilidade de algoritmos",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir objeto de proteção (natureza e animais) de sujeito ético (exclusivamente humano, dotado de liberdade, consciência e responsabilidade).",
+  "enunciado": "Ainda que a ética ambiental amplie a consideração moral para abranger animais e ecossistemas, o juízo ético permanece exclusivamente antropocêntrico, de modo que somente o ser humano — e jamais algoritmos autônomos — figura como sujeito de responsabilidade ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ética ambiental inclui animais e a natureza como objetos de cuidado, mas quem decide e julga continua sendo apenas o ser humano. Agir de forma ética exige liberdade de escolha, consciência do ato e responsabilidade pelas consequências. Como algoritmos apenas processam dados sem consciência nem liberdade real, quem responde pelas falhas de um sistema é sempre uma pessoa.",
+  "pegadinha": "Usa termos restritivos como “exclusivamente”, “somente” e “jamais” em uma afirmação verdadeira e testa se o aluno confunde proteção ambiental com perda do antropocentrismo.",
+  "conhecimento": "A ética é exclusivamente humana e antropocêntrica: existe ética sobre animais e máquinas, mas nunca responsabilidade ética autônoma deles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-03",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ramos da ética e metaética",
+  "subassunto": "Ética normativa, metaética e motivação internalista × externalista",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem associa a motivação ética a fatores externos: são os externalistas, enquanto os internalistas entendem que reconhecer o dever já motiva.",
+  "enunciado": "Enquanto a ética normativa assume postura prescritiva ao formular critérios de conduta, a metaética investiga o sentido e a objetividade dos juízos morais, cabendo à vertente internalista sustentar que a motivação para agir eticamente depende de sanções e pressões externas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As definições iniciais de ética normativa e de metaética estão adequadas, mas a parte final inverte as correntes sobre motivação. Para a visão internalista, o simples reconhecimento do dever moral já é capaz de motivar a pessoa a agir bem. Quem defende que a conduta ética depende de sanções, pressões e fatores de fora é a visão externalista.",
+  "pegadinha": "Apresenta duas definições verdadeiras no início para baixar a guarda e troca “externalista” por “internalista” apenas na cláusula final.",
+  "conhecimento": "Na metaética, o internalismo vincula a motivação ao próprio reconhecimento do dever, ao passo que o externalismo a condiciona a estímulos e sanções externos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-04",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética formal do dever",
+  "subassunto": "Imperativo categórico × imperativos hipotéticos (normas pragmáticas)",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que toda norma voltada a um fim desejado, inclusive a felicidade (prudência/pragmática), é imperativo hipotético, e não categórico.",
+  "enunciado": "Na ética formal do dever, o imperativo categórico impõe obrigação incondicional e a priori que independe das consequências da ação, ao passo que as normas pragmáticas orientadas à busca da felicidade enquadram-se como imperativos hipotéticos, e não categóricos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O imperativo categórico manda agir por dever puro, sem depender de desejos, experiência prévia ou resultados práticos. Já o imperativo hipotético segue a forma condicional “se você quer tal resultado, deve fazer isso” e divide-se em regras técnicas (habilidades) e regras pragmáticas (prudência). Mesmo buscando algo desejado por quase todos, como a felicidade, a norma pragmática continua condicional e, por isso, hipotética.",
+  "pegadinha": "Induz a pensar que a busca universal pela felicidade tornaria as normas pragmáticas um imperativo categórico.",
+  "conhecimento": "As normas técnicas e as normas pragmáticas (de prudência) são espécies de imperativo hipotético, pois condicionam a ação a um objetivo desejado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-05",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Utilitarismo e princípio do menor mal",
+  "subassunto": "Incompatibilidade entre utilitarismo e direitos naturais invioláveis",
+  "dificuldade": 5,
+  "raciocinio": "Separar utilitarismo (maximização do bem-estar coletivo, que admite sacrifício individual) de jusnaturalismo (direitos naturais invioláveis).",
+  "enunciado": "O princípio do menor mal guarda afinidade com a ética utilitarista ao indicar a opção menos danosa diante de alternativas todas negativas, sendo que o utilitarismo concilia a maximização do bem-estar coletivo com a inviolabilidade absoluta dos direitos naturais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o princípio do menor mal aproxima-se do utilitarismo ao buscar reduzir o sofrimento quando todas as saídas geram dano. Entretanto, a ética utilitarista não se apoia nos direitos naturais e chega a rejeitar essa ideia, pois admite sacrificar um interesse individual se isso produzir maior benefício para a maioria. A defesa de direitos inatos e invioláveis pertence ao jusnaturalismo, e não ao utilitarismo.",
+  "pegadinha": "Mistura o cálculo consequencialista do utilitarismo com a tese jusnaturalista dos direitos naturais absolutos.",
+  "conhecimento": "O utilitarismo avalia condutas pelo saldo de bem-estar coletivo e não se fundamenta na inviolabilidade absoluta dos direitos naturais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-06",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Universalismo e relativismo moral",
+  "subassunto": "Relativismo descritivo, relativismo normativo, tolerância e universalismo mínimo",
+  "dificuldade": 5,
+  "raciocinio": "Checar a diferença entre constatar diversidade (descritivo), proibir qualquer julgamento (normativo) e respeitar diferenças com limites básicos (tolerância).",
+  "enunciado": "Enquanto o relativismo descritivo limita-se a constatar a diversidade de códigos morais entre culturas, a tolerância genuína distingue-se do relativismo normativo ao compatibilizar o respeito às diferenças culturais com um núcleo ético mínimo e inegociável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O relativismo descritivo faz apenas uma observação de fato ao mostrar que povos diferentes têm costumes diferentes. Já o relativismo normativo afirma que nenhuma cultura pode criticar os valores de outra, o que abriria espaço para aceitar práticas abusivas. A tolerância verdadeira não aceita tudo sem limite: ela respeita as diferenças desde que não violem um chão ético mínimo ligado à dignidade básica da pessoa humana.",
+  "pegadinha": "Explora a confusão comum entre tolerância e relativismo normativo, além de usar a expressão restritiva “limita-se” em um item verdadeiro.",
+  "conhecimento": "A tolerância genuína articula-se ao universalismo mínimo, diferenciando-se tanto do relativismo normativo irrestrito quanto do etnocentrismo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-07",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética da convicção e ética da responsabilidade",
+  "subassunto": "Caráter teleológico e complementaridade na atuação pública",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se ética da convicção e ética da responsabilidade se excluem ou se complementam na ação pública madura.",
+  "enunciado": "Por ter caráter teleológico e avaliar as consequências previsíveis das decisões sobre a coletividade e as gerações futuras, a ética da responsabilidade é incompatível com a ética da convicção, sendo mutuamente excludentes na condução da atividade pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ética da responsabilidade realmente tem foco nos fins e exige ponderar os impactos futuros das decisões sobre a sociedade. Contudo, na condução madura da atividade pública, ela e a ética da convicção não se excluem, mas se complementam. Os princípios da convicção dão o rumo moral para evitar oportunismo, enquanto a responsabilidade serve de freio para impedir o fanatismo.",
+  "pegadinha": "Transforma a diferença de foco entre convicção e responsabilidade em uma falsa incompatibilidade absoluta (“mutuamente excludentes”).",
+  "conhecimento": "Embora partam de critérios distintos, a ética da convicção e a ética da responsabilidade complementam-se na atuação pública equilibrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-08",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética dos valores (axiológica)",
+  "subassunto": "Objetividade apriorística dos valores e intuição emocional",
+  "dificuldade": 5,
+  "raciocinio": "Recordar os dois pilares da ética axiológica: os valores são objetivos e a priori, mas apreendidos por intuição emocional (subjetivo é só o modo de captá-los).",
+  "enunciado": "Na ética axiológica, os valores constituem essências objetivas e apriorísticas que prescindem da experiência empírica, sendo apreendidos pelo ser humano mediante intuição emocional, e não pela razão pura, restringindo-se a subjetividade apenas ao modo de captá-los.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ética dos valores critica tanto o formalismo racionalista quanto o intelectualismo clássico ao sustentar que valores como o justo e o belo existem por si, de modo objetivo e independente da experiência. Apesar dessa objetividade, o ser humano não os descobre por cálculo puramente racional, mas pela intuição emocional ligada ao sentimento e à estimativa. Assim, o valor em si é objetivo, enquanto apenas a forma de percebê-lo varia de pessoa para pessoa.",
+  "pegadinha": "Parece conter contradição ao juntar “essências objetivas e apriorísticas” com “intuição emocional” e usar “apenas” em um item verdadeiro.",
+  "conhecimento": "A ética axiológica sustenta a objetividade apriorística dos valores e sua apreensão por intuição emocional, limitando a subjetividade à forma de captação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-09",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética filosófica e ética científica",
+  "subassunto": "Relativismo cultural como pressuposto da ética científica",
+  "dificuldade": 5,
+  "raciocinio": "Não inverter os rótulos: quem busca princípios constantes e universais é a ética filosófica; quem adota o relativismo cultural e analisa o contexto é a científica.",
+  "enunciado": "Embora a ética filosófica e a ética científica atuem como abordagens complementares no estudo da moralidade, a ética científica rejeita o relativismo cultural como pressuposto, voltando-se à formulação de princípios constantes e universais independentes do contexto histórico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas abordagens realmente se complementam, mas a frase trocou o papel de cada uma. Quem procura estabelecer princípios constantes, teóricos e universais que guiem a conduta em qualquer época é a ética filosófica. Já a ética científica tem caráter empírico e descritivo, adota o relativismo cultural como ponto de partida e avalia o bem e o mal dentro do contexto social e histórico de cada grupo.",
+  "pegadinha": "Aproveita o senso comum de que “científica” significaria leis universais e inverte as características da ética científica com as da ética filosófica.",
+  "conhecimento": "A ética filosófica busca princípios universais e constantes, ao passo que a ética científica parte do relativismo cultural para explicar a moral em seu contexto histórico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-10",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética, Moral e Direito",
+  "subassunto": "Teoria do mínimo ético: círculos concêntricos × círculos secantes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a ressalva ao modelo clássico do mínimo ético: normas jurídicas indiferentes à moral justificam a imagem dos círculos secantes.",
+  "enunciado": "Embora a teoria do mínimo ético associe-se classicamente à imagem de círculos concêntricos com o Direito contido na Moral, a existência de normas jurídicas moralmente neutras, como regras procedimentais de protocolo, justifica o modelo alternativo dos círculos secantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela teoria do mínimo ético, o Direito reúne o núcleo mínimo de moral tornado obrigatório pelo Estado, o que costuma ser desenhado como um círculo menor dentro do círculo maior da Moral. Contudo, há regras legais sem conteúdo moral próprio, como exigências procedimentais de protocolo ou repartição técnica de competências, além de situações em que lei e moral divergem. Por isso, a doutrina também utiliza o desenho de círculos secantes, que compartilham uma área comum, mas mantêm espaços próprios.",
+  "pegadinha": "Testa se o candidato decorou apenas “mínimo ético = círculos concêntricos” e rejeita a ressalva dos círculos secantes por parecer contraditória.",
+  "conhecimento": "A presença de normas jurídicas indiferentes à moral ou em atrito com ela explica a passagem da imagem de círculos concêntricos para a de círculos secantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-11",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Cultura ética organizacional",
+  "subassunto": "Retroalimentação da cultura e distinção entre poder e autoridade",
+  "dificuldade": 5,
+  "raciocinio": "Separar autoridade (posição formal conferida pelo cargo) de poder (capacidade de influenciar, que pode vir do cargo, do conhecimento ou das relações).",
+  "enunciado": "A cultura ética organizacional resulta da retroalimentação entre normas formais e condutas individuais no cotidiano institucional, restringindo-se o abuso de poder no ambiente de trabalho aos agentes investidos de autoridade formal conferida pelo cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A cultura ética de uma instituição realmente se constrói pela interação contínua entre as regras escritas e o comportamento diário das pessoas. O erro está em limitar o abuso de poder a quem ocupa cargo de chefia. Autoridade é a posição formal dada pelo cargo, mas poder é a capacidade de influenciar, que também pode nascer do conhecimento técnico ou das relações pessoais; assim, um colega sem chefia que se vale do domínio exclusivo de um sistema interno para constranger a equipe também pratica abuso de poder.",
+  "pegadinha": "Parte de uma premissa verdadeira sobre cultura organizacional e confunde “poder” com “autoridade formal” no trecho final.",
+  "conhecimento": "Autoridade decorre da posição formal do cargo, enquanto poder abrange qualquer capacidade de influência, inclusive pelo conhecimento técnico ou por relações pessoais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-12",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Interiorização das normas morais",
+  "subassunto": "Mera obediência por temor de sanção × adesão ética consciente",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar a intenção subjacente: cumprir a regra só por medo da punição é conformidade/obediência, enquanto aderir após reflexão crítica é interiorização ética.",
+  "enunciado": "Embora dois servidores que observam a mesma vedação funcional — um apenas por temor de sanção e outro por adesão reflexiva ao princípio — exibam condutas externamente idênticas, somente a segunda alcança efetiva dimensão ética, configurando interiorização da norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O que diferencia um ato verdadeiramente ético da simples obediência externa é a motivação que guia a escolha. Cumprir uma regra apenas para evitar punição ou por hábito não questionado representa mera conformidade. A interiorização ocorre quando a pessoa reflete de modo consciente sobre o valor da norma e decide adotá-la por convicção, conferindo efetiva dimensão ética à conduta.",
+  "pegadinha": "Induz a marcar erro por parecer que cumprir a regra já bastaria para haver conduta ética e por empregar os termos restritivos “apenas” e “somente” em item verdadeiro.",
+  "conhecimento": "A interiorização da norma moral exige escolha consciente e reflexão pessoal sobre os princípios, distinguindo-se da mera obediência motivada por temor de sanção.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-fisica-01-01",
   "materia": "fisica",
   "aula": "fisica-03",
@@ -7004,6 +7964,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-penal-geral-01-01",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Insignificância",
+  "subassunto": "Bagatela própria e imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Própria: o fato é insignificante. Imprópria: a pena é que perdeu o sentido.",
+  "enunciado": "A bagatela própria afasta a tipicidade material da conduta, ao passo que, na bagatela imprópria, o fato é típico, ilícito e culpável, mas a pena deixa de ser aplicada por se mostrar desnecessária no caso concreto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na bagatela própria, a lesão é tão pequena que o fato nem chega a ser crime: falta a tipicidade material. Na imprópria, a lesão é relevante e o crime existe. O juiz, porém, conclui que punir aquela pessoa, naquele caso, não tem mais utilidade. A primeira atinge o crime; a segunda, só a pena.",
+  "pegadinha": "Inverter os efeitos ou achar que as duas excluem o crime.",
+  "conhecimento": "Princípio da insignificância (própria) e da desnecessidade da pena (imprópria).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-02",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Insignificância",
+  "subassunto": "Descaminho e contrabando de cigarros",
+  "dificuldade": 5,
+  "raciocinio": "Descaminho se mede em dinheiro. Contrabando de cigarro se mede em maços.",
+  "enunciado": "Segundo o STJ, aplica-se a insignificância ao descaminho cujo débito tributário não ultrapasse vinte mil reais, parâmetro que se estende ao contrabando de cigarros, desde que o valor dos tributos iludidos respeite o mesmo limite.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de vinte mil reais vale para o descaminho, que é sonegar o imposto de mercadoria permitida. No contrabando, a mercadoria é proibida, e o valor do imposto não serve de medida. Para o cigarro, o STJ adotou outro critério: até mil maços, salvo se houver repetição da conduta (Tema 1.143). Fora do caso dos cigarros, a regra é não aplicar a insignificância ao contrabando.",
+  "pegadinha": "Os dois crimes costumam aparecer juntos na fiscalização, e o leitor aplica o mesmo número aos dois.",
+  "conhecimento": "STJ: descaminho até R$ 20.000,00; cigarro contrabandeado até 1.000 maços (Tema 1.143).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-03",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Insignificância",
+  "subassunto": "Crimes contra a administração pública",
+  "dificuldade": 5,
+  "raciocinio": "Regra: administração pública, não. Exceção: descaminho, sim.",
+  "enunciado": "A insignificância é, conforme entendimento sumulado, inaplicável aos crimes contra a administração pública, o que não impede sua incidência no descaminho, embora este figure no Código Penal entre os crimes contra a administração em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 599 do STJ diz que a insignificância não se aplica aos crimes contra a administração pública, porque se protege também a moralidade. O descaminho (CP, art. 334) está nesse título do Código. Mesmo assim, STF e STJ aceitam a insignificância nele, porque o prejuízo é, na essência, tributário. É uma exceção clássica de prova.",
+  "pegadinha": "Aplicar a súmula de forma automática pela posição do crime no Código.",
+  "conhecimento": "Súmula 599 do STJ; CP, art. 334.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-04",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Insignificância",
+  "subassunto": "Efeito sobre o crime",
+  "dificuldade": 5,
+  "raciocinio": "Tipicidade = formal + material. Caiu uma, caiu o crime.",
+  "enunciado": "Presentes a mínima ofensividade da conduta, a ausência de periculosidade social, o reduzido grau de reprovabilidade e a inexpressividade da lesão, o fato permanece criminoso, por subsistir a tipicidade formal, ficando o agente isento de pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os quatro requisitos citados são os exigidos pelo STF. Presentes eles, falta a tipicidade material, que é a lesão relevante ao bem protegido. Sem ela, não há fato típico e, portanto, não há crime. Sobra o encaixe na letra da lei (tipicidade formal), que sozinho não basta. Isenção de pena é efeito de outra figura.",
+  "pegadinha": "Os requisitos corretos no começo levam a aceitar o efeito errado no fim.",
+  "conhecimento": "Insignificância exclui a tipicidade material; requisitos fixados pelo STF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-05",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Legalidade",
+  "subassunto": "Competência para legislar",
+  "dificuldade": 5,
+  "raciocinio": "Privativa: Estado só com lei complementar que autorize. Concorrente: Estado supre a falta.",
+  "enunciado": "Compete à União legislar sobre direito penal e, inexistindo lei federal sobre questão específica, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades, até a superveniência de norma geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O direito penal é competência privativa da União (CF, art. 22, I). Os Estados só podem tratar de questões específicas se uma lei complementar federal autorizar (parágrafo único). A competência plena na falta de lei federal é regra de outro artigo, o da competência concorrente (art. 24, § 3º). O direito penal não está nessa lista.",
+  "pegadinha": "O texto da competência concorrente foi copiado para uma matéria que é privativa.",
+  "conhecimento": "CF, art. 22, I e parágrafo único; art. 24, § 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-06",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Legalidade",
+  "subassunto": "Alcance do princípio",
+  "dificuldade": 5,
+  "raciocinio": "A garantia protege contra o poder de punir, seja qual for o nome da punição.",
+  "enunciado": "Embora o texto constitucional mencione apenas crime e pena, o princípio da legalidade alcança as contravenções penais e as medidas de segurança, cuja aplicação também depende de previsão em lei anterior ao fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição diz que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal (art. 5º, XXXIX). A palavra “crime” é lida como infração penal, o que inclui a contravenção. E a medida de segurança, por restringir a liberdade, também precisa estar em lei. A proteção é contra qualquer punição inventada depois do fato.",
+  "pegadinha": "Ler a Constituição ao pé da letra e deixar de fora o que ela não citou.",
+  "conhecimento": "CF, art. 5º, XXXIX; CP, art. 1º; interpretação ampla da garantia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-07",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Proporcionalidade",
+  "subassunto": "Duas faces do princípio",
+  "dificuldade": 5,
+  "raciocinio": "Nem demais, nem de menos: vale na lei, na sentença e na execução.",
+  "enunciado": "O princípio da proporcionalidade veda não só o excesso na criminalização e na punição, mas também a proteção deficiente dos bens jurídicos relevantes, dirigindo-se ao legislador, ao juiz da ação penal e aos órgãos da execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proporcionalidade tem duas faces. Uma protege o acusado: proíbe punição acima do necessário. A outra protege a sociedade: proíbe que o Estado deixe sem defesa um bem importante. Ela orienta quem cria a lei, quem aplica a pena e quem acompanha o cumprimento. O STF usa as duas faces em suas decisões.",
+  "pegadinha": "Lembrar só da proibição do excesso, que favorece o réu.",
+  "conhecimento": "Proibição do excesso e proibição da proteção deficiente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-08",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Não autoincriminação",
+  "subassunto": "Condução coercitiva",
+  "dificuldade": 5,
+  "raciocinio": "Quem pode calar não é levado à força. Quem deve falar pode ser.",
+  "enunciado": "O STF considerou incompatível com a Constituição a condução coercitiva do investigado para interrogatório, entendimento que, por decorrer da liberdade de locomoção, alcança também a testemunha que, regularmente intimada, não compareça sem motivo justificado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: não se pode levar o investigado ou o réu à força para ser interrogado (ADPFs 395 e 444). Ele tem direito ao silêncio e pode até faltar ao ato. A testemunha é diferente: ela tem o dever de depor. Se foi intimada e faltou sem motivo, pode ser conduzida (CPP, art. 218). Sem intimação anterior, a condução pode configurar abuso de autoridade.",
+  "pegadinha": "Estender à testemunha uma proteção que é de quem responde à acusação.",
+  "conhecimento": "ADPFs 395 e 444 (STF); CPP, art. 218; Lei 13.869/2019, art. 10.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-09",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Direito penal do fato",
+  "subassunto": "Punição pela condição do agente",
+  "dificuldade": 5,
+  "raciocinio": "Troque a pessoa e mantenha a conduta. Se a punição some, ela mirava a pessoa.",
+  "enunciado": "Por punir a condição pessoal do agente, e não propriamente um fato, o STF considerou não recepcionada pela Constituição a contravenção de posse não justificada de instrumento usual na prática de furto por pessoa já condenada ou conhecida como vadia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito penal pune o que a pessoa faz, não o que ela é ou foi. A antiga contravenção só valia para quem já tinha condenação ou era tido como vadio ou mendigo (Lei das Contravenções Penais, art. 25). O mesmo objeto, com outra pessoa, não seria infração. O STF afastou a regra por ferir a igualdade e a dignidade (RE 583.523).",
+  "pegadinha": "Supor que a posse de chave falsa por ex-condenado continua punível por essa contravenção.",
+  "conhecimento": "RE 583.523 (STF); princípio da exteriorização do fato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-10",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Individualização da pena",
+  "subassunto": "Crimes hediondos e regime",
+  "dificuldade": 5,
+  "raciocinio": "Individualizar é decidir caso a caso. Regra automática de regime não combina com isso.",
+  "enunciado": "Com fundamento na individualização da pena, o STF declarou inconstitucional o regime integralmente fechado nos crimes hediondos, mas preservou a regra legal que, nesses crimes, impõe ao juiz a fixação do regime inicial fechado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF derrubou as duas regras. Primeiro, o regime integralmente fechado (HC 82.959). Depois, também a obrigação de começar sempre no fechado (HC 111.840). O motivo é o mesmo: o juiz precisa olhar o caso e a pessoa. Assim, mesmo em crime hediondo, o regime inicial deve ser fundamentado com base no caso concreto.",
+  "pegadinha": "Parar na primeira decisão e esquecer a segunda.",
+  "conhecimento": "CF, art. 5º, XLVI; HC 82.959 e HC 111.840 (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-11",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Presunção de inocência",
+  "subassunto": "Execução da pena no Júri",
+  "dificuldade": 5,
+  "raciocinio": "Júri condenou: execução imediata, com qualquer pena.",
+  "enunciado": "Embora a presunção de inocência impeça, em regra, a execução da pena antes do trânsito em julgado, a soberania dos veredictos autoriza a imediata execução da condenação imposta pelo Tribunal do Júri, desde que a pena seja igual ou superior a quinze anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra geral está certa: a pena só começa depois do trânsito em julgado. O Júri é exceção, por causa da soberania dos veredictos. Mas o STF decidiu que a execução imediata vale para qualquer condenação do Júri, independentemente do total da pena (Tema 1.068). O limite de quinze anos estava no CPP (art. 492, I, “e”), e foi afastado pelo Tribunal.",
+  "pegadinha": "O número de quinze anos aparece no texto do CPP e parece correto a quem só leu a lei.",
+  "conhecimento": "CF, art. 5º, XXXVIII, “c”, e LVII; STF, Tema 1.068.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-12",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Vedação do bis in idem",
+  "subassunto": "Reincidência e maus antecedentes",
+  "dificuldade": 5,
+  "raciocinio": "Conte as condenações. Uma condenação, um uso. Duas condenações, dois usos.",
+  "enunciado": "A mesma condenação anterior não pode ser considerada, simultaneamente, circunstância judicial e agravante da reincidência, mas, havendo duas condenações definitivas distintas, o juiz pode valorar uma como maus antecedentes e a outra como reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Usar o mesmo fato duas vezes contra o réu é proibido. Por isso, a Súmula 241 do STJ impede que uma só condenação aumente a pena como antecedente e como reincidência. Se são duas condenações diferentes, cada uma é usada uma única vez. Aí não há repetição, e os tribunais superiores aceitam a soma.",
+  "pegadinha": "Ver as duas valorações juntas e concluir que há repetição proibida.",
+  "conhecimento": "Súmula 241 do STJ; vedação do bis in idem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-01",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Crime continuado e lei mais grave",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o último ato da série. A lei em vigor nessa data rege o conjunto.",
+  "enunciado": "Praticados cinco furtos em continuidade delitiva e entrando em vigor, entre o terceiro e o quarto, lei que agrave a pena do furto, a lei nova regerá todo o crime continuado, inclusive quanto às condutas anteriores à sua vigência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No crime continuado, vários crimes são tratados como um só para a aplicação da pena. Se a lei mais grave entra em vigor antes de acabar a série, ela vale para o conjunto (Súmula 711 do STF). Não há retroatividade proibida, porque o agente continuou a praticar crimes já sob a lei nova. A mesma regra vale para o crime permanente.",
+  "pegadinha": "Separar os furtos e aplicar a lei antiga aos três primeiros.",
+  "conhecimento": "Súmula 711 do STF; CP, art. 71.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-02",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Genocídio praticado no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Incondicionada quer dizer sem as condições do § 2º. O que está escrito na alínea continua valendo.",
+  "enunciado": "O genocídio praticado no estrangeiro sujeita-se à lei penal nacional, ainda que o agente tenha sido absolvido no exterior e qualquer que seja sua nacionalidade ou seu domicílio, por se tratar de hipótese de extraterritorialidade incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O genocídio é mesmo caso de extraterritorialidade incondicionada, e a absolvição no exterior não impede a punição aqui (CP, art. 7º, § 1º). Mas a lei limita quem é o agente: ele precisa ser nacional ou ter domicílio no País (art. 7º, I, “d”). Um estrangeiro que mora em outro lugar não entra nessa hipótese.",
+  "pegadinha": "Pensar que “incondicionada” dispensa os próprios requisitos da alínea.",
+  "conhecimento": "CP, art. 7º, I, “d”, e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-03",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Crime contra o Presidente da República",
+  "dificuldade": 5,
+  "raciocinio": "Presidente: vida e liberdade. Entes públicos: patrimônio e fé pública.",
+  "enunciado": "Ficam sujeitos à lei penal nacional, ainda que o agente tenha sido absolvido no estrangeiro, os crimes cometidos fora do País contra a vida, a liberdade ou o patrimônio do Presidente da República, em razão do princípio da defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A hipótese incondicionada só protege a vida e a liberdade do Presidente da República (CP, art. 7º, I, “a”). O patrimônio do Presidente não está na lista. A palavra aparece na alínea seguinte, que trata do patrimônio e da fé pública da União e de outras entidades públicas (“b”). Um furto contra o Presidente no exterior segue as regras comuns.",
+  "pegadinha": "Juntar as alíneas “a” e “b” em uma só.",
+  "conhecimento": "CP, art. 7º, I, “a” e “b”, e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-04",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Lei intermediária",
+  "dificuldade": 5,
+  "raciocinio": "Liste todas as leis do fato até a sentença e fique com a mais favorável.",
+  "enunciado": "Suprimida por lei posterior ao fato a causa de aumento do roubo com arma branca, o agente beneficia-se dessa lei, ainda que, antes da sentença, outra norma tenha restabelecido a majorante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entre o fato e a sentença, passaram três leis. A do meio, chamada lei intermediária, é a mais favorável. Ela volta para alcançar o fato antigo (retroatividade) e continua a valer depois de revogada (ultra-atividade). A lei que trouxe o aumento de volta é mais grave e só atinge fatos novos (CF, art. 5º, XL; CP, art. 2º, parágrafo único).",
+  "pegadinha": "Comparar só a lei do dia do fato com a lei do dia da sentença.",
+  "conhecimento": "CF, art. 5º, XL; CP, art. 2º, parágrafo único; lei intermediária mais benéfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-05",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Súmulas sobre lugar do crime",
+  "subassunto": "Competência no contrabando",
+  "dificuldade": 5,
+  "raciocinio": "Para saber quem julga, pergunte onde a carga foi parada.",
+  "enunciado": "Conforme entendimento sumulado do STJ, a competência para o processo e o julgamento do crime de contrabando define-se pela prevenção do juízo federal do lugar em que a mercadoria tenha ingressado no território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 151 do STJ escolheu outro lugar: o da apreensão dos bens. Se a carga entrou pela fronteira e foi apreendida em uma rodovia a mil quilômetros dali, julga o juízo federal do local da apreensão. É uma solução prática, porque ali estão a carga, as testemunhas e os policiais. A regra vale para contrabando e para descaminho.",
+  "pegadinha": "O lugar da entrada parece lógico, porque é onde o crime costuma se consumar.",
+  "conhecimento": "Súmula 151 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-06",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Súmulas sobre lugar do crime",
+  "subassunto": "Uso de passaporte falso",
+  "dificuldade": 5,
+  "raciocinio": "Crime de uso: procure onde usou, não onde fabricou.",
+  "enunciado": "Apresentado passaporte falso em aeroporto situado em comarca diversa daquela em que o documento foi produzido, a ação penal pelo uso será processada no juízo federal do lugar da apresentação, onde o delito se consumou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 200 do STJ fixa a competência no juízo federal do lugar onde o uso do passaporte falso se consumou. E o uso se consuma quando o documento é apresentado. Pouco importa onde ele foi fabricado. A Justiça é federal porque o passaporte é documento da União e a fiscalização de fronteiras também.",
+  "pegadinha": "Escolher o lugar da falsificação, que é outro crime.",
+  "conhecimento": "Súmula 200 do STJ; CP, art. 304.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-07",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Contravenção no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Viu contravenção no exterior? Nem precisa conferir as condições: não se aplica.",
+  "enunciado": "A contravenção penal praticada por nacional no estrangeiro sujeita-se à lei do País, desde que o agente ingresse no território nacional, o fato seja punível no lugar da prática e estejam presentes as demais condições da extraterritorialidade condicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As condições citadas são as do art. 7º, § 2º, do Código Penal, mas elas só servem para crimes. Para as contravenções, há regra própria: a lei nacional só se aplica à contravenção praticada no território nacional (Lei das Contravenções Penais, art. 2º). Não existe extraterritorialidade de contravenção, nem com todas as condições presentes.",
+  "pegadinha": "A lista de condições está correta e desvia a atenção da palavra “contravenção”.",
+  "conhecimento": "Decreto-Lei 3.688/1941, art. 2º; CP, art. 7º, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-08",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lugar do crime",
+  "subassunto": "Crime plurilocal e crime à distância",
+  "dificuldade": 5,
+  "raciocinio": "Dois países: ubiquidade. Duas cidades: lugar do resultado, em regra.",
+  "enunciado": "Diferentemente do crime à distância, que se desenvolve em territórios de países diversos e atrai a teoria da ubiquidade, o crime plurilocal percorre comarcas do mesmo país, e sua competência se define, em regra, pelo lugar da consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São dois problemas diferentes. Quando a conduta ocorre em um país e o resultado em outro, pergunta-se qual lei se aplica: vale a ubiquidade (CP, art. 6º). Quando tudo ocorre no mesmo país, mas em cidades diferentes, pergunta-se qual juiz julga: em regra, o do lugar da consumação (CPP, art. 70). A jurisprudência admite exceção nos crimes contra a vida, pelo local da conduta.",
+  "pegadinha": "Usar a ubiquidade também para escolher a comarca.",
+  "conhecimento": "CP, art. 6º; CPP, art. 70.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-09",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Mudança na lista de substâncias",
+  "dificuldade": 5,
+  "raciocinio": "A lista faz parte do crime. Saiu da lista, saiu do crime, mesmo que volte depois.",
+  "enunciado": "A exclusão, ainda que temporária, de substância da lista administrativa que complementa a Lei de Drogas descriminaliza o tráfico dessa substância praticado anteriormente, efeito que não se desfaz com sua posterior reinclusão na lista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime de tráfico depende de uma lista feita por órgão sanitário. Se a substância sai da lista, falta o complemento, e o fato deixa de ser crime. Isso beneficia quem já tinha agido antes (CP, art. 2º). O STF aplicou essa ideia a uma substância que ficou fora da lista por poucos dias (HC 94.397). A reinclusão é mais grave e vale só para o futuro.",
+  "pegadinha": "Achar que só a mudança da própria lei, e não da lista, pode gerar esse efeito.",
+  "conhecimento": "CP, art. 2º; HC 94.397 (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-10",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Lei temporária e lei excepcional",
+  "dificuldade": 5,
+  "raciocinio": "Temporária tem tempo marcado. Excepcional depende da exceção.",
+  "enunciado": "A lei temporária, que vigora enquanto perdurar a situação anormal que a motivou, e a lei excepcional, que traz prazo certo de vigência em seu texto, aplicam-se aos fatos praticados durante sua vigência, mesmo depois de revogadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A consequência está certa: as duas são ultra-ativas (CP, art. 3º). Os conceitos é que foram trocados. A lei temporária já nasce com data para acabar. A lei excepcional dura enquanto durar a situação anormal, como uma guerra ou uma calamidade. Sem a ultra-atividade, bastaria atrasar o processo para ninguém ser punido.",
+  "pegadinha": "O final correto esconde a troca feita no começo.",
+  "conhecimento": "CP, art. 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-11",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Crime contra a fé pública de autarquia",
+  "dificuldade": 5,
+  "raciocinio": "Interesse do Estado atacado lá fora: pune sem condição.",
+  "enunciado": "O estrangeiro que, fora do País, falsifica documento emitido por autarquia federal sujeita-se à lei penal nacional, ainda que tenha sido absolvido pelo mesmo fato no lugar da infração e não ingresse no território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei protege, sem exigir condições, a fé pública da União, dos Estados, dos Municípios e das autarquias, entre outros (CP, art. 7º, I, “b”). Nesses casos, não importa se o agente é estrangeiro, se foi absolvido lá ou se entrou no País (§ 1º). As exigências de entrada no território e de não absolvição são da hipótese condicionada (§ 2º).",
+  "pegadinha": "Exigir condições que só existem para os crimes do inciso II.",
+  "conhecimento": "CP, art. 7º, I, “b”, e §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-12",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Tempo do crime",
+  "subassunto": "Tempo do crime e início da prescrição",
+  "dificuldade": 5,
+  "raciocinio": "Idade e lei aplicável: dia da conduta. Prescrição: dia da consumação.",
+  "enunciado": "Considerado praticado o crime no momento da ação ou omissão, a prescrição da pretensão punitiva do homicídio começa a correr da data dos disparos, ainda que a vítima só venha a falecer meses depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O tempo do crime é mesmo o da ação ou omissão (CP, art. 4º). Ele serve, por exemplo, para saber se o agente era maior de idade. Mas a prescrição tem regra própria: antes do trânsito em julgado, começa no dia em que o crime se consumou (art. 111, I). No homicídio, isso ocorre com a morte, e não com os disparos.",
+  "pegadinha": "Usar a regra do tempo do crime para todos os efeitos, inclusive a prescrição.",
+  "conhecimento": "CP, arts. 4º e 111, I.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-proc-01-01",
   "materia": "proc",
   "aula": "proc-01",
@@ -8441,6 +9881,1446 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Termo é o registro escrito de um ato do processo. “Autos conclusos” quer dizer que o processo está com o juiz, esperando uma decisão. “Vista” é a entrega para a parte ler e se manifestar. Já a juntada registra a entrada de um documento, e o desentranhamento, a sua retirada.",
   "pegadinha": "Ler “conclusão” como fim do processo.",
   "conhecimento": "Autuação é o termo que forma o processo, com capa e número.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Quem decide quando é essencial à investigação",
+  "dificuldade": 5,
+  "raciocinio": "Nas hipóteses do art. 3º, pergunte se é caso de “essencial às investigações”. Se for, só o juiz autoriza.",
+  "enunciado": "Ainda que o indiciado apresente documento civil íntegro, a identificação criminal será possível se for essencial às investigações policiais, caso em que o delegado a determinará por despacho próprio, com comunicação ao juiz em até vinte e quatro horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: o documento íntegro não impede a identificação criminal quando ela for essencial às investigações. O erro está em quem decide. Nessa hipótese, a lei exige despacho da autoridade judiciária competente (Lei 12.037/2009, art. 3º, IV). O juiz decide de ofício ou a pedido do delegado, do Ministério Público ou da defesa. O delegado não determina primeiro para comunicar depois.",
+  "pegadinha": "Trocar a decisão prévia do juiz por uma simples comunicação em 24 horas.",
+  "conhecimento": "Art. 3º, IV, da Lei 12.037/2009: hipótese que depende de despacho judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Documentos que provam a identificação civil",
+  "dificuldade": 5,
+  "raciocinio": "A lista termina com “outro documento público que permita a identificação”. Ela é aberta, não fechada.",
+  "enunciado": "A carteira funcional é documento apto a atestar a identificação civil do abordado, e, para os fins da lei que trata da identificação criminal do civilmente identificado, os documentos de identificação militares equiparam-se aos documentos civis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista da lei inclui carteira de identidade, carteira de trabalho, carteira profissional, passaporte, carteira de identificação funcional e outro documento público que permita identificar a pessoa (Lei 12.037/2009, art. 2º). O parágrafo único do mesmo artigo equipara os documentos militares aos civis. Assim, as duas afirmações do item estão na lei.",
+  "pegadinha": "Achar que só a carteira de identidade serve como prova de identificação civil.",
+  "conhecimento": "Art. 2º, V e parágrafo único, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Documento com rasura",
+  "dificuldade": 5,
+  "raciocinio": "A primeira parte é verdadeira e dá confiança. Confira sempre a consequência colocada no fim do item.",
+  "enunciado": "Apresentado documento de identidade com rasura, a autoridade policial poderá proceder à identificação criminal do indiciado, hipótese em que fica dispensada a juntada de cópia desse documento aos autos do inquérito, por ser ele insuficiente para identificá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A rasura ou o indício de falsificação autoriza a identificação criminal (Lei 12.037/2009, art. 3º, I). Mas a lei manda juntar as cópias dos documentos apresentados aos autos do inquérito, ainda que sejam consideradas insuficientes para identificar o indiciado (art. 3º, parágrafo único). O documento defeituoso continua registrado, e isso permite conferir depois por que houve a identificação criminal.",
+  "pegadinha": "Concluir que documento insuficiente não precisa constar dos autos.",
+  "conhecimento": "Art. 3º, I e parágrafo único, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Outros nomes nos registros policiais",
+  "dificuldade": 5,
+  "raciocinio": "Separe os incisos: “outros nomes” é dado objetivo, o delegado decide. “Essencial às investigações” é avaliação, o juiz decide.",
+  "enunciado": "Se constar de registros policiais o uso de outros nomes ou de diferentes qualificações pelo indiciado, a autoridade policial poderá proceder à sua identificação criminal, independentemente de despacho judicial e da apresentação de documento civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O uso de outros nomes ou de diferentes qualificações em registros policiais é uma das hipóteses que autorizam a identificação criminal mesmo com documento (Lei 12.037/2009, art. 3º, V). Só a hipótese do inciso IV, quando a medida é essencial às investigações, depende de despacho do juiz. Nas demais, a própria autoridade policial decide.",
+  "pegadinha": "Estender a todas as hipóteses a exigência de ordem judicial, que vale só para o inciso IV.",
+  "conhecimento": "Art. 3º, IV e V, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco de perfis genéticos",
+  "subassunto": "Conteúdo permitido",
+  "dificuldade": 5,
+  "raciocinio": "Regra: só identificar. Exceção única: gênero.",
+  "enunciado": "As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais das pessoas, salvo a determinação genética de gênero, e os dados neles armazenados têm caráter sigiloso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perfil genético serve para comparar e identificar, não para descrever a pessoa. Por isso a lei proíbe revelar traços físicos ou de comportamento, com uma única exceção: a determinação genética de gênero (Lei 12.037/2009, art. 5º-A, § 1º). O § 2º do mesmo artigo completa a proteção e dá caráter sigiloso aos dados. Quem usa os dados para fim diferente do previsto responde civil, penal e administrativamente.",
+  "pegadinha": "Desconfiar da ressalva do gênero, que está mesmo na lei.",
+  "conhecimento": "Art. 5º-A, §§ 1º e 2º, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Menção em atestado de antecedentes",
+  "dificuldade": 5,
+  "raciocinio": "Ligue a regra à presunção de inocência. Ela só termina com a condenação definitiva.",
+  "enunciado": "É vedado mencionar a identificação criminal do indiciado em atestado de antecedentes ou em informação não destinada ao juízo criminal, proibição que cessa com o recebimento da denúncia, momento em que o indiciado passa à condição de réu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proibição existe, mas dura mais tempo do que o item diz. Ela vale até o trânsito em julgado da sentença condenatória (Lei 12.037/2009, art. 6º). O recebimento da denúncia só abre o processo e não derruba a presunção de inocência. Enquanto houver recurso possível, a menção continua vedada.",
+  "pegadinha": "Trocar o marco final: a lei usa o trânsito em julgado da condenação, não o recebimento da denúncia.",
+  "conhecimento": "Art. 6º da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Retirada do material após absolvição",
+  "dificuldade": 5,
+  "raciocinio": "Identificação criminal = digitais + foto. Retirada a pedido = só a foto.",
+  "enunciado": "Transitada em julgado a absolvição, o réu que provar a sua identificação civil poderá requerer que sejam retirados do inquérito ou do processo os materiais da identificação criminal, o que abrange tanto a fotografia quanto as impressões digitais colhidas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei dá esse direito de forma limitada. O absolvido pode pedir a retirada da identificação fotográfica, desde que apresente prova da identificação civil (Lei 12.037/2009, art. 7º). As impressões digitais não entram nessa regra. O mesmo pedido cabe quando a denúncia não é oferecida ou é rejeitada, depois do arquivamento definitivo do inquérito.",
+  "pegadinha": "Ampliar o direito para as impressões digitais, que o artigo não menciona.",
+  "conhecimento": "Art. 7º da Lei 12.037/2009: só a identificação fotográfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco de perfis genéticos",
+  "subassunto": "Exclusão do perfil",
+  "dificuldade": 5,
+  "raciocinio": "Guarde as três peças da segunda hipótese: requerimento, vinte anos e cumprimento da pena.",
+  "enunciado": "A exclusão do perfil genético dos bancos de dados ocorrerá no caso de absolvição do acusado ou, havendo condenação, mediante requerimento, depois de decorridos vinte anos do cumprimento da pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei prevê duas portas de saída do banco (Lei 12.037/2009, art. 7º-A). A primeira é a absolvição do acusado. A segunda vale para o condenado: ele precisa pedir, e só depois de vinte anos contados do cumprimento da pena. Na condenação, portanto, não há exclusão automática.",
+  "pegadinha": "Contar os vinte anos da condenação ou do fato. O marco é o cumprimento da pena.",
+  "conhecimento": "Art. 7º-A, I e II, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco Nacional Multibiométrico",
+  "subassunto": "Acesso aos dados",
+  "dificuldade": 5,
+  "raciocinio": "O verbo da lei é “requerer”. Quem requer depende da decisão de outra autoridade.",
+  "enunciado": "O Banco Nacional Multibiométrico e de Impressões Digitais tem caráter sigiloso, mas a autoridade policial e o Ministério Público, instaurado o inquérito ou a ação penal, têm acesso direto aos seus registros, independentemente de autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O banco é mesmo sigiloso. Porém, o acesso passa pelo juiz: a autoridade policial e o Ministério Público podem requerer ao juiz competente o acesso aos dados, quando já houver inquérito ou ação penal (Lei 12.037/2009, art. 7º-C, § 11). Não existe acesso direto por decisão própria desses órgãos.",
+  "pegadinha": "Confundir poder de requerer ao juiz com poder de acessar sem autorização.",
+  "conhecimento": "Art. 7º-C, § 11, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco Nacional Multibiométrico",
+  "subassunto": "Conteúdo e integração",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas perguntas: o que o banco guarda (amplo) e o que ele troca com cadastro civil (restrito).",
+  "enunciado": "O Banco Nacional Multibiométrico pode armazenar, quando possível, registros de íris, face e voz, mas a sua integração com bancos de natureza civil ou eleitoral limita-se às impressões digitais e às informações necessárias à identificação do titular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O banco foi criado para apoiar investigações criminais e guarda impressões digitais e, quando possível, íris, face e voz (Lei 12.037/2009, art. 7º-C, § 2º). Já a troca com bancos civis, administrativos ou eleitorais é mais estreita. Nesse caso, só circulam as impressões digitais e os dados necessários para identificar o titular (§ 6º). Íris, face e voz ficam de fora dessa integração.",
+  "pegadinha": "Imaginar que tudo o que o banco guarda pode ser trocado com os cadastros civis.",
+  "conhecimento": "Art. 7º-C, §§ 2º e 6º, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Crimes contra a liberdade sexual",
+  "dificuldade": 5,
+  "raciocinio": "Lei mais nova e crime grave: a tendência é ampliar a coleta, não proibir. Desconfie do “vedada”.",
+  "enunciado": "Recebida a denúncia por crime contra a liberdade sexual, o acusado civilmente identificado será submetido à identificação criminal, com os processos datiloscópico e fotográfico, vedada, nessa hipótese, a coleta de material biológico para a obtenção do perfil genético.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.295/2025 criou essa hipótese: com a denúncia recebida por crime contra a liberdade sexual, há identificação criminal mesmo que a pessoa tenha documento (Lei 12.037/2009, art. 3º, VII). A mesma mudança determinou que, nesse caso, a identificação inclua a coleta de material biológico para obter o perfil genético (art. 5º, § 1º). O item inverte essa parte ao falar em vedação.",
+  "pegadinha": "A regra antiga ligava a coleta só aos casos essenciais à investigação. A lei nova ampliou.",
+  "conhecimento": "Art. 3º, VII, e art. 5º, § 1º, da Lei 12.037/2009, com a Lei 15.295/2025.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação da pessoa",
+  "subassunto": "Falsa identidade e recusa de dados",
+  "dificuldade": 5,
+  "raciocinio": "Mentiu a identidade = crime. Recusou os dados = contravenção.",
+  "enunciado": "Comete crime de falsa identidade quem, abordado em flagrante, atribui a si nome diverso do verdadeiro, ainda que alegue autodefesa; já a simples recusa em fornecer à autoridade dados sobre a própria identidade configura contravenção penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito ao silêncio não autoriza mentir sobre quem a pessoa é. A Súmula 522 do STJ diz que atribuir-se falsa identidade perante a autoridade policial é fato típico, mesmo em situação de alegada autodefesa. Apenas se recusar a informar os próprios dados, quando a autoridade pede com justificativa, é a contravenção do art. 68 da Lei das Contravenções Penais. Mentir pesa mais do que calar.",
+  "pegadinha": "Aceitar a autodefesa como justificativa para usar nome falso.",
+  "conhecimento": "Súmula 522 do STJ; art. 307 do CP; art. 68 do Decreto-Lei 3.688/1941.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Reprodução simulada",
+  "subassunto": "Participação do investigado",
+  "dificuldade": 5,
+  "raciocinio": "Se a prova depende de o investigado agir, ele pode recusar. A polícia usa os outros meios.",
+  "enunciado": "A autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública, sendo-lhe permitido conduzir coercitivamente o indiciado que se recuse a participar da diligência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A reconstituição é permitida, com os limites da moralidade e da ordem pública (CPP, art. 7º). O problema está na condução forçada. Ninguém é obrigado a produzir prova contra si, e participar da reprodução é um comportamento ativo do investigado. Por isso ele pode se recusar, e a diligência segue sem a sua participação.",
+  "pegadinha": "Somar à regra verdadeira do art. 7º um poder de coação que não existe.",
+  "conhecimento": "CPP, art. 7º, e direito de não se autoincriminar (CF, art. 5º, LXIII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prazo do inquérito",
+  "subassunto": "Lei de Drogas",
+  "dificuldade": 5,
+  "raciocinio": "Drogas: 30 preso, 90 solto, e os dois podem dobrar.",
+  "enunciado": "Na apuração de tráfico de drogas, o inquérito será concluído em trinta dias, se preso o indiciado, e em noventa dias, se solto, prazos que o juiz poderá duplicar, ouvido o Ministério Público, mediante pedido justificado da autoridade policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei de Drogas tem prazos próprios, maiores que os do CPP. São 30 dias para o indiciado preso e 90 dias para o solto (Lei 11.343/2006, art. 51). O parágrafo único permite que o juiz duplique os dois prazos. Para isso, é preciso pedido justificado da polícia judiciária e manifestação do Ministério Público.",
+  "pegadinha": "Aplicar a regra geral do CPP, de 10 dias preso e 30 dias solto.",
+  "conhecimento": "Art. 51 e parágrafo único da Lei 11.343/2006.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prazo do inquérito",
+  "subassunto": "Justiça Federal",
+  "dificuldade": 5,
+  "raciocinio": "Com investigado preso, quem controla o tempo é o juiz. Desconfie de prorrogação decidida pela polícia.",
+  "enunciado": "Nos crimes de competência da Justiça Federal, o inquérito policial com indiciado preso será concluído em quinze dias, prazo prorrogável por mais quinze por decisão fundamentada da própria autoridade policial, comunicada ao juiz competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo e o tempo da prorrogação estão certos: quinze dias, com mais quinze. O erro é atribuir a prorrogação ao delegado. A lei fala em pedido fundamentado da autoridade policial, deferido pelo juiz (Lei 5.010/1966, art. 66). Ao pedir a prorrogação, a autoridade deve apresentar o preso ao juiz.",
+  "pegadinha": "Transformar o pedido do delegado em decisão do delegado.",
+  "conhecimento": "Art. 66 da Lei 5.010/1966: 15 + 15 dias, por decisão do juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prazo do inquérito",
+  "subassunto": "Juiz das garantias e preso",
+  "dificuldade": 5,
+  "raciocinio": "O item começa com “Segundo o STF”. Responda com a decisão do tribunal, não só com a letra da lei.",
+  "enunciado": "Segundo o STF, o prazo de prorrogação do inquérito com investigado preso, previsto nas regras do juiz das garantias, admite novas prorrogações por decisão fundamentada, e o seu descumprimento não acarreta a revogação automática da prisão preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto da lei permitia uma única prorrogação, de até quinze dias, e mandava relaxar a prisão se a investigação não terminasse (CPP, art. 3º-B, § 2º). O STF deu interpretação diferente nas ações sobre o juiz das garantias (ADI 6.298 e outras). O juiz pode prorrogar mais de uma vez, com decisão fundamentada. E o atraso leva o juiz a reavaliar os motivos da prisão, sem soltura automática.",
+  "pegadinha": "Marcar pelo texto seco da lei e esquecer a interpretação dada pelo STF.",
+  "conhecimento": "CPP, art. 3º-B, § 2º, com a interpretação do STF na ADI 6.298.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Indiciamento",
+  "subassunto": "Quem pode indiciar",
+  "dificuldade": 5,
+  "raciocinio": "“Privativo” quer dizer que ninguém pode praticar nem mandar praticar no lugar dele.",
+  "enunciado": "O indiciamento é ato fundamentado do delegado de polícia, feito mediante análise técnico-jurídica do fato, com indicação de autoria, materialidade e circunstâncias, podendo o juiz requisitá-lo à autoridade policial quando já houver recebido a denúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz a lei: o indiciamento é privativo do delegado e exige fundamentação (Lei 12.830/2013, art. 2º, § 6º). Como é ato privativo, o juiz e o Ministério Público não podem requisitá-lo. Além disso, depois de recebida a denúncia, o indiciamento perde a finalidade, porque a pessoa já é réu. Os tribunais superiores rejeitam essa requisição.",
+  "pegadinha": "Aceitar a ordem do juiz porque ele preside o processo.",
+  "conhecimento": "Art. 2º, § 6º, da Lei 12.830/2013: ato privativo do delegado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Indiciamento",
+  "subassunto": "Momento do ato",
+  "dificuldade": 5,
+  "raciocinio": "Coloque os atos em ordem: investigação, indiciamento, denúncia, processo. Ato fora da ordem é suspeito.",
+  "enunciado": "O indiciamento formal realizado depois do recebimento da denúncia constitui constrangimento ilegal, sanável por habeas corpus, uma vez que se trata de ato próprio da fase investigatória, já superada com a instauração da ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O indiciamento aponta alguém como provável autor do crime durante a investigação. Recebida a denúncia, essa etapa acabou e a pessoa já responde como ré. Indiciar depois disso não ajuda em nada e só traz prejuízo a ela. O STJ considera o ato constrangimento ilegal, que pode ser corrigido por habeas corpus.",
+  "pegadinha": "Pensar que indiciar depois seria mera formalidade sem efeito.",
+  "conhecimento": "Jurisprudência do STJ: indiciamento após o recebimento da denúncia é ilegal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Indiciamento",
+  "subassunto": "Servidor público indiciado",
+  "dificuldade": 5,
+  "raciocinio": "Perda ou afastamento “automático” antes do julgamento costuma esbarrar na presunção de inocência.",
+  "enunciado": "Indiciado por crime de lavagem de dinheiro, o servidor público será afastado do cargo por efeito automático do próprio ato de indiciamento, sem prejuízo da remuneração, até que o juiz autorize, em decisão fundamentada, o seu retorno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O item copia a ideia do art. 17-D da Lei 9.613/1998. O STF declarou essa regra inconstitucional na ADI 4.911. O afastamento automático, decidido só pelo indiciamento, fere a presunção de inocência e o devido processo legal. Para afastar o servidor, é preciso decisão do juiz no caso concreto, com a medida cautelar do art. 319, VI, do CPP.",
+  "pegadinha": "O texto ainda aparece na lei, e isso leva a marcar como se valesse.",
+  "conhecimento": "Art. 17-D da Lei 9.613/1998, inconstitucional (STF, ADI 4.911).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Indiciamento",
+  "subassunto": "Investigado membro do Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Para juiz e promotor, a polícia para e remete. Quem segue é o chefe ou o tribunal da carreira.",
+  "enunciado": "Se, no curso da investigação, surgir indício de prática de infração penal por membro do Ministério Público estadual, a autoridade policial deverá remeter imediatamente os autos ao procurador-geral de justiça, sem proceder ao indiciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Promotores e procuradores de justiça têm a prerrogativa de não ser indiciados em inquérito policial (Lei 8.625/1993, art. 41, II). Havendo indício contra eles, o delegado envia os autos na hora ao procurador-geral de justiça, que dá continuidade à apuração (art. 41, parágrafo único). Regra parecida protege os magistrados, com remessa ao tribunal competente.",
+  "pegadinha": "Concluir que o delegado só não pode prender, mas pode indiciar.",
+  "conhecimento": "Art. 41, II e parágrafo único, da Lei 8.625/1993.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Sigilo do inquérito",
+  "subassunto": "Atestado de antecedentes",
+  "dificuldade": 5,
+  "raciocinio": "Quando a frase terminar com “salvo”, confirme se a exceção ainda existe na lei atual.",
+  "enunciado": "Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar anotações referentes à instauração de inquérito contra o requerente, salvo no caso de existir condenação anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proibição de mencionar o inquérito está no art. 20, parágrafo único, do CPP. A ressalva da condenação anterior existia na redação antiga e foi retirada pela Lei 12.681/2012. Hoje a vedação não tem essa exceção. O inquérito ainda em apuração não pode aparecer no atestado, mesmo que a pessoa já tenha sido condenada por outro fato.",
+  "pegadinha": "Reconhecer o texto antigo do CPP e achar que ele ainda vale.",
+  "conhecimento": "CPP, art. 20, parágrafo único, com a redação da Lei 12.681/2012.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Relatório final",
+  "subassunto": "Conteúdo e efeitos",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem é o dono da ação penal pública: o Ministério Público. Então ele não fica preso ao relatório.",
+  "enunciado": "No relatório do inquérito, a autoridade policial poderá indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas, e a classificação do crime nele feita não vincula o Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao terminar o inquérito, o delegado faz um relatório minucioso e envia os autos ao juiz (CPP, art. 10, § 1º). Ali pode indicar testemunhas que ainda não foram ouvidas e onde encontrá-las (§ 2º). A classificação do crime no relatório é a visão da polícia. O Ministério Público forma a própria opinião e pode denunciar por crime diferente.",
+  "pegadinha": "Achar que a tipificação do delegado obriga o promotor.",
+  "conhecimento": "CPP, art. 10, §§ 1º e 2º; titularidade da ação penal (CF, art. 129, I).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Diligências iniciais",
+  "subassunto": "Filhos da pessoa presa",
+  "dificuldade": 5,
+  "raciocinio": "Os incisos do art. 6º são deveres já no começo da apuração. Confira se a providência protege alguém vulnerável.",
+  "enunciado": "Entre as providências que a autoridade policial deve adotar ao tomar conhecimento da infração penal está a de colher informações sobre a existência de filhos da pessoa presa, suas idades e eventual deficiência, com o contato do responsável por seus cuidados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Marco Legal da Primeira Infância (Lei 13.257/2016) incluiu essa obrigação no CPP, art. 6º, X. O delegado deve perguntar sobre filhos, idades e deficiência, e registrar o nome e o contato de quem cuida deles, indicado pela pessoa presa. A informação ajuda o juiz a decidir, por exemplo, sobre prisão domiciliar. A regra vale para homens e mulheres.",
+  "pegadinha": "Supor que a medida só se aplica à mulher presa ou só em audiência de custódia.",
+  "conhecimento": "CPP, art. 6º, X, incluído pela Lei 13.257/2016.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-08-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Controle externo",
+  "subassunto": "Requisições do Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Três partes certas e uma justificativa errada no fim. Leia o “decorre de” com atenção.",
+  "enunciado": "O Ministério Público exerce o controle externo da atividade policial e pode requisitar diligências investigatórias e a instauração de inquérito, o que decorre da posição de superioridade hierárquica que ocupa em relação à autoridade policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O controle externo e o poder de requisitar estão na Constituição (CF, art. 129, VII e VIII), e o delegado deve atender às requisições (CPP, art. 13, II). Mas isso não torna o Ministério Público chefe da polícia. A requisição é cumprida porque a lei manda, e não por hierarquia. A polícia civil é subordinada ao governador, e a Polícia Federal integra o Poder Executivo federal.",
+  "pegadinha": "Explicar a requisição pela hierarquia, que não existe entre os dois órgãos.",
+  "conhecimento": "CF, arts. 129, VII e VIII, e 144; CPP, art. 13, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Instauração do inquérito",
+  "subassunto": "Indeferimento do pedido do ofendido",
+  "dificuldade": 5,
+  "raciocinio": "Pedido negado dentro da polícia tem recurso dentro da polícia: o chefe.",
+  "enunciado": "Nos crimes de ação pública incondicionada, o ofendido pode requerer a abertura de inquérito policial, e, se o requerimento for indeferido pelo delegado, caberá recurso ao juiz das garantias, responsável pelo controle da legalidade da investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ofendido pode mesmo requerer a abertura do inquérito (CPP, art. 5º, II). Se o delegado negar, o recurso é administrativo e vai para o chefe de Polícia (art. 5º, § 2º). O juiz das garantias controla a legalidade da investigação, mas não é instância de recurso contra essa negativa. O ofendido também pode levar a notícia diretamente ao Ministério Público.",
+  "pegadinha": "A função verdadeira do juiz das garantias aparece no fim para dar aparência de acerto.",
+  "conhecimento": "CPP, art. 5º, II e § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Instauração do inquérito",
+  "subassunto": "Notícia anônima",
+  "dificuldade": 5,
+  "raciocinio": "Anônima → verifica primeiro → depois instaura.",
+  "enunciado": "A notícia anônima de crime não autoriza, por si só, a instauração de inquérito policial, mas pode motivar diligências preliminares destinadas a verificar a procedência das informações, após as quais o procedimento poderá ser instaurado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A denúncia sem autor conhecido tem pouco valor sozinha, e a Constituição proíbe o anonimato na manifestação do pensamento. Por isso, STF e STJ exigem uma checagem simples antes de instaurar o inquérito. É a chamada verificação da procedência das informações (CPP, art. 5º, § 3º). Confirmados indícios mínimos, o delegado instaura o inquérito.",
+  "pegadinha": "Ir para um dos extremos: achar que a denúncia anônima basta ou que não serve para nada.",
+  "conhecimento": "CPP, art. 5º, § 3º, e jurisprudência do STF sobre notícia anônima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Investigação criminal",
+  "subassunto": "Investigação pelo Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Investigar, o MP pode. Presidir inquérito policial, só o delegado.",
+  "enunciado": "O Ministério Público dispõe de competência para promover, por autoridade própria, investigações de natureza penal, respeitados os direitos do investigado e as prerrogativas dos advogados, sem que isso lhe permita presidir inquérito policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF decidiu que o Ministério Público pode investigar crimes por conta própria, em prazo razoável e com controle do Judiciário (RE 593.727, Tema 184). Ele usa um procedimento próprio, o procedimento investigatório criminal. Já o inquérito policial é presidido pelo delegado (Lei 12.830/2013, art. 2º, § 1º). São instrumentos diferentes.",
+  "pegadinha": "Confundir o poder de investigar com o de presidir o inquérito.",
+  "conhecimento": "RE 593.727 (STF) e Lei 12.830/2013, art. 2º, § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Características do inquérito",
+  "subassunto": "Suspeição da autoridade policial",
+  "dificuldade": 5,
+  "raciocinio": "Guarde em dupla: a parte não opõe, mas o delegado se declara.",
+  "enunciado": "Não se pode opor suspeição às autoridades policiais nos atos do inquérito, razão pela qual o delegado que tenha amizade íntima com o investigado não está obrigado a declarar-se suspeito, por tratar-se de procedimento meramente informativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As partes realmente não podem opor suspeição ao delegado nos atos do inquérito. Mas a mesma regra diz que a autoridade deve declarar-se suspeita quando houver motivo legal (CPP, art. 107). Amizade íntima é um desses motivos. Ou seja, o dever existe, só não há o instrumento da exceção para a parte.",
+  "pegadinha": "A primeira parte copia a lei; a conclusão nega a segunda metade do mesmo artigo.",
+  "conhecimento": "CPP, art. 107.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Requisição de dados",
+  "subassunto": "Tráfico de pessoas e crimes semelhantes",
+  "dificuldade": 5,
+  "raciocinio": "Vítima em perigo pede prazo curto. 24 horas para os dados cadastrais.",
+  "enunciado": "Na investigação de tráfico de pessoas, o delegado de polícia poderá requisitar, de órgãos públicos e de empresas privadas, dados cadastrais da vítima ou de suspeitos, sem ordem judicial, devendo a requisição ser atendida no prazo de setenta e duas horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A requisição direta de dados cadastrais existe para crimes como sequestro, redução a condição análoga à de escravo, tráfico de pessoas, extorsão com restrição da liberdade, extorsão mediante sequestro e envio ilegal de criança ao exterior (CPP, art. 13-A). O prazo para resposta é de 24 horas, e não de 72. A urgência se explica: a vítima pode estar em poder dos criminosos.",
+  "pegadinha": "Errar só no número, com todo o resto certo.",
+  "conhecimento": "CPP, art. 13-A, caput e parágrafo único: 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Requisição de dados",
+  "subassunto": "Localização da vítima em curso",
+  "dificuldade": 5,
+  "raciocinio": "Dados cadastrais: direto, 24 horas. Localização: juiz, e depois de 12 horas de silêncio, direto.",
+  "enunciado": "Para localizar vítima de tráfico de pessoas, o delegado poderá requisitar às empresas de telecomunicações, mediante autorização judicial, os meios técnicos adequados, e, se o juiz não se manifestar em doze horas, fará a requisição diretamente, com imediata comunicação a ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando é preciso localizar a vítima ou os suspeitos pelo sinal do aparelho, a regra é pedir autorização do juiz (CPP, art. 13-B). Se não houver manifestação judicial em 12 horas, a autoridade requisita direto às empresas. Nesse caso, deve comunicar imediatamente o juiz (§ 4º). O sinal serve para posição, e não dá acesso ao conteúdo das conversas.",
+  "pegadinha": "Achar que a requisição sem ordem judicial seria sempre ilegal.",
+  "conhecimento": "CPP, art. 13-B, caput e § 4º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Ministério Público",
+  "subassunto": "Participação na investigação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o papel de cada um: promotor acusa, juiz julga. A trava da investigação é para quem julga.",
+  "enunciado": "O membro do Ministério Público que tenha participado da fase investigatória, acompanhando diligências e oitivas no inquérito, fica impedido de oferecer a denúncia, em razão do comprometimento de sua imparcialidade como titular da ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 234 do STJ diz o contrário: participar da investigação criminal não torna o membro do Ministério Público suspeito nem impedido de oferecer a denúncia. Ele é parte no processo e acusa, portanto pode se envolver com a coleta das provas. Quem não pode se comprometer com a investigação é o juiz.",
+  "pegadinha": "Aplicar ao promotor a regra de afastamento pensada para o juiz.",
+  "conhecimento": "Súmula 234 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Sigilo do inquérito",
+  "subassunto": "Acesso do advogado",
+  "dificuldade": 5,
+  "raciocinio": "Já documentado: acesso. Em andamento e não documentado: pode haver limite.",
+  "enunciado": "O advogado pode examinar, mesmo sem procuração, autos de investigação findos ou em andamento não sujeitos a sigilo, mas a autoridade poderá limitar o acesso a diligências em andamento ainda não documentadas, quando houver risco à sua eficácia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Estatuto da Advocacia permite examinar e copiar autos de investigação mesmo sem procuração (Lei 8.906/1994, art. 7º, XIV). Se os autos estiverem em sigilo, a procuração passa a ser necessária (§ 10). A autoridade pode separar diligências em curso ainda não documentadas, para não frustrar o resultado (§ 11). A Súmula Vinculante 14 garante o acesso ao que já foi documentado.",
+  "pegadinha": "Exigir procuração em qualquer caso ou negar que o delegado possa limitar o acesso.",
+  "conhecimento": "Lei 8.906/1994, art. 7º, XIV, §§ 10 e 11; Súmula Vinculante 14.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Arquivamento",
+  "subassunto": "Discordância da vítima",
+  "dificuldade": 5,
+  "raciocinio": "Arquivamento e vítima: 30 dias para pedir revisão.",
+  "enunciado": "Comunicada do arquivamento do inquérito e não concordando com ele, a vítima poderá, no prazo de quinze dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a lei orgânica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A vítima ou seu representante legal pode mesmo pedir a revisão do arquivamento dentro do próprio Ministério Público. O prazo, porém, é de 30 dias, contados do recebimento da comunicação (CPP, art. 28, § 1º). Todo o resto do item está correto. Nos crimes contra a União, os Estados e os Municípios, o pedido cabe à chefia do órgão de representação judicial (§ 2º).",
+  "pegadinha": "O prazo de 15 dias parece familiar, porque aparece em outros pontos do CPP.",
+  "conhecimento": "CPP, art. 28, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Arquivamento",
+  "subassunto": "Reabertura das investigações",
+  "dificuldade": 5,
+  "raciocinio": "Faltou prova: pode voltar. Não é crime: acabou.",
+  "enunciado": "Arquivado o inquérito por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se tiver notícia de outras provas, possibilidade que não existe quando o arquivamento se funda na atipicidade do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O arquivamento por falta de provas não é definitivo. Surgindo notícia de outras provas, a polícia pode voltar a investigar (CPP, art. 18), e a ação só começa com provas novas (Súmula 524 do STF). Já o arquivamento por atipicidade reconhece que o fato não é crime. Para o STF, essa decisão faz coisa julgada material e impede a reabertura.",
+  "pegadinha": "Tratar todos os arquivamentos como se tivessem o mesmo efeito.",
+  "conhecimento": "CPP, art. 18; Súmula 524 do STF; coisa julgada material na atipicidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Controle judicial",
+  "subassunto": "Autoridade coatora no habeas corpus",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte “de quem partiu a decisão?”. A coatora é quem decidiu, não quem cumpriu.",
+  "enunciado": "Instaurado inquérito por requisição do Ministério Público, o habeas corpus que vise ao seu trancamento, por falta de justa causa, indicará como autoridade coatora o delegado de polícia que o instaurou, já que é ele quem preside a investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O delegado preside o inquérito, mas nesse caso apenas cumpriu uma requisição. Quem deu causa ao constrangimento foi o membro do Ministério Público que requisitou a instauração. Por isso, ele é a autoridade coatora, e o habeas corpus será julgado pelo tribunal competente. Se o inquérito fosse instaurado por decisão do próprio delegado, a resposta mudaria.",
+  "pegadinha": "Olhar só para quem assinou a portaria, e não para quem deu a ordem.",
+  "conhecimento": "Jurisprudência dos tribunais superiores: requisição do MP define a autoridade coatora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x01-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Características do inquérito",
+  "subassunto": "Efeito dos vícios",
+  "dificuldade": 5,
+  "raciocinio": "Separe dois planos: o ato viciado cai, o processo em regra continua.",
+  "enunciado": "Por ser procedimento de natureza administrativa, eventuais vícios do inquérito policial não contaminam, em regra, a ação penal dele decorrente, embora possam acarretar a invalidade do próprio ato irregular, como o relaxamento de prisão em flagrante ilegal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inquérito é peça de informação, anterior ao processo. Uma irregularidade nele não anula automaticamente a ação penal. Mas o ato defeituoso perde o valor: uma prisão em flagrante ilegal deve ser relaxada pelo juiz (CF, art. 5º, LXV). A exceção importante é a prova ilícita, que precisa sair do processo junto com as derivadas (CPP, art. 157).",
+  "pegadinha": "Pensar que, se não contamina o processo, o vício não tem efeito nenhum.",
+  "conhecimento": "Natureza administrativa do inquérito; CF, art. 5º, LXV; CPP, art. 157.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-01",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova ilícita",
+  "subassunto": "Fonte independente",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a polícia chegaria à prova sem a ilicitude. Se sim, ela pode ficar.",
+  "enunciado": "São inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras ou quando as derivadas puderem ser obtidas por fonte independente das primeiras, caso em que poderão permanecer no processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A prova que nasce de uma ilícita também é contaminada. É a teoria dos frutos da árvore envenenada (CPP, art. 157, § 1º). A própria lei abre duas saídas: quando não há ligação entre as provas e quando a segunda poderia ser obtida por fonte independente. Fonte independente é a que, seguindo os passos normais da investigação, levaria ao mesmo fato (§ 2º).",
+  "pegadinha": "Considerar a contaminação absoluta, sem as duas ressalvas da lei.",
+  "conhecimento": "CPP, art. 157, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-02",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Recipiente e lacre",
+  "dificuldade": 5,
+  "raciocinio": "Cadeia de custódia é história completa. Nada que conte essa história é jogado fora.",
+  "enunciado": "O recipiente com o vestígio só poderá ser aberto pelo perito que fará a análise e, motivadamente, por pessoa autorizada, devendo-se registrar em ficha de acompanhamento o nome do responsável e, após a utilização de novo lacre, descartar o lacre rompido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei limita mesmo quem pode abrir o recipiente e exige o registro de nome, matrícula, data, local e finalidade, além do novo lacre (CPP, art. 158-D, §§ 3º e 4º). Mas o lacre rompido não vai para o lixo. Ele deve ser colocado dentro do novo recipiente (§ 5º). Assim, fica provado cada momento em que a embalagem foi aberta.",
+  "pegadinha": "O “descartar” parece lógico, porque o lacre antigo já não fecha nada.",
+  "conhecimento": "CPP, art. 158-D, §§ 3º a 5º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-03",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Perícia oficial",
+  "subassunto": "Esclarecimentos do perito",
+  "dificuldade": 5,
+  "raciocinio": "Perícia e prazo de 10 dias andam juntos: o laudo também é feito em até 10 dias (art. 160).",
+  "enunciado": "Durante o curso do processo, as partes podem requerer a oitiva dos peritos para esclarecerem a prova ou responderem a quesitos, desde que o mandado de intimação e as questões sejam encaminhados com antecedência mínima de cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As partes podem mesmo pedir que o perito explique o laudo ou responda a perguntas. A antecedência mínima, porém, é de 10 dias (CPP, art. 159, § 5º, I). Esse tempo permite ao perito estudar as questões. Ele também pode responder por escrito, em laudo complementar.",
+  "pegadinha": "Errar só no número, com a regra toda correta.",
+  "conhecimento": "CPP, art. 159, § 5º, I: antecedência mínima de 10 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-04",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório",
+  "subassunto": "Efeito do silêncio",
+  "dificuldade": 5,
+  "raciocinio": "Se o exercício de um direito trouxesse prejuízo, não seria direito. O silêncio é neutro.",
+  "enunciado": "O silêncio do acusado no interrogatório não importará em confissão, mas poderá ser considerado pelo juiz, em conjunto com as demais provas, como elemento desfavorável na formação do seu convencimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O começo está certo: calar não é confessar. O erro está em usar o silêncio contra o acusado. A lei diz que o silêncio não pode ser interpretado em prejuízo da defesa (CPP, art. 186, parágrafo único). O art. 198 do CPP ainda traz a ideia antiga, mas essa parte não vale diante do direito ao silêncio da Constituição (art. 5º, LXIII).",
+  "pegadinha": "O texto do art. 198 continua escrito no CPP e engana quem decora a lei seca.",
+  "conhecimento": "CPP, art. 186, parágrafo único; CF, art. 5º, LXIII.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-05",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Perguntas em audiência",
+  "dificuldade": 5,
+  "raciocinio": "Ordem: partes perguntam, juiz filtra, juiz complementa no fim.",
+  "enunciado": "Na audiência, as perguntas serão formuladas pelas partes diretamente à testemunha, cabendo ao juiz não admitir as que possam induzir a resposta e complementar a inquirição sobre os pontos não esclarecidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CPP adota a pergunta direta das partes à testemunha, sem passar pelo juiz (art. 212). O juiz barra perguntas que induzem a resposta, que não têm relação com a causa ou que repetem outra já respondida. Depois das partes, pode complementar a inquirição sobre o que não ficou claro (parágrafo único). O papel dele é de controle e de complemento.",
+  "pegadinha": "Lembrar do sistema antigo, em que todas as perguntas passavam pelo juiz.",
+  "conhecimento": "CPP, art. 212, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-06",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Presença do réu na audiência",
+  "dificuldade": 5,
+  "raciocinio": "Entre duas saídas, a lei começa pela que menos restringe a defesa: o vídeo.",
+  "enunciado": "Se a presença do réu puder causar temor à vítima, de modo a prejudicar a verdade do depoimento, o juiz determinará a retirada dele da sala, com a permanência do defensor, e, somente se isso for inviável, fará a inquirição por videoconferência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei coloca as medidas na ordem inversa. Primeiro, o juiz faz a inquirição por videoconferência. Só se ela for impossível, determina a retirada do réu, com a presença do defensor (CPP, art. 217). Assim, o réu continua acompanhando o ato sempre que houver como. A medida e os motivos devem constar do termo.",
+  "pegadinha": "As duas medidas estão corretas; o erro é só a ordem entre elas.",
+  "conhecimento": "CPP, art. 217, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-07",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Autoridades com prerrogativa",
+  "dificuldade": 5,
+  "raciocinio": "Por escrito: só o topo dos três Poderes da União. Ajustar data: lista bem maior.",
+  "enunciado": "Governador de Estado arrolado como testemunha será inquirido em local, dia e hora previamente ajustados entre ele e o juiz, mas não dispõe da opção de depor por escrito, conferida pela lei ao Presidente da República e ao presidente do Senado Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São dois privilégios diferentes. O primeiro é combinar com o juiz o local, o dia e a hora, e nele está o governador (CPP, art. 221). O segundo é depor por escrito, e vale só para o Presidente e o Vice-Presidente da República e para os presidentes do Senado, da Câmara e do STF (§ 1º). Governador fica apenas com o primeiro.",
+  "pegadinha": "Estender o depoimento por escrito a todas as autoridades do artigo.",
+  "conhecimento": "CPP, art. 221, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-08",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Carta precatória",
+  "dificuldade": 5,
+  "raciocinio": "Intimou da expedição? A defesa já sabe e deve acompanhar. Não intimou da expedição? Aí há nulidade relativa (Súmula 155 do STF).",
+  "enunciado": "A expedição de carta precatória para a oitiva de testemunha não suspende a instrução criminal, e, intimada a defesa dessa expedição, torna-se desnecessária a sua intimação da data da audiência no juízo deprecado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A testemunha que mora fora da jurisdição é ouvida pelo juiz do lugar onde reside, por carta precatória (CPP, art. 222). A expedição não para o processo (§ 1º). As partes precisam ser intimadas da expedição. Feito isso, a Súmula 273 do STJ dispensa a intimação da data da audiência no outro juízo: cabe à defesa acompanhar.",
+  "pegadinha": "Achar que a falta de intimação da data anularia sempre o ato.",
+  "conhecimento": "CPP, art. 222, § 1º; Súmula 273 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-09",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Reconhecimento de pessoas",
+  "subassunto": "Efeitos do ato inválido",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecimento viciado vale zero. As provas independentes continuam de pé.",
+  "enunciado": "Segundo o STJ, o reconhecimento feito sem as formalidades legais é inválido e não pode embasar nem mesmo a prisão preventiva, o que não impede o juiz de se convencer da autoria por provas independentes do ato viciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ firmou que as regras do art. 226 do CPP são obrigatórias, na polícia e em juízo (Tema 1.258). O reconhecimento inválido não serve para condenar, nem para decisões que exigem menos prova, como a preventiva ou o recebimento da denúncia. Mas o processo não morre por isso. Se houver provas que não dependem do reconhecimento viciado, o juiz pode se basear nelas.",
+  "pegadinha": "Pensar que as formalidades são simples recomendação, como se dizia antes.",
+  "conhecimento": "CPP, art. 226; STJ, Tema 1.258.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-10",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Busca pessoal",
+  "subassunto": "Busca em veículo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte para que serve o veículo. Transporte: busca pessoal. Moradia: busca domiciliar.",
+  "enunciado": "A busca em veículo automotor equipara-se, em regra, à busca pessoal e prescinde de mandado judicial quando houver fundada suspeita apoiada em elementos objetivos, ressalvado o veículo destinado à habitação, protegido pela inviolabilidade domiciliar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O carro não é casa, então a revista nele segue as regras da busca pessoal (CPP, arts. 240, § 2º, e 244). Não é preciso mandado, mas é preciso fundada suspeita, com dados concretos. O trailer ou o motor-home usado como moradia é diferente: ele recebe a proteção da casa (CF, art. 5º, XI). Nele, vale a regra da busca domiciliar.",
+  "pegadinha": "Responder sem notar a ressalva, que está correta.",
+  "conhecimento": "CPP, arts. 240, § 2º, e 244; CF, art. 5º, XI.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-11",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Busca e apreensão",
+  "subassunto": "Seguimento em outra jurisdição",
+  "dificuldade": 5,
+  "raciocinio": "Perseguição não espera. A lei deu as duas opções: antes ou após.",
+  "enunciado": "Os agentes da autoridade podem penetrar em território de outro Estado quando, para o fim de apreensão, forem no seguimento de pessoa ou coisa, devendo, em qualquer caso, apresentar-se à autoridade local antes da realização da diligência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ingresso em outro Estado é permitido no seguimento de pessoa ou coisa. A apresentação à autoridade local pode ocorrer antes ou depois da diligência, conforme a urgência (CPP, art. 250). Exigir sempre a apresentação prévia poderia frustrar a perseguição. Por isso, o “em qualquer caso, antes” contraria a lei.",
+  "pegadinha": "A apresentação é obrigatória; só o momento varia.",
+  "conhecimento": "CPP, art. 250, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x02-12",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Busca pessoal",
+  "subassunto": "Conceito de fundada suspeita",
+  "dificuldade": 5,
+  "raciocinio": "Teste: dá para escrever no boletim o fato concreto que gerou a suspeita? Se não dá, não é fundada.",
+  "enunciado": "A busca pessoal independe de mandado quando houver fundada suspeita de posse de arma proibida, requisito que se satisfaz, segundo os tribunais superiores, com a intuição do policial experiente ou com o simples nervosismo do abordado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dispensa do mandado está na lei (CPP, art. 244). Mas a fundada suspeita exige dados concretos e objetivos, que possam ser descritos e conferidos depois. O STF já afastou a suspeita baseada só em impressão pessoal (HC 81.305), e o STJ segue a mesma linha (RHC 158.580). Intuição ou nervosismo, sozinhos, não bastam.",
+  "pegadinha": "Valorizar a experiência do policial como se ela substituísse o dado objetivo.",
+  "conhecimento": "CPP, art. 244; HC 81.305 (STF) e RHC 158.580 (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cumprimento do mandado",
+  "subassunto": "Réu escondido em casa à noite",
+  "dificuldade": 5,
+  "raciocinio": "Ordem judicial + casa = só de dia. À noite, cerca-se a casa e espera-se.",
+  "enunciado": "Se o executor do mandado verificar, com segurança, que o réu se encontra em casa alheia e o morador, intimado, não o entregar, convocará duas testemunhas e entrará à força, arrombando as portas, inclusive à noite, por estar amparado em ordem judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A entrada à força, com duas testemunhas, só vale durante o dia. À noite, depois de intimar o morador, o executor manda guardar todas as saídas e espera amanhecer para arrombar as portas (CPP, art. 293). A Constituição também só permite cumprir ordem judicial na casa durante o dia (art. 5º, XI). O morador que se recusa é levado à autoridade.",
+  "pegadinha": "Supor que a ordem judicial autoriza a entrada a qualquer hora.",
+  "conhecimento": "CPP, art. 293; CF, art. 5º, XI.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cumprimento do mandado",
+  "subassunto": "Mandado sem registro no CNJ",
+  "dificuldade": 5,
+  "raciocinio": "O registro facilita o cumprimento. Quem manda prender é a decisão do juiz.",
+  "enunciado": "Qualquer agente policial poderá efetuar a prisão decretada, ainda que o mandado não esteja registrado no banco de dados do Conselho Nacional de Justiça, desde que averigue a autenticidade da ordem e comunique a prisão ao juiz que a decretou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O juiz deve registrar o mandado no banco nacional, e com o registro a prisão pode ser feita em qualquer lugar do País (CPP, art. 289-A, § 1º). Faltando o registro, a ordem continua válida. O policial toma cuidados para confirmar que ela é verdadeira e comunica o juiz (§ 2º). Depois, o juiz providencia o registro que faltava.",
+  "pegadinha": "Achar que o registro é condição de validade da prisão.",
+  "conhecimento": "CPP, art. 289-A, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão especial",
+  "subassunto": "Diploma de curso superior",
+  "dificuldade": 5,
+  "raciocinio": "Cargo ou função pode justificar proteção. Diploma, sozinho, não.",
+  "enunciado": "A prisão especial, que consiste exclusivamente no recolhimento em local distinto da prisão comum, é assegurada, até a condenação definitiva, aos diplomados em curso superior, previsão que o STF reputou compatível com a Constituição Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O conceito de prisão especial está correto (CPP, art. 295, § 1º). O erro está no final: o STF decidiu que a prisão especial só por ter diploma não foi recepcionada pela Constituição (ADPF 334). O grau de estudo não justifica tratamento melhor na prisão. O inciso ainda aparece escrito no CPP, mas não se aplica.",
+  "pegadinha": "O texto do art. 295, VII, continua na lei e confunde quem não conhece a decisão.",
+  "conhecimento": "CPP, art. 295, VII e § 1º; ADPF 334 (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cumprimento da prisão",
+  "subassunto": "Perseguição em outra comarca",
+  "dificuldade": 5,
+  "raciocinio": "O que quebra a perseguição é parar, não é deixar de enxergar.",
+  "enunciado": "Perseguido o réu, que passa ao território de outra comarca, o executor poderá prendê-lo onde o alcançar, apresentando-o imediatamente à autoridade local, e a perseguição não se descaracteriza por tê-lo perdido de vista, se não houve interrupção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O limite da comarca não protege quem foge. O executor prende onde alcançar e apresenta o preso à autoridade do lugar, que lavra o auto, se for o caso, e cuida da remoção (CPP, art. 290). A lei considera em perseguição quem avistou o réu e seguiu sem interrupção, mesmo que depois o perca de vista (§ 1º, “a”). Também vale seguir no encalço por informações confiáveis (“b”).",
+  "pegadinha": "Pensar que perder o réu de vista encerra a perseguição.",
+  "conhecimento": "CPP, art. 290, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Flagrante",
+  "subassunto": "Ação controlada",
+  "dificuldade": 5,
+  "raciocinio": "Organização: comunica. Drogas: autoriza, com o MP ouvido.",
+  "enunciado": "O retardamento da intervenção policial depende de prévia autorização judicial na apuração de organização criminosa, ao passo que, no tráfico de drogas, basta a prévia comunicação ao juiz competente, que poderá estabelecer os limites da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O item trocou as duas leis. Na organização criminosa, a ação controlada é previamente comunicada ao juiz, que pode fixar limites (Lei 12.850/2013, art. 8º, § 1º). Na Lei de Drogas, a não atuação policial exige autorização judicial, ouvido o Ministério Público (Lei 11.343/2006, art. 53, II). As duas servem para prender no momento mais útil à prova.",
+  "pegadinha": "As duas exigências existem; o erro é só a troca entre elas.",
+  "conhecimento": "Lei 12.850/2013, art. 8º, § 1º; Lei 11.343/2006, art. 53, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Flagrante",
+  "subassunto": "Agente policial disfarçado",
+  "dificuldade": 5,
+  "raciocinio": "A pergunta é “o crime já existia antes do policial?”. Se sim, o flagrante é válido.",
+  "enunciado": "A venda de drogas a agente policial disfarçado não configura crime impossível por flagrante preparado quando presentes elementos probatórios razoáveis de conduta criminal preexistente, hipótese em que o vendedor responde por tráfico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No flagrante preparado, a polícia provoca o crime e impede a consumação, e por isso não há crime (Súmula 145 do STF). A Lei de Drogas criou figura diferente: quem vende a policial disfarçado responde por tráfico, se já havia indícios razoáveis de que ele praticava o crime antes (art. 33, § 1º, IV). O policial, aqui, não criou a vontade de vender. Ele apenas a revelou.",
+  "pegadinha": "Aplicar a Súmula 145 sem notar a conduta criminosa que já existia.",
+  "conhecimento": "Lei 11.343/2006, art. 33, § 1º, IV; Súmula 145 do STF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Imunidades",
+  "subassunto": "Prisão de parlamentar federal",
+  "dificuldade": 5,
+  "raciocinio": "Prisão de parlamentar: flagrante inafiançável, 24 horas, maioria dos membros.",
+  "enunciado": "Desde a expedição do diploma, o parlamentar federal só poderá ser preso em flagrante de crime inafiançável, caso em que os autos serão remetidos em 24 horas à Casa respectiva, que resolverá sobre a prisão pelo voto de dois terços de seus membros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quase tudo está certo: a proteção começa com a diplomação, a exceção é o flagrante de crime inafiançável e a remessa é em 24 horas. O erro é o quórum. A Casa decide pelo voto da maioria de seus membros, ou seja, maioria absoluta (CF, art. 53, § 2º). Dois terços não é o quórum previsto para esse caso.",
+  "pegadinha": "O quórum de dois terços é conhecido, porque aparece na instauração de processo contra o Presidente da República.",
+  "conhecimento": "CF, art. 53, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Imunidades",
+  "subassunto": "Situação do vereador",
+  "dificuldade": 5,
+  "raciocinio": "Vereador: fala protegida dentro do município. Liberdade, regra comum.",
+  "enunciado": "O vereador é inviolável por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do município, mas não dispõe da imunidade prisional conferida aos parlamentares federais, de modo que pode ser preso em flagrante de crime afiançável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição deu ao vereador só a proteção da palavra, e ainda com dois limites: exercício do mandato e território do município (art. 29, VIII). A regra que restringe a prisão é dos deputados e senadores (art. 53, § 2º) e se estende aos deputados estaduais (art. 27, § 1º). Por isso, o vereador pode ser preso em flagrante como qualquer pessoa.",
+  "pegadinha": "Estender ao vereador todas as imunidades do Legislativo federal.",
+  "conhecimento": "CF, arts. 27, § 1º, 29, VIII, e 53, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Flagrante",
+  "subassunto": "Apresentação espontânea",
+  "dificuldade": 5,
+  "raciocinio": "Flagrante olha para o momento da captura. Preventiva olha para o risco da liberdade.",
+  "enunciado": "A apresentação espontânea do autor do fato à autoridade policial, sem que houvesse perseguição em curso, impede a prisão em flagrante e, por demonstrar ausência de intenção de fuga, obsta também a decretação da prisão preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: quem se apresenta por vontade própria, sem perseguição, não se encaixa em nenhuma hipótese de flagrante (CPP, art. 302). Mas a preventiva tem requisitos próprios (arts. 312 e 313). Ela pode ser decretada, por exemplo, para proteger a ordem pública ou a instrução. O risco de fuga é apenas um dos motivos possíveis.",
+  "pegadinha": "Ligar a preventiva só ao risco de fuga.",
+  "conhecimento": "CPP, arts. 302, 312 e 313.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Aferição da periculosidade",
+  "dificuldade": 5,
+  "raciocinio": "Para aumentar a pena-base, inquérito em curso não serve. Para medir risco na preventiva, pode servir.",
+  "enunciado": "Na decretação da preventiva, o receio de reiteração delitiva pode apoiar-se na existência de outros inquéritos e ações penais em curso, sendo vedada, contudo, a decisão fundada em alegações de gravidade abstrata do delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.272/2025 listou critérios para medir a periculosidade. Um deles é o fundado receio de que a pessoa volte a praticar crimes, inclusive pela existência de outros inquéritos e ações em curso (CPP, art. 312, § 3º, IV). A mesma lei proíbe a preventiva baseada só na gravidade abstrata do crime (§ 4º). É preciso mostrar o risco concreto daquele caso.",
+  "pegadinha": "Achar que inquérito em curso nunca pode ser levado em conta, confundindo com a regra da pena (Súmula 444 do STJ).",
+  "conhecimento": "CPP, art. 312, §§ 3º, IV, e 4º, com a Lei 15.272/2025.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão e perfil genético",
+  "subassunto": "Crimes contra a dignidade sexual",
+  "dificuldade": 5,
+  "raciocinio": "Crime sexual + entrada no presídio = coleta, com ou sem condenação.",
+  "enunciado": "A identificação do perfil genético, mediante extração de DNA, é obrigatória, no ingresso no estabelecimento prisional, para o condenado por crime contra a dignidade sexual, mas não alcança o investigado por esse crime preso cautelarmente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei alcança os dois: o condenado e também o investigado por crime contra a dignidade sexual, quando preso cautelarmente (CPP, art. 300-A, incluído pela Lei 15.280/2025). A coleta é feita na entrada do estabelecimento prisional, por técnica adequada e indolor. Antes dessa mudança, a obrigação estava ligada à condenação, e daí vem a confusão.",
+  "pegadinha": "Raciocinar com a regra antiga, que só olhava para o condenado.",
+  "conhecimento": "CPP, art. 300-A (Lei 15.280/2025).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x03-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Dúvida sobre a identidade civil",
+  "dificuldade": 5,
+  "raciocinio": "A prisão dura o tempo do seu motivo. Acabou a dúvida, acabou a prisão.",
+  "enunciado": "Admite-se a preventiva de pessoa sobre cuja identidade civil haja dúvida e que não forneça elementos para esclarecê-la, impondo-se a soltura imediata após a identificação, salvo se outra hipótese recomendar a manutenção da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É uma hipótese especial de preventiva (CPP, art. 313, § 1º). Sem saber quem é a pessoa, o Estado não consegue conduzir o processo com segurança. Resolvida a dúvida, o motivo da prisão desaparece, e ela deve ser solta na hora. Só continua presa se houver outro fundamento legal para isso.",
+  "pegadinha": "Estranhar a soltura “imediata” ou esquecer a ressalva final, que está na lei.",
+  "conhecimento": "CPP, art. 313, § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-01",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Criminalística",
+  "subassunto": "Vestígio e indício",
+  "dificuldade": 5,
+  "raciocinio": "Vestígio se recolhe. Indício se conclui.",
+  "enunciado": "Vestígio é todo objeto ou material bruto, visível ou latente, constatado ou recolhido, que se relaciona à infração penal; já o indício é a circunstância conhecida e provada que autoriza, por indução, concluir a existência de outra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vestígio é algo material, como uma mancha, um projétil ou uma digital, mesmo que não se veja a olho nu (CPP, art. 158-A, § 3º). O indício é um raciocínio: parte de um fato provado para chegar a outro (art. 239). Exemplo: encontrar a digital é vestígio; concluir que a pessoa esteve no local é trabalho de indício.",
+  "pegadinha": "Tratar as duas palavras como sinônimas ou excluir o vestígio latente, que não se vê.",
+  "conhecimento": "CPP, arts. 158-A, § 3º, e 239.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-02",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Ordem das etapas",
+  "dificuldade": 5,
+  "raciocinio": "Pense na foto: fotografa-se antes de mexer.",
+  "enunciado": "Na cadeia de custódia, recolhido o vestígio na etapa de coleta, passa-se à fixação, que consiste em sua descrição detalhada, podendo ser ilustrada por fotografias, filmagens ou croqui, mas sendo indispensável a descrição no laudo pericial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O conceito de fixação está correto, mas a ordem foi trocada. A fixação vem antes da coleta (CPP, art. 158-B, III e IV). Primeiro se registra o vestígio como ele está e onde está. Só depois se recolhe. Se a coleta viesse antes, a posição original estaria perdida.",
+  "pegadinha": "A definição certa faz o leitor esquecer de conferir a sequência.",
+  "conhecimento": "CPP, art. 158-B: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-03",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Quem faz a coleta",
+  "dificuldade": 5,
+  "raciocinio": "Na dúvida, lembre a palavra do artigo: “preferencialmente”.",
+  "enunciado": "A coleta dos vestígios deverá ser realizada por perito oficial, que os encaminhará à central de custódia, admitindo-se a coleta por outro agente público somente mediante autorização do juiz responsável pelo controle da investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei diz que a coleta será feita “preferencialmente” por perito oficial (CPP, art. 158-C). É preferência, não exclusividade. E nenhum artigo exige autorização do juiz para que outro agente recolha o vestígio quando não houver perito. O encaminhamento à central de custódia, esse sim, está correto.",
+  "pegadinha": "A autorização judicial parece um cuidado natural, mas não está na lei.",
+  "conhecimento": "CPP, art. 158-C, caput.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-04",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Local de crime",
+  "subassunto": "Remoção de vestígios e acidente de trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Crime comum: não mexe. Acidente que põe vidas em risco ou trava a via: pode remover e registra.",
+  "enunciado": "É vedada a remoção de vestígios do local de crime antes da liberação pelo perito responsável, o que não impede o agente policial de autorizar, em acidente de trânsito, a imediata remoção de feridos e de veículos que prejudiquem o tráfego.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra geral proíbe entrar no local isolado e retirar vestígios antes da liberação do perito, e a lei trata a conduta como fraude processual (CPP, art. 158-C, § 2º). O trânsito tem regra especial. A autoridade ou o agente que primeiro souber do acidente pode autorizar a remoção de feridos e de veículos que atrapalhem a via, mesmo sem exame do local (Lei 5.970/1973, art. 1º). Depois, registra tudo no boletim.",
+  "pegadinha": "Aplicar a proibição geral ao acidente que bloqueia a pista.",
+  "conhecimento": "CPP, art. 158-C, § 2º; Lei 5.970/1973, art. 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-05",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Início",
+  "dificuldade": 5,
+  "raciocinio": "Preservou ou detectou? Já começou. A coleta é só a quarta etapa.",
+  "enunciado": "O agente público que reconhecer um elemento como de potencial interesse para a prova pericial fica responsável por sua preservação, mas a cadeia de custódia só tem início com a chegada do perito oficial ao local e a coleta do vestígio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A responsabilidade do agente que reconhece o elemento está correta (CPP, art. 158-A, § 2º). O erro é o momento inicial. A cadeia começa com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais se detecte o vestígio (§ 1º). Portanto, o primeiro policial que chega e isola o local já iniciou a cadeia.",
+  "pegadinha": "Achar que a cadeia de custódia é assunto só do perito.",
+  "conhecimento": "CPP, art. 158-A, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-06",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Descarte do vestígio",
+  "dificuldade": 5,
+  "raciocinio": "Guarde a expressão da lei: autorização judicial, “quando pertinente”.",
+  "enunciado": "O descarte, última etapa da cadeia de custódia, é o procedimento referente à liberação do vestígio, respeitada a legislação vigente e exigida, em qualquer caso, a prévia autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O descarte é mesmo a última etapa e trata da liberação do vestígio. Mas a autorização do juiz só é exigida “quando pertinente” (CPP, art. 158-B, X). Há materiais cuja liberação segue apenas a legislação própria. O item transformou uma exigência eventual em regra absoluta.",
+  "pegadinha": "A exigência de juiz soa segura, e o leitor não percebe o “em qualquer caso”.",
+  "conhecimento": "CPP, art. 158-B, X.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-07",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Corpo de delito",
+  "subassunto": "Prioridade no exame",
+  "dificuldade": 5,
+  "raciocinio": "Prioridade para quem está mais vulnerável: mulher em violência doméstica, criança, adolescente, idoso e pessoa com deficiência.",
+  "enunciado": "Quando a infração deixar vestígios, o exame de corpo de delito não poderá ser suprido pela confissão do acusado e terá prioridade quando se tratar de crime que envolva violência contra idoso ou violência doméstica e familiar contra a mulher.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A confissão não substitui o exame quando há vestígios (CPP, art. 158). O parágrafo único dá prioridade a dois grupos. O primeiro é a violência doméstica e familiar contra a mulher. O segundo é a violência contra criança, adolescente, idoso ou pessoa com deficiência. O item citou uma hipótese de cada grupo.",
+  "pegadinha": "Lembrar só da violência doméstica e negar a prioridade ao idoso.",
+  "conhecimento": "CPP, art. 158, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-08",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Central de custódia sem espaço",
+  "dificuldade": 5,
+  "raciocinio": "Quem pede é a perícia. Quem determina é a autoridade policial ou a judiciária.",
+  "enunciado": "Realizada a perícia, o material será devolvido à central de custódia e, se esta não tiver condições de armazená-lo, a autoridade policial ou judiciária determinará o depósito em local diverso, mediante requerimento do diretor do órgão central de perícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois do exame, o material volta para a central de custódia e ali permanece (CPP, art. 158-F). Às vezes ele não cabe, como um caminhão ou uma grande carga. Nesse caso, a autoridade policial ou a judiciária define as condições do depósito em outro lugar. O pedido parte do diretor do órgão central de perícia oficial (parágrafo único).",
+  "pegadinha": "Pensar que só o juiz poderia autorizar a guarda em outro local.",
+  "conhecimento": "CPP, art. 158-F, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-09",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Perícia",
+  "subassunto": "Falta de perito oficial",
+  "dificuldade": 5,
+  "raciocinio": "Diploma superior é obrigatório. Ser da área é preferência.",
+  "enunciado": "Na falta de perito oficial, o exame será realizado por duas pessoas idôneas, com habilitação técnica relacionada à natureza do exame e portadoras de diploma de curso superior obtido obrigatoriamente na área específica da perícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O número de pessoas, a idoneidade, a habilitação técnica e o diploma superior estão corretos. O erro está no “obrigatoriamente”. A lei pede diploma de curso superior “preferencialmente” na área específica (CPP, art. 159, § 1º). Esses peritos também prestam compromisso de bem e fielmente desempenhar o encargo (§ 2º).",
+  "pegadinha": "Todos os requisitos existem; muda só a força de um deles.",
+  "conhecimento": "CPP, art. 159, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-10",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Local de crime",
+  "subassunto": "Local relacionado",
+  "dificuldade": 5,
+  "raciocinio": "Encostado no fato: mediato. Longe, mas ligado ao crime: relacionado.",
+  "enunciado": "O terreno em que se abandona o veículo usado na fuga, distante do ponto em que ocorreu o roubo e sem ligação geográfica com ele, constitui local relacionado, e não local mediato, que compreende as adjacências do ponto do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São três ideias. Local imediato é o ponto onde o fato ocorreu e onde se concentram os vestígios. Local mediato é a área vizinha, ligada fisicamente ao imediato. Local relacionado é outro lugar, sem contato geográfico, mas com vestígios ligados ao mesmo crime. O terreno do carro abandonado é o terceiro caso.",
+  "pegadinha": "Chamar de mediato qualquer lugar que não seja o ponto exato do crime.",
+  "conhecimento": "Criminalística: classificação do local quanto à área.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-11",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Criminalística",
+  "subassunto": "Vestígio forjado e ilusório",
+  "dificuldade": 5,
+  "raciocinio": "Procure a intenção. De propósito: forjado. Sem querer: ilusório.",
+  "enunciado": "A ponta de cigarro deixada, por descuido, pelo policial que isolava o local de crime é exemplo de vestígio forjado, uma vez que não guarda relação com a infração penal e pode induzir a erro o perito responsável pelo exame.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O vestígio forjado é colocado de propósito, para enganar a investigação. Quando o elemento está no local sem relação com o crime e sem intenção de ninguém, ele é chamado de ilusório. O cigarro caiu por descuido, logo é ilusório. Os dois podem confundir o perito, mas só o forjado tem intenção.",
+  "pegadinha": "A justificativa é verdadeira (pode induzir a erro), e isso esconde a falta da intenção.",
+  "conhecimento": "Criminalística: vestígio verdadeiro, ilusório e forjado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-x04-12",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Cadeia de custódia",
+  "subassunto": "Efeito da quebra",
+  "dificuldade": 5,
+  "raciocinio": "Quebrou a cadeia? Não é o fim automático. A pergunta é: ainda dá para confiar?",
+  "enunciado": "Segundo o STJ, a inobservância de regra da cadeia de custódia não acarreta, por si só, a inadmissibilidade da prova, cabendo ao juiz sopesar a irregularidade com os demais elementos dos autos, a fim de aferir se a prova é confiável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CPP criou as regras da cadeia de custódia, mas não disse o que acontece quando elas são descumpridas. O STJ definiu que a quebra não gera nulidade automática (HC 653.515). O juiz compara a falha com o restante das provas e decide se aquele material ainda merece confiança. Se não merecer, a prova não sustenta a condenação.",
+  "pegadinha": "Concluir que qualquer falha no lacre ou no registro derruba a prova.",
+  "conhecimento": "CPP, arts. 158-A a 158-F; HC 653.515 (STJ).",
   "origem": "inedita"
  },
  {
