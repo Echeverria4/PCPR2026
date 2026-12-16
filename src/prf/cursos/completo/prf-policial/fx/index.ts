@@ -2164,6 +2164,726 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-etica-x03-01",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Natureza e alcance do Decreto nº 1.171/1994",
+  "subassunto": "Natureza híbrida (autônomo e regulamentar) e âmbito de aplicação",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a natureza mista do decreto e verificar se o alcance abrange todos os Poderes da União ou só o Executivo.",
+  "enunciado": "O Decreto nº 1.171/1994 possui natureza mista, atuando como decreto regulamentar ao disciplinar a lealdade institucional já prevista em lei e como decreto autônomo quanto à organização administrativa, alcançando todos os servidores civis da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 1.171/1994 tem realmente caráter híbrido, fundamentado no art. 84, IV e VI, da Constituição Federal, sendo regulamentar no que detalha deveres já previstos na Lei nº 8.112/1990 (como a lealdade institucional) e autônomo quanto à organização administrativa. O erro está no trecho final, porque seu art. 1º restringe a aplicação aos servidores públicos civis do Poder Executivo federal. Assim, o decreto não alcança os servidores civis dos Poderes Legislativo e Judiciário da União.",
+  "pegadinha": "A primeira parte acerta uma classificação doutrinária difícil, escondendo no fim a extensão indevida a todos os Poderes da União.",
+  "conhecimento": "O Decreto nº 1.171/1994 tem natureza mista (regulamentar e autônoma), mas aplica-se exclusivamente aos servidores civis do Poder Executivo federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-02",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissão de Ética",
+  "subassunto": "Composição, mandatos e impedimento do dirigente máximo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem integra o quadro permanente apto a compor a Comissão de Ética e se o dirigente máximo pode ser membro.",
+  "enunciado": "Em órgão do Poder Executivo federal, servidor efetivo designado para cargo em comissão pode compor a Comissão de Ética para mandato não coincidente de três anos, mas é vedado ao dirigente máximo integrar o colegiado, ainda que pertença ao quadro permanente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 2º do Decreto nº 1.171/1994 e pelo art. 5º do Decreto nº 6.029/2007, os três membros titulares e três suplentes da Comissão de Ética são escolhidos no quadro permanente para mandatos não coincidentes de três anos. O servidor efetivo que ocupa cargo em comissão continua pertencendo ao quadro permanente, diferentemente do comissionado sem vínculo efetivo, podendo integrar o colegiado. Já o dirigente máximo não pode ser membro da comissão, mesmo sendo efetivo, pois compete a ele designar os integrantes e dar cumprimento às deliberações.",
+  "pegadinha": "Quem confunde cargo em comissão ocupado por servidor efetivo com comissionado sem vínculo efetivo tende a marcar o item como incorreto.",
+  "conhecimento": "Servidor do quadro permanente em cargo de confiança pode integrar a Comissão de Ética por mandato não coincidente de três anos, vedada a participação do dirigente máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-03",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissão de Ética",
+  "subassunto": "Entidades com atribuições delegadas e autonomia funcional",
+  "dificuldade": 5,
+  "raciocinio": "Checar a obrigatoriedade da comissão em entidades delegatárias e qual órgão dirime dúvidas sobre o Código de Ética.",
+  "enunciado": "A instituição de Comissão de Ética é obrigatória em entidade que exerça atribuições delegadas pelo poder público, mas o colegiado deve submeter dúvidas sobre a aplicação das normas do Código de Ética exclusivamente ao órgão jurídico da própria entidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do inciso XVI do Anexo do Decreto nº 1.171/1994, a criação da Comissão de Ética é obrigatória inclusive em órgãos ou entidades que exerçam atribuições delegadas pelo poder público. Contudo, a comissão atua com autonomia e não depende do órgão jurídico da entidade para interpretar o Código de Ética. Enquanto questões estritamente legais podem ser submetidas ao setor jurídico, dúvidas sobre a aplicação das normas do Código são dirimidas pela Comissão de Ética Pública (CEP), conforme o Decreto nº 6.029/2007.",
+  "pegadinha": "A obrigatoriedade correta para entidades delegatárias mascara a troca de competência entre o órgão jurídico e a Comissão de Ética Pública.",
+  "conhecimento": "Entidades com atribuições delegadas devem instituir Comissão de Ética, e dúvidas sobre a aplicação do Código são dirimidas pela Comissão de Ética Pública, não exclusivamente pelo jurídico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-04",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Moralidade como fator de legalidade e irrenunciabilidade do elemento ético",
+  "dificuldade": 5,
+  "raciocinio": "Checar a relação entre custeio tributário e moralidade no inciso IV e se há exceção ao elemento ético no inciso II.",
+  "enunciado": "Segundo o Decreto nº 1.171/1994, a moralidade administrativa erige-se em fator de legalidade em contrapartida ao custeio tributário da remuneração, inclusive pelo próprio servidor, que jamais pode desprezar o elemento ético de sua conduta, mesmo em casos urgentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso IV do Anexo do Decreto nº 1.171/1994 dispõe que a remuneração do servidor é custeada por tributos pagos direta ou indiretamente por todos, até por ele próprio, exigindo em contrapartida que a moralidade administrativa se integre ao Direito e se erija em fator de legalidade. Além disso, o inciso II determina que o servidor jamais poderá desprezar o elemento ético de sua conduta, decidindo principalmente entre o honesto e o desonesto. Nem mesmo situações de urgência autorizam afastar essa exigência.",
+  "pegadinha": "A palavra “jamais” e a expressão “fator de legalidade” fazem o candidato desconfiar de um item fiel à letra dos incisos II e IV.",
+  "conhecimento": "Pela contrapartida dos tributos pagos por todos, a moralidade integra-se ao Direito como fator de legalidade, sendo o elemento ético sempre irrenunciável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-05",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Esforço pela disciplina, negligência e imprudência",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o que o inciso IX chama de esforço pela disciplina do que o inciso XI classifica como negligência ou imprudência.",
+  "enunciado": "À luz do Decreto nº 1.171/1994, a cortesia, a boa vontade, o cuidado e o tempo dedicados ao serviço público caracterizam o esforço pela disciplina, ao passo que os repetidos erros, o descaso e o acúmulo de desvios configuram negligência, mas não imprudência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz fielmente o inciso IX do Anexo do Decreto nº 1.171/1994, que define o esforço pela disciplina pela cortesia, boa vontade, cuidado e tempo dedicados ao serviço. Porém, o inciso XI estabelece que o servidor deve prestar atenção às ordens legais para evitar conduta negligente e acrescenta que os repetidos erros, o descaso e o acúmulo de desvios caracterizam até mesmo imprudência no desempenho da função pública. Negar a caracterização de imprudência contraria a literalidade do dispositivo.",
+  "pegadinha": "Pelo senso comum jurídico, descaso parece apenas negligência, mas o inciso XI enquadra expressamente o acúmulo de desvios como imprudência.",
+  "conhecimento": "No Decreto nº 1.171/1994, a atenção às ordens legais evita negligência, e os repetidos erros, o descaso e o acúmulo de desvios caracterizam até mesmo imprudência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-06",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Ordens legais e ausência injustificada ao trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que o dever de obediência alcança apenas ordens legais e que toda ausência injustificada desmoraliza o serviço.",
+  "enunciado": "Pelo Decreto nº 1.171/1994, a obediência devida às determinações superiores restringe-se às ordens legais, e qualquer ausência injustificada do servidor ao local de trabalho constitui fator de desmoralização do serviço público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XI do Anexo do Decreto nº 1.171/1994 exige atenção às ordens legais dos superiores, o que se harmoniza com o art. 116, IV, da Lei nº 8.112/1990 ao excetuar ordens manifestamente ilegais. Já o inciso XII prevê de forma categórica que toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, conduzindo quase sempre à desordem nas relações humanas. Não se exige habitualidade para que a ausência injustificada tenha esse efeito ético.",
+  "pegadinha": "Os termos restritivos e absolutos “restringe-se” e “qualquer” levam muitos candidatos a suspeitar de erro, mas refletem exatamente os incisos XI e XII.",
+  "conhecimento": "O dever ético limita-se às ordens legais dos superiores, e toda ausência injustificada do local de trabalho é fator de desmoralização do serviço público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-07",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Prestação de contas e escolha mais vantajosa para o bem comum",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o destinatário da escolha mais vantajosa no inciso XIV, alínea c, além da vedação de retardar prestação de contas.",
+  "enunciado": "Conforme os deveres fundamentais do Decreto nº 1.171/1994, é vedado ao servidor retardar qualquer prestação de contas relativa à gestão a seu cargo, devendo sempre escolher, diante de duas opções, a mais vantajosa para a administração pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A alínea d do inciso XIV do Anexo do Decreto nº 1.171/1994 de fato impõe jamais retardar qualquer prestação de contas, condição essencial da gestão dos bens, direitos e serviços da coletividade. O erro está no trecho final, pois a alínea c determina que, diante de duas opções, o servidor deve escolher sempre a melhor e a mais vantajosa para o bem comum, e não para a administração pública. O interesse da coletividade prevalece sobre eventual conveniência restrita do aparato estatal.",
+  "pegadinha": "Trocar “bem comum” por “administração pública” soa natural ao leigo, mas contraria a redação expressa do inciso XIV, c.",
+  "conhecimento": "Entre duas opções, o servidor deve escolher sempre a melhor e mais vantajosa para o bem comum, nunca apenas para a administração pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-08",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Direito de greve e moderação nas prerrogativas funcionais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a greve é admitida com limites específicos no inciso XIV, j, e o grau de moderação exigido no inciso XIV, t.",
+  "enunciado": "A adesão a movimento grevista não caracteriza, por si só, infração ao Decreto nº 1.171/1994, desde que o servidor zele pelas exigências específicas da defesa da vida e da segurança coletiva, exercendo sempre com estrita moderação suas prerrogativas funcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O exercício do direito de greve não é considerado antiético pelo Decreto nº 1.171/1994, desde que o servidor cumpra o dever do inciso XIV, j, de zelar pelas exigências específicas da defesa da vida e da segurança coletiva. De igual modo, o inciso XIV, t, determina que o servidor exerça com estrita moderação as prerrogativas funcionais que lhe sejam atribuídas, sem contrariar os legítimos interesses dos usuários e jurisdicionados administrativos. Ambas as exigências constam expressamente na Seção II do Código.",
+  "pegadinha": "A palavra “sempre” e a permissão de greve no Código de Ética costumam induzir o candidato a marcar o item como incorreto.",
+  "conhecimento": "A greve é compatível com o Código de Ética se preservadas a defesa da vida e a segurança coletiva, devendo o servidor exercer suas prerrogativas com estrita moderação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-09",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Atualização normativa, fiscalização e divulgação do Código",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem tem o dever de divulgar a existência do Código de Ética aos integrantes da classe no inciso XIV, v.",
+  "enunciado": "Compete ao servidor manter-se atualizado com a legislação pertinente ao órgão e facilitar a fiscalização de seus atos por quem de direito, cabendo exclusivamente à Comissão de Ética, e não ao próprio servidor, divulgar a existência do Código aos integrantes de sua classe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As alíneas q e s do inciso XIV do Anexo do Decreto nº 1.171/1994 realmente impõem ao servidor manter-se atualizado com as instruções, normas de serviço e legislação do órgão e facilitar a fiscalização de todos os atos ou serviços por quem de direito. Contudo, a alínea v do mesmo inciso também atribui ao próprio servidor o dever fundamental de divulgar e informar a todos os integrantes de sua classe sobre a existência do Código de Ética, estimulando seu integral cumprimento. Essa tarefa, portanto, não é exclusiva da Comissão de Ética.",
+  "pegadinha": "Atribuir a divulgação do Código apenas à Comissão de Ética parece lógico institucionalmente, mas contraria o dever expresso do servidor no inciso XIV, v.",
+  "conhecimento": "Além de atualizar-se e facilitar a fiscalização, o próprio servidor tem o dever fundamental de divulgar o Código de Ética à sua classe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-10",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações ao servidor público",
+  "subassunto": "Uso do cargo para favorecimento e desvio de servidor para interesse particular",
+  "dificuldade": 5,
+  "raciocinio": "Analisar se as vedações do inciso XV, alíneas a e j, dependem da ocorrência de prejuízo ao erário ou ao serviço.",
+  "enunciado": "Caso uma chefia utilize suas influências funcionais para obter favorecimento a terceiro ou desvie subordinado para resolver assunto particular, a conduta prescinde de reprovação ética se não causar prejuízo ao erário nem ao andamento normal do setor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso XV do Anexo do Decreto nº 1.171/1994 veda expressamente usar o cargo, posição ou influências para obter qualquer favorecimento para si ou para outrem (alínea a), bem como desviar servidor público para atendimento a interesse particular (alínea j). Nenhuma dessas proibições exige prejuízo efetivo ao erário, a terceiros ou à rotina do setor para caracterizar falta ética. Mesmo sem dano material ou atraso no expediente, a conduta continua sujeita à reprovação ética.",
+  "pegadinha": "O termo “prescinde” (dispensa) somado à ausência de prejuízo financeiro tenta legitimar duas condutas vedadas de forma objetiva.",
+  "conhecimento": "Usar influências do cargo para favorecer terceiros e desviar servidor para interesse particular violam o Código de Ética independentemente de prejuízo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-11",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações ao servidor público",
+  "subassunto": "Tentativa de iludir usuário e interferência de simpatias pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a mera tentativa de iludir usuário já é vedada no inciso XV, i, e se simpatias pessoais também são vedadas no inciso XV, f.",
+  "enunciado": "Viola as vedações do Decreto nº 1.171/1994 o servidor que apenas tenta iludir usuário do serviço público, ainda que sem êxito, bem como aquele que permite que simpatias pessoais interfiram no trato com colegas hierarquicamente superiores ou inferiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XV, alínea i, do Anexo do Decreto nº 1.171/1994 proíbe iludir ou tentar iludir qualquer pessoa que necessite de atendimento em serviços públicos, punindo também a conduta tentada sem resultado. Além disso, a alínea f veda permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses pessoais interfiram no trato com o público, jurisdicionados ou colegas superiores ou inferiores. A imparcialidade proíbe tanto a hostilidade quanto o favorecimento movido por simpatia.",
+  "pegadinha": "A palavra “apenas” na tentativa sem êxito e a menção a “simpatias” (algo aparentemente positivo) levam o candidato desatento a julgar o item errado.",
+  "conhecimento": "O Código de Ética veda tanto tentar iludir usuário quanto permitir que simpatias ou antipatias pessoais interfiram nas relações funcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-12",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações ao servidor público",
+  "subassunto": "Sugestão de vantagem para influenciar outro servidor e empreendimento duvidoso",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar no inciso XV, g e p, se sugerir vantagem para familiar visando influenciar colega e ligar-se a empreendimento duvidoso violam o Código.",
+  "enunciado": "Incorre em vedação do Decreto nº 1.171/1994 o servidor que sugere vantagem de qualquer espécie para familiar seu a fim de influenciar outro servidor, assim como o que liga seu nome a empreendimento de cunho duvidoso, ainda que a atividade exercida seja lícita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A alínea g do inciso XV do Anexo do Decreto nº 1.171/1994 veda pleitear, solicitar, provocar, sugerir ou receber qualquer tipo de vantagem, para si, familiares ou terceiros, tanto para cumprir sua missão quanto para influenciar outro servidor para o mesmo fim. Já a alínea p proíbe exercer atividade profissional aética ou ligar o próprio nome a empreendimentos de cunho duvidoso. Mesmo que a atividade paralela não seja ilegal, a incompatibilidade com o interesse público e o caráter duvidoso configuram infração ética.",
+  "pegadinha": "A ausência de recebimento efetivo e a licitude da atividade paralela funcionam como iscas para fazer o candidato descartar a falta ética.",
+  "conhecimento": "É vedado ao servidor sugerir vantagem a familiar para influenciar colega e ligar seu nome a empreendimento duvidoso, ainda que a atividade seja lícita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-01",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Natureza jurídica do CCAAF",
+  "subassunto": "Compromisso moral e desvinculação de violação legal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o descumprimento do Código exige violação simultânea de lei para que a CEP aplique advertência ou censura ética.",
+  "enunciado": "O Código de Conduta da Alta Administração Federal configura compromisso moral com o Chefe de Governo, cuja transgressão pressupõe violação simultânea de norma legal para legitimar a aplicação de advertência ou censura ética pela CEP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Exposição de Motivos nº 37/2000 define o Código como um compromisso moral das altas autoridades com o Chefe de Governo, criado justamente para tratar desvios na zona cinzenta entre o interesse público e o privado. Por isso, a transgressão das suas regras não implica necessariamente violação de lei, mas descumprimento de padrões éticos qualitativos. Em consequência, a CEP pode aplicar as punições de caráter político previstas no art. 17, que são advertência e censura ética, mesmo sem infração legal simultânea.",
+  "pegadinha": "Misturar a natureza real de compromisso moral com a falsa exigência de ilegalidade simultânea para punir eticamente.",
+  "conhecimento": "A transgressão ao CCAAF independe de violação de norma legal e acarreta sanções de caráter político pela CEP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-02",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Finalidades e padrões éticos",
+  "subassunto": "Alcance às atividades privadas e preservação da reputação do gestor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os padrões éticos do art. 3º alcançam a vida privada e se proteger a imagem do gestor ético consta expressamente no art. 1º.",
+  "enunciado": "Os padrões de integridade, moralidade, clareza de posições e decoro do Código de Conduta da Alta Administração Federal estendem-se à relação entre atividades públicas e privadas, sendo finalidade expressa do normativo preservar a reputação do gestor que o observa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º do Código exige integridade, moralidade, clareza de posições e decoro no exercício das funções, mas seu parágrafo único estende esses padrões à relação entre atividades públicas e privadas para prevenir conflitos de interesses. Além disso, o art. 1º, inciso III, estabelece expressamente como finalidade preservar a imagem e a reputação do administrador público que cumpre as normas éticas. Assim, o Código funciona também como fator de segurança para o gestor honesto.",
+  "pegadinha": "Fazer parecer estranho que um código de conduta tenha como finalidade expressa proteger a própria reputação do administrador.",
+  "conhecimento": "Os padrões do art. 3º alcançam a interface público-privada e o art. 1º, III, inclui a proteção da imagem do gestor ético.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-03",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Conflito de interesses",
+  "subassunto": "Dispensa de dano patrimonial e de vantagem (trabalho voluntário)",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a Lei nº 12.813/2013 exige prejuízo ao erário ou remuneração para configurar conflito de interesses.",
+  "enunciado": "Dirigente federal que preste trabalho voluntário em entidade sem fins lucrativos do terceiro setor pode incorrer em conflito de interesses nos termos da Lei nº 12.813/2013, cuja caracterização independe de lesão ao patrimônio público ou de recebimento de qualquer vantagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 3º, inciso I, da Lei nº 12.813/2013, o conflito de interesses ocorre no confronto entre interesses públicos e privados capaz de comprometer o interesse coletivo ou influenciar de modo impróprio a função pública. O art. 4º, § 2º, da mesma lei determina que essa caracterização independe de lesão ao patrimônio público ou do recebimento de qualquer vantagem ou ganho pelo agente ou por terceiro. Por isso, até mesmo atividade voluntária sem fins lucrativos no terceiro setor precisa ser avaliada quanto ao risco de conflito.",
+  "pegadinha": "Induzir o candidato a achar que trabalho voluntário sem lucro nem prejuízo financeiro nunca pode gerar conflito de interesses.",
+  "conhecimento": "Na Lei nº 12.813/2013, o conflito de interesses prescinde de dano ao erário e de vantagem econômica, alcançando trabalho voluntário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-04",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Gestão patrimonial e sigilo",
+  "subassunto": "Comunicação imediata à CEP e abertura de envelope lacrado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem tem competência para determinar a abertura do envelope lacrado com informações patrimoniais da autoridade.",
+  "enunciado": "Alteração patrimonial relevante decorrente de transferência de bens a parente na linha colateral deve ser imediatamente comunicada à CEP, ficando o registro em envelope lacrado cuja abertura pode ser determinada pela Comissão ou pelo superior hierárquico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, inciso I, alínea a, do Código obriga a autoridade a comunicar imediatamente à CEP alterações relevantes no patrimônio, inclusive transferências de bens a cônjuge, ascendente, descendente ou parente na linha colateral. Contudo, para proteger o sigilo dessas informações, o art. 5º, § 4º, dispõe que o envelope lacrado somente poderá ser aberto por determinação da própria Comissão. O superior hierárquico da autoridade não tem poder para ordenar essa abertura.",
+  "pegadinha": "Acertar toda a regra sobre transferência a parente colateral e inserir o superior hierárquico no final como legitimado a abrir o envelope.",
+  "conhecimento": "O envelope lacrado com dados patrimoniais enviados à CEP somente pode ser aberto por determinação da própria Comissão (art. 5º, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-05",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Vedações patrimoniais",
+  "subassunto": "Investimentos com informação privilegiada e ressalva da CEP",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a vedação a investimentos especulativos com informação privilegiada admite exceção especificada pela CEP.",
+  "enunciado": "É vedado à autoridade pública investir em bens cujo valor possa ser afetado por política governamental sobre a qual detenha informação privilegiada em razão do cargo, inclusive em contratos futuros e moedas para fim especulativo, ressalvadas modalidades especificadas pela CEP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, § 1º, do Código proíbe investir em bens cujo valor ou cotação possa ser afetado por decisão ou política governamental sobre a qual a autoridade possua informações privilegiadas em razão do cargo ou função. A vedação alcança expressamente renda variável, commodities, contratos futuros e moedas para fim especulativo. Ainda assim, o próprio dispositivo traz exceção no final, ressalvando as aplicações em modalidades de investimento que a CEP venha a especificar.",
+  "pegadinha": "Fazer a exceção final parecer falsa por contrariar a intuição de que nenhuma aplicação seria permitida nessa hipótese.",
+  "conhecimento": "O art. 5º, § 1º, veda investimentos afetados por informação privilegiada, mas ressalva modalidades especificadas pela CEP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-06",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Atividades paralelas",
+  "subassunto": "Exercício não remunerado de encargo de mandatário",
+  "dificuldade": 5,
+  "raciocinio": "Analisar se a gratuidade basta para liberar o encargo de mandatário quando envolve atos de comércio.",
+  "enunciado": "João, diretor de sociedade de economia mista federal, aceitou atuar, sem remuneração, como mandatário para a prática de atos de comércio em favor de familiar. Pelo Código de Conduta da Alta Administração Federal, a conduta é lícita em razão da gratuidade do encargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como diretor de sociedade de economia mista federal, João está sujeito ao Código por força do art. 2º, inciso III. Embora o art. 8º permita à autoridade o exercício não remunerado de encargo de mandatário, essa permissão exige um segundo requisito: o encargo não pode implicar a prática de atos de comércio nem outros atos incompatíveis com o cargo ou função. Logo, a gratuidade não torna lícita a prática de atos de comércio.",
+  "pegadinha": "Apoiar a falsa licitude na gratuidade do mandato, escondendo a proibição expressa à prática de atos de comércio.",
+  "conhecimento": "O encargo não remunerado de mandatário só é permitido se não envolver atos de comércio ou incompatíveis com o cargo (art. 8º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-07",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Relacionamento entre autoridades",
+  "subassunto": "Impedimento em colegiado e vedação de opinar sobre mérito futuro",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra sobre área de competência da proibição absoluta de opinar publicamente sobre mérito de decisão futura.",
+  "enunciado": "Pelo Código de Conduta da Alta Administração Federal, a autoridade deve comunicar fato impeditivo de sua participação em órgão colegiado, mas pode opinar publicamente sobre o mérito de matéria de sua competência que ainda lhe será submetida para deliberação colegiada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 do Código realmente determina que a autoridade comunique qualquer circunstância ou fato impeditivo de sua participação em decisão coletiva ou órgão colegiado. Todavia, o art. 12, inciso II, veda expressamente opinar publicamente sobre o mérito de questão que lhe será submetida, seja para decisão individual, seja em órgão colegiado. O fato de o assunto pertencer à sua área de competência não autoriza antecipar publicamente o mérito.",
+  "pegadinha": "Usar a expressão “matéria de sua competência” e o formato de deliberação colegiada para sugerir uma exceção que não existe.",
+  "conhecimento": "É vedado opinar publicamente sobre o mérito de questão que será submetida à autoridade, inclusive em órgão colegiado (art. 12, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-08",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Informações de empresas estatais",
+  "subassunto": "Sigilo de fato relevante e comunicação ao DRI ou à CVM",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a ordem correta de comunicação de fato relevante em estatal federal: primeiro ao DRI e, na omissão, à CVM.",
+  "enunciado": "Diretor de sociedade de economia mista federal que acessa, em razão do cargo, fato relevante capaz de impactar a cotação de títulos da estatal deve resguardar sigilo até a divulgação ao mercado e comunicá-lo ao Diretor de Relações com Investidores ou, na omissão deste, à CVM.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12-A do Código proíbe divulgar sem autorização informação capaz de impactar a cotação de títulos de empresa estatal federal ou suas relações com o mercado. Seu inciso I exige manter sigilo sobre ato ou fato relevante obtido em razão do cargo até a divulgação oficial ao mercado. Já o inciso II determina comunicar o fato ao Diretor de Relações com Investidores da estatal ou, caso este se omita, diretamente à Comissão de Valores Mobiliários (CVM).",
+  "pegadinha": "Levar o candidato a pensar que a comunicação prevista no CCAAF deveria ser dirigida à CEP, e não ao DRI ou à CVM.",
+  "conhecimento": "Fato relevante de estatal federal exige sigilo até divulgação ao mercado e comunicação ao DRI ou, na omissão deste, à CVM (art. 12-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-09",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Código de Conduta e Integridade",
+  "subassunto": "Aplicação cumulativa nas estatais e requisitos da Lei nº 13.303/2016",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o canal de denúncias exigido pela Lei nº 13.303/2016 é restrito ao público interno ou aberto também ao público externo.",
+  "enunciado": "Autoridades de órgãos estatutários de estatais federais sujeitam-se também ao Código de Conduta e Integridade da respectiva entidade, o qual deve prever proteção contra retaliação, treinamento no mínimo anual e canal de denúncias restrito ao público interno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12-B do Código determina que as autoridades ocupantes de cargos estatutários em empresas públicas e sociedades de economia mista também observem o Código de Conduta e Integridade da estatal, nos termos do art. 9º, § 1º, da Lei nº 13.303/2016. Esse normativo interno deve mesmo prever proteção contra qualquer retaliação (inciso IV) e treinamento periódico no mínimo anual (inciso VI). Porém, o inciso III exige um canal que receba denúncias internas e externas, não restrito ao público interno.",
+  "pegadinha": "Acertar a aplicação cumulativa, a proteção contra retaliação e o treinamento anual, restringindo no fim o canal de denúncias ao público interno.",
+  "conhecimento": "O Código de Conduta e Integridade das estatais exige canal apto a receber denúncias internas e externas (Lei nº 13.303/2016, art. 9º, § 1º, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-10",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Vedações após deixar o cargo",
+  "subassunto": "Consultoria a sindicato ou associação com dados não públicos",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a vedação pós-cargo do art. 14 alcança sindicatos e entidades com as quais houve relacionamento nos 6 meses anteriores.",
+  "enunciado": "É vedado a ex-secretário-executivo, após deixar o cargo, prestar consultoria a sindicato ou associação de classe usando dados não públicos sobre programas de entidade federal com a qual manteve relacionamento direto e relevante nos seis meses anteriores ao desligamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Secretários-executivos submetem-se ao Código conforme o art. 2º, inciso II. Pelo art. 14, inciso II, após sair do cargo, a autoridade não pode prestar consultoria a pessoa física ou jurídica, inclusive sindicato ou associação de classe, valendo-se de informações não divulgadas publicamente. A restrição abrange programas ou políticas tanto do órgão a que esteve vinculada quanto de outra entidade federal com que manteve relacionamento direto e relevante nos seis meses anteriores ao término da função.",
+  "pegadinha": "Fazer o candidato duvidar da inclusão de sindicatos e associações de classe ou confundir os seis meses com os quatro meses da quarentena do art. 15.",
+  "conhecimento": "A vedação de consultoria com informação não pública alcança sindicatos, associações e entidades relacionadas nos últimos seis meses (art. 14, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-11",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Quarentena no CCAAF",
+  "subassunto": "Interdição subsidiária de 4 meses e vínculo nos 6 meses anteriores",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o prazo subsidiário de 4 meses do art. 15 do CCAAF do recorte anterior de 6 meses de relacionamento oficial direto e relevante.",
+  "enunciado": "No Código de Conduta da Alta Administração Federal, a interdição de quatro meses da exoneração vigora apenas na ausência de lei com prazo diverso e veda intervir, em nome de empresa, junto a órgão federal com que houve relacionamento oficial direto e relevante nos seis meses anteriores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 do Código fixa o período de interdição em quatro meses contados da exoneração, mas somente na ausência de lei que disponha sobre prazo diverso, como ocorre com o prazo de seis meses da Lei nº 12.813/2013. Durante essa interdição, o inciso II impede a ex-autoridade de intervir, em benefício ou em nome de pessoa física ou jurídica, junto a órgão ou entidade federal com que manteve relacionamento oficial direto e relevante nos seis meses anteriores à exoneração.",
+  "pegadinha": "Usar “apenas” e juntar os prazos de quatro meses e seis meses no mesmo item, induzindo erro por confusão com a Lei nº 12.813/2013.",
+  "conhecimento": "A quarentena de quatro meses do CCAAF tem caráter subsidiário e olha o relacionamento oficial direto e relevante dos seis meses anteriores (art. 15).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-12",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Processo de apuração ética",
+  "subassunto": "Instauração de ofício, diligências e prazo de nova manifestação",
+  "dificuldade": 5,
+  "raciocinio": "Separar o prazo inicial de manifestação (5 dias) do prazo para nova manifestação após diligências (3 dias).",
+  "enunciado": "Em processo ético instaurado de ofício pela CEP com indícios suficientes, a Comissão pode produzir prova documental e solicitar parecer de especialista quando imprescindível, devendo oficiar a autoridade, após as diligências, para nova manifestação em cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 18 do Código, a CEP pode instaurar o processo de ofício quando houver indícios suficientes, produzir prova documental de ofício (§ 2º) e solicitar parecer de especialista quando julgar imprescindível (§ 3º). O erro está no prazo final: cinco dias é o prazo para a manifestação inicial da autoridade (§ 1º). Concluídas as diligências, o art. 18, § 4º, fixa o prazo de três dias para a nova manifestação.",
+  "pegadinha": "Confirmar três regras corretas do rito da CEP e trocar no final o prazo de três dias após diligências pelo prazo inicial de cinco dias.",
+  "conhecimento": "No processo ético da CEP, a manifestação inicial ocorre em cinco dias (art. 18, § 1º), mas a nova manifestação após diligências é em três dias (§ 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-01",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Conceitos do Decreto nº 9.203/2017",
+  "subassunto": "Composição da alta administração",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o nível exato do cargo DAS exigido no art. 2º, III, do Decreto nº 9.203/2017.",
+  "enunciado": "Para os fins do Decreto nº 9.203/2017, integram a alta administração os presidentes e diretores de autarquias, inclusive as especiais, bem como os ocupantes de cargo de nível 5 do Grupo-Direção e Assessoramento Superiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 2º, III, do Decreto nº 9.203/2017, a alta administração reúne Ministros de Estado, ocupantes de cargos de natureza especial, ocupantes de cargo de nível 6 do Grupo-DAS e presidentes e diretores de autarquias, inclusive as especiais, e de fundações públicas, ou autoridades de hierarquia equivalente. O erro está em incluir cargos de nível 5 do Grupo-DAS, que ficam fora desse conceito legal. A menção às autarquias especiais está fiel à norma, mas o nível do cargo invalida a afirmação.",
+  "pegadinha": "A troca sutil do nível 6 pelo nível 5 do Grupo-DAS após uma primeira parte totalmente fiel ao texto do decreto.",
+  "conhecimento": "A alta administração no Decreto nº 9.203/2017 exige cargo DAS de nível 6 (ou equivalente), além de Ministros, cargos de natureza especial e dirigentes de autarquias e fundações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-02",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Mecanismos de governança pública",
+  "subassunto": "Liderança e estratégia",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os elementos que o art. 5º, I e II, do Decreto nº 9.203/2017 atribui à liderança e à estratégia.",
+  "enunciado": "Na governança pública, a liderança reúne práticas comportamentais nos principais cargos para assegurar, entre outras condições, a motivação, e a estratégia abrange critérios de priorização e alinhamento com partes interessadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do art. 5º, I, do Decreto nº 9.203/2017, a liderança corresponde a práticas de natureza humana ou comportamental exercidas nos principais cargos para garantir quatro condições mínimas da boa governança: integridade, competência, responsabilidade e motivação. Já o art. 5º, II, define a estratégia como a definição de diretrizes, objetivos, planos e ações, somada a critérios de priorização e alinhamento entre organizações e partes interessadas. Ambas as definições estão retratadas com fidelidade.",
+  "pegadinha": "Desconfiar da presença da motivação como condição mínima da liderança ou confundir alinhamento com partes interessadas com o mecanismo de controle.",
+  "conhecimento": "Os três mecanismos do art. 5º são liderança (integridade, competência, responsabilidade e motivação), estratégia (planos, priorização e alinhamento) e controle (mitigação de riscos).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-03",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Princípios e mecanismos de governança",
+  "subassunto": "Mecanismo de controle e rol do art. 3º",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que pertence ao mecanismo de controle (art. 5º, III) da lista exata de seis princípios da governança (art. 3º).",
+  "enunciado": "O mecanismo de controle visa mitigar riscos e preservar a legalidade e a economicidade no gasto público, figurando essas duas últimas exigências, ao lado da transparência, entre os princípios expressos da governança pública no Decreto nº 9.203/2017.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o art. 5º, III, do Decreto nº 9.203/2017 prevê que o controle compreende processos estruturados para mitigar riscos e preservar a legalidade e a economicidade no dispêndio de recursos públicos. Contudo, legalidade e economicidade não integram a lista de princípios do art. 3º do decreto. Os seis princípios expressos são capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência.",
+  "pegadinha": "Misturar princípios clássicos da administração pública citados no mecanismo de controle com o rol fechado de princípios do art. 3º do decreto.",
+  "conhecimento": "Os princípios do art. 3º do Decreto nº 9.203/2017 são apenas seis e não incluem legalidade nem economicidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-04",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Papel da alta administração e gestão de riscos",
+  "subassunto": "Requisitos mínimos, proporcionalidade e segurança razoável",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os deveres mínimos da alta administração no art. 6º, parágrafo único, e os parâmetros dos controles internos nos arts. 2º, IV, e 17, III.",
+  "enunciado": "A alta administração deve manter mecanismos de governança que incluam, no mínimo, decisão baseada em evidências e instituir controles internos proporcionais aos riscos, observada a relação custo-benefício, para fornecer segurança razoável aos objetivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 6º, parágrafo único, III, do Decreto nº 9.203/2017, os mecanismos mantidos pela alta administração devem incluir, no mínimo, acompanhamento de resultados, soluções para melhoria de desempenho e instrumentos de decisão fundamentada em evidências. Além disso, o art. 17, III, determina que os controles internos sejam proporcionais aos riscos, observada a relação custo-benefício. Por fim, o art. 2º, IV, esclarece que a gestão de riscos busca fornecer segurança razoável, e não certeza absoluta, quanto aos objetivos.",
+  "pegadinha": "Achar que controles internos públicos não podem considerar relação custo-benefício ou que devem entregar segurança absoluta em vez de razoável.",
+  "conhecimento": "A gestão de riscos visa segurança razoável e os controles internos devem ser proporcionais aos riscos, respeitando a relação custo-benefício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-05",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Comitê Interministerial de Governança (CIG)",
+  "subassunto": "Coordenação, substituição e convidados",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se representantes convidados de outros órgãos possuem direito a voto nas reuniões do CIG (art. 8º-A, § 3º).",
+  "enunciado": "No Comitê Interministerial de Governança, coordenado pelo Ministro Chefe da Casa Civil, os membros titulares podem ser substituídos pelos respectivos Secretários-Executivos, e os representantes convidados de outros órgãos federais votam apenas em pautas de sua pasta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º-A, I e § 1º, do Decreto nº 9.203/2017 confirma que o Ministro Chefe da Casa Civil coordena o CIG e que os membros titulares podem ser substituídos, em suas ausências e impedimentos, pelos respectivos Secretários-Executivos. Todavia, o art. 8º-A, § 3º, dispõe que representantes de outros órgãos e entidades da administração pública federal podem ser convidados a participar das reuniões sem direito a voto. Assim, eles não votam em nenhuma pauta, mesmo que ligada à sua área.",
+  "pegadinha": "Criar uma exceção plausível de voto restrito às pautas da própria pasta para convidados que, pela lei, nunca têm direito a voto.",
+  "conhecimento": "Convidados de outros órgãos e entidades federais participam das reuniões do CIG sempre sem direito a voto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-06",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Comitê Interministerial de Governança (CIG)",
+  "subassunto": "Reuniões, quóruns e voto de qualidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a inversão entre o quórum de reunião e o quórum de aprovação no art. 8º-B, § 1º, do Decreto nº 9.203/2017.",
+  "enunciado": "O Comitê Interministerial de Governança reúne-se ordinariamente a cada trimestre, detendo seu Coordenador voto ordinário e de qualidade em caso de empate, exigindo-se maioria absoluta para a instalação das reuniões e maioria simples para aprovação de matérias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 8º-B, caput e § 2º, do Decreto nº 9.203/2017, o CIG realmente realiza reuniões ordinárias trimestrais e seu Coordenador tem voto ordinário mais voto de qualidade para desempate. O erro está na inversão dos quóruns previstos no art. 8º-B, § 1º. A norma exige maioria simples dos membros como quórum de reunião e maioria absoluta como quórum de aprovação.",
+  "pegadinha": "Inverter os quóruns para o padrão mais intuitivo de colegiados (maioria absoluta para abrir e simples para aprovar), quando o decreto fixa exatamente o contrário.",
+  "conhecimento": "No CIG, o quórum de reunião é de maioria simples e o quórum de aprovação é de maioria absoluta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-07",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Grupos de trabalho do CIG",
+  "subassunto": "Convidados privados, limites numéricos, prazo e gratuidade",
+  "dificuldade": 5,
+  "raciocinio": "Checar os limites do art. 10-B, a regra de convidados do art. 10-A, § 1º, e a ausência de remuneração do art. 12-A.",
+  "enunciado": "Os grupos de trabalho do Comitê Interministerial de Governança admitem convidados de entidades privadas, têm até cinco membros, limite de três simultâneos e duração máxima de um ano, vedada remuneração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo o art. 10-A, § 1º, do Decreto nº 9.203/2017, os grupos de trabalho do CIG podem convidar representantes de órgãos e entidades públicas e privadas. O art. 10-B fixa que esses grupos não podem ultrapassar cinco membros, têm caráter temporário com duração de até um ano e ficam limitados a três operando ao mesmo tempo. Por fim, o art. 12-A estabelece que a participação no CIG e em seus grupos é serviço público relevante e não remunerado.",
+  "pegadinha": "Achar que entidades privadas não podem ser convidadas para grupos de trabalho federais ou desconfiar do termo vedada em um item correto.",
+  "conhecimento": "Os grupos de trabalho do CIG admitem convidados privados, têm no máximo 5 membros, duram até 1 ano, limitam-se a 3 simultâneos e não são remunerados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-08",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "CIG e Secretaria-Executiva",
+  "subassunto": "Observância de manuais e órgão da Secretaria-Executiva",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual órgão exerce a Secretaria-Executiva do CIG segundo o art. 11-A do Decreto nº 9.203/2017.",
+  "enunciado": "Os manuais e guias aprovados pelo Comitê Interministerial de Governança devem ser observados pelos comitês internos de governança, competindo à Controladoria-Geral da União exercer a Secretaria-Executiva daquele colegiado interministerial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º-A, § 1º, II, do Decreto nº 9.203/2017 determina mesmo que os manuais e guias aprovados pelo CIG sejam observados pelos comitês internos de governança. Porém, conforme o art. 11-A, a Secretaria-Executiva do CIG é exercida pela Secretaria Especial de Relações Governamentais da Casa Civil da Presidência da República, e não pela Controladoria-Geral da União. A Controladoria-Geral da União integra o CIG como membro titular e regulamenta os programas de integridade, mas não exerce essa secretaria.",
+  "pegadinha": "Atribuir a Secretaria-Executiva do CIG à Controladoria-Geral da União por ela ser membro do comitê e atuar em governança e integridade.",
+  "conhecimento": "A Secretaria-Executiva do CIG é exercida pela Secretaria Especial de Relações Governamentais da Casa Civil da Presidência da República.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-09",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Comitês internos de governança",
+  "subassunto": "Competências e publicidade de atas e resoluções",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar o papel auxiliar dos comitês internos (art. 15-A) e o dever de publicar atas e resoluções com ressalva de sigilo (art. 16).",
+  "enunciado": "Aos comitês internos de governança incumbe auxiliar a alta administração na manutenção dos mecanismos de governança e elaborar manifestação técnica em sua área, devendo publicar suas atas e resoluções em sítio eletrônico, ressalvado o conteúdo sujeito a sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15-A, I e IV, do Decreto nº 9.203/2017 atribui aos comitês internos de governança a tarefa de auxiliar a alta administração na implementação e manutenção dos mecanismos de governança, bem como elaborar manifestação técnica sobre temas de sua competência. Já o art. 16 obriga esses comitês a divulgar suas atas e resoluções na internet, retirando da publicação apenas o que estiver protegido por sigilo. Todos os pontos descritos estão de acordo com a norma.",
+  "pegadinha": "Supor que atas de um comitê interno não precisam ser publicadas em sítio eletrônico ou achar que o comitê substitui a alta administração.",
+  "conhecimento": "Os comitês internos auxiliam a alta administração, emitem manifestação técnica e publicam atas e resoluções na internet, salvo conteúdo sigiloso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-10",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Auditoria interna governamental",
+  "subassunto": "Independência, abordagem baseada em risco e alcance das fraudes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar no art. 18, III, do Decreto nº 9.203/2017 se a auditoria interna alcança fraudes apenas de agentes públicos ou também de agentes privados.",
+  "enunciado": "A auditoria interna governamental realiza trabalhos independentes de avaliação e consultoria sob abordagem baseada em risco, atuando na prevenção, detecção e investigação de fraudes praticadas exclusivamente por agentes públicos com recursos federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os incisos I e II do art. 18 do Decreto nº 9.203/2017 preveem, de fato, a atuação independente em avaliação e consultoria e o planejamento baseado em risco. O erro está no trecho final, pois o art. 18, III, estabelece que a auditoria interna promove a prevenção, a detecção e a investigação de fraudes praticadas por agentes públicos ou privados na utilização de recursos públicos federais. A restrição a agentes públicos contraria o texto expresso do decreto.",
+  "pegadinha": "Induzir pelo nome “auditoria interna” a falsa ideia de que o alcance das fraudes investigadas se restringe aos agentes internos do Estado.",
+  "conhecimento": "A auditoria interna governamental atua contra fraudes praticadas por agentes públicos ou privados que utilizem recursos públicos federais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-11",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Programa de integridade",
+  "subassunto": "Obrigatoriedade, finalidades e competência normativa da CGU",
+  "dificuldade": 5,
+  "raciocinio": "Conferir no art. 19 se o programa inclui punição e remediação e no art. 20-A se cabe à CGU definir os procedimentos.",
+  "enunciado": "O programa de integridade é obrigatório para qualquer órgão ou entidade da administração federal direta, autárquica e fundacional, abrange também punição e remediação de fraudes e corrupção, e tem seus procedimentos fixados pela Controladoria-Geral da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 19 do Decreto nº 9.203/2017, todos os órgãos e entidades da administração pública federal direta, autárquica e fundacional devem instituir programa de integridade voltado à prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção. Além disso, o art. 20-A atribui à Controladoria-Geral da União a competência para estabelecer os procedimentos de estruturação, execução e monitoramento desses programas. O enunciado reproduz corretamente essas três regras.",
+  "pegadinha": "Pensar que programa de integridade cuida apenas de prevenção, ou atribuir a fixação dos procedimentos ao CIG em vez da Controladoria-Geral da União.",
+  "conhecimento": "O programa de integridade cobre prevenção, detecção, punição e remediação, e seus procedimentos são definidos pela Controladoria-Geral da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-12",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Ética e função pública: integridade",
+  "subassunto": "Medidas, políticas e programa de integridade",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir gênero e espécie entre medidas e políticas de integridade e os requisitos próprios de um programa de integridade.",
+  "enunciado": "No âmbito da integridade pública, políticas de integridade constituem espécie de medida de integridade e esta prescinde de agrupamento em programa formalmente aprovado, o qual exige implementação sistêmica, aprovação da alta direção e coordenação específica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Medidas de integridade são iniciativas ligadas à ética e ao combate a fraudes e corrupção, como treinamentos, canais de denúncia e normas internas, mesmo quando ainda não reunidas em um programa formal. As políticas de integridade são normas internas sobre temas como conflito de interesses e nepotismo, formando uma espécie de medida de integridade. Já o programa de integridade exige que essas medidas sejam pensadas e aplicadas de modo sistêmico, com aprovação da alta direção e coordenação de área ou pessoa responsável.",
+  "pegadinha": "Inverter a hierarquia conceitual achando que política é mais ampla que medida de integridade, ou acreditar que toda medida depende de programa formal prévio.",
+  "conhecimento": "Políticas de integridade são espécie de medidas de integridade (que dispensam programa formal), enquanto o programa exige aplicação sistêmica, aprovação da alta direção e coordenação responsável.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-fisica-01-01",
   "materia": "fisica",
   "aula": "fisica-03",
@@ -3401,6 +4121,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Ideia: misturar café quente com leite frio não dá a média exata se a quantidade de cada um for diferente. Quem tem mais quantidade puxa o resultado para perto de si.\nFórmula: m₁ × v₁ + m₂ × v₂ = (m₁ + m₂) × v. As massas são em kg, e as velocidades podem ficar em km/h, porque estão todas na mesma unidade. Serve porque a quantidade de movimento se conserva.\nPasso 1: veículo de trás. 1.200 × 90 = 108.000.\nPasso 2: veículo da frente. 800 × 40 = 32.000.\nPasso 3: somar. 108.000 + 32.000 = 140.000.\nPasso 4: dividir pela massa total. 140.000 ÷ 2.000 = 70 km/h.\nConclusão: são 70 km/h. Os 65 km/h do item são a média simples entre 90 e 40, que só serviria para massas iguais.\nRegra rápida: seguem unidos, média ponderada pelas massas.",
   "pegadinha": "Fazer a média simples das velocidades.",
   "conhecimento": "Na colisão em que os corpos seguem unidos, a quantidade de movimento se conserva, mas parte da energia cinética se perde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Indicadores demográficos",
+  "subassunto": "Crescimento demográfico mundial e taxa de mortalidade infantil",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que o crescimento mundial dispensa saldo migratório, mas a mortalidade infantil mede óbitos até um ano por mil nascidos vivos.",
+  "enunciado": "Enquanto a mensuração do crescimento demográfico mundial prescinde do saldo migratório, bastando o cômputo do crescimento vegetativo, a taxa de mortalidade infantil expressa o número de óbitos de crianças de até cinco anos por grupo de mil habitantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na escala planetária não existem entradas nem saídas externas, de modo que o crescimento demográfico mundial depende apenas do crescimento vegetativo. A falha está na definição da taxa de mortalidade infantil, que calcula as mortes de crianças nascidas vivas com até um ano de idade a cada mil nascimentos, e não até cinco anos por mil habitantes. O denominador por mil habitantes pertence à taxa de mortalidade geral.",
+  "pegadinha": "Mistura a faixa de cinco anos e o denominador por mil habitantes com a taxa de mortalidade infantil, que usa até um ano e mil nascidos vivos.",
+  "conhecimento": "A taxa de mortalidade infantil relaciona óbitos de crianças até 1 ano de idade a cada mil nascidos vivos, e o crescimento mundial depende só do crescimento vegetativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Transição demográfica e fecundidade",
+  "subassunto": "Taxa de fecundidade de reposição e terceira fase demográfica",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o patamar de reposição de 2,1 filhos por mulher e a entrada acelerada do País na terceira fase.",
+  "enunciado": "A taxa de fecundidade nacional encontra-se abaixo do patamar de reposição populacional de 2,1 filhos por mulher em idade reprodutiva, cenário compatível com a terceira fase da transição demográfica, alcançada pelo País em ritmo mais acelerado do que nos países desenvolvidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A taxa de fecundidade mede o número médio de filhos por mulher em idade fértil e, quando fica abaixo de 2,1, situa-se aquém do nível necessário para repor a população. Esse recuo, combinado à baixa mortalidade, coloca o País na terceira fase do crescimento demográfico. Ao contrário das nações desenvolvidas pioneiras, essa passagem ocorreu de maneira bem mais rápida no território nacional.",
+  "pegadinha": "Leva o candidato a achar que a transição demográfica nacional foi mais lenta do que a das nações desenvolvidas ou a duvidar do patamar de 2,1.",
+  "conhecimento": "A fecundidade nacional já está abaixo do nível de reposição de 2,1 filhos por mulher, inserindo o País na terceira fase demográfica em ritmo mais acelerado que o dos países desenvolvidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Estrutura etária e por gênero",
+  "subassunto": "Pirâmide etária e composição populacional por sexo",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a mudança na pirâmide etária, mas lembrar que nascem mais homens do que mulheres.",
+  "enunciado": "O estreitamento da base e o alargamento do topo da pirâmide etária nacional decorrem da queda da fecundidade e do aumento da longevidade, ao passo que a ligeira maioria feminina na população total resulta do nascimento de maior proporção de mulheres do que de homens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A redução dos nascimentos estreita a base jovem da pirâmide, enquanto a maior esperança de vida amplia o meio e o topo de adultos e idosos. Contudo, na população nacional nascem mais homens do que mulheres, cerca de 106 meninos para cada 100 meninas. As mulheres tornam-se ligeira maioria no total por viverem mais tempo e porque homens sofrem maior mortalidade infantil, juvenil e por causas violentas.",
+  "pegadinha": "Usa a maioria feminina na população total para fazer parecer que nascem mais mulheres do que homens.",
+  "conhecimento": "Embora nasçam mais homens do que mulheres, a população feminina supera ligeiramente a masculina no total devido à maior expectativa de vida das mulheres e à maior mortalidade masculina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Formação populacional e diversidade",
+  "subassunto": "Categoria parda no censo e inserção pós-abolição",
+  "dificuldade": 5,
+  "raciocinio": "Checar a abrangência da categoria parda e a exclusão histórica da população afrodescendente no pós-1888.",
+  "enunciado": "Na classificação censitária oficial, a categoria parda sintetiza a miscigenação ao englobar mulatos, caboclos e cafuzos, enquanto, após a abolição de 1888, ex-escravizados e descendentes foram preteridos no setor urbano-industrial frente à mão de obra imigrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O levantamento oficial de cor ou raça adota cinco categorias e usa o termo parda para abranger os principais grupos mestiços das três matrizes formadoras: mulatos, caboclos e cafuzos. Mesmo depois do fim da escravidão em 1888, a população negra e parda encontrou fortes barreiras no mercado de trabalho nascente. A preferência por imigrantes com maior preparo técnico afastou os ex-escravizados das manufaturas e do desenvolvimento urbano-industrial.",
+  "pegadinha": "Faz duvidar se a categoria parda engloba os três tipos de mestiçagem ou se a abolição integrou os libertos às fábricas urbanas.",
+  "conhecimento": "A categoria parda sintetiza a miscigenação no censo oficial (mulato, caboclo e cafuzo), e o pós-1888 manteve a marginalização afrodescendente diante da concorrência imigrante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Histórico da imigração",
+  "subassunto": "Segundo período imigratório e Lei de Cotas de 1934",
+  "dificuldade": 5,
+  "raciocinio": "Conferir sobre qual base incidia o limite anual de 2% fixado na política de cotas de 1934.",
+  "enunciado": "O segundo período imigratório, entre 1850 e 1934, concentrou a maior parcela de estrangeiros atraídos pela cafeicultura e pelo fim do tráfico negreiro, mas a política de cotas de 1934 limitou a entrada anual de cada nacionalidade a 2% da população total nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o intervalo de 1850 a 1934 reuniu cerca de 80% do fluxo imigratório histórico, estimulado pelo fim do tráfico transatlântico, pela cafeicultura e pela abolição. O erro está na base de cálculo da regra de cotas trazida pelo art. 121, § 6º, da Constituição de 1934. O teto anual de 2% incidia sobre o total de imigrantes daquela mesma nacionalidade que haviam entrado nos cinquenta anos anteriores, e não sobre a população inteira do País.",
+  "pegadinha": "Mantém o ano de 1934 e o percentual de 2%, mas troca a base de cálculo pelos habitantes totais do País.",
+  "conhecimento": "A cota anual de 1934 limitava o ingresso de cada nacionalidade a 2% do total de seus conterrâneos fixados nos 50 anos anteriores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Crescimento populacional e emigração",
+  "subassunto": "Predomínio do crescimento vegetativo e surto emigratório de 1980",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o peso do crescimento vegetativo do peso migratório e situar o aumento da emigração na década de 1980.",
+  "enunciado": "A despeito do histórico de recepção de imigrantes, o crescimento populacional do País decorre precipuamente do crescimento vegetativo, ao passo que a década de 1980 inaugurou expressivo surto emigratório de nacionais impulsionado pela recessão econômica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo tendo recebido grandes ondas de estrangeiros ao longo da história, o aumento populacional do País resulta principalmente da diferença entre nascimentos e mortes, chamada de crescimento vegetativo. Já nos anos 1980, a forte recessão econômica, a queda de investimentos públicos e a conturbada transição política levaram muitos moradores a deixar o território nacional em busca de oportunidades no exterior.",
+  "pegadinha": "Testa se o candidato confunde país de histórico imigratório com crescimento movido por imigração e se troca emigração por imigração nos anos 1980.",
+  "conhecimento": "O crescimento populacional nacional depende sobretudo do crescimento vegetativo, e a recessão dos anos 1980 intensificou a emigração de nacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Distribuição populacional e urbanização regional",
+  "subassunto": "População absoluta, densidade demográfica e taxa de urbanização por macrorregião",
+  "dificuldade": 5,
+  "raciocinio": "Comparar separadamente população absoluta, densidade demográfica e taxa de urbanização entre Centro-Oeste, Norte e Sul.",
+  "enunciado": "Embora figure como a macrorregião menos populosa do País, o Centro-Oeste apresenta densidade demográfica superior à da região Norte e ocupa a segunda posição nacional em taxa de urbanização, superando a região Sul.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em número absoluto de habitantes, o Centro-Oeste fica em quinto lugar entre as cinco macrorregiões, atrás inclusive do Norte. Porém, como a região Norte tem área territorial muito maior, sua densidade demográfica é a mais baixa do País, inferior à do Centro-Oeste. Além disso, o Centro-Oeste concentra a quase totalidade de seus moradores em áreas urbanas, ocupando o segundo lugar nacional em taxa de urbanização, atrás somente do Sudeste e acima do Sul.",
+  "pegadinha": "Junta três rankings regionais diferentes que costumam contrariar o senso comum, levando a achar que o Sul é mais urbanizado ou que o Norte é menos populoso.",
+  "conhecimento": "O Centro-Oeste é a região menos populosa do País, mas supera o Norte em densidade demográfica e supera o Sul em taxa de urbanização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Migrações internas históricas",
+  "subassunto": "Ciclo da borracha e expansão da fronteira agrícola",
+  "dificuldade": 5,
+  "raciocinio": "Separar a década de 1950 (construção da capital federal) da década de 1970 (expansão da fronteira agrícola no Cerrado).",
+  "enunciado": "Na transição dos séculos XIX e XX, o ciclo da borracha atraiu expressivo contingente nordestino para a região Norte, enquanto, na década de 1950, a expansão da fronteira agrícola da soja e da pecuária no Cerrado consolidou o principal fluxo migratório para o Centro-Oeste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve corretamente o deslocamento de nordestinos para a região Norte durante o ciclo da borracha, na virada do século XIX para o XX. O equívoco está na data atribuída à fronteira agrícola no Cerrado. Na década de 1950, o grande atrativo migratório para o Centro-Oeste foi a construção da nova capital federal, ao passo que a expansão da soja e da pecuária ganhou força apenas na década de 1970.",
+  "pegadinha": "Troca os marcos temporais dos fluxos para o Centro-Oeste, antecipando para os anos 1950 a fronteira agrícola da década de 1970.",
+  "conhecimento": "O fluxo para o Centro-Oeste nos anos 1950 ligou-se à construção da nova capital federal, enquanto a expansão agrícola da soja e do gado no Cerrado marcou a década de 1970.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Conceito de cidade e política urbana",
+  "subassunto": "Critério censitário de cidade e obrigatoriedade do plano diretor",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o critério oficial de cidade como distrito-sede e o limite populacional constitucional de vinte mil habitantes para o plano diretor.",
+  "enunciado": "No País, o critério censitário oficial define cidade como o distrito-sede do município, independentemente do porte populacional, ao passo que a obrigatoriedade constitucional do plano diretor restringe-se aos municípios com mais de cem mil habitantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o órgão oficial de estatística do País, todo distrito-sede de município é considerado cidade, mesmo quando possui menos de vinte mil moradores. O erro está no limite populacional exigido para o plano diretor. Conforme o art. 182, § 1º, da Constituição Federal e o art. 41, inciso I, da Lei nº 10.257/2001 (Estatuto da Cidade), o plano diretor é obrigatório para cidades com mais de vinte mil habitantes, e não apenas acima de cem mil.",
+  "pegadinha": "Substitui o patamar legal de vinte mil habitantes por cem mil habitantes, faixa usada apenas para classificar cidades médias.",
+  "conhecimento": "No País, cidade é o distrito-sede do município, e o plano diretor é obrigatório para cidades com mais de vinte mil habitantes (art. 182, § 1º, da CF/88 e art. 41, I, da Lei nº 10.257/2001).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Metrópoles e regiões metropolitanas",
+  "subassunto": "Megacidade, megalópole e competência para instituir regiões metropolitanas",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar megacidade de megalópole e conferir a competência estadual da Constituição vigente para criar regiões metropolitanas.",
+  "enunciado": "Diferentemente da megacidade, definida pelo porte superior a dez milhões de habitantes, a megalópole pressupõe a conurbação entre metrópoles; no País, a instituição de regiões metropolitanas depende, segundo a Constituição vigente, de lei complementar federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Megacidade é um conceito demográfico aplicado a aglomerações acima de dez milhões de habitantes, enquanto megalópole corresponde a um extenso conjunto de metrópoles conurbadas. Contudo, a competência para criar regiões metropolitanas hoje não é da União. De acordo com o art. 25, § 3º, da Constituição Federal de 1988, cabe aos Estados instituir regiões metropolitanas mediante lei complementar estadual, diferindo do modelo federal adotado originalmente pela Lei Complementar nº 14/1973.",
+  "pegadinha": "Confunde a criação histórica das primeiras regiões metropolitanas por lei complementar federal em 1973 com a competência estadual vigente na Constituição de 1988.",
+  "conhecimento": "Pelo art. 25, § 3º, da CF/88, regiões metropolitanas são instituídas por lei complementar estadual, e não federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Dinâmicas socioespaciais urbanas",
+  "subassunto": "Vazio urbano, gentrificação e segregação urbana",
+  "dificuldade": 5,
+  "raciocinio": "Relacionar vazios urbanos à especulação imobiliária e reconhecer que a gentrificação expulsa moradores antigos e reforça a segregação.",
+  "enunciado": "Enquanto os vazios urbanos associam-se à especulação imobiliária por meio de áreas de uso esporádico, a gentrificação promove o enobrecimento de zonas populares sem necessariamente elevar o padrão de vida dos antigos moradores, reforçando a segregação urbana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Vazios urbanos são terrenos ou áreas mantidos com uso eventual à espera de valorização, caracterizando a especulação imobiliária. Já a gentrificação revitaliza e encarece áreas antes populares, atraindo grupos de renda mais alta ou estabelecimentos comerciais. Como a população de baixa renda não consegue arcar com o novo custo de vida, acaba deslocada para regiões ainda mais periféricas, aprofundando a segregação urbana.",
+  "pegadinha": "Induz a pensar que o enobrecimento urbano da gentrificação melhora a qualidade de vida dos moradores originais do bairro.",
+  "conhecimento": "Vazios urbanos refletem especulação imobiliária, e a gentrificação substitui moradores de baixa renda, acentuando a segregação urbana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Hierarquia urbana",
+  "subassunto": "Sobreposição das redes de influência e conceito de centro local",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a rede urbana extrapola divisas estaduais e que o centro local atende apenas à própria população municipal.",
+  "enunciado": "Na classificação oficial da hierarquia urbana nacional, as redes de influência podem sobrepor-se às divisas estaduais, enquanto os centros locais caracterizam-se por centralidade restrita aos limites do próprio município, atendendo apenas aos seus habitantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O estudo oficial das regiões de influência das cidades organiza a rede urbana pela intensidade das ligações de gestão, serviços e comércio, que muitas vezes atravessam limites entre estados diferentes. Na base dessa hierarquia ficam os centros locais, geralmente municípios de pequeno porte cuja oferta de serviços não atrai moradores de fora. Por isso, sua centralidade limita-se ao próprio território municipal, servindo apenas à população local.",
+  "pegadinha": "Usa a expressão restritiva “apenas aos seus habitantes” em uma afirmação correta e testa a ideia equivocada de que redes urbanas respeitam divisas estaduais.",
+  "conhecimento": "Na hierarquia urbana oficial, redes de influência podem cruzar fronteiras estaduais, e o centro local exerce centralidade restrita apenas ao próprio município.",
   "origem": "inedita"
  },
  {
@@ -8441,6 +9401,1446 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "O tempo do crime é mesmo o da ação ou omissão (CP, art. 4º). Ele serve, por exemplo, para saber se o agente era maior de idade. Mas a prescrição tem regra própria: antes do trânsito em julgado, começa no dia em que o crime se consumou (art. 111, I). No homicídio, isso ocorre com a morte, e não com os disparos.",
   "pegadinha": "Usar a regra do tempo do crime para todos os efeitos, inclusive a prescrição.",
   "conhecimento": "CP, arts. 4º e 111, I.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Dolo direto de segundo grau",
+  "dificuldade": 5,
+  "raciocinio": "Efeito certo: segundo grau. Efeito apenas possível e aceito: eventual.",
+  "enunciado": "O agente que, para matar determinado passageiro, explode a aeronave em pleno voo, ciente da morte inevitável dos demais ocupantes, age com dolo direto também em relação a estes, ainda que não deseje essas mortes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Matar o passageiro escolhido é o objetivo: dolo direto de primeiro grau. As outras mortes são consequência certa do meio usado. Quem aceita um efeito que sabe ser inevitável age com dolo direto de segundo grau. Se o efeito fosse só possível, e o agente não se importasse com ele, seria dolo eventual.",
+  "pegadinha": "A frase “não deseje essas mortes” empurra para o dolo eventual.",
+  "conhecimento": "CP, art. 18, I; dolo direto de primeiro e de segundo grau.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Dolo geral ou erro sucessivo",
+  "dificuldade": 5,
+  "raciocinio": "Queria matar e matou, ainda que por outro caminho: doloso e consumado.",
+  "enunciado": "Supondo já ter matado a vítima a facadas, o agente lança o corpo em um rio para ocultá-lo, e ela morre por afogamento. Segundo a doutrina majoritária, ele responderá por tentativa de homicídio em concurso com homicídio culposo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o caso do dolo geral, também chamado de erro sucessivo. O agente queria matar e, com a soma dos seus atos, matou. O engano está só no momento e na causa exata da morte. Por isso, os dois atos são vistos como um só, e ele responde por um único homicídio doloso consumado.",
+  "pegadinha": "Separar os dois atos parece mais técnico, mas não é a solução que prevalece.",
+  "conhecimento": "Dolo geral (aberratio causae): um só homicídio doloso consumado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Conduta",
+  "subassunto": "Inconsciência e embriaguez voluntária",
+  "dificuldade": 5,
+  "raciocinio": "Sonambulismo: não há conduta. Embriaguez voluntária: responde.",
+  "enunciado": "O sonâmbulo que, durante o sono, lesiona outra pessoa não pratica fato típico, por ausência de conduta, solução diversa da aplicável a quem provoca a lesão em estado de embriaguez completa e voluntária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem consciência não existe vontade, e sem vontade não existe conduta. Por isso, o ato do sonâmbulo é atípico. Já quem bebe porque quer continua responsável, mesmo completamente embriagado (CP, art. 28, II). A lei olha para o momento em que a pessoa, ainda livre, decidiu beber.",
+  "pegadinha": "Tratar os dois como iguais, porque ambos estavam sem consciência na hora do fato.",
+  "conhecimento": "Causas de exclusão da conduta; CP, art. 28, II (actio libera in causa).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Culpa concorrente da vítima",
+  "dificuldade": 5,
+  "raciocinio": "Culpa concorrente: pena-base. Culpa exclusiva da vítima: sem crime do agente.",
+  "enunciado": "No homicídio culposo, a culpa concorrente da vítima não exclui a responsabilidade penal do agente, mas impõe a redução da pena na terceira fase da dosimetria, como causa geral de diminuição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Direito Penal não admite compensação de culpas, e o agente continua respondendo. A lei, porém, não prevê causa de diminuição para esse caso. O comportamento da vítima é uma das circunstâncias judiciais do art. 59 do CP, avaliadas na primeira fase, quando se fixa a pena-base. Só a culpa exclusiva da vítima afasta o crime do agente.",
+  "pegadinha": "O começo está certo, e o erro está na fase e na natureza da redução.",
+  "conhecimento": "CP, art. 59 (comportamento da vítima); não há compensação de culpas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Excepcionalidade do crime culposo",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro veja se existe a forma culposa. Só depois pense em qualificadora.",
+  "enunciado": "O condutor que, por negligência ao manobrar, destrói o portão de uma repartição pública não responde por crime de dano, qualificado ou simples, embora subsista a obrigação civil de reparar o prejuízo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 18, parágrafo único, do CP, só se pune a forma culposa quando a lei diz isso expressamente. O crime de dano (art. 163) não tem forma culposa. O fato de o bem ser público qualificaria o dano, mas só o doloso. Sobra a reparação do prejuízo na esfera civil.",
+  "pegadinha": "O bem público faz pensar em dano qualificado, mas a qualificadora não cria a forma culposa.",
+  "conhecimento": "CP, art. 18, parágrafo único, e art. 163, parágrafo único, III.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Teoria indiciária (ratio cognoscendi)",
+  "dificuldade": 5,
+  "raciocinio": "Excludente de ilicitude: o fato é típico, mas permitido.",
+  "enunciado": "Pela teoria da ratio cognoscendi, adotada majoritariamente, a tipicidade constitui indício de ilicitude, razão pela qual a prova de que o agente atuou em legítima defesa torna atípica a conduta praticada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa teoria, o fato típico se presume ilícito até que se prove o contrário. Provada a legítima defesa, cai a ilicitude, mas o fato continua típico. Quem diz que a excludente torna o fato atípico é a teoria dos elementos negativos do tipo, que não foi adotada no País.",
+  "pegadinha": "A primeira parte é correta, e a troca aparece só no efeito final.",
+  "conhecimento": "Ratio cognoscendi: fato típico é indício de fato ilícito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Concausa absolutamente independente",
+  "dificuldade": 5,
+  "raciocinio": "Tirou a conduta e o resultado continuou? Não há nexo: só tentativa.",
+  "enunciado": "Com intenção de matar, Ana ministra veneno a Bento, que, antes de a substância produzir efeito, morre em razão de disparo efetuado por terceiro, sem qualquer ajuste entre eles. Ana responderá por homicídio consumado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Faça o teste: retire a conduta de Ana e veja se a morte some. Não some, porque o tiro mataria do mesmo jeito. O disparo é causa absolutamente independente e quebra o nexo com o veneno. Ana responde pelo que fez com intenção de matar: tentativa de homicídio. Quem atirou responde pela morte.",
+  "pegadinha": "O veneno já estava no corpo, e isso dá a impressão de que Ana causou a morte.",
+  "conhecimento": "CP, art. 13, caput: causa é a ação ou omissão sem a qual o resultado não teria ocorrido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Concausa preexistente relativamente independente",
+  "dificuldade": 5,
+  "raciocinio": "Relativamente independente: preexistente ou ao mesmo tempo, responde pelo resultado.",
+  "enunciado": "Com intenção de matar, o agente fere vítima que sabe ser hemofílica, e ela morre em razão da hemorragia agravada por essa condição. Há homicídio consumado, ainda que o ferimento, em pessoa saudável, não fosse letal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A hemofilia já existia, mas só matou porque houve a facada. É causa preexistente relativamente independente, e ela não quebra o nexo causal. Como o agente queria matar e conhecia a doença, responde pelo homicídio consumado. Apenas a causa posterior que, por si só, produz o resultado afasta a imputação.",
+  "pegadinha": "O ferimento não letal em pessoa saudável faz pensar em tentativa.",
+  "conhecimento": "CP, art. 13, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Resultado",
+  "subassunto": "Crime formal e exaurimento",
+  "dificuldade": 5,
+  "raciocinio": "Exaurimento não consuma o crime, mas pode pesar na pena.",
+  "enunciado": "Na extorsão mediante sequestro, o pagamento do resgate é dispensável à consumação, que se dá com a privação da liberdade da vítima, mas pode ser considerado pelo juiz na fixação da pena-base.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime é formal: basta privar a pessoa da liberdade com o fim de obter vantagem (CP, art. 159). O recebimento do resgate vem depois e se chama exaurimento. Ele não muda o crime, mas pode pesar como consequência do crime no art. 59 do CP, na primeira fase da pena.",
+  "pegadinha": "Achar que o exaurimento, por vir depois da consumação, não tem nenhum efeito.",
+  "conhecimento": "CP, arts. 159 e 59.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Omissão",
+  "subassunto": "Omissão própria e imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Garantidor responde pelo resultado. Pessoa comum responde pela omissão.",
+  "enunciado": "Quem, sem vínculo com a vítima nem participação na criação do perigo, deixa de socorrê-la, podendo fazê-lo sem risco pessoal, responde por omissão de socorro com a pena triplicada, e não por homicídio, caso sobrevenha a morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Só responde pelo resultado quem tinha o dever especial de impedi-lo, o garantidor do art. 13, § 2º, do CP. A pessoa comum tem apenas o dever geral de socorrer. Ela comete o crime do art. 135. Se da omissão resulta morte, a pena é triplicada, mas o crime continua o mesmo.",
+  "pegadinha": "A morte da vítima leva a pensar em homicídio por omissão.",
+  "conhecimento": "CP, art. 13, § 2º, e art. 135, parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Imputação objetiva e diminuição do risco",
+  "dificuldade": 5,
+  "raciocinio": "Diminuiu o risco? O resultado não é imputado: fato atípico.",
+  "enunciado": "De acordo com a teoria da imputação objetiva, quem empurra o pedestre para livrá-lo de atropelamento iminente, causando-lhe escoriações, pratica lesão corporal típica, cuja ilicitude é afastada pelo estado de necessidade de terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para essa teoria, só se imputa o resultado a quem cria ou aumenta um risco proibido. Quem empurra o pedestre fez o contrário: diminuiu o risco. Assim, a lesão nem é atribuída a ele, e o fato é atípico. Não se chega a discutir a ilicitude.",
+  "pegadinha": "O estado de necessidade parece encaixar bem, mas a teoria resolve o caso antes, na tipicidade.",
+  "conhecimento": "Imputação objetiva: criação ou aumento de risco proibido que se realiza no resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Tipicidade conglobante",
+  "dificuldade": 5,
+  "raciocinio": "Conglobante: atípico. Visão tradicional: típico, mas lícito.",
+  "enunciado": "Segundo a teoria da tipicidade conglobante, o oficial de justiça que, munido de mandado, apreende bem do devedor pratica fato típico, cuja ilicitude é excluída pelo estrito cumprimento do dever legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa teoria olha o Direito como um conjunto. Se uma norma manda fazer, outra não pode proibir a mesma coisa. Para ela, a conduta imposta pela lei não contraria o ordenamento e já nasce atípica. A solução descrita no item é a da visão tradicional, que usa o art. 23, III, do CP.",
+  "pegadinha": "O item traz a resposta tradicional, que é correta em outra questão, e a atribui à teoria errada.",
+  "conhecimento": "Tipicidade conglobante: tipicidade legal + antinormatividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Permanente e instantâneo de efeitos permanentes",
+  "dificuldade": 5,
+  "raciocinio": "O agente consegue fazer cessar? Permanente. Não consegue mais? Só efeito.",
+  "enunciado": "No crime permanente, a consumação se protrai no tempo por vontade do agente, o que autoriza a prisão em flagrante enquanto não cessar, ao passo que, no instantâneo de efeitos permanentes, só as consequências perduram, independentemente dessa vontade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No sequestro, o crime continua acontecendo enquanto a vítima está presa, e o autor pode encerrá-lo quando quiser. Por isso, cabe flagrante a qualquer momento (CPP, art. 303). No homicídio, a consumação ocorre em um instante. O efeito dura para sempre, mas o crime já acabou.",
+  "pegadinha": "O que dura no tempo: a consumação ou só o efeito dela?",
+  "conhecimento": "CPP, art. 303; crime permanente e crime instantâneo de efeitos permanentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime de mão própria",
+  "dificuldade": 5,
+  "raciocinio": "Mão própria: sem autor mediato, mas com partícipe.",
+  "enunciado": "Os crimes de mão própria, como o falso testemunho, exigem atuação pessoal do agente e, por essa razão, não admitem autoria mediata nem participação de terceiro por induzimento ou instigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na mão própria, só a pessoa indicada na lei pode executar o crime. Por isso, ninguém o pratica usando outra pessoa como instrumento, e a autoria mediata é afastada. A participação, porém, é possível. Quem convence a testemunha a mentir não depõe no lugar dela, mas contribui para o crime.",
+  "pegadinha": "A impossibilidade de executar o crime por outra pessoa não impede de ajudar ou instigar.",
+  "conhecimento": "CP, arts. 29 e 342; crime de mão própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime próprio e comunicação da elementar",
+  "dificuldade": 5,
+  "raciocinio": "Condição pessoal é elementar, e o comparsa sabia dela? Então se comunica.",
+  "enunciado": "O particular que, ciente da condição funcional do comparsa, auxilia servidor a apropriar-se de bem recebido em razão do cargo responde por peculato, por se comunicar a circunstância pessoal que integra o tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O peculato é crime próprio: exige funcionário público como autor. Em regra, as condições pessoais não passam de um agente para o outro. A exceção está no art. 30 do CP: passam quando são elementares do crime. Ser funcionário é elementar do peculato e, como o particular sabia disso, responde pelo mesmo crime.",
+  "pegadinha": "Concluir que o particular responde só por apropriação indébita, por não ser servidor.",
+  "conhecimento": "CP, arts. 30 e 312.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime habitual",
+  "dificuldade": 5,
+  "raciocinio": "Habitual: sem repetição, não há crime.",
+  "enunciado": "O exercício ilegal da medicina, por ser crime habitual, consuma-se com a prática de um único ato privativo da profissão, desde que demonstrada a intenção do agente de reiterar a conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No crime habitual, um ato isolado não é crime. É a repetição que forma a conduta proibida e mostra o modo de vida do agente. A intenção de repetir não substitui a repetição real. Por isso, a doutrina majoritária também não admite tentativa nesse tipo de crime.",
+  "pegadinha": "A intenção de reiterar soa convincente, mas o que a lei pune é a reiteração.",
+  "conhecimento": "CP, art. 282; crime habitual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Tipo misto alternativo",
+  "dificuldade": 5,
+  "raciocinio": "Vários verbos, mesmo objeto, mesmo contexto: um crime só.",
+  "enunciado": "Quem adquire, transporta e guarda a mesma droga para fins de tráfico, em um só contexto, comete crime único, embora a lei descreva cada uma dessas condutas como suficiente para a consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 33 da Lei 11.343/2006 traz vários verbos. Basta um para haver crime. Se a pessoa realiza mais de um com a mesma droga e na mesma situação, não responde várias vezes: é o princípio da alternatividade. Seria diferente com drogas distintas, em momentos separados.",
+  "pegadinha": "Somar um crime para cada verbo praticado.",
+  "conhecimento": "Lei 11.343/2006, art. 33; crime de ação múltipla.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime progressivo e progressão criminosa",
+  "dificuldade": 5,
+  "raciocinio": "Queria o mais grave desde o início? Crime progressivo. Mudou de ideia? Progressão.",
+  "enunciado": "No crime progressivo, o agente pretende inicialmente o resultado menos grave e, depois de alcançá-lo, decide prosseguir para o mais grave, respondendo apenas por este, em razão do princípio da consunção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O item descreve a progressão criminosa, em que o plano muda no meio do caminho. No crime progressivo, o agente quer o resultado mais grave desde o começo e passa pelo menor porque é necessário, como ferir para matar. Nos dois casos, responde só pelo crime mais grave.",
+  "pegadinha": "O efeito final é igual nas duas figuras. O que muda é a vontade no começo.",
+  "conhecimento": "Crime progressivo e progressão criminosa; princípio da consunção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Menor potencial ofensivo",
+  "dificuldade": 5,
+  "raciocinio": "Vítima criança ou adolescente: fora da Lei 9.099, em qualquer contexto.",
+  "enunciado": "São de menor potencial ofensivo os crimes com pena máxima não superior a dois anos, cumulada ou não com multa, inclusive os praticados contra criança ou adolescente, salvo se cometidos em contexto de violência doméstica e familiar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de dois anos está correto (Lei 9.099/1995, art. 61). O erro está na parte final. Desde 2022, o ECA afasta a Lei 9.099 nos crimes cometidos contra criança e adolescente, seja qual for a pena (art. 226, § 1º). Não é preciso haver violência doméstica.",
+  "pegadinha": "A ressalva da violência doméstica lembra a Lei Maria da Penha, mas a regra do ECA é mais ampla.",
+  "conhecimento": "Lei 9.099/1995, art. 61; ECA, art. 226, § 1º; Lei 11.340/2006, art. 41.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Sujeitos do crime",
+  "subassunto": "Pessoa jurídica e crime ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Crime ambiental: a empresa pode responder sozinha.",
+  "enunciado": "A responsabilização penal da pessoa jurídica por crime ambiental prescinde da persecução simultânea da pessoa física que, em tese, teria agido em seu nome, conforme entendimento firmado pelo STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição prevê a punição penal da empresa por crime ambiental e não a condiciona à punição de uma pessoa física (art. 225, § 3º). Por isso, o STF abandonou a chamada dupla imputação. A empresa pode ser processada sozinha, mesmo que não se identifique o responsável interno.",
+  "pegadinha": "A tese antiga, que exigia processar as duas juntas, ainda aparece em provas.",
+  "conhecimento": "CF, art. 225, § 3º; Lei 9.605/1998, art. 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Objeto do crime",
+  "subassunto": "Objeto jurídico e objeto material",
+  "dificuldade": 5,
+  "raciocinio": "Bem protegido existe sempre. Alvo físico, nem sempre.",
+  "enunciado": "Todo crime possui objeto jurídico e objeto material, sendo este a pessoa ou a coisa sobre a qual recai a conduta, e aquele o bem ou interesse tutelado pela norma penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas definições estão corretas. O erro está em “todo crime possui” os dois. O objeto jurídico existe sempre, porque a norma sempre protege algum bem. O objeto material pode faltar, como no falso testemunho e no ato obsceno, em que a conduta não recai sobre pessoa ou coisa determinada.",
+  "pegadinha": "As definições certas distraem da afirmação errada no começo da frase.",
+  "conhecimento": "Objeto jurídico (bem protegido) e objeto material (alvo físico da conduta).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Perigo abstrato e porte de arma",
+  "dificuldade": 5,
+  "raciocinio": "Desmuniciada: crime. Totalmente inapta, com laudo: fato atípico.",
+  "enunciado": "O porte ilegal de arma de fogo é crime de perigo abstrato, razão pela qual se configura ainda que ela esteja desmuniciada, mas a conduta é atípica se a perícia atesta sua total ineficácia para efetuar disparos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No perigo abstrato, a lei já presume o risco. Não é preciso provar que alguém ficou em perigo, e a falta de munição não afasta o crime. Só que o objeto precisa ser uma arma. Se a perícia prova que ela não dispara de jeito nenhum, o meio é absolutamente ineficaz, e o fato é atípico. É o entendimento do STJ.",
+  "pegadinha": "Confundir arma sem munição, que é crime, com arma totalmente inapta, que não é.",
+  "conhecimento": "Lei 10.826/2003, art. 14; perigo abstrato; CP, art. 17.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime plurissubjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Para contar o grupo, o que vale é o número de pessoas, não a idade delas.",
+  "enunciado": "Na associação criminosa, crime plurissubjetivo de condutas paralelas, a participação de adolescente é computada para atingir o número mínimo de integrantes e, além disso, constitui causa de aumento de pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 288 do CP exige três ou mais pessoas unidas com o mesmo fim. Por isso, é de concurso necessário, com condutas paralelas. O adolescente não responde penalmente, mas é contado no grupo. O parágrafo único ainda aumenta a pena até a metade quando participa criança ou adolescente.",
+  "pegadinha": "Achar que o inimputável não conta para o número mínimo.",
+  "conhecimento": "CP, art. 288, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Infração penal",
+  "subassunto": "Crime e contravenção",
+  "dificuldade": 5,
+  "raciocinio": "Contravenção: sem tentativa punível e sem extraterritorialidade.",
+  "enunciado": "A contravenção penal distingue-se do crime, entre outros aspectos, por não ser punível a tentativa e por admitir a aplicação da lei penal nacional a fatos ocorridos no exterior, nas mesmas hipóteses previstas para os crimes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tentativa de contravenção realmente não é punida (Decreto-Lei 3.688/1941, art. 4º). Já a segunda parte inverte a regra. Para as contravenções, a lei nacional só vale para fatos praticados no território do País (art. 2º). A extraterritorialidade do art. 7º do CP alcança apenas crimes.",
+  "pegadinha": "A primeira diferença é verdadeira e dá confiança para aceitar a segunda.",
+  "conhecimento": "Decreto-Lei 3.688/1941, arts. 2º e 4º; CP, art. 7º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Conduta",
+  "subassunto": "Ato reflexo e ação em curto-circuito",
+  "dificuldade": 5,
+  "raciocinio": "Havia algum comando da vontade? Se havia, há conduta.",
+  "enunciado": "A lesão provocada por convulsão epiléptica imprevisível não decorre de conduta penalmente relevante, ao contrário da causada por quem, em explosão emocional repentina, golpeia outra pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na convulsão, o corpo se move sem nenhum comando da vontade: é ato reflexo, e não há conduta. Na explosão emocional, a reação é muito rápida, mas ainda existe vontade. A doutrina a chama de ação em curto-circuito, e ela é conduta. Lembre que a emoção não exclui a imputabilidade (CP, art. 28, I).",
+  "pegadinha": "Rapidez não é falta de vontade.",
+  "conhecimento": "Ato reflexo exclui a conduta; ação em curto-circuito não exclui.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Adequação típica mediata",
+  "dificuldade": 5,
+  "raciocinio": "Precisou de um artigo da Parte Geral para encaixar? Adequação mediata.",
+  "enunciado": "A punição de quem empresta a arma ciente de que será usada em homicídio depende de norma de extensão da Parte Geral, porque a conduta do partícipe não se amolda diretamente à descrição do tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 121 do CP pune quem mata. Quem só empresta a arma não mata, e seu ato não se encaixa direto nesse artigo. A ligação é feita pelo art. 29, que pune quem concorre para o crime. Isso se chama adequação típica mediata. Na tentativa, a ponte é o art. 14, II. Na omissão do garantidor, é o art. 13, § 2º.",
+  "pegadinha": "Supor que o partícipe realiza o tipo penal por conta própria.",
+  "conhecimento": "CP, arts. 13, § 2º, 14, II, e 29 (normas de extensão).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Omissão",
+  "subassunto": "Teoria normativa da omissão",
+  "dificuldade": 5,
+  "raciocinio": "Na omissão, o nexo é criado pela lei, não pela física.",
+  "enunciado": "Nos crimes omissivos impróprios, o Código Penal adotou a teoria naturalística, pela qual o garantidor responde pelo resultado porque sua inércia foi a causa física do evento que ele devia e podia evitar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem fica parado não causa nada no mundo físico. Do nada, nada surge. A ligação entre a omissão e o resultado vem da lei, que impõe a certas pessoas o dever de agir (CP, art. 13, § 2º). Por isso, a teoria adotada é a normativa. O trecho “devia e podia” está correto, mas a teoria e a justificativa estão erradas.",
+  "pegadinha": "O fim do item repete a letra da lei e ajuda a esconder a troca da teoria.",
+  "conhecimento": "CP, art. 13, § 2º; teoria normativa da omissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Crimes incompatíveis com dolo eventual",
+  "dificuldade": 5,
+  "raciocinio": "A lei diz “sabe”? Então não serve “talvez”.",
+  "enunciado": "Não comete denunciação caluniosa quem, em dúvida sobre a autoria, noticia o fato à polícia e dá causa à investigação de pessoa inocente, pois o tipo exige ciência da inocência, sendo inadmissível o dolo eventual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 339 do CP fala em imputar crime a alguém “de que o sabe inocente”. A lei pede certeza, e quem tem dúvida não sabe. O dolo eventual, em que a pessoa aceita o risco, não é suficiente. O mesmo ocorre quando outro tipo usa a expressão “sabe” para exigir dolo direto.",
+  "pegadinha": "A dúvida com aceitação do risco parece dolo eventual, mas esse tipo não o aceita.",
+  "conhecimento": "CP, art. 339; dolo direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Teoria dos elementos negativos do tipo",
+  "dificuldade": 5,
+  "raciocinio": "Tipo total: havendo justificante, o fato é atípico.",
+  "enunciado": "Para a teoria dos elementos negativos do tipo, as causas de justificação integram a ilicitude, formando, com o fato típico, o chamado tipo total de injusto, razão pela qual sua presença mantém íntegra a tipicidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa teoria, as excludentes ficam dentro do próprio tipo, como requisitos que não podem estar presentes. É como se o homicídio fosse “matar alguém, salvo em legítima defesa”. Assim, a presença da excludente afasta a própria tipicidade. A expressão tipo total de injusto está certa, mas o efeito descrito está trocado.",
+  "pegadinha": "O efeito descrito é o da teoria majoritária, e não o da teoria citada.",
+  "conhecimento": "Elementos negativos do tipo: excludente dentro do tipo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Teorias adotadas pelo Código",
+  "dificuldade": 5,
+  "raciocinio": "Previu e quis: direto. Previu e aceitou: eventual. Previu e confiou: culpa consciente.",
+  "enunciado": "Ao tratar do crime doloso, o Código Penal adotou a teoria da representação, segundo a qual basta ao dolo que o agente tenha previsto o resultado como possível, ainda que confie sinceramente em sua não ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Código adotou duas teorias: a da vontade, no dolo direto (“quis o resultado”), e a do assentimento, no dolo eventual (“assumiu o risco de produzi-lo”). Só prever não basta. Quem prevê e confia que nada vai acontecer age com culpa consciente. Pela teoria da representação, essa pessoa teria dolo.",
+  "pegadinha": "Prever é necessário nas duas figuras, mas não é suficiente para o dolo.",
+  "conhecimento": "CP, art. 18, I; teorias da vontade e do assentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Imperícia e falta de habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Imperícia: profissional habilitado que não domina a técnica.",
+  "enunciado": "Segundo a doutrina, a imperícia pressupõe habilitação para a arte, profissão ou ofício, de modo que o leigo que causa lesão ao realizar procedimento privativo de médico age com imprudência, e não com imperícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Imperícia é a falta de aptidão técnica de quem está autorizado a exercer a atividade, como o cirurgião que erra por não dominar a técnica. O leigo que se mete a operar faz algo arriscado sem poder fazer: é imprudência. Mesmo o profissional pode ser imprudente ou negligente, conforme o caso.",
+  "pegadinha": "Falta de conhecimento técnico parece sempre imperícia, mas primeiro é preciso ser da área.",
+  "conhecimento": "CP, art. 18, II: imprudência, negligência e imperícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Previsibilidade objetiva e subjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Objetiva: pessoa comum. Subjetiva: aquele agente.",
+  "enunciado": "A previsibilidade objetiva, elemento da tipicidade do crime culposo, deve ser aferida conforme as condições pessoais do agente, como idade, grau de instrução e experiência de vida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A previsibilidade objetiva usa como medida uma pessoa comum, de prudência média, colocada naquela situação. Se essa pessoa podia prever o resultado, o requisito está presente. As condições pessoais do autor servem para a previsibilidade subjetiva, analisada depois, na culpabilidade.",
+  "pegadinha": "A posição na tipicidade está certa, e o que foi trocado é a medida usada.",
+  "conhecimento": "Elementos do crime culposo: previsibilidade objetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Resultado",
+  "subassunto": "Resultado jurídico e naturalístico",
+  "dificuldade": 5,
+  "raciocinio": "Resultado jurídico: todo crime tem. Naturalístico: nem todo crime tem.",
+  "enunciado": "A violação de domicílio, crime de mera conduta, não produz resultado naturalístico, mas apresenta resultado jurídico, pois todo crime implica lesão ou perigo de lesão ao bem protegido pela norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Resultado naturalístico é mudança no mundo exterior, como a morte ou a perda de um bem. Alguns crimes não têm essa mudança. Resultado jurídico é a ofensa ao bem protegido, e isso existe em todos eles. Ao entrar na casa alheia sem permissão, o agente já fere a tranquilidade do lar (CP, art. 150).",
+  "pegadinha": "Ler que o crime não tem resultado e concluir que não há nenhum tipo de resultado.",
+  "conhecimento": "CP, art. 150; resultado jurídico (normativo) e naturalístico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Limite à regressão causal",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro, é causa? Depois, houve dolo ou culpa?",
+  "enunciado": "Pela teoria da equivalência dos antecedentes, a fabricação lícita da arma integra a cadeia causal do homicídio cometido pelo comprador, mas o fabricante não responde pelo crime por não ter agido com dolo nem com culpa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Faça o teste: sem a arma, aquela morte não teria ocorrido daquele modo. Então, a fabricação é causa física. Só que causar não é o mesmo que responder. Sem dolo e sem culpa não há crime (CP, arts. 18 e 19). É esse filtro que impede de voltar sem fim na cadeia de causas.",
+  "pegadinha": "Negar que a fabricação seja causa só porque a punição seria absurda.",
+  "conhecimento": "CP, arts. 13, caput, 18 e 19.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crime preterdoloso",
+  "subassunto": "Latrocínio e preterdolo",
+  "dificuldade": 5,
+  "raciocinio": "Matou por querer, pela violência do roubo? Continua latrocínio.",
+  "enunciado": "O latrocínio é crime essencialmente preterdoloso, pois a morte, resultado que agrava o roubo, há de decorrer de culpa do agente, configurando-se, se houver dolo quanto a ela, concurso entre roubo e homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O latrocínio é roubo qualificado pelo resultado morte (CP, art. 157, § 3º, II). A morte pode vir de dolo ou de culpa, desde que resulte da violência usada no roubo. Preterdoloso é só o caso em que há dolo no começo e culpa no fim, como na lesão corporal seguida de morte (art. 129, § 3º).",
+  "pegadinha": "Todo preterdoloso é qualificado pelo resultado, mas nem todo qualificado pelo resultado é preterdoloso.",
+  "conhecimento": "CP, arts. 19, 129, § 3º, e 157, § 3º, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Equivalência e causalidade adequada",
+  "dificuldade": 5,
+  "raciocinio": "Regra: equivalência. Exceção do § 1º: causalidade adequada.",
+  "enunciado": "Ao dispor que se considera causa a ação ou omissão sem a qual o resultado não teria ocorrido, o Código Penal adotou como regra a teoria da causalidade adequada, reservando a da equivalência dos antecedentes à superveniência de causa relativamente independente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os nomes estão trocados. A frase “sem a qual o resultado não teria ocorrido” é a da equivalência dos antecedentes, regra do art. 13, caput. A causalidade adequada aparece como exceção no § 1º: a causa posterior que, por si só, produz o resultado afasta a imputação, e o agente responde só pelos atos já praticados.",
+  "pegadinha": "A citação da lei está perfeita. O erro está no nome da teoria.",
+  "conhecimento": "CP, art. 13, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Dever de indenizar o terceiro inocente",
+  "dificuldade": 5,
+  "raciocinio": "Bem de inocente sacrificado: sem crime, mas com indenização.",
+  "enunciado": "Reconhecido na esfera penal o estado de necessidade de quem, para desviar de pedestre surgido de repente por culpa própria, colide com veículo regularmente estacionado, fica afastado o dever de indenizar o dono deste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dono do carro estacionado não causou o perigo. Quando se sacrifica o bem de um terceiro inocente, o estado de necessidade é chamado de agressivo. Não há crime, mas continua o dever de indenizar (Código Civil, art. 929). Quem paga pode depois cobrar do verdadeiro causador do perigo (art. 930).",
+  "pegadinha": "A ideia de que o fato lícito na esfera penal nunca gera indenização.",
+  "conhecimento": "CP, art. 24; Código Civil, arts. 188, II, 929 e 930.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Perigo provocado por culpa",
+  "dificuldade": 5,
+  "raciocinio": "Criou o perigo de propósito: não pode alegar. Por descuido: pode.",
+  "enunciado": "Conforme a doutrina majoritária, quem provoca incêndio por imprudência pode invocar o estado de necessidade em relação à lesão causada a terceiro durante a fuga, sem prejuízo de responder pelo incêndio culposo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 24 do CP nega a excludente a quem provocou o perigo “por sua vontade”. Para a maioria dos autores, a expressão se refere ao dolo. Quem causou o perigo só por descuido ainda pode se salvar com amparo da lei. Ele responde, porém, pelo crime culposo que já tinha praticado.",
+  "pegadinha": "Estender a vedação, que trata do perigo criado de propósito, ao perigo criado por descuido.",
+  "conhecimento": "CP, arts. 24, caput, e 250, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Ataque de animal",
+  "dificuldade": 5,
+  "raciocinio": "Perigo de animal ou coisa: necessidade. Agressão humana: legítima defesa.",
+  "enunciado": "Quem abate cão que o ataca espontaneamente age em estado de necessidade, mas, se o ataque foi ordenado pelo dono do animal, a hipótese é de legítima defesa, por se tratar de agressão humana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Agressão é conduta de pessoa. O animal que ataca sozinho cria um perigo, e afastar um perigo é estado de necessidade. Se o dono manda o cão atacar, o animal vira um instrumento, como uma arma. A agressão passa a ser do dono, e a reação é legítima defesa.",
+  "pegadinha": "O ataque parece igual nos dois casos, mas a origem dele é diferente.",
+  "conhecimento": "CP, arts. 24 e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Possibilidade de fuga",
+  "dificuldade": 5,
+  "raciocinio": "Necessidade: se der, fuja. Legítima defesa: não precisa fugir.",
+  "enunciado": "A exemplo do que ocorre no estado de necessidade, a legítima defesa tem caráter subsidiário, de modo que não aproveita ao agredido que, podendo fugir com segurança, opta por repelir a agressão injusta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No estado de necessidade, o perigo não podia “de outro modo” ser evitado. Se dava para fugir, a excludente não vale. Na legítima defesa, o art. 25 do CP não faz essa exigência. Ninguém é obrigado a recuar diante de uma agressão injusta. O que a lei cobra é meio necessário e uso moderado.",
+  "pegadinha": "Levar um requisito verdadeiro do estado de necessidade para a legítima defesa.",
+  "conhecimento": "CP, arts. 24 e 25; commodus discessus (saída mais cômoda).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Perigo atual e agressão iminente",
+  "dificuldade": 5,
+  "raciocinio": "Na lei: perigo só atual; agressão atual ou iminente.",
+  "enunciado": "Segundo a literalidade do Código Penal, tanto o perigo, no estado de necessidade, quanto a agressão, na legítima defesa, podem ser atuais ou iminentes, desde que não provocados dolosamente pelo agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Compare os textos. O art. 24 fala apenas em “perigo atual”. O art. 25 fala em “agressão, atual ou iminente”. Parte da doutrina aceita também o perigo iminente no estado de necessidade, mas não é isso que está escrito na lei, e o item pergunta pela letra do Código.",
+  "pegadinha": "A expressão “segundo a literalidade” pede o texto da lei, e não a opinião da doutrina.",
+  "conhecimento": "CP, arts. 24, caput, e 25, caput.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Agressão praticada por inimputável",
+  "dificuldade": 5,
+  "raciocinio": "Injusta é a agressão sem amparo na lei, e não a de agressor culpável.",
+  "enunciado": "A agressão praticada por inimputável autoriza a legítima defesa, uma vez que a injustiça do ataque é aferida objetivamente, independentemente da culpabilidade de quem o realiza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Agressão injusta é a que contraria o Direito, e isso se verifica na etapa da ilicitude. Saber se o agressor tinha capacidade de entender é assunto da culpabilidade, que vem depois. Por isso, a vítima pode se defender do ataque de um doente mental. A doutrina só recomenda mais cautela na reação.",
+  "pegadinha": "Pensar que, se o agressor não é punido, o ataque dele seria lícito.",
+  "conhecimento": "CP, arts. 25 e 26.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Defesa real contra defesa putativa",
+  "dificuldade": 5,
+  "raciocinio": "Real contra putativa: cabe. Real contra real: não cabe.",
+  "enunciado": "Não se admite legítima defesa real contra quem atua em legítima defesa putativa, pois este, por supor sinceramente que será atacado, não pratica agressão injusta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem age em defesa putativa imagina um ataque que não existe. A boa-fé pode livrá-lo da pena, mas não torna lícito o ataque a um inocente. Para a pessoa atacada, a agressão é injusta, e ela pode se defender de verdade. O que não existe é legítima defesa real contra legítima defesa real.",
+  "pegadinha": "A sinceridade do erro não muda o lado de quem está sendo atacado sem motivo.",
+  "conhecimento": "CP, arts. 20, § 1º, e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Necessidade recíproca",
+  "dificuldade": 5,
+  "raciocinio": "Necessidade: dois direitos em conflito. Defesa: um certo e um errado.",
+  "enunciado": "Admite-se o estado de necessidade recíproco, mas não a legítima defesa real recíproca, visto que, nesta, a reação justificada de um dos envolvidos retira da conduta do outro o amparo da excludente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Dois náufragos podem disputar a mesma boia. Nenhum dos dois agrediu o outro sem razão: ambos tentam salvar um direito próprio, e os dois são amparados. Na legítima defesa é diferente. Ela exige agressão injusta. Se um se defende de forma lícita, o outro é o agressor e não pode alegar defesa.",
+  "pegadinha": "Aplicar a mesma resposta às duas excludentes.",
+  "conhecimento": "CP, arts. 24 e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Dever legal de enfrentar o perigo",
+  "dificuldade": 5,
+  "raciocinio": "Dever de enfrentar o perigo só impede o estado de necessidade.",
+  "enunciado": "Quem tem o dever legal de enfrentar o perigo, como o policial em serviço, não pode alegar estado de necessidade, vedação que o Código Penal estende à legítima defesa, por identidade de fundamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz a regra do art. 24, § 1º, do CP. Essa proibição, porém, só existe no estado de necessidade. O policial atacado pode agir em legítima defesa como qualquer pessoa. O art. 25, parágrafo único, ainda menciona de modo expresso o agente de segurança que protege refém.",
+  "pegadinha": "A regra verdadeira do começo dá força à extensão inventada no final.",
+  "conhecimento": "CP, arts. 24, § 1º, e 25, parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Causas supralegais",
+  "subassunto": "Consentimento do ofendido",
+  "dificuldade": 5,
+  "raciocinio": "O “não querer” está no tipo? Atípico. Não está? Exclui a ilicitude.",
+  "enunciado": "O consentimento do ofendido afasta a tipicidade quando o dissenso integra a descrição do crime, como na violação de domicílio, e atua como causa supralegal de exclusão da ilicitude nos demais casos de bem disponível e titular capaz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entrar em casa alheia só é crime se for contra a vontade de quem mora nela (CP, art. 150). Se o morador deixa entrar, falta uma parte do tipo. Em outros crimes, a falta de vontade não está escrita na lei. Neles, o consentimento pode afastar a ilicitude, mesmo sem previsão no art. 23, se o bem for disponível.",
+  "pegadinha": "Dizer que o consentimento tem sempre o mesmo efeito.",
+  "conhecimento": "CP, arts. 23 e 150; causa supralegal de justificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Legítima defesa sucessiva",
+  "dificuldade": 5,
+  "raciocinio": "Excesso é agressão nova e autoriza defesa.",
+  "enunciado": "Cessada a agressão, se o agredido prossegue golpeando o agressor já dominado, este não poderá invocar legítima defesa contra tais golpes, por ter dado causa, com a agressão inicial, à situação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A defesa só é legítima enquanto existe agressão. Quando o agressor já está dominado, continuar a bater é excesso, e o excesso é uma nova agressão injusta. Contra ela, o agressor inicial pode se defender. É a legítima defesa sucessiva. Ter começado a briga não lhe tira o direito de se proteger do excesso.",
+  "pegadinha": "O senso comum diz que quem começou perde qualquer direito.",
+  "conhecimento": "CP, arts. 23, parágrafo único, e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estrito cumprimento do dever legal",
+  "subassunto": "Comunicação ao particular",
+  "dificuldade": 5,
+  "raciocinio": "Excludente de ilicitude é do fato, e todos que participam dele aproveitam.",
+  "enunciado": "O particular que, chamado pelos policiais, auxilia no arrombamento de porta durante o regular cumprimento de mandado de busca é também alcançado pelo estrito cumprimento do dever legal, dada a natureza objetiva da excludente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei permite arrombar a porta quando o morador desobedece à ordem de abrir (CPP, art. 245, § 2º). O fato se torna lícito. Um mesmo fato não pode ser lícito para o policial e ilícito para quem o ajudou. Por isso, a excludente alcança coautores e partícipes. O excesso, se houver, é punido (CP, art. 23, parágrafo único).",
+  "pegadinha": "Reservar a excludente só para servidores públicos.",
+  "conhecimento": "CP, art. 23, III; CPP, art. 245, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-01",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Teorias da culpabilidade",
+  "subassunto": "Teoria limitada",
+  "dificuldade": 5,
+  "raciocinio": "Errou o fato: tipo. Errou o que a lei permite: proibição.",
+  "enunciado": "Pela teoria limitada da culpabilidade, o erro sobre a situação de fato de uma causa de justificação recebe tratamento de erro de tipo, ao passo que o erro sobre a existência ou os limites dessa causa é erro de proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Imagine dois enganos na legítima defesa. No primeiro, a pessoa acha que está sendo atacada e não está: errou sobre o fato, e vale a regra do erro de tipo (CP, art. 20, § 1º). No segundo, ela vê o fato certo, mas acha que a lei permite mais do que permite: é erro de proibição (art. 21). Essa é a teoria adotada pelo Código.",
+  "pegadinha": "A teoria extremada trata os dois enganos como erro de proibição.",
+  "conhecimento": "CP, art. 20, § 1º, e art. 21; teoria limitada da culpabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-02",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Teorias da culpabilidade",
+  "subassunto": "Psicológico-normativa e normativa pura",
+  "dificuldade": 5,
+  "raciocinio": "Normativa pura: culpabilidade sem dolo e sem culpa.",
+  "enunciado": "Na teoria psicológico-normativa, dolo e culpa migraram para o fato típico, permanecendo na culpabilidade a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O item descreve a teoria normativa pura, ligada ao finalismo. Na psicológico-normativa, o dolo e a culpa ainda estavam dentro da culpabilidade, ao lado da imputabilidade e da exigibilidade de conduta diversa. A mudança do dolo e da culpa para o fato típico só veio depois.",
+  "pegadinha": "A descrição está perfeita, só que pertence à teoria seguinte.",
+  "conhecimento": "Psicológica, psicológico-normativa e normativa pura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-03",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Critério biopsicológico",
+  "dificuldade": 5,
+  "raciocinio": "Doença mental: doença + incapacidade na hora do fato.",
+  "enunciado": "Comprovado por perícia que o réu era portador de esquizofrenia ao tempo do crime, impõe-se o reconhecimento da inimputabilidade, sendo dispensável apurar se ele compreendia o caráter ilícito do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a doença mental, o Código adota o critério biopsicológico (art. 26). São duas exigências: a doença e, por causa dela, a total incapacidade de entender o fato ou de se controlar naquele momento. A doença sozinha não basta. O critério puramente biológico só vale para os menores de dezoito anos.",
+  "pegadinha": "O laudo que confirma a doença parece resolver tudo.",
+  "conhecimento": "CP, art. 26, caput (biopsicológico), e art. 27 (biológico).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-04",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Maioridade durante crime permanente",
+  "dificuldade": 5,
+  "raciocinio": "Crime permanente: vale a idade enquanto ele ainda está acontecendo.",
+  "enunciado": "O agente que, aos dezessete anos, participa do início de um sequestro e nele persiste até depois de completar dezoito anos, mantendo a vítima em cativeiro, responderá criminalmente como imputável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O sequestro é crime permanente: a consumação se prolonga enquanto a vítima está presa. Depois do aniversário de dezoito anos, o agente continuou praticando o crime, já imputável. Por isso, responde na esfera criminal. Seria diferente se o crime fosse instantâneo e tivesse terminado antes dos dezoito anos.",
+  "pegadinha": "Olhar só o começo da ação e concluir que cabe apenas medida socioeducativa.",
+  "conhecimento": "CP, arts. 4º, 27 e 148.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-05",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Absolvição imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Inimputável: absolve e trata. Semi-imputável: condena, e a pena pode ser trocada.",
+  "enunciado": "Ao reconhecer que o autor de fato típico e ilícito era inteiramente incapaz, por doença mental, de compreender a ilicitude, o juiz proferirá sentença condenatória e substituirá a pena por medida de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inimputável não tem culpabilidade, e sem ela não há condenação. A sentença é absolutória imprópria: absolve, mas impõe medida de segurança (CPP, art. 386, parágrafo único, III). Condenar e trocar a pena pela medida de segurança é possível para o semi-imputável, que tem a capacidade apenas reduzida (CP, art. 98).",
+  "pegadinha": "A medida de segurança aparece nos dois casos, e o que muda é o tipo de sentença.",
+  "conhecimento": "CPP, art. 386, parágrafo único, III; CP, arts. 26, 97 e 98.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-06",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Medida de segurança",
+  "subassunto": "Limite de duração",
+  "dificuldade": 5,
+  "raciocinio": "Teto da medida de segurança: pena máxima prevista para o crime.",
+  "enunciado": "Embora o Código Penal preveja prazo indeterminado para a medida de segurança, o STJ firmou que sua duração não pode ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 97, § 1º, do CP diz que a medida dura enquanto não cessar a periculosidade. Como não existe sanção perpétua, a Súmula 527 do STJ criou um teto: a pena máxima prevista em lei para aquele crime. Não se usa a pena que seria aplicada no caso, e sim a prevista em abstrato.",
+  "pegadinha": "Confundir com a pena aplicada em concreto ou com o limite geral de quarenta anos do art. 75.",
+  "conhecimento": "CP, art. 97, § 1º; Súmula 527 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-07",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Embriaguez acidental incompleta",
+  "dificuldade": 5,
+  "raciocinio": "Inteiramente incapaz: isento. Sem a plena capacidade: pena menor.",
+  "enunciado": "É isento de pena o agente que, por embriaguez proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Repare em “plena capacidade”. Quem não tinha a capacidade plena ainda tinha uma parte dela: a embriaguez era incompleta. Nesse caso, o art. 28, § 2º, do CP só permite reduzir a pena, de um a dois terços. A isenção exige embriaguez completa e agente inteiramente incapaz (art. 28, § 1º).",
+  "pegadinha": "As duas frases da lei são quase iguais: “inteiramente incapaz” isenta, “não possuía a plena capacidade” reduz.",
+  "conhecimento": "CP, art. 28, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-08",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Consciência da ilicitude",
+  "subassunto": "Basta o conhecimento potencial",
+  "dificuldade": 5,
+  "raciocinio": "Podia saber? Responde com pena menor. Não podia saber? Isento.",
+  "enunciado": "Quem pratica o fato sem consciência atual de sua ilicitude, embora pudesse alcançá-la nas circunstâncias, tem a culpabilidade excluída, subsistindo apenas eventual responsabilidade civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A culpabilidade pede só a consciência potencial da ilicitude. Basta que a pessoa pudesse saber que o ato era proibido. Se podia saber e não soube, o erro era evitável: ela responde pelo crime, com a pena reduzida de um sexto a um terço (CP, art. 21). Só o erro inevitável isenta de pena.",
+  "pegadinha": "“Sem consciência atual” parece suficiente para afastar a culpa.",
+  "conhecimento": "CP, art. 21, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-09",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Exigibilidade de conduta diversa",
+  "subassunto": "Coação moral resistível",
+  "dificuldade": 5,
+  "raciocinio": "Irresistível: só o coator responde. Resistível: respondem os dois.",
+  "enunciado": "Sendo resistível a coação moral, o coagido responde pelo crime com pena atenuada, ao passo que o coator responde pelo mesmo fato com a pena agravada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se dava para resistir, era possível exigir outro comportamento, e a culpabilidade continua. O coagido ganha só uma atenuante (CP, art. 65, III, “c”). Quem coage outra pessoa a executar o crime responde junto, com agravante (art. 62, II). Na coação irresistível, só o coator é punido (art. 22).",
+  "pegadinha": "Aplicar à coação resistível o efeito da irresistível, que isenta o coagido.",
+  "conhecimento": "CP, arts. 22, 62, II, e 65, III, “c”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-10",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Exigibilidade de conduta diversa",
+  "subassunto": "Obediência hierárquica",
+  "dificuldade": 5,
+  "raciocinio": "Obediência hierárquica só existe no serviço público.",
+  "enunciado": "A obediência hierárquica exclui a culpabilidade do subordinado que cumpre ordem não manifestamente ilegal, inclusive na relação entre empregado e empregador, desde que haja subordinação jurídica entre eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A excludente do art. 22 do CP exige relação de direito público, como a do servidor com o chefe. A subordinação do emprego privado é de outra natureza e não serve. O empregado pode até ser beneficiado por outro motivo, como a coação moral irresistível ou o erro, mas não pela obediência hierárquica.",
+  "pegadinha": "O requisito da ordem não manifestamente ilegal está certo, e a extensão ao emprego privado está errada.",
+  "conhecimento": "CP, art. 22; hierarquia de direito público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-11",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Emoção e paixão",
+  "subassunto": "Efeitos na pena",
+  "dificuldade": 5,
+  "raciocinio": "Domínio + logo em seguida: diminuição. Influência: atenuante.",
+  "enunciado": "A emoção não exclui a imputabilidade, mas, no homicídio, o domínio de violenta emoção logo em seguida a injusta provocação da vítima é causa de diminuição de pena, e a simples influência de violenta emoção é atenuante genérica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28, I, do CP afasta a ideia de que emoção ou paixão livram da pena. Elas podem, porém, diminuí-la. Se a pessoa está dominada pela emoção e reage logo, o homicídio é privilegiado (art. 121, § 1º). Se está só influenciada, sem exigência de reação imediata, há atenuante (art. 65, III, “c”).",
+  "pegadinha": "Trocar “domínio” por “influência” muda a fase da pena.",
+  "conhecimento": "CP, arts. 28, I, 65, III, “c”, e 121, § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-12",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Embriaguez preordenada e patológica",
+  "dificuldade": 5,
+  "raciocinio": "Bebeu para cometer o crime: agrava. Doença do álcool: art. 26.",
+  "enunciado": "A embriaguez preordenada, além de não afastar a imputabilidade, agrava a pena, enquanto a patológica pode levar à isenção de pena, por receber o tratamento dado à doença mental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na preordenada, a pessoa bebe para criar coragem de cometer o crime. Isso é agravante (CP, art. 61, II, “l”). Na patológica, a dependência do álcool já é uma doença. Se ela tirou por completo a capacidade de entender ou de se controlar, aplica-se o art. 26, como em outras doenças mentais.",
+  "pegadinha": "Achar que nenhuma forma ligada ao álcool fora do caso fortuito pode isentar de pena.",
+  "conhecimento": "CP, arts. 26, 28, II, e 61, II, “l”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-01",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Erro sobre elementar e desclassificação",
+  "dificuldade": 5,
+  "raciocinio": "Errou uma elementar? Veja se o resto da conduta forma outro crime.",
+  "enunciado": "O erro inevitável sobre a condição de funcionário público do ofendido afasta o dolo do desacato, mas não impede que o autor da ofensa responda por injúria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para haver desacato (CP, art. 331), o agente precisa saber que ofende um funcionário público. Se ele não sabe, falta dolo quanto a essa parte do crime. A vontade de ofender a pessoa, porém, continua. Por isso, resta a injúria (art. 140). Nem todo erro de tipo inevitável deixa a pessoa sem punição.",
+  "pegadinha": "A regra geral diz que o erro inevitável leva à atipicidade, mas aqui sobra outro crime.",
+  "conhecimento": "CP, arts. 20, caput, 140 e 331.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-02",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Crime putativo por erro de tipo",
+  "dificuldade": 5,
+  "raciocinio": "Quer o crime, mas ele não existe: putativo. Existe, mas não sabe: erro de tipo.",
+  "enunciado": "Quem transporta talco supondo tratar-se de cocaína não responde por tráfico, por ser o crime apenas imaginário, situação inversa à de quem transporta cocaína supondo ser talco, em que falta o dolo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São dois enganos opostos. No primeiro, a pessoa quer cometer o crime, mas a substância não é droga: é o crime putativo por erro de tipo, e o fato é atípico. No segundo, existe droga de verdade, mas a pessoa não sabe: é o erro de tipo, que exclui o dolo (CP, art. 20). Como o tráfico não tem forma culposa, ela não é punida.",
+  "pegadinha": "Punir o primeiro pela má intenção. Só a intenção não forma crime.",
+  "conhecimento": "CP, art. 20, caput; Lei 11.343/2006, art. 33.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-03",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Erro determinado por terceiro",
+  "dificuldade": 5,
+  "raciocinio": "Enganou de propósito: autor mediato. Enganado sem culpa: não responde.",
+  "enunciado": "O agente que, com intenção de matar, entrega a outrem veneno rotulado como remédio, levando-o a ministrá-lo à vítima, é partícipe do homicídio doloso, respondendo o executor, se inevitável seu erro, pela forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São dois enganos no item. Quem provoca o erro de propósito usa o outro como instrumento. É autor mediato, e não partícipe (CP, art. 20, § 2º). Já o executor que não tinha como perceber a troca não age com dolo nem com culpa, e não responde por nada. Só o erro evitável permitiria o crime culposo.",
+  "pegadinha": "O erro inevitável do executor aparece ligado à consequência do erro evitável.",
+  "conhecimento": "CP, art. 20, caput e § 2º; autoria mediata.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-04",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Erro na execução e erro sobre a pessoa",
+  "dificuldade": 5,
+  "raciocinio": "Nos dois casos, vale a vítima pretendida.",
+  "enunciado": "No erro na execução com resultado único, diversamente do que ocorre no erro sobre a pessoa, consideram-se as condições da vítima efetivamente atingida, já que o agente identificou corretamente o alvo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas figuras são diferentes na origem. No erro sobre a pessoa, o agente confunde quem é a vítima. No erro na execução, sabe quem é, mas erra a mira. A consequência, porém, é igual: valem as condições da pessoa que ele queria atingir. O art. 73 do CP manda aplicar a regra do art. 20, § 3º.",
+  "pegadinha": "A diferença na causa do erro não cria diferença na consequência.",
+  "conhecimento": "CP, arts. 20, § 3º, e 73.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-05",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Erro na execução em legítima defesa",
+  "dificuldade": 5,
+  "raciocinio": "Troque a vítima real pela visada e veja se havia legítima defesa.",
+  "enunciado": "O policial que, em legítima defesa, dispara contra agressor armado e, por erro na execução, atinge apenas terceiro continua, em regra, amparado pela excludente na esfera penal, pois se consideram as condições da pessoa visada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 73 do CP, quem erra o alvo é tratado como se tivesse acertado quem pretendia. Se tivesse acertado o agressor, estaria em legítima defesa. Logo, a excludente continua valendo no campo penal. A indenização ao terceiro inocente é outro assunto, decidido na esfera civil.",
+  "pegadinha": "O terceiro não agrediu ninguém, e isso leva a negar a excludente.",
+  "conhecimento": "CP, arts. 20, § 3º, 25 e 73.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-06",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Limite do resultado diverso do pretendido",
+  "dificuldade": 5,
+  "raciocinio": "Quis o mais grave e só causou o menor? Tentativa do mais grave.",
+  "enunciado": "Quem atira para matar desafeto, erra o alvo e atinge apenas a vidraça de uma loja responde por culpa pelo resultado diverso do pretendido, ficando absorvida por este a tentativa de homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 74 do CP pune o resultado diverso por culpa, “se o fato é previsto como crime culposo”. O dano não tem forma culposa. Aplicar a regra deixaria sem punição quem tentou matar. Por isso, ela é afastada, e o agente responde por tentativa de homicídio.",
+  "pegadinha": "A regra do art. 74 foi feita para o caso contrário: quis quebrar a vidraça e feriu alguém.",
+  "conhecimento": "CP, arts. 14, II, 74 e 163.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-07",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de proibição",
+  "subassunto": "Erro de proibição indireto",
+  "dificuldade": 5,
+  "raciocinio": "Fato visto certo, lei entendida errado: erro de proibição.",
+  "enunciado": "Incorre em erro de proibição indireto o proprietário que, ciente de que lesionar alguém é proibido, dispara contra ladrão desarmado em fuga por acreditar que a lei autoriza essa reação, fazendo jus à redução de pena, se evitável o erro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O proprietário viu os fatos como eram. Ele sabia que o ladrão estava desarmado e fugindo. Seu engano foi sobre o que a lei permite, isto é, sobre os limites da legítima defesa. Isso é erro de proibição indireto. Se podia ter percebido o engano, a pena cai de um sexto a um terço (CP, art. 21).",
+  "pegadinha": "Pensar em erro de tipo, que só caberia se ele errasse sobre os fatos, como imaginar uma arma.",
+  "conhecimento": "CP, arts. 21 e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-08",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de proibição",
+  "subassunto": "Desconhecimento da lei",
+  "dificuldade": 5,
+  "raciocinio": "Não conhecia a lei: atenuante. Não sabia que era proibido, mas podia saber: diminuição.",
+  "enunciado": "O desconhecimento da lei é inescusável e, por isso, não repercute na pena, diversamente do erro evitável sobre a ilicitude do fato, que acarreta sua diminuição de um sexto a um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 21 do CP diz mesmo que o desconhecimento da lei é inescusável, ou seja, não livra da pena. Mas ele tem efeito: é circunstância atenuante (art. 65, II). Já o erro evitável sobre a ilicitude é causa de diminuição, nas frações indicadas. São efeitos diferentes, em fases diferentes do cálculo.",
+  "pegadinha": "“Inescusável” não quer dizer “sem nenhum efeito”.",
+  "conhecimento": "CP, arts. 21 e 65, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-09",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de proibição",
+  "subassunto": "Erro mandamental",
+  "dificuldade": 5,
+  "raciocinio": "Não viu o perigo: tipo. Viu, mas achou que não devia agir: proibição.",
+  "enunciado": "Incorre em erro de tipo o garantidor que, percebendo com exatidão o perigo corrido pela vítima, permanece inerte por acreditar que o ordenamento não lhe impõe o dever de socorrê-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O garantidor entendeu a situação de fato: viu o perigo. Errou sobre o que a lei manda. É erro de proibição mandamental, com os efeitos do art. 21 do CP. Haveria erro de tipo se o engano fosse sobre o fato, por exemplo, se ele achasse que a pessoa estava só brincando na água.",
+  "pegadinha": "O dever de agir aparece ligado ao tipo omissivo, e isso sugere erro de tipo.",
+  "conhecimento": "CP, arts. 13, § 2º, 20 e 21.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-10",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Erro sobre o nexo causal",
+  "dificuldade": 5,
+  "raciocinio": "Quis matar, e a ação dele matou: o caminho exato não importa.",
+  "enunciado": "Se o agente, com intenção de matar a vítima por asfixia, comprime-lhe o rosto com um travesseiro, e ela morre de parada cardíaca provocada pela agressão, haverá homicídio doloso consumado, por ser acidental o erro sobre o nexo causal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O agente queria matar, agiu para isso e a morte veio da ação dele. Só a forma exata foi diferente da imaginada. Esse desvio, chamado aberratio causae, é erro acidental e não afasta o dolo. Não é o mesmo que dolo geral, em que há dois atos e a morte vem do segundo.",
+  "pegadinha": "A causa médica diferente da planejada faz pensar em tentativa.",
+  "conhecimento": "CP, arts. 13, 18, I, e 121; erro de tipo acidental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-11",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Descriminantes putativas",
+  "subassunto": "Culpa imprópria e tentativa",
+  "dificuldade": 5,
+  "raciocinio": "Culpa comum: sem tentativa. Culpa imprópria: cabe tentativa.",
+  "enunciado": "Se o erro evitável sobre a situação de fato leva o agente a atirar contra suposto agressor, que sobrevive, é inadmissível a tentativa, pois a conduta é punida como crime culposo, categoria com ela incompatível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, crime culposo não admite tentativa. Aqui está a exceção. O agente atirou porque quis acertar, só que por engano evitável sobre os fatos. A ação é dolosa, e a lei apenas a pune com a pena do crime culposo (CP, art. 20, § 1º). Isso é culpa imprópria, e nela a doutrina admite a tentativa.",
+  "pegadinha": "A regra geral é verdadeira, mas não vale para a culpa imprópria.",
+  "conhecimento": "CP, arts. 14, II, e 20, § 1º, parte final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-12",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Erro sobre elemento normativo do tipo",
+  "dificuldade": 5,
+  "raciocinio": "A palavra está escrita no crime? O erro sobre ela é de tipo.",
+  "enunciado": "Para a doutrina que prevalece, quando a expressão “indevidamente” integra a descrição legal do crime, o equívoco do agente quanto ao caráter indevido da conduta é tratado como erro de tipo, e não como erro de proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Normalmente, o engano sobre ser ou não permitido é erro de proibição. Mas alguns crimes trazem isso dentro do próprio texto, com palavras como “indevidamente” ou “sem justa causa”. Nesse caso, o engano recai sobre um elemento do tipo. Aplica-se o art. 20 do CP, que exclui o dolo.",
+  "pegadinha": "Todo engano sobre a licitude parece erro de proibição.",
+  "conhecimento": "CP, arts. 20, caput, 21 e 151; elemento normativo do tipo.",
   "origem": "inedita"
  },
  {
