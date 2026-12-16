@@ -301,7 +301,7 @@ export const AULA: AulaEscrita = {
       {
         termo: "OAB",
         faz: "O STF classifica a OAB como “serviço público independente”, categoria única no ordenamento (ADI 3.026). Ela não integra a Administração direta nem a indireta, não faz concurso para o seu pessoal e não precisa licitar.",
-        pista: "Tema 1.024 do STF (RE 1.182.189, 24/4/2023): “O Conselho Federal e os Conselhos Seccionais da Ordem dos Advogados do Brasil não estão obrigados a prestar contas ao Tribunal de Contas da União nem a qualquer outra entidade externa.” As anuidades da OAB não são tributo.",
+        pista: "Tema 1.054 do STF (RE 1.182.189, 24/4/2023): “O Conselho Federal e os Conselhos Seccionais da Ordem dos Advogados do Brasil não estão obrigados a prestar contas ao Tribunal de Contas da União nem a qualquer outra entidade externa.” As anuidades da OAB não são tributo.",
       },
       {
         parte: "12. Regime especial e agências reguladoras",
@@ -393,7 +393,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "A OAB não integra a Administração indireta e não presta contas ao TCU (ADI 3.026 e Tema 1.024 do STF). Os conselhos profissionais são autarquias e prestam contas. Agência reguladora é autarquia de regime especial criada por lei; agência executiva é só qualificação dada por decreto.",
+      "A OAB não integra a Administração indireta e não presta contas ao TCU (ADI 3.026 e Tema 1.054 do STF). Os conselhos profissionais são autarquias e prestam contas. Agência reguladora é autarquia de regime especial criada por lei; agência executiva é só qualificação dada por decreto.",
   },
   questoes: [
     {
@@ -558,7 +558,7 @@ export const AULA: AulaEscrita = {
         "os conselhos podem delegar a fiscalização a entidades privadas",
       ],
       correta: 3,
-      explicacao: "A ADI 3.026 tirou a OAB da Administração indireta, e o Tema 1.024 afastou a prestação de contas. Os demais conselhos exercem poder de polícia e são autárquicos (ADI 1.717).",
+      explicacao: "A ADI 3.026 tirou a OAB da Administração indireta, e o Tema 1.054 afastou a prestação de contas. Os demais conselhos exercem poder de polícia e são autárquicos (ADI 1.717).",
       explicacaoErradas:
         "“sem exceção” esquece a OAB. “autarquia comum” contraria a ADI 3.026. “associações privadas” e “delegar a fiscalização” contrariam a ADI 1.717, que veda delegar poder de polícia a entidade privada.",
       pegadinha: "Colocar a OAB no mesmo regime dos conselhos.",

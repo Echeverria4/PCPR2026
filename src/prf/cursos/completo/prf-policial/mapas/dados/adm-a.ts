@@ -40,7 +40,7 @@ export const MAPAS_ADM_A: MapaAula[] = [
       { rotulo: "Agências", emoji: "📡", cor: "rosa", folhas: ["Reguladora: **mandato fixo**", "Executiva: **contrato de gestão**"] },
     ],
     macete: "Desconcentração fica dentro de casa; descentralização passa para outra pessoa.",
-    cuidado: "A OAB não integra a Administração indireta e não presta contas ao TCU (ADI 3.026 e Tema 1.024).",
+    cuidado: "A OAB não integra a Administração indireta e não presta contas ao TCU (ADI 3.026 e Tema 1.054).",
   },
   {
     aula: "adm-a-04",
