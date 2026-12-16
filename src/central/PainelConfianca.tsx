@@ -118,7 +118,7 @@ export default function PainelConfianca({ tentativas, nomes, acasoDe, onTreinar 
 
       {marcadas.length === 0 ? (
         <p className="cx-conf-vazio">
-          Ainda não há respostas marcadas. No treino, toque em Certeza, Dúvida ou Chute antes de escolher a alternativa.
+          Ainda não há respostas marcadas. No treino, toque em Certeza, Dúvida ou Chute antes de responder.
         </p>
       ) : (
         <Linhas tentativas={marcadas} acaso={acaso} />
