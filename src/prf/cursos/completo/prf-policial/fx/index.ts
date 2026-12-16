@@ -4364,6 +4364,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-geopolitica-x01-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Formação territorial",
+  "subassunto": "Capitanias hereditárias, Governo-Geral e Capitanias da Coroa",
+  "dificuldade": 5,
+  "raciocinio": "O Governo-Geral de 1548 centralizou a coordenação colonial, mas as capitanias hereditárias coexistiram com as reais até retornarem totalmente à Coroa no século XVIII.",
+  "enunciado": "A instituição do Governo-Geral, em 1548, buscou centralizar a administração colonial e coordenar os donatários, extinguindo de imediato o regime de capitanias hereditárias mediante confisco integral pela Coroa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A criação do Governo-Geral em 1548, instalado no ano seguinte, teve realmente o objetivo de reforçar a presença real e coordenar os capitães donatários. Contudo, as capitanias hereditárias não foram extintas de imediato: elas coexistiram com as capitanias reais durante séculos. O retorno integral à Coroa só se completou no século XVIII, por compra ou confisco, culminando nas Capitanias da Coroa organizadas em 1759 em principais e subordinadas.",
+  "pegadinha": "Supor que a criação do Governo-Geral revogou instantaneamente todas as capitanias hereditárias.",
+  "conhecimento": "As capitanias hereditárias e as capitanias reais coexistiram até o século XVIII, quando todas voltaram à Coroa por compra ou confisco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Formação territorial",
+  "subassunto": "União Ibérica, entradas e bandeiras",
+  "dificuldade": 5,
+  "raciocinio": "Entre 1580 e 1640 o tratado de 1494 não foi revogado, mas perdeu efeito prático com o avanço das bandeiras particulares, enquanto as entradas oficiais em regra o respeitavam.",
+  "enunciado": "Na união das coroas ibéricas (1580–1640), o tratado de limites de 1494 não foi formalmente revogado, mas perdeu eficácia prática diante das bandeiras particulares que avançavam além do meridiano, em contraste com as entradas oficiais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Durante o período em que as duas coroas ibéricas estiveram sob o mesmo reinado, o limite fixado em 1494 perdeu seu sentido prático, embora o tratado não tenha sido formalmente revogado. Nesse contexto, as bandeiras eram expedições particulares que não respeitavam a linha divisória e ampliaram enormemente o território ocupado. Já as entradas eram organizadas com financiamento público e, em regra, procuravam respeitar o limite original.",
+  "pegadinha": "Achar que a união das coroas ibéricas revogou formalmente o tratado de 1494 ou confundir o caráter público das entradas com o particular das bandeiras.",
+  "conhecimento": "Na união dinástica (1580–1640), o tratado de 1494 permaneceu formalmente sem revogação, mas perdeu eficácia prática com a expansão bandeirante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Formação territorial",
+  "subassunto": "Império, município neutro e Proclamação da República",
+  "dificuldade": 5,
+  "raciocinio": "O Decreto nº 1/1889 transformou as províncias em estados e o antigo município neutro (criado em 1834, ainda no Império) no ente distrital.",
+  "enunciado": "Ao proclamar a República e introduzir o federalismo pelo Decreto nº 1/1889, o novo regime converteu as províncias imperiais em estados com as mesmas fronteiras e criou, naquele ato, a figura do município neutro para sediar a capital federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 1, de 15 de novembro de 1889, de fato instituiu o federalismo e transformou as vinte províncias do Império em estados, preservando suas fronteiras anteriores. O erro está na origem do município neutro: ele já havia sido criado em 1834, ainda no período imperial, ao desligar a cidade-sede da Corte de sua província. Com a República, esse município neutro deixou de existir nessa condição e foi transformado no ente distrital.",
+  "pegadinha": "Atribuir à Proclamação da República a criação do município neutro, quando ela na verdade o converteu no ente distrital.",
+  "conhecimento": "O município neutro surgiu em 1834, durante o Império, e foi transformado no ente distrital em 1889.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Organização do Estado",
+  "subassunto": "Presidencialismo e investidura nos Três Poderes",
+  "dificuldade": 5,
+  "raciocinio": "No presidencialismo há acumulação de chefia de Estado e de Governo, e entre os Três Poderes apenas o Judiciário não tem titulares escolhidos por voto popular.",
+  "enunciado": "Pela Constituição vigente, o presidencialismo reúne no chefe do Poder Executivo federal as funções de chefe de Estado e de Governo, e apenas o Poder Judiciário prescinde de eleição popular para a investidura de seus titulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na Constituição Federal de 1988, o País adota o sistema presidencialista, no qual o chefe do Poder Executivo federal acumula as funções de chefe de Estado e de chefe de Governo (arts. 76 e 84), atuando de forma independente em relação ao Poder Legislativo bicameral (arts. 2º e 44). Entre os três Poderes da República, somente os titulares do Poder Judiciário não são escolhidos por eleição popular, ingressando na carreira por concurso público ou nomeação constitucional (arts. 93 e 101).",
+  "pegadinha": "Desconfiar da palavra “apenas” e esquecer que tanto o chefe do Executivo quanto os parlamentares do Legislativo são eleitos pela população, ao contrário dos juízes.",
+  "conhecimento": "O presidencialismo concentra chefia de Estado e de Governo no Executivo federal, e o Judiciário é o único Poder cujos titulares não são eleitos pelo povo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Ciclos econômicos",
+  "subassunto": "Arquipélago econômico e cabotagem",
+  "dificuldade": 5,
+  "raciocinio": "Até a primeira metade do século XX, o território operou como células agroexportadoras isoladas ligadas quase só por cabotagem, fragilidade exposta na Segunda Guerra Mundial.",
+  "enunciado": "Até a primeira metade do século XX, o País estruturou-se como arquipélago de células agroexportadoras drenadas para portos e ligadas quase só por cabotagem, fragilidade exposta na Segunda Guerra Mundial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sucessão de grandes ciclos voltados à exportação formou regiões quase autônomas, cada qual escoada por vias voltadas a um porto marítimo, sem integração terrestre consistente entre si. Até a primeira metade do século XX, a ligação entre essas “ilhas” econômicas fazia-se quase exclusivamente pela navegação costeira de cabotagem. Na Segunda Guerra Mundial, ataques de submarinos no litoral bastaram para cortar o contato entre o norte e o sul do território, comprovando esse isolamento interno.",
+  "pegadinha": "Achar que o modelo de “arquipélago econômico” terminou ainda no período colonial ou que já havia forte integração rodoviária nacional antes da segunda metade do século XX.",
+  "conhecimento": "O arquipélago agroexportador persistiu até meados do século XX, com comunicação quase restrita à cabotagem, vulnerabilidade revelada na Segunda Guerra Mundial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Ciclos econômicos",
+  "subassunto": "Pecuária extensiva e expansão interiorana",
+  "dificuldade": 5,
+  "raciocinio": "A pecuária, mais do que a mineração aurífera, dilatou e consolidou o interior de modo permanente, criando fazendas fixas, estradas boiadeiras e feiras.",
+  "enunciado": "No período colonial, a pecuária extensiva atuou como atividade induzida pelo açúcar e pela mineração ao ocupar o sertão e os campos meridionais, mas teve menor capacidade de dilatar e consolidar de modo duradouro o espaço interiorano do que o ciclo aurífero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pecuária realmente surgiu ligada ao abastecimento do litoral açucareiro e depois cresceu para atender às áreas de mineração, inclusive com a criação de mulas para transporte nos campos meridionais. Porém, ao contrário do que afirma o item, foi a pecuária — e não o ouro — o fator com maior capacidade de dilatar e consolidar o território interiorano. Enquanto o ouro entrou em colapso, as fazendas de gado permaneceram como pontos fixos, abrindo estradas boiadeiras e feiras que originaram diversas cidades.",
+  "pegadinha": "Inverter a relação histórica e atribuir ao ciclo do ouro maior poder de consolidação duradoura do interior do que à pecuária.",
+  "conhecimento": "A pecuária foi mais decisiva e duradoura do que o ciclo aurífero para dilatar, fixar e homogeneizar a ocupação do interior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Ciclos econômicos",
+  "subassunto": "Conquista colonial da Amazônia e ciclo da borracha",
+  "dificuldade": 5,
+  "raciocinio": "A conquista colonial amazônica ocorreu sem ciclo exportador (militares e missionários), e o ciclo da borracha entrou em crise após 1910 pela concorrência de plantações estrangeiras.",
+  "enunciado": "A conquista colonial da bacia amazônica prescindiu de ciclo econômico exportador, decorrendo de militares e missionários por defesa territorial, ao passo que o ciclo da borracha colapsou após 1910 pela concorrência de plantações estrangeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entre os séculos XVII e XVIII, a ocupação da bacia amazônica não foi motivada por um grande ciclo econômico exportador, mas pela vontade política de defender a foz contra corsários e disputar espaço com a outra coroa ibérica, por meio de fortes militares e missões religiosas. Bem mais tarde, entre o fim do século XIX e o início do século XX, o ciclo da borracha atingiu seu auge e impulsionou migrações internas, mas entrou em colapso após 1910 quando plantações organizadas no exterior passaram a ofertar o produto de forma mais regular e barata.",
+  "pegadinha": "Presumir que a conquista colonial da Amazônia dependeu de um ciclo econômico exportador ou que o declínio da borracha ocorreu pelo esgotamento das árvores nativas.",
+  "conhecimento": "Militares e jesuítas conquistaram a Amazônia colonial sem ciclo exportador, e o posterior ciclo da borracha declinou após 1910 frente a plantações estrangeiras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Industrialização e integração territorial",
+  "subassunto": "Mercado interno nacional e disparidades regionais",
+  "dificuldade": 5,
+  "raciocinio": "A industrialização no Sudeste integrou o mercado interno, mas gerou competição desigual que reduziu a participação industrial relativa do Nordeste.",
+  "enunciado": "A industrialização acelerada no Sudeste, a partir das décadas de 1920 e 1930, rompeu o isolamento dos mercados regionais e formou um mercado interno nacional, promovendo em contrapartida a expansão equilibrada da participação industrial do Nordeste no conjunto do País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A concentração industrial no Sudeste a partir dos anos 1920 e 1930 efetivamente quebrou o isolamento dos antigos mercados regionais e estruturou um mercado interno nacional. No entanto, esse processo não trouxe equilíbrio industrial entre as regiões. Como os manufaturados do Sudeste tinham escala e tecnologia superiores, a competição desigual limitou o avanço industrial do Sul e fez o Nordeste retroceder em sua participação industrial relativa, agravando a pobreza regional.",
+  "pegadinha": "Associar a formação do mercado interno nacional a uma distribuição equilibrada da indústria no Nordeste, quando houve retração relativa dessa região.",
+  "conhecimento": "A integração do mercado interno pela industrialização do Sudeste impôs concorrência desigual que reduziu a participação industrial relativa do Nordeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Fronteiras",
+  "subassunto": "Formação histórica e extensões das fronteiras",
+  "dificuldade": 5,
+  "raciocinio": "A fronteira terrestre (15.719 km) supera a marítima (7.367 km), mas o período colonial delimitou apenas 17% dela, cabendo mais da metade ao Império e cerca de um terço à República.",
+  "enunciado": "Na conformação histórica das fronteiras terrestres nacionais, cuja extensão atual supera a da seção marítima, a maior parcela dos limites foi efetivamente delimitada ainda durante o período colonial, restando ao Império e à República apenas ajustes residuais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As fronteiras terrestres do País somam 15.719 km e superam de fato a extensão marítima de 7.367 km. Entretanto, os trechos efetivamente delimitados no período colonial correspondem a apenas 17% da atual seção terrestre. A maior parte — pouco mais da metade — foi fixada durante o Império, por acordos diplomáticos e desfechos de conflitos, enquanto aproximadamente um terço foi delimitado no início do período republicano.",
+  "pegadinha": "Confundir a expansão colonial do território com a delimitação efetiva das fronteiras, que ocorreu majoritariamente no Império e no início da República.",
+  "conhecimento": "O período colonial delimitou cerca de 17% das fronteiras terrestres atuais; o Império fixou mais da metade e a República, cerca de um terço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Fronteiras",
+  "subassunto": "Vigilância de fronteiras, Sisfron e Projeto Calha Norte",
+  "dificuldade": 5,
+  "raciocinio": "Os ilícitos fronteiriços ficam na esfera policial sem ameaçar a soberania nacional; o Sisfron e o Projeto Calha Norte (hoje em toda a região amazônica) ampliam a presença estatal.",
+  "enunciado": "Embora a falta de postos e efetivo sujeite as fronteiras terrestres a ilícitos restritos à esfera policial sem ameaça à soberania, o Estado implantou o Sisfron e o Projeto Calha Norte, hoje estendido a toda a região amazônica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A grande extensão territorial e a carência de postos, efetivo e tecnologia tornam as fronteiras terrestres vulneráveis a crimes diversos, mas esses ilícitos permanecem no âmbito policial e não colocam em risco a soberania do Estado. Para ampliar a presença pública e a integração regional, foram adotadas iniciativas como o Projeto Calha Norte — criado em 1985 em concepção militar para a área ao norte do grande rio amazônico e hoje abrangendo toda a região — e o Sisfron, voltado ao monitoramento com radares, drones e telecomunicações.",
+  "pegadinha": "Achar que os ilícitos fronteiriços ameaçam a soberania nacional ou que o Projeto Calha Norte ainda se limita à porção norte do rio principal.",
+  "conhecimento": "Os ilícitos na fronteira restringem-se à esfera policial sem ameaçar a soberania, e o Projeto Calha Norte hoje cobre toda a região amazônica ao lado do Sisfron.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Fronteiras",
+  "subassunto": "Cooperação amazônica e terras indígenas na faixa de fronteira",
+  "dificuldade": 5,
+  "raciocinio": "O tratado amazônico de 1978 reúne os oito Estados soberanos sem o departamento ultramarino, mas a Constituição assegura (e não veda) a demarcação de terras indígenas na faixa de fronteira.",
+  "enunciado": "Enquanto o tratado de cooperação amazônica de 1978 reúne os oito Estados soberanos da região — excluído o departamento ultramarino vizinho —, a Constituição veda a demarcação de terras indígenas na faixa de fronteira por imperativo de defesa nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está de acordo com a organização regional amazônica: o tratado firmado em 1978 reúne os oito Estados soberanos da bacia, sem incluir o departamento ultramarino europeu vizinho. Contudo, a Constituição Federal de 1988 (art. 231) não proíbe a demarcação de terras indígenas na faixa de fronteira; pelo contrário, reconhece e assegura essas demarcações, garantindo inclusive o livre trânsito aos povos cujos territórios se estendem pelos dois lados do limite internacional.",
+  "pegadinha": "Misturar a função de defesa da faixa de fronteira (art. 20, § 2º, da Constituição) com uma suposta proibição constitucional de demarcar terras indígenas nessa área.",
+  "conhecimento": "A Constituição de 1988 assegura a demarcação de terras indígenas na faixa de fronteira e admite o livre trânsito em territórios transfronteiriços.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Divisão regional",
+  "subassunto": "Regionalizações oficiais, geoeconômicas e meio técnico-científico-informacional",
+  "dificuldade": 5,
+  "raciocinio": "Há três recortes distintos: cinco grandes regiões oficiais (1970), três complexos geoeconômicos e quatro regiões pelo meio técnico-científico-informacional (com a Região Concentrada reunindo Sul e Sudeste).",
+  "enunciado": "Diferentemente da divisão oficial em cinco grandes regiões (1970) e dos três complexos geoeconômicos, o recorte pelo meio técnico-científico-informacional divide o País em quatro regiões e reúne Sul e Sudeste na Região Concentrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A divisão regional oficial vigente desde 1970 agrupa os estados em cinco grandes regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul) segundo traços físicos e socioeconômicos. Já a proposta geoeconômica adota três regiões (Amazônia, Centro-Sul e Nordeste) com base no processo histórico e na industrialização. Por fim, o recorte fundado no meio técnico-científico-informacional considera a distribuição desigual de técnicas, informações e finanças para estabelecer quatro regiões — Amazônia, Nordeste, Centro-Oeste e Região Concentrada —, juntando Sul e Sudeste nesta última.",
+  "pegadinha": "Confundir a Região Concentrada (Sul e Sudeste, no modelo de quatro regiões) com o Centro-Sul (do modelo de três complexos geoeconômicos).",
+  "conhecimento": "A regionalização pelo meio técnico-científico-informacional divide o País em quatro regiões e agrega Sul e Sudeste na Região Concentrada.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-info-01-01",
   "materia": "info",
   "aula": "info-01",

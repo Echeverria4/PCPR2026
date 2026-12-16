@@ -510,6 +510,28 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-geopolitica-01-11",
   "fx-geopolitica-01-12"
  ],
+ "geopolitica-x01": [
+  "pol-geopolitica-01-03",
+  "pol-geopolitica-01-04",
+  "pol-geopolitica-01-05",
+  "pol-geopolitica-01-02",
+  "pol-geopolitica-01-06",
+  "pol-geopolitica-01-07",
+  "pol-geopolitica-01-08",
+  "pol-seris21-p-esp-i119",
+  "fx-geopolitica-x01-01",
+  "fx-geopolitica-x01-02",
+  "fx-geopolitica-x01-03",
+  "fx-geopolitica-x01-04",
+  "fx-geopolitica-x01-05",
+  "fx-geopolitica-x01-06",
+  "fx-geopolitica-x01-07",
+  "fx-geopolitica-x01-08",
+  "fx-geopolitica-x01-09",
+  "fx-geopolitica-x01-10",
+  "fx-geopolitica-x01-11",
+  "fx-geopolitica-x01-12"
+ ],
  "info-01": [
   "pol-info-01-05",
   "cmp-adm-prf-info-pf25-i041",
@@ -1926,7 +1948,13 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-pt-07-09",
   "fx-pt-07-10",
   "fx-pt-07-11",
-  "fx-pt-07-12"
+  "fx-pt-07-12",
+  "-ce-cmp-pmpr-pm-pt-a08-04-2",
+  "-ce-cmp-pcpr-pt-056-1",
+  "-ce-cmp-adm-prf-pt-033-1",
+  "-ce-cmp-adm-prf-pt-033-2",
+  "-pol-pcal21-ag-cb-i13",
+  "-ce-cmp-adm-prf-pt-026-1"
  ],
  "pt-08": [
   "cmp-pmpr-pm-pt-a07-09",
@@ -1980,7 +2008,18 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-pt-08-09",
   "fx-pt-08-10",
   "fx-pt-08-11",
-  "fx-pt-08-12"
+  "fx-pt-08-12",
+  "-ce-cmp-pmpr-pm-pt-a07-09-2",
+  "-ce-cmp-pmpr-pm-pt-a07-06-1",
+  "-ce-pol-pt-07-01-1",
+  "-ce-cmp-pmpr-pm-pt-a07-10-2",
+  "-ce-cmp-pmpr-pm-pt-a08-03-1",
+  "-cmp-adm-prf-pt-pf25-i016",
+  "-ce-cmp-pmpr-pm-pt-a03-09-1",
+  "-ce-cmp-pmpr-pm-pt-a03-09-2",
+  "-ce-cmp-pcpr-pt-056-1",
+  "-ce-cmp-pmpr-pm-pt-a09-06-2",
+  "-pol-detranal26-cb1-i13"
  ],
  "pt-09": [
   "pol-pcal21-ag-cb-i1",
