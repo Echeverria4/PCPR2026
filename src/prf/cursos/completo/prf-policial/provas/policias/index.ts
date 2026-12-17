@@ -83,4 +83,85 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "pcpe24ag",
+    titulo: "PC-PE 2024",
+    subtitulo: "Agente de Polícia · prova de 25/2/2024",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 18}, {"nome": "Conhecimentos específicos", "total": 35}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 7 questões, que ficaram fora: 4, 14, 25, 35, 40, 47 e 54. Depois dos recursos, a banca mudou o gabarito: 48 (de A para C); 49 (de B para C).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_PE_23",
+    carregar: () =>
+      import("./pcpe24ag").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcpe24ag",
+            prova: "PC-PE 2024 — Agente de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "25/02/2024",
+            fonte: "Cebraspe — 2024 — PC-PE — Agente de Polícia — prova de 25/2/2024",
+            cadernos: { comum: "PC_PE_23" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcpe24esc",
+    titulo: "PC-PE 2024",
+    subtitulo: "Escrivão de Polícia · prova de 25/2/2024",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 19}, {"nome": "Conhecimentos específicos", "total": 36}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 5 questões, que ficaram fora: 15, 24, 36, 57 e 60.",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_PE_23",
+    carregar: () =>
+      import("./pcpe24esc").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcpe24esc",
+            prova: "PC-PE 2024 — Escrivão de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "25/02/2024",
+            fonte: "Cebraspe — 2024 — PC-PE — Escrivão de Polícia — prova de 25/2/2024",
+            cadernos: { comum: "PC_PE_23" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pmsc23",
+    titulo: "PM-SC 2023",
+    subtitulo: "Soldado · prova de 27/8/2023",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Prova objetiva", "total": 52}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 5 questões, que ficaram fora: 3, 19, 30, 46 e 57. A questão 45 depende de figura e também ficou fora.",
+    pagina: "https://www.cebraspe.org.br/concursos/PM_SC_23_SOLDADO",
+    carregar: () =>
+      import("./pmsc23").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pmsc23",
+            prova: "PM-SC 2023 — Soldado",
+            banca: "Cebraspe",
+            aplicadaEm: "27/08/2023",
+            fonte: "Cebraspe — 2023 — PM-SC — Soldado — prova de 27/8/2023",
+            cadernos: { comum: "PM_SC_23_SOLDADO" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];
