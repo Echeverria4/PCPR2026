@@ -879,6 +879,550 @@ export const AULA: AulaEscrita = {
       explicacao: "O art. 6º pune a recusa discriminatória de matrícula. O art. 20-A alcança todos os crimes da lei em contexto ou com intenção de diversão. A restrição aos arts. 2º-A e 20 está no aumento por função pública.",
       pegadinha: "A idade do aluno afeta o aumento específico do art. 6º.",
       conhecimento: "A causa de aumento do art. 20-A alcança também a recusa discriminatória de matrícula."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Ação afirmativa de iniciativa privada",
+      dificuldade: 5,
+      raciocinio: "Verifique quem pode adotar a medida e se a atuação conjunta é requisito.",
+      enunciado: "Uma associação privada que custeie bolsas para corrigir desigualdades raciais no acesso à graduação só desenvolverá ação afirmativa, na acepção do Estatuto da Igualdade Racial, se atuar em parceria com o Estado.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 1º, parágrafo único, VI, inclui medidas especiais da iniciativa privada. O art. 2º atribui ao Estado e à sociedade o dever de garantir oportunidades iguais. A associação pode agir por conta própria.",
+      pegadinha: "O dever compartilhado parece exigir parceria formal.",
+      conhecimento: "A iniciativa privada pode promover ações afirmativas com recursos próprios."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Saúde e saneamento quilombola",
+      dificuldade: 5,
+      raciocinio: "Compare o alcance geral da política de saúde com a previsão de incentivos para determinados grupos.",
+      enunciado: "A universalidade das políticas de saúde prevista no Estatuto da Igualdade Racial é compatível com incentivos específicos de saneamento básico para moradores de comunidades remanescentes de quilombos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 6º prevê políticas universais de saúde. O art. 8º, parágrafo único, assegura incentivos específicos aos moradores dessas comunidades. Entre eles estão as melhorias de saneamento básico.",
+      pegadinha: "A obra de saneamento pode parecer alheia à política de saúde.",
+      conhecimento: "Os incentivos de saúde para comunidades quilombolas abrangem melhorias de saneamento básico."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "História da população negra no currículo",
+      dificuldade: 5,
+      raciocinio: "Separe a obrigação de ensinar o tema da forma de distribuí-lo pelo currículo.",
+      enunciado: "Uma escola privada de ensino médio que ministre a história da população negra no País exclusivamente na disciplina de história atende à exigência curricular do Estatuto da Igualdade Racial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 11 alcança escolas públicas e privadas de ensino fundamental e médio. O § 1º manda trabalhar esse conteúdo em todo o currículo. Concentrá-lo em uma disciplina deixa de cumprir essa exigência.",
+      pegadinha: "O nome do conteúdo sugere que basta incluí-lo na disciplina de história.",
+      conhecimento: "O ensino da história da população negra no País deve abranger todo o currículo escolar."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Patrimônio cultural e liberdade de crença",
+      dificuldade: 5,
+      raciocinio: "Identifique os bens protegidos em razão de seu vínculo religioso.",
+      enunciado: "O dever estatal de combater a intolerância contra religiões de matriz africana alcança, nos termos do Estatuto da Igualdade Racial, a proteção de mananciais e da flora vinculados a essas religiões.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 26, II, inclui elementos da natureza ligados à prática religiosa. Entre eles estão a vegetação e os mananciais, que são fontes de água. A proteção vai além dos locais de culto e das obras de arte.",
+      pegadinha: "A referência a recursos naturais pode parecer estranha à proteção da crença.",
+      conhecimento: "O vínculo com religiões de matriz africana fundamenta a proteção de bens culturais e naturais prevista no Estatuto."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Ocupação de terras quilombolas e titulação",
+      dificuldade: 5,
+      raciocinio: "Distinga o reconhecimento da propriedade da emissão do título.",
+      enunciado: "O Estatuto da Igualdade Racial reconhece aos remanescentes de comunidades quilombolas que estejam ocupando suas terras a propriedade definitiva, ainda que o Estado não tenha expedido os respectivos títulos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 31 reconhece a propriedade aos remanescentes que ocupam suas terras. Cabe ao Estado emitir os títulos. A falta do documento não transforma o direito reconhecido em mera permissão de uso.",
+      pegadinha: "A emissão do documento parece ser a condição que cria a propriedade.",
+      conhecimento: "O Estatuto reconhece a propriedade definitiva aos remanescentes que ocupam suas terras e impõe ao Estado a titulação."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Identificação racial nos registros de trabalho",
+      dificuldade: 5,
+      raciocinio: "Veja quem escolhe a categoria racial no registro obrigatório.",
+      enunciado: "No formulário de acidente de trabalho, o Estatuto da Igualdade Racial admite que o empregador identifique o grupo racial do empregado por observação direta, desde que use as categorias previamente delimitadas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 39, § 8º, exige a autoclassificação, ou seja, o próprio trabalhador indica seu grupo. O § 9º, II, inclui o formulário de acidente de trabalho. O uso de categorias fixas não transfere a escolha ao empregador.",
+      pegadinha: "As categorias são predeterminadas, mas quem faz a escolha é o trabalhador.",
+      conhecimento: "A identificação racial no formulário de acidente de trabalho segue a autoclassificação em grupos previamente delimitados."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Exceção à cláusula de participação artística",
+      dificuldade: 5,
+      raciocinio: "Confira se a exceção depende da entidade contratante ou do assunto do filme.",
+      enunciado: "Uma autarquia federal que contrate filme publicitário sobre especificidades de determinado grupo étnico fica dispensada, pelo Estatuto da Igualdade Racial, de exigir cláusula de participação de artistas negros.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 46 manda incluir essa cláusula nos contratos de publicidade da autarquia. O § 4º abre uma exceção ligada ao tema da produção. O filme descrito se enquadra nela.",
+      pegadinha: "O caráter público da contratação pode ocultar a exceção temática.",
+      conhecimento: "A exigência de cláusula de participação de artistas negros admite exceção para publicidade sobre especificidades de grupo étnico determinado."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Sinapir e natureza dos conselhos municipais",
+      dificuldade: 5,
+      raciocinio: "Separe a composição do conselho da natureza de suas atribuições.",
+      enunciado: "No âmbito do Sinapir, o conselho municipal de promoção da igualdade étnica previsto no Estatuto da Igualdade Racial tem composição paritária e caráter permanente e deliberativo.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 50 prevê igual número de representantes do poder público e de organizações da sociedade civil representativas da população negra. Essa divisão é chamada de paritária. O conselho é permanente e consultivo, ou seja, cabe a ele opinar sobre as questões submetidas à sua análise.",
+      pegadinha: "A representação paritária pode sugerir que o conselho tenha poder de decisão.",
+      conhecimento: "O Estatuto prevê conselhos permanentes e consultivos com representação paritária do poder público e da sociedade civil."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Ouvidorias permanentes e divisão de competências",
+      dificuldade: 5,
+      raciocinio: "Localize os dois Poderes indicados para a criação das ouvidorias.",
+      enunciado: "Para receber e encaminhar denúncias de discriminação por cor ou etnia, o Estatuto da Igualdade Racial determina a instituição de ouvidorias permanentes no âmbito dos Poderes Executivo e Judiciário federais.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 51 atribui essa tarefa ao poder público federal nos âmbitos do Legislativo e do Executivo. O Judiciário aparece no art. 52 como via de acesso da vítima à justiça. São funções diferentes.",
+      pegadinha: "O acesso da vítima ao Judiciário sugere sua inclusão na regra das ouvidorias.",
+      conhecimento: "O art. 51 prevê ouvidorias permanentes no Legislativo e no Executivo federais."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Assistência à mulher negra em situação de violência",
+      dificuldade: 5,
+      raciocinio: "Compare quem recebe a proteção do artigo e quem é amparado pelo parágrafo único.",
+      enunciado: "A assistência jurídica assegurada pelo Estatuto da Igualdade Racial à mulher negra em situação de violência prescinde da demonstração de que a agressão teve motivação étnica.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 52 trata do acesso das vítimas de discriminação étnica à justiça. Seu parágrafo único assegura assistência física, psíquica, social e jurídica à mulher negra em situação de violência. Essa garantia dispensa prova do motivo racial.",
+      pegadinha: "O requisito de discriminação étnica da regra inicial pode ser transportado indevidamente para o parágrafo.",
+      conhecimento: "A assistência à mulher negra em situação de violência independe da prova de motivação étnica."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Violência policial e discriminação por servidor",
+      dificuldade: 5,
+      raciocinio: "Verifique se uma das obrigações estatais serve de condição para a outra.",
+      enunciado: "O Estatuto da Igualdade Racial condiciona a adoção de medidas especiais contra a violência policial que atinge a população negra à prévia caracterização de ato discriminatório praticado por servidor público.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 53 manda o Estado adotar medidas especiais para coibir essa violência. O art. 54 trata dos atos de discriminação e preconceito de servidores. A apuração de um ato individual não é requisito para a medida preventiva.",
+      pegadinha: "Dois deveres próximos no texto legal parecem formar etapas sucessivas.",
+      conhecimento: "O dever de prevenir a violência policial contra a população negra independe da comprovação prévia de discriminação individual."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Tutela coletiva diante de ameaça",
+      dificuldade: 5,
+      raciocinio: "Examine se já é preciso haver dano e se a ação tem caráter subsidiário.",
+      enunciado: "Para proteger interesses da população negra ameaçados por desigualdade étnica, a ação civil pública é cabível mesmo quando houver outro meio judicial adequado para afastar a ameaça.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 55 admite a ação civil pública, que serve para proteger interesses coletivos. A ameaça já permite recorrer a essa via. A lei prevê outros meios e não exige que sejam tentados antes.",
+      pegadinha: "A existência de outro meio judicial pode sugerir que a ação só cabe em último caso.",
+      conhecimento: "A ação civil pública é uma das vias admitidas para proteger interesses da população negra contra lesão ou ameaça ligada à desigualdade étnica."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Hierarquia da Convenção Interamericana",
+      dificuldade: 5,
+      raciocinio: "Identifique o rito de aprovação do tratado e o efeito dessa escolha.",
+      enunciado: "O rito de aprovação da Convenção Interamericana contra o Racismo pelo Congresso Nacional conferiu ao tratado promulgado pelo Decreto 10.932/2022 hierarquia equivalente à de emenda constitucional.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O preâmbulo do decreto confirma o uso do rito do art. 5º, § 3º, da Constituição. Ele exige dois turnos em cada Casa e três quintos dos votos dos respectivos membros. Por isso, a convenção tem a mesma força de uma emenda.",
+      pegadinha: "O decreto de promulgação pode levar à conclusão de que o tratado tem força de regulamento.",
+      conhecimento: "A Convenção Interamericana contra o Racismo equivale a emenda constitucional pelo rito de aprovação adotado."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Discriminação indireta e desvantagem potencial",
+      dificuldade: 5,
+      raciocinio: "Verifique se a convenção exige resultado já ocorrido.",
+      enunciado: "Para caracterizar discriminação racial indireta segundo a Convenção Interamericana contra o Racismo, um critério aparentemente neutro e sem justificativa legítima deve ter produzido desvantagem racial efetiva.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 1º, item 2, alcança critérios capazes de colocar um grupo em desvantagem particular. A desvantagem pode ser potencial. A convenção ressalva os casos em que há objetivo ou justificativa razoável e legítima à luz dos direitos humanos.",
+      pegadinha: "O risco de desvantagem pode ser confundido com a necessidade de dano consumado.",
+      conhecimento: "A capacidade de gerar desvantagem racial pode caracterizar discriminação indireta mesmo antes de o efeito se concretizar."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Discriminação múltipla e critérios concomitantes",
+      dificuldade: 5,
+      raciocinio: "Confira de onde podem vir os critérios usados simultaneamente.",
+      enunciado: "Para haver discriminação múltipla na acepção da Convenção Interamericana contra o Racismo, os critérios usados em conjunto para restringir direitos devem constar da lista de motivos raciais do próprio tratado.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 1º, item 3, admite critérios reconhecidos em outros instrumentos internacionais. Eles devem atuar juntos e ter por objetivo ou efeito limitar direitos em igualdade de condições. O segundo motivo pode estar fora da lista racial.",
+      pegadinha: "A lista de motivos raciais do item 1 parece esgotar as combinações possíveis.",
+      conhecimento: "A discriminação múltipla pode reunir um motivo racial e outro critério reconhecido internacionalmente."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Monitoramento nacional da convenção",
+      dificuldade: 5,
+      raciocinio: "Veja se o tratado exige criação de órgão ou permite atribuir a função a um órgão existente.",
+      enunciado: "Para cumprir o dever de monitorar internamente a Convenção Interamericana contra o Racismo, o Estado parte pode designar uma instituição nacional já existente, observada sua legislação interna.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 13 permite criar uma instituição ou indicar uma que já exista. O Estado deve comunicar a escolha à secretaria-geral da organização regional. A criação de um órgão novo é facultativa.",
+      pegadinha: "A existência de um comitê internacional pode confundir a escolha do responsável nacional.",
+      conhecimento: "O Estado pode criar ou designar a instituição nacional responsável por acompanhar o cumprimento da convenção."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Petição individual e comunicação entre Estados",
+      dificuldade: 5,
+      raciocinio: "Identifique quem apresenta a denúncia antes de verificar a exigência de declaração.",
+      enunciado: "Na Convenção Interamericana contra o Racismo, a denúncia individual à Comissão Interamericana de Direitos Humanos depende de declaração específica do Estado denunciado aceitando essa competência.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 15, inciso i, autoriza a petição de qualquer pessoa ou grupo. A declaração ali prevista trata da denúncia de um Estado parte contra outro. A exigência foi transferida para a via individual.",
+      pegadinha: "A declaração prevista para comunicações entre Estados foi aplicada à pessoa física.",
+      conhecimento: "A petição individual à comissão independe da declaração de aceitação prevista para comunicações entre Estados."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Periodicidade dos relatórios interamericanos",
+      dificuldade: 5,
+      raciocinio: "Distinga a data da reunião da data em que o tratado passou a valer para cada parte.",
+      enunciado: "Na Convenção Interamericana contra o Racismo, o prazo de um ano para o primeiro relatório ao comitê conta-se da realização da primeira reunião desse órgão, seguindo-se relatórios a cada quatro anos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 15, inciso v, toma como referência a primeira reunião do comitê. A partir dela conta-se um ano para o relatório inicial. Os seguintes obedecem ao intervalo de quatro anos.",
+      pegadinha: "A convenção promulgada pelo Decreto 65.810/1969 conta o prazo inicial da entrada em vigor para cada Estado parte.",
+      conhecimento: "O primeiro relatório interamericano é devido um ano após a primeira reunião do comitê e os demais são quadrienais."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Medidas especiais de proteção racial",
+      dificuldade: 5,
+      raciocinio: "Verifique se o dever de proteção pode ter um indivíduo como destinatário.",
+      enunciado: "A convenção promulgada pelo Decreto 65.810/1969 obriga o Estado parte, quando as circunstâncias o exigirem, a adotar medidas econômicas especiais de proteção mesmo em favor de indivíduos integrantes de um grupo racial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. II, item 2, inclui o campo econômico no dever de agir. A proteção pode alcançar tanto o grupo racial quanto pessoas que o integram. A finalidade é garantir o exercício de direitos em igualdade de condições.",
+      pegadinha: "O alcance coletivo da política pode sugerir que a medida deva abranger o grupo inteiro.",
+      conhecimento: "Quando as circunstâncias exigem proteção especial para assegurar direitos iguais, o Estado parte deve adotar medidas concretas."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Término das ações afirmativas",
+      dificuldade: 5,
+      raciocinio: "Verifique se as condições são alternativas ou cumulativas.",
+      enunciado: "À luz das convenções promulgadas pelos Decretos 65.810/1969 e 10.932/2022, uma medida especial de igualdade racial pode subsistir após atingir seu objetivo, desde que não mantenha direitos separados para grupos distintos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. I, item 4, da primeira convenção e o art. 1º, item 5, da segunda impõem dois limites. A medida não pode manter direitos separados e deve cessar quando alcançar seu fim. Cumprir um limite não afasta o outro.",
+      pegadinha: "Uma condição verdadeira encobre o descumprimento da outra.",
+      conhecimento: "As duas convenções vedam a continuidade da medida especial depois de alcançado seu objetivo."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Composição dos comitês internacionais",
+      dificuldade: 5,
+      raciocinio: "Compare o número de vagas com a forma de escolha de quem as ocupa.",
+      enunciado: "O comitê da convenção promulgada pelo Decreto 65.810/1969 é formado por dezoito peritos eleitos por voto secreto, ao passo que o da Convenção Interamericana contra o Racismo tem um perito nomeado por Estado parte.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. VIII, itens 1 e 2, da primeira convenção prevê eleição secreta de dezoito peritos que atuam em nome próprio. Já o art. 15, inciso iv, da convenção interamericana prevê uma nomeação por Estado parte. Nos dois casos, os peritos atuam com independência.",
+      pegadinha: "Indicar um candidato para eleição é diferente de nomear um integrante do comitê.",
+      conhecimento: "O primeiro comitê tem dezoito integrantes eleitos e o interamericano tem um perito nomeado por Estado parte."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Prazos da comunicação entre Estados",
+      dificuldade: 5,
+      raciocinio: "Associe cada prazo ao ato que deve ser praticado.",
+      enunciado: "Recebida comunicação de outro Estado parte por intermédio do comitê da convenção promulgada pelo Decreto 65.810/1969, o Estado destinatário dispõe de seis meses para apresentar ao comitê suas explicações por escrito.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. XI, item 1, concede três meses para a resposta escrita. Os seis meses do item 2 contam do recebimento da comunicação original. Se a questão continuar sem solução satisfatória, qualquer dos dois Estados pode voltar ao comitê.",
+      pegadinha: "O prazo para levar a questão de volta ao comitê foi usado como prazo de resposta.",
+      conhecimento: "O Estado destinatário tem três meses para enviar explicações escritas ao comitê."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Perfilamento racial e resultado do julgamento",
+      dificuldade: 5,
+      raciocinio: "Separe a votação da tese geral do resultado do pedido individual.",
+      enunciado: "No HC 208.240, a vedação à busca pessoal fundada na cor da pele foi aprovada por unanimidade, embora a maioria do STF tenha afastado a ocorrência de perfilamento racial no caso examinado.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 244 do CPP permite a busca por fundada suspeita sem mandado. O STF exigiu indícios objetivos e rejeitou por unanimidade a seleção pela cor da pele. Para a maioria, a conduta observada no local motivou a busca. Por isso, o pedido foi negado.",
+      pegadinha: "A unanimidade quanto à tese pode sugerir igual consenso sobre os fatos.",
+      conhecimento: "No HC 208.240, o STF vedou a filtragem racial e, por maioria, considerou válida a revista do caso concreto."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Finalidade da busca por fundada suspeita",
+      dificuldade: 5,
+      raciocinio: "Confira se os indícios apontam para algo que a pessoa possa trazer consigo.",
+      enunciado: "Fora dos casos de prisão e busca domiciliar, a suspeita objetivamente fundada de envolvimento em atividade ilícita autoriza a revista sem mandado, ainda que faltem indícios de posse de arma proibida ou de prova material.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Segundo o STJ, o art. 244 do CPP exige indícios de posse de arma proibida ou de objetos ou papéis que sejam prova material da infração. A suspeita genérica de envolvimento não autoriza procurar provas ao acaso. Falta o vínculo entre a suspeita e o que se busca.",
+      pegadinha: "A objetividade dos indícios parece suprir a falta de ligação com o objeto da busca.",
+      conhecimento: "Na busca por fundada suspeita, os indícios devem apontar para a posse de algo abrangido pelo art. 244 do CPP."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Momento da aferição da justa causa",
+      dificuldade: 5,
+      raciocinio: "Reconstrua o que os agentes sabiam antes de iniciar a busca.",
+      enunciado: "Se a única razão para revistar um passageiro tiver sido a impressão subjetiva de nervosismo, a apreensão de arma proibida na revista suprirá a falta inicial de elementos objetivos para a busca pessoal.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Segundo o STJ, a suspeita exigida pelo art. 244 do CPP deve ter base objetiva antes da busca. A impressão de nervosismo, por si só, não basta. O que se encontrou depois não torna válida a revista desde o início.",
+      pegadinha: "O êxito da diligência pode parecer prova de que havia motivo suficiente para iniciá-la.",
+      conhecimento: "O resultado da revista não corrige a falta de fundada suspeita no momento em que a busca foi decidida."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Fuga repentina e prova da motivação",
+      dificuldade: 5,
+      raciocinio: "Examine se a fuga justifica a revista e a quem cabe provar que a pessoa fugiu.",
+      enunciado: "Segundo o STJ, se um pedestre foge correndo ao avistar a equipe policial, a fuga repentina pode justificar busca pessoal em via pública, mas o ônus de demonstrar que ele fugiu permanece com o Estado.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "No HC 877.943, o STJ admitiu que sair correndo nessas condições gera fundada suspeita para os fins do art. 244 do CPP. O Estado deve demonstrar que isso ocorreu. O juiz deve examinar com especial cuidado a coerência dos relatos policiais.",
+      pegadinha: "A palavra dos agentes pode ser confundida com uma presunção que transfere o dever de prova.",
+      conhecimento: "Cabe ao Estado demonstrar a fuga repentina usada para justificar a busca pessoal."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Racismo estrutural e providências na ADPF 973",
+      dificuldade: 5,
+      raciocinio: "Compare as medidas aprovadas com a declaração adicional defendida nos votos vencidos.",
+      enunciado: "Na ADPF 973, ao prever protocolos de atendimento policial à população negra, o STF reconheceu o racismo estrutural e declarou a existência de estado de coisas inconstitucional.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Na ADPF 973, o STF reconheceu o racismo estrutural e determinou medidas que incluem protocolos de atendimento policial. Só parte dos julgadores votou por declarar também um estado de coisas inconstitucional. Essa expressão descreve violações generalizadas de direitos causadas por falhas persistentes do poder público.",
+      pegadinha: "O reconhecimento de violações graves pode parecer equivalente à declaração que ficou vencida.",
+      conhecimento: "Na ADPF 973, o STF determinou providências contra o racismo estrutural sem declarar estado de coisas inconstitucional."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Risco operacional e registro da revista",
+      dificuldade: 5,
+      raciocinio: "Confira se o risco operacional é uma hipótese autônoma de dispensa.",
+      enunciado: "Segundo a Portaria MJSP 855/2025, mesmo na abordagem de um único pedestre, o registro individualizado da busca pessoal pode ser dispensado, mediante justificativa, se o risco operacional inviabilizar a documentação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 16, IV, prevê o registro da identidade da pessoa e das razões da revista. O § 1º permite a dispensa justificada quando o risco impede documentar o procedimento. Essa hipótese independe da presença de multidão.",
+      pegadinha: "As exceções ligadas a grandes eventos podem parecer as únicas previstas.",
+      conhecimento: "O risco operacional que inviabilize a documentação admite dispensa excepcional e justificada do registro individualizado."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Informação e tratamento digno na busca",
+      dificuldade: 5,
+      raciocinio: "Confira se as duas informações devem ser prestadas por iniciativa do agente.",
+      enunciado: "Segundo a Portaria MJSP 855/2025, ao realizar busca pessoal da forma menos invasiva possível, o agente deve comunicar de ofício os motivos da medida, mas só precisa esclarecer os direitos do abordado se este o solicitar.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 16, I, exige que o agente explique com clareza os motivos da busca e os direitos da pessoa. Essa informação independe de pedido. O inciso II exige também que a revista cause o menor constrangimento possível.",
+      pegadinha: "A condição de pedido prévio foi acrescentada à explicação dos direitos.",
+      conhecimento: "O agente deve explicar os motivos da revista e os direitos da pessoa em linguagem compreensível."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Perfilamento por ascendência",
+      dificuldade: 5,
+      raciocinio: "Confira se a origem familiar é um dos critérios protegidos na atuação repressiva.",
+      enunciado: "O dever de proibir o perfilamento racial previsto na Convenção Interamericana contra o Racismo alcança a seleção de passageiros para ação policial repressiva fundada apenas na ascendência, ainda que não se use o critério de cor.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 1º, item 1, inclui a ascendência, ou seja, a origem familiar, entre os critérios protegidos. O art. 4º, inciso v, alcança a repressão baseada nesse critério em lugar de conduta ou informação objetiva sobre a pessoa. O art. 8º aplica a proteção às medidas de segurança.",
+      pegadinha: "O perfilamento pode ocorrer mesmo sem referência à cor da pele.",
+      conhecimento: "A ascendência integra a lista de critérios que não podem substituir dados objetivos de envolvimento em atividade criminosa."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Cadastro de reserva e inscrição por cotas",
+      dificuldade: 5,
+      raciocinio: "Diferencie o momento da inscrição daquele em que se aplica a reserva às vagas.",
+      enunciado: "Em concurso federal regido pela Lei 15.142/2025 e destinado exclusivamente à formação de cadastro de reserva, a opção pelas vagas reservadas fica adiada até que surjam pelo menos duas vagas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 5º, § 3º, permite optar pelas cotas mesmo no cadastro de reserva. O mínimo de duas vagas diz respeito à aplicação da reserva de 30% do art. 1º. O § 4º do art. 5º manda observar a reserva nas vagas que surgirem durante a validade do concurso.",
+      pegadinha: "O número mínimo de vagas foi usado para adiar a opção do candidato.",
+      conhecimento: "A inscrição pelas cotas é admitida mesmo em seleção federal destinada apenas a cadastro de reserva."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Classificação do cotista durante a vida funcional",
+      dificuldade: 5,
+      raciocinio: "Confira qual ordem de classificação produz efeitos depois do ingresso na carreira.",
+      enunciado: "Se a classificação em concurso federal regido pela Lei 15.142/2025 for usada para desempate na carreira, valerá para o cotista a ordem resultante da alternância e da proporcionalidade aplicadas na nomeação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 9º, § 2º, preserva a ordem usada na nomeação quando a classificação no concurso servir para avaliação ou desempate funcional. Essa ordem considera a distribuição das vagas entre as listas. A regra continua a valer depois da posse.",
+      pegadinha: "A classificação pela nota bruta pode parecer a única relevante após a posse.",
+      conhecimento: "A ordem resultante da alternância e da proporcionalidade vale na carreira quando a classificação no concurso for critério de avaliação ou desempate."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Autonomia do critério étnico-racial no ensino superior",
+      dificuldade: 5,
+      raciocinio: "Verifique se os critérios racial e econômico tinham de ser usados em conjunto na política examinada.",
+      enunciado: "Na ADPF 186, o STF admitiu que a universidade pública adotasse critério étnico-racial para a reserva temporária de vagas sem condicionar o benefício à comprovação de baixa renda.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Na ADPF 186, o STF interpretou a igualdade do art. 5º da Constituição como forma de reduzir desigualdades reais. O critério racial pode enfrentar desvantagens históricas sem exigir também um limite de renda. O Tribunal considerou a duração limitada e a revisão periódica da política.",
+      pegadinha: "Uma condição de renda presente em outros programas pode parecer requisito constitucional.",
+      conhecimento: "Na ADPF 186, o STF admitiu o critério étnico-racial sem exigir sua combinação com um limite de renda."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Heteroidentificação e autodeclaração em concurso",
+      dificuldade: 5,
+      raciocinio: "Examine se a avaliação pela comissão complementa ou substitui a declaração.",
+      enunciado: "À luz da tese firmada na ADC 41, a comissão de um concurso público pode substituir a autodeclaração racial do candidato por avaliação própria, desde que preserve sua dignidade e lhe assegure contraditório e ampla defesa.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Na ADC 41, o STF admitiu a heteroidentificação, pela qual uma comissão verifica a declaração racial do candidato. Essa avaliação complementa a autodeclaração. Dar ao candidato oportunidade de contestar o resultado e se defender não permite dispensar sua declaração.",
+      pegadinha: "As garantias de defesa estão corretas, mas a função da comissão foi ampliada.",
+      conhecimento: "A heteroidentificação admitida na ADC 41 é subsidiária à autodeclaração e exige respeito à dignidade e ao direito de defesa."
     }
   ],
 };
