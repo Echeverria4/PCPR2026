@@ -87,6 +87,11 @@ export const PARTES: ParteNova[] = [
         faz: "Polícia federal; polícia rodoviária federal; polícias civis; polícias militares e corpos de bombeiros militares; polícias penais; polícias municipais (novidade, inciso VII).",
       },
       {
+        termo: "Quem faz lei sobre a PRF",
+        faz: "Só a União legisla sobre a competência da Polícia Federal e da PRF (art. 22, XXII). Já segurança pública e defesa social viraram assunto de legislação concorrente: União e estados legislam (art. 24, XVII).",
+        pista: "Privativa: a competência da PRF. Concorrente: segurança pública em geral.",
+      },
+      {
         termo: "Vigência",
         faz: "A Emenda vale desde a publicação, em dezembro de 2026. Mas várias partes dizem “na forma da lei”: o detalhe do trabalho nas ferrovias e hidrovias ainda vai ser regulado.",
       },
@@ -147,6 +152,11 @@ export const PARTES: ParteNova[] = [
       {
         termo: "Identidade funcional (art. 2º)",
         faz: "Dá livre porte de arma e franco acesso aos locais sob fiscalização do órgão. Em serviço, prioridade em todo transporte e comunicação.",
+      },
+      {
+        termo: "Rodovia federal com pedágio (Lei 12.379/2011)",
+        faz: "A União pode administrar a rodovia direto ou por concessão a uma empresa. Nos dois casos ela continua FEDERAL, e o policiamento continua com a PRF.",
+        pista: "A empresa cuida da pista. Polícia é com a PRF.",
       },
       {
         termo: "Carreira (Lei 9.654/1998)",
@@ -330,7 +340,8 @@ export const PARTES: ParteNova[] = [
       },
       {
         termo: "Polícia Militar",
-        faz: "Polícia ostensiva e preservação da ordem pública nos estados.",
+        faz: "Polícia ostensiva e preservação da ordem pública nos estados. Junto com os bombeiros militares, é força auxiliar e reserva do Exército.",
+        pista: "A PRF não é reserva do Exército: é polícia civil da União, mesmo trabalhando fardada.",
       },
       {
         termo: "Polícia municipal (novidade)",
