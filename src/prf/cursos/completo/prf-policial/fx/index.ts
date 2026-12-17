@@ -7224,6 +7224,1206 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-especial-01-01",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Pedido da defesa",
+  "dificuldade": 5,
+  "raciocinio": "Veja quem decide e quem pode pedir.",
+  "enunciado": "Sendo a identificação criminal essencial às investigações, o juiz pode determiná-la de ofício ou a pedido da própria defesa, ainda que o documento civil do investigado seja autêntico e esteja em bom estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, IV, da Lei 12.037/2009 dispensa qualquer defeito no documento: basta que a medida seja essencial à investigação. O juiz decide sozinho ou a pedido do delegado, do Ministério Público ou da defesa. A defesa pode querer a medida para provar que o autor é outra pessoa.",
+  "pegadinha": "Achar que só a polícia e o Ministério Público podem pedir.",
+  "conhecimento": "Essencial à investigação: decide o juiz, de ofício ou a pedido, inclusive da defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-02",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Documento insuficiente nos autos",
+  "dificuldade": 5,
+  "raciocinio": "Confira a última parte: o que a lei manda fazer com o documento apresentado.",
+  "enunciado": "Considerado insuficiente o documento civil apresentado pelo indiciado, a autoridade policial procede à identificação criminal, dispensada a juntada de cópia desse documento aos autos do inquérito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está na lei: documento insuficiente autoriza a identificação criminal. O erro está na juntada. A cópia do documento vai para os autos mesmo quando ele foi considerado insuficiente (art. 3º, parágrafo único, da Lei 12.037/2009).",
+  "pegadinha": "Achar que o documento que não serviu pode ser descartado.",
+  "conhecimento": "Documento insuficiente também é copiado para os autos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-03",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Retirada da identificação",
+  "dificuldade": 5,
+  "raciocinio": "Procure a condição que a lei põe para o pedido.",
+  "enunciado": "Transitada em julgado a absolvição, o réu pode requerer a retirada da identificação fotográfica do processo, ainda que não apresente provas de sua identificação civil, pois a absolvição afasta a dúvida sobre a identidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O direito de pedir a retirada da foto existe, mas a lei exige que o interessado apresente provas de sua identificação civil (art. 7º da Lei 12.037/2009). A absolvição trata da culpa, e não da identidade da pessoa.",
+  "pegadinha": "Esquecer a condição que vem no fim do art. 7º.",
+  "conhecimento": "Tirar a foto dos autos: depois do fim do caso e com prova da identificação civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-04",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Atestado de antecedentes",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem recebe a informação: juízo criminal ou terceiros.",
+  "enunciado": "Antes do trânsito em julgado da sentença condenatória, é vedado mencionar a identificação criminal do indiciado em atestado de antecedentes ou em informações não destinadas ao juízo criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o sigilo do art. 6º da Lei 12.037/2009. Enquanto não houver condenação definitiva, só o juízo criminal pode receber essa informação. Assim, quem ainda é presumido inocente não fica marcado.",
+  "pegadinha": "Pensar que o sigilo vale até contra o juiz criminal.",
+  "conhecimento": "Identificação criminal fora do atestado até a condenação definitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-05",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Perfil genético",
+  "subassunto": "Dados que o banco não revela",
+  "dificuldade": 5,
+  "raciocinio": "Pense no que o exame de DNA pode mostrar e no que a lei proíbe mostrar.",
+  "enunciado": "O banco de perfis genéticos gerido pela perícia oficial pode registrar traços somáticos do investigado, como a cor dos olhos, desde que os dados permaneçam sob sigilo e sirvam apenas à investigação criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As informações do banco não podem revelar traços do corpo nem de comportamento. A única ressalva é a determinação do sexo da pessoa (art. 5º-A, § 1º, da Lei 12.037/2009). O sigilo existe, mas não libera esse tipo de dado.",
+  "pegadinha": "Achar que o sigilo autoriza guardar qualquer característica.",
+  "conhecimento": "Perfil genético não revela traços físicos nem de comportamento, salvo o sexo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-06",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Perfil genético",
+  "subassunto": "Exclusão após absolvição",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte primeiro se a pessoa foi absolvida ou condenada.",
+  "enunciado": "O acusado que teve o perfil genético incluído no banco de dados durante a investigação e foi depois absolvido pode requerer a exclusão do perfil, desde que decorridos vinte anos do trânsito em julgado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de 20 anos é para o condenado, contado do cumprimento da pena e mediante pedido. Para o absolvido, a própria absolvição já é causa de exclusão do perfil (art. 7º-A da Lei 12.037/2009).",
+  "pegadinha": "Aplicar ao absolvido o prazo do condenado.",
+  "conhecimento": "Absolvido: exclui com a absolvição. Condenado: 20 anos após cumprir a pena, a pedido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-07",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Documento antigo",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual é a hipótese e se ela é a única que depende do juiz.",
+  "enunciado": "Um indiciado apresenta carteira de identidade verdadeira e sem rasura, expedida quando ele tinha sete anos, com foto que não permite reconhecê-lo. Nessa situação, a autoridade policial pode proceder à identificação criminal sem despacho do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O tempo decorrido desde a expedição impede identificar bem a pessoa, e essa é uma das hipóteses do art. 3º da Lei 12.037/2009 (inciso VI). O despacho do juiz só é exigido quando o motivo é a necessidade da investigação (inciso IV).",
+  "pegadinha": "Achar que documento verdadeiro sempre impede a identificação criminal.",
+  "conhecimento": "Documento velho que não identifica: pode identificar, sem juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-08",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Perfil genético",
+  "subassunto": "Recusa do condenado",
+  "dificuldade": 5,
+  "raciocinio": "Lembre da lista de faltas graves da execução penal.",
+  "enunciado": "O condenado que se recusa a submeter-se à identificação do perfil genético, quando a Lei de Execução Penal a torna obrigatória, comete falta grave, e não mera falta disciplinar de natureza média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º-A, § 8º, da Lei de Execução Penal diz que a recusa é falta grave, e o art. 50, VIII, repete a regra. A previsão veio com a Lei 13.964/2019.",
+  "pegadinha": "Achar que a recusa é um direito sem nenhuma consequência.",
+  "conhecimento": "Recusar o perfil genético obrigatório: falta grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-09",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Fotografia como único meio",
+  "dificuldade": 5,
+  "raciocinio": "Compare os dois processos e veja se a lei deixa escolher só um.",
+  "enunciado": "A identificação criminal pode ser feita exclusivamente pelo processo fotográfico, dispensada a coleta das impressões digitais, quando a fotografia recente permitir reconhecer o indiciado sem margem de dúvida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A identificação criminal inclui o processo datiloscópico, o das digitais, e o fotográfico (art. 5º da Lei 12.037/2009). A foto é meio auxiliar: a aparência muda com o tempo, e as digitais não.",
+  "pegadinha": "Achar que uma foto boa substitui as digitais.",
+  "conhecimento": "Identificação criminal: digitais e foto, juntas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-10",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Adolescente identificado",
+  "dificuldade": 5,
+  "raciocinio": "Procure a exceção que vem depois da regra.",
+  "enunciado": "O adolescente civilmente identificado não será submetido a identificação compulsória pelos órgãos policiais, nem mesmo para efeito de confrontação em caso de dúvida fundada sobre a sua identidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 109 do Estatuto da Criança e do Adolescente protege o adolescente já identificado, mas traz uma ressalva: cabe a identificação para confrontação, se houver dúvida fundada.",
+  "pegadinha": "Ler a proteção do adolescente como absoluta.",
+  "conhecimento": "Adolescente identificado: só para confrontar, com dúvida fundada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-11",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Identificação criminal",
+  "subassunto": "Dúvida e prisão preventiva",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual é o motivo da prisão e quando ele acaba.",
+  "enunciado": "Persistindo dúvida sobre a identidade civil do preso, que não fornece elementos para esclarecê-la, admite-se a prisão preventiva, devendo ele ser solto logo após a identificação, salvo se outra hipótese recomendar a medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 313, § 1º, do Código de Processo Penal. A prisão dura só até a pessoa ser identificada. Depois disso, continua presa apenas se houver outro motivo legal.",
+  "pegadinha": "Pensar que a dúvida de identidade sozinha mantém a prisão por todo o processo.",
+  "conhecimento": "Dúvida de identidade: preventiva até identificar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-01-12",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Perfil genético",
+  "subassunto": "Laudo de coincidência",
+  "dificuldade": 5,
+  "raciocinio": "Veja quem assina o documento que registra a coincidência.",
+  "enunciado": "As informações do banco de perfis genéticos têm caráter sigiloso, e a coincidência obtida entre perfis deve ser consignada em laudo pericial firmado por perito oficial devidamente habilitado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º-A da Lei 12.037/2009 reúne as duas regras: sigilo dos dados (§ 2º) e laudo de perito oficial para registrar a coincidência (§ 3º). Quem usa os dados para outro fim responde na esfera civil, penal e administrativa.",
+  "pegadinha": "Achar que o relatório da autoridade policial basta para provar a coincidência.",
+  "conhecimento": "Coincidência de DNA: laudo de perito oficial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-01",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Conexão com o júri",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas perguntas: quem julga e quais benefícios cabem.",
+  "enunciado": "Reunida ao processo do tribunal do júri, por conexão, uma infração de menor potencial ofensivo, devem ser observados, quanto a ela, os institutos da transação penal e da composição dos danos civis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A conexão leva o caso para o júri, mas não tira os benefícios. O art. 60, parágrafo único, da Lei 9.099/1995 manda aplicar a transação penal e a composição dos danos também no juízo comum e no júri.",
+  "pegadinha": "Achar que sair do Juizado apaga os benefícios.",
+  "conhecimento": "Conexão muda o juízo, não os benefícios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-02",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Embargos de declaração",
+  "dificuldade": 5,
+  "raciocinio": "Lembre da diferença entre suspender (continua) e interromper (recomeça).",
+  "enunciado": "Opostos embargos de declaração, por escrito ou oralmente, em cinco dias, contra sentença do Juizado Especial Criminal, fica suspenso o prazo para apelar, que volta a correr pelo tempo restante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os embargos no Juizado interrompem o prazo do outro recurso: ele recomeça do zero (art. 83, § 2º, da Lei 9.099/1995). Suspender seria só parar a contagem e aproveitar os dias já passados. O prazo de 5 dias e a forma oral estão certos.",
+  "pegadinha": "A regra antiga falava em suspensão; hoje é interrupção.",
+  "conhecimento": "Embargos no Juizado: 5 dias e interrompem o prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-03",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Recursos contra turma recursal",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a turma recursal é um tribunal.",
+  "enunciado": "Contra acórdão de turma recursal criminal que contraria lei federal cabe recurso especial ao Superior Tribunal de Justiça, sendo incabível, por outro lado, o recurso extraordinário ao Supremo Tribunal Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Está invertido. Contra decisão de turma recursal não cabe recurso especial (STJ, Súmula 203), porque a Constituição só o admite contra decisões de tribunais. Já o recurso extraordinário é cabível (STF, Súmula 640).",
+  "pegadinha": "Trocar os dois recursos de lugar.",
+  "conhecimento": "Turma recursal: RE cabe, REsp não cabe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-04",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Habeas corpus",
+  "dificuldade": 5,
+  "raciocinio": "Suba um degrau a partir de quem praticou o ato.",
+  "enunciado": "O habeas corpus impetrado contra ato de juiz do Juizado Especial Criminal é julgado pela turma recursal, ao passo que o impetrado contra ato da turma recursal estadual é julgado pelo tribunal de justiça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A turma recursal fica logo acima do juiz do Juizado. Contra ato da própria turma, o STF passou a entender que a competência é do tribunal de justiça ou, no Juizado Federal, do tribunal regional federal.",
+  "pegadinha": "A Súmula 690 do STF, que levava o caso ao próprio Supremo, está superada.",
+  "conhecimento": "Contra o juiz: turma recursal. Contra a turma: TJ ou TRF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-05",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Suspensão e crime continuado",
+  "dificuldade": 5,
+  "raciocinio": "Faça a conta: 1 ano mais um sexto ainda cabe no limite?",
+  "enunciado": "No crime continuado, cabe a suspensão condicional do processo se a pena mínima da infração mais grave não superar um ano, devendo ser desprezado, nesse cálculo, o aumento decorrente da continuidade delitiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O aumento entra na conta. Soma-se a pena mínima da infração mais grave com o aumento mínimo de um sexto, e o total não pode passar de 1 ano (STF, Súmula 723; no mesmo sentido, STJ, Súmula 243).",
+  "pegadinha": "Olhar só a pena mínima do crime isolado.",
+  "conhecimento": "Suspensão: a pena mínima conta com o aumento da continuidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-06",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Recurso na transação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre qual dos dois acordos tem sentença irrecorrível.",
+  "enunciado": "Da sentença que acolhe a proposta de transação penal aceita pelo autor do fato cabe apelação, que poderá ser julgada por turma composta de três juízes em exercício no primeiro grau de jurisdição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 76, § 5º, da Lei 9.099/1995 prevê apelação contra a sentença que aplica a pena aceita na transação. O julgamento segue o art. 82: turma de três juízes de primeiro grau, reunidos na sede do Juizado.",
+  "pegadinha": "Confundir com a composição dos danos, cuja sentença é irrecorrível.",
+  "conhecimento": "Transação: cabe apelação. Composição dos danos: irrecorrível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-07",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Transação em crime ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei especial cria uma condição a mais.",
+  "enunciado": "No crime ambiental de menor potencial ofensivo, a proposta de transação penal só pode ser formulada se houver prévia composição do dano ambiental, salvo em caso de comprovada impossibilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 27 da Lei 9.605/1998. Antes da transação, é preciso acertar como o dano ao ambiente será reparado. A lei só dispensa essa etapa quando a reparação for comprovadamente impossível.",
+  "pegadinha": "Aplicar a regra comum, em que a transação não depende da composição.",
+  "conhecimento": "Crime ambiental: primeiro compõe o dano, depois transaciona.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-08",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Prescrição na suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte a quem interessaria a prescrição correr nesse período.",
+  "enunciado": "Aceita a proposta de suspensão condicional do processo, o acusado fica em período de prova por dois a quatro anos, durante o qual o prazo de prescrição do crime continua a correr normalmente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O período de prova é mesmo de 2 a 4 anos, mas a prescrição não corre enquanto o processo está suspenso (art. 89, § 6º, da Lei 9.099/1995). Sem isso, bastaria esperar o tempo passar para escapar da punição.",
+  "pegadinha": "Guardar o prazo e esquecer o efeito sobre a prescrição.",
+  "conhecimento": "Processo suspenso: prescrição parada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-09",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Soma das penas no concurso",
+  "dificuldade": 5,
+  "raciocinio": "Some as penas máximas e compare com o limite.",
+  "enunciado": "Se dois crimes praticados em concurso material têm, cada um, pena máxima de um ano e seis meses, a soma das penas máximas afasta a competência do Juizado Especial Criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada crime, sozinho, é de menor potencial ofensivo. No concurso, porém, o STJ manda somar as penas máximas: aqui, dá 3 anos, acima do limite de 2 anos do art. 61 da Lei 9.099/1995. O caso vai para o juízo comum.",
+  "pegadinha": "Analisar cada crime separado.",
+  "conhecimento": "Concurso de crimes: some as penas antes de comparar com 2 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-10",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Revogação depois do prazo",
+  "dificuldade": 5,
+  "raciocinio": "Veja quando ocorreu o descumprimento, e não quando foi descoberto.",
+  "enunciado": "A suspensão condicional do processo pode ser revogada mesmo depois de terminado o período de prova, desde que o descumprimento das condições tenha ocorrido durante a vigência do benefício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ fixou essa tese em recurso repetitivo. O que importa é a data do descumprimento, e não a data em que o juiz descobriu. Se a falha aconteceu dentro do período de prova, a revogação ainda é possível.",
+  "pegadinha": "Achar que o fim do prazo extingue a punibilidade de forma automática.",
+  "conhecimento": "Descumpriu durante a prova: pode revogar depois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-11",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Recusa do Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de quem é a proposta.",
+  "enunciado": "Presentes os requisitos da suspensão condicional do processo e recusando-se o promotor a propô-la, o juiz que discordar da recusa poderá conceder o benefício de ofício, por ser direito subjetivo do acusado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O juiz não substitui o Ministério Público. Se discordar da recusa, ele remete a questão ao Procurador-Geral, aplicando por analogia o art. 28 do Código de Processo Penal (STF, Súmula 696).",
+  "pegadinha": "Achar que o juiz pode propor no lugar do promotor.",
+  "conhecimento": "Recusa do promotor: o juiz manda ao Procurador-Geral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-02-12",
+  "materia": "especial",
+  "aula": "especial-11",
+  "topico": "Lei 9.099/1995",
+  "subassunto": "Efeitos civis da transação",
+  "dificuldade": 5,
+  "raciocinio": "Separe o acordo com a vítima do acordo com o Ministério Público.",
+  "enunciado": "A sentença que aplica a pena aceita na transação penal vale como título executivo no juízo cível, de modo que a vítima pode cobrar a indenização sem propor ação de conhecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pena da transação não tem efeitos civis: a vítima precisa propor a ação cabível (art. 76, § 6º, da Lei 9.099/1995). Quem gera título executivo no cível é a composição dos danos homologada pelo juiz (art. 74).",
+  "pegadinha": "Trocar o efeito da composição pelo da transação.",
+  "conhecimento": "Composição gera título; transação não tem efeito civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-01",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Omissão de cautela",
+  "subassunto": "Objeto do crime",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual objeto o tipo penal menciona.",
+  "enunciado": "O proprietário que, por descuido, deixa apenas munições ao alcance de criança, que delas se apodera, não comete o crime de omissão de cautela previsto no Estatuto do Desarmamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13, caput, fala só em arma de fogo. Munição e acessório ficaram de fora do texto, e a lei penal não pode ser esticada contra o réu. O caso pode ter outro enquadramento, mas não esse.",
+  "pegadinha": "Estender à munição um crime que cita apenas a arma.",
+  "conhecimento": "Omissão de cautela do caput: só arma de fogo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-02",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Omissão de cautela",
+  "subassunto": "Entrega dolosa",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte primeiro se o agente foi descuidado ou agiu de propósito.",
+  "enunciado": "Quem, de propósito, entrega arma de fogo de uso permitido a adulto com deficiência mental responde por omissão de cautela, já que o art. 13 protege expressamente essa pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 pune o descuido, ou seja, a falta de cautela que permite à pessoa pegar a arma. Entregar de propósito é conduta dolosa: com arma de uso permitido, cai no art. 14, que traz os verbos ceder e fornecer. Se quem recebe é criança ou adolescente, o crime é o do art. 16, § 1º, V.",
+  "pegadinha": "Olhar só para a vítima protegida e esquecer se houve culpa ou dolo.",
+  "conhecimento": "Art. 13 é culposo; entrega de propósito vai para o art. 14 ou 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-03",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Disparo de arma de fogo",
+  "subassunto": "Absorção entre crimes",
+  "dificuldade": 5,
+  "raciocinio": "Compare as penas dos dois crimes antes de falar em absorção.",
+  "enunciado": "No mesmo contexto, o disparo em via pública absorve o porte ilegal da arma, seja ela de uso permitido, seja de uso restrito, pois o porte é sempre o meio para o disparo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A absorção segue a gravidade. O porte de arma de uso restrito (3 a 6 anos) é mais grave do que o disparo (2 a 4 anos), e o crime mais grave não some dentro do mais leve. Por isso, com arma de uso restrito, prevalece o art. 16.",
+  "pegadinha": "Aplicar à arma restrita a solução que vale para a arma permitida.",
+  "conhecimento": "O crime mais leve nunca absorve o mais grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-04",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Porte e posse",
+  "subassunto": "Prova pericial",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas situações: falta de laudo e laudo negativo.",
+  "enunciado": "A condenação por porte ilegal pode apoiar-se em outros meios de prova quando a arma não é apreendida, mas o laudo que atesta a incapacidade total do objeto para disparar afasta o crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime é de perigo abstrato e, em regra, dispensa a perícia. Só que, se a perícia foi feita e mostra que o objeto não dispara de jeito nenhum, ele deixa de ser arma de fogo no sentido da lei. É um caso de crime impossível.",
+  "pegadinha": "Concluir que, se o laudo não é obrigatório, ele também não tem efeito.",
+  "conhecimento": "Laudo dispensável, porém decisivo quando prova que a arma não funciona.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-05",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Causas de aumento",
+  "subassunto": "Reincidência específica",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o número do crime está entre 14 e 18.",
+  "enunciado": "O reincidente específico condenado por possuir irregularmente, em casa, arma de uso permitido terá a pena do art. 12 aumentada da metade, por força do art. 20 do Estatuto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O aumento de metade do art. 20 alcança só os crimes dos arts. 14 a 18. A posse irregular (art. 12) e a omissão de cautela (art. 13) ficaram fora da lista. A reincidência ainda pesa na pena, mas como agravante comum.",
+  "pegadinha": "Imaginar que o aumento vale para todos os crimes do Estatuto.",
+  "conhecimento": "Art. 20: aumento só nos arts. 14, 15, 16, 17 e 18.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-06",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Causas de aumento",
+  "subassunto": "Munição de uso restrito no comércio ilegal",
+  "dificuldade": 5,
+  "raciocinio": "Procure quais objetos a causa de aumento menciona.",
+  "enunciado": "No comércio ilegal, a pena é aumentada da metade quando a mercadoria vendida é munição de uso restrito, mesmo que nenhuma arma de fogo tenha sido encontrada com o comerciante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 19 manda aumentar da metade a pena do comércio ilegal (art. 17) e do tráfico internacional (art. 18) se a arma, o acessório ou a munição forem de uso proibido ou restrito. Basta um desses objetos.",
+  "pegadinha": "Exigir a arma quando a lei também cita acessório e munição.",
+  "conhecimento": "Arts. 17 e 18 com arma, acessório ou munição restrita ou proibida: mais metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-07",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Uso restrito e proibido",
+  "subassunto": "Forma mais grave do art. 16",
+  "dificuldade": 5,
+  "raciocinio": "Compare os objetos do caput com os do § 2º.",
+  "enunciado": "A pena de 4 a 12 anos de reclusão, prevista para o porte de objeto de uso proibido, alcança a arma de fogo, o acessório e a munição classificados nessa categoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O § 2º do art. 16 só menciona arma de fogo de uso proibido. Acessório e munição não aparecem nele, e ampliar a pena maior para esses objetos seria analogia contra o réu.",
+  "pegadinha": "Repetir no § 2º os três objetos que estão no caput.",
+  "conhecimento": "Pena de 4 a 12 anos: apenas arma de fogo de uso proibido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-08",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Porte ilegal",
+  "subassunto": "Porte compartilhado",
+  "dificuldade": 5,
+  "raciocinio": "Procure os dois requisitos: saber e poder usar.",
+  "enunciado": "Uma só arma levada no console do carro pode gerar condenação por porte ilegal para o motorista e o passageiro, desde que ambos saibam dela e possam usá-la a qualquer momento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o chamado porte compartilhado, aceito pelos tribunais superiores. Há coautoria quando os dois têm conhecimento da arma e disponibilidade sobre ela. Se o passageiro não sabia da arma, não responde.",
+  "pegadinha": "Pensar que cada arma só pode ter um portador.",
+  "conhecimento": "Porte compartilhado: ciência mais acesso dos dois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-09",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Disparo de arma de fogo",
+  "subassunto": "Local do disparo",
+  "dificuldade": 5,
+  "raciocinio": "Confira os elementos do texto antes de discutir o perigo.",
+  "enunciado": "Embora o disparo de arma de fogo seja crime de perigo abstrato, atirar em área desabitada, longe de qualquer via pública, não preenche o tipo do art. 15 do Estatuto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perigo não precisa ser provado, mas o lugar faz parte do crime: o art. 15 exige lugar habitado ou suas adjacências, via pública ou em direção a ela. Sem esse elemento, a conduta não se encaixa no tipo.",
+  "pegadinha": "Achar que, no perigo abstrato, o local deixa de importar.",
+  "conhecimento": "Disparo: lugar habitado, adjacências, via pública ou em direção a ela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-10",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Fiança e liberdade",
+  "subassunto": "Porte de arma permitida",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o que o STF derrubou no Estatuto.",
+  "enunciado": "O porte ilegal de arma de fogo de uso permitido só admite fiança quando a arma estiver registrada em nome do próprio agente, regra do Estatuto que continua em vigor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa regra está no parágrafo único do art. 14, mas o STF a declarou inconstitucional na ADI 3.112. Para o Tribunal, é desproporcional negar fiança em crime de perigo sem violência. A fiança cabe também quando a arma não tem registro.",
+  "pegadinha": "Ler o texto da lei e esquecer a decisão do STF.",
+  "conhecimento": "Porte de uso permitido admite fiança, com ou sem registro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-11",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Omissão de cautela",
+  "subassunto": "Dever de comunicar o extravio",
+  "dificuldade": 5,
+  "raciocinio": "Procure se a lei dá um prazo para cumprir o dever.",
+  "enunciado": "O diretor responsável por empresa de transporte de valores comete o crime no instante em que sabe do furto de uma arma da empresa e não registra ocorrência nem comunica o fato à Polícia Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 13 dá prazo: o crime só se forma se ele não registrar a ocorrência e não comunicar a Polícia Federal nas primeiras 24 horas depois do fato. Antes disso, ainda há tempo para cumprir o dever. É o chamado crime a prazo.",
+  "pegadinha": "Esquecer as 24 horas e tratar o crime como imediato.",
+  "conhecimento": "Arma da empresa sumiu: 24 horas para registrar e comunicar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-03-12",
+  "materia": "especial",
+  "aula": "especial-13",
+  "topico": "Uso restrito e proibido",
+  "subassunto": "Numeração raspada",
+  "dificuldade": 5,
+  "raciocinio": "Antes da pena, olhe a numeração da arma.",
+  "enunciado": "Quem raspa a numeração de arma de uso permitido e quem apenas a transporta já raspada estão sujeitos à mesma pena de reclusão, de 3 a 6 anos, prevista no art. 16.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 1º do art. 16 equipara as duas condutas: suprimir a marca (inciso I) e portar, possuir ou transportar arma com numeração suprimida (inciso IV). A pena é a do caput, mesmo sendo a arma de uso permitido.",
+  "pegadinha": "Levar o caso para o art. 14 só porque a arma é de uso permitido.",
+  "conhecimento": "Numeração raspada leva a arma permitida para o art. 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-01",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Crime de organização criminosa",
+  "subassunto": "Embaraço à investigação",
+  "dificuldade": 5,
+  "raciocinio": "Pense no sentido amplo da palavra investigação.",
+  "enunciado": "Embaraçar a apuração de crime que envolva organização criminosa sujeita o agente às penas de quem a integra, ainda que o ato ocorra depois de recebida a denúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, da Lei 12.850/2013 pune com as mesmas penas quem impede ou embaraça a investigação. Para o STJ, a palavra investigação cobre toda a persecução penal, isto é, o inquérito e também a ação penal.",
+  "pegadinha": "Limitar o crime à fase do inquérito.",
+  "conhecimento": "Embaraço vale no inquérito e no processo, com a pena de quem integra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-02",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Conceito de organização criminosa",
+  "subassunto": "Contagem dos integrantes",
+  "dificuldade": 5,
+  "raciocinio": "Separe número de integrantes e culpabilidade.",
+  "enunciado": "A participação de adolescente aumenta a pena da organização criminosa, mas ele, por ser inimputável, não pode ser contado para atingir o mínimo de quatro integrantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inimputável entra na conta das quatro pessoas. O que importa é haver o grupo estruturado, e não a possibilidade de punir cada um. Além de contar no número, a presença dele aumenta a pena de 1/6 a 2/3 (art. 2º, § 4º, I).",
+  "pegadinha": "Confundir poder punir a pessoa com ela fazer parte do grupo.",
+  "conhecimento": "Adolescente conta no mínimo de quatro e ainda aumenta a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-03",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada",
+  "subassunto": "Travessia de fronteira",
+  "dificuldade": 5,
+  "raciocinio": "Note se a operação sai do território nacional.",
+  "enunciado": "Se a ação controlada envolver a travessia de fronteiras, basta a comunicação prévia ao juiz para retardar a intervenção policial, como ocorre nas operações dentro do território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dentro do território, a lei pede a comunicação prévia ao juiz. Com travessia de fronteiras, há mais uma exigência: a cooperação das autoridades dos países do itinerário ou do destino, para reduzir o risco de fuga e de perda do produto do crime (art. 9º).",
+  "pegadinha": "Aplicar à operação internacional só a regra interna.",
+  "conhecimento": "Cruzou fronteira: comunicação ao juiz mais cooperação dos países.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-04",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada",
+  "subassunto": "Sigilo dos autos",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem precisa saber enquanto a operação corre.",
+  "enunciado": "Até o encerramento da ação controlada, o acesso aos autos é restrito ao juiz, ao Ministério Público e ao delegado; concluída a diligência, elabora-se auto circunstanciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que dizem os §§ 3º e 4º do art. 8º da Lei 12.850/2013. O sigilo evita que a operação vaze. No fim, o auto circunstanciado registra o que foi feito, e a defesa pode conhecer e contestar.",
+  "pegadinha": "Incluir o defensor entre os que acessam os autos durante a operação.",
+  "conhecimento": "Ação controlada em curso: só juiz, MP e delegado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-05",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Prazo máximo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual tipo de infiltração tem limite total.",
+  "enunciado": "A infiltração de agentes é autorizada por até seis meses, com possibilidade de renovação, mas o total não pode passar de 720 dias, seja a infiltração presencial, seja virtual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O teto de 720 dias foi previsto só para a infiltração virtual (art. 10-A, § 4º). Na presencial, o prazo é de até 6 meses, com renovações enquanto a necessidade for comprovada, sem limite total na lei.",
+  "pegadinha": "Estender à infiltração presencial o teto da virtual.",
+  "conhecimento": "720 dias é teto apenas da infiltração virtual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-06",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Decisão do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Siga a ordem: pedido, Ministério Público, juiz.",
+  "enunciado": "Representada a infiltração pelo delegado de polícia, o juiz decide em 24 horas, depois da manifestação do Ministério Público, adotadas as medidas para o êxito das investigações e a segurança do agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo curto está no art. 12, § 1º. Quando o pedido vem do delegado, o Ministério Público é ouvido antes. Quando vem do próprio Ministério Público, a lei pede a manifestação técnica do delegado se o inquérito estiver em curso.",
+  "pegadinha": "Achar que a urgência dispensa ouvir o Ministério Público.",
+  "conhecimento": "Infiltração: MP se manifesta e o juiz decide em 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-07",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Risco para o agente",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que aconteceria se fosse preciso esperar a ordem.",
+  "enunciado": "Havendo indícios seguros de risco iminente para o infiltrado, o delegado pode sustar a operação sem esperar ordem judicial, dando ciência imediata ao Ministério Público e ao juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 3º, permite sustar a operação por requisição do Ministério Público ou pelo próprio delegado. A vida do agente vem primeiro, e o controle acontece logo em seguida, com a ciência imediata.",
+  "pegadinha": "Supor que só o juiz, que autorizou, pode interromper.",
+  "conhecimento": "Risco iminente: delegado ou MP sustam e avisam o juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-08",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Crime de organização criminosa",
+  "subassunto": "Policial envolvido",
+  "dificuldade": 5,
+  "raciocinio": "Ligue cada órgão ao seu verbo.",
+  "enunciado": "Se houver indícios da participação de policial nos crimes da Lei 12.850/2013, caberá ao Ministério Público instaurar o inquérito policial, e à Corregedoria de Polícia, acompanhar o feito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os papéis estão trocados. Quem instaura o inquérito é a Corregedoria de Polícia, que comunica ao Ministério Público. Este designa um membro para acompanhar o caso até a conclusão (art. 2º, § 7º).",
+  "pegadinha": "Ler rápido e não perceber a troca dos órgãos.",
+  "conhecimento": "Policial suspeito: a Corregedoria instaura e o MP acompanha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-09",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Colaboração premiada",
+  "subassunto": "Retratação da proposta",
+  "dificuldade": 5,
+  "raciocinio": "Dê atenção ao advérbio do enunciado.",
+  "enunciado": "As partes podem retratar-se da proposta de colaboração premiada, caso em que as provas autoincriminatórias produzidas pelo colaborador não poderão ser usadas exclusivamente em seu desfavor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o texto do art. 4º, § 10. A palavra importante é exclusivamente: elas não podem ser a única base contra ele. Assim, quem tentou colaborar e voltou atrás não é condenado só pelo que entregou.",
+  "pegadinha": "Trocar a proibição parcial por uma proibição total de uso.",
+  "conhecimento": "Retratou: a prova contra si mesmo não pode ser a única.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-10",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Colaboração premiada",
+  "subassunto": "Suspensão do prazo da denúncia",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que acontece com a prescrição enquanto o prazo está parado.",
+  "enunciado": "O prazo para oferecer denúncia contra o colaborador pode ser suspenso por até seis meses, prorrogáveis por igual período, correndo normalmente nesse intervalo o prazo da prescrição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão de até 6 meses, prorrogável por igual período, existe, mas a prescrição também fica suspensa (art. 4º, § 3º). Se ela corresse, o colaborador ganharia tempo só por adiar o cumprimento do acordo.",
+  "pegadinha": "Conferir os seis meses e não ler a parte da prescrição.",
+  "conhecimento": "Suspende a denúncia, suspende a prescrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-11",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Processo",
+  "subassunto": "Prazo da instrução",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de quem foi a culpa pela demora.",
+  "enunciado": "Com réu preso, a instrução criminal deve terminar em até 120 dias, prorrogáveis por até igual período, admitida a prorrogação mesmo quando a demora resulta de falha da acusação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A prorrogação exige decisão fundamentada e só cabe em duas situações: complexidade da causa ou fato procrastinatório atribuível ao réu (art. 22, parágrafo único). Atraso causado pela acusação não pode prolongar a prisão de ninguém.",
+  "pegadinha": "Aceitar qualquer motivo para a prorrogação.",
+  "conhecimento": "120 + 120 dias: causa complexa ou demora provocada pelo réu.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-04-12",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Processo",
+  "subassunto": "Sigilo e vista do defensor",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o sigilo tem limite na ampla defesa.",
+  "enunciado": "Em investigação sigilosa, marcado o depoimento do investigado, seu defensor terá vista prévia dos autos, ainda que classificados como sigilosos, no prazo mínimo de três dias antes do ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 23, parágrafo único, garante essa vista com antecedência mínima de 3 dias, e a autoridade pode ampliar o prazo. O sigilo protege as diligências em andamento, mas não pode impedir o preparo da defesa para o depoimento.",
+  "pegadinha": "Pensar que o sigilo barra também o defensor.",
+  "conhecimento": "Depoimento marcado: vista ao defensor, no mínimo 3 dias antes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-01",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Liderança sem atos de execução",
+  "dificuldade": 5,
+  "raciocinio": "Note que a lei pune mais quem comanda.",
+  "enunciado": "No domínio social estruturado, quem lidera a facção criminosa tem a pena aumentada de dois terços ao dobro, ainda que não tenha praticado pessoalmente os atos materiais de execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, I, da Lei 15.358/2026 aumenta a pena de quem exerce comando ou liderança, individual ou coletiva, mesmo sem atuar com as próprias mãos. A lei mira quem manda, que quase nunca aparece na cena.",
+  "pegadinha": "Exigir que o líder tenha participado diretamente do ataque.",
+  "conhecimento": "Líder de facção: mais 2/3 ao dobro, mesmo sem executar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-02",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Preventiva no favorecimento",
+  "dificuldade": 5,
+  "raciocinio": "Confira quais parágrafos a lei manda aplicar ao art. 3º.",
+  "enunciado": "Segundo a Lei 15.358/2026, a prática tanto do domínio social estruturado quanto do favorecimento a ele é, por si, causa suficiente para a decretação da prisão preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra da causa suficiente está no § 9º do art. 2º e vale para o domínio social estruturado. Ao tratar do favorecimento, o art. 3º, parágrafo único, só manda aplicar os §§ 4º a 8º. O § 9º ficou de fora. No favorecimento, a preventiva segue os requisitos comuns.",
+  "pegadinha": "Estender ao favorecimento tudo o que vale para o crime principal.",
+  "conhecimento": "Favorecimento recebe os §§ 4º a 8º, e não o § 9º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-03",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Falsa alegação de pertencer à facção",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei exige vínculo verdadeiro ou apenas a alegação.",
+  "enunciado": "Comete crime de favorecimento ao domínio social estruturado quem alega falsamente pertencer a facção criminosa para intimidar terceiros, mesmo que nunca tenha tido contato com o grupo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, VI, da Lei 15.358/2026 pune a alegação falsa feita para obter vantagem ou intimidar. O vínculo real não é exigido: a conduta usa o medo da facção. A pena é de 12 a 20 anos de reclusão e multa.",
+  "pegadinha": "Tratar o caso como simples ameaça por faltar ligação verdadeira.",
+  "conhecimento": "Fingir ser da facção para intimidar ou lucrar também é favorecimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-04",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Prazo do inquérito",
+  "dificuldade": 5,
+  "raciocinio": "Depois dos prazos, confira a consequência.",
+  "enunciado": "Nos crimes da Lei 15.358/2026, o inquérito deve terminar em 90 dias, com indiciado preso, ou em 270 dias, se solto, e o descumprimento do prazo leva ao relaxamento automático da prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os prazos estão certos e podem ser prorrogados por igual período. O erro é o efeito automático: o art. 5º, § 4º, diz que o descumprimento não gera por si o relaxamento da prisão, e o juiz avalia as circunstâncias do caso.",
+  "pegadinha": "Conferir só os números e aceitar a consequência errada.",
+  "conhecimento": "90 preso, 270 solto; o atraso não solta de forma automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-05",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Revisão do pedido negado",
+  "dificuldade": 5,
+  "raciocinio": "Veja para onde o pedido vai: tribunal ou Ministério Público.",
+  "enunciado": "Negada a representação do delegado e não havendo recurso do Ministério Público, a Lei 15.358/2026 permite ao delegado levar a matéria, em 48 horas, à revisão da instância superior do órgão ministerial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a novidade do art. 5º, § 6º. O delegado não recorre ao tribunal: ele submete o caso à revisão interna do Ministério Público, que delibera também em 48 horas, conforme a respectiva lei orgânica.",
+  "pegadinha": "Achar que o delegado passa a ter recurso próprio ao tribunal.",
+  "conhecimento": "Pedido negado e MP inerte: 48 horas para pedir revisão no próprio MP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-06",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Afastamento do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que cautelar não é punição.",
+  "enunciado": "Entre as medidas cautelares da Lei 15.358/2026 está o afastamento do servidor investigado, com suspensão da remuneração enquanto durar a investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O afastamento existe, mas é sem prejuízo da remuneração (art. 9º, VII). Como é medida cautelar, decretada antes de qualquer condenação, o servidor continua recebendo.",
+  "pegadinha": "Imaginar que, por ser uma lei dura, ela cortaria o salário.",
+  "conhecimento": "Afastamento cautelar: sai do cargo e continua recebendo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-07",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Perdimento extraordinário",
+  "dificuldade": 5,
+  "raciocinio": "Separe o processo contra a pessoa da discussão sobre o bem.",
+  "enunciado": "Clara a origem ilícita do bem, o juiz pode decretar o seu perdimento extraordinário sem esperar condenação penal, ressalvado o terceiro de boa-fé que não tinha como conhecer essa origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º, § 8º, da Lei 15.358/2026 separa o destino do bem do destino do réu. O § 9º protege o lesado e o terceiro interessado que, agindo de boa-fé, não tinham condições de saber da origem, do uso ou do destino ilícito.",
+  "pegadinha": "Pensar que todo perdimento depende de sentença condenatória.",
+  "conhecimento": "Perdimento extraordinário: origem ilícita clara, sem condenação, salvo boa-fé.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-08",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Instrumento do crime",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a lei exige exclusividade ou só o uso.",
+  "enunciado": "Para o perdimento previsto na Lei 15.358/2026, o veículo da família usado uma vez na ação da facção não é instrumento do crime, pois a lei exige uso exclusivo para essa finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º, § 11, diz o contrário: é instrumento do crime qualquer bem usado na prática delitiva, ainda que não se destine só a isso. O uso misto não protege o bem. A proteção vem da boa-fé do terceiro, se houver.",
+  "pegadinha": "Exigir dedicação exclusiva do bem ao crime.",
+  "conhecimento": "Usou no crime, é instrumento, mesmo sem uso exclusivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-09",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Intervenção em empresa",
+  "dificuldade": 5,
+  "raciocinio": "Observe as palavras iguais e sucessivos.",
+  "enunciado": "Com indícios concretos de que uma empresa é beneficiada por facção, o juiz pode afastar os sócios e nomear interventor por seis meses, prazo prorrogável por períodos iguais e sucessivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A intervenção judicial está no art. 10 da Lei 15.358/2026. Ela busca interromper a atividade criminosa e preservar empregos e contratos de boa-fé. A prorrogação vale enquanto durarem as razões da medida.",
+  "pegadinha": "Supor que a prorrogação só pode acontecer uma vez.",
+  "conhecimento": "Interventor: 6 meses, prorrogáveis por períodos iguais e sucessivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-10",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Ação civil de perdimento",
+  "dificuldade": 5,
+  "raciocinio": "Veja o motivo da absolvição.",
+  "enunciado": "A absolvição penal por falta de provas impede a ação civil de perdimento prevista na Lei 15.358/2026, porque essa ação depende do resultado do processo criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ação civil de perdimento é autônoma e não depende da ação penal. Só a absolvição que reconhece a inexistência do fato a atinge. A falta de provas no processo criminal não tem essa força.",
+  "pegadinha": "Dar a qualquer absolvição o mesmo efeito.",
+  "conhecimento": "Só a absolvição por inexistência do fato barra o perdimento civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-11",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Obstrução e conspiração",
+  "subassunto": "Proteção de familiares",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem o criminoso ameaçaria para pressionar a autoridade.",
+  "enunciado": "Nos crimes de obstrução e de conspiração contra ações de combate ao crime organizado, a proteção penal alcança parente consanguíneo até o terceiro grau da autoridade ou da testemunha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 21-A e 21-B da Lei 12.850/2013 cobrem a violência ou a ameaça contra cônjuge, companheiro, filho ou parente consanguíneo até o terceiro grau, ou por afinidade, das pessoas protegidas. O ataque à família costuma ser usado para intimidar.",
+  "pegadinha": "Limitar a proteção à própria autoridade.",
+  "conhecimento": "Arts. 21-A e 21-B protegem também a família.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-12",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Obstrução e conspiração",
+  "subassunto": "Ajuste entre pessoas",
+  "dificuldade": 5,
+  "raciocinio": "Separe o conceito de organização do ajuste pontual.",
+  "enunciado": "O crime de conspiração contra ações de combate ao crime organizado exige o ajuste de pelo menos quatro pessoas, número mínimo da própria organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a conspiração do art. 21-B, bastam duas pessoas que se ajustem para a violência ou a ameaça. O mínimo de quatro é do conceito de organização criminosa, que está em outro artigo da mesma lei.",
+  "pegadinha": "Levar o número de um crime para outro da mesma lei.",
+  "conhecimento": "Conspiração: duas pessoas. Organização criminosa: quatro.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-x08-01",
   "materia": "transito",
   "aula": "transito-03",
@@ -19941,6 +21141,706 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Pelo art. 182, III, do CP, há imunidade patrimonial relativa — exigindo representação da vítima para a ação penal — quando o crime contra o patrimônio é praticado em prejuízo de tio ou sobrinho com quem o agente coabita. Entretanto, o art. 183, I e III, do CP afasta tanto a imunidade absoluta quanto a relativa se o crime envolve emprego de grave ameaça ou violência à pessoa (como roubo e extorsão) ou se a vítima tem idade igual ou superior a sessenta anos. Logo, no furto simples contra tio coabitante menor de sessenta anos, a representação é mesmo indispensável.",
   "pegadinha": "Achar que o termo “somente” ou “qualquer” torna a frase incorreta, ou confundir a imunidade relativa de tio coabitante com a isenção total de pena do art. 181.",
   "conhecimento": "Crime patrimonial sem violência contra tio coabitante com menos de 60 anos depende de representação (art. 182, III, c/c art. 183, I e III, do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-01",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Estupro",
+  "subassunto": "Continuidade normativo-típica, crime único e forma qualificada pela idade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se conjunção carnal e outro ato libidinoso no mesmo contexto fático formam crime único ou concurso material após a Lei nº 12.015/2009.",
+  "enunciado": "Caso um agente, mediante grave ameaça, constranja uma adolescente de dezesseis anos a praticar conjunção carnal e sexo oral no mesmo contexto fático, responderá por dois delitos de estupro qualificado em concurso material.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A idade da vítima entre catorze e dezoito anos realmente qualifica o estupro conforme o art. 213, § 1º, do Código Penal. Porém, com a Lei nº 12.015/2009, o antigo atentado violento ao pudor foi reunido no tipo de estupro por continuidade normativo-típica. Assim, quando o agressor pratica conjunção carnal e outro ato libidinoso contra a mesma vítima no mesmo contexto fático, responde por crime único de estupro, e não por dois crimes em concurso material.",
+  "pegadinha": "Misturar a qualificação etária verdadeira com o regime antigo anterior a 2009, levando a marcar concurso material em vez de crime único.",
+  "conhecimento": "Pela continuidade normativo-típica da Lei nº 12.015/2009, conjunção carnal e outro ato libidinoso no mesmo contexto contra a mesma vítima configuram crime único do art. 213 do CP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-02",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Estupro",
+  "subassunto": "Omissão dolosa do ascendente e vedação à majorante do art. 226, II",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o ascendente garantidor que se omite dolosamente responde pelo crime sexual com ou sem o aumento de metade do art. 226, II.",
+  "enunciado": "O ascendente responsável pela vítima que se omite dolosamente em impedir crime sexual praticado por terceiro contra ela responde pelo mesmo delito do abusador, sendo vedada, contudo, a incidência da causa de aumento de metade prevista no art. 226, II, do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem tem o dever legal de proteção sobre a vítima, como o pai ou a mãe, e se omite de propósito para não evitar o abuso responde pelo mesmo crime sexual praticado pelo terceiro. Contudo, a jurisprudência afasta o aumento de pena de metade do art. 226, II, do Código Penal nessa situação. Como a condição de ascendente já serviu para responsabilizar o garantidor pela omissão, aplicá-la novamente para elevar a pena geraria dupla punição pelo mesmo motivo.",
+  "pegadinha": "Achar que o parentesco sempre ativa o aumento de metade do art. 226, II, mesmo quando o ascendente responde por omissão.",
+  "conhecimento": "Na omissão dolosa do ascendente responsável em evitar crime sexual, ele responde pelo mesmo delito sem a majorante do art. 226, II, do CP, para evitar dupla punição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-03",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Disposições gerais",
+  "subassunto": "Causas de aumento: estupro corretivo, vítima idosa ou com deficiência e gravidez",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as frações exatas de aumento do art. 226, IV, “b”, e do art. 234-A, III e IV, do Código Penal.",
+  "enunciado": "Nos crimes contra a dignidade sexual, o aumento de pena aplicável ao estupro corretivo e à hipótese de vítima idosa ou pessoa com deficiência é de um terço a dois terços, mesma fração prevista quando do delito resulta gravidez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O estupro corretivo, praticado para controlar o comportamento social ou sexual da vítima, aumenta a pena de um terço a dois terços (art. 226, IV, “b”, do Código Penal), mesma fração aplicada quando a vítima é idosa ou pessoa com deficiência ou há transmissão de doença sexualmente transmissível (art. 234-A, IV). O erro está no final: quando o crime resulta em gravidez, o aumento é mais alto, variando de metade a dois terços, nos termos do art. 234-A, III, do Código Penal.",
+  "pegadinha": "Equiparar a fração da gravidez (metade a 2/3) à fração do estupro corretivo e da vítima idosa ou com deficiência (1/3 a 2/3).",
+  "conhecimento": "No Código Penal, o aumento de pena é de 1/3 a 2/3 no estupro corretivo e no art. 234-A, IV, mas de metade a 2/3 quando resulta gravidez (art. 234-A, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-04",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Importunação sexual",
+  "subassunto": "Continuidade normativo-típica (Lei nº 13.718/2018) e limite etário da vítima",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a revogação do art. 61 da LCP gerou continuidade normativo-típica no art. 215-A e que menor de 14 anos atrai o art. 217-A.",
+  "enunciado": "A revogação da contravenção de importunação ofensiva ao pudor pela Lei nº 13.718/2018 não gerou abolitio criminis, mas continuidade normativo-típica no delito de importunação sexual, sendo inadmissível, porém, enquadrar neste tipo ato libidinoso praticado contra menor de catorze anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei nº 13.718/2018 revogou o antigo art. 61 da Lei das Contravenções Penais, mas deslocou a conduta para o crime de importunação sexual (art. 215-A do Código Penal), o que caracteriza continuidade normativo-típica e não descriminalização. Além disso, o art. 215-A só se aplica a vítimas a partir de catorze anos. Qualquer ato libidinoso praticado contra menor de catorze anos, mesmo superficial ou um beijo lascivo, configura estupro de vulnerável (art. 217-A do Código Penal).",
+  "pegadinha": "Confundir a revogação formal da contravenção penal com abolitio criminis ou admitir desclassificação para importunação sexual contra menor de 14 anos.",
+  "conhecimento": "O art. 215-A do CP manteve a punição da antiga contravenção por continuidade normativo-típica e exige vítima com catorze anos ou mais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-06",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Registro não autorizado da intimidade sexual",
+  "subassunto": "Autorização dos participantes e incidência do ECA quando envolve adolescente",
+  "dificuldade": 5,
+  "raciocinio": "Separar a validade do consentimento para o ato sexual aos 16 anos da proibição penal de filmar adolescente em cena sexual.",
+  "enunciado": "Se um adulto filmar, em local privado, relação sexual consentida que mantém com adolescente de dezesseis anos, mediante prévia autorização deste para o registro, a conduta será penalmente atípica tanto no Código Penal quanto no Estatuto da Criança e do Adolescente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 216-B do Código Penal, a autorização dos participantes afasta o crime de registro não autorizado da intimidade sexual entre adultos. Contudo, mesmo que o adolescente de dezesseis anos possa consentir na relação sexual sem configurar estupro de vulnerável, a filmagem de cena sexual envolvendo criança ou adolescente constitui crime previsto no art. 240 do Estatuto da Criança e do Adolescente, independentemente da autorização do menor.",
+  "pegadinha": "Achar que, por ser válida a relação sexual consentida com adolescente de 16 anos, a autorização dele também tornaria lícita a filmagem.",
+  "conhecimento": "A autorização afasta o art. 216-B do CP entre adultos, mas registrar cena sexual com criança ou adolescente configura crime do art. 240 do ECA.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-07",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Estupro de vulnerável",
+  "subassunto": "Erro de tipo sobre a condição de vulnerabilidade da vítima",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a irrelevância do consentimento (Súmula 593 do STJ) do desconhecimento real da vulnerabilidade pelo agente.",
+  "enunciado": "Se o agente desconhece a condição de vulnerabilidade da vítima, o emprego de fraude para praticar ato libidinoso desloca a tipificação para violação sexual mediante fraude, ao passo que a ausência de violência, grave ameaça ou fraude torna o fato atípico por erro de tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A presunção absoluta do art. 217-A do Código Penal torna irrelevante o consentimento de quem o agente sabe ser vulnerável, mas não elimina o erro de tipo quando o autor realmente desconhece a vulnerabilidade. Se o agente ignorava essa condição e usou violência ou grave ameaça, responde por estupro (art. 213); se usou fraude, responde por violação sexual mediante fraude (art. 215). Sem violência, grave ameaça ou fraude, o desconhecimento da vulnerabilidade afasta o dolo e torna o fato atípico.",
+  "pegadinha": "Confundir a presunção absoluta de vulnerabilidade (Súmula 593 do STJ e art. 217-A, § 5º) com responsabilidade objetiva, negando os efeitos do erro de tipo.",
+  "conhecimento": "Quando o agente desconhece a vulnerabilidade da vítima, responde pelo art. 213 se houver violência/grave ameaça, pelo art. 215 se houver fraude, ou o fato é atípico se não houver nenhum desses meios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-08",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Divulgação de cena de estupro, sexo ou pornografia",
+  "subassunto": "Excludente de ilicitude do art. 218-C, § 2º, e conduta do mero receptor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os requisitos exatos da excludente do art. 218-C, § 2º, e lembrar que apenas receber o arquivo sem repassar é atípico.",
+  "enunciado": "Exclui-se o crime do art. 218-C do Código Penal na publicação jornalística ou acadêmica que impossibilite identificar a vítima, ressalvada prévia autorização desta se maior de dezoito anos, não respondendo pelo tipo quem apenas recebe a mídia sem compartilhá-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 218-C, § 2º, do Código Penal afasta o crime quando a divulgação ocorre em publicação jornalística, científica, cultural ou acadêmica que adote recurso para impedir a identificação da vítima, salvo se ela tiver mais de dezoito anos e autorizar previamente. Além disso, os verbos do caput punem quem oferece, transmite, publica ou divulga o material. Portanto, quem apenas recebe a foto ou o vídeo não pratica esse crime, respondendo somente se repassar o conteúdo.",
+  "pegadinha": "Desconfiar da palavra “apenas” ou acreditar que o simples recebimento de vídeo íntimo já configura o crime do art. 218-C.",
+  "conhecimento": "O art. 218-C, § 2º, do CP traz excludente para publicações jornalísticas, científicas, culturais ou acadêmicas sem identificação da vítima, e o mero recebimento sem repasse é atípico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-09",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Corrupção de menores",
+  "subassunto": "Sujeito passivo menor de catorze anos e estrutura tripartite do art. 218",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a idade exata exigida para a vítima no art. 218 do Código Penal (menor de 14 anos, e não menor de 18).",
+  "enunciado": "O indivíduo que induz adolescente de quinze anos a satisfazer a lascívia de terceiro pratica o crime de corrupção sexual de menores previsto no art. 218 do Código Penal, figurando como mediador entre a vítima e o destinatário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora o crime do art. 218 do Código Penal realmente envolva três figuras — o mediador, a vítima e o terceiro destinatário da lascívia —, o texto legal exige que a vítima seja menor de catorze anos. Se o adolescente já completou quinze anos, a conduta não se enquadra no art. 218 do Código Penal. Esse limite etário distingue o tipo de outros delitos que protegem menores de dezoito anos.",
+  "pegadinha": "Trocar o limite etário de menor de 14 anos (art. 218) por adolescente de 15 anos, apoiando-se na descrição correta dos três personagens.",
+  "conhecimento": "O crime de corrupção de menores do art. 218 do CP (lenocínio) exige vítima menor de 14 anos induzida a satisfazer a lascívia de terceiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-10",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Satisfação de lascívia mediante presença de criança ou adolescente",
+  "subassunto": "Distinção entre menor espectador (art. 218-A) e conduta ativa (art. 217-A)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o menor de 14 anos atua apenas como espectador (art. 218-A) ou pratica ato ativo para contemplação lasciva (art. 217-A).",
+  "enunciado": "Se um adulto, por videochamada, masturba-se diante de menor de catorze anos que atua apenas como espectador, configura-se o delito do art. 218-A do Código Penal; todavia, se o menor se despe a pedido do agente para contemplação lasciva, o crime passa a ser o de estupro de vulnerável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No crime do art. 218-A do Código Penal, o menor de catorze anos participa apenas como espectador do ato libidinoso praticado pelo agente, inclusive à distância por câmera. Quando, porém, o menor assume papel ativo a pedido do abusador, como tirar a roupa para contemplação lasciva, configura-se o estupro de vulnerável (art. 217-A do Código Penal). Para os tribunais superiores, o contato físico é dispensável na configuração de ambos os delitos.",
+  "pegadinha": "Achar que a ausência de contato físico pela internet impede o estupro de vulnerável ou que os dois casos têm a mesma tipificação.",
+  "conhecimento": "No art. 218-A do CP o menor de 14 anos é apenas espectador, inclusive por vídeo; se tiver conduta ativa como despir-se, o crime é estupro de vulnerável (art. 217-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-11",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Favorecimento da prostituição ou exploração sexual de vulnerável",
+  "subassunto": "Conduta equiparada do cliente e alcance do efeito obrigatório de cassação de licença",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a qual inciso do § 2º do art. 218-B se aplica o efeito obrigatório de cassação da licença previsto no § 3º.",
+  "enunciado": "Incorre nas penas do favorecimento da prostituição de vulnerável o cliente que mantém conjunção carnal com adolescente de dezesseis anos em exploração sexual, constituindo efeito obrigatório de sua condenação a cassação da licença do estabelecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem pratica conjunção carnal ou outro ato libidinoso com adolescente entre catorze e dezoito anos em situação de prostituição ou exploração sexual realmente responde pelas mesmas penas do art. 218-B, conforme o § 2º, I, do Código Penal. Porém, o § 3º determina que a cassação da licença de localização e funcionamento do estabelecimento é efeito obrigatório da condenação apenas na hipótese do § 2º, II, isto é, quando o condenado é o proprietário, gerente ou responsável pelo local, e não o cliente.",
+  "pegadinha": "Estender à condenação do cliente (art. 218-B, § 2º, I) o efeito obrigatório de cassação da licença, restrito ao responsável pelo local (§ 2º, II, e § 3º).",
+  "conhecimento": "No art. 218-B do CP, tanto o cliente (§ 2º, I) quanto o gerente/proprietário (§ 2º, II) respondem nas mesmas penas, mas a cassação obrigatória da licença (§ 3º) decorre apenas da condenação do responsável pelo local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-07-12",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Casa de prostituição",
+  "subassunto": "Exploração sexual como elemento normativo do tipo (art. 229 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a tese do STJ de que manter local para fins libidinosos sem exploração das pessoas não basta para o art. 229 do CP.",
+  "enunciado": "Para o Superior Tribunal de Justiça, a exploração sexual constitui elemento normativo do crime de casa de prostituição, não bastando à configuração do delito a mera manutenção de estabelecimento destinado a fins libidinosos sem exploração das vítimas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme entendimento do Superior Tribunal de Justiça sobre o art. 229 do Código Penal, a simples manutenção de um local voltado a encontros para fins libidinosos não configura o crime de casa de prostituição. É indispensável comprovar a ocorrência de exploração sexual, como quando há coação, cerceamento de liberdade ou apropriação de parte dos ganhos das pessoas que ali atuam. Sem esse elemento normativo, o fato não se ajusta ao tipo penal.",
+  "pegadinha": "Guiar-se apenas pelo nome do crime (“casa de prostituição”) e supor que manter o estabelecimento já configura o delito independentemente de exploração.",
+  "conhecimento": "Segundo o STJ, a exploração sexual é elemento normativo indispensável do crime de casa de prostituição (art. 229 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-01",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crime de incêndio",
+  "subassunto": "Majorantes e modalidade culposa (art. 250, §§ 1º e 2º, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a conduta é dolosa ou culposa antes de aplicar as causas de aumento do art. 250, § 1º, do CP.",
+  "enunciado": "Se Carlos provocar, por negligência, incêndio em ônibus de transporte coletivo momentaneamente vazio, expondo a perigo efetivo o patrimônio alheio, incidirá a majorante de um terço prevista para o incêndio em veículo de transporte coletivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As causas de aumento de pena de um terço do art. 250, § 1º, do Código Penal aplicam-se somente ao incêndio doloso. Quando o fogo é provocado por negligência, o crime é incêndio culposo, previsto no art. 250, § 2º, sem incidência dessas majorantes. O fato de o veículo de transporte coletivo estar vazio não afastaria o aumento no crime doloso, mas a culpa impede sua aplicação.",
+  "pegadinha": "Mistura a regra verdadeira de que o veículo vazio não afasta a majorante com o erro de aplicá-la ao incêndio culposo.",
+  "conhecimento": "As causas de aumento de pena do art. 250, § 1º, do CP só incidem no incêndio doloso, nunca no culposo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-02",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crime de explosão",
+  "subassunto": "Forma vinculada e consumação pela simples colocação (art. 251 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a diferença entre forma livre e forma vinculada e os três modos de consumação previstos no caput do art. 251 do CP.",
+  "enunciado": "Diferentemente do crime de incêndio, de forma livre, o delito de explosão possui forma vinculada e consuma-se com a simples colocação de engenho de dinamite que exponha a perigo concreto patrimônio de outrem, ainda que não haja detonação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Enquanto o incêndio do art. 250 do Código Penal pode ser praticado por qualquer meio, o crime de explosão do art. 251 descreve modos específicos de execução, sendo por isso de forma vinculada. A lei prevê que o delito ocorre mediante explosão, arremesso ou simples colocação de engenho de dinamite ou substância de efeitos análogos. Assim, basta colocar o artefato criando risco real para pessoas ou patrimônio de terceiros, mesmo sem detonação.",
+  "pegadinha": "Leva a crer que o crime chamado de explosão exigiria a efetiva detonação do artefato para se consumar.",
+  "conhecimento": "O art. 251 do CP é delito de forma vinculada e se consuma com a explosão, o arremesso ou a simples colocação que gere perigo concreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-03",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Perigo de inundação",
+  "subassunto": "Crime obstáculo em prédio próprio e ausência de forma culposa (art. 255 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o art. 255 do CP alcança imóvel do próprio agente e se prevê punição por culpa.",
+  "enunciado": "Classificado como crime obstáculo de perigo concreto, o delito de perigo de inundação configura-se ainda que a destruição da obra de contenção ocorra em prédio próprio, mas não admite punição a título de culpa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 255 do Código Penal pune antecipadamente atos preparatórios da inundação, o que caracteriza um crime obstáculo que exige prova do risco concreto. O próprio texto legal afirma expressamente que a conduta pode ocorrer em prédio próprio ou alheio, desde que exponha terceiros a perigo. Diferentemente da inundação do art. 254, o perigo de inundação não possui modalidade culposa prevista em lei.",
+  "pegadinha": "Parece estranho punir quem destrói uma obra no próprio imóvel e é comum confundir a ausência de culpa do art. 255 com o art. 254.",
+  "conhecimento": "O perigo de inundação (art. 255 do CP) é crime obstáculo de perigo concreto, abrange prédio próprio e só é punível a título de dolo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-04",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Formas qualificadas de perigo comum",
+  "subassunto": "Lesão corporal nos crimes dolosos e culposos (art. 258 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a exigência de lesão corporal grave no crime doloso com a previsão genérica de lesão corporal no crime culposo no art. 258 do CP.",
+  "enunciado": "Nos crimes culposos de perigo comum, a superveniência de lesão corporal, ainda que leve, majora a pena de metade; já nos crimes dolosos desse capítulo, o aumento de metade incide sobre qualquer lesão corporal resultante de culpa, prescindindo da gravidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De acordo com o art. 258 do Código Penal, quando o crime de perigo comum é culposo, qualquer lesão corporal resultante do fato aumenta a pena de metade. Contudo, se o crime de perigo comum for doloso, a lei exige expressamente que resulte lesão corporal de natureza grave para aplicar o aumento de metade. Logo, lesão leve não aciona essa majorante nos delitos dolosos de perigo comum.",
+  "pegadinha": "Apresenta corretamente a regra da lesão leve no crime culposo e estende indevidamente a mesma dispensa de gravidade ao crime doloso.",
+  "conhecimento": "No art. 258 do CP, o crime doloso só se qualifica por lesão corporal grave ou morte, enquanto o culposo se qualifica por qualquer lesão corporal ou morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-05",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Perigo de desastre ferroviário",
+  "subassunto": "Conceito de estrada de ferro e modalidade culposa (art. 260, §§ 2º e 3º, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a extensão do conceito de estrada de ferro no § 3º e o requisito do desastre efetivo na culpa do § 2º do art. 260 do CP.",
+  "enunciado": "O conceito legal de estrada de ferro abrange vias de comunicação em que circulem veículos de tração mecânica por meio de cabo aéreo, punindo-se a modalidade culposa ainda que a conduta gere apenas o perigo concreto de desastre, sem sua efetiva ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 260, § 3º, do Código Penal realmente equipara a estrada de ferro qualquer via de comunicação em que circulem veículos de tração mecânica em trilhos ou por meio de cabo aéreo. Porém, quanto à culpa, o art. 260, § 2º, determina que a pena só se aplica “ocorrendo desastre”. Sem o desastre efetivo, a conduta culposa não configura esse crime, pois se trata de delito culposo condicionado ao resultado.",
+  "pegadinha": "Confirma o detalhe pouco lembrado do cabo aéreo e esconde o erro no fim, ignorando que a culpa exige o desastre efetivo.",
+  "conhecimento": "No art. 260 do CP, estrada de ferro inclui transporte por cabo aéreo (§ 3º), mas a modalidade culposa só existe se ocorrer efetivamente o desastre (§ 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-06",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Arremesso de projétil",
+  "subassunto": "Perigo abstrato e forma preterdolosa com morte (art. 264 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 264 exige atingir o veículo e qual é a pena específica para o resultado morte no parágrafo único.",
+  "enunciado": "Se Marcos arremessar pedra contra ônibus de transporte público em movimento, o delito de arremesso de projétil consuma-se ainda que o veículo não seja atingido; caso a conduta resulte em morte a título de culpa, aplica-se a pena do homicídio culposo aumentada de um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime de arremesso de projétil, previsto no art. 264 do Código Penal, é de perigo abstrato e se consuma com o lançamento de objeto sólido idôneo contra veículo de transporte público em movimento, sem necessidade de acertá-lo. Pelo parágrafo único do mesmo artigo, se resultar morte sem intenção de matar, aplica-se a pena do homicídio culposo do art. 121, § 3º, aumentada de um terço. A regra de dobrar a pena do art. 258 não alcança o art. 264, pois o art. 263 a restringe aos arts. 260 a 262.",
+  "pegadinha": "Faz duvidar da consumação sem impacto no ônibus e sugere a dúvida sobre dobrar a pena pelo art. 258 em vez de aplicar o parágrafo único do art. 264.",
+  "conhecimento": "O art. 264 do CP é crime de perigo abstrato que independe de atingir o veículo e traz regra própria no parágrafo único para lesão corporal e morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-07",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Atentado contra serviço de utilidade pública",
+  "subassunto": "Perigo abstrato e divulgação de blitz policial (art. 265 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a blitz policial se enquadra no conceito de serviço de utilidade pública exigido pelo art. 265 do CP.",
+  "enunciado": "Por ser crime de perigo abstrato que prescinde da efetiva interrupção do serviço, o atentado contra a segurança de serviço de utilidade pública tipifica a conduta do particular que divulga, em aplicativo de mensagens, a localização de blitz policial de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 265 do Código Penal realmente é crime de perigo abstrato e não exige a paralisação efetiva do serviço de água, luz, força, calor ou outro de utilidade pública. Entretanto, avisar terceiros em aplicativo de mensagens sobre a ocorrência de blitz policial não configura esse crime. Isso ocorre porque a blitz é uma atuação esporádica e ocasional da polícia, faltando-lhe o caráter de permanência e regularidade próprio dos serviços de utilidade pública.",
+  "pegadinha": "Usa uma premissa técnica correta sobre o perigo abstrato para validar a tipificação indevida do aviso de blitz no art. 265 do CP.",
+  "conhecimento": "Divulgar a localização de blitz policial em aplicativo de mensagens não configura atentado contra serviço de utilidade pública (art. 265 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-08",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Epidemia e formas qualificadas",
+  "subassunto": "Forma vinculada e exceção do art. 285 do CP (arts. 267 e 285 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a forma de execução do art. 267 e a ressalva literal contida no art. 285 do CP.",
+  "enunciado": "O crime de epidemia, delito de forma vinculada que exige a propagação de germes patogênicos, constitui a única exceção expressa à extensão das formas qualificadas dos crimes de perigo comum aos delitos contra a saúde pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 267 do Código Penal tipifica causar epidemia apenas mediante a propagação de germes patogênicos, razão pela qual é crime de forma vinculada. Além disso, o art. 285 determina a aplicação das causas de aumento do art. 258 a todos os crimes contra a saúde pública, com uma única ressalva expressa: o delito definido no art. 267. Isso ocorre porque a epidemia já traz disciplina própria para o resultado morte nos seus §§ 1º e 2º.",
+  "pegadinha": "A expressão “única exceção expressa” faz parecer uma generalização falsa, mas reproduz fielmente a ressalva literal do art. 285 do CP.",
+  "conhecimento": "A epidemia (art. 267 do CP) tem forma vinculada e é expressamente excluída da aplicação do art. 258 pelo art. 285 do CP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-09",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Medida sanitária e omissão de notificação",
+  "subassunto": "Normas penais em branco e sujeito ativo (arts. 268 e 269 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o rol de profissionais da majorante do art. 268, parágrafo único, do sujeito ativo exclusivo do art. 269 do CP.",
+  "enunciado": "Tanto a infração de medida sanitária preventiva quanto a omissão de notificação de doença são normas penais em branco, alcançando este último delito, na condição de crime próprio, médicos, enfermeiros, dentistas e farmacêuticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 268 e 269 do Código Penal dependem de complemento normativo para definir a determinação sanitária e a lista de doenças de notificação compulsória, sendo ambos normas penais em branco. Todavia, a omissão de notificação de doença do art. 269 é crime próprio exclusivo do médico, não abrangendo enfermeiros, dentistas ou farmacêuticos, pois é vedada a analogia contra o réu. O rol ampliado com esses profissionais aparece apenas na causa de aumento de um terço do art. 268, parágrafo único.",
+  "pegadinha": "Transfere para o sujeito ativo do art. 269 a lista de quatro profissionais de saúde que só existe na majorante do art. 268, parágrafo único.",
+  "conhecimento": "A omissão de notificação de doença (art. 269 do CP) só pode ser praticada por médico; já a majorante do art. 268, parágrafo único, alcança também farmacêutico, dentista, enfermeiro e funcionário da saúde pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-10",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Envenenamento de água potável",
+  "subassunto": "Perigo abstrato e caráter não hediondo (art. 270 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se o envenenamento de água potável permanece ou não no rol dos crimes hediondos em caso de morte.",
+  "enunciado": "Caso Lucas, com dolo de perigo comum, envenene reservatório particular de água potável utilizada por moradores de um condomínio, o delito consuma-se independentemente de ingestão por terceiros, mas somente se qualifica como hediondo se resultar morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 270 do Código Penal abrange água potável de uso comum ou particular e é de perigo abstrato, consumando-se com o envenenamento, sem necessidade de alguém ingerir o líquido. Contudo, esse delito foi retirado do rol da Lei nº 8.072/1990 pela Lei nº 8.930/1994 e não é crime hediondo, nem mesmo quando resulta morte. A hediondez vinculada ao resultado morte existe na epidemia do art. 267, § 1º, e não no art. 270.",
+  "pegadinha": "Explora a semelhança de pena entre o art. 270 e a epidemia (art. 267) para sugerir falsamente que o envenenamento com morte seria hediondo.",
+  "conhecimento": "O envenenamento de água potável ou de substância alimentícia ou medicinal (art. 270 do CP) é de perigo abstrato e não é crime hediondo, ainda que resulte morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-11",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Adulteração de produto medicinal",
+  "subassunto": "Equiparação legal e limites da hediondez (art. 273 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais produtos são equiparados pelo § 1º-A do art. 273 e se a hediondez da Lei 8.072/90 alcança a forma culposa.",
+  "enunciado": "A adulteração dolosa de cosméticos ou saneantes equipara-se à de produtos destinados a fins terapêuticos ou medicinais, configurando crime hediondo de perigo abstrato, caráter hediondo que, todavia, não alcança a respectiva modalidade culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 273, § 1º-A, do Código Penal inclui expressamente os cosméticos e os saneantes entre os produtos destinados a fins terapêuticos ou medicinais, tratando-se de crime de perigo abstrato. Segundo o art. 1º, VII-B, da Lei nº 8.072/1990, o crime é hediondo nas modalidades dolosas do caput e dos §§ 1º, 1º-A e 1º-B. A modalidade culposa, prevista no § 2º do art. 273, fica fora do rol e não tem natureza hedionda.",
+  "pegadinha": "Parece desproporcional que cosméticos e saneantes integrem crime hediondo, induzindo o candidato a marcar errado pelo senso comum.",
+  "conhecimento": "Cosméticos e saneantes equiparam-se a produtos medicinais no art. 273, § 1º-A, do CP, sendo o crime hediondo apenas nas formas dolosas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-08-12",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Exercício ilegal, charlatanismo e curandeirismo",
+  "subassunto": "Habitualidade, tentativa e consumação (arts. 282, 283 e 284 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a exigência de habitualidade nos arts. 282 e 284 com o caráter instantâneo do charlatanismo no art. 283 do CP.",
+  "enunciado": "Diversamente do curandeirismo e do exercício ilegal da medicina, crimes habituais que não admitem tentativa, o charlatanismo consuma-se com um único ato de anunciar cura por meio secreto ou infalível, prescindindo de que o agente convença qualquer pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O exercício ilegal da medicina (art. 282 do Código Penal) e o curandeirismo (art. 284) exigem reiteração de atos como modo de vida, sendo crimes habituais em que um ato isolado é atípico e não se admite tentativa. Já o charlatanismo (art. 283) é crime instantâneo e de perigo abstrato. Por isso, basta uma única conduta de inculcar ou anunciar cura por meio secreto ou infalível para consumá-lo, ainda que ninguém acredite na promessa.",
+  "pegadinha": "Mistura três delitos vizinhos contra a saúde pública e testa se o candidato confunde a habitualidade dos arts. 282 e 284 com o art. 283.",
+  "conhecimento": "Exercício ilegal (art. 282) e curandeirismo (art. 284) são crimes habituais que não admitem tentativa; charlatanismo (art. 283) é instantâneo e prescinde de convencer alguém.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-01",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Incitação ao crime e apologia: exclusão das contravenções penais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o objeto da incitação ou da apologia é crime ou contravenção penal.",
+  "enunciado": "Os crimes de incitação ao crime e de apologia de crime ou criminoso são formais, de forma livre e de perigo abstrato, tipificando-se também quando a conduta pública recai sobre contravenção penal determinada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 286 e 287 do Código Penal exigem que a conduta diga respeito a crime, deixando as contravenções penais de fora. Mesmo quando o agente aponta um ato específico em local público, estimular ou elogiar uma contravenção não configura nenhum desses dois delitos. A primeira parte está correta porque ambos são formais, de forma livre e de perigo abstrato, mas o final torna a afirmação falsa.",
+  "pegadinha": "Misturar classificações doutrinárias verdadeiras com a ampliação indevida dos tipos penais para alcançar contravenções penais.",
+  "conhecimento": "Os arts. 286 e 287 do Código Penal abrangem apenas crimes, jamais contravenções penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-02",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Associação criminosa: contagem do mínimo legal e concurso com roubo majorado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem entra na conta mínima de três pessoas e se há dupla punição no concurso com roubo.",
+  "enunciado": "No crime de associação criminosa, computam-se no mínimo legal de três integrantes os inimputáveis e os coautores não identificados, inexistindo bis in idem na condenação cumulativa com roubo majorado pelo concurso de agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 288 do Código Penal, adolescentes, doentes mentais e participantes que não chegaram a ser identificados entram na contagem das três pessoas exigidas para formar o grupo. Além disso, o STJ e o STF entendem que punir a associação criminosa junto com o roubo majorado pelo concurso de pessoas não gera dupla punição pelo mesmo fato. Isso acontece porque a associação se consuma antes, de forma independente, e protege a paz pública, enquanto o roubo protege o patrimônio e a pessoa.",
+  "pegadinha": "Fazer o candidato acreditar que inimputáveis ou não identificados não contam, ou que haveria dupla punição ao somar associação criminosa com roubo em concurso de agentes.",
+  "conhecimento": "Na associação criminosa, inimputáveis e agentes não identificados integram o mínimo de três pessoas, e o crime pode ser cumulado com roubo majorado pelo concurso de agentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-03",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Constituição de milícia privada: sujeito ativo e finalidade restrita ao Código Penal",
+  "dificuldade": 5,
+  "raciocinio": "Checar quem pode cometer o art. 288-A e quais crimes podem ser o objetivo do grupo.",
+  "enunciado": "O crime de constituição de milícia privada é delito comum quanto ao sujeito ativo e configura-se somente quando o grupo tem a finalidade de praticar crimes previstos no Código Penal, excluídos os delitos exclusivos da legislação extravagante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 288-A do Código Penal pode ser praticado por qualquer pessoa, não exigindo que o autor seja policial ou militar, por isso é um crime comum. Pela redação expressa da lei, o grupo paramilitar, milícia, grupo ou esquadrão deve ter o objetivo de praticar crimes previstos no próprio Código Penal. Se a finalidade for apenas cometer crimes de leis especiais, fora do Código Penal, esse tipo penal específico não se configura.",
+  "pegadinha": "Usar a palavra “somente” em uma regra restritiva que parece estranha, mas reproduz exatamente a letra do art. 288-A do Código Penal.",
+  "conhecimento": "A constituição de milícia privada é crime comum e exige finalidade voltada à prática de crimes previstos no Código Penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-04",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Crimes assimilados ao de moeda falsa: consumação e forma qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o momento da consumação no art. 290 e a pena exata da forma funcional do parágrafo único.",
+  "enunciado": "Carlos, servidor da repartição onde cédulas inutilizadas ficam recolhidas, suprime o sinal de inutilização para fazê-las circular, mas é flagrado antes; o delito assimilado ao de moeda falsa já está consumado, com pena aumentada de um sexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A supressão do sinal de inutilização com a intenção de recolocar a nota em circulação já consuma o crime do art. 290 do Código Penal, mesmo que a cédula ainda não tenha voltado a circular. Porém, quando o autor trabalha na repartição onde o dinheiro estava recolhido, a lei não aplica aumento de um sexto. Pelo parágrafo único do art. 290, o limite máximo da reclusão, que era de oito anos, passa a ser elevado para doze anos, além de multa.",
+  "pegadinha": "Trocar a elevação da pena máxima para doze anos, prevista no art. 290, parágrafo único, pela fração de um sexto usada em outros crimes contra a fé pública.",
+  "conhecimento": "Nos crimes assimilados ao de moeda falsa, a conduta funcional eleva o máximo da reclusão a doze anos, sem aplicação de causa de aumento de um sexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-05",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Petrechos para falsificação de moeda: consunção e competência jurisdicional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a absorção pelo art. 289 e a exceção jurisprudencial que leva o julgamento à Justiça Estadual.",
+  "enunciado": "A guarda de petrechos para falsificação de moeda é ato preparatório punido autonomamente, absorvido pelo delito de moeda falsa se o mesmo agente praticar a contrafação, e compete à Justiça Estadual quando o material puder servir a outras fraudes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 291 do Código Penal pune excepcionalmente atos preparatórios, como guardar aparelhos destinados a falsificar dinheiro. Se o próprio dono dos petrechos chega a falsificar a moeda, ele responde apenas pelo crime mais grave do art. 289, que absorve o anterior. Quanto ao juízo competente, a regra é a Justiça Federal, mas o STJ define que o caso vai para a Justiça Estadual quando os instrumentos servem também para golpes diversos.",
+  "pegadinha": "Fazer o candidato desconfiar da competência da Justiça Estadual por associar automaticamente qualquer crime ligado a moeda falsa à Justiça Federal.",
+  "conhecimento": "O delito do art. 291 é absorvido pela moeda falsa quando o mesmo agente contrafaz a cédula e é julgado pela Justiça Estadual se os petrechos servirem a outras fraudes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-06",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Falsificação de papéis públicos: mercadoria sem selo oficial e comércio clandestino",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da equiparação do comércio clandestino em residência e da pena do § 1º, III, “b”, do art. 293.",
+  "enunciado": "João mantém em depósito e vende em sua residência, em comércio clandestino, mercadorias sem o selo oficial exigido pela legislação tributária; sua conduta sujeita-se às mesmas penas da falsificação de papéis públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 293, § 1º, III, “b”, do Código Penal aplica a mesma pena da falsificação de papéis públicos (reclusão de dois a oito anos e multa) a quem vende ou mantém em depósito, no comércio, produto sem selo oficial obrigatório. Além disso, o § 5º do mesmo artigo equipara a atividade comercial qualquer comércio irregular ou clandestino, inclusive o feito em residências. Assim, mesmo sem ter falsificado um selo e atuando em casa, João responde pela mesma pena do caput.",
+  "pegadinha": "Induzir a erro quem acha que vender em casa sem selo, sem falsificar nada, não alcança a mesma pena da falsificação de papéis públicos.",
+  "conhecimento": "O comércio clandestino em residência equipara-se à atividade comercial no art. 293 do Código Penal e sujeita o agente às mesmas penas do caput quando há venda de mercadoria sem selo tributário obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-07",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Falsificação do selo ou sinal público: uso indevido de selo verdadeiro e causa de aumento",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o uso indevido de selo verdadeiro equipara-se à falsificação e qual a fração de aumento do § 2º.",
+  "enunciado": "Pedro, funcionário público, prevalecendo-se do cargo, utiliza indevidamente selo público verdadeiro em proveito alheio; nessa hipótese, incorre nas mesmas penas da falsificação do selo público, aumentadas de um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Usar indevidamente selo ou sinal público verdadeiro em proveito próprio ou alheio, ou em prejuízo de terceiros, realmente tem a mesma pena da falsificação, conforme o art. 296, § 1º, II, do Código Penal. O erro está na fração de aumento pela condição de servidor público. Segundo o § 2º do art. 296, quando o funcionário público se prevalece do cargo, a pena aumenta de sexta parte, e não de um terço.",
+  "pegadinha": "Acertar a equiparação menos óbvia do selo verdadeiro e esconder o erro na troca da fração de sexta parte por um terço.",
+  "conhecimento": "No art. 296 do Código Penal, o uso indevido de selo verdadeiro equipara-se à falsificação, e a causa de aumento funcional é de sexta parte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-08",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Falsificação de documento particular: cartão, cheque devolvido e dolo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a natureza jurídica do cartão e do cheque devolvido sem fundos e se o art. 298 exige dolo específico.",
+  "enunciado": "Tanto o cartão de crédito ou débito quanto o cheque devolvido por insuficiência de fundos enquadram-se como documento particular na falsificação, delito que prescinde de finalidade específica de vantagem ou prejuízo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 298, parágrafo único, do Código Penal, o cartão de crédito ou débito é expressamente equiparado a documento particular. Já o cheque, em regra equiparado a documento público por ser transmissível por endosso (art. 297, § 2º), perde essa característica depois de devolvido por falta de fundos e passa a ser tratado como documento particular. Além disso, o art. 298 exige apenas a intenção de falsificar ou alterar, sem necessidade de finalidade especial.",
+  "pegadinha": "Explorar a memória de que o cheque é equiparado a documento público, escondendo a exceção de quando ele já foi devolvido por falta de fundos.",
+  "conhecimento": "Cartões de crédito ou débito e cheques devolvidos por insuficiência de fundos são tratados como documentos particulares no art. 298 do Código Penal, que não exige dolo específico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-09",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Certidão ou atestado falso: distinção entre o caput (crime próprio) e o § 1º (crime comum)",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar quem pode ser sujeito ativo no caput e no § 1º do art. 301 do Código Penal.",
+  "enunciado": "No crime de certidão ou atestado falso, tanto a modalidade ideológica quanto a falsidade material de atestado ou certidão configuram delitos próprios, exigindo que o sujeito ativo seja funcionário público, aplicando-se multa cumulativa caso haja fim de lucro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas a forma ideológica, prevista no caput do art. 301 do Código Penal, é crime próprio e exige que o autor seja funcionário público atuando em razão da função. Na falsidade material de atestado ou certidão, descrita no § 1º do mesmo artigo, o crime é comum e pode ser praticado por qualquer pessoa, inclusive por um particular. A previsão de multa cumulativa em caso de fim de lucro, do § 2º, é verdadeira, mas não salva a afirmação.",
+  "pegadinha": "Estender indevidamente a exigência de funcionário público do caput do art. 301 à falsidade material do § 1º, que é crime comum.",
+  "conhecimento": "No art. 301 do Código Penal, o caput é crime próprio de funcionário público, enquanto o § 1º é crime comum que pode ser cometido por qualquer pessoa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-10",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Falsidade de atestado médico: consumação e multa pelo fim de lucro",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a multa do parágrafo único do art. 302 exige efetivo recebimento do dinheiro ou apenas a intenção de lucro.",
+  "enunciado": "No exercício da profissão, um médico particular entrega atestado falso a paciente mediante promessa de pagamento, mas é preso antes de receber o valor; o delito de falsidade de atestado médico está consumado, mas afasta-se a incidência cumulativa de multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 302 do Código Penal é formal e se consuma no instante em que o médico entrega o atestado falso, mesmo sem prejuízo concreto. Contudo, a pena de multa prevista no parágrafo único depende apenas de o médico agir com o fim de lucro, e não de realmente colocar o dinheiro no bolso. Como ele emitiu o atestado visando pagamento, a multa continua sendo aplicada junto com a detenção.",
+  "pegadinha": "Fazer o candidato pensar que, sem o efetivo recebimento do dinheiro, desaparece o “fim de lucro” que impõe a multa do parágrafo único.",
+  "conhecimento": "Na falsidade de atestado médico (art. 302, parágrafo único, do Código Penal), a incidência cumulativa de multa basta-se com a intenção de lucro, independentemente de recebimento efetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-11",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Supressão de documento: titular como autor, cópia autenticada e consumação formal",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o titular pode cometer o art. 305, se cópia autenticada entra no tipo e se exige dano efetivo.",
+  "enunciado": "Comete o crime consumado de supressão de documento o próprio titular que, com o fim de prejudicar terceiro, oculta cópia autenticada de documento particular verdadeiro de que não podia dispor, mesmo sem dano efetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 305 do Código Penal é um crime comum e alcança até o próprio dono do documento, desde que ele não tenha o direito de dispor livremente daquele papel. O objeto protegido é o documento público ou particular verdadeiro, incluindo tanto o original quanto a cópia autenticada. Como o delito é formal, basta ocultar o documento com a intenção de beneficiar alguém ou prejudicar terceiro, sem necessidade de prejuízo real.",
+  "pegadinha": "Reunir três pontos contra-intuitivos — próprio titular como réu, cópia autenticada e ausência de dano — para levar o candidato a marcar Errado.",
+  "conhecimento": "A supressão de documento (art. 305 do Código Penal) é crime formal que abrange cópia autenticada de documento verdadeiro e pode ser praticada pelo próprio titular sem direito de disposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-09-12",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a fé pública",
+  "subassunto": "Uso de documento de identidade alheio: subsidiariedade e tipo subjetivo na modalidade usar",
+  "dificuldade": 5,
+  "raciocinio": "Não confundir o dolo específico da falsa identidade (art. 307) com a modalidade usar do art. 308.",
+  "enunciado": "O crime de uso de documento de identidade alheio pressupõe documento verdadeiro, possui caráter expressamente subsidiário e, na modalidade usar, exige a finalidade específica de obter vantagem ou causar dano a outrem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 308 do Código Penal, o documento utilizado realmente precisa ser verdadeiro (se for falso, o crime é o do art. 304) e o tipo é subsidiário, cedendo lugar a crimes mais graves. Porém, na conduta de usar o documento alheio como próprio, a lei exige apenas o dolo comum, sem qualquer finalidade especial. A exigência de agir para obter vantagem ou causar dano pertence ao crime vizinho de falsa identidade, no art. 307.",
+  "pegadinha": "Transportar o dolo específico da falsa identidade (art. 307) para a modalidade usar do uso de documento de identidade alheio (art. 308).",
+  "conhecimento": "No art. 308 do Código Penal, a modalidade usar não exige dolo específico, diferentemente da modalidade ceder e do crime de falsa identidade (art. 307).",
   "origem": "inedita"
  },
  {
