@@ -341,7 +341,7 @@ export const PARTES: ParteNova[] = [
       {
         termo: "Polícia Militar",
         faz: "Polícia ostensiva e preservação da ordem pública nos estados. Junto com os bombeiros militares, é força auxiliar e reserva do Exército.",
-        pista: "A PRF não é reserva do Exército: é polícia civil da União, mesmo trabalhando fardada.",
+        pista: "A PRF não é reserva do Exército: tem natureza civil, mesmo trabalhando fardada.",
       },
       {
         termo: "Polícia municipal (novidade)",
