@@ -9,5 +9,6 @@ import { FX_05 } from "./parte05";
 import { FX_06 } from "./parte06";
 import { FX_07 } from "./parte07";
 import { FX_08 } from "./parte08";
+import { FX_09 } from "./parte09";
 
-export const QUESTOES_FX: QuestaoCurso[] = [...FX_01, ...FX_02, ...FX_03, ...FX_04, ...FX_05, ...FX_06, ...FX_07, ...FX_08];
+export const QUESTOES_FX: QuestaoCurso[] = [...FX_01, ...FX_02, ...FX_03, ...FX_04, ...FX_05, ...FX_06, ...FX_07, ...FX_08, ...FX_09];
