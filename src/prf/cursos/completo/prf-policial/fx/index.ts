@@ -244,6 +244,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-adm-02-01",
+  "materia": "adm-b",
+  "aula": "adm-b-04",
+  "topico": "Atributos do ato administrativo",
+  "subassunto": "Tipicidade e inaplicabilidade aos contratos administrativos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o atributo da tipicidade se limita aos atos unilaterais ou se alcança também os contratos administrativos.",
+  "enunciado": "A tipicidade, atributo presente em todos os atos administrativos unilaterais que impede a criação de figuras inominadas pela Administração, estende-se também aos contratos administrativos, nos quais é vedada a celebração de espécies atípicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tipicidade exige que todo ato administrativo unilateral corresponda a uma figura já prevista em lei, o que impede a criação de atos inominados. Contudo, esse atributo não se aplica aos contratos administrativos. Nos contratos, a Administração pode firmar ajustes com figuras não tipificadas em lei, definindo cláusulas próprias como o prazo.",
+  "pegadinha": "A primeira parte traz a definição correta de tipicidade, mas o final estende indevidamente o atributo aos contratos administrativos.",
+  "conhecimento": "A tipicidade está presente em todos os atos administrativos unilaterais, mas não incide sobre os contratos administrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-02",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Controle judicial e motivação no processo disciplinar",
+  "subassunto": "Súmulas 665 e 674 do STJ",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a fundamentação por remissão é admitida no processo disciplinar e se o controle judicial admite as exceções da Súmula 665 do STJ.",
+  "enunciado": "No processo disciplinar, a autoridade pode valer-se de fundamentação per relationem, e o controle judicial, vedada a incursão no mérito, limita-se à legalidade, ressalvada a hipótese de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 674 do STJ autoriza a autoridade administrativa a motivar decisões em processos disciplinares por remissão a parecer ou relatório anterior, técnica chamada de fundamentação per relationem. Já a Súmula 665 do STJ fixa que o Judiciário não invade o mérito administrativo do processo disciplinar, analisando apenas a regularidade do rito e a legalidade do ato. O juiz só pode interferir na sanção aplicada em casos de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade.",
+  "pegadinha": "Misturar a permissão de fundamentação por referência com as exceções raras ao limite do controle judicial leva o candidato a desconfiar do item correto.",
+  "conhecimento": "No processo disciplinar, admite-se motivação per relationem (Súmula 674 do STJ) e o controle judicial limita-se à legalidade, salvo flagrante ilegalidade, teratologia ou manifesta desproporcionalidade (Súmula 665 do STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-03",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Competência",
+  "subassunto": "Delegação horizontal e requisito hierárquico da avocação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a ausência de hierarquia na delegação da exigência indispensável de subordinação na avocação.",
+  "enunciado": "Assim como a delegação de parte da competência prescinde de subordinação hierárquica entre os órgãos, a avocação temporária pode recair sobre atribuição de órgão não subordinado, desde que adotada em caráter excepcional e por motivos relevantes devidamente justificados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A delegação realmente pode alcançar órgãos sem relação de subordinação, conforme o art. 12 da Lei 9.784/1999. Porém, a avocação funciona de modo diferente: o art. 15 da mesma lei exige que a competência atraída pertença a órgão hierarquicamente inferior. Sem relação de hierarquia, não existe avocação, mesmo havendo motivo relevante e caráter temporário.",
+  "pegadinha": "O enunciado cita todos os requisitos reais do art. 15 da Lei 9.784/1999 para disfarçar a troca de órgão subordinado por órgão não subordinado.",
+  "conhecimento": "A delegação pode ocorrer sem hierarquia (art. 12 da Lei 9.784/1999), mas a avocação só alcança órgão hierarquicamente inferior (art. 15).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-04",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Motivo e motivação",
+  "subassunto": "Ausência de motivação obrigatória como vício de forma e motivação posterior",
+  "dificuldade": 5,
+  "raciocinio": "Separar vício de motivo (fato falso ou inexistente) de vício de forma (falta de justificativa escrita) e conferir os requisitos da motivação posterior.",
+  "enunciado": "Ao revogar autorização de uso por fato superveniente real omitindo a exposição escrita exigida em lei, a autoridade comete vício de forma, e não de motivo, admitindo-se motivação posterior se provado que a razão preexistente era idônea e determinou o ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Motivo é o fato real que leva ao ato, enquanto motivação é a explicação escrita dele, que integra o elemento forma. Como o fato existiu mas faltou justificá-lo por escrito, exigência do art. 50, VIII, da Lei 9.784/1999 para a revogação, o defeito é de forma, e não de motivo. Em caráter excepcional, o STJ aceita a motivação posterior quando a Administração prova que o motivo já existia na data do ato, era adequado e foi a razão real da decisão.",
+  "pegadinha": "Muitos confundem ausência de motivação com vício de motivo ou acreditam que a motivação posterior é sempre proibida.",
+  "conhecimento": "A falta de motivação obrigatória é vício de forma, e a motivação posterior é admitida excepcionalmente se o motivo já existia, era idôneo e determinou o ato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-05",
+  "materia": "adm-b",
+  "aula": "adm-b-04",
+  "topico": "Elementos do ato administrativo",
+  "subassunto": "Objeto acidental, condição e termo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se elementos acidentais cabem só em atos discricionários e se o conceito apresentado no fim pertence à condição ou ao termo.",
+  "enunciado": "A inserção de elementos acidentais no objeto, admitida apenas nos atos administrativos discricionários, permite à Administração modular a eficácia do ato por meio de condição, cláusula que subordina o início ou a cessação dos efeitos a evento futuro e certo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os elementos acidentais realmente só podem ser inseridos em atos discricionários, nunca nos vinculados. O erro está na definição de condição: ela vincula os efeitos do ato a um evento futuro e incerto, que pode ou não acontecer. A cláusula que marca o início ou o fim da eficácia em um evento futuro e certo, como uma data ou um prazo, é o termo.",
+  "pegadinha": "O termo restritivo “apenas” aparece na parte verdadeira para desviar a atenção da troca entre condição e termo no fim da frase.",
+  "conhecimento": "O objeto acidental só existe em atos discricionários; termo liga-se a evento futuro e certo, enquanto condição liga-se a evento futuro e incerto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-06",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Vícios dos elementos",
+  "subassunto": "Impedimento, suspeição, efeitos e convalidação",
+  "dificuldade": 5,
+  "raciocinio": "Comparar natureza da presunção, validade dos atos anteriores e possibilidade de convalidação no impedimento e na suspeição.",
+  "enunciado": "Ao contrário do impedimento, que gera presunção absoluta de parcialidade e impõe ao agente o dever de declará-lo sob pena de nulidade originária, a suspeição possui presunção relativa, preserva válidos os atos anteriores à sua arguição e admite convalidação por autoridade desimpedida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Impedimento e suspeição são vícios de competência ligados à imparcialidade do agente. No impedimento, a parcialidade é presumida de forma absoluta, o agente deve se declarar impedido e o ato nasce nulo. Na suspeição, a presunção é relativa, não há dever de autodeclaração e os atos praticados antes de alguém apontá-la seguem válidos, admitindo-se convalidação por autoridade que não esteja na mesma situação.",
+  "pegadinha": "Afirmar que a suspeição mantém válidos os atos anteriores e admite convalidação parece contraditório para quem equipara suspeição a impedimento.",
+  "conhecimento": "Impedimento tem presunção absoluta e gera nulidade originária; suspeição tem presunção relativa, preserva atos anteriores à arguição e ambos admitem convalidação por autoridade desimpedida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-07",
+  "materia": "adm-b",
+  "aula": "adm-b-05",
+  "topico": "Atos normativos e segurança jurídica",
+  "subassunto": "Consulta pública e revisão de validade na LINDB (arts. 24 e 29)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a facultatividade da consulta pública no art. 29 e a vedação à invalidação retroativa por mudança de orientação geral no art. 24 da LINDB.",
+  "enunciado": "Nos termos da LINDB, a edição de atos normativos por autoridade administrativa poderá ser precedida de consulta pública, ressalvados os de mera organização interna, mas a revisão de validade de ato já completado deverá aplicar retroativamente a orientação geral mais recente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz corretamente o art. 29 da LINDB, pois a consulta pública é facultativa na edição de atos normativos e não se aplica aos de mera organização interna. Porém, o art. 24 da LINDB determina que a revisão da validade de ato já completado deve observar as orientações gerais da época em que foi praticado. É proibido declarar inválidas situações plenamente constituídas com base em mudança posterior de entendimento.",
+  "pegadinha": "A abertura fiel ao art. 29 da LINDB induz confiança, mas o trecho final inverte a proteção à segurança jurídica do art. 24.",
+  "conhecimento": "A consulta pública em atos normativos é facultativa, salvo organização interna (LINDB, art. 29), e é vedado invalidar atos completados com base em mudança posterior de orientação geral (LINDB, art. 24).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-08",
+  "materia": "adm-b",
+  "aula": "adm-b-05",
+  "topico": "Espécies de atos administrativos",
+  "subassunto": "Certidões: natureza, prazo de expedição e exigência legal",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a natureza enunciativa da certidão, o prazo improrrogável da Lei 9.051/1995 e a vedação da Lei 13.874/2019.",
+  "enunciado": "As certidões, espécies de atos enunciativos que reproduzem informações de registros públicos, devem ser expedidas no prazo improrrogável de quinze dias contado do registro do pedido, sendo vedado à Administração exigir certidão sem previsão expressa em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Certidões são atos enunciativos que copiam ou transcrevem dados já existentes em registros ou processos públicos. Pelo art. 1º da Lei 9.051/1995, a Administração tem o prazo improrrogável de 15 dias, contado do registro do requerimento, para expedi-las. Além disso, o art. 3º, XII, da Lei 13.874/2019 proíbe o poder público de exigir certidão sem previsão expressa em lei.",
+  "pegadinha": "A expressão “prazo improrrogável” costuma assustar candidatos habituados a considerar prazos administrativos sempre prorrogáveis.",
+  "conhecimento": "Certidões são atos enunciativos com prazo improrrogável de 15 dias para expedição (Lei 9.051/1995, art. 1º) e só podem ser exigidas com previsão legal expressa (Lei 13.874/2019, art. 3º, XII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-09",
+  "materia": "adm-b",
+  "aula": "adm-b-05",
+  "topico": "Espécies de atos administrativos",
+  "subassunto": "Parecer obrigatório versus parecer vinculante",
+  "dificuldade": 5,
+  "raciocinio": "Separar a obrigatoriedade de solicitar o parecer da obrigatoriedade de seguir sua conclusão.",
+  "enunciado": "No procedimento em que a lei exige manifestação prévia de órgão consultivo, a ausência do parecer obrigatório configura vício de forma, ficando a autoridade decisória adstrita a acolher integralmente as conclusões técnicas apresentadas no documento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a lei exige que o órgão consultivo seja ouvido antes da decisão, o parecer é obrigatório, e deixar de pedi-lo gera vício de forma. Mesmo assim, o conteúdo do parecer obrigatório continua apenas opinativo, podendo a autoridade decidir em sentido contrário de modo fundamentado. O dever de seguir a conclusão técnica só existe no parecer vinculante.",
+  "pegadinha": "Confundir “obrigatório” (obrigação de pedir o parecer) com “vinculante” (obrigação de seguir o parecer).",
+  "conhecimento": "A ausência de parecer obrigatório gera vício de forma, mas seu conteúdo permanece opinativo; apenas o parecer vinculante obriga a autoridade a acolher a conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-10",
+  "materia": "adm-b",
+  "aula": "adm-b-05",
+  "topico": "Anulação e decadência",
+  "subassunto": "Súmula 633 do STJ e inconstitucionalidade flagrante",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a aplicação subsidiária do art. 54 da Lei 9.784/1999 a estados e municípios e o afastamento da decadência diante de inconstitucionalidade flagrante.",
+  "enunciado": "Embora o prazo decadencial quinquenal da Lei 9.784/1999 aplique-se de forma subsidiária a estados e municípios na falta de norma local específica, ele não obsta a anulação, a qualquer tempo, de atos eivados de flagrante inconstitucionalidade, como o provimento de cargo efetivo sem concurso público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Súmula 633 do STJ, o prazo decadencial de cinco anos do art. 54 da Lei 9.784/1999 pode ser aplicado de forma subsidiária a estados e municípios quando não houver lei local sobre o tema. Contudo, o STF firmou que a decadência não consolida situações flagrantemente inconstitucionais, como o provimento de cargo efetivo sem concurso público. Nesses casos, a Administração pode anular o ato mesmo após cinco anos.",
+  "pegadinha": "A expressão “a qualquer tempo” parece exagero típico de item errado, mas reflete a jurisprudência do STF sobre inconstitucionalidade flagrante.",
+  "conhecimento": "O prazo decadencial da Lei 9.784/1999 aplica-se subsidiariamente a estados e municípios (Súmula 633 do STJ), mas não alcança situações flagrantemente inconstitucionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-11",
+  "materia": "adm-b",
+  "aula": "adm-b-05",
+  "topico": "Revogação",
+  "subassunto": "Exceção da licença para construir e simetria na revogação de ato complexo",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a exceção para revogar licença de obra não iniciada e aplicar o princípio da simetria à revogação de ato complexo.",
+  "enunciado": "Admite-se, em caráter excepcional, a revogação da licença para construir antes de iniciada a obra por interesse público superveniente; todavia, no ato complexo editado conjuntamente por dois ministérios, qualquer deles pode revogá-lo de forma unilateral por conveniência e oportunidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de a licença ser ato vinculado e, em regra, irrevogável, o STF admite excepcionalmente a revogação da licença para construir antes do início da obra quando surge interesse público superveniente. Já na segunda parte há erro: pelo princípio da simetria, acolhido pelo STJ, um ato complexo formado pela vontade conjunta de dois ministérios só pode ser revogado pela atuação conjunta de ambos. Um ministério isoladamente não tem competência para desfazer o ato.",
+  "pegadinha": "A primeira parte traz uma exceção pouco lembrada para prender a atenção, escondendo no fim a violação ao princípio da simetria nos atos complexos.",
+  "conhecimento": "A licença para construir pode ser revogada excepcionalmente antes do início da obra, mas ato complexo formado por dois órgãos exige atuação conjunta para ser revogado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-02-12",
+  "materia": "adm-b",
+  "aula": "adm-b-05",
+  "topico": "Convalidação",
+  "subassunto": "Ato discricionário com vício de competência e objeto plúrimo (reforma e conversão)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a exceção ao dever de convalidar no ato discricionário com vício de competência e a possibilidade de reforma ou conversão no objeto plúrimo.",
+  "enunciado": "Embora a doutrina majoritária trate a convalidação como dever vinculado da Administração, a autoridade competente não está obrigada a ratificar ato discricionário editado por agente incompetente, admitindo-se ainda, em ato de objeto plúrimo, sanar apenas a parte inválida por reforma ou conversão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para a doutrina majoritária, quando o vício é sanável e não há lesão ao interesse público nem prejuízo a terceiros (art. 55 da Lei 9.784/1999), a Administração tem o dever de convalidar. Há, porém, uma exceção: se o ato for discricionário e tiver vício de competência, a autoridade competente não é obrigada a ratificá-lo, pois ela própria tinha liberdade para decidir se o praticaria. Além disso, embora o vício de objeto seja em regra insanável, quando o ato tem objeto plúrimo é possível retirar a parte inválida (reforma) ou substituí-la por outra válida (conversão).",
+  "pegadinha": "Reunir duas exceções raras — discricionariedade na convalidação de competência e saneamento de objeto plúrimo — faz o item parecer cheio de erros.",
+  "conhecimento": "Em ato discricionário com vício de competência, a convalidação não é obrigatória; no ato de objeto plúrimo, admite-se convalidar a parte viciada por reforma ou conversão.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-adm-03-01",
   "materia": "adm-a",
   "aula": "adm-a-14",
@@ -6981,6 +7221,1206 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "A voz da canção nega que ainda espere alguém, mas deixa a porta aberta toda noite. O gesto sugere uma esperança que as palavras negam.",
   "pegadinha": "Uma leitura literal do primeiro verso ignora a pista deixada pelo segundo.",
   "conhecimento": "O contraste entre versos pode revelar uma mensagem implícita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-01",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Novas definições",
+  "subassunto": "Patrulhamento e policiamento",
+  "dificuldade": 5,
+  "raciocinio": "Ligue cada nome ao órgão que exerce a função.",
+  "enunciado": "No Anexo I do CTB, com a redação da Lei nº 14.599/2023, a função da polícia militar de prevenir e reprimir atos ligados à segurança pública no trânsito recebe o nome de policiamento ostensivo, ao passo que patrulhamento ostensivo designa a função da PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei separou os nomes. Patrulhamento ostensivo é a função da PRF. Policiamento ostensivo de trânsito é a função das polícias militares. Há ainda o patrulhamento viário, dos agentes de trânsito. O verbete “patrulhamento”, sozinho, foi revogado.",
+  "pegadinha": "Trocar os dois nomes, que parecem sinônimos.",
+  "conhecimento": "PRF patrulha; PM policia; agente de trânsito faz patrulhamento viário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-02",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Contran",
+  "subassunto": "Deliberação ad referendum",
+  "dificuldade": 5,
+  "raciocinio": "Separe o futuro (deixa de valer) do passado (o que já produziu).",
+  "enunciado": "A deliberação editada pelo presidente do Contran, em caso de urgência e relevante interesse público, perde a eficácia se não for aprovada pelo Plenário em 120 dias, mas os efeitos que já produziu ficam mantidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 12, § 4º, I, do CTB, incluído pela Lei nº 14.599/2023. A deliberação deixa de valer dali para a frente. O que aconteceu enquanto ela valia continua de pé. E ela não pode ser reeditada.",
+  "pegadinha": "Pensar que a perda da eficácia apaga também o que já foi feito.",
+  "conhecimento": "120 dias sem aprovação: cai, mas os efeitos ficam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-03",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "Art. 165-D",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a conduta punida é dirigir ou deixar de fazer o exame.",
+  "enunciado": "Um condutor da categoria E, com 50 anos, deixou passar 45 dias do vencimento do exame toxicológico periódico, sem dirigir nesse intervalo. Ainda assim, ele cometeu infração, e cabe ao órgão de trânsito de registro da sua CNH aplicar a multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 165-D do CTB pune quem deixa de fazer o exame periódico após 30 dias do vencimento. Não exige que a pessoa esteja dirigindo. A multa é aplicada pelo órgão onde a CNH está registrada (parágrafo único). Quem dirige nessa situação responde pelo art. 165-B.",
+  "pegadinha": "Achar que sem dirigir nunca há infração de trânsito.",
+  "conhecimento": "165-B: dirigir sem o exame. 165-D: só deixar de fazer o periódico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-04",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Suspensão específica",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a suspensão veio dos pontos ou da própria infração.",
+  "enunciado": "Se a infração prevê de forma específica a suspensão do direito de dirigir e foi autuada por órgão executivo municipal de trânsito, o processo de suspensão não fica a cargo do órgão executivo estadual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O órgão estadual cuida da suspensão em dois casos: quando o condutor atinge o limite de pontos e quando a própria autuação foi estadual (art. 22, § 1º, do CTB). Se o município autuou, é ele que aplica a suspensão específica (art. 24, XXII).",
+  "pegadinha": "Pensar que toda suspensão passa pelo órgão estadual.",
+  "conhecimento": "Suspensão específica: aplica quem autuou. Suspensão por pontos: órgão estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-05",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Remoção",
+  "subassunto": "Veículo abandonado ou sinistrado",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual dos dois veículos tem uma condição a mais.",
+  "enunciado": "O veículo em estado de abandono pode ser removido ao depósito ainda que não haja infração de trânsito, mas a remoção do veículo sinistrado, com esse fundamento, depende de não haver responsável por ele no local do sinistro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 279-A do CTB, incluído pela Lei nº 14.599/2023, dispensa a infração nos dois casos. Para o veículo sinistrado, porém, o § 1º traz uma condição a mais: só se remove quando não há responsável no local.",
+  "pegadinha": "Aplicar a mesma condição aos dois tipos de veículo.",
+  "conhecimento": "Abandonado: remove sem infração. Sinistrado: só sem responsável no local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-06",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Fiscalização",
+  "subassunto": "Viatura sem identificação",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei exige identificação visível.",
+  "enunciado": "A viatura policial descaracterizada, estacionada em local proibido pela sinalização, não gera infração de estacionamento, porque a lei estende essa proteção a veículos sem identificação ostensiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 280, § 6º, do CTB, incluído pela Lei nº 14.599/2023, afasta as infrações de circulação, parada e estacionamento para veículos de polícia, de socorro de incêndio e salvamento, de fiscalização e operação de trânsito e ambulâncias, “ainda que não identificados ostensivamente”.",
+  "pegadinha": "Exigir que a viatura esteja pintada ou com luzes.",
+  "conhecimento": "Polícia, bombeiro, fiscalização e ambulância: sem essas infrações, mesmo descaracterizados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-07",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Edificação privada de uso coletivo",
+  "dificuldade": 5,
+  "raciocinio": "Pense em qual tipo de vaga a lei permite fiscalizar ali.",
+  "enunciado": "Com a Lei nº 14.599/2023, o órgão executivo de trânsito do município passou a poder fiscalizar e autuar, no estacionamento de um shopping center, todas as infrações de parada e estacionamento previstas no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em edificação privada de uso coletivo, o município só autua o uso irregular de vagas reservadas, como as de idoso e de pessoa com deficiência (art. 24, § 3º, do CTB). As demais infrações de parada e estacionamento ficam de fora ali.",
+  "pegadinha": "Sair da regra geral do inciso VI e esquecer o limite do § 3º.",
+  "conhecimento": "Dentro do prédio privado de uso coletivo: só vagas reservadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-08",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Estacionamento é privativo do município",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a infração está em alguma lista privativa.",
+  "enunciado": "Em via sob circunscrição municipal, o órgão executivo estadual de trânsito pode autuar por estacionamento proibido sem depender de convênio, pois a competência para fiscalizar passou a ser concorrente entre estado e município.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A competência concorrente é a regra (art. 24-A do CTB), mas não alcança as listas privativas. O estacionamento proibido (art. 181) está na lista do município (art. 24, § 4º). O estado só pode autuar ali se receber a competência por convênio.",
+  "pegadinha": "Parar na regra geral do art. 24-A e esquecer as exceções.",
+  "conhecimento": "Art. 181: privativo do município. Para o estado agir, só com convênio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-09",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Multa",
+  "subassunto": "Desconto de 40%",
+  "dificuldade": 5,
+  "raciocinio": "Veja de quem a lei cobra os requisitos: do infrator ou do órgão.",
+  "enunciado": "O infrator que optou pelo sistema de notificação eletrônica, reconheceu a infração e abriu mão da defesa e do recurso só terá direito a pagar 60% da multa se o órgão que aplicou a penalidade também tiver aderido a esse sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 284, § 6º, do CTB, incluído pela Lei nº 14.599/2023, garante o desconto mesmo quando o órgão não aderiu ao sistema. Basta que o infrator cumpra a parte dele: adesão antes do envio da notificação da autuação, reconhecimento e desistência de defesa e recurso.",
+  "pegadinha": "Achar que o desconto depende da escolha do órgão.",
+  "conhecimento": "Cumpriu os requisitos: paga 60%, com ou sem adesão do órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-10",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "Quem avisa o condutor",
+  "dificuldade": 5,
+  "raciocinio": "Uma coisa é avisar, outra é multar: veja quem faz cada uma.",
+  "enunciado": "Cabe ao órgão executivo de trânsito do estado de registro da CNH comunicar ao condutor, por notificação eletrônica e com 30 dias de antecedência, o vencimento do prazo para o exame toxicológico periódico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de 30 dias e o meio eletrônico estão certos. O órgão está errado: quem avisa é o órgão máximo executivo de trânsito da União (art. 148-A, § 9º, do CTB).",
+  "pegadinha": "Confundir com a multa do art. 165-D, que é do órgão de registro da CNH.",
+  "conhecimento": "Aviso do exame: órgão da União. Multa do 165-D: órgão de registro da CNH.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-11",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Contran",
+  "subassunto": "Quem representa o ministro",
+  "dificuldade": 5,
+  "raciocinio": "Confira a categoria exigida do militar.",
+  "enunciado": "Nas reuniões do Contran, o ministro de Estado pode ser representado por servidor de nível igual ou superior ao CCE 17 ou, se a escolha recair sobre militar, por oficial superior das Forças Armadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se o representante for militar, a lei exige oficial-general (art. 10, § 4º, do CTB). Oficial superior é outra categoria, que vai de major a coronel, abaixo de general. A parte do CCE 17 está certa.",
+  "pegadinha": "Ler “oficial superior” como se fosse o posto mais alto.",
+  "conhecimento": "Representante no Contran: CCE 17 ou mais, ou oficial-general.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-12",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Delegação das privativas",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que o parágrafo único do art. 24-A permite.",
+  "enunciado": "As infrações que a Lei nº 14.599/2023 reservou, em caráter privativo, aos órgãos executivos de trânsito dos estados não podem ser fiscalizadas por órgão municipal, nem mesmo mediante convênio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As competências privativas do estado e do município podem ser delegadas pelo convênio do art. 25 do CTB (art. 24-A, parágrafo único). Privativa, aqui, não quer dizer que não se possa passar adiante.",
+  "pegadinha": "Tratar privativo como se fosse exclusivo e indelegável.",
+  "conhecimento": "Competência privativa no CTB: delegável por convênio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-01",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Etilômetro",
+  "subassunto": "Desconto de 8% e corte das casas",
+  "dificuldade": 5,
+  "raciocinio": "Faça a conta do erro e corte as casas, sem arredondar.",
+  "enunciado": "Em fiscalização de rotina, o etilômetro de um agente registrou medição de 0,90 mg/L de álcool no ar alveolar. Nessa situação, o valor considerado que deve constar do auto de infração é de 0,82 mg/L.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Acima de 0,40 até 2,00 mg/L, o erro máximo admissível é de 8% do valor medido. Conta: 8% de 0,90 = 0,072; e 0,90 − 0,072 = 0,828. Só valem duas casas decimais, e o resto é cortado, sem arredondar: fica 0,82. É a tabela do Anexo I da Resolução Contran nº 1.031/2026.",
+  "pegadinha": "Arredondar 0,828 para 0,83.",
+  "conhecimento": "De 0,40 a 2,00 mg/L: desconta 8% e corta na segunda casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-02",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Outras substâncias",
+  "subassunto": "Resultado qualitativo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o meio está nas duas listas, a do art. 8º e a do art. 9º.",
+  "enunciado": "O resultado positivo em aparelho certificado para detectar substância psicoativa diversa do álcool, embora não indique a quantidade presente no organismo, é meio apto a caracterizar tanto a infração de dirigir sob influência quanto o crime de embriaguez ao volante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Esse aparelho só responde positivo ou negativo, sem medir quantidade. Mesmo assim, o positivo aparece nas duas listas da Resolução Contran nº 1.031/2026: a da infração (art. 8º) e a do crime (art. 9º).",
+  "pegadinha": "Pensar que o crime sempre exige uma quantidade mínima medida.",
+  "conhecimento": "Aparelho positivo para outra substância: infração e crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-03",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Recusa",
+  "subassunto": "Condutor sem sinais",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas perguntas: pode oferecer o teste? E o que acontece se a pessoa nega?",
+  "enunciado": "O condutor que não apresenta sinal algum de alteração pode ser submetido ao etilômetro, e a sua recusa ao teste configura infração autônoma, com as mesmas penalidades previstas para quem dirige sob a influência de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A fiscalização pode alcançar qualquer condutor, mesmo sem sinal de bebida. Quem recusa o teste e não tem dois sinais responde pelo art. 165-A do CTB: multa multiplicada por dez e suspensão por 12 meses. São as mesmas penalidades do art. 165.",
+  "pegadinha": "Achar que o agente precisa ver sinais antes de oferecer o teste.",
+  "conhecimento": "Recusa sem sinais: art. 165-A, com as penas do art. 165.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-04",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Auto de infração",
+  "subassunto": "Quem recebeu o veículo",
+  "dificuldade": 5,
+  "raciocinio": "Prescinde quer dizer dispensa: pense no que é essencial no auto.",
+  "enunciado": "Para a regularidade do auto de infração por dirigir sob a influência de álcool, prescinde-se do registro dos procedimentos de fiscalização realizados com o condutor habilitado que recebeu o veículo retido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem busca o veículo também é fiscalizado antes de sair dirigindo. Mas o art. 11 da Resolução Contran nº 1.031/2026 não exige que isso conste do auto para ele ser válido. O auto trata do condutor autuado, e não de quem veio buscar o carro.",
+  "pegadinha": "Confundir o dever de fiscalizar quem busca o veículo com o dever de registrar isso no auto.",
+  "conhecimento": "Fiscalizar quem recebe o veículo: sim. Escrever isso no auto: não é requisito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-05",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Etilômetro",
+  "subassunto": "Menor medição que gera infração",
+  "dificuldade": 5,
+  "raciocinio": "Desconte 0,032 e compare com o limite, que é zero.",
+  "enunciado": "Um condutor, sem sinais de alteração, soprou um etilômetro regular, que registrou medição de 0,05 mg/L. Nesse caso, o valor considerado é de 0,01 mg/L, suficiente para a autuação por dirigir sob a influência de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Abaixo de 0,40 mg/L, desconta-se 0,032. Conta: 0,05 − 0,032 = 0,018, que vira 0,01, porque só valem duas casas, sem arredondar. Como o limite da infração é zero, 0,01 já leva ao art. 165 do CTB.",
+  "pegadinha": "Pensar que 0,05 é tolerância e que só acima dela há infração.",
+  "conhecimento": "0,05 medido vira 0,01 considerado: aí começa a infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-06",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Crime",
+  "subassunto": "Exame suplementar como contraprova",
+  "dificuldade": 5,
+  "raciocinio": "Separe o uso do exame no inquérito do uso do etilômetro na autuação.",
+  "enunciado": "Caracterizado o crime de embriaguez ao volante por medição no etilômetro, o exame de sangue feito depois pode servir de contraprova no inquérito, sem que o teste de ar alveolar perca a validade para a infração administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran nº 1.031/2026, art. 9º, sangue, exame clínico e laboratório são exames suplementares do crime e podem servir de contraprova no inquérito. O etilômetro continua valendo para a infração do art. 165. As duas esferas, a penal e a administrativa, andam juntas.",
+  "pegadinha": "Achar que o exame posterior anula o resultado do etilômetro para a multa.",
+  "conhecimento": "Exames suplementares: contraprova no inquérito; a infração segue pelo etilômetro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-07",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Infração",
+  "subassunto": "Exame de sangue",
+  "dificuldade": 5,
+  "raciocinio": "Lembre qual lista traz o exame de sangue: a da infração ou a do crime.",
+  "enunciado": "Entre os meios de caracterização da infração de dirigir sob a influência de álcool, a Resolução Contran nº 1.031/2026 prevê o etilômetro, os sinais de alteração da capacidade psicomotora e o exame de sangue com qualquer concentração de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º da Resolução Contran nº 1.031/2026 lista o etilômetro, o aparelho de outras substâncias e os sinais. O exame de sangue saiu da lista da infração. Hoje ele aparece só no crime (art. 9º), a partir de 6 dg de álcool por litro de sangue. Na resolução antiga, a 432/2013, o sangue servia para a infração.",
+  "pegadinha": "Responder pela regra antiga, da Resolução 432/2013.",
+  "conhecimento": "Na 1.031, sangue é meio do crime, não da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-08",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Crime",
+  "subassunto": "Quem decide os exames suplementares",
+  "dificuldade": 5,
+  "raciocinio": "Veja em que fase o exame ocorre: na via ou já na Polícia Judiciária.",
+  "enunciado": "Configurado o crime de embriaguez ao volante, a realização dos exames suplementares de sangue, clínico ou de laboratório fica a critério do agente da autoridade de trânsito que fez a abordagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem decide sobre esses exames é a autoridade policial, para quem o condutor é encaminhado (art. 9º da Resolução Contran nº 1.031/2026). O agente de trânsito escolhe os procedimentos da fiscalização na via, como o etilômetro, e reúne as provas.",
+  "pegadinha": "Trocar a autoridade policial pelo agente de trânsito.",
+  "conhecimento": "Exames suplementares do crime: critério da autoridade policial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-09",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Outras substâncias",
+  "subassunto": "Certificação do aparelho",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de qual aparelho é essa exigência.",
+  "enunciado": "O aparelho destinado a detectar substância psicoativa diversa do álcool deve ter modelo aprovado pelo Inmetro e passar pelas verificações inicial, eventual, em serviço e periódica, sob pena de não servir à autuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Modelo aprovado pelo Inmetro e quatro verificações são exigências do etilômetro (art. 5º). O aparelho de outras substâncias precisa de certificação no sistema de avaliação da conformidade, feita por organismo acreditado pelo Inmetro (art. 6º da Resolução Contran nº 1.031/2026).",
+  "pegadinha": "Passar para um aparelho a exigência que é do outro.",
+  "conhecimento": "Etilômetro: modelo aprovado e quatro verificações. Outro aparelho: certificação por organismo acreditado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-10",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Recusa",
+  "subassunto": "Recusa com dois sinais",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o crime depende sempre do número do aparelho.",
+  "enunciado": "O condutor que recusa o etilômetro e apresenta, em conjunto, dificuldade de equilíbrio e fala alterada deve ser autuado por dirigir sob a influência de álcool, ficando afastado o crime por falta de medição do teor alcoólico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte segue o art. 8º da Resolução Contran nº 1.031/2026: com dois sinais, a autuação é pelo art. 165. O erro está no fim. O crime também pode ser provado por sinais (art. 306, § 1º, II, do CTB), mesmo sem nenhuma medição.",
+  "pegadinha": "A primeira parte é verdadeira e distrai do erro no final.",
+  "conhecimento": "Dois sinais provam a infração e também podem provar o crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-11",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Auto de infração",
+  "subassunto": "Aparelho descartável",
+  "dificuldade": 5,
+  "raciocinio": "Veja se ser descartável muda os dados do auto.",
+  "enunciado": "No auto de infração lavrado com base em aparelho descartável que detectou substância psicoativa diversa do álcool, devem constar a marca, o modelo e a substância detectada, dispensado o número de identificação do aparelho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da Resolução Contran nº 1.031/2026 pede marca, modelo, número de identificação e tipo de substância detectada. O número é exigido mesmo quando o aparelho é descartável. O que o auto pode deixar de trazer é o limite regulamentado, que é sempre zero.",
+  "pegadinha": "Parece lógico dispensar o número de um aparelho que vai para o lixo.",
+  "conhecimento": "Aparelho descartável também tem número de identificação no auto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-12",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Veículo",
+  "subassunto": "Novo condutor também é fiscalizado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a fiscalização depende de sinais prévios.",
+  "enunciado": "Autuado por dirigir sob a influência de álcool, João chamou a irmã, habilitada, para retirar o veículo retido. Nessa situação, o agente só poderá submetê-la ao etilômetro se notar sinais de alteração da capacidade psicomotora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem vem buscar o veículo também passa pela fiscalização antes de sair dirigindo (art. 11 da Resolução Contran nº 1.031/2026). Isso não depende de sinais. Se ela não estiver em condições, o veículo vai ao depósito, mediante recibo.",
+  "pegadinha": "Condicionar a fiscalização a sinais, o que a norma não faz.",
+  "conhecimento": "Condutor que retira o veículo retido: habilitado e também fiscalizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-01",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Tabela-padrão",
+  "subassunto": "Finais 5 e 6 em novembro",
+  "dificuldade": 5,
+  "raciocinio": "Ache o mês de cada final e compare com a data da abordagem.",
+  "enunciado": "Em 3 de novembro, dois veículos com licenciamento apenas do ano anterior, um de placa final 5 e outro de placa final 6, foram abordados fora do estado em que estão registrados. Nessa situação, só o primeiro pode ser autuado por falta de licenciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Fora do estado de registro, vale a tabela da Resolução Contran nº 110/2000. Finais 3, 4 e 5 vão até outubro: o primeiro está atrasado. Finais 6, 7 e 8 vão até novembro: o segundo ainda está no prazo.",
+  "pegadinha": "Colocar os finais 5 e 6 no mesmo grupo.",
+  "conhecimento": "3, 4 e 5: outubro. 6, 7 e 8: novembro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-02",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário do estado",
+  "subassunto": "Prazo menor ou igual ao da tabela",
+  "dificuldade": 5,
+  "raciocinio": "Compare cada mês com o limite máximo daquele final.",
+  "enunciado": "É compatível com a norma do Contran o calendário estadual que fixa julho como prazo final de licenciamento para os veículos de placa final 9 e outubro para os de placa final 3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O estado pode marcar prazo igual ou menor que o da tabela, nunca maior. Para o final 9, o limite é dezembro: julho é antes, então pode. Para o final 3, o limite é outubro: está exatamente no limite, então também pode (Resolução Contran nº 110/2000, art. 1º).",
+  "pegadinha": "Achar que o estado não pode usar mês que não aparece na tabela.",
+  "conhecimento": "Calendário local: até o mês da tabela, nunca depois dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-03",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Fiscalização",
+  "subassunto": "Dentro e fora do estado de registro",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro veja onde foi a abordagem; depois escolha o calendário.",
+  "enunciado": "Dois veículos de placa final 8, registrados no mesmo estado e sem o licenciamento do ano, foram parados em 10 de agosto: um no estado de registro, cujo prazo local venceu em julho, e outro em estado vizinho. Nesse caso, apenas o primeiro está sujeito a autuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Dentro do estado de registro, vale o calendário local, que venceu em julho: cabe a autuação do art. 230, V, do CTB. Fora dele, vale a tabela do Contran, e o final 8 tem até novembro (Resolução Contran nº 110/2000, art. 2º). O mesmo atraso tem duas respostas, conforme o local da abordagem.",
+  "pegadinha": "Dar a mesma resposta para os dois só porque a placa e o estado de registro são iguais.",
+  "conhecimento": "No estado de registro, calendário local. Fora dele, tabela do Contran.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-04",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Tabela-padrão",
+  "subassunto": "Situação em 1º de outubro",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual grupo venceu no mês anterior.",
+  "enunciado": "Na fiscalização feita em 1º de outubro fora do estado de registro, os veículos de placas com finais 1 e 2 sem o licenciamento do ano já estão irregulares, ao passo que os de finais 3, 4 e 5 ainda têm prazo até o fim do mês.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela tabela da Resolução Contran nº 110/2000, os finais 1 e 2 vão até setembro, e os finais 3, 4 e 5, até outubro. Em 1º de outubro, o primeiro grupo acabou de vencer. O segundo tem até o último dia do mês.",
+  "pegadinha": "Confundir o grupo de dois finais com o de três finais.",
+  "conhecimento": "1 e 2: setembro. 3, 4 e 5: outubro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-05",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Fiscalização",
+  "subassunto": "Final 0 em dezembro",
+  "dificuldade": 5,
+  "raciocinio": "Local da abordagem primeiro, mês do final 0 depois.",
+  "enunciado": "O veículo de placa final 0 abordado em 28 de dezembro, fora do estado de registro, sem o licenciamento do exercício, não pode ser autuado por esse motivo, mesmo que o calendário do estado de origem tenha vencido em agosto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Fora do estado de registro, o agente usa só a tabela da Resolução Contran nº 110/2000. O final 0 fica no último grupo, com o 9, e vai até dezembro. O prazo local de agosto só vale dentro do estado de registro.",
+  "pegadinha": "Pôr o final 0 no primeiro grupo, junto com o 1.",
+  "conhecimento": "Finais 9 e 0: até dezembro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-06",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário do estado",
+  "subassunto": "Competência",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem põe o limite de quem monta o calendário.",
+  "enunciado": "Cabe aos órgãos executivos de trânsito dos estados e do ente distrital, e não ao Contran, fixar os prazos de renovação do licenciamento anual dos veículos registrados em sua circunscrição, respeitados os meses-limite da tabela nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Resolução Contran nº 110/2000 deixa o calendário com o órgão executivo estadual ou distrital. O Contran só traz a tabela com os limites máximos. Por isso cada estado pode ter um calendário diferente.",
+  "pegadinha": "Pensar que o Contran fixa o calendário de todos os estados.",
+  "conhecimento": "O Contran dá o limite; o órgão estadual ou distrital fixa o prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-07",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Calendário do estado",
+  "subassunto": "Município não fixa",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem licencia o veículo.",
+  "enunciado": "O órgão executivo de trânsito do município pode fixar calendário próprio de licenciamento anual para os veículos dos seus moradores, desde que respeite os meses-limite da tabela do Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O calendário é do órgão executivo de trânsito do estado ou do ente distrital (Resolução Contran nº 110/2000, art. 1º), o mesmo que registra e licencia o veículo. O município não tem essa competência, nem respeitando a tabela.",
+  "pegadinha": "A condição no final é verdadeira para o estado e faz o item parecer certo.",
+  "conhecimento": "Município não monta calendário de licenciamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-08",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Fiscalização",
+  "subassunto": "Calendário do local da abordagem",
+  "dificuldade": 5,
+  "raciocinio": "São três calendários possíveis; escolha o que o art. 2º manda usar.",
+  "enunciado": "Na fiscalização de veículo registrado em outro estado, a regularidade do licenciamento anual é verificada pelo calendário fixado pelo órgão executivo de trânsito do estado em que ocorre a abordagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Fora do estado de registro, não vale o calendário do local da abordagem nem o do estado de origem. Vale a tabela nacional da Resolução Contran nº 110/2000 (art. 2º).",
+  "pegadinha": "Parece natural usar a regra do lugar onde o veículo está.",
+  "conhecimento": "Veículo de outro estado: só a tabela do Contran.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-09",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Tabela-padrão",
+  "subassunto": "Final 2 em outubro",
+  "dificuldade": 5,
+  "raciocinio": "Confira final por final, e não o grupo de uma vez.",
+  "enunciado": "Atende à tabela do Contran o calendário estadual que estabelece outubro como prazo final de licenciamento para os veículos de placas com finais 2, 3 e 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para os finais 3 e 4, outubro é o próprio limite, então serve. Para o final 2, o limite é setembro, e outubro passa dele. O estado pode dar prazo menor que o da tabela, nunca maior (Resolução Contran nº 110/2000, art. 1º).",
+  "pegadinha": "Dois dos três finais estão certos, e o erro fica escondido no primeiro.",
+  "conhecimento": "Final 2 vai só até setembro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-10",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Tabela-padrão",
+  "subassunto": "Finais 8 e 9",
+  "dificuldade": 5,
+  "raciocinio": "Veja se entre 8 e 9 há virada de grupo.",
+  "enunciado": "Para a fiscalização fora do estado de registro, os veículos de placas com finais 8 e 9 têm o mesmo mês-limite para renovar o licenciamento anual, ao contrário dos de finais 5 e 6, que vencem em meses distintos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O final 8 vai até novembro, e o final 9, até dezembro: meses diferentes. A parte final é verdadeira: o 5 vence em outubro, e o 6, em novembro. Os grupos são 1 e 2; 3, 4 e 5; 6, 7 e 8; 9 e 0.",
+  "pegadinha": "A segunda parte está certa e dá confiança para aceitar a primeira.",
+  "conhecimento": "Viradas de grupo: do 2 para o 3, do 5 para o 6 e do 8 para o 9.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-11",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Tabela-padrão",
+  "subassunto": "Último dia do mês",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o mês do final 4 já acabou.",
+  "enunciado": "Um veículo de placa final 4, sem o licenciamento do ano, foi abordado em 25 de outubro fora do estado de registro. Nessa situação, cabe a autuação, pois o prazo da tabela do Contran termina no início do mês indicado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo vai até o fim do mês indicado na tabela. O final 4 tem até o último dia de outubro, então em 25 de outubro ainda está regular. Só em 1º de novembro passa a estar atrasado (Resolução Contran nº 110/2000).",
+  "pegadinha": "Trocar o fim do mês pelo início dele.",
+  "conhecimento": "O mês-limite vale inteiro, até o último dia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x10-12",
+  "materia": "transito",
+  "aula": "transito-12",
+  "topico": "Fiscalização",
+  "subassunto": "Calendário de origem vencido",
+  "dificuldade": 5,
+  "raciocinio": "O que decide é o local da abordagem, e não o que o sistema mostra.",
+  "enunciado": "O agente que, fora do estado de registro do veículo, consulta o sistema e verifica que o calendário local de origem já venceu deve autuar o condutor, ainda que não tenha terminado o prazo da tabela do Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Fora do estado de registro, o calendário local de origem não é usado, mesmo que o agente consiga consultá-lo. O que conta é a tabela da Resolução Contran nº 110/2000 (art. 2º). Se o prazo dela não acabou, não cabe a autuação.",
+  "pegadinha": "Achar que saber do atraso no estado de origem já permite autuar.",
+  "conhecimento": "Calendário local só vale dentro do estado de registro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-01",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Classificação",
+  "subassunto": "Motos e automóveis",
+  "dificuldade": 5,
+  "raciocinio": "Conte o NA como dano e depois veja a tabela de cada veículo.",
+  "enunciado": "Um único item marcado como não avaliado (NA) no relatório de avarias, sem nenhum outro assinalado, leva a classificações diferentes: média monta, se o veículo for uma motocicleta, e pequena monta, se for um automóvel em monobloco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O item NA conta como danificado. Na moto, de 1 a 4 itens já é média monta. No automóvel em monobloco, até 1 item ainda é pequena monta; a média começa no segundo item (Resolução Contran nº 810/2020).",
+  "pegadinha": "Usar a mesma tabela para moto e automóvel.",
+  "conhecimento": "1 item: moto é média; monobloco é pequena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-02",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Classificação",
+  "subassunto": "Regra do pior item",
+  "dificuldade": 5,
+  "raciocinio": "Caminhão soma itens ou olha a gravidade deles?",
+  "enunciado": "No caminhão, a marcação de oito itens de categoria M, sem nenhum de categoria G, resulta em dano de média monta, ao passo que a de um só item de categoria G já resulta em dano de grande monta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos veículos com chassi, não se somam itens. Vale o item mais grave entre os marcados. Oito itens M continuam sendo média monta. Um G sozinho já leva à grande monta (Resolução Contran nº 810/2020).",
+  "pegadinha": "Achar que muitos itens M viram grande monta, como ocorre no automóvel.",
+  "conhecimento": "Veículo com chassi: vale o pior item, não a quantidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-03",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Classificação",
+  "subassunto": "Chassi do ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Separe a avaliação do dano da consequência dele.",
+  "enunciado": "No ônibus, a carroçaria não pode ser classificada com dano de grande monta, mas a grande monta do chassi obriga o sucateamento do veículo inteiro, inclusive da carroçaria que esteja em bom estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A carroçaria e o chassi são avaliados em separado, e só o chassi pode receber a grande monta. Quando isso ocorre, a Resolução Contran nº 810/2020 manda sucatear o veículo como um todo, incluindo a carroçaria.",
+  "pegadinha": "Pensar que a carroçaria boa pode ser aproveitada, porque foi avaliada à parte.",
+  "conhecimento": "Avaliação separada, mas grande monta no chassi sucateia tudo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-04",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Recurso",
+  "subassunto": "Silêncio do órgão",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem sai perdendo com a demora do órgão.",
+  "enunciado": "Apresentado o recurso contra a classificação do dano, se o órgão de registro do veículo ficar 60 dias sem o analisar, considera-se aprovado o reenquadramento pedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O órgão tem 15 dias úteis para apreciar o recurso. Se passar de 60 dias sem análise, o silêncio vale como aprovação tácita, isto é, aprovação sem resposta escrita (Resolução Contran nº 810/2020).",
+  "pegadinha": "Imaginar que o silêncio do órgão equivale a negar o pedido.",
+  "conhecimento": "60 dias sem resposta: recurso aprovado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-05",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Média monta",
+  "subassunto": "Desbloqueio",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem prova o conserto de quem tira a restrição.",
+  "enunciado": "O veículo com dano de média monta pode ter o reparo e o certificado de segurança veicular feitos em estado diverso do de registro, mas a retirada da restrição cabe apenas ao órgão executivo de trânsito em que ele está registrado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 810/2020 aceita que a prova do reparo, o CSV e a vistoria venham do lugar onde o veículo está. O órgão que fez a vistoria comunica ao do registro. O desbloqueio é só do órgão de registro, com novos documentos do veículo.",
+  "pegadinha": "Achar que o órgão que vistoria também pode desbloquear.",
+  "conhecimento": "Conserto e CSV em qualquer estado; desbloqueio só no do registro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-06",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Média monta",
+  "subassunto": "Vistoria e CSV",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que cada documento comprova.",
+  "enunciado": "Para voltar a circular, o veículo com dano de média monta precisa tanto do certificado emitido por instituição técnica licenciada quanto da vistoria de identificação feita pelo órgão executivo de trânsito ou por entidade por ele autorizada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas provas diferentes. O CSV, da instituição técnica licenciada (ITL), mostra que o veículo está seguro. A vistoria confirma que a identificação dele é autêntica. A Resolução Contran nº 810/2020 exige as duas, além da prova do reparo.",
+  "pegadinha": "Achar que o CSV substitui a vistoria, ou o contrário.",
+  "conhecimento": "CSV prova a segurança; vistoria prova a identificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-07",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Classificação",
+  "subassunto": "Caminhonete com chassi",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro veja a estrutura; depois, o que fazer com o NA.",
+  "enunciado": "Uma caminhonete com estrutura em chassi teve três itens de categoria M marcados como danificados e um item de categoria G marcado como não avaliado. Como a soma é de quatro itens, o dano é de média monta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A caminhonete com chassi não soma itens: segue o pior item. E o item não avaliado conta como danificado. Havendo um item G marcado em NA, o dano é de grande monta (Resolução Contran nº 810/2020). A soma só vale para a caminhonete em monobloco.",
+  "pegadinha": "Usar a conta do monobloco e ainda desprezar o NA.",
+  "conhecimento": "Caminhonete: com chassi, pior item; em monobloco, soma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-08",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Classificação",
+  "subassunto": "Sete itens no monobloco",
+  "dificuldade": 5,
+  "raciocinio": "Some as duas colunas e compare com seis.",
+  "enunciado": "O automóvel em monobloco com cinco itens danificados e dois não avaliados sofreu dano de média monta e pode voltar a circular depois do reparo, da inspeção e da vistoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A soma é 5 + 2 = 7. Acima de seis itens, o dano é de grande monta, e o veículo passa a ser irrecuperável: o registro é baixado (Resolução Contran nº 810/2020). Sem recurso aceito, ele não volta a circular.",
+  "pegadinha": "Contar só os cinco itens danificados.",
+  "conhecimento": "Monobloco: 2 a 6 itens, média; 7 ou mais, grande.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-09",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Recurso",
+  "subassunto": "Prazos trocados",
+  "dificuldade": 5,
+  "raciocinio": "Ligue cada prazo a quem deve cumpri-lo.",
+  "enunciado": "O órgão de registro do veículo tem dez dias úteis para apreciar o recurso contra a classificação do dano e, se requisitar o veículo para avaliação, o proprietário terá quinze dias úteis para apresentá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os prazos estão trocados. O órgão aprecia o recurso em quinze dias úteis. O proprietário apresenta o veículo em dez dias úteis (Resolução Contran nº 810/2020).",
+  "pegadinha": "Reconhecer os dois números e não ver que mudaram de dono.",
+  "conhecimento": "Órgão decide em 15 dias úteis; dono apresenta em 10 dias úteis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-10",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Recurso",
+  "subassunto": "Veículo não apresentado",
+  "dificuldade": 5,
+  "raciocinio": "Pense no que ocorre com quem não atende à requisição.",
+  "enunciado": "Se o proprietário não apresentar o veículo requisitado para avaliação, o órgão de registro julgará o recurso com base no laudo de engenharia e nas imagens que o acompanham.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A consequência é outra: o recurso é indeferido, isto é, negado (Resolução Contran nº 810/2020). O laudo e as fotos não suprem a falta do veículo quando o órgão pediu para vê-lo.",
+  "pegadinha": "Parece razoável decidir com os documentos já entregues.",
+  "conhecimento": "Órgão pediu o veículo e o dono não levou: recurso negado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-11",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Grande monta",
+  "subassunto": "Remontagem",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual categoria admite conserto e inspeção.",
+  "enunciado": "O veículo classificado com dano de grande monta pode manter o registro antigo, desde que seja remontado sobre o mesmo chassi e aprovado em inspeção de segurança veicular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Grande monta torna o veículo irrecuperável, e o registro deve ser baixado. A Resolução Contran nº 810/2020 proíbe a remontagem sobre o mesmo chassi para manter o registro anterior. Nenhuma inspeção afasta essa proibição.",
+  "pegadinha": "Aplicar à grande monta o caminho de volta da média monta.",
+  "conhecimento": "Grande monta: baixa do registro, sem remontagem no mesmo chassi.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x11-12",
+  "materia": "transito",
+  "aula": "transito-14",
+  "topico": "Procedimento",
+  "subassunto": "Registro na BIN",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem comunica de quem bloqueia.",
+  "enunciado": "Nos danos de média e de grande monta, a restrição administrativa é lançada na base nacional pelo órgão que lavrou o boletim, em até 60 dias, e depois comunicada ao órgão de registro do veículo, ainda que não haja acordo entre eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 60 dias são do ofício. O órgão que lavrou o boletim envia os documentos ao órgão de registro, e é este que lança a restrição, em até 10 dias úteis do recebimento. Só um acordo de cooperação permite que quem atendeu faça o lançamento direto (Resolução Contran nº 810/2020).",
+  "pegadinha": "O prazo de 60 dias existe, mas é de outro ato.",
+  "conhecimento": "Quem atende manda o ofício; quem registra o veículo lança a restrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-01",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Horário",
+  "subassunto": "Noite em pista dupla",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a limitação da plataforma é de pista simples ou dupla.",
+  "enunciado": "Uma combinação para transporte de veículos com 22,50 m, carregada nas duas plataformas, pode circular às 23 h em rodovia de pista dupla e duplo sentido, com separador físico e duas faixas em cada sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Acima de 19,80 m, a regra é circular do amanhecer ao pôr do sol. À noite, até 23,00 m, é permitido em pista dupla com separador físico e duas ou mais faixas no mesmo sentido (Resolução Contran nº 735/2018). Aí a carga pode estar nas duas plataformas. O limite da plataforma inferior é da pista simples.",
+  "pegadinha": "Levar para a pista dupla a exigência de carga só embaixo.",
+  "conhecimento": "Pista dupla com separador e duas faixas: noite liberada até 23 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-02",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Limites",
+  "subassunto": "Veículo sobre a cabine",
+  "dificuldade": 5,
+  "raciocinio": "Confira as duas partes: documentos e limite dianteiro.",
+  "enunciado": "O caminhão-trator adaptado para levar um veículo sobre a cabine depende de inspeção de segurança veicular para obter novos documentos, e nem a estrutura de apoio nem o veículo levado podem passar do ponto mais avançado do para-choque dianteiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas exigências estão no art. 3º da Resolução Contran nº 735/2018. A inspeção serve para emitir novos CRV e CRLV. O limite à frente vale tanto para a estrutura quanto para o veículo que vai em cima da cabine.",
+  "pegadinha": "Achar que o limite do para-choque vale só para a estrutura.",
+  "conhecimento": "Carro sobre a cabine: inspeção e nada à frente do para-choque.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-03",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Carga",
+  "subassunto": "Cintas das rodas",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique o peso do automóvel por dois.",
+  "enunciado": "Para um automóvel de 1.400 kg levado em combinação para transporte de veículos, as cintas que prendem as rodas à estrutura de apoio devem ter resistência total à ruptura de pelo menos 2.800 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 735/2018 exige, no mínimo, o dobro do peso do veículo transportado. Conta: 2 × 1.400 = 2.800 kg. E todas as rodas devem estar ancoradas.",
+  "pegadinha": "Dividir o peso pelas quatro rodas ou usar o peso simples.",
+  "conhecimento": "Cintas: no mínimo o dobro do peso do veículo levado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-04",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Horário",
+  "subassunto": "Troca do caminhão-trator",
+  "dificuldade": 5,
+  "raciocinio": "Veja por quanto tempo vale a troca.",
+  "enunciado": "Em caso de pane que impeça o uso do caminhão-trator de uma combinação para transporte de veículos, admite-se a sua substituição, limitada à conclusão da viagem em curso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 735/2018 permite a troca nos veículos articulados ou com reboque “exclusivamente para a complementação da viagem”. Terminada a viagem, a combinação volta à formação autorizada.",
+  "pegadinha": "Achar que nunca se pode trocar o caminhão-trator, ou que a troca vale até o fim da AET.",
+  "conhecimento": "Pane: troca o caminhão-trator só para terminar a viagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-05",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "AET",
+  "subassunto": "Infrações ligadas à AET",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte primeiro se a AET foi expedida.",
+  "enunciado": "Duas combinações circulam com dimensões acima dos limites legais: a primeira sem autorização especial expedida, e a segunda com autorização expedida, mas com dados diferentes dos do veículo. Nesse caso, as condutas têm enquadramentos distintos no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem a AET expedida, aplica-se o art. 231, IV, do CTB. Com AET de dados diferentes ou vencida, aplica-se o art. 231, VI (Resolução Contran nº 735/2018, art. 16). Se a AET existe e só não está com o condutor, o artigo é o 232.",
+  "pegadinha": "Tratar a AET irregular como se ela não existisse.",
+  "conhecimento": "Não tem: 231, IV. Irregular ou vencida: 231, VI. Não porta: 232.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-06",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "AET",
+  "subassunto": "Dispensa até 4,70 m",
+  "dificuldade": 5,
+  "raciocinio": "Confira as quatro medidas, uma por uma.",
+  "enunciado": "A combinação para transporte de veículos articulada com 4,65 m de altura, 2,60 m de largura e 22,40 m de comprimento, com 17,50 m entre os eixos extremos, dispensa a autorização especial de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Até 4,70 m de altura, a AET é dispensada se a combinação respeitar a largura e o comprimento do art. 3º da Resolução Contran nº 735/2018. Aqui respeita: largura de 2,60 m; articulado até 23,00 m; e no máximo 18,00 m entre os eixos extremos.",
+  "pegadinha": "Esquecer que a altura não basta e deixar de conferir as outras medidas, ou achar que acima de 19,80 m sempre há AET.",
+  "conhecimento": "Até 4,70 m, com largura e comprimento no limite: sem AET.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-07",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Carga",
+  "subassunto": "Transformação em CTVP",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a inspeção resolve uma proibição da norma.",
+  "enunciado": "A combinação para transporte de veículos pode ser transformada em combinação de transporte de veículos e cargas paletizadas, desde que aprovada em inspeção de segurança veicular e com novos documentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 735/2018 não permite transformar CTV em CTVP, com ou sem inspeção. O que ela admite é que certas CTV, com semirreboque novo de fábrica, de dois eixos, levem cargas em paletes ou racks.",
+  "pegadinha": "Confundir levar paletes, que é possível em certos casos, com mudar de categoria.",
+  "conhecimento": "CTV não vira CTVP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-08",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "AET",
+  "subassunto": "Renovação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o laudo é exigido nas duas fases.",
+  "enunciado": "A autorização especial de trânsito da combinação para transporte de veículos vale por até um ano, e a sua renovação dispensa novo laudo técnico se o veículo não tiver sofrido alteração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de até um ano está certo. A segunda parte está errada: a AET só é concedida ou renovada depois da apresentação do laudo técnico (Resolução Contran nº 735/2018). A norma não abre exceção para veículo sem alteração.",
+  "pegadinha": "Aceitar a dispensa, que parece razoável.",
+  "conhecimento": "Laudo técnico para conceder e também para renovar a AET.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-09",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Limites",
+  "subassunto": "Sinalização do conjunto",
+  "dificuldade": 5,
+  "raciocinio": "Confira a distância entre as lanternas.",
+  "enunciado": "A combinação para transporte de veículos com comprimento superior a 19,80 m deve ter sinalização especial na traseira e lanternas laterais colocadas em intervalos regulares de até 5 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A sinalização traseira especial acima de 19,80 m está certa. As lanternas laterais, porém, devem ficar a no máximo 3,00 m umas das outras (Resolução Contran nº 735/2018, art. 3º).",
+  "pegadinha": "A primeira parte certa passa confiança para a medida errada.",
+  "conhecimento": "Lanternas laterais: a cada 3 m, no máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-10",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Limites",
+  "subassunto": "Comprimento do articulado",
+  "dificuldade": 5,
+  "raciocinio": "Lembre para que servem os 19,80 m na resolução.",
+  "enunciado": "No veículo articulado destinado ao transporte de veículos, o comprimento pode chegar a 23,00 m, com distância entre os eixos extremos de até 19,80 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O comprimento de até 23,00 m está certo. A distância entre os eixos extremos, porém, não pode passar de 18,00 m (Resolução Contran nº 735/2018, art. 3º). Os 19,80 m aparecem em outras regras: horário de circulação e sinalização traseira.",
+  "pegadinha": "O número 19,80 existe na norma, mas para outro assunto.",
+  "conhecimento": "Articulado: 23 m de comprimento e 18 m entre os eixos extremos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-11",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Horário",
+  "subassunto": "Pista simples vazia",
+  "dificuldade": 5,
+  "raciocinio": "Veja se existe um caso permitido com carga.",
+  "enunciado": "À noite, em rodovia de pista simples, a combinação para transporte de veículos com 21 m de comprimento só pode circular se estiver vazia, vedada a circulação com qualquer carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em pista simples, à noite, há duas situações permitidas: vazia ou com carga apenas na plataforma inferior, bem ancorada e com toda a sinalização do equipamento ligada (Resolução Contran nº 735/2018).",
+  "pegadinha": "Lembrar só de uma das duas situações permitidas.",
+  "conhecimento": "Pista simples à noite: vazia ou só com a plataforma inferior carregada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x12-12",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "AET",
+  "subassunto": "Altura e limites do art. 3º",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a altura, sozinha, garante a dispensa.",
+  "enunciado": "Toda combinação para transporte de veículos com até 4,70 m de altura fica dispensada da autorização especial de trânsito, mesmo que exceda os limites de largura e comprimento fixados na Resolução Contran nº 735/2018.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dispensa exige duas coisas juntas: altura de até 4,70 m e respeito aos limites de largura e comprimento do art. 3º. Se a combinação não cumpre a resolução por inteiro, nem mesmo a AET pode ser concedida (art. 8º).",
+  "pegadinha": "Guardar só o número da altura.",
+  "conhecimento": "Dispensa da AET: altura, largura e comprimento, os três dentro do limite.",
   "origem": "inedita"
  },
  {
@@ -17081,6 +18521,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "De acordo com o art. 143, caput, do Código Penal, o querelado que se retrata de forma completa antes da sentença nos crimes de calúnia ou difamação fica isento de pena. Quando a ofensa tiver sido praticada por meios de comunicação, o parágrafo único do mesmo artigo prevê que a retratação será feita pelos mesmos meios, desde que assim deseje o ofendido.",
   "pegadinha": "Misturar três detalhes que costumam confundir: cabimento na difamação, limite antes da sentença e a condição de ser opção do ofendido exigir o mesmo meio.",
   "conhecimento": "A retratação cabal antes da sentença isenta de pena na calúnia e na difamação, e nos meios de comunicação segue o mesmo meio se o ofendido desejar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Constrangimento ilegal",
+  "subassunto": "Majorantes do art. 146, § 1º, e emprego de simulacro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o número de agentes ultrapassa três e se o simulacro de arma autoriza o aumento de pena do art. 146, § 1º.",
+  "enunciado": "Caso três agentes, utilizando simulacro de arma de fogo, obriguem um motorista a alterar seu trajeto habitual e este acate a ordem por temor, configura-se constrangimento ilegal consumado, com aplicação cumulativa e em dobro das penas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 146 do Código Penal, o constrangimento ilegal é crime material e se consuma quando a vítima faz o que a lei não manda, bastando o simulacro de arma para intimidá-la. Contudo, a causa de aumento do § 1º não se aplica nessa situação por dois motivos. Primeiro, a lei exige a reunião de mais de três pessoas, ou seja, quatro ou mais agentes. Segundo, o entendimento dominante afasta a majorante do emprego de arma quando se utiliza apenas simulacro ou arma de brinquedo.",
+  "pegadinha": "Misturar a configuração válida do crime com simulacro com a exigência mais rígida da majorante de mais de três pessoas e arma verdadeira.",
+  "conhecimento": "A majorante do art. 146, § 1º, exige quatro ou mais agentes ou emprego de arma de verdade, não alcançando o simulacro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Sequestro e cárcere privado",
+  "subassunto": "Natureza permanente, Súmula 711 do STF e qualificadora temporal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar qual é o prazo exato previsto no art. 148, § 1º, III, do Código Penal para qualificar o cárcere privado.",
+  "enunciado": "O cárcere privado, espécie de sequestro marcada pelo enclausuramento, constitui delito permanente sujeito à lei penal mais grave que entrar em vigor antes de cessar a permanência e qualifica-se quando a privação de liberdade ultrapassa vinte e quatro horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cárcere privado é de fato uma espécie de sequestro caracterizada pelo enclausuramento da vítima e tem natureza de crime permanente, aplicando-se a Súmula 711 do STF quando surge lei mais grave antes de a vítima ser libertada. O erro está no tempo necessário para qualificar o crime. Pelo art. 148, § 1º, III, do Código Penal, a pena só sobe para a forma qualificada quando a privação da liberdade dura mais de quinze dias, e não vinte e quatro horas.",
+  "pegadinha": "Trocar o prazo legal de mais de quinze dias do art. 148, § 1º, III, pelo prazo de vinte e quatro horas de outro delito.",
+  "conhecimento": "No sequestro e cárcere privado, a qualificadora ligada à duração da privação de liberdade exige prazo superior a quinze dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Intimidação sistemática",
+  "subassunto": "Subsidiariedade, habitualidade, ação penal e penas do art. 146-A",
+  "dificuldade": 5,
+  "raciocinio": "Checar o caráter subsidiário, a impossibilidade de tentativa, a ação penal incondicionada e as penas do caput e do parágrafo único do art. 146-A.",
+  "enunciado": "O delito de intimidação sistemática possui natureza subsidiária, não admite tentativa e submete-se a ação penal pública incondicionada, sendo a modalidade simples punida exclusivamente com multa e a forma qualificada virtual com reclusão e multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 146-A do Código Penal traz subsidiariedade expressa, pois só se aplica se a conduta não constituir crime mais grave. Por exigir atos repetitivos e constantes, tem característica de crime habitual e não admite tentativa, sendo a ação penal pública incondicionada. Na forma simples do caput, a pena é apenas de multa, enquanto na forma qualificada virtual do parágrafo único a pena é de reclusão de dois a quatro anos e multa.",
+  "pegadinha": "Desconfiar do termo exclusivamente ao ver pena só de multa no caput ou achar que o delito depende de representação da vítima.",
+  "conhecimento": "A intimidação sistemática do art. 146-A é crime habitual, subsidiário e de ação pública incondicionada, com multa no caput e reclusão e multa no parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violação de domicílio",
+  "subassunto": "Sujeito ativo e conceito penal de casa no art. 150",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem pode ser sujeito ativo e quais locais integram ou ficam fora do conceito penal de casa nos §§ 4º e 5º do art. 150.",
+  "enunciado": "O proprietário de imóvel locado pode figurar como sujeito ativo do crime de violação de domicílio, delito de mera conduta cujo conceito de casa abrange a boleia de caminhão usada como moradia, mas exclui a hospedaria enquanto aberta, ressalvado o aposento ocupado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A violação de domicílio do art. 150 do Código Penal é crime comum e de mera conduta, podendo ser praticada até pelo proprietário quando o imóvel está alugado, pois a lei protege o morador. O conceito de casa inclui a boleia de caminhão utilizada como moradia pelo motorista. Além disso, conforme o art. 150, § 5º, I, combinado com o § 4º, II, a hospedaria enquanto aberta não é considerada casa, mas o aposento ocupado dentro dela é protegido.",
+  "pegadinha": "Achar que o dono do imóvel não pode cometer violação de domicílio ou que a boleia de caminhão fica fora do conceito penal de casa.",
+  "conhecimento": "No art. 150 do Código Penal, protege-se o morador contra qualquer invasor, inclusive o locador, abrangendo a boleia de caminhão habitada e o quarto ocupado de hospedaria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perseguição",
+  "subassunto": "Majorante contra mulher e ação penal no art. 147-A",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a regra de ação penal da perseguição no art. 147-A, § 3º, da exceção criada para o crime de ameaça.",
+  "enunciado": "Praticado reiteradamente contra mulher por razões da condição de sexo feminino, o crime de perseguição tem sua pena aumentada de metade, afasta o procedimento dos juizados especiais criminais e passa a proceder-se mediante ação penal pública incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 147-A, § 1º, II, do Código Penal, a perseguição contra mulher por razões da condição de sexo feminino realmente aumenta a pena de metade e afasta o rito dos juizados especiais criminais. Porém, ao contrário do crime de ameaça, a lei não criou exceção quanto à ação penal. Pelo § 3º do art. 147-A, a perseguição procede-se mediante representação em todos os casos, inclusive quando a vítima é mulher nessa condição.",
+  "pegadinha": "Importar para o crime de perseguição a exceção de ação penal pública incondicionada prevista apenas no art. 147, § 2º, para a ameaça.",
+  "conhecimento": "O crime de perseguição do art. 147-A é de ação penal pública condicionada à representação em todas as hipóteses, sem exceção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violência psicológica contra a mulher",
+  "subassunto": "Classificação, âmbito de incidência, sujeitos e ação penal do art. 147-B",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o art. 147-B limita-se ao ambiente doméstico, quem pode praticá-lo e qual a sua classificação e ação penal.",
+  "enunciado": "O crime de violência psicológica contra a mulher, de natureza material e subsidiária, alcança condutas praticadas fora do âmbito doméstico e familiar, admite qualquer pessoa como sujeito ativo e processa-se mediante ação penal pública incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 147-B do Código Penal descreve crime material, pois exige efetiva comprovação de dano emocional à vítima, e subsidiário, já que só incide se o fato não configurar crime mais grave. Embora a vítima tenha de ser mulher, qualquer pessoa pode ser o autor do delito, que abrange também violências ocorridas fora do ambiente doméstico ou familiar, como no âmbito comunitário ou estatal. A ação penal é pública incondicionada.",
+  "pegadinha": "Restringir o art. 147-B ao contexto da Lei Maria da Penha ou supor que apenas homens podem praticá-lo.",
+  "conhecimento": "A violência psicológica do art. 147-B é crime material, subsidiário, comum quanto ao autor, de ação pública incondicionada e aplicável mesmo fora do lar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Tráfico de pessoas",
+  "subassunto": "Competência, minorante do art. 149-A, § 2º, e acordo de não persecução penal",
+  "dificuldade": 5,
+  "raciocinio": "Checar a regra de competência, os requisitos cumulativos do § 2º do art. 149-A e o cabimento de acordo de não persecução penal na forma privilegiada.",
+  "enunciado": "No tráfico de pessoas, cuja competência de julgamento pertence em regra à Justiça Estadual, a causa de diminuição de pena de um a dois terços exige que o agente seja primário e não integre organização criminosa, sendo vedado o acordo de não persecução penal mesmo nessa forma privilegiada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A competência para julgar o tráfico de pessoas do art. 149-A do Código Penal é, em regra, da Justiça Estadual, passando à Justiça Federal quando há transposição de fronteiras. Também está correto que a redução de pena de um a dois terços do § 2º exige agente primário que não integre organização criminosa. O erro está na parte final, pois justamente nessa forma privilegiada é cabível o acordo de não persecução penal do art. 28-A do CPP, desde que o crime não envolva violência ou grave ameaça.",
+  "pegadinha": "Estender a vedação prática do acordo de não persecução penal da forma simples (pena mínima de quatro anos) para a modalidade privilegiada.",
+  "conhecimento": "No tráfico de pessoas privilegiado do art. 149-A, § 2º, admite-se acordo de não persecução penal quando não houver violência ou grave ameaça.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Redução a condição análoga à de escravo",
+  "subassunto": "Figura equiparada do art. 149, § 1º, II, permanência e consumação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a equiparação legal pela retenção de documentos com fim específico e se a consumação exige prova de sofrimento da vítima.",
+  "enunciado": "Incorre nas mesmas penas da redução a condição análoga à de escravo quem se apodera de documentos pessoais do trabalhador com o fim específico de retê-lo no local de trabalho, crime permanente cuja consumação prescinde de efetivo sofrimento da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 149, § 1º, II, do Código Penal, aplica-se a mesma pena do caput a quem se apodera de documentos ou objetos pessoais do trabalhador com o objetivo específico de retê-lo no local de trabalho. Trata-se de crime permanente, permitindo prisão em flagrante enquanto durar a situação. Para a consumação, basta a efetiva subjugação mediante uma das condutas descritas na lei, não sendo necessário comprovar efetivo sofrimento da vítima.",
+  "pegadinha": "Supor que a retenção de documentos sem violência física não se equipara ao caput ou exigir demonstração de sofrimento efetivo do trabalhador.",
+  "conhecimento": "O apoderamento de documentos com o fim de reter o trabalhador equipara-se ao caput do art. 149, sendo delito permanente que dispensa sofrimento efetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Correspondência comercial",
+  "subassunto": "Sujeitos, tentativa, ação penal e Lei nº 9.099/1995 no art. 152",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os sujeitos ativo e passivo, a admissibilidade de tentativa, a ação penal e a pena máxima do art. 152 do Código Penal.",
+  "enunciado": "O crime de correspondência comercial tem como sujeito passivo o estabelecimento comercial ou industrial, exige como sujeito ativo sócio ou empregado, admite tentativa e procede-se somente mediante representação, sujeitando-se aos institutos da Lei nº 9.099/1995.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 152 do Código Penal tipifica crime próprio, que só pode ser praticado por sócio ou empregado que abusa dessa condição, tendo como vítima o estabelecimento comercial ou industrial. A conduta admite tentativa e, conforme o parágrafo único, a ação penal é pública condicionada à representação. Como a pena é de detenção de três meses a dois anos, trata-se de infração de menor potencial ofensivo sujeita aos benefícios da Lei nº 9.099/1995.",
+  "pegadinha": "Desconfiar do termo somente ou duvidar que o crime comporte tentativa e os benefícios dos juizados especiais criminais.",
+  "conhecimento": "A violação de correspondência comercial do art. 152 é crime próprio de sócio ou empregado, de ação condicionada à representação e de menor potencial ofensivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violação de correspondência",
+  "subassunto": "Vigência do art. 151, § 1º, II, e ação penal na forma qualificada do § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a Lei nº 9.296/1996 revogou o art. 151, § 1º, II, e qual é a ação penal na forma qualificada do art. 151, § 3º.",
+  "enunciado": "A conduta de divulgar indevidamente conversação telefônica entre terceiros, não revogada pela lei de interceptações telefônicas, submete-se à ação penal pública condicionada à representação, inclusive quando praticada com abuso de função em serviço telefônico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A divulgação indevida de conversação telefônica entre terceiros, prevista no art. 151, § 1º, II, do Código Penal, realmente não foi revogada pela Lei nº 9.296/1996, pois tutelam condutas distintas. Em regra, esse crime depende de representação da vítima. Entretanto, o § 4º do art. 151 excepciona expressamente a forma qualificada do § 3º, de modo que, havendo abuso de função em serviço postal, telegráfico, radioelétrico ou telefônico, a ação penal é pública incondicionada.",
+  "pegadinha": "Ignorar a ressalva expressa do art. 151, § 4º, que torna pública incondicionada a ação penal quando há abuso de função do § 3º.",
+  "conhecimento": "No art. 151 do Código Penal, a ação penal é condicionada à representação como regra, mas torna-se pública incondicionada na forma qualificada pelo abuso de função.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Divulgação de segredo",
+  "subassunto": "Qualificadora do art. 153, § 1º-A, ação penal e dispensa de potencialidade lesiva",
+  "dificuldade": 5,
+  "raciocinio": "Confrontar os requisitos do caput e do § 1º-A do art. 153 quanto à potencialidade de causar dano e à ação penal do § 2º.",
+  "enunciado": "Na modalidade qualificada de divulgação de segredo relativa a informações sigilosas ou reservadas, contidas ou não em bancos de dados da Administração Pública, a ação penal é incondicionada se resultar prejuízo ao poder público, exigindo o tipo a potencialidade de causar dano a outrem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 153, § 1º-A, do Código Penal, pune-se de forma qualificada a divulgação sem justa causa de informações sigilosas ou reservadas, estejam ou não em sistemas ou bancos de dados da Administração Pública, sendo a ação penal incondicionada se resultar prejuízo ao ente estatal, nos termos do § 2º. O erro está na exigência final, pois a potencialidade de produzir dano a outrem só é elemento do caput. Na qualificadora do § 1º-A, basta a mera revelação indevida.",
+  "pegadinha": "Transpor para a qualificadora do § 1º-A a exigência de potencialidade de causar dano que existe apenas no caput do art. 153.",
+  "conhecimento": "A qualificadora do art. 153, § 1º-A, dispensa a potencialidade de dano a outrem e tem ação penal incondicionada quando resulta prejuízo à Administração Pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violação do segredo profissional",
+  "subassunto": "Ação penal, consumação formal e tentativa no art. 154",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a ação penal do parágrafo único, a natureza formal do art. 154 e o cabimento restrito da tentativa.",
+  "enunciado": "O crime de violação do segredo profissional, processado somente mediante representação, tem natureza formal, prescinde da ocorrência de prejuízo efetivo para sua consumação e admite tentativa apenas quando praticado na forma escrita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 154 do Código Penal, a violação do segredo profissional consuma-se com a simples revelação sem justa causa de segredo potencialmente danoso, independentemente de ocorrer prejuízo real, caracterizando crime formal. A tentativa somente é admitida na forma escrita, pois na forma oral a conduta não se fraciona. Conforme o parágrafo único do art. 154, a ação penal procede-se exclusivamente mediante representação.",
+  "pegadinha": "Marcar errado por reflexo diante das palavras somente e apenas ou supor que o crime exige prejuízo concreto para se consumar.",
+  "conhecimento": "A violação do segredo profissional do art. 154 é crime formal, de ação pública condicionada à representação, admitindo tentativa apenas na modalidade escrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-01",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Furto",
+  "subassunto": "Furto noturno e furto qualificado",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o furto é qualificado (arrombamento), pois o STJ restringe a causa de aumento do repouso noturno apenas ao furto simples.",
+  "enunciado": "Durante a madrugada, um agente arromba o portão de uma oficina vazia e subtrai ferramentas de seu interior; nessa situação, embora o local esteja desabitado e tenha natureza comercial, incide sobre o furto qualificado a causa de aumento do repouso noturno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A causa de aumento de pena do repouso noturno (art. 155, § 1º, do CP) realmente se aplica a estabelecimentos comerciais e dispensa que o imóvel esteja habitado ou que haja pessoas dormindo no local. Contudo, conforme jurisprudência firmada pelo STJ, essa majorante incide somente no furto simples, não podendo ser aplicada ao furto qualificado. Como o agente arrombou o portão (rompimento de obstáculo, art. 155, § 4º, I), o furto já é qualificado e fica afastado o aumento do repouso noturno.",
+  "pegadinha": "Misturar duas regras verdadeiras sobre o repouso noturno (local desabitado e estabelecimento comercial) para esconder a aplicação indevida da majorante ao furto qualificado.",
+  "conhecimento": "A causa de aumento do repouso noturno (art. 155, § 1º, do CP) aplica-se a imóveis desabitados e comerciais, mas não incide no furto qualificado (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-02",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Furto",
+  "subassunto": "Qualificadoras da escalada e da chave falsa",
+  "dificuldade": 5,
+  "raciocinio": "Checar os contornos técnicos de escalada (via anormal inclusive subterrânea e perícia excepcionalmente dispensável) e de chave falsa (exclui a chave verdadeira furtada).",
+  "enunciado": "No furto qualificado, a escalada abrange o ingresso por via subterrânea anormal e, em caráter excepcional, prescinde de perícia quando elementos dos autos a comprovam de forma inconteste, ao passo que o uso da chave verdadeira subtraída da vítima não configura chave falsa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora da escalada (art. 155, § 4º, II, do CP) significa o acesso ou a saída por via anormal, o que inclui tanto subir obstáculos quanto cavar um túnel subterrâneo. Segundo o STJ, embora a perícia seja a regra, ela pode ser dispensada excepcionalmente quando outras provas dos autos demonstrarem a escalada sem dúvida. Já a qualificadora da chave falsa (art. 155, § 4º, III) abrange cópia não autorizada ou objeto modificado, mas não incide se o autor empregar a própria chave verdadeira subtraída da vítima.",
+  "pegadinha": "Associar escalada apenas ao ato de subir, exigir perícia de modo absoluto ou achar que a chave verdadeira furtada vale como chave falsa.",
+  "conhecimento": "A escalada inclui acesso subterrâneo anormal e admite dispensa excepcional de perícia (STJ); a chave verdadeira furtada não caracteriza chave falsa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-03",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Furto",
+  "subassunto": "Furto com emprego de explosivo versus furto de explosivo",
+  "dificuldade": 5,
+  "raciocinio": "Separar o furto cometido com emprego de explosivo (§ 4º-A, hediondo) do furto de substâncias explosivas (§ 7º, não hediondo).",
+  "enunciado": "O furto praticado com emprego de explosivo que cause perigo comum absorve o crime de explosão e possui natureza hedionda, característica igualmente atribuída pela lei ao furto de substâncias explosivas ou de acessórios destinados à sua montagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O furto qualificado pelo emprego de explosivo ou artefato análogo que cause perigo comum (art. 155, § 4º-A, do CP) de fato absorve o crime de explosão e consta expressamente como crime hediondo no art. 1º, IX, da Lei nº 8.072/1990. Entretanto, o furto que recai sobre substâncias explosivas ou acessórios que possibilitem sua fabricação, montagem ou emprego (art. 155, § 7º, do CP) não foi incluído no rol dos crimes hediondos. Assim, apenas a primeira hipótese tem natureza hedionda.",
+  "pegadinha": "Estender a hediondez do furto com uso de explosivo (§ 4º-A) para o furto de substâncias explosivas (§ 7º), aproveitando que ambos têm a mesma faixa de pena.",
+  "conhecimento": "Apenas o furto com emprego de explosivo (art. 155, § 4º-A, do CP) é crime hediondo (art. 1º, IX, da Lei nº 8.072/1990); o furto de explosivos (§ 7º) não é hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-04",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Furto",
+  "subassunto": "Organização criminosa ultraviolenta e vedação de fiança pelo delegado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o número mínimo de integrantes da organização criminosa ultraviolenta (três) e o impacto da elevação da pena máxima do furto simples na fiança policial.",
+  "enunciado": "Qualifica-se o furto praticado por integrante de organização criminosa ultraviolenta — definida como agrupamento de três ou mais pessoas — no contexto de atuação do grupo, sendo vedada ao delegado de polícia a concessão de fiança no flagrante de furto simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 155, § 9º, do CP (incluído pela Lei nº 15.358/2026) qualifica o furto praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, com pena de reclusão de quatro a dez anos e multa. Diferentemente da organização criminosa comum (quatro ou mais pessoas), a organização criminosa ultraviolenta exige agrupamento de três ou mais pessoas. Além disso, como a pena máxima do furto simples (art. 155, caput, do CP) foi elevada acima de quatro anos pela reforma de 2026, o delegado não pode mais conceder fiança (art. 322 do CPP), cabendo a decisão apenas ao juiz.",
+  "pegadinha": "Confundir o mínimo de três pessoas da organização criminosa ultraviolenta com o mínimo de quatro da organização criminosa comum, ou lembrar da regra antiga que permitia fiança policial no furto simples.",
+  "conhecimento": "A organização criminosa ultraviolenta exige três ou mais pessoas e qualifica o furto (art. 155, § 9º, do CP); com pena máxima superior a quatro anos, o delegado não arbitra fiança no furto simples (art. 322 do CPP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-05",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Furto e roubo",
+  "subassunto": "Bens de serviços essenciais e dispositivos eletrônicos",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir qualificadora de causa de aumento de pena ao comparar furto e roubo nas hipóteses de serviços essenciais e telefone celular.",
+  "enunciado": "A subtração de bem que comprometa o funcionamento de estabelecimento privado prestador de serviço público essencial qualifica tanto o furto quanto o roubo, assim como a subtração de telefone celular constitui qualificadora em ambos os delitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A subtração contra bens que comprometam o funcionamento de órgãos públicos ou de estabelecimentos públicos ou privados prestadores de serviços públicos essenciais realmente qualifica tanto o furto (art. 155, § 4º, V, do CP) quanto o roubo (art. 157, § 1º-A, do CP). Contudo, no caso de dispositivos eletrônicos como telefones celulares e computadores, a reforma de 2026 deu tratamento distinto aos dois crimes: no furto, a circunstância é qualificadora (altera as penas mínima e máxima); no roubo, é causa de aumento de pena (majorante aplicada sobre a pena-base).",
+  "pegadinha": "Aproveitar a simetria real das qualificadoras de serviços essenciais no furto e no roubo para atribuir erroneamente a mesma natureza de qualificadora ao roubo de celular.",
+  "conhecimento": "O ataque a bens de serviços públicos essenciais qualifica o furto e o roubo; já a subtração de celular qualifica o furto, mas no roubo atua como causa de aumento de pena (majorante).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-06",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Furto",
+  "subassunto": "Objeto do furto, abigeato e furto de animal doméstico",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que animal doméstico e semovente de produção (ainda que abatido) qualificam o furto, e que cadáver com valor econômico foge do art. 211 e configura furto.",
+  "enunciado": "A subtração de animal doméstico de estimação e a de semovente domesticável de produção, ainda que abatido no local, configuram furto qualificado, enquanto a subtração de cadáver dotado de valor econômico pertencente a instituição de ensino tipifica furto, e não subtração de cadáver.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 155, § 6º, do CP qualifica o furto de semovente domesticável de produção (abigeato), mesmo que o animal seja abatido ou dividido em partes no local, e, com a reforma de 2026, passou a qualificar também o furto de animal doméstico de estimação. Quanto ao ser humano morto, a regra é o crime específico de subtração de cadáver (art. 211 do CP), mas há exceção quando o cadáver possui valor econômico, como ocorre em instituições de ensino, hipótese em que a subtração configura furto.",
+  "pegadinha": "Achar que pet de estimação ainda configura furto simples ou acreditar que a subtração de qualquer cadáver sempre se enquadra no art. 211 do CP.",
+  "conhecimento": "Furto de animal doméstico ou de semovente de produção (ainda que abatido) é furto qualificado (art. 155, § 6º, do CP); cadáver com valor econômico pode ser objeto material de furto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-07",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Roubo",
+  "subassunto": "Roubo impróprio e violência imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 157, § 1º (roubo impróprio) prevê a violência imprópria (redução à impossibilidade de resistência por sedativo), ou se ela existe apenas no roubo próprio.",
+  "enunciado": "Se, logo após subtrair mercadorias de um depósito sem ser notado, o agente ministra substância sedativa na água do vigia que se aproximava, reduzindo-o à impossibilidade de resistência para assegurar a detenção dos bens, configura-se o crime de roubo impróprio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No roubo próprio (art. 157, caput, do CP), a lei prevê três meios de execução: violência, grave ameaça ou redução da vítima à impossibilidade de resistência (violência imprópria, como o uso de sonífero). Já no roubo impróprio (art. 157, § 1º, do CP), praticado logo depois da subtração para assegurar a impunidade ou a detenção da coisa, o legislador previu somente violência contra pessoa ou grave ameaça, deixando de fora a impossibilidade de resistência. Por isso, o emprego de sedativo após a subtração não configura roubo impróprio, mas furto.",
+  "pegadinha": "Transferir para o roubo impróprio (§ 1º) a modalidade de violência imprópria (redução à impossibilidade de resistência) que só existe no roubo próprio (caput).",
+  "conhecimento": "O roubo impróprio (art. 157, § 1º, do CP) não admite violência imprópria (como sedativo ou sonífero), exigindo violência física ou grave ameaça após a subtração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-08",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Roubo",
+  "subassunto": "Majorante do emprego de arma de fogo e hediondez",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três regras sobre arma de fogo no roubo: hediondez em qualquer modalidade, pena em dobro no uso restrito ou proibido e dispensa de perícia pelo STJ.",
+  "enunciado": "O roubo com emprego de arma de fogo é crime hediondo quer seja o armamento de uso permitido, restrito ou proibido; nos dois últimos casos, aplica-se em dobro a pena do tipo simples, e, segundo o STJ, a majorante do emprego de arma de fogo prescinde de perícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do art. 1º, II, “b”, da Lei nº 8.072/1990, o roubo circunstanciado pelo emprego de arma de fogo é crime hediondo tanto para arma de uso permitido quanto para arma de uso restrito ou proibido. Quando a violência ou grave ameaça é exercida com arma de fogo de uso restrito ou proibido, o art. 157, § 2º-B, do CP determina a aplicação em dobro da pena prevista no caput. Além disso, o STJ entende que a incidência da majorante do emprego de arma de fogo não exige exame pericial no armamento.",
+  "pegadinha": "Achar que apenas a arma de uso restrito ou proibido torna o roubo hediondo, ou exigir apreensão e perícia técnica obrigatória para majorar a pena.",
+  "conhecimento": "Roubo com arma de fogo (permitida, restrita ou proibida) é hediondo; se de uso restrito ou proibido, a pena do caput dobra (art. 157, § 2º-B, do CP), e o STJ dispensa perícia para a majorante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-09",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Extorsão",
+  "subassunto": "Consumação da extorsão e distinção em relação ao roubo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, embora a colaboração da vítima diferencie a extorsão do roubo, a extorsão é crime formal e independe da obtenção da vantagem (Súmula 96 do STJ).",
+  "enunciado": "No crime de extorsão, diferentemente do roubo, a participação da vítima é indispensável para o alcance da vantagem econômica indevida, razão pela qual a consumação somente ocorre quando o agente efetivamente obtém o proveito patrimonial exigido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na extorsão (art. 158 do CP), a diferença em relação ao roubo está no fato de o agente constranger a vítima, tornando o comportamento dela indispensável para a obtenção do benefício econômico. Todavia, a extorsão é crime formal e, nos termos da Súmula 96 do STJ, consuma-se independentemente da obtenção da vantagem indevida. O efetivo recebimento do valor representa mero exaurimento do delito.",
+  "pegadinha": "Usar a premissa correta de que a colaboração da vítima é indispensável para induzir à conclusão falsa de que a consumação depende do recebimento da vantagem.",
+  "conhecimento": "Na extorsão (art. 158 do CP), a conduta da vítima é indispensável, mas a consumação independe da obtenção da vantagem indevida (Súmula 96 do STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-10",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Estelionato",
+  "subassunto": "Cheque sem fundos e competência territorial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a regra de competência do art. 70, § 4º, do CPP (domicílio da vítima) e o efeito do pagamento posterior à denúncia previsto na Súmula 554 do STF.",
+  "enunciado": "No estelionato praticado mediante emissão de cheque sem suficiente provisão de fundos, a competência territorial define-se pelo local do domicílio da vítima, e o pagamento integral do título após o recebimento da denúncia obsta ao prosseguimento da ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 70, § 4º, do CPP, nos crimes de estelionato (art. 171 do CP) praticados mediante emissão de cheques sem suficiente provisão de fundos, pagamento frustrado, depósito ou transferência de valores, a competência é de fato definida pelo domicílio da vítima. Porém, a segunda parte viola a Súmula 554 do STF, segundo a qual o pagamento de cheque emitido sem provisão de fundos, quando feito após o recebimento da denúncia, não impede o prosseguimento da ação penal.",
+  "pegadinha": "Acertar a regra processual do domicílio da vítima e inverter o enunciado da Súmula 554 do STF sobre o pagamento depois de recebida a denúncia.",
+  "conhecimento": "No estelionato com cheque sem fundos, a competência é do domicílio da vítima (art. 70, § 4º, do CPP), e o pagamento após o recebimento da denúncia não obsta à ação penal (Súmula 554 do STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-11",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Receptação",
+  "subassunto": "Receptação qualificada, modalidade permanente e pena em dobro",
+  "dificuldade": 5,
+  "raciocinio": "Checar os quatro pontos: comércio clandestino residencial equiparado (§ 2º), elemento subjetivo “deve saber” (§ 1º), pena em dobro para dados (§ 7º) e flagrante na modalidade permanente “ocultar”.",
+  "enunciado": "Comete receptação qualificada o agente que, em comércio clandestino mantido na própria residência, oculta equipamentos de transferência de dados que deve saber serem produto de crime, aplicando-se a pena em dobro e cabendo prisão em flagrante enquanto durar a ocultação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A receptação qualificada (art. 180, § 1º, do CP) alcança quem oculta, em atividade comercial ou industrial, coisa que deve saber ser produto de crime, e o § 2º equipara à atividade comercial qualquer comércio irregular ou clandestino, inclusive o exercido em residência. Pelo art. 180, § 7º, do CP (incluído pela Lei nº 15.181/2025), a pena do caput ou do § 1º aplica-se em dobro quando a receptação envolve fios, cabos ou equipamentos de energia, telefonia ou transferência de dados. Por fim, a conduta de ocultar caracteriza crime permanente, permitindo a prisão em flagrante enquanto perdurar a ocultação.",
+  "pegadinha": "Duvidar que comércio clandestino em residência qualifique a receptação ou achar que a pena em dobro do § 7º só vale para a receptação simples.",
+  "conhecimento": "O comércio clandestino residencial configura receptação qualificada (art. 180, §§ 1º e 2º), tem pena em dobro para equipamentos de dados (§ 7º) e, na forma “ocultar”, é crime permanente que admite flagrante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-06-12",
+  "materia": "penal",
+  "aula": "penal-07",
+  "topico": "Imunidades patrimoniais",
+  "subassunto": "Imunidade relativa e causas de afastamento",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a imunidade relativa do art. 182, III (tio/sobrinho com coabitação exige representação) combinada às exceções do art. 183, I e III (violência/ameaça e vítima com 60 anos ou mais).",
+  "enunciado": "O furto simples cometido em prejuízo de tio com quem o agente coabita, desde que a vítima tenha menos de sessenta anos de idade, somente se procede mediante representação, ficando afastada qualquer imunidade patrimonial se houver emprego de violência ou grave ameaça à pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 182, III, do CP, há imunidade patrimonial relativa — exigindo representação da vítima para a ação penal — quando o crime contra o patrimônio é praticado em prejuízo de tio ou sobrinho com quem o agente coabita. Entretanto, o art. 183, I e III, do CP afasta tanto a imunidade absoluta quanto a relativa se o crime envolve emprego de grave ameaça ou violência à pessoa (como roubo e extorsão) ou se a vítima tem idade igual ou superior a sessenta anos. Logo, no furto simples contra tio coabitante menor de sessenta anos, a representação é mesmo indispensável.",
+  "pegadinha": "Achar que o termo “somente” ou “qualquer” torna a frase incorreta, ou confundir a imunidade relativa de tio coabitante com a isenção total de pena do art. 181.",
+  "conhecimento": "Crime patrimonial sem violência contra tio coabitante com menos de 60 anos depende de representação (art. 182, III, c/c art. 183, I e III, do CP).",
   "origem": "inedita"
  },
  {
