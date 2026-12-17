@@ -416,8 +416,13 @@ export const AULA: AulaEscrita = {
         faz: "Condutor com categoria diferente da exigida: gravíssima, multa 2 vezes e retenção até vir condutor habilitado.",
       },
       {
+        termo: "Sem o curso especializado",
+        faz: "Hoje é o art. 162, VII: gravíssima, multa e retenção até vir condutor habilitado.",
+        pista: "A Resolução 508 ainda cita o art. 232, mas vale o texto atual do CTB.",
+      },
+      {
         termo: "Art. 232",
-        faz: "Condutor sem o curso especializado ou sem portar a autorização: leve, multa e retenção até apresentar o documento.",
+        faz: "Condutor que não porta a autorização: leve, multa e retenção até apresentar o documento.",
         pista: "Junto com o art. 2º da Resolução 205/2006.",
       },
       {
@@ -653,7 +658,7 @@ export const AULA: AulaEscrita = {
       explicacaoErradas:
         "“categoria B” olha só o PBT. “categoria C” vale para PBT acima de 3.500 kg. “B com curso” e “C com curso” não existem nesse artigo.",
       pegadinha: "Olhar só o peso.",
-      conhecimento: "Sem o curso especializado, o art. 8º, V, remete ao art. 232 do CTB.",
+      conhecimento: "Sem o curso especializado, a infração hoje é a do art. 162, VII, do CTB: gravíssima.",
     },
   ],
 };
