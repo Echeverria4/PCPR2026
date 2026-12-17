@@ -4,6 +4,486 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const QUESTOES_FX: QuestaoCurso[] = [
  {
+  "id": "fx-adm-01-01",
+  "materia": "adm-b",
+  "aula": "adm-b-06",
+  "topico": "Órgãos públicos",
+  "subassunto": "Personalidade judiciária",
+  "dificuldade": 5,
+  "raciocinio": "Identifique de quem é o direito discutido em juízo.",
+  "enunciado": "A personalidade judiciária da câmara municipal permite que ela demande em nome próprio a restituição de tributo pago indevidamente pelo município, desde que a arrecadação repercuta no orçamento do Legislativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O direito à restituição pertence ao município. A Súmula 525 do STJ limita a atuação judicial da câmara à defesa de seus direitos institucionais. O reflexo financeiro indireto não muda o titular do direito.",
+  "pegadinha": "O efeito sobre o orçamento parece transformar um interesse patrimonial em prerrogativa institucional.",
+  "conhecimento": "A câmara somente pode demandar para defender direitos institucionais próprios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-02",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Administração federal",
+  "subassunto": "Planos de descentralização",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o uso legal do termo de sua acepção doutrinária.",
+  "enunciado": "Para os fins do Decreto-Lei nº 200/1967, separar a direção da execução dentro dos próprios quadros da administração federal constitui um dos planos de descentralização, ainda que a atividade permaneça na mesma pessoa jurídica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, § 1º, alínea a, do Decreto-Lei nº 200/1967 inclui a separação interna entre direção e execução. Na classificação doutrinária, distribuir competências entre órgãos da mesma pessoa caracteriza desconcentração.",
+  "pegadinha": "A terminologia do decreto-lei é mais ampla que a classificação doutrinária.",
+  "conhecimento": "O decreto-lei inclui a divisão interna entre direção e execução nos planos de descentralização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-03",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras",
+  "subassunto": "Competência recursal",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quem revê as decisões tomadas por delegação.",
+  "enunciado": "Um órgão municipal de regulação aplicou multa no exercício de competência sancionatória que uma agência reguladora federal lhe delegou por acordo de cooperação. A agência permanece como instância superior e recursal da decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O órgão municipal pode exercer a competência delegada. A agência federal conserva a atribuição de apreciar recursos contra essas decisões, conforme o art. 34, §§ 6º e 7º, da Lei nº 13.848/2019.",
+  "pegadinha": "A execução local pode sugerir que o recurso também se esgota na esfera municipal.",
+  "conhecimento": "A agência delegante conserva a competência recursal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-04",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras",
+  "subassunto": "Vedações aos dirigentes",
+  "dificuldade": 5,
+  "raciocinio": "Delimite o alcance da exceção relativa ao magistério.",
+  "enunciado": "Membro da diretoria colegiada de agência reguladora federal que exerça o magistério em horário compatível pode emitir gratuitamente parecer em tese sobre matéria de sua especialidade, desde que fora do expediente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º-B, II e IV, da Lei nº 9.986/2000 admite o magistério em horário compatível. A proibição de emitir parecer na própria especialidade alcança até análises em tese, mesmo gratuitas.",
+  "pegadinha": "A compatibilidade de horários vale para a docência e não libera a emissão de parecer.",
+  "conhecimento": "O parecer em tese está incluído na vedação legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-05",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras",
+  "subassunto": "Quarentena",
+  "dificuldade": 5,
+  "raciocinio": "Localize o fato que inicia a contagem do impedimento.",
+  "enunciado": "Um diretor de agência reguladora federal foi exonerado dois meses antes do fim previsto para o mandato. O impedimento remunerado de prestar serviços no setor regulado dura seis meses a contar da data prevista para o término do mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exoneração antecipada inicia a contagem dos seis meses. O art. 8º da Lei nº 9.986/2000 assegura remuneração compensatória nesse período e usa o fim do mandato como marco quando ele chega ao término normal.",
+  "pegadinha": "A duração está correta, mas a data inicial foi deslocada.",
+  "conhecimento": "Na saída antecipada por exoneração, o impedimento conta da exoneração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-06",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras",
+  "subassunto": "Captura regulatória",
+  "dificuldade": 5,
+  "raciocinio": "Separe autonomia jurídica de influência sobre as decisões.",
+  "enunciado": "A ausência de tutela e a investidura a termo dos dirigentes de agência reguladora federal são compatíveis com a captura regulatória decorrente da dependência técnica da agência em relação aos regulados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O domínio de informações técnicas pode dar aos regulados influência sobre as decisões da agência em prejuízo do interesse coletivo. As garantias do art. 3º da Lei nº 13.848/2019 não eliminam esse risco.",
+  "pegadinha": "A autonomia formal pode parecer suficiente para afastar a captura.",
+  "conhecimento": "A captura pode ocorrer sem subordinação hierárquica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-07",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Contrato de desempenho",
+  "subassunto": "Suspensão e repactuação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se as condições para encerrar a suspensão se acumulam.",
+  "enunciado": "Suspenso por ato motivado o contrato federal de desempenho em razão de déficit objetivamente comprovado no cumprimento de metas intermediárias, a retomada das autonomias especiais exige recuperação do desempenho e repactuação das metas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da Lei nº 13.934/2019 prevê duas saídas para a suspensão. Basta recuperar o desempenho ou repactuar as metas.",
+  "pegadinha": "A conjunção transforma caminhos alternativos em exigências cumulativas.",
+  "conhecimento": "A repactuação das metas pode encerrar a suspensão mesmo antes da recuperação do desempenho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-08",
+  "materia": "adm-a",
+  "aula": "adm-a-04",
+  "topico": "Governança das estatais",
+  "subassunto": "Reconduções consecutivas",
+  "dificuldade": 5,
+  "raciocinio": "Compare os limites dos dois conselhos após o mesmo número de reconduções.",
+  "enunciado": "Em estatal sujeita às regras de governança da Lei nº 13.303/2016, após duas reconduções consecutivas, uma terceira ainda é admitida para membro do conselho de administração, mas é vedada para membro do conselho fiscal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13, VI e VIII, da Lei nº 13.303/2016 permite até três reconduções consecutivas no conselho de administração. No conselho fiscal, o limite é de duas.",
+  "pegadinha": "Os dois conselhos têm igual prazo máximo de gestão e limites distintos de recondução.",
+  "conhecimento": "A terceira recondução consecutiva é admitida no conselho de administração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-09",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos",
+  "subassunto": "Participação da União",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada município consorciado ao respectivo estado.",
+  "enunciado": "Municípios situados em dois estados pretendem constituir consórcio público com a União. Para viabilizar a participação federal, basta que integre o consórcio o estado em cujo território se situe a sede do consórcio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, da Lei nº 11.107/2005 exige a presença de todos os estados onde ficam os municípios consorciados. Nesse caso, os dois estados precisam participar.",
+  "pegadinha": "A sede parece definir a participação estadual necessária.",
+  "conhecimento": "A condição para ingresso da União abrange todos os estados dos municípios participantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-10",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos",
+  "subassunto": "Rateio e programa",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a entrega de recursos das obrigações de prestação do serviço.",
+  "enunciado": "Ainda que um município já tenha celebrado contrato de programa com consórcio público para a prestação associada de serviço de transporte, a entrega de recursos pelo município na condição de consorciado exige contrato de rateio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O contrato de programa disciplina as obrigações de prestação do serviço. A entrega de recursos pelo ente consorciado exige contrato de rateio, conforme os arts. 8º e 13 da Lei nº 11.107/2005.",
+  "pegadinha": "O contrato de programa pode parecer suficiente para formalizar também o aporte do consorciado.",
+  "conhecimento": "O aporte de recursos como consorciado depende de contrato de rateio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-11",
+  "materia": "adm-b",
+  "aula": "adm-b-14",
+  "topico": "Terceiro setor",
+  "subassunto": "Fomento e colaboração",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o autor da proposta e a existência de repasse financeiro.",
+  "enunciado": "Uma associação sem fins lucrativos propôs à administração um projeto de interesse recíproco que a administração aprovou e financiará. Sob o regime da Lei nº 13.019/2014, a parceria deve ser formalizada por termo de colaboração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A associação propôs o projeto e haverá transferência de recursos financeiros. Cabe termo de fomento. O termo de colaboração se aplica à proposta da administração com repasse financeiro, conforme o art. 2º, VII e VIII, da Lei nº 13.019/2014.",
+  "pegadinha": "A aprovação pelo poder público parece deslocar a autoria da proposta.",
+  "conhecimento": "Com repasse financeiro, a iniciativa da organização da sociedade civil indica termo de fomento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-01-12",
+  "materia": "adm-b",
+  "aula": "adm-b-14",
+  "topico": "Terceiro setor",
+  "subassunto": "Fundações de apoio",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se a finalidade do projeto admite convênio com fundação de apoio.",
+  "enunciado": "Uma universidade federal pode celebrar convênio com fundação de apoio para projeto de estímulo à inovação, ainda que o objeto do ajuste não inclua atividades de ensino ou de extensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei nº 8.958/1994 admite convênio para apoiar projeto de estímulo à inovação. Ensino e extensão são outras finalidades possíveis e não precisam integrar esse mesmo projeto.",
+  "pegadinha": "As finalidades admitidas podem ser confundidas com requisitos cumulativos.",
+  "conhecimento": "O estímulo à inovação é finalidade própria de projeto apoiado por convênio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-01",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Acumulação lícita",
+  "subassunto": "Exercício de cargo em comissão",
+  "dificuldade": 5,
+  "raciocinio": "Confira quem declara a compatibilidade de horário e local.",
+  "enunciado": "Ao assumir cargo em comissão, o servidor federal que acumula licitamente dois cargos efetivos poderá permanecer em um deles se houver compatibilidade de horário e local declarada pelas chefias imediatas, sem manifestação das autoridades máximas dos órgãos envolvidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 120 da Lei 8.112/1990 exige declaração das autoridades máximas dos órgãos ou entidades envolvidos. A concordância das chefias imediatas, por si só, é insuficiente.",
+  "pegadinha": "A troca está no nível hierárquico de quem declara a compatibilidade.",
+  "conhecimento": "A regra é o afastamento dos dois cargos efetivos, com exceção para um deles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-02",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Remuneração",
+  "subassunto": "Compensação de saída antecipada",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o último mês em que as horas podem ser repostas.",
+  "enunciado": "Para evitar o desconto proporcional na remuneração de servidor federal que saiu antecipadamente em abril, a chefia imediata poderá fixar a compensação das horas para a segunda quinzena de maio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 44, II, da Lei 8.112/1990 admite a compensação até o mês seguinte ao da ocorrência. A chefia imediata define o horário, e maio ainda está dentro do prazo.",
+  "pegadinha": "A folha do mês da saída não encerra o prazo de compensação.",
+  "conhecimento": "A compensação tempestiva evita a perda proporcional da remuneração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-03",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Gratificação por encargo de curso ou concurso",
+  "subassunto": "Ampliação do limite anual",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o limite ordinário do acréscimo excepcional.",
+  "enunciado": "Um servidor federal já recebeu gratificação por 120 horas de instrução eventual no ano. Em situação excepcional justificada, a autoridade máxima do órgão poderá autorizar previamente a retribuição por outras 100 horas no mesmo ano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 76-A, § 1º, II, da Lei 8.112/1990 permite acrescentar até 120 horas ao limite anual de 120. Com a autorização prévia e a justificativa, as 220 horas ficam dentro do limite excepcional.",
+  "pegadinha": "O acréscimo autorizado pode ser inferior ao máximo permitido.",
+  "conhecimento": "A ampliação exige justificativa e aprovação prévia da autoridade máxima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-04",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Pós-graduação",
+  "subassunto": "Licença anterior ao doutorado",
+  "dificuldade": 5,
+  "raciocinio": "Separe o tempo no órgão do intervalo exigido desde a última licença.",
+  "enunciado": "Servidor federal efetivo há cinco anos no mesmo órgão concluiu licença para capacitação há dezoito meses. Para obter afastamento remunerado para doutorado no País, já satisfez os dois requisitos temporais relativos a esses fatos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 96-A, § 2º, da Lei 8.112/1990 exige quatro anos no órgão para o doutorado. A licença para capacitação nos dois anos anteriores ao pedido ainda impede o afastamento.",
+  "pegadinha": "O tempo excedente no cargo não encurta o intervalo após a licença.",
+  "conhecimento": "Os requisitos de tempo no órgão e de afastamentos anteriores são cumulativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-05",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Concessões",
+  "subassunto": "Horário especial para assistência a filho",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a compensação exigida do estudante se estende ao caso.",
+  "enunciado": "Comprovada por junta médica oficial a necessidade de horário especial para que uma servidora federal acompanhe o filho com deficiência, a concessão prescinde de compensação de horário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 98, §§ 2º e 3º, da Lei 8.112/1990 estende a dispensa de compensação ao servidor com filho com deficiência. A necessidade do horário especial deve ser comprovada pela junta oficial.",
+  "pegadinha": "A regra de compensação do servidor estudante pertence a outra hipótese.",
+  "conhecimento": "O horário especial também alcança quem tem cônjuge ou dependente com deficiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-06",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Tempo de serviço",
+  "subassunto": "Licenças para tratamento da própria saúde",
+  "dificuldade": 5,
+  "raciocinio": "Some os períodos ao longo do serviço efetivo federal.",
+  "enunciado": "Após duas licenças de doze meses cada para tratamento da própria saúde, separadas por cinco anos de exercício em cargo efetivo federal, a servidora poderá computar mais um mês de licença pelo mesmo motivo como efetivo exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 24 meses é cumulativo, conforme o art. 102, VIII, b, da Lei 8.112/1990. Pelo art. 103, VII, o mês excedente conta apenas para aposentadoria e disponibilidade.",
+  "pegadinha": "O retorno ao trabalho entre as licenças não reinicia a contagem.",
+  "conhecimento": "O tempo excedente tem efeitos limitados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-07",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Rito sumário",
+  "subassunto": "Opção na acumulação ilegal",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a notificação inicial do prazo de defesa.",
+  "enunciado": "Em processo sumário por acumulação ilegal de dois cargos, a opção do servidor federal por um dos cargos no último dia do prazo de defesa caracteriza boa-fé e equivale automaticamente a pedido de exoneração do outro cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 133, § 5º, da Lei 8.112/1990 admite a opção até o fim do prazo de defesa. Mesmo depois de instaurado o processo, a escolha nesse prazo vale como pedido de exoneração do outro cargo.",
+  "pegadinha": "O prazo inicial para optar não esgota a possibilidade de demonstrar boa-fé.",
+  "conhecimento": "A opção tempestiva produz efeito automático sobre o outro vínculo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-08",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Acidente em serviço",
+  "subassunto": "Percurso e prova do acidente",
+  "dificuldade": 5,
+  "raciocinio": "Confira a equiparação legal e a possibilidade de prorrogação.",
+  "enunciado": "O dano físico sofrido por servidor federal no trajeto direto do trabalho para casa equipara-se a acidente em serviço, cuja prova deve ser produzida no prazo improrrogável de dez dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 212, parágrafo único, II, da Lei 8.112/1990 inclui o trajeto de volta. O art. 214 admite prorrogar os dez dias quando as circunstâncias exigirem.",
+  "pegadinha": "O prazo indicado é o legal, mas admite prorrogação.",
+  "conhecimento": "A equiparação abrange os dois sentidos do percurso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-09",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Seguridade social",
+  "subassunto": "Contribuição durante licença sem remuneração",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a base da contribuição para manter o vínculo.",
+  "enunciado": "Para manter o vínculo com o plano de seguridade durante licença sem remuneração, o servidor federal efetivo recolherá mensalmente a contribuição pelo percentual dos ativos, excluídas da base as vantagens pessoais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 183, § 3º, da Lei 8.112/1990 adota o percentual dos servidores em atividade. A base inclui as vantagens pessoais que o servidor receberia em exercício.",
+  "pegadinha": "A igualdade de percentual não autoriza excluir parcelas da base.",
+  "conhecimento": "A referência é a remuneração total do cargo em exercício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-10",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Aposentadoria compulsória",
+  "subassunto": "Início da vigência",
+  "dificuldade": 5,
+  "raciocinio": "Compare a data do limite etário com a de publicação do ato.",
+  "enunciado": "Se o ato que declara a aposentadoria compulsória de servidor federal efetivo for publicado uma semana após ele atingir a idade-limite de permanência em atividade, a aposentadoria vigorará desde o dia seguinte ao aniversário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 187 da Lei 8.112/1990 estabelece que a aposentadoria compulsória é automática. A publicação posterior apenas declara a situação já produzida no dia seguinte ao atingimento da idade limite.",
+  "pegadinha": "A data de publicação é relevante para a aposentadoria voluntária.",
+  "conhecimento": "O marco é o dia posterior àquele em que se completa a idade-limite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-11",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Auxílio-natalidade",
+  "subassunto": "Natimorto e titular do pagamento",
+  "dificuldade": 5,
+  "raciocinio": "Examine a situação funcional da parturiente e o resultado do parto.",
+  "enunciado": "O servidor público federal efetivo cuja companheira não seja servidora faz jus ao auxílio-natalidade mesmo que do parto resulte um natimorto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 196 da Lei 8.112/1990 inclui o nascimento de natimorto. Pelo § 2º, o pagamento cabe ao companheiro servidor quando a parturiente não é servidora.",
+  "pegadinha": "A condição de quem deu à luz define a quem se paga o benefício.",
+  "conhecimento": "O nascimento com vida não é requisito para esse auxílio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-03-12",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Pensão por morte",
+  "subassunto": "Termo inicial para filho menor",
+  "dificuldade": 5,
+  "raciocinio": "Observe a idade do filho e o intervalo entre óbito e pedido.",
+  "enunciado": "O único dependente de servidor federal falecido, seu filho de quinze anos, requereu a pensão por representante legal 120 dias após o óbito. Nessa situação, o benefício é devido a partir da data do requerimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 219, I e II, da Lei 8.112/1990 dá ao filho menor de 16 anos até 180 dias para requerer a pensão com efeitos desde o óbito. O pedido no 120º dia preserva esse efeito.",
+  "pegadinha": "O prazo de 90 dias se aplica aos demais dependentes.",
+  "conhecimento": "O pedido após o prazo aplicável desloca o início do benefício para o requerimento.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-dh-01-01",
   "materia": "dh",
   "aula": "dh-06",
@@ -961,6 +1441,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Antes de tudo, a Comissão tenta uma solução amistosa. Se não der certo, ela escreve um relatório com os fatos e as conclusões, com ou sem recomendações (art. 50). Esse relatório vai para os Estados interessados, que não podem publicá-lo. A partir da remessa, correm três meses para o caso ser resolvido ou levado à Corte; depois disso, a Comissão decide sobre as conclusões finais e a publicação.",
   "pegadinha": "Achar que o Estado pode divulgar o relatório quando quiser.",
   "conhecimento": "Já o relatório da solução amistosa é feito para ser publicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-01",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Poema",
+  "subassunto": "Contraste entre versos",
+  "dificuldade": 5,
+  "raciocinio": "Compare o que se perde com o que passa a ser ouvido.",
+  "enunciado": "Nos versos “Cuando calló la fábrica, oí por fin el río. Cuando volvió el trabajo, volvió a callar el río”, o segundo silêncio sugere que a retomada do trabalho teve como contrapartida a perda de uma percepção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O rio se torna audível quando a fábrica para. A volta do trabalho inverte essa relação, como se agora o rio se calasse.",
+  "pegadinha": "O silêncio muda de sujeito entre os versos.",
+  "conhecimento": "O contraste entre imagens pode revelar o sentido do poema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-02",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Letra de música",
+  "subassunto": "Mudança de sentido do refrão",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem parte e quem fica a cada repetição.",
+  "enunciado": "Na canção “Te vi partir y canté ‘Ya falta menos’. Hoy me voy yo y tú cantas ‘Ya falta menos’”, a repetição do refrão conserva, nas duas cenas, a voz de quem se despede ao partir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira cena, quem canta vê o outro partir. Na segunda, quem canta vê partir a pessoa que narra. O refrão cabe nas duas vezes a quem fica.",
+  "pegadinha": "A troca de cantor acompanha a inversão dos papéis.",
+  "conhecimento": "O sentido de um refrão depende da cena em que ele reaparece.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-03",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Crônica",
+  "subassunto": "Perspectiva do cronista",
+  "dificuldade": 5,
+  "raciocinio": "Separe a ocorrência relatada da avaliação sugerida pela escolha das palavras.",
+  "enunciado": "Na crônica “El autobús llegó a las ocho, como anunció el diario. A las ocho del día siguiente, conviene aclarar”, a intervenção final preserva a aparência de pontualidade sugerida pela coincidência dos horários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A hora coincide, mas o dia muda. Ao adiar esse detalhe, o cronista transforma a aparente confirmação do jornal em crítica irônica.",
+  "pegadinha": "A coincidência da hora encobre a diferença de data.",
+  "conhecimento": "Na crônica, a ordem dos detalhes pode exprimir uma avaliação pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-04",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Publicidade",
+  "subassunto": "Relação entre imagem e título",
+  "dificuldade": 5,
+  "raciocinio": "Leia o título à luz do detalhe visual e do apelo final.",
+  "enunciado": "Em um cartaz com o título “Te queda una llamada”, a imagem de um telefone com a bateria cheia ao lado de um volante e o apelo “Que no sea la última”, o apelo sugere que o que pode chegar ao fim é a vida do motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A bateria cheia enfraquece a ideia de que o telefone está prestes a desligar. O volante e a referência à última ligação sugerem o risco de telefonar ao dirigir.",
+  "pegadinha": "O título admite uma leitura que a imagem enfraquece.",
+  "conhecimento": "A imagem pode mudar o sentido de uma chamada publicitária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-05",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Romance histórico",
+  "subassunto": "Papel dos fatos reais",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o fato histórico interfere no enredo e quem conduz a ação.",
+  "enunciado": "Em um romance, uma greve histórica documentada obriga uma mensageira fictícia a mudar de rota e desencadeia o conflito central. O enquadramento como romance histórico dependeria de a protagonista ter participado de fato da greve.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A greve real determina o rumo da ação fictícia. Uma personagem inventada pode conduzir a trama de um romance histórico.",
+  "pegadinha": "A exigência de realidade é transferida do acontecimento para a personagem.",
+  "conhecimento": "No romance histórico, fatos reais podem orientar a trajetória de protagonistas fictícios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-06",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Conto",
+  "subassunto": "Unidade da ação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a quantidade de vozes da quantidade de conflitos.",
+  "enunciado": "Em um conto, três testemunhas narram em poucas linhas versões incompatíveis da entrega de uma carta. Se o desfecho revela quem a recebeu, a divergência dos relatos é compatível com a unidade da ação central.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três versões giram em torno de uma entrega. A descoberta do destinatário resolve a questão comum a todas elas.",
+  "pegadinha": "Cada versão pode parecer uma ação independente.",
+  "conhecimento": "Um conto pode reunir várias personagens em torno de uma única ação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-07",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Indefinidos",
+  "subassunto": "Variação de número",
+  "dificuldade": 5,
+  "raciocinio": "Observe onde aparece a marca de plural em cada indefinido.",
+  "enunciado": "Ao passar para o plural os grupos “una fecha cualquiera” e “un motivo cualquiera”, obtêm-se “unas fechas cualesquiera” e “unos motivos cualesquiera”, com a mesma forma de indefinido nos dois grupos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O plural de “cualquiera” é “cualesquiera”. A mudança ocorre na parte inicial da palavra e independe do gênero do nome.",
+  "pegadinha": "A terminação em “a” pode sugerir uma flexão de gênero.",
+  "conhecimento": "O indefinido “cualquiera” varia em número, sem variar em gênero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-08",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Relativos",
+  "subassunto": "Posse e antecedente",
+  "dificuldade": 5,
+  "raciocinio": "Identifique de quem são os documentos e a que se refere o segundo relativo.",
+  "enunciado": "Em “Las viajeras cuyos permisos caducaron acudieron a la oficina donde se expidieron”, “donde” retoma “la oficina”, e a relação expressa por “cuyos” pode ser explicitada por “los permisos de la oficina”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os documentos são das viajantes. A repartição é o lugar em que foram emitidos, retomado por “donde”.",
+  "pegadinha": "O local de emissão é confundido com o titular dos documentos.",
+  "conhecimento": "O relativo possessivo liga o nome seguinte ao seu antecedente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-09",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Condição e tempo",
+  "dificuldade": 5,
+  "raciocinio": "Determine o que autoriza a ação e o que fixa o momento de executá-la.",
+  "enunciado": "Em “En cuanto llegue el relevo, podrán salir siempre que dejen constancia del cambio”, a chegada da equipe marca o início da permissão para sair, e “siempre que” equivale, nesse contexto, a “cada vez que”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“En cuanto” indica quando a saída poderá ocorrer. Registrar a troca é uma condição para sair, expressa por “siempre que”.",
+  "pegadinha": "A palavra “siempre” favorece uma leitura de repetição.",
+  "conhecimento": "Uma condição pode restringir uma autorização já delimitada no tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-10",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Causa e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a segunda oração apresenta o motivo ou o resultado pretendido.",
+  "enunciado": "Em “Como faltaban datos, se aplazó la reunión para que todos pudieran revisar las cifras”, a troca de “como” por “puesto que” mantém a causa do adiamento sem apresentar a revisão como fato consumado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A falta de dados motivou o adiamento. “Para que” apresenta a revisão como objetivo, sem confirmar que ela ocorreu.",
+  "pegadinha": "O motivo da decisão e o resultado pretendido têm estatutos distintos.",
+  "conhecimento": "Uma oração final expressa uma finalidade cuja realização pode ficar em aberto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-11",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Locuções adverbiais",
+  "subassunto": "Forma e momento do pagamento",
+  "dificuldade": 5,
+  "raciocinio": "Separe o meio de pagamento da existência de parcelas.",
+  "enunciado": "Em “Pagó el anticipo en efectivo y el resto en tres cuotas”, a tradução “pagou a entrada à vista e o restante em três parcelas” conserva a informação específica que “en efectivo” fornece sobre a entrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“En efectivo” informa que a entrada foi paga em dinheiro. “À vista” corresponde a “al contado” e deixa em aberto o meio usado.",
+  "pegadinha": "Pagamento em dinheiro e pagamento à vista podem coincidir sem serem equivalentes.",
+  "conhecimento": "A locução “en efectivo” identifica o meio de pagamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-01-12",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Concessão e conclusão",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual dado contraria a expectativa e qual sustenta a conclusão.",
+  "enunciado": "Em “Aunque se duplicaron las consultas, no aumentaron las ventas. Así pues, la campaña no alcanzó su meta de vender más”, “Así pues” introduz uma conclusão que se mantém mesmo se for omitida a oração iniciada por “Aunque”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A meta era vender mais. A alta nas consultas cria uma expectativa que não se confirma e não constitui razão para declarar o fracasso.",
+  "pegadinha": "O dado que abre o trecho pode parecer a premissa da conclusão.",
+  "conhecimento": "Uma concessão admite um fato que poderia favorecer a conclusão oposta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-01",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Causa e conclusão",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual fato serve de base para o outro em cada versão.",
+  "enunciado": "Em “Se cerró el paso, pues cedió el puente”, a troca de “pues” por “por tanto” preservaria a relação lógica se também se invertesse a ordem das orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ponte cedeu e isso motivou o fechamento. Com a inversão, “Cedió el puente. Por tanto, se cerró el paso” apresenta o fechamento como consequência do mesmo fato.",
+  "pegadinha": "A troca isolada inverteria a direção da explicação.",
+  "conhecimento": "A causa pode vir depois de “pues” e a conclusão depois de “por tanto”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-02",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Condição e tempo",
+  "dificuldade": 5,
+  "raciocinio": "Compare a exigência para sair com o momento da saída.",
+  "enunciado": "Em “Saldremos en cuanto llegue el relevo, siempre que haya transporte”, a substituição de “en cuanto” por “a condición de que” manteria tanto o requisito para a saída quanto a indicação de seu momento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“En cuanto” situa a saída assim que a outra equipe chegar. “A condición de que” transforma a chegada em requisito sem indicar essa rapidez. A disponibilidade de transporte continua sendo uma condição.",
+  "pegadinha": "Um fato necessário à saída também pode marcar o momento exato dela.",
+  "conhecimento": "“En cuanto” é temporal e “siempre que” pode introduzir uma condição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-03",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Concessão e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o obstáculo do objetivo pretendido.",
+  "enunciado": "Em “Aunque quedaban plazas libres, abrieron otra sala para que nadie esperara fuera”, a primeira oração é concessiva e a última permite concluir que ninguém chegou a esperar do lado de fora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ainda havia vagas, o que poderia tornar outra sala desnecessária. A abertura visava evitar a espera lá fora. O trecho deixa em aberto se esse objetivo foi alcançado.",
+  "pegadinha": "A finalidade é apresentada como efeito comprovado.",
+  "conhecimento": "“Aunque” introduz concessão e “para que” expressa finalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-04",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Conjunções",
+  "subassunto": "Retomada com así pues",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quais observações sustentam a síntese.",
+  "enunciado": "Em “La entrada norte está cerrada. La del sur sigue en obras. Así pues, ninguno de los dos accesos está disponible”, o alcance de “así pues” ultrapassa a oração imediatamente anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A obra explica a situação do acesso sul. Para falar dos dois acessos, a síntese também recupera a informação sobre a entrada norte.",
+  "pegadinha": "A proximidade da segunda frase pode ocultar o alcance da retomada.",
+  "conhecimento": "O conector continuativo “así pues” pode resumir várias informações anteriores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-05",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Pronomes indefinidos",
+  "subassunto": "Plural dos indefinidos compostos",
+  "dificuldade": 5,
+  "raciocinio": "Localize a marca de plural em cada forma.",
+  "enunciado": "Em “No eran dos informes cualesquiera”, o indefinido apresenta a mesma flexão interna que se observa ao passar de “quienquiera” a “quienesquiera”, ao passo que o plural de “mucho” se forma no fim da palavra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O plural de “cualquiera” é “cualesquiera”. Em “quienesquiera”, também muda a parte anterior a “quiera”. Já “mucho” recebe um “s” no fim e passa a “muchos”.",
+  "pegadinha": "O plural pode aparecer no interior da palavra.",
+  "conhecimento": "“Cualquiera” e “quienquiera” formam o plural sem alterar a parte final “quiera”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-06",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Pronomes relativos",
+  "subassunto": "Posse e referência pessoal",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem possui o documento de quem recebe a mensagem.",
+  "enunciado": "Em “Las viajeras cuyo equipaje se perdió avisaron a los guías, a quienes entregaron una copia del recibo”, a bagagem pertence às viajantes e “quienes” também retoma as viajantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A bagagem pertence às viajantes. Elas avisaram os guias e entregaram a cópia a eles. Por isso, “a quienes” corresponde a “aos quais”.",
+  "pegadinha": "Os dois grupos estão no plural e designam pessoas.",
+  "conhecimento": "“Cuyo” estabelece uma relação de posse e “quienes” retoma pessoas no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-07",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Locuções adverbiais",
+  "subassunto": "Modo de pagamento",
+  "dificuldade": 5,
+  "raciocinio": "Separe o meio de pagamento da existência de parcelas.",
+  "enunciado": "Em “Pagó al contado la primera compra y en efectivo la segunda”, a troca de posição das locuções alteraria a compra para a qual se informa expressamente o uso de dinheiro em espécie.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Al contado” informa que o pagamento foi à vista. “En efectivo” indica o uso de dinheiro em espécie. Com a troca, esse dado passaria a valer expressamente para a primeira compra.",
+  "pegadinha": "Pagar à vista pode sugerir pagamento em espécie.",
+  "conhecimento": "As duas locuções informam aspectos diferentes do pagamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-08",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Advérbios",
+  "subassunto": "Dúvida, lugar e quantidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique sobre qual informação recai a incerteza.",
+  "enunciado": "Em “Tal vez queden muy lejos” e “Quizá queden bastante cerca”, a dúvida recai sobre uma avaliação de distância, e “bastante” pertence à mesma classe semântica que “cerca”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Tal vez” e “quizá” indicam dúvida. “Cerca” situa algo no espaço. “Bastante” indica em que grau se percebe essa proximidade, por isso expressa quantidade.",
+  "pegadinha": "Duas palavras podem descrever juntas uma distância e pertencer a classes semânticas distintas.",
+  "conhecimento": "Um advérbio de quantidade pode modificar um advérbio de lugar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-09",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Interpretação textual",
+  "subassunto": "Crônica e texto informativo",
+  "dificuldade": 5,
+  "raciocinio": "Observe de quem é a avaliação do acontecimento.",
+  "enunciado": "Em uma coluna de jornal, o trecho “Hoy volvió el tren. Con él me devolvieron la infancia” é compatível com a crônica mesmo que a volta do trem seja um fato atual e verificável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira frase relata um acontecimento público. A segunda mostra o que ele representa para quem escreve. Essa leitura pessoal do cotidiano é própria da crônica.",
+  "pegadinha": "A fonte jornalística e a atualidade do fato também são comuns em textos informativos.",
+  "conhecimento": "A crônica pode dar um sentido pessoal a um fato real.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-10",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Interpretação textual",
+  "subassunto": "Publicidade e leitura de imagens",
+  "dificuldade": 5,
+  "raciocinio": "Relacione a mensagem verbal ao gesto mostrado na imagem.",
+  "enunciado": "Em um cartaz com o título “Dale descanso” e a imagem de uma mão desligando a luz de uma sala vazia, a ausência de marca comercial impede atribuir ao imperativo função publicitária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A imagem mostra a ação sugerida pelo título. A mensagem procura convencer o leitor a mudar um hábito. Uma campanha pode promover uma atitude mesmo sem vender um produto.",
+  "pegadinha": "A marca é um elemento comum dos anúncios comerciais.",
+  "conhecimento": "O texto publicitário pode incentivar uma conduta por meio de palavras e imagens.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-11",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Gêneros narrativos",
+  "subassunto": "Conto e romance histórico",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a origem dos fatos da forma de organizar a narrativa.",
+  "enunciado": "Uma narrativa breve que recrie um episódio histórico real em torno de uma única ação de duas personagens fictícias admite classificação como conto, ainda que o episódio determine o desfecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O conto pode combinar fatos reais e invenção. A ação concentrada e o número reduzido de personagens são traços típicos do gênero. A importância do fato histórico também ocorre no romance histórico e não basta para distinguir os dois.",
+  "pegadinha": "A relevância do episódio histórico pode sugerir uma classificação exclusiva.",
+  "conhecimento": "O conto admite uma base histórica real.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-02-12",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Interpretação textual",
+  "subassunto": "Contraste em poema e letra de canção",
+  "dificuldade": 5,
+  "raciocinio": "Compare o que a voz dos versos diz com o que faz.",
+  "enunciado": "Nos versos de uma canção “Digo que ya no te espero / y cada noche dejo la puerta abierta”, a persistência da espera é uma leitura implícita que decorre do contraste entre a declaração e o gesto habitual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A voz da canção nega que ainda espere alguém, mas deixa a porta aberta toda noite. O gesto sugere uma esperança que as palavras negam.",
+  "pegadinha": "Uma leitura literal do primeiro verso ignora a pista deixada pelo segundo.",
+  "conhecimento": "O contraste entre versos pode revelar uma mensagem implícita.",
   "origem": "inedita"
  },
  {
@@ -5081,6 +6041,726 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "O território nacional possui de fato áreas chamadas de “globalização absoluta”, cuja infraestrutura de transporte, energia e comunicação organiza-se para atender a interesses de grandes multinacionais, como em polos do agronegócio exportador e da mineração ligados ao circuito superior, de alta tecnologia e finanças. Porém, isso não significa que todo o espaço nacional participe dessas dinâmicas nem que a integração seja simétrica. A globalização é profundamente desigual e seletiva, convivendo o circuito superior moderno com um circuito inferior de pequena escala e trabalho intensivo, além de áreas pouco integradas.",
   "pegadinha": "O conceito de “globalização absoluta” parece exagerado e desvia a atenção do erro real, que é estender essa integração de forma simétrica a todo o território.",
   "conhecimento": "A presença de áreas altamente integradas às multinacionais e ao circuito superior coexiste com profunda assimetria territorial e com o circuito inferior da economia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Revoluções industriais",
+  "subassunto": "Energia e transporte",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada inovação à fase de sua difusão.",
+  "enunciado": "A mecanização da fiação e o emprego do vapor no transporte de cargas caracterizaram a primeira revolução industrial, à qual também se associa a difusão do motor a explosão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O carvão alimentava as máquinas a vapor nas fábricas e nos transportes da primeira fase. O motor a explosão ganhou espaço na segunda, junto com a eletricidade.",
+  "pegadinha": "A mecanização dos transportes aparece em fases distintas.",
+  "conhecimento": "A difusão do motor a explosão pertence à segunda revolução industrial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Revoluções industriais",
+  "subassunto": "Informática e conectividade",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a informatização da conexão entre objetos.",
+  "enunciado": "Na passagem da terceira para a quarta revolução industrial, a novidade associada à internet das coisas reside na interconexão de equipamentos, e não no emprego industrial de microchips.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os microchips já integravam a transformação tecnológica da terceira fase. Na quarta, equipamentos conectados pela internet podem trocar informações entre si.",
+  "pegadinha": "Um componente usado na fase mais recente pode ter surgido na anterior.",
+  "conhecimento": "A internet das coisas amplia a conectividade entre dispositivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Organização do trabalho",
+  "subassunto": "Taylorismo e fordismo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o controle dos gestos da organização da linha.",
+  "enunciado": "Em uma fábrica, a engenharia fixa o tempo de cada operação e as peças chegam por esteira a postos fixos. A adoção da linha fordista preserva, nesse caso, o controle taylorista do trabalho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A engenharia continua a determinar o ritmo das tarefas por meio da medição dos tempos. A esteira organiza a sequência das operações e permite combinar os dois métodos.",
+  "pegadinha": "A introdução da esteira não elimina a divisão entre quem planeja e quem executa.",
+  "conhecimento": "A linha fordista pode incorporar a cronometragem taylorista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Produção flexível",
+  "subassunto": "Polivalência e just in time",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que orienta o ritmo de fabricação.",
+  "enunciado": "Uma unidade capacita operários para alternar funções e mantém a produção no ritmo máximo, absorvendo oscilações das vendas em estoques de produtos acabados. Essa política de reposição é compatível com o just in time.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A formação para várias tarefas é característica do toyotismo. No just in time, a fábrica ajusta a produção à demanda para reduzir os estoques. Produzir no máximo mesmo quando as vendas caem contraria essa lógica.",
+  "pegadinha": "A flexibilidade da equipe pode coexistir com uma política de estoques incompatível com o just in time.",
+  "conhecimento": "O just in time reduz o capital retido em estoques.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Industrialização e urbanização",
+  "subassunto": "Cafeicultura e mercado urbano",
+  "dificuldade": 5,
+  "raciocinio": "Compare os efeitos da expansão e da crise do café.",
+  "enunciado": "A expansão cafeeira favoreceu a indústria nacional pela infraestrutura de escoamento que legou, e a crise da cafeicultura voltou a favorecê-la ao ampliar a oferta urbana de mão de obra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As fábricas aproveitaram as vias de transporte abertas para exportar café. Mais tarde, a perda de ocupações nas lavouras levou trabalhadores às cidades, onde também passaram a integrar o mercado consumidor.",
+  "pegadinha": "A prosperidade e a crise da mesma atividade favoreceram a indústria por caminhos diferentes.",
+  "conhecimento": "A cafeicultura contribuiu para a formação de capital e sua crise acelerou o êxodo rural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Espaço urbano-industrial",
+  "subassunto": "Eixos de expansão metropolitana",
+  "dificuldade": 5,
+  "raciocinio": "Compare a localização pioneira com a expansão do pós-guerra.",
+  "enunciado": "No principal núcleo industrial do Sudeste, a expansão fabril para municípios vizinhos no pós-guerra acelerou a conurbação e reforçou a primazia dos eixos ferroviários na atração de novas plantas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As primeiras concentrações fabris acompanharam as ferrovias. No pós-guerra, as rodovias passaram a orientar a instalação de novas fábricas, enquanto as áreas urbanizadas vizinhas se uniam.",
+  "pegadinha": "O avanço para municípios vizinhos coincidiu com uma mudança no eixo de atração industrial.",
+  "conhecimento": "As rodovias ganharam importância na expansão metropolitana da indústria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Indústria regional",
+  "subassunto": "Planejamento no Nordeste",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a destinação setorial dos incentivos.",
+  "enunciado": "Na política de industrialização do Nordeste durante o regime militar, os incentivos públicos favoreceram prioritariamente os bens de consumo não duráveis, segmento expressivo da indústria regional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A região tinha forte presença de ramos como o de vestuário. Os incentivos privilegiaram os bens intermediários, como os produtos químicos utilizados em outras etapas industriais.",
+  "pegadinha": "A presença regional de um ramo não indica que ele tenha recebido prioridade no planejamento.",
+  "conhecimento": "O planejamento regional privilegiou insumos para outras indústrias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Reestruturação produtiva",
+  "subassunto": "Inovação de processo e emprego",
+  "dificuldade": 5,
+  "raciocinio": "Localize a mudança técnica e distinga as ocupações afetadas.",
+  "enunciado": "Uma fábrica que mantém inalterado o produto e automatiza uma etapa antes manual pode registrar inovação apenas de processo, com redução do emprego fabril e criação de vagas na manutenção especializada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A automação muda a forma de fabricar o bem. Pode haver menos postos na operação direta e mais demanda por técnicos para manter os equipamentos. O produto pode continuar igual.",
+  "pegadinha": "A criação de vagas técnicas pode ocorrer mesmo com queda no total de empregados.",
+  "conhecimento": "A inovação de processo pode alterar o perfil da mão de obra sem alterar o produto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Matriz de transportes",
+  "subassunto": "Origem e consolidação do rodoviarismo",
+  "dificuldade": 5,
+  "raciocinio": "Separe a opção política pelo modal do momento em que ele se tornou dominante.",
+  "enunciado": "A instalação das grandes montadoras estrangeiras no País marcou tanto a consolidação do predomínio rodoviário quanto o início da política de implantação de rodovias vinculada à industrialização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O governo já orientava a expansão dos transportes para as rodovias antes da chegada das grandes montadoras. A instalação delas intensificou os investimentos e consolidou essa escolha.",
+  "pegadinha": "O marco da consolidação foi tomado como o da decisão inicial.",
+  "conhecimento": "A política rodoviarista antecedeu a expansão da indústria automobilística.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Logística agrícola",
+  "subassunto": "Intermodalidade e custo do frete",
+  "dificuldade": 5,
+  "raciocinio": "Considere o volume consolidado e a função de cada trecho.",
+  "enunciado": "Em um corredor de exportação de grãos, o baixo custo hidroviário por tonelada-quilômetro pode justificar o transbordo do caminhão para a barcaça mesmo quando a coleta rodoviária alcança diretamente cada produtor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A facilidade de chegar às propriedades favorece o caminhão na coleta. Com grande volume reunido, percurso fluvial longo e prazo folgado, a economia no frete pode compensar a transferência da carga.",
+  "pegadinha": "A vantagem do serviço porta a porta pode se limitar a uma etapa do percurso.",
+  "conhecimento": "A integração modal combina a capilaridade rodoviária com a capacidade hidroviária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Transporte dutoviário",
+  "subassunto": "Fluxo e velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe a quantidade movimentada da velocidade de deslocamento.",
+  "enunciado": "Em um corredor de exportação de minério, o elevado investimento inicial em dutos pode ser compensado pela operação contínua de baixo custo, mesmo com baixa velocidade de deslocamento da carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Um mineroduto pode movimentar grandes volumes ao longo do tempo. O fluxo contínuo e o baixo custo de operação ajudam a recuperar o investimento inicial, ainda que cada parcela avance devagar.",
+  "pegadinha": "A velocidade do produto e o volume total transportado são medidas distintas.",
+  "conhecimento": "Os dutos favorecem fluxos regulares de grande volume entre pontos fixos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Transporte aéreo",
+  "subassunto": "Distribuição espacial da rede",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie acesso a áreas remotas e concentração do tráfego.",
+  "enunciado": "A capacidade do transporte aéreo de atender localidades isoladas aproxima sua distribuição espacial da observada na navegação interior, com predomínio do fluxo nacional de passageiros na região Norte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A aviação permite alcançar áreas isoladas, mas o movimento de passageiros se concentra no Centro-Sul. A navegação interior é que se destaca no Norte. Muitas pistas locais têm pouco movimento.",
+  "pegadinha": "A distribuição das pistas pode diferir da distribuição dos passageiros.",
+  "conhecimento": "O alcance territorial da aviação convive com a concentração do tráfego em poucos aeroportos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Fecundidade",
+  "subassunto": "Reposição e crescimento natural",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a média por mulher do total de nascimentos.",
+  "enunciado": "Em uma população com saldo migratório nulo, a fecundidade inferior ao nível de reposição é compatível com aumento do contingente total e estreitamento relativo da base da pirâmide etária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se há muitas mulheres em idade fértil, os nascimentos ainda podem superar os óbitos. Com maior longevidade, as crianças podem perder participação no total enquanto a população cresce.",
+  "pegadinha": "Confundir reposição entre gerações com equilíbrio imediato entre nascimentos e mortes.",
+  "conhecimento": "A composição etária influencia o crescimento natural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Indicadores demográficos",
+  "subassunto": "Mortalidade infantil e natalidade",
+  "dificuldade": 5,
+  "raciocinio": "Compare as bases de cálculo dos indicadores.",
+  "enunciado": "Em uma localidade com população média constante, a queda da natalidade acompanhada de redução proporcionalmente menor nos óbitos de menores de um ano implica queda da taxa de mortalidade infantil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com a população média constante, os nascidos vivos diminuíram na mesma proporção que a natalidade. Como os óbitos infantis caíram menos, passaram a representar uma fração maior dos nascidos vivos.",
+  "pegadinha": "Usar a população total como denominador das duas taxas.",
+  "conhecimento": "A mortalidade infantil relaciona os óbitos antes do primeiro aniversário aos nascidos vivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Estrutura etária",
+  "subassunto": "Variação regional da idade mediana",
+  "dificuldade": 5,
+  "raciocinio": "Separe a posição final de cada região da variação no período.",
+  "enunciado": "Entre os censos de 2010 e 2022, a idade mediana aumentou mais no Nordeste que no Sul, embora a população sulista tenha encerrado o período com idade mediana superior à nordestina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No Nordeste, a mediana passou de 27 para 33 anos. No Sul, passou de 31 para 36 anos. O Nordeste avançou seis anos e o Sul, cinco.",
+  "pegadinha": "Tomar a região mais envelhecida pela que teve maior avanço da mediana.",
+  "conhecimento": "A idade mediana divide a população ordenada por idade em duas metades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Envelhecimento",
+  "subassunto": "Razão de dependência",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem entra no denominador e compare as variações relativas.",
+  "enunciado": "Se a população de 15 a 64 anos crescer à mesma taxa que a população total, a razão de dependência aumentará caso o contingente de idosos cresça mais depressa que o de crianças.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parcela de pessoas em idade ativa permanece constante. A parcela restante também permanece constante, ainda que os idosos ganhem espaço entre os dependentes. A razão entre as duas parcelas fica igual.",
+  "pegadinha": "Confundir o peso dos idosos entre os dependentes com o peso de todos os dependentes sobre a população em idade ativa.",
+  "conhecimento": "A razão de dependência total reúne os menores de 15 anos e as pessoas de 65 anos ou mais no numerador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Bônus demográfico",
+  "subassunto": "Produtividade e longevidade",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o mecanismo que compensa a redução da força de trabalho.",
+  "enunciado": "Na distinção entre os bônus demográficos, a manutenção da produção com menos trabalhadores, decorrente de maior rendimento por trabalhador, caracteriza o bônus da longevidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ganho descrito é de produtividade. O bônus da longevidade decorre da possibilidade de participação ativa das pessoas que vivem mais e envelhecem com saúde.",
+  "pegadinha": "Classificar o ganho pela época em que surge, em vez de identificar sua causa.",
+  "conhecimento": "O aumento da produção por trabalhador pode compensar a redução da força de trabalho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Políticas públicas",
+  "subassunto": "Envelhecimento e financiamento",
+  "dificuldade": 5,
+  "raciocinio": "Compare o número de alunos e a relação entre contribuintes e aposentados.",
+  "enunciado": "A queda persistente da fecundidade pode ampliar o gasto por aluno sem aumento do orçamento real do ensino e, mais tarde, reduzir o número de novos contribuintes por aposentado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com menos matrículas e o mesmo orçamento, há mais recursos por aluno. Quando as gerações menores chegam ao mercado de trabalho, há menos contribuintes potenciais para financiar as aposentadorias.",
+  "pegadinha": "Ignorar o intervalo entre a entrada na escola e o ingresso no trabalho.",
+  "conhecimento": "A redução dos nascimentos afeta a demanda escolar antes de afetar a oferta de novos trabalhadores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Recenseamento",
+  "subassunto": "Identificação de indígenas e quilombolas",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a ampliação da coleta da estreia de um quesito.",
+  "enunciado": "No censo nacional de 2022, a ampliação da investigação em localidades indígenas coincidiu com a primeira identificação censitária específica da população quilombola.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A população indígena já aparecia em levantamentos anteriores. A coleta passou a alcançar outras localidades indígenas, enquanto a identificação específica dos quilombolas estreou nesse censo.",
+  "pegadinha": "Atribuir a estreia no recenseamento aos dois grupos.",
+  "conhecimento": "Mudanças na cobertura da coleta exigem cautela na comparação dos totais indígenas entre censos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Migrações internas",
+  "subassunto": "Fronteira agrícola e êxodo rural",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a atração regional do destino dos trabalhadores rurais.",
+  "enunciado": "No Centro-Oeste, a expansão da agricultura mecanizada favoreceu a imigração inter-regional e, simultaneamente, o êxodo rural em áreas de substituição de mão de obra por máquinas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A abertura de áreas de produção atraiu migrantes de outras regiões. Nas propriedades mecanizadas, parte dos trabalhadores perdeu ocupação e buscou emprego nas cidades.",
+  "pegadinha": "Supor que a atração de migrantes pela região assegure a permanência da mão de obra no campo.",
+  "conhecimento": "A expansão da fronteira agrícola e a saída de trabalhadores do campo podem coexistir na mesma região.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Mobilidade populacional",
+  "subassunto": "Sazonalidade e deslocamento pendular",
+  "dificuldade": 5,
+  "raciocinio": "Separe a duração do contrato da frequência do retorno ao domicílio.",
+  "enunciado": "Durante a alta temporada, uma trabalhadora contratada por uma pousada em município vizinho retorna à sua residência após cada jornada. A periodicidade anual da contratação torna sazonal esse deslocamento diário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O emprego é sazonal. O trajeto é pendular, pois a trabalhadora retorna para casa a cada dia. Na migração sazonal, ela passaria a temporada fora e voltaria ao fim do período.",
+  "pegadinha": "Transferir a periodicidade da contratação para o trajeto.",
+  "conhecimento": "A frequência do retorno à residência distingue a mobilidade pendular da mudança temporária de temporada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Migrações externas",
+  "subassunto": "Cafeicultura e industrialização",
+  "dificuldade": 5,
+  "raciocinio": "Relacione os ciclos econômicos à direção dos fluxos.",
+  "enunciado": "Na primeira metade do século passado, a crise do café reduziu a imigração externa para o País, ao passo que a expansão industrial no Sudeste intensificou os fluxos inter-regionais para essa região.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lavoura cafeeira havia atraído muitos trabalhadores do exterior. Com a crise, essa demanda diminuiu. A expansão industrial passou a atrair trabalhadores de outras regiões do País.",
+  "pegadinha": "Confundir a retração da imigração externa com a redução da mobilidade interna.",
+  "conhecimento": "A mudança do centro de atividade econômica alterou a origem dos trabalhadores atraídos pelo Sudeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Migrações de retorno",
+  "subassunto": "Fluxos e saldo regional",
+  "dificuldade": 5,
+  "raciocinio": "Considere todas as entradas e saídas da região de origem.",
+  "enunciado": "Em uma região que recebe migrantes de retorno, o saldo total das trocas com as demais regiões é positivo se, entre os naturais da região analisada, os regressos superarem as saídas no período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cálculo também inclui as mudanças de residência de quem nasceu em outras regiões. Se as saídas desse grupo superarem as entradas em volume suficiente, o saldo total será negativo.",
+  "pegadinha": "Restringir o cálculo aos naturais da região.",
+  "conhecimento": "O saldo migratório regional considera entradas menos saídas, independentemente da naturalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Lei de Migração",
+  "subassunto": "Reunião e associação sindical",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a situação documental distingue as duas garantias.",
+  "enunciado": "Ao imigrante em situação irregular assegura-se o direito de reunião pacífica, mas o exercício do direito de associação sindical para fins lícitos depende de prévia regularização migratória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, VI e VII, da Lei de Migração protege a reunião pacífica e a associação para fins lícitos, inclusive sindical. Pelo § 1º do mesmo artigo, o exercício dessas garantias independe da situação migratória.",
+  "pegadinha": "Exigir regularização documental para uma das liberdades protegidas.",
+  "conhecimento": "A irregularidade migratória, por si só, não impede a associação sindical.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Vegetação",
+  "subassunto": "Porte e umidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe a estrutura do caule da adaptação às chuvas.",
+  "enunciado": "Uma formação de plantas lenhosas ramificadas desde a base, sem tronco principal e adaptadas à alternância entre estação seca e chuvosa, pode ser classificada como arbustiva e tropófila.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O caule lenhoso que se divide desde a base caracteriza o porte arbustivo. A adaptação à alternância de umidade caracteriza as plantas tropófilas.",
+  "pegadinha": "A presença de madeira também ocorre em arbustos.",
+  "conhecimento": "Porte e resposta à umidade são critérios independentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Mata Atlântica",
+  "subassunto": "Florestas estacionais",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a fisionomia predominante das variações regionais.",
+  "enunciado": "Um trecho de floresta estacional em que parte das árvores perde as folhas no período menos chuvoso deve ser excluído da delimitação da Mata Atlântica em razão do predomínio de formações perenifólias nesse bioma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A maioria das formações mantém folhas o ano inteiro. O bioma também abriga florestas estacionais, onde há queda de folhas na época seca.",
+  "pegadinha": "Uma característica predominante foi usada como limite geográfico.",
+  "conhecimento": "A Mata Atlântica inclui formações com regimes distintos de perda foliar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Pampa",
+  "subassunto": "Arenização e desertificação",
+  "dificuldade": 5,
+  "raciocinio": "Relacione a erosão ao regime de chuvas e ao relevo.",
+  "enunciado": "Em coxilhas de clima subtropical úmido, a exposição de areais pela erosão pluvial, intensificada pelo pisoteio do gado, caracteriza um processo de desertificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O quadro descreve a arenização do Pampa. A chuva pode remover material do solo e expor a areia. A desertificação está associada à degradação de terras em climas secos.",
+  "pegadinha": "A aparência arenosa encobre a diferença climática entre os processos.",
+  "conhecimento": "A arenização pode ocorrer sob chuvas regulares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Araucárias",
+  "subassunto": "Domínio e bioma",
+  "dificuldade": 5,
+  "raciocinio": "Compare o recorte dos planaltos subtropicais com o mapa de biomas.",
+  "enunciado": "Uma floresta de coníferas perenifólias e aciculifoliadas pode integrar o domínio das Araucárias e, simultaneamente, pertencer ao mesmo bioma que recobre os morros mamelonares da fachada atlântica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As araucárias mantêm folhas em forma de agulha ao longo do ano. Sua mata integra o bioma Mata Atlântica, que também abrange florestas do domínio dos Mares de Morros.",
+  "pegadinha": "Os dois domínios têm nomes distintos e compartilham um bioma.",
+  "conhecimento": "Os limites dos domínios e dos biomas podem divergir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Amazônia",
+  "subassunto": "Ciclagem de nutrientes",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que repõe os nutrientes removidos pela água.",
+  "enunciado": "Em solo amazônico pobre em minerais disponíveis, a retirada da mata pode acelerar o empobrecimento superficial mesmo que a intensidade da lixiviação permaneça inalterada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Folhas e galhos decompostos devolvem nutrientes ao solo. Com a retirada da mata, esse aporte diminui. A chuva continua a transportar nutrientes para fora da camada superficial.",
+  "pegadinha": "A perda líquida pode crescer sem aumento da lavagem do solo.",
+  "conhecimento": "A fertilidade superficial depende da reposição de nutrientes pela floresta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Cerrado",
+  "subassunto": "Resposta das formações ao fogo",
+  "dificuldade": 5,
+  "raciocinio": "Compare a tolerância ao fogo nas formações abertas e densas.",
+  "enunciado": "No Cerrado, a proteção dos órgãos subterrâneos pelo solo favorece a rebrota após o fogo, sendo o cerradão mais adaptado a queimadas recorrentes que as formações campestres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O solo protege partes da planta das altas temperaturas. O cerradão é mais sensível ao fogo que as formações abertas e pode perder árvores com a repetição das queimadas.",
+  "pegadinha": "A capacidade de rebrotar foi associada à formação mais sensível.",
+  "conhecimento": "A resposta ao fogo varia entre as fisionomias do Cerrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Mata dos Cocais",
+  "subassunto": "Extrativismo e fisionomia",
+  "dificuldade": 5,
+  "raciocinio": "Associe a origem da cera ao espaçamento das palmeiras.",
+  "enunciado": "Na Mata dos Cocais, entre Amazônia, Cerrado e Caatinga, os carnaubais explorados para a extração de cera das folhas tendem a ser mais densos e sombreados que os babaçuais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os babaçuais se destacam pela densidade e pela sombra. As carnaúbas, das quais se extrai a cera das folhas, costumam crescer mais espaçadas.",
+  "pegadinha": "O produto está bem identificado, mas o espaçamento foi invertido.",
+  "conhecimento": "Na Mata dos Cocais, a densidade varia conforme a palmeira dominante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Vegetação litorânea",
+  "subassunto": "Manguezais e restingas",
+  "dificuldade": 5,
+  "raciocinio": "Relacione a tolerância ao sal e a fixação da areia aos respectivos ambientes.",
+  "enunciado": "Em um trecho costeiro, a formação halófila que serve de berçário à fauna no estuário e a vegetação rasteira que estabiliza dunas correspondem, respectivamente, ao manguezal e à restinga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No estuário, plantas tolerantes ao sal compõem o manguezal, onde se desenvolvem animais jovens. Na restinga, as raízes da vegetação rasteira ajudam a reter a areia.",
+  "pegadinha": "A proximidade do mar é comum aos dois ambientes.",
+  "conhecimento": "Manguezais e restingas desempenham funções ecológicas distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Biodiversidade",
+  "subassunto": "Endemismo e ameaça",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o critério de prioridade inclui a perda de habitat.",
+  "enunciado": "O elevado endemismo da Mata Atlântica e do Cerrado permite enquadrá-los como hotspots de biodiversidade independentemente do grau de ameaça à vegetação nativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Espécies endêmicas têm distribuição restrita a determinada área. A classificação como hotspot também considera a intensa perda de vegetação nativa.",
+  "pegadinha": "A riqueza em espécies de ocorrência restrita foi tomada como condição suficiente.",
+  "conhecimento": "A identificação de hotspots combina endemismo e ameaça ao habitat.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Conservação",
+  "subassunto": "Fragmentação florestal",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a ligação entre fragmentos altera a circulação de organismos.",
+  "enunciado": "Na Mata Atlântica fragmentada, a recuperação de uma faixa de mata entre unidades de conservação pode favorecer o fluxo gênico entre populações vegetais por meio da dispersão de sementes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As sementes transportam material genético entre trechos de mata. O corredor facilita esse deslocamento, conforme a função prevista no art. 2º, XIX, da Lei nº 9.985/2000.",
+  "pegadinha": "O fluxo gênico entre plantas pode ocorrer sem deslocamento dos indivíduos adultos.",
+  "conhecimento": "Corredores ecológicos favorecem a dispersão entre áreas isoladas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Gestão ambiental",
+  "subassunto": "Zoneamento ecológico-econômico",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o potencial produtivo basta para definir o uso da zona.",
+  "enunciado": "No zoneamento ecológico-econômico, zonas com igual potencial agrícola podem receber indicações distintas de uso do solo em razão de diferenças na fragilidade ecológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma atividade pode causar danos maiores em uma área mais frágil. O art. 14, I, do Decreto nº 4.297/2002 prevê que as diretrizes considerem a fragilidade e as potencialidades de cada zona.",
+  "pegadinha": "Igual aptidão agrícola pode coexistir com riscos ambientais diferentes.",
+  "conhecimento": "O zoneamento compatibiliza usos do território com as condições ambientais locais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x06-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-06",
+  "topico": "Pantanal",
+  "subassunto": "Extensão e distribuição da vegetação",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a dimensão da planície inundável da área nacional de cada bioma.",
+  "enunciado": "O Pantanal, onde pequenas diferenças de altitude separam campos inundáveis de capões de mata, ocupa no território nacional área maior que a do Pampa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os capões ocupam pontos mais altos que os campos sujeitos às cheias. Apesar da extensão da planície inundável, o Pantanal é o menor bioma continental do País.",
+  "pegadinha": "A grande extensão da planície induz a superestimar a área do bioma no País.",
+  "conhecimento": "O Pampa supera o Pantanal em área nacional.",
   "origem": "inedita"
  },
  {
