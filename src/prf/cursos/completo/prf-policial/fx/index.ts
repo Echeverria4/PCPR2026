@@ -8424,6 +8424,726 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-especial-x13-01",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Descanso fracionado na carga",
+  "dificuldade": 5,
+  "raciocinio": "Some os tempos e confira duas coisas: 30 min na janela de 6 h e o maior trecho sem parar.",
+  "enunciado": "Um caminhoneiro dirigiu 3 h, parou por 15 min, dirigiu mais 2 h 30 min e parou por outros 15 min. Nesse período de seis horas, ele cumpriu o intervalo de descanso exigido no transporte rodoviário de cargas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No transporte de cargas, são 30 min de descanso dentro de cada 6 h. O descanso pode ser dividido, desde que não se passe de 5 h 30 min seguidas ao volante (art. 67-C do CTB). Aqui: 3 h + 15 min + 2 h 30 min + 15 min = 6 h. O descanso somou 30 min, e nenhum trecho passou de 5 h 30 min.",
+  "pegadinha": "Achar que os 30 min precisam ser corridos.",
+  "conhecimento": "Carga: 30 min dentro de cada 6 h, podendo dividir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-02",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Repouso com o veículo em movimento",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a regra citada ainda vale depois da decisão do STF.",
+  "enunciado": "Em viagem com dois motoristas que se revezam, o período em que um deles repousa na cabine leito com o caminhão em movimento não serve para completar o seu descanso diário, conforme decisão do Supremo Tribunal Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF (ADI 5.322) derrubou o repouso com o veículo em movimento, mesmo com dois motoristas. O descanso diário de 11 h exige o veículo estacionado.",
+  "pegadinha": "A regra antiga aceitava esse repouso, e materiais velhos ainda a trazem.",
+  "conhecimento": "Veículo andando: não conta como descanso diário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-03",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Descanso em local próximo",
+  "dificuldade": 5,
+  "raciocinio": "Pense em como o agente garante que o motorista vai mesmo descansar.",
+  "enunciado": "Se houver local apropriado para descanso perto da fiscalização, o agente pode liberar o veículo para que o motorista cumpra ali o intervalo, desde que recolha o documento de licenciamento, devolvido somente depois do descanso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê a Resolução Contran nº 525/2015. O recolhimento do documento do veículo garante que o descanso será mesmo cumprido. Cumprido o tempo, ele é devolvido.",
+  "pegadinha": "Achar que a retenção só pode ocorrer no ponto da abordagem.",
+  "conhecimento": "Local próximo adequado: libera com o documento recolhido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-04",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Ficha do autônomo",
+  "dificuldade": 5,
+  "raciocinio": "Veja quem é o motorista e se o registrador funcionou.",
+  "enunciado": "Se o registrador do caminhão não permitir a comprovação do tempo de direção, o motorista profissional autônomo deverá apresentar ao agente a ficha de trabalho relativa às últimas 24 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Primeiro se usa o registrador. Se ele não permitir a prova, o autônomo usa a ficha de trabalho, e deve portar a das últimas 24 horas (Resolução Contran nº 525/2015). Diário de bordo e papeleta são do motorista empregado.",
+  "pegadinha": "Misturar o documento do autônomo com o do empregado.",
+  "conhecimento": "Autônomo: ficha das últimas 24 horas, se o registrador não bastar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-05",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Reincidência em 12 meses",
+  "dificuldade": 5,
+  "raciocinio": "Separe a primeira infração da repetição.",
+  "enunciado": "O condutor que desrespeita as regras de descanso do art. 67-C do CTB comete, em princípio, infração média, que passa automaticamente a grave se ele tiver cometido infração igual nos últimos doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 230, XXIII e § 1º, do CTB. A infração começa como média, com multa e retenção do veículo para cumprir o descanso. Com a repetição em doze meses, vira grave.",
+  "pegadinha": "Responder direto com grave ou gravíssima por causa do risco.",
+  "conhecimento": "Descanso descumprido: média; repetiu em 12 meses: grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-06",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 508",
+  "subassunto": "Autorização vencida ou não portada",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se existe autorização em vigor; depois, se está no veículo.",
+  "enunciado": "Conduzir passageiros em compartimento de carga com a autorização vencida equivale a conduzi-los sem autorização, mas esquecer em casa a autorização válida configura outra infração, de natureza leve.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Autorização vencida ou inexistente: art. 230, II, do CTB, gravíssima, com remoção. Autorização válida que o condutor não leva consigo: art. 232, leve, com retenção até a apresentação (Resolução Contran nº 508/2014).",
+  "pegadinha": "Tratar toda falta de autorização do mesmo modo.",
+  "conhecimento": "Vencida é como não ter: 230, II. Só não portar: 232.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-07",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Passageiros a cada 4 horas",
+  "dificuldade": 5,
+  "raciocinio": "Veja primeiro se o transporte é de carga ou de passageiros.",
+  "enunciado": "O motorista de ônibus rodoviário que dirige 4 h 40 min sem parar e, em seguida, descansa 30 min está em situação regular, pois não passou de 5 h 30 min ininterruptas ao volante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No transporte de passageiros, são 30 min de descanso a cada 4 h de condução (art. 67-C do CTB). Com 4 h 40 min seguidas, ele já descumpriu essa regra. Respeitar o limite de 5 h 30 min não basta.",
+  "pegadinha": "Usar só o limite geral e esquecer a regra própria dos passageiros.",
+  "conhecimento": "Passageiros: 30 min a cada 4 h. Carga: 30 min dentro de cada 6 h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-08",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Descanso diário dividido",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o que o STF decidiu sobre a divisão.",
+  "enunciado": "Dentro de cada 24 horas, o motorista profissional deve ter onze horas de descanso, que podem ser divididas, desde que o primeiro período seja de, no mínimo, oito horas ininterruptas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa divisão ainda aparece no texto do CTB e da Resolução Contran nº 525/2015, mas o STF a derrubou (ADI 5.322). Hoje são onze horas seguidas dentro de cada 24 horas.",
+  "pegadinha": "O texto da norma continua escrito, mas esse trecho não vale mais.",
+  "conhecimento": "Descanso diário: 11 horas seguidas, sem dividir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-09",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Veículos alcançados",
+  "dificuldade": 5,
+  "raciocinio": "Separe o peso da Res. 525 do peso que muda a categoria da CNH.",
+  "enunciado": "No transporte de cargas, a fiscalização do tempo de direção e de descanso regulada pela Resolução Contran nº 525/2015 alcança os veículos com peso bruto total superior a 3.500 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite é outro: peso bruto total superior a 4.536 kg. A resolução alcança ainda o transporte e a condução de escolares e o transporte de passageiros com mais de dez lugares.",
+  "pegadinha": "3.500 kg é número de outra regra: a da categoria de habilitação.",
+  "conhecimento": "Res. 525, carga: PBT acima de 4.536 kg.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-10",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Quem não pode ordenar a viagem",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei limita a proibição a quem tem vínculo de emprego.",
+  "enunciado": "A proibição de ordenar que o motorista dirija sem cumprir o descanso alcança o transportador que o emprega, mas não o embarcador da carga nem quem apenas subcontratou o motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O CTB estende a proibição ao transportador, ao embarcador, ao consignatário, ao operador de terminal, ao operador multimodal e ao agente de cargas. Ela vale também para o motorista subcontratado.",
+  "pegadinha": "Pensar que só o patrão responde pela ordem.",
+  "conhecimento": "Ninguém da cadeia do transporte pode mandar viajar sem descanso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-11",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 525",
+  "subassunto": "Guarda dos dados do registrador",
+  "dificuldade": 5,
+  "raciocinio": "Lembre quem o art. 67-E encarrega de controlar o tempo.",
+  "enunciado": "No transporte de cargas feito por motorista empregado, a guarda, a preservação e a exatidão das informações do registrador instantâneo de velocidade e tempo são de responsabilidade do empregador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O CTB atribui essa responsabilidade ao condutor (art. 67-E, § 4º). A lei não a transfere ao empregador quando o motorista tem vínculo de emprego.",
+  "pegadinha": "Parece natural que a empresa, dona do caminhão, responda pelos dados.",
+  "conhecimento": "Dados do registrador: responsabilidade do condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x13-12",
+  "materia": "transito",
+  "aula": "transito-16",
+  "topico": "Res. 508",
+  "subassunto": "Depois dos doze meses",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que a lei manda fazer quando o prazo acaba.",
+  "enunciado": "A autorização para levar passageiros em veículo de carga vale por até doze meses e pode ser renovada por iguais períodos enquanto não houver linha regular de ônibus no trajeto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de doze meses está certo. Terminado esse prazo, porém, a autoridade deve implantar o serviço regular de transporte coletivo (art. 108 do CTB). A solução da lei não é renovar sempre a autorização.",
+  "pegadinha": "A renovação parece lógica, já que a linha ainda não existe.",
+  "conhecimento": "12 meses no máximo; depois, serviço regular de transporte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-01",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Lanternas",
+  "subassunto": "Luz apagada no atendimento",
+  "dificuldade": 5,
+  "raciocinio": "Pense no risco de um veículo parado na via sem aviso.",
+  "enunciado": "A ambulância que fica parada na via com a lanterna especial apagada, enquanto a equipe atende uma vítima, comete infração de trânsito, ainda que esteja em efetivo serviço de urgência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 970/2022 enquadra no art. 222 do CTB o veículo de emergência que não mantém a lanterna especial acesa durante o atendimento. A infração é média.",
+  "pegadinha": "Achar que o serviço de urgência afasta toda infração.",
+  "conhecimento": "Em atendimento, a luz de emergência fica acesa: apagada é o art. 222.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-02",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Utilidade pública",
+  "subassunto": "Livre parada do âmbar",
+  "dificuldade": 5,
+  "raciocinio": "Confira as duas condições: operação no local e identificação.",
+  "enunciado": "O veículo de concessionária de energia pode estacionar em local proibido pela sinalização, desde que esteja em efetiva operação no local do serviço e identificado pela lanterna âmbar acesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 970/2022 dá livre parada e estacionamento aos veículos de utilidade pública nessas condições, com sinalização auxiliar na via quando preciso. Sem elas, a infração é a do art. 181 do CTB.",
+  "pegadinha": "Pensar que só os veículos de emergência têm essa prerrogativa.",
+  "conhecimento": "Âmbar aceso + serviço no local = livre parada e estacionamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-03",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Vedações",
+  "subassunto": "Luz extra desligada",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se ainda há algum jeito de acender a luz.",
+  "enunciado": "O veículo equipado com dispositivo de iluminação não previsto na regulamentação deixa de cometer infração se esse dispositivo estiver totalmente desconectado do sistema elétrico, sem possibilidade de acionamento por qualquer meio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a ressalva da Resolução Contran nº 970/2022 ao tratar do art. 230, XIII, do CTB. Não basta estar apagado: o dispositivo precisa estar desconectado, sem meio de acender.",
+  "pegadinha": "Confundir desconectado com apenas apagado.",
+  "conhecimento": "Luz não prevista: só escapa se estiver desconectada de vez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-04",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Infrações",
+  "subassunto": "Lanterna especial irregular",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o veículo poderia ter aquela lanterna.",
+  "enunciado": "Enquadram-se em incisos diferentes do art. 230 do CTB o carro particular equipado com lanterna especial e o veículo de utilidade pública que instalou a lanterna âmbar sem autorização prévia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Carro que não é de emergência nem de utilidade pública com lanterna especial: inciso XII. Veículo de utilidade pública com âmbar sem autorização: inciso XIII (Resolução Contran nº 970/2022). Nos dois casos a infração é grave.",
+  "pegadinha": "Juntar as duas condutas como se fossem o mesmo uso irregular.",
+  "conhecimento": "Quem não pode ter: XII. Quem pode, mas não pediu autorização: XIII.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-05",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Definições",
+  "subassunto": "Retrorrefletor e lanterna",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de onde vem a luz de cada um.",
+  "enunciado": "O retrorrefletor e a lanterna de posição têm em comum a finalidade de indicar a presença do veículo, mas o primeiro depende da luz de uma fonte que não pertence ao próprio veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O retrorrefletor devolve a luz que vem de fora, como a do farol de outro carro. A lanterna de posição produz a própria luz. Os dois servem para que os outros vejam o veículo (Resolução Contran nº 970/2022).",
+  "pegadinha": "Tratar o retrorrefletor como uma pequena lanterna.",
+  "conhecimento": "Retrorrefletor reflete; lanterna acende.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-06",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Lanternas",
+  "subassunto": "Policiamento ostensivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei liga as três situações com “e” ou com “ou”.",
+  "enunciado": "A viatura policial em efetivo policiamento ostensivo pode acionar as lanternas especiais de emergência mesmo que não esteja se deslocando para atender a uma ocorrência com risco concreto à vida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O acionamento cabe em três situações: serviço de urgência, policiamento ostensivo e preservação da ordem pública (Resolução Contran nº 970/2022 e art. 29, VII, do CTB). O risco concreto à vida faz parte do conceito de urgência, não das outras duas.",
+  "pegadinha": "Exigir urgência em todos os casos.",
+  "conhecimento": "Luz de emergência: urgência, policiamento ostensivo ou ordem pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-07",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Definições",
+  "subassunto": "Lanterna removível",
+  "dificuldade": 5,
+  "raciocinio": "Teste a regra em cada tipo de lanterna, separadamente.",
+  "enunciado": "As lanternas especiais dos veículos de emergência e as dos veículos prestadores de serviços de utilidade pública podem ser removíveis ou não, o que permite usá-las em mais de um veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só a lanterna de emergência pode ser removível. A de utilidade pública, de cor amarelo-âmbar, é sempre não removível (Resolução Contran nº 970/2022).",
+  "pegadinha": "A frase está certa para uma das lanternas e estende a regra à outra.",
+  "conhecimento": "Emergência: removível ou não. Âmbar: nunca removível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-08",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Vedações",
+  "subassunto": "Película no farol",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a norma abre alguma exceção pela cor da película.",
+  "enunciado": "Admite-se a colocação de película incolor sobre o farol do veículo, desde que ela não altere a cor nem reduza a intensidade da luz emitida pelo dispositivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 970/2022 proíbe adesivo, pintura, película ou qualquer material que não seja original do fabricante nos dispositivos de iluminação e sinalização. Não há exceção para película incolor. A infração é a do art. 230, XIII, do CTB.",
+  "pegadinha": "A justificativa parece técnica, mas a norma não a aceita.",
+  "conhecimento": "Nada sobre farol ou lanterna que não seja original do fabricante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-09",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Infrações",
+  "subassunto": "Lanterna de neblina traseira",
+  "dificuldade": 5,
+  "raciocinio": "Separe ter o equipamento de usar no momento certo.",
+  "enunciado": "O condutor que mantém acesa a lanterna traseira de neblina em noite de tempo aberto, sem qualquer restrição de visibilidade, não comete infração se o dispositivo for original de fábrica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ter o dispositivo de fábrica é regular; usá-lo sem necessidade, não. Sem neblina ou outra restrição de visibilidade, o uso é enquadrado no art. 169 do CTB, infração leve (Resolução Contran nº 970/2022).",
+  "pegadinha": "Confundir equipamento permitido com uso permitido.",
+  "conhecimento": "Neblina traseira acesa sem neblina: art. 169.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-10",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Infrações",
+  "subassunto": "Não dar passagem",
+  "dificuldade": 5,
+  "raciocinio": "Confira se os dois sinais estão acionados.",
+  "enunciado": "Comete a infração de deixar de dar passagem a veículo de emergência o condutor que não abre caminho para a ambulância que se aproxima apenas com a lanterna vermelha acesa, sem o alarme sonoro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 970/2022 só admite o enquadramento no art. 189 do CTB quando o alarme sonoro e a lanterna especial estão acionados ao mesmo tempo. Só com a luz, falta um dos requisitos.",
+  "pegadinha": "A conduta parece errada de qualquer jeito, e o detalhe do som passa batido.",
+  "conhecimento": "Art. 189 exige som e luz juntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-11",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Lanternas",
+  "subassunto": "Cor das luzes estroboscópicas",
+  "dificuldade": 5,
+  "raciocinio": "Lembre se existe uma cor que só entra como complemento.",
+  "enunciado": "Tanto nos veículos de emergência quanto nos de utilidade pública, as luzes estroboscópicas que complementam a lanterna especial devem ter a mesma cor dessa lanterna.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exigência da mesma cor vale só para a utilidade pública: âmbar com âmbar. Nos veículos de emergência, o complemento pode ser azul, vermelho ou branco (Resolução Contran nº 970/2022).",
+  "pegadinha": "Estender a todos a regra que é só do âmbar.",
+  "conhecimento": "Âmbar: mesma cor. Emergência: azul, vermelha ou branca.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x14-12",
+  "materia": "transito",
+  "aula": "transito-17",
+  "topico": "Uso dos dispositivos",
+  "subassunto": "Veículo inacabado",
+  "dificuldade": 5,
+  "raciocinio": "O que pesa é estar pronto ou estar circulando?",
+  "enunciado": "O caminhão ainda sem carroçaria, levado por seus próprios meios da fábrica até a empresa que concluirá a montagem, está dispensado dos dispositivos de iluminação e sinalização até ficar pronto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 970/2022 trata dos veículos inacabados ou incompletos: quando em trânsito, devem ter instalados e funcionando os dispositivos exigidos para a sua condição. Não há dispensa.",
+  "pegadinha": "Pensar que veículo incompleto ainda não deve obedecer às regras.",
+  "conhecimento": "Incompleto, mas em trânsito: luzes instaladas e funcionando.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-01",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão por pontos",
+  "subassunto": "Datas das infrações",
+  "dificuldade": 5,
+  "raciocinio": "Separe a data do fato da data em que o ponto pôde ser usado.",
+  "enunciado": "Para verificar se o condutor atingiu o limite de pontos em doze meses, contam as datas em que as infrações foram cometidas, ainda que a instância administrativa de algumas multas se encerre depois desse período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas coisas diferentes. A contagem dos doze meses usa a data em que cada infração foi cometida. O encerramento da instância da multa é condição para o ponto entrar na soma, mas não muda a data (Resolução Contran nº 723/2018).",
+  "pegadinha": "Contar os doze meses pela data em que a multa se tornou definitiva.",
+  "conhecimento": "Período: data da infração. Entrada do ponto: fim da instância da multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-02",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão por pontos",
+  "subassunto": "Infração do proprietário",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual é a única exceção da contagem.",
+  "enunciado": "As infrações de responsabilidade do proprietário do veículo, cometidas sem que ele estivesse ao volante, entram na soma de pontos que pode levar à suspensão do seu direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 723/2018 manda considerar todas as infrações do CTB, de qualquer natureza, inclusive as de responsabilidade do proprietário. Só ficam fora as que já preveem, sozinhas, a suspensão.",
+  "pegadinha": "Achar que só pontua quem estava dirigindo.",
+  "conhecimento": "Pontos: entram todas, menos as que já suspendem por si sós.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-03",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Prescrição",
+  "subassunto": "Processo parado",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o problema é processo parado ou demora para punir.",
+  "enunciado": "O processo de suspensão do direito de dirigir que fica paralisado por mais de três anos está sujeito à prescrição intercorrente e deve ser arquivado, de ofício ou a pedido do interessado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A prescrição intercorrente ocorre no processo parado por mais de três anos (Resolução Contran nº 723/2018, art. 24). Declarada a prescrição, o processo é arquivado, e isso não depende de pedido. A punitiva e a executória são de cinco anos.",
+  "pegadinha": "Usar o prazo de cinco anos, que é das outras duas prescrições.",
+  "conhecimento": "Parado mais de 3 anos: intercorrente. Punitiva e executória: 5 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-04",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação",
+  "subassunto": "Nova suspensão durante a suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Faz sentido suspender quem vai ter a habilitação cassada?",
+  "enunciado": "Se o condutor suspenso for flagrado ao volante e autuado por outra infração que também preveja a suspensão, será aberto apenas o processo de cassação, sem prejuízo da multa pela nova infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 723/2018 evita somar suspensão e cassação pelo mesmo flagrante. Abre-se só o processo de cassação, e a multa da nova infração continua devida.",
+  "pegadinha": "Somar tudo: nova suspensão, cassação e multa.",
+  "conhecimento": "Dirigiu suspenso e cometeu infração que suspende: só cassação, mais a multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-05",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação",
+  "subassunto": "Proprietário que não indica",
+  "dificuldade": 5,
+  "raciocinio": "Veja de quem é a infração: do dono ou de quem dirigia.",
+  "enunciado": "Embora a falta de abordagem afaste a cassação do proprietário nas infrações que são originalmente dele, o proprietário suspenso que deixa de indicar o condutor infrator pode ter instaurado contra si o processo de cassação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas regras estão na Resolução Contran nº 723/2018. Sem abordagem, não se cassa por infração própria do dono do veículo. Mas, se a infração é de quem dirigia e o dono não indica o condutor, o processo pode ser aberto contra ele.",
+  "pegadinha": "Guardar só a primeira regra e achar que sem abordagem nunca há cassação.",
+  "conhecimento": "Infração do dono, sem abordagem: não cassa. Não indicou o condutor: pode cassar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-06",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação",
+  "subassunto": "Mais de um processo",
+  "dificuldade": 5,
+  "raciocinio": "Confira se as duas causas existem e se a norma limita o número de processos.",
+  "enunciado": "Podem correr ao mesmo tempo dois processos de cassação contra o mesmo condutor, um por ter dirigido durante a suspensão e outro por reincidência, em doze meses, em infração da lista do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução Contran nº 723/2018 permite instaurar mais de um processo de cassação de forma concomitante, isto é, ao mesmo tempo. E as duas situações descritas são causas de cassação.",
+  "pegadinha": "Pensar que o segundo processo fica sem objeto por causa do primeiro.",
+  "conhecimento": "Pode haver mais de um processo de cassação ao mesmo tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-07",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Prescrição",
+  "subassunto": "O que interrompe",
+  "dificuldade": 5,
+  "raciocinio": "Confira a instância do recurso.",
+  "enunciado": "A prescrição da pretensão punitiva é interrompida pela notificação de instauração do processo, pela aplicação da penalidade e pelo julgamento do recurso em segunda instância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois primeiros casos estão certos. O terceiro é o julgamento do recurso na JARI, que é a primeira instância de recurso. O julgamento em segunda instância não está na lista da Resolução Contran nº 723/2018.",
+  "pegadinha": "A lista começa certa e troca só o último item.",
+  "conhecimento": "Interrompem: notificação de instauração, aplicação da pena e julgamento na JARI.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-08",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Suspensão por pontos",
+  "subassunto": "Prazo da penalidade",
+  "dificuldade": 5,
+  "raciocinio": "Veja por qual caminho veio a suspensão antes de escolher a faixa.",
+  "enunciado": "O condutor que atinge o limite de pontos pela primeira vez, sem reincidência, pode ter o direito de dirigir suspenso por quatro meses, conforme a gravidade das infrações somadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na suspensão por pontos, o prazo vai de seis meses a um ano. Quatro meses só cabem na faixa da infração específica, de dois a oito meses (art. 261, § 1º, do CTB).",
+  "pegadinha": "Usar na suspensão por pontos a faixa da infração específica.",
+  "conhecimento": "Pontos: 6 meses a 1 ano. Infração específica: 2 a 8 meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-09",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Toxicológico",
+  "subassunto": "Curso de reciclagem",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que o curso resolveria em um caso de exame positivo.",
+  "enunciado": "O motorista suspenso por resultado positivo no exame toxicológico periódico só volta a dirigir depois de cumprir os três meses de suspensão e ser aprovado no curso de reciclagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão por exame toxicológico positivo dispensa o curso de reciclagem. Além disso, um novo exame negativo, lançado no Renach, levanta a suspensão antes dos três meses (Resolução Contran nº 723/2018).",
+  "pegadinha": "Aplicar aqui a exigência da suspensão por pontos.",
+  "conhecimento": "Toxicológico: sem reciclagem; novo negativo levanta a suspensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-10",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Auto anulado",
+  "subassunto": "Depois do fim do processo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a pena ainda tem a base que a justificava.",
+  "enunciado": "Se a Justiça anular uma das autuações que formaram a soma de pontos, a suspensão já aplicada será mantida quando a instância administrativa do processo tiver sido encerrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O órgão de registro da habilitação anula de ofício a penalidade e cancela o registro no Renach, mesmo com a instância administrativa encerrada (Resolução Contran nº 723/2018, art. 7º, § 6º).",
+  "pegadinha": "Pensar que o fim do processo torna a penalidade intocável.",
+  "conhecimento": "Caiu o auto que sustentava a pena: a pena cai, a qualquer tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-11",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Outros pontos",
+  "subassunto": "Mudança de estado",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem julga de quem registra a penalidade.",
+  "enunciado": "Se, no curso do processo de suspensão, o condutor transferir o prontuário para outro estado, o processo será enviado ao novo órgão de registro da habilitação, a quem caberá concluí-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Conclui o processo o órgão que o instaurou, mesmo com a transferência do prontuário (Resolução Contran nº 723/2018). A penalidade aplicada é depois comunicada ao órgão de registro, para o cadastro no Renach.",
+  "pegadinha": "Pensar que o processo acompanha o prontuário.",
+  "conhecimento": "Quem instaurou conclui, ainda que o condutor mude de estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x15-12",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Competência",
+  "subassunto": "Infrator proprietário",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o infrator e o dono são a mesma pessoa.",
+  "enunciado": "Quando o condutor autuado por infração que prevê a suspensão é o próprio dono do veículo, a multa e a suspensão são tratadas em dois processos que correm ao mesmo tempo no órgão autuador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se o infrator é o proprietário, o processo é único para as duas penalidades. Os processos separados e concomitantes são para o infrator que não é o dono do veículo (Resolução Contran nº 723/2018).",
+  "pegadinha": "Trocar a regra do dono pela do condutor que dirige carro de outra pessoa.",
+  "conhecimento": "Infrator dono do veículo: um processo. Não é o dono: dois, ao mesmo tempo.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-etica-01-01",
   "materia": "etica",
   "aula": "etica-01",
@@ -18041,6 +18761,226 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Na ADPF 54, o STF decidiu que não há crime na interrupção da gravidez de feto anencefálico. Quanto ao aborto humanitário ou sentimental, previsto no art. 128, II, do Código Penal, a lei não exige autorização judicial. Para afastar a ilicitude, bastam três requisitos: ser praticado por médico, resultar a gravidez de estupro e haver consentimento prévio da gestante ou, quando incapaz, de seu representante legal.",
   "pegadinha": "Acrescentar exigência inexistente de autorização judicial ao aborto decorrente de estupro previsto no art. 128, II, do CP.",
   "conhecimento": "O aborto humanitário (art. 128, II, do CP) dispensa autorização judicial, exigindo apenas médico, gravidez resultante de estupro e consentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal — conceito, consumação e crime único",
+  "subassunto": "Meios não violentos, dispensa de dor ou sangue e dupla ofensa física e psíquica",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a lesão corporal admite meios não violentos, dispensa dor ou sangramento e constitui crime único quando ofende corpo e mente ao mesmo tempo.",
+  "enunciado": "A lesão corporal é delito de forma livre, cuja consumação prescinde de dor ou efusão de sangue e admite meios não violentos, configurando crime único ainda que a mesma conduta ofenda simultaneamente a integridade física e a saúde psíquica da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 129 do Código Penal pune a ofensa à integridade corporal ou à saúde de outra pessoa por qualquer meio, inclusive não violento, como a transmissão intencional de doença. A ausência de dor ou de sangramento não impede a consumação do crime, que é material e se completa com o efetivo dano anatômico, fisiológico ou mental. Além disso, se a mesma conduta causar simultaneamente lesão física e dano à saúde psíquica da vítima, configura-se crime único, e não concurso de crimes.",
+  "pegadinha": "Induzir a achar que lesão corporal exige violência física, dor ou sangue, ou que ferir o corpo e a mente gera dois crimes em concurso.",
+  "conhecimento": "A lesão corporal (art. 129 do CP) é crime de forma livre, independe de dor ou sangramento e forma crime único diante de ofensa simultânea física e psíquica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal grave — incapacidade para ocupações habituais",
+  "subassunto": "Atividades não remuneradas, exame complementar fora do prazo e prova testemunhal",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir ocupações habituais de trabalho remunerado e verificar o entendimento sobre o exame complementar do art. 168, §§ 2º e 3º, do CPP.",
+  "enunciado": "A lesão corporal grave por incapacidade para ocupações habituais por mais de trinta dias alcança qualquer atividade cotidiana lícita, ainda que não remunerada, e o atraso no exame complementar não o invalida, podendo sua falta ser suprida por prova testemunhal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na lesão corporal grave do art. 129, § 1º, I, do Código Penal, a expressão “ocupações habituais” abrange toda atividade lícita feita com regularidade pela vítima, inclusive lazer, estudos ou rotinas de idosos e crianças, sem exigir remuneração. Embora a regra seja realizar exame complementar logo após os trinta dias (art. 168, § 2º, do CPP), o STJ entende que esse prazo não é peremptório, sendo válido o laudo feito depois. Ademais, o próprio art. 168, § 3º, do CPP autoriza que a falta do exame complementar seja suprida por prova testemunhal.",
+  "pegadinha": "Confundir ocupações habituais com trabalho remunerado ou supor que o atraso no exame complementar anula a prova e impede o suprimento por testemunhas.",
+  "conhecimento": "As ocupações habituais do art. 129, § 1º, I, do CP incluem atividades lícitas não remuneradas, e o exame complementar não tem prazo peremptório, admitindo suprimento testemunhal (CPP, art. 168, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal grave — perigo de vida",
+  "subassunto": "Natureza exclusivamente preterdolosa e distinção com tentativa de homicídio",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o resultado agravador “perigo de vida” admite dolo ou apenas culpa.",
+  "enunciado": "Embora a qualificadora do perigo de vida exija demonstração pericial de risco real, concreto e imediato de morte, admite-se sua incidência tanto quando o resultado agravador decorre de culpa quanto quando o agente age com dolo direto de submeter a vítima a esse risco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora do perigo de vida (art. 129, § 1º, II, do Código Penal) exige mesmo perigo real, concreto e imediato comprovado por laudo pericial, não bastando risco presumido. Contudo, trata-se de hipótese exclusivamente preterdolosa: há dolo na agressão inicial e culpa no resultado agravador. Se o agente age com dolo de colocar a vida da vítima em perigo, ele assume o risco da morte e responde por tentativa de homicídio, e não por lesão corporal grave.",
+  "pegadinha": "Misturar a exigência verdadeira de laudo com risco concreto à ideia falsa de que o perigo de vida admite dolo no resultado agravador.",
+  "conhecimento": "O perigo de vida do art. 129, § 1º, II, do CP é exclusivamente preterdoloso; havendo dolo quanto ao risco de morte, caracteriza-se tentativa de homicídio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal contra gestante — aceleração de parto e aborto",
+  "subassunto": "Distinção entre os §§ 1º, IV, e 2º, V, e exigência de ciência da gravidez",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a diferença entre nascimento prematuro com vida e morte do feto, além da exigência de ciência da gravidez para afastar responsabilidade objetiva.",
+  "enunciado": "Na lesão corporal dolosa contra gestante, ocorrendo a expulsão prematura do feto com vida configura-se aceleração de parto, ao passo que a morte do feto qualifica o delito pelo resultado aborto ainda que o agressor desconhecesse totalmente o estado gravídico sem sinais aparentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, se a lesão corporal dolosa antecipa o nascimento e o feto nasce vivo, configura-se a lesão grave por aceleração de parto (art. 129, § 1º, IV, do Código Penal), enquanto a morte do feto caracteriza a lesão gravíssima pelo aborto (art. 129, § 2º, V). Porém, tanto numa quanto noutra qualificadora preterdolosa é indispensável que o agressor tenha ciência do estado de gravidez da vítima, ou que este seja perceptível. Se ele desconhecia por completo a gestação sem nenhum sinal aparente, a qualificadora não incide, evitando responsabilidade penal objetiva.",
+  "pegadinha": "Acertar a distinção entre aceleração de parto e aborto no início para esconder, no final, a dispensa indevida da ciência da gravidez.",
+  "conhecimento": "As qualificadoras de aceleração de parto (art. 129, § 1º, IV) e aborto (art. 129, § 2º, V) são preterdolosas e exigem ciência ou previsibilidade do estado gravídico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal gravíssima — enfermidade incurável e incapacidade para o trabalho",
+  "subassunto": "Transmissão dolosa de HIV e alcance da incapacidade laboral permanente",
+  "dificuldade": 5,
+  "raciocinio": "Checar o enquadramento jurisprudencial da transmissão dolosa do HIV e os requisitos da incapacidade permanente para o trabalho.",
+  "enunciado": "A transmissão dolosa do vírus HIV configura lesão corporal gravíssima por enfermidade incurável, ao passo que a qualificadora da incapacidade permanente para o trabalho exige inaptidão duradoura, ainda que não perpétua, para o exercício de atividade laboral remunerada em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme entendimento do STF e do STJ, quem transmite dolosamente o vírus HIV, doença sem cura conhecida no estágio atual da medicina, responde por lesão corporal gravíssima por enfermidade incurável (art. 129, § 2º, II, do Código Penal). Já a qualificadora do art. 129, § 2º, I, refere-se a atividade laboral remunerada e exige incapacidade duradoura — não necessariamente perpétua — para o trabalho em geral, e não apenas para a profissão específica exercida antes pela vítima.",
+  "pegadinha": "Fazer o candidato duvidar de que transmitir HIV seja lesão gravíssima ou pensar que permanente exige incapacidade perpétua.",
+  "conhecimento": "Transmissão dolosa de HIV tipifica o art. 129, § 2º, II, do CP, e a incapacidade permanente do inciso I exige inaptidão duradoura para o labor remunerado em geral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal seguida de morte e marco legal do crime organizado",
+  "subassunto": "Inadmissibilidade de tentativa, qualificadora do § 3º-A e ressalva do § 8º-A",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a incompatibilidade da tentativa com o preterdolo, a pena do § 3º-A e a exclusão expressa do aumento do § 8º-A (Lei 15.358/2026).",
+  "enunciado": "A lesão corporal seguida de morte nunca admite tentativa e, se praticada no contexto do marco legal do combate ao crime organizado, sujeita-se à reclusão de vinte a quarenta anos, ressalvada a inaplicabilidade do aumento de dois terços previsto no § 8º-A do art. 129 do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lesão corporal seguida de morte (art. 129, § 3º, do Código Penal) é crime preterdoloso, pois o resultado morte decorre de culpa, o que torna juridicamente impossível a tentativa. A Lei nº 15.358/2026 incluiu o § 3º-A, cominando reclusão de 20 a 40 anos se esse crime ocorrer no contexto ou para consecução das condutas do art. 2º do marco legal do combate ao crime organizado. Para evitar dupla punição pelo mesmo fato, o § 8º-A ressalva expressamente o § 3º-A ao prever o aumento de dois terços para integrantes de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada.",
+  "pegadinha": "Usar “nunca” em item correto e cobrar a ressalva expressa que impede cumular o § 3º-A com o aumento de 2/3 do § 8º-A.",
+  "conhecimento": "A lesão seguida de morte não admite tentativa; no contexto do art. 2º da Lei 15.358/2026, aplica-se o § 3º-A (20 a 40 anos), afastado o aumento do § 8º-A do art. 129 do CP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal privilegiada e substituição por multa",
+  "subassunto": "Abrangência do § 4º e vedação de multa isolada na violência doméstica contra a mulher",
+  "dificuldade": 5,
+  "raciocinio": "Separar o alcance amplo da causa de diminuição do § 4º da proibição legal de multa isolada em violência doméstica contra a mulher.",
+  "enunciado": "A redução de pena por relevante valor social ou moral aplica-se a qualquer modalidade dolosa de lesão corporal, sendo facultado ao juiz substituir a pena privativa de liberdade por multa isolada na lesão leve praticada em violência doméstica contra a mulher.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A causa de diminuição de pena de um sexto a um terço do art. 129, § 4º, do Código Penal alcança todas as formas dolosas de lesão corporal, inclusive grave, gravíssima, seguida de morte e violência doméstica. Entretanto, embora o § 5º preveja a substituição da pena de detenção por multa nas lesões não graves, o art. 17 da Lei Maria da Penha proíbe expressamente a substituição que implique pagamento isolado de multa nos casos de violência doméstica e familiar contra a mulher. Além disso, os §§ 9º e 13 do art. 129 passaram a cominar pena de reclusão, e não de detenção.",
+  "pegadinha": "Acertar a abrangência ampla do privilégio do § 4º e, ao fim, estender indevidamente a substituição por multa isolada à violência doméstica contra a mulher.",
+  "conhecimento": "O privilégio do art. 129, § 4º, vale para toda lesão dolosa, mas é vedada a substituição por multa isolada em violência doméstica contra a mulher (Lei Maria da Penha, art. 17).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal culposa e perdão judicial",
+  "subassunto": "Especialidade do CTB, aplicação do § 8º e efeitos da sentença concessiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a aplicação do perdão judicial do CP ao art. 303 do CTB e a natureza declaratória da sentença sem efeito para reincidência.",
+  "enunciado": "Embora a lesão corporal culposa na direção de veículo automotor sujeite-se ao CTB pela especialidade, admite-se nessa hipótese o perdão judicial do Código Penal, cuja sentença tem natureza declaratória de extinção da punibilidade e não gera reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando a lesão corporal culposa ocorre na direção de veículo automotor, aplica-se o art. 303 do CTB em vez do art. 129, § 6º, do Código Penal, por força do princípio da especialidade. Mesmo assim, admite-se o perdão judicial previsto no art. 129, § 8º, do Código Penal (remetido ao art. 121, § 5º) se as consequências atingirem o próprio agente de forma tão grave que a pena se torne desnecessária. Conforme a Súmula 18 do STJ e o art. 120 do Código Penal, a sentença que concede perdão judicial é declaratória de extinção da punibilidade e não produz efeitos para reincidência.",
+  "pegadinha": "Sugerir conflito entre a especialidade do CTB e o perdão judicial do CP, ou induzir dúvida sobre os efeitos da sentença na reincidência.",
+  "conhecimento": "O perdão judicial do art. 129, § 8º, do CP aplica-se ao art. 303 do CTB, tem natureza declaratória (Súmula 18 do STJ) e não gera reincidência (art. 120 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Majorantes do art. 129, § 7º — idade da vítima e grupo de extermínio",
+  "subassunto": "Restrição à modalidade dolosa e inexistência de hediondez na lesão por grupo de extermínio",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a majorante etária restringe-se à lesão dolosa e se a lesão praticada por grupo de extermínio integra o rol da Lei 8.072/1990.",
+  "enunciado": "O aumento de um terço da pena pela idade da vítima menor de quatorze ou maior de sessenta anos aplica-se apenas à lesão corporal dolosa, mas a lesão praticada por grupo de extermínio adquire natureza hedionda à semelhança do homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 129, § 7º, do Código Penal manda aumentar a pena em um terço nas hipóteses do art. 121, §§ 4º e 6º, e a majorante relativa à vítima menor de 14 ou maior de 60 anos incide mesmo apenas na lesão corporal dolosa, exigindo ciência da idade. Contudo, ao contrário do homicídio praticado em atividade típica de grupo de extermínio, a lesão corporal cometida por grupo de extermínio ou milícia privada não é crime hediondo, pois não consta no rol legal do art. 1º da Lei nº 8.072/1990.",
+  "pegadinha": "Usar “apenas” na parte verdadeira e estender à lesão corporal a hediondez prevista apenas para o homicídio em atividade típica de grupo de extermínio.",
+  "conhecimento": "A majorante etária do art. 129, § 7º, só vale na lesão dolosa, e a lesão praticada por grupo de extermínio não constitui crime hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal em violência doméstica — §§ 9º e 11 do art. 129",
+  "subassunto": "Natureza objetiva, relação de trabalho doméstico (Lei 15.455/2026) e vítima com deficiência",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a compatibilidade do § 9º com agravante subjetiva, a inclusão do trabalho doméstico em 2026 e o aumento do § 11 para pessoa com deficiência.",
+  "enunciado": "A lesão corporal qualificada pela violência doméstica tem natureza objetiva compatível com a agravante do motivo fútil, alcança quem se prevalece das relações de trabalho doméstico e sofre aumento de um terço se praticada contra pessoa com deficiência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo o STJ, a qualificadora da violência doméstica (art. 129, § 9º, do Código Penal) tem caráter objetivo e pode conviver com agravantes subjetivas, como o motivo fútil, sem configurar dupla punição indevida. Com a Lei nº 15.455/2026, o § 9º passou a abranger expressamente a lesão contra pessoa com relação de trabalho doméstico ou quando o agente se prevalece das relações de trabalho doméstico. Além disso, nos termos do art. 129, § 11, a pena do § 9º é aumentada de um terço se o crime for cometido contra pessoa com deficiência.",
+  "pegadinha": "Induzir a rejeitar a soma com motivo fútil por suposto bis in idem ou desconhecer a inclusão expressa do trabalho doméstico no § 9º em 2026.",
+  "conhecimento": "O art. 129, § 9º (redação da Lei 15.455/2026), é qualificadora objetiva compatível com motivo fútil, inclui relações de trabalho doméstico e recebe aumento de 1/3 se a vítima tiver deficiência (§ 11).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal contra a mulher por razões da condição de sexo feminino",
+  "subassunto": "Alcance fora do âmbito doméstico e nova pena da Lei 14.994/2024",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as duas hipóteses de razões da condição de sexo feminino e a pena atual do art. 129, § 13, após a Lei 14.994/2024.",
+  "enunciado": "A lesão corporal praticada contra mulher por menosprezo ou discriminação à condição de sexo feminino, ainda que fora do âmbito doméstico e familiar, configura a qualificadora do art. 129, § 13, do Código Penal, apenada com reclusão de um a quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Por remissão ao art. 121-A, § 1º, do Código Penal, há razões da condição de sexo feminino tanto na violência doméstica e familiar quanto no menosprezo ou discriminação à condição de mulher, o que permite a incidência do art. 129, § 13, mesmo fora do ambiente doméstico. Contudo, a pena indicada corresponde à redação revogada da Lei nº 14.188/2021. Com a Lei nº 14.994/2024, a pena do art. 129, § 13 (assim como a do § 9º), foi elevada para reclusão de dois a cinco anos.",
+  "pegadinha": "Combinar a regra correta sobre discriminação fora do âmbito doméstico com a pena antiga de um a quatro anos, revogada pela Lei 14.994/2024.",
+  "conhecimento": "A qualificadora do art. 129, § 13, do CP abrange menosprezo ou discriminação fora da violência doméstica, mas tem pena atual de reclusão de 2 a 5 anos (Lei 14.994/2024).",
   "origem": "inedita"
  },
  {
