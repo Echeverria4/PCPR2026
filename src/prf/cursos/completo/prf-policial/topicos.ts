@@ -1,7 +1,8 @@
 // Tópicos unificados (mínimo de 20 questões por conteúdo, 17/12/26): o mesmo conteúdo tinha nomes diferentes
 // ("Termos da oração", "Análise sintática"...). Aqui cada conteúdo tem um nome só e a lista dos ids que são dele.
-// Só muda o nome do tópico mostrado; o item continua igual.
+// Sintaxe vai por lista de ids; as outras matérias, pelas regras de conteudos.ts. Só muda o nome do tópico mostrado; o item continua igual.
 import type { QuestaoCurso } from "../tipos";
+import { conteudoDe } from "./conteudos";
 
 const ITENS: Record<string, string> = {
   "Frase, oração e período":
@@ -30,9 +31,20 @@ const ITENS: Record<string, string> = {
     "fx-pt-08-10 cmp-adm-prf-pt-cnu25-q06 ce-cmp-adm-prf-pt-cnu25-q06-1 ce-cmp-adm-prf-pt-cnu25-q06-2 ce-cmp-pmpr-pm-pt-a09-01-1 ce-cmp-pmpr-pm-pt-a09-01-2 ce-cmp-pmpr-pm-pt-a09-09-1 ce-cmp-pmpr-pm-pt-a09-09-2",
 };
 
+const NOMES_SINTAXE = new Set(Object.keys(ITENS));
+
 const TOPICO = new Map(Object.entries(ITENS).flatMap(([topico, ids]) => ids.split(" ").map((id) => [id, topico] as const)));
 
+/** Aulas com os conteúdos já certos na origem (novas atribuições, racismo e violência contra a mulher). */
+const PRONTAS = /^(dh-1[01]|especial-15)$/;
+
+/** Itens das provas inteiras da PRF e da PF: o conteúdo já vem escolhido (provas/aulas.ts). */
+const PROVA_INTEIRA = /^pol-prova-/;
+
 export function comTopicoUnico(q: QuestaoCurso): QuestaoCurso {
-  const topico = TOPICO.get(q.id);
-  return topico && topico !== q.topico ? { ...q, topico } : q;
+  const aula = q.aula ?? "";
+  const pronto = PRONTAS.test(aula) || PROVA_INTEIRA.test(q.id) || NOMES_SINTAXE.has(q.topico);
+  const topico = TOPICO.get(q.id) ?? (pronto ? null : conteudoDe(q.materia, aula, q.topico, q.subassunto ?? ""));
+  // O nome antigo não se perde: vira o detalhe quando o item não tem um.
+  return topico && topico !== q.topico ? { ...q, topico, subassunto: q.subassunto || q.topico } : q;
 }

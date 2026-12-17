@@ -3,7 +3,7 @@ import { comLeiNova } from "../leiNova";
 
 /**
  * Provas anteriores (13/11/26): provas reais de Certo/Errado, com o gabarito definitivo da banca, numa área à parte
- * da Central. Os itens não entram no treino de 5 alternativas nem no progresso do curso.
+ * da Central. Desde 17/12/26 (pedido do usuário) os itens que têm aula no curso também estão no treino: treino.ts e aulas.ts.
  */
 
 export type Idioma = "ingles" | "espanhol";
