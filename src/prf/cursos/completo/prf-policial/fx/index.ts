@@ -8664,6 +8664,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-especial-10-01",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Empresa de fachada",
+  "dificuldade": 5,
+  "raciocinio": "Veja para que a empresa existia. Se o fim principal era o crime, pense no art. 24.",
+  "enunciado": "Constituída uma madeireira com o fim principal de esconder a extração ilegal de árvores, ela terá a liquidação forçada decretada, e seu patrimônio, tido como instrumento do crime, será perdido em favor do Fundo Penitenciário Nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 24 da Lei 9.605/1998. A empresa criada ou usada principalmente para permitir, facilitar ou ocultar crime ambiental é encerrada à força. Como a própria empresa serviu de ferramenta, o patrimônio dela é tratado como instrumento do crime.",
+  "pegadinha": "Trocar o destino do patrimônio por um fundo ambiental, que não é o citado na lei.",
+  "conhecimento": "Empresa de fachada ambiental: liquidação forçada e patrimônio para o Fundo Penitenciário Nacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-02",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Responsabilidade da pessoa jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Faça duas perguntas: quem decidiu? Quem se beneficiou? Um “não” já afasta a empresa.",
+  "enunciado": "Um empregado sem poder de representação vendeu, por conta própria e em proveito só dele, animais silvestres que escondia no depósito da transportadora. Nessa situação, a transportadora responde penalmente pelo fato, em conjunto com o empregado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º exige duas condições juntas: decisão do representante legal, do representante contratual ou do órgão colegiado, e interesse ou benefício da empresa. Aqui faltam as duas, pois o empregado agiu sozinho e só para si. Ele responde; a empresa, não.",
+  "pegadinha": "Achar que basta o crime acontecer dentro da empresa.",
+  "conhecimento": "A empresa responde se quem decide nela mandou e se ela ganhou com isso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-03",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Transação penal",
+  "dificuldade": 5,
+  "raciocinio": "Guarde a ordem: reparar o dano vem antes do acordo com o Ministério Público.",
+  "enunciado": "No crime ambiental de menor potencial ofensivo, a proposta de transação penal só pode ser feita se antes tiver havido a composição do dano ambiental, salvo quando essa composição for comprovadamente impossível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 27 acrescenta uma exigência à transação da Lei 9.099/1995: primeiro se acerta a reparação do dano ao meio ambiente, depois se propõe a pena imediata. A exceção existe para o caso em que compor o dano não é possível e isso está provado.",
+  "pegadinha": "Aplicar a regra comum da transação e esquecer a condição própria da lei ambiental.",
+  "conhecimento": "Transação ambiental: antes, a composição do dano; a exceção é a impossibilidade provada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-04",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Suspensão condicional da pena",
+  "dificuldade": 5,
+  "raciocinio": "Ao ver sursis com crime ambiental, troque o dois pelo três.",
+  "enunciado": "Na condenação por crime ambiental, assim como na regra geral do Código Penal, a suspensão condicional da pena só pode ser aplicada se a pena privativa de liberdade não for superior a dois anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite do Código Penal é de dois anos, mas a Lei 9.605/1998 tem regra própria: no art. 16, a suspensão condicional cabe na condenação a pena privativa de liberdade não superior a três anos. A regra especial prevalece.",
+  "pegadinha": "Levar para a lei ambiental o prazo do Código Penal.",
+  "conhecimento": "Sursis: dois anos no Código Penal, três anos na lei ambiental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-05",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Pesca com explosivo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o conceito do art. 36: ele olha para a ação, não para o resultado.",
+  "enunciado": "Um homem lançou explosivo em um rio para capturar peixes e foi abordado por policiais antes de recolher qualquer exemplar. Ainda que nenhum peixe tenha sido capturado, o fato se enquadra no crime de pesca com uso de explosivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 35 pune a pesca com explosivo com reclusão de 1 a 5 anos. E o art. 36 considera pesca todo ato tendente a retirar, extrair, coletar ou capturar o peixe. Como basta o ato voltado à captura, o crime está completo mesmo sem peixe na mão.",
+  "pegadinha": "Exigir o peixe capturado para reconhecer a pesca.",
+  "conhecimento": "Na lei ambiental, pescar já é o ato que tende a retirar o peixe da água.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-06",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Pichação e grafite",
+  "dificuldade": 5,
+  "raciocinio": "Verifique dois pontos: a finalidade de valorizar e a autorização de quem responde pelo bem.",
+  "enunciado": "O artista que grafita o muro de uma casa, com o consentimento do proprietário e para valorizar o imóvel, comete o crime de pichação, já que a concordância do dono não afasta a proteção ao ordenamento urbano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 65, § 2º, diz que não é crime o grafite feito para valorizar o patrimônio, como manifestação artística, desde que consentido pelo proprietário e, quando couber, pelo locatário. Em bem público, é preciso autorização do órgão competente.",
+  "pegadinha": "Tratar grafite autorizado e pichação como a mesma conduta.",
+  "conhecimento": "Grafite artístico e consentido não é crime; pichar é.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-07",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Crimes contra a administração ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que a conduta atinge. Aqui, atinge o trabalho do fiscal, e isso basta.",
+  "enunciado": "O dono de um sítio que tranca a porteira para impedir a entrada de fiscais ambientais em serviço comete apenas infração administrativa, pois a lei ambiental reserva a punição penal para quem causa dano ao meio ambiente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 69 da Lei 9.605/1998 torna crime obstar ou dificultar a ação fiscalizadora do poder público em questões ambientais, com detenção de 1 a 3 anos e multa. Não é preciso provar dano à natureza: o que se protege é a fiscalização.",
+  "pegadinha": "Pensar que crime ambiental sempre depende de dano ao ambiente.",
+  "conhecimento": "Atrapalhar a fiscalização ambiental é crime (art. 69).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-08",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Unidade de conservação",
+  "dificuldade": 5,
+  "raciocinio": "Confira três dados: o lugar, o equipamento e a falta de licença.",
+  "enunciado": "Dois homens foram flagrados dentro de uma unidade de conservação com armadilhas e redes próprias para caça, sem licença. Mesmo que não tenham abatido nem capturado animal algum, a entrada nessas condições já configura crime ambiental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 52 pune quem penetra em unidade de conservação levando substâncias ou instrumentos próprios para caça ou para exploração de produtos florestais, sem licença. A lei se antecipa: entrar equipado já é crime, sem precisar de caça.",
+  "pegadinha": "Ver a conduta só como preparação para a caça, sem punição.",
+  "conhecimento": "Entrar em unidade de conservação com instrumento de caça, sem licença, já é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-09",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Compra de madeira",
+  "dificuldade": 5,
+  "raciocinio": "Note a finalidade: a compra era para revenda, e o dever de exigir o documento é do comprador.",
+  "enunciado": "O dono de um depósito comprou madeira para revenda sem pedir ao vendedor a licença e sem ficar com a via do documento que acompanha o produto. Nessa situação, o próprio comprador comete crime ambiental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 46 pune quem recebe ou adquire, para fins comerciais ou industriais, madeira, lenha, carvão e outros produtos de origem vegetal sem exigir a licença do vendedor e sem se munir da via que deve acompanhar o produto até o beneficiamento.",
+  "pegadinha": "Achar que só quem corta ou vende a madeira responde.",
+  "conhecimento": "Quem compra madeira para comércio sem exigir licença também comete crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-10",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Guarda doméstica de animal silvestre",
+  "dificuldade": 5,
+  "raciocinio": "Antes de pensar no perdão, veja se a espécie está ameaçada.",
+  "enunciado": "Encontrada em uma residência uma ave silvestre de espécie ameaçada de extinção, bem cuidada e mantida como animal de estimação, o juiz pode, conforme as circunstâncias, deixar de aplicar a pena ao morador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O perdão do art. 29, § 2º, vale para a guarda doméstica de espécie silvestre “não considerada ameaçada de extinção”. Como a ave do caso é ameaçada, o benefício não cabe, por melhor que ela seja tratada. A ameaça de extinção ainda aumenta a pena.",
+  "pegadinha": "Olhar para o bom trato do animal e esquecer a condição da espécie.",
+  "conhecimento": "Perdão na guarda doméstica: só para espécie não ameaçada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-11",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Maus-tratos a cão e gato",
+  "dificuldade": 5,
+  "raciocinio": "Procure os dois verbos da regra: realizar e permitir.",
+  "enunciado": "O tutor que permite que façam, com fim estético, uma tatuagem em seu gato fica sujeito à mesma pena prevista para os maus-tratos a cães e gatos, ainda que não tenha feito ele mesmo o desenho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.150/2025 incluiu no art. 32 a tatuagem e o piercing com fins estéticos em cães e gatos. Responde quem realiza e também quem permite. A pena é a dos maus-tratos a cão e gato, mais alta que a dos outros animais.",
+  "pegadinha": "Punir só quem faz a tatuagem e deixar de fora quem autoriza.",
+  "conhecimento": "Tatuagem ou piercing estético em cão e gato: responde quem faz e quem permite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-12",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Poluição",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de “só” e de “dano efetivo” quando a lei também pune o risco.",
+  "enunciado": "O crime de poluição só se configura quando a perícia comprova dano efetivo à saúde humana, não bastando que o nível de poluição possa causar esse dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 54 fala em poluição em níveis que “resultem ou possam resultar” em danos à saúde humana, ou que provoquem mortandade de animais ou destruição significativa da flora. A possibilidade de dano à saúde já basta, sem esperar alguém adoecer.",
+  "pegadinha": "Ler só a palavra “resultem” e pular o “possam resultar”.",
+  "conhecimento": "Poluição: dano à saúde causado ou apenas possível já configura o crime.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-11-01",
   "materia": "especial",
   "aula": "especial-10",
@@ -9621,6 +9861,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Para a conspiração do art. 21-B, bastam duas pessoas que se ajustem para a violência ou a ameaça. O mínimo de quatro é do conceito de organização criminosa, que está em outro artigo da mesma lei.",
   "pegadinha": "Levar o número de um crime para outro da mesma lei.",
   "conhecimento": "Conspiração: duas pessoas. Organização criminosa: quatro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-01",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Pai ou mãe privado de liberdade",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a prisão do pai ou da mãe não corta o direito da criança de conviver com eles.",
+  "enunciado": "A criança cuja mãe está presa tem garantida a convivência com ela por meio de visitas periódicas, promovidas pelo responsável ou pela entidade de acolhimento, independentemente de autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 19, § 4º, garante a convivência da criança e do adolescente com a mãe ou o pai privado de liberdade, por visitas periódicas. Quem promove é o responsável ou, no acolhimento institucional, a entidade. A lei dispensa expressamente a autorização do juiz.",
+  "pegadinha": "Supor que, por haver prisão, todo contato depende do juiz.",
+  "conhecimento": "Visita ao pai ou à mãe presos: periódica e sem autorização judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-02",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Vida e saúde",
+  "subassunto": "Deveres dos hospitais",
+  "dificuldade": 5,
+  "raciocinio": "Ligue o prazo à maioridade: nasceu, o registro fica guardado até os 18.",
+  "enunciado": "Os hospitais, públicos ou particulares, devem manter registro das atividades desenvolvidas, por meio de prontuários individuais, pelo prazo de cinco anos, contado da alta da gestante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, I, do ECA fixa prazo bem maior: os prontuários individuais são mantidos por dezoito anos. O número acompanha o tempo que a pessoa leva para deixar de ser protegida pelo ECA, o que ajuda a guardar.",
+  "pegadinha": "Aceitar o prazo curto por parecer razoável para um documento de hospital.",
+  "conhecimento": "Prontuário do hospital: 18 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-03",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Vida e saúde",
+  "subassunto": "Acompanhante na internação",
+  "dificuldade": 5,
+  "raciocinio": "Veja quem a lei cita. Se diz “criança ou adolescente”, a idade de 15 anos está dentro.",
+  "enunciado": "No caso de internação de um adolescente de 15 anos, o hospital pode limitar a presença da mãe ao horário de visitas, pois a permanência em tempo integral de um dos pais só é garantida pelo ECA às crianças.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 alcança a internação de criança ou adolescente. O estabelecimento deve dar condições para a permanência em tempo integral de um dos pais ou responsável, inclusive em terapia intensiva. Aos 15 anos, o direito continua valendo.",
+  "pegadinha": "Restringir a regra aos menores de 12 anos, sem base no texto.",
+  "conhecimento": "Acompanhante em tempo integral: vale para criança e para adolescente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-04",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Vida e saúde",
+  "subassunto": "Vacinação",
+  "dificuldade": 5,
+  "raciocinio": "Procure a condição da regra: “nos casos recomendados pelas autoridades sanitárias”.",
+  "enunciado": "A vacinação das crianças é obrigatória nos casos recomendados pelas autoridades sanitárias, de modo que os pais não podem tratá-la, nessas hipóteses, como simples escolha da família.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 1º, do ECA diz que é obrigatória a vacinação das crianças nos casos recomendados pelas autoridades sanitárias. Havendo a recomendação, a vacina passa a ser dever dos pais, ligado ao direito da criança à saúde.",
+  "pegadinha": "Confundir a liberdade de decidir dos pais com o direito da criança à saúde.",
+  "conhecimento": "Vacina recomendada pela autoridade sanitária é obrigatória para a criança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-05",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Reconhecimento de filho",
+  "dificuldade": 5,
+  "raciocinio": "Teste as duas pontas da frase: antes do nascimento e depois da morte, esta com condição.",
+  "enunciado": "O pai pode reconhecer o filho antes do nascimento, e também pode fazê-lo depois da morte do filho, se este deixar descendentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 26, parágrafo único, traz as duas pontas: o reconhecimento pode preceder o nascimento do filho ou suceder-lhe ao falecimento, se deixar descendentes. A última condição evita o reconhecimento tardio feito só por interesse em herança.",
+  "pegadinha": "Achar que é preciso o filho já ter nascido ou ainda estar vivo.",
+  "conhecimento": "Reconhecer filho: antes de nascer pode; depois de morto, só se deixou descendentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-06",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Estado de filiação",
+  "dificuldade": 5,
+  "raciocinio": "Confira as três palavras uma a uma. Se aparecer prazo para exercer, o item cai.",
+  "enunciado": "O direito ao reconhecimento do estado de filiação é personalíssimo e indisponível, mas prescreve se o filho, depois de atingir a maioridade, não o exercer no prazo previsto em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 27 dá três características ao direito: personalíssimo, indisponível e imprescritível. Ele pode ser exercido contra os pais ou seus herdeiros, sem qualquer restrição, a qualquer tempo. Não há prazo depois da maioridade.",
+  "pegadinha": "Acertar as duas primeiras características e deixar passar a terceira.",
+  "conhecimento": "Filiação: direito personalíssimo, indisponível e imprescritível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-07",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Família extensa",
+  "dificuldade": 5,
+  "raciocinio": "Some os três requisitos: parentesco próximo, convívio e vínculo afetivo.",
+  "enunciado": "Para o ECA, um tio que mora em outro estado e nunca teve contato com a criança integra a família extensa, pois o conceito depende apenas do grau de parentesco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 25, parágrafo único, pede mais que parentesco: a família extensa é formada por parentes próximos com os quais a criança ou o adolescente convive e mantém vínculos de afinidade e afetividade. Sem convívio nem vínculo, o tio não entra no conceito.",
+  "pegadinha": "Usar a árvore genealógica no lugar do critério da lei.",
+  "conhecimento": "Família extensa: parente próximo, com convivência e afeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-08",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Família substituta",
+  "subassunto": "Tutela",
+  "dificuldade": 5,
+  "raciocinio": "Compare as duas: a guarda pode existir com os pais no poder; a tutela, não.",
+  "enunciado": "O deferimento da tutela pressupõe a prévia decretação da perda ou da suspensão do poder familiar e implica, necessariamente, o dever de guarda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o texto do art. 36, parágrafo único. Enquanto os pais exercem o poder familiar, não há espaço para o tutor, que representa a criança e administra os bens dela. E quem é tutor tem sempre o dever de guarda, mas quem tem a guarda nem sempre é tutor.",
+  "pegadinha": "Estender à tutela a regra da guarda, que convive com o poder familiar dos pais.",
+  "conhecimento": "Tutela exige perda ou suspensão do poder familiar e já inclui a guarda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-09",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Adoção",
+  "subassunto": "Acesso à origem biológica",
+  "dificuldade": 5,
+  "raciocinio": "Separe os dois momentos: depois dos 18 é direito pleno; antes, há caminho com apoio.",
+  "enunciado": "Um adolescente adotado, de 16 anos, pediu acesso ao processo de sua adoção. O pedido deve ser negado, porque a lei só permite esse acesso depois que o adotado completa 18 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Aos 18 anos o acesso é irrestrito. Antes disso, o art. 48, parágrafo único, permite que o acesso seja deferido ao adotado, a pedido dele, com orientação e assistência jurídica e psicológica. O pedido do adolescente pode, portanto, ser atendido.",
+  "pegadinha": "Tomar a regra dos 18 anos como proibição total para os mais novos.",
+  "conhecimento": "Origem biológica: após os 18, livre; antes, a pedido e com assistência jurídica e psicológica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-10",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Trabalho do adolescente",
+  "subassunto": "Trabalho perigoso",
+  "dificuldade": 5,
+  "raciocinio": "Passe o caso por todos os filtros do art. 67. Basta um para proibir.",
+  "enunciado": "Um adolescente de 17 anos não pode trabalhar no carregamento de explosivos em uma transportadora, mesmo com contrato regular, autorização dos pais e jornada apenas durante o dia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 67 veda ao adolescente empregado o trabalho perigoso, insalubre ou penoso, além do noturno, entre 22 horas e 5 horas. O cuidado com o horário não resolve o perigo da atividade, e a autorização dos pais não afasta a proibição.",
+  "pegadinha": "Deixar que a regularidade do contrato encubra o perigo da tarefa.",
+  "conhecimento": "Antes dos 18: nada de trabalho noturno, perigoso, insalubre ou penoso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-11",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Apadrinhamento",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que apadrinhar também é ajudar na formação, e isso uma empresa pode fazer.",
+  "enunciado": "O apadrinhamento de criança em acolhimento institucional é reservado às pessoas físicas, já que a pessoa jurídica não pode criar vínculo de convivência familiar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 19-B, § 3º, permite que pessoas jurídicas apadrinhem criança ou adolescente, para colaborar com seu desenvolvimento. O padrinho pessoa física precisa ter mais de 18 anos e não estar inscrito nos cadastros de adoção.",
+  "pegadinha": "Reduzir o apadrinhamento à convivência em casa e esquecer a ajuda ao desenvolvimento.",
+  "conhecimento": "Pode apadrinhar: pessoa física maior de 18, fora do cadastro de adoção, e pessoa jurídica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-12",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Liberdade, respeito e dignidade",
+  "subassunto": "Direito ao respeito",
+  "dificuldade": 5,
+  "raciocinio": "Pense no respeito como tudo o que é da pessoa: corpo, mente, imagem e suas coisas.",
+  "enunciado": "O direito ao respeito, garantido à criança e ao adolescente, compreende a inviolabilidade da integridade física, psíquica e moral e abrange também a preservação dos espaços e objetos pessoais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 17 junta a integridade física, psíquica e moral com a preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais. Os pertences da criança, portanto, também estão protegidos.",
+  "pegadinha": "Achar que espaço e objeto pessoal são detalhes fora do ECA.",
+  "conhecimento": "Respeito: integridade, imagem, identidade, autonomia, valores, espaços e objetos pessoais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-01",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção especial",
+  "subassunto": "Diversões e espetáculos",
+  "dificuldade": 5,
+  "raciocinio": "Compare a idade do caso com o limite de 10 anos, e não com o de 12.",
+  "enunciado": "Uma criança de 11 anos foi sozinha a um teatro, em sessão classificada como adequada para sua idade. O responsável pelo local deve impedir a entrada, pois o ECA exige a presença dos pais ou responsável para qualquer criança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 75, parágrafo único, só condiciona a entrada à companhia dos pais ou responsável no caso das crianças menores de dez anos. Aos 11 anos, se a sessão é adequada para a faixa etária, a criança tem direito de acesso.",
+  "pegadinha": "Estender a todas as crianças a exigência feita só para as menores de dez anos.",
+  "conhecimento": "Espetáculo adequado: só o menor de 10 anos precisa de acompanhante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-02",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção geral",
+  "subassunto": "Pessoas capacitadas",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que proteger é dever de todos; a lei raramente libera a entidade privada.",
+  "enunciado": "Uma escola particular está dispensada de ter em seu quadro pessoas capacitadas a reconhecer e comunicar suspeitas de maus-tratos contra alunos, pois essa exigência do ECA recai apenas sobre entidades públicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 70-B fala em entidades públicas e privadas das áreas de saúde, educação, cultura, lazer e esporte, entre outras. Todas devem contar com pessoas capacitadas a reconhecer e comunicar ao Conselho Tutelar suspeitas ou casos de violência.",
+  "pegadinha": "Tratar a proteção da criança como dever só do poder público.",
+  "conhecimento": "Art. 70-B: entidade pública e entidade privada precisam de gente capacitada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-03",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Viagem",
+  "subassunto": "Saída do País com estrangeiro",
+  "dificuldade": 5,
+  "raciocinio": "Veja onde o estrangeiro mora. Se for fora do País, o caminho passa pelo juiz.",
+  "enunciado": "Um estrangeiro que mora no exterior pretende levar uma criança nascida em território nacional para passear em seu país. Ainda que o pai e a mãe autorizem por escrito, a saída depende de prévia e expressa autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 85 do ECA proíbe que criança ou adolescente nascido em território nacional saia do País em companhia de estrangeiro residente ou domiciliado no exterior sem prévia e expressa autorização judicial. A autorização dos pais não substitui a do juiz.",
+  "pegadinha": "Aplicar aqui a regra da viagem ao exterior com um dos pais, que aceita autorização do outro.",
+  "conhecimento": "Saída com estrangeiro que mora fora: sempre com autorização do juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-04",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção especial",
+  "subassunto": "Jogos e apostas",
+  "dificuldade": 5,
+  "raciocinio": "Separe espetáculo de jogo: no espetáculo, o acompanhante ajuda; no jogo, não.",
+  "enunciado": "O responsável por um salão de bilhar não pode permitir a entrada de um adolescente de 17 anos, nem mesmo acompanhado do pai, e deve afixar aviso para orientação do público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 80 manda que os responsáveis por estabelecimentos que explorem comercialmente bilhar, sinuca ou similar, ou por casas de jogos, cuidem para que não seja permitida a entrada e a permanência de crianças e adolescentes, com aviso ao público. Não há exceção para quem está com os pais.",
+  "pegadinha": "Buscar a presença dos pais como solução para todo acesso proibido.",
+  "conhecimento": "Bilhar, sinuca e casa de jogos: menor de 18 não entra, nem com os pais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-05",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção especial",
+  "subassunto": "Produtos proibidos",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o produto pode causar dependência de algum modo. Se pode, a venda é proibida.",
+  "enunciado": "É proibida a venda a adolescente de produto cujos componentes possam causar dependência física ou psíquica, ainda que essa dependência só decorra de uso indevido, como ocorre com a cola de sapateiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 81, III, proíbe a venda de produtos cujos componentes possam causar dependência física ou psíquica “ainda que por utilização indevida”. Por isso, não importa que a cola seja vendida livremente para adultos e tenha uso comum em oficinas.",
+  "pegadinha": "Olhar só para o uso normal do produto.",
+  "conhecimento": "Produto que pode viciar, mesmo por mau uso, não se vende a menor de 18.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-06",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas de proteção",
+  "subassunto": "Competência",
+  "dificuldade": 5,
+  "raciocinio": "Se a medida muda a família da criança, quem decide é o juiz.",
+  "enunciado": "Constatado que os pais morreram e que não há parentes próximos, o Conselho Tutelar pode colocar a criança em família substituta, já que essa é uma das medidas de proteção previstas no ECA.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A colocação em família substituta está no rol do art. 101, mas no inciso IX. O Conselho Tutelar aplica apenas as medidas dos incisos I a VII. O acolhimento familiar e a família substituta dependem do juiz.",
+  "pegadinha": "Concluir que o Conselho Tutelar aplica todas as medidas de proteção do rol.",
+  "conhecimento": "Conselho Tutelar aplica o art. 101, I a VII; família substituta é com o juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-07",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Política de atendimento",
+  "subassunto": "Conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Associe: quem define a política não recebe; quem atende os casos no dia a dia recebe.",
+  "enunciado": "A função de membro do conselho municipal dos direitos da criança e do adolescente não é remunerada, ao passo que o exercício da função de conselheiro tutelar é remunerado, na forma da lei local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 89 trata a função nos conselhos dos direitos como de interesse público relevante e não remunerada. Já o art. 134 manda a lei municipal ou distrital dispor sobre a remuneração dos conselheiros tutelares, com férias, licenças e gratificação natalina.",
+  "pegadinha": "Igualar os dois conselhos por causa do nome parecido.",
+  "conhecimento": "Conselho dos direitos: sem remuneração. Conselho Tutelar: com remuneração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-08",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Entidades de atendimento",
+  "subassunto": "Fiscalização",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de “com exclusividade” quando o tema é proteção em rede.",
+  "enunciado": "A fiscalização das entidades de atendimento, governamentais ou não, cabe ao Ministério Público, que a exerce com exclusividade, restando ao Conselho Tutelar e ao Judiciário o papel de receber seus relatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 95 reparte a fiscalização entre três órgãos: o Judiciário, o Ministério Público e os Conselhos Tutelares. Nenhum deles tem exclusividade, e todos podem agir diante de irregularidade.",
+  "pegadinha": "Ligar a palavra “fiscalização” apenas ao Ministério Público.",
+  "conhecimento": "Entidades de atendimento: fiscalizam Judiciário, Ministério Público e Conselho Tutelar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-09",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Trabalho forçado",
+  "dificuldade": 5,
+  "raciocinio": "Diante de regra absoluta, qualquer “desde que” derruba o item.",
+  "enunciado": "Na prestação de serviços à comunidade, a recusa injustificada do adolescente autoriza o juiz a impor trabalho forçado, desde que o ato infracional tenha sido cometido com violência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, § 2º, veda o trabalho forçado “em hipótese alguma e sob pretexto algum”. Se o adolescente descumpre a medida, o caminho legal é ouvi-lo e avaliar a troca por outra medida, nunca obrigá-lo a trabalhar.",
+  "pegadinha": "Deixar a gravidade do ato criar uma exceção que a lei não admite.",
+  "conhecimento": "Trabalho forçado: em hipótese alguma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-10",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Liberação compulsória",
+  "dificuldade": 5,
+  "raciocinio": "Faça as duas contas, a do tempo e a da idade, e fique com a que termina primeiro.",
+  "enunciado": "Um jovem internado aos 19 anos, por ato infracional praticado aos 17, deverá ser liberado ao completar 21 anos, mesmo que ainda não tenha cumprido três anos de internação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há dois limites. A internação não passa de três anos, e o art. 121, § 5º, manda liberar compulsoriamente aos 21 anos de idade. Vale o que chegar primeiro. No caso, os 21 anos chegam com dois anos de internação.",
+  "pegadinha": "Aplicar só o teto de três anos e esquecer o limite de idade.",
+  "conhecimento": "Internação acaba em 3 anos ou aos 21 de idade, o que vier antes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-11",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Local da internação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a medida existe para educar; por isso a atividade não espera a sentença.",
+  "enunciado": "Durante a internação provisória, as atividades pedagógicas são obrigatórias, do mesmo modo que na internação determinada por sentença, e os internos devem ser separados por idade, compleição física e gravidade da infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 123 manda cumprir a internação em entidade exclusiva para adolescentes, com rigorosa separação por idade, compleição física e gravidade da infração. O parágrafo único torna obrigatórias as atividades pedagógicas, inclusive na internação provisória.",
+  "pegadinha": "Achar que o curto prazo da medida provisória dispensa a atividade pedagógica.",
+  "conhecimento": "Atividade pedagógica é obrigatória em toda internação, até na provisória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-12",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Regressão",
+  "dificuldade": 5,
+  "raciocinio": "Se a medida vai piorar para o adolescente, procure a oitiva antes da decisão.",
+  "enunciado": "Se o adolescente em liberdade assistida deixa de comparecer, sem motivo conhecido, aos encontros com o orientador, o juiz pode decretar a troca por medida mais severa sem ouvi-lo, pois o descumprimento está comprovado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 265 do STJ diz que é necessária a oitiva do menor infrator antes de se decretar a regressão da medida socioeducativa. O adolescente pode ter um motivo que explique a ausência, e o juiz só sabe disso depois de ouvi-lo.",
+  "pegadinha": "Aceitar que a prova da ausência substitua a oitiva.",
+  "conhecimento": "Regressão da medida: primeiro ouvir, depois decidir (Súmula 265 do STJ).",
   "origem": "inedita"
  },
  {
