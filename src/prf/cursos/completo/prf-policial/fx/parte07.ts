@@ -3683,6 +3683,686 @@ export const FX_07: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-adm-01-1-01",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "multa: prerrogativa e restrição",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra amplia o poder ou limita o administrador.",
+  "enunciado": "Ao impor multa de trânsito sem a concordância do infrator, a administração exerce uma prerrogativa; ao ficar impedida de perdoá-la sem autorização legal, submete-se a uma restrição, e ambas integram o regime jurídico-administrativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O regime tem dois lados. As prerrogativas dão poderes que o particular não tem e vêm da supremacia do interesse público. As restrições limitam o administrador e vêm da indisponibilidade desse interesse. O mesmo ato pode mostrar os dois lados.",
+  "pegadinha": "Achar que o regime é formado só por poderes.",
+  "conhecimento": "Regime jurídico-administrativo = prerrogativas (supremacia) + sujeições (indisponibilidade).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-02",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "administração como locatária",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se alguma regra pública ainda se aplica.",
+  "enunciado": "Ao alugar imóvel de um particular para instalar uma repartição, a administração atua sob normas predominantes de direito privado, o que a libera das sujeições do regime público, como a motivação e o controle externo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A locação é mesmo regida, em grande parte, pelo direito privado. Mas a administração nunca se livra por completo das regras públicas. Ela continua obrigada a motivar a escolha e a prestar contas.",
+  "pegadinha": "O início é verdadeiro e faz parecer que as restrições também somem.",
+  "conhecimento": "Sob direito privado, a administração perde parte das prerrogativas, mas mantém as sujeições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-03",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "regime da administração",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual delas cabe dentro da outra.",
+  "enunciado": "A expressão “regime jurídico da administração pública” é mais ampla que “regime jurídico-administrativo”, pois alcança também as relações em que o poder público se sujeita a normas de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O regime jurídico da administração inclui o regime público e o regime privado. O regime jurídico-administrativo é só a parte de direito público, marcada por prerrogativas e sujeições. Um é o gênero; o outro, a espécie.",
+  "pegadinha": "Tratar as duas expressões como sinônimas.",
+  "conhecimento": "Regime da administração: público e privado. Regime jurídico-administrativo: só o público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-04",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "supremacia em todo ato",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o ato impõe algo ao particular.",
+  "enunciado": "A supremacia do interesse público manifesta-se de modo direto em todos os atos administrativos, inclusive nos atos de mero expediente e de gestão interna, por ser fundamento de toda a atividade estatal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A supremacia aparece de forma direta quando a administração impõe algo ao particular, como na multa e na desapropriação. Nos atos internos e de gestão, não há imposição a terceiros, e ela aparece só de forma indireta. Já a indisponibilidade está presente em todos.",
+  "pegadinha": "Trocar a supremacia pela indisponibilidade, que é a que está sempre presente.",
+  "conhecimento": "Supremacia direta: atos de império. Indisponibilidade: toda a atividade administrativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-05",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "arbitragem e indisponibilidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há lei autorizando.",
+  "enunciado": "A indisponibilidade do interesse público não impede que a administração use a arbitragem para resolver conflito sobre direito patrimonial disponível, pois há autorização legal para isso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Indisponível é o interesse público, e não todo direito que a administração tem. A Lei 9.307/1996 permite a arbitragem para direitos patrimoniais disponíveis. Com base em lei, o uso desse meio é válido.",
+  "pegadinha": "Concluir que nenhum direito da administração pode ser negociado.",
+  "conhecimento": "Administração pode usar arbitragem em direito patrimonial disponível (Lei 9.307/1996, art. 1º, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-06",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "poder-dever de agir",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei dá escolha ao agente.",
+  "enunciado": "Constatada infração administrativa, a autoridade competente pode deixar de agir, por conveniência do serviço, se a omissão não causar dano ao erário, já que as prerrogativas lhe são conferidas como faculdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As prerrogativas existem para atender ao interesse público, e não para uso conforme a vontade do agente. Por isso se fala em poder-dever. Diante da infração, agir é obrigatório, mesmo sem dano aos cofres públicos.",
+  "pegadinha": "A falta de dano ao erário faz a omissão parecer aceitável.",
+  "conhecimento": "Poder administrativo é poder-dever: irrenunciável e de exercício obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-07",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "aquisição da personalidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa é de direito público ou privado.",
+  "enunciado": "O consórcio constituído como associação pública adquire personalidade jurídica com a vigência das leis de ratificação do protocolo de intenções, ao passo que o de direito privado depende também do atendimento dos requisitos da legislação civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A associação pública nasce da lei, como as demais autarquias. O consórcio de direito privado precisa do registro de seus atos, como exige a lei civil. É a mesma lógica que separa a autarquia da empresa pública.",
+  "pegadinha": "Exigir registro em cartório também da associação pública.",
+  "conhecimento": "Consórcio público: nasce com as leis de ratificação. Consórcio privado: segue a lei civil (Lei 11.107/2005, art. 6º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-08",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "duração do contrato de rateio",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que dinheiro público depende do orçamento anual.",
+  "enunciado": "O contrato de rateio, pelo qual os entes consorciados entregam recursos ao consórcio, é celebrado uma única vez e vigora, em regra, pelo prazo de duração do próprio consórcio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O contrato de rateio é feito em cada exercício financeiro. O prazo não pode passar da vigência das dotações que o sustentam, salvo projetos incluídos em plano plurianual. Isso liga o repasse ao orçamento de cada ano.",
+  "pegadinha": "A definição do contrato está certa, e o prazo foi trocado.",
+  "conhecimento": "Contrato de rateio: formalizado a cada exercício financeiro (Lei 11.107/2005, art. 8º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-09",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "alterar e extinguir",
+  "dificuldade": 5,
+  "raciocinio": "Pensar em qual decisão é mais grave.",
+  "enunciado": "A alteração do contrato de consórcio público depende de ratificação por lei da maioria dos entes consorciados, enquanto a extinção exige ratificação por lei de todos eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos dois casos é preciso instrumento aprovado pela assembleia geral. A diferença está na ratificação. Para alterar, bastam as leis da maioria; para extinguir, são necessárias as leis de todos.",
+  "pegadinha": "Aplicar a regra antiga, que exigia todos também para alterar.",
+  "conhecimento": "Alteração: maioria dos entes. Extinção: todos os entes (Lei 11.107/2005, arts. 12 e 12-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-10",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "pessoal do consórcio",
+  "dificuldade": 5,
+  "raciocinio": "Separar a forma de ingresso do regime de trabalho.",
+  "enunciado": "Por integrar a administração indireta dos entes consorciados, o consórcio público com personalidade de direito público deve admitir seu pessoal por concurso e submetê-lo ao regime estatutário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O concurso é exigido. Mas a lei manda aplicar ao pessoal a Consolidação das Leis do Trabalho, seja o consórcio de direito público, seja de direito privado. O erro está só no regime.",
+  "pegadinha": "A natureza de autarquia faz pensar em regime estatutário.",
+  "conhecimento": "Pessoal do consórcio público: regime da CLT, nas duas formas (Lei 11.107/2005, art. 6º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-11",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "limites de dispensa",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os dois beneficiados pela regra.",
+  "enunciado": "Nas contratações de pequeno valor, o consórcio público dispõe do dobro do limite fixado em lei para a dispensa de licitação, vantagem que divide com as agências executivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.133/2021 duplica os limites de dispensa por valor para dois grupos. O primeiro são os consórcios públicos. O segundo são as autarquias e fundações qualificadas como agências executivas.",
+  "pegadinha": "Achar que o benefício é exclusivo das agências executivas.",
+  "conhecimento": "Dispensa por valor em dobro: consórcio público e agência executiva (Lei 14.133/2021, art. 75, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-12",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "desapropriação pelo consórcio",
+  "dificuldade": 5,
+  "raciocinio": "Separar declarar de executar.",
+  "enunciado": "Nos termos do contrato, o consórcio público de direito público pode promover desapropriações, cabendo-lhe também declarar a utilidade pública do bem, por ter natureza autárquica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O consórcio pode promover a desapropriação, isto é, executar o procedimento. Mas a declaração de utilidade ou necessidade pública é feita pelo Poder Público. São duas fases, com responsáveis diferentes.",
+  "pegadinha": "A primeira fase está certa e leva a aceitar a segunda.",
+  "conhecimento": "Consórcio promove a desapropriação; a declaração de utilidade é do Poder Público (Lei 11.107/2005, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-13",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "organização social e OSCIP",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a entidade está na lista de vedações.",
+  "enunciado": "A entidade privada qualificada como organização social não pode obter a qualificação de OSCIP, ainda que não tenha fins lucrativos e atue em uma das finalidades previstas para esta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.790/1999 lista entidades que não podem ser OSCIP. As organizações sociais estão na lista, ao lado de sindicatos, partidos e cooperativas. A vedação vale mesmo que os demais requisitos estejam presentes.",
+  "pegadinha": "Achar que basta cumprir os requisitos de finalidade.",
+  "conhecimento": "Organização social não pode ser qualificada como OSCIP (Lei 9.790/1999, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-14",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "parceria sem repasse",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar primeiro se há transferência de recursos.",
+  "enunciado": "A parceria proposta por organização da sociedade civil para ação de interesse recíproco, sem transferência de recursos financeiros, deve ser formalizada por termo de fomento, em razão da origem da proposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem transferência de dinheiro, o instrumento é o acordo de cooperação. O termo de fomento é usado quando a proposta vem da organização e há repasse. No termo de colaboração, há repasse e a proposta é da administração.",
+  "pegadinha": "Olhar só quem propôs e esquecer se há dinheiro.",
+  "conhecimento": "Sem repasse: acordo de cooperação. Com repasse: colaboração (administração) ou fomento (organização).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-15",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "cessão de servidor",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem paga e o que se incorpora.",
+  "enunciado": "O Poder Executivo pode ceder servidor a uma organização social com ônus para a origem, sem que se incorpore à remuneração do cargo a vantagem que a entidade venha a lhe pagar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.637/1998 permite essa cessão especial. O órgão de origem continua pagando o servidor. Se a organização social pagar algum valor a mais, ele não passa a fazer parte da remuneração do cargo.",
+  "pegadinha": "Achar que a entidade privada assume o salário do servidor cedido.",
+  "conhecimento": "Cessão a organização social: ônus para a origem, sem incorporação de vantagens (Lei 9.637/1998, art. 14).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-16",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "representantes do poder público",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar qual das duas fica mais próxima do Estado.",
+  "enunciado": "Tanto na organização social quanto na OSCIP, a lei exige que o órgão de deliberação superior da entidade tenha representantes do poder público, como condição para a qualificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exigência existe para a organização social, cujo conselho de administração precisa de representantes do poder público. A lei da OSCIP não pede isso. É uma das diferenças entre as duas qualificações.",
+  "pegadinha": "Estender à OSCIP uma regra que é só da organização social.",
+  "conhecimento": "Poder público no conselho: exigido na organização social, não na OSCIP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-17",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "prerrogativas do Sistema S",
+  "dificuldade": 5,
+  "raciocinio": "Separar o dever de prestar contas das vantagens processuais.",
+  "enunciado": "As entidades do Sistema S, embora recebam contribuições compulsórias e sejam fiscalizadas pelo TCU, não têm as prerrogativas processuais da Fazenda Pública, por serem pessoas jurídicas de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Elas colaboram com o Estado, mas não integram a administração. O STF entende que não têm direito aos privilégios processuais da Fazenda, como o prazo em dobro. Receber contribuição gera o dever de prestar contas, e só.",
+  "pegadinha": "Achar que dinheiro público traz junto as prerrogativas do Estado.",
+  "conhecimento": "Sistema S: presta contas ao TCU, mas não tem privilégios processuais da Fazenda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-18",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "perda da qualificação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a defesa vem antes ou depois da perda do título.",
+  "enunciado": "Constatado o descumprimento do contrato de gestão, o Poder Executivo pode desqualificar a organização social de forma imediata, reservada a ampla defesa à apuração dos danos causados pelos dirigentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A desqualificação depende de processo administrativo anterior, com ampla defesa. Só depois dele a entidade perde o título. Os dirigentes respondem, de forma individual e solidária, pelos danos que causarem.",
+  "pegadinha": "O item mantém a ampla defesa, mas a coloca no momento errado.",
+  "conhecimento": "Desqualificação da organização social: só após processo administrativo com ampla defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-01",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "recondução do dirigente",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o dirigente cumpriu um mandato inteiro ou só o resto de outro.",
+  "enunciado": "O mandato dos dirigentes das agências reguladoras federais não admite recondução, ressalvado o caso de quem completou o mandato do antecessor por prazo remanescente de até dois anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é mandato de cinco anos, sem recondução. A exceção alcança quem entrou em vaga aberta no meio do mandato de outro. Se o tempo que faltava era de dois anos ou menos, a recondução é possível.",
+  "pegadinha": "Tratar a vedação como absoluta.",
+  "conhecimento": "Mandato de 5 anos, sem recondução, salvo quem completou prazo de até 2 anos (Lei 9.986/2000).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-02",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "consulta e audiência",
+  "dificuldade": 5,
+  "raciocinio": "Associar o “deve” à consulta e o “pode” à audiência.",
+  "enunciado": "Antes de decidir sobre minuta de ato normativo de interesse geral, a agência reguladora federal deve realizar audiência pública, sendo a consulta pública medida facultativa, a juízo do colegiado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei faz o contrário. A consulta pública, em que se recebem contribuições por escrito, é obrigatória para a minuta. A audiência pública é reunião que a agência pode convocar, quando a matéria for relevante.",
+  "pegadinha": "Os dois instrumentos existem, mas foram invertidos.",
+  "conhecimento": "Minuta de ato normativo: consulta obrigatória e audiência facultativa (Lei 13.848/2019).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-03",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "limite do poder normativo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma detalha ou se cria algo sem apoio na lei.",
+  "enunciado": "A agência reguladora pode detalhar, em norma técnica, obrigações do setor regulado dentro dos parâmetros fixados em lei, mas não criar, sem base legal, infração administrativa e sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei delega à agência o poder de editar normas técnicas. Esse poder tem limites: é preciso haver parâmetro prévio em lei. Punição sem previsão legal ofende o princípio da legalidade.",
+  "pegadinha": "Achar que a autonomia técnica substitui a lei.",
+  "conhecimento": "Poder normativo da agência: técnico e dentro da lei; sanção precisa de base legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-04",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "ato de qualificação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a entidade está nascendo ou só recebendo um título.",
+  "enunciado": "Aprovados o plano estratégico de reestruturação e o contrato de gestão, a autarquia federal só adquire a qualificação de agência executiva com a edição de lei específica de iniciativa do Presidente da República.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois requisitos estão certos. O ato que confere a qualificação, porém, é decreto do Presidente da República, e não lei. A lei específica serve para criar a autarquia, que já existe.",
+  "pegadinha": "Levar a exigência de lei, própria da criação, para a qualificação.",
+  "conhecimento": "Agência executiva: plano + contrato de gestão + decreto presidencial (Lei 9.649/1998, art. 51).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-05",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "duas condições na mesma entidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se cada termo fala da função ou do título.",
+  "enunciado": "A condição de agência reguladora não impede a entidade de ser qualificada também como agência executiva, pois a primeira diz respeito à função de regular e a segunda é título ligado à melhoria da gestão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A agência reguladora é uma autarquia de regime especial. A agência executiva é uma qualificação que autarquias e fundações podem receber. Como são planos diferentes, uma mesma entidade pode reunir as duas condições.",
+  "pegadinha": "Tratar os dois conceitos como categorias que se excluem.",
+  "conhecimento": "Reguladora: tipo de atuação. Executiva: qualificação por desempenho. Podem coexistir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-06",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "perda do mandato",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “só” e completar a lista.",
+  "enunciado": "O dirigente de agência reguladora federal só perde o mandato por renúncia ou por condenação judicial transitada em julgado, garantia que o protege de decisões tomadas na esfera administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Faltam duas hipóteses. O mandato também se perde por condenação em processo administrativo disciplinar e por violação das proibições legais do cargo. Logo, uma decisão administrativa pode, sim, levar à perda.",
+  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas a lista está incompleta.",
+  "conhecimento": "Perda do mandato: renúncia, sentença definitiva, processo disciplinar e violação de vedação legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-07",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "revisão pelo ministério",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a situação é a regra ou a exceção.",
+  "enunciado": "Em regra, a decisão da agência reguladora é definitiva na esfera administrativa, admitindo-se, de forma excepcional, recurso hierárquico impróprio quando ela ultrapassa os limites de sua competência legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A agência não é subordinada ao ministério. Por isso suas decisões não são revistas por ele no dia a dia. O entendimento da advocacia pública federal admite a revisão em casos excepcionais, como o excesso de competência.",
+  "pegadinha": "Ler a autonomia como impossibilidade total de revisão.",
+  "conhecimento": "Recurso hierárquico impróprio contra agência: só em casos excepcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-08",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "parlamentar licenciado",
+  "dificuldade": 5,
+  "raciocinio": "Procurar se a lei tratou dos licenciados.",
+  "enunciado": "É vedada a indicação de titular de mandato legislativo para a diretoria de agência reguladora federal, impedimento que cessa se ele se licenciar do mandato antes de ser indicado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei proíbe a indicação de quem exerce mandato no Legislativo, de ministros, de secretários e de dirigentes de partido, ainda que licenciados. A licença não resolve o impedimento. O objetivo é afastar a influência política.",
+  "pegadinha": "A licença costuma resolver impedimentos, mas aqui a lei disse o contrário.",
+  "conhecimento": "Vedação a parlamentar e dirigente de partido vale mesmo com licença (Lei 9.986/2000, art. 8º-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-09",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "processo sancionador público",
+  "dificuldade": 5,
+  "raciocinio": "Partir da publicidade como regra.",
+  "enunciado": "O processo sancionador aberto por agência reguladora contra concessionária é público, em regra, antes mesmo da decisão final, ressalvadas as hipóteses legais de sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF afastou a ideia de que esses processos corram em sigilo até o fim. A publicidade é a regra na administração. O sigilo só cabe quando a lei o prevê, como para proteger dado empresarial.",
+  "pegadinha": "Achar que o processo só se torna público depois da punição.",
+  "conhecimento": "Processo sancionador das agências: público em todas as fases, salvo sigilo legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-10",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "dispensa em dobro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem a lei cita.",
+  "enunciado": "O dobro do limite de valor para a dispensa de licitação aplica-se às agências reguladoras, em razão do regime especial, e às autarquias e fundações qualificadas como agências executivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.133/2021 dá esse benefício às agências executivas e aos consórcios públicos. As agências reguladoras não estão na regra. O regime especial delas trata de autonomia e mandato, e não de licitação.",
+  "pegadinha": "Confundir agência reguladora com agência executiva.",
+  "conhecimento": "Limite em dobro: agência executiva e consórcio público, e não agência reguladora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-11",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "ajustamento de conduta",
+  "dificuldade": 5,
+  "raciocinio": "Delimitar a quais fatos a suspensão se refere.",
+  "enunciado": "Firmado termo de ajustamento de conduta entre a agência reguladora e a empresa regulada, fica suspensa, enquanto ele vigorar, a aplicação de sanção administrativa pelos fatos que lhe deram causa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.848/2019 autoriza as agências a celebrar esse termo. Durante a vigência, a agência não aplica sanção pelos mesmos fatos. A suspensão não alcança fatos novos nem sanções de outros órgãos.",
+  "pegadinha": "Achar que o termo apaga a infração ou vale para qualquer fato.",
+  "conhecimento": "Termo de ajustamento com a agência: suspende as sanções dela pelos mesmos fatos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-12",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "base constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que são apenas dois.",
+  "enunciado": "A Constituição Federal prevê de forma expressa a existência de órgão regulador para os setores de telecomunicações, de petróleo e de energia elétrica, razão pela qual essas agências não podem ser extintas por lei ordinária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição cita o órgão regulador só para telecomunicações e petróleo. A agência de energia elétrica tem base apenas na lei que a criou. O item acrescentou um setor à lista constitucional.",
+  "pegadinha": "Dois setores estão corretos, e o terceiro foi acrescentado.",
+  "conhecimento": "Órgão regulador na Constituição: telecomunicações (art. 21, XI) e petróleo (art. 177, § 2º, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-13",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Autarquias e fundações",
+  "subassunto": "imóvel alugado de autarquia",
+  "dificuldade": 5,
+  "raciocinio": "Ver para onde vai o valor do aluguel.",
+  "enunciado": "O imóvel de autarquia alugado a particular conserva a imunidade ao imposto predial, desde que o valor do aluguel seja aplicado nas finalidades da entidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A imunidade protege o patrimônio ligado às finalidades da autarquia. O STF a estende ao imóvel alugado, se a renda for usada nessas finalidades. O que importa é o destino do dinheiro, e não quem ocupa o imóvel.",
+  "pegadinha": "Achar que o uso por particular afasta sozinho a imunidade.",
+  "conhecimento": "Imóvel alugado mantém a imunidade se o aluguel for aplicado nos fins da entidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-14",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Autarquias e fundações",
+  "subassunto": "dívidas dos conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a prerrogativa foi afastada pelo STF.",
+  "enunciado": "Por terem natureza de autarquia, os conselhos de fiscalização profissional submetem-se ao controle do TCU e pagam suas dívidas judiciais pelo regime de precatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O controle pelo TCU está certo. Mas o STF decidiu que os conselhos não pagam suas dívidas por precatório. Eles têm receita própria e não estão no orçamento público, por isso a execução é comum.",
+  "pegadinha": "Aplicar aos conselhos todas as prerrogativas das demais autarquias.",
+  "conhecimento": "Conselhos profissionais: autarquias fiscalizadas pelo TCU, mas sem precatório (RE 938.837).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-15",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Elementos e vícios do ato administrativo",
+  "subassunto": "remoção como punição",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar qual foi o objetivo real da autoridade.",
+  "enunciado": "A remoção de servidor usada para puni-lo é nula por desvio de finalidade, ainda que a autoridade seja competente e haja carência de pessoal na unidade de destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A remoção serve para organizar o serviço, e não para castigar. Usá-la como punição desvia o ato do fim previsto em lei. A competência da autoridade e a falta de pessoal no destino não corrigem esse vício.",
+  "pegadinha": "A carência de pessoal parece justificar o ato.",
+  "conhecimento": "Desvio de finalidade: autoridade competente, mas com fim diferente do previsto em lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-16",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Elementos e vícios do ato administrativo",
+  "subassunto": "autoria do ato delegado",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem praticou o ato.",
+  "enunciado": "No processo administrativo federal, a decisão adotada por delegação considera-se editada pelo delegante, pois a delegação não lhe retira a titularidade da competência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A delegação não transfere a titularidade, e isso está certo. Mas a decisão se considera editada pelo delegado, que foi quem decidiu. Ele deve mencionar essa condição no ato e responde pelo que assinou.",
+  "pegadinha": "A justificativa é verdadeira, mas não leva à conclusão do item.",
+  "conhecimento": "Ato por delegação: considera-se editado pelo delegado (Lei 9.784/1999, art. 14, § 3º).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-08-1-01",
   "materia": "transito",
   "aula": "transito-02",
@@ -5270,686 +5950,6 @@ export const FX_07: QuestaoCurso[] = [
   "explicacao": "Na frente, o art. 136, V, aceita luz branca, fosca ou amarela, no alto e nas pontas. Atrás, no alto, a luz tem de ser vermelha. O veículo do item cumpre as duas partes.",
   "pegadinha": "Achar que na frente só vale a luz branca.",
   "conhecimento": "Lanternas do escolar: branca, fosca ou amarela na frente; vermelha atrás (art. 136, V).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-13",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "local da autorização",
-  "dificuldade": 5,
-  "raciocinio": "Conferir onde a lei manda afixar.",
-  "enunciado": "A autorização do veículo escolar deve conter a lotação permitida e ser afixada na parte externa da carroçaria, em local visível, de modo a permitir a conferência pelos pais e pela fiscalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 137 manda afixar a autorização na parte interna do veículo, em local visível, com a lotação permitida. A exigência de visibilidade e a lotação estão certas. O erro está em colocar o documento do lado de fora.",
-  "pegadinha": "A justificativa da conferência pelos pais faz o lado externo parecer lógico.",
-  "conhecimento": "Autorização do escolar: parte interna, local visível, com a lotação (art. 137).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-14",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "tacógrafo e cintos",
-  "dificuldade": 5,
-  "raciocinio": "Verificar cada requisito separadamente.",
-  "enunciado": "Está irregular o veículo escolar que, embora tenha cintos em número igual à lotação, possua registrador de velocidade e tempo cujos dados possam ser modificados pelo condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 136 exige os cintos em número igual à lotação e também o registrador instantâneo inalterável. Inalterável quer dizer que ninguém pode mudar os dados gravados. Cumprir um requisito não compensa a falta do outro.",
-  "pegadinha": "Parar a leitura nos cintos, que estão corretos.",
-  "conhecimento": "Registrador do escolar: instantâneo e inalterável, de velocidade e tempo (art. 136, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-15",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "gravíssimas em datas diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Contar só as infrações dos últimos 12 meses.",
-  "enunciado": "Um condutor de escolares que cometeu uma infração gravíssima há quatorze meses e outra há três meses não está impedido, só por essas infrações, de continuar na atividade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 138, IV, proíbe mais de uma gravíssima nos últimos 12 meses. A infração de 14 meses atrás ficou fora dessa conta. Sobra apenas uma dentro do período, e uma só não impede.",
-  "pegadinha": "Somar as duas gravíssimas sem olhar as datas.",
-  "conhecimento": "Escolar: impedimento só com mais de uma gravíssima nos últimos 12 meses (art. 138, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-16",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "idade para o mototáxi",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os quatro requisitos, um por um.",
-  "enunciado": "Aos vinte anos de idade, habilitado há dois anos na categoria A, aprovado em curso especializado e vestido com colete retrorrefletivo, o condutor preenche os requisitos legais para atuar como mototaxista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 12.009/2009 exige 21 anos completos, além de dois anos de habilitação na categoria, curso especializado e colete com dispositivos retrorrefletivos. O condutor cumpre os outros requisitos. Falta a idade.",
-  "pegadinha": "Dois anos de categoria A parecem bastar, mas a idade é requisito à parte.",
-  "conhecimento": "Mototaxista e motofretista: 21 anos completos e 2 anos na categoria (Lei 12.009/2009, art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-17",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "tempo na categoria",
-  "dificuldade": 5,
-  "raciocinio": "Ver em qual categoria o tempo é contado.",
-  "enunciado": "Habilitada há dez anos na categoria B e há dezoito meses na categoria A, uma condutora de trinta anos ainda não cumpre o tempo de habilitação exigido para o exercício do motofrete.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os dois anos exigidos pela Lei 12.009/2009 são contados na categoria da motocicleta. Ela tem só 18 meses na categoria A. Os dez anos dirigindo carro não entram nessa conta.",
-  "pegadinha": "Usar o tempo total de CNH em vez do tempo na categoria A.",
-  "conhecimento": "Motofrete: 2 anos de habilitação na própria categoria (Lei 12.009/2009, art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-18",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "equipamentos trocados",
-  "dificuldade": 5,
-  "raciocinio": "Ligar cada equipamento à sua função.",
-  "enunciado": "No motofrete, o aparador de linha é fixado no chassi e protege o motor e a perna do condutor em caso de tombamento, enquanto o protetor de motor evita lesões provocadas por linha esticada sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As funções foram trocadas. O protetor de motor, o mata-cachorro, vai no chassi e protege o motor e a perna no tombamento. O aparador de linha, a antena corta-pipas, protege contra a linha de pipa.",
-  "pegadinha": "Os dois equipamentos existem na lei, e só as funções estão invertidas.",
-  "conhecimento": "Protetor de motor: tombamento. Aparador de linha: linha de pipa (art. 139-A, II e III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-19",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "gasolina com side-car",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que a exceção alcança.",
-  "enunciado": "O uso de side-car não autoriza o motofretista a transportar galão de gasolina, pois a ressalva do CTB à proibição de produtos inflamáveis e de galões alcança apenas o gás de cozinha e a água mineral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 139-A, § 2º, proíbe combustíveis, inflamáveis, tóxicos e galões no motofrete. A exceção é curta: gás de cozinha e galões de água mineral, com side-car. Gasolina não está nela, com ou sem side-car.",
-  "pegadinha": "Achar que o side-car torna seguro qualquer produto.",
-  "conhecimento": "Side-car libera só gás de cozinha e galões de água mineral (art. 139-A, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-20",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "exigências locais",
-  "dificuldade": 5,
-  "raciocinio": "Comparar os arts. 139 e 139-B.",
-  "enunciado": "Estados e Municípios podem aplicar ao motofrete as exigências de seus próprios regulamentos, possibilidade que o CTB não reconhece aos Municípios quanto ao transporte de escolares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está no art. 139-B. Mas o art. 139 diz o mesmo para o transporte de escolares: as regras do CTB não tiram a competência municipal de aplicar as exigências dos seus regulamentos. O Município pode exigir mais nos dois casos.",
-  "pegadinha": "A regra do motofrete está certa e faz parecer que só vale para ele.",
-  "conhecimento": "O Município pode ter exigências próprias para escolares (art. 139) e para motofrete (art. 139-B).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-21",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "automóvel com reboque",
-  "dificuldade": 5,
-  "raciocinio": "Olhar o peso e a quantidade de reboques.",
-  "enunciado": "Respeitada a capacidade máxima de tração, o condutor da categoria B pode dirigir automóvel que puxa um único reboque de 2.000 kg de peso bruto total, sem necessidade de habilitar-se na categoria E.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 143, § 4º, permite isso aos condutores das categorias B, C e D. A unidade que puxa tem de caber na categoria do condutor. O reboque precisa ter menos de 6.000 kg de peso bruto total e lotação de até 8 lugares.",
-  "pegadinha": "Achar que qualquer reboque exige a categoria E.",
-  "conhecimento": "Reboque único com menos de 6.000 kg de PBT: vale a categoria da unidade que puxa (art. 143, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-22",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "duas unidades tracionadas",
-  "dificuldade": 5,
-  "raciocinio": "Contar os reboques antes de olhar o peso.",
-  "enunciado": "O condutor da categoria C pode dirigir combinação formada por caminhão e dois reboques, desde que a soma do peso bruto total das unidades tracionadas seja inferior a 6.000 kg.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com mais de uma unidade tracionada, o art. 143, § 3º, exige a categoria E. A lei diz que isso independe do peso bruto total e da capacidade de tração. O limite de 6.000 kg só interessa quando há um único reboque.",
-  "pegadinha": "Usar o limite de 6.000 kg, que é da combinação com um só reboque.",
-  "conhecimento": "Mais de uma unidade tracionada: sempre categoria E (art. 143, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-23",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "trator agrícola na via",
-  "dificuldade": 5,
-  "raciocinio": "Separar o tipo de trator e o serviço que ele faz.",
-  "enunciado": "Na via pública, o condutor da categoria B pode dirigir trator de roda, mas não trator de esteira empregado em obra de terraplenagem, que exige habilitação nas categorias C, D ou E.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 144 exige C, D ou E para tratores e máquinas de obra. O parágrafo único abre exceção para o trator de roda e para as máquinas de trabalho agrícola, que também aceitam a categoria B. O trator de esteira em terraplenagem não entra na exceção.",
-  "pegadinha": "Aplicar a exceção do trator de roda a todos os tratores.",
-  "conhecimento": "Trator de roda e máquina agrícola: também na B; demais tratores e máquinas de obra: C, D ou E (art. 144).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-24",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "motor-casa na categoria B",
-  "dificuldade": 5,
-  "raciocinio": "Identificar a espécie do veículo antes de aplicar o limite.",
-  "enunciado": "O condutor da categoria B que dirige motor-casa de 5.000 kg, com lotação de cinco lugares, conduz veículo de categoria diferente da sua, porque o limite dessa categoria é de 3.500 kg de peso bruto total.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite de 3.500 kg é a regra geral da categoria B. Para o motor-casa, o art. 143, § 2º, traz uma regra especial, que vai até 6.000 kg. O veículo do item está dentro desse limite.",
-  "pegadinha": "O limite geral de 3.500 kg está certo, mas não é o que vale para o motor-casa.",
-  "conhecimento": "Categoria B: motor-casa de até 6.000 kg (art. 143, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-25",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "condução de ambulância",
-  "dificuldade": 5,
-  "raciocinio": "Notar que o art. 145-A acrescenta, e não substitui.",
-  "enunciado": "Além dos requisitos comuns à condução de veículos de emergência, quem conduz ambulância deve comprovar treinamento especializado e reciclagem em cursos específicos a cada cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 145 traz os requisitos gerais, como idade e curso especializado. O art. 145-A soma outros dois para a ambulância: treinamento especializado e reciclagem a cada 5 anos. Os requisitos se acumulam.",
-  "pegadinha": "Achar que o curso feito uma vez vale para sempre.",
-  "conhecimento": "Ambulância: requisitos do art. 145, mais treinamento e reciclagem a cada 5 anos (art. 145-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-26",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "autorização para ciclomotor",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o veículo tem motor.",
-  "enunciado": "Compete aos Municípios conceder a autorização para conduzir veículos de propulsão humana e de tração animal, bem como regulamentar a autorização para conduzir ciclomotores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A bicicleta e a carroça ficam mesmo com os Municípios, pelo art. 141, § 1º. Já a autorização para conduzir ciclomotores é regulamentada pelo Contran. O ciclomotor tem motor e segue a regra nacional.",
-  "pegadinha": "Pôr o ciclomotor junto com a bicicleta por ser um veículo pequeno.",
-  "conhecimento": "Propulsão humana e tração animal: Município; ciclomotor: regras do Contran (art. 141).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-01",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "cegonha dentro de todos os limites",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as quatro medidas, uma a uma.",
-  "enunciado": "Uma combinação articulada para transporte de automóveis com 22,00 m de comprimento, 17,00 m entre os eixos extremos, 2,60 m de largura e 4,65 m de altura circula regularmente sem autorização especial de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Até 4,70 m de altura, a cegonha não precisa de autorização especial, desde que respeite a largura e o comprimento da resolução. Ela tem menos de 23,00 m, menos de 18,00 m entre os eixos extremos e a largura exata de 2,60 m. Tudo está dentro do permitido.",
-  "pegadinha": "Aplicar à cegonha a altura geral de 4,40 m.",
-  "conhecimento": "Cegonha de até 4,70 m de altura, com largura e comprimento nos limites, dispensa AET (Res. 735/2018).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-02",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "eixos extremos no veículo com reboque",
-  "dificuldade": 5,
-  "raciocinio": "Ver a que tipo de veículo a condição se refere.",
-  "enunciado": "Na combinação para transporte de veículos formada por caminhão e reboque, o comprimento de até 23,00 m está condicionado, como no veículo articulado, à distância máxima de 18,00 m entre os eixos extremos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite de 18,00 m entre os eixos extremos foi escrito para o veículo articulado. Para o veículo com reboque, a resolução fixa só o comprimento total de até 23,00 m. O item estendeu a condição a quem não a tem.",
-  "pegadinha": "Os números estão certos, e o erro está em igualar os dois tipos de veículo.",
-  "conhecimento": "Articulado: até 23,00 m, com até 18,00 m entre eixos extremos. Com reboque: até 23,00 m.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-03",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "altura do caminhão-baú",
-  "dificuldade": 5,
-  "raciocinio": "Identificar primeiro o tipo de veículo.",
-  "enunciado": "Um caminhão-baú comum, com 4,60 m de altura, dispensa autorização especial de trânsito, pois a altura livre de autorização é de 4,70 m para os veículos de carga em geral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os 4,70 m são uma regra própria das combinações que transportam veículos. Para os demais veículos, o limite geral da Resolução 882/2021 é de 4,40 m. O caminhão-baú do item passou desse limite.",
-  "pegadinha": "Usar a regra especial da cegonha para qualquer caminhão.",
-  "conhecimento": "Altura sem AET: 4,40 m na regra geral; 4,70 m na cegonha.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-04",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "medição do comprimento",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a medida considera os dois andares.",
-  "enunciado": "O comprimento da combinação para transporte de veículos é medido do para-choque dianteiro à extremidade traseira da carroceria, considerados os planos inferior e superior, de modo que a plataforma de cima também entra na medida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cegonha tem dois andares, e o de cima pode avançar mais que o de baixo. Por isso a resolução manda considerar os dois planos. Vale o ponto mais distante, e não só a base do veículo.",
-  "pegadinha": "Medir apenas o chassi ou a plataforma inferior.",
-  "conhecimento": "Comprimento da cegonha: do para-choque dianteiro à traseira da carroceria, nos dois planos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-05",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "altura acima do teto",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a altura com o limite máximo, e não só com o de dispensa.",
-  "enunciado": "O conjunto carregado com 5,00 m de altura pode circular com autorização especial de trânsito, desde que o órgão executivo rodoviário com circunscrição sobre a via delibere, em caráter excepcional, pela admissão dessa altura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução permite que o órgão rodoviário admita altura maior, mas só até 4,95 m com a carga. Esse é o teto da cegonha. Com 5,00 m, a combinação não atende à norma, e a autorização não pode ser concedida.",
-  "pegadinha": "A menção à decisão do órgão rodoviário faz parecer que não há teto.",
-  "conhecimento": "Altura máxima da cegonha carregada: 4,95 m, a critério do órgão executivo rodoviário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-06",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "largura de 3,00 m",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que está sendo transportado.",
-  "enunciado": "A largura de até 3,00 m admitida pela Resolução Contran 735/2018 decorre do tipo de veículo transportado, e não do tipo de combinação, razão pela qual pode beneficiar tanto a CTV quanto a CTVP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra é de 2,60 m de largura. Os 3,00 m valem quando a carga são ônibus, chassis de ônibus ou caminhões. A resolução não separa CTV de CTVP nesse ponto.",
-  "pegadinha": "Achar que a largura maior é exclusiva de uma das combinações.",
-  "conhecimento": "Largura de até 3,00 m: transporte de ônibus, chassis de ônibus e caminhões, em CTV ou CTVP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-07",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "espaço da carga na CTVP",
-  "dificuldade": 5,
-  "raciocinio": "Separar a medida da carga da medida da combinação.",
-  "enunciado": "Na CTVP, o espaço ocupado pelas peças e pelos componentes transportados limita-se a 10,00 m de comprimento, 2,60 m de largura e 2,25 m de altura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O comprimento e a altura estão certos. A largura máxima dessa carga é de 2,40 m. Os 2,60 m são o limite de largura da própria combinação, e não do espaço das peças.",
-  "pegadinha": "Trocar a largura da carga pela largura do veículo.",
-  "conhecimento": "Carga da CTVP: 10,00 m × 2,40 m × 2,25 m (Res. 735/2018, art. 12).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-08",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "combinação de 19,80 m",
-  "dificuldade": 5,
-  "raciocinio": "Reparar na diferença entre “igual a” e “superior a”.",
-  "enunciado": "Uma combinação para transporte de veículos com exatos 19,80 m de comprimento não precisa da sinalização especial na traseira exigida das mais longas, mas deve ter lanternas laterais em intervalos de no máximo 3,00 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização especial traseira é exigida só quando o comprimento passa de 19,80 m. Com a medida exata, ela ainda não é obrigatória. Já as lanternas laterais são exigidas sem essa condição de comprimento.",
-  "pegadinha": "Incluir os 19,80 m exatos na regra do “superior a”.",
-  "conhecimento": "Sinalização especial traseira: acima de 19,80 m. Lanternas laterais: a cada 3,00 m, no máximo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-09",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "comprimento do caminhão simples",
-  "dificuldade": 5,
-  "raciocinio": "Comparar cada medida com o seu limite.",
-  "enunciado": "Um caminhão não articulado com 14,50 m de comprimento, 2,60 m de largura e 4,40 m de altura excede um dos limites gerais de dimensões fixados pelo Contran, embora respeite os outros dois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os limites gerais são largura de 2,60 m, altura de 4,40 m e comprimento de 14,00 m para o veículo não articulado. Largura e altura estão no limite exato, o que é permitido. O comprimento passou em meio metro.",
-  "pegadinha": "Achar que medida igual ao limite já é excesso e contar três irregularidades.",
-  "conhecimento": "Veículo não articulado: até 14,00 m; largura 2,60 m; altura 4,40 m (Res. 882/2021).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-10",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "balanço traseiro do ônibus",
-  "dificuldade": 5,
-  "raciocinio": "Identificar a posição do motor e depois fazer a conta.",
-  "enunciado": "Um ônibus com motor traseiro e 6,00 m de distância entre os eixos pode ter balanço traseiro de 4,00 m, medida inferior ao limite que a norma do Contran estabelece para esse tipo de veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No ônibus com motor traseiro, o balanço vai até 62% da distância entre os eixos. A conta é 0,62 × 6,00 m = 3,72 m. Os 4,00 m passam desse limite. Só caberiam em ônibus com motor dianteiro, em que o limite é de 71%, ou 4,26 m.",
-  "pegadinha": "Usar o percentual de 71%, que é do motor dianteiro.",
-  "conhecimento": "Balanço traseiro de passageiros: motor traseiro 62%, central 66%, dianteiro 71%.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-11",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "ônibus de quinze metros",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o CTB tem regra própria para o chassi 8x2.",
-  "enunciado": "O CTB permite a fabricação de veículo de transporte de passageiros com até quinze metros de comprimento, desde que na configuração de chassi 8x2.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 100, § 3º, traz essa permissão para veículos de passageiros. Ela depende da configuração de chassi 8x2, que tem quatro eixos. É uma medida maior que os 14,00 m do veículo não articulado comum.",
-  "pegadinha": "Achar que os 14,00 m valem sem exceção.",
-  "conhecimento": "Veículo de passageiros de até 15 m: chassi 8x2 (CTB, art. 100, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-12",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "autorização para guindaste",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual é o veículo antes de pensar no prazo.",
-  "enunciado": "A autorização especial de trânsito para guindaste autopropelido pode ser concedida com prazo de seis meses, ao passo que a da combinação para transporte de veículos pode ter validade de até um ano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas regras diferentes. O art. 101, § 3º, do CTB fixa seis meses para guindastes autopropelidos ou sobre caminhões. Já a Resolução 735/2018 permite até um ano para as cegonhas.",
-  "pegadinha": "Aplicar o mesmo prazo a todas as autorizações especiais.",
-  "conhecimento": "AET: guindaste, 6 meses (CTB, art. 101, § 3º); cegonha, até 1 ano (Res. 735/2018).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-13",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "quem decide a dispensa",
-  "dificuldade": 5,
-  "raciocinio": "Separar quem fiscaliza de quem administra a via.",
-  "enunciado": "Em rodovia federal, cabe à Polícia Rodoviária Federal deliberar pela dispensa da autorização especial de trânsito da combinação para transporte de veículos com altura entre 4,71 m e 4,95 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Essa decisão é dos órgãos executivos rodoviários, como a autarquia federal que cuida das rodovias. A PRF fiscaliza se a combinação está regular. Ela não decide sobre a dispensa da autorização.",
-  "pegadinha": "Por ser rodovia federal, parece que tudo cabe à PRF.",
-  "conhecimento": "Dispensa de AET entre 4,71 m e 4,95 m: a critério do órgão executivo rodoviário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-14",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "alcance da dispensa por altura",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as outras medidas depois da altura.",
-  "enunciado": "Com altura de 4,60 m, a combinação para transporte de veículos fica dispensada da autorização especial de trânsito, ainda que seu comprimento total seja de 23,50 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A dispensa até 4,70 m de altura tem condição: a largura e o comprimento também precisam respeitar a resolução. O comprimento máximo da cegonha é de 23,00 m. Com 23,50 m, a dispensa não se aplica, nem a norma é atendida.",
-  "pegadinha": "Olhar só a altura, que está correta.",
-  "conhecimento": "Dispensa por altura exige também largura e comprimento dentro do art. 3º da Res. 735/2018.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-15",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "noite em pista dupla",
-  "dificuldade": 5,
-  "raciocinio": "Ver o tipo de pista antes de olhar a carga.",
-  "enunciado": "À noite, uma combinação para transporte de veículos com 22,00 m, carregada nas duas plataformas, pode trafegar em rodovia de pista dupla que tenha separador físico e duas faixas de circulação em cada sentido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Acima de 19,80 m, a regra é circular do amanhecer ao pôr do sol. Há exceção para a pista dupla com separador físico e duas ou mais faixas no mesmo sentido. Nessa situação, a resolução não limita a carga à plataforma inferior.",
-  "pegadinha": "Levar para a pista dupla a exigência de carga só embaixo, que é da pista simples.",
-  "conhecimento": "De 19,80 m a 23,00 m à noite: pista dupla, separador físico e 2 ou mais faixas por sentido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-16",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "requisitos da pista dupla",
-  "dificuldade": 5,
-  "raciocinio": "Contar os requisitos da exceção.",
-  "enunciado": "Para o trânsito noturno de combinação para transporte de veículos com 21,00 m de comprimento, basta que a rodovia tenha pista dupla com separador físico, independentemente do número de faixas em cada sentido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os requisitos se somam: pista dupla, separador físico e duas ou mais faixas no mesmo sentido. Se houver uma só faixa por sentido, falta um deles. O item trocou essa exigência por “independentemente”.",
-  "pegadinha": "Dois dos três requisitos estão certos, e o terceiro foi dispensado.",
-  "conhecimento": "Noite acima de 19,80 m: o número de faixas por sentido também conta (duas ou mais).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-17",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "velocidade das combinações menores",
-  "dificuldade": 5,
-  "raciocinio": "Ver exatamente o que a exceção libera.",
-  "enunciado": "As combinações para transporte de veículos com até 19,80 m de comprimento não se sujeitam à restrição de horário nem ao limite de 80 km/h, ambos impostos só às combinações de comprimento superior.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução afasta dessas combinações só a restrição de horário. O limite de 80 km/h continua valendo para todas. Se a placa da via indicar velocidade menor, vale a placa.",
-  "pegadinha": "A liberação do horário está certa, e a da velocidade foi acrescentada.",
-  "conhecimento": "Até 19,80 m: sem restrição de horário, mas com máxima de 80 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-18",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "troca do caminhão-trator",
-  "dificuldade": 5,
-  "raciocinio": "Notar o limite “exclusivamente”.",
-  "enunciado": "Se uma pane impedir o uso do caminhão-trator de combinação articulada para transporte de veículos, admite-se sua substituição por outro, mas exclusivamente para completar a viagem em curso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autorização é dada para um conjunto determinado. Por isso a troca do caminhão-trator é exceção. A resolução a permite em caso de pane ou de outro evento que impeça o uso, e só até o fim daquela viagem.",
-  "pegadinha": "Achar que o novo caminhão-trator pode ficar no conjunto de vez.",
-  "conhecimento": "Troca do caminhão-trator: só por evento que impeça o uso e só para completar a viagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-19",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "paletes e racks",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a norma diz “paletes” ou “paletes ou racks”.",
-  "enunciado": "A CTVP destina-se ao transporte de veículos acabados e de cargas unitizadas, estas necessariamente sobre paletes, vedado o uso de racks, que são próprios da CTV.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A CTVP leva veículos acabados e cargas unitizadas sobre paletes ou sobre racks. As duas formas são aceitas. A CTV é a combinação feita para veículos e chassis.",
-  "pegadinha": "O conceito começa certo e erra ao proibir os racks.",
-  "conhecimento": "CTVP: veículos acabados mais carga em paletes ou racks. CTV: veículos e chassis.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-20",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "cinta frouxa e corda",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o equipamento existe e só está frouxo, ou se foi substituído.",
-  "enunciado": "Na fiscalização de uma cegonha, a cinta em bom estado, mas sem a tensão devida, caracteriza infração leve, enquanto o uso de corda no lugar do dispositivo de fixação caracteriza infração grave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A resolução separa as duas falhas. O dispositivo sem tensão cai no art. 169 do CTB, que é infração leve. Trocar o dispositivo por corda cai no art. 230, IX, que é infração grave, pois falta o equipamento exigido.",
-  "pegadinha": "Tratar toda falha de amarração como infração grave.",
-  "conhecimento": "Sem tensão: leve (art. 169). Corda no lugar da cinta: grave (art. 230, IX).",
   "origem": "inedita"
  }
 ];
