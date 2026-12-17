@@ -4124,6 +4124,1426 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-con-07-01",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Eleição presidencial",
+  "subassunto": "Maioria absoluta",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a maioria sobre os votos válidos.",
+  "enunciado": "No primeiro turno da eleição presidencial, de cada cem votos, quatro foram nulos, dois foram em branco e o candidato mais votado obteve 47. Nesse caso, haverá segundo turno no último domingo de outubro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 77, caput e §§ 2º e 3º, da Constituição exige maioria absoluta dos votos válidos. Excluídos os brancos e nulos, restam 94 votos em cada cem. Como 47 correspondem à metade exata, haverá segundo turno no último domingo de outubro.",
+  "pegadinha": "Metade exata não basta para eleger o candidato.",
+  "conhecimento": "A maioria absoluta exige mais da metade dos votos válidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-02",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Eleição presidencial",
+  "subassunto": "Desistência e empate",
+  "dificuldade": 5,
+  "raciocinio": "Reordene os candidatos que permaneceram na disputa.",
+  "enunciado": "Antes do segundo turno presidencial, o primeiro colocado desistiu. Se os dois candidatos que empataram em terceiro lugar forem os mais votados depois do segundo colocado, será convocado o mais idoso dos dois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com a saída do líder, o segundo colocado passa a liderar entre os que ficaram. Os dois seguintes passam a dividir a segunda posição. O art. 77, §§ 4º e 5º, da Constituição dá preferência ao mais idoso nesse empate.",
+  "pegadinha": "O desempate leva em conta a posição após a desistência.",
+  "conhecimento": "A idade decide o empate pela segunda vaga entre os remanescentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-03",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Exercício da Presidência",
+  "subassunto": "Ordem de substituição",
+  "dificuldade": 5,
+  "raciocinio": "Retire da sequência quem estiver impedido.",
+  "enunciado": "Durante impedimento temporário do presidente e do vice-presidente da República, o presidente da Câmara dos Deputados também ficou impedido. Nesse caso, o presidente do Supremo Tribunal Federal precede o do Senado Federal na substituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O primeiro chamado seria o presidente da Câmara. Se ele também estiver impedido, o art. 80 da Constituição dá precedência ao presidente do Senado sobre o do Supremo Tribunal Federal.",
+  "pegadinha": "A ausência do primeiro substituto não permite saltar o segundo.",
+  "conhecimento": "O presidente do Senado antecede o do Supremo Tribunal Federal na substituição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-04",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Atribuições presidenciais",
+  "subassunto": "Mensagem e contas anuais",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o ato devido na abertura da sessão do prazo para prestar contas.",
+  "enunciado": "O presidente da República deve remeter o plano de governo ao Congresso Nacional na abertura da sessão legislativa e prestar as contas do exercício anterior em até sessenta dias contados do encerramento daquele exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O plano acompanha a mensagem presidencial na abertura da sessão legislativa. Essa abertura também inicia a contagem dos sessenta dias para prestar contas, conforme o art. 84, XI e XXIV, da Constituição.",
+  "pegadinha": "O prazo está correto, mas o evento que inicia a contagem foi trocado.",
+  "conhecimento": "O prazo para prestar contas começa com a abertura da sessão legislativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-05",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Atribuições presidenciais",
+  "subassunto": "Mobilização nacional",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quando ocorreu a agressão e se a mobilização pode ser parcial.",
+  "enunciado": "Em caso de agressão estrangeira ocorrida no intervalo das sessões legislativas, o presidente da República pode decretar a mobilização nacional apenas em parte, sujeitando o ato a referendo posterior do Congresso Nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 84, XIX, da Constituição admite mobilização total ou parcial. Se a agressão ocorrer entre as sessões legislativas, o Congresso pode confirmar a medida depois de decretada.",
+  "pegadinha": "A possibilidade de confirmação posterior também alcança a mobilização parcial.",
+  "conhecimento": "A mobilização segue as mesmas condições constitucionais da declaração de guerra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-06",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Atribuições presidenciais",
+  "subassunto": "Calamidade pública nacional",
+  "dificuldade": 5,
+  "raciocinio": "Compare a atuação presidencial na intervenção e na calamidade nacional.",
+  "enunciado": "Assim como na intervenção federal, compete ao presidente da República decretar o estado de calamidade pública de âmbito nacional, submetendo a decretação a referendo do Congresso Nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O presidente decreta e executa a intervenção federal. Na calamidade pública de âmbito nacional, cabe a ele propor a decretação ao Congresso, conforme o art. 84, X e XXVIII, da Constituição.",
+  "pegadinha": "A proposta presidencial foi substituída por um decreto sujeito a confirmação.",
+  "conhecimento": "Na calamidade nacional, o presidente apresenta a proposta ao Congresso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-07",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Crimes de responsabilidade",
+  "subassunto": "Competência legislativa",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a competência para definir os crimes alcança também o rito.",
+  "enunciado": "A competência legislativa privativa da União para definir crimes de responsabilidade alcança também as normas de processo e julgamento, ainda que caiba ao Senado Federal julgar o presidente da República por tais crimes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 46 reserva à União a legislação sobre as condutas e o rito. O art. 85, parágrafo único, da Constituição prevê lei especial para essas matérias. Ao Senado cabe julgar o presidente, conforme o art. 86.",
+  "pegadinha": "A competência para julgar não se confunde com a de legislar sobre o julgamento.",
+  "conhecimento": "A União legisla privativamente sobre a definição e o rito dos crimes de responsabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-08",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Crimes de responsabilidade",
+  "subassunto": "Lei orçamentária e suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Separe a admissão da acusação da instauração do processo.",
+  "enunciado": "Se dois terços da Câmara dos Deputados admitirem acusação de crime de responsabilidade contra o presidente da República por atentado à lei orçamentária, a suspensão das funções presidenciais terá início com essa deliberação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei orçamentária está protegida pelo art. 85, VI, da Constituição. A votação da Câmara admite a acusação. A suspensão só começa quando o Senado instaura o processo, conforme o art. 86, caput e § 1º, II.",
+  "pegadinha": "O quórum está correto, mas a suspensão foi antecipada.",
+  "conhecimento": "Em crime de responsabilidade, a instauração pelo Senado determina o afastamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-09",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade presidencial",
+  "subassunto": "Duração do afastamento",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o prazo da suspensão da duração do processo.",
+  "enunciado": "Instaurado pelo Senado Federal o processo por crime de responsabilidade, o presidente da República poderá voltar ao exercício do cargo sem absolvição se, decorridos cento e oitenta dias de afastamento, o julgamento ainda não tiver terminado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 86, § 2º, da Constituição limita a duração do afastamento. Encerrados os cento e oitenta dias sem conclusão do julgamento, o presidente retoma as funções e o processo continua.",
+  "pegadinha": "O retorno ao cargo pode ocorrer antes da decisão final.",
+  "conhecimento": "O fim da suspensão não encerra o processo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-10",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade presidencial",
+  "subassunto": "Prisão por infração comum",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a relação com o cargo altera a proteção contra prisão.",
+  "enunciado": "Em processo por infração penal comum ligada ao exercício da Presidência da República, o recebimento da denúncia pelo Supremo Tribunal Federal suspende as funções do presidente e afasta a vedação constitucional à sua prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O recebimento da denúncia suspende o exercício das funções presidenciais. A proteção contra prisão por infração comum permanece enquanto não houver sentença condenatória, conforme o art. 86, §§ 1º, I, e 3º, da Constituição.",
+  "pegadinha": "A suspensão das funções e a possibilidade de prisão têm marcos distintos.",
+  "conhecimento": "O recebimento da denúncia não equivale a uma condenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-11",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Conselhos presidenciais",
+  "subassunto": "Intervenção e estabilidade democrática",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o tema comum aos dois conselhos da atribuição específica.",
+  "enunciado": "A Constituição atribui aos dois conselhos presidenciais competência para opinar sobre intervenção federal e reserva ao Conselho de Defesa Nacional o pronunciamento sobre questões relevantes para a estabilidade das instituições democráticas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 90, II, da Constituição atribui esse pronunciamento ao Conselho da República. A intervenção federal consta das competências de ambos, conforme os arts. 90, I, e 91, § 1º, II.",
+  "pegadinha": "A defesa do Estado democrático pode levar à troca dos conselhos.",
+  "conhecimento": "O Conselho da República se pronuncia sobre a estabilidade das instituições democráticas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-07-12",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Conselhos presidenciais",
+  "subassunto": "Segurança territorial",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a proposta de critérios da manifestação sobre o uso concreto.",
+  "enunciado": "Mesmo fora da faixa de fronteira, cabe ao Conselho de Defesa Nacional propor critérios de utilização de área indispensável à segurança do território nacional e opinar sobre seu uso efetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 91, § 1º, III, da Constituição dá destaque à faixa de fronteira. A competência também alcança outras áreas indispensáveis à segurança territorial e inclui opinar sobre o uso concreto.",
+  "pegadinha": "O destaque dado à fronteira não cria limite geográfico exclusivo.",
+  "conhecimento": "A competência consultiva abrange as áreas indispensáveis à segurança territorial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-01",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Reorganização municipal",
+  "subassunto": "Consulta popular e prazo excepcional",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o ano da eleição e como se apura a vontade popular.",
+  "enunciado": "Para incorporar parte de um município a outro limítrofe do mesmo estado, admitia-se plebiscito único nas eleições gerais de 2026 com decreto legislativo convocatório aprovado 65 dias antes do pleito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A LC 230/2026, arts. 2º, parágrafo único, 4º e 7º, prevê consulta conjunta às duas populações. Em 2026, o prazo mínimo caiu de 90 para 60 dias. A antecedência de 65 dias bastava.",
+  "pegadinha": "Aplicar o prazo comum às eleições de 2026 muda o resultado.",
+  "conhecimento": "A exceção de 2026 alterou a antecedência mínima do decreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-02",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Laicidade",
+  "subassunto": "Oferta de ensino religioso",
+  "dificuldade": 5,
+  "raciocinio": "Separe a escolha do aluno da obrigação da escola.",
+  "enunciado": "Uma escola pública de ensino fundamental que ofereça ensino religioso exclusivamente no contraturno cumpre a exigência constitucional se preservar a matrícula facultativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 210, § 1º, da Constituição inclui a disciplina no horário normal. O aluno pode optar por não se matricular. Essa escolha não libera a escola para oferecer a disciplina só no contraturno.",
+  "pegadinha": "A faculdade de matrícula é do aluno.",
+  "conhecimento": "A disciplina integra o horário normal do ensino fundamental público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-03",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Competências da União",
+  "subassunto": "Permissão para radioisótopos",
+  "dificuldade": 5,
+  "raciocinio": "Compare as atividades permitidas conforme a finalidade.",
+  "enunciado": "A permissão para comercializar e utilizar radioisótopos em atividades industriais pode abranger também a sua produção industrial, nos mesmos termos previstos para a produção destinada ao uso médico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 21, XXIII, b e c, da Constituição distingue as finalidades. A permissão para fins industriais abrange comércio e uso. A produção aparece na previsão relativa à pesquisa e ao uso médicos.",
+  "pegadinha": "A autorização para produzir foi estendida à finalidade industrial.",
+  "conhecimento": "A finalidade determina quais atividades a permissão abrange.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-04",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Serviços públicos",
+  "subassunto": "Gás canalizado e transporte coletivo",
+  "dificuldade": 5,
+  "raciocinio": "Compare as modalidades de delegação previstas para os dois serviços.",
+  "enunciado": "A Constituição admite expressamente a permissão para o transporte coletivo municipal, mas, para a exploração estadual dos serviços locais de gás canalizado, prevê apenas a execução direta ou a concessão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 30, V, da Constituição admite que o município preste o serviço diretamente ou por concessão ou permissão. Para o gás canalizado, o art. 25, § 2º, prevê exploração direta pelo estado ou concessão.",
+  "pegadinha": "O caráter local dos dois serviços pode sugerir regras idênticas.",
+  "conhecimento": "A permissão consta expressamente da regra do transporte coletivo local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-05",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Bens estaduais e federais",
+  "subassunto": "Domínio das águas e do potencial hidráulico",
+  "dificuldade": 5,
+  "raciocinio": "Classifique separadamente o curso de água e seu potencial energético.",
+  "enunciado": "Em trecho de rio de domínio estadual situado integralmente em um município, o potencial de energia hidráulica pertence à União, ainda que o aproveitamento se destine exclusivamente ao abastecimento local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 26, I, da Constituição inclui águas entre os bens estaduais. Já o art. 20, VIII, atribui à União os potenciais de energia hidráulica. O destino da energia não altera essa titularidade.",
+  "pegadinha": "O domínio do rio não determina o titular do potencial hidráulico.",
+  "conhecimento": "O potencial hidráulico pertence à União mesmo em rio estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-06",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Organização municipal e distrital",
+  "subassunto": "Promulgação da lei orgânica",
+  "dificuldade": 5,
+  "raciocinio": "Confira quem vota e quem promulga em cada ente.",
+  "enunciado": "Aprovada a lei orgânica em dois turnos, por dois terços dos membros da casa legislativa e com intervalo de dez dias, a promulgação cabe à própria casa tanto no município quanto no ente distrital.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 29, caput, e 32, caput, da Constituição exigem intervalo mínimo de dez dias. Em ambos os entes, a própria câmara promulga a lei orgânica.",
+  "pegadinha": "O intervalo de exatamente dez dias satisfaz o mínimo.",
+  "conhecimento": "O procedimento de aprovação e promulgação é comum aos dois entes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-07",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Contas municipais",
+  "subassunto": "Quórum para afastar o parecer prévio",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a fração sobre a composição da câmara.",
+  "enunciado": "Em câmara municipal de quinze membros, presentes doze vereadores, oito votos contrários ao parecer prévio sobre as contas anuais do prefeito bastam para que ele deixe de prevalecer.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 31, § 2º, da Constituição exige dois terços dos membros da câmara. Em uma casa de quinze vereadores, são necessários dez votos. Oito representam dois terços dos presentes.",
+  "pegadinha": "O número de presentes altera a conta se for usado como base.",
+  "conhecimento": "A rejeição do parecer exige dois terços da composição total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-08",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Finanças municipais",
+  "subassunto": "Folha da câmara e responsabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Some os subsídios à folha e identifique quem responde pelo excesso.",
+  "enunciado": "Se a folha da câmara municipal consumir 68% de sua receita antes da inclusão dos subsídios dos vereadores e 71% após essa inclusão, o excesso configurará crime de responsabilidade do presidente da câmara.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 29-A, §§ 1º e 3º, da Constituição inclui os subsídios no limite de 70% da receita da câmara. O total de 71% ultrapassa o teto. A responsabilidade pela violação recai sobre o presidente da casa.",
+  "pegadinha": "Excluir os subsídios faria a despesa parecer regular.",
+  "conhecimento": "Os subsídios dos vereadores entram no cálculo da folha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-09",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Territórios federais",
+  "subassunto": "Estrutura judiciária e população",
+  "dificuldade": 5,
+  "raciocinio": "Distinga um limite inclusivo de um limite que precisa ser ultrapassado.",
+  "enunciado": "Em território federal que atinja exatamente cem mil habitantes, passa a ser constitucionalmente obrigatória, em razão desse contingente, a existência de órgãos judiciários de primeira e segunda instâncias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 33, § 3º, da Constituição exige população superior a cem mil habitantes. Atingir essa marca ainda não aciona a obrigação.",
+  "pegadinha": "A expressão “mais de” exclui o próprio limite.",
+  "conhecimento": "O critério populacional exige que se ultrapassem cem mil habitantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-10",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Intervenção",
+  "subassunto": "Dívida fundada estadual e municipal",
+  "dificuldade": 5,
+  "raciocinio": "Compare os períodos de inadimplência nos dois níveis federativos.",
+  "enunciado": "Sem motivo de força maior, a suspensão do pagamento da dívida fundada por exatamente dois anos consecutivos já autoriza, por esse fundamento, tanto a intervenção estadual em município quanto a federal em estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 35, I, da Constituição prevê dois anos consecutivos para o município. Para o estado, o art. 34, V, a, exige mais de dois anos consecutivos.",
+  "pegadinha": "A diferença está no momento em que se completa o segundo ano.",
+  "conhecimento": "Os prazos para intervenção por dívida fundada são distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-11",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Intervenção federal",
+  "subassunto": "Autonomia municipal e controle legislativo",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o princípio protegido à medida suficiente para restabelecer a normalidade.",
+  "enunciado": "Se um ato estadual violar a autonomia municipal e a suspensão de sua execução bastar para restabelecer a normalidade, o decreto de intervenção federal limitar-se-á a essa providência e dispensará apreciação parlamentar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A autonomia municipal é protegida pelo art. 34, VII, c, da Constituição. Nessa hipótese, o art. 36, § 3º, dispensa a apreciação parlamentar e restringe o decreto à suspensão quando ela for suficiente.",
+  "pegadinha": "A regra geral de controle em 24 horas tem exceções.",
+  "conhecimento": "A suficiência da suspensão delimita o conteúdo do decreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-08-12",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Intervenção federal",
+  "subassunto": "Coação contra poder estadual",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o poder atingido antes de definir a forma de provocação.",
+  "enunciado": "Para garantir o livre exercício de poder estadual, a decretação de intervenção federal depende de solicitação do próprio poder coagido tanto na hipótese de coação contra o Legislativo quanto na de coação contra o Judiciário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Segundo o art. 36, I, da Constituição, o Legislativo coagido pode solicitar a intervenção. Se a coação atingir o Judiciário, cabe ao Supremo Tribunal Federal requisitá-la.",
+  "pegadinha": "A solicitação do poder atingido foi estendida ao Judiciário.",
+  "conhecimento": "A coação contra o Judiciário exige requisição do Supremo Tribunal Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-01",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Sistema constitucional de crises",
+  "subassunto": "Proporcionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se o defeito está na adoção do regime, na duração ou na intensidade da restrição.",
+  "enunciado": "A crise justificava a decretação do estado de defesa, mas a restrição imposta às reuniões excedeu, desde o primeiro dia, o necessário para conter a ameaça. O vício descrito consiste em violação à temporariedade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O excesso está na intensidade da restrição, o que viola a proporcionalidade. A temporariedade limita a duração do regime. O art. 136, §§ 1º e 2º, da Constituição distingue as medidas admitidas dos limites de tempo.",
+  "pegadinha": "A referência ao primeiro dia desvia a atenção para a duração da medida.",
+  "conhecimento": "A proporcionalidade limita a intensidade das medidas mesmo quando a crise justifica o regime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-02",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Estado de defesa",
+  "subassunto": "Uso temporário de bens públicos",
+  "dificuldade": 5,
+  "raciocinio": "Separe a titularidade do bem da responsabilidade pelos custos.",
+  "enunciado": "Durante estado de defesa motivado por calamidade pública, a ocupação temporária de um imóvel municipal, prevista no decreto, gerou custos, mas não causou danos ao prédio. Ainda assim, a União responde pelos custos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 136, § 1º, II, da Constituição atribui à União os custos e os danos da medida. Mesmo que o imóvel seja devolvido intacto, as despesas da ocupação continuam a cargo da União.",
+  "pegadinha": "A ausência de dano ao imóvel não elimina os custos da ocupação.",
+  "conhecimento": "Em caso de calamidade pública, a União responde pelos custos do uso temporário de bens públicos no estado de defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-03",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Estados de exceção",
+  "subassunto": "Reunião em associações",
+  "dificuldade": 5,
+  "raciocinio": "Compare a extensão da medida autorizada nos dois regimes.",
+  "enunciado": "O decreto de estado de defesa pode impor às reuniões realizadas no interior de associações a mesma suspensão da liberdade de reunião admitida no estado de sítio por comoção grave de repercussão nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 136, § 1º, I, a, da Constituição permite restringir reuniões até dentro de associações. A suspensão da liberdade de reunião está prevista no art. 139, IV, para o estado de sítio indicado.",
+  "pegadinha": "A troca de restrição por suspensão altera o alcance da medida.",
+  "conhecimento": "A Constituição distingue a restrição de reuniões na defesa da suspensão admitida no sítio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-04",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Estado de sítio",
+  "subassunto": "Duração e prorrogações",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o limite incide sobre cada prorrogação ou sobre o período total.",
+  "enunciado": "Decretado o estado de sítio por trinta dias em razão da ineficácia do estado de defesa, uma segunda prorrogação por trinta dias é admissível, ainda que a primeira tenha esgotado esse mesmo prazo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 138, § 1º, da Constituição limita cada prorrogação a trinta dias nessa hipótese. O limite de uma única prorrogação vale para o estado de defesa, conforme o art. 136, § 2º.",
+  "pegadinha": "O prazo de trinta dias aparece nos dois regimes, mas o número de prorrogações difere.",
+  "conhecimento": "Na hipótese de ineficácia da defesa, o sítio admite prorrogações sucessivas de até trinta dias cada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-05",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Segurança pública",
+  "subassunto": "Autonomia da perícia criminal",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o auxílio à investigação do vínculo administrativo.",
+  "enunciado": "É compatível com a Constituição que a perícia criminal estadual auxilie a polícia civil na apuração de infrações penais e, ainda assim, funcione em órgão próprio, sem subordinação administrativa a essa polícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na ADI 6.621, o Supremo reconheceu que a perícia pode ter estrutura própria. A função investigativa da polícia civil, prevista no art. 144, § 4º, da Constituição, não exige que ela comande o órgão pericial.",
+  "pegadinha": "O apoio técnico à investigação pode sugerir uma hierarquia obrigatória.",
+  "conhecimento": "A colaboração com a polícia civil independe de subordinação administrativa da perícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-06",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Polícia Federal",
+  "subassunto": "Repercussão interestadual",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a repercussão e a necessidade de atuação uniforme são requisitos cumulativos.",
+  "enunciado": "Uma infração sem vínculo com bens, serviços ou interesses da União teve repercussão interestadual. Esse alcance, por si só, autoriza a apuração pela polícia federal, ainda que dispensável a repressão uniforme.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 144, § 1º, I, b, da Constituição exige também a necessidade de repressão uniforme. A repercussão em mais de um estado, isoladamente, é insuficiente para aplicar essa hipótese.",
+  "pegadinha": "O alcance territorial parece suficiente para atrair a atuação federal.",
+  "conhecimento": "A hipótese de repercussão interestadual ou internacional exige repressão uniforme.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-07",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Forças Armadas",
+  "subassunto": "Patentes e uniformes",
+  "dificuldade": 5,
+  "raciocinio": "Compare quem recebe a patente com quem tem direito ao uso do uniforme.",
+  "enunciado": "As patentes conferidas pelo presidente da República são asseguradas em plenitude aos oficiais da ativa, da reserva e reformados, sendo privativos desses oficiais tanto os postos militares quanto o uso dos uniformes das Forças Armadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 142, § 3º, I, da Constituição assegura a patente também aos oficiais reformados. Os títulos e postos militares são privativos dos oficiais. O uso dos uniformes é compartilhado com os demais integrantes.",
+  "pegadinha": "A exclusividade dos títulos e postos foi estendida ao uniforme.",
+  "conhecimento": "Os demais membros das Forças Armadas também podem usar os uniformes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-08",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Regime militar",
+  "subassunto": "Função civil temporária",
+  "dificuldade": 5,
+  "raciocinio": "Observe a natureza da função, o critério de promoção e os efeitos do afastamento.",
+  "enunciado": "Militar da ativa agregado ao seu quadro por assumir função pública civil temporária e não eletiva de apoio administrativo em autarquia terá esse tempo computado apenas para promoção por antiguidade e transferência para a reserva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A autarquia faz parte da administração indireta, também abrangida pelo art. 142, § 3º, III, da Constituição. Na situação descrita, só cabe promoção por antiguidade. O período também conta para a transferência à reserva.",
+  "pegadinha": "A passagem pela administração indireta não amplia as finalidades da contagem.",
+  "conhecimento": "Durante a agregação descrita, o tempo conta para promoção por antiguidade e passagem à reserva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-09",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Regime militar",
+  "subassunto": "Emprego civil permanente",
+  "dificuldade": 5,
+  "raciocinio": "Localize a hipótese em que a duração do afastamento interfere na passagem à reserva.",
+  "enunciado": "O militar da ativa que tomar posse em emprego público civil permanente de natureza administrativa, fora das hipóteses de acumulação permitida, será transferido para a reserva após dois anos de afastamento, contínuos ou não.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para emprego permanente, a posse já determina a transferência à reserva, ressalvada a exceção constitucional. O prazo de dois anos, seguidos ou somados, aplica-se ao vínculo temporário não eletivo. A distinção consta do art. 142, § 3º, II e III, da Constituição.",
+  "pegadinha": "O prazo do vínculo temporário foi aplicado ao emprego permanente.",
+  "conhecimento": "Na hipótese de emprego permanente sem acumulação permitida, a passagem à reserva independe de dois anos de afastamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-10",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Serviço militar",
+  "subassunto": "Imperativo de consciência",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o momento da objeção, seu fundamento e a natureza da atividade alternativa.",
+  "enunciado": "Em tempo de paz, ao alistado que invocar convicção política para se eximir de atividades essencialmente militares poderá ser atribuída, pelas Forças Armadas, atividade de caráter produtivo como serviço alternativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A convicção política pode fundamentar a objeção após o alistamento, conforme o art. 143, § 1º, da Constituição. A Lei nº 8.239/1991, art. 3º, § 2º, admite inclusive atividades produtivas como alternativa.",
+  "pegadinha": "A objeção pode ter fundamento político e a prestação pode ser produtiva.",
+  "conhecimento": "O serviço alternativo pode envolver trabalho produtivo em substituição às atividades essencialmente militares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-11",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Serviço militar",
+  "subassunto": "Isenção em tempo de paz",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a isenção constitucional da escusa de consciência após o alistamento.",
+  "enunciado": "Em tempo de paz, a isenção dos eclesiásticos quanto ao serviço militar obrigatório, preservada a possibilidade de outros encargos legais, depende de alegação de imperativo de consciência após o alistamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 143, § 2º, da Constituição isenta mulheres e eclesiásticos em tempo de paz e admite outros encargos legais. A alegação após o alistamento pertence ao regime de serviço alternativo do § 1º.",
+  "pegadinha": "A condição exigida para a escusa foi transferida para a isenção.",
+  "conhecimento": "A isenção de mulheres e eclesiásticos em tempo de paz independe de objeção de consciência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-09-12",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Guardas municipais",
+  "subassunto": "Controle externo",
+  "dificuldade": 5,
+  "raciocinio": "Separe a competência de polícia judiciária do alcance do controle externo.",
+  "enunciado": "A exclusão das atividades de polícia judiciária do campo de atuação da guarda municipal é compatível com a submissão dessa guarda ao controle externo da atividade policial pelo Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Supremo, no Tema 656, excluiu a polícia judiciária das atribuições da guarda e reconheceu o controle externo pelo Ministério Público. O art. 129, VII, da Constituição atribui ao Ministério Público o controle externo da atividade policial.",
+  "pegadinha": "A ausência de poder de investigação criminal pode sugerir dispensa de controle externo.",
+  "conhecimento": "O controle externo pelo Ministério Público alcança a guarda municipal mesmo sem atribuição de polícia judiciária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-01",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Ordem social",
+  "subassunto": "Planejamento das políticas sociais",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o papel do Estado das etapas abertas à sociedade.",
+  "enunciado": "Ao reservar exclusivamente ao Estado a formulação das políticas sociais, lei que assegure à sociedade participação no monitoramento, no controle e na avaliação dessas políticas satisfaz a garantia constitucional de participação popular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 193, parágrafo único, da Constituição atribui ao Estado o planejamento. A sociedade também tem direito de participar da formulação, quando se decide o que a política vai fazer.",
+  "pegadinha": "A lista inclui três formas de acompanhamento e omite a etapa inicial.",
+  "conhecimento": "A participação social alcança a elaboração das políticas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-02",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social",
+  "subassunto": "Composição dos colegiados",
+  "dificuldade": 5,
+  "raciocinio": "Confira quem tem representação própria na gestão quadripartite.",
+  "enunciado": "Um colegiado de gestão da seguridade social integrado por representantes do governo, de empregadores, de trabalhadores em atividade e de usuários dos serviços de saúde ainda carece de representação específica dos aposentados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 194, parágrafo único, VII, da Constituição inclui os aposentados na gestão. Representar usuários da saúde é uma função diferente, ainda que alguns deles sejam aposentados.",
+  "pegadinha": "Contar quatro grupos não basta para conferir a composição.",
+  "conhecimento": "Os aposentados têm representação distinta da dos trabalhadores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-04",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Assistência social",
+  "subassunto": "Vinculação de receita e despesas vedadas",
+  "dificuldade": 5,
+  "raciocinio": "Confira a base de cálculo e a natureza da despesa.",
+  "enunciado": "O ente distrital que vincule 0,5% de sua receita tributária líquida a programa de apoio à inclusão e promoção social poderá custear com essa verba os encargos sociais da equipe dedicada exclusivamente ao programa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 204, parágrafo único, I e III, da Constituição permite essa vinculação. A proibição de pagar encargos sociais vale mesmo para a equipe do programa. A ligação direta com as ações importa para as demais despesas correntes.",
+  "pegadinha": "A ressalva para outras despesas correntes foi estendida aos encargos sociais.",
+  "conhecimento": "O teto da vinculação é de 0,5% da receita tributária líquida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-05",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Educação",
+  "subassunto": "Ensino religioso no ensino fundamental",
+  "dificuldade": 5,
+  "raciocinio": "Separe a escolha do aluno da obrigação da escola.",
+  "enunciado": "A escola pública de ensino fundamental que ofereça ensino religioso apenas no contraturno, fora dos horários normais das aulas, descumpre a Constituição ainda que assegure ao aluno liberdade de matrícula na disciplina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 210, § 1º, da Constituição deixa a matrícula a critério do aluno. A escola deve incluir a disciplina nos horários normais.",
+  "pegadinha": "A opção de matrícula não dá à escola liberdade para retirar a disciplina do horário normal.",
+  "conhecimento": "A matrícula é facultativa e a oferta integra o horário regular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-06",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Cultura e meio ambiente",
+  "subassunto": "Prática desportiva com animais",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o registro cultural dispensa a disciplina legal específica.",
+  "enunciado": "Para enquadrar uma prática desportiva com animais na exceção constitucional à vedação de crueldade, o registro da manifestação cultural como patrimônio imaterial nacional supre a falta de lei específica se o regulamento da competição assegurar o bem-estar animal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 225, § 7º, da Constituição exige registro cultural e regulamentação por lei específica que proteja os animais. O regulamento da competição não substitui essa lei.",
+  "pegadinha": "O regulamento pode prever proteção idêntica e ainda assim não ser lei.",
+  "conhecimento": "O registro e a lei específica são exigências cumulativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-07",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Desporto",
+  "subassunto": "Prioridade na aplicação de recursos",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o critério constitucional de prioridade no financiamento.",
+  "enunciado": "Na distribuição de recursos públicos para o esporte, a Constituição reserva a prioridade ao desporto não profissional e admite o financiamento do alto rendimento em casos específicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 217, II e III, da Constituição dá prioridade ao desporto educacional. A distinção entre profissional e não profissional orienta o tratamento das modalidades. O alto rendimento pode receber recursos em casos específicos.",
+  "pegadinha": "Duas classificações previstas no mesmo artigo foram confundidas.",
+  "conhecimento": "A finalidade educacional define a prioridade no uso dos recursos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-08",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Ciência e tecnologia",
+  "subassunto": "Incentivo à pesquisa e remuneração",
+  "dificuldade": 5,
+  "raciocinio": "Observe a relação entre salário e ganhos de produtividade.",
+  "enunciado": "Entre as condições previstas na Constituição para o estímulo legal a quem investe em pesquisa e capacitação de pessoal figura a adoção de sistema que assegure ao empregado participação, desvinculada do salário, nos ganhos econômicos de sua produtividade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 218, § 4º, da Constituição trata do incentivo à pesquisa, à criação de tecnologia e à formação de pessoal. O modelo de remuneração ali previsto separa do salário a participação nos ganhos gerados pelo trabalho.",
+  "pegadinha": "A participação tem origem no trabalho, mas fica desvinculada do salário.",
+  "conhecimento": "A política de incentivo tecnológico também considera a forma de remuneração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-09",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Comunicação social",
+  "subassunto": "Cancelamento e não renovação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se a outorga ainda está no prazo.",
+  "enunciado": "No oitavo ano de uma permissão de radiodifusão sonora, a aprovação de seu cancelamento por dois quintos do Congresso Nacional, em votação nominal, permite ao Executivo extingui-la de imediato, independentemente de decisão judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A permissão de rádio dura dez anos. Antes do vencimento, o cancelamento depende de decisão judicial. O quórum de dois quintos em votação nominal vale para a não renovação, conforme o art. 223, §§ 2º, 4º e 5º, da Constituição.",
+  "pegadinha": "O quórum é real, mas se aplica a outra decisão.",
+  "conhecimento": "Cancelar uma permissão em vigor exige decisão judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-10",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Família",
+  "subassunto": "Dever dos filhos maiores",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as hipóteses de amparo são cumulativas.",
+  "enunciado": "Um pai enfermo que ainda não atingiu a velhice e dispõe de renda própria pode invocar, apenas em razão da enfermidade, o dever constitucional de ajuda e amparo dos filhos maiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 229 da Constituição prevê o dever de amparo na velhice, na carência ou na enfermidade. A doença basta para fundamentar o dever de ajuda.",
+  "pegadinha": "Ter renda própria afasta a ideia de carência financeira, mas não elimina a enfermidade.",
+  "conhecimento": "Cada uma das três situações pode fundamentar o dever de amparo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-11",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Infância e juventude",
+  "subassunto": "Assistência integral à saúde",
+  "dificuldade": 5,
+  "raciocinio": "Confira o público atendido e a base da destinação de recursos.",
+  "enunciado": "A participação de entidades não governamentais em programas públicos de assistência integral à saúde de crianças, adolescentes e jovens preserva a exigência de aplicar na assistência materno-infantil um percentual dos recursos públicos destinados à saúde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 227, § 1º, I, da Constituição admite a participação dessas entidades. A parcela para assistência materno-infantil continua vinculada aos recursos públicos da saúde.",
+  "pegadinha": "A parceria não muda a base de cálculo da parcela.",
+  "conhecimento": "A Constituição prevê uma parcela dos recursos da saúde sem fixar nesse dispositivo o percentual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-10-12",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Pessoa idosa",
+  "subassunto": "Amparo domiciliar e gratuidade urbana",
+  "dificuldade": 5,
+  "raciocinio": "Confira a qual garantia se aplica o marco etário.",
+  "enunciado": "A Constituição adota o mesmo marco etário para a gratuidade no transporte coletivo urbano e para a preferência pela execução dos programas de amparo no lar, reservando ambas as garantias aos maiores de 65 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 230, § 1º, da Constituição prevê atendimento preferencial no lar dos idosos sem fixar esse limite. A idade superior a 65 anos aparece no § 2º para a gratuidade no transporte coletivo urbano.",
+  "pegadinha": "O limite de idade de uma garantia foi transferido à outra.",
+  "conhecimento": "A preferência pelo lar não depende do marco etário previsto para o transporte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-01",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Quórum legislativo",
+  "subassunto": "Lei complementar",
+  "dificuldade": 5,
+  "raciocinio": "Compare os votos favoráveis com a composição total da Casa.",
+  "enunciado": "Em uma votação no Senado, dos 60 senadores presentes, 40 votaram a favor de projeto de lei complementar e 20 contra. Nessas condições, houve quórum para deliberar e para aprovar o projeto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A presença de 60 senadores permite a votação. Dos 81 membros, pelo menos 41 precisam votar a favor da lei complementar, conforme os arts. 46, 47 e 69 da Constituição. Os 40 votos bastariam para uma lei ordinária.",
+  "pegadinha": "Dois terços dos presentes podem ficar abaixo da maioria absoluta da Casa.",
+  "conhecimento": "A lei complementar exige maioria absoluta para aprovação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-02",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Iniciativa popular",
+  "subassunto": "Projeto de lei complementar",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a espécie de lei e os mínimos nacional e estadual.",
+  "enunciado": "Em matéria aberta à iniciativa popular, projeto de lei complementar pode ser apresentado à Câmara dos Deputados com subscrições de 1% do eleitorado nacional distribuídas por apenas cinco estados, alcançados em cada um ao menos 0,3% dos respectivos eleitores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 61, caput e § 2º, da Constituição admite iniciativa popular também para lei complementar. Cinco estados bastam se forem atendidos tanto o percentual nacional quanto o mínimo em cada um deles.",
+  "pegadinha": "O quórum de aprovação da lei complementar não eleva o mínimo de assinaturas.",
+  "conhecimento": "A iniciativa popular federal exige apoio nacional e distribuição territorial mínima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-03",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Iniciativa privativa",
+  "subassunto": "Efetivos militares e revisão",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a Casa de início e o destino da emenda de mérito.",
+  "enunciado": "Se o Senado aprovar com emenda de mérito projeto de iniciativa do presidente da República que modifique os efetivos das Forças Armadas, o texto emendado seguirá diretamente à sanção presidencial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A iniciativa é privativa do presidente e a votação começa na Câmara dos Deputados. Como o Senado alterou o conteúdo, a Câmara deve examinar a emenda antes da fase de sanção, conforme os arts. 61, § 1º, I, 64 e 65, parágrafo único, da Constituição.",
+  "pegadinha": "A aprovação pela segunda Casa veio com alteração de conteúdo.",
+  "conhecimento": "A Casa iniciadora aprecia a emenda de mérito feita pela revisora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-04",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Reapresentação de projeto",
+  "subassunto": "Rejeição pela Casa revisora",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a Casa que rejeitou da que pode propor novo projeto.",
+  "enunciado": "Rejeitado pelo Senado, em revisão, projeto de lei ordinária de iniciativa geral, a mesma matéria pode integrar novo projeto na mesma sessão legislativa por proposta da maioria absoluta dos deputados federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A rejeição pelo Senado leva ao arquivamento do projeto original. O art. 67 da Constituição permite que a maioria absoluta de qualquer das Casas proponha novo projeto sobre a matéria, mesmo na mesma sessão legislativa. O arquivamento está previsto no art. 65.",
+  "pegadinha": "A proposta não precisa partir da Casa que rejeitou o projeto.",
+  "conhecimento": "A regra de reapresentação de projetos de lei de iniciativa geral difere da aplicável às emendas constitucionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-05",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Veto e promulgação",
+  "subassunto": "Omissões sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Siga a ordem de substituição depois da rejeição do veto.",
+  "enunciado": "Rejeitado o veto presidencial a uma alínea inteira, cabe ao vice-presidente do Senado promulgar a parte vetada se o presidente da República e, em seguida, o presidente do Senado deixarem transcorrer, cada um, 48 horas sem fazê-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma alínea inteira pode ser vetada isoladamente. Derrubado o veto, o presidente da República tem 48 horas para promulgar o texto. Se ele se omitir, o presidente do Senado dispõe de igual prazo e, depois, a tarefa passa ao vice-presidente do Senado, conforme o art. 66, §§ 2º, 5º e 7º, da Constituição.",
+  "pegadinha": "A segunda omissão mantém a atribuição no Senado.",
+  "conhecimento": "A derrubada do veto dispensa nova sanção e dá início à etapa de promulgação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-06",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Medida provisória",
+  "subassunto": "Matéria pendente de sanção",
+  "dificuldade": 5,
+  "raciocinio": "Localize o projeto no momento da edição da medida.",
+  "enunciado": "Presentes a relevância e a urgência, admite-se medida provisória sobre matéria já disciplinada em projeto de lei ordinária aprovado pelo Congresso, desde que o projeto ainda aguarde sanção ou veto presidencial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 62, § 1º, IV, da Constituição veda a medida provisória justamente quando o projeto aprovado pelo Congresso aguarda sanção ou veto. A urgência não afasta essa vedação.",
+  "pegadinha": "O período apresentado como oportunidade para a edição é o de incidência da proibição.",
+  "conhecimento": "A etapa de tramitação do projeto pode impedir a edição de medida provisória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-07",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Medida provisória",
+  "subassunto": "Relações jurídicas após rejeição",
+  "dificuldade": 5,
+  "raciocinio": "Conte o prazo a partir da rejeição e identifique quando os atos foram praticados.",
+  "enunciado": "Rejeitada uma medida provisória, as relações jurídicas constituídas por atos praticados durante sua vigência continuam regidas por ela se, nos 60 dias seguintes à rejeição, o Congresso não editar o decreto legislativo pertinente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, a medida não convertida perde eficácia desde a edição. O art. 62, §§ 3º e 11, da Constituição preserva o regime das relações já constituídas se faltar o decreto legislativo no prazo. Isso não restabelece a vigência da medida para atos futuros.",
+  "pegadinha": "A perda de eficácia pode coexistir com a conservação dos efeitos de atos anteriores.",
+  "conhecimento": "O prazo para disciplinar as relações anteriores é distinto do prazo de votação da medida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-08",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Imunidade formal",
+  "subassunto": "Prazo de sustação da ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Separe o recebimento da denúncia do recebimento do pedido partidário.",
+  "enunciado": "Recebida denúncia contra senador por crime posterior à diplomação, o prazo improrrogável de 45 dias para o Senado apreciar pedido de sustação da ação penal conta-se da ciência da denúncia pela Casa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo começa quando a Mesa Diretora recebe o pedido de sustação feito por partido representado no Senado. A comunicação do recebimento da denúncia é um ato distinto, conforme o art. 53, §§ 3º e 4º, da Constituição.",
+  "pegadinha": "O prazo está correto, mas o marco inicial foi antecipado.",
+  "conhecimento": "A Mesa recebe o pedido e a Casa delibera sobre ele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-09",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Perda do mandato",
+  "subassunto": "Faltas às sessões ordinárias",
+  "dificuldade": 5,
+  "raciocinio": "Observe a fração de ausências e quem declara a perda.",
+  "enunciado": "Se um deputado federal faltar a exatamente um terço das sessões ordinárias da Câmara em uma sessão legislativa, sem licença nem missão autorizada, a Mesa poderá declarar de ofício a perda do mandato, assegurada a ampla defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Atingir um terço das sessões ordinárias já preenche o requisito. Nos termos do art. 55, III e § 3º, da Constituição, a Mesa pode agir de ofício e deve garantir a defesa do deputado. A decisão não depende de votação pelo plenário.",
+  "pegadinha": "Atingir a fração prevista basta, sem necessidade de ultrapassá-la.",
+  "conhecimento": "A perda por faltas é declarada pela Mesa da Casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-10",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Comissões parlamentares",
+  "subassunto": "Criação de CPI no Senado",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a fração sobre os membros da Casa que fará a investigação.",
+  "enunciado": "Em sessão com 72 senadores presentes, o requerimento de 24 deles satisfaz o requisito numérico para criar, exclusivamente no Senado, comissão parlamentar de inquérito destinada a apurar fato determinado por prazo certo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, § 3º, da Constituição exige um terço dos membros da Casa. O Senado tem 81 integrantes, conforme a composição prevista no art. 46. São necessárias 27 assinaturas, ainda que apenas 72 senadores compareçam.",
+  "pegadinha": "Os 24 signatários correspondem a um terço dos presentes.",
+  "conhecimento": "O número de assinaturas para criar CPI independe do comparecimento à sessão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-11",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Controle interno",
+  "subassunto": "Comunicação de irregularidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o destinatário da comunicação e a natureza da responsabilidade.",
+  "enunciado": "O responsável pelo controle interno de órgão federal que, ciente de irregularidade, deixar de comunicá-la ao Tribunal de Contas da União sujeita-se, por essa omissão, a responsabilidade subsidiária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 74, § 1º, da Constituição prevê responsabilidade solidária. Quem exerce o controle interno tem o dever de informar o Tribunal de Contas da União assim que tomar conhecimento da irregularidade.",
+  "pegadinha": "A comunicação é obrigatória, mas a responsabilidade não é subsidiária.",
+  "conhecimento": "O controle interno deve comunicar ao Tribunal de Contas da União as irregularidades de que tomar conhecimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-11-12",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Controle externo municipal",
+  "subassunto": "Parecer sobre contas anuais",
+  "dificuldade": 5,
+  "raciocinio": "Compare os votos contrários ao parecer com o total de cadeiras.",
+  "enunciado": "Em Câmara Municipal composta por 15 vereadores, 12 participaram do julgamento das contas anuais do prefeito. Se oito votaram contra o parecer prévio do tribunal de contas e quatro a favor, o parecer prevaleceu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 31, § 2º, da Constituição exige dois terços dos membros da Câmara para afastar o parecer. Em uma Câmara com 15 cadeiras, são necessários dez votos contrários. Oito votos atingem dois terços dos presentes.",
+  "pegadinha": "A maioria dos votantes pode ser insuficiente para afastar o parecer.",
+  "conhecimento": "O quórum para rejeitar o parecer considera todos os membros da Câmara Municipal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-01",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira de Policial Rodoviário Federal (Lei nº 9.654/1998)",
+  "subassunto": "Atribuições gerais da Primeira Classe e da Classe Especial",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o intercâmbio policial internacional pertence à Primeira Classe ou apenas à Classe Especial no art. 2º-A, § 1º.",
+  "enunciado": "João, integrante da Primeira Classe da carreira de Policial Rodoviário Federal, possui, entre as atribuições gerais previstas em lei, a coordenação e a execução administrativa e operacional, bem como o intercâmbio com corporações policiais em âmbito nacional e internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na Lei nº 9.654/1998, a Primeira Classe realiza articulação e intercâmbio com outras organizações policiais apenas em âmbito nacional (art. 2º-A, § 1º, II). O intercâmbio em âmbito nacional e internacional, somado às atividades de direção e corregedoria, é atribuição geral da Classe Especial (art. 2º-A, § 1º, I). Por isso, atribuir alcance internacional à Primeira Classe contraria o texto legal.",
+  "pegadinha": "Mistura atribuições verdadeiras da Primeira Classe com o alcance internacional que a lei reserva à Classe Especial.",
+  "conhecimento": "Art. 2º-A, § 1º, I e II, da Lei nº 9.654/1998: Primeira Classe faz intercâmbio só nacional; Classe Especial faz nacional e internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-02",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira de Policial Rodoviário Federal (Lei nº 9.654/1998)",
+  "subassunto": "Fases do concurso público e classe inicial de investidura",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a natureza das duas fases do concurso, a posição do exame psicotécnico e o padrão de investidura no art. 3º.",
+  "enunciado": "O ingresso na carreira de Policial Rodoviário Federal exige concurso público em duas fases, ambas eliminatórias e classificatórias, figurando o exame psicotécnico na primeira delas, e a investidura ocorre no padrão inicial da Terceira Classe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 3º, caput, da Lei nº 9.654/1998, o concurso para a carreira tem duas fases, ambas eliminatórias e classificatórias: a primeira reúne exame psicotécnico e provas e títulos, e a segunda consiste no curso de formação. Além disso, conforme o art. 3º, § 3º, a partir de 1º de janeiro de 2013 a investidura acontece no padrão inicial da Terceira Classe. Todas as exigências descritas reproduzem a regra legal.",
+  "pegadinha": "Induz o candidato a achar que o curso de formação ou o psicotécnico teria caráter apenas eliminatório ou que o ingresso ocorreria na Primeira Classe.",
+  "conhecimento": "Art. 3º, caput e § 3º, da Lei nº 9.654/1998: duas fases eliminatórias e classificatórias (1ª com psicotécnico e provas/títulos) e investidura na Terceira Classe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-03",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Indenização de localidades estratégicas (Lei nº 12.855/2013)",
+  "subassunto": "Condições de pagamento, afastamentos e ajuste proporcional em plantão",
+  "dificuldade": 5,
+  "raciocinio": "Checar no art. 2º se a indenização exige efetivo trabalho, se cessa nos afastamentos do art. 97 da Lei nº 8.112/1990 e se há ajuste no plantão.",
+  "enunciado": "A indenização em localidade estratégica somente é devida enquanto durar o exercício na localidade, sendo vedado seu pagamento nos dias sem trabalho efetivo, inclusive nas hipóteses do art. 97 da Lei nº 8.112/1990, com ajuste proporcional na escala de plantão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo o art. 2º, § 1º, da Lei nº 12.855/2013, a indenização só é paga enquanto durar o exercício ou a atividade na localidade estratégica. O § 2º esclarece que ela não é devida nos dias sem prestação de trabalho, mesmo nas licenças e ausências previstas no art. 97 e nos incisos II a XI do art. 102 da Lei nº 8.112/1990. Já o § 4º determina o ajuste proporcional do valor diário para servidores em regime de escala ou de plantão.",
+  "pegadinha": "Usa o termo “somente” e cita afastamentos legais do art. 97 para tentar fazer o candidato acreditar que a verba continuaria sendo paga.",
+  "conhecimento": "Art. 2º, §§ 1º, 2º e 4º, da Lei nº 12.855/2013: pagamento apenas em efetivo trabalho na localidade, excluído o art. 97 da Lei nº 8.112/1990, com ajuste em plantão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-04",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Indenização de localidades estratégicas (Lei nº 12.855/2013)",
+  "subassunto": "Definição das localidades, isenção tributária e vedação de cumulatividade",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar no art. 3º quais verbas indenizatórias não podem ser acumuladas com a indenização de localidade estratégica.",
+  "enunciado": "Definidas por ato do Poder Executivo, por Município, as localidades estratégicas ensejam indenização isenta de imposto sobre a renda de pessoa física, sendo vedada sua acumulação com diárias, mas permitida a percepção conjunta com indenização de campo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A definição das localidades estratégicas realmente compete a ato do Poder Executivo, por Município (art. 1º, § 2º, da Lei nº 12.855/2013), e a parcela não sofre incidência de imposto sobre a renda de pessoa física (art. 4º). Contudo, o art. 3º proíbe o pagamento cumulativo tanto com diárias quanto com indenização de campo ou qualquer outra parcela indenizatória pelo trabalho na localidade. Havendo coincidência, paga-se apenas a verba indenizatória de maior valor (art. 3º, parágrafo único).",
+  "pegadinha": "Apresenta duas regras corretas no início e restringe falsamente a proibição de acúmulo apenas às diárias no final.",
+  "conhecimento": "Arts. 1º, § 2º, 3º e 4º da Lei nº 12.855/2013: vedada a acumulação com diárias, indenização de campo ou qualquer outra verba indenizatória da localidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-05",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Indenização por trabalho voluntário em repouso remunerado (Lei nº 13.712/2018)",
+  "subassunto": "Limites da delegação ministerial ao Diretor-Geral do DPRF",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir no art. 2º, parágrafo único, qual inciso pode ser delegado ao Diretor-Geral e qual permanece exclusivo do Ministro.",
+  "enunciado": "Na indenização temporária e emergencial por trabalho voluntário durante parte do repouso remunerado na PRF, tanto a definição da necessidade quantitativa de servidores quanto o estabelecimento das condições e dos critérios para o recebimento podem ser delegados ao Diretor-Geral do órgão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei nº 13.712/2018 atribui ao ato ministerial duas tarefas: fixar condições e critérios de recebimento (inciso I) e definir a necessidade quantitativa e qualitativa de servidores (inciso II). Porém, o parágrafo único autoriza a delegação ao Diretor-Geral do Departamento de Polícia Rodoviária Federal apenas da competência prevista no inciso II. As condições e os critérios do inciso I não possuem autorização legal de delegação.",
+  "pegadinha": "Estende ao inciso I a delegação ao Diretor-Geral que a lei prevê exclusivamente para o inciso II.",
+  "conhecimento": "Art. 2º, I, II e parágrafo único, da Lei nº 13.712/2018: só a definição quantitativa e qualitativa de servidores pode ser delegada ao Diretor-Geral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-06",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Indenização por trabalho voluntário em repouso remunerado (Lei nº 13.712/2018)",
+  "subassunto": "Isenções, não incorporação e vedação como base de cálculo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir no art. 4º os reflexos tributários, previdenciários e remuneratórios da indenização temporária e emergencial da PRF.",
+  "enunciado": "A indenização por trabalho voluntário em parte do repouso remunerado na PRF não sofre incidência de imposto sobre a renda nem de contribuição previdenciária, não se incorpora ao subsídio e é vedada como base de cálculo sequer para aposentadoria ou pensão por morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 4º da Lei nº 13.712/2018, essa indenização não se sujeita ao imposto sobre a renda de pessoa física nem à contribuição previdenciária (inciso I), além de não ser incorporada ao subsídio do servidor (inciso II). O inciso III acrescenta que ela não pode servir de base de cálculo para outras vantagens, nem mesmo para proventos de aposentadoria ou pensão por morte. A afirmação retrata fielmente as três vedações legais.",
+  "pegadinha": "Tenta provocar desconfiança com a expressão enfática “sequer para aposentadoria ou pensão por morte”, que na verdade consta expressamente na lei.",
+  "conhecimento": "Art. 4º, I a III, da Lei nº 13.712/2018: isenta de IRPF e previdência, não incorpora ao subsídio e não serve de base de cálculo para vantagem alguma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-07",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Progressão e promoção na carreira de PRF (Decreto nº 8.282/2014)",
+  "subassunto": "Percentual mínimo de metas e carga horária de capacitação para promoção",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o percentual exigido na avaliação de desempenho para progressão (70%) e para promoção (80%) no art. 4º, § 3º.",
+  "enunciado": "Policial rodoviário federal no último padrão da Segunda Classe que completa doze meses de efetivo exercício, cento e cinquenta horas de capacitação compatível e setenta e cinco por cento das metas preenche os requisitos regulamentares para promoção à Primeira Classe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a promoção da Segunda para a Primeira Classe, o Decreto nº 8.282/2014 exige doze meses no último padrão (art. 4º, II, “a”) e capacitação compatível de pelo menos cento e cinquenta horas (Anexo). Entretanto, o art. 4º, § 3º, define como resultado satisfatório o alcance de setenta por cento das metas apenas para progressão, exigindo oitenta por cento para promoção. Com setenta e cinco por cento, o servidor não atinge o mínimo exigido para mudar de classe.",
+  "pegadinha": "Acerta o interstício e a carga horária da Segunda para a Primeira Classe, mas usa percentual entre 70% e 80% para confundir progressão com promoção.",
+  "conhecimento": "Art. 4º, II, § 3º, e Anexo do Decreto nº 8.282/2014: promoção exige 80% das metas (70% vale só para progressão) e 150h da 2ª para a 1ª Classe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-08",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Progressão e promoção na carreira de PRF (Decreto nº 8.282/2014)",
+  "subassunto": "Período mínimo de avaliação e ausência de avaliação anterior em afastamento",
+  "dificuldade": 5,
+  "raciocinio": "Verificar no art. 7º, caput e § 4º, o tempo mínimo de exercício no ciclo avaliativo e a regra para quem nunca foi avaliado.",
+  "enunciado": "A avaliação de desempenho na carreira de Policial Rodoviário Federal somente produz efeitos com exercício mínimo de dois terços do período avaliativo, não havendo progressão ou promoção sem avaliação anterior, ainda que o afastamento seja considerado de efetivo exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, caput, do Decreto nº 8.282/2014 estabelece que a avaliação de desempenho só produz efeitos se o servidor exercer as atribuições do cargo por, no mínimo, dois terços de um período completo de avaliação. Embora o § 1º permita repetir a pontuação anterior nos afastamentos remunerados considerados de efetivo exercício, o § 4º proíbe expressamente a progressão ou a promoção quando o servidor não possui avaliação anterior, mesmo nessa modalidade de afastamento.",
+  "pegadinha": "Desafia a intuição ao afirmar que até um afastamento considerado de efetivo exercício impede o desenvolvimento se não existir avaliação prévia.",
+  "conhecimento": "Art. 7º, caput e § 4º, do Decreto nº 8.282/2014: exige 2/3 do ciclo para efeito avaliativo e veda progressão ou promoção sem avaliação anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-09",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Competências da PRF (Decreto nº 1.655/1995)",
+  "subassunto": "Perícias em acidentes de trânsito e interdição por direito de vizinhança",
+  "dificuldade": 5,
+  "raciocinio": "Conferir no art. 1º, V e VII, se perícias/investigações de acidentes e interdição de obras não autorizadas integram as competências da PRF.",
+  "enunciado": "No âmbito das rodovias federais, compete à PRF realizar perícias e investigações imprescindíveis à elucidação de acidentes de trânsito, bem como promover a interdição de construções, obras e instalações não autorizadas em afronta ao direito de vizinhança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Embora a PRF não exerça função constitucional de polícia judiciária da União, o art. 1º, V, do Decreto nº 1.655/1995 lhe atribui a realização de perícias, levantamentos de locais, boletins de ocorrências, investigações e testes de dosagem alcoólica imprescindíveis à elucidação dos acidentes de trânsito. Além disso, o art. 1º, VII, prevê que o órgão deve zelar pelas normas do direito de vizinhança nas rodovias federais, promovendo a interdição de construções, obras e instalações não autorizadas.",
+  "pegadinha": "Faz o candidato rejeitar a afirmação por associar “investigações” apenas às polícias judiciárias e “interdição de obras” apenas a órgãos municipais.",
+  "conhecimento": "Art. 1º, V e VII, do Decreto nº 1.655/1995: PRF faz perícias e investigações para elucidar acidentes de trânsito e interdita obras não autorizadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-10",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Competências da PRF (Decreto nº 1.655/1995)",
+  "subassunto": "Prerrogativas conferidas pelo documento de identidade funcional",
+  "dificuldade": 5,
+  "raciocinio": "Verificar no art. 2º a condição temporal exigida para a prioridade em transporte e comunicação.",
+  "enunciado": "O documento de identidade funcional dos servidores policiais da PRF confere ao portador livre porte de arma e franco acesso aos locais sob fiscalização do órgão, assegurando-lhe prioridade em todos os tipos de transporte e comunicação, ainda que fora de serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De acordo com o art. 2º do Decreto nº 1.655/1995, a identidade funcional do policial rodoviário federal realmente garante livre porte de arma e franco acesso aos locais sob fiscalização do órgão, nos termos da legislação vigente. Contudo, a prioridade em todos os tipos de transporte e comunicação é assegurada expressamente apenas quando o servidor estiver em serviço. Estender essa prioridade ao período de folga viola a limitação do decreto.",
+  "pegadinha": "Confunde a amplitude do livre porte de arma com a prioridade em transporte e comunicação, que só vale quando o policial está em serviço.",
+  "conhecimento": "Art. 2º do Decreto nº 1.655/1995: identidade funcional dá livre porte de arma e franco acesso; prioridade em transporte e comunicação vale só em serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-11",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Retenção de documento de identificação pessoal (Lei nº 5.553/1968)",
+  "subassunto": "Devolução imediata na entrada em órgãos públicos ou particulares versus prazo de cinco dias",
+  "dificuldade": 5,
+  "raciocinio": "Separar o prazo de até cinco dias do art. 2º, caput, da devolução imediata exigida pelo art. 2º, § 2º, para ingresso em repartições ou estabelecimentos.",
+  "enunciado": "Vedada a retenção de documento de identificação pessoal, ainda que em fotocópia autenticada, quando ele for indispensável para entrada em órgão público ou particular, admite-se a retenção por até cinco dias para extração de dados, exigindo-se ordem judicial apenas após esse prazo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei nº 5.553/1968 realmente proíbe a retenção de documento de identificação pessoal, mesmo em fotocópia autenticada ou pública-forma, e o art. 2º, caput e § 1º, fixa prazo de até cinco dias para extração de dados exigidos para determinado ato, dependendo de ordem judicial além desse limite. Porém, quando o documento for indispensável para a entrada em órgãos públicos ou particulares, o art. 2º, § 2º, determina que os dados sejam anotados no ato e o documento devolvido imediatamente.",
+  "pegadinha": "Aplica o prazo geral de cinco dias do art. 2º, caput, à hipótese específica de entrada em prédios públicos ou particulares, que exige devolução imediata.",
+  "conhecimento": "Art. 2º, caput e §§ 1º e 2º, da Lei nº 5.553/1968: cinco dias vale para realização de ato; para entrada em órgão público ou particular, a devolução é imediata.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-12-12",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Retenção de documento de identificação pessoal (Lei nº 5.553/1968)",
+  "subassunto": "Natureza contravencional e responsabilidade de quem ordena a retenção na pessoa jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir no art. 3º e parágrafo único a espécie penal (contravenção), a pena cominada e quem responde quando o preposto age sob ordem.",
+  "enunciado": "Se o preposto de pessoa jurídica de direito privado retém o documento de identificação de visitante por ordem de seu superior, configura-se contravenção penal punível com prisão simples de um a três meses ou multa, respondendo pela infração quem ordenou o ato, e não o executante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º da Lei nº 5.553/1968 tipifica a retenção indevida de documento de identificação pessoal como contravenção penal, com pena de prisão simples de um a três meses ou multa. Pelo parágrafo único do mesmo artigo, quando a infração é praticada por preposto ou agente de pessoa jurídica, considera-se responsável quem ordenou o ato que causou a retenção. O executante só responde como infrator se agir com desobediência ou inobservância de ordens ou instruções expressas.",
+  "pegadinha": "Testa dois pontos contra-intuitivos: a infração é contravenção (não crime) e, havendo ordem, responde quem mandou, excluindo o preposto que cumpriu a determinação.",
+  "conhecimento": "Art. 3º e parágrafo único da Lei nº 5.553/1968: contravenção penal (prisão simples de 1 a 3 meses ou multa); responde quem ordenou, salvo desobediência do executante.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-dh-01-01",
   "materia": "dh",
   "aula": "dh-06",
@@ -14961,6 +16381,706 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "explicacao": "Como o tempo de espera não diminuiu, a terceira premissa garante que o relatório é entregue no turno, e a segunda condicional impõe que é falsa a conjunção “Marcos patrulha o trecho norte e Luísa coordena a triagem”. Por sua vez, a primeira condicional garante que o plantão não está completo. Porém, uma conjunção falsa apenas indica que pelo menos uma das partes falhou: Marcos pode muito bem patrulhar o trecho norte desde que Luísa não coordene a triagem, o que impede concluir que Marcos não patrulha o trecho norte.",
   "pegadinha": "Acerto nas duas primeiras conclusões aliado à falsa impressão de que negar uma conjunção (A ∧ B) obrigaria tanto A quanto B a serem falsas.",
   "conhecimento": "Ao concluir pela falsidade de uma conjunção (A ∧ B) pela negação do consequente, só se pode afirmar (~A ∨ ~B), não sendo válido garantir isoladamente que ~A é verdadeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio simples",
+  "subassunto": "Hediondez em grupo de extermínio e tutela da vida extrauterina",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a única exceção de hediondez do homicídio simples e a dispensa de viabilidade futura da vida extrauterina.",
+  "enunciado": "O homicídio simples apenas integra o rol dos crimes hediondos quando praticado em atividade típica de grupo de extermínio, ainda que por um único agente, prescindindo a tipificação do delito da viabilidade futura da vida extrauterina da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 1º, I, da Lei nº 8.072/1990, o homicídio simples só é hediondo quando cometido em atividade típica de grupo de extermínio, mesmo que haja apenas um executor. Além disso, o art. 121 do Código Penal protege a vida humana extrauterina sem exigir que ela seja viável no futuro. Assim, matar um recém-nascido com doença fatal já configura homicídio.",
+  "pegadinha": "Associar o termo “apenas” a erro ou imaginar que “grupo de extermínio” exige concurso de vários agentes no crime.",
+  "conhecimento": "O homicídio simples só é hediondo em atividade típica de grupo de extermínio, ainda que por um só agente, e o art. 121 do CP não exige viabilidade futura da vida extrauterina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Pluralidade de qualificadoras e incomunicabilidade da paga ou promessa",
+  "dificuldade": 5,
+  "raciocinio": "Checar a regra do STJ para duas qualificadoras e a natureza pessoal (não elementar) da paga ou promessa de recompensa.",
+  "enunciado": "Reconhecidas duas qualificadoras no homicídio, uma qualifica o crime e a outra atua como agravante, se prevista em lei, ou como circunstância judicial; contudo, a qualificadora da paga ou promessa de recompensa comunica-se ao mandante por constituir elementar do delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando há duas ou mais qualificadoras no homicídio, o juiz usa uma para qualificar o crime e aplica as demais como agravantes, se estiverem no art. 61 do Código Penal, ou como circunstâncias judiciais na pena-base. Porém, a paga ou promessa de recompensa do art. 121, § 2º, I, não é elementar do homicídio, mas circunstância pessoal ligada apenas ao executor. Por força do art. 30 do Código Penal e da jurisprudência do STJ, ela não se comunica ao mandante.",
+  "pegadinha": "Apresentar a primeira metade rigorosamente verdadeira e classificar a qualificadora como elementar comunicável no final.",
+  "conhecimento": "A qualificadora da paga ou promessa de recompensa (art. 121, § 2º, I, do CP) é circunstância pessoal não elementar e não se comunica ao mandante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Homicídio pela tortura versus tortura qualificada pela morte",
+  "dificuldade": 5,
+  "raciocinio": "Separar o dolo de matar com emprego de tortura (Tribunal do Júri) do crime preterdoloso de tortura com morte (juízo singular).",
+  "enunciado": "Se o agente inflige intenso sofrimento à vítima com dolo de matar, responde por homicídio qualificado pela tortura, julgado pelo Tribunal do Júri; porém, se visa apenas torturar e a morte decorre de culpa, configura-se crime preterdoloso de competência do juízo singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A diferença entre os dois crimes está na intenção do autor. Quando o agente quer matar e usa a tortura como meio para prolongar o sofrimento, incide o homicídio qualificado do art. 121, § 2º, III, do Código Penal, julgado pelo Tribunal do Júri. Se a intenção era apenas torturar e a morte ocorreu por culpa, configura-se tortura qualificada pelo resultado morte (art. 1º, § 3º, da Lei nº 9.455/1997), crime preterdoloso julgado pelo juiz singular.",
+  "pegadinha": "Achar que toda morte ligada à tortura vai a julgamento no Tribunal do Júri ou desconfiar do termo “apenas”.",
+  "conhecimento": "O homicídio qualificado pela tortura exige dolo de matar (Júri), enquanto a tortura qualificada pela morte é preterdolosa (juízo singular).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Conexão teleológica, consequencial e ocasional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a conexão ocasional tem previsão legal como qualificadora no art. 121, § 2º, V, do CP.",
+  "enunciado": "Ao subtrair bens de um depósito, Carlos reconhece um desafeto que entra no local e o mata por inimizade anterior, sem visar à execução, ocultação ou impunidade do delito patrimonial; nesse caso, o homicídio qualifica-se pela conexão ocasional, em concurso material com o furto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 121, § 2º, V, do Código Penal qualifica o homicídio apenas na conexão teleológica (para assegurar a execução de outro crime) e na consequencial (para garantir ocultação, impunidade ou vantagem de outro delito). Quando a morte acontece apenas por ocasião de outro crime, por inimizade pessoal sem vínculo com o delito patrimonial, há conexão ocasional. Como a lei não prevê a conexão ocasional como qualificadora, o agente responde pelo furto em concurso material com homicídio simples, salvo presença de outra qualificadora.",
+  "pegadinha": "Misturar o concurso material verdadeiro com o nome técnico real “conexão ocasional”, que não qualifica o homicídio.",
+  "conhecimento": "Apenas as conexões teleológica e consequencial qualificam o homicídio no art. 121, § 2º, V, do CP; a conexão ocasional não o qualifica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio funcional",
+  "subassunto": "Parentesco por afinidade nas alíneas do art. 121, § 2º, VII",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a extensão do parentesco na alínea “a” (só consanguíneo) e na alínea “b” (inclusive por afinidade) do art. 121, § 2º, VII, do CP.",
+  "enunciado": "Praticado em razão da função pública, o homicídio contra o sogro de um oficial de justiça incide na qualificadora do homicídio funcional, ao passo que o mesmo fato contra o sogro de um policial militar não configura tal qualificadora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com a Lei nº 15.134/2025, o art. 121, § 2º, VII, do Código Penal passou a tratar de forma diferente os dois grupos de agentes públicos. Na alínea “b”, que alcança membros do Judiciário, do Ministério Público, da Defensoria, da Advocacia Pública e oficiais de justiça, a lei protege expressamente parentes até o terceiro grau, inclusive por afinidade, como o sogro. Já na alínea “a”, voltada aos agentes de segurança pública, a proteção abrange apenas parentes consanguíneos até o terceiro grau, não cabendo estendê-la por analogia contra o réu.",
+  "pegadinha": "Presumir tratamento simétrico entre policiais e oficiais de justiça quanto ao parentesco por afinidade.",
+  "conhecimento": "No art. 121, § 2º, VII, do CP, a alínea “a” restringe-se ao parente consanguíneo até o terceiro grau, enquanto a alínea “b” inclui o parentesco por afinidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Arma de uso restrito ou proibido e concurso com porte ilegal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a absorção do porte ilegal pelo homicídio qualificado do art. 121, § 2º, VIII, é absoluta ou cede diante de contexto fático distinto.",
+  "enunciado": "A qualificadora do homicídio cometido com emprego de arma de fogo de uso restrito ou proibido constitui norma penal em branco de natureza objetiva e sempre absorve o crime de porte ilegal da arma, ainda que este ocorra em contexto fático autônomo e destacado no tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora do art. 121, § 2º, VIII, do Código Penal realmente é norma penal em branco de natureza objetiva, pois o conceito de arma de uso restrito ou proibido vem de regulamento (Decreto nº 11.615/2023). Em regra, o homicídio qualificado absorve a posse ou o porte ilegal quando a arma é usada apenas como meio na execução do crime. Entretanto, se ficar provado que o agente já portava a arma em contexto fático distinto e destacado no tempo, responde em concurso de crimes.",
+  "pegadinha": "Transformar a regra geral da consunção em regra absoluta mesmo quando há autonomia fática e temporal do porte.",
+  "conhecimento": "O homicídio qualificado do art. 121, § 2º, VIII, do CP só absorve o porte ilegal quando este integra a execução; em contexto fático distinto, há concurso de crimes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio culposo",
+  "subassunto": "Causa de aumento pela fuga e natureza jurídica do perdão judicial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a majorante da fuga no § 4º e a Súmula 18 do STJ sobre a natureza declaratória da sentença de perdão judicial.",
+  "enunciado": "No homicídio culposo, incide aumento de um terço se o agente foge para evitar prisão em flagrante; todavia, concedido o perdão judicial diante da gravidade das consequências morais suportadas pelo autor, a sentença tem natureza condenatória e subsiste para fins de reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o art. 121, § 4º, primeira parte, do Código Penal aumenta em um terço a pena do homicídio culposo quando o agente foge para evitar a prisão em flagrante. Porém, quando o juiz concede o perdão judicial do art. 121, § 5º (previsto como causa extintiva no art. 107, IX), a sentença não é condenatória. Segundo a Súmula 18 do STJ, ela é apenas declaratória da extinção da punibilidade, não gerando reincidência nem qualquer efeito penal ou extrapenal.",
+  "pegadinha": "Misturar a majorante verdadeira com a tese superada de que o perdão judicial teria natureza condenatória com efeitos secundários.",
+  "conhecimento": "Pela Súmula 18 do STJ, a sentença concessiva do perdão judicial (art. 121, § 5º, do CP) é declaratória da extinção da punibilidade, sem efeitos condenatórios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Homicídio contra menor de 14 anos, teoria da atividade e bis in idem",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a teoria da atividade à idade da vítima e checar a independência de violência doméstica e a vedação ao bis in idem com o § 4º.",
+  "enunciado": "Se o agente atira em vítima de treze anos que morre após completar quatorze, incide a qualificadora do homicídio contra menor de quatorze anos, que independe de violência doméstica, vedada a cumulação com a causa de aumento etária do § 4º do art. 121.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora do art. 121, § 2º, IX, do Código Penal (incluída pela Lei nº 14.344/2022) aplica-se a qualquer homicídio contra menor de catorze anos, independentemente de contexto doméstico ou familiar. Pela teoria da atividade (art. 4º do Código Penal), considera-se a idade da vítima no momento da conduta, e não na data da morte. Como a idade passou a qualificar o crime, não se pode cumular a antiga causa de aumento do art. 121, § 4º, sob pena de dupla punição pelo mesmo fato (bis in idem).",
+  "pegadinha": "Achar que a morte após os catorze anos afasta a qualificadora ou supor que a lei exige vínculo familiar.",
+  "conhecimento": "No homicídio contra menor de 14 anos (art. 121, § 2º, IX, do CP), a idade afere-se no momento da conduta, independe de violência doméstica e afasta a majorante do § 4º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Induzimento, instigação ou auxílio a suicídio ou automutilação",
+  "subassunto": "Crime formal, hediondez em rede social e lesão grave em menor de 14 anos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o alcance exato do art. 122, § 6º, do CP, que só desloca para o art. 129, § 2º, quando a lesão for gravíssima.",
+  "enunciado": "O induzimento à automutilação é crime formal e hediondo quando praticado por rede social; todavia, se a instigação dirigida a vítima de treze anos provoca lesão corporal de natureza grave, o autor responde diretamente pelo delito de lesão corporal grave do art. 129, § 1º, do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após a Lei nº 13.968/2019, o crime do art. 122 do Código Penal passou a ser formal, e a Lei nº 14.811/2024 incluiu a forma praticada por rede social (§ 4º) no rol dos crimes hediondos (art. 1º, X, da Lei nº 8.072/1990). Contudo, o § 6º do art. 122 manda aplicar o crime de lesão corporal apenas quando a vítima menor de catorze anos sofre lesão gravíssima (art. 129, § 2º). Se a lesão for grave, o agente responde pelo próprio art. 122, § 1º, com a pena duplicada pelo § 3º, II.",
+  "pegadinha": "Trocar lesão corporal gravíssima (art. 129, § 2º) por lesão corporal grave (art. 129, § 1º) na regra do art. 122, § 6º, do CP.",
+  "conhecimento": "No art. 122, § 6º, do CP, somente a lesão gravíssima em vítima menor de 14 anos desloca a tipificação para o art. 129, § 2º; na lesão grave, permanece no art. 122 com pena duplicada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Aborto",
+  "subassunto": "Teoria pluralista e aborto majorado preterdoloso (art. 127 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Checar a exceção à teoria monista nos arts. 124 e 126 e a incidência do art. 127 pelos meios empregados mesmo sem morte do feto.",
+  "enunciado": "No aborto consentido por gestante maior e capaz, aplica-se excepcionalmente a teoria pluralista do concurso de pessoas; se dos meios empregados pelo terceiro resultar, por culpa, lesão corporal grave à gestante, incide o aumento de um terço ainda que o feto sobreviva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No aborto com consentimento válido, o Código Penal abre exceção à teoria monista e adota a teoria pluralista: a gestante responde pelo art. 124, parte final, e o terceiro responde pelo art. 126. Além disso, o art. 127 prevê forma preterdolosa que aumenta a pena do terceiro em um terço se a gestante sofre lesão grave por culpa, seja em consequência do aborto consumado, seja pelos meios empregados para provocá-lo. Por isso, a majorante incide mesmo quando o feto sobrevive.",
+  "pegadinha": "Supor que a sobrevivência do feto impede a aplicação do aumento de pena do art. 127 do CP.",
+  "conhecimento": "O aborto consentido segue a teoria pluralista (arts. 124 e 126) e a majorante preterdolosa do art. 127 incide pelos meios empregados ainda que o aborto não se consume.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Aborto legal",
+  "subassunto": "Feto anencefálico (ADPF 54) e aborto humanitário (art. 128, II)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a tese da ADPF 54 e os três requisitos legais do aborto humanitário no art. 128, II, do CP, que dispensa ordem judicial.",
+  "enunciado": "Embora a interrupção de gravidez de feto anencefálico não configure crime conforme o STF, o aborto humanitário em gestação resultante de estupro, ainda que praticado por médico com consentimento da vítima capaz, exige prévia autorização judicial para afastar a ilicitude da conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na ADPF 54, o STF decidiu que não há crime na interrupção da gravidez de feto anencefálico. Quanto ao aborto humanitário ou sentimental, previsto no art. 128, II, do Código Penal, a lei não exige autorização judicial. Para afastar a ilicitude, bastam três requisitos: ser praticado por médico, resultar a gravidez de estupro e haver consentimento prévio da gestante ou, quando incapaz, de seu representante legal.",
+  "pegadinha": "Acrescentar exigência inexistente de autorização judicial ao aborto decorrente de estupro previsto no art. 128, II, do CP.",
+  "conhecimento": "O aborto humanitário (art. 128, II, do CP) dispensa autorização judicial, exigindo apenas médico, gravidez resultante de estupro e consentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo de contágio venéreo",
+  "subassunto": "Ação penal condicionada e crime de mão própria (art. 130 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 130 é o único crime de ação condicionada do Capítulo III e se admite participação mesmo sem coautoria.",
+  "enunciado": "Entre os crimes de periclitação da vida e da saúde previstos no Código Penal, apenas o perigo de contágio venéreo procede mediante representação, delito classificado como de mão própria que, embora incompatível com a coautoria, admite a participação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos crimes de periclitação da vida e da saúde (arts. 130 a 136 do CP), somente o perigo de contágio venéreo exige representação da vítima para iniciar o processo (art. 130, § 2º, do CP); todos os demais são de ação penal pública incondicionada. Além disso, como o crime só pode ser praticado pessoalmente por quem está contaminado, mediante ato sexual ou libidinoso, ele é de mão própria. Por isso, não existe coautoria, mas outra pessoa pode atuar como partícipe, por exemplo instigando o agente a praticar o ato.",
+  "pegadinha": "Usar a palavra “apenas” em um item verdadeiro e juntar ação penal com a diferença entre coautoria e participação no crime de mão própria.",
+  "conhecimento": "O art. 130 é o único delito do Capítulo III dependente de representação e, por ser de mão própria, afasta a coautoria sem impedir a participação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo de contágio de moléstia grave",
+  "subassunto": "Forma livre, dolo específico e consequência da lesão grave (art. 131 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que acontece quando a contaminação produz lesão leve (absorvida) de quando produz lesão grave ou morte (crime mais grave).",
+  "enunciado": "O crime de perigo de contágio de moléstia grave é de forma livre e exige dolo específico de transmitir a enfermidade, de modo que, caso a contaminação se concretize e produza lesão corporal leve ou grave na vítima, tais resultados restam absorvidos pelo delito de perigo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 131 do CP, o agente pode usar qualquer meio capaz de transmitir a doença (crime de forma livre) e precisa agir com a intenção específica de contaminar a vítima. Se a transmissão ocorrer e causar apenas lesão leve, essa lesão fica absorvida pelo crime do art. 131. Porém, se a doença gerar lesão corporal grave ou morte, o agente responde pelo crime de lesão corporal grave ou de homicídio, que não ficam absorvidos pelo delito de perigo.",
+  "pegadinha": "Colocar duas regras verdadeiras no início e estender a absorção, que só vale para a lesão leve, também para a lesão corporal grave.",
+  "conhecimento": "No art. 131 do CP, a lesão leve decorrente do contágio é absorvida, mas a lesão grave ou a morte atraem a responsabilização pelo crime de dano correspondente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo para a vida ou saúde de outrem",
+  "subassunto": "Subsidiariedade expressa, perigo concreto e consentimento do ofendido (art. 132 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a cláusula subsidiária do art. 132, a exigência de vítima determinada sob perigo concreto e a indisponibilidade do bem jurídico.",
+  "enunciado": "O crime de perigo para a vida ou saúde de outrem possui natureza expressamente subsidiária, exige exposição de pessoa determinada a perigo concreto, direto e iminente, e sua configuração subsiste ainda que haja consentimento do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 132 do CP traz a cláusula “se o fato não constitui crime mais grave”, o que o torna um delito expressamente subsidiário. Para existir o crime, é preciso comprovar perigo concreto, imediato (iminente) e dirigido a pessoa certa e determinada (direto), pois se o risco atingir número indeterminado de pessoas haverá crime de perigo comum. Como a vida e a saúde são bens indisponíveis, o fato de a vítima concordar com o risco não afasta o delito.",
+  "pegadinha": "Levar o candidato a achar que o consentimento da vítima elimina o crime quando ela aceita se expor ao perigo.",
+  "conhecimento": "O art. 132 do CP é expressamente subsidiário, exige perigo concreto, direto e iminente contra vítima determinada e torna irrelevante o consentimento do ofendido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo para a vida ou saúde de outrem",
+  "subassunto": "Majorante do transporte irregular de trabalhadores (art. 132, parágrafo único, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a fração exata da causa de aumento do parágrafo único do art. 132 (1/6 a 1/3, e não 1/3 fixo).",
+  "enunciado": "João transportou trabalhadores para prestação de serviços em estabelecimento rural sem observância das normas legais, expondo dolosamente a vida deles a perigo direto e iminente; nesse caso, aplica-se ao delito do art. 132 do Código Penal aumento de pena fixo de um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O caso descrito se encaixa perfeitamente no crime do art. 132 do CP com a causa de aumento prevista no parágrafo único, que trata do transporte irregular de pessoas para prestação de serviços em estabelecimentos de qualquer natureza. No entanto, a lei prevê que a pena será aumentada de um sexto a um terço, e não em fração fixa de um terço. A fração fixa de um terço aparece em outros crimes do mesmo capítulo, como abandono de incapaz e maus-tratos.",
+  "pegadinha": "Trocar a fração variável de 1/6 a 1/3 do art. 132, parágrafo único, pela fração fixa de 1/3 usada nos arts. 133, § 3º, e 136, § 3º.",
+  "conhecimento": "No art. 132, parágrafo único, do CP, o transporte irregular de trabalhadores aumenta a pena de 1/6 a 1/3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Abandono de incapaz",
+  "subassunto": "Conceito penal de incapaz e exigência de perigo concreto (art. 133 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir incapacidade civil da incapacidade fática de se defender e verificar se houve exposição efetiva a perigo.",
+  "enunciado": "Para a caracterização do abandono de incapaz, o conceito de incapacidade prescinde do enquadramento civil da vítima, mas a tipicidade do fato exige perigo concreto, ficando afastada se o responsável deixar a pessoa em local onde será prontamente assistida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 133 do CP, incapaz não é apenas quem a lei civil considera incapaz, mas qualquer pessoa que, por qualquer motivo, não consiga se defender sozinha dos riscos do abandono. Além disso, trata-se de crime de perigo concreto, que exige risco real à vida ou à saúde da vítima. Por isso, não há crime se o responsável deixa a pessoa em hospital ou creche onde receberá atendimento imediato, sem ficar exposta a perigo.",
+  "pegadinha": "Misturar a ideia de que a incapacidade independe do Direito Civil com a exclusão do crime quando o incapaz é deixado em local seguro com pronta assistência.",
+  "conhecimento": "O art. 133 do CP adota conceito fático de incapacidade e exige perigo concreto, afastado quando há pronta assistência no local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Abandono de incapaz",
+  "subassunto": "Natureza preterdolosa das qualificadoras e penas da Lei 15.163/2025 (art. 133, §§ 2º e 3º, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o agente teve culpa ou dolo eventual quanto à morte, pois a qualificadora do art. 133, § 2º, é exclusivamente preterdolosa.",
+  "enunciado": "Se Carlos, curador de pessoa incapaz de defender-se, abandoná-la em lugar ermo assumindo e aceitando o risco de sua morte, que efetivamente ocorre, responderá por abandono de incapaz qualificado pela morte, com pena de reclusão de 8 a 14 anos aumentada de um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora a Lei nº 15.163/2025 tenha de fato elevado a pena do abandono de incapaz com resultado morte para reclusão de 8 a 14 anos (art. 133, § 2º, do CP) e o § 3º preveja aumento de um terço para curador e lugar ermo, essa qualificadora é preterdolosa. Isso significa que o agente precisa ter dolo no abandono, mas apenas culpa no resultado morte. Como Carlos assumiu e aceitou o risco de matar (dolo eventual), ele responde por homicídio, e não por abandono de incapaz qualificado.",
+  "pegadinha": "Apresentar a pena correta atualizada pela Lei 15.163/2025 e as majorantes reais do § 3º para disfarçar o dolo eventual, que afasta a figura preterdolosa.",
+  "conhecimento": "As qualificadoras do art. 133, §§ 1º e 2º, exigem culpa no resultado; se houver dolo direto ou eventual de morte, o agente responde por homicídio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Exposição ou abandono de recém-nascido",
+  "subassunto": "Comunicabilidade da elementar subjetiva e desonra alheia (art. 134 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o art. 30 do CP ao terceiro que ajuda a mãe, mas negar o privilégio do art. 134 ao marido que oculta desonra alheia.",
+  "enunciado": "O terceiro que, ciente do motivo, auxilia a mãe a abandonar recém-nascido para ocultar desonra própria responde pelo art. 134 do Código Penal, mas o marido que sozinho abandona o bebê sob seus cuidados, fruto de traição da esposa, responde por abandono de incapaz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 134 do CP, a finalidade de ocultar desonra própria é uma elementar do crime e, pela regra do art. 30 do CP, comunica-se aos coautores e partícipes que saibam desse motivo e atuem junto com a mãe. Já o marido que, sozinho e indignado com a traição da esposa, abandona o recém-nascido sob seus cuidados não oculta desonra própria, mas alheia. Por faltar essa exigência do tipo privilegiado, ele responde pelo crime mais grave de abandono de incapaz (art. 133 do CP).",
+  "pegadinha": "Contrastar o terceiro estranho beneficiado pela forma privilegiada com o marido traído enquadrado no crime mais grave de abandono de incapaz.",
+  "conhecimento": "A desonra própria do art. 134 comunica-se ao partícipe ciente do motivo (art. 30 do CP), mas não beneficia quem abandona o recém-nascido por desonra alheia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Exposição ou abandono de recém-nascido",
+  "subassunto": "Consumação e cabimento de tentativa nas formas comissiva e omissiva (art. 134 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Checar a classificação quanto ao momento consumativo e lembrar que a modalidade omissiva é unissubsistente e não admite tentativa.",
+  "enunciado": "O crime de exposição ou abandono de recém-nascido classifica-se como instantâneo de efeitos permanentes e admite a modalidade tentada tanto na forma comissiva quanto na omissiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 134 do CP é de fato crime instantâneo de efeitos permanentes, pois se consuma no instante da exposição ou do abandono, mas seus efeitos seguem enquanto o bebê permanece em perigo. Quanto à tentativa, ela só é possível na modalidade comissiva, quando a ação pode ser dividida em etapas, como levar o bebê até um local ermo e ser impedido antes de deixá-lo. Na modalidade omissiva, o crime ocorre em ato único (unissubsistente), não admitindo tentativa.",
+  "pegadinha": "Acertar a classificação mais técnica no começo e estender a possibilidade de tentativa também para a modalidade omissiva.",
+  "conhecimento": "O art. 134 do CP é crime instantâneo de efeitos permanentes e só admite tentativa na forma comissiva, nunca na omissiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Omissão de socorro",
+  "subassunto": "Risco pessoal, assistência mediata e recusa da vítima (art. 135 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o risco pessoal dispensa também o pedido de socorro à autoridade pública e se a recusa da vítima torna o fato atípico.",
+  "enunciado": "Mesmo diante de risco pessoal concreto que impeça a prestação de assistência imediata a pessoa ferida ao desamparo, configura-se a omissão de socorro se o agente, podendo acionar a autoridade pública, deixa de fazê-lo, ainda que a vítima recuse auxílio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 135 do CP, o risco pessoal só dispensa o agente de prestar o socorro diretamente com as próprias mãos (assistência imediata). Se mesmo assim ele pode chamar a autoridade pública (assistência mediata) e se omite, comete o crime de omissão de socorro. Além disso, a recusa da vítima em receber ajuda não elimina o delito, pois a vida e a saúde são bens indisponíveis.",
+  "pegadinha": "Juntar dois fatores que parecem desculpar a omissão pelo senso comum — o risco pessoal e a recusa da própria vítima — quando nenhum dos dois afasta o crime nesse cenário.",
+  "conhecimento": "Na omissão de socorro, o risco pessoal não dispensa o pedido de auxílio à autoridade pública e a recusa da vítima é irrelevante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Condicionamento de atendimento médico-hospitalar",
+  "subassunto": "Norma penal em branco homogênea: emergência versus urgência (art. 135-A do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 135-A abrange formulários administrativos e se pode ser estendido ao atendimento de urgência da Lei 9.656/1998.",
+  "enunciado": "O crime de condicionamento de atendimento médico-hospitalar emergencial abrange tanto a exigência de cheque-caução quanto a imposição de preenchimento prévio de formulários administrativos, aplicando-se igualmente aos casos classificados legalmente como de urgência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 135-A do CP pune tanto exigir cheque-caução ou outra garantia quanto impor o preenchimento prévio de formulários administrativos como condição para o atendimento emergencial. Porém, trata-se de norma penal em branco homogênea completada pelo art. 35-C da Lei nº 9.656/1998, que separa emergência (risco imediato de vida ou lesões irreparáveis) de urgência (acidentes pessoais ou complicações gestacionais). Como a lei penal cita apenas atendimento emergencial, não se pode estender o crime aos casos de urgência, pois é proibida a analogia prejudicial ao réu.",
+  "pegadinha": "Tratar urgência e emergência como sinônimos após afirmar corretamente a inclusão dos formulários administrativos.",
+  "conhecimento": "O art. 135-A do CP aplica-se somente ao atendimento de emergência (art. 35-C, I, da Lei 9.656/1998), não alcançando o de urgência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Condicionamento de atendimento médico-hospitalar",
+  "subassunto": "Consumação formal e causa de aumento por lesão grave (art. 135-A do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a consumação prescinde da entrega da garantia e conferir a fração exata da majorante do parágrafo único do art. 135-A.",
+  "enunciado": "O crime do art. 135-A do Código Penal consuma-se com a mera exigência da garantia ou do preenchimento prévio de formulários como condição para o atendimento emergencial, independentemente de anuência do paciente, aumentando-se a pena até o dobro se da negativa resultar lesão corporal grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 135-A do CP é formal, ou seja, fica consumado no momento em que o agente faz a exigência indevida para liberar o atendimento de emergência, mesmo que o paciente se recuse a assinar ou entregar a garantia. Além disso, o parágrafo único do art. 135-A determina que a pena é aumentada até o dobro se a recusa de atendimento gerar lesão corporal grave, e até o triplo se resultar morte. Essa fração difere da omissão de socorro do art. 135, que aumenta de metade na lesão grave.",
+  "pegadinha": "Fazer o candidato confundir o aumento “até o dobro” do art. 135-A com o aumento “de metade” do art. 135, ou achar que o paciente precisa ceder à exigência.",
+  "conhecimento": "O art. 135-A do CP é crime formal consumado com a mera exigência e tem pena aumentada até o dobro se da negativa resultar lesão corporal grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Rixa qualificada",
+  "subassunto": "Rixoso vítima de lesão grave e ingresso posterior ao resultado qualificador (art. 137, parágrafo único, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o rixoso ferido gravemente responde pela qualificada, mas quem entra na rixa após o resultado qualificador responde apenas pela forma simples.",
+  "enunciado": "Durante uma rixa, Pedro sofreu lesão corporal grave e, somente após esse resultado, Marcos ingressou na contenda; nesse cenário, tanto Pedro, mesmo sendo a vítima da lesão, quanto Marcos responderão pelo crime de rixa qualificada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 137, parágrafo único, do CP, até mesmo o participante que sofre a lesão corporal grave responde por rixa qualificada, pois a lei não faz exceção em seu favor. Contudo, quem entra na briga somente depois que a lesão grave ou a morte já aconteceu não concorreu para esse resultado. Por isso, Marcos responde apenas por rixa simples (art. 137, caput, do CP), e não pela forma qualificada.",
+  "pegadinha": "Acertar o detalhe contraintuitivo sobre o rixoso ferido responder pela forma qualificada e esconder o erro na situação de quem aderiu após o resultado.",
+  "conhecimento": "Na rixa qualificada, responde pela majoração o próprio rixoso gravemente ferido e quem saiu antes do resultado, mas não quem ingressou na briga depois dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Calúnia e difamação",
+  "subassunto": "Propalação, divulgação e crime contra os mortos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se quem divulga calúnia sabendo-a falsa recebe a mesma pena e se a punição contra mortos vale só para calúnia.",
+  "enunciado": "Incorre na mesma pena da calúnia quem, ciente da falsidade, apenas divulga imputação falsa de crime atribuída a pessoa já falecida, ao passo que a difamação não é punível contra os mortos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 138, § 1º, do Código Penal, quem propala ou divulga a calúnia sabendo que ela é falsa sofre a mesma pena de quem criou a mentira. O § 2º do mesmo artigo prevê expressamente que a calúnia contra os mortos é punível. Já no art. 139 não existe previsão semelhante, razão pela qual a difamação contra mortos não é punida.",
+  "pegadinha": "Usar “apenas” na conduta de divulgar e juntar a diferença de punibilidade contra mortos para induzir o candidato a achar o item restritivo ou incorreto.",
+  "conhecimento": "Propalar ou divulgar calúnia sabendo da falsidade gera a mesma pena, e apenas a calúnia é punível contra os mortos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Difamação",
+  "subassunto": "Exceção da verdade e nexo com a função pública",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o fato desonroso narrado sobre o servidor público tem relação com o exercício das funções dele.",
+  "enunciado": "Caso Pedro relate a colegas de repartição fato desonroso, porém verdadeiro e não criminoso, relativo à vida privada de um servidor público, ficará isento de responder por difamação se provar a veracidade da imputação mediante exceção da verdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na difamação, prevista no art. 139 do Código Penal, o crime ocorre mesmo quando o fato ofensivo à reputação é verdadeiro. Pelo parágrafo único do art. 139, a exceção da verdade só é admitida se o ofendido for funcionário público e a ofensa estiver ligada ao exercício de suas funções. Como o episódio diz respeito à vida privada do servidor, não cabe exceção da verdade.",
+  "pegadinha": "Colocar um servidor público como vítima em ambiente de repartição para fazer parecer que a exceção da verdade seria admitida, escondendo que o fato é da vida privada.",
+  "conhecimento": "A exceção da verdade na difamação exige dois requisitos juntos: vítima funcionário público e ofensa ligada ao exercício da função.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Crimes contra a honra",
+  "subassunto": "Pessoa jurídica como sujeito passivo",
+  "dificuldade": 5,
+  "raciocinio": "Separar honra objetiva de honra subjetiva e lembrar o único tipo de crime que a pessoa jurídica pode praticar.",
+  "enunciado": "A pessoa jurídica pode figurar como sujeito passivo de difamação e, apenas quando lhe for imputada falsamente a prática de crime ambiental, de calúnia, sendo incabível contra ela o delito de injúria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A pessoa jurídica tem reputação no mercado, ou seja, honra objetiva, por isso pode ser vítima de difamação (art. 139 do Código Penal). Também pode sofrer calúnia (art. 138), mas somente quando o fato criminoso falsamente atribuído for crime ambiental, único campo em que ela pode ser responsabilizada penalmente. Já a injúria (art. 140) protege a dignidade e o decoro, que são próprios da pessoa física.",
+  "pegadinha": "Empregar “apenas” para a calúnia contra pessoa jurídica e afirmar que ela pode sofrer dois dos três crimes contra a honra, o que soa estranho a quem não estudou o ponto.",
+  "conhecimento": "Pessoa jurídica pode ser vítima de difamação e de calúnia ligada a crime ambiental, mas nunca de injúria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria",
+  "subassunto": "Perdão judicial e inaplicabilidade à difamação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais crimes contra a honra admitem o perdão judicial por provocação ou retorsão imediata.",
+  "enunciado": "O juiz pode deixar de aplicar a pena quando o ofendido, de forma reprovável, provocou diretamente a ofensa ou no caso de retorsão imediata consistente em outra injúria, hipótese de perdão aplicável tanto à injúria quanto à difamação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 140, § 1º, I e II, do Código Penal autoriza o juiz a deixar de aplicar a pena quando o ofendido provocou diretamente a injúria de forma reprovável ou quando houve retorsão imediata consistente em outra injúria. Contudo, esse perdão judicial é previsto exclusivamente para o crime de injúria. Ele não se estende à difamação nem à calúnia.",
+  "pegadinha": "Reproduzir corretamente as duas hipóteses do art. 140, § 1º, e ampliar o benefício no final para abranger também a difamação.",
+  "conhecimento": "O perdão judicial por provocação reprovável ou retorsão imediata do art. 140, § 1º, aplica-se somente à injúria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria real e ação penal",
+  "subassunto": "Cúmulo de penas e dispensa de queixa quando há lesão corporal",
+  "dificuldade": 5,
+  "raciocinio": "Combinar a regra do cúmulo de penas do art. 140, § 2º, com a exceção de ação penal no art. 145, caput.",
+  "enunciado": "Na injúria consistente em violência aviltante da qual resulte lesão corporal, o agente sujeita-se à pena da injúria real cumulada com a correspondente à violência, prescindindo a ação penal de queixa do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 140, § 2º, do Código Penal, na injúria real praticada com violência ou vias de fato aviltantes, aplica-se detenção de três meses a um ano e multa, além da pena correspondente à violência. Além disso, o art. 145, caput, excepciona a regra geral da ação penal privada quando da violência na injúria real resulta lesão corporal, dispensando a queixa.",
+  "pegadinha": "Exigir duas regras pouco lembradas juntas: a soma das penas na injúria real e o termo “prescindindo” para indicar que a queixa não é necessária.",
+  "conhecimento": "A injúria real soma a pena da violência e, havendo lesão corporal, afasta a exigência de queixa-crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria qualificada e majorantes",
+  "subassunto": "Vedação ao aumento de um terço no art. 140, § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Checar a ressalva final do art. 141, IV, para evitar dupla punição pela mesma condição da vítima.",
+  "enunciado": "Se João ofender a dignidade de pessoa com deficiência utilizando elementos referentes a essa condição, responderá por injúria qualificada com pena de reclusão de um a três anos, e multa, acrescida de um terço em razão da condição da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ofender alguém usando elementos ligados à condição de pessoa com deficiência configura injúria qualificada, com pena de reclusão de um a três anos e multa, segundo o art. 140, § 3º, do Código Penal. Porém, o art. 141, IV, determina expressamente que o aumento de um terço contra pessoa com deficiência não se aplica na hipótese do art. 140, § 3º. Aplicar os dois juntos puniria o mesmo fato duas vezes.",
+  "pegadinha": "Acertar a qualificação e a pena exata do art. 140, § 3º, mas somar no final o aumento de um terço expressamente excluído pelo art. 141, IV.",
+  "conhecimento": "A causa de aumento de um terço do art. 141, IV, não incide sobre a injúria qualificada do art. 140, § 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria qualificada e ação penal",
+  "subassunto": "Religião no Código Penal, raça na lei de racismo e representação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o enquadramento de ofensa racial e religiosa e conferir a espécie de ação penal do art. 140, § 3º.",
+  "enunciado": "Enquanto a ofensa baseada em raça submete-se à legislação de racismo, a injúria praticada com elementos referentes à religião da vítima permanece tipificada no Código Penal e procede-se mediante representação do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ofensa relacionada à raça é tratada na legislação de racismo, enquanto a injúria com elementos referentes a religião, pessoa idosa ou pessoa com deficiência continua prevista no art. 140, § 3º, do Código Penal. Quanto à ação penal, o parágrafo único do art. 145 estabelece que, nos casos do art. 140, § 3º, procede-se mediante representação do ofendido.",
+  "pegadinha": "Misturar a retirada da ofensa racial do Código Penal com a manutenção da religião no art. 140, § 3º, e a exigência de representação em vez de queixa.",
+  "conhecimento": "A injúria ligada à religião segue no art. 140, § 3º, do Código Penal e depende de representação do ofendido, enquanto a ofensa racial vai para a lei de racismo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Ação penal e causas de aumento",
+  "subassunto": "Chefes do Legislativo e do Judiciário no art. 141, II, e art. 145",
+  "dificuldade": 5,
+  "raciocinio": "Conferir em qual inciso do art. 141 estão os Presidentes do Senado, da Câmara e do STF e qual condição de procedibilidade o art. 145 prevê.",
+  "enunciado": "Nos crimes contra a honra praticados contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal, a pena aumenta-se de um terço e procede-se mediante requisição do Ministro da Justiça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os Presidentes do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal estão listados no art. 141, II, do Código Penal, o que realmente gera aumento de um terço na pena. No entanto, pelo parágrafo único do art. 145, a requisição do Ministro da Justiça vale apenas para o inciso I do art. 141, que trata do Presidente da República e de chefe de governo estrangeiro. Para o inciso II, a lei prevê representação do ofendido.",
+  "pegadinha": "Trocar o regime de ação penal do inciso II pelo do inciso I do art. 141, aproveitando a semelhança entre chefes de Poderes.",
+  "conhecimento": "A requisição do Ministro da Justiça aplica-se só ao art. 141, I; os chefes do Legislativo e do STF estão no inciso II, sujeitos à representação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Causas de aumento de pena",
+  "subassunto": "Criança ou adolescente e paga ou promessa de recompensa",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as frações e multiplicadores do art. 141, IV, § 1º e § 2º, do Código Penal.",
+  "enunciado": "As penas dos crimes contra a honra aumentam-se de um terço quando praticados contra criança ou adolescente, aplicando-se a pena em triplo se o delito for cometido mediante paga ou promessa de recompensa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 141, IV, do Código Penal prevê aumento de um terço quando o crime contra a honra é cometido contra criança ou adolescente. Contudo, se o crime for praticado mediante paga ou promessa de recompensa, o art. 141, § 1º, determina a aplicação da pena em dobro, e não em triplo. A pena em triplo está prevista no § 2º para crimes cometidos ou divulgados em redes sociais.",
+  "pegadinha": "Acertar o aumento de um terço contra criança ou adolescente e trocar o dobro da paga ou promessa de recompensa pelo triplo das redes sociais.",
+  "conhecimento": "Na paga ou promessa de recompensa a pena aplica-se em dobro (art. 141, § 1º), enquanto nas redes sociais aplica-se em triplo (art. 141, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Exclusão do crime",
+  "subassunto": "Imunidade judiciária, publicidade por terceiro e calúnia",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os três limites do art. 142: quem é alcançado, quem responde pela publicidade e qual crime fica de fora.",
+  "enunciado": "Ainda que a ofensa irrogada em juízo na discussão da causa pela parte ou por seu procurador não constitua injúria ou difamação punível, responde por tais delitos quem lhe dá publicidade, e a excludente jamais afasta a punibilidade da calúnia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 142, I, do Código Penal exclui a punibilidade da injúria e da difamação quando a ofensa é feita em juízo, na discussão da causa, pela parte ou por seu procurador. Porém, o parágrafo único do art. 142 determina que responde pelo crime quem der publicidade à ofensa nos casos dos incisos I e III. Além disso, o caput limita a excludente à injúria e à difamação, nunca abrangendo a calúnia.",
+  "pegadinha": "Usar a palavra absoluta “jamais” em uma assertiva correta e combinar o inciso I com a ressalva do parágrafo único sobre quem dá publicidade.",
+  "conhecimento": "A exclusão do art. 142 nunca alcança a calúnia e não protege quem dá publicidade à ofensa proferida em juízo ou por servidor no ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Calúnia",
+  "subassunto": "Vedações à exceção da verdade no art. 138, § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três incisos do art. 138, § 3º, distinguindo ação pública com absolvição definitiva de ação privada sem condenação definitiva.",
+  "enunciado": "Na calúnia, admite-se a exceção da verdade em regra, sendo vedada quando o fato imputado for crime de ação pública do qual o ofendido foi absolvido por sentença irrecorrível, mas admitida se constituir crime de ação privada ainda pendente de julgamento definitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 138, § 3º, do Código Penal, a exceção da verdade na calúnia é admitida em regra, mas proibida em três casos. Um deles é o crime de ação pública em que o ofendido já foi absolvido por sentença irrecorrível (inciso III). Outro é o crime de ação privada sem condenação por sentença irrecorrível (inciso I), de modo que, estando pendente de julgamento definitivo, a prova da verdade também é vedada.",
+  "pegadinha": "Acertar a vedação do inciso III e inverter a regra do inciso I, sugerindo que a pendência do processo de ação privada permitiria provar a verdade.",
+  "conhecimento": "Na calúnia sobre crime de ação privada, a exceção da verdade só é admitida se o ofendido já tiver sido condenado por sentença irrecorrível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Retratação",
+  "subassunto": "Marco temporal, difamação e meios de comunicação",
+  "dificuldade": 5,
+  "raciocinio": "Checar o prazo limite da retratação, se ela vale para difamação e de quem depende o uso do mesmo meio de comunicação.",
+  "enunciado": "O querelado que, antes da sentença, retratar-se cabalmente de difamação cometida por meio de comunicação fica isento de pena, devendo a retratação ocorrer pelos mesmos meios empregados na ofensa se assim desejar o ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "De acordo com o art. 143, caput, do Código Penal, o querelado que se retrata de forma completa antes da sentença nos crimes de calúnia ou difamação fica isento de pena. Quando a ofensa tiver sido praticada por meios de comunicação, o parágrafo único do mesmo artigo prevê que a retratação será feita pelos mesmos meios, desde que assim deseje o ofendido.",
+  "pegadinha": "Misturar três detalhes que costumam confundir: cabimento na difamação, limite antes da sentença e a condição de ser opção do ofendido exigir o mesmo meio.",
+  "conhecimento": "A retratação cabal antes da sentença isenta de pena na calúnia e na difamação, e nos meios de comunicação segue o mesmo meio se o ofendido desejar.",
   "origem": "inedita"
  },
  {
