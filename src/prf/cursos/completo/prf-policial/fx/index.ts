@@ -2204,6 +2204,1926 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-adm-12-01",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Promoção",
+  "subassunto": "Homologação do estágio probatório",
+  "dificuldade": 5,
+  "raciocinio": "Confira a exigência adicional para a primeira mudança de classe.",
+  "enunciado": "Um policial rodoviário federal completou doze meses de efetivo exercício no último padrão da Terceira Classe, atingiu 82% das metas e comprovou 120 horas de capacitação válida. Sua promoção prescinde da homologação do estágio probatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, II e §§ 2º e 3º, e o anexo do Decreto nº 8.282/2014 exigem, nessa passagem, doze meses, 80% das metas e ao menos 120 horas de capacitação. Ainda cabe à PRF homologar o estágio probatório antes da promoção.",
+  "pegadinha": "O cumprimento dos três requisitos gerais encobre a exigência específica.",
+  "conhecimento": "A promoção à Segunda Classe exige estágio probatório homologado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-02",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Avaliação de desempenho",
+  "subassunto": "Afastamento e falta de avaliação anterior",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se existe nota anterior que possa ser mantida.",
+  "enunciado": "Um policial rodoviário federal deixou de ser avaliado em razão de afastamento remunerado considerado de efetivo exercício. Sem avaliação anterior, fica impedido de progredir mesmo que complete o interstício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, §§ 1º e 4º, do Decreto nº 8.282/2014 permite conservar a nota anterior durante esse afastamento. Se o servidor nunca foi avaliado, falta a nota necessária para avançar.",
+  "pegadinha": "O tempo computável pode sugerir que a avaliação também esteja dispensada.",
+  "conhecimento": "A falta de avaliação anterior impede o avanço nessa hipótese de afastamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-03",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Avaliação de desempenho",
+  "subassunto": "Cessão ao Ministério da Justiça",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o órgão de destino antes de escolher a regra de avaliação.",
+  "enunciado": "Para fins de progressão, o policial rodoviário federal cedido ao Ministério da Justiça sujeita-se às mesmas regras de avaliação de desempenho aplicáveis se estivesse em exercício na PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, § 2º, do Decreto nº 8.282/2014 inclui expressamente essa cessão. A regra também alcança quem foi requisitado pela Presidência ou pela Vice-Presidência da República.",
+  "pegadinha": "A cessão pode levar à escolha da avaliação institucional do órgão de destino.",
+  "conhecimento": "A cessão ao Ministério da Justiça preserva as regras de avaliação da PRF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-04",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Avaliação de desempenho",
+  "subassunto": "Fatores e pesos",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a fixação das metas da atribuição de peso aos fatores.",
+  "enunciado": "Na avaliação de desempenho para promoção na PRF, as metas e o peso de cada fator no resultado final são fixados por ato do dirigente máximo da PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dirigente máximo estipula as metas, conforme o art. 4º, § 3º, do Decreto nº 8.282/2014. Os arts. 3º e 6º, § 2º, V, reservam ao ato do Ministro da Justiça a definição dos pesos.",
+  "pegadinha": "O enunciado reúne duas decisões de autoridades distintas.",
+  "conhecimento": "O ato ministerial define quanto cada fator pesa na nota final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-05",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Avaliação de desempenho",
+  "subassunto": "Comunicação da reconsideração",
+  "dificuldade": 5,
+  "raciocinio": "Separe o prazo para decidir do prazo para informar a decisão.",
+  "enunciado": "A chefia imediata decidiu no segundo dia o pedido de reconsideração da avaliação de um PRF. O prazo de cinco dias para comunicar a decisão à unidade de recursos humanos conta-se da data em que a chefia decidiu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A chefia dispõe de até cinco dias para apreciar o pedido. Pelo art. 9º, §§ 2º e 3º, do Decreto nº 8.282/2014, o prazo de comunicação começa ao fim do prazo de apreciação, mesmo em caso de decisão antecipada.",
+  "pegadinha": "A data da decisão pode anteceder o fim do prazo para decidir.",
+  "conhecimento": "O encerramento do prazo de apreciação marca o início do prazo de comunicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-06",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Desenvolvimento na carreira",
+  "subassunto": "Publicidade e intimação",
+  "dificuldade": 5,
+  "raciocinio": "Compare a publicação do resultado com a comunicação pessoal.",
+  "enunciado": "Na PRF, tanto o ato de promoção quanto o resultado final do recurso contra a avaliação de desempenho devem ser publicados no Boletim Interno, sem que essa publicação dispense a entrega ao recorrente de cópia integral da decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 do Decreto nº 8.282/2014 exige a publicação dos atos de promoção e progressão. O art. 9º, § 5º, exige a divulgação do resultado final do recurso e a intimação por cópia da decisão inteira.",
+  "pegadinha": "A divulgação coletiva pode ser confundida com a intimação do interessado.",
+  "conhecimento": "A publicação do resultado do recurso e a intimação individual são cumulativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-07",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Desenvolvimento na carreira",
+  "subassunto": "Transição entre regulamentos",
+  "dificuldade": 5,
+  "raciocinio": "Observe qual disciplina alcançava o período já iniciado.",
+  "enunciado": "Para os interstícios em curso na data de publicação do Decreto nº 8.282/2014, preservou-se o tempo já contado na carreira de PRF e aplicou-se o Decreto nº 84.669/1980 com exclusão de seus arts. 3º e 6º.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 13 e 14 do Decreto nº 8.282/2014 preservaram a contagem em andamento. A regra de transição manteve o regulamento anterior com essas duas exclusões e a regulamentação complementar.",
+  "pegadinha": "A preservação da contagem pode sugerir aplicação imediata dos requisitos novos.",
+  "conhecimento": "O interstício em andamento recebeu tratamento excepcional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-08",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Atribuições da PRF",
+  "subassunto": "Interdição e circulação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga as providências da PRF das que ela pode solicitar.",
+  "enunciado": "Em rodovia federal, o Decreto nº 1.655/1995 permite à PRF solicitar medidas emergenciais ao órgão rodoviário e reserva a esse órgão a iniciativa de interditar obras não autorizadas que violem o direito de vizinhança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, VII, do Decreto nº 1.655/1995 permite solicitar medidas emergenciais ao órgão rodoviário. Também atribui à própria PRF a tarefa de promover a interdição das obras não autorizadas.",
+  "pegadinha": "A possibilidade de solicitar providências foi estendida à competência para interditar.",
+  "conhecimento": "A PRF pode promover a interdição prevista nas normas de vizinhança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-09",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Identidade funcional",
+  "subassunto": "Prioridade em transporte e comunicação",
+  "dificuldade": 5,
+  "raciocinio": "Confira a condição ligada à prioridade.",
+  "enunciado": "Nos termos do Decreto nº 1.655/1995, a identidade funcional do policial rodoviário federal assegura prioridade em todos os meios de transporte e de comunicação, exigindo-se que o portador esteja em serviço apenas quanto aos de comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º do Decreto nº 1.655/1995 condiciona a prioridade ao exercício do serviço. Essa condição vale tanto para transporte quanto para comunicação.",
+  "pegadinha": "A amplitude dos meios abrangidos pode ocultar a condição de serviço.",
+  "conhecimento": "A prioridade funcional em transporte só se aplica ao policial em serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-10",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Identificação pessoal",
+  "subassunto": "Controle de entrada",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a finalidade da apresentação do documento.",
+  "enunciado": "Para ingressar em repartição pública, um visitante teve de apresentar documento de identidade. Se a portaria anotar os dados no ato e mantiver o documento até a saída, duas horas depois, terá observado o prazo legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 2º, da Lei nº 5.553/1968 exige a devolução imediata após a anotação na entrada. O prazo geral de até cinco dias para extrair dados não se aplica ao controle de acesso.",
+  "pegadinha": "A devolução no mesmo dia pode ocorrer depois do momento permitido.",
+  "conhecimento": "O controle de entrada exige anotação e devolução no ato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-11",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Identificação pessoal",
+  "subassunto": "Responsabilidade pela retenção",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o executor seguiu as instruções recebidas.",
+  "enunciado": "O preposto de uma pessoa jurídica, contrariando instrução expressa de devolução imediata, reteve até o fim da visita a fotocópia autenticada da identidade exigida para ingresso no prédio. Nesse caso, o próprio preposto responde pela contravenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei nº 5.553/1968 protege também a fotocópia autenticada. Pelo art. 3º, parágrafo único, quem executa a retenção em desobediência a instrução expressa responde pela infração.",
+  "pegadinha": "A cópia autenticada e a desobediência influem no enquadramento da conduta.",
+  "conhecimento": "O executor que descumpre instrução expressa responde pela retenção indevida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-12-12",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Segurança viária",
+  "subassunto": "Competência municipal e engenharia de trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o alcance da segurança viária e a quem ela compete no município.",
+  "enunciado": "A engenharia de trânsito voltada à mobilidade urbana eficiente integra a segurança viária que, no âmbito municipal, compete aos respectivos órgãos ou entidades executivos e a seus agentes de trânsito estruturados em carreira, na forma da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 144, § 10, I e II, da Constituição inclui a engenharia entre as atividades de segurança viária. No município, a atribuição alcança os órgãos ou entidades executivos e seus agentes de trânsito de carreira.",
+  "pegadinha": "A associação da segurança viária à fiscalização pode levar à exclusão da engenharia.",
+  "conhecimento": "A competência municipal em segurança viária abrange a engenharia de trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-01",
+  "materia": "adm-b",
+  "aula": "adm-b-07",
+  "topico": "Conceito de agente público",
+  "subassunto": "Designação gratuita e transitória",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se houve exercício de função pública, mesmo sem vínculo profissional.",
+  "enunciado": "Um particular sem vínculo empregatício, designado por uma autarquia para exercer gratuitamente uma função pública por um dia, enquadra-se como agente público para fins de improbidade administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 8.429/1992 inclui quem exerce função pública por designação. A duração de um dia e a ausência de pagamento não afastam esse enquadramento.",
+  "pegadinha": "Confundir agente público com servidor profissional.",
+  "conhecimento": "O exercício transitório e gratuito de função pública também integra o conceito legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-02",
+  "materia": "adm-b",
+  "aula": "adm-b-07",
+  "topico": "Agentes de fato",
+  "subassunto": "Atuação emergencial",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que levou o particular a exercer a função.",
+  "enunciado": "Após um deslizamento, um morador assumiu de fato, em auxílio ao poder público, a coordenação emergencial das evacuações, sem ato de investidura. Nessa situação, atuou como agente putativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A emergência explica a atuação do morador como agente necessário. O agente putativo atua sob aparência de investidura regular, embora exista um defeito nessa investidura.",
+  "pegadinha": "As duas categorias são espécies de agente de fato.",
+  "conhecimento": "Na classificação doutrinária, a emergência caracteriza o agente necessário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-03",
+  "materia": "adm-b",
+  "aula": "adm-b-07",
+  "topico": "Cargo, emprego e função",
+  "subassunto": "Vínculo temporário",
+  "dificuldade": 5,
+  "raciocinio": "Separe o contrato administrativo temporário do contrato de emprego.",
+  "enunciado": "Um técnico contratado por prazo determinado, nos termos do art. 37, IX, da Constituição, para atender a necessidade temporária de excepcional interesse público ocupa emprego público enquanto durar o contrato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O técnico exerce função temporária autônoma, prevista no art. 37, IX, da Constituição. Essa contratação especial não o torna titular de cargo nem de emprego público.",
+  "pegadinha": "A existência de contrato sugere vínculo de emprego.",
+  "conhecimento": "A função temporária pode existir sem cargo ou emprego correspondente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-04",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Acesso ao serviço público",
+  "subassunto": "Estrangeiros em universidades federais",
+  "dificuldade": 5,
+  "raciocinio": "Confira quais atividades a autorização legal alcança.",
+  "enunciado": "A autorização legal para que uma universidade federal proveja cargos com estrangeiros alcança o cargo de técnico, ainda que suas atribuições não incluam docência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 207, § 1º, da Constituição permite essa admissão na forma da lei. O art. 5º, § 3º, da Lei 8.112/1990 inclui técnicos, professores e cientistas. A autorização não dispensa os demais requisitos de ingresso.",
+  "pegadinha": "Restringir a autorização às atividades de ensino e pesquisa.",
+  "conhecimento": "A atividade técnica é uma categoria própria na autorização legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-05",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Requisitos de ingresso",
+  "subassunto": "Atividade jurídica na magistratura",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a prova de habilitação comum da experiência exigida para juiz substituto.",
+  "enunciado": "O bacharel em direito que completar três anos de atividade jurídica após a inscrição definitiva no concurso para juiz substituto poderá suprir o requisito ao comprová-lo na posse.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 93, I, da Constituição exige três anos de atividade jurídica. Segundo o Tema 509 do STF, o candidato deve comprovar esse período na inscrição definitiva. Completá-lo até a posse é insuficiente.",
+  "pegadinha": "Aplicar à experiência jurídica a regra geral de apresentação do diploma.",
+  "conhecimento": "O triênio da magistratura deve estar completo na inscrição definitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-06",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Etapas do concurso",
+  "subassunto": "Nota mínima e cláusula de barreira",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o mínimo individual do limite de classificados.",
+  "enunciado": "É constitucional que o edital restrinja a convocação para o exame físico aos mais bem classificados na prova escrita, excluindo candidatos que atingiram a nota mínima, mas ficaram além do corte objetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Tema 376 do STF admite a cláusula de barreira. A nota mínima evita a eliminação por desempenho insuficiente. A posição na lista determina quem avança dentro do limite previsto.",
+  "pegadinha": "Tratar a nota mínima como garantia de convocação.",
+  "conhecimento": "O edital pode combinar nota mínima e corte por classificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-07",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Teste de aptidão física",
+  "subassunto": "Gestação na data do teste",
+  "dificuldade": 5,
+  "raciocinio": "Verifique em que momento a candidata estava grávida.",
+  "enunciado": "A candidata que engravidou após a inscrição e estava gestante na data do teste de aptidão física tem direito à remarcação, ainda que o edital seja omisso quanto à segunda chamada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Tema 973 do STF considera a gravidez na data prevista para o teste. A remarcação independe de previsão no edital e de a gravidez já existir na inscrição.",
+  "pegadinha": "Deslocar a data relevante para o início do concurso.",
+  "conhecimento": "A gestação na data do teste constitui exceção à regra de remarcação por motivo pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-08",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Liberdade religiosa",
+  "subassunto": "Adaptação de deveres funcionais",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a fase do vínculo impede a adaptação.",
+  "enunciado": "A administração pode, por decisão fundamentada, admitir forma alternativa razoável de cumprir deveres funcionais por motivo de crença religiosa, sem desvirtuar as funções nem impor ônus desproporcional, desde que o servidor já seja estável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Tema 1021 do STF admite uma solução razoável inclusive durante o estágio probatório. A autoridade deve justificar a decisão, preservar as funções do cargo e evitar custo ou esforço desproporcional.",
+  "pegadinha": "Acrescentar a estabilidade aos requisitos da adaptação.",
+  "conhecimento": "O estágio probatório admite formas alternativas de cumprimento dos deveres funcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-09",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Direito à nomeação",
+  "subassunto": "Cadastro de reserva e preterição",
+  "dificuldade": 5,
+  "raciocinio": "Procure prova da necessidade de nomeação e da preterição.",
+  "enunciado": "Durante a validade do concurso, surgiram vagas suficientes para alcançar o primeiro colocado do cadastro de reserva. Para obter a nomeação, basta ao candidato comprovar a vacância e sua posição na lista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O surgimento de vaga não garante por si só a nomeação de quem ficou fora das vagas originais. Na hipótese do Tema 784 do STF, cabe ao candidato demonstrar que a administração precisava nomear e o preteriu de modo arbitrário e sem justificativa durante a validade do concurso.",
+  "pegadinha": "Equiparar uma vaga posterior a uma vaga prevista no edital.",
+  "conhecimento": "A existência de cargo vago não demonstra, por si, preterição arbitrária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-10",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Nomeação tardia",
+  "subassunto": "Indenização por atraso",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a vitória judicial da conduta da administração durante a disputa.",
+  "enunciado": "O candidato empossado por decisão judicial, sem arbitrariedade flagrante da administração, não faz jus a indenização fundada apenas no fato de que deveria ter sido investido antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo o Tema 671 do STF, a decisão judicial favorável não gera, por si, indenização pelo atraso. A ressalva é a arbitrariedade flagrante da administração, como o descumprimento de uma ordem judicial.",
+  "pegadinha": "Confundir o reconhecimento do direito à posse com o direito de receber pelo período anterior.",
+  "conhecimento": "A indenização pelo atraso exige mais que a simples vitória em juízo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-11",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Reserva de vagas",
+  "subassunto": "Arredondamento para pessoas com deficiência",
+  "dificuldade": 5,
+  "raciocinio": "Aplique o percentual mínimo e confira o teto após o arredondamento.",
+  "enunciado": "Em concurso de uma autarquia federal para 23 vagas de um único cargo, sem divisão por região ou especialidade, a adoção do percentual mínimo regulamentar de reserva para pessoas com deficiência resulta em duas vagas reservadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, §§ 1º e 3º, do Decreto 9.508/2018 fixa o mínimo de 5% e manda arredondar para cima. O cálculo dá 1,15 vaga, que sobe para duas. Duas em 23 ficam abaixo do teto de 20% do art. 5º, § 2º, da Lei 8.112/1990.",
+  "pegadinha": "Arredondar a fração para o inteiro mais próximo.",
+  "conhecimento": "O arredondamento é para cima, respeitado o limite de 20%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-x01-12",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Reserva de vagas",
+  "subassunto": "Alcance da reserva conjunta",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se o percentual é global ou exclusivo de parte dos beneficiários.",
+  "enunciado": "Em concurso para provimento de cargos efetivos de autarquia federal, a reserva de 30% prevista na Lei 15.142/2025 destina-se às pessoas pretas e pardas, acrescendo-se a esse percentual as reservas para indígenas e quilombolas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei 15.142/2025 estabelece uma reserva conjunta de 30%. As vagas destinadas a indígenas e quilombolas já integram esse total.",
+  "pegadinha": "Somar ao total parcelas que já fazem parte dele.",
+  "conhecimento": "O percentual global abrange os quatro grupos beneficiários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-01",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Poder decorrente",
+  "subassunto": "Primeira Constituição estadual",
+  "dificuldade": 5,
+  "raciocinio": "Verifique qual ordem autoriza a elaboração do texto estadual.",
+  "enunciado": "A elaboração da primeira Constituição de um estado-membro constitui exercício de poder de segundo grau, ainda que inexista Constituição estadual anterior a ser reformada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 25 da Constituição e o art. 11 do ADCT vinculam a elaboração estadual aos princípios da Constituição Federal. O poder decorrente é derivado mesmo quando cria o primeiro texto estadual.",
+  "pegadinha": "A palavra primeira sugere poder originário.",
+  "conhecimento": "A classificação depende da fonte da competência estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-02",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Reforma constitucional",
+  "subassunto": "Quórum em cada turno",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o total de votos favoráveis alcança o mínimo em cada votação.",
+  "enunciado": "Uma proposta de emenda obteve três quintos dos votos dos membros de uma das Casas em cada turno e, na outra, quatro quintos no primeiro e dois quintos no segundo. A média por Casa permite considerar a proposta aprovada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 60, § 2º, da Constituição exige três quintos dos membros de cada Casa em cada turno. A média da segunda Casa chega a três quintos, mas faltaram votos no segundo turno.",
+  "pegadinha": "O excedente de uma votação compensa a outra apenas na média.",
+  "conhecimento": "Cada votação precisa atingir o quórum constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-03",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Poder derivado",
+  "subassunto": "Fundamento e extensão da revisão",
+  "dificuldade": 5,
+  "raciocinio": "Separe a amplitude da mudança da origem da competência.",
+  "enunciado": "A revisão prevista pelo constituinte originário, embora sujeita a procedimento próprio, equiparou-se ao exercício do poder de primeiro grau quanto à liberdade jurídica de dispor sobre as matérias revistas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A revisão recebeu sua autoridade da própria Constituição, conforme o art. 3º do ADCT. Mesmo ampla, continuou sujeita aos limites impostos pelo constituinte originário.",
+  "pegadinha": "A amplitude da revisão sugere autonomia jurídica.",
+  "conhecimento": "A revisão é modalidade de reforma constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-04",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Revisão constitucional",
+  "subassunto": "Prazo e quórum",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a qual procedimento se aplicou o marco de cinco anos.",
+  "enunciado": "O prazo de cinco anos contado da promulgação da Constituição condicionou a realização da revisão por maioria absoluta dos membros do Congresso Nacional, sem impedir a aprovação de emendas nesse intervalo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º do ADCT fixou esse prazo para a revisão. O art. 60 da Constituição disciplinou as emendas sem impor a mesma espera.",
+  "pegadinha": "Estender o prazo da revisão a toda reforma.",
+  "conhecimento": "Revisão e emenda seguem procedimentos distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-05",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Reforma constitucional",
+  "subassunto": "Vício formal",
+  "dificuldade": 5,
+  "raciocinio": "Separe a validade do procedimento da validade do conteúdo.",
+  "enunciado": "Ainda que verse sobre matéria alheia às cláusulas pétreas, uma emenda aprovada por unanimidade em turno único em uma das Casas e em dois turnos na outra padece de inconstitucionalidade formal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 60, § 2º, da Constituição exige dois turnos em cada Casa. A unanimidade não dispensa a segunda votação. O defeito está na forma de aprovação.",
+  "pegadinha": "A unanimidade pode dar a impressão de suprir o turno ausente.",
+  "conhecimento": "A violação do rito de reforma gera vício formal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-06",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Poder decorrente",
+  "subassunto": "Lei orgânica municipal",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a competência da câmara municipal da competência constituinte estadual.",
+  "enunciado": "Ao aprovar a lei orgânica que disciplina a organização do município, a câmara municipal exerce, na esfera local, a mesma espécie de poder constituinte atribuída aos estados-membros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 25 da Constituição prevê constituições estaduais. Pelo art. 29, o município se rege por lei orgânica aprovada pela câmara municipal. Entre os dois casos, apenas o primeiro caso envolve poder constituinte decorrente.",
+  "pegadinha": "As duas normas organizam entes da federação.",
+  "conhecimento": "A elaboração de lei orgânica municipal não caracteriza poder decorrente na classificação estudada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-07",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Poder difuso",
+  "subassunto": "Interpretação administrativa",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a alteração de sentido exige atuação judicial.",
+  "enunciado": "Consolidada na via administrativa uma nova interpretação que altera o alcance de norma constitucional sem modificar sua redação, a caracterização de mutação constitucional depende de posterior confirmação judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A interpretação administrativa pode produzir mudança informal no sentido da Constituição. A confirmação judicial não é requisito dessa modalidade de mutação.",
+  "pegadinha": "Tratar a via judicial como etapa necessária da via administrativa.",
+  "conhecimento": "A mutação constitucional pode ocorrer por interpretação administrativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-08",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Poder originário",
+  "subassunto": "Substituição da ordem anterior",
+  "dificuldade": 5,
+  "raciocinio": "Identifique de onde vem a validade da nova ordem.",
+  "enunciado": "A instituição de nova ordem constitucional em substituição à anterior conserva o caráter inicial do poder constituinte, ainda que a nova Constituição reproduza parte da redação revogada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O caráter inicial decorre da criação de uma nova ordem jurídica. A escolha de conservar trechos antigos não torna a Constituição anterior o fundamento da nova.",
+  "pegadinha": "Confundir continuidade de redação com dependência jurídica.",
+  "conhecimento": "O poder originário pode atuar depois da primeira Constituição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-09",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Poder difuso",
+  "subassunto": "Lei como instrumento de mutação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a forma de produção da lei do efeito sobre a Constituição.",
+  "enunciado": "Se a edição de uma lei provocar mudança no sentido atribuído a dispositivo constitucional, preservada a redação deste, a natureza formal do ato legislativo impedirá que se reconheça mutação constitucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Uma lei pode influenciar a interpretação da Constituição. A informalidade da mutação diz respeito à mudança de sentido sem alteração do texto constitucional. A lei não adquire força de emenda.",
+  "pegadinha": "Transferir a formalidade da lei para o processo de mudança constitucional.",
+  "conhecimento": "A mutação pode decorrer da atividade legislativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-10",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Revisão constitucional",
+  "subassunto": "Esgotamento da previsão transitória",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o marco inicial de uma autorização periódica.",
+  "enunciado": "Realizada a revisão constitucional prevista nas disposições transitórias, o decurso de novo quinquênio restabeleceu a competência revisora pelo mesmo quórum de maioria absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º do ADCT previu uma revisão após cinco anos da promulgação. Essa revisão já ocorreu. O dispositivo não criou ciclos de revisão.",
+  "pegadinha": "Transformar um prazo contado da promulgação em intervalo recorrente.",
+  "conhecimento": "O procedimento revisional previsto no ADCT já se esgotou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-11",
+  "materia": "con",
+  "aula": "con-09",
+  "topico": "Limites à reforma",
+  "subassunto": "Limitação temporal e circunstancial",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o fato que impede a alteração do texto.",
+  "enunciado": "Se uma Constituição vedar emendas nos primeiros anos de vigência e durante o estado de sítio, apenas a primeira restrição será temporal, ainda que o estado de sítio tenha duração determinada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira hipótese, basta contar o tempo desde o início da vigência. Na segunda, o impedimento decorre de uma situação excepcional. Essa é a natureza da vedação do art. 60, § 1º, da Constituição.",
+  "pegadinha": "Confundir a duração de uma situação com a causa da vedação.",
+  "conhecimento": "A vigência do estado de sítio configura limite circunstancial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-01-12",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Poder difuso",
+  "subassunto": "Costumes e mudança de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Compare a fonte da mudança com a permanência do texto.",
+  "enunciado": "A alteração do alcance de uma norma constitucional por força de costume, preservada a redação do dispositivo, pode configurar exercício do poder constituinte difuso mesmo sem ato formal de reforma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O costume pode mudar a maneira como se entende uma norma constitucional. Nesse caso, o sentido muda e o texto permanece intacto. A doutrina chama esse processo de mutação constitucional.",
+  "pegadinha": "Supor que toda mudança constitucional exige votação.",
+  "conhecimento": "O costume pode dar origem a uma mutação constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-01",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de segurança coletivo",
+  "subassunto": "Defesa de parte dos associados",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a representação comum da atuação em mandado de segurança coletivo.",
+  "enunciado": "Associação legalmente constituída e em funcionamento há um ano pode, nos termos do estatuto, impetrar mandado de segurança coletivo em defesa de direito líquido e certo de apenas parte dos filiados, pertinente às suas finalidades, sem autorização especial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo mínimo já foi atingido. O art. 5º, LXX, b, da CF e o art. 21 da Lei 12.016/2009 permitem defender parte dos associados e dispensam autorização especial para essa ação.",
+  "pegadinha": "Transportar a exigência de autorização expressa da representação comum para o mandado coletivo.",
+  "conhecimento": "A defesa pode beneficiar só parte dos filiados se estiver ligada à finalidade da associação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-02",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Segurança jurídica",
+  "subassunto": "Direito adquirido e termo inicial",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a aquisição do direito do momento de exercê-lo.",
+  "enunciado": "Preenchidos todos os requisitos para a aquisição de um direito, a existência de termo inicial prefixado para seu exercício permite que lei posterior o suprima antes da chegada desse termo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A data futura adia o exercício do direito já adquirido. A proteção contra lei posterior decorre do art. 5º, XXXVI, da CF e do art. 6º, § 2º, da LINDB.",
+  "pegadinha": "Confundir a espera pela data de exercício com mera expectativa.",
+  "conhecimento": "Um direito já adquirido pode ter exercício previsto para data futura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-03",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Documentos com dados conflitantes",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as hipóteses legais precisam ocorrer juntas.",
+  "enunciado": "Um indiciado apresentou passaporte e carteira de identidade com datas de nascimento divergentes. Para submetê-lo à identificação criminal em razão da divergência, exige-se também indício de falsificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois documentos servem para identificação civil. O conflito entre os dados já permite a identificação criminal, conforme o art. 5º, LVIII, da CF e os arts. 2º e 3º, I e III, da Lei 12.037/2009. O indício de falsificação é outra hipótese.",
+  "pegadinha": "Exigir a soma de duas hipóteses legais independentes.",
+  "conhecimento": "Dados conflitantes em documentos de identidade distintos podem justificar a identificação criminal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-04",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade intelectual",
+  "subassunto": "Fiscalização por intérpretes",
+  "dificuldade": 5,
+  "raciocinio": "Separe a autoria da obra da participação em sua execução.",
+  "enunciado": "A representação sindical de intérpretes que participaram de uma gravação coletiva pode, nos termos da lei, fiscalizar sua exploração econômica, ainda que nenhum dos representados seja autor da obra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XXVIII, b, da CF inclui os intérpretes e suas representações sindicais e associativas entre os titulares dessa garantia. A participação na obra basta para esse fim.",
+  "pegadinha": "Reservar a fiscalização a quem criou a obra.",
+  "conhecimento": "O intérprete pode fiscalizar o uso econômico da obra de que participou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-05",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade",
+  "subassunto": "Função social e desapropriação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o fundamento da intervenção e a forma de indenização.",
+  "enunciado": "Um imóvel urbano que cumpre sua função social pode ser desapropriado por utilidade pública para a abertura de uma via, mediante indenização justa, prévia e em dinheiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O cumprimento da função social não impede a desapropriação por utilidade pública. O art. 5º, XXIII e XXIV, da CF prevê o pagamento antecipado em dinheiro como regra.",
+  "pegadinha": "Confundir desapropriação por utilidade pública com punição pelo mau uso do imóvel.",
+  "conhecimento": "A utilidade pública pode justificar a transferência compulsória de um imóvel bem utilizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-06",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Publicidade processual",
+  "subassunto": "Hipóteses de restrição legal",
+  "dificuldade": 5,
+  "raciocinio": "Confira a relação entre os fundamentos para restringir a publicidade.",
+  "enunciado": "Se a divulgação de um ato processual comprometer a intimidade de uma das partes, a lei poderá restringir sua publicidade desde que o interesse social também exija o sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, LX, da CF admite a restrição por dois motivos independentes. A necessidade de preservar a intimidade basta mesmo sem outro interesse social em jogo.",
+  "pegadinha": "Transformar fundamentos alternativos em requisitos cumulativos.",
+  "conhecimento": "O interesse social também pode justificar por si só a restrição legal da publicidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-07",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Informação e privacidade",
+  "subassunto": "Sigilo da fonte e vedação ao anonimato",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie o autor da publicação de quem lhe forneceu a informação.",
+  "enunciado": "Ao assinar reportagem baseada em informações de terceiro, o jornalista pode resguardar a identidade da fonte quando isso for necessário ao exercício profissional, sem incorrer no anonimato vedado pela Constituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O jornalista se identifica como responsável pela publicação. O art. 5º, IV e XIV, da CF permite preservar a fonte quando o trabalho exige esse sigilo.",
+  "pegadinha": "Aplicar a proibição de anonimato a quem forneceu a informação.",
+  "conhecimento": "A identificação do autor da matéria é compatível com o sigilo profissional da fonte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-08",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de injunção",
+  "subassunto": "Omissão parcial e legitimidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a norma editada tornou possível exercer o direito.",
+  "enunciado": "Uma pessoa jurídica afirma ser titular de direito constitucional cujo exercício permanece inviável por regulamentação insuficiente. A edição parcial da norma afasta o cabimento do mandado de injunção individual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regulamentação insuficiente pode equivaler a uma omissão parcial. A pessoa jurídica que afirma ser titular do direito pode impetrar a ação, conforme o art. 5º, LXXI, da CF e os arts. 2º e 3º da Lei 13.300/2016.",
+  "pegadinha": "Confundir a existência de uma norma com a efetiva possibilidade de exercer o direito.",
+  "conhecimento": "A omissão parcial admite injunção quando impede o exercício do direito constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-09",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Herança",
+  "subassunto": "Lei pessoal do falecido",
+  "dificuldade": 5,
+  "raciocinio": "Compare a lei nacional com a lei pessoal do falecido.",
+  "enunciado": "Na sucessão de bens de estrangeiro situados no País, a lei pessoal do falecido prevalece sobre a lei nacional quando esta última for mais favorável ao cônjuge nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XXXI, da CF manda aplicar a lei nacional em benefício do cônjuge nacional nessa situação. A lei pessoal do falecido só prevalece se for mais favorável ao cônjuge.",
+  "pegadinha": "Dar preferência à lei do falecido mesmo quando ela reduz a parcela do cônjuge.",
+  "conhecimento": "A comparação considera a vantagem para o cônjuge ou os filhos nacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-10",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais",
+  "subassunto": "Contraditório e ampla defesa",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a garantia depende de acusação ou de litígio.",
+  "enunciado": "Em processo administrativo sobre a titularidade de um bem, o particular que litiga com a administração tem direito ao contraditório e à ampla defesa, ainda que não lhe seja imputada infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, LV, da CF protege tanto os acusados quanto os litigantes. Quem disputa a titularidade do bem pode responder aos argumentos contrários e usar os meios de defesa cabíveis.",
+  "pegadinha": "Limitar a defesa na via administrativa aos processos punitivos.",
+  "conhecimento": "O litígio administrativo já atrai a garantia de defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-11",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Ação penal",
+  "subassunto": "Iniciativa privada subsidiária",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem ficou inerte e em que momento a vítima pode agir.",
+  "enunciado": "Em crime de ação pública, a vítima pode assumir a iniciativa da acusação em caráter subsidiário se o órgão acusador permanecer inerte durante todo o prazo legal para oferecer a denúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, LIX, da CF admite a ação privada quando o órgão acusador deixa passar o prazo sem agir. A vítima pode então apresentar a queixa, embora a iniciativa original caiba ao órgão público.",
+  "pegadinha": "Confundir a natureza pública da ação com exclusividade de iniciativa mesmo após a inércia.",
+  "conhecimento": "A inércia no prazo legal abre espaço para a ação privada subsidiária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-02-12",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Pequena propriedade rural",
+  "subassunto": "Penhora por dívida da produção",
+  "dificuldade": 5,
+  "raciocinio": "Observe quem trabalha na terra e a origem do débito.",
+  "enunciado": "Uma família cultiva imóvel enquadrado em lei como pequena propriedade rural. A garantia constitucional de impenhorabilidade cede quando a execução visa ao pagamento de sementes usadas na própria lavoura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A compra de sementes para a lavoura gera dívida da atividade produtiva. É justamente para essa dívida que o art. 5º, XXVI, da CF protege o pequeno imóvel rural trabalhado pela família.",
+  "pegadinha": "Tratar a origem produtiva da dívida como exceção à proteção.",
+  "conhecimento": "A proteção constitucional alcança a dívida da produção familiar nas condições do inciso XXVI.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-01",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Proteção do emprego",
+  "subassunto": "Dispensa sem justa causa",
+  "dificuldade": 5,
+  "raciocinio": "Confira a espécie de lei e se a indenização esgota a proteção.",
+  "enunciado": "Ao disciplinar a proteção contra a dispensa arbitrária, a lei complementar poderá instituir outras garantias em substituição à indenização compensatória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, I, da CF exige que a lei complementar preveja a indenização. Ela pode acrescentar outras garantias, mas não substituir a indenização por elas.",
+  "pegadinha": "A troca de complemento por substituição muda o alcance da lei.",
+  "conhecimento": "A indenização integra o conteúdo obrigatório da lei complementar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-02",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Garantias salariais",
+  "subassunto": "Comissões e piso salarial",
+  "dificuldade": 5,
+  "raciocinio": "Separe o mínimo nacional do piso proporcional ao trabalho.",
+  "enunciado": "Para o empregado urbano em jornada integral remunerado exclusivamente por comissões, a garantia de salário ao menos igual ao mínimo independe da fixação de piso para a categoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, VII, da CF protege quem recebe remuneração variável. O piso do inciso V tem critério próprio, ligado à extensão e à complexidade do trabalho.",
+  "pegadinha": "A inexistência de piso específico não elimina o mínimo nacional.",
+  "conhecimento": "A garantia do mínimo alcança quem recebe só comissões em jornada integral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-03",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Participação nos resultados",
+  "subassunto": "Base do décimo terceiro",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quais parcelas integram a remuneração.",
+  "enunciado": "Na apuração do décimo terceiro de empregado que trabalhou o ano inteiro, a adoção da remuneração integral como base de cálculo impõe a inclusão da participação nos resultados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, VIII, da CF adota a remuneração integral como base. O inciso XI desvincula dela a participação nos resultados.",
+  "pegadinha": "Remuneração integral não abrange todo valor recebido.",
+  "conhecimento": "A participação nos resultados fica fora da base do décimo terceiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-04",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Jornada",
+  "subassunto": "Turnos ininterruptos de revezamento",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a modalidade de ajuste exigida para afastar as seis horas.",
+  "enunciado": "Em turnos ininterruptos de revezamento, a ressalva constitucional à jornada de seis horas abrange o acordo individual escrito que preserve o limite semanal de trabalho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, XIV, da CF prevê seis horas para esses turnos. A ressalva exige negociação coletiva, mesmo que o total semanal seja respeitado.",
+  "pegadinha": "O limite semanal não resolve a exigência de negociação coletiva.",
+  "conhecimento": "A exceção à jornada especial depende de negociação coletiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-05",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Proteção à família",
+  "subassunto": "Creche e salário-família",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a qual garantia se aplica o critério de renda.",
+  "enunciado": "O empregado urbano que tenha como dependente uma criança de quatro anos pode invocar a garantia constitucional de assistência gratuita em pré-escola ainda que não seja trabalhador de baixa renda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, XXV, da CF inclui filhos e dependentes até cinco anos e dispensa o critério de baixa renda. Esse critério aparece no inciso XII, sobre salário-família.",
+  "pegadinha": "O requisito de renda pertence a outro benefício.",
+  "conhecimento": "A assistência em pré-escola também alcança dependentes que não sejam filhos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-06",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Acidente de trabalho",
+  "subassunto": "Seguro e indenização",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a culpa permite acumular as duas formas de proteção.",
+  "enunciado": "Um empregado sofreu lesão em acidente de trabalho causado por negligência do empregador. A cobertura pelo seguro custeado por este não afasta o dever de indenizar, ainda que ausente o dolo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, XXVIII, da CF prevê o seguro a cargo do empregador e admite indenização por dolo ou culpa. A negligência caracteriza culpa.",
+  "pegadinha": "A ausência de intenção não elimina a culpa.",
+  "conhecimento": "Seguro e indenização podem coexistir no mesmo acidente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-07",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Igualdade salarial",
+  "subassunto": "Reparação por discriminação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o pagamento dos atrasados da reparação moral.",
+  "enunciado": "Comprovada discriminação salarial por idade, o pagamento integral das diferenças antes do ajuizamento da ação impede que o empregado pleiteie indenização por dano moral pelo mesmo fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 461, § 6º, da CLT preserva o direito de pedir indenização mesmo após o pagamento das diferenças. O resultado do pedido depende das circunstâncias do caso.",
+  "pegadinha": "A quitação salarial não encerra a discussão sobre dano moral.",
+  "conhecimento": "É possível pedir reparação moral após receber as diferenças salariais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-08",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Trabalho avulso",
+  "subassunto": "Férias e FGTS",
+  "dificuldade": 5,
+  "raciocinio": "Compare o avulso com o empregado permanente quanto aos dois direitos.",
+  "enunciado": "A ausência de vínculo empregatício permanente com a tomadora não impede que o trabalhador avulso invoque a igualdade de direitos tanto para o FGTS quanto para o adicional de férias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, XXXIV, da CF equipara o avulso ao trabalhador com vínculo permanente em matéria de direitos. Os incisos III e XVII garantem o FGTS e as férias com acréscimo de pelo menos um terço.",
+  "pegadinha": "A igualdade de direitos prescinde do vínculo permanente.",
+  "conhecimento": "O avulso tem direito ao FGTS e ao terço de férias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-09",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Organização sindical",
+  "subassunto": "Aposentado filiado",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o direito de votar da possibilidade de disputar cargo.",
+  "enunciado": "Ao manter a filiação após se aposentar, o trabalhador conserva o direito de votar nas eleições sindicais, mas sua elegibilidade fica condicionada ao retorno à atividade profissional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, VII, da CF assegura ao aposentado filiado o direito de votar e de ser votado. Não exige a retomada do trabalho.",
+  "pegadinha": "A aposentadoria não restringe o filiado à condição de eleitor.",
+  "conhecimento": "O aposentado filiado também pode concorrer à direção sindical.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-10",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Greve",
+  "subassunto": "Serviços essenciais",
+  "dificuldade": 5,
+  "raciocinio": "Separe a escolha dos interesses da disciplina das necessidades inadiáveis.",
+  "enunciado": "Na greve de empregados de empresa privada que presta serviço essencial, cabe aos trabalhadores escolher os interesses a defender, mesmo quando a lei disciplina o atendimento das necessidades inadiáveis da comunidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º da CF reserva aos trabalhadores a escolha do momento e dos interesses da greve. O § 1º atribui à lei a definição das atividades essenciais e a disciplina do atendimento que não pode esperar.",
+  "pegadinha": "A essencialidade do serviço não transfere ao legislador a escolha das reivindicações.",
+  "conhecimento": "A pauta cabe aos trabalhadores, observadas as exigências legais de atendimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-11",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Participação em colegiados",
+  "subassunto": "Interesses previdenciários",
+  "dificuldade": 5,
+  "raciocinio": "Confira se os dois tipos de interesse precisam coexistir.",
+  "enunciado": "Em colegiado de órgão público que discuta e delibere apenas sobre interesses previdenciários comuns a trabalhadores e empregadores, a Constituição assegura a participação de ambos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da CF abrange interesses profissionais ou previdenciários. Basta que o colegiado discuta e delibere sobre uma dessas matérias de interesse dos dois grupos.",
+  "pegadinha": "O texto constitucional não exige a reunião dos dois assuntos.",
+  "conhecimento": "A matéria previdenciária por si só pode garantir a participação de ambos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-03-12",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Representação na empresa",
+  "subassunto": "Limite de empregados",
+  "dificuldade": 5,
+  "raciocinio": "Observe se o número indicado já aciona a garantia constitucional.",
+  "enunciado": "Em empresa com exatamente duzentos empregados, a Constituição assegura a eleição de um representante destes com a finalidade exclusiva de promover o entendimento direto com o empregador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 11 da CF exige mais de duzentos empregados. A finalidade descrita é a prevista no dispositivo, mas o quadro da empresa ainda não alcança o mínimo.",
+  "pegadinha": "A expressão “mais de” exclui o valor de referência.",
+  "conhecimento": "A garantia constitucional começa em 201 empregados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-01",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "Serviço a terceiro Estado",
+  "dificuldade": 5,
+  "raciocinio": "Compare a nacionalidade dos pais com a do Estado que representam.",
+  "enunciado": "Dois estrangeiros de mesma nacionalidade, ambos em missão oficial a serviço de um terceiro Estado, tiveram um filho no território nacional. O filho é nacional nato pelo critério territorial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, I, a, da CF afasta a regra territorial quando os pais estrangeiros estão a serviço do próprio país. A missão em favor de outro Estado preserva a regra do local de nascimento.",
+  "pegadinha": "O caráter oficial da missão pode desviar a atenção de quem recebe o serviço.",
+  "conhecimento": "A exceção territorial depende de qual Estado é servido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-02",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "Registro no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a opção integra a via do registro.",
+  "enunciado": "Filha de mãe nacional e pai estrangeiro, nascida no exterior quando ambos exerciam atividades privadas, foi registrada em repartição consular competente do País. A manutenção da condição de nata exige opção após a maioridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O registro competente basta nessa hipótese, conforme o art. 12, I, c, da CF. A opção após a maioridade integra a outra via, que exige residência no País.",
+  "pegadinha": "O enunciado soma requisitos de vias alternativas.",
+  "conhecimento": "O registro consular válido dispensa a opção posterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-03",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Vínculo de nacionalidade",
+  "subassunto": "Opção e natureza do vínculo",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a manifestação de vontade da naturalização.",
+  "enunciado": "Filho de pai nacional, nascido no exterior sem registro consular e sem genitor a serviço do País, passou a residir no território nacional aos quarenta anos e então optou pela nacionalidade. O vínculo assim formado é de natureza derivada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, I, c, da CF inclui essa pessoa entre os natos. A opção pode ocorrer a qualquer tempo após a maioridade, sem idade máxima para iniciar a residência. O vínculo com o Estado é originário.",
+  "pegadinha": "A manifestação de vontade também aparece fora da naturalização.",
+  "conhecimento": "A opção constitucional confere a condição de nato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-04",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Naturalização ordinária",
+  "subassunto": "Reabilitação penal",
+  "dificuldade": 5,
+  "raciocinio": "Confira a alternativa legal à ausência de condenação.",
+  "enunciado": "Estrangeiro civilmente capaz segundo a lei nacional, residente no País há quatro anos e apto a se comunicar em língua portuguesa, satisfaz o requisito penal da naturalização ordinária se já estiver legalmente reabilitado da única condenação sofrida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 65, IV, da Lei de Migração admite a reabilitação como alternativa à ausência de condenação penal. A condenação anterior, nesse caso, deixa de impedir o atendimento desse requisito.",
+  "pegadinha": "A condenação anterior pode parecer um impedimento definitivo.",
+  "conhecimento": "A reabilitação legal satisfaz o requisito penal da modalidade ordinária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-05",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Naturalização ordinária",
+  "subassunto": "Separação de fato",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o momento em que se verifica a situação do casal.",
+  "enunciado": "Ao requerer naturalização ordinária, um estrangeiro vivia com a esposa, nacional nata. Separado de fato antes da concessão, mas ainda casado, poderá obter a redução do prazo de residência com base apenas nesse casamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 66, III, da Lei de Migração exige que o casal não esteja separado de fato ou legalmente no momento da concessão. A convivência na data do pedido não basta.",
+  "pegadinha": "A data do pedido substitui a da concessão.",
+  "conhecimento": "A separação de fato impede a redução fundada nesse casamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-06",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Naturalização ordinária",
+  "subassunto": "Serviço relevante",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a prestação do serviço precisa estar concluída.",
+  "enunciado": "Para reduzir o prazo geral de quatro anos de residência na naturalização ordinária, admite-se que o requerente ainda venha a prestar serviço relevante ao País, observado o mínimo legal de um ano de residência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 66, V, da Lei de Migração contempla tanto o serviço já prestado quanto a possibilidade de prestá-lo. A redução preserva o mínimo de um ano previsto no mesmo artigo.",
+  "pegadinha": "A prestação futura também pode justificar a redução.",
+  "conhecimento": "A lei admite serviço relevante futuro para reduzir o prazo de residência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-07",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Modalidades de naturalização",
+  "subassunto": "Recurso contra a negativa",
+  "dificuldade": 5,
+  "raciocinio": "Confira o alcance da regra de recurso entre as modalidades.",
+  "enunciado": "A legislação admite a naturalização especial e a provisória, mas reserva às modalidades ordinária e extraordinária o recurso contra a decisão que negar o pedido de naturalização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 64 da Lei de Migração prevê as quatro modalidades. O art. 71 admite recurso contra a negativa sem restringir essa possibilidade a duas delas.",
+  "pegadinha": "A classificação das modalidades é verdadeira, mas a restrição do recurso foi acrescentada.",
+  "conhecimento": "A regra de recurso alcança também as modalidades especial e provisória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-08",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Perda da nacionalidade",
+  "subassunto": "Limite da renúncia",
+  "dificuldade": 5,
+  "raciocinio": "Considere a situação que resultaria da perda imediata.",
+  "enunciado": "Um nacional nato requereu expressamente a perda da nacionalidade à autoridade competente do País. Se a única outra nacionalidade pretendida ainda depende de decisão futura, o pedido não pode ser acolhido enquanto a perda acarretar apatridia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 4º, II, da CF impede que a renúncia deixe a pessoa sem nacionalidade. Um pedido pendente no exterior ainda não garante outro vínculo.",
+  "pegadinha": "A expectativa de adquirir outra nacionalidade difere da aquisição efetiva.",
+  "conhecimento": "A vedação à apatridia limita a renúncia expressa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-09",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Natos e naturalizados",
+  "subassunto": "Propriedade jornalística",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie prazo completo de prazo ultrapassado.",
+  "enunciado": "No dia em que completa dez anos de naturalização, o naturalizado já satisfaz o requisito temporal para ser, como pessoa física, proprietário exclusivo de empresa jornalística no País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 222 da CF exige mais de dez anos de naturalização. No dia em que se completam dez anos, o período ainda não ultrapassou esse limite.",
+  "pegadinha": "A expressão “mais de” foi tratada como “pelo menos”.",
+  "conhecimento": "A propriedade individual exige que o prazo de dez anos tenha sido ultrapassado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-10",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Idioma e símbolos",
+  "subassunto": "Classificação constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Separe o idioma oficial do rol de símbolos nacionais.",
+  "enunciado": "Embora a língua portuguesa seja o idioma oficial do País, o rol constitucional de símbolos nacionais inclui o selo nacional e exclui o próprio idioma, sem impedir que o ente distrital adote símbolos próprios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 da CF trata do idioma oficial no caput. O § 1º enumera bandeira, hino, armas e selo. O § 2º permite símbolos próprios ao ente distrital.",
+  "pegadinha": "O idioma oficial aparece no mesmo artigo dos símbolos nacionais.",
+  "conhecimento": "A condição de idioma oficial não inclui a língua no rol de símbolos nacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-11",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "Genitor em missão oficial",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o serviço do genitor dispensa a via do registro.",
+  "enunciado": "Nascida no exterior de mãe naturalizada a serviço do País em missão oficial e de pai estrangeiro, uma criança adquire a condição de nacional nata independentemente de registro consular ou de residência no território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, I, b, da CF exige que um genitor nacional esteja a serviço do País. A mãe pode ser naturalizada. Essa hipótese dispensa as condições da alínea c.",
+  "pegadinha": "A nacionalidade derivada da mãe não impede a originária da filha.",
+  "conhecimento": "O serviço oficial do genitor nacional permite a atribuição originária no exterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-04-12",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Naturalização extraordinária",
+  "subassunto": "Prazo e concessão vinculada",
+  "dificuldade": 5,
+  "raciocinio": "Confira o limite temporal antes de avaliar a obrigação de conceder.",
+  "enunciado": "Estrangeiro sem condenação penal que requeira a naturalização extraordinária no dia em que completar quinze anos de residência ininterrupta no País já terá, nessa data, direito à concessão vinculada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, II, b, da CF e o art. 67 da Lei de Migração exigem mais de quinze anos de residência ininterrupta. A concessão é vinculada quando todos os requisitos estão satisfeitos. Na data indicada ainda falta superar o prazo.",
+  "pegadinha": "A vinculação não dispensa o cumprimento integral do requisito temporal.",
+  "conhecimento": "Quinze anos exatos não bastam para a naturalização extraordinária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-01",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Sufrágio",
+  "subassunto": "Capacidade eleitoral ativa e passiva",
+  "dificuldade": 5,
+  "raciocinio": "Separe a faculdade de votar da possibilidade de receber votos.",
+  "enunciado": "O analfabeto que se alista exerce um direito político positivo, embora esteja sujeito a inelegibilidade absoluta mesmo para o cargo de vereador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 1º, II, a, da Constituição permite ao analfabeto alistar-se e votar. Já o § 4º impede sua candidatura a qualquer cargo. O alistamento lhe dá a condição de eleitor.",
+  "pegadinha": "A inscrição eleitoral não elimina a inelegibilidade.",
+  "conhecimento": "O sufrágio abrange as capacidades de votar e de ser votado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-02",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Soberania popular",
+  "subassunto": "Consulta sobre ato administrativo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se a medida já foi adotada quando se convoca a consulta.",
+  "enunciado": "A consulta popular convocada para que os eleitores ratifiquem ou rejeitem ato administrativo de acentuada relevância já praticado tem natureza de plebiscito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, §§ 1º e 2º, da Lei nº 9.709/1998 admite as duas consultas em matéria administrativa. Se o ato já foi praticado, a consulta é um referendo. O plebiscito vem antes do ato.",
+  "pegadinha": "A natureza administrativa do ato não define a modalidade de consulta.",
+  "conhecimento": "O momento da consulta distingue plebiscito de referendo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-03",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Soberania popular",
+  "subassunto": "Competência para consulta nacional",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada consulta ao verbo empregado na Constituição.",
+  "enunciado": "Em matéria de competência nacional, cabe exclusivamente ao Congresso Nacional autorizar a consulta destinada a ratificar ato legislativo e convocar a que antecede esse ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A consulta posterior é o referendo e a prévia é o plebiscito, conforme o art. 2º da Lei nº 9.709/1998. O art. 49, XV, da Constituição atribui ao Congresso a autorização do primeiro e a convocação do segundo.",
+  "pegadinha": "A competência é do mesmo órgão, mas os atos que lhe cabem são distintos.",
+  "conhecimento": "O Congresso Nacional autoriza referendo e convoca plebiscito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-04",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Iniciativa popular",
+  "subassunto": "Distribuição das assinaturas",
+  "dificuldade": 5,
+  "raciocinio": "Conte quantos estados atingem individualmente o piso exigido.",
+  "enunciado": "Projeto de lei apresentado à Câmara dos Deputados com assinaturas de 1,2% do eleitorado nacional, colhidas em cinco estados, atende ao requisito de distribuição territorial se em um deles subscreveram o projeto apenas 0,2% dos respectivos eleitores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 61, § 2º, da Constituição exige apoio de pelo menos 1% do eleitorado nacional. É preciso atingir 0,3% do eleitorado de cada um de pelo menos cinco estados. No caso, no máximo quatro alcançaram esse piso.",
+  "pegadinha": "O excedente nacional não compensa a insuficiência local.",
+  "conhecimento": "Os mínimos nacional e estadual são cumulativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-05",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Elegibilidade",
+  "subassunto": "Domicílio eleitoral e filiação",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a filiação supre outro requisito de candidatura.",
+  "enunciado": "Um eleitor civil de 25 anos, em pleno exercício dos direitos políticos, pode candidatar-se a prefeito fora da circunscrição de seu domicílio eleitoral se estiver filiado a partido com atuação no município pretendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 3º, IV a VI, da Constituição exige idade mínima de 21 anos para prefeito, filiação partidária e domicílio eleitoral na circunscrição. A atuação local do partido não supre a falta de domicílio eleitoral do candidato.",
+  "pegadinha": "A presença do partido no município não transfere o domicílio do filiado.",
+  "conhecimento": "Domicílio eleitoral e filiação são condições distintas de elegibilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-06",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "Reserva de lei complementar",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a reserva alcança também a duração do impedimento.",
+  "enunciado": "A reserva de lei complementar para instituir novas hipóteses de inelegibilidade destinadas a proteger a probidade administrativa alcança também a fixação dos prazos de cessação desses impedimentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 9º, da Constituição permite acrescentar causas de inelegibilidade. A lei complementar também deve definir por quanto tempo esses impedimentos duram.",
+  "pegadinha": "A reserva abrange tanto a criação quanto a duração da restrição.",
+  "conhecimento": "A lista constitucional de inelegibilidades admite ampliação por lei complementar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-07",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Consultas locais",
+  "subassunto": "Aprovação e encaminhamento",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a providência sujeita ao limite de noventa dias.",
+  "enunciado": "Para realizar consulta local junto com a eleição municipal, basta, quanto ao prazo constitucional, que a Câmara Municipal aprove a questão noventa dias antes do pleito, ainda que a encaminhe à Justiça Eleitoral dez dias depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 12, da Constituição exige o envio à Justiça Eleitoral com pelo menos noventa dias de antecedência. No caso, o envio ocorreu quando faltavam oitenta dias. A aprovação pela Câmara não assegura o cumprimento do prazo.",
+  "pegadinha": "O marco temporal recai sobre o encaminhamento da questão.",
+  "conhecimento": "A consulta simultânea à eleição municipal depende de aprovação e envio tempestivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-08",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Consultas locais",
+  "subassunto": "Manifestações durante a campanha",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a manifestação sobre o quesito do uso do horário gratuito.",
+  "enunciado": "Durante a campanha municipal, a vedação ao uso da propaganda gratuita no rádio e na televisão para defender proposta submetida a consulta local estende-se às manifestações pela rejeição da proposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 13, da Constituição permite que os dois lados se manifestem durante a campanha. Nenhum deles pode usar a propaganda gratuita no rádio ou na televisão para discutir a questão.",
+  "pegadinha": "A restrição ao meio de divulgação vale para os dois lados.",
+  "conhecimento": "A campanha admite manifestações favoráveis e contrárias ao quesito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-09",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Dupla vacância",
+  "subassunto": "Eleição no primeiro biênio",
+  "dificuldade": 5,
+  "raciocinio": "Localize a segunda vaga no mandato e conte o prazo a partir dela.",
+  "enunciado": "Vagos os cargos de presidente e vice-presidente da República no primeiro biênio do mandato, com intervalo de vinte dias entre as vacâncias, a eleição direta para ambos ocorrerá cento e dez dias após a abertura da primeira vaga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 81, caput e § 1º, da Constituição prevê eleição direta noventa dias depois da última vaga no primeiro biênio. Como a segunda vaga surgiu vinte dias após a primeira, o intervalo total é de cento e dez dias.",
+  "pegadinha": "O prazo constitucional começa com a segunda vacância.",
+  "conhecimento": "A eleição indireta pelo Congresso fica reservada à dupla vacância no último biênio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-10",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Direitos políticos",
+  "subassunto": "Perda e suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Compare o efeito das duas decisões definitivas.",
+  "enunciado": "O cancelamento da naturalização por sentença transitada em julgado em razão de fraude no processo de naturalização produz, quanto aos direitos políticos, a mesma modalidade de privação que a condenação criminal definitiva enquanto durarem seus efeitos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cancelamento judicial definitivo por essa fraude acarreta a perda dos direitos políticos, conforme os arts. 12, § 4º, I, e 15, I, da Constituição. A condenação criminal definitiva gera suspensão enquanto persistirem seus efeitos, segundo o art. 15, III.",
+  "pegadinha": "O trânsito em julgado comum às duas decisões não iguala suas consequências.",
+  "conhecimento": "A perda decorrente do cancelamento da naturalização distingue-se da suspensão por condenação criminal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-11",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Soberania popular",
+  "subassunto": "Fusão de municípios",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a consulta posterior satisfaz a exigência constitucional.",
+  "enunciado": "Na fusão de dois municípios, a ratificação do ato por referendo das populações de ambos os municípios supre a ausência de consulta popular prévia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18, § 4º, da Constituição exige plebiscito antes da fusão. O referendo ocorre depois do ato, conforme o art. 2º, § 2º, da Lei nº 9.709/1998. A participação das mesmas populações não corrige a inversão das etapas.",
+  "pegadinha": "A identidade dos participantes não torna equivalentes as consultas.",
+  "conhecimento": "A fusão de municípios depende de plebiscito prévio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-05-12",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidade reflexa",
+  "subassunto": "Parentesco com substituto do prefeito",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a data da substituição e o cargo que a candidata pretende conservar.",
+  "enunciado": "Uma vereadora é filha de quem substituiu o prefeito quatro meses antes do pleito. Esse parentesco, por si só, não a impede de disputar a reeleição para a mesma Câmara Municipal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 7º, da Constituição alcança os parentes de quem substituiu o prefeito nos seis meses anteriores à eleição. A ressalva beneficia quem já exerce mandato eletivo e busca a reeleição. A vereadora reúne as duas condições.",
+  "pegadinha": "A substituição ocorreu dentro do prazo, mas a candidatura se enquadra na ressalva.",
+  "conhecimento": "A exceção exige mandato eletivo e candidatura à reeleição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-01",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de segurança",
+  "subassunto": "Decadência",
+  "dificuldade": 5,
+  "raciocinio": "Compare a data do ato com a da ciência pelo interessado.",
+  "enunciado": "Um ato de efeitos concretos foi praticado há 130 dias, mas o titular do direito líquido e certo só tomou ciência dele há 100 dias. Já se consumou a decadência para impetrar mandado de segurança contra o ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 23 da Lei 12.016/2009 conta os 120 dias a partir da ciência do ato pelo interessado. Nesse caso, passaram apenas 100 dias do início do prazo.",
+  "pegadinha": "A data da prática do ato antecipa indevidamente o início da contagem.",
+  "conhecimento": "O prazo decadencial começa com a ciência do ato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-02",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de segurança",
+  "subassunto": "Gestão comercial",
+  "dificuldade": 5,
+  "raciocinio": "Identifique em que função o administrador atuou.",
+  "enunciado": "O fornecedor que comprove de plano a violação de direito líquido e certo por ato de mera gestão comercial de administrador de concessionária de serviço público pode impugná-lo por mandado de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, da Lei 12.016/2009 exclui os atos de gestão comercial dos administradores de concessionárias. A prova documental não afasta essa restrição.",
+  "pegadinha": "A concessionária também pratica atos comerciais alheios à função pública.",
+  "conhecimento": "O cabimento depende da natureza do ato impugnado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-03",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de segurança coletivo",
+  "subassunto": "Direitos individuais homogêneos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a origem das pretensões e o vínculo com a finalidade da entidade.",
+  "enunciado": "Uma entidade de classe pode, sem autorização especial, impetrar mandado de segurança coletivo em defesa de direitos líquidos e certos de origem comum ligados à atividade de apenas parte da categoria e abrangidos por suas finalidades estatutárias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 21, caput e parágrafo único, II, da Lei 12.016/2009 admite a defesa de direitos individuais homogêneos. A entidade atua em nome próprio e dispensa autorização especial dos beneficiários.",
+  "pegadinha": "A pretensão pode alcançar só uma parcela da categoria.",
+  "conhecimento": "A substituição processual dispensa autorização especial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-04",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de injunção coletivo",
+  "subassunto": "Omissão parcial",
+  "dificuldade": 5,
+  "raciocinio": "Examine se a regulamentação existente permite exercer o direito.",
+  "enunciado": "A insuficiência da norma regulamentadora que inviabilize o exercício de liberdade constitucional por uma coletividade indeterminada pode fundamentar mandado de injunção coletivo, ainda que parte da matéria já esteja disciplinada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 13.300/2016 admite omissão parcial quando a regulamentação é insuficiente. O art. 12, parágrafo único, permite proteger uma coletividade indeterminada.",
+  "pegadinha": "A edição de uma norma pode deixar uma lacuna relevante.",
+  "conhecimento": "A lacuna precisa impedir o exercício da liberdade constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-05",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de injunção",
+  "subassunto": "Prazo anterior descumprido",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o órgão já descumpriu prazo judicial para editar a mesma norma.",
+  "enunciado": "Comprovado que o órgão omisso descumpriu prazo fixado em mandado de injunção anterior para editar a mesma norma, a concessão de nova injunção prescinde da fixação de outro prazo para suprir a mora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, parágrafo único, da Lei 13.300/2016 dispensa a repetição do prazo nessa hipótese. O juiz pode estabelecer desde logo as condições de exercício do direito.",
+  "pegadinha": "O prazo razoável da regra geral comporta exceção.",
+  "conhecimento": "O descumprimento anterior comprovado dispensa novo prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-06",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de injunção",
+  "subassunto": "Extensão a casos análogos",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o momento da extensão da autoridade que pode determiná-la.",
+  "enunciado": "Após o trânsito em julgado da decisão concessiva de mandado de injunção, a extensão de seus efeitos a casos análogos depende de deliberação do órgão colegiado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º, § 2º, da Lei 13.300/2016 permite ao relator decidir sozinho sobre a extensão. A decisão original já deve ter transitado em julgado.",
+  "pegadinha": "O requisito temporal está correto, mas a reserva ao colegiado foi acrescentada.",
+  "conhecimento": "O relator pode estender os efeitos por decisão monocrática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-07",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Mandado de injunção",
+  "subassunto": "Norma superveniente",
+  "dificuldade": 5,
+  "raciocinio": "Compare a situação dos beneficiários antes e depois da regulamentação.",
+  "enunciado": "Para os beneficiários de decisão transitada em julgado em mandado de injunção, a norma regulamentadora posterior produz efeitos apenas prospectivos, ainda que sua aplicação lhes seja mais favorável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 11 da Lei 13.300/2016 prevê, em regra, efeitos para o futuro. A lei ressalva a hipótese em que a nova disciplina favorece os beneficiários.",
+  "pegadinha": "A afirmação estende a regra geral à situação ressalvada pela lei.",
+  "conhecimento": "A aplicação mais favorável excepciona a regra de efeitos futuros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-08",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data",
+  "subassunto": "Silêncio administrativo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o prazo para acesso do prazo para retificação.",
+  "enunciado": "Um pedido de retificação de dado pessoal em registro público permanece sem decisão há doze dias. A prova desse lapso já basta para demonstrar, em habeas data, a demora administrativa exigida para a retificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º, parágrafo único, I e II, da Lei 9.507/1997 exige mais de quinze dias sem decisão para retificação. O limite de mais de dez dias vale para acesso aos dados.",
+  "pegadinha": "Doze dias superam o prazo de acesso, mas não o de retificação.",
+  "conhecimento": "Para retificar, é preciso demonstrar recusa ou mais de quinze dias sem decisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-09",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Ação popular",
+  "subassunto": "Desistência do autor",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem pode prosseguir e qual publicação inicia o prazo.",
+  "enunciado": "Se o autor desistir da ação popular, o Ministério Público poderá promover seu prosseguimento em até noventa dias contados da última publicação do edital, embora não tenha legitimidade para ajuizá-la originariamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, LXXIII, da Constituição reserva a iniciativa ao cidadão. O art. 9º da Lei 4.717/1965 permite que outro cidadão ou o Ministério Público prossiga no prazo indicado.",
+  "pegadinha": "A legitimidade para prosseguir é mais ampla que a legitimidade para iniciar a ação.",
+  "conhecimento": "A última publicação inicia o prazo para prosseguimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-10",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Ação popular",
+  "subassunto": "Reexame obrigatório",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o resultado da sentença e se houve recurso voluntário.",
+  "enunciado": "Se ninguém apelar da sentença de improcedência de ação popular, a produção de efeitos dessa sentença ainda dependerá de confirmação pelo tribunal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 19 da Lei 4.717/1965 exige revisão da sentença de improcedência pelo tribunal. Essa revisão independe da iniciativa das partes.",
+  "pegadinha": "A ausência de apelação não elimina o reexame obrigatório.",
+  "conhecimento": "A improcedência e a carência da ação sujeitam a sentença ao duplo grau obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-11",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Direito à informação",
+  "subassunto": "Interesse geral e habeas data",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie informação pública de dado sobre o próprio requerente.",
+  "enunciado": "Negado indevidamente o acesso a estatísticas públicas de interesse geral que não contêm dados do requerente, a prova documental da recusa autoriza o interessado a obter essas informações por habeas data.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XXXIII, da Constituição assegura o acesso a informações de interesse geral. O inciso LXXII, alínea a, prevê o habeas data para consultar dados pessoais do impetrante. As estatísticas solicitadas não contêm esses dados.",
+  "pegadinha": "A negativa administrativa não altera o objeto do pedido.",
+  "conhecimento": "O direito geral à informação é mais amplo que o objeto do habeas data.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-con-06-12",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Direito de petição",
+  "subassunto": "Interesse pessoal e taxas",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a notícia de abuso do pedido de certidão para esclarecer situação pessoal.",
+  "enunciado": "Uma pessoa jurídica estrangeira que pretenda comunicar abuso de poder à autoridade administrativa pode exercer o direito de petição sem recolher taxa, ainda que a conduta denunciada não atinja direito próprio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XXXIV, alínea a, da Constituição assegura a todos o direito de petição contra abuso de poder. A denúncia dispensa taxa e não exige que o denunciante seja a vítima.",
+  "pegadinha": "A referência a situação de interesse pessoal aparece na regra sobre certidões.",
+  "conhecimento": "O direito de petição contra abuso de poder independe de lesão pessoal.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-dh-01-01",
   "materia": "dh",
   "aula": "dh-06",
