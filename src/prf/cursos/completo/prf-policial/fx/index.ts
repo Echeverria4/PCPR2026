@@ -4604,6 +4604,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-geopolitica-x02-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Conceitos urbanos básicos",
+  "subassunto": "Município, cidade e aglomeração urbana",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar ente político-administrativo (município, que pode ter só área urbana) de cidade e aglomeração urbana (que ultrapassa um município).",
+  "enunciado": "Enquanto unidade político-administrativa da Federação, um município prescinde de zona rural, podendo compreender somente perímetro urbano, ao passo que a aglomeração urbana caracteriza-se por área urbanizada que ultrapassa os limites territoriais de um único município.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Município é uma divisão político-administrativa autônoma da Federação que normalmente possui zona urbana e zona rural, mas pode ser composto apenas por área urbana, sem campo. Já a cidade corresponde à área urbana de um município delimitada por perímetro urbano legal. Quando o espaço urbanizado cresce e ultrapassa a divisa de um único município, formando um conjunto mais extenso e complexo, tem-se uma aglomeração urbana.",
+  "pegadinha": "O candidato costuma desconfiar da palavra “somente” e achar que todo município precisa ter zona rural.",
+  "conhecimento": "Município não é sinônimo de cidade: pode ter somente área urbana, enquanto a aglomeração urbana abrange mais de um município.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Urbanização e desigualdades regionais",
+  "subassunto": "Êxodo rural e ordem regional da urbanização",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a segunda região mais urbanizada desde o final dos anos 1960 é o Sul ou o Centro-Oeste.",
+  "enunciado": "No País, o êxodo rural decorreu tanto da repulsão no campo, ligada à mecanização agrícola e à concentração fundiária, quanto da atração industrial urbana, processo que consolidou a região Sul, desde o final da década de 1960, como a segunda mais urbanizada do território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem o êxodo rural, que uniu a expulsão do trabalhador do campo pela mecanização e concentração de terras à atração exercida pela indústria e pelos serviços urbanos. Porém, a segunda região mais urbanizada do País desde o final da década de 1960 é o Centro-Oeste, atrás apenas do Sudeste, e não o Sul. A região Sul teve urbanização lenta até 1970 porque sua estrutura agrária baseada na propriedade familiar segurou a saída da população do campo.",
+  "pegadinha": "A primeira parte verdadeira induz a aceitar o final, trocando o Centro-Oeste pela região Sul no segundo lugar de urbanização.",
+  "conhecimento": "A ordem das regiões mais urbanizadas no País é Sudeste, Centro-Oeste, Sul, Norte e Nordeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Conurbação e regiões metropolitanas",
+  "subassunto": "Metrópole sem conurbação e requisito constitucional de municípios limítrofes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a Constituição exige que os municípios de uma região metropolitana estadual sejam limítrofes.",
+  "enunciado": "A caracterização de uma metrópole independe da continuidade física da mancha urbana conurbada, bastando a interdependência de fluxos e serviços; todavia, a instituição estadual de região metropolitana igualmente prescinde de que os municípios agrupados sejam limítrofes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Uma metrópole não precisa ter suas áreas urbanas coladas fisicamente em conurbação, pois pode se caracterizar pela forte interdependência de fluxos econômicos e prestação de serviços. Contudo, nos termos do art. 25, § 3º, da Constituição Federal, os estados só podem instituir regiões metropolitanas mediante lei complementar e reunindo agrupamentos de municípios limítrofes. Esse requisito de vizinhança territorial é obrigatório para integrar funções públicas de interesse comum.",
+  "pegadinha": "Aproveitar a exceção verdadeira da metrópole sem conurbação para sugerir que a região metropolitana também dispensa municípios vizinhos.",
+  "conhecimento": "Pelo art. 25, § 3º, da Constituição Federal, a região metropolitana estadual exige lei complementar e municípios limítrofes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Dinâmica metropolitana",
+  "subassunto": "Megalópole e debate acadêmico sobre sua configuração",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a existência de uma megalópole nacional não é unânime entre os estudiosos.",
+  "enunciado": "A existência de uma megalópole plenamente configurada no País é controversa na geografia urbana, havendo corrente que a afasta diante de vazios urbanos sem conurbação contínua entre os principais polos metropolitanos, ainda que presentes intensos fluxos econômicos e populacionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Megalópole é o conjunto de duas ou mais metrópoles integradas física e funcionalmente. Parte dos estudiosos defende que ela já existe no principal eixo urbano-industrial nacional em razão dos intensos fluxos de pessoas, capitais e mercadorias. Outra corrente, porém, contesta essa classificação por haver vazios urbanos entre os grandes polos, sem conurbação contínua nem infraestrutura de transporte e comunicação plenamente consolidada.",
+  "pegadinha": "Achar que os intensos fluxos entre as grandes metrópoles encerram a discussão e tornam a megalópole incontestável.",
+  "conhecimento": "Há divergência acadêmica sobre a efetiva consolidação de uma megalópole no País devido aos vazios urbanos entre os polos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Rede urbana",
+  "subassunto": "Hierarquia urbana clássica versus contemporânea e fluxos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se na rede urbana atual a hierarquia desapareceu ou se convive com fluxos diretos entre todos os níveis.",
+  "enunciado": "Na hierarquia urbana contemporânea, a persistência de distintos níveis de polarização e comando coexiste com o estabelecimento de fluxos materiais e imateriais diretos entre quaisquer patamares da rede, prescindindo da intermediação sequencial típica do modelo clássico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No modelo clássico da hierarquia urbana, uma pequena localidade se ligava quase sempre apenas ao centro imediatamente superior, degrau por degrau, devido às limitações de transporte e comunicação. Na rede atual, continuam existindo níveis de comando e polarização entre as cidades. No entanto, com a internet e transportes mais modernos, qualquer nível pode estabelecer fluxos materiais e de informação diretamente com qualquer outro patamar, sem passar por degraus intermediários.",
+  "pegadinha": "Desconfiar de “quaisquer” ou imaginar que os fluxos diretos eliminaram a existência de níveis de comando na rede.",
+  "conhecimento": "A hierarquia urbana atual mantém níveis de polarização, mas permite fluxos diretos entre todos os patamares da rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Rede urbana",
+  "subassunto": "Níveis hierárquicos, metrópole não capital e caráter não oficial do estudo",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o estudo de regiões de influência das cidades constitui classificação oficial vinculada a política pública coordenada.",
+  "enunciado": "No estudo de referência das regiões de influência das cidades, o primeiro nível hierárquico admite centro urbano que não seja capital estadual, tratando-se de classificação oficial que orienta a política pública coordenada de desconcentração da rede urbana nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte é verdadeira, pois a atualização mais recente da pesquisa elevou ao primeiro nível hierárquico um polo interiorano que não é capital de estado, tornando-o a única metrópole nessa condição. O erro está no trecho final: esse levantamento serve apenas como referência técnica e subsídio para o planejamento. Não existe uma classificação legal oficial da rede urbana nacional, tampouco uma política pública coordenada dedicada à sua desconcentração.",
+  "pegadinha": "Misturar a novidade real da metrópole não capital com a falsa ideia de que a pesquisa cria uma classificação oficial e uma política pública coordenada.",
+  "conhecimento": "O estudo das regiões de influência das cidades é referência técnica, não classificação oficial, e admite metrópole que não seja capital estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Rede urbana",
+  "subassunto": "Cidades globais e independência frente à conurbação",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o conceito de cidade global depende necessariamente de conurbação física ou do poder de influência mundial.",
+  "enunciado": "As cidades globais funcionam como centros de gestão de redes mundiais ao concentrar mercados financeiros, sedes de empresas transnacionais e serviços avançados, condição que exige necessariamente a prévia ocorrência de conurbação física entre municípios limítrofes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cidades globais são realmente centros de comando e tomada de decisões em escala mundial, reunindo bolsas financeiras, sedes de grandes corporações e serviços altamente especializados. Entretanto, esse conceito está ligado à noção de poder e ao alcance internacional de influência da cidade. Ele não exige necessariamente que tenha ocorrido conurbação física ou metropolização prévia entre municípios vizinhos.",
+  "pegadinha": "Associar automaticamente a ideia de cidade global à existência obrigatória de grande mancha urbana conurbada.",
+  "conhecimento": "O conceito de cidade global define-se pelo poder e raio de influência mundial, não necessariamente pela conurbação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos",
+  "subassunto": "Gentrificação versus autossegregação urbana",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que melhorias urbanas podem gerar expulsão econômica (gentrificação), diferente da escolha voluntária da autossegregação.",
+  "enunciado": "A implantação de estações metroviárias e equipamentos culturais em bairros populares pode acentuar a segregação socioespacial por efeito da gentrificação, fenômeno distinto da autossegregação urbana por não resultar de escolha voluntária dos moradores deslocados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando áreas de baixo valor imobiliário recebem obras e equipamentos valorizados, como metrô e espaços culturais, os aluguéis e tributos sobem e empurram os antigos moradores de baixa renda para periferias mais baratas. Esse processo é chamado de gentrificação e pode agravar a desigualdade no acesso à cidade. Ele difere da autossegregação urbana, na qual famílias de alta renda escolhem voluntariamente viver afastadas em condomínios fechados.",
+  "pegadinha": "Achar que levar metrô e cultura a bairros populares sempre reduz a segregação socioespacial.",
+  "conhecimento": "A gentrificação expulsa a população local pela valorização imobiliária; a autossegregação é o isolamento voluntário de grupos de alta renda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos",
+  "subassunto": "Ocupação de áreas de risco e deslizamento de encostas",
+  "dificuldade": 5,
+  "raciocinio": "Separar a natureza do deslizamento de encostas (fenômeno natural) do fator humano que o agrava (retirada da vegetação).",
+  "enunciado": "Agravado pela ocupação irregular decorrente da segregação socioespacial e pela retirada da cobertura vegetal, o deslizamento de encostas em áreas urbanas configura fenômeno exclusivamente antrópico, não ocorrendo como processo natural em terrenos de declividade acentuada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A falta de acesso à moradia digna leva famílias de baixa renda a ocupar encostas e margens de mananciais, retirando a vegetação que protegia o solo contra a força das chuvas. Isso intensifica o risco de tragédias com perdas de casas e vidas. Ainda assim, o deslizamento de encostas é, em sua origem, um fenômeno natural causado pela gravidade em áreas inclinadas, especialmente em climas tropicais chuvosos, sendo apenas agravado pela ação humana.",
+  "pegadinha": "Confundir o agravamento causado pela ocupação irregular com a origem exclusiva do fenômeno, negando seu caráter natural.",
+  "conhecimento": "O deslizamento de encostas é um fenômeno natural agravado pela ocupação irregular e supressão da vegetação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Mobilidade urbana",
+  "subassunto": "Movimento pendular, custos econômicos e eficácia das soluções viárias",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os efeitos econômicos do trânsito caótico e a eficácia reduzida do rodízio e da ampliação de vias.",
+  "enunciado": "O congestionamento associado aos movimentos pendulares intermunicipais acarreta retração de investimentos produtivos e alta no preço das mercadorias, mostrando-se a ampliação viária e o rodízio de veículos medidas de eficácia limitada frente à expansão contínua da frota particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O deslocamento diário de trabalhadores e estudantes entre cidades distintas, chamado de movimento pendular, sobrecarrega as vias nos horários de pico. Os congestionamentos elevam o gasto com combustíveis e o frete de cargas, encarecendo mercadorias e desestimulando investimentos na cadeia produtiva. Medidas como rodízio e alargamento de vias têm efeito limitado porque a frota particular segue crescendo; a solução efetiva depende de transporte coletivo e integração entre modais.",
+  "pegadinha": "Subestimar os reflexos do trânsito urbano sobre o preço das mercadorias e achar que ampliar vias e adotar rodízio resolvem o problema.",
+  "conhecimento": "Congestionamentos encarecem fretes e retraem investimentos; sua solução estrutural exige transporte coletivo e integração intermodal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Saneamento básico",
+  "subassunto": "Política Nacional de Resíduos Sólidos e diferença entre aterro controlado e sanitário",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir aterro controlado (medidas mínimas) de aterro sanitário (drenagem de chorume e metano) junto aos prazos da lei.",
+  "enunciado": "Após prorrogação do prazo inicial de 2014 para escalonamento até 2 de agosto de 2024 conforme o porte municipal, a Política Nacional de Resíduos Sólidos impôs a substituição dos lixões por aterros controlados, estruturas providas de drenagem de chorume e captação de metano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 54 da Lei nº 12.305/2010, com redação dada pela Lei nº 14.026/2020, de fato substituiu o prazo inicial de 2014 por metas escalonadas até 2 de agosto de 2024, segundo o porte populacional e outros critérios legais. O erro está em confundir aterro controlado com aterro sanitário. Apenas o aterro sanitário é a destinação adequada dotada de drenagem de chorume e captação de metano para proteger o solo e o lençol freático; o aterro controlado aplica apenas cuidados mínimos, como controle de volume e cobertura com cal ou terra.",
+  "pegadinha": "Usar os prazos corretos da legislação para mascarar a troca entre aterro controlado e aterro sanitário.",
+  "conhecimento": "Aterro sanitário drena chorume e metano protegendo o lençol freático; aterro controlado aplica apenas cuidados mínimos sem eliminar o passivo ambiental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Violência urbana",
+  "subassunto": "Causas multifatoriais e ausência de determinismo exclusivo da pobreza",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a pobreza possui relação mecânica e exclusiva de causa e efeito com a criminalidade urbana.",
+  "enunciado": "A violência urbana resulta da convergência entre omissão estatal no provimento de direitos sociais, desigualdade socioeconômica e narcotráfico, inexistindo, contudo, relação direta e exclusiva de causa e efeito que vincule mecanicamente a pobreza à prática criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A violência nas cidades decorre de fatores combinados, como a ausência ou omissão do poder público na oferta de direitos sociais constitucionais, a má distribuição de renda e a atuação do tráfico de drogas ilícitas. Embora a exclusão social seja fator relevante, não existe uma relação automática de causa e efeito entre ser pobre e cometer crimes. A criminalidade também ocorre em estratos sociais de alta renda, afastando qualquer vínculo exclusivo com a pobreza.",
+  "pegadinha": "Interpretar a parte final como negação do papel da desigualdade social na violência urbana.",
+  "conhecimento": "A violência urbana é multifatorial e não se explica por determinismo mecânico ou exclusivo entre pobreza e crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Divisão inter-regional do trabalho",
+  "subassunto": "Arquipélago econômico e caráter não estanque",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a origem histórica como arquipélago exportador e o fato de todas as cinco macrorregiões combinarem indústria e setor primário.",
+  "enunciado": "Antes da industrialização no Sudeste, a economia operava como arquipélago voltado ao exterior; hoje, embora desigual, a divisão inter-regional não é estanque, coexistindo indústria e setor primário em todas as cinco macrorregiões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No passado colonial e agroexportador, cada região produzia bens primários diretamente para fora, com pouca ligação entre si, formando o chamado “arquipélago econômico”. Com a industrialização iniciada no Sudeste, as regiões passaram a se integrar economicamente. Apesar de a divisão do trabalho continuar desigual e heterogênea, ela não é rígida ou estanque, pois todas as cinco grandes regiões oficiais possuem tanto atividades industriais quanto agropecuária e extrativismo.",
+  "pegadinha": "O uso da expressão “todas as cinco macrorregiões” induz o candidato a desconfiar de generalização indevida, quando o conceito admite coexistência produtiva com predominâncias distintas.",
+  "conhecimento": "A divisão inter-regional do trabalho reflete predominâncias produtivas, sem impedir a presença simultânea de indústria e atividades primárias em todas as regiões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Regionalização do território nacional",
+  "subassunto": "Meio técnico-científico-informacional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a comparação do grau de mecanização agrícola entre o Centro-Oeste e o Nordeste está na ordem correta.",
+  "enunciado": "A divisão fundada no meio técnico-científico-informacional reparte o território nacional em quatro regiões segundo técnicas, informações e finanças, distinguindo a Região Concentrada pela densidade técnica e o Centro-Oeste pela agricultura menos mecanizada que a nordestina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proposta de regionalização baseada no meio técnico-científico-informacional divide o território em quatro regiões (Amazônica, Nordeste, Centro-Oeste e Concentrada) conforme a distribuição desigual de técnicas, informações e finanças. A Região Concentrada realmente reúne a maior densidade técnica, industrial e financeira do País. A falha está no final: nessa classificação, o Nordeste apresenta agricultura menos mecanizada, ao passo que o Centro-Oeste destaca-se justamente por uma agricultura moderna e intensamente produtiva.",
+  "pegadinha": "A primeira parte descreve com precisão o critério e o número de regiões, escondendo a inversão entre Nordeste e Centro-Oeste na última cláusula.",
+  "conhecimento": "Na regionalização em quatro regiões do meio técnico-científico-informacional, o Centro-Oeste caracteriza-se por agricultura moderna e mais mecanizada que a do Nordeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Capitalismo informacional",
+  "subassunto": "Meio técnico-científico-informacional e território em rede",
+  "dificuldade": 5,
+  "raciocinio": "Relacionar a Terceira Revolução Industrial à difusão seletiva do conhecimento no território e à noção contemporânea de rede.",
+  "enunciado": "Vinculado à Terceira Revolução Industrial, o meio técnico-científico-informacional predomina nos países desenvolvidos e nas áreas modernas dos emergentes, sob lógica de redes que transcende a contiguidade física.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Terceira Revolução Industrial inaugurou o período informacional do capitalismo, marcado pela crescente incorporação de ciência e conhecimento aos produtos, aos serviços e ao próprio território. Esse meio técnico-científico-informacional concentra-se nos países desenvolvidos e nas porções mais modernas dos países emergentes, servindo de base aos fluxos globais. Nesse cenário, o território passa a funcionar em rede, conectando pontos distantes sob comando corporativo e financeiro, para além da simples vizinhança geográfica.",
+  "pegadinha": "O candidato pode achar equivocadamente que o meio técnico-científico-informacional restringe-se aos países desenvolvidos ou rejeitar a ideia de território sem contiguidade física.",
+  "conhecimento": "O meio técnico-científico-informacional sustenta os fluxos da globalização tanto nos países desenvolvidos quanto nas áreas mais modernas dos emergentes, operando em rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Disparidades econômicas e PIB",
+  "subassunto": "Crescimento zero e composição setorial",
+  "dificuldade": 5,
+  "raciocinio": "Separar o peso da agropecuária nas exportações da sua participação real na composição do Produto Interno Bruto.",
+  "enunciado": "No Produto Interno Bruto nacional, crescimento zero indica manutenção das riquezas frente ao período anterior; contudo, pelo peso exportador das commodities, a agropecuária supera a indústria na composição dessa riqueza, atrás apenas do setor de serviços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Produto Interno Bruto mede o total de riquezas produzidas em determinado período, de modo que crescimento zero significa apenas que o volume produzido se manteve no mesmo nível do período anterior. Entretanto, a ordem dos setores na composição dessa riqueza está invertida na parte final. Apesar do forte destaque agroexportador, o setor de serviços responde pela maior fatia do produto nacional, seguido pela indústria e, só em terceiro lugar, pela agropecuária.",
+  "pegadinha": "A menção verdadeira ao peso exportador das commodities tenta induzir o candidato a colocar a agropecuária acima da indústria na fatia do PIB.",
+  "conhecimento": "Na composição do Produto Interno Bruto nacional, a participação decrescente dos setores é serviços, indústria e agropecuária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Políticas regionais e complexo nordestino",
+  "subassunto": "Mudanças produtivas e mensuração de renúncias fiscais",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar as transformações recentes no complexo nordestino e o limite técnico para quantificar com exatidão os tributos renunciados.",
+  "enunciado": "No complexo nordestino, incentivos fiscais que atraem indústrias e polos fomentados pelo Estado alteram a estrutura rural ligada aos latifúndios, inexistindo mecanismos que meçam com exatidão os tributos renunciados, apurados apenas por estimativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nas últimas décadas, o complexo geoeconômico nordestino passou por mudanças estruturais relevantes, com a chegada de indústrias atraídas por benefícios tributários, o avanço da soja e a consolidação de polos produtivos apoiados pelo Estado que se contrapõem ao predomínio histórico dos latifúndios. Quanto às políticas regionais baseadas em renúncias e isenções fiscais, não existem instrumentos capazes de calcular com exatidão absoluta quanto deixou de ser arrecadado. Por isso, a mensuração desse impacto fiscal baseia-se apenas em estimativas.",
+  "pegadinha": "A afirmação de que não existe medição exata das renúncias fiscais, combinada ao advérbio “apenas”, parece um exagero falso para quem presume controle contábil exato pelo Estado.",
+  "conhecimento": "As renúncias fiscais usadas para o desenvolvimento regional não permitem medição exata da arrecadação perdida, sendo apuradas somente por estimativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Desconcentração industrial e redes",
+  "subassunto": "Seletividade espacial e tendência das desigualdades",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a permanência da concentração industrial no Centro-Sul da tendência recente de lenta desconcentração.",
+  "enunciado": "As aglomerações industriais expressam seletividade espacial enquanto redes logísticas interligam sistemas produtivos dentro e fora do País; contudo, o contínuo aumento das desigualdades regionais resulta da concentração crescente da indústria no Centro-Sul.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As empresas escolhem locais com melhor infraestrutura, mão de obra e acesso a mercados, o que gera aglomerações industriais marcadas pela seletividade espacial e integradas por redes de transporte e logística. Todavia, a parte final erra a tendência histórica recente do território. Embora o Centro-Sul continue concentrando a maior parte da economia, ocorre uma lenta desconcentração industrial em direção a outras regiões, o que tem contribuído para diminuir — e não aumentar continuamente — as disparidades espaciais em relação ao passado.",
+  "pegadinha": "A constatação verdadeira de que o Centro-Sul ainda lidera a economia disfarça o erro de dizer que a concentração e as desigualdades estariam crescendo continuamente.",
+  "conhecimento": "O território nacional vive um processo lento de desconcentração industrial, reduzindo gradualmente as disparidades regionais históricas sem eliminar o protagonismo do Centro-Sul.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Globalização e neoliberalismo",
+  "subassunto": "Origem histórica e papel do Estado na fase atual",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a integração econômica contemporânea envolve estatização ou desestatização sob influência neoliberal.",
+  "enunciado": "Inexiste consenso sobre a origem da globalização, ora situada no século XV, ora consolidada somente nos anos 1990; em sua fase atual, a integração produtiva combina circulação de bens entre fábricas e crescente estatização induzida por fundos externos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Realmente não há acordo único entre os estudiosos sobre o marco inicial da globalização, existindo quem a relacione às navegações do século XV e quem a considere consolidada apenas a partir da década de 1990. Na fase atual, as cadeias produtivas internacionalizadas intensificam de fato a circulação de peças e mercadorias entre fábricas de diferentes países. O erro está em falar em “estatização”: como o pilar econômico da globalização contemporânea é o neoliberalismo, o movimento característico é a desestatização e a privatização, com menor intervenção direta do Estado.",
+  "pegadinha": "A troca de “desestatização” por “estatização” no final da frase passa despercebida por quem se concentra apenas na discussão sobre a origem da globalização.",
+  "conhecimento": "A internacionalização econômica contemporânea orienta-se por princípios neoliberais, favorecendo a desestatização e a maior participação de capitais privados e externos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Características da globalização",
+  "subassunto": "Comércio mundial, corporações e seletividade migratória",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três traços estruturais da globalização contemporânea: ritmo do comércio, poder das transnacionais e filtragem migratória.",
+  "enunciado": "Na globalização atual, o comércio mundial cresce acima do produto global, combinando perda de poder estatal frente a corporações transnacionais e seletividade migratória, restritiva a baixa renda e permissiva a qualificados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A fase contemporânea da globalização caracteriza-se pela intensa expansão das trocas externas, fazendo o comércio mundial crescer em ritmo superior ao do próprio produto global. Ao mesmo tempo, grandes corporações transnacionais acumulam enorme capacidade de negociação e influência, reduzindo o poder de decisão dos Estados nacionais. Já os fluxos populacionais obedecem a uma forte seletividade: impõem-se barreiras rigorosas a trabalhadores de baixa renda, enquanto se facilita a entrada de profissionais altamente qualificados e investidores.",
+  "pegadinha": "A afirmação de que o comércio mundial cresce mais rápido que o produto global costuma soar inconsistente ao leigo, levando-o a marcar errado.",
+  "conhecimento": "A globalização atual articula expansão acelerada do comércio internacional, avanço do poder de corporações transnacionais e migrações internacionalmente seletivas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Neoliberalismo",
+  "subassunto": "Livre circulação de capitais e mercado de trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a doutrina neoliberal exige vínculo produtivo para os fluxos internacionais de capital ou se abrange capital financeiro especulativo.",
+  "enunciado": "A doutrina neoliberal defende a eliminação do protecionismo comercial, a flexibilização do mercado de trabalho e a livre circulação de capitais, desde que esses fluxos sejam aplicados exclusivamente em atividades produtivas e na geração direta de empregos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ideário neoliberal de fato promove a abertura dos mercados internos contra o protecionismo e a flexibilização trabalhista para reduzir encargos e facilitar contratações e demissões. Também defende a livre entrada e saída de capitais entre os países. Contudo, essa liberdade de capitais não exige aplicação exclusiva na produção ou na criação de empregos: ao contrário, busca garantir que o dinheiro possa circular e ser remunerado livremente em operações financeiras, como bolsas de valores.",
+  "pegadinha": "A exigência de vinculação produtiva soa economicamente desejável, mas contraria o princípio neoliberal de ampla mobilidade inclusive para capitais financeiros e especulativos.",
+  "conhecimento": "Na concepção neoliberal, a livre circulação de capitais abarca aplicações financeiras e especulativas, sem restrição ao setor produtivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Divisão Internacional do Trabalho",
+  "subassunto": "Evolução da primeira à terceira fase da DIT",
+  "dificuldade": 5,
+  "raciocinio": "Associar corretamente a transição ao trabalho assalariado na segunda fase e o endividamento externo ligado à industrialização na terceira fase.",
+  "enunciado": "Na segunda Divisão Internacional do Trabalho, o trabalho assalariado substituiu gradualmente o escravo para ampliar mercados consumidores; já na terceira, a industrialização financiada de países subdesenvolvidos gerou grandes dívidas externas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com a Primeira Revolução Industrial, iniciou-se a segunda Divisão Internacional do Trabalho, na qual as potências industriais precisavam não apenas extrair matérias-primas, mas também formar mercados consumidores para seus manufaturados, impulsionando a substituição gradual do trabalho escravo pelo assalariado. Mais tarde, no pós-guerra, a terceira etapa marcou a industrialização gradual de vários países subdesenvolvidos mediante financiamento externo. Esse modelo permitiu exportar industrializados de baixo valor agregado, mas deixou grandes dívidas externas duradouras.",
+  "pegadinha": "A mistura de etapas históricas exige saber exatamente em qual fase ocorreu a pressão pelo trabalho assalariado e em qual surgiu o endividamento ligado à industrialização.",
+  "conhecimento": "A segunda DIT ligou-se à expansão do trabalho assalariado e dos mercados consumidores, enquanto a terceira associou a industrialização financiada de países subdesenvolvidos ao endividamento externo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "O País na Divisão Internacional do Trabalho",
+  "subassunto": "Nova DIT, pauta exportadora e remessas externas",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar exceções pontuais de alta tecnologia da posição predominante de um país emergente na Nova DIT.",
+  "enunciado": "Exportar pontualmente bens de alta tecnologia, como aeronaves, não descaracteriza o papel predominante do País na Nova Divisão Internacional do Trabalho como exportador de commodities e indústria de baixa tecnologia, remetendo lucros, royalties e juros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Nova Divisão Internacional do Trabalho não é uma regra absoluta e fechada, motivo pelo qual países emergentes podem exportar itens sofisticados, como aeronaves. Ainda assim, esses produtos representam pequena fatia da pauta exportadora nacional, que segue dominada por commodities agrícolas e minerais e por bens industriais de baixa intensidade tecnológica, como aço, papel, celulose e têxteis. Além disso, como país emergente receptor de filiais transnacionais e capitais externos, o País envia ao exterior remessas de lucros, royalties e juros de empréstimos.",
+  "pegadinha": "Citar a exportação de aeronaves de alta tecnologia tenta fazer o candidato acreditar que o País já superou o perfil típico de economia emergente na Nova DIT.",
+  "conhecimento": "Exceções tecnológicas na pauta exportadora não alteram a inserção predominante do País na Nova DIT como fornecedor de commodities e industrializados de baixa tecnologia e remetente de lucros e royalties.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Organização espacial e globalização",
+  "subassunto": "Globalização absoluta, circuitos da economia e assimetria",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que existem áreas de globalização absoluta no território sem que isso signifique integração total ou simétrica do espaço nacional.",
+  "enunciado": "A existência de áreas de globalização absoluta no território nacional, voltadas a interesses de grandes multinacionais e articuladas ao circuito superior da economia, evidencia que todo o espaço do País se inseriu simetricamente nas dinâmicas de competição internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O território nacional possui de fato áreas chamadas de “globalização absoluta”, cuja infraestrutura de transporte, energia e comunicação organiza-se para atender a interesses de grandes multinacionais, como em polos do agronegócio exportador e da mineração ligados ao circuito superior, de alta tecnologia e finanças. Porém, isso não significa que todo o espaço nacional participe dessas dinâmicas nem que a integração seja simétrica. A globalização é profundamente desigual e seletiva, convivendo o circuito superior moderno com um circuito inferior de pequena escala e trabalho intensivo, além de áreas pouco integradas.",
+  "pegadinha": "O conceito de “globalização absoluta” parece exagerado e desvia a atenção do erro real, que é estender essa integração de forma simétrica a todo o território.",
+  "conhecimento": "A presença de áreas altamente integradas às multinacionais e ao circuito superior coexiste com profunda assimetria territorial e com o circuito inferior da economia.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-info-01-01",
   "materia": "info",
   "aula": "info-01",
