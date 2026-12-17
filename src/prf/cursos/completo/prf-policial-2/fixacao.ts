@@ -2169,7 +2169,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-etica-x05-09",
   "fx-etica-x05-10",
   "fx-etica-x05-11",
-  "fx-etica-x05-12"
+  "fx-etica-x05-12",
+  "-cmp-adm-prf-etica-prf12-i029"
  ],
  "fisica-01": [
   "pol-fisica-01-01",
@@ -2386,7 +2387,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-geopolitica-01-09",
   "fx-geopolitica-01-10",
   "fx-geopolitica-01-11",
-  "fx-geopolitica-01-12"
+  "fx-geopolitica-01-12",
+  "-ce-pol-geopolitica-03-05-1",
+  "-ce-pol-geopolitica-03-07-1",
+  "-ce-pol-geopolitica-03-07-2"
  ],
  "geopolitica-x01": [
   "pol-geopolitica-01-03",
@@ -2574,7 +2578,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-info-01-09",
   "fx-info-01-10",
   "fx-info-01-11",
-  "fx-info-01-12"
+  "fx-info-01-12",
+  "-ce-pol-info-04-04-1",
+  "-ce-pol-info-02-04-1",
+  "-ce-pol-info-06-03-1"
  ],
  "info-02": [
   "pol-pmal21-1-cb-i44",
@@ -3069,7 +3076,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-nivelamento-05-09",
   "fx-nivelamento-05-10",
   "fx-nivelamento-05-11",
-  "fx-nivelamento-05-12"
+  "fx-nivelamento-05-12",
+  "-ce-pol-penal-05-03-1"
  ],
  "nivelamento-06": [
   "pol-pmal21-1-cb-i3",
@@ -3123,7 +3131,32 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-nivelamento-06-09",
   "fx-nivelamento-06-10",
   "fx-nivelamento-06-11",
-  "fx-nivelamento-06-12"
+  "fx-nivelamento-06-12",
+  "-ce-pol-pt-14-01-1",
+  "-ce-pol-pt-12-06-1",
+  "-ce-cmp-pmpr-pm-pt-a04-03-2",
+  "-ce-cmp-pmpr-pm-pt-a04-09-1",
+  "-ce-cmp-pmpr-pm-pt-a04-09-2",
+  "-ce-pol-canaa25-q10-1",
+  "-ce-pol-canaa25-q10-2",
+  "-ce-cmp-pmpr-pm-pt-a07-09-1",
+  "-ce-cmp-pmpr-pm-pt-a07-09-2",
+  "-ce-pol-pt-08-08-1",
+  "-ce-pol-pt-08-08-2",
+  "-ce-pol-pt-07-01-1",
+  "-ce-pol-pt-07-01-2",
+  "-ce-cmp-pmpr-pm-pt-a08-10-2",
+  "-ce-pol-pt-07-04-1",
+  "-pol-pcal21-ag-cb-i17",
+  "-pol-detranal26-cb4-i12",
+  "-ce-pol-pt-07-03-1",
+  "-ce-cmp-pmpr-pm-pt-a10-06-1",
+  "-ce-cmp-pmpr-pm-pt-a10-06-2",
+  "-ce-cmp-pcpr-pt-023-1",
+  "-ce-cmp-pcpr-pt-023-2",
+  "-fx-nivelamento-06-04",
+  "-fx-nivelamento-06-06",
+  "-fx-nivelamento-06-12"
  ],
  "nivelamento-07": [
   "pol-dh-01-01",
@@ -3177,7 +3210,12 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-nivelamento-07-09",
   "fx-nivelamento-07-10",
   "fx-nivelamento-07-11",
-  "fx-nivelamento-07-12"
+  "fx-nivelamento-07-12",
+  "-ce-pol-dh-02-13-1",
+  "-pol-pcdf21-esp-esp-i57",
+  "-ce-cmp-pcpr-dh-007-1",
+  "-ce-pol-dh-04-02-1",
+  "-ce-cmp-pcpr-dh-002-1"
  ],
  "nivelamento-08": [
   "fx-nivelamento-08-01",
@@ -5052,7 +5090,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-01-09",
   "fx-rlm-01-10",
   "fx-rlm-01-11",
-  "fx-rlm-01-12"
+  "fx-rlm-01-12",
+  "-ce-cmp-adm-prf-rlm-cnu25-q32-2"
  ],
  "rlm-02": [
   "pol-rlm-05-01",
@@ -5122,7 +5161,9 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-05-09",
   "fx-rlm-05-10",
   "fx-rlm-05-11",
-  "fx-rlm-05-12"
+  "fx-rlm-05-12",
+  "-ce-pol-rlm-05-02-1",
+  "-ce-pol-rlm-05-02-2"
  ],
  "rlm-06": [
   "pol-rlm-05-02",
@@ -5158,7 +5199,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-07-09",
   "fx-rlm-07-10",
   "fx-rlm-07-11",
-  "fx-rlm-07-12"
+  "fx-rlm-07-12",
+  "-pol-cachoeiro24-cb-i15",
+  "-ce-pol-rlm-06-05-2",
+  "-ce-pol-rlm-06-01-2"
  ],
  "rlm-08": [
   "pol-rlm-06-02",
@@ -5175,7 +5219,11 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-08-07",
   "fx-rlm-08-08",
   "fx-rlm-08-09",
-  "fx-rlm-08-10"
+  "fx-rlm-08-10",
+  "-ce-pol-rlm-06-02-1",
+  "-ce-cmp-pmpr-pm-rlm-a01-02-1",
+  "-ce-cmp-pmpr-pm-rlm-a01-02-2",
+  "-ce-cmp-adm-prf-rlm-cnu25-q39-1"
  ],
  "rlm-09": [
   "pol-rlm-07-04",
@@ -5202,7 +5250,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-09-07",
   "fx-rlm-09-08",
   "fx-rlm-09-09",
-  "fx-rlm-09-10"
+  "fx-rlm-09-10",
+  "-ce-cmp-adm-prf-rlm-cnu25-q41-1"
  ],
  "rlm-10": [
   "pol-rlm-14-01",
@@ -5262,7 +5311,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-11-09",
   "fx-rlm-11-10",
   "fx-rlm-11-11",
-  "fx-rlm-11-12"
+  "fx-rlm-11-12",
+  "-ce-pol-rlm-09-02-1"
  ],
  "rlm-12": [
   "pol-rlm-12-06",
@@ -5286,7 +5336,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-12-09",
   "fx-rlm-12-10",
   "fx-rlm-12-11",
-  "fx-rlm-12-12"
+  "fx-rlm-12-12",
+  "-ce-pol-rlm-12-03-2",
+  "-ce-pol-rlm-13-03-1",
+  "-ce-pol-rlm-13-03-2"
  ],
  "rlm-13": [
   "pol-rlm-13-01",
@@ -5327,7 +5380,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-14-09",
   "fx-rlm-14-10",
   "fx-rlm-14-11",
-  "fx-rlm-14-12"
+  "fx-rlm-14-12",
+  "-ce-cmp-pmpr-pm-rlm-a06-10-2"
  ],
  "rlm-15": [
   "fx-rlm-15-01",
@@ -5341,7 +5395,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-15-09",
   "fx-rlm-15-10",
   "fx-rlm-15-11",
-  "fx-rlm-15-12"
+  "fx-rlm-15-12",
+  "-fx-rlm-15-04",
+  "-fx-rlm-15-06",
+  "-fx-rlm-15-08"
  ],
  "rlm-16": [
   "pol-rlm-16-01",
@@ -5370,7 +5427,14 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-16-09",
   "fx-rlm-16-10",
   "fx-rlm-16-11",
-  "fx-rlm-16-12"
+  "fx-rlm-16-12",
+  "-ce-cmp-pmpr-pm-rlm-a07-03-1",
+  "-ce-cmp-pmpr-pm-rlm-a07-06-2",
+  "-ce-pol-rlm-16-02-1",
+  "-ce-cmp-pmpr-pm-rlm-a07-09-1",
+  "-ce-pol-rlm-16-06-1",
+  "-ce-pol-rlm-16-06-2",
+  "-ce-pol-rlm-04-04-1"
  ],
  "rlm-17": [
   "pol-rlm-01-01",
@@ -5405,7 +5469,13 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-17-09",
   "fx-rlm-17-10",
   "fx-rlm-17-11",
-  "fx-rlm-17-12"
+  "fx-rlm-17-12",
+  "-ce-cmp-pmpr-pm-rlm-a04-01-1",
+  "-ce-pol-rlm-01-03-1",
+  "-ce-cmp-adm-prf-rlm-026-1",
+  "-ce-cmp-pmpr-pm-rlm-a04-02-1",
+  "-ce-cmp-pcpr-rlm-007-1",
+  "-ce-cmp-pmpr-pm-rlm-a04-07-1"
  ],
  "rlm-18": [
   "cmp-pmpr-pm-rlm-a05-10",
@@ -5440,7 +5510,9 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-18-09",
   "fx-rlm-18-10",
   "fx-rlm-18-11",
-  "fx-rlm-18-12"
+  "fx-rlm-18-12",
+  "-ce-pol-marica23-q14-1",
+  "-pol-detranal26-cb8-i18"
  ],
  "rlm-19": [
   "pol-marica23-q15",
@@ -5528,7 +5600,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-21-09",
   "fx-rlm-21-10",
   "fx-rlm-21-11",
-  "fx-rlm-21-12"
+  "fx-rlm-21-12",
+  "-ce-pol-rlm-22-02-1"
  ],
  "rlm-22": [
   "pol-rlm-05-03",
@@ -5543,6 +5616,9 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-rlm-22-09",
   "fx-rlm-22-10",
   "fx-rlm-22-11",
-  "fx-rlm-22-12"
+  "fx-rlm-22-12",
+  "-ce-pol-rlm-05-03-2",
+  "-fx-rlm-22-09",
+  "-fx-rlm-22-10"
  ]
 };
