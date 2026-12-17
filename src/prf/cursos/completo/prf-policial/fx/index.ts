@@ -8664,6 +8664,486 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-especial-07-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Ciclofaixa e ciclovia",
+  "dificuldade": 5,
+  "raciocinio": "Associe “faixa” a uma parte da pista e “via” a um caminho só dela.",
+  "enunciado": "A ciclofaixa faz parte da pista de rolamento e é delimitada por sinalização específica, enquanto a ciclovia é uma pista própria, separada fisicamente do tráfego comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I separa as duas pelo lugar que ocupam. A ciclofaixa é um pedaço da pista reservado aos ciclos e marcado por sinalização. A ciclovia é outra pista, com separação física em relação aos demais veículos.",
+  "pegadinha": "Trocar as duas definições, pois os nomes são parecidos.",
+  "conhecimento": "Ciclofaixa: pintada na pista. Ciclovia: pista própria, com separação física.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Motocicleta e motoneta",
+  "dificuldade": 5,
+  "raciocinio": "Antes de contar rodas, veja a posição do condutor.",
+  "enunciado": "O veículo automotor de duas rodas dirigido por condutor em posição sentada é, para o CTB, uma motocicleta, que passa a ser tratada como triciclo quando recebe side-car.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A posição sentada define a motoneta. Na motocicleta, o condutor vai em posição montada, e o próprio Anexo I diz que ela pode ter ou não side-car. Com o acessório, continua a ser motocicleta, e não triciclo.",
+  "pegadinha": "Contar a roda do side-car e concluir que o veículo mudou de tipo.",
+  "conhecimento": "Montada: motocicleta, com ou sem side-car. Sentada: motoneta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-03",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Ônibus e micro-ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Procure a capacidade original e o motivo da redução.",
+  "enunciado": "Um veículo de transporte coletivo com capacidade para vinte e quatro passageiros foi adaptado para oferecer mais conforto e passou a levar dezoito. Após a mudança, ele se enquadra no conceito de micro-ônibus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I define o ônibus pela capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações para a maior comodidade deles, transporte número menor. A redução de lugares por conforto não muda a classificação.",
+  "pegadinha": "Olhar só para os dezoito lugares finais e aplicar o limite de até vinte.",
+  "conhecimento": "Ônibus adaptado para conforto, mesmo com menos lugares, continua ônibus.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-04",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Caminhonete e camioneta",
+  "dificuldade": 5,
+  "raciocinio": "Acima de 3.500 kg, o veículo de carga já é caminhão.",
+  "enunciado": "Um veículo destinado ao transporte de carga, com peso bruto total de 3.400 kg, é uma caminhonete; já o veículo misto que leva passageiros e carga no mesmo compartimento é uma camioneta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A caminhonete é veículo de carga com peso bruto total de até 3.500 kg. A camioneta é veículo misto, com passageiros e carga no mesmo compartimento. A finalidade de cada um, e não o tamanho, separa os dois conceitos.",
+  "pegadinha": "Tratar as palavras como sinônimas, como se faz na fala comum.",
+  "conhecimento": "Caminhonete leva carga até 3.500 kg. Camioneta leva gente e carga juntas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-05",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Tara e peso bruto total",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a carga e as pessoas entraram na conta. Se não entraram, é tara.",
+  "enunciado": "O peso próprio do veículo, somado aos pesos da carroçaria, do combustível, das ferramentas, da roda sobressalente e do extintor de incêndio, corresponde ao peso bruto total.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa soma é a tara, isto é, o veículo pronto para rodar, mas vazio. O peso bruto total é o peso máximo que o veículo transmite ao pavimento e resulta da tara mais a lotação, que é a carga útil máxima com condutor e passageiros.",
+  "pegadinha": "Ver uma soma com muitos itens e imaginar que se trata do peso total.",
+  "conhecimento": "Tara: veículo vazio e equipado. Peso bruto total: tara mais lotação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-06",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Ciclomotor",
+  "dificuldade": 5,
+  "raciocinio": "Confira um limite por vez: rodas, motor e velocidade de fabricação.",
+  "enunciado": "Enquadra-se no conceito de ciclomotor do CTB o veículo de duas rodas com motor de propulsão elétrica de 3,5 kW de potência e velocidade máxima de fabricação de 50 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I admite o ciclomotor com duas ou três rodas, motor a combustão de até 50 cm³ ou elétrico de até 4 kW, e velocidade máxima de fabricação que não exceda a 50 km/h. O veículo descrito está dentro dos três limites.",
+  "pegadinha": "Pensar que todo ciclomotor precisa ter motor a combustão.",
+  "conhecimento": "Ciclomotor: até 50 cm³ ou até 4 kW, e no máximo 50 km/h de fabricação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-07",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Parada e estacionamento",
+  "dificuldade": 5,
+  "raciocinio": "Olhe para o tempo e para o motivo, não para quem está dentro do veículo.",
+  "enunciado": "Um condutor para junto ao meio-fio, o passageiro desembarca, e o veículo continua ali por dez minutos, à espera de outra pessoa. Ainda que o condutor não saia do volante, a situação passa a ser de estacionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A parada dura só o tempo estritamente necessário para o embarque ou o desembarque. Passado esse tempo, há estacionamento. O Anexo I não dá importância ao fato de o condutor ficar no veículo ou manter o motor ligado.",
+  "pegadinha": "Acreditar que, com o condutor ao volante, nunca há estacionamento.",
+  "conhecimento": "Passou do tempo de embarque ou desembarque, virou estacionamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-08",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Interrupção de marcha",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte por que o veículo se imobilizou.",
+  "enunciado": "O condutor que imobiliza o veículo diante do semáforo vermelho e segue quando o sinal abre realiza uma parada, pois a imobilização foi breve e temporária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A imobilização para atender circunstância momentânea do trânsito é interrupção de marcha. A parada tem outra finalidade: o embarque ou o desembarque de passageiros. O critério é o motivo da imobilização, e não a duração.",
+  "pegadinha": "Usar a palavra “parada” no sentido comum, como qualquer veículo parado.",
+  "conhecimento": "Semáforo ou congestionamento: interrupção de marcha. Embarque ou desembarque: parada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-09",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Sinistro de trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Confira três pontos: resultado, movimento de uma parte e local.",
+  "enunciado": "A colisão de um automóvel em movimento contra outro estacionado, em área aberta ao público, é sinistro de trânsito, mesmo que o resultado se limite a danos nos veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o Anexo I, basta que o evento resulte em dano ao veículo ou à carga, ou em lesões a pessoas ou animais, e que pelo menos uma das partes esteja em movimento nas vias terrestres ou em áreas abertas ao público.",
+  "pegadinha": "Exigir vítima ou exigir que os dois veículos estejam em movimento.",
+  "conhecimento": "Sinistro: dano ou lesão, com pelo menos uma das partes em movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-10",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Patrulhamento ostensivo",
+  "dificuldade": 5,
+  "raciocinio": "Ligue cada nome ao seu órgão: patrulhamento ostensivo, PRF; policiamento ostensivo de trânsito, PM; patrulhamento viário, agentes de trânsito.",
+  "enunciado": "O patrulhamento ostensivo exercido pela PRF restringe-se à garantia de obediência às normas de segurança de trânsito, cabendo às polícias militares prevenir e reprimir as infrações penais nas rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I diz que o patrulhamento ostensivo, função da PRF, tem também o objetivo de prevenir e reprimir infrações penais no âmbito de sua competência. O policiamento ostensivo de trânsito é o conceito ligado às polícias militares.",
+  "pegadinha": "Reduzir o trabalho da PRF à fiscalização de trânsito.",
+  "conhecimento": "Patrulhamento ostensivo da PRF: infrações penais de sua competência e segurança do trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-11",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Canteiro central e ilha",
+  "dificuldade": 5,
+  "raciocinio": "Veja a função do obstáculo, porque a forma é parecida.",
+  "enunciado": "O obstáculo físico construído como separador de duas pistas de rolamento recebe o nome de ilha e não pode ser substituído por marcas viárias pintadas no pavimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse é o canteiro central, que pode, sim, ser substituído por marcas viárias, o chamado canteiro fictício. A ilha também é obstáculo físico, mas fica na pista de rolamento e serve para ordenar os fluxos em uma interseção.",
+  "pegadinha": "Guardar só a expressão “obstáculo físico”, que aparece nos dois conceitos.",
+  "conhecimento": "Canteiro central separa pistas. Ilha ordena fluxos na interseção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Passagem de nível e passarela",
+  "dificuldade": 5,
+  "raciocinio": "“Em nível” quer dizer na mesma altura; “em desnível”, em alturas diferentes.",
+  "enunciado": "O cruzamento de nível entre uma via e uma linha férrea chama-se passagem de nível, e a obra destinada à transposição de vias em desnível aéreo, para uso de pedestres, chama-se passarela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas definições seguem o Anexo I. Na passagem de nível, a via e os trilhos se cruzam na mesma altura. A passarela passa por cima e atende só a pedestres. Se o desnível for subterrâneo, para pedestres ou veículos, trata-se de passagem subterrânea.",
+  "pegadinha": "Entender “passagem de nível” como obra que muda de nível.",
+  "conhecimento": "De nível: mesma altura da linha férrea. Passarela: por cima, só pedestres.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-01",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran",
+  "subassunto": "Quórum",
+  "dificuldade": 5,
+  "raciocinio": "Ao ver quórum, confira se ele vale só para abrir a votação ou também para aprovar.",
+  "enunciado": "O Contran é formado por Ministros de Estado, e a maioria absoluta é o quórum exigido tanto para a votação quanto para a aprovação das matérias que ele examina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 compõe o Contran com Ministros de Estado de várias áreas, e o § 6º fixa a maioria absoluta como quórum de votação e de aprovação. Maioria absoluta é mais da metade de todos os membros, e não só dos presentes.",
+  "pegadinha": "Supor que, depois de aberta a votação, baste a maioria dos presentes.",
+  "conhecimento": "Contran: maioria absoluta para votar e para aprovar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Cetran",
+  "subassunto": "Nomeação e mandato",
+  "dificuldade": 5,
+  "raciocinio": "Órgão estadual, nomeação estadual.",
+  "enunciado": "Os presidentes dos conselhos estaduais de trânsito são nomeados pelo Ministro de Estado que preside o Contran, e os membros cumprem mandato de dois anos, vedada a recondução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 15, quem nomeia os presidentes e os membros dos Cetran é o Governador do respectivo estado. O mandato é mesmo de dois anos, mas o § 3º admite a recondução. Há, portanto, dois erros no item.",
+  "pegadinha": "Conferir só o prazo do mandato, que está certo, e aceitar o resto.",
+  "conhecimento": "Cetran: nomeia o Governador; mandato de dois anos, com recondução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Órgãos executivos dos estados",
+  "subassunto": "Delegação",
+  "dificuldade": 5,
+  "raciocinio": "Pense no nome do documento: a carteira é nacional.",
+  "enunciado": "Os órgãos executivos de trânsito dos estados expedem a Carteira Nacional de Habilitação e registram veículos por competência originária, que dispensa delegação do órgão máximo executivo de trânsito da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, II e III, diz que essas duas tarefas são exercidas mediante delegação do órgão máximo executivo de trânsito da União. O documento é nacional e o registro é unificado; o estado executa o serviço em nome do sistema.",
+  "pegadinha": "Ver o Detran fazendo o serviço todo dia e concluir que a competência é só dele.",
+  "conhecimento": "CNH, registro e licenciamento: o estado executa por delegação da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Polícia Rodoviária Federal",
+  "subassunto": "Livre circulação",
+  "dificuldade": 5,
+  "raciocinio": "Separe os verbos: solicitar a medida de engenharia, promover a interdição.",
+  "enunciado": "Para assegurar a livre circulação nas rodovias federais, a PRF pode solicitar medidas emergenciais ao órgão rodoviário e promover a interdição de construções e instalações não autorizadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 20, VI. Além de pedir ao órgão rodoviário as medidas emergenciais, a PRF zela pelas normas sobre o direito de vizinhança e promove a interdição das construções e instalações sem autorização.",
+  "pegadinha": "Achar que interditar construção é tarefa exclusiva do órgão rodoviário.",
+  "conhecimento": "PRF: solicita medidas emergenciais e interdita construção não autorizada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Órgãos executivos dos municípios",
+  "subassunto": "Edificação privada",
+  "dificuldade": 5,
+  "raciocinio": "Diante de área privada, procure o limite que a lei impôs ao agente.",
+  "enunciado": "No estacionamento de edificação privada de uso coletivo, a atuação do órgão municipal de trânsito para autuar e multar limita-se às infrações de uso de vagas reservadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 24, VI, permite a fiscalização em edificações privadas de uso coletivo, mas o § 3º restringe essa atuação às infrações de uso de vagas reservadas em estacionamentos, como as de idosos e de pessoas com deficiência.",
+  "pegadinha": "Estender ao interior do estacionamento toda a fiscalização feita na rua.",
+  "conhecimento": "Edificação privada de uso coletivo: só vaga reservada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-06",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Ultrapassagem",
+  "subassunto": "Ponte e pista única",
+  "dificuldade": 5,
+  "raciocinio": "Confira dois dados antes de decidir: o tipo da via e a existência de sinalização.",
+  "enunciado": "Em via de pista única e duplo sentido de direção, é proibido ultrapassar em pontes e viadutos, a não ser que exista sinalização que permita a manobra no local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 veda a ultrapassagem em curvas e aclives sem visibilidade suficiente, passagens de nível, pontes, viadutos e travessias de pedestres, nas vias de pista única e duplo sentido, exceto quando houver sinalização que a permita.",
+  "pegadinha": "Tomar a proibição como absoluta e esquecer a exceção da sinalização.",
+  "conhecimento": "Pista única, duplo sentido: ponte e viaduto, só com sinal que permita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-07",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Cruzamento",
+  "subassunto": "Semáforo verde",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o veículo consegue sair do outro lado antes de entrar.",
+  "enunciado": "Diante do semáforo verde, o condutor pode entrar no cruzamento mesmo que a fila adiante o faça parar sobre ele, já que a indicação luminosa lhe garante o direito de passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 45 diz que, mesmo com o semáforo favorável, nenhum condutor pode entrar em uma interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento e obstruir o trânsito transversal.",
+  "pegadinha": "Tratar o sinal verde como autorização sem limites.",
+  "conhecimento": "Sinal verde não autoriza bloquear o cruzamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-08",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Circulação de bicicletas",
+  "subassunto": "Bordo da pista",
+  "dificuldade": 5,
+  "raciocinio": "Contramão para bicicleta exige autorização e ciclofaixa.",
+  "enunciado": "Em via urbana sem ciclovia, ciclofaixa ou acostamento, a bicicleta circula no bordo da pista de rolamento, no mesmo sentido da via, e tem preferência sobre os veículos automotores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 58 traz essa regra para as vias urbanas e as rurais de pista dupla. A circulação no sentido contrário depende de autorização da autoridade de trânsito e só pode ocorrer em trecho dotado de ciclofaixa.",
+  "pegadinha": "Imaginar que o ciclista deve ir na contramão para ver os carros.",
+  "conhecimento": "Bicicleta no bordo da pista: mesmo sentido e com preferência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-09",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Uso da buzina",
+  "subassunto": "Aviso de ultrapassagem",
+  "dificuldade": 5,
+  "raciocinio": "Veja primeiro onde o veículo está, depois o motivo da buzina.",
+  "enunciado": "Em área urbana, o condutor pode dar um toque breve de buzina para avisar ao veículo da frente que pretende ultrapassá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 41, II, admite a buzina para avisar da ultrapassagem só fora das áreas urbanas, sempre em toque breve. Na cidade, a buzina serve para fazer as advertências necessárias a fim de evitar sinistros.",
+  "pegadinha": "Lembrar do toque breve e esquecer o local em que o aviso é permitido.",
+  "conhecimento": "Buzina para ultrapassar: só fora da área urbana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-10",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Prioridade de passagem",
+  "subassunto": "Batedores",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie quando o item transforma uma preferência em dispensa geral.",
+  "enunciado": "Os veículos precedidos de batedores têm prioridade de passagem e, por isso, ficam dispensados de observar as demais normas de circulação durante o deslocamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, VI, dá a prioridade de passagem, mas manda respeitar as demais normas de circulação. A prioridade resolve quem passa primeiro; ela não libera o veículo das outras regras do CTB.",
+  "pegadinha": "Confundir prioridade com isenção das normas.",
+  "conhecimento": "Batedores: prioridade de passagem, com respeito às demais normas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-11",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Embarque e desembarque",
+  "subassunto": "Lado da calçada",
+  "dificuldade": 5,
+  "raciocinio": "Imagine a porta do motorista: em regra, ela abre para o lado da pista.",
+  "enunciado": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, regra que o CTB impõe, sem distinção, aos passageiros e ao condutor do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 49, parágrafo único, faz a distinção: o embarque e o desembarque ocorrem sempre do lado da calçada, exceto para o condutor. Ele pode sair pelo lado da pista, depois de se certificar de que não há perigo.",
+  "pegadinha": "Ler a palavra “sempre” e não lembrar da exceção.",
+  "conhecimento": "Lado da calçada para todos, menos para o condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência",
+  "subassunto": "Uso do alarme sonoro",
+  "dificuldade": 5,
+  "raciocinio": "A prerrogativa vem do serviço prestado, e não do tipo de veículo.",
+  "enunciado": "Encerrado o atendimento da ocorrência, a equipe que volta à base sem nenhuma urgência não pode acionar o alarme sonoro e a iluminação intermitente para se livrar de um congestionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 29, VII, “c”, o alarme sonoro e a iluminação intermitente só podem ser usados por ocasião da efetiva prestação de serviço de urgência. Terminada a urgência, o veículo segue as regras comuns do trânsito.",
+  "pegadinha": "Pensar que o veículo oficial tem a prerrogativa em qualquer deslocamento.",
+  "conhecimento": "Alarme e luz intermitente: só em serviço de urgência efetivo.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-10-01",
   "materia": "especial",
   "aula": "especial-01",
