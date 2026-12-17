@@ -14,7 +14,8 @@ export type AbaCurso =
   | "resumos"
   | "redacao"
   | "mapas"
-  | "livro";
+  | "livro"
+  | "atribuicoes";
 
 const ABAS_PADRAO: { id: AbaCurso; rotulo: string }[] = [
   { id: "aulas", rotulo: "🎬 Aulas" },

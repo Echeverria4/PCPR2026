@@ -9,7 +9,8 @@ import CanetaPrf from "../prf/caneta/CanetaPrf";
 import PainelConfianca, { ConfiancaDaRodada } from "./PainelConfianca";
 import { progressoDoCurso } from "../prf/cursos/completo/armazenamento";
 import { DADOS } from "../prf/cursos/completo/prf-policial/index";
-import { ultimaResposta } from "../prf/cursos/completo/sessoes";
+import { TEMAS_REFORCADOS } from "../prf/cursos/completo/prf-policial/temas";
+import { comTemasGarantidos, ultimaResposta } from "../prf/cursos/completo/sessoes";
 import type { QuestaoCurso, TentativaCurso } from "../prf/cursos/completo/tipos";
 import { GRUPOS } from "../prf/cursos/completo/prf-policial/grupos";
 import { LINGUA as LINGUA_CURSO, NOME_LINGUA, type Lingua } from "../prf/cursos/completo/prf-policial/lingua";
@@ -129,35 +130,44 @@ const paraSessao = (questoes: QuestaoCurso[]): Question<string>[] => questoes.ma
 
 const LINGUA = "lingua";
 
-/** Itens por matéria na prova de 2021 (Cebraspe, 120 itens): a língua estrangeira é a do curso (lingua.ts). */
+/**
+ * Itens por matéria na prova de 2021 (Cebraspe, 120 itens): a língua estrangeira é a do curso (lingua.ts).
+ * Desde 17/12/2026, 13 itens saíram das matérias para os temas reforçados (prf-policial/temas.ts): pt, língua, ética,
+ * constitucional, penal, processo e legislação especial cederam 1 ou 2 cada, dh 2 e trânsito 3.
+ */
 const PROVA_2021: { bloco: string; itens: [string, number][] }[] = [
   {
     bloco: "Bloco I · Conhecimentos básicos",
     itens: [
-      ["pt", 18],
-      [LINGUA, 8],
+      ["pt", 16],
+      [LINGUA, 7],
       ["info", 7],
       ["rlm", 6],
-      ["etica", 6],
+      ["etica", 5],
       ["fisica", 5],
       ["geopolitica", 5],
     ],
   },
-  { bloco: "Bloco II · Legislação de trânsito", itens: [["transito", 30]] },
+  { bloco: "Bloco II · Legislação de trânsito", itens: [["transito", 27]] },
   {
     bloco: "Bloco III · Direito",
     itens: [
       ["adm", 7],
-      ["con", 7],
-      ["especial", 6],
-      ["penal", 5],
-      ["proc", 5],
-      ["dh", 5],
+      ["con", 6],
+      ["especial", 5],
+      ["penal", 4],
+      ["proc", 4],
+      ["dh", 3],
+      ["racismo", 10],
+      ["mulher", 3],
     ],
   },
 ];
 
 const TOTAL_2021 = PROVA_2021.reduce((s, b) => s + b.itens.reduce((t, [, q]) => t + q, 0), 0);
+
+const TEMAS = new Map(TEMAS_REFORCADOS.map((t) => [t.id, t]));
+const AULAS_TEMAS = new Set(TEMAS_REFORCADOS.map((t) => t.aula));
 
 const idDaProva = (id: string, lingua: Lingua) => (id === LINGUA ? lingua : id);
 
@@ -172,7 +182,7 @@ const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
   {
     id: "simulado",
     rotulo: "🎯 Simulado PRF",
-    dica: `${TOTAL_2021} questões, na mesma quantidade por matéria da última prova (2021, Cebraspe). Itens de Certo/Errado como na banca (múltipla escolha só completa o que faltar) e nota líquida: cada errada anula uma certa. Modo prova: o gabarito só aparece quando você entregar.`,
+    dica: `${TOTAL_2021} questões, na divisão da última prova (2021, Cebraspe), com lugar garantido para o combate ao racismo (mínimo de 8%) e para a violência contra a mulher. Itens de Certo/Errado como na banca (múltipla escolha só completa o que faltar) e nota líquida: cada errada anula uma certa. Modo prova: o gabarito só aparece quando você entregar.`,
   },
   { id: "aleatorio", rotulo: "🎲 Aleatório", dica: "Questões sorteadas de todas as matérias, misturadas." },
   { id: "montar", rotulo: "🧩 Monte o seu", dica: "Você escolhe quantas questões quer de cada matéria." },
@@ -338,11 +348,16 @@ export default function TreinoUnido() {
     return shuffle([...ce, ...escolher(questoes.filter((x) => x.alternativas.length !== 2), q - ce.length, ultimaSorteio)]);
   }
 
+  /** Questões de um item da divisão: as da matéria (sem as aulas dos temas reforçados) ou as do próprio tema. */
+  function questoesDoItem(id: string): QuestaoCurso[] {
+    const tema = TEMAS.get(id);
+    if (tema) return todas.filter((q) => q.aula === tema.aula);
+    return (porMateria.get(idDaProva(id, lingua))?.questoes ?? []).filter((q) => !AULAS_TEMAS.has(q.aula));
+  }
+
   function iniciarSimulado() {
     const lista = PROVA_2021.flatMap((b, bloco) =>
-      b.itens.flatMap(([id, q]) =>
-        escolherCE(porMateria.get(idDaProva(id, lingua))?.questoes ?? [], q).map((questao) => ({ q: questao, bloco })),
-      ),
+      b.itens.flatMap(([id, q]) => escolherCE(questoesDoItem(id), q).map((questao) => ({ q: questao, bloco }))),
     );
     if (lista.length > 0) abrirProva(novaProva(lista));
   }
@@ -368,7 +383,8 @@ export default function TreinoUnido() {
   }
 
   function iniciarAleatorio() {
-    iniciar(paraSessao(escolher(todas, qtdAleatorio, ultimaSorteio)));
+    const lista = escolher(todas, qtdAleatorio, ultimaSorteio);
+    iniciar(paraSessao(comTemasGarantidos(lista, DADOS.banco, TEMAS_REFORCADOS, ultimaSorteio)));
   }
 
   function iniciarMontado() {
@@ -386,7 +402,11 @@ export default function TreinoUnido() {
 
   function cotasDaProva() {
     const c: Record<string, number> = {};
-    for (const b of PROVA_2021) for (const [id, q] of b.itens) c[idDaProva(id, lingua)] = q;
+    for (const b of PROVA_2021)
+      for (const [id, q] of b.itens) {
+        const m = TEMAS.has(id) ? "dh" : idDaProva(id, lingua); // os temas reforçados moram em Direitos Humanos
+        c[m] = (c[m] ?? 0) + q;
+      }
     setCotas(c);
   }
 
@@ -567,7 +587,9 @@ export default function TreinoUnido() {
                   <ul>
                     {b.itens.map(([id, q]) => (
                       <li key={id}>
-                        <span>{id === LINGUA ? `Língua estrangeira (${nomeLingua})` : porMateria.get(id)?.nome ?? id}</span>
+                        <span>{id === LINGUA
+                            ? `Língua estrangeira (${nomeLingua})`
+                            : (TEMAS.get(id)?.nome ?? porMateria.get(id)?.nome ?? id)}</span>
                         <span className="cx-chip-n">{q}</span>
                       </li>
                     ))}

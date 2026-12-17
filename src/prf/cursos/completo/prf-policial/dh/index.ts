@@ -7,5 +7,7 @@ import { AULA as a05 } from "./a05";
 import { AULA as a06 } from "./a06";
 import { AULA as a08 } from "./a08";
 import { AULA as a09 } from "./a09";
+import { AULA as a10 } from "./a10";
+import { AULA as a11 } from "./a11";
 
-export const AULAS_DH: AulaEscrita[] = [a01, a02, a03, a04, a05, a06, a08, a09];
+export const AULAS_DH: AulaEscrita[] = [a01, a02, a03, a04, a05, a06, a08, a09, a10, a11];

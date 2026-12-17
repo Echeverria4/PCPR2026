@@ -13409,3 +13409,94 @@ details[open] .hq-resp-enun { display: none; }
 .hq-mark-meta { display: inline-block; width: 14px; border-top: 2px dashed var(--texto-fraco); vertical-align: middle; }
 .hq-numeros dd small { font-family: var(--fonte-corpo); font-size: 0.85rem; font-weight: 400; color: var(--texto-fraco); }
 .prf-acomp-cabeca .hq-filtro { align-self: center; }
+
+/* Aba Novas atribuições (PRF Policial 2): as três vias, as partes, as leis e os temas com lugar garantido. */
+.prf-novas { --aulas-raio: 14px; --aulas-linha: rgba(255, 255, 255, 0.08); }
+.prf-novas-vias { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 16px; }
+.prf-novas-via {
+  --cor-via: var(--ouro-forte);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 16px 16px 30px;
+  overflow: hidden;
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  background: var(--bg-card);
+  color: var(--texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.prf-novas-via:hover { border-color: var(--cor-via); }
+.prf-novas-via:focus-visible,
+.prf-novas-troca > summary:focus-visible { outline: 2px solid var(--ouro-forte); outline-offset: 2px; }
+.prf-novas-via.via-ferrovias { --cor-via: #c9d3e2; }
+.prf-novas-via.via-hidrovias { --cor-via: var(--azul); }
+.prf-novas-via-emoji { font-size: 2.2rem; line-height: 1; }
+.prf-novas-via-nome { font-family: var(--fonte-titulo); font-size: 1.12rem; line-height: 1.2; }
+.prf-novas-selo {
+  padding: 2px 9px;
+  border: 1px solid var(--borda-forte);
+  border-radius: 999px;
+  color: var(--texto-fraco);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+.prf-novas-selo.nova { border-color: var(--ouro-forte); color: var(--ouro-forte); }
+/* O desenho da via: faixa tracejada, trilho com dormentes e ondas. */
+.prf-novas-trilho { position: absolute; right: 0; bottom: 0; left: 0; height: 16px; opacity: 0.75; }
+.via-rodovias .prf-novas-trilho { background: repeating-linear-gradient(90deg, var(--cor-via) 0 18px, transparent 18px 32px) center / 100% 3px no-repeat, #0b1626; }
+.via-ferrovias .prf-novas-trilho {
+  background:
+    linear-gradient(var(--cor-via), var(--cor-via)) 0 4px / 100% 2px no-repeat,
+    linear-gradient(var(--cor-via), var(--cor-via)) 0 10px / 100% 2px no-repeat,
+    repeating-linear-gradient(90deg, rgba(201, 211, 226, 0.45) 0 4px, transparent 4px 14px);
+}
+.via-hidrovias .prf-novas-trilho { background: radial-gradient(circle at 10px 0, transparent 9px, var(--cor-via) 9.5px 11px, transparent 11.5px) 0 0 / 20px 16px repeat-x; }
+
+.prf-novas-treino { margin: 4px 0; }
+.prf-novas-sub { margin-top: 26px; }
+.prf-novas .materia-card { display: flex; flex-direction: column; gap: 6px; color: var(--texto); font: inherit; }
+.prf-novas .materia-nome { margin: 0; line-height: 1.35; }
+.prf-novas .materia-meta { display: block; font-family: inherit; font-size: 0.84rem; line-height: 1.45; letter-spacing: 0; }
+.prf-novas .materia-meta:last-child { margin-top: auto; color: var(--ouro-forte); font-size: 0.8rem; }
+
+.prf-novas-trocas { display: flex; flex-direction: column; gap: 8px; }
+.prf-novas-troca { border: 1px solid var(--borda); border-radius: var(--raio); background: var(--bg-card); }
+.prf-novas-troca > summary { display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px; line-height: 1.45; list-style: none; cursor: pointer; }
+.prf-novas-troca > summary::-webkit-details-marker { display: none; }
+.prf-novas-troca > summary::after { content: "ver"; flex: none; margin-left: auto; color: var(--ouro-forte); font-size: 0.82rem; font-weight: 700; }
+.prf-novas-troca[open] > summary::after { content: "fechar"; }
+.prf-novas-troca > p { margin: 0 14px 14px; padding: 8px 12px; border-left: 3px solid var(--ouro); background: rgba(202, 160, 58, 0.08); line-height: 1.5; }
+
+.prf-novas-temas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+.prf-novas-tema { display: flex; flex-direction: column; gap: 8px; padding: 16px; border: 1px solid var(--borda-forte); border-radius: var(--raio); background: var(--bg-card); }
+.prf-novas-tema h4,
+.prf-novas-tema p { margin: 0; }
+.prf-novas-tema h4 { font-family: var(--fonte-titulo); font-size: 1.08rem; line-height: 1.3; }
+.prf-novas-tema p { font-size: 0.92rem; line-height: 1.5; color: var(--texto-fraco); }
+.prf-novas-tema .prf-novas-regra { color: var(--ouro-forte); font-weight: 700; }
+.prf-novas-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.prf-novas-tema .prf-novas-fontes { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.82rem; }
+.prf-novas-fontes a,
+.prf-novas-lei-texto a { color: var(--ouro-forte); font-weight: 700; }
+
+.prf-novas-leis { display: flex; flex-direction: column; gap: 10px; }
+.prf-novas-lei-texto { font-size: 0.98rem; line-height: 1.65; overflow-wrap: anywhere; }
+.prf-novas-lei-texto p { margin: 0 0 8px; }
+.prf-novas-lei-texto .artigo { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--borda); }
+.prf-novas-lei-texto .artigo:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.prf-novas-lei-texto .paragrafo { padding-left: 12px; }
+.prf-novas-lei-texto .inciso { padding-left: 24px; }
+.prf-novas-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 26px; }
+@media (max-width: 640px) {
+  .prf-novas-vias { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .prf-novas-via { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 12px 14px 26px; }
+  .prf-novas-via-emoji { font-size: 1.6rem; }
+  .prf-novas-selo { margin-left: auto; }
+  .prf-novas-lei-texto .paragrafo { padding-left: 6px; }
+  .prf-novas-lei-texto .inciso { padding-left: 14px; }
+}

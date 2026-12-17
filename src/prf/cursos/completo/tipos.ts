@@ -41,6 +41,10 @@ export interface DadosCursoCompleto {
   mapas?: () => Promise<{ default: ComponentType<PropsMapas> }>;
   /** Aba do Livro do CTB (lei inteira com mapa por capítulo), carregada só quando aberta. */
   livro?: () => Promise<{ default: ComponentType<PropsLivro> }>;
+  /** Aba das novas atribuições (Emenda 142/2026), carregada só quando aberta. */
+  novas?: () => Promise<{ default: ComponentType<PropsNovas> }>;
+  /** Temas com número mínimo de itens em todo simulado (ver prf-policial/temas.ts). */
+  temas?: TemaReforcado[];
   /** Módulos extras dentro de uma matéria da aba Aulas, carregados só quando abertos. */
   modulos?: ModuloCurso[];
   /**
@@ -104,6 +108,32 @@ export interface PropsLivro {
   onQuestoes: (aula: string) => void;
   /** Quantas questões a aula tem; com 0 o botão some. Sem a função, o botão aparece sempre. */
   questoesDaAula?: (aula: string) => number;
+}
+
+export interface PropsNovas {
+  /** Parte aberta; null = tela inicial. Fica no curso, para o treino voltar à mesma parte. */
+  parte: string | null;
+  onParte: (id: string | null) => void;
+  /** Quantas questões a aula tem; com tópicos, só as deles. */
+  quantas: (aula: string, topicos?: string[]) => number;
+  onTreinar: (aula: string, topicos?: string[]) => void;
+  onAbrirAula: (aula: string) => void;
+}
+
+/** Tema que a prova cobra com peso próprio: entra em todo simulado pelo menos na proporção `minimo`. */
+export interface TemaReforcado {
+  id: string;
+  emoji: string;
+  nome: string;
+  /** Aula com o resumo e as questões do tema. */
+  aula: string;
+  /** Parte mínima da prova objetiva (0,08 = 8%). */
+  minimo: number;
+  /** true = percentual assumido pela União; false = escolha nossa. */
+  oficial: boolean;
+  regra: string;
+  explicacao: string;
+  fontes: { nome: string; link: string }[];
 }
 
 export type TentativaCurso = AttemptRecord<string>;

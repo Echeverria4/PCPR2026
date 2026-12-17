@@ -115,6 +115,7 @@ export default function CursoCompleto({
         "cronograma",
         "resumos",
         ...(dados.mapas ? (["mapas"] as const) : []),
+        ...(dados.novas ? (["atribuicoes"] as const) : []),
         ...(dados.livro ? (["livro"] as const) : []),
         ...(dados.redacao ? (["redacao"] as const) : []),
       ],
@@ -142,6 +143,9 @@ export default function CursoCompleto({
   const [telaLivro, setTelaLivro] = useState<PropsLivro["tela"]>({ tipo: "inicio" });
   // O Livro do CTB também: só no curso que traz, e o texto da lei (uns 400 KB) só baixa ao abrir a aba.
   const Livro = useMemo(() => (dados.livro ? lazy(dados.livro) : null), [dados.livro]);
+  // Novas atribuições da PRF (Emenda 142/2026): a parte aberta fica aqui para o treino voltar a ela.
+  const Novas = useMemo(() => (dados.novas ? lazy(dados.novas) : null), [dados.novas]);
+  const [parteNovas, setParteNovas] = useState<string | null>(null);
   // Quem abre o Livro de dentro de um módulo das aulas ganha um botão para voltar a ele (o texto é o nome curto).
   const [retornoLivro, setRetornoLivro] = useState<string | null>(null);
   // Resumo aberto ao entrar na aba Resumos; a contagem remonta a aba a cada pedido novo.
@@ -170,10 +174,11 @@ export default function CursoCompleto({
         a.id === "aulas" && temMaisTarde ? [a, { id: "maisTarde" as const, rotulo: "⏰ Mais tarde" }] : [a],
       ),
       ...(Mapas ? [{ id: "mapas" as const, rotulo: "🧠 Mapas Mentais" }] : []),
+      ...(Novas ? [{ id: "atribuicoes" as const, rotulo: "🚆 Novas atribuições" }] : []),
       ...(Livro ? [{ id: "livro" as const, rotulo: "📖 Livro do CTB" }] : []),
       ...(Redacao ? [{ id: "redacao" as const, rotulo: "✍️ Redação" }] : []),
     ],
-    [Mapas, Livro, Redacao, temMaisTarde],
+    [Mapas, Novas, Livro, Redacao, temMaisTarde],
   );
 
   const grupos = gruposAtuais();
@@ -241,7 +246,7 @@ export default function CursoCompleto({
     let questions: Question<string>[] = [];
     const ultima = ultimaResposta(progresso.todasAsRespostas());
     if (mode === "materia" && materia) questions = sessaoMateria(banco, materia, 10, ultima);
-    else if (mode === "prova") questions = sessaoSimulado(banco, undefined, ultima);
+    else if (mode === "prova") questions = sessaoSimulado(banco, undefined, ultima, dados.temas);
     else if (mode === "revisao") questions = sessaoRevisao(banco, progresso.erradas());
     else if (mode === "treino-alvo" && materia) questions = sessaoMateria(banco, materia, 12, ultima);
     abrirSessao(mode, questions);
@@ -256,6 +261,13 @@ export default function CursoCompleto({
     const ok = abrirSessao("personalizado", sessaoFixacao(banco, aula, quantidade, progresso.todasAsRespostas()));
     if (ok) setOrigem(volta);
     return ok;
+  }
+
+  /** Treino da aba Novas atribuições: a aula toda ou só os assuntos da parte aberta; no fim, volta para ela. */
+  function treinarDasNovas(aula: string, topicos?: string[]) {
+    const lista = questoesDaAula(banco, aula).filter((q) => !topicos || topicos.includes(q.topico));
+    if (abrirSessao("personalizado", sessaoDaLista(lista, FILTROS_PADRAO.quantidade as number, progresso.todasAsRespostas())))
+      setOrigem("atribuicoes");
   }
 
   /** Treino de um assunto difícil da semana: ao terminar, o quiz volta para o acompanhamento. */
@@ -403,6 +415,7 @@ export default function CursoCompleto({
     if (aba === "redacao" && view === "redacao") setTelaRedacao({ tipo: "inicio" });
     if (aba === "mapas" && view === "mapas") setTelaMapas({ tipo: "inicio" });
     if (aba === "livro" && view === "livro") setTelaLivro({ tipo: "inicio" });
+    if (aba === "atribuicoes" && view === "atribuicoes") setParteNovas(null);
     setFocoResumo(undefined);
     if (aba === "resumos" && view === "resumos") setVezResumos((v) => v + 1);
     setView(aba);
@@ -596,6 +609,19 @@ export default function CursoCompleto({
           <RotuloAula.Provider value={rotuloAula}>
             <Mapas tela={telaMapas} onTela={setTelaMapas} grupos={gruposConteudo} onAbrirAula={abrirConteudo} />
           </RotuloAula.Provider>
+        </Suspense>
+      )}
+      {view === "atribuicoes" && Novas && (
+        <Suspense fallback={<div className="vazio">Carregando as novas atribuições…</div>}>
+          <Novas
+            parte={parteNovas}
+            onParte={setParteNovas}
+            quantas={(aula, topicos) =>
+              questoesDaAula(banco, aula).filter((q) => !topicos || topicos.includes(q.topico)).length
+            }
+            onTreinar={treinarDasNovas}
+            onAbrirAula={(aula) => abrirConteudo({ aula })}
+          />
         </Suspense>
       )}
       {view === "livro" && Livro && retornoLivro && (

@@ -1,6 +1,6 @@
 import { embaralharAlternativas, shuffle } from "../../../lib/quizEngine";
 import type { Question } from "../../../lib/types";
-import type { BancoCurso, QuestaoCurso, TentativaCurso } from "./tipos";
+import type { BancoCurso, QuestaoCurso, TemaReforcado, TentativaCurso } from "./tipos";
 
 /** Fixação no fim da aula: 5 questões sorteadas só entre as da própria aula. */
 export const QUESTOES_POR_AULA = 5;
@@ -45,13 +45,44 @@ export function sessaoMateria(b: BancoCurso, materia: string, quantidade = 10, u
   return porPrioridade(questoesDaMateria(b, materia), ultima, quantidade).map(embaralharAlternativas);
 }
 
-/** Simulado misto: a mesma parte de cada matéria que já tem questões. */
-export function sessaoSimulado(b: BancoCurso, quantidade = TAMANHO_SIMULADO, ultima = SEM_RESPOSTAS): Sessao {
+/** Itens do tema numa prova de `total` questões: o percentual oficial é um mínimo, então arredonda para cima. */
+export const cotaDoTema = (t: TemaReforcado, total: number) =>
+  t.oficial ? Math.ceil(t.minimo * total) : Math.round(t.minimo * total);
+
+/**
+ * Garante o mínimo dos temas reforçados numa lista já sorteada: troca questões comuns por questões do tema,
+ * sem mudar o tamanho da lista. Curso sem temas fica como está.
+ */
+export function comTemasGarantidos(
+  lista: QuestaoCurso[],
+  b: BancoCurso,
+  temas: TemaReforcado[] = [],
+  ultima = SEM_RESPOSTAS,
+): QuestaoCurso[] {
+  const aulas = new Set(temas.map((t) => t.aula));
+  const saida = [...lista];
+  for (const t of temas) {
+    const usadas = new Set(saida.map((q) => q.id));
+    const falta = cotaDoTema(t, lista.length) - saida.filter((q) => q.aula === t.aula).length;
+    const novas = falta > 0 ? porPrioridade(questoesDaAula(b, t.aula).filter((q) => !usadas.has(q.id)), ultima, falta) : [];
+    const vagas = shuffle(saida.map((_, i) => i).filter((i) => !aulas.has(saida[i].aula)));
+    novas.slice(0, vagas.length).forEach((q, i) => (saida[vagas[i]] = q));
+  }
+  return saida;
+}
+
+/** Simulado misto: a mesma parte de cada matéria que já tem questões, com o mínimo dos temas reforçados. */
+export function sessaoSimulado(
+  b: BancoCurso,
+  quantidade = TAMANHO_SIMULADO,
+  ultima = SEM_RESPOSTAS,
+  temas?: TemaReforcado[],
+): Sessao {
   const materias = [...new Set(b.questoes.map((q) => q.materia))];
   if (materias.length === 0) return [];
   const cota = Math.ceil(quantidade / materias.length);
   const questoes = materias.flatMap((m) => porPrioridade(questoesDaMateria(b, m), ultima, cota));
-  return shuffle(questoes).slice(0, quantidade).map(embaralharAlternativas);
+  return comTemasGarantidos(shuffle(questoes).slice(0, quantidade), b, temas, ultima).map(embaralharAlternativas);
 }
 
 export function sessaoRevisao(b: BancoCurso, erradas: string[]): Sessao {

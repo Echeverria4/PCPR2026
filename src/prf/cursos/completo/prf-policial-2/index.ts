@@ -5,6 +5,7 @@ import type { DadosCursoCompleto } from "../tipos";
 import { DADOS as DADOS_PRF } from "../prf-policial/index";
 import { GRUPOS as GRUPOS_PRF } from "../prf-policial/grupos";
 import { FIXACAO } from "./fixacao";
+import { TEMAS_REFORCADOS } from "../prf-policial/temas";
 
 export const DADOS: DadosCursoCompleto = {
   ...DADOS_PRF,
@@ -22,6 +23,8 @@ export const DADOS: DadosCursoCompleto = {
     // Questões do fim de cada aula, escolhidas pelo PDF da aula (fila do Gemini, 11/12/26).
     fixacao: FIXACAO,
   },
+  novas: () => import("../prf-policial/novas/NovasAtribuicoes"),
+  temas: TEMAS_REFORCADOS,
   // As infrações ficam em "Legislação Especial e Trânsito (CTB)", onde estão as aulas do CTB deste curso.
   modulos: DADOS_PRF.modulos?.map((m) => (m.id === "infracoes" ? { ...m, grupo: "especial" } : m)),
 };
