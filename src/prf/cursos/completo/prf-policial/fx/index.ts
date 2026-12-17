@@ -10344,6 +10344,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-especial-x05-01",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Irregularidade em entidade de atendimento",
+  "subassunto": "Afastamento liminar",
+  "dificuldade": 5,
+  "raciocinio": "Liminar é decisão de urgência. Confira só quem a lei manda ouvir antes dela.",
+  "enunciado": "Havendo motivo grave, o juiz pode afastar provisoriamente o dirigente da entidade de atendimento antes mesmo de ele se defender, desde que ouça o Ministério Público e fundamente a decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 191, parágrafo único, permite que o juiz decrete liminarmente o afastamento provisório do dirigente, por decisão fundamentada. Quem precisa ser ouvido antes é o Ministério Público; o dirigente é citado depois e tem dez dias para responder.",
+  "pegadinha": "Exigir a defesa prévia do dirigente para que a liminar seja válida.",
+  "conhecimento": "Afastamento liminar do dirigente: motivo grave, Ministério Público ouvido e decisão fundamentada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-02",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Perda e suspensão do poder familiar",
+  "subassunto": "Citação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a Justiça sabe onde a pessoa está. Se sabe, a citação é pessoal.",
+  "enunciado": "No procedimento de perda do poder familiar, se o pai estiver preso, a citação poderá ser feita por edital, porque ele não se encontra no endereço informado na petição inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 158, § 2º, manda citar pessoalmente o requerido privado de liberdade. O Estado sabe onde ele está, então não há motivo para edital, que só serve para quem está em local incerto ou não sabido.",
+  "pegadinha": "Tratar o preso como pessoa de paradeiro desconhecido.",
+  "conhecimento": "Pai ou mãe preso: citação sempre pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-03",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça",
+  "subassunto": "Custas",
+  "dificuldade": 5,
+  "raciocinio": "Diante de uma isenção, procure a ressalva que a lei escreveu logo depois.",
+  "enunciado": "As ações da competência da Justiça da Infância e da Juventude são isentas de custas e emolumentos, mas essa isenção não favorece quem litiga de má-fé.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 141, § 2º: a isenção de custas e emolumentos facilita o acesso à Justiça, e a própria lei ressalva a hipótese de litigância de má-fé. Quem usa o processo de forma desleal não recebe o benefício.",
+  "pegadinha": "Levar a isenção ao pé da letra, sem notar a ressalva.",
+  "conhecimento": "Justiça da Infância: sem custas, salvo litigância de má-fé.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-04",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Colocação em família substituta",
+  "subassunto": "Pedido em cartório",
+  "dificuldade": 5,
+  "raciocinio": "Veja se existe alguém para brigar pelo poder familiar. Sem disputa, vale a forma simples.",
+  "enunciado": "Se os pais da criança já morreram, o pedido de colocação em família substituta pode ser feito diretamente em cartório, em petição assinada pelos próprios requerentes, sem assistência de advogado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 166 permite esse caminho mais simples quando os pais são falecidos, foram destituídos ou suspensos do poder familiar ou aderiram expressamente ao pedido. Nesses casos não há disputa, e a lei dispensa o advogado.",
+  "pegadinha": "Exigir advogado em todo pedido feito ao juiz.",
+  "conhecimento": "Sem conflito com os pais, o pedido de família substituta vai ao cartório sem advogado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-05",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Colocação em família substituta",
+  "subassunto": "Consentimento dos pais",
+  "dificuldade": 5,
+  "raciocinio": "Confira o momento e a confirmação. Antes do parto, o consentimento não vale.",
+  "enunciado": "O consentimento da gestante para a adoção do filho, dado por escrito no oitavo mês de gravidez, é válido e dispensa nova manifestação depois do parto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 166, § 6º, só dá valor ao consentimento manifestado após o nascimento da criança. E o § 4º exige que o consentimento dado por escrito seja ratificado em audiência. Faltam, portanto, as duas condições.",
+  "pegadinha": "Achar que a forma escrita basta para dar validade à concordância.",
+  "conhecimento": "Consentimento para adoção: só vale depois do nascimento e confirmado em audiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-06",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infração administrativa",
+  "subassunto": "Início do procedimento",
+  "dificuldade": 5,
+  "raciocinio": "Guarde que o voluntário precisa estar credenciado para lavrar o auto.",
+  "enunciado": "O procedimento para apurar infração administrativa às normas de proteção à criança pode começar por auto de infração, elaborado por servidor efetivo ou voluntário credenciado, além da representação do Ministério Público ou do Conselho Tutelar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 194 traz as três portas de entrada: representação do Ministério Público, representação do Conselho Tutelar e auto de infração lavrado por servidor efetivo ou voluntário credenciado, assinado por duas testemunhas, se possível.",
+  "pegadinha": "Estranhar o voluntário e descartar o item por isso.",
+  "conhecimento": "Infração administrativa: Ministério Público, Conselho Tutelar ou auto de infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-07",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Irregularidade em entidade de atendimento",
+  "subassunto": "Multa e advertência",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem seria prejudicado se a entidade pagasse: as crianças atendidas.",
+  "enunciado": "Comprovada a irregularidade em entidade de atendimento, a multa e a advertência são impostas à própria entidade, e não ao seu dirigente, que responde apenas com o afastamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 193, § 4º, diz o contrário: a multa e a advertência são impostas ao dirigente da entidade ou do programa de atendimento. A lei evita que o dinheiro usado no cuidado das crianças seja gasto com a multa.",
+  "pegadinha": "Supor que a punição recai sobre a entidade porque a irregularidade ocorreu nela.",
+  "conhecimento": "Multa e advertência vão para o dirigente, não para a entidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-08",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Sigilo",
+  "dificuldade": 5,
+  "raciocinio": "Conte três nomes. Se aparecer um quarto antes do fim da operação, desconfie.",
+  "enunciado": "Antes da conclusão da operação de infiltração de agentes na internet, o acesso aos autos é reservado ao juiz, ao Ministério Público e ao delegado de polícia responsável pela operação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 190-B, parágrafo único. A restrição garante o sigilo das investigações e a segurança do policial infiltrado. As informações da operação vão diretamente ao juiz que autorizou a medida, e ele zela por esse sigilo.",
+  "pegadinha": "Incluir na lista os demais policiais da equipe ou a defesa do investigado.",
+  "conhecimento": "Autos da infiltração em curso: só juiz, Ministério Público e delegado responsável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-09",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Habilitação para adoção",
+  "subassunto": "Programa de preparação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a lei quer pretendentes preparados; por isso não deixa a escolha com eles.",
+  "enunciado": "Na habilitação para adoção, a participação dos pretendentes em programa oferecido pela Justiça da Infância e da Juventude é facultativa, servindo apenas para dar preferência no cadastro a quem o conclui.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 197-C, § 1º, torna obrigatória a participação dos postulantes nesse programa, que inclui preparação psicológica, orientação e estímulo à adoção de grupos de irmãos e de crianças maiores. A ordem do cadastro segue a data da habilitação.",
+  "pegadinha": "Aceitar que a preparação seja um curso opcional com vantagem na fila.",
+  "conhecimento": "Programa de preparação para adotar: obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-10",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Recursos",
+  "subassunto": "Sentença de adoção",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o caso está em uma das duas exceções. Se não está, o efeito é imediato.",
+  "enunciado": "Na adoção nacional, a sentença que defere o pedido só produz efeito depois do julgamento da apelação, mesmo que não exista perigo de dano ao adotando.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 199-A, a sentença que defere a adoção produz efeito desde logo, e a apelação é recebida só no efeito devolutivo. As exceções são a adoção internacional e o perigo de dano irreparável ou de difícil reparação ao adotando.",
+  "pegadinha": "Aplicar à adoção nacional a espera prevista para a internacional.",
+  "conhecimento": "Sentença de adoção vale de imediato, salvo adoção internacional ou perigo de dano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-11",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância",
+  "subassunto": "Competência",
+  "dificuldade": 5,
+  "raciocinio": "Diante de transmissão simultânea, procure a sede da emissora no estado.",
+  "enunciado": "Se uma rede de televisão comete infração às normas do ECA em transmissão simultânea que atinge várias comarcas do estado, cada juiz aplica a penalidade quanto à sua própria comarca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 147, § 3º, concentra a competência no juiz do local da sede estadual da emissora ou rede. A sentença dele tem eficácia para todas as transmissoras ou retransmissoras do estado, o que evita várias punições pelo mesmo fato.",
+  "pegadinha": "Usar a regra do lugar do fato e multiplicar os processos.",
+  "conhecimento": "Transmissão que atinge várias comarcas: juiz da sede estadual da emissora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-12",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Ministério Público",
+  "subassunto": "Poderes",
+  "dificuldade": 5,
+  "raciocinio": "Note a condição: a falta precisa ser injustificada.",
+  "enunciado": "Nos procedimentos administrativos que instaura para proteger a criança, o Ministério Público pode expedir notificação para colher depoimento e, se a pessoa faltar sem justificativa, requisitar a condução coercitiva dela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 201, VI, “a”, dá ao Ministério Público o poder de notificar para colher depoimentos ou esclarecimentos e, em caso de não comparecimento injustificado, requisitar condução coercitiva, inclusive pela polícia civil ou militar.",
+  "pegadinha": "Achar que só o juiz pode pedir a condução de quem não comparece.",
+  "conhecimento": "Faltou sem justificar à notificação do Ministério Público: cabe condução coercitiva.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-x07-01",
   "materia": "especial",
   "aula": "especial-03",
