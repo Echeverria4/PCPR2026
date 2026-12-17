@@ -15,6 +15,7 @@ import { AULAS_TRANSITO } from "./transito";
 import { QUESTOES_DETRAN_AL_2026 } from "./transito/detranAl2026";
 import { QUESTOES_DETRAN_AL_2026_BASICOS } from "./treino/detranAl2026Basicos";
 import { QUESTOES_CACHOEIRO_2024 } from "./treino/cachoeiro2024";
+import { QUESTOES_PCMA26 } from "./treino/pcma26";
 import { QUESTOES_PMMA26 } from "./treino/pmma26";
 import { QUESTOES_PROVAS_PRF_PF } from "./provas/treino";
 import { QUESTOES_PCDF26 } from "./treino/pcdf26";
@@ -73,7 +74,7 @@ function comCompartilhadas(banco: BancoCurso): BancoCurso {
  * na aula do assunto, com selo e fonte. Entram depois das outras para não mudar os ids montados por posição.
  */
 function comProvasTreino(banco: BancoCurso): BancoCurso {
-  return { ...banco, questoes: [...banco.questoes, ...QUESTOES_DETRAN_AL_2026, ...QUESTOES_DETRAN_AL_2026_BASICOS, ...QUESTOES_CACHOEIRO_2024, ...QUESTOES_CANAA_2025, ...QUESTOES_MARICA_2023, ...QUESTOES_PCDF21, ...QUESTOES_PCAL21, ...QUESTOES_PCSE21, ...QUESTOES_DEPEN20, ...QUESTOES_CE, ...QUESTOES_SERIS21, ...QUESTOES_PMAL21, ...QUESTOES_FX, ...QUESTOES_PMSC23, ...QUESTOES_PMTO20, ...QUESTOES_PMPA23, ...QUESTOES_GCMBV23, ...QUESTOES_PMRO22, ...QUESTOES_PCPB21, ...QUESTOES_PCRO22, ...QUESTOES_PCPE23, ...QUESTOES_ENVIADAS, ...QUESTOES_PCDF26, ...QUESTOES_PMMA26, ...QUESTOES_PROVAS_PRF_PF] };
+  return { ...banco, questoes: [...banco.questoes, ...QUESTOES_DETRAN_AL_2026, ...QUESTOES_DETRAN_AL_2026_BASICOS, ...QUESTOES_CACHOEIRO_2024, ...QUESTOES_CANAA_2025, ...QUESTOES_MARICA_2023, ...QUESTOES_PCDF21, ...QUESTOES_PCAL21, ...QUESTOES_PCSE21, ...QUESTOES_DEPEN20, ...QUESTOES_CE, ...QUESTOES_SERIS21, ...QUESTOES_PMAL21, ...QUESTOES_FX, ...QUESTOES_PMSC23, ...QUESTOES_PMTO20, ...QUESTOES_PMPA23, ...QUESTOES_GCMBV23, ...QUESTOES_PMRO22, ...QUESTOES_PCPB21, ...QUESTOES_PCRO22, ...QUESTOES_PCPE23, ...QUESTOES_ENVIADAS, ...QUESTOES_PCDF26, ...QUESTOES_PMMA26, ...QUESTOES_PROVAS_PRF_PF, ...QUESTOES_PCMA26] };
 }
 
 /**
