@@ -38,13 +38,20 @@ const TOPICO = new Map(Object.entries(ITENS).flatMap(([topico, ids]) => ids.spli
 /** Aulas com os conteúdos já certos na origem (novas atribuições, racismo e violência contra a mulher). */
 const PRONTAS = /^(dh-1[01]|especial-15)$/;
 
-/** Itens das provas inteiras da PRF e da PF: o conteúdo já vem escolhido (provas/aulas.ts). */
-const PROVA_INTEIRA = /^pol-prova-/;
+/** Itens das provas inteiras (provas/aulas.ts) e do mínimo por conteúdo (mn-*): o conteúdo já vem escolhido. */
+const PROVA_INTEIRA = /^(pol-prova|mn)-/;
+
+/** Itens de prova nas aulas prontas que vieram com um nome solto de conteúdo. */
+const NOME_CERTO: Record<string, string> = {
+  "Atribuições policiais federais": "Quem faz o quê na segurança pública",
+  "Injúria racial": "Crimes de racismo e injúria racial",
+  "Afastamento do agressor": "Lei Maria da Penha",
+};
 
 export function comTopicoUnico(q: QuestaoCurso): QuestaoCurso {
   const aula = q.aula ?? "";
   const pronto = PRONTAS.test(aula) || PROVA_INTEIRA.test(q.id) || NOMES_SINTAXE.has(q.topico);
-  const topico = TOPICO.get(q.id) ?? (pronto ? null : conteudoDe(q.materia, aula, q.topico, q.subassunto ?? ""));
+  const topico = TOPICO.get(q.id) ?? (pronto ? NOME_CERTO[q.topico] : conteudoDe(q.materia, aula, q.topico, q.subassunto ?? ""));
   // O nome antigo não se perde: vira o detalhe quando o item não tem um.
   return topico && topico !== q.topico ? { ...q, topico, subassunto: q.subassunto || q.topico } : q;
 }
