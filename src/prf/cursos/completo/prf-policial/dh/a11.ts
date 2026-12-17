@@ -1389,6 +1389,486 @@ export const AULA: AulaEscrita = {
       explicacao: "O art. 3º, § 1º, da Lei 15.580/2026 situa a coordenação nacional na política federal para as mulheres. A atribuição foi associada indevidamente à segurança pública. Pelo § 2º, cada município decide se adere.",
       pegadinha: "A finalidade de enfrentar a violência pode sugerir que a segurança pública coordena a iniciativa.",
       conhecimento: "A coordenação nacional cabe à política federal para as mulheres e a adesão municipal é facultativa."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Doença degenerativa da vítima",
+      dificuldade: 5,
+      raciocinio: "Verifique qual consequência da doença justifica o aumento.",
+      enunciado: "Se a vítima de feminicídio tinha 45 anos e não apresentava deficiência, basta, para o aumento de pena por doença degenerativa, que o agente soubesse do diagnóstico.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 121-A, § 2º, II, do Código Penal exige que a doença cause limitação ou vulnerabilidade física ou mental. Saber do diagnóstico, por si só, não supre essa exigência.",
+      pegadinha: "O diagnóstico e os efeitos da doença são dados distintos.",
+      conhecimento: "A doença degenerativa deve causar limitação ou vulnerabilidade física ou mental para aumentar a pena do feminicídio."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Competência para a tentativa sem lesão",
+      dificuldade: 5,
+      raciocinio: "Compare a enumeração do Código de Processo Penal com a competência que a Constituição reserva ao júri.",
+      enunciado: "A ausência de menção expressa ao art. 121-A do Código Penal no rol do art. 74, § 1º, do Código de Processo Penal não afasta a competência do júri para julgar a tentativa de feminicídio sem lesão.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 74, § 1º, do Código de Processo Penal não cita o art. 121-A. O art. 5º, XXXVIII, alínea d, da Constituição reserva ao júri os crimes intencionais contra a vida. Isso inclui o feminicídio tentado, mesmo sem ferimento, conforme os arts. 14, II, e 121-A do Código Penal.",
+      pegadinha: "A lista do Código de Processo Penal não menciona expressamente o crime autônomo de feminicídio.",
+      conhecimento: "A competência constitucional do júri abrange a tentativa de feminicídio mesmo sem lesão na vítima."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Período posterior ao parto",
+      dificuldade: 5,
+      raciocinio: "Separe o prazo contado do parto da hipótese de responsabilidade por criança.",
+      enunciado: "Se o agente, ciente do parto ocorrido dez semanas antes, pratica feminicídio contra mulher cujo único filho morreu logo após nascer, ainda incide a causa de aumento relativa ao parto.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 121-A, § 2º, I, do Código Penal abrange a gestação e os três meses seguintes ao parto. Dez semanas estão dentro desse período. A morte do bebê não encurta o prazo.",
+      pegadinha: "O prazo após o parto independe de a vítima ainda cuidar de uma criança.",
+      conhecimento: "O feminicídio nos três meses posteriores ao parto tem aumento de um terço até a metade."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Medidas protetivas abrangidas pelo aumento",
+      dificuldade: 5,
+      raciocinio: "Localize a ordem descumprida entre os incisos do art. 22 da Lei Maria da Penha.",
+      enunciado: "O agressor que, ao descumprir exclusivamente a suspensão judicial de visitas aos dependentes menores, comete feminicídio contra a ex-companheira sujeita-se ao aumento específico por violação de medida protetiva.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 121-A, § 2º, IV, do Código Penal remete apenas aos incisos I a III do art. 22 da Lei Maria da Penha. A suspensão de visitas está no inciso IV. Sua violação, isoladamente, fica fora desse aumento.",
+      pegadinha: "O inciso IV do Código Penal remete a três outros incisos da lei especial.",
+      conhecimento: "Só as medidas dos incisos I a III do art. 22 da Lei Maria da Penha entram nessa causa de aumento do feminicídio."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Reincidência em crime hediondo com morte",
+      dificuldade: 5,
+      raciocinio: "Confira se os dois crimes hediondos produziram o resultado morte.",
+      enunciado: "Para o condenado por feminicídio consumado em dezembro de 2026, reincidente em razão de outro feminicídio consumado, o requisito temporal para a progressão de regime é de 80% da nova pena.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 1º, I-B, da Lei 8.072/1990 classifica o feminicídio como hediondo. Os dois crimes resultaram em morte. Nesse caso, o art. 112, VIII, da Lei de Execução Penal exige 85% da pena. Os 80% vêm da regra geral de reincidência do inciso VII.",
+      pegadinha: "A morte nos dois crimes atrai a fração específica da reincidência com esse resultado.",
+      conhecimento: "Na reincidência em feminicídio consumado, a regra vigente em dezembro de 2026 exige 85% da pena para a progressão."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Meios e modos de execução",
+      dificuldade: 5,
+      raciocinio: "Confronte as circunstâncias do homicídio com as que o art. 121-A incorpora.",
+      enunciado: "A emboscada, a asfixia e o emprego de arma de fogo de uso restrito, considerados isoladamente, autorizam o mesmo intervalo de aumento da pena do feminicídio.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 121-A, § 2º, V, do Código Penal remete aos incisos III, IV e VIII do art. 121, § 2º. Eles abrangem, respectivamente, a asfixia, a emboscada e a arma de uso restrito ou proibido. Em cada hipótese, o aumento vai de um terço até a metade.",
+      pegadinha: "No homicídio, esses meios e modos de execução aparecem como qualificadoras.",
+      conhecimento: "O feminicídio tem aumento de um terço até a metade nas circunstâncias do art. 121, § 2º, III, IV e VIII."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Limite da comunicação da discriminação ao coautor",
+      dificuldade: 5,
+      raciocinio: "Verifique se o segundo executor conhecia a razão discriminatória do crime.",
+      enunciado: "Se dois homens matam uma colega de trabalho, um por discriminação à condição de mulher e o outro por dívida pessoal, a discriminação comunica-se ao segundo ainda que este a desconheça.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 121-A, § 1º, II, e § 3º, do Código Penal permite atribuir ao coautor a discriminação que motivou o crime. Isso vale também fora do ambiente doméstico. Pelo art. 20, o segundo executor precisa conhecer essa motivação. No caso, ele sabia do plano de matar, mas ignorava a razão discriminatória.",
+      pegadinha: "Conhecer o plano de matar é diferente de conhecer a razão discriminatória do outro executor.",
+      conhecimento: "A discriminação que caracteriza o feminicídio só se comunica ao coautor que a conhece."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Poder familiar sem vínculo entre vítima e filho",
+      dificuldade: 5,
+      raciocinio: "Verifique se a vítima precisa dividir com o condenado a autoridade sobre o filho.",
+      enunciado: "A condenação definitiva por feminicídio de uma colega de trabalho torna o condenado automaticamente incapaz de exercer o poder familiar sobre filho menor de relação anterior, sem parentesco com a vítima.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O poder familiar reúne os direitos e deveres dos pais sobre os filhos menores. O art. 92, II e § 2º, I e III, do Código Penal torna automática a incapacidade no feminicídio. A vítima não precisa ser a outra titular desse poder.",
+      pegadinha: "A relação entre a vítima e o filho é dispensável nessa hipótese.",
+      conhecimento: "A condenação por feminicídio produz automaticamente incapacidade para exercer o poder familiar, a tutela e a curatela."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Presença de ascendente e fração da tentativa",
+      dificuldade: 5,
+      raciocinio: "Compare o limite do aumento pela presença da avó com o da redução pela tentativa.",
+      enunciado: "Na tentativa de feminicídio presenciada pessoalmente pela avó da vítima, com ciência do agente, o aumento pela presença da ascendente pode alcançar dois terços, assim como a redução pela tentativa.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "A avó é ascendente da vítima. O art. 121-A, § 2º, III, do Código Penal prevê aumento de um terço até a metade pela presença física ou virtual. A redução pela tentativa vai de um a dois terços, conforme o art. 14, parágrafo único.",
+      pegadinha: "As duas frações começam em um terço e têm limites máximos distintos.",
+      conhecimento: "A presença de ascendente ou descendente da vítima aumenta a pena em até metade, ainda que o feminicídio fique na tentativa."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Perda de cargo público já ocupado",
+      dificuldade: 5,
+      raciocinio: "Distinga o efeito especial do feminicídio da regra geral de fundamentação na sentença.",
+      enunciado: "Condenado definitivamente a 22 anos de reclusão por feminicídio praticado fora do serviço, o servidor civil perderá o cargo que já ocupava somente se o juiz motivar esse efeito na sentença.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Em regra, o juiz precisa justificar a perda do cargo. A pena supera quatro anos, o que permite a perda mesmo sem ligação com o serviço. No feminicídio, o efeito é automático pelo art. 92, I, alínea b, e § 2º, I e III, do Código Penal.",
+      pegadinha: "A exigência geral de motivação tem exceção expressa.",
+      conhecimento: "A condenação definitiva por feminicídio a mais de quatro anos de reclusão implica perda automática do cargo público civil ocupado pelo autor."
+    },
+    {
+      topico: "Feminicídio",
+      subassunto: "Defesa da honra no inquérito",
+      dificuldade: 5,
+      raciocinio: "Identifique quem está sujeito à decisão do STF e em que fase ela se aplica.",
+      enunciado: "Segundo o STF, é vedado à autoridade policial, já no relatório do inquérito por feminicídio, empregar argumento que induza à tese de legítima defesa da honra, ainda que sem nomeá-la.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Ao julgar a ADPF 779, o STF proibiu o uso direto ou indireto dessa tese durante a investigação. A proibição alcança a autoridade policial. Mesmo sem citar a tese pelo nome, o argumento que a sugere torna o ato nulo, ou seja, sem validade.",
+      pegadinha: "A vedação alcança atos anteriores à acusação formal.",
+      conhecimento: "A autoridade policial não pode invocar nem sugerir a legítima defesa da honra durante a investigação de feminicídio."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Deficiência da vítima e remissão do § 11",
+      dificuldade: 5,
+      raciocinio: "Compare as penas básicas dos §§ 9º e 13 com a remissão feita pelo § 11.",
+      enunciado: "Embora os §§ 9º e 13 do art. 129 do Código Penal prevejam a mesma pena, o aumento de um terço por deficiência da vítima previsto no § 11 remete expressamente apenas ao § 9º.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Os §§ 9º e 13 do art. 129 preveem reclusão de dois a cinco anos. O § 11 cita só o § 9º ao tratar da deficiência. Na violência doméstica contra a mulher, o Ministério Público pode denunciar a lesão sem autorização da vítima, conforme a Súmula 542 do STJ.",
+      pegadinha: "A igualdade das penas não amplia a remissão escrita no § 11.",
+      conhecimento: "O art. 129, § 11, prevê aumento de um terço por deficiência da vítima na hipótese do § 9º."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Violência psicológica e crime mais grave",
+      dificuldade: 5,
+      raciocinio: "Verifique se o mesmo ato recebe duas penas quando configura delito mais grave.",
+      enunciado: "Se o isolamento imposto à mulher para controlar suas decisões lhe causar dano emocional e o mesmo ato configurar delito mais grave, a pena do art. 147-B do Código Penal será aplicada cumulativamente.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 147-B do Código Penal só se aplica se a conduta não constituir crime mais grave. Por isso, as penas não se somam no caso descrito. A pena da violência psicológica é reclusão de seis meses a dois anos e multa. Pelo art. 100, § 1º, a denúncia independe de pedido da vítima.",
+      pegadinha: "O dano emocional não basta para somar as duas penas pelo mesmo fato.",
+      conhecimento: "A violência psicológica tem caráter subsidiário e cede lugar ao crime mais grave configurado pela mesma conduta."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Perseguição acompanhada de violência física",
+      dificuldade: 5,
+      raciocinio: "Confira o destino da pena pela agressão praticada no curso da perseguição.",
+      enunciado: "Se um homem perseguir reiteradamente uma mulher e, para restringir a locomoção dela, causar-lhe lesão corporal dolosa leve, a pena da perseguição absorverá a da lesão.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 147-A, § 2º, do Código Penal manda preservar a pena da violência praticada. A lesão é punida à parte. A perseguição tem pena básica de seis meses a dois anos de reclusão e multa. Pelo § 3º, a vítima precisa manifestar vontade de que o autor seja processado.",
+      pegadinha: "Usar a violência como meio de perseguição não elimina a pena da agressão.",
+      conhecimento: "A pena da perseguição aplica-se sem prejuízo da pena correspondente à violência."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Limites das penas de vias de fato e de ameaça",
+      dificuldade: 5,
+      raciocinio: "Aplique o multiplicador de cada infração ao limite máximo da pena de prisão correspondente.",
+      enunciado: "Nas vias de fato por menosprezo à condição de mulher, o máximo da prisão simples, mesmo triplicado, fica três meses abaixo do máximo da detenção por ameaça com a mesma motivação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Nas vias de fato, o art. 21, § 2º, da Lei das Contravenções Penais triplica o máximo de três meses para nove. Na ameaça, o art. 147, § 1º, do Código Penal dobra o máximo de seis meses para doze. A diferença é de três meses. Ambas as infrações admitem multa como alternativa. O art. 17 da primeira lei e o art. 147, § 2º, do Código Penal dispensam pedido da vítima nesses casos.",
+      pegadinha: "O maior multiplicador incide sobre a menor pena básica.",
+      conhecimento: "Por menosprezo à condição de mulher, a prisão simples de quinze dias a três meses nas vias de fato é triplicada e a detenção de um a seis meses na ameaça é duplicada."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Importunação sexual contra mulher idosa",
+      dificuldade: 5,
+      raciocinio: "Localize a causa de aumento comum aos crimes contra a dignidade sexual.",
+      enunciado: "Na importunação sexual praticada contra passageira de 72 anos, sabendo o agente da idade da vítima, incide, por essa circunstância, aumento de um terço até a metade.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 234-A, IV, do Código Penal aumenta a pena de um a dois terços quando a vítima é idosa. A regra alcança a importunação sexual, punida com reclusão de um a cinco anos pelo art. 215-A. O art. 225 permite a denúncia sem pedido da ofendida.",
+      pegadinha: "O limite máximo desse aumento supera a metade.",
+      conhecimento: "Na importunação sexual contra vítima idosa, a pena aumenta de um a dois terços."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Assédio sexual contra subordinada adolescente",
+      dificuldade: 5,
+      raciocinio: "Distinga uma fração fixa de um limite máximo de aumento.",
+      enunciado: "No assédio sexual cometido por superior hierárquico contra subordinada de 17 anos, a fixação do aumento decorrente da idade da vítima em um quarto está dentro do limite legal.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 216-A, § 2º, do Código Penal prevê aumento de até um terço se a vítima tiver menos de dezoito anos. Um quarto fica dentro desse limite. A pena básica é detenção de um a dois anos. Pelo art. 225, o Ministério Público pode denunciar sem representação da vítima.",
+      pegadinha: "Um terço é o teto do aumento e não uma fração obrigatória.",
+      conhecimento: "No assédio sexual contra menor de dezoito anos, a pena aumenta em até um terço."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Montagem de áudio íntimo sem divulgação",
+      dificuldade: 5,
+      raciocinio: "Confira se a montagem exige imagem real ou circulação do arquivo.",
+      enunciado: "Quem realiza montagem de áudio para inserir, sem autorização, a voz de uma mulher em cena íntima de ato sexual incorre na pena do registro não autorizado da intimidade sexual, ainda que guarde o arquivo para si.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 216-B, parágrafo único, do Código Penal inclui a montagem de áudio feita com esse fim. A divulgação é dispensável. A pena é detenção de seis meses a um ano e multa. Pelo art. 100, § 1º, a denúncia independe de pedido da vítima.",
+      pegadinha: "O registro pode ser fabricado e conter somente som.",
+      conhecimento: "A montagem de áudio para incluir alguém em cena sexual íntima recebe a mesma pena do registro íntimo não autorizado."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Publicação acadêmica e identificação da vítima",
+      dificuldade: 5,
+      raciocinio: "Confira quando a autorização prévia substitui a ocultação da identidade.",
+      enunciado: "Para incidir a exceção do art. 218-C, § 2º, do Código Penal, a publicação acadêmica de cena de nudez deve impedir a identificação da vítima de 25 anos, ainda que ela tenha autorizado previamente a publicação com seu nome.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 218-C, § 2º, admite a identificação previamente autorizada pela vítima maior de dezoito anos. A mulher do caso deu essa autorização. Quando há crime, a pena é reclusão de quatro a dez anos e multa, salvo crime mais grave. O art. 225 dispensa pedido da vítima para a denúncia.",
+      pegadinha: "A autorização expressa da adulta afasta a exigência de ocultar sua identidade.",
+      conhecimento: "A publicação acadêmica pode identificar a vítima maior de dezoito anos que autorizou previamente essa identificação."
+    },
+    {
+      topico: "Outros crimes contra a mulher",
+      subassunto: "Multa no descumprimento de medida protetiva",
+      dificuldade: 5,
+      raciocinio: "Distinga a multa cumulativa da multa alternativa à prisão.",
+      enunciado: "Quem descumpre dolosamente a medida protetiva da Lei Maria da Penha que o proíbe de frequentar o local de trabalho da vítima fica sujeito a reclusão de dois a cinco anos cumulada com multa.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 22, III, alínea c, da Lei Maria da Penha permite proibir a ida a certos lugares. O art. 24-A prevê reclusão de dois a cinco anos e multa pelo descumprimento. As duas penas se somam. Pelo art. 100, § 1º, do Código Penal, a denúncia dispensa representação da vítima.",
+      pegadinha: "A multa integra a pena prevista e não substitui a reclusão.",
+      conhecimento: "O descumprimento doloso de medida protetiva judicial da Lei Maria da Penha é punido com reclusão de dois a cinco anos e multa."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Destino dos relatórios interamericanos",
+      dificuldade: 5,
+      raciocinio: "Identifique o órgão que recebe os relatórios sobre dificuldades de aplicação das medidas.",
+      enunciado: "Pela Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher, os relatórios nacionais sobre as dificuldades na execução das medidas de proteção devem ser enviados à Comissão Interamericana de Direitos Humanos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 10 da Convenção, promulgada pelo Decreto 1.973/1996, indica a Comissão Interamericana de Mulheres. Os relatórios devem incluir as dificuldades encontradas e os fatores que contribuem para a violência. O enunciado troca a comissão destinatária.",
+      pegadinha: "Duas comissões interamericanas têm nomes próximos e atribuições diferentes.",
+      conhecimento: "A Comissão Interamericana de Mulheres recebe os relatórios nacionais previstos no art. 10 da Convenção."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Uso do formulário por entidade privada",
+      dificuldade: 5,
+      raciocinio: "Diferencie a faculdade de adotar o modelo do dever de resguardar os dados.",
+      enunciado: "Uma entidade privada de prevenção e enfrentamento da violência doméstica contra a mulher pode adotar o Formulário Nacional de Avaliação de Risco aprovado em ato conjunto do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 2º da Lei 14.149/2021 atribui aos dois conselhos a aprovação conjunta do modelo. O § 3º permite que entidades privadas da área o adotem. Pelo § 1º, elas devem preservar o sigilo das informações em qualquer hipótese.",
+      pegadinha: "A liberdade de adotar o formulário não torna o sigilo facultativo.",
+      conhecimento: "Entidades privadas da área podem usar o modelo nacional de avaliação de risco e devem preservar o sigilo dos dados."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Restrição contratual à capacidade jurídica",
+      dificuldade: 5,
+      raciocinio: "Distinga a nulidade do negócio da possibilidade de pedir sua anulação.",
+      enunciado: "Pela Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher, o contrato privado que tenda a restringir a capacidade jurídica da mulher é anulável a pedido da interessada.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 15, item 3, da Convenção promulgada pelo Decreto 4.377/2002 considera nulo o contrato. Isso significa que ele já nasce sem validade. A regra alcança também outros instrumentos privados com efeito jurídico.",
+      pegadinha: "Nulidade e possibilidade de anulação a pedido não são equivalentes.",
+      conhecimento: "É nulo o instrumento privado com efeito jurídico que tenda a limitar a capacidade jurídica da mulher."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Comunicação no programa Sinal Vermelho",
+      dificuldade: 5,
+      raciocinio: "Compare a autorização para integrar órgãos com o dever relativo ao canal de atendimento.",
+      enunciado: "No programa Sinal Vermelho contra a Violência Doméstica, a lei autoriza a integração dos órgãos públicos e deixa a critério deles a criação de canal de comunicação imediata com as entidades privadas participantes.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 2º da Lei 14.188/2021 autoriza a integração. Já o parágrafo único determina que os órgãos estabeleçam o canal de comunicação imediata. Ele serve para viabilizar a assistência assim que a mulher der o sinal.",
+      pegadinha: "A lei trata a integração como autorização e a comunicação imediata como dever.",
+      conhecimento: "Os órgãos indicados na Lei 14.188/2021 devem estabelecer comunicação imediata com as entidades privadas participantes do programa."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Relatórios extraordinários sobre discriminação",
+      dificuldade: 5,
+      raciocinio: "Verifique se a periodicidade regular limita o poder de solicitar outro relatório.",
+      enunciado: "Pela Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher, o Comitê pode exigir novo relatório dois anos após o anterior, mesmo que o País esteja em dia com as entregas periódicas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 18, item 1, da Convenção prevê o primeiro relatório em até um ano da entrada em vigor para o País. Depois, a entrega ocorre pelo menos a cada quatro anos e sempre que o comitê solicitar. O pedido feito após dois anos deve ser atendido.",
+      pegadinha: "O período de quatro anos não impede solicitações intermediárias.",
+      conhecimento: "Depois do primeiro relatório, a Convenção exige novo envio pelo menos a cada quatro anos e a cada solicitação do comitê."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Assistência por convênio na delegacia especializada",
+      dificuldade: 5,
+      raciocinio: "Verifique quais órgãos judiciais podem integrar o convênio de assistência.",
+      enunciado: "No convênio para prestação de assistência psicológica e jurídica por meio da Delegacia Especializada de Atendimento à Mulher, a vara criminal competente pode figurar em lugar do juizado de violência doméstica e familiar.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 2º da Lei 14.541/2023 prevê a participação da Defensoria Pública e dos órgãos de assistência social. Para a parte judicial, admite o juizado especializado ou a vara criminal competente. A participação conjunta dos dois é dispensável.",
+      pegadinha: "A alternativa entre juizado e vara não se estende aos demais participantes.",
+      conhecimento: "A Lei 14.541/2023 admite a participação da vara criminal competente como alternativa ao juizado especializado no convênio de assistência."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Providências diante de constrangimento verbal",
+      dificuldade: 5,
+      raciocinio: "Separe o que a equipe deve verificar do que pode fazer para cessar a insistência.",
+      enunciado: "Em boate que vende bebida alcoólica, diante de insistência verbal após recusa da mulher, sem indício de violência, o protocolo “Não é Não” obriga a equipe a retirar o ofensor e impedir seu retorno até o fim das atividades.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "A insistência após a recusa é constrangimento, conforme o art. 3º, I, da Lei 14.786/2023. O art. 6º, III, manda verificar com a mulher se ela precisa de ajuda. Pelo art. 7º, II, retirar o ofensor e vedar seu retorno são medidas facultativas.",
+      pegadinha: "A obrigação de consultar a mulher não torna obrigatória a expulsão.",
+      conhecimento: "Em caso de constrangimento, o estabelecimento pode retirar o ofensor e impedir seu reingresso até o término das atividades."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Queixa em ação exclusivamente privada",
+      dificuldade: 5,
+      raciocinio: "Identifique a iniciativa da ação e compare o prazo especial com o prazo geral.",
+      enunciado: "Em crime de ação exclusivamente privada cometido na vigência da Lei 15.438/2026 em contexto de violência doméstica contra a mulher, é tempestiva a queixa da ofendida apresentada oito meses após ela conhecer a autoria.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "A ação exclusivamente privada começa por queixa da vítima. O art. 4º da Lei 15.438/2026 acrescentou o § 2º ao art. 38 do Código de Processo Penal. Nessa situação, o prazo para a queixa passou de seis para doze meses. A vítima agiu dentro do prazo.",
+      pegadinha: "O prazo ampliado também alcança a ação que cabe à vítima desde o início.",
+      conhecimento: "O prazo especial de doze meses abrange a queixa em ação exclusivamente privada por crime de violência doméstica e familiar contra a mulher."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Marcos da mobilização anual",
+      dificuldade: 5,
+      raciocinio: "Diferencie a inclusão no calendário da incorporação de uma data às ações anuais.",
+      enunciado: "A Lei 15.580/2026 incluiu 25 de novembro no calendário nacional e tornou obrigatório o uso dessa data como referência nas ações da Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 9º da Lei 15.580/2026 incluiu a data no calendário. O art. 8º, II, permite que a mobilização a use como referência em suas ações. Essa escolha é facultativa, embora a data esteja no período de 20 de novembro a 10 de dezembro previsto no art. 1º.",
+      pegadinha: "Uma data oficial pode ser uma referência facultativa para as ações da mobilização.",
+      conhecimento: "A mobilização pode incorporar o marco de 25 de novembro, incluído por lei no calendário nacional."
+    },
+    {
+      topico: "Leis e tratados de proteção à mulher",
+      subassunto: "Sanção por descumprimento parcial do protocolo",
+      dificuldade: 5,
+      raciocinio: "Observe se a adesão voluntária afasta sanções após a concessão do selo.",
+      enunciado: "Um estabelecimento comercial que aderiu voluntariamente ao protocolo “Não é Não” e obteve o selo “Não é Não - Mulheres Seguras” pode ter a concessão revogada mesmo que o descumprimento do protocolo seja apenas parcial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 9º da Lei 14.786/2023 reserva o selo a quem adota o protocolo voluntariamente. Pelo art. 10, II, alínea b, o descumprimento total ou parcial pode levar à perda do selo.",
+      pegadinha: "A adesão voluntária não garante a manutenção do selo.",
+      conhecimento: "O descumprimento parcial do protocolo “Não é Não” pode levar à revogação do selo concedido ao estabelecimento."
     }
   ],
 };

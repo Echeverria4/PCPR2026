@@ -1423,6 +1423,966 @@ export const AULA: AulaEscrita = {
       explicacao: "Na ADC 41, o STF admitiu a heteroidentificação, pela qual uma comissão verifica a declaração racial do candidato. Essa avaliação complementa a autodeclaração. Dar ao candidato oportunidade de contestar o resultado e se defender não permite dispensar sua declaração.",
       pegadinha: "As garantias de defesa estão corretas, mas a função da comissão foi ampliada.",
       conhecimento: "A heteroidentificação admitida na ADC 41 é subsidiária à autodeclaração e exige respeito à dignidade e ao direito de defesa."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Contratação temporária em autarquia",
+      dificuldade: 5,
+      raciocinio: "Confira a entidade contratante e quais vagas entram no cálculo.",
+      enunciado: "Na seleção simplificada de autarquia federal para contratação temporária de excepcional interesse público, a reserva de 30% para pessoas pretas e pardas, indígenas e quilombolas alcança as vagas surgidas na validade do certame.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 1º, II e § 2º, da Lei 15.142/2025 inclui essa contratação. Os 30% abrangem pessoas pretas e pardas, indígenas e quilombolas. O cálculo inclui as vagas do edital e as que surgirem depois, dentro da validade da seleção.",
+      pegadinha: "A contratação por tempo determinado também pode estar sujeita às cotas.",
+      conhecimento: "A reserva legal de 30% alcança as vagas iniciais e supervenientes das seleções temporárias abrangidas pela lei."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Pertencimento a coletividade indígena",
+      dificuldade: 5,
+      raciocinio: "Separe reconhecimento comunitário de residência em território indígena.",
+      enunciado: "Em concurso federal, o candidato que se identifica como indígena e é reconhecido por sua coletividade deve comprovar, para fins da reserva, ao menos residência anterior em território indígena.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 2º, II, da Lei 15.142/2025 exige que a pessoa se identifique com a coletividade e seja reconhecida por seus membros. A definição vale inclusive para quem jamais viveu em território indígena.",
+      pegadinha: "A referência a residência anterior cria uma exigência territorial.",
+      conhecimento: "O pertencimento indígena para fins da reserva independe do local de moradia."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Indeferimento e desempenho nas fases anteriores",
+      dificuldade: 5,
+      raciocinio: "Verifique em que momento a nota para a ampla concorrência precisa ser suficiente.",
+      enunciado: "Em concurso federal, indeferida sem fraude a autodeclaração de candidata parda, a nota final suficiente para a ampla concorrência supre a falta de pontos para avançar por essa modalidade na primeira fase.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 6º da Lei 15.142/2025 garante ao cotista que atinge o mínimo de cada fase o direito de prosseguir pela reserva. Se a autodeclaração for recusada, vale a regra do art. 3º, § 2º. Para seguir pela lista geral, a candidata precisava de nota suficiente nessa modalidade em cada fase anterior.",
+      pegadinha: "A nota final pode esconder pontuação insuficiente em uma das fases.",
+      conhecimento: "O prosseguimento pela ampla concorrência após o indeferimento exige desempenho suficiente em cada fase anterior."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Fraude e apuração de prejuízo aos cofres públicos",
+      dificuldade: 5,
+      raciocinio: "Distinga a consequência da fraude da finalidade de cada encaminhamento.",
+      enunciado: "Em concurso federal ainda em curso, comprovada em processo administrativo a fraude na autodeclaração racial, a eliminação do candidato não dispensa o envio do resultado à Advocacia-Geral da União, ainda que não tenha havido nomeação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 4º da Lei 15.142/2025 manda eliminar o candidato após apuração com direito de defesa. A Advocacia-Geral da União verifica se há valor a devolver. O Ministério Público recebe o resultado para apurar possível crime.",
+      pegadinha: "A remessa para apuração de prejuízo também ocorre antes da nomeação.",
+      conhecimento: "Comprovada a fraude, o resultado segue aos dois órgãos mesmo quando a sanção é a eliminação do concurso."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Arredondamento da parcela destinada a pessoas pretas e pardas",
+      dificuldade: 5,
+      raciocinio: "Calcule a parcela do grupo e examine o tratamento da fração exata de meia vaga.",
+      enunciado: "Em concurso federal com 46 vagas para um único cargo, a aplicação dos percentuais gerais do Decreto 12.536/2025 destina a pessoas pretas e pardas, antes de eventuais reversões, 12 vagas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 3º, I, do Decreto 12.536/2025 prevê a parcela de 25%. Um quarto de 46 é 11,5. Pelo art. 5º, § 2º, da Lei 15.142/2025, a fração de 0,5 já eleva o resultado para 12.",
+      pegadinha: "Descartar a fração de meia vaga reduziria a reserva em uma unidade.",
+      conhecimento: "A fração igual ou superior a 0,5 eleva a reserva ao inteiro seguinte e a inferior a 0,5 é descartada."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Desistência e reversão de vaga",
+      dificuldade: 5,
+      raciocinio: "Confira se ainda há aprovado na lista reservada correspondente.",
+      enunciado: "Em concurso federal, a desistência de convocado para vaga reservada a pessoas pretas e pardas transfere a vaga à ampla concorrência se o primeiro da lista geral tiver nota superior à do próximo cotista.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 7º, § 3º, da Lei 15.142/2025 chama o próximo aprovado da lista reservada. A diferença de notas entre as listas não muda essa ordem. O art. 8º prevê a passagem à ampla concorrência quando faltam aprovados para preencher as cotas.",
+      pegadinha: "Comparar as notas das duas listas levaria a ignorar a preferência do próximo cotista.",
+      conhecimento: "A desistência dá lugar ao próximo aprovado na lista da reserva enquanto houver candidato nessa condição."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Transição entre as leis de cotas",
+      dificuldade: 5,
+      raciocinio: "Identifique o ato do concurso que define qual lei se aplica.",
+      enunciado: "Publicado o edital de abertura de concurso federal antes da vigência da Lei 15.142/2025, a homologação posterior à entrada em vigor dessa lei submete as nomeações pendentes ao novo regime de cotas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Pelo art. 14, a Lei 15.142/2025 entrou em vigor na data da publicação. Os arts. 11 e 13 mantiveram a Lei 12.990/2014 para os editais de abertura anteriores. A homologação, que confirma o resultado, não altera a lei aplicável.",
+      pegadinha: "O momento da homologação é posterior ao marco escolhido pela lei.",
+      conhecimento: "A data de publicação do edital de abertura define a aplicação da regra de transição."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Confirmação da autodeclaração e dupla classificação",
+      dificuldade: 5,
+      raciocinio: "Separe a convocação para confirmação da contagem das vagas preenchidas.",
+      enunciado: "Em concurso federal, a candidata parda habilitada que optou pela reserva de vagas e obteve nota para aprovação na ampla concorrência fica dispensada da confirmação complementar de sua autodeclaração.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 3º, § 1º, da Lei 15.142/2025 exige a confirmação de todos os optantes habilitados nessa modalidade. Se aprovada e nomeada dentro das vagas da ampla concorrência, ela não ocupa vaga da cota, conforme o art. 7º, § 2º. A dispensa alegada confunde essas duas etapas.",
+      pegadinha: "A nota suficiente para a lista geral interfere na ocupação da vaga, mas a confirmação continua exigida.",
+      conhecimento: "A confirmação alcança inclusive optantes habilitados com pontuação suficiente para a ampla concorrência."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Esgotamento da lista geral",
+      dificuldade: 5,
+      raciocinio: "Observe qual lista se esgotou e se ainda há cargos vagos no prazo do concurso.",
+      enunciado: "Esgotada por nomeações a lista da ampla concorrência, os cargos ainda vagos durante a validade do concurso federal poderão ser providos por cotistas remanescentes, observada a ordem de classificação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 9º da Lei 15.142/2025 prevê alternância e proporcionalidade nas nomeações. O § 1º trata do esgotamento da lista geral. Nessa situação, a administração pode chamar os aprovados que restam nas listas de cotas, respeitada a ordem.",
+      pegadinha: "O percentual inicial de reserva não funciona como teto de nomeações nessa hipótese.",
+      conhecimento: "Esgotada a lista geral durante a validade do concurso, é possível nomear os cotistas remanescentes para cargos vagos."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Reavaliação do procedimento e revisão do programa",
+      dificuldade: 5,
+      raciocinio: "Compare os prazos e identifique o objeto de cada avaliação.",
+      enunciado: "A reavaliação bienal da confirmação da autodeclaração de pessoas pretas e pardas não substitui a revisão do programa de cotas pelo Executivo federal em até dez anos da entrada em vigor da Lei 15.142/2025.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 3º, § 3º, prevê reavaliar o procedimento a cada dois anos, com participação da sociedade civil. O art. 10 atribui o acompanhamento da lei a órgãos do Executivo federal. O art. 12 dá a esse Poder até dez anos da vigência da lei para rever o programa.",
+      pegadinha: "Os dois prazos tratam de objetos distintos.",
+      conhecimento: "O procedimento de confirmação é reavaliado a cada dois anos e o programa deve ser revisto em até dez anos da vigência da lei."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Prioridade no auxílio estudantil",
+      dificuldade: 5,
+      raciocinio: "Distinga a opção feita na inscrição da modalidade pela qual ocorreu o ingresso.",
+      enunciado: "A aluna quilombola em vulnerabilidade social que optou pela reserva de vagas na inscrição mantém a prioridade legal para auxílio estudantil da universidade federal, mesmo tendo ingressado pela ampla concorrência.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Pelo art. 3º, § 2º, da Lei 12.711/2012, a candidata disputa primeiro a ampla concorrência. O art. 7º-A vincula a prioridade à opção na inscrição e à vulnerabilidade social. A aluna reúne os dois requisitos, sem garantia de concessão automática.",
+      pegadinha: "O ingresso pela lista geral não desfaz a opção registrada na inscrição.",
+      conhecimento: "A prioridade para auxílio estudantil depende da opção pela reserva na inscrição e da vulnerabilidade social."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Base de cálculo da reserva por renda na graduação",
+      dificuldade: 5,
+      raciocinio: "Identifique a base sobre a qual incide a segunda fração de 50%.",
+      enunciado: "Se uma universidade federal reservar 100 das 160 vagas de um curso e turno de graduação nos termos do art. 1º da Lei 12.711/2012, a parcela legal para famílias com renda por pessoa de até um salário mínimo será de 40 vagas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 1º da Lei 12.711/2012 fixa um mínimo de 50%, que seria de 80 vagas. A universidade reservou 100. Pelo parágrafo único, metade das 100 vagas efetivamente reservadas cabe à faixa de renda indicada, o que dá 50 vagas.",
+      pegadinha: "Usar o mínimo legal de 80 vagas como base de cálculo leva ao resultado de 40.",
+      conhecimento: "A reserva por renda corresponde a 50% das vagas abrangidas pelo art. 1º, incluída a renda de exatamente um salário mínimo por pessoa."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Limite temporal das medidas especiais nas convenções",
+      dificuldade: 5,
+      raciocinio: "Verifique se o tempo razoável é um limite próprio na convenção regional.",
+      enunciado: "À luz das convenções promulgadas pelos Decretos 65.810/1969 e 10.932/2022, a exigência de duração razoável da ação afirmativa fica suspensa enquanto não se alcançar a meta de inclusão racial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. I, item 4, da primeira convenção impede manter a medida depois de atingido o objetivo. O art. 5º da convenção regional também limita a duração a um período razoável. A meta ainda pendente não afasta esse segundo limite.",
+      pegadinha: "A falta de um prazo numérico não autoriza duração excessiva.",
+      conhecimento: "A convenção regional veda ultrapassar um período razoável mesmo sem o cumprimento integral da meta."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Crédito para a pequena produção",
+      dificuldade: 5,
+      raciocinio: "Confira o público beneficiário e o alcance territorial das ações de crédito.",
+      enunciado: "Entre as medidas de igualdade no trabalho, o Estatuto da Igualdade Racial prevê ações afirmativas para mulheres negras no acesso ao crédito destinado à pequena produção, ainda que a atividade seja urbana.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 39, § 5º, do Estatuto assegura acesso ao crédito para a pequena produção no campo e na área urbana. Nos dois casos, prevê medidas específicas para mulheres negras. A localização urbana está incluída.",
+      pegadinha: "Associar pequena produção exclusivamente à atividade rural reduz o alcance da medida.",
+      conhecimento: "O crédito à pequena produção rural e urbana deve contemplar ações afirmativas para mulheres negras."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Mérito acadêmico na ADPF 186",
+      dificuldade: 5,
+      raciocinio: "Examine como o STF conciliou mérito e igualdade material.",
+      enunciado: "Na ADPF 186, o STF considerou a reserva étnico-racial de vagas universitárias uma exceção justificável ao critério de mérito, cuja aplicação pressuporia avaliar todos os candidatos por critérios idênticos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O STF entendeu na ADPF 186 que as cotas examinadas preservam o mérito. A igualdade material leva em conta as diferenças reais de oportunidade. Por isso, avaliar o mérito não exige ignorar as condições de partida dos grupos.",
+      pegadinha: "A decisão reconheceu compatibilidade com o mérito em vez de autorizar sua suspensão.",
+      conhecimento: "O STF admitiu critérios de seleção sensíveis às desigualdades de origem sem afastar o mérito acadêmico."
+    },
+    {
+      topico: "Ações afirmativas e cotas",
+      subassunto: "Uso sucessivo de cotas no ensino e no serviço público",
+      dificuldade: 5,
+      raciocinio: "Verifique o peso atribuído pelo STF ao ingresso anterior por cota universitária.",
+      enunciado: "Segundo o STF na ADC 41, o uso anterior de cota racial na graduação não torna, por si só, desproporcional o benefício de nova reserva racial em concurso para cargo de nível superior.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O STF examinou na ADC 41 a possibilidade de a mesma pessoa se beneficiar das duas políticas. O ingresso por cota na graduação não elimina todas as barreiras enfrentadas na disputa por cargo público. Por isso, o uso anterior da cota, por si só, não torna excessiva a segunda medida.",
+      pegadinha: "O diploma obtido após ingresso por cota não esgota a finalidade das ações afirmativas.",
+      conhecimento: "O STF reconheceu que persistem obstáculos no acesso ao serviço público mesmo para quem já se beneficiou de cota universitária."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Discriminação direta em decisão automatizada",
+      dificuldade: 5,
+      raciocinio: "Examine o critério usado pelo sistema, mesmo quando o atendente o desconhece.",
+      enunciado: "Se um órgão público programar seu sistema para reduzir a pontuação de candidatos a bolsas em razão da origem étnica, a discriminação será indireta caso os servidores que homologam a lista desconheçam o critério.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 1º, itens 1 e 2, da Convenção Interamericana contra o Racismo distingue o uso de um fator racial de uma regra aparentemente neutra. O sistema desconta pontos pela própria origem étnica. A restrição é direta, mesmo que fique oculta de quem confirma a lista.",
+      pegadinha: "Um critério oculto pode usar a origem étnica de forma explícita no cálculo.",
+      conhecimento: "A aplicação automática de uma restrição baseada diretamente na etnia não a transforma em discriminação indireta."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Restrição posterior à vítima de discriminação múltipla",
+      dificuldade: 5,
+      raciocinio: "Identifique o motivo da segunda exclusão e a proteção específica da vítima.",
+      enunciado: "A Convenção Interamericana contra o Racismo veda expressamente negar serviço público a alguém apenas por ter sido vítima de discriminação múltipla, ainda que o órgão não reproduza os critérios da discriminação original.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 4º, vii, da Convenção protege quem sofre nova restrição por ter sido vítima de discriminação múltipla. Esta ocorre quando se combinam motivos de discriminação. Na segunda recusa, a própria condição de vítima foi usada para negar o serviço.",
+      pegadinha: "A segunda conduta tem fundamento próprio na Convenção.",
+      conhecimento: "A Convenção veda prejudicar o exercício de direitos em razão da condição de vítima de discriminação múltipla ou agravada."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Racismo institucional e dados de saúde",
+      dificuldade: 5,
+      raciocinio: "Confira se o recorte por gênero depende da especialidade do serviço.",
+      enunciado: "No combate ao racismo institucional na saúde pública, o Estatuto da Igualdade Racial prevê a separação dos dados de atendimento por cor e etnia, reservando o recorte por gênero à análise dos serviços de saúde da mulher.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 8º, II, do Estatuto prevê dados separados por cor, etnia e gênero na coleta, no processamento e na análise. Essa divisão permite comparar o atendimento recebido por grupos distintos. O recorte por gênero vale para o sistema de saúde em geral.",
+      pegadinha: "A lei inclui gênero nas três etapas de tratamento dos dados de saúde.",
+      conhecimento: "A política de saúde da população negra prevê dados separados por cor, etnia e gênero nas três etapas."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Proteção específica contra o preconceito religioso",
+      dificuldade: 5,
+      raciocinio: "Diferencie o alcance da tese aprovada de uma exigência de extensão a outros cultos.",
+      enunciado: "Ao apreciar lei de proteção animal que permitia o sacrifício ritual em cultos de matriz africana, o STF condicionou a validade da ressalva à sua extensão expressa, no texto legal, às demais confissões religiosas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "No RE 494.601, o STF considerou a proteção específica compatível com a igualdade. O preconceito estrutural contra esses cultos justifica a atenção especial. A tese aprovada não exige citar as demais religiões na lei.",
+      pegadinha: "A proteção dirigida a cultos historicamente discriminados foi o próprio objeto da decisão.",
+      conhecimento: "A igualdade admite proteção legal específica ao sacrifício ritual em cultos de matriz africana."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Controle do plano contra o racismo estrutural",
+      dificuldade: 5,
+      raciocinio: "Distinga a aprovação judicial do plano da fiscalização de seu cumprimento.",
+      enunciado: "Na ADPF 973, o STF reservou para si a homologação do plano de combate ao racismo estrutural e delegou ao Conselho Nacional de Justiça a fiscalização do cumprimento das medidas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Na ADPF 973, o STF determinou que o plano lhe fosse submetido para homologação, ou seja, aprovação judicial. O Conselho Nacional de Justiça recebeu a tarefa de acompanhar o cumprimento por meio do Observatório dos Direitos Humanos do Poder Judiciário.",
+      pegadinha: "A aprovação e a fiscalização ficaram a cargo de órgãos diferentes.",
+      conhecimento: "O STF homologa o plano e o Conselho Nacional de Justiça fiscaliza seu cumprimento por meio do observatório indicado no julgamento."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Racismo ambiental e localização de instalações perigosas",
+      dificuldade: 5,
+      raciocinio: "Relacione o critério de localização ao risco acumulado para a comunidade.",
+      enunciado: "Na discussão sobre racismo ambiental na ADI 6.148, a concentração de instalações poluentes em bairro de minoria étnica pode caracterizar uma “zona de sacrifício” mesmo quando motivada pelo baixo preço dos terrenos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Um dos votos na ADI 6.148 examinou o acúmulo de riscos ambientais em uma mesma área. A expressão “zona de sacrifício” descreve essa concentração em locais onde vivem minorias étnicas ou populações de baixa renda. O preço baixo da terra pode favorecer esse processo.",
+      pegadinha: "Um indicador econômico pode concentrar a exposição à poluição em determinado grupo étnico.",
+      conhecimento: "Na discussão sobre racismo ambiental, a expressão “zona de sacrifício” designa uma área onde se acumulam atividades danosas que atingem comunidades vulneráveis."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Justificativa de medida de segurança",
+      dificuldade: 5,
+      raciocinio: "Verifique qual padrão jurídico deve orientar a análise da justificativa.",
+      enunciado: "O efeito desfavorável de medida de segurança aparentemente neutra sobre grupo étnico não configura discriminação racial indireta se a medida tiver justificativa razoável e legítima à luz do direito internacional dos direitos humanos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 8º da Convenção Interamericana contra o Racismo proíbe discriminação também nas medidas de segurança. O art. 1º, item 2, ressalva o critério que tenha objetivo ou justificativa razoável e legítima segundo os direitos humanos. Invocar segurança, por si só, não satisfaz essa exigência.",
+      pegadinha: "A finalidade de segurança não dispensa o exame da justificativa da medida.",
+      conhecimento: "A ressalva à discriminação indireta exige objetivo ou justificativa razoável e legítima segundo o direito internacional dos direitos humanos."
+    },
+    {
+      topico: "Racismo estrutural e institucional",
+      subassunto: "Intolerância religiosa e representação em conselhos",
+      dificuldade: 5,
+      raciocinio: "Distinga participação proporcional de divisão paritária de assentos.",
+      enunciado: "Em conselho deliberativo vinculado ao poder público com representação de várias religiões, o Estatuto da Igualdade Racial assegura paridade de assentos entre o conjunto dos cultos de matriz africana e o das demais religiões.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 26, III, do Estatuto prevê participação proporcional de representantes das religiões de matriz africana ao lado das demais. A paridade proposta dividiria as cadeiras em duas metades iguais. O Estatuto não fixa essa divisão.",
+      pegadinha: "Paridade entre dois blocos e representação proporcional são critérios diferentes.",
+      conhecimento: "O combate à intolerância religiosa inclui participação proporcional de representantes das religiões de matriz africana nas instâncias públicas de deliberação."
+    },
+    {
+      topico: "Crimes de racismo e injúria racial",
+      subassunto: "Destruição de publicação apreendida",
+      dificuldade: 5,
+      raciocinio: "Distinga a retirada do material de circulação da sua destruição definitiva.",
+      enunciado: "Na incitação ao preconceito racial por publicação impressa, a confirmação da condenação em segunda instância autoriza a destruição dos exemplares apreendidos como efeito da sentença, ainda que caiba recurso.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 20, § 4º, da Lei 7.716/1989 exige o trânsito em julgado para destruir o material. Isso ocorre quando já não cabe recurso. A confirmação em segunda instância pode ocorrer antes desse momento.",
+      pegadinha: "A apreensão e a destruição têm requisitos temporais diferentes.",
+      conhecimento: "A destruição da publicação apreendida como efeito da condenação depende de decisão definitiva."
+    },
+    {
+      topico: "Crimes de racismo e injúria racial",
+      subassunto: "Recusa de inscrição de adolescente em escola particular",
+      dificuldade: 5,
+      raciocinio: "Identifique a fração de aumento aplicável à idade do aluno.",
+      enunciado: "Se, por motivo de cor, escola particular recusar a inscrição de adolescente de dezessete anos em curso de ensino médio, incidirá sobre a pena do responsável o aumento de um terço previsto na Lei 7.716/1989.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 6º da Lei 7.716/1989 pune a recusa discriminatória de inscrição em escola pública ou particular. Pelo parágrafo único, a pena aumenta em um terço se o aluno tem menos de dezoito anos. A vítima de dezessete anos está nessa faixa.",
+      pegadinha: "O aumento ligado à idade é de fração fixa e alcança também a rede privada.",
+      conhecimento: "A recusa discriminatória de inscrição escolar de menor de dezoito anos eleva a pena em um terço."
+    },
+    {
+      topico: "Crimes de racismo e injúria racial",
+      subassunto: "Iniciativa subsidiária da vítima de racismo",
+      dificuldade: 5,
+      raciocinio: "Verifique o efeito da inércia do titular da ação pública no prazo para denunciar.",
+      enunciado: "Se o Ministério Público permanecer inerte no prazo para denunciar quem, por preconceito de cor, impediu morador de usar o elevador social do prédio, caberá ação penal privada subsidiária da pública.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 11 da Lei 7.716/1989 pune a restrição discriminatória de acesso ao elevador. A ação é pública. Pelo art. 100, § 3º, do Código Penal, se o Ministério Público deixar o prazo passar sem agir, a vítima pode iniciar o processo por queixa. Essa iniciativa é chamada de subsidiária.",
+      pegadinha: "A iniciativa subsidiária da vítima é compatível com o caráter público da ação.",
+      conhecimento: "A inércia do Ministério Público no prazo para denunciar permite à vítima do crime de racismo apresentar queixa subsidiária."
+    },
+    {
+      topico: "Crimes de racismo e injúria racial",
+      subassunto: "Obstáculo à promoção funcional por motivo religioso",
+      dificuldade: 5,
+      raciocinio: "Compare as penas de impedir o acesso ao cargo e de obstar a promoção.",
+      enunciado: "O dirigente de autarquia que impede a promoção funcional de servidor por preconceito contra sua religião incorre, pela Lei 7.716/1989, em reclusão de dois a quatro anos.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 3º, parágrafo único, da Lei 7.716/1989 inclui a discriminação religiosa que impede a promoção. A pena é a mesma de impedir o acesso ao cargo, de dois a cinco anos de reclusão. O limite de quatro anos aparece no art. 13, que trata do acesso ao serviço nas Forças Armadas.",
+      pegadinha: "Os dois crimes têm o mesmo mínimo de pena e máximos diferentes.",
+      conhecimento: "Obstar promoção funcional por discriminação religiosa em autarquia sujeita o agente a reclusão de dois a cinco anos."
+    },
+    {
+      topico: "Crimes de racismo e injúria racial",
+      subassunto: "Antissemitismo e conceito constitucional de racismo",
+      dificuldade: 5,
+      raciocinio: "Examine se a noção de raça adotada pelo STF depende de distinção biológica.",
+      enunciado: "No HC 82.424, o STF enquadrou a edição de livros de propaganda antissemita como discriminação religiosa sujeita à prescrição, por não constituírem os judeus uma raça em sentido biológico.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O STF reconheceu no HC 82.424 que a propaganda discriminatória contra a comunidade judaica configurou racismo. A Corte considerou a construção histórica e social do preconceito ao interpretar o art. 20 da Lei 7.716/1989. Por isso, a passagem do tempo não extingue a possibilidade de punir esse crime.",
+      pegadinha: "O conceito jurídico de racismo ultrapassa a ideia de raça biológica.",
+      conhecimento: "O STF reconheceu como racismo imprescritível a divulgação de ideias antissemitas discriminatórias nas obras examinadas."
+    },
+    {
+      topico: "Crimes de racismo e injúria racial",
+      subassunto: "Intenção de ofender e embriaguez voluntária",
+      dificuldade: 5,
+      raciocinio: "Distinga a prova da intenção de ofender das circunstâncias da discussão.",
+      enunciado: "Segundo o STJ, a embriaguez voluntária do agente, mesmo associada à exaltação dos ânimos durante uma discussão, é insuficiente, por si só, para afastar o dolo específico da injúria racial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "No AREsp 2.835.056, o STJ aplicou o art. 2º-A da Lei 7.716/1989. O dolo específico é a intenção de atingir a honra da vítima, no caso, por sua cor. A bebida ingerida voluntariamente e a discussão acalorada não bastam para excluir essa intenção.",
+      pegadinha: "Uma discussão acalorada pode coexistir com o propósito de ofender a vítima por sua cor.",
+      conhecimento: "A embriaguez voluntária e os ânimos exaltados, por si sós, não excluem o dolo específico da injúria racial."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Perfilamento racial e estatística criminal",
+      dificuldade: 5,
+      raciocinio: "Verifique se os dados usados individualizam uma conduta ou descrevem um grupo.",
+      enunciado: "À luz da tese do STF, a coincidência dos traços físicos de um pedestre negro com o perfil estatístico dos autores de furtos na região satisfaz a exigência de fundada suspeita para a revista sem mandado.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O STF afastou a aparência física como fundamento da revista no HC 208.240. O art. 244 do CPP exige, nessa hipótese, sinais concretos de que o pedestre traz consigo prova do crime. A estatística descreve um grupo e nada indica sobre um furto específico.",
+      pegadinha: "Um dado estatístico pode ser preciso sem identificar o autor de determinado fato.",
+      conhecimento: "O perfil físico predominante em estatísticas criminais não individualiza a suspeita exigida para a busca."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Busca veicular e confirmação de denúncia anônima",
+      dificuldade: 5,
+      raciocinio: "Separe as informações verificadas antes da busca daquilo que só se descobriu depois.",
+      enunciado: "Para o STJ, a confirmação prévia do nome do motorista negro e do modelo, da cor e da placa do carro indicados em denúncia anônima de transporte de drogas pode fundamentar a busca veicular.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Ao julgar recurso no HC 1.033.066, o STJ aceitou a confirmação prévia de dados precisos da denúncia. O nome e as características do carro permitiram conferir a informação antes da busca. A cor da pele do motorista não entra nessa análise.",
+      pegadinha: "O anonimato da fonte não elimina o valor dos dados que a equipe conseguiu conferir.",
+      conhecimento: "A confirmação prévia de dados precisos de denúncia anônima pode caracterizar fundada suspeita para a busca veicular."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Inspeção de segurança em ônibus",
+      dificuldade: 5,
+      raciocinio: "Identifique a finalidade da vistoria e o modo de seleção da bagagem.",
+      enunciado: "Segundo o STJ, a inspeção de segurança da mala de uma passageira negra escolhida por sorteio no embarque em ônibus interestadual prescinde da fundada suspeita prevista no art. 244 do CPP.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "No HC 625.274, o STJ distinguiu a inspeção de segurança da busca por provas de um crime. A exigência do art. 244 do CPP para a revista investigativa não se estende à inspeção descrita. A escolha foi aleatória, sem seleção por cor.",
+      pegadinha: "A presença de policiais na vistoria pode sugerir que toda inspeção seja busca por provas.",
+      conhecimento: "A inspeção rotineira de segurança em bagagem de ônibus pode ocorrer sem suspeita individualizada."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Registro da ofensa relatada pela vítima",
+      dificuldade: 5,
+      raciocinio: "Distinga a fonte da informação do grau de detalhe exigido no registro.",
+      enunciado: "À luz do protocolo nacional de investigação criminal com perspectiva racial e de gênero, a equipe que chega após uma ofensa racial na rodovia deve reservar a reprodução das palavras relatadas pela vítima para a oitiva formal.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "A seção 2.3.2 do protocolo orienta a registrar as palavras e o contexto da ofensa já no atendimento. O policial deve indicar que ouviu a versão da vítima e separar o relato do que presenciou. A oitiva é a tomada formal do depoimento.",
+      pegadinha: "A cautela ao indicar a fonte pode ser confundida com a obrigação de adiar o registro.",
+      conhecimento: "O registro inicial deve preservar os termos da ofensa relatada e identificar quem prestou a informação."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Ingresso noturno e flagrante dentro da casa",
+      dificuldade: 5,
+      raciocinio: "Localize o flagrante em relação ao imóvel e identifique o que a equipe já sabia ao entrar.",
+      enunciado: "A prisão em flagrante por injúria racial cometida na rua, em frente à casa do autor, basta, segundo o STF, para legitimar o ingresso forçado no imóvel à noite, sem mandado, em busca de provas da ofensa.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "No Tema 280, o STF exigiu razões concretas para crer que há flagrante dentro da casa. A equipe deve explicar depois quais sinais já existiam antes da entrada. A prisão na rua, por si só, não indica crime em curso na residência.",
+      pegadinha: "A possibilidade de encontrar provas em casa se confunde com a ocorrência de flagrante no imóvel.",
+      conhecimento: "O ingresso forçado sem mandado por flagrante exige razões prévias que apontem crime em curso dentro da casa, inclusive à noite."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Busca pessoal de pessoa presa por racismo",
+      dificuldade: 5,
+      raciocinio: "Confira se a prisão já ocorreu quando a equipe decide fazer a revista.",
+      enunciado: "A prisão legal em flagrante por distribuição de propaganda com suásticas para divulgar o nazismo autoriza busca pessoal sem mandado, ainda que inexista suspeita de porte de arma proibida.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 20, § 1º, da Lei 7.716/1989 pune a distribuição desse material com a finalidade indicada. O art. 244 do CPP prevê a prisão como fundamento próprio para a revista. A equipe dispensa uma segunda justificativa baseada em possível porte de arma.",
+      pegadinha: "A prisão e a suspeita de porte de arma aparecem no mesmo artigo como hipóteses distintas.",
+      conhecimento: "A prisão legal permite a busca pessoal sem mandado próprio para a revista."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Tratamento discriminatório por motivo religioso",
+      dificuldade: 5,
+      raciocinio: "Observe o efeito da abordagem e o tratamento habitual dispensado a outros grupos.",
+      enunciado: "Para fins da Lei 7.716/1989, a exposição indevida de um fiel de religião de matriz africana em abordagem que, por razão religiosa, destoe do tratamento usual dado a outros grupos configura discriminação mesmo sem causar medo.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 20-C inclui a exposição indevida entre os efeitos que o juiz deve considerar. O medo é outro efeito possível. A comparação mostra que, em razão da religião, a pessoa recebeu tratamento que outros grupos em geral não recebem.",
+      pegadinha: "A exposição indevida e o medo parecem requisitos cumulativos.",
+      conhecimento: "Na comparação prevista no art. 20-C, a exposição indevida independe de prova adicional de medo."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Perseguição iniciada pela vítima de injúria racial",
+      dificuldade: 5,
+      raciocinio: "Veja quem iniciou a perseguição e como ocorreu a captura.",
+      enunciado: "Configura flagrante presumido a captura, por equipe rodoviária, do autor de injúria racial após perseguição ininterrupta iniciada pela própria vítima logo depois da ofensa.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 302, III, do CPP admite que a própria vítima persiga o autor logo após o fato. Esse é o flagrante impróprio, em que a captura decorre da perseguição. No presumido, previsto no inciso IV, a pessoa é encontrada logo depois com objetos que apontam sua autoria.",
+      pegadinha: "A presunção de autoria também aparece no texto que trata da perseguição.",
+      conhecimento: "A perseguição iniciada logo após o crime pela vítima pode configurar flagrante impróprio."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Acesso à Defensoria e acompanhamento processual",
+      dificuldade: 5,
+      raciocinio: "Confira se a exigência de acompanhamento alcança a ação de indenização.",
+      enunciado: "A vítima de racismo por motivo étnico que procurou diretamente a Defensoria Pública após o atendimento na rodovia deve estar acompanhada de advogado ou defensor público em todos os atos processuais da ação cível de reparação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 52 do Estatuto assegura acesso à Defensoria sem exigir que a vítima procure primeiro a ouvidoria. O art. 20-D da Lei 7.716/1989 exige acompanhamento jurídico nos atos do processo. A exigência alcança também a ação cível, como a de indenização.",
+      pegadinha: "O acompanhamento obrigatório pode parecer restrito à ação criminal.",
+      conhecimento: "A vítima de crime de racismo deve ter advogado ou defensor público nos atos processuais cíveis e criminais."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Uso da força e comunicação de ferimento",
+      dificuldade: 5,
+      raciocinio: "Identifique os destinatários da comunicação e se existe ordem de preferência entre eles.",
+      enunciado: "Pela Lei 13.060/2014, se um motorista quilombola for ferido pelo uso da força em abordagem policial, o aviso ao amigo indicado pelo ferido supre a comunicação à família apenas se os parentes não forem localizados.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 6º determina socorro médico imediato e comunicação à família ou à pessoa indicada pelo ferido. A lei permite avisar diretamente o amigo escolhido. Não exige tentativa prévia de localizar parentes.",
+      pegadinha: "A indicação de terceiro parece funcionar como solução subsidiária.",
+      conhecimento: "A pessoa ferida pelo uso da força pode indicar quem receberá a comunicação do ocorrido em lugar da família."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Preconceito praticado por servidor público",
+      dificuldade: 5,
+      raciocinio: "Examine o alcance da remissão do Estatuto à lei que define crimes de racismo.",
+      enunciado: "Ao remeter à Lei 7.716/1989, o Estatuto da Igualdade Racial condiciona o dever de coibir atos de preconceito de servidores contra pessoas negras em abordagens à tipificação penal da conduta.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 54 manda o Estado combater atos de preconceito e discriminação de servidores contra a população negra. A Lei 7.716/1989 deve ser observada no que couber. O dever também alcança atos que não se enquadram em um crime dessa lei.",
+      pegadinha: "A referência à lei penal pode parecer uma lista fechada de condutas.",
+      conhecimento: "O dever de coibir o preconceito praticado por servidores independe do enquadramento do ato como crime."
+    },
+    {
+      topico: "Racismo e atividade policial",
+      subassunto: "Ataque ao patrimônio por motivo étnico",
+      dificuldade: 5,
+      raciocinio: "Identifique a razão da escolha do alvo e se o tratado exige violência contra a pessoa.",
+      enunciado: "A depredação de caminhão na rodovia por motivo ligado à origem étnica do proprietário ausente enquadra-se na previsão da Convenção Interamericana contra o Racismo sobre crimes dirigidos aos bens da vítima.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 4, iv, obriga o Estado a coibir crimes em que alguém escolhe atacar os bens da vítima por um dos motivos do art. 1.1. A origem étnica está na lista. O ataque ao caminhão se enquadra nessa regra mesmo sem agressão ao dono.",
+      pegadinha: "A proteção contra a violência pessoal pode levar a esquecer a previsão específica sobre bens.",
+      conhecimento: "A convenção abrange crimes dirigidos intencionalmente ao patrimônio da vítima por motivo de origem étnica."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Denúncia e omissão no período de transição",
+      dificuldade: 5,
+      raciocinio: "Compare a data do pedido de retirada com a data em que ele produz efeito.",
+      enunciado: "Um Estado que denunciou a Convenção Interamericana contra o Racismo continua vinculado, mesmo após a saída efetiva, às obrigações relativas a uma omissão ocorrida oito meses depois do depósito da denúncia.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "Denunciar um tratado significa comunicar a decisão de sair dele. Pelo art. 21, a saída só produz efeito um ano após o depósito. Como a omissão ocorreu no oitavo mês, as obrigações ligadas a ela permanecem.",
+      pegadinha: "A comunicação da saída e o fim dos efeitos do tratado ocorrem em datas diferentes.",
+      conhecimento: "A denúncia preserva as obrigações relativas a atos e omissões anteriores à data em que a retirada produz efeito."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Objeções a reservas e base de cálculo",
+      dificuldade: 5,
+      raciocinio: "Identifique de quem se contam os dois terços exigidos para rejeitar a reserva.",
+      enunciado: "No regime de reservas da convenção do Decreto 65.810/1969, a fração de dois terços prevista para as objeções incide sobre o conjunto de Estados partes que se manifestarem nos noventa dias seguintes à comunicação.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "A reserva é uma ressalva feita ao aceitar o tratado. O art. XX, 1 e 2, dá noventa dias para comunicar a oposição à ressalva. Os dois terços são calculados sobre todos os Estados partes, inclusive os que ficaram em silêncio.",
+      pegadinha: "O prazo está certo, mas o grupo usado para calcular a fração foi reduzido.",
+      conhecimento: "A objeção de pelo menos dois terços do total de Estados partes caracteriza a reserva como incompatível ou impeditiva."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Reconhecimento da competência da Corte",
+      dificuldade: 5,
+      raciocinio: "Confira o momento em que o Estado pode fazer a declaração de reconhecimento.",
+      enunciado: "Segundo a Convenção Interamericana contra o Racismo, o Estado que pretenda reconhecer a competência obrigatória da Corte Interamericana para interpretar o tratado deve fazê-lo no depósito da ratificação ou da adesão.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 15, iii, permite a declaração no depósito ou em qualquer momento posterior. Com ela, o Estado aceita a competência da Corte sem exigir um acordo para cada caso. Deixar passar o depósito não encerra essa possibilidade.",
+      pegadinha: "A oportunidade de declarar no depósito parece um prazo final.",
+      conhecimento: "O Estado pode reconhecer a competência obrigatória da Corte mesmo depois de ratificar a convenção ou aderir a ela."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Sigilo da identidade na comunicação individual",
+      dificuldade: 5,
+      raciocinio: "Distinga a identificação perante o comitê da autorização para revelá-la ao Estado.",
+      enunciado: "Nos termos da convenção do Decreto 65.810/1969, o comitê deve manter em sigilo perante o Estado denunciado a identidade do peticionário que não autorizou expressamente sua divulgação, embora sejam inadmissíveis comunicações anônimas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. XIV, 6, a, exige que o autor se identifique perante o comitê. A comunicação segue em sigilo ao Estado. O nome do autor só pode ser revelado com seu consentimento expresso.",
+      pegadinha: "O sigilo perante o Estado pode ser confundido com o anonimato perante o comitê.",
+      conhecimento: "O comitê deve conhecer a identidade do peticionário e só pode revelá-la com autorização expressa."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Escolha dos conciliadores sem consenso",
+      dificuldade: 5,
+      raciocinio: "Verifique quais vagas dependem de eleição e quem pode preenchê-las.",
+      enunciado: "Pela convenção do Decreto 65.810/1969, se em três meses não houver consenso sobre dois dos cinco conciliadores, somente as duas vagas em disputa serão preenchidas por eleição secreta entre os membros do comitê.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. XII, 1, permite escolher pessoas de fora do comitê se todos concordarem. Se o impasse durar três meses, apenas as vagas em disputa vão a voto secreto. Os eleitos devem integrar o comitê e obter o apoio de dois terços de seus membros.",
+      pegadinha: "A liberdade de escolher pessoas de fora vale para a indicação consensual.",
+      conhecimento: "O impasse parcial leva à eleição apenas dos conciliadores sem aprovação unânime, entre integrantes do comitê."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Limite temporal das ações afirmativas",
+      dificuldade: 5,
+      raciocinio: "Verifique se o alcance da meta é o único limite de duração da medida.",
+      enunciado: "Segundo a Convenção Interamericana contra o Racismo, uma ação afirmativa que não mantenha direitos separados pode ultrapassar um período razoável de duração enquanto sua meta de inclusão permanecer pendente.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 5 fixa dois limites de tempo para a medida. Ela não pode exceder um período razoável nem continuar depois de cumprir seu objetivo. A meta pendente não afasta o primeiro limite.",
+      pegadinha: "Uma meta ainda distante pode sugerir que o tempo de vigência seja irrelevante.",
+      conhecimento: "A duração razoável limita as ações afirmativas mesmo antes do cumprimento da meta."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Participação em organização que incita a discriminação",
+      dificuldade: 5,
+      raciocinio: "Separe a proibição da entidade da sanção prevista para quem participa dela.",
+      enunciado: "A convenção do Decreto 65.810/1969 obriga os Estados a criminalizar a participação em organização que incite e estimule a discriminação racial, ainda que o participante não a dirija.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. IV, b, obriga os Estados a proibir essas organizações. Também exige que a lei trate a participação nelas como crime. O texto dispensa a condição de dirigente.",
+      pegadinha: "A proibição da organização pode ocultar a obrigação penal relativa a seus integrantes.",
+      conhecimento: "Os Estados devem tornar punível como crime a participação em organizações que incitem e encorajem a discriminação racial."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Entrada em vigor para adesões posteriores",
+      dificuldade: 5,
+      raciocinio: "Distinga o número de depósitos para a vigência inicial do prazo aplicável a quem adere depois.",
+      enunciado: "Para um Estado que adere aos dois tratados já em vigor, o prazo contado do depósito de sua adesão é de trinta dias na convenção do Decreto 10.932/2022 e de noventa dias na do Decreto 65.810/1969.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "Os arts. 20, 2, da primeira convenção e XIX, 2, da segunda fixam o mesmo prazo. Ambas entram em vigor para o novo participante no trigésimo dia após o respectivo depósito. Os noventa dias dizem respeito à objeção a reservas no segundo tratado.",
+      pegadinha: "O prazo para contestar uma reserva foi deslocado para a adesão.",
+      conhecimento: "Nas duas convenções já vigentes, a adesão posterior produz efeito para o novo Estado no trigésimo dia após seu depósito."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Criação do comitê interamericano",
+      dificuldade: 5,
+      raciocinio: "Diferencie a criação do comitê da convocação de sua primeira reunião.",
+      enunciado: "Na Convenção Interamericana contra o Racismo, a criação do comitê comum aos dois tratados sobre discriminação e intolerância ocorre com o recebimento do décimo instrumento de ratificação de qualquer deles.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 15, iv, prevê a criação do comitê quando entrar em vigor a primeira das duas convenções. O décimo instrumento de ratificação marca a convocação da primeira reunião. São etapas diferentes.",
+      pegadinha: "O número de ratificações se refere à convocação da reunião inicial.",
+      conhecimento: "A entrada em vigor da primeira das duas convenções determina a criação do comitê comum."
+    },
+    {
+      topico: "Convenções contra o racismo",
+      subassunto: "Reservas na assinatura do tratado interamericano",
+      dificuldade: 5,
+      raciocinio: "Examine o momento da ressalva, seu alcance e a compatibilidade com o tratado.",
+      enunciado: "Ao assinar a Convenção Interamericana contra o Racismo, um Estado pode formular uma única reserva que alcance mais de uma disposição específica, desde que compatível com o objetivo e o propósito do tratado.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 19 permite apresentar reservas na assinatura, na ratificação ou na adesão. A reserva é uma ressalva ao texto aceito. Ela pode abranger várias disposições identificadas se respeitar a finalidade do tratado.",
+      pegadinha: "A exigência de especificar as disposições pode parecer um limite de uma por reserva.",
+      conhecimento: "A convenção admite reserva a uma ou mais disposições específicas já na assinatura, se compatível com sua finalidade."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Capoeira como bem cultural e atividade de ensino",
+      dificuldade: 5,
+      raciocinio: "Distinga a liberdade de praticar capoeira da previsão sobre quem pode ensiná-la.",
+      enunciado: "Segundo o Estatuto da Igualdade Racial, o ensino da capoeira por mestres tradicionais em instituições privadas, ao contrário do ensino na rede pública, prescinde do reconhecimento público e formal desses mestres.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 20 protege a capoeira em todas as modalidades como bem cultural imaterial. O art. 22, § 2º, prevê o ensino por capoeiristas e mestres tradicionais reconhecidos pública e formalmente nas duas redes. A liberdade de exercício do § 1º não cria a dispensa alegada.",
+      pegadinha: "O livre exercício da atividade pode ser confundido com uma exceção para o ensino privado.",
+      conhecimento: "A previsão de ensino por capoeiristas e mestres tradicionais reconhecidos pública e formalmente alcança instituições públicas e privadas."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Diretrizes e objetivos da política de saúde",
+      dificuldade: 5,
+      raciocinio: "Compare a participação das lideranças no SUS com a formação política dessas lideranças.",
+      enunciado: "Segundo o Estatuto da Igualdade Racial, incluir a saúde da população negra na formação política de lideranças de movimentos sociais para o controle social do SUS é um dos objetivos da política de saúde dessa população.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 7º, I, do Estatuto orienta a ampliar a participação das lideranças na fiscalização do SUS pela sociedade. O art. 8º, V, trata do conteúdo da formação que as prepara para essa tarefa. Incluir o tema nessa formação é um dos objetivos da política.",
+      pegadinha: "A mesma liderança aparece nas duas listas com funções diferentes.",
+      conhecimento: "Ampliar a participação das lideranças é diretriz, e incluir o tema na formação política delas é objetivo."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Auditoria em contratação de publicidade",
+      dificuldade: 5,
+      raciocinio: "Diferencie o que deve constar da contratação da providência de controle que a autoridade pode solicitar.",
+      enunciado: "Na contratação de consultoria para campanha publicitária, o Estatuto da Igualdade Racial obriga a autarquia federal contratante a requerer auditoria sobre a igualdade de oportunidades na equipe.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 46, § 1º, exige que as especificações da contratação prevejam igualdade de oportunidades. Pelo § 3º, a autoridade pode pedir auditoria se a considerar necessária. A obrigação de incluir a regra no contrato não torna obrigatória essa verificação.",
+      pegadinha: "Uma exigência da contratação foi estendida ao modo de fiscalizar seu cumprimento.",
+      conhecimento: "A auditoria federal sobre igualdade de oportunidades na equipe publicitária pode ser solicitada a critério da autoridade contratante."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Assistência rural e regularização fundiária urbana",
+      dificuldade: 5,
+      raciocinio: "Compare a assistência prevista na política agrícola com a que integra o direito à moradia urbana.",
+      enunciado: "O Estatuto da Igualdade Racial prevê expressamente assistência técnica e jurídica tanto para a regularização fundiária da moradia urbana quanto para as atividades produtivas dos quilombolas no âmbito da política agrícola.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 35, parágrafo único, inclui assistência técnica e jurídica para regularizar a moradia urbana. Já o art. 33 prevê para os quilombolas assistência técnica, tratamento diferenciado e financiamento público especial. A lista agrícola não menciona assistência jurídica.",
+      pegadinha: "O apoio técnico aparece nas duas áreas, mas a regra urbana inclui outra forma de assistência.",
+      conhecimento: "O Estatuto prevê assistência técnica nas duas políticas e menciona expressamente a jurídica para regularizar a moradia urbana."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Proporcionalidade de gênero na educação e no trabalho",
+      dificuldade: 5,
+      raciocinio: "Procure o mesmo critério de distribuição de oportunidades nas duas áreas.",
+      enunciado: "O Estatuto da Igualdade Racial prevê proporcionalidade de gênero entre os beneficiários das ações de igualdade no trabalho e dos programas de extensão que aproximem jovens negros de tecnologias avançadas.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 13, III, prevê esse critério para os programas de extensão que o Executivo federal deve incentivar. O art. 39, § 4º, aplica o mesmo princípio às ações de igualdade no trabalho. Nos dois casos, a proporção diz respeito às pessoas beneficiadas.",
+      pegadinha: "O critério previsto para o emprego também aparece em um programa educacional específico.",
+      conhecimento: "A proporcionalidade de gênero alcança as ações de igualdade no trabalho e a extensão voltada ao acesso de jovens negros a tecnologias avançadas."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Coordenação do Sinapir e fórum intergovernamental",
+      dificuldade: 5,
+      raciocinio: "Veja se a existência do fórum condiciona o exercício da competência de coordenação.",
+      enunciado: "A coordenação do Sinapir pelo órgão nacional responsável pela política de igualdade étnica independe da criação do fórum intergovernamental previsto no Estatuto da Igualdade Racial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 49, § 1º, atribui a coordenação do sistema ao órgão nacional responsável pela política. O § 2º autoriza o Executivo federal a criar o fórum para integrar essa política às ações estaduais e municipais. O órgão já tem a competência mesmo sem o fórum.",
+      pegadinha: "O fórum e o sistema têm o mesmo órgão coordenador, o que pode sugerir dependência entre eles.",
+      conhecimento: "A coordenação do Sinapir cabe ao órgão nacional responsável pela política de igualdade étnica, independentemente da criação do fórum."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Doações internacionais e orçamentos autorizados",
+      dificuldade: 5,
+      raciocinio: "Identifique os orçamentos em que podem constar doações de fundos internacionais.",
+      enunciado: "Para financiar as ações do Estatuto da Igualdade Racial, as doações voluntárias de fundos internacionais podem ser consignadas no orçamento fiscal da União, com exclusão do orçamento da seguridade social.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 1,
+      ordemFixa: true,
+      explicacao: "O art. 57, IV, admite doações voluntárias de fundos nacionais ou internacionais. O início do artigo permite registrar esses recursos tanto no orçamento fiscal quanto no da seguridade social. A origem externa do dinheiro não restringe essa escolha.",
+      pegadinha: "A origem internacional do recurso pode sugerir uma limitação orçamentária.",
+      conhecimento: "Doações voluntárias de fundos internacionais podem constar dos orçamentos fiscal e da seguridade social para financiar as ações do Estatuto."
+    },
+    {
+      topico: "Estatuto da Igualdade Racial",
+      subassunto: "Custeio de atividades sociais de matriz africana",
+      dificuldade: 5,
+      raciocinio: "Verifique quem pode contribuir e a destinação admitida para o dinheiro.",
+      enunciado: "A coleta de contribuições de pessoas jurídicas de direito privado para manter atividades sociais de uma religião de matriz africana integra a liberdade de crença protegida pelo Estatuto da Igualdade Racial.",
+      alternativas: [
+        "Certo",
+        "Errado"
+      ],
+      correta: 0,
+      ordemFixa: true,
+      explicacao: "O art. 24, VI, permite recolher contribuições de pessoas físicas e de pessoas jurídicas privadas, como associações. O dinheiro pode sustentar tanto as atividades de culto quanto as sociais da religião. A finalidade indicada está entre as previstas.",
+      pegadinha: "A referência à liberdade de culto pode sugerir que as doações devam custear cerimônias.",
+      conhecimento: "A liberdade de crença abrange contribuições privadas para as atividades religiosas e sociais das religiões de matriz africana."
     }
   ],
 };
