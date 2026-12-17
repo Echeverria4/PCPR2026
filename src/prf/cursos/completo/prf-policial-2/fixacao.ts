@@ -3683,7 +3683,9 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-penal-geral-02-09",
   "fx-penal-geral-02-10",
   "fx-penal-geral-02-11",
-  "fx-penal-geral-02-12"
+  "fx-penal-geral-02-12",
+  "-ce-pol-penal-02-05-2",
+  "-fx-penal-geral-02-12"
  ],
  "penal-geral-03": [
   "pol-penal-03-01",
@@ -3914,7 +3916,13 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-03-09",
   "fx-proc-03-10",
   "fx-proc-03-11",
-  "fx-proc-03-12"
+  "fx-proc-03-12",
+  "-pol-pcal21-esc-esp-i94",
+  "-pol-pcal21-esc-esp-i95",
+  "-pol-pcal21-esc-esp-i99",
+  "-ce-pol-proc-04-02-1",
+  "-pol-pcdf21-esp-esp-i73",
+  "-pol-pcal21-esc-esp-i93"
  ],
  "proc-04": [
   "pol-proc-04-02",
@@ -3932,7 +3940,9 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-04-09",
   "fx-proc-04-10",
   "fx-proc-04-11",
-  "fx-proc-04-12"
+  "fx-proc-04-12",
+  "-pol-pcdf21-esp-esp-i73",
+  "-pol-pcal21-esc-esp-i93"
  ],
  "proc-05": [
   "pol-proc-04-11",
@@ -3948,7 +3958,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-05-09",
   "fx-proc-05-10",
   "fx-proc-05-11",
-  "fx-proc-05-12"
+  "fx-proc-05-12",
+  "-ce-pol-proc-01-13-1"
  ],
  "proc-06": [
   "pol-proc-01-12",
@@ -4017,7 +4028,15 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-08-09",
   "fx-proc-08-10",
   "fx-proc-08-11",
-  "fx-proc-08-12"
+  "fx-proc-08-12",
+  "-ce-pol-proc-03-07-1",
+  "-ce-pol-proc-04-04-1",
+  "-pol-pmal21-1-esp-i108",
+  "-ce-pol-proc-04-05-1",
+  "-ce-pol-proc-03-13-1",
+  "-pol-pcal21-esc-esp-i100",
+  "-pol-pcal21-ag-esp-i104",
+  "-pol-seris21-p-esp-i82"
  ],
  "proc-x01": [
   "pol-proc-04-01",
@@ -4102,7 +4121,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-x02-09",
   "fx-proc-x02-10",
   "fx-proc-x02-11",
-  "fx-proc-x02-12"
+  "fx-proc-x02-12",
+  "-pol-seris21-p-esp-i84"
  ],
  "proc-x03": [
   "pol-proc-04-02",
@@ -4140,7 +4160,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-x03-09",
   "fx-proc-x03-10",
   "fx-proc-x03-11",
-  "fx-proc-x03-12"
+  "fx-proc-x03-12",
+  "-ce-pol-proc-04-11-1",
+  "-pol-pcdf21-esp-esp-i73",
+  "-pol-pcal21-esc-esp-i93"
  ],
  "proc-x04": [
   "pol-proc-03-01",
@@ -4167,7 +4190,10 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-x04-09",
   "fx-proc-x04-10",
   "fx-proc-x04-11",
-  "fx-proc-x04-12"
+  "fx-proc-x04-12",
+  "-ce-cmp-pcpr-ti-317-1",
+  "-ce-cmp-pcpr-ti-318-1",
+  "-ce-cmp-pcpr-ti-350-1"
  ],
  "pt-02": [
   "cmp-adm-prf-pt-008",
