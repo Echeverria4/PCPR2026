@@ -1,34 +1,11 @@
+import { NOMES } from "./nomes";
+import { PROVAS_POLICIAS } from "./policias";
 import { montarItens, type ProvaAnterior } from "./tipos";
 
 export type { ItemProva, ProvaAnterior, Idioma } from "./tipos";
 
-const NOMES: Record<string, string> = {
-  pt: "Língua Portuguesa",
-  rlm: "Raciocínio Lógico-Matemático",
-  info: "Informática",
-  fisica: "Física",
-  etica: "Ética no Serviço Público",
-  geopolitica: "Geopolítica",
-  ingles: "Inglês",
-  espanhol: "Espanhol",
-  transito: "Legislação de Trânsito",
-  adm: "Direito Administrativo",
-  carreira: "Carreira PRF",
-  con: "Direito Constitucional",
-  penal: "Direito Penal",
-  proc: "Processo Penal",
-  especial: "Legislação Especial",
-  dh: "Direitos Humanos",
-  estat: "Estatística",
-  contab: "Contabilidade",
-  atualidades: "Atualidades",
-  admgeral: "Administração",
-  economia: "Economia",
-  civil: "Direito Civil",
-};
-
 /** Cada prova carrega só quando aberta (arquivo próprio, fora do pacote inicial). */
-export const PROVAS_ANTERIORES: ProvaAnterior[] = [
+const PROVAS_PRF_PF: ProvaAnterior[] = [
   {
     id: "prf2021",
     titulo: "PRF 2021",
@@ -261,3 +238,11 @@ export const PROVAS_ANTERIORES: ProvaAnterior[] = [
       ),
   },
 ];
+
+/** Como as provas aparecem na tela: um grupo por vez. */
+export const GRUPOS_DE_PROVAS: { nome: string; provas: ProvaAnterior[] }[] = [
+  { nome: "PRF e Polícia Federal", provas: PROVAS_PRF_PF },
+  { nome: "Polícias Civis, Militares e Penais", provas: PROVAS_POLICIAS },
+].filter((g) => g.provas.length > 0);
+
+export const PROVAS_ANTERIORES: ProvaAnterior[] = GRUPOS_DE_PROVAS.flatMap((g) => g.provas);

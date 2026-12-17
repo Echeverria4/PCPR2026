@@ -2,6 +2,7 @@ import { Emoji } from "../icones/Emoji";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import CanetaPrf from "../prf/caneta/CanetaPrf";
 import {
+  GRUPOS_DE_PROVAS,
   PROVAS_ANTERIORES,
   type Idioma,
   type ItemProva,
@@ -290,31 +291,36 @@ export default function ProvasAnteriores() {
         Provas reais, inteiras, com o gabarito definitivo da banca. Ficam à parte do treino: a nota é só sua e não muda
         o progresso dos cursos.
       </p>
-      <ul className="cx-provas-lista">
-        {PROVAS_ANTERIORES.map((p) => {
-          const ultima = historico.find((h) => h.prova === p.id);
-          const andamento = lerProvaSalva(chaveDe(p.id));
-          return (
-            <li key={p.id}>
-              <button type="button" className="cx-card cx-provas-item" onClick={() => setAbertaId(p.id)}>
-                <span className="cx-provas-titulo">{p.titulo}</span>
-                <span className="cx-provas-sub">
-                  {p.banca} · {p.subtitulo}
-                </span>
-                <span className="cx-provas-estado">
-                  {andamento
-                    ? "Em andamento"
-                    : ultima
-                      ? multipla(p)
-                        ? `Última nota: ${ultima.certas} de ${ultima.total}`
-                        : `Última nota: ${ultima.liquida} pts de ${ultima.total}`
-                      : "Ainda não feita"}
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
+      {GRUPOS_DE_PROVAS.map((g) => (
+        <section key={g.nome} className="cx-provas-grupo" aria-label={g.nome}>
+          {GRUPOS_DE_PROVAS.length > 1 && <h2 className="cx-prova-sub">{g.nome}</h2>}
+          <ul className="cx-provas-lista">
+            {g.provas.map((p) => {
+              const ultima = historico.find((h) => h.prova === p.id);
+              const andamento = lerProvaSalva(chaveDe(p.id));
+              return (
+                <li key={p.id}>
+                  <button type="button" className="cx-card cx-provas-item" onClick={() => setAbertaId(p.id)}>
+                    <span className="cx-provas-titulo">{p.titulo}</span>
+                    <span className="cx-provas-sub">
+                      {p.banca} · {p.subtitulo}
+                    </span>
+                    <span className="cx-provas-estado">
+                      {andamento
+                        ? "Em andamento"
+                        : ultima
+                          ? multipla(p)
+                            ? `Última nota: ${ultima.certas} de ${ultima.total}`
+                            : `Última nota: ${ultima.liquida} pts de ${ultima.total}`
+                          : "Ainda não feita"}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
       <p className="cx-card-nota">Novas provas entram aos poucos, uma por vez.</p>
     </div>
   );
