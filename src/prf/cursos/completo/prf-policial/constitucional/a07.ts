@@ -177,18 +177,18 @@ export const AULA: AulaEscrita = {
       {
         parte: "11. Perda e suspensão (art. 15)",
         termo: "Perda e suspensão",
-        faz: "A cassação é proibida. O art. 15 lista os únicos casos, como a condenação criminal definitiva e a improbidade. Texto: é vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de: I) cancelamento da naturalização por sentença transitada em julgado; II) incapacidade civil absoluta; III) condenação criminal transitada em julgado, enquanto durarem seus efeitos; IV) recusa de cumprir obrigação a todos imposta ou prestação alternativa (art. 5º, VIII); V) improbidade administrativa (art. 37, § 4º).",
+        faz: "A cassação é proibida. O art. 15 lista os únicos casos, como a condenação criminal definitiva e a improbidade. Texto: é vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de: I) cancelamento da naturalização por sentença transitada em julgado; II) incapacidade civil absoluta; III) condenação criminal transitada em julgado, enquanto durarem seus efeitos; III-A) prisão provisória, durante o período de recolhimento (EC 142/2026); IV) recusa de cumprir obrigação a todos imposta ou prestação alternativa (art. 5º, VIII); V) improbidade administrativa (art. 37, § 4º).",
         pista: "A proibição de cassação é uma resposta da CF à ditadura anterior.",
       },
       {
         termo: "Diferença entre perda e suspensão",
         faz: "A CF não diz qual caso é perda e qual é suspensão. Para a doutrina: a perda é por prazo indeterminado e a volta dos direitos não é automática; a suspensão pode ter prazo determinado ou não, e a volta é automática quando a causa acaba.",
-        pista: "Para a maior parte da doutrina, há perda nos incisos I (cancelamento da naturalização) e IV (recusa de obrigação); nos demais (II, III e V), suspensão.",
+        pista: "Para a maior parte da doutrina, há perda nos incisos I (cancelamento da naturalização) e IV (recusa de obrigação); nos demais (II, III, III-A e V), suspensão.",
       },
       {
         termo: "Condenação criminal e prisão",
         faz: "Com a condenação criminal transitada em julgado, a suspensão dos direitos políticos é imediata e leva à perda imediata do mandato. A regra é autoaplicável: não depende de lei (RMS 22.470).",
-        pista: "Prisão sem condenação definitiva (em flagrante, temporária, preventiva, ou aguardando recurso) não suspende direitos políticos: o preso provisório pode votar. Exceção à perda automática do mandato: deputado e senador, cuja perda é decidida pela própria Casa, por maioria absoluta, por provocação da Mesa ou de partido com representação no Congresso, com ampla defesa (art. 55, § 2º).",
+        pista: "Mudou em 3/12/2026: pela EC 142 (art. 15, III-A), a prisão provisória também suspende os direitos políticos, mas só durante o recolhimento; solta, a pessoa volta a exercê-los. Antes, o preso provisório podia votar, e questões antigas cobram isso. Exceção à perda automática do mandato: deputado e senador, cuja perda é decidida pela própria Casa, por maioria absoluta, por provocação da Mesa ou de partido com representação no Congresso, com ampla defesa (art. 55, § 2º).",
       },
       {
         termo: "Improbidade e incapacidade",
@@ -208,7 +208,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "O analfabeto vota, mas não pode ser votado. O prazo da impugnação corre da diplomação, e não da posse. Outras pegadinhas: o voto facultativo é para maiores de 70 (não 60); a obrigatoriedade do voto é a única característica que não é cláusula pétrea; plebiscito é antes e referendo é depois; o Brasil não tem recall; inelegibilidade absoluta só a CF cria, e a relativa também pode vir de lei complementar; a desincompatibilização não vale para a reeleição; parente de deputado ou senador não fica inelegível; divórcio no mandato não afasta a reflexa, mas a morte do titular afasta; a impugnação corre em segredo de justiça na Justiça Eleitoral; cassação de direitos políticos é proibida; improbidade suspende (não faz perder) os direitos políticos; prisão provisória não suspende; a lei eleitoral vale na publicação e só se aplica à eleição depois de um ano.",
+      "O analfabeto vota, mas não pode ser votado. O prazo da impugnação corre da diplomação, e não da posse. Outras pegadinhas: o voto facultativo é para maiores de 70 (não 60); a obrigatoriedade do voto é a única característica que não é cláusula pétrea; plebiscito é antes e referendo é depois; o Brasil não tem recall; inelegibilidade absoluta só a CF cria, e a relativa também pode vir de lei complementar; a desincompatibilização não vale para a reeleição; parente de deputado ou senador não fica inelegível; divórcio no mandato não afasta a reflexa, mas a morte do titular afasta; a impugnação corre em segredo de justiça na Justiça Eleitoral; cassação de direitos políticos é proibida; improbidade suspende (não faz perder) os direitos políticos; desde a EC 142/2026, a prisão provisória também suspende, só durante o recolhimento; a lei eleitoral vale na publicação e só se aplica à eleição depois de um ano.",
   },
   questoes: [
     {

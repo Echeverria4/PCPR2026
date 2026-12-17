@@ -6,14 +6,14 @@ export const MAPAS_CARREIRA: MapaAula[] = [
     centro: { titulo: "Carreira na PRF", emoji: "🚓", sub: "Leis 9.654 e 12.855" },
     ramos: [
       { rotulo: "História", emoji: "📅", cor: "azul", folhas: ["**1928**: Polícia de Estradas", "24 de julho: **Dia da PRF**", "**1988**: entra no art. 144"] },
-      { rotulo: "Constituição", emoji: "📜", cor: "verde", folhas: ["Órgão **permanente** da União", "Patrulhamento **ostensivo**", "Remuneração por **subsídio**"] },
+      { rotulo: "Constituição", emoji: "📜", cor: "verde", folhas: ["Órgão **permanente** da União", "Rodovias, **ferrovias** e **hidrovias** federais", "Remuneração por **subsídio**"] },
       { rotulo: "Ostensivo", emoji: "👀", cor: "ouro", folhas: ["Farda e viatura **caracterizada**", "Presença que **previne**", "Não é polícia **judiciária**"] },
       { rotulo: "Classes", emoji: "📶", cor: "roxo", folhas: ["Terceira, Segunda, Primeira, **Especial**", "Cargo de nível **superior**", "Atribuições se **somam**"] },
       { rotulo: "Ingresso e lotação", emoji: "🎓", cor: "laranja", folhas: ["Concurso em **duas fases**", "Curso de formação **eliminatório**", "1ª lotação: de preferência **3 anos**", "**40 horas**, dedicação exclusiva"] },
       { rotulo: "Fronteira", emoji: "🗺️", cor: "rosa", folhas: ["**R$ 91** por dia trabalhado", "Sem imposto de **renda**", "Com diária: paga a **maior**"] },
     ],
     macete: "Internacional, só na Classe Especial; cada classe também faz o que a de baixo faz.",
-    cuidado: "A PEC 18/2025, aprovada no Senado em 3/11/2026, amplia a atuação da PRF, mas até a promulgação vale o texto atual do art. 144, § 2º.",
+    cuidado: "Desde 3/12/2026 (EC 142), a PRF policia também ferrovias e hidrovias federais. Prova antiga cobra só rodovias.",
   },
   {
     aula: "carreira-02",

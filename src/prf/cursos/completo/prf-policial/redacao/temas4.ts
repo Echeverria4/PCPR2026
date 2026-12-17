@@ -60,7 +60,7 @@ export const TEMAS_4: TemaPrf[] = [
   {
     n: 11,
     bloco: 4,
-    recorte: "A PRF em ferrovias e hidrovias (PEC 18/2025)",
+    recorte: "A PRF em ferrovias e hidrovias (EC 142/2026)",
     contexto:
       "Em 3/11/2026, o Senado aprovou em dois turnos, por 75 votos a 0, a PEC 18/2025, a PEC da Segurança Pública, que, entre outros pontos, estende a atuação da PRF às ferrovias e hidrovias federais. O Congresso promulgou o texto em 3/12/2026, como Emenda Constitucional 142/2026; antes dela, o art. 144, § 2º, da Constituição destinava a PRF só ao patrulhamento ostensivo das rodovias federais.",
     tema: "A ampliação da atuação da Polícia Rodoviária Federal para ferrovias e hidrovias federais.",
@@ -71,15 +71,15 @@ export const TEMAS_4: TemaPrf[] = [
     ],
     nota: "Situação em 13/12/2026: a PEC 18/2025 foi promulgada pelo Congresso em 3/12/2026 como Emenda Constitucional 142/2026. A PRF continua com o mesmo nome e passa a atuar também nas ferrovias e hidrovias federais, com início previsto para 2027. Antes da prova, confira no site do Planalto o texto final do art. 144.",
     paragrafos: [
-      "O transporte de pessoas e de mercadorias no Brasil depende das rodovias, **mas** ferrovias e hidrovias ganham cada vez mais importância. A PEC 18/2025, aprovada pelo Senado, estende a atuação da Polícia Rodoviária Federal a esses meios de transporte. **Diante disso**, a proposta deve ser analisada a partir dos motivos que a justificam, dos desafios que impõe e da cooperação entre os órgãos.",
+      "O transporte de pessoas e de mercadorias no Brasil depende das rodovias, **mas** ferrovias e hidrovias ganham cada vez mais importância. A Emenda Constitucional 142/2026 estendeu a atuação da Polícia Rodoviária Federal a esses meios de transporte. **Diante disso**, a mudança deve ser analisada a partir dos motivos que a justificam, dos desafios que impõe e da cooperação entre os órgãos.",
       "**Em primeiro lugar**, o crime organizado se adapta à fiscalização. Quando o controle nas rodovias se intensifica, drogas, armas e contrabando tendem a buscar caminhos menos vigiados, como rios e ferrovias de carga. **Assim**, a falta de patrulhamento ostensivo regular nesses meios cria espaços que os criminosos exploram, **o que** justifica ampliar a presença do Estado.",
       "**Além disso**, a nova atuação traz desafios consideráveis. Patrulhar um rio ou uma linha férrea exige embarcações, equipamentos e técnicas muito diferentes das usadas nas estradas. **Por isso**, será preciso ampliar o efetivo, criar treinamento específico e investir em estrutura, **sob pena de** a PRF assumir novas tarefas sem condições de cumpri-las e enfraquecer o próprio patrulhamento das rodovias.",
       "**Por fim**, a ampliação só será eficiente com uma divisão clara de tarefas. Hoje, a Polícia Federal exerce a polícia judiciária da União e a polícia marítima, aeroportuária e de fronteiras; a Marinha cuida da segurança da navegação; e a Receita Federal, do controle aduaneiro. **Dessa forma**, a PRF deve somar o patrulhamento ostensivo, **em cooperação** com esses órgãos, para evitar conflitos e lacunas.",
       "**Portanto**, levar a PRF às ferrovias e hidrovias federais pode fechar caminhos hoje pouco vigiados. **Contudo**, a medida só cumprirá seu objetivo com efetivo, treinamento e equipamentos adequados e com uma cooperação bem definida entre os órgãos federais.",
     ],
     repertorio: [
-      "Art. 144, § 2º, da Constituição (texto em vigor): a PRF faz o patrulhamento ostensivo das rodovias federais.",
-      "Art. 144, § 3º, da Constituição (texto em vigor): a polícia ferroviária federal, destinada ao patrulhamento ostensivo das ferrovias federais.",
+      "Art. 144, § 2º, da Constituição (redação da EC 142/2026): a PRF exerce o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
+      "Art. 144, § 3º, da Constituição: tratava da polícia ferroviária federal e foi revogado pela EC 142/2026, que passou as ferrovias federais para a PRF.",
       "Art. 144, § 1º, III e IV, da Constituição: a PF exerce a polícia marítima, aeroportuária e de fronteiras e, com exclusividade, a polícia judiciária da União.",
       "Lei Complementar 97/1999: entre as atribuições subsidiárias da Marinha, a segurança da navegação aquaviária.",
       "Art. 237 da Constituição: a fiscalização e o controle do comércio exterior cabem ao Ministério da Fazenda (Receita Federal).",

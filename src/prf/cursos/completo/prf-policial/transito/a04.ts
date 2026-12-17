@@ -423,7 +423,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Base na Constituição",
-        faz: "O art. 144, § 2º, da Constituição dá à PRF o patrulhamento ostensivo das rodovias federais. É órgão permanente, mantido pela União e estruturado em carreira.",
+        faz: "O art. 144, § 2º, da Constituição dá à PRF o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (redação da EC 142/2026). É órgão permanente, mantido pela União e estruturado em carreira.",
       },
       {
         termo: "Local da infração",
@@ -486,7 +486,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Ferrovias",
-        faz: "Ferrovias são da Polícia Ferroviária Federal (art. 144, § 3º, da Constituição), que não integra o SNT.",
+        faz: "Desde a EC 142/2026, o policiamento ostensivo das ferrovias e hidrovias federais também é da PRF (art. 144, § 2º, da Constituição). O CTB não mudou: as competências do art. 20 continuam valendo no âmbito das rodovias e estradas federais.",
       },
       {
         parte: "15. Órgãos rodoviários",

@@ -99,7 +99,7 @@ export const BLOCOS_REDACAO: { n: 1 | 2 | 3 | 4 | 5 | 6; titulo: string; descric
   {
     n: 4,
     titulo: "A nova PRF: rodovias, ferrovias e hidrovias",
-    descricao: "PEC 18/2025: a ampliação da PRF, os rios de fronteira, os crimes contra a ferrovia e a integração com os estados.",
+    descricao: "EC 142/2026 (PEC da Segurança Pública): a ampliação da PRF, os rios de fronteira, os crimes contra a ferrovia e a integração com os estados.",
   },
   {
     n: 5,
@@ -248,7 +248,7 @@ export const GUIA: SecaoGuiada[] = [
         ramos: [
           ramoRepertorio(
             "Art. 144, § 2º, da Constituição",
-            "A PRF é órgão permanente da União, estruturado em carreira, que faz o patrulhamento ostensivo das rodovias federais.",
+            "A PRF é órgão permanente da União, estruturado em carreira, que faz o policiamento ostensivo das rodovias, ferrovias e hidrovias federais (EC 142/2026).",
             "qualquer tema sobre a PRF",
           ),
           ramoRepertorio(

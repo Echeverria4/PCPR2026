@@ -29,6 +29,7 @@ import { QUESTOES_CE } from "./ce";
 import { QUESTOES_FX } from "./fx";
 import { QUESTOES_ENVIADAS } from "./enviadas";
 import { comTopicoUnico } from "./topicos";
+import { comLeiNova } from "./leiNova";
 import { QUESTOES_DEPEN20 } from "./treino/depen20";
 import { QUESTOES_PCSE21 } from "./treino/pcse21";
 import { QUESTOES_PCAL21 } from "./treino/pcal21";
@@ -106,7 +107,7 @@ function soCertoErrado(banco: BancoCurso): BancoCurso {
     const m = /^ce-(.+)-\d+$/.exec(q.id);
     if (m) trocadas.add(m[1]);
   }
-  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)).map(umItemSo).map(comTopicoUnico) };
+  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)).map(umItemSo).map(comTopicoUnico).map(comLeiNova) };
 }
 
 /** Cada matéria entra aqui quando o lote dela fica pronto. */

@@ -105,7 +105,7 @@ export const AULA: AulaEscrita = {
         parte: "6. Composição do Susp",
         termo: "Órgão central",
         faz: "O Susp tem como órgão central o Ministério da Segurança Pública e é integrado pelos órgãos do art. 144 da Constituição, pelos agentes penitenciários, pelas guardas municipais e pelos demais integrantes estratégicos e operacionais, que atuam de forma cooperativa, sistêmica e harmônica, nos limites das suas competências (art. 9º).",
-        pista: "A lei ainda fala em “Ministério Extraordinário da Segurança Pública”. Hoje a pasta é o Ministério da Justiça e Segurança Pública.",
+        pista: "A lei ainda fala em “Ministério Extraordinário da Segurança Pública”. Hoje a pasta é o Ministério da Justiça e Segurança Pública. Desde a EC 142/2026, o Susp também está na Constituição: o art. 144-A manda os órgãos de segurança pública se articularem por meio dele, em regime de cooperação federativa.",
       },
       {
         termo: "Integrantes estratégicos",
@@ -199,7 +199,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "O texto da lei ainda chama o órgão central de “Ministério Extraordinário da Segurança Pública”, mas hoje a área está no Ministério da Justiça e Segurança Pública. Mudanças posteriores ao material: exames de saúde e toxicológico no ingresso (art. 4º-A, Lei 14.751/2023), polícia legislativa no Susp (Lei 14.531/2023) e dados de violência contra a mulher no Sinesp (Lei 14.899/2024). Se a PEC 18/2025 (PEC da Segurança Pública) for promulgada, confira as mudanças no art. 144 da Constituição.",
+      "O texto da lei ainda chama o órgão central de “Ministério Extraordinário da Segurança Pública”, mas hoje a área está no Ministério da Justiça e Segurança Pública. Mudanças posteriores ao material: exames de saúde e toxicológico no ingresso (art. 4º-A, Lei 14.751/2023), polícia legislativa no Susp (Lei 14.531/2023) e dados de violência contra a mulher no Sinesp (Lei 14.899/2024). A EC 142/2026 (PEC da Segurança Pública), de 3/12/2026, pôs o Susp na Constituição (art. 144-A), retirou a polícia ferroviária federal e incluiu as polícias municipais no art. 144. A Lei 13.675/2018 continua em vigor.",
   },
   questoes: [
     {

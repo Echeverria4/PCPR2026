@@ -171,6 +171,11 @@ export const AULA: AulaEscrita = {
         pista: "O estado de sítio depende de autorização prévia do Congresso. Suspender estado de defesa, estado de sítio ou intervenção não é do Presidente: é competência exclusiva do Congresso (art. 49, IV). O comando das Forças Armadas não é título honorífico: é comando real.",
       },
       {
+        termo: "Inteligência (art. 84, XXIX)",
+        faz: "Fixar a Política Nacional de Inteligência. Inciso novo, da EC 142/2026.",
+        pista: "Cada um com a sua parte: o Presidente fixa a política; o Congresso fiscaliza e controla a atividade de inteligência (art. 49, X-A, competência exclusiva); e legislar sobre normas gerais de inteligência é privativo da União (art. 22, XXXI). A mesma emenda permite ao Congresso sustar atos normativos do CNJ e do CNMP que exorbitem do poder regulamentar em segurança pública, direito penal, processual penal e penitenciário (art. 49, V-A).",
+      },
+      {
         parte: "10. Atribuições: nomeação de autoridades",
         termo: "Nomeações com e sem o Senado",
         faz: "XIV: nomear, após aprovação pelo Senado, os Ministros do STF e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do Banco Central e outros servidores, quando a lei determinar. XVI: nomear os magistrados, nos casos da CF, e o Advogado-Geral da União.",

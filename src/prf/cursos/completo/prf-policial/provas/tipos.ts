@@ -1,4 +1,5 @@
 import type { Question } from "../../../../../lib/types";
+import { comLeiNova } from "../leiNova";
 
 /**
  * Provas anteriores (13/11/26): provas reais de Certo/Errado, com o gabarito definitivo da banca, numa área à parte
@@ -50,7 +51,7 @@ const NOME_IDIOMA: Record<Idioma, string> = { ingles: "Inglês", espanhol: "Espa
 export function montarItens(c: Caderno, textos: string[], bruto: Bruto[]): ItemProva[] {
   return bruto.map(([numero, idioma, bloco, materia, topico, partes, item, gab, explicacao, aviso]) => {
     const sufixo = idioma ? `${idioma.slice(0, 3)}${numero}` : `i${String(numero).padStart(3, "0")}`;
-    return {
+    return comLeiNova<ItemProva>({
       id: `${c.prefixo}-${sufixo}`,
       materia,
       topico,
@@ -77,7 +78,7 @@ export function montarItens(c: Caderno, textos: string[], bruto: Bruto[]): ItemP
       },
       bloco: bloco - 1,
       ...(idioma ? { idioma } : {}),
-    };
+    });
   });
 }
 

@@ -374,10 +374,10 @@ export const AULA: AulaEscrita = {
       topico: "História e Constituição",
       subassunto: "Art. 144, § 2º",
       dificuldade: 4,
-      raciocinio: "O § 2º tem quatro qualidades do órgão e uma destinação, sempre “na forma da lei”.",
+      raciocinio: "O § 2º tem quatro qualidades do órgão e uma destinação, sempre “na forma da lei”. A EC 142/2026 ampliou essa destinação.",
       enunciado: "Segundo o art. 144, § 2º, da Constituição, a Polícia Rodoviária Federal é:",
       alternativas: [
-        "órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado, na forma da lei, ao patrulhamento ostensivo das rodovias federais",
+        "órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado, na forma da lei, ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais",
         "órgão transitório, mantido pela União até a criação de uma guarda nacional, destinado ao patrulhamento ostensivo das rodovias federais e estaduais",
         "órgão permanente, organizado pela União e mantido pelos Estados, destinado à apuração das infrações penais cometidas nas rodovias federais",
         "força auxiliar e reserva do Exército, estruturada em carreira e subordinada ao Governador do Estado onde estiver a rodovia federal patrulhada",
@@ -385,11 +385,11 @@ export const AULA: AulaEscrita = {
       ],
       correta: 0,
       explicacao:
-        "O § 2º do art. 144 diz que a PRF, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais. A extensão às ferrovias e hidrovias está na PEC 18/2025, que ainda não foi promulgada.",
+        "O § 2º do art. 144 diz que a PRF, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. Esse texto é da EC 142/2026.",
       explicacaoErradas:
         "A PRF não é “órgão transitório” nem patrulha rodovias “estaduais”. Ela não é “mantido pelos Estados” e não apura infrações penais como polícia judiciária. As polícias militares e os bombeiros militares é que são “força auxiliar e reserva do Exército” (§ 6º). A destinação é “na forma da lei”, e não “por norma do Contran”, e não inclui “policiamento judiciário”.",
       pegadinha: "Misturar o § 2º (PRF) com o § 6º (forças auxiliares) ou com a polícia judiciária.",
-      conhecimento: "O texto atual do § 2º vem da Emenda Constitucional 19/1998.",
+      conhecimento: "Até 3/12/2026, o § 2º falava só em patrulhamento ostensivo das rodovias federais; provas antigas cobram esse texto.",
     },
     {
       topico: "História e Constituição",
@@ -451,9 +451,9 @@ export const AULA: AulaEscrita = {
       ],
       correta: 3,
       explicacao:
-        "O caput do art. 144 diz que a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, por meio dos órgãos federais e estaduais listados nos incisos.",
+        "O caput do art. 144 diz que a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio. A EC 142/2026 acrescentou que ela é exercida em regime de cooperação federativa, com atuação integrada e descentralizada dos órgãos listados nos incisos.",
       explicacaoErradas:
-        "Não é “dever exclusivo da União”, nem dever “apenas dos Estados”. “Defesa da Pátria” e “garantia dos poderes constitucionais” são destinações das Forças Armadas (art. 142). A responsabilidade não é “só dos agentes policiais”, e o fim não é a “ordem tributária e econômica”. Não é exercida “apenas pelos órgãos policiais federais”: o art. 144 lista também polícias civis, militares, bombeiros e polícias penais.",
+        "Não é “dever exclusivo da União”, nem dever “apenas dos Estados”. “Defesa da Pátria” e “garantia dos poderes constitucionais” são destinações das Forças Armadas (art. 142). A responsabilidade não é “só dos agentes policiais”, e o fim não é a “ordem tributária e econômica”. Não é exercida “apenas pelos órgãos policiais federais”: o art. 144 lista também polícias civis, militares, bombeiros, polícias penais e, desde a EC 142/2026, polícias municipais.",
       pegadinha: "Esquecer que a segurança pública é também responsabilidade de todos.",
       conhecimento: "Incolumidade é a integridade das pessoas e do patrimônio.",
     },
@@ -494,7 +494,7 @@ export const AULA: AulaEscrita = {
       ],
       correta: 0,
       explicacao:
-        "Ostensivo é o policiamento que se mostra: farda, viatura caracterizada, presença visível que inibe a infração. É a destinação constitucional da PRF nas rodovias federais (art. 144, § 2º). A apuração de crimes, como polícia judiciária, cabe à polícia federal e às polícias civis.",
+        "Ostensivo é o policiamento que se mostra: farda, viatura caracterizada, presença visível que inibe a infração. É a destinação constitucional da PRF nas rodovias, ferrovias e hidrovias federais (art. 144, § 2º). A apuração de crimes, como polícia judiciária, cabe à polícia federal e às polícias civis.",
       explicacaoErradas:
         "Agir sem identificação é “policiamento velado”, o oposto do ostensivo. A PRF não é polícia judiciária, e o § 2º não lhe dá essa “atividade principal”. A PRF não lança tributos: “poder de polícia fiscal” não descreve a cena. O ostensivo não “só pode ser feito por militares”: a PRF é órgão civil e o exerce por força da Constituição.",
       pegadinha: "Confundir patrulhamento ostensivo com polícia judiciária.",

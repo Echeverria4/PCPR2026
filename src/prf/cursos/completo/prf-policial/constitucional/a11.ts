@@ -4,7 +4,7 @@ export const AULA: AulaEscrita = {
   aula: "con-11",
   resumo: {
     ideia:
-      "Em crises graves, a CF permite regimes de exceção com prazo, limite e controle. Fora disso, a defesa do país cabe às Forças Armadas e a segurança pública cabe aos órgãos do art. 144. São 14 blocos: sistema de crises e seus princípios, estado de defesa, prisão no estado de defesa, estado de sítio, medidas do sítio, controle dos estados de exceção, Forças Armadas, militares, segurança pública e cooperação federativa, rol e regras comuns do art. 144, polícias da União, polícias dos Estados, polícias do DF e polícias penais, e guardas municipais e segurança viária.",
+      "Em crises graves, a CF permite regimes de exceção com prazo, limite e controle. Fora disso, a defesa do país cabe às Forças Armadas e a segurança pública cabe aos órgãos do art. 144. São 14 blocos: sistema de crises e seus princípios, estado de defesa, prisão no estado de defesa, estado de sítio, medidas do sítio, controle dos estados de exceção, Forças Armadas, militares, segurança pública e cooperação federativa, rol e regras comuns do art. 144, polícias da União, polícias dos Estados, polícias do DF e polícias penais, e guardas, polícias municipais e segurança viária. O art. 144 está no texto da EC 142, de 3/12/2026.",
     itens: [
       {
         parte: "1. Sistema constitucional de crises",
@@ -89,7 +89,7 @@ export const AULA: AulaEscrita = {
         parte: "7. Forças Armadas",
         termo: "Forças Armadas",
         faz: "Marinha, Exército e Aeronáutica, sob autoridade do Presidente. Defendem a Pátria, os poderes e, por iniciativa de qualquer deles, a lei e a ordem. Art. 142: são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina. Missão central: defesa da Pátria e garantia dos poderes constitucionais. Função subsidiária: garantia da lei e da ordem, que depende da iniciativa de um dos poderes.",
-        pista: "O STF nega que sejam poder moderador. A CF também chama de permanentes: Defensoria Pública, Ministério Público, Polícia Federal, Polícia Rodoviária Federal e Polícia Ferroviária Federal.",
+        pista: "O STF nega que sejam poder moderador. A CF também chama de permanentes: Defensoria Pública, Ministério Público, Polícia Federal e Polícia Rodoviária Federal (a Polícia Ferroviária Federal saiu do texto com a EC 142/2026).",
       },
       {
         termo: "Sem poder moderador",
@@ -135,13 +135,28 @@ export const AULA: AulaEscrita = {
       {
         parte: "9. Segurança pública e cooperação federativa",
         termo: "Segurança pública",
-        faz: "Art. 144: é dever do Estado, direito e responsabilidade de todos, exercida para preservar a ordem pública e a incolumidade das pessoas e do patrimônio. A doutrina divide a polícia em: administrativa (preventiva ou ostensiva), que evita o crime; e judiciária (de investigação), que atua depois do crime.",
-        pista: "Para o STF (HC 68.928), o policiamento naval é atividade secundária e meramente administrativa da Marinha, sem natureza militar.",
+        faz: "Art. 144, com a redação da EC 142/2026: é dever do Estado, direito e responsabilidade de todos, exercida em regime de cooperação federativa, para preservar a ordem pública e a incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos órgãos do artigo. A doutrina divide a polícia em: administrativa (preventiva ou ostensiva), que evita o crime; e judiciária (de investigação), que atua depois do crime.",
+        pista: "O que a emenda somou ao caput: cooperação federativa e atuação integrada e descentralizada. Para o STF (HC 68.928), o policiamento naval é atividade secundária e meramente administrativa da Marinha, sem natureza militar.",
       },
       {
         termo: "Cooperação federativa",
         faz: "Lei 11.473/2007: a União pode firmar convênio com Estados e DF para atividades imprescindíveis à ordem pública (ex.: em greves da polícia estadual), com operações conjuntas, repasse de recursos e capacitação; e, pelo Ministério da Justiça, ceder servidores federais de cargos semelhantes, em caráter emergencial e provisório, sem ônus. Lei 13.675/2018: criou a Política Nacional de Segurança Pública e Defesa Social (PNSPDS) e o Sistema Único de Segurança Pública (SUSP), para atuação conjunta e integrada de União, Estados, DF e Municípios.",
         pista: "Força Nacional de Segurança Pública (Decreto 5.289/2004): programa de cooperação ao qual os Estados aderem voluntariamente. Atua em qualquer parte do território, a pedido expresso de Governador ou de Ministro de Estado; o emprego é episódico e planejado, e o Ministro da Justiça decide a oportunidade. É formada por policiais federais e de órgãos estaduais treinados pelo Ministério da Justiça.",
+      },
+      {
+        termo: "SUSP na Constituição (art. 144-A)",
+        faz: "A EC 142/2026 levou o SUSP, que já existia na Lei 13.675/2018, para dentro da CF. Diretrizes: I) força-tarefa entre governos ou instituições, com participação possível do Ministério Público; II) sistemas que conversam entre si (interoperabilidade); III) compartilhamento de informações; IV) atuação articulada entre órgãos federais, distritais, estaduais e municipais na troca de provas e informações.",
+        pista: "Os atos dos integrantes de força-tarefa valem em todo o território de sua atuação. Cargos de segurança pública e de inteligência pedem requisitos especiais, como pesquisa social e exame psicológico. O registro e o funcionamento do sistema ficam para a lei.",
+      },
+      {
+        termo: "Quem legisla e quem provê",
+        faz: "Depois da EC 142/2026: segurança pública e defesa social é matéria de competência concorrente (art. 24, XVII). Também é concorrente legislar sobre forças-tarefa e sobre organização, garantias, direitos e deveres das polícias e das guardas municipais (XVIII e XIX). É competência comum prover os meios para a segurança pública, criar os conselhos e fazer as políticas e os planos (art. 23, XIII a XV). Segue privativo da União legislar sobre a competência da PF e da PRF (art. 22, XXII).",
+        pista: "Não confunda: competência da PF e da PRF = privativa da União; segurança pública em geral = concorrente; meios, conselhos e planos = comum.",
+      },
+      {
+        termo: "Fundos, corregedorias e ouvidorias",
+        faz: "Art. 144, §§ 11 a 14: a União institui o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional e repassa 50% de cada um aos Estados e ao DF, como transferência obrigatória, sem precisar de convênio. A responsabilidade funcional dos policiais é apurada pelas corregedorias, com autonomia. As ouvidorias, também autônomas, cuidam da transparência e do controle social.",
+        pista: "A transferência obrigatória vai para Estados e DF: os Municípios não estão no § 12. No fundo penitenciário, os 50% excluem as despesas do órgão executivo da política penitenciária nacional.",
       },
       {
         termo: "STF: políticas públicas e taxa",
@@ -151,8 +166,8 @@ export const AULA: AulaEscrita = {
       {
         parte: "10. Rol e regras comuns do art. 144",
         termo: "Órgãos do art. 144",
-        faz: "I) Polícia Federal; II) Polícia Rodoviária Federal; III) Polícia Ferroviária Federal; IV) polícias civis; V) polícias militares e corpos de bombeiros militares; VI) polícias penais federal, estaduais e distrital (EC 104/2019).",
-        pista: "Tema controverso: em 2020 (ADI 2.575), o STF disse que o rol é taxativo e vincula Estados e DF; em 2021 (ADI 6.621), admitiu polícia científica estadual autônoma, desvinculada da polícia civil, flexibilizando a taxatividade. Em prova de 2022, o rol foi tratado como taxativo.",
+        faz: "I) Polícia Federal; II) Polícia Rodoviária Federal; III) revogado (era a Polícia Ferroviária Federal); IV) polícias civis; V) polícias militares e corpos de bombeiros militares; VI) polícias penais federal, estaduais e distrital (EC 104/2019); VII) polícias municipais (EC 142/2026).",
+        pista: "Guardas municipais e agentes de trânsito aparecem em parágrafos (§§ 8º e 10), e não nos incisos. Tema controverso: em 2020 (ADI 2.575), o STF disse que o rol é taxativo e vincula Estados e DF; em 2021 (ADI 6.621), admitiu polícia científica estadual autônoma. Prova feita antes de dezembro de 2026 ainda traz a Polícia Ferroviária Federal.",
       },
       {
         termo: "Regras comuns das carreiras policiais",
@@ -160,21 +175,36 @@ export const AULA: AulaEscrita = {
         pista: "Para o STF, é legítimo exigir idoneidade moral para ingresso nas carreiras de segurança pública: quem responde ou respondeu a processo criminal pode ter a conduta avaliada, por cautela com a moralidade, sem que se discuta culpa ou inocência.",
       },
       {
+        termo: "Competências comuns das polícias",
+        faz: "Art. 144, § 15 (EC 142/2026). São de todos os órgãos de segurança pública, na forma da lei: I) mandar o registro das infrações de menor potencial ofensivo direto ao Judiciário, por sistema eletrônico integrado; II) levar o preso em flagrante ou por mandado à autoridade de polícia judiciária; III) levar à autoridade quem descumpre medida cautelar penal, protetiva, disciplinar ou socioeducativa, ou comete falta grave.",
+        pista: "O registro direto ao Judiciário não impede a prisão em flagrante nem a apuração pela polícia judiciária. Ele vale só para infração de menor potencial ofensivo.",
+      },
+      {
         parte: "11. Polícias da União",
         termo: "Órgãos federais",
-        faz: "PF: polícia judiciária da União. PRF: patrulhamento ostensivo das rodovias federais. Polícia ferroviária: das ferrovias. A PF, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a: a) apurar infrações penais contra a ordem política e social ou contra bens, serviços e interesses da União, suas autarquias e empresas públicas, e outras infrações de repercussão interestadual ou internacional que exijam repressão uniforme; b) prevenir e reprimir o tráfico de drogas, o contrabando e o descaminho; c) exercer as funções de polícia marítima, aeroportuária e de fronteiras; d) exercer, com exclusividade, as funções de polícia judiciária da União.",
+        faz: "PF: polícia judiciária da União. PRF: policiamento ostensivo das rodovias, ferrovias e hidrovias federais. A PF, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a: a) apurar infrações penais contra a ordem política e social ou contra bens, serviços e interesses da União, inclusive o meio ambiente, suas autarquias e empresas públicas, e infrações de repercussão interestadual ou internacional que exijam repressão uniforme, como as de organizações criminosas e milícias privadas; b) prevenir e reprimir o tráfico de drogas, o contrabando e o descaminho; c) exercer as funções de polícia marítima, aeroportuária e de fronteiras; d) exercer, com exclusividade, as funções de polícia judiciária da União.",
         pista: "Pegadinhas: a PF não apura infração contra sociedade de economia mista; e não basta a repercussão interestadual ou internacional, é preciso exigir repressão uniforme. A exclusividade não impede a investigação do Ministério Público: só dá à PF a primazia entre as polícias da União.",
       },
       {
-        termo: "PRF e Polícia Ferroviária Federal",
-        faz: "Art. 144, §§ 2º e 3º: a Polícia Rodoviária Federal e a Polícia Ferroviária Federal são órgãos permanentes, organizados e mantidos pela União e estruturados em carreira, e se destinam, na forma da lei, ao patrulhamento ostensivo das rodovias federais e das ferrovias federais, respectivamente.",
-        pista: "Patrulhamento ostensivo é polícia administrativa (preventiva). A PRF não é polícia judiciária.",
+        termo: "PRF: o novo § 2º",
+        faz: "Art. 144, § 2º, com a redação da EC 142/2026: a Polícia Rodoviária Federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
+        pista: "Mudou a palavra e o alcance: saiu “patrulhamento ostensivo das rodovias federais”, entrou “policiamento ostensivo” de três vias: rodovias, ferrovias e hidrovias. Policiamento ostensivo é polícia administrativa (preventiva). A PRF não é polícia judiciária.",
+      },
+      {
+        termo: "PRF: emprego especial (§ 2º-A)",
+        faz: "A União pode autorizar ou determinar o emprego da PRF, nos termos da lei, para: I) policiamento ostensivo na proteção de bens, serviços e instalações federais e dos de interesse da União; II) auxílio aos órgãos de segurança estaduais ou distritais; III) cooperação com os órgãos do SUSP em calamidade pública ou desastre.",
+        pista: "O detalhe que a banca troca: o auxílio aos Estados e ao DF depende de requerimento do Governador. Bens sob administração militar ficam fora do inciso I.",
+      },
+      {
+        termo: "Fim da Polícia Ferroviária Federal",
+        faz: "A EC 142/2026 revogou o inciso III e o § 3º do art. 144. O policiamento das ferrovias federais passou para a PRF. Os profissionais de segurança ferroviária serão transferidos para quadros da PRF, na forma da lei.",
+        pista: "A transferência não é forçada: a emenda garante o direito de optar pelo cargo ou pela função atual (art. 3º).",
       },
       {
         parte: "12. Polícias dos Estados",
         termo: "Órgãos estaduais",
         faz: "Polícia civil investiga, polícia militar faz o ostensivo, bombeiros cuidam da defesa civil, polícia penal guarda os presídios. São organizadas e mantidas pelos Estados, mas seguem normas gerais da União sobre organização, efetivos, material bélico, garantias, convocação e mobilização das polícias militares e dos bombeiros militares (art. 22, XXI).",
-        pista: "No DF, a União organiza e mantém. Polícias militares e bombeiros militares são forças auxiliares e reserva do Exército e, com as polícias civis e penais estaduais e distrital, subordinam-se aos Governadores dos Estados, do DF e dos Territórios.",
+        pista: "No DF, a União organiza e mantém. Polícias militares e bombeiros militares são forças auxiliares e reserva do Exército e, com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo, subordinam-se aos Governadores dos Estados, do DF e dos Territórios.",
       },
       {
         termo: "Polícia civil",
@@ -194,14 +224,24 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Polícias penais",
-        faz: "A EC 104/2019 incluiu no art. 144 as polícias penais federal, estaduais e distrital, e transformou a carreira de agente penitenciário em carreira policial. São vinculadas ao órgão administrador do sistema penal do seu ente e cuidam da segurança dos estabelecimentos penais.",
+        faz: "A EC 104/2019 incluiu no art. 144 as polícias penais federal, estaduais e distrital, e transformou a carreira de agente penitenciário em carreira policial. Art. 144, § 5º-A, com a redação da EC 142/2026: são órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal do seu ente, e cuidam da custódia, da ordem e disciplina e da segurança dos estabelecimentos penais.",
         pista: "Nos Estados e no DF, subordinam-se ao Governador; a polícia penal do DF é organizada e mantida pela União. Os cargos só se preenchem por concurso público ou pela transformação dos cargos de agentes penitenciários e equivalentes: acaba o uso de agentes temporários.",
       },
       {
-        parte: "14. Guardas municipais e segurança viária",
+        termo: "Sistema de Políticas Penais e socioeducativo",
+        faz: "Art. 144-B (EC 142/2026): conjunto de órgãos, instituições e políticas voltados à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social dos apenados. Pela polícia penal, o Executivo de cada ente: aloca e transfere presos; exerce a polícia administrativa na execução penal; executa o regime disciplinar e aplica sanções administrativas; organiza visitas e atendimento jurídico e escolar; opera tecnologias de segurança.",
+        pista: "Art. 144, § 5º-B: aos órgãos do sistema socioeducativo dos Estados e do DF cabem a segurança e a gestão das unidades socioeducativas. Eles se subordinam ao Governador, mas não são polícia e não estão nos incisos do art. 144.",
+      },
+      {
+        parte: "14. Guardas, polícias municipais e segurança viária",
         termo: "Guardas municipais",
         faz: "Protegem bens, serviços e instalações do Município. O STF admite ações de segurança urbana, mas nunca investigação. Art. 144, § 8º: os Municípios poderão constituir guardas municipais, conforme dispuser a lei (basta lei ordinária, não precisa de lei complementar). Para o STF (Tema 656), é constitucional que façam ações de segurança urbana, inclusive policiamento ostensivo e comunitário, respeitando os demais órgãos do art. 144, sem nenhuma atividade de polícia judiciária e sob controle externo do Ministério Público.",
-        pista: "Natureza polêmica: formalmente, não estão nos incisos do art. 144. O STF já disse que exercem segurança pública e por isso não têm direito de greve; depois, negou a elas aposentadoria especial por risco, dizendo que não integram os órgãos de segurança; e, em 2023 (ADPF 995), afirmou que são órgão de segurança pública e integram o SUSP. Podem exercer poder de polícia de trânsito e aplicar multas, e o Município pode exigir regras de asseio (ex.: barba feita). As leis municipais seguem normas gerais do Congresso.",
+        pista: "Natureza polêmica: as guardas não estão nos incisos do art. 144 (quem entrou no inciso VII foi a polícia municipal). O STF já disse que exercem segurança pública e por isso não têm direito de greve; depois, negou a elas aposentadoria especial por risco, dizendo que não integram os órgãos de segurança; e, em 2023 (ADPF 995), afirmou que são órgão de segurança pública e integram o SUSP. Podem exercer poder de polícia de trânsito e aplicar multas, e o Município pode exigir regras de asseio (ex.: barba feita). As leis municipais seguem normas gerais do Congresso.",
+      },
+      {
+        termo: "Polícias municipais",
+        faz: "Art. 144, VII e § 8º-A (EC 142/2026): os Municípios poderão constituir polícia municipal, de natureza civil e organizada em carreira, para policiamento ostensivo e comunitário. O conselho estadual de segurança pública faz a acreditação periódica. O Município precisa: ter receita própria compatível; cumprir a lei das guardas, se já tiver guarda; formar o pessoal nos parâmetros nacionais; e ter feito a pactuação que integra o policiamento.",
+        pista: "Três limites: não pode haver, no mesmo Município, dois órgãos com atribuições sobrepostas; guardas e polícias municipais sofrem controle externo do Ministério Público (§ 8º-B); e o quadro só se preenche por concurso público ou pela transformação dos cargos das guardas que já cumprirem o § 8º-A. É faculdade (“poderão”), e não dever.",
       },
       {
         termo: "Segurança viária",
@@ -210,7 +250,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "A CF não pode ser emendada na vigência do estado de defesa ou de sítio. Outras pegadinhas: estado de defesa em locais restritos, 30 dias + uma prorrogação, aprovado depois pelo Congresso em 24 horas; estado de sítio com autorização prévia do Congresso Nacional (não só do Senado), por maioria absoluta, prorrogável várias vezes por até 30 dias, ou enquanto durar a guerra; os Conselhos são ouvidos antes, mas não vinculam; no estado de defesa, prisão pelo executor, até 10 dias sem juiz, nunca incomunicável; no sítio por comoção, só as medidas do art. 139; imunidades parlamentares só caem por 2/3 da Casa; Judiciário controla a legalidade, não o mérito; Forças Armadas não são poder moderador; garantia da lei e da ordem depende de iniciativa de um dos Poderes; militar: sem greve, sindicato ou filiação na ativa, mas pode ser candidato; HC contra punição disciplinar só quanto à legalidade; PF não apura crime contra sociedade de economia mista e exige repressão uniforme; PRF faz patrulhamento ostensivo das rodovias federais; polícia civil não apura crime militar; polícias do DF são organizadas e mantidas pela União; greve vedada a quem atua na segurança pública; guarda municipal por lei ordinária, sem polícia judiciária.",
+      "A CF não pode ser emendada na vigência do estado de defesa ou de sítio. Outras pegadinhas: estado de defesa em locais restritos, 30 dias + uma prorrogação, aprovado depois pelo Congresso em 24 horas; estado de sítio com autorização prévia do Congresso Nacional (não só do Senado), por maioria absoluta, prorrogável várias vezes por até 30 dias, ou enquanto durar a guerra; os Conselhos são ouvidos antes, mas não vinculam; no estado de defesa, prisão pelo executor, até 10 dias sem juiz, nunca incomunicável; no sítio por comoção, só as medidas do art. 139; imunidades parlamentares só caem por 2/3 da Casa; Judiciário controla a legalidade, não o mérito; Forças Armadas não são poder moderador; garantia da lei e da ordem depende de iniciativa de um dos Poderes; militar: sem greve, sindicato ou filiação na ativa, mas pode ser candidato; HC contra punição disciplinar só quanto à legalidade; PF não apura crime contra sociedade de economia mista e exige repressão uniforme; PRF faz policiamento ostensivo das rodovias, ferrovias e hidrovias federais (EC 142/2026), e só auxilia Estado ou DF quando o Governador requer; a Polícia Ferroviária Federal saiu do art. 144 e a polícia municipal entrou; polícia civil não apura crime militar; polícias do DF são organizadas e mantidas pela União; greve vedada a quem atua na segurança pública; guarda municipal por lei ordinária, sem polícia judiciária.",
   },
   questoes: [
     {
@@ -475,14 +515,14 @@ export const AULA: AulaEscrita = {
         "a PRF conduz o inquérito, pois o fato ocorreu em rodovia federal",
         "a PRF exerce a função de polícia judiciária da União nas rodovias",
         "a polícia civil investiga com exclusividade todo crime em rodovia",
-        "a PRF faz o patrulhamento, e a PF é a polícia judiciária da União",
-        "a PF faz o patrulhamento ostensivo das rodovias e das ferrovias federais",
+        "a PRF faz o policiamento ostensivo, e a PF é a polícia judiciária da União",
+        "a PF faz o policiamento ostensivo das rodovias e das ferrovias federais",
       ],
       correta: 3,
       explicacao:
-        "A PRF se destina, na forma da lei, ao patrulhamento ostensivo das rodovias federais (art. 144, § 2º). A PF exerce com exclusividade as funções de polícia judiciária da União e reprime o contrabando (§ 1º, II e IV).",
+        "A PRF se destina, na forma da lei, ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais (art. 144, § 2º). A PF exerce com exclusividade as funções de polícia judiciária da União e reprime o contrabando (§ 1º, II e IV).",
       explicacaoErradas:
-        "“Conduz o inquérito” e “polícia judiciária da União nas rodovias” dão à PRF função que é da PF. “Polícia civil” não tem exclusividade e ressalva a competência da União. “Ferrovias federais” cabem à polícia ferroviária federal.",
+        "“Conduz o inquérito” e “polícia judiciária da União nas rodovias” dão à PRF função que é da PF. “Polícia civil” não tem exclusividade e ressalva a competência da União. “A PF faz o policiamento ostensivo” troca o órgão: rodovias, ferrovias e hidrovias federais são da PRF desde a EC 142/2026.",
       pegadinha:
         "A prevenção e a repressão do contrabando pela PF não excluem a ação de outros órgãos em suas áreas.",
       conhecimento:
@@ -511,7 +551,7 @@ export const AULA: AulaEscrita = {
       pegadinha:
         "A manutenção pela União não tira a subordinação ao Governador do DF.",
       conhecimento:
-        "A polícia penal cuida da segurança dos estabelecimentos penais (art. 144, § 5º-A).",
+        "A polícia penal cuida da custódia, da ordem e disciplina e da segurança dos estabelecimentos penais (art. 144, § 5º-A).",
     },
     {
       topico: "Segurança pública",

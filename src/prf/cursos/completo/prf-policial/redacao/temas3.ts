@@ -22,7 +22,7 @@ export const TEMAS_3: TemaPrf[] = [
       "**Portanto**, as rodovias federais são peça-chave no combate ao tráfico de drogas e de armas. Com atuação integrada, inteligência e tecnologia, a PRF ajuda a cortar a logística do crime organizado e a proteger a sociedade da violência que ele produz.",
     ],
     repertorio: [
-      "Art. 144, § 2º, da Constituição: a PRF faz o patrulhamento ostensivo das rodovias federais.",
+      "Art. 144, § 2º, da Constituição (redação da EC 142/2026): a PRF exerce o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
       "Art. 20, § 2º, da Constituição: a faixa de até 150 km ao longo das fronteiras terrestres é fundamental para a defesa do território nacional.",
       "Art. 144, § 1º, II, da Constituição: a PF previne e reprime o tráfico de drogas, o contrabando e o descaminho, sem prejuízo da ação de outros órgãos.",
       "Lei 13.675/2018: Sistema Único de Segurança Pública (SUSP), com atuação integrada dos órgãos.",

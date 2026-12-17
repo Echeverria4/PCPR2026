@@ -9,8 +9,8 @@ export const AULA: AulaEscrita = {
       {
         parte: "1. Constituição e fontes",
         termo: "Constituição",
-        faz: "A PRF é órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado ao patrulhamento ostensivo das rodovias federais (art. 144, § 2º).",
-        pista: "Patrulhamento ostensivo é o policiamento visível, fardado e presente na via. Rodovias e estradas são vias rurais (CTB, art. 60, II).",
+        faz: "A PRF é órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (art. 144, § 2º, na redação da EC 142/2026).",
+        pista: "Policiamento ostensivo é o visível, fardado e presente na via. Até 3/12/2026, o texto dizia “patrulhamento ostensivo das rodovias federais”; provas antigas cobram essa versão. Rodovias e estradas são vias rurais (CTB, art. 60, II).",
       },
       {
         termo: "Decreto e CTB lado a lado",
@@ -205,8 +205,9 @@ export const AULA: AulaEscrita = {
         pista: "A PRF colabora e atua na prevenção e na repressão desses crimes (Decreto 1.655, art. 1º, X), mas não preside a investigação.",
       },
       {
-        termo: "Fronteira e ferrovias",
-        faz: "Polícia de fronteiras, marítima e aeroportuária é função da Polícia Federal (CF, art. 144, § 1º, III). Patrulhar ferrovias cabe à polícia ferroviária federal, mesmo quando a ferrovia margeia uma rodovia federal.",
+        termo: "Fronteira, ferrovias e hidrovias",
+        faz: "Polícia de fronteiras, marítima e aeroportuária é função da Polícia Federal (CF, art. 144, § 1º, III). Já o policiamento ostensivo das ferrovias e hidrovias federais é da PRF, desde a EC 142/2026.",
+        pista: "Cuidado com a hidrovia: a PRF faz o policiamento ostensivo, mas a polícia marítima segue com a PF, e as competências das Forças Armadas ficam ressalvadas. A antiga polícia ferroviária federal foi retirada da Constituição.",
       },
       {
         termo: "Só vias federais",
@@ -243,7 +244,7 @@ export const AULA: AulaEscrita = {
       },
     ],
     cuidado:
-      "Conferido no Planalto em novembro de 2026: o art. 58 do Decreto 11.348/2023 não mudou, mas outras partes do decreto já foram alteradas; confira de novo antes da prova. Os incisos V e X do Decreto 1.655 são questionados no STF (ADI 4447), ainda sem decisão definitiva. A PEC 18/2025 (PEC da Segurança Pública) propõe mudanças no art. 144 que alcançam a PRF; se for promulgada, confira o novo texto.",
+      "Conferido no Planalto em novembro de 2026: o art. 58 do Decreto 11.348/2023 não mudou, mas outras partes do decreto já foram alteradas; confira de novo antes da prova. Os incisos V e X do Decreto 1.655 são questionados no STF (ADI 4447), ainda sem decisão definitiva. A EC 142/2026 (PEC da Segurança Pública), de 3/12/2026, ampliou o art. 144, § 2º: a PRF passou a policiar também ferrovias e hidrovias federais, e a polícia ferroviária federal saiu da Constituição. O CTB e os dois decretos não mudaram com ela e continuam tratando das rodovias e estradas federais.",
   },
   questoes: [
     {
@@ -492,23 +493,23 @@ export const AULA: AulaEscrita = {
       topico: "Constituição",
       subassunto: "Art. 144, § 2º",
       dificuldade: 5,
-      raciocinio: "A PRF é órgão permanente, organizado e mantido pela União, estruturado em carreira, para o patrulhamento ostensivo das rodovias federais.",
+      raciocinio: "A PRF é órgão permanente, organizado e mantido pela União, estruturado em carreira. A EC 142/2026 ampliou o seu policiamento ostensivo para ferrovias e hidrovias federais.",
       enunciado:
         "Sobre a Polícia Rodoviária Federal no texto atual do art. 144 da Constituição, é correto afirmar que ela:",
       alternativas: [
         "é órgão temporário, criado por decreto presidencial, e pode ser extinta a qualquer tempo por ato do Executivo",
         "é organizada pela União, mas mantida pelos estados onde atua",
         "exerce, com exclusividade, as funções de polícia judiciária da União",
-        "é órgão permanente da União, estruturado em carreira, para o patrulhamento ostensivo das rodovias federais",
-        "faz o patrulhamento ostensivo das rodovias, ferrovias e hidrovias federais, por ser órgão permanente da União",
+        "é órgão permanente da União, destinado ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais",
+        "faz o patrulhamento ostensivo só das rodovias federais, pois as ferrovias são da polícia ferroviária federal",
       ],
       correta: 3,
       explicacao:
-        "A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais (CF, art. 144, § 2º).",
+        "A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (CF, art. 144, § 2º, na redação da EC 142/2026).",
       explicacaoErradas:
-        "Ela é órgão permanente, e não “órgão temporário”. É mantida pela União, e não “pelos estados”. A polícia judiciária da União é exercida pela Polícia Federal, e não pela PRF. O texto atual fala só em rodovias, e não em “ferrovias e hidrovias”: as ferrovias federais são da polícia ferroviária federal (§ 3º).",
-      pegadinha: "No texto atual, ferrovias são do § 3º, da polícia ferroviária federal.",
-      conhecimento: "A PEC 18/2025 propõe mudanças nesse ponto do art. 144; se for promulgada, confira o novo texto.",
+        "Ela é órgão permanente, e não “órgão temporário”. É mantida pela União, e não “pelos estados”. A polícia judiciária da União é exercida pela Polícia Federal, e não pela PRF. “Só das rodovias federais” é o texto antigo: a EC 142/2026 revogou o § 3º, que tratava da polícia ferroviária federal, e passou as ferrovias e as hidrovias para a PRF.",
+      pegadinha: "Responder pelo texto antigo, que limitava a PRF às rodovias.",
+      conhecimento: "A EC 142/2026 nasceu da PEC 18/2025, a PEC da Segurança Pública, e está em vigor desde 3/12/2026.",
     },
     {
       topico: "Decreto 11.348/2023",

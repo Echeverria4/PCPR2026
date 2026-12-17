@@ -14,7 +14,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Combate às infrações: o que cabe à PRF",
-        faz: "Policiamento e patrulhamento ostensivo das rodovias federais, fiscalização com base no CTB (art. 20 traz as competências da PRF), operações em feriados e trechos críticos, uso de radares e etilômetros, autuação e remoção de veículos irregulares e ações de educação para o trânsito.",
+        faz: "Policiamento ostensivo das rodovias federais (e, desde a EC 142/2026, também das ferrovias e hidrovias federais), fiscalização com base no CTB (art. 20 traz as competências da PRF), operações em feriados e trechos críticos, uso de radares e etilômetros, autuação e remoção de veículos irregulares e ações de educação para o trânsito.",
       },
       {
         termo: "Combate às infrações: o que cabe à sociedade",
@@ -35,7 +35,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Base constitucional da PRF",
-        faz: "Art. 144, § 2º, da Constituição: órgão permanente, organizado e mantido pela União, estruturado em carreira, destinado, na forma da lei, ao patrulhamento ostensivo das rodovias federais. É a abertura natural de qualquer texto sobre a instituição.",
+        faz: "Art. 144, § 2º, da Constituição: órgão permanente, organizado e mantido pela União, estruturado em carreira, destinado, na forma da lei, ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (redação da EC 142/2026). É a abertura natural de qualquer texto sobre a instituição.",
       },
       {
         termo: "PRF e a logística do crime organizado",
@@ -329,7 +329,7 @@ export const AULA: AulaEscrita = {
       explicacaoErradas:
         "Dizer que a PRF “passou por várias mudanças” é histórico e não responde a nenhum aspecto. “Eu acredito” traz primeira pessoa e elogio sem argumento. “Será que o crime organizado” abre pergunta sem resposta. E “um problema mundial” fica no assunto genérico, longe da PRF.",
       pegadinha: "Abrir com a história da instituição, que não responde a nenhum aspecto.",
-      conhecimento: "Art. 144, § 2º, da Constituição: patrulhamento ostensivo das rodovias federais.",
+      conhecimento: "Art. 144, § 2º, da Constituição: policiamento ostensivo das rodovias, ferrovias e hidrovias federais (EC 142/2026).",
     },
     {
       topico: "Planejamento pela proposta",

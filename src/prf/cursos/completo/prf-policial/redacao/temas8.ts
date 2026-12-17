@@ -78,7 +78,7 @@ export const TEMAS_8: TemaPrf[] = [
       "**Portanto**, cabe à Polícia Rodoviária Federal ampliar a capacitação em direitos humanos e os protocolos de atendimento às vítimas, **além de** manter corregedorias fortes. **Assim**, a instituição reafirma que a autoridade policial se fortalece pelo respeito incondicional à lei.",
     ],
     repertorio: [
-      "Art. 144, § 2º, da Constituição: a polícia rodoviária federal, órgão permanente, organizado e mantido pela União, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.",
+      "Art. 144, § 2º, da Constituição: a polícia rodoviária federal, órgão permanente, organizado e mantido pela União, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (redação da EC 142/2026).",
       "Art. 149 do Código Penal: reduzir alguém a condição análoga à de escravo; art. 149-A: tráfico de pessoas (incluído pela Lei 13.344/2016).",
       "Art. 244-A do Estatuto da Criança e do Adolescente: submeter criança ou adolescente à prostituição ou à exploração sexual.",
       "Lei 13.869/2019 (Lei de Abuso de Autoridade): pune o agente público que abusa do poder no exercício da função.",

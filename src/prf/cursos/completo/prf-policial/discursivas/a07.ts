@@ -77,7 +77,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Tema 6: papel constitucional e social da PRF",
-        faz: "Recorte: papel da PRF no aprimoramento da democracia. No 1º aspecto, cite o patrulhamento ostensivo das rodovias federais (art. 144, § 2º, da CF/1988), a preservação da ordem e o papel social no trânsito e na segurança, sempre sob estrita obediência aos direitos humanos.",
+        faz: "Recorte: papel da PRF no aprimoramento da democracia. No 1º aspecto, cite o policiamento ostensivo das rodovias, ferrovias e hidrovias federais (art. 144, § 2º, da CF/1988, na redação da EC 142/2026), a preservação da ordem e o papel social no trânsito e na segurança, sempre sob estrita obediência aos direitos humanos.",
       },
       {
         termo: "Tema 6: contribuições e ações futuras da PRF",

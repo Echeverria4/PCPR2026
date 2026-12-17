@@ -227,7 +227,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Quem tem esse direito",
-        faz: "Servidores das instituições do art. 144 da CF (PF, PRF, polícia ferroviária, polícias civis, militares, corpos de bombeiros e polícias penais), em inquérito, inquérito militar ou outro procedimento, por força letal em serviço, consumada ou tentada, inclusive nas situações do art. 23 do CP.",
+        faz: "Servidores das instituições do art. 144 da CF (PF, PRF, polícias civis, militares, corpos de bombeiros, polícias penais e, desde a EC 142/2026, polícias municipais), em inquérito, inquérito militar ou outro procedimento, por força letal em serviço, consumada ou tentada, inclusive nas situações do art. 23 do CP.",
       },
       {
         termo: "Defensor do policial",
@@ -903,7 +903,7 @@ export const AULA: AulaEscrita = {
         "“Não tem direito a defensor” contraria o próprio art. 14-A. “Depois de indiciado” atrasa um direito que nasce com a citação da instauração. “10 dias” e “revelia” não existem nesse procedimento. “Sem escolha” erra: a instituição só indica se ele não constituir defensor.",
       pegadinha: "A indicação pela instituição é subsidiária, depois das 48 horas.",
       conhecimento:
-        "A PRF está no art. 144 da Constituição, ao lado da PF, da PFF e das polícias civis, militares e penais.",
+        "A PRF está no art. 144 da Constituição, ao lado da PF e das polícias civis, militares, penais e municipais.",
     },
     {
       topico: "Inquérito policial",

@@ -52,7 +52,7 @@ export const TEMAS_5: TemaPrf[] = [
       "Lei 12.608/2012, art. 2º: é dever da União, dos estados, do DF e dos municípios reduzir os riscos de desastre; a incerteza quanto ao risco não impede as medidas preventivas (§ 2º).",
       "Lei 12.608/2012, art. 3º: a política abrange prevenção, mitigação, preparação, resposta e recuperação.",
       "Art. 225 da Constituição: meio ambiente equilibrado, dever do poder público e da coletividade.",
-      "Art. 144, § 2º, da Constituição: patrulhamento ostensivo das rodovias federais pela PRF.",
+      "Art. 144, § 2º, da Constituição (redação da EC 142/2026): a PRF exerce o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
       "Ideia: no desastre, a rodovia é o corredor do socorro; mantê-la segura e aberta salva vidas.",
     ],
     conectivos: ["Por isso", "Em primeiro lugar", "Nesse contexto", "o que", "como", "Além disso", "Da mesma forma", "desde que", "Por fim", "ainda que", "Assim", "Portanto"],

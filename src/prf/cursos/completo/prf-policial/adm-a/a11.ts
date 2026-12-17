@@ -496,7 +496,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Subsídio obrigatório",
-        faz: "Parcela única, sem acréscimo de gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória. É obrigatório para: membros de Poder, detentores de mandato eletivo, ministros de Estado e secretários estaduais e municipais (art. 39, § 4º); carreiras da AGU, Defensoria e procuradorias dos estados e do DF (art. 135); policiais da PF, PRF, Polícia Ferroviária Federal, polícias civis, PMs, bombeiros militares e polícias penais (art. 144, § 9º).",
+        faz: "Parcela única, sem acréscimo de gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória. É obrigatório para: membros de Poder, detentores de mandato eletivo, ministros de Estado e secretários estaduais e municipais (art. 39, § 4º); carreiras da AGU, Defensoria e procuradorias dos estados e do DF (art. 135); policiais da PF, PRF, polícias civis, PMs, bombeiros militares, polícias penais e, desde a EC 142/2026, polícias municipais (art. 144, § 9º).",
         pista: "Para os demais servidores organizados em carreira, o subsídio é facultativo (art. 39, § 8º). O policial rodoviário federal é remunerado obrigatoriamente por subsídio.",
       },
       {
@@ -683,7 +683,7 @@ export const AULA: AulaEscrita = {
       {
         termo: "Requisitos diferenciados e tempo fictício",
         faz: "Em regra, é vedado adotar requisitos ou critérios diferenciados de aposentadoria (art. 40, § 4º). Exceções: lei complementar do ente pode fixar idade e tempo de contribuição diferenciados para servidores com deficiência, após avaliação biopsicossocial por equipe multiprofissional e interdisciplinar (§ 4º-A), e para policiais, agentes penitenciários e socioeducativos (§ 4º-B). A lei não pode criar nenhuma forma de contagem de tempo de contribuição fictício (§ 10).",
-        pista: "O § 4º-B alcança os policiais do art. 144, I a IV (federais, rodoviários federais, ferroviários federais e civis) e os policiais das Casas do Congresso. Tempo fictício: por exemplo, contar em dobro as férias não gozadas para a aposentadoria não é permitido.",
+        pista: "O § 4º-B alcança os policiais do art. 144, I a IV (federais, rodoviários federais e civis; o inciso III, dos ferroviários federais, foi revogado pela EC 142/2026) e os policiais das Casas do Congresso. Tempo fictício: por exemplo, contar em dobro as férias não gozadas para a aposentadoria não é permitido.",
       },
       {
         parte: "26. Estabilidade e perda do cargo",

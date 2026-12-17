@@ -140,6 +140,11 @@ export const AULA: AulaEscrita = {
         pista: "Proibir toda progressão de regime nos hediondos é inconstitucional. SV 26: o juiz da execução pode pedir exame criminológico, de forma fundamentada; desde a Lei 14.843/2024, a Lei de Execução Penal exige esse exame para a progressão. SV 56: sem vaga em estabelecimento adequado, o condenado não fica em regime mais grave.",
       },
       {
+        termo: "Crime organizado: regime mais duro (XLVI-A)",
+        faz: "Inciso novo, da EC 142/2026. A lei vai definir as atividades ilícitas próprias das organizações criminosas de alta periculosidade ou lesividade (facção, comando, organização paramilitar, milícia privada) e criar sanções mais graves e regime legal especial para integrantes e líderes, proporcionais à posição de cada um na hierarquia. Alcança também autores de crimes de alta lesividade cometidos com violência ou grave ameaça, em especial contra mulheres, crianças e adolescentes.",
+        pista: "A lei deve tratar de: prisão em segurança máxima; restrição ou vedação de progressão, liberdade provisória, acordo de não persecução penal, livramento condicional e saída temporária; perda de bens sem indenização, com destino a fundo especial; responsabilidade da pessoa jurídica; proteção e compensação a quem denuncia. Depende de lei: o inciso não se aplica sozinho.",
+      },
+      {
         termo: "Penas",
         faz: "Proibidas: morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento e cruéis. Esse rol (XLVII) é taxativo. A morte só cabe em guerra declarada (art. 84, XIX), executada por fuzilamento (ex.: deserção diante do inimigo, no Código Penal Militar).",
         pista: "Perpétua: o limite de cumprimento é 40 anos (CP, art. 75). Vale também para sanção administrativa: é inconstitucional a regra que impedia para sempre a volta ao serviço público federal do servidor demitido (art. 137, parágrafo único, da Lei 8.112). Banimento (expulsar brasileiro) não se confunde com expulsão de estrangeiro, que é permitida. Trabalho remunerado do preso não é trabalho forçado.",
@@ -268,7 +273,7 @@ export const AULA: AulaEscrita = {
         pista: "Hoje só a do devedor de alimentos é aplicada. A do depositário infiel segue escrita na CF, mas a Convenção Americana sobre Direitos Humanos (supralegal) paralisou as leis que a regulavam. SV 25: é ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
       },
       {
-        parte: "16. Gratuidades, duração do processo e dados (incisos LXXIV a LXXIX)",
+        parte: "16. Gratuidades, duração do processo, dados e vítimas (incisos LXXIV a LXXXI)",
         termo: "Assistência gratuita",
         faz: "O Estado presta assistência jurídica integral e gratuita a quem comprovar falta de recursos (LXXIV). Registro de nascimento e certidão de óbito são gratuitos para os reconhecidamente pobres (LXXVI). Quem presta a assistência é sobretudo a Defensoria Pública.",
         pista: "A lei pode estender a gratuidade do registro e da certidão a todos, como já fez; a certidão de casamento não entra na regra constitucional. Estrangeiro pobre não paga taxa para regularizar a situação migratória (Tema 988).",
@@ -290,6 +295,11 @@ export const AULA: AulaEscrita = {
         termo: "Proteção de dados pessoais",
         faz: "É assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais (LXXIX, incluído pela EC 115/2022). Antes, o STF já o extraía do caput, da intimidade (X) e do sigilo de dados (XII).",
         pista: "É direito autônomo (autodeterminação informativa: a pessoa controla os próprios dados) e virou cláusula pétrea. A lei é a LGPD (Lei 13.709/2018); a EC 115 deu à União a competência para legislar sobre o tema. Órgãos federais podem compartilhar dados entre si, mas com finalidade definida, necessidade e segurança.",
+      },
+      {
+        termo: "Direitos da vítima (LXXX e LXXXI)",
+        faz: "Incisos novos, da EC 142/2026. LXXX: as vítimas de infração penal têm tutela judicial efetiva, com direito a proteção, informação, assistência, acesso à justiça e participação no processo penal, especialmente as mulheres, na forma da lei. LXXXI: a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano e a proteção da sociedade, para prevenir novo ilícito.",
+        pista: "Agora o art. 5º vai até o inciso LXXXI. Antes da emenda, o último era o LXXIX (proteção de dados).",
       },
       {
         parte: "17. Aplicação imediata e tratados (§§ 1º a 4º)",

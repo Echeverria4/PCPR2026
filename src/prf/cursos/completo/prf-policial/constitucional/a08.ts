@@ -362,12 +362,12 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Art. 22, XII a XXII",
-        faz: "XII) jazidas, minas, outros recursos minerais e metalurgia; XIII) nacionalidade, cidadania e naturalização; XIV) populações indígenas; XV) emigração e imigração, entrada, extradição e expulsão de estrangeiros; XVI) sistema nacional de emprego e condições para o exercício de profissões; XVII) organização judiciária, do MP do DF e Territórios e da Defensoria Pública dos Territórios, e organização administrativa destes; XVIII) sistemas estatístico, cartográfico e de geologia nacionais; XIX) sistemas de poupança, captação e garantia da poupança popular; XX) sistemas de consórcios e sorteios; XXI) normas gerais de organização, efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões das polícias militares e dos bombeiros militares; XXII) competência da polícia federal e das polícias rodoviária e ferroviária federais.",
-        pista: "XX: SV 2: é inconstitucional lei ou ato normativo estadual ou distrital sobre consórcios e sorteios, inclusive bingos e loterias. XXII interessa direto à PRF: só a União legisla sobre a competência da polícia rodoviária federal.",
+        faz: "XII) jazidas, minas, outros recursos minerais e metalurgia; XIII) nacionalidade, cidadania e naturalização; XIV) populações indígenas; XV) emigração e imigração, entrada, extradição e expulsão de estrangeiros; XVI) sistema nacional de emprego e condições para o exercício de profissões; XVII) organização judiciária, do MP do DF e Territórios e da Defensoria Pública dos Territórios, e organização administrativa destes; XVIII) sistemas estatístico, cartográfico e de geologia nacionais; XIX) sistemas de poupança, captação e garantia da poupança popular; XX) sistemas de consórcios e sorteios; XXI) normas gerais de organização, efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões das polícias militares e dos bombeiros militares; XXII) competência da polícia federal e da polícia rodoviária federal.",
+        pista: "XX: SV 2: é inconstitucional lei ou ato normativo estadual ou distrital sobre consórcios e sorteios, inclusive bingos e loterias. XXII interessa direto à PRF: só a União legisla sobre a competência da polícia rodoviária federal. A EC 142/2026 tirou do inciso a polícia ferroviária federal, que deixou de existir na Constituição.",
       },
       {
-        termo: "Art. 22, XXIII a XXX",
-        faz: "XXIII) seguridade social; XXIV) diretrizes e bases da educação nacional; XXV) registros públicos; XXVI) atividades nucleares de qualquer natureza; XXVII) normas gerais de licitação e contratação, em todas as modalidades, para a administração direta, autárquica e fundacional de todos os entes, e para empresas públicas e sociedades de economia mista (art. 173, § 1º, III); XXVIII) defesa territorial, aeroespacial, marítima, defesa civil e mobilização nacional; XXIX) propaganda comercial; XXX) proteção e tratamento de dados pessoais.",
+        termo: "Art. 22, XXIII a XXXI",
+        faz: "XXIII) seguridade social; XXIV) diretrizes e bases da educação nacional; XXV) registros públicos; XXVI) atividades nucleares de qualquer natureza; XXVII) normas gerais de licitação e contratação, em todas as modalidades, para a administração direta, autárquica e fundacional de todos os entes, e para empresas públicas e sociedades de economia mista (art. 173, § 1º, III); XXVIII) defesa territorial, aeroespacial, marítima, defesa civil e mobilização nacional; XXIX) propaganda comercial; XXX) proteção e tratamento de dados pessoais; XXXI) normas gerais da atividade de inteligência (EC 142/2026).",
         pista: "Pegadinhas: seguridade social é privativa, mas previdência social é concorrente (art. 24, XII); diretrizes e bases da educação é privativa, mas educação e ensino é concorrente (art. 24, IX), e por isso lei estadual pode fixar o número máximo de alunos por sala (ADI 4060). A União fixa o piso nacional dos professores e pode reservar 1/3 da carga horária para atividades extraclasse (ADI 4167).",
       },
       {
@@ -395,6 +395,11 @@ export const AULA: AulaEscrita = {
         pista: "XI: fiscalizar concessões de pesquisa e exploração de recursos minerais é comum, não privativa da União. XII: educação para a segurança do trânsito é comum; legislar sobre trânsito é privativo da União (art. 22, XI).",
       },
       {
+        termo: "Art. 23, XIII a XV: segurança pública",
+        faz: "Incisos novos, da EC 142/2026: XIII) prover os meios necessários à manutenção da segurança pública e da defesa social; XIV) instituir os respectivos conselhos de segurança pública e defesa social, órgãos colegiados permanentes e consultivos; XV) estabelecer as respectivas políticas e planos de segurança pública e defesa social, ouvidos os conselhos.",
+        pista: "Aqui os Municípios entram: prover os meios, criar conselho e fazer plano é tarefa de todos os entes. Já legislar sobre segurança pública é concorrente (art. 24, XVII), e o art. 24 não cita os Municípios. O conselho é consultivo, não deliberativo.",
+      },
+      {
         termo: "Comum: entendimentos do STF",
         faz: "O Município pode legislar sobre meio ambiente no limite do interesse local e em harmonia com as normas dos outros entes; se a regra municipal for mais protetiva, pode prevalecer sobre a federal ou a estadual (RE 732686). É constitucional lei municipal que cria feriado local no Dia da Consciência Negra (20 de novembro): combate ao racismo e promoção do bem de todos são competência comum (ADPF 634).",
         pista: "É inconstitucional lei estadual que dá isenção temporária das tarifas de água, esgoto e energia elétrica a consumidores: invade a competência municipal sobre interesse local e serviços locais (art. 30, I e V). Melhorar o saneamento é comum (art. 23, IX), mas as diretrizes são da União (art. 21, XX) (ADI 6912).",
@@ -409,6 +414,11 @@ export const AULA: AulaEscrita = {
         termo: "Art. 24, IX a XVI",
         faz: "IX) educação, cultura, ensino, desporto, ciência, tecnologia, pesquisa, desenvolvimento e inovação; X) criação, funcionamento e processo do juizado de pequenas causas; XI) procedimentos em matéria processual; XII) previdência social, proteção e defesa da saúde; XIII) assistência jurídica e Defensoria Pública; XIV) proteção e integração social das pessoas com deficiência; XV) proteção à infância e à juventude; XVI) organização, garantias, direitos e deveres das polícias civis.",
         pista: "Processo é privativo da União, mas procedimentos em matéria processual são concorrentes (XI). Errado dizer que legislar sobre direitos fundamentais é privativo da União: vários deles (educação, saúde, infância) estão no art. 24.",
+      },
+      {
+        termo: "Art. 24, XVII a XX: segurança pública",
+        faz: "Incisos novos, da EC 142/2026: XVII) segurança pública e defesa social; XVIII) forças-tarefa intergovernamentais e interinstitucionais; XIX) organização, competências, integração com os demais órgãos, parâmetros básicos de formação e treinamento, garantias, direitos e deveres das polícias e das guardas municipais; XX) organização, garantias, direitos e deveres dos órgãos do sistema socioeducativo.",
+        pista: "Não confunda: a competência da PF e da PRF é privativa da União (art. 22, XXII); normas gerais de organização das polícias militares e dos bombeiros também (XXI); polícias civis, polícias municipais e guardas são matéria concorrente (art. 24, XVI e XIX).",
       },
       {
         termo: "Art. 24, §§ 1º a 4º",

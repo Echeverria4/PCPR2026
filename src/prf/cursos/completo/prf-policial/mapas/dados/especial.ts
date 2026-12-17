@@ -131,7 +131,7 @@ export const MAPAS_ESPECIAL: MapaAula[] = [
     aula: "especial-10",
     centro: { titulo: "Competências da PRF", emoji: "🚓", sub: "CF, CTB e decretos" },
     ramos: [
-      { rotulo: "Constituição", emoji: "📜", cor: "azul", folhas: ["Órgão **permanente**", "Mantido pela **União**", "Patrulhamento **ostensivo**"] },
+      { rotulo: "Constituição", emoji: "📜", cor: "azul", folhas: ["Órgão **permanente**", "Mantido pela **União**", "Rodovias, **ferrovias** e **hidrovias**"] },
       { rotulo: "Decreto 11.348", emoji: "📑", cor: "verde", folhas: ["Soma, **não revoga**", "Autoridade de **trânsito**", "Lavra **termo circunstanciado**"] },
       { rotulo: "Trânsito no CTB", emoji: "🚦", cor: "ouro", folhas: ["Multa e **advertência**", "Suspensão quando **específica**", "Arrecada **estadia** e remoção"] },
       { rotulo: "Sinistros", emoji: "🚑", cor: "roxo", folhas: ["**Socorro** e salvamento", "Estatística das **causas**", "Perícia **administrativa**"] },
@@ -139,7 +139,7 @@ export const MAPAS_ESPECIAL: MapaAula[] = [
       { rotulo: "Outras missões", emoji: "🌳", cor: "rosa", folhas: ["Tráfico de **menores**", "Poluentes e **ruído**", "Livre **circulação**"] },
     ],
     macete: "Quatro fontes que se somam: Constituição, CTB, Decreto 1.655 e Decreto 11.348.",
-    cuidado: "Desde a Lei 14.599/2023, o CTB fala em sinistro, e não em acidente. A PEC 18/2025 pode mudar o art. 144: confira se for promulgada.",
+    cuidado: "Desde a Lei 14.599/2023, o CTB fala em sinistro, e não em acidente. Desde a EC 142/2026, a PRF cuida também de ferrovias e hidrovias federais.",
   },
   {
     aula: "especial-11",

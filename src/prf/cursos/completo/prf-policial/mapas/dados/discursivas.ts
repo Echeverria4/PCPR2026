@@ -118,7 +118,7 @@ export const MAPAS_DISCURSIVAS: MapaAula[] = [
     ramos: [
       { rotulo: "Relevância social", emoji: "💚", cor: "azul", folhas: ["Protege **vidas**", "Garante **circulação**", "Atinge a **logística** do crime"] },
       { rotulo: "Modal rodoviário", emoji: "🚛", cor: "verde", folhas: ["Maioria das **cargas**", "Rodovia segura: **economia** funciona"] },
-      { rotulo: "Base na CF", emoji: "📜", cor: "ouro", folhas: ["**Art. 144**, § 2º", "Patrulhamento **ostensivo**"] },
+      { rotulo: "Base na CF", emoji: "📜", cor: "ouro", folhas: ["**Art. 144**, § 2º", "Policiamento **ostensivo**", "Rodovias, **ferrovias** e **hidrovias**"] },
       { rotulo: "Lei Seca", emoji: "🍺", cor: "roxo", folhas: ["Meta: **menos mortes**", "Tolerância **zero**", "Mais meios de **prova**"] },
       { rotulo: "Desafios", emoji: "⚠️", cor: "laranja", folhas: ["Recusa do **etilômetro**", "Fiscalização que **não alcança** tudo", "Cultura de **beber e dirigir**"] },
       { rotulo: "Contra a impunidade", emoji: "🔦", cor: "rosa", folhas: ["Operações **frequentes**", "Educação para o **trânsito**"] },

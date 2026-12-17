@@ -140,7 +140,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Missão constitucional da PRF",
-        faz: "Pelo art. 144, inciso II e § 2º, da Constituição, a PRF é órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado ao patrulhamento ostensivo das rodovias federais. Sua missão geral é preservar a ordem pública (tranquilidade social conforme a lei) e a incolumidade das pessoas e do patrimônio por meio da presença visível e da pronta ação legal.",
+        faz: "Pelo art. 144, inciso II e § 2º, da Constituição, a PRF é órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais (redação da EC 142/2026). Sua missão geral é preservar a ordem pública (tranquilidade social conforme a lei) e a incolumidade das pessoas e do patrimônio por meio da presença visível e da pronta ação legal.",
       },
       {
         termo: "Dois eixos da atuação rodoviária",

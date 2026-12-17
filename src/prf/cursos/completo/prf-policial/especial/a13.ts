@@ -166,7 +166,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Inciso II",
-        faz: "Integrantes dos órgãos dos incisos I a V do art. 144 da Constituição (PF, PRF, Polícia Ferroviária Federal, polícias civis, polícias militares e corpos de bombeiros militares) e da Força Nacional de Segurança Pública.",
+        faz: "Integrantes dos órgãos dos incisos I a V do art. 144 da Constituição (PF, PRF, polícias civis, polícias militares e corpos de bombeiros militares; o inciso III, da polícia ferroviária federal, foi revogado pela EC 142/2026) e da Força Nacional de Segurança Pública.",
         pista: "A PRF está no inciso II: porte com validade nacional, mesmo fora de serviço.",
       },
       {
