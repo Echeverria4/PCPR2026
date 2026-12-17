@@ -1,5 +1,5 @@
 // Gerado por fila/pc/gerar_pa.py. Não editar à mão.
-import { montarItens, type ProvaAnterior } from "../tipos";
+import { montarItens, montarMultipla, type ProvaAnterior } from "../tipos";
 import { NOMES } from "../nomes";
 
 /** Provas inteiras das Polícias Civis, Militares e Penais (Cebraspe, 2021 em diante). */
@@ -50,6 +50,33 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
             aplicadaEm: "11/10/2026",
             fonte: "Cebraspe — 2026 — PM-MA — Soldado — prova de 11/10/2026",
             cadernos: { comum: "PM_MA_26" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcma26",
+    titulo: "PC-MA 2026",
+    subtitulo: "Delegado de Polícia · prova de 1/11/2026",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Grupo I", "total": 17}, {"nome": "Grupo II", "total": 26}, {"nome": "Grupo III", "total": 46}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 11 questões, que ficaram fora: 1, 7, 19, 22, 23, 31, 46, 51, 52, 58 e 76. Depois dos recursos, a banca mudou o gabarito: 16 (de C para A).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_MA_26_DELEGADO",
+    carregar: () =>
+      import("./pcma26").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcma26",
+            prova: "PC-MA 2026 — Delegado de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "01/11/2026",
+            fonte: "Cebraspe — 2026 — PC-MA — Delegado de Polícia — prova de 1/11/2026",
+            cadernos: { comum: "PC_MA_26_DELEGADO" },
           },
           m.TEXTOS,
           m.BRUTO,
