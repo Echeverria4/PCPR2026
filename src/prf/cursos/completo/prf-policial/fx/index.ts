@@ -9144,6 +9144,246 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-especial-09-01",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres",
+  "subassunto": "Via rural sem acostamento",
+  "dificuldade": 5,
+  "raciocinio": "O sentido contrário está previsto só para a via rural; na via urbana, o CTB não o exige.",
+  "enunciado": "Em via rural sem acostamento, o pedestre circula pelo bordo da pista de rolamento, em fila única e no sentido contrário ao dos veículos, com prioridade sobre eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 68, § 3º. O sentido contrário permite que o pedestre veja o veículo que se aproxima. A circulação na pista deixa de ser permitida onde a sinalização proibir ou onde a segurança ficar comprometida.",
+  "pegadinha": "Achar que, sem acostamento, o pedestre perde a prioridade por estar na pista.",
+  "conhecimento": "Via rural sem acostamento: bordo, fila única, sentido contrário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres",
+  "subassunto": "Ciclista e faixa de travessia",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a pessoa está pedalando ou empurrando a bicicleta.",
+  "enunciado": "O ciclista que atravessa a faixa de pedestres pedalando devagar equipara-se ao pedestre em direitos e deveres, pois o CTB dá essa proteção a quem usa veículo não motorizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 68, § 1º, equipara ao pedestre o ciclista desmontado, que empurra a bicicleta. Quem atravessa pedalando, ainda que devagar, continua a ser condutor de um veículo e não recebe essa equiparação.",
+  "pegadinha": "Olhar para a fragilidade do ciclista e esquecer a condição de estar desmontado.",
+  "conhecimento": "Equipara-se ao pedestre o ciclista desmontado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres",
+  "subassunto": "Distância da faixa",
+  "dificuldade": 5,
+  "raciocinio": "Guarde o número redondo da metade: cinquenta, e não cem.",
+  "enunciado": "O pedestre que pretende cruzar a pista deve utilizar a faixa a ele destinada sempre que ela existir a uma distância de até cem metros do ponto em que se encontra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 69 fixa a distância de até cinquenta metros. Além desse limite, o pedestre pode atravessar fora da faixa, com as precauções de segurança e em sentido perpendicular ao eixo da via.",
+  "pegadinha": "Aceitar o número sem conferir, porque a ideia geral do item está certa.",
+  "conhecimento": "Faixa a até cinquenta metros: uso obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "O cidadão",
+  "subassunto": "Pedido por escrito",
+  "dificuldade": 5,
+  "raciocinio": "O direito é de pedir e de ter resposta, e não de ser atendido.",
+  "enunciado": "Se uma associação de moradores pedir por escrito a instalação de um semáforo, o órgão de trânsito deverá analisar o pedido e responder também por escrito, ainda que para negá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 72 garante a todo cidadão ou entidade civil o direito de solicitar sinalização, fiscalização e equipamentos de segurança. O art. 73 impõe ao órgão o dever de analisar e de responder por escrito, com a justificativa.",
+  "pegadinha": "Supor que o silêncio do órgão equivale a uma negativa válida.",
+  "conhecimento": "Pedido escrito do cidadão gera resposta escrita do órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Educação para o trânsito",
+  "subassunto": "Campanhas",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de “todas” quando a lei indicou um grupo.",
+  "enunciado": "As campanhas nacionais de trânsito, que têm caráter permanente, devem ser difundidas gratuitamente por todas as emissoras de rádio e televisão, públicas ou privadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 75, § 2º, impõe a difusão gratuita aos serviços de rádio e de sons e imagens explorados pelo poder público. A obrigação não alcança, por essa regra, as emissoras privadas. O caráter permanente das campanhas está certo.",
+  "pegadinha": "Concordar com o item porque a medida parece útil a todos.",
+  "conhecimento": "Difusão gratuita: emissoras exploradas pelo poder público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-06",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Engenharia de tráfego",
+  "subassunto": "Polo atrativo",
+  "dificuldade": 5,
+  "raciocinio": "A anuência vem antes da aprovação do projeto.",
+  "enunciado": "O projeto de um centro comercial que possa atrair grande volume de veículos depende de anuência prévia do órgão com circunscrição sobre a via e deve prever área de estacionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 93 trata da edificação que possa se transformar em polo atrativo de trânsito. A aprovação do projeto exige a anuência prévia do órgão da via, a área para estacionamento e a indicação das vias de acesso adequadas.",
+  "pegadinha": "Pensar que o órgão de trânsito só opina depois de a obra estar pronta.",
+  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-07",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança dos veículos",
+  "subassunto": "Tolerância de peso",
+  "dificuldade": 5,
+  "raciocinio": "Some a tolerância ao limite e só então compare com o peso aferido.",
+  "enunciado": "Na pesagem por equipamento, cabe autuação sempre que o peso do veículo superar o limite fixado, e a tolerância serve apenas para dispensar o transbordo da carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 99, § 4º, só pode haver autuação na pesagem quando o veículo ultrapassa o limite somado à tolerância. Dentro dessa margem, portanto, não existe a infração por excesso de peso.",
+  "pegadinha": "Ler a tolerância como um desconto na consequência, e não como margem para autuar.",
+  "conhecimento": "Autuação por peso: acima do limite mais a tolerância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-08",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança dos veículos",
+  "subassunto": "Autorização especial",
+  "dificuldade": 5,
+  "raciocinio": "Autorizar não é o mesmo que assumir o risco.",
+  "enunciado": "A autorização especial de trânsito para veículo de carga fora dos limites de peso e dimensões transfere ao órgão que a concede a responsabilidade pelos danos causados à via no percurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 101, § 2º, afirma que a autorização não exime o beneficiário da responsabilidade pelos danos que o veículo causar à via ou a terceiros. O órgão permite o deslocamento, mas não assume o risco dele.",
+  "pegadinha": "Pensar que o ato do poder público afasta a responsabilidade do particular.",
+  "conhecimento": "Autorização especial permite a viagem; o dano fica com o beneficiário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-09",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança dos veículos",
+  "subassunto": "Veículo de competição",
+  "dificuldade": 5,
+  "raciocinio": "Veículo fora do padrão de fábrica pede autorização própria.",
+  "enunciado": "Um automóvel com características alteradas para competição só pode circular em via pública com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 110 exige os três elementos: a licença especial, o itinerário e o horário. Sem isso, o veículo alterado para competição não pode usar a via pública, nem para ir até o local da prova.",
+  "pegadinha": "Imaginar que basta o veículo estar registrado e licenciado.",
+  "conhecimento": "Veículo de competição na rua: licença especial, itinerário e horário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-10",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Registro",
+  "subassunto": "Mudança de município",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o motivo do novo certificado antes de aplicar o prazo.",
+  "enunciado": "O proprietário que muda seu domicílio para outro município tem trinta dias para tomar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de trinta dias do art. 123, § 1º, vale para a transferência de propriedade. Nos demais casos, como a mudança de município, a alteração de característica e a troca de categoria, as providências devem ser imediatas.",
+  "pegadinha": "Estender a todos os casos o prazo mais conhecido, que é o da venda.",
+  "conhecimento": "Trinta dias só na transferência de propriedade; nos demais casos, imediato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-11",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Licenciamento",
+  "subassunto": "Mudança de domicílio",
+  "dificuldade": 5,
+  "raciocinio": "Separe os dois documentos: o registro se atualiza, o licenciamento do ano se aproveita.",
+  "enunciado": "Se o proprietário transferir sua residência no meio do ano, o licenciamento já feito no local de origem continuará válido durante aquele exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 130, § 2º. A validade do licenciamento de origem até o fim do exercício não dispensa, porém, as providências imediatas para o novo certificado de registro quando há mudança de município.",
+  "pegadinha": "Confundir o registro do veículo com o licenciamento anual.",
+  "conhecimento": "Mudou de domicílio: o licenciamento de origem vale até o fim do exercício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-12",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Registro",
+  "subassunto": "Veículo de leilão",
+  "dificuldade": 5,
+  "raciocinio": "A regra geral exige quitação; procure se o caso está entre as exceções.",
+  "enunciado": "Na transferência de veículo recolhido em depósito e vendido em leilão, dispensa-se a prova de quitação dos débitos anteriores, que devem ser cobrados do antigo proprietário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 124, parágrafo único, dispensa essa comprovação quando a transferência resulta de leilão de veículo recolhido em depósito, de apreensão ou confisco judicial e de doação à administração pública. A dívida continua a existir contra o proprietário anterior.",
+  "pegadinha": "Aplicar ao leilão a regra geral, que exige a quitação dos débitos.",
+  "conhecimento": "Leilão de veículo recolhido: débito antigo fica com o dono antigo.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-10-01",
   "materia": "especial",
   "aula": "especial-01",
