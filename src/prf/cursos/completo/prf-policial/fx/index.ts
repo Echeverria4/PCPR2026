@@ -484,6 +484,1726 @@ export const QUESTOES_FX: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-adm-04-01",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Poderes administrativos",
+  "subassunto": "Estrutura e exercício",
+  "dificuldade": 5,
+  "raciocinio": "Distinga quem atua da prerrogativa exercida.",
+  "enunciado": "Ao interditar uma atividade, um órgão do Executivo concretiza por ato administrativo uma prerrogativa que, assim como o próprio Executivo, integra a estrutura orgânica do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Executivo integra a estrutura estatal, conforme o art. 2º da Constituição. O poder de polícia é um instrumento de atuação da Administração. A interdição concretiza essa prerrogativa.",
+  "pegadinha": "A classificação do órgão foi estendida ao instrumento que ele emprega.",
+  "conhecimento": "O ato administrativo dá expressão concreta a um poder administrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-02",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Poder de polícia",
+  "subassunto": "Disciplina do mercado",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a finalidade da obrigação e o comportamento exigido.",
+  "enunciado": "A imposição administrativa, com base em lei, de que comerciantes afixem informações sobre os produtos pode configurar exercício do poder de polícia, ainda que a atividade comercial prescinda de autorização pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 78 do CTN alcança a disciplina do mercado e permite exigir uma ação do particular. A exigência de autorização para certas atividades econômicas é outra hipótese do artigo.",
+  "pegadinha": "A autorização prévia parece ser requisito comum a todas as hipóteses.",
+  "conhecimento": "A disciplina do mercado pode justificar obrigações de fazer.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-03",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Poder de polícia",
+  "subassunto": "Vínculo geral",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a sujeição à regra depende de uma relação especial.",
+  "enunciado": "Para impor ao proprietário de área desocupada uma restrição legal de uso em defesa do patrimônio cultural, a Administração prescinde de vínculo especial prévio com ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A restrição recai sobre o uso do bem em benefício da coletividade. O proprietário se sujeita a ela pelo vínculo geral com o poder público. A proteção pode alcançar até um imóvel sem uso atual.",
+  "pegadinha": "A individualização do bem pode sugerir um vínculo especial.",
+  "conhecimento": "O poder de polícia alcança particulares sujeitos às regras gerais da coletividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-04",
+  "materia": "adm-b",
+  "aula": "adm-b-03",
+  "topico": "Ciclo de polícia",
+  "subassunto": "Ordem e regulamentação",
+  "dificuldade": 5,
+  "raciocinio": "Localize o ato que instituiu a limitação.",
+  "enunciado": "Uma lei condicionou a exploração de determinada atividade à licença prévia, e o Executivo regulamentou o procedimento. Nesse caso, a ordem de polícia que instituiu a exigência tem origem no regulamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A própria lei criou a restrição ao exercício da atividade. O regulamento detalhou como cumpri-la. A ordem de polícia já estava na lei.",
+  "pegadinha": "A norma que viabiliza a aplicação da exigência aparece como sua fonte.",
+  "conhecimento": "A criação legal de uma restrição distingue-se da regulamentação de sua execução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-05",
+  "materia": "adm-b",
+  "aula": "adm-b-03",
+  "topico": "Ciclo de polícia",
+  "subassunto": "Consentimento e fiscalização",
+  "dificuldade": 5,
+  "raciocinio": "Classifique cada ato pelo efeito que produz.",
+  "enunciado": "Após a expedição da licença, nova vistoria atestou que as condições de funcionamento permaneciam atendidas. Sem renovar a licença, o fiscal juntou o laudo ao processo, praticando novo ato de consentimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A licença expressa o consentimento. O laudo apenas registra que as condições continuam atendidas. A vistoria pertence à fase de fiscalização.",
+  "pegadinha": "O resultado favorável da inspeção parece conferir nova permissão.",
+  "conhecimento": "A verificação do cumprimento das condições da licença integra a fiscalização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-06",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Poder de polícia",
+  "subassunto": "Exercício originário e delegado",
+  "dificuldade": 5,
+  "raciocinio": "Observe a posição de quem pratica o ato.",
+  "enunciado": "Uma autarquia recebeu diretamente da lei competência para fiscalizar determinada atividade. Ainda que dispense autorização de um órgão da administração direta para cada vistoria, exerce poder de polícia delegado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A autarquia integra a administração indireta. Na classificação pela entidade que atua, a atribuição por lei a essa entidade caracteriza polícia delegada. O exercício pelos próprios órgãos da administração direta é originário.",
+  "pegadinha": "A origem legal da competência pode ser confundida com exercício originário.",
+  "conhecimento": "A classificação considera se a atuação cabe à administração direta ou a uma entidade da indireta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-07",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Atributos da polícia",
+  "subassunto": "Coercibilidade e autoexecutoriedade",
+  "dificuldade": 5,
+  "raciocinio": "Isole o atributo que permite executar materialmente a decisão.",
+  "enunciado": "Após decisão administrativa de apreensão, o responsável recusou-se a entregar o lote. O atributo que permite à equipe recolhê-lo diretamente, nos casos legalmente previstos, sem ordem judicial, é a coercibilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A coercibilidade torna a decisão obrigatória mesmo diante da oposição. A execução material pela própria equipe, sem ordem judicial prévia, caracteriza a autoexecutoriedade.",
+  "pegadinha": "A resistência do responsável desvia a atenção da execução direta.",
+  "conhecimento": "A autoexecutoriedade permite cumprir diretamente a decisão nas hipóteses admitidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-08",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Atributos da polícia",
+  "subassunto": "Discricionariedade e vinculação",
+  "dificuldade": 5,
+  "raciocinio": "Confira a extensão da escolha permitida pela lei.",
+  "enunciado": "Se a lei atribuir a um órgão a escolha do momento oportuno para a inspeção e fixar a providência devida uma vez constatada a infração, a atuação de polícia poderá ser discricionária apenas quanto ao momento da vistoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei deixou ao órgão a escolha de quando inspecionar. Constatada a infração, a providência já está definida. O art. 78, parágrafo único, do CTN exige que o órgão respeite os limites legais.",
+  "pegadinha": "Uma mesma atuação reúne uma escolha e uma providência obrigatória.",
+  "conhecimento": "A margem de escolha pode se restringir a um aspecto do exercício do poder de polícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-09",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Sanções de polícia",
+  "subassunto": "Motivo e objeto",
+  "dificuldade": 5,
+  "raciocinio": "Separe o fato que justifica a sanção da medida aplicada.",
+  "enunciado": "A autoridade competente aplicou sanção de interdição prevista em lei com fundamento exclusivo em uma obstrução de saída que comprovadamente jamais existiu. O vício decorrente da inexistência da obstrução recai sobre o objeto do ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A obstrução seria o fato que justificaria a medida. Sua inexistência compromete o motivo do ato. O objeto é a interdição determinada pela autoridade.",
+  "pegadinha": "A sanção é confundida com o fato que a justificaria.",
+  "conhecimento": "A validade do motivo depende da existência e da veracidade do fato alegado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-10",
+  "materia": "adm-b",
+  "aula": "adm-b-03",
+  "topico": "Polícia administrativa",
+  "subassunto": "Repressão e sanção",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a infração apurada e o alcance da medida.",
+  "enunciado": "Concluída a apuração de infração exclusivamente sanitária, a autoridade competente determinou, a título de sanção legalmente prevista, a inutilização de um lote. A medida constitui atuação repressiva de polícia administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A medida pune uma infração administrativa já comprovada. Seu caráter repressivo é compatível com a polícia administrativa, que atua predominantemente de forma preventiva.",
+  "pegadinha": "A inutilização também pode evitar danos futuros, o que encobre seu caráter punitivo no caso.",
+  "conhecimento": "A polícia administrativa pode aplicar sanções a infrações já praticadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-11",
+  "materia": "adm-b",
+  "aula": "adm-b-03",
+  "topico": "Competência de polícia",
+  "subassunto": "Predominância do interesse",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a abrangência do particular do alcance da matéria.",
+  "enunciado": "Uma rede comercial atua em todo o território nacional. Ressalvada competência específica, cabe ao município fiscalizar o cumprimento de restrição de interesse predominantemente local imposta ao uso dos imóveis urbanos da rede em seu território.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A abrangência da rede não define quem fiscaliza. Importa o interesse predominante na matéria regulada. O art. 30, I e VIII, da Constituição fundamenta a competência municipal sobre assuntos locais e o uso do solo urbano.",
+  "pegadinha": "A dimensão econômica do fiscalizado sugere competência federal.",
+  "conhecimento": "Em regra, a competência de polícia acompanha a competência para disciplinar a matéria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-04-12",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Sanções de polícia",
+  "subassunto": "Legalidade e proporcionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Compare a pena escolhida com a gravidade da conduta.",
+  "enunciado": "A norma admite, conforme a gravidade da infração, multa ou interdição. Se a autoridade competente observar o procedimento legal, a escolha entre essas sanções fica sujeita apenas ao juízo de conveniência administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A previsão legal das duas penas delimita as opções disponíveis. A autoridade ainda precisa ajustar a medida à gravidade da infração. Na esfera federal, essa exigência consta do art. 2º, parágrafo único, VI, da Lei 9.784/1999.",
+  "pegadinha": "A possibilidade de escolher entre duas medidas parece esgotar o controle da sanção.",
+  "conhecimento": "A proporcionalidade limita a escolha entre sanções legalmente previstas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-01",
+  "materia": "adm-b",
+  "aula": "adm-b-10",
+  "topico": "Habilitação",
+  "subassunto": "Classificação dos documentos",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada documento à capacidade que ele comprova.",
+  "enunciado": "Na habilitação de uma sociedade empresária, a autorização exigida para o exercício da atividade integra a habilitação jurídica, ao passo que a certidão negativa de feitos sobre falência integra a regularidade fiscal, social e trabalhista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A autorização para exercer a atividade é exigida, quando cabível, na habilitação jurídica, conforme o art. 66 da Lei 14.133/2021. A certidão relativa à falência serve para avaliar a capacidade econômico-financeira, conforme o art. 69, II.",
+  "pegadinha": "A forma de certidão negativa sugere que se trata de regularidade fiscal.",
+  "conhecimento": "O conteúdo da certidão determina a categoria de habilitação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-02",
+  "materia": "adm-a",
+  "aula": "adm-a-08",
+  "topico": "Registro cadastral",
+  "subassunto": "Inscrição posterior ao edital",
+  "dificuldade": 5,
+  "raciocinio": "Compare a data do cadastro com o fim do prazo para propostas.",
+  "enunciado": "Em licitação regularmente restrita a fornecedores cadastrados, é vedado excluir o interessado pelo simples fato de ter concluído o cadastro após a divulgação do edital, ainda no prazo de apresentação das propostas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 87, §§ 3º e 4º, da Lei 14.133/2021 admite essa restrição sob condições. Quem se cadastra dentro do prazo das propostas também pode concorrer.",
+  "pegadinha": "A restrição parece congelar a lista na data de publicação.",
+  "conhecimento": "O prazo das propostas também delimita a admissão de novos cadastrados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-03",
+  "materia": "adm-b",
+  "aula": "adm-b-09",
+  "topico": "Obras e serviços de engenharia",
+  "subassunto": "Risco na contratação semi-integrada",
+  "dificuldade": 5,
+  "raciocinio": "Separe a aprovação do projeto da responsabilidade pela mudança.",
+  "enunciado": "Na contratação semi-integrada, demonstrada a superioridade da inovação quanto à facilidade de manutenção, a alteração do projeto básico previamente autorizada pela Administração deixa a cargo do contratado todo o risco decorrente da mudança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 46, § 5º, da Lei 14.133/2021 admite a melhoria na manutenção como fundamento da alteração. A autorização prévia preserva a responsabilidade integral do contratado pelos riscos da mudança.",
+  "pegadinha": "A participação da Administração pode sugerir divisão do risco.",
+  "conhecimento": "O contratado assume integralmente os riscos da alteração que propôs.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-04",
+  "materia": "adm-a",
+  "aula": "adm-a-08",
+  "topico": "Formalização contratual",
+  "subassunto": "Eficácia em situação urgente",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o início dos efeitos do prazo de divulgação.",
+  "enunciado": "Em contratação direta celebrada em caráter de urgência, o contrato produz efeitos desde a assinatura, mas a Administração dispõe de vinte dias úteis a partir desse ato para divulgá-lo no Portal Nacional de Contratações Públicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 94, II e § 1º, da Lei 14.133/2021 dá eficácia imediata ao contrato urgente. Na contratação direta, a divulgação deve ocorrer em dez dias úteis, sob pena de nulidade. Os vinte dias úteis valem para licitação.",
+  "pegadinha": "A urgência altera o início dos efeitos e pode confundir a contagem.",
+  "conhecimento": "A forma de contratação define o prazo de divulgação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-05",
+  "materia": "adm-b",
+  "aula": "adm-b-09",
+  "topico": "Garantia contratual",
+  "subassunto": "Base de cálculo em serviço contínuo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a duração antes de aplicar o percentual.",
+  "enunciado": "Para um serviço contínuo contratado por três anos, a garantia de execução fixada em 5% incidirá sobre o valor inicial de todo o período, ainda que o edital discrimine o custo anual do serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 98, parágrafo único, da Lei 14.133/2021 manda usar o valor anual quando a vigência do serviço contínuo supera um ano. A mesma base vale nas prorrogações.",
+  "pegadinha": "O percentual é admissível, mas a base foi ampliada.",
+  "conhecimento": "Nos serviços contínuos plurianuais, calcula-se a garantia sobre o valor anual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-06",
+  "materia": "adm-b",
+  "aula": "adm-b-09",
+  "topico": "Matriz de riscos",
+  "subassunto": "Cobertura securitária e orçamento",
+  "dificuldade": 5,
+  "raciocinio": "Observe a preferência na alocação e o reflexo do risco no preço.",
+  "enunciado": "Ao estimar o valor de uma contratação, a Administração deve quantificar os efeitos financeiros da alocação de riscos, inclusive dos que tenham cobertura oferecida por seguradoras e sejam preferencialmente atribuídos ao contratado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 103, §§ 2º e 3º, da Lei 14.133/2021 dá preferência à transferência dos riscos seguráveis ao contratado. O custo dessa distribuição entra na estimativa da contratação.",
+  "pegadinha": "A transferência do risco pode parecer suficiente para excluir seu custo.",
+  "conhecimento": "A estimativa considera o custo da distribuição dos riscos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-07",
+  "materia": "adm-b",
+  "aula": "adm-b-09",
+  "topico": "Duração contratual",
+  "subassunto": "Contrato de eficiência sem investimento",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se há investimento antes de escolher o teto.",
+  "enunciado": "Para contrato de eficiência sem investimento que gere economia para a Administração, admite-se prazo de quinze anos, desde que a remuneração seja proporcional à economia efetivamente obtida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 110, I, da Lei 14.133/2021 limita esse contrato a dez anos. A remuneração proporcional à economia, prevista no art. 39, não amplia o prazo.",
+  "pegadinha": "O prazo de quinze anos pertence a outra hipótese de contratação.",
+  "conhecimento": "Sem investimento, o contrato de eficiência que gera economia pode durar até dez anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-08",
+  "materia": "adm-a",
+  "aula": "adm-a-08",
+  "topico": "Execução contratual",
+  "subassunto": "Encargos por falha de fiscalização",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada tipo de encargo à responsabilidade correspondente.",
+  "enunciado": "Em serviço contínuo com dedicação exclusiva de mão de obra, comprovada falha na fiscalização das obrigações do contratado, a Administração responde subsidiariamente pelos encargos trabalhistas e solidariamente pelos previdenciários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 121, § 2º, da Lei 14.133/2021 distingue as duas dívidas. Quanto à trabalhista, a Administração responde em segundo plano. Quanto à previdenciária, pode ser cobrada diretamente.",
+  "pegadinha": "A mesma falha gera formas diferentes de responsabilidade.",
+  "conhecimento": "A solidariedade recai sobre os encargos previdenciários na hipótese descrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-09",
+  "materia": "adm-a",
+  "aula": "adm-a-08",
+  "topico": "Alteração unilateral",
+  "subassunto": "Supressão em reforma de equipamento",
+  "dificuldade": 5,
+  "raciocinio": "Em reforma de equipamento, o acréscimo unilateral de 30% do valor inicial atualizado do contrato está dentro do limite legal, assim como estaria uma supressão unilateral de igual percentual.",
+  "enunciado": "Em contrato de reforma de equipamento, a Administração pode impor, nas condições pactuadas, supressão quantitativa correspondente a 30% do valor inicial atualizado, pois a reforma admite alteração unilateral de até 50%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 125 da Lei 14.133/2021 reserva o limite de 50% aos acréscimos em reformas de edifícios ou equipamentos. Para a supressão unilateral, o teto continua em 25%.",
+  "pegadinha": "O limite especial foi aplicado à redução do objeto.",
+  "conhecimento": "Na reforma, o sentido da alteração define o limite obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-10",
+  "materia": "adm-b",
+  "aula": "adm-b-10",
+  "topico": "Extinção contratual",
+  "subassunto": "Culpa exclusiva da Administração",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem causou a extinção e quais pagamentos subsistem.",
+  "enunciado": "Se o contrato for extinto por culpa exclusiva da Administração, o contratado fará jus ao pagamento do custo de desmobilização mesmo que já tenha recebido integralmente pelas prestações executadas até a extinção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 138, § 2º, II e III, da Lei 14.133/2021 separa a remuneração pelo trabalho realizado do custo de retirar a estrutura mobilizada. Quitar o trabalho executado preserva o direito à desmobilização devida.",
+  "pegadinha": "A quitação da execução pode parecer quitação de todos os custos.",
+  "conhecimento": "O custo de desmobilização constitui parcela autônoma nessa hipótese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-11",
+  "materia": "adm-b",
+  "aula": "adm-b-10",
+  "topico": "Sanções administrativas",
+  "subassunto": "Prescrição e acordo de leniência",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie os fatos que suspendem e os que interrompem a contagem.",
+  "enunciado": "Na apuração de infração sujeita a impedimento de licitar e contratar, a prescrição quinquenal conta-se da ciência da infração pela Administração e é interrompida pela celebração de acordo de leniência previsto na lei anticorrupção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 158, § 4º, I e II, da Lei 14.133/2021 fixa o início na ciência da infração. O acordo de leniência suspende o prazo. A instauração do processo de responsabilização interrompe a contagem.",
+  "pegadinha": "O marco inicial está correto, mas o efeito do acordo foi trocado.",
+  "conhecimento": "A suspensão conserva o tempo já transcorrido e a interrupção reinicia a contagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-05-12",
+  "materia": "adm-b",
+  "aula": "adm-b-10",
+  "topico": "Recursos contra sanções",
+  "subassunto": "Declaração de inidoneidade",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie o meio de impugnação dos prazos para pedir e decidir.",
+  "enunciado": "Da declaração de inidoneidade para licitar ou contratar cabe apenas pedido de reconsideração, com efeito suspensivo até a decisão final, cujo prazo máximo é de vinte dias úteis a contar do recebimento do pedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 167 e 168 da Lei 14.133/2021 dão ao interessado quinze dias úteis da intimação para pedir reconsideração. A autoridade dispõe de vinte dias úteis do recebimento para decidir. Até a decisão final, a sanção fica suspensa.",
+  "pegadinha": "Os dois prazos têm destinatários e marcos iniciais diferentes.",
+  "conhecimento": "A reconsideração da declaração de inidoneidade suspende os efeitos da decisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-01",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle interno",
+  "subassunto": "Omissão na comunicação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o destinatário da comunicação e o vínculo entre os responsáveis.",
+  "enunciado": "Os responsáveis pelo controle interno de um órgão federal que, cientes de irregularidade, deixarem de comunicá-la ao Tribunal de Contas da União sujeitam-se a responsabilidade subsidiária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 74, § 1º, da Constituição exige a comunicação ao Tribunal de Contas da União. Quem se omite pode responder solidariamente, sem que se tenha de cobrar primeiro do autor da irregularidade.",
+  "pegadinha": "A troca está na ordem de cobrança implícita na responsabilidade subsidiária.",
+  "conhecimento": "A omissão pode gerar responsabilidade solidária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-02",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle popular",
+  "subassunto": "Denúncia e ação civil pública",
+  "dificuldade": 5,
+  "raciocinio": "Compare os requisitos de legitimidade das duas vias.",
+  "enunciado": "Uma associação constituída há oito meses pode, na forma da lei, denunciar irregularidade ao Tribunal de Contas da União, embora ainda não preencha o requisito temporal ordinário para propor ação civil pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 74, § 2º, da Constituição inclui as associações entre os legitimados para denunciar e não exige um ano de existência. Para a ação civil pública, a regra geral exige ao menos um ano de constituição e finalidade institucional compatível com o pedido (Lei 7.347/1985, art. 5º, V).",
+  "pegadinha": "O prazo de constituição de uma via pode ser indevidamente transportado para a outra.",
+  "conhecimento": "A denúncia ao tribunal de contas tem legitimados próprios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-03",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Processo administrativo",
+  "subassunto": "Revisão de sanção",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o efeito do fato novo sobre a iniciativa e o momento da revisão.",
+  "enunciado": "Encerrada a via recursal em processo administrativo federal, a autoridade pode, anos depois, instaurar de ofício a revisão da sanção se surgirem fatos novos capazes de evidenciar sua inadequação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 65 da Lei 9.784/1999 admite revisão a qualquer tempo, a pedido ou por iniciativa da Administração. Os fatos novos devem ser relevantes para avaliar se a sanção foi adequada.",
+  "pegadinha": "O fim do prazo recursal pode ser confundido com o fim da possibilidade de revisão.",
+  "conhecimento": "A revisão de sanção independe de recurso pendente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-04",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle judicial",
+  "subassunto": "Reclamação constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o acesso geral à Justiça do requisito da via escolhida.",
+  "enunciado": "O interessado que ainda dispõe de recurso administrativo contra ato que contraria súmula vinculante pode levar a lesão ao Judiciário desde logo, inclusive por reclamação constitucional contra esse ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o acesso à Justiça independe do esgotamento dos recursos administrativos (Constituição, art. 5º, XXXV). Para a reclamação contra o ato administrativo, o art. 7º, § 1º, da Lei 11.417/2006 exige esgotar essas vias.",
+  "pegadinha": "A regra geral de acesso à Justiça foi estendida à reclamação.",
+  "conhecimento": "A reclamação por violação de súmula vinculante tem requisito específico contra ato administrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-05",
+  "materia": "adm-b",
+  "aula": "adm-b-03",
+  "topico": "Prescrição administrativa",
+  "subassunto": "Infração permanente",
+  "dificuldade": 5,
+  "raciocinio": "Localize o marco inicial conforme a natureza da infração.",
+  "enunciado": "Uma autarquia federal constatou, no exercício do poder de polícia, infração permanente sem caráter penal que perdurou por mais dois anos após a vistoria. O prazo prescricional quinquenal da ação punitiva começou na data da vistoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei 9.873/1999 fixa o prazo de cinco anos. Na infração permanente, a contagem começa quando a conduta cessa, dois anos depois da vistoria no caso descrito.",
+  "pegadinha": "A constatação e o fim da infração ocorreram em datas diferentes.",
+  "conhecimento": "Para infração permanente ou continuada, conta-se da cessação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-06",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Prescrição disciplinar",
+  "subassunto": "Prazos para destituição e suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada penalidade ao respectivo prazo estatutário.",
+  "enunciado": "Duas infrações disciplinares de servidores civis federais, sem caráter penal, são puníveis, respectivamente, com destituição de cargo em comissão e suspensão. Os prazos de prescrição da ação disciplinar são de cinco e de dois anos, nessa ordem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 142, I e II, da Lei 8.112/1990 prevê cinco anos para destituição de cargo em comissão e demissão. Para suspensão, prevê dois anos.",
+  "pegadinha": "A destituição pode ser confundida com sanção sujeita ao prazo bienal.",
+  "conhecimento": "A destituição acompanha o prazo da demissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-07",
+  "materia": "adm-b",
+  "aula": "adm-b-12",
+  "topico": "Tribunal de Contas",
+  "subassunto": "Escolha de ministros",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem indica os nomes de quem escolhe e aprova.",
+  "enunciado": "Das três vagas de ministro do Tribunal de Contas da União cuja escolha cabe ao presidente da República, duas são preenchidas alternadamente entre auditores e membros do Ministério Público junto ao tribunal, a partir de listas tríplices elaboradas pelo Senado Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O próprio tribunal elabora as listas tríplices. O Senado aprova a escolha presidencial, conforme o art. 73, § 2º, I, da Constituição.",
+  "pegadinha": "A aprovação da escolha foi confundida com a formação da lista.",
+  "conhecimento": "O tribunal indica os nomes e o presidente escolhe com aprovação do Senado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-08",
+  "materia": "adm-b",
+  "aula": "adm-b-12",
+  "topico": "Controle externo",
+  "subassunto": "Tribunais de contas municipais",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie manter órgão existente de instalar órgão já criado.",
+  "enunciado": "Um tribunal de contas municipal validamente criado antes da vedação constitucional à criação de novos órgãos dessa espécie, mas ainda não instalado, poderá ser instalado sob a disciplina constitucional vigente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição veda expressamente também a instalação, nos arts. 31, § 1º, e 75. A existência de ato anterior de criação não afasta essa proibição.",
+  "pegadinha": "Criação e instalação são etapas distintas alcançadas pela vedação.",
+  "conhecimento": "A proteção dos órgãos existentes não autoriza novas instalações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-09",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Mandado de segurança",
+  "subassunto": "Documento em poder da autoridade",
+  "dificuldade": 5,
+  "raciocinio": "Examine se a prova já existe e quem a detém.",
+  "enunciado": "Em mandado de segurança, a recusa da autoridade em fornecer certidão de documento indispensável à prova do alegado autoriza o juiz a ordenar sua exibição em dez dias, ainda que a inicial tenha sido apresentada sem esse documento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O documento já existe e a autoridade impediu o acesso a ele. O art. 6º, § 1º, da Lei 12.016/2009 determina que o juiz ordene a exibição do original ou de cópia autêntica em dez dias.",
+  "pegadinha": "A falta do documento na inicial pode parecer incompatível com a prova pré-constituída.",
+  "conhecimento": "A exibição de documento existente é compatível com o rito especial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-10",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Habeas data",
+  "subassunto": "Retificação de registro",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a pretensão de corrigir dados próprios altera a via judicial.",
+  "enunciado": "Após obter acesso à própria ficha em cadastro governamental, um servidor teve negada a correção de dado pessoal inexato. Com prova documental da inexatidão e da recusa, a via adequada para retificá-lo é o mandado de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O habeas data também serve para corrigir dados pessoais, mesmo quando o titular já os conhece. A Constituição exclui do mandado de segurança os direitos amparados por habeas data (art. 5º, LXIX e LXXII, b).",
+  "pegadinha": "A prova documental não afasta o cabimento do remédio específico.",
+  "conhecimento": "O habeas data alcança tanto o acesso quanto a retificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-11",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Mandado de injunção",
+  "subassunto": "Omissão parcial",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o efeito da norma incompleta sobre o exercício do direito.",
+  "enunciado": "Editada norma que regulamenta apenas parte de um direito constitucional, subsiste o cabimento de mandado de injunção se a insuficiência da disciplina normativa inviabilizar o exercício desse direito pelo impetrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 13.300/2016 admite que a omissão seja parcial. É preciso que a parte ausente impeça o exercício do direito constitucional.",
+  "pegadinha": "A existência de alguma regulamentação pode ocultar a omissão relevante.",
+  "conhecimento": "A insuficiência normativa precisa impedir o exercício do direito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-06-12",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Classificação do controle",
+  "subassunto": "Momento e origem",
+  "dificuldade": 5,
+  "raciocinio": "Tome como referência a atividade fiscalizada e a posição do fiscal.",
+  "enunciado": "Durante a execução de um programa federal, a unidade de controle interno do próprio ministério gestor acompanha as metas à medida que as ações se desenvolvem. Quanto à execução do programa, a fiscalização é concomitante, embora o plano já tenha sido aprovado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A fiscalização acompanha a execução do programa enquanto ela ocorre. A aprovação do plano encerrou outra etapa. O art. 74, I, da Constituição inclui a avaliação da execução dos programas de governo entre as funções do controle interno.",
+  "pegadinha": "A data de aprovação do plano pode levar à classificação como controle posterior.",
+  "conhecimento": "O momento do controle depende da atividade examinada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-01",
+  "materia": "adm-b",
+  "aula": "adm-b-11",
+  "topico": "Evolução constitucional",
+  "subassunto": "Responsabilidade objetiva em 1946",
+  "dificuldade": 5,
+  "raciocinio": "Compare o alcance das duas Constituições.",
+  "enunciado": "A Constituição de 1946 já dispensava a vítima de provar a culpa do funcionário para obter reparação da pessoa jurídica de direito público interno e estendia expressamente esse regime às prestadoras privadas de serviços públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 194 da Constituição de 1946 tratava das pessoas jurídicas de direito público interno. A inclusão expressa das prestadoras privadas veio com o art. 37, § 6º, da Constituição de 1988.",
+  "pegadinha": "A segunda parte antecipa a ampliação do regime.",
+  "conhecimento": "A responsabilidade objetiva estatal antecede a extensão constitucional às prestadoras privadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-02",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Culpa do serviço",
+  "subassunto": "Atraso e culpa anônima",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a prova da falha da identificação do agente.",
+  "enunciado": "Em demanda fundada na culpa anônima do serviço, a prova de que o atraso negligente da Administração causou o dano pode bastar mesmo sem identificação do servidor faltoso, preservada a natureza subjetiva da responsabilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A culpa recai sobre o funcionamento do serviço. A vítima pode demonstrar a demora culposa e sua ligação com o prejuízo sem apontar quem falhou.",
+  "pegadinha": "Dispensar a identificação do servidor parece dispensar a própria culpa.",
+  "conhecimento": "A culpa administrativa admite prova da falha do serviço como um todo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-03",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Dano ambiental",
+  "subassunto": "Solidariedade e ordem de execução",
+  "dificuldade": 5,
+  "raciocinio": "Separe a obrigação de reparar da ordem de cobrança.",
+  "enunciado": "Se a omissão do poder público na fiscalização contribuiu decisivamente para agravar dano ambiental, a solidariedade com o poluidor direto permite ao credor iniciar a execução indistintamente contra qualquer dos dois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 652 do STJ distingue a responsabilidade solidária da execução subsidiária. A cobrança deve recair primeiro sobre o poluidor direto.",
+  "pegadinha": "A solidariedade sugere livre escolha de quem executar primeiro.",
+  "conhecimento": "A execução contra o ente público omisso é subsidiária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-04",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Dano nuclear",
+  "subassunto": "Prescrição na hipótese ordinária",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a origem do material envolvido no acidente.",
+  "enunciado": "Em acidente nuclear causado por material que permaneceu regularmente sob a guarda do operador, a pretensão indenizatória fundada na lei especial sujeita-se ao prazo de dez anos contado do acidente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 da Lei 6.453/1977 fixa dez anos a partir do acidente. A regra especial do parágrafo único trata de material perdido, subtraído ou abandonado.",
+  "pegadinha": "O prazo geral das ações contra a Fazenda Pública não rege essa pretensão especial.",
+  "conhecimento": "Na situação ordinária, a prescrição prevista na lei nuclear é decenal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-05",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Transporte aéreo",
+  "subassunto": "Âmbito da autorização federal",
+  "dificuldade": 5,
+  "raciocinio": "Confira a matrícula, o operador e o local do evento.",
+  "enunciado": "A autorização legal para a União assumir despesas de responsabilidade civil por atentado terrorista no exterior contra aeronave de matrícula nacional, operada por empresa nacional de transporte aéreo público, exclui o táxi aéreo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei 10.744/2003 alcança eventos dentro e fora do País. A lei exclui as empresas de táxi aéreo mesmo quando a matrícula é nacional.",
+  "pegadinha": "O local do atentado pode desviar a atenção da modalidade de transporte.",
+  "conhecimento": "A autorização alcança eventos no exterior com as restrições legais quanto à aeronave e ao operador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-06",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Cobertura jornalística",
+  "subassunto": "Culpa exclusiva do profissional",
+  "dificuldade": 5,
+  "raciocinio": "Examine o conteúdo e a delimitação do aviso.",
+  "enunciado": "Um repórter foi ferido por policiais ao cobrir uma manifestação tumultuada. Para caracterizar culpa exclusiva do profissional, basta que ele tenha permanecido no local após aviso ostensivo de risco geral, sem delimitação de área.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Tema 1.055 do STF exige advertência clara e ostensiva sobre o acesso a uma área delimitada de grave risco físico. Um alerta genérico não basta para aplicar essa excludente.",
+  "pegadinha": "O aviso é ostensivo, mas não indica onde o acesso é perigoso.",
+  "conhecimento": "A excludente depende do descumprimento da advertência específica sobre a área de grave risco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-07",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Omissão específica",
+  "subassunto": "Segurança em hospital público",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a omissão contribuiu diretamente para o resultado.",
+  "enunciado": "Se a falta de segurança mínima em hospital público contribuiu de modo específico e decisivo para o homicídio de um paciente, a autoria do crime por terceiro não impede a responsabilização objetiva do ente público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No REsp 1.708.325, o STJ reconheceu a falha em um dever específico de proteção. A conduta do terceiro não foi a única causa do dano.",
+  "pegadinha": "A autoria do crime pode ser confundida com a causa exclusiva do dano.",
+  "conhecimento": "A omissão específica pode concorrer com a ação de terceiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-08",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Custódia estatal",
+  "subassunto": "Condições de encarceramento",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual prova se exige além do dano e do nexo.",
+  "enunciado": "Demonstrado que condições ilegais de encarceramento causaram dano moral ao detento, a indenização por deficiência das instalações prisionais ainda depende da prova de culpa administrativa na conservação do estabelecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Tema 365 do STF aplica o art. 37, § 6º, da Constituição à custódia prisional. Comprovados o dano moral e sua ligação com as condições inadequadas, dispensa-se a prova de culpa.",
+  "pegadinha": "A deficiência estrutural é tratada como omissão genérica.",
+  "conhecimento": "A proteção específica do preso abrange os danos morais causados pelas condições de custódia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-09",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Dano moral",
+  "subassunto": "Legitimidade dos herdeiros",
+  "dificuldade": 5,
+  "raciocinio": "Distinga propor a demanda de dar continuidade ao processo.",
+  "enunciado": "Falecida a vítima de dano moral causado por agente em serviço, os herdeiros têm legitimidade para prosseguir na ação indenizatória contra o ente público, mas a transmissão da pretensão pressupõe que a vítima já a tenha ajuizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 642 do STJ reconhece que o direito à indenização passa aos herdeiros. Eles podem iniciar a ação mesmo que a vítima não tenha recorrido à Justiça em vida.",
+  "pegadinha": "A legitimidade para prosseguir na ação é apresentada como limite.",
+  "conhecimento": "Os herdeiros podem ajuizar a ação relativa ao dano moral sofrido pelo falecido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-10",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Opinião técnica",
+  "subassunto": "Responsabilidade de quem decide",
+  "dificuldade": 5,
+  "raciocinio": "Separe a conduta do parecerista dos elementos disponíveis ao decisor.",
+  "enunciado": "Sem conluio com o parecerista, o gestor que adotou parecer técnico só pode ser responsabilizado pelo erro grosseiro contido no parecer se dispunha de elementos suficientes para identificá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 6º, do Decreto 9.830/2019 afasta a transferência automática da responsabilidade. Sem conluio, importa saber se quem decidiu tinha elementos para perceber a falha grave.",
+  "pegadinha": "O erro grosseiro já foi demonstrado quanto ao autor do parecer.",
+  "conhecimento": "A responsabilidade pelo parecer exige análise própria da situação de quem o adotou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-11",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Prescrição",
+  "subassunto": "Prestadora privada de serviço público",
+  "dificuldade": 5,
+  "raciocinio": "Observe em que atividade ocorreu o dano.",
+  "enunciado": "A pretensão de um pedestre contra concessionária privada, por lesão extracontratual causada por empregado na prestação do serviço público, segue o prazo trienal de reparação civil, dada a natureza privada da ré.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º-C da Lei 9.494/1997 prevê prazo de cinco anos. Ele alcança também as prestadoras privadas pelos danos causados por seus agentes no serviço público.",
+  "pegadinha": "O prazo civil geral parece aplicável em razão da personalidade jurídica da ré.",
+  "conhecimento": "A prestação de serviço público atrai a regra quinquenal nessa hipótese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-07-12",
+  "materia": "adm-a",
+  "aula": "adm-a-10",
+  "topico": "Operação policial",
+  "subassunto": "Prova de excludente",
+  "dificuldade": 5,
+  "raciocinio": "Localize o ônus da prova quanto à ruptura do nexo causal.",
+  "enunciado": "Na ação indenizatória de transeunte atingido por disparo durante operação policial, incumbe ao ente público demonstrar o fato exclusivo de terceiro que invoca para afastar o nexo causal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Tema 1.237 do STF atribui ao ente público a prova das causas que excluem sua responsabilidade. Se alegar que um terceiro foi a única causa do dano, cabe ao ente demonstrar essa versão.",
+  "pegadinha": "A necessidade de nexo causal pode levar à inversão do ônus de provar a excludente.",
+  "conhecimento": "A prova da excludente alegada na operação cabe ao ente federativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-01",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico",
+  "subassunto": "Emprego em estatal",
+  "dificuldade": 5,
+  "raciocinio": "Separe a seleção do empregado do regime do vínculo.",
+  "enunciado": "Em sociedade de economia mista que explora atividade econômica, o concurso para admissão em emprego permanente pode ser apenas de provas, ainda que o vínculo a ser constituído seja trabalhista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, II, da Constituição admite concurso de provas ou de provas e títulos. O regime privado previsto no art. 173, § 1º, II, rege o vínculo de trabalho e convive com essa exigência de ingresso.",
+  "pegadinha": "O regime do contrato pode levar à falsa dispensa do concurso.",
+  "conhecimento": "A seleção pública é compatível com a contratação pela legislação trabalhista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-02",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Continuidade",
+  "subassunto": "Parada programada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se houve emergência ou simples programação técnica.",
+  "enunciado": "Uma concessionária programou a substituição de cabos por razões de segurança, sem situação de emergência. Nessa hipótese, a interrupção do serviço prescinde de aviso prévio aos usuários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, § 3º, I, da Lei 8.987/1995 exige aviso prévio para essa parada programada. A dispensa de aviso cabe em situação de emergência.",
+  "pegadinha": "A finalidade preventiva foi confundida com emergência.",
+  "conhecimento": "A interrupção programada por segurança das instalações exige aviso prévio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-03",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Serviço adequado",
+  "subassunto": "Atualidade",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a condição legal que abrange a expansão do serviço.",
+  "enunciado": "Para aferir a atualidade de um serviço público concedido, a fiscalização pode considerar a conservação das instalações, mas deve reservar a análise da expansão do serviço ao requisito da generalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, § 2º, da Lei 8.987/1995 inclui a expansão na própria atualidade. A conservação das instalações também integra esse requisito.",
+  "pegadinha": "A expansão parece dizer respeito exclusivamente ao alcance do atendimento.",
+  "conhecimento": "A atualidade abrange a melhoria e a expansão do serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-04",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Ampla defesa",
+  "subassunto": "Defesa técnica",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a oportunidade de defesa da representação profissional.",
+  "enunciado": "Em processo administrativo disciplinar, o servidor teve acesso à acusação, produziu provas e apresentou pessoalmente sua defesa. A sanção não é nula apenas por ter ele atuado sem advogado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, LV, da Constituição assegura a defesa. Segundo a Súmula Vinculante 5, a ausência de advogado nesse processo, por si só, não viola a Constituição.",
+  "pegadinha": "A garantia de defesa pode ser confundida com a obrigatoriedade de advogado.",
+  "conhecimento": "O exercício pessoal da defesa é compatível com o processo disciplinar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-05",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Contraditório",
+  "subassunto": "Participação processual",
+  "dificuldade": 5,
+  "raciocinio": "Observe em que momento se permitiu a manifestação.",
+  "enunciado": "Em processo administrativo, o acusado tomou ciência de toda a prova, mas foi impedido de se manifestar sobre ela em qualquer fase. A restrição atingiu a ampla defesa, preservado o contraditório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O contraditório assegurado pelo art. 5º, LV, da Constituição inclui a oportunidade de participar do processo. O acesso à prova sem possibilidade de resposta não basta.",
+  "pegadinha": "A ciência foi tomada como suficiente para assegurar o contraditório.",
+  "conhecimento": "O contraditório exige oportunidade de reação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-06",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Continuidade",
+  "subassunto": "Inadimplemento",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a notificação esgota as exigências para o corte.",
+  "enunciado": "Na interrupção de serviço concedido por inadimplemento do usuário, a concessionária deve considerar o interesse da coletividade ainda que tenha avisado previamente o devedor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º, § 3º, II, da Lei 8.987/1995 exige que se considere o interesse coletivo. O aviso ao usuário não dispensa essa avaliação.",
+  "pegadinha": "O aviso prévio pode parecer suficiente para justificar a interrupção.",
+  "conhecimento": "O interesse coletivo limita o corte por falta de pagamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-07",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Nepotismo",
+  "subassunto": "Iniciativa legislativa",
+  "dificuldade": 5,
+  "raciocinio": "Separe a origem da proibição da competência para propor a lei.",
+  "enunciado": "Embora a vedação ao nepotismo decorra diretamente dos princípios constitucionais, cabe privativamente ao chefe do Executivo iniciar projeto de lei que se limite a proibir essa prática em sua estrutura administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proibição decorre do art. 37, caput, da Constituição e independe de lei formal. Os julgamentos dos recursos extraordinários 579951 e 570392 esclarecem que a lei sobre essa vedação também pode ter iniciativa parlamentar.",
+  "pegadinha": "A incidência da norma no Executivo foi confundida com reserva de iniciativa.",
+  "conhecimento": "O Legislativo pode propor lei que se limite a vedar o nepotismo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-08",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Isonomia",
+  "subassunto": "Ação afirmativa",
+  "dificuldade": 5,
+  "raciocinio": "Distinga uniformidade de tratamento e igualdade material.",
+  "enunciado": "A reserva de vagas por critério étnico-racial no acesso ao ensino superior público pode concretizar a igualdade material, ainda que os candidatos se submetam às mesmas provas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A igualdade do art. 5º, caput, da Constituição admite diferenciações para reduzir desigualdades. O Tema 203 reconhece a constitucionalidade dessa ação afirmativa. A prova comum não impede a reserva de vagas.",
+  "pegadinha": "A uniformidade das provas não obriga a adoção de uma única lista de classificação.",
+  "conhecimento": "A igualdade material admite tratamento diferenciado na medida da desigualdade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-09",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Nepotismo",
+  "subassunto": "Designações recíprocas",
+  "dificuldade": 5,
+  "raciocinio": "Examine o ajuste entre os responsáveis pelas designações.",
+  "enunciado": "Dois dirigentes de autarquias distintas ajustaram designar, cada um, o cônjuge do outro para função gratificada. A diversidade de pessoas jurídicas afasta a vedação constitucional ao nepotismo nesse caso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 13 abrange a troca combinada de designações. O ajuste entre os dirigentes viola o art. 37, caput, da Constituição mesmo sem parentesco direto entre quem designa e quem recebe a função.",
+  "pegadinha": "A referência à mesma pessoa jurídica foi estendida ao nepotismo cruzado.",
+  "conhecimento": "O ajuste recíproco alcança também funções gratificadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-10",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Motivação",
+  "subassunto": "Reexame de ofício",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se a manutenção da decisão dispensa a fundamentação.",
+  "enunciado": "Em processo administrativo federal, a autoridade que, em reexame de ofício, mantém integralmente decisão favorável ao interessado continua obrigada a indicar os fatos e os fundamentos jurídicos da decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 50, VI, da Lei 9.784/1999 exige motivação no reexame de ofício. Essa exigência independe de mudança no resultado ou de prejuízo ao interessado.",
+  "pegadinha": "A manutenção do resultado pode sugerir dispensa de motivação.",
+  "conhecimento": "O reexame de ofício é hipótese expressa de motivação obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-11",
+  "materia": "adm-b",
+  "aula": "adm-b-01",
+  "topico": "Eficiência",
+  "subassunto": "Controle interno",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a inclusão no rol geral da previsão de controle.",
+  "enunciado": "Antes da inclusão da eficiência no caput do art. 37 da Constituição, já cabia ao controle interno avaliar a eficiência da aplicação de recursos públicos por entidades de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 74, II, da Constituição já previa essa avaliação. A Emenda Constitucional 19/1998 acrescentou a eficiência ao rol geral do art. 37.",
+  "pegadinha": "A data de inclusão no rol geral pode ser confundida com a primeira referência constitucional à eficiência.",
+  "conhecimento": "A avaliação da eficiência pelo controle interno antecede a reforma administrativa de 1998.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-08-12",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Proporcionalidade",
+  "subassunto": "Necessidade e ponderação",
+  "dificuldade": 5,
+  "raciocinio": "Separe a comparação entre meios do balanço entre custos e benefícios.",
+  "enunciado": "Uma restrição administrativa é apta ao fim pretendido e não há medida igualmente eficaz menos gravosa. Se o sacrifício imposto superar o benefício coletivo, o vício recairá sobre o requisito da necessidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, parágrafo único, VI, da Lei 9.784/1999 veda restrições excessivas. A falta de opção igualmente eficaz e mais branda satisfaz a necessidade. O desequilíbrio entre sacrifício e ganho viola a proporcionalidade em sentido estrito.",
+  "pegadinha": "A conclusão troca dois testes da proporcionalidade.",
+  "conhecimento": "A proporcionalidade em sentido estrito compara o custo da medida com o benefício alcançado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-01",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Atribuições das classes",
+  "subassunto": "Competência normativa",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a definição de atribuições da disciplina da promoção.",
+  "enunciado": "Na carreira de policial rodoviário federal, compete ao ministro da Justiça, mediante ato próprio, fixar tanto os procedimentos específicos de promoção quanto as atribuições específicas de cada classe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º do Decreto nº 8.282/2014 atribui ao ministro da Justiça os procedimentos específicos de promoção. Para definir as atribuições específicas, o art. 2º-A, § 2º, da Lei nº 9.654/1998 prevê ato conjunto dos ministros do Planejamento, Orçamento e Gestão e da Justiça.",
+  "pegadinha": "A competência individual para disciplinar procedimentos foi estendida às atribuições.",
+  "conhecimento": "A lei exige a participação de duas autoridades na definição das atribuições específicas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-02",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Efeitos da lei da carreira",
+  "subassunto": "Pensões e retroatividade",
+  "dificuldade": 5,
+  "raciocinio": "Separe a data de vigência do início dos efeitos financeiros.",
+  "enunciado": "A Lei nº 9.654/1998 alcança os proventos de aposentadoria e as pensões, e seus efeitos financeiros retroagem a 1º de janeiro de 1998, embora a vigência tenha começado na data da publicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 11 da Lei nº 9.654/1998 inclui aposentadorias e pensões. O art. 13 faz os efeitos financeiros alcançarem período anterior à publicação.",
+  "pegadinha": "A retroatividade tem alcance financeiro.",
+  "conhecimento": "A vigência e os efeitos financeiros têm marcos distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-03",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Promoção",
+  "subassunto": "Homologação do estágio probatório",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a exigência adicional da primeira mudança de classe.",
+  "enunciado": "Um PRF completou doze meses de efetivo exercício no último padrão da Terceira Classe, atingiu 80% das metas e comprovou 120 horas de capacitação válida. Sua promoção à Segunda Classe prescinde da homologação do estágio probatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, II e §§ 2º e 3º, e o anexo do Decreto nº 8.282/2014 exigem tempo, desempenho e capacitação. Para chegar à Segunda Classe, o policial também precisa da homologação do estágio probatório.",
+  "pegadinha": "Os três requisitos gerais estão satisfeitos, mas falta o específico.",
+  "conhecimento": "A primeira promoção exige estágio probatório homologado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-04",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Avaliação de desempenho",
+  "subassunto": "Requisição e cessão",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o destino do servidor antes de escolher o critério de avaliação.",
+  "enunciado": "Para fins de progressão e promoção, o policial rodoviário federal requisitado pela Vice-Presidência da República submete-se às mesmas regras de avaliação aplicáveis a quem permanece em exercício na PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, § 2º, do Decreto nº 8.282/2014 inclui expressamente essa requisição. O uso do resultado institucional previsto no § 3º vale para outras hipóteses de cessão.",
+  "pegadinha": "A saída do órgão pode sugerir a aplicação automática da nota institucional.",
+  "conhecimento": "O destino e a modalidade de movimentação determinam a regra de avaliação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-05",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Desenvolvimento na carreira",
+  "subassunto": "Transição entre regulamentos",
+  "dificuldade": 5,
+  "raciocinio": "Confira o tratamento dos períodos já iniciados.",
+  "enunciado": "O interstício de um PRF já em curso na publicação do Decreto nº 8.282/2014 teve sua contagem preservada e ficou sujeito, para a concessão da progressão, ao regime anterior, ressalvados os arts. 3º e 6º do Decreto nº 84.669/1980 e observada a normatização complementar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 do Decreto nº 8.282/2014 manteve a disciplina anterior para os períodos em andamento, com duas exclusões. O art. 14 preservou o tempo já contado.",
+  "pegadinha": "A data da concessão pode ser posterior à mudança de regulamento.",
+  "conhecimento": "A regra de transição considera se o interstício já estava em curso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-06",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Localidades estratégicas",
+  "subassunto": "Beneficiários da indenização",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o plano de cargos também consta da lei.",
+  "enunciado": "Em posto da PRF situado em localidade estratégica, a indenização por efetivo trabalho no combate a delitos transfronteiriços restringe-se, entre os servidores do órgão, aos titulares do cargo de policial rodoviário federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 1º, II e V, da Lei nº 12.855/2013 contempla dois grupos da PRF. Também estão incluídos os ocupantes de cargos efetivos do Plano Especial de Cargos do departamento.",
+  "pegadinha": "A restrição à carreira policial exclui o plano especial.",
+  "conhecimento": "O vínculo efetivo com o plano especial também permite receber a indenização, atendidos os demais requisitos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-07",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Segurança viária",
+  "subassunto": "Competência municipal",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a enumeração constitucional é fechada.",
+  "enunciado": "No âmbito municipal, a competência dos órgãos ou entidades executivos e de seus agentes de trânsito em matéria de segurança viária abrange, em caráter taxativo, educação, engenharia e fiscalização de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 144, § 10, I e II, da Constituição identifica os responsáveis e menciona as três atividades. A lei pode prever outras que assegurem mobilidade urbana eficiente.",
+  "pegadinha": "A lista está correta, mas foi tratada como exaustiva.",
+  "conhecimento": "O rol constitucional de atividades de segurança viária é aberto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-08",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Segurança pública",
+  "subassunto": "Repressão ao descaminho",
+  "dificuldade": 5,
+  "raciocinio": "Delimite o alcance da exclusividade atribuída à polícia federal.",
+  "enunciado": "A atuação da PRF na repressão ao descaminho em rodovia federal é compatível com a competência constitucional da polícia federal para reprimir esse delito e com a exclusividade desta nas funções de polícia judiciária da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 144, § 1º, II e IV, da Constituição reserva à polícia federal a função de polícia judiciária da União e admite a atuação de outros órgãos contra o descaminho. O art. 1º, X, do Decreto nº 1.655/1995 inclui essa repressão entre as atribuições da PRF nas rodovias federais.",
+  "pegadinha": "A exclusividade de uma função pode ser confundida com exclusividade na repressão ao delito.",
+  "conhecimento": "A PRF pode atuar contra o descaminho dentro de sua competência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-09",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Competências da PRF",
+  "subassunto": "Direito de vizinhança",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a solicitação de providências da interdição de obras.",
+  "enunciado": "Ao constatar obra não autorizada que infrinja normas de vizinhança em rodovia federal, a PRF tem competência para promover a interdição, além de poder solicitar ao órgão rodoviário medidas emergenciais para assegurar a livre circulação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, VII, do Decreto nº 1.655/1995 prevê as duas providências. A PRF pode promover a interdição da obra e pedir medidas emergenciais ao órgão rodoviário.",
+  "pegadinha": "O pedido ao órgão rodoviário não esgota as atribuições da PRF.",
+  "conhecimento": "A interdição de obras não autorizadas integra a competência da PRF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-10",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Identidade funcional",
+  "subassunto": "Prioridade em serviço",
+  "dificuldade": 5,
+  "raciocinio": "Confira a qual prerrogativa se aplica a condição de estar em serviço.",
+  "enunciado": "O policial rodoviário federal que se identifique com a carteira funcional em local sob fiscalização da PRF tem franco acesso ao local e, ainda que fora de serviço, prioridade nos meios de comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º do Decreto nº 1.655/1995 prevê o acesso aos locais fiscalizados nos termos da legislação. A prioridade em transporte e comunicação vale somente em serviço.",
+  "pegadinha": "A carteira funcional foi tomada como condição suficiente para a prioridade.",
+  "conhecimento": "A prioridade depende de o policial estar em serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-11",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Identificação pessoal",
+  "subassunto": "Entrada em recinto particular",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a finalidade da apresentação do documento.",
+  "enunciado": "Se a apresentação da carteira de identidade for indispensável para ingresso em órgão particular, a portaria poderá conservar o documento até a saída do visitante, desde que respeite o limite de cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 2º, da Lei nº 5.553/1968 exige anotação dos dados no ato e devolução imediata. O prazo geral de cinco dias para extrair dados não se aplica ao controle de entrada.",
+  "pegadinha": "O prazo geral foi usado em situação com regra própria.",
+  "conhecimento": "A devolução deve ocorrer já na entrada, inclusive em órgão particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-09-12",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Identificação pessoal",
+  "subassunto": "Responsabilidade pela retenção",
+  "dificuldade": 5,
+  "raciocinio": "Compare a ordem dada com a conduta do preposto.",
+  "enunciado": "Um preposto recebeu instrução expressa para anotar os dados de uma certidão de casamento e devolvê-la de imediato. Se, contrariando a instrução, retiver indevidamente a fotocópia autenticada apresentada, ele responderá pela contravenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei nº 5.553/1968 protege também a fotocópia autenticada da certidão. Pelo art. 3º, parágrafo único, quem executa o ato responde quando desobedece a instrução expressa.",
+  "pegadinha": "A cópia autenticada e a desobediência precisam ser analisadas em conjunto.",
+  "conhecimento": "O executor responde pela retenção que praticar contra instrução expressa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-10-01",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Beneficiários",
+  "subassunto": "Plano Especial de Cargos da PRF",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a lei inclui o plano de cargos além da carreira policial.",
+  "enunciado": "Para receber a indenização de fronteira, o servidor efetivo do Plano Especial de Cargos da PRF em exercício em posto abrangido pela lei prescinde de integrar a carreira de policial rodoviário federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 1º, II e V, da Lei nº 12.855/2013 contempla separadamente a carreira policial e o Plano Especial de Cargos da PRF. O servidor do plano pode receber a verba se cumprir as demais condições.",
+  "pegadinha": "A referência a um posto policial pode sugerir que a verba é exclusiva de policiais.",
+  "conhecimento": "A lei também contempla servidores efetivos do plano especial da PRF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-10-02",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Beneficiários",
+  "subassunto": "Vínculo funcional",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o vínculo estatutário e o exercício no posto bastam.",
+  "enunciado": "Um servidor federal regido pela Lei nº 8.112/1990 trabalha em posto da PRF abrangido pela indenização de fronteira. Para receber a verba, basta que seu cargo seja efetivo, independentemente da carreira ou do plano de cargos a que pertença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 1º, da Lei nº 12.855/2013 exige que o cargo efetivo pertença a uma das carreiras ou a um dos planos previstos. Trabalhar no mesmo posto que um beneficiário não estende esse direito a todo servidor efetivo.",
+  "pegadinha": "O enunciado dispensa o enquadramento do cargo no rol legal.",
+  "conhecimento": "É preciso conferir tanto o cargo quanto o local de exercício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-10-03",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Beneficiários",
+  "subassunto": "Auditoria-Fiscal do Trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a carreira de auditoria trabalhista da carreira de auditoria tributária.",
+  "enunciado": "Em localidade estratégica, o enquadramento de auditor-fiscal do trabalho para fins de indenização de fronteira depende de exercício em unidade da Receita Federal vinculada à fiscalização de delitos transfronteiriços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, caput e § 1º, VIII, da Lei nº 12.855/2013 inclui a Auditoria-Fiscal do Trabalho e prevê unidades do Ministério do Trabalho e Emprego. O auditor pode preencher os requisitos em unidade desse ministério na localidade estratégica.",
+  "pegadinha": "A exigência de exercício na Receita confunde duas carreiras de auditoria.",
+  "conhecimento": "O exercício em unidade do Ministério do Trabalho e Emprego também pode dar direito à verba.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-10-04",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Cumulação",
+  "subassunto": "Parcela sem denominação específica",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a origem da outra indenização antes de comparar os valores.",
+  "enunciado": "Se o trabalho em localidade estratégica gerar, além da indenização de fronteira, outra verba indenizatória de valor inferior, será paga apenas a de fronteira, ainda que a outra verba não seja diária nem indenização de campo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º da Lei nº 12.855/2013 alcança também as demais indenizações decorrentes do trabalho naquela localidade. O parágrafo único manda pagar a de maior valor, que no caso é a de fronteira.",
+  "pegadinha": "As duas verbas citadas pelo nome não esgotam a proibição.",
+  "conhecimento": "A origem da parcela pode impedir a soma mesmo quando a lei não a menciona pelo nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-10-05",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Tributação",
+  "subassunto": "IRPF sobre jornada ampliada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o ajuste de jornada altera o tratamento fiscal da verba.",
+  "enunciado": "Um policial rodoviário federal fez plantão de doze horas em posto que dá direito à indenização de fronteira. A parcela da indenização correspondente às quatro horas que excederam a jornada de referência integra a base de cálculo do IRPF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, §§ 3º e 4º, da Lei nº 12.855/2013 manda ajustar a indenização à duração do plantão. O art. 4º afasta o imposto de renda sobre a verba inteira, inclusive sobre a parte decorrente do ajuste.",
+  "pegadinha": "A jornada de referência foi tratada como limite da não incidência do imposto.",
+  "conhecimento": "O ajuste proporcional mantém o tratamento tributário da indenização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-10-06",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Cumulação",
+  "subassunto": "Jornada reduzida e indenização de campo",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a verba pelas horas trabalhadas antes de compará-la com a de campo.",
+  "enunciado": "Em um dia de seis horas de trabalho em posto da PRF, um servidor preencheu os requisitos para a indenização de fronteira e para a de campo, esta de R$ 75,00. Pelo serviço desse dia, receberá apenas a indenização de campo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 2º, § 3º, da Lei nº 12.855/2013, seis horas correspondem a três quartos de R$ 91,00, ou R$ 68,25. O art. 3º e seu parágrafo único impedem a soma e determinam o pagamento dos R$ 75,00, valor maior.",
+  "pegadinha": "Comparar a verba de campo com o valor de oito horas inverte o resultado.",
+  "conhecimento": "A comparação considera a indenização de fronteira já ajustada à jornada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-01",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Requisitos da operação",
+  "subassunto": "Relevância sem emergência",
+  "dificuldade": 5,
+  "raciocinio": "Separe as características alternativas da ação do requisito de mobilização.",
+  "enunciado": "Um policial rodoviário federal trabalhou voluntariamente em parte do repouso remunerado em ação eventual de grande mobilização. Para fins da Lei nº 13.712/2018, a relevância da ação dispensa a demonstração de complexidade ou emergência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, parágrafo único, da Lei nº 13.712/2018 aceita qualquer uma das três características. A mobilização significativa continua exigida em todos os casos.",
+  "pegadinha": "O caráter emergencial da verba pode levar à exigência de urgência em toda operação.",
+  "conhecimento": "Uma ação relevante pode justificar a indenização mesmo sem urgência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-02",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Participação efetiva",
+  "subassunto": "Disponibilidade durante o repouso",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a adesão à escala da participação na ação.",
+  "enunciado": "Um policial rodoviário federal aderiu voluntariamente à escala de uma operação emergencial de grande mobilização, mas foi dispensado antes do início, sem prestar serviço. A inclusão na escala assegura-lhe a indenização da Lei nº 13.712/2018.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, parágrafo único, da Lei nº 13.712/2018 exige que o voluntário participe da ação. O policial foi dispensado antes de trabalhar, de modo que a adesão não gera pagamento.",
+  "pegadinha": "A escala é a unidade de pagamento, o que pode sugerir que basta constar dela.",
+  "conhecimento": "A disponibilidade do voluntário precisa resultar em participação efetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-03",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Pagamento",
+  "subassunto": "Unidade de cálculo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que se conta quando há mais de uma ação no mesmo turno.",
+  "enunciado": "Durante um único turno voluntário em parte do repouso remunerado, um policial rodoviário federal participou de duas ações emergenciais distintas que exigiram grande mobilização. Pela Lei nº 13.712/2018, cabe uma indenização por ação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, parágrafo único, da Lei nº 13.712/2018 toma por unidade o turno ou a escala de trabalho. As duas ações ocorreram no mesmo turno e geram um só pagamento.",
+  "pegadinha": "Confunde o número de ações com o de turnos trabalhados.",
+  "conhecimento": "A unidade de pagamento é o turno ou a escala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-04",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Competência",
+  "subassunto": "Definição do perfil do efetivo",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a quantidade de policiais das qualificações exigidas.",
+  "enunciado": "Para atender a uma demanda de fiscalização prevista no calendário regional de operações, o diretor-geral da PRF pode, por delegação prevista na Lei nº 13.712/2018, definir tanto o número quanto o perfil dos policiais necessários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, II e parágrafo único, da Lei nº 13.712/2018 abrange a necessidade quantitativa e a qualitativa. A segunda diz respeito ao perfil necessário para o trabalho.",
+  "pegadinha": "A delegação pode parecer restrita ao tamanho da equipe.",
+  "conhecimento": "O perfil do efetivo integra a matéria delegável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-05",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Competência",
+  "subassunto": "Limites da delegação expressa",
+  "dificuldade": 5,
+  "raciocinio": "Localize a atribuição a que se refere o parágrafo único.",
+  "enunciado": "A autorização expressa de delegação ao diretor-geral da PRF na Lei nº 13.712/2018 abrange tanto o dimensionamento do efetivo quanto a fixação dos critérios de recebimento da indenização, desde que preservada a impessoalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 2º da Lei nº 13.712/2018 menciona apenas o inciso II, relativo ao efetivo. Os critérios de recebimento constam do inciso I. Observar a impessoalidade não amplia essa autorização.",
+  "pegadinha": "Um princípio obrigatório aparece como condição para ampliar a delegação.",
+  "conhecimento": "A autorização expressa alcança apenas a definição das necessidades de pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-06",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Voluntariedade",
+  "subassunto": "Supremacia do interesse público",
+  "dificuldade": 5,
+  "raciocinio": "Confira se um princípio afasta a exigência de adesão voluntária.",
+  "enunciado": "Em ação emergencial que exija grande mobilização da PRF, a supremacia do interesse público permite, para fins da indenização da Lei nº 13.712/2018, equiparar à adesão voluntária o cumprimento de convocação compulsória durante parte do repouso remunerado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei nº 13.712/2018 exige que o policial se disponha a trabalhar durante o repouso. O art. 2º, I, exige respeito simultâneo à voluntariedade e à supremacia do interesse público.",
+  "pegadinha": "A urgência da operação parece autorizar a dispensa de um requisito pessoal.",
+  "conhecimento": "A adesão voluntária é requisito da indenização mesmo em emergência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-07",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Cumulação",
+  "subassunto": "Indenização de campo de maior valor",
+  "dificuldade": 5,
+  "raciocinio": "Compare as duas verbas antes de definir qual será paga.",
+  "enunciado": "Um policial rodoviário federal preencheu, pelo mesmo serviço, os requisitos da indenização da Lei nº 13.712/2018 e os da indenização de campo, de valor superior. Nessa hipótese, o pagamento deve limitar-se à indenização de campo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º e seu parágrafo único da Lei nº 13.712/2018 vedam somar essas verbas. Paga-se somente a maior, que no caso é a de campo.",
+  "pegadinha": "A verba específica do trabalho no repouso pode parecer preferencial.",
+  "conhecimento": "O valor determina qual das verbas incompatíveis será paga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-adm-11-08",
+  "materia": "carreira",
+  "aula": "carreira-02",
+  "topico": "Efeitos financeiros",
+  "subassunto": "Base da pensão por morte",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a incorporação ao subsídio do uso da verba em outro cálculo.",
+  "enunciado": "Ainda que a indenização da Lei nº 13.712/2018 tenha sido paga a um policial rodoviário federal em sucessivas operações, é vedado computar a média desses pagamentos na base de cálculo da pensão por morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, III, da Lei nº 13.712/2018 exclui a verba do cálculo da pensão por morte. Usar a média dos valores também faria a indenização influir nesse cálculo.",
+  "pegadinha": "O uso de uma média pode parecer permitido quando não há incorporação ao subsídio.",
+  "conhecimento": "A frequência dos pagamentos não altera a exclusão da verba do cálculo da pensão.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-dh-01-01",
   "materia": "dh",
   "aula": "dh-06",
