@@ -443,6 +443,3066 @@ export const FX_12: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-11-1-01",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Constar como expressão de inclusão",
+  "dificuldade": 5,
+  "raciocinio": "Reconstituir a relação entre a parte e o conjunto.",
+  "enunciado": "Em “Do inventário constam dois rádios portáteis”, a substituição de “Do inventário” por “No inventário” preservaria a regência e o sentido do verbo, mesmo com o sujeito posposto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os rádios figuram no inventário. Nesse sentido, algo pode constar de uma lista ou em uma lista. O sujeito é “dois rádios portáteis” nas duas versões.",
+  "pegadinha": "A construção com “de” também pode indicar composição.",
+  "conhecimento": "No sentido de figurar, constar admite as preposições “de” e “em”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-02",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Complemento comum a verbos coordenados",
+  "dificuldade": 5,
+  "raciocinio": "Testar cada verbo isoladamente com o termo compartilhado.",
+  "enunciado": "No segmento “os riscos a que o laudo alude e menciona em detalhe”, a preposição que antecede “que” atende à regência de ambos os verbos coordenados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O laudo alude aos riscos e menciona os riscos. Só o primeiro verbo pede “a”. Uma forma adequada é “os riscos a que o laudo alude e que menciona em detalhe”.",
+  "pegadinha": "A proximidade de sentido disfarça a diferença de regência.",
+  "conhecimento": "Verbos de regências distintas exigem que se respeite a construção própria de cada um.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-03",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Esquecer na construção pronominal",
+  "dificuldade": 5,
+  "raciocinio": "Repor o complemento depois de esquecer nas duas versões.",
+  "enunciado": "Para converter “as instruções de que o auxiliar se esqueceu” em construção não pronominal, seria suficiente suprimir “se”, mantendo-se a preposição por estar o complemento anteposto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O auxiliar se esqueceu das instruções ou esqueceu as instruções. A posição do complemento não muda a regência. Sem o pronome, a forma é “as instruções que o auxiliar esqueceu”.",
+  "pegadinha": "A distância entre o verbo e a preposição encobre a ligação entre eles.",
+  "conhecimento": "No sentido de deixar de lembrar, usa-se esquecer algo ou esquecer-se de algo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-04",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Chamar no sentido de qualificar",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a pessoa qualificada da qualidade que se atribui a ela.",
+  "enunciado": "Com o sentido de atribuir uma qualidade ao guia, admitem-se, na norma-padrão, tanto “Ninguém lhe chamou imprudente” quanto “Ninguém o chamou de imprudente”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem dá uma qualificação pode usar “lhe” ou “o” para indicar a pessoa. A palavra “imprudente” expressa a qualidade atribuída ao guia. O “de” que a introduz é facultativo.",
+  "pegadinha": "A escolha de “lhe” parece exigir a presença de “de”.",
+  "conhecimento": "Ao qualificar alguém, chamar admite objeto direto ou indireto e predicativo com ou sem “de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-05",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Coerência externa e premissa falsa",
+  "dificuldade": 5,
+  "raciocinio": "Separar a validade do raciocínio da verdade da premissa.",
+  "enunciado": "Em “Todos os mamíferos vivem em terra firme. A baleia é um mamífero. Logo, vive em terra firme”, a falha de coerência é interna, pois a conclusão contraria a premissa geral do trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A conclusão segue a regra que o texto apresenta. O problema aparece no confronto com a realidade, pois as baleias vivem na água. A falha é de coerência externa.",
+  "pegadinha": "Uma premissa falsa pode levar a uma conclusão compatível com ela.",
+  "conhecimento": "A coerência externa envolve a compatibilidade do texto com os fatos conhecidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-06",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Paradoxo e unidade de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Verificar em que sentido se emprega a ideia de presença.",
+  "enunciado": "Na descrição de uma sala em que todos evitavam a cadeira do antigo chefe, a frase “Nunca a ausência dele se fez tão presente” constitui um paradoxo compatível com a coerência do relato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O chefe estava ausente. A conduta dos demais tornava essa ausência perceptível. A oposição entre ausência e presença reforça a ideia central.",
+  "pegadinha": "A presença evocada na frase não é física.",
+  "conhecimento": "Um paradoxo preserva a coerência quando a aparente contradição contribui para o sentido do texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-07",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Compatibilidade de marcos temporais",
+  "dificuldade": 5,
+  "raciocinio": "Localizar o ponto a partir do qual se conta cada intervalo.",
+  "enunciado": "O relato “A busca terminou dois dias após o alerta. A equipe chegou um dia antes do fim da busca” permanece coerente se “um dia antes do fim da busca” for trocado por “um dia antes do alerta”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira versão, a equipe chegou um dia depois do alerta. Na segunda, já estava no local antes dele. O texto não fixa o alerta como condição para a chegada da equipe.",
+  "pegadinha": "A troca muda a sequência dos fatos e pode parecer contraditória.",
+  "conhecimento": "Uma alteração de sentido preserva a coerência se a nova versão for compatível com as demais informações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-08",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Condições para uma contradição interna",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se as afirmações se referem à mesma etapa.",
+  "enunciado": "Em “Nenhum pedido foi rejeitado no exame inicial. Parte dos pedidos foi rejeitada na revisão”, a coerência interna depende de que os pedidos revistos sejam distintos dos examinados inicialmente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Um pedido pode passar pelo exame inicial e ser rejeitado na revisão. Os resultados se referem a etapas diferentes. Os dois grupos podem até coincidir.",
+  "pegadinha": "A oposição entre os resultados desvia a atenção das etapas.",
+  "conhecimento": "Resultados opostos só se contradizem se atribuídos ao mesmo objeto sob as mesmas condições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-09",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Coerência do registro linguístico",
+  "dificuldade": 5,
+  "raciocinio": "Considerar a quem pertence cada modo de falar.",
+  "enunciado": "Ao reproduzir entre aspas a fala “A gente ficou lá um tempão”, um relato de linguagem formal incorre em incoerência de registro, ainda que identifique a testemunha como responsável pela fala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A testemunha usa uma expressão informal. O narrador registra as palavras dela sem adotar esse modo de falar. A diferença de registro é compatível com a mudança de voz.",
+  "pegadinha": "Atribui-se ao narrador a escolha de palavras da testemunha.",
+  "conhecimento": "A compatibilidade de registro deve ser avaliada em função de quem fala e da situação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-10",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Coerência espacial e ponto de vista",
+  "dificuldade": 5,
+  "raciocinio": "Reconstruir a orientação de cada observador.",
+  "enunciado": "Se dois viajantes percorrem a mesma trilha em sentidos opostos e indicam uma guarita, um à sua direita e o outro à sua esquerda, a coerência dos relatos dispensa a hipótese de haver duas guaritas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada viajante toma como referência o sentido em que se desloca. Ao inverter o sentido, o lado direito passa a ser o esquerdo. Ambos podem descrever a mesma guarita.",
+  "pegadinha": "As indicações de lado parecem fixas quando se ignora a posição de quem observa.",
+  "conhecimento": "A coerência espacial depende do ponto de referência adotado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-11",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Coerência da argumentação e juízo de valor",
+  "dificuldade": 5,
+  "raciocinio": "Confrontar a escolha com o critério declarado pelo próprio texto.",
+  "enunciado": "Um parecer que adote como único critério de escolha a duração do trajeto e recomende o percurso mais rápido, embora mais caro, mantém a coerência interna mesmo para o leitor que priorize o custo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parecer elegeu o tempo de viagem como critério. A recomendação segue esse critério. A preferência do leitor por economia não cria uma contradição no parecer.",
+  "pegadinha": "O leitor pode avaliar a escolha por um critério alheio ao parecer.",
+  "conhecimento": "A coerência argumentativa independe da adesão do leitor à tese defendida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-12",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Compatibilidade entre relatos atribuídos",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o que o narrador afirma do que cada fonte declara.",
+  "enunciado": "Em “Segundo o vigia, o portão estava aberto ao meio-dia. Segundo o porteiro, estava fechado nesse mesmo instante”, a divergência compromete a coerência interna do relato que reúne os depoimentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O narrador afirma que recebeu versões diferentes. Ele não assume como verdadeiros os dois estados do portão. A incompatibilidade está entre os depoimentos.",
+  "pegadinha": "Confundem-se versões registradas com fatos atestados pelo narrador.",
+  "conhecimento": "É coerente registrar declarações incompatíveis quando cada uma é atribuída à sua fonte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-13",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Conclusão geral e alcance dos dados",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o universo examinado com o universo da conclusão.",
+  "enunciado": "No argumento “Testamos apenas os veículos novos da frota. Todos passaram. Testamos a frota inteira”, a informação de que a frota inclui veículos antigos tornaria a conclusão incompatível com a primeira afirmação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O exame abrangeu apenas os veículos novos. Se há veículos antigos, uma parte da frota ficou de fora. A aprovação dos examinados não resolve essa contradição.",
+  "pegadinha": "A aprovação de todo o grupo examinado sugere cobertura de toda a frota.",
+  "conhecimento": "Uma conclusão que nega uma limitação expressa nas premissas compromete a coerência interna.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-14",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Valor temporal de desde que",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o trecho fixa um marco inicial ou impõe uma condição.",
+  "enunciado": "Em “Desde que a balança entrou em operação, a fila vem diminuindo”, a locução inicial equivale a “a partir do momento em que”, sem estabelecer, por si só, que o equipamento causou a redução da fila.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A entrada em operação marca o início do período observado. A redução da fila ocorreu nesse período. A expressão temporal não identifica a causa da redução.",
+  "pegadinha": "A coincidência no tempo pode sugerir uma causa.",
+  "conhecimento": "Com valor temporal, “desde que” introduz o marco inicial de um intervalo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-15",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Finalidade e consequência",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o objetivo de uma ação com o resultado efetivamente relatado.",
+  "enunciado": "A passagem de “A equipe deslocou a antena para ampliar o alcance do sinal” a “A equipe deslocou a antena, de modo que ampliou o alcance do sinal” mantém o valor de finalidade da oração final.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira versão apresenta o objetivo da mudança. A segunda afirma que o sinal passou a ter maior alcance. Nesse contexto, “de modo que” introduz uma consequência.",
+  "pegadinha": "O resultado narrado coincide com a meta pretendida.",
+  "conhecimento": "Uma relação de finalidade indica o objetivo e não garante que ele tenha sido alcançado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-16",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Justificativa de uma suposição",
+  "dificuldade": 5,
+  "raciocinio": "Determinar se a segunda oração justifica a fala ou produz o fato mencionado.",
+  "enunciado": "Em “A sala deve estar ocupada, pois há vozes lá dentro”, o segmento introduzido por “pois” fundamenta uma suposição e exprime a causa da ocupação da sala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As vozes são um indício de que há gente na sala. Elas explicam por que o falante chegou a essa conclusão. O motivo pelo qual as pessoas ocupam a sala não foi informado.",
+  "pegadinha": "A razão para acreditar em um fato se confunde com a causa desse fato.",
+  "conhecimento": "O “pois” explicativo pode introduzir a justificativa de uma afirmação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-17",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Contraste implícito por justaposição",
+  "dificuldade": 5,
+  "raciocinio": "Recuperar a expectativa criada pelo primeiro período.",
+  "enunciado": "Em “A promessa era reduzir a espera. O tempo médio na fila dobrou”, o emprego de “No entanto,” no início do segundo período explicitaria uma relação de oposição já sugerida pela justaposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A promessa cria a expectativa de uma espera menor. O resultado segue na direção oposta. O ponto separa as frases e deixa o contraste implícito.",
+  "pegadinha": "A falta de conjunção pode ocultar o vínculo entre os períodos.",
+  "conhecimento": "Na justaposição, o leitor recupera pelo contexto a relação entre as ideias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-18",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Proporção e conformidade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se um fato varia com outro ou segue um modelo.",
+  "enunciado": "Em “Consoante previa o plano, a espera diminuía à medida que novos guichês eram abertos”, os dois nexos exprimem, respectivamente, conformidade e condição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A queda da espera estava de acordo com o plano. À abertura de mais guichês correspondia uma espera menor. O segundo nexo indica proporção, e não condição.",
+  "pegadinha": "A abertura dos guichês pode parecer um requisito para a redução da espera.",
+  "conhecimento": "A relação proporcional associa a variação de um fato à variação de outro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-19",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Inclusão e limite temporal",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o termo sobre o qual recai cada ocorrência de “até”.",
+  "enunciado": "Em “Até os postos remotos receberam as fichas” e “Os postos receberam as fichas até ontem”, apenas na primeira ocorrência “até” equivale a “inclusive” e assinala a inclusão de um grupo pouco esperado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, os postos remotos também receberam as fichas, o que causa surpresa. Na segunda, “até” marca o limite de tempo do recebimento.",
+  "pegadinha": "A mesma palavra pode incluir um grupo ou indicar um limite.",
+  "conhecimento": "Com valor de inclusão, “até” pode destacar o caso menos esperado de uma série.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-11-1-20",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão sequencial",
+  "subassunto": "Especificação e exemplificação",
+  "dificuldade": 5,
+  "raciocinio": "Observar se o segundo segmento identifica todo o conjunto anunciado.",
+  "enunciado": "No trecho “O exame abrangeu vários componentes, por exemplo, os freios e os pneus”, o emprego de “a saber” em lugar de “por exemplo” manteria o caráter meramente ilustrativo da enumeração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os freios e os pneus aparecem como exemplos entre vários componentes. “A saber” anunciaria a identificação dos componentes mencionados. A lista passaria a ser lida como completa.",
+  "pegadinha": "As duas expressões podem anteceder uma lista.",
+  "conhecimento": "A especificação identifica o que foi anunciado e a exemplificação apresenta casos ilustrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-01",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Homônimos perfeitos da mesma classe",
+  "dificuldade": 5,
+  "raciocinio": "Compare o som e a escrita dos dois nomes, sem exigir mudança de classe.",
+  "enunciado": "Em “Guardou a manga madura no cesto e limpou a manga da camisa”, a classificação das duas ocorrências de “manga” como homônimos perfeitos independe de ambas serem substantivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A fruta e a parte da roupa têm nomes de sentidos distintos. A escrita e a pronúncia coincidem. Duas palavras da mesma classe também podem ser homônimas perfeitas.",
+  "pegadinha": "Exigir que um dos termos seja verbo exclui pares legítimos.",
+  "conhecimento": "A homonímia perfeita exige identidade de som e grafia entre palavras distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-02",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Paronímia e variantes",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a troca conserva o sentido ou cria outra leitura.",
+  "enunciado": "Na revisão de “Era procedente de um porto distante”, a troca de “procedente” por “precedente” seria comparável à de “assobio” por “assovio” quanto à preservação do sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Assobio” e “assovio” são variantes do mesmo nome. “Procedente” indica de onde alguém ou algo veio. “Precedente” indica o que veio antes, por isso a troca perde a ideia de origem.",
+  "pegadinha": "A pequena diferença na escrita pode ocorrer tanto em variantes quanto em parônimos.",
+  "conhecimento": "Variantes mantêm o significado da palavra, ao passo que parônimos têm sentidos distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-03",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Homonímia na fala",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua as grafias possíveis para o trecho ouvido.",
+  "enunciado": "Ouvida isoladamente, a frase “O técnico vai serrar o portão” admite também a leitura de que ele vai fechá-lo, ambiguidade decorrente de paronímia entre os verbos das duas leituras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Serrar” é cortar com serra. “Cerrar” pode significar fechar. Como os verbos têm som igual e escrita diferente, há homonímia homófona.",
+  "pegadinha": "A diferença de uma letra pode sugerir que os sons são apenas parecidos.",
+  "conhecimento": "Homófonos de grafia distinta podem gerar dúvida na fala que se desfaz na escrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-04",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Apreender em sentido intelectual",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a aquisição de uma habilidade da compreensão de uma ideia.",
+  "enunciado": "Na passagem “Aprendeu a operar o aparelho sem apreender o princípio que o fazia funcionar”, o emprego do segundo parônimo é adequado mesmo sem referência à captura de um objeto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Aprender a operar” é adquirir uma habilidade. “Apreender” também significa captar uma ideia. É possível saber usar o aparelho sem entender como ele funciona.",
+  "pegadinha": "Restringir “apreender” à captura física leva a rejeitar um uso legítimo.",
+  "conhecimento": "O parônimo “apreender” admite o sentido de assimilar mentalmente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-05",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Timbre e homografia",
+  "dificuldade": 5,
+  "raciocinio": "Compare a vogal tônica dos dois substantivos.",
+  "enunciado": "Em “Ao chegar à sede do clube, pediu água para matar a sede”, os homógrafos distinguem-se pelo timbre da vogal tônica, fechado na primeira ocorrência e aberto na segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O nome do local tem “e” aberto, como em “pé”. O nome da vontade de beber tem “e” fechado, como em “vê”. A diferença de timbre existe, mas a ordem foi invertida.",
+  "pegadinha": "A classificação procede, mas os timbres foram atribuídos aos termos errados.",
+  "conhecimento": "O timbre da vogal tônica pode distinguir homógrafos de pronúncia diferente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Periodicidade indicada por parônimos",
+  "dificuldade": 5,
+  "raciocinio": "Compare o número de ocorrências em dois meses completos.",
+  "enunciado": "Um boletim publicado no primeiro e no último dia de cada mês passaria de bimensal a bimestral se, a cada dois meses, fossem reunidas em uma única edição as quatro publicações do período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Bimensal indica duas vezes por mês. Em dois meses, saem quatro edições. Uma edição a cada dois meses tem frequência bimestral.",
+  "pegadinha": "O elemento inicial dos dois termos pode sugerir a mesma frequência.",
+  "conhecimento": "Em “bimensal”, contam-se ocorrências no mês e, em “bimestral”, meses entre ocorrências.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-07",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homônimos e parônimos",
+  "subassunto": "Fruir e fluir em uso abstrato",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem desfruta de algo e o que transcorre.",
+  "enunciado": "Em “Os visitantes puderam fruir a tranquilidade do jardim enquanto a conversa fluía”, “fruir” exprime desfrute e “fluía” admite o sentido de transcorrer sem embaraços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os visitantes desfrutam da tranquilidade, daí o uso de “fruir”. A conversa segue com naturalidade. “Fluir” também se aplica ao que corre sem dificuldade, mesmo sem envolver líquidos.",
+  "pegadinha": "A semelhança sonora pode encobrir a diferença entre aproveitar algo e seguir seu curso.",
+  "conhecimento": "“Fruir” significa desfrutar e “fluir” pode indicar o curso natural de uma atividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-08",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Sinônimos, antônimos e campo de sentido",
+  "subassunto": "Campo semântico e oposição",
+  "dificuldade": 5,
+  "raciocinio": "Examine se a oposição impede a associação a um tema comum.",
+  "enunciado": "No trecho “A maré alternava períodos de enchente e de vazante”, o contraste entre “enchente” e “vazante” situa esses nomes em campos semânticos distintos e mutuamente excludentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A enchente corresponde à subida da maré e a vazante, à descida. Os nomes se opõem quanto à direção do movimento. Ambos pertencem ao campo das marés.",
+  "pegadinha": "Confundir sentidos opostos com assuntos independentes leva a separar os termos.",
+  "conhecimento": "Um mesmo campo semântico pode reunir antônimos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-09",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Sinônimos, antônimos e campo de sentido",
+  "subassunto": "Sinonímia e mudança de contexto",
+  "dificuldade": 5,
+  "raciocinio": "Teste o sentido de “reservado” em cada combinação.",
+  "enunciado": "Em “O funcionário reservado ocupou o lugar reservado à equipe”, “discreto” equivale a “reservado” apenas na primeira ocorrência, ao passo que “destinado” recupera o sentido da segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O funcionário é discreto, ou seja, evita se expor. O lugar foi destinado à equipe. Um lugar discreto poderia ser pouco visível, sem estar reservado a ninguém.",
+  "pegadinha": "Repetir a palavra pode induzir à escolha de um único substituto.",
+  "conhecimento": "A equivalência entre sinônimos depende do sentido assumido em cada contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-10",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Ordem negativa no relato indireto",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o relato distingue uma proibição de uma afirmação sobre o futuro.",
+  "enunciado": "A fala “— Não abram os volumes até a minha chegada! — ordenou a fiscal” conservaria o valor de ordem em discurso indireto na forma “A fiscal informou que eles não abririam os volumes até a chegada dela”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A fiscal dá uma ordem. A reescrita informa o que aconteceria, sem deixar explícita a ordem. Para mantê-la, cabe “A fiscal ordenou que não abrissem os volumes até a chegada dela”.",
+  "pegadinha": "Uma ação futura pode ser anunciada sem que se dê uma ordem.",
+  "conhecimento": "A transposição de uma ordem deve preservar o sentido de comando.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-11",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Intervenção do narrador no discurso direto",
+  "dificuldade": 5,
+  "raciocinio": "Delimite a intervenção do narrador e reúna as duas partes da fala.",
+  "enunciado": "No trecho “— Se o vento diminuir — ponderou a piloto —, ainda podemos partir”, a intervenção “ponderou a piloto” interrompe a fala sem converter em discurso indireto a parte iniciada por “ainda”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A piloto diz “Se o vento diminuir, ainda podemos partir”. O narrador identifica quem fala no meio dessa frase. Depois da intervenção, a piloto retoma a palavra.",
+  "pegadinha": "A presença de um verbo de dizer no meio da fala pode sugerir uma mudança de discurso.",
+  "conhecimento": "O narrador pode intercalar uma identificação do falante no discurso direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-12",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Futuro ainda válido no momento do relato",
+  "dificuldade": 5,
+  "raciocinio": "Localize a partida em relação ao anúncio e ao momento em que se conta o fato.",
+  "enunciado": "Na segunda-feira, o guia anunciou “Partiremos na sexta-feira”. Ainda na segunda, um ouvinte de outro grupo poderia empregar o futuro do presente no relato indireto “O guia anunciou que o grupo partirá na sexta-feira”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A partida continua no futuro para quem faz o relato. Por isso, “partirá” é possível mesmo depois de “anunciou”. A forma “partiria” também caberia.",
+  "pegadinha": "Aplicar automaticamente o recuo do tempo verbal exclui uma forma possível.",
+  "conhecimento": "O futuro do presente pode permanecer no relato indireto se o fato ainda estiver por ocorrer.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-13",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Limites da reprodução literal",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a informação atribuída à fonte das palavras que ela teria usado.",
+  "enunciado": "De “A testemunha afirmou que o ruído era quase imperceptível” recupera-se o teor da declaração e pode-se atribuir à testemunha, como citação literal, a expressão “quase imperceptível”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O narrador conta o que a testemunha disse. Ela pode ter dito, por exemplo, que mal ouvia o ruído. Sem uma marca de citação, não se sabe quais palavras usou.",
+  "pegadinha": "A precisão do relato pode dar a impressão de que houve transcrição.",
+  "conhecimento": "O discurso indireto permite reformular as palavras de quem falou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-14",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Referência dos pronomes na fala direta",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem recebeu o aviso antes de mudar a voz do relato.",
+  "enunciado": "Em “A médica explicou ao vigia que a central o avisara por engano”, a passagem para o discurso direto preservaria o destinatário do aviso na versão “— A central me avisou por engano — explicou a médica ao vigia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No relato, “o” indica o vigia. Na fala da médica, “me” indica a própria médica. Para manter o sentido, ela poderia dizer “A central avisou você por engano”.",
+  "pegadinha": "O ajuste do tempo verbal é válido, mas o pronome muda quem recebeu o aviso.",
+  "conhecimento": "A escolha dos pronomes na fala direta depende de quem ocupa a posição de falante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-15",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Indireto livre após relato indireto",
+  "dificuldade": 5,
+  "raciocinio": "Observe até onde vai a fala introduzida por “disse” e de quem é a reação seguinte.",
+  "enunciado": "Em “A atendente disse que a senha de Clara vencera. Clara apertou o papel entre os dedos. Ora, justo na vez dela, depois de tanta espera!”, a reação final de Clara aparece em discurso indireto livre, embora a fala inicial esteja em discurso indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O narrador conta o que a atendente disse. No fim, ouve-se a indignação de Clara sem anúncio de fala. A expressão “na vez dela” mantém a perspectiva gramatical do narrador.",
+  "pegadinha": "O verbo que introduz a fala da atendente não introduz também a reação de Clara.",
+  "conhecimento": "O discurso indireto livre pode incorporar a emoção da personagem à voz do narrador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-16",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Ação concluída antes da declaração",
+  "dificuldade": 5,
+  "raciocinio": "Compare uma ação já concluída com uma ação em andamento.",
+  "enunciado": "Na transposição de “— Guardei os mapas no cofre — informou o vigia” para “O vigia informou que estava guardando os mapas no cofre”, preserva-se a indicação de que a guarda dos mapas já se concluíra antes da fala.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Guardei” apresenta a ação como concluída. A forma “estava guardando” mostra a ação em curso. Para manter a conclusão anterior à fala, caberia “havia guardado” ou “guardara”.",
+  "pegadinha": "As duas formas remetem ao passado, mas apresentam fases diferentes da ação.",
+  "conhecimento": "O mais-que-perfeito no relato indireto pode corresponder ao pretérito perfeito da fala direta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-17",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Condição futura e compromisso",
+  "dificuldade": 5,
+  "raciocinio": "Acompanhe separadamente a condição e o compromisso assumido.",
+  "enunciado": "A declaração “Se houver vaga, assumirei o turno”, feita por uma funcionária, pode ser relatada, com recuo dos tempos verbais, na forma “A funcionária declarou que, se houvesse vaga, assumiria o turno”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A vaga era uma possibilidade quando a funcionária falou. No relato passado, “houver” passa a “houvesse”. A ação que dependia da vaga passa de “assumirei” a “assumiria”.",
+  "pegadinha": "Os dois verbos apontam para o futuro, mas recebem formas diferentes no relato.",
+  "conhecimento": "No recuo temporal, o futuro do subjuntivo passa ao imperfeito do subjuntivo e o futuro do presente passa ao futuro do pretérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-18",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Introdução de pergunta indireta por “quantas”",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a informação solicitada e como ela se liga ao verbo do relato.",
+  "enunciado": "Em “O encarregado quis saber quantas caixas faltavam”, a expressão “quantas caixas faltavam” veicula uma pergunta em discurso indireto, embora o relato dispense tanto “que” quanto “se” como elementos de ligação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O encarregado pediu uma quantidade como resposta. A palavra “quantas” já introduz o conteúdo da pergunta. O narrador relata a pergunta sem reproduzi-la literalmente.",
+  "pegadinha": "A ausência de “que” ou “se” pode sugerir que a pergunta não foi incorporada ao relato.",
+  "conhecimento": "Nas perguntas indiretas, uma palavra interrogativa pode introduzir o conteúdo perguntado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-19",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Referência temporal de “ontem”",
+  "dificuldade": 5,
+  "raciocinio": "Use como referência o dia da declaração e depois o dia do relato.",
+  "enunciado": "Na quarta-feira, o mecânico declarou “Terminei o reparo ontem”. Ao contar o fato na sexta-feira, o narrador preservaria a data do reparo em “O mecânico declarou na quarta-feira que havia terminado o reparo anteontem”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o mecânico, “ontem” era terça-feira. Para o narrador, “anteontem” é quarta-feira. A forma “no dia anterior à declaração” preserva a referência à terça-feira.",
+  "pegadinha": "O recuo verbal está adequado, mas a expressão de tempo desloca a conclusão do reparo.",
+  "conhecimento": "A referência temporal da fala deve ser recalculada a partir do momento do relato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-15-1-20",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Discurso direto, indireto e indireto livre",
+  "subassunto": "Futuro do pretérito na fala original",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o tempo do relato permite deduzir uma única forma verbal de origem.",
+  "enunciado": "Do relato “O coordenador disse que aceitaria a proposta” conclui-se que, na fala direta, o coordenador empregou “aceitarei”, ficando excluída a possibilidade de ter usado “aceitaria”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Aceitarei” pode passar a “aceitaria” no relato passado. Mas o coordenador também pode ter dito “Eu aceitaria a proposta”. Nesse caso, o tempo verbal foi mantido.",
+  "pegadinha": "A mesma forma no relato pode ter duas origens.",
+  "conhecimento": "O futuro do pretérito da fala direta pode permanecer inalterado no discurso indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Totais de três pares",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quantas vezes cada lote entra nas pesagens.",
+  "enunciado": "Três lotes de carga, A, B e C, foram pesados dois a dois. A e B somaram 86 kg, B e C somaram 97 kg, e A e C somaram 105 kg. O total foi de 144 kg, e a massa de C excedeu em 19 kg a massa de B.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine três amigos em três fotos, cada uma com uma dupla diferente. Cada amigo aparece duas vezes.\nFórmula: A + B = 86, B + C = 97 e A + C = 105. As letras indicam as massas em kg, agrupadas como na balança.\nPasso 1: Some as leituras. 2 × (A + B + C) = 86 + 97 + 105 = 288.\nPasso 2: Divida por 2. A + B + C = 288 ÷ 2 = 144 kg.\nPasso 3: Retire a dupla A e B. C = 144 − 86 = 58 kg.\nPasso 4: Retire a dupla A e C do total. B = 144 − 105 = 39 kg.\nConclusão: A diferença é 58 − 39 = 19 kg, como afirmado.\nRegra rápida: Ao somar os pares, conte as aparições de cada parcela.",
+  "pegadinha": "A soma das três leituras conta cada lote duas vezes.",
+  "conhecimento": "A adição das equações permite obter o total das três incógnitas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-02",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Transferências em sentidos opostos",
+  "dificuldade": 5,
+  "raciocinio": "Compare os dois cenários a partir dos mesmos estoques iniciais.",
+  "enunciado": "Se o posto A cedesse 6 rádios ao posto B, ambos ficariam com o mesmo número de rádios. Se, em vez disso, B cedesse 4 rádios ao posto A, o posto A ficaria com o dobro de B. Inicialmente, B dispunha de 20 rádios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao mudar livros de uma prateleira para outra, uma perde exatamente o que a outra ganha.\nFórmula: A e B são os números iniciais de rádios. A − 6 = B + 6 representa a igualdade e A + 4 = 2 × (B − 4) representa o dobro.\nPasso 1: Some 6 aos dois lados da primeira igualdade. A = B + 12.\nPasso 2: Troque A na segunda. B + 12 + 4 = 2 × B − 8.\nPasso 3: Junte os números. B + 16 = 2 × B − 8.\nPasso 4: Retire B dos dois lados e some 8. B = 16 + 8 = 24.\nConclusão: B tinha 24 rádios. Os 20 da afirmação vêm de 24 − 4, saldo que B teria depois de ceder os rádios.\nRegra rápida: Marque se cada valor se refere ao início ou ao fim da troca.",
+  "pegadinha": "Os 20 rádios correspondem ao saldo após a segunda transferência hipotética.",
+  "conhecimento": "Uma transferência reduz um estoque e aumenta o outro na mesma quantidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Duração de procedimentos com tempo comum",
+  "dificuldade": 5,
+  "raciocinio": "Desconte a preparação de cada sessão antes de eliminar uma duração.",
+  "enunciado": "Duas sessões de 66 e 90 minutos incluíram, cada uma, 12 minutos de preparação. O restante foi ocupado por procedimentos sucessivos de duração fixa por tipo. Houve 2 testes e 3 revisões na primeira e 4 testes e 3 revisões na segunda. Cada revisão durou 14 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como comparar duas sacolas com a mesma embalagem e o mesmo conteúdo, salvo dois pacotes extras. A diferença revela o peso dos extras.\nFórmula: Se t e r são os minutos por teste e por revisão, os tempos somados dão 12 + 2t + 3r = 66 e 12 + 4t + 3r = 90.\nPasso 1: Subtraia a primeira duração da segunda. 4t − 2t = 90 − 66, logo 2t = 24.\nPasso 2: Divida por 2. t = 24 ÷ 2 = 12 minutos.\nPasso 3: Desconte a preparação e os testes da primeira sessão. 3r = 66 − 12 − 24 = 30.\nPasso 4: Divida por 3. r = 30 ÷ 3 = 10 minutos.\nConclusão: Cada revisão durou 10 minutos. Ignorar a preparação dá (66 − 24) ÷ 3 = 14 minutos.\nRegra rápida: Ao voltar à equação original, recoloque todos os termos comuns.",
+  "pegadinha": "A preparação desaparece na subtração, mas integra cada total original.",
+  "conhecimento": "Subtrair equações elimina os termos que têm o mesmo coeficiente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-04",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Valor determinado em sistema indeterminado",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a expressão pedida é múltipla da relação independente.",
+  "enunciado": "Mesmo que o sistema 4x − 6y = 14 e 9y − 6x = −21 admita infinitos pares reais (x, y), o valor de 12y − 8x + 5 é o mesmo para todos esses pares e é igual a −23.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pagamentos diferentes podem deixar o mesmo troco. Se você conhece o troco, também conhece o dobro dele.\nFórmula: Use 2x − 3y = 7 como relação básica entre os números reais x e y. Ela permite comparar as equações e calcular a expressão.\nPasso 1: Divida 4x − 6y = 14 por 2. Resulta 2x − 3y = 7.\nPasso 2: Divida 9y − 6x = −21 por −3. Resulta −3y + 2x = 7, a mesma relação.\nPasso 3: Escolha qualquer y real. De 2x = 7 + 3y vem x = (7 + 3y) ÷ 2. Há infinitos pares.\nPasso 4: Multiplique a relação básica por −4. −8x + 12y = −4 × 7 = −28.\nConclusão: Somar 5 dá −28 + 5 = −23 para todos os pares, como afirmado.\nRegra rápida: Antes de buscar cada letra, compare a expressão pedida com as equações.",
+  "pegadinha": "A liberdade de escolher uma incógnita não torna toda expressão variável.",
+  "conhecimento": "Um múltiplo de uma igualdade conserva a relação entre os dois lados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Sobra e falta na distribuição",
+  "dificuldade": 5,
+  "raciocinio": "Traduza a falta como uma quantidade que precisa ser acrescentada ao estoque.",
+  "enunciado": "Ao distribuir 7 coletes por equipe, sobrariam 18 coletes. Para entregar 10 a cada uma das mesmas equipes, faltariam 6. Se fossem entregues 8 por equipe, sobrariam 8 coletes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em servir uma mesa. Os pratos que sobraram estão no armário, e os que faltaram ainda teriam de ser comprados.\nFórmula: Se e conta equipes e c conta coletes, c = 7e + 18 e c = 10e − 6. As duas contas descrevem o mesmo estoque.\nPasso 1: Iguale os totais. 7e + 18 = 10e − 6.\nPasso 2: Retire 7e e some 6 nos dois lados. 18 + 6 = 3e, logo 24 = 3e.\nPasso 3: Calcule as equipes. e = 24 ÷ 3 = 8.\nPasso 4: Recupere o estoque. c = 7 × 8 + 18 = 56 + 18 = 74.\nConclusão: Entregar 8 por equipe consome 8 × 8 = 64 coletes. Sobram 74 − 64 = 10. O valor 8 confunde o número de equipes com o saldo.\nRegra rápida: Depois de contar os grupos, refaça a distribuição pedida.",
+  "pegadinha": "Oito é o número de equipes, que pode ser confundido com a sobra.",
+  "conhecimento": "O estoque equivale à demanda acrescida da sobra ou reduzida da falta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-06",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Correção de lançamentos trocados",
+  "dificuldade": 5,
+  "raciocinio": "Compare o total registrado com o total correto para o mesmo conjunto de peças.",
+  "enunciado": "Um lote de 32 peças de 3 kg ou 8 kg teve massa registrada de 181 kg. Na soma, cada peça de 3 kg entrou como se pesasse 8 kg, e vice-versa. Corrigidos os lançamentos, o total registrado diminui 10 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine trocar as etiquetas de preço de dois cestos. O erro na conta depende de quantos produtos vieram de cada cesto.\nFórmula: Se a e b contam peças de 3 e 8 kg, a + b = 32. A troca dá 8a + 3b = 181, em kg.\nPasso 1: Isole b. De a + b = 32 vem b = 32 − a.\nPasso 2: Substitua na soma registrada. 8a + 3 × (32 − a) = 181.\nPasso 3: Abra os parênteses. 8a + 96 − 3a = 181, logo 5a = 181 − 96 = 85.\nPasso 4: Ache as quantidades. a = 85 ÷ 5 = 17 e b = 32 − 17 = 15.\nPasso 5: Use as massas reais. 3 × 17 + 8 × 15 = 51 + 120 = 171 kg.\nConclusão: A redução é de 181 − 171 = 10 kg, como indicado.\nRegra rápida: Separe os pesos registrados dos pesos reais antes de montar a soma.",
+  "pegadinha": "A troca afeta as duas categorias em sentidos opostos.",
+  "conhecimento": "Cada total deve usar os coeficientes correspondentes à situação descrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-07",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Substituição encadeada em três incógnitas",
+  "dificuldade": 5,
+  "raciocinio": "Use o estoque de C para escrever os outros dois.",
+  "enunciado": "Três bases A, B e C dispõem, juntas, de 104 cones. A tem 8 a menos que o dobro de B, e B tem 4 a mais que o triplo de C. A retirada de 16 cones de A deixaria nessa base tantos cones quantos há em B e C juntas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três gavetas de talheres. Se duas contagens dependem da terceira, uma gaveta serve de referência para todas.\nFórmula: A, B e C contam cones por base. Os dados dão A + B + C = 104, A = 2B − 8 e B = 3C + 4.\nPasso 1: Troque B na expressão de A. A = 2 × (3C + 4) − 8 = 6C + 8 − 8 = 6C.\nPasso 2: Substitua no total. 6C + 3C + 4 + C = 104, logo 10C + 4 = 104.\nPasso 3: Retire 4 e divida por 10. C = (104 − 4) ÷ 10 = 10.\nPasso 4: Calcule B = 3 × 10 + 4 = 34 e A = 6 × 10 = 60.\nPasso 5: Compare os saldos. B + C = 34 + 10 = 44 e A − 16 = 60 − 16 = 44.\nConclusão: A retirada de 16 cones iguala os totais, como previsto.\nRegra rápida: Ao substituir uma soma, multiplique todas as parcelas pelo fator externo.",
+  "pegadinha": "A retirada altera o estoque de A sem aumentar o das outras bases.",
+  "conhecimento": "A substituição sucessiva reduz três equações a uma só incógnita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Compatibilidade de uma terceira equação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a terceira igualdade respeita a soma das duas primeiras.",
+  "enunciado": "Acrescentar a equação 5x + 2y = 15 ao sistema 2x − y = 3 e 3x + 3y = 18 preserva a solução única do sistema original no conjunto dos pares reais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se dois recibos detalham uma compra, o total da fatura precisa bater com a soma deles.\nFórmula: Para os números reais x e y, some os dois lados correspondentes das igualdades. Todo par que atende às duas atende à soma.\nPasso 1: Isole y na primeira. 2x − y = 3 dá y = 2x − 3.\nPasso 2: Substitua na segunda. 3x + 3 × (2x − 3) = 18, logo 9x − 9 = 18.\nPasso 3: Some 9 e divida por 9. x = 27 ÷ 9 = 3 e y = 2 × 3 − 3 = 3.\nPasso 4: Some as equações originais. 2x + 3x − y + 3y = 3 + 18, ou seja, 5x + 2y = 21.\nConclusão: A terceira equação torna o sistema impossível. O valor 15 vem de subtrair 18 − 3 à direita, embora os lados esquerdos tenham sido somados.\nRegra rápida: Confira os dois lados antes de considerar uma equação redundante.",
+  "pegadinha": "Somar os lados esquerdos e subtrair os direitos produz uma falsa igualdade.",
+  "conhecimento": "Uma solução comum deve satisfazer também a soma das equações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-09",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Frações de grupos distintos",
+  "dificuldade": 5,
+  "raciocinio": "Converta cada parcela selecionada em função do grupo de origem.",
+  "enunciado": "De uma frota de 96 veículos, seguiram para vistoria um quarto das motos e um terço dos carros, totalizando 29 veículos. Se a frota só contém motos e carros, ficaram fora da vistoria 13 carros a mais que motos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas caixas de frutas. Tirar um quarto de uma e um terço da outra deixa sobras que dependem do tamanho de cada caixa.\nFórmula: Se m conta motos e c conta carros, m + c = 96 e m ÷ 4 + c ÷ 3 = 29. A segunda soma conta os veículos selecionados.\nPasso 1: Multiplique a segunda igualdade por 12. 3m + 4c = 29 × 12 = 348.\nPasso 2: Triplique a primeira. 3m + 3c = 96 × 3 = 288.\nPasso 3: Subtraia as linhas. 4c − 3c = 348 − 288, logo c = 60.\nPasso 4: Ache as motos. m = 96 − 60 = 36.\nPasso 5: Desconte os selecionados. Restam 60 − 60 ÷ 3 = 60 − 20 = 40 carros e 36 − 36 ÷ 4 = 36 − 9 = 27 motos.\nConclusão: Ficaram de fora 40 − 27 = 13 carros a mais que motos, como afirmado.\nRegra rápida: Calcule cada sobra antes de comparar os grupos restantes.",
+  "pegadinha": "A diferença entre os grupos originais muda após a seleção.",
+  "conhecimento": "Cada fração incide sobre o grupo ao qual se refere.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-10",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equações e problemas do 1º grau",
+  "subassunto": "Numeração consecutiva com uma omissão",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua os números a partir do primeiro, mantendo a posição omitida.",
+  "enunciado": "Cinco fichas receberam números inteiros consecutivos em ordem crescente. Excluída a segunda ficha, a soma dos números das demais foi 493. A ficha excluída tinha o número 121.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma fileira de assentos numerados. Se alguém cobrir uma etiqueta, as outras continuam no mesmo lugar.\nFórmula: Se x é o número da primeira ficha, as seguintes têm números x + 1, x + 2, x + 3 e x + 4. São números sem unidade.\nPasso 1: Deixe a segunda de fora. x + (x + 2) + (x + 3) + (x + 4) = 493.\nPasso 2: Junte os quatro x e some 2 + 3 + 4 = 9. Assim, 4x + 9 = 493.\nPasso 3: Subtraia 9. 4x = 493 − 9 = 484.\nPasso 4: Divida por 4. x = 484 ÷ 4 = 121.\nConclusão: A ficha excluída tinha o número 121 + 1 = 122. O valor 121 identifica a primeira ficha.\nRegra rápida: Confira qual posição a incógnita representa.",
+  "pegadinha": "O primeiro número do bloco é uma unidade menor que o número excluído.",
+  "conhecimento": "Os inteiros consecutivos são obtidos somando uma unidade a cada passo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equações e problemas do 1º grau",
+  "subassunto": "Posição após saída de veículos",
+  "dificuldade": 5,
+  "raciocinio": "Separe o bloco que vai da primeira à segunda van dos dois grupos externos.",
+  "enunciado": "Em uma fila de 79 veículos, duas vans estavam separadas por exatamente 4 veículos. Após a saída dos 5 primeiros veículos, restaram atrás da segunda van 8 veículos a mais que o triplo dos que ficaram à frente da primeira. Originalmente, a primeira van era a 21ª da fila.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dois marcadores em uma estante. Para contar o trecho central, inclua os dois marcadores e os livros entre eles.\nFórmula: Se x conta os veículos à frente da primeira van após as saídas, 3x + 8 conta os de trás da segunda. A fila reúne esses grupos e o bloco central.\nPasso 1: Desconte as saídas. Restam 79 − 5 = 74 veículos.\nPasso 2: Conte as vans e os veículos entre elas. 1 + 4 + 1 = 6 veículos.\nPasso 3: Some os três grupos. x + 6 + 3x + 8 = 74, logo 4x + 14 = 74.\nPasso 4: Retire 14 e divida por 4. 4x = 74 − 14 = 60 e x = 60 ÷ 4 = 15.\nPasso 5: Reponha os cinco que saíram. Havia 15 + 5 = 20 veículos à frente da primeira van.\nConclusão: A primeira van ocupava a posição 20 + 1 = 21, como indicado.\nRegra rápida: Inclua os dois veículos de referência ao contar o bloco central.",
+  "pegadinha": "As duas vans também ocupam lugares no bloco central.",
+  "conhecimento": "A posição de um veículo é o número de veículos à frente acrescido de um.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-12",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equações e problemas do 1º grau",
+  "subassunto": "Perda de material entre segmentos",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o número de cortes do número de peças obtidas.",
+  "enunciado": "Uma barra de 3 m foi dividida, sem sobras, em quatro peças curtas iguais e duas longas iguais. Cada peça longa supera uma curta em 45 mm. Se cada um dos cinco cortes consumiu 6 mm de material, cada peça curta mede 479 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao serrar uma tábua, parte da madeira vira pó. Cada passagem da serra consome uma faixa.\nFórmula: Se x é o comprimento curto em mm, cada peça longa mede x + 45. A barra inclui 4x + 2 × (x + 45) e as perdas.\nPasso 1: Converta o comprimento. 3 m = 3 × 1.000 = 3.000 mm.\nPasso 2: Desconte os cortes. 5 × 6 = 30 mm e 3.000 − 30 = 2.970 mm.\nPasso 3: Some as peças. 4x + 2 × (x + 45) = 2.970, logo 6x + 90 = 2.970.\nPasso 4: Retire 90 e divida por 6. 6x = 2.880 e x = 2.880 ÷ 6 = 480 mm.\nConclusão: Cada peça curta mede 480 mm. Contar seis cortes dá (3.000 − 36 − 90) ÷ 6 = 479 mm.\nRegra rápida: Desconte uma perda por corte realizado.",
+  "pegadinha": "Contar uma perda por peça acrescenta um corte inexistente.",
+  "conhecimento": "A medida inicial é a soma dos comprimentos úteis e das perdas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-13",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau",
+  "subassunto": "Produto de raízes deslocadas",
+  "dificuldade": 5,
+  "raciocinio": "Identifique os valores da expressão entre parênteses e depois recupere as raízes em x.",
+  "enunciado": "As duas raízes reais da equação 2(3x − 1)² − 14(3x − 1) + 20 = 0 são positivas e têm produto igual à quinta parte do produto das raízes de 2x² − 14x + 20 = 0.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas receitas com o mesmo preparo inicial. Você pode dar um nome à mistura e depois voltar aos ingredientes.\nFórmula: Use t = 3x − 1 para tratar o bloco repetido como um número. Tanto t quanto x são números reais sem unidade.\nPasso 1: Escreva 2t² − 14t + 20 = 0 e divida por 2. Fica t² − 7t + 10 = 0.\nPasso 2: Procure dois números de soma 7 e produto 10. Como 2 + 5 = 7 e 2 × 5 = 10, temos (t − 2)(t − 5) = 0.\nPasso 3: Um dos fatores deve ser zero. Logo, t = 2 ou t = 5. São também as raízes da segunda equação do enunciado.\nPasso 4: Para t = 2, faça 3x − 1 = 2. Assim, 3x = 3 e x = 3 ÷ 3 = 1.\nPasso 5: Para t = 5, faça 3x − 1 = 5. Assim, 3x = 6 e x = 6 ÷ 3 = 2.\nConclusão: As raízes 1 e 2 são positivas. Seu produto é 1 × 2 = 2, igual a 10 ÷ 5, como afirmado.\nRegra rápida: Desfaça a substituição antes de comparar as raízes.",
+  "pegadinha": "As raízes da equação auxiliar são valores do bloco inteiro.",
+  "conhecimento": "Após resolver a equação auxiliar, iguale a expressão substituída a cada raiz encontrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-14",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Imagem de função decrescente com domínio restrito",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada limite da imagem ao extremo do domínio que o produz.",
+  "enunciado": "Durante o intervalo 2 < t ≤ 9, em minutos, o volume de água em um tanque é dado por V(t) = 180 − 12t, em litros. Nesse intervalo, os volumes possíveis satisfazem exatamente 72 < V(t) ≤ 156.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um elevador descendo. Se a filmagem começa depois da partida e termina na chegada, o piso final aparece na gravação.\nFórmula: V(t) = 180 − 12t dá o volume em litros após t minutos. O coeficiente −12 indica queda de 12 litros por minuto.\nPasso 1: Calcule o limite no início. V(2) pela expressão seria 180 − 12 × 2 = 180 − 24 = 156 litros.\nPasso 2: Como t > 2, o instante 2 fica fora. O volume já é menor que 156 litros.\nPasso 3: Calcule o valor final. V(9) = 180 − 12 × 9 = 180 − 108 = 72 litros.\nPasso 4: Como t ≤ 9, o instante 9 entra. A reta passa por todos os volumes intermediários.\nConclusão: A faixa é 72 ≤ V(t) < 156. Copiar os sinais do intervalo de tempo inclui o volume errado e exclui o de 72 litros.\nRegra rápida: Ao inverter a ordem dos extremos, leve com cada valor sua condição de inclusão.",
+  "pegadinha": "A inclusão do instante final garante a inclusão do menor volume.",
+  "conhecimento": "Em uma função decrescente, o maior argumento produz a menor imagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-15",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Paralelismo e distância vertical",
+  "dificuldade": 5,
+  "raciocinio": "Isole a ordenada antes de comparar as inclinações e as alturas.",
+  "enunciado": "As retas de equações 6x + 3y = 15 e 4x + 2y = 14 são paralelas distintas e, para cada abscissa real, a ordenada da segunda supera a da primeira em uma unidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas rampas com a mesma inclinação. A diferença de altura na largada se mantém ao longo do percurso.\nFórmula: Em y = ax + b, x é a posição horizontal e y é a altura, em unidades do gráfico. O valor a indica a inclinação e b dá a altura em x = 0.\nPasso 1: Isole y na primeira reta. 3y = 15 − 6x, logo y = 15 ÷ 3 − 6x ÷ 3 = 5 − 2x.\nPasso 2: Faça o mesmo na segunda. 2y = 14 − 4x, logo y = 14 ÷ 2 − 4x ÷ 2 = 7 − 2x.\nPasso 3: Compare as inclinações. Ambas valem −2 e as alturas iniciais são diferentes. As retas são paralelas distintas.\nPasso 4: Subtraia as alturas na mesma posição. (7 − 2x) − (5 − 2x) = 7 − 5 = 2.\nConclusão: A segunda fica 2 unidades acima. A diferença de 1 vem de calcular 15 − 14 antes de dividir cada equação.\nRegra rápida: Compare os termos constantes depois de deixar y sozinho.",
+  "pegadinha": "Subtrair os termos independentes antes de isolar a ordenada distorce a diferença.",
+  "conhecimento": "Retas com o mesmo coeficiente angular e coeficientes lineares distintos têm separação vertical constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-03-1-16",
+  "materia": "rlm",
+  "aula": "rlm-10",
+  "topico": "Função do 1º grau",
+  "subassunto": "Mudança da origem do tempo",
+  "dificuldade": 5,
+  "raciocinio": "Expresse o tempo antigo em função da nova contagem e ajuste as unidades.",
+  "enunciado": "A distância restante de um percurso, em metros, é D(t) = 840 − 6t, com t em minutos desde a partida. Se um novo relógio for zerado 20 minutos após a partida e marcar s segundos daí em diante, essa distância será 720 − 0,1s até o fim do percurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como ligar um cronômetro no meio de uma caminhada. O visor começa em zero quando parte do caminho já ficou para trás.\nFórmula: D(t) mede a distância restante em metros. O tempo t em minutos inclui os 20 minutos anteriores e os s segundos do novo relógio convertidos em minutos.\nPasso 1: Converta os segundos. Como 1 minuto tem 60 segundos, s segundos equivalem a s ÷ 60 minutos.\nPasso 2: Some o tempo anterior. t = 20 + s ÷ 60.\nPasso 3: Troque t na fórmula. D(t) = 840 − 6 × (20 + s ÷ 60).\nPasso 4: Distribua o fator. D(t) = 840 − 6 × 20 − (6 ÷ 60) × s = 840 − 120 − 0,1s.\nConclusão: O novo valor inicial é 840 − 120 = 720 metros e a distância cai 0,1 metro por segundo, como indica 720 − 0,1s.\nRegra rápida: Ao trocar de relógio, confira o valor no novo zero e a variação por unidade de tempo.",
+  "pegadinha": "A mudança de origem afeta a parte fixa e a mudança de unidade afeta a taxa.",
+  "conhecimento": "Para mudar a escala de tempo, escreva o tempo original na unidade usada pela função.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-01",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida e notação científica",
+  "subassunto": "Ordem de grandeza em metros",
+  "dificuldade": 5,
+  "raciocinio": "Converta a diferença antes de comparar o coeficiente com √10.",
+  "enunciado": "Duas medições da espessura de um revestimento deram 0,052 mm e 18 µm. Em metros, a ordem de grandeza da diferença entre a maior e a menor medida é 10⁻⁴.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como medir a folga entre duas peças com réguas diferentes. Primeiro faça as marcas das réguas coincidirem.\nFórmula: Para uma diferença de A × 10ⁿ metros, A é o número entre 1 e 10, sem incluir 10, e n é o expoente inteiro. Se A supera √10, a ordem sobe para 10ⁿ⁺¹.\nPasso 1: Passe a primeira medida para micrômetros. 0,052 × 1.000 = 52 µm.\nPasso 2: Desconte a menor espessura. 52 − 18 = 34 µm.\nPasso 3: Cada micrômetro vale 10⁻⁶ m. Logo, 34 × 10⁻⁶ m = 3,4 × 10⁻⁵ m.\nPasso 4: Compare 3,4 com √10 ≈ 3,16. Como 3,4 é maior, some 1 ao expoente. −5 + 1 = −4.\nConclusão: A ordem é 10⁻⁴ em metros, como indicado.\nRegra rápida: Mesmo com expoente negativo, compare o coeficiente com √10.",
+  "pegadinha": "O expoente da medida pode diferir do da ordem de grandeza.",
+  "conhecimento": "Acima de √10, usa-se a potência de dez seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-02",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida e notação científica",
+  "subassunto": "Duração líquida em horas decimais",
+  "dificuldade": 5,
+  "raciocinio": "Desconte a interrupção e converta os minutos restantes em fração de hora.",
+  "enunciado": "Um equipamento de fiscalização foi ligado às 21 h 48 min e desligado à 1 h 12 min do dia seguinte. Descontada uma única interrupção de 36 min, o tempo de funcionamento foi de 2,48 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um estacionamento com desconto pelo tempo de espera. A cobrança considera o período inteiro menos a espera.\nFórmula: Tempo ativo = intervalo total − pausa. Use minutos para descontar a pausa e divida por 60 para obter horas, pois cada hora reúne 60 minutos.\nPasso 1: Até a meia-noite passaram 2 h e mais 60 − 48 = 12 min, ou 2 × 60 + 12 = 132 min.\nPasso 2: Após a meia-noite passaram 1 × 60 + 12 = 72 min.\nPasso 3: Some os intervalos e retire a parada. 132 + 72 − 36 = 168 min.\nPasso 4: Converta o saldo. 168 ÷ 60 = 2,8 h.\nConclusão: Foram 2,8 h. Como 168 − 2 × 60 = 48 min, escrever 2,48 h confunde os minutos do relógio com centésimos de hora.\nRegra rápida: Divida os minutos por 60 antes de colocá-los na parte decimal da hora.",
+  "pegadinha": "O relógio marca 48 minutos onde o registro decimal indica 0,8 hora.",
+  "conhecimento": "A parte decimal de uma duração em horas deve ser multiplicada por 60 para obter os minutos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-03",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida e notação científica",
+  "subassunto": "Capacidade livre e densidade",
+  "dificuldade": 5,
+  "raciocinio": "Retire a tara e descubra o volume ocupado pela massa líquida.",
+  "enunciado": "Um tambor de capacidade interna de 0,25 m³ tem massa de 12 kg quando vazio e de 172 kg com óleo de densidade igual a 0,8 kg/L. Nessas condições, ainda cabem no tambor 35 L desse óleo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Como na pesagem de comida por quilo, o recipiente entra na balança, mas não faz parte do conteúdo.\nFórmula: V = m ÷ d. V é o volume em litros, m é a massa do óleo em kg e d é a densidade em kg/L. A divisão conta quantos litros têm essa massa.\nPasso 1: Converta a capacidade. Cada metro cúbico contém 1.000 L, logo 0,25 × 1.000 = 250 L.\nPasso 2: Retire a massa do tambor. 172 − 12 = 160 kg.\nPasso 3: Ache o volume do óleo. 160 ÷ 0,8 = 200 L.\nPasso 4: Calcule a folga. 250 − 200 = 50 L.\nConclusão: Cabem mais 50 L. Usar a massa bruta dá 172 ÷ 0,8 = 215 L e leva aos 250 − 215 = 35 L indicados.\nRegra rápida: Desconte a embalagem antes de aplicar a densidade do produto.",
+  "pegadinha": "A densidade informada vale só para o óleo.",
+  "conhecimento": "O volume livre é a capacidade menos o volume do conteúdo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-04",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida e notação científica",
+  "subassunto": "Área de cobertura e compra mínima",
+  "dificuldade": 5,
+  "raciocinio": "Converta a área de cada folha e verifique se sobra superfície a cobrir.",
+  "enunciado": "Para revestir 0,73 dam² de painéis, serão usadas folhas com área útil de 3.200 cm² cada. Admitidos cortes sem perdas e o aproveitamento integral das sobras, a compra mínima será de 229 folhas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine cobrir uma mesa com papel. Mesmo que falte só um canto, é preciso abrir outra folha se os retalhos acabaram.\nFórmula: Número de folhas = área total ÷ área útil por folha, ambas em m². Como os cortes são aproveitados, a área determina a compra, com arredondamento para cima.\nPasso 1: Um decâmetro mede 10 m. Assim, 0,73 × 10² = 73 m².\nPasso 2: Um metro mede 100 cm. Converta a folha. 3.200 ÷ 100² = 3.200 ÷ 10.000 = 0,32 m².\nPasso 3: Divida as áreas. 73 ÷ 0,32 = 228,125 folhas.\nPasso 4: A fração exige mais uma folha. 228 + 1 = 229.\nConclusão: A compra mínima é mesmo de 229 folhas.\nRegra rápida: Para cobrir toda a área, arredonde a quantidade de peças para cima.",
+  "pegadinha": "O arredondamento usual para o inteiro mais próximo deixaria uma faixa descoberta.",
+  "conhecimento": "Na conversão de área, o fator de comprimento fica ao quadrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-05",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida e notação científica",
+  "subassunto": "Massa por amostra em nanogramas",
+  "dificuldade": 5,
+  "raciocinio": "Divida a massa total pela contagem e ajuste o prefixo do resultado.",
+  "enunciado": "Um lote de 8 × 10⁴ filtros reteve, ao todo, 2,4 × 10⁻² g de partículas. Se todos retiveram a mesma massa, cada filtro reteve 3 × 10² ng de partículas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como repartir um pacote de farinha em saquinhos iguais e pesar cada porção em uma balança mais sensível.\nFórmula: Massa por filtro = massa total em gramas ÷ número de filtros. A divisão dá porções iguais. Cada nanograma vale 10⁻⁹ g.\nPasso 1: Divida os coeficientes. 2,4 ÷ 8 = 0,3.\nPasso 2: Na divisão das potências, subtraia os expoentes. −2 − 4 = −6. Cada filtro reteve 0,3 × 10⁻⁶ g.\nPasso 3: Ajuste a vírgula. 0,3 × 10⁻⁶ g = 3 × 10⁻⁷ g.\nPasso 4: Passe a nanogramas. 3 × 10⁻⁷ ÷ 10⁻⁹ = 3 × 10² ng, pois −7 − (−9) = 2.\nConclusão: Cada filtro reteve 3 × 10² ng, conforme afirmado.\nRegra rápida: Ao dividir potências de dez, subtraia o expoente inteiro, inclusive o sinal.",
+  "pegadinha": "Ajustar 0,3 para 3 exige compensar o expoente.",
+  "conhecimento": "O valor em gramas deve ser dividido por 10⁻⁹ para chegar a nanogramas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Vazamento inferido pelo atraso",
+  "dificuldade": 5,
+  "raciocinio": "Compare a entrada sem perda com o ganho observado.",
+  "enunciado": "Uma bomba enchia uma cisterna vazia em 8 h. Com um vazamento, passou a enchê-la em 12 h. Mantidas constantes as vazões, em 6 h com a bomba desligada o vazamento retiraria metade da água da cisterna inicialmente cheia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um bolso furado. A diferença entre o dinheiro depositado e o que ficou revela a perda.\nFórmula: Perda por hora = entrada por hora − ganho por hora. Cada taxa mede a fração da cisterna por hora, pois o tanque inteiro vale 1.\nPasso 1: Sem perda, a bomba fornece 1 ÷ 8 = 1/8 por hora.\nPasso 2: Com perda, ficam 1 ÷ 12 = 1/12 por hora.\nPasso 3: Isole a fuga. 1/8 − 1/12 = 3/24 − 2/24 = 1/24 por hora.\nPasso 4: Em 6 h saem 6 × 1/24 = 6/24 = 1/4 da capacidade.\nConclusão: Sai um quarto. A metade vem de 6 × 1/12 = 1/2, usando o ganho com a bomba ligada como se fosse a perda.\nRegra rápida: Isole o vazamento pela diferença entre a entrada e o ganho efetivo.",
+  "pegadinha": "O tempo de enchimento com perda mede o saldo.",
+  "conhecimento": "A vazão perdida é a entrada bruta menos a entrada líquida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Produção individual em serviço simultâneo",
+  "dificuldade": 5,
+  "raciocinio": "Descubra o tempo comum e aplique a ele o ritmo da equipe indicada.",
+  "enunciado": "Duas equipes, cada uma em ritmo constante, fariam separadamente a conferência de 360 fichas em 9 h e 15 h, respectivamente. Se dividirem o lote e terminarem juntas, tendo iniciado ao mesmo tempo, a primeira terá conferido 225 fichas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dois caixas atendendo uma fila única. Quem atende mais depressa recebe mais clientes no mesmo intervalo.\nFórmula: Produção = ritmo em fichas por hora × horas de trabalho. As equipes dividem a fila, então seus ritmos se somam para calcular o tempo comum.\nPasso 1: Ache os ritmos. 360 ÷ 9 = 40 e 360 ÷ 15 = 24 fichas por hora.\nPasso 2: Juntas, conferem 40 + 24 = 64 fichas por hora.\nPasso 3: Calcule a duração. 360 ÷ 64 = 5,625 h.\nPasso 4: A primeira confere 40 × 5,625 = 225 fichas.\nConclusão: A primeira fica com 225 fichas, como previsto. A segunda cobre as outras 360 − 225 = 135.\nRegra rápida: Use o tempo conjunto com o ritmo individual para achar a contribuição de cada equipe.",
+  "pegadinha": "Terminar ao mesmo tempo admite lotes de tamanhos diferentes.",
+  "conhecimento": "Em tempos iguais, a produção acompanha o ritmo de cada equipe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Reconstituição de três ritmos por duplas",
+  "dificuldade": 5,
+  "raciocinio": "Conte quantas vezes cada equipe aparece nos testes.",
+  "enunciado": "Em testes de digitalização de lotes iguais, as equipes A e B juntas levaram 6 h, A e C levaram 8 h e B e C levaram 12 h. Mantidos os ritmos individuais constantes, as três juntas digitalizariam um lote em 5 h e 20 min.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine somar o peso de três malas pesadas duas a duas. Cada mala entra na soma duas vezes.\nFórmula: Ritmo do trio = soma dos ritmos das três duplas ÷ 2. Os ritmos são medidos em lotes por hora e cada equipe aparece em duas duplas.\nPasso 1: Passe dos tempos aos ritmos. 1 ÷ 6 = 1/6, 1 ÷ 8 = 1/8 e 1 ÷ 12 = 1/12 de lote por hora.\nPasso 2: Some em partes iguais. 1/6 + 1/8 + 1/12 = (4 + 3 + 2)/24 = 9/24.\nPasso 3: Elimine a contagem dupla. 9/24 ÷ 2 = 9/48 = 3/16 de lote por hora.\nPasso 4: Um lote leva 1 ÷ (3/16) = 16/3 h = 5 h + 1/3 h.\nPasso 5: Converta a sobra. 60 × 1/3 = 20 min.\nConclusão: O trio leva 5 h e 20 min, como afirmado.\nRegra rápida: Ao somar ritmos de grupos, conte as aparições de cada participante.",
+  "pegadinha": "Somar as três duplas diretamente duplicaria o ritmo do trio.",
+  "conhecimento": "Dois registros de cada contribuição exigem dividir a soma por dois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Interrupção de uma das máquinas",
+  "dificuldade": 5,
+  "raciocinio": "Meça a produção perdida e use o ritmo das duas na recuperação.",
+  "enunciado": "Duas máquinas, com ritmos constantes, imprimem um lote em 10 h e 15 h, respectivamente, se usadas isoladamente. Se partirem juntas e só a primeira parar entre a segunda e a quarta hora, o atraso na conclusão do lote será de 2 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma padaria perde parte da produção quando um forno para. Depois do conserto, os dois fornos podem repor a falta.\nFórmula: Atraso em horas = parte perdida ÷ ritmo conjunto em lotes por hora. As duas máquinas estarão ativas quando chegar a hora prevista para o fim.\nPasso 1: Some os ritmos. 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 de lote por hora.\nPasso 2: Sem parada, a duração seria 1 ÷ (1/6) = 6 h. A primeira já voltou na quarta hora.\nPasso 3: A parada dura 4 − 2 = 2 h. Faltam 2 × 1/10 = 1/5 do lote no fim da sexta hora.\nPasso 4: As duas repõem essa parte em 1/5 ÷ (1/6) = 6/5 = 1,2 h.\nConclusão: O atraso é de 1,2 h. As 2 h indicadas atribuem a reposição inteira à máquina que parou.\nRegra rápida: Converta a parada em produção perdida antes de medir o atraso.",
+  "pegadinha": "A outra máquina continua produzindo durante a parada.",
+  "conhecimento": "O ritmo disponível na recuperação determina o tempo extra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Alternância com ciclo incompleto",
+  "dificuldade": 5,
+  "raciocinio": "Separe os ciclos inteiros e identifique quem atua no final.",
+  "enunciado": "Duas torneiras de vazões constantes enchem sozinhas uma caixa vazia em 6 h e 10 h, respectivamente. Abertas alternadamente por períodos de 1 h, a começar pela de maior vazão, completarão a caixa em 7 h e 20 min.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como revezar dois copos de tamanhos diferentes para encher uma jarra. O último copo pode entrar só em parte.\nFórmula: Ganho por ciclo = volume da primeira hora + volume da segunda, em frações da caixa. O ciclo dura 2 h porque as torneiras se alternam.\nPasso 1: Em duas horas entram 1/6 + 1/10 = 5/30 + 3/30 = 8/30 da caixa.\nPasso 2: Em 3 × 2 = 6 h entram 3 × 8/30 = 24/30.\nPasso 3: Na sétima hora entra mais 1/6 = 5/30. Faltam 30/30 − 29/30 = 1/30.\nPasso 4: A segunda fornece 1/10 por hora. Para o restante, gasta 1/30 ÷ (1/10) = 1/3 h.\nPasso 5: Converta a fração. 60 × 1/3 = 20 min.\nConclusão: O enchimento termina em 7 h e 20 min, como indicado.\nRegra rápida: No ciclo final, siga a ordem de abertura até atingir a capacidade.",
+  "pegadinha": "A média do ciclo inteiro pode distorcer o tempo da última etapa.",
+  "conhecimento": "Na alternância, cada vazão atua somente durante o próprio turno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-11",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Duplicação de um ritmo individual",
+  "dificuldade": 5,
+  "raciocinio": "Altere só a parcela que recebeu o reforço.",
+  "enunciado": "Duas equipes de sinalização, com ritmos constantes, pintam juntas um trecho em 8 h. A primeira sozinha levaria 24 h. Se o ritmo da primeira dobrasse e o da segunda fosse mantido, a duração do serviço cairia para 4 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dois entregadores. Dar uma segunda mochila a um deles só aumenta a carga que esse entregador leva.\nFórmula: Novo ritmo = ritmo conjunto anterior + ritmo original da primeira equipe. Em trechos por hora, dobrar uma parcela equivale a acrescentar uma cópia dela.\nPasso 1: A dupla pinta 1 ÷ 8 = 1/8 de trecho por hora.\nPasso 2: A primeira acrescenta 1 ÷ 24 = 1/24 de trecho por hora.\nPasso 3: Some o reforço. 1/8 + 1/24 = 3/24 + 1/24 = 4/24 = 1/6.\nPasso 4: Calcule o tempo. 1 ÷ (1/6) = 6 h.\nConclusão: Seriam 6 h. A conta 8 ÷ 2 = 4 h pressupõe que o ritmo das duas equipes dobrou.\nRegra rápida: Ao dobrar uma contribuição, acrescente ao total uma vez o valor dela.",
+  "pegadinha": "O reforço atinge uma parcela do ritmo conjunto.",
+  "conhecimento": "O tempo cai à metade quando o ritmo total dobra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Esvaziamento com reposição contínua",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a água que sai do volume que efetivamente diminui.",
+  "enunciado": "Um tanque cheio contém 960 L. Duas saídas retiram 36 L/min e 24 L/min, e uma torneira repõe 12 L/min, a vazões constantes. Até o tanque esvaziar, terão passado pelas duas saídas, ao todo, 960 L.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma fila que recebe gente enquanto anda. Podem sair mais pessoas do que havia no início.\nFórmula: Tempo em minutos = volume inicial em litros ÷ perda líquida em L/min. Para contar tudo que saiu, multiplique o tempo pela vazão bruta das saídas.\nPasso 1: As saídas retiram 36 + 24 = 60 L/min.\nPasso 2: Com a reposição, o tanque perde 60 − 12 = 48 L/min.\nPasso 3: O tanque esvazia em 960 ÷ 48 = 20 min.\nPasso 4: Pelas saídas passam 60 × 20 = 1.200 L.\nConclusão: Saem 1.200 L. Contar só os 960 L iniciais deixa de fora os 12 × 20 = 240 L repostos durante a operação.\nRegra rápida: Use o saldo para achar o tempo e a vazão de saída para medir o total retirado.",
+  "pegadinha": "A água reposta também passa pelas saídas.",
+  "conhecimento": "Ao esvaziar o tanque, o volume retirado inclui o estoque inicial e toda a reposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-13",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Tempo mínimo de apoio para cumprir a meta",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a parte que a equipe permanente deixa para o reforço.",
+  "enunciado": "Duas equipes fariam isoladamente um inventário em 14 h e 21 h, a ritmos constantes. Se iniciarem juntas e a primeira trabalhar até o fim, a segunda poderá sair após apenas 6 h de serviço sem impedir a conclusão em 10 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine pagar uma compra com dinheiro de duas carteiras. Fixada a contribuição de uma, a outra precisa cobrir a diferença.\nFórmula: Horas de apoio = parte descoberta ÷ ritmo do apoio em inventários por hora. A primeira equipe dispõe das 10 h inteiras.\nPasso 1: Em 10 h a primeira faz 10 × 1/14 = 10/14 = 5/7 do inventário.\nPasso 2: Separe a parte do apoio. 1 − 5/7 = 2/7.\nPasso 3: A segunda faz 1/21 por hora. Para cobrir a diferença, precisa de 2/7 ÷ (1/21) = 2 × 21 ÷ 7 = 6 h.\nConclusão: Com 6 h de apoio, as equipes atingem exatamente a meta de 10 h. A saída é possível.\nRegra rápida: Fixe a produção de quem fica até o fim e entregue a diferença ao apoio.",
+  "pegadinha": "A segunda equipe não precisa permanecer até o encerramento.",
+  "conhecimento": "O apoio mínimo cobre a parcela que falta no prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-14",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Vazão adicional para conter a queda de nível",
+  "dificuldade": 5,
+  "raciocinio": "Separe a compensação da perda e o ganho desejado.",
+  "enunciado": "Com duas bombas ligadas e um ralo aberto, o volume de água de uma caixa cai 90 L em 6 min. Para que passe a subir 120 L em 8 min, mantidas as vazões constantes, será suficiente ligar uma terceira bomba de 15 L/min.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como sair de uma dívida e ainda guardar dinheiro. A primeira parte do depósito cobre o que faltava.\nFórmula: Vazão extra = saldo desejado − saldo atual, em L/min. A queda tem sinal negativo, pois a caixa perde água.\nPasso 1: Calcule o saldo atual. −90 ÷ 6 = −15 L/min.\nPasso 2: Calcule a subida pedida. 120 ÷ 8 = 15 L/min.\nPasso 3: Ache o reforço. 15 − (−15) = 15 + 15 = 30 L/min.\nConclusão: São necessários 30 L/min. Usar só os 15 L/min da subida desejada dá −15 + 15 = 0 L/min e mantém o volume parado.\nRegra rápida: Ao passar de perda para ganho, cubra a perda e acrescente o ganho.",
+  "pegadinha": "A bomba proposta compensa apenas a queda existente.",
+  "conhecimento": "O reforço deve ser igual à diferença entre os saldos final e inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-15",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Capacidade deduzida de dois ensaios",
+  "dificuldade": 5,
+  "raciocinio": "Compare os ganhos por hora para isolar a fração fornecida pela bomba auxiliar.",
+  "enunciado": "Uma bomba enche um tanque vazio em 15 h. Com o auxílio de outra, de vazão igual a 40 L/h, o tempo cai para 9 h. Se ambas mantêm vazões constantes, a capacidade do tanque é de 900 L.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas marcas em um balde, uma para cada teste de uma hora. A distância entre as marcas representa a água extra.\nFórmula: Capacidade em litros = litros extras em uma hora ÷ fração extra do tanque nessa hora. O acréscimo vem todo da segunda bomba.\nPasso 1: Em uma hora a dupla enche 1/9 do tanque e a primeira, 1/15.\nPasso 2: Subtraia as frações. 1/9 − 1/15 = 5/45 − 3/45 = 2/45.\nPasso 3: Em uma hora a auxiliar fornece 40 × 1 = 40 L. Então 2/45 do tanque correspondem a 40 L.\nPasso 4: Recupere o total. 40 ÷ (2/45) = 40 × 45 ÷ 2 = 900 L.\nConclusão: O tanque comporta 900 L, conforme indicado.\nRegra rápida: Compare volumes produzidos em intervalos iguais para isolar o reforço.",
+  "pegadinha": "A diferença de seis horas não é o tempo de funcionamento da auxiliar.",
+  "conhecimento": "A diferença entre as vazões conjunta e original mede a contribuição adicional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-16",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Igualdade de volumes em tanques distintos",
+  "dificuldade": 5,
+  "raciocinio": "Meça quanto a diferença entre os volumes diminui por minuto.",
+  "enunciado": "Dois tanques de 800 L contêm 150 L e 510 L, respectivamente. O primeiro recebe 28 L/min e perde 4 L/min. O segundo recebe 6 L/min. Mantidas essas vazões, ambos conterão 630 L no instante em que os volumes se igualarem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas pilhas de pratos. A menor alcança a maior pelo número de pratos que ganha a mais a cada rodada.\nFórmula: Tempo em minutos = diferença inicial em litros ÷ redução da diferença em L/min. Como os dois volumes crescem, interessa a diferença entre os ganhos.\nPasso 1: O primeiro ganha 28 − 4 = 24 L/min.\nPasso 2: A distância inicial é 510 − 150 = 360 L.\nPasso 3: A cada minuto a distância diminui 24 − 6 = 18 L.\nPasso 4: Os volumes se igualam em 360 ÷ 18 = 20 min.\nPasso 5: Calcule os volumes. 150 + 24 × 20 = 630 L e 510 + 6 × 20 = 630 L.\nConclusão: Os dois chegam a 630 L, abaixo da capacidade de 800 L, como previsto.\nRegra rápida: Quando dois volumes crescem, subtraia os ganhos para medir a aproximação.",
+  "pegadinha": "Somar os ganhos mediria o aumento do estoque total.",
+  "conhecimento": "A diferença entre os ganhos indica quantos litros o primeiro tanque recupera por minuto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-17",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Divisão fixa sem redistribuição",
+  "dificuldade": 5,
+  "raciocinio": "Compare os horários de término dos lotes separados.",
+  "enunciado": "Dois agentes conferem, a ritmos constantes, 18 e 12 registros por hora. Se começarem juntos, cada um com metade de 360 registros e sem poder ajudar o outro, a conferência do lote terminará em 12 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas filas fechadas no mercado. Mesmo que um caixa fique livre, a loja ainda espera o último cliente da outra fila.\nFórmula: Tempo de cada agente = registros recebidos ÷ registros por hora. Sem repasse, a duração total é o maior dos dois tempos, pois ambos começam juntos.\nPasso 1: Divida o lote. 360 ÷ 2 = 180 registros para cada agente.\nPasso 2: O primeiro termina em 180 ÷ 18 = 10 h.\nPasso 3: O segundo termina em 180 ÷ 12 = 15 h.\nConclusão: A conclusão ocorre após 15 h. A conta 360 ÷ (18 + 12) = 12 h pressupõe uma fila comum e mantém os dois ocupados até o fim.\nRegra rápida: Com lotes fixos, calcule cada duração e escolha a maior.",
+  "pegadinha": "O primeiro agente fica sem trabalho antes de o segundo terminar.",
+  "conhecimento": "A soma dos ritmos só vale enquanto ambos têm serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-18",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Substituição de um participante",
+  "dificuldade": 5,
+  "raciocinio": "Elimine a contribuição comum às duas formações.",
+  "enunciado": "Juntos, A e B descarregam um lote em 8 h. Já A e C, juntos, levam 6 h. Se B sozinho descarrega o lote em 24 h, então B e C juntos o descarregam em 8 h, mantidos os ritmos individuais constantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como pesar duas encomendas em caixas de mesma massa. Descontar o peso da caixa revela a massa de cada conteúdo.\nFórmula: Ritmo da pessoa que fica = ritmo da dupla − ritmo da parceira, em lotes por hora. Isso permite separar as contribuições antes de formar a nova dupla.\nPasso 1: Isole A. 1/8 − 1/24 = 3/24 − 1/24 = 2/24 por hora.\nPasso 2: Retire A da segunda dupla para achar C. 1/6 − 2/24 = 4/24 − 2/24 = 2/24 por hora.\nPasso 3: Some B e C. 1/24 + 2/24 = 3/24 = 1/8 por hora.\nPasso 4: Para um lote, calcule 1 ÷ (1/8) = 8 h.\nConclusão: B e C levam 8 h, como a dupla inicial, pois A e C têm o mesmo ritmo.\nRegra rápida: Retire a contribuição conhecida antes de recombinar os participantes.",
+  "pegadinha": "Tempos diferentes das duplas podem esconder dois ritmos individuais iguais.",
+  "conhecimento": "A contribuição de cada integrante é a diferença entre a taxa da dupla e a do parceiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-19",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Ralo acionado por nível",
+  "dificuldade": 5,
+  "raciocinio": "Determine o instante em que a perda começa.",
+  "enunciado": "Uma caixa vazia de 720 L recebe 30 L/min. Ao atingir 240 L, abre-se um ralo que retira 10 L/min até o fim do enchimento. Com vazões constantes, a caixa ficará cheia 36 min após o início da entrada de água.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma coleta de moedas em que só se começa a retirar dinheiro depois de juntar certa quantia. O primeiro saldo cresce mais depressa.\nFórmula: Tempo de cada fase em minutos = volume a acrescentar em litros ÷ ganho em L/min. A abertura do ralo muda o ganho, por isso separam-se as fases.\nPasso 1: Sem saída, a caixa chega à marca em 240 ÷ 30 = 8 min.\nPasso 2: Faltam 720 − 240 = 480 L.\nPasso 3: Com o ralo aberto, ficam 30 − 10 = 20 L/min.\nPasso 4: A segunda fase dura 480 ÷ 20 = 24 min.\nPasso 5: Some os tempos. 8 + 24 = 32 min.\nConclusão: São 32 min. A conta 720 ÷ 20 = 36 min desconta a saída desde o início, antes da abertura do ralo.\nRegra rápida: Quando o nível aciona a saída, calcule separadamente o tempo até a marca.",
+  "pegadinha": "O ralo só atua depois de acumulados os primeiros 240 L.",
+  "conhecimento": "Cada fase usa a vazão líquida vigente naquele intervalo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-20",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Tempo de funcionamento simultâneo",
+  "dificuldade": 5,
+  "raciocinio": "Desconte do uso da segunda bomba o tempo em que a primeira esteve parada.",
+  "enunciado": "Em 10 h de operação contínua, duas bombas de vazões constantes de 50 L/h e 30 L/h forneceram, respectivamente, 400 L e 180 L. Se em todo instante ao menos uma esteve ligada, as duas funcionaram juntas durante 6 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dois vigias que mantêm um portão sob observação contínua. Quando um sai, o outro precisa ficar.\nFórmula: Horas de uso = litros fornecidos ÷ vazão em L/h. Como o serviço foi contínuo, toda pausa da primeira bomba foi coberta pela segunda.\nPasso 1: A primeira operou por 400 ÷ 50 = 8 h.\nPasso 2: A segunda operou por 180 ÷ 30 = 6 h.\nPasso 3: A primeira ficou desligada por 10 − 8 = 2 h. Durante essas 2 h, a segunda trabalhou sozinha.\nPasso 4: Retire o período de atuação isolada da segunda. 6 − 2 = 4 h em conjunto.\nConclusão: A atuação conjunta durou 4 h. As 6 h correspondem a todo o uso da segunda bomba, inclusive 6 − 4 = 2 h em que atuou sozinha.\nRegra rápida: Sem pausas no serviço, o excesso da soma dos tempos individuais mede a atuação simultânea.",
+  "pegadinha": "A bomba com menor tempo de uso também trabalhou sozinha.",
+  "conhecimento": "Em cada hora conjunta, duas bombas acumulam duas horas de uso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-1-21",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Comparação entre reforço e fechamento de saída",
+  "dificuldade": 5,
+  "raciocinio": "Compare os saldos das duas configurações para o mesmo volume.",
+  "enunciado": "Para encher uma cisterna vazia de 840 L, pode-se usar uma bomba de 35 L/min com o ralo fechado ou acrescentar uma bomba de 25 L/min e manter o ralo aberto, com saída de 18 L/min. A vazões constantes, a segunda opção economiza 4 min.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em carregar sacolas por uma escada com alguém devolvendo parte delas. O reforço só ajuda pelo que consegue levar a mais do que volta.\nFórmula: Tempo em minutos = capacidade em litros ÷ ganho em L/min. O volume é igual nos dois planos, mas só o segundo sofre perda.\nPasso 1: Com uma bomba e sem perda, o tempo é 840 ÷ 35 = 24 min.\nPasso 2: Com as duas bombas, entram 35 + 25 = 60 L/min.\nPasso 3: Desconte a saída. 60 − 18 = 42 L/min.\nPasso 4: Com esse ganho, o tempo é 840 ÷ 42 = 20 min.\nPasso 5: Calcule a economia. 24 − 20 = 4 min.\nConclusão: A segunda opção poupa exatamente os 4 min indicados.\nRegra rápida: Compare as durações depois de descontar as saídas de cada plano.",
+  "pegadinha": "A segunda bomba acrescenta ao saldo menos do que sua vazão nominal.",
+  "conhecimento": "O tempo de enchimento depende do ganho líquido de cada configuração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Reserva antes do rateio",
+  "dificuldade": 5,
+  "raciocinio": "Separe a reserva antes de calcular a cota de cada base.",
+  "enunciado": "Das 420 lanternas de um lote, 60 ficarão no depósito. As demais serão divididas entre três bases em proporção direta aos respectivos efetivos de 12, 18 e 30 agentes. À segunda base caberão 126 lanternas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao repartir uma bandeja de doces, retire primeiro os que ficarão para a visita.\nFórmula: Cota = saldo em lanternas ÷ total de agentes × agentes da base. A divisão direta dá a mesma quantidade por agente.\nPasso 1: Calcule o saldo. 420 − 60 = 360 lanternas.\nPasso 2: Some os efetivos. 12 + 18 + 30 = 60 agentes.\nPasso 3: Ache a quantidade por agente. 360 ÷ 60 = 6 lanternas.\nPasso 4: Calcule a segunda cota. 6 × 18 = 108 lanternas.\nConclusão: Cabem 108 lanternas à segunda base. Usar o lote inteiro dá 420 ÷ 60 × 18 = 126 e inclui a reserva.\nRegra rápida: Divida pelos pesos só o que estiver disponível para repartir.",
+  "pegadinha": "A reserva integra o estoque, mas fica fora do rateio.",
+  "conhecimento": "Divida pelos pesos só o que estiver disponível para repartir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Índice desconhecido no rateio inverso",
+  "dificuldade": 5,
+  "raciocinio": "Recupere a terceira parcela e compare os produtos.",
+  "enunciado": "Três oficinas dividiram 310 ordens de serviço em proporção inversa aos respectivos números de tarefas pendentes. As duas primeiras receberam 150 e 100 ordens, respectivamente. Se a segunda tinha 6 pendências, a terceira tinha 10.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em prateleiras com o mesmo número de livros. Quanto mais pilhas iguais houver em uma prateleira, menos livros haverá em cada pilha.\nFórmula: Cota × pendências = constante. A cota conta ordens e o índice conta tarefas pendentes. Na divisão inversa, o produto se repete.\nPasso 1: Some as ordens já localizadas. 150 + 100 = 250 ordens.\nPasso 2: Ache a terceira cota. 310 − 250 = 60 ordens.\nPasso 3: Use a segunda oficina para obter o produto comum. 100 × 6 = 600.\nPasso 4: Divida o produto pela terceira cota. 600 ÷ 60 = 10 pendências.\nConclusão: A terceira oficina tinha as 10 pendências indicadas.\nRegra rápida: No rateio inverso, divida o produto comum pela cota para recuperar o índice.",
+  "pegadinha": "A quantidade de ordens recebidas é diferente da quantidade de pendências anteriores.",
+  "conhecimento": "No rateio inverso, divida o produto comum pela cota para recuperar o índice.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Inclusão de um beneficiário",
+  "dificuldade": 5,
+  "raciocinio": "Calcule quanto vale o mesmo peso em cada plano.",
+  "enunciado": "Uma remessa de 360 coletes seria dividida entre duas equipes na proporção de 4 para 5. Com a inclusão de uma terceira, os pesos diretos passaram a ser 4, 5 e 3, nessa ordem. A segunda equipe perdeu 50 coletes em relação ao plano inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um bolo de tamanho fixo. Quem conserva cinco fatias recebe menos se o bolo passa a ser cortado em mais fatias iguais.\nFórmula: Cota = total de coletes ÷ soma dos pesos × peso da equipe. Os pesos indicam quantas fatias cabem a cada grupo.\nPasso 1: Some os pesos iniciais. 4 + 5 = 9.\nPasso 2: Calcule a cota prevista. 360 ÷ 9 × 5 = 40 × 5 = 200 coletes.\nPasso 3: Inclua o novo peso. 9 + 3 = 12.\nPasso 4: Refaça a cota. 360 ÷ 12 × 5 = 30 × 5 = 150 coletes.\nPasso 5: Compare os planos. 200 − 150 = 50 coletes.\nConclusão: A perda prevista foi de 50 coletes, como afirmado.\nRegra rápida: Se a soma dos pesos mudar, recalcule o valor de cada parte.",
+  "pegadinha": "Manter o peso individual não garante a mesma parcela.",
+  "conhecimento": "Se a soma dos pesos mudar, recalcule o valor de cada parte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Prejuízo e duração do investimento",
+  "dificuldade": 5,
+  "raciocinio": "Pondere os capitais pelo tempo antes de repartir a perda.",
+  "enunciado": "Dois sócios mantiveram R$ 12.000 por 5 meses e R$ 8.000 por 10 meses, respectivamente, em um negócio. No rateio de um prejuízo de R$ 7.000, proporcional ao capital e ao tempo, o primeiro arcará com R$ 4.200.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como dividir o custo de guardar caixas em um depósito. Contam tanto o número de caixas quanto os meses de uso.\nFórmula: Peso = capital em reais × tempo em meses. Perda individual = prejuízo em reais × peso individual ÷ soma dos pesos. Os dois fatores são diretos.\nPasso 1: Calcule o primeiro peso. 12.000 × 5 = 60.000.\nPasso 2: Calcule o segundo. 8.000 × 10 = 80.000.\nPasso 3: Some os pesos. 60.000 + 80.000 = 140.000.\nPasso 4: Ache a perda do primeiro. 7.000 × 60.000 ÷ 140.000 = 7.000 × 3 ÷ 7 = R$ 3.000.\nConclusão: O primeiro perde R$ 3.000. Ignorar os meses dá 7.000 × 12.000 ÷ 20.000 = R$ 4.200.\nRegra rápida: Quando capital e tempo contam diretamente, multiplique os dois antes de repartir.",
+  "pegadinha": "O maior aporte ficou aplicado por menos tempo.",
+  "conhecimento": "Quando capital e tempo contam diretamente, multiplique os dois antes de repartir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Parcelas iguais no rateio misto",
+  "dificuldade": 5,
+  "raciocinio": "Compare os quocientes das três bases antes de atribuir as cotas.",
+  "enunciado": "Três bases dividirão 264 rádios em proporção direta ao número de viaturas e inversa ao de turnos. Elas têm, respectivamente, 18, 24 e 30 viaturas e operam em 3, 4 e 3 turnos. Às duas primeiras caberão, juntas, 154 rádios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine três turmas que dividem alunos por sala. Turmas de tamanhos diferentes podem ter a mesma lotação por sala.\nFórmula: Peso = viaturas ÷ turnos. A frota entra em cima por ser direta e os turnos embaixo por serem inversos. A cota em rádios é o total de rádios vezes o peso da base dividido pela soma dos pesos.\nPasso 1: Ache os pesos. 18 ÷ 3 = 6, 24 ÷ 4 = 6 e 30 ÷ 3 = 10.\nPasso 2: Some os pesos. 6 + 6 + 10 = 22.\nPasso 3: Compare a parcela das duas primeiras com o total. (6 + 6) ÷ 22 = 6/11.\nPasso 4: Calcule a parcela conjunta. 264 ÷ 11 × 6 = 24 × 6 = 144 rádios.\nConclusão: Cabem 144 rádios às duas bases. Os 154 rádios vêm de considerar só as viaturas, pois 264 × 42 ÷ 72 = 154.\nRegra rápida: Na divisão mista, forme todos os quocientes antes de somar os pesos.",
+  "pegadinha": "Usar só o tamanho das frotas elimina o efeito dos turnos.",
+  "conhecimento": "Na divisão mista, forme todos os quocientes antes de somar os pesos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Total recuperado de uma cota inversa",
+  "dificuldade": 5,
+  "raciocinio": "Converta os três inversos em pesos inteiros e localize a cota conhecida.",
+  "enunciado": "Um lote de filtros foi repartido entre três garagens em proporção inversa aos respectivos estoques de 6, 8 e 12 unidades. Se a garagem de estoque intermediário recebeu 54 filtros, o lote continha 162 filtros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como descobrir o tamanho de uma colcha sabendo quantos retalhos iguais formam uma faixa e quantos há no conjunto.\nFórmula: Peso = número comum ÷ estoque em unidades. Esse cálculo mantém a proporção inversa. Total de filtros = filtros por parte × soma dos pesos.\nPasso 1: Escolha 24, divisível pelos três estoques. Os pesos são 24 ÷ 6 = 4, 24 ÷ 8 = 3 e 24 ÷ 12 = 2.\nPasso 2: O estoque intermediário é de 8 unidades. Suas 3 partes valem 54 filtros, logo 54 ÷ 3 = 18 filtros por parte.\nPasso 3: Some as partes. 4 + 3 + 2 = 9.\nPasso 4: Recupere o lote. 9 × 18 = 162 filtros.\nConclusão: O lote tinha 162 filtros, como indicado.\nRegra rápida: Para recuperar o total, descubra quanto vale uma parte da cota conhecida.",
+  "pegadinha": "O estoque de 8 unidades serve de índice, e a cota é de 54 filtros.",
+  "conhecimento": "Para recuperar o total, descubra quanto vale uma parte da cota conhecida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Parcela fixa e complemento variável",
+  "dificuldade": 5,
+  "raciocinio": "Desconte todas as parcelas fixas e recomponha o valor individual.",
+  "enunciado": "Cada uma de três equipes receberá 20 kits mais uma parcela diretamente proporcional aos respectivos números de plantões, iguais a 3, 5 e 7. Se forem distribuídos 300 kits ao todo, a equipe com mais plantões receberá 112 kits.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma mesada com uma parte garantida e outra por tarefa. As duas entram no valor levado para casa.\nFórmula: Cota final = parcela fixa em kits + plantões da equipe × kits por plantão. Só a sobra remunera os plantões.\nPasso 1: Separe as três parcelas fixas. 3 × 20 = 60 kits.\nPasso 2: Calcule a sobra. 300 − 60 = 240 kits.\nPasso 3: Some os plantões. 3 + 5 + 7 = 15.\nPasso 4: Ache o valor de um plantão. 240 ÷ 15 = 16 kits.\nPasso 5: A maior parcela variável é 7 × 16 = 112 kits.\nPasso 6: Some a parte garantida. 112 + 20 = 132 kits.\nConclusão: A equipe recebe 132 kits. Os 112 correspondem só ao complemento.\nRegra rápida: Some à cota variável a parte fixa de quem vai receber.",
+  "pegadinha": "A parcela fixa volta à conta depois da divisão da sobra.",
+  "conhecimento": "Some à cota variável a parte fixa de quem vai receber.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Correção de um rateio direto",
+  "dificuldade": 5,
+  "raciocinio": "Calcule as cotas dos dois últimos postos antes e depois da correção.",
+  "enunciado": "Uma carga de 480 cones foi repartida entre três postos com pesos diretos 5, 4 e 3. Verificou-se que o primeiro peso deveria ser 3. Para corrigir a divisão, o primeiro posto deverá repassar 32 cones ao segundo e 24 ao terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como refazer uma conta de restaurante depois de corrigir o consumo de uma mesa. A despesa total continua a mesma.\nFórmula: Cota = total de cones ÷ soma dos pesos × peso do posto. O novo divisor muda até as cotas dos postos cujos pesos ficaram iguais.\nPasso 1: Ache o valor inicial por parte. 480 ÷ (5 + 4 + 3) = 480 ÷ 12 = 40 cones.\nPasso 2: Calcule as cotas antigas. 5 × 40 = 200, 4 × 40 = 160 e 3 × 40 = 120 cones.\nPasso 3: Refaça o valor por parte. 480 ÷ (3 + 4 + 3) = 480 ÷ 10 = 48 cones.\nPasso 4: As novas cotas são 3 × 48 = 144, 4 × 48 = 192 e 3 × 48 = 144 cones.\nPasso 5: Ache os aumentos. 192 − 160 = 32 e 144 − 120 = 24 cones.\nConclusão: Os repasses conferem. O primeiro libera 200 − 144 = 56 cones, exatamente 32 + 24.\nRegra rápida: Para corrigir uma entrega, calcule a diferença entre a cota devida e a entregue.",
+  "pegadinha": "Os pesos do segundo e do terceiro ficaram iguais aos anteriores, mas suas cotas mudaram.",
+  "conhecimento": "Para corrigir uma entrega, calcule a diferença entre a cota devida e a entregue.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Pesos diretos fracionários",
+  "dificuldade": 5,
+  "raciocinio": "Escreva as frações com o mesmo denominador e normalize os pesos.",
+  "enunciado": "Três equipes repartiram 230 fichas de vistoria em partes diretamente proporcionais a 1/2, 2/3 e 3/4, nessa ordem. A parcela da terceira equipe correspondeu a 9/14 do total recebido pelas duas primeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine pedaços de pizza cortados em metades, terços e quartos. Para comparar, recorte tudo em fatias de mesmo tamanho.\nFórmula: Cota = fichas por parte × peso. Como os pesos são frações, multiplicar todos pelo mesmo número preserva a divisão direta.\nPasso 1: Multiplique por 12. Os pesos ficam 12 × 1/2 = 6, 12 × 2/3 = 8 e 12 × 3/4 = 9.\nPasso 2: Some os pesos. 6 + 8 + 9 = 23.\nPasso 3: Ache o valor por parte. 230 ÷ 23 = 10 fichas.\nPasso 4: Junte as primeiras cotas. (6 + 8) × 10 = 140 fichas.\nPasso 5: Ache a terceira. 9 × 10 = 90 fichas.\nConclusão: A comparação pedida dá 90/140 = 9/14, como afirmado.\nRegra rápida: Pesos fracionários podem ser convertidos em inteiros pelo mesmo multiplicador.",
+  "pegadinha": "O denominador da comparação exclui a terceira equipe.",
+  "conhecimento": "Pesos fracionários podem ser convertidos em inteiros pelo mesmo multiplicador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Rateio em duas etapas",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o total que entra na segunda divisão.",
+  "enunciado": "Um depósito dividiu 450 pneus entre dois setores na razão direta de 2 para 3. O segundo repartiu sua cota entre três garagens com pesos diretos 2, 3 e 4. A garagem de maior peso recebeu 200 pneus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como repartir uma caixa de frutas entre famílias e depois dividir a sacola de uma delas entre seus membros.\nFórmula: Cota = quantidade disponível em pneus × peso ÷ soma dos pesos. Cada etapa tem seu próprio total disponível.\nPasso 1: Some os pesos dos setores. 2 + 3 = 5.\nPasso 2: Calcule o lote do segundo setor. 450 ÷ 5 × 3 = 90 × 3 = 270 pneus.\nPasso 3: Some os pesos das garagens. 2 + 3 + 4 = 9.\nPasso 4: Calcule a maior entrega. 270 ÷ 9 × 4 = 30 × 4 = 120 pneus.\nConclusão: A garagem recebeu 120 pneus. Aplicar o segundo rateio à carga inteira dá 450 ÷ 9 × 4 = 200.\nRegra rápida: Em rateios sucessivos, a cota da etapa anterior vira o total da etapa seguinte.",
+  "pegadinha": "O primeiro setor já ficou com parte da carga.",
+  "conhecimento": "Em rateios sucessivos, a cota da etapa anterior vira o total da etapa seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-11",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Mudança de divisão direta para inversa",
+  "dificuldade": 5,
+  "raciocinio": "Compare as cotas do índice intermediário nas duas divisões.",
+  "enunciado": "Para distribuir 310 vales entre três grupos de 2, 3 e 5 funcionários, cogitou-se substituir a divisão diretamente proporcional aos tamanhos dos grupos pela inversamente proporcional. O grupo de 3 funcionários conservaria seus 93 vales.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma fila de três pessoas. Quem fica no meio pode continuar no meio mesmo que mude a distância até as pontas.\nFórmula: Cota = total de vales × peso ÷ soma dos pesos. Na divisão direta, use o tamanho do grupo. Na inversa, divida um número comum por cada tamanho.\nPasso 1: Some os pesos diretos. 2 + 3 + 5 = 10.\nPasso 2: Calcule a cota direta. 310 ÷ 10 × 3 = 93 vales.\nPasso 3: Monte os pesos inversos. 30 ÷ 2 = 15, 30 ÷ 3 = 10 e 30 ÷ 5 = 6.\nPasso 4: Some os pesos novos. 15 + 10 + 6 = 31.\nPasso 5: Calcule a nova cota. 310 ÷ 31 × 10 = 100 vales.\nConclusão: A cota passa a 100 vales. Os 93 vales vêm da divisão direta. Inverter a ordem das cotas antigas preservaria o valor central, mas não faria o rateio inverso.\nRegra rápida: Recalcule a soma dos pesos ao trocar o critério direto pelo inverso.",
+  "pegadinha": "Inverter os pesos não equivale a ler as cotas de trás para a frente.",
+  "conhecimento": "Recalcule a soma dos pesos ao trocar o critério direto pelo inverso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão proporcional",
+  "subassunto": "Tempo de aplicação desconhecido",
+  "dificuldade": 5,
+  "raciocinio": "Relacione a parte que sobrou do lucro com o capital de cada sócio.",
+  "enunciado": "Dois sócios repartiram R$ 9.600 de lucro em proporção direta aos capitais e aos tempos de aplicação. O primeiro aplicou R$ 15.000 por 8 meses e recebeu R$ 6.000. O segundo, que aplicou R$ 12.000, manteve o capital por 6 meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como pagar pelo aluguel de cadeiras. O valor de uma cadeira por dia permite descobrir quantos dias durou outro aluguel.\nFórmula: Peso = capital em reais × meses. Lucro em reais ÷ peso é igual para os dois, pois cada real aplicado por um mês tem o mesmo rendimento.\nPasso 1: Ache o lucro do segundo. 9.600 − 6.000 = R$ 3.600.\nPasso 2: Calcule o peso do primeiro. 15.000 × 8 = 120.000 reais-mês.\nPasso 3: Ache o rendimento por real em um mês. 6.000 ÷ 120.000 = R$ 0,05.\nPasso 4: Recupere o segundo peso. 3.600 ÷ 0,05 = 72.000 reais-mês.\nPasso 5: Divida pelo segundo capital. 72.000 ÷ 12.000 = 6 meses.\nConclusão: O segundo capital ficou aplicado pelos 6 meses indicados.\nRegra rápida: Divida o peso do investimento pelo capital para obter a duração.",
+  "pegadinha": "A parcela de lucro não mede sozinha o tempo de aplicação.",
+  "conhecimento": "Divida o peso do investimento pelo capital para obter a duração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-13",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Redução de uma cópia",
+  "dificuldade": 5,
+  "raciocinio": "Calcule quanto mede na cópia um segmento conhecido do original.",
+  "enunciado": "Uma carta na escala 1:48.000 foi reproduzida de modo que cada segmento de 8 cm passou a medir 6 cm. Mantidas as distâncias reais, a escala numérica da cópia passou a ser 1:36.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao encolher a foto de uma ponte, cada centímetro da foto passa a abranger um trecho maior da ponte.\nFórmula: Na escala 1:n, n é a distância real em centímetros dividida pelo comprimento no papel em centímetros. A cópia só muda o papel.\nPasso 1: Ache a distância representada por 8 cm. 8 × 48.000 = 384.000 cm reais.\nPasso 2: Use os 6 cm da cópia para o mesmo trecho. 384.000 ÷ 6 = 64.000.\nPasso 3: Confira o alcance de 1 cm. 6 × 64.000 = 384.000 cm reais.\nConclusão: A escala é 1:64.000. O valor 36.000 sai de reduzir também o denominador, fazendo 48.000 × 6 ÷ 8.\nRegra rápida: Para a mesma distância real, divida pelo novo comprimento no papel.",
+  "pegadinha": "A redução do desenho aumenta o denominador da escala.",
+  "conhecimento": "Para a mesma distância real, divida pelo novo comprimento no papel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-14",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Limite de espaço na folha",
+  "dificuldade": 5,
+  "raciocinio": "Desconte as duas margens antes de testar a maior escala possível.",
+  "enunciado": "Uma faixa de papel de 32 cm terá margens de 2 cm em cada extremidade. Para representar ao longo dela, em linha reta, um trecho de 7 km, a maior escala que permite respeitar as margens é 1:25.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma foto dentro de uma moldura. A borda ocupa espaço dos dois lados e limita o tamanho da imagem.\nFórmula: Escala = comprimento no papel ÷ comprimento real, ambos em centímetros. Para o mesmo trecho, a maior escala usa todo o espaço livre.\nPasso 1: Some as margens. 2 × 2 = 4 cm.\nPasso 2: Ache o comprimento útil. 32 − 4 = 28 cm.\nPasso 3: Converta a extensão. 7 × 1.000 = 7.000 m.\nPasso 4: Passe para centímetros. 7.000 × 100 = 700.000 cm.\nPasso 5: Simplifique a razão. 28/700.000 = 1/25.000, pois 700.000 ÷ 28 = 25.000.\nConclusão: A escala 1:25.000 ocupa os 28 cm exatos. Uma escala maior ultrapassaria esse limite.\nRegra rápida: A maior escala admissível usa o comprimento útil máximo.",
+  "pegadinha": "A largura total da folha inclui espaço que não pode receber o desenho.",
+  "conhecimento": "A maior escala admissível usa o comprimento útil máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-15",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Calibração por trecho conhecido",
+  "dificuldade": 5,
+  "raciocinio": "Use a extensão conhecida para interpretar as duas leituras da régua.",
+  "enunciado": "Em um croqui de escala uniforme, 36 mm representam 900 m. Na régua alinhada a outro trecho reto, os extremos desse trecho coincidem com as marcas de 1,4 cm e 6,2 cm. Esse trecho tem extensão real de 1,2 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao medir uma fita com uma régua quebrada, desconte a marca em que a fita começa.\nFórmula: Distância real = medida no papel em milímetros × metros por milímetro. O mesmo fator vale em todo o croqui.\nPasso 1: Calcule o valor de 1 mm. 900 ÷ 36 = 25 m por milímetro.\nPasso 2: Ache o intervalo lido. 6,2 − 1,4 = 4,8 cm.\nPasso 3: Passe para milímetros. 4,8 × 10 = 48 mm.\nPasso 4: Obtenha a extensão. 48 × 25 = 1.200 m.\nPasso 5: Converta para quilômetros. 1.200 ÷ 1.000 = 1,2 km.\nConclusão: A distância entre as duas marcas representa exatamente 1,2 km.\nRegra rápida: Use a diferença das leituras na unidade em que a escala foi calibrada.",
+  "pegadinha": "A leitura final só mede o trecho inteiro quando a inicial é zero.",
+  "conhecimento": "Use a diferença das leituras na unidade em que a escala foi calibrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-16",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Escala de desenho de uma miniatura",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a referência de cada escala antes de combiná-las.",
+  "enunciado": "Uma miniatura de viatura foi construída na escala 1:60 em relação ao veículo real. Em um catálogo, a imagem da miniatura está na escala 3:1 em relação a ela. A escala da imagem em relação ao veículo real é 1:180.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em fotografar um carrinho de brinquedo de perto. A foto pode superar o brinquedo em tamanho e ainda ficar menor que o carro real.\nFórmula: Escala final = escala da imagem em relação à miniatura × escala da miniatura em relação ao veículo. As medidas em centímetros da miniatura se cancelam.\nPasso 1: Tome 60 cm do veículo. Na miniatura, 60 ÷ 60 = 1 cm.\nPasso 2: Amplie essa medida no catálogo. 1 × 3 = 3 cm.\nPasso 3: Compare com o veículo. 3/60 = 1/20.\nConclusão: A escala é 1:20. Tratar a ampliação como outra redução leva a 60 × 3 = 180 no denominador.\nRegra rápida: Multiplique as razões na ordem desenho sobre modelo e modelo sobre objeto.",
+  "pegadinha": "A segunda escala amplia a miniatura.",
+  "conhecimento": "Multiplique as razões na ordem desenho sobre modelo e modelo sobre objeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-17",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Comparação de trechos distintos",
+  "dificuldade": 5,
+  "raciocinio": "Converta cada leitura em distância real antes de comparar.",
+  "enunciado": "Em uma carta na escala 1:75.000, um desvio mede 8,4 cm. Em outra, na escala 1:120.000, o trajeto habitual mede 49 mm. O uso do desvio acrescenta 420 m ao percurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como comparar duas pilhas de moedas de valores diferentes. Contar as moedas de cada pilha é só o começo.\nFórmula: Extensão real = medida no papel × denominador da escala 1:n, em que n é o fator de redução. Use centímetros nos dois mapas para comparar os resultados.\nPasso 1: Passe o trajeto habitual para centímetros. 49 ÷ 10 = 4,9 cm.\nPasso 2: Calcule o desvio. 8,4 × 75.000 = 630.000 cm.\nPasso 3: Calcule o trajeto habitual. 4,9 × 120.000 = 588.000 cm.\nPasso 4: Ache o acréscimo. 630.000 − 588.000 = 42.000 cm.\nPasso 5: Converta para metros. 42.000 ÷ 100 = 420 m.\nConclusão: O desvio acrescenta os 420 m indicados.\nRegra rápida: Ao comparar trajetos em mapas diferentes, aplique a escala de cada mapa antes de subtrair.",
+  "pegadinha": "As duas medidas no papel pertencem a escalas distintas.",
+  "conhecimento": "Ao comparar trajetos em mapas diferentes, aplique a escala de cada mapa antes de subtrair.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-18",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Espaçamento em escala gráfica",
+  "dificuldade": 5,
+  "raciocinio": "Conte os intervalos e obtenha o comprimento total da barra.",
+  "enunciado": "A escala gráfica de um mapa tem seis traços igualmente espaçados, incluídos os das extremidades, com 12 mm entre traços consecutivos. Se o primeiro indica zero e o último indica 3,6 km, a escala numérica é 1:50.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma cerca de seis postes tem cinco vãos. Cada vão ocupa um trecho da cerca.\nFórmula: Na escala 1:n, n é o comprimento real dividido pelo comprimento desenhado, ambos em milímetros. A barra inteira representa 3,6 km.\nPasso 1: Conte os intervalos. 6 − 1 = 5.\nPasso 2: Ache o comprimento da barra. 5 × 12 = 60 mm.\nPasso 3: Converta a distância real. 3,6 × 1.000 = 3.600 m.\nPasso 4: Passe para milímetros. 3.600 × 1.000 = 3.600.000 mm.\nPasso 5: Ache o denominador. 3.600.000 ÷ 60 = 60.000.\nConclusão: A escala é 1:60.000. Contar seis intervalos dá 6 × 12 = 72 mm e leva a 3.600.000 ÷ 72 = 50.000.\nRegra rápida: Meça a barra pelos intervalos e converta as duas extensões para a mesma unidade.",
+  "pegadinha": "O traço inicial não acrescenta um intervalo.",
+  "conhecimento": "Meça a barra pelos intervalos e converta as duas extensões para a mesma unidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-19",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Encadeamento de razões",
+  "dificuldade": 5,
+  "raciocinio": "Iguale as quantidades do veículo comum às duas comparações.",
+  "enunciado": "Em uma frota, a razão entre motos e automóveis é 4/7, e a razão entre automóveis e caminhonetes é 3/5. A razão entre o número de motos e o total de automóveis e caminhonetes é 3/14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como juntar duas listas de compras em que o mesmo produto aparece em pacotes de tamanhos diferentes. Primeiro faça as quantidades desse produto coincidirem.\nFórmula: Razão = quantidade de motos ÷ soma de automóveis e caminhonetes. Use partes iguais de veículos nas duas listas, pois os automóveis são os mesmos.\nPasso 1: Iguale as partes dos automóveis. 7 × 3 = 21 e 3 × 7 = 21.\nPasso 2: Ajuste as motos com o primeiro fator. 4 × 3 = 12 partes.\nPasso 3: Ajuste as caminhonetes com o segundo. 5 × 7 = 35 partes.\nPasso 4: Some as partes do denominador. 21 + 35 = 56.\nPasso 5: Simplifique por 4. 12/56 = 3/14.\nConclusão: A razão é 3/14, como indicado.\nRegra rápida: Iguale o termo comum antes de combinar duas razões.",
+  "pegadinha": "Os dois números que representam automóveis precisam estar na mesma base.",
+  "conhecimento": "Iguale o termo comum antes de combinar duas razões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-20",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Mistura de volumes desiguais",
+  "dificuldade": 5,
+  "raciocinio": "Separe cada líquido por recipiente antes de juntar os volumes.",
+  "enunciado": "Em dois recipientes de 12 L e 24 L, ambos cheios, as razões entre detergente e água são, respectivamente, 1/3 e 1/5. Reunidos os conteúdos, a razão entre detergente e água será de 1/4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas jarras de café com leite. A jarra maior contribui com mais copos para a bebida final.\nFórmula: Litros por parte = volume do recipiente em litros ÷ soma dos termos da razão. Cada mistura tem sua própria medida de parte.\nPasso 1: Na primeira, 12 ÷ (1 + 3) = 3 L por parte. Há 1 × 3 = 3 L de detergente e 3 × 3 = 9 L de água.\nPasso 2: Na segunda, 24 ÷ (1 + 5) = 4 L por parte. Há 1 × 4 = 4 L de detergente e 5 × 4 = 20 L de água.\nPasso 3: Junte o detergente. 3 + 4 = 7 L.\nPasso 4: Junte a água. 9 + 20 = 29 L.\nConclusão: A razão é 7/29. Somar os termos sem considerar os volumes dá (1 + 1)/(3 + 5) = 2/8 = 1/4.\nRegra rápida: Some os volumes do mesmo ingrediente antes de formar a razão final.",
+  "pegadinha": "Uma parte tem volume diferente em cada recipiente.",
+  "conhecimento": "Some os volumes do mesmo ingrediente antes de formar a razão final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-21",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Troca dos meios e valor da razão",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a igualdade entre as novas razões do valor numérico original.",
+  "enunciado": "Os registros de dois turnos satisfazem a proporção 42/66 = 63/99. Ao se permutarem os meios, as duas novas razões permanecerão iguais entre si e terão valor comum igual a 7/11.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dois pratos de balança podem continuar em equilíbrio depois de uma troca, mesmo com outro peso em cada prato.\nFórmula: Na proporção a/b = c/d, os meios são b e c, os termos internos. A troca dá a/c = b/d, pois o produto dos extremos a × d continua igual a b × c. Os termos contam registros.\nPasso 1: Reduza a primeira razão original por 6. 42/66 = 7/11.\nPasso 2: Troque 66 e 63. A igualdade fica 42/63 = 66/99.\nPasso 3: Divida os termos da esquerda por 21. 42/63 = 2/3.\nPasso 4: Divida os da direita por 33. 66/99 = 2/3.\nConclusão: A igualdade permanece, mas o novo valor é 2/3. O valor 7/11 vem de simplificar a razão antes da troca.\nRegra rápida: Após trocar os meios, calcule de novo o valor comum.",
+  "pegadinha": "Preservar a proporção não garante conservar o quociente original.",
+  "conhecimento": "Após trocar os meios, calcule de novo o valor comum.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-2-22",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Razão entre soma e diferença",
+  "dificuldade": 5,
+  "raciocinio": "Represente as duas contagens por múltiplos da mesma unidade.",
+  "enunciado": "Em uma vistoria, a razão entre o total de veículos examinados e o excesso de aprovados sobre reprovados foi de 9 para 5. Se cada veículo teve um desses dois resultados, houve 7 aprovados para cada 2 reprovados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas fileiras de pessoas. Se você tirar da maior as pessoas que sobram, restam duas fileiras iguais.\nFórmula: Total = aprovados + reprovados. Excesso = aprovados − reprovados. As duas contagens estão em veículos, logo retirar o excesso do total deixa duas vezes a quantidade de reprovados.\nPasso 1: Use 9 partes para o total e 5 para o excesso. Retire a sobra. 9 − 5 = 4 partes.\nPasso 2: Divida o restante entre os dois grupos iguais. 4 ÷ 2 = 2 partes de reprovados.\nPasso 3: Desconte os reprovados do total. 9 − 2 = 7 partes de aprovados.\nConclusão: A razão entre aprovados e reprovados é 7/2, como afirmado.\nRegra rápida: Subtrair a diferença da soma produz o dobro da menor quantidade.",
+  "pegadinha": "O excesso representa a diferença entre os grupos, não o grupo maior.",
+  "conhecimento": "Subtrair a diferença da soma produz o dobro da menor quantidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-01",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Interpolação entre dois marcos",
+  "dificuldade": 5,
+  "raciocinio": "Conte os espaços criados e localize a baliza a partir do primeiro marco.",
+  "enunciado": "Em um trecho retilíneo de 112 m delimitado por dois marcos, sete balizas serão intercaladas de modo que marcos e balizas fiquem igualmente espaçados. A terceira baliza a partir de um dos marcos ficará a 48 m dele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao pôr uma divisória no meio de uma gaveta, você cria dois espaços. Cada nova divisória acrescenta mais um espaço.\nFórmula: r = D ÷ (k + 1). D é a distância total em metros, k é o número de balizas internas e r é o passo em metros. As posições formam uma progressão aritmética de passo fixo.\nPasso 1: contar os intervalos de marco a marco. São 7 + 1 = 8.\nPasso 2: calcular o comprimento de cada intervalo. 112 ÷ 8 = 14 m.\nPasso 3: partir do marco e avançar três intervalos. 3 × 14 = 42 m.\nConclusão: a terceira baliza fica a 42 m do marco. Os 48 m surgem ao dividir pelos sete pontos internos e fazer 112 ÷ 7 × 3 = 48 m.\nRegra rápida: inclua o espaço que vai da última baliza ao marco final.",
+  "pegadinha": "Dividir a distância pelo número de balizas elimina um intervalo.",
+  "conhecimento": "A inserção de k termos entre dois extremos cria k + 1 intervalos iguais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-02",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Somas de blocos consecutivos",
+  "dificuldade": 5,
+  "raciocinio": "Separe o segundo bloco e compare dias que ocupam a mesma posição em cada bloco.",
+  "enunciado": "Em uma operação de 12 dias, as quantidades diárias de veículos vistoriados formaram uma progressão aritmética. Se foram vistoriados 90 veículos nos quatro primeiros dias e 228 nos oito primeiros, então nos quatro últimos foram vistoriados 186 veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine três lances iguais de uma escada. Se você comparar os primeiros degraus de cada lance, a altura sobe sempre o mesmo tanto. Isso também vale para os demais degraus correspondentes.\nFórmula: C = B + (B − A). A, B e C são os totais de veículos em cada bloco de quatro dias, em ordem. Cada dia está quatro passos da PA à frente do dia correspondente no bloco anterior. Assim, o aumento do total se repete.\nPasso 1: separar os dias 5 a 8. B = 228 − 90 = 138 veículos.\nPasso 2: medir o aumento de um bloco para o seguinte. B − A = 138 − 90 = 48 veículos.\nPasso 3: aplicar o mesmo aumento aos dias 9 a 12. C = 138 + 48 = 186 veículos.\nConclusão: o total dos quatro últimos dias coincide com os 186 veículos indicados.\nRegra rápida: antes de comparar blocos, retire do acumulado o que veio antes de cada bloco.",
+  "pegadinha": "O total até o oitavo dia inclui as vistorias dos quatro primeiros dias.",
+  "conhecimento": "Em uma PA, as somas de blocos consecutivos de mesmo tamanho também formam uma PA.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-03",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Soma infinita após a exclusão de termos",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o sinal do primeiro termo que permanece na soma.",
+  "enunciado": "Em uma progressão geométrica infinita de primeiro termo 96 e segundo termo −48, a soma de todos os termos que restam após a exclusão dos três primeiros é igual a −8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um extrato com depósitos e saques alternados, cada vez menores. Se você riscar três lançamentos, o sinal do próximo ainda importa.\nFórmula: S = a ÷ (1 − q). S é a soma restante, a é o primeiro valor mantido e q é a razão entre um termo e o anterior. São números sem unidade. A soma converge quando −1 < q < 1.\nPasso 1: achar a razão. q = −48 ÷ 96 = −0,5, que está entre −1 e 1.\nPasso 2: calcular o terceiro termo. (−48) × (−0,5) = 24.\nPasso 3: avançar até o quarto termo. a = 24 × (−0,5) = −12.\nPasso 4: somar a partir dele. S = −12 ÷ (1 − (−0,5)) = −12 ÷ 1,5 = −8.\nConclusão: a soma a partir do quarto termo é −8, como afirmado.\nRegra rápida: ao cortar o início de uma PG, atualize o primeiro termo e conserve a razão com seu sinal.",
+  "pegadinha": "O primeiro termo da soma pedida é o quarto da sequência original.",
+  "conhecimento": "Uma parte final infinita de uma PG de razão entre −1 e 1 conserva a razão e começa no primeiro termo mantido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-04",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Trigonometria e triângulo retângulo",
+  "subassunto": "Projeções dos catetos na hipotenusa",
+  "dificuldade": 5,
+  "raciocinio": "Recupere a hipotenusa e associe a maior projeção ao maior cateto.",
+  "enunciado": "Em uma armação triangular retângula, a perpendicular traçada do vértice do ângulo reto à hipotenusa divide esse lado em segmentos de 25 cm e 144 cm. O maior cateto da armação mede 156 cm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma régua ao longo do lado maior da armação. A marca onde a perpendicular toca a régua separa as projeções dos dois lados menores.\nFórmula: c² = a × p. Em centímetros, c é o cateto, a é a hipotenusa e p é a projeção desse cateto. Como a hipotenusa é a mesma para ambos, a maior projeção corresponde ao maior cateto.\nPasso 1: juntar os dois trechos da hipotenusa. a = 25 + 144 = 169 cm.\nPasso 2: usar a maior projeção. c² = 169 × 144 = 24.336 cm².\nPasso 3: extrair a raiz positiva. c = √24.336 = √169 × √144 = 13 × 12 = 156 cm.\nConclusão: o maior cateto mede os 156 cm indicados.\nRegra rápida: para achar um cateto pela projeção, multiplique a projeção pelo lado inteiro e tire a raiz.",
+  "pegadinha": "O produto das duas projeções fornece o quadrado da altura.",
+  "conhecimento": "O quadrado de cada cateto é o produto da hipotenusa pela projeção desse cateto sobre ela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-05",
+  "materia": "rlm",
+  "aula": "rlm-15",
+  "topico": "Trigonometria e triângulo retângulo",
+  "subassunto": "Variação de altura de uma cancela",
+  "dificuldade": 5,
+  "raciocinio": "Recupere o comprimento da haste pela projeção inicial e desconte a altura já atingida.",
+  "enunciado": "A haste retilínea de uma cancela gira em torno de uma extremidade fixa. Quando faz 30° com a horizontal, sua projeção horizontal mede 3√3 m. Ao passar de 30° para 60° com a horizontal, a extremidade livre sobe 3√3 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao levantar a ponta de uma gangorra que já está acima do eixo, parte da altura final já existia antes do movimento.\nFórmula: x = L × cos θ e h = L × sen θ. L é o comprimento da haste, x é o alcance horizontal e h é a altura acima do eixo, em metros. O ângulo θ é medido em graus a partir da horizontal. A haste é a hipotenusa nas duas posições.\nPasso 1: recuperar o comprimento. L = 3√3 ÷ (√3 ÷ 2) = 3√3 × 2 ÷ √3 = 6 m.\nPasso 2: achar a altura inicial. 6 × sen 30° = 6 × 1 ÷ 2 = 3 m.\nPasso 3: achar a altura final. 6 × sen 60° = 6 × √3 ÷ 2 = 3√3 m.\nPasso 4: descontar a altura inicial. A subida foi de (3√3 − 3) m.\nConclusão: os 3√3 m indicam a altura final acima do eixo. Usar esse valor como subida ignora os 3 m iniciais.\nRegra rápida: para medir uma mudança de altura, subtraia a altura de partida da altura de chegada.",
+  "pegadinha": "A altura final em relação ao eixo é diferente da elevação durante o giro.",
+  "conhecimento": "A subida da ponta de uma haste de comprimento fixo é a diferença entre as projeções verticais final e inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-06",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Orientação espacial e vistas",
+  "subassunto": "Composição de deslocamentos diagonais",
+  "dificuldade": 5,
+  "raciocinio": "Separe os componentes de cada diagonal antes de comparar os destinos.",
+  "enunciado": "Do mesmo ponto, uma equipe segue 5√2 km a nordeste e depois 3√2 km a sudeste. Outra segue 6 km a leste e depois 2 km ao norte. Ao fim dos percursos, a primeira equipe está exatamente 2 km a leste da segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: No piso quadriculado, um passo pela diagonal de uma peça leva você à fileira seguinte e também à coluna seguinte.\nFórmula: x = d ÷ √2. Para uma diagonal de comprimento d em quilômetros a 45° dos eixos, x é o avanço em quilômetros em cada eixo. O rumo define os sentidos.\nPasso 1: decompor o trecho a nordeste. 5√2 ÷ √2 = 5 km para leste e 5 km para norte.\nPasso 2: decompor o trecho a sudeste. 3√2 ÷ √2 = 3 km para leste e 3 km para sul.\nPasso 3: somar os avanços da primeira equipe. São 5 + 3 = 8 km para leste e 5 − 3 = 2 km para norte.\nPasso 4: comparar com a segunda. Sobram 8 − 6 = 2 km para leste e 2 − 2 = 0 km para norte.\nConclusão: a primeira equipe está 2 km a leste da segunda, como indicado.\nRegra rápida: compare os destinos eixo por eixo.",
+  "pegadinha": "As duas diagonais têm sentidos opostos no eixo norte-sul e o mesmo sentido no eixo leste-oeste.",
+  "conhecimento": "Um deslocamento diagonal a 45° contribui com o comprimento dividido por √2 em cada eixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-07",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Orientação espacial e vistas",
+  "subassunto": "Acréscimo mínimo por passagem obrigatória",
+  "dificuldade": 5,
+  "raciocinio": "Localize o cruzamento além do destino e conte os trechos extras de ida e volta.",
+  "enunciado": "Em uma grade regular de ruas de mão dupla, cada quadra mede 80 m de leste a oeste e 100 m de norte a sul. Da base, o posto fica 5 quadras a leste e 3 ao norte, e a oficina, 7 a leste e 1 ao norte. Passar pela oficina eleva em 160 m o percurso mínimo pelas ruas da base ao posto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se você passa da porta de casa para buscar uma encomenda no fim da rua, anda o trecho extra duas vezes.\nFórmula: D = 80 × x + 100 × y. D é o percurso em metros, x conta quadras horizontais e y conta quadras verticais. Pelas ruas, os dois trechos se somam.\nPasso 1: ir direto ao posto pelas ruas. 80 × 5 + 100 × 3 = 400 + 300 = 700 m.\nPasso 2: ir da base à oficina. 80 × 7 + 100 × 1 = 560 + 100 = 660 m.\nPasso 3: da oficina, voltar 7 − 5 = 2 quadras a oeste e subir 3 − 1 = 2 ao norte. São 80 × 2 + 100 × 2 = 160 + 200 = 360 m.\nPasso 4: comparar os mínimos. 660 + 360 − 700 = 1.020 − 700 = 320 m.\nConclusão: o acréscimo é de 320 m. Os 160 m cobrem só a volta das duas quadras excedentes.\nRegra rápida: conte tanto o avanço além do destino quanto o retorno.",
+  "pegadinha": "Contar só o retorno ignora o avanço além da coluna do posto.",
+  "conhecimento": "Em uma malha retangular livre, o menor percurso pelas ruas soma as distâncias necessárias nos dois eixos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-08",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Orientação espacial e vistas",
+  "subassunto": "Compatibilidade de três vistas",
+  "dificuldade": 5,
+  "raciocinio": "Cruze as posições em que cada vista permite a pilha mais alta.",
+  "enunciado": "Vistas de cima, pilhas de cubos iguais ocupam três casas de uma grade 2 × 2, ficando vazia a casa do fundo à direita. É possível que a vista frontal tenha alturas 2 e 3, da esquerda para a direita, e a lateral, 2 e 3, da frente para o fundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em caixas num armário. Uma pilha alta pode esconder uma baixa, mas não desaparece quando você olha o armário de lado.\nRegra: na vista frontal, vale a maior altura de cada coluna da grade. Na lateral, vale a maior altura de cada fileira. A vista superior indica onde pode haver pilhas.\nPasso 1: localizar a pilha de 3 cubos exigida à direita. Como a casa do fundo à direita está vazia, essa pilha teria de ficar à frente.\nPasso 2: olhar de lado. A fileira da frente teria altura de pelo menos 3 cubos, embora o perfil indique 2.\nPasso 3: tentar pôr a pilha de 3 no fundo. Só há espaço à esquerda, onde a vista frontal limita a altura a 2.\nConclusão: a montagem é impossível. Conferir apenas se as duas vistas atingem 3 cubos deixa passar o conflito de posição.\nRegra rápida: procure uma casa ocupada que permita a altura exigida nas duas vistas.",
+  "pegadinha": "A coincidência das alturas máximas das duas vistas pode esconder uma casa vazia.",
+  "conhecimento": "A altura de cada pilha deve respeitar os limites das duas vistas que passam por sua casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-09",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Orientação espacial e vistas",
+  "subassunto": "Reconstrução de um cubo pelo núcleo",
+  "dificuldade": 5,
+  "raciocinio": "Recupere a aresta externa a partir do núcleo e retire os vértices das arestas.",
+  "enunciado": "Um bloco cúbico, pintado em toda a superfície externa, foi dividido em cubos iguais por cortes paralelos às faces. Se 64 cubinhos ficaram sem tinta, então exatamente 48 ficaram com tinta em duas faces.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine descascar um cubo de fruta. Ao tirar uma camada de cada lado, o miolo fica duas unidades menor em cada direção.\nFórmula: I = (n − 2)³ e D = 12 × (n − 2). I conta cubinhos internos, D conta os de duas faces pintadas e n conta cubinhos por aresta. Nas arestas, os dois cantos têm três faces pintadas.\nPasso 1: achar o lado do núcleo. Como 4 × 4 × 4 = 64, há 4 cubinhos por aresta interna.\nPasso 2: recolocar as duas camadas externas. n = 4 + 2 = 6.\nPasso 3: excluir os dois cantos de cada aresta. Restam 6 − 2 = 4 cubinhos por aresta.\nPasso 4: contar nas doze arestas. D = 12 × 4 = 48 cubinhos.\nConclusão: exatamente 48 cubinhos têm duas faces pintadas, como afirmado.\nRegra rápida: o lado do núcleo dá a quantidade de cubinhos entre os cantos de cada aresta.",
+  "pegadinha": "O núcleo perde uma camada em cada extremidade da aresta original.",
+  "conhecimento": "Os cubinhos com exatamente duas faces pintadas ocupam as doze arestas, excluídos os vértices.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-10",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Orientação espacial e vistas",
+  "subassunto": "Posição variável em tabuleiro",
+  "dificuldade": 5,
+  "raciocinio": "Teste as possibilidades da casa indicada depois de preencher as casas forçadas.",
+  "enunciado": "Em um tabuleiro de duas linhas e três colunas, cada casa recebe A, B ou C, e casas com lado comum recebem letras distintas. Com A e B nas extremidades esquerda e direita da linha superior e B no centro da inferior, a casa inferior direita terá necessariamente A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como escolher uma cor para um azulejo sem repetir a cor dos que encostam nele. Dois vizinhos da mesma cor fazem uma única restrição.\nRegra: só vale o contato por um lado. Para testar se uma letra é obrigatória, procure uma montagem completa que use outra letra na mesma casa.\nPasso 1: completar a linha de cima. Entre A e B só cabe C. A linha fica A, C, B.\nPasso 2: preencher o canto inferior esquerdo. Ele toca A acima e B à direita, então recebe C.\nPasso 3: verificar o canto inferior direito. Acima e à esquerda há B. As linhas inferiores C, B, A e C, B, C são válidas.\nConclusão: o canto pode receber A ou C. Descartar C por tocar o C de cima na diagonal cria uma restrição que o enunciado não impõe.\nRegra rápida: duas montagens válidas com letras diferentes na mesma casa afastam a obrigatoriedade.",
+  "pegadinha": "As duas casas que tocam a casa inferior direita pelo lado têm a mesma letra.",
+  "conhecimento": "Uma letra só é obrigatória se aparecer na casa em todos os preenchimentos válidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-10-1-11",
+  "materia": "rlm",
+  "aula": "rlm-18",
+  "topico": "Orientação espacial e vistas",
+  "subassunto": "Contagem de rotas após interdição",
+  "dificuldade": 5,
+  "raciocinio": "Recalcule as chegadas aos pontos que dependem do trecho bloqueado.",
+  "enunciado": "Em um pátio, as únicas vias, todas de mão única, são E → A, E → B, A → B, A → C, B → C, B → D, C → D e D → S. A interdição de B → C reduz de cinco para três o número de trajetos distintos da entrada E à saída S.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine corredores que se juntam antes de uma porta. Fechar a porta elimina todas as maneiras de chegar por ela.\nFórmula: R(X) é o número de rotas até o ponto X. Some os valores de R dos pontos que levam diretamente a X. Isso funciona aqui porque nenhuma via permite voltar a um ponto já visitado.\nPasso 1: contar as chegadas a A e B. R(A) = 1. Para chegar a B, há uma via direta e outra opção por A. R(B) = 1 + 1 = 2.\nPasso 2: contar as chegadas a C por A e B. R(C) = 1 + 2 = 3.\nPasso 3: reunir em D as rotas de B e C. R(D) = 2 + 3 = 5. Todas seguem pela mesma via até a saída.\nPasso 4: fechar a via de B a C. Só A leva a C, logo R(C) = 1. Agora R(D) = 2 + 1 = 3.\nConclusão: o total cai de cinco para três trajetos, pois duas rotas usavam a via fechada.\nRegra rápida: após um bloqueio, refaça a contagem a partir do ponto que perdeu uma entrada.",
+  "pegadinha": "Uma única via interditada pode fazer parte de vários trajetos.",
+  "conhecimento": "Em uma rede sem ciclos, somam-se as rotas que chegam pelas vias de entrada de cada ponto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-01",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Conclusão comum a dois caminhos",
+  "dificuldade": 5,
+  "raciocinio": "Separe os casos em que o rádio funciona e em que falha.",
+  "enunciado": "Se o rádio funcionar, a base receberá o aviso. Se o rádio não funcionar, um mensageiro partirá. Se o mensageiro partir, a base receberá o aviso. Dessas premissas decorre que a base receberá o aviso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas saídas de um estacionamento que dão na mesma rua. Mesmo sem saber a saída escolhida, você sabe em que rua o carro vai parar.\nRegra: Um argumento é válido quando a conclusão se mantém em todos os casos que respeitam as premissas. O rádio funciona ou não funciona. No primeiro caso, o aviso chega pela primeira regra. No segundo, a segunda regra garante a partida do mensageiro e a terceira garante a chegada do aviso.\nConclusão: A base recebe o aviso nos dois casos. A conclusão é válida mesmo sem informação sobre o funcionamento do rádio.\nRegra rápida: Ao separar os casos, confira se eles cobrem todas as possibilidades.",
+  "pegadinha": "A falta de informação sobre o rádio parece impedir a conclusão.",
+  "conhecimento": "Se todos os casos possíveis levam ao mesmo resultado, ele decorre das premissas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-02",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Origem de um efeito comum",
+  "dificuldade": 5,
+  "raciocinio": "Teste se o painel pode acender sem que nenhum sensor dispare.",
+  "enunciado": "Se o sensor A disparar, o painel acenderá. Se o sensor B disparar, o painel acenderá. O painel acendeu e o sensor A não disparou. É válido concluir que o sensor B disparou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dois interruptores podem acender a mesma lâmpada. Saber que cada um funciona não exclui a existência de um controle remoto.\nRegra: Para derrubar uma conclusão, procure uma situação em que todas as premissas sejam verdadeiras e ela seja falsa. Imagine os dois sensores inativos e o painel aceso. As duas condições foram respeitadas, pois nenhuma exige que o painel fique apagado quando o sensor está inativo. Os dois fatos relatados também se confirmam.\nConclusão: O disparo de B pode ser falso. O erro foi tratar a lista de condições para acender o painel como uma lista completa de causas.\nRegra rápida: Confira se as premissas excluem outras origens para o efeito.",
+  "pegadinha": "Eliminar A parece tornar B obrigatório.",
+  "conhecimento": "Duas condições suficientes para um efeito podem falhar mesmo que o efeito ocorra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-03",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Compatibilidade das alternativas",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as duas equipes podem sair juntas.",
+  "enunciado": "Admitam-se as premissas “A equipe móvel saiu ou a equipe fixa saiu”, “Se a equipe móvel saiu, a garagem abriu” e “A equipe móvel saiu”. É válida a conclusão “A garagem abriu e a equipe fixa não saiu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Um ingresso que dá acesso ao salão ou ao jardim pode permitir visitar os dois. Para proibir a segunda visita, seria preciso uma restrição extra.\nRegra: Na lógica, o “ou” inclusivo aceita as duas opções juntas. Já o “e” da conclusão exige que as duas partes sejam verdadeiras. Imagine que ambas as equipes saíram e a garagem abriu. O “ou” fica satisfeito, a abertura ocorreu como previsto e a saída da equipe móvel também se confirma.\nConclusão: A abertura é certa, mas a equipe fixa pode ter saído. Excluir essa saída torna a conclusão inválida.\nRegra rápida: Ao testar uma conclusão com “e”, procure uma parte que possa falhar.",
+  "pegadinha": "O acerto sobre a garagem encobre a exclusão indevida da equipe fixa.",
+  "conhecimento": "Confirmar uma alternativa de uma disjunção inclusiva não elimina a outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-04",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Premissa dispensável",
+  "dificuldade": 5,
+  "raciocinio": "Parta da ausência de pesagem e acompanhe a alternativa restante.",
+  "enunciado": "Das premissas “Há fila ou há desvio”, “Se há fila, há pesagem”, “Se há desvio, há sinalização” e “Não há pesagem”, conclui-se que há desvio. A retirada da terceira premissa preserva a validade do argumento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Numa encomenda, a etiqueta informa o destino e outra ficha informa quem recebe o pacote. Para descobrir o destino, pode sobrar informação.\nRegra: Uma premissa é dispensável para certa conclusão se as demais já a garantem. Retire a frase sobre sinalização. Se houvesse fila, teria de haver pesagem. Como não há pesagem, fica excluída a fila. A primeira frase exige ao menos uma das duas situações. Resta o desvio.\nConclusão: O desvio continua obrigatório. A terceira premissa permitiria avançar até a sinalização, que fica além da conclusão pedida.\nRegra rápida: Refaça a dedução sem a premissa indicada e veja se ainda chega ao alvo.",
+  "pegadinha": "A menção ao desvio em duas frases sugere que ambas são indispensáveis.",
+  "conhecimento": "A validade se conserva ao retirar uma premissa se as restantes implicarem a conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-05",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Condição conjunta incompleta",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que ainda falta para acionar a regra do bloqueio.",
+  "enunciado": "Considere verdadeiras as premissas “Se chover e houver óleo na pista, o acesso será fechado”, “Se o acesso for fechado, haverá retenção” e “Não haverá retenção”. É válido inferir que não choverá.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Um cofre exige duas chaves juntas. Se ele ficou fechado, uma das chaves pode até ter sido usada sozinha.\nRegra: Uma regra com duas exigências ligadas por “e” obriga o resultado quando ambas ocorrem. Sem retenção, o acesso não pode ser fechado, pois o fechamento exigiria retenção. Agora imagine chuva, pista sem óleo, acesso mantido aberto e ausência de retenção. A primeira regra foi respeitada, pois faltou o óleo. A segunda também foi respeitada.\nConclusão: Pode chover sem contrariar as premissas. O erro é apontar a chuva como a condição que necessariamente faltou.\nRegra rápida: Se uma dupla obrigaria um resultado ausente, descarte a dupla sem escolher qual parte falhou.",
+  "pegadinha": "A ausência do efeito é atribuída a uma condição específica.",
+  "conhecimento": "Excluir a ocorrência conjunta de dois fatos permite que um deles ocorra isoladamente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-06",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Hipótese que se contradiz",
+  "dificuldade": 5,
+  "raciocinio": "Suponha que o arquivo tenha sido aceito e siga as duas consequências.",
+  "enunciado": "Se o arquivo foi aceito, recebeu um código e seguiu para revisão. Se seguiu para revisão, não recebeu código. Mesmo sem informação direta sobre a revisão, é válido concluir que o arquivo não foi aceito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma escala em que aceitar um turno obrigaria alguém a estar de folga e em serviço no mesmo horário. Essa escolha não cabe na escala.\nRegra: Uma hipótese fica excluída quando, junto com as premissas, obriga um fato e a negação dele. Suponha que houve aceitação. Pela primeira frase, o arquivo recebeu código e foi para revisão. Pela segunda, a revisão implica que ele ficou sem código. As duas descrições do código são incompatíveis.\nConclusão: A aceitação é impossível sob as regras dadas. A conclusão de que o arquivo não foi aceito é válida.\nRegra rápida: Para testar uma conclusão negativa, suponha o fato positivo e procure uma contradição inevitável.",
+  "pegadinha": "A ausência de um fato inicial explícito pode sugerir que nada se deduz.",
+  "conhecimento": "Uma hipótese incompatível com premissas verdadeiras deve ser falsa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-07",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Teste de um contraexemplo",
+  "dificuldade": 5,
+  "raciocinio": "Confira a última premissa antes de aceitar o cenário proposto.",
+  "enunciado": "Para o argumento com premissas (P → Q), (Q → R) e (R → P) e conclusão P, a atribuição de valor falso a P e verdadeiro a Q e a R constitui um contraexemplo à validade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Para contestar a garantia de uma loja, imagine um produto que falhou mesmo com todas as instruções seguidas. Se uma instrução foi descumprida, esse caso perde força.\nRegra: Um contraexemplo precisa manter cada premissa verdadeira e a conclusão falsa. A seta só falha quando sai de uma verdade para uma falsidade. P é falsa, então P → Q vale. Q e R são verdadeiras, logo Q → R vale. Mas R é verdadeira e P é falsa, o que derruba R → P.\nConclusão: A atribuição proposta falha na última premissa. O argumento de fato é inválido, como se vê ao tomar as três letras falsas.\nRegra rápida: Confira cada seta antes de usar uma linha como contraexemplo.",
+  "pegadinha": "A falsidade da conclusão desvia a atenção da última seta.",
+  "conhecimento": "Uma linha com premissa falsa não demonstra invalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-08",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Condição assumida na conclusão",
+  "dificuldade": 5,
+  "raciocinio": "Adote provisoriamente a chegada da escolta e examine o que a ausência de liberação impede.",
+  "enunciado": "Se a escolta chegar, o comboio partirá ou aguardará no pátio. Se partir, a saída será liberada. A saída não será liberada. Dessas premissas segue-se que, se a escolta chegar, o comboio aguardará no pátio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Você pode prever onde vai esperar o ônibus caso chova sem saber se vai chover. A previsão vale sob uma hipótese.\nRegra: Para testar uma conclusão do tipo “se ocorrer isto, ocorrerá aquilo”, admita a primeira parte e veja se a segunda fica garantida. Suponha que a escolta chegue. O comboio tem de partir ou aguardar. A partida exigiria a liberação da saída, já excluída pela última premissa. Resta aguardar no pátio.\nConclusão: A espera está garantida sob a hipótese de chegada. É válida a conclusão condicional, mesmo sem prova da chegada.\nRegra rápida: Use o início da conclusão condicional como hipótese provisória.",
+  "pegadinha": "Exigir prova da chegada confunde uma previsão condicional com uma afirmação de fato.",
+  "conhecimento": "Uma condicional decorre das premissas se, admitido o antecedente, elas garantirem o consequente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-09",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Reforço de argumento inválido",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que a nova premissa obriga quando a cancela está aberta.",
+  "enunciado": "De “Se o cartão foi lido, a cancela abriu” e “A cancela abriu” pretende-se concluir que o cartão foi lido. Acrescentar a premissa “O cartão foi lido ou a cancela não abriu” torna válido esse argumento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma reserva com duas formas de confirmação. Se o recibo garante que uma delas foi usada e uma está descartada, é possível identificar a outra.\nRegra: Uma premissa nova pode eliminar os casos em que a conclusão falhava. Antes, a cancela podia abrir sem leitura do cartão. Com a nova frase, pelo menos uma parte do “ou” precisa valer. Como a abertura foi informada, a parte “a cancela não abriu” é falsa. A leitura passa a ser obrigatória.\nConclusão: Com o acréscimo, o argumento é válido. A leitura decorre da nova alternativa combinada com a abertura observada.\nRegra rápida: Teste a conclusão de novo quando o conjunto de premissas mudar.",
+  "pegadinha": "A falha do argumento inicial pode levar a ignorar o efeito da premissa adicional.",
+  "conhecimento": "Acrescentar uma premissa pode excluir todos os contraexemplos de um argumento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-10",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Ciclo de implicações",
+  "dificuldade": 5,
+  "raciocinio": "Teste o ciclo com os dois fatos ausentes.",
+  "enunciado": "Das premissas “Se o terminal está ativo, o enlace está disponível” e “Se o enlace está disponível, o terminal está ativo” decorre validamente a conclusão “O terminal está ativo ou o enlace está disponível”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Duas luzes podem estar ligadas de modo que uma acompanhe a outra. Elas podem passar a noite juntas no escuro.\nRegra: Uma condição do tipo “se A, então B” só falha se A ocorrer e B faltar. Aqui, suponha o terminal inativo e o enlace indisponível. A primeira regra fica respeitada, pois o terminal está inativo. A segunda também, pois o enlace está indisponível. Nenhuma das duas situações ocorreu.\nConclusão: As premissas admitem que ambos os fatos sejam falsos. O erro foi extrair a ocorrência de um fato da dependência mútua entre eles.\nRegra rápida: Em um ciclo de condições, procure algum fato que dê início à cadeia.",
+  "pegadinha": "A possibilidade de deduzir um fato do outro parece garantir sua ocorrência.",
+  "conhecimento": "Duas implicações recíprocas permitem que as duas proposições sejam falsas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-11",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Validade de argumentos",
+  "subassunto": "Conclusão por alternativas cruzadas",
+  "dificuldade": 5,
+  "raciocinio": "Tente tornar falsas as duas partes da conclusão ao mesmo tempo.",
+  "enunciado": "Se a balança falhou, a carga voltou. Se o lacre rompeu, a carga ficou retida. A carga não voltou ou não ficou retida. É válida a conclusão “A balança não falhou ou o lacre não rompeu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Numa cozinha, cada um de dois fornos deixa uma luz acesa quando ligado. Se pelo menos uma luz está apagada, os dois fornos não podem estar ligados juntos.\nRegra: Para derrubar uma conclusão com “ou”, as duas partes precisam falhar juntas. Isso exigiria que a balança tivesse falhado e o lacre tivesse rompido. A falha obrigaria a volta da carga. O rompimento obrigaria a retenção. Com volta e retenção, as duas alternativas da última premissa seriam falsas.\nConclusão: A tentativa de negar a conclusão derruba uma premissa. Logo, a conclusão é válida, embora não se saiba qual ocorrência ficou excluída.\nRegra rápida: Teste se as duas alternativas da conclusão podem falhar juntas.",
+  "pegadinha": "A impossibilidade de identificar uma falha específica parece impedir a conclusão com “ou”.",
+  "conhecimento": "Uma disjunção decorre das premissas quando elas impedem a falsidade simultânea de suas partes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-12",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Negação de condicional encadeada",
+  "dificuldade": 5,
+  "raciocinio": "Localize a condição interna e preserve sua hipótese.",
+  "enunciado": "A negação de “Se houver operação, então, se a fila crescer, a reserva será chamada” equivale a “Haverá operação e, se a fila crescer, a reserva não será chamada”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma promessa de entregar um brinde na compra de dois produtos só é descumprida se a compra atender à exigência e o brinde faltar.\nRegra: Para negar uma promessa condicional, afirme a hipótese e negue o resultado inteiro. Aqui é preciso haver operação e falhar a promessa interna. Para ela falhar, a fila tem de crescer e a reserva não pode ser chamada. Na versão proposta, se a fila não crescer, a condição interna será verdadeira mesmo sem testar a chamada.\nConclusão: A negação exige operação, crescimento da fila e ausência de chamada. Manter o segundo “se” permite casos em que a promessa original foi cumprida.\nRegra rápida: Ao negar condições encaixadas, trabalhe de fora para dentro.",
+  "pegadinha": "Trocar o sinal só do último fato preserva indevidamente a segunda condição.",
+  "conhecimento": "Negar uma condicional cujo resultado é outra condicional exige afirmar as duas hipóteses e negar o resultado final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-13",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Duas condições com o mesmo resultado",
+  "dificuldade": 5,
+  "raciocinio": "Compare os casos de falsidade das duas formulações.",
+  "enunciado": "A frase “Se houver pane ou faltar combustível, a viatura retornará” equivale à conjunção de “Se houver pane, a viatura retornará” com “Se faltar combustível, a viatura retornará”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Um alarme pode tocar por fumaça ou por calor. É possível conferir a garantia de funcionamento testando cada gatilho em separado.\nRegra: Duas frases são equivalentes quando falham exatamente nas mesmas situações. A primeira falha se a viatura não voltar e houver pane, falta de combustível ou ambas. Na segunda versão, o “e” exige as duas promessas. A primeira promessa falha com pane sem retorno. A outra falha com falta de combustível sem retorno. Qualquer dessas falhas derruba o conjunto.\nConclusão: As situações de falha coincidem. A divisão em duas condicionais ligadas por “e” preserva o sentido lógico.\nRegra rápida: Ao separar causas alternativas que garantem o mesmo efeito, exija as duas garantias.",
+  "pegadinha": "O “ou” entre os gatilhos sugere repetir “ou” entre as promessas.",
+  "conhecimento": "Uma disjunção no antecedente permite separar a condicional em duas condicionais unidas por conjunção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-14",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Negação de blocos com conectivos diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Separe T do bloco entre parênteses e negue os dois.",
+  "enunciado": "Se T, G e L representam, respectivamente, “o túnel está livre”, “o guincho chegou” e “a pista foi liberada”, então a negação de T ∨ (G ∧ ¬L) equivale a ¬T ∧ (¬G ∨ L).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas formas de entrar num prédio. Uma exige um cartão e a outra exige senha junto com chave. Para ficar de fora, as duas formas precisam falhar.\nRegra: O símbolo ¬ nega, ∨ indica “ou” e ∧ indica “e”. Negar um “ou” exige negar as duas alternativas. Para negar um “e”, pelo menos uma das partes deve falhar. Primeiro, o túnel não está livre. Depois, deve falhar o par formado pela chegada do guincho e pela falta de liberação. Isso ocorre se o guincho não chegou ou se a pista foi liberada.\nConclusão: Os dois blocos foram negados corretamente. Ao negar a falta de liberação, volta-se à afirmação de que a pista foi liberada.\nRegra rápida: Troque o conectivo de cada bloco atingido pela negação e confira os sinais.",
+  "pegadinha": "A negação já presente na última parte pode passar despercebida.",
+  "conhecimento": "A negação de uma disjunção de blocos exige a negação de cada bloco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-15",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Negação de existência com restrição dupla",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a frase proposta exclui mais casos que a original exige.",
+  "enunciado": "A proposição “Algum veículo vistoriado estava sem placa e tinha lacre intacto” tem por negação “Todo veículo vistoriado estava com placa e tinha lacre rompido”, supondo que cada veículo tivesse um único lacre, intacto ou rompido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma cesta pode não ter maçã verde e ainda conter maçãs vermelhas e peras verdes. A ausência da combinação deixa cada característica livre para aparecer sozinha.\nRegra: Negar que exista um exemplo com duas características exige que cada candidato falhe em pelo menos uma delas. Para cada veículo, ou havia placa ou o lacre estava rompido. Um veículo com placa e lacre intacto já escapa da combinação original. Se for o único vistoriado, a frase original e a proposta serão ambas falsas.\nConclusão: A proposta exige que as duas características falhem em cada veículo. O correto é ligar as alternativas por “ou”.\nRegra rápida: Ao passar de “algum” para “todo”, negue também o bloco de características.",
+  "pegadinha": "A troca do quantificador está certa, mas o conectivo interno foi mantido.",
+  "conhecimento": "A negação de “algum tem A e B” é “todo candidato carece de A ou carece de B”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-16",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Disjunção de condicionais recíprocas",
+  "dificuldade": 5,
+  "raciocinio": "Procure uma situação que torne falsas as duas setas ao mesmo tempo.",
+  "enunciado": "Quaisquer que sejam os valores lógicos das proposições P e Q, a fórmula (P → Q) ∨ (Q → P) é logicamente equivalente a P ∨ ¬P.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas reclamações sobre uma entrega. Uma diz que só a primeira caixa chegou e a outra diz que só a segunda chegou. As duas reclamações não podem proceder juntas.\nRegra: O sinal ∨ indica “ou” e ¬ indica negação. Uma seta só falha quando começa em uma verdade e termina em uma falsidade. Para a primeira falhar, P teria de ser verdadeira e Q falsa. Para a segunda falhar, Q teria de ser verdadeira e P falsa. As duas falhas são incompatíveis. Assim, pelo menos uma seta vale. Já P ∨ ¬P vale tanto se P for verdadeira quanto se for falsa.\nConclusão: As duas expressões são sempre verdadeiras. Portanto, são equivalentes.\nRegra rápida: Compare os valores do bloco inteiro, mesmo que as partes tenham valores diferentes.",
+  "pegadinha": "As setas recíprocas podem ter valores diferentes sem que a disjunção seja falsa.",
+  "conhecimento": "A disjunção de uma condicional com sua recíproca é sempre verdadeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-17",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Negação de alternativa com condicional",
+  "dificuldade": 5,
+  "raciocinio": "Descubra quando cada lado do “ou” falha.",
+  "enunciado": "Considerando-se que P, Q e R são proposições simples, a negação da expressão (P → Q) ∨ R é logicamente equivalente à expressão P ∧ (¬Q ∨ ¬R).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine dois meios de validar uma passagem. Para que ela seja recusada, nenhum dos dois pode funcionar.\nRegra: O símbolo ∨ significa “ou”, ∧ significa “e” e ¬ inverte o valor. Para negar o “ou” externo, é preciso que a condicional falhe e que R seja falsa. A seta falha com P verdadeira e Q falsa. Assim, as três exigências são simultâneas. A proposta permite P verdadeira, Q falsa e R verdadeira. Nesse caso, R já torna a frase original verdadeira.\nConclusão: A negação é P ∧ ¬Q ∧ ¬R. O “ou” entre as últimas partes admite que uma delas falhe, o que invalida a proposta.\nRegra rápida: Localize o conectivo externo antes de negar o conteúdo dos parênteses.",
+  "pegadinha": "O agrupamento proposto deixa R livre quando Q é falsa.",
+  "conhecimento": "A negação de uma disjunção exige a falsidade de ambos os lados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-18",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências e negação de proposições",
+  "subassunto": "Condicional com hipótese negativa",
+  "dificuldade": 5,
+  "raciocinio": "Fixe a gravação como verdadeira e varie a anotação da placa.",
+  "enunciado": "As proposições “Se a câmera não gravou, o fiscal anotou a placa” e “Se o fiscal anotou a placa, a câmera não gravou” têm o mesmo valor lógico sempre que a câmera gravou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma senha de reserva pode ser usada quando o leitor falha. Ela pode também ser usada no dia em que o leitor funciona.\nRegra: Uma condição com hipótese falsa é verdadeira. Quando a câmera gravou, a hipótese da primeira frase é falsa. Logo, essa frase vale. Se o fiscal também anotou a placa, a segunda frase parte de uma verdade e termina em uma falsidade. Assim, ela falha justamente nesse caso.\nConclusão: As frases podem ter valores diferentes mesmo com gravação. A troca de posição dos fatos sem negar ambos produziu a recíproca.\nRegra rápida: Para testar uma equivalência com um fato fixado, varie o fato que ficou livre.",
+  "pegadinha": "A gravação resolve a primeira condicional, mas deixa a segunda dependente da anotação.",
+  "conhecimento": "A recíproca de uma condicional pode ter valor diferente do original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-19",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos: pertinência, inclusão e partes",
+  "subassunto": "Inclusão no conjunto das partes",
+  "dificuldade": 5,
+  "raciocinio": "Examine cada elemento da coleção candidata a subconjunto.",
+  "enunciado": "Se A = {2, 5, 8} e P(A) é o conjunto das partes de A, então a coleção B = {∅, {2, 5}, {{8}}} é subconjunto de P(A), embora B não pertença a P(A).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma caixa de fichas que aceita envelopes com números soltos. Um envelope contendo outro envelope traz um objeto de tipo diferente.\nRegra: Para B estar contido em P(A), cada elemento de B deve ser um subconjunto de A. O vazio serve, assim como {2, 5}. Já {{8}} tem como único elemento o conjunto {8}. Em A aparece o número 8, mas não o conjunto {8}. Logo, {{8}} fica fora de P(A). Além disso, B não é subconjunto de A, pois ∅ não aparece em A.\nConclusão: A segunda afirmação é verdadeira. A inclusão inicial falha por causa de uma camada extra de chaves em {{8}}.\nRegra rápida: Para testar inclusão em P(A), examine os elementos de cada conjunto candidato.",
+  "pegadinha": "Abrir duas camadas de chaves de uma vez transforma {8} em 8.",
+  "conhecimento": "Uma coleção está contida em P(A) quando cada membro dela é subconjunto de A.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-20",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos: pertinência, inclusão e partes",
+  "subassunto": "Conjunto das partes aplicado duas vezes",
+  "dificuldade": 5,
+  "raciocinio": "Liste os subconjuntos antes de passar à segunda aplicação.",
+  "enunciado": "Se A = {∅} e P indica o conjunto das partes, então P(P(A)) possui exatamente quatro elementos, entre os quais figuram o próprio A e o conjunto {A}.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma pasta vazia ainda conta como um objeto na gaveta. Ao fazer uma lista de escolhas, levar essa pasta é diferente de sair sem nada.\nFórmula: P(X) reúne todos os subconjuntos de X. Com n elementos distintos, há 2ⁿ escolhas, pois cada elemento pode entrar ou ficar fora. Aqui n é uma contagem sem unidade.\nPasso 1: A tem um elemento, o vazio. Há 2¹ = 2 escolhas. Assim, P(A) = {∅, A}.\nPasso 2: Agora há dois elementos disponíveis. O total passa a 2² = 2 × 2 = 4.\nPasso 3: Liste as escolhas de P(A). São ∅, {∅}, {A} e {∅, A}. Como {∅} = A, aparecem A e {A}.\nConclusão: Os quatro elementos incluem os dois conjuntos indicados. A afirmação procede.\nRegra rápida: A cada aplicação de P, use como ponto de partida a coleção obtida na etapa anterior.",
+  "pegadinha": "Confundir A com o vazio reduz a contagem desde o início.",
+  "conhecimento": "O conjunto das partes de uma coleção unitária tem dois elementos e o das partes desse resultado tem quatro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-21",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos: pertinência, inclusão e partes",
+  "subassunto": "Subconjuntos com inclusão e exclusão obrigatórias",
+  "dificuldade": 5,
+  "raciocinio": "Retire das escolhas livres os equipamentos com destino fixado.",
+  "enunciado": "Entre oito equipamentos distintos, um kit deve incluir os dois rádios, excluir a única câmera e conter ao menos um equipamento além dos rádios. Nessas condições, há exatamente 31 kits possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao arrumar uma mala, deixe dentro o uniforme obrigatório e guarde em casa o objeto proibido. Só as demais peças geram escolhas.\nFórmula: Para n objetos livres, existem 2ⁿ subconjuntos. Cada objeto entra ou fica fora. A letra n conta objetos, sem unidade de medida. As escolhas já impostas não duplicam as possibilidades.\nPasso 1: Separe os dois rádios e a câmera. Sobram 8 − 2 − 1 = 5 equipamentos livres.\nPasso 2: Conte as seleções desses cinco. São 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.\nPasso 3: Exclua a seleção vazia dos extras, que deixaria só os rádios. Restam 32 − 1 = 31 kits.\nConclusão: O total de 31 kits corresponde ao indicado.\nRegra rápida: Conte as decisões livres e desconte as seleções proibidas.",
+  "pegadinha": "O kit com os dois rádios é não vazio, mas ainda viola a exigência de um extra.",
+  "conhecimento": "Fixar a presença ou a ausência de um elemento elimina uma escolha binária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-22",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos: pertinência, inclusão e partes",
+  "subassunto": "Recuperação de elementos pela lista de subconjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a lista inclui subconjuntos formados por combinações dos elementos exigidos.",
+  "enunciado": "Um conjunto A tem exatamente oito subconjuntos. Se {3, 6} e {6, 9} pertencem ao conjunto das partes de A, então, entre os subconjuntos próprios de A, exatamente dois contêm o elemento 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma gaveta com divisórias. Duas fotografias podem mostrar parte do conteúdo e ainda deixar de fora uma forma de separá-lo.\nFórmula: Um conjunto com n elementos tem 2ⁿ subconjuntos. A letra n conta elementos, sem unidade. Um subconjunto próprio exclui o conjunto inteiro. O total dado permite recuperar n.\nPasso 1: Como 8 = 2 × 2 × 2 = 2³, A tem três elementos.\nPasso 2: Os dois subconjuntos informados exigem 3, 6 e 9. As três vagas ficam preenchidas. Logo, A = {3, 6, 9}.\nPasso 3: Mantendo 6, as escolhas são {6}, {3, 6}, {6, 9} e {3, 6, 9}. Retire o próprio A. Sobram 4 − 1 = 3.\nConclusão: Há três subconjuntos próprios com 6. O total dois deixa de fora o conjunto unitário {6}.\nRegra rápida: Ao listar subconjuntos que contêm certo elemento, comece por ele sozinho.",
+  "pegadinha": "Os dois pares citados parecem esgotar os subconjuntos próprios que contêm 6.",
+  "conhecimento": "Todo elemento de um conjunto com mais de um elemento forma sozinho um subconjunto próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-23",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação, radiciação e expressões",
+  "subassunto": "Racionalização e cancelamento",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique cada fração pelo conjugado adequado e compare os termos restantes.",
+  "enunciado": "Ao se efetuar a diferença 6 ÷ (√7 − 1) − 6 ÷ (√7 + 1), obtém-se o mesmo resultado que ao se calcular a raiz cúbica de 8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas compras com um produto em comum. Ao comparar os totais, o preço desse produto desaparece da diferença.\nFórmula: A identidade (a − b) × (a + b) = a² − b² elimina a raiz do denominador. Aqui a = √7 e b = 1 são números sem unidade. Multiplicar em cima e embaixo pelo mesmo fator preserva a fração.\nPasso 1: Calcule o produto dos denominadores. (√7 − 1) × (√7 + 1) = 7 − 1 = 6.\nPasso 2: Na primeira fração, use √7 + 1. O resultado é 6 × (√7 + 1) ÷ 6 = √7 + 1.\nPasso 3: Na segunda, use √7 − 1. O resultado é 6 × (√7 − 1) ÷ 6 = √7 − 1.\nPasso 4: Subtraia os blocos. (√7 + 1) − (√7 − 1) = √7 + 1 − √7 + 1 = 2.\nConclusão: Como 2³ = 2 × 2 × 2 = 8, temos ∛8 = 2. Os resultados coincidem.\nRegra rápida: Ao subtrair um bloco, inverta o sinal de cada termo dele.",
+  "pegadinha": "O sinal de menos também atinge o termo −1 da segunda fração.",
+  "conhecimento": "O produto de duas expressões conjugadas é uma diferença de quadrados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-24",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação, radiciação e expressões",
+  "subassunto": "Raízes sucessivas de uma fração",
+  "dificuldade": 5,
+  "raciocinio": "Determine o índice da raiz composta antes de aplicar o expoente negativo.",
+  "enunciado": "Ao atribuir a x o valor 1/1024, o resultado da expressão (√(∛x))⁻³ é igual a 64, considerando-se as raízes reais positivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine desmanchar duas etapas de embalagem. Se cada caixa tem dois pacotes e cada pacote tem três peças, uma caixa reúne seis peças.\nFórmula: A raiz quadrada da raiz cúbica equivale à raiz de índice 2 × 3 = 6. O expoente −3 inverte a base e eleva ao cubo. Aqui x é uma fração sem unidade.\nPasso 1: Escreva a raiz composta como potência. √(∛x) = x elevado a 1/6.\nPasso 2: Multiplique os expoentes. (1/6) × (−3) = −3/6 = −1/2. O resultado é 1 ÷ √x.\nPasso 3: Substitua x. A raiz de 1/1024 é 1/32, pois 32² = 32 × 32 = 1024. Assim, 1 ÷ (1/32) = 32.\nConclusão: O resultado é 32. O valor 64 surge ao somar os índices, obtendo 2 + 3 = 5. Nesse caso, a quinta raiz de 1/1024 seria 1/4 e (1/4)⁻³ = 4³ = 64.\nRegra rápida: Em raízes encaixadas, multiplique os índices.",
+  "pegadinha": "Somar os índices produz uma raiz quinta no lugar da sexta.",
+  "conhecimento": "Uma raiz de outra raiz positiva tem índice igual ao produto dos índices.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-17-1-25",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação, radiciação e expressões",
+  "subassunto": "Reagrupamento de potências de base dois",
+  "dificuldade": 5,
+  "raciocinio": "Junte parcelas de mesmo valor até que todos os expoentes sejam distintos.",
+  "enunciado": "Um arquivo ocupa 2⁹ + 3 × 2⁸ + 2⁷ + 2⁷ unidades de memória. Na decomposição desse total em soma de potências de 2 com expoentes inteiros não negativos distintos, a menor parcela é 2⁹.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao trocar duas moedas de mesmo valor por uma que vale o dobro, o saldo se conserva. As parcelas iguais podem ser agrupadas do mesmo jeito.\nFórmula: Para um expoente inteiro n, somar duas parcelas 2ⁿ produz 2 × 2ⁿ, a potência seguinte. O expoente n não tem unidade. Cada parcela mede unidades de memória.\nPasso 1: Agrupe as duas últimas parcelas. 2⁷ + 2⁷ = 2 × 128 = 256 = 2⁸.\nPasso 2: Junte essa parcela às três de mesmo valor. 3 × 2⁸ + 2⁸ = 4 × 2⁸ = 2² × 2⁸ = 2¹⁰.\nPasso 3: Recupere a parcela inicial. O total é 2⁹ + 2¹⁰ = 512 + 1.024 = 1.536 unidades de memória.\nConclusão: Os expoentes distintos são 9 e 10. A menor parcela é mesmo 2⁹, equivalente a 512 unidades.\nRegra rápida: Agrupe parcelas iguais até que cada potência apareça uma única vez.",
+  "pegadinha": "A menor potência da escrita inicial desaparece quando as parcelas iguais são reunidas.",
+  "conhecimento": "Cada inteiro positivo tem uma única decomposição em potências distintas de 2 com expoentes inteiros não negativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-01",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média",
+  "subassunto": "Reconstrução de dois dias pela média móvel",
+  "dificuldade": 5,
+  "raciocinio": "Identifique os dois dias que saíram da janela e os dois que entraram.",
+  "enunciado": "A média diária de abordagens de segunda a sexta-feira foi 36 e a de quarta-feira a domingo da mesma semana foi 39. Se houve 46 abordagens no sábado, 42 no domingo e 35 na terça-feira, então houve 38 abordagens na segunda-feira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um quadro com cinco espaços para os totais diários. Ao avançar dois dias, você apaga duas anotações e escreve duas novas.\nFórmula: S = 5 × M. S é a soma das abordagens e M é a média em abordagens por dia. Cada quadro cobre cinco dias.\nPasso 1: De segunda a sexta, houve 5 × 36 = 180 abordagens. De quarta a domingo, 5 × 39 = 195.\nPasso 2: Os três dias comuns se compensam. A soma aumentou em 195 − 180 = 15 abordagens.\nPasso 3: Entraram 46 + 42 = 88 abordagens. Saíram, portanto, 88 − 15 = 73.\nPasso 4: Desconte a terça-feira do total que saiu. Na segunda houve 73 − 35 = 38 abordagens.\nConclusão: As 38 abordagens de segunda-feira confirmam a afirmação.\nRegra rápida: Compare as somas das janelas e descarte os dias comuns.",
+  "pegadinha": "A variação de três unidades ocorre na média diária.",
+  "conhecimento": "A mudança na soma é igual ao total que entra menos o total que sai.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-02",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Correção mínima para inverter a moda",
+  "dificuldade": 5,
+  "raciocinio": "Acompanhe a perda de uma ocorrência e o ganho de outra a cada correção.",
+  "enunciado": "Em 40 fichas de socorro, a causa registrada foi pane elétrica em 19, pneu furado em 13 e falta de combustível nas demais. Para que pneu furado passe a ser a única moda, o mínimo de fichas a reclassificar de pane elétrica para pneu furado é três.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao transferir uma bola de uma caixa para outra, a mais cheia perde uma e a mais vazia ganha uma. A distância entre as duas contagens cai de dois em dois.\nFórmula: Após k trocas, as contagens são 19 − k e 13 + k. A letra k indica o número de fichas corrigidas. A moda única exige liderança sem empate.\nPasso 1: A terceira causa tem 40 − 19 − 13 = 8 fichas e fica inalterada.\nPasso 2: Com três trocas, as contagens ficam em 19 − 3 = 16 e 13 + 3 = 16. Antes disso, pane elétrica ainda lidera.\nPasso 3: Com quatro, ficam em 19 − 4 = 15 e 13 + 4 = 17. A terceira causa segue com 8.\nConclusão: O mínimo é quatro. O valor três encerra a vantagem inicial, mas produz duas modas.\nRegra rápida: Para obter moda única, ultrapasse a maior contagem rival.",
+  "pegadinha": "O empate já inclui a nova categoria entre as modas.",
+  "conhecimento": "Uma distribuição tem moda única quando um valor supera todos os demais em frequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-03",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Moda na reunião de dois levantamentos",
+  "dificuldade": 5,
+  "raciocinio": "Some as frequências de cada tipo de carga nos dois turnos.",
+  "enunciado": "Pela manhã, registraram-se 18 cargas de grãos, 15 de frutas e 6 de madeira. À tarde, foram 7 de grãos, 14 de frutas e 17 de madeira. A moda do tipo de carga no dia, restrito a esses dois turnos, foi uma categoria que não liderou em nenhum deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Um atleta que termina duas etapas em segundo lugar pode somar mais pontos que os vencedores de cada etapa.\nFórmula: A frequência diária de cada tipo é a soma das suas contagens de cargas nos dois turnos. A maior soma indica a moda do dia.\nPasso 1: De manhã, 18 supera 15 e 6. Lideram os grãos. À tarde, 17 supera 14 e 7. Lidera a madeira.\nPasso 2: Some por tipo. Grãos têm 18 + 7 = 25 cargas. Frutas têm 15 + 14 = 29. Madeira tem 6 + 17 = 23.\nPasso 3: Compare os totais. As 29 cargas de frutas superam as 25 de grãos e as 23 de madeira.\nConclusão: “Frutas” é a categoria modal do dia, embora tenha ficado em segundo lugar nos dois turnos, como afirma o enunciado.\nRegra rápida: Reúna as contagens antes de escolher a moda do conjunto.",
+  "pegadinha": "Os líderes parciais podem perder a liderança no total.",
+  "conhecimento": "A moda conjunta depende das frequências de todas as categorias nos grupos reunidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-04",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Frequência desconhecida e três modas",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quantos valores podem atingir a maior frequência com as fichas restantes.",
+  "enunciado": "Dos 31 veículos de uma amostra, 8 tinham um ocupante, 8 tinham dois e 3 tinham cinco. Os demais tinham três ou quatro ocupantes. Se a distribuição do número de ocupantes é trimodal, um dos dois últimos grupos mencionados contém exatamente 4 veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um pódio com três campeões empatados. Se dois já marcaram oito pontos, falta descobrir quanto sobra para quem fica fora do pódio.\nFórmula: Três modas exigem três números de ocupantes com a mesma contagem máxima de veículos. O total da amostra limita as contagens em aberto.\nPasso 1: Já se conhecem 8 + 8 + 3 = 19 veículos. Restam 31 − 19 = 12.\nPasso 2: Só dois grupos estão em aberto. Se algum superar 8, haverá no máximo dois líderes. Logo, o empate triplo tem de ocorrer em 8.\nPasso 3: Um dos grupos recebe 8 veículos para completar o trio. O outro recebe 12 − 8 = 4.\nConclusão: O grupo de 4 veículos existe em ambas as distribuições possíveis, como afirmado.\nRegra rápida: Conte quantos grupos ainda podem alcançar o topo.",
+  "pegadinha": "A condição determina o tamanho do grupo sem identificar seu número de ocupantes.",
+  "conhecimento": "Uma distribuição trimodal tem exatamente três valores empatados na frequência máxima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-05",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Moda por frequências acumuladas",
+  "dificuldade": 5,
+  "raciocinio": "Recupere as contagens individuais antes de comparar os tempos.",
+  "enunciado": "Entre 60 atendimentos com duração de 1, 2, 3, 4 ou 5 minutos, 8 duraram até 1 minuto, 25 até 2 minutos, 41 até 3 minutos e 54 até 4 minutos. Nesse levantamento, a duração modal foi de 3 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: O contador de uma catraca mostra todos os que já passaram. Para saber quantos passaram no último intervalo, desconte a leitura anterior.\nFórmula: A frequência de cada duração, em atendimentos, é o acumulado até ela menos o acumulado anterior. A expressão “até” inclui as durações menores.\nPasso 1: Com 1 minuto há 8 atendimentos. Com 2 minutos há 25 − 8 = 17.\nPasso 2: Com 3 minutos há 41 − 25 = 16. Com 4 minutos há 54 − 41 = 13.\nPasso 3: Com 5 minutos restam 60 − 54 = 6. A maior contagem entre 8, 17, 16, 13 e 6 é 17.\nConclusão: A moda é 2 minutos. O valor 3 surge ao escolher a duração em que o acumulado ultrapassa metade dos 60 casos. Esse critério não mede a frequência individual.\nRegra rápida: Desconte integralmente o acumulado anterior.",
+  "pegadinha": "A passagem pela metade do total não identifica o valor mais repetido.",
+  "conhecimento": "A moda é o valor de maior frequência individual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-06",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Efeito do agrupamento sobre a moda",
+  "dificuldade": 5,
+  "raciocinio": "Compare o valor mais repetido com o centro da faixa mais populosa.",
+  "enunciado": "Uma oficina registrou 9 reparos de 12 min, 6 de 21 min, 5 de 27 min e 8 de 35 min. Ao agrupar as durações nas classes [10, 20), [20, 30) e [30, 40), em minutos, a moda bruta supera em 9 min a moda dos dados originais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma rua pode ter a casa com mais moradores e, ainda assim, perder para outra rua na soma dos moradores de todas as casas.\nFórmula: A moda original é a duração mais frequente. Para faixas de mesma largura, a moda bruta é (limite inferior + limite superior) ÷ 2 na faixa mais cheia, em minutos.\nPasso 1: A maior contagem individual é 9. Ela corresponde a 12 min.\nPasso 2: As faixas reúnem 9, 6 + 5 = 11 e 8 reparos. Vence a faixa de 20 a menos de 30 min.\nPasso 3: O centro vale (20 + 30) ÷ 2 = 50 ÷ 2 = 25 min. O aumento é 25 − 12 = 13 min.\nConclusão: O aumento é de 13 min. Os 9 min vêm de usar a duração mais frequente dentro da faixa vencedora, fazendo 21 − 12 = 9.\nRegra rápida: Na moda bruta, use o centro da classe modal.",
+  "pegadinha": "A duração mais comum dentro da faixa pode estar fora do centro.",
+  "conhecimento": "A moda bruta representa a classe modal pelo ponto médio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-07",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Efeito da alteração da frequência central em King",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a classe modal muda e quais frequências entram na fração.",
+  "enunciado": "Nas faixas [0, 15), [15, 30) e [30, 45), em km, registraram-se, respectivamente, 12, 24 e 18 reboques. Se forem excluídos cinco registros da segunda faixa, a estimativa da moda pelo método de King permanecerá em 24 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma placa entre dois ímãs. Se só os ímãs laterais determinam a posição da placa, reforçar o suporte central não a desloca.\nFórmula: Pelo método de King, moda = L + h × p ÷ (a + p). L é o início da classe modal e h é sua largura, em km. As letras a e p indicam os registros nas classes anterior e posterior. As larguras são iguais.\nPasso 1: A segunda faixa lidera com 24 registros. Após a exclusão, tem 24 − 5 = 19, ainda acima de 18 e 12.\nPasso 2: Nos dois casos, a soma das vizinhas é 12 + 18 = 30 registros.\nPasso 3: O avanço na faixa é 15 × 18 ÷ 30 = 270 ÷ 30 = 9 km. Some 15 + 9 = 24 km.\nConclusão: A estimativa permanece em 24 km, conforme afirmado.\nRegra rápida: Em King, confira a liderança antes de usar as vizinhas.",
+  "pegadinha": "A redução da frequência central pode preservar a estimativa.",
+  "conhecimento": "Mantida a classe modal, King depende das frequências laterais e dos limites da classe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-08",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Czuber na última classe",
+  "dificuldade": 5,
+  "raciocinio": "Determine em qual lado da classe modal falta uma vizinha.",
+  "enunciado": "Os tempos de espera de uma fila distribuíram-se pelas faixas [0, 12), [12, 24) e [24, 36), em minutos, com 7, 16 e 24 observações, respectivamente. Pelo método de Czuber, a moda estimada para esses tempos é de 33 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no último degrau de uma escada desenhada num gráfico. Depois desse degrau, a altura cai até o chão.\nFórmula: Em Czuber, moda = L + h × d₁ ÷ (d₁ + d₂). L e h são início e largura da faixa modal em minutos. d₁ e d₂ são as diferenças entre sua contagem e as das vizinhas anterior e posterior. Na ponta, a vizinha ausente tem contagem zero.\nPasso 1: A última faixa lidera com 24 casos. Seu início é 24 min e sua largura é 36 − 24 = 12 min.\nPasso 2: As diferenças são d₁ = 24 − 16 = 8 e d₂ = 24 − 0 = 24 casos.\nPasso 3: O avanço é 12 × 8 ÷ (8 + 24) = 96 ÷ 32 = 3 min. A moda é 24 + 3 = 27 min.\nConclusão: A estimativa é 27 min. Usar a diferença posterior no numerador dá 24 + 12 × 24 ÷ 32 = 33 min.\nRegra rápida: A partir do limite inferior, use a diferença com a classe anterior no numerador.",
+  "pegadinha": "A ausência da classe seguinte não zera a diferença posterior.",
+  "conhecimento": "Em Czuber, cada diferença é calculada subtraindo da frequência modal a frequência vizinha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-09",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Recuperação da frequência anterior em Czuber",
+  "dificuldade": 5,
+  "raciocinio": "Reconstitua a razão entre as diferenças pelas distâncias aos limites.",
+  "enunciado": "Os percursos de uma frota foram agrupados em [0, 20), [20, 40) e [40, 60), em km. A segunda faixa, modal, reuniu 32 percursos, e a terceira, 26. Se a moda de Czuber foi exatamente 35 km, então a primeira faixa reuniu 14 percursos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma marca divide uma fita em dois pedaços. Pelo tamanho de um pedaço em relação ao outro, dá para recuperar a proporção usada para marcar a fita.\nFórmula: Em Czuber, d₁ ÷ d₂ = (M − L) ÷ (U − M). M é a moda, L e U são os limites da faixa modal, em km. d₁ e d₂ medem a vantagem em percursos sobre a faixa anterior e a posterior. A posição conhecida permite inverter a conta.\nPasso 1: A moda fica a 35 − 20 = 15 km do início e a 40 − 35 = 5 km do fim.\nPasso 2: A razão é 15 ÷ 5 = 3. A vantagem sobre a terceira faixa é d₂ = 32 − 26 = 6 percursos.\nPasso 3: A vantagem sobre a primeira é d₁ = 3 × 6 = 18 percursos. A primeira tem 32 − 18 = 14 percursos.\nConclusão: Os 14 percursos indicados produzem exatamente a posição informada.\nRegra rápida: Em Czuber, as distâncias aos limites reproduzem a razão das diferenças.",
+  "pegadinha": "A razão entre os segmentos se aplica às vantagens da classe modal.",
+  "conhecimento": "A frequência anterior é a frequência modal menos a primeira diferença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-10",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Interpolação de King com densidades",
+  "dificuldade": 5,
+  "raciocinio": "Calcule as alturas das três faixas antes de interpolar.",
+  "enunciado": "Em um pátio, as permanências nas faixas [0, 4), [4, 10) e [10, 20), em horas, tiveram frequências de 8, 30 e 40 veículos, respectivamente. Aplicado às densidades de frequência, o método de King fornece moda de 8 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine três estacionamentos de tamanhos diferentes. Para comparar a lotação, vale observar quantos carros cabem em cada trecho de mesmo tamanho.\nFórmula: Densidade = veículos ÷ largura em horas. Em King, moda = L + h × p ÷ (a + p). L e h são início e largura da classe modal, em horas. Como as larguras variam, a e p são densidades anterior e posterior, em veículos por hora.\nPasso 1: As larguras são 4 − 0 = 4, 10 − 4 = 6 e 20 − 10 = 10 horas.\nPasso 2: As densidades são 8 ÷ 4 = 2, 30 ÷ 6 = 5 e 40 ÷ 10 = 4. A segunda classe lidera.\nPasso 3: O avanço é 6 × 4 ÷ (2 + 4) = 24 ÷ 6 = 4 horas. A estimativa é 4 + 4 = 8 horas.\nConclusão: O resultado de 8 horas confirma a afirmação, embora a última faixa reúna mais veículos.\nRegra rápida: Com larguras diferentes, use densidades também na fração de King.",
+  "pegadinha": "Escolher a faixa por densidade e interpolar por contagem mistura critérios.",
+  "conhecimento": "A altura de cada classe no histograma de densidades é a frequência dividida pela largura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-11",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Coincidência de King e Czuber",
+  "dificuldade": 5,
+  "raciocinio": "Teste se as diferenças podem reproduzir as frequências vizinhas em ordem inversa.",
+  "enunciado": "Em uma tabela com três classes de mesma largura, a classe central é a única modal e sua frequência é a soma das frequências positivas das outras duas. Nessas condições, as modas de King e de Czuber só coincidem se as classes extremas tiverem frequências iguais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma carteira com moedas claras e escuras. Tirar do total a quantidade de moedas claras devolve a quantidade de escuras, mesmo que os dois grupos sejam desiguais.\nRegra: King usa a frequência posterior sobre a soma das vizinhas. Czuber usa a vantagem sobre a anterior dividida pela soma das duas vantagens. Se a frequência central é a soma das vizinhas, descontar a anterior deixa a posterior e descontar a posterior deixa a anterior. As frações ficam idênticas e se aplicam à mesma largura a partir do mesmo limite.\nConclusão: Os métodos coincidem mesmo com vizinhas desiguais nessa situação. O erro é exigir a igualdade que faria ambas as estimativas caírem no centro da classe.\nRegra rápida: Diferencie a coincidência entre dois métodos da coincidência de ambos com o ponto médio.",
+  "pegadinha": "Uma condição suficiente para a igualdade foi tratada como necessária.",
+  "conhecimento": "Quando a frequência modal é a soma das vizinhas, as frações de King e de Czuber coincidem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-12",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Perda da moda após fusão de categorias",
+  "dificuldade": 5,
+  "raciocinio": "Reúna as categorias indicadas e verifique se alguma se destaca.",
+  "enunciado": "Nos 48 chamados de um plantão, houve 16 pedidos de guincho, 10 de auxílio por pane elétrica, 6 por pane mecânica e os demais por falta de combustível. Se as duas panes forem reunidas sob um único rótulo, a distribuição passará de bimodal a amodal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma votação em que dois candidatos menores formem uma chapa. Juntos, podem alcançar os dois líderes e deixar todas as opções empatadas.\nFórmula: Duas categorias empatadas acima das demais dão duas modas. Se todas as categorias observadas têm a mesma contagem de chamados, a distribuição é amodal. A fusão soma as contagens das panes.\nPasso 1: Os três tipos com contagens conhecidas somam 16 + 10 + 6 = 32 chamados.\nPasso 2: Falta de combustível responde por 48 − 32 = 16. Há dois líderes com 16, acima de 10 e 6.\nPasso 3: As panes reunidas somam 10 + 6 = 16 chamados. Restam três categorias, todas com 16.\nConclusão: A classificação muda de bimodal para amodal, como indicado.\nRegra rápida: Verifique se o empate no topo abrange todas as categorias.",
+  "pegadinha": "Um empate geral pode parecer um caso de três modas.",
+  "conhecimento": "Na convenção adotada, frequências todas iguais caracterizam uma distribuição amodal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-13",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Consolidação de tempos em unidades diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Converta as frações de minuto antes de reunir tempos equivalentes.",
+  "enunciado": "Um painel registrou 11 paradas de 90 s e 8 de 75 s. Outro registrou 6 paradas de 1,25 min e 4 de 1,5 min. Reunidos os registros dos dois painéis, referentes a paradas distintas, a diferença entre as frequências da duração modal e da outra duração é de três paradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como reunir vendas anotadas em gramas e em quilos. Duas etiquetas diferentes podem indicar a mesma quantidade.\nFórmula: Tempo em segundos = tempo em minutos × 60. As duas listas medem duração, então os registros de tempos equivalentes contam juntos para a moda.\nPasso 1: Converta os tempos do segundo painel. Temos 1,25 × 60 = 75 s e 1,5 × 60 = 90 s.\nPasso 2: Para 90 s, a contagem é 11 + 4 = 15 paradas. Para 75 s, é 8 + 6 = 14 paradas.\nPasso 3: A duração modal é 90 s. Sua vantagem é de 15 − 14 = 1 ocorrência.\nConclusão: A diferença é de uma ocorrência. As três ocorrências vêm de comparar 11 − 8 = 3 no primeiro painel sem agregar as durações equivalentes.\nRegra rápida: Uniformize as unidades antes de contar as repetições.",
+  "pegadinha": "Escritas diferentes podem ocultar tempos iguais.",
+  "conhecimento": "A frequência de uma duração inclui todos os registros equivalentes após a conversão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-14",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Ordens relativas em duas equipes",
+  "dificuldade": 5,
+  "raciocinio": "Separe as ordens internas obrigatórias das posições livres na fila.",
+  "enunciado": "Oito viaturas distintas formarão uma fila. Três pertencem a uma equipe e quatro a outra, cada equipe com ordem interna previamente fixada, admitida a intercalação. A oitava viatura é independente. Nessas condições, há 35 filas possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine intercalar páginas de dois relatórios sem mudar a sequência de cada um. Uma folha avulsa ainda pode entrar em vários pontos.\nFórmula: Total = 8! ÷ (3! × 4!). O símbolo ! indica o produto dos inteiros de 1 até o número dado. Contamos filas e retiramos as trocas internas proibidas em cada equipe.\nPasso 1: Sem restrições, há 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40.320 filas.\nPasso 2: As três viaturas admitem 3 × 2 × 1 = 6 ordens e as quatro admitem 4 × 3 × 2 × 1 = 24. Só uma ordem de cada equipe serve.\nPasso 3: Divida pelas 6 × 24 = 144 ordens internas. O total é 40.320 ÷ 144 = 280 filas.\nConclusão: Há 280 filas. O valor 35 equivale a 280 ÷ 8 e deixa a viatura independente presa a uma posição.\nRegra rápida: Ordem interna fixa permite intercalar elementos de fora.",
+  "pegadinha": "A viatura sem equipe continua livre para ocupar qualquer posição.",
+  "conhecimento": "Para grupos disjuntos em ordem relativa fixa, divide-se o fatorial total pelos fatoriais dos tamanhos dos grupos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-15",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Permutação caótica com um posto previamente fixado",
+  "dificuldade": 5,
+  "raciocinio": "Retire o posto mantido e impeça todos os demais retornos.",
+  "enunciado": "Seis agentes ocupam seis postos distintos, um por posto. Em uma redistribuição, o agente da portaria permanecerá ali e todos os demais deverão mudar de posto. Há exatamente 44 maneiras de realizar essa redistribuição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine devolver cinco malas a cinco viajantes, uma por pessoa, sem entregar a ninguém a própria mala. A mala de um sexto viajante já foi devolvida corretamente.\nFórmula: D(n) = (n − 1) × [D(n − 1) + D(n − 2)]. D(n) conta redistribuições de n agentes sem retorno ao posto original. A regra vale para os agentes que precisam mudar.\nPasso 1: Retire a portaria. Sobram 6 − 1 = 5 agentes. Com um só, D(1) = 0. Com dois, só há a troca entre eles, então D(2) = 1.\nPasso 2: Para três agentes, D(3) = 2 × (1 + 0) = 2.\nPasso 3: Para quatro, D(4) = 3 × (2 + 1) = 3 × 3 = 9.\nPasso 4: Para cinco, D(5) = 4 × (9 + 2) = 4 × 11 = 44.\nConclusão: Há 44 redistribuições, como afirmado. O agente que permanece já foi identificado.\nRegra rápida: Retire os postos fixados antes de contar as trocas sem retorno.",
+  "pegadinha": "Não há escolha de quem permanece na portaria.",
+  "conhecimento": "Uma permutação caótica desloca todos os elementos considerados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-16",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Alternância em assentos numerados",
+  "dificuldade": 5,
+  "raciocinio": "Confira se girar todos os ocupantes preserva a atribuição dos assentos.",
+  "enunciado": "Em torno de uma mesa circular há oito cadeiras numeradas de 1 a 8 em sentido horário. Quatro fiscais e quatro motoristas, todos distintos, ocuparão as cadeiras alternadamente. Há 144 distribuições possíveis de pessoas pelos números das cadeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em uma roda de brinquedo, mudar todos de lugar pode preservar os vizinhos. Se cada pessoa recebe um bilhete com o número do assento, a mudança exige novos bilhetes.\nFórmula: Total = 2 × 4! × 4!. Há dois padrões de alternância nas cadeiras identificadas. Cada 4! conta as ordens de quatro pessoas, multiplicando os inteiros de 1 a 4.\nPasso 1: Os fiscais podem ficar nas cadeiras 1, 3, 5 e 7 ou nas cadeiras 2, 4, 6 e 8. São dois padrões.\nPasso 2: Em cada padrão, os fiscais têm 4 × 3 × 2 × 1 = 24 ordens. Os motoristas também têm 24.\nPasso 3: Combine as escolhas. São 2 × 24 × 24 = 2 × 576 = 1.152 distribuições.\nConclusão: Há 1.152 distribuições. Dividir por oito dá 1.152 ÷ 8 = 144 e trata como iguais as rotações que mudam os números ocupados.\nRegra rápida: Assentos numerados distinguem posições mesmo em uma roda.",
+  "pegadinha": "O formato circular da mesa sugere descontar rotações.",
+  "conhecimento": "Em lugares identificados, cada mudança de pessoa por assento produz uma distribuição distinta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-17",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Permutação com repetição e simetria",
+  "dificuldade": 5,
+  "raciocinio": "Determine quais símbolos precisam aparecer na primeira metade.",
+  "enunciado": "Uma fileira de sinalização terá quatro luzes vermelhas, quatro amarelas e duas verdes, indistinguíveis dentro de cada cor. Exigindo-se a mesma sequência de cores nos dois sentidos de leitura, podem ser formadas 60 fileiras distintas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao dobrar uma tira de papel ao meio, cada marca deve coincidir com outra da mesma cor. Escolher as marcas de uma metade determina a outra.\nFórmula: Total = 5! ÷ (2! × 2!). O sinal ! indica a multiplicação dos inteiros de 1 até o valor indicado. Permutamos cinco posições e descontamos as trocas invisíveis de cada cor repetida.\nPasso 1: Cada metade tem 4 ÷ 2 = 2 vermelhas, 4 ÷ 2 = 2 amarelas e 2 ÷ 2 = 1 verde.\nPasso 2: Se as cinco luzes fossem distintas, teríamos 5 × 4 × 3 × 2 × 1 = 120 ordens.\nPasso 3: As duas vermelhas admitem 2 × 1 = 2 ordens e as amarelas também. Restam 120 ÷ (2 × 2) = 120 ÷ 4 = 30 sequências.\nConclusão: Há 30 fileiras. O total 60 vem de dividir 120 por 2 uma só vez, esquecendo a segunda cor repetida.\nRegra rápida: Em uma sequência simétrica de comprimento par, permute uma metade e espelhe a outra.",
+  "pegadinha": "Há dois pares de cores repetidas na metade livre.",
+  "conhecimento": "Cada grupo de elementos iguais exige seu próprio divisor fatorial na permutação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-18",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Bloco com restrição parcial de ordem",
+  "dificuldade": 5,
+  "raciocinio": "Conte as posições do bloco e as ordens internas que respeitam a precedência.",
+  "enunciado": "Sete veículos distintos formarão um comboio. Os três veículos de apoio deverão seguir em posições consecutivas, com o guincho em posição anterior à da ambulância, ambos integrantes desse trio. Nessas condições, existem 360 ordens possíveis para o comboio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três livros presos por uma cinta. O pacote muda de lugar na estante e ainda é possível escolher a ordem dos livros antes de apertar a cinta.\nFórmula: Total = 5! × (3! ÷ 2). O sinal ! indica o produto dos inteiros de 1 até o número dado. O trio ocupa um bloco, e a precedência entre dois de seus veículos mantém metade das ordens internas.\nPasso 1: Fora do trio há 7 − 3 = 4 veículos. Com o bloco, são 4 + 1 = 5 unidades.\nPasso 2: Ordene as unidades de 5 × 4 × 3 × 2 × 1 = 120 formas.\nPasso 3: O trio admite 3 × 2 × 1 = 6 ordens. Trocar guincho e ambulância liga cada ordem válida a uma inválida. Sobram 6 ÷ 2 = 3.\nPasso 4: Combine as escolhas. São 120 × 3 = 360 ordens.\nConclusão: O total de 360 está correto. O terceiro veículo de apoio pode inclusive ficar entre os outros dois.\nRegra rápida: Conte separadamente a posição do bloco e a ordem permitida dentro dele.",
+  "pegadinha": "Exigir precedência entre dois veículos não fixa a posição do terceiro.",
+  "conhecimento": "Um grupo consecutivo funciona como uma unidade externa com permutações internas próprias.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-01-1-01",
   "materia": "transito",
   "aula": "transito-01",
@@ -2815,1603 +5875,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
   "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
   "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-09",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "reincidência em manobra perigosa",
-  "dificuldade": 5,
-  "enunciado": "Na utilização do veículo para exibir manobra perigosa, com derrapagem, a multa de dez vezes é aplicada em dobro se houver reincidência no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 175, parágrafo único, dobra a multa do reincidente. A infração é gravíssima e traz também a suspensão do direito de dirigir.",
-  "pegadinha": "Achar que a reincidência só dobra a multa na embriaguez.",
-  "conhecimento": "Manobra perigosa: gravíssima, dez vezes, em dobro na reincidência em doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-10",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "ameaça a pedestres",
-  "dificuldade": 5,
-  "enunciado": "Dirigir ameaçando pedestres que atravessam a via pública é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A infração é gravíssima e suspende o direito de dirigir, mas a multa é simples, sem fator multiplicador (art. 170). A multa de dez vezes é de outras condutas, como disputar corrida.",
-  "pegadinha": "Só o fator multiplicador está errado.",
-  "conhecimento": "Ameaçar pedestres ou veículos: multa simples e suspensão (art. 170).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-11",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "cadastro desatualizado",
-  "dificuldade": 5,
-  "enunciado": "Deixar de atualizar o cadastro de registro do veículo é infração leve, punida com multa, mas não gera pontos para o condutor identificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 241 prevê a infração leve e a multa. O art. 259, § 4º, II, retira essa infração da contagem de pontos.",
-  "pegadinha": "Aplicar os três pontos da infração leve sem olhar a exceção.",
-  "conhecimento": "Cadastro desatualizado: infração leve, com multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-12",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "criança e adulto sem proteção",
-  "dificuldade": 5,
-  "enunciado": "Transportar criança sem observar as normas de segurança e permitir que passageiro adulto viaje sem cinto em carro particular são infrações de mesma natureza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A falta do cinto é infração grave (art. 167). O transporte irregular de criança é gravíssima (art. 168). A lei trata com mais rigor quem não protege a criança.",
-  "pegadinha": "As duas condutas são parecidas, e a retenção existe nas duas.",
-  "conhecimento": "Sem cinto: grave. Criança sem as normas de segurança: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-13",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "falta de cuidado ao dirigir",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem os cuidados indispensáveis à segurança é infração de natureza menos grave que atirar do veículo objetos na via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A falta de cuidado é infração leve (art. 169). Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172).",
-  "pegadinha": "O senso comum coloca a falta de cuidado como a conduta mais grave.",
-  "conhecimento": "Falta de atenção ou de cuidado: leve. Atirar objetos na via: média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-14",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "direito de dirigir suspenso",
-  "dificuldade": 5,
-  "enunciado": "Dirigir com o direito de dirigir suspenso é infração gravíssima, com multa de três vezes, recolhimento do documento de habilitação e retenção do veículo até que se apresente condutor habilitado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 162, II, trata igual a habilitação cassada e a suspensa. São duas medidas administrativas: uma sobre o documento, outra sobre o veículo.",
-  "pegadinha": "Esquecer uma das duas medidas administrativas.",
-  "conhecimento": "CNH cassada ou suspensa: gravíssima, três vezes, recolhimento e retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-15",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "categoria diferente da exigida",
-  "dificuldade": 5,
-  "enunciado": "Dirigir veículo de categoria diferente da indicada na CNH sujeita o condutor à multa de três vezes, a mesma aplicada a quem dirige sem possuir habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas, mas a multa não é igual. Para categoria diferente, são duas vezes; para quem não possui habilitação, três vezes (art. 162, I e III).",
-  "pegadinha": "A mesma natureza não significa a mesma multa.",
-  "conhecimento": "Sem habilitação: três vezes. Categoria diferente: duas vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-16",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "condutor habilitado sem condições",
-  "dificuldade": 5,
-  "enunciado": "Quem confia a direção a pessoa habilitada, mas visivelmente exausta, comete infração gravíssima punida com multa de valor inferior à aplicada a quem a entrega a pessoa não habilitada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas. Confiar o veículo a quem não está em condições gera multa simples (art. 166). Entregar a direção a pessoa não habilitada gera multa de três vezes (arts. 163 e 162, I).",
-  "pegadinha": "A mesma natureza não significa o mesmo valor de multa.",
-  "conhecimento": "Exausto, mas habilitado: multa simples. Não habilitado: três vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-17",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "entrega a condutor suspenso",
-  "dificuldade": 5,
-  "enunciado": "O proprietário que entrega o carro a pessoa com o direito de dirigir suspenso comete infração grave, e só o condutor responde pela gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infrações e penalidades do art. 162. Assim, o proprietário também comete infração gravíssima, com multa de três vezes.",
-  "pegadinha": "Dar ao proprietário uma punição menor por não estar dirigindo.",
-  "conhecimento": "Entregar a direção: mesma infração e mesma penalidade do condutor irregular.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-18",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "exame toxicológico periódico",
-  "dificuldade": 5,
-  "enunciado": "O condutor da categoria D que deixa passar mais de trinta dias do vencimento do exame toxicológico periódico comete infração, ainda que não seja flagrado dirigindo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 165-D pune a própria falta do exame periódico. Se, além disso, ele for flagrado dirigindo, responderá pela infração do art. 165-B.",
-  "pegadinha": "Exigir o flagrante ao volante em qualquer caso.",
-  "conhecimento": "Toxicológico periódico vencido há mais de trinta dias: infração mesmo sem dirigir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-19",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "toxicológico e suspensão imediata",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem ter feito o exame toxicológico exigido é infração gravíssima punida, já na primeira vez, com multa de cinco vezes e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira vez, a penalidade é só a multa de cinco vezes. A reincidência em até doze meses leva à multa de dez vezes e à suspensão do direito de dirigir (art. 165-B).",
-  "pegadinha": "Antecipar para a primeira infração a punição do reincidente.",
-  "conhecimento": "Sem toxicológico: cinco vezes; na reincidência, dez vezes e suspensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-20",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "perigo no local do sinistro",
-  "dificuldade": 5,
-  "enunciado": "O condutor envolvido em sinistro com vítima que presta socorro, mas, podendo, não adota providências para evitar perigo ao trânsito no local, comete infração gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 176 traz cinco deveres separados. Cumprir um deles não afasta a infração pelo descumprimento de outro. A multa é de cinco vezes, com suspensão do direito de dirigir.",
-  "pegadinha": "Considerar que o socorro prestado cobre os outros deveres.",
-  "conhecimento": "Sinistro com vítima: socorrer, evitar perigo, preservar, remover e identificar-se.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-21",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "falsa declaração de domicílio",
-  "dificuldade": 5,
-  "enunciado": "Fazer falsa declaração de domicílio para fins de habilitação é infração leve, a mesma natureza atribuída a quem deixa de atualizar o cadastro de habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Deixar de atualizar o cadastro é infração leve (art. 241). Mentir sobre o domicílio é infração gravíssima (art. 242), porque há informação falsa, e não simples falta de atualização.",
-  "pegadinha": "Tratar a mentira como simples descuido.",
-  "conhecimento": "Cadastro desatualizado: leve. Declaração falsa de domicílio: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-22",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "calçado do condutor",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com chinelo que não se firma nos pés, conduta que o CTB trata de forma diversa do ato de dirigir descalço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 252, IV, pune o calçado que não se firma nos pés ou que compromete o uso dos pedais. Não há infração prevista para quem dirige sem calçado.",
-  "pegadinha": "A crença popular de que dirigir descalço é proibido.",
-  "conhecimento": "Calçado solto nos pés: infração média. Descalço: sem infração prevista.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-23",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "uma das mãos ao volante",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com apenas uma das mãos, ainda que o faça para acionar equipamento do veículo ou para realizar sinal regulamentar de braço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Dirigir com uma só mão é infração média, mas o art. 252, V, ressalva justamente os sinais de braço, a mudança de marcha e o acionamento de equipamentos e acessórios.",
-  "pegadinha": "A regra é verdadeira; as situações citadas são as exceções.",
-  "conhecimento": "Uma só mão é permitida para sinal de braço, marcha e equipamentos do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-24",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "duas infrações no mesmo fato",
-  "dificuldade": 5,
-  "enunciado": "Se o proprietário entrega o automóvel a pessoa não habilitada e ela passa a conduzi-lo na via, há uma infração praticada pelo condutor e outra praticada pelo proprietário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O condutor infringe o art. 162, I, por dirigir sem habilitação. O proprietário infringe o art. 163, por entregar a direção. São condutas diferentes, cada uma com o seu autor.",
-  "pegadinha": "Pensar que a punição de um exclui a do outro.",
-  "conhecimento": "Dirigir sem habilitação e entregar a direção: duas infrações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "medição indispensável",
-  "dificuldade": 5,
-  "enunciado": "O policial que segue um automóvel e lê, no velocímetro da viatura, velocidade superior à máxima da via não pode autuar o condutor por excesso de velocidade com base nessa leitura, ainda que descreva o fato em detalhes no auto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração de excesso de velocidade só se caracteriza com medição feita por medidor de velocidade. Esse equipamento precisa de aprovação metrológica e deve registrar a imagem do veículo. O velocímetro da viatura não atende a isso, e a palavra do agente não supre a falta.",
-  "pegadinha": "A fé pública do agente vale para muitas infrações, mas não substitui o medidor nesta.",
-  "conhecimento": "A medição por medidor de velocidade é indispensável para caracterizar o excesso de velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "velocidade considerada",
-  "dificuldade": 5,
-  "enunciado": "Para definir se o excesso de velocidade é infração média, grave ou gravíssima, usa-se a velocidade medida pelo equipamento, reservando-se o desconto do erro máximo admitido para o cálculo do valor da multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O desconto vem antes do enquadramento. Primeiro se subtrai o erro máximo admitido da velocidade medida. O resultado é a velocidade considerada, e é ela que se compara com o limite da via para saber a natureza da infração.",
-  "pegadinha": "O item começa certo ao citar o desconto, mas o coloca no momento errado.",
-  "conhecimento": "Velocidade considerada = velocidade medida menos o erro máximo admitido; é ela que define a infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "enquadramento pelo valor considerado",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia com máxima de 100 km/h, o medidor registrou 127 km/h, e a velocidade considerada, após o desconto metrológico, foi de 118 km/h. A infração é média, embora a velocidade medida supere o limite em mais de 20%.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O que conta é a velocidade considerada: 118 km/h. Ela passa do limite em 18 km/h, ou seja, 18%. Excesso de até 20% é infração média. A medida bruta, de 127 km/h, não serve para enquadrar.",
-  "pegadinha": "Quem usa os 127 km/h chega a 27% e marca infração grave.",
-  "conhecimento": "Excesso de até 20% sobre o limite é infração média, calculado sobre a velocidade considerada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "verificação metrológica",
-  "dificuldade": 5,
-  "enunciado": "É regular a autuação por excesso de velocidade feita com medidor cuja última verificação metrológica ocorreu há quatorze meses, desde que a data dessa verificação conste do auto de infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O medidor deve passar por verificação ao menos a cada doze meses. Com quatorze meses, o equipamento está irregular. Informar a data no auto é outra exigência, que não corrige o atraso.",
-  "pegadinha": "São duas exigências somadas: verificação em dia e data informada.",
-  "conhecimento": "O medidor de velocidade deve ser verificado no mínimo a cada doze meses, e a data da última verificação consta do auto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "medidor portátil em rodovia",
-  "dificuldade": 5,
-  "enunciado": "Em trecho rural de rodovia, sem características urbanas e com máxima de 70 km/h, admite-se o medidor portátil, uma vez que o limite mínimo de 60 km/h para o uso desse equipamento alcança todas as vias rurais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nas vias rurais, a norma separa rodovia e estrada. Em rodovia, o portátil só pode ser usado se a máxima for de 80 km/h ou mais. O patamar de 60 km/h vale para estrada e para vias urbanas ou rurais com características urbanas.",
-  "pegadinha": "O número 60 existe na norma, mas não para rodovia rural comum.",
-  "conhecimento": "Medidor portátil: rodovia a partir de 80 km/h; estrada e via urbana a partir de 60 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "controlador × redutor",
-  "dificuldade": 5,
-  "enunciado": "O medidor fixo do tipo redutor deve ter display e apoiar-se em estudo técnico anual, ao passo que o controlador, voltado ao limite máximo da via ou de ponto específico, sujeita-se a levantamento técnico bienal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O redutor fiscaliza uma redução pontual de velocidade em trecho crítico, por isso mostra a velocidade em painel e exige estudo todo ano. O controlador fiscaliza o limite da via, e seu levantamento técnico é feito a cada dois anos.",
-  "pegadinha": "As bancas costumam trocar os prazos de um pelo outro.",
-  "conhecimento": "Redutor: display obrigatório e estudo anual. Controlador: levantamento bienal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-07",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "placa móvel",
-  "dificuldade": 5,
-  "enunciado": "Durante obra temporária em rodovia, a autoridade pode autuar o excesso de velocidade com base em placa de velocidade máxima instalada em suporte móvel, se ela estiver posicionada antes do medidor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para fiscalizar excesso de velocidade, é vedado usar placa de velocidade máxima que não seja fixa. A posição antes do medidor não resolve o problema, porque a proibição é do suporte móvel.",
-  "pegadinha": "O item oferece uma condição razoável para tentar validar o que a norma proíbe.",
-  "conhecimento": "É vedada a fiscalização de velocidade com base em placa R-19 que não seja fixa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-08",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "presença do agente",
-  "dificuldade": 5,
-  "enunciado": "A autuação registrada por medidor fixo independe da presença de agente no local, mas o medidor portátil somente pode ser operado pela autoridade de trânsito ou por seu agente, uniformizados e em ação de fiscalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O fixo trabalha sozinho: a norma dispensa a autoridade e seus agentes no local. O portátil depende de quem o opera, que deve ser a autoridade ou o agente, com uniforme e de forma visível.",
-  "pegadinha": "O termo somente está certo aqui, porque a norma restringe mesmo quem opera o portátil.",
-  "conhecimento": "Fixo dispensa agente no local; portátil exige autoridade ou agente uniformizado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-09",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "velocidade muito baixa",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia com máxima de 110 km/h, com tempo bom e trânsito livre, o condutor que segue a 50 km/h pela faixa da direita comete infração média, por transitar abaixo da metade da velocidade máxima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A regra pune quem anda a menos da metade da máxima e atrapalha o trânsito. A própria lei, porém, ressalva quem está na faixa da direita. Como o condutor estava nela, não há essa infração.",
-  "pegadinha": "A conta está certa, pois 50 é menos que 55; o erro está na faixa usada.",
-  "conhecimento": "Andar abaixo da metade da máxima, atrapalhando o trânsito, é infração média, salvo na faixa da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-10",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "limites sem sinalização",
-  "dificuldade": 5,
-  "raciocinio": "Ache o limite de cada veículo e só depois calcule a porcentagem de excesso.",
-  "enunciado": "Em rodovia de pista simples sem placa que regulamente a velocidade, um automóvel e um ônibus com velocidade considerada de 115 km/h cometem infrações de natureza distinta: média, no primeiro caso, e grave, no segundo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem placa, a máxima na pista simples é de 100 km/h para automóvel e de 90 km/h para ônibus. O automóvel passou 15%, o que é infração média. O ônibus passou cerca de 28%, e o excesso acima de 20% até 50% é infração grave.",
-  "pegadinha": "A mesma velocidade gera infrações diferentes porque o limite de cada veículo é diferente.",
-  "conhecimento": "Pista simples sem placa: 100 km/h para automóvel, caminhonete, camioneta e moto; 90 km/h para os demais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-11",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "local do medidor fixo",
-  "dificuldade": 5,
-  "enunciado": "O medidor fixo pode ser afixado em passarela ou em poste de energia elétrica de modo não ostensivo, se houver placa com a velocidade máxima junto ao equipamento, pois a sinalização supre a falta de visibilidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A norma proíbe afixar o medidor fixo em árvore, marquise, passarela, poste de energia ou outra obra de engenharia de modo escondido ou não ostensivo. A placa junto ao equipamento é obrigatória, mas não autoriza esconder o medidor.",
-  "pegadinha": "Placa e visibilidade são exigências somadas, uma não compensa a outra.",
-  "conhecimento": "Medidor fixo não pode ficar velado, e a placa de velocidade não supre a ostensividade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-12",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "parada em local que proíbe estacionar",
-  "dificuldade": 5,
-  "enunciado": "Em trecho com placa que proíbe estacionar, mas não parar, o taxista encosta, embarca o passageiro que já o aguardava e segue viagem. Não há infração, visto que a imobilização durou apenas o necessário ao embarque.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parada é a imobilização pelo tempo estritamente necessário ao embarque ou desembarque. A placa do local proíbe só o estacionamento. Como o taxista apenas parou, sua conduta é regular.",
-  "pegadinha": "Há outra placa que proíbe parar e estacionar; nela, a resposta mudaria.",
-  "conhecimento": "Onde só o estacionamento é proibido, a parada para embarque ou desembarque é permitida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-13",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "espera ao volante",
-  "dificuldade": 5,
-  "enunciado": "Em local sinalizado com proibição de parar e estacionar, o condutor aguarda um amigo por dez minutos, ao volante e com o motor ligado. Como não deixou o veículo, responde por parada proibida, infração média, sem remoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ficar mais do que o tempo de embarque ou desembarque é estacionar, mesmo com o condutor ao volante. Estacionar onde a placa proíbe parar e estacionar é infração grave, com remoção do veículo.",
-  "pegadinha": "Motor ligado e motorista no banco não transformam estacionamento em parada.",
-  "conhecimento": "O que separa parada de estacionamento é o tempo do embarque, e não a presença do condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-14",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "pista de rolamento de rodovia",
-  "dificuldade": 5,
-  "enunciado": "Na pista de rolamento de rodovia, a imobilização pelo tempo do desembarque é infração grave, punida com multa, ao passo que o estacionamento é infração gravíssima, com previsão de remoção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas condutas são proibidas, com pesos diferentes. Parar na pista da rodovia é grave e gera multa. Estacionar ali é gravíssima, e a lei prevê também a remoção.",
-  "pegadinha": "O local é o mesmo; o que muda a natureza é o tempo de imobilização.",
-  "conhecimento": "Pista de rodovia: parar é grave; estacionar é gravíssima, com remoção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-15",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "contramão e remoção",
-  "dificuldade": 5,
-  "enunciado": "O veículo estacionado na contramão de direção, com o condutor ausente, sujeita-se à multa por infração média e à remoção, medida administrativa prevista para todas as hipóteses de estacionamento irregular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estacionar na contramão é mesmo infração média, mas a lei prevê só a multa. Nas outras hipóteses do mesmo artigo há previsão de remoção. Por isso, é falso dizer que a medida vale para todas.",
-  "pegadinha": "É a única hipótese do artigo do estacionamento sem previsão de remoção.",
-  "conhecimento": "Estacionar na contramão é infração média punida só com multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-16",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "guia rebaixada × fila dupla",
-  "dificuldade": 5,
-  "enunciado": "Estacionar diante de guia rebaixada destinada à entrada de veículos e estacionar em fila dupla são infrações de natureza distinta, média a primeira e grave a segunda, ambas com previsão de remoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Bloquear a guia rebaixada é infração média. Estacionar ao lado de outro veículo, em fila dupla, é grave, porque ocupa a pista. Nos dois casos a lei prevê a remoção.",
-  "pegadinha": "A medida administrativa é igual, e isso leva a pensar que a natureza também seja.",
-  "conhecimento": "Guia rebaixada: média. Fila dupla: grave. Remoção nas duas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-17",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "distância da guia",
-  "dificuldade": 5,
-  "enunciado": "O automóvel estacionado a 80 centímetros da guia da calçada comete infração leve; se a distância for superior a um metro, a infração passa a média, mantida a previsão de remoção nos dois casos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está certa: de 50 centímetros a um metro, a infração é leve. Acima de um metro, porém, ela é grave, e não média. A remoção está prevista nas duas.",
-  "pegadinha": "A lei pula de leve para grave, sem passar por média.",
-  "conhecimento": "Afastado da guia de 50 cm a 1 m: leve. Mais de 1 m: grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-18",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "posição da motocicleta",
-  "dificuldade": 5,
-  "enunciado": "A motocicleta deve ser estacionada em posição perpendicular à guia da calçada e junto a ela, salvo sinalização que determine outra condição, enquanto o automóvel, em regra, fica paralelo ao bordo da pista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O veículo motorizado de duas rodas estaciona de frente ou de ré para a guia, formando um ângulo reto com ela. Os demais ficam paralelos ao bordo da pista. Nos dois casos, a sinalização pode prever posição diferente.",
-  "pegadinha": "Perpendicular é a regra das motos, e não uma exceção que dependa de placa.",
-  "conhecimento": "Duas rodas: perpendicular à guia. Demais veículos: paralelo ao bordo da pista. A sinalização pode mudar a regra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-19",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "abertura da porta",
-  "dificuldade": 5,
-  "enunciado": "O dever de certificar-se de que a abertura da porta não põe em perigo os usuários da via é imposto ao condutor, que responde também pela conduta dos passageiros, dispensados pela lei desse cuidado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei dirige esse dever ao condutor e aos passageiros. Nenhum deles pode abrir a porta, deixá-la aberta ou descer sem antes verificar se há perigo. O passageiro não foi dispensado.",
-  "pegadinha": "O início é verdadeiro; o erro é excluir os passageiros no final.",
-  "conhecimento": "Condutor e passageiros devem verificar o perigo antes de abrir a porta ou descer.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-20",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "ponto de ônibus sem pintura",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média, com previsão de remoção, quem estaciona oito metros depois do marco do ponto de ônibus, ainda que não haja sinalização horizontal que delimite o espaço de embarque e desembarque.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Se não há pintura no chão, a lei mesma define o espaço: dez metros antes e dez metros depois do marco do ponto. Oito metros estão dentro desse intervalo. A infração é média, e a remoção está prevista.",
-  "pegadinha": "A falta da pintura não libera a vaga, porque a lei já fixa a distância.",
-  "conhecimento": "Ponto de ônibus sem sinalização horizontal: proibido estacionar dez metros antes e depois do marco.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-21",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "acostamento",
-  "dificuldade": 5,
-  "enunciado": "O condutor que, sem motivo de força maior, estaciona no acostamento da rodovia para almoçar comete infração média, ainda que o veículo fique totalmente fora da pista de rolamento, sujeitando-se à remoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estacionar no acostamento sem força maior é proibido, e a remoção está prevista. A natureza, porém, é leve. O item só erra nesse ponto.",
-  "pegadinha": "Compare: no acostamento é leve; na pista de rolamento da rodovia é gravíssima.",
-  "conhecimento": "Estacionar no acostamento, salvo força maior, é infração leve, com remoção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-22",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "transporte remunerado",
-  "dificuldade": 5,
-  "enunciado": "O condutor que cobra por viagens em automóvel não licenciado para o transporte remunerado de pessoas comete infração gravíssima, com remoção do veículo, salvo força maior ou permissão da autoridade competente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cobrar pelo transporte de pessoas ou bens sem licença para esse fim é infração gravíssima, com multa e remoção. A lei ressalva a força maior e a permissão da autoridade competente.",
-  "pegadinha": "A natureza já foi média no passado; hoje é gravíssima, e a banca explora essa mudança.",
-  "conhecimento": "Transporte remunerado sem licença é infração gravíssima, com remoção do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-23",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "característica alterada",
-  "dificuldade": 5,
-  "enunciado": "O condutor flagrado em automóvel com a suspensão rebaixada sem regularização, o que altera característica do veículo, comete infração gravíssima, sujeita à remoção do veículo como medida administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Conduzir veículo com a cor ou característica alterada é infração grave. A medida prevista é a retenção do veículo para regularização. Gravíssima com remoção é, por exemplo, a placa ilegível ou o veículo sem licenciamento.",
-  "pegadinha": "A retenção permite regularizar; a remoção leva o veículo ao depósito.",
-  "conhecimento": "Característica alterada: infração grave, com retenção para regularização.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-24",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "antirradar × equipamento proibido",
-  "dificuldade": 5,
-  "enunciado": "Conduzir veículo com dispositivo antirradar é infração gravíssima, com previsão de remoção, enquanto conduzir veículo com equipamento ou acessório proibido, de modo geral, é infração grave, com retenção para regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O antirradar tem regra própria e mais severa, por servir para fugir da fiscalização. Os demais equipamentos proibidos ficam na regra geral, que é grave e permite regularizar o veículo.",
-  "pegadinha": "O antirradar também é um equipamento proibido, mas a regra especial prevalece.",
-  "conhecimento": "Antirradar: gravíssima e remoção. Equipamento proibido em geral: grave e retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-25",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "excesso de peso",
-  "dificuldade": 5,
-  "enunciado": "Constatado o excesso de peso, o pagamento imediato da multa, acrescida conforme a quantidade excedente, autoriza o caminhão a prosseguir viagem, dispensado o transbordo da carga que ultrapassou o limite.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O transbordo da carga excedente é condição para seguir viagem. Ele é feito por conta do proprietário e não afasta a multa. Pagar não troca uma coisa pela outra.",
-  "pegadinha": "A multa pune o passado; o transbordo tira o risco da via.",
-  "conhecimento": "Sem transbordo do excesso, o caminhão não prossegue, mesmo com a multa paga.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-26",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "pessoas fora do lugar",
-  "dificuldade": 5,
-  "enunciado": "Transportar passageiro em compartimento de carga, sem permissão nem força maior, é infração gravíssima, ao passo que conduzir pessoa na parte externa do veículo, sem autorização, é infração grave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas condutas próximas, com pesos diferentes. Levar passageiro no compartimento de carga é gravíssima. Levar pessoa, animal ou carga na parte externa é grave, com retenção para transbordo.",
-  "pegadinha": "A parte externa parece mais perigosa, mas a lei a trata como grave.",
-  "conhecimento": "Passageiro no compartimento de carga: gravíssima. Pessoa na parte externa: grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "distância do ciclista",
-  "dificuldade": 5,
-  "enunciado": "O condutor que ultrapassa um ciclista a um metro de distância lateral comete infração média, ainda que reduza a velocidade e conclua a manobra sem causar perigo, pois a lei exige um metro e cinquenta centímetros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ao passar ou ultrapassar bicicleta, o condutor deve guardar 1,5 metro de distância lateral. Quem fica abaixo disso comete infração média. Reduzir a velocidade é outro dever e não compensa a distância menor.",
-  "pegadinha": "A lei não pede perigo concreto, só o descumprimento da distância.",
-  "conhecimento": "Distância lateral mínima ao ultrapassar bicicleta: 1,5 metro; descumprir é infração média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "posição antes da conversão",
-  "dificuldade": 5,
-  "enunciado": "O condutor que sinaliza com antecedência, mas não desloca o veículo para a faixa mais à esquerda antes de entrar à esquerda, comete infração grave, a mesma prevista para quem muda de direção sem sinalizar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São dois deveres com infrações diferentes. Não sinalizar a manobra é grave. Não deslocar o veículo com antecedência para a faixa do lado em que vai entrar é média. O condutor do caso sinalizou e só falhou no deslocamento.",
-  "pegadinha": "O item iguala duas condutas vizinhas que a lei pune com pesos diferentes.",
-  "conhecimento": "Deixar de sinalizar: grave. Deixar de se posicionar na faixa: média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "forçar passagem × linha contínua",
-  "dificuldade": 5,
-  "enunciado": "Forçar passagem entre veículos que, em sentidos opostos, estejam na iminência de se cruzar sujeita o condutor à multa multiplicada por dez e à suspensão, ao passo que ultrapassar pela contramão em linha contínua amarela prevê multa multiplicada por cinco.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Forçar passagem é a conduta mais grave: multa de dez vezes e suspensão do direito de dirigir. Ultrapassar pela contramão onde há linha contínua amarela prevê multa de cinco vezes. As duas são gravíssimas.",
-  "pegadinha": "A natureza é igual nas duas; o que muda é o multiplicador e a suspensão.",
-  "conhecimento": "Forçar passagem: dez vezes e suspensão. Ultrapassar em linha contínua: cinco vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "passagem pela esquerda",
-  "dificuldade": 5,
-  "enunciado": "O condutor que circula pela faixa da esquerda na velocidade máxima da via e recebe pedido de passagem não é obrigado a liberar a faixa, pois quem vem atrás teria de cometer infração para ultrapassá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei manda dar passagem pela esquerda quando solicitado, sem ressalvar quem já está na velocidade máxima. Deixar de fazê-lo é infração média. A eventual infração do outro condutor é apurada à parte.",
-  "pegadinha": "O motivo parece justo, mas a lei não criou essa exceção.",
-  "conhecimento": "Deixar de dar passagem pela esquerda, quando solicitado, é infração média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-05",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "concentração sem sinais",
-  "dificuldade": 5,
-  "enunciado": "O condutor que dirige de modo regular e não apresenta sinais de alteração comete o crime de embriaguez ao volante se o teste de etilômetro indicar valor considerado de 0,33 miligrama de álcool por litro de ar alveolar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê duas formas separadas de constatar o crime: a concentração de álcool ou os sinais de alteração. No ar alveolar, basta 0,3 miligrama por litro. Como o valor foi de 0,33, os sinais são dispensáveis.",
-  "pegadinha": "A lei diz concentração ou sinais, e não as duas coisas juntas.",
-  "conhecimento": "Concentração de 0,3 mg/L de ar ou mais basta para o crime, mesmo sem sinais visíveis.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-06",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "sangue × ar alveolar",
-  "dificuldade": 5,
-  "enunciado": "Dois condutores sem sinais de alteração fizeram testes: o primeiro tinha 5 decigramas de álcool por litro de sangue, e o segundo, 0,3 miligrama por litro de ar alveolar. Nessa situação, somente o primeiro cometeu crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No sangue, o crime exige 6 decigramas por litro ou mais, e o primeiro tinha 5. No ar alveolar, exige 0,3 miligrama ou mais, e o segundo atingiu o limite. Foi o segundo, portanto, quem cometeu o crime.",
-  "pegadinha": "O número 5 parece maior que 0,3, mas as medidas são diferentes.",
-  "conhecimento": "Crime: 6 decigramas por litro de sangue ou 0,3 miligrama por litro de ar, incluído o próprio limite.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-07",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "infração sem crime",
-  "dificuldade": 5,
-  "enunciado": "O condutor sem sinais de alteração da capacidade psicomotora e com valor considerado de 0,2 miligrama de álcool por litro de ar alveolar responde pela infração gravíssima de dirigir sob influência de álcool, mas não pelo crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração administrativa se satisfaz com qualquer concentração, respeitada a margem do aparelho. O crime exige 0,3 miligrama por litro ou sinais de alteração. Com 0,2 e sem sinais, só existe a infração.",
-  "pegadinha": "Multa e suspensão podem ocorrer mesmo quando não há crime.",
-  "conhecimento": "Abaixo de 0,3 mg/L e sem sinais: infração administrativa, sem crime.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-08",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "via pública",
-  "dificuldade": 5,
-  "enunciado": "Diferentemente do crime de dirigir sem habilitação, cuja descrição legal menciona a via pública, o crime de embriaguez ao volante não traz em seu texto a exigência de que a condução ocorra nesse tipo de local.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A descrição do crime de dirigir sem habilitação diz em via pública. A do crime de embriaguez ao volante fala só em conduzir veículo automotor com a capacidade psicomotora alterada. A expressão saiu do texto quando a lei foi alterada.",
-  "pegadinha": "Muita gente lembra da redação antiga, que trazia a expressão.",
-  "conhecimento": "O texto atual do crime de embriaguez ao volante não menciona via pública.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-09",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "outras substâncias",
-  "dificuldade": 5,
-  "enunciado": "O motorista que dirige com fala arrastada e sem equilíbrio após usar cocaína responde pela infração administrativa, mas não pelo crime de embriaguez ao volante, pois a lei não fixa concentração mínima para essa substância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O crime alcança o álcool e qualquer outra substância psicoativa que determine dependência. Para outras substâncias, a prova vem dos sinais de alteração ou de exames. A falta de um número mínimo não afasta o crime.",
-  "pegadinha": "É verdade que não há número mínimo para drogas, mas a conclusão é falsa.",
-  "conhecimento": "O crime abrange outra substância psicoativa que cause dependência, provada por sinais ou exames.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-10",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "penas do crime",
-  "dificuldade": 5,
-  "enunciado": "No crime de embriaguez ao volante, a multa é aplicada junto com a detenção, ao passo que a suspensão da habilitação só pode ser imposta quando o condenado for reincidente em crime de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê três penas juntas para esse crime: detenção, multa e suspensão ou proibição da habilitação. A suspensão já cabe na primeira condenação. A regra da reincidência serve para crimes que não trazem essa pena no próprio texto.",
-  "pegadinha": "A regra do reincidente existe, mas não limita as penas deste crime.",
-  "conhecimento": "Embriaguez ao volante: detenção de seis meses a três anos, multa e suspensão ou proibição da habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-11",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "recusa ao teste",
-  "dificuldade": 5,
-  "enunciado": "A recusa do condutor ao etilômetro não configura, por si só, o crime de embriaguez ao volante, mas o sujeita à mesma multa e ao mesmo prazo de suspensão previstos para quem dirige sob influência de álcool.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A recusa é infração administrativa própria: gravíssima, multa de dez vezes e suspensão por doze meses, como na infração de dirigir sob influência de álcool. Para haver crime, é preciso provar a alteração por outro meio.",
-  "pegadinha": "As consequências administrativas são iguais, mas a recusa não prova o crime.",
-  "conhecimento": "Recusar o teste: infração gravíssima, dez vezes e doze meses de suspensão; crime só com outra prova.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-12",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "concurso com a falta de habilitação",
-  "dificuldade": 5,
-  "enunciado": "O condutor embriagado e sem habilitação que quase atinge pedestres responde apenas pelo crime de embriaguez ao volante, que absorve o de dirigir sem habilitação, segundo entendimento sumulado do STJ.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A súmula do STJ diz o contrário: não se aplica a absorção entre esses dois crimes. Cada um tem conduta própria e protege a segurança de modo independente. O condutor responde pelos dois.",
-  "pegadinha": "A súmula existe, mas o item inverteu o que ela afirma.",
-  "conhecimento": "Embriaguez ao volante não absorve o crime de dirigir sem habilitação (Súmula 664 do STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-13",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "teste inválido",
-  "dificuldade": 5,
-  "enunciado": "Se o teste do etilômetro for considerado imprestável como prova, ainda será possível a condenação por embriaguez ao volante, desde que vídeos, testemunhas ou outro meio lícito demonstrem a alteração da capacidade psicomotora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei aceita vários meios de prova: teste, exame clínico, perícia, vídeo, testemunhas e outros admitidos em direito. Perdido o teste, sobram os demais. O acusado mantém o direito à contraprova.",
-  "pegadinha": "Sem o teste, deixa de valer o critério do número, e a prova passa a ser dos sinais.",
-  "conhecimento": "O crime pode ser provado por qualquer meio lícito, e não só pelo etilômetro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-14",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "critérios dos sinais",
-  "dificuldade": 5,
-  "enunciado": "Na falta de teste de alcoolemia, a alteração da capacidade psicomotora pode ser constatada por sinais avaliados segundo critérios próprios de cada agente, pois a lei dispensou essa hipótese de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei permite a constatação por sinais, mas na forma disciplinada pelo Contran. O agente segue os critérios da regulamentação, que pede um conjunto de sinais, e não um critério pessoal.",
-  "pegadinha": "A primeira parte é verdadeira; o erro está em dizer que não há regulamentação.",
-  "conhecimento": "Os sinais de alteração são constatados na forma disciplinada pelo Contran.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-15",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "margem do aparelho",
-  "dificuldade": 5,
-  "enunciado": "O etilômetro registrou 0,30 miligrama por litro de ar alveolar, e o valor considerado, após o desconto do erro admitido, foi de 0,26. Sem sinais de alteração, há crime, pois prevalece o valor registrado pelo aparelho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Vale o número obtido depois do desconto do erro máximo admitido. Com 0,26, o limite de 0,3 não foi atingido. Sem sinais de alteração, resta só a infração administrativa.",
-  "pegadinha": "O visor marcou o limite exato do crime, mas não é ele que decide.",
-  "conhecimento": "Para o crime, compara-se com 0,3 mg/L o valor considerado, já descontado o erro do aparelho.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-16",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "veículo não automotor",
-  "dificuldade": 5,
-  "enunciado": "Quem conduz bicicleta sem motor em estado de embriaguez, ainda que ponha em risco a segurança de pedestres, não comete o crime de embriaguez ao volante, que pressupõe a condução de veículo automotor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O texto do crime fala em conduzir veículo automotor. A bicicleta comum é movida pela força da pessoa e não se enquadra. O caso pode ter outras consequências, mas não esse crime.",
-  "pegadinha": "O risco aos pedestres não amplia o alcance da lei penal.",
-  "conhecimento": "Só há embriaguez ao volante na condução de veículo automotor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-17",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "punição administrativa e penal",
-  "dificuldade": 5,
-  "enunciado": "Aplicadas a multa e a suspensão administrativas por dirigir sob influência de álcool, fica afastada a responsabilidade criminal pelo mesmo fato, uma vez que a lei veda a dupla punição do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As esferas administrativa e penal são independentes. O mesmo fato pode gerar multa e suspensão pelo órgão de trânsito e, se preenchidos os requisitos, condenação pelo crime.",
-  "pegadinha": "A proibição de dupla punição vale dentro da mesma esfera.",
-  "conhecimento": "Punição administrativa não impede a punição criminal pelo mesmo fato.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-18",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "medicamento receitado",
-  "dificuldade": 5,
-  "enunciado": "O motorista que dirige com a capacidade psicomotora alterada por medicamento receitado, cuja substância seja psicoativa e determine dependência, pode responder por embriaguez ao volante, a despeito do uso lícito do produto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei não pergunta se a substância é proibida ou permitida. Basta que seja psicoativa, possa causar dependência e altere a capacidade de dirigir. A receita autoriza o tratamento, não a condução nesse estado.",
-  "pegadinha": "O álcool também é lícito, e mesmo assim gera o crime.",
-  "conhecimento": "A origem lícita da substância não afasta o crime, se houver alteração da capacidade psicomotora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-01",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "veículo de carga",
-  "dificuldade": 5,
-  "enunciado": "O caminhoneiro que, no exercício da profissão, mata alguém por culpa ao volante não se sujeita ao aumento de pena ligado ao transporte de passageiros, mas pode ter a pena agravada em razão dos cuidados especiais que a atividade exige.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O aumento de um terço à metade só alcança quem conduz veículo de transporte de passageiros. Para a carga, a lei tem outra regra: uma agravante para quem exerce profissão que exige cuidados especiais com passageiros ou carga.",
-  "pegadinha": "São dois institutos próximos, e a palavra carga só aparece na agravante.",
-  "conhecimento": "Aumento de pena: só transporte de passageiros. Agravante: passageiros ou carga.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-02",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "habilitação vencida",
-  "dificuldade": 5,
-  "enunciado": "O motorista com habilitação vencida há três meses que causa morte por culpa na direção de veículo tem a pena aumentada, uma vez que essa situação equivale, para fins penais, à de quem não possui habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aumento alcança quem não possui permissão ou habilitação. Segundo o STJ, ter o documento vencido é situação diferente, e a lei penal não pode ser ampliada contra o réu.",
-  "pegadinha": "Dirigir com o documento vencido é infração, mas não muda a pena do homicídio culposo.",
-  "conhecimento": "Habilitação vencida não gera o aumento previsto para quem não possui habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-03",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "fora da faixa",
-  "dificuldade": 5,
-  "enunciado": "Não incide o aumento de pena referente à faixa de pedestres se o homicídio culposo na direção de veículo ocorre na pista de rolamento, a poucos metros da faixa, ainda que a vítima estivesse a caminho dela.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei aumenta a pena quando o crime é praticado na faixa de pedestres ou na calçada. Perto da faixa não é na faixa. A regra que aumenta pena se interpreta de modo estrito.",
-  "pegadinha": "A proximidade sensibiliza, mas não cumpre o requisito da lei.",
-  "conhecimento": "O aumento exige que o fato ocorra na faixa de pedestres ou na calçada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-04",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "perdão judicial",
-  "dificuldade": 5,
-  "enunciado": "O pai que, por imprudência ao volante, causa a morte do próprio filho pode receber perdão judicial, ainda que o CTB não contenha dispositivo específico em vigor sobre esse benefício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O artigo do CTB sobre o tema foi vetado. Mesmo assim, aplicam-se as normas gerais do Código Penal, que permite ao juiz deixar de aplicar a pena quando as consequências do crime já atingem o autor de modo muito grave.",
-  "pegadinha": "O silêncio do CTB não proíbe o benefício, porque as normas gerais completam a lei.",
-  "conhecimento": "Cabe perdão judicial no homicídio culposo de trânsito, pela aplicação das regras do Código Penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-05",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "lesão qualificada e suspensão",
-  "dificuldade": 5,
-  "enunciado": "A lesão corporal culposa de natureza gravíssima causada por condutor embriagado é punida com reclusão de dois a cinco anos, pena que substitui a suspensão da habilitação prevista para a forma simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pena de reclusão está certa. O erro é a substituição: a lei aplica a reclusão sem prejuízo das outras penas do artigo. A suspensão ou a proibição da habilitação continua cabível.",
-  "pegadinha": "O número correto da pena distrai do erro no fim.",
-  "conhecimento": "Lesão grave ou gravíssima por condutor embriagado: reclusão de dois a cinco anos mais suspensão da habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-06",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "dolo eventual",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor sob influência de álcool causa a morte de alguém, o homicídio é doloso, pois a embriaguez basta para demonstrar que ele assumiu o risco, e a forma culposa do CTB fica reservada ao condutor sóbrio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB tem uma forma qualificada de homicídio culposo justamente para quem dirige sob influência de álcool, com reclusão de cinco a oito anos. A embriaguez, sozinha, não prova que a pessoa aceitou matar. O dolo depende de outras circunstâncias do caso.",
-  "pegadinha": "O homicídio doloso é possível no trânsito, mas não é consequência automática da embriaguez.",
-  "conhecimento": "Álcool e morte, em regra: homicídio culposo qualificado, com reclusão de cinco a oito anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-07",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "socorro com risco pessoal",
-  "dificuldade": 5,
-  "enunciado": "Ameaçado de agressão por populares, o condutor que feriu um pedestre por culpa deixa o local e, na primeira base policial, pede socorro à vítima. Nessa situação, não incide o aumento de pena por falta de socorro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O aumento só cabe quando era possível socorrer sem risco pessoal. A ameaça de agressão representa esse risco. Além disso, o condutor buscou ajuda assim que pôde.",
-  "pegadinha": "Sair do local não é, sozinho, o que a lei pune com o aumento.",
-  "conhecimento": "O aumento por falta de socorro pressupõe que fosse possível ajudar sem risco pessoal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-08",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "veículo sem motor",
-  "dificuldade": 5,
-  "enunciado": "O ciclista que, em alta velocidade na calçada, atropela e mata um idoso responde pelo homicídio culposo previsto no CTB, com o aumento de pena referente ao local do fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O homicídio culposo do CTB exige a direção de veículo automotor. A bicicleta não tem essa característica. O ciclista responde pelo homicídio culposo do Código Penal, sem o aumento próprio do CTB.",
-  "pegadinha": "O detalhe da calçada é verdadeiro no CTB, mas só depois de preenchido o crime.",
-  "conhecimento": "O homicídio culposo do CTB só existe na direção de veículo automotor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-09",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "ônibus vazio",
-  "dificuldade": 5,
-  "enunciado": "O motorista de ônibus que, em serviço, retorna à garagem sem passageiros e mata um pedestre por culpa sujeita-se ao aumento de pena ligado à condução de veículo de transporte de passageiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei pede duas coisas: estar no exercício da profissão e conduzir veículo de transporte de passageiros. Não exige que haja passageiros a bordo. O STJ decide nesse sentido.",
-  "pegadinha": "A lei olha para o tipo de veículo e para o serviço, não para a lotação do momento.",
-  "conhecimento": "O aumento alcança o motorista profissional mesmo com o veículo de passageiros vazio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-10",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "motorista profissional e suspensão",
-  "dificuldade": 5,
-  "enunciado": "A pena de suspensão da habilitação não pode ser aplicada ao motorista profissional condenado por homicídio culposo na direção de veículo, segundo o STF, pois impediria o exercício do trabalho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF decidiu o contrário: a suspensão aplicada ao motorista profissional é constitucional. O direito ao trabalho não é absoluto, e a própria lei prevê a pena sem distinguir a profissão do condenado.",
-  "pegadinha": "O argumento do trabalho é conhecido, mas foi rejeitado pelo tribunal.",
-  "conhecimento": "É constitucional suspender a habilitação do motorista profissional condenado por homicídio culposo no trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-11",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "recurso da suspensão cautelar",
-  "dificuldade": 5,
-  "enunciado": "Decretada pelo juiz, antes da sentença, a suspensão cautelar da habilitação do investigado, cabe recurso em sentido estrito, sem efeito suspensivo, de modo que a medida produz efeitos enquanto o recurso tramita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O juiz pode suspender a habilitação durante a investigação ou o processo, para garantir a ordem pública. Contra essa decisão cabe recurso em sentido estrito. Como ele não tem efeito suspensivo, a pessoa segue sem poder dirigir.",
-  "pegadinha": "Sem efeito suspensivo significa que a decisão vale desde já.",
-  "conhecimento": "Suspensão cautelar da habilitação: recurso em sentido estrito, sem efeito suspensivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-12",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "limite da multa reparatória",
-  "dificuldade": 5,
-  "enunciado": "A multa reparatória, calculada em dias-multa e destinada à vítima ou a seus sucessores, pode superar o prejuízo demonstrado no processo quando a capacidade econômica do condenado assim o justificar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A base de cálculo e o destino estão certos. O erro está no teto: a multa reparatória nunca passa do prejuízo material demonstrado no processo, qualquer que seja a renda do condenado.",
-  "pegadinha": "Na multa penal comum a riqueza do réu pesa; aqui o limite é o dano provado.",
-  "conhecimento": "A multa reparatória não pode ser superior ao prejuízo demonstrado no processo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-13",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "reincidente específico",
-  "dificuldade": 5,
-  "enunciado": "Ao reincidente em crime previsto no CTB o juiz aplicará a suspensão da habilitação mesmo que o novo crime, como o de omissão de socorro, não traga essa pena em seu próprio texto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime de omissão de socorro prevê só detenção ou multa. Para o reincidente em crime do CTB, porém, há regra geral que manda aplicar a suspensão, sem prejuízo das outras penas.",
-  "pegadinha": "A reincidência aqui é em crime do próprio CTB, não em qualquer crime.",
-  "conhecimento": "Reincidente em crime do CTB recebe suspensão da habilitação além das demais penas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-14",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "substituição da pena",
-  "dificuldade": 5,
-  "enunciado": "Ao substituir a prisão por pena restritiva de direitos em crime do CTB, o juiz pode escolher, de forma motivada, a prestação pecuniária em favor da vítima no lugar da prestação de serviços.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nos crimes do CTB, a lei tirou a liberdade de escolha. A pena restritiva deve ser de prestação de serviços em atividades ligadas ao socorro, ao atendimento e à recuperação de vítimas de trânsito.",
-  "pegadinha": "A prestação pecuniária existe no Código Penal, mas o CTB tem regra própria.",
-  "conhecimento": "Nos crimes do CTB, a pena substitutiva é a prestação de serviços ligada a vítimas de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-15",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "agravante das placas",
-  "dificuldade": 5,
-  "enunciado": "Quem pratica crime de trânsito ao volante de veículo sem placas tem a pena agravada, ainda que a falta de identificação não tenha contribuído para o resultado, pois a lei não exige essa relação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB lista circunstâncias que sempre agravam a pena. Usar veículo sem placas, ou com placas falsas ou adulteradas, é uma delas. A lei não pede que a falta da placa tenha causado o dano.",
-  "pegadinha": "O termo sempre está no próprio texto da lei.",
-  "conhecimento": "Veículo sem placas ou com placas falsas sempre agrava a pena dos crimes de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-16",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "vontade da vítima",
-  "dificuldade": 5,
-  "enunciado": "A lesão corporal culposa causada por condutor sóbrio, fora de disputa e a 20 km/h acima da máxima da via, é apurada independentemente de representação da vítima, por se tratar de crime de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em regra, a lesão culposa no trânsito depende de representação da vítima. Isso só é afastado em três casos: álcool ou outra substância, disputa não autorizada ou velocidade superior à máxima em 50 km/h. Vinte acima não chega a tanto.",
-  "pegadinha": "Havia excesso de velocidade, mas não o bastante para mudar a regra.",
-  "conhecimento": "Lesão culposa no trânsito depende de representação, salvo álcool, racha ou 50 km/h acima da máxima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-17",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "lesão sob influência de álcool",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor estava sob influência de álcool, a lesão corporal culposa, ainda que leve, será investigada em inquérito policial e não dependerá de representação da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A influência de álcool afasta os benefícios da Lei nº 9.099/1995: composição civil, transação penal e necessidade de representação. Nesse caso, a lei também manda instaurar inquérito policial.",
-  "pegadinha": "O fato de a lesão ser leve muda a pena, mas não devolve o benefício.",
-  "conhecimento": "Com álcool, a lesão culposa no trânsito exige inquérito e dispensa representação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-18",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "suspensão isolada",
-  "dificuldade": 5,
-  "enunciado": "A suspensão da habilitação prevista para os crimes de trânsito tem caráter acessório, razão pela qual o juiz somente pode impô-la em conjunto com a pena privativa de liberdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB permite impor a suspensão ou a proibição da habilitação de forma isolada ou junto com outras penas. Ela não depende da prisão para existir.",
-  "pegadinha": "Em muitos crimes ela aparece ao lado da detenção, e isso sugere que seja acessória.",
-  "conhecimento": "Suspensão ou proibição da habilitação pode ser imposta isolada ou cumulativamente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-19",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Outros crimes de trânsito em espécie",
-  "subassunto": "velocidade perto de escola",
-  "dificuldade": 5,
-  "enunciado": "Trafegar em velocidade incompatível com a segurança perto de escola só configura crime se gerar perigo de dano, de modo que o fato praticado em local deserto, sem risco a ninguém, limita-se à esfera administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei descreve o crime e exige, no fim, que a conduta gere perigo de dano. Sem esse perigo, falta um requisito do crime. Continua possível punir a infração administrativa de velocidade.",
-  "pegadinha": "Na embriaguez ao volante, ao contrário, o perigo não precisa ser provado.",
-  "conhecimento": "Velocidade incompatível perto de escola, hospital ou aglomeração é crime só com perigo de dano.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-20",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Outros crimes de trânsito em espécie",
-  "subassunto": "suspensão administrativa violada",
-  "dificuldade": 5,
-  "enunciado": "O motorista flagrado ao volante durante a suspensão aplicada pelo órgão de trânsito por excesso de pontos comete o crime de violação da suspensão, pois a origem da penalidade é irrelevante para o CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o STJ, o crime só existe quando se viola suspensão imposta por decisão judicial. Descumprir a suspensão administrativa tem outra consequência: infração e cassação da habilitação.",
-  "pegadinha": "A cassação é a resposta administrativa, e ela não se confunde com o crime.",
-  "conhecimento": "Violar suspensão da habilitação só é crime quando ela foi imposta pelo juiz.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-21",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Outros crimes de trânsito em espécie",
-  "subassunto": "exibição de manobras",
-  "dificuldade": 5,
-  "enunciado": "Comete crime quem, sem autorização e em via pública, faz sozinho demonstração de perícia em manobras com veículo automotor, se gerar situação de risco, mesmo que não haja disputa com outro condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime não se limita ao racha. Ele abrange também a exibição ou demonstração de perícia em manobra sem autorização. A conduta de um só condutor basta, desde que haja risco à segurança.",
-  "pegadinha": "O nome popular racha faz pensar que sejam precisos dois condutores.",
-  "conhecimento": "Exibição de manobras não autorizada, com risco, é crime mesmo sem competição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-22",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Outros crimes de trânsito em espécie",
-  "subassunto": "justa causa no socorro",
-  "dificuldade": 5,
-  "enunciado": "Sem condições de socorrer diretamente a vítima, o motorista envolvido no sinistro segue viagem e não avisa ninguém. Não há omissão de socorro, pois a justa causa para não ajudar diretamente afasta o crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A justa causa dispensa só o socorro direto. Nesse caso, a lei manda pedir auxílio à autoridade pública. Como o motorista não avisou ninguém, o crime existe, se não houver delito mais grave.",
-  "pegadinha": "O item usa uma ressalva verdadeira e a estica além do que a lei permite.",
-  "conhecimento": "Quem não pode socorrer diretamente deve pedir auxílio à autoridade pública.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-23",
-  "materia": "transito",
-  "aula": "transito-13",
-  "topico": "Equipamentos obrigatórios e proibidos",
-  "subassunto": "cinto e tacógrafo no ônibus",
-  "dificuldade": 5,
-  "enunciado": "Pelo CTB, o ônibus de passageiros com mais de dez lugares, em percurso no qual se permite viajar em pé, é ressalvado da exigência do cinto de segurança, mas não da exigência do registrador de velocidade e tempo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB excetua do cinto os veículos de passageiros em percursos em que se pode viajar em pé. Já o registrador instantâneo é exigido do transporte de passageiros com mais de dez lugares, sem essa ressalva.",
-  "pegadinha": "A exceção é de um equipamento só; o item testa se ela se estende ao outro.",
-  "conhecimento": "Viajar em pé afasta a exigência do cinto, não a do registrador de velocidade e tempo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-24",
-  "materia": "transito",
-  "aula": "transito-13",
-  "topico": "Equipamentos obrigatórios e proibidos",
-  "subassunto": "limite de peso do registrador",
-  "dificuldade": 5,
-  "enunciado": "O registrador instantâneo e inalterável de velocidade e tempo é equipamento obrigatório do caminhão com peso bruto total de 4.000 kg, já que a exigência alcança os veículos de carga acima de 3.500 kg.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para veículos de carga, o CTB exige o registrador quando o peso bruto total passa de 4.536 kg. O caminhão de 4.000 kg fica abaixo disso. O número 3.500 kg aparece em outras regras, como a da categoria de habilitação.",
-  "pegadinha": "O item troca o limite por outro número famoso do trânsito.",
-  "conhecimento": "Veículo de carga: registrador obrigatório acima de 4.536 kg de peso bruto total.",
   "origem": "inedita"
  }
 ];
