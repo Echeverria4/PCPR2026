@@ -2663,6 +2663,486 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-05-1-01",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Preposições",
+  "subassunto": "Preposição acidental e conjunção",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há verbo logo depois de “segundo”.",
+  "enunciado": "Em “Segundo o laudo, o veículo trafegava acima do limite” e “Segundo informou o laudo, o veículo trafegava acima do limite”, “segundo” é preposição acidental nos dois períodos, pois equivale a “conforme” em ambos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Segundo” só funciona como preposição acidental quando não vem verbo depois: “segundo o laudo” = conforme o laudo. Quando introduz oração com verbo, como em “segundo informou o laudo”, passa a conjunção. O sentido de conformidade é o mesmo, mas a classe muda.",
+  "pegadinha": "Classificar pela ideia de conformidade, e não pela presença de verbo.",
+  "conhecimento": "“Segundo” + nome: preposição; “segundo” + verbo: conjunção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-02",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Preposições",
+  "subassunto": "Pronome reto e oblíquo depois de preposição",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a palavra só existe como preposição.",
+  "enunciado": "Em “Todos foram autuados, menos eu” e “O agente veio até mim”, usa-se a forma reta depois da preposição acidental “menos” e a oblíqua depois da essencial “até”, que ali indica limite.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois de preposição essencial, o pronome fica na forma oblíqua: “até mim”, “para ti”, “sem mim”. Depois de preposição acidental, como “menos”, “exceto”, “salvo” e “fora”, usa-se a forma reta: “todos, menos eu”. Em “veio até mim”, “até” marca o limite do movimento e é preposição essencial.",
+  "pegadinha": "Usar “mim” depois de qualquer preposição.",
+  "conhecimento": "Essencial: mim, ti. Acidental (menos, exceto, salvo): eu, tu.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-03",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Certo antes e depois do nome",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “alguns” e por “corretos” e veja qual cabe.",
+  "enunciado": "Em “Certos condutores ignoram a sinalização” e “Os condutores certos respeitam a sinalização”, a posição de “certo” altera a classe: antes do nome, é pronome indefinido; depois, adjetivo com sentido de “corretos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes do substantivo, “certo” é pronome indefinido e equivale a “alguns”: “certos condutores” = alguns condutores, sem dizer quais. Depois do substantivo, é adjetivo e significa “exatos”, “adequados”: “os condutores certos” são os que agem corretamente. A troca de posição muda classe e sentido.",
+  "pegadinha": "Achar que a posição da palavra nunca muda a classe.",
+  "conhecimento": "Certo antes do nome: indefinido (= algum); depois: adjetivo (= exato).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-04",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Algum depois do nome",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “nenhuma” e veja se o sentido se mantém.",
+  "enunciado": "Em “Prova alguma foi descartada pela perícia”, o pronome indefinido “alguma”, posposto ao substantivo, conserva o sentido positivo de “ao menos uma prova”, como ocorreria em “alguma prova”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Posposto ao substantivo, “algum” ganha sentido negativo e equivale a “nenhum”: “prova alguma foi descartada” = nenhuma prova foi descartada. Anteposto, é positivo: “alguma prova foi descartada” indica que ao menos uma foi. A troca de posição inverte a informação.",
+  "pegadinha": "Ler “prova alguma” como se fosse “alguma prova”.",
+  "conhecimento": "Algum depois do nome = nenhum.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-05",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Mesmo: pronome ou advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “realmente”: se couber, não varia.",
+  "enunciado": "Em “As provas reunidas são mesmo frágeis” e “As mesmas provas foram reexaminadas”, o primeiro “mesmo” é advérbio invariável, com sentido de “de fato”, e o segundo é pronome que concorda com “provas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Junto de nome, “mesmo” é pronome demonstrativo e concorda: “as mesmas provas”. Junto do verbo, com sentido de “de fato”, “realmente”, é advérbio e fica invariável: “são mesmo frágeis”, e não “são mesmas frágeis”. A posição muda a classe e o sentido.",
+  "pegadinha": "Flexionar “mesmo” quando ele significa “realmente”.",
+  "conhecimento": "“Mesmo” = de fato: advérbio invariável. Junto de nome: pronome variável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-06",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Dono do possessivo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte “de quem?” e volte no texto.",
+  "enunciado": "No período “A frota passou por revisão, e seus pneus foram trocados”, o possessivo “seus” concorda com a coisa possuída, “pneus”, e tem como possuidor o termo “revisão”, o mais próximo dele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O possessivo concorda com a coisa possuída: “seus” está no masculino plural por causa de “pneus”, como o item diz. Mas o dono se acha perguntando “pneus de quem?”: da frota, e não da revisão. A proximidade não define o possuidor; quem define é o sentido.",
+  "pegadinha": "Ligar o possessivo ao nome mais próximo.",
+  "conhecimento": "Possessivo: concorda com a coisa; o dono se acha pelo sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-07",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Ambiguidade do seu",
+  "dificuldade": 5,
+  "raciocinio": "Veja quantos nomes de terceira pessoa podem ser o dono.",
+  "enunciado": "Em “O agente conversou com a condutora no seu veículo”, o possessivo admite dois possuidores; a troca por “no veículo dela” ou por “no veículo dele” desfaz a ambiguidade sem prejuízo da correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Seu” pode referir-se ao agente ou à condutora, pois os dois são de terceira pessoa. A forma “dele” ou “dela” indica o dono com clareza: “no veículo dela” aponta a condutora; “no veículo dele”, o agente. As duas versões estão corretas.",
+  "pegadinha": "Pensar que “seu” sempre remete ao sujeito.",
+  "conhecimento": "“Seu” ambíguo: use “dele” ou “dela”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-08",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Oblíquo com valor de posse",
+  "dificuldade": 5,
+  "raciocinio": "Faça o teste: “o braço dele” × “a notificação dele”.",
+  "enunciado": "Em “O socorrista enfaixou-lhe o braço” e “O agente entregou-lhe a notificação”, o pronome “lhe” tem valor possessivo nas duas frases, equivalendo, respectivamente, a “seu braço” e a “sua notificação”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No primeiro caso, “lhe” vale por possessivo: “enfaixou o braço dele”. No segundo, indica a quem se entrega: “entregou a notificação a ele”, objeto indireto. Trocar por “sua notificação” muda o sentido, pois a notificação não era dele antes da entrega.",
+  "pegadinha": "Ver valor de posse em todo “lhe” junto de verbo e substantivo.",
+  "conhecimento": "Se a troca por possessivo mantém o sentido, é posse; se não, é objeto indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-09",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Anáfora e catáfora",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o conteúdo do pronome está antes ou depois dele.",
+  "enunciado": "No período “O agente só pensava nisto: concluir a perícia antes do fim do plantão”, o demonstrativo “isto” é anafórico, pois retoma uma ideia apresentada anteriormente no texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Isto”, aí, anuncia o que vem depois dos dois-pontos: concluir a perícia. É, portanto, catafórico. Anafórico é o pronome que retoma algo já dito, como “isso” em “concluiu a perícia; isso o aliviou”.",
+  "pegadinha": "Achar que todo pronome demonstrativo retoma algo já dito.",
+  "conhecimento": "Anafórico retoma o anterior; catafórico anuncia o que vem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-10",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Este e aquele em pares",
+  "dificuldade": 5,
+  "raciocinio": "Confirme pelo gênero dos pronomes.",
+  "enunciado": "Em “O caminhão e a motocicleta foram retidos: esta por falta de licenciamento, aquele por excesso de peso”, “esta” retoma o termo mais próximo, e “aquele”, o mais distante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com dois termos citados, “este” retoma o mais próximo, ou seja, o último mencionado (“motocicleta”), e “aquele” retoma o mais distante, o primeiro (“caminhão”). O gênero confirma: “esta” é feminino, como “motocicleta”, e “aquele” é masculino, como “caminhão”.",
+  "pegadinha": "Inverter as referências por seguir a ordem da frase.",
+  "conhecimento": "Em pares: este = último citado; aquele = primeiro citado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-11",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "O e a como demonstrativos",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “aquela”: se couber, é demonstrativo.",
+  "enunciado": "Em “Das duas viaturas, a equipe escolheu a que estava abastecida”, o “a” antes de “que” equivale a “aquela” e classifica-se como pronome demonstrativo, e não como artigo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes de “que” ou de “de”, o “a” costuma valer por “aquela”: “escolheu aquela que estava abastecida”. Nesse uso, é pronome demonstrativo. O artigo acompanharia um substantivo expresso logo depois dele, como em “a viatura abastecida”.",
+  "pegadinha": "Classificar como artigo por ter a mesma forma.",
+  "conhecimento": "“O” ou “a” antes de “que” ou “de” = aquele, aquela: demonstrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-12",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "O neutro",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “isso”: se couber, o “o” não varia.",
+  "enunciado": "Em “A agente é cuidadosa? Ela o é”, o pronome “o” deveria flexionar-se no feminino, “Ela a é”, pois retoma o adjetivo “cuidadosa”, que está no feminino singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando retoma um adjetivo ou uma ideia inteira, o “o” é demonstrativo neutro (= isso) e não varia: “ela o é” = ela é isso, cuidadosa. A forma “ela a é” estaria fora da norma. A flexão só acompanha o gênero quando o pronome substitui um substantivo.",
+  "pegadinha": "Flexionar o “o” pelo gênero do adjetivo retomado.",
+  "conhecimento": "“O” que retoma adjetivo ou ideia: neutro, invariável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-13",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Tal e semelhante",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “essa” e veja se o sentido se mantém.",
+  "enunciado": "Em “O comando não admitirá semelhante conduta, e tal decisão será comunicada às equipes”, os vocábulos “semelhante” e “tal” atuam como pronomes demonstrativos, equivalendo a “essa”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Além de “este”, “esse” e “aquele”, também são demonstrativos “tal” e “semelhante” quando equivalem a “esse” ou “essa”: “semelhante conduta” = essa conduta; “tal decisão” = essa decisão. Nesse uso, não indicam comparação nem qualidade.",
+  "pegadinha": "Tomar “semelhante” por adjetivo de comparação.",
+  "conhecimento": "Tal e semelhante = esse, essa: demonstrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-14",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Dentro e fora do texto",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte: o pronome aponta para uma palavra do texto ou para um lugar real?",
+  "enunciado": "Na placa afixada à margem da rodovia, “Neste trecho, a velocidade máxima é reduzida”, o pronome “neste” é endofórico, pois retoma o termo “trecho”, citado no próprio texto da placa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Neste” acompanha “trecho” e aponta para o lugar real onde a placa está, fora do texto. É dêitico, ou exofórico: o sentido depende de onde o texto é lido. Endofórico seria o pronome que retoma ou anuncia algo do próprio texto.",
+  "pegadinha": "Achar que o pronome retoma o substantivo que ele acompanha.",
+  "conhecimento": "Aponta para o mundo fora do texto: exofórico (dêitico).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-15",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Bastante depois do nome",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “suficientes”.",
+  "enunciado": "Em “A equipe já reuniu provas bastantes para o indiciamento”, “bastantes” vem depois do substantivo, tem sentido de “suficientes” e funciona como adjetivo, por isso concorda com “provas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Bastante” tem três papéis. Antes do nome, é indefinido (= muitos): “bastantes provas”. Depois do nome, é adjetivo (= suficientes): “provas bastantes”. Junto de verbo ou de adjetivo, é advérbio e não varia. Nos dois primeiros casos há concordância.",
+  "pegadinha": "Achar que “bastante” só varia quando vem antes do nome.",
+  "conhecimento": "Bastante depois do nome = suficiente: adjetivo, varia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-16",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Pronome adjetivo e substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há substantivo logo depois do pronome.",
+  "enunciado": "Em “Estas viaturas foram revisadas na semana passada; aquelas ainda aguardam peças”, os dois demonstrativos são pronomes adjetivos, pois ambos se referem ao substantivo “viaturas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pronome adjetivo acompanha o nome; pronome substantivo fica no lugar dele. “Estas” acompanha “viaturas” e é adjetivo. “Aquelas” aparece sozinho, no lugar de “viaturas”, que ficou subentendido: é pronome substantivo, mesmo se referindo ao mesmo nome.",
+  "pegadinha": "Classificar pela referência, e não pela presença do nome ao lado.",
+  "conhecimento": "Acompanha o nome: adjetivo; substitui o nome: substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-17",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "O qual desfaz ambiguidade",
+  "dificuldade": 5,
+  "raciocinio": "Veja quantos nomes o relativo poderia retomar.",
+  "enunciado": "Em “A equipe ouviu o irmão da condutora, o qual presenciou o acidente”, o relativo indica que a testemunha é o irmão; com “que” no lugar de “o qual”, o período admitiria duas leituras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“O qual” mostra gênero e número e, por isso, aponta o antecedente certo: “o qual” só pode retomar “irmão”. Com “que”, invariável, o relativo poderia retomar “irmão” ou “condutora”. Com “a qual”, a testemunha passaria a ser a condutora.",
+  "pegadinha": "Achar que “que” e “o qual” são sempre equivalentes.",
+  "conhecimento": "“O qual” desfaz ambiguidade por mostrar gênero e número.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-18",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Concordância do o qual",
+  "dificuldade": 5,
+  "raciocinio": "Conte os antecedentes e veja os gêneros.",
+  "enunciado": "Em “O motorista e a passageira, as quais estavam sem cinto, foram autuados”, o relativo concorda com o termo mais próximo do antecedente composto, como admite a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“O qual” concorda com o antecedente. Antecedente composto leva o relativo ao plural e, se mistura masculino e feminino, ao masculino plural: “o motorista e a passageira, os quais estavam sem cinto”. A forma “as quais” não alcança os dois termos.",
+  "pegadinha": "Aplicar ao relativo a concordância com o termo mais próximo.",
+  "conhecimento": "Antecedente composto misto: “os quais”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-19",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Preposição longa e o qual",
+  "dificuldade": 5,
+  "raciocinio": "Conte as sílabas da preposição; atenção a “sem” e “sob”.",
+  "enunciado": "Em “O laudo é o documento sem o qual o inquérito não avança”, a troca de “sem o qual” por “sem que” preservaria a correção, pois “que” e “o qual” se alternam após qualquer preposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Preposições de uma sílaba, como “a”, “com”, “de”, “em” e “por”, combinam bem com “que”. Já “sem” e “sob”, as preposições de duas ou mais sílabas e as locuções prepositivas pedem “o qual”: “sem o qual”, “sobre o qual”. Além disso, “sem que” seria lido como conjunção.",
+  "pegadinha": "Achar que “que” e “o qual” se alternam livremente depois de preposição.",
+  "conhecimento": "Sem, sob e preposições longas: “o qual”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-20",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Preposição que muda o sentido",
+  "dificuldade": 5,
+  "raciocinio": "Remonte a frase sem o relativo: “entende os sistemas” × “entende dos sistemas”.",
+  "enunciado": "Em “Estes são os sistemas que o técnico entende” e “Estes são os sistemas dos quais o técnico entende”, as duas formas são corretas, mas a preposição altera o sentido do verbo “entender”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem preposição, “entender” significa “compreender”: o técnico compreende os sistemas. Com a preposição “de”, significa “ter conhecimento técnico”, dominar o assunto: “entende dos sistemas”. Por isso a preposição vem antes do relativo: “dos quais”.",
+  "pegadinha": "Achar que uma das formas é erro de regência.",
+  "conhecimento": "Preposição antes do relativo pode mudar o sentido do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-21",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Quem com antecedente",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há antecedente antes do “quem”.",
+  "enunciado": "Em “A testemunha a quem o agente entregou a intimação não compareceu”, o relativo “quem” vem precedido de preposição, como sempre ocorre quando ele possui antecedente expresso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Quem” relativo refere-se a pessoa. Quando tem antecedente na frase, vem sempre depois de preposição: “a testemunha a quem entregou”, “o colega de quem falei”. Sem antecedente, aparece sozinho: “quem estuda passa” (= aquele que estuda).",
+  "pegadinha": "Aceitar construções como “a testemunha quem compareceu”.",
+  "conhecimento": "“Quem” com antecedente: sempre com preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-22",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Função do relativo",
+  "dificuldade": 5,
+  "raciocinio": "Remonte: “o agente obedeceu à ordem”.",
+  "enunciado": "Em “A ordem a que o agente obedeceu veio do comando regional”, o relativo “a que” exerce, na oração adjetiva, a função de objeto direto, pois retoma “ordem”, núcleo do sujeito da principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O relativo faz, na sua oração, o papel do termo que retoma. Remontando: “o agente obedeceu à ordem”. Como “obedecer” pede a preposição “a”, o relativo exerce a função de objeto indireto. A função de “ordem” na oração principal não passa para o relativo.",
+  "pegadinha": "Dar ao relativo a função do antecedente na oração principal.",
+  "conhecimento": "Função do relativo: troque pelo antecedente e remonte a oração adjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-23",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Quanto relativo",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “o que”.",
+  "enunciado": "Em “O condutor apresentou tudo quanto a fiscalização exigiu”, o vocábulo “quanto” é pronome relativo que retoma “tudo” e pode ser substituído por “o que” sem prejuízo da correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Quanto” é relativo quando vem depois de “tudo”, “todo”, “todos” ou “tanto”: “tudo quanto exigiu” = “tudo o que exigiu”. Retoma o antecedente e abre a oração adjetiva. Fora dessa construção, pode ser indefinido ou interrogativo.",
+  "pegadinha": "Classificar “quanto” como advérbio de intensidade.",
+  "conhecimento": "“Quanto” depois de tudo, todo ou tanto: relativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-1-24",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes relativos",
+  "subassunto": "Como relativo",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “pelo qual”.",
+  "enunciado": "No período “O modo como o condutor reagiu à abordagem foi registrado”, “como” é conjunção, e não pronome relativo, pois o termo “modo” não pode funcionar como antecedente de relativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Como” é relativo quando retoma um termo de modo: “o modo como reagiu” = “o modo pelo qual reagiu”. “Modo” é o antecedente, e a oração “como o condutor reagiu à abordagem” é adjetiva. Sem antecedente, “como” passaria a conjunção ou advérbio.",
+  "pegadinha": "Achar que só “que”, “o qual” e “cujo” são relativos.",
+  "conhecimento": "“Como” depois de modo, maneira ou forma: relativo (= pelo qual).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-01",
   "materia": "pt",
   "aula": "pt-08",
@@ -5492,462 +5972,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Legislar sobre trânsito é competência privativa da União (Constituição, art. 22, XI). O estado só pode tratar de questões específicas se uma lei complementar federal autorizar. Cuidar da rodovia não dá poder de criar infração.",
   "pegadinha": "Confundir administrar a via com legislar sobre trânsito.",
   "conhecimento": "Só a União legisla sobre trânsito; o estado depende de lei complementar (art. 22, XI e parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prova do nexo",
-  "dificuldade": 5,
-  "enunciado": "Embora respondam objetivamente pelos danos, os órgãos do Sistema Nacional de Trânsito não são obrigados a indenizar quando ausente o nexo entre o serviço prestado e o dano sofrido pelo cidadão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Responsabilidade objetiva dispensa a prova de culpa, mas não dispensa a ligação entre a conduta do órgão e o dano. Essa ligação se chama nexo. Sem nexo, não há indenização.",
-  "pegadinha": "Achar que “objetiva” significa pagar em qualquer caso.",
-  "conhecimento": "Responsabilidade objetiva: dispensa culpa, exige conduta, dano e nexo (art. 1º, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "área particular fechada",
-  "dificuldade": 5,
-  "enunciado": "As normas administrativas do CTB não regem o deslocamento de um trator dentro de uma fazenda fechada à circulação pública, ainda que o condutor não possua habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º alcança as vias terrestres abertas à circulação. Uma área particular fechada ao público não é via aberta. Se o trator sair para a via pública, o Código passa a valer.",
-  "pegadinha": "A falta de habilitação desvia a atenção do ponto principal: o lugar.",
-  "conhecimento": "O CTB rege o trânsito nas vias terrestres abertas à circulação (art. 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-08",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de duas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Em local não sinalizado em que se cruzam duas rodovias, a preferência de passagem é do veículo que vier pela direita do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A preferência da rodovia só vale quando apenas um dos fluxos vem de rodovia. Se os dois vêm de rodovia, sobra a regra geral: passa quem vem pela direita (art. 29, III, c).",
-  "pegadinha": "Parar na ideia de que rodovia sempre tem preferência.",
-  "conhecimento": "Dois fluxos de rodovia: vale a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-09",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "serviço de utilidade pública",
-  "dificuldade": 5,
-  "enunciado": "Os veículos prestadores de serviços de utilidade pública, quando em atendimento na via e devidamente sinalizados, gozam de livre parada e estacionamento e de prioridade de passagem nos cruzamentos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, VIII, dá a esses veículos só a livre parada e o livre estacionamento no local do serviço. A prioridade de passagem é dos veículos de emergência, como ambulância e viatura em urgência.",
-  "pegadinha": "Um benefício verdadeiro é somado a outro, que é de veículos diferentes.",
-  "conhecimento": "Utilidade pública: livre parada e estacionamento. Emergência: também prioridade de passagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-10",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "prudência especial",
-  "dificuldade": 5,
-  "enunciado": "Ao aproximar-se de qualquer tipo de cruzamento, inclusive o sinalizado a seu favor, o condutor deve transitar em velocidade moderada, de forma que possa deter o veículo com segurança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44 fala em qualquer tipo de cruzamento. O dever de prudência especial vale também para quem tem a preferência, pois pode ser preciso parar para pedestre ou veículo.",
-  "pegadinha": "A palavra “qualquer” leva a marcar Errado, mas está na lei.",
-  "conhecimento": "Prudência especial e velocidade moderada em qualquer tipo de cruzamento (art. 44).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-11",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "saída de lote lindeiro",
-  "dificuldade": 5,
-  "enunciado": "João sai da garagem de casa e ingressa na rua no momento em que um automóvel se aproxima pela esquerda dele. Como João vem pela direita do outro condutor, a preferência de passagem é de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem entra na via vindo de um lote lindeiro deve dar preferência aos veículos e pedestres que já transitam por ela (art. 36). A regra da direita vale para o cruzamento de vias, e não para a saída de garagem.",
-  "pegadinha": "Aplicar a regra da direita a quem nem estava na via.",
-  "conhecimento": "Quem sai de lote lindeiro dá preferência a quem já está na via (art. 36).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-12",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "infração por não dar preferência",
-  "dificuldade": 5,
-  "enunciado": "Deixar de dar preferência ao veículo que vem da direita, em interseção não sinalizada, é infração da mesma natureza que a cometida por quem desrespeita a placa “dê a preferência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 215 reúne as duas situações e prevê, para ambas, infração grave e multa. Não é preciso haver placa para existir a infração.",
-  "pegadinha": "Achar que sem placa a falta é mais leve.",
-  "conhecimento": "Deixar de dar preferência (art. 215): infração grave, com ou sem placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-13",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "mudança de direção",
-  "dificuldade": 5,
-  "enunciado": "Durante a conversão, o condutor deve ceder passagem aos pedestres e ciclistas e aos veículos que transitem em sentido contrário pela pista da via da qual vai sair.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 38, parágrafo único. Quem muda de direção corta o caminho dos outros. Por isso espera os que seguem em sentido contrário, os pedestres e os ciclistas.",
-  "pegadinha": "Esquecer que o ciclista também está na regra.",
-  "conhecimento": "Quem converte cede passagem a pedestres, ciclistas e veículos em sentido contrário (art. 38, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-14",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "conversão à direita com sinal vermelho",
-  "dificuldade": 5,
-  "enunciado": "Diante do semáforo vermelho, a conversão à direita é permitida somente onde houver sinalização indicativa que a autorize, mantidos os deveres de prudência e de respeito à travessia de pedestres.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44-A criou essa permissão, mas só onde uma placa autoriza. Mesmo assim, o condutor continua obrigado a cumprir os arts. 44, 45 e 70, que tratam de prudência, de não bloquear o cruzamento e de pedestres.",
-  "pegadinha": "Entender que a permissão vale em todo semáforo.",
-  "conhecimento": "Direita livre no vermelho só com sinalização que permita (art. 44-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-15",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "semáforo apagado",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento de duas vias arteriais com o semáforo apagado por falta de energia e sem outra sinalização, comete infração média o condutor que não dá passagem ao veículo que vem pela direita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com o semáforo apagado, a interseção fica não sinalizada e vale a preferência de quem vem pela direita. Não respeitá-la é infração grave, e não média (art. 215, I, b).",
-  "pegadinha": "A conduta está certa; o erro está só na natureza da infração.",
-  "conhecimento": "Não dar preferência a quem vem da direita em local não sinalizado: infração grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-16",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "veículos sobre trilhos",
-  "dificuldade": 5,
-  "enunciado": "A preferência de passagem dos veículos que se deslocam sobre trilhos é absoluta e prescinde da observância das normas de circulação por parte de seus condutores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, XII, dá preferência aos veículos sobre trilhos, mas respeitadas as normas de circulação. A preferência existe; o caráter absoluto, não.",
-  "pegadinha": "Só a palavra “absoluta” e o seu complemento tornam o item errado.",
-  "conhecimento": "Veículo sobre trilhos: preferência, respeitadas as normas de circulação (art. 29, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-17",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "placa contra a regra da direita",
-  "dificuldade": 5,
-  "enunciado": "Na aproximação de um cruzamento, João encontra uma placa “dê a preferência” voltada para a sua via. Se o outro veículo vier pela sua esquerda, a preferência será de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A placa manda João ceder a passagem a quem circula pela outra via, venha da direita ou da esquerda. A regra da direita só vale em local não sinalizado.",
-  "pegadinha": "Continuar aplicando a regra da direita onde já existe placa.",
-  "conhecimento": "Havendo placa, ela prevalece sobre a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-18",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "alcance das regras legais de preferência",
-  "dificuldade": 5,
-  "enunciado": "As regras de preferência fundadas na circulação por rodovia, na circulação em rotatória e na aproximação pela direita aplicam-se somente aos locais não sinalizados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, III, começa exatamente assim: “se aproximarem de local não sinalizado”. Se há semáforo ou placa, é a sinalização que diz quem passa.",
-  "pegadinha": "Desconfiar do “somente”, que aqui é fiel à lei.",
-  "conhecimento": "Art. 29, III: regras para local não sinalizado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-19",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "parada na área do cruzamento",
-  "dificuldade": 5,
-  "enunciado": "O condutor que para o veículo na área do cruzamento de vias, prejudicando a circulação de veículos e pedestres, comete infração grave, sujeita a multa e remoção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Parar na área de cruzamento, prejudicando a circulação, é infração média, punida com multa (art. 182, VII). Não há previsão de remoção para essa parada.",
-  "pegadinha": "Trocar a parada (média) pelo estacionamento, que tem regra mais severa.",
-  "conhecimento": "Parar na área de cruzamento: infração média e multa (art. 182, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-20",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de estradas",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento não sinalizado de duas estradas, tem preferência o veículo que vem pela direita, ainda que o outro circule pela via mais larga e de maior movimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Estrada não é rodovia, e não há rotatória no caso. Resta a regra da direita. Largura e movimento da via não contam para a preferência.",
-  "pegadinha": "Dar preferência à via que “parece” principal.",
-  "conhecimento": "Sem rodovia e sem rotatória, a preferência é de quem vem pela direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-01",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso contra inaptidão permanente",
-  "dificuldade": 5,
-  "enunciado": "Compete ao Cetran julgar o recurso contra decisão do órgão executivo estadual que reconhece a inaptidão permanente do candidato, constatada em exame de aptidão física, mental ou psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 14, V, dá ao Cetran dois grupos de recursos: os contra decisões das Jari e os contra decisões do órgão executivo estadual nos casos de inaptidão permanente. Este segundo não passa pela Jari.",
-  "pegadinha": "Pensar que todo recurso começa na Jari.",
-  "conhecimento": "Inaptidão permanente: o recurso vai ao Cetran (CTB, art. 14, V, b).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "conflito de circunscrição entre municípios",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran, e não ao Cetran, dirimir conflitos sobre circunscrição e competência de trânsito surgidos entre dois municípios do mesmo estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No âmbito dos municípios, quem resolve esse conflito é o Cetran (art. 14, IX). O Contran cuida dos conflitos no âmbito da União, dos estados e do ente distrital.",
-  "pegadinha": "O nome do Contran parece mais importante e atrai o erro.",
-  "conhecimento": "Conflito entre municípios: Cetran (art. 14, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "apoio da Jari",
-  "dificuldade": 5,
-  "enunciado": "A Jari possui regimento próprio, mas recebe apoio administrativo e financeiro do órgão ou entidade de trânsito junto ao qual funciona.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que prevê o art. 16, parágrafo único. Ela julga com regras próprias, embora use a estrutura e o dinheiro do órgão em que está instalada.",
-  "pegadinha": "Supor que ter apoio do órgão tira da Jari o regimento próprio.",
-  "conhecimento": "Jari: regimento próprio e apoio do órgão junto ao qual funciona (art. 16, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "onde se apresenta o recurso",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra a penalidade é interposto diretamente perante a Jari, que deve comunicar a autoridade de trânsito no prazo de dez dias para que se manifeste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O recurso é apresentado à autoridade que aplicou a penalidade. É ela que remete o recurso tempestivo à Jari, em dez dias contados da interposição (art. 285, caput e § 2º).",
-  "pegadinha": "O prazo está certo; o caminho foi invertido.",
-  "conhecimento": "Recurso: entregue à autoridade que puniu, que o envia à Jari em 10 dias (art. 285).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "efeito suspensivo",
-  "dificuldade": 5,
-  "enunciado": "O recurso apresentado à Jari fora do prazo legal é arquivado e não possui efeito suspensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O recurso no prazo suspende os efeitos da penalidade. O intempestivo, isto é, fora do prazo, não tem esse efeito e deve ser arquivado (art. 285, §§ 1º e 5º).",
-  "pegadinha": "Achar que todo recurso suspende a multa.",
-  "conhecimento": "Recurso intempestivo: sem efeito suspensivo e arquivado (art. 285, §§ 1º e 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-06",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "prazo para julgar o recurso",
-  "dificuldade": 5,
-  "enunciado": "A Jari dispõe de doze meses, contados do recebimento do recurso, para julgá-lo, sob pena de prescrição da pretensão punitiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo é de 24 meses, contado do recebimento do recurso pelo órgão julgador (art. 285, § 6º). A consequência está certa: passar do prazo leva à prescrição da pretensão punitiva (art. 289-A).",
-  "pegadinha": "A consequência verdadeira faz aceitar o prazo errado.",
-  "conhecimento": "Jari: 24 meses para julgar; depois, prescrição (arts. 285, § 6º, e 289-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-07",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso pela autoridade",
-  "dificuldade": 5,
-  "enunciado": "Provido pela Jari o recurso do condutor, a autoridade que impôs a penalidade pode recorrer dessa decisão no prazo de trinta dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288, § 1º, permite recurso dos dois lados. Se a Jari nega, recorre o responsável pela infração. Se a Jari aceita o recurso, quem pode recorrer é a autoridade que aplicou a penalidade.",
-  "pegadinha": "Pensar que só o condutor recorre.",
-  "conhecimento": "Decisão da Jari a favor do condutor: a autoridade pode recorrer em 30 dias (art. 288, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-08",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "segunda instância de multa da União",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra decisão da Jari em multa aplicada por órgão da União é julgado pelo Cetran do estado em que a infração foi cometida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando a penalidade é de órgão da União, quem julga é um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (art. 289, I). O Cetran julga as penalidades de órgãos estaduais e municipais.",
-  "pegadinha": "Aplicar a regra dos órgãos estaduais à multa federal.",
-  "conhecimento": "Multa de órgão da União: colegiado especial; de estado ou município: Cetran (art. 289).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-09",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "quem nomeia os membros do Cetran",
-  "dificuldade": 5,
-  "enunciado": "Os membros do Cetran são nomeados pelo Governador do estado, devem ter reconhecida experiência em trânsito e cumprem mandato de dois anos, admitida a recondução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
-  "pegadinha": "Trocar a recondução admitida por recondução vedada.",
-  "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
   "origem": "inedita"
  }
 ];

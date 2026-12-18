@@ -378,4 +378,186 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "pcal21ag",
+    titulo: "PC-AL 2021",
+    subtitulo: "Agente de Polícia · prova de 29/8/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 46}, {"nome": "Conhecimentos específicos", "total": 70}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 4 itens, que ficaram fora: 12, 20, 39 e 48. Depois dos recursos, a banca mudou o gabarito: 70 (de Certo para Errado).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_AL_21",
+    carregar: () =>
+      import("./pcal21ag").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pcal21ag",
+            prova: "PC-AL 2021 — Agente de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "29/08/2021",
+            fonte: "Cebraspe — 2021 — PC-AL — Agente de Polícia — prova de 29/8/2021",
+            cadernos: { comum: "PC_AL_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcal21esc",
+    titulo: "PC-AL 2021",
+    subtitulo: "Escrivão de Polícia · prova de 29/8/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 46}, {"nome": "Conhecimentos específicos", "total": 69}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 5 itens, que ficaram fora: 12, 20, 39, 48 e 75.",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_AL_21",
+    carregar: () =>
+      import("./pcal21esc").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pcal21esc",
+            prova: "PC-AL 2021 — Escrivão de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "29/08/2021",
+            fonte: "Cebraspe — 2021 — PC-AL — Escrivão de Polícia — prova de 29/8/2021",
+            cadernos: { comum: "PC_AL_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcse21ag",
+    titulo: "PC-SE 2021",
+    subtitulo: "Agente de Polícia Judiciária · prova de 19/9/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 0}, {"nome": "Conhecimentos específicos", "total": 65}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 5 itens, que ficaram fora: 31, 35, 58, 94 e 99. Parte do caderno não está mais no site da banca, por isso faltam questões: 1 a 30. Depois dos recursos, a banca mudou o gabarito: 39 (de Certo para Errado); 82 (de Certo para Errado).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_SE_21",
+    carregar: () =>
+      import("./pcse21ag").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pcse21ag",
+            prova: "PC-SE 2021 — Agente de Polícia Judiciária",
+            banca: "Cebraspe",
+            aplicadaEm: "19/09/2021",
+            fonte: "Cebraspe — 2021 — PC-SE — Agente de Polícia Judiciária — prova de 19/9/2021",
+            cadernos: { comum: "PC_SE_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcse21esc",
+    titulo: "PC-SE 2021",
+    subtitulo: "Escrivão de Polícia · prova de 19/9/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 0}, {"nome": "Conhecimentos específicos", "total": 67}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 3 itens, que ficaram fora: 33, 84 e 88. Parte do caderno não está mais no site da banca, por isso faltam questões: 1 a 30. Depois dos recursos, a banca mudou o gabarito: 74 (de Certo para Errado).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_SE_21",
+    carregar: () =>
+      import("./pcse21esc").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pcse21esc",
+            prova: "PC-SE 2021 — Escrivão de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "19/09/2021",
+            fonte: "Cebraspe — 2021 — PC-SE — Escrivão de Polícia — prova de 19/9/2021",
+            cadernos: { comum: "PC_SE_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pmal21of",
+    titulo: "PM-AL 2021",
+    subtitulo: "Oficial Combatente · prova de 15/8/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 48}, {"nome": "Conhecimentos específicos", "total": 63}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 6 itens, que ficaram fora: 5, 40, 53, 59, 65 e 85. Os itens 81, 82 e 84 dependem de figura e também ficaram fora.",
+    pagina: "https://www.cebraspe.org.br/concursos/PM_AL_21",
+    carregar: () =>
+      import("./pmal21of").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pmal21of",
+            prova: "PM-AL 2021 — Oficial Combatente",
+            banca: "Cebraspe",
+            aplicadaEm: "15/08/2021",
+            fonte: "Cebraspe — 2021 — PM-AL — Oficial Combatente — prova de 15/8/2021",
+            cadernos: { comum: "PM_AL_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pmal21sd",
+    titulo: "PM-AL 2021",
+    subtitulo: "Soldado · prova de 15/8/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 48}, {"nome": "Conhecimentos específicos", "total": 63}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 4 itens, que ficaram fora: 2, 28, 62 e 65. Os itens 76 a 80 dependem de figura e também ficaram fora.",
+    pagina: "https://www.cebraspe.org.br/concursos/PM_AL_21",
+    carregar: () =>
+      import("./pmal21sd").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pmal21sd",
+            prova: "PM-AL 2021 — Soldado",
+            banca: "Cebraspe",
+            aplicadaEm: "15/08/2021",
+            fonte: "Cebraspe — 2021 — PM-AL — Soldado — prova de 15/8/2021",
+            cadernos: { comum: "PM_AL_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "seris21",
+    titulo: "Polícia Penal de Alagoas 2021",
+    subtitulo: "Agente Penitenciário · prova de 5/12/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 0}, {"nome": "Conhecimentos complementares", "total": 0}, {"nome": "Conhecimentos específicos", "total": 59}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 2 itens, que ficaram fora: 2 e 118. Parte do caderno não está mais no site da banca, por isso faltam questões: 1 e 3 a 60.",
+    pagina: "https://www.cebraspe.org.br/concursos/SERIS_AL_21",
+    carregar: () =>
+      import("./seris21").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-seris21",
+            prova: "Polícia Penal de Alagoas 2021 — Agente Penitenciário",
+            banca: "Cebraspe",
+            aplicadaEm: "05/12/2021",
+            fonte: "Cebraspe — 2021 — Polícia Penal de Alagoas — Agente Penitenciário — prova de 5/12/2021",
+            cadernos: { comum: "SERIS_AL_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];
