@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_04: QuestaoCurso[] = [
  {
+  "id": "fx-etica-04-02",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Sistema de Gestão da Ética",
+  "subassunto": "Competências do SGEP",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a implementação de políticas públicas e o incremento do desempenho institucional constam entre as competências legais do SGEP.",
+  "enunciado": "No âmbito do Decreto nº 6.029/2007, a atuação do Sistema de Gestão da Ética abrange a contribuição para a implementação de políticas públicas e a articulação de procedimentos voltados ao incremento do desempenho institucional na gestão da ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, parágrafo único, inciso II, do Decreto nº 6.029/2007 estabelece que compete ao sistema contribuir para a implementação de políticas públicas, usando a transparência e o acesso à informação como instrumentos fundamentais. Além disso, o inciso IV prevê a articulação de ações para criar e efetivar procedimentos de incentivo e incremento ao desempenho institucional na gestão da ética pública. As duas atribuições constam expressamente na norma.",
+  "pegadinha": "Misturar termos que parecem próprios de gestão ou governança, como políticas públicas e desempenho institucional, para induzir o candidato a marcar errado.",
+  "conhecimento": "Entre as competências do SGEP estão contribuir para políticas públicas com transparência e articular ações de incentivo e incremento ao desempenho institucional (art. 1º, parágrafo único, II e IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-03",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "CEP e Comissões Setoriais",
+  "subassunto": "Competência para dirimir dúvidas de interpretação",
+  "dificuldade": 5,
+  "raciocinio": "Checar se dirimir dúvidas sobre o Decreto nº 1.171/1994 é exclusividade da CEP ou também compete às comissões setoriais.",
+  "enunciado": "Na qualidade de órgão central do Sistema de Gestão da Ética, compete privativamente à Comissão de Ética Pública dirimir dúvidas acerca da interpretação do Decreto nº 1.171/1994, vedada tal atuação às comissões de ética setoriais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Comissão de Ética Pública de fato tem competência para dirimir dúvidas de interpretação sobre o Código de Ética do Decreto nº 1.171/1994, conforme o art. 4º, inciso III, do Decreto nº 6.029/2007. Contudo, essa atribuição não é exclusiva dela nem proibida às comissões dos órgãos e entidades. O art. 7º, inciso II, alínea “b”, autoriza as comissões setoriais a dirimir dúvidas de interpretação dessas normas e a deliberar sobre casos omissos no âmbito de sua atuação.",
+  "pegadinha": "Iniciar com uma atribuição verdadeira da CEP e acrescentar exclusividade e vedação inexistentes às comissões setoriais.",
+  "conhecimento": "Tanto a CEP (art. 4º, III) quanto as comissões de ética setoriais (art. 7º, II, “b”) têm competência para dirimir dúvidas de interpretação sobre o Decreto nº 1.171/1994.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-04",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Rede de Ética",
+  "subassunto": "Representação dos órgãos e coordenação pela CEP",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem representa os órgãos na Rede de Ética e quem coordena as reuniões dessa rede.",
+  "enunciado": "Os órgãos e entidades do Poder Executivo federal são representados na Rede de Ética pelas respectivas comissões setoriais, reunindo-se os integrantes dessa rede sob a coordenação da Comissão de Ética Pública para cooperação técnica e avaliação da gestão ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 7º, inciso III, do Decreto nº 6.029/2007, cabe a cada comissão de ética representar o respectivo órgão ou entidade na Rede de Ética do Poder Executivo Federal. O art. 9º define que essa rede tem como objetivo promover a cooperação técnica e a avaliação em gestão da ética. Já o parágrafo único do mesmo artigo prevê que os integrantes se reúnem sob a coordenação da Comissão de Ética Pública, pelo menos uma vez por ano.",
+  "pegadinha": "Levar o candidato a duvidar se a representação na Rede de Ética cabe ao dirigente máximo do órgão em vez de sua comissão de ética.",
+  "conhecimento": "As comissões setoriais representam seus órgãos na Rede de Ética, cujas reuniões são coordenadas pela CEP para cooperação técnica e avaliação da gestão ética (arts. 7º, III, e 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-05",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Banco de Sanções Éticas",
+  "subassunto": "Abrangência e finalidade de consulta",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se o banco mantido pela CEP inclui sanções das comissões setoriais e para que serve a consulta.",
+  "enunciado": "O banco de dados de sanções administrado pela Comissão de Ética Pública consolida tanto as penalidades por ela impostas quanto as aplicadas pelas comissões setoriais, servindo à consulta de órgãos federais em nomeações para cargo em comissão ou de alta relevância pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22 do Decreto nº 6.029/2007 determina que a Comissão de Ética Pública manterá um banco de dados com suas próprias sanções e com aquelas aplicadas pelas comissões de ética dos órgãos e entidades. Esse cadastro existe para ser consultado pelos órgãos e entidades da administração pública federal antes de nomeações para cargos em comissão ou de alta relevância pública. Assim, o banco unifica os registros éticos de todo o sistema.",
+  "pegadinha": "Fazer parecer que a CEP só registra sanções aplicadas por ela mesma à alta administração, excluindo as penalidades das comissões setoriais.",
+  "conhecimento": "A CEP mantém o banco de sanções próprias e das comissões setoriais para consulta federal em nomeações para cargo em comissão ou de alta relevância pública (art. 22).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-06",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissões de Ética Setoriais",
+  "subassunto": "Disseminação e capacitação ética no órgão",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o papel da CEP na Rede de Ética da competência das comissões setoriais para ações de capacitação interna.",
+  "enunciado": "Caso a comissão de ética de uma autarquia federal recomende, acompanhe e avalie a oferta de oficina interna sobre ética pública para seus agentes, haverá usurpação de competência, pois o Decreto nº 6.029/2007 reserva exclusivamente à CEP as ações de capacitação ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Não há usurpação de competência na conduta descrita. O art. 7º, inciso II, alínea “d”, do Decreto nº 6.029/2007 atribui expressamente às comissões de ética dos órgãos e entidades a tarefa de recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento sobre ética no âmbito da própria instituição. Embora a CEP promova a capacitação de membros da Rede de Ética, a atuação educativa interna pertence às comissões setoriais.",
+  "pegadinha": "Explorar o papel da CEP na capacitação da Rede de Ética para sugerir, de forma falsa, que a comissão setorial não pode atuar em treinamentos internos.",
+  "conhecimento": "As comissões setoriais têm competência própria para recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento no respectivo órgão ou entidade (art. 7º, II, “d”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-07",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissões de Ética Setoriais",
+  "subassunto": "Alcance das ações de capacitação (ética e disciplina)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o texto do Decreto nº 6.029/2007 inclui tanto ética quanto disciplina nas ações educativas acompanhadas pela comissão setorial.",
+  "enunciado": "Incumbe à comissão de ética setorial recomendar, acompanhar e avaliar, no âmbito do órgão ou entidade a que estiver vinculada, o desenvolvimento de ações voltadas à disseminação, capacitação e treinamento sobre normas de ética e disciplina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A redação reproduz fielmente o art. 7º, inciso II, alínea “d”, do Decreto nº 6.029/2007. A norma inclui tanto as normas de ética quanto as de disciplina nas ações preventivas de disseminação, capacitação e treinamento que a comissão setorial deve recomendar, acompanhar e avaliar. Embora a comissão não aplique penalidades disciplinares estatutárias, o decreto prevê sua atuação educativa sobre ambos os conjuntos de normas.",
+  "pegadinha": "A menção a “disciplina” no fim da frase leva o candidato a achar que houve confusão indevida com a esfera correcional disciplinar.",
+  "conhecimento": "Compete às comissões de ética recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento sobre normas de ética e disciplina no órgão (art. 7º, II, “d”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-08",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissões de Ética Setoriais",
+  "subassunto": "Instância consultiva e instauração de ofício",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem pode consultar a comissão setorial e se ela depende de denúncia para iniciar apuração.",
+  "enunciado": "No âmbito do respectivo órgão federal, a comissão de ética setorial atua como instância consultiva tanto de servidores quanto de dirigentes e prescinde de denúncia formal para apurar conduta em desacordo com as normas éticas, podendo agir de ofício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º, inciso I, do Decreto nº 6.029/2007 define que a comissão de ética atua como instância consultiva de dirigentes e servidores dentro do órgão ou entidade a que pertence. Além disso, o art. 7º, inciso II, alínea “c”, autoriza a apuração de infrações éticas mediante denúncia ou de ofício. Isso significa que a comissão não precisa aguardar provocação externa quando toma ciência de possível falta ética.",
+  "pegadinha": "Induzir o candidato a pensar que dirigentes consultam apenas a CEP ou que a apuração ética exigiria sempre denúncia prévia.",
+  "conhecimento": "A comissão de ética setorial é instância consultiva de dirigentes e servidores do órgão e pode apurar infrações mediante denúncia ou de ofício (art. 7º, I e II, “c”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-09",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Princípios dos Trabalhos Éticos",
+  "subassunto": "Proteção à honra do investigado e reserva da identidade do denunciante",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a reserva da identidade do denunciante é imposta em qualquer caso ou depende da vontade dele.",
+  "enunciado": "Os trabalhos das comissões de ética do Poder Executivo federal regem-se pela proteção à honra e à imagem do investigado e impõem a manutenção da identidade do denunciante sob reserva obrigatória, independentemente da manifestação de vontade deste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proteção à honra e à imagem da pessoa investigada é de fato um dos princípios previstos no art. 10, inciso I, do Decreto nº 6.029/2007. Porém, o inciso II do mesmo artigo estabelece que a identidade do denunciante será mantida sob reserva apenas se ele assim o desejar. Portanto, o sigilo da identidade é uma garantia facultada ao denunciante, e não uma imposição que desconsidere sua vontade.",
+  "pegadinha": "Misturar um princípio verdadeiro no início com a transformação da reserva facultativa da identidade do denunciante em regra obrigatória.",
+  "conhecimento": "A proteção à identidade do denunciante deve ser mantida sob reserva somente se este assim o desejar (art. 10, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-10",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Responsabilização Ética",
+  "subassunto": "Censura ética e limites punitivos da comissão setorial",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se a comissão de ética setorial pode aplicar penalidade disciplinar de suspensão em caso de falta grave ou reincidência.",
+  "enunciado": "Concluída a apuração de denúncia contra servidor federal por violação grave ao código de ética profissional, a comissão de ética setorial, além de aplicar censura ética, detém competência para impor diretamente a penalidade de suspensão em caso de reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A penalidade aplicável pela comissão de ética ao servidor público pelo descumprimento do código de ética profissional é a censura, conforme o inciso XXII do anexo do Decreto nº 1.171/1994. Quando a conduta configurar possível transgressão disciplinar, o art. 12, § 5º, inciso II, do Decreto nº 6.029/2007 determina que a comissão encaminhe o caso à Controladoria-Geral da União ou à unidade do Sistema de Correição. Mesmo diante de falta grave ou reincidência, a comissão de ética não tem poder para aplicar suspensão.",
+  "pegadinha": "Inserir a hipótese de falta grave e reincidência para tornar aceitável o agravamento da censura para suspensão pela própria comissão.",
+  "conhecimento": "A comissão de ética aplica a pena de censura e encaminha eventuais infrações disciplinares ao órgão correcional competente, sem poder impor suspensão (Decreto nº 1.171/1994, XXII; Decreto nº 6.029/2007, art. 12, § 5º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-11",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Decreto nº 6.029/2007 e Decreto nº 1.171/1994",
+  "subassunto": "Integração normativa e preservação das comissões setoriais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o Decreto nº 6.029/2007 revogou as comissões do Decreto nº 1.171/1994 ou as incorporou ao SGEP.",
+  "enunciado": "Com a instituição do Sistema de Gestão da Ética do Poder Executivo Federal, o Decreto nº 6.029/2007 revogou as comissões de ética previstas no Decreto nº 1.171/1994, substituindo-as por colegiados subordinados diretamente à Comissão de Ética Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 6.029/2007 não revogou o Decreto nº 1.171/1994 nem extinguiu suas comissões de ética. Pelo contrário, o art. 2º, inciso II, incorporou expressamente essas comissões ao Sistema de Gestão da Ética do Poder Executivo Federal, e o art. 7º, inciso II, incumbiu-as de aplicar o código de 1994. Os dois decretos atuam de forma complementar, sob coordenação sistêmica da CEP, sem transformar as comissões setoriais em órgãos diretamente subordinados a ela.",
+  "pegadinha": "Usar a ideia de norma mais recente e órgão central para sugerir revogação das comissões de 1994 e subordinação hierárquica direta à CEP.",
+  "conhecimento": "O Decreto nº 6.029/2007 integra e complementa o Decreto nº 1.171/1994, mantendo as comissões de ética dos órgãos como componentes do SGEP (arts. 2º, II, e 7º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-04-12",
+  "materia": "etica",
+  "aula": "etica-03",
+  "topico": "Comissão de Ética Pública",
+  "subassunto": "Coordenação, avaliação e supervisão do SGEP",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a coordenação do SGEP pela CEP limita-se ao Executivo federal e inclui orientar o funcionamento das comissões setoriais.",
+  "enunciado": "A competência da Comissão de Ética Pública para coordenar, avaliar e supervisionar o Sistema de Gestão da Ética circunscreve-se exclusivamente ao âmbito do Poder Executivo federal, abrangendo a expedição de orientações sobre o funcionamento das comissões setoriais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos dos arts. 1º e 4º, inciso IV, do Decreto nº 6.029/2007, cabe à Comissão de Ética Pública coordenar, avaliar e supervisionar o Sistema de Gestão da Ética do Poder Executivo Federal, sem alcance sobre outros Poderes ou entes federativos. Dentro desse papel de coordenação e supervisão sistêmica, a CEP expede orientações voltadas ao funcionamento das comissões de ética setoriais e aos procedimentos de apuração ética. A restrição de âmbito e a atribuição orientadora estão corretas.",
+  "pegadinha": "Empregar o advérbio “exclusivamente” em uma afirmação correta para testar quem descarta automaticamente termos restritivos.",
+  "conhecimento": "A CEP coordena, avalia e supervisiona o SGEP apenas no Poder Executivo federal, orientando o funcionamento das comissões setoriais (arts. 1º e 4º, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-01",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Origem histórica e acepções de ethos",
+  "subassunto": "Aproximação ontológica de ethos como morada do ser",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o campo filosófico associado a “morada do ser”: ontológico (estudo do ser), e não deontológico (estudo do dever).",
+  "enunciado": "Na Antiguidade Clássica, os termos que deram origem à ética e à moral eram empregados como sinônimos, mas a acepção posterior de ethos como “morada do ser” desloca a análise do plano meramente normativo para o campo deontológico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na Antiguidade Clássica, ética e moral realmente eram usadas como sinônimos ligados aos costumes. Porém, interpretar ethos como “morada do ser” aproxima a ética do campo ontológico, que estuda a existência e o modo de ser humano. Já o campo deontológico trata dos deveres e obrigações, não do ser.",
+  "pegadinha": "Troca o campo ontológico (modo de ser) pelo campo deontológico (dever), que tem grafia parecida e também pertence ao estudo da ética.",
+  "conhecimento": "A leitura de ethos como “morada do ser” confere dimensão existencial e ontológica à ética, diferenciando-se da deontologia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-02",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Campo de estudo da ética",
+  "subassunto": "Antropocentrismo, ética ambiental e responsabilidade de algoritmos",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir objeto de proteção (natureza e animais) de sujeito ético (exclusivamente humano, dotado de liberdade, consciência e responsabilidade).",
+  "enunciado": "Ainda que a ética ambiental amplie a consideração moral para abranger animais e ecossistemas, o juízo ético permanece exclusivamente antropocêntrico, de modo que somente o ser humano — e jamais algoritmos autônomos — figura como sujeito de responsabilidade ética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ética ambiental inclui animais e a natureza como objetos de cuidado, mas quem decide e julga continua sendo apenas o ser humano. Agir de forma ética exige liberdade de escolha, consciência do ato e responsabilidade pelas consequências. Como algoritmos apenas processam dados sem consciência nem liberdade real, quem responde pelas falhas de um sistema é sempre uma pessoa.",
+  "pegadinha": "Usa termos restritivos como “exclusivamente”, “somente” e “jamais” em uma afirmação verdadeira e testa se o aluno confunde proteção ambiental com perda do antropocentrismo.",
+  "conhecimento": "A ética é exclusivamente humana e antropocêntrica: existe ética sobre animais e máquinas, mas nunca responsabilidade ética autônoma deles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-03",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ramos da ética e metaética",
+  "subassunto": "Ética normativa, metaética e motivação internalista × externalista",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem associa a motivação ética a fatores externos: são os externalistas, enquanto os internalistas entendem que reconhecer o dever já motiva.",
+  "enunciado": "Enquanto a ética normativa assume postura prescritiva ao formular critérios de conduta, a metaética investiga o sentido e a objetividade dos juízos morais, cabendo à vertente internalista sustentar que a motivação para agir eticamente depende de sanções e pressões externas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As definições iniciais de ética normativa e de metaética estão adequadas, mas a parte final inverte as correntes sobre motivação. Para a visão internalista, o simples reconhecimento do dever moral já é capaz de motivar a pessoa a agir bem. Quem defende que a conduta ética depende de sanções, pressões e fatores de fora é a visão externalista.",
+  "pegadinha": "Apresenta duas definições verdadeiras no início para baixar a guarda e troca “externalista” por “internalista” apenas na cláusula final.",
+  "conhecimento": "Na metaética, o internalismo vincula a motivação ao próprio reconhecimento do dever, ao passo que o externalismo a condiciona a estímulos e sanções externos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-04",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética formal do dever",
+  "subassunto": "Imperativo categórico × imperativos hipotéticos (normas pragmáticas)",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que toda norma voltada a um fim desejado, inclusive a felicidade (prudência/pragmática), é imperativo hipotético, e não categórico.",
+  "enunciado": "Na ética formal do dever, o imperativo categórico impõe obrigação incondicional e a priori que independe das consequências da ação, ao passo que as normas pragmáticas orientadas à busca da felicidade enquadram-se como imperativos hipotéticos, e não categóricos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O imperativo categórico manda agir por dever puro, sem depender de desejos, experiência prévia ou resultados práticos. Já o imperativo hipotético segue a forma condicional “se você quer tal resultado, deve fazer isso” e divide-se em regras técnicas (habilidades) e regras pragmáticas (prudência). Mesmo buscando algo desejado por quase todos, como a felicidade, a norma pragmática continua condicional e, por isso, hipotética.",
+  "pegadinha": "Induz a pensar que a busca universal pela felicidade tornaria as normas pragmáticas um imperativo categórico.",
+  "conhecimento": "As normas técnicas e as normas pragmáticas (de prudência) são espécies de imperativo hipotético, pois condicionam a ação a um objetivo desejado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-05",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Utilitarismo e princípio do menor mal",
+  "subassunto": "Incompatibilidade entre utilitarismo e direitos naturais invioláveis",
+  "dificuldade": 5,
+  "raciocinio": "Separar utilitarismo (maximização do bem-estar coletivo, que admite sacrifício individual) de jusnaturalismo (direitos naturais invioláveis).",
+  "enunciado": "O princípio do menor mal guarda afinidade com a ética utilitarista ao indicar a opção menos danosa diante de alternativas todas negativas, sendo que o utilitarismo concilia a maximização do bem-estar coletivo com a inviolabilidade absoluta dos direitos naturais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o princípio do menor mal aproxima-se do utilitarismo ao buscar reduzir o sofrimento quando todas as saídas geram dano. Entretanto, a ética utilitarista não se apoia nos direitos naturais e chega a rejeitar essa ideia, pois admite sacrificar um interesse individual se isso produzir maior benefício para a maioria. A defesa de direitos inatos e invioláveis pertence ao jusnaturalismo, e não ao utilitarismo.",
+  "pegadinha": "Mistura o cálculo consequencialista do utilitarismo com a tese jusnaturalista dos direitos naturais absolutos.",
+  "conhecimento": "O utilitarismo avalia condutas pelo saldo de bem-estar coletivo e não se fundamenta na inviolabilidade absoluta dos direitos naturais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-06",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Universalismo e relativismo moral",
+  "subassunto": "Relativismo descritivo, relativismo normativo, tolerância e universalismo mínimo",
+  "dificuldade": 5,
+  "raciocinio": "Checar a diferença entre constatar diversidade (descritivo), proibir qualquer julgamento (normativo) e respeitar diferenças com limites básicos (tolerância).",
+  "enunciado": "Enquanto o relativismo descritivo limita-se a constatar a diversidade de códigos morais entre culturas, a tolerância genuína distingue-se do relativismo normativo ao compatibilizar o respeito às diferenças culturais com um núcleo ético mínimo e inegociável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O relativismo descritivo faz apenas uma observação de fato ao mostrar que povos diferentes têm costumes diferentes. Já o relativismo normativo afirma que nenhuma cultura pode criticar os valores de outra, o que abriria espaço para aceitar práticas abusivas. A tolerância verdadeira não aceita tudo sem limite: ela respeita as diferenças desde que não violem um chão ético mínimo ligado à dignidade básica da pessoa humana.",
+  "pegadinha": "Explora a confusão comum entre tolerância e relativismo normativo, além de usar a expressão restritiva “limita-se” em um item verdadeiro.",
+  "conhecimento": "A tolerância genuína articula-se ao universalismo mínimo, diferenciando-se tanto do relativismo normativo irrestrito quanto do etnocentrismo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-07",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética da convicção e ética da responsabilidade",
+  "subassunto": "Caráter teleológico e complementaridade na atuação pública",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se ética da convicção e ética da responsabilidade se excluem ou se complementam na ação pública madura.",
+  "enunciado": "Por ter caráter teleológico e avaliar as consequências previsíveis das decisões sobre a coletividade e as gerações futuras, a ética da responsabilidade é incompatível com a ética da convicção, sendo mutuamente excludentes na condução da atividade pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ética da responsabilidade realmente tem foco nos fins e exige ponderar os impactos futuros das decisões sobre a sociedade. Contudo, na condução madura da atividade pública, ela e a ética da convicção não se excluem, mas se complementam. Os princípios da convicção dão o rumo moral para evitar oportunismo, enquanto a responsabilidade serve de freio para impedir o fanatismo.",
+  "pegadinha": "Transforma a diferença de foco entre convicção e responsabilidade em uma falsa incompatibilidade absoluta (“mutuamente excludentes”).",
+  "conhecimento": "Embora partam de critérios distintos, a ética da convicção e a ética da responsabilidade complementam-se na atuação pública equilibrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-08",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética dos valores (axiológica)",
+  "subassunto": "Objetividade apriorística dos valores e intuição emocional",
+  "dificuldade": 5,
+  "raciocinio": "Recordar os dois pilares da ética axiológica: os valores são objetivos e a priori, mas apreendidos por intuição emocional (subjetivo é só o modo de captá-los).",
+  "enunciado": "Na ética axiológica, os valores constituem essências objetivas e apriorísticas que prescindem da experiência empírica, sendo apreendidos pelo ser humano mediante intuição emocional, e não pela razão pura, restringindo-se a subjetividade apenas ao modo de captá-los.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ética dos valores critica tanto o formalismo racionalista quanto o intelectualismo clássico ao sustentar que valores como o justo e o belo existem por si, de modo objetivo e independente da experiência. Apesar dessa objetividade, o ser humano não os descobre por cálculo puramente racional, mas pela intuição emocional ligada ao sentimento e à estimativa. Assim, o valor em si é objetivo, enquanto apenas a forma de percebê-lo varia de pessoa para pessoa.",
+  "pegadinha": "Parece conter contradição ao juntar “essências objetivas e apriorísticas” com “intuição emocional” e usar “apenas” em um item verdadeiro.",
+  "conhecimento": "A ética axiológica sustenta a objetividade apriorística dos valores e sua apreensão por intuição emocional, limitando a subjetividade à forma de captação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-09",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética filosófica e ética científica",
+  "subassunto": "Relativismo cultural como pressuposto da ética científica",
+  "dificuldade": 5,
+  "raciocinio": "Não inverter os rótulos: quem busca princípios constantes e universais é a ética filosófica; quem adota o relativismo cultural e analisa o contexto é a científica.",
+  "enunciado": "Embora a ética filosófica e a ética científica atuem como abordagens complementares no estudo da moralidade, a ética científica rejeita o relativismo cultural como pressuposto, voltando-se à formulação de princípios constantes e universais independentes do contexto histórico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas abordagens realmente se complementam, mas a frase trocou o papel de cada uma. Quem procura estabelecer princípios constantes, teóricos e universais que guiem a conduta em qualquer época é a ética filosófica. Já a ética científica tem caráter empírico e descritivo, adota o relativismo cultural como ponto de partida e avalia o bem e o mal dentro do contexto social e histórico de cada grupo.",
+  "pegadinha": "Aproveita o senso comum de que “científica” significaria leis universais e inverte as características da ética científica com as da ética filosófica.",
+  "conhecimento": "A ética filosófica busca princípios universais e constantes, ao passo que a ética científica parte do relativismo cultural para explicar a moral em seu contexto histórico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-10",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Ética, Moral e Direito",
+  "subassunto": "Teoria do mínimo ético: círculos concêntricos × círculos secantes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a ressalva ao modelo clássico do mínimo ético: normas jurídicas indiferentes à moral justificam a imagem dos círculos secantes.",
+  "enunciado": "Embora a teoria do mínimo ético associe-se classicamente à imagem de círculos concêntricos com o Direito contido na Moral, a existência de normas jurídicas moralmente neutras, como regras procedimentais de protocolo, justifica o modelo alternativo dos círculos secantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela teoria do mínimo ético, o Direito reúne o núcleo mínimo de moral tornado obrigatório pelo Estado, o que costuma ser desenhado como um círculo menor dentro do círculo maior da Moral. Contudo, há regras legais sem conteúdo moral próprio, como exigências procedimentais de protocolo ou repartição técnica de competências, além de situações em que lei e moral divergem. Por isso, a doutrina também utiliza o desenho de círculos secantes, que compartilham uma área comum, mas mantêm espaços próprios.",
+  "pegadinha": "Testa se o candidato decorou apenas “mínimo ético = círculos concêntricos” e rejeita a ressalva dos círculos secantes por parecer contraditória.",
+  "conhecimento": "A presença de normas jurídicas indiferentes à moral ou em atrito com ela explica a passagem da imagem de círculos concêntricos para a de círculos secantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-11",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Cultura ética organizacional",
+  "subassunto": "Retroalimentação da cultura e distinção entre poder e autoridade",
+  "dificuldade": 5,
+  "raciocinio": "Separar autoridade (posição formal conferida pelo cargo) de poder (capacidade de influenciar, que pode vir do cargo, do conhecimento ou das relações).",
+  "enunciado": "A cultura ética organizacional resulta da retroalimentação entre normas formais e condutas individuais no cotidiano institucional, restringindo-se o abuso de poder no ambiente de trabalho aos agentes investidos de autoridade formal conferida pelo cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A cultura ética de uma instituição realmente se constrói pela interação contínua entre as regras escritas e o comportamento diário das pessoas. O erro está em limitar o abuso de poder a quem ocupa cargo de chefia. Autoridade é a posição formal dada pelo cargo, mas poder é a capacidade de influenciar, que também pode nascer do conhecimento técnico ou das relações pessoais; assim, um colega sem chefia que se vale do domínio exclusivo de um sistema interno para constranger a equipe também pratica abuso de poder.",
+  "pegadinha": "Parte de uma premissa verdadeira sobre cultura organizacional e confunde “poder” com “autoridade formal” no trecho final.",
+  "conhecimento": "Autoridade decorre da posição formal do cargo, enquanto poder abrange qualquer capacidade de influência, inclusive pelo conhecimento técnico ou por relações pessoais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x02-12",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Interiorização das normas morais",
+  "subassunto": "Mera obediência por temor de sanção × adesão ética consciente",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar a intenção subjacente: cumprir a regra só por medo da punição é conformidade/obediência, enquanto aderir após reflexão crítica é interiorização ética.",
+  "enunciado": "Embora dois servidores que observam a mesma vedação funcional — um apenas por temor de sanção e outro por adesão reflexiva ao princípio — exibam condutas externamente idênticas, somente a segunda alcança efetiva dimensão ética, configurando interiorização da norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O que diferencia um ato verdadeiramente ético da simples obediência externa é a motivação que guia a escolha. Cumprir uma regra apenas para evitar punição ou por hábito não questionado representa mera conformidade. A interiorização ocorre quando a pessoa reflete de modo consciente sobre o valor da norma e decide adotá-la por convicção, conferindo efetiva dimensão ética à conduta.",
+  "pegadinha": "Induz a marcar erro por parecer que cumprir a regra já bastaria para haver conduta ética e por empregar os termos restritivos “apenas” e “somente” em item verdadeiro.",
+  "conhecimento": "A interiorização da norma moral exige escolha consciente e reflexão pessoal sobre os princípios, distinguindo-se da mera obediência motivada por temor de sanção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-01",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Natureza e alcance do Decreto nº 1.171/1994",
+  "subassunto": "Natureza híbrida (autônomo e regulamentar) e âmbito de aplicação",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a natureza mista do decreto e verificar se o alcance abrange todos os Poderes da União ou só o Executivo.",
+  "enunciado": "O Decreto nº 1.171/1994 possui natureza mista, atuando como decreto regulamentar ao disciplinar a lealdade institucional já prevista em lei e como decreto autônomo quanto à organização administrativa, alcançando todos os servidores civis da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 1.171/1994 tem realmente caráter híbrido, fundamentado no art. 84, IV e VI, da Constituição Federal, sendo regulamentar no que detalha deveres já previstos na Lei nº 8.112/1990 (como a lealdade institucional) e autônomo quanto à organização administrativa. O erro está no trecho final, porque seu art. 1º restringe a aplicação aos servidores públicos civis do Poder Executivo federal. Assim, o decreto não alcança os servidores civis dos Poderes Legislativo e Judiciário da União.",
+  "pegadinha": "A primeira parte acerta uma classificação doutrinária difícil, escondendo no fim a extensão indevida a todos os Poderes da União.",
+  "conhecimento": "O Decreto nº 1.171/1994 tem natureza mista (regulamentar e autônoma), mas aplica-se exclusivamente aos servidores civis do Poder Executivo federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-02",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissão de Ética",
+  "subassunto": "Composição, mandatos e impedimento do dirigente máximo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem integra o quadro permanente apto a compor a Comissão de Ética e se o dirigente máximo pode ser membro.",
+  "enunciado": "Em órgão do Poder Executivo federal, servidor efetivo designado para cargo em comissão pode compor a Comissão de Ética para mandato não coincidente de três anos, mas é vedado ao dirigente máximo integrar o colegiado, ainda que pertença ao quadro permanente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 2º do Decreto nº 1.171/1994 e pelo art. 5º do Decreto nº 6.029/2007, os três membros titulares e três suplentes da Comissão de Ética são escolhidos no quadro permanente para mandatos não coincidentes de três anos. O servidor efetivo que ocupa cargo em comissão continua pertencendo ao quadro permanente, diferentemente do comissionado sem vínculo efetivo, podendo integrar o colegiado. Já o dirigente máximo não pode ser membro da comissão, mesmo sendo efetivo, pois compete a ele designar os integrantes e dar cumprimento às deliberações.",
+  "pegadinha": "Quem confunde cargo em comissão ocupado por servidor efetivo com comissionado sem vínculo efetivo tende a marcar o item como incorreto.",
+  "conhecimento": "Servidor do quadro permanente em cargo de confiança pode integrar a Comissão de Ética por mandato não coincidente de três anos, vedada a participação do dirigente máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-03",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissão de Ética",
+  "subassunto": "Entidades com atribuições delegadas e autonomia funcional",
+  "dificuldade": 5,
+  "raciocinio": "Checar a obrigatoriedade da comissão em entidades delegatárias e qual órgão dirime dúvidas sobre o Código de Ética.",
+  "enunciado": "A instituição de Comissão de Ética é obrigatória em entidade que exerça atribuições delegadas pelo poder público, mas o colegiado deve submeter dúvidas sobre a aplicação das normas do Código de Ética exclusivamente ao órgão jurídico da própria entidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do inciso XVI do Anexo do Decreto nº 1.171/1994, a criação da Comissão de Ética é obrigatória inclusive em órgãos ou entidades que exerçam atribuições delegadas pelo poder público. Contudo, a comissão atua com autonomia e não depende do órgão jurídico da entidade para interpretar o Código de Ética. Enquanto questões estritamente legais podem ser submetidas ao setor jurídico, dúvidas sobre a aplicação das normas do Código são dirimidas pela Comissão de Ética Pública (CEP), conforme o Decreto nº 6.029/2007.",
+  "pegadinha": "A obrigatoriedade correta para entidades delegatárias mascara a troca de competência entre o órgão jurídico e a Comissão de Ética Pública.",
+  "conhecimento": "Entidades com atribuições delegadas devem instituir Comissão de Ética, e dúvidas sobre a aplicação do Código são dirimidas pela Comissão de Ética Pública, não exclusivamente pelo jurídico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-04",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Moralidade como fator de legalidade e irrenunciabilidade do elemento ético",
+  "dificuldade": 5,
+  "raciocinio": "Checar a relação entre custeio tributário e moralidade no inciso IV e se há exceção ao elemento ético no inciso II.",
+  "enunciado": "Segundo o Decreto nº 1.171/1994, a moralidade administrativa erige-se em fator de legalidade em contrapartida ao custeio tributário da remuneração, inclusive pelo próprio servidor, que jamais pode desprezar o elemento ético de sua conduta, mesmo em casos urgentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso IV do Anexo do Decreto nº 1.171/1994 dispõe que a remuneração do servidor é custeada por tributos pagos direta ou indiretamente por todos, até por ele próprio, exigindo em contrapartida que a moralidade administrativa se integre ao Direito e se erija em fator de legalidade. Além disso, o inciso II determina que o servidor jamais poderá desprezar o elemento ético de sua conduta, decidindo principalmente entre o honesto e o desonesto. Nem mesmo situações de urgência autorizam afastar essa exigência.",
+  "pegadinha": "A palavra “jamais” e a expressão “fator de legalidade” fazem o candidato desconfiar de um item fiel à letra dos incisos II e IV.",
+  "conhecimento": "Pela contrapartida dos tributos pagos por todos, a moralidade integra-se ao Direito como fator de legalidade, sendo o elemento ético sempre irrenunciável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-05",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Esforço pela disciplina, negligência e imprudência",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o que o inciso IX chama de esforço pela disciplina do que o inciso XI classifica como negligência ou imprudência.",
+  "enunciado": "À luz do Decreto nº 1.171/1994, a cortesia, a boa vontade, o cuidado e o tempo dedicados ao serviço público caracterizam o esforço pela disciplina, ao passo que os repetidos erros, o descaso e o acúmulo de desvios configuram negligência, mas não imprudência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz fielmente o inciso IX do Anexo do Decreto nº 1.171/1994, que define o esforço pela disciplina pela cortesia, boa vontade, cuidado e tempo dedicados ao serviço. Porém, o inciso XI estabelece que o servidor deve prestar atenção às ordens legais para evitar conduta negligente e acrescenta que os repetidos erros, o descaso e o acúmulo de desvios caracterizam até mesmo imprudência no desempenho da função pública. Negar a caracterização de imprudência contraria a literalidade do dispositivo.",
+  "pegadinha": "Pelo senso comum jurídico, descaso parece apenas negligência, mas o inciso XI enquadra expressamente o acúmulo de desvios como imprudência.",
+  "conhecimento": "No Decreto nº 1.171/1994, a atenção às ordens legais evita negligência, e os repetidos erros, o descaso e o acúmulo de desvios caracterizam até mesmo imprudência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-06",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Regras deontológicas",
+  "subassunto": "Ordens legais e ausência injustificada ao trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que o dever de obediência alcança apenas ordens legais e que toda ausência injustificada desmoraliza o serviço.",
+  "enunciado": "Pelo Decreto nº 1.171/1994, a obediência devida às determinações superiores restringe-se às ordens legais, e qualquer ausência injustificada do servidor ao local de trabalho constitui fator de desmoralização do serviço público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XI do Anexo do Decreto nº 1.171/1994 exige atenção às ordens legais dos superiores, o que se harmoniza com o art. 116, IV, da Lei nº 8.112/1990 ao excetuar ordens manifestamente ilegais. Já o inciso XII prevê de forma categórica que toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, conduzindo quase sempre à desordem nas relações humanas. Não se exige habitualidade para que a ausência injustificada tenha esse efeito ético.",
+  "pegadinha": "Os termos restritivos e absolutos “restringe-se” e “qualquer” levam muitos candidatos a suspeitar de erro, mas refletem exatamente os incisos XI e XII.",
+  "conhecimento": "O dever ético limita-se às ordens legais dos superiores, e toda ausência injustificada do local de trabalho é fator de desmoralização do serviço público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-07",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Prestação de contas e escolha mais vantajosa para o bem comum",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o destinatário da escolha mais vantajosa no inciso XIV, alínea c, além da vedação de retardar prestação de contas.",
+  "enunciado": "Conforme os deveres fundamentais do Decreto nº 1.171/1994, é vedado ao servidor retardar qualquer prestação de contas relativa à gestão a seu cargo, devendo sempre escolher, diante de duas opções, a mais vantajosa para a administração pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A alínea d do inciso XIV do Anexo do Decreto nº 1.171/1994 de fato impõe jamais retardar qualquer prestação de contas, condição essencial da gestão dos bens, direitos e serviços da coletividade. O erro está no trecho final, pois a alínea c determina que, diante de duas opções, o servidor deve escolher sempre a melhor e a mais vantajosa para o bem comum, e não para a administração pública. O interesse da coletividade prevalece sobre eventual conveniência restrita do aparato estatal.",
+  "pegadinha": "Trocar “bem comum” por “administração pública” soa natural ao leigo, mas contraria a redação expressa do inciso XIV, c.",
+  "conhecimento": "Entre duas opções, o servidor deve escolher sempre a melhor e mais vantajosa para o bem comum, nunca apenas para a administração pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-08",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Direito de greve e moderação nas prerrogativas funcionais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a greve é admitida com limites específicos no inciso XIV, j, e o grau de moderação exigido no inciso XIV, t.",
+  "enunciado": "A adesão a movimento grevista não caracteriza, por si só, infração ao Decreto nº 1.171/1994, desde que o servidor zele pelas exigências específicas da defesa da vida e da segurança coletiva, exercendo sempre com estrita moderação suas prerrogativas funcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O exercício do direito de greve não é considerado antiético pelo Decreto nº 1.171/1994, desde que o servidor cumpra o dever do inciso XIV, j, de zelar pelas exigências específicas da defesa da vida e da segurança coletiva. De igual modo, o inciso XIV, t, determina que o servidor exerça com estrita moderação as prerrogativas funcionais que lhe sejam atribuídas, sem contrariar os legítimos interesses dos usuários e jurisdicionados administrativos. Ambas as exigências constam expressamente na Seção II do Código.",
+  "pegadinha": "A palavra “sempre” e a permissão de greve no Código de Ética costumam induzir o candidato a marcar o item como incorreto.",
+  "conhecimento": "A greve é compatível com o Código de Ética se preservadas a defesa da vida e a segurança coletiva, devendo o servidor exercer suas prerrogativas com estrita moderação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-09",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Principais deveres do servidor público",
+  "subassunto": "Atualização normativa, fiscalização e divulgação do Código",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem tem o dever de divulgar a existência do Código de Ética aos integrantes da classe no inciso XIV, v.",
+  "enunciado": "Compete ao servidor manter-se atualizado com a legislação pertinente ao órgão e facilitar a fiscalização de seus atos por quem de direito, cabendo exclusivamente à Comissão de Ética, e não ao próprio servidor, divulgar a existência do Código aos integrantes de sua classe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As alíneas q e s do inciso XIV do Anexo do Decreto nº 1.171/1994 realmente impõem ao servidor manter-se atualizado com as instruções, normas de serviço e legislação do órgão e facilitar a fiscalização de todos os atos ou serviços por quem de direito. Contudo, a alínea v do mesmo inciso também atribui ao próprio servidor o dever fundamental de divulgar e informar a todos os integrantes de sua classe sobre a existência do Código de Ética, estimulando seu integral cumprimento. Essa tarefa, portanto, não é exclusiva da Comissão de Ética.",
+  "pegadinha": "Atribuir a divulgação do Código apenas à Comissão de Ética parece lógico institucionalmente, mas contraria o dever expresso do servidor no inciso XIV, v.",
+  "conhecimento": "Além de atualizar-se e facilitar a fiscalização, o próprio servidor tem o dever fundamental de divulgar o Código de Ética à sua classe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-10",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações ao servidor público",
+  "subassunto": "Uso do cargo para favorecimento e desvio de servidor para interesse particular",
+  "dificuldade": 5,
+  "raciocinio": "Analisar se as vedações do inciso XV, alíneas a e j, dependem da ocorrência de prejuízo ao erário ou ao serviço.",
+  "enunciado": "Caso uma chefia utilize suas influências funcionais para obter favorecimento a terceiro ou desvie subordinado para resolver assunto particular, a conduta prescinde de reprovação ética se não causar prejuízo ao erário nem ao andamento normal do setor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso XV do Anexo do Decreto nº 1.171/1994 veda expressamente usar o cargo, posição ou influências para obter qualquer favorecimento para si ou para outrem (alínea a), bem como desviar servidor público para atendimento a interesse particular (alínea j). Nenhuma dessas proibições exige prejuízo efetivo ao erário, a terceiros ou à rotina do setor para caracterizar falta ética. Mesmo sem dano material ou atraso no expediente, a conduta continua sujeita à reprovação ética.",
+  "pegadinha": "O termo “prescinde” (dispensa) somado à ausência de prejuízo financeiro tenta legitimar duas condutas vedadas de forma objetiva.",
+  "conhecimento": "Usar influências do cargo para favorecer terceiros e desviar servidor para interesse particular violam o Código de Ética independentemente de prejuízo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-11",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações ao servidor público",
+  "subassunto": "Tentativa de iludir usuário e interferência de simpatias pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a mera tentativa de iludir usuário já é vedada no inciso XV, i, e se simpatias pessoais também são vedadas no inciso XV, f.",
+  "enunciado": "Viola as vedações do Decreto nº 1.171/1994 o servidor que apenas tenta iludir usuário do serviço público, ainda que sem êxito, bem como aquele que permite que simpatias pessoais interfiram no trato com colegas hierarquicamente superiores ou inferiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XV, alínea i, do Anexo do Decreto nº 1.171/1994 proíbe iludir ou tentar iludir qualquer pessoa que necessite de atendimento em serviços públicos, punindo também a conduta tentada sem resultado. Além disso, a alínea f veda permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses pessoais interfiram no trato com o público, jurisdicionados ou colegas superiores ou inferiores. A imparcialidade proíbe tanto a hostilidade quanto o favorecimento movido por simpatia.",
+  "pegadinha": "A palavra “apenas” na tentativa sem êxito e a menção a “simpatias” (algo aparentemente positivo) levam o candidato desatento a julgar o item errado.",
+  "conhecimento": "O Código de Ética veda tanto tentar iludir usuário quanto permitir que simpatias ou antipatias pessoais interfiram nas relações funcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x03-12",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações ao servidor público",
+  "subassunto": "Sugestão de vantagem para influenciar outro servidor e empreendimento duvidoso",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar no inciso XV, g e p, se sugerir vantagem para familiar visando influenciar colega e ligar-se a empreendimento duvidoso violam o Código.",
+  "enunciado": "Incorre em vedação do Decreto nº 1.171/1994 o servidor que sugere vantagem de qualquer espécie para familiar seu a fim de influenciar outro servidor, assim como o que liga seu nome a empreendimento de cunho duvidoso, ainda que a atividade exercida seja lícita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A alínea g do inciso XV do Anexo do Decreto nº 1.171/1994 veda pleitear, solicitar, provocar, sugerir ou receber qualquer tipo de vantagem, para si, familiares ou terceiros, tanto para cumprir sua missão quanto para influenciar outro servidor para o mesmo fim. Já a alínea p proíbe exercer atividade profissional aética ou ligar o próprio nome a empreendimentos de cunho duvidoso. Mesmo que a atividade paralela não seja ilegal, a incompatibilidade com o interesse público e o caráter duvidoso configuram infração ética.",
+  "pegadinha": "A ausência de recebimento efetivo e a licitude da atividade paralela funcionam como iscas para fazer o candidato descartar a falta ética.",
+  "conhecimento": "É vedado ao servidor sugerir vantagem a familiar para influenciar colega e ligar seu nome a empreendimento duvidoso, ainda que a atividade seja lícita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-01",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Natureza jurídica do CCAAF",
+  "subassunto": "Compromisso moral e desvinculação de violação legal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o descumprimento do Código exige violação simultânea de lei para que a CEP aplique advertência ou censura ética.",
+  "enunciado": "O Código de Conduta da Alta Administração Federal configura compromisso moral com o Chefe de Governo, cuja transgressão pressupõe violação simultânea de norma legal para legitimar a aplicação de advertência ou censura ética pela CEP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Exposição de Motivos nº 37/2000 define o Código como um compromisso moral das altas autoridades com o Chefe de Governo, criado justamente para tratar desvios na zona cinzenta entre o interesse público e o privado. Por isso, a transgressão das suas regras não implica necessariamente violação de lei, mas descumprimento de padrões éticos qualitativos. Em consequência, a CEP pode aplicar as punições de caráter político previstas no art. 17, que são advertência e censura ética, mesmo sem infração legal simultânea.",
+  "pegadinha": "Misturar a natureza real de compromisso moral com a falsa exigência de ilegalidade simultânea para punir eticamente.",
+  "conhecimento": "A transgressão ao CCAAF independe de violação de norma legal e acarreta sanções de caráter político pela CEP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-02",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Finalidades e padrões éticos",
+  "subassunto": "Alcance às atividades privadas e preservação da reputação do gestor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os padrões éticos do art. 3º alcançam a vida privada e se proteger a imagem do gestor ético consta expressamente no art. 1º.",
+  "enunciado": "Os padrões de integridade, moralidade, clareza de posições e decoro do Código de Conduta da Alta Administração Federal estendem-se à relação entre atividades públicas e privadas, sendo finalidade expressa do normativo preservar a reputação do gestor que o observa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º do Código exige integridade, moralidade, clareza de posições e decoro no exercício das funções, mas seu parágrafo único estende esses padrões à relação entre atividades públicas e privadas para prevenir conflitos de interesses. Além disso, o art. 1º, inciso III, estabelece expressamente como finalidade preservar a imagem e a reputação do administrador público que cumpre as normas éticas. Assim, o Código funciona também como fator de segurança para o gestor honesto.",
+  "pegadinha": "Fazer parecer estranho que um código de conduta tenha como finalidade expressa proteger a própria reputação do administrador.",
+  "conhecimento": "Os padrões do art. 3º alcançam a interface público-privada e o art. 1º, III, inclui a proteção da imagem do gestor ético.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-03",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Conflito de interesses",
+  "subassunto": "Dispensa de dano patrimonial e de vantagem (trabalho voluntário)",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a Lei nº 12.813/2013 exige prejuízo ao erário ou remuneração para configurar conflito de interesses.",
+  "enunciado": "Dirigente federal que preste trabalho voluntário em entidade sem fins lucrativos do terceiro setor pode incorrer em conflito de interesses nos termos da Lei nº 12.813/2013, cuja caracterização independe de lesão ao patrimônio público ou de recebimento de qualquer vantagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 3º, inciso I, da Lei nº 12.813/2013, o conflito de interesses ocorre no confronto entre interesses públicos e privados capaz de comprometer o interesse coletivo ou influenciar de modo impróprio a função pública. O art. 4º, § 2º, da mesma lei determina que essa caracterização independe de lesão ao patrimônio público ou do recebimento de qualquer vantagem ou ganho pelo agente ou por terceiro. Por isso, até mesmo atividade voluntária sem fins lucrativos no terceiro setor precisa ser avaliada quanto ao risco de conflito.",
+  "pegadinha": "Induzir o candidato a achar que trabalho voluntário sem lucro nem prejuízo financeiro nunca pode gerar conflito de interesses.",
+  "conhecimento": "Na Lei nº 12.813/2013, o conflito de interesses prescinde de dano ao erário e de vantagem econômica, alcançando trabalho voluntário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-04",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Gestão patrimonial e sigilo",
+  "subassunto": "Comunicação imediata à CEP e abertura de envelope lacrado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem tem competência para determinar a abertura do envelope lacrado com informações patrimoniais da autoridade.",
+  "enunciado": "Alteração patrimonial relevante decorrente de transferência de bens a parente na linha colateral deve ser imediatamente comunicada à CEP, ficando o registro em envelope lacrado cuja abertura pode ser determinada pela Comissão ou pelo superior hierárquico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, inciso I, alínea a, do Código obriga a autoridade a comunicar imediatamente à CEP alterações relevantes no patrimônio, inclusive transferências de bens a cônjuge, ascendente, descendente ou parente na linha colateral. Contudo, para proteger o sigilo dessas informações, o art. 5º, § 4º, dispõe que o envelope lacrado somente poderá ser aberto por determinação da própria Comissão. O superior hierárquico da autoridade não tem poder para ordenar essa abertura.",
+  "pegadinha": "Acertar toda a regra sobre transferência a parente colateral e inserir o superior hierárquico no final como legitimado a abrir o envelope.",
+  "conhecimento": "O envelope lacrado com dados patrimoniais enviados à CEP somente pode ser aberto por determinação da própria Comissão (art. 5º, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-05",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Vedações patrimoniais",
+  "subassunto": "Investimentos com informação privilegiada e ressalva da CEP",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a vedação a investimentos especulativos com informação privilegiada admite exceção especificada pela CEP.",
+  "enunciado": "É vedado à autoridade pública investir em bens cujo valor possa ser afetado por política governamental sobre a qual detenha informação privilegiada em razão do cargo, inclusive em contratos futuros e moedas para fim especulativo, ressalvadas modalidades especificadas pela CEP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, § 1º, do Código proíbe investir em bens cujo valor ou cotação possa ser afetado por decisão ou política governamental sobre a qual a autoridade possua informações privilegiadas em razão do cargo ou função. A vedação alcança expressamente renda variável, commodities, contratos futuros e moedas para fim especulativo. Ainda assim, o próprio dispositivo traz exceção no final, ressalvando as aplicações em modalidades de investimento que a CEP venha a especificar.",
+  "pegadinha": "Fazer a exceção final parecer falsa por contrariar a intuição de que nenhuma aplicação seria permitida nessa hipótese.",
+  "conhecimento": "O art. 5º, § 1º, veda investimentos afetados por informação privilegiada, mas ressalva modalidades especificadas pela CEP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-06",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Atividades paralelas",
+  "subassunto": "Exercício não remunerado de encargo de mandatário",
+  "dificuldade": 5,
+  "raciocinio": "Analisar se a gratuidade basta para liberar o encargo de mandatário quando envolve atos de comércio.",
+  "enunciado": "João, diretor de sociedade de economia mista federal, aceitou atuar, sem remuneração, como mandatário para a prática de atos de comércio em favor de familiar. Pelo Código de Conduta da Alta Administração Federal, a conduta é lícita em razão da gratuidade do encargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como diretor de sociedade de economia mista federal, João está sujeito ao Código por força do art. 2º, inciso III. Embora o art. 8º permita à autoridade o exercício não remunerado de encargo de mandatário, essa permissão exige um segundo requisito: o encargo não pode implicar a prática de atos de comércio nem outros atos incompatíveis com o cargo ou função. Logo, a gratuidade não torna lícita a prática de atos de comércio.",
+  "pegadinha": "Apoiar a falsa licitude na gratuidade do mandato, escondendo a proibição expressa à prática de atos de comércio.",
+  "conhecimento": "O encargo não remunerado de mandatário só é permitido se não envolver atos de comércio ou incompatíveis com o cargo (art. 8º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-07",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Relacionamento entre autoridades",
+  "subassunto": "Impedimento em colegiado e vedação de opinar sobre mérito futuro",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra sobre área de competência da proibição absoluta de opinar publicamente sobre mérito de decisão futura.",
+  "enunciado": "Pelo Código de Conduta da Alta Administração Federal, a autoridade deve comunicar fato impeditivo de sua participação em órgão colegiado, mas pode opinar publicamente sobre o mérito de matéria de sua competência que ainda lhe será submetida para deliberação colegiada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 do Código realmente determina que a autoridade comunique qualquer circunstância ou fato impeditivo de sua participação em decisão coletiva ou órgão colegiado. Todavia, o art. 12, inciso II, veda expressamente opinar publicamente sobre o mérito de questão que lhe será submetida, seja para decisão individual, seja em órgão colegiado. O fato de o assunto pertencer à sua área de competência não autoriza antecipar publicamente o mérito.",
+  "pegadinha": "Usar a expressão “matéria de sua competência” e o formato de deliberação colegiada para sugerir uma exceção que não existe.",
+  "conhecimento": "É vedado opinar publicamente sobre o mérito de questão que será submetida à autoridade, inclusive em órgão colegiado (art. 12, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-08",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Informações de empresas estatais",
+  "subassunto": "Sigilo de fato relevante e comunicação ao DRI ou à CVM",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a ordem correta de comunicação de fato relevante em estatal federal: primeiro ao DRI e, na omissão, à CVM.",
+  "enunciado": "Diretor de sociedade de economia mista federal que acessa, em razão do cargo, fato relevante capaz de impactar a cotação de títulos da estatal deve resguardar sigilo até a divulgação ao mercado e comunicá-lo ao Diretor de Relações com Investidores ou, na omissão deste, à CVM.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12-A do Código proíbe divulgar sem autorização informação capaz de impactar a cotação de títulos de empresa estatal federal ou suas relações com o mercado. Seu inciso I exige manter sigilo sobre ato ou fato relevante obtido em razão do cargo até a divulgação oficial ao mercado. Já o inciso II determina comunicar o fato ao Diretor de Relações com Investidores da estatal ou, caso este se omita, diretamente à Comissão de Valores Mobiliários (CVM).",
+  "pegadinha": "Levar o candidato a pensar que a comunicação prevista no CCAAF deveria ser dirigida à CEP, e não ao DRI ou à CVM.",
+  "conhecimento": "Fato relevante de estatal federal exige sigilo até divulgação ao mercado e comunicação ao DRI ou, na omissão deste, à CVM (art. 12-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-09",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Código de Conduta e Integridade",
+  "subassunto": "Aplicação cumulativa nas estatais e requisitos da Lei nº 13.303/2016",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o canal de denúncias exigido pela Lei nº 13.303/2016 é restrito ao público interno ou aberto também ao público externo.",
+  "enunciado": "Autoridades de órgãos estatutários de estatais federais sujeitam-se também ao Código de Conduta e Integridade da respectiva entidade, o qual deve prever proteção contra retaliação, treinamento no mínimo anual e canal de denúncias restrito ao público interno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12-B do Código determina que as autoridades ocupantes de cargos estatutários em empresas públicas e sociedades de economia mista também observem o Código de Conduta e Integridade da estatal, nos termos do art. 9º, § 1º, da Lei nº 13.303/2016. Esse normativo interno deve mesmo prever proteção contra qualquer retaliação (inciso IV) e treinamento periódico no mínimo anual (inciso VI). Porém, o inciso III exige um canal que receba denúncias internas e externas, não restrito ao público interno.",
+  "pegadinha": "Acertar a aplicação cumulativa, a proteção contra retaliação e o treinamento anual, restringindo no fim o canal de denúncias ao público interno.",
+  "conhecimento": "O Código de Conduta e Integridade das estatais exige canal apto a receber denúncias internas e externas (Lei nº 13.303/2016, art. 9º, § 1º, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-10",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Vedações após deixar o cargo",
+  "subassunto": "Consultoria a sindicato ou associação com dados não públicos",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a vedação pós-cargo do art. 14 alcança sindicatos e entidades com as quais houve relacionamento nos 6 meses anteriores.",
+  "enunciado": "É vedado a ex-secretário-executivo, após deixar o cargo, prestar consultoria a sindicato ou associação de classe usando dados não públicos sobre programas de entidade federal com a qual manteve relacionamento direto e relevante nos seis meses anteriores ao desligamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Secretários-executivos submetem-se ao Código conforme o art. 2º, inciso II. Pelo art. 14, inciso II, após sair do cargo, a autoridade não pode prestar consultoria a pessoa física ou jurídica, inclusive sindicato ou associação de classe, valendo-se de informações não divulgadas publicamente. A restrição abrange programas ou políticas tanto do órgão a que esteve vinculada quanto de outra entidade federal com que manteve relacionamento direto e relevante nos seis meses anteriores ao término da função.",
+  "pegadinha": "Fazer o candidato duvidar da inclusão de sindicatos e associações de classe ou confundir os seis meses com os quatro meses da quarentena do art. 15.",
+  "conhecimento": "A vedação de consultoria com informação não pública alcança sindicatos, associações e entidades relacionadas nos últimos seis meses (art. 14, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-11",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Quarentena no CCAAF",
+  "subassunto": "Interdição subsidiária de 4 meses e vínculo nos 6 meses anteriores",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o prazo subsidiário de 4 meses do art. 15 do CCAAF do recorte anterior de 6 meses de relacionamento oficial direto e relevante.",
+  "enunciado": "No Código de Conduta da Alta Administração Federal, a interdição de quatro meses da exoneração vigora apenas na ausência de lei com prazo diverso e veda intervir, em nome de empresa, junto a órgão federal com que houve relacionamento oficial direto e relevante nos seis meses anteriores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 do Código fixa o período de interdição em quatro meses contados da exoneração, mas somente na ausência de lei que disponha sobre prazo diverso, como ocorre com o prazo de seis meses da Lei nº 12.813/2013. Durante essa interdição, o inciso II impede a ex-autoridade de intervir, em benefício ou em nome de pessoa física ou jurídica, junto a órgão ou entidade federal com que manteve relacionamento oficial direto e relevante nos seis meses anteriores à exoneração.",
+  "pegadinha": "Usar “apenas” e juntar os prazos de quatro meses e seis meses no mesmo item, induzindo erro por confusão com a Lei nº 12.813/2013.",
+  "conhecimento": "A quarentena de quatro meses do CCAAF tem caráter subsidiário e olha o relacionamento oficial direto e relevante dos seis meses anteriores (art. 15).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x04-12",
+  "materia": "etica",
+  "aula": "etica-04",
+  "topico": "Processo de apuração ética",
+  "subassunto": "Instauração de ofício, diligências e prazo de nova manifestação",
+  "dificuldade": 5,
+  "raciocinio": "Separar o prazo inicial de manifestação (5 dias) do prazo para nova manifestação após diligências (3 dias).",
+  "enunciado": "Em processo ético instaurado de ofício pela CEP com indícios suficientes, a Comissão pode produzir prova documental e solicitar parecer de especialista quando imprescindível, devendo oficiar a autoridade, após as diligências, para nova manifestação em cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 18 do Código, a CEP pode instaurar o processo de ofício quando houver indícios suficientes, produzir prova documental de ofício (§ 2º) e solicitar parecer de especialista quando julgar imprescindível (§ 3º). O erro está no prazo final: cinco dias é o prazo para a manifestação inicial da autoridade (§ 1º). Concluídas as diligências, o art. 18, § 4º, fixa o prazo de três dias para a nova manifestação.",
+  "pegadinha": "Confirmar três regras corretas do rito da CEP e trocar no final o prazo de três dias após diligências pelo prazo inicial de cinco dias.",
+  "conhecimento": "No processo ético da CEP, a manifestação inicial ocorre em cinco dias (art. 18, § 1º), mas a nova manifestação após diligências é em três dias (§ 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-01",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Conceitos do Decreto nº 9.203/2017",
+  "subassunto": "Composição da alta administração",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o nível exato do cargo DAS exigido no art. 2º, III, do Decreto nº 9.203/2017.",
+  "enunciado": "Para os fins do Decreto nº 9.203/2017, integram a alta administração os presidentes e diretores de autarquias, inclusive as especiais, bem como os ocupantes de cargo de nível 5 do Grupo-Direção e Assessoramento Superiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 2º, III, do Decreto nº 9.203/2017, a alta administração reúne Ministros de Estado, ocupantes de cargos de natureza especial, ocupantes de cargo de nível 6 do Grupo-DAS e presidentes e diretores de autarquias, inclusive as especiais, e de fundações públicas, ou autoridades de hierarquia equivalente. O erro está em incluir cargos de nível 5 do Grupo-DAS, que ficam fora desse conceito legal. A menção às autarquias especiais está fiel à norma, mas o nível do cargo invalida a afirmação.",
+  "pegadinha": "A troca sutil do nível 6 pelo nível 5 do Grupo-DAS após uma primeira parte totalmente fiel ao texto do decreto.",
+  "conhecimento": "A alta administração no Decreto nº 9.203/2017 exige cargo DAS de nível 6 (ou equivalente), além de Ministros, cargos de natureza especial e dirigentes de autarquias e fundações.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-etica-x05-02",
   "materia": "etica",
   "aula": "etica-05",
@@ -5040,966 +6000,6 @@ export const FX_04: QuestaoCurso[] = [
   "explicacao": "Resumir e descrever dados já existentes por meio de medidas estatísticas caracteriza, de fato, a análise descritiva. No entanto, buscar os motivos que levaram ao aumento de ocorrências em determinado trecho refere-se à análise diagnóstica, cuja finalidade é identificar as causas de eventos passados. Embora ambas examinem dados pretéritos, cada uma responde a uma pergunta distinta.",
   "pegadinha": "Agrupar duas análises voltadas ao passado sob o rótulo de análise descritiva, omitindo que a busca de causas pertence à análise diagnóstica.",
   "conhecimento": "Análise descritiva sumariza e descreve dados existentes; análise diagnóstica identifica as causas de eventos passados.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-08-12",
-  "materia": "info",
-  "aula": "info-17",
-  "topico": "Análises no Big Data",
-  "subassunto": "Diferença entre análise preditiva e análise prescritiva",
-  "dificuldade": 5,
-  "raciocinio": "Associar projeção futura a partir de padrões históricos à análise preditiva e recomendação de ações específicas de otimização à análise prescritiva.",
-  "enunciado": "Estimar a incidência de sinistros no próximo trimestre a partir de padrões históricos caracteriza análise preditiva, ao passo que recomendar a realocação específica de equipes em pontos críticos para otimizar os resultados operacionais configura análise prescritiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A análise preditiva utiliza padrões observados nos dados históricos para projetar o que tende a acontecer no futuro, como a estimativa de sinistros no trimestre seguinte. Já a análise prescritiva avança um passo além e sugere ações concretas a adotar para melhorar resultados ou otimizar processos, como indicar onde reposicionar as equipes.",
-  "pegadinha": "Confundir os termos parecidos preditiva e prescritiva ou supor que a análise preditiva já sugere a ação operacional a tomar.",
-  "conhecimento": "Análise preditiva prevê eventos futuros com base em padrões históricos; análise prescritiva sugere ações específicas para otimizar processos ou melhorar resultados.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-01",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Segurança da informação e política de segurança",
-  "subassunto": "Abrangência fora do meio digital e atualização da política",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a segurança da informação depende de suporte eletrônico e se a política precisa ser atualizada para conformidade.",
-  "enunciado": "A segurança da informação prescinde de suporte exclusivamente eletrônico para ser aplicável, alcançando registros físicos e condutas humanas, ao passo que a política de segurança demanda revisão periódica para manter a conformidade regulatória do órgão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A segurança da informação não se limita a computadores nem a arquivos digitais, pois protege qualquer dado valioso, inclusive documentos em papel e rotinas de trabalho das pessoas. Já a política de segurança reúne as regras e responsabilidades da instituição para proteger esses ativos. Como as ameaças e as normas mudam com o tempo, essa política precisa ser atualizada periodicamente para manter o órgão em conformidade com leis e regulamentos.",
-  "pegadinha": "Usar o verbo prescinde junto à ideia de meio eletrônico para induzir o candidato a pensar que o termo exige ambiente digital.",
-  "conhecimento": "A segurança da informação abrange suportes eletrônicos, físicos e humanos, e a política de segurança exige revisão periódica e aderência regulatória.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-02",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Informações públicas e ameaças",
-  "subassunto": "Distinção entre ameaça e violação consumada",
-  "dificuldade": 5,
-  "raciocinio": "Checar se relatórios governamentais são informações públicas e se ameaça exige acesso indevido já consumado.",
-  "enunciado": "Relatórios governamentais e decisões judiciais classificam-se como informações públicas e prescindem de permissão especial para consulta, enquanto a ameaça caracteriza-se apenas quando se consuma o acesso indevido que resulta em destruição ou revelação dos dados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Relatórios governamentais e decisões judiciais são realmente exemplos de informações públicas, acessíveis sem permissão especial. Porém, o erro está no conceito de ameaça, que representa uma possível violação de informações ou recursos, e não um incidente já consumado. Quando o acesso por pessoa não autorizada acontece de fato, ocorre uma violação, e não apenas uma ameaça.",
-  "pegadinha": "Misturar uma classificação verdadeira de informação pública com a troca do conceito de ameaça pelo de violação efetiva no fim da frase.",
-  "conhecimento": "Ameaça é a potencial violação de dados ou recursos (destruição, furto, modificação, revelação ou interrupção), enquanto violação é o acesso não autorizado efetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-03",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Hackers e crackers",
-  "subassunto": "Classificação gray hat em contraste com white hat e cracker",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o hacker gray hat atua sempre com autorização prévia ou se pode agir sem autorização.",
-  "enunciado": "Diferentemente do cracker, que atua com intuito malicioso na invasão de redes e na quebra de proteções de programas, o hacker classificado como gray hat realiza testes de vulnerabilidade sempre mediante autorização prévia do titular do sistema, sem finalidade criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O cracker atua de maneira ilegal e maliciosa, invadindo sistemas, roubando dados ou quebrando travas de programas. Já o hacker gray hat ocupa uma posição intermediária: ele pode agir sem autorização prévia do dono do sistema, embora sem má intenção. Quem trabalha de forma ética e sempre com autorização expressa é o white hat.",
-  "pegadinha": "Descrever corretamente o cracker e atribuir ao gray hat a exigência de autorização prévia que caracteriza o white hat.",
-  "conhecimento": "White hat age com ética e autorização, black hat invade com fins maliciosos e gray hat pode explorar falhas sem autorização, mas sem intenção maliciosa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-04",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Criptografia simétrica e assimétrica",
-  "subassunto": "Sigilo da chave privada, algoritmos RSA, AES e 3DES e troca de chaves",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar qual chave precisa de segredo na assimétrica, a classificação dos algoritmos e a dificuldade de distribuição na simétrica.",
-  "enunciado": "Na criptografia assimétrica, como no algoritmo RSA, somente a chave privada demanda sigilo, ao passo que na simétrica, exemplificada por AES e 3DES, a distribuição segura da chave única entre múltiplos usuários constitui um dos principais desafios.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na criptografia assimétrica, o par de chaves tem uma chave pública, que pode ser divulgada livremente, e uma chave privada, a única que precisa ficar em segredo, sendo o RSA seu algoritmo mais conhecido. Já na criptografia simétrica, algoritmos como AES, DES e 3DES usam a mesma chave secreta para cifrar e decifrar. Por isso, fazer essa chave única chegar com segurança a todos os participantes sem interceptação é um dos maiores obstáculos do modelo simétrico.",
-  "pegadinha": "Empregar a palavra somente em afirmação verdadeira para levar quem desconfia de termos restritivos a marcar como incorreta.",
-  "conhecimento": "Na criptografia assimétrica (RSA) apenas a chave privada é secreta; na simétrica (DES, 3DES, AES, RC4) a chave única dificulta a troca segura entre vários usuários.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-05",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Protocolos SSL e TLS",
-  "subassunto": "Propriedades de segurança fornecidas no HTTPS",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se SSL e TLS fornecem apenas confidencialidade ou também integridade e autenticação.",
-  "enunciado": "Os protocolos SSL e TLS, associados ao componente seguro do HTTPS, empregam criptografia na comunicação entre cliente e servidor para assegurar a confidencialidade dos dados trafegados, mas são incapazes de prover integridade ou autenticação nessa troca.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os protocolos SSL e TLS protegem a comunicação entre cliente e servidor e correspondem à letra S do HTTPS. Por meio da criptografia, eles fornecem tanto confidencialidade quanto integridade aos dados transmitidos, evitando leitura indevida e alterações no caminho. Além disso, esses protocolos também podem ser utilizados para prover autenticação entre as partes.",
-  "pegadinha": "Reduzir a atuação de SSL e TLS apenas à confidencialidade, negando a proteção de integridade e a capacidade de autenticação.",
-  "conhecimento": "SSL e TLS utilizam criptografia para prover confidencialidade e integridade nas comunicações cliente-servidor, podendo também assegurar autenticação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-06",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Tipos de vírus",
-  "subassunto": "Vírus time bomb e vírus de multipartição",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o gatilho do vírus time bomb e os alvos de infecção do vírus de multipartição.",
-  "enunciado": "Ao contrário do vírus do tipo time bomb, que aguarda uma data ou condição específica para deflagrar sua rotina maliciosa, o vírus de multipartição compromete simultaneamente o MBR e as partições do disco rígido, permitindo acionamento em momentos variados do carregamento do sistema.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O vírus do tipo time bomb fica adormecido no equipamento até que chegue uma data ou aconteça um evento pré-programado, quando então executa suas ações danosas. Já o vírus de multipartição infecta tanto o setor de inicialização principal do disco, chamado MBR, quanto as partições do disco rígido. Por atingir essas duas áreas, ele consegue ser ativado em diferentes etapas durante a inicialização do sistema.",
-  "pegadinha": "Juntar dois tipos menos lembrados de vírus para testar se o candidato confunde vírus de multipartição com vírus de boot simples ou polimórfico.",
-  "conhecimento": "Vírus time bomb ativa-se em data ou evento predefinido, enquanto o vírus de multipartição infecta o MBR e as partições do disco rígido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-07",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Antivírus de segunda geração",
-  "subassunto": "Detecção heurística e falso positivo versus falso negativo",
-  "dificuldade": 5,
-  "raciocinio": "Identificar se classificar um arquivo legítimo como malware é falso positivo ou falso negativo.",
-  "enunciado": "Em uma varredura corporativa, um antivírus de segunda geração empregou análise heurística, apta a identificar ameaças desconhecidas sem assinatura prévia, e bloqueou um arquivo legítimo como se fosse malware, ocorrência tecnicamente classificada como falso negativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os antivírus de segunda geração usam heurística e análise comportamental para flagrar ameaças novas mesmo sem assinatura conhecida no banco de dados. Contudo, essa técnica não é imune a erros de classificação. Quando um arquivo limpo e legítimo é apontado por engano como vírus, ocorre um falso positivo; o falso negativo acontece no caso oposto, quando uma ameaça real passa sem ser detectada.",
-  "pegadinha": "Descrever exatamente o funcionamento da heurística de segunda geração e inverter falso positivo com falso negativo na conclusão.",
-  "conhecimento": "Falso positivo é classificar um arquivo legítimo como ameaça; falso negativo é deixar uma ameaça real passar despercebida.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-08",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Spyware",
-  "subassunto": "Screenlogger, ausência de autopropagação e uso legítimo",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a função do screenlogger, se o spyware se autopropaga e se admite uso legítimo com consentimento.",
-  "enunciado": "O screenlogger é uma modalidade de spyware que captura imagens da tela em intervalos ou eventos definidos, sendo que o spyware, diferentemente do worm, não se autopropaga pela rede e admite uso legítimo quando instalado com o consentimento do proprietário do equipamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O screenlogger é uma variação de spyware especializada em tirar capturas de tela em momentos ou eventos específicos para registrar o que o usuário visualiza. Diferentemente dos worms, o spyware não cria cópias automáticas para se espalhar por outros computadores da rede, permanecendo na máquina onde foi instalado. Embora seja conhecido pelo uso malicioso, também pode ter uso legítimo quando instalado pelo próprio dono do equipamento ou com sua autorização.",
-  "pegadinha": "Mencionar o uso legítimo do spyware, regra pouco intuitiva que leva muitos candidatos a julgar a afirmação como incorreta.",
-  "conhecimento": "Screenlogger captura telas, o spyware não se autopropaga pela rede e pode ser empregado legitimamente mediante consentimento do titular.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-09",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Ataque de força bruta",
-  "subassunto": "Teste exaustivo de combinações versus uso de senhas vazadas",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir o método exaustivo da força bruta da reutilização de senhas já vazadas na Internet.",
-  "enunciado": "A limitação do número de tentativas de autenticação falhadas e a aplicação de atrasos progressivos mitigam ataques de força bruta, os quais consistem especificamente na coleta de senhas já vazadas na Internet para testá-las até localizar nomes de usuários correspondentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Limitar tentativas de acesso e impor atrasos progressivos após falhas de senha são medidas eficazes para conter ataques de força bruta. O erro está na definição do ataque, pois a força bruta consiste na tentativa sistemática e exaustiva de todas as combinações possíveis de chaves ou senhas até acertar a correta. Coletar senhas já expostas na Internet para buscar contas correspondentes não caracteriza o método exaustivo típico da força bruta.",
-  "pegadinha": "Apresentar medidas reais de prevenção no início e trocar a definição de força bruta pelo reaproveitamento de senhas vazadas no fim.",
-  "conhecimento": "Força bruta testa sistematicamente todas as combinações possíveis de senhas ou chaves, sendo mitigada por bloqueio de tentativas, atraso progressivo e duplo fator.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-10",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Adware",
-  "subassunto": "Publicidade direcionada e emprego legítimo em programas gratuitos",
-  "dificuldade": 5,
-  "raciocinio": "Checar se o adware pode analisar páginas acessadas para direcionar anúncios e se possui uso legítimo previsto em licença.",
-  "enunciado": "Apesar de costumeiramente vincular-se à exibição abusiva de anúncios baseados no histórico de páginas acessadas, o adware admite emprego legítimo em programas gratuitos quando ofertado de modo facultativo e discriminado nos termos de licenciamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O adware costuma exibir anúncios indesejados e pode analisar os sites visitados pelo usuário para direcionar propagandas relacionadas ao seu interesse. Ainda assim, desenvolvedoras de programas gratuitos ou livres também utilizam adwares de maneira legítima como forma de financiar o software. Para que esse uso seja legítimo, a instalação deve ser opcional e estar claramente informada no contrato de licença apresentado ao usuário.",
-  "pegadinha": "Contrariar o senso comum de que todo adware é sempre malicioso e ilegal, testando a exceção do uso legítimo com consentimento em licença.",
-  "conhecimento": "Adware exibe anúncios direcionados conforme a navegação, podendo ser legítimo em softwares gratuitos quando opcional e previsto na licença.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-11",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Backup",
-  "subassunto": "Restauração em rotina de backup normal e incremental",
-  "dificuldade": 5,
-  "raciocinio": "Rastrear o atributo de arquivo nos incrementais de terça e quarta para ver se a cópia de quarta contém as alterações de terça.",
-  "enunciado": "Num servidor com backup normal às segundas e backups incrementais às terças e quartas, havendo falha total do disco na quinta antes da cópia do dia, a restauração integral dos dados exige apenas o backup normal de segunda e o último incremental de quarta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No backup incremental, cada cópia salva apenas o que foi criado ou alterado desde o último backup normal ou incremental e limpa o atributo do arquivo. Assim, o incremental de terça grava as mudanças de terça e desmarca esses arquivos, de modo que o incremental de quarta guarda somente as novidades de quarta. Para restaurar tudo na quinta, são necessários o backup normal de segunda e todos os incrementais seguintes, ou seja, terça e quarta; bastar o último conjunto só vale no backup diferencial.",
-  "pegadinha": "Aplicar ao backup incremental a regra de restauração rápida do backup diferencial, levando a perder os arquivos alterados na terça-feira.",
-  "conhecimento": "A restauração de backups incrementais exige o último backup normal mais todos os incrementais subsequentes em ordem, pois cada incremental altera o atributo do arquivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x01-12",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Formas e tipos de backup",
-  "subassunto": "Backup a frio, backup a quente e backup de cópia",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a exigência de sistema off-line no backup a frio, em execução no quente e a manutenção do atributo no backup de cópia.",
-  "enunciado": "Enquanto o backup a frio exige que o sistema permaneça off-line e sem acesso de usuários durante a operação, o backup a quente ocorre com o sistema em execução, e o tipo cópia grava todos os arquivos selecionados sem alterar o atributo de backup.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O backup a frio exige que o sistema fique desligado ou fora do ar, sem intervenção de usuários, enquanto as cópias são gravadas. Já o backup a quente permite que o sistema continue funcionando normalmente durante o procedimento. Quanto ao tipo cópia, ele se parece com o normal por copiar todos os arquivos selecionados, mas se diferencia por não alterar o atributo que marca os arquivos como copiados.",
-  "pegadinha": "Reunir as duas formas de execução com o detalhe técnico do backup de cópia, que muitos confundem com o backup normal quanto à marcação do atributo.",
-  "conhecimento": "Backup a frio requer sistema off-line, backup a quente ocorre com o sistema ativo e o backup de cópia salva todos os arquivos selecionados sem alterar o atributo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-01",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Segurança da informação",
-  "subassunto": "Segurança da informação × segurança informática",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a segurança da informação vale além do meio eletrônico e se a segurança informática inclui os sistemas em si.",
-  "enunciado": "A abrangência da segurança da informação prescinde do suporte computacional ou eletrônico dos dados, ao passo que a segurança informática compreende, além da proteção das informações, a proteção operacional dos próprios sistemas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A segurança da informação protege os dados em qualquer suporte, inclusive documentos físicos e processos humanos, e não apenas em meios eletrônicos. Já a segurança informática, também chamada de segurança de computadores, foca na proteção tanto das informações digitais quanto dos próprios sistemas e equipamentos que as processam. Por isso, a afirmação descreve corretamente o alcance de cada conceito.",
-  "pegadinha": "O termo “prescinde” leva quem não domina o conceito a achar que segurança da informação depende obrigatoriamente de computadores.",
-  "conhecimento": "Segurança da informação alcança dados em qualquer meio; segurança informática protege os dados e também os próprios sistemas computacionais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-02",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Política de segurança e ameaças",
-  "subassunto": "Ameaça × violação e atualização da política",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se ameaça exige invasão consumada e se a interrupção do serviço está fora dos tipos de ameaça.",
-  "enunciado": "No âmbito da política de segurança da informação, que reúne diretrizes sujeitas a atualização contínua e conformidade regulatória, o conceito de ameaça restringe-se à invasão efetivamente consumada por pessoa não autorizada, excluindo a interrupção do serviço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Uma política de segurança realmente precisa ser atualizada ao longo do tempo e atender às leis e regulamentos aplicáveis. Porém, ameaça é toda possível violação de informações e recursos, e não apenas uma invasão já consumada, que caracteriza a violação efetiva. Além disso, a interrupção da informação está entre os principais tipos de ameaça, ao lado de destruição, furto, modificação e revelação.",
-  "pegadinha": "A primeira parte sobre política de segurança está impecável, mas o fim confunde ameaça (potencial) com violação consumada e exclui a interrupção.",
-  "conhecimento": "Ameaça é a possibilidade de violação da segurança e inclui destruição, furto, modificação, revelação e interrupção da informação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-03",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Hacker e cracker",
-  "subassunto": "Classificações de hackers (white, gray e black hat)",
-  "dificuldade": 5,
-  "raciocinio": "Checar se o hacker gray hat atua somente com autorização expressa do titular do sistema.",
-  "enunciado": "Diferentemente do cracker, que quebra proteções de sistemas e softwares com intuito ilícito ou malicioso, o hacker classificado como gray hat atua na descoberta de vulnerabilidades mediante autorização expressa do titular do sistema, abstendo-se de agir sem permissão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O cracker é de fato quem quebra a segurança de redes, sistemas ou softwares com intenção maliciosa ou criminosa. Contudo, quem atua de forma ética e autorizada para testar e fortalecer a segurança é o hacker white hat (chapéu branco). O gray hat (chapéu cinza) fica no meio-termo entre o white hat e o black hat, podendo agir sem autorização prévia, embora sem más intenções.",
-  "pegadinha": "Troca o comportamento do white hat (autorizado) pelo do gray hat, que pode acessar ou testar sistemas sem permissão prévia.",
-  "conhecimento": "White hat atua eticamente com autorização, black hat age com malícia e gray hat situa-se entre ambos, podendo agir sem autorização mas sem má intenção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-04",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Criptografia simétrica",
-  "subassunto": "Chave única, troca de chaves e algoritmos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se todos os algoritmos listados ao final pertencem à classe da criptografia simétrica.",
-  "enunciado": "Na criptografia simétrica, que emprega a mesma chave secreta tanto para cifrar quanto para decifrar a mensagem, um dos principais desafios operacionais é a distribuição segura dessa chave entre múltiplos usuários, sendo exemplos dessa classe os algoritmos AES, 3DES, RC4 e RSA.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na criptografia simétrica, uma única chave secreta é usada para codificar e decodificar os dados, o que torna a troca segura dessa chave entre vários usuários um desafio clássico. Os algoritmos DES, 3DES, AES e RC4 pertencem realmente à criptografia simétrica. O erro está em incluir o RSA nessa lista, pois o RSA é um algoritmo de criptografia assimétrica, baseado em par de chaves pública e privada.",
-  "pegadinha": "Tudo na frase está exato até a última sigla, que mistura o algoritmo assimétrico RSA no meio de algoritmos simétricos.",
-  "conhecimento": "DES, 3DES, AES e RC4 são algoritmos de criptografia simétrica (chave única); RSA é algoritmo de criptografia assimétrica (duas chaves).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-05",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Protocolos SSL e TLS",
-  "subassunto": "Atributos providos pelo SSL/TLS no HTTPS",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se SSL/TLS provê confidencialidade, integridade e também pode assegurar autenticação no HTTPS.",
-  "enunciado": "Os protocolos SSL e TLS, empregados para conferir a camada de segurança indicada pela letra final da sigla HTTPS, utilizam criptografia para prover confidencialidade e integridade na comunicação entre cliente e servidor, podendo ainda ser usados para assegurar autenticação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os protocolos SSL e TLS atuam no “S” da sigla HTTPS, criando um canal criptografado entre o navegador do cliente e o servidor. Por meio dessa camada segura, eles garantem confidencialidade, impedindo leitura indevida, e integridade, evitando alterações no caminho. Além disso, podem ser utilizados com certificados digitais para autenticar as partes envolvidas na comunicação.",
-  "pegadinha": "Quem associa HTTPS apenas ao sigilo (confidencialidade) tende a rejeitar a inclusão de integridade e autenticação.",
-  "conhecimento": "SSL e TLS fornecem confidencialidade e integridade no HTTPS e também podem prover autenticação entre cliente e servidor.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-06",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Tipos de vírus",
-  "subassunto": "Vírus de multipartição × vírus de macro",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os alvos do vírus de multipartição (MBR e partições) e o gatilho de propagação do vírus de macro.",
-  "enunciado": "O vírus de multipartição infecta tanto o setor de inicialização principal (MBR) quanto as partições do disco rígido, podendo ativar-se em diferentes momentos da inicialização, ao passo que o vírus de macro depende da execução de macros em arquivos para propagar-se.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O vírus de multipartição ataca simultaneamente o setor de inicialização principal do disco (MBR) e as partições do disco rígido, permitindo que seja ativado em estágios distintos durante o carregamento do sistema. Já o vírus de macro contamina arquivos que suportam rotinas automatizadas (macros), como documentos de escritório, espalhando-se quando essas macros são executadas.",
-  "pegadinha": "O nome “multipartição” induz o candidato despreparado a achar que o vírus apenas divide ou apaga partições, sem atingir o MBR.",
-  "conhecimento": "O vírus de multipartição infecta o MBR e as partições do disco; o vírus de macro contamina arquivos com macros e se propaga ao executá-las.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-07",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Antivírus",
-  "subassunto": "Segunda geração, falso positivo e falso negativo",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se um arquivo legítimo classificado como vírus configura falso positivo ou falso negativo.",
-  "enunciado": "Os antivírus de segunda geração adotam detecção heurística e análise comportamental para identificar ameaças desconhecidas (zero-day), mas não são imunes a falhas de classificação, configurando-se falso negativo quando um arquivo legítimo do usuário é apontado como vírus.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os antivírus de segunda geração usam heurística e análise de comportamento para detectar pragas novas sem assinatura prévia, e realmente podem cometer erros de classificação. Entretanto, quando um arquivo legítimo e inofensivo é apontado como vírus, ocorre um falso positivo, isto é, um alarme falso. O falso negativo acontece no caso inverso, quando uma ameaça real passa despercebida sem ser detectada.",
-  "pegadinha": "Inverte falso positivo e falso negativo no encerramento de uma frase longa e tecnicamente correta sobre antivírus de segunda geração.",
-  "conhecimento": "Falso positivo é classificar arquivo legítimo como ameaça; falso negativo é deixar de detectar uma ameaça real.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-08",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Spyware e adware",
-  "subassunto": "Screenlogger e uso legítimo de spyware e adware",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar se o screenlogger é um spyware de captura de tela e se spyware e adware admitem uso legítimo.",
-  "enunciado": "Embora associados a práticas invasivas, tanto o spyware — gênero que inclui o screenlogger, voltado à captura de imagens da tela — quanto o adware podem ter uso legítimo, desde que instalados com consentimento do titular ou sob opção prevista em contrato de licença.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O screenlogger faz parte dos spywares e captura imagens da tela do dispositivo em intervalos ou eventos específicos. Apesar de normalmente usados de forma maliciosa, o spyware pode ter uso legítimo quando instalado pelo próprio dono ou com seu consentimento, e o adware pode ser usado legitimamente por desenvolvedores de programas gratuitos, desde que opcional e previsto no contrato de licença.",
-  "pegadinha": "Parece estranho admitir uso legítimo para spyware e adware, o que faz muitos candidatos marcarem o item como errado por instinto.",
-  "conhecimento": "Screenlogger é o spyware que captura telas; tanto spyware quanto adware podem ser legítimos quando autorizados pelo usuário ou previstos em licença.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-09",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Ataque de força bruta",
-  "subassunto": "Funcionamento e prevenção do brute force",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir ataque de força bruta (tentativa sistemática exaustiva) do reuso de senhas previamente vazadas.",
-  "enunciado": "A limitação de tentativas falhas de autenticação e o atraso progressivo entre novas tentativas mitigam ataques de força bruta, os quais se caracterizam pela busca de senhas previamente vazadas na rede para testá-las em diferentes nomes de usuário até encontrar correspondência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Limitar tentativas de login e aplicar atraso progressivo realmente ajudam a conter ataques de força bruta. O erro está na definição do ataque: a força bruta consiste na verificação sistemática e exaustiva, por tentativa e erro, de todas as combinações possíveis de senhas ou chaves até acertar. Buscar listas de senhas já vazadas na rede para testar em contas não define o ataque de força bruta.",
-  "pegadinha": "Começa com contramedidas reais contra força bruta, mas substitui o teste exaustivo de combinações pelo reaproveitamento de senhas vazadas.",
-  "conhecimento": "Força bruta testa sistematicamente combinações possíveis de senhas ou chaves por tentativa e erro, sendo mitigada por limite de tentativas e atraso progressivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-10",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Certificação digital",
-  "subassunto": "Competências da AC Raiz, AC e AR",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a AC Raiz pode emitir certificados digitais diretamente para os usuários finais.",
-  "enunciado": "Na cadeia hierárquica da Infraestrutura de Chaves Públicas nacional, a autoridade de registro vincula-se a uma autoridade certificadora para validar e encaminhar pedidos, cabendo à autoridade certificadora raiz emitir certificados tanto a outras autoridades quanto aos usuários finais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 7º da Medida Provisória nº 2.200-2/2001, a autoridade de registro (AR) vincula-se operacionalmente a uma autoridade certificadora (AC) para identificar, validar e encaminhar solicitações de certificados. Contudo, o art. 5º, parágrafo único, da mesma norma veda expressamente à autoridade certificadora raiz (AC Raiz) emitir certificados para o usuário final. Ela certifica apenas as AC de nível imediatamente subsequente, que emitem os certificados aos usuários (art. 6º).",
-  "pegadinha": "Descreve corretamente o papel da AR, mas atribui à AC Raiz a emissão direta de certificados para usuários finais, o que é proibido por lei.",
-  "conhecimento": "A AC Raiz certifica apenas autoridades certificadoras de nível subsequente e é proibida de emitir certificados para usuários finais (MP nº 2.200-2/2001, art. 5º, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-11",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Backup",
-  "subassunto": "Backup frio × quente e backup de cópia × normal",
-  "dificuldade": 5,
-  "raciocinio": "Checar se o backup frio exige sistema off-line e se o backup de cópia preserva o atributo dos arquivos sem quebrar a rotina.",
-  "enunciado": "Enquanto o backup frio exige que o sistema permaneça off-line e sem intervenção de usuários durante a gravação, o backup de cópia replica todos os arquivos selecionados sem alterar seu atributo de arquivamento, preservando intacta a rotina de backups incrementais ou diferenciais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No backup frio, o sistema precisa ficar off-line e sem usuários acessando os dados durante a gravação, ao contrário do backup quente, feito com o sistema em uso. Quanto ao tipo, o backup de cópia grava todos os arquivos escolhidos, mas não altera o atributo que marca o arquivo como já copiado. Como essa marcação permanece intacta, a rotina normal de backups incrementais ou diferenciais continua funcionando sem alterações.",
-  "pegadinha": "Muitos candidatos confundem backup de cópia com backup normal e acreditam que copiar todos os arquivos sempre altera a marcação.",
-  "conhecimento": "O backup frio exige o sistema off-line; o backup de cópia copia tudo sem alterar o atributo de arquivamento, não interferindo nos incrementais ou diferenciais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x02-12",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Backup",
-  "subassunto": "Restauração com backup normal e diferencial",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o backup diferencial não limpa o atributo e acumula todas as mudanças desde o último backup normal.",
-  "enunciado": "Em uma rotina que executa backup normal no domingo e backups diferenciais de segunda a quinta-feira, a restauração integral dos dados após uma falha na sexta-feira exige apenas o backup normal de domingo e o diferencial de quinta-feira, dispensando as cópias de segunda, terça e quarta-feira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O backup diferencial copia tudo o que foi criado ou alterado desde o último backup normal e não altera o atributo de marcação dos arquivos. Por causa disso, a cópia diferencial de quinta-feira já acumula todas as mudanças feitas na segunda, na terça, na quarta e na quinta-feira. Assim, para recuperar tudo na sexta-feira, bastam o backup normal de domingo e o último diferencial, diferentemente do incremental, que exigiria todas as cópias intermediárias.",
-  "pegadinha": "O uso de “apenas” e a dispensa das cópias de segunda a quarta induzem quem confunde diferencial com incremental a marcar o item como errado.",
-  "conhecimento": "Para restaurar dados com backup diferencial, bastam o último backup normal e o último diferencial, pois o diferencial não altera o atributo e é cumulativo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-01",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Características essenciais da computação em nuvem",
-  "subassunto": "Autosserviço sob demanda e elasticidade rápida",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem dispara o provisionamento: o usuário (autosserviço sob demanda) ou o próprio sistema conforme a carga (elasticidade rápida).",
-  "enunciado": "O autosserviço sob demanda prescinde de interação humana com o provedor para provisionar recursos computacionais, distinguindo-se da elasticidade rápida por exigir que o próprio sistema dispare automaticamente a ampliação diante de picos imprevisíveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte descreve bem o autosserviço sob demanda, pois o usuário consegue ativar recursos sozinho, por painel ou API, sem falar com um técnico do provedor. O erro está na comparação final, que inverte os papéis entre as duas características. No autosserviço sob demanda, quem inicia a ação é o próprio usuário quando decide; já o ajuste automático de recursos feito pelo sistema diante de picos inesperados define a elasticidade rápida.",
-  "pegadinha": "Misturar a definição correta do autosserviço sob demanda com o comportamento automático que pertence à elasticidade rápida.",
-  "conhecimento": "No autosserviço sob demanda o usuário provisiona recursos por conta própria sem contato humano com o provedor, enquanto na elasticidade rápida o sistema escala automaticamente conforme a variação de demanda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-02",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Características essenciais da computação em nuvem",
-  "subassunto": "Agrupamento de recursos (multi-tenancy) e independência de localização",
-  "dificuldade": 5,
-  "raciocinio": "Checar os três pilares do agrupamento de recursos: infraestrutura compartilhada (multi-tenancy), isolamento lógico e especificação de localização apenas em nível alto.",
-  "enunciado": "No agrupamento de recursos sob o modelo multi-tenancy, múltiplos consumidores compartilham a mesma infraestrutura física com isolamento lógico e, em regra, sem conhecer a localização exata dos servidores, podendo especificá-la apenas em nível mais alto, como região ou centro de dados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No agrupamento de recursos (resource pooling), o provedor reúne servidores, memória e armazenamento para atender vários clientes ao mesmo tempo, no modelo multi-tenancy (multi-inquilino). Técnicas de virtualização e criptografia mantêm cada cliente isolado logicamente, sem interferência nos dados alheios. Por padrão, o usuário não sabe em qual máquina física exata seus arquivos estão, mas pode escolher a localização em nível amplo, como região ou centro de dados.",
-  "pegadinha": "Desconfiar da palavra apenas e achar que o cliente pode escolher o servidor físico exato ou que não pode definir nenhum nível de localização.",
-  "conhecimento": "No agrupamento de recursos, o cliente compartilha infraestrutura física com isolamento lógico e, em regra, especifica a localização somente em nível mais alto de abstração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-03",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Características essenciais da computação em nuvem",
-  "subassunto": "Amplo acesso à rede e protocolos de transferência",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se os protocolos citados ao final realmente servem para acesso e transferência de dados em nuvem.",
-  "enunciado": "A característica do amplo acesso à rede assegura que recursos em nuvem sejam consumidos a partir de plataformas heterogêneas, como estações de trabalho, dispositivos móveis e sensores IoT, mediante protocolos padronizados de transferência de dados, a exemplo de ARP e ICMP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O amplo acesso à rede realmente permite acessar recursos em nuvem de diferentes aparelhos, como computadores, celulares, tablets e sensores IoT, por meio de padrões abertos. O problema está nos exemplos de protocolos citados ao final. A comunicação e a transferência de dados na nuvem utilizam protocolos como HTTP e HTTPS, enquanto o ARP serve para descobrir endereços físicos (MAC) na rede local e o ICMP atua no diagnóstico de rede.",
-  "pegadinha": "Acertar toda a definição de amplo acesso à rede e esconder o erro em dois protocolos reais da pilha de rede que não transferem dados em nuvem.",
-  "conhecimento": "O amplo acesso à rede apoia-se em protocolos abertos como HTTP e HTTPS para dispositivos heterogêneos, e não em ARP ou ICMP.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-04",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Modelos de serviço em nuvem",
-  "subassunto": "Camadas de responsabilidade no PaaS e oferta pelo provedor",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quais camadas ficam com o provedor no PaaS e se o provedor precisa ofertar IaaS, PaaS e SaaS ao mesmo tempo.",
-  "enunciado": "Na arquitetura em camadas da computação em nuvem, o modelo PaaS transfere ao provedor a gestão do sistema operacional, do middleware e do ambiente de execução, cabendo ao cliente administrar apenas as aplicações e os dados, sem que o provedor seja obrigado a ofertar concomitantemente IaaS e SaaS.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na divisão de responsabilidades do modelo PaaS (Plataforma como Serviço), o provedor cuida de toda a base técnica: rede, armazenamento, servidores, virtualização, sistema operacional, middleware e ambiente de execução (runtime). Assim, a equipe contratante administra somente as aplicações que desenvolve e os respectivos dados. Além disso, embora o IaaS dê base ao PaaS e este ao SaaS, nenhum provedor é obrigado a comercializar os três modelos ao mesmo tempo.",
-  "pegadinha": "Achar que no PaaS o cliente ainda gerencia o sistema operacional ou o runtime, ou supor que todo provedor de nuvem precisa oferecer os três modelos.",
-  "conhecimento": "No PaaS o cliente gerencia apenas aplicações e dados, ficando sistema operacional, middleware e runtime a cargo do provedor, que não é obrigado a ofertar todos os modelos de serviço.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-05",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Modelos adicionais de serviço em nuvem",
-  "subassunto": "FaaS (Function as a Service) e abstração de servidores",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que FaaS executa código por eventos justamente sem que o desenvolvedor provisione ou gerencie servidores.",
-  "enunciado": "No modelo FaaS (Function as a Service), o desenvolvedor implanta trechos de código executados em resposta a eventos específicos, devendo provisionar e administrar previamente os servidores virtuais e o sistema operacional subjacente para garantir a orquestração das funções.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O modelo FaaS (Função como Serviço) serve mesmo para executar pequenos trechos de código disparados por eventos específicos, como o envio de um arquivo ou uma requisição web. Porém, sua principal vantagem é justamente dispensar o desenvolvedor de provisionar ou administrar servidores e sistemas operacionais. A obrigação de gerenciar máquinas virtuais e o sistema operacional pertence ao modelo IaaS, e não ao FaaS.",
-  "pegadinha": "Descrever corretamente o disparo por eventos do FaaS e acoplar a obrigação de administrar servidores e sistema operacional, que é típica de IaaS.",
-  "conhecimento": "O FaaS permite executar trechos de código em resposta a eventos sem a necessidade de provisionar ou gerenciar servidores.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-06",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Modelos adicionais de serviço em nuvem",
-  "subassunto": "CaaS (Container e Communication) e DaaS (Data as a Service)",
-  "dificuldade": 5,
-  "raciocinio": "Verificar os dois usos consagrados da sigla CaaS na nuvem e o conceito de DaaS como dados sob demanda.",
-  "enunciado": "Nas derivações dos modelos de nuvem, a sigla CaaS emprega-se tanto para serviços gerenciados de orquestração de contêineres quanto para soluções terceirizadas de comunicação corporativa, como VoIP e videoconferência, enquanto o DaaS entrega dados sob demanda independentemente da localização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Além dos três modelos clássicos, a nuvem possui siglas derivadas muito cobradas em provas de alto nível. A sigla CaaS possui dois empregos consolidados: Container as a Service, para hospedar e orquestrar contêineres, e Communication as a Service, para terceirizar telefonia VoIP, mensagens e videoconferências. Já o DaaS (Data as a Service) fornece acesso a dados e bancos de informações sob demanda, sem depender de onde o usuário esteja.",
-  "pegadinha": "Achar que uma mesma sigla não pode representar dois modelos distintos de nuvem (Contêiner e Comunicação) e marcar Errado por estranhamento.",
-  "conhecimento": "CaaS designa Container as a Service ou Communication as a Service, e DaaS (Data as a Service) disponibiliza dados sob demanda independentemente da localização.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-07",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Modelos de implantação em nuvem",
-  "subassunto": "Nuvem privada: hospedagem externa e elasticidade",
-  "dificuldade": 5,
-  "raciocinio": "Separar exclusividade de uso (essência da nuvem privada) de hospedagem física interna e lembrar que ela mantém elasticidade.",
-  "enunciado": "A nuvem privada, embora reservada em caráter exclusivo a uma única organização, prescinde de hospedagem física nas instalações da contratante, podendo ser operada externamente em ambiente dedicado por provedor terceirizado sem perder a capacidade de oferecer elasticidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A nuvem privada é exclusiva de uma única organização, mas não precisa ficar fisicamente dentro do prédio dela. Ela pode ser montada em um centro de dados próprio ou contratada em um ambiente dedicado e isolado, gerenciado externamente por um provedor terceirizado. Além disso, o uso exclusivo não impede a elasticidade, pois a infraestrutura privada também pode ajustar recursos dinamicamente com virtualização.",
-  "pegadinha": "Confundir nuvem privada com infraestrutura obrigatoriamente instalada no prédio da empresa ou achar que ela não oferece elasticidade.",
-  "conhecimento": "A nuvem privada pode ser hospedada internamente ou externamente em ambiente dedicado por terceiros, mantendo a possibilidade de elasticidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-08",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Modelos de implantação em nuvem",
-  "subassunto": "Nuvem híbrida: entidades únicas, composição e cloud bursting",
-  "dificuldade": 5,
-  "raciocinio": "Checar os requisitos formais da nuvem híbrida: as nuvens permanecem entidades únicas e podem incluir nuvem comunitária.",
-  "enunciado": "Na nuvem híbrida, infraestruturas distintas são integradas por tecnologias padronizadas ou proprietárias que viabilizam a portabilidade de aplicações e o cloud bursting, motivo pelo qual deixam de existir como entidades únicas e se restringem à união entre nuvem pública e privada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na nuvem híbrida, duas ou mais nuvens distintas realmente são interligadas por tecnologias padronizadas ou proprietárias para permitir portabilidade de dados e aplicações, inclusive em cenários de estouro de carga (cloud bursting). O erro está no trecho final por dois motivos: as infraestruturas integradas permanecem como entidades únicas e independentes, e a combinação não se limita a pública com privada, podendo envolver também uma nuvem comunitária.",
-  "pegadinha": "Apresentar a descrição exata de portabilidade e cloud bursting para mascarar a afirmação falsa de fusão das entidades e exclusão da nuvem comunitária.",
-  "conhecimento": "Na nuvem híbrida, duas ou mais nuvens distintas (pública, privada ou comunitária) permanecem como entidades únicas unidas por tecnologia de portabilidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-09",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Armazenamento em nuvem",
-  "subassunto": "OneDrive: conta autenticada, sincronização seletiva, compartilhamento e Cofre Pessoal",
-  "dificuldade": 5,
-  "raciocinio": "Validar os quatro recursos do OneDrive: exigência de conta autenticada, escolha de pastas, permissões de compartilhamento e Cofre Pessoal.",
-  "enunciado": "No OneDrive, cuja sincronização requer conta pessoal, corporativa ou educacional autenticada, é possível escolher pastas específicas para sincronização via Web, compartilhar arquivos com permissões de edição ou leitura e resguardar itens sensíveis no Cofre Pessoal com verificação adicional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para sincronizar arquivos no OneDrive, o usuário precisa estar autenticado em uma conta pessoal, corporativa ou estudantil. O serviço permite selecionar pastas específicas do computador para envio automático à nuvem e compartilhar arquivos ou pastas definindo quem pode apenas visualizar ou também editar. Além disso, conta com o Cofre Pessoal, uma área protegida por uma camada extra de verificação para documentos mais sensíveis.",
-  "pegadinha": "Achar que o OneDrive só sincroniza o disco inteiro, não permite compartilhamento com edição ou não possui área com verificação adicional.",
-  "conhecimento": "O OneDrive exige conta autenticada, permite sincronização seletiva de pastas, compartilhamento com controle de permissões e proteção extra via Cofre Pessoal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-10",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Armazenamento em nuvem",
-  "subassunto": "iCloud: cota gratuita, criptografia e acesso multiplataforma",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que, embora integrado nativamente a iOS/macOS, o iCloud também é acessível por navegador e tem versão para Windows.",
-  "enunciado": "O iCloud oferece sincronização seletiva, cota gratuita limitada a 5 GB e criptografia de ponta a ponta para dados específicos com proteção avançada, mas restringe o acesso aos arquivos apenas a dispositivos iOS, iPadOS e macOS, sendo vedado o acesso via navegador ou em ambiente Windows.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O iCloud realmente disponibiliza 5 GB gratuitos, permite escolher quais itens serão sincronizados e aplica criptografia de ponta a ponta a diversos dados, especialmente com a proteção avançada ativada. O equívoco está na restrição final de acesso. Embora tenha integração nativa com aparelhos iOS, iPadOS e macOS, o serviço também pode ser acessado por navegador web e dispõe de versão compatível com o Windows.",
-  "pegadinha": "Usar dados técnicos corretos do iCloud (5 GB e criptografia ponta a ponta) para tornar verossímil a falsa exclusividade de acesso a aparelhos iOS e macOS.",
-  "conhecimento": "O iCloud tem cota gratuita de 5 GB, sincronização seletiva e criptografia ponta a ponta em dados específicos, além de acesso via navegador e versão para Windows.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-11",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Conceitos avançados em computação em nuvem",
-  "subassunto": "Plataforma Azure: máquinas virtuais Linux e modelos de implantação",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o Azure não se limita a sistemas Windows nem a nuvem pública, aceitando VMs Linux e modelos privado e híbrido.",
-  "enunciado": "Na plataforma de computação em nuvem Azure, embora desenvolvida para integração nativa com sistemas proprietários, admite-se a criação de máquinas virtuais com distribuições Linux, bem como a contratação de ambientes em nuvem pública, privada ou híbrida com cobrança conforme o uso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Azure integra-se de forma nativa a servidores e serviços do mesmo ecossistema corporativo, mas não se restringe a eles. A plataforma suporta linguagens abertas e permite criar máquinas virtuais com diversos sistemas operacionais, desde Windows Server até distribuições Linux. Além disso, o contratante pode estruturar soluções em nuvem pública, privada ou híbrida, pagando de acordo com os recursos consumidos.",
-  "pegadinha": "Presumir que o Azure aceita apenas máquinas virtuais Windows ou funciona exclusivamente como nuvem pública.",
-  "conhecimento": "A plataforma Azure permite criar máquinas virtuais com Windows Server ou distribuições Linux e opera em modelos de nuvem pública, privada ou híbrida com pagamento por uso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-info-x03-12",
-  "materia": "info",
-  "aula": "info-04",
-  "topico": "Conceitos avançados em computação em nuvem",
-  "subassunto": "Ferramentas colaborativas, método Kanban (Trello) e modelo de serviço",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir uso e configuração de um aplicativo pronto em nuvem (SaaS) do fornecimento de plataforma de desenvolvimento de software (PaaS).",
-  "enunciado": "Ferramentas colaborativas em nuvem, como o Trello — que organiza projetos por meio de cartões inspirados no método ágil Kanban —, priorizam a comunicação e o trabalho simultâneo em equipe, enquadrando-se, por permitirem configurar fluxos de tarefas, no modelo de serviço PaaS.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Trello realmente é uma ferramenta colaborativa baseada em nuvem que gerencia projetos por cartões no formato do método ágil Kanban, colocando a comunicação e a atuação simultânea da equipe no centro do processo. O erro está na classificação do modelo de serviço. Por entregar uma aplicação pronta para o usuário final acessar via navegador ou aplicativo, sem oferecer ambiente de programação para construir software próprio, trata-se de SaaS, e não de PaaS.",
-  "pegadinha": "Usar a possibilidade de configurar quadros e fluxos de tarefas como falsa justificativa para classificar uma ferramenta SaaS no modelo PaaS.",
-  "conhecimento": "Ferramentas colaborativas prontas em nuvem, como o Trello (baseado no método Kanban), pertencem ao modelo SaaS, e não ao PaaS.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-01",
-  "materia": "info",
-  "aula": "info-14",
-  "topico": "Conceitos básicos de hardware e software",
-  "subassunto": "BIOS, boot e tipo de memória",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a memória que guarda o BIOS é permanente (firmware) ou temporária.",
-  "enunciado": "Durante o processo de inicialização do computador, denominado boot, o equipamento executa o BIOS, programa básico pré-gravado em memória temporária que prepara o funcionamento inicial da máquina antes do carregamento dos demais programas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O processo de inicialização do computador chama-se boot e depende da execução inicial do BIOS, que é um programa básico gravado de fábrica. Entretanto, esse programa fica armazenado em uma memória permanente, na forma de firmware, justamente para não desaparecer quando o equipamento é desligado. Se estivesse em memória temporária, os dados se perderiam ao cortar a energia e a máquina não conseguiria ligar.",
-  "pegadinha": "Trocar memória permanente por memória temporária no meio de uma definição que parece toda correta.",
-  "conhecimento": "O BIOS é um firmware armazenado em memória permanente, executado durante o boot.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-02",
-  "materia": "info",
-  "aula": "info-14",
-  "topico": "Conceitos básicos de hardware e software",
-  "subassunto": "Placa-mãe, slots, barramentos, periféricos e UCP",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a função de cada componente físico (placa-mãe, slots, barramentos, periféricos e UCP) está exata.",
-  "enunciado": "Na arquitetura de um computador, a placa-mãe conecta os demais componentes internos e oferece encaixes denominados slots, que permitem acoplar placas de expansão e ligar periféricos aos barramentos por onde circulam os pulsos elétricos dos dados tratados pela Unidade Central de Processamento (UCP).",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A placa-mãe funciona como a base interna que interliga todas as peças físicas do computador. Nela existem encaixes chamados slots, usados para conectar placas de expansão que ligam os periféricos aos barramentos, os caminhos elétricos por onde os dados circulam. Todo cálculo e tomada de decisão sobre esses dados cabe ao processador, também chamado de CPU ou UCP.",
-  "pegadinha": "Reunir cinco componentes técnicos na mesma frase para induzir a dúvida sobre o papel dos slots e da sigla UCP.",
-  "conhecimento": "Placa-mãe, slots, barramentos, periféricos e UCP (processador) atuam de forma integrada no hardware.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-03",
-  "materia": "info",
-  "aula": "info-01",
-  "topico": "Redes de computadores",
-  "subassunto": "Topologia física e topologia lógica",
-  "dificuldade": 5,
-  "raciocinio": "Separar o desenho dos equipamentos ligados (física) do desenho da configuração das conexões (lógica).",
-  "enunciado": "No planejamento de uma rede corporativa, a topologia física representa o desenho formado pela configuração de conexão dos dados entre os dispositivos, ao passo que a topologia lógica corresponde exclusivamente à disposição material dos equipamentos interligados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Topologia é o desenho que descreve a estrutura de uma rede, dividido em dois aspectos distintos. A topologia física mostra o formato real gerado pela disposição dos equipamentos conectados, enquanto a topologia lógica representa o desenho formado pela configuração das conexões por onde os dados trafegam. A afirmação inverteu exatamente os dois conceitos.",
-  "pegadinha": "Inverter as definições de topologia física e topologia lógica usando linguagem técnica convincente.",
-  "conhecimento": "Topologia física diz respeito aos equipamentos conectados; topologia lógica, à configuração das conexões.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-04",
-  "materia": "info",
-  "aula": "info-01",
-  "topico": "Redes de computadores e internet",
-  "subassunto": "Backbone e largura de banda",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se backbone está definido como rede principal de transporte e largura de banda como capacidade de transmissão.",
-  "enunciado": "Na infraestrutura da rede mundial de computadores, o backbone corresponde à rede principal de transporte de alto desempenho encarregada das ligações centrais por onde trafegam os dados, enquanto a largura de banda expressa a medida da capacidade de transmissão de uma conexão ou de uma rede.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O backbone atua como a espinha dorsal da internet, concentrando as ligações principais de alto desempenho por onde circula o tráfego de dados entre redes menores. Já a largura de banda indica o quanto de dados uma conexão ou rede consegue transmitir em determinado espaço de tempo. Os dois conceitos foram apresentados com exatidão.",
-  "pegadinha": "Misturar dois termos técnicos estrangeiros na mesma frase para testar se o candidato confunde estrutura central com medida de capacidade.",
-  "conhecimento": "Backbone é a rede principal de transporte; largura de banda mede a capacidade de transmissão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-05",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Endereçamento na internet",
-  "subassunto": "Protocolo IP, domínio, URL e sistema DNS",
-  "dificuldade": 5,
-  "raciocinio": "Identificar qual protocolo realiza a tradução do nome de domínio para o endereço IP.",
-  "enunciado": "Quando um servidor digita uma URL no navegador para abrir uma página institucional, o protocolo IP executa a tradução do nome de domínio para o endereço numérico correspondente, dispensando o sistema DNS durante o processo de localização do destino.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O protocolo IP cuida do endereçamento numérico dos computadores na internet, mas não traduz nomes de domínio. Como os usuários normalmente digitam uma URL com um nome fácil de lembrar, entra em ação o sistema DNS, que tem justamente a função de converter esse nome de domínio no endereço IP do servidor. Sem o DNS, o navegador não faz essa tradução automaticamente pelo protocolo IP.",
-  "pegadinha": "Atribuir ao protocolo IP o trabalho de tradução que pertence ao sistema DNS.",
-  "conhecimento": "O IP fornece o endereço numérico, enquanto o DNS traduz nomes de domínio em endereços IP.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-06",
-  "materia": "info",
-  "aula": "info-09",
-  "topico": "Navegação na internet",
-  "subassunto": "Cookies",
-  "dificuldade": 5,
-  "raciocinio": "Verificar onde o cookie é armazenado e quais são suas finalidades típicas de identificação e rastreamento.",
-  "enunciado": "Durante o acesso a uma página na web, o site visitado pode gravar no disco rígido do computador do usuário um arquivo chamado cookie, dotado de um código que identifica esse usuário e pode ser lido depois para finalidades como marketing e rastreamento de navegação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cookies são pequenos arquivos com códigos gravados no computador do usuário pelo próprio site visitado. Eles servem para registrar e reconhecer aquele visitante em acessos seguintes, sendo amplamente utilizados para lembrar preferências, direcionar marketing e rastrear a navegação. Não se trata de um vírus, mas de um recurso padrão da web.",
-  "pegadinha": "Citar o termo rastreamento e gravação no disco rígido para fazer o candidato confundir cookie com programa malicioso.",
-  "conhecimento": "Cookie é um arquivo gravado no computador pelo site visitado para identificar o usuário e rastrear a navegação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-07",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Segurança em redes sem fio",
-  "subassunto": "Protocolos WAP e WPA",
-  "dificuldade": 5,
-  "raciocinio": "Atenção às siglas parecidas: WAP não é protocolo de criptografia de rede sem fio.",
-  "enunciado": "Para reforçar a proteção de uma rede sem fio institucional, além de posicionar e configurar adequadamente o ponto de acesso e definir uma senha forte, o administrador deve selecionar um protocolo de criptografia adequado, como o WAP, em substituição ao antigo padrão WEP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A proteção de redes sem fio realmente envolve boa localização e configuração do ponto de acesso, senha segura e uso de protocolos modernos de criptografia, como WPA, WPA2 ou WPA3, em vez do antigo WEP. O erro está na sigla WAP, que designa um protocolo antigo de comunicação sem fio usado para acesso à internet, e não um mecanismo de criptografia de redes sem fio.",
-  "pegadinha": "Trocar a sigla WPA (segurança sem fio) por WAP (antigo protocolo de comunicação sem fio).",
-  "conhecimento": "WEP, WPA, WPA2 e WPA3 são protocolos de criptografia de redes sem fio; WAP é um protocolo antigo de acesso sem fio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-08",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Segurança da informação",
-  "subassunto": "Autenticação e autorização",
-  "dificuldade": 5,
-  "raciocinio": "Checar a ordem entre autenticação e autorização e o papel dos grupos de privilégios.",
-  "enunciado": "Em um ambiente computacional protegido, a autorização constitui etapa posterior à autenticação e destina-se a determinar quais ações e recursos o usuário previamente reconhecido tem permissão para utilizar, sendo comum que esses privilégios decorram do grupo ao qual ele pertence.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Primeiro o sistema faz a autenticação, comparando as credenciais informadas para confirmar se o usuário é realmente quem afirma ser. Somente depois entra a autorização, que define o que aquele usuário pode fazer e quais recursos pode acessar. Na prática, essas permissões costumam ser organizadas em grupos mantidos em uma base central, e cada pessoa herda os direitos do seu grupo.",
-  "pegadinha": "Misturar sequência temporal e herança de permissões por grupo para testar se o candidato inverte autenticação com autorização.",
-  "conhecimento": "A autenticação comprova a identidade; a autorização vem depois e define os privilégios de acesso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-09",
-  "materia": "info",
-  "aula": "info-11",
-  "topico": "Segurança da informação",
-  "subassunto": "Certificação digital",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem ou o que pode ser vinculado a uma chave criptográfica em um certificado digital.",
-  "enunciado": "Na certificação digital, uma autoridade certificadora formaliza em meio eletrônico uma vinculação única, exclusiva e intransferível entre uma chave criptográfica e o titular identificado no certificado, o qual pode corresponder a uma pessoa física, a uma pessoa jurídica, a uma máquina ou a uma aplicação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A certificação digital é o processo eletrônico que liga, de modo único, exclusivo e intransferível, uma chave de criptografia a uma entidade. Essa garantia é emitida por uma autoridade certificadora dentro de um certificado digital. Embora muita gente associe o certificado apenas a pessoas ou empresas, ele também pode identificar máquinas e aplicações de sistema.",
-  "pegadinha": "Incluir máquina e aplicação ao lado de pessoa física e jurídica para induzir a falsa ideia de que o certificado só identifica pessoas.",
-  "conhecimento": "O certificado digital emitido por autoridade certificadora vincula uma chave criptográfica a pessoa física, jurídica, máquina ou aplicação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-10",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Códigos maliciosos",
-  "subassunto": "Backdoor e inclusão administrativa",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar da exceção: nem todo backdoor é instalado por invasor; há casos inseridos pelo próprio fabricante.",
-  "enunciado": "Embora o backdoor seja comumente empregado por invasores para manter acesso posterior a um equipamento comprometido por meio de serviços criados ou alterados, há situações em que esse recurso é inserido deliberadamente pelo próprio fabricante do programa, sob o argumento de atender a necessidades administrativas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Backdoor é um mecanismo que cria ou altera serviços no computador para permitir o retorno facilitado sem passar pelos controles comuns de acesso. Na maioria das vezes, está ligado a invasões para que o atacante volte à máquina comprometida. Contudo, também existem casos conhecidos em que fabricantes incluem esse tipo de porta nos próprios programas alegando necessidade de suporte ou administração.",
-  "pegadinha": "Cobrar a exceção de backdoors criados deliberadamente por fabricantes, levando quem associa o termo apenas a invasores a marcar errado.",
-  "conhecimento": "Backdoors permitem retorno a um sistema e podem ser instalados por invasores ou, excepcionalmente, por fabricantes para fins administrativos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-11",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Ferramentas de proteção e redes",
-  "subassunto": "Servidor proxy",
-  "dificuldade": 5,
-  "raciocinio": "Conferir qual endereço IP o servidor proxy apresenta nas requisições feitas para fora da rede interna.",
-  "enunciado": "Ao operar como intermediário entre estações de uma rede interna e a internet para fins de segurança, controle administrativo e cache, o servidor proxy repassa os pedidos ao ambiente externo identificando-se obrigatoriamente com o endereço IP da estação interna que originou a requisição, em vez de empregar seu próprio IP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O servidor proxy realmente funciona como intermediário entre os computadores da rede interna e a internet, oferecendo controle administrativo, mais segurança e serviço de cache. Porém, quando precisa buscar um recurso fora da rede, ele faz o pedido usando o seu próprio endereço IP, ocultando o endereço da estação solicitante. Por isso mesmo o proxy é útil em ambientes onde a rede interna não dispõe de endereços IP registrados para cada computador.",
-  "pegadinha": "Descrever corretamente todas as funções do proxy e inverter justamente qual endereço IP é usado na comunicação externa.",
-  "conhecimento": "O servidor proxy atua como intermediário e faz requisições externas usando o próprio endereço IP, não o da estação interna.",
   "origem": "inedita"
  }
 ];

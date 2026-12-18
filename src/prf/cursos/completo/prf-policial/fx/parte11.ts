@@ -3,6 +3,1792 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-transito-04-1-06",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "prazo para julgar o recurso",
+  "dificuldade": 5,
+  "enunciado": "A Jari dispõe de doze meses, contados do recebimento do recurso, para julgá-lo, sob pena de prescrição da pretensão punitiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo é de 24 meses, contado do recebimento do recurso pelo órgão julgador (art. 285, § 6º). A consequência está certa: passar do prazo leva à prescrição da pretensão punitiva (art. 289-A).",
+  "pegadinha": "A consequência verdadeira faz aceitar o prazo errado.",
+  "conhecimento": "Jari: 24 meses para julgar; depois, prescrição (arts. 285, § 6º, e 289-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-07",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso pela autoridade",
+  "dificuldade": 5,
+  "enunciado": "Provido pela Jari o recurso do condutor, a autoridade que impôs a penalidade pode recorrer dessa decisão no prazo de trinta dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 288, § 1º, permite recurso dos dois lados. Se a Jari nega, recorre o responsável pela infração. Se a Jari aceita o recurso, quem pode recorrer é a autoridade que aplicou a penalidade.",
+  "pegadinha": "Pensar que só o condutor recorre.",
+  "conhecimento": "Decisão da Jari a favor do condutor: a autoridade pode recorrer em 30 dias (art. 288, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-08",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "segunda instância de multa da União",
+  "dificuldade": 5,
+  "enunciado": "O recurso contra decisão da Jari em multa aplicada por órgão da União é julgado pelo Cetran do estado em que a infração foi cometida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a penalidade é de órgão da União, quem julga é um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (art. 289, I). O Cetran julga as penalidades de órgãos estaduais e municipais.",
+  "pegadinha": "Aplicar a regra dos órgãos estaduais à multa federal.",
+  "conhecimento": "Multa de órgão da União: colegiado especial; de estado ou município: Cetran (art. 289).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-09",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "quem nomeia os membros do Cetran",
+  "dificuldade": 5,
+  "enunciado": "Os membros do Cetran são nomeados pelo Governador do estado, devem ter reconhecida experiência em trânsito e cumprem mandato de dois anos, admitida a recondução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
+  "pegadinha": "Trocar a recondução admitida por recondução vedada.",
+  "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-10",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso sem pagamento da multa",
+  "dificuldade": 5,
+  "enunciado": "O recurso do infrator à Jari prescinde do pagamento prévio da multa, exigência que o CTB mantém para o recurso em segunda instância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
+  "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
+  "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-11",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso apresentado no domicílio",
+  "dificuldade": 5,
+  "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado ao órgão de trânsito da residência do infrator, que o remeterá à autoridade que impôs a penalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 287 facilita a defesa de quem mora longe do lugar da infração. O órgão da residência só recebe e encaminha. Quem puniu continua sendo o responsável pelo processo.",
+  "pegadinha": "Achar que o órgão do domicílio passa a julgar o recurso.",
+  "conhecimento": "Infração em outra localidade: o recurso pode ser entregue no órgão do domicílio (art. 287).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-12",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "informações pedidas pela Jari",
+  "dificuldade": 5,
+  "enunciado": "Entre as competências da Jari está a de anular de ofício as autuações em que observar problemas que se repitam sistematicamente, ainda que não tenha havido recurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Jari julga recursos. Quando percebe problemas que se repetem nas autuações, ela encaminha a informação aos órgãos de trânsito (art. 17, III). Não há previsão de anular autuação sem recurso.",
+  "pegadinha": "O começo lembra o texto da lei, mas a providência é outra.",
+  "conhecimento": "Jari: julga recursos, pede informações e comunica problemas repetidos (art. 17).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-13",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "encerramento da instância administrativa",
+  "dificuldade": 5,
+  "enunciado": "A falta de interposição de recurso no prazo legal encerra a instância administrativa de julgamento da penalidade, assim como a encerra o julgamento do recurso contra a decisão da Jari.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 290 lista os casos de encerramento. Entre eles estão o julgamento do recurso contra a decisão da Jari e a falta de recurso no prazo. Também encerra o pagamento com reconhecimento da infração, sem defesa nem recurso.",
+  "pegadinha": "Supor que só o julgamento final encerra o processo.",
+  "conhecimento": "Encerram a via administrativa: julgamento em 2ª instância, falta de recurso no prazo ou pagamento com reconhecimento (art. 290).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-14",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "credenciamento de escolta",
+  "dificuldade": 5,
+  "enunciado": "No âmbito das rodovias e estradas federais, compete à PRF credenciar os serviços de escolta, bem como fiscalizar e adotar medidas de segurança relativas à remoção de veículos, à escolta e ao transporte de carga indivisível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a competência do art. 20, V. Além de fiscalizar, a PRF credencia quem presta o serviço de escolta de cargas.",
+  "pegadinha": "Atribuir o credenciamento ao órgão rodoviário.",
+  "conhecimento": "A PRF credencia os serviços de escolta (CTB, art. 20, V).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-15",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "suspensão e comunicação",
+  "dificuldade": 5,
+  "enunciado": "Aplicada pela PRF a suspensão do direito de dirigir prevista de forma específica para a infração, a penalidade deve ser comunicada ao Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF pode aplicar essa suspensão, mas a comunicação é feita ao órgão máximo executivo de trânsito da União (art. 20, XII), e não ao Contran, que é o órgão normativo.",
+  "pegadinha": "Só o destinatário da comunicação foi trocado.",
+  "conhecimento": "Suspensão aplicada pela PRF: comunicar ao órgão máximo executivo de trânsito da União (art. 20, XII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-16",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "patrimônio protegido pelo patrulhamento",
+  "dificuldade": 5,
+  "enunciado": "O patrulhamento ostensivo realizado pela PRF tem por objetivo preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, II, inclui os dois patrimônios, o da União e o de terceiros. Terceiros são as outras pessoas, físicas ou jurídicas.",
+  "pegadinha": "Achar que a PRF protege só o patrimônio da União.",
+  "conhecimento": "Patrulhamento: ordem, incolumidade das pessoas, patrimônio da União e de terceiros (art. 20, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-17",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "estudos sobre sinistros",
+  "dificuldade": 5,
+  "enunciado": "Compete à PRF coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, cabendo ao órgão rodoviário federal, com exclusividade, adotar medidas operacionais preventivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A própria PRF adota ou indica as medidas operacionais preventivas e depois as encaminha ao órgão rodoviário federal (art. 20, VII). Não existe a exclusividade citada.",
+  "pegadinha": "A primeira parte é cópia da lei; o erro vem na divisão de tarefas.",
+  "conhecimento": "A PRF coleta dados, faz estudos e adota ou indica medidas preventivas (art. 20, VII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-18",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "poluentes e ruído",
+  "dificuldade": 5,
+  "enunciado": "Compete à PRF fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga e prestar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 20, XI. A fiscalização de poluentes e ruído nas rodovias federais é da PRF. Já o apoio às ações próprias dos órgãos ambientais depende de pedido.",
+  "pegadinha": "Pensar que o tema é só dos órgãos ambientais.",
+  "conhecimento": "Poluentes e ruído: fiscalização da PRF, com apoio aos órgãos ambientais quando solicitado (art. 20, XI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-19",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "arrecadação de estadia e remoção",
+  "dificuldade": 5,
+  "enunciado": "Nas rodovias federais, a PRF arrecada as multas que aplica, mas os valores de estadia e remoção de veículos são arrecadados pelo órgão executivo rodoviário da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, III, dá à PRF a arrecadação das multas e também dos valores de estadia e remoção de veículos, objetos e animais, além dos de escolta de cargas superdimensionadas ou perigosas.",
+  "pegadinha": "Reconhecer a multa e duvidar do resto.",
+  "conhecimento": "A PRF arrecada multas e valores de estadia, remoção e escolta (art. 20, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-20",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "educação para o trânsito",
+  "dificuldade": 5,
+  "enunciado": "A participação da PRF em projetos e programas de educação e segurança deve seguir as diretrizes estabelecidas pelo Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, IX, manda a PRF promover e participar desses projetos e programas de acordo com as diretrizes do Contran, que é o órgão normativo do sistema.",
+  "pegadinha": "Trocar o Contran pelo órgão máximo executivo.",
+  "conhecimento": "Programas de educação da PRF seguem as diretrizes do Contran (art. 20, IX).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-21",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "direito de vizinhança",
+  "dificuldade": 5,
+  "enunciado": "Constatada construção não autorizada na faixa da rodovia federal, cabe à PRF comunicar o fato ao órgão rodoviário, único competente para promover a interdição da obra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF deve zelar pelas normas do direito de vizinhança e promover ela mesma a interdição de construções e instalações não autorizadas (art. 20, VI). O que ela pede ao órgão rodoviário são medidas emergenciais.",
+  "pegadinha": "Confundir a interdição com o pedido de medidas emergenciais.",
+  "conhecimento": "A PRF promove a interdição de construções não autorizadas (art. 20, VI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-22",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "integração para compensação de multas",
+  "dificuldade": 5,
+  "enunciado": "A integração da PRF a outros órgãos do Sistema Nacional de Trânsito, para arrecadação e compensação das multas que impõe, visa, entre outros fins, à unificação do licenciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, X, aponta como finalidades a unificação do licenciamento e a simplificação e a rapidez das transferências de veículos e de prontuários entre as unidades da Federação.",
+  "pegadinha": "Achar que licenciamento não tem relação com a PRF.",
+  "conhecimento": "Integração da PRF: arrecadar e compensar multas, com vistas à unificação do licenciamento (art. 20, X).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-23",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "âmbito de atuação",
+  "dificuldade": 5,
+  "enunciado": "As competências atribuídas à PRF pelo CTB são exercidas nas rodovias federais, ao passo que nas estradas federais, por não serem pavimentadas, a fiscalização cabe à polícia militar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20 fala em rodovias e estradas federais. O pavimento diferencia uma da outra, mas não muda a competência da PRF.",
+  "pegadinha": "A diferença entre estrada e rodovia é verdadeira, mas não serve para isso.",
+  "conhecimento": "A PRF atua nas rodovias e nas estradas federais (art. 20, caput).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-24",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "suspensão por pontos",
+  "dificuldade": 5,
+  "enunciado": "Não se inclui entre as competências da PRF a aplicação da suspensão do direito de dirigir decorrente da soma de pontos do condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
+  "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
+  "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-01",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "parada obrigatória à frente",
+  "dificuldade": 5,
+  "enunciado": "A placa que avisa “parada obrigatória à frente” classifica-se como de advertência e, por si só, não obriga o condutor a parar no ponto em que ela está instalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa placa avisa que adiante existe uma parada obrigatória. Quem manda parar é a outra, a octogonal com a palavra “PARE”, que é de regulamentação e vale no local onde está.",
+  "pegadinha": "O nome “parada obrigatória” leva a pensar em placa de regulamentação.",
+  "conhecimento": "Advertência avisa do que vem à frente; regulamentação manda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-02",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "placas sobre ciclistas",
+  "dificuldade": 5,
+  "enunciado": "As placas “passagem sinalizada de ciclistas” e “circulação exclusiva de ciclistas” classificam-se, ambas, como placas de advertência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira avisa que há ciclistas atravessando e é de advertência. A segunda impõe quem pode circular ali e, por isso, é de regulamentação.",
+  "pegadinha": "O mesmo assunto, ciclistas, aparece em dois tipos de placa.",
+  "conhecimento": "Passagem sinalizada: advertência. Circulação exclusiva: regulamentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-03",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "duplo sentido de circulação",
+  "dificuldade": 5,
+  "enunciado": "As placas que informam o sentido de circulação da via e o duplo sentido de circulação são de regulamentação, ainda que pareçam ter caráter apenas informativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Elas dizem em que sentido se pode circular. Quem anda no sentido contrário descumpre uma ordem. Por isso são de regulamentação, e não de indicação.",
+  "pegadinha": "Confundir informar a regra com apenas orientar o caminho.",
+  "conhecimento": "Placas de sentido de circulação são de regulamentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-04",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "cores das placas de indicação",
+  "dificuldade": 5,
+  "enunciado": "Nas placas de indicação, o fundo marrom identifica os serviços auxiliares, como posto de abastecimento e hospital, e o fundo azul identifica os atrativos turísticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As cores foram trocadas. O azul é dos serviços auxiliares, e o marrom é dos atrativos turísticos. O verde costuma ser usado na orientação de destino nas rodovias.",
+  "pegadinha": "As duas cores existem; só mudaram de lugar.",
+  "conhecimento": "Azul: serviços auxiliares. Marrom: atrativos turísticos. Verde: destino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-05",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "Cruz de Santo André",
+  "dificuldade": 5,
+  "enunciado": "A Cruz de Santo André, utilizada em passagem de nível, é sinal de advertência que não segue a forma padrão desse tipo de placa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A forma padrão da advertência é a quadrada, com uma diagonal na vertical. A Cruz de Santo André tem forma de X e, mesmo assim, é de advertência.",
+  "pegadinha": "Excluir a cruz da advertência por não ter a forma de losango.",
+  "conhecimento": "Cruz de Santo André: advertência com forma própria, em X.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-06",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "placas educativas",
+  "dificuldade": 5,
+  "enunciado": "As placas que indicam atrativos turísticos e as placas educativas classificam-se como de indicação, ao passo que as de identificação de rodovia classificam-se como de regulamentação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três são placas de indicação. Identificar a rodovia é orientar o usuário, e não impor uma ordem. A regulamentação traz obrigações, proibições e restrições.",
+  "pegadinha": "Duas das três classificações estão certas; o erro está na última.",
+  "conhecimento": "Identificação de rodovia, atrativos turísticos e educativas: todas de indicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-07",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "advertência em obras",
+  "dificuldade": 5,
+  "enunciado": "Na sinalização temporária de obras, as placas de advertência utilizam fundo laranja, em lugar do amarelo da sinalização permanente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cor laranja avisa que a situação é temporária. A advertência comum, permanente, continua com fundo amarelo e símbolo preto.",
+  "pegadinha": "Lembrar só do amarelo como cor da advertência.",
+  "conhecimento": "Advertência temporária de obras: fundo laranja.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-08",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "tarja vermelha",
+  "dificuldade": 5,
+  "enunciado": "Excetuadas as placas de parada obrigatória e de dê a preferência, as placas de regulamentação têm forma circular, fundo branco, orla vermelha e tarja vermelha na diagonal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A forma circular, o fundo branco e a orla vermelha são a regra. A tarja na diagonal aparece só nas placas que proíbem. As de obrigação, como a de sentido obrigatório, não têm tarja.",
+  "pegadinha": "Três características corretas escondem a quarta, que não é geral.",
+  "conhecimento": "Tarja vermelha: só nas placas de proibição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-09",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "mensagens variáveis",
+  "dificuldade": 5,
+  "enunciado": "Um painel eletrônico que informa ao condutor, por mensagens que se alteram conforme as condições do trânsito, pode integrar a sinalização vertical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sinalização vertical transmite mensagens de caráter permanente e, eventualmente, variável. O que a define é a posição vertical, ao lado da pista ou suspenso sobre ela, e não a placa fixa.",
+  "pegadinha": "Achar que painel eletrônico é sempre sinalização luminosa.",
+  "conhecimento": "Sinalização vertical: mensagem permanente e, eventualmente, variável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-10",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "estacionamento de uso coletivo",
+  "dificuldade": 5,
+  "enunciado": "A instalação da sinalização de trânsito no estacionamento de um supermercado aberto ao público cabe ao órgão municipal de trânsito, por se tratar de via terrestre para os efeitos do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O estacionamento de uso coletivo é mesmo tratado como via terrestre. Porém a responsabilidade pela instalação da sinalização ali é do proprietário (art. 80, § 3º).",
+  "pegadinha": "O motivo apresentado é verdadeiro, mas não muda o responsável.",
+  "conhecimento": "Estacionamento privado de uso coletivo e condomínio: sinaliza o proprietário (art. 80, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-11",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "publicidade ao longo da via",
+  "dificuldade": 5,
+  "enunciado": "A instalação de painel publicitário ao longo da via, sem contato com a sinalização, depende de prévia aprovação do órgão com circunscrição sobre a via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 83 não proíbe a publicidade ao longo da via. Ele exige aprovação prévia. O que é proibido é colocar publicidade sobre o sinal ou junto dele (art. 82).",
+  "pegadinha": "Confundir com a proibição total de publicidade na própria placa.",
+  "conhecimento": "Publicidade ao longo da via: permitida com aprovação prévia (art. 83).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-12",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "quem autoriza a sinalização experimental",
+  "dificuldade": 5,
+  "enunciado": "Cabe ao Contran autorizar, em caráter experimental e por período prefixado, a utilização de sinalização não prevista no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem autoriza é o órgão máximo executivo de trânsito da União (art. 80, § 2º). O caráter experimental e o período prefixado estão de acordo com a lei.",
+  "pegadinha": "O texto antigo da lei citava o Contran, e muitos materiais ainda repetem isso.",
+  "conhecimento": "Sinalização experimental: autoriza o órgão máximo executivo de trânsito da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-13",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "sinalização de vagas reservadas",
+  "dificuldade": 5,
+  "enunciado": "As vagas de estacionamento regulamentado devem ter, além da placa que indica a sua destinação, placa com os dados sobre a infração por estacionamento indevido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a exigência do art. 86-A, que vale, por exemplo, para vagas de pessoa idosa e de pessoa com deficiência. São duas informações: para quem é a vaga e qual a infração de quem a usa sem direito.",
+  "pegadinha": "Achar que basta a placa com o símbolo da vaga.",
+  "conhecimento": "Vaga regulamentada: placa da destinação e placa com os dados da infração (art. 86-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-14",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "efeito da sinalização insuficiente",
+  "dificuldade": 5,
+  "enunciado": "Constatada a insuficiência da sinalização no local da infração, a multa aplicada deve ser convertida em advertência por escrito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com sinalização insuficiente ou incorreta, nenhuma sanção é aplicada (art. 90). A advertência por escrito também é penalidade e, por isso, não pode substituir a multa nesse caso.",
+  "pegadinha": "A conversão parece uma solução justa, mas não existe na lei.",
+  "conhecimento": "Sinalização insuficiente ou incorreta: não se aplica sanção alguma (art. 90).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-15",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "decisão sobre o pedido experimental",
+  "dificuldade": 5,
+  "enunciado": "Diante do pedido de uso de sinalização experimental, o órgão máximo executivo de trânsito da União pode autorizar o uso, autorizar somente testes ou proibir a sinalização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regulamentação dá essas três saídas. Autorizar testes é um passo menor do que autorizar o uso na via pelo prazo pedido.",
+  "pegadinha": "Pensar que a resposta só pode ser sim ou não.",
+  "conhecimento": "Pedido experimental: autorizar o uso, autorizar testes ou proibir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-16",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "obstáculo na calçada",
+  "dificuldade": 5,
+  "enunciado": "O obstáculo à livre circulação que não possa ser retirado deve ser devida e imediatamente sinalizado, ainda que esteja na calçada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 94 trata da via e também da calçada. Primeiro se retira o obstáculo. Se isso não for possível, ele precisa ser sinalizado na hora.",
+  "pegadinha": "Achar que a regra só protege os veículos.",
+  "conhecimento": "Obstáculo na via ou na calçada: retirar ou, se impossível, sinalizar de imediato (art. 94).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-17",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "multa e responsabilidade civil e penal",
+  "dificuldade": 5,
+  "enunciado": "A multa aplicada a quem inicia evento na via sem a permissão prévia exclui a responsabilização civil pelos mesmos fatos, mas não a penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A multa é aplicada independentemente das cominações cíveis e penais (art. 95, § 3º). Assim, o responsável pode pagar a multa, indenizar os danos e ainda responder pelo crime, se houver.",
+  "pegadinha": "Só metade da afirmação é verdadeira.",
+  "conhecimento": "Multa do art. 95 não afasta responsabilidade civil nem penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-18",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "multa diária até regularizar",
+  "dificuldade": 5,
+  "enunciado": "Além da multa pelo descumprimento das regras sobre obras na via, incide multa diária no mesmo valor, contada a partir do prazo final concedido pela autoridade de trânsito, até a regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 3º, prevê as duas. A multa diária não corre desde o primeiro dia da obra. Ela começa quando termina o prazo dado pela autoridade para regularizar.",
+  "pegadinha": "Contar a multa diária desde o início da obra.",
+  "conhecimento": "Multa diária: começa após o prazo final concedido pela autoridade (art. 95, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-19",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "projeto de polo atrativo de trânsito",
+  "dificuldade": 5,
+  "enunciado": "O projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem previsão de área para estacionamento, desde que indique as vias de acesso e conte com a anuência do órgão de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 93 exige três coisas juntas: anuência prévia do órgão com circunscrição sobre a via, área para estacionamento e indicação das vias de acesso adequadas. Uma não substitui a outra.",
+  "pegadinha": "Dois requisitos verdadeiros são usados para dispensar o terceiro.",
+  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso (art. 93).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-20",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "normas de engenharia de tráfego",
+  "dificuldade": 5,
+  "enunciado": "As normas e os regulamentos adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego são estabelecidos pelo Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 91. O órgão local escolhe e executa a solução na sua via, mas segue os padrões fixados pelo Contran.",
+  "pegadinha": "Atribuir a norma ao órgão rodoviário, que só a executa.",
+  "conhecimento": "Padrões nacionais de Engenharia de Tráfego: Contran (art. 91).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-21",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "multa ao servidor",
+  "dificuldade": 5,
+  "enunciado": "O servidor público responsável pela aprovação de projeto de polo atrativo de trânsito em desacordo com o CTB não se sujeita à multa diária, prevista apenas para as irregularidades em obras e eventos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 4º, alcança quem descumpre o próprio art. 95 e também os arts. 93 e 94. Como o polo atrativo está no art. 93, o servidor responsável paga multa diária de 50% do dia de vencimento ou remuneração.",
+  "pegadinha": "A multa fica no artigo das obras, mas alcança os dois anteriores.",
+  "conhecimento": "Servidor: multa diária de 50% do dia de remuneração, nos casos dos arts. 93, 94 e 95.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-22",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "fixação do valor da multa",
+  "dificuldade": 5,
+  "enunciado": "Na fixação da multa pelo descumprimento das regras sobre obras e eventos na via, consideram-se a dimensão da obra ou do evento e o prejuízo causado ao trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CTB dá um valor mínimo e um máximo. Para escolher o valor, a autoridade olha o tamanho da obra ou do evento e quanto o trânsito foi prejudicado (art. 95, § 3º).",
+  "pegadinha": "Procurar critérios como reincidência ou renda, que não estão na regra.",
+  "conhecimento": "Critérios da multa: dimensão da obra ou evento e prejuízo ao trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-23",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "quem avisa a comunidade",
+  "dificuldade": 5,
+  "enunciado": "Em caso de interdição programada da via, cabe ao responsável pela obra avisar a comunidade, pelos meios de comunicação social, com quarenta e oito horas de antecedência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
+  "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
+  "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-24",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "evento em rodovia federal",
+  "dificuldade": 5,
+  "enunciado": "A permissão prévia para evento que possa interromper a circulação em uma rodovia federal deve ser dada pelo órgão com circunscrição sobre a rodovia, não bastando a autorização do município em que o trecho se localiza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95 exige permissão de quem tem circunscrição sobre a via. Na rodovia federal, esse órgão é da União. O município não decide sobre ela, mesmo que o trecho passe pelo seu território.",
+  "pegadinha": "Confundir o lugar do evento com quem responde pela via.",
+  "conhecimento": "A permissão é do órgão com circunscrição sobre a via (art. 95).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-25",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "natureza da punição",
+  "dificuldade": 5,
+  "enunciado": "Iniciar obra que perturbe a circulação sem permissão prévia é infração gravíssima, com registro de sete pontos na habilitação do responsável pela execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 3º, prevê uma multa própria, entre R$ 81,35 e R$ 488,10, além da multa diária. Não há classificação em leve, média, grave ou gravíssima nem pontos na habilitação.",
+  "pegadinha": "Usar a tabela de infrações dos condutores para quem executa obra.",
+  "conhecimento": "Obra sem permissão: multa própria de R$ 81,35 a R$ 488,10, sem pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-01",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação e exames",
+  "subassunto": "quem pode aplicar os exames",
+  "dificuldade": 5,
+  "enunciado": "Os exames de habilitação, inclusive o de direção veicular, podem ser aplicados por entidades privadas credenciadas pelo órgão executivo de trânsito, conforme as normas do Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O credenciamento de entidades públicas ou privadas é possível para os exames de habilitação, mas o art. 148 deixa de fora justamente o de direção veicular.",
+  "pegadinha": "A palavra “inclusive” ocupa o lugar de “exceto”.",
+  "conhecimento": "Exames podem ser credenciados, exceto o de direção veicular (art. 148).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-02",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "retenção de transporte coletivo",
+  "dificuldade": 5,
+  "enunciado": "A critério do agente, pode deixar de ser retido de imediato o ônibus que transporta passageiros, desde que ofereça condições de segurança para circular em via pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
+  "pegadinha": "Achar que a retenção é sempre automática.",
+  "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-03",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "falta de condutor habilitado",
+  "dificuldade": 5,
+  "enunciado": "Se nenhum condutor habilitado se apresentar no local, o veículo em condições de segurança permanecerá retido na via, sob a guarda do agente, até o prazo de trinta dias para a regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
+  "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
+  "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-04",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "limite da cobrança da estada",
+  "dificuldade": 5,
+  "enunciado": "Um veículo que ficou nove meses no depósito só pode ter a estada cobrada, no máximo, pelo período correspondente a seis meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cobrança é feita pelos dias em que o veículo ficou no depósito, mas tem teto de seis meses (art. 271, § 10). Os três meses restantes não podem ser cobrados.",
+  "pegadinha": "Aplicar só a primeira parte da regra, a do período integral.",
+  "conhecimento": "Despesas de remoção e estada: período integral em dias, até o limite de seis meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-05",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "notificação do proprietário ausente",
+  "dificuldade": 5,
+  "enunciado": "Não estando presente o proprietário no momento da remoção do veículo, a notificação sobre as providências para a restituição será feita diretamente por edital, no prazo de dez dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de dez dias está certo, mas a notificação vai primeiro por remessa postal ou meio tecnológico que garanta a ciência. O edital só é usado se essa tentativa falhar (art. 271, § 6º).",
+  "pegadinha": "O edital direto é a regra para o veículo licenciado no exterior.",
+  "conhecimento": "Proprietário ausente: notificação em dez dias, por via postal ou tecnológica; edital só depois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-06",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "documento digital",
+  "dificuldade": 5,
+  "enunciado": "A apresentação da CNH apenas em meio digital não impede a medida administrativa de recolhimento do documento, que se efetiva por registro no Renach.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Não há papel para o agente guardar, mas a medida existe. Ela é feita no Renach para os documentos de habilitação e no Renavam para os documentos do veículo (art. 269, § 5º).",
+  "pegadinha": "Pensar que o documento digital impede a medida administrativa.",
+  "conhecimento": "Documento digital: recolhimento por registro no Renach ou no Renavam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-07",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "transbordo da carga",
+  "dificuldade": 5,
+  "enunciado": "O transbordo da carga com peso excedente é feito à custa do embarcador e, uma vez realizado, afasta a multa por excesso de peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem paga o transbordo é o proprietário do veículo, e a multa continua aplicável (art. 275). O transbordo serve apenas para que o veículo possa seguir viagem.",
+  "pegadinha": "Corrigir a irregularidade não apaga a infração já cometida.",
+  "conhecimento": "Transbordo: à custa do proprietário do veículo e sem prejuízo da multa (art. 275).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-08",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "veículo sinistrado sem responsável",
+  "dificuldade": 5,
+  "enunciado": "O veículo sinistrado, quando não houver responsável por ele no local, poderá ser removido para o depósito mesmo que não se constate infração de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 279-A autoriza a remoção do veículo abandonado ou sinistrado sem exigir infração. No caso do sinistrado, é preciso que não haja no local quem responda por ele.",
+  "pegadinha": "Ligar toda remoção a uma infração cometida.",
+  "conhecimento": "Veículo abandonado ou sinistrado: remoção independe de infração (art. 279-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-09",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "disco do registrador de velocidade",
+  "dificuldade": 5,
+  "enunciado": "Em sinistro com vítima, o policial que primeiro chegar ao local deve retirar o disco do registrador instantâneo de velocidade e tempo, para preservar a prova.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa situação, somente o perito oficial encarregado do levantamento pode retirar o disco ou a unidade armazenadora (art. 279). Ao policial cabe preservar o local e o equipamento.",
+  "pegadinha": "A finalidade de preservar a prova parece justificar a retirada.",
+  "conhecimento": "Sinistro com vítima: só o perito oficial retira o disco do registrador (art. 279).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-10",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "reparo fora do depósito",
+  "dificuldade": 5,
+  "enunciado": "Se o reparo exigido para a liberação não puder ser feito no depósito, o veículo removido será liberado para conserto na forma transportada, mediante autorização e com prazo para reapresentação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O veículo sai para ser consertado, mas não sai rodando. A autoridade autoriza o transporte e marca o prazo para que ele seja reapresentado (art. 271, § 3º).",
+  "pegadinha": "Supor que o veículo só sai depois de consertado.",
+  "conhecimento": "Reparo impossível no depósito: sai transportado, com autorização e prazo de reapresentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-11",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "venda sem transferência",
+  "dificuldade": 5,
+  "enunciado": "Vendido o veículo e não transferida a propriedade em trinta dias, a medida administrativa prevista é o recolhimento do Certificado de Licenciamento Anual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso, recolhe-se o Certificado de Registro (art. 273, II). O de Licenciamento Anual é recolhido, por exemplo, quando o prazo de licenciamento está vencido (art. 274, II).",
+  "pegadinha": "Trocar os dois certificados do veículo.",
+  "conhecimento": "Propriedade não transferida em trinta dias: recolhe-se o Certificado de Registro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-12",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "excesso de peso nos eixos",
+  "dificuldade": 5,
+  "enunciado": "A infração é de responsabilidade do transportador se a carga de um único remetente, com peso corretamente declarado e dentro do limite total, causar excesso em um dos eixos por má distribuição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O transportador responde pelo excesso nos eixos (art. 257, § 5º). O embarcador só responderia se, além de único remetente, tivesse declarado peso menor que o aferido, o que não ocorreu.",
+  "pegadinha": "Ver “único remetente” e apontar logo o embarcador.",
+  "conhecimento": "Excesso nos eixos sem declaração a menor: responde o transportador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-13",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "responsabilidade solidária",
+  "dificuldade": 5,
+  "enunciado": "Havendo responsabilidade solidária entre o proprietário e o condutor, é imposta uma só penalidade, cujo valor pode ser cobrado integralmente de qualquer um dos dois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
+  "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
+  "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-14",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "indicação do principal condutor",
+  "dificuldade": 5,
+  "enunciado": "A indicação do principal condutor pelo proprietário só produz a inscrição do nome no Renavam depois de aceita pela pessoa indicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O proprietário pode indicar, mas ninguém vira principal condutor sem concordar. Depois da aceitação, o nome entra em campo próprio do cadastro do veículo (art. 257, § 10).",
+  "pegadinha": "Tratar a indicação como ato só do proprietário.",
+  "conhecimento": "Principal condutor: indicação do proprietário e aceitação do indicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-15",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "exclusão do principal condutor",
+  "dificuldade": 5,
+  "enunciado": "Uma vez inscrito no Renavam, o principal condutor só pode ser excluído do cadastro a pedido do proprietário do veículo ou em razão da transferência da propriedade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O próprio principal condutor também pode pedir a exclusão. Ela ocorre ainda quando outro principal condutor é indicado (art. 257, § 11).",
+  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas não são as únicas.",
+  "conhecimento": "Exclusão: venda do veículo, pedido do condutor ou do proprietário e nova indicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-16",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "condutor sem categoria compatível",
+  "dificuldade": 5,
+  "enunciado": "Cabe ao proprietário a responsabilidade pela infração referente à falta de habilitação compatível daquele que conduz o seu veículo, quando ela for exigida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 257, § 2º, coloca a habilitação legal e compatível dos condutores entre os deveres do proprietário. Antes de entregar o veículo, ele deve conferir se a categoria do documento serve.",
+  "pegadinha": "Achar que tudo o que envolve a CNH é só do condutor.",
+  "conhecimento": "Habilitação compatível de quem conduz: dever do proprietário (art. 257, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-17",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "início do prazo de indicação",
+  "dificuldade": 5,
+  "enunciado": "Quando a identificação do infrator não é imediata, o proprietário tem trinta dias, contados da data da infração, para apresentá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São trinta dias, mas contados da notificação da autuação (art. 257, § 7º). Se a contagem começasse na data da infração, o prazo poderia acabar antes de o proprietário saber da autuação.",
+  "pegadinha": "O número está certo; o início da contagem, não.",
+  "conhecimento": "Indicação do condutor: trinta dias da notificação da autuação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-18",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "condutor identificado na abordagem",
+  "dificuldade": 5,
+  "enunciado": "Se o condutor for identificado na abordagem, a empresa proprietária do veículo não se sujeita à nova multa por falta de identificação do infrator.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nova multa pune a pessoa jurídica que deixa de apresentar o infrator desconhecido (art. 257, § 8º). Se o agente já identificou o condutor no local, não há nada a indicar.",
+  "pegadinha": "Aplicar a nova multa a toda infração com veículo de empresa.",
+  "conhecimento": "Multa por não indicar condutor: só quando o infrator não foi identificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-19",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "licenciamento atrasado",
+  "dificuldade": 5,
+  "enunciado": "Se o veículo sem licenciamento for conduzido por pessoa que não seja a sua proprietária, a infração caberá ao condutor, por ter sido praticada na direção do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O licenciamento é condição prévia para o veículo circular, e cuidar dela é dever do proprietário (art. 257, § 2º). Ao condutor cabem os atos de direção, como avançar o sinal.",
+  "pegadinha": "O veículo estava em movimento, mas a falha é anterior à direção.",
+  "conhecimento": "Regularização prévia do veículo: responde o proprietário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-20",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "avaliação psicológica do suspenso",
+  "dificuldade": 5,
+  "enunciado": "O condutor suspenso do direito de dirigir deve, só por esse motivo, submeter-se tanto ao curso de reciclagem quanto à avaliação psicológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão obriga ao curso, mas não à avaliação psicológica. Esta é exigida de quem contribuiu para sinistro grave, foi condenado por delito de trânsito ou põe em risco a segurança do trânsito.",
+  "pegadinha": "Estender a avaliação a todos os casos de reciclagem.",
+  "conhecimento": "Avaliação psicológica: incisos III, IV e V do art. 268; a suspensão fica de fora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-21",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "condutor que põe em risco o trânsito",
+  "dificuldade": 5,
+  "enunciado": "A submissão ao curso de reciclagem do condutor que esteja colocando em risco a segurança do trânsito prescinde de suspensão do direito de dirigir e é acompanhada de avaliação psicológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 268, V, permite o curso a qualquer tempo nessa hipótese, sem suspensão, pontos ou condenação. O parágrafo único acrescenta a avaliação psicológica.",
+  "pegadinha": "Exigir suspensão anterior para impor o curso.",
+  "conhecimento": "Risco à segurança do trânsito: reciclagem a qualquer tempo, com avaliação psicológica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-22",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "sinistro grave e processo judicial",
+  "dificuldade": 5,
+  "enunciado": "O condutor que tenha contribuído para sinistro grave só pode ser submetido ao curso de reciclagem depois de concluído o processo judicial sobre o fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 268, III, manda aplicar o curso independentemente de processo judicial. O que importa é ter contribuído para o sinistro grave.",
+  "pegadinha": "Misturar com a hipótese da condenação por delito de trânsito.",
+  "conhecimento": "Sinistro grave com contribuição do condutor: reciclagem sem esperar a Justiça.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-23",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "nova opção pelo curso preventivo",
+  "dificuldade": 5,
+  "enunciado": "O motorista profissional que optar pelo curso preventivo de reciclagem não poderá fazer nova opção por ele no período de doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O curso preventivo elimina os pontos e evita a suspensão. Para que não seja usado sem limite, o CTB impede nova opção dentro de doze meses (art. 261, § 7º).",
+  "pegadinha": "Pensar que o curso pode ser refeito sempre que os pontos voltarem.",
+  "conhecimento": "Curso preventivo: uma opção a cada período de doze meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-24",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "pontos na advertência",
+  "dificuldade": 5,
+  "enunciado": "A penalidade de advertência por escrito dispensa o infrator do pagamento da multa, mas mantém o registro dos pontos da infração no prontuário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A advertência entra no lugar da multa e não gera pontos. Ela é registrada apenas para que se saiba que o infrator já recebeu o benefício.",
+  "pegadinha": "Achar que o benefício alcança só o valor da multa.",
+  "conhecimento": "Advertência por escrito: sem multa e sem pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-25",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "devolução da CNH",
+  "dificuldade": 5,
+  "enunciado": "Cumprido o prazo da suspensão, a CNH só é devolvida ao condutor depois de realizado também o curso de reciclagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CTB exige as duas coisas: cumprir a penalidade e fazer o curso (art. 261, § 2º). Terminado só o prazo, o condutor continua sem poder dirigir.",
+  "pegadinha": "Considerar que o fim do prazo, sozinho, encerra a restrição.",
+  "conhecimento": "Devolução da CNH: prazo cumprido e curso de reciclagem feito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-01",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "passageiro de ônibus sem cinto",
+  "dificuldade": 5,
+  "enunciado": "Em linha regular interestadual de ônibus, a infração praticada pelo passageiro que viaja sem o cinto de segurança não gera pontos para o condutor do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 259, § 4º, I, retira do condutor os pontos das infrações praticadas por passageiros do transporte rodoviário de longa distância. A infração existe, mas a pontuação não recai sobre ele.",
+  "pegadinha": "No carro particular, a falta do cinto do passageiro gera pontos ao condutor.",
+  "conhecimento": "Infração do passageiro de ônibus de longa distância: sem pontos para o condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-02",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "pontos e multa agravada",
+  "dificuldade": 5,
+  "enunciado": "A infração gravíssima punida com multa multiplicada por três gera vinte e um pontos no prontuário do condutor, pois o fator multiplicador também se aplica à pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O fator multiplicador atinge só o valor da multa. A infração gravíssima vale sete pontos, qualquer que seja o agravamento da multa (arts. 258, § 2º, e 259).",
+  "pegadinha": "Multiplicar os pontos junto com o dinheiro.",
+  "conhecimento": "Fator multiplicador altera o valor da multa, nunca os pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-03",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "quando a multa é agravada",
+  "dificuldade": 5,
+  "enunciado": "O enquadramento de uma infração como gravíssima não basta, por si só, para que a multa seja multiplicada, pois o fator precisa estar previsto no CTB para aquela infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há infrações gravíssimas com multa simples, como transportar criança sem as normas de segurança. O fator multiplicador só vale onde o próprio artigo o prevê (art. 258, § 2º).",
+  "pegadinha": "Associar toda gravíssima à multa multiplicada.",
+  "conhecimento": "Multa agravada depende de previsão expressa no artigo da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "objeto atirado do veículo",
+  "dificuldade": 5,
+  "enunciado": "O condutor que atira uma lata vazia pela janela do carro comete infração leve, desde que nenhum outro usuário da via seja atingido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172). A lei não exige que alguém seja atingido nem reduz a natureza quando não há dano.",
+  "pegadinha": "A condição sobre o dano foi inventada e parece razoável.",
+  "conhecimento": "Atirar ou abandonar objetos na via: infração média (art. 172).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-05",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "soma de pontos",
+  "dificuldade": 5,
+  "enunciado": "Um condutor identificado que cometeu uma infração grave, uma infração média e, em outra data, disputou corrida na via soma nove pontos no prontuário em razão dessas três infrações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A grave vale cinco pontos e a média vale quatro, o que dá nove. Disputar corrida é gravíssima, mas já é punida de forma específica com a suspensão e, por isso, não soma pontos (art. 259, § 4º, III).",
+  "pegadinha": "Somar os sete pontos da gravíssima e chegar a dezesseis.",
+  "conhecimento": "Infração punida de forma específica com suspensão não gera pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-06",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "quem arrecada a multa",
+  "dificuldade": 5,
+  "enunciado": "A multa por infração cometida em rodovia federal, com veículo registrado em outra unidade da Federação, é imposta e arrecadada pelo órgão executivo de trânsito do local de registro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem impõe e arrecada é o órgão com circunscrição sobre a via onde a infração ocorreu (art. 260). O órgão de registro do veículo pode ser comunicado e notificar o proprietário.",
+  "pegadinha": "Dar importância ao registro do veículo, e não ao local da infração.",
+  "conhecimento": "Multa: impõe e arrecada quem tem circunscrição sobre a via da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-07",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "veículo licenciado no exterior",
+  "dificuldade": 5,
+  "enunciado": "A multa por infração cometida com veículo licenciado no exterior, em trânsito no território nacional, deve ser paga antes da saída do País, respeitado o princípio da reciprocidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 260, § 4º. Depois que o veículo cruza a fronteira, a cobrança ficaria muito difícil, e por isso o pagamento vem antes.",
+  "pegadinha": "Supor que a multa é enviada ao país de origem.",
+  "conhecimento": "Veículo do exterior: multa paga antes de sair do País, com reciprocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-08",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "conceito de infração de trânsito",
+  "dificuldade": 5,
+  "enunciado": "Constitui infração de trânsito somente a inobservância de preceito do próprio CTB, não alcançando o descumprimento da legislação complementar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
+  "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
+  "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-09",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "reincidência em manobra perigosa",
+  "dificuldade": 5,
+  "enunciado": "Na utilização do veículo para exibir manobra perigosa, com derrapagem, a multa de dez vezes é aplicada em dobro se houver reincidência no período de doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 175, parágrafo único, dobra a multa do reincidente. A infração é gravíssima e traz também a suspensão do direito de dirigir.",
+  "pegadinha": "Achar que a reincidência só dobra a multa na embriaguez.",
+  "conhecimento": "Manobra perigosa: gravíssima, dez vezes, em dobro na reincidência em doze meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-10",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "ameaça a pedestres",
+  "dificuldade": 5,
+  "enunciado": "Dirigir ameaçando pedestres que atravessam a via pública é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A infração é gravíssima e suspende o direito de dirigir, mas a multa é simples, sem fator multiplicador (art. 170). A multa de dez vezes é de outras condutas, como disputar corrida.",
+  "pegadinha": "Só o fator multiplicador está errado.",
+  "conhecimento": "Ameaçar pedestres ou veículos: multa simples e suspensão (art. 170).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-11",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "cadastro desatualizado",
+  "dificuldade": 5,
+  "enunciado": "Deixar de atualizar o cadastro de registro do veículo é infração leve, punida com multa, mas não gera pontos para o condutor identificado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 241 prevê a infração leve e a multa. O art. 259, § 4º, II, retira essa infração da contagem de pontos.",
+  "pegadinha": "Aplicar os três pontos da infração leve sem olhar a exceção.",
+  "conhecimento": "Cadastro desatualizado: infração leve, com multa e sem pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-12",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "criança e adulto sem proteção",
+  "dificuldade": 5,
+  "enunciado": "Transportar criança sem observar as normas de segurança e permitir que passageiro adulto viaje sem cinto em carro particular são infrações de mesma natureza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A falta do cinto é infração grave (art. 167). O transporte irregular de criança é gravíssima (art. 168). A lei trata com mais rigor quem não protege a criança.",
+  "pegadinha": "As duas condutas são parecidas, e a retenção existe nas duas.",
+  "conhecimento": "Sem cinto: grave. Criança sem as normas de segurança: gravíssima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-13",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "falta de cuidado ao dirigir",
+  "dificuldade": 5,
+  "enunciado": "Dirigir sem os cuidados indispensáveis à segurança é infração de natureza menos grave que atirar do veículo objetos na via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A falta de cuidado é infração leve (art. 169). Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172).",
+  "pegadinha": "O senso comum coloca a falta de cuidado como a conduta mais grave.",
+  "conhecimento": "Falta de atenção ou de cuidado: leve. Atirar objetos na via: média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-14",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "direito de dirigir suspenso",
+  "dificuldade": 5,
+  "enunciado": "Dirigir com o direito de dirigir suspenso é infração gravíssima, com multa de três vezes, recolhimento do documento de habilitação e retenção do veículo até que se apresente condutor habilitado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 162, II, trata igual a habilitação cassada e a suspensa. São duas medidas administrativas: uma sobre o documento, outra sobre o veículo.",
+  "pegadinha": "Esquecer uma das duas medidas administrativas.",
+  "conhecimento": "CNH cassada ou suspensa: gravíssima, três vezes, recolhimento e retenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-15",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "categoria diferente da exigida",
+  "dificuldade": 5,
+  "enunciado": "Dirigir veículo de categoria diferente da indicada na CNH sujeita o condutor à multa de três vezes, a mesma aplicada a quem dirige sem possuir habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas infrações são gravíssimas, mas a multa não é igual. Para categoria diferente, são duas vezes; para quem não possui habilitação, três vezes (art. 162, I e III).",
+  "pegadinha": "A mesma natureza não significa a mesma multa.",
+  "conhecimento": "Sem habilitação: três vezes. Categoria diferente: duas vezes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-16",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "condutor habilitado sem condições",
+  "dificuldade": 5,
+  "enunciado": "Quem confia a direção a pessoa habilitada, mas visivelmente exausta, comete infração gravíssima punida com multa de valor inferior à aplicada a quem a entrega a pessoa não habilitada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas infrações são gravíssimas. Confiar o veículo a quem não está em condições gera multa simples (art. 166). Entregar a direção a pessoa não habilitada gera multa de três vezes (arts. 163 e 162, I).",
+  "pegadinha": "A mesma natureza não significa o mesmo valor de multa.",
+  "conhecimento": "Exausto, mas habilitado: multa simples. Não habilitado: três vezes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-17",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "entrega a condutor suspenso",
+  "dificuldade": 5,
+  "enunciado": "O proprietário que entrega o carro a pessoa com o direito de dirigir suspenso comete infração grave, e só o condutor responde pela gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infrações e penalidades do art. 162. Assim, o proprietário também comete infração gravíssima, com multa de três vezes.",
+  "pegadinha": "Dar ao proprietário uma punição menor por não estar dirigindo.",
+  "conhecimento": "Entregar a direção: mesma infração e mesma penalidade do condutor irregular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-18",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "exame toxicológico periódico",
+  "dificuldade": 5,
+  "enunciado": "O condutor da categoria D que deixa passar mais de trinta dias do vencimento do exame toxicológico periódico comete infração, ainda que não seja flagrado dirigindo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 165-D pune a própria falta do exame periódico. Se, além disso, ele for flagrado dirigindo, responderá pela infração do art. 165-B.",
+  "pegadinha": "Exigir o flagrante ao volante em qualquer caso.",
+  "conhecimento": "Toxicológico periódico vencido há mais de trinta dias: infração mesmo sem dirigir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-19",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "toxicológico e suspensão imediata",
+  "dificuldade": 5,
+  "enunciado": "Dirigir sem ter feito o exame toxicológico exigido é infração gravíssima punida, já na primeira vez, com multa de cinco vezes e suspensão do direito de dirigir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira vez, a penalidade é só a multa de cinco vezes. A reincidência em até doze meses leva à multa de dez vezes e à suspensão do direito de dirigir (art. 165-B).",
+  "pegadinha": "Antecipar para a primeira infração a punição do reincidente.",
+  "conhecimento": "Sem toxicológico: cinco vezes; na reincidência, dez vezes e suspensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-20",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "perigo no local do sinistro",
+  "dificuldade": 5,
+  "enunciado": "O condutor envolvido em sinistro com vítima que presta socorro, mas, podendo, não adota providências para evitar perigo ao trânsito no local, comete infração gravíssima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 176 traz cinco deveres separados. Cumprir um deles não afasta a infração pelo descumprimento de outro. A multa é de cinco vezes, com suspensão do direito de dirigir.",
+  "pegadinha": "Considerar que o socorro prestado cobre os outros deveres.",
+  "conhecimento": "Sinistro com vítima: socorrer, evitar perigo, preservar, remover e identificar-se.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-21",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "falsa declaração de domicílio",
+  "dificuldade": 5,
+  "enunciado": "Fazer falsa declaração de domicílio para fins de habilitação é infração leve, a mesma natureza atribuída a quem deixa de atualizar o cadastro de habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Deixar de atualizar o cadastro é infração leve (art. 241). Mentir sobre o domicílio é infração gravíssima (art. 242), porque há informação falsa, e não simples falta de atualização.",
+  "pegadinha": "Tratar a mentira como simples descuido.",
+  "conhecimento": "Cadastro desatualizado: leve. Declaração falsa de domicílio: gravíssima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-22",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "calçado do condutor",
+  "dificuldade": 5,
+  "enunciado": "Comete infração média o condutor que dirige com chinelo que não se firma nos pés, conduta que o CTB trata de forma diversa do ato de dirigir descalço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 252, IV, pune o calçado que não se firma nos pés ou que compromete o uso dos pedais. Não há infração prevista para quem dirige sem calçado.",
+  "pegadinha": "A crença popular de que dirigir descalço é proibido.",
+  "conhecimento": "Calçado solto nos pés: infração média. Descalço: sem infração prevista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-23",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "uma das mãos ao volante",
+  "dificuldade": 5,
+  "enunciado": "Comete infração média o condutor que dirige com apenas uma das mãos, ainda que o faça para acionar equipamento do veículo ou para realizar sinal regulamentar de braço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dirigir com uma só mão é infração média, mas o art. 252, V, ressalva justamente os sinais de braço, a mudança de marcha e o acionamento de equipamentos e acessórios.",
+  "pegadinha": "A regra é verdadeira; as situações citadas são as exceções.",
+  "conhecimento": "Uma só mão é permitida para sinal de braço, marcha e equipamentos do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-24",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "duas infrações no mesmo fato",
+  "dificuldade": 5,
+  "enunciado": "Se o proprietário entrega o automóvel a pessoa não habilitada e ela passa a conduzi-lo na via, há uma infração praticada pelo condutor e outra praticada pelo proprietário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O condutor infringe o art. 162, I, por dirigir sem habilitação. O proprietário infringe o art. 163, por entregar a direção. São condutas diferentes, cada uma com o seu autor.",
+  "pegadinha": "Pensar que a punição de um exclui a do outro.",
+  "conhecimento": "Dirigir sem habilitação e entregar a direção: duas infrações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-01",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "medição indispensável",
+  "dificuldade": 5,
+  "enunciado": "O policial que segue um automóvel e lê, no velocímetro da viatura, velocidade superior à máxima da via não pode autuar o condutor por excesso de velocidade com base nessa leitura, ainda que descreva o fato em detalhes no auto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração de excesso de velocidade só se caracteriza com medição feita por medidor de velocidade. Esse equipamento precisa de aprovação metrológica e deve registrar a imagem do veículo. O velocímetro da viatura não atende a isso, e a palavra do agente não supre a falta.",
+  "pegadinha": "A fé pública do agente vale para muitas infrações, mas não substitui o medidor nesta.",
+  "conhecimento": "A medição por medidor de velocidade é indispensável para caracterizar o excesso de velocidade.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-09-2-02",
   "materia": "transito",
   "aula": "transito-09",

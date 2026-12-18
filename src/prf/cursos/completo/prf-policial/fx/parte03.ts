@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_03: QuestaoCurso[] = [
  {
+  "id": "fx-especial-05-02",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Auxílio ao uso",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a pessoa fornece droga ao comércio ou só empurra alguém para o uso. No segundo caso, a pena é de detenção.",
+  "enunciado": "Quem instiga outra pessoa ao uso indevido de droga pratica crime equiparado a hediondo, porque a conduta está descrita no mesmo artigo que define o tráfico e recebe, por isso, o tratamento mais severo reservado aos seus autores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Estar no mesmo artigo não basta. Induzir, instigar ou auxiliar alguém ao uso (art. 33, § 2º) tem pena própria e bem menor, de detenção de 1 a 3 anos e multa, e não é tratado como tráfico para o regime dos crimes hediondos.",
+  "pegadinha": "Achar que todo parágrafo do art. 33 é crime equiparado a hediondo.",
+  "conhecimento": "Auxiliar o uso (art. 33, § 2º): detenção de 1 a 3 anos, sem natureza hedionda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-03",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Uso compartilhado",
+  "dificuldade": 5,
+  "raciocinio": "Confira os quatro requisitos, um por um. Basta faltar um para o fato voltar ao caput.",
+  "enunciado": "Durante uma festa, um homem ofereceu droga, de graça e uma única vez, a uma pessoa que acabara de conhecer, para que a consumissem juntos. Nessa situação, a conduta se enquadra na forma mais branda do oferecimento para consumo conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A forma branda do art. 33, § 3º, pede quatro pontos ao mesmo tempo: oferta eventual, sem objetivo de lucro, a pessoa de seu relacionamento e para consumo em conjunto. Faltou o relacionamento, pois os dois tinham acabado de se conhecer. Sem esse ponto, oferecer droga é tráfico do caput.",
+  "pegadinha": "Olhar só para a gratuidade e para o uso em conjunto e esquecer o vínculo entre as pessoas.",
+  "conhecimento": "Uso compartilhado exige oferta eventual, sem lucro, a pessoa de seu relacionamento e para consumir junto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-04",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Tráfico privilegiado",
+  "dificuldade": 5,
+  "raciocinio": "Procure no caso algum dos quatro impedimentos. Pagamento pelo transporte não está na lista.",
+  "enunciado": "A pessoa contratada para um único transporte de droga, mediante pagamento, pode receber a redução de pena do tráfico privilegiado se for primária, tiver bons antecedentes, não se dedicar a atividades criminosas e não integrar organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os requisitos do art. 33, § 4º, são quatro: primariedade, bons antecedentes, não se dedicar a atividades criminosas e não integrar organização criminosa. Servir de transportador uma vez, mesmo recebendo por isso, não prova sozinho que a pessoa faz parte do grupo. Presentes os quatro pontos, a redução de um sexto a dois terços é possível.",
+  "pegadinha": "Tratar todo transportador contratado como integrante da organização criminosa.",
+  "conhecimento": "O transporte isolado de droga não afasta, por si só, a redução do art. 33, § 4º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-05",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Maquinário",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o equipamento tinha vida própria ou se era só uma etapa daquele tráfico.",
+  "enunciado": "A apreensão, no mesmo local, de droga pronta para a venda e do maquinário usado para prepará-la leva sempre à soma das penas do tráfico e do crime de posse de maquinário, já que as duas condutas estão previstas em artigos diferentes da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 34 (maquinário, aparelho ou instrumento destinado à preparação da droga) é subsidiário. Se o equipamento só servia àquele mesmo tráfico, ele fica absorvido pelo art. 33. A soma dos dois crimes só cabe quando os contextos são autônomos, com o maquinário tendo destinação própria.",
+  "pegadinha": "Concluir que artigos diferentes geram sempre concurso de crimes.",
+  "conhecimento": "Maquinário no mesmo contexto do tráfico: o art. 34 é absorvido pelo art. 33.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-06",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Associação para o tráfico",
+  "dificuldade": 5,
+  "raciocinio": "Conte as pessoas, incluindo o adolescente, e procure a estabilidade do vínculo. Droga apreendida não é requisito.",
+  "enunciado": "Para completar o número mínimo de pessoas da associação para o tráfico, pode ser contado o adolescente que integre o grupo, e a condenação por esse crime não depende da apreensão de droga em poder dos associados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 35 pede duas ou mais pessoas unidas de forma estável para o tráfico. O adolescente entra na conta, mesmo respondendo pela lei própria dele. O crime é formal: consuma-se com a união estável para esse fim, ainda que nenhuma droga seja encontrada com o grupo.",
+  "pegadinha": "Exigir dois adultos ou a apreensão de droga, pontos que o art. 35 não pede.",
+  "conhecimento": "Associação para o tráfico: duas ou mais pessoas, vínculo estável e sem necessidade de apreensão de droga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-07",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Informante",
+  "dificuldade": 5,
+  "raciocinio": "Liste o que a pessoa fez. Se apareceu algum verbo do art. 33, o art. 37 sai de cena.",
+  "enunciado": "Aquele que apenas avisa um grupo voltado ao tráfico sobre a chegada da polícia responde pelo crime de colaboração como informante; se, além disso, ele guarda e transporta a droga do grupo, passa a responder pelo próprio tráfico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 37 pune quem colabora, como informante, com grupo, organização ou associação destinados ao tráfico, com pena de reclusão de 2 a 6 anos. Esse crime só cabe para quem dá informação e nada mais. Quem também guarda ou transporta a droga pratica verbos do art. 33, e o art. 37 fica afastado.",
+  "pegadinha": "Manter o crime mais leve para quem tem participação direta na circulação da droga.",
+  "conhecimento": "Só informar o grupo é art. 37; guardar ou transportar a droga é art. 33.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-08",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Prescrição culposa",
+  "dificuldade": 5,
+  "raciocinio": "Procure as palavras que revelam intenção, como “de propósito” ou “sabendo”. Elas afastam o art. 38.",
+  "enunciado": "O médico que, de propósito, receita droga de uso controlado a quem sabe não precisar dela responde pelo crime específico de prescrever droga em desacordo com a necessidade do paciente, cuja pena é de detenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 38 é somente culposo: alcança quem erra por falta de cuidado ao prescrever ou ministrar droga de que o paciente não precisa, ou em dose excessiva. Quem receita de propósito, sabendo da falta de necessidade, pratica o verbo “prescrever” do art. 33 e responde por tráfico.",
+  "pegadinha": "Aplicar o art. 38 pela profissão do autor, sem olhar se houve dolo ou culpa.",
+  "conhecimento": "Prescrever droga indevida: culpa é art. 38; dolo é tráfico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-09",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Causas de aumento",
+  "dificuldade": 5,
+  "raciocinio": "Localize origem e destino. Se os dois ficam no mesmo estado, esse aumento não entra.",
+  "enunciado": "O transporte de droga entre dois municípios do mesmo estado, por mais longa que seja a viagem, não autoriza o aumento de pena previsto para o tráfico entre estados, que exige a intenção de ultrapassar a divisa estadual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 40, V, aumenta a pena quando fica caracterizado o tráfico entre estados da Federação ou entre estes e o ente distrital. Não é preciso cruzar de fato a divisa, mas é preciso provar que o destino ficava do outro lado dela (Súmula 587 do STJ). Entre municípios do mesmo estado, isso não ocorre.",
+  "pegadinha": "Trocar distância percorrida por divisa de estado.",
+  "conhecimento": "Aumento do art. 40, V: o que conta é a divisa entre estados, não a distância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-10",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Destruição da droga",
+  "dificuldade": 5,
+  "raciocinio": "Antes de olhar o prazo, descubra se houve prisão em flagrante. É isso que separa as duas regras.",
+  "enunciado": "A droga apreendida sem que tenha havido prisão em flagrante deve ser destruída pelo delegado de polícia no prazo de quinze dias, contado da decisão judicial, na presença do Ministério Público e da autoridade sanitária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse é o procedimento da droga apreendida com prisão em flagrante. Sem flagrante, o art. 50-A manda destruir a droga por incineração em até 30 dias, contados da data da apreensão, guardada a amostra necessária ao laudo definitivo.",
+  "pegadinha": "Aplicar à apreensão sem flagrante o prazo de 15 dias da apreensão com flagrante.",
+  "conhecimento": "Com flagrante: 15 dias, com MP e autoridade sanitária. Sem flagrante: incineração em até 30 dias da apreensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-11",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Defesa prévia",
+  "dificuldade": 5,
+  "raciocinio": "Monte a linha do tempo. A defesa prévia serve para tentar evitar o recebimento, então precisa vir antes dele.",
+  "enunciado": "No procedimento da Lei de Drogas, o juiz primeiro recebe a denúncia e, em seguida, manda notificar o acusado para que apresente defesa prévia, por escrito, no prazo de dez dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ordem está invertida. Pelo art. 55, oferecida a denúncia, o juiz manda notificar o acusado para apresentar defesa prévia, por escrito, em 10 dias. Só depois de ler essa defesa ele decide se recebe ou não a denúncia.",
+  "pegadinha": "Acertar o prazo de 10 dias e não notar a troca entre denúncia oferecida e denúncia recebida.",
+  "conhecimento": "Lei de Drogas: denúncia oferecida, defesa prévia em 10 dias e só então o recebimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-05-12",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas",
+  "subassunto": "Isenção de pena",
+  "dificuldade": 5,
+  "raciocinio": "Confira dois pontos: a incapacidade era total e existia no momento do fato. O tipo de crime não muda a regra.",
+  "enunciado": "A isenção de pena do agente que, em razão da dependência de droga, era inteiramente incapaz de entender o caráter ilícito do fato ao tempo da ação alcança qualquer infração penal que ele tenha praticado, e não apenas os crimes da Lei de Drogas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 45 isenta de pena quem, em razão da dependência ou sob o efeito de droga por caso fortuito ou força maior, era, ao tempo da ação, inteiramente incapaz de entender a ilicitude ou de agir conforme esse entendimento. O texto usa a expressão “qualquer que tenha sido a infração penal praticada”. Vale também para um furto, por exemplo.",
+  "pegadinha": "Limitar a regra aos crimes da própria lei só porque ela está escrita ali.",
+  "conhecimento": "Art. 45: incapacidade total por dependência isenta de pena em qualquer infração penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-01",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Condução coercitiva",
+  "dificuldade": 5,
+  "raciocinio": "Compare cada palavra do item com o tipo penal. A troca de uma só pessoa já muda o resultado.",
+  "enunciado": "A autoridade que, com a finalidade específica exigida em lei, decreta a condução coercitiva de um perito sem antes intimá-lo a comparecer pratica o crime de abuso de autoridade relativo à condução coercitiva descabida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 só fala em duas pessoas: testemunha ou investigado. O perito não aparece no texto, e em Direito Penal não se amplia o crime por semelhança contra o acusado. A conduta pode ser irregular, mas não cabe nesse tipo.",
+  "pegadinha": "Aceitar qualquer pessoa no lugar de testemunha ou investigado, porque o resto da frase está igual à lei.",
+  "conhecimento": "Condução coercitiva abusiva (art. 10): vítima do ato é a testemunha ou o investigado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-02",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Condução coercitiva",
+  "dificuldade": 5,
+  "raciocinio": "Separe a testemunha, que tem dever de comparecer, do investigado, que pode ficar em silêncio.",
+  "enunciado": "Comete abuso de autoridade quem, por mero capricho, decreta a condução coercitiva do investigado apenas para interrogá-lo, medida que o STF considera incompatível com o direito ao silêncio, mesmo que ele tenha sido intimado antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF decidiu que o investigado não pode ser levado à força para o interrogatório, porque tem direito ao silêncio e de não produzir prova contra si. Essa condução é, então, manifestamente descabida. Somada ao mero capricho, que é uma das finalidades do art. 1º, § 1º, ela configura o crime do art. 10.",
+  "pegadinha": "Pensar que a intimação anterior legaliza a condução do investigado para interrogatório.",
+  "conhecimento": "Investigado não pode ser conduzido à força só para ser interrogado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-03",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Interrogatório noturno",
+  "dificuldade": 5,
+  "raciocinio": "Antes do horário, confira a condição da pessoa: presa ou solta.",
+  "enunciado": "O interrogatório policial realizado durante o período de repouso noturno configura abuso de autoridade ainda que o investigado esteja solto e tenha comparecido sozinho à delegacia para ser ouvido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 protege o preso: o crime é submeter o preso a interrogatório policial durante o repouso noturno. Quem está solto e vai por conta própria não está nessa situação. Mesmo para o preso há exceções: captura em flagrante ou consentimento dele, com assistência de advogado.",
+  "pegadinha": "Ler apenas “repouso noturno” e esquecer que o tipo fala em preso.",
+  "conhecimento": "Interrogatório noturno só é esse crime quando o interrogado está preso, fora das exceções da lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-04",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Violação de domicílio",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte como o consentimento foi obtido. Se houve engano, ele não protege o agente.",
+  "enunciado": "O agente público que, para prejudicar o morador, exibe um mandado judicial falso e, com essa artimanha, obtém autorização para entrar na casa pratica crime de abuso de autoridade, mesmo sem arrombar nada nem usar de violência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22 pune quem invade ou adentra imóvel alheio “clandestina ou astuciosamente, ou à revelia da vontade do ocupante”, sem ordem judicial ou fora das condições legais. Enganar o morador com um papel falso é a entrada astuciosa. A autorização obtida pela fraude não vale.",
+  "pegadinha": "Aceitar a autorização do morador como válida, sem notar que ela nasceu de um engano.",
+  "conhecimento": "Entrar em casa por meio de fraude também é invasão abusiva de domicílio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-05",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Prova ilícita",
+  "dificuldade": 5,
+  "raciocinio": "Veja contra quem a prova foi usada. Essa direção faz parte do crime.",
+  "enunciado": "Pratica abuso de autoridade o agente que, com conhecimento prévio da ilicitude, usa uma prova obtida por meio ilícito em favor do investigado, pois a lei pune o uso desse tipo de prova qualquer que seja a parte beneficiada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 25, parágrafo único, pune quem faz uso de prova ilícita “em desfavor do investigado ou fiscalizado”, com prévio conhecimento da ilicitude. O uso em favor dele não cabe no crime. A proteção da lei foi feita para quem sofre a investigação.",
+  "pegadinha": "Generalizar a regra e esquecer a expressão “em desfavor”.",
+  "conhecimento": "Usar prova ilícita é abuso quando ela é usada contra o investigado ou fiscalizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-06",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Investigação sem indício",
+  "dificuldade": 5,
+  "raciocinio": "Observe duas coisas: o tipo de procedimento e a existência de justificativa.",
+  "enunciado": "A abertura de sindicância ou de investigação preliminar sumária, quando devidamente justificada, não configura o crime de instaurar procedimento investigatório sem indício da prática de infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 27 pune requisitar ou instaurar procedimento investigatório de infração penal ou administrativa, em desfavor de alguém, à falta de qualquer indício. O parágrafo único faz a ressalva: não há crime na sindicância ou na investigação preliminar sumária, devidamente justificada. Ela serve justamente para saber se há indícios.",
+  "pegadinha": "Achar que qualquer apuração sem indícios prontos já é crime.",
+  "conhecimento": "Sindicância ou investigação preliminar sumária, com justificativa, não é abuso de autoridade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-07",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Constrangimento a hospital",
+  "dificuldade": 5,
+  "raciocinio": "Faça a conta: meio mais finalidade. Os dois precisam aparecer no caso.",
+  "enunciado": "O policial que apenas pede com insistência, sem violência nem ameaça, que um funcionário do hospital receba pessoa já morta comete abuso de autoridade, pois basta a intenção de alterar o local do crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 24 exige constranger o funcionário “sob violência ou grave ameaça” a admitir para tratamento pessoa cujo óbito já tenha ocorrido, com o fim de alterar local ou momento de crime. Pedido insistente não é violência nem grave ameaça. Falta, portanto, o meio descrito na lei.",
+  "pegadinha": "Ficar só com a finalidade e deixar de conferir o meio usado.",
+  "conhecimento": "Art. 24: violência ou grave ameaça mais o fim de alterar local ou momento de crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-08",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Fraude no local",
+  "dificuldade": 5,
+  "raciocinio": "Ligue a modificação do local ao objetivo do agente. Responsabilidade civil ou administrativa também entra.",
+  "enunciado": "O agente que, durante uma diligência, modifica de propósito o estado do local com o objetivo de escapar de punição administrativa por excesso cometido na ação incorre na mesma pena de quem altera o local para responsabilizar alguém criminalmente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 23 pune quem inova artificiosamente, no curso de diligência, investigação ou processo, o estado de lugar, coisa ou pessoa para se livrar de responsabilidade ou incriminar alguém. O parágrafo único, I, dá a mesma pena a quem busca se livrar de responsabilidade civil ou administrativa por excesso praticado na diligência.",
+  "pegadinha": "Achar que o crime só existe quando o agente tenta fugir de um processo criminal.",
+  "conhecimento": "Alterar o local para escapar de punição administrativa por excesso tem a pena do caput do art. 23.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-09",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Custódia",
+  "dificuldade": 5,
+  "raciocinio": "Quando a lei diz “incorre na mesma pena”, as condutas valem o mesmo para o castigo.",
+  "enunciado": "Manter adolescente na mesma cela que preso maior de idade é conduta punida com pena menor que a de manter presos de sexos diferentes juntos, porque o caput do artigo trata apenas dessa segunda situação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 21 pune manter presos de ambos os sexos na mesma cela ou espaço de confinamento. O parágrafo único diz que “incorre na mesma pena” quem mantém criança ou adolescente na companhia de maior de idade ou em ambiente inadequado. As penas são iguais: detenção de 1 a 4 anos e multa.",
+  "pegadinha": "Supor que o parágrafo único sempre traz uma pena mais branda.",
+  "conhecimento": "Sexos diferentes ou menor com maior na mesma cela: mesma pena do art. 21.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-10",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Bloqueio de bens",
+  "dificuldade": 5,
+  "raciocinio": "Procure as duas etapas: bloqueio exagerado e falta de correção depois do aviso.",
+  "enunciado": "O juiz que decreta bloqueio de valores muito acima da dívida comete abuso de autoridade no momento da decisão, ainda que corrija o excesso logo depois de a parte demonstrar que a medida foi exagerada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 36 pede dois atos: decretar a indisponibilidade de ativos em valor que ultrapasse exageradamente o estimado para a dívida e, depois que a parte demonstra o excesso, deixar de corrigi-lo. Quem corrige quando avisado não completa o crime.",
+  "pegadinha": "Parar na primeira parte do artigo e não ver que falta a recusa em corrigir.",
+  "conhecimento": "Bloqueio excessivo só é crime se o juiz, avisado do excesso, deixa de corrigir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-11",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Exigência sem amparo legal",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual lei obriga a pessoa a cumprir aquela ordem. Se não há nenhuma, olhe a finalidade do agente.",
+  "enunciado": "Um policial, por satisfação pessoal e sem amparo em lei, exigiu que o motorista abordado apagasse do celular o vídeo que havia gravado da abordagem. Nessa situação, a conduta configura crime de abuso de autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 33 pune quem exige informação ou cumprimento de obrigação, “inclusive o dever de fazer ou de não fazer, sem expresso amparo legal”. Nenhuma lei obriga o cidadão a apagar a gravação da abordagem. A satisfação pessoal é uma das finalidades do art. 1º, § 1º, e completa o crime.",
+  "pegadinha": "Procurar vantagem financeira, que esse crime não exige.",
+  "conhecimento": "Exigir que alguém faça ou deixe de fazer algo sem amparo em lei é crime do art. 33.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-06-12",
+  "materia": "especial",
+  "aula": "especial-12",
+  "topico": "Abuso de autoridade",
+  "subassunto": "Conflito com o ECA",
+  "dificuldade": 5,
+  "raciocinio": "Veja quem sofreu a privação da liberdade. Se for adolescente, procure primeiro a regra do ECA.",
+  "enunciado": "A autoridade que priva adolescente de sua liberdade, apreendendo-o sem flagrante de ato infracional e sem ordem escrita do juiz, responde pelo crime previsto no Estatuto da Criança e do Adolescente, e não pelo da Lei de Abuso de Autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois textos tratam de restrição ilegal da liberdade, mas o art. 230 do ECA é feito só para a criança e o adolescente. Pela regra da especialidade, a norma específica afasta a geral. A pena ali é de detenção de 6 meses a 2 anos.",
+  "pegadinha": "Aplicar a Lei de Abuso de Autoridade sem olhar a idade da vítima.",
+  "conhecimento": "Apreensão ilegal de adolescente: art. 230 do ECA, por especialidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Ciclofaixa e ciclovia",
+  "dificuldade": 5,
+  "raciocinio": "Associe “faixa” a uma parte da pista e “via” a um caminho só dela.",
+  "enunciado": "A ciclofaixa faz parte da pista de rolamento e é delimitada por sinalização específica, enquanto a ciclovia é uma pista própria, separada fisicamente do tráfego comum.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I separa as duas pelo lugar que ocupam. A ciclofaixa é um pedaço da pista reservado aos ciclos e marcado por sinalização. A ciclovia é outra pista, com separação física em relação aos demais veículos.",
+  "pegadinha": "Trocar as duas definições, pois os nomes são parecidos.",
+  "conhecimento": "Ciclofaixa: pintada na pista. Ciclovia: pista própria, com separação física.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Motocicleta e motoneta",
+  "dificuldade": 5,
+  "raciocinio": "Antes de contar rodas, veja a posição do condutor.",
+  "enunciado": "O veículo automotor de duas rodas dirigido por condutor em posição sentada é, para o CTB, uma motocicleta, que passa a ser tratada como triciclo quando recebe side-car.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A posição sentada define a motoneta. Na motocicleta, o condutor vai em posição montada, e o próprio Anexo I diz que ela pode ter ou não side-car. Com o acessório, continua a ser motocicleta, e não triciclo.",
+  "pegadinha": "Contar a roda do side-car e concluir que o veículo mudou de tipo.",
+  "conhecimento": "Montada: motocicleta, com ou sem side-car. Sentada: motoneta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-03",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Ônibus e micro-ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Procure a capacidade original e o motivo da redução.",
+  "enunciado": "Um veículo de transporte coletivo com capacidade para vinte e quatro passageiros foi adaptado para oferecer mais conforto e passou a levar dezoito. Após a mudança, ele se enquadra no conceito de micro-ônibus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I define o ônibus pela capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações para a maior comodidade deles, transporte número menor. A redução de lugares por conforto não muda a classificação.",
+  "pegadinha": "Olhar só para os dezoito lugares finais e aplicar o limite de até vinte.",
+  "conhecimento": "Ônibus adaptado para conforto, mesmo com menos lugares, continua ônibus.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-04",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Caminhonete e camioneta",
+  "dificuldade": 5,
+  "raciocinio": "Acima de 3.500 kg, o veículo de carga já é caminhão.",
+  "enunciado": "Um veículo destinado ao transporte de carga, com peso bruto total de 3.400 kg, é uma caminhonete; já o veículo misto que leva passageiros e carga no mesmo compartimento é uma camioneta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A caminhonete é veículo de carga com peso bruto total de até 3.500 kg. A camioneta é veículo misto, com passageiros e carga no mesmo compartimento. A finalidade de cada um, e não o tamanho, separa os dois conceitos.",
+  "pegadinha": "Tratar as palavras como sinônimas, como se faz na fala comum.",
+  "conhecimento": "Caminhonete leva carga até 3.500 kg. Camioneta leva gente e carga juntas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-05",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Tara e peso bruto total",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a carga e as pessoas entraram na conta. Se não entraram, é tara.",
+  "enunciado": "O peso próprio do veículo, somado aos pesos da carroçaria, do combustível, das ferramentas, da roda sobressalente e do extintor de incêndio, corresponde ao peso bruto total.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa soma é a tara, isto é, o veículo pronto para rodar, mas vazio. O peso bruto total é o peso máximo que o veículo transmite ao pavimento e resulta da tara mais a lotação, que é a carga útil máxima com condutor e passageiros.",
+  "pegadinha": "Ver uma soma com muitos itens e imaginar que se trata do peso total.",
+  "conhecimento": "Tara: veículo vazio e equipado. Peso bruto total: tara mais lotação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-06",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Ciclomotor",
+  "dificuldade": 5,
+  "raciocinio": "Confira um limite por vez: rodas, motor e velocidade de fabricação.",
+  "enunciado": "Enquadra-se no conceito de ciclomotor do CTB o veículo de duas rodas com motor de propulsão elétrica de 3,5 kW de potência e velocidade máxima de fabricação de 50 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I admite o ciclomotor com duas ou três rodas, motor a combustão de até 50 cm³ ou elétrico de até 4 kW, e velocidade máxima de fabricação que não exceda a 50 km/h. O veículo descrito está dentro dos três limites.",
+  "pegadinha": "Pensar que todo ciclomotor precisa ter motor a combustão.",
+  "conhecimento": "Ciclomotor: até 50 cm³ ou até 4 kW, e no máximo 50 km/h de fabricação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-07",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Parada e estacionamento",
+  "dificuldade": 5,
+  "raciocinio": "Olhe para o tempo e para o motivo, não para quem está dentro do veículo.",
+  "enunciado": "Um condutor para junto ao meio-fio, o passageiro desembarca, e o veículo continua ali por dez minutos, à espera de outra pessoa. Ainda que o condutor não saia do volante, a situação passa a ser de estacionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A parada dura só o tempo estritamente necessário para o embarque ou o desembarque. Passado esse tempo, há estacionamento. O Anexo I não dá importância ao fato de o condutor ficar no veículo ou manter o motor ligado.",
+  "pegadinha": "Acreditar que, com o condutor ao volante, nunca há estacionamento.",
+  "conhecimento": "Passou do tempo de embarque ou desembarque, virou estacionamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-08",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Interrupção de marcha",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte por que o veículo se imobilizou.",
+  "enunciado": "O condutor que imobiliza o veículo diante do semáforo vermelho e segue quando o sinal abre realiza uma parada, pois a imobilização foi breve e temporária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A imobilização para atender circunstância momentânea do trânsito é interrupção de marcha. A parada tem outra finalidade: o embarque ou o desembarque de passageiros. O critério é o motivo da imobilização, e não a duração.",
+  "pegadinha": "Usar a palavra “parada” no sentido comum, como qualquer veículo parado.",
+  "conhecimento": "Semáforo ou congestionamento: interrupção de marcha. Embarque ou desembarque: parada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-09",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Sinistro de trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Confira três pontos: resultado, movimento de uma parte e local.",
+  "enunciado": "A colisão de um automóvel em movimento contra outro estacionado, em área aberta ao público, é sinistro de trânsito, mesmo que o resultado se limite a danos nos veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o Anexo I, basta que o evento resulte em dano ao veículo ou à carga, ou em lesões a pessoas ou animais, e que pelo menos uma das partes esteja em movimento nas vias terrestres ou em áreas abertas ao público.",
+  "pegadinha": "Exigir vítima ou exigir que os dois veículos estejam em movimento.",
+  "conhecimento": "Sinistro: dano ou lesão, com pelo menos uma das partes em movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-10",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Patrulhamento ostensivo",
+  "dificuldade": 5,
+  "raciocinio": "Ligue cada nome ao seu órgão: patrulhamento ostensivo, PRF; policiamento ostensivo de trânsito, PM; patrulhamento viário, agentes de trânsito.",
+  "enunciado": "O patrulhamento ostensivo exercido pela PRF restringe-se à garantia de obediência às normas de segurança de trânsito, cabendo às polícias militares prevenir e reprimir as infrações penais nas rodovias federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I diz que o patrulhamento ostensivo, função da PRF, tem também o objetivo de prevenir e reprimir infrações penais no âmbito de sua competência. O policiamento ostensivo de trânsito é o conceito ligado às polícias militares.",
+  "pegadinha": "Reduzir o trabalho da PRF à fiscalização de trânsito.",
+  "conhecimento": "Patrulhamento ostensivo da PRF: infrações penais de sua competência e segurança do trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-11",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Canteiro central e ilha",
+  "dificuldade": 5,
+  "raciocinio": "Veja a função do obstáculo, porque a forma é parecida.",
+  "enunciado": "O obstáculo físico construído como separador de duas pistas de rolamento recebe o nome de ilha e não pode ser substituído por marcas viárias pintadas no pavimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse é o canteiro central, que pode, sim, ser substituído por marcas viárias, o chamado canteiro fictício. A ilha também é obstáculo físico, mas fica na pista de rolamento e serve para ordenar os fluxos em uma interseção.",
+  "pegadinha": "Guardar só a expressão “obstáculo físico”, que aparece nos dois conceitos.",
+  "conhecimento": "Canteiro central separa pistas. Ilha ordena fluxos na interseção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-07-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Passagem de nível e passarela",
+  "dificuldade": 5,
+  "raciocinio": "“Em nível” quer dizer na mesma altura; “em desnível”, em alturas diferentes.",
+  "enunciado": "O cruzamento de nível entre uma via e uma linha férrea chama-se passagem de nível, e a obra destinada à transposição de vias em desnível aéreo, para uso de pedestres, chama-se passarela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas definições seguem o Anexo I. Na passagem de nível, a via e os trilhos se cruzam na mesma altura. A passarela passa por cima e atende só a pedestres. Se o desnível for subterrâneo, para pedestres ou veículos, trata-se de passagem subterrânea.",
+  "pegadinha": "Entender “passagem de nível” como obra que muda de nível.",
+  "conhecimento": "De nível: mesma altura da linha férrea. Passarela: por cima, só pedestres.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-01",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran",
+  "subassunto": "Quórum",
+  "dificuldade": 5,
+  "raciocinio": "Ao ver quórum, confira se ele vale só para abrir a votação ou também para aprovar.",
+  "enunciado": "O Contran é formado por Ministros de Estado, e a maioria absoluta é o quórum exigido tanto para a votação quanto para a aprovação das matérias que ele examina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 compõe o Contran com Ministros de Estado de várias áreas, e o § 6º fixa a maioria absoluta como quórum de votação e de aprovação. Maioria absoluta é mais da metade de todos os membros, e não só dos presentes.",
+  "pegadinha": "Supor que, depois de aberta a votação, baste a maioria dos presentes.",
+  "conhecimento": "Contran: maioria absoluta para votar e para aprovar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Cetran",
+  "subassunto": "Nomeação e mandato",
+  "dificuldade": 5,
+  "raciocinio": "Órgão estadual, nomeação estadual.",
+  "enunciado": "Os presidentes dos conselhos estaduais de trânsito são nomeados pelo Ministro de Estado que preside o Contran, e os membros cumprem mandato de dois anos, vedada a recondução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 15, quem nomeia os presidentes e os membros dos Cetran é o Governador do respectivo estado. O mandato é mesmo de dois anos, mas o § 3º admite a recondução. Há, portanto, dois erros no item.",
+  "pegadinha": "Conferir só o prazo do mandato, que está certo, e aceitar o resto.",
+  "conhecimento": "Cetran: nomeia o Governador; mandato de dois anos, com recondução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Órgãos executivos dos estados",
+  "subassunto": "Delegação",
+  "dificuldade": 5,
+  "raciocinio": "Pense no nome do documento: a carteira é nacional.",
+  "enunciado": "Os órgãos executivos de trânsito dos estados expedem a Carteira Nacional de Habilitação e registram veículos por competência originária, que dispensa delegação do órgão máximo executivo de trânsito da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 22, II e III, diz que essas duas tarefas são exercidas mediante delegação do órgão máximo executivo de trânsito da União. O documento é nacional e o registro é unificado; o estado executa o serviço em nome do sistema.",
+  "pegadinha": "Ver o Detran fazendo o serviço todo dia e concluir que a competência é só dele.",
+  "conhecimento": "CNH, registro e licenciamento: o estado executa por delegação da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Polícia Rodoviária Federal",
+  "subassunto": "Livre circulação",
+  "dificuldade": 5,
+  "raciocinio": "Separe os verbos: solicitar a medida de engenharia, promover a interdição.",
+  "enunciado": "Para assegurar a livre circulação nas rodovias federais, a PRF pode solicitar medidas emergenciais ao órgão rodoviário e promover a interdição de construções e instalações não autorizadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 20, VI. Além de pedir ao órgão rodoviário as medidas emergenciais, a PRF zela pelas normas sobre o direito de vizinhança e promove a interdição das construções e instalações sem autorização.",
+  "pegadinha": "Achar que interditar construção é tarefa exclusiva do órgão rodoviário.",
+  "conhecimento": "PRF: solicita medidas emergenciais e interdita construção não autorizada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Órgãos executivos dos municípios",
+  "subassunto": "Edificação privada",
+  "dificuldade": 5,
+  "raciocinio": "Diante de área privada, procure o limite que a lei impôs ao agente.",
+  "enunciado": "No estacionamento de edificação privada de uso coletivo, a atuação do órgão municipal de trânsito para autuar e multar limita-se às infrações de uso de vagas reservadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 24, VI, permite a fiscalização em edificações privadas de uso coletivo, mas o § 3º restringe essa atuação às infrações de uso de vagas reservadas em estacionamentos, como as de idosos e de pessoas com deficiência.",
+  "pegadinha": "Estender ao interior do estacionamento toda a fiscalização feita na rua.",
+  "conhecimento": "Edificação privada de uso coletivo: só vaga reservada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-06",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Ultrapassagem",
+  "subassunto": "Ponte e pista única",
+  "dificuldade": 5,
+  "raciocinio": "Confira dois dados antes de decidir: o tipo da via e a existência de sinalização.",
+  "enunciado": "Em via de pista única e duplo sentido de direção, é proibido ultrapassar em pontes e viadutos, a não ser que exista sinalização que permita a manobra no local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 veda a ultrapassagem em curvas e aclives sem visibilidade suficiente, passagens de nível, pontes, viadutos e travessias de pedestres, nas vias de pista única e duplo sentido, exceto quando houver sinalização que a permita.",
+  "pegadinha": "Tomar a proibição como absoluta e esquecer a exceção da sinalização.",
+  "conhecimento": "Pista única, duplo sentido: ponte e viaduto, só com sinal que permita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-07",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Cruzamento",
+  "subassunto": "Semáforo verde",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o veículo consegue sair do outro lado antes de entrar.",
+  "enunciado": "Diante do semáforo verde, o condutor pode entrar no cruzamento mesmo que a fila adiante o faça parar sobre ele, já que a indicação luminosa lhe garante o direito de passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 45 diz que, mesmo com o semáforo favorável, nenhum condutor pode entrar em uma interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento e obstruir o trânsito transversal.",
+  "pegadinha": "Tratar o sinal verde como autorização sem limites.",
+  "conhecimento": "Sinal verde não autoriza bloquear o cruzamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-08",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Circulação de bicicletas",
+  "subassunto": "Bordo da pista",
+  "dificuldade": 5,
+  "raciocinio": "Contramão para bicicleta exige autorização e ciclofaixa.",
+  "enunciado": "Em via urbana sem ciclovia, ciclofaixa ou acostamento, a bicicleta circula no bordo da pista de rolamento, no mesmo sentido da via, e tem preferência sobre os veículos automotores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 58 traz essa regra para as vias urbanas e as rurais de pista dupla. A circulação no sentido contrário depende de autorização da autoridade de trânsito e só pode ocorrer em trecho dotado de ciclofaixa.",
+  "pegadinha": "Imaginar que o ciclista deve ir na contramão para ver os carros.",
+  "conhecimento": "Bicicleta no bordo da pista: mesmo sentido e com preferência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-09",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Uso da buzina",
+  "subassunto": "Aviso de ultrapassagem",
+  "dificuldade": 5,
+  "raciocinio": "Veja primeiro onde o veículo está, depois o motivo da buzina.",
+  "enunciado": "Em área urbana, o condutor pode dar um toque breve de buzina para avisar ao veículo da frente que pretende ultrapassá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 41, II, admite a buzina para avisar da ultrapassagem só fora das áreas urbanas, sempre em toque breve. Na cidade, a buzina serve para fazer as advertências necessárias a fim de evitar sinistros.",
+  "pegadinha": "Lembrar do toque breve e esquecer o local em que o aviso é permitido.",
+  "conhecimento": "Buzina para ultrapassar: só fora da área urbana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-10",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Prioridade de passagem",
+  "subassunto": "Batedores",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie quando o item transforma uma preferência em dispensa geral.",
+  "enunciado": "Os veículos precedidos de batedores têm prioridade de passagem e, por isso, ficam dispensados de observar as demais normas de circulação durante o deslocamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, VI, dá a prioridade de passagem, mas manda respeitar as demais normas de circulação. A prioridade resolve quem passa primeiro; ela não libera o veículo das outras regras do CTB.",
+  "pegadinha": "Confundir prioridade com isenção das normas.",
+  "conhecimento": "Batedores: prioridade de passagem, com respeito às demais normas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-11",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Embarque e desembarque",
+  "subassunto": "Lado da calçada",
+  "dificuldade": 5,
+  "raciocinio": "Imagine a porta do motorista: em regra, ela abre para o lado da pista.",
+  "enunciado": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, regra que o CTB impõe, sem distinção, aos passageiros e ao condutor do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 49, parágrafo único, faz a distinção: o embarque e o desembarque ocorrem sempre do lado da calçada, exceto para o condutor. Ele pode sair pelo lado da pista, depois de se certificar de que não há perigo.",
+  "pegadinha": "Ler a palavra “sempre” e não lembrar da exceção.",
+  "conhecimento": "Lado da calçada para todos, menos para o condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-08-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência",
+  "subassunto": "Uso do alarme sonoro",
+  "dificuldade": 5,
+  "raciocinio": "A prerrogativa vem do serviço prestado, e não do tipo de veículo.",
+  "enunciado": "Encerrado o atendimento da ocorrência, a equipe que volta à base sem nenhuma urgência não pode acionar o alarme sonoro e a iluminação intermitente para se livrar de um congestionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 29, VII, “c”, o alarme sonoro e a iluminação intermitente só podem ser usados por ocasião da efetiva prestação de serviço de urgência. Terminada a urgência, o veículo segue as regras comuns do trânsito.",
+  "pegadinha": "Pensar que o veículo oficial tem a prerrogativa em qualquer deslocamento.",
+  "conhecimento": "Alarme e luz intermitente: só em serviço de urgência efetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-01",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres",
+  "subassunto": "Via rural sem acostamento",
+  "dificuldade": 5,
+  "raciocinio": "O sentido contrário está previsto só para a via rural; na via urbana, o CTB não o exige.",
+  "enunciado": "Em via rural sem acostamento, o pedestre circula pelo bordo da pista de rolamento, em fila única e no sentido contrário ao dos veículos, com prioridade sobre eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 68, § 3º. O sentido contrário permite que o pedestre veja o veículo que se aproxima. A circulação na pista deixa de ser permitida onde a sinalização proibir ou onde a segurança ficar comprometida.",
+  "pegadinha": "Achar que, sem acostamento, o pedestre perde a prioridade por estar na pista.",
+  "conhecimento": "Via rural sem acostamento: bordo, fila única, sentido contrário.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-09-02",
   "materia": "transito",
   "aula": "transito-04",
@@ -5040,966 +6000,6 @@ export const FX_03: QuestaoCurso[] = [
   "explicacao": "O Sistema de Gestão da Ética foi instituído pelo art. 1º do Decreto nº 6.029/2007 exclusivamente para o âmbito do Poder Executivo federal. Segundo o art. 2º, integram esse sistema a Comissão de Ética Pública, as comissões do Decreto nº 1.171/1994 e as demais comissões equivalentes nos órgãos e entidades do Executivo federal. As comissões dos Poderes Legislativo e Judiciário não fazem parte desse sistema.",
   "pegadinha": "Usar a expressão “em caráter integrativo” para tornar verossímil a inclusão indevida dos demais Poderes da União no sistema.",
   "conhecimento": "O SGEP limita-se ao Poder Executivo federal e reúne a CEP, as comissões do Decreto nº 1.171/1994 e demais comissões equivalentes desse Poder (arts. 1º e 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-02",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Sistema de Gestão da Ética",
-  "subassunto": "Competências do SGEP",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a implementação de políticas públicas e o incremento do desempenho institucional constam entre as competências legais do SGEP.",
-  "enunciado": "No âmbito do Decreto nº 6.029/2007, a atuação do Sistema de Gestão da Ética abrange a contribuição para a implementação de políticas públicas e a articulação de procedimentos voltados ao incremento do desempenho institucional na gestão da ética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, parágrafo único, inciso II, do Decreto nº 6.029/2007 estabelece que compete ao sistema contribuir para a implementação de políticas públicas, usando a transparência e o acesso à informação como instrumentos fundamentais. Além disso, o inciso IV prevê a articulação de ações para criar e efetivar procedimentos de incentivo e incremento ao desempenho institucional na gestão da ética pública. As duas atribuições constam expressamente na norma.",
-  "pegadinha": "Misturar termos que parecem próprios de gestão ou governança, como políticas públicas e desempenho institucional, para induzir o candidato a marcar errado.",
-  "conhecimento": "Entre as competências do SGEP estão contribuir para políticas públicas com transparência e articular ações de incentivo e incremento ao desempenho institucional (art. 1º, parágrafo único, II e IV).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-03",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "CEP e Comissões Setoriais",
-  "subassunto": "Competência para dirimir dúvidas de interpretação",
-  "dificuldade": 5,
-  "raciocinio": "Checar se dirimir dúvidas sobre o Decreto nº 1.171/1994 é exclusividade da CEP ou também compete às comissões setoriais.",
-  "enunciado": "Na qualidade de órgão central do Sistema de Gestão da Ética, compete privativamente à Comissão de Ética Pública dirimir dúvidas acerca da interpretação do Decreto nº 1.171/1994, vedada tal atuação às comissões de ética setoriais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Comissão de Ética Pública de fato tem competência para dirimir dúvidas de interpretação sobre o Código de Ética do Decreto nº 1.171/1994, conforme o art. 4º, inciso III, do Decreto nº 6.029/2007. Contudo, essa atribuição não é exclusiva dela nem proibida às comissões dos órgãos e entidades. O art. 7º, inciso II, alínea “b”, autoriza as comissões setoriais a dirimir dúvidas de interpretação dessas normas e a deliberar sobre casos omissos no âmbito de sua atuação.",
-  "pegadinha": "Iniciar com uma atribuição verdadeira da CEP e acrescentar exclusividade e vedação inexistentes às comissões setoriais.",
-  "conhecimento": "Tanto a CEP (art. 4º, III) quanto as comissões de ética setoriais (art. 7º, II, “b”) têm competência para dirimir dúvidas de interpretação sobre o Decreto nº 1.171/1994.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-04",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Rede de Ética",
-  "subassunto": "Representação dos órgãos e coordenação pela CEP",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem representa os órgãos na Rede de Ética e quem coordena as reuniões dessa rede.",
-  "enunciado": "Os órgãos e entidades do Poder Executivo federal são representados na Rede de Ética pelas respectivas comissões setoriais, reunindo-se os integrantes dessa rede sob a coordenação da Comissão de Ética Pública para cooperação técnica e avaliação da gestão ética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 7º, inciso III, do Decreto nº 6.029/2007, cabe a cada comissão de ética representar o respectivo órgão ou entidade na Rede de Ética do Poder Executivo Federal. O art. 9º define que essa rede tem como objetivo promover a cooperação técnica e a avaliação em gestão da ética. Já o parágrafo único do mesmo artigo prevê que os integrantes se reúnem sob a coordenação da Comissão de Ética Pública, pelo menos uma vez por ano.",
-  "pegadinha": "Levar o candidato a duvidar se a representação na Rede de Ética cabe ao dirigente máximo do órgão em vez de sua comissão de ética.",
-  "conhecimento": "As comissões setoriais representam seus órgãos na Rede de Ética, cujas reuniões são coordenadas pela CEP para cooperação técnica e avaliação da gestão ética (arts. 7º, III, e 9º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-05",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Banco de Sanções Éticas",
-  "subassunto": "Abrangência e finalidade de consulta",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar se o banco mantido pela CEP inclui sanções das comissões setoriais e para que serve a consulta.",
-  "enunciado": "O banco de dados de sanções administrado pela Comissão de Ética Pública consolida tanto as penalidades por ela impostas quanto as aplicadas pelas comissões setoriais, servindo à consulta de órgãos federais em nomeações para cargo em comissão ou de alta relevância pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 22 do Decreto nº 6.029/2007 determina que a Comissão de Ética Pública manterá um banco de dados com suas próprias sanções e com aquelas aplicadas pelas comissões de ética dos órgãos e entidades. Esse cadastro existe para ser consultado pelos órgãos e entidades da administração pública federal antes de nomeações para cargos em comissão ou de alta relevância pública. Assim, o banco unifica os registros éticos de todo o sistema.",
-  "pegadinha": "Fazer parecer que a CEP só registra sanções aplicadas por ela mesma à alta administração, excluindo as penalidades das comissões setoriais.",
-  "conhecimento": "A CEP mantém o banco de sanções próprias e das comissões setoriais para consulta federal em nomeações para cargo em comissão ou de alta relevância pública (art. 22).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-06",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Comissões de Ética Setoriais",
-  "subassunto": "Disseminação e capacitação ética no órgão",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir o papel da CEP na Rede de Ética da competência das comissões setoriais para ações de capacitação interna.",
-  "enunciado": "Caso a comissão de ética de uma autarquia federal recomende, acompanhe e avalie a oferta de oficina interna sobre ética pública para seus agentes, haverá usurpação de competência, pois o Decreto nº 6.029/2007 reserva exclusivamente à CEP as ações de capacitação ética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Não há usurpação de competência na conduta descrita. O art. 7º, inciso II, alínea “d”, do Decreto nº 6.029/2007 atribui expressamente às comissões de ética dos órgãos e entidades a tarefa de recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento sobre ética no âmbito da própria instituição. Embora a CEP promova a capacitação de membros da Rede de Ética, a atuação educativa interna pertence às comissões setoriais.",
-  "pegadinha": "Explorar o papel da CEP na capacitação da Rede de Ética para sugerir, de forma falsa, que a comissão setorial não pode atuar em treinamentos internos.",
-  "conhecimento": "As comissões setoriais têm competência própria para recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento no respectivo órgão ou entidade (art. 7º, II, “d”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-07",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Comissões de Ética Setoriais",
-  "subassunto": "Alcance das ações de capacitação (ética e disciplina)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o texto do Decreto nº 6.029/2007 inclui tanto ética quanto disciplina nas ações educativas acompanhadas pela comissão setorial.",
-  "enunciado": "Incumbe à comissão de ética setorial recomendar, acompanhar e avaliar, no âmbito do órgão ou entidade a que estiver vinculada, o desenvolvimento de ações voltadas à disseminação, capacitação e treinamento sobre normas de ética e disciplina.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A redação reproduz fielmente o art. 7º, inciso II, alínea “d”, do Decreto nº 6.029/2007. A norma inclui tanto as normas de ética quanto as de disciplina nas ações preventivas de disseminação, capacitação e treinamento que a comissão setorial deve recomendar, acompanhar e avaliar. Embora a comissão não aplique penalidades disciplinares estatutárias, o decreto prevê sua atuação educativa sobre ambos os conjuntos de normas.",
-  "pegadinha": "A menção a “disciplina” no fim da frase leva o candidato a achar que houve confusão indevida com a esfera correcional disciplinar.",
-  "conhecimento": "Compete às comissões de ética recomendar, acompanhar e avaliar ações de disseminação, capacitação e treinamento sobre normas de ética e disciplina no órgão (art. 7º, II, “d”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-08",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Comissões de Ética Setoriais",
-  "subassunto": "Instância consultiva e instauração de ofício",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem pode consultar a comissão setorial e se ela depende de denúncia para iniciar apuração.",
-  "enunciado": "No âmbito do respectivo órgão federal, a comissão de ética setorial atua como instância consultiva tanto de servidores quanto de dirigentes e prescinde de denúncia formal para apurar conduta em desacordo com as normas éticas, podendo agir de ofício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 7º, inciso I, do Decreto nº 6.029/2007 define que a comissão de ética atua como instância consultiva de dirigentes e servidores dentro do órgão ou entidade a que pertence. Além disso, o art. 7º, inciso II, alínea “c”, autoriza a apuração de infrações éticas mediante denúncia ou de ofício. Isso significa que a comissão não precisa aguardar provocação externa quando toma ciência de possível falta ética.",
-  "pegadinha": "Induzir o candidato a pensar que dirigentes consultam apenas a CEP ou que a apuração ética exigiria sempre denúncia prévia.",
-  "conhecimento": "A comissão de ética setorial é instância consultiva de dirigentes e servidores do órgão e pode apurar infrações mediante denúncia ou de ofício (art. 7º, I e II, “c”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-09",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Princípios dos Trabalhos Éticos",
-  "subassunto": "Proteção à honra do investigado e reserva da identidade do denunciante",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a reserva da identidade do denunciante é imposta em qualquer caso ou depende da vontade dele.",
-  "enunciado": "Os trabalhos das comissões de ética do Poder Executivo federal regem-se pela proteção à honra e à imagem do investigado e impõem a manutenção da identidade do denunciante sob reserva obrigatória, independentemente da manifestação de vontade deste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A proteção à honra e à imagem da pessoa investigada é de fato um dos princípios previstos no art. 10, inciso I, do Decreto nº 6.029/2007. Porém, o inciso II do mesmo artigo estabelece que a identidade do denunciante será mantida sob reserva apenas se ele assim o desejar. Portanto, o sigilo da identidade é uma garantia facultada ao denunciante, e não uma imposição que desconsidere sua vontade.",
-  "pegadinha": "Misturar um princípio verdadeiro no início com a transformação da reserva facultativa da identidade do denunciante em regra obrigatória.",
-  "conhecimento": "A proteção à identidade do denunciante deve ser mantida sob reserva somente se este assim o desejar (art. 10, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-10",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Responsabilização Ética",
-  "subassunto": "Censura ética e limites punitivos da comissão setorial",
-  "dificuldade": 5,
-  "raciocinio": "Identificar se a comissão de ética setorial pode aplicar penalidade disciplinar de suspensão em caso de falta grave ou reincidência.",
-  "enunciado": "Concluída a apuração de denúncia contra servidor federal por violação grave ao código de ética profissional, a comissão de ética setorial, além de aplicar censura ética, detém competência para impor diretamente a penalidade de suspensão em caso de reincidência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A penalidade aplicável pela comissão de ética ao servidor público pelo descumprimento do código de ética profissional é a censura, conforme o inciso XXII do anexo do Decreto nº 1.171/1994. Quando a conduta configurar possível transgressão disciplinar, o art. 12, § 5º, inciso II, do Decreto nº 6.029/2007 determina que a comissão encaminhe o caso à Controladoria-Geral da União ou à unidade do Sistema de Correição. Mesmo diante de falta grave ou reincidência, a comissão de ética não tem poder para aplicar suspensão.",
-  "pegadinha": "Inserir a hipótese de falta grave e reincidência para tornar aceitável o agravamento da censura para suspensão pela própria comissão.",
-  "conhecimento": "A comissão de ética aplica a pena de censura e encaminha eventuais infrações disciplinares ao órgão correcional competente, sem poder impor suspensão (Decreto nº 1.171/1994, XXII; Decreto nº 6.029/2007, art. 12, § 5º, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-11",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Decreto nº 6.029/2007 e Decreto nº 1.171/1994",
-  "subassunto": "Integração normativa e preservação das comissões setoriais",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o Decreto nº 6.029/2007 revogou as comissões do Decreto nº 1.171/1994 ou as incorporou ao SGEP.",
-  "enunciado": "Com a instituição do Sistema de Gestão da Ética do Poder Executivo Federal, o Decreto nº 6.029/2007 revogou as comissões de ética previstas no Decreto nº 1.171/1994, substituindo-as por colegiados subordinados diretamente à Comissão de Ética Pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Decreto nº 6.029/2007 não revogou o Decreto nº 1.171/1994 nem extinguiu suas comissões de ética. Pelo contrário, o art. 2º, inciso II, incorporou expressamente essas comissões ao Sistema de Gestão da Ética do Poder Executivo Federal, e o art. 7º, inciso II, incumbiu-as de aplicar o código de 1994. Os dois decretos atuam de forma complementar, sob coordenação sistêmica da CEP, sem transformar as comissões setoriais em órgãos diretamente subordinados a ela.",
-  "pegadinha": "Usar a ideia de norma mais recente e órgão central para sugerir revogação das comissões de 1994 e subordinação hierárquica direta à CEP.",
-  "conhecimento": "O Decreto nº 6.029/2007 integra e complementa o Decreto nº 1.171/1994, mantendo as comissões de ética dos órgãos como componentes do SGEP (arts. 2º, II, e 7º, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-04-12",
-  "materia": "etica",
-  "aula": "etica-03",
-  "topico": "Comissão de Ética Pública",
-  "subassunto": "Coordenação, avaliação e supervisão do SGEP",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a coordenação do SGEP pela CEP limita-se ao Executivo federal e inclui orientar o funcionamento das comissões setoriais.",
-  "enunciado": "A competência da Comissão de Ética Pública para coordenar, avaliar e supervisionar o Sistema de Gestão da Ética circunscreve-se exclusivamente ao âmbito do Poder Executivo federal, abrangendo a expedição de orientações sobre o funcionamento das comissões setoriais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nos termos dos arts. 1º e 4º, inciso IV, do Decreto nº 6.029/2007, cabe à Comissão de Ética Pública coordenar, avaliar e supervisionar o Sistema de Gestão da Ética do Poder Executivo Federal, sem alcance sobre outros Poderes ou entes federativos. Dentro desse papel de coordenação e supervisão sistêmica, a CEP expede orientações voltadas ao funcionamento das comissões de ética setoriais e aos procedimentos de apuração ética. A restrição de âmbito e a atribuição orientadora estão corretas.",
-  "pegadinha": "Empregar o advérbio “exclusivamente” em uma afirmação correta para testar quem descarta automaticamente termos restritivos.",
-  "conhecimento": "A CEP coordena, avalia e supervisiona o SGEP apenas no Poder Executivo federal, orientando o funcionamento das comissões setoriais (arts. 1º e 4º, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-01",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Origem histórica e acepções de ethos",
-  "subassunto": "Aproximação ontológica de ethos como morada do ser",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o campo filosófico associado a “morada do ser”: ontológico (estudo do ser), e não deontológico (estudo do dever).",
-  "enunciado": "Na Antiguidade Clássica, os termos que deram origem à ética e à moral eram empregados como sinônimos, mas a acepção posterior de ethos como “morada do ser” desloca a análise do plano meramente normativo para o campo deontológico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na Antiguidade Clássica, ética e moral realmente eram usadas como sinônimos ligados aos costumes. Porém, interpretar ethos como “morada do ser” aproxima a ética do campo ontológico, que estuda a existência e o modo de ser humano. Já o campo deontológico trata dos deveres e obrigações, não do ser.",
-  "pegadinha": "Troca o campo ontológico (modo de ser) pelo campo deontológico (dever), que tem grafia parecida e também pertence ao estudo da ética.",
-  "conhecimento": "A leitura de ethos como “morada do ser” confere dimensão existencial e ontológica à ética, diferenciando-se da deontologia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-02",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Campo de estudo da ética",
-  "subassunto": "Antropocentrismo, ética ambiental e responsabilidade de algoritmos",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir objeto de proteção (natureza e animais) de sujeito ético (exclusivamente humano, dotado de liberdade, consciência e responsabilidade).",
-  "enunciado": "Ainda que a ética ambiental amplie a consideração moral para abranger animais e ecossistemas, o juízo ético permanece exclusivamente antropocêntrico, de modo que somente o ser humano — e jamais algoritmos autônomos — figura como sujeito de responsabilidade ética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ética ambiental inclui animais e a natureza como objetos de cuidado, mas quem decide e julga continua sendo apenas o ser humano. Agir de forma ética exige liberdade de escolha, consciência do ato e responsabilidade pelas consequências. Como algoritmos apenas processam dados sem consciência nem liberdade real, quem responde pelas falhas de um sistema é sempre uma pessoa.",
-  "pegadinha": "Usa termos restritivos como “exclusivamente”, “somente” e “jamais” em uma afirmação verdadeira e testa se o aluno confunde proteção ambiental com perda do antropocentrismo.",
-  "conhecimento": "A ética é exclusivamente humana e antropocêntrica: existe ética sobre animais e máquinas, mas nunca responsabilidade ética autônoma deles.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-03",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Ramos da ética e metaética",
-  "subassunto": "Ética normativa, metaética e motivação internalista × externalista",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem associa a motivação ética a fatores externos: são os externalistas, enquanto os internalistas entendem que reconhecer o dever já motiva.",
-  "enunciado": "Enquanto a ética normativa assume postura prescritiva ao formular critérios de conduta, a metaética investiga o sentido e a objetividade dos juízos morais, cabendo à vertente internalista sustentar que a motivação para agir eticamente depende de sanções e pressões externas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As definições iniciais de ética normativa e de metaética estão adequadas, mas a parte final inverte as correntes sobre motivação. Para a visão internalista, o simples reconhecimento do dever moral já é capaz de motivar a pessoa a agir bem. Quem defende que a conduta ética depende de sanções, pressões e fatores de fora é a visão externalista.",
-  "pegadinha": "Apresenta duas definições verdadeiras no início para baixar a guarda e troca “externalista” por “internalista” apenas na cláusula final.",
-  "conhecimento": "Na metaética, o internalismo vincula a motivação ao próprio reconhecimento do dever, ao passo que o externalismo a condiciona a estímulos e sanções externos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-04",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Ética formal do dever",
-  "subassunto": "Imperativo categórico × imperativos hipotéticos (normas pragmáticas)",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que toda norma voltada a um fim desejado, inclusive a felicidade (prudência/pragmática), é imperativo hipotético, e não categórico.",
-  "enunciado": "Na ética formal do dever, o imperativo categórico impõe obrigação incondicional e a priori que independe das consequências da ação, ao passo que as normas pragmáticas orientadas à busca da felicidade enquadram-se como imperativos hipotéticos, e não categóricos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O imperativo categórico manda agir por dever puro, sem depender de desejos, experiência prévia ou resultados práticos. Já o imperativo hipotético segue a forma condicional “se você quer tal resultado, deve fazer isso” e divide-se em regras técnicas (habilidades) e regras pragmáticas (prudência). Mesmo buscando algo desejado por quase todos, como a felicidade, a norma pragmática continua condicional e, por isso, hipotética.",
-  "pegadinha": "Induz a pensar que a busca universal pela felicidade tornaria as normas pragmáticas um imperativo categórico.",
-  "conhecimento": "As normas técnicas e as normas pragmáticas (de prudência) são espécies de imperativo hipotético, pois condicionam a ação a um objetivo desejado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-05",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Utilitarismo e princípio do menor mal",
-  "subassunto": "Incompatibilidade entre utilitarismo e direitos naturais invioláveis",
-  "dificuldade": 5,
-  "raciocinio": "Separar utilitarismo (maximização do bem-estar coletivo, que admite sacrifício individual) de jusnaturalismo (direitos naturais invioláveis).",
-  "enunciado": "O princípio do menor mal guarda afinidade com a ética utilitarista ao indicar a opção menos danosa diante de alternativas todas negativas, sendo que o utilitarismo concilia a maximização do bem-estar coletivo com a inviolabilidade absoluta dos direitos naturais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "De fato, o princípio do menor mal aproxima-se do utilitarismo ao buscar reduzir o sofrimento quando todas as saídas geram dano. Entretanto, a ética utilitarista não se apoia nos direitos naturais e chega a rejeitar essa ideia, pois admite sacrificar um interesse individual se isso produzir maior benefício para a maioria. A defesa de direitos inatos e invioláveis pertence ao jusnaturalismo, e não ao utilitarismo.",
-  "pegadinha": "Mistura o cálculo consequencialista do utilitarismo com a tese jusnaturalista dos direitos naturais absolutos.",
-  "conhecimento": "O utilitarismo avalia condutas pelo saldo de bem-estar coletivo e não se fundamenta na inviolabilidade absoluta dos direitos naturais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-06",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Universalismo e relativismo moral",
-  "subassunto": "Relativismo descritivo, relativismo normativo, tolerância e universalismo mínimo",
-  "dificuldade": 5,
-  "raciocinio": "Checar a diferença entre constatar diversidade (descritivo), proibir qualquer julgamento (normativo) e respeitar diferenças com limites básicos (tolerância).",
-  "enunciado": "Enquanto o relativismo descritivo limita-se a constatar a diversidade de códigos morais entre culturas, a tolerância genuína distingue-se do relativismo normativo ao compatibilizar o respeito às diferenças culturais com um núcleo ético mínimo e inegociável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O relativismo descritivo faz apenas uma observação de fato ao mostrar que povos diferentes têm costumes diferentes. Já o relativismo normativo afirma que nenhuma cultura pode criticar os valores de outra, o que abriria espaço para aceitar práticas abusivas. A tolerância verdadeira não aceita tudo sem limite: ela respeita as diferenças desde que não violem um chão ético mínimo ligado à dignidade básica da pessoa humana.",
-  "pegadinha": "Explora a confusão comum entre tolerância e relativismo normativo, além de usar a expressão restritiva “limita-se” em um item verdadeiro.",
-  "conhecimento": "A tolerância genuína articula-se ao universalismo mínimo, diferenciando-se tanto do relativismo normativo irrestrito quanto do etnocentrismo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-07",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Ética da convicção e ética da responsabilidade",
-  "subassunto": "Caráter teleológico e complementaridade na atuação pública",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se ética da convicção e ética da responsabilidade se excluem ou se complementam na ação pública madura.",
-  "enunciado": "Por ter caráter teleológico e avaliar as consequências previsíveis das decisões sobre a coletividade e as gerações futuras, a ética da responsabilidade é incompatível com a ética da convicção, sendo mutuamente excludentes na condução da atividade pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ética da responsabilidade realmente tem foco nos fins e exige ponderar os impactos futuros das decisões sobre a sociedade. Contudo, na condução madura da atividade pública, ela e a ética da convicção não se excluem, mas se complementam. Os princípios da convicção dão o rumo moral para evitar oportunismo, enquanto a responsabilidade serve de freio para impedir o fanatismo.",
-  "pegadinha": "Transforma a diferença de foco entre convicção e responsabilidade em uma falsa incompatibilidade absoluta (“mutuamente excludentes”).",
-  "conhecimento": "Embora partam de critérios distintos, a ética da convicção e a ética da responsabilidade complementam-se na atuação pública equilibrada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-08",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Ética dos valores (axiológica)",
-  "subassunto": "Objetividade apriorística dos valores e intuição emocional",
-  "dificuldade": 5,
-  "raciocinio": "Recordar os dois pilares da ética axiológica: os valores são objetivos e a priori, mas apreendidos por intuição emocional (subjetivo é só o modo de captá-los).",
-  "enunciado": "Na ética axiológica, os valores constituem essências objetivas e apriorísticas que prescindem da experiência empírica, sendo apreendidos pelo ser humano mediante intuição emocional, e não pela razão pura, restringindo-se a subjetividade apenas ao modo de captá-los.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ética dos valores critica tanto o formalismo racionalista quanto o intelectualismo clássico ao sustentar que valores como o justo e o belo existem por si, de modo objetivo e independente da experiência. Apesar dessa objetividade, o ser humano não os descobre por cálculo puramente racional, mas pela intuição emocional ligada ao sentimento e à estimativa. Assim, o valor em si é objetivo, enquanto apenas a forma de percebê-lo varia de pessoa para pessoa.",
-  "pegadinha": "Parece conter contradição ao juntar “essências objetivas e apriorísticas” com “intuição emocional” e usar “apenas” em um item verdadeiro.",
-  "conhecimento": "A ética axiológica sustenta a objetividade apriorística dos valores e sua apreensão por intuição emocional, limitando a subjetividade à forma de captação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-09",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Ética filosófica e ética científica",
-  "subassunto": "Relativismo cultural como pressuposto da ética científica",
-  "dificuldade": 5,
-  "raciocinio": "Não inverter os rótulos: quem busca princípios constantes e universais é a ética filosófica; quem adota o relativismo cultural e analisa o contexto é a científica.",
-  "enunciado": "Embora a ética filosófica e a ética científica atuem como abordagens complementares no estudo da moralidade, a ética científica rejeita o relativismo cultural como pressuposto, voltando-se à formulação de princípios constantes e universais independentes do contexto histórico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas abordagens realmente se complementam, mas a frase trocou o papel de cada uma. Quem procura estabelecer princípios constantes, teóricos e universais que guiem a conduta em qualquer época é a ética filosófica. Já a ética científica tem caráter empírico e descritivo, adota o relativismo cultural como ponto de partida e avalia o bem e o mal dentro do contexto social e histórico de cada grupo.",
-  "pegadinha": "Aproveita o senso comum de que “científica” significaria leis universais e inverte as características da ética científica com as da ética filosófica.",
-  "conhecimento": "A ética filosófica busca princípios universais e constantes, ao passo que a ética científica parte do relativismo cultural para explicar a moral em seu contexto histórico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-10",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Ética, Moral e Direito",
-  "subassunto": "Teoria do mínimo ético: círculos concêntricos × círculos secantes",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a ressalva ao modelo clássico do mínimo ético: normas jurídicas indiferentes à moral justificam a imagem dos círculos secantes.",
-  "enunciado": "Embora a teoria do mínimo ético associe-se classicamente à imagem de círculos concêntricos com o Direito contido na Moral, a existência de normas jurídicas moralmente neutras, como regras procedimentais de protocolo, justifica o modelo alternativo dos círculos secantes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pela teoria do mínimo ético, o Direito reúne o núcleo mínimo de moral tornado obrigatório pelo Estado, o que costuma ser desenhado como um círculo menor dentro do círculo maior da Moral. Contudo, há regras legais sem conteúdo moral próprio, como exigências procedimentais de protocolo ou repartição técnica de competências, além de situações em que lei e moral divergem. Por isso, a doutrina também utiliza o desenho de círculos secantes, que compartilham uma área comum, mas mantêm espaços próprios.",
-  "pegadinha": "Testa se o candidato decorou apenas “mínimo ético = círculos concêntricos” e rejeita a ressalva dos círculos secantes por parecer contraditória.",
-  "conhecimento": "A presença de normas jurídicas indiferentes à moral ou em atrito com ela explica a passagem da imagem de círculos concêntricos para a de círculos secantes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-11",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Cultura ética organizacional",
-  "subassunto": "Retroalimentação da cultura e distinção entre poder e autoridade",
-  "dificuldade": 5,
-  "raciocinio": "Separar autoridade (posição formal conferida pelo cargo) de poder (capacidade de influenciar, que pode vir do cargo, do conhecimento ou das relações).",
-  "enunciado": "A cultura ética organizacional resulta da retroalimentação entre normas formais e condutas individuais no cotidiano institucional, restringindo-se o abuso de poder no ambiente de trabalho aos agentes investidos de autoridade formal conferida pelo cargo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A cultura ética de uma instituição realmente se constrói pela interação contínua entre as regras escritas e o comportamento diário das pessoas. O erro está em limitar o abuso de poder a quem ocupa cargo de chefia. Autoridade é a posição formal dada pelo cargo, mas poder é a capacidade de influenciar, que também pode nascer do conhecimento técnico ou das relações pessoais; assim, um colega sem chefia que se vale do domínio exclusivo de um sistema interno para constranger a equipe também pratica abuso de poder.",
-  "pegadinha": "Parte de uma premissa verdadeira sobre cultura organizacional e confunde “poder” com “autoridade formal” no trecho final.",
-  "conhecimento": "Autoridade decorre da posição formal do cargo, enquanto poder abrange qualquer capacidade de influência, inclusive pelo conhecimento técnico ou por relações pessoais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x02-12",
-  "materia": "etica",
-  "aula": "etica-01",
-  "topico": "Interiorização das normas morais",
-  "subassunto": "Mera obediência por temor de sanção × adesão ética consciente",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar a intenção subjacente: cumprir a regra só por medo da punição é conformidade/obediência, enquanto aderir após reflexão crítica é interiorização ética.",
-  "enunciado": "Embora dois servidores que observam a mesma vedação funcional — um apenas por temor de sanção e outro por adesão reflexiva ao princípio — exibam condutas externamente idênticas, somente a segunda alcança efetiva dimensão ética, configurando interiorização da norma.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O que diferencia um ato verdadeiramente ético da simples obediência externa é a motivação que guia a escolha. Cumprir uma regra apenas para evitar punição ou por hábito não questionado representa mera conformidade. A interiorização ocorre quando a pessoa reflete de modo consciente sobre o valor da norma e decide adotá-la por convicção, conferindo efetiva dimensão ética à conduta.",
-  "pegadinha": "Induz a marcar erro por parecer que cumprir a regra já bastaria para haver conduta ética e por empregar os termos restritivos “apenas” e “somente” em item verdadeiro.",
-  "conhecimento": "A interiorização da norma moral exige escolha consciente e reflexão pessoal sobre os princípios, distinguindo-se da mera obediência motivada por temor de sanção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-01",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Natureza e alcance do Decreto nº 1.171/1994",
-  "subassunto": "Natureza híbrida (autônomo e regulamentar) e âmbito de aplicação",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar a natureza mista do decreto e verificar se o alcance abrange todos os Poderes da União ou só o Executivo.",
-  "enunciado": "O Decreto nº 1.171/1994 possui natureza mista, atuando como decreto regulamentar ao disciplinar a lealdade institucional já prevista em lei e como decreto autônomo quanto à organização administrativa, alcançando todos os servidores civis da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Decreto nº 1.171/1994 tem realmente caráter híbrido, fundamentado no art. 84, IV e VI, da Constituição Federal, sendo regulamentar no que detalha deveres já previstos na Lei nº 8.112/1990 (como a lealdade institucional) e autônomo quanto à organização administrativa. O erro está no trecho final, porque seu art. 1º restringe a aplicação aos servidores públicos civis do Poder Executivo federal. Assim, o decreto não alcança os servidores civis dos Poderes Legislativo e Judiciário da União.",
-  "pegadinha": "A primeira parte acerta uma classificação doutrinária difícil, escondendo no fim a extensão indevida a todos os Poderes da União.",
-  "conhecimento": "O Decreto nº 1.171/1994 tem natureza mista (regulamentar e autônoma), mas aplica-se exclusivamente aos servidores civis do Poder Executivo federal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-02",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Comissão de Ética",
-  "subassunto": "Composição, mandatos e impedimento do dirigente máximo",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem integra o quadro permanente apto a compor a Comissão de Ética e se o dirigente máximo pode ser membro.",
-  "enunciado": "Em órgão do Poder Executivo federal, servidor efetivo designado para cargo em comissão pode compor a Comissão de Ética para mandato não coincidente de três anos, mas é vedado ao dirigente máximo integrar o colegiado, ainda que pertença ao quadro permanente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 2º do Decreto nº 1.171/1994 e pelo art. 5º do Decreto nº 6.029/2007, os três membros titulares e três suplentes da Comissão de Ética são escolhidos no quadro permanente para mandatos não coincidentes de três anos. O servidor efetivo que ocupa cargo em comissão continua pertencendo ao quadro permanente, diferentemente do comissionado sem vínculo efetivo, podendo integrar o colegiado. Já o dirigente máximo não pode ser membro da comissão, mesmo sendo efetivo, pois compete a ele designar os integrantes e dar cumprimento às deliberações.",
-  "pegadinha": "Quem confunde cargo em comissão ocupado por servidor efetivo com comissionado sem vínculo efetivo tende a marcar o item como incorreto.",
-  "conhecimento": "Servidor do quadro permanente em cargo de confiança pode integrar a Comissão de Ética por mandato não coincidente de três anos, vedada a participação do dirigente máximo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-03",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Comissão de Ética",
-  "subassunto": "Entidades com atribuições delegadas e autonomia funcional",
-  "dificuldade": 5,
-  "raciocinio": "Checar a obrigatoriedade da comissão em entidades delegatárias e qual órgão dirime dúvidas sobre o Código de Ética.",
-  "enunciado": "A instituição de Comissão de Ética é obrigatória em entidade que exerça atribuições delegadas pelo poder público, mas o colegiado deve submeter dúvidas sobre a aplicação das normas do Código de Ética exclusivamente ao órgão jurídico da própria entidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nos termos do inciso XVI do Anexo do Decreto nº 1.171/1994, a criação da Comissão de Ética é obrigatória inclusive em órgãos ou entidades que exerçam atribuições delegadas pelo poder público. Contudo, a comissão atua com autonomia e não depende do órgão jurídico da entidade para interpretar o Código de Ética. Enquanto questões estritamente legais podem ser submetidas ao setor jurídico, dúvidas sobre a aplicação das normas do Código são dirimidas pela Comissão de Ética Pública (CEP), conforme o Decreto nº 6.029/2007.",
-  "pegadinha": "A obrigatoriedade correta para entidades delegatárias mascara a troca de competência entre o órgão jurídico e a Comissão de Ética Pública.",
-  "conhecimento": "Entidades com atribuições delegadas devem instituir Comissão de Ética, e dúvidas sobre a aplicação do Código são dirimidas pela Comissão de Ética Pública, não exclusivamente pelo jurídico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-04",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Regras deontológicas",
-  "subassunto": "Moralidade como fator de legalidade e irrenunciabilidade do elemento ético",
-  "dificuldade": 5,
-  "raciocinio": "Checar a relação entre custeio tributário e moralidade no inciso IV e se há exceção ao elemento ético no inciso II.",
-  "enunciado": "Segundo o Decreto nº 1.171/1994, a moralidade administrativa erige-se em fator de legalidade em contrapartida ao custeio tributário da remuneração, inclusive pelo próprio servidor, que jamais pode desprezar o elemento ético de sua conduta, mesmo em casos urgentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inciso IV do Anexo do Decreto nº 1.171/1994 dispõe que a remuneração do servidor é custeada por tributos pagos direta ou indiretamente por todos, até por ele próprio, exigindo em contrapartida que a moralidade administrativa se integre ao Direito e se erija em fator de legalidade. Além disso, o inciso II determina que o servidor jamais poderá desprezar o elemento ético de sua conduta, decidindo principalmente entre o honesto e o desonesto. Nem mesmo situações de urgência autorizam afastar essa exigência.",
-  "pegadinha": "A palavra “jamais” e a expressão “fator de legalidade” fazem o candidato desconfiar de um item fiel à letra dos incisos II e IV.",
-  "conhecimento": "Pela contrapartida dos tributos pagos por todos, a moralidade integra-se ao Direito como fator de legalidade, sendo o elemento ético sempre irrenunciável.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-05",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Regras deontológicas",
-  "subassunto": "Esforço pela disciplina, negligência e imprudência",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar o que o inciso IX chama de esforço pela disciplina do que o inciso XI classifica como negligência ou imprudência.",
-  "enunciado": "À luz do Decreto nº 1.171/1994, a cortesia, a boa vontade, o cuidado e o tempo dedicados ao serviço público caracterizam o esforço pela disciplina, ao passo que os repetidos erros, o descaso e o acúmulo de desvios configuram negligência, mas não imprudência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte reproduz fielmente o inciso IX do Anexo do Decreto nº 1.171/1994, que define o esforço pela disciplina pela cortesia, boa vontade, cuidado e tempo dedicados ao serviço. Porém, o inciso XI estabelece que o servidor deve prestar atenção às ordens legais para evitar conduta negligente e acrescenta que os repetidos erros, o descaso e o acúmulo de desvios caracterizam até mesmo imprudência no desempenho da função pública. Negar a caracterização de imprudência contraria a literalidade do dispositivo.",
-  "pegadinha": "Pelo senso comum jurídico, descaso parece apenas negligência, mas o inciso XI enquadra expressamente o acúmulo de desvios como imprudência.",
-  "conhecimento": "No Decreto nº 1.171/1994, a atenção às ordens legais evita negligência, e os repetidos erros, o descaso e o acúmulo de desvios caracterizam até mesmo imprudência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-06",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Regras deontológicas",
-  "subassunto": "Ordens legais e ausência injustificada ao trabalho",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar que o dever de obediência alcança apenas ordens legais e que toda ausência injustificada desmoraliza o serviço.",
-  "enunciado": "Pelo Decreto nº 1.171/1994, a obediência devida às determinações superiores restringe-se às ordens legais, e qualquer ausência injustificada do servidor ao local de trabalho constitui fator de desmoralização do serviço público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inciso XI do Anexo do Decreto nº 1.171/1994 exige atenção às ordens legais dos superiores, o que se harmoniza com o art. 116, IV, da Lei nº 8.112/1990 ao excetuar ordens manifestamente ilegais. Já o inciso XII prevê de forma categórica que toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, conduzindo quase sempre à desordem nas relações humanas. Não se exige habitualidade para que a ausência injustificada tenha esse efeito ético.",
-  "pegadinha": "Os termos restritivos e absolutos “restringe-se” e “qualquer” levam muitos candidatos a suspeitar de erro, mas refletem exatamente os incisos XI e XII.",
-  "conhecimento": "O dever ético limita-se às ordens legais dos superiores, e toda ausência injustificada do local de trabalho é fator de desmoralização do serviço público.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-07",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Principais deveres do servidor público",
-  "subassunto": "Prestação de contas e escolha mais vantajosa para o bem comum",
-  "dificuldade": 5,
-  "raciocinio": "Verificar o destinatário da escolha mais vantajosa no inciso XIV, alínea c, além da vedação de retardar prestação de contas.",
-  "enunciado": "Conforme os deveres fundamentais do Decreto nº 1.171/1994, é vedado ao servidor retardar qualquer prestação de contas relativa à gestão a seu cargo, devendo sempre escolher, diante de duas opções, a mais vantajosa para a administração pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A alínea d do inciso XIV do Anexo do Decreto nº 1.171/1994 de fato impõe jamais retardar qualquer prestação de contas, condição essencial da gestão dos bens, direitos e serviços da coletividade. O erro está no trecho final, pois a alínea c determina que, diante de duas opções, o servidor deve escolher sempre a melhor e a mais vantajosa para o bem comum, e não para a administração pública. O interesse da coletividade prevalece sobre eventual conveniência restrita do aparato estatal.",
-  "pegadinha": "Trocar “bem comum” por “administração pública” soa natural ao leigo, mas contraria a redação expressa do inciso XIV, c.",
-  "conhecimento": "Entre duas opções, o servidor deve escolher sempre a melhor e mais vantajosa para o bem comum, nunca apenas para a administração pública.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-08",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Principais deveres do servidor público",
-  "subassunto": "Direito de greve e moderação nas prerrogativas funcionais",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a greve é admitida com limites específicos no inciso XIV, j, e o grau de moderação exigido no inciso XIV, t.",
-  "enunciado": "A adesão a movimento grevista não caracteriza, por si só, infração ao Decreto nº 1.171/1994, desde que o servidor zele pelas exigências específicas da defesa da vida e da segurança coletiva, exercendo sempre com estrita moderação suas prerrogativas funcionais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O exercício do direito de greve não é considerado antiético pelo Decreto nº 1.171/1994, desde que o servidor cumpra o dever do inciso XIV, j, de zelar pelas exigências específicas da defesa da vida e da segurança coletiva. De igual modo, o inciso XIV, t, determina que o servidor exerça com estrita moderação as prerrogativas funcionais que lhe sejam atribuídas, sem contrariar os legítimos interesses dos usuários e jurisdicionados administrativos. Ambas as exigências constam expressamente na Seção II do Código.",
-  "pegadinha": "A palavra “sempre” e a permissão de greve no Código de Ética costumam induzir o candidato a marcar o item como incorreto.",
-  "conhecimento": "A greve é compatível com o Código de Ética se preservadas a defesa da vida e a segurança coletiva, devendo o servidor exercer suas prerrogativas com estrita moderação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-09",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Principais deveres do servidor público",
-  "subassunto": "Atualização normativa, fiscalização e divulgação do Código",
-  "dificuldade": 5,
-  "raciocinio": "Verificar quem tem o dever de divulgar a existência do Código de Ética aos integrantes da classe no inciso XIV, v.",
-  "enunciado": "Compete ao servidor manter-se atualizado com a legislação pertinente ao órgão e facilitar a fiscalização de seus atos por quem de direito, cabendo exclusivamente à Comissão de Ética, e não ao próprio servidor, divulgar a existência do Código aos integrantes de sua classe.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As alíneas q e s do inciso XIV do Anexo do Decreto nº 1.171/1994 realmente impõem ao servidor manter-se atualizado com as instruções, normas de serviço e legislação do órgão e facilitar a fiscalização de todos os atos ou serviços por quem de direito. Contudo, a alínea v do mesmo inciso também atribui ao próprio servidor o dever fundamental de divulgar e informar a todos os integrantes de sua classe sobre a existência do Código de Ética, estimulando seu integral cumprimento. Essa tarefa, portanto, não é exclusiva da Comissão de Ética.",
-  "pegadinha": "Atribuir a divulgação do Código apenas à Comissão de Ética parece lógico institucionalmente, mas contraria o dever expresso do servidor no inciso XIV, v.",
-  "conhecimento": "Além de atualizar-se e facilitar a fiscalização, o próprio servidor tem o dever fundamental de divulgar o Código de Ética à sua classe.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-10",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Vedações ao servidor público",
-  "subassunto": "Uso do cargo para favorecimento e desvio de servidor para interesse particular",
-  "dificuldade": 5,
-  "raciocinio": "Analisar se as vedações do inciso XV, alíneas a e j, dependem da ocorrência de prejuízo ao erário ou ao serviço.",
-  "enunciado": "Caso uma chefia utilize suas influências funcionais para obter favorecimento a terceiro ou desvie subordinado para resolver assunto particular, a conduta prescinde de reprovação ética se não causar prejuízo ao erário nem ao andamento normal do setor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inciso XV do Anexo do Decreto nº 1.171/1994 veda expressamente usar o cargo, posição ou influências para obter qualquer favorecimento para si ou para outrem (alínea a), bem como desviar servidor público para atendimento a interesse particular (alínea j). Nenhuma dessas proibições exige prejuízo efetivo ao erário, a terceiros ou à rotina do setor para caracterizar falta ética. Mesmo sem dano material ou atraso no expediente, a conduta continua sujeita à reprovação ética.",
-  "pegadinha": "O termo “prescinde” (dispensa) somado à ausência de prejuízo financeiro tenta legitimar duas condutas vedadas de forma objetiva.",
-  "conhecimento": "Usar influências do cargo para favorecer terceiros e desviar servidor para interesse particular violam o Código de Ética independentemente de prejuízo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-11",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Vedações ao servidor público",
-  "subassunto": "Tentativa de iludir usuário e interferência de simpatias pessoais",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a mera tentativa de iludir usuário já é vedada no inciso XV, i, e se simpatias pessoais também são vedadas no inciso XV, f.",
-  "enunciado": "Viola as vedações do Decreto nº 1.171/1994 o servidor que apenas tenta iludir usuário do serviço público, ainda que sem êxito, bem como aquele que permite que simpatias pessoais interfiram no trato com colegas hierarquicamente superiores ou inferiores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inciso XV, alínea i, do Anexo do Decreto nº 1.171/1994 proíbe iludir ou tentar iludir qualquer pessoa que necessite de atendimento em serviços públicos, punindo também a conduta tentada sem resultado. Além disso, a alínea f veda permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses pessoais interfiram no trato com o público, jurisdicionados ou colegas superiores ou inferiores. A imparcialidade proíbe tanto a hostilidade quanto o favorecimento movido por simpatia.",
-  "pegadinha": "A palavra “apenas” na tentativa sem êxito e a menção a “simpatias” (algo aparentemente positivo) levam o candidato desatento a julgar o item errado.",
-  "conhecimento": "O Código de Ética veda tanto tentar iludir usuário quanto permitir que simpatias ou antipatias pessoais interfiram nas relações funcionais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x03-12",
-  "materia": "etica",
-  "aula": "etica-02",
-  "topico": "Vedações ao servidor público",
-  "subassunto": "Sugestão de vantagem para influenciar outro servidor e empreendimento duvidoso",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar no inciso XV, g e p, se sugerir vantagem para familiar visando influenciar colega e ligar-se a empreendimento duvidoso violam o Código.",
-  "enunciado": "Incorre em vedação do Decreto nº 1.171/1994 o servidor que sugere vantagem de qualquer espécie para familiar seu a fim de influenciar outro servidor, assim como o que liga seu nome a empreendimento de cunho duvidoso, ainda que a atividade exercida seja lícita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A alínea g do inciso XV do Anexo do Decreto nº 1.171/1994 veda pleitear, solicitar, provocar, sugerir ou receber qualquer tipo de vantagem, para si, familiares ou terceiros, tanto para cumprir sua missão quanto para influenciar outro servidor para o mesmo fim. Já a alínea p proíbe exercer atividade profissional aética ou ligar o próprio nome a empreendimentos de cunho duvidoso. Mesmo que a atividade paralela não seja ilegal, a incompatibilidade com o interesse público e o caráter duvidoso configuram infração ética.",
-  "pegadinha": "A ausência de recebimento efetivo e a licitude da atividade paralela funcionam como iscas para fazer o candidato descartar a falta ética.",
-  "conhecimento": "É vedado ao servidor sugerir vantagem a familiar para influenciar colega e ligar seu nome a empreendimento duvidoso, ainda que a atividade seja lícita.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-01",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Natureza jurídica do CCAAF",
-  "subassunto": "Compromisso moral e desvinculação de violação legal",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o descumprimento do Código exige violação simultânea de lei para que a CEP aplique advertência ou censura ética.",
-  "enunciado": "O Código de Conduta da Alta Administração Federal configura compromisso moral com o Chefe de Governo, cuja transgressão pressupõe violação simultânea de norma legal para legitimar a aplicação de advertência ou censura ética pela CEP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Exposição de Motivos nº 37/2000 define o Código como um compromisso moral das altas autoridades com o Chefe de Governo, criado justamente para tratar desvios na zona cinzenta entre o interesse público e o privado. Por isso, a transgressão das suas regras não implica necessariamente violação de lei, mas descumprimento de padrões éticos qualitativos. Em consequência, a CEP pode aplicar as punições de caráter político previstas no art. 17, que são advertência e censura ética, mesmo sem infração legal simultânea.",
-  "pegadinha": "Misturar a natureza real de compromisso moral com a falsa exigência de ilegalidade simultânea para punir eticamente.",
-  "conhecimento": "A transgressão ao CCAAF independe de violação de norma legal e acarreta sanções de caráter político pela CEP.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-02",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Finalidades e padrões éticos",
-  "subassunto": "Alcance às atividades privadas e preservação da reputação do gestor",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se os padrões éticos do art. 3º alcançam a vida privada e se proteger a imagem do gestor ético consta expressamente no art. 1º.",
-  "enunciado": "Os padrões de integridade, moralidade, clareza de posições e decoro do Código de Conduta da Alta Administração Federal estendem-se à relação entre atividades públicas e privadas, sendo finalidade expressa do normativo preservar a reputação do gestor que o observa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º do Código exige integridade, moralidade, clareza de posições e decoro no exercício das funções, mas seu parágrafo único estende esses padrões à relação entre atividades públicas e privadas para prevenir conflitos de interesses. Além disso, o art. 1º, inciso III, estabelece expressamente como finalidade preservar a imagem e a reputação do administrador público que cumpre as normas éticas. Assim, o Código funciona também como fator de segurança para o gestor honesto.",
-  "pegadinha": "Fazer parecer estranho que um código de conduta tenha como finalidade expressa proteger a própria reputação do administrador.",
-  "conhecimento": "Os padrões do art. 3º alcançam a interface público-privada e o art. 1º, III, inclui a proteção da imagem do gestor ético.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-03",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Conflito de interesses",
-  "subassunto": "Dispensa de dano patrimonial e de vantagem (trabalho voluntário)",
-  "dificuldade": 5,
-  "raciocinio": "Checar se a Lei nº 12.813/2013 exige prejuízo ao erário ou remuneração para configurar conflito de interesses.",
-  "enunciado": "Dirigente federal que preste trabalho voluntário em entidade sem fins lucrativos do terceiro setor pode incorrer em conflito de interesses nos termos da Lei nº 12.813/2013, cuja caracterização independe de lesão ao patrimônio público ou de recebimento de qualquer vantagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 3º, inciso I, da Lei nº 12.813/2013, o conflito de interesses ocorre no confronto entre interesses públicos e privados capaz de comprometer o interesse coletivo ou influenciar de modo impróprio a função pública. O art. 4º, § 2º, da mesma lei determina que essa caracterização independe de lesão ao patrimônio público ou do recebimento de qualquer vantagem ou ganho pelo agente ou por terceiro. Por isso, até mesmo atividade voluntária sem fins lucrativos no terceiro setor precisa ser avaliada quanto ao risco de conflito.",
-  "pegadinha": "Induzir o candidato a achar que trabalho voluntário sem lucro nem prejuízo financeiro nunca pode gerar conflito de interesses.",
-  "conhecimento": "Na Lei nº 12.813/2013, o conflito de interesses prescinde de dano ao erário e de vantagem econômica, alcançando trabalho voluntário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-04",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Gestão patrimonial e sigilo",
-  "subassunto": "Comunicação imediata à CEP e abertura de envelope lacrado",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quem tem competência para determinar a abertura do envelope lacrado com informações patrimoniais da autoridade.",
-  "enunciado": "Alteração patrimonial relevante decorrente de transferência de bens a parente na linha colateral deve ser imediatamente comunicada à CEP, ficando o registro em envelope lacrado cuja abertura pode ser determinada pela Comissão ou pelo superior hierárquico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 5º, inciso I, alínea a, do Código obriga a autoridade a comunicar imediatamente à CEP alterações relevantes no patrimônio, inclusive transferências de bens a cônjuge, ascendente, descendente ou parente na linha colateral. Contudo, para proteger o sigilo dessas informações, o art. 5º, § 4º, dispõe que o envelope lacrado somente poderá ser aberto por determinação da própria Comissão. O superior hierárquico da autoridade não tem poder para ordenar essa abertura.",
-  "pegadinha": "Acertar toda a regra sobre transferência a parente colateral e inserir o superior hierárquico no final como legitimado a abrir o envelope.",
-  "conhecimento": "O envelope lacrado com dados patrimoniais enviados à CEP somente pode ser aberto por determinação da própria Comissão (art. 5º, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-05",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Vedações patrimoniais",
-  "subassunto": "Investimentos com informação privilegiada e ressalva da CEP",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a vedação a investimentos especulativos com informação privilegiada admite exceção especificada pela CEP.",
-  "enunciado": "É vedado à autoridade pública investir em bens cujo valor possa ser afetado por política governamental sobre a qual detenha informação privilegiada em razão do cargo, inclusive em contratos futuros e moedas para fim especulativo, ressalvadas modalidades especificadas pela CEP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 5º, § 1º, do Código proíbe investir em bens cujo valor ou cotação possa ser afetado por decisão ou política governamental sobre a qual a autoridade possua informações privilegiadas em razão do cargo ou função. A vedação alcança expressamente renda variável, commodities, contratos futuros e moedas para fim especulativo. Ainda assim, o próprio dispositivo traz exceção no final, ressalvando as aplicações em modalidades de investimento que a CEP venha a especificar.",
-  "pegadinha": "Fazer a exceção final parecer falsa por contrariar a intuição de que nenhuma aplicação seria permitida nessa hipótese.",
-  "conhecimento": "O art. 5º, § 1º, veda investimentos afetados por informação privilegiada, mas ressalva modalidades especificadas pela CEP.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-06",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Atividades paralelas",
-  "subassunto": "Exercício não remunerado de encargo de mandatário",
-  "dificuldade": 5,
-  "raciocinio": "Analisar se a gratuidade basta para liberar o encargo de mandatário quando envolve atos de comércio.",
-  "enunciado": "João, diretor de sociedade de economia mista federal, aceitou atuar, sem remuneração, como mandatário para a prática de atos de comércio em favor de familiar. Pelo Código de Conduta da Alta Administração Federal, a conduta é lícita em razão da gratuidade do encargo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Como diretor de sociedade de economia mista federal, João está sujeito ao Código por força do art. 2º, inciso III. Embora o art. 8º permita à autoridade o exercício não remunerado de encargo de mandatário, essa permissão exige um segundo requisito: o encargo não pode implicar a prática de atos de comércio nem outros atos incompatíveis com o cargo ou função. Logo, a gratuidade não torna lícita a prática de atos de comércio.",
-  "pegadinha": "Apoiar a falsa licitude na gratuidade do mandato, escondendo a proibição expressa à prática de atos de comércio.",
-  "conhecimento": "O encargo não remunerado de mandatário só é permitido se não envolver atos de comércio ou incompatíveis com o cargo (art. 8º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-07",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Relacionamento entre autoridades",
-  "subassunto": "Impedimento em colegiado e vedação de opinar sobre mérito futuro",
-  "dificuldade": 5,
-  "raciocinio": "Separar a regra sobre área de competência da proibição absoluta de opinar publicamente sobre mérito de decisão futura.",
-  "enunciado": "Pelo Código de Conduta da Alta Administração Federal, a autoridade deve comunicar fato impeditivo de sua participação em órgão colegiado, mas pode opinar publicamente sobre o mérito de matéria de sua competência que ainda lhe será submetida para deliberação colegiada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 10 do Código realmente determina que a autoridade comunique qualquer circunstância ou fato impeditivo de sua participação em decisão coletiva ou órgão colegiado. Todavia, o art. 12, inciso II, veda expressamente opinar publicamente sobre o mérito de questão que lhe será submetida, seja para decisão individual, seja em órgão colegiado. O fato de o assunto pertencer à sua área de competência não autoriza antecipar publicamente o mérito.",
-  "pegadinha": "Usar a expressão “matéria de sua competência” e o formato de deliberação colegiada para sugerir uma exceção que não existe.",
-  "conhecimento": "É vedado opinar publicamente sobre o mérito de questão que será submetida à autoridade, inclusive em órgão colegiado (art. 12, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-08",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Informações de empresas estatais",
-  "subassunto": "Sigilo de fato relevante e comunicação ao DRI ou à CVM",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a ordem correta de comunicação de fato relevante em estatal federal: primeiro ao DRI e, na omissão, à CVM.",
-  "enunciado": "Diretor de sociedade de economia mista federal que acessa, em razão do cargo, fato relevante capaz de impactar a cotação de títulos da estatal deve resguardar sigilo até a divulgação ao mercado e comunicá-lo ao Diretor de Relações com Investidores ou, na omissão deste, à CVM.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 12-A do Código proíbe divulgar sem autorização informação capaz de impactar a cotação de títulos de empresa estatal federal ou suas relações com o mercado. Seu inciso I exige manter sigilo sobre ato ou fato relevante obtido em razão do cargo até a divulgação oficial ao mercado. Já o inciso II determina comunicar o fato ao Diretor de Relações com Investidores da estatal ou, caso este se omita, diretamente à Comissão de Valores Mobiliários (CVM).",
-  "pegadinha": "Levar o candidato a pensar que a comunicação prevista no CCAAF deveria ser dirigida à CEP, e não ao DRI ou à CVM.",
-  "conhecimento": "Fato relevante de estatal federal exige sigilo até divulgação ao mercado e comunicação ao DRI ou, na omissão deste, à CVM (art. 12-A).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-09",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Código de Conduta e Integridade",
-  "subassunto": "Aplicação cumulativa nas estatais e requisitos da Lei nº 13.303/2016",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o canal de denúncias exigido pela Lei nº 13.303/2016 é restrito ao público interno ou aberto também ao público externo.",
-  "enunciado": "Autoridades de órgãos estatutários de estatais federais sujeitam-se também ao Código de Conduta e Integridade da respectiva entidade, o qual deve prever proteção contra retaliação, treinamento no mínimo anual e canal de denúncias restrito ao público interno.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 12-B do Código determina que as autoridades ocupantes de cargos estatutários em empresas públicas e sociedades de economia mista também observem o Código de Conduta e Integridade da estatal, nos termos do art. 9º, § 1º, da Lei nº 13.303/2016. Esse normativo interno deve mesmo prever proteção contra qualquer retaliação (inciso IV) e treinamento periódico no mínimo anual (inciso VI). Porém, o inciso III exige um canal que receba denúncias internas e externas, não restrito ao público interno.",
-  "pegadinha": "Acertar a aplicação cumulativa, a proteção contra retaliação e o treinamento anual, restringindo no fim o canal de denúncias ao público interno.",
-  "conhecimento": "O Código de Conduta e Integridade das estatais exige canal apto a receber denúncias internas e externas (Lei nº 13.303/2016, art. 9º, § 1º, III).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-10",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Vedações após deixar o cargo",
-  "subassunto": "Consultoria a sindicato ou associação com dados não públicos",
-  "dificuldade": 5,
-  "raciocinio": "Checar se a vedação pós-cargo do art. 14 alcança sindicatos e entidades com as quais houve relacionamento nos 6 meses anteriores.",
-  "enunciado": "É vedado a ex-secretário-executivo, após deixar o cargo, prestar consultoria a sindicato ou associação de classe usando dados não públicos sobre programas de entidade federal com a qual manteve relacionamento direto e relevante nos seis meses anteriores ao desligamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Secretários-executivos submetem-se ao Código conforme o art. 2º, inciso II. Pelo art. 14, inciso II, após sair do cargo, a autoridade não pode prestar consultoria a pessoa física ou jurídica, inclusive sindicato ou associação de classe, valendo-se de informações não divulgadas publicamente. A restrição abrange programas ou políticas tanto do órgão a que esteve vinculada quanto de outra entidade federal com que manteve relacionamento direto e relevante nos seis meses anteriores ao término da função.",
-  "pegadinha": "Fazer o candidato duvidar da inclusão de sindicatos e associações de classe ou confundir os seis meses com os quatro meses da quarentena do art. 15.",
-  "conhecimento": "A vedação de consultoria com informação não pública alcança sindicatos, associações e entidades relacionadas nos últimos seis meses (art. 14, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-11",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Quarentena no CCAAF",
-  "subassunto": "Interdição subsidiária de 4 meses e vínculo nos 6 meses anteriores",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir o prazo subsidiário de 4 meses do art. 15 do CCAAF do recorte anterior de 6 meses de relacionamento oficial direto e relevante.",
-  "enunciado": "No Código de Conduta da Alta Administração Federal, a interdição de quatro meses da exoneração vigora apenas na ausência de lei com prazo diverso e veda intervir, em nome de empresa, junto a órgão federal com que houve relacionamento oficial direto e relevante nos seis meses anteriores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15 do Código fixa o período de interdição em quatro meses contados da exoneração, mas somente na ausência de lei que disponha sobre prazo diverso, como ocorre com o prazo de seis meses da Lei nº 12.813/2013. Durante essa interdição, o inciso II impede a ex-autoridade de intervir, em benefício ou em nome de pessoa física ou jurídica, junto a órgão ou entidade federal com que manteve relacionamento oficial direto e relevante nos seis meses anteriores à exoneração.",
-  "pegadinha": "Usar “apenas” e juntar os prazos de quatro meses e seis meses no mesmo item, induzindo erro por confusão com a Lei nº 12.813/2013.",
-  "conhecimento": "A quarentena de quatro meses do CCAAF tem caráter subsidiário e olha o relacionamento oficial direto e relevante dos seis meses anteriores (art. 15).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x04-12",
-  "materia": "etica",
-  "aula": "etica-04",
-  "topico": "Processo de apuração ética",
-  "subassunto": "Instauração de ofício, diligências e prazo de nova manifestação",
-  "dificuldade": 5,
-  "raciocinio": "Separar o prazo inicial de manifestação (5 dias) do prazo para nova manifestação após diligências (3 dias).",
-  "enunciado": "Em processo ético instaurado de ofício pela CEP com indícios suficientes, a Comissão pode produzir prova documental e solicitar parecer de especialista quando imprescindível, devendo oficiar a autoridade, após as diligências, para nova manifestação em cinco dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 18 do Código, a CEP pode instaurar o processo de ofício quando houver indícios suficientes, produzir prova documental de ofício (§ 2º) e solicitar parecer de especialista quando julgar imprescindível (§ 3º). O erro está no prazo final: cinco dias é o prazo para a manifestação inicial da autoridade (§ 1º). Concluídas as diligências, o art. 18, § 4º, fixa o prazo de três dias para a nova manifestação.",
-  "pegadinha": "Confirmar três regras corretas do rito da CEP e trocar no final o prazo de três dias após diligências pelo prazo inicial de cinco dias.",
-  "conhecimento": "No processo ético da CEP, a manifestação inicial ocorre em cinco dias (art. 18, § 1º), mas a nova manifestação após diligências é em três dias (§ 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-01",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Conceitos do Decreto nº 9.203/2017",
-  "subassunto": "Composição da alta administração",
-  "dificuldade": 5,
-  "raciocinio": "Verificar o nível exato do cargo DAS exigido no art. 2º, III, do Decreto nº 9.203/2017.",
-  "enunciado": "Para os fins do Decreto nº 9.203/2017, integram a alta administração os presidentes e diretores de autarquias, inclusive as especiais, bem como os ocupantes de cargo de nível 5 do Grupo-Direção e Assessoramento Superiores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 2º, III, do Decreto nº 9.203/2017, a alta administração reúne Ministros de Estado, ocupantes de cargos de natureza especial, ocupantes de cargo de nível 6 do Grupo-DAS e presidentes e diretores de autarquias, inclusive as especiais, e de fundações públicas, ou autoridades de hierarquia equivalente. O erro está em incluir cargos de nível 5 do Grupo-DAS, que ficam fora desse conceito legal. A menção às autarquias especiais está fiel à norma, mas o nível do cargo invalida a afirmação.",
-  "pegadinha": "A troca sutil do nível 6 pelo nível 5 do Grupo-DAS após uma primeira parte totalmente fiel ao texto do decreto.",
-  "conhecimento": "A alta administração no Decreto nº 9.203/2017 exige cargo DAS de nível 6 (ou equivalente), além de Ministros, cargos de natureza especial e dirigentes de autarquias e fundações.",
   "origem": "inedita"
  }
 ];

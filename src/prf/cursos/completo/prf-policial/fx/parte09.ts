@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-con-02-2-09",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "heteroidentificação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o controle contra fraude.",
+  "enunciado": "Nas cotas raciais em concursos públicos, admite-se que, além da autodeclaração do candidato, uma comissão de heteroidentificação confira a declaração para evitar fraudes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF considera constitucionais as cotas raciais em concursos. A autodeclaração vale, mas pode ser conferida por comissão plural. Isso protege a política contra fraudes.",
+  "pegadinha": "A autodeclaração parece suficiente e definitiva.",
+  "conhecimento": "Cotas: autodeclaração + heteroidentificação por comissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-10",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Inviolabilidade do domicílio",
+  "subassunto": "boleia do caminhão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o entendimento do STJ.",
+  "enunciado": "Para o STJ, a boleia do caminhão equipara-se à casa do motorista, de modo que a arma de fogo nela encontrada caracteriza posse irregular, e não porte ilegal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STJ entende que a boleia não é casa nem local de trabalho para esse fim. Por isso, arma achada ali configura porte ilegal, que é mais grave que a posse.",
+  "pegadinha": "O motorista dorme na boleia, o que lembra moradia.",
+  "conhecimento": "Boleia do caminhão não é casa: arma ali = porte ilegal (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-11",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Inviolabilidade do domicílio",
+  "subassunto": "quarto de hotel",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o aposento está ocupado.",
+  "enunciado": "O quarto de hotel ocupado por hóspede integra o conceito constitucional de casa, e a polícia só pode nele ingressar, sem consentimento, nas hipóteses previstas na Constituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, casa inclui qualquer aposento ocupado de habitação coletiva. O quarto de hotel ocupado entra nesse conceito. Já o bar e o restaurante, abertos ao público, não entram.",
+  "pegadinha": "O hotel é estabelecimento comercial, o que confunde.",
+  "conhecimento": "Quarto de hotel ocupado é casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-12",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Inviolabilidade do domicílio",
+  "subassunto": "diligência prolongada",
+  "dificuldade": 5,
+  "raciocinio": "Ver quando a diligência começou.",
+  "enunciado": "A polícia que, com ordem judicial, inicia a busca domiciliar durante o dia pode prolongar a diligência pela noite, se necessário para concluí-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ordem judicial só pode ser cumprida de dia. Mas a diligência iniciada de dia pode continuar à noite. O que não se admite é começar o cumprimento do mandado durante a noite.",
+  "pegadinha": "A regra do cumprimento diurno parece impedir a continuação.",
+  "conhecimento": "Busca iniciada de dia pode se prolongar pela noite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-13",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Inviolabilidade do domicílio",
+  "subassunto": "fiscalização tributária",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o local é casa no conceito constitucional.",
+  "enunciado": "Em razão da autoexecutoriedade dos atos administrativos, os auditores fiscais podem ingressar, durante o dia e sem ordem judicial, na parte reservada do escritório de uma empresa para apreender livros contábeis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O escritório, na parte não aberta ao público, é casa. Nem o fisco nem a polícia podem entrar nele sem ordem judicial para apreender objetos, mesmo de dia.",
+  "pegadinha": "A autoexecutoriedade e o horário diurno dão aparência de legalidade.",
+  "conhecimento": "Fisco não entra em casa ou escritório sem ordem judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-14",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Inviolabilidade do domicílio",
+  "subassunto": "fuga para dentro de casa",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se há fundadas razões.",
+  "enunciado": "É lícito o ingresso policial sem mandado quando o suspeito, ao avistar a viatura, corre para dentro da residência e há fundadas razões, justificadas posteriormente, de flagrante no interior do imóvel.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A entrada sem mandado exige fundadas razões de flagrante, justificadas depois. A fuga ao ver a viatura, somada a outros elementos concretos, pode formar essas razões (STF, Tema 280).",
+  "pegadinha": "A fuga sozinha parece não bastar, e o item exige mais que ela.",
+  "conhecimento": "Fundadas razões de flagrante, justificadas depois, permitem entrar sem mandado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-15",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Inviolabilidade do domicílio",
+  "subassunto": "horário e abuso de autoridade",
+  "dificuldade": 5,
+  "raciocinio": "Separar o crime de abuso da validade do ato.",
+  "enunciado": "Como a Lei de Abuso de Autoridade fixou o período diurno entre 5h e 21h, o mandado de busca domiciliar cumprido às 20h, já com o céu escuro, é sempre válido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ, a lei só tipificou como crime o cumprimento depois das 21h ou antes das 5h. Ela não definiu o que é dia. Cumprir o mandado à noite, mesmo nesse intervalo, não é crime, mas é ilegal e gera nulidade.",
+  "pegadinha": "A faixa de horário da lei parece definir o que é dia.",
+  "conhecimento": "Mandado cumprido à noite, mesmo entre 5h e 21h: não é crime, mas é nulo (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-16",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "advogado no PAD",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a SV 5.",
+  "enunciado": "A ausência de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição, desde que assegurados o contraditório e a ampla defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 5 diz que a falta de advogado no PAD não viola a Constituição. O servidor pode se defender sozinho. O contraditório e a ampla defesa continuam obrigatórios.",
+  "pegadinha": "A ampla defesa parece exigir advogado sempre.",
+  "conhecimento": "SV 5: PAD sem advogado é válido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-17",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "sindicância punitiva",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o procedimento pode punir.",
+  "enunciado": "A sindicância que pode resultar em advertência ou em suspensão de até trinta dias dispensa contraditório e ampla defesa, por ser procedimento preparatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só a sindicância que apura fatos, como etapa preparatória, dispensa o contraditório. A sindicância que pode punir exige contraditório e ampla defesa (Lei 8.112/1990, art. 145).",
+  "pegadinha": "A sindicância meramente investigativa realmente dispensa a defesa.",
+  "conhecimento": "Sindicância punitiva exige contraditório e ampla defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-18",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "acesso do defensor",
+  "dificuldade": 5,
+  "raciocinio": "Separar o documentado do que está em andamento.",
+  "enunciado": "O defensor do investigado tem acesso às provas já documentadas no inquérito policial, mas as diligências ainda em andamento podem ser mantidas em sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 14 garante o acesso aos elementos já documentados. Diligências em curso, como uma interceptação, podem ficar sob sigilo para não perderem a eficácia.",
+  "pegadinha": "O inquérito inquisitivo parece negar todo acesso.",
+  "conhecimento": "SV 14: acesso ao que já está documentado; diligências em curso podem ser sigilosas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-19",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "interrogatório policial",
+  "dificuldade": 5,
+  "raciocinio": "Separar direito de exigência.",
+  "enunciado": "É nulo o interrogatório realizado no inquérito policial sem a presença de advogado, pois a defesa técnica é obrigatória em toda investigação criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inquérito é inquisitivo. O indiciado tem direito a advogado, mas a presença dele não é obrigatória. O interrogatório policial sem advogado é válido.",
+  "pegadinha": "O direito de ter advogado parece obrigação de ter advogado.",
+  "conhecimento": "Inquérito: direito a advogado, não obrigação; interrogatório sem advogado é válido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-20",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "ação privada subsidiária",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o MP ficou parado.",
+  "enunciado": "Se, no prazo legal, o Ministério Público requisita novas diligências em vez de oferecer a denúncia, a vítima não pode propor ação penal privada subsidiária da pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ação privada subsidiária só cabe na inércia total do Ministério Público. Pedir arquivamento ou requisitar diligências não é inércia.",
+  "pegadinha": "O fato de não haver denúncia parece abrir a via da vítima.",
+  "conhecimento": "Ação privada subsidiária: só na inércia total do MP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-21",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "relaxamento",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem a Constituição indica.",
+  "enunciado": "Constatada a ilegalidade da prisão em flagrante, cabe à autoridade policial relaxá-la, antes mesmo da apresentação do preso ao juiz na audiência de custódia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição atribui o relaxamento da prisão ilegal à autoridade judiciária (art. 5º, LXV). A tarefa é do juiz, não da polícia.",
+  "pegadinha": "A rapidez da medida parece justificar a ação policial.",
+  "conhecimento": "Relaxamento da prisão ilegal: juiz (CF, art. 5º, LXV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-22",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "concurso e ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há lei e decisão definitiva.",
+  "enunciado": "Sem previsão legal adequada, a exclusão de candidato de concurso público apenas por responder a ação penal ofende a presunção de inocência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, responder a inquérito ou ação penal não basta, sozinho, para eliminar o candidato. Sem lei que preveja isso de modo adequado, há ofensa à presunção de inocência (Tema 22).",
+  "pegadinha": "A vida pregressa parece autorizar a exclusão.",
+  "conhecimento": "Responder a ação penal, sem lei adequada, não elimina candidato (Tema 22).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-23",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "falsa identidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar silêncio de falsa identidade.",
+  "enunciado": "O direito de não produzir prova contra si permite ao preso atribuir-se falsa identidade perante a polícia para ocultar maus antecedentes, sem que isso configure crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, dar identidade falsa à polícia é crime, mesmo para se defender (Tema 478). O acusado pode ficar calado ou negar os fatos, mas não pode mentir sobre quem é.",
+  "pegadinha": "A garantia contra a autoincriminação parece cobrir a mentira.",
+  "conhecimento": "Falsa identidade perante a polícia é crime, mesmo em autodefesa (Tema 478).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-01",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "unicidade em qualquer grau",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão em qualquer grau no art. 8º, II.",
+  "enunciado": "A vedação de mais de uma organização sindical representativa da mesma categoria na mesma base territorial restringe-se às entidades de primeiro grau, não alcançando federações e confederações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição proíbe mais de uma organização sindical, em qualquer grau, da mesma categoria na mesma base (art. 8º, II). Federações e confederações também estão sujeitas à unicidade.",
+  "pegadinha": "A primeira parte repete a regra e o erro está na restrição final.",
+  "conhecimento": "Unicidade sindical vale em qualquer grau.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-02",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "anterioridade do registro",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual critério resolve o choque entre dois sindicatos.",
+  "enunciado": "Havendo dois sindicatos da mesma categoria profissional na mesma base territorial, a representação cabe ao que primeiro obteve o registro no órgão competente, ainda que o outro reúna mais filiados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para resolver o conflito entre dois sindicatos, vale a anterioridade do registro, e não o número de filiados. Por isso o registro serve para o Estado controlar a unicidade.",
+  "pegadinha": "O número de filiados parece decidir, mas não decide.",
+  "conhecimento": "Conflito de unicidade: vence o registro mais antigo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-03",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "substituição processual",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o inciso III fala só em direitos coletivos.",
+  "enunciado": "O sindicato tem legitimidade para defender em juízo direitos individuais dos integrantes da categoria, e não apenas os coletivos, independentemente de autorização expressa dos substituídos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cabe ao sindicato a defesa dos direitos coletivos ou individuais da categoria, inclusive em juízo (art. 8º, III). O STF reconhece legitimidade ampla, sem autorização de cada trabalhador (Tema 823).",
+  "pegadinha": "A exigência de autorização parece razoável, mas foi afastada.",
+  "conhecimento": "Sindicato defende direito individual da categoria sem autorização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-04",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "estabilidade e extinção da empresa",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que a estabilidade protege: a pessoa ou a representação.",
+  "enunciado": "A estabilidade do dirigente sindical subsiste mesmo com a extinção da atividade empresarial na base territorial do sindicato, pois protege a pessoa eleita até um ano após o mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A estabilidade protege a representação sindical, não a pessoa. Se a atividade da empresa acaba na base do sindicato, não há mais quem representar, e a garantia deixa de existir.",
+  "pegadinha": "O prazo de um ano após o mandato é verdadeiro e distrai.",
+  "conhecimento": "Estabilidade sindical cai com a extinção da empresa na base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-05",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "contribuição sindical",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que o STF decidiu sobre o fim da obrigatoriedade.",
+  "enunciado": "Após a reforma trabalhista, o desconto da contribuição sindical depende de autorização prévia e expressa do trabalhador, e o STF entendeu que o fim de sua compulsoriedade não ofende a autonomia sindical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde 2017, a contribuição sindical só é descontada de quem autoriza. O STF julgou a mudança válida: não fere a autonomia sindical nem é retrocesso social (ADI 5794).",
+  "pegadinha": "Parece que tirar a receita do sindicato ofenderia a autonomia.",
+  "conhecimento": "Contribuição sindical: só com autorização prévia e expressa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-06",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "greve como direito de abstenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que o Estado precisa fazer para a greve acontecer.",
+  "enunciado": "Embora a adesão pacífica à greve não constitua, por si só, falta grave, a greve, por ser direito social, impõe ao Estado o dever de prestação positiva para viabilizar seu exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A greve está entre os direitos sociais, mas não pede prestação do Estado. Aqui o Estado deve se abster e deixar os trabalhadores agirem. A primeira parte do item está correta.",
+  "pegadinha": "A ideia de que todo direito social exige prestação engana.",
+  "conhecimento": "Greve: o Estado se abstém, não presta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-07",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "atividades essenciais",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a lista do art. 10 da Lei de Greve.",
+  "enunciado": "A compensação bancária e as atividades portuárias estão entre as atividades essenciais definidas em lei, nas quais deve ser garantida, durante a greve, a prestação dos serviços indispensáveis à comunidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 7.783/1989 lista as atividades essenciais, e nela estão a compensação bancária e as atividades portuárias. Nessas atividades, sindicatos, empregadores e trabalhadores devem garantir o atendimento das necessidades inadiáveis.",
+  "pegadinha": "Atividades portuárias foram incluídas depois e parecem estranhas à lista.",
+  "conhecimento": "Atividade essencial: greve com serviço mínimo garantido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-08",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "greve do servidor e eficácia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma precisa de lei para produzir efeitos.",
+  "enunciado": "Enquanto não editada lei específica, aplica-se ao servidor público civil, no que couber, a lei de greve do setor privado, o que confere à norma constitucional sobre greve no serviço público eficácia contida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A aplicação da lei do setor privado ao servidor é correta (decisão do STF em mandados de injunção). Mas a norma sobre greve do servidor é de eficácia limitada, pois depende de lei. Contida é a do setor privado.",
+  "pegadinha": "A primeira parte é verdadeira e o erro está na classificação final.",
+  "conhecimento": "Greve: privada é contida; do servidor é limitada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-09",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "exclusão do critério territorial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas condições: pais estrangeiros e um a serviço.",
+  "enunciado": "Não adquire a nacionalidade originária pelo critério territorial a criança nascida no País, filha de pai estrangeiro a serviço do próprio Estado e de mãe estrangeira de outra nacionalidade, ainda que esta exerça só atividade privada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O critério do solo é afastado quando os dois pais são estrangeiros e pelo menos um está a serviço do seu país (art. 12, I, a). Não importa que a mãe seja de outra nacionalidade nem que não esteja a serviço.",
+  "pegadinha": "Parece que os dois pais precisariam estar a serviço.",
+  "conhecimento": "Solo afastado: ambos estrangeiros e um a serviço do seu país.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-10",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "competência para a opção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar quem julga as causas de nacionalidade.",
+  "enunciado": "A opção pela nacionalidade, prevista para o nascido no estrangeiro de pai ou mãe nacional que venha a residir no País, é processada perante a Justiça estadual do domicílio do optante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A opção de nacionalidade é causa da Justiça Federal (art. 109, X). É um procedimento judicial, mas não corre na Justiça estadual.",
+  "pegadinha": "A ideia de domicílio do optante leva à Justiça estadual.",
+  "conhecimento": "Opção de nacionalidade: Justiça Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-11",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "opção por representante",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento em que a opção pode ser feita.",
+  "enunciado": "Residente no País desde os oito anos, o filho de pai nacional nascido no estrangeiro e não registrado em repartição competente pode ter a opção formulada por seus representantes legais antes da maioridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A opção só pode ser feita depois da maioridade. Ela é ato personalíssimo, que exige capacidade plena; os pais não podem optar pelo filho menor.",
+  "pegadinha": "A representação dos pais vale para muitos atos civis, mas não para este.",
+  "conhecimento": "Opção: só depois da maioridade e pelo próprio interessado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-12",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "condição suspensiva",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que acontece antes e depois dos 18 anos.",
+  "enunciado": "O filho de mãe nacional nascido no estrangeiro, sem registro e residente no País desde a infância, é tratado como nato até a maioridade, momento a partir do qual essa condição fica suspensa até a opção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem vem morar no País ainda menor já é considerado nato. Ao completar 18 anos, essa condição fica suspensa até que faça a opção. A maioridade funciona como condição suspensiva.",
+  "pegadinha": "Parece que só seria nato depois da opção.",
+  "conhecimento": "Menor residente é nato; na maioridade, suspende até optar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-13",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "prazo da opção",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão em qualquer tempo na alínea c.",
+  "enunciado": "Para o nascido no estrangeiro de pai nacional que não foi registrado, a residência no País e a opção pela nacionalidade devem ocorrer no prazo de quatro anos contados da maioridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição permite a opção em qualquer tempo, depois de atingida a maioridade (art. 12, I, c). Não há prazo de quatro anos nem perda do direito pelo tempo.",
+  "pegadinha": "O prazo inventado parece dar segurança jurídica.",
+  "conhecimento": "Opção: em qualquer tempo, depois da maioridade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-14",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "registro na transição",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que a EC 54/2007 restabeleceu.",
+  "enunciado": "Ao nascido no estrangeiro entre 1994 e 2007, filho de mãe nacional, a Constituição assegura o registro em repartição consular competente, ou em ofício de registro caso venha a residir no País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95 do ADCT, incluído pela EC 54/2007, garantiu o registro a quem nasceu no exterior nesse período. Pode ser feito na repartição diplomática ou consular, ou em ofício de registro se a pessoa vier morar no País.",
+  "pegadinha": "A regra de transição parece não existir na Constituição.",
+  "conhecimento": "ADCT 95: registro garantido aos nascidos entre 1994 e 2007.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-15",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "extradição do nato",
+  "dificuldade": 5,
+  "raciocinio": "Ver a quem a Constituição dirige a exceção do tráfico.",
+  "enunciado": "O nacional nato não pode ser extraditado, ressalvado o caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O nato nunca é extraditado (art. 5º, LI). A exceção do tráfico vale só para o naturalizado, junto com o crime comum praticado antes da naturalização.",
+  "pegadinha": "A exceção existe, mas é do naturalizado.",
+  "conhecimento": "Nato: nunca extraditado, sem exceção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-16",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "cargos privativos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada cargo na lista do § 3º.",
+  "enunciado": "Ministro do Superior Tribunal de Justiça e senador podem ser naturalizados, mas o presidente do Senado Federal deve ser nato, assim como o Ministro de Estado da Defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista de cargos de nato é taxativa (art. 12, § 3º). Nela estão o presidente do Senado e o Ministro da Defesa, mas não o senador nem o ministro do STJ. Do Judiciário, só o ministro do STF precisa ser nato.",
+  "pegadinha": "Senador e STJ parecem exigir nato por serem altos cargos.",
+  "conhecimento": "Cargos de nato: lista taxativa do § 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-17",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "Conselho da República",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o naturalizado tem lugar no Conselho.",
+  "enunciado": "As seis vagas do Conselho da República destinadas a cidadãos podem ser ocupadas por naturalizados há mais de dez anos, desde que tenham mais de trinta e cinco anos de idade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As seis vagas do Conselho da República são de cidadãos natos com mais de 35 anos (art. 89, VII). O prazo de mais de dez anos de naturalização é da regra da empresa jornalística, não do Conselho.",
+  "pegadinha": "A idade está certa e o prazo de dez anos vem de outra regra.",
+  "conhecimento": "Conselho da República: seis cidadãos natos com mais de 35 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-18",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "reaquisição após renúncia",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o § 5º incluído pela EC 131/2023.",
+  "enunciado": "O nato que formula pedido expresso de perda da nacionalidade perante autoridade competente pode, nos termos da lei, readquirir a nacionalidade originária, e não apenas a condição de naturalizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde a EC 131/2023, a renúncia não impede o interessado de readquirir a nacionalidade originária, nos termos da lei (art. 12, § 5º). Ele volta a ser nato, não naturalizado.",
+  "pegadinha": "Parece que quem renuncia só poderia se naturalizar depois.",
+  "conhecimento": "Renúncia não impede readquirir a nacionalidade originária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-01",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "interdição e incapacidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem a lei civil considera absolutamente incapaz hoje.",
+  "enunciado": "O maior de dezoito anos interditado por enfermidade mental grave é absolutamente incapaz e, por isso, tem os direitos políticos suspensos com base na incapacidade civil absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desde o Estatuto da Pessoa com Deficiência, só o menor de 16 anos é absolutamente incapaz. O maior interditado pode ser relativamente incapaz, e a incapacidade relativa não suspende direitos políticos.",
+  "pegadinha": "A ideia antiga de interdição como incapacidade absoluta engana.",
+  "conhecimento": "Só a incapacidade absoluta suspende; hoje ela é só do menor de 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-02",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "prisão provisória",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a mudança de dezembro de 2026 no art. 15.",
+  "enunciado": "Desde a EC 142/2026, a prisão provisória suspende os direitos políticos durante o período de recolhimento, de modo que o preso solto antes da sentença volta a exercê-los.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A EC 142/2026 incluiu o inciso III-A no art. 15: a prisão provisória suspende os direitos políticos só enquanto durar o recolhimento. Solta a pessoa, os direitos voltam, mesmo sem sentença.",
+  "pegadinha": "Questões antigas dizem que o preso provisório vota normalmente.",
+  "conhecimento": "Prisão provisória: suspensão só durante o recolhimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-03",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "vereador condenado",
+  "dificuldade": 5,
+  "raciocinio": "Ver para quem a Constituição criou a exceção.",
+  "enunciado": "O vereador condenado criminalmente com trânsito em julgado só perde o mandato após deliberação da Câmara Municipal por maioria absoluta, regra idêntica à aplicável a deputados e senadores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A deliberação da Casa por maioria absoluta é exceção prevista só para deputados e senadores (art. 55, § 2º). Para o vereador, a suspensão dos direitos políticos leva à perda do mandato, e a Câmara apenas a declara.",
+  "pegadinha": "A regra dos parlamentares federais parece valer para todos.",
+  "conhecimento": "Votação da Casa: só para deputado e senador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-04",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "escusa de consciência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa cumpriu a prestação alternativa.",
+  "enunciado": "Quem invoca convicção filosófica para se eximir do serviço militar obrigatório, mas cumpre a prestação alternativa fixada em lei, não sofre perda nem suspensão dos direitos políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A privação dos direitos políticos ocorre quando a pessoa recusa a obrigação a todos imposta e também a prestação alternativa (art. 5º, VIII, e art. 15, IV). Cumprida a alternativa, nada se perde.",
+  "pegadinha": "A simples recusa do serviço militar parece bastar.",
+  "conhecimento": "Recusa só priva se também recusar a prestação alternativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-05",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "cancelamento da naturalização",
+  "dificuldade": 5,
+  "raciocinio": "Ver que tipo de decisão cancela a naturalização.",
+  "enunciado": "O cancelamento da naturalização por ato administrativo, em processo que apure fraude, acarreta a perda dos direitos políticos independentemente de decisão judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15, I, exige cancelamento da naturalização por sentença transitada em julgado. Ato administrativo não basta, nem mesmo quando há fraude.",
+  "pegadinha": "A fraude é motivo real de cancelamento e distrai do erro.",
+  "conhecimento": "Cancelamento da naturalização: só por sentença definitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-06",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "restabelecimento",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a volta depende de novo ato.",
+  "enunciado": "Na suspensão dos direitos políticos, cessada a causa, o restabelecimento é automático; na perda, a reaquisição não decorre do simples desaparecimento do motivo que a gerou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para a doutrina, a suspensão é temporária e os direitos voltam sozinhos quando a causa acaba. A perda é por prazo indeterminado e a volta não é automática.",
+  "pegadinha": "As duas palavras parecem sinônimas.",
+  "conhecimento": "Suspensão volta sozinha; perda não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-07",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "cassação vedada",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o art. 15 abre alguma exceção à vedação.",
+  "enunciado": "A Constituição admite, em caráter excepcional, a cassação dos direitos políticos de quem atente contra a ordem constitucional e o Estado Democrático, por decisão do STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É vedada a cassação de direitos políticos (art. 15, caput), sem exceção. O atentado contra a ordem constitucional é causa de cancelamento da naturalização por sentença, não de cassação.",
+  "pegadinha": "O atentado à ordem constitucional existe em outra regra e confunde.",
+  "conhecimento": "Cassação de direitos políticos é sempre proibida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-08",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "efeito automático",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra depende de alguma lei ou declaração.",
+  "enunciado": "A suspensão dos direitos políticos decorrente de condenação criminal transitada em julgado é efeito automático, que prescinde de menção expressa na sentença e de regulamentação legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra do art. 15, III, é autoaplicável: não depende de lei nem precisa constar da sentença. Com o trânsito em julgado, a suspensão ocorre sozinha.",
+  "pegadinha": "Parece que o juiz precisaria declarar a suspensão.",
+  "conhecimento": "Condenação definitiva suspende sem precisar de lei nem de menção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-09",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "sursis",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pena já foi cumprida ou extinta.",
+  "enunciado": "Durante o período de prova da suspensão condicional da pena, o condenado por sentença transitada em julgado mantém os direitos políticos, pois a restrição só alcança quem está recolhido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão por condenação criminal dura enquanto durarem os efeitos da condenação, e o sursis não extingue a pena. Estar ou não recolhido só importa para a prisão provisória.",
+  "pegadinha": "O critério do recolhimento é da prisão provisória, não da condenação.",
+  "conhecimento": "Condenação definitiva suspende até o fim da pena, mesmo solto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-10",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "rol taxativo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão só se dará no art. 15.",
+  "enunciado": "As hipóteses de perda e de suspensão dos direitos políticos previstas na Constituição são taxativas, razão pela qual lei ordinária não pode instituir nova causa de suspensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 diz que a perda ou a suspensão só se dará nos casos que ele lista. Por isso a lista é fechada e a lei não pode criar outra causa.",
+  "pegadinha": "O somente aqui é verdadeiro e parece exagero.",
+  "conhecimento": "Perda e suspensão: só os casos do art. 15.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-11",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "alcance da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a restrição alcança também o voto.",
+  "enunciado": "A suspensão dos direitos políticos por improbidade administrativa atinge apenas a capacidade eleitoral passiva, preservado o direito de votar do condenado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem tem os direitos políticos suspensos não vota nem pode ser votado. A suspensão atinge a capacidade ativa e a passiva; só a inelegibilidade atinge apenas a passiva.",
+  "pegadinha": "Confunde suspensão com inelegibilidade, que só barra a candidatura.",
+  "conhecimento": "Suspensão tira o voto e a candidatura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-12",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "deputado condenado",
+  "dificuldade": 5,
+  "raciocinio": "Ver a exceção do art. 55, § 2º.",
+  "enunciado": "Segundo o texto constitucional, o deputado federal condenado criminalmente com trânsito em julgado tem os direitos políticos suspensos, mas a perda do mandato depende de decisão da Câmara por maioria absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 55, VI e § 2º, a perda do mandato do deputado condenado é decidida pela própria Casa, por maioria absoluta, com ampla defesa. É exceção à perda automática do mandato.",
+  "pegadinha": "A suspensão automática parece levar sempre à perda automática.",
+  "conhecimento": "Deputado e senador condenados: a Casa decide a perda do mandato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-13",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "vice sem renúncia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o vice exerceu o cargo do titular nos seis meses.",
+  "enunciado": "O vice-governador que não tenha sucedido nem substituído o titular nos seis meses anteriores ao pleito pode concorrer a deputado federal sem renunciar ao mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A renúncia seis meses antes é exigida dos chefes do Executivo (art. 14, § 6º). O vice só precisa sair se tiver sucedido ou substituído o titular nesse período.",
+  "pegadinha": "A regra da renúncia parece valer para o vice também.",
+  "conhecimento": "Vice concorre a outro cargo sem renunciar, se não assumiu nos 6 meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-14",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "ex-titular como vice",
+  "dificuldade": 5,
+  "raciocinio": "Ver se seria um terceiro período seguido na chapa.",
+  "enunciado": "O governador reeleito pode disputar o cargo de vice-governador no pleito imediatamente seguinte, desde que renuncie ao mandato até seis meses antes da eleição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem já exerceu dois mandatos seguidos como chefe do Executivo não pode ser candidato a vice desse cargo na eleição seguinte. A renúncia não afasta o impedimento.",
+  "pegadinha": "A renúncia de seis meses é regra real, mas de outra situação.",
+  "conhecimento": "Dois mandatos seguidos: não pode ser vice na eleição seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-15",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "renúncia libera parentes",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o titular ainda poderia se reeleger.",
+  "enunciado": "O prefeito em primeiro mandato que renuncia seis meses antes do pleito permite que seu cônjuge concorra à prefeitura do mesmo município, o que não ocorreria se ele estivesse no segundo mandato consecutivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o TSE, a renúncia do titular seis meses antes libera o cônjuge e os parentes, desde que o próprio titular pudesse disputar a reeleição. No segundo mandato seguido, isso não é possível.",
+  "pegadinha": "Parece que a renúncia sempre afastaria a inelegibilidade reflexa.",
+  "conhecimento": "Renúncia libera parentes só se o titular pudesse se reeleger.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-con-05-1-16",
   "materia": "con",
   "aula": "con-07",
@@ -4990,966 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "O art. 67 pune o funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais. O parágrafo único prevê a forma culposa, com detenção de três meses a um ano, sem prejuízo da multa.",
   "pegadinha": "Achar que o erro do funcionário sem intenção é só falta disciplinar.",
   "conhecimento": "Licença ambiental indevida: crime do funcionário, doloso ou culposo (art. 67).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-11",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais: regras gerais e penas",
-  "subassunto": "pessoa jurídica sem pessoa física",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a responsabilidade da pessoa jurídica é autônoma.",
-  "enunciado": "A pessoa jurídica pode ser condenada por crime ambiental mesmo que nenhuma pessoa física seja identificada ou processada pelo mesmo fato, segundo o entendimento atual do STF e do STJ.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os tribunais superiores afastaram a chamada dupla imputação. A responsabilidade penal da empresa por crime ambiental independe da responsabilização da pessoa física que agiu em seu nome.",
-  "pegadinha": "Exigir que uma pessoa física seja processada junto com a empresa.",
-  "conhecimento": "Crime ambiental: a empresa pode ser processada sozinha, sem dupla imputação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-12",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais: regras gerais e penas",
-  "subassunto": "prazo da proibição de contratar",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a pena é de pessoa física ou jurídica.",
-  "enunciado": "A proibição de a pessoa jurídica contratar com o Poder Público e dele obter subsídios, subvenções ou doações, imposta por crime ambiental, não pode exceder cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para a pessoa jurídica, o art. 22, § 3º, fixa o limite de dez anos. O prazo de cinco anos é o da interdição de direitos da pessoa física nos crimes dolosos (art. 10).",
-  "pegadinha": "Aplicar à empresa o prazo de 5 anos da pessoa física.",
-  "conhecimento": "Empresa: proibição de contratar com o Poder Público por até 10 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-13",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais: regras gerais e penas",
-  "subassunto": "atenuantes ambientais",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar as atenuantes próprias da lei ambiental.",
-  "enunciado": "O baixo grau de instrução ou escolaridade do agente e a comunicação prévia, por ele, do perigo iminente de degradação ambiental são circunstâncias que atenuam a pena do crime ambiental.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas estão no art. 14 da Lei nº 9.605/1998, ao lado do arrependimento com reparação espontânea do dano e da colaboração com os agentes de vigilância e controle ambiental.",
-  "pegadinha": "Achar que a baixa escolaridade não interfere na pena.",
-  "conhecimento": "Art. 14: baixa instrução, reparação espontânea, aviso prévio do perigo e colaboração atenuam a pena.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-14",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais: regras gerais e penas",
-  "subassunto": "reincidência ambiental",
-  "dificuldade": 5,
-  "raciocinio": "Ver a natureza do crime anterior.",
-  "enunciado": "Na Lei nº 9.605/1998, a reincidência agrava a pena do crime ambiental qualquer que seja a natureza do crime anterior praticado pelo agente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 15, I, fala em reincidência nos crimes de natureza ambiental. Para agravar a pena com base nessa lei, o crime anterior também precisa ser ambiental.",
-  "pegadinha": "Aplicar a reincidência genérica do Código Penal.",
-  "conhecimento": "Agravante do art. 15: reincidência específica em crime ambiental.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-15",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais: regras gerais e penas",
-  "subassunto": "sursis processual sem reparação completa",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a lei ambiental insiste na reparação antes de punir.",
-  "enunciado": "Na suspensão condicional do processo por crime ambiental, se o laudo mostrar que a reparação do dano não foi completa, o juiz deve revogar o benefício e retomar a ação penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 28 manda prorrogar a suspensão até o prazo máximo, acrescido de mais um ano, com suspensão da prescrição. A extinção da punibilidade depende de laudo de reparação do dano.",
-  "pegadinha": "Achar que a reparação incompleta revoga o benefício.",
-  "conhecimento": "Reparação incompleta: prorroga a suspensão (máximo + 1 ano), sem revogação automática.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-16",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a fauna",
-  "subassunto": "exportação de couro em bruto",
-  "dificuldade": 5,
-  "raciocinio": "Ver o animal (anfíbio ou réptil) e o estado do couro (em bruto).",
-  "enunciado": "Quem exporta, sem autorização, couros em bruto de jacaré responde pelo crime específico de exportação de peles de anfíbios e répteis, punido com reclusão, pena mais grave que a da caça sem permissão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 30 pune a exportação de peles e couros de anfíbios e répteis em bruto com reclusão de um a três anos e multa. A caça sem permissão (art. 29) tem detenção de seis meses a um ano.",
-  "pegadinha": "Enquadrar a exportação como simples crime de caça.",
-  "conhecimento": "Art. 30: couro em bruto de anfíbio ou réptil exportado sem autorização, reclusão de 1 a 3 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-17",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a fauna",
-  "subassunto": "experiência cruel com fins científicos",
-  "dificuldade": 5,
-  "raciocinio": "Ver se existia recurso alternativo.",
-  "enunciado": "O pesquisador que realiza experiência dolorosa em animal vivo para fins científicos não comete crime, ainda que existam recursos alternativos, pois a finalidade científica afasta a tipicidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 32, § 1º, pune quem realiza experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, quando existirem recursos alternativos.",
-  "pegadinha": "Achar que a finalidade científica sempre exclui o crime.",
-  "conhecimento": "Experiência cruel em animal vivo: crime se havia alternativa, mesmo com fim científico.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-18",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a fauna",
-  "subassunto": "destruição de ninho",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o abrigo do animal também é protegido.",
-  "enunciado": "Quem destrói ninho de ave silvestre sem licença responde pelas mesmas penas de quem caça o animal, mesmo que não chegue a tocar em nenhuma ave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, § 1º, II, dá as mesmas penas da caça a quem modifica, danifica ou destrói ninho, abrigo ou criadouro natural. A proteção alcança o lugar onde o animal vive.",
-  "pegadinha": "Exigir que algum animal seja morto ou capturado.",
-  "conhecimento": "Destruir ninho ou abrigo natural: mesma pena da caça (art. 29, § 1º, II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-19",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a fauna",
-  "subassunto": "morte de peixes por efluentes",
-  "dificuldade": 5,
-  "raciocinio": "Ler a pena até o fim e ver os conectivos ou e e.",
-  "enunciado": "O lançamento de efluentes que provoca a morte de peixes em um rio configura crime contra a fauna punido apenas com detenção, sem possibilidade de aplicação isolada da multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 33 pune quem provoca o perecimento da fauna aquática por efluentes com detenção de um a três anos, ou multa, ou ambas. A multa pode ser aplicada sozinha.",
-  "pegadinha": "Ignorar o ou multa da pena alternativa.",
-  "conhecimento": "Art. 33: detenção de 1 a 3 anos, ou multa, ou ambas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-20",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas: procedimento e perícia",
-  "subassunto": "prazo do Ministério Público",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a Lei de Drogas tem rito próprio.",
-  "enunciado": "Recebido o inquérito por tráfico de drogas, o Ministério Público tem 10 dias para requerer o arquivamento, requisitar diligências ou oferecer denúncia, na qual pode arrolar até cinco testemunhas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 54 da Lei nº 11.343/2006. O prazo é de 10 dias, e a denúncia pode trazer até cinco testemunhas e outras provas.",
-  "pegadinha": "Aplicar os prazos do CPP comum.",
-  "conhecimento": "Art. 54: MP tem 10 dias; até 5 testemunhas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-21",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas: procedimento e perícia",
-  "subassunto": "defesa prévia",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que, na Lei de Drogas, o acusado é notificado e se defende antes do recebimento.",
-  "enunciado": "Na Lei de Drogas, oferecida a denúncia, o acusado é notificado para apresentar defesa prévia, por escrito, no prazo de 15 dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 55 manda notificar o acusado para a defesa prévia escrita em 10 dias. A defesa vem antes de o juiz receber a denúncia.",
-  "pegadinha": "Trocar 10 por 15 dias.",
-  "conhecimento": "Defesa prévia na Lei de Drogas: 10 dias, antes do recebimento da denúncia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-22",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas: procedimento e perícia",
-  "subassunto": "afastamento do servidor",
-  "dificuldade": 5,
-  "raciocinio": "Ver o momento: recebimento da denúncia.",
-  "enunciado": "Recebida a denúncia por tráfico praticado por servidor público, o juiz pode decretar o afastamento cautelar do denunciado de suas atividades, comunicando o fato ao órgão em que ele trabalha.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 56, § 1º, permite esse afastamento cautelar quando o crime é de tráfico e o acusado é funcionário público. O órgão do servidor é comunicado.",
-  "pegadinha": "Achar que o afastamento depende de condenação definitiva.",
-  "conhecimento": "Tráfico por servidor: afastamento cautelar possível ao receber a denúncia (art. 56, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-23",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas: procedimento e perícia",
-  "subassunto": "prazo da audiência",
-  "dificuldade": 5,
-  "raciocinio": "Ver se houve avaliação de dependência.",
-  "enunciado": "A audiência de instrução e julgamento deve ocorrer em até 30 dias após o recebimento da denúncia, prazo mantido mesmo quando determinada avaliação para atestar dependência de drogas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 56, § 2º, fixa 30 dias, mas o prazo passa para 90 dias quando o juiz determina a avaliação para atestar dependência de drogas.",
-  "pegadinha": "Ignorar a exceção do exame de dependência.",
-  "conhecimento": "Audiência: 30 dias; 90 dias se houver exame de dependência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-24",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas: procedimento e perícia",
-  "subassunto": "destruição de plantações",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a lei quer rapidez e preserva só a amostra.",
-  "enunciado": "As plantações ilícitas devem ser imediatamente destruídas pelo delegado de polícia, que recolhe amostra para perícia; se usada a queimada, dispensa-se a autorização prévia do órgão ambiental competente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 32 manda o delegado destruir na hora as plantações, guardar amostra para exame e lavrar auto do local. Com queimada, seguem-se as cautelas ambientais, mas sem autorização prévia do órgão ambiental.",
-  "pegadinha": "Exigir ordem judicial ou licença ambiental antes da destruição.",
-  "conhecimento": "Plantação ilícita: destruição imediata pelo delegado, com amostra; queimada sem autorização prévia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-01",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Uso pessoal e tratamento na Lei de Drogas",
-  "subassunto": "prescrição das medidas do art. 28",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a Lei de Drogas fixa prescrição própria para o art. 28.",
-  "enunciado": "Aplicada a um usuário a medida de prestação de serviços à comunidade pelo porte de droga para consumo pessoal, a execução dessa medida prescreve em três anos, mesmo prazo do menor limite previsto no Código Penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 30 da Lei nº 11.343/2006 tem prazo próprio: a imposição e a execução das medidas do art. 28 prescrevem em dois anos. A regra geral do Código Penal não se aplica aqui.",
-  "pegadinha": "Trocar o prazo especial de 2 anos pelo menor prazo do Código Penal.",
-  "conhecimento": "Usuário: imposição e execução das medidas prescrevem em 2 anos (art. 30).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-02",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Uso pessoal e tratamento na Lei de Drogas",
-  "subassunto": "cultivo para consumo próprio",
-  "dificuldade": 5,
-  "raciocinio": "Ver a finalidade (consumo próprio) e a quantidade (pequena).",
-  "enunciado": "Quem cultiva em casa poucas plantas para preparar pequena quantidade de droga destinada ao próprio consumo recebe as mesmas medidas previstas para quem porta droga para uso pessoal, sem pena de prisão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 28, § 1º, da Lei nº 11.343/2006 manda aplicar ao cultivo para consumo próprio, em pequena quantidade, as mesmas medidas do usuário: advertência, serviços à comunidade e curso educativo.",
-  "pegadinha": "Achar que todo cultivo de planta proibida é tráfico.",
-  "conhecimento": "Semear, cultivar ou colher pequena quantidade para uso próprio: mesmas medidas do usuário (art. 28, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-03",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Uso pessoal e tratamento na Lei de Drogas",
-  "subassunto": "condenação anterior pelo art. 28 e reincidência",
-  "dificuldade": 5,
-  "raciocinio": "Separar a reincidência no próprio art. 28 (§ 4º) da reincidência geral.",
-  "enunciado": "Um homem já condenado pelo porte de droga para consumo próprio foi depois condenado por furto. Para o STJ, a condenação anterior pelo art. 28 não serve para torná-lo reincidente no crime de furto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STJ (HC 453.437) entende que a condenação pelo art. 28 não gera reincidência, já que o fato não é punido com prisão. O aumento para 10 meses do § 4º vale só para quem repete o próprio art. 28.",
-  "pegadinha": "Usar a condenação de usuário para agravar a pena de crime posterior.",
-  "conhecimento": "Condenação anterior pelo art. 28 não gera reincidência em outro crime (STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-04",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação pessoal",
-  "subassunto": "pedir para ver não é reter",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o documento ficou ou não com quem o pediu.",
-  "enunciado": "O caixa de uma loja que pede a carteira de identidade do cliente que paga com cartão, confere a foto e devolve o documento logo em seguida não pratica a contravenção da Lei nº 5.553/1968.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei proíbe reter documento de identificação, não pedir para vê-lo. Conferir o documento e devolvê-lo na hora é conduta lícita.",
-  "pegadinha": "Confundir a exigência de mostrar o documento com a retenção.",
-  "conhecimento": "Proibido é reter o documento, não exigir que seja mostrado (Lei 5.553/1968).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-05",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação pessoal",
-  "subassunto": "certificado de reservista retido por uma semana",
-  "dificuldade": 5,
-  "raciocinio": "Contar os dias de retenção e ver se havia ordem judicial.",
-  "enunciado": "Uma empresa exigiu o certificado de reservista de um candidato a emprego e ficou com ele por sete dias, sem ordem judicial. Houve a contravenção, ainda que o documento tenha sido devolvido intacto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem exige o documento tem até cinco dias para extrair os dados e deve devolvê-lo em seguida. Passado esse prazo, só ordem judicial permite a retenção (art. 2º, § 1º). O comprovante de quitação militar está protegido.",
-  "pegadinha": "Achar que devolver o documento intacto afasta a contravenção.",
-  "conhecimento": "Exigido o documento: até 5 dias para tirar os dados; depois, só com ordem judicial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-06",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação pessoal",
-  "subassunto": "passaporte guardado pelo empregador",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o papel retido identifica a pessoa.",
-  "enunciado": "O empregador que guarda o passaporte do empregado como garantia de que ele não deixará o serviço pratica a contravenção, embora o passaporte não esteja citado na lista de documentos da lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lista da Lei nº 5.553/1968 traz só exemplos (usa a palavra inclusive). Qualquer documento de identificação pessoal está protegido, como o passaporte e a CNH.",
-  "pegadinha": "Tratar como taxativa a lista de documentos da lei.",
-  "conhecimento": "A lista de documentos da Lei 5.553 é exemplificativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-07",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação pessoal",
-  "subassunto": "ordem judicial e prazo de cinco dias",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a exceção expressa da ordem judicial.",
-  "enunciado": "Nem mesmo a ordem judicial autoriza a retenção de documento de identificação pessoal por mais de cinco dias, pois a lei protege o direito do titular de ter sempre consigo a própria identidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º, § 1º, da Lei nº 5.553/1968 diz o contrário: além do prazo de cinco dias, a retenção é possível, mas somente por ordem judicial.",
-  "pegadinha": "Achar que o limite de cinco dias vale até para o juiz.",
-  "conhecimento": "Depois de 5 dias, só ordem judicial autoriza reter o documento.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-08",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação pessoal",
-  "subassunto": "identidade de estrangeiro",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os exemplos que a própria lei dá.",
-  "enunciado": "O hotel que fica com a carteira de identidade de estrangeiro de um hóspede até o fim da estadia não pratica a contravenção, porque a Lei nº 5.553/1968 protege apenas documentos de nacionais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A própria lei cita a carteira de identidade de estrangeiro e o comprovante de naturalização entre os documentos que não podem ser retidos. Reter esse documento é contravenção.",
-  "pegadinha": "Supor que a proteção vale só para o documento de nacional.",
-  "conhecimento": "A lei protege também a carteira de identidade de estrangeiro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-09",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação pessoal",
-  "subassunto": "natureza e pena da retenção",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei fala em contravenção e qual a espécie de prisão.",
-  "enunciado": "Reter documento de identificação pessoal além do prazo legal é crime punido com detenção de um a três meses, sendo admitida, conforme o caso, a substituição da pena por multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Reter documento é contravenção penal, não crime. A pena do art. 3º é de prisão simples, de um a três meses, ou multa, como penas alternativas previstas na própria lei.",
-  "pegadinha": "Chamar de crime e trocar prisão simples por detenção.",
-  "conhecimento": "Reter documento: contravenção, prisão simples de 1 a 3 meses ou multa (art. 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-10",
-  "materia": "especial",
-  "aula": "especial-06",
-  "topico": "Colaboração premiada",
-  "subassunto": "desistência de quem iria celebrar o acordo",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem desistiu e se o colaborador agiu de boa-fé.",
-  "enunciado": "Se o delegado desiste de celebrar o acordo de colaboração depois de receber informações dadas de boa-fé pelo investigado, essas informações não podem ser usadas para nenhuma finalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º-B, § 6º, da Lei nº 12.850/2013 proíbe que o celebrante que desistiu use, para qualquer fim, as informações ou provas apresentadas de boa-fé pelo colaborador.",
-  "pegadinha": "Achar que a autoridade pode aproveitar o que ouviu, mesmo sem acordo.",
-  "conhecimento": "Desistência do celebrante: informações de boa-fé não podem ser usadas para nenhum fim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-11",
-  "materia": "especial",
-  "aula": "especial-06",
-  "topico": "Colaboração premiada",
-  "subassunto": "perdão judicial pedido pelo delegado",
-  "dificuldade": 5,
-  "raciocinio": "Separar quem pode pedir e em que fase.",
-  "enunciado": "No inquérito, ouvido o Ministério Público, o delegado pode pedir ao juiz o perdão judicial ao colaborador, considerando a relevância da colaboração, ainda que o benefício não estivesse na proposta inicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 4º, § 2º, da Lei nº 12.850/2013 permite ao MP, a qualquer tempo, e ao delegado, no inquérito e ouvido o MP, pedir o perdão judicial, mesmo sem previsão na proposta.",
-  "pegadinha": "Achar que só o MP pode pedir o perdão ou que ele precisa estar na proposta.",
-  "conhecimento": "Perdão judicial: MP a qualquer tempo; delegado no inquérito, ouvido o MP (art. 4º, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-12",
-  "materia": "especial",
-  "aula": "especial-06",
-  "topico": "Colaboração premiada",
-  "subassunto": "cláusula sobre regime inicial",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o controle de legalidade feito na homologação.",
-  "enunciado": "É válida a cláusula do acordo de colaboração que fixa o regime aberto para o início do cumprimento da pena, ainda que a pena aplicada exija outro regime pelas regras do Código Penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 4º, § 7º, II, da Lei nº 12.850/2013 diz que são nulas as cláusulas que violem o critério de definição do regime inicial e as regras de progressão fora do § 5º.",
-  "pegadinha": "Achar que o acordo pode criar regime inicial livremente.",
-  "conhecimento": "São nulas as cláusulas que mudam as regras do regime inicial (art. 4º, § 7º, II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-13",
-  "materia": "especial",
-  "aula": "especial-06",
-  "topico": "Colaboração premiada",
-  "subassunto": "alegações finais do delatado",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o delatado precisa conhecer a acusação para se defender.",
-  "enunciado": "Em ação penal com réu colaborador e réu delatado, as alegações finais devem ser apresentadas em prazo comum, para evitar que um réu tenha vantagem processual sobre o outro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 4º, § 10-A, da Lei nº 12.850/2013 garante ao delatado o direito de se manifestar depois do colaborador em todas as fases do processo. O prazo comum fere essa regra.",
-  "pegadinha": "Achar que a igualdade entre réus exige prazo comum.",
-  "conhecimento": "O delatado sempre fala depois do delator (art. 4º, § 10-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-14",
-  "materia": "especial",
-  "aula": "especial-06",
-  "topico": "Colaboração premiada",
-  "subassunto": "termo de confidencialidade e investigação",
-  "dificuldade": 5,
-  "raciocinio": "Separar os efeitos do termo dos efeitos da suspensão do § 3º do art. 4º.",
-  "enunciado": "Assinado o Termo de Confidencialidade para seguir com as negociações, a investigação sobre os fatos fica suspensa até a homologação ou a recusa do acordo de colaboração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A assinatura do termo impede que a proposta seja negada sem justa causa, mas não suspende a investigação, que segue normalmente (art. 3º-B, §§ 2º e 3º, da Lei nº 12.850/2013).",
-  "pegadinha": "Confundir a negociação com uma pausa da investigação.",
-  "conhecimento": "Termo de Confidencialidade não suspende a investigação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-15",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos: vedações e execução da pena",
-  "subassunto": "reincidente só em crime comum",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o crime anterior também era hediondo ou equiparado.",
-  "enunciado": "O condenado por crime hediondo sem resultado morte, que é reincidente apenas por um furto anterior, progride de regime pelo percentual previsto para o primário em crime hediondo, e não pelo do reincidente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STJ (Tema 1.084), os percentuais de reincidente da LEP valem para quem é reincidente em crime hediondo ou equiparado. A reincidência só em crime comum leva ao percentual do primário.",
-  "pegadinha": "Aplicar o percentual de reincidente a qualquer reincidência.",
-  "conhecimento": "Reincidente só em crime comum segue o percentual do primário (STJ, Tema 1.084).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-12-1-16",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos: vedações e execução da pena",
-  "subassunto": "tráfico privilegiado e progressão",
-  "dificuldade": 5,
-  "raciocinio": "Ver se houve a causa de diminuição do art. 33, § 4º.",
-  "enunciado": "O condenado por tráfico de drogas com a causa de diminuição do tráfico privilegiado progride de regime pelos mesmos percentuais exigidos dos condenados por crimes equiparados a hediondos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 112, § 5º, da LEP diz que o tráfico privilegiado não é hediondo nem equiparado. Por isso segue os percentuais comuns de progressão.",
-  "pegadinha": "Tratar todo tráfico como equiparado a hediondo.",
-  "conhecimento": "Tráfico privilegiado não é hediondo: percentuais comuns (art. 112, § 5º, LEP).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-01",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "cegonha dentro de todos os limites",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as quatro medidas, uma a uma.",
-  "enunciado": "Uma combinação articulada para transporte de automóveis com 22,00 m de comprimento, 17,00 m entre os eixos extremos, 2,60 m de largura e 4,65 m de altura circula regularmente sem autorização especial de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Até 4,70 m de altura, a cegonha não precisa de autorização especial, desde que respeite a largura e o comprimento da resolução. Ela tem menos de 23,00 m, menos de 18,00 m entre os eixos extremos e a largura exata de 2,60 m. Tudo está dentro do permitido.",
-  "pegadinha": "Aplicar à cegonha a altura geral de 4,40 m.",
-  "conhecimento": "Cegonha de até 4,70 m de altura, com largura e comprimento nos limites, dispensa AET (Res. 735/2018).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-02",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "eixos extremos no veículo com reboque",
-  "dificuldade": 5,
-  "raciocinio": "Ver a que tipo de veículo a condição se refere.",
-  "enunciado": "Na combinação para transporte de veículos formada por caminhão e reboque, o comprimento de até 23,00 m está condicionado, como no veículo articulado, à distância máxima de 18,00 m entre os eixos extremos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite de 18,00 m entre os eixos extremos foi escrito para o veículo articulado. Para o veículo com reboque, a resolução fixa só o comprimento total de até 23,00 m. O item estendeu a condição a quem não a tem.",
-  "pegadinha": "Os números estão certos, e o erro está em igualar os dois tipos de veículo.",
-  "conhecimento": "Articulado: até 23,00 m, com até 18,00 m entre eixos extremos. Com reboque: até 23,00 m.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-03",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "altura do caminhão-baú",
-  "dificuldade": 5,
-  "raciocinio": "Identificar primeiro o tipo de veículo.",
-  "enunciado": "Um caminhão-baú comum, com 4,60 m de altura, dispensa autorização especial de trânsito, pois a altura livre de autorização é de 4,70 m para os veículos de carga em geral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os 4,70 m são uma regra própria das combinações que transportam veículos. Para os demais veículos, o limite geral da Resolução 882/2021 é de 4,40 m. O caminhão-baú do item passou desse limite.",
-  "pegadinha": "Usar a regra especial da cegonha para qualquer caminhão.",
-  "conhecimento": "Altura sem AET: 4,40 m na regra geral; 4,70 m na cegonha.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-04",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "medição do comprimento",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a medida considera os dois andares.",
-  "enunciado": "O comprimento da combinação para transporte de veículos é medido do para-choque dianteiro à extremidade traseira da carroceria, considerados os planos inferior e superior, de modo que a plataforma de cima também entra na medida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cegonha tem dois andares, e o de cima pode avançar mais que o de baixo. Por isso a resolução manda considerar os dois planos. Vale o ponto mais distante, e não só a base do veículo.",
-  "pegadinha": "Medir apenas o chassi ou a plataforma inferior.",
-  "conhecimento": "Comprimento da cegonha: do para-choque dianteiro à traseira da carroceria, nos dois planos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-05",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "altura acima do teto",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a altura com o limite máximo, e não só com o de dispensa.",
-  "enunciado": "O conjunto carregado com 5,00 m de altura pode circular com autorização especial de trânsito, desde que o órgão executivo rodoviário com circunscrição sobre a via delibere, em caráter excepcional, pela admissão dessa altura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução permite que o órgão rodoviário admita altura maior, mas só até 4,95 m com a carga. Esse é o teto da cegonha. Com 5,00 m, a combinação não atende à norma, e a autorização não pode ser concedida.",
-  "pegadinha": "A menção à decisão do órgão rodoviário faz parecer que não há teto.",
-  "conhecimento": "Altura máxima da cegonha carregada: 4,95 m, a critério do órgão executivo rodoviário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-06",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "largura de 3,00 m",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que está sendo transportado.",
-  "enunciado": "A largura de até 3,00 m admitida pela Resolução Contran 735/2018 decorre do tipo de veículo transportado, e não do tipo de combinação, razão pela qual pode beneficiar tanto a CTV quanto a CTVP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra é de 2,60 m de largura. Os 3,00 m valem quando a carga são ônibus, chassis de ônibus ou caminhões. A resolução não separa CTV de CTVP nesse ponto.",
-  "pegadinha": "Achar que a largura maior é exclusiva de uma das combinações.",
-  "conhecimento": "Largura de até 3,00 m: transporte de ônibus, chassis de ônibus e caminhões, em CTV ou CTVP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-07",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "espaço da carga na CTVP",
-  "dificuldade": 5,
-  "raciocinio": "Separar a medida da carga da medida da combinação.",
-  "enunciado": "Na CTVP, o espaço ocupado pelas peças e pelos componentes transportados limita-se a 10,00 m de comprimento, 2,60 m de largura e 2,25 m de altura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O comprimento e a altura estão certos. A largura máxima dessa carga é de 2,40 m. Os 2,60 m são o limite de largura da própria combinação, e não do espaço das peças.",
-  "pegadinha": "Trocar a largura da carga pela largura do veículo.",
-  "conhecimento": "Carga da CTVP: 10,00 m × 2,40 m × 2,25 m (Res. 735/2018, art. 12).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-08",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "combinação de 19,80 m",
-  "dificuldade": 5,
-  "raciocinio": "Reparar na diferença entre “igual a” e “superior a”.",
-  "enunciado": "Uma combinação para transporte de veículos com exatos 19,80 m de comprimento não precisa da sinalização especial na traseira exigida das mais longas, mas deve ter lanternas laterais em intervalos de no máximo 3,00 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização especial traseira é exigida só quando o comprimento passa de 19,80 m. Com a medida exata, ela ainda não é obrigatória. Já as lanternas laterais são exigidas sem essa condição de comprimento.",
-  "pegadinha": "Incluir os 19,80 m exatos na regra do “superior a”.",
-  "conhecimento": "Sinalização especial traseira: acima de 19,80 m. Lanternas laterais: a cada 3,00 m, no máximo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-09",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "comprimento do caminhão simples",
-  "dificuldade": 5,
-  "raciocinio": "Comparar cada medida com o seu limite.",
-  "enunciado": "Um caminhão não articulado com 14,50 m de comprimento, 2,60 m de largura e 4,40 m de altura excede um dos limites gerais de dimensões fixados pelo Contran, embora respeite os outros dois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os limites gerais são largura de 2,60 m, altura de 4,40 m e comprimento de 14,00 m para o veículo não articulado. Largura e altura estão no limite exato, o que é permitido. O comprimento passou em meio metro.",
-  "pegadinha": "Achar que medida igual ao limite já é excesso e contar três irregularidades.",
-  "conhecimento": "Veículo não articulado: até 14,00 m; largura 2,60 m; altura 4,40 m (Res. 882/2021).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-10",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "balanço traseiro do ônibus",
-  "dificuldade": 5,
-  "raciocinio": "Identificar a posição do motor e depois fazer a conta.",
-  "enunciado": "Um ônibus com motor traseiro e 6,00 m de distância entre os eixos pode ter balanço traseiro de 4,00 m, medida inferior ao limite que a norma do Contran estabelece para esse tipo de veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No ônibus com motor traseiro, o balanço vai até 62% da distância entre os eixos. A conta é 0,62 × 6,00 m = 3,72 m. Os 4,00 m passam desse limite. Só caberiam em ônibus com motor dianteiro, em que o limite é de 71%, ou 4,26 m.",
-  "pegadinha": "Usar o percentual de 71%, que é do motor dianteiro.",
-  "conhecimento": "Balanço traseiro de passageiros: motor traseiro 62%, central 66%, dianteiro 71%.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-11",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "ônibus de quinze metros",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o CTB tem regra própria para o chassi 8x2.",
-  "enunciado": "O CTB permite a fabricação de veículo de transporte de passageiros com até quinze metros de comprimento, desde que na configuração de chassi 8x2.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 100, § 3º, traz essa permissão para veículos de passageiros. Ela depende da configuração de chassi 8x2, que tem quatro eixos. É uma medida maior que os 14,00 m do veículo não articulado comum.",
-  "pegadinha": "Achar que os 14,00 m valem sem exceção.",
-  "conhecimento": "Veículo de passageiros de até 15 m: chassi 8x2 (CTB, art. 100, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-12",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "autorização para guindaste",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual é o veículo antes de pensar no prazo.",
-  "enunciado": "A autorização especial de trânsito para guindaste autopropelido pode ser concedida com prazo de seis meses, ao passo que a da combinação para transporte de veículos pode ter validade de até um ano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas regras diferentes. O art. 101, § 3º, do CTB fixa seis meses para guindastes autopropelidos ou sobre caminhões. Já a Resolução 735/2018 permite até um ano para as cegonhas.",
-  "pegadinha": "Aplicar o mesmo prazo a todas as autorizações especiais.",
-  "conhecimento": "AET: guindaste, 6 meses (CTB, art. 101, § 3º); cegonha, até 1 ano (Res. 735/2018).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-13",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "quem decide a dispensa",
-  "dificuldade": 5,
-  "raciocinio": "Separar quem fiscaliza de quem administra a via.",
-  "enunciado": "Em rodovia federal, cabe à Polícia Rodoviária Federal deliberar pela dispensa da autorização especial de trânsito da combinação para transporte de veículos com altura entre 4,71 m e 4,95 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Essa decisão é dos órgãos executivos rodoviários, como a autarquia federal que cuida das rodovias. A PRF fiscaliza se a combinação está regular. Ela não decide sobre a dispensa da autorização.",
-  "pegadinha": "Por ser rodovia federal, parece que tudo cabe à PRF.",
-  "conhecimento": "Dispensa de AET entre 4,71 m e 4,95 m: a critério do órgão executivo rodoviário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-14",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Dimensões dos veículos",
-  "subassunto": "alcance da dispensa por altura",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as outras medidas depois da altura.",
-  "enunciado": "Com altura de 4,60 m, a combinação para transporte de veículos fica dispensada da autorização especial de trânsito, ainda que seu comprimento total seja de 23,50 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A dispensa até 4,70 m de altura tem condição: a largura e o comprimento também precisam respeitar a resolução. O comprimento máximo da cegonha é de 23,00 m. Com 23,50 m, a dispensa não se aplica, nem a norma é atendida.",
-  "pegadinha": "Olhar só a altura, que está correta.",
-  "conhecimento": "Dispensa por altura exige também largura e comprimento dentro do art. 3º da Res. 735/2018.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-15",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "noite em pista dupla",
-  "dificuldade": 5,
-  "raciocinio": "Ver o tipo de pista antes de olhar a carga.",
-  "enunciado": "À noite, uma combinação para transporte de veículos com 22,00 m, carregada nas duas plataformas, pode trafegar em rodovia de pista dupla que tenha separador físico e duas faixas de circulação em cada sentido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Acima de 19,80 m, a regra é circular do amanhecer ao pôr do sol. Há exceção para a pista dupla com separador físico e duas ou mais faixas no mesmo sentido. Nessa situação, a resolução não limita a carga à plataforma inferior.",
-  "pegadinha": "Levar para a pista dupla a exigência de carga só embaixo, que é da pista simples.",
-  "conhecimento": "De 19,80 m a 23,00 m à noite: pista dupla, separador físico e 2 ou mais faixas por sentido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-16",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "requisitos da pista dupla",
-  "dificuldade": 5,
-  "raciocinio": "Contar os requisitos da exceção.",
-  "enunciado": "Para o trânsito noturno de combinação para transporte de veículos com 21,00 m de comprimento, basta que a rodovia tenha pista dupla com separador físico, independentemente do número de faixas em cada sentido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os requisitos se somam: pista dupla, separador físico e duas ou mais faixas no mesmo sentido. Se houver uma só faixa por sentido, falta um deles. O item trocou essa exigência por “independentemente”.",
-  "pegadinha": "Dois dos três requisitos estão certos, e o terceiro foi dispensado.",
-  "conhecimento": "Noite acima de 19,80 m: o número de faixas por sentido também conta (duas ou mais).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-17",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "velocidade das combinações menores",
-  "dificuldade": 5,
-  "raciocinio": "Ver exatamente o que a exceção libera.",
-  "enunciado": "As combinações para transporte de veículos com até 19,80 m de comprimento não se sujeitam à restrição de horário nem ao limite de 80 km/h, ambos impostos só às combinações de comprimento superior.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução afasta dessas combinações só a restrição de horário. O limite de 80 km/h continua valendo para todas. Se a placa da via indicar velocidade menor, vale a placa.",
-  "pegadinha": "A liberação do horário está certa, e a da velocidade foi acrescentada.",
-  "conhecimento": "Até 19,80 m: sem restrição de horário, mas com máxima de 80 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-18",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "troca do caminhão-trator",
-  "dificuldade": 5,
-  "raciocinio": "Notar o limite “exclusivamente”.",
-  "enunciado": "Se uma pane impedir o uso do caminhão-trator de combinação articulada para transporte de veículos, admite-se sua substituição por outro, mas exclusivamente para completar a viagem em curso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autorização é dada para um conjunto determinado. Por isso a troca do caminhão-trator é exceção. A resolução a permite em caso de pane ou de outro evento que impeça o uso, e só até o fim daquela viagem.",
-  "pegadinha": "Achar que o novo caminhão-trator pode ficar no conjunto de vez.",
-  "conhecimento": "Troca do caminhão-trator: só por evento que impeça o uso e só para completar a viagem.",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_05: QuestaoCurso[] = [
  {
+  "id": "fx-info-08-12",
+  "materia": "info",
+  "aula": "info-17",
+  "topico": "Análises no Big Data",
+  "subassunto": "Diferença entre análise preditiva e análise prescritiva",
+  "dificuldade": 5,
+  "raciocinio": "Associar projeção futura a partir de padrões históricos à análise preditiva e recomendação de ações específicas de otimização à análise prescritiva.",
+  "enunciado": "Estimar a incidência de sinistros no próximo trimestre a partir de padrões históricos caracteriza análise preditiva, ao passo que recomendar a realocação específica de equipes em pontos críticos para otimizar os resultados operacionais configura análise prescritiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A análise preditiva utiliza padrões observados nos dados históricos para projetar o que tende a acontecer no futuro, como a estimativa de sinistros no trimestre seguinte. Já a análise prescritiva avança um passo além e sugere ações concretas a adotar para melhorar resultados ou otimizar processos, como indicar onde reposicionar as equipes.",
+  "pegadinha": "Confundir os termos parecidos preditiva e prescritiva ou supor que a análise preditiva já sugere a ação operacional a tomar.",
+  "conhecimento": "Análise preditiva prevê eventos futuros com base em padrões históricos; análise prescritiva sugere ações específicas para otimizar processos ou melhorar resultados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-01",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Segurança da informação e política de segurança",
+  "subassunto": "Abrangência fora do meio digital e atualização da política",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segurança da informação depende de suporte eletrônico e se a política precisa ser atualizada para conformidade.",
+  "enunciado": "A segurança da informação prescinde de suporte exclusivamente eletrônico para ser aplicável, alcançando registros físicos e condutas humanas, ao passo que a política de segurança demanda revisão periódica para manter a conformidade regulatória do órgão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A segurança da informação não se limita a computadores nem a arquivos digitais, pois protege qualquer dado valioso, inclusive documentos em papel e rotinas de trabalho das pessoas. Já a política de segurança reúne as regras e responsabilidades da instituição para proteger esses ativos. Como as ameaças e as normas mudam com o tempo, essa política precisa ser atualizada periodicamente para manter o órgão em conformidade com leis e regulamentos.",
+  "pegadinha": "Usar o verbo prescinde junto à ideia de meio eletrônico para induzir o candidato a pensar que o termo exige ambiente digital.",
+  "conhecimento": "A segurança da informação abrange suportes eletrônicos, físicos e humanos, e a política de segurança exige revisão periódica e aderência regulatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-02",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Informações públicas e ameaças",
+  "subassunto": "Distinção entre ameaça e violação consumada",
+  "dificuldade": 5,
+  "raciocinio": "Checar se relatórios governamentais são informações públicas e se ameaça exige acesso indevido já consumado.",
+  "enunciado": "Relatórios governamentais e decisões judiciais classificam-se como informações públicas e prescindem de permissão especial para consulta, enquanto a ameaça caracteriza-se apenas quando se consuma o acesso indevido que resulta em destruição ou revelação dos dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Relatórios governamentais e decisões judiciais são realmente exemplos de informações públicas, acessíveis sem permissão especial. Porém, o erro está no conceito de ameaça, que representa uma possível violação de informações ou recursos, e não um incidente já consumado. Quando o acesso por pessoa não autorizada acontece de fato, ocorre uma violação, e não apenas uma ameaça.",
+  "pegadinha": "Misturar uma classificação verdadeira de informação pública com a troca do conceito de ameaça pelo de violação efetiva no fim da frase.",
+  "conhecimento": "Ameaça é a potencial violação de dados ou recursos (destruição, furto, modificação, revelação ou interrupção), enquanto violação é o acesso não autorizado efetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-03",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Hackers e crackers",
+  "subassunto": "Classificação gray hat em contraste com white hat e cracker",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o hacker gray hat atua sempre com autorização prévia ou se pode agir sem autorização.",
+  "enunciado": "Diferentemente do cracker, que atua com intuito malicioso na invasão de redes e na quebra de proteções de programas, o hacker classificado como gray hat realiza testes de vulnerabilidade sempre mediante autorização prévia do titular do sistema, sem finalidade criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cracker atua de maneira ilegal e maliciosa, invadindo sistemas, roubando dados ou quebrando travas de programas. Já o hacker gray hat ocupa uma posição intermediária: ele pode agir sem autorização prévia do dono do sistema, embora sem má intenção. Quem trabalha de forma ética e sempre com autorização expressa é o white hat.",
+  "pegadinha": "Descrever corretamente o cracker e atribuir ao gray hat a exigência de autorização prévia que caracteriza o white hat.",
+  "conhecimento": "White hat age com ética e autorização, black hat invade com fins maliciosos e gray hat pode explorar falhas sem autorização, mas sem intenção maliciosa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-04",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Criptografia simétrica e assimétrica",
+  "subassunto": "Sigilo da chave privada, algoritmos RSA, AES e 3DES e troca de chaves",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar qual chave precisa de segredo na assimétrica, a classificação dos algoritmos e a dificuldade de distribuição na simétrica.",
+  "enunciado": "Na criptografia assimétrica, como no algoritmo RSA, somente a chave privada demanda sigilo, ao passo que na simétrica, exemplificada por AES e 3DES, a distribuição segura da chave única entre múltiplos usuários constitui um dos principais desafios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na criptografia assimétrica, o par de chaves tem uma chave pública, que pode ser divulgada livremente, e uma chave privada, a única que precisa ficar em segredo, sendo o RSA seu algoritmo mais conhecido. Já na criptografia simétrica, algoritmos como AES, DES e 3DES usam a mesma chave secreta para cifrar e decifrar. Por isso, fazer essa chave única chegar com segurança a todos os participantes sem interceptação é um dos maiores obstáculos do modelo simétrico.",
+  "pegadinha": "Empregar a palavra somente em afirmação verdadeira para levar quem desconfia de termos restritivos a marcar como incorreta.",
+  "conhecimento": "Na criptografia assimétrica (RSA) apenas a chave privada é secreta; na simétrica (DES, 3DES, AES, RC4) a chave única dificulta a troca segura entre vários usuários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-05",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Protocolos SSL e TLS",
+  "subassunto": "Propriedades de segurança fornecidas no HTTPS",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se SSL e TLS fornecem apenas confidencialidade ou também integridade e autenticação.",
+  "enunciado": "Os protocolos SSL e TLS, associados ao componente seguro do HTTPS, empregam criptografia na comunicação entre cliente e servidor para assegurar a confidencialidade dos dados trafegados, mas são incapazes de prover integridade ou autenticação nessa troca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os protocolos SSL e TLS protegem a comunicação entre cliente e servidor e correspondem à letra S do HTTPS. Por meio da criptografia, eles fornecem tanto confidencialidade quanto integridade aos dados transmitidos, evitando leitura indevida e alterações no caminho. Além disso, esses protocolos também podem ser utilizados para prover autenticação entre as partes.",
+  "pegadinha": "Reduzir a atuação de SSL e TLS apenas à confidencialidade, negando a proteção de integridade e a capacidade de autenticação.",
+  "conhecimento": "SSL e TLS utilizam criptografia para prover confidencialidade e integridade nas comunicações cliente-servidor, podendo também assegurar autenticação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-06",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Tipos de vírus",
+  "subassunto": "Vírus time bomb e vírus de multipartição",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o gatilho do vírus time bomb e os alvos de infecção do vírus de multipartição.",
+  "enunciado": "Ao contrário do vírus do tipo time bomb, que aguarda uma data ou condição específica para deflagrar sua rotina maliciosa, o vírus de multipartição compromete simultaneamente o MBR e as partições do disco rígido, permitindo acionamento em momentos variados do carregamento do sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vírus do tipo time bomb fica adormecido no equipamento até que chegue uma data ou aconteça um evento pré-programado, quando então executa suas ações danosas. Já o vírus de multipartição infecta tanto o setor de inicialização principal do disco, chamado MBR, quanto as partições do disco rígido. Por atingir essas duas áreas, ele consegue ser ativado em diferentes etapas durante a inicialização do sistema.",
+  "pegadinha": "Juntar dois tipos menos lembrados de vírus para testar se o candidato confunde vírus de multipartição com vírus de boot simples ou polimórfico.",
+  "conhecimento": "Vírus time bomb ativa-se em data ou evento predefinido, enquanto o vírus de multipartição infecta o MBR e as partições do disco rígido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-07",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus de segunda geração",
+  "subassunto": "Detecção heurística e falso positivo versus falso negativo",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se classificar um arquivo legítimo como malware é falso positivo ou falso negativo.",
+  "enunciado": "Em uma varredura corporativa, um antivírus de segunda geração empregou análise heurística, apta a identificar ameaças desconhecidas sem assinatura prévia, e bloqueou um arquivo legítimo como se fosse malware, ocorrência tecnicamente classificada como falso negativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os antivírus de segunda geração usam heurística e análise comportamental para flagrar ameaças novas mesmo sem assinatura conhecida no banco de dados. Contudo, essa técnica não é imune a erros de classificação. Quando um arquivo limpo e legítimo é apontado por engano como vírus, ocorre um falso positivo; o falso negativo acontece no caso oposto, quando uma ameaça real passa sem ser detectada.",
+  "pegadinha": "Descrever exatamente o funcionamento da heurística de segunda geração e inverter falso positivo com falso negativo na conclusão.",
+  "conhecimento": "Falso positivo é classificar um arquivo legítimo como ameaça; falso negativo é deixar uma ameaça real passar despercebida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-08",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Spyware",
+  "subassunto": "Screenlogger, ausência de autopropagação e uso legítimo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a função do screenlogger, se o spyware se autopropaga e se admite uso legítimo com consentimento.",
+  "enunciado": "O screenlogger é uma modalidade de spyware que captura imagens da tela em intervalos ou eventos definidos, sendo que o spyware, diferentemente do worm, não se autopropaga pela rede e admite uso legítimo quando instalado com o consentimento do proprietário do equipamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O screenlogger é uma variação de spyware especializada em tirar capturas de tela em momentos ou eventos específicos para registrar o que o usuário visualiza. Diferentemente dos worms, o spyware não cria cópias automáticas para se espalhar por outros computadores da rede, permanecendo na máquina onde foi instalado. Embora seja conhecido pelo uso malicioso, também pode ter uso legítimo quando instalado pelo próprio dono do equipamento ou com sua autorização.",
+  "pegadinha": "Mencionar o uso legítimo do spyware, regra pouco intuitiva que leva muitos candidatos a julgar a afirmação como incorreta.",
+  "conhecimento": "Screenlogger captura telas, o spyware não se autopropaga pela rede e pode ser empregado legitimamente mediante consentimento do titular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-09",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataque de força bruta",
+  "subassunto": "Teste exaustivo de combinações versus uso de senhas vazadas",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o método exaustivo da força bruta da reutilização de senhas já vazadas na Internet.",
+  "enunciado": "A limitação do número de tentativas de autenticação falhadas e a aplicação de atrasos progressivos mitigam ataques de força bruta, os quais consistem especificamente na coleta de senhas já vazadas na Internet para testá-las até localizar nomes de usuários correspondentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Limitar tentativas de acesso e impor atrasos progressivos após falhas de senha são medidas eficazes para conter ataques de força bruta. O erro está na definição do ataque, pois a força bruta consiste na tentativa sistemática e exaustiva de todas as combinações possíveis de chaves ou senhas até acertar a correta. Coletar senhas já expostas na Internet para buscar contas correspondentes não caracteriza o método exaustivo típico da força bruta.",
+  "pegadinha": "Apresentar medidas reais de prevenção no início e trocar a definição de força bruta pelo reaproveitamento de senhas vazadas no fim.",
+  "conhecimento": "Força bruta testa sistematicamente todas as combinações possíveis de senhas ou chaves, sendo mitigada por bloqueio de tentativas, atraso progressivo e duplo fator.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-10",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Adware",
+  "subassunto": "Publicidade direcionada e emprego legítimo em programas gratuitos",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o adware pode analisar páginas acessadas para direcionar anúncios e se possui uso legítimo previsto em licença.",
+  "enunciado": "Apesar de costumeiramente vincular-se à exibição abusiva de anúncios baseados no histórico de páginas acessadas, o adware admite emprego legítimo em programas gratuitos quando ofertado de modo facultativo e discriminado nos termos de licenciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O adware costuma exibir anúncios indesejados e pode analisar os sites visitados pelo usuário para direcionar propagandas relacionadas ao seu interesse. Ainda assim, desenvolvedoras de programas gratuitos ou livres também utilizam adwares de maneira legítima como forma de financiar o software. Para que esse uso seja legítimo, a instalação deve ser opcional e estar claramente informada no contrato de licença apresentado ao usuário.",
+  "pegadinha": "Contrariar o senso comum de que todo adware é sempre malicioso e ilegal, testando a exceção do uso legítimo com consentimento em licença.",
+  "conhecimento": "Adware exibe anúncios direcionados conforme a navegação, podendo ser legítimo em softwares gratuitos quando opcional e previsto na licença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-11",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Restauração em rotina de backup normal e incremental",
+  "dificuldade": 5,
+  "raciocinio": "Rastrear o atributo de arquivo nos incrementais de terça e quarta para ver se a cópia de quarta contém as alterações de terça.",
+  "enunciado": "Num servidor com backup normal às segundas e backups incrementais às terças e quartas, havendo falha total do disco na quinta antes da cópia do dia, a restauração integral dos dados exige apenas o backup normal de segunda e o último incremental de quarta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No backup incremental, cada cópia salva apenas o que foi criado ou alterado desde o último backup normal ou incremental e limpa o atributo do arquivo. Assim, o incremental de terça grava as mudanças de terça e desmarca esses arquivos, de modo que o incremental de quarta guarda somente as novidades de quarta. Para restaurar tudo na quinta, são necessários o backup normal de segunda e todos os incrementais seguintes, ou seja, terça e quarta; bastar o último conjunto só vale no backup diferencial.",
+  "pegadinha": "Aplicar ao backup incremental a regra de restauração rápida do backup diferencial, levando a perder os arquivos alterados na terça-feira.",
+  "conhecimento": "A restauração de backups incrementais exige o último backup normal mais todos os incrementais subsequentes em ordem, pois cada incremental altera o atributo do arquivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x01-12",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Formas e tipos de backup",
+  "subassunto": "Backup a frio, backup a quente e backup de cópia",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a exigência de sistema off-line no backup a frio, em execução no quente e a manutenção do atributo no backup de cópia.",
+  "enunciado": "Enquanto o backup a frio exige que o sistema permaneça off-line e sem acesso de usuários durante a operação, o backup a quente ocorre com o sistema em execução, e o tipo cópia grava todos os arquivos selecionados sem alterar o atributo de backup.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O backup a frio exige que o sistema fique desligado ou fora do ar, sem intervenção de usuários, enquanto as cópias são gravadas. Já o backup a quente permite que o sistema continue funcionando normalmente durante o procedimento. Quanto ao tipo cópia, ele se parece com o normal por copiar todos os arquivos selecionados, mas se diferencia por não alterar o atributo que marca os arquivos como copiados.",
+  "pegadinha": "Reunir as duas formas de execução com o detalhe técnico do backup de cópia, que muitos confundem com o backup normal quanto à marcação do atributo.",
+  "conhecimento": "Backup a frio requer sistema off-line, backup a quente ocorre com o sistema ativo e o backup de cópia salva todos os arquivos selecionados sem alterar o atributo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-01",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Segurança da informação",
+  "subassunto": "Segurança da informação × segurança informática",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a segurança da informação vale além do meio eletrônico e se a segurança informática inclui os sistemas em si.",
+  "enunciado": "A abrangência da segurança da informação prescinde do suporte computacional ou eletrônico dos dados, ao passo que a segurança informática compreende, além da proteção das informações, a proteção operacional dos próprios sistemas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A segurança da informação protege os dados em qualquer suporte, inclusive documentos físicos e processos humanos, e não apenas em meios eletrônicos. Já a segurança informática, também chamada de segurança de computadores, foca na proteção tanto das informações digitais quanto dos próprios sistemas e equipamentos que as processam. Por isso, a afirmação descreve corretamente o alcance de cada conceito.",
+  "pegadinha": "O termo “prescinde” leva quem não domina o conceito a achar que segurança da informação depende obrigatoriamente de computadores.",
+  "conhecimento": "Segurança da informação alcança dados em qualquer meio; segurança informática protege os dados e também os próprios sistemas computacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-02",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Política de segurança e ameaças",
+  "subassunto": "Ameaça × violação e atualização da política",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se ameaça exige invasão consumada e se a interrupção do serviço está fora dos tipos de ameaça.",
+  "enunciado": "No âmbito da política de segurança da informação, que reúne diretrizes sujeitas a atualização contínua e conformidade regulatória, o conceito de ameaça restringe-se à invasão efetivamente consumada por pessoa não autorizada, excluindo a interrupção do serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Uma política de segurança realmente precisa ser atualizada ao longo do tempo e atender às leis e regulamentos aplicáveis. Porém, ameaça é toda possível violação de informações e recursos, e não apenas uma invasão já consumada, que caracteriza a violação efetiva. Além disso, a interrupção da informação está entre os principais tipos de ameaça, ao lado de destruição, furto, modificação e revelação.",
+  "pegadinha": "A primeira parte sobre política de segurança está impecável, mas o fim confunde ameaça (potencial) com violação consumada e exclui a interrupção.",
+  "conhecimento": "Ameaça é a possibilidade de violação da segurança e inclui destruição, furto, modificação, revelação e interrupção da informação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-03",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Hacker e cracker",
+  "subassunto": "Classificações de hackers (white, gray e black hat)",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o hacker gray hat atua somente com autorização expressa do titular do sistema.",
+  "enunciado": "Diferentemente do cracker, que quebra proteções de sistemas e softwares com intuito ilícito ou malicioso, o hacker classificado como gray hat atua na descoberta de vulnerabilidades mediante autorização expressa do titular do sistema, abstendo-se de agir sem permissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cracker é de fato quem quebra a segurança de redes, sistemas ou softwares com intenção maliciosa ou criminosa. Contudo, quem atua de forma ética e autorizada para testar e fortalecer a segurança é o hacker white hat (chapéu branco). O gray hat (chapéu cinza) fica no meio-termo entre o white hat e o black hat, podendo agir sem autorização prévia, embora sem más intenções.",
+  "pegadinha": "Troca o comportamento do white hat (autorizado) pelo do gray hat, que pode acessar ou testar sistemas sem permissão prévia.",
+  "conhecimento": "White hat atua eticamente com autorização, black hat age com malícia e gray hat situa-se entre ambos, podendo agir sem autorização mas sem má intenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-04",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Criptografia simétrica",
+  "subassunto": "Chave única, troca de chaves e algoritmos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se todos os algoritmos listados ao final pertencem à classe da criptografia simétrica.",
+  "enunciado": "Na criptografia simétrica, que emprega a mesma chave secreta tanto para cifrar quanto para decifrar a mensagem, um dos principais desafios operacionais é a distribuição segura dessa chave entre múltiplos usuários, sendo exemplos dessa classe os algoritmos AES, 3DES, RC4 e RSA.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na criptografia simétrica, uma única chave secreta é usada para codificar e decodificar os dados, o que torna a troca segura dessa chave entre vários usuários um desafio clássico. Os algoritmos DES, 3DES, AES e RC4 pertencem realmente à criptografia simétrica. O erro está em incluir o RSA nessa lista, pois o RSA é um algoritmo de criptografia assimétrica, baseado em par de chaves pública e privada.",
+  "pegadinha": "Tudo na frase está exato até a última sigla, que mistura o algoritmo assimétrico RSA no meio de algoritmos simétricos.",
+  "conhecimento": "DES, 3DES, AES e RC4 são algoritmos de criptografia simétrica (chave única); RSA é algoritmo de criptografia assimétrica (duas chaves).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-05",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Protocolos SSL e TLS",
+  "subassunto": "Atributos providos pelo SSL/TLS no HTTPS",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se SSL/TLS provê confidencialidade, integridade e também pode assegurar autenticação no HTTPS.",
+  "enunciado": "Os protocolos SSL e TLS, empregados para conferir a camada de segurança indicada pela letra final da sigla HTTPS, utilizam criptografia para prover confidencialidade e integridade na comunicação entre cliente e servidor, podendo ainda ser usados para assegurar autenticação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os protocolos SSL e TLS atuam no “S” da sigla HTTPS, criando um canal criptografado entre o navegador do cliente e o servidor. Por meio dessa camada segura, eles garantem confidencialidade, impedindo leitura indevida, e integridade, evitando alterações no caminho. Além disso, podem ser utilizados com certificados digitais para autenticar as partes envolvidas na comunicação.",
+  "pegadinha": "Quem associa HTTPS apenas ao sigilo (confidencialidade) tende a rejeitar a inclusão de integridade e autenticação.",
+  "conhecimento": "SSL e TLS fornecem confidencialidade e integridade no HTTPS e também podem prover autenticação entre cliente e servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-06",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Tipos de vírus",
+  "subassunto": "Vírus de multipartição × vírus de macro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os alvos do vírus de multipartição (MBR e partições) e o gatilho de propagação do vírus de macro.",
+  "enunciado": "O vírus de multipartição infecta tanto o setor de inicialização principal (MBR) quanto as partições do disco rígido, podendo ativar-se em diferentes momentos da inicialização, ao passo que o vírus de macro depende da execução de macros em arquivos para propagar-se.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vírus de multipartição ataca simultaneamente o setor de inicialização principal do disco (MBR) e as partições do disco rígido, permitindo que seja ativado em estágios distintos durante o carregamento do sistema. Já o vírus de macro contamina arquivos que suportam rotinas automatizadas (macros), como documentos de escritório, espalhando-se quando essas macros são executadas.",
+  "pegadinha": "O nome “multipartição” induz o candidato despreparado a achar que o vírus apenas divide ou apaga partições, sem atingir o MBR.",
+  "conhecimento": "O vírus de multipartição infecta o MBR e as partições do disco; o vírus de macro contamina arquivos com macros e se propaga ao executá-las.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-07",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus",
+  "subassunto": "Segunda geração, falso positivo e falso negativo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se um arquivo legítimo classificado como vírus configura falso positivo ou falso negativo.",
+  "enunciado": "Os antivírus de segunda geração adotam detecção heurística e análise comportamental para identificar ameaças desconhecidas (zero-day), mas não são imunes a falhas de classificação, configurando-se falso negativo quando um arquivo legítimo do usuário é apontado como vírus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os antivírus de segunda geração usam heurística e análise de comportamento para detectar pragas novas sem assinatura prévia, e realmente podem cometer erros de classificação. Entretanto, quando um arquivo legítimo e inofensivo é apontado como vírus, ocorre um falso positivo, isto é, um alarme falso. O falso negativo acontece no caso inverso, quando uma ameaça real passa despercebida sem ser detectada.",
+  "pegadinha": "Inverte falso positivo e falso negativo no encerramento de uma frase longa e tecnicamente correta sobre antivírus de segunda geração.",
+  "conhecimento": "Falso positivo é classificar arquivo legítimo como ameaça; falso negativo é deixar de detectar uma ameaça real.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-08",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Spyware e adware",
+  "subassunto": "Screenlogger e uso legítimo de spyware e adware",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o screenlogger é um spyware de captura de tela e se spyware e adware admitem uso legítimo.",
+  "enunciado": "Embora associados a práticas invasivas, tanto o spyware — gênero que inclui o screenlogger, voltado à captura de imagens da tela — quanto o adware podem ter uso legítimo, desde que instalados com consentimento do titular ou sob opção prevista em contrato de licença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O screenlogger faz parte dos spywares e captura imagens da tela do dispositivo em intervalos ou eventos específicos. Apesar de normalmente usados de forma maliciosa, o spyware pode ter uso legítimo quando instalado pelo próprio dono ou com seu consentimento, e o adware pode ser usado legitimamente por desenvolvedores de programas gratuitos, desde que opcional e previsto no contrato de licença.",
+  "pegadinha": "Parece estranho admitir uso legítimo para spyware e adware, o que faz muitos candidatos marcarem o item como errado por instinto.",
+  "conhecimento": "Screenlogger é o spyware que captura telas; tanto spyware quanto adware podem ser legítimos quando autorizados pelo usuário ou previstos em licença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-09",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataque de força bruta",
+  "subassunto": "Funcionamento e prevenção do brute force",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir ataque de força bruta (tentativa sistemática exaustiva) do reuso de senhas previamente vazadas.",
+  "enunciado": "A limitação de tentativas falhas de autenticação e o atraso progressivo entre novas tentativas mitigam ataques de força bruta, os quais se caracterizam pela busca de senhas previamente vazadas na rede para testá-las em diferentes nomes de usuário até encontrar correspondência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Limitar tentativas de login e aplicar atraso progressivo realmente ajudam a conter ataques de força bruta. O erro está na definição do ataque: a força bruta consiste na verificação sistemática e exaustiva, por tentativa e erro, de todas as combinações possíveis de senhas ou chaves até acertar. Buscar listas de senhas já vazadas na rede para testar em contas não define o ataque de força bruta.",
+  "pegadinha": "Começa com contramedidas reais contra força bruta, mas substitui o teste exaustivo de combinações pelo reaproveitamento de senhas vazadas.",
+  "conhecimento": "Força bruta testa sistematicamente combinações possíveis de senhas ou chaves por tentativa e erro, sendo mitigada por limite de tentativas e atraso progressivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-10",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Certificação digital",
+  "subassunto": "Competências da AC Raiz, AC e AR",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a AC Raiz pode emitir certificados digitais diretamente para os usuários finais.",
+  "enunciado": "Na cadeia hierárquica da Infraestrutura de Chaves Públicas nacional, a autoridade de registro vincula-se a uma autoridade certificadora para validar e encaminhar pedidos, cabendo à autoridade certificadora raiz emitir certificados tanto a outras autoridades quanto aos usuários finais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 7º da Medida Provisória nº 2.200-2/2001, a autoridade de registro (AR) vincula-se operacionalmente a uma autoridade certificadora (AC) para identificar, validar e encaminhar solicitações de certificados. Contudo, o art. 5º, parágrafo único, da mesma norma veda expressamente à autoridade certificadora raiz (AC Raiz) emitir certificados para o usuário final. Ela certifica apenas as AC de nível imediatamente subsequente, que emitem os certificados aos usuários (art. 6º).",
+  "pegadinha": "Descreve corretamente o papel da AR, mas atribui à AC Raiz a emissão direta de certificados para usuários finais, o que é proibido por lei.",
+  "conhecimento": "A AC Raiz certifica apenas autoridades certificadoras de nível subsequente e é proibida de emitir certificados para usuários finais (MP nº 2.200-2/2001, art. 5º, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-11",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Backup frio × quente e backup de cópia × normal",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o backup frio exige sistema off-line e se o backup de cópia preserva o atributo dos arquivos sem quebrar a rotina.",
+  "enunciado": "Enquanto o backup frio exige que o sistema permaneça off-line e sem intervenção de usuários durante a gravação, o backup de cópia replica todos os arquivos selecionados sem alterar seu atributo de arquivamento, preservando intacta a rotina de backups incrementais ou diferenciais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No backup frio, o sistema precisa ficar off-line e sem usuários acessando os dados durante a gravação, ao contrário do backup quente, feito com o sistema em uso. Quanto ao tipo, o backup de cópia grava todos os arquivos escolhidos, mas não altera o atributo que marca o arquivo como já copiado. Como essa marcação permanece intacta, a rotina normal de backups incrementais ou diferenciais continua funcionando sem alterações.",
+  "pegadinha": "Muitos candidatos confundem backup de cópia com backup normal e acreditam que copiar todos os arquivos sempre altera a marcação.",
+  "conhecimento": "O backup frio exige o sistema off-line; o backup de cópia copia tudo sem alterar o atributo de arquivamento, não interferindo nos incrementais ou diferenciais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x02-12",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Restauração com backup normal e diferencial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o backup diferencial não limpa o atributo e acumula todas as mudanças desde o último backup normal.",
+  "enunciado": "Em uma rotina que executa backup normal no domingo e backups diferenciais de segunda a quinta-feira, a restauração integral dos dados após uma falha na sexta-feira exige apenas o backup normal de domingo e o diferencial de quinta-feira, dispensando as cópias de segunda, terça e quarta-feira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O backup diferencial copia tudo o que foi criado ou alterado desde o último backup normal e não altera o atributo de marcação dos arquivos. Por causa disso, a cópia diferencial de quinta-feira já acumula todas as mudanças feitas na segunda, na terça, na quarta e na quinta-feira. Assim, para recuperar tudo na sexta-feira, bastam o backup normal de domingo e o último diferencial, diferentemente do incremental, que exigiria todas as cópias intermediárias.",
+  "pegadinha": "O uso de “apenas” e a dispensa das cópias de segunda a quarta induzem quem confunde diferencial com incremental a marcar o item como errado.",
+  "conhecimento": "Para restaurar dados com backup diferencial, bastam o último backup normal e o último diferencial, pois o diferencial não altera o atributo e é cumulativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-01",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Características essenciais da computação em nuvem",
+  "subassunto": "Autosserviço sob demanda e elasticidade rápida",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem dispara o provisionamento: o usuário (autosserviço sob demanda) ou o próprio sistema conforme a carga (elasticidade rápida).",
+  "enunciado": "O autosserviço sob demanda prescinde de interação humana com o provedor para provisionar recursos computacionais, distinguindo-se da elasticidade rápida por exigir que o próprio sistema dispare automaticamente a ampliação diante de picos imprevisíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem o autosserviço sob demanda, pois o usuário consegue ativar recursos sozinho, por painel ou API, sem falar com um técnico do provedor. O erro está na comparação final, que inverte os papéis entre as duas características. No autosserviço sob demanda, quem inicia a ação é o próprio usuário quando decide; já o ajuste automático de recursos feito pelo sistema diante de picos inesperados define a elasticidade rápida.",
+  "pegadinha": "Misturar a definição correta do autosserviço sob demanda com o comportamento automático que pertence à elasticidade rápida.",
+  "conhecimento": "No autosserviço sob demanda o usuário provisiona recursos por conta própria sem contato humano com o provedor, enquanto na elasticidade rápida o sistema escala automaticamente conforme a variação de demanda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-02",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Características essenciais da computação em nuvem",
+  "subassunto": "Agrupamento de recursos (multi-tenancy) e independência de localização",
+  "dificuldade": 5,
+  "raciocinio": "Checar os três pilares do agrupamento de recursos: infraestrutura compartilhada (multi-tenancy), isolamento lógico e especificação de localização apenas em nível alto.",
+  "enunciado": "No agrupamento de recursos sob o modelo multi-tenancy, múltiplos consumidores compartilham a mesma infraestrutura física com isolamento lógico e, em regra, sem conhecer a localização exata dos servidores, podendo especificá-la apenas em nível mais alto, como região ou centro de dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No agrupamento de recursos (resource pooling), o provedor reúne servidores, memória e armazenamento para atender vários clientes ao mesmo tempo, no modelo multi-tenancy (multi-inquilino). Técnicas de virtualização e criptografia mantêm cada cliente isolado logicamente, sem interferência nos dados alheios. Por padrão, o usuário não sabe em qual máquina física exata seus arquivos estão, mas pode escolher a localização em nível amplo, como região ou centro de dados.",
+  "pegadinha": "Desconfiar da palavra apenas e achar que o cliente pode escolher o servidor físico exato ou que não pode definir nenhum nível de localização.",
+  "conhecimento": "No agrupamento de recursos, o cliente compartilha infraestrutura física com isolamento lógico e, em regra, especifica a localização somente em nível mais alto de abstração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-03",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Características essenciais da computação em nuvem",
+  "subassunto": "Amplo acesso à rede e protocolos de transferência",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os protocolos citados ao final realmente servem para acesso e transferência de dados em nuvem.",
+  "enunciado": "A característica do amplo acesso à rede assegura que recursos em nuvem sejam consumidos a partir de plataformas heterogêneas, como estações de trabalho, dispositivos móveis e sensores IoT, mediante protocolos padronizados de transferência de dados, a exemplo de ARP e ICMP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O amplo acesso à rede realmente permite acessar recursos em nuvem de diferentes aparelhos, como computadores, celulares, tablets e sensores IoT, por meio de padrões abertos. O problema está nos exemplos de protocolos citados ao final. A comunicação e a transferência de dados na nuvem utilizam protocolos como HTTP e HTTPS, enquanto o ARP serve para descobrir endereços físicos (MAC) na rede local e o ICMP atua no diagnóstico de rede.",
+  "pegadinha": "Acertar toda a definição de amplo acesso à rede e esconder o erro em dois protocolos reais da pilha de rede que não transferem dados em nuvem.",
+  "conhecimento": "O amplo acesso à rede apoia-se em protocolos abertos como HTTP e HTTPS para dispositivos heterogêneos, e não em ARP ou ICMP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-04",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos de serviço em nuvem",
+  "subassunto": "Camadas de responsabilidade no PaaS e oferta pelo provedor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais camadas ficam com o provedor no PaaS e se o provedor precisa ofertar IaaS, PaaS e SaaS ao mesmo tempo.",
+  "enunciado": "Na arquitetura em camadas da computação em nuvem, o modelo PaaS transfere ao provedor a gestão do sistema operacional, do middleware e do ambiente de execução, cabendo ao cliente administrar apenas as aplicações e os dados, sem que o provedor seja obrigado a ofertar concomitantemente IaaS e SaaS.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na divisão de responsabilidades do modelo PaaS (Plataforma como Serviço), o provedor cuida de toda a base técnica: rede, armazenamento, servidores, virtualização, sistema operacional, middleware e ambiente de execução (runtime). Assim, a equipe contratante administra somente as aplicações que desenvolve e os respectivos dados. Além disso, embora o IaaS dê base ao PaaS e este ao SaaS, nenhum provedor é obrigado a comercializar os três modelos ao mesmo tempo.",
+  "pegadinha": "Achar que no PaaS o cliente ainda gerencia o sistema operacional ou o runtime, ou supor que todo provedor de nuvem precisa oferecer os três modelos.",
+  "conhecimento": "No PaaS o cliente gerencia apenas aplicações e dados, ficando sistema operacional, middleware e runtime a cargo do provedor, que não é obrigado a ofertar todos os modelos de serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-05",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos adicionais de serviço em nuvem",
+  "subassunto": "FaaS (Function as a Service) e abstração de servidores",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que FaaS executa código por eventos justamente sem que o desenvolvedor provisione ou gerencie servidores.",
+  "enunciado": "No modelo FaaS (Function as a Service), o desenvolvedor implanta trechos de código executados em resposta a eventos específicos, devendo provisionar e administrar previamente os servidores virtuais e o sistema operacional subjacente para garantir a orquestração das funções.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O modelo FaaS (Função como Serviço) serve mesmo para executar pequenos trechos de código disparados por eventos específicos, como o envio de um arquivo ou uma requisição web. Porém, sua principal vantagem é justamente dispensar o desenvolvedor de provisionar ou administrar servidores e sistemas operacionais. A obrigação de gerenciar máquinas virtuais e o sistema operacional pertence ao modelo IaaS, e não ao FaaS.",
+  "pegadinha": "Descrever corretamente o disparo por eventos do FaaS e acoplar a obrigação de administrar servidores e sistema operacional, que é típica de IaaS.",
+  "conhecimento": "O FaaS permite executar trechos de código em resposta a eventos sem a necessidade de provisionar ou gerenciar servidores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-06",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos adicionais de serviço em nuvem",
+  "subassunto": "CaaS (Container e Communication) e DaaS (Data as a Service)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os dois usos consagrados da sigla CaaS na nuvem e o conceito de DaaS como dados sob demanda.",
+  "enunciado": "Nas derivações dos modelos de nuvem, a sigla CaaS emprega-se tanto para serviços gerenciados de orquestração de contêineres quanto para soluções terceirizadas de comunicação corporativa, como VoIP e videoconferência, enquanto o DaaS entrega dados sob demanda independentemente da localização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Além dos três modelos clássicos, a nuvem possui siglas derivadas muito cobradas em provas de alto nível. A sigla CaaS possui dois empregos consolidados: Container as a Service, para hospedar e orquestrar contêineres, e Communication as a Service, para terceirizar telefonia VoIP, mensagens e videoconferências. Já o DaaS (Data as a Service) fornece acesso a dados e bancos de informações sob demanda, sem depender de onde o usuário esteja.",
+  "pegadinha": "Achar que uma mesma sigla não pode representar dois modelos distintos de nuvem (Contêiner e Comunicação) e marcar Errado por estranhamento.",
+  "conhecimento": "CaaS designa Container as a Service ou Communication as a Service, e DaaS (Data as a Service) disponibiliza dados sob demanda independentemente da localização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-07",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos de implantação em nuvem",
+  "subassunto": "Nuvem privada: hospedagem externa e elasticidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar exclusividade de uso (essência da nuvem privada) de hospedagem física interna e lembrar que ela mantém elasticidade.",
+  "enunciado": "A nuvem privada, embora reservada em caráter exclusivo a uma única organização, prescinde de hospedagem física nas instalações da contratante, podendo ser operada externamente em ambiente dedicado por provedor terceirizado sem perder a capacidade de oferecer elasticidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nuvem privada é exclusiva de uma única organização, mas não precisa ficar fisicamente dentro do prédio dela. Ela pode ser montada em um centro de dados próprio ou contratada em um ambiente dedicado e isolado, gerenciado externamente por um provedor terceirizado. Além disso, o uso exclusivo não impede a elasticidade, pois a infraestrutura privada também pode ajustar recursos dinamicamente com virtualização.",
+  "pegadinha": "Confundir nuvem privada com infraestrutura obrigatoriamente instalada no prédio da empresa ou achar que ela não oferece elasticidade.",
+  "conhecimento": "A nuvem privada pode ser hospedada internamente ou externamente em ambiente dedicado por terceiros, mantendo a possibilidade de elasticidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-08",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Modelos de implantação em nuvem",
+  "subassunto": "Nuvem híbrida: entidades únicas, composição e cloud bursting",
+  "dificuldade": 5,
+  "raciocinio": "Checar os requisitos formais da nuvem híbrida: as nuvens permanecem entidades únicas e podem incluir nuvem comunitária.",
+  "enunciado": "Na nuvem híbrida, infraestruturas distintas são integradas por tecnologias padronizadas ou proprietárias que viabilizam a portabilidade de aplicações e o cloud bursting, motivo pelo qual deixam de existir como entidades únicas e se restringem à união entre nuvem pública e privada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na nuvem híbrida, duas ou mais nuvens distintas realmente são interligadas por tecnologias padronizadas ou proprietárias para permitir portabilidade de dados e aplicações, inclusive em cenários de estouro de carga (cloud bursting). O erro está no trecho final por dois motivos: as infraestruturas integradas permanecem como entidades únicas e independentes, e a combinação não se limita a pública com privada, podendo envolver também uma nuvem comunitária.",
+  "pegadinha": "Apresentar a descrição exata de portabilidade e cloud bursting para mascarar a afirmação falsa de fusão das entidades e exclusão da nuvem comunitária.",
+  "conhecimento": "Na nuvem híbrida, duas ou mais nuvens distintas (pública, privada ou comunitária) permanecem como entidades únicas unidas por tecnologia de portabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-09",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Armazenamento em nuvem",
+  "subassunto": "OneDrive: conta autenticada, sincronização seletiva, compartilhamento e Cofre Pessoal",
+  "dificuldade": 5,
+  "raciocinio": "Validar os quatro recursos do OneDrive: exigência de conta autenticada, escolha de pastas, permissões de compartilhamento e Cofre Pessoal.",
+  "enunciado": "No OneDrive, cuja sincronização requer conta pessoal, corporativa ou educacional autenticada, é possível escolher pastas específicas para sincronização via Web, compartilhar arquivos com permissões de edição ou leitura e resguardar itens sensíveis no Cofre Pessoal com verificação adicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para sincronizar arquivos no OneDrive, o usuário precisa estar autenticado em uma conta pessoal, corporativa ou estudantil. O serviço permite selecionar pastas específicas do computador para envio automático à nuvem e compartilhar arquivos ou pastas definindo quem pode apenas visualizar ou também editar. Além disso, conta com o Cofre Pessoal, uma área protegida por uma camada extra de verificação para documentos mais sensíveis.",
+  "pegadinha": "Achar que o OneDrive só sincroniza o disco inteiro, não permite compartilhamento com edição ou não possui área com verificação adicional.",
+  "conhecimento": "O OneDrive exige conta autenticada, permite sincronização seletiva de pastas, compartilhamento com controle de permissões e proteção extra via Cofre Pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-10",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Armazenamento em nuvem",
+  "subassunto": "iCloud: cota gratuita, criptografia e acesso multiplataforma",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, embora integrado nativamente a iOS/macOS, o iCloud também é acessível por navegador e tem versão para Windows.",
+  "enunciado": "O iCloud oferece sincronização seletiva, cota gratuita limitada a 5 GB e criptografia de ponta a ponta para dados específicos com proteção avançada, mas restringe o acesso aos arquivos apenas a dispositivos iOS, iPadOS e macOS, sendo vedado o acesso via navegador ou em ambiente Windows.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O iCloud realmente disponibiliza 5 GB gratuitos, permite escolher quais itens serão sincronizados e aplica criptografia de ponta a ponta a diversos dados, especialmente com a proteção avançada ativada. O equívoco está na restrição final de acesso. Embora tenha integração nativa com aparelhos iOS, iPadOS e macOS, o serviço também pode ser acessado por navegador web e dispõe de versão compatível com o Windows.",
+  "pegadinha": "Usar dados técnicos corretos do iCloud (5 GB e criptografia ponta a ponta) para tornar verossímil a falsa exclusividade de acesso a aparelhos iOS e macOS.",
+  "conhecimento": "O iCloud tem cota gratuita de 5 GB, sincronização seletiva e criptografia ponta a ponta em dados específicos, além de acesso via navegador e versão para Windows.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-11",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Conceitos avançados em computação em nuvem",
+  "subassunto": "Plataforma Azure: máquinas virtuais Linux e modelos de implantação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Azure não se limita a sistemas Windows nem a nuvem pública, aceitando VMs Linux e modelos privado e híbrido.",
+  "enunciado": "Na plataforma de computação em nuvem Azure, embora desenvolvida para integração nativa com sistemas proprietários, admite-se a criação de máquinas virtuais com distribuições Linux, bem como a contratação de ambientes em nuvem pública, privada ou híbrida com cobrança conforme o uso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Azure integra-se de forma nativa a servidores e serviços do mesmo ecossistema corporativo, mas não se restringe a eles. A plataforma suporta linguagens abertas e permite criar máquinas virtuais com diversos sistemas operacionais, desde Windows Server até distribuições Linux. Além disso, o contratante pode estruturar soluções em nuvem pública, privada ou híbrida, pagando de acordo com os recursos consumidos.",
+  "pegadinha": "Presumir que o Azure aceita apenas máquinas virtuais Windows ou funciona exclusivamente como nuvem pública.",
+  "conhecimento": "A plataforma Azure permite criar máquinas virtuais com Windows Server ou distribuições Linux e opera em modelos de nuvem pública, privada ou híbrida com pagamento por uso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-info-x03-12",
+  "materia": "info",
+  "aula": "info-04",
+  "topico": "Conceitos avançados em computação em nuvem",
+  "subassunto": "Ferramentas colaborativas, método Kanban (Trello) e modelo de serviço",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir uso e configuração de um aplicativo pronto em nuvem (SaaS) do fornecimento de plataforma de desenvolvimento de software (PaaS).",
+  "enunciado": "Ferramentas colaborativas em nuvem, como o Trello — que organiza projetos por meio de cartões inspirados no método ágil Kanban —, priorizam a comunicação e o trabalho simultâneo em equipe, enquadrando-se, por permitirem configurar fluxos de tarefas, no modelo de serviço PaaS.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Trello realmente é uma ferramenta colaborativa baseada em nuvem que gerencia projetos por cartões no formato do método ágil Kanban, colocando a comunicação e a atuação simultânea da equipe no centro do processo. O erro está na classificação do modelo de serviço. Por entregar uma aplicação pronta para o usuário final acessar via navegador ou aplicativo, sem oferecer ambiente de programação para construir software próprio, trata-se de SaaS, e não de PaaS.",
+  "pegadinha": "Usar a possibilidade de configurar quadros e fluxos de tarefas como falsa justificativa para classificar uma ferramenta SaaS no modelo PaaS.",
+  "conhecimento": "Ferramentas colaborativas prontas em nuvem, como o Trello (baseado no método Kanban), pertencem ao modelo SaaS, e não ao PaaS.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-01",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Conceitos básicos de hardware e software",
+  "subassunto": "BIOS, boot e tipo de memória",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a memória que guarda o BIOS é permanente (firmware) ou temporária.",
+  "enunciado": "Durante o processo de inicialização do computador, denominado boot, o equipamento executa o BIOS, programa básico pré-gravado em memória temporária que prepara o funcionamento inicial da máquina antes do carregamento dos demais programas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O processo de inicialização do computador chama-se boot e depende da execução inicial do BIOS, que é um programa básico gravado de fábrica. Entretanto, esse programa fica armazenado em uma memória permanente, na forma de firmware, justamente para não desaparecer quando o equipamento é desligado. Se estivesse em memória temporária, os dados se perderiam ao cortar a energia e a máquina não conseguiria ligar.",
+  "pegadinha": "Trocar memória permanente por memória temporária no meio de uma definição que parece toda correta.",
+  "conhecimento": "O BIOS é um firmware armazenado em memória permanente, executado durante o boot.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-02",
+  "materia": "info",
+  "aula": "info-14",
+  "topico": "Conceitos básicos de hardware e software",
+  "subassunto": "Placa-mãe, slots, barramentos, periféricos e UCP",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a função de cada componente físico (placa-mãe, slots, barramentos, periféricos e UCP) está exata.",
+  "enunciado": "Na arquitetura de um computador, a placa-mãe conecta os demais componentes internos e oferece encaixes denominados slots, que permitem acoplar placas de expansão e ligar periféricos aos barramentos por onde circulam os pulsos elétricos dos dados tratados pela Unidade Central de Processamento (UCP).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A placa-mãe funciona como a base interna que interliga todas as peças físicas do computador. Nela existem encaixes chamados slots, usados para conectar placas de expansão que ligam os periféricos aos barramentos, os caminhos elétricos por onde os dados circulam. Todo cálculo e tomada de decisão sobre esses dados cabe ao processador, também chamado de CPU ou UCP.",
+  "pegadinha": "Reunir cinco componentes técnicos na mesma frase para induzir a dúvida sobre o papel dos slots e da sigla UCP.",
+  "conhecimento": "Placa-mãe, slots, barramentos, periféricos e UCP (processador) atuam de forma integrada no hardware.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-03",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Redes de computadores",
+  "subassunto": "Topologia física e topologia lógica",
+  "dificuldade": 5,
+  "raciocinio": "Separar o desenho dos equipamentos ligados (física) do desenho da configuração das conexões (lógica).",
+  "enunciado": "No planejamento de uma rede corporativa, a topologia física representa o desenho formado pela configuração de conexão dos dados entre os dispositivos, ao passo que a topologia lógica corresponde exclusivamente à disposição material dos equipamentos interligados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Topologia é o desenho que descreve a estrutura de uma rede, dividido em dois aspectos distintos. A topologia física mostra o formato real gerado pela disposição dos equipamentos conectados, enquanto a topologia lógica representa o desenho formado pela configuração das conexões por onde os dados trafegam. A afirmação inverteu exatamente os dois conceitos.",
+  "pegadinha": "Inverter as definições de topologia física e topologia lógica usando linguagem técnica convincente.",
+  "conhecimento": "Topologia física diz respeito aos equipamentos conectados; topologia lógica, à configuração das conexões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-04",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Redes de computadores e internet",
+  "subassunto": "Backbone e largura de banda",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se backbone está definido como rede principal de transporte e largura de banda como capacidade de transmissão.",
+  "enunciado": "Na infraestrutura da rede mundial de computadores, o backbone corresponde à rede principal de transporte de alto desempenho encarregada das ligações centrais por onde trafegam os dados, enquanto a largura de banda expressa a medida da capacidade de transmissão de uma conexão ou de uma rede.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O backbone atua como a espinha dorsal da internet, concentrando as ligações principais de alto desempenho por onde circula o tráfego de dados entre redes menores. Já a largura de banda indica o quanto de dados uma conexão ou rede consegue transmitir em determinado espaço de tempo. Os dois conceitos foram apresentados com exatidão.",
+  "pegadinha": "Misturar dois termos técnicos estrangeiros na mesma frase para testar se o candidato confunde estrutura central com medida de capacidade.",
+  "conhecimento": "Backbone é a rede principal de transporte; largura de banda mede a capacidade de transmissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-05",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Endereçamento na internet",
+  "subassunto": "Protocolo IP, domínio, URL e sistema DNS",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual protocolo realiza a tradução do nome de domínio para o endereço IP.",
+  "enunciado": "Quando um servidor digita uma URL no navegador para abrir uma página institucional, o protocolo IP executa a tradução do nome de domínio para o endereço numérico correspondente, dispensando o sistema DNS durante o processo de localização do destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O protocolo IP cuida do endereçamento numérico dos computadores na internet, mas não traduz nomes de domínio. Como os usuários normalmente digitam uma URL com um nome fácil de lembrar, entra em ação o sistema DNS, que tem justamente a função de converter esse nome de domínio no endereço IP do servidor. Sem o DNS, o navegador não faz essa tradução automaticamente pelo protocolo IP.",
+  "pegadinha": "Atribuir ao protocolo IP o trabalho de tradução que pertence ao sistema DNS.",
+  "conhecimento": "O IP fornece o endereço numérico, enquanto o DNS traduz nomes de domínio em endereços IP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-06",
+  "materia": "info",
+  "aula": "info-09",
+  "topico": "Navegação na internet",
+  "subassunto": "Cookies",
+  "dificuldade": 5,
+  "raciocinio": "Verificar onde o cookie é armazenado e quais são suas finalidades típicas de identificação e rastreamento.",
+  "enunciado": "Durante o acesso a uma página na web, o site visitado pode gravar no disco rígido do computador do usuário um arquivo chamado cookie, dotado de um código que identifica esse usuário e pode ser lido depois para finalidades como marketing e rastreamento de navegação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cookies são pequenos arquivos com códigos gravados no computador do usuário pelo próprio site visitado. Eles servem para registrar e reconhecer aquele visitante em acessos seguintes, sendo amplamente utilizados para lembrar preferências, direcionar marketing e rastrear a navegação. Não se trata de um vírus, mas de um recurso padrão da web.",
+  "pegadinha": "Citar o termo rastreamento e gravação no disco rígido para fazer o candidato confundir cookie com programa malicioso.",
+  "conhecimento": "Cookie é um arquivo gravado no computador pelo site visitado para identificar o usuário e rastrear a navegação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-07",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Segurança em redes sem fio",
+  "subassunto": "Protocolos WAP e WPA",
+  "dificuldade": 5,
+  "raciocinio": "Atenção às siglas parecidas: WAP não é protocolo de criptografia de rede sem fio.",
+  "enunciado": "Para reforçar a proteção de uma rede sem fio institucional, além de posicionar e configurar adequadamente o ponto de acesso e definir uma senha forte, o administrador deve selecionar um protocolo de criptografia adequado, como o WAP, em substituição ao antigo padrão WEP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proteção de redes sem fio realmente envolve boa localização e configuração do ponto de acesso, senha segura e uso de protocolos modernos de criptografia, como WPA, WPA2 ou WPA3, em vez do antigo WEP. O erro está na sigla WAP, que designa um protocolo antigo de comunicação sem fio usado para acesso à internet, e não um mecanismo de criptografia de redes sem fio.",
+  "pegadinha": "Trocar a sigla WPA (segurança sem fio) por WAP (antigo protocolo de comunicação sem fio).",
+  "conhecimento": "WEP, WPA, WPA2 e WPA3 são protocolos de criptografia de redes sem fio; WAP é um protocolo antigo de acesso sem fio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-08",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Segurança da informação",
+  "subassunto": "Autenticação e autorização",
+  "dificuldade": 5,
+  "raciocinio": "Checar a ordem entre autenticação e autorização e o papel dos grupos de privilégios.",
+  "enunciado": "Em um ambiente computacional protegido, a autorização constitui etapa posterior à autenticação e destina-se a determinar quais ações e recursos o usuário previamente reconhecido tem permissão para utilizar, sendo comum que esses privilégios decorram do grupo ao qual ele pertence.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Primeiro o sistema faz a autenticação, comparando as credenciais informadas para confirmar se o usuário é realmente quem afirma ser. Somente depois entra a autorização, que define o que aquele usuário pode fazer e quais recursos pode acessar. Na prática, essas permissões costumam ser organizadas em grupos mantidos em uma base central, e cada pessoa herda os direitos do seu grupo.",
+  "pegadinha": "Misturar sequência temporal e herança de permissões por grupo para testar se o candidato inverte autenticação com autorização.",
+  "conhecimento": "A autenticação comprova a identidade; a autorização vem depois e define os privilégios de acesso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-09",
+  "materia": "info",
+  "aula": "info-11",
+  "topico": "Segurança da informação",
+  "subassunto": "Certificação digital",
+  "dificuldade": 5,
+  "raciocinio": "Verificar quem ou o que pode ser vinculado a uma chave criptográfica em um certificado digital.",
+  "enunciado": "Na certificação digital, uma autoridade certificadora formaliza em meio eletrônico uma vinculação única, exclusiva e intransferível entre uma chave criptográfica e o titular identificado no certificado, o qual pode corresponder a uma pessoa física, a uma pessoa jurídica, a uma máquina ou a uma aplicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A certificação digital é o processo eletrônico que liga, de modo único, exclusivo e intransferível, uma chave de criptografia a uma entidade. Essa garantia é emitida por uma autoridade certificadora dentro de um certificado digital. Embora muita gente associe o certificado apenas a pessoas ou empresas, ele também pode identificar máquinas e aplicações de sistema.",
+  "pegadinha": "Incluir máquina e aplicação ao lado de pessoa física e jurídica para induzir a falsa ideia de que o certificado só identifica pessoas.",
+  "conhecimento": "O certificado digital emitido por autoridade certificadora vincula uma chave criptográfica a pessoa física, jurídica, máquina ou aplicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-10",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Códigos maliciosos",
+  "subassunto": "Backdoor e inclusão administrativa",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar da exceção: nem todo backdoor é instalado por invasor; há casos inseridos pelo próprio fabricante.",
+  "enunciado": "Embora o backdoor seja comumente empregado por invasores para manter acesso posterior a um equipamento comprometido por meio de serviços criados ou alterados, há situações em que esse recurso é inserido deliberadamente pelo próprio fabricante do programa, sob o argumento de atender a necessidades administrativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Backdoor é um mecanismo que cria ou altera serviços no computador para permitir o retorno facilitado sem passar pelos controles comuns de acesso. Na maioria das vezes, está ligado a invasões para que o atacante volte à máquina comprometida. Contudo, também existem casos conhecidos em que fabricantes incluem esse tipo de porta nos próprios programas alegando necessidade de suporte ou administração.",
+  "pegadinha": "Cobrar a exceção de backdoors criados deliberadamente por fabricantes, levando quem associa o termo apenas a invasores a marcar errado.",
+  "conhecimento": "Backdoors permitem retorno a um sistema e podem ser instalados por invasores ou, excepcionalmente, por fabricantes para fins administrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-01-11",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Ferramentas de proteção e redes",
+  "subassunto": "Servidor proxy",
+  "dificuldade": 5,
+  "raciocinio": "Conferir qual endereço IP o servidor proxy apresenta nas requisições feitas para fora da rede interna.",
+  "enunciado": "Ao operar como intermediário entre estações de uma rede interna e a internet para fins de segurança, controle administrativo e cache, o servidor proxy repassa os pedidos ao ambiente externo identificando-se obrigatoriamente com o endereço IP da estação interna que originou a requisição, em vez de empregar seu próprio IP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O servidor proxy realmente funciona como intermediário entre os computadores da rede interna e a internet, oferecendo controle administrativo, mais segurança e serviço de cache. Porém, quando precisa buscar um recurso fora da rede, ele faz o pedido usando o seu próprio endereço IP, ocultando o endereço da estação solicitante. Por isso mesmo o proxy é útil em ambientes onde a rede interna não dispõe de endereços IP registrados para cada computador.",
+  "pegadinha": "Descrever corretamente todas as funções do proxy e inverter justamente qual endereço IP é usado na comunicação externa.",
+  "conhecimento": "O servidor proxy atua como intermediário e faz requisições externas usando o próprio endereço IP, não o da estação interna.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-nivelamento-01-12",
   "materia": "info",
   "aula": "info-12",
@@ -5040,966 +6000,6 @@ export const FX_05: QuestaoCurso[] = [
   "explicacao": "O limite de vinte mil reais vale para o descaminho, que é sonegar o imposto de mercadoria permitida. No contrabando, a mercadoria é proibida, e o valor do imposto não serve de medida. Para o cigarro, o STJ adotou outro critério: até mil maços, salvo se houver repetição da conduta (Tema 1.143). Fora do caso dos cigarros, a regra é não aplicar a insignificância ao contrabando.",
   "pegadinha": "Os dois crimes costumam aparecer juntos na fiscalização, e o leitor aplica o mesmo número aos dois.",
   "conhecimento": "STJ: descaminho até R$ 20.000,00; cigarro contrabandeado até 1.000 maços (Tema 1.143).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-03",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Insignificância",
-  "subassunto": "Crimes contra a administração pública",
-  "dificuldade": 5,
-  "raciocinio": "Regra: administração pública, não. Exceção: descaminho, sim.",
-  "enunciado": "A insignificância é, conforme entendimento sumulado, inaplicável aos crimes contra a administração pública, o que não impede sua incidência no descaminho, embora este figure no Código Penal entre os crimes contra a administração em geral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Súmula 599 do STJ diz que a insignificância não se aplica aos crimes contra a administração pública, porque se protege também a moralidade. O descaminho (CP, art. 334) está nesse título do Código. Mesmo assim, STF e STJ aceitam a insignificância nele, porque o prejuízo é, na essência, tributário. É uma exceção clássica de prova.",
-  "pegadinha": "Aplicar a súmula de forma automática pela posição do crime no Código.",
-  "conhecimento": "Súmula 599 do STJ; CP, art. 334.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-04",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Insignificância",
-  "subassunto": "Efeito sobre o crime",
-  "dificuldade": 5,
-  "raciocinio": "Tipicidade = formal + material. Caiu uma, caiu o crime.",
-  "enunciado": "Presentes a mínima ofensividade da conduta, a ausência de periculosidade social, o reduzido grau de reprovabilidade e a inexpressividade da lesão, o fato permanece criminoso, por subsistir a tipicidade formal, ficando o agente isento de pena.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os quatro requisitos citados são os exigidos pelo STF. Presentes eles, falta a tipicidade material, que é a lesão relevante ao bem protegido. Sem ela, não há fato típico e, portanto, não há crime. Sobra o encaixe na letra da lei (tipicidade formal), que sozinho não basta. Isenção de pena é efeito de outra figura.",
-  "pegadinha": "Os requisitos corretos no começo levam a aceitar o efeito errado no fim.",
-  "conhecimento": "Insignificância exclui a tipicidade material; requisitos fixados pelo STF.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-05",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Legalidade",
-  "subassunto": "Competência para legislar",
-  "dificuldade": 5,
-  "raciocinio": "Privativa: Estado só com lei complementar que autorize. Concorrente: Estado supre a falta.",
-  "enunciado": "Compete à União legislar sobre direito penal e, inexistindo lei federal sobre questão específica, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades, até a superveniência de norma geral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O direito penal é competência privativa da União (CF, art. 22, I). Os Estados só podem tratar de questões específicas se uma lei complementar federal autorizar (parágrafo único). A competência plena na falta de lei federal é regra de outro artigo, o da competência concorrente (art. 24, § 3º). O direito penal não está nessa lista.",
-  "pegadinha": "O texto da competência concorrente foi copiado para uma matéria que é privativa.",
-  "conhecimento": "CF, art. 22, I e parágrafo único; art. 24, § 3º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-06",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Legalidade",
-  "subassunto": "Alcance do princípio",
-  "dificuldade": 5,
-  "raciocinio": "A garantia protege contra o poder de punir, seja qual for o nome da punição.",
-  "enunciado": "Embora o texto constitucional mencione apenas crime e pena, o princípio da legalidade alcança as contravenções penais e as medidas de segurança, cuja aplicação também depende de previsão em lei anterior ao fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Constituição diz que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal (art. 5º, XXXIX). A palavra “crime” é lida como infração penal, o que inclui a contravenção. E a medida de segurança, por restringir a liberdade, também precisa estar em lei. A proteção é contra qualquer punição inventada depois do fato.",
-  "pegadinha": "Ler a Constituição ao pé da letra e deixar de fora o que ela não citou.",
-  "conhecimento": "CF, art. 5º, XXXIX; CP, art. 1º; interpretação ampla da garantia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-07",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Proporcionalidade",
-  "subassunto": "Duas faces do princípio",
-  "dificuldade": 5,
-  "raciocinio": "Nem demais, nem de menos: vale na lei, na sentença e na execução.",
-  "enunciado": "O princípio da proporcionalidade veda não só o excesso na criminalização e na punição, mas também a proteção deficiente dos bens jurídicos relevantes, dirigindo-se ao legislador, ao juiz da ação penal e aos órgãos da execução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A proporcionalidade tem duas faces. Uma protege o acusado: proíbe punição acima do necessário. A outra protege a sociedade: proíbe que o Estado deixe sem defesa um bem importante. Ela orienta quem cria a lei, quem aplica a pena e quem acompanha o cumprimento. O STF usa as duas faces em suas decisões.",
-  "pegadinha": "Lembrar só da proibição do excesso, que favorece o réu.",
-  "conhecimento": "Proibição do excesso e proibição da proteção deficiente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-08",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Não autoincriminação",
-  "subassunto": "Condução coercitiva",
-  "dificuldade": 5,
-  "raciocinio": "Quem pode calar não é levado à força. Quem deve falar pode ser.",
-  "enunciado": "O STF considerou incompatível com a Constituição a condução coercitiva do investigado para interrogatório, entendimento que, por decorrer da liberdade de locomoção, alcança também a testemunha que, regularmente intimada, não compareça sem motivo justificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está certa: não se pode levar o investigado ou o réu à força para ser interrogado (ADPFs 395 e 444). Ele tem direito ao silêncio e pode até faltar ao ato. A testemunha é diferente: ela tem o dever de depor. Se foi intimada e faltou sem motivo, pode ser conduzida (CPP, art. 218). Sem intimação anterior, a condução pode configurar abuso de autoridade.",
-  "pegadinha": "Estender à testemunha uma proteção que é de quem responde à acusação.",
-  "conhecimento": "ADPFs 395 e 444 (STF); CPP, art. 218; Lei 13.869/2019, art. 10.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-09",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Direito penal do fato",
-  "subassunto": "Punição pela condição do agente",
-  "dificuldade": 5,
-  "raciocinio": "Troque a pessoa e mantenha a conduta. Se a punição some, ela mirava a pessoa.",
-  "enunciado": "Por punir a condição pessoal do agente, e não propriamente um fato, o STF considerou não recepcionada pela Constituição a contravenção de posse não justificada de instrumento usual na prática de furto por pessoa já condenada ou conhecida como vadia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O direito penal pune o que a pessoa faz, não o que ela é ou foi. A antiga contravenção só valia para quem já tinha condenação ou era tido como vadio ou mendigo (Lei das Contravenções Penais, art. 25). O mesmo objeto, com outra pessoa, não seria infração. O STF afastou a regra por ferir a igualdade e a dignidade (RE 583.523).",
-  "pegadinha": "Supor que a posse de chave falsa por ex-condenado continua punível por essa contravenção.",
-  "conhecimento": "RE 583.523 (STF); princípio da exteriorização do fato.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-10",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Individualização da pena",
-  "subassunto": "Crimes hediondos e regime",
-  "dificuldade": 5,
-  "raciocinio": "Individualizar é decidir caso a caso. Regra automática de regime não combina com isso.",
-  "enunciado": "Com fundamento na individualização da pena, o STF declarou inconstitucional o regime integralmente fechado nos crimes hediondos, mas preservou a regra legal que, nesses crimes, impõe ao juiz a fixação do regime inicial fechado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF derrubou as duas regras. Primeiro, o regime integralmente fechado (HC 82.959). Depois, também a obrigação de começar sempre no fechado (HC 111.840). O motivo é o mesmo: o juiz precisa olhar o caso e a pessoa. Assim, mesmo em crime hediondo, o regime inicial deve ser fundamentado com base no caso concreto.",
-  "pegadinha": "Parar na primeira decisão e esquecer a segunda.",
-  "conhecimento": "CF, art. 5º, XLVI; HC 82.959 e HC 111.840 (STF).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-11",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Presunção de inocência",
-  "subassunto": "Execução da pena no Júri",
-  "dificuldade": 5,
-  "raciocinio": "Júri condenou: execução imediata, com qualquer pena.",
-  "enunciado": "Embora a presunção de inocência impeça, em regra, a execução da pena antes do trânsito em julgado, a soberania dos veredictos autoriza a imediata execução da condenação imposta pelo Tribunal do Júri, desde que a pena seja igual ou superior a quinze anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A regra geral está certa: a pena só começa depois do trânsito em julgado. O Júri é exceção, por causa da soberania dos veredictos. Mas o STF decidiu que a execução imediata vale para qualquer condenação do Júri, independentemente do total da pena (Tema 1.068). O limite de quinze anos estava no CPP (art. 492, I, “e”), e foi afastado pelo Tribunal.",
-  "pegadinha": "O número de quinze anos aparece no texto do CPP e parece correto a quem só leu a lei.",
-  "conhecimento": "CF, art. 5º, XXXVIII, “c”, e LVII; STF, Tema 1.068.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-01-12",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Vedação do bis in idem",
-  "subassunto": "Reincidência e maus antecedentes",
-  "dificuldade": 5,
-  "raciocinio": "Conte as condenações. Uma condenação, um uso. Duas condenações, dois usos.",
-  "enunciado": "A mesma condenação anterior não pode ser considerada, simultaneamente, circunstância judicial e agravante da reincidência, mas, havendo duas condenações definitivas distintas, o juiz pode valorar uma como maus antecedentes e a outra como reincidência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Usar o mesmo fato duas vezes contra o réu é proibido. Por isso, a Súmula 241 do STJ impede que uma só condenação aumente a pena como antecedente e como reincidência. Se são duas condenações diferentes, cada uma é usada uma única vez. Aí não há repetição, e os tribunais superiores aceitam a soma.",
-  "pegadinha": "Ver as duas valorações juntas e concluir que há repetição proibida.",
-  "conhecimento": "Súmula 241 do STJ; vedação do bis in idem.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-01",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no tempo",
-  "subassunto": "Crime continuado e lei mais grave",
-  "dificuldade": 5,
-  "raciocinio": "Olhe o último ato da série. A lei em vigor nessa data rege o conjunto.",
-  "enunciado": "Praticados cinco furtos em continuidade delitiva e entrando em vigor, entre o terceiro e o quarto, lei que agrave a pena do furto, a lei nova regerá todo o crime continuado, inclusive quanto às condutas anteriores à sua vigência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No crime continuado, vários crimes são tratados como um só para a aplicação da pena. Se a lei mais grave entra em vigor antes de acabar a série, ela vale para o conjunto (Súmula 711 do STF). Não há retroatividade proibida, porque o agente continuou a praticar crimes já sob a lei nova. A mesma regra vale para o crime permanente.",
-  "pegadinha": "Separar os furtos e aplicar a lei antiga aos três primeiros.",
-  "conhecimento": "Súmula 711 do STF; CP, art. 71.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-02",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no espaço",
-  "subassunto": "Genocídio praticado no exterior",
-  "dificuldade": 5,
-  "raciocinio": "Incondicionada quer dizer sem as condições do § 2º. O que está escrito na alínea continua valendo.",
-  "enunciado": "O genocídio praticado no estrangeiro sujeita-se à lei penal nacional, ainda que o agente tenha sido absolvido no exterior e qualquer que seja sua nacionalidade ou seu domicílio, por se tratar de hipótese de extraterritorialidade incondicionada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O genocídio é mesmo caso de extraterritorialidade incondicionada, e a absolvição no exterior não impede a punição aqui (CP, art. 7º, § 1º). Mas a lei limita quem é o agente: ele precisa ser nacional ou ter domicílio no País (art. 7º, I, “d”). Um estrangeiro que mora em outro lugar não entra nessa hipótese.",
-  "pegadinha": "Pensar que “incondicionada” dispensa os próprios requisitos da alínea.",
-  "conhecimento": "CP, art. 7º, I, “d”, e § 1º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-03",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no espaço",
-  "subassunto": "Crime contra o Presidente da República",
-  "dificuldade": 5,
-  "raciocinio": "Presidente: vida e liberdade. Entes públicos: patrimônio e fé pública.",
-  "enunciado": "Ficam sujeitos à lei penal nacional, ainda que o agente tenha sido absolvido no estrangeiro, os crimes cometidos fora do País contra a vida, a liberdade ou o patrimônio do Presidente da República, em razão do princípio da defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A hipótese incondicionada só protege a vida e a liberdade do Presidente da República (CP, art. 7º, I, “a”). O patrimônio do Presidente não está na lista. A palavra aparece na alínea seguinte, que trata do patrimônio e da fé pública da União e de outras entidades públicas (“b”). Um furto contra o Presidente no exterior segue as regras comuns.",
-  "pegadinha": "Juntar as alíneas “a” e “b” em uma só.",
-  "conhecimento": "CP, art. 7º, I, “a” e “b”, e § 1º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-04",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no tempo",
-  "subassunto": "Lei intermediária",
-  "dificuldade": 5,
-  "raciocinio": "Liste todas as leis do fato até a sentença e fique com a mais favorável.",
-  "enunciado": "Suprimida por lei posterior ao fato a causa de aumento do roubo com arma branca, o agente beneficia-se dessa lei, ainda que, antes da sentença, outra norma tenha restabelecido a majorante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Entre o fato e a sentença, passaram três leis. A do meio, chamada lei intermediária, é a mais favorável. Ela volta para alcançar o fato antigo (retroatividade) e continua a valer depois de revogada (ultra-atividade). A lei que trouxe o aumento de volta é mais grave e só atinge fatos novos (CF, art. 5º, XL; CP, art. 2º, parágrafo único).",
-  "pegadinha": "Comparar só a lei do dia do fato com a lei do dia da sentença.",
-  "conhecimento": "CF, art. 5º, XL; CP, art. 2º, parágrafo único; lei intermediária mais benéfica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-05",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Súmulas sobre lugar do crime",
-  "subassunto": "Competência no contrabando",
-  "dificuldade": 5,
-  "raciocinio": "Para saber quem julga, pergunte onde a carga foi parada.",
-  "enunciado": "Conforme entendimento sumulado do STJ, a competência para o processo e o julgamento do crime de contrabando define-se pela prevenção do juízo federal do lugar em que a mercadoria tenha ingressado no território nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Súmula 151 do STJ escolheu outro lugar: o da apreensão dos bens. Se a carga entrou pela fronteira e foi apreendida em uma rodovia a mil quilômetros dali, julga o juízo federal do local da apreensão. É uma solução prática, porque ali estão a carga, as testemunhas e os policiais. A regra vale para contrabando e para descaminho.",
-  "pegadinha": "O lugar da entrada parece lógico, porque é onde o crime costuma se consumar.",
-  "conhecimento": "Súmula 151 do STJ.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-06",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Súmulas sobre lugar do crime",
-  "subassunto": "Uso de passaporte falso",
-  "dificuldade": 5,
-  "raciocinio": "Crime de uso: procure onde usou, não onde fabricou.",
-  "enunciado": "Apresentado passaporte falso em aeroporto situado em comarca diversa daquela em que o documento foi produzido, a ação penal pelo uso será processada no juízo federal do lugar da apresentação, onde o delito se consumou.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Súmula 200 do STJ fixa a competência no juízo federal do lugar onde o uso do passaporte falso se consumou. E o uso se consuma quando o documento é apresentado. Pouco importa onde ele foi fabricado. A Justiça é federal porque o passaporte é documento da União e a fiscalização de fronteiras também.",
-  "pegadinha": "Escolher o lugar da falsificação, que é outro crime.",
-  "conhecimento": "Súmula 200 do STJ; CP, art. 304.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-07",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no espaço",
-  "subassunto": "Contravenção no exterior",
-  "dificuldade": 5,
-  "raciocinio": "Viu contravenção no exterior? Nem precisa conferir as condições: não se aplica.",
-  "enunciado": "A contravenção penal praticada por nacional no estrangeiro sujeita-se à lei do País, desde que o agente ingresse no território nacional, o fato seja punível no lugar da prática e estejam presentes as demais condições da extraterritorialidade condicionada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As condições citadas são as do art. 7º, § 2º, do Código Penal, mas elas só servem para crimes. Para as contravenções, há regra própria: a lei nacional só se aplica à contravenção praticada no território nacional (Lei das Contravenções Penais, art. 2º). Não existe extraterritorialidade de contravenção, nem com todas as condições presentes.",
-  "pegadinha": "A lista de condições está correta e desvia a atenção da palavra “contravenção”.",
-  "conhecimento": "Decreto-Lei 3.688/1941, art. 2º; CP, art. 7º, § 2º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-08",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lugar do crime",
-  "subassunto": "Crime plurilocal e crime à distância",
-  "dificuldade": 5,
-  "raciocinio": "Dois países: ubiquidade. Duas cidades: lugar do resultado, em regra.",
-  "enunciado": "Diferentemente do crime à distância, que se desenvolve em territórios de países diversos e atrai a teoria da ubiquidade, o crime plurilocal percorre comarcas do mesmo país, e sua competência se define, em regra, pelo lugar da consumação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São dois problemas diferentes. Quando a conduta ocorre em um país e o resultado em outro, pergunta-se qual lei se aplica: vale a ubiquidade (CP, art. 6º). Quando tudo ocorre no mesmo país, mas em cidades diferentes, pergunta-se qual juiz julga: em regra, o do lugar da consumação (CPP, art. 70). A jurisprudência admite exceção nos crimes contra a vida, pelo local da conduta.",
-  "pegadinha": "Usar a ubiquidade também para escolher a comarca.",
-  "conhecimento": "CP, art. 6º; CPP, art. 70.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-09",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no tempo",
-  "subassunto": "Mudança na lista de substâncias",
-  "dificuldade": 5,
-  "raciocinio": "A lista faz parte do crime. Saiu da lista, saiu do crime, mesmo que volte depois.",
-  "enunciado": "A exclusão, ainda que temporária, de substância da lista administrativa que complementa a Lei de Drogas descriminaliza o tráfico dessa substância praticado anteriormente, efeito que não se desfaz com sua posterior reinclusão na lista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime de tráfico depende de uma lista feita por órgão sanitário. Se a substância sai da lista, falta o complemento, e o fato deixa de ser crime. Isso beneficia quem já tinha agido antes (CP, art. 2º). O STF aplicou essa ideia a uma substância que ficou fora da lista por poucos dias (HC 94.397). A reinclusão é mais grave e vale só para o futuro.",
-  "pegadinha": "Achar que só a mudança da própria lei, e não da lista, pode gerar esse efeito.",
-  "conhecimento": "CP, art. 2º; HC 94.397 (STF).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-10",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no tempo",
-  "subassunto": "Lei temporária e lei excepcional",
-  "dificuldade": 5,
-  "raciocinio": "Temporária tem tempo marcado. Excepcional depende da exceção.",
-  "enunciado": "A lei temporária, que vigora enquanto perdurar a situação anormal que a motivou, e a lei excepcional, que traz prazo certo de vigência em seu texto, aplicam-se aos fatos praticados durante sua vigência, mesmo depois de revogadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A consequência está certa: as duas são ultra-ativas (CP, art. 3º). Os conceitos é que foram trocados. A lei temporária já nasce com data para acabar. A lei excepcional dura enquanto durar a situação anormal, como uma guerra ou uma calamidade. Sem a ultra-atividade, bastaria atrasar o processo para ninguém ser punido.",
-  "pegadinha": "O final correto esconde a troca feita no começo.",
-  "conhecimento": "CP, art. 3º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-11",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Lei penal no espaço",
-  "subassunto": "Crime contra a fé pública de autarquia",
-  "dificuldade": 5,
-  "raciocinio": "Interesse do Estado atacado lá fora: pune sem condição.",
-  "enunciado": "O estrangeiro que, fora do País, falsifica documento emitido por autarquia federal sujeita-se à lei penal nacional, ainda que tenha sido absolvido pelo mesmo fato no lugar da infração e não ingresse no território nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei protege, sem exigir condições, a fé pública da União, dos Estados, dos Municípios e das autarquias, entre outros (CP, art. 7º, I, “b”). Nesses casos, não importa se o agente é estrangeiro, se foi absolvido lá ou se entrou no País (§ 1º). As exigências de entrada no território e de não absolvição são da hipótese condicionada (§ 2º).",
-  "pegadinha": "Exigir condições que só existem para os crimes do inciso II.",
-  "conhecimento": "CP, art. 7º, I, “b”, e §§ 1º e 2º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-02-12",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Tempo do crime",
-  "subassunto": "Tempo do crime e início da prescrição",
-  "dificuldade": 5,
-  "raciocinio": "Idade e lei aplicável: dia da conduta. Prescrição: dia da consumação.",
-  "enunciado": "Considerado praticado o crime no momento da ação ou omissão, a prescrição da pretensão punitiva do homicídio começa a correr da data dos disparos, ainda que a vítima só venha a falecer meses depois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O tempo do crime é mesmo o da ação ou omissão (CP, art. 4º). Ele serve, por exemplo, para saber se o agente era maior de idade. Mas a prescrição tem regra própria: antes do trânsito em julgado, começa no dia em que o crime se consumou (art. 111, I). No homicídio, isso ocorre com a morte, e não com os disparos.",
-  "pegadinha": "Usar a regra do tempo do crime para todos os efeitos, inclusive a prescrição.",
-  "conhecimento": "CP, arts. 4º e 111, I.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-01",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo",
-  "subassunto": "Dolo direto de segundo grau",
-  "dificuldade": 5,
-  "raciocinio": "Efeito certo: segundo grau. Efeito apenas possível e aceito: eventual.",
-  "enunciado": "O agente que, para matar determinado passageiro, explode a aeronave em pleno voo, ciente da morte inevitável dos demais ocupantes, age com dolo direto também em relação a estes, ainda que não deseje essas mortes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Matar o passageiro escolhido é o objetivo: dolo direto de primeiro grau. As outras mortes são consequência certa do meio usado. Quem aceita um efeito que sabe ser inevitável age com dolo direto de segundo grau. Se o efeito fosse só possível, e o agente não se importasse com ele, seria dolo eventual.",
-  "pegadinha": "A frase “não deseje essas mortes” empurra para o dolo eventual.",
-  "conhecimento": "CP, art. 18, I; dolo direto de primeiro e de segundo grau.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-02",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo",
-  "subassunto": "Dolo geral ou erro sucessivo",
-  "dificuldade": 5,
-  "raciocinio": "Queria matar e matou, ainda que por outro caminho: doloso e consumado.",
-  "enunciado": "Supondo já ter matado a vítima a facadas, o agente lança o corpo em um rio para ocultá-lo, e ela morre por afogamento. Segundo a doutrina majoritária, ele responderá por tentativa de homicídio em concurso com homicídio culposo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "É o caso do dolo geral, também chamado de erro sucessivo. O agente queria matar e, com a soma dos seus atos, matou. O engano está só no momento e na causa exata da morte. Por isso, os dois atos são vistos como um só, e ele responde por um único homicídio doloso consumado.",
-  "pegadinha": "Separar os dois atos parece mais técnico, mas não é a solução que prevalece.",
-  "conhecimento": "Dolo geral (aberratio causae): um só homicídio doloso consumado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-03",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Conduta",
-  "subassunto": "Inconsciência e embriaguez voluntária",
-  "dificuldade": 5,
-  "raciocinio": "Sonambulismo: não há conduta. Embriaguez voluntária: responde.",
-  "enunciado": "O sonâmbulo que, durante o sono, lesiona outra pessoa não pratica fato típico, por ausência de conduta, solução diversa da aplicável a quem provoca a lesão em estado de embriaguez completa e voluntária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem consciência não existe vontade, e sem vontade não existe conduta. Por isso, o ato do sonâmbulo é atípico. Já quem bebe porque quer continua responsável, mesmo completamente embriagado (CP, art. 28, II). A lei olha para o momento em que a pessoa, ainda livre, decidiu beber.",
-  "pegadinha": "Tratar os dois como iguais, porque ambos estavam sem consciência na hora do fato.",
-  "conhecimento": "Causas de exclusão da conduta; CP, art. 28, II (actio libera in causa).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-04",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Culpa",
-  "subassunto": "Culpa concorrente da vítima",
-  "dificuldade": 5,
-  "raciocinio": "Culpa concorrente: pena-base. Culpa exclusiva da vítima: sem crime do agente.",
-  "enunciado": "No homicídio culposo, a culpa concorrente da vítima não exclui a responsabilidade penal do agente, mas impõe a redução da pena na terceira fase da dosimetria, como causa geral de diminuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Direito Penal não admite compensação de culpas, e o agente continua respondendo. A lei, porém, não prevê causa de diminuição para esse caso. O comportamento da vítima é uma das circunstâncias judiciais do art. 59 do CP, avaliadas na primeira fase, quando se fixa a pena-base. Só a culpa exclusiva da vítima afasta o crime do agente.",
-  "pegadinha": "O começo está certo, e o erro está na fase e na natureza da redução.",
-  "conhecimento": "CP, art. 59 (comportamento da vítima); não há compensação de culpas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-05",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Culpa",
-  "subassunto": "Excepcionalidade do crime culposo",
-  "dificuldade": 5,
-  "raciocinio": "Primeiro veja se existe a forma culposa. Só depois pense em qualificadora.",
-  "enunciado": "O condutor que, por negligência ao manobrar, destrói o portão de uma repartição pública não responde por crime de dano, qualificado ou simples, embora subsista a obrigação civil de reparar o prejuízo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 18, parágrafo único, do CP, só se pune a forma culposa quando a lei diz isso expressamente. O crime de dano (art. 163) não tem forma culposa. O fato de o bem ser público qualificaria o dano, mas só o doloso. Sobra a reparação do prejuízo na esfera civil.",
-  "pegadinha": "O bem público faz pensar em dano qualificado, mas a qualificadora não cria a forma culposa.",
-  "conhecimento": "CP, art. 18, parágrafo único, e art. 163, parágrafo único, III.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-06",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Tipicidade",
-  "subassunto": "Teoria indiciária (ratio cognoscendi)",
-  "dificuldade": 5,
-  "raciocinio": "Excludente de ilicitude: o fato é típico, mas permitido.",
-  "enunciado": "Pela teoria da ratio cognoscendi, adotada majoritariamente, a tipicidade constitui indício de ilicitude, razão pela qual a prova de que o agente atuou em legítima defesa torna atípica a conduta praticada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nessa teoria, o fato típico se presume ilícito até que se prove o contrário. Provada a legítima defesa, cai a ilicitude, mas o fato continua típico. Quem diz que a excludente torna o fato atípico é a teoria dos elementos negativos do tipo, que não foi adotada no País.",
-  "pegadinha": "A primeira parte é correta, e a troca aparece só no efeito final.",
-  "conhecimento": "Ratio cognoscendi: fato típico é indício de fato ilícito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-07",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Nexo causal",
-  "subassunto": "Concausa absolutamente independente",
-  "dificuldade": 5,
-  "raciocinio": "Tirou a conduta e o resultado continuou? Não há nexo: só tentativa.",
-  "enunciado": "Com intenção de matar, Ana ministra veneno a Bento, que, antes de a substância produzir efeito, morre em razão de disparo efetuado por terceiro, sem qualquer ajuste entre eles. Ana responderá por homicídio consumado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Faça o teste: retire a conduta de Ana e veja se a morte some. Não some, porque o tiro mataria do mesmo jeito. O disparo é causa absolutamente independente e quebra o nexo com o veneno. Ana responde pelo que fez com intenção de matar: tentativa de homicídio. Quem atirou responde pela morte.",
-  "pegadinha": "O veneno já estava no corpo, e isso dá a impressão de que Ana causou a morte.",
-  "conhecimento": "CP, art. 13, caput: causa é a ação ou omissão sem a qual o resultado não teria ocorrido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-08",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Nexo causal",
-  "subassunto": "Concausa preexistente relativamente independente",
-  "dificuldade": 5,
-  "raciocinio": "Relativamente independente: preexistente ou ao mesmo tempo, responde pelo resultado.",
-  "enunciado": "Com intenção de matar, o agente fere vítima que sabe ser hemofílica, e ela morre em razão da hemorragia agravada por essa condição. Há homicídio consumado, ainda que o ferimento, em pessoa saudável, não fosse letal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A hemofilia já existia, mas só matou porque houve a facada. É causa preexistente relativamente independente, e ela não quebra o nexo causal. Como o agente queria matar e conhecia a doença, responde pelo homicídio consumado. Apenas a causa posterior que, por si só, produz o resultado afasta a imputação.",
-  "pegadinha": "O ferimento não letal em pessoa saudável faz pensar em tentativa.",
-  "conhecimento": "CP, art. 13, caput e § 1º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-09",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Resultado",
-  "subassunto": "Crime formal e exaurimento",
-  "dificuldade": 5,
-  "raciocinio": "Exaurimento não consuma o crime, mas pode pesar na pena.",
-  "enunciado": "Na extorsão mediante sequestro, o pagamento do resgate é dispensável à consumação, que se dá com a privação da liberdade da vítima, mas pode ser considerado pelo juiz na fixação da pena-base.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime é formal: basta privar a pessoa da liberdade com o fim de obter vantagem (CP, art. 159). O recebimento do resgate vem depois e se chama exaurimento. Ele não muda o crime, mas pode pesar como consequência do crime no art. 59 do CP, na primeira fase da pena.",
-  "pegadinha": "Achar que o exaurimento, por vir depois da consumação, não tem nenhum efeito.",
-  "conhecimento": "CP, arts. 159 e 59.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-10",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Omissão",
-  "subassunto": "Omissão própria e imprópria",
-  "dificuldade": 5,
-  "raciocinio": "Garantidor responde pelo resultado. Pessoa comum responde pela omissão.",
-  "enunciado": "Quem, sem vínculo com a vítima nem participação na criação do perigo, deixa de socorrê-la, podendo fazê-lo sem risco pessoal, responde por omissão de socorro com a pena triplicada, e não por homicídio, caso sobrevenha a morte.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Só responde pelo resultado quem tinha o dever especial de impedi-lo, o garantidor do art. 13, § 2º, do CP. A pessoa comum tem apenas o dever geral de socorrer. Ela comete o crime do art. 135. Se da omissão resulta morte, a pena é triplicada, mas o crime continua o mesmo.",
-  "pegadinha": "A morte da vítima leva a pensar em homicídio por omissão.",
-  "conhecimento": "CP, art. 13, § 2º, e art. 135, parágrafo único.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-11",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Nexo causal",
-  "subassunto": "Imputação objetiva e diminuição do risco",
-  "dificuldade": 5,
-  "raciocinio": "Diminuiu o risco? O resultado não é imputado: fato atípico.",
-  "enunciado": "De acordo com a teoria da imputação objetiva, quem empurra o pedestre para livrá-lo de atropelamento iminente, causando-lhe escoriações, pratica lesão corporal típica, cuja ilicitude é afastada pelo estado de necessidade de terceiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para essa teoria, só se imputa o resultado a quem cria ou aumenta um risco proibido. Quem empurra o pedestre fez o contrário: diminuiu o risco. Assim, a lesão nem é atribuída a ele, e o fato é atípico. Não se chega a discutir a ilicitude.",
-  "pegadinha": "O estado de necessidade parece encaixar bem, mas a teoria resolve o caso antes, na tipicidade.",
-  "conhecimento": "Imputação objetiva: criação ou aumento de risco proibido que se realiza no resultado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-03-12",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Tipicidade",
-  "subassunto": "Tipicidade conglobante",
-  "dificuldade": 5,
-  "raciocinio": "Conglobante: atípico. Visão tradicional: típico, mas lícito.",
-  "enunciado": "Segundo a teoria da tipicidade conglobante, o oficial de justiça que, munido de mandado, apreende bem do devedor pratica fato típico, cuja ilicitude é excluída pelo estrito cumprimento do dever legal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Essa teoria olha o Direito como um conjunto. Se uma norma manda fazer, outra não pode proibir a mesma coisa. Para ela, a conduta imposta pela lei não contraria o ordenamento e já nasce atípica. A solução descrita no item é a da visão tradicional, que usa o art. 23, III, do CP.",
-  "pegadinha": "O item traz a resposta tradicional, que é correta em outra questão, e a atribui à teoria errada.",
-  "conhecimento": "Tipicidade conglobante: tipicidade legal + antinormatividade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-01",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Permanente e instantâneo de efeitos permanentes",
-  "dificuldade": 5,
-  "raciocinio": "O agente consegue fazer cessar? Permanente. Não consegue mais? Só efeito.",
-  "enunciado": "No crime permanente, a consumação se protrai no tempo por vontade do agente, o que autoriza a prisão em flagrante enquanto não cessar, ao passo que, no instantâneo de efeitos permanentes, só as consequências perduram, independentemente dessa vontade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No sequestro, o crime continua acontecendo enquanto a vítima está presa, e o autor pode encerrá-lo quando quiser. Por isso, cabe flagrante a qualquer momento (CPP, art. 303). No homicídio, a consumação ocorre em um instante. O efeito dura para sempre, mas o crime já acabou.",
-  "pegadinha": "O que dura no tempo: a consumação ou só o efeito dela?",
-  "conhecimento": "CPP, art. 303; crime permanente e crime instantâneo de efeitos permanentes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-02",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Crime de mão própria",
-  "dificuldade": 5,
-  "raciocinio": "Mão própria: sem autor mediato, mas com partícipe.",
-  "enunciado": "Os crimes de mão própria, como o falso testemunho, exigem atuação pessoal do agente e, por essa razão, não admitem autoria mediata nem participação de terceiro por induzimento ou instigação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na mão própria, só a pessoa indicada na lei pode executar o crime. Por isso, ninguém o pratica usando outra pessoa como instrumento, e a autoria mediata é afastada. A participação, porém, é possível. Quem convence a testemunha a mentir não depõe no lugar dela, mas contribui para o crime.",
-  "pegadinha": "A impossibilidade de executar o crime por outra pessoa não impede de ajudar ou instigar.",
-  "conhecimento": "CP, arts. 29 e 342; crime de mão própria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-03",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Crime próprio e comunicação da elementar",
-  "dificuldade": 5,
-  "raciocinio": "Condição pessoal é elementar, e o comparsa sabia dela? Então se comunica.",
-  "enunciado": "O particular que, ciente da condição funcional do comparsa, auxilia servidor a apropriar-se de bem recebido em razão do cargo responde por peculato, por se comunicar a circunstância pessoal que integra o tipo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O peculato é crime próprio: exige funcionário público como autor. Em regra, as condições pessoais não passam de um agente para o outro. A exceção está no art. 30 do CP: passam quando são elementares do crime. Ser funcionário é elementar do peculato e, como o particular sabia disso, responde pelo mesmo crime.",
-  "pegadinha": "Concluir que o particular responde só por apropriação indébita, por não ser servidor.",
-  "conhecimento": "CP, arts. 30 e 312.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-04",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Crime habitual",
-  "dificuldade": 5,
-  "raciocinio": "Habitual: sem repetição, não há crime.",
-  "enunciado": "O exercício ilegal da medicina, por ser crime habitual, consuma-se com a prática de um único ato privativo da profissão, desde que demonstrada a intenção do agente de reiterar a conduta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No crime habitual, um ato isolado não é crime. É a repetição que forma a conduta proibida e mostra o modo de vida do agente. A intenção de repetir não substitui a repetição real. Por isso, a doutrina majoritária também não admite tentativa nesse tipo de crime.",
-  "pegadinha": "A intenção de reiterar soa convincente, mas o que a lei pune é a reiteração.",
-  "conhecimento": "CP, art. 282; crime habitual.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-05",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Tipo misto alternativo",
-  "dificuldade": 5,
-  "raciocinio": "Vários verbos, mesmo objeto, mesmo contexto: um crime só.",
-  "enunciado": "Quem adquire, transporta e guarda a mesma droga para fins de tráfico, em um só contexto, comete crime único, embora a lei descreva cada uma dessas condutas como suficiente para a consumação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 33 da Lei 11.343/2006 traz vários verbos. Basta um para haver crime. Se a pessoa realiza mais de um com a mesma droga e na mesma situação, não responde várias vezes: é o princípio da alternatividade. Seria diferente com drogas distintas, em momentos separados.",
-  "pegadinha": "Somar um crime para cada verbo praticado.",
-  "conhecimento": "Lei 11.343/2006, art. 33; crime de ação múltipla.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-06",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Crime progressivo e progressão criminosa",
-  "dificuldade": 5,
-  "raciocinio": "Queria o mais grave desde o início? Crime progressivo. Mudou de ideia? Progressão.",
-  "enunciado": "No crime progressivo, o agente pretende inicialmente o resultado menos grave e, depois de alcançá-lo, decide prosseguir para o mais grave, respondendo apenas por este, em razão do princípio da consunção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O item descreve a progressão criminosa, em que o plano muda no meio do caminho. No crime progressivo, o agente quer o resultado mais grave desde o começo e passa pelo menor porque é necessário, como ferir para matar. Nos dois casos, responde só pelo crime mais grave.",
-  "pegadinha": "O efeito final é igual nas duas figuras. O que muda é a vontade no começo.",
-  "conhecimento": "Crime progressivo e progressão criminosa; princípio da consunção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-07",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Menor potencial ofensivo",
-  "dificuldade": 5,
-  "raciocinio": "Vítima criança ou adolescente: fora da Lei 9.099, em qualquer contexto.",
-  "enunciado": "São de menor potencial ofensivo os crimes com pena máxima não superior a dois anos, cumulada ou não com multa, inclusive os praticados contra criança ou adolescente, salvo se cometidos em contexto de violência doméstica e familiar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite de dois anos está correto (Lei 9.099/1995, art. 61). O erro está na parte final. Desde 2022, o ECA afasta a Lei 9.099 nos crimes cometidos contra criança e adolescente, seja qual for a pena (art. 226, § 1º). Não é preciso haver violência doméstica.",
-  "pegadinha": "A ressalva da violência doméstica lembra a Lei Maria da Penha, mas a regra do ECA é mais ampla.",
-  "conhecimento": "Lei 9.099/1995, art. 61; ECA, art. 226, § 1º; Lei 11.340/2006, art. 41.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-08",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Sujeitos do crime",
-  "subassunto": "Pessoa jurídica e crime ambiental",
-  "dificuldade": 5,
-  "raciocinio": "Crime ambiental: a empresa pode responder sozinha.",
-  "enunciado": "A responsabilização penal da pessoa jurídica por crime ambiental prescinde da persecução simultânea da pessoa física que, em tese, teria agido em seu nome, conforme entendimento firmado pelo STF.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Constituição prevê a punição penal da empresa por crime ambiental e não a condiciona à punição de uma pessoa física (art. 225, § 3º). Por isso, o STF abandonou a chamada dupla imputação. A empresa pode ser processada sozinha, mesmo que não se identifique o responsável interno.",
-  "pegadinha": "A tese antiga, que exigia processar as duas juntas, ainda aparece em provas.",
-  "conhecimento": "CF, art. 225, § 3º; Lei 9.605/1998, art. 3º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-09",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Objeto do crime",
-  "subassunto": "Objeto jurídico e objeto material",
-  "dificuldade": 5,
-  "raciocinio": "Bem protegido existe sempre. Alvo físico, nem sempre.",
-  "enunciado": "Todo crime possui objeto jurídico e objeto material, sendo este a pessoa ou a coisa sobre a qual recai a conduta, e aquele o bem ou interesse tutelado pela norma penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas definições estão corretas. O erro está em “todo crime possui” os dois. O objeto jurídico existe sempre, porque a norma sempre protege algum bem. O objeto material pode faltar, como no falso testemunho e no ato obsceno, em que a conduta não recai sobre pessoa ou coisa determinada.",
-  "pegadinha": "As definições certas distraem da afirmação errada no começo da frase.",
-  "conhecimento": "Objeto jurídico (bem protegido) e objeto material (alvo físico da conduta).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-10",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Perigo abstrato e porte de arma",
-  "dificuldade": 5,
-  "raciocinio": "Desmuniciada: crime. Totalmente inapta, com laudo: fato atípico.",
-  "enunciado": "O porte ilegal de arma de fogo é crime de perigo abstrato, razão pela qual se configura ainda que ela esteja desmuniciada, mas a conduta é atípica se a perícia atesta sua total ineficácia para efetuar disparos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No perigo abstrato, a lei já presume o risco. Não é preciso provar que alguém ficou em perigo, e a falta de munição não afasta o crime. Só que o objeto precisa ser uma arma. Se a perícia prova que ela não dispara de jeito nenhum, o meio é absolutamente ineficaz, e o fato é atípico. É o entendimento do STJ.",
-  "pegadinha": "Confundir arma sem munição, que é crime, com arma totalmente inapta, que não é.",
-  "conhecimento": "Lei 10.826/2003, art. 14; perigo abstrato; CP, art. 17.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-11",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos crimes",
-  "subassunto": "Crime plurissubjetivo",
-  "dificuldade": 5,
-  "raciocinio": "Para contar o grupo, o que vale é o número de pessoas, não a idade delas.",
-  "enunciado": "Na associação criminosa, crime plurissubjetivo de condutas paralelas, a participação de adolescente é computada para atingir o número mínimo de integrantes e, além disso, constitui causa de aumento de pena.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime do art. 288 do CP exige três ou mais pessoas unidas com o mesmo fim. Por isso, é de concurso necessário, com condutas paralelas. O adolescente não responde penalmente, mas é contado no grupo. O parágrafo único ainda aumenta a pena até a metade quando participa criança ou adolescente.",
-  "pegadinha": "Achar que o inimputável não conta para o número mínimo.",
-  "conhecimento": "CP, art. 288, caput e parágrafo único.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x03-12",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Infração penal",
-  "subassunto": "Crime e contravenção",
-  "dificuldade": 5,
-  "raciocinio": "Contravenção: sem tentativa punível e sem extraterritorialidade.",
-  "enunciado": "A contravenção penal distingue-se do crime, entre outros aspectos, por não ser punível a tentativa e por admitir a aplicação da lei penal nacional a fatos ocorridos no exterior, nas mesmas hipóteses previstas para os crimes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A tentativa de contravenção realmente não é punida (Decreto-Lei 3.688/1941, art. 4º). Já a segunda parte inverte a regra. Para as contravenções, a lei nacional só vale para fatos praticados no território do País (art. 2º). A extraterritorialidade do art. 7º do CP alcança apenas crimes.",
-  "pegadinha": "A primeira diferença é verdadeira e dá confiança para aceitar a segunda.",
-  "conhecimento": "Decreto-Lei 3.688/1941, arts. 2º e 4º; CP, art. 7º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-01",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Conduta",
-  "subassunto": "Ato reflexo e ação em curto-circuito",
-  "dificuldade": 5,
-  "raciocinio": "Havia algum comando da vontade? Se havia, há conduta.",
-  "enunciado": "A lesão provocada por convulsão epiléptica imprevisível não decorre de conduta penalmente relevante, ao contrário da causada por quem, em explosão emocional repentina, golpeia outra pessoa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na convulsão, o corpo se move sem nenhum comando da vontade: é ato reflexo, e não há conduta. Na explosão emocional, a reação é muito rápida, mas ainda existe vontade. A doutrina a chama de ação em curto-circuito, e ela é conduta. Lembre que a emoção não exclui a imputabilidade (CP, art. 28, I).",
-  "pegadinha": "Rapidez não é falta de vontade.",
-  "conhecimento": "Ato reflexo exclui a conduta; ação em curto-circuito não exclui.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-02",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Tipicidade",
-  "subassunto": "Adequação típica mediata",
-  "dificuldade": 5,
-  "raciocinio": "Precisou de um artigo da Parte Geral para encaixar? Adequação mediata.",
-  "enunciado": "A punição de quem empresta a arma ciente de que será usada em homicídio depende de norma de extensão da Parte Geral, porque a conduta do partícipe não se amolda diretamente à descrição do tipo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 121 do CP pune quem mata. Quem só empresta a arma não mata, e seu ato não se encaixa direto nesse artigo. A ligação é feita pelo art. 29, que pune quem concorre para o crime. Isso se chama adequação típica mediata. Na tentativa, a ponte é o art. 14, II. Na omissão do garantidor, é o art. 13, § 2º.",
-  "pegadinha": "Supor que o partícipe realiza o tipo penal por conta própria.",
-  "conhecimento": "CP, arts. 13, § 2º, 14, II, e 29 (normas de extensão).",
   "origem": "inedita"
  }
 ];

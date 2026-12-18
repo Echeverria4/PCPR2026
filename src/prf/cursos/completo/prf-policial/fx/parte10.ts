@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-especial-10-1-11",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "pessoa jurídica sem pessoa física",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a responsabilidade da pessoa jurídica é autônoma.",
+  "enunciado": "A pessoa jurídica pode ser condenada por crime ambiental mesmo que nenhuma pessoa física seja identificada ou processada pelo mesmo fato, segundo o entendimento atual do STF e do STJ.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os tribunais superiores afastaram a chamada dupla imputação. A responsabilidade penal da empresa por crime ambiental independe da responsabilização da pessoa física que agiu em seu nome.",
+  "pegadinha": "Exigir que uma pessoa física seja processada junto com a empresa.",
+  "conhecimento": "Crime ambiental: a empresa pode ser processada sozinha, sem dupla imputação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-12",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "prazo da proibição de contratar",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pena é de pessoa física ou jurídica.",
+  "enunciado": "A proibição de a pessoa jurídica contratar com o Poder Público e dele obter subsídios, subvenções ou doações, imposta por crime ambiental, não pode exceder cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a pessoa jurídica, o art. 22, § 3º, fixa o limite de dez anos. O prazo de cinco anos é o da interdição de direitos da pessoa física nos crimes dolosos (art. 10).",
+  "pegadinha": "Aplicar à empresa o prazo de 5 anos da pessoa física.",
+  "conhecimento": "Empresa: proibição de contratar com o Poder Público por até 10 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-13",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "atenuantes ambientais",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as atenuantes próprias da lei ambiental.",
+  "enunciado": "O baixo grau de instrução ou escolaridade do agente e a comunicação prévia, por ele, do perigo iminente de degradação ambiental são circunstâncias que atenuam a pena do crime ambiental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas estão no art. 14 da Lei nº 9.605/1998, ao lado do arrependimento com reparação espontânea do dano e da colaboração com os agentes de vigilância e controle ambiental.",
+  "pegadinha": "Achar que a baixa escolaridade não interfere na pena.",
+  "conhecimento": "Art. 14: baixa instrução, reparação espontânea, aviso prévio do perigo e colaboração atenuam a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-14",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "reincidência ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza do crime anterior.",
+  "enunciado": "Na Lei nº 9.605/1998, a reincidência agrava a pena do crime ambiental qualquer que seja a natureza do crime anterior praticado pelo agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15, I, fala em reincidência nos crimes de natureza ambiental. Para agravar a pena com base nessa lei, o crime anterior também precisa ser ambiental.",
+  "pegadinha": "Aplicar a reincidência genérica do Código Penal.",
+  "conhecimento": "Agravante do art. 15: reincidência específica em crime ambiental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-15",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "sursis processual sem reparação completa",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei ambiental insiste na reparação antes de punir.",
+  "enunciado": "Na suspensão condicional do processo por crime ambiental, se o laudo mostrar que a reparação do dano não foi completa, o juiz deve revogar o benefício e retomar a ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 28 manda prorrogar a suspensão até o prazo máximo, acrescido de mais um ano, com suspensão da prescrição. A extinção da punibilidade depende de laudo de reparação do dano.",
+  "pegadinha": "Achar que a reparação incompleta revoga o benefício.",
+  "conhecimento": "Reparação incompleta: prorroga a suspensão (máximo + 1 ano), sem revogação automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-16",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "exportação de couro em bruto",
+  "dificuldade": 5,
+  "raciocinio": "Ver o animal (anfíbio ou réptil) e o estado do couro (em bruto).",
+  "enunciado": "Quem exporta, sem autorização, couros em bruto de jacaré responde pelo crime específico de exportação de peles de anfíbios e répteis, punido com reclusão, pena mais grave que a da caça sem permissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 30 pune a exportação de peles e couros de anfíbios e répteis em bruto com reclusão de um a três anos e multa. A caça sem permissão (art. 29) tem detenção de seis meses a um ano.",
+  "pegadinha": "Enquadrar a exportação como simples crime de caça.",
+  "conhecimento": "Art. 30: couro em bruto de anfíbio ou réptil exportado sem autorização, reclusão de 1 a 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-17",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "experiência cruel com fins científicos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se existia recurso alternativo.",
+  "enunciado": "O pesquisador que realiza experiência dolorosa em animal vivo para fins científicos não comete crime, ainda que existam recursos alternativos, pois a finalidade científica afasta a tipicidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 32, § 1º, pune quem realiza experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, quando existirem recursos alternativos.",
+  "pegadinha": "Achar que a finalidade científica sempre exclui o crime.",
+  "conhecimento": "Experiência cruel em animal vivo: crime se havia alternativa, mesmo com fim científico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-18",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "destruição de ninho",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o abrigo do animal também é protegido.",
+  "enunciado": "Quem destrói ninho de ave silvestre sem licença responde pelas mesmas penas de quem caça o animal, mesmo que não chegue a tocar em nenhuma ave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, § 1º, II, dá as mesmas penas da caça a quem modifica, danifica ou destrói ninho, abrigo ou criadouro natural. A proteção alcança o lugar onde o animal vive.",
+  "pegadinha": "Exigir que algum animal seja morto ou capturado.",
+  "conhecimento": "Destruir ninho ou abrigo natural: mesma pena da caça (art. 29, § 1º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-19",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "morte de peixes por efluentes",
+  "dificuldade": 5,
+  "raciocinio": "Ler a pena até o fim e ver os conectivos ou e e.",
+  "enunciado": "O lançamento de efluentes que provoca a morte de peixes em um rio configura crime contra a fauna punido apenas com detenção, sem possibilidade de aplicação isolada da multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 33 pune quem provoca o perecimento da fauna aquática por efluentes com detenção de um a três anos, ou multa, ou ambas. A multa pode ser aplicada sozinha.",
+  "pegadinha": "Ignorar o ou multa da pena alternativa.",
+  "conhecimento": "Art. 33: detenção de 1 a 3 anos, ou multa, ou ambas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-20",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "prazo do Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a Lei de Drogas tem rito próprio.",
+  "enunciado": "Recebido o inquérito por tráfico de drogas, o Ministério Público tem 10 dias para requerer o arquivamento, requisitar diligências ou oferecer denúncia, na qual pode arrolar até cinco testemunhas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 54 da Lei nº 11.343/2006. O prazo é de 10 dias, e a denúncia pode trazer até cinco testemunhas e outras provas.",
+  "pegadinha": "Aplicar os prazos do CPP comum.",
+  "conhecimento": "Art. 54: MP tem 10 dias; até 5 testemunhas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-21",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "defesa prévia",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, na Lei de Drogas, o acusado é notificado e se defende antes do recebimento.",
+  "enunciado": "Na Lei de Drogas, oferecida a denúncia, o acusado é notificado para apresentar defesa prévia, por escrito, no prazo de 15 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 55 manda notificar o acusado para a defesa prévia escrita em 10 dias. A defesa vem antes de o juiz receber a denúncia.",
+  "pegadinha": "Trocar 10 por 15 dias.",
+  "conhecimento": "Defesa prévia na Lei de Drogas: 10 dias, antes do recebimento da denúncia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-22",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "afastamento do servidor",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento: recebimento da denúncia.",
+  "enunciado": "Recebida a denúncia por tráfico praticado por servidor público, o juiz pode decretar o afastamento cautelar do denunciado de suas atividades, comunicando o fato ao órgão em que ele trabalha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 56, § 1º, permite esse afastamento cautelar quando o crime é de tráfico e o acusado é funcionário público. O órgão do servidor é comunicado.",
+  "pegadinha": "Achar que o afastamento depende de condenação definitiva.",
+  "conhecimento": "Tráfico por servidor: afastamento cautelar possível ao receber a denúncia (art. 56, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-23",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "prazo da audiência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve avaliação de dependência.",
+  "enunciado": "A audiência de instrução e julgamento deve ocorrer em até 30 dias após o recebimento da denúncia, prazo mantido mesmo quando determinada avaliação para atestar dependência de drogas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 56, § 2º, fixa 30 dias, mas o prazo passa para 90 dias quando o juiz determina a avaliação para atestar dependência de drogas.",
+  "pegadinha": "Ignorar a exceção do exame de dependência.",
+  "conhecimento": "Audiência: 30 dias; 90 dias se houver exame de dependência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-24",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "destruição de plantações",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei quer rapidez e preserva só a amostra.",
+  "enunciado": "As plantações ilícitas devem ser imediatamente destruídas pelo delegado de polícia, que recolhe amostra para perícia; se usada a queimada, dispensa-se a autorização prévia do órgão ambiental competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 manda o delegado destruir na hora as plantações, guardar amostra para exame e lavrar auto do local. Com queimada, seguem-se as cautelas ambientais, mas sem autorização prévia do órgão ambiental.",
+  "pegadinha": "Exigir ordem judicial ou licença ambiental antes da destruição.",
+  "conhecimento": "Plantação ilícita: destruição imediata pelo delegado, com amostra; queimada sem autorização prévia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-01",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Uso pessoal e tratamento na Lei de Drogas",
+  "subassunto": "prescrição das medidas do art. 28",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a Lei de Drogas fixa prescrição própria para o art. 28.",
+  "enunciado": "Aplicada a um usuário a medida de prestação de serviços à comunidade pelo porte de droga para consumo pessoal, a execução dessa medida prescreve em três anos, mesmo prazo do menor limite previsto no Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 30 da Lei nº 11.343/2006 tem prazo próprio: a imposição e a execução das medidas do art. 28 prescrevem em dois anos. A regra geral do Código Penal não se aplica aqui.",
+  "pegadinha": "Trocar o prazo especial de 2 anos pelo menor prazo do Código Penal.",
+  "conhecimento": "Usuário: imposição e execução das medidas prescrevem em 2 anos (art. 30).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-02",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Uso pessoal e tratamento na Lei de Drogas",
+  "subassunto": "cultivo para consumo próprio",
+  "dificuldade": 5,
+  "raciocinio": "Ver a finalidade (consumo próprio) e a quantidade (pequena).",
+  "enunciado": "Quem cultiva em casa poucas plantas para preparar pequena quantidade de droga destinada ao próprio consumo recebe as mesmas medidas previstas para quem porta droga para uso pessoal, sem pena de prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28, § 1º, da Lei nº 11.343/2006 manda aplicar ao cultivo para consumo próprio, em pequena quantidade, as mesmas medidas do usuário: advertência, serviços à comunidade e curso educativo.",
+  "pegadinha": "Achar que todo cultivo de planta proibida é tráfico.",
+  "conhecimento": "Semear, cultivar ou colher pequena quantidade para uso próprio: mesmas medidas do usuário (art. 28, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-03",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Uso pessoal e tratamento na Lei de Drogas",
+  "subassunto": "condenação anterior pelo art. 28 e reincidência",
+  "dificuldade": 5,
+  "raciocinio": "Separar a reincidência no próprio art. 28 (§ 4º) da reincidência geral.",
+  "enunciado": "Um homem já condenado pelo porte de droga para consumo próprio foi depois condenado por furto. Para o STJ, a condenação anterior pelo art. 28 não serve para torná-lo reincidente no crime de furto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ (HC 453.437) entende que a condenação pelo art. 28 não gera reincidência, já que o fato não é punido com prisão. O aumento para 10 meses do § 4º vale só para quem repete o próprio art. 28.",
+  "pegadinha": "Usar a condenação de usuário para agravar a pena de crime posterior.",
+  "conhecimento": "Condenação anterior pelo art. 28 não gera reincidência em outro crime (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-04",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "pedir para ver não é reter",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o documento ficou ou não com quem o pediu.",
+  "enunciado": "O caixa de uma loja que pede a carteira de identidade do cliente que paga com cartão, confere a foto e devolve o documento logo em seguida não pratica a contravenção da Lei nº 5.553/1968.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei proíbe reter documento de identificação, não pedir para vê-lo. Conferir o documento e devolvê-lo na hora é conduta lícita.",
+  "pegadinha": "Confundir a exigência de mostrar o documento com a retenção.",
+  "conhecimento": "Proibido é reter o documento, não exigir que seja mostrado (Lei 5.553/1968).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-05",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "certificado de reservista retido por uma semana",
+  "dificuldade": 5,
+  "raciocinio": "Contar os dias de retenção e ver se havia ordem judicial.",
+  "enunciado": "Uma empresa exigiu o certificado de reservista de um candidato a emprego e ficou com ele por sete dias, sem ordem judicial. Houve a contravenção, ainda que o documento tenha sido devolvido intacto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem exige o documento tem até cinco dias para extrair os dados e deve devolvê-lo em seguida. Passado esse prazo, só ordem judicial permite a retenção (art. 2º, § 1º). O comprovante de quitação militar está protegido.",
+  "pegadinha": "Achar que devolver o documento intacto afasta a contravenção.",
+  "conhecimento": "Exigido o documento: até 5 dias para tirar os dados; depois, só com ordem judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-06",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "passaporte guardado pelo empregador",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o papel retido identifica a pessoa.",
+  "enunciado": "O empregador que guarda o passaporte do empregado como garantia de que ele não deixará o serviço pratica a contravenção, embora o passaporte não esteja citado na lista de documentos da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista da Lei nº 5.553/1968 traz só exemplos (usa a palavra inclusive). Qualquer documento de identificação pessoal está protegido, como o passaporte e a CNH.",
+  "pegadinha": "Tratar como taxativa a lista de documentos da lei.",
+  "conhecimento": "A lista de documentos da Lei 5.553 é exemplificativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-07",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "ordem judicial e prazo de cinco dias",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a exceção expressa da ordem judicial.",
+  "enunciado": "Nem mesmo a ordem judicial autoriza a retenção de documento de identificação pessoal por mais de cinco dias, pois a lei protege o direito do titular de ter sempre consigo a própria identidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, da Lei nº 5.553/1968 diz o contrário: além do prazo de cinco dias, a retenção é possível, mas somente por ordem judicial.",
+  "pegadinha": "Achar que o limite de cinco dias vale até para o juiz.",
+  "conhecimento": "Depois de 5 dias, só ordem judicial autoriza reter o documento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-08",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "identidade de estrangeiro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os exemplos que a própria lei dá.",
+  "enunciado": "O hotel que fica com a carteira de identidade de estrangeiro de um hóspede até o fim da estadia não pratica a contravenção, porque a Lei nº 5.553/1968 protege apenas documentos de nacionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A própria lei cita a carteira de identidade de estrangeiro e o comprovante de naturalização entre os documentos que não podem ser retidos. Reter esse documento é contravenção.",
+  "pegadinha": "Supor que a proteção vale só para o documento de nacional.",
+  "conhecimento": "A lei protege também a carteira de identidade de estrangeiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-09",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "natureza e pena da retenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei fala em contravenção e qual a espécie de prisão.",
+  "enunciado": "Reter documento de identificação pessoal além do prazo legal é crime punido com detenção de um a três meses, sendo admitida, conforme o caso, a substituição da pena por multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reter documento é contravenção penal, não crime. A pena do art. 3º é de prisão simples, de um a três meses, ou multa, como penas alternativas previstas na própria lei.",
+  "pegadinha": "Chamar de crime e trocar prisão simples por detenção.",
+  "conhecimento": "Reter documento: contravenção, prisão simples de 1 a 3 meses ou multa (art. 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-10",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "desistência de quem iria celebrar o acordo",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem desistiu e se o colaborador agiu de boa-fé.",
+  "enunciado": "Se o delegado desiste de celebrar o acordo de colaboração depois de receber informações dadas de boa-fé pelo investigado, essas informações não podem ser usadas para nenhuma finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º-B, § 6º, da Lei nº 12.850/2013 proíbe que o celebrante que desistiu use, para qualquer fim, as informações ou provas apresentadas de boa-fé pelo colaborador.",
+  "pegadinha": "Achar que a autoridade pode aproveitar o que ouviu, mesmo sem acordo.",
+  "conhecimento": "Desistência do celebrante: informações de boa-fé não podem ser usadas para nenhum fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-11",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "perdão judicial pedido pelo delegado",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem pode pedir e em que fase.",
+  "enunciado": "No inquérito, ouvido o Ministério Público, o delegado pode pedir ao juiz o perdão judicial ao colaborador, considerando a relevância da colaboração, ainda que o benefício não estivesse na proposta inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 2º, da Lei nº 12.850/2013 permite ao MP, a qualquer tempo, e ao delegado, no inquérito e ouvido o MP, pedir o perdão judicial, mesmo sem previsão na proposta.",
+  "pegadinha": "Achar que só o MP pode pedir o perdão ou que ele precisa estar na proposta.",
+  "conhecimento": "Perdão judicial: MP a qualquer tempo; delegado no inquérito, ouvido o MP (art. 4º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-12",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "cláusula sobre regime inicial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o controle de legalidade feito na homologação.",
+  "enunciado": "É válida a cláusula do acordo de colaboração que fixa o regime aberto para o início do cumprimento da pena, ainda que a pena aplicada exija outro regime pelas regras do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 7º, II, da Lei nº 12.850/2013 diz que são nulas as cláusulas que violem o critério de definição do regime inicial e as regras de progressão fora do § 5º.",
+  "pegadinha": "Achar que o acordo pode criar regime inicial livremente.",
+  "conhecimento": "São nulas as cláusulas que mudam as regras do regime inicial (art. 4º, § 7º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-13",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "alegações finais do delatado",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o delatado precisa conhecer a acusação para se defender.",
+  "enunciado": "Em ação penal com réu colaborador e réu delatado, as alegações finais devem ser apresentadas em prazo comum, para evitar que um réu tenha vantagem processual sobre o outro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 10-A, da Lei nº 12.850/2013 garante ao delatado o direito de se manifestar depois do colaborador em todas as fases do processo. O prazo comum fere essa regra.",
+  "pegadinha": "Achar que a igualdade entre réus exige prazo comum.",
+  "conhecimento": "O delatado sempre fala depois do delator (art. 4º, § 10-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-14",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "termo de confidencialidade e investigação",
+  "dificuldade": 5,
+  "raciocinio": "Separar os efeitos do termo dos efeitos da suspensão do § 3º do art. 4º.",
+  "enunciado": "Assinado o Termo de Confidencialidade para seguir com as negociações, a investigação sobre os fatos fica suspensa até a homologação ou a recusa do acordo de colaboração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A assinatura do termo impede que a proposta seja negada sem justa causa, mas não suspende a investigação, que segue normalmente (art. 3º-B, §§ 2º e 3º, da Lei nº 12.850/2013).",
+  "pegadinha": "Confundir a negociação com uma pausa da investigação.",
+  "conhecimento": "Termo de Confidencialidade não suspende a investigação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-15",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos: vedações e execução da pena",
+  "subassunto": "reincidente só em crime comum",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o crime anterior também era hediondo ou equiparado.",
+  "enunciado": "O condenado por crime hediondo sem resultado morte, que é reincidente apenas por um furto anterior, progride de regime pelo percentual previsto para o primário em crime hediondo, e não pelo do reincidente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ (Tema 1.084), os percentuais de reincidente da LEP valem para quem é reincidente em crime hediondo ou equiparado. A reincidência só em crime comum leva ao percentual do primário.",
+  "pegadinha": "Aplicar o percentual de reincidente a qualquer reincidência.",
+  "conhecimento": "Reincidente só em crime comum segue o percentual do primário (STJ, Tema 1.084).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-16",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos: vedações e execução da pena",
+  "subassunto": "tráfico privilegiado e progressão",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve a causa de diminuição do art. 33, § 4º.",
+  "enunciado": "O condenado por tráfico de drogas com a causa de diminuição do tráfico privilegiado progride de regime pelos mesmos percentuais exigidos dos condenados por crimes equiparados a hediondos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, § 5º, da LEP diz que o tráfico privilegiado não é hediondo nem equiparado. Por isso segue os percentuais comuns de progressão.",
+  "pegadinha": "Tratar todo tráfico como equiparado a hediondo.",
+  "conhecimento": "Tráfico privilegiado não é hediondo: percentuais comuns (art. 112, § 5º, LEP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-01",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "cegonha dentro de todos os limites",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as quatro medidas, uma a uma.",
+  "enunciado": "Uma combinação articulada para transporte de automóveis com 22,00 m de comprimento, 17,00 m entre os eixos extremos, 2,60 m de largura e 4,65 m de altura circula regularmente sem autorização especial de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Até 4,70 m de altura, a cegonha não precisa de autorização especial, desde que respeite a largura e o comprimento da resolução. Ela tem menos de 23,00 m, menos de 18,00 m entre os eixos extremos e a largura exata de 2,60 m. Tudo está dentro do permitido.",
+  "pegadinha": "Aplicar à cegonha a altura geral de 4,40 m.",
+  "conhecimento": "Cegonha de até 4,70 m de altura, com largura e comprimento nos limites, dispensa AET (Res. 735/2018).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-02",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "eixos extremos no veículo com reboque",
+  "dificuldade": 5,
+  "raciocinio": "Ver a que tipo de veículo a condição se refere.",
+  "enunciado": "Na combinação para transporte de veículos formada por caminhão e reboque, o comprimento de até 23,00 m está condicionado, como no veículo articulado, à distância máxima de 18,00 m entre os eixos extremos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 18,00 m entre os eixos extremos foi escrito para o veículo articulado. Para o veículo com reboque, a resolução fixa só o comprimento total de até 23,00 m. O item estendeu a condição a quem não a tem.",
+  "pegadinha": "Os números estão certos, e o erro está em igualar os dois tipos de veículo.",
+  "conhecimento": "Articulado: até 23,00 m, com até 18,00 m entre eixos extremos. Com reboque: até 23,00 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-03",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "altura do caminhão-baú",
+  "dificuldade": 5,
+  "raciocinio": "Identificar primeiro o tipo de veículo.",
+  "enunciado": "Um caminhão-baú comum, com 4,60 m de altura, dispensa autorização especial de trânsito, pois a altura livre de autorização é de 4,70 m para os veículos de carga em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 4,70 m são uma regra própria das combinações que transportam veículos. Para os demais veículos, o limite geral da Resolução 882/2021 é de 4,40 m. O caminhão-baú do item passou desse limite.",
+  "pegadinha": "Usar a regra especial da cegonha para qualquer caminhão.",
+  "conhecimento": "Altura sem AET: 4,40 m na regra geral; 4,70 m na cegonha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-04",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "medição do comprimento",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a medida considera os dois andares.",
+  "enunciado": "O comprimento da combinação para transporte de veículos é medido do para-choque dianteiro à extremidade traseira da carroceria, considerados os planos inferior e superior, de modo que a plataforma de cima também entra na medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cegonha tem dois andares, e o de cima pode avançar mais que o de baixo. Por isso a resolução manda considerar os dois planos. Vale o ponto mais distante, e não só a base do veículo.",
+  "pegadinha": "Medir apenas o chassi ou a plataforma inferior.",
+  "conhecimento": "Comprimento da cegonha: do para-choque dianteiro à traseira da carroceria, nos dois planos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-05",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "altura acima do teto",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a altura com o limite máximo, e não só com o de dispensa.",
+  "enunciado": "O conjunto carregado com 5,00 m de altura pode circular com autorização especial de trânsito, desde que o órgão executivo rodoviário com circunscrição sobre a via delibere, em caráter excepcional, pela admissão dessa altura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A resolução permite que o órgão rodoviário admita altura maior, mas só até 4,95 m com a carga. Esse é o teto da cegonha. Com 5,00 m, a combinação não atende à norma, e a autorização não pode ser concedida.",
+  "pegadinha": "A menção à decisão do órgão rodoviário faz parecer que não há teto.",
+  "conhecimento": "Altura máxima da cegonha carregada: 4,95 m, a critério do órgão executivo rodoviário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-06",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "largura de 3,00 m",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que está sendo transportado.",
+  "enunciado": "A largura de até 3,00 m admitida pela Resolução Contran 735/2018 decorre do tipo de veículo transportado, e não do tipo de combinação, razão pela qual pode beneficiar tanto a CTV quanto a CTVP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é de 2,60 m de largura. Os 3,00 m valem quando a carga são ônibus, chassis de ônibus ou caminhões. A resolução não separa CTV de CTVP nesse ponto.",
+  "pegadinha": "Achar que a largura maior é exclusiva de uma das combinações.",
+  "conhecimento": "Largura de até 3,00 m: transporte de ônibus, chassis de ônibus e caminhões, em CTV ou CTVP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-07",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "espaço da carga na CTVP",
+  "dificuldade": 5,
+  "raciocinio": "Separar a medida da carga da medida da combinação.",
+  "enunciado": "Na CTVP, o espaço ocupado pelas peças e pelos componentes transportados limita-se a 10,00 m de comprimento, 2,60 m de largura e 2,25 m de altura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O comprimento e a altura estão certos. A largura máxima dessa carga é de 2,40 m. Os 2,60 m são o limite de largura da própria combinação, e não do espaço das peças.",
+  "pegadinha": "Trocar a largura da carga pela largura do veículo.",
+  "conhecimento": "Carga da CTVP: 10,00 m × 2,40 m × 2,25 m (Res. 735/2018, art. 12).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-08",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "combinação de 19,80 m",
+  "dificuldade": 5,
+  "raciocinio": "Reparar na diferença entre “igual a” e “superior a”.",
+  "enunciado": "Uma combinação para transporte de veículos com exatos 19,80 m de comprimento não precisa da sinalização especial na traseira exigida das mais longas, mas deve ter lanternas laterais em intervalos de no máximo 3,00 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sinalização especial traseira é exigida só quando o comprimento passa de 19,80 m. Com a medida exata, ela ainda não é obrigatória. Já as lanternas laterais são exigidas sem essa condição de comprimento.",
+  "pegadinha": "Incluir os 19,80 m exatos na regra do “superior a”.",
+  "conhecimento": "Sinalização especial traseira: acima de 19,80 m. Lanternas laterais: a cada 3,00 m, no máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-09",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "comprimento do caminhão simples",
+  "dificuldade": 5,
+  "raciocinio": "Comparar cada medida com o seu limite.",
+  "enunciado": "Um caminhão não articulado com 14,50 m de comprimento, 2,60 m de largura e 4,40 m de altura excede um dos limites gerais de dimensões fixados pelo Contran, embora respeite os outros dois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os limites gerais são largura de 2,60 m, altura de 4,40 m e comprimento de 14,00 m para o veículo não articulado. Largura e altura estão no limite exato, o que é permitido. O comprimento passou em meio metro.",
+  "pegadinha": "Achar que medida igual ao limite já é excesso e contar três irregularidades.",
+  "conhecimento": "Veículo não articulado: até 14,00 m; largura 2,60 m; altura 4,40 m (Res. 882/2021).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-10",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "balanço traseiro do ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a posição do motor e depois fazer a conta.",
+  "enunciado": "Um ônibus com motor traseiro e 6,00 m de distância entre os eixos pode ter balanço traseiro de 4,00 m, medida inferior ao limite que a norma do Contran estabelece para esse tipo de veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No ônibus com motor traseiro, o balanço vai até 62% da distância entre os eixos. A conta é 0,62 × 6,00 m = 3,72 m. Os 4,00 m passam desse limite. Só caberiam em ônibus com motor dianteiro, em que o limite é de 71%, ou 4,26 m.",
+  "pegadinha": "Usar o percentual de 71%, que é do motor dianteiro.",
+  "conhecimento": "Balanço traseiro de passageiros: motor traseiro 62%, central 66%, dianteiro 71%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-11",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "ônibus de quinze metros",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o CTB tem regra própria para o chassi 8x2.",
+  "enunciado": "O CTB permite a fabricação de veículo de transporte de passageiros com até quinze metros de comprimento, desde que na configuração de chassi 8x2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 100, § 3º, traz essa permissão para veículos de passageiros. Ela depende da configuração de chassi 8x2, que tem quatro eixos. É uma medida maior que os 14,00 m do veículo não articulado comum.",
+  "pegadinha": "Achar que os 14,00 m valem sem exceção.",
+  "conhecimento": "Veículo de passageiros de até 15 m: chassi 8x2 (CTB, art. 100, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-12",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "autorização para guindaste",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual é o veículo antes de pensar no prazo.",
+  "enunciado": "A autorização especial de trânsito para guindaste autopropelido pode ser concedida com prazo de seis meses, ao passo que a da combinação para transporte de veículos pode ter validade de até um ano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas regras diferentes. O art. 101, § 3º, do CTB fixa seis meses para guindastes autopropelidos ou sobre caminhões. Já a Resolução 735/2018 permite até um ano para as cegonhas.",
+  "pegadinha": "Aplicar o mesmo prazo a todas as autorizações especiais.",
+  "conhecimento": "AET: guindaste, 6 meses (CTB, art. 101, § 3º); cegonha, até 1 ano (Res. 735/2018).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-13",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "quem decide a dispensa",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem fiscaliza de quem administra a via.",
+  "enunciado": "Em rodovia federal, cabe à Polícia Rodoviária Federal deliberar pela dispensa da autorização especial de trânsito da combinação para transporte de veículos com altura entre 4,71 m e 4,95 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa decisão é dos órgãos executivos rodoviários, como a autarquia federal que cuida das rodovias. A PRF fiscaliza se a combinação está regular. Ela não decide sobre a dispensa da autorização.",
+  "pegadinha": "Por ser rodovia federal, parece que tudo cabe à PRF.",
+  "conhecimento": "Dispensa de AET entre 4,71 m e 4,95 m: a critério do órgão executivo rodoviário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-14",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "alcance da dispensa por altura",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as outras medidas depois da altura.",
+  "enunciado": "Com altura de 4,60 m, a combinação para transporte de veículos fica dispensada da autorização especial de trânsito, ainda que seu comprimento total seja de 23,50 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dispensa até 4,70 m de altura tem condição: a largura e o comprimento também precisam respeitar a resolução. O comprimento máximo da cegonha é de 23,00 m. Com 23,50 m, a dispensa não se aplica, nem a norma é atendida.",
+  "pegadinha": "Olhar só a altura, que está correta.",
+  "conhecimento": "Dispensa por altura exige também largura e comprimento dentro do art. 3º da Res. 735/2018.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-15",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "noite em pista dupla",
+  "dificuldade": 5,
+  "raciocinio": "Ver o tipo de pista antes de olhar a carga.",
+  "enunciado": "À noite, uma combinação para transporte de veículos com 22,00 m, carregada nas duas plataformas, pode trafegar em rodovia de pista dupla que tenha separador físico e duas faixas de circulação em cada sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Acima de 19,80 m, a regra é circular do amanhecer ao pôr do sol. Há exceção para a pista dupla com separador físico e duas ou mais faixas no mesmo sentido. Nessa situação, a resolução não limita a carga à plataforma inferior.",
+  "pegadinha": "Levar para a pista dupla a exigência de carga só embaixo, que é da pista simples.",
+  "conhecimento": "De 19,80 m a 23,00 m à noite: pista dupla, separador físico e 2 ou mais faixas por sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-16",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "requisitos da pista dupla",
+  "dificuldade": 5,
+  "raciocinio": "Contar os requisitos da exceção.",
+  "enunciado": "Para o trânsito noturno de combinação para transporte de veículos com 21,00 m de comprimento, basta que a rodovia tenha pista dupla com separador físico, independentemente do número de faixas em cada sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os requisitos se somam: pista dupla, separador físico e duas ou mais faixas no mesmo sentido. Se houver uma só faixa por sentido, falta um deles. O item trocou essa exigência por “independentemente”.",
+  "pegadinha": "Dois dos três requisitos estão certos, e o terceiro foi dispensado.",
+  "conhecimento": "Noite acima de 19,80 m: o número de faixas por sentido também conta (duas ou mais).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-17",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "velocidade das combinações menores",
+  "dificuldade": 5,
+  "raciocinio": "Ver exatamente o que a exceção libera.",
+  "enunciado": "As combinações para transporte de veículos com até 19,80 m de comprimento não se sujeitam à restrição de horário nem ao limite de 80 km/h, ambos impostos só às combinações de comprimento superior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A resolução afasta dessas combinações só a restrição de horário. O limite de 80 km/h continua valendo para todas. Se a placa da via indicar velocidade menor, vale a placa.",
+  "pegadinha": "A liberação do horário está certa, e a da velocidade foi acrescentada.",
+  "conhecimento": "Até 19,80 m: sem restrição de horário, mas com máxima de 80 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-18",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "troca do caminhão-trator",
+  "dificuldade": 5,
+  "raciocinio": "Notar o limite “exclusivamente”.",
+  "enunciado": "Se uma pane impedir o uso do caminhão-trator de combinação articulada para transporte de veículos, admite-se sua substituição por outro, mas exclusivamente para completar a viagem em curso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A autorização é dada para um conjunto determinado. Por isso a troca do caminhão-trator é exceção. A resolução a permite em caso de pane ou de outro evento que impeça o uso, e só até o fim daquela viagem.",
+  "pegadinha": "Achar que o novo caminhão-trator pode ficar no conjunto de vez.",
+  "conhecimento": "Troca do caminhão-trator: só por evento que impeça o uso e só para completar a viagem.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-x12-1-19",
   "materia": "transito",
   "aula": "transito-15",
@@ -860,6 +1820,926 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "A película refletiva é proibida em qualquer vidro do veículo. Os retrovisores dos dois lados liberam apenas o escurecimento do vidro traseiro com película não refletiva. Eles não mudam a proibição.",
   "pegadinha": "A condição dos dois retrovisores existe, mas trata da transmitância do vidro traseiro.",
   "conhecimento": "Película refletiva: proibida em todos os vidros, seja qual for a transmitância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-01",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "estoicismo e ataraxia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a doutrina fala em prazer (epicurismo) ou em virtude e razão (estoicismo).",
+  "enunciado": "No estoicismo, a meta da vida virtuosa é a ataraxia, tranquilidade da alma alcançada pela busca moderada dos prazeres naturais e necessários, com a amizade como base dessa paz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ataraxia e prazer moderado são ideias do epicurismo. O estoicismo põe a virtude como único bem, manda viver conforme a natureza e a razão e busca a apatia, sem domínio das paixões.",
+  "pegadinha": "Trocar a meta epicurista pela estoica.",
+  "conhecimento": "Epicurismo: prazer moderado e ataraxia. Estoicismo: virtude, razão e apatia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-02",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "epicurismo e prazeres do espírito",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a ideia de moderação e de ataraxia.",
+  "enunciado": "Para o epicurismo, a felicidade está ligada ao prazer, mas não ao prazer ilimitado: os prazeres do espírito valem mais que os do corpo, e os desejos vazios devem ser afastados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O epicurismo busca o prazer moderado, com os prazeres naturais e necessários, e valoriza os do espírito. A meta é a tranquilidade da alma, sem medo da morte nem dos deuses.",
+  "pegadinha": "Confundir epicurismo com busca de prazer sem limite.",
+  "conhecimento": "Epicurismo: prazer moderado, com prioridade para os prazeres do espírito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-03",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "nível convencional do desenvolvimento moral",
+  "dificuldade": 5,
+  "raciocinio": "Separar a obediência à ordem (convencional) dos princípios universais (pós-convencional).",
+  "enunciado": "Na teoria dos seis estágios do desenvolvimento moral, o agente que cumpre a norma porque a lei manda e para manter a ordem social situa-se no nível pós-convencional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Obedecer à lei e manter a ordem é o estágio 4, do nível convencional. O pós-convencional reúne o contrato social e os direitos (5) e os princípios éticos universais (6).",
+  "pegadinha": "Pôr a obediência à lei no topo da escala moral.",
+  "conhecimento": "Estágio 4, obedecer à lei e manter a ordem: nível convencional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-04",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "princípios universais e minoria dos adultos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os três níveis com dois estágios cada.",
+  "enunciado": "Na teoria dos seis estágios do desenvolvimento moral, orientar-se por princípios éticos universais, ainda que contra a norma do grupo, é próprio do nível pós-convencional, alcançado só por uma minoria dos adultos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O estágio 6, de princípios éticos universais, fica no nível pós-convencional. A teoria afirma que poucos adultos chegam a esse nível.",
+  "pegadinha": "Achar que todo adulto chega ao último nível.",
+  "conhecimento": "Estágio 6, princípios universais: nível pós-convencional, atingido por uma minoria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-05",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "ética situacional e teleológica",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há um critério fixo (o fim) ou nenhum valor definido.",
+  "enunciado": "A ética situacional equivale à teleológica, pois ambas julgam a ação exclusivamente pelos fins alcançados, de modo que os resultados justificam os meios empregados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São classificações distintas. A teleológica julga pelos fins. A situacional não tem valores definidos e muda conforme a circunstância e o interesse do momento.",
+  "pegadinha": "Igualar a ética situacional à teleológica.",
+  "conhecimento": "Teleológica: fins justificam meios. Situacional: sem valores fixos, muda com o interesse do momento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-06",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "regras imperativas e constitutivas",
+  "dificuldade": 5,
+  "raciocinio": "Associar imperativa a ordem e constitutiva a modo de fazer.",
+  "enunciado": "Nos códigos de ética, as regras imperativas indicam o que deve e o que não pode ser feito, enquanto as constitutivas indicam como e o que pode ser feito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O código de ética transforma valores em normas. As imperativas mandam e proíbem; as constitutivas dizem como e o que se pode fazer. O código não deve ser só instrumento de punição.",
+  "pegadinha": "Inverter o papel das regras imperativas e constitutivas.",
+  "conhecimento": "Imperativas: dever e proibição. Constitutivas: como e o que pode ser feito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-07",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "ética empírica e ética dos bens",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a doutrina liga a conduta a um fim supremo da vida.",
+  "enunciado": "As doutrinas estoica e epicurista integram a ética empírica, por extraírem seus princípios da observação da vida social, ao lado das visões cética e subjetivista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Estoicismo e epicurismo são exemplos de ética dos bens, que liga a conduta ao fim supremo da vida. A ética empírica reúne as visões anarquista, utilitarista, cética e subjetivista.",
+  "pegadinha": "Pôr as escolas gregas da felicidade na ética empírica.",
+  "conhecimento": "Ética dos bens: socrática, platônica, aristotélica, epicurista e estoica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-08",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "conflito entre princípios e entre regras",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a norma é ideia central (princípio) ou exigência fechada (regra).",
+  "enunciado": "Em caso de conflito, dois princípios são ponderados e podem conviver no mesmo sistema, ao passo que, entre duas regras em conflito, uma exclui a aplicação da outra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Princípios são ideias centrais que dão sentido ao sistema e, em conflito, são pesados. Regras são exigências fechadas e, em conflito, uma afasta a outra.",
+  "pegadinha": "Aplicar às regras a ponderação própria dos princípios.",
+  "conhecimento": "Princípios: ponderação e convivência. Regras: uma exclui a outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-09",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "direitos morais e renúncia",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o significado de inalienável.",
+  "enunciado": "Na visão de direitos morais, os direitos fundamentais dos envolvidos são universais e indivisíveis, mas podem ser renunciados pelo próprio titular, por se tratar de escolha individual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na visão de direitos morais, esses direitos são universais, indivisíveis e inalienáveis: não podem ser tirados nem renunciados.",
+  "pegadinha": "Aceitar a renúncia como expressão da liberdade individual.",
+  "conhecimento": "Direitos morais: universais, inalienáveis e indivisíveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-10",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "modernidade líquida e liberdade",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a ideia descreve fragilidade, não ausência de influência social.",
+  "enunciado": "Na leitura da modernidade líquida, a cultura atual assegura ao indivíduo plena liberdade, sem nenhuma interferência coletiva, como resultado da superação das instituições sólidas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na modernidade líquida as relações ficam frágeis e passageiras, movidas por consumo e imediatismo, e o controle social muda de forma. Não há liberdade plena sem interferência coletiva.",
+  "pegadinha": "Ler o enfraquecimento das instituições como liberdade plena.",
+  "conhecimento": "Modernidade líquida: relações frágeis e passageiras, não liberdade absoluta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-11",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "moral prescritiva e ética crítica",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem prescreve (moral) e quem reflete (ética).",
+  "enunciado": "Uma conduta aceita pelos costumes de um grupo pode ser questionada pela ética, já que a moral prescreve como as coisas devem ser e a ética reflete criticamente sobre essas regras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A moral é o conjunto de normas de um grupo e fala em tom de ordem. A ética é a teoria que estuda e critica a moral. Por isso pode contestar o que o grupo aceita.",
+  "pegadinha": "Trocar os papéis de moral e ética.",
+  "conhecimento": "A moral dita a regra; a ética pensa sobre a regra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-12",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "independência das instâncias",
+  "dificuldade": 5,
+  "raciocinio": "Separar a instância ética da disciplinar.",
+  "enunciado": "A aplicação de censura pela Comissão de Ética não impede a abertura de processo disciplinar sobre o mesmo fato, pois a apuração ética e a disciplinar são independentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A censura ética não se confunde com as penas da Lei 8.112. As duas apurações são independentes, e uma não exclui a outra.",
+  "pegadinha": "Achar que a censura impede o processo disciplinar.",
+  "conhecimento": "Apuração ética e disciplinar são independentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-13",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "eleição dos membros",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem escolhe os membros.",
+  "enunciado": "Os membros titulares e suplentes da Comissão de Ética são eleitos pelos servidores do órgão, entre ocupantes de cargo efetivo, para mandatos não coincidentes de três anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os membros não são eleitos: são designados pelo dirigente máximo do órgão ou entidade, entre servidores ou empregados do quadro permanente.",
+  "pegadinha": "Trocar a designação por eleição entre os servidores.",
+  "conhecimento": "Membros da comissão: designados pelo dirigente máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-14",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "estagiário sem remuneração",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa presta serviço ligado ao Estado.",
+  "enunciado": "O estagiário de uma autarquia federal, ainda que sem remuneração, pode ter sua conduta apreciada pela Comissão de Ética, pois o Código adota conceito amplo de servidor público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XXIV considera servidor quem presta serviço permanente, temporário ou excepcional, por qualquer ato jurídico, mesmo sem remuneração, ligado a órgão do poder estatal.",
+  "pegadinha": "Usar o conceito estreito da Lei 8.112.",
+  "conhecimento": "Conceito de servidor do Código: amplo, mesmo sem remuneração (XXIV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-15",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "função exclusivamente punitiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a dupla função: orientar e apurar.",
+  "enunciado": "A Comissão de Ética tem função exclusivamente punitiva, limitada a apurar imputações suscetíveis de censura, cabendo às chefias imediatas orientar os servidores sobre ética profissional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso XVI dá à comissão a tarefa de orientar e aconselhar sobre a ética profissional, no trato com as pessoas e com o patrimônio público, além de conhecer de imputações sujeitas a censura.",
+  "pegadinha": "Reduzir a comissão a órgão de punição.",
+  "conhecimento": "Comissão de Ética: orienta, aconselha e conhece de imputação sujeita a censura (XVI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-16",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "trato com o patrimônio público",
+  "dificuldade": 5,
+  "raciocinio": "Ler os dois objetos citados no inciso XVI.",
+  "enunciado": "A atuação orientadora da Comissão de Ética abrange o trato do servidor com o patrimônio público, e não apenas o tratamento dispensado às pessoas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XVI fala em orientar e aconselhar sobre a ética profissional do servidor no tratamento com as pessoas e com o patrimônio público.",
+  "pegadinha": "Achar que a comissão só cuida do atendimento ao público.",
+  "conhecimento": "Orientação da comissão: trato com as pessoas e com o patrimônio público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-17",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "servidor do Judiciário federal",
+  "dificuldade": 5,
+  "raciocinio": "Ver de qual Poder é o órgão.",
+  "enunciado": "O servidor de órgão do Poder Judiciário federal que viola as regras do Decreto nº 1.171/1994 pode receber censura da Comissão de Ética do próprio órgão, com base nesse Código.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 1.171/1994 vale só para o Poder Executivo federal. Judiciário e Legislativo podem ter códigos próprios, mas não seguem esse decreto.",
+  "pegadinha": "Estender o decreto a qualquer servidor federal.",
+  "conhecimento": "Decreto 1.171: só Poder Executivo federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-18",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "composição da comissão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o número três para titulares, suplentes e anos de mandato.",
+  "enunciado": "A Comissão de Ética é integrada por três membros titulares e três suplentes, todos designados pelo dirigente máximo do órgão ou entidade entre servidores ou empregados do quadro permanente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 6.029/2007 (art. 5º), que hoje regula as comissões, prevê três titulares e três suplentes, designados pelo dirigente máximo, com mandatos não coincidentes de três anos.",
+  "pegadinha": "Achar que o número de suplentes é menor que o de titulares.",
+  "conhecimento": "Comissão: 3 titulares e 3 suplentes, designados pelo dirigente máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-19",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "censura e advertência",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a comissão só aplica censura.",
+  "enunciado": "A censura aplicada pela Comissão de Ética equivale à advertência da Lei nº 8.112/1990 e, por isso, é anotada nos assentamentos funcionais com os mesmos efeitos dessa penalidade disciplinar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A censura é a única pena da Comissão de Ética e não é advertência nem suspensão da Lei 8.112. Seu fundamento fica no parecer, assinado por todos os membros, com ciência do faltoso.",
+  "pegadinha": "Igualar a pena ética à pena disciplinar.",
+  "conhecimento": "Censura ética não é advertência da Lei 8.112.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-1-20",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Vedações e deveres do servidor (Decreto 1.171)",
+  "subassunto": "processo levado para casa",
+  "dificuldade": 5,
+  "raciocinio": "Ver se havia autorização legal para a retirada.",
+  "enunciado": "O servidor que, sem autorização legal, leva para casa um processo da repartição para concluí-lo no fim de semana viola vedação do Código de Ética, ainda que aja para acelerar o serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XV, l, veda retirar da repartição, sem estar legalmente autorizado, qualquer documento, livro ou bem do patrimônio público. A boa intenção não afasta a vedação.",
+  "pegadinha": "Achar que a boa intenção torna a conduta lícita.",
+  "conhecimento": "Vedado retirar documento ou bem da repartição sem autorização legal (XV, l).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-01",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade média e movimento uniforme",
+  "subassunto": "Velocidade média com parada",
+  "dificuldade": 5,
+  "raciocinio": "Somar distâncias, somar todos os tempos (com a parada) e dividir.",
+  "enunciado": "Uma viatura percorre 90 km em 1 h, permanece parada por 30 min em um posto de fiscalização e, em seguida, percorre mais 60 km em 30 min. A velocidade escalar média da viatura no percurso todo, incluída a parada, é de 75 km/h, valor inferior à velocidade média calculada apenas sobre o tempo em movimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dividir a conta de um almoço pelo tempo todo que você passou no restaurante, inclusive o tempo esperando o prato. Na velocidade média, o relógio não para durante a parada.\nFórmula: Vm = Δs ÷ Δt, com Δs em km e Δt em horas. Δt é o tempo total, do início ao fim.\nPasso 1: distância total = 90 + 60 = 150 km.\nPasso 2: tempo total = 1 h + 0,5 h (parada) + 0,5 h = 2 h.\nPasso 3: Vm = 150 ÷ 2 = 75 km/h. Só com o tempo em movimento: 150 ÷ 1,5 = 100 km/h.\nConclusão: 75 km/h é menor que 100 km/h, exatamente como o item afirma.\nRegra rápida: a parada entra no tempo total e sempre derruba a velocidade média.",
+  "pegadinha": "Calcular a média só com o tempo em movimento e achar 100 km/h.",
+  "conhecimento": "A velocidade média usa o tempo total do percurso, inclusive as paradas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-02",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade média e movimento uniforme",
+  "subassunto": "Trechos com velocidades diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Calcular t = d ÷ v em cada trecho e conferir cada número do item.",
+  "enunciado": "Um veículo percorre 180 km com velocidade constante em cada trecho: os primeiros 60 km a 40 km/h e os 120 km restantes a 120 km/h. Sua velocidade escalar média no percurso todo é de 72 km/h, e o segundo trecho consome 1 h 30 min.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o trecho lento “segura” a média, porque o carro passa mais tempo nele. Por isso se calcula o tempo de cada trecho, e não a média das velocidades.\nFórmula: t = d ÷ v em cada trecho (d em km, v em km/h, t em h); Vm = distância total ÷ tempo total.\nPasso 1: trecho 1: t = 60 ÷ 40 = 1,5 h.\nPasso 2: trecho 2: t = 120 ÷ 120 = 1 h.\nPasso 3: Vm = 180 ÷ (1,5 + 1) = 180 ÷ 2,5 = 72 km/h.\nConclusão: a média de 72 km/h está certa, mas quem dura 1 h 30 min é o primeiro trecho. O segundo dura só 1 h. O item trocou os tempos.\nRegra rápida: ache o tempo de cada trecho antes de somar; nunca tire a média simples das velocidades.",
+  "pegadinha": "A média está certa, mas o tempo atribuído ao segundo trecho é o do primeiro.",
+  "conhecimento": "Em vários trechos, Vm = distância total ÷ soma dos tempos de cada trecho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-03",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade média e movimento uniforme",
+  "subassunto": "Ultrapassagem de corpo extenso",
+  "dificuldade": 5,
+  "raciocinio": "Separar a conta relativa (tempo) da conta em relação à pista (distância).",
+  "enunciado": "Um caminhão de 18 m trafega a 72 km/h. Um carro de 4 m, a 90 km/h e no mesmo sentido, inicia a ultrapassagem com a frente junto à traseira do caminhão e a conclui quando sua traseira passa pela frente do caminhão. A manobra dura 4,4 s, e o carro percorre 110 m em relação à pista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para quem está no caminhão, o carro anda devagar, só com a “sobra” de velocidade. É essa sobra que vence o comprimento dos dois veículos.\nFórmula: velocidade relativa (mesmo sentido) = v1 − v2; t = distância relativa ÷ velocidade relativa. Use m e m/s (km/h ÷ 3,6).\nPasso 1: 90 − 72 = 18 km/h = 18 ÷ 3,6 = 5 m/s.\nPasso 2: distância a vencer = 18 + 4 = 22 m; t = 22 ÷ 5 = 4,4 s.\nPasso 3: em relação à pista, o carro anda a 90 ÷ 3,6 = 25 m/s; 25 × 4,4 = 110 m.\nConclusão: os dois valores do item conferem.\nRegra rápida: ultrapassagem = soma dos comprimentos ÷ diferença das velocidades.",
+  "pegadinha": "Esquecer o comprimento do carro ou usar 90 km/h no lugar da velocidade relativa.",
+  "conhecimento": "No mesmo sentido, a velocidade relativa é a diferença; a distância é a soma dos comprimentos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-04",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade média e movimento uniforme",
+  "subassunto": "Cruzamento em sentidos opostos",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o sentido, somar velocidades e somar comprimentos.",
+  "enunciado": "Em uma rodovia de pista simples, um caminhão de 24 m, a 72 km/h, cruza com um ônibus de 21 m, a 36 km/h, que trafega em sentido oposto. O intervalo entre o encontro das frentes e a separação das traseiras dos dois veículos é de 4,5 s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quando dois veículos vêm um contra o outro, cada um “ajuda” o outro a se aproximar. Para quem está no ônibus, o caminhão parece vir muito mais rápido.\nFórmula: velocidade relativa (sentidos opostos) = v1 + v2; t = (L1 + L2) ÷ velocidade relativa, em m e m/s.\nPasso 1: 72 km/h = 20 m/s e 36 km/h = 10 m/s.\nPasso 2: velocidade relativa = 20 + 10 = 30 m/s; distância = 24 + 21 = 45 m.\nPasso 3: t = 45 ÷ 30 = 1,5 s.\nConclusão: o cruzamento dura 1,5 s. Os 4,5 s do item saem da diferença 20 − 10 = 10 m/s (45 ÷ 10), que só vale no mesmo sentido.\nRegra rápida: sentidos opostos somam velocidades; mesmo sentido subtrai.",
+  "pegadinha": "Usar a diferença das velocidades, como se os veículos andassem no mesmo sentido.",
+  "conhecimento": "Em sentidos opostos, a velocidade relativa é a soma das velocidades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-05",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade média e movimento uniforme",
+  "subassunto": "Encontro por funções horárias",
+  "dificuldade": 5,
+  "raciocinio": "Igualar SA e SB, achar t e depois as posições inicial e final de cada um.",
+  "enunciado": "Dois veículos em uma mesma reta obedecem às funções horárias SA = 20 + 15t e SB = 200 − 15t, no SI. Eles se encontram no instante t = 6 s, na posição 110 m, e, até esse instante, a distância percorrida por B é igual à percorrida por A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: encontrar-se é estar no mesmo lugar ao mesmo tempo. Iguale as posições: o relógio que faz as duas contas darem igual é o do encontro.\nFórmula: S = S0 + v·t (S em m, v em m/s, t em s). No encontro, SA = SB.\nPasso 1: 20 + 15t = 200 − 15t → 30t = 180 → t = 6 s.\nPasso 2: posição: SA = 20 + 15 × 6 = 110 m (SB = 200 − 90 = 110 m).\nPasso 3: A andou de 20 m a 110 m = 90 m; B andou de 200 m a 110 m = 90 m.\nConclusão: instante, posição e distâncias conferem; as distâncias são iguais porque as velocidades têm o mesmo módulo.\nRegra rápida: encontro = igualar as funções; o sinal de v mostra o sentido.",
+  "pegadinha": "Achar que B, por ter velocidade negativa, percorre distância negativa ou menor.",
+  "conhecimento": "No encontro, as posições são iguais; o sinal da velocidade indica o sentido do movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-06",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade média e movimento uniforme",
+  "subassunto": "Desatenção ao volante e proporcionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o cálculo dos 84 m e testar o dobro da velocidade na mesma fórmula.",
+  "enunciado": "A 126 km/h, um condutor desvia o olhar da via por 2,4 s. Nesse intervalo, o veículo percorre 84 m sem que o condutor veja a pista, distância que, mantido o tempo de desatenção, quadruplicaria se a velocidade dobrasse, como ocorre com a distância de frenagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: durante a desatenção não há freio: o carro segue em linha reta com a mesma velocidade. É movimento uniforme, e no uniforme dobrar a velocidade só dobra o caminho.\nFórmula: d = v × t, com v em m/s (km/h ÷ 3,6) e t em s.\nPasso 1: 126 ÷ 3,6 = 35 m/s.\nPasso 2: d = 35 × 2,4 = 84 m (essa parte está certa).\nPasso 3: com o dobro: 70 × 2,4 = 168 m, que é o dobro de 84 m, e não o quádruplo (336 m).\nConclusão: o erro está na comparação. Quem cresce com o quadrado da velocidade é a frenagem (v² ÷ 2a), não o trecho de desatenção.\nRegra rápida: velocidade constante: d proporcional a v; frenagem: d proporcional a v².",
+  "pegadinha": "Misturar a regra da frenagem (quadrado da velocidade) com o trecho percorrido sem frear.",
+  "conhecimento": "No movimento uniforme, a distância é diretamente proporcional à velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-07",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Distância total de parada",
+  "dificuldade": 5,
+  "raciocinio": "Converter a velocidade, calcular as duas fases separadamente e somar.",
+  "enunciado": "A 90 km/h, um condutor com tempo de reação de 0,8 s avista um bloqueio na pista. Depois de acionados os freios, o veículo desacelera a 5 m/s², de modo constante. A distância total de parada, contada do instante em que o bloqueio é avistado, é de 82,5 m, dos quais 20 m são percorridos antes de o freio atuar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: parar tem duas fases. Primeiro o cérebro “demora” e o carro segue igual; depois o freio age e a velocidade cai aos poucos.\nFórmula: reação: d1 = v × tr; frenagem: d2 = v² ÷ (2 × a). v em m/s, a em m/s², tr em s.\nPasso 1: 90 ÷ 3,6 = 25 m/s.\nPasso 2: d1 = 25 × 0,8 = 20 m.\nPasso 3: d2 = 25² ÷ (2 × 5) = 625 ÷ 10 = 62,5 m; total = 20 + 62,5 = 82,5 m.\nConclusão: total e trecho de reação conferem com o item.\nRegra rápida: parada total = trecho de reação (uniforme) + trecho de frenagem (Torricelli).",
+  "pegadinha": "Esquecer o trecho de reação ou aplicar a desaceleração já durante a reação.",
+  "conhecimento": "Distância de parada = distância de reação + distância de frenagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-08",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Torricelli e velocidade de impacto",
+  "dificuldade": 5,
+  "raciocinio": "Calcular v pela equação de Torricelli e dividir pela velocidade inicial.",
+  "enunciado": "Um veículo a 72 km/h começa a frear, com desaceleração constante de 4 m/s², quando está a 32 m de um animal parado na pista. Ele atinge o animal com velocidade de 12 m/s, o que corresponde a 40% da velocidade que tinha no início da frenagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o freio tira velocidade a cada metro. Se o espaço acaba antes de a velocidade zerar, sobra uma velocidade de impacto.\nFórmula: Torricelli: v² = v0² − 2 × a × d (v em m/s, a em m/s², d em m).\nPasso 1: 72 ÷ 3,6 = 20 m/s.\nPasso 2: v² = 20² − 2 × 4 × 32 = 400 − 256 = 144.\nPasso 3: v = 12 m/s; 12 ÷ 20 = 0,6 = 60%.\nConclusão: os 12 m/s estão certos, mas eles equivalem a 60% da velocidade inicial. Os 40% são a parte que o freio tirou, e não a que sobrou.\nRegra rápida: sem tempo no problema, use Torricelli; confira se a porcentagem é do que sobra ou do que se perde.",
+  "pegadinha": "Confundir a fração que sobrou (60%) com a fração reduzida (40%).",
+  "conhecimento": "Torricelli relaciona velocidades e distância sem precisar do tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-09",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Gráfico velocidade × tempo",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o gráfico em figuras simples, somar áreas e calcular a inclinação.",
+  "enunciado": "No gráfico velocidade × tempo de um veículo em trajetória retilínea, a velocidade cai em linha reta de 30 m/s para 10 m/s entre t = 0 e t = 5 s e permanece em 10 m/s até t = 10 s. Nesse intervalo de 10 s, o veículo percorre 150 m, e sua aceleração nos primeiros 5 s tem módulo de 4 m/s².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no gráfico v × t, a área embaixo da linha é o caminho percorrido, e a inclinação da linha é a aceleração.\nFórmula: distância = área (trapézio: (B + b) ÷ 2 × h; retângulo: base × altura); a = Δv ÷ Δt.\nPasso 1: de 0 a 5 s: (30 + 10) ÷ 2 × 5 = 100 m.\nPasso 2: de 5 a 10 s: 10 × 5 = 50 m; total = 150 m.\nPasso 3: a = (10 − 30) ÷ 5 = −4 m/s², módulo 4 m/s².\nConclusão: distância e módulo da aceleração conferem com o item.\nRegra rápida: gráfico v × t: área = deslocamento; inclinação = aceleração.",
+  "pegadinha": "Multiplicar 30 × 5 no primeiro trecho, sem usar a área do trapézio.",
+  "conhecimento": "No gráfico v × t, a área sob a curva é o deslocamento e a inclinação é a aceleração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-10",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Classificação do movimento",
+  "dificuldade": 5,
+  "raciocinio": "Achar o instante em que v = 0 e comparar os sinais antes e depois.",
+  "enunciado": "Um móvel tem velocidade dada por v = 12 − 3t, no SI. Entre t = 0 e t = 4 s, seu movimento é progressivo e retardado; após t = 4 s, torna-se retrógrado e continua retardado, porque a aceleração permanece negativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: compare os sinais como dois empurrões. Se velocidade e aceleração apontam para o mesmo lado, o móvel ganha rapidez; se apontam para lados opostos, perde.\nFórmula: v = v0 + a·t. Aqui v0 = 12 m/s e a = −3 m/s². Acelerado: v e a com mesmo sinal; retardado: sinais opostos.\nPasso 1: v = 0 quando 12 − 3t = 0 → t = 4 s.\nPasso 2: antes de 4 s: v > 0 e a < 0 → progressivo e retardado (certo).\nPasso 3: depois de 4 s, por exemplo t = 6 s: v = 12 − 18 = −6 m/s; v < 0 e a < 0 → mesmo sinal.\nConclusão: após 4 s, o movimento é retrógrado e acelerado. A aceleração negativa não garante movimento retardado.\nRegra rápida: retardado ou acelerado depende da comparação de sinais, não do sinal da aceleração sozinho.",
+  "pegadinha": "Achar que aceleração negativa significa sempre movimento retardado.",
+  "conhecimento": "Movimento acelerado: v e a com o mesmo sinal; retardado: sinais opostos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-11",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Perseguição a partir do repouso",
+  "dificuldade": 5,
+  "raciocinio": "Escrever a função de cada móvel, igualar e calcular a velocidade da viatura no instante achado.",
+  "enunciado": "Um veículo passa a 20 m/s, constantes, por uma viatura parada. No mesmo instante, a viatura parte do repouso com aceleração constante de 2 m/s², no mesmo sentido. A viatura alcança o veículo 20 s depois, quando sua velocidade é o dobro da velocidade do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no começo o veículo abre vantagem, mas a viatura ganha velocidade a cada segundo e acaba tirando a diferença.\nFórmula: veículo (uniforme): S = 20t; viatura (variado, do repouso): S = a·t² ÷ 2 = t²; v = a·t. Unidades do SI.\nPasso 1: alcance: 20t = t² → t = 20 s (t = 0 é a partida).\nPasso 2: velocidade da viatura: v = 2 × 20 = 40 m/s.\nPasso 3: 40 ÷ 20 = 2, o dobro da velocidade do veículo.\nConclusão: tempo e relação de velocidades conferem. Partindo do repouso, quem acelera sempre alcança com o dobro da velocidade de quem segue constante.\nRegra rápida: perseguição = igualar as posições; partida do repouso alcança com o dobro da velocidade.",
+  "pegadinha": "Esquecer o fator ½ na posição do movimento variado.",
+  "conhecimento": "No alcance, as posições se igualam; quem parte do repouso alcança com o dobro da velocidade do outro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-12",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Distâncias em segundos sucessivos",
+  "dificuldade": 5,
+  "raciocinio": "Achar a aceleração pelo 1º segundo e subtrair as posições acumuladas.",
+  "enunciado": "Um veículo parte do repouso com aceleração constante. Se ele percorre 5 m durante o primeiro segundo, percorrerá 15 m durante o segundo seguinte e 45 m durante o terceiro segundo de movimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: partindo do repouso, o carro anda cada vez mais em cada segundo, mas o aumento é sempre o mesmo, como uma escada de degraus iguais, e não como uma multiplicação.\nFórmula: S = a·t² ÷ 2 (S em m, a em m/s², t em s). Distância em um segundo = S(fim) − S(início).\nPasso 1: 5 = a × 1² ÷ 2 → a = 10 m/s².\nPasso 2: até 2 s: S = 10 × 4 ÷ 2 = 20 m; no 2º segundo: 20 − 5 = 15 m (certo).\nPasso 3: até 3 s: S = 10 × 9 ÷ 2 = 45 m; no 3º segundo: 45 − 20 = 25 m.\nConclusão: os 45 m são o total até 3 s, e não o que foi percorrido só no terceiro segundo, que é 25 m.\nRegra rápida: do repouso, as distâncias em segundos sucessivos crescem como 1, 3, 5, 7…",
+  "pegadinha": "Confundir a distância total acumulada com a distância de um único segundo.",
+  "conhecimento": "Partindo do repouso, as distâncias em intervalos iguais e sucessivos seguem a razão 1 : 3 : 5 : 7.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-13",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Velocidade média no movimento variado",
+  "dificuldade": 5,
+  "raciocinio": "Calcular Vm pela média, o tempo por Δs ÷ Vm e conferir por Torricelli.",
+  "enunciado": "Um veículo acelera uniformemente de 10 m/s para 30 m/s ao longo de um trecho reto de 200 m. Ele gasta 10 s nesse trecho, e sua velocidade média é de 20 m/s, valor que coincide com a média aritmética das velocidades inicial e final porque a aceleração é constante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quando a velocidade sobe de modo regular, a metade do caminho “lento” compensa a metade “rápida”. Por isso o meio-termo vale como média.\nFórmula: no MUV, Vm = (v0 + v) ÷ 2; também Vm = Δs ÷ Δt; a = Δv ÷ Δt.\nPasso 1: Vm = (10 + 30) ÷ 2 = 20 m/s.\nPasso 2: Δt = Δs ÷ Vm = 200 ÷ 20 = 10 s.\nPasso 3: conferência: a = (30 − 10) ÷ 10 = 2 m/s²; Torricelli: 30² = 10² + 2 × 2 × 200 → 900 = 100 + 800.\nConclusão: tempo, velocidade média e justificativa conferem.\nRegra rápida: só com aceleração constante a média das velocidades extremas dá a velocidade média.",
+  "pegadinha": "Usar a média das velocidades em movimentos que não têm aceleração constante.",
+  "conhecimento": "No MUV, a velocidade média é a média aritmética das velocidades inicial e final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-14",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Efeito de dobrar a desaceleração",
+  "dificuldade": 5,
+  "raciocinio": "Refazer as duas fórmulas com a desaceleração dobrada.",
+  "enunciado": "Um veículo a 20 m/s freia com desaceleração constante de 2,5 m/s² e para em 8 s, depois de percorrer 80 m. Se a desaceleração fosse o dobro, a distância de frenagem cairia à metade, e o tempo de frenagem cairia à quarta parte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um freio duas vezes mais forte tira velocidade duas vezes mais rápido. Então o tempo cai à metade, e não a um quarto.\nFórmula: t = v0 ÷ a; d = v0² ÷ (2 × a). v0 em m/s, a em m/s².\nPasso 1: com 2,5 m/s²: t = 20 ÷ 2,5 = 8 s; d = 400 ÷ 5 = 80 m (certo).\nPasso 2: com 5 m/s²: t = 20 ÷ 5 = 4 s, metade de 8 s.\nPasso 3: d = 400 ÷ 10 = 40 m, metade de 80 m.\nConclusão: a distância cai à metade, como diz o item, mas o tempo também cai só à metade (4 s), e não a um quarto (2 s).\nRegra rápida: a aparece no denominador das duas fórmulas: dobrar a desaceleração divide tempo e distância por 2.",
+  "pegadinha": "Achar que, por haver quadrado na fórmula da distância, o tempo cai a um quarto.",
+  "conhecimento": "Tempo e distância de frenagem são inversamente proporcionais à desaceleração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-15",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Movimento uniformemente variado",
+  "subassunto": "Tempo de reação e distração",
+  "dificuldade": 5,
+  "raciocinio": "Ver que a frenagem é igual e calcular apenas a diferença de reação.",
+  "enunciado": "Dois condutores trafegam a 72 km/h e freiam com a mesma desaceleração constante de 8 m/s². Um deles tem tempo de reação de 0,7 s; o outro, distraído, de 1,9 s. A diferença entre as distâncias totais de parada dos dois é de 24 m, pois o trecho de frenagem propriamente dito é idêntico para ambos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: os dois freiam igual. A diferença está só no tempo em que o carro segue “sem ninguém no comando”, à velocidade cheia.\nFórmula: reação: d = v × tr; frenagem: d = v² ÷ (2 × a). v em m/s.\nPasso 1: 72 ÷ 3,6 = 20 m/s.\nPasso 2: frenagem de cada um: 20² ÷ (2 × 8) = 400 ÷ 16 = 25 m (igual para os dois).\nPasso 3: diferença de reação: (1,9 − 0,7) × 20 = 1,2 × 20 = 24 m.\nConclusão: totais de 39 m e 63 m; a diferença de 24 m vem só do tempo de reação.\nRegra rápida: mesma velocidade e mesmo freio: a diferença de parada = velocidade × diferença de reação.",
+  "pegadinha": "Aplicar a desaceleração durante o tempo de reação.",
+  "conhecimento": "A distração aumenta só a distância de reação, percorrida à velocidade inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-16",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Queda livre e lançamentos",
+  "subassunto": "Queda livre: altura e velocidade final",
+  "dificuldade": 5,
+  "raciocinio": "Calcular h e v pelo tempo e converter a velocidade.",
+  "enunciado": "Um objeto é solto do repouso do alto de uma ponte e atinge a água 2,5 s depois. Desprezada a resistência do ar e considerado g = 10 m/s², a altura da ponte é de 31,25 m, e o objeto chega à água a 90 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na queda livre, a gravidade soma 10 m/s de velocidade a cada segundo. Começando do zero, a conta é a do MUV a partir do repouso.\nFórmula: h = g·t² ÷ 2; v = g·t (h em m, g em m/s², t em s, v em m/s; × 3,6 para km/h).\nPasso 1: h = 10 × 2,5² ÷ 2 = 10 × 6,25 ÷ 2 = 31,25 m.\nPasso 2: v = 10 × 2,5 = 25 m/s.\nPasso 3: 25 × 3,6 = 90 km/h.\nConclusão: altura e velocidade de chegada conferem com o item.\nRegra rápida: queda do repouso: h = 5t² e v = 10t (com g = 10 m/s²).",
+  "pegadinha": "Esquecer de elevar o tempo ao quadrado ou de converter m/s para km/h.",
+  "conhecimento": "Na queda livre a partir do repouso, h = g·t² ÷ 2 e v = g·t.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-17",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Queda livre e lançamentos",
+  "subassunto": "Lançamento horizontal e tempo de queda",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o tempo pela altura e o alcance de cada objeto.",
+  "enunciado": "Dois objetos são lançados horizontalmente, no mesmo instante, do alto de um viaduto de 20 m, um a 10 m/s e outro a 30 m/s. Desprezada a resistência do ar e considerado g = 10 m/s², o mais rápido toca o solo 60 m adiante da base, mas leva o triplo do tempo do mais lento para chegar ao solo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o movimento para a frente e a queda são independentes. Ir mais rápido para a frente não muda quanto tempo leva para cair.\nFórmula: vertical: h = g·t² ÷ 2; horizontal: alcance = v × t (m, m/s, s).\nPasso 1: tempo de queda: 20 = 5t² → t² = 4 → t = 2 s, para os dois objetos.\nPasso 2: alcance do mais rápido: 30 × 2 = 60 m (certo).\nPasso 3: alcance do mais lento: 10 × 2 = 20 m. O que triplica é o alcance, não o tempo.\nConclusão: os dois chegam ao solo juntos, em 2 s. O item trocou alcance por tempo.\nRegra rápida: no lançamento horizontal, o tempo depende só da altura; a velocidade muda só o alcance.",
+  "pegadinha": "Achar que maior velocidade horizontal muda o tempo de queda.",
+  "conhecimento": "No lançamento horizontal, o tempo de queda depende apenas da altura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-18",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Queda livre e lançamentos",
+  "subassunto": "Lançamento vertical para cima",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o tempo de subida, a altura máxima e a posição e o sinal de v em 4 s.",
+  "enunciado": "Um objeto é lançado verticalmente para cima, a partir do solo, a 30 m/s. Desprezada a resistência do ar e considerado g = 10 m/s², ele atinge a altura máxima de 45 m em 3 s e, 4 s após o lançamento, encontra-se a 40 m do solo, já descendo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: subindo, a gravidade tira 10 m/s por segundo, como um freio. Quando a velocidade zera, o objeto para no alto e começa a cair.\nFórmula: t subida = v0 ÷ g; h máx = v0² ÷ (2g); h(t) = v0·t − g·t² ÷ 2; v(t) = v0 − g·t.\nPasso 1: t subida = 30 ÷ 10 = 3 s; h máx = 900 ÷ 20 = 45 m.\nPasso 2: em t = 4 s: h = 30 × 4 − 5 × 16 = 120 − 80 = 40 m.\nPasso 3: v = 30 − 10 × 4 = −10 m/s; o sinal negativo indica que já desce.\nConclusão: todos os valores conferem.\nRegra rápida: no lançamento vertical, a subida dura v0 ÷ g e a altura máxima é v0² ÷ 2g.",
+  "pegadinha": "Achar que em t = 4 s o objeto ainda sobe por estar abaixo da altura máxima.",
+  "conhecimento": "No lançamento vertical, a velocidade zera no ponto mais alto e o objeto volta descendo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-19",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Queda livre e lançamentos",
+  "subassunto": "Lançamento oblíquo a 45 graus",
+  "dificuldade": 5,
+  "raciocinio": "Calcular A com sen 90° e H com sen² 45°.",
+  "enunciado": "Um projétil é lançado do solo plano a 30 m/s, sob ângulo de 45° com a horizontal. Desprezada a resistência do ar e considerado g = 10 m/s², seu alcance horizontal é de 90 m, e a altura máxima que ele atinge é de 45 m, metade do alcance.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o lançamento oblíquo é uma soma de dois movimentos: para a frente com velocidade constante e para cima como um lançamento vertical, só com a parte vertical da velocidade.\nFórmula: alcance A = v0² × sen(2θ) ÷ g; altura máxima H = (v0 × sen θ)² ÷ (2g). sen 45° ≈ 0,7 e sen² 45° = 0,5.\nPasso 1: A = 900 × sen 90° ÷ 10 = 900 × 1 ÷ 10 = 90 m (certo).\nPasso 2: H = 900 × 0,5 ÷ 20 = 450 ÷ 20 = 22,5 m.\nPasso 3: 22,5 ÷ 90 = 0,25: a altura é a quarta parte do alcance.\nConclusão: os 45 m saem de esquecer o sen² 45° (900 ÷ 20 = 45). A altura certa é 22,5 m.\nRegra rápida: a 45° o alcance é máximo e a altura máxima vale um quarto dele.",
+  "pegadinha": "Usar a velocidade inteira, e não só a parte vertical, para calcular a altura.",
+  "conhecimento": "A 45°, o alcance é máximo (v0² ÷ g) e a altura máxima é um quarto do alcance.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-20",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Segunda lei e frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Achar a desaceleração e usar as fórmulas de tempo e distância de frenagem.",
+  "enunciado": "Um caminhão de 8.000 kg trafega a 72 km/h em pista horizontal quando passa a sofrer força resultante de frenagem constante de 20.000 N. Nessas condições, ele para em 8 s, depois de percorrer 80 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a força resultante diz o quanto a velocidade muda por segundo. Com ela se acha a desaceleração e, depois, a conta vira um problema de frenagem comum.\nFórmula: F = m × a (F em N, m em kg, a em m/s²); t = v0 ÷ a; d = v0² ÷ (2a).\nPasso 1: a = 20.000 ÷ 8.000 = 2,5 m/s²; 72 ÷ 3,6 = 20 m/s.\nPasso 2: t = 20 ÷ 2,5 = 8 s.\nPasso 3: d = 20² ÷ (2 × 2,5) = 400 ÷ 5 = 80 m.\nConclusão: tempo e distância conferem com o item.\nRegra rápida: força resultante → aceleração (a = F ÷ m) → equações do MUV.",
+  "pegadinha": "Dividir a massa pela força ou esquecer de converter km/h para m/s.",
+  "conhecimento": "A segunda lei liga força e aceleração; com a aceleração, aplicam-se as equações do MUV.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-21",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Atrito estático e cinético",
+  "dificuldade": 5,
+  "raciocinio": "Calcular N, o estático máximo e o cinético, e comparar com cada força citada.",
+  "enunciado": "Um caixote de 80 kg repousa sobre piso horizontal; os coeficientes de atrito estático e cinético são 0,5 e 0,3, e g = 10 m/s². Para tirá-lo do repouso, é preciso força horizontal superior a 400 N, e, depois que ele entra em movimento, mantê-lo com velocidade constante exige continuar aplicando 400 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: tirar algo do lugar é mais difícil do que mantê-lo andando. O “grude” inicial (estático) é maior que o atrito durante o deslizamento (cinético).\nFórmula: N = m × g; atrito estático máximo = μe × N; atrito cinético = μc × N. Velocidade constante: força aplicada = atrito.\nPasso 1: N = 80 × 10 = 800 N.\nPasso 2: estático máximo = 0,5 × 800 = 400 N (certo: é preciso mais que isso para sair do lugar).\nPasso 3: cinético = 0,3 × 800 = 240 N; para velocidade constante, são suficientes 240 N.\nConclusão: manter os 400 N faria o caixote acelerar: (400 − 240) ÷ 80 = 2 m/s².\nRegra rápida: para sair do repouso, vença μe·N; para seguir constante, aplique μc·N.",
+  "pegadinha": "Usar o atrito estático também depois que o corpo já desliza.",
+  "conhecimento": "O atrito cinético é menor que o estático máximo; em velocidade constante, a força aplicada iguala o atrito cinético.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-22",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Plano inclinado com atrito",
+  "dificuldade": 5,
+  "raciocinio": "Decompor o peso, achar a normal, o atrito e a resultante.",
+  "enunciado": "Um bloco de 10 kg desce uma rampa inclinada de 37°, com sen 37° = 0,6 e cos 37° = 0,8. O coeficiente de atrito cinético é 0,25, e g = 10 m/s². A aceleração do bloco é de 4 m/s², e a força de atrito sobre ele vale 20 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na rampa, o peso se divide em duas partes: uma puxa o bloco ladeira abaixo e outra o aperta contra a rampa. O atrito depende só da parte que aperta.\nFórmula: componente que puxa = P × sen θ; normal N = P × cos θ; atrito = μ × N; a = (P sen θ − atrito) ÷ m.\nPasso 1: P = 10 × 10 = 100 N; puxa = 100 × 0,6 = 60 N; N = 100 × 0,8 = 80 N.\nPasso 2: atrito = 0,25 × 80 = 20 N.\nPasso 3: resultante = 60 − 20 = 40 N; a = 40 ÷ 10 = 4 m/s².\nConclusão: aceleração e atrito conferem com o item.\nRegra rápida: no plano inclinado, a normal é P·cos θ, e não o peso inteiro.",
+  "pegadinha": "Calcular o atrito com o peso inteiro (0,25 × 100 = 25 N).",
+  "conhecimento": "No plano inclinado, N = P·cos θ e a componente que faz descer é P·sen θ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-23",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Polia e tração no fio",
+  "dificuldade": 5,
+  "raciocinio": "Achar a aceleração do conjunto e aplicar a segunda lei a um dos blocos.",
+  "enunciado": "Dois blocos, de 6 kg e 4 kg, ligados por um fio ideal que passa por uma polia ideal fixa, são soltos do repouso, cada um pendurado de um lado. Considerado g = 10 m/s², a aceleração do sistema é de 2 m/s², e a tração no fio é de 60 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: é uma disputa de cabo de guerra entre os dois pesos. O mais pesado vence, mas a força no fio fica entre os dois pesos, nunca igual ao maior.\nFórmula: a = (P maior − P menor) ÷ (m1 + m2); no bloco que sobe: T − P = m × a.\nPasso 1: pesos: 60 N e 40 N; a = (60 − 40) ÷ 10 = 2 m/s² (certo).\nPasso 2: bloco de 4 kg sobe: T − 40 = 4 × 2 → T = 48 N.\nPasso 3: conferência no de 6 kg, que desce: 60 − T = 6 × 2 → T = 48 N.\nConclusão: a tração é 48 N. Os 60 N são o peso do bloco maior; se a tração fosse igual a ele, esse bloco não desceria acelerando.\nRegra rápida: com o sistema acelerado, a tração fica entre os dois pesos.",
+  "pegadinha": "Igualar a tração ao peso do bloco mais pesado.",
+  "conhecimento": "Em sistema acelerado de polia, a tração é menor que o peso do bloco que desce e maior que o do que sobe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-24",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Terceira lei no reboque",
+  "dificuldade": 5,
+  "raciocinio": "Separar o par ação e reação das forças externas que aceleram o conjunto.",
+  "enunciado": "Em pista horizontal, uma viatura reboca, por meio de um cabo ideal, um veículo avariado, e o conjunto ganha velocidade. Nesse caso, a força que a viatura exerce sobre o cabo supera a que o cabo exerce sobre a viatura, e é essa diferença que acelera o conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ação e reação são como um aperto de mão: os dois apertam com a mesma força. O que faz o conjunto acelerar é outra força, a do chão nas rodas da viatura.\nFórmula: terceira lei: F(viatura no cabo) = F(cabo na viatura), mesmo módulo e sentidos opostos; segunda lei: F resultante = m × a, sobre cada corpo.\nPasso 1: exemplo: cabo com tração de 3.000 N: ele puxa a viatura para trás com 3.000 N, e a viatura o puxa para a frente com 3.000 N.\nPasso 2: a viatura acelera porque o atrito do chão nas rodas motrizes supera os 3.000 N do cabo mais as resistências.\nPasso 3: ação e reação agem em corpos diferentes; por isso nunca se anulam nem se “vencem”.\nConclusão: as forças entre viatura e cabo são sempre iguais, com ou sem aceleração.\nRegra rápida: par ação e reação: mesmo módulo, corpos diferentes; a aceleração vem das forças externas.",
+  "pegadinha": "Achar que acelerar exige que a ação seja maior que a reação.",
+  "conhecimento": "Ação e reação têm sempre o mesmo módulo, mesmo com o conjunto acelerando, e agem em corpos diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-25",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Peso aparente no elevador",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o sentido da aceleração e aplicar N = m(g ± a).",
+  "enunciado": "Uma pessoa de 70 kg está sobre uma balança dentro de um elevador; considere g = 10 m/s². Quando o elevador sobe reduzindo a velocidade à razão de 2 m/s², a balança indica 560 N; se o cabo se rompesse e o elevador caísse livremente, a balança indicaria zero, embora o peso da pessoa continuasse a valer 700 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a balança mede o quanto você a aperta, e não o seu peso. Se o elevador “foge” para baixo, você aperta menos; em queda livre, não aperta nada.\nFórmula: P = m × g; peso aparente N = m × (g ± a): soma quando a aceleração aponta para cima, subtrai quando aponta para baixo.\nPasso 1: P = 70 × 10 = 700 N.\nPasso 2: subindo e freando, a aceleração aponta para baixo: N = 70 × (10 − 2) = 70 × 8 = 560 N.\nPasso 3: queda livre: a = g para baixo: N = 70 × (10 − 10) = 0.\nConclusão: 560 N e zero conferem; o peso real segue 700 N, pois a gravidade não some.\nRegra rápida: o que importa é o sentido da aceleração, não o sentido do movimento.",
+  "pegadinha": "Olhar o sentido do movimento (subindo) e somar a aceleração.",
+  "conhecimento": "O peso aparente depende do sentido da aceleração; em queda livre, a normal é nula, mas o peso continua o mesmo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-01-1-26",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Leis de Newton e atrito",
+  "subassunto": "Primeira lei e velocidade constante",
+  "dificuldade": 5,
+  "raciocinio": "Ver que a aceleração é zero e aplicar F = m × a.",
+  "enunciado": "Uma viatura trafega a 100 km/h constantes em trecho reto e plano. Como ela está em movimento, a força motriz aplicada pelas rodas é maior que a soma das forças de resistência, e a força resultante sobre a viatura aponta no sentido do movimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: manter a velocidade não exige força sobrando. Se sobrasse força, a viatura ganharia velocidade; velocidade constante é equilíbrio, como quem empurra um carrinho exatamente na medida do atrito.\nFórmula: F resultante = m × a. Velocidade constante em linha reta → a = 0 → F resultante = 0.\nPasso 1: v constante e trajetória reta → a = 0.\nPasso 2: F resultante = m × 0 = 0.\nPasso 3: exemplo: se ar e rolamento somam 1.200 N, a força motriz também vale 1.200 N; com 1.500 N, uma viatura de 1.500 kg aceleraria a 300 ÷ 1.500 = 0,2 m/s².\nConclusão: força motriz e resistências se equilibram; a resultante é nula, e não voltada para a frente.\nRegra rápida: movimento retilíneo uniforme = resultante zero (primeira lei, inércia).",
+  "pegadinha": "Achar que todo movimento exige uma força resultante a favor dele.",
+  "conhecimento": "Pela primeira lei, em movimento retilíneo uniforme a força resultante é nula.",
   "origem": "inedita"
  },
  {
@@ -4072,1792 +5952,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O recurso no prazo suspende os efeitos da penalidade. O intempestivo, isto é, fora do prazo, não tem esse efeito e deve ser arquivado (art. 285, §§ 1º e 5º).",
   "pegadinha": "Achar que todo recurso suspende a multa.",
   "conhecimento": "Recurso intempestivo: sem efeito suspensivo e arquivado (art. 285, §§ 1º e 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-06",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "prazo para julgar o recurso",
-  "dificuldade": 5,
-  "enunciado": "A Jari dispõe de doze meses, contados do recebimento do recurso, para julgá-lo, sob pena de prescrição da pretensão punitiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo é de 24 meses, contado do recebimento do recurso pelo órgão julgador (art. 285, § 6º). A consequência está certa: passar do prazo leva à prescrição da pretensão punitiva (art. 289-A).",
-  "pegadinha": "A consequência verdadeira faz aceitar o prazo errado.",
-  "conhecimento": "Jari: 24 meses para julgar; depois, prescrição (arts. 285, § 6º, e 289-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-07",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso pela autoridade",
-  "dificuldade": 5,
-  "enunciado": "Provido pela Jari o recurso do condutor, a autoridade que impôs a penalidade pode recorrer dessa decisão no prazo de trinta dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288, § 1º, permite recurso dos dois lados. Se a Jari nega, recorre o responsável pela infração. Se a Jari aceita o recurso, quem pode recorrer é a autoridade que aplicou a penalidade.",
-  "pegadinha": "Pensar que só o condutor recorre.",
-  "conhecimento": "Decisão da Jari a favor do condutor: a autoridade pode recorrer em 30 dias (art. 288, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-08",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "segunda instância de multa da União",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra decisão da Jari em multa aplicada por órgão da União é julgado pelo Cetran do estado em que a infração foi cometida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando a penalidade é de órgão da União, quem julga é um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (art. 289, I). O Cetran julga as penalidades de órgãos estaduais e municipais.",
-  "pegadinha": "Aplicar a regra dos órgãos estaduais à multa federal.",
-  "conhecimento": "Multa de órgão da União: colegiado especial; de estado ou município: Cetran (art. 289).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-09",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "quem nomeia os membros do Cetran",
-  "dificuldade": 5,
-  "enunciado": "Os membros do Cetran são nomeados pelo Governador do estado, devem ter reconhecida experiência em trânsito e cumprem mandato de dois anos, admitida a recondução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
-  "pegadinha": "Trocar a recondução admitida por recondução vedada.",
-  "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-10",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso sem pagamento da multa",
-  "dificuldade": 5,
-  "enunciado": "O recurso do infrator à Jari prescinde do pagamento prévio da multa, exigência que o CTB mantém para o recurso em segunda instância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
-  "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
-  "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-11",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso apresentado no domicílio",
-  "dificuldade": 5,
-  "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado ao órgão de trânsito da residência do infrator, que o remeterá à autoridade que impôs a penalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 287 facilita a defesa de quem mora longe do lugar da infração. O órgão da residência só recebe e encaminha. Quem puniu continua sendo o responsável pelo processo.",
-  "pegadinha": "Achar que o órgão do domicílio passa a julgar o recurso.",
-  "conhecimento": "Infração em outra localidade: o recurso pode ser entregue no órgão do domicílio (art. 287).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-12",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "informações pedidas pela Jari",
-  "dificuldade": 5,
-  "enunciado": "Entre as competências da Jari está a de anular de ofício as autuações em que observar problemas que se repitam sistematicamente, ainda que não tenha havido recurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Jari julga recursos. Quando percebe problemas que se repetem nas autuações, ela encaminha a informação aos órgãos de trânsito (art. 17, III). Não há previsão de anular autuação sem recurso.",
-  "pegadinha": "O começo lembra o texto da lei, mas a providência é outra.",
-  "conhecimento": "Jari: julga recursos, pede informações e comunica problemas repetidos (art. 17).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-13",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "encerramento da instância administrativa",
-  "dificuldade": 5,
-  "enunciado": "A falta de interposição de recurso no prazo legal encerra a instância administrativa de julgamento da penalidade, assim como a encerra o julgamento do recurso contra a decisão da Jari.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 290 lista os casos de encerramento. Entre eles estão o julgamento do recurso contra a decisão da Jari e a falta de recurso no prazo. Também encerra o pagamento com reconhecimento da infração, sem defesa nem recurso.",
-  "pegadinha": "Supor que só o julgamento final encerra o processo.",
-  "conhecimento": "Encerram a via administrativa: julgamento em 2ª instância, falta de recurso no prazo ou pagamento com reconhecimento (art. 290).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-14",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "credenciamento de escolta",
-  "dificuldade": 5,
-  "enunciado": "No âmbito das rodovias e estradas federais, compete à PRF credenciar os serviços de escolta, bem como fiscalizar e adotar medidas de segurança relativas à remoção de veículos, à escolta e ao transporte de carga indivisível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a competência do art. 20, V. Além de fiscalizar, a PRF credencia quem presta o serviço de escolta de cargas.",
-  "pegadinha": "Atribuir o credenciamento ao órgão rodoviário.",
-  "conhecimento": "A PRF credencia os serviços de escolta (CTB, art. 20, V).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-15",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão e comunicação",
-  "dificuldade": 5,
-  "enunciado": "Aplicada pela PRF a suspensão do direito de dirigir prevista de forma específica para a infração, a penalidade deve ser comunicada ao Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF pode aplicar essa suspensão, mas a comunicação é feita ao órgão máximo executivo de trânsito da União (art. 20, XII), e não ao Contran, que é o órgão normativo.",
-  "pegadinha": "Só o destinatário da comunicação foi trocado.",
-  "conhecimento": "Suspensão aplicada pela PRF: comunicar ao órgão máximo executivo de trânsito da União (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-16",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "patrimônio protegido pelo patrulhamento",
-  "dificuldade": 5,
-  "enunciado": "O patrulhamento ostensivo realizado pela PRF tem por objetivo preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, II, inclui os dois patrimônios, o da União e o de terceiros. Terceiros são as outras pessoas, físicas ou jurídicas.",
-  "pegadinha": "Achar que a PRF protege só o patrimônio da União.",
-  "conhecimento": "Patrulhamento: ordem, incolumidade das pessoas, patrimônio da União e de terceiros (art. 20, II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-17",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "estudos sobre sinistros",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, cabendo ao órgão rodoviário federal, com exclusividade, adotar medidas operacionais preventivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A própria PRF adota ou indica as medidas operacionais preventivas e depois as encaminha ao órgão rodoviário federal (art. 20, VII). Não existe a exclusividade citada.",
-  "pegadinha": "A primeira parte é cópia da lei; o erro vem na divisão de tarefas.",
-  "conhecimento": "A PRF coleta dados, faz estudos e adota ou indica medidas preventivas (art. 20, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-18",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "poluentes e ruído",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga e prestar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 20, XI. A fiscalização de poluentes e ruído nas rodovias federais é da PRF. Já o apoio às ações próprias dos órgãos ambientais depende de pedido.",
-  "pegadinha": "Pensar que o tema é só dos órgãos ambientais.",
-  "conhecimento": "Poluentes e ruído: fiscalização da PRF, com apoio aos órgãos ambientais quando solicitado (art. 20, XI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-19",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "arrecadação de estadia e remoção",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias federais, a PRF arrecada as multas que aplica, mas os valores de estadia e remoção de veículos são arrecadados pelo órgão executivo rodoviário da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, III, dá à PRF a arrecadação das multas e também dos valores de estadia e remoção de veículos, objetos e animais, além dos de escolta de cargas superdimensionadas ou perigosas.",
-  "pegadinha": "Reconhecer a multa e duvidar do resto.",
-  "conhecimento": "A PRF arrecada multas e valores de estadia, remoção e escolta (art. 20, III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-20",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "educação para o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A participação da PRF em projetos e programas de educação e segurança deve seguir as diretrizes estabelecidas pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, IX, manda a PRF promover e participar desses projetos e programas de acordo com as diretrizes do Contran, que é o órgão normativo do sistema.",
-  "pegadinha": "Trocar o Contran pelo órgão máximo executivo.",
-  "conhecimento": "Programas de educação da PRF seguem as diretrizes do Contran (art. 20, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-21",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "direito de vizinhança",
-  "dificuldade": 5,
-  "enunciado": "Constatada construção não autorizada na faixa da rodovia federal, cabe à PRF comunicar o fato ao órgão rodoviário, único competente para promover a interdição da obra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF deve zelar pelas normas do direito de vizinhança e promover ela mesma a interdição de construções e instalações não autorizadas (art. 20, VI). O que ela pede ao órgão rodoviário são medidas emergenciais.",
-  "pegadinha": "Confundir a interdição com o pedido de medidas emergenciais.",
-  "conhecimento": "A PRF promove a interdição de construções não autorizadas (art. 20, VI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-22",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "integração para compensação de multas",
-  "dificuldade": 5,
-  "enunciado": "A integração da PRF a outros órgãos do Sistema Nacional de Trânsito, para arrecadação e compensação das multas que impõe, visa, entre outros fins, à unificação do licenciamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, X, aponta como finalidades a unificação do licenciamento e a simplificação e a rapidez das transferências de veículos e de prontuários entre as unidades da Federação.",
-  "pegadinha": "Achar que licenciamento não tem relação com a PRF.",
-  "conhecimento": "Integração da PRF: arrecadar e compensar multas, com vistas à unificação do licenciamento (art. 20, X).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-23",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "âmbito de atuação",
-  "dificuldade": 5,
-  "enunciado": "As competências atribuídas à PRF pelo CTB são exercidas nas rodovias federais, ao passo que nas estradas federais, por não serem pavimentadas, a fiscalização cabe à polícia militar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20 fala em rodovias e estradas federais. O pavimento diferencia uma da outra, mas não muda a competência da PRF.",
-  "pegadinha": "A diferença entre estrada e rodovia é verdadeira, mas não serve para isso.",
-  "conhecimento": "A PRF atua nas rodovias e nas estradas federais (art. 20, caput).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-24",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão por pontos",
-  "dificuldade": 5,
-  "enunciado": "Não se inclui entre as competências da PRF a aplicação da suspensão do direito de dirigir decorrente da soma de pontos do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
-  "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
-  "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-01",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "parada obrigatória à frente",
-  "dificuldade": 5,
-  "enunciado": "A placa que avisa “parada obrigatória à frente” classifica-se como de advertência e, por si só, não obriga o condutor a parar no ponto em que ela está instalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa placa avisa que adiante existe uma parada obrigatória. Quem manda parar é a outra, a octogonal com a palavra “PARE”, que é de regulamentação e vale no local onde está.",
-  "pegadinha": "O nome “parada obrigatória” leva a pensar em placa de regulamentação.",
-  "conhecimento": "Advertência avisa do que vem à frente; regulamentação manda.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-02",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas sobre ciclistas",
-  "dificuldade": 5,
-  "enunciado": "As placas “passagem sinalizada de ciclistas” e “circulação exclusiva de ciclistas” classificam-se, ambas, como placas de advertência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira avisa que há ciclistas atravessando e é de advertência. A segunda impõe quem pode circular ali e, por isso, é de regulamentação.",
-  "pegadinha": "O mesmo assunto, ciclistas, aparece em dois tipos de placa.",
-  "conhecimento": "Passagem sinalizada: advertência. Circulação exclusiva: regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-03",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "duplo sentido de circulação",
-  "dificuldade": 5,
-  "enunciado": "As placas que informam o sentido de circulação da via e o duplo sentido de circulação são de regulamentação, ainda que pareçam ter caráter apenas informativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Elas dizem em que sentido se pode circular. Quem anda no sentido contrário descumpre uma ordem. Por isso são de regulamentação, e não de indicação.",
-  "pegadinha": "Confundir informar a regra com apenas orientar o caminho.",
-  "conhecimento": "Placas de sentido de circulação são de regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-04",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "cores das placas de indicação",
-  "dificuldade": 5,
-  "enunciado": "Nas placas de indicação, o fundo marrom identifica os serviços auxiliares, como posto de abastecimento e hospital, e o fundo azul identifica os atrativos turísticos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As cores foram trocadas. O azul é dos serviços auxiliares, e o marrom é dos atrativos turísticos. O verde costuma ser usado na orientação de destino nas rodovias.",
-  "pegadinha": "As duas cores existem; só mudaram de lugar.",
-  "conhecimento": "Azul: serviços auxiliares. Marrom: atrativos turísticos. Verde: destino.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-05",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "Cruz de Santo André",
-  "dificuldade": 5,
-  "enunciado": "A Cruz de Santo André, utilizada em passagem de nível, é sinal de advertência que não segue a forma padrão desse tipo de placa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A forma padrão da advertência é a quadrada, com uma diagonal na vertical. A Cruz de Santo André tem forma de X e, mesmo assim, é de advertência.",
-  "pegadinha": "Excluir a cruz da advertência por não ter a forma de losango.",
-  "conhecimento": "Cruz de Santo André: advertência com forma própria, em X.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-06",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas educativas",
-  "dificuldade": 5,
-  "enunciado": "As placas que indicam atrativos turísticos e as placas educativas classificam-se como de indicação, ao passo que as de identificação de rodovia classificam-se como de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As três são placas de indicação. Identificar a rodovia é orientar o usuário, e não impor uma ordem. A regulamentação traz obrigações, proibições e restrições.",
-  "pegadinha": "Duas das três classificações estão certas; o erro está na última.",
-  "conhecimento": "Identificação de rodovia, atrativos turísticos e educativas: todas de indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-07",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "advertência em obras",
-  "dificuldade": 5,
-  "enunciado": "Na sinalização temporária de obras, as placas de advertência utilizam fundo laranja, em lugar do amarelo da sinalização permanente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cor laranja avisa que a situação é temporária. A advertência comum, permanente, continua com fundo amarelo e símbolo preto.",
-  "pegadinha": "Lembrar só do amarelo como cor da advertência.",
-  "conhecimento": "Advertência temporária de obras: fundo laranja.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-08",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "tarja vermelha",
-  "dificuldade": 5,
-  "enunciado": "Excetuadas as placas de parada obrigatória e de dê a preferência, as placas de regulamentação têm forma circular, fundo branco, orla vermelha e tarja vermelha na diagonal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A forma circular, o fundo branco e a orla vermelha são a regra. A tarja na diagonal aparece só nas placas que proíbem. As de obrigação, como a de sentido obrigatório, não têm tarja.",
-  "pegadinha": "Três características corretas escondem a quarta, que não é geral.",
-  "conhecimento": "Tarja vermelha: só nas placas de proibição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-09",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "mensagens variáveis",
-  "dificuldade": 5,
-  "enunciado": "Um painel eletrônico que informa ao condutor, por mensagens que se alteram conforme as condições do trânsito, pode integrar a sinalização vertical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização vertical transmite mensagens de caráter permanente e, eventualmente, variável. O que a define é a posição vertical, ao lado da pista ou suspenso sobre ela, e não a placa fixa.",
-  "pegadinha": "Achar que painel eletrônico é sempre sinalização luminosa.",
-  "conhecimento": "Sinalização vertical: mensagem permanente e, eventualmente, variável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-10",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "estacionamento de uso coletivo",
-  "dificuldade": 5,
-  "enunciado": "A instalação da sinalização de trânsito no estacionamento de um supermercado aberto ao público cabe ao órgão municipal de trânsito, por se tratar de via terrestre para os efeitos do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O estacionamento de uso coletivo é mesmo tratado como via terrestre. Porém a responsabilidade pela instalação da sinalização ali é do proprietário (art. 80, § 3º).",
-  "pegadinha": "O motivo apresentado é verdadeiro, mas não muda o responsável.",
-  "conhecimento": "Estacionamento privado de uso coletivo e condomínio: sinaliza o proprietário (art. 80, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-11",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "publicidade ao longo da via",
-  "dificuldade": 5,
-  "enunciado": "A instalação de painel publicitário ao longo da via, sem contato com a sinalização, depende de prévia aprovação do órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 83 não proíbe a publicidade ao longo da via. Ele exige aprovação prévia. O que é proibido é colocar publicidade sobre o sinal ou junto dele (art. 82).",
-  "pegadinha": "Confundir com a proibição total de publicidade na própria placa.",
-  "conhecimento": "Publicidade ao longo da via: permitida com aprovação prévia (art. 83).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-12",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "quem autoriza a sinalização experimental",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran autorizar, em caráter experimental e por período prefixado, a utilização de sinalização não prevista no CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem autoriza é o órgão máximo executivo de trânsito da União (art. 80, § 2º). O caráter experimental e o período prefixado estão de acordo com a lei.",
-  "pegadinha": "O texto antigo da lei citava o Contran, e muitos materiais ainda repetem isso.",
-  "conhecimento": "Sinalização experimental: autoriza o órgão máximo executivo de trânsito da União.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-13",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "sinalização de vagas reservadas",
-  "dificuldade": 5,
-  "enunciado": "As vagas de estacionamento regulamentado devem ter, além da placa que indica a sua destinação, placa com os dados sobre a infração por estacionamento indevido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a exigência do art. 86-A, que vale, por exemplo, para vagas de pessoa idosa e de pessoa com deficiência. São duas informações: para quem é a vaga e qual a infração de quem a usa sem direito.",
-  "pegadinha": "Achar que basta a placa com o símbolo da vaga.",
-  "conhecimento": "Vaga regulamentada: placa da destinação e placa com os dados da infração (art. 86-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-14",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "efeito da sinalização insuficiente",
-  "dificuldade": 5,
-  "enunciado": "Constatada a insuficiência da sinalização no local da infração, a multa aplicada deve ser convertida em advertência por escrito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com sinalização insuficiente ou incorreta, nenhuma sanção é aplicada (art. 90). A advertência por escrito também é penalidade e, por isso, não pode substituir a multa nesse caso.",
-  "pegadinha": "A conversão parece uma solução justa, mas não existe na lei.",
-  "conhecimento": "Sinalização insuficiente ou incorreta: não se aplica sanção alguma (art. 90).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-15",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "decisão sobre o pedido experimental",
-  "dificuldade": 5,
-  "enunciado": "Diante do pedido de uso de sinalização experimental, o órgão máximo executivo de trânsito da União pode autorizar o uso, autorizar somente testes ou proibir a sinalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regulamentação dá essas três saídas. Autorizar testes é um passo menor do que autorizar o uso na via pelo prazo pedido.",
-  "pegadinha": "Pensar que a resposta só pode ser sim ou não.",
-  "conhecimento": "Pedido experimental: autorizar o uso, autorizar testes ou proibir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-16",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "obstáculo na calçada",
-  "dificuldade": 5,
-  "enunciado": "O obstáculo à livre circulação que não possa ser retirado deve ser devida e imediatamente sinalizado, ainda que esteja na calçada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 94 trata da via e também da calçada. Primeiro se retira o obstáculo. Se isso não for possível, ele precisa ser sinalizado na hora.",
-  "pegadinha": "Achar que a regra só protege os veículos.",
-  "conhecimento": "Obstáculo na via ou na calçada: retirar ou, se impossível, sinalizar de imediato (art. 94).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-17",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa e responsabilidade civil e penal",
-  "dificuldade": 5,
-  "enunciado": "A multa aplicada a quem inicia evento na via sem a permissão prévia exclui a responsabilização civil pelos mesmos fatos, mas não a penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A multa é aplicada independentemente das cominações cíveis e penais (art. 95, § 3º). Assim, o responsável pode pagar a multa, indenizar os danos e ainda responder pelo crime, se houver.",
-  "pegadinha": "Só metade da afirmação é verdadeira.",
-  "conhecimento": "Multa do art. 95 não afasta responsabilidade civil nem penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-18",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa diária até regularizar",
-  "dificuldade": 5,
-  "enunciado": "Além da multa pelo descumprimento das regras sobre obras na via, incide multa diária no mesmo valor, contada a partir do prazo final concedido pela autoridade de trânsito, até a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê as duas. A multa diária não corre desde o primeiro dia da obra. Ela começa quando termina o prazo dado pela autoridade para regularizar.",
-  "pegadinha": "Contar a multa diária desde o início da obra.",
-  "conhecimento": "Multa diária: começa após o prazo final concedido pela autoridade (art. 95, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-19",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "projeto de polo atrativo de trânsito",
-  "dificuldade": 5,
-  "enunciado": "O projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem previsão de área para estacionamento, desde que indique as vias de acesso e conte com a anuência do órgão de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 93 exige três coisas juntas: anuência prévia do órgão com circunscrição sobre a via, área para estacionamento e indicação das vias de acesso adequadas. Uma não substitui a outra.",
-  "pegadinha": "Dois requisitos verdadeiros são usados para dispensar o terceiro.",
-  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso (art. 93).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-20",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "normas de engenharia de tráfego",
-  "dificuldade": 5,
-  "enunciado": "As normas e os regulamentos adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego são estabelecidos pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 91. O órgão local escolhe e executa a solução na sua via, mas segue os padrões fixados pelo Contran.",
-  "pegadinha": "Atribuir a norma ao órgão rodoviário, que só a executa.",
-  "conhecimento": "Padrões nacionais de Engenharia de Tráfego: Contran (art. 91).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-21",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa ao servidor",
-  "dificuldade": 5,
-  "enunciado": "O servidor público responsável pela aprovação de projeto de polo atrativo de trânsito em desacordo com o CTB não se sujeita à multa diária, prevista apenas para as irregularidades em obras e eventos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 4º, alcança quem descumpre o próprio art. 95 e também os arts. 93 e 94. Como o polo atrativo está no art. 93, o servidor responsável paga multa diária de 50% do dia de vencimento ou remuneração.",
-  "pegadinha": "A multa fica no artigo das obras, mas alcança os dois anteriores.",
-  "conhecimento": "Servidor: multa diária de 50% do dia de remuneração, nos casos dos arts. 93, 94 e 95.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-22",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "fixação do valor da multa",
-  "dificuldade": 5,
-  "enunciado": "Na fixação da multa pelo descumprimento das regras sobre obras e eventos na via, consideram-se a dimensão da obra ou do evento e o prejuízo causado ao trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB dá um valor mínimo e um máximo. Para escolher o valor, a autoridade olha o tamanho da obra ou do evento e quanto o trânsito foi prejudicado (art. 95, § 3º).",
-  "pegadinha": "Procurar critérios como reincidência ou renda, que não estão na regra.",
-  "conhecimento": "Critérios da multa: dimensão da obra ou evento e prejuízo ao trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-23",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "quem avisa a comunidade",
-  "dificuldade": 5,
-  "enunciado": "Em caso de interdição programada da via, cabe ao responsável pela obra avisar a comunidade, pelos meios de comunicação social, com quarenta e oito horas de antecedência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
-  "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
-  "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-24",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "evento em rodovia federal",
-  "dificuldade": 5,
-  "enunciado": "A permissão prévia para evento que possa interromper a circulação em uma rodovia federal deve ser dada pelo órgão com circunscrição sobre a rodovia, não bastando a autorização do município em que o trecho se localiza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95 exige permissão de quem tem circunscrição sobre a via. Na rodovia federal, esse órgão é da União. O município não decide sobre ela, mesmo que o trecho passe pelo seu território.",
-  "pegadinha": "Confundir o lugar do evento com quem responde pela via.",
-  "conhecimento": "A permissão é do órgão com circunscrição sobre a via (art. 95).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-25",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "natureza da punição",
-  "dificuldade": 5,
-  "enunciado": "Iniciar obra que perturbe a circulação sem permissão prévia é infração gravíssima, com registro de sete pontos na habilitação do responsável pela execução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê uma multa própria, entre R$ 81,35 e R$ 488,10, além da multa diária. Não há classificação em leve, média, grave ou gravíssima nem pontos na habilitação.",
-  "pegadinha": "Usar a tabela de infrações dos condutores para quem executa obra.",
-  "conhecimento": "Obra sem permissão: multa própria de R$ 81,35 a R$ 488,10, sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-01",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Processo de habilitação e exames",
-  "subassunto": "quem pode aplicar os exames",
-  "dificuldade": 5,
-  "enunciado": "Os exames de habilitação, inclusive o de direção veicular, podem ser aplicados por entidades privadas credenciadas pelo órgão executivo de trânsito, conforme as normas do Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O credenciamento de entidades públicas ou privadas é possível para os exames de habilitação, mas o art. 148 deixa de fora justamente o de direção veicular.",
-  "pegadinha": "A palavra “inclusive” ocupa o lugar de “exceto”.",
-  "conhecimento": "Exames podem ser credenciados, exceto o de direção veicular (art. 148).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-02",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "retenção de transporte coletivo",
-  "dificuldade": 5,
-  "enunciado": "A critério do agente, pode deixar de ser retido de imediato o ônibus que transporta passageiros, desde que ofereça condições de segurança para circular em via pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
-  "pegadinha": "Achar que a retenção é sempre automática.",
-  "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-03",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "falta de condutor habilitado",
-  "dificuldade": 5,
-  "enunciado": "Se nenhum condutor habilitado se apresentar no local, o veículo em condições de segurança permanecerá retido na via, sob a guarda do agente, até o prazo de trinta dias para a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
-  "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
-  "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-04",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "limite da cobrança da estada",
-  "dificuldade": 5,
-  "enunciado": "Um veículo que ficou nove meses no depósito só pode ter a estada cobrada, no máximo, pelo período correspondente a seis meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cobrança é feita pelos dias em que o veículo ficou no depósito, mas tem teto de seis meses (art. 271, § 10). Os três meses restantes não podem ser cobrados.",
-  "pegadinha": "Aplicar só a primeira parte da regra, a do período integral.",
-  "conhecimento": "Despesas de remoção e estada: período integral em dias, até o limite de seis meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-05",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "notificação do proprietário ausente",
-  "dificuldade": 5,
-  "enunciado": "Não estando presente o proprietário no momento da remoção do veículo, a notificação sobre as providências para a restituição será feita diretamente por edital, no prazo de dez dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de dez dias está certo, mas a notificação vai primeiro por remessa postal ou meio tecnológico que garanta a ciência. O edital só é usado se essa tentativa falhar (art. 271, § 6º).",
-  "pegadinha": "O edital direto é a regra para o veículo licenciado no exterior.",
-  "conhecimento": "Proprietário ausente: notificação em dez dias, por via postal ou tecnológica; edital só depois.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-06",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "documento digital",
-  "dificuldade": 5,
-  "enunciado": "A apresentação da CNH apenas em meio digital não impede a medida administrativa de recolhimento do documento, que se efetiva por registro no Renach.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Não há papel para o agente guardar, mas a medida existe. Ela é feita no Renach para os documentos de habilitação e no Renavam para os documentos do veículo (art. 269, § 5º).",
-  "pegadinha": "Pensar que o documento digital impede a medida administrativa.",
-  "conhecimento": "Documento digital: recolhimento por registro no Renach ou no Renavam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-07",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "transbordo da carga",
-  "dificuldade": 5,
-  "enunciado": "O transbordo da carga com peso excedente é feito à custa do embarcador e, uma vez realizado, afasta a multa por excesso de peso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem paga o transbordo é o proprietário do veículo, e a multa continua aplicável (art. 275). O transbordo serve apenas para que o veículo possa seguir viagem.",
-  "pegadinha": "Corrigir a irregularidade não apaga a infração já cometida.",
-  "conhecimento": "Transbordo: à custa do proprietário do veículo e sem prejuízo da multa (art. 275).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-08",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "veículo sinistrado sem responsável",
-  "dificuldade": 5,
-  "enunciado": "O veículo sinistrado, quando não houver responsável por ele no local, poderá ser removido para o depósito mesmo que não se constate infração de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 279-A autoriza a remoção do veículo abandonado ou sinistrado sem exigir infração. No caso do sinistrado, é preciso que não haja no local quem responda por ele.",
-  "pegadinha": "Ligar toda remoção a uma infração cometida.",
-  "conhecimento": "Veículo abandonado ou sinistrado: remoção independe de infração (art. 279-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-09",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "disco do registrador de velocidade",
-  "dificuldade": 5,
-  "enunciado": "Em sinistro com vítima, o policial que primeiro chegar ao local deve retirar o disco do registrador instantâneo de velocidade e tempo, para preservar a prova.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nessa situação, somente o perito oficial encarregado do levantamento pode retirar o disco ou a unidade armazenadora (art. 279). Ao policial cabe preservar o local e o equipamento.",
-  "pegadinha": "A finalidade de preservar a prova parece justificar a retirada.",
-  "conhecimento": "Sinistro com vítima: só o perito oficial retira o disco do registrador (art. 279).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-10",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "reparo fora do depósito",
-  "dificuldade": 5,
-  "enunciado": "Se o reparo exigido para a liberação não puder ser feito no depósito, o veículo removido será liberado para conserto na forma transportada, mediante autorização e com prazo para reapresentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O veículo sai para ser consertado, mas não sai rodando. A autoridade autoriza o transporte e marca o prazo para que ele seja reapresentado (art. 271, § 3º).",
-  "pegadinha": "Supor que o veículo só sai depois de consertado.",
-  "conhecimento": "Reparo impossível no depósito: sai transportado, com autorização e prazo de reapresentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-11",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "venda sem transferência",
-  "dificuldade": 5,
-  "enunciado": "Vendido o veículo e não transferida a propriedade em trinta dias, a medida administrativa prevista é o recolhimento do Certificado de Licenciamento Anual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nesse caso, recolhe-se o Certificado de Registro (art. 273, II). O de Licenciamento Anual é recolhido, por exemplo, quando o prazo de licenciamento está vencido (art. 274, II).",
-  "pegadinha": "Trocar os dois certificados do veículo.",
-  "conhecimento": "Propriedade não transferida em trinta dias: recolhe-se o Certificado de Registro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-12",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "excesso de peso nos eixos",
-  "dificuldade": 5,
-  "enunciado": "A infração é de responsabilidade do transportador se a carga de um único remetente, com peso corretamente declarado e dentro do limite total, causar excesso em um dos eixos por má distribuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O transportador responde pelo excesso nos eixos (art. 257, § 5º). O embarcador só responderia se, além de único remetente, tivesse declarado peso menor que o aferido, o que não ocorreu.",
-  "pegadinha": "Ver “único remetente” e apontar logo o embarcador.",
-  "conhecimento": "Excesso nos eixos sem declaração a menor: responde o transportador.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-13",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "responsabilidade solidária",
-  "dificuldade": 5,
-  "enunciado": "Havendo responsabilidade solidária entre o proprietário e o condutor, é imposta uma só penalidade, cujo valor pode ser cobrado integralmente de qualquer um dos dois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
-  "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
-  "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-14",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "indicação do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "A indicação do principal condutor pelo proprietário só produz a inscrição do nome no Renavam depois de aceita pela pessoa indicada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O proprietário pode indicar, mas ninguém vira principal condutor sem concordar. Depois da aceitação, o nome entra em campo próprio do cadastro do veículo (art. 257, § 10).",
-  "pegadinha": "Tratar a indicação como ato só do proprietário.",
-  "conhecimento": "Principal condutor: indicação do proprietário e aceitação do indicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-15",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "exclusão do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "Uma vez inscrito no Renavam, o principal condutor só pode ser excluído do cadastro a pedido do proprietário do veículo ou em razão da transferência da propriedade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O próprio principal condutor também pode pedir a exclusão. Ela ocorre ainda quando outro principal condutor é indicado (art. 257, § 11).",
-  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas não são as únicas.",
-  "conhecimento": "Exclusão: venda do veículo, pedido do condutor ou do proprietário e nova indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-16",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor sem categoria compatível",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao proprietário a responsabilidade pela infração referente à falta de habilitação compatível daquele que conduz o seu veículo, quando ela for exigida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 257, § 2º, coloca a habilitação legal e compatível dos condutores entre os deveres do proprietário. Antes de entregar o veículo, ele deve conferir se a categoria do documento serve.",
-  "pegadinha": "Achar que tudo o que envolve a CNH é só do condutor.",
-  "conhecimento": "Habilitação compatível de quem conduz: dever do proprietário (art. 257, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-17",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "início do prazo de indicação",
-  "dificuldade": 5,
-  "enunciado": "Quando a identificação do infrator não é imediata, o proprietário tem trinta dias, contados da data da infração, para apresentá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São trinta dias, mas contados da notificação da autuação (art. 257, § 7º). Se a contagem começasse na data da infração, o prazo poderia acabar antes de o proprietário saber da autuação.",
-  "pegadinha": "O número está certo; o início da contagem, não.",
-  "conhecimento": "Indicação do condutor: trinta dias da notificação da autuação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-18",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor identificado na abordagem",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor for identificado na abordagem, a empresa proprietária do veículo não se sujeita à nova multa por falta de identificação do infrator.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A nova multa pune a pessoa jurídica que deixa de apresentar o infrator desconhecido (art. 257, § 8º). Se o agente já identificou o condutor no local, não há nada a indicar.",
-  "pegadinha": "Aplicar a nova multa a toda infração com veículo de empresa.",
-  "conhecimento": "Multa por não indicar condutor: só quando o infrator não foi identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-19",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "licenciamento atrasado",
-  "dificuldade": 5,
-  "enunciado": "Se o veículo sem licenciamento for conduzido por pessoa que não seja a sua proprietária, a infração caberá ao condutor, por ter sido praticada na direção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O licenciamento é condição prévia para o veículo circular, e cuidar dela é dever do proprietário (art. 257, § 2º). Ao condutor cabem os atos de direção, como avançar o sinal.",
-  "pegadinha": "O veículo estava em movimento, mas a falha é anterior à direção.",
-  "conhecimento": "Regularização prévia do veículo: responde o proprietário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-20",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "avaliação psicológica do suspenso",
-  "dificuldade": 5,
-  "enunciado": "O condutor suspenso do direito de dirigir deve, só por esse motivo, submeter-se tanto ao curso de reciclagem quanto à avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão obriga ao curso, mas não à avaliação psicológica. Esta é exigida de quem contribuiu para sinistro grave, foi condenado por delito de trânsito ou põe em risco a segurança do trânsito.",
-  "pegadinha": "Estender a avaliação a todos os casos de reciclagem.",
-  "conhecimento": "Avaliação psicológica: incisos III, IV e V do art. 268; a suspensão fica de fora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-21",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "condutor que põe em risco o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A submissão ao curso de reciclagem do condutor que esteja colocando em risco a segurança do trânsito prescinde de suspensão do direito de dirigir e é acompanhada de avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, V, permite o curso a qualquer tempo nessa hipótese, sem suspensão, pontos ou condenação. O parágrafo único acrescenta a avaliação psicológica.",
-  "pegadinha": "Exigir suspensão anterior para impor o curso.",
-  "conhecimento": "Risco à segurança do trânsito: reciclagem a qualquer tempo, com avaliação psicológica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-22",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "sinistro grave e processo judicial",
-  "dificuldade": 5,
-  "enunciado": "O condutor que tenha contribuído para sinistro grave só pode ser submetido ao curso de reciclagem depois de concluído o processo judicial sobre o fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, III, manda aplicar o curso independentemente de processo judicial. O que importa é ter contribuído para o sinistro grave.",
-  "pegadinha": "Misturar com a hipótese da condenação por delito de trânsito.",
-  "conhecimento": "Sinistro grave com contribuição do condutor: reciclagem sem esperar a Justiça.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-23",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "nova opção pelo curso preventivo",
-  "dificuldade": 5,
-  "enunciado": "O motorista profissional que optar pelo curso preventivo de reciclagem não poderá fazer nova opção por ele no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O curso preventivo elimina os pontos e evita a suspensão. Para que não seja usado sem limite, o CTB impede nova opção dentro de doze meses (art. 261, § 7º).",
-  "pegadinha": "Pensar que o curso pode ser refeito sempre que os pontos voltarem.",
-  "conhecimento": "Curso preventivo: uma opção a cada período de doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-24",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "pontos na advertência",
-  "dificuldade": 5,
-  "enunciado": "A penalidade de advertência por escrito dispensa o infrator do pagamento da multa, mas mantém o registro dos pontos da infração no prontuário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A advertência entra no lugar da multa e não gera pontos. Ela é registrada apenas para que se saiba que o infrator já recebeu o benefício.",
-  "pegadinha": "Achar que o benefício alcança só o valor da multa.",
-  "conhecimento": "Advertência por escrito: sem multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-25",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "devolução da CNH",
-  "dificuldade": 5,
-  "enunciado": "Cumprido o prazo da suspensão, a CNH só é devolvida ao condutor depois de realizado também o curso de reciclagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB exige as duas coisas: cumprir a penalidade e fazer o curso (art. 261, § 2º). Terminado só o prazo, o condutor continua sem poder dirigir.",
-  "pegadinha": "Considerar que o fim do prazo, sozinho, encerra a restrição.",
-  "conhecimento": "Devolução da CNH: prazo cumprido e curso de reciclagem feito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "passageiro de ônibus sem cinto",
-  "dificuldade": 5,
-  "enunciado": "Em linha regular interestadual de ônibus, a infração praticada pelo passageiro que viaja sem o cinto de segurança não gera pontos para o condutor do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 259, § 4º, I, retira do condutor os pontos das infrações praticadas por passageiros do transporte rodoviário de longa distância. A infração existe, mas a pontuação não recai sobre ele.",
-  "pegadinha": "No carro particular, a falta do cinto do passageiro gera pontos ao condutor.",
-  "conhecimento": "Infração do passageiro de ônibus de longa distância: sem pontos para o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "pontos e multa agravada",
-  "dificuldade": 5,
-  "enunciado": "A infração gravíssima punida com multa multiplicada por três gera vinte e um pontos no prontuário do condutor, pois o fator multiplicador também se aplica à pontuação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O fator multiplicador atinge só o valor da multa. A infração gravíssima vale sete pontos, qualquer que seja o agravamento da multa (arts. 258, § 2º, e 259).",
-  "pegadinha": "Multiplicar os pontos junto com o dinheiro.",
-  "conhecimento": "Fator multiplicador altera o valor da multa, nunca os pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quando a multa é agravada",
-  "dificuldade": 5,
-  "enunciado": "O enquadramento de uma infração como gravíssima não basta, por si só, para que a multa seja multiplicada, pois o fator precisa estar previsto no CTB para aquela infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Há infrações gravíssimas com multa simples, como transportar criança sem as normas de segurança. O fator multiplicador só vale onde o próprio artigo o prevê (art. 258, § 2º).",
-  "pegadinha": "Associar toda gravíssima à multa multiplicada.",
-  "conhecimento": "Multa agravada depende de previsão expressa no artigo da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "objeto atirado do veículo",
-  "dificuldade": 5,
-  "enunciado": "O condutor que atira uma lata vazia pela janela do carro comete infração leve, desde que nenhum outro usuário da via seja atingido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172). A lei não exige que alguém seja atingido nem reduz a natureza quando não há dano.",
-  "pegadinha": "A condição sobre o dano foi inventada e parece razoável.",
-  "conhecimento": "Atirar ou abandonar objetos na via: infração média (art. 172).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "soma de pontos",
-  "dificuldade": 5,
-  "enunciado": "Um condutor identificado que cometeu uma infração grave, uma infração média e, em outra data, disputou corrida na via soma nove pontos no prontuário em razão dessas três infrações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A grave vale cinco pontos e a média vale quatro, o que dá nove. Disputar corrida é gravíssima, mas já é punida de forma específica com a suspensão e, por isso, não soma pontos (art. 259, § 4º, III).",
-  "pegadinha": "Somar os sete pontos da gravíssima e chegar a dezesseis.",
-  "conhecimento": "Infração punida de forma específica com suspensão não gera pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quem arrecada a multa",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida em rodovia federal, com veículo registrado em outra unidade da Federação, é imposta e arrecadada pelo órgão executivo de trânsito do local de registro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem impõe e arrecada é o órgão com circunscrição sobre a via onde a infração ocorreu (art. 260). O órgão de registro do veículo pode ser comunicado e notificar o proprietário.",
-  "pegadinha": "Dar importância ao registro do veículo, e não ao local da infração.",
-  "conhecimento": "Multa: impõe e arrecada quem tem circunscrição sobre a via da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-07",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "veículo licenciado no exterior",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida com veículo licenciado no exterior, em trânsito no território nacional, deve ser paga antes da saída do País, respeitado o princípio da reciprocidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 260, § 4º. Depois que o veículo cruza a fronteira, a cobrança ficaria muito difícil, e por isso o pagamento vem antes.",
-  "pegadinha": "Supor que a multa é enviada ao país de origem.",
-  "conhecimento": "Veículo do exterior: multa paga antes de sair do País, com reciprocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-08",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "conceito de infração de trânsito",
-  "dificuldade": 5,
-  "enunciado": "Constitui infração de trânsito somente a inobservância de preceito do próprio CTB, não alcançando o descumprimento da legislação complementar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
-  "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
-  "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-09",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "reincidência em manobra perigosa",
-  "dificuldade": 5,
-  "enunciado": "Na utilização do veículo para exibir manobra perigosa, com derrapagem, a multa de dez vezes é aplicada em dobro se houver reincidência no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 175, parágrafo único, dobra a multa do reincidente. A infração é gravíssima e traz também a suspensão do direito de dirigir.",
-  "pegadinha": "Achar que a reincidência só dobra a multa na embriaguez.",
-  "conhecimento": "Manobra perigosa: gravíssima, dez vezes, em dobro na reincidência em doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-10",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "ameaça a pedestres",
-  "dificuldade": 5,
-  "enunciado": "Dirigir ameaçando pedestres que atravessam a via pública é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A infração é gravíssima e suspende o direito de dirigir, mas a multa é simples, sem fator multiplicador (art. 170). A multa de dez vezes é de outras condutas, como disputar corrida.",
-  "pegadinha": "Só o fator multiplicador está errado.",
-  "conhecimento": "Ameaçar pedestres ou veículos: multa simples e suspensão (art. 170).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-11",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "cadastro desatualizado",
-  "dificuldade": 5,
-  "enunciado": "Deixar de atualizar o cadastro de registro do veículo é infração leve, punida com multa, mas não gera pontos para o condutor identificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 241 prevê a infração leve e a multa. O art. 259, § 4º, II, retira essa infração da contagem de pontos.",
-  "pegadinha": "Aplicar os três pontos da infração leve sem olhar a exceção.",
-  "conhecimento": "Cadastro desatualizado: infração leve, com multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-12",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "criança e adulto sem proteção",
-  "dificuldade": 5,
-  "enunciado": "Transportar criança sem observar as normas de segurança e permitir que passageiro adulto viaje sem cinto em carro particular são infrações de mesma natureza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A falta do cinto é infração grave (art. 167). O transporte irregular de criança é gravíssima (art. 168). A lei trata com mais rigor quem não protege a criança.",
-  "pegadinha": "As duas condutas são parecidas, e a retenção existe nas duas.",
-  "conhecimento": "Sem cinto: grave. Criança sem as normas de segurança: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-13",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "falta de cuidado ao dirigir",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem os cuidados indispensáveis à segurança é infração de natureza menos grave que atirar do veículo objetos na via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A falta de cuidado é infração leve (art. 169). Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172).",
-  "pegadinha": "O senso comum coloca a falta de cuidado como a conduta mais grave.",
-  "conhecimento": "Falta de atenção ou de cuidado: leve. Atirar objetos na via: média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-14",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "direito de dirigir suspenso",
-  "dificuldade": 5,
-  "enunciado": "Dirigir com o direito de dirigir suspenso é infração gravíssima, com multa de três vezes, recolhimento do documento de habilitação e retenção do veículo até que se apresente condutor habilitado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 162, II, trata igual a habilitação cassada e a suspensa. São duas medidas administrativas: uma sobre o documento, outra sobre o veículo.",
-  "pegadinha": "Esquecer uma das duas medidas administrativas.",
-  "conhecimento": "CNH cassada ou suspensa: gravíssima, três vezes, recolhimento e retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-15",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "categoria diferente da exigida",
-  "dificuldade": 5,
-  "enunciado": "Dirigir veículo de categoria diferente da indicada na CNH sujeita o condutor à multa de três vezes, a mesma aplicada a quem dirige sem possuir habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas, mas a multa não é igual. Para categoria diferente, são duas vezes; para quem não possui habilitação, três vezes (art. 162, I e III).",
-  "pegadinha": "A mesma natureza não significa a mesma multa.",
-  "conhecimento": "Sem habilitação: três vezes. Categoria diferente: duas vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-16",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "condutor habilitado sem condições",
-  "dificuldade": 5,
-  "enunciado": "Quem confia a direção a pessoa habilitada, mas visivelmente exausta, comete infração gravíssima punida com multa de valor inferior à aplicada a quem a entrega a pessoa não habilitada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas. Confiar o veículo a quem não está em condições gera multa simples (art. 166). Entregar a direção a pessoa não habilitada gera multa de três vezes (arts. 163 e 162, I).",
-  "pegadinha": "A mesma natureza não significa o mesmo valor de multa.",
-  "conhecimento": "Exausto, mas habilitado: multa simples. Não habilitado: três vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-17",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "entrega a condutor suspenso",
-  "dificuldade": 5,
-  "enunciado": "O proprietário que entrega o carro a pessoa com o direito de dirigir suspenso comete infração grave, e só o condutor responde pela gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infrações e penalidades do art. 162. Assim, o proprietário também comete infração gravíssima, com multa de três vezes.",
-  "pegadinha": "Dar ao proprietário uma punição menor por não estar dirigindo.",
-  "conhecimento": "Entregar a direção: mesma infração e mesma penalidade do condutor irregular.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-18",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "exame toxicológico periódico",
-  "dificuldade": 5,
-  "enunciado": "O condutor da categoria D que deixa passar mais de trinta dias do vencimento do exame toxicológico periódico comete infração, ainda que não seja flagrado dirigindo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 165-D pune a própria falta do exame periódico. Se, além disso, ele for flagrado dirigindo, responderá pela infração do art. 165-B.",
-  "pegadinha": "Exigir o flagrante ao volante em qualquer caso.",
-  "conhecimento": "Toxicológico periódico vencido há mais de trinta dias: infração mesmo sem dirigir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-19",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "toxicológico e suspensão imediata",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem ter feito o exame toxicológico exigido é infração gravíssima punida, já na primeira vez, com multa de cinco vezes e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira vez, a penalidade é só a multa de cinco vezes. A reincidência em até doze meses leva à multa de dez vezes e à suspensão do direito de dirigir (art. 165-B).",
-  "pegadinha": "Antecipar para a primeira infração a punição do reincidente.",
-  "conhecimento": "Sem toxicológico: cinco vezes; na reincidência, dez vezes e suspensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-20",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "perigo no local do sinistro",
-  "dificuldade": 5,
-  "enunciado": "O condutor envolvido em sinistro com vítima que presta socorro, mas, podendo, não adota providências para evitar perigo ao trânsito no local, comete infração gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 176 traz cinco deveres separados. Cumprir um deles não afasta a infração pelo descumprimento de outro. A multa é de cinco vezes, com suspensão do direito de dirigir.",
-  "pegadinha": "Considerar que o socorro prestado cobre os outros deveres.",
-  "conhecimento": "Sinistro com vítima: socorrer, evitar perigo, preservar, remover e identificar-se.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-21",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "falsa declaração de domicílio",
-  "dificuldade": 5,
-  "enunciado": "Fazer falsa declaração de domicílio para fins de habilitação é infração leve, a mesma natureza atribuída a quem deixa de atualizar o cadastro de habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Deixar de atualizar o cadastro é infração leve (art. 241). Mentir sobre o domicílio é infração gravíssima (art. 242), porque há informação falsa, e não simples falta de atualização.",
-  "pegadinha": "Tratar a mentira como simples descuido.",
-  "conhecimento": "Cadastro desatualizado: leve. Declaração falsa de domicílio: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-22",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "calçado do condutor",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com chinelo que não se firma nos pés, conduta que o CTB trata de forma diversa do ato de dirigir descalço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 252, IV, pune o calçado que não se firma nos pés ou que compromete o uso dos pedais. Não há infração prevista para quem dirige sem calçado.",
-  "pegadinha": "A crença popular de que dirigir descalço é proibido.",
-  "conhecimento": "Calçado solto nos pés: infração média. Descalço: sem infração prevista.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-23",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "uma das mãos ao volante",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com apenas uma das mãos, ainda que o faça para acionar equipamento do veículo ou para realizar sinal regulamentar de braço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Dirigir com uma só mão é infração média, mas o art. 252, V, ressalva justamente os sinais de braço, a mudança de marcha e o acionamento de equipamentos e acessórios.",
-  "pegadinha": "A regra é verdadeira; as situações citadas são as exceções.",
-  "conhecimento": "Uma só mão é permitida para sinal de braço, marcha e equipamentos do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-24",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "duas infrações no mesmo fato",
-  "dificuldade": 5,
-  "enunciado": "Se o proprietário entrega o automóvel a pessoa não habilitada e ela passa a conduzi-lo na via, há uma infração praticada pelo condutor e outra praticada pelo proprietário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O condutor infringe o art. 162, I, por dirigir sem habilitação. O proprietário infringe o art. 163, por entregar a direção. São condutas diferentes, cada uma com o seu autor.",
-  "pegadinha": "Pensar que a punição de um exclui a do outro.",
-  "conhecimento": "Dirigir sem habilitação e entregar a direção: duas infrações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "medição indispensável",
-  "dificuldade": 5,
-  "enunciado": "O policial que segue um automóvel e lê, no velocímetro da viatura, velocidade superior à máxima da via não pode autuar o condutor por excesso de velocidade com base nessa leitura, ainda que descreva o fato em detalhes no auto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração de excesso de velocidade só se caracteriza com medição feita por medidor de velocidade. Esse equipamento precisa de aprovação metrológica e deve registrar a imagem do veículo. O velocímetro da viatura não atende a isso, e a palavra do agente não supre a falta.",
-  "pegadinha": "A fé pública do agente vale para muitas infrações, mas não substitui o medidor nesta.",
-  "conhecimento": "A medição por medidor de velocidade é indispensável para caracterizar o excesso de velocidade.",
   "origem": "inedita"
  }
 ];

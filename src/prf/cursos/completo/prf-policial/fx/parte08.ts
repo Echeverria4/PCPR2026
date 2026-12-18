@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_08: QuestaoCurso[] = [
  {
+  "id": "fx-rlm-16-09",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cilindro",
+  "subassunto": "Cilindro equilátero: área total e volume",
+  "dificuldade": 5,
+  "raciocinio": "Usar h = 2r no cilindro equilátero para achar r = 5 cm, somar área lateral com duas bases e calcular π × r² × h.",
+  "enunciado": "Um cilindro equilátero cuja geratriz mede 10 centímetros apresenta área total igual a 150π centímetros quadrados e volume correspondente a 250π centímetros cúbicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa lata redonda cuja altura é exatamente igual à largura da tampa de ponta a ponta. Para achar a área total, somamos o rótulo em volta com as duas tampas redondas.\nFórmula: No cilindro equilátero, a altura (geratriz h) vale o diâmetro (h = 2 × r). Área total é At = 2 × π × r × h + 2 × π × r² e volume é V = π × r² × h, com r e h em cm.\nPasso 1: achar o raio da base. 10 = 2 × r, logo r = 5 cm.\nPasso 2: calcular a área lateral (rótulo). Al = 2 × π × 5 × 10 = 100π cm².\nPasso 3: somar as duas bases para ter a área total. At = 100π + 2 × π × 5² = 100π + 50π = 150π cm².\nPasso 4: calcular o volume. V = π × 5² × 10 = π × 25 × 10 = 250π cm³.\nConclusão: Ambos os resultados (150π cm² e 250π cm³) batem com a afirmação. O erro comum é confundir raio com altura ou esquecer uma das tampas.\nRegra rápida: Cilindro equilátero significa altura igual ao dobro do raio (h = 2r), não igual ao raio.",
+  "pegadinha": "Exige saber que geratriz de cilindro reto equivale à altura, que no equilátero h = 2r e que a área total soma as duas bases.",
+  "conhecimento": "No cilindro equilátero, altura e geratriz coincidem com o diâmetro da base (h = g = 2r).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-10",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cilindro",
+  "subassunto": "Cilindro de revolução a partir de retângulo",
+  "dificuldade": 5,
+  "raciocinio": "Identificar o lado do eixo de rotação como a altura (h = 6 cm) e o outro lado como o raio (r = 4 cm).",
+  "enunciado": "A rotação completa de um retângulo de lados 4 cm e 6 cm em torno do seu lado maior gera um cilindro de revolução cujo volume equivale a 144π cm³.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Segure um cartão de visita em pé pelo lado maior e gire como uma porta giratória. O lado preso no eixo vira a altura do cilindro, e o lado livre que varre o ar vira o raio do círculo.\nFórmula: O volume do cilindro de revolução é V = π × r² × h, com raio (r) e altura (h) em cm. O lado que funciona como eixo de giro é sempre a altura h, e o outro lado é o raio r.\nPasso 1: identificar altura e raio. Giro em torno do lado maior significa h = 6 cm e r = 4 cm.\nPasso 2: elevar o raio ao quadrado. r² = 4² = 16 cm².\nPasso 3: calcular o volume. V = π × 16 × 6 = 96π cm³.\nConclusão: O volume correto é 96π cm³, não 144π cm³. O valor 144π cm³ nasce do descuido de inverter os papéis, usando 6 cm como raio e 4 cm como altura (π × 6² × 4 = 144π).\nRegra rápida: Na rotação do retângulo, o lado fixo no eixo é a altura; o lado livre é o raio.",
+  "pegadinha": "Apresenta exatamente o volume obtido ao trocar raio por altura, fazendo girar em torno do lado errado.",
+  "conhecimento": "No cilindro de revolução gerado por um retângulo, o lado tomado como eixo é a altura e o lado perpendicular é o raio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-11",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Cone",
+  "subassunto": "Volume do cone a partir de diâmetro e geratriz",
+  "dificuldade": 5,
+  "raciocinio": "Dividir o diâmetro por 2 para obter o raio, achar a altura pela relação g² = h² + r² e só então aplicar o volume do cone.",
+  "enunciado": "Um cone de revolução cujo diâmetro da base mede 12 metros e cuja geratriz mede 10 metros tem volume igual a 120π metros cúbicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense num funil de cozinha. A parede inclinada do funil (geratriz) é mais comprida que a altura reta por dentro dele; para saber quanto líquido cabe, precisamos da altura reta, não da parede inclinada.\nFórmula: No cone reto, g² = h² + r² (g = geratriz, h = altura, r = raio, todos em m) e o volume é V = (π × r² × h) ÷ 3. Primeiro achamos h com o triângulo retângulo interno.\nPasso 1: achar o raio dividindo o diâmetro por 2. r = 12 ÷ 2 = 6 m.\nPasso 2: achar a altura h. 10² = h² + 6² → 100 = h² + 36 → h² = 64 → h = 8 m.\nPasso 3: calcular o volume do cone. V = (π × 6² × 8) ÷ 3 = (π × 36 × 8) ÷ 3 = 12 × 8 × π = 96π m³.\nConclusão: O volume mede 96π m³, não 120π m³. O valor 120π m³ surge do erro de jogar a geratriz 10 m direto no lugar da altura: (π × 36 × 10) ÷ 3 = 120π.\nRegra rápida: No volume do cone, nunca use a geratriz no lugar da altura; ache h antes.",
+  "pegadinha": "Substitui a altura pela geratriz diretamente na fórmula do volume, mantendo o raio correto e a divisão por 3.",
+  "conhecimento": "No cone reto, a geratriz é hipotenusa de um triângulo retângulo com altura e raio, e o volume usa a altura, não a geratriz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-16-12",
+  "materia": "rlm",
+  "aula": "rlm-16",
+  "topico": "Esfera",
+  "subassunto": "Revolução de semicírculo e área da secção plana",
+  "dificuldade": 5,
+  "raciocinio": "Obter o raio da esfera pela metade do diâmetro, calcular o raio da secção com R² = d² + r² e aplicar a área do círculo π × r².",
+  "enunciado": "Uma esfera gerada pela rotação de um semicírculo de 26 cm de diâmetro em torno de seu diâmetro, ao ser seccionada por um plano distante 5 cm do centro, origina secção plana com área de 144π cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine cortar uma laranja com uma faca reta sem passar pelo miolo. A fatia aberta forma um círculo menor que a metade da laranja, e quanto mais longe do centro você corta, menor fica o raio da fatia.\nFórmula: Girar um semicírculo em torno do diâmetro gera uma esfera de mesmo diâmetro. Na secção plana, R² = d² + r² (R = raio da esfera, d = distância do corte ao centro, r = raio da fatia, em cm) e a área da fatia é A = π × r².\nPasso 1: achar o raio da esfera. R = 26 ÷ 2 = 13 cm.\nPasso 2: achar o raio da secção. 13² = 5² + r² → 169 = 25 + r² → r² = 144 → r = 12 cm.\nPasso 3: calcular a área da secção circular. A = π × 12² = 144π cm².\nConclusão: A área da secção mede exatamente 144π cm², confirmando a afirmação. O erro mais comum é esquecer de dividir o diâmetro por 2.\nRegra rápida: No corte plano da esfera, o raio da esfera é sempre a hipotenusa (R² = d² + r²).",
+  "pegadinha": "Combina a definição da esfera de revolução com diâmetro (não raio) e o cálculo do raio da secção plana antes da área.",
+  "conhecimento": "Toda secção plana de uma esfera de raio R a distância d do centro é um círculo de raio r tal que R² = d² + r².",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-01",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Representação de conjuntos",
+  "subassunto": "Propriedade para enumeração nos inteiros e número de subconjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Enumerar todos os inteiros no intervalo incluindo o zero e o extremo com ≤, para depois calcular 2ⁿ.",
+  "enunciado": "Considere o conjunto P = {x ∈ Z / −2 ≤ x < 4}, expresso por propriedade. Ao escrevê-lo por enumeração, constata-se que P é finito e admite exatamente 32 subconjuntos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense nos andares de um prédio que vai do 2º subsolo (−2) ao 3º andar, passando pelo térreo (0). Se você pular o térreo na contagem, errará quantos andares existem no prédio.\nFórmula: Total de subconjuntos = 2ⁿ, em que n é a quantidade de elementos distintos do conjunto. Ela serve aqui porque cada elemento pode entrar ou ficar fora de um subconjunto.\nPasso 1: listar os inteiros que satisfazem −2 ≤ x < 4 (o sinal ≤ inclui o −2, e o sinal < deixa o 4 de fora). P = {−2, −1, 0, 1, 2, 3}.\nPasso 2: contar os elementos de P. São 6 elementos ao todo, logo n = 6.\nPasso 3: calcular o total de subconjuntos. 2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.\nConclusão: P é finito, mas possui 64 subconjuntos, e não 32. O número 32 (2⁵) aparece quando se esquece o zero ou se exclui o −2 da contagem.\nRegra rápida: Nos inteiros, sempre conte o zero e confira se os extremos têm sinal de igual antes de aplicar 2ⁿ.",
+  "pegadinha": "Esquecer o zero ou excluir o −2 ao enumerar o intervalo, achando 5 elementos e 2⁵ = 32.",
+  "conhecimento": "Um conjunto finito com n elementos distintos possui 2ⁿ subconjuntos, e o zero pertence ao conjunto Z.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-02",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Pertinência e inclusão",
+  "subassunto": "Relações de pertinência e inclusão nos conjuntos numéricos N, Z, Q e I",
+  "dificuldade": 5,
+  "raciocinio": "Simplificar a fração para verificar pertinência em Z e conferir a hierarquia N ⊂ Z ⊂ Q com Q e I disjuntos.",
+  "enunciado": "Considere os conjuntos numéricos N, Z, Q e I. Embora a fração −12/3 pertença a Z, nenhum elemento de Q pertence a I, de modo que N ⊂ Z ⊂ Q e Q ⊄ I são relações simultaneamente verdadeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine caixas encaixadas: os naturais ficam dentro dos inteiros, que ficam dentro dos racionais. Já os irracionais ficam em outra caixa separada, sem dividir nenhum item com os racionais.\nFórmula: Usa-se ∈ entre elemento e conjunto e ⊂ entre dois conjuntos. Simplificar uma fração mostra em qual conjunto o número realmente está.\nPasso 1: efetuar a divisão da fração. −12 ÷ 3 = −4.\nPasso 2: classificar o resultado. Como −4 é um inteiro negativo, temos −12/3 ∈ Z.\nPasso 3: checar as relações entre conjuntos. Vale N ⊂ Z ⊂ Q, e nenhum elemento de Q pertence a I, logo Q ⊄ I.\nConclusão: Todas as relações descritas na frase se confirmam ao simplificar −12/3 e aplicar a hierarquia de N, Z, Q e I.\nRegra rápida: Simplifique frações antes de julgar a pertinência e lembre que Q e I não têm nenhum elemento em comum.",
+  "pegadinha": "Achar que toda fração fica fora de Z sem perceber que −12 ÷ 3 resulta no inteiro −4.",
+  "conhecimento": "Uma fração com divisão exata representa um número inteiro, vale N ⊂ Z ⊂ Q e racionais não pertencem a I.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-03",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Igualdade de conjuntos",
+  "subassunto": "Inclusão recíproca, elementos repetidos na enumeração e número de subconjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Desconsiderar ordem e repetição em B, verificar se A ⊂ B e B ⊂ A e calcular 2ⁿ com os elementos distintos.",
+  "enunciado": "Se A = {x ∈ N / 1 ≤ x ≤ 3} e B = {3, 1, 2, 1}, então A ⊂ B e B ⊂ A ocorrem simultaneamente, de modo que A e B são conjuntos iguais e possuem, cada um, exatamente 8 subconjuntos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se o nome de uma mesma pessoa aparecer escrito duas vezes na lista de presença, o grupo não ganha um integrante extra. Trocar a ordem dos nomes também não muda quem faz parte da lista.\nFórmula: A = B se, e somente se, A ⊂ B e B ⊂ A. O total de subconjuntos é 2ⁿ, com n sendo a quantidade de elementos distintos do conjunto.\nPasso 1: escrever A por enumeração com os naturais de 1 até 3. A = {1, 2, 3}, logo n = 3.\nPasso 2: limpar repetições e ordenar B. O número 1 repetido conta só uma vez, então B = {1, 2, 3}, também com n = 3.\nPasso 3: comparar inclusão e subconjuntos. Como todo elemento de A está em B e vice-versa, vale A ⊂ B e B ⊂ A (A = B), e cada conjunto tem 2³ = 2 × 2 × 2 = 8 subconjuntos.\nConclusão: As duas inclusões ocorrem juntas, os conjuntos são iguais e ambos possuem 8 subconjuntos, exatamente como afirmado.\nRegra rápida: Elemento repetido em chaves conta uma única vez, e todo conjunto está sempre contido em si mesmo.",
+  "pegadinha": "Contar o número 1 duas vezes em B e achar que B tem 4 elementos ou que A ⊂ B e B ⊂ A não podem valer juntos.",
+  "conhecimento": "Dois conjuntos são iguais se, e somente se, um está contido no outro, independentemente de ordem ou repetição na listagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-04",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Inclusão e pertinência",
+  "subassunto": "Transitividade da relação de inclusão versus não transitividade da pertinência",
+  "dificuldade": 5,
+  "raciocinio": "Separar a transitividade de ⊂ (sempre válida) da relação ∈ (não transitiva em conjuntos de conjuntos).",
+  "enunciado": "Considere três conjuntos quaisquer A, B e C. Se A ⊂ B e B ⊂ C, conclui-se necessariamente que A ⊂ C; analogamente, se A ∈ B e B ∈ C, conclui-se necessariamente que A ∈ C.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Coloque uma moeda dentro de um saquinho e o saquinho dentro de uma mochila fechada. Quem abre a mochila enxerga um saquinho, não uma moeda solta lá dentro; por isso, pertencer a um grupo que pertence a outro não garante pertencer ao último.\nRegra: A inclusão (⊂) é transitiva: se A ⊂ B e B ⊂ C, então A ⊂ C sempre vale. Já a pertinência (∈) não é transitiva, pois um conjunto pode ser um único bloco inteiro dentro de outro. Por exemplo, com A = {1}, B = {{1}} e C = {{{1}}}, temos A ∈ B e B ∈ C, mas o único elemento de C é {{1}}, logo A ∉ C.\nConclusão: A primeira parte da frase é verdadeira, mas a segunda falha porque trata a pertinência como se fosse transitiva.\nRegra rápida: Inclusão (⊂) sempre atravessa níveis por transitividade; pertinência (∈) vale apenas de um nível para o imediatamente seguinte.",
+  "pegadinha": "Estender por analogia a propriedade transitiva da inclusão para a relação de pertinência.",
+  "conhecimento": "A inclusão entre conjuntos é transitiva, mas a relação de pertinência não é necessariamente transitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-05",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Número de subconjuntos",
+  "subassunto": "Exclusão do conjunto vazio e do próprio conjunto na fórmula 2ⁿ",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 2⁶ e descontar os dois subconjuntos extremos proibidos pelo enunciado (o vazio e o conjunto completo).",
+  "enunciado": "Uma chefia dispõe de 6 agentes para formar uma equipe que tenha pelo menos 1 e no máximo 5 integrantes. Nessas condições, o total de equipes distintas possíveis, desconsiderada a ordem de escolha, é igual a 63.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar uma salada escolhendo entre 6 ingredientes disponíveis. Se a regra proíbe o prato vazio e também proíbe colocar todos os 6 ingredientes juntos, você precisa descartar essas duas opções extremas do total.\nFórmula: Total de subconjuntos = 2ⁿ, onde n é o número de elementos. Essa contagem inclui sempre o conjunto vazio (0 elementos) e o próprio conjunto inteiro (n elementos).\nPasso 1: calcular todos os subconjuntos possíveis com 6 agentes. 2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.\nPasso 2: retirar a equipe com 0 integrantes (conjunto vazio), proibida por “pelo menos 1”. 64 − 1 = 63.\nPasso 3: retirar a equipe com todos os 6 agentes (o próprio conjunto), proibida por “no máximo 5”. 63 − 1 = 62.\nConclusão: São possíveis 62 equipes, e não 63. O valor 63 vem do descuido de descontar apenas o conjunto vazio e esquecer que o conjunto completo também faz parte de 2⁶.\nRegra rápida: A fórmula 2ⁿ sempre inclui o vazio e o conjunto completo; se o enunciado vetar ambos, subtraia 2.",
+  "pegadinha": "Descontar apenas o conjunto vazio (64 − 1 = 63) e esquecer de excluir também o próprio conjunto com todos os 6 agentes.",
+  "conhecimento": "O conjunto vazio e o próprio conjunto são sempre subconjuntos e entram na contagem de 2ⁿ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-06",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos disjuntos",
+  "subassunto": "Ausência de elementos comuns, subconjunto vazio comum e diferença A − B",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir elemento comum (inexistente em disjuntos) de subconjunto comum (o vazio) e aplicar a definição de A − B.",
+  "enunciado": "Se dois conjuntos não vazios A e B são disjuntos, eles não compartilham nenhum elemento, mas ainda assim possuem o conjunto vazio como subconjunto comum, sendo A − B sempre igual a A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas prateleiras de supermercado sem nenhum produto igual entre elas: uma só com frutas e outra só com ferramentas. Se você tentar tirar da prateleira de frutas tudo o que existe na de ferramentas, não tira nada, e as frutas ficam inteiras.\nRegra: Conjuntos disjuntos não têm nenhum elemento em comum. Ainda assim, o conjunto vazio (∅) é subconjunto de todo e qualquer conjunto, logo ∅ ⊂ A e ∅ ⊂ B sempre valem. Na diferença A − B, retiramos de A só o que também está em B; como nada se repete, A − B = A.\nConclusão: Mesmo sem elementos em comum, A e B compartilham o subconjunto vazio e mantêm A − B = A, confirmando a afirmação inteira.\nRegra rápida: Conjuntos disjuntos não têm elemento em comum, mas sempre dividem o subconjunto ∅ e têm A − B = A.",
+  "pegadinha": "Achar que conjuntos disjuntos não têm nem subconjunto em comum ou que a diferença A − B resulta em ∅.",
+  "conhecimento": "Conjuntos disjuntos não têm elementos comuns, têm ∅ como subconjunto comum e satisfazem A − B = A.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-07",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjuntos disjuntos e subconjuntos",
+  "subassunto": "Número de subconjuntos da união de dois conjuntos disjuntos",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir a quantidade de elementos de A e de B separadamente, somá-las na união e só então aplicar 2ⁿ.",
+  "enunciado": "Considere dois conjuntos disjuntos A e B tais que A admita exatamente 16 subconjuntos e B admita exatamente 8 subconjuntos. Nessas condições, a união A ∪ B admite exatamente 24 subconjuntos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se uma lanchonete tem 4 tipos de pão e outra tem 3 tipos de recheio diferentes, juntar tudo no mesmo balcão não apenas soma as opções separadas: permite combinar pães com recheios, multiplicando as escolhas.\nFórmula: Total de subconjuntos = 2ⁿ, onde n é a quantidade de elementos. Para conjuntos disjuntos, n(A ∪ B) = n(A) + n(B), pois nada se repete na união.\nPasso 1: achar quantos elementos tem A. Como 2⁴ = 16, o conjunto A tem 4 elementos.\nPasso 2: achar quantos elementos tem B. Como 2³ = 8, o conjunto B tem 3 elementos.\nPasso 3: somar os elementos na união, pois A e B são disjuntos. n(A ∪ B) = 4 + 3 = 7 elementos.\nPasso 4: calcular os subconjuntos da união. 2⁷ = 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128.\nConclusão: A união admite 128 subconjuntos, e não 24. O número 24 nasce do erro de somar 16 + 8 direto, esquecendo os subconjuntos que misturam elementos de A e de B.\nRegra rápida: Primeiro descubra quantos elementos há na união e só depois aplique 2ⁿ; nunca some quantidades de subconjuntos.",
+  "pegadinha": "Somar diretamente os totais de subconjuntos (16 + 8 = 24) em vez de somar os números de elementos (4 + 3 = 7) e calcular 2⁷.",
+  "conhecimento": "Na união de conjuntos disjuntos somam-se os elementos, o que multiplica as quantidades de subconjuntos (2⁴ × 2³ = 2⁷).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-08",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjunto complementar",
+  "subassunto": "Dependência do conjunto complementar em relação ao conjunto universo U",
+  "dificuldade": 5,
+  "raciocinio": "Enumerar U₁ e U₂ separadamente, calcular U − A em cada contexto e verificar a inclusão do zero em U₂.",
+  "enunciado": "Considere o conjunto A = {2, 4, 6}. Se o conjunto universo mudar de U₁ = {x ∈ N / 1 ≤ x ≤ 8} para U₂ = {x ∈ Z / −2 ≤ x ≤ 8}, o complementar de A passará de 5 para 8 elementos, incluindo o zero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: O complementar de um conjunto é como a sobra de uma folha de papel depois de recortar uma figura. Se você recorta a mesma figura de uma folha maior, a sobra fica maior e ganha pedaços que antes não existiam.\nFórmula: Complementar de A no universo U é Aᶜ = U − A (todos os elementos de U que não estão em A). O resultado muda sempre que U muda.\nPasso 1: listar U₁ e calcular Aᶜ nele. U₁ = {1, 2, 3, 4, 5, 6, 7, 8} (8 elementos); retirando {2, 4, 6}, sobram {1, 3, 5, 7, 8}, com 5 elementos.\nPasso 2: listar U₂ com os inteiros de −2 até 8. U₂ = {−2, −1, 0, 1, 2, 3, 4, 5, 6, 7, 8}, com 11 elementos.\nPasso 3: calcular Aᶜ em U₂. Retirando {2, 4, 6}, sobram {−2, −1, 0, 1, 3, 5, 7, 8}, com 11 − 3 = 8 elementos, incluindo o 0.\nConclusão: Ao trocar U₁ por U₂, o complementar passa mesmo de 5 para 8 elementos e passa a conter o zero.\nRegra rápida: O complementar Aᶜ depende sempre do universo U; calcule U − A de novo toda vez que o contexto mudar.",
+  "pegadinha": "Esquecer o zero ao contar os inteiros de −2 a 8 e achar 10 elementos em U₂ (o que daria 7 elementos em Aᶜ).",
+  "conhecimento": "O complementar de um conjunto é sempre relativo ao conjunto universo adotado (Aᶜ = U − A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-09",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Conjunto complementar",
+  "subassunto": "Inversão da relação de inclusão ao passar para os complementares",
+  "dificuldade": 5,
+  "raciocinio": "Testar com um exemplo pequeno que, quando A está dentro de B, o que fica fora de A é maior do que o que fica fora de B.",
+  "enunciado": "Se A e B são subconjuntos de um mesmo conjunto universo U, com A ⊂ B e A ≠ B, então todo elemento de A pertence também a B, o que implica necessariamente que o complementar Aᶜ esteja contido em Bᶜ.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um terreno grande (U) com um jardim (B) e, dentro do jardim, um pequeno canteiro (A). A área que fica fora do canteiro (Aᶜ) é maior do que a área que fica fora do jardim inteiro (Bᶜ), pois inclui o resto do jardim.\nRegra: O complementar Aᶜ reúne tudo o que está em U fora de A. Quanto menor o conjunto, maior o seu complementar. Por isso, se A ⊂ B, a inclusão se inverte nos complementares: vale Bᶜ ⊂ Aᶜ. Por exemplo, com U = {1, 2, 3}, A = {1} e B = {1, 2}, temos Aᶜ = {2, 3} e Bᶜ = {3}, logo Bᶜ ⊂ Aᶜ, mas Aᶜ ⊄ Bᶜ.\nConclusão: A primeira parte é verdadeira, mas o final erra ao manter a direção da inclusão em vez de invertê-la para Bᶜ ⊂ Aᶜ.\nRegra rápida: Quando um conjunto está contido no outro (A ⊂ B), passar para o complementar inverte o sentido (Bᶜ ⊂ Aᶜ).",
+  "pegadinha": "Manter o mesmo sentido da inclusão (Aᶜ ⊂ Bᶜ) sem perceber que o conjunto menor deixa uma sobra maior no universo.",
+  "conhecimento": "Em um mesmo conjunto universo, se A ⊂ B, então o complementar de B está contido no complementar de A (Bᶜ ⊂ Aᶜ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-10",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Complemento relativo (diferença)",
+  "subassunto": "Condição para A − B ser vazio e dependência da ordem na diferença",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que A − B só zera quando todo elemento de A está em B e que inverter a ordem muda o conjunto resultante.",
+  "enunciado": "Dados dois conjuntos A e B, a diferença A − B resulta no conjunto vazio somente quando A ⊂ B; nesse caso, se B possuir algum elemento fora de A, a diferença B − A será não vazia e distinta de A − B.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine riscar da sua lista de compras (A) tudo o que já existe na despensa (B). Sua lista só zera completamente se todos os itens dela já estiverem na despensa; porém, na despensa ainda podem sobrar outros produtos que não estavam na lista.\nRegra: A diferença A − B guarda os elementos de A que não pertencem a B. Para não sobrar nada (A − B = ∅), cada elemento de A precisa estar em B, o que significa A ⊂ B. Além disso, a ordem altera a diferença: havendo algum item em B fora de A, esse item entra em B − A, tornando B − A ≠ ∅ e diferente de A − B.\nConclusão: As duas partes da afirmação descrevem com exatidão quando a diferença zera e por que a ordem dos conjuntos muda o resultado.\nRegra rápida: A diferença A − B só dá vazio quando A ⊂ B, e em geral A − B é diferente de B − A.",
+  "pegadinha": "Desconfiar da palavra “somente” ou achar que A − B = ∅ exige A = B ou que A e B sejam disjuntos.",
+  "conhecimento": "A diferença A − B é vazia se, e somente se, A ⊂ B, e a operação depende da ordem dos conjuntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-11",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Operações com dois conjuntos",
+  "subassunto": "Cálculo da diferença E − D com elementos fora da união",
+  "dificuldade": 5,
+  "raciocinio": "Descontar primeiro os veículos sem falha para achar a união, descobrir a intersecção e só então calcular E − D.",
+  "enunciado": "Em uma fiscalização de 140 veículos, 90 tiveram falha de equipamento (E), 70 tiveram falha documental (D) e 20 não tiveram nenhuma das duas. Nesse caso, o conjunto E − D possui exatamente 70 veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em uma oficina, alguns carros entram só para conserto mecânico, outros só para elétrica, outros para os dois e alguns apenas para revisão sem defeito. Para achar quem teve só o primeiro defeito, primeiro descobrimos quantos tiveram os dois.\nFórmula: n(E ∪ D) = n(E) + n(D) − n(E ∩ D), onde n indica a quantidade, ∪ é a união (pelo menos uma falha) e ∩ é a intersecção (as duas). Já E − D fica só com quem está em E.\nPasso 1: achar quantos veículos tiveram pelo menos uma falha. 140 − 20 = 120.\nPasso 2: somar os dois conjuntos e achar a intersecção (duas falhas). 90 + 70 = 160; excedente = 160 − 120 = 40.\nPasso 3: retirar a intersecção de E para obter E − D. 90 − 40 = 50 veículos.\nConclusão: O conjunto E − D tem 50 veículos, e não 70. O valor 70 surge quando se esquece de descontar os 20 veículos sem falha, achando intersecção errada de 160 − 140 = 20 e fazendo 90 − 20 = 70.\nRegra rápida: Tire primeiro quem está fora dos dois conjuntos; só depois compare a soma com a união para achar a intersecção.",
+  "pegadinha": "Usar o total de 140 em vez da união de 120, achando intersecção de 20 e chegando erroneamente a 90 − 20 = 70.",
+  "conhecimento": "A diferença E − D corresponde aos elementos exclusivos de E, obtidos após descontar os de fora e achar a intersecção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-17-12",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Operações com três conjuntos",
+  "subassunto": "Descoberta da intersecção dos três conjuntos a partir do total e dos de fora",
+  "dificuldade": 5,
+  "raciocinio": "Retirar quem não concluiu nenhum módulo para obter a união e aplicar inclusão-exclusão para isolar a intersecção tripla.",
+  "enunciado": "Em um curso com 190 agentes, 90 concluíram o módulo A, 80 o B e 60 o C; concluíram A e B 30 agentes, A e C 25, B e C 20, e 20 não concluíram nenhum. Assim, exatamente 15 agentes concluíram os três módulos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine somar as listas de três clubes esportivos de uma escola. Quem está em dois clubes entra duplicado na soma, e quem está nos três entra triplicado; ao descontar as duplas, tiramos demais quem está nos três e precisamos devolver esse grupo no final.\nFórmula: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + g, onde n é a quantidade, ∪ é a união, ∩ são as duplas e g é quem fez os três módulos.\nPasso 1: achar a união (quem concluiu pelo menos um módulo). 190 − 20 = 170.\nPasso 2: somar os três conjuntos e subtrair as três duplas. (90 + 80 + 60) − (30 + 25 + 20) = 230 − 75 = 155.\nPasso 3: encontrar a intersecção tripla comparando com a união. 155 + g = 170, logo g = 170 − 155 = 15.\nConclusão: Exatamente 15 agentes concluíram os três módulos, confirmando a afirmação.\nRegra rápida: Em três conjuntos, tire primeiro os de fora, some os individuais, subtraia as duplas e o que faltar para a união é a intersecção dos três.",
+  "pegadinha": "Esquecer de subtrair os 20 que não concluíram nenhum módulo ou inverter o sinal da intersecção tripla na fórmula.",
+  "conhecimento": "Na inclusão-exclusão de três conjuntos, soma-se a intersecção tripla após somar os conjuntos individuais e subtrair as duplas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-01",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Fatorial",
+  "subassunto": "Subtração, simplificação de fatoriais e 0! = 1",
+  "dificuldade": 5,
+  "raciocinio": "Abrir os fatoriais maiores até 5! para simplificar e lembrar que 0! vale 1, não zero.",
+  "enunciado": "O resultado da expressão numérica (7! − 6!) ÷ [5! × (1! + 0!)], em que o símbolo ! indica o fatorial de um número natural, é igual a 36.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no fatorial como uma escada que multiplica todos os degraus até o 1, enquanto 0! é o chão firme que vale 1, e não zero.\nFórmula: n! = n × (n − 1) × ... × 1, sendo n um número natural, com os casos especiais 1! = 1 e 0! = 1. Ela permite abrir os fatoriais maiores até aparecer o menor para simplificar a divisão.\nPasso 1: abrir 7! e 6! usando 5! como base. 7! = 7 × 6 × 5! = 42 × 5! e 6! = 6 × 5!.\nPasso 2: subtrair o numerador. 42 × 5! − 6 × 5! = 36 × 5!.\nPasso 3: calcular os parênteses do denominador com 1! = 1 e 0! = 1. 1! + 0! = 2, logo o denominador vale 5! × 2.\nPasso 4: dividir numerador por denominador cancelando 5!. (36 × 5!) ÷ (2 × 5!) = 36 ÷ 2 = 18.\nConclusão: O valor correto é 18, e não 36. O erro 36 aparece quando se troca 0! = 1 por 0! = 0, deixando o denominador igual a 5! × 1.\nRegra rápida: Por definição, 0! vale sempre 1; na soma ou subtração de fatoriais, abra os maiores até o menor para colocar em evidência.",
+  "pegadinha": "Assumir que 0! = 0 faz o denominador virar 5! × 1 e conduz exatamente ao valor errado 36.",
+  "conhecimento": "Por definição, 0! = 1 e 1! = 1, e fatoriais em soma ou diferença simplificam-se evidenciando o menor fatorial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-02",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Fatorial",
+  "subassunto": "Simplificação algébrica de fatoriais e validade para n = 1",
+  "dificuldade": 5,
+  "raciocinio": "Colocar n! em evidência no numerador, abrir até (n − 1)! e confirmar que 0! = 1 valida n = 1.",
+  "enunciado": "Para qualquer número natural n maior ou igual a 1, o quociente entre a diferença (n + 1)! − n! e o fatorial (n − 1)! é sempre igual a n².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine pilhas de caixas em que cada pilha tem um fator multiplicador a mais que a anterior; ao comparar pilhas vizinhas, a parte comum se corta inteira na divisão.\nFórmula: n! = n × (n − 1)!, sendo n um natural maior ou igual a 1, e 0! = 1. Essa relação serve para reescrever os fatoriais maiores em função de (n − 1)! e cancelar o denominador.\nPasso 1: escrever (n + 1)! em função de n!. (n + 1)! = (n + 1) × n!.\nPasso 2: subtrair n! colocando-o em evidência. (n + 1) × n! − 1 × n! = n × n!.\nPasso 3: abrir n! como n × (n − 1)!. O numerador vira n × n × (n − 1)! = n² × (n − 1)!.\nPasso 4: dividir por (n − 1)!, que nunca zera, pois para n = 1 temos 0! = 1. [n² × (n − 1)!] ÷ (n − 1)! = n².\nConclusão: A igualdade vale para todo natural n ≥ 1 (por exemplo, para n = 1, (2! − 1!) ÷ 0! = 1 ÷ 1 = 1 = 1²), confirmando o enunciado.\nRegra rápida: Quando um fatorial maior aparece com (n − 1)! no denominador, abra todos até (n − 1)! e lembre que 0! = 1 não anula a fração.",
+  "pegadinha": "Desconfiar das palavras “qualquer” e “sempre” ou achar que n = 1 zera o denominador por gerar 0!.",
+  "conhecimento": "A relação recorrente (n + 1)! = (n + 1) × n! permite fatorar diferenças de fatoriais, e 0! = 1 garante a divisão para n = 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-03",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação simples",
+  "subassunto": "Anagramas com restrição de vogais nas duas extremidades",
+  "dificuldade": 5,
+  "raciocinio": "Preencher primeiro o início e o fim com vogais sem repetição (3 × 2) e depois permutar as 5 letras restantes.",
+  "enunciado": "Um sistema gera códigos de acesso utilizando anagramas da palavra GUINCHO. Nessa situação, a quantidade de códigos distintos que começam e terminam por vogal é igual a 360.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar uma fila de 7 cadeiras escolhendo primeiro quem senta nas duas pontas e só depois embaralhando quem sobrou no meio.\nFórmula: Princípio multiplicativo nas pontas e Pₙ = n! nas vagas do meio, sendo n o total de letras restantes. Serve para impor regras de posição sem repetir letras.\nPasso 1: listar as 7 letras distintas de GUINCHO: 3 vogais (U, I, O) e 4 consoantes (G, N, C, H).\nPasso 2: escolher as vogais das pontas: 3 opções no início e 2 no fim. 3 × 2 = 6.\nPasso 3: embaralhar as 5 letras que sobraram no meio. 5! = 5 × 4 × 3 × 2 × 1 = 120.\nPasso 4: multiplicar as etapas. 6 × 120 = 720.\nConclusão: O total é 720, não 360. O valor 360 surge ao usar combinação (3) nas pontas, esquecendo que trocar a vogal inicial pela final gera outro código.\nRegra rápida: Preencha primeiro as casas com restrição e depois faça o fatorial das letras restantes.",
+  "pegadinha": "Usar combinação C(3, 2) = 3 para as extremidades, ignorando que a ordem entre a primeira e a última vogal altera o anagrama.",
+  "conhecimento": "Em permutações com restrição nas extremidades, a ordem entre a primeira e a última posição importa e deve ser contada por arranjo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-04",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação simples",
+  "subassunto": "Contagem complementar para três elementos não ficarem todos juntos",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o total de filas (6!) e descontar o caso em que as três blindadas formam um bloco (4! × 3!).",
+  "enunciado": "Em um comboio formado por seis viaturas distintas, das quais três são blindadas, existem exatamente 576 maneiras de organizá-las em fila única sem que as três viaturas blindadas fiquem todas juntas, em posições consecutivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em vez de contar todas as filas permitidas uma a uma, pense em contar o estacionamento inteiro e tirar apenas os casos em que as três blindadas grudam como um único vagão.\nFórmula: Total permitido = P(total) − [P(blocos) × P(interna)], em que P(n) = n! embaralha todos os elementos. A subtração evita ter de somar separadamente os casos com duas juntas e nenhuma junta.\nPasso 1: calcular todas as filas possíveis com 6 viaturas distintas. 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.\nPasso 2: colar as 3 blindadas em 1 bloco. Somadas às outras 3 viaturas, formam 4 peças na fila: 4! = 24.\nPasso 3: permutar as 3 blindadas dentro do bloco e multiplicar. 3! = 6; casos proibidos = 24 × 6 = 144.\nPasso 4: subtrair os proibidos do total. 720 − 144 = 576.\nConclusão: Há 576 filas válidas, confirmando a afirmação; esquecer o 3! interno levaria ao erro 696.\nRegra rápida: Para “não ficarem todos juntos”, calcule o total e desconte o bloco multiplicado pela permutação interna.",
+  "pegadinha": "Esquecer de permutar as três viaturas dentro do bloco (obtendo 696) ou confundir “não todas juntas” com “nenhuma vizinha”.",
+  "conhecimento": "O complementar de “três elementos todos juntos” admite que dois fiquem juntos e o terceiro separado, sendo obtido por total menos bloco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-05",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação com repetição",
+  "subassunto": "Anagramas com duas letras diferentes repetidas",
+  "dificuldade": 5,
+  "raciocinio": "Dividir 8! pelo produto dos fatoriais de cada letra repetida: 3! dos R e 2! dos A.",
+  "enunciado": "Para codificar etiquetas de uma operação viária, utilizam-se todos os anagramas distintos da palavra BARREIRA. Nesse caso, é possível formar exatamente 6.720 etiquetas diferentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine trocar duas notas iguais de 10 reais de bolso: você mexeu nas notas, mas o resultado visual é idêntico, então essas trocas repetidas precisam ser descontadas.\nFórmula: Permutação com repetição = n! ÷ (a! × b!), em que n é o total de letras e a, b são as quantidades de cada letra repetida. Divide-se pelos fatoriais para eliminar ordens idênticas.\nPasso 1: contar as letras de BARREIRA. São 8 letras: R aparece 3 vezes, A aparece 2 vezes, e B, E, I aparecem 1 vez.\nPasso 2: calcular o fatorial do total. 8! = 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40.320.\nPasso 3: calcular os descontos das repetições. 3! = 6 e 2! = 2; multiplicando, 6 × 2 = 12.\nPasso 4: dividir o total pelo desconto. 40.320 ÷ 12 = 3.360.\nConclusão: São 3.360 etiquetas, não 6.720. O erro 6.720 ocorre ao dividir por 6 (esquecendo o 2! dos dois A ou usando 3 × 2 sem fatorial).\nRegra rápida: Em anagramas com repetição, divida o fatorial total pelo produto dos fatoriais de cada letra repetida.",
+  "pegadinha": "Dividir por 3 × 2 = 6 sem aplicar o fatorial (ou descontar apenas os três R e esquecer os dois A), chegando a 6.720.",
+  "conhecimento": "Na permutação com repetição, cada grupo de elementos idênticos gera um divisor fatorial próprio no denominador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-06",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação com repetição",
+  "subassunto": "Anagramas com repetição e restrição na letra inicial",
+  "dificuldade": 5,
+  "raciocinio": "Separar em dois casos (iniciar com A e iniciar com E), pois fixar A reduz sua repetição restante.",
+  "enunciado": "Considerando todos os anagramas distintos formados com as letras da palavra CARRETA, exatamente 540 deles começam por uma vogal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em tirar uma camisa de uma gaveta antes de arrumar o resto: se você tira uma das duas camisas azuis iguais, sobra só uma azul; se tira a branca, as duas azuis continuam repetidas.\nFórmula: Permutação com repetição = n! ÷ (a! × b!), aplicada separadamente a cada letra distinta que pode iniciar o anagrama, pois fixar uma letra repetida altera o desconto do restante.\nPasso 1: identificar as vogais de CARRETA (7 letras: A repete 2 vezes, R repete 2 vezes, e E aparece 1 vez).\nPasso 2: fixar A no início. Sobram 6 letras (C, A, R, R, E, T), com apenas R repetido 2 vezes: 6! ÷ 2! = 720 ÷ 2 = 360.\nPasso 3: fixar E no início. Sobram 6 letras (C, A, A, R, R, T), com A e R repetidos 2 vezes cada: 6! ÷ (2! × 2!) = 720 ÷ 4 = 180.\nPasso 4: somar os dois casos excludentes. 360 + 180 = 540.\nConclusão: Existem exatamente 540 anagramas começando por vogal, confirmando o enunciado.\nRegra rápida: Se a posição fixa puder receber letra repetida ou letra única, separe em casos antes de descontar as repetições.",
+  "pegadinha": "Contar os dois A iniciais como opções distintas (multiplicando 360 por 2) ou aplicar o mesmo divisor nos dois casos.",
+  "conhecimento": "Ao fixar um elemento repetido em uma posição, restam menos repetições dele para o cálculo da permutação do restante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-07",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação com repetição",
+  "subassunto": "Ordens cronológicas de eventos com tipos repetidos",
+  "dificuldade": 5,
+  "raciocinio": "Modelar a sequência de tipos de autuação como anagrama de 9 posições com repetições 5, 2 e 2.",
+  "enunciado": "Em um plantão, foram registradas, uma por vez, 9 autuações: 5 por velocidade, 2 por embriaguez e 2 por ultrapassagem. Considerando apenas o tipo de infração em cada momento, existem exatamente 756 ordens cronológicas distintas para esses registros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em registrar cada tipo de infração com uma letra (VVVVVEEUU): contar ordens cronológicas diferentes é exatamente o mesmo que contar quantos anagramas essa palavra forma.\nFórmula: Permutação com repetição = n! ÷ (a! × b! × c!), sendo n o total de eventos e a, b, c as repetições de cada tipo. Serve porque trocar dois registros do mesmo tipo não muda a sequência.\nPasso 1: montar a fração com 9 eventos e repetições 5, 2 e 2. 9! ÷ (5! × 2! × 2!).\nPasso 2: abrir 9! até 5! para cortar 5!. (9 × 8 × 7 × 6 × 5!) ÷ (5! × 2 × 2) = (9 × 8 × 7 × 6) ÷ 4.\nPasso 3: simplificar 8 ÷ 4 = 2 e multiplicar. 9 × 2 × 7 × 6 = 18 × 42 = 756.\nConclusão: São exatamente 756 ordens cronológicas distintas, confirmando a afirmação.\nRegra rápida: Sequência de eventos com tipos repetidos resolve-se como anagrama com repetição: fatorial do total dividido pelos fatoriais de cada grupo.",
+  "pegadinha": "Tentar usar arranjo ou combinação em vez de enxergar uma permutação com repetição de três categorias.",
+  "conhecimento": "A contagem de sequências temporais distintas entre eventos agrupados por tipo equivale à permutação com repetição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-08",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutação circular",
+  "subassunto": "Disposição em círculo com dois elementos que não podem ficar lado a lado",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair de PC₆ = 5! os casos em que o par fica junto em bloco (PC₅ × 2! = 4! × 2).",
+  "enunciado": "Seis policiais devem sentar-se em torno de uma mesa circular, de modo que o chefe da equipe e seu substituto não fiquem lado a lado. Desconsideradas as rotações equivalentes, há exatamente 96 disposições distintas possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Numa roda de cadeiras, girar todo mundo junto não cria uma arrumação nova; para evitar que dois colegas sentem colados, calculamos todas as rodas e tiramos as que têm o par grudado.\nFórmula: PCₙ = (n − 1)!, em que n é o número de elementos no círculo. Usa-se (n − 1)! porque um elemento fica fixo como referência para descontar as rotações repetidas.\nPasso 1: calcular todas as arrumações circulares dos 6 policiais. PC₆ = (6 − 1)! = 5! = 120.\nPasso 2: unir chefe e substituto em 1 bloco, formando 5 peças no círculo. PC₅ = (5 − 1)! = 4! = 24.\nPasso 3: multiplicar pelas 2 trocas entre chefe e substituto dentro do bloco. 24 × 2! = 48.\nPasso 4: descontar do total. 120 − 48 = 72.\nConclusão: Há 72 disposições válidas, e não 96. O valor 96 vem de fazer 120 − 24, esquecendo que chefe e substituto podem inverter os lados entre si.\nRegra rápida: Na roda com bloco junto, faça (blocos − 1)! e multiplique sempre pela permutação interna do bloco.",
+  "pegadinha": "Descontar apenas PC₅ = 24 sem multiplicar por 2! pela troca de posição entre o chefe e o substituto, chegando a 96.",
+  "conhecimento": "Na permutação circular com bloco, o bloco reduz o número de elementos no ciclo, mas seus integrantes continuam permutando entre si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-09",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Combinação",
+  "subassunto": "Combinação complementar e método prático de cálculo",
+  "dificuldade": 5,
+  "raciocinio": "Usar C(14, 11) = C(14, 3) pela propriedade complementar e calcular (14 × 13 × 12) ÷ 3!.",
+  "enunciado": "Em uma unidade com 14 agentes, a quantidade de maneiras distintas de escalar 11 deles para uma operação, sem distinção de funções, é igual à quantidade de maneiras de escolher 3 deles para permanecer na base e corresponde a 364 possibilidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando você separa frutas de uma cesta em dois montes (as que vão para a sacola e as que ficam), escolher quais 11 saem define automaticamente quais 3 ficam.\nFórmula: C(n, p) = n! ÷ [(n − p)! × p!] e propriedade complementar C(n, p) = C(n, n − p), sendo n o total e p o tamanho do grupo. Serve porque não há cargos e reduz drasticamente a conta.\nPasso 1: trocar C(14, 11) pela complementar C(14, 3), pois 11 + 3 = 14.\nPasso 2: aplicar o método prático descendo 3 fatores a partir de 14 e dividindo por 3!. (14 × 13 × 12) ÷ (3 × 2 × 1).\nPasso 3: simplificar 12 ÷ 6 = 2 e multiplicar. 14 × 13 × 2 = 182 × 2 = 364.\nConclusão: As duas escolhas têm exatamente o mesmo número de formas e resultam em 364 possibilidades, confirmando o enunciado.\nRegra rápida: Quando o grupo escolhido for quase do tamanho do total, troque pela combinação de quem fica de fora: C(n, p) = C(n, n − p).",
+  "pegadinha": "Duvidar que escolher 11 gere o mesmo total que escolher 3 ou esquecer de dividir por 3! no cálculo prático.",
+  "conhecimento": "Combinações de mesmo total n com quantidades p e n − p são complementares e têm resultados idênticos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-10",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Combinação",
+  "subassunto": "Combinações em etapas independentes pelo princípio multiplicativo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular separadamente C(6, 3), C(5, 2) e C(4, 1), dividindo por p! em cada uma, e multiplicar os resultados.",
+  "enunciado": "Para uma fiscalização, serão escolhidos, sem distinção de função, 3 agentes dentre 6 disponíveis, 2 viaturas dentre 5 e 1 radar dentre 4. Nessas condições, existem 1.600 configurações distintas possíveis para a equipe e seus equipamentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em montar um kit escolar escolhendo 3 cadernos, 2 canetas e 1 estojo: dentro de cada categoria a ordem não muda o kit, mas cada escolha de categoria multiplica as opções das outras.\nFórmula: C(n, p) = n! ÷ [(n − p)! × p!] em cada categoria e princípio multiplicativo entre etapas independentes. Serve porque os escolhidos dentro de cada grupo não têm hierarquia.\nPasso 1: escolher 3 agentes dentre 6. C(6, 3) = (6 × 5 × 4) ÷ (3 × 2 × 1) = 120 ÷ 6 = 20.\nPasso 2: escolher 2 viaturas dentre 5. C(5, 2) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10.\nPasso 3: escolher 1 radar dentre 4. C(4, 1) = 4.\nPasso 4: multiplicar as três etapas. 20 × 10 × 4 = 800.\nConclusão: O total é 800, e não 1.600. O erro 1.600 nasce ao dividir C(6, 3) por 3 em vez de 3! = 6, achando 40 em vez de 20 (40 × 10 × 4 = 1.600).\nRegra rápida: Calcule uma combinação para cada grupo sem ordem e multiplique os resultados; no denominador sempre entra p!, nunca apenas p.",
+  "pegadinha": "Dividir por 3 em vez de 3! = 6 ao calcular C(6, 3), duplicando o resultado de 800 para 1.600.",
+  "conhecimento": "Quando uma escolha combina múltiplos subgrupos sem ordem de categorias distintas, multiplicam-se as combinações de cada etapa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-11",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Princípio fundamental da contagem",
+  "subassunto": "Números pares com algarismos distintos e conflito do zero",
+  "dificuldade": 5,
+  "raciocinio": "Separar o caso que termina em 0 dos que terminam em 2 ou 4, pois o 0 não pode ocupar a primeira casa.",
+  "enunciado": "Utilizando apenas os algarismos de 0 a 5, é possível formar exatamente 48 números naturais pares de três algarismos distintos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine montar senhas de 3 dígitos com duas regras que brigam pelo número 0: ele pode ficar no final (para ser par), mas nunca no começo (senão vira número de 2 dígitos).\nFórmula: Princípio multiplicativo separado em casos excludentes (etapa 1 × etapa 2 × etapa 3). Separar o zero no final é indispensável porque ele muda quantas opções sobram para a primeira casa.\nPasso 1: contar os pares que terminam em 0 (1 opção no fim). Restam 5 opções para a 1ª casa e 4 para a 2ª: 5 × 4 × 1 = 20.\nPasso 2: contar os pares que terminam em 2 ou 4 (2 opções no fim). Na 1ª casa não entram o 0 nem o dígito usado (4 opções); na 2ª casa o 0 volta a valer (4 opções): 4 × 4 × 2 = 32.\nPasso 3: somar os dois casos. 20 + 32 = 52.\nConclusão: São 52 números, e não 48. O erro 48 ocorre ao não separar o zero, calculando 4 × 4 × 3 = 48 (ou contando os ímpares por engano).\nRegra rápida: Quando o 0 puder aparecer na última casa e for proibido na primeira, separe sempre em dois casos: termina em 0 e não termina em 0.",
+  "pegadinha": "Resolver em conta única sem separar o caso terminado em zero, chegando a 4 × 4 × 3 = 48.",
+  "conhecimento": "Quando duas restrições envolvem o mesmo elemento (como o zero), o princípio multiplicativo exige a separação em casos disjuntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-18-12",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Arranjo e combinação",
+  "subassunto": "Formação de equipe mista com cargos distintos e vagas sem hierarquia",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar arranjo para os 2 cargos distintos (8 × 7) e combinação para os 2 auxiliares dentre os 6 restantes.",
+  "enunciado": "A partir de um efetivo de 8 policiais, pretende-se formar uma equipe composta por 1 coordenador, 1 relator e 2 auxiliares sem distinção de função entre si. Nessas condições, há exatamente 840 maneiras distintas de compor essa equipe.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa chapa de condomínio com síndico, tesoureiro e dois conselheiros comuns: trocar síndico com tesoureiro muda a diretoria, mas trocar os dois conselheiros entre si dá a mesma dupla.\nFórmula: Arranjo A(n, p) = n! ÷ (n − p)! para cargos distintos e Combinação C(n, p) = n! ÷ [(n − p)! × p!] para vagas iguais, multiplicados pelo princípio da contagem.\nPasso 1: escolher os cargos com ordem (coordenador e relator) dentre 8 policiais. 8 × 7 = 56.\nPasso 2: escolher 2 auxiliares sem ordem dentre os 6 policiais restantes. C(6, 2) = (6 × 5) ÷ (2 × 1) = 30 ÷ 2 = 15.\nPasso 3: multiplicar as duas etapas. 56 × 15 = 840.\nConclusão: Existem 840 equipes distintas, confirmando a afirmação; quem esquece de dividir por 2! nos auxiliares encontra o dobro (1.680).\nRegra rápida: Em equipes mistas, multiplique as vagas com cargo distinto (arranjo) pela combinação das vagas sem distinção escolhidas entre quem sobrou.",
+  "pegadinha": "Aplicar arranjo nas quatro vagas (obtendo 1.680) ou combinação nas quatro (obtendo 70), misturando vagas com e sem ordem.",
+  "conhecimento": "Quando uma mesma equipe mistura cargos hierarquizados e funções equivalentes, combinam-se arranjo e combinação sobre os elementos remanescentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-01",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Conceito básico de probabilidade",
+  "subassunto": "Intervalo fechado [0, 1], evento vazio e evento certo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o espaço amostral é finito e equiprovável: só nesse caso P = 0 equivale exclusivamente ao evento vazio e P = 1 ao espaço inteiro.",
+  "enunciado": "Em um experimento aleatório com espaço amostral finito e resultados equiprováveis, a probabilidade de qualquer evento pertence sempre ao intervalo fechado de 0 a 1, sendo nula somente para o evento vazio e igual a 1 somente quando o evento coincide com todo o espaço amostral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na probabilidade como uma régua de chances que vai de 0 a 1. Tirar uma bola azul de uma sacola que só tem bolas vermelhas marca 0 na régua; tirar uma bola vermelha dessa mesma sacola marca 1.\nRegra: Em um sorteio com quantidade finita de resultados igualmente prováveis, a probabilidade é a fração entre o número de casos desejados e o total de casos possíveis. Como os casos desejados vão de 0 até o total, o resultado fica sempre entre 0 e 1, valendo 0 somente quando não há nenhum caso favorável (conjunto vazio) e 1 somente quando todos os resultados servem (espaço amostral inteiro).\nConclusão: A afirmação descreve com exatidão os limites e extremos da probabilidade em espaços finitos equiprováveis.\nRegra rápida: Probabilidade nunca é negativa nem passa de 1; em sorteio finito equiprovável, 0 é só o vazio e 1 é só o espaço todo.",
+  "pegadinha": "Palavras restritivas como “sempre” e “somente” induzem o candidato a marcar errado mesmo quando a propriedade matemática é exata.",
+  "conhecimento": "Em espaço amostral finito e equiprovável, 0 ≤ P(E) ≤ 1 sempre, sendo P(E) = 0 somente para o conjunto vazio e P(E) = 1 somente para todo o espaço amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-02",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de um evento",
+  "subassunto": "Problema inverso com alteração do espaço amostral",
+  "dificuldade": 5,
+  "raciocinio": "Achar primeiro a quantidade inicial pela porcentagem e depois somar os novos veículos tanto no numerador quanto no denominador.",
+  "enunciado": "Em um pátio com 250 veículos apreendidos, a probabilidade de sortear ao acaso um veículo com licenciamento vencido é de 18%. Se mais 50 veículos, todos com licenciamento vencido, derem entrada nesse pátio, a probabilidade de sortear um veículo nessa condição passará a ser superior a 32%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma jarra com água e suco concentrado. Quando você despeja mais concentrado na jarra, aumenta a parte de suco, mas o volume total de líquido também cresce junto.\nFórmula: P = F ÷ T, em que F é a quantidade de casos favoráveis e T é o total de casos possíveis. Ela serve aqui porque a entrada de novos veículos altera tanto F quanto T.\nPasso 1: achar quantos veículos vencidos havia no início. 18% de 250 = 0,18 × 250 = 45 veículos.\nPasso 2: somar os 50 novos veículos tanto aos vencidos quanto ao total. Favoráveis: 45 + 50 = 95. Total: 250 + 50 = 300.\nPasso 3: dividir os novos favoráveis pelo novo total. 95 ÷ 300 = 0,3166..., ou cerca de 31,67%.\nConclusão: A nova probabilidade é de 31,67%, que é menor que 32%. Quem esquece de somar os 50 veículos no total divide 95 por 250 e cai no valor errado de 38%.\nRegra rápida: Quando entram novos elementos no grupo, atualize o numerador e também o denominador.",
+  "pegadinha": "Esquecer de acrescentar os 50 novos veículos ao total de 250 e dividir 95 por 250, obtendo 38%.",
+  "conhecimento": "A entrada de novos elementos favoráveis aumenta igualmente os casos favoráveis e o tamanho do espaço amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-03",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de um evento",
+  "subassunto": "Distribuição de frequências com dupla fronteira",
+  "dificuldade": 5,
+  "raciocinio": "Separar exatamente os valores incluídos por “pelo menos 1” e “menos de 3” (apenas 1 e 2) antes de dividir pelo total.",
+  "enunciado": "Em 80 veículos vistoriados, registraram-se 0 infrações em 28 deles, 1 infração em 22, 2 em 14, 3 em 10 e 4 em 6. Sorteando-se ao acaso um desses veículos, a probabilidade de ele apresentar pelo menos 1 e menos de 3 infrações é igual a 45%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em gavetas numeradas de 0 a 4 guardando fichas de veículos. Pedir pelo menos 1 e menos de 3 significa abrir apenas as gavetas 1 e 2, deixando fechadas a 0 e a 3.\nFórmula: P = F ÷ T, em que F é a soma dos veículos nas faixas pedidas e T é o total de veículos vistoriados. Serve para transformar contagens de tabela em percentual.\nPasso 1: identificar quais quantidades atendem à condição. Pelo menos 1 inclui o 1; menos de 3 exclui o 3. Logo, servem apenas 1 ou 2 infrações.\nPasso 2: somar os veículos dessas duas faixas. F = 22 + 14 = 36 veículos.\nPasso 3: dividir pelo total de 80 veículos e passar para porcentagem. 36 ÷ 80 = 0,45 = 45%.\nConclusão: A probabilidade exata é de 45%, confirmando o valor afirmado. Incluir o 3 por descuido levaria a 46 ÷ 80 = 57,5%.\nRegra rápida: “Pelo menos” inclui o número citado; “menos de” deixa o número citado de fora.",
+  "pegadinha": "Incluir a faixa de 3 infrações em “menos de 3” ou excluir a faixa de 1 infração em “pelo menos 1”.",
+  "conhecimento": "Em eventos definidos por desigualdades em tabelas de frequência, “pelo menos k” inclui k e “menos de m” exclui m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-04",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de mais de um evento",
+  "subassunto": "Retiradas sucessivas sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Contar os múltiplos de 4 de 1 a 20 e reduzir em 1 tanto o numerador quanto o denominador na segunda retirada.",
+  "enunciado": "Retirando-se sucessivamente e sem reposição dois lacres de uma urna que contém 20 lacres numerados de 1 a 20, a probabilidade de ambos exibirem números múltiplos de 4 é igual a 1/16.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em puxar duas cartas de um baralho sem devolver a primeira ao monte. Na segunda puxada, o monte ficou menor e também sobrou uma carta a menos do tipo que já saiu.\nFórmula: P(A e B) = P(A) × P(B), multiplicando as chances de cada etapa porque os dois eventos precisam ocorrer juntos.\nPasso 1: contar os múltiplos de 4 de 1 a 20. São 4, 8, 12, 16 e 20, ou seja, 5 lacres.\nPasso 2: calcular a chance na 1ª retirada. 5 ÷ 20 = 1/4.\nPasso 3: calcular a chance na 2ª retirada, sem devolver o 1º lacre. Sobram 4 múltiplos em 19 lacres: 4 ÷ 19.\nPasso 4: multiplicar as duas etapas. (1/4) × (4/19) = 4 ÷ 76 = 1/19.\nConclusão: O valor correto é 1/19, e não 1/16. O resultado 1/16 surge quando se calcula (1/4) × (1/4), esquecendo que não houve reposição.\nRegra rápida: Sem reposição, cada retirada reduz em 1 o total e também o grupo de onde o item saiu.",
+  "pegadinha": "Calcular (5/20) × (5/20) = 1/16 como se o primeiro lacre fosse devolvido à urna.",
+  "conhecimento": "Em retiradas sucessivas sem reposição de elementos do mesmo tipo, diminuem-se 1 caso favorável e 1 caso possível a cada nova retirada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-05",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Probabilidade de mais de um evento",
+  "subassunto": "Imposição de ordem em três sorteios sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a probabilidade de uma sequência fixa sem reposição e multiplicar pelas 3 posições possíveis do agente não perito.",
+  "enunciado": "Em um posto rodoviário com 10 agentes, dos quais 4 são peritos, sorteiam-se ao acaso e sem reposição 3 agentes para uma diligência. Nessa situação, a probabilidade de exatamente 2 dos escolhidos serem peritos é inferior a 15%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine sortear três nomes para três cadeiras em fila. O único agente que não é perito pode cair na 1ª, na 2ª ou na 3ª cadeira, gerando três ordens diferentes que precisam ser somadas.\nFórmula: P = N × (P1 × P2 × P3), multiplicando as frações de cada retirada (sem reposição) e multiplicando por N, o número de ordens possíveis.\nPasso 1: calcular uma ordem fixa, como perito, perito e não perito. (4 ÷ 10) × (3 ÷ 9) × (6 ÷ 8) = 72 ÷ 720 = 0,10 = 10%.\nPasso 2: contar quantas ordens existem para 2 peritos e 1 não perito. São 3 ordens: PPN, PNP e NPP.\nPasso 3: multiplicar a chance de uma ordem pelas 3 ordens. 3 × 10% = 30%.\nConclusão: A probabilidade real é de 30%, muito acima de 15%. O erro de achar menos de 15% vem de calcular só uma ordem (10%) e esquecer de multiplicar por 3.\nRegra rápida: Em sorteio com resultados mistos, calcule uma ordem e multiplique por quantas ordens existem.",
+  "pegadinha": "Calcular apenas a sequência (perito, perito, não perito) = 10% e concluir que é inferior a 15%, esquecendo as outras duas ordens equiprováveis.",
+  "conhecimento": "Ao impor ordem em múltiplos eventos com elementos de tipos distintos, deve-se somar todas as ordenações equiprováveis possíveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-06",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “OU”",
+  "subassunto": "União de eventos com desconto da interseção (múltiplos e primos)",
+  "dificuldade": 5,
+  "raciocinio": "Somar múltiplos de 3 e números primos de 1 a 20 e descontar o 3, que aparece nos dois grupos, sem contar o 1 como primo.",
+  "enunciado": "Ao se sortear ao acaso um número inteiro de 1 a 20, inclusive, a probabilidade de que o número sorteado seja múltiplo de 3 ou número primo é igual a 65%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas listas de convidados. Quem aparece nas duas listas ao mesmo tempo acaba contado duas vezes quando somamos os totais, por isso precisamos descontar essa repetição uma vez.\nFórmula: P(A ou B) = P(A) + P(B) − P(A e B), em que A e B são os dois eventos e (A e B) é o que pertence aos dois juntos.\nPasso 1: contar os múltiplos de 3 de 1 a 20. São 3, 6, 9, 12, 15 e 18: 6 números.\nPasso 2: contar os primos de 1 a 20 (lembrando que 1 não é primo e 2 é primo). São 2, 3, 5, 7, 11, 13, 17 e 19: 8 números.\nPasso 3: achar a interseção (múltiplo de 3 e primo ao mesmo tempo). Só o número 3: 1 número.\nPasso 4: aplicar a fórmula. (6 ÷ 20) + (8 ÷ 20) − (1 ÷ 20) = 13 ÷ 20 = 0,65 = 65%.\nConclusão: A probabilidade exata é 65%, exatamente como afirmado.\nRegra rápida: Na regra do “ou”, some as chances e sempre desconte quem pertence aos dois grupos.",
+  "pegadinha": "Esquecer de descontar o número 3 (obtendo 70%), contar o 1 como primo ou deixar o 2 de fora dos primos.",
+  "conhecimento": "A probabilidade da união é P(A ou B) = P(A) + P(B) − P(A e B), e 2 é o único número primo par enquanto 1 não é primo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-07",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “OU”",
+  "subassunto": "Cálculo da interseção a partir do complementar da união",
+  "dificuldade": 5,
+  "raciocinio": "Achar a união fazendo 100% − 38% = 62% e então subtrair 62% da soma 42% + 35% para encontrar a interseção.",
+  "enunciado": "Em um lote de veículos fiscalizados, 42% tinham falha nos pneus, 35% tinham falha na iluminação e 38% não apresentavam nenhuma dessas duas falhas. Sorteando-se ao acaso um veículo desse lote, a probabilidade de ele ter ambas as falhas é superior a 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine duas toalhas sobre uma mesa deixando 38% dela descoberta. As toalhas cobrem 62% da mesa; tudo o que a soma das duas ultrapassar de 62% é a faixa onde uma sobrepõe a outra.\nFórmula: P(A ou B) = P(A) + P(B) − P(A e B), usada aqui para descobrir a interseção P(A e B) a partir da união.\nPasso 1: achar o percentual de veículos com pelo menos uma falha (união). 100% − 38% = 62%.\nPasso 2: somar os percentuais individuais das duas falhas. 42% + 35% = 77%.\nPasso 3: descontar a união para achar quem tem as duas falhas juntas. 77% − 62% = 15%.\nConclusão: Apenas 15% têm ambas as falhas, e não mais de 20%. Quem faz 100% − 77% acha 23%, e quem usa 38% direto sem tirar de 100% acha 39%, caindo no erro.\nRegra rápida: Primeiro ache a união (100% menos “nenhum”); depois, o excesso da soma é a interseção.",
+  "pegadinha": "Subtrair 77% de 100% (achando 23%) ou colocar 38% no lugar da união na fórmula (achando 39%).",
+  "conhecimento": "Conhecendo o percentual fora dos dois eventos, a união vale 100% menos esse valor, e a interseção é o excesso de P(A) + P(B) sobre a união.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-08",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Lançamento de dados",
+  "subassunto": "Espaço amostral de três dados (6³ = 216) com imposição de ordem",
+  "dificuldade": 5,
+  "raciocinio": "Usar espaço amostral 6³ = 216 e contar todas as ordens dos dois trios que somam 16: {6,6,4} e {6,5,5}.",
+  "enunciado": "No lançamento simultâneo de três dados comuns e honestos, com faces numeradas de 1 a 6, a probabilidade de que a soma dos três resultados obtidos seja exatamente igual a 16 é de 1/36.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um cadeado com três rodinhas numeradas de 1 a 6. Mesmo girando todas juntas, cada rodinha tem posição própria, então 6-6-4 e 4-6-6 são senhas diferentes.\nFórmula: P = F ÷ 6³, em que 6³ = 216 é o total de resultados ordenados de três dados e F é a quantidade de trios ordenados que somam 16.\nPasso 1: calcular o espaço amostral de 3 dados. 6³ = 6 × 6 × 6 = 216 resultados.\nPasso 2: listar os trios com soma 16 usando {6, 6, 4}. São 3 ordens: (6,6,4), (6,4,6) e (4,6,6).\nPasso 3: listar os trios com soma 16 usando {6, 5, 5}. São 3 ordens: (6,5,5), (5,6,5) e (5,5,6).\nPasso 4: somar os casos favoráveis e dividir pelo total. F = 3 + 3 = 6. P = 6 ÷ 216 = 1/36.\nConclusão: A chance exata é 1/36, confirmando a afirmação. Esquecer a ordem levaria a 2 ÷ 216 = 1/108.\nRegra rápida: Em lançamento de vários dados, use 6 elevado ao número de dados no total e trate sempre um dado de cada vez.",
+  "pegadinha": "Ignorar a ordem no lançamento simultâneo (contando só 2 casos em 216) ou multiplicar cada trio por 6 ordens mesmo havendo faces repetidas.",
+  "conhecimento": "Para n dados honestos, o espaço amostral ordenado tem 6ⁿ resultados e os casos favoráveis devem considerar todas as ordenações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-09",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “Pelo Menos Uma Vez”",
+  "subassunto": "Complementar em dois lançamentos de dado com desigualdade estrita",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a chance de não sair face maior que 4 em nenhum dos dois lançamentos (2/3 × 2/3) e descontar de 1.",
+  "enunciado": "Em dois lançamentos consecutivos de um dado comum e honesto, a probabilidade de ocorrer uma face com número maior que 4 em pelo menos um dos lançamentos é igual a 2/3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas tentativas de abrir um cofre com senha sorteada. Para achar a chance de acertar pelo menos uma vez, fica mais direto calcular a chance de errar nas duas e descontar de 1.\nFórmula: P(pelo menos uma) = 1 − P(nenhuma). Serve para evitar contar duas vezes o caso em que o resultado desejado sai nos dois lançamentos.\nPasso 1: achar as faces que NÃO são maiores que 4. São 1, 2, 3 e 4 (o 4 entra na negação): 4 ÷ 6 = 2/3.\nPasso 2: calcular a chance de não sair face maior que 4 em nenhum dos dois lançamentos. (2/3) × (2/3) = 4/9.\nPasso 3: descontar de 1 para obter pelo menos uma face maior que 4. 1 − 4/9 = 5/9.\nConclusão: A probabilidade correta é 5/9 (cerca de 55,6%), menor que 2/3 (66,7%). O erro de achar 2/3 vem de somar 1/3 + 1/3 sem descontar a chance de sair maior que 4 nas duas vezes.\nRegra rápida: Em “pelo menos um”, nunca some as chances diretas; faça 1 menos a chance de “nenhum”.",
+  "pegadinha": "Somar diretamente 2/6 + 2/6 = 2/3 sem descontar a interseção de sair face maior que 4 nos dois lançamentos.",
+  "conhecimento": "A probabilidade de ocorrer um evento ao menos uma vez em repetições independentes é dada por 1 − P(não ocorrer em nenhuma vez).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-19-10",
+  "materia": "rlm",
+  "aula": "rlm-25",
+  "topico": "Regra do “Pelo Menos Uma Vez”",
+  "subassunto": "Complementar combinado com retiradas sem reposição",
+  "dificuldade": 5,
+  "raciocinio": "Usar 1 − P(todos os 3 válidos), atualizando numerador e denominador em cada uma das três retiradas sem reposição.",
+  "enunciado": "De um lote com 8 coletes balísticos, dos quais 2 estão fora da validade, retiram-se ao acaso e sem reposição 3 unidades. Nessa situação, a probabilidade de que pelo menos um colete retirado esteja fora da validade é igual a 9/14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine escolher 3 frutas de um cesto com 8 frutas, sendo 2 estragadas. Em vez de somar os casos de pegar 1 ou 2 estragadas, calculamos a chance de as 3 saírem boas e tiramos de 1.\nFórmula: P(pelo menos um) = 1 − P(nenhum), usando multiplicação sem reposição para achar P(nenhum vencido), isto é, todos os 3 válidos.\nPasso 1: contar os coletes válidos no lote. 8 − 2 = 6 coletes válidos.\nPasso 2: calcular a chance de retirar 3 coletes válidos seguidos, sem reposição. (6 ÷ 8) × (5 ÷ 7) × (4 ÷ 6) = 120 ÷ 336 = 5/14.\nPasso 3: descontar de 1 para obter a chance de pelo menos um vencido. 1 − 5/14 = 9/14.\nConclusão: A probabilidade exata é 9/14 (cerca de 64,3%), confirmando a afirmação.\nRegra rápida: Junte “pelo menos um” com “sem reposição” calculando 1 menos a chance de todos serem do grupo oposto.",
+  "pegadinha": "Tentar calcular o caso de 1 vencido esquecendo o caso de 2 vencidos, ou manter o denominador fixo em 8 como se houvesse reposição.",
+  "conhecimento": "Em sorteios sem reposição, P(pelo menos um do grupo A) = 1 − P(todos fora de A), reduzindo os totais a cada retirada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-01",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Amplitude total",
+  "subassunto": "Dados agrupados em intervalos de classe",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair o limite inferior da primeira classe do limite superior da última classe, ignorando frequências e pontos médios.",
+  "enunciado": "Em um levantamento de velocidades agrupadas em quatro classes — 40 ⊢ 60, 60 ⊢ 80, 80 ⊢ 100 e 100 ⊢ 120 km/h —, com frequências respectivas de 5, 12, 9 e 4 veículos, a amplitude total da distribuição é igual a 60 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em medir a altura total de uma estante de quatro prateleiras: você mede da borda mais baixa da primeira até a borda mais alta da última, e não do meio de cada prateleira.\nFórmula: A = Lsup − Linf, onde A é a amplitude total (km/h), Lsup é o limite superior da última classe e Linf é o limite inferior da primeira. Serve para medir toda a faixa coberta pelos dados agrupados.\nPasso 1: identificar o limite inferior da primeira classe (40 ⊢ 60). Linf = 40 km/h.\nPasso 2: identificar o limite superior da última classe (100 ⊢ 120). Lsup = 120 km/h.\nPasso 3: subtrair os dois extremos, sem usar as frequências. A = 120 − 40 = 80 km/h.\nConclusão: a amplitude total é 80 km/h, e não 60 km/h. O valor 60 km/h vem do erro de subtrair os pontos médios das classes extremas (110 − 50 = 60) ou os limites inferiores (100 − 40 = 60).\nRegra rápida: em tabela com classes, amplitude total é sempre limite superior da última classe menos limite inferior da primeira.",
+  "pegadinha": "Subtrair os pontos médios das classes extremas (110 − 50) ou os limites inferiores (100 − 40) para chegar a 60 km/h.",
+  "conhecimento": "Em dados agrupados em classes, a amplitude total equivale à diferença entre o limite superior da última classe e o limite inferior da primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-02",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Amplitude total e desvio absoluto",
+  "subassunto": "Efeito da alteração de valores intermediários",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a amplitude depende só dos extremos, enquanto a média e os desvios absolutos mudam com os termos do meio.",
+  "enunciado": "No conjunto de tempos de atendimento 4, 6, 6, 8 e 16 minutos, a substituição dos três termos intermediários por 5, 10 e 15 altera o maior desvio absoluto em relação à média, mas mantém inalterada a amplitude total do conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um elástico preso entre dois pregos fixos. Mesmo movendo nós marcados no meio dele, a distância entre as pontas não muda, mas o ponto de equilíbrio se desloca.\nFórmula: A = Xmáx − Xmín e Di = |xi − média|, onde Xmáx e Xmín são os extremos e Di é a distância sem sinal de cada valor xi até a média (em minutos). Servem para comparar alcance total e afastamento da média.\nPasso 1: calcular a média e o maior desvio iniciais. Média = (4 + 6 + 6 + 8 + 16) ÷ 5 = 40 ÷ 5 = 8 min. Maior desvio = |16 − 8| = 8 min.\nPasso 2: calcular a média e o maior desvio novos. Média = (4 + 5 + 10 + 15 + 16) ÷ 5 = 50 ÷ 5 = 10 min. Maior desvio = |4 − 10| = |16 − 10| = 6 min.\nPasso 3: conferir a amplitude nos dois casos. A = 16 − 4 = 12 min antes e depois.\nConclusão: o maior desvio absoluto cai de 8 para 6 min, enquanto a amplitude fica em 12 min, confirmando a afirmação.\nRegra rápida: a amplitude ignora os termos intermediários, mas a média e os desvios absolutos mudam quando esses termos são alterados.",
+  "pegadinha": "Supor que manter os valores mínimo e máximo fixos preserva também o maior desvio em relação à média.",
+  "conhecimento": "A amplitude total usa apenas o maior e o menor valor do rol, enquanto o desvio absoluto depende da média de todos os elementos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-03",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio absoluto",
+  "subassunto": "Maior desvio absoluto com valor muito abaixo da média",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a média e aplicar o módulo em todos os desvios, inclusive nos negativos, antes de escolher o maior.",
+  "enunciado": "Durante cinco plantões, um posto registrou 2, 11, 13, 14 e 15 ocorrências. Nesse conjunto, o maior desvio absoluto em relação à média aritmética é igual a 4 ocorrências.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense na distância até um marco na estrada: quem está 9 km antes do marco fica mais longe dele do que quem está 4 km depois, pois distância nunca é negativa.\nFórmula: Di = |xi − média|, onde xi é cada registro (ocorrências) e as barras | | tiram o sinal negativo. Serve para medir o afastamento real de cada dado em relação à média.\nPasso 1: calcular a média dos cinco plantões. (2 + 11 + 13 + 14 + 15) ÷ 5 = 55 ÷ 5 = 11 ocorrências.\nPasso 2: calcular os desvios absolutos de cada valor. |2 − 11| = 9; |11 − 11| = 0; |13 − 11| = 2; |14 − 11| = 3; |15 − 11| = 4.\nPasso 3: escolher o maior valor obtido entre 9, 0, 2, 3 e 4, que é 9.\nConclusão: o maior desvio absoluto é 9 ocorrências, e não 4. O erro de marcar 4 surge ao esquecer o módulo e olhar apenas para o maior desvio positivo (15 − 11 = 4), desprezando o desvio −9.\nRegra rápida: no desvio absoluto, sempre transforme resultados negativos em positivos antes de comparar os afastamentos.",
+  "pegadinha": "Descartar o desvio negativo (−9) e responder com o maior desvio positivo (15 − 11 = 4).",
+  "conhecimento": "O desvio absoluto é o módulo da diferença entre o elemento e a média, sendo sempre maior ou igual a zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-04",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio absoluto médio",
+  "subassunto": "Dados agrupados sem classes (com frequências)",
+  "dificuldade": 5,
+  "raciocinio": "Usar as frequências como pesos tanto no cálculo da média quanto na média dos módulos dos desvios.",
+  "enunciado": "Em dez veículos fiscalizados, apuraram-se 0 infração em 4 deles, 2 infrações em 2, 3 infrações em 2 e 5 infrações nos outros 2. O desvio absoluto médio do número de infrações por veículo nessa distribuição é igual a 1,6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa turma onde vários alunos tiram a mesma nota: para saber o afastamento médio em relação à média da sala, cada nota precisa entrar na conta tantas vezes quanto ela se repetiu.\nFórmula: DM = soma de (fi × |xi − média|) ÷ n, onde xi é o número de infrações, fi é a frequência (peso) e n é o total de veículos. Serve para achar o afastamento médio em dados agrupados.\nPasso 1: achar a média ponderada. (0 × 4 + 2 × 2 + 3 × 2 + 5 × 2) ÷ 10 = (0 + 4 + 6 + 10) ÷ 10 = 20 ÷ 10 = 2 infrações.\nPasso 2: multiplicar o módulo de cada desvio pela frequência. |0 − 2| × 4 = 8; |2 − 2| × 2 = 0; |3 − 2| × 2 = 2; |5 − 2| × 2 = 6.\nPasso 3: somar os produtos e dividir pelo total de veículos. (8 + 0 + 2 + 6) ÷ 10 = 16 ÷ 10 = 1,6.\nConclusão: o desvio absoluto médio é exatamente 1,6 infração por veículo, confirmando a afirmação.\nRegra rápida: em tabela de frequências, use as frequências como pesos tanto para achar a média quanto para achar o desvio médio.",
+  "pegadinha": "Tratar os valores 0, 2, 3 e 5 como se ocorressem uma única vez cada, achando 1,5 em vez de 1,6.",
+  "conhecimento": "Para dados agrupados com frequências, o desvio absoluto médio é a média ponderada dos módulos dos desvios em relação à média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-05",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio absoluto médio",
+  "subassunto": "Dados agrupados em intervalos de classe",
+  "dificuldade": 5,
+  "raciocinio": "Substituir cada classe pelo seu ponto médio e ponderar tanto a média quanto os desvios absolutos pelas frequências.",
+  "enunciado": "Os tempos de dez atendimentos, em minutos, foram distribuídos nas classes 0 ⊢ 10 (4 casos), 10 ⊢ 20 (4 casos), 20 ⊢ 30 (1 caso) e 30 ⊢ 40 (1 caso). Adotando-se os pontos médios das classes, o desvio absoluto médio dessa distribuição é igual a 10 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine caixas de frutas separadas por faixa de peso: sem pesar cada fruta, usamos o peso central da faixa, mas multiplicando pela quantidade de frutas de cada caixa.\nFórmula: DM = soma de (fi × |pm − média|) ÷ n, onde pm é o ponto médio da classe (minutos), fi é a frequência e n é o total de casos. Serve para estimar o desvio médio em intervalos.\nPasso 1: achar os pontos médios das classes: 5, 15, 25 e 35 min.\nPasso 2: calcular a média ponderada. (5 × 4 + 15 × 4 + 25 × 1 + 35 × 1) ÷ 10 = 140 ÷ 10 = 14 min.\nPasso 3: ponderar os módulos dos desvios e dividir por 10. (9 × 4 + 1 × 4 + 11 × 1 + 21 × 1) ÷ 10 = 72 ÷ 10 = 7,2 min.\nConclusão: o desvio absoluto médio é 7,2 min, e não 10 min. O valor 10 surge ao ignorar as frequências e tirar o desvio médio simples dos pontos médios 5, 15, 25 e 35.\nRegra rápida: em dados agrupados por classe, represente cada faixa pelo ponto médio, mas nunca dispense o peso da frequência.",
+  "pegadinha": "Desprezar as frequências das classes e calcular o desvio médio simples dos quatro pontos médios (5, 15, 25 e 35), obtendo 10.",
+  "conhecimento": "Em dados agrupados em classes, o desvio médio utiliza os pontos médios das classes ponderados pelas respectivas frequências.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-06",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância amostral",
+  "subassunto": "Divisão por n − 1 em oposição à variância populacional",
+  "dificuldade": 5,
+  "raciocinio": "Identificar que se trata de amostra e dividir a soma dos quadrados dos desvios por n − 1, não por n.",
+  "enunciado": "Em uma amostra aleatória de quatro plantões, registraram-se 7, 9, 9 e 15 retenções de veículos. A variância amostral do número de retenções por plantão é igual a 9.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: provar apenas algumas colheres de uma panela para julgar o tempero inteiro costuma esconder parte da variação real; por isso, na amostra, dividimos por um número menor (n − 1) para corrigir a estimativa.\nFórmula: s² = soma de (xi − média)² ÷ (n − 1), onde xi é cada dado, n é o tamanho da amostra e s² é a variância amostral. Serve para estimar a dispersão da população a partir de uma amostra.\nPasso 1: calcular a média. (7 + 9 + 9 + 15) ÷ 4 = 40 ÷ 4 = 10 retenções.\nPasso 2: elevar cada desvio ao quadrado e somar. (−3)² + (−1)² + (−1)² + 5² = 9 + 1 + 1 + 25 = 36.\nPasso 3: dividir por n − 1 = 3. s² = 36 ÷ 3 = 12.\nConclusão: a variância amostral é 12, e não 9. O número 9 é a variância populacional, obtida pelo descuido de dividir 36 por n = 4 em vez de n − 1 = 3.\nRegra rápida: falou em amostra, o denominador da variância é sempre n − 1, nunca n.",
+  "pegadinha": "Dividir a soma dos quadrados dos desvios (36) por n = 4 em vez de n − 1 = 3, confundindo variância amostral com populacional.",
+  "conhecimento": "Na variância amostral, a soma dos quadrados dos desvios em relação à média é dividida por n − 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-07",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio padrão amostral",
+  "subassunto": "Cálculo em duas etapas com divisor n − 1 e raiz quadrada",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a variância amostral dividindo por n − 1 e, depois, extrair a raiz quadrada preservando a unidade original.",
+  "enunciado": "Em uma amostra aleatória de cinco dias de fiscalização, as massas apreendidas de mercadoria irregular foram 13 kg, 19 kg, 20 kg, 21 kg e 27 kg. O desvio padrão amostral dessas apreensões é igual a 5 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine conferir o peso de cinco sacos de café tirados de um lote grande para medir a variação em torno da média; elevamos os desvios ao quadrado, corrigimos pela amostra e tiramos a raiz para voltar a quilos.\nFórmula: s = √[soma de (xi − média)² ÷ (n − 1)], onde xi é cada massa (kg) e n é o total da amostra. Serve para obter a dispersão amostral na mesma unidade dos dados.\nPasso 1: calcular a média. (13 + 19 + 20 + 21 + 27) ÷ 5 = 100 ÷ 5 = 20 kg.\nPasso 2: somar os quadrados dos desvios. (−7)² + (−1)² + 0² + 1² + 7² = 49 + 1 + 0 + 1 + 49 = 100 kg².\nPasso 3: dividir por n − 1 = 4 para achar a variância amostral. s² = 100 ÷ 4 = 25 kg².\nPasso 4: extrair a raiz quadrada. s = √25 = 5 kg.\nConclusão: o desvio padrão amostral é exatamente 5 kg, confirmando a afirmação (quem divide por 5 acha √20 e erra).\nRegra rápida: desvio padrão amostral é a raiz quadrada da variância dividida por n − 1, mantendo a unidade original.",
+  "pegadinha": "Usar o denominador populacional (n = 5) e encontrar √20 kg, rejeitando indevidamente o valor exato 5 kg.",
+  "conhecimento": "O desvio padrão amostral resulta da raiz quadrada da variância amostral e tem a mesma unidade de medida das observações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-08",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância e desvio padrão",
+  "subassunto": "Unidade de medida ao quadrado e desvio padrão menor que 1",
+  "dificuldade": 5,
+  "raciocinio": "Elevar ao quadrado tanto o número quanto a unidade de medida ao passar do desvio padrão para a variância.",
+  "enunciado": "Em uma série de tempos de frenagem medidos em segundos, se o desvio padrão populacional for igual a 0,4 s, a variância populacional será numericamente inferior ao desvio padrão, correspondendo a 0,16 s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense num ladrilho quadrado pequeno, com lado de 0,4 metro: ao calcular a área, multiplicamos 0,4 por 0,4 e achamos 0,16 metro quadrado. O número diminui, e a unidade ganha expoente 2.\nFórmula: σ² = (σ)², onde σ é o desvio padrão (em s) e σ² é a variância (em s²). Serve para obter a variância a partir do desvio padrão, lembrando que a unidade também vai ao quadrado.\nPasso 1: elevar o valor numérico ao quadrado. 0,4 × 0,4 = 0,16.\nPasso 2: comparar os números. 0,16 é menor que 0,4, então essa parte confere.\nPasso 3: elevar a unidade de medida ao quadrado. s × s = s².\nConclusão: a variância correta é 0,16 s², e não 0,16 s. O erro está no detalhe final da unidade: quem repete a unidade original confunde variância com desvio padrão.\nRegra rápida: a variância sempre tem unidade ao quadrado (s², m², kg²); só o desvio padrão mantém a unidade original.",
+  "pegadinha": "Acertar a conta contra a intuição (0,4² = 0,16 < 0,4) e deixar passar a unidade linear (s) no lugar da unidade quadrática (s²).",
+  "conhecimento": "A variância equivale ao quadrado do desvio padrão e sua unidade de medida é o quadrado da unidade original dos dados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-09",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Parâmetro populacional e estimador amostral",
+  "subassunto": "Relação de grandeza entre variância amostral e populacional",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os denominadores n − 1 e n sobre uma soma de quadrados estritamente positiva quando há variação nos dados.",
+  "enunciado": "Em um conjunto finito de observações com pelo menos dois valores distintos, a variância amostral, utilizada como estimador da dispersão, é sempre estritamente maior que a variância populacional calculada sobre os mesmos dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em repartir a mesma quantia de dinheiro entre menos pessoas: quanto menor o número de pessoas na divisão, maior é a parte que cada uma recebe.\nRegra: a variância populacional (parâmetro) divide a soma dos quadrados dos desvios por n, enquanto a variância amostral (estimador) divide exatamente a mesma soma por n − 1. Havendo pelo menos dois valores distintos no conjunto, essa soma é sempre positiva (maior que zero), o que garante que dividir por n − 1 produza um resultado estritamente maior do que dividir por n.\nConclusão: para qualquer conjunto finito com valores não todos iguais, a variância amostral supera sempre a populacional (só empatam em zero se todos os dados forem idênticos), confirmando a afirmação.\nRegra rápida: com dados variados, o divisor menor (n − 1) faz a variância amostral ser sempre maior que a populacional.",
+  "pegadinha": "Desconfiar da palavra “sempre” ou esquecer que a ressalva de pelo menos dois valores distintos exclui o caso de variância nula.",
+  "conhecimento": "Para um mesmo conjunto não constante, o estimador amostral (divisor n − 1) excede sempre o parâmetro populacional (divisor n).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-10",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Propriedades da variância e do desvio padrão",
+  "subassunto": "Subtração e divisão de todos os dados por constantes",
+  "dificuldade": 5,
+  "raciocinio": "Ignorar a subtração de constante, dividir a variância pelo quadrado do divisor e extrair a raiz para o desvio padrão.",
+  "enunciado": "Um conjunto de medições tem variância populacional igual a 144. Se cada valor do conjunto for diminuído em 10 unidades e, em seguida, dividido por 3, a nova variância será igual a 16 e o novo desvio padrão será igual a 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine pessoas em fila sobre um degrau: se todas descem juntas o mesmo degrau, a distância entre elas não muda; mas se você reduz a foto dessa fila a um terço, a distância encolhe 3 vezes e a área quadrada encolhe 9 vezes.\nFórmula: Var(X − k) = Var(X), Var(X ÷ k) = Var(X) ÷ k² e σ = √(σ²), onde k é a constante aplicada a todos os dados. Servem para atualizar a dispersão sem refazer os desvios um a um.\nPasso 1: aplicar a subtração de 10 em todos os valores. A variância permanece 144.\nPasso 2: aplicar a divisão por 3 elevando o divisor ao quadrado. 144 ÷ 3² = 144 ÷ 9 = 16.\nPasso 3: extrair a raiz quadrada para obter o novo desvio padrão. σ = √16 = 4.\nConclusão: a nova variância é 16 e o novo desvio padrão é 4, exatamente como afirmado (quem divide 144 por 3 sem elevar ao quadrado acha 48 e erra).\nRegra rápida: somar ou subtrair constante não altera variância nem desvio padrão; dividir por k divide a variância por k² e o desvio padrão por k.",
+  "pegadinha": "Subtrair 10 da variância ou dividi-la por 3 em vez de 3² = 9, obtendo 48 em vez de 16.",
+  "conhecimento": "Subtrair uma constante não altera a variância, mas dividir todos os dados por k divide a variância por k² e o desvio padrão por k.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-rlm-20-11",
   "materia": "rlm",
   "aula": "rlm-23",
@@ -5040,966 +6000,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "O STF declarou inconstitucional essa tese (ADPF 779). Ela não é legítima defesa de verdade. Seu uso no processo, inclusive no júri, é proibido.",
   "pegadinha": "A palavra legítima defesa faz pensar em excludente válida.",
   "conhecimento": "Legítima defesa da honra: tese inconstitucional (ADPF 779).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-09",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "heteroidentificação",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o controle contra fraude.",
-  "enunciado": "Nas cotas raciais em concursos públicos, admite-se que, além da autodeclaração do candidato, uma comissão de heteroidentificação confira a declaração para evitar fraudes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF considera constitucionais as cotas raciais em concursos. A autodeclaração vale, mas pode ser conferida por comissão plural. Isso protege a política contra fraudes.",
-  "pegadinha": "A autodeclaração parece suficiente e definitiva.",
-  "conhecimento": "Cotas: autodeclaração + heteroidentificação por comissão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-10",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Inviolabilidade do domicílio",
-  "subassunto": "boleia do caminhão",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o entendimento do STJ.",
-  "enunciado": "Para o STJ, a boleia do caminhão equipara-se à casa do motorista, de modo que a arma de fogo nela encontrada caracteriza posse irregular, e não porte ilegal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STJ entende que a boleia não é casa nem local de trabalho para esse fim. Por isso, arma achada ali configura porte ilegal, que é mais grave que a posse.",
-  "pegadinha": "O motorista dorme na boleia, o que lembra moradia.",
-  "conhecimento": "Boleia do caminhão não é casa: arma ali = porte ilegal (STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-11",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Inviolabilidade do domicílio",
-  "subassunto": "quarto de hotel",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o aposento está ocupado.",
-  "enunciado": "O quarto de hotel ocupado por hóspede integra o conceito constitucional de casa, e a polícia só pode nele ingressar, sem consentimento, nas hipóteses previstas na Constituição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, casa inclui qualquer aposento ocupado de habitação coletiva. O quarto de hotel ocupado entra nesse conceito. Já o bar e o restaurante, abertos ao público, não entram.",
-  "pegadinha": "O hotel é estabelecimento comercial, o que confunde.",
-  "conhecimento": "Quarto de hotel ocupado é casa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-12",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Inviolabilidade do domicílio",
-  "subassunto": "diligência prolongada",
-  "dificuldade": 5,
-  "raciocinio": "Ver quando a diligência começou.",
-  "enunciado": "A polícia que, com ordem judicial, inicia a busca domiciliar durante o dia pode prolongar a diligência pela noite, se necessário para concluí-la.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ordem judicial só pode ser cumprida de dia. Mas a diligência iniciada de dia pode continuar à noite. O que não se admite é começar o cumprimento do mandado durante a noite.",
-  "pegadinha": "A regra do cumprimento diurno parece impedir a continuação.",
-  "conhecimento": "Busca iniciada de dia pode se prolongar pela noite.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-13",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Inviolabilidade do domicílio",
-  "subassunto": "fiscalização tributária",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o local é casa no conceito constitucional.",
-  "enunciado": "Em razão da autoexecutoriedade dos atos administrativos, os auditores fiscais podem ingressar, durante o dia e sem ordem judicial, na parte reservada do escritório de uma empresa para apreender livros contábeis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O escritório, na parte não aberta ao público, é casa. Nem o fisco nem a polícia podem entrar nele sem ordem judicial para apreender objetos, mesmo de dia.",
-  "pegadinha": "A autoexecutoriedade e o horário diurno dão aparência de legalidade.",
-  "conhecimento": "Fisco não entra em casa ou escritório sem ordem judicial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-14",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Inviolabilidade do domicílio",
-  "subassunto": "fuga para dentro de casa",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se há fundadas razões.",
-  "enunciado": "É lícito o ingresso policial sem mandado quando o suspeito, ao avistar a viatura, corre para dentro da residência e há fundadas razões, justificadas posteriormente, de flagrante no interior do imóvel.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A entrada sem mandado exige fundadas razões de flagrante, justificadas depois. A fuga ao ver a viatura, somada a outros elementos concretos, pode formar essas razões (STF, Tema 280).",
-  "pegadinha": "A fuga sozinha parece não bastar, e o item exige mais que ela.",
-  "conhecimento": "Fundadas razões de flagrante, justificadas depois, permitem entrar sem mandado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-15",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Inviolabilidade do domicílio",
-  "subassunto": "horário e abuso de autoridade",
-  "dificuldade": 5,
-  "raciocinio": "Separar o crime de abuso da validade do ato.",
-  "enunciado": "Como a Lei de Abuso de Autoridade fixou o período diurno entre 5h e 21h, o mandado de busca domiciliar cumprido às 20h, já com o céu escuro, é sempre válido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o STJ, a lei só tipificou como crime o cumprimento depois das 21h ou antes das 5h. Ela não definiu o que é dia. Cumprir o mandado à noite, mesmo nesse intervalo, não é crime, mas é ilegal e gera nulidade.",
-  "pegadinha": "A faixa de horário da lei parece definir o que é dia.",
-  "conhecimento": "Mandado cumprido à noite, mesmo entre 5h e 21h: não é crime, mas é nulo (STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-16",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "advogado no PAD",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a SV 5.",
-  "enunciado": "A ausência de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição, desde que assegurados o contraditório e a ampla defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Súmula Vinculante 5 diz que a falta de advogado no PAD não viola a Constituição. O servidor pode se defender sozinho. O contraditório e a ampla defesa continuam obrigatórios.",
-  "pegadinha": "A ampla defesa parece exigir advogado sempre.",
-  "conhecimento": "SV 5: PAD sem advogado é válido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-17",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "sindicância punitiva",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o procedimento pode punir.",
-  "enunciado": "A sindicância que pode resultar em advertência ou em suspensão de até trinta dias dispensa contraditório e ampla defesa, por ser procedimento preparatório.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Só a sindicância que apura fatos, como etapa preparatória, dispensa o contraditório. A sindicância que pode punir exige contraditório e ampla defesa (Lei 8.112/1990, art. 145).",
-  "pegadinha": "A sindicância meramente investigativa realmente dispensa a defesa.",
-  "conhecimento": "Sindicância punitiva exige contraditório e ampla defesa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-18",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "acesso do defensor",
-  "dificuldade": 5,
-  "raciocinio": "Separar o documentado do que está em andamento.",
-  "enunciado": "O defensor do investigado tem acesso às provas já documentadas no inquérito policial, mas as diligências ainda em andamento podem ser mantidas em sigilo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Súmula Vinculante 14 garante o acesso aos elementos já documentados. Diligências em curso, como uma interceptação, podem ficar sob sigilo para não perderem a eficácia.",
-  "pegadinha": "O inquérito inquisitivo parece negar todo acesso.",
-  "conhecimento": "SV 14: acesso ao que já está documentado; diligências em curso podem ser sigilosas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-19",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "interrogatório policial",
-  "dificuldade": 5,
-  "raciocinio": "Separar direito de exigência.",
-  "enunciado": "É nulo o interrogatório realizado no inquérito policial sem a presença de advogado, pois a defesa técnica é obrigatória em toda investigação criminal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inquérito é inquisitivo. O indiciado tem direito a advogado, mas a presença dele não é obrigatória. O interrogatório policial sem advogado é válido.",
-  "pegadinha": "O direito de ter advogado parece obrigação de ter advogado.",
-  "conhecimento": "Inquérito: direito a advogado, não obrigação; interrogatório sem advogado é válido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-20",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "ação privada subsidiária",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o MP ficou parado.",
-  "enunciado": "Se, no prazo legal, o Ministério Público requisita novas diligências em vez de oferecer a denúncia, a vítima não pode propor ação penal privada subsidiária da pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ação privada subsidiária só cabe na inércia total do Ministério Público. Pedir arquivamento ou requisitar diligências não é inércia.",
-  "pegadinha": "O fato de não haver denúncia parece abrir a via da vítima.",
-  "conhecimento": "Ação privada subsidiária: só na inércia total do MP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-21",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "relaxamento",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem a Constituição indica.",
-  "enunciado": "Constatada a ilegalidade da prisão em flagrante, cabe à autoridade policial relaxá-la, antes mesmo da apresentação do preso ao juiz na audiência de custódia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Constituição atribui o relaxamento da prisão ilegal à autoridade judiciária (art. 5º, LXV). A tarefa é do juiz, não da polícia.",
-  "pegadinha": "A rapidez da medida parece justificar a ação policial.",
-  "conhecimento": "Relaxamento da prisão ilegal: juiz (CF, art. 5º, LXV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-22",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "concurso e ação penal",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há lei e decisão definitiva.",
-  "enunciado": "Sem previsão legal adequada, a exclusão de candidato de concurso público apenas por responder a ação penal ofende a presunção de inocência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, responder a inquérito ou ação penal não basta, sozinho, para eliminar o candidato. Sem lei que preveja isso de modo adequado, há ofensa à presunção de inocência (Tema 22).",
-  "pegadinha": "A vida pregressa parece autorizar a exclusão.",
-  "conhecimento": "Responder a ação penal, sem lei adequada, não elimina candidato (Tema 22).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-23",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias processuais constitucionais",
-  "subassunto": "falsa identidade",
-  "dificuldade": 5,
-  "raciocinio": "Separar silêncio de falsa identidade.",
-  "enunciado": "O direito de não produzir prova contra si permite ao preso atribuir-se falsa identidade perante a polícia para ocultar maus antecedentes, sem que isso configure crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, dar identidade falsa à polícia é crime, mesmo para se defender (Tema 478). O acusado pode ficar calado ou negar os fatos, mas não pode mentir sobre quem é.",
-  "pegadinha": "A garantia contra a autoincriminação parece cobrir a mentira.",
-  "conhecimento": "Falsa identidade perante a polícia é crime, mesmo em autodefesa (Tema 478).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-01",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "unicidade em qualquer grau",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a expressão em qualquer grau no art. 8º, II.",
-  "enunciado": "A vedação de mais de uma organização sindical representativa da mesma categoria na mesma base territorial restringe-se às entidades de primeiro grau, não alcançando federações e confederações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Constituição proíbe mais de uma organização sindical, em qualquer grau, da mesma categoria na mesma base (art. 8º, II). Federações e confederações também estão sujeitas à unicidade.",
-  "pegadinha": "A primeira parte repete a regra e o erro está na restrição final.",
-  "conhecimento": "Unicidade sindical vale em qualquer grau.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-02",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "anterioridade do registro",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual critério resolve o choque entre dois sindicatos.",
-  "enunciado": "Havendo dois sindicatos da mesma categoria profissional na mesma base territorial, a representação cabe ao que primeiro obteve o registro no órgão competente, ainda que o outro reúna mais filiados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para resolver o conflito entre dois sindicatos, vale a anterioridade do registro, e não o número de filiados. Por isso o registro serve para o Estado controlar a unicidade.",
-  "pegadinha": "O número de filiados parece decidir, mas não decide.",
-  "conhecimento": "Conflito de unicidade: vence o registro mais antigo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-03",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "substituição processual",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o inciso III fala só em direitos coletivos.",
-  "enunciado": "O sindicato tem legitimidade para defender em juízo direitos individuais dos integrantes da categoria, e não apenas os coletivos, independentemente de autorização expressa dos substituídos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cabe ao sindicato a defesa dos direitos coletivos ou individuais da categoria, inclusive em juízo (art. 8º, III). O STF reconhece legitimidade ampla, sem autorização de cada trabalhador (Tema 823).",
-  "pegadinha": "A exigência de autorização parece razoável, mas foi afastada.",
-  "conhecimento": "Sindicato defende direito individual da categoria sem autorização.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-04",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "estabilidade e extinção da empresa",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que a estabilidade protege: a pessoa ou a representação.",
-  "enunciado": "A estabilidade do dirigente sindical subsiste mesmo com a extinção da atividade empresarial na base territorial do sindicato, pois protege a pessoa eleita até um ano após o mandato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A estabilidade protege a representação sindical, não a pessoa. Se a atividade da empresa acaba na base do sindicato, não há mais quem representar, e a garantia deixa de existir.",
-  "pegadinha": "O prazo de um ano após o mandato é verdadeiro e distrai.",
-  "conhecimento": "Estabilidade sindical cai com a extinção da empresa na base.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-05",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "contribuição sindical",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o que o STF decidiu sobre o fim da obrigatoriedade.",
-  "enunciado": "Após a reforma trabalhista, o desconto da contribuição sindical depende de autorização prévia e expressa do trabalhador, e o STF entendeu que o fim de sua compulsoriedade não ofende a autonomia sindical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Desde 2017, a contribuição sindical só é descontada de quem autoriza. O STF julgou a mudança válida: não fere a autonomia sindical nem é retrocesso social (ADI 5794).",
-  "pegadinha": "Parece que tirar a receita do sindicato ofenderia a autonomia.",
-  "conhecimento": "Contribuição sindical: só com autorização prévia e expressa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-06",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "greve como direito de abstenção",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que o Estado precisa fazer para a greve acontecer.",
-  "enunciado": "Embora a adesão pacífica à greve não constitua, por si só, falta grave, a greve, por ser direito social, impõe ao Estado o dever de prestação positiva para viabilizar seu exercício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A greve está entre os direitos sociais, mas não pede prestação do Estado. Aqui o Estado deve se abster e deixar os trabalhadores agirem. A primeira parte do item está correta.",
-  "pegadinha": "A ideia de que todo direito social exige prestação engana.",
-  "conhecimento": "Greve: o Estado se abstém, não presta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-07",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "atividades essenciais",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a lista do art. 10 da Lei de Greve.",
-  "enunciado": "A compensação bancária e as atividades portuárias estão entre as atividades essenciais definidas em lei, nas quais deve ser garantida, durante a greve, a prestação dos serviços indispensáveis à comunidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 7.783/1989 lista as atividades essenciais, e nela estão a compensação bancária e as atividades portuárias. Nessas atividades, sindicatos, empregadores e trabalhadores devem garantir o atendimento das necessidades inadiáveis.",
-  "pegadinha": "Atividades portuárias foram incluídas depois e parecem estranhas à lista.",
-  "conhecimento": "Atividade essencial: greve com serviço mínimo garantido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-08",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Associação sindical, greve e direitos coletivos",
-  "subassunto": "greve do servidor e eficácia",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a norma precisa de lei para produzir efeitos.",
-  "enunciado": "Enquanto não editada lei específica, aplica-se ao servidor público civil, no que couber, a lei de greve do setor privado, o que confere à norma constitucional sobre greve no serviço público eficácia contida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A aplicação da lei do setor privado ao servidor é correta (decisão do STF em mandados de injunção). Mas a norma sobre greve do servidor é de eficácia limitada, pois depende de lei. Contida é a do setor privado.",
-  "pegadinha": "A primeira parte é verdadeira e o erro está na classificação final.",
-  "conhecimento": "Greve: privada é contida; do servidor é limitada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-09",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "exclusão do critério territorial",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as duas condições: pais estrangeiros e um a serviço.",
-  "enunciado": "Não adquire a nacionalidade originária pelo critério territorial a criança nascida no País, filha de pai estrangeiro a serviço do próprio Estado e de mãe estrangeira de outra nacionalidade, ainda que esta exerça só atividade privada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O critério do solo é afastado quando os dois pais são estrangeiros e pelo menos um está a serviço do seu país (art. 12, I, a). Não importa que a mãe seja de outra nacionalidade nem que não esteja a serviço.",
-  "pegadinha": "Parece que os dois pais precisariam estar a serviço.",
-  "conhecimento": "Solo afastado: ambos estrangeiros e um a serviço do seu país.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-10",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "competência para a opção",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar quem julga as causas de nacionalidade.",
-  "enunciado": "A opção pela nacionalidade, prevista para o nascido no estrangeiro de pai ou mãe nacional que venha a residir no País, é processada perante a Justiça estadual do domicílio do optante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A opção de nacionalidade é causa da Justiça Federal (art. 109, X). É um procedimento judicial, mas não corre na Justiça estadual.",
-  "pegadinha": "A ideia de domicílio do optante leva à Justiça estadual.",
-  "conhecimento": "Opção de nacionalidade: Justiça Federal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-11",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "opção por representante",
-  "dificuldade": 5,
-  "raciocinio": "Ver o momento em que a opção pode ser feita.",
-  "enunciado": "Residente no País desde os oito anos, o filho de pai nacional nascido no estrangeiro e não registrado em repartição competente pode ter a opção formulada por seus representantes legais antes da maioridade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A opção só pode ser feita depois da maioridade. Ela é ato personalíssimo, que exige capacidade plena; os pais não podem optar pelo filho menor.",
-  "pegadinha": "A representação dos pais vale para muitos atos civis, mas não para este.",
-  "conhecimento": "Opção: só depois da maioridade e pelo próprio interessado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-12",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "condição suspensiva",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que acontece antes e depois dos 18 anos.",
-  "enunciado": "O filho de mãe nacional nascido no estrangeiro, sem registro e residente no País desde a infância, é tratado como nato até a maioridade, momento a partir do qual essa condição fica suspensa até a opção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem vem morar no País ainda menor já é considerado nato. Ao completar 18 anos, essa condição fica suspensa até que faça a opção. A maioridade funciona como condição suspensiva.",
-  "pegadinha": "Parece que só seria nato depois da opção.",
-  "conhecimento": "Menor residente é nato; na maioridade, suspende até optar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-13",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "prazo da opção",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a expressão em qualquer tempo na alínea c.",
-  "enunciado": "Para o nascido no estrangeiro de pai nacional que não foi registrado, a residência no País e a opção pela nacionalidade devem ocorrer no prazo de quatro anos contados da maioridade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Constituição permite a opção em qualquer tempo, depois de atingida a maioridade (art. 12, I, c). Não há prazo de quatro anos nem perda do direito pelo tempo.",
-  "pegadinha": "O prazo inventado parece dar segurança jurídica.",
-  "conhecimento": "Opção: em qualquer tempo, depois da maioridade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-14",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "registro na transição",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o que a EC 54/2007 restabeleceu.",
-  "enunciado": "Ao nascido no estrangeiro entre 1994 e 2007, filho de mãe nacional, a Constituição assegura o registro em repartição consular competente, ou em ofício de registro caso venha a residir no País.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95 do ADCT, incluído pela EC 54/2007, garantiu o registro a quem nasceu no exterior nesse período. Pode ser feito na repartição diplomática ou consular, ou em ofício de registro se a pessoa vier morar no País.",
-  "pegadinha": "A regra de transição parece não existir na Constituição.",
-  "conhecimento": "ADCT 95: registro garantido aos nascidos entre 1994 e 2007.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-15",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "extradição do nato",
-  "dificuldade": 5,
-  "raciocinio": "Ver a quem a Constituição dirige a exceção do tráfico.",
-  "enunciado": "O nacional nato não pode ser extraditado, ressalvado o caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O nato nunca é extraditado (art. 5º, LI). A exceção do tráfico vale só para o naturalizado, junto com o crime comum praticado antes da naturalização.",
-  "pegadinha": "A exceção existe, mas é do naturalizado.",
-  "conhecimento": "Nato: nunca extraditado, sem exceção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-16",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "cargos privativos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir cada cargo na lista do § 3º.",
-  "enunciado": "Ministro do Superior Tribunal de Justiça e senador podem ser naturalizados, mas o presidente do Senado Federal deve ser nato, assim como o Ministro de Estado da Defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lista de cargos de nato é taxativa (art. 12, § 3º). Nela estão o presidente do Senado e o Ministro da Defesa, mas não o senador nem o ministro do STJ. Do Judiciário, só o ministro do STF precisa ser nato.",
-  "pegadinha": "Senador e STJ parecem exigir nato por serem altos cargos.",
-  "conhecimento": "Cargos de nato: lista taxativa do § 3º.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-17",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "Conselho da República",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o naturalizado tem lugar no Conselho.",
-  "enunciado": "As seis vagas do Conselho da República destinadas a cidadãos podem ser ocupadas por naturalizados há mais de dez anos, desde que tenham mais de trinta e cinco anos de idade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As seis vagas do Conselho da República são de cidadãos natos com mais de 35 anos (art. 89, VII). O prazo de mais de dez anos de naturalização é da regra da empresa jornalística, não do Conselho.",
-  "pegadinha": "A idade está certa e o prazo de dez anos vem de outra regra.",
-  "conhecimento": "Conselho da República: seis cidadãos natos com mais de 35 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-03-1-18",
-  "materia": "con",
-  "aula": "con-06",
-  "topico": "Nacionalidade originária",
-  "subassunto": "reaquisição após renúncia",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o § 5º incluído pela EC 131/2023.",
-  "enunciado": "O nato que formula pedido expresso de perda da nacionalidade perante autoridade competente pode, nos termos da lei, readquirir a nacionalidade originária, e não apenas a condição de naturalizado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Desde a EC 131/2023, a renúncia não impede o interessado de readquirir a nacionalidade originária, nos termos da lei (art. 12, § 5º). Ele volta a ser nato, não naturalizado.",
-  "pegadinha": "Parece que quem renuncia só poderia se naturalizar depois.",
-  "conhecimento": "Renúncia não impede readquirir a nacionalidade originária.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-01",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "interdição e incapacidade",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem a lei civil considera absolutamente incapaz hoje.",
-  "enunciado": "O maior de dezoito anos interditado por enfermidade mental grave é absolutamente incapaz e, por isso, tem os direitos políticos suspensos com base na incapacidade civil absoluta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Desde o Estatuto da Pessoa com Deficiência, só o menor de 16 anos é absolutamente incapaz. O maior interditado pode ser relativamente incapaz, e a incapacidade relativa não suspende direitos políticos.",
-  "pegadinha": "A ideia antiga de interdição como incapacidade absoluta engana.",
-  "conhecimento": "Só a incapacidade absoluta suspende; hoje ela é só do menor de 16.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-02",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "prisão provisória",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a mudança de dezembro de 2026 no art. 15.",
-  "enunciado": "Desde a EC 142/2026, a prisão provisória suspende os direitos políticos durante o período de recolhimento, de modo que o preso solto antes da sentença volta a exercê-los.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A EC 142/2026 incluiu o inciso III-A no art. 15: a prisão provisória suspende os direitos políticos só enquanto durar o recolhimento. Solta a pessoa, os direitos voltam, mesmo sem sentença.",
-  "pegadinha": "Questões antigas dizem que o preso provisório vota normalmente.",
-  "conhecimento": "Prisão provisória: suspensão só durante o recolhimento.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-03",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "vereador condenado",
-  "dificuldade": 5,
-  "raciocinio": "Ver para quem a Constituição criou a exceção.",
-  "enunciado": "O vereador condenado criminalmente com trânsito em julgado só perde o mandato após deliberação da Câmara Municipal por maioria absoluta, regra idêntica à aplicável a deputados e senadores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A deliberação da Casa por maioria absoluta é exceção prevista só para deputados e senadores (art. 55, § 2º). Para o vereador, a suspensão dos direitos políticos leva à perda do mandato, e a Câmara apenas a declara.",
-  "pegadinha": "A regra dos parlamentares federais parece valer para todos.",
-  "conhecimento": "Votação da Casa: só para deputado e senador.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-04",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "escusa de consciência",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a pessoa cumpriu a prestação alternativa.",
-  "enunciado": "Quem invoca convicção filosófica para se eximir do serviço militar obrigatório, mas cumpre a prestação alternativa fixada em lei, não sofre perda nem suspensão dos direitos políticos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A privação dos direitos políticos ocorre quando a pessoa recusa a obrigação a todos imposta e também a prestação alternativa (art. 5º, VIII, e art. 15, IV). Cumprida a alternativa, nada se perde.",
-  "pegadinha": "A simples recusa do serviço militar parece bastar.",
-  "conhecimento": "Recusa só priva se também recusar a prestação alternativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-05",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "cancelamento da naturalização",
-  "dificuldade": 5,
-  "raciocinio": "Ver que tipo de decisão cancela a naturalização.",
-  "enunciado": "O cancelamento da naturalização por ato administrativo, em processo que apure fraude, acarreta a perda dos direitos políticos independentemente de decisão judicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 15, I, exige cancelamento da naturalização por sentença transitada em julgado. Ato administrativo não basta, nem mesmo quando há fraude.",
-  "pegadinha": "A fraude é motivo real de cancelamento e distrai do erro.",
-  "conhecimento": "Cancelamento da naturalização: só por sentença definitiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-06",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "restabelecimento",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a volta depende de novo ato.",
-  "enunciado": "Na suspensão dos direitos políticos, cessada a causa, o restabelecimento é automático; na perda, a reaquisição não decorre do simples desaparecimento do motivo que a gerou.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para a doutrina, a suspensão é temporária e os direitos voltam sozinhos quando a causa acaba. A perda é por prazo indeterminado e a volta não é automática.",
-  "pegadinha": "As duas palavras parecem sinônimas.",
-  "conhecimento": "Suspensão volta sozinha; perda não.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-07",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "cassação vedada",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o art. 15 abre alguma exceção à vedação.",
-  "enunciado": "A Constituição admite, em caráter excepcional, a cassação dos direitos políticos de quem atente contra a ordem constitucional e o Estado Democrático, por decisão do STF.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "É vedada a cassação de direitos políticos (art. 15, caput), sem exceção. O atentado contra a ordem constitucional é causa de cancelamento da naturalização por sentença, não de cassação.",
-  "pegadinha": "O atentado à ordem constitucional existe em outra regra e confunde.",
-  "conhecimento": "Cassação de direitos políticos é sempre proibida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-08",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "efeito automático",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a regra depende de alguma lei ou declaração.",
-  "enunciado": "A suspensão dos direitos políticos decorrente de condenação criminal transitada em julgado é efeito automático, que prescinde de menção expressa na sentença e de regulamentação legal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra do art. 15, III, é autoaplicável: não depende de lei nem precisa constar da sentença. Com o trânsito em julgado, a suspensão ocorre sozinha.",
-  "pegadinha": "Parece que o juiz precisaria declarar a suspensão.",
-  "conhecimento": "Condenação definitiva suspende sem precisar de lei nem de menção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-09",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "sursis",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a pena já foi cumprida ou extinta.",
-  "enunciado": "Durante o período de prova da suspensão condicional da pena, o condenado por sentença transitada em julgado mantém os direitos políticos, pois a restrição só alcança quem está recolhido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão por condenação criminal dura enquanto durarem os efeitos da condenação, e o sursis não extingue a pena. Estar ou não recolhido só importa para a prisão provisória.",
-  "pegadinha": "O critério do recolhimento é da prisão provisória, não da condenação.",
-  "conhecimento": "Condenação definitiva suspende até o fim da pena, mesmo solto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-10",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "rol taxativo",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a expressão só se dará no art. 15.",
-  "enunciado": "As hipóteses de perda e de suspensão dos direitos políticos previstas na Constituição são taxativas, razão pela qual lei ordinária não pode instituir nova causa de suspensão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15 diz que a perda ou a suspensão só se dará nos casos que ele lista. Por isso a lista é fechada e a lei não pode criar outra causa.",
-  "pegadinha": "O somente aqui é verdadeiro e parece exagero.",
-  "conhecimento": "Perda e suspensão: só os casos do art. 15.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-11",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "alcance da suspensão",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a restrição alcança também o voto.",
-  "enunciado": "A suspensão dos direitos políticos por improbidade administrativa atinge apenas a capacidade eleitoral passiva, preservado o direito de votar do condenado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem tem os direitos políticos suspensos não vota nem pode ser votado. A suspensão atinge a capacidade ativa e a passiva; só a inelegibilidade atinge apenas a passiva.",
-  "pegadinha": "Confunde suspensão com inelegibilidade, que só barra a candidatura.",
-  "conhecimento": "Suspensão tira o voto e a candidatura.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-12",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Perda e suspensão dos direitos políticos",
-  "subassunto": "deputado condenado",
-  "dificuldade": 5,
-  "raciocinio": "Ver a exceção do art. 55, § 2º.",
-  "enunciado": "Segundo o texto constitucional, o deputado federal condenado criminalmente com trânsito em julgado tem os direitos políticos suspensos, mas a perda do mandato depende de decisão da Câmara por maioria absoluta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 55, VI e § 2º, a perda do mandato do deputado condenado é decidida pela própria Casa, por maioria absoluta, com ampla defesa. É exceção à perda automática do mandato.",
-  "pegadinha": "A suspensão automática parece levar sempre à perda automática.",
-  "conhecimento": "Deputado e senador condenados: a Casa decide a perda do mandato.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-13",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Inelegibilidades",
-  "subassunto": "vice sem renúncia",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o vice exerceu o cargo do titular nos seis meses.",
-  "enunciado": "O vice-governador que não tenha sucedido nem substituído o titular nos seis meses anteriores ao pleito pode concorrer a deputado federal sem renunciar ao mandato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A renúncia seis meses antes é exigida dos chefes do Executivo (art. 14, § 6º). O vice só precisa sair se tiver sucedido ou substituído o titular nesse período.",
-  "pegadinha": "A regra da renúncia parece valer para o vice também.",
-  "conhecimento": "Vice concorre a outro cargo sem renunciar, se não assumiu nos 6 meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-14",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Inelegibilidades",
-  "subassunto": "ex-titular como vice",
-  "dificuldade": 5,
-  "raciocinio": "Ver se seria um terceiro período seguido na chapa.",
-  "enunciado": "O governador reeleito pode disputar o cargo de vice-governador no pleito imediatamente seguinte, desde que renuncie ao mandato até seis meses antes da eleição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem já exerceu dois mandatos seguidos como chefe do Executivo não pode ser candidato a vice desse cargo na eleição seguinte. A renúncia não afasta o impedimento.",
-  "pegadinha": "A renúncia de seis meses é regra real, mas de outra situação.",
-  "conhecimento": "Dois mandatos seguidos: não pode ser vice na eleição seguinte.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-15",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Inelegibilidades",
-  "subassunto": "renúncia libera parentes",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o titular ainda poderia se reeleger.",
-  "enunciado": "O prefeito em primeiro mandato que renuncia seis meses antes do pleito permite que seu cônjuge concorra à prefeitura do mesmo município, o que não ocorreria se ele estivesse no segundo mandato consecutivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o TSE, a renúncia do titular seis meses antes libera o cônjuge e os parentes, desde que o próprio titular pudesse disputar a reeleição. No segundo mandato seguido, isso não é possível.",
-  "pegadinha": "Parece que a renúncia sempre afastaria a inelegibilidade reflexa.",
-  "conhecimento": "Renúncia libera parentes só se o titular pudesse se reeleger.",
   "origem": "inedita"
  }
 ];

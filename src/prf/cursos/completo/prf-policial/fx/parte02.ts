@@ -4063,6 +4063,966 @@ export const FX_02: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-espanhol-x13-01",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Acentuação",
+  "subassunto": "Llanas com grupo consonantal",
+  "dificuldade": 5,
+  "raciocinio": "Compare as letras que antecedem o s final.",
+  "enunciado": "As palavras espanholas “tríceps” e “martes” são llanas terminadas em s, de modo que a grafia da primeira também prescinde de tilde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “martes”, o s vem depois de uma vogal. Em “tríceps”, o grupo final ps exige a tilde, embora a sílaba forte também seja a penúltima.",
+  "pegadinha": "Considerar só a última letra esconde o grupo consonantal.",
+  "conhecimento": "Uma llana terminada em grupo consonantal recebe tilde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-02",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Acentuação",
+  "subassunto": "Tonicidade sem tilde",
+  "dificuldade": 5,
+  "raciocinio": "Observe a terminação antes de contar as sílabas a partir do fim.",
+  "enunciado": "Em “El conductor presentó los documentos”, a sílaba tônica de “conductor” ocupa a mesma posição, contada a partir do fim, que a de “presentó”, embora apenas uma das palavras receba tilde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “conductor”, a força recai em “tor”. Em “presentó”, recai em “tó”. As duas são agudas, mas só a segunda termina em vogal.",
+  "pegadinha": "Confundir a ausência do sinal com a tonicidade na penúltima sílaba.",
+  "conhecimento": "Uma aguda terminada em r dispensa a tilde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-03",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Advérbios em -mente",
+  "subassunto": "Acentos tônicos e gráficos",
+  "dificuldade": 5,
+  "raciocinio": "Recupere a grafia dos adjetivos “hábil” e “legal”.",
+  "enunciado": "Na leitura de “hábilmente” e “legalmente”, distinguem-se duas sílabas tônicas em cada advérbio, embora apenas um deles apresente acento gráfico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira força recai em “há” ou em “gal”, e a outra recai em “men”. Só “hábil” já tinha tilde e a conserva ao formar o advérbio.",
+  "pegadinha": "Contar os sinais escritos para determinar o número de sílabas fortes.",
+  "conhecimento": "O sufixo -mente acrescenta uma sílaba tônica e preserva a grafia da base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-04",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Acentuação",
+  "subassunto": "Verbos com pronomes enclíticos",
+  "dificuldade": 5,
+  "raciocinio": "Conte as sílabas que vêm depois da vogal acentuada.",
+  "enunciado": "Em “Dímelo” e “Repítemelo”, a presença de dois pronomes unidos ao verbo permite classificar ambas as formas como sobresdrújulas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “dí-me-lo”, a sílaba forte é a antepenúltima, logo a forma é esdrújula. Em “re-pí-te-me-lo”, há três sílabas depois de “pí”, o que torna a forma sobresdrújula.",
+  "pegadinha": "Usar o número de pronomes como critério de classificação.",
+  "conhecimento": "A posição da sílaba forte na palavra inteira determina a classe.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-05",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Tilde diacrítica",
+  "subassunto": "Sí reflexivo e si condicional",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a condição e o termo que retoma o sujeito.",
+  "enunciado": "Em “Si vuelve a hablar de sí, perderá el turno”, a tilde de “sí” é obrigatória, ainda que o monossílabo não expresse uma resposta afirmativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O primeiro “si” introduz uma condição. O segundo equivale a “si mesmo” e funciona como pronome pessoal tônico.",
+  "pegadinha": "Restringir a grafia “sí” às afirmações.",
+  "conhecimento": "O pronome reflexivo tônico “sí” recebe tilde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-06",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Tilde diacrítica",
+  "subassunto": "Sé e se",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem recebe a ordem e a função de “se” antes de “abre”.",
+  "enunciado": "Em “Sé prudente cuando se abre la barrera”, a primeira palavra deve perder a tilde, uma vez que, nesse contexto, não corresponde a uma forma do verbo “saber”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ordem “sé prudente” equivale a “seja prudente”. A forma de “ser” também leva tilde, ao passo que o pronome em “se abre” fica sem ela.",
+  "pegadinha": "Excluir o verbo “ser” dos usos de “sé”.",
+  "conhecimento": "A tilde distingue as formas verbais “sé” do pronome “se”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-07",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Tilde diacrítica",
+  "subassunto": "Mas e más",
+  "dificuldade": 5,
+  "raciocinio": "Teste o sentido de oposição e o de intensidade.",
+  "enunciado": "Em “El desvío era más largo, mas resultó más seguro”, a substituição de “mas” por “pero” preserva o sentido e dispensa alterações nas outras duas ocorrências de “más”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O termo entre as duas orações introduz uma oposição. As formas que acompanham “largo” e “seguro” indicam intensidade e conservam a tilde.",
+  "pegadinha": "Atribuir o mesmo valor às três formas pela semelhança gráfica.",
+  "conhecimento": "A conjunção adversativa “mas” se escreve sem tilde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-08",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Tilde diacrítica",
+  "subassunto": "Interrogativa indireta e relativo",
+  "dificuldade": 5,
+  "raciocinio": "Separe a informação solicitada da referência ao substantivo anterior.",
+  "enunciado": "Em “Preguntó quién era el agente a quien entregaron el sobre”, o caráter indireto da pergunta exige que se escreva “quién” nas duas ocorrências.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira ocorrência pergunta pela identidade do agente. A segunda retoma “el agente” e tem valor relativo, por isso se escreve “quien”.",
+  "pegadinha": "Estender a função interrogativa a todo o período.",
+  "conhecimento": "A tilde depende da função de cada ocorrência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-09",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Tilde diacrítica",
+  "subassunto": "Exclamativo e relativo",
+  "dificuldade": 5,
+  "raciocinio": "Compare a ideia de quantidade com a retomada de “todo”.",
+  "enunciado": "Em “¡Cuánto cambió todo cuanto conocíamos!”, somente a primeira ocorrência de “cuanto” exige tilde, apesar de ambas integrarem a mesma exclamação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Cuánto” intensifica a mudança. Em “todo cuanto conocíamos”, o relativo “cuanto” equivale a “o que” e fica sem acento.",
+  "pegadinha": "Tomar os sinais de exclamação como critério suficiente.",
+  "conhecimento": "O relativo mantém a grafia sem tilde dentro de uma exclamação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-10",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Hiato",
+  "subassunto": "H intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Compare a tonicidade e a terminação das duas palavras.",
+  "enunciado": "A presença de hiato em “búho” e em “rehúsa” justifica a tilde nas duas palavras, mas somente em “rehúsa” a aplicação da regra geral das llanas já exigiria o sinal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “bú-ho” e “re-hú-sa”, o u tônico forma hiato com uma vogal aberta, mesmo com o h intercalado. Ambas são llanas terminadas em vogal e dispensariam a tilde pela regra geral.",
+  "pegadinha": "Supor que o hiato muda a terminação relevante para a regra geral.",
+  "conhecimento": "A regra do hiato prevalece sobre a das llanas terminadas em vogal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-11",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Hiato",
+  "subassunto": "Vogais fechadas iguais",
+  "dificuldade": 5,
+  "raciocinio": "Localize a sílaba forte depois de separar os dois is.",
+  "enunciado": "Em “semiindustrial”, a sequência “ii” constitui hiato, o que torna obrigatória a tilde no segundo “i”, apesar da terminação em l.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas vogais iguais ficam em sílabas distintas. A força de “semiindustrial” recai no final “trial”. A palavra é aguda terminada em l e dispensa a tilde.",
+  "pegadinha": "Deduzir que a separação das vogais basta para exigir o sinal.",
+  "conhecimento": "O hiato entre duas vogais “i” átonas dispensa a tilde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x13-12",
+  "materia": "espanhol",
+  "aula": "espanhol-13",
+  "topico": "Leitura e tradução",
+  "subassunto": "Sentido contextual de plantear e rechazar",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a apresentação de uma proposta da decisão tomada sobre ela.",
+  "enunciado": "De “La medida planteada por el equipo fue rechazada” depreende-se que a equipe apresentou a medida, sem que se possa atribuir à própria equipe, com base nesse trecho, a decisão de rejeitá-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Planteada” indica que a equipe apresentou a medida. “Fue rechazada” informa que houve rejeição, sem identificar quem rejeitou a proposta.",
+  "pegadinha": "Confundir quem apresentou a medida com quem a rejeitou.",
+  "conhecimento": "No contexto de uma proposta, “plantear” pode significar “apresentar”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-01",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Divisão silábica",
+  "subassunto": "Três consoantes e grupo fixo",
+  "dificuldade": 5,
+  "raciocinio": "Compare o início da segunda sílaba nas duas palavras.",
+  "enunciado": "Em “constante” e “contraste”, o primeiro limite silábico ocorre logo após o “n”, de modo que as duas palavras começam pela mesma sílaba.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “cons-tan-te”, o “s” fecha a primeira sílaba. Em “con-tras-te”, o grupo “tr” permanece unido no início da segunda.",
+  "pegadinha": "Contar as três consoantes sem verificar se há um grupo fixo muda o corte.",
+  "conhecimento": "O grupo “tr” permanece unido na divisão silábica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-02",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Divisão silábica",
+  "subassunto": "Variação no grupo tl",
+  "dificuldade": 5,
+  "raciocinio": "Verifique qual grupo admite duas divisões.",
+  "enunciado": "Das palavras “atleta” e “secreto”, apenas a primeira admite que a consoante imediatamente posterior à primeira vogal encerre a sílaba inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São possíveis “a-tle-ta” e “at-le-ta”. Em “se-cre-to”, o grupo “cr” precisa ficar unido.",
+  "pegadinha": "A variação admitida para “tl” não se estende a “cr”.",
+  "conhecimento": "O grupo “tl” admite separação ou manutenção na mesma sílaba.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-03",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Divisão silábica",
+  "subassunto": "Quatro consoantes e consoante intervocálica",
+  "dificuldade": 5,
+  "raciocinio": "Localize o grupo fixo e depois a consoante isolada.",
+  "enunciado": "Na divisão silábica de “instructor” e “constructora”, as duas primeiras sílabas de cada palavra terminam em consoante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As divisões são “ins-truc-tor” e “cons-truc-to-ra”. O grupo “tr” abre a segunda sílaba e o “c” a encerra. Em “constructora”, o último “r” inicia a sílaba final.",
+  "pegadinha": "O grupo “ct” se divide, embora “tr” permaneça unido.",
+  "conhecimento": "Em “nstr”, o limite silábico fica entre “s” e “t”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-04",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Divisão silábica",
+  "subassunto": "H entre vogais e após consoante",
+  "dificuldade": 5,
+  "raciocinio": "Examine o que precede o “h” e a força das vogais.",
+  "enunciado": "Em “anhelo” e “ahora”, o “h” inicia a segunda sílaba, mas apenas em “ahora” há hiato entre as vogais das duas primeiras sílabas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As divisões são “an-he-lo” e “a-ho-ra”. Em “ahora”, o “h” não impede o hiato entre “a” e “o”. Em “anhelo”, o “n” separa os sons vocálicos.",
+  "pegadinha": "O mesmo limite antes de “h” pode ocorrer por razões diferentes.",
+  "conhecimento": "O “h” intercalado entre duas vogais abertas não desfaz o hiato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-05",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Sinonímia",
+  "subassunto": "Referencial e conceitual",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a identidade do objeto da igualdade de significado.",
+  "enunciado": "Em “Retiraron un camión de la pista. El vehículo estaba vacío”, a retomada de “camión” por “vehículo” exemplifica sinonímia conceitual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas palavras apontam para o mesmo caminhão. “Vehículo” também pode designar outros meios de transporte. A sinonímia é referencial.",
+  "pegadinha": "A coincidência do referente pode parecer uma igualdade de conceitos.",
+  "conhecimento": "Na sinonímia referencial, expressões de alcance diferente podem indicar o mesmo objeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-06",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Sinonímia",
+  "subassunto": "Parcial e contextual",
+  "dificuldade": 5,
+  "raciocinio": "Teste a troca nos dois usos de “pesado”.",
+  "enunciado": "A substituição de “pesado” por “aburrido” preserva o sentido em “El discurso fue pesado y monótono” e em “El paquete era demasiado pesado para levantarlo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No discurso, “pesado” pode significar entediante. No pacote, o problema é o peso físico. “Aburrido” só serve no primeiro contexto.",
+  "pegadinha": "A equivalência do primeiro trecho foi estendida ao segundo.",
+  "conhecimento": "Sinônimos parciais podem deixar de ser equivalentes quando muda o contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-07",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Sinonímia",
+  "subassunto": "Conotação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a avaliação expressa pelo substantivo.",
+  "enunciado": "Em “Para sus compañeros, la nueva analista es una joya”, o uso de “joya” como equivalente de “tesoro” para elogiar a colega exemplifica sinonímia de conotação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os colegas expressam o quanto valorizam a analista. Tanto “joya” quanto “tesoro” funcionam como elogio, sem indicar um objeto de valor material.",
+  "pegadinha": "A referência a uma mesma pessoa pode desviar a atenção do elogio figurado.",
+  "conhecimento": "Na sinonímia de conotação, a avaliação subjetiva aproxima os sentidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-08",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Antonímia",
+  "subassunto": "Dimensões e falsos cognatos",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a dimensão indicada por “largo” em espanhol.",
+  "enunciado": "Em “El túnel es largo”, tanto “corto” quanto “ancho” podem substituir “largo” para expressar o sentido oposto quanto à extensão do percurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Largo” descreve o comprimento e tem como oposto “corto”. “Ancho” quer dizer largo no sentido de amplo e descreve a largura do túnel.",
+  "pegadinha": "O sentido português de “largo” interfere na identificação do eixo de comparação.",
+  "conhecimento": "Em espanhol, o oposto de “largo” quanto à extensão é “corto”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-09",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Antonímia",
+  "subassunto": "Oposição em contexto",
+  "dificuldade": 5,
+  "raciocinio": "Separe o sentido de “flaco” do de “fraco”.",
+  "enunciado": "Em “El animal estaba flaco, pero seguía fuerte”, a substituição de “flaco” por “débil” faria com que os dois adjetivos passassem a expressar sentidos opostos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Flaco” indica magreza, que pode coexistir com força. Já “débil” significa fraco e se opõe a “fuerte”.",
+  "pegadinha": "A semelhança entre “flaco” e “fraco” sugere uma oposição que surge só após a troca.",
+  "conhecimento": "A antonímia depende do sentido que cada palavra assume no trecho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-10",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Heterogenéricos",
+  "subassunto": "Mudança de gênero em sentidos inversos",
+  "dificuldade": 5,
+  "raciocinio": "Compare o gênero de cada nome com o de sua tradução.",
+  "enunciado": "Na tradução de “La señal indicaba el puente más cercano”, os substantivos “señal” e “puente” mudam de gênero em sentidos inversos ao serem vertidos como “sinal” e “ponte”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“La señal” passa ao masculino em “o sinal”. “El puente” passa ao feminino em “a ponte”.",
+  "pegadinha": "Os dois nomes mudam de gênero, mas partem de gêneros distintos.",
+  "conhecimento": "A mudança de gênero entre os idiomas pode ocorrer nas duas direções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-11",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Heterogenéricos",
+  "subassunto": "Gênero e semelhança gráfica",
+  "dificuldade": 5,
+  "raciocinio": "Confira os artigos espanhóis e portugueses de cada equivalente.",
+  "enunciado": "Em “El dolor y el desorden preocupaban al actor”, os pares “dolor/dor”, “desorden/desordem” e “actor/ator” são todos heterogenéricos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dizemos “a dor” e “a desordem”, embora os dois nomes sejam masculinos em espanhol. Já “o ator” mantém o masculino de “el actor”.",
+  "pegadinha": "A mudança de gênero nos dois primeiros pares não se repete no último.",
+  "conhecimento": "A semelhança de grafia não basta para caracterizar a mudança de gênero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x14-12",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Leitura e tradução",
+  "subassunto": "Vocabulário de remuneração",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o registro de pagamento do valor recebido.",
+  "enunciado": "Em “El error en la nómina redujo el sueldo neto de dos empleados”, “nómina” designa a folha de pagamento e “sueldo neto”, o salário antes dos descontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Nómina” corresponde à folha de pagamento. “Neto” indica o valor líquido, depois dos descontos. O valor anterior aos descontos é o bruto.",
+  "pegadinha": "A primeira tradução é válida, mas a segunda inverte líquido e bruto.",
+  "conhecimento": "Na expressão “sueldo neto”, o adjetivo qualifica o valor que resta depois dos descontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-01",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Sujeito e sintagmas",
+  "subassunto": "Núcleo e complemento do nome",
+  "dificuldade": 5,
+  "raciocinio": "Delimite quem pratica a ação e veja a que palavra se liga o grupo com “de”.",
+  "enunciado": "Em “Llegaron los técnicos del turno nocturno”, o sintagma preposicional “del turno nocturno” integra o sujeito posposto, cujo núcleo é “técnicos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem chegou foi o grupo “los técnicos del turno nocturno”. A expressão iniciada por “del” especifica quais técnicos chegaram. Dentro dela, “nocturno” caracteriza “turno”.",
+  "pegadinha": "A referência ao turno pode sugerir uma indicação de quando ocorreu a chegada.",
+  "conhecimento": "Um sintagma preposicional pode completar o nome que serve de núcleo ao sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-02",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Sujeito",
+  "subassunto": "Omissão e impessoalidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se é possível recuperar um pronome que represente o sujeito de cada verbo.",
+  "enunciado": "Em “Regresamos al refugio cuando tronó por primera vez”, há sujeito omitido tanto na oração principal quanto na subordinada temporal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “regresamos”, é possível recuperar “nosotros” ou “nosotras”. Já “tronó” descreve um fenômeno da natureza e, nesse uso, é impessoal. A oração temporal não tem sujeito.",
+  "pegadinha": "Os dois verbos aparecem sem sujeito escrito.",
+  "conhecimento": "A omissão pressupõe um sujeito recuperável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-03",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Predicado",
+  "subassunto": "Atributo e complemento predicativo",
+  "dificuldade": 5,
+  "raciocinio": "Observe se o verbo liga o sujeito a uma qualidade ou expressa uma ação.",
+  "enunciado": "Em “Las inspectoras estaban tranquilas” e “Las inspectoras respondieron tranquilas”, a concordância de “tranquilas” com o sujeito permite classificar ambos os predicados como nominais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em “estaban tranquilas”, o verbo liga as inspetoras a um estado. Em “respondieron tranquilas”, o verbo indica uma ação e é o núcleo do predicado verbal. O adjetivo indica o estado delas ao responder.",
+  "pegadinha": "A concordância com o sujeito ocorre nas duas construções.",
+  "conhecimento": "O complemento predicativo pode caracterizar o sujeito dentro de um predicado verbal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-04",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Complemento predicativo",
+  "subassunto": "Concordância com o objeto direto",
+  "dificuldade": 5,
+  "raciocinio": "Substitua o objeto pelo pronome correspondente e observe o termo que permanece.",
+  "enunciado": "Na passagem de “El mecánico dejó abiertas las ventanillas” para “El mecánico las dejó abiertas”, “abiertas” conserva a função de complemento predicativo do objeto direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O pronome “las” retoma “las ventanillas”. O adjetivo “abiertas” continua indicando o estado das janelas e concorda com elas no feminino plural.",
+  "pegadinha": "O adjetivo aparece separado do nome que caracteriza mesmo na construção original.",
+  "conhecimento": "O predicativo pode se referir ao objeto direto representado por pronome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-05",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Regime verbal",
+  "subassunto": "Regime e lugar",
+  "dificuldade": 5,
+  "raciocinio": "Observe o sentido de cada grupo introduzido por “en” e sua relação com o verbo.",
+  "enunciado": "Em “En la base, los pilotos confiaban en el equipo de rescate”, a substituição de “en el equipo de rescate” por “en él” preserva a função de complemento circunstancial de lugar do trecho substituído.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“En la base” indica onde os pilotos estavam. Já “en el equipo de rescate” indica em quem confiavam. A troca por “en él” mantém a preposição exigida por “confiar” e a função de complemento de regime.",
+  "pegadinha": "A preposição “en” introduz dois termos de funções distintas.",
+  "conhecimento": "A substituição por pronome tônico preserva a preposição do complemento de regime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-06",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Justaposição",
+  "subassunto": "Relação explicativa sem conjunção",
+  "dificuldade": 5,
+  "raciocinio": "Separe o sentido da segunda oração do recurso usado para ligar as duas.",
+  "enunciado": "Em “El paso está cerrado: una roca bloquea la entrada”, as orações são justapostas, ainda que a segunda apresente a causa da situação descrita na primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há dois verbos em forma pessoal, “está” e “bloquea”. Os dois-pontos ligam as orações sem conjunção. É possível entender a causa pelo conteúdo da segunda oração.",
+  "pegadinha": "A relação de causa pode sugerir a presença de uma subordinada causal.",
+  "conhecimento": "A justaposição admite uma relação de sentido entre orações sem conector expresso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-07",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Coordenação",
+  "subassunto": "Distributivas e disjuntivas",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a alternância de situações da escolha entre opções.",
+  "enunciado": "A substituição de “Ora avanza la fila, ora se detiene” por “O avanza la fila o se detiene” mantém a independência sintática das orações e o caráter distributivo da coordenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira construção descreve o movimento alternado da fila. A segunda apresenta duas alternativas e é disjuntiva. Nos dois casos, as orações são independentes.",
+  "pegadinha": "A repetição do conector dá às duas estruturas uma aparência semelhante.",
+  "conhecimento": "A coordenação pode mudar de classe sem que as orações passem a depender uma da outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-08",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Coordenação",
+  "subassunto": "Copulativas e adversativas",
+  "dificuldade": 5,
+  "raciocinio": "Examine separadamente a relação entre as negações e o contraste final.",
+  "enunciado": "Em “Ni sonó la alarma ni se encendió la luz, pero el vigilante reaccionó”, apenas o último enlace estabelece oposição entre o que vem antes e o que vem depois dele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois primeiros fatos negativos se somam por meio de “ni… ni”. O contraste aparece com “pero”, pois o vigilante reagiu mesmo sem os dois sinais.",
+  "pegadinha": "A negação repetida pode ser confundida com oposição.",
+  "conhecimento": "A coordenação copulativa também permite somar informações negativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-09",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Subordinadas substantivas",
+  "subassunto": "Sujeito e complemento indireto",
+  "dificuldade": 5,
+  "raciocinio": "Localize quem recebe a senha e quem executa a ação de entrar.",
+  "enunciado": "Em “Dieron una clave a quienes se inscribieron” e “Quienes se inscribieron entraron primero”, os segmentos “a quienes se inscribieron” e “Quienes se inscribieron” funcionam, respectivamente, como complemento indireto e sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira oração, a senha é o objeto direto e os inscritos são os destinatários. Na segunda, os próprios inscritos realizam a ação de entrar.",
+  "pegadinha": "A referência ao mesmo grupo de pessoas pode esconder a mudança de função.",
+  "conhecimento": "O papel de uma oração subordinada depende da relação que ela mantém com a principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-10",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Subordinadas substantivas",
+  "subassunto": "Complemento do nome e do adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra cujo sentido é completado pelo trecho iniciado por “de”.",
+  "enunciado": "Em “Tengo la certeza de que volverán” e “Estoy seguro de que volverán”, o segmento “de que volverán” complementa, respectivamente, um substantivo e um adjetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira construção, a informação completa o sentido do nome “certeza”. Na segunda, completa o sentido do adjetivo “seguro”, que caracteriza quem fala.",
+  "pegadinha": "A mesma sequência de palavras aparece depois de dois termos de sentidos próximos.",
+  "conhecimento": "A classe da palavra completada distingue o complemento do nome do complemento do adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-11",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Subordinadas adverbiais",
+  "subassunto": "Lugar, modo e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Teste a substituição por “allí” e “así” e identifique a finalidade.",
+  "enunciado": "Em “Deja la caja donde te indiqué y ciérrala como te enseñé para que no entre polvo”, apenas “donde te indiqué” é uma subordinada adverbial própria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Donde te indiqué” indica lugar e pode dar lugar a “allí”. “Como te enseñé” indica modo e admite “así”. As duas são próprias. A última expressa finalidade e é imprópria.",
+  "pegadinha": "A oração de modo pode passar despercebida entre as de lugar e finalidade.",
+  "conhecimento": "As adverbiais próprias admitem substituição por um advérbio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x15-12",
+  "materia": "espanhol",
+  "aula": "espanhol-15",
+  "topico": "Subordinadas adverbiais",
+  "subassunto": "Concessão e consequência",
+  "dificuldade": 5,
+  "raciocinio": "Verifique qual fato ocorre apesar de um obstáculo e qual decorre de uma intensidade.",
+  "enunciado": "Em “Aunque el motor vibraba, el ruido era tan leve que nadie lo percibió”, a subordinada inicial é concessiva e a introduzida por “que” é causal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A vibração poderia levar alguém a esperar um ruído mais forte. “Aunque” introduz essa concessão. Ninguém perceber o ruído é consequência de ele ser tão fraco.",
+  "pegadinha": "A relação entre intensidade e resultado pode ser lida na direção inversa.",
+  "conhecimento": "A construção “tan… que” pode introduzir o resultado de uma intensidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-01",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Voseo",
+  "subassunto": "Indicativo e subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Compare o modo de cada verbo antes e depois da troca de tratamento.",
+  "enunciado": "Em “Vos parecés cansado, pero quiero que defendás tu propuesta”, a reescrita “Tú pareces cansado, pero quiero que defiendes tu propuesta” preserva o modo e o tempo das duas formas verbais referentes ao interlocutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Parecés” passa a “pareces” no indicativo. Para manter o subjuntivo de “defendás”, é preciso usar “defiendas”. “Defiendes” está no indicativo.",
+  "pegadinha": "A mudança de radical está presente nas duas formas concorrentes.",
+  "conhecimento": "O equivalente de “vos defendás” no tratamento com “tú” é “tú defiendas”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-02",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Gênero dos substantivos",
+  "subassunto": "Gênero e tradução",
+  "dificuldade": 5,
+  "raciocinio": "Confira o gênero de cada substantivo independentemente da tradução.",
+  "enunciado": "Em “La muchedumbre denunció el fraude revelado en el escaparate”, os dois substantivos masculinos passam a exigir artigo feminino na tradução por “fraude” e “vitrine”, enquanto o gênero de “muchedumbre” se mantém em “multidão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em espanhol, diz-se “el fraude” e “el escaparate”. Em português, as formas são “a fraude” e “a vitrine”. Já “la muchedumbre” e “a multidão” são femininas.",
+  "pegadinha": "A grafia idêntica de “fraude” pode sugerir que o gênero também coincide.",
+  "conhecimento": "O gênero do substantivo pode mudar na tradução mesmo quando a grafia permanece igual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-03",
+  "materia": "espanhol",
+  "aula": "espanhol-16",
+  "topico": "Vocabulário em notícias",
+  "subassunto": "Suceso e causa",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o acontecimento já mencionado e o que ainda se investiga.",
+  "enunciado": "Em “Un camión volcó al salir del túnel. Dos vecinos presenciaron el suceso, cuya causa se investiga”, traduzir “el suceso” por “o acidente” preserva o sentido mesmo sem se conhecer a causa do tombamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Suceso” retoma o que ocorreu na saída do túnel. O tombamento já foi identificado como evento, embora sua causa continue em investigação.",
+  "pegadinha": "A incerteza sobre a causa pode ser confundida com dúvida sobre o próprio fato.",
+  "conhecimento": "O contexto permite traduzir “suceso” por um nome mais específico para o fato narrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-04",
+  "materia": "espanhol",
+  "aula": "espanhol-17",
+  "topico": "Leitura de manchetes",
+  "subassunto": "Sentido de forrarse",
+  "dificuldade": 5,
+  "raciocinio": "Separe a intenção dos envolvidos do resultado que a manchete confirma.",
+  "enunciado": "O título “Los artesanos que querían forrarse con la venta de juguetes” admite a paráfrase “Los artesanos que se enriquecieron vendiendo juguetes” sem alterar o que se afirma sobre o resultado das vendas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Forrarse” significa ganhar muito dinheiro nesse contexto. “Querían” apresenta uma ambição dos artesãos. A paráfrase dá o enriquecimento como fato consumado.",
+  "pegadinha": "A equivalência entre os verbos principais encobre a perda de “querían”.",
+  "conhecimento": "Uma manchete pode destacar a meta de uma atividade sem confirmar seu êxito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-05",
+  "materia": "espanhol",
+  "aula": "espanhol-17",
+  "topico": "Leitura de avisos",
+  "subassunto": "Alcance da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o serviço suspenso da atividade que continua disponível.",
+  "enunciado": "Do aviso “Por fallecimiento del dueño, hoy solo se entregan los pedidos ya pagados. Mañana, horario habitual” depreende-se que o falecimento motivou a suspensão das entregas até o dia seguinte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Fallecimiento” indica morte. Ainda hoje serão entregues os pedidos já pagos. O que volta amanhã é o horário de costume.",
+  "pegadinha": "A referência ao dia seguinte parece abranger todas as entregas.",
+  "conhecimento": "O aviso restringe as entregas de hoje conforme a situação do pagamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-06",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Humor",
+  "subassunto": "Ironia em diálogo",
+  "dificuldade": 5,
+  "raciocinio": "Confronte o que o personagem diz com a tarefa que executa.",
+  "enunciado": "Numa charge, um desenhista apaga pela décima vez o próprio traço e diz “Por fin tengo libertad de creación. Ya solo me falta que el director apruebe cómo debo dibujar mi firma”. A ironia alcança a própria ideia de autoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A assinatura é a marca pessoal do desenhista. Até a forma de fazê-la depende de aprovação alheia. A cena põe em dúvida a liberdade que ele comemora.",
+  "pegadinha": "A fala de alívio pode parecer uma comemoração literal.",
+  "conhecimento": "O humor pode nascer do conflito entre a fala e a situação retratada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-07",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Linguagem figurada",
+  "subassunto": "Metáfora e recorrência",
+  "dificuldade": 5,
+  "raciocinio": "Observe o que volta a aparecer e o que permanece durante o intervalo.",
+  "enunciado": "O trecho “Las denuncias eran la marea del barrio. Cada escándalo las traía de vuelta, aunque los abusos no daban tregua” atribui caráter intermitente às denúncias e contínuo aos abusos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A maré representa o movimento de ida e volta das denúncias. Já “no daban tregua” indica que os abusos persistiam mesmo quando as denúncias diminuíam.",
+  "pegadinha": "A alternância da maré pode ser atribuída à prática denunciada.",
+  "conhecimento": "É preciso identificar qual elemento do texto recebe a característica da imagem figurada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-08",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Eufemismo",
+  "subassunto": "Mudança de denominação",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a expressão mais suave muda o fato ou a maneira de apresentá-lo.",
+  "enunciado": "Em “Ayer nos despidieron. Hoy el boletín llama a esos despidos ‘ajustes de plantilla’”, o efeito eufemístico decorre de o boletim apresentar as demissões como uma medida ainda em estudo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Ajustes de plantilla” suaviza o impacto da palavra “despidos”. O boletim dá outro nome a demissões que já ocorreram. Nada indica que ainda estejam em estudo.",
+  "pegadinha": "O anúncio posterior parece deslocar a realização da medida para o futuro.",
+  "conhecimento": "O eufemismo atenua a expressão usada para mencionar um fato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-09",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Finalidade textual",
+  "subassunto": "Resenha e resumo",
+  "dificuldade": 5,
+  "raciocinio": "Separe os fatos narrados do julgamento sobre a construção da obra.",
+  "enunciado": "Em “La novela sigue a una mujer que busca a su hermana. El autor dosifica tan bien los silencios que hasta el desenlace, previsible desde el inicio, nos inquieta”, a referência à previsibilidade integra uma avaliação favorável do efeito da narrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O leitor já pode prever o final. Mesmo assim, o modo como o autor usa os silêncios provoca inquietação. O crítico elogia essa habilidade.",
+  "pegadinha": "A palavra “previsible” isolada sugere uma crítica desfavorável.",
+  "conhecimento": "O julgamento de um recurso narrativo pode aparecer junto ao resumo do enredo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-10",
+  "materia": "espanhol",
+  "aula": "espanhol-17",
+  "topico": "Expressões idiomáticas",
+  "subassunto": "La pregunta del millón",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o ponto central em aberto dos resultados já obtidos.",
+  "enunciado": "Em “Ya se logró fabricar un prototipo del filtro. La pregunta del millón es cómo producirlo en serie sin que pierda eficacia”, a expressão “la pregunta del millón” ressalta a dificuldade de uma etapa que a fabricação do primeiro filtro deixou em aberto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O primeiro filtro já foi fabricado. O desafio é manter a eficácia na produção. A expressão destaca a importância dessa questão ainda sem solução.",
+  "pegadinha": "O sucesso inicial pode ser tomado como solução do problema de produção.",
+  "conhecimento": "A expressão destaca uma questão decisiva e difícil de resolver.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-11",
+  "materia": "espanhol",
+  "aula": "espanhol-16",
+  "topico": "Leitura de notícias",
+  "subassunto": "Fonte e autor do aviso",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie quem divulga a informação de quem comunicou a ocorrência.",
+  "enunciado": "Em “Según informaron los bomberos, fueron los vecinos quienes avisaron a la patrulla del derrumbe”, atribui-se aos bombeiros tanto a divulgação da informação quanto o aviso à patrulha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os bombeiros são a fonte do relato. Segundo eles, quem avisou a patrulha foram os moradores.",
+  "pegadinha": "O primeiro grupo citado parece ser o agente das duas ações.",
+  "conhecimento": "A fonte de uma notícia pode relatar uma ação praticada por terceiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x16-12",
+  "materia": "espanhol",
+  "aula": "espanhol-17",
+  "topico": "Inferência narrativa",
+  "subassunto": "Ambivalência do narrador",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a relação entre o talento reconhecido e o temor de quem narra.",
+  "enunciado": "Em “Cada acierto de mi rival en los simulacros me alegraba y me asustaba. Si ni ella consiguió la plaza, poco podía esperar yo”, o receio do narrador decorre da perspectiva de que a rival venha a ocupar a vaga disputada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O narrador reconhece o talento da rival. Ela já deixou de conseguir a vaga. O que o assusta é a possibilidade de também fracassar.",
+  "pegadinha": "A palavra “rival” sugere uma ameaça direta que a segunda frase desfaz.",
+  "conhecimento": "A admiração por outra pessoa pode aumentar a insegurança de quem se compara a ela.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-01-01",
   "materia": "especial",
   "aula": "especial-06",
@@ -5040,966 +6000,6 @@ export const FX_02: QuestaoCurso[] = [
   "explicacao": "O art. 33, § 1º, III, pune quem usa local ou bem de que tem a propriedade, posse, administração, guarda ou vigilância, ou consente que outro o use, para o tráfico. A lei diz que isso vale “ainda que gratuitamente” e não pede repetição: um só consentimento consciente já basta.",
   "pegadinha": "Imaginar que, sem aluguel ou sem repetição, o dono do imóvel fica fora do crime.",
   "conhecimento": "Ceder local ou bem para o tráfico, mesmo de graça, tem a pena do tráfico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-02",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Auxílio ao uso",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a pessoa fornece droga ao comércio ou só empurra alguém para o uso. No segundo caso, a pena é de detenção.",
-  "enunciado": "Quem instiga outra pessoa ao uso indevido de droga pratica crime equiparado a hediondo, porque a conduta está descrita no mesmo artigo que define o tráfico e recebe, por isso, o tratamento mais severo reservado aos seus autores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estar no mesmo artigo não basta. Induzir, instigar ou auxiliar alguém ao uso (art. 33, § 2º) tem pena própria e bem menor, de detenção de 1 a 3 anos e multa, e não é tratado como tráfico para o regime dos crimes hediondos.",
-  "pegadinha": "Achar que todo parágrafo do art. 33 é crime equiparado a hediondo.",
-  "conhecimento": "Auxiliar o uso (art. 33, § 2º): detenção de 1 a 3 anos, sem natureza hedionda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-03",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Uso compartilhado",
-  "dificuldade": 5,
-  "raciocinio": "Confira os quatro requisitos, um por um. Basta faltar um para o fato voltar ao caput.",
-  "enunciado": "Durante uma festa, um homem ofereceu droga, de graça e uma única vez, a uma pessoa que acabara de conhecer, para que a consumissem juntos. Nessa situação, a conduta se enquadra na forma mais branda do oferecimento para consumo conjunto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A forma branda do art. 33, § 3º, pede quatro pontos ao mesmo tempo: oferta eventual, sem objetivo de lucro, a pessoa de seu relacionamento e para consumo em conjunto. Faltou o relacionamento, pois os dois tinham acabado de se conhecer. Sem esse ponto, oferecer droga é tráfico do caput.",
-  "pegadinha": "Olhar só para a gratuidade e para o uso em conjunto e esquecer o vínculo entre as pessoas.",
-  "conhecimento": "Uso compartilhado exige oferta eventual, sem lucro, a pessoa de seu relacionamento e para consumir junto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-04",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Tráfico privilegiado",
-  "dificuldade": 5,
-  "raciocinio": "Procure no caso algum dos quatro impedimentos. Pagamento pelo transporte não está na lista.",
-  "enunciado": "A pessoa contratada para um único transporte de droga, mediante pagamento, pode receber a redução de pena do tráfico privilegiado se for primária, tiver bons antecedentes, não se dedicar a atividades criminosas e não integrar organização criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os requisitos do art. 33, § 4º, são quatro: primariedade, bons antecedentes, não se dedicar a atividades criminosas e não integrar organização criminosa. Servir de transportador uma vez, mesmo recebendo por isso, não prova sozinho que a pessoa faz parte do grupo. Presentes os quatro pontos, a redução de um sexto a dois terços é possível.",
-  "pegadinha": "Tratar todo transportador contratado como integrante da organização criminosa.",
-  "conhecimento": "O transporte isolado de droga não afasta, por si só, a redução do art. 33, § 4º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-05",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Maquinário",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o equipamento tinha vida própria ou se era só uma etapa daquele tráfico.",
-  "enunciado": "A apreensão, no mesmo local, de droga pronta para a venda e do maquinário usado para prepará-la leva sempre à soma das penas do tráfico e do crime de posse de maquinário, já que as duas condutas estão previstas em artigos diferentes da lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O crime do art. 34 (maquinário, aparelho ou instrumento destinado à preparação da droga) é subsidiário. Se o equipamento só servia àquele mesmo tráfico, ele fica absorvido pelo art. 33. A soma dos dois crimes só cabe quando os contextos são autônomos, com o maquinário tendo destinação própria.",
-  "pegadinha": "Concluir que artigos diferentes geram sempre concurso de crimes.",
-  "conhecimento": "Maquinário no mesmo contexto do tráfico: o art. 34 é absorvido pelo art. 33.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-06",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Associação para o tráfico",
-  "dificuldade": 5,
-  "raciocinio": "Conte as pessoas, incluindo o adolescente, e procure a estabilidade do vínculo. Droga apreendida não é requisito.",
-  "enunciado": "Para completar o número mínimo de pessoas da associação para o tráfico, pode ser contado o adolescente que integre o grupo, e a condenação por esse crime não depende da apreensão de droga em poder dos associados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 35 pede duas ou mais pessoas unidas de forma estável para o tráfico. O adolescente entra na conta, mesmo respondendo pela lei própria dele. O crime é formal: consuma-se com a união estável para esse fim, ainda que nenhuma droga seja encontrada com o grupo.",
-  "pegadinha": "Exigir dois adultos ou a apreensão de droga, pontos que o art. 35 não pede.",
-  "conhecimento": "Associação para o tráfico: duas ou mais pessoas, vínculo estável e sem necessidade de apreensão de droga.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-07",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Informante",
-  "dificuldade": 5,
-  "raciocinio": "Liste o que a pessoa fez. Se apareceu algum verbo do art. 33, o art. 37 sai de cena.",
-  "enunciado": "Aquele que apenas avisa um grupo voltado ao tráfico sobre a chegada da polícia responde pelo crime de colaboração como informante; se, além disso, ele guarda e transporta a droga do grupo, passa a responder pelo próprio tráfico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 37 pune quem colabora, como informante, com grupo, organização ou associação destinados ao tráfico, com pena de reclusão de 2 a 6 anos. Esse crime só cabe para quem dá informação e nada mais. Quem também guarda ou transporta a droga pratica verbos do art. 33, e o art. 37 fica afastado.",
-  "pegadinha": "Manter o crime mais leve para quem tem participação direta na circulação da droga.",
-  "conhecimento": "Só informar o grupo é art. 37; guardar ou transportar a droga é art. 33.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-08",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Prescrição culposa",
-  "dificuldade": 5,
-  "raciocinio": "Procure as palavras que revelam intenção, como “de propósito” ou “sabendo”. Elas afastam o art. 38.",
-  "enunciado": "O médico que, de propósito, receita droga de uso controlado a quem sabe não precisar dela responde pelo crime específico de prescrever droga em desacordo com a necessidade do paciente, cuja pena é de detenção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O crime do art. 38 é somente culposo: alcança quem erra por falta de cuidado ao prescrever ou ministrar droga de que o paciente não precisa, ou em dose excessiva. Quem receita de propósito, sabendo da falta de necessidade, pratica o verbo “prescrever” do art. 33 e responde por tráfico.",
-  "pegadinha": "Aplicar o art. 38 pela profissão do autor, sem olhar se houve dolo ou culpa.",
-  "conhecimento": "Prescrever droga indevida: culpa é art. 38; dolo é tráfico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-09",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Causas de aumento",
-  "dificuldade": 5,
-  "raciocinio": "Localize origem e destino. Se os dois ficam no mesmo estado, esse aumento não entra.",
-  "enunciado": "O transporte de droga entre dois municípios do mesmo estado, por mais longa que seja a viagem, não autoriza o aumento de pena previsto para o tráfico entre estados, que exige a intenção de ultrapassar a divisa estadual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 40, V, aumenta a pena quando fica caracterizado o tráfico entre estados da Federação ou entre estes e o ente distrital. Não é preciso cruzar de fato a divisa, mas é preciso provar que o destino ficava do outro lado dela (Súmula 587 do STJ). Entre municípios do mesmo estado, isso não ocorre.",
-  "pegadinha": "Trocar distância percorrida por divisa de estado.",
-  "conhecimento": "Aumento do art. 40, V: o que conta é a divisa entre estados, não a distância.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-10",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Destruição da droga",
-  "dificuldade": 5,
-  "raciocinio": "Antes de olhar o prazo, descubra se houve prisão em flagrante. É isso que separa as duas regras.",
-  "enunciado": "A droga apreendida sem que tenha havido prisão em flagrante deve ser destruída pelo delegado de polícia no prazo de quinze dias, contado da decisão judicial, na presença do Ministério Público e da autoridade sanitária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Esse é o procedimento da droga apreendida com prisão em flagrante. Sem flagrante, o art. 50-A manda destruir a droga por incineração em até 30 dias, contados da data da apreensão, guardada a amostra necessária ao laudo definitivo.",
-  "pegadinha": "Aplicar à apreensão sem flagrante o prazo de 15 dias da apreensão com flagrante.",
-  "conhecimento": "Com flagrante: 15 dias, com MP e autoridade sanitária. Sem flagrante: incineração em até 30 dias da apreensão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-11",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Defesa prévia",
-  "dificuldade": 5,
-  "raciocinio": "Monte a linha do tempo. A defesa prévia serve para tentar evitar o recebimento, então precisa vir antes dele.",
-  "enunciado": "No procedimento da Lei de Drogas, o juiz primeiro recebe a denúncia e, em seguida, manda notificar o acusado para que apresente defesa prévia, por escrito, no prazo de dez dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ordem está invertida. Pelo art. 55, oferecida a denúncia, o juiz manda notificar o acusado para apresentar defesa prévia, por escrito, em 10 dias. Só depois de ler essa defesa ele decide se recebe ou não a denúncia.",
-  "pegadinha": "Acertar o prazo de 10 dias e não notar a troca entre denúncia oferecida e denúncia recebida.",
-  "conhecimento": "Lei de Drogas: denúncia oferecida, defesa prévia em 10 dias e só então o recebimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-05-12",
-  "materia": "especial",
-  "aula": "especial-02",
-  "topico": "Lei de Drogas",
-  "subassunto": "Isenção de pena",
-  "dificuldade": 5,
-  "raciocinio": "Confira dois pontos: a incapacidade era total e existia no momento do fato. O tipo de crime não muda a regra.",
-  "enunciado": "A isenção de pena do agente que, em razão da dependência de droga, era inteiramente incapaz de entender o caráter ilícito do fato ao tempo da ação alcança qualquer infração penal que ele tenha praticado, e não apenas os crimes da Lei de Drogas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 45 isenta de pena quem, em razão da dependência ou sob o efeito de droga por caso fortuito ou força maior, era, ao tempo da ação, inteiramente incapaz de entender a ilicitude ou de agir conforme esse entendimento. O texto usa a expressão “qualquer que tenha sido a infração penal praticada”. Vale também para um furto, por exemplo.",
-  "pegadinha": "Limitar a regra aos crimes da própria lei só porque ela está escrita ali.",
-  "conhecimento": "Art. 45: incapacidade total por dependência isenta de pena em qualquer infração penal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-01",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Condução coercitiva",
-  "dificuldade": 5,
-  "raciocinio": "Compare cada palavra do item com o tipo penal. A troca de uma só pessoa já muda o resultado.",
-  "enunciado": "A autoridade que, com a finalidade específica exigida em lei, decreta a condução coercitiva de um perito sem antes intimá-lo a comparecer pratica o crime de abuso de autoridade relativo à condução coercitiva descabida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 10 só fala em duas pessoas: testemunha ou investigado. O perito não aparece no texto, e em Direito Penal não se amplia o crime por semelhança contra o acusado. A conduta pode ser irregular, mas não cabe nesse tipo.",
-  "pegadinha": "Aceitar qualquer pessoa no lugar de testemunha ou investigado, porque o resto da frase está igual à lei.",
-  "conhecimento": "Condução coercitiva abusiva (art. 10): vítima do ato é a testemunha ou o investigado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-02",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Condução coercitiva",
-  "dificuldade": 5,
-  "raciocinio": "Separe a testemunha, que tem dever de comparecer, do investigado, que pode ficar em silêncio.",
-  "enunciado": "Comete abuso de autoridade quem, por mero capricho, decreta a condução coercitiva do investigado apenas para interrogá-lo, medida que o STF considera incompatível com o direito ao silêncio, mesmo que ele tenha sido intimado antes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF decidiu que o investigado não pode ser levado à força para o interrogatório, porque tem direito ao silêncio e de não produzir prova contra si. Essa condução é, então, manifestamente descabida. Somada ao mero capricho, que é uma das finalidades do art. 1º, § 1º, ela configura o crime do art. 10.",
-  "pegadinha": "Pensar que a intimação anterior legaliza a condução do investigado para interrogatório.",
-  "conhecimento": "Investigado não pode ser conduzido à força só para ser interrogado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-03",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Interrogatório noturno",
-  "dificuldade": 5,
-  "raciocinio": "Antes do horário, confira a condição da pessoa: presa ou solta.",
-  "enunciado": "O interrogatório policial realizado durante o período de repouso noturno configura abuso de autoridade ainda que o investigado esteja solto e tenha comparecido sozinho à delegacia para ser ouvido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 18 protege o preso: o crime é submeter o preso a interrogatório policial durante o repouso noturno. Quem está solto e vai por conta própria não está nessa situação. Mesmo para o preso há exceções: captura em flagrante ou consentimento dele, com assistência de advogado.",
-  "pegadinha": "Ler apenas “repouso noturno” e esquecer que o tipo fala em preso.",
-  "conhecimento": "Interrogatório noturno só é esse crime quando o interrogado está preso, fora das exceções da lei.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-04",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Violação de domicílio",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte como o consentimento foi obtido. Se houve engano, ele não protege o agente.",
-  "enunciado": "O agente público que, para prejudicar o morador, exibe um mandado judicial falso e, com essa artimanha, obtém autorização para entrar na casa pratica crime de abuso de autoridade, mesmo sem arrombar nada nem usar de violência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 22 pune quem invade ou adentra imóvel alheio “clandestina ou astuciosamente, ou à revelia da vontade do ocupante”, sem ordem judicial ou fora das condições legais. Enganar o morador com um papel falso é a entrada astuciosa. A autorização obtida pela fraude não vale.",
-  "pegadinha": "Aceitar a autorização do morador como válida, sem notar que ela nasceu de um engano.",
-  "conhecimento": "Entrar em casa por meio de fraude também é invasão abusiva de domicílio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-05",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Prova ilícita",
-  "dificuldade": 5,
-  "raciocinio": "Veja contra quem a prova foi usada. Essa direção faz parte do crime.",
-  "enunciado": "Pratica abuso de autoridade o agente que, com conhecimento prévio da ilicitude, usa uma prova obtida por meio ilícito em favor do investigado, pois a lei pune o uso desse tipo de prova qualquer que seja a parte beneficiada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 25, parágrafo único, pune quem faz uso de prova ilícita “em desfavor do investigado ou fiscalizado”, com prévio conhecimento da ilicitude. O uso em favor dele não cabe no crime. A proteção da lei foi feita para quem sofre a investigação.",
-  "pegadinha": "Generalizar a regra e esquecer a expressão “em desfavor”.",
-  "conhecimento": "Usar prova ilícita é abuso quando ela é usada contra o investigado ou fiscalizado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-06",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Investigação sem indício",
-  "dificuldade": 5,
-  "raciocinio": "Observe duas coisas: o tipo de procedimento e a existência de justificativa.",
-  "enunciado": "A abertura de sindicância ou de investigação preliminar sumária, quando devidamente justificada, não configura o crime de instaurar procedimento investigatório sem indício da prática de infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 27 pune requisitar ou instaurar procedimento investigatório de infração penal ou administrativa, em desfavor de alguém, à falta de qualquer indício. O parágrafo único faz a ressalva: não há crime na sindicância ou na investigação preliminar sumária, devidamente justificada. Ela serve justamente para saber se há indícios.",
-  "pegadinha": "Achar que qualquer apuração sem indícios prontos já é crime.",
-  "conhecimento": "Sindicância ou investigação preliminar sumária, com justificativa, não é abuso de autoridade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-07",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Constrangimento a hospital",
-  "dificuldade": 5,
-  "raciocinio": "Faça a conta: meio mais finalidade. Os dois precisam aparecer no caso.",
-  "enunciado": "O policial que apenas pede com insistência, sem violência nem ameaça, que um funcionário do hospital receba pessoa já morta comete abuso de autoridade, pois basta a intenção de alterar o local do crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 24 exige constranger o funcionário “sob violência ou grave ameaça” a admitir para tratamento pessoa cujo óbito já tenha ocorrido, com o fim de alterar local ou momento de crime. Pedido insistente não é violência nem grave ameaça. Falta, portanto, o meio descrito na lei.",
-  "pegadinha": "Ficar só com a finalidade e deixar de conferir o meio usado.",
-  "conhecimento": "Art. 24: violência ou grave ameaça mais o fim de alterar local ou momento de crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-08",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Fraude no local",
-  "dificuldade": 5,
-  "raciocinio": "Ligue a modificação do local ao objetivo do agente. Responsabilidade civil ou administrativa também entra.",
-  "enunciado": "O agente que, durante uma diligência, modifica de propósito o estado do local com o objetivo de escapar de punição administrativa por excesso cometido na ação incorre na mesma pena de quem altera o local para responsabilizar alguém criminalmente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 23 pune quem inova artificiosamente, no curso de diligência, investigação ou processo, o estado de lugar, coisa ou pessoa para se livrar de responsabilidade ou incriminar alguém. O parágrafo único, I, dá a mesma pena a quem busca se livrar de responsabilidade civil ou administrativa por excesso praticado na diligência.",
-  "pegadinha": "Achar que o crime só existe quando o agente tenta fugir de um processo criminal.",
-  "conhecimento": "Alterar o local para escapar de punição administrativa por excesso tem a pena do caput do art. 23.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-09",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Custódia",
-  "dificuldade": 5,
-  "raciocinio": "Quando a lei diz “incorre na mesma pena”, as condutas valem o mesmo para o castigo.",
-  "enunciado": "Manter adolescente na mesma cela que preso maior de idade é conduta punida com pena menor que a de manter presos de sexos diferentes juntos, porque o caput do artigo trata apenas dessa segunda situação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 21 pune manter presos de ambos os sexos na mesma cela ou espaço de confinamento. O parágrafo único diz que “incorre na mesma pena” quem mantém criança ou adolescente na companhia de maior de idade ou em ambiente inadequado. As penas são iguais: detenção de 1 a 4 anos e multa.",
-  "pegadinha": "Supor que o parágrafo único sempre traz uma pena mais branda.",
-  "conhecimento": "Sexos diferentes ou menor com maior na mesma cela: mesma pena do art. 21.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-10",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Bloqueio de bens",
-  "dificuldade": 5,
-  "raciocinio": "Procure as duas etapas: bloqueio exagerado e falta de correção depois do aviso.",
-  "enunciado": "O juiz que decreta bloqueio de valores muito acima da dívida comete abuso de autoridade no momento da decisão, ainda que corrija o excesso logo depois de a parte demonstrar que a medida foi exagerada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 36 pede dois atos: decretar a indisponibilidade de ativos em valor que ultrapasse exageradamente o estimado para a dívida e, depois que a parte demonstra o excesso, deixar de corrigi-lo. Quem corrige quando avisado não completa o crime.",
-  "pegadinha": "Parar na primeira parte do artigo e não ver que falta a recusa em corrigir.",
-  "conhecimento": "Bloqueio excessivo só é crime se o juiz, avisado do excesso, deixa de corrigir.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-11",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Exigência sem amparo legal",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte qual lei obriga a pessoa a cumprir aquela ordem. Se não há nenhuma, olhe a finalidade do agente.",
-  "enunciado": "Um policial, por satisfação pessoal e sem amparo em lei, exigiu que o motorista abordado apagasse do celular o vídeo que havia gravado da abordagem. Nessa situação, a conduta configura crime de abuso de autoridade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 33 pune quem exige informação ou cumprimento de obrigação, “inclusive o dever de fazer ou de não fazer, sem expresso amparo legal”. Nenhuma lei obriga o cidadão a apagar a gravação da abordagem. A satisfação pessoal é uma das finalidades do art. 1º, § 1º, e completa o crime.",
-  "pegadinha": "Procurar vantagem financeira, que esse crime não exige.",
-  "conhecimento": "Exigir que alguém faça ou deixe de fazer algo sem amparo em lei é crime do art. 33.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-06-12",
-  "materia": "especial",
-  "aula": "especial-12",
-  "topico": "Abuso de autoridade",
-  "subassunto": "Conflito com o ECA",
-  "dificuldade": 5,
-  "raciocinio": "Veja quem sofreu a privação da liberdade. Se for adolescente, procure primeiro a regra do ECA.",
-  "enunciado": "A autoridade que priva adolescente de sua liberdade, apreendendo-o sem flagrante de ato infracional e sem ordem escrita do juiz, responde pelo crime previsto no Estatuto da Criança e do Adolescente, e não pelo da Lei de Abuso de Autoridade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os dois textos tratam de restrição ilegal da liberdade, mas o art. 230 do ECA é feito só para a criança e o adolescente. Pela regra da especialidade, a norma específica afasta a geral. A pena ali é de detenção de 6 meses a 2 anos.",
-  "pegadinha": "Aplicar a Lei de Abuso de Autoridade sem olhar a idade da vítima.",
-  "conhecimento": "Apreensão ilegal de adolescente: art. 230 do ECA, por especialidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-01",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Ciclofaixa e ciclovia",
-  "dificuldade": 5,
-  "raciocinio": "Associe “faixa” a uma parte da pista e “via” a um caminho só dela.",
-  "enunciado": "A ciclofaixa faz parte da pista de rolamento e é delimitada por sinalização específica, enquanto a ciclovia é uma pista própria, separada fisicamente do tráfego comum.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I separa as duas pelo lugar que ocupam. A ciclofaixa é um pedaço da pista reservado aos ciclos e marcado por sinalização. A ciclovia é outra pista, com separação física em relação aos demais veículos.",
-  "pegadinha": "Trocar as duas definições, pois os nomes são parecidos.",
-  "conhecimento": "Ciclofaixa: pintada na pista. Ciclovia: pista própria, com separação física.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-02",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Motocicleta e motoneta",
-  "dificuldade": 5,
-  "raciocinio": "Antes de contar rodas, veja a posição do condutor.",
-  "enunciado": "O veículo automotor de duas rodas dirigido por condutor em posição sentada é, para o CTB, uma motocicleta, que passa a ser tratada como triciclo quando recebe side-car.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A posição sentada define a motoneta. Na motocicleta, o condutor vai em posição montada, e o próprio Anexo I diz que ela pode ter ou não side-car. Com o acessório, continua a ser motocicleta, e não triciclo.",
-  "pegadinha": "Contar a roda do side-car e concluir que o veículo mudou de tipo.",
-  "conhecimento": "Montada: motocicleta, com ou sem side-car. Sentada: motoneta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-03",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Ônibus e micro-ônibus",
-  "dificuldade": 5,
-  "raciocinio": "Procure a capacidade original e o motivo da redução.",
-  "enunciado": "Um veículo de transporte coletivo com capacidade para vinte e quatro passageiros foi adaptado para oferecer mais conforto e passou a levar dezoito. Após a mudança, ele se enquadra no conceito de micro-ônibus.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I define o ônibus pela capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações para a maior comodidade deles, transporte número menor. A redução de lugares por conforto não muda a classificação.",
-  "pegadinha": "Olhar só para os dezoito lugares finais e aplicar o limite de até vinte.",
-  "conhecimento": "Ônibus adaptado para conforto, mesmo com menos lugares, continua ônibus.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-04",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Caminhonete e camioneta",
-  "dificuldade": 5,
-  "raciocinio": "Acima de 3.500 kg, o veículo de carga já é caminhão.",
-  "enunciado": "Um veículo destinado ao transporte de carga, com peso bruto total de 3.400 kg, é uma caminhonete; já o veículo misto que leva passageiros e carga no mesmo compartimento é uma camioneta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A caminhonete é veículo de carga com peso bruto total de até 3.500 kg. A camioneta é veículo misto, com passageiros e carga no mesmo compartimento. A finalidade de cada um, e não o tamanho, separa os dois conceitos.",
-  "pegadinha": "Tratar as palavras como sinônimas, como se faz na fala comum.",
-  "conhecimento": "Caminhonete leva carga até 3.500 kg. Camioneta leva gente e carga juntas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-05",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Tara e peso bruto total",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a carga e as pessoas entraram na conta. Se não entraram, é tara.",
-  "enunciado": "O peso próprio do veículo, somado aos pesos da carroçaria, do combustível, das ferramentas, da roda sobressalente e do extintor de incêndio, corresponde ao peso bruto total.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Essa soma é a tara, isto é, o veículo pronto para rodar, mas vazio. O peso bruto total é o peso máximo que o veículo transmite ao pavimento e resulta da tara mais a lotação, que é a carga útil máxima com condutor e passageiros.",
-  "pegadinha": "Ver uma soma com muitos itens e imaginar que se trata do peso total.",
-  "conhecimento": "Tara: veículo vazio e equipado. Peso bruto total: tara mais lotação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-06",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Ciclomotor",
-  "dificuldade": 5,
-  "raciocinio": "Confira um limite por vez: rodas, motor e velocidade de fabricação.",
-  "enunciado": "Enquadra-se no conceito de ciclomotor do CTB o veículo de duas rodas com motor de propulsão elétrica de 3,5 kW de potência e velocidade máxima de fabricação de 50 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I admite o ciclomotor com duas ou três rodas, motor a combustão de até 50 cm³ ou elétrico de até 4 kW, e velocidade máxima de fabricação que não exceda a 50 km/h. O veículo descrito está dentro dos três limites.",
-  "pegadinha": "Pensar que todo ciclomotor precisa ter motor a combustão.",
-  "conhecimento": "Ciclomotor: até 50 cm³ ou até 4 kW, e no máximo 50 km/h de fabricação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-07",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Parada e estacionamento",
-  "dificuldade": 5,
-  "raciocinio": "Olhe para o tempo e para o motivo, não para quem está dentro do veículo.",
-  "enunciado": "Um condutor para junto ao meio-fio, o passageiro desembarca, e o veículo continua ali por dez minutos, à espera de outra pessoa. Ainda que o condutor não saia do volante, a situação passa a ser de estacionamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A parada dura só o tempo estritamente necessário para o embarque ou o desembarque. Passado esse tempo, há estacionamento. O Anexo I não dá importância ao fato de o condutor ficar no veículo ou manter o motor ligado.",
-  "pegadinha": "Acreditar que, com o condutor ao volante, nunca há estacionamento.",
-  "conhecimento": "Passou do tempo de embarque ou desembarque, virou estacionamento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-08",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Interrupção de marcha",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte por que o veículo se imobilizou.",
-  "enunciado": "O condutor que imobiliza o veículo diante do semáforo vermelho e segue quando o sinal abre realiza uma parada, pois a imobilização foi breve e temporária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A imobilização para atender circunstância momentânea do trânsito é interrupção de marcha. A parada tem outra finalidade: o embarque ou o desembarque de passageiros. O critério é o motivo da imobilização, e não a duração.",
-  "pegadinha": "Usar a palavra “parada” no sentido comum, como qualquer veículo parado.",
-  "conhecimento": "Semáforo ou congestionamento: interrupção de marcha. Embarque ou desembarque: parada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-09",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Sinistro de trânsito",
-  "dificuldade": 5,
-  "raciocinio": "Confira três pontos: resultado, movimento de uma parte e local.",
-  "enunciado": "A colisão de um automóvel em movimento contra outro estacionado, em área aberta ao público, é sinistro de trânsito, mesmo que o resultado se limite a danos nos veículos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o Anexo I, basta que o evento resulte em dano ao veículo ou à carga, ou em lesões a pessoas ou animais, e que pelo menos uma das partes esteja em movimento nas vias terrestres ou em áreas abertas ao público.",
-  "pegadinha": "Exigir vítima ou exigir que os dois veículos estejam em movimento.",
-  "conhecimento": "Sinistro: dano ou lesão, com pelo menos uma das partes em movimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-10",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Patrulhamento ostensivo",
-  "dificuldade": 5,
-  "raciocinio": "Ligue cada nome ao seu órgão: patrulhamento ostensivo, PRF; policiamento ostensivo de trânsito, PM; patrulhamento viário, agentes de trânsito.",
-  "enunciado": "O patrulhamento ostensivo exercido pela PRF restringe-se à garantia de obediência às normas de segurança de trânsito, cabendo às polícias militares prevenir e reprimir as infrações penais nas rodovias federais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I diz que o patrulhamento ostensivo, função da PRF, tem também o objetivo de prevenir e reprimir infrações penais no âmbito de sua competência. O policiamento ostensivo de trânsito é o conceito ligado às polícias militares.",
-  "pegadinha": "Reduzir o trabalho da PRF à fiscalização de trânsito.",
-  "conhecimento": "Patrulhamento ostensivo da PRF: infrações penais de sua competência e segurança do trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-11",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Canteiro central e ilha",
-  "dificuldade": 5,
-  "raciocinio": "Veja a função do obstáculo, porque a forma é parecida.",
-  "enunciado": "O obstáculo físico construído como separador de duas pistas de rolamento recebe o nome de ilha e não pode ser substituído por marcas viárias pintadas no pavimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Esse é o canteiro central, que pode, sim, ser substituído por marcas viárias, o chamado canteiro fictício. A ilha também é obstáculo físico, mas fica na pista de rolamento e serve para ordenar os fluxos em uma interseção.",
-  "pegadinha": "Guardar só a expressão “obstáculo físico”, que aparece nos dois conceitos.",
-  "conhecimento": "Canteiro central separa pistas. Ilha ordena fluxos na interseção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-07-12",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Conceitos do Anexo I",
-  "subassunto": "Passagem de nível e passarela",
-  "dificuldade": 5,
-  "raciocinio": "“Em nível” quer dizer na mesma altura; “em desnível”, em alturas diferentes.",
-  "enunciado": "O cruzamento de nível entre uma via e uma linha férrea chama-se passagem de nível, e a obra destinada à transposição de vias em desnível aéreo, para uso de pedestres, chama-se passarela.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas definições seguem o Anexo I. Na passagem de nível, a via e os trilhos se cruzam na mesma altura. A passarela passa por cima e atende só a pedestres. Se o desnível for subterrâneo, para pedestres ou veículos, trata-se de passagem subterrânea.",
-  "pegadinha": "Entender “passagem de nível” como obra que muda de nível.",
-  "conhecimento": "De nível: mesma altura da linha férrea. Passarela: por cima, só pedestres.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-01",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Contran",
-  "subassunto": "Quórum",
-  "dificuldade": 5,
-  "raciocinio": "Ao ver quórum, confira se ele vale só para abrir a votação ou também para aprovar.",
-  "enunciado": "O Contran é formado por Ministros de Estado, e a maioria absoluta é o quórum exigido tanto para a votação quanto para a aprovação das matérias que ele examina.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 10 compõe o Contran com Ministros de Estado de várias áreas, e o § 6º fixa a maioria absoluta como quórum de votação e de aprovação. Maioria absoluta é mais da metade de todos os membros, e não só dos presentes.",
-  "pegadinha": "Supor que, depois de aberta a votação, baste a maioria dos presentes.",
-  "conhecimento": "Contran: maioria absoluta para votar e para aprovar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Cetran",
-  "subassunto": "Nomeação e mandato",
-  "dificuldade": 5,
-  "raciocinio": "Órgão estadual, nomeação estadual.",
-  "enunciado": "Os presidentes dos conselhos estaduais de trânsito são nomeados pelo Ministro de Estado que preside o Contran, e os membros cumprem mandato de dois anos, vedada a recondução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 15, quem nomeia os presidentes e os membros dos Cetran é o Governador do respectivo estado. O mandato é mesmo de dois anos, mas o § 3º admite a recondução. Há, portanto, dois erros no item.",
-  "pegadinha": "Conferir só o prazo do mandato, que está certo, e aceitar o resto.",
-  "conhecimento": "Cetran: nomeia o Governador; mandato de dois anos, com recondução.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Órgãos executivos dos estados",
-  "subassunto": "Delegação",
-  "dificuldade": 5,
-  "raciocinio": "Pense no nome do documento: a carteira é nacional.",
-  "enunciado": "Os órgãos executivos de trânsito dos estados expedem a Carteira Nacional de Habilitação e registram veículos por competência originária, que dispensa delegação do órgão máximo executivo de trânsito da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 22, II e III, diz que essas duas tarefas são exercidas mediante delegação do órgão máximo executivo de trânsito da União. O documento é nacional e o registro é unificado; o estado executa o serviço em nome do sistema.",
-  "pegadinha": "Ver o Detran fazendo o serviço todo dia e concluir que a competência é só dele.",
-  "conhecimento": "CNH, registro e licenciamento: o estado executa por delegação da União.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Polícia Rodoviária Federal",
-  "subassunto": "Livre circulação",
-  "dificuldade": 5,
-  "raciocinio": "Separe os verbos: solicitar a medida de engenharia, promover a interdição.",
-  "enunciado": "Para assegurar a livre circulação nas rodovias federais, a PRF pode solicitar medidas emergenciais ao órgão rodoviário e promover a interdição de construções e instalações não autorizadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que prevê o art. 20, VI. Além de pedir ao órgão rodoviário as medidas emergenciais, a PRF zela pelas normas sobre o direito de vizinhança e promove a interdição das construções e instalações sem autorização.",
-  "pegadinha": "Achar que interditar construção é tarefa exclusiva do órgão rodoviário.",
-  "conhecimento": "PRF: solicita medidas emergenciais e interdita construção não autorizada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Órgãos executivos dos municípios",
-  "subassunto": "Edificação privada",
-  "dificuldade": 5,
-  "raciocinio": "Diante de área privada, procure o limite que a lei impôs ao agente.",
-  "enunciado": "No estacionamento de edificação privada de uso coletivo, a atuação do órgão municipal de trânsito para autuar e multar limita-se às infrações de uso de vagas reservadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 24, VI, permite a fiscalização em edificações privadas de uso coletivo, mas o § 3º restringe essa atuação às infrações de uso de vagas reservadas em estacionamentos, como as de idosos e de pessoas com deficiência.",
-  "pegadinha": "Estender ao interior do estacionamento toda a fiscalização feita na rua.",
-  "conhecimento": "Edificação privada de uso coletivo: só vaga reservada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-06",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Ultrapassagem",
-  "subassunto": "Ponte e pista única",
-  "dificuldade": 5,
-  "raciocinio": "Confira dois dados antes de decidir: o tipo da via e a existência de sinalização.",
-  "enunciado": "Em via de pista única e duplo sentido de direção, é proibido ultrapassar em pontes e viadutos, a não ser que exista sinalização que permita a manobra no local.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 32 veda a ultrapassagem em curvas e aclives sem visibilidade suficiente, passagens de nível, pontes, viadutos e travessias de pedestres, nas vias de pista única e duplo sentido, exceto quando houver sinalização que a permita.",
-  "pegadinha": "Tomar a proibição como absoluta e esquecer a exceção da sinalização.",
-  "conhecimento": "Pista única, duplo sentido: ponte e viaduto, só com sinal que permita.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-07",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Cruzamento",
-  "subassunto": "Semáforo verde",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o veículo consegue sair do outro lado antes de entrar.",
-  "enunciado": "Diante do semáforo verde, o condutor pode entrar no cruzamento mesmo que a fila adiante o faça parar sobre ele, já que a indicação luminosa lhe garante o direito de passagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 45 diz que, mesmo com o semáforo favorável, nenhum condutor pode entrar em uma interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento e obstruir o trânsito transversal.",
-  "pegadinha": "Tratar o sinal verde como autorização sem limites.",
-  "conhecimento": "Sinal verde não autoriza bloquear o cruzamento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-08",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Circulação de bicicletas",
-  "subassunto": "Bordo da pista",
-  "dificuldade": 5,
-  "raciocinio": "Contramão para bicicleta exige autorização e ciclofaixa.",
-  "enunciado": "Em via urbana sem ciclovia, ciclofaixa ou acostamento, a bicicleta circula no bordo da pista de rolamento, no mesmo sentido da via, e tem preferência sobre os veículos automotores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 58 traz essa regra para as vias urbanas e as rurais de pista dupla. A circulação no sentido contrário depende de autorização da autoridade de trânsito e só pode ocorrer em trecho dotado de ciclofaixa.",
-  "pegadinha": "Imaginar que o ciclista deve ir na contramão para ver os carros.",
-  "conhecimento": "Bicicleta no bordo da pista: mesmo sentido e com preferência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-09",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Uso da buzina",
-  "subassunto": "Aviso de ultrapassagem",
-  "dificuldade": 5,
-  "raciocinio": "Veja primeiro onde o veículo está, depois o motivo da buzina.",
-  "enunciado": "Em área urbana, o condutor pode dar um toque breve de buzina para avisar ao veículo da frente que pretende ultrapassá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 41, II, admite a buzina para avisar da ultrapassagem só fora das áreas urbanas, sempre em toque breve. Na cidade, a buzina serve para fazer as advertências necessárias a fim de evitar sinistros.",
-  "pegadinha": "Lembrar do toque breve e esquecer o local em que o aviso é permitido.",
-  "conhecimento": "Buzina para ultrapassar: só fora da área urbana.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-10",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Prioridade de passagem",
-  "subassunto": "Batedores",
-  "dificuldade": 5,
-  "raciocinio": "Desconfie quando o item transforma uma preferência em dispensa geral.",
-  "enunciado": "Os veículos precedidos de batedores têm prioridade de passagem e, por isso, ficam dispensados de observar as demais normas de circulação durante o deslocamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, VI, dá a prioridade de passagem, mas manda respeitar as demais normas de circulação. A prioridade resolve quem passa primeiro; ela não libera o veículo das outras regras do CTB.",
-  "pegadinha": "Confundir prioridade com isenção das normas.",
-  "conhecimento": "Batedores: prioridade de passagem, com respeito às demais normas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-11",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Embarque e desembarque",
-  "subassunto": "Lado da calçada",
-  "dificuldade": 5,
-  "raciocinio": "Imagine a porta do motorista: em regra, ela abre para o lado da pista.",
-  "enunciado": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, regra que o CTB impõe, sem distinção, aos passageiros e ao condutor do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 49, parágrafo único, faz a distinção: o embarque e o desembarque ocorrem sempre do lado da calçada, exceto para o condutor. Ele pode sair pelo lado da pista, depois de se certificar de que não há perigo.",
-  "pegadinha": "Ler a palavra “sempre” e não lembrar da exceção.",
-  "conhecimento": "Lado da calçada para todos, menos para o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-08-12",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Veículos de emergência",
-  "subassunto": "Uso do alarme sonoro",
-  "dificuldade": 5,
-  "raciocinio": "A prerrogativa vem do serviço prestado, e não do tipo de veículo.",
-  "enunciado": "Encerrado o atendimento da ocorrência, a equipe que volta à base sem nenhuma urgência não pode acionar o alarme sonoro e a iluminação intermitente para se livrar de um congestionamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 29, VII, “c”, o alarme sonoro e a iluminação intermitente só podem ser usados por ocasião da efetiva prestação de serviço de urgência. Terminada a urgência, o veículo segue as regras comuns do trânsito.",
-  "pegadinha": "Pensar que o veículo oficial tem a prerrogativa em qualquer deslocamento.",
-  "conhecimento": "Alarme e luz intermitente: só em serviço de urgência efetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-01",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Pedestres",
-  "subassunto": "Via rural sem acostamento",
-  "dificuldade": 5,
-  "raciocinio": "O sentido contrário está previsto só para a via rural; na via urbana, o CTB não o exige.",
-  "enunciado": "Em via rural sem acostamento, o pedestre circula pelo bordo da pista de rolamento, em fila única e no sentido contrário ao dos veículos, com prioridade sobre eles.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 68, § 3º. O sentido contrário permite que o pedestre veja o veículo que se aproxima. A circulação na pista deixa de ser permitida onde a sinalização proibir ou onde a segurança ficar comprometida.",
-  "pegadinha": "Achar que, sem acostamento, o pedestre perde a prioridade por estar na pista.",
-  "conhecimento": "Via rural sem acostamento: bordo, fila única, sentido contrário.",
   "origem": "inedita"
  }
 ];

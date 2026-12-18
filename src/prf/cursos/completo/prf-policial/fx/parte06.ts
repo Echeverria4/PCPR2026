@@ -3,6 +3,966 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_06: QuestaoCurso[] = [
  {
+  "id": "fx-penal-geral-01-03",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Insignificância",
+  "subassunto": "Crimes contra a administração pública",
+  "dificuldade": 5,
+  "raciocinio": "Regra: administração pública, não. Exceção: descaminho, sim.",
+  "enunciado": "A insignificância é, conforme entendimento sumulado, inaplicável aos crimes contra a administração pública, o que não impede sua incidência no descaminho, embora este figure no Código Penal entre os crimes contra a administração em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 599 do STJ diz que a insignificância não se aplica aos crimes contra a administração pública, porque se protege também a moralidade. O descaminho (CP, art. 334) está nesse título do Código. Mesmo assim, STF e STJ aceitam a insignificância nele, porque o prejuízo é, na essência, tributário. É uma exceção clássica de prova.",
+  "pegadinha": "Aplicar a súmula de forma automática pela posição do crime no Código.",
+  "conhecimento": "Súmula 599 do STJ; CP, art. 334.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-04",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Insignificância",
+  "subassunto": "Efeito sobre o crime",
+  "dificuldade": 5,
+  "raciocinio": "Tipicidade = formal + material. Caiu uma, caiu o crime.",
+  "enunciado": "Presentes a mínima ofensividade da conduta, a ausência de periculosidade social, o reduzido grau de reprovabilidade e a inexpressividade da lesão, o fato permanece criminoso, por subsistir a tipicidade formal, ficando o agente isento de pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os quatro requisitos citados são os exigidos pelo STF. Presentes eles, falta a tipicidade material, que é a lesão relevante ao bem protegido. Sem ela, não há fato típico e, portanto, não há crime. Sobra o encaixe na letra da lei (tipicidade formal), que sozinho não basta. Isenção de pena é efeito de outra figura.",
+  "pegadinha": "Os requisitos corretos no começo levam a aceitar o efeito errado no fim.",
+  "conhecimento": "Insignificância exclui a tipicidade material; requisitos fixados pelo STF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-05",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Legalidade",
+  "subassunto": "Competência para legislar",
+  "dificuldade": 5,
+  "raciocinio": "Privativa: Estado só com lei complementar que autorize. Concorrente: Estado supre a falta.",
+  "enunciado": "Compete à União legislar sobre direito penal e, inexistindo lei federal sobre questão específica, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades, até a superveniência de norma geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O direito penal é competência privativa da União (CF, art. 22, I). Os Estados só podem tratar de questões específicas se uma lei complementar federal autorizar (parágrafo único). A competência plena na falta de lei federal é regra de outro artigo, o da competência concorrente (art. 24, § 3º). O direito penal não está nessa lista.",
+  "pegadinha": "O texto da competência concorrente foi copiado para uma matéria que é privativa.",
+  "conhecimento": "CF, art. 22, I e parágrafo único; art. 24, § 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-06",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Legalidade",
+  "subassunto": "Alcance do princípio",
+  "dificuldade": 5,
+  "raciocinio": "A garantia protege contra o poder de punir, seja qual for o nome da punição.",
+  "enunciado": "Embora o texto constitucional mencione apenas crime e pena, o princípio da legalidade alcança as contravenções penais e as medidas de segurança, cuja aplicação também depende de previsão em lei anterior ao fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição diz que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal (art. 5º, XXXIX). A palavra “crime” é lida como infração penal, o que inclui a contravenção. E a medida de segurança, por restringir a liberdade, também precisa estar em lei. A proteção é contra qualquer punição inventada depois do fato.",
+  "pegadinha": "Ler a Constituição ao pé da letra e deixar de fora o que ela não citou.",
+  "conhecimento": "CF, art. 5º, XXXIX; CP, art. 1º; interpretação ampla da garantia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-07",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Proporcionalidade",
+  "subassunto": "Duas faces do princípio",
+  "dificuldade": 5,
+  "raciocinio": "Nem demais, nem de menos: vale na lei, na sentença e na execução.",
+  "enunciado": "O princípio da proporcionalidade veda não só o excesso na criminalização e na punição, mas também a proteção deficiente dos bens jurídicos relevantes, dirigindo-se ao legislador, ao juiz da ação penal e aos órgãos da execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proporcionalidade tem duas faces. Uma protege o acusado: proíbe punição acima do necessário. A outra protege a sociedade: proíbe que o Estado deixe sem defesa um bem importante. Ela orienta quem cria a lei, quem aplica a pena e quem acompanha o cumprimento. O STF usa as duas faces em suas decisões.",
+  "pegadinha": "Lembrar só da proibição do excesso, que favorece o réu.",
+  "conhecimento": "Proibição do excesso e proibição da proteção deficiente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-08",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Não autoincriminação",
+  "subassunto": "Condução coercitiva",
+  "dificuldade": 5,
+  "raciocinio": "Quem pode calar não é levado à força. Quem deve falar pode ser.",
+  "enunciado": "O STF considerou incompatível com a Constituição a condução coercitiva do investigado para interrogatório, entendimento que, por decorrer da liberdade de locomoção, alcança também a testemunha que, regularmente intimada, não compareça sem motivo justificado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: não se pode levar o investigado ou o réu à força para ser interrogado (ADPFs 395 e 444). Ele tem direito ao silêncio e pode até faltar ao ato. A testemunha é diferente: ela tem o dever de depor. Se foi intimada e faltou sem motivo, pode ser conduzida (CPP, art. 218). Sem intimação anterior, a condução pode configurar abuso de autoridade.",
+  "pegadinha": "Estender à testemunha uma proteção que é de quem responde à acusação.",
+  "conhecimento": "ADPFs 395 e 444 (STF); CPP, art. 218; Lei 13.869/2019, art. 10.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-09",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Direito penal do fato",
+  "subassunto": "Punição pela condição do agente",
+  "dificuldade": 5,
+  "raciocinio": "Troque a pessoa e mantenha a conduta. Se a punição some, ela mirava a pessoa.",
+  "enunciado": "Por punir a condição pessoal do agente, e não propriamente um fato, o STF considerou não recepcionada pela Constituição a contravenção de posse não justificada de instrumento usual na prática de furto por pessoa já condenada ou conhecida como vadia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito penal pune o que a pessoa faz, não o que ela é ou foi. A antiga contravenção só valia para quem já tinha condenação ou era tido como vadio ou mendigo (Lei das Contravenções Penais, art. 25). O mesmo objeto, com outra pessoa, não seria infração. O STF afastou a regra por ferir a igualdade e a dignidade (RE 583.523).",
+  "pegadinha": "Supor que a posse de chave falsa por ex-condenado continua punível por essa contravenção.",
+  "conhecimento": "RE 583.523 (STF); princípio da exteriorização do fato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-10",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Individualização da pena",
+  "subassunto": "Crimes hediondos e regime",
+  "dificuldade": 5,
+  "raciocinio": "Individualizar é decidir caso a caso. Regra automática de regime não combina com isso.",
+  "enunciado": "Com fundamento na individualização da pena, o STF declarou inconstitucional o regime integralmente fechado nos crimes hediondos, mas preservou a regra legal que, nesses crimes, impõe ao juiz a fixação do regime inicial fechado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF derrubou as duas regras. Primeiro, o regime integralmente fechado (HC 82.959). Depois, também a obrigação de começar sempre no fechado (HC 111.840). O motivo é o mesmo: o juiz precisa olhar o caso e a pessoa. Assim, mesmo em crime hediondo, o regime inicial deve ser fundamentado com base no caso concreto.",
+  "pegadinha": "Parar na primeira decisão e esquecer a segunda.",
+  "conhecimento": "CF, art. 5º, XLVI; HC 82.959 e HC 111.840 (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-11",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Presunção de inocência",
+  "subassunto": "Execução da pena no Júri",
+  "dificuldade": 5,
+  "raciocinio": "Júri condenou: execução imediata, com qualquer pena.",
+  "enunciado": "Embora a presunção de inocência impeça, em regra, a execução da pena antes do trânsito em julgado, a soberania dos veredictos autoriza a imediata execução da condenação imposta pelo Tribunal do Júri, desde que a pena seja igual ou superior a quinze anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra geral está certa: a pena só começa depois do trânsito em julgado. O Júri é exceção, por causa da soberania dos veredictos. Mas o STF decidiu que a execução imediata vale para qualquer condenação do Júri, independentemente do total da pena (Tema 1.068). O limite de quinze anos estava no CPP (art. 492, I, “e”), e foi afastado pelo Tribunal.",
+  "pegadinha": "O número de quinze anos aparece no texto do CPP e parece correto a quem só leu a lei.",
+  "conhecimento": "CF, art. 5º, XXXVIII, “c”, e LVII; STF, Tema 1.068.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-01-12",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Vedação do bis in idem",
+  "subassunto": "Reincidência e maus antecedentes",
+  "dificuldade": 5,
+  "raciocinio": "Conte as condenações. Uma condenação, um uso. Duas condenações, dois usos.",
+  "enunciado": "A mesma condenação anterior não pode ser considerada, simultaneamente, circunstância judicial e agravante da reincidência, mas, havendo duas condenações definitivas distintas, o juiz pode valorar uma como maus antecedentes e a outra como reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Usar o mesmo fato duas vezes contra o réu é proibido. Por isso, a Súmula 241 do STJ impede que uma só condenação aumente a pena como antecedente e como reincidência. Se são duas condenações diferentes, cada uma é usada uma única vez. Aí não há repetição, e os tribunais superiores aceitam a soma.",
+  "pegadinha": "Ver as duas valorações juntas e concluir que há repetição proibida.",
+  "conhecimento": "Súmula 241 do STJ; vedação do bis in idem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-01",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Crime continuado e lei mais grave",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o último ato da série. A lei em vigor nessa data rege o conjunto.",
+  "enunciado": "Praticados cinco furtos em continuidade delitiva e entrando em vigor, entre o terceiro e o quarto, lei que agrave a pena do furto, a lei nova regerá todo o crime continuado, inclusive quanto às condutas anteriores à sua vigência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No crime continuado, vários crimes são tratados como um só para a aplicação da pena. Se a lei mais grave entra em vigor antes de acabar a série, ela vale para o conjunto (Súmula 711 do STF). Não há retroatividade proibida, porque o agente continuou a praticar crimes já sob a lei nova. A mesma regra vale para o crime permanente.",
+  "pegadinha": "Separar os furtos e aplicar a lei antiga aos três primeiros.",
+  "conhecimento": "Súmula 711 do STF; CP, art. 71.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-02",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Genocídio praticado no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Incondicionada quer dizer sem as condições do § 2º. O que está escrito na alínea continua valendo.",
+  "enunciado": "O genocídio praticado no estrangeiro sujeita-se à lei penal nacional, ainda que o agente tenha sido absolvido no exterior e qualquer que seja sua nacionalidade ou seu domicílio, por se tratar de hipótese de extraterritorialidade incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O genocídio é mesmo caso de extraterritorialidade incondicionada, e a absolvição no exterior não impede a punição aqui (CP, art. 7º, § 1º). Mas a lei limita quem é o agente: ele precisa ser nacional ou ter domicílio no País (art. 7º, I, “d”). Um estrangeiro que mora em outro lugar não entra nessa hipótese.",
+  "pegadinha": "Pensar que “incondicionada” dispensa os próprios requisitos da alínea.",
+  "conhecimento": "CP, art. 7º, I, “d”, e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-03",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Crime contra o Presidente da República",
+  "dificuldade": 5,
+  "raciocinio": "Presidente: vida e liberdade. Entes públicos: patrimônio e fé pública.",
+  "enunciado": "Ficam sujeitos à lei penal nacional, ainda que o agente tenha sido absolvido no estrangeiro, os crimes cometidos fora do País contra a vida, a liberdade ou o patrimônio do Presidente da República, em razão do princípio da defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A hipótese incondicionada só protege a vida e a liberdade do Presidente da República (CP, art. 7º, I, “a”). O patrimônio do Presidente não está na lista. A palavra aparece na alínea seguinte, que trata do patrimônio e da fé pública da União e de outras entidades públicas (“b”). Um furto contra o Presidente no exterior segue as regras comuns.",
+  "pegadinha": "Juntar as alíneas “a” e “b” em uma só.",
+  "conhecimento": "CP, art. 7º, I, “a” e “b”, e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-04",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Lei intermediária",
+  "dificuldade": 5,
+  "raciocinio": "Liste todas as leis do fato até a sentença e fique com a mais favorável.",
+  "enunciado": "Suprimida por lei posterior ao fato a causa de aumento do roubo com arma branca, o agente beneficia-se dessa lei, ainda que, antes da sentença, outra norma tenha restabelecido a majorante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entre o fato e a sentença, passaram três leis. A do meio, chamada lei intermediária, é a mais favorável. Ela volta para alcançar o fato antigo (retroatividade) e continua a valer depois de revogada (ultra-atividade). A lei que trouxe o aumento de volta é mais grave e só atinge fatos novos (CF, art. 5º, XL; CP, art. 2º, parágrafo único).",
+  "pegadinha": "Comparar só a lei do dia do fato com a lei do dia da sentença.",
+  "conhecimento": "CF, art. 5º, XL; CP, art. 2º, parágrafo único; lei intermediária mais benéfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-05",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Súmulas sobre lugar do crime",
+  "subassunto": "Competência no contrabando",
+  "dificuldade": 5,
+  "raciocinio": "Para saber quem julga, pergunte onde a carga foi parada.",
+  "enunciado": "Conforme entendimento sumulado do STJ, a competência para o processo e o julgamento do crime de contrabando define-se pela prevenção do juízo federal do lugar em que a mercadoria tenha ingressado no território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 151 do STJ escolheu outro lugar: o da apreensão dos bens. Se a carga entrou pela fronteira e foi apreendida em uma rodovia a mil quilômetros dali, julga o juízo federal do local da apreensão. É uma solução prática, porque ali estão a carga, as testemunhas e os policiais. A regra vale para contrabando e para descaminho.",
+  "pegadinha": "O lugar da entrada parece lógico, porque é onde o crime costuma se consumar.",
+  "conhecimento": "Súmula 151 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-06",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Súmulas sobre lugar do crime",
+  "subassunto": "Uso de passaporte falso",
+  "dificuldade": 5,
+  "raciocinio": "Crime de uso: procure onde usou, não onde fabricou.",
+  "enunciado": "Apresentado passaporte falso em aeroporto situado em comarca diversa daquela em que o documento foi produzido, a ação penal pelo uso será processada no juízo federal do lugar da apresentação, onde o delito se consumou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 200 do STJ fixa a competência no juízo federal do lugar onde o uso do passaporte falso se consumou. E o uso se consuma quando o documento é apresentado. Pouco importa onde ele foi fabricado. A Justiça é federal porque o passaporte é documento da União e a fiscalização de fronteiras também.",
+  "pegadinha": "Escolher o lugar da falsificação, que é outro crime.",
+  "conhecimento": "Súmula 200 do STJ; CP, art. 304.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-07",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Contravenção no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Viu contravenção no exterior? Nem precisa conferir as condições: não se aplica.",
+  "enunciado": "A contravenção penal praticada por nacional no estrangeiro sujeita-se à lei do País, desde que o agente ingresse no território nacional, o fato seja punível no lugar da prática e estejam presentes as demais condições da extraterritorialidade condicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As condições citadas são as do art. 7º, § 2º, do Código Penal, mas elas só servem para crimes. Para as contravenções, há regra própria: a lei nacional só se aplica à contravenção praticada no território nacional (Lei das Contravenções Penais, art. 2º). Não existe extraterritorialidade de contravenção, nem com todas as condições presentes.",
+  "pegadinha": "A lista de condições está correta e desvia a atenção da palavra “contravenção”.",
+  "conhecimento": "Decreto-Lei 3.688/1941, art. 2º; CP, art. 7º, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-08",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lugar do crime",
+  "subassunto": "Crime plurilocal e crime à distância",
+  "dificuldade": 5,
+  "raciocinio": "Dois países: ubiquidade. Duas cidades: lugar do resultado, em regra.",
+  "enunciado": "Diferentemente do crime à distância, que se desenvolve em territórios de países diversos e atrai a teoria da ubiquidade, o crime plurilocal percorre comarcas do mesmo país, e sua competência se define, em regra, pelo lugar da consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São dois problemas diferentes. Quando a conduta ocorre em um país e o resultado em outro, pergunta-se qual lei se aplica: vale a ubiquidade (CP, art. 6º). Quando tudo ocorre no mesmo país, mas em cidades diferentes, pergunta-se qual juiz julga: em regra, o do lugar da consumação (CPP, art. 70). A jurisprudência admite exceção nos crimes contra a vida, pelo local da conduta.",
+  "pegadinha": "Usar a ubiquidade também para escolher a comarca.",
+  "conhecimento": "CP, art. 6º; CPP, art. 70.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-09",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Mudança na lista de substâncias",
+  "dificuldade": 5,
+  "raciocinio": "A lista faz parte do crime. Saiu da lista, saiu do crime, mesmo que volte depois.",
+  "enunciado": "A exclusão, ainda que temporária, de substância da lista administrativa que complementa a Lei de Drogas descriminaliza o tráfico dessa substância praticado anteriormente, efeito que não se desfaz com sua posterior reinclusão na lista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime de tráfico depende de uma lista feita por órgão sanitário. Se a substância sai da lista, falta o complemento, e o fato deixa de ser crime. Isso beneficia quem já tinha agido antes (CP, art. 2º). O STF aplicou essa ideia a uma substância que ficou fora da lista por poucos dias (HC 94.397). A reinclusão é mais grave e vale só para o futuro.",
+  "pegadinha": "Achar que só a mudança da própria lei, e não da lista, pode gerar esse efeito.",
+  "conhecimento": "CP, art. 2º; HC 94.397 (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-10",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no tempo",
+  "subassunto": "Lei temporária e lei excepcional",
+  "dificuldade": 5,
+  "raciocinio": "Temporária tem tempo marcado. Excepcional depende da exceção.",
+  "enunciado": "A lei temporária, que vigora enquanto perdurar a situação anormal que a motivou, e a lei excepcional, que traz prazo certo de vigência em seu texto, aplicam-se aos fatos praticados durante sua vigência, mesmo depois de revogadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A consequência está certa: as duas são ultra-ativas (CP, art. 3º). Os conceitos é que foram trocados. A lei temporária já nasce com data para acabar. A lei excepcional dura enquanto durar a situação anormal, como uma guerra ou uma calamidade. Sem a ultra-atividade, bastaria atrasar o processo para ninguém ser punido.",
+  "pegadinha": "O final correto esconde a troca feita no começo.",
+  "conhecimento": "CP, art. 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-11",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Lei penal no espaço",
+  "subassunto": "Crime contra a fé pública de autarquia",
+  "dificuldade": 5,
+  "raciocinio": "Interesse do Estado atacado lá fora: pune sem condição.",
+  "enunciado": "O estrangeiro que, fora do País, falsifica documento emitido por autarquia federal sujeita-se à lei penal nacional, ainda que tenha sido absolvido pelo mesmo fato no lugar da infração e não ingresse no território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei protege, sem exigir condições, a fé pública da União, dos Estados, dos Municípios e das autarquias, entre outros (CP, art. 7º, I, “b”). Nesses casos, não importa se o agente é estrangeiro, se foi absolvido lá ou se entrou no País (§ 1º). As exigências de entrada no território e de não absolvição são da hipótese condicionada (§ 2º).",
+  "pegadinha": "Exigir condições que só existem para os crimes do inciso II.",
+  "conhecimento": "CP, art. 7º, I, “b”, e §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-02-12",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Tempo do crime",
+  "subassunto": "Tempo do crime e início da prescrição",
+  "dificuldade": 5,
+  "raciocinio": "Idade e lei aplicável: dia da conduta. Prescrição: dia da consumação.",
+  "enunciado": "Considerado praticado o crime no momento da ação ou omissão, a prescrição da pretensão punitiva do homicídio começa a correr da data dos disparos, ainda que a vítima só venha a falecer meses depois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O tempo do crime é mesmo o da ação ou omissão (CP, art. 4º). Ele serve, por exemplo, para saber se o agente era maior de idade. Mas a prescrição tem regra própria: antes do trânsito em julgado, começa no dia em que o crime se consumou (art. 111, I). No homicídio, isso ocorre com a morte, e não com os disparos.",
+  "pegadinha": "Usar a regra do tempo do crime para todos os efeitos, inclusive a prescrição.",
+  "conhecimento": "CP, arts. 4º e 111, I.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Dolo direto de segundo grau",
+  "dificuldade": 5,
+  "raciocinio": "Efeito certo: segundo grau. Efeito apenas possível e aceito: eventual.",
+  "enunciado": "O agente que, para matar determinado passageiro, explode a aeronave em pleno voo, ciente da morte inevitável dos demais ocupantes, age com dolo direto também em relação a estes, ainda que não deseje essas mortes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Matar o passageiro escolhido é o objetivo: dolo direto de primeiro grau. As outras mortes são consequência certa do meio usado. Quem aceita um efeito que sabe ser inevitável age com dolo direto de segundo grau. Se o efeito fosse só possível, e o agente não se importasse com ele, seria dolo eventual.",
+  "pegadinha": "A frase “não deseje essas mortes” empurra para o dolo eventual.",
+  "conhecimento": "CP, art. 18, I; dolo direto de primeiro e de segundo grau.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Dolo geral ou erro sucessivo",
+  "dificuldade": 5,
+  "raciocinio": "Queria matar e matou, ainda que por outro caminho: doloso e consumado.",
+  "enunciado": "Supondo já ter matado a vítima a facadas, o agente lança o corpo em um rio para ocultá-lo, e ela morre por afogamento. Segundo a doutrina majoritária, ele responderá por tentativa de homicídio em concurso com homicídio culposo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o caso do dolo geral, também chamado de erro sucessivo. O agente queria matar e, com a soma dos seus atos, matou. O engano está só no momento e na causa exata da morte. Por isso, os dois atos são vistos como um só, e ele responde por um único homicídio doloso consumado.",
+  "pegadinha": "Separar os dois atos parece mais técnico, mas não é a solução que prevalece.",
+  "conhecimento": "Dolo geral (aberratio causae): um só homicídio doloso consumado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Conduta",
+  "subassunto": "Inconsciência e embriaguez voluntária",
+  "dificuldade": 5,
+  "raciocinio": "Sonambulismo: não há conduta. Embriaguez voluntária: responde.",
+  "enunciado": "O sonâmbulo que, durante o sono, lesiona outra pessoa não pratica fato típico, por ausência de conduta, solução diversa da aplicável a quem provoca a lesão em estado de embriaguez completa e voluntária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem consciência não existe vontade, e sem vontade não existe conduta. Por isso, o ato do sonâmbulo é atípico. Já quem bebe porque quer continua responsável, mesmo completamente embriagado (CP, art. 28, II). A lei olha para o momento em que a pessoa, ainda livre, decidiu beber.",
+  "pegadinha": "Tratar os dois como iguais, porque ambos estavam sem consciência na hora do fato.",
+  "conhecimento": "Causas de exclusão da conduta; CP, art. 28, II (actio libera in causa).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Culpa concorrente da vítima",
+  "dificuldade": 5,
+  "raciocinio": "Culpa concorrente: pena-base. Culpa exclusiva da vítima: sem crime do agente.",
+  "enunciado": "No homicídio culposo, a culpa concorrente da vítima não exclui a responsabilidade penal do agente, mas impõe a redução da pena na terceira fase da dosimetria, como causa geral de diminuição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Direito Penal não admite compensação de culpas, e o agente continua respondendo. A lei, porém, não prevê causa de diminuição para esse caso. O comportamento da vítima é uma das circunstâncias judiciais do art. 59 do CP, avaliadas na primeira fase, quando se fixa a pena-base. Só a culpa exclusiva da vítima afasta o crime do agente.",
+  "pegadinha": "O começo está certo, e o erro está na fase e na natureza da redução.",
+  "conhecimento": "CP, art. 59 (comportamento da vítima); não há compensação de culpas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Excepcionalidade do crime culposo",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro veja se existe a forma culposa. Só depois pense em qualificadora.",
+  "enunciado": "O condutor que, por negligência ao manobrar, destrói o portão de uma repartição pública não responde por crime de dano, qualificado ou simples, embora subsista a obrigação civil de reparar o prejuízo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 18, parágrafo único, do CP, só se pune a forma culposa quando a lei diz isso expressamente. O crime de dano (art. 163) não tem forma culposa. O fato de o bem ser público qualificaria o dano, mas só o doloso. Sobra a reparação do prejuízo na esfera civil.",
+  "pegadinha": "O bem público faz pensar em dano qualificado, mas a qualificadora não cria a forma culposa.",
+  "conhecimento": "CP, art. 18, parágrafo único, e art. 163, parágrafo único, III.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Teoria indiciária (ratio cognoscendi)",
+  "dificuldade": 5,
+  "raciocinio": "Excludente de ilicitude: o fato é típico, mas permitido.",
+  "enunciado": "Pela teoria da ratio cognoscendi, adotada majoritariamente, a tipicidade constitui indício de ilicitude, razão pela qual a prova de que o agente atuou em legítima defesa torna atípica a conduta praticada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa teoria, o fato típico se presume ilícito até que se prove o contrário. Provada a legítima defesa, cai a ilicitude, mas o fato continua típico. Quem diz que a excludente torna o fato atípico é a teoria dos elementos negativos do tipo, que não foi adotada no País.",
+  "pegadinha": "A primeira parte é correta, e a troca aparece só no efeito final.",
+  "conhecimento": "Ratio cognoscendi: fato típico é indício de fato ilícito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Concausa absolutamente independente",
+  "dificuldade": 5,
+  "raciocinio": "Tirou a conduta e o resultado continuou? Não há nexo: só tentativa.",
+  "enunciado": "Com intenção de matar, Ana ministra veneno a Bento, que, antes de a substância produzir efeito, morre em razão de disparo efetuado por terceiro, sem qualquer ajuste entre eles. Ana responderá por homicídio consumado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Faça o teste: retire a conduta de Ana e veja se a morte some. Não some, porque o tiro mataria do mesmo jeito. O disparo é causa absolutamente independente e quebra o nexo com o veneno. Ana responde pelo que fez com intenção de matar: tentativa de homicídio. Quem atirou responde pela morte.",
+  "pegadinha": "O veneno já estava no corpo, e isso dá a impressão de que Ana causou a morte.",
+  "conhecimento": "CP, art. 13, caput: causa é a ação ou omissão sem a qual o resultado não teria ocorrido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Concausa preexistente relativamente independente",
+  "dificuldade": 5,
+  "raciocinio": "Relativamente independente: preexistente ou ao mesmo tempo, responde pelo resultado.",
+  "enunciado": "Com intenção de matar, o agente fere vítima que sabe ser hemofílica, e ela morre em razão da hemorragia agravada por essa condição. Há homicídio consumado, ainda que o ferimento, em pessoa saudável, não fosse letal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A hemofilia já existia, mas só matou porque houve a facada. É causa preexistente relativamente independente, e ela não quebra o nexo causal. Como o agente queria matar e conhecia a doença, responde pelo homicídio consumado. Apenas a causa posterior que, por si só, produz o resultado afasta a imputação.",
+  "pegadinha": "O ferimento não letal em pessoa saudável faz pensar em tentativa.",
+  "conhecimento": "CP, art. 13, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Resultado",
+  "subassunto": "Crime formal e exaurimento",
+  "dificuldade": 5,
+  "raciocinio": "Exaurimento não consuma o crime, mas pode pesar na pena.",
+  "enunciado": "Na extorsão mediante sequestro, o pagamento do resgate é dispensável à consumação, que se dá com a privação da liberdade da vítima, mas pode ser considerado pelo juiz na fixação da pena-base.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime é formal: basta privar a pessoa da liberdade com o fim de obter vantagem (CP, art. 159). O recebimento do resgate vem depois e se chama exaurimento. Ele não muda o crime, mas pode pesar como consequência do crime no art. 59 do CP, na primeira fase da pena.",
+  "pegadinha": "Achar que o exaurimento, por vir depois da consumação, não tem nenhum efeito.",
+  "conhecimento": "CP, arts. 159 e 59.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Omissão",
+  "subassunto": "Omissão própria e imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Garantidor responde pelo resultado. Pessoa comum responde pela omissão.",
+  "enunciado": "Quem, sem vínculo com a vítima nem participação na criação do perigo, deixa de socorrê-la, podendo fazê-lo sem risco pessoal, responde por omissão de socorro com a pena triplicada, e não por homicídio, caso sobrevenha a morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Só responde pelo resultado quem tinha o dever especial de impedi-lo, o garantidor do art. 13, § 2º, do CP. A pessoa comum tem apenas o dever geral de socorrer. Ela comete o crime do art. 135. Se da omissão resulta morte, a pena é triplicada, mas o crime continua o mesmo.",
+  "pegadinha": "A morte da vítima leva a pensar em homicídio por omissão.",
+  "conhecimento": "CP, art. 13, § 2º, e art. 135, parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Imputação objetiva e diminuição do risco",
+  "dificuldade": 5,
+  "raciocinio": "Diminuiu o risco? O resultado não é imputado: fato atípico.",
+  "enunciado": "De acordo com a teoria da imputação objetiva, quem empurra o pedestre para livrá-lo de atropelamento iminente, causando-lhe escoriações, pratica lesão corporal típica, cuja ilicitude é afastada pelo estado de necessidade de terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para essa teoria, só se imputa o resultado a quem cria ou aumenta um risco proibido. Quem empurra o pedestre fez o contrário: diminuiu o risco. Assim, a lesão nem é atribuída a ele, e o fato é atípico. Não se chega a discutir a ilicitude.",
+  "pegadinha": "O estado de necessidade parece encaixar bem, mas a teoria resolve o caso antes, na tipicidade.",
+  "conhecimento": "Imputação objetiva: criação ou aumento de risco proibido que se realiza no resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-03-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Tipicidade conglobante",
+  "dificuldade": 5,
+  "raciocinio": "Conglobante: atípico. Visão tradicional: típico, mas lícito.",
+  "enunciado": "Segundo a teoria da tipicidade conglobante, o oficial de justiça que, munido de mandado, apreende bem do devedor pratica fato típico, cuja ilicitude é excluída pelo estrito cumprimento do dever legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa teoria olha o Direito como um conjunto. Se uma norma manda fazer, outra não pode proibir a mesma coisa. Para ela, a conduta imposta pela lei não contraria o ordenamento e já nasce atípica. A solução descrita no item é a da visão tradicional, que usa o art. 23, III, do CP.",
+  "pegadinha": "O item traz a resposta tradicional, que é correta em outra questão, e a atribui à teoria errada.",
+  "conhecimento": "Tipicidade conglobante: tipicidade legal + antinormatividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Permanente e instantâneo de efeitos permanentes",
+  "dificuldade": 5,
+  "raciocinio": "O agente consegue fazer cessar? Permanente. Não consegue mais? Só efeito.",
+  "enunciado": "No crime permanente, a consumação se protrai no tempo por vontade do agente, o que autoriza a prisão em flagrante enquanto não cessar, ao passo que, no instantâneo de efeitos permanentes, só as consequências perduram, independentemente dessa vontade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No sequestro, o crime continua acontecendo enquanto a vítima está presa, e o autor pode encerrá-lo quando quiser. Por isso, cabe flagrante a qualquer momento (CPP, art. 303). No homicídio, a consumação ocorre em um instante. O efeito dura para sempre, mas o crime já acabou.",
+  "pegadinha": "O que dura no tempo: a consumação ou só o efeito dela?",
+  "conhecimento": "CPP, art. 303; crime permanente e crime instantâneo de efeitos permanentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime de mão própria",
+  "dificuldade": 5,
+  "raciocinio": "Mão própria: sem autor mediato, mas com partícipe.",
+  "enunciado": "Os crimes de mão própria, como o falso testemunho, exigem atuação pessoal do agente e, por essa razão, não admitem autoria mediata nem participação de terceiro por induzimento ou instigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na mão própria, só a pessoa indicada na lei pode executar o crime. Por isso, ninguém o pratica usando outra pessoa como instrumento, e a autoria mediata é afastada. A participação, porém, é possível. Quem convence a testemunha a mentir não depõe no lugar dela, mas contribui para o crime.",
+  "pegadinha": "A impossibilidade de executar o crime por outra pessoa não impede de ajudar ou instigar.",
+  "conhecimento": "CP, arts. 29 e 342; crime de mão própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime próprio e comunicação da elementar",
+  "dificuldade": 5,
+  "raciocinio": "Condição pessoal é elementar, e o comparsa sabia dela? Então se comunica.",
+  "enunciado": "O particular que, ciente da condição funcional do comparsa, auxilia servidor a apropriar-se de bem recebido em razão do cargo responde por peculato, por se comunicar a circunstância pessoal que integra o tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O peculato é crime próprio: exige funcionário público como autor. Em regra, as condições pessoais não passam de um agente para o outro. A exceção está no art. 30 do CP: passam quando são elementares do crime. Ser funcionário é elementar do peculato e, como o particular sabia disso, responde pelo mesmo crime.",
+  "pegadinha": "Concluir que o particular responde só por apropriação indébita, por não ser servidor.",
+  "conhecimento": "CP, arts. 30 e 312.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime habitual",
+  "dificuldade": 5,
+  "raciocinio": "Habitual: sem repetição, não há crime.",
+  "enunciado": "O exercício ilegal da medicina, por ser crime habitual, consuma-se com a prática de um único ato privativo da profissão, desde que demonstrada a intenção do agente de reiterar a conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No crime habitual, um ato isolado não é crime. É a repetição que forma a conduta proibida e mostra o modo de vida do agente. A intenção de repetir não substitui a repetição real. Por isso, a doutrina majoritária também não admite tentativa nesse tipo de crime.",
+  "pegadinha": "A intenção de reiterar soa convincente, mas o que a lei pune é a reiteração.",
+  "conhecimento": "CP, art. 282; crime habitual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Tipo misto alternativo",
+  "dificuldade": 5,
+  "raciocinio": "Vários verbos, mesmo objeto, mesmo contexto: um crime só.",
+  "enunciado": "Quem adquire, transporta e guarda a mesma droga para fins de tráfico, em um só contexto, comete crime único, embora a lei descreva cada uma dessas condutas como suficiente para a consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 33 da Lei 11.343/2006 traz vários verbos. Basta um para haver crime. Se a pessoa realiza mais de um com a mesma droga e na mesma situação, não responde várias vezes: é o princípio da alternatividade. Seria diferente com drogas distintas, em momentos separados.",
+  "pegadinha": "Somar um crime para cada verbo praticado.",
+  "conhecimento": "Lei 11.343/2006, art. 33; crime de ação múltipla.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime progressivo e progressão criminosa",
+  "dificuldade": 5,
+  "raciocinio": "Queria o mais grave desde o início? Crime progressivo. Mudou de ideia? Progressão.",
+  "enunciado": "No crime progressivo, o agente pretende inicialmente o resultado menos grave e, depois de alcançá-lo, decide prosseguir para o mais grave, respondendo apenas por este, em razão do princípio da consunção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O item descreve a progressão criminosa, em que o plano muda no meio do caminho. No crime progressivo, o agente quer o resultado mais grave desde o começo e passa pelo menor porque é necessário, como ferir para matar. Nos dois casos, responde só pelo crime mais grave.",
+  "pegadinha": "O efeito final é igual nas duas figuras. O que muda é a vontade no começo.",
+  "conhecimento": "Crime progressivo e progressão criminosa; princípio da consunção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Menor potencial ofensivo",
+  "dificuldade": 5,
+  "raciocinio": "Vítima criança ou adolescente: fora da Lei 9.099, em qualquer contexto.",
+  "enunciado": "São de menor potencial ofensivo os crimes com pena máxima não superior a dois anos, cumulada ou não com multa, inclusive os praticados contra criança ou adolescente, salvo se cometidos em contexto de violência doméstica e familiar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de dois anos está correto (Lei 9.099/1995, art. 61). O erro está na parte final. Desde 2022, o ECA afasta a Lei 9.099 nos crimes cometidos contra criança e adolescente, seja qual for a pena (art. 226, § 1º). Não é preciso haver violência doméstica.",
+  "pegadinha": "A ressalva da violência doméstica lembra a Lei Maria da Penha, mas a regra do ECA é mais ampla.",
+  "conhecimento": "Lei 9.099/1995, art. 61; ECA, art. 226, § 1º; Lei 11.340/2006, art. 41.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Sujeitos do crime",
+  "subassunto": "Pessoa jurídica e crime ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Crime ambiental: a empresa pode responder sozinha.",
+  "enunciado": "A responsabilização penal da pessoa jurídica por crime ambiental prescinde da persecução simultânea da pessoa física que, em tese, teria agido em seu nome, conforme entendimento firmado pelo STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição prevê a punição penal da empresa por crime ambiental e não a condiciona à punição de uma pessoa física (art. 225, § 3º). Por isso, o STF abandonou a chamada dupla imputação. A empresa pode ser processada sozinha, mesmo que não se identifique o responsável interno.",
+  "pegadinha": "A tese antiga, que exigia processar as duas juntas, ainda aparece em provas.",
+  "conhecimento": "CF, art. 225, § 3º; Lei 9.605/1998, art. 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Objeto do crime",
+  "subassunto": "Objeto jurídico e objeto material",
+  "dificuldade": 5,
+  "raciocinio": "Bem protegido existe sempre. Alvo físico, nem sempre.",
+  "enunciado": "Todo crime possui objeto jurídico e objeto material, sendo este a pessoa ou a coisa sobre a qual recai a conduta, e aquele o bem ou interesse tutelado pela norma penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas definições estão corretas. O erro está em “todo crime possui” os dois. O objeto jurídico existe sempre, porque a norma sempre protege algum bem. O objeto material pode faltar, como no falso testemunho e no ato obsceno, em que a conduta não recai sobre pessoa ou coisa determinada.",
+  "pegadinha": "As definições certas distraem da afirmação errada no começo da frase.",
+  "conhecimento": "Objeto jurídico (bem protegido) e objeto material (alvo físico da conduta).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Perigo abstrato e porte de arma",
+  "dificuldade": 5,
+  "raciocinio": "Desmuniciada: crime. Totalmente inapta, com laudo: fato atípico.",
+  "enunciado": "O porte ilegal de arma de fogo é crime de perigo abstrato, razão pela qual se configura ainda que ela esteja desmuniciada, mas a conduta é atípica se a perícia atesta sua total ineficácia para efetuar disparos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No perigo abstrato, a lei já presume o risco. Não é preciso provar que alguém ficou em perigo, e a falta de munição não afasta o crime. Só que o objeto precisa ser uma arma. Se a perícia prova que ela não dispara de jeito nenhum, o meio é absolutamente ineficaz, e o fato é atípico. É o entendimento do STJ.",
+  "pegadinha": "Confundir arma sem munição, que é crime, com arma totalmente inapta, que não é.",
+  "conhecimento": "Lei 10.826/2003, art. 14; perigo abstrato; CP, art. 17.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos crimes",
+  "subassunto": "Crime plurissubjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Para contar o grupo, o que vale é o número de pessoas, não a idade delas.",
+  "enunciado": "Na associação criminosa, crime plurissubjetivo de condutas paralelas, a participação de adolescente é computada para atingir o número mínimo de integrantes e, além disso, constitui causa de aumento de pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 288 do CP exige três ou mais pessoas unidas com o mesmo fim. Por isso, é de concurso necessário, com condutas paralelas. O adolescente não responde penalmente, mas é contado no grupo. O parágrafo único ainda aumenta a pena até a metade quando participa criança ou adolescente.",
+  "pegadinha": "Achar que o inimputável não conta para o número mínimo.",
+  "conhecimento": "CP, art. 288, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x03-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Infração penal",
+  "subassunto": "Crime e contravenção",
+  "dificuldade": 5,
+  "raciocinio": "Contravenção: sem tentativa punível e sem extraterritorialidade.",
+  "enunciado": "A contravenção penal distingue-se do crime, entre outros aspectos, por não ser punível a tentativa e por admitir a aplicação da lei penal nacional a fatos ocorridos no exterior, nas mesmas hipóteses previstas para os crimes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A tentativa de contravenção realmente não é punida (Decreto-Lei 3.688/1941, art. 4º). Já a segunda parte inverte a regra. Para as contravenções, a lei nacional só vale para fatos praticados no território do País (art. 2º). A extraterritorialidade do art. 7º do CP alcança apenas crimes.",
+  "pegadinha": "A primeira diferença é verdadeira e dá confiança para aceitar a segunda.",
+  "conhecimento": "Decreto-Lei 3.688/1941, arts. 2º e 4º; CP, art. 7º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Conduta",
+  "subassunto": "Ato reflexo e ação em curto-circuito",
+  "dificuldade": 5,
+  "raciocinio": "Havia algum comando da vontade? Se havia, há conduta.",
+  "enunciado": "A lesão provocada por convulsão epiléptica imprevisível não decorre de conduta penalmente relevante, ao contrário da causada por quem, em explosão emocional repentina, golpeia outra pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na convulsão, o corpo se move sem nenhum comando da vontade: é ato reflexo, e não há conduta. Na explosão emocional, a reação é muito rápida, mas ainda existe vontade. A doutrina a chama de ação em curto-circuito, e ela é conduta. Lembre que a emoção não exclui a imputabilidade (CP, art. 28, I).",
+  "pegadinha": "Rapidez não é falta de vontade.",
+  "conhecimento": "Ato reflexo exclui a conduta; ação em curto-circuito não exclui.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Adequação típica mediata",
+  "dificuldade": 5,
+  "raciocinio": "Precisou de um artigo da Parte Geral para encaixar? Adequação mediata.",
+  "enunciado": "A punição de quem empresta a arma ciente de que será usada em homicídio depende de norma de extensão da Parte Geral, porque a conduta do partícipe não se amolda diretamente à descrição do tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 121 do CP pune quem mata. Quem só empresta a arma não mata, e seu ato não se encaixa direto nesse artigo. A ligação é feita pelo art. 29, que pune quem concorre para o crime. Isso se chama adequação típica mediata. Na tentativa, a ponte é o art. 14, II. Na omissão do garantidor, é o art. 13, § 2º.",
+  "pegadinha": "Supor que o partícipe realiza o tipo penal por conta própria.",
+  "conhecimento": "CP, arts. 13, § 2º, 14, II, e 29 (normas de extensão).",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-penal-geral-x04-03",
   "materia": "penal",
   "aula": "penal-03",
@@ -5040,966 +6000,6 @@ export const FX_06: QuestaoCurso[] = [
   "explicacao": "Na locução “tinham que conferir”, a palavra “que” ocupa o lugar da preposição “de” (“tinham de conferir”), funcionando como preposição acidental. Se ela for apagada, a frase fica quebrada (“tinham conferir”), o que prova que não se trata de partícula de realce. A partícula expletiva só existe quando serve apenas para dar ênfase e pode sair sem estragar a estrutura.",
   "pegadinha": "Confundir o “que” usado como ponte obrigatória em “ter que” com um “que” de enfeite que pode ser retirado da frase.",
   "conhecimento": "Quando equivale a “a”, “de” ou “para” ligando termos, “que” é preposição acidental e não pode ser suprimido como partícula expletiva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-03",
-  "materia": "pt",
-  "aula": "pt-02",
-  "topico": "Funções do “que”",
-  "subassunto": "Substantivo e pronome interrogativo",
-  "dificuldade": 5,
-  "raciocinio": "Com determinante antes, “quê” vira substantivo tônico acentuado; em pergunta indireta equivalendo a “qual”, o “que” é pronome interrogativo.",
-  "enunciado": "Em “A versão apresentada pelo condutor tinha certo quê de improviso”, o vocábulo “quê” é um substantivo tônico, acentuado por vir acompanhado de determinante e equivaler a “alguma coisa”; já em “O chefe perguntou que rota a viatura seguiu na madrugada”, o vocábulo “que” funciona como pronome interrogativo em frase interrogativa indireta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na primeira frase, “quê” vem precedido pelo pronome “certo” (um determinante) e tem sentido de “alguma coisa”, tornando-se substantivo monossílabo tônico e exigindo acento circunflexo. Na segunda, mesmo sem ponto de interrogação, há uma pergunta embutida (“perguntou qual rota”), na qual “que” equivale a “qual” e atua como pronome interrogativo. Ambas as classificações correspondem exatamente à norma-padrão.",
-  "pegadinha": "Achar que “quê” só vira substantivo depois do artigo “um” ou pensar que pronome interrogativo só aparece com ponto de interrogação.",
-  "conhecimento": "Qualquer determinante substantiva e acentua “quê”, e o pronome interrogativo “que” (= “qual”) ocorre tanto em perguntas diretas quanto indiretas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-04",
-  "materia": "pt",
-  "aula": "pt-03",
-  "topico": "Funções do “que”",
-  "subassunto": "Conjunções coordenativas do “que”",
-  "dificuldade": 5,
-  "raciocinio": "Após ordem (imperativo), “que” igual a “porque” é coordenativa explicativa; entre verbos repetidos indicando soma ou insistência, “que” é coordenativa aditiva, e não integrante.",
-  "enunciado": "Nos períodos “Reduzam a velocidade na descida, que a pista está encharcada” e “O fiscal conferiu que conferiu os lacres, mas não achou irregularidade”, a palavra “que” classifica-se, respectivamente, como conjunção coordenativa explicativa e como conjunção subordinativa integrante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No primeiro período, o verbo no imperativo (“Reduzam”) traz uma orientação seguida de justificativa, então “que” equivale a “porque” ou “pois” e é conjunção coordenativa explicativa. No segundo período, porém, “que” liga o mesmo verbo repetido (“conferiu que conferiu”) para somar e reforçar a ação, funcionando como conjunção coordenativa aditiva. Não se trata de conjunção integrante, pois não dá para trocar a segunda parte por “isso”.",
-  "pegadinha": "Validar o item inteiro porque a primeira análise (explicativa) está exata, deixando passar a troca da coordenativa aditiva por subordinativa integrante.",
-  "conhecimento": "O “que” coordenativo pode ser explicativo (= “porque”) ou aditivo (somando ações em verbos repetidos), distinto do “que” integrante substituível por “isso”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Funções do “se”",
-  "subassunto": "Conjunção causal e conjunção concessiva",
-  "dificuldade": 5,
-  "raciocinio": "Teste a substituição do “se” por “já que” (motivo já confirmado) e por “embora” (obstáculo superado), lembrando que a conjunção “se” vai além da condição.",
-  "enunciado": "O vocábulo “se” não se restringe ao valor condicional quando atua como conjunção adverbial: em “Se o laudo já apontava falha nos freios, por que o caminhão seguiu viagem?”, apresenta valor causal, equivalente a “já que”; já em “Se exausto após o plantão noturno, o servidor concluiu a escolta”, assume valor concessivo, equivalente a “embora”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na primeira frase, a falha nos freios não é uma hipótese, mas um fato já dado que motiva a pergunta, por isso “se” equivale a “já que” e expressa causa. Na segunda frase, o cansaço era um obstáculo que não impediu o término da tarefa, de modo que “se” equivale a “embora” (concessão). Assim, a conjunção “se” pode ir além do sentido condicional tradicional.",
-  "pegadinha": "Reduzir toda conjunção adverbial “se” ao valor de condição e rejeitar os usos causal e concessivo menos comuns.",
-  "conhecimento": "Além de condicional, a conjunção “se” pode ser causal (= “já que”), concessiva (= “embora”) ou temporal (= “quando”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Funções do “se”",
-  "subassunto": "Partícula expletiva e parte integrante do verbo",
-  "dificuldade": 5,
-  "raciocinio": "Apague o “se” nas duas frases: com verbo intransitivo de realce a frase continua certa, mas com verbo essencialmente pronominal o pronome é obrigatório.",
-  "enunciado": "Nas orações “Passaram-se três dias desde a interdição da ponte” e “O perito absteve-se de emitir parecer sem a análise completa”, a partícula “se” desempenha a mesma função expletiva de realce, podendo ser suprimida em ambos os períodos sem prejuízo à correção gramatical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira frase, “passar” indica tempo decorrido e o “se” serve apenas para dar realce, podendo ser retirado sem erro (“Passaram três dias desde a interdição da ponte”). Já na segunda frase, “abster-se” é um verbo pronominal que exige o pronome para existir na conjugação, sendo o “se” parte integrante do verbo. Retirá-lo (“O perito absteve de emitir parecer”) torna a frase gramaticalmente incorreta.",
-  "pegadinha": "Estender a possibilidade de retirada da partícula expletiva ao pronome obrigatório de um verbo essencialmente pronominal.",
-  "conhecimento": "A partícula expletiva “se” pode ser suprimida sem prejuízo, enquanto a parte integrante do verbo pronominal é indispensável à conjugação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-07",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Funções do “se”",
-  "subassunto": "Pronome reflexivo como objeto indireto e pronome recíproco",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o verbo já tem objeto direto (o reflexivo vira objeto indireto, “a si mesmo”) e se a ação é trocada mutuamente entre dois sujeitos (recíproco).",
-  "enunciado": "Na oração “A servidora impôs-se metas rígidas durante a fiscalização”, o pronome reflexivo “se” exerce a função sintática de objeto indireto, pois o verbo já apresenta objeto direto explícito; já em “Os dois colegas elogiaram-se mutuamente após o encerramento da operação”, o “se” tem valor recíproco, indicando ação praticada e sofrida mutuamente pelos sujeitos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No primeiro exemplo, quem impõe, impõe algo (“metas rígidas”, objeto direto) a alguém (“a si mesma”, representado por “se”), motivo pelo qual o pronome reflexivo atua como objeto indireto. No segundo exemplo, um colega elogiou o outro e vice-versa, o que caracteriza o pronome recíproco, responsável por marcar essa troca mútua de ações entre os sujeitos.",
-  "pegadinha": "Presumir que o pronome reflexivo “se” exerce sempre a função de objeto direto, esquecendo o caso com verbo transitivo direto e indireto.",
-  "conhecimento": "O pronome reflexivo “se” pode ser objeto direto, objeto indireto ou sujeito de infinitivo, e assume valor recíproco quando os sujeitos trocam ações entre si.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Funções do “como”",
-  "subassunto": "Pronome relativo e função sintática",
-  "dificuldade": 5,
-  "raciocinio": "Quando “como” vem depois de “modo”, “maneira”, “jeito” ou “forma”, ele retoma esse substantivo como pronome relativo e exerce função de adjunto adverbial na oração adjetiva.",
-  "enunciado": "No período “A maneira como o motorista estacionou o caminhão bloqueou o acostamento”, o vocábulo “como” atua como pronome relativo, pois retoma o substantivo antecedente “maneira” e exerce, dentro da oração subordinada adjetiva, a função sintática de adjunto adverbial de modo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sempre que aparece retomando palavras como “modo”, “maneira”, “jeito” ou “forma”, o termo “como” funciona como pronome relativo, introduzindo uma oração adjetiva (“como o motorista estacionou o caminhão”). Dentro dessa oração, ele substitui a expressão “dessa maneira”, indicando o modo como o caminhão foi estacionado, ou seja, exercendo a função de adjunto adverbial de modo.",
-  "pegadinha": "Classificar “como” apenas como conjunção conformativa ou advérbio de modo sem notar que ele retoma o substantivo antecedente “maneira”.",
-  "conhecimento": "Retomando “modo”, “maneira”, “jeito” ou “forma”, o “como” é pronome relativo e desempenha função sintática de adjunto adverbial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Funções do “como”",
-  "subassunto": "Conjunção comparativa e conjunção conformativa",
-  "dificuldade": 5,
-  "raciocinio": "Observe a estrutura “tão... como”: ela cria comparação entre dois elementos, e não ideia de acordo ou conformidade substituível por “conforme”.",
-  "enunciado": "Na frase “Nenhum equipamento detecta falhas tão depressa como os sensores instalados naquele trecho”, o termo “como” é classificado como conjunção subordinativa conformativa, podendo ser substituído por “conforme” sem alteração do sentido original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A expressão “tão depressa como” coloca dois elementos lado a lado para compará-los em velocidade (nenhum equipamento e os sensores daquele trecho), com o verbo “detectam” subentendido no final. Por isso, “como” é conjunção subordinativa comparativa, e não conformativa. Trocar “como” por “conforme” destruiria a comparação e tornaria a frase incorreta.",
-  "pegadinha": "Confundir o valor comparativo de “como” com o valor conformativo (= “conforme”), dois dos usos mais cobrados dessa conjunção.",
-  "conhecimento": "Em correlações como “tão... como”, o “como” é conjunção comparativa e não admite substituição por “conforme”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-10",
-  "materia": "pt",
-  "aula": "pt-03",
-  "topico": "Funções do “como”",
-  "subassunto": "Preposição acidental",
-  "dificuldade": 5,
-  "raciocinio": "Se “como” equivale a “na qualidade de” ou “por” e introduz uma característica do sujeito sem iniciar nova oração verbal, classifica-se como preposição acidental.",
-  "enunciado": "Em “Maria atuou como coordenadora da equipe durante a operação na rodovia”, o vocábulo “como” funciona como preposição acidental equivalente a “na qualidade de”, introduzindo um termo com valor de predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na frase, não há comparação nem segunda oração com verbo: “como” significa “na qualidade de” ou “na condição de” (“Maria atuou na qualidade de coordenadora”). Nesse papel, ele é chamado de preposição acidental e liga o verbo ao termo “coordenadora da equipe”, que atribui uma função/estado ao sujeito “Maria” (predicativo do sujeito).",
-  "pegadinha": "Enxergar “como” sempre como conjunção comparativa ou advérbio de modo e desconhecer seu uso como preposição acidental.",
-  "conhecimento": "Com o sentido de “por”, “na qualidade de” ou “na condição de”, o “como” é preposição acidental e pode introduzir predicativo, aposto ou adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-11",
-  "materia": "pt",
-  "aula": "pt-03",
-  "topico": "Funções do “como”",
-  "subassunto": "Conjunção coordenativa aditiva",
-  "dificuldade": 5,
-  "raciocinio": "Na dupla correlativa “não só... como...”, o “como” soma termos com o valor de “e também” (conjunção aditiva), sem estabelecer comparação.",
-  "enunciado": "No período “A vistoria inspecionou não só os freios, como o sistema elétrico do veículo”, a palavra “como” atua como conjunção subordinativa comparativa, estabelecendo cotejo de igualdade entre os dois complementos verbais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A construção “não só... como...” serve para somar dois itens inspecionados (os freios e também o sistema elétrico), sem comparar um ao outro. Nesse contexto, “como” equivale a “e também” e classifica-se como conjunção coordenativa aditiva, e não subordinativa comparativa.",
-  "pegadinha": "Associar automaticamente o “como” entre dois substantivos à ideia de comparação, ignorando a correlação aditiva iniciada por “não só”.",
-  "conhecimento": "Em pares correlativos como “não só... como” e “tanto... como”, o vocábulo “como” atua como conjunção aditiva (= “e também”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-07-12",
-  "materia": "pt",
-  "aula": "pt-02",
-  "topico": "Funções do “como”",
-  "subassunto": "Advérbio de intensidade e substantivo",
-  "dificuldade": 5,
-  "raciocinio": "Antes de adjetivo em exclamação, “como” vale “quão” (advérbio de intensidade); já precedido de artigo (“o como”), muda de classe e vira substantivo.",
-  "enunciado": "Em “Como ficou perigosa a travessia depois da chuva!” e “A chefia exigiu que a equipe explicasse o como daquela interdição repentina”, a palavra “como” mantém em ambos os casos a classe de advérbio, expressando intensidade na primeira frase e modo na segunda.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira frase, “como” intensifica o adjetivo “perigosa” e equivale a “quão” ou “quanto”, classificando-se realmente como advérbio de intensidade. Na segunda frase, porém, a presença do artigo “o” antes de “como” (“o como daquela interdição”) transforma a palavra em substantivo, que funciona como núcleo do objeto direto, deixando de ser advérbio.",
-  "pegadinha": "Acertar o valor de intensidade na primeira frase e achar que “o como” continua advérbio de modo apenas por lembrar a ideia de maneira.",
-  "conhecimento": "Precedido de determinante (como artigo), o vocábulo “como” passa à classe de substantivo, deixando de ser advérbio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Período composto",
-  "subassunto": "Coordenação, subordinação e período misto",
-  "dificuldade": 5,
-  "raciocinio": "Identificar todas as orações e verificar se alguma depende sintaticamente de outra antes de classificar o período.",
-  "enunciado": "No período “A viatura parou no acostamento quando a neblina fechou a pista, mas o condutor manteve o alerta ligado”, há três orações organizadas em um período composto exclusivamente por coordenação, porque todas apresentam verbos flexionados e sentido completo quando lidas em sequência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O período tem mesmo três orações, organizadas em torno dos verbos “parou”, “fechou” e “manteve”, mas nem todas são independentes entre si. A oração “quando a neblina fechou a pista” depende sintaticamente da primeira, marcando o tempo da ação, o que a torna subordinada. Como o período reúne uma oração subordinada e outra ligada por coordenação (“mas o condutor manteve o alerta ligado”), trata-se de um período composto misto, e não exclusivamente coordenado.",
-  "pegadinha": "A presença da conjunção coordenativa “mas” e de três verbos flexionados leva a ignorar a oração subordinada temporal no meio do período.",
-  "conhecimento": "Período composto misto combina orações coordenadas (independentes) e subordinadas (dependentes sintaticamente de outra).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicação verbal",
-  "subassunto": "Verbo intransitivo com predicativo formando predicado verbo-nominal",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o verbo indica ação física ou estado antes de classificá-lo como de ligação ou intransitivo.",
-  "enunciado": "Na frase “O inspetor andou apressado pelo pátio durante a vistoria”, o verbo “andou” indica deslocamento físico, atuando como intransitivo, razão pela qual o predicado da oração é verbo-nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O verbo “andar” só funciona como verbo de ligação quando expressa estado, como em “ele anda cansado”. Na frase apresentada, “andou pelo pátio” mostra a ação concreta de caminhar, sendo portanto um verbo intransitivo com sentido completo. Como o termo “apressado” atribui uma característica ao sujeito durante essa ação, o predicado reúne um núcleo verbal e um núcleo nominal, formando um predicado verbo-nominal.",
-  "pegadinha": "Muitos memorizam “andar” como verbo de ligação fixo e classificam o predicado automaticamente como nominal sem observar o sentido de movimento.",
-  "conhecimento": "Verbos como “andar”, “ficar” e “continuar” só são de ligação quando indicam estado; quando expressam ação acompanhada de predicativo, formam predicado verbo-nominal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complementos verbais",
-  "subassunto": "Substituição de objeto direto e objeto indireto por pronomes pessoais",
-  "dificuldade": 5,
-  "raciocinio": "Separar o complemento sem preposição (objeto direto) do complemento com preposição (objeto indireto) para conferir qual deles foi trocado pelo pronome.",
-  "enunciado": "Em “O chefe comunicou o novo roteiro aos motoristas”, a substituição do objeto direto pelo pronome oblíquo adequado produz a estrutura “O chefe comunicou-lhes o novo roteiro”, mantendo-se a função sintática original do termo substituído.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No período, quem comunica algo a alguém usa dois complementos: “o novo roteiro” (sem preposição, objeto direto) e “aos motoristas” (com preposição, objeto indireto). Na reescrita “O chefe comunicou-lhes o novo roteiro”, a frase está bem construída, porém o pronome “lhes” substituiu o objeto indireto (“aos motoristas”), e não o objeto direto. Para trocar o objeto direto, o pronome adequado seria “o”, resultando em “O chefe comunicou-o aos motoristas”.",
-  "pegadinha": "A reescrita proposta está gramaticalmente certa, o que distrai da troca falsa de rótulo entre objeto direto e objeto indireto.",
-  "conhecimento": "O pronome “lhe(s)” substitui objeto indireto, enquanto os pronomes “o, a, lo, la, no, na” exercem função de objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Colocação dos termos na oração",
-  "subassunto": "Ordem indireta com predicativo anteposto ao sujeito",
-  "dificuldade": 5,
-  "raciocinio": "Reorganizar a frase na ordem direta (sujeito + verbo + predicativo) para confirmar a função de cada termo e o tipo de predicado.",
-  "enunciado": "A frase “Ficou impecável a sinalização da rodovia após o reparo” está estruturada em ordem indireta, com o predicativo do sujeito anteposto ao sujeito, sem que essa inversão altere a classificação do predicado como nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na ordem direta, a frase ficaria “A sinalização da rodovia ficou impecável após o reparo”, seguindo a sequência sujeito, verbo e predicativo. Ao colocar “Ficou impecável” antes do sujeito “a sinalização da rodovia”, o período assume a ordem indireta ou inversa. Essa mudança de posição não muda o papel sintático dos termos: “ficou” segue como verbo de ligação de estado e “impecável” como predicativo do sujeito, mantendo o predicado nominal.",
-  "pegadinha": "A inversão do sujeito e a presença do adjunto adverbial “após o reparo” levam a duvidar se o predicado continua sendo nominal.",
-  "conhecimento": "A inversão da ordem direta não altera a função sintática dos termos nem a classificação do predicado nominal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto",
-  "subassunto": "Diferença entre aposto resumidor e aposto distributivo",
-  "dificuldade": 5,
-  "raciocinio": "Observar se o pronome condensa toda a lista em uma palavra (resumidor) ou retoma cada termo separadamente (distributivo).",
-  "enunciado": "Em “Cones, coletes e lanternas, tudo foi conferido antes da saída da equipe”, o termo “tudo” funciona como aposto distributivo, pois retoma separadamente cada elemento citado anteriormente por meio de pronome.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A palavra “tudo” não separa nem reparte os itens listados antes dela; ao contrário, ela reúne “cones, coletes e lanternas” em um único pronome indefinido. Esse papel de condensar uma sequência anterior caracteriza o aposto resumidor ou recapitulativo, que exige pontuação antes do pronome. O aposto distributivo, por sua vez, retoma elementos separadamente com demonstrativos como “este” e “aquele”.",
-  "pegadinha": "O enunciado usa a ideia verdadeira de retomada por pronome para trocar o nome técnico de aposto resumidor pelo de aposto distributivo.",
-  "conhecimento": "O aposto resumidor condensa uma sequência com pronomes indefinidos como “tudo”, “nada” ou “nenhum”; o distributivo separa os termos retomados com demonstrativos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto",
-  "subassunto": "Aposto oracional sem conjunção integrante",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o trecho explicativo após os dois-pontos contém verbo, independentemente de começar ou não pela conjunção “que”.",
-  "enunciado": "No período “O protocolo exige uma única providência: isolar imediatamente a área do sinistro”, o trecho após os dois-pontos constitui aposto oracional, classificação que se mantém mesmo com a ausência da conjunção integrante “que”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O segmento “isolar imediatamente a área do sinistro” esclarece exatamente qual é a “única providência” mencionada antes dos dois-pontos, cumprindo a função de aposto. Como há um verbo em seu interior (“isolar”), esse aposto forma uma oração e recebe o nome de aposto oracional. Embora costume aparecer com a conjunção integrante “que”, ele também pode vir sem conectivo, com o verbo no infinitivo.",
-  "pegadinha": "Associar aposto oracional apenas às construções introduzidas pela conjunção “que” leva a descartar a forma sem conectivo no infinitivo.",
-  "conhecimento": "O aposto oracional possui verbo em sua estrutura e pode ocorrer com a conjunção integrante “que” ou sem conectivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações subordinadas adjetivas",
-  "subassunto": "Oração adjetiva reduzida de particípio e preposição antes de pronome relativo",
-  "dificuldade": 5,
-  "raciocinio": "Checar se o particípio pode ser desenvolvido em “que foram...” e conferir qual verbo exige a preposição antes do pronome relativo.",
-  "enunciado": "No período “Os veículos apreendidos no pátio pertencem a condutores com cujas justificativas a perícia não concordou”, há duas orações subordinadas adjetivas: a primeira está na forma reduzida de particípio e a segunda exige a preposição “com” antes do pronome relativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O trecho “apreendidos no pátio” restringe o sentido de “veículos” e equivale a “que foram apreendidos no pátio”, configurando uma oração subordinada adjetiva reduzida de particípio. Já “com cujas justificativas a perícia não concordou” qualifica “condutores” e constitui uma segunda oração adjetiva, agora desenvolvida. Nela, a preposição “com” é obrigatória antes do pronome relativo “cujas” porque quem concorda ou não concorda sempre concorda com algo.",
-  "pegadinha": "A ausência de pronome relativo na primeira oração e a preposição deslocada antes de “cujas” na segunda escondem que ambas são subordinadas adjetivas.",
-  "conhecimento": "As orações adjetivas podem aparecer em forma reduzida (como de particípio) ou desenvolvida, e exigem preposição antes do pronome relativo quando o verbo subordinado a pede.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações subordinadas substantivas",
-  "subassunto": "Oração subordinada substantiva agente da passiva versus completiva nominal",
-  "dificuldade": 5,
-  "raciocinio": "Identificar se a oração principal está na voz passiva e se a oração subordinada indica quem praticou a ação verbal.",
-  "enunciado": "No período “O laudo pericial foi contestado por quem presenciou a colisão”, a oração “por quem presenciou a colisão” classifica-se como subordinada substantiva completiva nominal, uma vez que completa, por meio de preposição, o sentido do adjetivo “contestado”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na oração principal, “foi contestado” não traz um adjetivo isolado, mas uma locução verbal na voz passiva, em que o laudo sofre a ação de ser contestado. A oração “por quem presenciou a colisão”, iniciada pela preposição “por” seguida de pronome indefinido, mostra quem praticou essa ação. Por isso, ela exerce a função de agente da passiva da oração principal, e não de complemento nominal.",
-  "pegadinha": "O particípio “contestado” lembra um adjetivo e a preposição “por” induz a classificar a oração seguinte como completiva nominal.",
-  "conhecimento": "Existe a classificação de oração subordinada substantiva agente da passiva, introduzida por pronomes indefinidos como “quem”, “quantos” ou “qualquer” precedidos de “por” ou “de”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações subordinadas substantivas reduzidas",
-  "subassunto": "Restrição das substantivas reduzidas ao infinitivo versus adjetiva de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que orações substantivas reduzidas ocorrem somente no infinitivo e verificar a que termo a oração de gerúndio se refere.",
-  "enunciado": "Na frase “A equipe encontrou o veículo circulando sem placas na rodovia”, a oração “circulando sem placas na rodovia” classifica-se como subordinada substantiva objetiva direta reduzida de gerúndio, pois completa diretamente o sentido do verbo “encontrou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As orações subordinadas substantivas só podem aparecer reduzidas na forma de infinitivo, nunca de gerúndio nem de particípio. Na frase dada, o objeto direto do verbo “encontrou” é o substantivo “o veículo”, e o trecho “circulando sem placas na rodovia” caracteriza esse veículo, equivalendo a “que circulava sem placas na rodovia”. Trata-se, portanto, de uma oração subordinada adjetiva reduzida de gerúndio, e não de uma substantiva.",
-  "pegadinha": "Como a oração de gerúndio vem logo após o objeto direto de um verbo transitivo direto, parece fazer parte de uma substantiva objetiva direta.",
-  "conhecimento": "Orações subordinadas substantivas reduzidas só admitem verbo no infinitivo; orações reduzidas de gerúndio ligadas a um substantivo classificam-se como adjetivas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais e coordenadas",
-  "subassunto": "Distinção entre oração coordenada explicativa e subordinada adverbial causal",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a segunda oração justifica uma ordem/conselho (explicativa) ou indica a causa real de um acontecimento (causal).",
-  "enunciado": "Em “Reduza a velocidade, porque a pista está molhada”, a segunda oração é coordenada explicativa, ao passo que em “O veículo derrapou porque a pista estava molhada”, a segunda oração é subordinada adverbial causal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No primeiro período, o verbo no imperativo (“Reduza”) expressa uma orientação, e a oração seguinte apenas explica o motivo pelo qual essa ordem está sendo dada, formando uma coordenada explicativa. No segundo período, a pista molhada é a causa real que provocou o fato de o veículo derrapar, tanto que a frase pode ser invertida com “como” (“Como a pista estava molhada, o veículo derrapou”). Assim, o mesmo conectivo “porque” introduz uma explicativa no primeiro caso e uma causal no segundo.",
-  "pegadinha": "Ver a mesma conjunção “porque” e a mesma oração “a pista está/estava molhada” induz a achar que ambas têm a mesma classificação sintática.",
-  "conhecimento": "A conjunção “porque” introduz oração coordenada explicativa quando justifica uma ordem ou afirmação, e subordinada adverbial causal quando aponta a causa efetiva de um fato.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações subordinadas adverbiais",
-  "subassunto": "Distinção entre oração adverbial final e consecutiva",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar objetivo ou propósito (“para que”, “a fim de que”) de consequência efetiva ligada a uma intensidade (“tão... que”, “tanto... que”).",
-  "enunciado": "No período “A barreira foi instalada no quilômetro vinte para que os motoristas reduzissem a marcha antes da ponte”, a oração introduzida por “para que” classifica-se como subordinada adverbial consecutiva, por expressar o resultado pretendido com a instalação da barreira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O trecho introduzido por “para que” indica o objetivo ou a intenção da instalação da barreira, e não um efeito já produzido por intensidade na oração principal. Quando uma oração exprime propósito ou finalidade, classifica-se como subordinada adverbial final, marcada por conectivos como “para que” e “a fim de que”. A oração consecutiva, diferente disso, expressa uma consequência real, geralmente ligada a termos intensificadores como “tão... que” ou “tanto... que”.",
-  "pegadinha": "Usar a expressão “resultado pretendido” tenta mascarar a ideia de finalidade como se fosse consequência.",
-  "conhecimento": "Orações adverbiais finais exprimem objetivo ou propósito (“para que”, “a fim de que”), enquanto consecutivas indicam efeito ou resultado decorrente da oração principal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-08-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações subordinadas adverbiais reduzidas",
-  "subassunto": "Oração adverbial temporal reduzida de particípio e desenvolvimento",
-  "dificuldade": 5,
-  "raciocinio": "Checar a forma nominal do verbo (particípio), o valor semântico dado pelo tempo do verbo principal e a equivalência na forma desenvolvida.",
-  "enunciado": "No período “Concluída a vistoria da carga, o agente liberou o caminhão para seguir viagem”, a oração “Concluída a vistoria da carga” é subordinada adverbial temporal reduzida de particípio e pode ser desenvolvida como “Assim que a vistoria da carga foi concluída”, mantendo-se a correção gramatical e o sentido original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A oração “Concluída a vistoria da carga” não tem conjunção e traz o verbo no particípio (“concluída”), caracterizando uma oração reduzida de particípio. Como o verbo principal está no passado (“liberou”), ela indica o momento em que a liberação aconteceu, exercendo valor temporal. Ao desenvolvê-la com a conjunção temporal “Assim que” e o verbo flexionado “foi concluída”, o período permanece gramaticalmente correto e preserva o sentido de tempo.",
-  "pegadinha": "Confundir o particípio com simples adjetivo ou suspeitar que a oração reduzida tenha valor condicional em vez de temporal.",
-  "conhecimento": "Orações subordinadas adverbiais reduzidas de particípio não trazem conjunção e podem ser desenvolvidas com conectivo subordinativo e verbo flexionado equivalente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-01",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Uso da vírgula",
-  "subassunto": "Proibição de vírgula entre o núcleo verbal passivo e o agente da passiva",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o termo isolado por vírgulas é o agente da passiva ligado diretamente ao verbo na voz passiva.",
-  "enunciado": "Na frase “O relatório técnico de vistoria foi assinado, pelo chefe da equipe de fiscalização, após o encerramento do plantão”, as vírgulas que isolam o trecho “pelo chefe da equipe de fiscalização” são facultativas, pois esse segmento acrescenta informação acessória à oração na voz passiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na voz passiva, o termo que indica quem praticou a ação (o agente da passiva) liga-se diretamente ao verbo composto por auxiliar e particípio. Em “foi assinado pelo chefe da equipe de fiscalização”, não se pode separar o núcleo verbal “foi assinado” do agente “pelo chefe da equipe de fiscalização” por vírgula. Por isso, o emprego das vírgulas nesse trecho não é facultativo, mas sim proibido pela norma-padrão.",
-  "pegadinha": "Cercar o agente da passiva com duas vírgulas para fazê-lo parecer um termo intercalado ou acessório.",
-  "conhecimento": "Não se emprega vírgula entre o núcleo verbal passivo e o agente da passiva na ordem direta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-02",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Uso da vírgula",
-  "subassunto": "Predicativo anteposto com verbo significativo versus verbo de ligação",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o verbo é de ação (exige vírgula após o predicativo anteposto) ou de ligação (proíbe vírgula entre predicativo e sujeito).",
-  "enunciado": "Enquanto na construção “Exaustos, os agentes concluíram o balanço da operação” a vírgula isola adequadamente o predicativo de valor explicativo anteposto, na frase “Exaustos os agentes permaneciam” a ausência de vírgula após o adjetivo inicial está correta, pois não se separa o sujeito do predicativo na presença de verbo de ligação, mesmo deslocado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O predicativo é a característica atribuída ao sujeito. Quando o verbo indica uma ação (“concluíram”) e essa característica vem deslocada para o início da frase com valor explicativo, a vírgula é obrigatória. Já quando o verbo apenas liga o sujeito à sua característica (“permaneciam”, verbo de ligação), a vírgula não deve ser usada para separá-los, ainda que a ordem esteja invertida.",
-  "pegadinha": "Achar que todo adjetivo deslocado para o começo da frase exige vírgula, esquecendo a exceção do verbo de ligação.",
-  "conhecimento": "Isola-se por vírgula o predicativo explicativo anteposto com verbo significativo, mas não se separa sujeito e predicativo quando há verbo de ligação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-03",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Uso da vírgula",
-  "subassunto": "Oração reduzida adverbial de particípio e polissíndeto em coordenadas aditivas",
-  "dificuldade": 5,
-  "raciocinio": "Identificar o valor adverbial da oração reduzida anteposta e a repetição enfática da conjunção “e” (polissíndeto).",
-  "enunciado": "No período “Encerrada a vistoria noturna, o servidor conferiu os lacres, e registrou as ocorrências, e encaminhou o boletim à chefia”, a primeira vírgula separa uma oração reduzida de particípio equivalente a uma adverbial, e as duas seguintes justificam-se pelo polissíndeto entre orações coordenadas aditivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A expressão “Encerrada a vistoria noturna” equivale a “Quando a vistoria noturna foi encerrada”, sendo uma oração reduzida de particípio com sentido de tempo (valor adverbial), por isso vem separada por vírgula. Em seguida, a conjunção “e” aparece repetida de propósito para dar ênfase à sequência de ações, recurso chamado polissíndeto. Embora em regra não se ponha vírgula antes do “e” com o mesmo sujeito, o polissíndeto autoriza e justifica essas vírgulas.",
-  "pegadinha": "Aplicar mecanicamente a ideia de que nunca há vírgula antes de “e” quando o sujeito é o mesmo.",
-  "conhecimento": "Usa-se vírgula para separar orações reduzidas de valor adverbial e elementos coordenados ligados por polissíndeto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-04",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Uso da vírgula",
-  "subassunto": "Topônimo em datas e proibição entre substantivo e complemento nominal",
-  "dificuldade": 5,
-  "raciocinio": "Checar as duas partes da frase: a regra de datas está certa, mas nunca se separa o substantivo do seu complemento nominal.",
-  "enunciado": "Em cabeçalhos de documentos oficiais, a vírgula que separa o topônimo da data completa obedece à norma-padrão; porém, em períodos declarativos comuns, também é adequado empregar vírgula simples entre um substantivo extenso e o complemento nominal que o especifica, a fim de evitar ambiguidade na leitura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nas datas, realmente se emprega vírgula para separar o nome do lugar (topônimo) da indicação do dia, mês e ano. O erro está na segunda parte, pois a vírgula não pode separar um substantivo do seu complemento nominal nem do seu adjunto adnominal, já que eles formam um bloco sintático indivisível. A admissão excepcional de vírgula por extensão aplica-se ao sujeito extenso em relação ao predicado, e não entre nome e complemento.",
-  "pegadinha": "Misturar uma regra verdadeira (topônimo em datas) com a extensão indevida da exceção do sujeito extenso para o complemento nominal.",
-  "conhecimento": "Separa-se o topônimo da data por vírgula, mas é proibido separar por vírgula o substantivo de seu complemento nominal ou adjunto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-05",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Ponto e vírgula",
-  "subassunto": "Orações coordenadas com vírgulas internas, “pois” conclusivo deslocado e ênfase",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar o valor conclusivo de “pois” após o verbo e os casos de emprego do ponto e vírgula entre orações coordenadas.",
-  "enunciado": "No período “A pista, segundo o laudo pericial, oferece risco iminente; deve a equipe, pois, interditar o trecho de imediato”, o ponto e vírgula separa adequadamente orações coordenadas com vírgulas internas e conectivo conclusivo deslocado, sinal que também pode preceder conjunção adversativa explícita por motivo de ênfase.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A primeira oração já contém vírgulas internas para isolar “segundo o laudo pericial”, e a segunda traz o conectivo “pois” deslocado para depois do verbo e entre vírgulas, o que lhe confere sentido de conclusão (equivalente a “portanto”). Nesse cenário, o ponto e vírgula organiza a pausa maior entre as orações coordenadas com clareza. Além disso, esse sinal também pode ser usado antes de uma conjunção explícita, como “mas”, quando o autor quer dar ênfase ao contraste.",
-  "pegadinha": "Achar que o ponto e vírgula só serve para orações sem conjunção ou confundir “pois” conclusivo com explicativo.",
-  "conhecimento": "O ponto e vírgula separa orações coordenadas com vírgulas internas ou conectivo conclusivo/adversativo deslocado, e pode preceder conjunção explícita para ênfase.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-06",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Dois-pontos",
-  "subassunto": "Usos dos dois-pontos e emprego de letra maiúscula após o sinal",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quando a letra inicial depois dos dois-pontos deve ser maiúscula (não é obrigatória em apositivas nem em resumos comuns).",
-  "enunciado": "Os dois-pontos servem tanto para marcar a invocação em correspondências quanto para introduzir enumerações após expressões como “por exemplo” e “a saber”; todavia, sempre que antecedem uma oração subordinada substantiva apositiva ou um resumo do que foi dito, a norma-padrão exige que a primeira palavra seguinte leve inicial maiúscula.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Realmente se usam dois-pontos após a saudação de uma carta ou ofício e depois de expressões explicativas como “por exemplo” e “a saber”. Contudo, não é obrigatório usar letra maiúscula depois deles em orações apositivas ou resumos comuns. A inicial maiúscula após dois-pontos só ocorre quando a palavra já exige maiúscula (nomes próprios, siglas, lugares), no início de citações ou após expressões de aviso como “nota:” e “obs.:”.",
-  "pegadinha": "Generalizar com “sempre” a exigência de letra maiúscula após os dois-pontos.",
-  "conhecimento": "Após dois-pontos, usa-se inicial maiúscula apenas em nomes próprios, siglas, citações ou expressões de adendo, e não em apositivas ou resumos comuns.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-07",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Reticências",
-  "subassunto": "Funções expressivas e supressão de trechos em citações e textos legais",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o item reúne corretamente os empregos expressivos (hesitação, suspense, interrupção) e o emprego de supressão textual das reticências.",
-  "enunciado": "Além de assinalar hesitação, suspense ou interrupção do pensamento na fala de um interlocutor, as reticências desempenham função documental quando, normalmente entre parênteses, indicam a supressão de trechos no interior de citações ou de dispositivos legais transcritos parcialmente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As reticências não servem apenas para mostrar emoção, dúvida ou corte no raciocínio durante uma conversa. Elas também são muito usadas para avisar o leitor de que uma parte de um texto original ou de um artigo de lei foi retirada da citação, caso em que costumam aparecer dentro de parênteses.",
-  "pegadinha": "Achar que reticências só têm papel literário ou expressivo, ignorando seu uso para marcar trechos suprimidos em leis e citações.",
-  "conhecimento": "As reticências indicam interrupção de pensamento, hesitação ou suspense, bem como partes suprimidas em citações e textos legais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-08",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Aspas",
-  "subassunto": "Posição do ponto final quando a frase não começa por aspas",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir frase que começa e termina entre aspas (ponto dentro) de frase que não começa por aspas (ponto final fora).",
-  "enunciado": "Quando um período declarativo não começa por aspas, mas se encerra com uma citação entre aspas — como em O chefe declarou: “A fiscalização seguirá até o amanhecer” —, o ponto final deve ficar obrigatoriamente dentro das aspas de fechamento, regra idêntica à aplicada quando a frase inteira começa e termina entre aspas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A posição do ponto final depende de onde as aspas começam. Se a frase inteira abre e fecha com aspas, o ponto final fica dentro delas. Quando a frase começa fora das aspas e só termina com uma citação declarativa, o ponto final deve ser colocado do lado de fora das aspas de fechamento, encerrando o período completo.",
-  "pegadinha": "Igualar as duas situações e exigir ponto final dentro das aspas quando o período começou fora delas.",
-  "conhecimento": "Se a frase não começa por aspas, o ponto final fica fora das aspas de fechamento; só fica dentro quando a frase começa e termina entre aspas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-09",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Aspas",
-  "subassunto": "Aspas simples dentro de aspas duplas e posição do ponto de interrogação",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o recurso das aspas simples em destaque interno e a posição externa do ponto de interrogação quando não integra a citação.",
-  "enunciado": "Quando uma citação colocada entre aspas duplas contém um termo que também precisa ser realçado, empregam-se aspas simples nesse termo interno; além disso, se um ponto de interrogação pertencer à frase externa e não ao trecho citado, esse sinal deve ser grafado depois das aspas de fechamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para destacar uma palavra ou conceito dentro de um texto que já está entre aspas duplas, usam-se aspas simples para evitar confusão visual. Quanto ao ponto de interrogação (assim como exclamação e reticências), ele só fica dentro das aspas quando faz parte da própria frase citada; se a pergunta pertence a quem está citando, o sinal vem depois das aspas.",
-  "pegadinha": "Pensar que qualquer sinal de pontuação final deve sempre ser puxado para dentro das aspas.",
-  "conhecimento": "Usam-se aspas simples no interior de aspas duplas, e sinais como a interrogação ficam fora das aspas quando pertencem à frase externa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-10",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Parênteses e travessão",
-  "subassunto": "Usos dos parênteses e repetição do travessão nos verbos dicendi em diálogos",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar os usos dos parênteses (teatro e bibliografia) e a obrigatoriedade do segundo travessão quando a fala da personagem continua após o narrador.",
-  "enunciado": "Nos textos narrativos e técnicos, embora os parênteses sejam adequados para indicar marcações cênicas no teatro e dados bibliográficos em citações, o travessão que introduz a intervenção do narrador com verbo dicendi no meio da fala de uma personagem não deve ser repetido ao término dessa intervenção, ainda que a fala da personagem prossiga logo depois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os parênteses realmente servem para indicar ações de cena em peças de teatro e referências bibliográficas (autor, obra, ano e página), além de destacar comentários. No entanto, quando o narrador interrompe a fala de uma personagem com um verbo que indica fala (como “disse” ou “perguntou”) e a fala continua depois, o travessão deve ser repetido ao final da intervenção do narrador para marcar a retomada da fala.",
-  "pegadinha": "Combinar duas informações corretas sobre parênteses com a negação da regra de repetição do travessão no diálogo.",
-  "conhecimento": "Em diálogos, o travessão repete-se antes do verbo dicendi e ao final da intervenção do narrador sempre que a fala da personagem prossegue.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-11",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Ponto e ponto de interrogação",
-  "subassunto": "Ponto continuativo, abreviaturas, recurso estilístico e interrogativa indireta",
-  "dificuldade": 5,
-  "raciocinio": "Verificar as funções do ponto e lembrar que o ponto de interrogação não se emprega em frases interrogativas indiretas.",
-  "enunciado": "Enquanto o ponto, além de encerrar abreviaturas, funciona como ponto continuativo ao fechar um período seguido de outro no mesmo parágrafo — podendo atuar como recurso estilístico antes de conectivos como “Contudo” —, o ponto de interrogação é exigido tanto nas interrogativas diretas quanto nas indiretas, como em “O inspetor perguntou quando a rodovia seria liberada?”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ponto realmente fecha abreviaturas, atua como ponto continuativo quando o texto segue no mesmo parágrafo e pode ser usado por estilo antes de palavras como “Contudo”. Porém, o ponto de interrogação só se emprega em perguntas diretas (como “Quando a rodovia será liberada?”). Quando a pergunta é apenas relatada dentro de uma frase declarativa (interrogativa indireta), o período termina com ponto final, e não com interrogação.",
-  "pegadinha": "Colocar ponto de interrogação numa frase com verbo de pergunta (“perguntou”) que, na verdade, é uma interrogativa indireta.",
-  "conhecimento": "O ponto de interrogação aplica-se apenas a frases interrogativas diretas; as interrogativas indiretas encerram-se com ponto final.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-09-12",
-  "materia": "pt",
-  "aula": "pt-09",
-  "topico": "Ponto de exclamação e orações intercaladas",
-  "subassunto": "Vocativo enfático, interjeição e estatuto sintático das orações intercaladas",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a exclamação substitui a vírgula em vocativo enfático e se orações intercaladas são justapostas sem função sintática externa.",
-  "enunciado": "O ponto de exclamação pode substituir a vírgula em vocativos enfáticos e acompanhar interjeições; já as orações intercaladas, que inserem comentário de valor como ressalva, desejo ou permissão, são justapostas, em regra sem função sintática externa, e admitem isolamento por vírgulas, travessões, parênteses ou colchetes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando chamamos alguém com forte ênfase emocional (vocativo enfático, como em “Companheiros!”), o ponto de exclamação pode substituir a vírgula, além de ser o sinal típico das interjeições. Já as orações intercaladas entram no meio da frase para trazer um comentário paralelo (como um pedido de licença, uma desculpa ou um desejo), não têm papel sintático em relação às outras orações na maioria dos casos e podem ser separadas por vírgulas, travessões, parênteses ou colchetes.",
-  "pegadinha": "Achar que orações intercaladas sempre exercem função sintática subordinada ou que só podem ser separadas por vírgulas.",
-  "conhecimento": "A exclamação isola vocativos enfáticos e interjeições; orações intercaladas são justapostas, em regra sem função sintática externa, isoladas por vírgulas, travessões, parênteses ou colchetes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-01",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância nominal",
-  "subassunto": "Adjetivo “possível” em expressões superlativas e flexão de “dado” e “visto”",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se “dado/visto” concorda com o substantivo e se “possível” acompanha o número do artigo em “o mais” (singular) ou “os/as mais” (plural).",
-  "enunciado": "Na frase “Dadas as inconsistências apuradas na vistoria, a coordenação expediu orientações o mais claras possíveis”, a concordância nominal das palavras “Dadas” e “possíveis” atende integralmente à norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A palavra “Dadas” está bem empregada, pois funciona como adjetivo e concorda em gênero e número com o substantivo feminino plural “inconsistências”. Já o adjetivo “possível” deve permanecer no singular quando acompanha expressões com artigo no singular, como “o mais”, “o melhor” ou “o maior”. Para ficar no plural (“possíveis”), o artigo antes de “mais” também precisaria estar no plural (“as mais claras possíveis”). Assim, a forma adequada na frase seria “o mais claras possível”.",
-  "pegadinha": "O plural em “orientações” e “claras” induz a flexionar “possíveis”, escondendo o artigo singular “o” na expressão “o mais”.",
-  "conhecimento": "“Dado” e “visto” concordam com o substantivo a que se referem, enquanto “possível” acompanha o número do artigo em “o mais... possível” ou “os/as mais... possíveis”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-02",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância nominal",
-  "subassunto": "Flexão de “tal qual” e invariabilidade de “somenos”",
-  "dificuldade": 5,
-  "raciocinio": "Em “tal qual”, “tal” concorda com o termo anterior e “qual” com o posterior; já “somenos” nunca varia em gênero ou número.",
-  "enunciado": "Na frase “O novo regulamento de fiscalização não era tal quais as normas antigas, marcadas por exigências somenos”, tanto a concordância assimétrica de “tal quais” quanto a forma invariável de “somenos” respeitam a norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na locução “tal qual” com valor predicativo, cada termo concorda com o elemento a que se refere: “tal” fica no singular para acompanhar “O novo regulamento”, e “quais” vai ao plural para concordar com “as normas antigas”. Já o termo “somenos”, que significa de menor importância ou valor, é invariável, exatamente como “menos”, não recebendo marca de plural mesmo ao lado de “exigências”. Portanto, os dois empregos seguem a norma-padrão.",
-  "pegadinha": "A forma “tal quais” parece estranha por combinar singular e plural, e “somenos” ao lado de um substantivo plural faz muitos acharem que falta flexão.",
-  "conhecimento": "Em “tal qual”, “tal” concorda com o referente anterior e “qual” com o posterior; “somenos” e “menos” são sempre invariáveis.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-03",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância nominal",
-  "subassunto": "Numerais cardinais por ordinais e substantivos após numerais terminados em “um”",
-  "dificuldade": 5,
-  "raciocinio": "Cardinais usados como ordinais não variam em textos comuns, mas substantivos após numerais compostos terminados em “um” ou “uma” vão preferencialmente ao plural.",
-  "enunciado": "Na redação não jurídica, o numeral cardinal empregado com valor de ordinal após o substantivo permanece invariável, como em “página um” e “seção trinta e dois”; todavia, quando um numeral composto terminado em “um” antecede o substantivo, a norma-padrão exige o nome no singular, como em “vinte e um dia”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte segue a gramática: fora da linguagem jurídica (em que se usa “a folhas vinte e duas”), o cardinal empregado no lugar do ordinal fica sem flexão, como em “página um” e “seção trinta e dois”. O problema está na segunda metade da afirmação. Quando o substantivo vem depois de um numeral composto terminado em “um” ou “uma”, a preferência atual da norma-padrão é colocar o nome no plural, como em “vinte e um dias” ou “trinta e uma horas”, e não exigir o singular.",
-  "pegadinha": "A presença da palavra “um” logo antes do substantivo faz o candidato achar que o nome precisa ficar no singular por atração.",
-  "conhecimento": "Cardinais usados como ordinais não flexionam fora da linguagem jurídica, e substantivos precedidos de numeral composto terminado em “um/uma” vão preferencialmente ao plural.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-04",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Sujeito composto com núcleos sinônimos ou em gradação",
-  "dificuldade": 5,
-  "raciocinio": "Embora a regra geral do sujeito composto anteposto seja o plural, admite-se o singular quando seus núcleos são sinônimos ou formam gradação.",
-  "enunciado": "Na frase “A calma, a serenidade e a tranquilidade da equipe orientava o atendimento na rodovia”, o verbo no singular contraria a norma-padrão, pois o sujeito composto anteposto ao verbo impõe, sem exceção, a concordância no plural.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em regra, o sujeito composto que vem antes do verbo leva o verbo ao plural, mas existem exceções previstas na gramática. Quando os núcleos do sujeito são palavras sinônimas ou quase sinônimas — como “calma”, “serenidade” e “tranquilidade” — ou quando formam uma gradação, o verbo pode concordar apenas com o núcleo mais próximo, ficando no singular, ou ir para o plural. Portanto, tanto “orientava” quanto “orientavam” são formas aceitas pela norma-padrão.",
-  "pegadinha": "A expressão absoluta “sem exceção” esconde os casos em que o sujeito composto anteposto admite o verbo no singular, como núcleos sinônimos ou em gradação.",
-  "conhecimento": "Com sujeito composto formado por termos sinônimos ou em gradação, ou ainda quando posposto ao verbo, a concordância pode ser feita com o núcleo mais próximo ou com a totalidade dos núcleos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-05",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Sujeito resumitivo, “um e outro” e “nem um, nem outro”",
-  "dificuldade": 5,
-  "raciocinio": "Sujeito resumitivo (“tudo”, “nada”, “ninguém”) e “nem um, nem outro” exigem singular; já “um e outro” pede substantivo no singular e admite verbo no singular ou no plural.",
-  "enunciado": "Enquanto nas frases “Sinais, barreiras e viaturas, nada impediu a fuga” e “Nem um, nem outro condutor assumiu a infração” o verbo deve ficar no singular, na construção “Um e outro relatório apontam falhas no trecho” o substantivo mantém-se no singular, mas o verbo pode ir ao singular ou ao plural.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando uma lista de termos é resumida por palavras como “tudo”, “nada” ou “ninguém”, forma-se o sujeito resumitivo, que exige o verbo no singular (“nada impediu”). A mesma obrigatoriedade do singular vale para as locuções “um ou outro” e “nem um, nem outro” (“assumiu”). Já a expressão “um e outro” deixa o substantivo seguinte no singular (“relatório”), mas permite que o verbo fique tanto no singular (“aponta”) quanto no plural (“apontam”).",
-  "pegadinha": "É comum confundir “um e outro” (que admite verbo no plural) com “nem um, nem outro” (que exige singular) ou achar que o substantivo após “um e outro” precisa ir ao plural.",
-  "conhecimento": "Sujeito resumitivo e as locuções “um ou outro” e “nem um, nem outro” exigem verbo no singular; “um e outro” pede substantivo no singular e verbo no singular ou no plural.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-06",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Sujeito oracional e exceção de ideias de contraste",
-  "dificuldade": 5,
-  "raciocinio": "O sujeito oracional leva o verbo ao singular em regra, mas exige o plural quando dois sujeitos oracionais exprimem ideias opostas ou de contraste.",
-  "enunciado": "No período “Agir com impulsividade e decidir com prudência são posturas inconciliáveis na fiscalização”, a substituição da forma verbal “são” por “é” é obrigatória pela norma-padrão, já que o sujeito formado por orações impõe o verbo no singular em todos os contextos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em geral, quando o sujeito é uma oração — ou mesmo duas orações de ideias próximas —, o verbo principal fica na terceira pessoa do singular. Contudo, há uma exceção importante: se os sujeitos oracionais exprimirem ideias de contraste ou oposição, como “agir com impulsividade” e “decidir com prudência”, o verbo deve ser empregado no plural. Por isso, a forma “são” está plenamente adequada, e não há obrigação de trocá-la por “é”.",
-  "pegadinha": "Quem decora apenas a regra geral do sujeito oracional no singular cai na generalização “em todos os contextos” e esquece a exceção das ideias contrastantes.",
-  "conhecimento": "O sujeito oracional leva o verbo ao singular em regra, mas exige o plural quando composto por orações que expressam ideias de contraste.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-07",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Títulos de obras e nomes próprios no plural",
-  "dificuldade": 5,
-  "raciocinio": "Com artigo no plural o verbo vai ao plural, mas sem artigo vai ao singular; em títulos de obras com o verbo “ser” e predicativo no singular, admite-se também o singular.",
-  "enunciado": "Considerando uma obra fictícia intitulada “Os Relatos da Estrada”, a norma-padrão exige o plural em “Os Relatos da Estrada retratam a rotina das rodovias”, mas admite o singular tanto sem o artigo — “Relatos da Estrada retrata a rotina das rodovias” — quanto com o verbo “ser” seguido de predicativo no singular — “Os Relatos da Estrada é um livro marcante”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Com nomes próprios de lugar ou títulos de obras no plural, a concordância segue a presença do artigo: se houver artigo no plural antes do nome, o verbo vai ao plural (“Os Relatos da Estrada retratam”); se não houver artigo, o verbo fica no singular (“Relatos da Estrada retrata”). Entretanto, quando o título de uma obra é seguido do verbo “ser” e de um predicativo no singular (“um livro marcante”), a norma-padrão também aceita o verbo no singular, mesmo mantendo o artigo no plural.",
-  "pegadinha": "A presença do artigo plural “Os” em “Os Relatos da Estrada é um livro marcante” induz a marcar erro, esquecendo a exceção do verbo “ser” com predicativo no singular.",
-  "conhecimento": "Títulos de obras no plural concordam com a presença ou ausência do artigo plural, mas admitem verbo no singular quando ligados pelo verbo “ser” a um predicativo singular.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-08",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Pronomes de tratamento, “não só... mas também” e acento de plural em “manter” e “ter”",
-  "dificuldade": 5,
-  "raciocinio": "Pronomes de tratamento levam o verbo à 3ª pessoa conforme o número do pronome, e derivados de “ter” recebem circunflexo no plural (“mantêm”), não agudo (“mantém”).",
-  "enunciado": "Na frase “Vossas Senhorias mantém o plantão reforçado, pois não só a equipe da manhã, mas também os agentes da noite têm novas atribuições”, todas as formas verbais respeitam a concordância e a acentuação exigidas pela norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pronomes de tratamento exigem o verbo na terceira pessoa, mas concordando em número com o pronome: “Vossa Senhoria” pede singular e “Vossas Senhorias” pede plural. Como “manter” tem a mesma pronúncia na terceira pessoa do singular e do plural, a diferença aparece no acento gráfico: “mantém” (acento agudo) marca singular, enquanto “mantêm” (acento circunflexo) marca plural. Na segunda parte, a locução “não só... mas também” leva corretamente o verbo ao plural com circunflexo (“têm”), mas o erro em “Vossas Senhorias mantém” invalida a frase.",
-  "pegadinha": "Como “mantém” e “mantêm” têm a mesma pronúncia e “têm” está certo no fim da frase, o erro no acento agudo de singular passa despercebido.",
-  "conhecimento": "Pronomes de tratamento no plural exigem verbo na 3ª pessoa do plural, e verbos como “ter” e “manter” diferenciam singular e plural pelo acento gráfico (“tem/têm”, “mantém/mantêm”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-09",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Expressões “um dos... que” e “mais de um” com reciprocidade",
-  "dificuldade": 5,
-  "raciocinio": "“Um dos + plural + que” aceita singular ou plural; já “mais de um” fica no singular em regra, mas exige plural quando expressa ação recíproca.",
-  "enunciado": "No período “Aquele trecho foi um dos pontos que registrou aumento de autuações, e mais de um condutor se ofenderam mutuamente durante a abordagem”, tanto o singular em “registrou” quanto o plural em “ofenderam” atendem à norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na estrutura “um dos + substantivo no plural + que”, o verbo pode ficar tanto no singular quanto no plural, de modo que “um dos pontos que registrou” está adequado. Já com expressões numéricas aproximativas como “mais de”, o verbo costuma concordar com o numeral — deixando “mais de um” no singular —, mas vai ao plural quando indica ação recíproca, praticada uns contra os outros. Como “se ofenderam mutuamente” expressa reciprocidade, o plural “ofenderam” é exigido pela norma-padrão.",
-  "pegadinha": "As duas formas contrariam a intuição apressada, que espera plural após “pontos que” e singular após “mais de um”.",
-  "conhecimento": "“Um dos + plural + que” admite verbo no singular ou no plural, e “mais de um” exige verbo no plural quando exprime reciprocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-10",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Concordância com o verbo “parecer” seguido de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Na locução “parecer” + infinitivo com sujeito no plural, flexiona-se apenas “parecer” ou apenas o infinitivo, nunca os dois juntos.",
-  "enunciado": "Quando o verbo “parecer” acompanha outro verbo no infinitivo com sujeito no plural, a norma-padrão admite flexionar apenas o primeiro verbo, apenas o infinitivo ou ambos simultaneamente, estando corretas as formas “Os agentes pareciam conhecer o risco”, “Os agentes parece conhecerem o risco” e “Os agentes pareciam conhecerem o risco”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com o verbo “parecer” seguido de infinitivo, existem apenas duas possibilidades corretas de concordância quando o sujeito está no plural: flexionar o verbo “parecer” e deixar o infinitivo invariável (“Os agentes pareciam conhecer”) ou deixar “parecer” na terceira pessoa do singular e flexionar o infinitivo (“Os agentes parece conhecerem”). O que a norma-padrão não permite é flexionar os dois verbos ao mesmo tempo. Assim, a terceira construção (“pareciam conhecerem”) apresenta desvio de concordância.",
-  "pegadinha": "As duas primeiras frases estão rigorosamente corretas, induzindo o candidato a aceitar a terceira opção como se a flexão dupla também fosse facultativa.",
-  "conhecimento": "Com o verbo “parecer” seguido de infinitivo, flexiona-se ou “parecer” ou o infinitivo, jamais ambos simultaneamente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-11",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Verbos “bater”, “soar” e “dar” na indicação de horas",
-  "dificuldade": 5,
-  "raciocinio": "Sem sujeito expresso como relógio ou sinos, esses verbos concordam com o numeral das horas; quando há sujeito determinado, concordam com esse sujeito.",
-  "enunciado": "Na indicação de horas, os verbos “bater”, “soar” e “dar” concordam com o numeral quando não há outro sujeito expresso, mas passam a concordar com o sujeito determinado quando este aparece na oração; por isso, respeitam a norma-padrão tanto “Bateram duas horas no pátio” quanto “O relógio da guarita deu quatro horas” e “Os sinos soaram uma hora”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando indicam horas sem um sujeito específico como relógio, torre ou sino, os verbos “bater”, “soar” e “dar” concordam diretamente com o número de horas (“Bateram duas horas”). Porém, se houver um sujeito determinado praticando a ação de marcar o horário, o verbo abandona o numeral e concorda com esse sujeito. É por isso que ficam corretas as formas “O relógio da guarita deu quatro horas” (sujeito singular) e “Os sinos soaram uma hora” (sujeito plural).",
-  "pegadinha": "O contraste entre sujeito singular com hora no plural e sujeito plural com hora no singular confunde quem tenta concordar o verbo sempre com o numeral.",
-  "conhecimento": "Na indicação de horas, “bater”, “soar” e “dar” concordam com o numeral na ausência de outro sujeito, mas concordam com o sujeito determinado quando ele está expresso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-10-12",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância ideológica",
-  "subassunto": "Conceito de concordância ideológica (silepse) e tratamento pela gramática normativa",
-  "dificuldade": 5,
-  "raciocinio": "A concordância ideológica ajusta o verbo ao sentido do sujeito, e não à sua forma; é estudada na Estilística e vista como desvio pela gramática normativa.",
-  "enunciado": "Na frase “A equipe chegaram cedo ao posto para iniciar a operação”, verifica-se um caso de concordância ideológica, em que o verbo concorda com a ideia coletiva contida no sujeito, e não com sua forma no singular — recurso estudado na Estilística, mas considerado desvio pela gramática normativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na concordância gramatical comum, o verbo “chegar” deveria ficar no singular para acompanhar a forma do substantivo “A equipe” (“A equipe chegou”). Quando o falante coloca o verbo no plural pensando nos vários integrantes do grupo, ocorre a concordância ideológica (também chamada de silepse), feita com o sentido, e não com a forma da palavra. Esse fenômeno é objeto de estudo da Estilística, mas a gramática normativa o trata como desvio gramatical.",
-  "pegadinha": "Ver a frase “A equipe chegaram” com erro evidente leva o leitor a marcar Errado, sem notar que o enunciado classifica exatamente o fenômeno como desvio na gramática normativa.",
-  "conhecimento": "A concordância ideológica faz o ajuste com o sentido do termo, sendo estudada na Estilística e considerada desvio pela gramática normativa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-01",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência e contração de preposição",
-  "subassunto": "Proibição de contrair a preposição “de” com o sujeito do infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o artigo ou o pronome que vem depois da preposição “de” funciona como sujeito de um verbo seguinte; se for sujeito, não se faz a contração.",
-  "enunciado": "Na frase “A liberação da carga apreendida depende do fiscal assinar o termo de vistoria e dele arquivar o boletim”, o emprego das contrações “do” e “dele” respeita a norma-padrão de regência, pois o verbo “depender” exige a preposição “de” antes de seus complementos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na norma-padrão, não se deve juntar a preposição “de” com o artigo que começa o sujeito de um verbo nem com os pronomes “ele”, “ela”, “eles” e “elas” quando eles praticam a ação verbal. Na frase, “o fiscal” é quem vai assinar e “ele” é quem vai arquivar, logo ambos funcionam como sujeito. Assim, mesmo que o verbo “depender” exija a preposição “de”, o correto é escrever “de o fiscal assinar” e “de ele arquivar”.",
-  "pegadinha": "Usar a regência correta de “depender de” como distração para fazer o candidato aceitar a contração proibida antes do sujeito.",
-  "conhecimento": "Não se contrai a preposição “de” com artigo ou pronome pessoal reto que funcione como sujeito de verbo no infinitivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-02",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência e preposições",
-  "subassunto": "Emprego adequado de “entre” e “dentre”",
-  "dificuldade": 5,
-  "raciocinio": "Só use “dentre” quando o verbo pedir as preposições “de” e “entre” ao mesmo tempo, como “surgir”, “sair” ou “retirar”.",
-  "enunciado": "Considerando as normas de regência, o período “Surgira, dentre os motoristas abordados na barreira, uma testemunha que estava entre os ocupantes do ônibus” está gramaticalmente correto, pois “dentre” liga-se a verbo que admite as duas preposições, ao passo que “entre” dispensa a ideia de extração ou origem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A forma “dentre” junta as preposições “de” e “entre”, devendo ser empregada apenas com verbos que pedem essas duas ideias juntas, como “surgir”, “sair” e “retirar”. Na frase, a testemunha surgiu “de entre” os motoristas, o que justifica “dentre”. Já o verbo “estar” não pede a preposição “de”, exigindo apenas “entre os ocupantes”.",
-  "pegadinha": "Colocar “dentre” e “entre” no mesmo período com o sujeito depois do verbo para levar o candidato a achar que uma das formas está trocada.",
-  "conhecimento": "Emprega-se “dentre” apenas com verbos que exigem as preposições “de” e “entre” simultaneamente; nos demais casos, usa-se “entre”.",
   "origem": "inedita"
  }
 ];
