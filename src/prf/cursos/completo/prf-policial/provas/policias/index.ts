@@ -164,4 +164,58 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "pmpa23",
+    titulo: "PM-PA 2023",
+    subtitulo: "Praça · prova de 17/12/2023",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 0}, {"nome": "Conhecimentos específicos", "total": 34}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 10 questões, que ficaram fora: 1, 3, 13, 20, 35, 37, 54, 55, 57 e 58. Parte do caderno não está mais no site da banca, por isso faltam questões: 2, 4 a 12 e 14 a 19.",
+    pagina: "https://www.cebraspe.org.br/concursos/PM_PA_23_CFP",
+    carregar: () =>
+      import("./pmpa23").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pmpa23",
+            prova: "PM-PA 2023 — Praça",
+            banca: "Cebraspe",
+            aplicadaEm: "17/12/2023",
+            fonte: "Cebraspe — 2023 — PM-PA — Praça — prova de 17/12/2023",
+            cadernos: { comum: "PM_PA_23_CFP" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcro22ag",
+    titulo: "PC-RO 2022",
+    subtitulo: "Agente de Polícia · prova de 9/10/2022",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 0}, {"nome": "Conhecimentos específicos", "total": 62}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 6 questões, que ficaram fora: 2, 19, 39, 44, 80 e 93. As questões 31, 33, 42 e 43 dependem de figura e também ficaram fora. Parte do caderno não está mais no site da banca, por isso faltam questões: 1, 3 a 18 e 20 a 30.",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_RO_22",
+    carregar: () =>
+      import("./pcro22ag").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcro22ag",
+            prova: "PC-RO 2022 — Agente de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "09/10/2022",
+            fonte: "Cebraspe — 2022 — PC-RO — Agente de Polícia — prova de 9/10/2022",
+            cadernos: { comum: "PC_RO_22" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];
