@@ -303,6 +303,146 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-proc-04-1-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cautelares diversas, fiança e liberdade provisória",
+  "subassunto": "Cautelares reais e pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a medida prende ou impõe dever à pessoa, ou se bloqueia patrimônio.",
+  "enunciado": "O arresto de bens do acusado, decretado para garantir a futura reparação do dano à vítima, classifica-se como medida cautelar pessoal, pois restringe direitos do próprio acusado, assim como a prisão temporária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O arresto, ao lado do sequestro e da hipoteca legal, é medida cautelar real: recai sobre o patrimônio para assegurar a reparação do dano, o pagamento de multas ou a perda de bens. Cautelares pessoais, como as prisões e as medidas do art. 319, recaem sobre a pessoa, restringindo sua liberdade ou impondo deveres.",
+  "pegadinha": "Classificar pela pessoa atingida, e não pelo objeto sobre o qual a medida recai.",
+  "conhecimento": "Recai sobre bens: cautelar real. Recai sobre a pessoa: cautelar pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-04-1-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cautelares diversas, fiança e liberdade provisória",
+  "subassunto": "Liberdade negada pelo art. 310",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o preso se encaixa em uma das quatro situações do § 2º.",
+  "enunciado": "Preso em flagrante portando arma de fogo de uso restrito, o autuado, segundo o texto do art. 310, § 2º, do CPP, terá a liberdade provisória negada pelo juiz, com ou sem medidas cautelares, regra que a doutrina critica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 2º do art. 310 manda o juiz negar a liberdade provisória, com ou sem cautelares, se o agente for reincidente, integrar organização criminosa armada ou milícia, ou portar arma de fogo de uso restrito. A regra é criticada porque o STF já derrubou outras vedações automáticas de liberdade, como a que existia para o tráfico.",
+  "pegadinha": "Pensar que a lei prevê só a substituição por cautelares nesses casos.",
+  "conhecimento": "Art. 310, § 2º: reincidente, organização armada, milícia ou arma de uso restrito: liberdade negada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-04-1-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cautelares diversas, fiança e liberdade provisória",
+  "subassunto": "Subsidiariedade da preventiva",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a decisão aponta fatos do caso ou só repete a gravidade do tipo penal.",
+  "enunciado": "Ao decretar a preventiva, o juiz pode afirmar que a gravidade abstrata do crime torna presumivelmente insuficientes as cautelares diversas, sem precisar demonstrar, no caso concreto, por que cada uma delas não bastaria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A preventiva é subsidiária: só cabe quando nenhuma outra medida for suficiente (art. 282, § 6º). O juiz deve justificar, de forma individualizada e com base em elementos concretos, a insuficiência das medidas do art. 319. Fundamentação genérica ou baseada em presunções abstratas não é admitida.",
+  "pegadinha": "Aceitar a gravidade em abstrato do crime como motivo suficiente.",
+  "conhecimento": "Preventiva: último recurso, com justificativa concreta da insuficiência das demais cautelares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-04-1-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Cautelares diversas, fiança e liberdade provisória",
+  "subassunto": "Proibição de contato com corréu",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a lei nomeou quem é a pessoa ou só exigiu ligação com o fato.",
+  "enunciado": "A proibição de manter contato com pessoa determinada pode alcançar o corréu, e não apenas a vítima ou a testemunha, quando, por circunstâncias ligadas ao fato, o acusado deva permanecer distante dele para proteger a instrução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 319, III, do CPP fala em pessoa determinada, sem limitar a vítima ou testemunha. A medida impede qualquer comunicação com quem, por circunstâncias do fato, o acusado deva manter distância, o que inclui corréus, por exemplo para evitar combinação de versões. É comum em organização criminosa e coação de testemunhas.",
+  "pegadinha": "Restringir a medida à vítima, como nas protetivas de violência doméstica.",
+  "conhecimento": "Proibição de contato: qualquer pessoa determinada ligada ao fato, inclusive corréu.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-04-1-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Inquérito policial: conceito e características",
+  "subassunto": "Diligência que não pode ser negada",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a infração deixou vestígios.",
+  "enunciado": "Requerido pelo ofendido o exame de corpo de delito em lesão que deixou vestígios, o delegado não pode indeferi-lo, embora possa negar, de forma justificada, outras diligências pedidas pelo ofendido ou pelo indiciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inquérito é discricionário: o delegado escolhe as diligências e pode negar, fundamentadamente, os pedidos do ofendido ou do indiciado (art. 14). O exame de corpo de delito, porém, nunca pode ser negado quando a infração deixa vestígios (arts. 158 e 184). Essa é a exceção à discricionariedade.",
+  "pegadinha": "Achar que a discricionariedade do inquérito não tem exceção.",
+  "conhecimento": "Delegado pode negar diligências, menos o exame de corpo de delito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-04-1-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Inquérito policial: conceito e características",
+  "subassunto": "Oficiosidade e oficialidade",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a frase fala de quem dá início ou de quem conduz a investigação.",
+  "enunciado": "Pela oficialidade, o delegado deve instaurar o inquérito de ofício assim que souber de qualquer crime, inclusive o de ação privada, pois a investigação é sempre conduzida por órgão estatal, e não pelo ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A instauração de ofício é a oficiosidade, e vale para a ação pública incondicionada; na ação privada, o inquérito depende de requerimento de quem pode ajuizar a queixa. A oficialidade é outra ideia: a investigação é feita por órgão oficial do Estado, mesmo quando o crime é de ação privada.",
+  "pegadinha": "Trocar os dois princípios e estender a instauração de ofício à ação privada.",
+  "conhecimento": "Oficiosidade: instaura de ofício (ação pública incondicionada). Oficialidade: órgão oficial investiga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-04-1-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Audiência de custódia e cumprimento da prisão",
+  "subassunto": "Prisão perto da eleição",
+  "dificuldade": 5,
+  "raciocinio": "Conte os dias até a eleição e veja se a prisão está entre as exceções.",
+  "enunciado": "Três dias antes da eleição, não pode ser cumprido mandado de prisão preventiva contra eleitor, pois, nesse período, ele só é preso em flagrante, por sentença condenatória por crime inafiançável ou por desrespeito a salvo-conduto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 236 do Código Eleitoral protege o eleitor de cinco dias antes até 48 horas depois da eleição. Nesse intervalo, a prisão só ocorre em flagrante, por sentença condenatória por crime inafiançável ou por desrespeito a salvo-conduto. A preventiva não está entre as exceções e aguarda o fim do período.",
+  "pegadinha": "Pensar que a ordem judicial de preventiva sempre pode ser cumprida a qualquer tempo.",
+  "conhecimento": "Eleitor: de 5 dias antes a 48 horas depois da eleição, só flagrante, condenação por inafiançável ou salvo-conduto.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-proc-06-1-01",
   "materia": "proc",
   "aula": "proc-01",
@@ -800,6 +940,886 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Na ação pública, o art. 385 do CPP permite ao juiz condenar ainda que o MP peça absolvição. Na ação privada exclusiva, a regra é outra: deixar de formular pedido de condenação nas alegações finais gera perempção (art. 60, III), com extinção da punibilidade.",
   "pegadinha": "A comparação com a ação pública, correta na primeira parte, induz ao erro.",
   "conhecimento": "Ação privada: sem pedido de condenação nas alegações finais, há perempção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-01",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Congelamento de dados na internet",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se houve decisão judicial antes de mexer nos dados.",
+  "enunciado": "Segundo o STF, são nulas as provas obtidas a partir de dados de contas na internet preservados pelo provedor a pedido direto do Ministério Público, sem ordem judicial de quebra de sigilo e fora das hipóteses legais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em 2024, o STF entendeu que o congelamento de dados de contas na internet, solicitado diretamente pelo Ministério Público ao provedor, sem autorização judicial e fora das hipóteses legais, viola o sigilo e a intimidade. As provas obtidas a partir desse material foram declaradas nulas.",
+  "pegadinha": "A ideia de que só a entrega do conteúdo, e não sua preservação, exige ordem judicial.",
+  "conhecimento": "Dados de internet preservados a pedido direto do MP, sem ordem judicial: prova nula (STF, 2024).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-02",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Exceção da boa-fé",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as exceções que o art. 157 realmente traz.",
+  "enunciado": "A jurisprudência nacional admite a prova obtida por policiais que, de boa-fé, acreditavam agir com base em mandado depois anulado, aplicando a chamada exceção da boa-fé.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exceção da boa-fé, desenvolvida no direito estrangeiro, permite aproveitar a prova quando o agente acreditava agir conforme a lei. Os tribunais nacionais não a acolhem: as exceções aceitas são a ausência de nexo causal, a fonte independente e, para parte da doutrina, a descoberta inevitável.",
+  "pegadinha": "O nome técnico da teoria dá aparência de regra aceita.",
+  "conhecimento": "Boa-fé do agente não salva a prova ilícita no direito nacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-03",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Prova ilegítima",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a norma violada é material ou processual.",
+  "enunciado": "Diferentemente da prova ilícita, a prova ilegítima, que viola norma processual, segue o regime das nulidades, e, se a nulidade for relativa, pode ser aproveitada quando a parte não a impugna no momento oportuno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A prova ilegítima viola regra de direito processual e é tratada pelas nulidades. Na nulidade absoluta, a prova não se usa, embora os tribunais exijam demonstração de prejuízo. Na relativa, há preclusão se a parte não reclama a tempo, e o juiz não a reconhece de ofício.",
+  "pegadinha": "Tratar toda prova ilegal pelo mesmo regime de desentranhamento.",
+  "conhecimento": "Prova ilegítima: regime das nulidades; a relativa preclui sem impugnação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-04",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Ilicitude e trancamento da ação",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se sobram provas sem ligação com a ilícita.",
+  "enunciado": "Reconhecida a ilicitude da interceptação telefônica que deu início à investigação, a ação penal deve ser trancada, ainda que existam outras provas válidas e autônomas sobre a autoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, o reconhecimento de uma prova ilícita não leva, por si só, ao trancamento da ação penal. A prova ilícita e as dela derivadas saem dos autos, mas o processo segue se houver outras provas válidas, sem nexo causal com a ilícita, capazes de sustentar a acusação.",
+  "pegadinha": "A origem ilícita da investigação parece contaminar tudo.",
+  "conhecimento": "Prova ilícita sai dos autos; a ação continua se houver provas autônomas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-05",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Encontro fortuito de provas",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a diligência original era lícita.",
+  "enunciado": "Na interceptação telefônica autorizada para apurar tráfico de drogas, a descoberta casual de crime de corrupção praticado por outra pessoa pode fundamentar a investigação desse novo fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a serendipidade, ou encontro fortuito de provas. Se a diligência original é lícita, a prova de outro fato ou de outra pessoa achada por acaso não é ilícita e pode fundamentar decisões sobre o fato descoberto, como a abertura de nova investigação.",
+  "pegadinha": "Achar que a autorização judicial limita o uso da prova ao crime investigado.",
+  "conhecimento": "Serendipidade: prova achada por acaso em diligência lícita pode ser usada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-06",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Natureza da prova derivada",
+  "dificuldade": 5,
+  "raciocinio": "Localize o vício: está na prova de origem, não na derivada.",
+  "enunciado": "A prova derivada da ilícita é, em si mesma, obtida de modo regular, e sua inadmissibilidade decorre apenas do nexo causal com a prova ilícita originária, que a contamina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na teoria dos frutos da árvore envenenada, a prova derivada não tem vício próprio: ela só existe porque a ilícita lhe abriu o caminho. Por isso, desfeito o nexo causal entre uma e outra, ou havendo fonte independente, a derivada pode ser aproveitada.",
+  "pegadinha": "Pensar que a derivada também foi obtida por meio ilegal.",
+  "conhecimento": "Prova derivada: lícita em si, contaminada pelo nexo causal com a ilícita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-07",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas ilícitas",
+  "subassunto": "Compartilhamento de dados fiscais",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a tese: integral, formal e sigiloso.",
+  "enunciado": "Para o STF, o compartilhamento com o Ministério Público, sem autorização judicial, de dados bancários e fiscais obtidos pelo órgão de fiscalização tributária torna a prova ilícita se for feito na íntegra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No Tema 990, o STF declarou constitucional o compartilhamento com o Ministério Público e a polícia, sem prévia autorização judicial, da íntegra do procedimento fiscalizatório e dos relatórios de inteligência financeira. Exige-se comunicação por canal formal, com garantia de sigilo e controle posterior.",
+  "pegadinha": "A proteção do sigilo bancário faz supor que só dados resumidos podem ser repassados.",
+  "conhecimento": "Tema 990 do STF: compartilhamento integral, sem ordem judicial, por canal formal e com sigilo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-08",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Busca e apreensão",
+  "subassunto": "Mandado genérico",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o mandado identifica o imóvel alvo.",
+  "enunciado": "É nulo o mandado de busca domiciliar genérico, que autoriza vasculhar todas as casas de uma comunidade, pois a ordem deve indicar, o mais precisamente possível, a casa e o nome do morador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 243, I, do CPP exige que o mandado indique, o mais precisamente possível, a casa da diligência e o nome do proprietário ou morador. O mandado coletivo, que libera buscas em áreas inteiras, não individualiza o alvo e viola a inviolabilidade do domicílio, segundo os tribunais superiores.",
+  "pegadinha": "A urgência da operação policial parece justificar ordem genérica.",
+  "conhecimento": "Mandado de busca precisa individualizar a casa e o morador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-09",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Busca e apreensão",
+  "subassunto": "Documento em poder do defensor",
+  "dificuldade": 5,
+  "raciocinio": "Procure a ressalva do corpo de delito.",
+  "enunciado": "É vedada, em qualquer hipótese, a apreensão de documento que esteja em poder do defensor do acusado, ainda que o documento constitua o próprio corpo de delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 243, § 2º, do CPP proíbe a apreensão de documento em poder do defensor do acusado, salvo quando constituir elemento do corpo de delito. A proteção resguarda a defesa, mas não transforma o advogado em esconderijo para a prova material do crime.",
+  "pegadinha": "A expressão em qualquer hipótese apaga a exceção legal.",
+  "conhecimento": "Documento com o defensor: não se apreende, salvo se for corpo de delito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-10",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Busca e apreensão",
+  "subassunto": "Busca pessoal no curso da domiciliar",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as três hipóteses do art. 244.",
+  "enunciado": "A busca pessoal dispensa mandado quando determinada no curso de busca domiciliar, como a revista do morador encontrado no imóvel durante o cumprimento da ordem judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 244 do CPP dispensa mandado para a busca pessoal em três situações: no caso de prisão, quando houver fundada suspeita de posse de arma proibida ou de objetos que constituam corpo de delito, e quando a medida for determinada no curso de busca domiciliar.",
+  "pegadinha": "Supor que o mandado para a casa não alcança as pessoas que estão nela.",
+  "conhecimento": "Busca pessoal sem mandado: prisão, fundada suspeita ou no curso de busca domiciliar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-11",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Busca e apreensão",
+  "subassunto": "Recusa do morador",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o mandado já autoriza vencer a resistência.",
+  "enunciado": "Durante o dia, se o morador se recusa a abrir a porta depois da leitura do mandado, os executores devem pedir ao juiz nova autorização para arrombá-la e forçar a entrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 245, § 2º, do CPP, em caso de desobediência do morador, a porta será arrombada e a entrada forçada, sem necessidade de nova ordem. Se o morador continuar resistindo, admite-se o uso de força contra coisas no interior da casa para descobrir o que se procura (§ 3º).",
+  "pegadinha": "Pensar que o arrombamento exige ordem judicial específica.",
+  "conhecimento": "Desobediência do morador: arromba-se a porta com o próprio mandado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-12",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Busca e apreensão",
+  "subassunto": "Moradores ausentes",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a figura do vizinho no § 4º do art. 245.",
+  "enunciado": "Ausentes os moradores, a busca domiciliar autorizada por mandado não pode ser realizada durante o dia, devendo ser adiada até que alguém possa acompanhar a diligência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 245, § 4º, do CPP permite a busca na ausência dos moradores, com arrombamento e uso de força contra coisas, se necessário. Nesse caso, deve ser intimado a assistir à diligência qualquer vizinho, se houver e estiver presente. Ao final, lavra-se auto circunstanciado com duas testemunhas.",
+  "pegadinha": "A proteção do domicílio faz supor que a presença do morador é indispensável.",
+  "conhecimento": "Casa vazia: a busca prossegue, com vizinho intimado para acompanhar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-13",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório, confissão e acareação",
+  "subassunto": "Entrevista com o defensor",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o direito vale em toda modalidade de interrogatório.",
+  "enunciado": "Em qualquer modalidade de interrogatório, o réu tem direito a entrevista prévia e reservada com seu defensor; na videoconferência, garante-se ainda canal telefônico reservado entre o defensor do presídio e o advogado da sala de audiência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 185, § 5º, do CPP assegura ao réu, em qualquer modalidade de interrogatório, o direito de entrevista prévia e reservada com o defensor. Na videoconferência, garante-se também o acesso a canais telefônicos reservados para comunicação entre o defensor que está no presídio e o advogado presente na sala de audiência.",
+  "pegadinha": "Achar que a videoconferência dispensa o contato reservado com a defesa.",
+  "conhecimento": "Entrevista prévia e reservada em qualquer interrogatório; na videoconferência, canal reservado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-14",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório, confissão e acareação",
+  "subassunto": "Silêncio e qualificação",
+  "dificuldade": 5,
+  "raciocinio": "Separe as duas partes do interrogatório.",
+  "enunciado": "O direito ao silêncio alcança todas as perguntas do interrogatório, inclusive as da primeira parte, sobre a qualificação do acusado, que pode deixar de informar nome e dados pessoais sem consequência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O interrogatório tem duas partes: sobre a pessoa do acusado e sobre os fatos. Para a doutrina majoritária, o silêncio protege as respostas sobre os fatos imputados, mas não a qualificação. Recusar dados de identidade pode gerar consequência legal, e mentir sobre eles pode configurar crime.",
+  "pegadinha": "A amplitude do direito ao silêncio parece abranger todo o ato.",
+  "conhecimento": "Silêncio: cobre os fatos, não a qualificação do acusado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-15",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório, confissão e acareação",
+  "subassunto": "Intimação da videoconferência",
+  "dificuldade": 5,
+  "raciocinio": "Grave o número do § 3º do art. 185: dez dias.",
+  "enunciado": "O interrogatório por videoconferência depende de decisão fundamentada, e as partes devem ser intimadas dessa decisão com dez dias de antecedência da realização do ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 185, § 2º, do CPP permite a videoconferência de forma excepcional, por decisão fundamentada, em hipóteses como risco à segurança pública ou relevante dificuldade de comparecimento. O § 3º determina que as partes sejam intimadas da decisão com 10 dias de antecedência.",
+  "pegadinha": "Confundir esse prazo com outros prazos curtos do processo.",
+  "conhecimento": "Videoconferência: decisão fundamentada e intimação das partes com 10 dias de antecedência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-16",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório, confissão e acareação",
+  "subassunto": "Acareação entre ofendidos",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o art. 229 inclui expressamente os ofendidos.",
+  "enunciado": "A acareação é admitida entre acusados, entre testemunhas e entre acusado e testemunha, mas não entre as pessoas ofendidas, cujas declarações não podem ser confrontadas entre si.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 229 do CPP admite a acareação entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas, sempre que divergirem em declarações sobre fatos ou circunstâncias relevantes.",
+  "pegadinha": "A lista correta do início faz parecer que a enumeração está completa.",
+  "conhecimento": "Acareação cabe também entre ofendidos e entre ofendido e acusado ou testemunha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-17",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Arguição de suspeição",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o caso está entre os de proibição ou dispensa legal.",
+  "enunciado": "Arguida a suspeição da testemunha por amizade íntima com o réu, o juiz não a exclui: consigna a arguição e a resposta, e a testemunha depõe, cabendo ao juiz valorar o depoimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 214 do CPP permite às partes, antes do depoimento, contraditar a testemunha ou arguir circunstâncias que a tornem suspeita. O juiz consigna a contradita e a resposta, mas só exclui a testemunha ou deixa de compromissá-la nos casos de proibição ou dispensa previstos nos arts. 207 e 208.",
+  "pegadinha": "A amizade íntima parece impedir o depoimento.",
+  "conhecimento": "Suspeição não exclui a testemunha; só proibição e dispensa têm esse efeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-18",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Depoimento por escrito",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a regra do art. 204 e a exceção restrita às altas autoridades.",
+  "enunciado": "A testemunha comum pode trazer seu depoimento por escrito, desde que o leia em audiência e confirme o conteúdo perante o juiz e as partes, que poderão formular perguntas em seguida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 204 do CPP determina que o depoimento seja prestado oralmente, sem que se permita à testemunha trazê-lo por escrito. Admite-se apenas breve consulta a apontamentos. O depoimento escrito é exceção reservada a algumas autoridades, como o Presidente e o Vice-Presidente da República.",
+  "pegadinha": "A leitura em audiência parece suprir a exigência de oralidade.",
+  "conhecimento": "Testemunha comum depõe oralmente; só pode consultar breves apontamentos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-19",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Apreciações pessoais",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a impressão faz parte do próprio relato.",
+  "enunciado": "O juiz não permite que a testemunha manifeste suas apreciações pessoais sobre os fatos, salvo quando essas impressões forem inseparáveis da narrativa do que ela presenciou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 213 do CPP impede que a testemunha emita opiniões pessoais, pois sua função é relatar fatos que percebeu. A exceção são as impressões inseparáveis da narrativa, como dizer que o motorista parecia embriagado ao descrever como ele dirigia e falava.",
+  "pegadinha": "Supor que toda impressão pessoal é proibida.",
+  "conhecimento": "Testemunha narra fatos; opinião só quando inseparável do relato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x02-1-20",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova testemunhal",
+  "subassunto": "Servidor civil como testemunha",
+  "dificuldade": 5,
+  "raciocinio": "Separe militares de funcionários públicos civis no art. 221.",
+  "enunciado": "O policial rodoviário arrolado como testemunha é requisitado diretamente ao seu superior hierárquico, como ocorre com os militares, dispensando-se a expedição de mandado de intimação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 221 do CPP prevê que os militares serão requisitados à autoridade superior. Para os funcionários públicos civis, a regra é outra: expede-se mandado de intimação, e sua expedição deve ser imediatamente comunicada ao chefe da repartição, com indicação do dia e da hora do depoimento.",
+  "pegadinha": "A atividade policial faz supor o mesmo tratamento dado aos militares.",
+  "conhecimento": "Militar: requisição ao superior. Servidor civil: mandado e comunicação ao chefe da repartição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-01",
+  "materia": "proc",
+  "aula": "proc-03",
+  "topico": "Exame de corpo de delito e perícias",
+  "subassunto": "Exame indireto pela prova testemunhal",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o vestígio ainda existia quando o exame deveria ter sido feito.",
+  "enunciado": "Lançado o corpo da vítima de homicídio em alto-mar e nunca encontrado, a prova testemunhal pode suprir a falta do exame de corpo de delito, e a ausência do laudo não gera nulidade, pois o exame direto tornou-se impossível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 167 do CPP permite que a prova testemunhal supra a falta do exame quando os vestígios desapareceram. A nulidade do art. 564, III, b, só alcança a falta do exame que era possível de fazer. Como o corpo nunca foi achado, não havia vestígio a examinar, e os relatos de quem viu o fato sustentam a materialidade. A confissão isolada, porém, nunca faz esse papel.",
+  "pegadinha": "Achar que, sem corpo, nunca há prova da materialidade do homicídio.",
+  "conhecimento": "Vestígio desaparecido: testemunha supre (art. 167). Exame possível e não feito: nulidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Autoria ignorada",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se já existe alguém para ser encaminhado ao Juizado.",
+  "enunciado": "Constatado dano simples em muro de residência, sem nenhum indício de quem o praticou, a autoridade policial não lavra termo circunstanciado, mas instaura inquérito por portaria, embora a infração seja de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O termo circunstanciado pressupõe autor identificado, que será encaminhado ao Juizado ou assumirá o compromisso de comparecer. Sem autoria conhecida, não há quem levar à audiência preliminar, e o caminho é o inquérito, instaurado por portaria, até que o autor seja descoberto. A pena baixa, sozinha, não garante o procedimento simplificado.",
+  "pegadinha": "Pensar que toda infração de menor potencial gera termo circunstanciado.",
+  "conhecimento": "Menor potencial com autor desconhecido: inquérito por portaria, não termo circunstanciado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Complexidade da apuração",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a apuração cabe na simplicidade e na rapidez do juizado.",
+  "enunciado": "Por ser a natureza da infração fixada pela pena máxima, a contravenção que exija perícias demoradas e diligências em várias cidades seguirá apurada por termo circunstanciado, pois a complexidade não afasta o rito simplificado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A complexidade da investigação justifica a instauração de inquérito mesmo na infração de menor potencial ofensivo. O rito dos juizados se orienta pela simplicidade, celeridade e informalidade, e esses princípios não se conciliam com apurações longas e cheias de diligências. Nesse caso, a autoridade instaura inquérito, e a pena baixa não impede essa escolha.",
+  "pegadinha": "Confundir o critério que define a infração (pena) com o que define o instrumento de apuração.",
+  "conhecimento": "Menor potencial, mas apuração complexa: inquérito policial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Condução à delegacia",
+  "dificuldade": 5,
+  "raciocinio": "Separe as fases do flagrante e veja qual delas a lei afasta.",
+  "enunciado": "O policial que surpreende o autor de vias de fato não pode conduzi-lo à delegacia, porque, na infração de menor potencial ofensivo, é vedada qualquer etapa da prisão em flagrante, inclusive a captura e a condução coercitiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O flagrante é um procedimento que começa na captura e termina na lavratura do auto. Na infração de menor potencial, o que normalmente não se perfaz é o auto de prisão. A condução do autor à delegacia é permitida e até necessária, pois é lá que se lavra o termo e se colhe o compromisso de comparecer ao Juizado.",
+  "pegadinha": "Tomar a frase não cabe flagrante como proibição de levar o autor à delegacia.",
+  "conhecimento": "Menor potencial: captura e condução podem ocorrer; o que se evita é o auto de prisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Recusa ao compromisso",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o autor foi ao Juizado ou assinou o compromisso.",
+  "enunciado": "Lavrado o termo circunstanciado por dano simples, o autor que não pode ser levado de imediato ao Juizado e se recusa a assumir o compromisso de comparecer poderá ser autuado em flagrante, pois o benefício depende dessa conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 69 da Lei 9.099/1995 afasta a prisão em flagrante e a fiança somente quando o autor é encaminhado imediatamente ao Juizado ou assume o compromisso de ir. Sem nenhuma das duas condutas, lavra-se o auto de prisão em flagrante. A exceção fica com o usuário de drogas, para quem não há prisão nem com a recusa.",
+  "pegadinha": "Imaginar que a infração de menor potencial nunca admite prisão em flagrante.",
+  "conhecimento": "Sem encaminhamento imediato e sem compromisso: auto de prisão em flagrante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Porte de droga e magistrado",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que lavrar termo não é investigar, e veja quem a lei pôs primeiro.",
+  "enunciado": "Segundo o STF, no porte de droga para consumo pessoal, cabe ao juiz lavrar o termo circunstanciado e requisitar exames, e somente na ausência dele o delegado o fará, sem ofensa ao sistema acusatório, pois esses atos não são investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No julgamento sobre os §§ 2º e 3º do art. 48 da Lei 11.343/2006, o STF validou a regra de que o termo é lavrado pelo juiz e, na falta dele, pela autoridade policial. Para a Corte, lavrar o termo e requisitar perícias não são atos de investigação, por isso não comprometem a imparcialidade do magistrado.",
+  "pegadinha": "Inverter a ordem e pôr o delegado como primeiro responsável.",
+  "conhecimento": "Uso pessoal de droga: termo pelo juiz; delegado só na ausência dele (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Doutrina e entendimento do STF",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que diz a doutrina majoritária do que decidiu o Supremo.",
+  "enunciado": "Prevaleceu no STF a posição doutrinária de que a autoridade policial do art. 69 da Lei 9.099/1995 é apenas o delegado, por ser o termo substituto do inquérito, que é presidido exclusivamente por ele, e não por outros agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa leitura restritiva é da doutrina majoritária, mas não foi a que venceu no STF. A Corte entendeu que o termo apenas constata a infração de menor potencial, não é atividade investigativa e, por isso, não é função privativa da polícia judiciária. Assim, outras autoridades policiais reconhecidas em lei podem lavrá-lo.",
+  "pegadinha": "Usar o argumento doutrinário do substituto do inquérito como se fosse a tese vencedora.",
+  "conhecimento": "Termo circunstanciado não é investigação: não é exclusivo do delegado (STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Enunciado dos juizados",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o ato exige investigação ou apenas registro da ocorrência.",
+  "enunciado": "Enunciado do fórum nacional dos juizados especiais admite que, atendidas as peculiaridades locais, o termo circunstanciado seja lavrado pela polícia civil ou pela militar, embora esta não tenha delegado em sua carreira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O enunciado 34 do fórum nacional dos juizados especiais prevê a lavratura pela polícia civil ou militar, conforme as peculiaridades locais. Como a polícia militar não tem delegado, o enunciado, somado à posição do STF, confirma que o termo pode ser lavrado por agentes que não sejam delegados de polícia.",
+  "pegadinha": "Supor que o termo lavrado por policial militar seja nulo por falta de delegado.",
+  "conhecimento": "Fórum dos juizados: termo pela polícia civil ou militar, conforme a realidade local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Competência para legislar",
+  "dificuldade": 5,
+  "raciocinio": "Separe direito processual, privativo, de procedimento e juizados, concorrentes.",
+  "enunciado": "Lei estadual que atribui à polícia militar a lavratura do termo circunstanciado é formalmente inválida, por tratar de processo penal, matéria de competência privativa da União, embora o termo não seja ato de investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF considerou válida essa lei também no aspecto formal. Para a Corte, o tema se enquadra na competência legislativa concorrente sobre criação, funcionamento e processo do juizado de pequenas causas e sobre procedimentos em matéria processual (art. 24, X e XI, da Constituição). Assim, o estado pode legislar sobre quem lavra o termo.",
+  "pegadinha": "Tratar todo tema ligado a processo como privativo da União.",
+  "conhecimento": "Lavratura do termo por lei estadual: competência concorrente (art. 24, X e XI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Afastamento do lar e vítima homem",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem é a vítima e qual lei rege o caso.",
+  "enunciado": "Na ameaça praticada por um irmão contra outro, adultos que moram juntos, o juiz pode determinar o afastamento do autor do lar como medida de cautela, pois a Lei 9.099/1995 prevê a medida em violência doméstica sem distinguir o sexo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 69 fala em violência doméstica, expressão mais ampla que a violência doméstica e familiar contra a mulher. Quando a vítima é homem, a lei protetiva da mulher não incide, mas a Lei 9.099/1995 se aplica, e com ela a possibilidade de afastar o autor do lar, do domicílio ou do local de convivência com a vítima.",
+  "pegadinha": "Achar que o afastamento do lar só existe na lei de proteção à mulher.",
+  "conhecimento": "Violência doméstica contra homem: Lei 9.099 aplicável, com afastamento do lar possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Natureza cautelar do afastamento",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a medida restringe a liberdade de ir e vir ou só protege a vítima.",
+  "enunciado": "Para determinar o afastamento do autor do lar na infração de menor potencial em violência doméstica, o juiz deve verificar o fumus comissi delicti e o periculum libertatis, os mesmos requisitos exigidos para as prisões cautelares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O afastamento do lar é medida cautelar e exige fumus comissi delicti e periculum in mora, isto é, o perigo de novos danos à vítima pela demora. Não se fala em periculum libertatis, próprio das prisões cautelares, porque aqui não está em jogo a liberdade de locomoção do autor, e sim a proteção imediata da vítima.",
+  "pegadinha": "Copiar os requisitos da prisão preventiva para toda medida cautelar.",
+  "conhecimento": "Afastamento do lar: fumus comissi delicti e periculum in mora, não periculum libertatis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Contravenções e pena máxima",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte primeiro se a infração é crime ou contravenção.",
+  "enunciado": "Somente é infração de menor potencial ofensivo a contravenção penal cuja pena máxima não ultrapasse dois anos; se a prisão simples prevista superar esse limite, a apuração se fará por inquérito, e não por termo circunstanciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 61 da Lei 9.099/1995 considera de menor potencial ofensivo todas as contravenções penais, sem limite de pena, e os crimes com pena máxima não superior a dois anos, cumulada ou não com multa. O teto de dois anos vale apenas para os crimes. Toda contravenção, portanto, segue em regra o rito dos juizados.",
+  "pegadinha": "Aplicar às contravenções o teto de dois anos, que a lei reserva aos crimes.",
+  "conhecimento": "Contravenção: sempre menor potencial. Crime: só com pena máxima de até 2 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-13",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Pena máxima de dois anos",
+  "dificuldade": 5,
+  "raciocinio": "Olhe só a pena máxima de prisão e compare com dois anos.",
+  "enunciado": "O crime punido com detenção de seis meses a dois anos e multa é de menor potencial ofensivo, e o autor identificado, surpreendido na prática, terá a ocorrência registrada em termo circunstanciado, e não em inquérito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei considera de menor potencial o crime com pena máxima não superior a dois anos, cumulada ou não com multa. Dois anos exatos estão dentro do limite, e a multa cumulada não altera a classificação. Com autor conhecido e apuração simples, a autoridade lavra o termo e o encaminha ao Juizado.",
+  "pegadinha": "Pensar que a multa cumulada ou o limite exato de dois anos retiram o crime do juizado.",
+  "conhecimento": "Pena máxima até 2 anos, com ou sem multa: menor potencial ofensivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-14",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Fase preliminar",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem atua no art. 69: a autoridade policial ou o juiz.",
+  "enunciado": "A fase preliminar dos juizados criminais divide-se em fase de delegacia e audiência preliminar, e o art. 69 da Lei 9.099/1995, ao tratar da lavratura do termo circunstanciado, disciplina a segunda dessas etapas, perante o juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 69 cuida da fase de delegacia, primeiro momento da fase preliminar. Nela a autoridade policial lavra o termo, encaminha o autor e a vítima ao Juizado e requisita os exames necessários. A audiência preliminar, com a tentativa de composição dos danos e de transação, vem depois e ocorre perante o Juizado.",
+  "pegadinha": "Trocar a ordem das duas etapas da fase preliminar.",
+  "conhecimento": "Art. 69: fase de delegacia. Depois vem a audiência preliminar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-15",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Exames periciais no termo",
+  "dificuldade": 5,
+  "raciocinio": "Releia o que o art. 69 manda a autoridade policial providenciar.",
+  "enunciado": "Por ser procedimento simplificado, o termo circunstanciado não admite requisição de exames periciais pela autoridade policial, cabendo ao juiz determiná-los na audiência preliminar, quando o autor e a vítima comparecerem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O próprio art. 69 manda a autoridade policial providenciar as requisições dos exames periciais necessários ao lavrar o termo. O documento traz as declarações do autor, da vítima e das testemunhas e, nos crimes que deixam vestígios, o exame de corpo de delito. A simplicidade do rito não retira da polícia esse dever.",
+  "pegadinha": "Confundir procedimento simples com procedimento sem perícia.",
+  "conhecimento": "Ao lavrar o termo, a autoridade policial já requisita os exames necessários.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-16",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Socorro no trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o socorro foi imediato e completo.",
+  "enunciado": "O condutor que, após acidente com vítima, foge sem prestar socorro e é alcançado logo depois pode ser autuado em flagrante, pois o código de trânsito só afasta a prisão e a fiança de quem presta pronto e integral socorro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 301 do código de trânsito afasta a prisão em flagrante e a fiança do condutor que presta pronto e integral socorro à vítima. Pela interpretação a contrário, quem não socorre não recebe o benefício, e a autoridade lavra o auto de prisão em flagrante. O socorro parcial ou tardio também não satisfaz a exigência legal.",
+  "pegadinha": "Achar que todo crime de trânsito afasta o flagrante, haja ou não socorro.",
+  "conhecimento": "Pronto e integral socorro: sem flagrante e sem fiança. Sem socorro: flagrante possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-17",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Iniciativa no inciso IV",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem assina a ordem na hipótese do inciso IV.",
+  "enunciado": "Na identificação criminal essencial às investigações, a lei prevê que o juiz decida de ofício ou mediante representação do delegado ou requerimento do Ministério Público ou da defesa, e não por simples despacho policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, IV, da Lei 12.037/2009 condiciona essa hipótese a despacho da autoridade judiciária, que decide de ofício ou por provocação do delegado, do Ministério Público ou da defesa. O delegado não a determina sozinho. Parte da doutrina restringe a atuação de ofício à fase processual, em respeito ao sistema acusatório.",
+  "pegadinha": "Esquecer que a defesa também pode provocar a decisão.",
+  "conhecimento": "Inciso IV: decisão judicial, de ofício ou a pedido de delegado, MP ou defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-18",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Flagrante por crime do inciso VII",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o crime está na lista do inciso VII e se houve flagrante.",
+  "enunciado": "Preso em flagrante por estupro de vulnerável, o autor que apresenta documento civil íntegro será submetido à identificação criminal, com coleta de material biológico para obtenção do perfil genético, desde a Lei 15.295/2025.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 2º do art. 5º da Lei 12.037/2009, incluído pela Lei 15.295/2025, manda submeter à identificação criminal, com coleta de material biológico, quem é preso em flagrante por crime do inciso VII do art. 3º. Os crimes sexuais contra vulnerável estão nessa lista. Nesse caso, não é preciso esperar o recebimento da denúncia.",
+  "pegadinha": "Pensar que o documento íntegro sempre impede a identificação criminal.",
+  "conhecimento": "Flagrante por crime do inciso VII: identificação criminal com perfil genético.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-19",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Vestígio de pessoa indeterminada",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de quem é o material: de pessoa certa ou de alguém ainda desconhecido.",
+  "enunciado": "O exame de DNA em material biológico de pessoa indeterminada, recolhido no local do crime, depende de autorização judicial, por equiparar-se à identificação criminal pelo perfil genético prevista no inciso IV da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o material biológico pertence a pessoa indeterminada, como sangue achado na cena do crime, o exame de DNA não depende de ordem do juiz. Cabe ao delegado determinar a perícia, com base no art. 6º, VII, do CPP. A reserva judicial do inciso IV protege o indiciado identificado, e não alcança vestígio sem dono conhecido.",
+  "pegadinha": "Estender a reserva judicial do inciso IV a qualquer exame de DNA.",
+  "conhecimento": "Material de pessoa indeterminada: o delegado determina a perícia (CPP, art. 6º, VII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-20",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Documentos conflitantes",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em qual inciso o caso se encaixa e se só o IV pede juiz.",
+  "enunciado": "Apresentadas pelo indiciado identidade e carteira de trabalho com datas de nascimento diferentes, a identificação criminal só será possível por ordem judicial, já que nenhum dos documentos tem rasura ou sinal de falsificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, III, da Lei 12.037/2009 autoriza a identificação criminal quando o indiciado portar documentos de identidade distintos, com informações conflitantes entre si. Essa hipótese não depende de decisão do juiz. A ordem judicial só é exigida no inciso IV, quando a identificação é essencial às investigações.",
+  "pegadinha": "Estender a exigência de decisão judicial do inciso IV a todas as hipóteses do art. 3º.",
+  "conhecimento": "Documentos com dados conflitantes: identificação criminal cabível sem ordem judicial (art. 3º, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-21",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Recusa do condenado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a pessoa já é condenada e se a coleta é obrigatória.",
+  "enunciado": "O condenado por crime hediondo que se recusa a fornecer material biológico para identificação do perfil genético, nos casos de coleta obrigatória previstos na lei de execução penal, comete falta grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º-A da lei de execução penal prevê a coleta obrigatória do perfil genético de condenados por certos crimes graves, como os hediondos. A recusa do condenado em se submeter ao procedimento constitui falta grave, com reflexos na execução. A regra difere da fase de investigação, em que ninguém é obrigado a produzir prova contra si.",
+  "pegadinha": "Achar que a recusa do condenado não gera consequência, como ocorre com o investigado.",
+  "conhecimento": "Condenado que recusa a coleta obrigatória: falta grave (LEP, art. 9º-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-22",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Documento antigo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o documento, mesmo verdadeiro, deixa ver quem é a pessoa.",
+  "enunciado": "Mesmo com carteira de identidade sem rasura, cabe a identificação criminal se a foto, tirada na infância e muito antiga, impedir a identificação completa do indiciado, pois a lei considera o estado e a distância temporal do documento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, VI, da Lei 12.037/2009 autoriza a identificação criminal quando o estado de conservação, a distância temporal ou a localidade da expedição do documento impossibilitarem a completa identificação dos caracteres essenciais. Documento íntegro, mas que não permite reconhecer a pessoa, não afasta a medida.",
+  "pegadinha": "Pensar que só documento rasurado ou falso permite a identificação criminal.",
+  "conhecimento": "Documento velho ou que não permite reconhecer a pessoa: identificação criminal possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-23",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Organização criminosa sem armas",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se havia arma de fogo usada ou disponível para o grupo.",
+  "enunciado": "Recebida a denúncia por organização criminosa que não usa nem tem armas de fogo à disposição, o réu civilmente identificado será submetido à identificação criminal, pois todo crime de organização criminosa está no inciso VII.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso VII do art. 3º da Lei 12.037/2009 só inclui a organização criminosa do art. 2º da Lei 12.850/2013 que utilize ou tenha à disposição armas de fogo. Sem esse elemento, o crime não está na lista, e o réu civilmente identificado não passa pela identificação criminal por esse motivo, salvo outra hipótese legal.",
+  "pegadinha": "Ler a organização criminosa da lista sem o requisito das armas.",
+  "conhecimento": "Inciso VII: só organização criminosa armada, com uso ou disponibilidade de arma de fogo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-1-24",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Gatilho do inciso VII",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o juiz já recebeu a denúncia.",
+  "enunciado": "Oferecida pelo Ministério Público denúncia por estupro contra réu solto e civilmente identificado, ele já deve ser submetido à identificação criminal, pois o inciso VII se aplica desde o oferecimento da acusação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O gatilho do inciso VII é o recebimento da denúncia pelo juiz, e não o oferecimento pelo Ministério Público. Enquanto a peça não for recebida, o réu solto e civilmente identificado não passa pela identificação criminal com base nesse inciso. A exceção é o flagrante pelos crimes da lista, que tem regra própria no § 2º do art. 5º.",
+  "pegadinha": "Confundir oferecimento da denúncia com seu recebimento pelo juiz.",
+  "conhecimento": "Inciso VII: identificação a partir do recebimento da denúncia, não do oferecimento.",
   "origem": "inedita"
  },
  {
@@ -4886,975 +5906,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
   "pegadinha": "Achar que a retenção é sempre automática.",
   "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-03",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "falta de condutor habilitado",
-  "dificuldade": 5,
-  "enunciado": "Se nenhum condutor habilitado se apresentar no local, o veículo em condições de segurança permanecerá retido na via, sob a guarda do agente, até o prazo de trinta dias para a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
-  "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
-  "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-04",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "limite da cobrança da estada",
-  "dificuldade": 5,
-  "enunciado": "Um veículo que ficou nove meses no depósito só pode ter a estada cobrada, no máximo, pelo período correspondente a seis meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cobrança é feita pelos dias em que o veículo ficou no depósito, mas tem teto de seis meses (art. 271, § 10). Os três meses restantes não podem ser cobrados.",
-  "pegadinha": "Aplicar só a primeira parte da regra, a do período integral.",
-  "conhecimento": "Despesas de remoção e estada: período integral em dias, até o limite de seis meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-05",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "notificação do proprietário ausente",
-  "dificuldade": 5,
-  "enunciado": "Não estando presente o proprietário no momento da remoção do veículo, a notificação sobre as providências para a restituição será feita diretamente por edital, no prazo de dez dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de dez dias está certo, mas a notificação vai primeiro por remessa postal ou meio tecnológico que garanta a ciência. O edital só é usado se essa tentativa falhar (art. 271, § 6º).",
-  "pegadinha": "O edital direto é a regra para o veículo licenciado no exterior.",
-  "conhecimento": "Proprietário ausente: notificação em dez dias, por via postal ou tecnológica; edital só depois.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-06",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "documento digital",
-  "dificuldade": 5,
-  "enunciado": "A apresentação da CNH apenas em meio digital não impede a medida administrativa de recolhimento do documento, que se efetiva por registro no Renach.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Não há papel para o agente guardar, mas a medida existe. Ela é feita no Renach para os documentos de habilitação e no Renavam para os documentos do veículo (art. 269, § 5º).",
-  "pegadinha": "Pensar que o documento digital impede a medida administrativa.",
-  "conhecimento": "Documento digital: recolhimento por registro no Renach ou no Renavam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-07",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "transbordo da carga",
-  "dificuldade": 5,
-  "enunciado": "O transbordo da carga com peso excedente é feito à custa do embarcador e, uma vez realizado, afasta a multa por excesso de peso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem paga o transbordo é o proprietário do veículo, e a multa continua aplicável (art. 275). O transbordo serve apenas para que o veículo possa seguir viagem.",
-  "pegadinha": "Corrigir a irregularidade não apaga a infração já cometida.",
-  "conhecimento": "Transbordo: à custa do proprietário do veículo e sem prejuízo da multa (art. 275).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-08",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "veículo sinistrado sem responsável",
-  "dificuldade": 5,
-  "enunciado": "O veículo sinistrado, quando não houver responsável por ele no local, poderá ser removido para o depósito mesmo que não se constate infração de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 279-A autoriza a remoção do veículo abandonado ou sinistrado sem exigir infração. No caso do sinistrado, é preciso que não haja no local quem responda por ele.",
-  "pegadinha": "Ligar toda remoção a uma infração cometida.",
-  "conhecimento": "Veículo abandonado ou sinistrado: remoção independe de infração (art. 279-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-09",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "disco do registrador de velocidade",
-  "dificuldade": 5,
-  "enunciado": "Em sinistro com vítima, o policial que primeiro chegar ao local deve retirar o disco do registrador instantâneo de velocidade e tempo, para preservar a prova.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nessa situação, somente o perito oficial encarregado do levantamento pode retirar o disco ou a unidade armazenadora (art. 279). Ao policial cabe preservar o local e o equipamento.",
-  "pegadinha": "A finalidade de preservar a prova parece justificar a retirada.",
-  "conhecimento": "Sinistro com vítima: só o perito oficial retira o disco do registrador (art. 279).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-10",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "reparo fora do depósito",
-  "dificuldade": 5,
-  "enunciado": "Se o reparo exigido para a liberação não puder ser feito no depósito, o veículo removido será liberado para conserto na forma transportada, mediante autorização e com prazo para reapresentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O veículo sai para ser consertado, mas não sai rodando. A autoridade autoriza o transporte e marca o prazo para que ele seja reapresentado (art. 271, § 3º).",
-  "pegadinha": "Supor que o veículo só sai depois de consertado.",
-  "conhecimento": "Reparo impossível no depósito: sai transportado, com autorização e prazo de reapresentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-11",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "venda sem transferência",
-  "dificuldade": 5,
-  "enunciado": "Vendido o veículo e não transferida a propriedade em trinta dias, a medida administrativa prevista é o recolhimento do Certificado de Licenciamento Anual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nesse caso, recolhe-se o Certificado de Registro (art. 273, II). O de Licenciamento Anual é recolhido, por exemplo, quando o prazo de licenciamento está vencido (art. 274, II).",
-  "pegadinha": "Trocar os dois certificados do veículo.",
-  "conhecimento": "Propriedade não transferida em trinta dias: recolhe-se o Certificado de Registro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-12",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "excesso de peso nos eixos",
-  "dificuldade": 5,
-  "enunciado": "A infração é de responsabilidade do transportador se a carga de um único remetente, com peso corretamente declarado e dentro do limite total, causar excesso em um dos eixos por má distribuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O transportador responde pelo excesso nos eixos (art. 257, § 5º). O embarcador só responderia se, além de único remetente, tivesse declarado peso menor que o aferido, o que não ocorreu.",
-  "pegadinha": "Ver “único remetente” e apontar logo o embarcador.",
-  "conhecimento": "Excesso nos eixos sem declaração a menor: responde o transportador.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-13",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "responsabilidade solidária",
-  "dificuldade": 5,
-  "enunciado": "Havendo responsabilidade solidária entre o proprietário e o condutor, é imposta uma só penalidade, cujo valor pode ser cobrado integralmente de qualquer um dos dois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
-  "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
-  "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-14",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "indicação do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "A indicação do principal condutor pelo proprietário só produz a inscrição do nome no Renavam depois de aceita pela pessoa indicada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O proprietário pode indicar, mas ninguém vira principal condutor sem concordar. Depois da aceitação, o nome entra em campo próprio do cadastro do veículo (art. 257, § 10).",
-  "pegadinha": "Tratar a indicação como ato só do proprietário.",
-  "conhecimento": "Principal condutor: indicação do proprietário e aceitação do indicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-15",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "exclusão do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "Uma vez inscrito no Renavam, o principal condutor só pode ser excluído do cadastro a pedido do proprietário do veículo ou em razão da transferência da propriedade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O próprio principal condutor também pode pedir a exclusão. Ela ocorre ainda quando outro principal condutor é indicado (art. 257, § 11).",
-  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas não são as únicas.",
-  "conhecimento": "Exclusão: venda do veículo, pedido do condutor ou do proprietário e nova indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-16",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor sem categoria compatível",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao proprietário a responsabilidade pela infração referente à falta de habilitação compatível daquele que conduz o seu veículo, quando ela for exigida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 257, § 2º, coloca a habilitação legal e compatível dos condutores entre os deveres do proprietário. Antes de entregar o veículo, ele deve conferir se a categoria do documento serve.",
-  "pegadinha": "Achar que tudo o que envolve a CNH é só do condutor.",
-  "conhecimento": "Habilitação compatível de quem conduz: dever do proprietário (art. 257, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-17",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "início do prazo de indicação",
-  "dificuldade": 5,
-  "enunciado": "Quando a identificação do infrator não é imediata, o proprietário tem trinta dias, contados da data da infração, para apresentá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São trinta dias, mas contados da notificação da autuação (art. 257, § 7º). Se a contagem começasse na data da infração, o prazo poderia acabar antes de o proprietário saber da autuação.",
-  "pegadinha": "O número está certo; o início da contagem, não.",
-  "conhecimento": "Indicação do condutor: trinta dias da notificação da autuação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-18",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor identificado na abordagem",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor for identificado na abordagem, a empresa proprietária do veículo não se sujeita à nova multa por falta de identificação do infrator.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A nova multa pune a pessoa jurídica que deixa de apresentar o infrator desconhecido (art. 257, § 8º). Se o agente já identificou o condutor no local, não há nada a indicar.",
-  "pegadinha": "Aplicar a nova multa a toda infração com veículo de empresa.",
-  "conhecimento": "Multa por não indicar condutor: só quando o infrator não foi identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-19",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "licenciamento atrasado",
-  "dificuldade": 5,
-  "enunciado": "Se o veículo sem licenciamento for conduzido por pessoa que não seja a sua proprietária, a infração caberá ao condutor, por ter sido praticada na direção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O licenciamento é condição prévia para o veículo circular, e cuidar dela é dever do proprietário (art. 257, § 2º). Ao condutor cabem os atos de direção, como avançar o sinal.",
-  "pegadinha": "O veículo estava em movimento, mas a falha é anterior à direção.",
-  "conhecimento": "Regularização prévia do veículo: responde o proprietário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-20",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "avaliação psicológica do suspenso",
-  "dificuldade": 5,
-  "enunciado": "O condutor suspenso do direito de dirigir deve, só por esse motivo, submeter-se tanto ao curso de reciclagem quanto à avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão obriga ao curso, mas não à avaliação psicológica. Esta é exigida de quem contribuiu para sinistro grave, foi condenado por delito de trânsito ou põe em risco a segurança do trânsito.",
-  "pegadinha": "Estender a avaliação a todos os casos de reciclagem.",
-  "conhecimento": "Avaliação psicológica: incisos III, IV e V do art. 268; a suspensão fica de fora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-21",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "condutor que põe em risco o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A submissão ao curso de reciclagem do condutor que esteja colocando em risco a segurança do trânsito prescinde de suspensão do direito de dirigir e é acompanhada de avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, V, permite o curso a qualquer tempo nessa hipótese, sem suspensão, pontos ou condenação. O parágrafo único acrescenta a avaliação psicológica.",
-  "pegadinha": "Exigir suspensão anterior para impor o curso.",
-  "conhecimento": "Risco à segurança do trânsito: reciclagem a qualquer tempo, com avaliação psicológica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-22",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "sinistro grave e processo judicial",
-  "dificuldade": 5,
-  "enunciado": "O condutor que tenha contribuído para sinistro grave só pode ser submetido ao curso de reciclagem depois de concluído o processo judicial sobre o fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, III, manda aplicar o curso independentemente de processo judicial. O que importa é ter contribuído para o sinistro grave.",
-  "pegadinha": "Misturar com a hipótese da condenação por delito de trânsito.",
-  "conhecimento": "Sinistro grave com contribuição do condutor: reciclagem sem esperar a Justiça.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-23",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "nova opção pelo curso preventivo",
-  "dificuldade": 5,
-  "enunciado": "O motorista profissional que optar pelo curso preventivo de reciclagem não poderá fazer nova opção por ele no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O curso preventivo elimina os pontos e evita a suspensão. Para que não seja usado sem limite, o CTB impede nova opção dentro de doze meses (art. 261, § 7º).",
-  "pegadinha": "Pensar que o curso pode ser refeito sempre que os pontos voltarem.",
-  "conhecimento": "Curso preventivo: uma opção a cada período de doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-24",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "pontos na advertência",
-  "dificuldade": 5,
-  "enunciado": "A penalidade de advertência por escrito dispensa o infrator do pagamento da multa, mas mantém o registro dos pontos da infração no prontuário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A advertência entra no lugar da multa e não gera pontos. Ela é registrada apenas para que se saiba que o infrator já recebeu o benefício.",
-  "pegadinha": "Achar que o benefício alcança só o valor da multa.",
-  "conhecimento": "Advertência por escrito: sem multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-25",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "devolução da CNH",
-  "dificuldade": 5,
-  "enunciado": "Cumprido o prazo da suspensão, a CNH só é devolvida ao condutor depois de realizado também o curso de reciclagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB exige as duas coisas: cumprir a penalidade e fazer o curso (art. 261, § 2º). Terminado só o prazo, o condutor continua sem poder dirigir.",
-  "pegadinha": "Considerar que o fim do prazo, sozinho, encerra a restrição.",
-  "conhecimento": "Devolução da CNH: prazo cumprido e curso de reciclagem feito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "passageiro de ônibus sem cinto",
-  "dificuldade": 5,
-  "enunciado": "Em linha regular interestadual de ônibus, a infração praticada pelo passageiro que viaja sem o cinto de segurança não gera pontos para o condutor do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 259, § 4º, I, retira do condutor os pontos das infrações praticadas por passageiros do transporte rodoviário de longa distância. A infração existe, mas a pontuação não recai sobre ele.",
-  "pegadinha": "No carro particular, a falta do cinto do passageiro gera pontos ao condutor.",
-  "conhecimento": "Infração do passageiro de ônibus de longa distância: sem pontos para o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "pontos e multa agravada",
-  "dificuldade": 5,
-  "enunciado": "A infração gravíssima punida com multa multiplicada por três gera vinte e um pontos no prontuário do condutor, pois o fator multiplicador também se aplica à pontuação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O fator multiplicador atinge só o valor da multa. A infração gravíssima vale sete pontos, qualquer que seja o agravamento da multa (arts. 258, § 2º, e 259).",
-  "pegadinha": "Multiplicar os pontos junto com o dinheiro.",
-  "conhecimento": "Fator multiplicador altera o valor da multa, nunca os pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quando a multa é agravada",
-  "dificuldade": 5,
-  "enunciado": "O enquadramento de uma infração como gravíssima não basta, por si só, para que a multa seja multiplicada, pois o fator precisa estar previsto no CTB para aquela infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Há infrações gravíssimas com multa simples, como transportar criança sem as normas de segurança. O fator multiplicador só vale onde o próprio artigo o prevê (art. 258, § 2º).",
-  "pegadinha": "Associar toda gravíssima à multa multiplicada.",
-  "conhecimento": "Multa agravada depende de previsão expressa no artigo da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "objeto atirado do veículo",
-  "dificuldade": 5,
-  "enunciado": "O condutor que atira uma lata vazia pela janela do carro comete infração leve, desde que nenhum outro usuário da via seja atingido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172). A lei não exige que alguém seja atingido nem reduz a natureza quando não há dano.",
-  "pegadinha": "A condição sobre o dano foi inventada e parece razoável.",
-  "conhecimento": "Atirar ou abandonar objetos na via: infração média (art. 172).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "soma de pontos",
-  "dificuldade": 5,
-  "enunciado": "Um condutor identificado que cometeu uma infração grave, uma infração média e, em outra data, disputou corrida na via soma nove pontos no prontuário em razão dessas três infrações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A grave vale cinco pontos e a média vale quatro, o que dá nove. Disputar corrida é gravíssima, mas já é punida de forma específica com a suspensão e, por isso, não soma pontos (art. 259, § 4º, III).",
-  "pegadinha": "Somar os sete pontos da gravíssima e chegar a dezesseis.",
-  "conhecimento": "Infração punida de forma específica com suspensão não gera pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quem arrecada a multa",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida em rodovia federal, com veículo registrado em outra unidade da Federação, é imposta e arrecadada pelo órgão executivo de trânsito do local de registro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem impõe e arrecada é o órgão com circunscrição sobre a via onde a infração ocorreu (art. 260). O órgão de registro do veículo pode ser comunicado e notificar o proprietário.",
-  "pegadinha": "Dar importância ao registro do veículo, e não ao local da infração.",
-  "conhecimento": "Multa: impõe e arrecada quem tem circunscrição sobre a via da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-07",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "veículo licenciado no exterior",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida com veículo licenciado no exterior, em trânsito no território nacional, deve ser paga antes da saída do País, respeitado o princípio da reciprocidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 260, § 4º. Depois que o veículo cruza a fronteira, a cobrança ficaria muito difícil, e por isso o pagamento vem antes.",
-  "pegadinha": "Supor que a multa é enviada ao país de origem.",
-  "conhecimento": "Veículo do exterior: multa paga antes de sair do País, com reciprocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-08",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "conceito de infração de trânsito",
-  "dificuldade": 5,
-  "enunciado": "Constitui infração de trânsito somente a inobservância de preceito do próprio CTB, não alcançando o descumprimento da legislação complementar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
-  "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
-  "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-09",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "reincidência em manobra perigosa",
-  "dificuldade": 5,
-  "enunciado": "Na utilização do veículo para exibir manobra perigosa, com derrapagem, a multa de dez vezes é aplicada em dobro se houver reincidência no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 175, parágrafo único, dobra a multa do reincidente. A infração é gravíssima e traz também a suspensão do direito de dirigir.",
-  "pegadinha": "Achar que a reincidência só dobra a multa na embriaguez.",
-  "conhecimento": "Manobra perigosa: gravíssima, dez vezes, em dobro na reincidência em doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-10",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "ameaça a pedestres",
-  "dificuldade": 5,
-  "enunciado": "Dirigir ameaçando pedestres que atravessam a via pública é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A infração é gravíssima e suspende o direito de dirigir, mas a multa é simples, sem fator multiplicador (art. 170). A multa de dez vezes é de outras condutas, como disputar corrida.",
-  "pegadinha": "Só o fator multiplicador está errado.",
-  "conhecimento": "Ameaçar pedestres ou veículos: multa simples e suspensão (art. 170).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-11",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "cadastro desatualizado",
-  "dificuldade": 5,
-  "enunciado": "Deixar de atualizar o cadastro de registro do veículo é infração leve, punida com multa, mas não gera pontos para o condutor identificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 241 prevê a infração leve e a multa. O art. 259, § 4º, II, retira essa infração da contagem de pontos.",
-  "pegadinha": "Aplicar os três pontos da infração leve sem olhar a exceção.",
-  "conhecimento": "Cadastro desatualizado: infração leve, com multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-12",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "criança e adulto sem proteção",
-  "dificuldade": 5,
-  "enunciado": "Transportar criança sem observar as normas de segurança e permitir que passageiro adulto viaje sem cinto em carro particular são infrações de mesma natureza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A falta do cinto é infração grave (art. 167). O transporte irregular de criança é gravíssima (art. 168). A lei trata com mais rigor quem não protege a criança.",
-  "pegadinha": "As duas condutas são parecidas, e a retenção existe nas duas.",
-  "conhecimento": "Sem cinto: grave. Criança sem as normas de segurança: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-13",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "falta de cuidado ao dirigir",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem os cuidados indispensáveis à segurança é infração de natureza menos grave que atirar do veículo objetos na via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A falta de cuidado é infração leve (art. 169). Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172).",
-  "pegadinha": "O senso comum coloca a falta de cuidado como a conduta mais grave.",
-  "conhecimento": "Falta de atenção ou de cuidado: leve. Atirar objetos na via: média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-14",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "direito de dirigir suspenso",
-  "dificuldade": 5,
-  "enunciado": "Dirigir com o direito de dirigir suspenso é infração gravíssima, com multa de três vezes, recolhimento do documento de habilitação e retenção do veículo até que se apresente condutor habilitado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 162, II, trata igual a habilitação cassada e a suspensa. São duas medidas administrativas: uma sobre o documento, outra sobre o veículo.",
-  "pegadinha": "Esquecer uma das duas medidas administrativas.",
-  "conhecimento": "CNH cassada ou suspensa: gravíssima, três vezes, recolhimento e retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-15",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "categoria diferente da exigida",
-  "dificuldade": 5,
-  "enunciado": "Dirigir veículo de categoria diferente da indicada na CNH sujeita o condutor à multa de três vezes, a mesma aplicada a quem dirige sem possuir habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas, mas a multa não é igual. Para categoria diferente, são duas vezes; para quem não possui habilitação, três vezes (art. 162, I e III).",
-  "pegadinha": "A mesma natureza não significa a mesma multa.",
-  "conhecimento": "Sem habilitação: três vezes. Categoria diferente: duas vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-16",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "condutor habilitado sem condições",
-  "dificuldade": 5,
-  "enunciado": "Quem confia a direção a pessoa habilitada, mas visivelmente exausta, comete infração gravíssima punida com multa de valor inferior à aplicada a quem a entrega a pessoa não habilitada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas. Confiar o veículo a quem não está em condições gera multa simples (art. 166). Entregar a direção a pessoa não habilitada gera multa de três vezes (arts. 163 e 162, I).",
-  "pegadinha": "A mesma natureza não significa o mesmo valor de multa.",
-  "conhecimento": "Exausto, mas habilitado: multa simples. Não habilitado: três vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-17",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "entrega a condutor suspenso",
-  "dificuldade": 5,
-  "enunciado": "O proprietário que entrega o carro a pessoa com o direito de dirigir suspenso comete infração grave, e só o condutor responde pela gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infrações e penalidades do art. 162. Assim, o proprietário também comete infração gravíssima, com multa de três vezes.",
-  "pegadinha": "Dar ao proprietário uma punição menor por não estar dirigindo.",
-  "conhecimento": "Entregar a direção: mesma infração e mesma penalidade do condutor irregular.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-18",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "exame toxicológico periódico",
-  "dificuldade": 5,
-  "enunciado": "O condutor da categoria D que deixa passar mais de trinta dias do vencimento do exame toxicológico periódico comete infração, ainda que não seja flagrado dirigindo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 165-D pune a própria falta do exame periódico. Se, além disso, ele for flagrado dirigindo, responderá pela infração do art. 165-B.",
-  "pegadinha": "Exigir o flagrante ao volante em qualquer caso.",
-  "conhecimento": "Toxicológico periódico vencido há mais de trinta dias: infração mesmo sem dirigir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-19",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "toxicológico e suspensão imediata",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem ter feito o exame toxicológico exigido é infração gravíssima punida, já na primeira vez, com multa de cinco vezes e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira vez, a penalidade é só a multa de cinco vezes. A reincidência em até doze meses leva à multa de dez vezes e à suspensão do direito de dirigir (art. 165-B).",
-  "pegadinha": "Antecipar para a primeira infração a punição do reincidente.",
-  "conhecimento": "Sem toxicológico: cinco vezes; na reincidência, dez vezes e suspensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-20",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "perigo no local do sinistro",
-  "dificuldade": 5,
-  "enunciado": "O condutor envolvido em sinistro com vítima que presta socorro, mas, podendo, não adota providências para evitar perigo ao trânsito no local, comete infração gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 176 traz cinco deveres separados. Cumprir um deles não afasta a infração pelo descumprimento de outro. A multa é de cinco vezes, com suspensão do direito de dirigir.",
-  "pegadinha": "Considerar que o socorro prestado cobre os outros deveres.",
-  "conhecimento": "Sinistro com vítima: socorrer, evitar perigo, preservar, remover e identificar-se.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-21",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "falsa declaração de domicílio",
-  "dificuldade": 5,
-  "enunciado": "Fazer falsa declaração de domicílio para fins de habilitação é infração leve, a mesma natureza atribuída a quem deixa de atualizar o cadastro de habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Deixar de atualizar o cadastro é infração leve (art. 241). Mentir sobre o domicílio é infração gravíssima (art. 242), porque há informação falsa, e não simples falta de atualização.",
-  "pegadinha": "Tratar a mentira como simples descuido.",
-  "conhecimento": "Cadastro desatualizado: leve. Declaração falsa de domicílio: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-22",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "calçado do condutor",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com chinelo que não se firma nos pés, conduta que o CTB trata de forma diversa do ato de dirigir descalço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 252, IV, pune o calçado que não se firma nos pés ou que compromete o uso dos pedais. Não há infração prevista para quem dirige sem calçado.",
-  "pegadinha": "A crença popular de que dirigir descalço é proibido.",
-  "conhecimento": "Calçado solto nos pés: infração média. Descalço: sem infração prevista.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-23",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "uma das mãos ao volante",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com apenas uma das mãos, ainda que o faça para acionar equipamento do veículo ou para realizar sinal regulamentar de braço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Dirigir com uma só mão é infração média, mas o art. 252, V, ressalva justamente os sinais de braço, a mudança de marcha e o acionamento de equipamentos e acessórios.",
-  "pegadinha": "A regra é verdadeira; as situações citadas são as exceções.",
-  "conhecimento": "Uma só mão é permitida para sinal de braço, marcha e equipamentos do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-24",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "duas infrações no mesmo fato",
-  "dificuldade": 5,
-  "enunciado": "Se o proprietário entrega o automóvel a pessoa não habilitada e ela passa a conduzi-lo na via, há uma infração praticada pelo condutor e outra praticada pelo proprietário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O condutor infringe o art. 162, I, por dirigir sem habilitação. O proprietário infringe o art. 163, por entregar a direção. São condutas diferentes, cada uma com o seu autor.",
-  "pegadinha": "Pensar que a punição de um exclui a do outro.",
-  "conhecimento": "Dirigir sem habilitação e entregar a direção: duas infrações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "medição indispensável",
-  "dificuldade": 5,
-  "enunciado": "O policial que segue um automóvel e lê, no velocímetro da viatura, velocidade superior à máxima da via não pode autuar o condutor por excesso de velocidade com base nessa leitura, ainda que descreva o fato em detalhes no auto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração de excesso de velocidade só se caracteriza com medição feita por medidor de velocidade. Esse equipamento precisa de aprovação metrológica e deve registrar a imagem do veículo. O velocímetro da viatura não atende a isso, e a palavra do agente não supre a falta.",
-  "pegadinha": "A fé pública do agente vale para muitas infrações, mas não substitui o medidor nesta.",
-  "conhecimento": "A medição por medidor de velocidade é indispensável para caracterizar o excesso de velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "velocidade considerada",
-  "dificuldade": 5,
-  "enunciado": "Para definir se o excesso de velocidade é infração média, grave ou gravíssima, usa-se a velocidade medida pelo equipamento, reservando-se o desconto do erro máximo admitido para o cálculo do valor da multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O desconto vem antes do enquadramento. Primeiro se subtrai o erro máximo admitido da velocidade medida. O resultado é a velocidade considerada, e é ela que se compara com o limite da via para saber a natureza da infração.",
-  "pegadinha": "O item começa certo ao citar o desconto, mas o coloca no momento errado.",
-  "conhecimento": "Velocidade considerada = velocidade medida menos o erro máximo admitido; é ela que define a infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "enquadramento pelo valor considerado",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia com máxima de 100 km/h, o medidor registrou 127 km/h, e a velocidade considerada, após o desconto metrológico, foi de 118 km/h. A infração é média, embora a velocidade medida supere o limite em mais de 20%.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O que conta é a velocidade considerada: 118 km/h. Ela passa do limite em 18 km/h, ou seja, 18%. Excesso de até 20% é infração média. A medida bruta, de 127 km/h, não serve para enquadrar.",
-  "pegadinha": "Quem usa os 127 km/h chega a 27% e marca infração grave.",
-  "conhecimento": "Excesso de até 20% sobre o limite é infração média, calculado sobre a velocidade considerada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "verificação metrológica",
-  "dificuldade": 5,
-  "enunciado": "É regular a autuação por excesso de velocidade feita com medidor cuja última verificação metrológica ocorreu há quatorze meses, desde que a data dessa verificação conste do auto de infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O medidor deve passar por verificação ao menos a cada doze meses. Com quatorze meses, o equipamento está irregular. Informar a data no auto é outra exigência, que não corrige o atraso.",
-  "pegadinha": "São duas exigências somadas: verificação em dia e data informada.",
-  "conhecimento": "O medidor de velocidade deve ser verificado no mínimo a cada doze meses, e a data da última verificação consta do auto.",
   "origem": "inedita"
  }
 ];
