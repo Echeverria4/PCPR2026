@@ -3143,6 +3143,506 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-06-1-01",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Tratamento sem artigo",
+  "dificuldade": 5,
+  "raciocinio": "Troque por um masculino: “encaminho a Vossa Senhoria” × “ao senhor”.",
+  "enunciado": "No ofício “Encaminho à Vossa Senhoria o relatório da operação”, o acento grave está correto, pois o verbo “encaminhar” exige a preposição “a” e a forma de tratamento admite artigo feminino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As formas com “Vossa” e “Sua” não aceitam artigo. Sem artigo, não há fusão de “a” + “a”, e o certo é “encaminho a Vossa Senhoria”. O verbo de fato pede a preposição, mas só ela aparece. Já “senhora” e “doutora” admitem artigo: “encaminho à senhora”.",
+  "pegadinha": "Ver crase só porque o verbo pede “a” e a palavra é feminina.",
+  "conhecimento": "“Vossa” e “Sua” não aceitam artigo: sem crase antes delas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-02",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Formas de tratamento por cargo",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada forma a um único cargo.",
+  "enunciado": "Segundo a tradição das formas de tratamento, dirige-se a reitor de universidade com “Vossa Magnificência”, e a cardeal, com “Vossa Santidade”, forma que também se aplica ao papa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Vossa Magnificência” é a forma tradicional para reitor de universidade, com o vocativo “Magnífico Reitor”. “Vossa Santidade”, porém, é exclusiva do papa; a cardeal dirige-se com “Vossa Eminência”. Bispos e arcebispos recebem “Vossa Excelência Reverendíssima”.",
+  "pegadinha": "Estender ao cardeal a forma reservada ao papa.",
+  "conhecimento": "Papa: Santidade; cardeal: Eminência; reitor: Magnificência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-03",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "O e lhe",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o verbo pede preposição.",
+  "enunciado": "Na reescrita de “O agente obedeceu ao comandante” como “O agente obedeceu-o”, a norma é respeitada, pois o pronome oblíquo “o” substitui adequadamente complemento referente a pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Obedecer” pede a preposição “a”: o complemento é objeto indireto. Objeto indireto de pessoa se troca por “lhe”, e não por “o”: “o agente obedeceu-lhe”. “O”, “a”, “os” e “as” só substituem objeto direto, sem preposição.",
+  "pegadinha": "Escolher o pronome pelo fato de o complemento ser pessoa.",
+  "conhecimento": "Com preposição “a” (pessoa): lhe. Sem preposição: o, a.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-04",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Pronomes combinados",
+  "dificuldade": 5,
+  "raciocinio": "Desfaça a junção: entregou-lhe + o documento.",
+  "enunciado": "Em “O documento? O agente entregou-lho na hora”, a forma “lho” resulta da junção de “lhe” com “o” e equivale a “entregou-lhe o documento”, construção formal admitida pela norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Dois oblíquos podem se juntar: “lhe” + “o” = “lho”; “me” + “o” = “mo”; “nos” + “o” = “no-lo”. Em “entregou-lho”, “lhe” é o objeto indireto (a quem se entrega) e “o” é o objeto direto (o documento). São formas raras, mas corretas.",
+  "pegadinha": "Achar que “lho” é erro de grafia de “lhe”.",
+  "conhecimento": "lhe + o = lho; me + o = mo; nos + o = no-lo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-05",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Reto como objeto",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há “todos”, “só”, “apenas” ou numeral junto do pronome.",
+  "enunciado": "Embora o pronome reto não funcione, em regra, como objeto na escrita formal, aceita-se, com cautela, “A equipe encontrou só ela no veículo”, por vir o pronome acompanhado de “só”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na escrita formal, objeto direto pede “o”, “a”, “os”, “as”: “encontrou-a”, e não “encontrou ela”. A exceção aceita com cautela é o reto acompanhado de “todos”, “só”, “apenas” ou numeral: “vi todos eles”, “encontrou só ela”.",
+  "pegadinha": "Rejeitar toda ocorrência de reto como objeto, sem ver a exceção.",
+  "conhecimento": "Reto como objeto: só com todos, só, apenas ou numeral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-06",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Lembrar: lhe ou o",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o “de” aparece antes do fato lembrado.",
+  "enunciado": "Em “O agente lembrou-lhe que o prazo acabava” e “O agente lembrou-o de que o prazo acabava”, as duas construções são corretas: na primeira, a pessoa é objeto indireto; na segunda, objeto direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Lembrar algo a alguém”: a coisa é objeto direto e a pessoa, indireto (“lembrou-lhe que...”). “Lembrar alguém de algo”: a pessoa é objeto direto e a coisa vem com “de” (“lembrou-o de que...”). O mesmo vale para “avisar” e “informar”.",
+  "pegadinha": "Achar que só uma das construções é correta.",
+  "conhecimento": "Lembrar algo a alguém: lhe. Lembrar alguém de algo: o.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-07",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Função do me",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “a mim” e veja se o verbo pede preposição.",
+  "enunciado": "Em “O fiscal me viu no acostamento” e “O fiscal me entregou a notificação”, o pronome “me” exerce a mesma função sintática nas duas frases, a de objeto direto do verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Me”, “te”, “se”, “nos” e “vos” podem ser objeto direto ou indireto, conforme o verbo. Em “me viu”, quem é visto sou eu: objeto direto. Em “me entregou a notificação”, a notificação é o objeto direto, e “me” indica a quem se entrega: objeto indireto (= entregou a mim).",
+  "pegadinha": "Dar a “me” sempre a mesma função.",
+  "conhecimento": "Me, te, se, nos, vos: direto ou indireto conforme o verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-08",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes pessoais e de tratamento",
+  "subassunto": "Plural e formas religiosas",
+  "dificuldade": 5,
+  "raciocinio": "Leia a abreviatura por extenso, no plural.",
+  "enunciado": "No plural, as abreviaturas das formas de tratamento recebem “s”, como em “V. Exas.” e “V. Sas.”, e a bispos e arcebispos dirige-se com “Vossa Excelência Reverendíssima”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No plural, a abreviatura ganha “s”: “V. Exas.” (Vossas Excelências), “V. Sas.” (Vossas Senhorias). Bispos e arcebispos recebem “Vossa Excelência Reverendíssima”; sacerdotes, “Vossa Reverendíssima”; cardeais, “Vossa Eminência”.",
+  "pegadinha": "Pluralizar só o “Vossa” na abreviatura.",
+  "conhecimento": "Plural das abreviaturas: V. Exas., V. Sas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-09",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Particípios que não existem",
+  "dificuldade": 5,
+  "raciocinio": "Veja se “chego” e “trago” cabem depois de “eu” no presente.",
+  "enunciado": "Em “A equipe já tinha chego ao posto quando o reboque foi trago até a pista”, “chego” e “trago” são particípios irregulares aceitos pela norma, ao lado de “chegado” e “trazido”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Chegar” e “trazer” não têm particípio duplo. As formas da norma são “chegado” e “trazido”: “tinha chegado”, “foi trazido”. “Chego” e “trago” são formas do presente do indicativo (eu chego, eu trago) e não funcionam como particípio.",
+  "pegadinha": "Supor particípio duplo em todo verbo, por analogia com “aceito” e “entregue”.",
+  "conhecimento": "Chegar: chegado. Trazer: trazido. Sem forma curta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-10",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Exceções do -iar",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a lista das exceções do “-iar”.",
+  "enunciado": "Em “O comandante medeia a negociação enquanto os condutores anseiam pela liberação da via”, as formas “medeia” e “anseiam” estão corretas, pois esses verbos em “-iar” seguem o modelo de “passear”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A maioria dos verbos em “-iar” é regular (copio, negocio, premio). As exceções, “mediar”, “ansiar”, “remediar”, “incendiar”, “intermediar” e “odiar”, conjugam-se como os de “-ear” e ganham “ei” nas formas fortes: medeio, medeia; anseio, anseiam.",
+  "pegadinha": "Conjugar “mediar” como “copiar” (“media”).",
+  "conhecimento": "Mediar, ansiar, remediar, incendiar, intermediar, odiar: como passear.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-11",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Verbos em -ear",
+  "dificuldade": 5,
+  "raciocinio": "Ache a sílaba forte em cada forma: fre-A-mos.",
+  "enunciado": "Em “Nós freiamos a viatura antes da faixa, e eles freiam o caminhão logo depois”, as duas formas de “frear” estão corretas, pois os verbos em “-ear” recebem “i” em todas as pessoas do presente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos em “-ear” ganham “i” só nas formas em que a força da voz cai no radical: freio, freias, freia, freiam. Em “nós” e “vós”, a força sai do radical e o “i” não entra: freamos, freais. Logo, “eles freiam” está certo, mas “nós freiamos” não.",
+  "pegadinha": "Estender o “i” a “nós” e a “vós”.",
+  "conhecimento": "-ear: “i” nas formas fortes; nós e vós sem “i”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-12",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Prover e provir",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o sentido é “fornecer” ou “vir de”.",
+  "enunciado": "Em “O fundo proveu as viaturas com recursos que provieram das multas arrecadadas”, “proveu” é de “prover” (abastecer) e “provieram” é de “provir” (ter origem), ambas na forma correta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Prover” significa fornecer e, fora do presente, é regular: proveu, provesse, se prover. “Provir” significa vir de e segue “vir”: proveio, provieram, proviesse. No período, os recursos foram fornecidos (proveu) e tiveram origem nas multas (provieram).",
+  "pegadinha": "Trocar “provieram” por “proveram” ou o contrário.",
+  "conhecimento": "Prover = fornecer (proveu); provir = originar-se (proveio, provieram).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-13",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Derivados de ver",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “fizer”: se couber, use a base do perfeito (reviu → revir).",
+  "enunciado": "Em “Se o perito rever o laudo até sexta-feira, a autuação será mantida”, a forma “rever” está correta, pois o futuro do subjuntivo coincide com o infinitivo nos derivados de “ver”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os derivados de “ver” seguem o verbo base: se eu vir, se ele vir → se ele revir, previr, antevir. O futuro do subjuntivo nasce do perfeito (viu → vir; reviu → revir). O certo é “se o perito revir o laudo”.",
+  "pegadinha": "Confundir o futuro do subjuntivo com o infinitivo.",
+  "conhecimento": "Futuro do subjuntivo de rever: revir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-14",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Aderir e similares",
+  "dificuldade": 5,
+  "raciocinio": "Parta de “eu confiro” e forme o subjuntivo a partir dele.",
+  "enunciado": "Em “É preciso que nós conferamos a carga e que o motorista divirja do laudo por escrito”, as formas do presente do subjuntivo de “conferir” e de “divergir” seguem a norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Verbos como “aderir”, “conferir” e “divergir” trocam o “e” do radical por “i” na 1ª pessoa do presente e em todo o presente do subjuntivo: confiro, confira, confiramos; divirjo, divirja. “Divirja” está certo, mas o correto é “que nós confiramos”.",
+  "pegadinha": "Achar que o “i” some em “nós” também no subjuntivo.",
+  "conhecimento": "Aderir e similares: “i” em todo o presente do subjuntivo (confiramos).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-15",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Querer e requerer",
+  "dificuldade": 5,
+  "raciocinio": "Forme o perfeito: requereu → requeresse.",
+  "enunciado": "Em “Caso o condutor requisesse a segunda via, o posto a emitiria no mesmo dia”, a forma “requisesse” segue a norma, já que “requerer” se conjuga como “querer” nos tempos derivados do perfeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Requerer” não segue “querer”. Só o presente muda (requeiro, requeira); nos demais tempos, é regular: requeri, requereu, requeresse, se requerer. O certo é “caso o condutor requeresse”. “Requis” e “requisesse” não existem na norma.",
+  "pegadinha": "Aplicar a “requerer” a base “quis-” de “querer”.",
+  "conhecimento": "Requerer: requeiro, mas requeri e requeresse.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-16",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Caber",
+  "dificuldade": 5,
+  "raciocinio": "Parta do perfeito “coube” para formar o imperfeito do subjuntivo.",
+  "enunciado": "Em “Se toda a carga cabesse no baú, o caminhão seguiria viagem”, a forma “cabesse” está correta, pois “caber” só é irregular na primeira pessoa do presente do indicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Caber” é irregular também no perfeito e nos tempos que saem dele: coube, coubesse, couber. O certo é “se toda a carga coubesse no baú”. No presente, a irregularidade aparece em “caibo” e em todo o subjuntivo: “que eu caiba”.",
+  "pegadinha": "Achar que a irregularidade de “caber” se limita a “caibo”.",
+  "conhecimento": "Caber: caibo, coube, coubesse, couber.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-17",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Verbos com g",
+  "dificuldade": 5,
+  "raciocinio": "Leia em voz alta: “ga” muda o som do radical.",
+  "enunciado": "Em “Exige-se que a fiscalização abranja todo o trecho e proteja os pedestres”, o “g” de “abranger” e de “proteger” passa a “j” antes de “a”, para manter o som do radical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos verbos terminados em “-ger” e “-gir”, o “g” vira “j” antes de “a” e “o”, para preservar o som: abranjo, abranja; protejo, proteja; elejo, eleja. Nos demais tempos, seguem o modelo regular: abrangeu, protegesse.",
+  "pegadinha": "Escrever “abranga” ou “protega” por manter o “g”.",
+  "conhecimento": "-ger: “j” antes de a e o (abranja, proteja).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-18",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Irregular não é defectivo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a forma existe, ainda que estranha.",
+  "enunciado": "“Polir” e “sortir” não são verbos defectivos e têm todas as formas do presente, ainda que irregulares, como em “eu pulo o metal” e “eu surto o estoque do almoxarifado”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Defectivo é o verbo que não tem algumas formas. “Polir” e “sortir” têm todas, mas com mudança no radical: “polir” faz “pulo”, “pules”, “pule”; “sortir” (abastecer) faz “surto”, “surtes”. Também não são defectivos “caber”, “valer”, “rir” e “sacudir”.",
+  "pegadinha": "Confundir verbo irregular com verbo defectivo.",
+  "conhecimento": "Polir: pulo; sortir: surto. Irregulares, não defectivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-19",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Valores do gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva a oração com “como”, “quando” ou “se” e veja qual cabe.",
+  "enunciado": "Em “Sendo estreita a pista, a carreta não conseguiu manobrar”, a oração de gerúndio tem valor de causa e pode ser reescrita como “Como a pista era estreita”, sem alteração de sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Fora de locução, o gerúndio abre oração reduzida e pode indicar tempo, causa, condição, modo ou concessão. Aqui, a pista estreita explica por que a carreta não manobrou: causa. A forma desenvolvida “como a pista era estreita” mantém o sentido.",
+  "pegadinha": "Ler todo gerúndio como ação em curso.",
+  "conhecimento": "Gerúndio solto: tempo, causa, condição, modo ou concessão, conforme o contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-20",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Infinitivo pessoal no singular",
+  "dificuldade": 5,
+  "raciocinio": "Ponha o sujeito no plural e veja se o verbo flexiona.",
+  "enunciado": "Em “É importante ele revisar o laudo antes da audiência”, o infinitivo “revisar” é impessoal, pois está no singular e não se flexiona para concordar com nenhum sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Infinitivo no singular não é sempre impessoal. Em “é importante ele revisar”, o verbo tem sujeito próprio, “ele”: é infinitivo pessoal, cuja forma na 3ª pessoa do singular coincide com a impessoal. Com “eles”, a flexão apareceria: “eles revisarem”.",
+  "pegadinha": "Classificar pela forma, sem procurar o sujeito.",
+  "conhecimento": "Infinitivo com sujeito próprio é pessoal, mesmo sem marca visível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-21",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Gerúndio e oração com que",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a ação ocorria no momento observado.",
+  "enunciado": "Em “O agente viu o condutor usando o celular” e “O agente viu o condutor que usa o celular”, a troca altera o sentido: a primeira indica flagrante da ação; a segunda, apenas um hábito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O gerúndio mostra a ação em curso no momento em que foi vista: o condutor estava usando o celular. A oração “que usa o celular” atribui ao condutor uma característica habitual, sem dizer que ele usava o aparelho naquele instante. As duas são corretas, com sentidos distintos.",
+  "pegadinha": "Tratar as duas construções como equivalentes.",
+  "conhecimento": "Gerúndio: ação em curso. Que + presente: hábito ou característica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-22",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Particípio com valor de circunstância",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva com “embora” e com “porque” e veja qual mantém o sentido.",
+  "enunciado": "Em “Cercado pelas equipes, o suspeito não se rendeu”, o particípio expressa concessão, equivalendo a “mesmo cercado”, e não causa, como ocorreria se a rendição tivesse acontecido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Solto na frase, o particípio pode indicar tempo, condição, causa ou concessão. Aqui, o cerco seria motivo para a rendição, mas ela não ocorreu: há quebra de expectativa, ou seja, concessão (= embora estivesse cercado). Se o suspeito tivesse se rendido, o valor seria de causa.",
+  "pegadinha": "Ver causa em todo particípio que antecede a oração principal.",
+  "conhecimento": "Particípio solto: tempo, condição, causa ou concessão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-23",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Tempos do subjuntivo e modo imperativo",
+  "subassunto": "Como se",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “estava” e veja se a ideia de hipótese some.",
+  "enunciado": "Em “O motorista seguia viagem como se a pista estivesse livre”, a locução “como se” introduz comparação com situação imaginada e leva o verbo ao imperfeito do subjuntivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Como se” compara o fato real com algo apenas imaginado: a pista não estava livre, mas o motorista agia como se estivesse. Essa comparação hipotética pede o imperfeito do subjuntivo (“estivesse”), e não o indicativo (“estava”).",
+  "pegadinha": "Usar o indicativo depois de “como se”.",
+  "conhecimento": "“Como se” + imperfeito do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-24",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Tempos do subjuntivo e modo imperativo",
+  "subassunto": "Indicativo e subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se os motoristas já são conhecidos ou se são exigência.",
+  "enunciado": "Nos anúncios “A transportadora procura motoristas que têm habilitação especial” e “A transportadora procura motoristas que tenham habilitação especial”, a troca de modo não altera o sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com o indicativo (“têm”), fala-se de motoristas que existem e já têm a habilitação. Com o subjuntivo (“tenham”), a habilitação vira requisito: procura-se quem a tenha, sem saber se essas pessoas existem. As duas são corretas, mas o sentido muda.",
+  "pegadinha": "Achar que a troca de modo é só questão de estilo.",
+  "conhecimento": "Indicativo: fato existente. Subjuntivo: requisito ou hipótese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-25",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Tempos do subjuntivo e modo imperativo",
+  "subassunto": "Imperativo e subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há ordem ou se uma conjunção puxa o verbo.",
+  "enunciado": "Em “Apresente os documentos, senhor” e “Embora o condutor apresente os documentos, será autuado”, a forma “apresente” é a mesma, mas só na primeira frase está no imperativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O imperativo de “você” e de “o senhor” usa a forma do presente do subjuntivo. Na primeira frase, há ordem dirigida ao condutor: imperativo. Na segunda, a forma é puxada pela conjunção “embora”: presente do subjuntivo. A forma é igual; o papel é diferente.",
+  "pegadinha": "Classificar pela aparência da forma, sem olhar a função.",
+  "conhecimento": "Mesma forma: ordem = imperativo; depois de conjunção = subjuntivo.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-01",
   "materia": "pt",
   "aula": "pt-08",
@@ -5443,535 +5943,63 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
-  "id": "mn-transito-01-1-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "critério de classificação",
+  "id": "mn-pt-09-1-01",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Posterioridade em relação ao passado",
   "dificuldade": 5,
-  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
-  "pegadinha": "Achar que via do município é sempre via urbana.",
-  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
+  "raciocinio": "Tome o anúncio como referência para situar a partida.",
+  "enunciado": "Em “Na segunda-feira, o guia anunciou que a expedição partiria na sexta-feira”, a forma “partiria” indica fato posterior ao anúncio e necessariamente anterior ao momento em que se relata a fala do guia.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 1,
   "ordemFixa": true,
-  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
-  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
-  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
+  "explicacao": "O ponto de referência é o anúncio. A partida estava prevista para depois dele. Quem conta o episódio pode estar falando já na terça-feira, antes da partida prevista.",
+  "pegadinha": "Confundir a data do anúncio com a data do relato altera a linha do tempo.",
+  "conhecimento": "O futuro do pretérito pode situar um fato depois de outro passado sem fixar sua posição em relação ao presente.",
   "origem": "inedita"
  },
  {
-  "id": "mn-transito-01-1-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "travessia de pedestres em nível",
+  "id": "mn-pt-09-1-02",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Condição futura com caso",
   "dificuldade": 5,
-  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
+  "raciocinio": "Compare o modo e o tempo exigidos por cada abertura da condição.",
+  "enunciado": "No período “Se o rio subir durante a noite, retiraremos os equipamentos”, a redação “Caso o rio suba durante a noite” para a primeira oração preservaria a hipótese futura, sem exigir alteração em “retiraremos”.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
-  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
-  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
+  "explicacao": "Com “se”, a condição futura aparece no futuro do subjuntivo, “subir”. Com “caso”, o presente do subjuntivo “suba” expressa a mesma possibilidade. A consequência continua no futuro.",
+  "pegadinha": "O nome do tempo “presente” pode sugerir que a subida já ocorre.",
+  "conhecimento": "Na condição futura, “caso” com presente do subjuntivo pode equivaler a “se” com futuro do subjuntivo.",
   "origem": "inedita"
  },
  {
-  "id": "mn-transito-01-1-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via coletora",
+  "id": "mn-pt-09-1-03",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Anterioridade no subjuntivo",
   "dificuldade": 5,
-  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
-  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
-  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "arterial e coletora",
-  "dificuldade": 5,
-  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
+  "raciocinio": "Localize a conferência em relação à expectativa de ontem.",
+  "enunciado": "Em “Ontem, ao abrir o depósito, eu esperava que o vigia já tivesse conferido os lacres”, o emprego de “tivesse conferido” situa a conferência esperada antes da abertura, sem assegurar que ela ocorreu.",
   "alternativas": [
    "Certo",
    "Errado"
   ],
   "correta": 0,
   "ordemFixa": true,
-  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
-  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
-  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via local",
-  "dificuldade": 5,
-  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
-  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
-  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia e estrada",
-  "dificuldade": 5,
-  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
-  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
-  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-08",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia de pista simples",
-  "dificuldade": 5,
-  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
-  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
-  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-09",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "acesso aos lotes na arterial",
-  "dificuldade": 5,
-  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
-  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
-  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-10",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "conceito de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
-  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
-  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-11",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "caso de via local",
-  "dificuldade": 5,
-  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
-  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
-  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-12",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "avenida com canteiro central",
-  "dificuldade": 5,
-  "enunciado": "A existência de canteiro central e de três faixas de rolamento por sentido não é suficiente para enquadrar como via de trânsito rápido uma avenida que possua cruzamentos em nível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Número de faixas e canteiro central não fazem parte da definição. O que decide é não ter interseção em nível, acesso direto aos lotes nem travessia de pedestres em nível. Com cruzamento em nível, não é de trânsito rápido.",
-  "pegadinha": "Aparência de via expressa não é critério legal.",
-  "conhecimento": "Largura, faixas e canteiro não definem a via de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-13",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "passarela de pedestres",
-  "dificuldade": 5,
-  "enunciado": "A existência de passarela elevada para a travessia de pedestres é compatível com a classificação de uma via urbana como via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei afasta apenas a travessia de pedestres em nível, no mesmo plano da pista. Passarela fica acima da via, em desnível, e não impede a classificação.",
-  "pegadinha": "Entender que pedestre não pode cruzar a via de nenhum modo.",
-  "conhecimento": "Na via de trânsito rápido é vedada a travessia em nível, não a travessia em desnível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-14",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "espécies de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O caminho sem pavimentação, aberto à circulação pública, situado na área urbana e com imóveis edificados ao longo de sua extensão, enquadra-se no conceito de estrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estrada é a via rural não pavimentada. O caminho descrito está na área urbana e tem imóveis edificados ao longo da extensão, o que corresponde ao conceito de via urbana. A falta de pavimento não muda isso.",
-  "pegadinha": "Ver “sem pavimentação” e concluir logo que é estrada.",
-  "conhecimento": "Pavimentação separa rodovia de estrada, que são vias rurais. Não define a via urbana.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-15",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via urbana pavimentada",
-  "dificuldade": 5,
-  "enunciado": "Uma avenida de pista dupla e pavimentada, situada em área urbana e margeada por imóveis edificados, não se enquadra no conceito de rodovia, ainda que ligue dois bairros distantes entre si.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
-  "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
-  "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-16",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima da via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "Na ausência de sinalização e em condições normais de trânsito, a velocidade mínima em uma via de trânsito rápido coincide com a velocidade máxima de uma via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem placa, a via de trânsito rápido tem máxima de 80 km/h. A mínima é a metade: 40 km/h. Esse é o limite máximo da via coletora sem placa.",
-  "pegadinha": "É preciso lembrar os dois limites e ainda fazer a metade.",
-  "conhecimento": "Mínima = metade da máxima; trânsito rápido 80 km/h, coletora 40 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-17",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "base de cálculo da mínima",
-  "dificuldade": 5,
-  "enunciado": "Em trecho de rodovia de pista simples com placa de máxima de 80 km/h, tempo bom e pista livre, o automóvel que segue a 45 km/h transita abaixo da velocidade mínima, calculada sobre o limite legal de 100 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A metade é calculada sobre a máxima estabelecida para a via. Havendo placa de 80 km/h, a mínima é 40 km/h. A 45 km/h, o automóvel está acima da mínima.",
-  "pegadinha": "Calcular a metade sobre a tabela do Código, e não sobre a placa.",
-  "conhecimento": "A mínima é a metade da máxima que vale no local, inclusive a da placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-18",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite nas estradas",
-  "dificuldade": 5,
-  "enunciado": "Nas estradas sem sinalização regulamentadora, o limite máximo de velocidade é o mesmo para uma motocicleta, um automóvel e um caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na estrada, que é via rural sem pavimento, o limite é de 60 km/h para todos. A diferença por tipo de veículo só existe nas rodovias.",
-  "pegadinha": "Levar para a estrada a divisão por veículos das rodovias.",
-  "conhecimento": "Estrada sem placa: 60 km/h para qualquer veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-19",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite de ônibus nas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Sem sinalização regulamentadora, a velocidade máxima de um ônibus é de 100 km/h nas rodovias de pista dupla e de 90 km/h nas rodovias de pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ônibus está entre os “demais veículos”, com limite de 90 km/h nas rodovias, tanto de pista dupla quanto de pista simples. O limite de 100 km/h é o dos veículos leves na pista simples.",
-  "pegadinha": "A mudança de pista só altera o limite dos veículos leves.",
-  "conhecimento": "Demais veículos: 90 km/h nas rodovias, com pista dupla ou simples.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-20",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite maior por sinalização",
-  "dificuldade": 5,
-  "enunciado": "É lícito ao órgão com circunscrição sobre uma rodovia de pista dupla regulamentar, por meio de sinalização, velocidade máxima de 120 km/h para automóveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 61, § 2º, permite ao órgão fixar, por sinalização, velocidades superiores ou inferiores às do Código. Os 110 km/h valem só onde não há placa.",
-  "pegadinha": "Achar que o órgão só pode reduzir a velocidade.",
-  "conhecimento": "A sinalização pode fixar limite maior ou menor que o da tabela (art. 61, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-21",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "quem regulamenta a velocidade",
-  "dificuldade": 5,
-  "enunciado": "A fixação, por sinalização, de velocidade máxima superior à prevista no CTB para a ausência de placas depende de autorização do Contran, enquanto a fixação de velocidade inferior cabe ao órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O mesmo órgão, aquele com circunscrição sobre a via, pode fixar limites superiores ou inferiores. O CTB não exige autorização do Contran em nenhum dos casos.",
-  "pegadinha": "A segunda parte é verdadeira e dá confiança à primeira.",
-  "conhecimento": "O órgão com circunscrição sobre a via regulamenta velocidades superiores ou inferiores.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-22",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mudança de pista dupla para simples",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia sem placas de velocidade, a passagem de um trecho de pista dupla para um de pista simples reduz o limite máximo do automóvel em 10 km/h, mas não altera o do caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O automóvel passa de 110 para 100 km/h. O caminhão continua com 90 km/h, porque esse limite é igual nos dois tipos de pista.",
-  "pegadinha": "Pensar que todos os veículos têm o limite reduzido.",
-  "conhecimento": "Leves: 110 (dupla) e 100 (simples). Demais: 90 nas duas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-23",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima do caminhão",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia de pista dupla sem sinalização, com tempo bom e trânsito livre, a velocidade mínima para um caminhão é de 55 km/h, metade do limite previsto para a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o caminhão, a máxima nessa rodovia é de 90 km/h. A metade é 45 km/h. O valor de 55 km/h é a mínima do automóvel, cujo limite é de 110 km/h.",
-  "pegadinha": "Usar a máxima do automóvel para calcular a mínima do caminhão.",
-  "conhecimento": "Mínima do caminhão em rodovia sem placa: 45 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prioridade das ações dos órgãos",
-  "dificuldade": 5,
-  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito darão prioridade, em suas ações, à preservação da saúde e do meio ambiente, nela incluída a defesa da vida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ordem está invertida. O art. 1º, § 5º, dá prioridade à defesa da vida, e é dentro dela que entram a preservação da saúde e a do meio ambiente.",
-  "pegadinha": "As palavras são as da lei, mas trocadas de lugar.",
-  "conhecimento": "Prioridade à defesa da vida, nela incluídas a saúde e o meio ambiente (art. 1º, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "a quem o Código se aplica",
-  "dificuldade": 5,
-  "enunciado": "As disposições do CTB aplicam-se aos condutores de veículos estrangeiros em circulação no País e alcançam também veículos sem motor, como as bicicletas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º manda aplicar o Código a qualquer veículo e aos proprietários e condutores de veículos nacionais ou estrangeiros. “Qualquer veículo” inclui os que não têm motor.",
-  "pegadinha": "Pensar que só veículo automotor segue o Código.",
-  "conhecimento": "O CTB vale para qualquer veículo e para veículos nacionais ou estrangeiros (art. 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "regulamentação do uso das vias",
-  "dificuldade": 5,
-  "enunciado": "Compete ao órgão ou entidade com circunscrição sobre a via regulamentar o seu uso, podendo considerar as peculiaridades locais e as circunstâncias especiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que diz o art. 2º. Circunscrição é a área em que o órgão tem poder. Por isso uma rua pode ter regra de uso diferente da de outra cidade, sempre dentro do CTB.",
-  "pegadinha": "Atribuir essa tarefa sempre ao Detran.",
-  "conhecimento": "O uso da via é regulamentado por quem tem circunscrição sobre ela (art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "dever de garantir o trânsito seguro",
-  "dificuldade": 5,
-  "enunciado": "O trânsito em condições seguras é direito de todos e dever dos condutores e dos pedestres, cabendo aos órgãos do Sistema Nacional de Trânsito atuação apenas subsidiária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, § 2º, diz que o trânsito seguro é direito de todos e dever dos órgãos e entidades do Sistema Nacional de Trânsito. O dever é direto, e não subsidiário, ou seja, não fica só para quando os outros falham.",
-  "pegadinha": "Condutores também têm deveres, mas não é isso que diz o § 2º.",
-  "conhecimento": "Trânsito seguro: direito de todos e dever dos órgãos do SNT (art. 1º, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "competência para legislar",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias mantidas pelo estado, a criação de infrações de trânsito diversas das previstas no CTB cabe à lei estadual, independentemente de autorização em lei complementar federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Legislar sobre trânsito é competência privativa da União (Constituição, art. 22, XI). O estado só pode tratar de questões específicas se uma lei complementar federal autorizar. Cuidar da rodovia não dá poder de criar infração.",
-  "pegadinha": "Confundir administrar a via com legislar sobre trânsito.",
-  "conhecimento": "Só a União legisla sobre trânsito; o estado depende de lei complementar (art. 22, XI e parágrafo único).",
+  "explicacao": "A expectativa existia quando o depósito foi aberto. O que se esperava era que a conferência já estivesse pronta. A frase não informa se o vigia cumpriu a tarefa.",
+  "pegadinha": "Uma ação dada como concluída dentro de uma expectativa pode nem ter ocorrido.",
+  "conhecimento": "O mais-que-perfeito do subjuntivo pode indicar uma ação esperada como anterior a um marco passado.",
   "origem": "inedita"
  }
 ];

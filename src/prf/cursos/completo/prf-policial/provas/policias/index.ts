@@ -560,4 +560,31 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "pmto21",
+    titulo: "PM-TO 2021",
+    subtitulo: "Praça (QPPM) · prova de 6/6/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Língua Portuguesa", "total": 19}, {"nome": "Atualidades e conhecimentos acerca do estado do Tocantins", "total": 7}, {"nome": "Noções de Informática", "total": 3}, {"nome": "Noções de Direito", "total": 10}, {"nome": "Normas relativas à PMTO", "total": 10}, {"nome": "Raciocínio Lógico", "total": 5}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 4 questões, que ficaram fora: 1, 27, 31 e 32. As questões 28 e 30 dependem de figura e também ficaram fora. Depois dos recursos, a banca mudou o gabarito: 53 (de D para B).",
+    pagina: "https://www.cebraspe.org.br/concursos/PM_TO_20_QPPM",
+    carregar: () =>
+      import("./pmto21").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pmto21",
+            prova: "PM-TO 2021 — Praça (QPPM)",
+            banca: "Cebraspe",
+            aplicadaEm: "06/06/2021",
+            fonte: "Cebraspe — 2021 — PM-TO — Praça (QPPM) — prova de 6/6/2021",
+            cadernos: { comum: "PM_TO_20_QPPM" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];

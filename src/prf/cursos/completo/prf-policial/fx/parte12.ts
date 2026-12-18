@@ -3,6 +3,978 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-09-1-04",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Conclusão em um marco futuro",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o que já estará pronto no instante da chegada.",
+  "enunciado": "Em “Quando o comboio chegar, teremos recolhido os cones”, a substituição de “teremos recolhido” por “recolheremos” manteria a correção gramatical e a indicação de que o recolhimento estará concluído à chegada do comboio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas formas combinam com “quando o comboio chegar”. O futuro composto apresenta o trabalho como já concluído naquele momento. O simples situa o recolhimento por ocasião da chegada.",
+  "pegadinha": "A correção das duas construções encobre a mudança na ordem dos fatos.",
+  "conhecimento": "O futuro composto pode apresentar uma ação como concluída em determinado ponto do futuro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-05",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Simultaneidade e ação pontual",
+  "dificuldade": 5,
+  "raciocinio": "Compare a duração atribuída à passagem do trem nas duas versões.",
+  "enunciado": "No trecho “Enquanto a equipe media o terreno, um trem passava pela ponte”, a troca de “passava” por “passou” conservaria a sobreposição temporal e a apresentação das duas ações como processos em curso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A passagem ainda ocorre durante a medição. Com “passou”, porém, ela é vista como um evento completo. Só a medição continua apresentada em seu desenrolar.",
+  "pegadinha": "Dois fatos podem coincidir no tempo e ser apresentados de maneiras diferentes.",
+  "conhecimento": "O imperfeito pode mostrar a ação em curso, e o perfeito pode destacar um fato concluído dentro desse intervalo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-06",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Presente com valor de futuro",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quando vale o compromisso e quando se dará o envio.",
+  "enunciado": "Na declaração “Garanto que amanhã envio a cópia assim que receber o original”, o emprego de “envio” em lugar de “enviarei” é compatível tanto com o presente de “garanto” quanto com o futuro do subjuntivo em “receber”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A garantia é dada agora. A palavra “amanhã” projeta o envio para o futuro. O recebimento do original marca o momento a partir do qual a promessa será cumprida.",
+  "pegadinha": "A forma “envio” não torna o envio simultâneo à promessa.",
+  "conhecimento": "O presente do indicativo pode expressar compromisso futuro quando o contexto situa a ação depois da fala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-07",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Hipótese em oração relativa",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o perfil hipotético do equipamento ao cenário em que ele seria usado.",
+  "enunciado": "Em “Num posto sem energia, precisaríamos de um rádio que funcionasse com pilhas”, o emprego de “funcionará” em lugar de “funcionasse” preservaria o caráter hipotético tanto da necessidade quanto do funcionamento do aparelho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Precisaríamos” cria uma situação imaginada. “Funcionasse” descreve uma característica desejada nesse cenário. “Funcionará” apresenta o funcionamento como previsão, fora desse mesmo plano de hipótese.",
+  "pegadinha": "Manter o primeiro verbo não garante que a característica desejada continue hipotética.",
+  "conhecimento": "O imperfeito do subjuntivo pode caracterizar um objeto procurado em situação expressa pelo futuro do pretérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-08",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Repetição até o presente",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o período de observação continua aberto no momento do relato.",
+  "enunciado": "Em “Desde que a balsa voltou a operar, a fila vem atingindo o cruzamento quase todas as tardes”, a redação “tem atingido” preservaria tanto a repetição das ocorrências quanto o vínculo delas com o presente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A volta da balsa marca o início do período observado. “Vem atingindo” e “tem atingido” indicam que o fato se repete até agora. A fila não precisa permanecer ali o dia inteiro.",
+  "pegadinha": "A continuidade do hábito não significa que cada ocorrência seja contínua.",
+  "conhecimento": "Em contexto de repetição até o presente, “vir” com gerúndio pode equivaler a “ter” no presente com particípio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-09",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Futuro em declaração passada",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a data em que se fez a previsão do momento a partir do qual se conta o futuro.",
+  "enunciado": "Em “A técnica informou ontem que o novo painel entrará em operação amanhã”, é dispensável a substituição de “entrará” por “entraria” para adequar a correlação verbal à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A informação foi dada ontem. Para quem relata a notícia hoje, a entrada em operação ainda é futura. Por isso, “entrará” combina com “informou”.",
+  "pegadinha": "A flexão passada de “informou” pode induzir à troca automática por “entraria”.",
+  "conhecimento": "Uma declaração passada pode conter futuro do presente se o fato anunciado ainda for futuro para quem a relata.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-10",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Mais-que-perfeito e futuro do pretérito composto",
+  "dificuldade": 5,
+  "raciocinio": "Compare o grau de certeza sobre a saída e a posição dela em relação à revista.",
+  "enunciado": "Em “Ao iniciar a revista, o fiscal constatou que um passageiro já deixara o ônibus”, tanto “havia deixado” quanto “teria deixado” reproduziriam o tempo verbal de “deixara” e o valor de fato constatado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Deixara” e “havia deixado” indicam uma saída anterior à constatação. “Teria deixado” é futuro do pretérito composto e pode sugerir uma informação ainda incerta. Só a primeira troca mantém o tempo e o valor originais.",
+  "pegadinha": "O particípio idêntico nas duas propostas esconde a diferença entre os auxiliares.",
+  "conhecimento": "O mais-que-perfeito simples equivale à forma composta com “ter” ou “haver” no imperfeito do indicativo e particípio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-11",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Dois-pontos, aspas, travessão e outros sinais",
+  "subassunto": "Dois-pontos diante de oração apositiva",
+  "dificuldade": 5,
+  "raciocinio": "Confira o que a oração iniciada por “que” explica em cada redação.",
+  "enunciado": "Em “A equipe solicitou uma única providência: que o portão permanecesse aberto”, a supressão de “uma única providência” exigiria também a retirada dos dois-pontos, mantidas as demais palavras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A oração após os dois-pontos explica qual é a providência. Com a retirada desse nome, a oração completa diretamente o verbo. Escreve-se “A equipe solicitou que o portão permanecesse aberto”.",
+  "pegadinha": "A presença de “que” nas duas versões disfarça a mudança de função da oração.",
+  "conhecimento": "Os dois-pontos podem introduzir uma oração que explica um nome anterior, mas não devem separar o verbo de seu complemento direto nessa construção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-12",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Dois-pontos, aspas, travessão e outros sinais",
+  "subassunto": "Vírgula após travessão de fechamento",
+  "dificuldade": 5,
+  "raciocinio": "Retire o comentário e examine a ligação com “mas”.",
+  "enunciado": "Em “A sirene tocou — segundo os moradores, por vários minutos —, mas ninguém saiu”, a troca dos dois travessões por parênteses exigiria deslocar a vírgula que antecede “mas” para antes do parêntese de fechamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem o comentário, lê-se “A sirene tocou, mas ninguém saiu”. A vírgula pertence à frase principal. Na nova versão, ela fica depois do parêntese de fechamento, antes de “mas”.",
+  "pegadinha": "A proximidade da vírgula com o comentário pode sugerir que ela faz parte dele.",
+  "conhecimento": "A vírgula exigida pela frase principal fica depois do sinal que fecha a intercalação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-13",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Adjetivos que distinguem espécies",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua os dois grupos designados pelo substantivo plural.",
+  "enunciado": "Ao se reescrever “o turno diurno e o noturno” como “os turnos diurno e noturno”, mantém-se a referência a dois turnos distintos, mas a concordância nominal exige a correção para “os turnos diurnos e noturnos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Há um turno diurno e um turno noturno. O plural de “turnos” reúne os dois, mas cada adjetivo caracteriza apenas um deles. A forma adequada é “os turnos diurno e noturno”.",
+  "pegadinha": "O plural do nome pode levar à flexão indevida dos adjetivos que individualizam os turnos.",
+  "conhecimento": "Com um substantivo no plural, adjetivos no singular podem identificar separadamente cada uma das unidades referidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-14",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância nominal",
+  "subassunto": "Mesmo como reforço e como advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Teste os sentidos de “próprias” e “de fato” em cada posição.",
+  "enunciado": "Em “Elas mesmas admitiram que as peças eram mesmo caras”, a forma “mesmas” concorda com “Elas”, ao passo que a flexão de “mesmo” para concordar com “peças” seria indevida no sentido de “de fato”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Elas mesmas” equivale a “elas próprias”. O segundo “mesmo” significa “de fato” e não varia. O feminino plural de “peças” não altera esse uso.",
+  "pegadinha": "A presença de duas formas femininas no plural pode levar a associar o segundo “mesmo” a “peças”.",
+  "conhecimento": "“Mesmo” concorda com o nome que reforça e fica invariável quando equivale a “de fato”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-15",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Regência de contemporâneo",
+  "dificuldade": 5,
+  "raciocinio": "Separe a relação de época da relação de precedência.",
+  "enunciado": "Na passagem “O galpão é contemporâneo do cais e anterior ao armazém”, seria lícito uniformizar a preposição dos dois complementos mediante a substituição de “do cais” por “ao cais”, preservadas as relações de tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Contemporâneo” admite “de” e “a” para indicar a mesma época. “Anterior” já se liga a “armazém” por “a”. O galpão continua sendo da época do cais e mais antigo que o armazém.",
+  "pegadinha": "A construção mais familiar com “de” pode parecer obrigatória.",
+  "conhecimento": "Na indicação de época, admitem-se “contemporâneo de” e “contemporâneo a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-16",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Atentado a e atentado contra",
+  "dificuldade": 5,
+  "raciocinio": "Verifique as formas de ligar o ato ao bem atingido.",
+  "enunciado": "No trecho “O bloqueio foi descrito como um atentado contra o livre trânsito de pedestres”, a redação “um atentado ao livre trânsito de pedestres” manteria a correção e a identificação do alvo do atentado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O substantivo “atentado” admite “contra” e “a” para introduzir o alvo. Com o artigo de “o livre trânsito”, a segunda forma resulta em “ao livre trânsito”. O alvo permanece o mesmo.",
+  "pegadinha": "A ideia de oposição pode fazer “contra” parecer indispensável.",
+  "conhecimento": "O alvo de um atentado pode ser introduzido por “a” ou “contra”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-17",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Regência do advérbio contrariamente",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra que liga “ao parecer” ao restante da frase.",
+  "enunciado": "Em “Contrariamente ao parecer inicial, a comissão recomendou o reparo”, a preposição presente em “ao parecer” decorre da regência nominal e seria dispensável caso se substituísse “contrariamente” por “em sentido contrário”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O advérbio “contrariamente” pede a preposição “a”. O adjetivo “contrário” também a pede nesse sentido. A nova redação é “em sentido contrário ao parecer inicial”.",
+  "pegadinha": "A preposição “em” introduz “sentido” e não supre a ligação de “contrário” com “parecer”.",
+  "conhecimento": "Tanto “contrariamente” quanto “contrário” admitem complemento introduzido por “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-18",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Respeito por e respeito a",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o destinatário do respeito da pessoa que o demonstra.",
+  "enunciado": "Em “O respeito dos veteranos pelos novatos surpreendeu a chefia”, a leitura segundo a qual os novatos recebiam o respeito dos veteranos subsiste na redação “O respeito dos veteranos aos novatos surpreendeu a chefia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Dos veteranos” identifica quem demonstrava respeito. Tanto “pelos novatos” quanto “aos novatos” indicam a quem ele se dirigia. A troca não inverte os papéis.",
+  "pegadinha": "Dois grupos ligados ao mesmo substantivo podem exercer papéis distintos.",
+  "conhecimento": "“Respeito” admite “a” e “por” para indicar a quem se dirige o sentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-19",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Regência de ansioso diante de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Teste a preposição pouco usual diante da ação desejada.",
+  "enunciado": "Com o sentido de grande desejo de rever a família, a expressão “ansioso de rever os filhos” admite, sem prejuízo da regência nominal, tanto a redação “ansioso por rever os filhos” quanto “ansioso para rever os filhos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O adjetivo “ansioso” pode indicar desejo intenso. Nesse uso, “de”, “por” e “para” podem ligar o adjetivo à ação desejada. A primeira forma é válida mesmo que soe menos familiar.",
+  "pegadinha": "A pouca familiaridade com “ansioso de” pode levar à rejeição da construção inicial.",
+  "conhecimento": "“Ansioso” no sentido de desejoso admite “de”, “por” e “para” diante de infinitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-20",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Complemento de substantivo diante de oração",
+  "dificuldade": 5,
+  "raciocinio": "Compare a ligação de “consciente” e “consciência” com o fato mencionado.",
+  "enunciado": "A passagem de “A equipe estava consciente de que o piso cederia” para “A equipe tinha consciência que o piso cederia” preserva a regência nominal, já que o termo regente passa de adjetivo a substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem está consciente de algo tem consciência de algo. A presença de uma oração não elimina o “de”. Escreve-se “tinha consciência de que o piso cederia”.",
+  "pegadinha": "A sequência “de que” pode soar excessiva mesmo quando o nome pede a preposição.",
+  "conhecimento": "O complemento que indica o conteúdo de “consciência” é introduzido por “de” nessa construção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-21",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Preposição comum a dois adjetivos",
+  "dificuldade": 5,
+  "raciocinio": "Desfaça a coordenação e teste a ligação de cada adjetivo com “ofício”.",
+  "enunciado": "Em “O desgaste físico é peculiar e inerente ao ofício”, o segmento “ao ofício” pode completar simultaneamente os dois adjetivos, sem necessidade de se repetir a preposição depois de “peculiar”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Diz-se “peculiar ao ofício” e “inerente ao ofício”. Como os dois adjetivos pedem “a” e se referem ao mesmo ofício, basta expressar o complemento uma vez.",
+  "pegadinha": "A proximidade de “inerente” pode ocultar a ligação de “ao ofício” com “peculiar”.",
+  "conhecimento": "Adjetivos de regência coincidente podem compartilhar um complemento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-22",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Preposição em complemento de superior",
+  "dificuldade": 5,
+  "raciocinio": "Compare uma relação de equivalência com outra de superioridade.",
+  "enunciado": "Na redação “O custo do reparo é equivalente ao da remoção”, o uso de “superior” em lugar de “equivalente” alteraria a comparação e exigiria a substituição de “ao da remoção” por “do que o da remoção”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A comparação passaria de igualdade para superioridade. O adjetivo “superior” pede “a”, assim como “equivalente”. A forma adequada é “superior ao da remoção”.",
+  "pegadinha": "A construção “mais alto do que” induz ao uso da mesma ligação com “superior”.",
+  "conhecimento": "O adjetivo “superior” introduz por “a” o termo tomado como referência na comparação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-23",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Regência com pronome relativo",
+  "dificuldade": 5,
+  "raciocinio": "Reponha “o encargo” depois de cada adjetivo e identifique a preposição.",
+  "enunciado": "Em “O encargo a que os auxiliares estavam habituados deixou de existir”, a substituição de “habituados” por “isentos” exigiria alterar a preposição antes do relativo, passando o início do período a “O encargo do que os auxiliares estavam isentos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os auxiliares estavam habituados ao encargo e isentos do encargo. Na segunda construção, o artigo já acompanha “encargo” no início da frase. Antes do relativo fica só a preposição, em “O encargo de que os auxiliares estavam isentos”.",
+  "pegadinha": "A forma “isentos do encargo” induz a transportar o artigo junto com a preposição.",
+  "conhecimento": "Em “isento de”, a preposição “de” antecede o relativo “que” sem levar consigo o artigo do antecedente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-24",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Regente em complemento encaixado",
+  "dificuldade": 5,
+  "raciocinio": "Separe o objeto do incentivo daquilo que é usado.",
+  "enunciado": "No trecho “O manual contém um incentivo ao uso de capacetes”, a preposição de “ao uso” é regida por “incentivo”, e a de “de capacetes” introduz um segundo complemento diretamente subordinado a esse mesmo substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O incentivo diz respeito ao uso. O que se usa são os capacetes. Assim, “de capacetes” completa “uso”, e o conjunto “ao uso de capacetes” completa “incentivo”.",
+  "pegadinha": "Dois segmentos preposicionados seguidos podem depender de nomes diferentes.",
+  "conhecimento": "Um substantivo que integra o complemento de outro nome pode reger seu próprio complemento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-25",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Mudança do nome regente com manutenção da preposição",
+  "dificuldade": 5,
+  "raciocinio": "Compare a preposição de cada nome com a que abre a indicação da atividade.",
+  "enunciado": "No trecho “A auxiliar era hábil na conferência dos lotes, mas negligente no registro das perdas”, a regência nominal permaneceria correta se os segmentos iniciados por “na” e “no” fossem permutados entre si.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois adjetivos aceitam “em” para indicar a atividade avaliada. Pode-se dizer “hábil no registro das perdas” e “negligente na conferência dos lotes”. Muda a avaliação de cada tarefa, mas a regência continua correta.",
+  "pegadinha": "A inversão das qualidades atribuídas às tarefas não produz erro de regência.",
+  "conhecimento": "“Hábil” e “negligente” admitem “em” antes da indicação da atividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-01",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "critério de classificação",
+  "dificuldade": 5,
+  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
+  "pegadinha": "Achar que via do município é sempre via urbana.",
+  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-02",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via de trânsito rápido",
+  "dificuldade": 5,
+  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
+  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
+  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-03",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "travessia de pedestres em nível",
+  "dificuldade": 5,
+  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
+  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
+  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-04",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via coletora",
+  "dificuldade": 5,
+  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
+  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
+  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-05",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "arterial e coletora",
+  "dificuldade": 5,
+  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
+  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
+  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-06",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via local",
+  "dificuldade": 5,
+  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
+  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
+  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-07",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "rodovia e estrada",
+  "dificuldade": 5,
+  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
+  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
+  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-08",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "rodovia de pista simples",
+  "dificuldade": 5,
+  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
+  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
+  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-09",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "acesso aos lotes na arterial",
+  "dificuldade": 5,
+  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
+  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
+  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-10",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "conceito de via urbana",
+  "dificuldade": 5,
+  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
+  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
+  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-11",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "caso de via local",
+  "dificuldade": 5,
+  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
+  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
+  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-12",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "avenida com canteiro central",
+  "dificuldade": 5,
+  "enunciado": "A existência de canteiro central e de três faixas de rolamento por sentido não é suficiente para enquadrar como via de trânsito rápido uma avenida que possua cruzamentos em nível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Número de faixas e canteiro central não fazem parte da definição. O que decide é não ter interseção em nível, acesso direto aos lotes nem travessia de pedestres em nível. Com cruzamento em nível, não é de trânsito rápido.",
+  "pegadinha": "Aparência de via expressa não é critério legal.",
+  "conhecimento": "Largura, faixas e canteiro não definem a via de trânsito rápido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-13",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "passarela de pedestres",
+  "dificuldade": 5,
+  "enunciado": "A existência de passarela elevada para a travessia de pedestres é compatível com a classificação de uma via urbana como via de trânsito rápido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei afasta apenas a travessia de pedestres em nível, no mesmo plano da pista. Passarela fica acima da via, em desnível, e não impede a classificação.",
+  "pegadinha": "Entender que pedestre não pode cruzar a via de nenhum modo.",
+  "conhecimento": "Na via de trânsito rápido é vedada a travessia em nível, não a travessia em desnível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-14",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "espécies de via urbana",
+  "dificuldade": 5,
+  "enunciado": "O caminho sem pavimentação, aberto à circulação pública, situado na área urbana e com imóveis edificados ao longo de sua extensão, enquadra-se no conceito de estrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Estrada é a via rural não pavimentada. O caminho descrito está na área urbana e tem imóveis edificados ao longo da extensão, o que corresponde ao conceito de via urbana. A falta de pavimento não muda isso.",
+  "pegadinha": "Ver “sem pavimentação” e concluir logo que é estrada.",
+  "conhecimento": "Pavimentação separa rodovia de estrada, que são vias rurais. Não define a via urbana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-15",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via urbana pavimentada",
+  "dificuldade": 5,
+  "enunciado": "Uma avenida de pista dupla e pavimentada, situada em área urbana e margeada por imóveis edificados, não se enquadra no conceito de rodovia, ainda que ligue dois bairros distantes entre si.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
+  "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
+  "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-16",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "mínima da via de trânsito rápido",
+  "dificuldade": 5,
+  "enunciado": "Na ausência de sinalização e em condições normais de trânsito, a velocidade mínima em uma via de trânsito rápido coincide com a velocidade máxima de uma via coletora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem placa, a via de trânsito rápido tem máxima de 80 km/h. A mínima é a metade: 40 km/h. Esse é o limite máximo da via coletora sem placa.",
+  "pegadinha": "É preciso lembrar os dois limites e ainda fazer a metade.",
+  "conhecimento": "Mínima = metade da máxima; trânsito rápido 80 km/h, coletora 40 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-17",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "base de cálculo da mínima",
+  "dificuldade": 5,
+  "enunciado": "Em trecho de rodovia de pista simples com placa de máxima de 80 km/h, tempo bom e pista livre, o automóvel que segue a 45 km/h transita abaixo da velocidade mínima, calculada sobre o limite legal de 100 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A metade é calculada sobre a máxima estabelecida para a via. Havendo placa de 80 km/h, a mínima é 40 km/h. A 45 km/h, o automóvel está acima da mínima.",
+  "pegadinha": "Calcular a metade sobre a tabela do Código, e não sobre a placa.",
+  "conhecimento": "A mínima é a metade da máxima que vale no local, inclusive a da placa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-18",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "limite nas estradas",
+  "dificuldade": 5,
+  "enunciado": "Nas estradas sem sinalização regulamentadora, o limite máximo de velocidade é o mesmo para uma motocicleta, um automóvel e um caminhão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na estrada, que é via rural sem pavimento, o limite é de 60 km/h para todos. A diferença por tipo de veículo só existe nas rodovias.",
+  "pegadinha": "Levar para a estrada a divisão por veículos das rodovias.",
+  "conhecimento": "Estrada sem placa: 60 km/h para qualquer veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-19",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "limite de ônibus nas rodovias",
+  "dificuldade": 5,
+  "enunciado": "Sem sinalização regulamentadora, a velocidade máxima de um ônibus é de 100 km/h nas rodovias de pista dupla e de 90 km/h nas rodovias de pista simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ônibus está entre os “demais veículos”, com limite de 90 km/h nas rodovias, tanto de pista dupla quanto de pista simples. O limite de 100 km/h é o dos veículos leves na pista simples.",
+  "pegadinha": "A mudança de pista só altera o limite dos veículos leves.",
+  "conhecimento": "Demais veículos: 90 km/h nas rodovias, com pista dupla ou simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-20",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "limite maior por sinalização",
+  "dificuldade": 5,
+  "enunciado": "É lícito ao órgão com circunscrição sobre uma rodovia de pista dupla regulamentar, por meio de sinalização, velocidade máxima de 120 km/h para automóveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 61, § 2º, permite ao órgão fixar, por sinalização, velocidades superiores ou inferiores às do Código. Os 110 km/h valem só onde não há placa.",
+  "pegadinha": "Achar que o órgão só pode reduzir a velocidade.",
+  "conhecimento": "A sinalização pode fixar limite maior ou menor que o da tabela (art. 61, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-21",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "quem regulamenta a velocidade",
+  "dificuldade": 5,
+  "enunciado": "A fixação, por sinalização, de velocidade máxima superior à prevista no CTB para a ausência de placas depende de autorização do Contran, enquanto a fixação de velocidade inferior cabe ao órgão com circunscrição sobre a via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O mesmo órgão, aquele com circunscrição sobre a via, pode fixar limites superiores ou inferiores. O CTB não exige autorização do Contran em nenhum dos casos.",
+  "pegadinha": "A segunda parte é verdadeira e dá confiança à primeira.",
+  "conhecimento": "O órgão com circunscrição sobre a via regulamenta velocidades superiores ou inferiores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-22",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "mudança de pista dupla para simples",
+  "dificuldade": 5,
+  "enunciado": "Em rodovia sem placas de velocidade, a passagem de um trecho de pista dupla para um de pista simples reduz o limite máximo do automóvel em 10 km/h, mas não altera o do caminhão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O automóvel passa de 110 para 100 km/h. O caminhão continua com 90 km/h, porque esse limite é igual nos dois tipos de pista.",
+  "pegadinha": "Pensar que todos os veículos têm o limite reduzido.",
+  "conhecimento": "Leves: 110 (dupla) e 100 (simples). Demais: 90 nas duas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-23",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "mínima do caminhão",
+  "dificuldade": 5,
+  "enunciado": "Em rodovia de pista dupla sem sinalização, com tempo bom e trânsito livre, a velocidade mínima para um caminhão é de 55 km/h, metade do limite previsto para a via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o caminhão, a máxima nessa rodovia é de 90 km/h. A metade é 45 km/h. O valor de 55 km/h é a mínima do automóvel, cujo limite é de 110 km/h.",
+  "pegadinha": "Usar a máxima do automóvel para calcular a mínima do caminhão.",
+  "conhecimento": "Mínima do caminhão em rodovia sem placa: 45 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-01",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Disposições preliminares e vias terrestres",
+  "subassunto": "prioridade das ações dos órgãos",
+  "dificuldade": 5,
+  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito darão prioridade, em suas ações, à preservação da saúde e do meio ambiente, nela incluída a defesa da vida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ordem está invertida. O art. 1º, § 5º, dá prioridade à defesa da vida, e é dentro dela que entram a preservação da saúde e a do meio ambiente.",
+  "pegadinha": "As palavras são as da lei, mas trocadas de lugar.",
+  "conhecimento": "Prioridade à defesa da vida, nela incluídas a saúde e o meio ambiente (art. 1º, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-02",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Disposições preliminares e vias terrestres",
+  "subassunto": "a quem o Código se aplica",
+  "dificuldade": 5,
+  "enunciado": "As disposições do CTB aplicam-se aos condutores de veículos estrangeiros em circulação no País e alcançam também veículos sem motor, como as bicicletas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º manda aplicar o Código a qualquer veículo e aos proprietários e condutores de veículos nacionais ou estrangeiros. “Qualquer veículo” inclui os que não têm motor.",
+  "pegadinha": "Pensar que só veículo automotor segue o Código.",
+  "conhecimento": "O CTB vale para qualquer veículo e para veículos nacionais ou estrangeiros (art. 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-03",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Disposições preliminares e vias terrestres",
+  "subassunto": "regulamentação do uso das vias",
+  "dificuldade": 5,
+  "enunciado": "Compete ao órgão ou entidade com circunscrição sobre a via regulamentar o seu uso, podendo considerar as peculiaridades locais e as circunstâncias especiais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 2º. Circunscrição é a área em que o órgão tem poder. Por isso uma rua pode ter regra de uso diferente da de outra cidade, sempre dentro do CTB.",
+  "pegadinha": "Atribuir essa tarefa sempre ao Detran.",
+  "conhecimento": "O uso da via é regulamentado por quem tem circunscrição sobre ela (art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-04",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Disposições preliminares e vias terrestres",
+  "subassunto": "dever de garantir o trânsito seguro",
+  "dificuldade": 5,
+  "enunciado": "O trânsito em condições seguras é direito de todos e dever dos condutores e dos pedestres, cabendo aos órgãos do Sistema Nacional de Trânsito atuação apenas subsidiária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, diz que o trânsito seguro é direito de todos e dever dos órgãos e entidades do Sistema Nacional de Trânsito. O dever é direto, e não subsidiário, ou seja, não fica só para quando os outros falham.",
+  "pegadinha": "Condutores também têm deveres, mas não é isso que diz o § 2º.",
+  "conhecimento": "Trânsito seguro: direito de todos e dever dos órgãos do SNT (art. 1º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-05",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Disposições preliminares e vias terrestres",
+  "subassunto": "competência para legislar",
+  "dificuldade": 5,
+  "enunciado": "Nas rodovias mantidas pelo estado, a criação de infrações de trânsito diversas das previstas no CTB cabe à lei estadual, independentemente de autorização em lei complementar federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Legislar sobre trânsito é competência privativa da União (Constituição, art. 22, XI). O estado só pode tratar de questões específicas se uma lei complementar federal autorizar. Cuidar da rodovia não dá poder de criar infração.",
+  "pegadinha": "Confundir administrar a via com legislar sobre trânsito.",
+  "conhecimento": "Só a União legisla sobre trânsito; o estado depende de lei complementar (art. 22, XI e parágrafo único).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-01-2-06",
   "materia": "transito",
   "aula": "transito-01",
