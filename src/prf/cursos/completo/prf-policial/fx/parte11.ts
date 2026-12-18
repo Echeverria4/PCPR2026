@@ -1823,6 +1823,846 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-02-1-01",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Muito e mais: advérbio ou pronome",
+  "dificuldade": 5,
+  "raciocinio": "Veja a palavra que vem logo depois: substantivo, ou adjetivo e advérbio.",
+  "enunciado": "No período “As equipes, muito bem treinadas, receberam mais recursos e muitas viaturas novas”, “muito” é advérbio invariável, enquanto “mais” e “muitas”, por acompanharem substantivos, classificam-se como pronomes indefinidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Junto de adjetivo ou de outro advérbio, “muito” e “mais” são advérbios e não variam: em “muito bem treinadas”, “muito” intensifica o advérbio “bem”. Ao lado de substantivo, passam a pronomes indefinidos: “mais recursos”, “muitas viaturas”. O “mais” não mostra flexão, mas a classe muda do mesmo modo.",
+  "pegadinha": "Achar que “mais”, por não variar na forma, só pode ser advérbio.",
+  "conhecimento": "Ao lado de substantivo: pronome; ao lado de adjetivo ou advérbio: advérbio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-02",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Todo no sentido de completamente",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “completamente” e veja se a flexão é a usual.",
+  "enunciado": "Em “A agente voltou da ocorrência toda molhada”, a flexão de “toda” desrespeita a norma-padrão, pois, com o sentido de “completamente”, o termo é advérbio e deve ficar invariável: “todo molhada”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com o sentido de “completamente”, “todo” costuma concordar com a palavra a que se refere, mesmo funcionando como advérbio: “chegou todo sujo”, “ficou toda molhada”. Essa concordância é uma exceção aceita à invariabilidade do advérbio; logo, “toda molhada” está de acordo com a norma, e a forma imposta no item é que destoa do uso.",
+  "pegadinha": "Aplicar a “todo” a regra geral de invariabilidade do advérbio.",
+  "conhecimento": "“Todo” = completamente: concorda com o termo a que se refere.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-03",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbios interrogativos",
+  "dificuldade": 5,
+  "raciocinio": "Transforme em pergunta direta: “Por que deixou?”, “Onde guardou?”.",
+  "enunciado": "Em “O condutor não soube explicar por que deixara o acostamento nem onde havia guardado os documentos”, “por que” e “onde” introduzem interrogativas indiretas, valendo, respectivamente, como causa e lugar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Onde”, “quando”, “como” e “por que” são advérbios interrogativos tanto na pergunta direta quanto na indireta, que aparece depois de verbos como “saber” e “explicar”, sem ponto de interrogação. “Por que” é locução adverbial interrogativa de causa e, nesse uso, se escreve separado e sem acento; “onde” indica lugar.",
+  "pegadinha": "Pensar que só há interrogativa quando existe ponto de interrogação.",
+  "conhecimento": "Pergunta indireta também tem advérbio interrogativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-04",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Locução adverbial, prepositiva e conjuntiva",
+  "dificuldade": 5,
+  "raciocinio": "Olhe a última palavra da locução.",
+  "enunciado": "Em “A equipe parou a fim de vistoriar a carga, contanto que o motorista colaborasse”, “a fim de” e “contanto que” são locuções adverbiais de finalidade e de condição, já que exprimem circunstâncias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Locução prepositiva termina em preposição e equivale a uma preposição: “a fim de” = “para”. Locução conjuntiva termina em “que” e liga orações: “contanto que” = “desde que”. As duas exprimem finalidade e condição, mas não são locuções adverbiais; locução adverbial é, por exemplo, “a todo momento”.",
+  "pegadinha": "Classificar como adverbial toda locução que carrega ideia de circunstância.",
+  "conhecimento": "Termina em preposição: prepositiva; termina em “que”: conjuntiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-05",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Com efeito",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “de fato” e veja se o sentido se mantém.",
+  "enunciado": "No período “O laudo apontou falha nos freios; com efeito, o veículo não parou no teste de frenagem”, a locução “com efeito” tem valor conclusivo, equivale a “portanto” e introduz a consequência do que foi dito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Com efeito” é locução adverbial de afirmação: significa “de fato”, “realmente”, e reforça o que já foi dito. No exemplo, o resultado do teste confirma o laudo; não é uma conclusão tirada dele. A troca por “portanto” mudaria a relação entre as orações para conclusão.",
+  "pegadinha": "Confundir “com efeito” com conectivos conclusivos por causa da palavra “efeito”.",
+  "conhecimento": "“Com efeito” = de fato, realmente: afirmação e reforço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-06",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Interjeição e locução interjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a expressão vale por um grito de emoção.",
+  "enunciado": "Nas falas “Psiu, o rádio está chamando!” e “Quem me dera ser escalado no plantão de folga!”, “psiu” é interjeição de chamamento e “quem me dera”, locução interjetiva que exprime desejo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Interjeição é palavra invariável que mostra emoção ou chama a atenção. “Psiu” pode chamar alguém ou mandar calar; no exemplo, chama a atenção para o rádio. “Quem me dera”, com várias palavras, vale por uma interjeição de desejo: é locução interjetiva, como “ai de mim!” e “ora bolas!”.",
+  "pegadinha": "Analisar “quem me dera” como oração comum, com sujeito e verbo.",
+  "conhecimento": "Várias palavras com valor de interjeição: locução interjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-07",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbios de tempo pouco usados",
+  "dificuldade": 5,
+  "raciocinio": "Teste trocando “amiúde” por “frequentemente”.",
+  "enunciado": "Em “Doravante, a fiscalização ocorrerá amiúde nesse trecho”, “doravante” significa “daqui em diante” e “amiúde”, “de vez em quando”, ambos advérbios de tempo que projetam a ação para o futuro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Doravante” significa “daqui em diante” e lança a ação para o futuro. Já “amiúde” significa “com frequência”, “muitas vezes”, e não “de vez em quando”, que sugere pouca frequência. A troca inverte a ideia: o trecho anuncia fiscalização constante, não esporádica.",
+  "pegadinha": "Aceitar uma definição próxima, mas com intensidade oposta.",
+  "conhecimento": "Amiúde = frequentemente; doravante = daqui em diante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-08",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbios de modo pouco usados",
+  "dificuldade": 5,
+  "raciocinio": "Troque cada palavra pelo sinônimo e releia a frase.",
+  "enunciado": "Em “Os condutores, adrede combinados, bloquearam a pista, e debalde a equipe tentou dispersá-los”, “adrede” indica ação planejada antes e “debalde”, esforço em vão, ambos advérbios de modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Adrede” significa “de propósito, combinado antes”; “debalde” significa “em vão”. Os dois exprimem a maneira como a ação ocorreu e se classificam como advérbios de modo, ao lado de “acinte” (de propósito, para provocar) e de locuções como “às pressas” e “à toa”.",
+  "pegadinha": "Confundir “adrede” (planejado) com “acinte” (para provocar).",
+  "conhecimento": "Adrede: de caso pensado; debalde: em vão; acinte: para provocar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-09",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbios em -mente fora do modo",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “talvez”: se couber, é dúvida.",
+  "enunciado": "Em “Atualmente, a rodovia possivelmente recebe mais tráfego noturno”, os advérbios em “-mente” não são de modo: “atualmente” indica tempo, e “possivelmente”, afirmação, no grupo de “certamente” e “decerto”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quase todo advérbio em “-mente” é de modo, mas há exceções. “Atualmente” indica tempo, como o item afirma. “Possivelmente”, porém, exprime dúvida, ao lado de “talvez” e “porventura”; quem afirma com segurança são “certamente” e “decerto”.",
+  "pegadinha": "Juntar “possivelmente” e “certamente” por terem a mesma terminação.",
+  "conhecimento": "-mente nem sempre é modo: atualmente (tempo), certamente (afirmação), possivelmente (dúvida).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-10",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Mal como advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “bem”: se couber, é advérbio.",
+  "enunciado": "Em “A mal planejada operação terminou sem apreensões”, “mal” modifica o particípio “planejada” e é advérbio, como seria “bem” em “a bem planejada operação”, e não adjetivo ligado a “operação”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Mal” aí não qualifica o substantivo “operação”; ele diz como a operação foi planejada, modificando o particípio “planejada”. Por isso pode ser trocado por “bem” ou por “pessimamente” e não varia. É advérbio de modo, e não adjetivo.",
+  "pegadinha": "Achar que “mal” é adjetivo por estar perto de um substantivo.",
+  "conhecimento": "“Mal” antes de particípio: advérbio de modo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-11",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Adjetivo com valor de advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte: a palavra diz como foi a ação ou como estava o ser?",
+  "enunciado": "Em “As viaturas chegaram rápido ao local”, a troca de “rápido” por “rápidas” manteria classe e sentido, pois, nas duas versões, a palavra é adjetivo referente ao substantivo “viaturas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ligada ao verbo, “rápido” tem valor de advérbio e fica invariável: indica o modo de chegar. Na forma “rápidas”, a palavra passa a adjetivo referente a “viaturas” e descreve o estado delas na chegada. A classe e o sentido mudam.",
+  "pegadinha": "Achar que a flexão é só questão de concordância, sem mudança de classe.",
+  "conhecimento": "Adjetivo ligado ao verbo vira advérbio e não varia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-12",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbios em -mente em sequência",
+  "dificuldade": 5,
+  "raciocinio": "Restaure o sufixo e veja se a frase se mantém.",
+  "enunciado": "No período “O agente explicou a infração calma e objetivamente”, o sufixo “-mente” pode ficar só no último advérbio, e “calma”, apesar da forma feminina, conserva o valor de advérbio de modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando dois advérbios em “-mente” vêm coordenados, a norma permite deixar o sufixo apenas no último: “calma e objetivamente” = “calmamente e objetivamente”. A forma “calma” é a base feminina do advérbio, e não um adjetivo ligado a algum substantivo da frase.",
+  "pegadinha": "Tomar “calma” por adjetivo ou substantivo por estar sem o sufixo.",
+  "conhecimento": "Dois advérbios em -mente seguidos: o sufixo pode ficar só no último.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-13",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Classe e função",
+  "dificuldade": 5,
+  "raciocinio": "“Classe gramatical” pede nome de classe: advérbio, adjetivo, substantivo.",
+  "enunciado": "Ao pedir a classe gramatical de “ontem” em “Ontem a ponte foi interditada”, a resposta adequada é “adjunto adverbial de tempo”, pois a classe se identifica pelo papel que a palavra exerce na oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Classe é o tipo da palavra; função é o papel dela na frase. “Ontem” é advérbio de tempo (classe) e exerce a função de adjunto adverbial de tempo. Quem responde “adjunto adverbial” a uma pergunta sobre classe troca a morfologia pela sintaxe.",
+  "pegadinha": "Responder com a função quando a prova pede a classe.",
+  "conhecimento": "Classe: o que a palavra é. Função: o que ela faz na frase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-14",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Locuções",
+  "dificuldade": 5,
+  "raciocinio": "Ache a palavra única que substitui a locução.",
+  "enunciado": "Em “O agente agiu com prudência diante de uma ameaça de morte”, “com prudência” equivale a “prudentemente”, locução adverbial, e “de morte” equivale a “mortal”, locução adjetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Duas ou mais palavras podem valer por uma classe só. “Com prudência” liga-se ao verbo “agiu” e indica modo: locução adverbial (= prudentemente). “De morte” caracteriza o substantivo “ameaça”: locução adjetiva (= mortal). A troca pela palavra única revela a classe.",
+  "pegadinha": "Classificar as duas como adjetivas por começarem com preposição.",
+  "conhecimento": "Locução que caracteriza substantivo: adjetiva; que modifica verbo: adverbial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-15",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Numeral adjetivo e substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há substantivo ao lado do numeral.",
+  "enunciado": "Em “Duas testemunhas foram ouvidas; as duas confirmaram a versão”, o primeiro “duas” acompanha o substantivo e tem valor adjetivo, enquanto o segundo, sozinho, tem valor de substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O numeral muda de papel conforme a companhia. Junto de um substantivo, ele o determina, como faria um adjetivo: “duas testemunhas”. Sem substantivo ao lado, ele próprio é o núcleo do termo, com valor de substantivo: “as duas confirmaram”. Nos dois casos a classe continua sendo numeral.",
+  "pegadinha": "Achar que o segundo “duas” deixa de ser numeral.",
+  "conhecimento": "Numeral com substantivo: valor adjetivo; sozinho: valor substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-16",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Palavras que parecem numerais",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a palavra indica um número exato de posição.",
+  "enunciado": "Em “O penúltimo veículo da fila trazia carga de primeira qualidade”, “penúltimo” e “primeira” são numerais ordinais, pois ambos indicam a posição de um elemento dentro de uma série.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Último”, “penúltimo”, “antepenúltimo”, “anterior” e “posterior” são adjetivos, e não numerais. Em “de primeira qualidade”, o ordinal não marca posição: virou adjetivo (= excelente), por derivação imprópria. Nenhum dos dois é numeral ordinal no período.",
+  "pegadinha": "Ver ordem em “penúltimo” e esquecer o sentido de “primeira qualidade”.",
+  "conhecimento": "Penúltimo, último, anterior: adjetivos. “De primeira” = adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-17",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Numerais coletivos",
+  "dificuldade": 5,
+  "raciocinio": "Associe lustro a quinquênio.",
+  "enunciado": "Em “A duplicação da rodovia durou um lustro, e a interdição da ponte, apenas um tríduo”, “lustro” e “tríduo” são numerais coletivos que indicam, respectivamente, cinco anos e três dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Numerais coletivos indicam um conjunto exato. “Lustro”, como “quinquênio”, equivale a cinco anos; “tríduo” equivale a três dias; “novena”, a nove dias. Outros cobrados: “grosa” (doze dúzias), “biênio” (dois anos) e “decênio” (dez anos).",
+  "pegadinha": "Confundir “lustro” com dez anos (decênio).",
+  "conhecimento": "Lustro = 5 anos; tríduo = 3 dias; grosa = 12 dúzias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-18",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Gênero do numeral",
+  "dificuldade": 5,
+  "raciocinio": "Teste com outra centena: “trezentas” soa normal?",
+  "enunciado": "Em “Foram lavradas duzentas autuações durante a operação”, a flexão de “duzentas” está correta, mas apenas por exceção: entre os cardinais, só “um”, “dois” e “duzentos” variam em gênero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Variam em gênero “um/uma”, “dois/duas” e todas as centenas a partir de “duzentos”: duzentas, trezentas, quatrocentas, e assim por diante. Logo, “duzentas autuações” está correta, mas não por ser um caso isolado: “trezentas multas” e “quinhentas placas” seguem a mesma regra.",
+  "pegadinha": "Achar que a variação para em “duzentos”.",
+  "conhecimento": "Variam: um, dois e as centenas de duzentos em diante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-19",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Um: artigo ou numeral",
+  "dificuldade": 5,
+  "raciocinio": "Tente “um único”: se couber, é numeral.",
+  "enunciado": "Em “Apreenderam somente um fuzil no veículo” e “Num dia qualquer, o posto recebeu a denúncia”, o primeiro “um” é numeral, por indicar quantidade, e o segundo, contraído com “em”, é artigo indefinido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Um” é numeral quando indica quantidade exata, o que “somente” deixa claro: um, e não dois. É artigo indefinido quando apresenta algo vago, como em “num dia qualquer” (em + um). O teste é trocar por “um único”: só cabe no primeiro caso.",
+  "pegadinha": "Classificar todo “um” como artigo.",
+  "conhecimento": "Quantidade: numeral; ser vago: artigo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-20",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "O e a: três classes",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o “a” concorda com a palavra seguinte.",
+  "enunciado": "Em “A equipe seguiu a pé até a ponte e, ali, a encontrou interditada”, o “a” de “a pé” é artigo, o de “a ponte” também é artigo, e o de “a encontrou” é pronome oblíquo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“A” pode ter três classes. Antes de substantivo, determinando-o, é artigo: “a ponte”. Junto do verbo, retomando um ser, é pronome oblíquo: “a encontrou” (= encontrou ela, a ponte). Em locução como “a pé” ou “a trote”, é preposição; tanto que “pé” é masculino e não admitiria artigo feminino.",
+  "pegadinha": "Classificar como artigo todo “a” que vem antes de um substantivo.",
+  "conhecimento": "“A” antes de substantivo: artigo; junto do verbo: pronome; em locução: preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-21",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Só: denotativa ou adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “sozinho” ou por “apenas”.",
+  "enunciado": "Em “Só o motorista fumava charutos” e “O motorista fumava charutos só”, a mudança de posição altera a classe: no primeiro caso, “só” é palavra denotativa de exclusão; no segundo, adjetivo com o sentido de “sozinho”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Só o motorista fumava” = ninguém mais fumava: palavra denotativa de exclusão (= apenas). “Fumava charutos só” = fumava sozinho: adjetivo referente a “motorista”, que iria para o plural com sujeito plural (“fumavam sós”). A posição muda a classe e o sentido.",
+  "pegadinha": "Tratar “só” sempre como advérbio.",
+  "conhecimento": "Só = apenas: denotativa; só = sozinho: adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-22",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Posição do não",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em cada frase: o autor tem certeza ou dúvida?",
+  "enunciado": "As frases “Essa versão não pode ser verdadeira” e “Essa versão pode não ser verdadeira” têm o mesmo sentido, pois a posição do “não”, antes ou depois do auxiliar, não interfere na negação do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A posição do “não” muda o alcance da negação. “Não pode ser verdadeira” nega a possibilidade: exprime certeza de que é falsa. “Pode não ser verdadeira” mantém a possibilidade e nega só o “ser”: exprime dúvida. A primeira é categórica; a segunda, hipotética.",
+  "pegadinha": "Achar que o “não” nega a frase toda onde quer que esteja.",
+  "conhecimento": "“Não pode ser”: certeza; “pode não ser”: dúvida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-23",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Substantivo, adjetivo e artigo",
+  "subassunto": "Todo e todo o",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “qualquer” e por “inteira” e veja qual cabe.",
+  "enunciado": "Nas ordens “Toda viatura deve ser vistoriada” e “Toda a viatura deve ser vistoriada”, o artigo após “toda” é facultativo e não altera o sentido, que nos dois casos é o de “qualquer viatura”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem artigo, “toda viatura” significa “qualquer viatura”, cada uma delas. Com artigo, “toda a viatura” significa “a viatura inteira”, em todas as suas partes, como “a viatura toda”. A primeira ordem alcança a frota; a segunda, um único veículo por completo.",
+  "pegadinha": "Tratar o artigo como enfeite, sem efeito no sentido.",
+  "conhecimento": "Todo + substantivo: qualquer. Todo o + substantivo: inteiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-24",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Substantivo, adjetivo e artigo",
+  "subassunto": "Sem artigo, sentido geral",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o texto fala de qualquer um ou de um ser certo.",
+  "enunciado": "Em “O agente não aceita favor de condutor” e “O agente não aceitou o favor do condutor parado”, a ausência de artigo na primeira frase dá sentido genérico, e o artigo da segunda aponta um ser determinado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem artigo, o substantivo fica geral: “favor de condutor” é qualquer favor, de qualquer condutor. Com artigo, o ser é certo e identificado: “o favor do condutor parado”, aquele condutor específico. A mesma lógica explica a crase: “em casa” × “na casa da vizinha”.",
+  "pegadinha": "Achar que a falta de artigo é erro de redação.",
+  "conhecimento": "Sem artigo: sentido geral. Com artigo: ser determinado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-1-25",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Substantivo, adjetivo e artigo",
+  "subassunto": "Artigo que generaliza ou destaca",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a frase fala de um indivíduo ou da categoria inteira.",
+  "enunciado": "Em “O motorista profissional precisa de descanso” e “Na corporação, ele é o perito”, o primeiro artigo generaliza, alcançando toda a categoria, e o segundo destaca o ser como o mais conhecido ou o melhor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O artigo definido nem sempre aponta um ser já citado. Em “o motorista profissional precisa de descanso”, ele generaliza: vale para todo motorista profissional. Em “ele é o perito”, com ênfase, destaca o ser como referência no assunto, o mais conhecido ou o melhor.",
+  "pegadinha": "Achar que o artigo definido sempre retoma algo já mencionado.",
+  "conhecimento": "Artigo definido pode generalizar a espécie ou destacar um ser.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-01",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Compostos com elemento de ligação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o composto nomeia uma planta ou um animal.",
+  "enunciado": "Seguindo a regra dos compostos com elemento de ligação, grafam-se sem hífen “mão de obra”, “fim de semana” e “pimenta do reino”, pois o Acordo só manteve o hífen em poucos consagrados, como “cor-de-rosa” e “pé-de-meia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os compostos com palavra de ligação perderam o hífen, como “mão de obra” e “fim de semana”. A exceção alcança, além de poucos consagrados, os nomes de espécies de plantas e animais, que mantêm o hífen: “pimenta-do-reino”, “erva-doce”, “bem-te-vi”. Por isso, “pimenta do reino” sem hífen está fora da norma.",
+  "pegadinha": "Esquecer que nomes de espécies botânicas e zoológicas conservam o hífen.",
+  "conhecimento": "Composto com ligação: sem hífen, salvo plantas, animais e poucos consagrados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-02",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Prefixo antes de h",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual é o prefixo antes de olhar o h.",
+  "enunciado": "Diante de palavra iniciada por h, o prefixo pede hífen, como em “anti-higiênico” e “sobre-humano”, mas “des-” e “in-” se unem ao segundo elemento, que perde o h, como em “desumano” e “inábil”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra geral manda usar hífen quando o segundo elemento começa por h: “super-homem”, “pré-história”, “anti-higiênico”. Os prefixos des- e in- fogem dessa regra: juntam-se à palavra, e o h desaparece, formando “desumano” e “inábil”. Com sub-, as duas formas são aceitas: “sub-humano” e “subumano”.",
+  "pegadinha": "Aplicar o hífen de anti- e super- também a des- e in-.",
+  "conhecimento": "Prefixo + h: hífen. Des- e in-: juntam, e o h cai.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-03",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Prefixos pan- e circum-",
+  "dificuldade": 5,
+  "raciocinio": "Olhe a primeira letra do segundo elemento e compare com vogal, h, m e n.",
+  "enunciado": "Grafam-se sem hífen “panamericano” e “circunavegação”, pois os prefixos “pan-” e “circum-” só exigem hífen quando o segundo elemento começa por h, juntando-se a ele diante de qualquer outra letra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pan- e circum- pedem hífen antes de vogal, h, m e n: “pan-americano”, “pan-africano”, “circum-navegação”, “circum-escolar”. Assim, “panamericano” e “circunavegação” estão fora da norma. Só diante das demais letras os elementos se juntam.",
+  "pegadinha": "Reduzir a regra ao h, esquecendo vogal, m e n.",
+  "conhecimento": "Pan- e circum-: hífen antes de vogal, h, m e n.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Não e quase como prefixo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que não e quase são palavras independentes, e não prefixos típicos.",
+  "enunciado": "Empregados com valor de prefixo, “não” e “quase” dispensam o hífen, razão por que se escrevem “não fumante”, “não violência” e “quase morte”, sem que isso altere o sentido de negação ou de aproximação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo Acordo vigente, não e quase usados como prefixo ficam separados e sem hífen: “não fumante”, “não violência”, “quase morte”. O sentido de negação ou de proximidade permanece. A grafia com hífen, comum antes do Acordo, deixou de ser usada.",
+  "pegadinha": "Manter o hífen antigo de não-violência.",
+  "conhecimento": "Não e quase como prefixo: sem hífen.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-05",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Falsos prefixos",
+  "dificuldade": 5,
+  "raciocinio": "Olhe a última letra do elemento e a primeira letra da palavra.",
+  "enunciado": "Elementos como “bio-”, “geo-” e “hidro-” seguem a regra dos prefixos: há hífen em “geo-história”, por vir h, mas não em “biossegurança” e “hidrossolúvel”, nas quais o s inicial se dobra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os falsos prefixos se comportam como prefixos comuns: hífen só antes de vogal igual (bio-óleo) ou de h (geo-história). Nos demais casos, juntam-se, e o r ou o s inicial do segundo elemento se dobra para manter o som: “biossegurança”, “hidrossolúvel”, “geopolítica”.",
+  "pegadinha": "Tratar falsos prefixos como se sempre exigissem hífen.",
+  "conhecimento": "Bio, geo, hidro: hífen antes de h ou de vogal igual; r e s dobram.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-06",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Títulos de obras",
+  "dificuldade": 5,
+  "raciocinio": "Separe as palavras principais das palavras de ligação.",
+  "enunciado": "Em títulos de obras, todas as palavras recebem inicial maiúscula, inclusive artigos, preposições e conjunções internos, como em “Guia De Trânsito Para A Estrada”, para destacar o nome da publicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos títulos, as palavras principais vão com maiúscula, mas artigos, preposições e conjunções no meio do título ficam em minúscula: “Guia de Trânsito para a Estrada”. A primeira palavra do título sempre leva maiúscula, qualquer que seja sua classe.",
+  "pegadinha": "Pôr maiúscula em todas as palavras do título.",
+  "conhecimento": "Título: palavras principais com maiúscula; artigo, preposição e conjunção internos em minúscula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-07",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Maiúscula depois de dois-pontos",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se ali começa uma citação.",
+  "enunciado": "Depois de dois-pontos, a palavra seguinte começa com minúscula quando não se inicia citação, como em “trouxe três itens: cones, coletes e lanternas”, mas vai com maiúscula se abrir citação direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Após dois-pontos que introduzem enumeração ou explicação, usa-se minúscula. A maiúscula aparece quando se inicia citação, como em: o agente disse: “Pare o veículo”. O começo de período também leva maiúscula, como regra geral da escrita.",
+  "pegadinha": "Pensar que tudo depois de dois-pontos vai com maiúscula.",
+  "conhecimento": "Dois-pontos: minúscula; citação depois deles: maiúscula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-08",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Composto que se aglutinou",
+  "dificuldade": 5,
+  "raciocinio": "Guarde a lista dos que se aglutinaram; os demais compostos sem ligação mantêm o hífen.",
+  "enunciado": "Por terem perdido a noção de composição, grafam-se aglutinados “girassol”, “pontapé” e “vagalume”, do mesmo modo que “mandachuva” e “paraquedas”, que deixaram de ser escritos com hífen.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Girassol, pontapé, mandachuva e paraquedas se escrevem juntos. Vaga-lume, porém, continua com hífen, como guarda-chuva, arco-íris e segunda-feira: é composto sem palavra de ligação que conserva o hífen. A grafia “vagalume” está fora da norma vigente.",
+  "pegadinha": "Juntar vaga-lume por analogia com paraquedas.",
+  "conhecimento": "Vaga-lume, guarda-chuva, arco-íris: hífen. Girassol, pontapé, paraquedas: juntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-09",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Prefixo co-",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que co- nunca leva hífen.",
+  "enunciado": "O prefixo “co-” une-se ao segundo elemento mesmo diante de h, que cai, como em “coerdeiro”, e diante de r, que se dobra, como em “corréu”, sem empregar hífen em nenhum desses casos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Co- se escreve sempre junto: “coautor”, “coobrigado”, “coexistir”. Diante de h, o h desaparece (“coerdeiro”); diante de r ou s, a letra dobra (“corréu”, “cosseno”). É exceção à regra geral, que usaria hífen antes de h.",
+  "pegadinha": "Escrever co-herdeiro ou co-réu.",
+  "conhecimento": "Co-: sempre junto; o h cai, e r ou s dobram.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-10",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Pronomes de tratamento",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a abreviação só encurta a palavra; não muda a inicial.",
+  "enunciado": "Os pronomes de tratamento levam inicial maiúscula quando escritos por extenso, como “Vossa Excelência”, mas suas abreviaturas se escrevem com minúsculas, como “v. exa.” e “v. sa.”, por serem formas reduzidas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tanto as formas por extenso quanto as abreviaturas dos pronomes de tratamento levam maiúscula: “Vossa Excelência” (V. Exa.) e “Vossa Senhoria” (V. Sa.). A redução da palavra não muda a regra da inicial maiúscula.",
+  "pegadinha": "Achar que a abreviatura dispensa a maiúscula.",
+  "conhecimento": "Tratamento: maiúscula por extenso e na abreviatura (V. Exa., V. Sa.).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-11",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "S e ss em derivados",
+  "dificuldade": 5,
+  "raciocinio": "Procure o verbo ou a palavra de origem.",
+  "enunciado": "Os substantivos derivados de verbos em -nder e -ndir levam s, como “pretensão” e “expansão”, ao passo que os derivados de verbos em -ceder levam ss, como “concessão” e “excesso”, regra que não alcança “exceção”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pretender gera pretensão; expandir, expansão; defender, defesa. Já conceder gera concessão; exceder, excesso; anteceder, antecessor. “Exceção” não segue essa linha porque se liga a “exceto”, e palavras ligadas a -to formam -ção, com ç.",
+  "pegadinha": "Escrever excessão por analogia com excesso.",
+  "conhecimento": "-nder e -ndir: s. -ceder: ss. Exceção: ç, de exceto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-12",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "Isar e izar",
+  "dificuldade": 5,
+  "raciocinio": "Antes de aplicar a regra, confira se a palavra está na lista das exceções.",
+  "enunciado": "Escreve-se “catequisar”, com s, porque deriva de “catequese”, assim como “analisar” vem de “análise” e “paralisar” de “paralisia”, nos quais a palavra de origem já traz a letra s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra geral funciona: se a palavra de origem tem s, usa-se -isar (análise, analisar; pesquisa, pesquisar). Mas há exceções consagradas com z: catequizar, batizar, sintetizar e hipnotizar. A grafia correta é “catequizar”, mesmo vindo de catequese.",
+  "pegadinha": "Aplicar a regra geral sem lembrar as exceções.",
+  "conhecimento": "-isar se a origem tem s; exceções com z: catequizar, batizar, sintetizar, hipnotizar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-13",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "Pôr e querer",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o s entre vogais soa como z.",
+  "enunciado": "Ao contrário de “pus” e “quis”, as formas “puzeram” e “quizesse” devem ser escritas com z, pois nelas a letra entre vogais tem som de z, e a grafia acompanha a pronúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos pôr, querer e usar levam s em todas as formas: pus, puseram, pusermos; quis, quisesse, quiseram; usasse, usassem. O som de z entre vogais não muda a letra. Por isso, “puseram” e “quisesse” são as grafias corretas.",
+  "pegadinha": "Escrever com z porque o som é de z.",
+  "conhecimento": "Pôr, querer e usar: sempre com s.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-14",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "X e ch depois de en-",
+  "dificuldade": 5,
+  "raciocinio": "Procure se existe palavra primitiva com ch.",
+  "enunciado": "Depois de “en-”, emprega-se x, como em “enxurrada” e “enxergar”, mas “enchente” se escreve com ch por derivar de “cheio”, do mesmo modo que “encharcar” vem de “charco”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois de en- inicial, a regra é x: enxada, enxerto, enxurrada. As exceções vêm da família da palavra: encher e enchente (de cheio), encharcar (de charco), enchiqueirar (de chiqueiro). A palavra derivada segue a primitiva.",
+  "pegadinha": "Escrever enxente aplicando a regra geral.",
+  "conhecimento": "Depois de en-: x, salvo quando a palavra de origem tem ch.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-15",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "Consertar e concertar",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se algo foi reparado ou combinado.",
+  "enunciado": "Na frase “Os chefes das equipes consertaram um acordo para a operação conjunta”, o verbo está bem empregado, pois “consertar” tem o sentido de ajustar, combinar ou harmonizar interesses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Consertar é reparar, arrumar o que estragou: consertar a viatura. Concertar é combinar, harmonizar: concertar um acordo. Na frase, o sentido é de combinação, e a forma correta é “concertaram um acordo”.",
+  "pegadinha": "Usar consertar para acordo, por ser a forma mais comum.",
+  "conhecimento": "Consertar: reparar. Concertar: combinar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-16",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "Dígrafo sc",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a palavra de origem: descer, nascer.",
+  "enunciado": "Estão corretamente grafadas “imprescindível”, “rescisão” e “ressuscitar”, e, na conjugação de “descer” e “nascer”, o dígrafo passa a sç antes de a e o, como em “desça” e “nasço”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essas palavras pertencem à lista do dígrafo sc: imprescindível, rescisão, ressuscitar, discernimento, ascensão. Na conjugação, antes de a e o, o sc vira sç: nasço, nasça, desço, desça, cresço. Formas como desso ou nasso estão fora da norma.",
+  "pegadinha": "Trocar sc por ss em desça e nasço.",
+  "conhecimento": "Sc vira sç antes de a e o na conjugação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-1-17",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Ortografia e emprego das letras",
+  "subassunto": "Pelir e correr",
+  "dificuldade": 5,
+  "raciocinio": "Ligue o substantivo ao verbo de origem.",
+  "enunciado": "Os verbos em -pelir formam derivados em -puls, como “expulsão” e “compulsório”, e os verbos em -correr formam derivados em -curs, como “percurso” e “concurso”, todos grafados com s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Expelir dá expulsão; impelir, impulso; compelir, compulsório. Concorrer dá concurso; discorrer, discurso; percorrer, percurso. Em todos, a letra é s, e não ç ou ss, como nas grafias erradas expulção ou percursso.",
+  "pegadinha": "Escrever expulção por confusão com -ção.",
+  "conhecimento": "-pelir: -puls. -correr: -curs. Sempre com s.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-01",
   "materia": "pt",
   "aula": "pt-08",
@@ -5108,804 +5948,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
   "pegadinha": "Trocar a recondução admitida por recondução vedada.",
   "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-10",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso sem pagamento da multa",
-  "dificuldade": 5,
-  "enunciado": "O recurso do infrator à Jari prescinde do pagamento prévio da multa, exigência que o CTB mantém para o recurso em segunda instância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
-  "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
-  "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-11",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso apresentado no domicílio",
-  "dificuldade": 5,
-  "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado ao órgão de trânsito da residência do infrator, que o remeterá à autoridade que impôs a penalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 287 facilita a defesa de quem mora longe do lugar da infração. O órgão da residência só recebe e encaminha. Quem puniu continua sendo o responsável pelo processo.",
-  "pegadinha": "Achar que o órgão do domicílio passa a julgar o recurso.",
-  "conhecimento": "Infração em outra localidade: o recurso pode ser entregue no órgão do domicílio (art. 287).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-12",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "informações pedidas pela Jari",
-  "dificuldade": 5,
-  "enunciado": "Entre as competências da Jari está a de anular de ofício as autuações em que observar problemas que se repitam sistematicamente, ainda que não tenha havido recurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Jari julga recursos. Quando percebe problemas que se repetem nas autuações, ela encaminha a informação aos órgãos de trânsito (art. 17, III). Não há previsão de anular autuação sem recurso.",
-  "pegadinha": "O começo lembra o texto da lei, mas a providência é outra.",
-  "conhecimento": "Jari: julga recursos, pede informações e comunica problemas repetidos (art. 17).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-13",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "encerramento da instância administrativa",
-  "dificuldade": 5,
-  "enunciado": "A falta de interposição de recurso no prazo legal encerra a instância administrativa de julgamento da penalidade, assim como a encerra o julgamento do recurso contra a decisão da Jari.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 290 lista os casos de encerramento. Entre eles estão o julgamento do recurso contra a decisão da Jari e a falta de recurso no prazo. Também encerra o pagamento com reconhecimento da infração, sem defesa nem recurso.",
-  "pegadinha": "Supor que só o julgamento final encerra o processo.",
-  "conhecimento": "Encerram a via administrativa: julgamento em 2ª instância, falta de recurso no prazo ou pagamento com reconhecimento (art. 290).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-14",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "credenciamento de escolta",
-  "dificuldade": 5,
-  "enunciado": "No âmbito das rodovias e estradas federais, compete à PRF credenciar os serviços de escolta, bem como fiscalizar e adotar medidas de segurança relativas à remoção de veículos, à escolta e ao transporte de carga indivisível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a competência do art. 20, V. Além de fiscalizar, a PRF credencia quem presta o serviço de escolta de cargas.",
-  "pegadinha": "Atribuir o credenciamento ao órgão rodoviário.",
-  "conhecimento": "A PRF credencia os serviços de escolta (CTB, art. 20, V).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-15",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão e comunicação",
-  "dificuldade": 5,
-  "enunciado": "Aplicada pela PRF a suspensão do direito de dirigir prevista de forma específica para a infração, a penalidade deve ser comunicada ao Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF pode aplicar essa suspensão, mas a comunicação é feita ao órgão máximo executivo de trânsito da União (art. 20, XII), e não ao Contran, que é o órgão normativo.",
-  "pegadinha": "Só o destinatário da comunicação foi trocado.",
-  "conhecimento": "Suspensão aplicada pela PRF: comunicar ao órgão máximo executivo de trânsito da União (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-16",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "patrimônio protegido pelo patrulhamento",
-  "dificuldade": 5,
-  "enunciado": "O patrulhamento ostensivo realizado pela PRF tem por objetivo preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, II, inclui os dois patrimônios, o da União e o de terceiros. Terceiros são as outras pessoas, físicas ou jurídicas.",
-  "pegadinha": "Achar que a PRF protege só o patrimônio da União.",
-  "conhecimento": "Patrulhamento: ordem, incolumidade das pessoas, patrimônio da União e de terceiros (art. 20, II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-17",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "estudos sobre sinistros",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, cabendo ao órgão rodoviário federal, com exclusividade, adotar medidas operacionais preventivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A própria PRF adota ou indica as medidas operacionais preventivas e depois as encaminha ao órgão rodoviário federal (art. 20, VII). Não existe a exclusividade citada.",
-  "pegadinha": "A primeira parte é cópia da lei; o erro vem na divisão de tarefas.",
-  "conhecimento": "A PRF coleta dados, faz estudos e adota ou indica medidas preventivas (art. 20, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-18",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "poluentes e ruído",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga e prestar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 20, XI. A fiscalização de poluentes e ruído nas rodovias federais é da PRF. Já o apoio às ações próprias dos órgãos ambientais depende de pedido.",
-  "pegadinha": "Pensar que o tema é só dos órgãos ambientais.",
-  "conhecimento": "Poluentes e ruído: fiscalização da PRF, com apoio aos órgãos ambientais quando solicitado (art. 20, XI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-19",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "arrecadação de estadia e remoção",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias federais, a PRF arrecada as multas que aplica, mas os valores de estadia e remoção de veículos são arrecadados pelo órgão executivo rodoviário da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, III, dá à PRF a arrecadação das multas e também dos valores de estadia e remoção de veículos, objetos e animais, além dos de escolta de cargas superdimensionadas ou perigosas.",
-  "pegadinha": "Reconhecer a multa e duvidar do resto.",
-  "conhecimento": "A PRF arrecada multas e valores de estadia, remoção e escolta (art. 20, III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-20",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "educação para o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A participação da PRF em projetos e programas de educação e segurança deve seguir as diretrizes estabelecidas pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, IX, manda a PRF promover e participar desses projetos e programas de acordo com as diretrizes do Contran, que é o órgão normativo do sistema.",
-  "pegadinha": "Trocar o Contran pelo órgão máximo executivo.",
-  "conhecimento": "Programas de educação da PRF seguem as diretrizes do Contran (art. 20, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-21",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "direito de vizinhança",
-  "dificuldade": 5,
-  "enunciado": "Constatada construção não autorizada na faixa da rodovia federal, cabe à PRF comunicar o fato ao órgão rodoviário, único competente para promover a interdição da obra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF deve zelar pelas normas do direito de vizinhança e promover ela mesma a interdição de construções e instalações não autorizadas (art. 20, VI). O que ela pede ao órgão rodoviário são medidas emergenciais.",
-  "pegadinha": "Confundir a interdição com o pedido de medidas emergenciais.",
-  "conhecimento": "A PRF promove a interdição de construções não autorizadas (art. 20, VI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-22",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "integração para compensação de multas",
-  "dificuldade": 5,
-  "enunciado": "A integração da PRF a outros órgãos do Sistema Nacional de Trânsito, para arrecadação e compensação das multas que impõe, visa, entre outros fins, à unificação do licenciamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, X, aponta como finalidades a unificação do licenciamento e a simplificação e a rapidez das transferências de veículos e de prontuários entre as unidades da Federação.",
-  "pegadinha": "Achar que licenciamento não tem relação com a PRF.",
-  "conhecimento": "Integração da PRF: arrecadar e compensar multas, com vistas à unificação do licenciamento (art. 20, X).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-23",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "âmbito de atuação",
-  "dificuldade": 5,
-  "enunciado": "As competências atribuídas à PRF pelo CTB são exercidas nas rodovias federais, ao passo que nas estradas federais, por não serem pavimentadas, a fiscalização cabe à polícia militar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20 fala em rodovias e estradas federais. O pavimento diferencia uma da outra, mas não muda a competência da PRF.",
-  "pegadinha": "A diferença entre estrada e rodovia é verdadeira, mas não serve para isso.",
-  "conhecimento": "A PRF atua nas rodovias e nas estradas federais (art. 20, caput).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-24",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão por pontos",
-  "dificuldade": 5,
-  "enunciado": "Não se inclui entre as competências da PRF a aplicação da suspensão do direito de dirigir decorrente da soma de pontos do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
-  "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
-  "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-01",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "parada obrigatória à frente",
-  "dificuldade": 5,
-  "enunciado": "A placa que avisa “parada obrigatória à frente” classifica-se como de advertência e, por si só, não obriga o condutor a parar no ponto em que ela está instalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa placa avisa que adiante existe uma parada obrigatória. Quem manda parar é a outra, a octogonal com a palavra “PARE”, que é de regulamentação e vale no local onde está.",
-  "pegadinha": "O nome “parada obrigatória” leva a pensar em placa de regulamentação.",
-  "conhecimento": "Advertência avisa do que vem à frente; regulamentação manda.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-02",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas sobre ciclistas",
-  "dificuldade": 5,
-  "enunciado": "As placas “passagem sinalizada de ciclistas” e “circulação exclusiva de ciclistas” classificam-se, ambas, como placas de advertência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira avisa que há ciclistas atravessando e é de advertência. A segunda impõe quem pode circular ali e, por isso, é de regulamentação.",
-  "pegadinha": "O mesmo assunto, ciclistas, aparece em dois tipos de placa.",
-  "conhecimento": "Passagem sinalizada: advertência. Circulação exclusiva: regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-03",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "duplo sentido de circulação",
-  "dificuldade": 5,
-  "enunciado": "As placas que informam o sentido de circulação da via e o duplo sentido de circulação são de regulamentação, ainda que pareçam ter caráter apenas informativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Elas dizem em que sentido se pode circular. Quem anda no sentido contrário descumpre uma ordem. Por isso são de regulamentação, e não de indicação.",
-  "pegadinha": "Confundir informar a regra com apenas orientar o caminho.",
-  "conhecimento": "Placas de sentido de circulação são de regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-04",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "cores das placas de indicação",
-  "dificuldade": 5,
-  "enunciado": "Nas placas de indicação, o fundo marrom identifica os serviços auxiliares, como posto de abastecimento e hospital, e o fundo azul identifica os atrativos turísticos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As cores foram trocadas. O azul é dos serviços auxiliares, e o marrom é dos atrativos turísticos. O verde costuma ser usado na orientação de destino nas rodovias.",
-  "pegadinha": "As duas cores existem; só mudaram de lugar.",
-  "conhecimento": "Azul: serviços auxiliares. Marrom: atrativos turísticos. Verde: destino.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-05",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "Cruz de Santo André",
-  "dificuldade": 5,
-  "enunciado": "A Cruz de Santo André, utilizada em passagem de nível, é sinal de advertência que não segue a forma padrão desse tipo de placa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A forma padrão da advertência é a quadrada, com uma diagonal na vertical. A Cruz de Santo André tem forma de X e, mesmo assim, é de advertência.",
-  "pegadinha": "Excluir a cruz da advertência por não ter a forma de losango.",
-  "conhecimento": "Cruz de Santo André: advertência com forma própria, em X.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-06",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas educativas",
-  "dificuldade": 5,
-  "enunciado": "As placas que indicam atrativos turísticos e as placas educativas classificam-se como de indicação, ao passo que as de identificação de rodovia classificam-se como de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As três são placas de indicação. Identificar a rodovia é orientar o usuário, e não impor uma ordem. A regulamentação traz obrigações, proibições e restrições.",
-  "pegadinha": "Duas das três classificações estão certas; o erro está na última.",
-  "conhecimento": "Identificação de rodovia, atrativos turísticos e educativas: todas de indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-07",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "advertência em obras",
-  "dificuldade": 5,
-  "enunciado": "Na sinalização temporária de obras, as placas de advertência utilizam fundo laranja, em lugar do amarelo da sinalização permanente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cor laranja avisa que a situação é temporária. A advertência comum, permanente, continua com fundo amarelo e símbolo preto.",
-  "pegadinha": "Lembrar só do amarelo como cor da advertência.",
-  "conhecimento": "Advertência temporária de obras: fundo laranja.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-08",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "tarja vermelha",
-  "dificuldade": 5,
-  "enunciado": "Excetuadas as placas de parada obrigatória e de dê a preferência, as placas de regulamentação têm forma circular, fundo branco, orla vermelha e tarja vermelha na diagonal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A forma circular, o fundo branco e a orla vermelha são a regra. A tarja na diagonal aparece só nas placas que proíbem. As de obrigação, como a de sentido obrigatório, não têm tarja.",
-  "pegadinha": "Três características corretas escondem a quarta, que não é geral.",
-  "conhecimento": "Tarja vermelha: só nas placas de proibição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-09",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "mensagens variáveis",
-  "dificuldade": 5,
-  "enunciado": "Um painel eletrônico que informa ao condutor, por mensagens que se alteram conforme as condições do trânsito, pode integrar a sinalização vertical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização vertical transmite mensagens de caráter permanente e, eventualmente, variável. O que a define é a posição vertical, ao lado da pista ou suspenso sobre ela, e não a placa fixa.",
-  "pegadinha": "Achar que painel eletrônico é sempre sinalização luminosa.",
-  "conhecimento": "Sinalização vertical: mensagem permanente e, eventualmente, variável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-10",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "estacionamento de uso coletivo",
-  "dificuldade": 5,
-  "enunciado": "A instalação da sinalização de trânsito no estacionamento de um supermercado aberto ao público cabe ao órgão municipal de trânsito, por se tratar de via terrestre para os efeitos do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O estacionamento de uso coletivo é mesmo tratado como via terrestre. Porém a responsabilidade pela instalação da sinalização ali é do proprietário (art. 80, § 3º).",
-  "pegadinha": "O motivo apresentado é verdadeiro, mas não muda o responsável.",
-  "conhecimento": "Estacionamento privado de uso coletivo e condomínio: sinaliza o proprietário (art. 80, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-11",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "publicidade ao longo da via",
-  "dificuldade": 5,
-  "enunciado": "A instalação de painel publicitário ao longo da via, sem contato com a sinalização, depende de prévia aprovação do órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 83 não proíbe a publicidade ao longo da via. Ele exige aprovação prévia. O que é proibido é colocar publicidade sobre o sinal ou junto dele (art. 82).",
-  "pegadinha": "Confundir com a proibição total de publicidade na própria placa.",
-  "conhecimento": "Publicidade ao longo da via: permitida com aprovação prévia (art. 83).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-12",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "quem autoriza a sinalização experimental",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran autorizar, em caráter experimental e por período prefixado, a utilização de sinalização não prevista no CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem autoriza é o órgão máximo executivo de trânsito da União (art. 80, § 2º). O caráter experimental e o período prefixado estão de acordo com a lei.",
-  "pegadinha": "O texto antigo da lei citava o Contran, e muitos materiais ainda repetem isso.",
-  "conhecimento": "Sinalização experimental: autoriza o órgão máximo executivo de trânsito da União.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-13",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "sinalização de vagas reservadas",
-  "dificuldade": 5,
-  "enunciado": "As vagas de estacionamento regulamentado devem ter, além da placa que indica a sua destinação, placa com os dados sobre a infração por estacionamento indevido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a exigência do art. 86-A, que vale, por exemplo, para vagas de pessoa idosa e de pessoa com deficiência. São duas informações: para quem é a vaga e qual a infração de quem a usa sem direito.",
-  "pegadinha": "Achar que basta a placa com o símbolo da vaga.",
-  "conhecimento": "Vaga regulamentada: placa da destinação e placa com os dados da infração (art. 86-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-14",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "efeito da sinalização insuficiente",
-  "dificuldade": 5,
-  "enunciado": "Constatada a insuficiência da sinalização no local da infração, a multa aplicada deve ser convertida em advertência por escrito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com sinalização insuficiente ou incorreta, nenhuma sanção é aplicada (art. 90). A advertência por escrito também é penalidade e, por isso, não pode substituir a multa nesse caso.",
-  "pegadinha": "A conversão parece uma solução justa, mas não existe na lei.",
-  "conhecimento": "Sinalização insuficiente ou incorreta: não se aplica sanção alguma (art. 90).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-15",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "decisão sobre o pedido experimental",
-  "dificuldade": 5,
-  "enunciado": "Diante do pedido de uso de sinalização experimental, o órgão máximo executivo de trânsito da União pode autorizar o uso, autorizar somente testes ou proibir a sinalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regulamentação dá essas três saídas. Autorizar testes é um passo menor do que autorizar o uso na via pelo prazo pedido.",
-  "pegadinha": "Pensar que a resposta só pode ser sim ou não.",
-  "conhecimento": "Pedido experimental: autorizar o uso, autorizar testes ou proibir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-16",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "obstáculo na calçada",
-  "dificuldade": 5,
-  "enunciado": "O obstáculo à livre circulação que não possa ser retirado deve ser devida e imediatamente sinalizado, ainda que esteja na calçada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 94 trata da via e também da calçada. Primeiro se retira o obstáculo. Se isso não for possível, ele precisa ser sinalizado na hora.",
-  "pegadinha": "Achar que a regra só protege os veículos.",
-  "conhecimento": "Obstáculo na via ou na calçada: retirar ou, se impossível, sinalizar de imediato (art. 94).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-17",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa e responsabilidade civil e penal",
-  "dificuldade": 5,
-  "enunciado": "A multa aplicada a quem inicia evento na via sem a permissão prévia exclui a responsabilização civil pelos mesmos fatos, mas não a penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A multa é aplicada independentemente das cominações cíveis e penais (art. 95, § 3º). Assim, o responsável pode pagar a multa, indenizar os danos e ainda responder pelo crime, se houver.",
-  "pegadinha": "Só metade da afirmação é verdadeira.",
-  "conhecimento": "Multa do art. 95 não afasta responsabilidade civil nem penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-18",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa diária até regularizar",
-  "dificuldade": 5,
-  "enunciado": "Além da multa pelo descumprimento das regras sobre obras na via, incide multa diária no mesmo valor, contada a partir do prazo final concedido pela autoridade de trânsito, até a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê as duas. A multa diária não corre desde o primeiro dia da obra. Ela começa quando termina o prazo dado pela autoridade para regularizar.",
-  "pegadinha": "Contar a multa diária desde o início da obra.",
-  "conhecimento": "Multa diária: começa após o prazo final concedido pela autoridade (art. 95, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-19",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "projeto de polo atrativo de trânsito",
-  "dificuldade": 5,
-  "enunciado": "O projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem previsão de área para estacionamento, desde que indique as vias de acesso e conte com a anuência do órgão de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 93 exige três coisas juntas: anuência prévia do órgão com circunscrição sobre a via, área para estacionamento e indicação das vias de acesso adequadas. Uma não substitui a outra.",
-  "pegadinha": "Dois requisitos verdadeiros são usados para dispensar o terceiro.",
-  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso (art. 93).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-20",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "normas de engenharia de tráfego",
-  "dificuldade": 5,
-  "enunciado": "As normas e os regulamentos adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego são estabelecidos pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 91. O órgão local escolhe e executa a solução na sua via, mas segue os padrões fixados pelo Contran.",
-  "pegadinha": "Atribuir a norma ao órgão rodoviário, que só a executa.",
-  "conhecimento": "Padrões nacionais de Engenharia de Tráfego: Contran (art. 91).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-21",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa ao servidor",
-  "dificuldade": 5,
-  "enunciado": "O servidor público responsável pela aprovação de projeto de polo atrativo de trânsito em desacordo com o CTB não se sujeita à multa diária, prevista apenas para as irregularidades em obras e eventos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 4º, alcança quem descumpre o próprio art. 95 e também os arts. 93 e 94. Como o polo atrativo está no art. 93, o servidor responsável paga multa diária de 50% do dia de vencimento ou remuneração.",
-  "pegadinha": "A multa fica no artigo das obras, mas alcança os dois anteriores.",
-  "conhecimento": "Servidor: multa diária de 50% do dia de remuneração, nos casos dos arts. 93, 94 e 95.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-22",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "fixação do valor da multa",
-  "dificuldade": 5,
-  "enunciado": "Na fixação da multa pelo descumprimento das regras sobre obras e eventos na via, consideram-se a dimensão da obra ou do evento e o prejuízo causado ao trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB dá um valor mínimo e um máximo. Para escolher o valor, a autoridade olha o tamanho da obra ou do evento e quanto o trânsito foi prejudicado (art. 95, § 3º).",
-  "pegadinha": "Procurar critérios como reincidência ou renda, que não estão na regra.",
-  "conhecimento": "Critérios da multa: dimensão da obra ou evento e prejuízo ao trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-23",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "quem avisa a comunidade",
-  "dificuldade": 5,
-  "enunciado": "Em caso de interdição programada da via, cabe ao responsável pela obra avisar a comunidade, pelos meios de comunicação social, com quarenta e oito horas de antecedência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
-  "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
-  "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-24",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "evento em rodovia federal",
-  "dificuldade": 5,
-  "enunciado": "A permissão prévia para evento que possa interromper a circulação em uma rodovia federal deve ser dada pelo órgão com circunscrição sobre a rodovia, não bastando a autorização do município em que o trecho se localiza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95 exige permissão de quem tem circunscrição sobre a via. Na rodovia federal, esse órgão é da União. O município não decide sobre ela, mesmo que o trecho passe pelo seu território.",
-  "pegadinha": "Confundir o lugar do evento com quem responde pela via.",
-  "conhecimento": "A permissão é do órgão com circunscrição sobre a via (art. 95).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-25",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "natureza da punição",
-  "dificuldade": 5,
-  "enunciado": "Iniciar obra que perturbe a circulação sem permissão prévia é infração gravíssima, com registro de sete pontos na habilitação do responsável pela execução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê uma multa própria, entre R$ 81,35 e R$ 488,10, além da multa diária. Não há classificação em leve, média, grave ou gravíssima nem pontos na habilitação.",
-  "pegadinha": "Usar a tabela de infrações dos condutores para quem executa obra.",
-  "conhecimento": "Obra sem permissão: multa própria de R$ 81,35 a R$ 488,10, sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-01",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Processo de habilitação e exames",
-  "subassunto": "quem pode aplicar os exames",
-  "dificuldade": 5,
-  "enunciado": "Os exames de habilitação, inclusive o de direção veicular, podem ser aplicados por entidades privadas credenciadas pelo órgão executivo de trânsito, conforme as normas do Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O credenciamento de entidades públicas ou privadas é possível para os exames de habilitação, mas o art. 148 deixa de fora justamente o de direção veicular.",
-  "pegadinha": "A palavra “inclusive” ocupa o lugar de “exceto”.",
-  "conhecimento": "Exames podem ser credenciados, exceto o de direção veicular (art. 148).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-02",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "retenção de transporte coletivo",
-  "dificuldade": 5,
-  "enunciado": "A critério do agente, pode deixar de ser retido de imediato o ônibus que transporta passageiros, desde que ofereça condições de segurança para circular em via pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
-  "pegadinha": "Achar que a retenção é sempre automática.",
-  "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
   "origem": "inedita"
  }
 ];
