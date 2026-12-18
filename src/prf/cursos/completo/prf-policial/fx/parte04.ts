@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_04: QuestaoCurso[] = [
  {
+  "id": "fx-etica-x05-02",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Mecanismos de governança pública",
+  "subassunto": "Liderança e estratégia",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os elementos que o art. 5º, I e II, do Decreto nº 9.203/2017 atribui à liderança e à estratégia.",
+  "enunciado": "Na governança pública, a liderança reúne práticas comportamentais nos principais cargos para assegurar, entre outras condições, a motivação, e a estratégia abrange critérios de priorização e alinhamento com partes interessadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do art. 5º, I, do Decreto nº 9.203/2017, a liderança corresponde a práticas de natureza humana ou comportamental exercidas nos principais cargos para garantir quatro condições mínimas da boa governança: integridade, competência, responsabilidade e motivação. Já o art. 5º, II, define a estratégia como a definição de diretrizes, objetivos, planos e ações, somada a critérios de priorização e alinhamento entre organizações e partes interessadas. Ambas as definições estão retratadas com fidelidade.",
+  "pegadinha": "Desconfiar da presença da motivação como condição mínima da liderança ou confundir alinhamento com partes interessadas com o mecanismo de controle.",
+  "conhecimento": "Os três mecanismos do art. 5º são liderança (integridade, competência, responsabilidade e motivação), estratégia (planos, priorização e alinhamento) e controle (mitigação de riscos).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-03",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Princípios e mecanismos de governança",
+  "subassunto": "Mecanismo de controle e rol do art. 3º",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que pertence ao mecanismo de controle (art. 5º, III) da lista exata de seis princípios da governança (art. 3º).",
+  "enunciado": "O mecanismo de controle visa mitigar riscos e preservar a legalidade e a economicidade no gasto público, figurando essas duas últimas exigências, ao lado da transparência, entre os princípios expressos da governança pública no Decreto nº 9.203/2017.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o art. 5º, III, do Decreto nº 9.203/2017 prevê que o controle compreende processos estruturados para mitigar riscos e preservar a legalidade e a economicidade no dispêndio de recursos públicos. Contudo, legalidade e economicidade não integram a lista de princípios do art. 3º do decreto. Os seis princípios expressos são capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência.",
+  "pegadinha": "Misturar princípios clássicos da administração pública citados no mecanismo de controle com o rol fechado de princípios do art. 3º do decreto.",
+  "conhecimento": "Os princípios do art. 3º do Decreto nº 9.203/2017 são apenas seis e não incluem legalidade nem economicidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-04",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Papel da alta administração e gestão de riscos",
+  "subassunto": "Requisitos mínimos, proporcionalidade e segurança razoável",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os deveres mínimos da alta administração no art. 6º, parágrafo único, e os parâmetros dos controles internos nos arts. 2º, IV, e 17, III.",
+  "enunciado": "A alta administração deve manter mecanismos de governança que incluam, no mínimo, decisão baseada em evidências e instituir controles internos proporcionais aos riscos, observada a relação custo-benefício, para fornecer segurança razoável aos objetivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 6º, parágrafo único, III, do Decreto nº 9.203/2017, os mecanismos mantidos pela alta administração devem incluir, no mínimo, acompanhamento de resultados, soluções para melhoria de desempenho e instrumentos de decisão fundamentada em evidências. Além disso, o art. 17, III, determina que os controles internos sejam proporcionais aos riscos, observada a relação custo-benefício. Por fim, o art. 2º, IV, esclarece que a gestão de riscos busca fornecer segurança razoável, e não certeza absoluta, quanto aos objetivos.",
+  "pegadinha": "Achar que controles internos públicos não podem considerar relação custo-benefício ou que devem entregar segurança absoluta em vez de razoável.",
+  "conhecimento": "A gestão de riscos visa segurança razoável e os controles internos devem ser proporcionais aos riscos, respeitando a relação custo-benefício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-05",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Comitê Interministerial de Governança (CIG)",
+  "subassunto": "Coordenação, substituição e convidados",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se representantes convidados de outros órgãos possuem direito a voto nas reuniões do CIG (art. 8º-A, § 3º).",
+  "enunciado": "No Comitê Interministerial de Governança, coordenado pelo Ministro Chefe da Casa Civil, os membros titulares podem ser substituídos pelos respectivos Secretários-Executivos, e os representantes convidados de outros órgãos federais votam apenas em pautas de sua pasta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º-A, I e § 1º, do Decreto nº 9.203/2017 confirma que o Ministro Chefe da Casa Civil coordena o CIG e que os membros titulares podem ser substituídos, em suas ausências e impedimentos, pelos respectivos Secretários-Executivos. Todavia, o art. 8º-A, § 3º, dispõe que representantes de outros órgãos e entidades da administração pública federal podem ser convidados a participar das reuniões sem direito a voto. Assim, eles não votam em nenhuma pauta, mesmo que ligada à sua área.",
+  "pegadinha": "Criar uma exceção plausível de voto restrito às pautas da própria pasta para convidados que, pela lei, nunca têm direito a voto.",
+  "conhecimento": "Convidados de outros órgãos e entidades federais participam das reuniões do CIG sempre sem direito a voto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-06",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Comitê Interministerial de Governança (CIG)",
+  "subassunto": "Reuniões, quóruns e voto de qualidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a inversão entre o quórum de reunião e o quórum de aprovação no art. 8º-B, § 1º, do Decreto nº 9.203/2017.",
+  "enunciado": "O Comitê Interministerial de Governança reúne-se ordinariamente a cada trimestre, detendo seu Coordenador voto ordinário e de qualidade em caso de empate, exigindo-se maioria absoluta para a instalação das reuniões e maioria simples para aprovação de matérias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 8º-B, caput e § 2º, do Decreto nº 9.203/2017, o CIG realmente realiza reuniões ordinárias trimestrais e seu Coordenador tem voto ordinário mais voto de qualidade para desempate. O erro está na inversão dos quóruns previstos no art. 8º-B, § 1º. A norma exige maioria simples dos membros como quórum de reunião e maioria absoluta como quórum de aprovação.",
+  "pegadinha": "Inverter os quóruns para o padrão mais intuitivo de colegiados (maioria absoluta para abrir e simples para aprovar), quando o decreto fixa exatamente o contrário.",
+  "conhecimento": "No CIG, o quórum de reunião é de maioria simples e o quórum de aprovação é de maioria absoluta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-07",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Grupos de trabalho do CIG",
+  "subassunto": "Convidados privados, limites numéricos, prazo e gratuidade",
+  "dificuldade": 5,
+  "raciocinio": "Checar os limites do art. 10-B, a regra de convidados do art. 10-A, § 1º, e a ausência de remuneração do art. 12-A.",
+  "enunciado": "Os grupos de trabalho do Comitê Interministerial de Governança admitem convidados de entidades privadas, têm até cinco membros, limite de três simultâneos e duração máxima de um ano, vedada remuneração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo o art. 10-A, § 1º, do Decreto nº 9.203/2017, os grupos de trabalho do CIG podem convidar representantes de órgãos e entidades públicas e privadas. O art. 10-B fixa que esses grupos não podem ultrapassar cinco membros, têm caráter temporário com duração de até um ano e ficam limitados a três operando ao mesmo tempo. Por fim, o art. 12-A estabelece que a participação no CIG e em seus grupos é serviço público relevante e não remunerado.",
+  "pegadinha": "Achar que entidades privadas não podem ser convidadas para grupos de trabalho federais ou desconfiar do termo vedada em um item correto.",
+  "conhecimento": "Os grupos de trabalho do CIG admitem convidados privados, têm no máximo 5 membros, duram até 1 ano, limitam-se a 3 simultâneos e não são remunerados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-08",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "CIG e Secretaria-Executiva",
+  "subassunto": "Observância de manuais e órgão da Secretaria-Executiva",
+  "dificuldade": 5,
+  "raciocinio": "Identificar qual órgão exerce a Secretaria-Executiva do CIG segundo o art. 11-A do Decreto nº 9.203/2017.",
+  "enunciado": "Os manuais e guias aprovados pelo Comitê Interministerial de Governança devem ser observados pelos comitês internos de governança, competindo à Controladoria-Geral da União exercer a Secretaria-Executiva daquele colegiado interministerial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º-A, § 1º, II, do Decreto nº 9.203/2017 determina mesmo que os manuais e guias aprovados pelo CIG sejam observados pelos comitês internos de governança. Porém, conforme o art. 11-A, a Secretaria-Executiva do CIG é exercida pela Secretaria Especial de Relações Governamentais da Casa Civil da Presidência da República, e não pela Controladoria-Geral da União. A Controladoria-Geral da União integra o CIG como membro titular e regulamenta os programas de integridade, mas não exerce essa secretaria.",
+  "pegadinha": "Atribuir a Secretaria-Executiva do CIG à Controladoria-Geral da União por ela ser membro do comitê e atuar em governança e integridade.",
+  "conhecimento": "A Secretaria-Executiva do CIG é exercida pela Secretaria Especial de Relações Governamentais da Casa Civil da Presidência da República.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-09",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Comitês internos de governança",
+  "subassunto": "Competências e publicidade de atas e resoluções",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar o papel auxiliar dos comitês internos (art. 15-A) e o dever de publicar atas e resoluções com ressalva de sigilo (art. 16).",
+  "enunciado": "Aos comitês internos de governança incumbe auxiliar a alta administração na manutenção dos mecanismos de governança e elaborar manifestação técnica em sua área, devendo publicar suas atas e resoluções em sítio eletrônico, ressalvado o conteúdo sujeito a sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15-A, I e IV, do Decreto nº 9.203/2017 atribui aos comitês internos de governança a tarefa de auxiliar a alta administração na implementação e manutenção dos mecanismos de governança, bem como elaborar manifestação técnica sobre temas de sua competência. Já o art. 16 obriga esses comitês a divulgar suas atas e resoluções na internet, retirando da publicação apenas o que estiver protegido por sigilo. Todos os pontos descritos estão de acordo com a norma.",
+  "pegadinha": "Supor que atas de um comitê interno não precisam ser publicadas em sítio eletrônico ou achar que o comitê substitui a alta administração.",
+  "conhecimento": "Os comitês internos auxiliam a alta administração, emitem manifestação técnica e publicam atas e resoluções na internet, salvo conteúdo sigiloso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-10",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Auditoria interna governamental",
+  "subassunto": "Independência, abordagem baseada em risco e alcance das fraudes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar no art. 18, III, do Decreto nº 9.203/2017 se a auditoria interna alcança fraudes apenas de agentes públicos ou também de agentes privados.",
+  "enunciado": "A auditoria interna governamental realiza trabalhos independentes de avaliação e consultoria sob abordagem baseada em risco, atuando na prevenção, detecção e investigação de fraudes praticadas exclusivamente por agentes públicos com recursos federais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os incisos I e II do art. 18 do Decreto nº 9.203/2017 preveem, de fato, a atuação independente em avaliação e consultoria e o planejamento baseado em risco. O erro está no trecho final, pois o art. 18, III, estabelece que a auditoria interna promove a prevenção, a detecção e a investigação de fraudes praticadas por agentes públicos ou privados na utilização de recursos públicos federais. A restrição a agentes públicos contraria o texto expresso do decreto.",
+  "pegadinha": "Induzir pelo nome “auditoria interna” a falsa ideia de que o alcance das fraudes investigadas se restringe aos agentes internos do Estado.",
+  "conhecimento": "A auditoria interna governamental atua contra fraudes praticadas por agentes públicos ou privados que utilizem recursos públicos federais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-11",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Programa de integridade",
+  "subassunto": "Obrigatoriedade, finalidades e competência normativa da CGU",
+  "dificuldade": 5,
+  "raciocinio": "Conferir no art. 19 se o programa inclui punição e remediação e no art. 20-A se cabe à CGU definir os procedimentos.",
+  "enunciado": "O programa de integridade é obrigatório para qualquer órgão ou entidade da administração federal direta, autárquica e fundacional, abrange também punição e remediação de fraudes e corrupção, e tem seus procedimentos fixados pela Controladoria-Geral da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 19 do Decreto nº 9.203/2017, todos os órgãos e entidades da administração pública federal direta, autárquica e fundacional devem instituir programa de integridade voltado à prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção. Além disso, o art. 20-A atribui à Controladoria-Geral da União a competência para estabelecer os procedimentos de estruturação, execução e monitoramento desses programas. O enunciado reproduz corretamente essas três regras.",
+  "pegadinha": "Pensar que programa de integridade cuida apenas de prevenção, ou atribuir a fixação dos procedimentos ao CIG em vez da Controladoria-Geral da União.",
+  "conhecimento": "O programa de integridade cobre prevenção, detecção, punição e remediação, e seus procedimentos são definidos pela Controladoria-Geral da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-etica-x05-12",
+  "materia": "etica",
+  "aula": "etica-05",
+  "topico": "Ética e função pública: integridade",
+  "subassunto": "Medidas, políticas e programa de integridade",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir gênero e espécie entre medidas e políticas de integridade e os requisitos próprios de um programa de integridade.",
+  "enunciado": "No âmbito da integridade pública, políticas de integridade constituem espécie de medida de integridade e esta prescinde de agrupamento em programa formalmente aprovado, o qual exige implementação sistêmica, aprovação da alta direção e coordenação específica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Medidas de integridade são iniciativas ligadas à ética e ao combate a fraudes e corrupção, como treinamentos, canais de denúncia e normas internas, mesmo quando ainda não reunidas em um programa formal. As políticas de integridade são normas internas sobre temas como conflito de interesses e nepotismo, formando uma espécie de medida de integridade. Já o programa de integridade exige que essas medidas sejam pensadas e aplicadas de modo sistêmico, com aprovação da alta direção e coordenação de área ou pessoa responsável.",
+  "pegadinha": "Inverter a hierarquia conceitual achando que política é mais ampla que medida de integridade, ou acreditar que toda medida depende de programa formal prévio.",
+  "conhecimento": "Políticas de integridade são espécie de medidas de integridade (que dispensam programa formal), enquanto o programa exige aplicação sistêmica, aprovação da alta direção e coordenação responsável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-01",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Aceleração média",
+  "subassunto": "Média e distância no movimento variado",
+  "dificuldade": 5,
+  "raciocinio": "Converter, dividir a variação pelo tempo e usar a média das velocidades na distância.",
+  "enunciado": "Um veículo passa de 36 km/h para 108 km/h em 8 s, com aceleração constante. Nesse intervalo, sua aceleração é de 2,5 m/s², e a distância percorrida é de 160 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: acelerar é como encher um balde: importa quanto entra a cada segundo. Aqui, o que “entra” é velocidade.\nFórmula: a = Δv ÷ Δt. a é a aceleração em m/s², Δv é quanto a velocidade mudou em m/s e Δt é o tempo em s. Para a distância, d = média das velocidades × tempo, que vale quando a aceleração é constante.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s e 108 ÷ 3,6 = 30 m/s.\nPasso 2: aceleração. (30 − 10) ÷ 8 = 20 ÷ 8 = 2,5 m/s².\nPasso 3: média das velocidades. (10 + 30) ÷ 2 = 20 m/s.\nPasso 4: distância. 20 × 8 = 160 m.\nConclusão: 2,5 m/s² e 160 m, como diz o item. Quem não converte acha 72 ÷ 8 = 9 e erra tudo dali para a frente.\nRegra rápida: antes de qualquer conta com m/s², divida os km/h por 3,6.",
+  "pegadinha": "Usar km/h direto na fórmula da aceleração.",
+  "conhecimento": "No movimento uniformemente variado, a velocidade média é a média entre a inicial e a final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-02",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Aceleração vetorial",
+  "subassunto": "Componentes tangencial e centrípeta",
+  "dificuldade": 5,
+  "raciocinio": "Separar valor e direção da velocidade.",
+  "enunciado": "Um veículo percorre uma curva circular com o velocímetro fixo em 80 km/h. Nesse trecho, tanto a aceleração tangencial quanto a aceleração centrípeta do veículo são nulas, já que o módulo da velocidade não varia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em um carrossel que gira sempre no mesmo ritmo, você sente o corpo ser puxado. A rapidez não muda, mas a direção muda o tempo todo.\nRegra: a velocidade é um vetor: tem valor, direção e sentido. A aceleração tangencial muda o valor. A aceleração centrípeta muda a direção e aponta para o centro da curva.\nPasso 1: o velocímetro está parado em 80 km/h. O valor não muda, então a tangencial é zero.\nPasso 2: o veículo está em curva. A direção muda, então a centrípeta não é zero. Ela vale v² ÷ r, com v em m/s e r, o raio, em m.\nConclusão: só a tangencial é nula. O item acerta na primeira e erra na segunda, por tratar a velocidade como se fosse só um número.\nRegra rápida: fez curva, tem aceleração centrípeta, mesmo com o velocímetro parado.",
+  "pegadinha": "Achar que velocímetro fixo significa aceleração zero.",
+  "conhecimento": "A aceleração tangencial altera o módulo da velocidade; a centrípeta altera a direção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-03",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Velocidade vetorial",
+  "subassunto": "Vetor constante e trajetória",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que fica preso em cada caso: só o valor ou também a direção.",
+  "enunciado": "Se a velocidade vetorial de um móvel é constante e não nula, sua trajetória é, necessariamente, retilínea; se apenas a velocidade escalar é constante, a trajetória pode ser curvilínea.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “ande sempre a 5 km/h” é uma ordem diferente de “ande sempre a 5 km/h para o norte”. A primeira deixa fazer curva. A segunda, não.\nRegra: velocidade escalar é só o valor. Velocidade vetorial é valor + direção + sentido. Vetor constante quer dizer que nenhuma das três coisas muda.\nPasso 1: vetor constante. A direção não muda. Sem mudar de direção, só se anda em linha reta.\nPasso 2: escalar constante. Só o valor está preso. A direção fica livre, como em uma rotatória feita sempre a 30 km/h.\nConclusão: as duas partes do item estão de acordo com a regra. A palavra “necessariamente” assusta, mas aqui ela está certa.\nRegra rápida: vetor constante = linha reta no mesmo ritmo; escalar constante = mesmo ritmo, com ou sem curva.",
+  "pegadinha": "Desconfiar de “necessariamente” e marcar como falso.",
+  "conhecimento": "No movimento circular uniforme, a velocidade escalar é constante e a vetorial varia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-04",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Equação de Torricelli",
+  "subassunto": "Velocidade e distância",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar Torricelli nas duas distâncias e comparar.",
+  "enunciado": "Um veículo parte do repouso e mantém aceleração constante de 2 m/s². Ao completar 100 m, sua velocidade é de 72 km/h, e, ao completar 200 m, é de 144 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quanto mais rápido o carro vai, menos tempo ele gasta em cada trecho de 100 m. Com menos tempo acelerando, ganha menos velocidade no segundo trecho.\nFórmula: v² = v₀² + 2 × a × d (Torricelli). v é a velocidade final e v₀ a inicial, em m/s; a é a aceleração em m/s²; d é a distância em m. Serve porque o item não dá o tempo.\nPasso 1: em 100 m. v² = 0 + 2 × 2 × 100 = 400, logo v = 20 m/s.\nPasso 2: converter. 20 × 3,6 = 72 km/h. A primeira parte confere.\nPasso 3: em 200 m. v² = 2 × 2 × 200 = 800, logo v ≈ 28,3 m/s.\nPasso 4: converter. 28,3 × 3,6 ≈ 102 km/h.\nConclusão: aos 200 m são cerca de 102 km/h, e não 144. O 144 vem de achar que dobrar a distância dobra a velocidade.\nRegra rápida: saindo do repouso, para dobrar a velocidade é preciso percorrer 4 vezes a distância.",
+  "pegadinha": "Tratar velocidade e distância como proporcionais.",
+  "conhecimento": "Em Torricelli, quem cresce junto com a distância é o quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-05",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Conversão de unidades",
+  "subassunto": "Excesso percentual sobre o limite",
+  "dificuldade": 5,
+  "raciocinio": "Converter, achar a diferença e dividir pelo limite.",
+  "enunciado": "Um veículo que percorre 1,8 km por minuto, em ritmo constante, trafega a 30 m/s e excede em 18% o limite de uma via de 90 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: se um lanche de 90 reais passa a custar 108, o aumento foi de 18 reais, mas não de 18%. Diferença e porcentagem são coisas distintas.\nFórmula: excesso em % = (velocidade − limite) ÷ limite × 100. A divisão é pelo limite porque ele é o ponto de comparação.\nPasso 1: passar para m/s. 1,8 km = 1.800 m e 1 min = 60 s. 1.800 ÷ 60 = 30 m/s.\nPasso 2: passar para km/h. 30 × 3,6 = 108 km/h.\nPasso 3: diferença. 108 − 90 = 18 km/h.\nPasso 4: porcentagem. 18 ÷ 90 = 0,20 = 20%.\nConclusão: o excesso é de 20%. O 18 do item é a diferença em km/h, e não em porcentagem.\nRegra rápida: porcentagem de excesso é a diferença dividida pelo limite.",
+  "pegadinha": "Confundir a diferença em km/h com o excesso percentual.",
+  "conhecimento": "Para ir de m/s a km/h, multiplica-se por 3,6; para voltar, divide-se.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-06",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Função horária do espaço",
+  "subassunto": "Distância em um segundo específico",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o espaço até 5 s e até 4 s e subtrair.",
+  "enunciado": "Um veículo a 54 km/h passa a acelerar a 2 m/s², de modo constante. Durante o quinto segundo dessa aceleração, ele percorre 24 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: “quinto segundo” é como “quinto andar”: é um pedaço só, entre o fim do quarto e o fim do quinto. Não é a soma dos cinco.\nFórmula: d = v₀ × t + a × t² ÷ 2. d é a distância em m, v₀ é a velocidade inicial em m/s, a é a aceleração em m/s² e t é o tempo em s.\nPasso 1: converter. 54 ÷ 3,6 = 15 m/s.\nPasso 2: distância em 5 s. 15 × 5 + 2 × 25 ÷ 2 = 75 + 25 = 100 m.\nPasso 3: distância em 4 s. 15 × 4 + 2 × 16 ÷ 2 = 60 + 16 = 76 m.\nPasso 4: o quinto segundo é a diferença. 100 − 76 = 24 m.\nConclusão: 24 m, como diz o item. Quem responde 100 m somou os cinco segundos; quem responde 20 m dividiu 100 por 5.\nRegra rápida: distância “no enésimo segundo” = distância até ele menos distância até o anterior.",
+  "pegadinha": "Entender “durante o quinto segundo” como “durante cinco segundos”.",
+  "conhecimento": "No movimento acelerado, cada segundo rende mais metros que o anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-07",
+  "materia": "fisica",
+  "aula": "fisica-03",
+  "topico": "Frenagem uniforme",
+  "subassunto": "Distância em cada metade do tempo",
+  "dificuldade": 5,
+  "raciocinio": "Achar a velocidade no meio do tempo e usar a média no primeiro trecho.",
+  "enunciado": "Um veículo a 108 km/h freia com desaceleração constante e para em 6 s. Ele percorre, ao todo, 90 m, dos quais 45 m nos 3 primeiros segundos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na freada, o começo é a parte rápida. É como beber um copo de suco: os primeiros goles são os maiores.\nFórmula: distância = média das velocidades × tempo. Serve porque a desaceleração é constante. Velocidades em m/s e tempo em s.\nPasso 1: converter. 108 ÷ 3,6 = 30 m/s.\nPasso 2: total. Média = (30 + 0) ÷ 2 = 15 m/s. 15 × 6 = 90 m. Essa parte confere.\nPasso 3: velocidade aos 3 s. Perde 30 em 6 s, então perde 15 em 3 s. Sobram 15 m/s.\nPasso 4: primeiros 3 s. Média = (30 + 15) ÷ 2 = 22,5 m/s. 22,5 × 3 = 67,5 m.\nConclusão: são 67,5 m na primeira metade do tempo e só 22,5 m na segunda. O 45 vem de dividir os 90 m ao meio.\nRegra rápida: na frenagem até parar, a primeira metade do tempo gasta três quartos da distância.",
+  "pegadinha": "Dividir a distância em partes iguais porque o tempo foi dividido em partes iguais.",
+  "conhecimento": "Com velocidade variável, tempos iguais não rendem distâncias iguais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-01-08",
+  "materia": "fisica",
+  "aula": "fisica-01",
+  "topico": "Referencial",
+  "subassunto": "Movimento relativo entre três veículos",
+  "dificuldade": 5,
+  "raciocinio": "Comparar primeiro os dois que andam juntos e depois somar a velocidade do que vem de frente.",
+  "enunciado": "Dois veículos trafegam lado a lado, no mesmo sentido, a 90 km/h. Um terceiro, 1 km à frente deles, vem em sentido contrário, também a 90 km/h. Os dois primeiros estão em repouso um em relação ao outro e cruzarão com o terceiro em 20 s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no metrô, quem está sentado ao seu lado está parado para você, embora os dois corram pelo túnel. Já o trem que vem de frente parece passar voando.\nRegra: no mesmo sentido, as velocidades se subtraem. Em sentidos contrários, elas se somam. O tempo é a distância dividida por essa velocidade relativa.\nPasso 1: os dois lado a lado. 90 − 90 = 0. Um está em repouso em relação ao outro.\nPasso 2: contra o terceiro. 90 + 90 = 180 km/h.\nPasso 3: converter. 180 ÷ 3,6 = 50 m/s.\nPasso 4: tempo. 1 km = 1.000 m. 1.000 ÷ 50 = 20 s.\nConclusão: repouso entre os dois e encontro em 20 s, como diz o item. Quem usa só 90 km/h (25 m/s) acha 40 s.\nRegra rápida: de frente, some as velocidades; no mesmo sentido, subtraia.",
+  "pegadinha": "Achar que um veículo a 90 km/h não pode estar em repouso, ou esquecer de somar as velocidades.",
+  "conhecimento": "Repouso e movimento dependem do referencial escolhido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-01",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Movimento circular uniforme",
+  "subassunto": "Rodas de raios diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Fixar v igual e olhar onde o raio aparece em cada fórmula.",
+  "enunciado": "Um trator tem rodas traseiras com o dobro do raio das dianteiras. Em velocidade constante e sem deslizamento, as dianteiras giram com o dobro da frequência das traseiras, e a aceleração centrípeta na borda é a mesma nas quatro rodas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um adulto e uma criança andam de mãos dadas. Os dois avançam igual, mas a criança dá mais passos. A roda pequena é a criança.\nFórmula: v = 2 × π × r × f e a = v² ÷ r. v é a velocidade da borda em m/s, r é o raio em m, f é a frequência em voltas por segundo e a é a aceleração centrípeta em m/s².\nPasso 1: sem deslizar, a borda das quatro rodas tem a mesma velocidade v, a do trator.\nPasso 2: frequência. Com v igual, metade do raio pede o dobro das voltas. Essa parte confere.\nPasso 3: aceleração. a = v² ÷ r. Com v igual e metade do raio, o resultado é o dobro.\nConclusão: na borda das dianteiras a aceleração é o dobro, e não a mesma. O erro é achar que, se a velocidade é igual, a aceleração também é.\nRegra rápida: mesma velocidade na borda, roda menor gira mais e tem aceleração centrípeta maior.",
+  "pegadinha": "Estender para a aceleração a igualdade que só vale para a velocidade da borda.",
+  "conhecimento": "Com a mesma velocidade linear, a aceleração centrípeta é inversamente proporcional ao raio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-02",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Aceleração centrípeta",
+  "subassunto": "Dois pontos do mesmo corpo",
+  "dificuldade": 5,
+  "raciocinio": "Usar a fórmula com ω, que é o que não muda.",
+  "enunciado": "Em uma hélice que gira com velocidade angular constante, um ponto A está a 20 cm do eixo e um ponto B, a 60 cm. Nesse caso, a velocidade linear de B é o triplo da de A, e a aceleração centrípeta de B é nove vezes a de A.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma fila de mãos dadas que gira em torno de um poste, quem está na ponta corre mais. Mas todos completam a volta juntos.\nFórmula: v = ω × r e a = ω² × r. ω é a velocidade angular em rad/s, igual para todos os pontos do mesmo corpo. r é a distância ao eixo em m.\nPasso 1: comparar os raios. 60 ÷ 20 = 3. B está 3 vezes mais longe.\nPasso 2: velocidade linear. v = ω × r, com ω igual. B tem 3 vezes a de A. Essa parte confere.\nPasso 3: aceleração. a = ω² × r. O ω² é igual para os dois, e só o r muda. B tem 3 vezes a de A.\nConclusão: a aceleração é o triplo, e não nove vezes. O 9 sai de usar a = v² ÷ r e esquecer de dividir pelo raio, que também triplicou: 9 ÷ 3 = 3.\nRegra rápida: no mesmo corpo girando, tudo cresce na mesma proporção do raio.",
+  "pegadinha": "Elevar ao quadrado a razão das velocidades e esquecer que o raio também mudou.",
+  "conhecimento": "Pontos do mesmo corpo em rotação têm a mesma velocidade angular, o mesmo período e a mesma frequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-03",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Aceleração centrípeta",
+  "subassunto": "Velocidade para reduzir a aceleração",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a aceleração na velocidade proposta e comparar.",
+  "enunciado": "Em uma curva de raio 125 m, um veículo a 90 km/h tem aceleração centrípeta de 5 m/s². Para que essa aceleração caia à metade, na mesma curva, a velocidade deve ser reduzida para 45 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na massa de pizza, metade do diâmetro não dá metade da pizza: dá um quarto. Onde há quadrado, metade vira um quarto.\nFórmula: a = v² ÷ r. a é a aceleração centrípeta em m/s², v é a velocidade em m/s e r é o raio da curva em m.\nPasso 1: converter. 90 ÷ 3,6 = 25 m/s.\nPasso 2: aceleração a 90 km/h. 25² ÷ 125 = 625 ÷ 125 = 5 m/s². Confere.\nPasso 3: testar 45 km/h. 45 ÷ 3,6 = 12,5 m/s. 12,5² ÷ 125 = 156,25 ÷ 125 = 1,25 m/s².\nPasso 4: comparar. 1,25 é um quarto de 5, e não a metade.\nConclusão: a 45 km/h a aceleração cai para um quarto. Para cair à metade (2,5 m/s²), a velocidade seria de cerca de 64 km/h.\nRegra rápida: metade da velocidade, um quarto da aceleração centrípeta.",
+  "pegadinha": "Tratar velocidade e aceleração centrípeta como proporcionais.",
+  "conhecimento": "Com raio fixo, a aceleração centrípeta varia com o quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-04",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Período, frequência e velocidade linear",
+  "subassunto": "Disco em rotação",
+  "dificuldade": 5,
+  "raciocinio": "Converter rpm e cm, depois aplicar as três fórmulas em ordem.",
+  "enunciado": "Um disco gira a 1.200 rotações por minuto. Considerado π = 3, seu período é de 0,05 s, e um ponto a 10 cm do centro tem velocidade linear de 12 m/s e aceleração centrípeta de 1.440 m/s².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a roda da bicicleta dá tantas voltas por segundo. Sabendo isso, dá para achar o tempo de uma volta e a rapidez de um ponto do aro.\nFórmula: T = 1 ÷ f, v = 2 × π × r × f e a = v² ÷ r. T é o período em s, f é a frequência em Hz (voltas por segundo), r é o raio em m, v é a velocidade em m/s.\nPasso 1: voltas por segundo. 1.200 ÷ 60 = 20 Hz.\nPasso 2: período. 1 ÷ 20 = 0,05 s.\nPasso 3: raio em metros. 10 cm = 0,1 m.\nPasso 4: velocidade. 2 × 3 × 0,1 × 20 = 12 m/s.\nPasso 5: aceleração. 12² ÷ 0,1 = 144 ÷ 0,1 = 1.440 m/s².\nConclusão: os três valores conferem. O número 1.440 parece exagerado, mas é comum em peças que giram rápido.\nRegra rápida: rpm ÷ 60 = Hz, e o período é o inverso do Hz.",
+  "pegadinha": "Estranhar a aceleração alta e marcar como falso, ou esquecer de passar rpm para Hz.",
+  "conhecimento": "A aceleração centrípeta pode ser muito maior que a da gravidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-05",
+  "materia": "fisica",
+  "aula": "fisica-05",
+  "topico": "Velocidade linear das rodas",
+  "subassunto": "Pneu menor e velocímetro",
+  "dificuldade": 5,
+  "raciocinio": "Manter a rotação fixa e aplicar a redução do raio.",
+  "enunciado": "O velocímetro de um veículo calcula a velocidade a partir da rotação das rodas. Se os pneus originais forem trocados por outros de raio 5% menor, sem novo ajuste do aparelho, a velocidade real será de 95 km/h quando o velocímetro indicar 100 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você mede a sala contando passos. Se uma criança contar no seu lugar, ela dará mais passos, e você pensará que a sala cresceu. A roda menor engana o velocímetro do mesmo jeito.\nFórmula: v = 2 × π × r × f. v é a velocidade em m/s, r é o raio da roda em m e f é o número de voltas por segundo. O aparelho só enxerga f e usa o raio antigo.\nPasso 1: marcando 100 km/h, o número de voltas f é o mesmo de antes.\nPasso 2: o raio agora é 5% menor, ou seja, 0,95 do antigo.\nPasso 3: com f igual, v muda na mesma proporção do raio. 0,95 × 100 = 95 km/h.\nConclusão: a velocidade real é de 95 km/h, menor que a indicada, como diz o item. Com pneu maior seria o contrário: o aparelho marcaria menos que o real.\nRegra rápida: pneu menor, velocímetro marca a mais; pneu maior, marca a menos.",
+  "pegadinha": "Inverter o efeito e achar que a velocidade real ficaria maior.",
+  "conhecimento": "Para a mesma rotação, a velocidade linear é diretamente proporcional ao raio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-06",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento horizontal",
+  "subassunto": "Tempo e velocidade de impacto",
+  "dificuldade": 5,
+  "raciocinio": "Separar vertical e horizontal e só depois juntar as velocidades.",
+  "enunciado": "Da mesma altura e no mesmo instante, um projétil é disparado na horizontal e outro é solto do repouso. Desprezada a resistência do ar, os dois atingem o solo plano ao mesmo tempo e com velocidades de mesmo módulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas bolinhas saem juntas da beira da mesa, uma empurrada e outra só solta. As duas tocam o chão no mesmo instante, mas a empurrada chega mais rápida.\nRegra: no lançamento horizontal há dois movimentos ao mesmo tempo. Na vertical, uma queda comum. Na horizontal, velocidade constante. Um não atrapalha o outro.\nPasso 1: tempo. Só a vertical decide. A altura é a mesma, então o tempo é igual. Essa parte confere.\nPasso 2: velocidade vertical no impacto. v = g × t, com t igual. É a mesma para os dois.\nPasso 3: velocidade horizontal. O solto tem zero. O disparado mantém a do disparo.\nPasso 4: velocidade total. No disparado, a horizontal se junta à vertical, e o valor fica maior.\nConclusão: tempos iguais, velocidades diferentes. O item erra só no fim, ao igualar as velocidades.\nRegra rápida: a altura decide o tempo; a velocidade horizontal só aumenta o alcance e a rapidez no impacto.",
+  "pegadinha": "Concluir que, por chegarem juntos, chegam com a mesma velocidade.",
+  "conhecimento": "No lançamento horizontal, a velocidade de impacto reúne a componente horizontal e a vertical.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-07",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento vertical",
+  "subassunto": "Efeito de dobrar a velocidade inicial",
+  "dificuldade": 5,
+  "raciocinio": "Testar com números fáceis e comparar antes e depois.",
+  "enunciado": "Em um lançamento vertical para cima, desprezada a resistência do ar, dobrar a velocidade inicial faz o tempo total de voo dobrar e a altura máxima quadruplicar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem joga a bola para cima com o dobro da rapidez vê a bola subir por mais tempo e também mais depressa. Os dois efeitos se multiplicam na altura.\nFórmula: t = 2 × v₀ ÷ g, tempo de ida e volta, e h = v₀² ÷ (2 × g), altura máxima. v₀ é a velocidade de lançamento em m/s e g é a gravidade em m/s².\nPasso 1: teste com v₀ = 10 m/s e g = 10. t = 20 ÷ 10 = 2 s. h = 100 ÷ 20 = 5 m.\nPasso 2: agora com o dobro, v₀ = 20 m/s. t = 40 ÷ 10 = 4 s. h = 400 ÷ 20 = 20 m.\nPasso 3: comparar. O tempo foi de 2 para 4 s, o dobro. A altura foi de 5 para 20 m, o quádruplo.\nConclusão: o item está de acordo com as duas contas. Quem esquece o quadrado da velocidade diz que a altura só dobra.\nRegra rápida: o tempo segue v; a altura segue v².",
+  "pegadinha": "Achar que tempo e altura crescem na mesma proporção.",
+  "conhecimento": "A altura máxima é proporcional ao quadrado da velocidade de lançamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-08",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento oblíquo",
+  "subassunto": "Altura máxima e alcance",
+  "dificuldade": 5,
+  "raciocinio": "Decompor, achar o tempo pela vertical e usá-lo na horizontal.",
+  "enunciado": "Um objeto é lançado do solo plano a 25 m/s, sob um ângulo de seno 0,6 e cosseno 0,8. Desprezada a resistência do ar e considerado g = 10 m/s², ele atinge altura máxima de 11,25 m e alcance de 60 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o chute para o gol sobe e avança ao mesmo tempo. Separe as duas coisas: uma conta para a subida e outra para o avanço.\nFórmula: vy = v × sen e vx = v × cos. vy é a parte da velocidade que sobe e vx é a parte que avança, em m/s. Altura h = vy² ÷ (2 × g). Alcance = vx × tempo de voo.\nPasso 1: parte vertical. 25 × 0,6 = 15 m/s.\nPasso 2: parte horizontal. 25 × 0,8 = 20 m/s.\nPasso 3: altura. 15² ÷ 20 = 225 ÷ 20 = 11,25 m.\nPasso 4: tempo. Sobe em 15 ÷ 10 = 1,5 s e desce em mais 1,5 s. Total de 3 s.\nPasso 5: alcance. 20 × 3 = 60 m.\nConclusão: 11,25 m e 60 m, como diz o item. Quem usa só o tempo de subida acha 30 m de alcance.\nRegra rápida: seno para subir, cosseno para avançar, e o tempo conta ida e volta.",
+  "pegadinha": "Usar o tempo de subida no alcance ou trocar seno por cosseno.",
+  "conhecimento": "No lançamento oblíquo, a componente horizontal é constante e a vertical sofre a gravidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-02-09",
+  "materia": "fisica",
+  "aula": "fisica-04",
+  "topico": "Lançamento vertical",
+  "subassunto": "Peça que se solta durante a subida",
+  "dificuldade": 5,
+  "raciocinio": "Incluir a velocidade de subida na equação da altura.",
+  "enunciado": "Um drone sobe na vertical a 10 m/s quando, a 40 m do solo, uma peça se solta dele. Desprezada a resistência do ar e considerado g = 10 m/s², a peça atinge o solo 4 s depois de se soltar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem salta de um elevador de carga que sobe ainda sobe um pouquinho antes de cair. A peça também leva com ela a velocidade do drone.\nFórmula: h = h₀ + v₀ × t − g × t² ÷ 2. h₀ é a altura inicial em m, v₀ é a velocidade para cima em m/s, g é a gravidade em m/s² e t é o tempo em s.\nPasso 1: colocar os dados. No solo, h = 0. 0 = 40 + 10t − 5t².\nPasso 2: dividir por 5 e arrumar. t² − 2t − 8 = 0.\nPasso 3: achar dois números com soma 2 e produto −8. São 4 e −2.\nPasso 4: tempo negativo não serve. Fica t = 4 s.\nPasso 5: conferir. 40 + 10 × 4 − 5 × 16 = 40 + 40 − 80 = 0.\nConclusão: 4 s, como diz o item. Quem esquece a velocidade inicial faz 5t² = 40 e acha cerca de 2,8 s.\nRegra rápida: o que se solta de algo em movimento começa com a velocidade desse algo.",
+  "pegadinha": "Tratar a peça como se partisse do repouso.",
+  "conhecimento": "Pela inércia, o corpo que se desprende mantém, no início, a velocidade do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-01",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força normal",
+  "subassunto": "Elevador que desce freando",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir o sentido da aceleração antes de somar ou subtrair.",
+  "enunciado": "Uma pessoa de 80 kg está sobre uma balança, em um elevador que desce e reduz a velocidade à razão de 2 m/s² para parar em um andar. Considerado g = 10 m/s², a balança, graduada em newtons, indica 960 N nesse trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no fim da descida, quando o elevador freia, as pernas pesam. O piso empurra você com mais força para conseguir parar a descida.\nFórmula: N − P = m × a. N é a força do piso (a marca da balança) em N, P é o peso em N, m é a massa em kg e a é a aceleração em m/s². Vale porque a resultante causa a aceleração.\nPasso 1: direção da aceleração. O elevador desce e freia. Frear na descida é acelerar para cima.\nPasso 2: peso. 80 × 10 = 800 N.\nPasso 3: força extra. 80 × 2 = 160 N.\nPasso 4: balança. N = 800 + 160 = 960 N.\nConclusão: 960 N, como diz o item. Quem só vê que o elevador desce faz 800 − 160 = 640 N, o valor do começo da descida.\nRegra rápida: não olhe se sobe ou desce; olhe para onde aponta a aceleração.",
+  "pegadinha": "Associar descida a balança marcando menos.",
+  "conhecimento": "A aceleração para cima aumenta a normal, tanto na subida acelerada quanto na descida freada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-02",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Plano inclinado",
+  "subassunto": "Aceleração e força normal",
+  "dificuldade": 5,
+  "raciocinio": "Decompor o peso e ver qual parte a superfície equilibra.",
+  "enunciado": "Um bloco desce, sem atrito, uma rampa com inclinação de 30° (sen 30° = 0,5). Considerado g = 10 m/s², a aceleração do bloco é de 5 m/s², qualquer que seja sua massa, e a força normal sobre ele tem o mesmo módulo do peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: deitar em uma cama reta é diferente de deitar em um escorregador. No escorregador, parte do seu peso serve para descer, e a superfície segura só o resto.\nFórmula: na rampa, o peso se divide em dois. Px = P × sen, que puxa rampa abaixo, e Py = P × cos, que aperta a rampa. A normal equilibra só o Py.\nPasso 1: força que puxa. Px = m × 10 × 0,5 = 5 × m.\nPasso 2: aceleração. a = Px ÷ m = 5 × m ÷ m = 5 m/s². A massa some da conta. Essa parte confere.\nPasso 3: normal. N = P × cos 30°, e cos 30° é cerca de 0,87. Logo, N é 87% do peso.\nConclusão: a normal é menor que o peso. Ela só se iguala ao peso em piso horizontal, sem outra força na vertical.\nRegra rápida: na rampa, o seno desce e o cosseno aperta.",
+  "pegadinha": "Levar para a rampa a igualdade entre normal e peso do piso horizontal.",
+  "conhecimento": "No plano inclinado sem atrito, a = g × sen do ângulo, sem depender da massa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-03",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Atrito estático",
+  "subassunto": "Valor do atrito com o corpo parado",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o limite, ver se o corpo anda e, se não andar, igualar as forças.",
+  "enunciado": "Uma caixa de 50 kg, em repouso sobre piso horizontal, é empurrada por uma força horizontal de 200 N. Os coeficientes de atrito estático e cinético são 0,6 e 0,4, e g = 10 m/s². A caixa permanece em repouso, e a força de atrito sobre ela é de 300 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em um cabo de guerra empatado, os dois lados puxam igual. Enquanto a caixa não anda, o atrito só responde na medida do empurrão.\nFórmula: atrito máximo = μe × N. μe é o coeficiente estático (um número sem unidade) e N é a normal em N. Esse valor é o limite, e não a força que age o tempo todo.\nPasso 1: normal. Em piso horizontal, 50 × 10 = 500 N.\nPasso 2: limite do atrito. 0,6 × 500 = 300 N.\nPasso 3: comparar. O empurrão de 200 N é menor que 300 N. A caixa não sai do lugar.\nPasso 4: atrito real. Parada, as forças se anulam. O atrito é de 200 N.\nConclusão: a caixa fica parada, mas o atrito é de 200 N. Os 300 N do item são o máximo que ele poderia atingir.\nRegra rápida: com o corpo parado, atrito = força aplicada; μ × N é só o teto.",
+  "pegadinha": "Confundir o atrito máximo com o atrito que está agindo.",
+  "conhecimento": "O atrito estático varia de zero até o limite μe × N.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-04",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Freios ABS",
+  "subassunto": "Atrito estático e cinético na frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada situação ao seu coeficiente e calcular as duas distâncias.",
+  "enunciado": "Em pista plana, os coeficientes de atrito estático e cinético entre pneus e asfalto são 0,8 e 0,6, e g = 10 m/s². A 86,4 km/h, um veículo com ABS, que usa o atrito estático máximo, para em 12 m a menos que outro que trava as rodas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: empurrar um armário é mais difícil antes de ele começar a deslizar. Depois que desliza, fica mais fácil. O pneu que não desliza “agarra” mais.\nFórmula: d = v² ÷ (2 × μ × g). d é a distância até parar em m, v é a velocidade em m/s, μ é o coeficiente de atrito e g é a gravidade em m/s². A massa não aparece.\nPasso 1: converter. 86,4 ÷ 3,6 = 24 m/s. 24² = 576.\nPasso 2: com ABS, o pneu não desliza e vale o 0,8. 576 ÷ (2 × 0,8 × 10) = 576 ÷ 16 = 36 m.\nPasso 3: com rodas travadas, o pneu desliza e vale o 0,6. 576 ÷ 12 = 48 m.\nPasso 4: diferença. 48 − 36 = 12 m.\nConclusão: 12 m a menos, como diz o item. Quem troca os coeficientes acha que a roda travada freia melhor.\nRegra rápida: roda girando = atrito estático, maior; roda travada = atrito cinético, menor.",
+  "pegadinha": "Achar que roda travada freia em menos espaço.",
+  "conhecimento": "O ABS evita o travamento das rodas e mantém o controle da direção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-05",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força centrípeta",
+  "subassunto": "Veículo no topo de uma lombada",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a força centrípeta e comparar com o peso.",
+  "enunciado": "Um veículo de 1.000 kg passa a 36 km/h pelo ponto mais alto de uma lombada circular de raio 20 m. Considerado g = 10 m/s², a força normal sobre ele é metade do peso, e, a 54 km/h, ele perderia o contato com o solo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na montanha-russa, no alto do morrinho, o corpo quase sai do assento. Quanto mais rápido, menos o assento empurra você.\nFórmula: no alto, P − N = m × v² ÷ r. P é o peso e N é a normal, em N; m é a massa em kg; v é a velocidade em m/s; r é o raio em m. Parte do peso é usada para fazer a curva.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s.\nPasso 2: força para a curva. 1.000 × 10² ÷ 20 = 5.000 N.\nPasso 3: normal. O peso é 10.000 N. 10.000 − 5.000 = 5.000 N, metade do peso.\nPasso 4: a 54 km/h são 15 m/s. 1.000 × 225 ÷ 20 = 11.250 N.\nPasso 5: comparar. 11.250 N é mais que o peso. Nem o peso inteiro segura o veículo na curva.\nConclusão: as duas partes do item conferem. O limite é v² = g × r = 200, ou seja, cerca de 51 km/h.\nRegra rápida: no alto da lombada, o veículo “voa” quando v² passa de g × r.",
+  "pegadinha": "Igualar a normal ao peso só porque a pista parece plana no topo.",
+  "conhecimento": "No topo da lombada, a resultante aponta para baixo, para o centro da curva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-06",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força centrípeta",
+  "subassunto": "Lombada e depressão",
+  "dificuldade": 5,
+  "raciocinio": "Escrever a normal nos dois pontos e comparar só a parte m × v² ÷ r.",
+  "enunciado": "Um veículo passa, com a mesma velocidade, pelo topo de uma lombada e pelo fundo de uma depressão, ambas circulares e de mesmo raio, sem perder o contato com a pista. A normal é menor que o peso na lombada e maior que ele na depressão, mas a resultante tem o mesmo módulo nos dois pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no balanço, no ponto mais baixo, você afunda no assento. No alto do morrinho da montanha-russa, quase flutua. São curvas iguais, uma virada para cima e outra para baixo.\nFórmula: resultante = m × v² ÷ r, sempre para o centro da curva. m é a massa em kg, v é a velocidade em m/s e r é o raio em m.\nPasso 1: lombada. O centro está embaixo. O peso ganha da normal: N = P − m × v² ÷ r.\nPasso 2: depressão. O centro está em cima. A normal ganha do peso: N = P + m × v² ÷ r.\nPasso 3: resultante. Massa, velocidade e raio são iguais nos dois pontos. Então m × v² ÷ r também é igual.\nConclusão: a normal muda, mas a resultante tem o mesmo valor. Só o sentido dela troca, como diz o item.\nRegra rápida: lombada tira da normal, depressão soma na normal, e a centrípeta é a mesma.",
+  "pegadinha": "Achar que, se a normal muda, a resultante também muda.",
+  "conhecimento": "A resultante centrípeta depende de massa, velocidade e raio, e não da forma para cima ou para baixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-07",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força centrípeta",
+  "subassunto": "Velocidade mínima no globo da morte",
+  "dificuldade": 5,
+  "raciocinio": "Igualar o peso à força centrípeta e ver o que é cortado.",
+  "enunciado": "Uma motocicleta percorre, na vertical, o interior de um globo de raio 3,6 m. Considerado g = 10 m/s², a menor velocidade com que ela passa pelo ponto mais alto, sem cair, é de 21,6 km/h, valor que será maior se a massa do conjunto aumentar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: gire um balde com água por cima da cabeça. Se girar rápido, a água não cai, seja meio balde ou um balde cheio.\nFórmula: v² = g × r. v é a velocidade mínima em m/s, g é a gravidade em m/s² e r é o raio em m. No limite, a parede não empurra, e só o peso faz a curva: m × g = m × v² ÷ r.\nPasso 1: a massa aparece dos dois lados e é cortada.\nPasso 2: conta. v² = 10 × 3,6 = 36, logo v = 6 m/s.\nPasso 3: converter. 6 × 3,6 = 21,6 km/h. Essa parte confere.\nConclusão: o número está certo, mas o final, não. Com mais massa, o peso cresce, e a força necessária para a curva cresce igual. A velocidade mínima não muda.\nRegra rápida: no ponto mais alto, velocidade mínima = raiz de g × r, sem massa.",
+  "pegadinha": "Aceitar o final do item porque o cálculo da velocidade está certo.",
+  "conhecimento": "Na velocidade mínima, a normal é zero no ponto mais alto, e o peso é a própria força centrípeta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-08",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Segunda lei de Newton",
+  "subassunto": "Força de contato entre blocos",
+  "dificuldade": 5,
+  "raciocinio": "Achar a aceleração do conjunto e ver qual bloco é movido pelo contato.",
+  "enunciado": "Em piso horizontal sem atrito, um bloco de 6 kg está encostado em outro de 4 kg. Uma força horizontal de 50 N, aplicada no de 6 kg, empurra os dois. A força de contato entre eles é de 20 N, valor que se mantém se os 50 N forem aplicados, em sentido oposto, no bloco de 4 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem empurra dois carrinhos encaixados faz mais força “entre” eles quando o mais pesado é o que vai na frente.\nFórmula: F = m × a. F é a força em N, m é a massa em kg e a é a aceleração em m/s². Para os dois juntos, usa-se a massa total; para o contato, só a massa de quem é empurrado por ele.\nPasso 1: aceleração do conjunto. 50 ÷ (6 + 4) = 5 m/s².\nPasso 2: empurrando no de 6 kg, o contato move o de 4 kg. 4 × 5 = 20 N. Confere.\nPasso 3: empurrando no de 4 kg, a aceleração é a mesma, mas o contato agora move o de 6 kg. 6 × 5 = 30 N.\nConclusão: no segundo caso são 30 N, e não 20 N. O erro é pensar que o contato depende só da força total.\nRegra rápida: força de contato = massa do bloco da frente × aceleração do conjunto.",
+  "pegadinha": "Achar que inverter o lado do empurrão não muda nada, já que a aceleração é a mesma.",
+  "conhecimento": "A aceleração é comum ao conjunto, mas a força interna depende da massa que ela precisa mover.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-09",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Força de tração",
+  "subassunto": "Cabo que iça um veículo",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a tração nos dois casos e comparar com o limite.",
+  "enunciado": "Um cabo que suporta tração de até 12.000 N iça, na vertical, um veículo de 1.000 kg. Considerado g = 10 m/s², o cabo resiste se o veículo subir com velocidade constante, mas se rompe se ele subir com aceleração de 2,5 m/s².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: erguer devagar uma sacola cheia é tranquilo. Dar um puxão para cima pode arrebentar a alça, com o mesmo peso dentro.\nFórmula: T = P + m × a, na subida acelerada. T é a tração no cabo em N, P é o peso em N, m é a massa em kg e a é a aceleração em m/s².\nPasso 1: peso. 1.000 × 10 = 10.000 N.\nPasso 2: velocidade constante. A aceleração é zero, então T = 10.000 N. Fica abaixo de 12.000 N, e o cabo resiste.\nPasso 3: subida acelerada. 1.000 × 2,5 = 2.500 N a mais. T = 10.000 + 2.500 = 12.500 N.\nPasso 4: comparar. 12.500 N passa de 12.000 N, e o cabo se rompe.\nConclusão: os dois resultados conferem com o item. A velocidade de subida não importa; o que pesa no cabo é a aceleração.\nRegra rápida: subir em ritmo constante, T = P; acelerar para cima, T maior que P.",
+  "pegadinha": "Achar que qualquer subida exige tração maior que o peso.",
+  "conhecimento": "Com velocidade constante, a resultante é nula, mesmo com o corpo em movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-10",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Terceira lei de Newton",
+  "subassunto": "Peso e normal",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar em qual corpo cada força age.",
+  "enunciado": "Em um veículo parado sobre pista horizontal, o peso e a força normal exercida pela pista têm o mesmo módulo, a mesma direção e sentidos opostos, mas não constituem um par de ação e reação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ação e reação são como um aperto de mãos: cada pessoa aperta a mão da outra. Nunca são dois apertos na mesma mão.\nRegra: as forças de ação e reação agem em corpos diferentes. Se as duas forças agem no mesmo corpo, elas não formam esse par, mesmo que sejam iguais e opostas.\nPasso 1: peso. É a Terra que puxa o veículo. A reação é o veículo puxando a Terra.\nPasso 2: normal. É a pista que empurra o veículo. A reação é o veículo empurrando a pista.\nPasso 3: comparar. Peso e normal agem, as duas, no veículo. Então não são par uma da outra.\nConclusão: elas são iguais porque o veículo está parado e as forças se equilibram, e não por causa da terceira lei. O item está de acordo com isso.\nRegra rápida: mesmas forças no mesmo corpo é equilíbrio; em corpos diferentes, ação e reação.",
+  "pegadinha": "Ver duas forças iguais e opostas e concluir que são ação e reação.",
+  "conhecimento": "Forças de ação e reação nunca se anulam, porque agem em corpos diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-03-11",
+  "materia": "fisica",
+  "aula": "fisica-06",
+  "topico": "Atrito em curvas",
+  "subassunto": "Velocidade máxima e raio",
+  "dificuldade": 5,
+  "raciocinio": "Testar com números antes e depois de dobrar o raio.",
+  "enunciado": "Em uma curva plana, com o mesmo coeficiente de atrito, a velocidade máxima para não derrapar independe da massa do veículo e dobra quando o raio da curva dobra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: curva aberta permite andar mais rápido, mas não tanto quanto parece. Dobrar o raio não dá direito a dobrar o velocímetro.\nFórmula: v² = μ × g × r. v é a velocidade máxima em m/s, μ é o coeficiente de atrito, g é a gravidade em m/s² e r é o raio em m. Vem de igualar o atrito máximo à força que faz a curva. A massa é cortada.\nPasso 1: massa. Ela não aparece na fórmula. A primeira parte confere.\nPasso 2: teste com μ = 0,5, g = 10 e r = 80 m. v² = 0,5 × 10 × 80 = 400, logo v = 20 m/s.\nPasso 3: dobrar o raio, r = 160 m. v² = 800, logo v ≈ 28,3 m/s.\nPasso 4: comparar. 28,3 ÷ 20 ≈ 1,41. A velocidade cresceu 41%, e não 100%.\nConclusão: para dobrar a velocidade, o raio teria de ser 4 vezes maior. O item esquece o quadrado.\nRegra rápida: raio 4 vezes maior, velocidade máxima 2 vezes maior.",
+  "pegadinha": "Trocar a relação com o quadrado por uma proporção simples.",
+  "conhecimento": "Na curva plana, é o atrito estático lateral que faz o papel de força centrípeta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho de uma força",
+  "subassunto": "Trabalho da resultante e do atrito",
+  "dificuldade": 5,
+  "raciocinio": "Usar a velocidade constante para achar o atrito e depois o sinal de cada trabalho.",
+  "enunciado": "Uma caixa é arrastada por 8 m, com velocidade constante, em piso horizontal, por uma força horizontal de 100 N. Nesse deslocamento, o trabalho da força de atrito é de −800 J, e o trabalho da resultante é nulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma conta de banco, você deposita 800 e gasta 800. Houve movimento de dinheiro, mas o saldo não mudou. Aqui, o saldo é a resultante.\nFórmula: W = F × d × cos do ângulo. W é o trabalho em J, F é a força em N, d é o deslocamento em m. O ângulo é entre a força e o movimento: 0° dá +1 e 180° dá −1.\nPasso 1: velocidade constante quer dizer forças equilibradas. Logo, o atrito é de 100 N, para trás.\nPasso 2: trabalho de quem puxa. 100 × 8 × 1 = +800 J.\nPasso 3: trabalho do atrito. 100 × 8 × (−1) = −800 J.\nPasso 4: soma. 800 − 800 = 0.\nConclusão: −800 J para o atrito e zero para a resultante, como diz o item. Trabalho total zero não quer dizer que ninguém trabalhou.\nRegra rápida: velocidade constante, trabalho da resultante zero.",
+  "pegadinha": "Achar que trabalho nulo da resultante exige corpo parado.",
+  "conhecimento": "O trabalho é negativo quando a força se opõe ao deslocamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho de uma força",
+  "subassunto": "Ângulo e sinal do trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o cosseno nos dois ângulos e comparar.",
+  "enunciado": "Uma força de 500 N, que forma 60° com o deslocamento (cos 60° = 0,5), age sobre um corpo que se desloca 20 m. O trabalho dessa força é de 5.000 J; se o ângulo fosse de 120°, o trabalho teria o mesmo módulo, mas sinal negativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: puxar uma mala de rodinhas pela alça inclinada gasta parte da força para cima. Só a parte que aponta para a frente faz a mala andar.\nFórmula: W = F × d × cos do ângulo. W é o trabalho em J, F é a força em N e d é o deslocamento em m. O cosseno separa a parte da força que está na direção do movimento.\nPasso 1: com 60°. 500 × 20 × 0,5 = 5.000 J.\nPasso 2: com 120°. O cosseno de 120° vale −0,5, porque a força passa a apontar um pouco para trás.\nPasso 3: conta. 500 × 20 × (−0,5) = −5.000 J.\nConclusão: mesmo valor, sinal trocado, como diz o item. Quem esquece o cosseno acha 10.000 J.\nRegra rápida: menos de 90° ajuda (positivo), 90° não faz nada (zero), mais de 90° atrapalha (negativo).",
+  "pegadinha": "Multiplicar só força por distância e esquecer o ângulo.",
+  "conhecimento": "O sinal do trabalho depende do ângulo entre a força e o deslocamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho de força variável",
+  "subassunto": "Área do gráfico força × deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Desenhar o gráfico, separar triângulo e retângulo e somar as áreas.",
+  "enunciado": "A intensidade de uma força cresce uniformemente de 0 a 400 N nos primeiros 10 m de deslocamento e permanece em 400 N nos 5 m seguintes. Se a força tem sempre a direção e o sentido do movimento, seu trabalho nesses 15 m é de 6.000 J.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: abrir a torneira aos poucos enche menos o balde do que abrir toda de uma vez. No começo, a força ainda é pequena.\nFórmula: o trabalho é a área do gráfico força × deslocamento. Força em N na vertical, deslocamento em m na horizontal e área em J. Serve porque a força muda no caminho.\nPasso 1: primeiros 10 m. A força sobe em linha reta, e a figura é um triângulo. 10 × 400 ÷ 2 = 2.000 J.\nPasso 2: últimos 5 m. A força fica parada em 400 N, e a figura é um retângulo. 5 × 400 = 2.000 J.\nPasso 3: somar. 2.000 + 2.000 = 4.000 J.\nConclusão: são 4.000 J. Os 6.000 J do item vêm de 400 × 15, como se a força fosse de 400 N desde o início.\nRegra rápida: força que cresce do zero em linha reta vale a metade: área de triângulo.",
+  "pegadinha": "Usar a força máxima em todo o percurso.",
+  "conhecimento": "A fórmula W = F × d só vale direto para força constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Potência e rendimento",
+  "subassunto": "Guincho em cavalos-vapor",
+  "dificuldade": 5,
+  "raciocinio": "Achar a potência útil, converter em cv e dividir pelo rendimento.",
+  "enunciado": "Um guincho ergue, com velocidade constante, um veículo de 1.470 kg a 10 m de altura em 20 s. Considerados g = 10 m/s² e 1 cv = 735 W, a potência útil é de 10 cv; se o rendimento do motor for de 80%, a potência total que ele recebe será de 8 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: de cada 10 reais do seu salário, 2 ficam em descontos. Para ter 8 na mão, você precisa ganhar 10. O motor também precisa receber mais do que entrega.\nFórmula: P = m × g × h ÷ t e rendimento = útil ÷ total. P é a potência em W, m é a massa em kg, h é a altura em m e t é o tempo em s.\nPasso 1: peso. 1.470 × 10 = 14.700 N.\nPasso 2: trabalho. 14.700 × 10 = 147.000 J.\nPasso 3: potência útil. 147.000 ÷ 20 = 7.350 W. Em cv, 7.350 ÷ 735 = 10 cv. Confere.\nPasso 4: potência total. 10 ÷ 0,8 = 12,5 cv.\nConclusão: o motor recebe 12,5 cv. Os 8 cv do item vêm de multiplicar 10 por 0,8, o que daria uma entrada menor que a saída, coisa impossível.\nRegra rápida: da útil para a total, divida pelo rendimento. A total é sempre a maior.",
+  "pegadinha": "Multiplicar pelo rendimento quando deveria dividir.",
+  "conhecimento": "O rendimento é sempre menor que 1, pois parte da energia se perde em calor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Unidades de potência",
+  "subassunto": "Cavalo-vapor e horse-power",
+  "dificuldade": 5,
+  "raciocinio": "Converter as duas potências para watt.",
+  "enunciado": "Considerados 1 cv = 735 W e 1 HP = 746 W, um motor de 150 HP é mais potente que um motor de 152 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: 150 notas de 5 reais valem mais que 152 notas de 2. Antes de comparar a quantidade, é preciso ver quanto vale cada unidade.\nFórmula: potência em W = quantidade × valor da unidade em W. Passar as duas para watt deixa tudo na mesma medida.\nPasso 1: motor em HP. 150 × 746 = 111.900 W.\nPasso 2: motor em cv. 152 × 735 = 111.720 W.\nPasso 3: comparar. 111.900 − 111.720 = 180 W a mais para o motor de 150 HP.\nConclusão: o de 150 HP ganha por pouco, como diz o item. Quem compara só os números 150 e 152 responde o contrário.\nRegra rápida: o HP vale um pouco mais que o cv. Na dúvida, passe os dois para watt.",
+  "pegadinha": "Tratar HP e cv como a mesma unidade.",
+  "conhecimento": "Cavalo-vapor e horse-power são unidades práticas de potência; no Sistema Internacional, a unidade é o watt.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Potência em aclive",
+  "subassunto": "Peso e resistências na subida",
+  "dificuldade": 5,
+  "raciocinio": "Somar as forças contrárias e multiplicar pela velocidade em m/s.",
+  "enunciado": "Um veículo de 1.000 kg sobe, a 72 km/h constantes, uma rampa cujo ângulo de inclinação tem seno 0,1. Se as resistências ao movimento somam 500 N e g = 10 m/s², a potência desenvolvida nas rodas é de 20 kW.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pedalar na subida contra o vento cansa por dois motivos: a ladeira e o vento. A perna paga os dois.\nFórmula: P = F × v. P é a potência em W, F é a força das rodas em N e v é a velocidade em m/s. Serve porque a velocidade é constante.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: força da ladeira. É a parte do peso que puxa para trás. 1.000 × 10 × 0,1 = 1.000 N.\nPasso 3: força total. Velocidade constante pede equilíbrio. 1.000 + 500 = 1.500 N.\nPasso 4: potência. 1.500 × 20 = 30.000 W = 30 kW.\nConclusão: são 30 kW. Os 20 kW do item saem de 1.000 × 20, sem contar as resistências.\nRegra rápida: na subida com velocidade constante, some a parte do peso e as resistências.",
+  "pegadinha": "Vencer só a ladeira e esquecer as resistências, ou o contrário.",
+  "conhecimento": "Com velocidade constante, a força motriz equilibra todas as forças contrárias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho do peso",
+  "subassunto": "Rampa e subida vertical",
+  "dificuldade": 5,
+  "raciocinio": "Comparar força e distância nos dois caminhos.",
+  "enunciado": "Para levar uma carga do solo a uma plataforma, desprezado o atrito e com velocidade constante, a força necessária ao longo de uma rampa é menor que a exigida no içamento vertical, e, por isso, também é menor o trabalho realizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pagar em dez parcelas pequenas ou em uma vez só: cada parcela é menor, mas o total é o mesmo. A rampa é o parcelamento da subida.\nFórmula: W = F × d. W é o trabalho em J, F é a força em N e d é a distância em m. Sem atrito, o trabalho para subir é m × g × h, e só a altura h conta.\nPasso 1: exemplo. Carga de 20 kg, altura de 3 m, rampa de 6 m, g = 10.\nPasso 2: na vertical. Força = 20 × 10 = 200 N. Trabalho = 200 × 3 = 600 J.\nPasso 3: na rampa. A inclinação é 3 ÷ 6 = 0,5. Força = 200 × 0,5 = 100 N. Trabalho = 100 × 6 = 600 J.\nConclusão: a força cai, mas a distância cresce na mesma medida. O trabalho é o mesmo. O item acerta na força e erra no trabalho.\nRegra rápida: a rampa diminui a força, nunca o trabalho.",
+  "pegadinha": "Concluir que menos força significa menos trabalho.",
+  "conhecimento": "O trabalho do peso depende só do desnível, e não do caminho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-04-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Potência média",
+  "subassunto": "Arrancada de um veículo",
+  "dificuldade": 5,
+  "raciocinio": "Achar a energia cinética final, dividir pelo tempo e converter em cv.",
+  "enunciado": "Um veículo de 1.200 kg parte do repouso e atinge 90 km/h em 10 s. Desprezadas as resistências e considerado 1 cv = 735 W, a potência média desenvolvida nesse intervalo é superior a 50 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas pessoas sobem a mesma escada; a mais potente é a que sobe em menos tempo. Potência é energia entregue por segundo.\nFórmula: P = energia ÷ tempo. A energia que o veículo ganha é Ec = m × v² ÷ 2, em J. m é a massa em kg, v é a velocidade em m/s e o tempo é em s.\nPasso 1: converter. 90 ÷ 3,6 = 25 m/s.\nPasso 2: energia ganha. 1.200 × 25² ÷ 2 = 1.200 × 625 ÷ 2 = 375.000 J.\nPasso 3: potência. 375.000 ÷ 10 = 37.500 W.\nPasso 4: em cv. 37.500 ÷ 735 ≈ 51 cv.\nConclusão: cerca de 51 cv, um pouco acima de 50, como diz o item. Quem esquece o quadrado da velocidade acha um valor muito menor.\nRegra rápida: potência média da arrancada = energia cinética final ÷ tempo.",
+  "pegadinha": "Esquecer de converter km/h ou de elevar a velocidade ao quadrado.",
+  "conhecimento": "O trabalho da força resultante é igual à variação da energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Comparação com a quantidade de movimento",
+  "dificuldade": 5,
+  "raciocinio": "Testar com números que respeitem as proporções do item.",
+  "enunciado": "Um caminhão tem quatro vezes a massa de um carro e trafega com metade da velocidade dele. Nessa situação, os dois têm a mesma energia cinética, mas a quantidade de movimento do caminhão é o dobro da do carro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma bola de boliche devagar e uma bola de tênis muito rápida podem ter a mesma energia, mas não são iguais de parar com a mão.\nFórmula: Ec = m × v² ÷ 2 e Q = m × v. Ec é a energia cinética em J, Q é a quantidade de movimento em kg·m/s, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: dar números. Carro: 1.000 kg a 20 m/s. Caminhão: 4.000 kg a 10 m/s.\nPasso 2: energia do carro. 1.000 × 400 ÷ 2 = 200.000 J.\nPasso 3: energia do caminhão. 4.000 × 100 ÷ 2 = 200.000 J. Iguais.\nPasso 4: quantidade de movimento. Carro: 1.000 × 20 = 20.000. Caminhão: 4.000 × 10 = 40.000. O dobro.\nConclusão: as duas partes do item conferem. Na energia, a velocidade entra ao quadrado; na quantidade de movimento, não.\nRegra rápida: para comparar, invente números fáceis e faça as duas contas.",
+  "pegadinha": "Achar que energia igual leva a quantidade de movimento igual.",
+  "conhecimento": "A energia cinética é escalar e depende de v²; a quantidade de movimento é vetorial e depende de v.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Redução percentual da velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a razão, elevar ao quadrado e ver quanto falta para 1.",
+  "enunciado": "Quando um veículo reduz sua velocidade de 100 km/h para 80 km/h, sua quantidade de movimento diminui 20%, e sua energia cinética diminui na mesma proporção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um tapete quadrado com lado 20% menor não perde só 20% do tecido. Perde mais, porque os dois lados encolhem. Na energia, a velocidade conta duas vezes.\nFórmula: Q = m × v e Ec = m × v² ÷ 2. m é a massa em kg e v é a velocidade em m/s. Como só se pede proporção, dá para usar a razão entre as velocidades.\nPasso 1: razão. 80 ÷ 100 = 0,8.\nPasso 2: quantidade de movimento. Fica 0,8 do que era. Cai 20%. Confere.\nPasso 3: energia cinética. 0,8² = 0,64. Sobram 64% do que havia.\nPasso 4: queda. 100% − 64% = 36%.\nConclusão: a energia cai 36%, e não 20%. O item repete para a energia o que só vale para a quantidade de movimento.\nRegra rápida: na energia cinética, eleve ao quadrado a razão das velocidades.",
+  "pegadinha": "Aplicar à energia a mesma porcentagem da velocidade.",
+  "conhecimento": "A energia cinética é proporcional ao quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Energia para ganhar velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a diferença entre os quadrados das velocidades.",
+  "enunciado": "Desprezadas as perdas, é necessária mais energia para elevar a velocidade de um veículo de 60 km/h para 90 km/h do que para levá-lo do repouso a 60 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: os primeiros andares de um prédio saem baratos; os últimos custam caro. Na velocidade, cada degrau novo custa mais que o anterior.\nFórmula: energia gasta = Ec final − Ec inicial, com Ec = m × v² ÷ 2. m é a massa e v é a velocidade. Como m ÷ 2 é igual nos dois casos, compare só os v².\nPasso 1: do repouso a 60. 60² − 0² = 3.600.\nPasso 2: de 60 a 90. 90² − 60² = 8.100 − 3.600 = 4.500.\nPasso 3: comparar. 4.500 é maior que 3.600. Custa 25% a mais.\nConclusão: o aumento de 30 km/h gastou mais que o aumento de 60 km/h, como diz o item. Quem olha só a diferença de velocidade responde o contrário.\nRegra rápida: subtraia os quadrados, e nunca eleve a diferença ao quadrado.",
+  "pegadinha": "Fazer (90 − 60)² = 900 e concluir que custa menos.",
+  "conhecimento": "O trabalho da resultante é igual à variação da energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Teorema da energia cinética",
+  "subassunto": "Velocidade no meio da frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Usar o trabalho da força para achar a energia que resta.",
+  "enunciado": "Um veículo freia com desaceleração constante e para depois de 40 m. Ao completar os primeiros 20 m, sua velocidade é metade da inicial, e sua energia cinética, um quarto da inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o freio “come” energia por metro, sempre a mesma quantidade. É como pagar uma dívida em prestações iguais: na metade das prestações, falta metade da dívida.\nFórmula: trabalho do freio = F × d = energia retirada. F é a força em N, d é a distância em m e a energia é em J. Com força constante, metade da distância tira metade da energia.\nPasso 1: em 40 m, o freio tira toda a energia. Em 20 m, tira metade.\nPasso 2: sobra metade da energia, e não um quarto.\nPasso 3: velocidade. Como a energia depende de v², v² também cai à metade. A raiz de 0,5 é cerca de 0,71.\nPasso 4: exemplo. De 100 km/h, o veículo ainda estaria a 71 km/h no meio da frenagem.\nConclusão: sobram 50% da energia e 71% da velocidade. O item seria verdadeiro no meio do tempo, e não no meio da distância.\nRegra rápida: metade do tempo, metade da velocidade; metade da distância, metade da energia.",
+  "pegadinha": "Trocar a metade da distância pela metade do tempo.",
+  "conhecimento": "Com força constante, a perda de energia é proporcional à distância, e a perda de velocidade é proporcional ao tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia dissipada",
+  "subassunto": "Descida com atrito",
+  "dificuldade": 5,
+  "raciocinio": "Calcular as duas energias por quilograma e comparar.",
+  "enunciado": "Um veículo com o motor desligado parte do repouso, desce uma ladeira e chega à base, 20 m abaixo, a 54 km/h. Considerado g = 10 m/s², mais de 40% da energia potencial perdida na descida foi dissipada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você tira 200 reais do banco e chega em casa com 112. O que falta ficou no caminho. Aqui, o que falta virou calor.\nFórmula: Ep = m × g × h e Ec = m × v² ÷ 2. m é a massa em kg, g é a gravidade em m/s², h é a altura em m e v é a velocidade em m/s. A massa aparece nas duas e pode ser cortada.\nPasso 1: converter. 54 ÷ 3,6 = 15 m/s.\nPasso 2: energia que havia, para cada kg. 10 × 20 = 200 J.\nPasso 3: energia que chegou, para cada kg. 15² ÷ 2 = 225 ÷ 2 = 112,5 J.\nPasso 4: perda. 200 − 112,5 = 87,5 J. Em %, 87,5 ÷ 200 = 43,75%.\nConclusão: 43,75% passa de 40%, como diz o item. Não dar a massa não impede a conta, porque ela é cortada.\nRegra rápida: dissipada = energia do começo menos energia do fim.",
+  "pegadinha": "Achar que faltam dados porque a massa não foi dada.",
+  "conhecimento": "Em sistema com atrito, a energia mecânica diminui, e a diferença vira calor e som.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética",
+  "subassunto": "Dependência do referencial",
+  "dificuldade": 5,
+  "raciocinio": "Achar a velocidade em cada referencial e aplicar a fórmula.",
+  "enunciado": "Um passageiro de 70 kg viaja sentado em um ônibus que trafega a 72 km/h. A energia cinética desse passageiro é de 14 kJ em relação à pista e nula em relação ao ônibus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para quem viaja ao lado, você está parado e conversa numa boa. Para quem está na calçada, você passa a 72 km/h. O mesmo corpo, dois pontos de vista.\nFórmula: Ec = m × v² ÷ 2. Ec é a energia cinética em J, m é a massa em kg e v é a velocidade em m/s, medida em relação a quem observa.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: em relação à pista. 70 × 20² ÷ 2 = 70 × 400 ÷ 2 = 14.000 J = 14 kJ.\nPasso 3: em relação ao ônibus. A velocidade é zero. 70 × 0 ÷ 2 = 0.\nConclusão: os dois valores conferem. Se a velocidade depende do referencial, a energia cinética também depende.\nRegra rápida: antes de calcular a energia cinética, pergunte “velocidade em relação a quê?”.",
+  "pegadinha": "Pensar que a energia cinética tem um valor único para todos os observadores.",
+  "conhecimento": "O referencial muda a velocidade e, com ela, a energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Conservação da energia mecânica",
+  "subassunto": "Rampas de inclinações diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Usar energia para a velocidade e pensar na inclinação para o tempo.",
+  "enunciado": "Dois blocos, de 1 kg e 2 kg, são soltos do repouso do alto de duas rampas sem atrito, de mesma altura e inclinações diferentes. Os dois chegam à base com velocidades de mesmo módulo e gastam o mesmo tempo na descida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: dois tobogãs saem da mesma altura, um íngreme e outro comprido. Os dois deixam você na água com a mesma rapidez, mas no comprido a viagem demora mais.\nFórmula: m × g × h = m × v² ÷ 2. g é a gravidade em m/s², h é a altura em m e v é a velocidade em m/s. Sem atrito, a energia da altura vira toda energia de movimento.\nPasso 1: cortar a massa. Sobra v² = 2 × g × h. Só a altura importa.\nPasso 2: velocidade. Alturas iguais, velocidades iguais. Confere.\nPasso 3: tempo. Na rampa mais íngreme, a aceleração é maior e o caminho é mais curto. Ela termina antes.\nConclusão: velocidades iguais, tempos diferentes. O item erra ao levar a igualdade até o tempo.\nRegra rápida: sem atrito, a altura decide a velocidade final; a inclinação decide o tempo.",
+  "pegadinha": "Achar que chegar com a mesma velocidade é chegar no mesmo tempo.",
+  "conhecimento": "A conservação da energia informa a velocidade, mas não o tempo do percurso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Teorema da energia cinética",
+  "subassunto": "Velocidade final",
+  "dificuldade": 5,
+  "raciocinio": "Somar o trabalho à energia inicial e só então voltar para a velocidade.",
+  "enunciado": "Sobre um veículo de 1.500 kg, que trafega a 36 km/h, a força resultante realiza trabalho de 225 kJ. Em consequência, sua velocidade passa a ser de 72 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o tanque já tinha alguma coisa quando você começou a abastecer. No fim, conta o que havia mais o que entrou.\nFórmula: W = Ec final − Ec inicial, com Ec = m × v² ÷ 2. W é o trabalho da resultante em J, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s e 225 kJ = 225.000 J.\nPasso 2: energia inicial. 1.500 × 10² ÷ 2 = 75.000 J.\nPasso 3: energia final. 75.000 + 225.000 = 300.000 J.\nPasso 4: velocidade. v² = 2 × 300.000 ÷ 1.500 = 400, logo v = 20 m/s.\nPasso 5: converter. 20 × 3,6 = 72 km/h.\nConclusão: 72 km/h, como diz o item. Quem esquece a energia inicial acha cerca de 62 km/h.\nRegra rápida: energia final = energia inicial + trabalho da resultante.",
+  "pegadinha": "Ignorar que o veículo já estava em movimento.",
+  "conhecimento": "O trabalho positivo da resultante aumenta a energia cinética; o negativo diminui.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-05-09",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia cinética e potencial",
+  "subassunto": "Colisão comparada com queda",
+  "dificuldade": 5,
+  "raciocinio": "Igualar as duas energias e calcular a altura em cada velocidade.",
+  "enunciado": "Desprezada a resistência do ar e considerado g = 10 m/s², a energia de um veículo a 72 km/h equivale à que ele teria ao cair de uma altura de 20 m. A 108 km/h, a altura equivalente passa a ser de 30 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: bater de frente a certa velocidade é como cair de um prédio. A cada aumento de velocidade, o prédio cresce muito mais depressa.\nFórmula: h = v² ÷ (2 × g). h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s². Vem de igualar a energia do movimento à energia da altura. A massa é cortada.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s e 108 ÷ 3,6 = 30 m/s.\nPasso 2: a 72 km/h. 20² ÷ 20 = 400 ÷ 20 = 20 m. Confere.\nPasso 3: a 108 km/h. 30² ÷ 20 = 900 ÷ 20 = 45 m.\nConclusão: são 45 m, e não 30. Os 30 m do item vêm de aumentar a altura 50%, como a velocidade. O certo é multiplicar por 1,5² = 2,25.\nRegra rápida: velocidade 1,5 vez maior, altura equivalente 2,25 vezes maior.",
+  "pegadinha": "Usar proporção simples entre velocidade e altura.",
+  "conhecimento": "A altura de queda equivalente cresce com o quadrado da velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia potencial elástica",
+  "subassunto": "Força e energia na mola",
+  "dificuldade": 5,
+  "raciocinio": "Achar o k com o primeiro dado e usá-lo nas duas fórmulas.",
+  "enunciado": "Uma mola, dentro de seu limite elástico, precisa de uma força de 200 N para ser comprimida 10 cm. Para ser comprimida 20 cm, ela exige 400 N e armazena 40 J de energia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no elástico de academia, cada palmo a mais fica mais duro. A força cresce aos poucos, e não começa no máximo.\nFórmula: F = k × x e E = k × x² ÷ 2. F é a força em N, k é a dureza da mola em N/m, x é a deformação em m e E é a energia guardada em J.\nPasso 1: dureza da mola. 10 cm = 0,1 m. 200 ÷ 0,1 = 2.000 N/m.\nPasso 2: força em 20 cm. 2.000 × 0,2 = 400 N.\nPasso 3: energia em 20 cm. 2.000 × 0,2² ÷ 2 = 2.000 × 0,04 ÷ 2 = 40 J.\nConclusão: 400 N e 40 J, como diz o item. Quem faz 400 × 0,2 acha 80 J, pois usa a força máxima do início ao fim.\nRegra rápida: dobrou a deformação, dobra a força e quadruplica a energia.",
+  "pegadinha": "Multiplicar a força final pela deformação e esquecer de dividir por 2.",
+  "conhecimento": "A energia elástica é a área do triângulo no gráfico força × deformação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Conservação da energia mecânica",
+  "subassunto": "Bloco que comprime uma mola",
+  "dificuldade": 5,
+  "raciocinio": "Igualar as energias e fazer a conta nas duas velocidades.",
+  "enunciado": "Em piso sem atrito, um bloco de 2 kg, a 3 m/s, atinge uma mola de constante elástica 200 N/m, presa a uma parede. A compressão máxima da mola é de 30 cm; se a velocidade do bloco fosse o dobro, essa compressão seria quatro vezes maior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pular no colchão com mais velocidade afunda mais. Mas quanto mais ele afunda, mais duro fica, e isso segura o exagero.\nFórmula: m × v² ÷ 2 = k × x² ÷ 2. m é a massa em kg, v é a velocidade em m/s, k é a constante da mola em N/m e x é a compressão em m. Na compressão máxima, o bloco para, e toda a energia está na mola.\nPasso 1: cortar o ÷ 2 e colocar os dados. 2 × 9 = 200 × x².\nPasso 2: x² = 18 ÷ 200 = 0,09, logo x = 0,3 m = 30 cm. Confere.\nPasso 3: com 6 m/s. 2 × 36 = 72. x² = 72 ÷ 200 = 0,36, logo x = 0,6 m = 60 cm.\nConclusão: 60 cm é o dobro, e não quatro vezes. A energia quadruplica, mas a compressão também está ao quadrado na fórmula.\nRegra rápida: quadrado dos dois lados: dobra a velocidade, dobra a compressão.",
+  "pegadinha": "Levar o “quatro vezes” da energia para a compressão.",
+  "conhecimento": "A energia do bloco passa toda para a mola quando não há atrito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia potencial gravitacional",
+  "subassunto": "Nível de referência",
+  "dificuldade": 5,
+  "raciocinio": "Testar o mesmo corpo com dois pontos zero diferentes.",
+  "enunciado": "Conforme o nível de referência adotado, a energia potencial gravitacional de um corpo pode ser positiva, nula ou negativa, ao passo que a variação dessa energia entre dois pontos independe do nível escolhido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no prédio, o térreo é zero, o segundo andar é +2 e a garagem é −1. Quem muda o ponto zero muda os números, mas a distância entre os andares continua igual.\nFórmula: Ep = m × g × h. Ep é a energia potencial em J, m é a massa em kg, g é a gravidade em m/s² e h é a altura em m, medida a partir do nível escolhido.\nPasso 1: corpo de 1 kg, g = 10, que vai de uma mesa a 1 m até uma prateleira a 3 m do chão.\nPasso 2: zero no chão. 10 J na mesa e 30 J na prateleira. Diferença de 20 J.\nPasso 3: zero na prateleira. −20 J na mesa e 0 J na prateleira. Diferença de 20 J.\nConclusão: os valores mudaram, e um deles ficou negativo, mas a diferença é a mesma, como diz o item.\nRegra rápida: o zero da altura é escolha sua; o que tem efeito é a diferença.",
+  "pegadinha": "Achar que energia potencial nunca pode ser negativa.",
+  "conhecimento": "Só a variação da energia potencial entra no trabalho do peso, e ela depende do desnível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia dissipada",
+  "subassunto": "Subida sem motor",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a energia do começo com a do fim, por quilograma.",
+  "enunciado": "Um veículo a 72 km/h, com o motor desligado, sobe uma ladeira e para quando está 15 m acima do ponto inicial. Considerado g = 10 m/s², 25% da energia cinética inicial foi dissipada na subida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você sai com dinheiro para 20 pães e volta com 15. O que falta é um quarto. Sem perdas, o veículo chegaria a 20 m de altura; parou em 15.\nFórmula: Ec = m × v² ÷ 2 e Ep = m × g × h. m é a massa em kg, v é a velocidade em m/s, g é a gravidade em m/s² e h é a altura em m. Como a massa está nas duas, a conta pode ser feita para 1 kg.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: energia no começo, para 1 kg. 20² ÷ 2 = 200 J.\nPasso 3: energia no fim, para 1 kg. 10 × 15 = 150 J.\nPasso 4: perda. 200 − 150 = 50 J. 50 ÷ 200 = 0,25 = 25%.\nConclusão: 25%, como diz o item. Quem divide 50 por 150 acha 33% e usa a base errada.\nRegra rápida: porcentagem dissipada = perda ÷ energia do começo.",
+  "pegadinha": "Dividir a perda pela energia final.",
+  "conhecimento": "Ao parar no alto, toda a energia mecânica restante é potencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Conservação da energia mecânica",
+  "subassunto": "Corpo na metade da altura",
+  "dificuldade": 5,
+  "raciocinio": "Calcular v² nos dois pontos e comparar as raízes.",
+  "enunciado": "Um corpo é solto do repouso, e a resistência do ar é desprezível. Na metade da altura inicial, suas energias cinética e potencial, em relação ao solo, são iguais, e sua velocidade é metade da que ele terá ao chegar ao solo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no meio do caminho, metade do dinheiro já foi trocada por outra moeda. Mas a velocidade não é trocada na mesma proporção que a energia.\nFórmula: Ep = m × g × h, Ec = m × v² ÷ 2 e v² = 2 × g × queda. h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s².\nPasso 1: exemplo com altura de 20 m e g = 10.\nPasso 2: na metade, caiu 10 m. v² = 2 × 10 × 10 = 200, logo v ≈ 14,1 m/s.\nPasso 3: no solo, caiu 20 m. v² = 400, logo v = 20 m/s.\nPasso 4: energias na metade, para 1 kg. Ec = 200 ÷ 2 = 100 J e Ep = 10 × 10 = 100 J. Iguais. Confere.\nPasso 5: velocidades. 14,1 ÷ 20 ≈ 0,71. São 71%, e não 50%.\nConclusão: as energias são iguais, mas a velocidade já passou da metade. O erro é esquecer que a energia depende de v².\nRegra rápida: metade da energia quer dizer 71% da velocidade.",
+  "pegadinha": "Ligar metade da altura a metade da velocidade.",
+  "conhecimento": "Sem resistência do ar, a soma das energias cinética e potencial não muda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia mecânica",
+  "subassunto": "Descida com velocidade constante",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que acontece com cada parcela da energia mecânica.",
+  "enunciado": "Um caminhão de 20 toneladas desce um trecho de serra a 36 km/h constantes. Como a energia cinética do caminhão não varia nesse trecho, sua energia mecânica se conserva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: você gasta da poupança todo mês, mas mantém a carteira sempre com o mesmo valor. A carteira não muda, e mesmo assim o total diminui.\nRegra: energia mecânica = energia cinética + energia potencial. A cinética depende da velocidade. A potencial depende da altura. Para a soma ficar igual, uma tem de subir quando a outra desce.\nPasso 1: velocidade constante. A cinética não muda.\nPasso 2: o caminhão desce. A altura diminui, então a potencial diminui.\nPasso 3: soma. Uma parte parada e outra caindo: o total cai.\nPasso 4: tamanho da perda em 300 m de desnível, com g = 10. 20.000 × 10 × 300 = 60.000.000 J, que viram calor nos freios e no motor.\nConclusão: a energia mecânica diminui. O item olha só para a cinética e esquece a altura.\nRegra rápida: descer com velocidade constante é sinal de energia sendo dissipada.",
+  "pegadinha": "Concluir pela conservação só porque a velocidade não muda.",
+  "conhecimento": "O aquecimento dos freios na serra é a energia potencial transformada em calor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia elástica e gravitacional",
+  "subassunto": "Esfera lançada por mola",
+  "dificuldade": 5,
+  "raciocinio": "Converter as unidades, achar a energia da mola e dividir pelo peso.",
+  "enunciado": "Uma mola de constante elástica 800 N/m, comprimida 10 cm, lança na vertical uma esfera de 50 g. Desprezadas as perdas e considerado g = 10 m/s², a esfera atinge 8 m acima da posição em que estava com a mola comprimida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o brinquedo de mola guarda energia quando você aperta e devolve tudo quando solta. A energia muda de lugar: sai da mola e vira altura.\nFórmula: k × x² ÷ 2 = m × g × h. k é a constante da mola em N/m, x é a compressão em m, m é a massa em kg, g é a gravidade em m/s² e h é a altura em m. No ponto mais alto, a esfera para, e toda a energia está na altura.\nPasso 1: converter. 10 cm = 0,1 m e 50 g = 0,05 kg.\nPasso 2: energia da mola. 800 × 0,1² ÷ 2 = 800 × 0,01 ÷ 2 = 4 J.\nPasso 3: peso da esfera. 0,05 × 10 = 0,5 N.\nPasso 4: altura. 4 ÷ 0,5 = 8 m.\nConclusão: 8 m, como diz o item. Quem esquece de elevar a compressão ao quadrado ou de converter os gramas chega a valores absurdos.\nRegra rápida: energia da mola ÷ peso = altura alcançada.",
+  "pegadinha": "Usar centímetros e gramas direto na conta.",
+  "conhecimento": "Sem perdas, a energia elástica se transforma em cinética e depois em potencial gravitacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-06-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Energia dissipada",
+  "subassunto": "Bola que quica",
+  "dificuldade": 5,
+  "raciocinio": "Calcular as duas velocidades pelas duas alturas.",
+  "enunciado": "Solta do repouso a 5 m de altura, uma bola perde, no choque com o piso, 36% de sua energia mecânica. Desprezada a resistência do ar e considerado g = 10 m/s², ela volta a 3,2 m de altura, e o módulo da velocidade logo após o choque é 36% menor que o de logo antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a bola que quica devolve só parte do que recebeu. Essa parte aparece de um jeito na altura e de outro na velocidade.\nFórmula: Ep = m × g × h e v² = 2 × g × h. h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s². A altura acompanha a energia; a velocidade acompanha a raiz.\nPasso 1: energia que sobra. 100% − 36% = 64%.\nPasso 2: nova altura. 0,64 × 5 = 3,2 m. Confere.\nPasso 3: velocidade antes do choque. v² = 2 × 10 × 5 = 100, logo 10 m/s.\nPasso 4: velocidade depois. v² = 2 × 10 × 3,2 = 64, logo 8 m/s.\nPasso 5: queda. De 10 para 8 são 20%.\nConclusão: a velocidade cai 20%, e não 36%. O item copia para a velocidade a porcentagem da energia.\nRegra rápida: sobrou 64% da energia, sobra a raiz disso, 80%, da velocidade.",
+  "pegadinha": "Usar a mesma porcentagem para energia e velocidade.",
+  "conhecimento": "A altura do retorno é proporcional à energia que restou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-01",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Impulso e quantidade de movimento",
+  "subassunto": "Choque com inversão de sentido",
+  "dificuldade": 5,
+  "raciocinio": "Dar sinal às velocidades e calcular a variação.",
+  "enunciado": "Uma bola de 0,4 kg atinge perpendicularmente uma parede a 15 m/s e retorna, na mesma direção, a 10 m/s. O módulo do impulso exercido pela parede sobre a bola é de 10 N·s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a parede faz dois serviços: primeiro para a bola, depois a empurra de volta. É como sair do negativo no banco: cobre a dívida e ainda deposita.\nFórmula: I = m × v final − m × v inicial. I é o impulso em N·s, m é a massa em kg e v é a velocidade em m/s, com sinal. Um sentido é positivo e o contrário é negativo.\nPasso 1: escolher os sinais. Ida: +15 m/s. Volta: −10 m/s.\nPasso 2: quantidade de movimento antes. 0,4 × 15 = 6.\nPasso 3: depois. 0,4 × (−10) = −4.\nPasso 4: impulso. −4 − 6 = −10. O módulo é 10 N·s.\nConclusão: 10 N·s, como diz o item. Quem esquece o sinal da volta faz 6 − 4 e acha 2 N·s.\nRegra rápida: se o corpo volta, some as duas velocidades antes de multiplicar pela massa.",
+  "pegadinha": "Subtrair as velocidades como se o sentido não tivesse mudado.",
+  "conhecimento": "A quantidade de movimento é um vetor, por isso o sentido entra na conta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-02",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Impulso de força variável",
+  "subassunto": "Área do gráfico força × tempo",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer o triângulo, achar a área e dividir pela massa.",
+  "enunciado": "Em uma colisão, a força sobre um ocupante de 75 kg cresce uniformemente de zero a 6.000 N em 0,05 s e volta a zero, também uniformemente, em mais 0,05 s. O impulso dessa força é de 600 N·s, e a variação da velocidade do ocupante, de 8 m/s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a luz que acende aos poucos e apaga aos poucos gasta menos que a luz acesa no máximo o tempo todo. A força também não ficou no máximo o tempo todo.\nFórmula: impulso = área do gráfico força × tempo. Depois, Δv = I ÷ m. I é o impulso em N·s, Δv é a mudança de velocidade em m/s e m é a massa em kg.\nPasso 1: figura. Sobe em linha reta e desce em linha reta. É um triângulo.\nPasso 2: base. 0,05 + 0,05 = 0,1 s. Altura: 6.000 N.\nPasso 3: área. 0,1 × 6.000 ÷ 2 = 300 N·s.\nPasso 4: variação da velocidade. 300 ÷ 75 = 4 m/s.\nConclusão: 300 N·s e 4 m/s. Os valores do item são o dobro, porque ele esquece de dividir por 2 na área do triângulo.\nRegra rápida: força que sobe e desce em linha reta: base × altura ÷ 2.",
+  "pegadinha": "Multiplicar a força máxima pelo tempo total.",
+  "conhecimento": "O impulso da resultante é igual à variação da quantidade de movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-03",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Colisão perfeitamente inelástica",
+  "subassunto": "Colisão frontal com quantidades iguais",
+  "dificuldade": 5,
+  "raciocinio": "Somar as quantidades de movimento com sinal.",
+  "enunciado": "Um carro de 1.000 kg, a 72 km/h, colide de frente com um caminhão de 4.000 kg, que vinha em sentido contrário a 18 km/h, e os dois ficam presos um ao outro. Desprezadas as forças externas, o conjunto para, e toda a energia cinética inicial é dissipada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: no cabo de guerra, uma pessoa forte empata com quatro fracas, e ninguém sai do lugar. Aqui, quem empata são as quantidades de movimento.\nFórmula: Q = m × v. Q é a quantidade de movimento em kg·m/s, m é a massa em kg e v é a velocidade em m/s, com sinal. Sem força externa, o total antes é igual ao total depois.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s e 18 ÷ 3,6 = 5 m/s.\nPasso 2: carro. 1.000 × 20 = +20.000.\nPasso 3: caminhão, em sentido contrário. 4.000 × (−5) = −20.000.\nPasso 4: total. 20.000 − 20.000 = 0. Presos e com total zero, os dois param.\nPasso 5: energia. Velocidade final zero, energia cinética final zero. Tudo virou deformação, calor e som.\nConclusão: o conjunto para e perde toda a energia cinética, como diz o item. A quantidade de movimento se conservou: era zero e continuou zero.\nRegra rápida: de frente, com m × v iguais, e presos no fim, o resultado é parada total.",
+  "pegadinha": "Achar que o caminhão, por ser mais pesado, sempre empurra o carro.",
+  "conhecimento": "A colisão perfeitamente inelástica conserva a quantidade de movimento, mas não a energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-04",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Colisão elástica",
+  "subassunto": "Corpos de mesma massa",
+  "dificuldade": 5,
+  "raciocinio": "Testar as duas conservações com números simples.",
+  "enunciado": "Em uma colisão frontal perfeitamente elástica, um corpo em movimento atinge outro, de mesma massa, que estava em repouso. Depois da colisão, os dois seguem no mesmo sentido, cada um com metade da velocidade inicial do primeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: na sinuca, em uma batida bem no centro, a bola branca para e a outra sai com a velocidade dela. A velocidade passa inteira de uma para a outra.\nRegra: na colisão elástica, duas coisas se conservam: a quantidade de movimento (m × v) e a energia cinética (m × v² ÷ 2). As duas contas precisam fechar.\nPasso 1: exemplo. Corpos de 1 kg, o primeiro a 10 m/s. Antes: m × v = 10 e energia = 50 J.\nPasso 2: testar o item. Cada um com 5 m/s. m × v = 5 + 5 = 10. Fecha.\nPasso 3: energia no item. 12,5 + 12,5 = 25 J. Não fecha, pois metade sumiu.\nPasso 4: testar a troca. O primeiro para e o segundo sai a 10 m/s. m × v = 10 e energia = 50 J. Tudo fecha.\nConclusão: na colisão elástica entre massas iguais, há troca de velocidades. O que o item descreve é a colisão em que os corpos seguem juntos.\nRegra rápida: massas iguais e choque elástico de frente: um para e o outro leva a velocidade.",
+  "pegadinha": "Conferir só a quantidade de movimento e não testar a energia.",
+  "conhecimento": "Na colisão perfeitamente elástica, o coeficiente de restituição vale 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-05",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Coeficiente de restituição",
+  "subassunto": "Velocidade relativa em colisão frontal",
+  "dificuldade": 5,
+  "raciocinio": "Achar a velocidade de aproximação conforme os sentidos e multiplicar pelo coeficiente.",
+  "enunciado": "Dois veículos trafegam em sentidos opostos, a 20 m/s e 10 m/s, e colidem de frente. Se o coeficiente de restituição da colisão é de 0,2, eles se afastam um do outro, logo depois dela, com velocidade relativa de 2 m/s.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: duas pessoas que correm uma contra a outra se aproximam muito depressa. O que conta na batida é essa rapidez conjunta.\nFórmula: e = velocidade de afastamento ÷ velocidade de aproximação. e é o coeficiente de restituição, sem unidade, que vai de 0 (seguem juntos) a 1 (elástica). As velocidades são uma em relação à outra, em m/s.\nPasso 1: aproximação. Sentidos opostos, então soma. 20 + 10 = 30 m/s.\nPasso 2: afastamento. 0,2 × 30 = 6 m/s.\nConclusão: eles se afastam a 6 m/s. Os 2 m/s do item vêm de subtrair as velocidades, 20 − 10 = 10, e multiplicar por 0,2. Isso só valeria se os dois fossem no mesmo sentido.\nRegra rápida: de frente, some; no mesmo sentido, subtraia. Só depois use o coeficiente.",
+  "pegadinha": "Subtrair as velocidades em uma colisão frontal.",
+  "conhecimento": "Quanto menor o coeficiente de restituição, maior a energia cinética dissipada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-06",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Quantidade de movimento e energia",
+  "subassunto": "Variações percentuais",
+  "dificuldade": 5,
+  "raciocinio": "Descobrir o fator da velocidade e elevá-lo ao quadrado.",
+  "enunciado": "Se a quantidade de movimento de um veículo de massa constante aumenta 10%, a energia cinética dele aumenta 21%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: um terreno quadrado cujo lado cresce 10% ganha mais que 10% de área, porque cresce nas duas direções. Na energia, a velocidade também entra duas vezes.\nFórmula: Q = m × v e Ec = m × v² ÷ 2. Q é a quantidade de movimento em kg·m/s, Ec é a energia cinética em J, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: a massa não muda. Se Q cresceu 10%, foi a velocidade que cresceu 10%. Ela ficou 1,1 vez maior.\nPasso 2: energia. O v está ao quadrado. 1,1² = 1,21.\nPasso 3: traduzir. 1,21 quer dizer 121% do que era, ou seja, 21% a mais.\nConclusão: 21%, como diz o item. Quem responde 10% esquece o quadrado; quem responde 20% apenas dobra a porcentagem.\nRegra rápida: some 1, eleve ao quadrado e tire 1: 1,1² − 1 = 0,21.",
+  "pegadinha": "Dobrar a porcentagem em vez de elevar o fator ao quadrado.",
+  "conhecimento": "Com massa constante, a energia cinética é proporcional ao quadrado da quantidade de movimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-07",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Conservação da quantidade de movimento",
+  "subassunto": "Dois corpos que se empurram",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada total em separado, com sinal em um e sem sinal no outro.",
+  "enunciado": "Em piso sem atrito, dois patinadores em repouso, de 60 kg e 40 kg, empurram-se mutuamente. Se o mais leve sai a 3 m/s, o mais pesado sai a 2 m/s em sentido oposto, e, depois do empurrão, são nulas a quantidade de movimento total e a energia cinética total do sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: em uma dança de salão sobre o gelo, um empurra e os dois deslizam para lados opostos. O “saldo” dos sentidos é zero, mas os dois estão em movimento.\nFórmula: Q = m × v, com sinal, e Ec = m × v² ÷ 2, sem sinal. m é a massa em kg e v é a velocidade em m/s. Antes, com os dois parados, Q total é zero.\nPasso 1: quantidade de movimento do mais leve. 40 × 3 = 120.\nPasso 2: o outro precisa de −120. 120 ÷ 60 = 2 m/s, para o lado oposto. Confere.\nPasso 3: total. 120 − 120 = 0. Confere.\nPasso 4: energia do leve. 40 × 9 ÷ 2 = 180 J. Do pesado: 60 × 4 ÷ 2 = 120 J.\nPasso 5: energia total. 180 + 120 = 300 J.\nConclusão: a energia total é de 300 J, e não zero. Ela veio dos músculos de quem empurrou.\nRegra rápida: quantidade de movimento pode se anular, porque tem sentido; energia cinética só soma.",
+  "pegadinha": "Achar que, se uma grandeza total é nula, a outra também é.",
+  "conhecimento": "Forças internas não mudam a quantidade de movimento do sistema, mas podem mudar a energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-08",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Teorema do impulso",
+  "subassunto": "Tempo e distância de frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Inventar duas massas com o mesmo m × v e calcular tempo e distância.",
+  "enunciado": "Dois veículos de massas diferentes têm a mesma quantidade de movimento e são freados, até parar, por forças resultantes constantes e iguais. Os dois gastam o mesmo tempo para parar, mas o de menor massa percorre a maior distância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quem tem a mesma quantidade de movimento com menos massa vem mais rápido. Os dois param juntos, mas o rápido deixa mais pista para trás.\nFórmula: F × t = m × v, o impulso tira toda a quantidade de movimento. A distância é d = média das velocidades × tempo. F é a força em N, t é o tempo em s, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: exemplo. A: 1.000 kg a 20 m/s. B: 2.000 kg a 10 m/s. Os dois têm m × v = 20.000.\nPasso 2: força de 5.000 N nos dois. Tempo = 20.000 ÷ 5.000 = 4 s para ambos.\nPasso 3: distância de A. Média de 10 m/s. 10 × 4 = 40 m.\nPasso 4: distância de B. Média de 5 m/s. 5 × 4 = 20 m.\nConclusão: mesmo tempo, e o mais leve anda mais, como diz o item. A intuição de que o mais pesado sempre anda mais não vale aqui.\nRegra rápida: o tempo para parar depende de m × v; a distância depende da energia.",
+  "pegadinha": "Achar que o veículo de maior massa sempre percorre a maior distância.",
+  "conhecimento": "Com a mesma quantidade de movimento, o corpo de menor massa tem mais energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-fisica-07-09",
+  "materia": "fisica",
+  "aula": "fisica-08",
+  "topico": "Colisão perfeitamente inelástica",
+  "subassunto": "Colisão traseira",
+  "dificuldade": 5,
+  "raciocinio": "Somar os produtos massa × velocidade e dividir pela massa total.",
+  "enunciado": "Um veículo de 1.200 kg, a 90 km/h, atinge a traseira de outro, de 800 kg, que seguia no mesmo sentido a 40 km/h. Desprezadas as forças externas, se os dois seguirem unidos, a velocidade do conjunto, logo após a colisão, será de 65 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: misturar café quente com leite frio não dá a média exata se a quantidade de cada um for diferente. Quem tem mais quantidade puxa o resultado para perto de si.\nFórmula: m₁ × v₁ + m₂ × v₂ = (m₁ + m₂) × v. As massas são em kg, e as velocidades podem ficar em km/h, porque estão todas na mesma unidade. Serve porque a quantidade de movimento se conserva.\nPasso 1: veículo de trás. 1.200 × 90 = 108.000.\nPasso 2: veículo da frente. 800 × 40 = 32.000.\nPasso 3: somar. 108.000 + 32.000 = 140.000.\nPasso 4: dividir pela massa total. 140.000 ÷ 2.000 = 70 km/h.\nConclusão: são 70 km/h. Os 65 km/h do item são a média simples entre 90 e 40, que só serviria para massas iguais.\nRegra rápida: seguem unidos, média ponderada pelas massas.",
+  "pegadinha": "Fazer a média simples das velocidades.",
+  "conhecimento": "Na colisão em que os corpos seguem unidos, a quantidade de movimento se conserva, mas parte da energia cinética se perde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Indicadores demográficos",
+  "subassunto": "Crescimento demográfico mundial e taxa de mortalidade infantil",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que o crescimento mundial dispensa saldo migratório, mas a mortalidade infantil mede óbitos até um ano por mil nascidos vivos.",
+  "enunciado": "Enquanto a mensuração do crescimento demográfico mundial prescinde do saldo migratório, bastando o cômputo do crescimento vegetativo, a taxa de mortalidade infantil expressa o número de óbitos de crianças de até cinco anos por grupo de mil habitantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na escala planetária não existem entradas nem saídas externas, de modo que o crescimento demográfico mundial depende apenas do crescimento vegetativo. A falha está na definição da taxa de mortalidade infantil, que calcula as mortes de crianças nascidas vivas com até um ano de idade a cada mil nascimentos, e não até cinco anos por mil habitantes. O denominador por mil habitantes pertence à taxa de mortalidade geral.",
+  "pegadinha": "Mistura a faixa de cinco anos e o denominador por mil habitantes com a taxa de mortalidade infantil, que usa até um ano e mil nascidos vivos.",
+  "conhecimento": "A taxa de mortalidade infantil relaciona óbitos de crianças até 1 ano de idade a cada mil nascidos vivos, e o crescimento mundial depende só do crescimento vegetativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Transição demográfica e fecundidade",
+  "subassunto": "Taxa de fecundidade de reposição e terceira fase demográfica",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o patamar de reposição de 2,1 filhos por mulher e a entrada acelerada do País na terceira fase.",
+  "enunciado": "A taxa de fecundidade nacional encontra-se abaixo do patamar de reposição populacional de 2,1 filhos por mulher em idade reprodutiva, cenário compatível com a terceira fase da transição demográfica, alcançada pelo País em ritmo mais acelerado do que nos países desenvolvidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A taxa de fecundidade mede o número médio de filhos por mulher em idade fértil e, quando fica abaixo de 2,1, situa-se aquém do nível necessário para repor a população. Esse recuo, combinado à baixa mortalidade, coloca o País na terceira fase do crescimento demográfico. Ao contrário das nações desenvolvidas pioneiras, essa passagem ocorreu de maneira bem mais rápida no território nacional.",
+  "pegadinha": "Leva o candidato a achar que a transição demográfica nacional foi mais lenta do que a das nações desenvolvidas ou a duvidar do patamar de 2,1.",
+  "conhecimento": "A fecundidade nacional já está abaixo do nível de reposição de 2,1 filhos por mulher, inserindo o País na terceira fase demográfica em ritmo mais acelerado que o dos países desenvolvidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Estrutura etária e por gênero",
+  "subassunto": "Pirâmide etária e composição populacional por sexo",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a mudança na pirâmide etária, mas lembrar que nascem mais homens do que mulheres.",
+  "enunciado": "O estreitamento da base e o alargamento do topo da pirâmide etária nacional decorrem da queda da fecundidade e do aumento da longevidade, ao passo que a ligeira maioria feminina na população total resulta do nascimento de maior proporção de mulheres do que de homens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A redução dos nascimentos estreita a base jovem da pirâmide, enquanto a maior esperança de vida amplia o meio e o topo de adultos e idosos. Contudo, na população nacional nascem mais homens do que mulheres, cerca de 106 meninos para cada 100 meninas. As mulheres tornam-se ligeira maioria no total por viverem mais tempo e porque homens sofrem maior mortalidade infantil, juvenil e por causas violentas.",
+  "pegadinha": "Usa a maioria feminina na população total para fazer parecer que nascem mais mulheres do que homens.",
+  "conhecimento": "Embora nasçam mais homens do que mulheres, a população feminina supera ligeiramente a masculina no total devido à maior expectativa de vida das mulheres e à maior mortalidade masculina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Formação populacional e diversidade",
+  "subassunto": "Categoria parda no censo e inserção pós-abolição",
+  "dificuldade": 5,
+  "raciocinio": "Checar a abrangência da categoria parda e a exclusão histórica da população afrodescendente no pós-1888.",
+  "enunciado": "Na classificação censitária oficial, a categoria parda sintetiza a miscigenação ao englobar mulatos, caboclos e cafuzos, enquanto, após a abolição de 1888, ex-escravizados e descendentes foram preteridos no setor urbano-industrial frente à mão de obra imigrante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O levantamento oficial de cor ou raça adota cinco categorias e usa o termo parda para abranger os principais grupos mestiços das três matrizes formadoras: mulatos, caboclos e cafuzos. Mesmo depois do fim da escravidão em 1888, a população negra e parda encontrou fortes barreiras no mercado de trabalho nascente. A preferência por imigrantes com maior preparo técnico afastou os ex-escravizados das manufaturas e do desenvolvimento urbano-industrial.",
+  "pegadinha": "Faz duvidar se a categoria parda engloba os três tipos de mestiçagem ou se a abolição integrou os libertos às fábricas urbanas.",
+  "conhecimento": "A categoria parda sintetiza a miscigenação no censo oficial (mulato, caboclo e cafuzo), e o pós-1888 manteve a marginalização afrodescendente diante da concorrência imigrante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Histórico da imigração",
+  "subassunto": "Segundo período imigratório e Lei de Cotas de 1934",
+  "dificuldade": 5,
+  "raciocinio": "Conferir sobre qual base incidia o limite anual de 2% fixado na política de cotas de 1934.",
+  "enunciado": "O segundo período imigratório, entre 1850 e 1934, concentrou a maior parcela de estrangeiros atraídos pela cafeicultura e pelo fim do tráfico negreiro, mas a política de cotas de 1934 limitou a entrada anual de cada nacionalidade a 2% da população total nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o intervalo de 1850 a 1934 reuniu cerca de 80% do fluxo imigratório histórico, estimulado pelo fim do tráfico transatlântico, pela cafeicultura e pela abolição. O erro está na base de cálculo da regra de cotas trazida pelo art. 121, § 6º, da Constituição de 1934. O teto anual de 2% incidia sobre o total de imigrantes daquela mesma nacionalidade que haviam entrado nos cinquenta anos anteriores, e não sobre a população inteira do País.",
+  "pegadinha": "Mantém o ano de 1934 e o percentual de 2%, mas troca a base de cálculo pelos habitantes totais do País.",
+  "conhecimento": "A cota anual de 1934 limitava o ingresso de cada nacionalidade a 2% do total de seus conterrâneos fixados nos 50 anos anteriores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Crescimento populacional e emigração",
+  "subassunto": "Predomínio do crescimento vegetativo e surto emigratório de 1980",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o peso do crescimento vegetativo do peso migratório e situar o aumento da emigração na década de 1980.",
+  "enunciado": "A despeito do histórico de recepção de imigrantes, o crescimento populacional do País decorre precipuamente do crescimento vegetativo, ao passo que a década de 1980 inaugurou expressivo surto emigratório de nacionais impulsionado pela recessão econômica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo tendo recebido grandes ondas de estrangeiros ao longo da história, o aumento populacional do País resulta principalmente da diferença entre nascimentos e mortes, chamada de crescimento vegetativo. Já nos anos 1980, a forte recessão econômica, a queda de investimentos públicos e a conturbada transição política levaram muitos moradores a deixar o território nacional em busca de oportunidades no exterior.",
+  "pegadinha": "Testa se o candidato confunde país de histórico imigratório com crescimento movido por imigração e se troca emigração por imigração nos anos 1980.",
+  "conhecimento": "O crescimento populacional nacional depende sobretudo do crescimento vegetativo, e a recessão dos anos 1980 intensificou a emigração de nacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Distribuição populacional e urbanização regional",
+  "subassunto": "População absoluta, densidade demográfica e taxa de urbanização por macrorregião",
+  "dificuldade": 5,
+  "raciocinio": "Comparar separadamente população absoluta, densidade demográfica e taxa de urbanização entre Centro-Oeste, Norte e Sul.",
+  "enunciado": "Embora figure como a macrorregião menos populosa do País, o Centro-Oeste apresenta densidade demográfica superior à da região Norte e ocupa a segunda posição nacional em taxa de urbanização, superando a região Sul.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em número absoluto de habitantes, o Centro-Oeste fica em quinto lugar entre as cinco macrorregiões, atrás inclusive do Norte. Porém, como a região Norte tem área territorial muito maior, sua densidade demográfica é a mais baixa do País, inferior à do Centro-Oeste. Além disso, o Centro-Oeste concentra a quase totalidade de seus moradores em áreas urbanas, ocupando o segundo lugar nacional em taxa de urbanização, atrás somente do Sudeste e acima do Sul.",
+  "pegadinha": "Junta três rankings regionais diferentes que costumam contrariar o senso comum, levando a achar que o Sul é mais urbanizado ou que o Norte é menos populoso.",
+  "conhecimento": "O Centro-Oeste é a região menos populosa do País, mas supera o Norte em densidade demográfica e supera o Sul em taxa de urbanização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Migrações internas históricas",
+  "subassunto": "Ciclo da borracha e expansão da fronteira agrícola",
+  "dificuldade": 5,
+  "raciocinio": "Separar a década de 1950 (construção da capital federal) da década de 1970 (expansão da fronteira agrícola no Cerrado).",
+  "enunciado": "Na transição dos séculos XIX e XX, o ciclo da borracha atraiu expressivo contingente nordestino para a região Norte, enquanto, na década de 1950, a expansão da fronteira agrícola da soja e da pecuária no Cerrado consolidou o principal fluxo migratório para o Centro-Oeste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve corretamente o deslocamento de nordestinos para a região Norte durante o ciclo da borracha, na virada do século XIX para o XX. O equívoco está na data atribuída à fronteira agrícola no Cerrado. Na década de 1950, o grande atrativo migratório para o Centro-Oeste foi a construção da nova capital federal, ao passo que a expansão da soja e da pecuária ganhou força apenas na década de 1970.",
+  "pegadinha": "Troca os marcos temporais dos fluxos para o Centro-Oeste, antecipando para os anos 1950 a fronteira agrícola da década de 1970.",
+  "conhecimento": "O fluxo para o Centro-Oeste nos anos 1950 ligou-se à construção da nova capital federal, enquanto a expansão agrícola da soja e do gado no Cerrado marcou a década de 1970.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Conceito de cidade e política urbana",
+  "subassunto": "Critério censitário de cidade e obrigatoriedade do plano diretor",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o critério oficial de cidade como distrito-sede e o limite populacional constitucional de vinte mil habitantes para o plano diretor.",
+  "enunciado": "No País, o critério censitário oficial define cidade como o distrito-sede do município, independentemente do porte populacional, ao passo que a obrigatoriedade constitucional do plano diretor restringe-se aos municípios com mais de cem mil habitantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o órgão oficial de estatística do País, todo distrito-sede de município é considerado cidade, mesmo quando possui menos de vinte mil moradores. O erro está no limite populacional exigido para o plano diretor. Conforme o art. 182, § 1º, da Constituição Federal e o art. 41, inciso I, da Lei nº 10.257/2001 (Estatuto da Cidade), o plano diretor é obrigatório para cidades com mais de vinte mil habitantes, e não apenas acima de cem mil.",
+  "pegadinha": "Substitui o patamar legal de vinte mil habitantes por cem mil habitantes, faixa usada apenas para classificar cidades médias.",
+  "conhecimento": "No País, cidade é o distrito-sede do município, e o plano diretor é obrigatório para cidades com mais de vinte mil habitantes (art. 182, § 1º, da CF/88 e art. 41, I, da Lei nº 10.257/2001).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Metrópoles e regiões metropolitanas",
+  "subassunto": "Megacidade, megalópole e competência para instituir regiões metropolitanas",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar megacidade de megalópole e conferir a competência estadual da Constituição vigente para criar regiões metropolitanas.",
+  "enunciado": "Diferentemente da megacidade, definida pelo porte superior a dez milhões de habitantes, a megalópole pressupõe a conurbação entre metrópoles; no País, a instituição de regiões metropolitanas depende, segundo a Constituição vigente, de lei complementar federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Megacidade é um conceito demográfico aplicado a aglomerações acima de dez milhões de habitantes, enquanto megalópole corresponde a um extenso conjunto de metrópoles conurbadas. Contudo, a competência para criar regiões metropolitanas hoje não é da União. De acordo com o art. 25, § 3º, da Constituição Federal de 1988, cabe aos Estados instituir regiões metropolitanas mediante lei complementar estadual, diferindo do modelo federal adotado originalmente pela Lei Complementar nº 14/1973.",
+  "pegadinha": "Confunde a criação histórica das primeiras regiões metropolitanas por lei complementar federal em 1973 com a competência estadual vigente na Constituição de 1988.",
+  "conhecimento": "Pelo art. 25, § 3º, da CF/88, regiões metropolitanas são instituídas por lei complementar estadual, e não federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-01-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Dinâmicas socioespaciais urbanas",
+  "subassunto": "Vazio urbano, gentrificação e segregação urbana",
+  "dificuldade": 5,
+  "raciocinio": "Relacionar vazios urbanos à especulação imobiliária e reconhecer que a gentrificação expulsa moradores antigos e reforça a segregação.",
+  "enunciado": "Enquanto os vazios urbanos associam-se à especulação imobiliária por meio de áreas de uso esporádico, a gentrificação promove o enobrecimento de zonas populares sem necessariamente elevar o padrão de vida dos antigos moradores, reforçando a segregação urbana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Vazios urbanos são terrenos ou áreas mantidos com uso eventual à espera de valorização, caracterizando a especulação imobiliária. Já a gentrificação revitaliza e encarece áreas antes populares, atraindo grupos de renda mais alta ou estabelecimentos comerciais. Como a população de baixa renda não consegue arcar com o novo custo de vida, acaba deslocada para regiões ainda mais periféricas, aprofundando a segregação urbana.",
+  "pegadinha": "Induz a pensar que o enobrecimento urbano da gentrificação melhora a qualidade de vida dos moradores originais do bairro.",
+  "conhecimento": "Vazios urbanos refletem especulação imobiliária, e a gentrificação substitui moradores de baixa renda, acentuando a segregação urbana.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-geopolitica-01-12",
   "materia": "geopolitica",
   "aula": "geopolitica-02",
@@ -4320,1686 +6000,6 @@ export const FX_04: QuestaoCurso[] = [
   "explicacao": "O servidor proxy realmente funciona como intermediário entre os computadores da rede interna e a internet, oferecendo controle administrativo, mais segurança e serviço de cache. Porém, quando precisa buscar um recurso fora da rede, ele faz o pedido usando o seu próprio endereço IP, ocultando o endereço da estação solicitante. Por isso mesmo o proxy é útil em ambientes onde a rede interna não dispõe de endereços IP registrados para cada computador.",
   "pegadinha": "Descrever corretamente todas as funções do proxy e inverter justamente qual endereço IP é usado na comunicação externa.",
   "conhecimento": "O servidor proxy atua como intermediário e faz requisições externas usando o próprio endereço IP, não o da estação interna.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-01-12",
-  "materia": "info",
-  "aula": "info-12",
-  "topico": "Ataques e códigos maliciosos",
-  "subassunto": "Diferença entre sniffer e spoofing",
-  "dificuldade": 5,
-  "raciocinio": "Separar a captura de dados em trânsito na rede (sniffer) do disfarce de identidade de origem (spoofing).",
-  "enunciado": "A técnica conhecida como spoofing refere-se ao uso de um dispositivo ou programa voltado a capturar e armazenar dados que trafegam em uma rede de computadores, permitindo ao atacante coletar senhas e informações sensíveis em conexões sem criptografia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Capturar e guardar dados que circulam em uma rede, especialmente senhas enviadas sem criptografia, é a função de um sniffer, e não de um ataque de spoofing. O spoofing consiste em disfarçar uma comunicação vinda de uma origem desconhecida para fazê-la parecer proveniente de uma fonte confiável, como em falsificações de remetente de e-mail, site, telefone ou endereço IP. A afirmação trocou um conceito pelo outro.",
-  "pegadinha": "Trocar sniffer (captura de tráfego) por spoofing (falsificação de identidade de origem), dois termos técnicos muito parecidos.",
-  "conhecimento": "Sniffer captura dados trafegando na rede; spoofing falsifica a origem de uma comunicação para parecer confiável.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-01",
-  "materia": "adm-a",
-  "aula": "adm-a-02",
-  "topico": "Introdução ao Direito Administrativo",
-  "subassunto": "Ramos de direito público e de direito privado",
-  "dificuldade": 5,
-  "raciocinio": "Separar Direito do Trabalho (privado) dos ramos processuais, que integram o direito público.",
-  "enunciado": "Embora o Direito do Trabalho integre o ramo do direito privado, tanto o Processo do Trabalho quanto o Processo Civil pertencem ao ramo do direito público, que se caracteriza pela desigualdade jurídica nas relações em razão da prevalência do interesse coletivo sobre o particular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O direito privado trata de relações entre particulares em posição de igualdade, grupo no qual se incluem o Direito Civil, o Empresarial e o do Trabalho. Já o Processo Civil e o Processo do Trabalho envolvem a atuação da Justiça estatal e pertencem ao direito público. Nesse ramo, há desigualdade jurídica porque o interesse da coletividade prevalece sobre interesses individuais.",
-  "pegadinha": "Induz o candidato a achar que Processo do Trabalho e Processo Civil seguem o ramo privado do Direito do Trabalho e do Direito Civil.",
-  "conhecimento": "Direito Civil, Empresarial e do Trabalho são ramos privados, enquanto Processo Civil, Processo do Trabalho e Direito Administrativo são ramos públicos marcados pela supremacia do interesse coletivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-02",
-  "materia": "adm-a",
-  "aula": "adm-a-02",
-  "topico": "Características do Direito Administrativo",
-  "subassunto": "Jurisdição única, força indicativa da jurisprudência e súmula vinculante",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se decisões reiteradas dos tribunais vinculam automaticamente a Administração sem súmula vinculante.",
-  "enunciado": "No sistema de jurisdição única adotado no País, as decisões reiteradas dos tribunais sobre atos administrativos possuem força vinculante imediata para a Administração Pública, à semelhança do stare decisis, independentemente de aprovação de súmula vinculante pelo Supremo Tribunal Federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No sistema nacional de jurisdição única, quem julga as causas contra o Estado é o Poder Judiciário, mas a jurisprudência comum funciona, em regra, como fonte secundária e apenas indicativa. Não vigora aqui o modelo de precedentes obrigatoriamente vinculantes de forma automática para a Administração. Pelo art. 103-A da Constituição Federal, somente a súmula vinculante aprovada pelo Supremo Tribunal Federal vincula obrigatoriamente a Administração Pública direta e indireta.",
-  "pegadinha": "Confunde a adoção da jurisdição única com o modelo de precedentes vinculantes automáticos e dispensa o requisito constitucional da súmula vinculante.",
-  "conhecimento": "No País, a jurisprudência administrativa é, em regra, indicativa, e apenas a súmula vinculante do art. 103-A da Constituição vincula obrigatoriamente a Administração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-03",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Organização Administrativa",
-  "subassunto": "Natureza jurídica das entidades da Administração Indireta",
-  "dificuldade": 5,
-  "raciocinio": "Checar quais entidades da Administração Indireta têm regime público, privado ou dupla possibilidade.",
-  "enunciado": "Na Administração Pública Indireta, enquanto as autarquias e as associações públicas detêm personalidade jurídica de direito público, as empresas públicas, as sociedades de economia mista e os consórcios públicos constituídos sob o regime privado possuem personalidade jurídica de direito privado, podendo as fundações públicas assumir tanto a forma de direito público quanto a de direito privado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Administração Indireta reúne entidades com personalidade jurídica própria, divididas entre direito público e direito privado. Conforme o art. 41, IV, do Código Civil, autarquias e associações públicas (consórcios públicos de direito público) são pessoas jurídicas de direito público interno. Já empresas públicas, sociedades de economia mista e consórcios públicos de direito privado têm natureza privada, enquanto as fundações públicas podem ser instituídas sob direito público ou direito privado.",
-  "pegadinha": "Leva a duvidar se associações públicas têm natureza pública e se fundações e consórcios públicos admitem tanto o regime público quanto o privado.",
-  "conhecimento": "Na Administração Indireta, autarquias e associações públicas são de direito público; empresas públicas e sociedades de economia mista são de direito privado; fundações e consórcios públicos podem assumir qualquer das duas naturezas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-04",
-  "materia": "adm-a",
-  "aula": "adm-a-04",
-  "topico": "Administração Indireta",
-  "subassunto": "Criação de entidades e instituição de subsidiárias",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir criação direta por lei (autarquia) de autorização legal seguida de registro (estatais).",
-  "enunciado": "Conforme a Constituição Federal, a lei específica que dispõe sobre empresa pública ou sociedade de economia mista já constitui diretamente a entidade, dispensando registro posterior pelo Poder Executivo, mas a criação de suas subsidiárias e a participação em empresa privada dependem de autorização legislativa em cada caso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 37, XIX, da Constituição Federal, somente a autarquia é criada diretamente por lei específica, de modo que a própria lei já faz a entidade existir. Para empresa pública, sociedade de economia mista e fundação de direito privado, a lei específica apenas autoriza a instituição, cabendo ao Poder Executivo promover o registro nos órgãos competentes. A parte final está conforme o art. 37, XX, da Constituição, mas o erro na primeira parte torna o item inválido.",
-  "pegadinha": "Estende às empresas públicas e sociedades de economia mista a criação direta por lei, própria das autarquias, escondendo o erro antes de uma segunda parte literal do art. 37, XX, da Constituição.",
-  "conhecimento": "Pelo art. 37, XIX e XX, da Constituição, lei específica cria autarquia e autoriza a instituição de empresa pública, sociedade de economia mista e fundação, dependendo de autorização legislativa a criação de subsidiárias e a participação em empresa privada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-05",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Organização e Controle da Administração",
-  "subassunto": "Princípios fundamentais do Decreto-Lei n.º 200/1967",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os cinco princípios do art. 6º do Decreto-Lei nº 200/1967 e sua extensão por simetria.",
-  "enunciado": "Nos termos do Decreto-Lei n.º 200/1967, o planejamento, a coordenação, a descentralização, a delegação de competência e o controle configuram princípios fundamentais que regem as atividades da Administração Federal, sendo esse último aplicável também aos demais entes federados por força do princípio da simetria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 6º do Decreto-Lei n.º 200/1967 lista expressamente cinco princípios fundamentais que orientam as atividades da Administração Federal: planejamento, coordenação, descentralização, delegação de competência e controle. Embora o texto legal mencione a esfera federal, a obrigação de controle estende-se também aos Estados, ao ente distrital e aos Municípios pelo princípio da simetria. Assim, todas as partes da afirmação estão em conformidade com a norma e com a organização administrativa.",
-  "pegadinha": "Mistura a lista pouco memorizada do Decreto-Lei n.º 200/1967 com a regra de simetria para testar se o candidato confunde com o rol do art. 37 da Constituição ou restringe o controle à esfera federal.",
-  "conhecimento": "O art. 6º do Decreto-Lei n.º 200/1967 fixa como princípios fundamentais planejamento, coordenação, descentralização, delegação de competência e controle, com alcance aos demais entes por simetria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-06",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Princípios da Administração Pública",
-  "subassunto": "Supremacia do interesse público: base normativa e limites",
-  "dificuldade": 5,
-  "raciocinio": "Checar se a supremacia está expressa no art. 37 da Constituição e se vale para estatais no mercado.",
-  "enunciado": "Previsto expressamente no caput do art. 37 da Constituição Federal, o princípio da supremacia do interesse público orienta todas as relações jurídicas firmadas pelo Estado, inclusive quando empresas públicas e sociedades de economia mista atuam no mercado explorando atividade econômica sob o regime de direito privado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A supremacia do interesse público é um princípio implícito na Constituição Federal, não figurando na lista expressa do caput do art. 37, embora o interesse público apareça expressamente no art. 2º, caput, da Lei n.º 9.784/1999. Além disso, esse princípio aparece nos atos de império, quando o Estado impõe sua autoridade, mas não incide nos atos de mera gestão nem quando empresas públicas e sociedades de economia mista exploram atividade econômica no mercado sob regras de direito privado.",
-  "pegadinha": "Afirma que a supremacia está escrita no art. 37, caput, da Constituição e a generaliza para estatais que atuam no mercado sob regime privado.",
-  "conhecimento": "A supremacia do interesse público é princípio implícito na Constituição, previsto no art. 2º da Lei n.º 9.784/1999, e não se aplica às estatais exploradoras de atividade econômica nem aos atos de gestão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-07",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Princípios Expressos da Administração Pública",
-  "subassunto": "Abrangência do art. 37, caput, da Constituição e eficiência",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se os princípios do art. 37 valem só para o Poder Executivo ou para todos os Poderes na função administrativa.",
-  "enunciado": "Os princípios expressos no caput do art. 37 da Constituição Federal — entre eles a eficiência, inserida pela Emenda Constitucional n.º 19/1998 — vinculam apenas os órgãos do Poder Executivo no exercício da função administrativa, não se estendendo às atividades administrativas atípicas do Poder Legislativo e do Poder Judiciário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A eficiência realmente foi acrescentada ao texto constitucional pela Emenda Constitucional n.º 19/1998, formando o conjunto de legalidade, impessoalidade, moralidade, publicidade e eficiência. Contudo, o caput do art. 37 da Constituição Federal determina que esses princípios regem a Administração Pública direta e indireta de qualquer dos Poderes da União, dos Estados, do ente distrital e dos Municípios. Portanto, o Legislativo e o Judiciário também devem segui-los sempre que exercem função administrativa.",
-  "pegadinha": "Usa um dado verdadeiro sobre a Emenda Constitucional n.º 19/1998 para distrair da restrição falsa com a palavra “apenas” ao Poder Executivo.",
-  "conhecimento": "Os princípios do art. 37, caput, da Constituição, incluindo a eficiência trazida pela Emenda Constitucional n.º 19/1998, obrigam todos os Poderes quando praticam atividades administrativas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-08",
-  "materia": "adm-a",
-  "aula": "adm-a-05",
-  "topico": "Poderes e Deveres Administrativos",
-  "subassunto": "Omissão administrativa, direito de petição e reserva do possível",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os meios de combater a omissão do agente e a limitação pela reserva do possível.",
-  "enunciado": "Diante da omissão de agente público no exercício de seu poder-dever, o administrado pode exigir atuação tanto na esfera administrativa, mediante o direito de petição assegurado constitucionalmente, quanto na via judicial, embora nem toda omissão estatal seja passível de imposição judicial quando invocada a reserva do possível, a ser ponderada com princípios como dignidade, razoabilidade e proporcionalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Como o poder administrativo é um dever de agir obrigatório, o particular não fica refém da inércia do agente público. Ele pode cobrar providências na própria Administração, usando o direito de petição previsto no art. 5º, XXXIV, “a”, da Constituição Federal, ou buscar o Poder Judiciário por ações como mandado de segurança, obrigação de fazer ou ação civil pública. Ainda assim, quando há limitação real de recursos financeiros, o Estado pode invocar a reserva do possível, que o juiz pondera com a dignidade, a razoabilidade e a proporcionalidade.",
-  "pegadinha": "A ressalva final sobre a reserva do possível pode parecer contradizer a obrigatoriedade do dever de agir, levando o candidato a marcar errado.",
-  "conhecimento": "A omissão no poder-dever pode ser combatida pelo direito de petição (art. 5º, XXXIV, “a”, da Constituição) e pela via judicial, observada a ponderação da reserva do possível com dignidade, razoabilidade e proporcionalidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-09",
-  "materia": "adm-a",
-  "aula": "adm-a-05",
-  "topico": "Deveres Administrativos",
-  "subassunto": "Dever de probidade, sanções do art. 37, § 4º, e ação popular",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a Constituição fala em suspensão ou cassação de direitos políticos e se exclui a ação popular.",
-  "enunciado": "Nos termos da Constituição Federal, a prática de ato de improbidade administrativa importa a cassação definitiva dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, sem prejuízo da ação penal cabível, e impede o ajuizamento paralelo de ação popular por cidadão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 37, § 4º, da Constituição Federal prevê quatro consequências para o ato de improbidade: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal. Não existe cassação definitiva de direitos políticos, mas sim suspensão temporária na forma da lei. Além disso, a ação de improbidade não impede que qualquer cidadão proponha ação popular para defender a honestidade na gestão pública.",
-  "pegadinha": "Troca “suspensão” por “cassação definitiva” dos direitos políticos e afirma falsamente que a ação de improbidade bloqueia a ação popular.",
-  "conhecimento": "Pelo art. 37, § 4º, da Constituição, a improbidade gera suspensão dos direitos políticos, perda da função pública, indisponibilidade de bens e ressarcimento ao erário, sem impedir a ação penal nem a ação popular.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-10",
-  "materia": "adm-a",
-  "aula": "adm-a-06",
-  "topico": "Atos Administrativos",
-  "subassunto": "Elementos do ato administrativo na Lei da Ação Popular",
-  "dificuldade": 5,
-  "raciocinio": "Separar com precisão os conceitos de motivo (justificativa) e objeto (efeito jurídico imediato).",
-  "enunciado": "Quanto aos requisitos de validade dos atos administrativos refletidos na Lei da Ação Popular, o motivo corresponde às razões de fato e de direito que justificam a prática do ato e viabilizam o exame de sua legalidade, enquanto o objeto equivale ao efeito jurídico imediato produzido pelo ato, que deve ser lícito, possível, certo e determinado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º da Lei n.º 4.717/1965 (Lei da Ação Popular) reflete os cinco elementos do ato administrativo: competência, forma, finalidade, motivo e objeto. O motivo é a justificativa concreta que explica por que o ato foi praticado, permitindo conferir se ele respeita a lei. Já o objeto é o próprio conteúdo do ato — aquilo que ele cria, altera ou extingue — e precisa ser lícito, possível, certo e determinado para ser válido.",
-  "pegadinha": "Testa se o candidato confunde motivo com finalidade ou inverte os conceitos de motivo e objeto, dois elementos frequentemente trocados em provas.",
-  "conhecimento": "Nos termos do art. 2º da Lei n.º 4.717/1965, motivo é a justificativa que fundamenta o ato e objeto é o seu conteúdo jurídico, que deve ser lícito, possível, certo e determinado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-11",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle da Administração Pública",
-  "subassunto": "Momento e origem do controle administrativo",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a verificação feita antes da edição do ato é controle prévio ou concomitante.",
-  "enunciado": "Quanto ao momento e à origem do controle administrativo, a análise jurídica realizada antes da publicação de um edital para evitar ilegalidades caracteriza controle concomitante, ao passo que a denúncia de irregularidade encaminhada por cidadão a um Tribunal de Contas configura exercício de controle popular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A classificação quanto ao momento divide o controle em prévio, concomitante e posterior. Quando a verificação ocorre antes de o ato ser publicado ou concluído, como na análise jurídica anterior a um edital, trata-se de controle prévio, e não concomitante — este acontece durante a execução da atividade, como no acompanhamento de um contrato ou serviço em curso. A parte final sobre a denúncia de cidadão ao Tribunal de Contas como controle popular está correta, mas o erro na primeira parte invalida o item.",
-  "pegadinha": "Troca controle prévio por controle concomitante na primeira metade e mantém uma segunda metade verdadeira sobre controle popular para confundir o julgamento.",
-  "conhecimento": "Controle anterior à prática do ato é prévio, controle durante a execução é concomitante, controle após a conclusão é posterior, e a denúncia do cidadão ao Tribunal de Contas é exemplo de controle popular.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-02-12",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle da Administração Pública",
-  "subassunto": "Acesso ao Judiciário e controle judicial de mérito na função atípica",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o Judiciário pode revogar seus próprios atos administrativos, mesmo sem poder rever o mérito de outro Poder.",
-  "enunciado": "Em regra, no ordenamento nacional, não se exige o esgotamento prévio da via administrativa para recorrer ao Poder Judiciário contra ato ilegal, e, embora o Judiciário não possa apreciar o mérito de atos administrativos praticados por outro Poder, pode revogar seus próprios atos por conveniência e oportunidade quando atua em função atípica administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo princípio do acesso à Justiça (art. 5º, XXXV, da Constituição Federal), o particular em regra não precisa esgotar todos os recursos administrativos antes de acionar o Poder Judiciário contra um ato ilegal. No controle externo sobre atos de outros Poderes, o juiz analisa apenas a legalidade e não pode substituir escolhas de mérito. Contudo, quando o próprio Judiciário administra seus bens, servidores ou contratos em função atípica administrativa, ele pode revogar seus próprios atos por conveniência e oportunidade.",
-  "pegadinha": "Muitos candidatos memorizam que “o Judiciário nunca revoga atos administrativos” e esquecem que ele pode revogar os seus próprios atos quando atua como administrador.",
-  "conhecimento": "Em regra, não se exige esgotamento da via administrativa para ir ao Judiciário, que só pode fazer controle de mérito para revogar seus próprios atos no exercício da função atípica administrativa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-01",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Sistemas no processo penal",
-  "subassunto": "Sistema acusatório na CF/88 versus sistema misto",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar qual sistema processual a Constituição de 1988 adotou segundo o entendimento majoritário a partir do art. 129, I.",
-  "enunciado": "Ao atribuir ao Ministério Público a função privativa de promover a ação penal pública, a Constituição Federal de 1988 consagrou, segundo entendimento majoritário, o sistema processual misto, caracterizado por uma fase inicial conduzida pelo juiz sem contraditório seguida de uma etapa acusatória.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo entendimento majoritário, a Constituição Federal de 1988 adotou o sistema acusatório, e não o sistema misto. O art. 129, inciso I, da Constituição atribui privativamente ao Ministério Público a função de promover a ação penal pública, o que separa quem acusa de quem julga. Já o sistema misto combina uma primeira fase inquisitorial, conduzida pelo magistrado sem contraditório, com uma segunda fase acusatória.",
-  "pegadinha": "Descrever corretamente o art. 129, I, da Constituição e o conceito de sistema misto para disfarçar a troca do sistema acusatório pelo misto.",
-  "conhecimento": "O art. 129, I, da Constituição Federal fundamenta a adoção majoritária do sistema acusatório ao separar a função de acusar da função de julgar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-02",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio do juiz natural",
-  "subassunto": "Vedação a tribunais de exceção e autoridade competente",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se os dois desdobramentos constitucionais do juiz natural e sua relação com a imparcialidade estão corretos.",
-  "enunciado": "A garantia constitucional do juiz natural abrange tanto a proibição de criação de juízos ou tribunais de exceção quanto o direito de ser processado e sentenciado apenas pela autoridade competente previamente definida em lei, reforçando a imparcialidade ao impedir a escolha do julgador após o delito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O princípio do juiz natural está previsto em dois incisos do art. 5º da Constituição Federal: o inciso XXXVII proíbe juízo ou tribunal de exceção e o inciso LIII garante que ninguém será processado nem sentenciado senão pela autoridade competente. As regras sobre qual juiz julgará cada caso precisam existir em lei antes de o crime acontecer. Isso protege a imparcialidade, pois evita a designação posterior de um julgador para favorecer ou prejudicar alguém.",
-  "pegadinha": "Fazer o candidato duvidar se a garantia alcança tanto o processamento quanto a sentença ou se ela se vincula diretamente à imparcialidade.",
-  "conhecimento": "O juiz natural une a vedação a tribunais de exceção (art. 5º, XXXVII) e a exigência de autoridade competente predeterminada em lei (art. 5º, LIII).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-03",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio do contraditório",
-  "subassunto": "Ciência bilateral e faculdade de reação",
-  "dificuldade": 5,
-  "raciocinio": "Checar se o contraditório exige apenas a possibilidade de reação ou se obriga a parte a se manifestar.",
-  "enunciado": "Assegurado constitucionalmente aos litigantes em processo judicial ou administrativo e aos acusados em geral, o princípio do contraditório exige a ciência bilateral dos atos e a obrigatoriedade de reação da parte intimada, de modo que a escolha voluntária de não se manifestar configura violação a essa garantia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 5º, inciso LV, da Constituição Federal garante o contraditório em processos judiciais e administrativos, combinando o direito de saber dos atos do processo com a possibilidade de reagir a eles. A palavra-chave é possibilidade, e não obrigação de resposta. Se a parte foi devidamente informada e decidiu não se manifestar por vontade própria, o contraditório foi respeitado.",
-  "pegadinha": "Trocar a possibilidade de reação pela obrigatoriedade de reagir, fazendo parecer que a inércia voluntária da parte viola o contraditório.",
-  "conhecimento": "O contraditório (art. 5º, LV, da Constituição Federal) consiste em informação somada à possibilidade, e não obrigação, de reação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-04",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio da ampla defesa",
-  "subassunto": "Defensor obrigatório, postulação pessoal e tempo adequado",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o réu foragido precisa de defensor, se pode recorrer ou pedir revisão criminal pessoalmente e se exige tempo adequado.",
-  "enunciado": "Em razão do princípio da ampla defesa, nenhum acusado, ainda que ausente ou foragido, pode ser processado ou julgado sem defensor, assegurando-se também ao próprio réu a faculdade de interpor recurso ou requerer revisão criminal pessoalmente, além da concessão de tempo e meios adequados para preparar sua defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ampla defesa prevista no art. 5º, inciso LV, da Constituição Federal é reforçada pelo art. 261 do Código de Processo Penal, segundo o qual nenhum acusado, mesmo ausente ou foragido, será processado ou julgado sem defensor. Essa garantia também inclui o direito de o próprio réu atuar diretamente para recorrer (art. 577 do Código de Processo Penal) e pedir revisão criminal (art. 623 do mesmo código). Além disso, o art. 8º, item 2, alínea “c”, da Convenção Americana sobre Direitos Humanos assegura ao acusado tempo e meios adequados para preparar sua defesa.",
-  "pegadinha": "Levar o candidato a achar que somente o advogado pode recorrer ou pedir revisão criminal, ou que o réu foragido perde o direito a defensor.",
-  "conhecimento": "A ampla defesa torna obrigatória a atuação de defensor (art. 261 do CPP), admite postulação pessoal em recurso e revisão criminal (arts. 577 e 623 do CPP) e exige tempo adequado de preparo (art. 8º, 2, “c”, da CADH).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-05",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Princípio da presunção de inocência",
-  "subassunto": "Trânsito em julgado, ADCs 43 e 44 e regra probatória",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o que o Supremo Tribunal Federal decidiu em 2019 nas ADCs 43 e 44 sobre execução da pena após a segunda instância.",
-  "enunciado": "Conforme o entendimento firmado pelo Supremo Tribunal Federal no julgamento das ADCs 43 e 44, a confirmação de sentença penal condenatória em segunda instância autoriza o início automático da execução provisória da pena, sem prejuízo de que o ônus de provar a culpa continue pertencendo à acusação durante o processo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 5º, inciso LVII, da Constituição Federal, ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. No julgamento das ADCs 43 e 44 em 2019, o Supremo Tribunal Federal superou a posição anterior de 2016 e reafirmou que o cumprimento da pena somente pode começar depois do trânsito em julgado, afastando a execução automática após a segunda instância. Embora a acusação de fato carregue o dever de provar a culpa do réu (regra probatória), iniciar a pena antes do trânsito em julgado contraria essa decisão e a regra de tratamento da presunção de inocência.",
-  "pegadinha": "Trocar a decisão de 2019 nas ADCs 43 e 44 pelo entendimento superado de 2016 (HC 126.292), misturando o erro com a regra probatória correta no final.",
-  "conhecimento": "Pelo art. 5º, LVII, da Constituição e pelas ADCs 43 e 44 do STF, o cumprimento da pena exige trânsito em julgado, cabendo à acusação o ônus de provar a culpa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-06",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio do juiz independente e imparcial",
-  "subassunto": "Independência externa e interna e garantias do art. 95 da CF",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a imparcialidade é implícita na Constituição e se a independência judicial alcança pressões externas e internas.",
-  "enunciado": "Embora a imparcialidade do magistrado não conste de modo expresso na Constituição Federal, ela é condição essencial da atividade jurisdicional, enquanto a independência judicial — que impede interferências de outros Poderes e de órgãos do próprio Judiciário — é protegida por vitaliciedade, inamovibilidade e irredutibilidade de subsídio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Constituição Federal não traz um dispositivo declarando expressamente a imparcialidade do juiz, mas ela decorre da própria natureza da função de julgar, impedindo o magistrado de tomar partido na causa. Já a independência significa que o juiz se submete apenas à lei e à Constituição, livre de pressões de outros Poderes (independência externa) e de outros órgãos do próprio Judiciário (independência interna). Para assegurar essa autonomia, o art. 95 da Constituição garante aos juízes vitaliciedade, inamovibilidade e irredutibilidade de subsídio.",
-  "pegadinha": "Induzir o candidato ao erro com a afirmação de que a imparcialidade não está escrita de modo expresso na Constituição e que a independência também vale dentro do próprio Judiciário.",
-  "conhecimento": "A imparcialidade é princípio implícito essencial à jurisdição, e a independência judicial (externa e interna) é assegurada pelas garantias do art. 95 da Constituição Federal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-07",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Motivação das decisões judiciais e publicidade",
-  "subassunto": "Art. 93, IX, da CF e limites do segredo de justiça",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a condição constitucional exigida no art. 93, IX, para restringir a publicidade de atos judiciais.",
-  "enunciado": "Conforme o texto constitucional, todas as decisões judiciais devem ser fundamentadas, sob pena de nulidade, podendo a lei restringir a presença em determinados atos somente aos advogados, ainda que a preservação do direito à intimidade do interessado no sigilo prejudique o interesse público à informação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 93, inciso IX, da Constituição Federal realmente exige que todas as decisões judiciais sejam fundamentadas, sob pena de nulidade, e permite que a lei limite a presença em certos atos às partes e seus advogados, ou apenas aos advogados. Contudo, essa restrição de publicidade para proteger a intimidade só é admitida quando não prejudicar o interesse público à informação. O erro está em afirmar que o sigilo prevalece mesmo quando prejudica esse interesse público.",
-  "pegadinha": "Reproduzir quase toda a letra do art. 93, IX, da Constituição e inverter apenas a ressalva final sobre o interesse público à informação.",
-  "conhecimento": "Pelo art. 93, IX, da Constituição Federal, decisões sem fundamentação são nulas e o sigilo para preservar a intimidade não pode prejudicar o interesse público à informação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-08",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio do duplo grau de jurisdição",
-  "subassunto": "Reexame de fato e de direito e vedação à supressão de instância",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar se a análise inédita pelo tribunal, fora de competência originária, viola o duplo grau e se o reexame abrange fatos e direito.",
-  "enunciado": "Em processo que não se enquadra em sua competência originária, um tribunal não pode apreciar pela primeira vez matéria que não foi objeto de decisão no primeiro grau, sob pena de supressão de instância e ofensa ao duplo grau de jurisdição, garantia que assegura o reexame tanto de questões de fato quanto de direito por órgão distinto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O princípio do duplo grau de jurisdição permite que as partes peçam a revisão de uma decisão a outro órgão judicial, normalmente superior, abrangendo tanto os fatos e provas quanto as regras de direito. Por consequência, salvo quando o processo já começa diretamente no tribunal por competência originária, esse tribunal só pode julgar assuntos já examinados pelo juiz de primeiro grau. Pular essa etapa configura supressão de instância e fere o duplo grau de jurisdição.",
-  "pegadinha": "Fazer o candidato confundir o duplo grau com recursos restritos a matéria de direito ou ignorar que a proibição de supressão de instância integra esse princípio.",
-  "conhecimento": "O duplo grau de jurisdição garante o reexame amplo de fatos e direito por órgão distinto e proíbe a supressão de instância fora da competência originária.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-09",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio da duração razoável do processo",
-  "subassunto": "EC 45/2004, âmbito de incidência e doutrina do não prazo",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o ordenamento jurídico fixa um prazo legal único para a duração razoável do processo ou se adota a doutrina do não prazo.",
-  "enunciado": "Incluído na Constituição Federal pela Emenda Constitucional nº 45/2004 com aplicação nos âmbitos judicial e administrativo, o princípio da razoável duração do processo estabelece no ordenamento jurídico nacional um prazo legal único e taxativo para o término da ação penal, cujo excesso impõe a soltura do réu preso cautelarmente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Emenda Constitucional nº 45/2004 realmente acrescentou o inciso LXXVIII ao art. 5º da Constituição Federal para garantir a razoável duração do processo tanto na esfera judicial quanto na administrativa, podendo a demora excessiva levar à soltura do preso cautelar. Porém, no ordenamento jurídico nacional vigora a chamada “doutrina do não prazo”. Isso significa que a lei não fixa um período único e rígido para definir quanto tempo um processo pode durar, avaliando-se a razoabilidade em cada caso.",
-  "pegadinha": "Acertar a Emenda Constitucional nº 45/2004, a aplicação administrativa e o efeito sobre a prisão cautelar, mas contrariar a doutrina do não prazo no miolo da frase.",
-  "conhecimento": "Pelo art. 5º, LXXVIII, da Constituição Federal, vigora a doutrina do não prazo, sem período legal fixo único para definir a duração razoável do processo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-10",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio do devido processo legal",
-  "subassunto": "Aspecto processual versus aspecto material",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se os conceitos de devido processo legal processual e devido processo legal material estão corretos ou invertidos.",
-  "enunciado": "Previsto no art. 5º, inciso LIV, da Constituição Federal, o devido processo legal desdobra-se em dois aspectos: o material, que garante o respeito a todas as etapas procedimentais previstas em lei e às demais garantias constitucionais do processo, e o processual, que exige que as leis e as decisões judiciais sejam razoáveis e proporcionais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 5º, inciso LIV, da Constituição Federal prevê que ninguém será privado da liberdade ou de seus bens sem o devido processo legal, com duas dimensões que foram invertidas na afirmação. O aspecto processual assegura que o processo siga todas as etapas da lei e respeite todas as garantias constitucionais. Já o aspecto material, também chamado de substantivo, determina que o conteúdo das leis e das decisões judiciais seja razoável e proporcional.",
-  "pegadinha": "Apresentar definições corretas e o inciso constitucional exato, mas inverter os rótulos dos aspectos material e processual do devido processo legal.",
-  "conhecimento": "No devido processo legal (art. 5º, LIV, da Constituição), o aspecto processual exige o rito e as garantias legais, enquanto o material exige leis e decisões razoáveis e proporcionais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-11",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Princípio da proporcionalidade",
-  "subassunto": "Colisão de princípios e subprincípio da necessidade",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar se a colisão de princípios resolve-se sem revogação e se a descrição apresentada corresponde exatamente ao subprincípio da necessidade.",
-  "enunciado": "Diante da colisão entre princípios constitucionais em um caso concreto, não há revogação de um princípio pelo outro, mas sobreposição definida pelo sopesamento da proporcionalidade, no qual o subprincípio da necessidade impõe a escolha da medida menos invasiva ao cidadão entre os meios igualmente adequados para alcançar o fim pretendido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando dois princípios constitucionais entram em conflito num caso concreto, nenhum deles é eliminado ou revogado do ordenamento; aplica-se o princípio da proporcionalidade para sopesar qual deve prevalecer naquela situação. Esse princípio divide-se em adequação, necessidade e proporcionalidade em sentido estrito. O subprincípio da necessidade exige justamente optar pelo meio menos invasivo ao cidadão sempre que houver alternativas igualmente eficazes para atingir o mesmo objetivo.",
-  "pegadinha": "Tentar confundir o candidato entre revogação de normas e colisão de princípios, ou entre os conceitos de adequação, necessidade e proporcionalidade em sentido estrito.",
-  "conhecimento": "Na colisão de princípios não há revogação, e o subprincípio da necessidade impõe adotar a medida menos invasiva dentre as igualmente aptas ao fim.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-03-12",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Direito ao silêncio e não autoincriminação",
-  "subassunto": "Silêncio parcial e condução coercitiva para interrogatório (ADPF 395)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a jurisprudência admite o silêncio parcial e quais consequências o Supremo Tribunal Federal fixou para a condução coercitiva ao interrogatório.",
-  "enunciado": "O direito ao silêncio, autodefesa exercida por inatividade, admite exercício parcial — podendo o acusado escolher quais perguntas responder — e impede a condução coercitiva de investigado ou réu para interrogatório, sob pena de ilicitude das provas obtidas e responsabilidade disciplinar, civil e penal do agente ou autoridade, sem prejuízo da responsabilidade civil do Estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 5º, inciso LXIII, da Constituição Federal assegura o direito de permanecer calado, que funciona como autodefesa passiva contra a autoincriminação. A jurisprudência reconhece o silêncio parcial, ou seja, o acusado pode responder às perguntas que desejar e calar-se quanto às demais. Além disso, na ADPF 395, o Supremo Tribunal Federal declarou não recepcionada a expressão “para o interrogatório” do art. 260 do Código de Processo Penal, proibindo a condução coercitiva de investigados ou réus para interrogatório sob pena de ilicitude das provas, responsabilidade disciplinar, civil e penal do agente ou autoridade e eventual responsabilidade civil do Estado.",
-  "pegadinha": "Levar o candidato a pensar que o réu não pode escolher quais perguntas responder ou que a condução coercitiva para interrogatório gera apenas nulidade sem repercussão disciplinar, civil e penal.",
-  "conhecimento": "O direito ao silêncio (art. 5º, LXIII, da CF) admite exercício parcial e veda a condução coercitiva para interrogatório (ADPF 395 do STF, art. 260 do CPP).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-01",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Hierarquia das normas",
-  "subassunto": "Supremacia constitucional, emendas e tratados de direitos humanos",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o patamar atribuído à Constituição, às emendas e aos tratados de direitos humanos sem rito qualificado coincide com o art. 5º, § 3º, da CF.",
-  "enunciado": "Pelo princípio da supremacia constitucional, toda norma contrária à Constituição Federal é inválida; nesse ordenamento, as emendas produzidas pelo poder reformador têm status constitucional, enquanto os tratados sobre direitos humanos não aprovados em dois turnos, nas duas Casas, por três quintos dos votos possuem status supralegal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Constituição Federal ocupa o topo do ordenamento jurídico e serve de base de validade para todas as demais normas, tornando inválida qualquer regra que a contrarie. As emendas constitucionais, fruto do poder reformador, ingressam com força constitucional, assim como os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, da Constituição Federal (dois turnos, nas duas Casas do Congresso Nacional, por três quintos dos votos). Já os tratados de direitos humanos aprovados fora desse rito especial entram com status supralegal, ficando abaixo da Constituição e acima das demais leis.",
-  "pegadinha": "Mistura três degraus distintos da pirâmide normativa para induzir o candidato a confundir o status supralegal com o status de lei ordinária.",
-  "conhecimento": "Tratados de direitos humanos aprovados pelo rito das emendas têm status constitucional (art. 5º, § 3º, da CF); os demais sobre direitos humanos têm status supralegal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-02",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Hierarquia das normas",
-  "subassunto": "Quórum de aprovação das espécies normativas",
-  "dificuldade": 5,
-  "raciocinio": "Separar a única espécie legal que exige maioria absoluta (lei complementar) das demais que se contentam com maioria simples.",
-  "enunciado": "No processo legislativo constitucional, leis complementares, medidas provisórias e resoluções dependem, para aprovação, de quórum de maioria absoluta dos membros da respectiva Casa legislativa, ficando o quórum de maioria simples restrito às leis ordinárias e aos decretos legislativos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Apenas a lei complementar exige quórum de maioria absoluta para ser aprovada, conforme o art. 69 da Constituição Federal, além de tratar somente de matérias indicadas expressamente no texto constitucional. Já as leis ordinárias, as medidas provisórias, os decretos legislativos e as resoluções seguem a regra geral do art. 47 da Constituição Federal, que exige maioria simples, isto é, maioria dos votos entre os presentes, desde que presente a maioria absoluta dos membros da Casa.",
-  "pegadinha": "Agrupa medidas provisórias e resoluções junto às leis complementares para exigir indevidamente o quórum de maioria absoluta.",
-  "conhecimento": "Lei complementar exige maioria absoluta (art. 69 da CF); lei ordinária, medida provisória, decreto legislativo e resolução exigem maioria simples (art. 47 da CF).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-03",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Hierarquia das normas",
-  "subassunto": "Espécies normativas do Executivo e do Legislativo",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quem edita medidas provisórias, leis delegadas, decretos legislativos e resoluções e quais pressupostos a Constituição exige.",
-  "enunciado": "No exercício anômalo de função legislativa, o chefe do Poder Executivo pode editar medidas provisórias, em caso de relevância e urgência, submetendo-as de imediato ao Congresso Nacional, bem como elaborar leis delegadas, enquanto decretos legislativos e resoluções veiculam matérias de competência própria do Poder Legislativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em regra, legislar é função típica do Poder Legislativo, mas o chefe do Poder Executivo exerce essa função de forma anômala ao editar medidas provisórias e elaborar leis delegadas. Conforme o art. 62 da Constituição Federal, a medida provisória exige relevância e urgência e deve ser submetida de imediato ao Congresso Nacional, enquanto a lei delegada é elaborada pelo Presidente mediante delegação parlamentar (art. 68). Por sua vez, decretos legislativos e resoluções (art. 59, VI e VII) destinam-se a assuntos que cabem apenas ao Poder Legislativo, sem participação dos demais Poderes.",
-  "pegadinha": "O uso da expressão exercício anômalo leva o candidato a achar que a atuação legislativa do Executivo seria irregular ou inconstitucional.",
-  "conhecimento": "Medidas provisórias (art. 62) e leis delegadas (art. 68) são atos legislativos atípicos do Executivo; decretos legislativos e resoluções tratam de matérias próprias do Legislativo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-04",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Hierarquia das normas",
-  "subassunto": "Decreto legislativo versus normas infralegais",
-  "dificuldade": 5,
-  "raciocinio": "Não confundir decreto legislativo (norma primária do Legislativo) com decreto regulamentar ou ato administrativo infralegal.",
-  "enunciado": "Na hierarquia normativa do ordenamento jurídico, os decretos legislativos, os regulamentos e as portarias situam-se no patamar das normas infralegais, uma vez que consistem em atos administrativos voltados ao detalhamento e à fiel execução das leis ordinárias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Regulamentos, portarias e decretos regulamentares do Poder Executivo realmente são normas infralegais, pois atuam como atos administrativos abaixo da lei. Contudo, o decreto legislativo não pertence à base infralegal: trata-se de espécie normativa primária prevista no art. 59, VI, da Constituição Federal, editada pelo Poder Legislativo para disciplinar matérias de sua competência exclusiva.",
-  "pegadinha": "Explora a semelhança de nomes entre decreto regulamentar (infralegal) e decreto legislativo (norma primária do art. 59, VI, da CF).",
-  "conhecimento": "Decreto legislativo é espécie normativa primária do Poder Legislativo; apenas decretos regulamentares, regulamentos e portarias são normas infralegais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-05",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Estrutura formal da legislação",
-  "subassunto": "Entidade de origem, ementa, organização temática e sanção",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a função exata de cada elemento estrutural da lei: origem geográfica, resumo na ementa, agrupamento temático e assinatura.",
-  "enunciado": "Na estrutura formal de uma lei ordinária, a entidade de origem delimita o âmbito geográfico de incidência da norma, a ementa apresenta resumo conciso da matéria regulada, a divisão em títulos, capítulos e seções organiza tematicamente diplomas mais extensos, e a assinatura do chefe do Poder Executivo ao final formaliza a sanção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Identificar se uma lei é federal, estadual, distrital ou municipal define em qual território ela se aplica. A ementa sintetiza de maneira breve o tema principal da norma, conforme o art. 5º da Lei Complementar nº 95/1998, e leis extensas costumam agrupar o conteúdo tematicamente em títulos, capítulos e seções numerados em algarismos romanos. Ao término dos dispositivos, a assinatura do chefe do Poder Executivo (Presidente, Governador ou Prefeito) expressa a sanção da lei.",
-  "pegadinha": "Reúne quatro elementos formais distintos na mesma frase para testar se o aluno confunde ementa com preâmbulo ou assinatura com promulgação legislativa.",
-  "conhecimento": "A entidade de origem indica o alcance territorial, a ementa resume o objeto da lei (art. 5º da LC nº 95/1998) e a assinatura final do chefe do Executivo equivale à sanção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-06",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Estrutura formal da legislação",
-  "subassunto": "Caput, parágrafos, incisos e alíneas",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a ordem de desdobramento entre incisos e alíneas e se os incisos são sempre taxativos.",
-  "enunciado": "Na articulação interna de um diploma legal, o caput representa a parte principal do artigo e orienta a interpretação de suas subdivisões; havendo apenas um parágrafo, utiliza-se a designação parágrafo único, enquanto os incisos, grafados em algarismos romanos, subdividem diretamente as alíneas e formam sempre rol exaustivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Embora o caput seja realmente a cabeça do artigo e a existência de um só parágrafo receba o nome de parágrafo único, a relação entre incisos e alíneas foi invertida. Conforme o art. 10, III e IV, da Lei Complementar nº 95/1998, os incisos (em algarismos romanos) desdobram artigos ou parágrafos, e são as alíneas (em letras minúsculas) que subdividem os incisos. Além disso, os incisos não formam sempre rol exaustivo, pois também podem trazer listas apenas exemplificativas.",
-  "pegadinha": "Mantém corretas as definições iniciais de caput e parágrafo único, mas inverte a hierarquia entre incisos e alíneas e generaliza com a palavra sempre.",
-  "conhecimento": "Incisos (algarismos romanos) desdobram artigos ou parágrafos e podem ser taxativos ou exemplificativos; alíneas (letras minúsculas) subdividem incisos (art. 10 da LC nº 95/1998).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-07",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Princípios fundamentais",
-  "subassunto": "Fundamentos da República versus princípios das relações internacionais",
-  "dificuldade": 5,
-  "raciocinio": "Checar cada item da lista no art. 1º, I a V, da CF e localizar o intruso vindo do art. 4º.",
-  "enunciado": "Conforme o art. 1º da Constituição Federal, o Estado Democrático de Direito, constituído pela união indissolúvel dos Estados, dos Municípios e do ente distrital, elenca expressamente entre seus fundamentos a cidadania, a dignidade da pessoa humana, o pluralismo político e a independência nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os cinco fundamentos da República Federativa previstos no art. 1º, I a V, da Constituição Federal são a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político. A independência nacional não é fundamento do art. 1º, mas sim princípio que rege as relações internacionais, previsto no art. 4º, I, da Constituição Federal.",
-  "pegadinha": "Troca soberania (art. 1º, I) por independência nacional (art. 4º, I), dois conceitos próximos que aparecem em artigos vizinhos.",
-  "conhecimento": "Soberania é fundamento da República (art. 1º, I, da CF); independência nacional é princípio das relações internacionais (art. 4º, I, da CF).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-08",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Princípios fundamentais",
-  "subassunto": "Estado Democrático de Direito e fundamentos do art. 1º",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a composição federativa do caput e todos os incisos citados pertencem literalmente ao art. 1º da CF.",
-  "enunciado": "Formada pela união indissolúvel dos Estados, dos Municípios e do ente distrital, a República Federativa constitui-se em Estado Democrático de Direito que reúne, como fundamentos expressos no art. 1º da Constituição Federal, a soberania, os valores sociais do trabalho e da livre iniciativa e o pluralismo político.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O caput do art. 1º da Constituição Federal estabelece que a República Federativa é formada pela união indissolúvel dos Estados, dos Municípios e do ente distrital, constituindo-se em Estado Democrático de Direito. Seus incisos I, IV e V arrolam expressamente, entre os fundamentos, a soberania, os valores sociais do trabalho e da livre iniciativa e o pluralismo político, ao lado da cidadania e da dignidade da pessoa humana.",
-  "pegadinha": "Pode gerar dúvida quanto à inclusão dos Municípios na união indissolúvel e quanto aos valores sociais do trabalho e da livre iniciativa estarem no art. 1º, e não apenas na ordem econômica.",
-  "conhecimento": "O art. 1º da CF afirma a união indissolúvel dos Estados, Municípios e ente distrital e lista cinco fundamentos: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-09",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Princípios fundamentais",
-  "subassunto": "Objetivos fundamentais da República (art. 3º)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os verbos exatos do art. 3º, III, da CF: erradicar vale para pobreza e marginalização; reduzir vale para desigualdades.",
-  "enunciado": "O art. 3º da Constituição Federal prevê como objetivos fundamentais construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar as desigualdades sociais e regionais e promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º, III, da Constituição Federal não fala em erradicar as desigualdades sociais e regionais, mas sim em erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Os demais trechos correspondem corretamente aos incisos I, II e IV do mesmo artigo, porém a troca do verbo reduzir por erradicar torna a afirmação incompatível com a literalidade constitucional.",
-  "pegadinha": "Substitui o verbo reduzir por erradicar diante de desigualdades sociais e regionais no meio de uma transcrição quase fiel do art. 3º da CF.",
-  "conhecimento": "Pelo art. 3º, III, da CF, o objetivo é erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-10",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Princípios fundamentais",
-  "subassunto": "Princípios das relações internacionais (art. 4º)",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se todos os cinco princípios mencionados constam literalmente nos incisos do art. 4º da CF.",
-  "enunciado": "Nas suas relações internacionais, a República Federativa rege-se pelos princípios expressos no art. 4º da Constituição Federal, entre os quais se incluem a autodeterminação dos povos, a não-intervenção, a igualdade entre os Estados, a cooperação entre os povos para o progresso da humanidade e o repúdio ao terrorismo e ao racismo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Todos os cinco princípios mencionados constam de forma expressa no art. 4º da Constituição Federal, que orienta a atuação internacional do País. Estão previstos nos incisos III (autodeterminação dos povos), IV (não-intervenção), V (igualdade entre os Estados), VIII (repúdio ao terrorismo e ao racismo) e IX (cooperação entre os povos para o progresso da humanidade).",
-  "pegadinha": "Inclui igualdade entre os Estados e repúdio ao racismo para testar se o candidato os confunde com regras internas da Federação ou com o art. 3º, IV.",
-  "conhecimento": "Autodeterminação dos povos, não-intervenção, igualdade entre os Estados, repúdio ao terrorismo e ao racismo e cooperação entre os povos integram o art. 4º da CF.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-11",
-  "materia": "con",
-  "aula": "con-01",
-  "topico": "Princípios fundamentais",
-  "subassunto": "Objetivos fundamentais (art. 3º) versus relações internacionais (art. 4º)",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que é meta interna da República (art. 3º) do que é diretriz das relações internacionais (art. 4º).",
-  "enunciado": "A prevalência dos direitos humanos, a defesa da paz e a solução pacífica dos conflitos integram os objetivos fundamentais previstos no art. 3º da Constituição Federal, enquanto a garantia do desenvolvimento nacional figura entre os princípios das relações internacionais dispostos no art. 4º.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A classificação apresentada está invertida em relação ao texto constitucional. A prevalência dos direitos humanos, a defesa da paz e a solução pacífica dos conflitos são princípios que regem as relações internacionais, previstos nos incisos II, VI e VII do art. 4º da Constituição Federal. Por outro lado, garantir o desenvolvimento nacional constitui um dos objetivos fundamentais da República, previsto no art. 3º, II.",
-  "pegadinha": "Usa expressões autênticas da Constituição Federal, mas troca integralmente os conteúdos do art. 3º e do art. 4º.",
-  "conhecimento": "Garantir o desenvolvimento nacional é objetivo fundamental (art. 3º, II); prevalência dos direitos humanos, defesa da paz e solução pacífica dos conflitos são princípios internacionais (art. 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-04-12",
-  "materia": "con",
-  "aula": "con-08",
-  "topico": "Organização político-constitucional",
-  "subassunto": "Forma de Estado, forma de governo e regime democrático",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se cada conceito (federativa, republicana e democrático) está ligado corretamente à sua categoria e característica.",
-  "enunciado": "Na organização constitucional do País, a forma federativa de Estado assegura autonomia política, administrativa, tributária e financeira aos entes federados, a forma republicana de governo envolve representantes eleitos pelo povo por período determinado, e o regime democrático apoia-se na soberania popular e em garantias de participação, transparência e acesso à informação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A estrutura político-constitucional prevista na Constituição Federal combina forma de Estado federativa, forma de governo republicana, sistema de governo presidencialista e regime democrático. Na Federação, os entes federados possuem autonomia política, administrativa, tributária e financeira; na República, os governantes são escolhidos pelo povo para mandatos temporários. Já o regime democrático reconhece que o poder pertence ao povo e assegura direitos, deveres, participação cidadã, transparência e acesso à informação.",
-  "pegadinha": "Junta três categorias parecidas (forma de Estado, forma de governo e regime de governo) para testar se o candidato troca alguma definição entre elas.",
-  "conhecimento": "Estado federativo implica autonomia dos entes; governo republicano implica eletividade e temporariedade; regime democrático implica soberania popular, participação e transparência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-01",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Função do Direito Penal",
-  "subassunto": "Funcionalismo teleológico (moderado) e funcionalismo sistêmico (radical)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir qual vertente do funcionalismo foca na proteção de bens jurídicos (teleológica/moderada) e qual foca na vigência da norma e do sistema (sistêmica/radical).",
-  "enunciado": "Na doutrina penal funcionalista, a vertente sistêmica ou radical sustenta que a finalidade precípua do Direito Penal consiste na tutela de bens jurídicos essenciais à convivência humana, restringindo a intervenção estatal às ofensas relevantes, ao passo que a vertente teleológica ou moderada orienta o ramo penal à preservação da vigência da norma e da estabilidade do próprio sistema.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A afirmação inverte os dois modelos de funcionalismo. No funcionalismo teleológico ou moderado, o objetivo central do Direito Penal é proteger bens jurídicos indispensáveis à vida em sociedade, filtrando lesões insignificantes por meio de política criminal. Já no funcionalismo sistêmico ou radical, a função principal é resguardar a força da norma e a própria estabilidade do sistema, porque, quando o Direito Penal atua no caso concreto, o bem jurídico já foi violado.",
-  "pegadinha": "Trocar o objetivo do funcionalismo moderado (bens jurídicos) pelo do funcionalismo radical (império da norma e do sistema).",
-  "conhecimento": "O funcionalismo teleológico (moderado) tutela bens jurídicos essenciais, enquanto o funcionalismo sistêmico (radical) protege o império da norma e o próprio sistema.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-02",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Características do Direito Penal",
-  "subassunto": "Caráter sancionador, constitutivo, fragmentário e subsidiário",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o Direito Penal é predominantemente sancionador e apenas excepcionalmente constitutivo, além de fragmentário e subsidiário.",
-  "enunciado": "Embora o Direito Penal possua caráter predominantemente sancionador, por acrescentar sanção penal a bens jurídicos já disciplinados por outros ramos do ordenamento, assume feição excepcionalmente constitutiva quando tutela interesses não regulamentados em outras searas jurídicas, atuando de modo fragmentário e subsidiário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em regra, o Direito Penal é sancionador porque não cria os bens jurídicos, mas reforça com pena a proteção de valores já tratados em outras áreas, como o patrimônio e a vida. Excepcionalmente, porém, ele atua de forma constitutiva quando protege deveres que outros ramos não regulam diretamente, como ocorre na omissão de socorro. Além disso, é fragmentário por selecionar apenas os bens mais relevantes e subsidiário por só intervir quando os demais ramos do Direito não bastam.",
-  "pegadinha": "Achar que o Direito Penal é exclusivamente sancionador e nunca pode ter caráter constitutivo.",
-  "conhecimento": "O Direito Penal é predominantemente sancionador e excepcionalmente constitutivo, além de ser fragmentário e subsidiário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-03",
-  "materia": "penal",
-  "aula": "penal-01",
-  "topico": "Direito Penal Objetivo e Subjetivo",
-  "subassunto": "Limites ao jus puniendi e exceção à titularidade estatal exclusiva (art. 57 da Lei nº 6.001/1973)",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar que o Direito Penal objetivo cria e limita o poder punitivo estatal (temporal, espacial e modal) e que o art. 57 da Lei nº 6.001/1973 prevê exceção para grupos tribais com vedação a penas cruéis, infamantes e de morte.",
-  "enunciado": "As normas do Direito Penal objetivo não apenas instituem o direito estatal de punir, mas também lhe impõem limites de ordem temporal, espacial e modal; ademais, malgrado a regra da titularidade exclusiva do Estado sobre o poder punitivo, a legislação admite a aplicação de sanções penais ou disciplinares por grupos tribais contra seus próprios membros, vedados o caráter cruel ou infamante e, em qualquer caso, a pena de morte.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Direito Penal objetivo (conjunto de normas) fundamenta o poder de punir do Estado e, ao mesmo tempo, protege o cidadão contra abusos por meio de limites temporais (como a prescrição do art. 107 do CP), espaciais (território nacional, em regra) e modais (direitos fundamentais e dignidade humana). Embora o poder de punir pertença em regra exclusivamente ao Estado, o art. 57 da Lei nº 6.001/1973 tolera que grupos tribais apliquem sanções penais ou disciplinares a seus membros, conforme suas instituições próprias, desde que não sejam cruéis nem infamantes, proibida em qualquer hipótese a pena de morte.",
-  "pegadinha": "Acreditar que o monopólio estatal do direito de punir é absoluto e não comporta a exceção expressa do art. 57 da Lei nº 6.001/1973.",
-  "conhecimento": "O Direito Penal objetivo limita o jus puniendi (temporal, espacial e modalmente) e o art. 57 da Lei nº 6.001/1973 prevê exceção doutrinária ao monopólio estatal de punir.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-04",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crime e Contravenção Penal",
-  "subassunto": "Distinção legal, Direito Penal especial, limites e inaplicabilidade da extraterritorialidade",
-  "dificuldade": 5,
-  "raciocinio": "Checar o art. 1º da LICP e os arts. 2º, 10 e 17 da Lei das Contravenções Penais, especialmente se cabe extraterritorialidade em contravenção.",
-  "enunciado": "Nos termos do Decreto-Lei nº 3.914/1941 e do Decreto-Lei nº 3.688/1941, este último integrante do Direito Penal especial, configura contravenção penal a infração a que a lei comina, isoladamente, pena de prisão simples ou de multa, ou ambas alternativa ou cumulativamente, sujeita à ação penal pública incondicionada e ao limite máximo de cinco anos para a prisão simples, admitindo-se, contudo, a extraterritorialidade da lei penal nacional quando praticada no exterior contra interesse da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A parte inicial reproduz fielmente a distinção do art. 1º do Decreto-Lei nº 3.914/1941, o enquadramento da Lei das Contravenções Penais na legislação penal especial, a ação penal pública incondicionada (art. 17 do Decreto-Lei nº 3.688/1941) e o teto de cinco anos para a prisão simples (art. 10 do mesmo decreto-lei). Todavia, o art. 2º do Decreto-Lei nº 3.688/1941 estabelece que a lei penal nacional só se aplica à contravenção praticada no território nacional. Portanto, não existe extraterritorialidade para contravenções penais, diferentemente do que ocorre com os crimes no art. 7º do Código Penal.",
-  "pegadinha": "Estender a regra da extraterritorialidade dos crimes contra a União (art. 7º do CP) para as contravenções penais, violando o art. 2º da LCP.",
-  "conhecimento": "A lei penal nacional não admite extraterritorialidade em contravenções penais, aplicando-se somente às praticadas no território nacional (art. 2º do Decreto-Lei nº 3.688/1941).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-05",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Sujeitos do Crime",
-  "subassunto": "Pessoa jurídica como sujeito ativo e condição jurídica do homem morto e de animais",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a responsabilidade penal da pessoa jurídica (art. 3º da Lei nº 9.605/1998) e lembrar que o morto nunca é sujeito passivo, nem na calúnia contra os mortos.",
-  "enunciado": "No ordenamento penal vigente, a pessoa jurídica pode figurar como sujeito ativo de crimes ambientais sem que isso exclua a responsabilidade das pessoas físicas autoras, coautoras ou partícipes do mesmo fato; quanto ao polo passivo, embora animais não possam ser sujeitos passivos de delitos, o homem morto assume excepcionalmente essa condição no crime de calúnia contra os mortos previsto no Código Penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "De fato, a Constituição Federal (art. 225, § 3º) e a Lei nº 9.605/1998 (art. 3º, parágrafo único) autorizam a responsabilização penal da pessoa jurídica em crimes ambientais sem afastar a das pessoas físicas envolvidas, e os animais figuram como objeto material, não como sujeito passivo. Contudo, o homem morto não possui personalidade nem titularidade de direitos e jamais pode ser sujeito passivo de crime. Mesmo na calúnia contra os mortos (art. 138, § 2º, do CP), os verdadeiros sujeitos passivos são os familiares vivos, atingidos pela ofensa à memória do falecido.",
-  "pegadinha": "Tomar ao pé da letra a expressão “calúnia contra os mortos” do art. 138, § 2º, do CP para colocar o morto como sujeito passivo do delito.",
-  "conhecimento": "O morto nunca pode ser sujeito passivo de crime; na calúnia contra os mortos (art. 138, § 2º, do CP), os sujeitos passivos são os parentes vivos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-06",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Objeto do Crime",
-  "subassunto": "Objeto material versus objeto jurídico e crime impossível",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir objeto jurídico (sempre presente em todo crime) de objeto material (ausente em crimes de mera conduta e omissivos próprios, e ligado ao art. 17 do CP nos crimes materiais).",
-  "enunciado": "Diferentemente do objeto jurídico, cuja existência é indispensável em toda infração penal, há delitos destituídos de objeto material, como ocorre nos crimes de mera conduta e nos crimes omissivos próprios; nos crimes materiais, por sua vez, a ausência ou impropriedade absoluta do objeto material sobre o qual recairia a conduta enseja o reconhecimento do crime impossível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Objeto jurídico é o bem protegido pela norma penal (como a vida ou o patrimônio), e sem ele não existe crime. Já o objeto material é a pessoa ou coisa física sobre a qual recai a conduta, podendo inexistir em delitos que não atingem um corpo ou objeto específico, como a violação de domicílio (mera conduta) e a omissão de socorro (omissivo próprio). Nos crimes materiais, porém, o objeto material é necessário, e sua ausência ou impropriedade absoluta configura crime impossível, conforme o art. 17 do Código Penal.",
-  "pegadinha": "Confundir objeto jurídico com objeto material e imaginar que toda infração penal exige um objeto material.",
-  "conhecimento": "Todo crime possui objeto jurídico, mas nem todo crime possui objeto material; nos crimes materiais, sua impropriedade absoluta gera crime impossível (art. 17 do CP).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-07",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação dos Crimes quanto ao Sujeito",
-  "subassunto": "Crime próprio impuro, crime bipróprio e concurso de pessoas no crime de mão própria",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a definição de crime próprio impuro e bipróprio e lembrar que crime de mão própria não admite coautoria, mas admite participação.",
-  "enunciado": "Nos crimes próprios impuros, a ausência da qualidade especial exigida do sujeito ativo acarreta atipicidade relativa, operando-se a desclassificação para outro tipo penal, ao passo que os crimes bipróprios reclamam condição especial tanto do sujeito ativo quanto do sujeito passivo; já nos crimes de mão própria, como o falso testemunho, a natureza infungível da conduta impede tanto a coautoria quanto a participação de terceiro que apenas induza ou instigue o depoente a faltar com a verdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os conceitos iniciais são exatos: no crime próprio impuro, sem a qualidade especial do agente o fato migra para outro crime (por exemplo, de peculato para apropriação indébita), e no bipróprio exige-se condição especial dos dois sujeitos (como mãe e filho recém-nascido no infanticídio, art. 123 do CP). O erro está no final: nos crimes de mão própria, como o falso testemunho (art. 342 do CP), a conduta realmente só pode ser executada pessoalmente pelo agente, o que impede a coautoria, mas não impede a participação. Quem induz, instiga ou auxilia a testemunha a mentir responde como partícipe do delito.",
-  "pegadinha": "Generalizar a impossibilidade de coautoria nos crimes de mão própria para também excluir a participação.",
-  "conhecimento": "Os crimes de mão própria não admitem coautoria por exigirem atuação pessoal infungível, mas admitem participação (induzimento, instigação ou auxílio).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-08",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crimes de Dano e de Perigo",
-  "subassunto": "Crime de perigo abstrato, constitucionalidade e Súmula 575 do STJ",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o art. 310 do CTB é crime de perigo abstrato (Súmula 575 do STJ), presumindo o risco de modo absoluto mesmo que o condutor dirija com cautela.",
-  "enunciado": "Durante fiscalização viária, constatou-se que Marcos entregou a direção de seu automóvel a Carlos, pessoa não habilitada, o qual conduzia o veículo de forma prudente e sem expor terceiros a risco demonstrável. Nessa situação, conforme o entendimento consolidado dos tribunais superiores sobre os delitos de perigo abstrato, configura-se o crime do art. 310 do CTB, pois a exposição a perigo é presumida de modo absoluto pela lei, sendo prescindível a comprovação de dano ou de perigo concreto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nos crimes de perigo abstrato (ou presumido), a lei presume de forma absoluta que a prática da conduta já coloca o bem jurídico em risco, sem exigir prova de acidente ou de risco real. Conforme a Súmula 575 do Superior Tribunal de Justiça, entregar a direção de veículo automotor a pessoa não habilitada configura o crime do art. 310 do CTB independentemente de lesão ou de perigo concreto na condução. Além disso, o Supremo Tribunal Federal já confirmou a constitucionalidade dos crimes de perigo abstrato.",
-  "pegadinha": "Acreditar que a condução prudente e sem risco comprovado afasta o crime do art. 310 do CTB.",
-  "conhecimento": "O crime do art. 310 do CTB é de perigo abstrato (Súmula 575 do STJ), consumando-se com a entrega da direção a não habilitado mesmo sem perigo concreto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-09",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crimes Omissivos, Formais e de Mera Conduta",
-  "subassunto": "Omissivos próprios (unissubsistentes) e distinção entre crime formal e crime de mera conduta",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o crime de mera conduta prevê resultado naturalístico no tipo (não prevê; quem prevê e dispensa é o crime formal).",
-  "enunciado": "Os crimes omissivos próprios, previstos em tipos penais específicos, impõem ao agente apenas o dever de agir e não admitem tentativa por se consumarem em ato único; já os crimes de mera conduta descrevem em seu tipo penal tanto a conduta quanto um resultado naturalístico, embora dispensem a efetiva ocorrência desse resultado para a consumação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está de acordo com a doutrina: nos crimes omissivos próprios, o tipo penal descreve diretamente a omissão, exigindo apenas o dever de agir, e eles são unissubsistentes, motivo pelo qual não admitem tentativa. A segunda parte, contudo, confunde crime de mera conduta com crime formal. O crime que descreve a conduta e um resultado naturalístico dispensável para a consumação é o crime formal (ou de consumação antecipada), ao passo que o crime de mera conduta descreve somente a conduta, sem mencionar qualquer resultado naturalístico.",
-  "pegadinha": "Atribuir ao crime de mera conduta a definição exata do crime formal (previsão de resultado naturalístico dispensável para a consumação).",
-  "conhecimento": "O crime formal prevê resultado naturalístico mas o dispensa para a consumação; o crime de mera conduta sequer descreve resultado naturalístico no tipo penal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-10",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crimes quanto ao Momento da Consumação",
-  "subassunto": "Crimes instantâneos de efeitos permanentes (prescrição) e crimes a prazo (art. 169, parágrafo único, II, do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Verificar que no crime instantâneo de efeitos permanentes a prescrição corre da consumação (art. 111, I, do CP) e que a apropriação de coisa achada exige 15 dias para consumação.",
-  "enunciado": "Enquanto nos crimes instantâneos de efeitos permanentes o prazo prescricional inicia-se na data da consumação do delito, e não na cessação de seus efeitos, nos chamados crimes a prazo a própria consumação depende do decurso de lapso temporal fixado em lei, como ocorre na apropriação de coisa achada, que exige o transcurso de quinze dias sem a restituição ao dono ou legítimo possuidor nem a entrega à autoridade competente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No crime instantâneo de efeitos permanentes, o delito se consuma em um momento único, embora suas consequências continuem existindo sem depender da vontade do agente; por isso, a prescrição corre da consumação (art. 111, I, do CP), e não da cessação da permanência (regra do art. 111, III, própria dos crimes permanentes). Já no crime a prazo, a lei exige que passe determinado tempo para o crime se configurar. É o caso da apropriação de coisa achada (art. 169, parágrafo único, II, do CP), que só se consuma após 15 dias sem devolução ao dono ou entrega à autoridade.",
-  "pegadinha": "Confundir o marco prescricional do crime instantâneo de efeitos permanentes com o do crime permanente ou errar o prazo de 15 dias do art. 169, parágrafo único, II, do CP.",
-  "conhecimento": "A prescrição do crime instantâneo de efeitos permanentes corre da consumação (art. 111, I, do CP), e o crime a prazo exige decurso de lapso legal, como os 15 dias da apropriação de coisa achada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-11",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crimes de Ação Múltipla e de Forma Vinculada",
-  "subassunto": "Unidade delitiva no crime de conteúdo variado e meio executório no crime de forma vinculada",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que nos crimes de ação múltipla a prática de mais de um verbo do tipo no mesmo contexto configura crime único, não concurso de crimes.",
-  "enunciado": "Nos crimes de ação múltipla ou de conteúdo variado, quando o agente pratica, no mesmo contexto fático, mais de um dos verbos nucleares previstos no tipo penal, responde por concurso de infrações penais distintas; já nos crimes de forma vinculada, a tipicidade exige a observância do meio executório especificado na norma incriminadora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A segunda parte descreve adequadamente os crimes de forma vinculada, nos quais a lei fixa o modo específico de execução do delito, como ocorre no perigo de contágio venéreo (art. 130 do CP), que exige relação sexual ou ato libidinoso. Porém, a primeira parte está equivocada: nos crimes de ação múltipla ou de conteúdo variado (como o art. 122 do CP ou o tráfico do art. 33 da Lei nº 11.343/2006), a prática de dois ou mais verbos do tipo penal no mesmo contexto fático resulta em crime único, e não em concurso de crimes.",
-  "pegadinha": "Trocar a consequência do crime de ação múltipla (crime único) por concurso de infrações penais.",
-  "conhecimento": "Nos crimes de ação múltipla (conteúdo variado), a prática de múltiplos verbos nucleares no mesmo contexto fático configura delito único.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-05-12",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crimes Qualificados, Privilegiados e Exaurimento",
-  "subassunto": "Alteração dos patamares penais e reflexo do exaurimento na dosimetria (art. 59 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar que qualificadoras elevam pena mínima e máxima em abstrato, privilégios reduzem a pena e o exaurimento sem previsão de aumento pode pesar no art. 59 do CP.",
-  "enunciado": "Nos crimes qualificados, o legislador acrescenta ao tipo básico circunstâncias objetivas ou subjetivas capazes de elevar os limites mínimo e máximo da pena em abstrato, diversamente dos crimes privilegiados, que trazem circunstâncias voltadas à diminuição da pena; ademais, o exaurimento do delito, verificado após a consumação, quando não previsto como causa específica de aumento, pode ser valorado como circunstância judicial desfavorável na primeira fase da dosimetria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Partindo do tipo penal simples (básico), a forma qualificada traz circunstâncias objetivas ou subjetivas que aumentam tanto a pena mínima quanto a máxima previstas em lei (como ocorre no homicídio qualificado do art. 121, § 2º, do CP), enquanto a forma privilegiada prevê circunstâncias que reduzem a punição (como no art. 121, § 1º, do CP). Já o exaurimento acontece depois que o crime já está consumado, quando o agente obtém o proveito buscado ou aprofunda a ofensa ao bem jurídico. Se a lei não o transformar em causa específica de aumento, o juiz pode considerá-lo negativamente na primeira fase da fixação da pena, com base no art. 59, caput, do Código Penal.",
-  "pegadinha": "Achar que o exaurimento, por ocorrer após a consumação, é sempre penalmente irrelevante na dosimetria da pena.",
-  "conhecimento": "Crimes qualificados elevam as penas mínima e máxima em abstrato, privilegiados reduzem a pena, e o exaurimento pode incidir como circunstância judicial desfavorável (art. 59 do CP).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-01",
-  "materia": "pt",
-  "aula": "pt-02",
-  "topico": "Áreas de estudo da língua portuguesa",
-  "subassunto": "Morfologia × Sintaxe",
-  "dificuldade": 5,
-  "raciocinio": "Confira qual área estuda a palavra isolada e qual estuda a função dela dentro da frase.",
-  "enunciado": "Ao analisar o vocábulo “fiscalização” de modo isolado — identificando sua estrutura interna, seu processo de formação e sua classe gramatical —, o estudioso atua no campo da sintaxe, ao passo que o exame da função exercida por esse termo como sujeito ou complemento em uma oração pertence ao domínio da morfologia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A afirmação trocou os papéis das duas áreas da gramática. A morfologia é a parte que observa a palavra sozinha, estudando sua estrutura, como ela foi formada, suas flexões e sua classe gramatical. Já a sintaxe analisa como as palavras se ligam na frase e qual função cada termo cumpre na oração, como sujeito ou complemento.",
-  "pegadinha": "Inverter os objetos de estudo da morfologia e da sintaxe na mesma frase, misturando definições verdadeiras nos nomes errados.",
-  "conhecimento": "Morfologia estuda a palavra isolada (estrutura, formação, flexão e classe); sintaxe estuda as relações e funções dos termos na oração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-02",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Natureza dos textos",
-  "subassunto": "Textos literários, verbo-visuais e técnico-científicos",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se cada categoria textual corresponde corretamente à sua forma de organização e expressão.",
-  "enunciado": "Na classificação quanto à natureza textual, os textos literários abrangem produções organizadas tanto em prosa quanto em verso, ao passo que os textos verbo-visuais articulam elementos linguísticos e recursos imagéticos na construção do sentido, distinguindo-se dos textos técnico-científicos, que privilegiam fragmentos de artigos, ensaios ou obras de caráter informativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Textos literários não se limitam a poemas em verso: também incluem narrativas em prosa, como contos e romances. Os textos verbo-visuais combinam palavras e imagens para transmitir uma mensagem, como charges e infográficos. Já os textos técnico-científicos tratam de temas gerais ou especializados por meio de artigos, ensaios e livros informativos.",
-  "pegadinha": "Sugerir uma classificação longa com três naturezas textuais distintas para testar se o candidato confunde prosa literária com texto técnico ou limita o literário apenas ao verso.",
-  "conhecimento": "Textos literários ocorrem em prosa e em verso; verbo-visuais unem linguagem verbal e imagem; técnico-científicos reúnem artigos, ensaios e livros informativos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-03",
-  "materia": "pt",
-  "aula": "pt-12",
-  "topico": "Coesão textual",
-  "subassunto": "Coesão por elipse",
-  "dificuldade": 5,
-  "raciocinio": "Observe se há um termo omitido na segunda oração que o leitor recupera facilmente pelo contexto anterior.",
-  "enunciado": "No período “A equipe rodoviária recolheu os documentos no posto e, logo depois, lavrou o auto de infração”, verifica-se mecanismo de coesão por elipse na segunda oração, pois o sujeito “a equipe rodoviária” foi omitido sem prejuízo da compreensão, por ser plenamente recuperável pelo contexto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na segunda parte da frase, o verbo “lavrou” aparece sem repetir quem praticou a ação, mas o leitor entende de imediato que continua sendo “a equipe rodoviária”. Esse apagamento intencional de uma palavra que fica subentendida chama-se elipse. Ela evita repetições desnecessárias e mantém as orações bem amarradas entre si.",
-  "pegadinha": "Levar o candidato a achar que só existe coesão quando há uma palavra explícita de ligação (como pronome ou conjunção), esquecendo que a própria omissão funciona como mecanismo coesivo.",
-  "conhecimento": "Elipse é o apagamento de um termo já identificável pelo contexto, servindo como recurso de coesão sem prejudicar a clareza.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-04",
-  "materia": "pt",
-  "aula": "pt-01",
-  "topico": "Acentuação gráfica",
-  "subassunto": "Separação silábica e classificação quanto à tonicidade",
-  "dificuldade": 5,
-  "raciocinio": "Separe mentalmente as sílabas de cada palavra e conte qual é a sílaba mais forte a partir do fim.",
-  "enunciado": "Para aplicar corretamente as regras de acentuação gráfica, o domínio prévio da separação silábica e da classificação tônica é indispensável; contudo, nas palavras “saída” e “código”, a identificação da sílaba tônica independe da divisão silábica, visto que ambas se classificam como proparoxítonas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Separar sílabas e localizar a sílaba mais forte são realmente a base para entender a acentuação, e uma tarefa depende diretamente da outra. Em “sa-í-da”, as vogais “a” e “i” ficam em sílabas separadas, então a sílaba forte (“í”) é a penúltima, fazendo da palavra uma paroxítona. Apenas “có-di-go” tem a antepenúltima sílaba forte e se classifica como proparoxítona.",
-  "pegadinha": "Abrir o item com uma premissa verdadeira e esconder o erro na classificação tônica de “saída”, levando quem não separa o hiato a classificá-la junto de “código”.",
-  "conhecimento": "A divisão silábica define a posição da sílaba tônica: “sa-í-da” é paroxítona (penúltima sílaba tônica), enquanto “có-di-go” é proparoxítona (antepenúltima).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-05",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Morfologia",
-  "subassunto": "Morfemas: radical e desinências",
-  "dificuldade": 5,
-  "raciocinio": "Quebre a palavra nos menores pedaços com sentido próprio: base significativa, marca de gênero e marca de plural.",
-  "enunciado": "No vocábulo “candidatas”, a palavra não representa a menor unidade portadora de sentido da língua, pois se decompõe em morfemas distintos: o radical “candidat-”, que concentra a base significativa comum à família de palavras, e as desinências “-a” e “-s”, que indicam, respectivamente, o gênero feminino e o número plural.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Uma palavra inteira pode ser dividida em peças menores que carregam significado próprio, chamadas morfemas. Em “candidatas”, o pedaço “candidat-” é o radical, pois traz a ideia central que se repete em “candidato” e “candidatura”. Já o “-a” mostra que o termo está no feminino e o “-s” marca o plural.",
-  "pegadinha": "Fazer o aluno desconfiar da frase inicial (“a palavra não representa a menor unidade portadora de sentido”), que costuma parecer estranha a quem não distingue palavra de morfema.",
-  "conhecimento": "O morfema é a menor unidade significativa da língua; em “candidatas”, há o radical “candidat-”, a desinência de gênero “-a” e a desinência de número “-s”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-06",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Formação de palavras",
-  "subassunto": "Derivação prefixal e sufixal × parassintética",
-  "dificuldade": 5,
-  "raciocinio": "Retire o prefixo e depois o sufixo separadamente: se a palavra restante existir no idioma, não é parassintética.",
-  "enunciado": "Os vocábulos “desigualdade” e “envelhecer” exemplificam, ambos, o processo de derivação parassintética, pois resultam do acréscimo simultâneo e inseparável de prefixo e sufixo a um radical já existente na língua.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para haver derivação parassintética, o prefixo e o sufixo precisam entrar ao mesmo tempo, de modo que a palavra deixa de existir se tirarmos apenas um deles. Isso acontece em “envelhecer” (não existem “envelho” nem “velhecer”). Já em “desigualdade”, existem tanto “desigual” quanto “igualdade”, portanto trata-se de derivação prefixal e sufixal, e não parassintética.",
-  "pegadinha": "Juntar duas palavras que possuem prefixo e sufixo ao mesmo tempo, levando o candidato a classificar ambas como parassintéticas sem testar se os pedaços existem isoladamente.",
-  "conhecimento": "Na derivação parassintética, prefixo e sufixo são inseparáveis (“envelhecer”); na prefixal e sufixal, a retirada de um deles ainda gera palavra existente (“desigual”, “igualdade”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-07",
-  "materia": "pt",
-  "aula": "pt-02",
-  "topico": "Classes gramaticais",
-  "subassunto": "Palavras variáveis × palavras invariáveis",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se todas as classes citadas realmente não mudam de forma quanto a gênero ou número.",
-  "enunciado": "Na classificação morfológica das dez classes gramaticais da língua portuguesa, o advérbio, a preposição, a conjunção e o pronome compõem o grupo das palavras invariáveis, uma vez que não sofrem flexão de gênero nem de número.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As palavras invariáveis — que não mudam de forma para masculino/feminino ou singular/plural — são quatro: advérbio, preposição, conjunção e interjeição. O pronome não pertence a esse grupo, pois varia de forma (como em “ele”, “ela”, “eles” ou “este”, “esta”, “estes”). Ele integra o grupo das seis classes variáveis, junto com substantivo, artigo, adjetivo, numeral e verbo.",
-  "pegadinha": "Listar três classes realmente invariáveis e trocar a quarta (“interjeição”) por “pronome” no final da enumeração.",
-  "conhecimento": "As quatro classes invariáveis são advérbio, preposição, conjunção e interjeição; o pronome é classe variável.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Período composto",
-  "subassunto": "Período composto misto (coordenação e subordinação)",
-  "dificuldade": 5,
-  "raciocinio": "Conte os verbos e veja se há ao mesmo tempo uma oração dependente de outra e uma oração independente ligada por conjunção coordenativa.",
-  "enunciado": "O período “O condutor reduziu a marcha para evitar a colisão, mas o caminhão derrapou na pista molhada” classifica-se como composto misto, porque reúne orações ligadas por subordinação e por coordenação em uma mesma estrutura frasal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O período tem três verbos (“reduziu”, “evitar” e “derrapou”), logo possui três orações e é composto. A oração “para evitar a colisão” depende da primeira para expressar a finalidade da ação, formando uma relação de subordinação. Já “mas o caminhão derrapou na pista molhada” se liga por coordenação, o que caracteriza o período composto misto.",
-  "pegadinha": "Fazer o aluno notar apenas a conjunção “mas” e achar que o período é somente coordenado, deixando de contar o verbo no infinitivo “evitar” como oração subordinada.",
-  "conhecimento": "Período composto misto é aquele que combina, em uma mesma frase, orações coordenadas e orações subordinadas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-09",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Expressão “um(a) dos(as) + plural + que”",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que, na estrutura “um(a) dos(as) + substantivo no plural + que”, o verbo pode concordar com o plural ou com o singular.",
-  "enunciado": "Na frase “A fiscalização preventiva é uma das medidas que reduzem o número de sinistros nas rodovias”, a substituição da forma verbal “reduzem” por “reduz” preserva a correção gramatical, pois a estrutura formada por “uma das”, seguida de substantivo no plural e do pronome relativo “que”, admite concordância tanto no plural quanto no singular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando aparece a combinação “um dos” ou “uma das” seguida de palavra no plural e do “que”, a norma-padrão aceita duas concordâncias corretas. O verbo pode ficar no plural (“reduzem”), concordando com “medidas”, ou no singular (“reduz”), concordando com “uma”. Portanto, trocar “reduzem” por “reduz” não gera erro gramatical.",
-  "pegadinha": "Induzir o candidato a crer que o plural é obrigatório só porque o antecedente imediato do “que” (“medidas”) está no plural.",
-  "conhecimento": "Com “um(a) dos(as) + substantivo plural + que”, o verbo pode ficar tanto no singular quanto no plural.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-10",
-  "materia": "pt",
-  "aula": "pt-10",
-  "topico": "Concordância verbal",
-  "subassunto": "Oração sem sujeito em locução verbal com “haver” impessoal",
-  "dificuldade": 5,
-  "raciocinio": "Identifique se “haver” tem sentido de “existir”: se tiver, não há sujeito e o verbo auxiliar também fica no singular.",
-  "enunciado": "Na oração “Devem haver novos bloqueios na rodovia durante o feriado”, o emprego do verbo auxiliar no plural justifica-se pela concordância obrigatória com o termo “novos bloqueios”, que exerce a função de sujeito da locução verbal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando o verbo “haver” significa “existir”, a frase não tem sujeito, e o verbo precisa ficar sempre na terceira pessoa do singular. Essa regra passa também para o verbo auxiliar que acompanha “haver” na locução verbal. Assim, o correto é “Deve haver novos bloqueios”, pois “novos bloqueios” é o complemento do verbo, e não o sujeito.",
-  "pegadinha": "Usar uma frase muito comum na fala cotidiana (“Devem haver...”) e chamar o complemento plural de sujeito para validar um erro clássico de concordância.",
-  "conhecimento": "Em locução verbal com “haver” impessoal (no sentido de existir), a oração não tem sujeito e o verbo auxiliar permanece na 3ª pessoa do singular (“Deve haver”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-11",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência e crase",
-  "subassunto": "Condições simultâneas para ocorrência de crase",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a crase é a fusão de dois elementos: a preposição “a” exigida pelo termo regente e o artigo feminino “a(s)” aceito pelo termo regido.",
-  "enunciado": "Em “O agente entregou o relatório à chefia e encaminhou cópia à diretoria responsável”, ocorre crase nos dois casos porque a fusão marcada pelo acento grave exige apenas que o termo regido seja uma palavra feminina, independentemente da preposição requerida pelo termo regente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na frase citada, os dois acentos graves estão corretos, mas a explicação dada para eles está incompleta e incorreta. Para haver crase, não basta que a palavra seguinte seja feminina: é indispensável somar duas condições ao mesmo tempo. O termo anterior precisa exigir a preposição “a” (regência) e a palavra feminina seguinte precisa aceitar o artigo “a(s)”.",
-  "pegadinha": "Apresentar um exemplo perfeitamente correto para baixar a guarda do candidato e inserir a generalização falsa (“exige apenas... independentemente da preposição”) na justificativa.",
-  "conhecimento": "A crase resulta da fusão de dois “a”: a preposição exigida pelo termo regente mais o artigo feminino admitido pelo termo regido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-06-12",
-  "materia": "pt",
-  "aula": "pt-12",
-  "topico": "Reescrita textual",
-  "subassunto": "Manutenção do sentido de contraste, conjunção e modo verbal",
-  "dificuldade": 5,
-  "raciocinio": "Compare a relação de sentido entre as orações e confira se o verbo foi ajustado corretamente à nova conjunção.",
-  "enunciado": "A reescrita do período “O motorista desrespeitou a sinalização, mas não provocou acidente” como “Embora o motorista tenha desrespeitado a sinalização, não provocou acidente” preserva a ideia de contraste entre as orações e mantém a correção gramatical, exigindo o ajuste do verbo da primeira oração para o modo subjuntivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Reescrever uma frase significa dizê-la de outro modo sem perder a correção nem a ideia principal, prestando atenção às conjunções e aos verbos. Na frase original, “mas” mostra um contraste entre desrespeitar a sinalização e não causar acidente. Ao trocar a estrutura usando “Embora”, o contraste continua mantido e o verbo anterior precisa passar para o subjuntivo (“tenha desrespeitado”), deixando a nova frase inteiramente correta.",
-  "pegadinha": "Fazer o aluno achar que a mudança do verbo de “desrespeitou” para “tenha desrespeitado” alterou o sentido original, quando na verdade ela é a adaptação obrigatória exigida por “embora”.",
-  "conhecimento": "Na reescrita com manutenção do sentido de contraste, trocar “mas” por “embora” mantém a oposição e exige o emprego do modo subjuntivo na oração iniciada por “embora”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-01",
-  "materia": "dh",
-  "aula": "dh-01",
-  "topico": "Terminologia e eixos de proteção",
-  "subassunto": "Direito Internacional dos Direitos Humanos, Direito Internacional Humanitário e Direito dos Refugiados",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual ramo funciona como lei geral de proteção integral e quais atuam como leis especiais.",
-  "enunciado": "No plano da proteção internacional da pessoa humana, o Direito Internacional dos Direitos Humanos, o Direito Internacional Humanitário e o Direito dos Refugiados formam três eixos complementares, sendo o Direito Internacional Humanitário a lei geral voltada à tutela integral do indivíduo, enquanto os demais ramos atuam como leis especiais aplicáveis a cenários específicos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A afirmação inverte os papéis dos ramos de proteção internacional. O Direito Internacional dos Direitos Humanos é a lei geral, voltada à proteção integral do ser humano em qualquer contexto. Já o Direito Internacional Humanitário, voltado especificamente às situações de conflitos armados, e o Direito dos Refugiados, direcionado à proteção de refugiados, atuam como leis especiais.",
-  "pegadinha": "Trocar a classificação de lei geral do Direito Internacional dos Direitos Humanos pela do Direito Internacional Humanitário.",
-  "conhecimento": "Direito Internacional dos Direitos Humanos é lei geral; Direito Internacional Humanitário e Direito dos Refugiados são leis especiais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-02",
-  "materia": "dh",
-  "aula": "dh-01",
-  "topico": "Conceito e estrutura dos direitos humanos",
-  "subassunto": "Direitos do homem, direitos humanos, direitos fundamentais e posições jurídicas",
-  "dificuldade": 5,
-  "raciocinio": "Verifique o plano de positivação de cada expressão e o significado de direito-pretensão e direito-liberdade.",
-  "enunciado": "Embora compartilhem o mesmo núcleo material ligado à dignidade da pessoa humana, os direitos do homem correspondem aos direitos naturais, os direitos humanos referem-se à sua positivação na ordem jurídica externa e os direitos fundamentais designam sua positivação na ordem jurídica interna, podendo estruturar-se, entre outras formas, como direitos-pretensão, que geram dever prestacional ao Estado, ou como direitos-liberdade, que asseguram esfera de autonomia individual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As três expressões tratam do mesmo núcleo essencial voltado à dignidade humana, mas se distinguem pelo plano em que aparecem: direitos do homem no plano dos direitos naturais, direitos humanos em normas internacionais e direitos fundamentais em normas internas. Na sua estrutura interna, esses direitos podem assumir formas como o direito-pretensão, que exige uma prestação do Estado, e o direito-liberdade, que protege a autonomia da pessoa, além do direito-poder e do direito-imunidade.",
-  "pegadinha": "Fazer o candidato confundir a ordem jurídica interna com a externa ou duvidar que direitos-pretensão geram dever estatal.",
-  "conhecimento": "Direitos do homem são direitos naturais, direitos humanos situam-se na ordem externa e direitos fundamentais na ordem interna, estruturando-se em pretensão, liberdade, poder e imunidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-03",
-  "materia": "dh",
-  "aula": "dh-02",
-  "topico": "Histórico dos direitos humanos",
-  "subassunto": "Antiguidade, Idade Média, Idade Moderna e Constitucionalismo Social",
-  "dificuldade": 5,
-  "raciocinio": "Compare a finalidade dos documentos da Antiguidade, da Idade Média e da Idade Moderna com o surgimento do Estado de Bem-Estar Social.",
-  "enunciado": "Na evolução histórica dos direitos humanos, marcos como a Lei das Doze Tábuas, ligada à busca por igualdade na Antiguidade, a Magna Carta de 1215, na Idade Média, e atos como o Habeas Corpus Act de 1679, o Bill of Rights de 1689 e o Act of Settlement de 1701, na transição para a Idade Moderna, consolidaram o modelo do Estado de Bem-Estar Social ao instituírem direitos prestacionais de natureza trabalhista e previdenciária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os documentos citados estão situados nos períodos corretos, mas não inauguraram o Estado de Bem-Estar Social nem direitos prestacionais trabalhistas. Os atos medievais e da transição para a Idade Moderna tinham como foco limitar o poder absoluto do monarca e assegurar pleitos de liberdade individual. O Estado de Bem-Estar Social e os direitos prestacionais surgiram apenas muito depois, na fase do Constitucionalismo Social, no início do século XX.",
-  "pegadinha": "Acertar todos os marcos históricos e suas datas para, ao final, atribuir a eles a finalidade própria do Constitucionalismo Social.",
-  "conhecimento": "Magna Carta, Habeas Corpus Act, Bill of Rights e Act of Settlement buscaram limitar o poder absoluto do rei, e não instituir direitos sociais prestacionais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-04",
-  "materia": "dh",
-  "aula": "dh-02",
-  "topico": "Internacionalização dos direitos humanos",
-  "subassunto": "Precedentes históricos e consolidação pós-Segunda Guerra Mundial",
-  "dificuldade": 5,
-  "raciocinio": "Confira se os três precedentes históricos da internacionalização antecederam a consolidação posterior à Segunda Guerra Mundial.",
-  "enunciado": "O processo de internacionalização dos direitos humanos apoiou-se em precedentes históricos anteriores à Segunda Guerra Mundial — ligados à proteção humanitária em conflitos armados, à formulação internacional de condições mínimas e dignas de trabalho e à criação de organismo voltado à cooperação, à paz e à segurança entre nações —, alcançando sua efetiva consolidação no período posterior àquele conflito mundial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Antes mesmo da Segunda Guerra Mundial, três precedentes prepararam o terreno para a internacionalização dos direitos humanos: o direito humanitário para proteger vítimas de guerra, a promoção internacional de condições dignas de trabalho e o primeiro grande esforço de cooperação pela paz e segurança entre os Estados. Esses precedentes formaram o berço do movimento que se consolidou de modo definitivo após o fim da Segunda Guerra Mundial.",
-  "pegadinha": "Induzir o candidato a achar que não existiam precedentes de internacionalização antes da Segunda Guerra Mundial.",
-  "conhecimento": "Direito humanitário, normas internacionais do trabalho e organismo de cooperação pela paz antecederam a consolidação dos direitos humanos no pós-Segunda Guerra.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-05",
-  "materia": "dh",
-  "aula": "dh-01",
-  "topico": "Características dos direitos humanos",
-  "subassunto": "Indivisibilidade e inexauribilidade",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a inexauribilidade fecha ou mantém aberto o catálogo de direitos humanos.",
-  "enunciado": "Em razão da indivisibilidade, os direitos humanos compõem um bloco único em que todos detêm a mesma hierarquia, sem que se protejam uns em detrimento de outros, mas a característica da inexauribilidade impede que o ordenamento jurídico incorpore novos direitos além daqueles expressamente positivados nos tratados internacionais já vigentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte descreve bem a indivisibilidade, pois todos os direitos humanos possuem a mesma hierarquia e formam um conjunto único voltado à dignidade humana. Contudo, a inexauribilidade significa exatamente o oposto do que a frase conclui: os direitos humanos são inesgotáveis e jamais formam um rol fechado. Por estarem ligados à historicidade, podem sempre se expandir conforme surgem novas realidades sociais.",
-  "pegadinha": "Definir corretamente a indivisibilidade e inverter o sentido de inexauribilidade, tratando o rol de direitos como taxativo.",
-  "conhecimento": "Inexauribilidade significa que os direitos humanos são inesgotáveis, não taxativos e sempre abertos a novas ampliações.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-06",
-  "materia": "dh",
-  "aula": "dh-01",
-  "topico": "Características dos direitos humanos",
-  "subassunto": "Inalienabilidade, irrenunciabilidade e disposição do próprio corpo",
-  "dificuldade": 5,
-  "raciocinio": "Confirme nos artigos 13 e 14 do Código Civil as exceções legais para disposição do próprio corpo em vida e após a morte.",
-  "enunciado": "Embora os direitos humanos sejam inalienáveis e irrenunciáveis, o Código Civil admite, excepcionalmente, o ato de disposição do próprio corpo em vida que importe diminuição permanente da integridade física quando houver exigência médica ou para fins de transplante na forma da lei especial, bem como a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte, com objetivo científico ou altruístico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A inalienabilidade impede transferir ou negociar um direito humano, e a irrenunciabilidade impede que o próprio titular abra mão dele, mas a lei regula hipóteses específicas ligadas ao exercício e à disposição do corpo. Pelo art. 13 do Código Civil (Lei nº 10.406/2002), a diminuição permanente da integridade física é proibida, salvo exigência médica ou transplante conforme lei especial. Já o art. 14 da mesma lei permite a disposição gratuita do corpo, no todo ou em parte, para depois da morte, com fim científico ou altruístico.",
-  "pegadinha": "Fazer o candidato rejeitar a frase por achar que a irrenunciabilidade e a inalienabilidade proíbem qualquer hipótese legal de disposição do corpo.",
-  "conhecimento": "O art. 13 do Código Civil ressalva exigência médica e transplante, e o art. 14 admite disposição gratuita post mortem com fim científico ou altruístico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-07",
-  "materia": "dh",
-  "aula": "dh-01",
-  "topico": "Características dos direitos humanos",
-  "subassunto": "Inviolabilidade e marca distintiva da reciprocidade",
-  "dificuldade": 5,
-  "raciocinio": "Observe a palavra restritiva e confira quem está obrigado a respeitar os direitos humanos.",
-  "enunciado": "Em razão da característica da inviolabilidade e da marca distintiva da reciprocidade, o dever jurídico de não violar direitos humanos recai exclusivamente sobre o Estado, por meio de seus agentes públicos e de suas leis, não vinculando os particulares nem a coletividade em geral nas relações cotidianas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O dever de respeitar os direitos humanos não se limita ao Estado e aos agentes públicos. Pela característica da inviolabilidade, nem o Estado, por suas leis ou servidores, nem o próprio indivíduo podem desrespeitar esses direitos. Além disso, a marca da reciprocidade reforça que os direitos humanos obrigam toda a coletividade, exigindo respeito mútuo entre todas as pessoas.",
-  "pegadinha": "Usar o termo restritivo “exclusivamente” para limitar a inviolabilidade e a reciprocidade apenas ao Estado.",
-  "conhecimento": "Inviolabilidade e reciprocidade vinculam tanto o Estado e seus agentes quanto os particulares e toda a coletividade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-08",
-  "materia": "dh",
-  "aula": "dh-06",
-  "topico": "Dimensões dos direitos humanos",
-  "subassunto": "Igualdade formal, igualdade material e novas dimensões",
-  "dificuldade": 5,
-  "raciocinio": "Diferencie a busca de igualdade na primeira e na segunda dimensões e confira os temas das dimensões mais recentes.",
-  "enunciado": "Enquanto os direitos humanos de primeira dimensão buscaram a igualdade formal por meio de liberdades negativas que restringiam a interferência estatal, os de segunda dimensão voltaram-se à igualdade material mediante prestações positivas do Estado, tendo a doutrina contemporânea acrescentado novas dimensões que abrangem temas como bioética, biodireito, direito à informação, direito à paz e acesso à água potável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A primeira dimensão corresponde aos direitos civis e políticos, ligados à igualdade formal e ao dever de o Estado não intervir indevidamente na liberdade individual. A segunda dimensão reúne os direitos econômicos, sociais e culturais, buscando igualdade material por meio de ações estatais concretas. Além da terceira dimensão, ligada à fraternidade e aos direitos difusos e coletivos, a doutrina moderna reconhece novas dimensões envolvendo bioética, biodireito, informação, paz e água potável.",
-  "pegadinha": "Tentar confundir igualdade formal com igualdade material ou gerar dúvida sobre a inclusão da água potável entre as novas dimensões.",
-  "conhecimento": "Primeira dimensão busca igualdade formal e não intervenção; segunda busca igualdade material e prestação estatal; dimensões posteriores abrangem bioética, informação, paz e água potável.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-09",
-  "materia": "dh",
-  "aula": "dh-04",
-  "topico": "Declaração Universal dos Direitos Humanos",
-  "subassunto": "Estrutura dimensional, espírito de fraternidade, escravidão e personalidade jurídica",
-  "dificuldade": 5,
-  "raciocinio": "Confirme se o artigo primeiro já traz o valor da terceira dimensão e verifique as regras dos artigos quarto e sexto.",
-  "enunciado": "Embora a Declaração Universal dos Direitos Humanos distribua em seus trinta artigos direitos de primeira e de segunda dimensões, seu primeiro artigo já traz a base axiológica da terceira dimensão ao proclamar o dever de agir em espírito de fraternidade, prevendo ainda a Declaração a proibição da escravidão, da servidão e do tráfico de escravos em todas as suas formas, bem como o direito de todo ser humano ser, em todos os lugares, reconhecido como pessoa perante a lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Declaração Universal reúne trinta artigos que tratam de direitos de primeira dimensão (arts. 1º a 21) e de segunda dimensão (arts. 22 a 30), mas o art. 1º já consagra o valor da terceira dimensão ao mencionar o espírito de fraternidade. O texto também proíbe em todas as formas a escravidão, a servidão e o tráfico de escravos (art. 4º). Por fim, o art. 6º garante a todo ser humano o reconhecimento como pessoa perante a lei em qualquer lugar.",
-  "pegadinha": "Fazer o candidato achar que a terceira dimensão não tem nenhuma menção no texto da Declaração Universal de 1948.",
-  "conhecimento": "Na DUDH, o art. 1º consagra o espírito de fraternidade, o art. 4º proíbe escravidão, servidão e tráfico de escravos, e o art. 6º garante o reconhecimento como pessoa perante a lei.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-10",
-  "materia": "dh",
-  "aula": "dh-04",
-  "topico": "Declaração Universal dos Direitos Humanos",
-  "subassunto": "Liberdade de pensamento, consciência e religião",
-  "dificuldade": 5,
-  "raciocinio": "Confira no artigo décimo oitavo da Declaração se a manifestação religiosa se limita ao âmbito particular e individual.",
-  "enunciado": "Nos termos da Declaração Universal dos Direitos Humanos, a liberdade de pensamento, consciência e religião compreende o direito de mudar de religião ou crença e de manifestá-la pelo ensino, pela prática, pelo culto e pela observância, desde que exercida apenas em caráter particular e isoladamente, de modo a preservar a neutralidade do espaço público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 18 da Declaração Universal dos Direitos Humanos realmente assegura a liberdade de pensamento, consciência e religião, incluindo a liberdade de mudar de crença e de manifestá-la por ensino, prática, culto e observância. O erro está em restringir essa manifestação ao ambiente particular e ao exercício isolado. O texto expresso do art. 18 garante que ela pode ocorrer de forma isolada ou coletiva, tanto em público quanto em particular.",
-  "pegadinha": "Reproduzir fielmente quase todo o art. 18 e restringir o final com “apenas em caráter particular e isoladamente”.",
-  "conhecimento": "O art. 18 da DUDH assegura a manifestação de religião ou crença isolada ou coletivamente, em público ou em particular.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-11",
-  "materia": "dh",
-  "aula": "dh-04",
-  "topico": "Declaração Universal dos Direitos Humanos",
-  "subassunto": "Proteção contra discriminação e direito à propriedade",
-  "dificuldade": 5,
-  "raciocinio": "Verifique no artigo décimo sétimo da Declaração se a propriedade é assegurada apenas individualmente.",
-  "enunciado": "De acordo com a Declaração Universal dos Direitos Humanos, todos têm direito a igual proteção contra qualquer discriminação que viole suas disposições e contra o incitamento a tal discriminação, sendo ainda garantido a todo ser humano o direito à propriedade, exercido exclusivamente de forma individual, vedada a privação arbitrária desse bem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 7º da Declaração Universal prevê que todos são iguais perante a lei e têm direito a igual proteção contra qualquer discriminação e contra qualquer incitamento a essa discriminação. O art. 17 também proíbe que alguém seja arbitrariamente privado de sua propriedade. Contudo, o mesmo art. 17, item 1, assegura o direito à propriedade “só ou em sociedade com outros”, e não apenas de modo individual.",
-  "pegadinha": "Inserir a restrição “exclusivamente de forma individual” no meio de várias regras verdadeiras dos arts. 7º e 17 da DUDH.",
-  "conhecimento": "O art. 7º protege contra discriminação e seu incitamento, e o art. 17 garante a propriedade só ou em sociedade com outros, vedando a privação arbitrária.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-07-12",
-  "materia": "dh",
-  "aula": "dh-04",
-  "topico": "Declaração Universal dos Direitos Humanos",
-  "subassunto": "Segurança social, vida cultural, direitos autorais e ordem internacional",
-  "dificuldade": 5,
-  "raciocinio": "Confirme os limites previstos no artigo vigésimo segundo e os direitos dos artigos vigésimo sétimo e vigésimo oitavo.",
-  "enunciado": "A Declaração Universal dos Direitos Humanos assegura a todo ser humano o direito à segurança social e à realização dos direitos econômicos, sociais e culturais de acordo com a organização e os recursos de cada Estado, garantindo também a participação livre na vida cultural e nos benefícios do progresso científico, a proteção dos interesses morais e materiais do autor de produção científica, literária ou artística e o direito a uma ordem social e internacional em que tais direitos possam ser plenamente realizados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 22 da Declaração Universal assegura a segurança social e a efetivação dos direitos econômicos, sociais e culturais pelo esforço interno e cooperação internacional, observando a organização e os recursos de cada Estado. O art. 27 garante tanto a livre participação na vida cultural, nas artes e no progresso científico quanto a proteção dos interesses morais e materiais do autor de obra científica, literária ou artística. Já o art. 28 reconhece o direito a uma ordem social e internacional capaz de tornar esses direitos plenamente efetivos.",
-  "pegadinha": "Levar o candidato a achar incorreta a ressalva aos recursos de cada Estado ou duvidar que a DUDH proteja interesses materiais de autores.",
-  "conhecimento": "Os arts. 22, 27 e 28 da DUDH asseguram segurança social conforme os recursos estatais, acesso à cultura e ciência, direitos morais e materiais do autor e ordem social e internacional efetiva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-01",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Proposições lógicas",
-  "subassunto": "Identificação de proposições versus imperativas, interrogativas e sentenças abertas",
-  "dificuldade": 5,
-  "raciocinio": "Descarte ordens, perguntas e frases com variável livre antes de contar quantas sentenças podem receber valor verdadeiro ou falso.",
-  "enunciado": "Considere as seguintes sentenças: I — “Verifique a calibragem dos pneus antes da viagem.”; II — “Todo veículo oficial passou pela revisão anual?”; III — “O número x + 5 é múltiplo de 4.”; IV — “Se Carlos apresentar a carteira vencida, então o veículo ficará retido.”; e V — “Existe algum agente de plantão no posto central durante a madrugada.”. Nesse conjunto, exatamente três sentenças constituem proposições lógicas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Apenas duas sentenças do conjunto são proposições lógicas, e não três. A sentença I é uma ordem (imperativa), a II é uma pergunta (interrogativa) e a III é uma sentença aberta porque depende do valor atribuído à letra x, logo nenhuma dessas três pode ser julgada como verdadeira ou falsa. Já as sentenças IV e V são afirmações completas e fechadas, que admitem valoração lógica.",
-  "pegadinha": "Mistura uma pergunta com a palavra “Todo” e uma expressão matemática com variável livre para induzir a incluir uma delas na contagem de proposições.",
-  "conhecimento": "Só é proposição lógica a sentença declarativa fechada que pode ser classificada como verdadeira ou falsa, excluindo frases imperativas, interrogativas, exclamativas e sentenças abertas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-02",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Sentenças abertas e fechadas",
-  "subassunto": "Pronome sem referente, equação com variável livre e proposição fechada falsa",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se cada frase permite julgar verdadeiro ou falso sem informações externas, lembrando que afirmação falsa continua sendo proposição.",
-  "enunciado": "Enquanto as sentenças “Ele concluiu o relatório de ocorrência no prazo” e “3y − 2 = 10” são classificadas como sentenças abertas por não permitirem atribuição imediata de valor lógico, a sentença “A soma de dois números ímpares é sempre um número ímpar” constitui proposição lógica fechada, ainda que seu valor lógico seja falso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na primeira frase, o pronome “Ele” não identifica quem praticou a ação, e na segunda a variável y está livre, impedindo saber se cada afirmação é verdadeira ou falsa. Por isso, ambas são sentenças abertas. Já a terceira afirmação tem sentido completo e fechado: ela é falsa, pois somar dois ímpares sempre resulta em número par, mas continuar sendo falsa não a impede de ser uma proposição lógica.",
-  "pegadinha": "Faz o leitor duvidar de que uma afirmação matematicamente falsa possa ser chamada de proposição lógica fechada.",
-  "conhecimento": "Pronomes sem referente e equações com variável livre geram sentenças abertas, enquanto declarações completas com valor lógico falso continuam sendo proposições fechadas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-03",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Proposições compostas",
-  "subassunto": "Contagem de proposições simples e identificação de conectivos",
-  "dificuldade": 5,
-  "raciocinio": "Separe cada oração declarativa independente ligada pelos conectivos lógicos e conte todas, sem confundir o número de conectivos com o de proposições.",
-  "enunciado": "Na proposição composta “Se o veículo apresenta desgaste nos pneus e a sinalização traseira falha, então a equipe determina a retenção se, e somente se, o condutor descumpre a ordem de parada”, há exatamente três proposições simples, articuladas pelos conectivos de conjunção, condicional e bicondicional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A proposição composta apresentada contém quatro proposições simples, e não três. São elas: “o veículo apresenta desgaste nos pneus”, “a sinalização traseira falha”, “a equipe determina a retenção” e “o condutor descumpre a ordem de parada”. Embora a identificação dos três conectivos (conjunção “e”, condicional “se... então” e bicondicional “se, e somente se”) esteja adequada, três conectivos ligam quatro proposições simples distintas.",
-  "pegadinha": "Acerta o nome de todos os conectivos para desviar a atenção da contagem errada de proposições simples, induzindo a confundir 3 conectivos com 3 proposições.",
-  "conhecimento": "Cada oração com sentido próprio separada por conectivos binários conta como uma proposição simples; três conectivos binários entre afirmações distintas ligam quatro proposições simples.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-04",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Tabelas-verdade dos conectivos",
-  "subassunto": "Relação entre conjunção, disjunção inclusiva e disjunção exclusiva",
-  "dificuldade": 5,
-  "raciocinio": "Descubra qual é a única linha da tabela-verdade em que a conjunção é verdadeira e aplique esses valores às duas disjunções.",
-  "enunciado": "Dadas duas proposições simples p e q, sempre que a conjunção entre elas assume valor lógico verdadeiro, a disjunção inclusiva entre p e q também é verdadeira, ao passo que a disjunção exclusiva entre p e q assume valor lógico falso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A conjunção (p e q) só é verdadeira em um único caso: quando p é verdadeira e q também é verdadeira. Com ambas verdadeiras, a disjunção inclusiva (p ou q) resulta em verdadeira, porque aceita que as duas ocorram juntas. Já a disjunção exclusiva (ou p, ou q) exige exatamente uma verdadeira e outra falsa, ficando falsa quando as duas são verdadeiras.",
-  "pegadinha": "Usa a expressão “sempre que” e contrapõe os dois tipos de disjunção para testar quem confunde a linha V e V da disjunção inclusiva com a da exclusiva.",
-  "conhecimento": "Quando duas proposições são simultaneamente verdadeiras, a conjunção e a disjunção inclusiva são verdadeiras, mas a disjunção exclusiva é falsa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-05",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Tabelas-verdade dos conectivos",
-  "subassunto": "Condicional e bicondicional com falsas e não comutatividade da condicional",
-  "dificuldade": 5,
-  "raciocinio": "Confira primeiro o resultado de F com F nos dois conectivos e depois teste inverter V → F para F → V.",
-  "enunciado": "Considere duas proposições simples p e q. Se ambas forem falsas, tanto a condicional p → q quanto a bicondicional p ↔ q assumirão valor lógico verdadeiro; porém, se p e q possuírem valores lógicos distintos, a troca de ordem entre antecedente e consequente manterá inalterado o valor lógico da condicional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte da afirmação está certa, porque tanto F → F quanto F ↔ F resultam em verdadeiro. O erro está na segunda parte: quando p e q têm valores diferentes, uma ordem gera V → F (falso) e a ordem trocada gera F → V (verdadeiro). Portanto, inverter antecedente e consequente muda o valor lógico da condicional.",
-  "pegadinha": "Traz um fato menos intuitivo e verdadeiro no início (F → F = V e F ↔ F = V) para fazer passar despercebido o erro sobre a comutatividade da condicional no final.",
-  "conhecimento": "A condicional é o único dos cinco conectivos usuais que não é comutativo: quando os valores lógicos são diferentes, trocar a ordem das proposições inverte o resultado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-06",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Tabelas-verdade compostas",
-  "subassunto": "Determinação de valores lógicos a partir de proposições falsas e avaliação com conectivos",
-  "dificuldade": 5,
-  "raciocinio": "Use o único caso de falsidade da condicional e da disjunção inclusiva para fixar p, q e r, depois substitua respeitando cada negação.",
-  "enunciado": "Considere que os símbolos ~, ∨, →, ↔ e ⊻ representem, respectivamente, a negação, a disjunção inclusiva, a condicional, a bicondicional e a disjunção exclusiva. Se a proposição (p → q) tem valor lógico falso e a proposição (q ∨ r) também tem valor lógico falso, então a proposição composta (p ↔ ~r) ⊻ (~q → r) tem valor lógico verdadeiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para (p → q) ser falsa, p precisa ser verdadeira e q precisa ser falsa. Para (q ∨ r) também ser falsa, tanto q quanto r precisam ser falsas, fechando p = V, q = F e r = F. Substituindo na fórmula final: ~r é V, logo (p ↔ ~r) equivale a (V ↔ V), que é V; já ~q é V, logo (~q → r) equivale a (V → F), que é F. Na disjunção exclusiva, um lado verdadeiro e outro falso (V ⊻ F) resultam em verdadeiro.",
-  "pegadinha": "Exige aplicar duas negações internas antes de avaliar a bicondicional e a condicional; qualquer descuido em ~q ou ~r inverte o resultado final da disjunção exclusiva.",
-  "conhecimento": "A condicional só é falsa em V → F e a disjunção inclusiva só é falsa em F ∨ F, permitindo determinar com precisão os valores das proposições simples.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-07",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Negação de proposições compostas",
-  "subassunto": "Negação da conjunção combinada com equivalência condicional",
-  "dificuldade": 5,
-  "raciocinio": "Negue primeiro a conjunção trocando “e” por “ou” e depois verifique se a condicional proposta equivale realmente a essa disjunção.",
-  "enunciado": "Considere a proposição P: “O condutor não excedeu o limite de velocidade e o etilômetro registrou resultado negativo”. A proposição “Se o condutor excedeu o limite de velocidade, então o etilômetro não registrou resultado negativo” corresponde à negação lógica de P.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Chamando de A “o condutor excedeu o limite de velocidade” e de B “o etilômetro registrou resultado negativo”, temos P = (~A ∧ B). Pela regra de negação da conjunção, ~P equivale a (A ∨ ~B), isto é, “o condutor excedeu o limite ou o etilômetro não registrou resultado negativo”. Ao transformar essa disjunção em condicional, seria preciso negar a primeira parte (~A → ~B), e não mantê-la como fez o enunciado (A → ~B). Basta testar A = F e B = V: P fica verdadeira, então ~P deveria ser falsa, mas A → ~B (F → F) dá verdadeira.",
-  "pegadinha": "Converte a disjunção (A ∨ ~B) em condicional sem negar o primeiro termo, explorando o esquecimento da troca de sinal na equivalência entre “ou” e “se... então”.",
-  "conhecimento": "A negação de (~A ∧ B) é (A ∨ ~B), cuja forma condicional equivalente é (~A → ~B) ou (B → A), nunca (A → ~B).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-08",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Negação da condicional",
-  "subassunto": "Manutenção do antecedente disjuntivo e negação do termo “nunca” no consequente",
-  "dificuldade": 5,
-  "raciocinio": "Na negação da condicional, mantenha toda a primeira parte igual, troque o conectivo por “e” e negue a segunda lembrando que o oposto de “nunca” não é “sempre”.",
-  "enunciado": "Dadas as proposições p: “A rodovia está interditada ou há neblina densa” e q: “O posto nunca suspende a fiscalização noturna”, a negação lógica da condicional p → q é corretamente expressa pela proposição “A rodovia está interditada ou há neblina densa, e o posto suspende a fiscalização noturna em algum momento”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Negar uma condicional (p → q) exige manter o antecedente p exatamente como está, usar o conectivo “e” e negar o consequente q, obtendo (p ∧ ~q). Assim, a parte “A rodovia está interditada ou há neblina densa” permanece inalterada, sem trocar “ou” por “e”. Já a negação de “nunca suspende” é “suspende em algum momento”, pois basta uma única suspensão para derrubar a ideia de que algo nunca acontece.",
-  "pegadinha": "Induz o candidato a negar também a disjunção dentro de p ou a achar que a negação de “nunca” deveria ser “sempre”.",
-  "conhecimento": "A negação da condicional p → q é p ∧ ~q, mantendo o antecedente intacto e negando “nunca” com “em algum momento” (ou “pelo menos uma vez”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-09",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Equivalências lógicas",
-  "subassunto": "Contrapositiva de condicional com conjunção no consequente e dupla negação",
-  "dificuldade": 5,
-  "raciocinio": "Inverta antecedente e consequente negando ambos os lados e aplique a negação da conjunção para trocar “e” por “ou”.",
-  "enunciado": "A proposição “Se o motorista não apresenta a licença obrigatória, então o veículo é retido e a carga fica apreendida” é logicamente equivalente à proposição “Se o veículo não é retido ou a carga não fica apreendida, então o motorista apresenta a licença obrigatória”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A proposição original tem a forma ~A → (B ∧ C), em que A é apresentar a licença, B é reter o veículo e C é apreender a carga. Pela equivalência da contrapositiva, invertemos a ordem e negamos os dois lados, obtendo ~(B ∧ C) → ~(~A). Aplicando a negação da conjunção no primeiro lado, ~(B ∧ C) vira (~B ∨ ~C), enquanto a dupla negação ~(~A) volta a ser A, exatamente como apresentado na segunda frase.",
-  "pegadinha": "Combina inversão da condicional, dupla negação e troca de “e” por “ou”, fazendo parecer estranho que o “e” original vire “ou” numa frase equivalente.",
-  "conhecimento": "Na contrapositiva de uma condicional cujo consequente é uma conjunção, a negação do consequente transforma o conectivo “e” em “ou”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-10",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Equivalências lógicas",
-  "subassunto": "Transformação da disjunção inclusiva em condicional e erro da recíproca",
-  "dificuldade": 5,
-  "raciocinio": "Converta cada condicional proposta em disjunção (negando a primeira parte e mantendo a segunda) e compare ambas com a frase original.",
-  "enunciado": "A proposição composta P: “A equipe reforça a barreira ou o desvio permanece bloqueado” é logicamente equivalente tanto à proposição “Se a equipe não reforça a barreira, então o desvio permanece bloqueado” quanto à proposição “Se o desvio permanece bloqueado, então a equipe não reforça a barreira”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Chamando de A “a equipe reforça a barreira” e de B “o desvio permanece bloqueado”, temos P = (A ∨ B). A primeira condicional (~A → B) equivale a (A ∨ B) e está correta. Contudo, a segunda condicional (B → ~A) equivale a (~B ∨ ~A), que fica falsa quando A e B são ambas verdadeiras, enquanto P permanece verdadeira. Para ser equivalente a P, a segunda condicional deveria ser (~B → A), ou seja, “se o desvio não permanece bloqueado, então a equipe reforça a barreira”.",
-  "pegadinha": "Apresenta uma primeira equivalência certa e uma segunda que só faria sentido se o “ou” inicial impedisse que os dois fatos acontecessem juntos.",
-  "conhecimento": "A disjunção inclusiva (A ∨ B) equivale a (~A → B) e a (~B → A), mas não equivale a (B → ~A), pois no “ou” inclusivo ambas as partes podem ser verdadeiras.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-11",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Valoração e dedução lógica",
-  "subassunto": "Conclusões a partir de condicional falsa com conjunção e disjunção",
-  "dificuldade": 5,
-  "raciocinio": "Como a condicional inteira é falsa, force o antecedente a ser verdadeiro e o consequente a ser falso, respeitando cada “não” no texto.",
-  "enunciado": "Sabendo-se que a proposição “Se o radar está calibrado e o relatório não foi arquivado, então a autuação é anulada ou o condutor não recebe pontuação” possui valor lógico falso, conclui-se corretamente que o relatório não foi arquivado, a autuação não é anulada e o condutor recebe pontuação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Uma condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Como o antecedente é uma conjunção verdadeira, suas duas partes são verdadeiras: o radar está calibrado e o relatório não foi arquivado. Como o consequente é uma disjunção inclusiva falsa, suas duas partes são falsas: “a autuação é anulada” é falsa (logo, não é anulada) e “o condutor não recebe pontuação” é falsa (logo, o condutor recebe pontuação). Todas as três conclusões do item são obrigatórias.",
-  "pegadinha": "Coloca negações tanto no antecedente quanto no consequente para confundir o sinal final de cada proposição simples.",
-  "conhecimento": "Quando (X ∧ Y) → (Z ∨ W) é falsa, necessariamente X e Y são verdadeiras e Z e W são falsas, invertendo o valor de qualquer parte que já contenha negação.",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_08: QuestaoCurso[] = [
  {
+  "id": "fx-rlm-20-11",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Coeficiente de variação",
+  "subassunto": "Efeito da soma de constante sobre o desvio padrão e o CV",
+  "dificuldade": 5,
+  "raciocinio": "Somar constante preserva o desvio padrão, mas aumenta a média e altera o coeficiente de variação (σ ÷ média).",
+  "enunciado": "Um conjunto de registros positivos apresenta média 20 e variância populacional 16. Caso se somem 20 unidades a cada elemento do conjunto, o desvio padrão e o coeficiente de variação permanecerão inalterados, equivalendo, respectivamente, a 4 e a 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma oscilação de R$ 4 num lanche de R$ 20 pesa muito no bolso, mas os mesmos R$ 4 numa compra de R$ 40 pesam bem menos em proporção. O espalhamento absoluto ficou igual, mas a variação relativa caiu.\nFórmula: σ = √(σ²) e CV = (σ ÷ média) × 100%, onde σ é o desvio padrão e CV é o coeficiente de variação (sem unidade, em %). Serve para comparar o desvio em relação ao tamanho da média.\nPasso 1: achar o desvio padrão inicial. σ = √16 = 4 (e CV inicial = 4 ÷ 20 = 0,20 = 20%).\nPasso 2: somar 20 a todos os elementos. O desvio padrão continua 4, mas a média sobe: 20 + 20 = 40.\nPasso 3: recalcular o coeficiente de variação. CV = (4 ÷ 40) × 100% = 0,10 × 100% = 10%.\nConclusão: o desvio padrão segue em 4, mas o CV cai para 10%, e não 20%. O erro vem de esquecer que somar uma constante aumenta a média e altera a razão σ ÷ média.\nRegra rápida: somar constante positiva não muda o desvio padrão, mas aumenta a média e reduz o coeficiente de variação.",
+  "pegadinha": "Estender ao coeficiente de variação a invariância por translação que vale para a variância e para o desvio padrão.",
+  "conhecimento": "O coeficiente de variação é a razão adimensional entre desvio padrão e média; ao somar constante positiva, a média cresce e o CV diminui.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-20-12",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância e regularidade",
+  "subassunto": "Comparação entre amplitude total e variância em conjuntos de mesma média",
+  "dificuldade": 5,
+  "raciocinio": "Calcular média, amplitude total e variância populacional de ambos os conjuntos sem presumir que maior amplitude implica maior variância.",
+  "enunciado": "Em cinco dias, o posto A registrou 5, 10, 10, 10 e 15 abordagens, e o posto B registrou 6, 6, 10, 14 e 14. Embora apresente maior amplitude total, o posto A possui menor variância populacional, sendo mais regular que o posto B sob esse critério.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dois jogadores de dardos com a mesma média no alvo: um acerta quase sempre no centro e desvia um pouco em dois lances; o outro espalha quase todos os lances longe do centro, mesmo sem ir tão ao extremo.\nFórmula: A = Xmáx − Xmín e σ² = soma de (xi − média)² ÷ n, onde A é a amplitude e σ² é a variância populacional. Servem para comparar alcance extremo e regularidade de todos os dados juntos.\nPasso 1: achar médias e amplitudes. Média A = 50 ÷ 5 = 10 e A = 15 − 5 = 10. Média B = 50 ÷ 5 = 10 e A = 14 − 6 = 8.\nPasso 2: calcular a variância de A. [(−5)² + 0² + 0² + 0² + 5²] ÷ 5 = (25 + 25) ÷ 5 = 50 ÷ 5 = 10.\nPasso 3: calcular a variância de B. [(−4)² + (−4)² + 0² + 4² + 4²] ÷ 5 = (16 + 16 + 16 + 16) ÷ 5 = 64 ÷ 5 = 12,8.\nConclusão: A tem amplitude maior (10 > 8), mas variância menor (10 < 12,8), sendo mais regular por esse critério, confirmando a afirmação.\nRegra rápida: maior amplitude não garante maior variância, pois a amplitude só olha os extremos e a variância considera todos os dados.",
+  "pegadinha": "Achar que maior amplitude total obriga o conjunto a ter maior variância, deixando de calcular os desvios de todos os elementos.",
+  "conhecimento": "Entre conjuntos de mesma média, o de menor variância é o mais regular, mesmo que apresente maior amplitude total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-01",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Estatística descritiva e inferencial",
+  "subassunto": "Censo e campo da estatística descritiva",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é coleta, organização e descrição (descritiva) do que é análise e interpretação para generalizar (inferencial).",
+  "enunciado": "Ao coletar e organizar registros de sinistros de toda a frota nacional para descrever seus padrões, realiza-se um censo no âmbito da estatística inferencial, prescindindo-se de amostragem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em um álbum de fotos de uma viagem: juntar, separar por data e legendar cada foto é apenas descrever o que aconteceu, sem tirar conclusões sobre outras viagens.\nRegra: A estatística descritiva cuida da coleta, organização e descrição dos dados; a estatística inferencial cuida da análise e interpretação para ir além dos dados observados. Já o censo coleta dados de toda a população, dispensando amostra.\nConclusão: A primeira parte acerta ao chamar o levantamento de toda a frota de censo, sem precisar de amostra, mas erra ao classificar a coleta, organização e descrição como estatística inferencial — isso pertence à estatística descritiva.\nRegra rápida: Coletar, organizar e descrever é descritiva; analisar e interpretar para concluir além dos dados é inferencial.",
+  "pegadinha": "Misturar uma afirmação correta sobre censo com a troca de estatística descritiva por estatística inferencial.",
+  "conhecimento": "Coleta, organização e descrição de dados integram a estatística descritiva, e o levantamento de toda a população caracteriza o censo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-02",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "População e amostra",
+  "subassunto": "Parâmetro populacional e estimador amostral",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se a medida foi calculada sobre a população inteira (parâmetro) ou sobre uma fração dela (estimador).",
+  "enunciado": "Na avaliação do tempo médio de resposta de todas as equipes rodoviárias do País, a média obtida a partir de 120 atendimentos selecionados constitui um estimador que apenas aproxima o parâmetro populacional desconhecido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine provar uma colher de sopa de uma panela grande para julgar o sal: a colher é a amostra, o gosto da colher é uma estimativa, e o tempero real da panela inteira só seria sabido provando tudo.\nRegra: O valor verdadeiro calculado sobre todos os elementos da população chama-se parâmetro populacional. Como quase sempre não se mede a população inteira, calcula-se o valor em uma fração dela (amostra), obtendo-se um estimador.\nConclusão: Os 120 atendimentos formam uma amostra de todas as equipes do País. A média deles é um estimador, que serve para aproximar o parâmetro populacional real, mas não o revela com exatidão absoluta.\nRegra rápida: População gera parâmetro (real e desconhecido); amostra gera estimador (aproximação).",
+  "pegadinha": "Usar a palavra “apenas” em um item correto para induzir o candidato a desconfiar da restrição.",
+  "conhecimento": "Medidas obtidas em amostra são estimadores que aproximam o parâmetro populacional desconhecido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-03",
+  "materia": "rlm",
+  "aula": "rlm-19",
+  "topico": "Histograma",
+  "subassunto": "Área, altura e densidade de frequência em classes de amplitudes desiguais",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que no histograma a área acompanha a frequência e a altura acompanha a densidade de frequência.",
+  "enunciado": "Em um histograma com classes de amplitudes distintas, a altura de cada retângulo coincide sempre com a frequência absoluta da classe, mantendo-se a área proporcional à densidade de frequência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas prateleiras de larguras diferentes cheias de livros iguais: se uma prateleira tem o dobro da largura e guarda a mesma quantidade de livros, a pilha nela precisa ficar com metade da altura.\nRegra: No histograma, a área de cada retângulo representa a frequência (absoluta ou relativa). A altura é a densidade de frequência (frequência ÷ amplitude). Só quando todas as classes têm a mesma largura é que a altura coincide com a frequência.\nConclusão: O item inverte os papéis ao afirmar que, com amplitudes diferentes, a altura iguala a frequência absoluta e a área segue a densidade. Na verdade, a área acompanha a frequência, e a altura acompanha a densidade.\nRegra rápida: No histograma, área = frequência e altura = densidade; altura só vira frequência quando as bases são iguais.",
+  "pegadinha": "Inverter os papéis de área e altura no histograma quando as classes possuem amplitudes diferentes.",
+  "conhecimento": "Em histogramas, a área do retângulo é proporcional à frequência da classe, e a altura equivale à frequência apenas quando todas as classes têm a mesma amplitude.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-04",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Propriedades da média aritmética",
+  "subassunto": "Soma algébrica nula dos desvios em relação à média",
+  "dificuldade": 5,
+  "raciocinio": "Somar os desvios conhecidos e encontrar o valor que zera a soma total para aplicá-lo sobre a média.",
+  "enunciado": "Em cinco turnos de fiscalização com média de 28 autuações por turno, se os desvios em relação à média nos quatro primeiros turnos foram +6, −4, +3 e −7, o quinto turno registrou exatamente 30 autuações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: A média funciona como uma gangorra em equilíbrio: tudo o que passa da média de um lado precisa faltar do outro na mesma medida para o saldo final dar zero.\nFórmula: Soma dos desvios = 0, sendo cada desvio d = x − M (valor do turno menos a média M, em autuações). Serve aqui porque conhecemos quatro desvios e falta descobrir o quinto.\nPasso 1: somar os quatro desvios já conhecidos. (+6) + (−4) + (+3) + (−7) = −2 autuações.\nPasso 2: achar o quinto desvio para zerar o saldo. −2 + d = 0, logo d = +2 autuações.\nPasso 3: somar esse desvio à média para obter o valor do quinto turno. 28 + 2 = 30 autuações.\nConclusão: O cálculo confirma exatamente 30 autuações no quinto turno, igual ao afirmado no item.\nRegra rápida: A soma dos desvios em relação à média é sempre zero; quem falta no saldo entra com sinal trocado.",
+  "pegadinha": "Esquecer de inverter o sinal do saldo dos quatro desvios e subtrair 2 de 28, chegando a 26.",
+  "conhecimento": "A soma algébrica dos desvios de todos os valores em relação à média aritmética é sempre igual a zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-05",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Medidas de dispersão",
+  "subassunto": "Amplitude total em dados agrupados por classes",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair o limite inferior da primeira classe do limite superior da última classe, sem usar pontos médios.",
+  "enunciado": "Em uma tabela de velocidades distribuídas nas classes 60 ⊢ 70 (8 veículos), 70 ⊢ 80 (15 veículos), 80 ⊢ 90 (11 veículos) e 90 ⊢ 100 km/h (6 veículos), a amplitude total dessa distribuição é igual a 30 km/h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa régua que vai do começo da primeira faixa até o fim da última faixa: a distância total entre as pontas não é medida pelo meio das pontas, mas sim de uma extremidade à outra.\nFórmula: A = Lsup − Linf, onde Lsup é o limite superior da última classe e Linf é o limite inferior da primeira classe, ambos em km/h. Serve para medir a extensão total dos dados agrupados em classes.\nPasso 1: identificar o limite inferior da primeira classe (60 ⊢ 70). Linf = 60 km/h.\nPasso 2: identificar o limite superior da última classe (90 ⊢ 100). Lsup = 100 km/h.\nPasso 3: subtrair o menor limite do maior. A = 100 − 60 = 40 km/h.\nConclusão: A amplitude total é 40 km/h, e não 30 km/h. O valor 30 km/h nasce do descuido de subtrair os pontos médios das classes extremas (95 − 65 = 30), método usado na média, mas não na amplitude total.\nRegra rápida: Em dados em classes, a amplitude total vai do limite inferior da 1ª classe ao limite superior da última.",
+  "pegadinha": "Subtrair os pontos médios das classes extremas (95 − 65 = 30) em vez de usar os limites extremos (100 − 60 = 40).",
+  "conhecimento": "Para dados agrupados em classes, a amplitude total é a diferença entre o limite superior da última classe e o limite inferior da primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-06",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Medidas de dispersão",
+  "subassunto": "Maior desvio absoluto e desvio absoluto médio em dados brutos",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a média, obter o módulo de cada distância até ela, conferir o maior desvio e tirar a média dos módulos.",
+  "enunciado": "Considere os tempos de atendimento, em minutos, de cinco ocorrências rodoviárias: 12, 16, 18, 22 e 32. Nessa série, o maior desvio absoluto é de 12 minutos e o desvio absoluto médio equivale a 5,6 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine cinco colegas combinando de chegar às 20h em um posto: para medir o atraso ou adiantamento médio, somamos o tempo de erro de cada um sempre como número positivo, sem deixar atraso anular adiantamento.\nFórmula: Dm = soma de |x − M| ÷ n, onde x é cada tempo, M é a média (em minutos) e n é a quantidade de dados. O módulo | | garante que desvios negativos virem positivos.\nPasso 1: calcular a média dos cinco tempos. (12 + 16 + 18 + 22 + 32) ÷ 5 = 100 ÷ 5 = 20 minutos.\nPasso 2: calcular o desvio absoluto de cada dado em relação a 20. |12 − 20| = 8; |16 − 20| = 4; |18 − 20| = 2; |22 − 20| = 2; |32 − 20| = 12. O maior deles é 12 minutos.\nPasso 3: tirar a média dos cinco desvios absolutos. (8 + 4 + 2 + 2 + 12) ÷ 5 = 28 ÷ 5 = 5,6 minutos.\nConclusão: Tanto o maior desvio absoluto (12 minutos) quanto o desvio absoluto médio (5,6 minutos) coincidem exatamente com os valores do item.\nRegra rápida: No desvio absoluto médio, ache a média, transforme cada distância em positiva e divida a soma pelo total de dados.",
+  "pegadinha": "Dividir a soma dos módulos por n − 1 ou somar os desvios com sinal, zerando o numerador.",
+  "conhecimento": "O desvio absoluto é |x − M| e o desvio absoluto médio é a média aritmética de todos os desvios absolutos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-07",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Medidas de dispersão",
+  "subassunto": "Desvio absoluto médio em dados agrupados por valor",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a média ponderada pelas frequências e ponderar também cada desvio absoluto pela respectiva frequência.",
+  "enunciado": "Em uma operação com 20 veículos autuados, 5 registraram 1 infração, 10 registraram 2 infrações e 5 registraram 5 infrações. Nessa distribuição, o desvio absoluto médio do número de infrações por veículo é igual a 1,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se dez caixas têm pequeno erro de peso e cinco têm erro grande, não dá para dar o mesmo voto a cada tipo de caixa: a quantidade de caixas funciona como peso na média dos erros.\nFórmula: Dm = soma de (|x − M| × f) ÷ n, onde x é o número de infrações, M é a média, f é a frequência de veículos e n é o total de veículos. Serve porque os dados estão agrupados por valor.\nPasso 1: calcular a média ponderada. (1 × 5 + 2 × 10 + 5 × 5) ÷ 20 = (5 + 20 + 25) ÷ 20 = 50 ÷ 20 = 2,5 infrações.\nPasso 2: calcular cada desvio absoluto e multiplicar pela frequência. |1 − 2,5| × 5 = 7,5; |2 − 2,5| × 10 = 5; |5 − 2,5| × 5 = 12,5.\nPasso 3: somar os produtos e dividir pelo total de veículos. (7,5 + 5 + 12,5) ÷ 20 = 25 ÷ 20 = 1,25.\nConclusão: O desvio absoluto médio é 1,25, e não 1,5. O valor 1,5 aparece quando se ignora a frequência e se faz a média simples dos três desvios (1,5 + 0,5 + 2,5) ÷ 3.\nRegra rápida: Em tabela de frequências, o desvio absoluto médio usa cada frequência como peso e divide pelo total de elementos.",
+  "pegadinha": "Fazer a média simples dos três desvios distintos (1,5 + 0,5 + 2,5) ÷ 3 = 1,5 em vez de ponderá-los pelas frequências.",
+  "conhecimento": "Para dados agrupados por valor, o desvio absoluto médio é a média ponderada dos desvios absolutos usando as frequências como pesos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-08",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Variância amostral",
+  "subassunto": "Cálculo da variância com divisor n − 1",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que os dados formam uma amostra e dividir a soma dos quadrados dos desvios por n − 1, nunca por n.",
+  "enunciado": "De um levantamento maior de patrulhamento, retirou-se uma amostra de cinco trechos com extensões, em quilômetros, iguais a 10, 12, 14, 18 e 26. A variância amostral dessas extensões é igual a 32 km².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em medir a folga de cinco peças sorteadas de um lote enorme: como usamos apenas uma pequena amostra, dividir por um número um pouco menor (n − 1) evita subestimar o espalhamento real do lote.\nFórmula: s² = soma de (x − M)² ÷ (n − 1), onde x é cada extensão em km, M é a média em km e n é o tamanho da amostra. A unidade da variância é km². Serve porque os dados formam uma amostra.\nPasso 1: achar a média. (10 + 12 + 14 + 18 + 26) ÷ 5 = 80 ÷ 5 = 16 km.\nPasso 2: calcular e elevar ao quadrado cada desvio. (−6)² = 36; (−4)² = 16; (−2)² = 4; 2² = 4; 10² = 100.\nPasso 3: somar os quadrados e dividir por n − 1 = 4. (36 + 16 + 4 + 4 + 100) ÷ 4 = 160 ÷ 4 = 40 km².\nConclusão: A variância amostral é 40 km², e não 32 km². O valor 32 km² vem do descuido de dividir 160 por n = 5, aplicando a fórmula populacional em uma amostra.\nRegra rápida: Variância populacional divide por n; variância amostral sempre divide por n − 1.",
+  "pegadinha": "Dividir a soma dos quadrados dos desvios por n = 5 em vez de n − 1 = 4, obtendo a variância populacional (32 km²).",
+  "conhecimento": "A variância amostral é obtida dividindo a soma dos quadrados dos desvios em relação à média por n − 1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-09",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Desvio-padrão amostral",
+  "subassunto": "Unidade de medida da variância e cálculo do desvio-padrão amostral",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que a variância fica na unidade ao quadrado e extrair a raiz quadrada da variância amostral (divisor n − 1).",
+  "enunciado": "Em uma amostra aleatória de cinco apreensões com massas de 15 kg, 17 kg, 21 kg, 22 kg e 25 kg, a variância amostral expressa-se em kg² e o desvio-padrão amostral é igual a 4 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em pesar cinco sacos sorteados de uma carga: ao elevar cada diferença de peso ao quadrado, a unidade vira quilo ao quadrado (kg²); ao tirar a raiz no final, voltamos para quilos (kg).\nFórmula: s² = soma de (x − M)² ÷ (n − 1) e s = √s², onde x é cada massa em kg, M é a média em kg e n = 5 é o tamanho da amostra. Usamos n − 1 por se tratar de amostra.\nPasso 1: calcular a média. (15 + 17 + 21 + 22 + 25) ÷ 5 = 100 ÷ 5 = 20 kg.\nPasso 2: calcular os desvios e elevá-los ao quadrado. (−5)² = 25; (−3)² = 9; 1² = 1; 2² = 4; 5² = 25.\nPasso 3: dividir a soma por n − 1 = 4 para achar a variância amostral. (25 + 9 + 1 + 4 + 25) ÷ 4 = 64 ÷ 4 = 16 kg².\nPasso 4: extrair a raiz quadrada para obter o desvio-padrão amostral. √16 = 4 kg.\nConclusão: A variância amostral fica em kg² (16 kg²) e o desvio-padrão amostral vale exatamente 4 kg, como afirma o item.\nRegra rápida: A variância tem unidade ao quadrado; o desvio-padrão volta à unidade original após a raiz quadrada.",
+  "pegadinha": "Usar o divisor populacional n = 5 e achar √12,8 ≈ 3,58 kg, marcando o item como errado.",
+  "conhecimento": "A variância tem como unidade o quadrado da unidade das observações, e o desvio-padrão amostral é a raiz quadrada da variância amostral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-10",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Propriedades da dispersão",
+  "subassunto": "Efeito de multiplicação e soma de constante no desvio-padrão e na variância",
+  "dificuldade": 5,
+  "raciocinio": "Ignorar a constante somada nas medidas de dispersão, multiplicar o desvio-padrão por k e a variância por k².",
+  "enunciado": "Em uma série de tarifas cujo desvio-padrão é de R$ 40,00, caso cada valor sofra reajuste de 50% e posterior acréscimo fixo de R$ 20,00, o novo desvio-padrão será de R$ 60,00 e a nova variância passará a 2.400 reais².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em degraus de uma escada: levantar a escada inteira em 20 cm não muda a distância entre um degrau e outro, mas esticar a escada em 50% aumenta o espaço entre os degraus na mesma proporção.\nFórmula: Ao aplicar y = k × x + b, o novo desvio-padrão é DPnovo = k × DP e a nova variância é Vnovo = k² × V (com DP em reais e V em reais²). O termo fixo b não altera nenhuma medida de dispersão.\nPasso 1: achar a variância original elevando o desvio-padrão ao quadrado. 40² = 1.600 reais².\nPasso 2: calcular o novo desvio-padrão multiplicando por 1,5 (reajuste de 50%) e ignorando o +20. 40 × 1,5 = R$ 60,00.\nPasso 3: calcular a nova variância multiplicando por 1,5² = 2,25. 1.600 × 2,25 = 3.600 reais² (ou 60² = 3.600).\nConclusão: O novo desvio-padrão é mesmo R$ 60,00, mas a nova variância é 3.600 reais², e não 2.400 reais². O valor 2.400 surge do descuido de multiplicar a variância por 1,5 em vez de 1,5².\nRegra rápida: Somar constante não muda dispersão; multiplicar por k multiplica o desvio-padrão por k e a variância por k².",
+  "pegadinha": "Acertar o novo desvio-padrão (R$ 60,00) e errar a nova variância no final ao multiplicar por k = 1,5 em vez de k² = 2,25.",
+  "conhecimento": "Ao transformar todos os dados por k × x + b, o desvio-padrão multiplica-se por k e a variância multiplica-se por k², sem efeito de b.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-11",
+  "materia": "rlm",
+  "aula": "rlm-23",
+  "topico": "Coeficiente de variação",
+  "subassunto": "Efeito de reajuste percentual seguido de abono fixo na homogeneidade",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar reajuste e abono à média, mas só o reajuste ao desvio-padrão, recalculando CV = DP ÷ M.",
+  "enunciado": "Se um grupo de servidores tem remuneração média de R$ 5.000,00 e desvio-padrão de R$ 1.000,00, um reajuste geral de 20% seguido de abono fixo de R$ 1.500,00 reduz o coeficiente de variação para 16%, tornando a distribuição mais homogênea.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas pessoas que ganham R$ 100 e R$ 200 (uma ganha o dobro da outra). Se ambas receberem mais R$ 1.000 fixos, passam para R$ 1.100 e R$ 1.200: a diferença relativa entre elas diminui.\nFórmula: CV = DP ÷ M, onde DP é o desvio-padrão e M é a média, ambos em reais. O CV não tem unidade e costuma vir em porcentagem; quanto menor ele é, mais homogêneo é o grupo.\nPasso 1: calcular o CV inicial. 1.000 ÷ 5.000 = 0,20 = 20%.\nPasso 2: calcular a nova média (sofre reajuste e abono). 5.000 × 1,2 + 1.500 = 6.000 + 1.500 = R$ 7.500,00.\nPasso 3: calcular o novo desvio-padrão (só sofre o reajuste, nunca o abono fixo). 1.000 × 1,2 = R$ 1.200,00.\nPasso 4: calcular o novo CV. 1.200 ÷ 7.500 = 0,16 = 16%.\nConclusão: O CV cai de 20% para 16%, o que realmente indica maior homogeneidade, confirmando o item.\nRegra rápida: Somar valor fixo aumenta a média sem mexer no desvio-padrão, reduzindo o CV e aumentando a homogeneidade.",
+  "pegadinha": "Supor que um reajuste igual para todos mantém o coeficiente de variação constante, ignorando que o abono fixo altera só a média.",
+  "conhecimento": "Um acréscimo fixo positivo eleva a média sem alterar o desvio-padrão, diminuindo o coeficiente de variação e aumentando a homogeneidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-21-12",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda e mediana",
+  "subassunto": "Conjunto amodal com repetições iguais e mediana de lista par",
+  "dificuldade": 5,
+  "raciocinio": "Ordenar o conjunto para achar a mediana e verificar se algum valor tem frequência maior que os demais.",
+  "enunciado": "No conjunto formado pelas oito medições 14, 22, 10, 18, 22, 10, 14 e 18, a mediana equivale a 16 e o conjunto não possui moda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em uma eleição onde todos os quatro candidatos empatam com exatos 2 votos cada, ninguém vence: não existe favorito. Com a moda acontece o mesmo quando todos os valores se repetem igualmente.\nFórmula: Mediana em lista par = média dos dois termos centrais após ordenar (posições n ÷ 2 e n ÷ 2 + 1). Moda = valor com frequência estritamente maior que a dos outros.\nPasso 1: colocar os 8 dados em ordem crescente. 10, 10, 14, 14, 18, 18, 22, 22.\nPasso 2: achar as posições centrais (8 ÷ 2 = 4ª e 5ª) e calcular a média delas. (14 + 18) ÷ 2 = 32 ÷ 2 = 16.\nPasso 3: contar a frequência de cada valor. 10, 14, 18 e 22 aparecem 2 vezes cada, todos empatados; portanto, não existe moda.\nConclusão: A mediana é realmente 16 e o conjunto é amodal, confirmando integralmente o item.\nRegra rápida: Para existir moda, algum valor precisa se destacar dos demais; empate geral significa ausência de moda.",
+  "pegadinha": "Achar que o conjunto tem quatro modas porque todos os valores se repetem duas vezes, ou esquecer de ordenar antes da mediana.",
+  "conhecimento": "Quando todos os elementos distintos de um conjunto têm exatamente a mesma frequência, o conjunto não possui moda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Definição, adimensionalidade e escala de ampliação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se desenho e real na mesma unidade anulam a dimensão e se razão maior que 1 caracteriza ampliação.",
+  "enunciado": "A escala numérica constitui razão adimensional entre a medida representada e a correspondente medida real; assim, a leitura de uma escala de 25:1 independe da unidade adotada, desde que idêntica nos dois termos, e representa sempre uma ampliação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa receita de suco que pede 25 partes de água para 1 de polpa. A proporção funciona igual usando copo, xícara ou jarra, desde que a mesma medida sirva para os dois lados.\nRegra: Escala = medida no desenho ÷ medida real, sempre na mesma unidade. Como a unidade de cima cancela a de baixo, o resultado é um número puro (sem unidade). Quando essa razão é maior que 1, como 25 ÷ 1 = 25, o desenho é maior que o objeto real, logo há ampliação.\nConclusão: A afirmação acerta nos dois pontos: a leitura de 25:1 vale em qualquer unidade idêntica nos dois termos e indica sempre ampliação.\nRegra rápida: Mesma unidade nos dois termos cancela a unidade; razão maior que 1 é ampliação, menor que 1 é redução.",
+  "pegadinha": "Desconfiar do termo “sempre” ou achar que a escala exige obrigatoriamente centímetros.",
+  "conhecimento": "A escala é razão adimensional (desenho ÷ real na mesma unidade) e razão maior que 1 representa sempre ampliação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Comparação entre escalas e efeito no tamanho desenhado",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as escalas como frações (1 ÷ N) e lembrar que escala maior produz desenho maior, não menor.",
+  "enunciado": "Dois mapas retratam o mesmo trecho de rodovia federal: o primeiro na escala 1:50.000 e o segundo na escala 1:250.000. O primeiro possui escala maior, mas o trecho aparece nele com comprimento cinco vezes menor do que no segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense no zoom da câmera do celular. Quando você afasta menos a imagem, o número da redução é menor e o objeto aparece bem maior na tela.\nFórmula: Escala = DM ÷ DR, onde DM é a distância no mapa e DR é a distância real, na mesma unidade. Logo, DM = Escala × DR, mostrando que desenho e escala crescem juntos.\nPasso 1: comparar as duas escalas em fração. 1 ÷ 50.000 = 0,00002 e 1 ÷ 250.000 = 0,000004, então 1:50.000 é maior.\nPasso 2: dividir uma escala pela outra. (1 ÷ 50.000) ÷ (1 ÷ 250.000) = 250.000 ÷ 50.000 = 5.\nPasso 3: aplicar ao tamanho no mapa. Como a primeira escala é 5 vezes maior, o trecho aparece 5 vezes maior no primeiro mapa.\nConclusão: O primeiro mapa tem mesmo escala maior, mas o trecho fica 5 vezes maior nele, não menor. O erro surge ao olhar só o denominador grande e achar que o desenho acompanha esse número.\nRegra rápida: Menor denominador significa escala maior e desenho maior.",
+  "pegadinha": "Acertar que 1:50.000 é escala maior, mas inverter o efeito no comprimento representado no papel.",
+  "conhecimento": "Entre duas escalas de redução, a de menor denominador é a maior escala e gera representações maiores do mesmo objeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da medida no desenho com conversão de hm para dm",
+  "dificuldade": 5,
+  "raciocinio": "Converter hectômetros para decímetros (× 1.000) antes de dividir pelo denominador da escala.",
+  "enunciado": "Na planta de um pátio de fiscalização desenhada na escala 1:15.000, uma pista reta cujo comprimento real mede 36 hm deverá ser representada por um segmento exatamente igual a 2,4 dm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine encolher uma pista de caminhada para caber numa folha de papel. Antes de dividir pelo fator de redução, os dois tamanhos precisam falar a mesma língua de medida.\nFórmula: DM = DR ÷ N, onde DM é a medida no desenho, DR é a medida real e N é o número da escala 1:N, mantendo a mesma unidade. Ela serve porque o desenho é N vezes menor que o real.\nPasso 1: converter 36 hm para decímetros. De hm para dm descem 3 casas (hm → dam → m → dm), então 36 × 1.000 = 36.000 dm.\nPasso 2: dividir a medida real pelo fator da escala. 36.000 ÷ 15.000 = 2,4 dm.\nConclusão: A pista real de 36 hm corresponde exatamente a 2,4 dm na planta, confirmando o que o item afirmou.\nRegra rápida: Converta primeiro para a unidade pedida na resposta e depois divida pelo denominador da escala.",
+  "pegadinha": "Errar o número de casas entre hm e dm ou confundir 24 cm com 24 dm.",
+  "conhecimento": "Para achar a distância na planta, converte-se a medida real para a unidade desejada e divide-se pelo fator de redução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da medida no mapa com soma de trechos e unidade final em mm",
+  "dificuldade": 5,
+  "raciocinio": "Somar os trechos na mesma unidade, converter para milímetros e dividir pelo fator da escala.",
+  "enunciado": "Uma rodovia federal possui um trecho retilíneo composto por dois segmentos contínuos, um de 42 km e outro de 18.000 m. Em um mapa na escala 1:200.000, a representação integral desse trecho mede 30 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Juntar dois pedaços de corda medidos em réguas diferentes exige passar os dois para a mesma unidade antes de encolher o total no papel.\nFórmula: DM = DR ÷ N, onde DM é a distância no mapa, DR é a distância real e N é o fator da escala 1:N, todos na mesma unidade. Serve para descobrir quanto a estrada mede no mapa.\nPasso 1: passar o segundo segmento para quilômetros. 18.000 m ÷ 1.000 = 18 km.\nPasso 2: somar os dois segmentos. 42 km + 18 km = 60 km.\nPasso 3: converter 60 km para milímetros (1 km = 1.000.000 mm). 60 × 1.000.000 = 60.000.000 mm.\nPasso 4: dividir pelo fator da escala. 60.000.000 ÷ 200.000 = 300 mm (ou 30 cm).\nConclusão: O desenho mede 300 mm, não 30 mm. O valor 30 mm aparece quando se acha 30 cm e se confunde a unidade final com milímetros, ou se perde um zero ao converter km.\nRegra rápida: 1 km vale 100.000 cm ou 1.000.000 mm; confira a unidade final antes de julgar.",
+  "pegadinha": "Encontrar 30 cm e não notar que o enunciado trocou a unidade para 30 mm.",
+  "conhecimento": "A distância no mapa exige unificar as medidas reais e conferir a conversão exata até a unidade indicada no item.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da distância real a partir de segmentos em mm e cm",
+  "dificuldade": 5,
+  "raciocinio": "Passar 85 mm para cm, somar com 4 cm, multiplicar pelo fator da escala e converter de cm para km.",
+  "enunciado": "Em uma carta rodoviária na escala 1:400.000, o segmento que liga o posto A ao posto B mede 85 mm e o segmento que liga o posto B ao posto C mede 4 cm. A distância real total do percurso de A até C, passando por B, é igual a 50 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Somar moedas de centavos com notas de real só dá certo depois de colocar tudo em reais. No mapa acontece o mesmo antes de multiplicar pela escala.\nFórmula: DR = DM × N, onde DR é a distância real, DM é a medida no mapa e N é o denominador da escala 1:N, na mesma unidade. Ela desfaz a redução do mapa para recuperar o tamanho real.\nPasso 1: converter 85 mm para centímetros. 85 ÷ 10 = 8,5 cm.\nPasso 2: somar os dois segmentos no mapa. 8,5 cm + 4 cm = 12,5 cm.\nPasso 3: multiplicar pelo fator da escala. 12,5 × 400.000 = 5.000.000 cm.\nPasso 4: passar de centímetros para quilômetros (dividir por 100.000). 5.000.000 ÷ 100.000 = 50 km.\nConclusão: O percurso total soma 50 km na realidade, confirmando o que afirmou o item.\nRegra rápida: Unifique as medidas do mapa primeiro, multiplique pelo fator da escala e corte 5 zeros para virar km.",
+  "pegadinha": "Somar 85 com 4 sem converter milímetros em centímetros ou errar a passagem de cm para km.",
+  "conhecimento": "A distância real é obtida multiplicando a medida total no mapa, numa única unidade, pelo denominador da escala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Determinação de escala de redução com unidades diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1,8 km para centímetros (180.000 cm) e dividir 180.000 por 4,5 sem esquecer a vírgula.",
+  "enunciado": "Se uma ponte rodoviária com extensão real de 1,8 km for representada em uma planta técnica por um segmento de 4,5 cm, o projeto terá sido elaborado em uma escala de redução igual a 1:4.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Para descobrir quantas vezes uma miniatura é menor que uma ponte de verdade, as duas medidas precisam estar na mesma régua; um zero esquecido muda o tamanho dez vezes.\nFórmula: E = DM ÷ DR, onde E é a escala, DM é a medida na planta e DR é a medida real, ambas em centímetros. Serve para achar a razão exata de redução do desenho.\nPasso 1: converter 1,8 km para centímetros (multiplicar por 100.000). 1,8 × 100.000 = 180.000 cm.\nPasso 2: montar a fração da escala. E = 4,5 ÷ 180.000.\nPasso 3: simplificar dividindo cima e baixo por 4,5. 4,5 ÷ 4,5 = 1 e 180.000 ÷ 4,5 = 40.000, resultando em 1:40.000.\nConclusão: A escala é de redução, mas vale 1:40.000 e não 1:4.000. O valor 1:4.000 surge ao esquecer a vírgula de 4,5 (fazendo 180.000 ÷ 45) ou usar 10.000 cm por km.\nRegra rápida: Para achar 1:N, passe tudo para cm e divida o valor real pelo valor do desenho.",
+  "pegadinha": "Desprezar a vírgula de 4,5 ao dividir 180.000 por 45, ou converter 1 km como 10.000 cm.",
+  "conhecimento": "Para determinar a escala 1:N, convertem-se desenho e realidade à mesma unidade e divide-se a medida real pela desenhada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Determinação de escala de ampliação com conversão de dm para mm",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1,2 dm para milímetros (120 mm) e calcular desenho ÷ real para verificar se resulta em 30:1.",
+  "enunciado": "No manual técnico de um equipamento de fiscalização, um pino metálico de 4 mm de comprimento real é desenhado com 1,2 dm. Essa representação adota uma escala de ampliação igual a 30:1.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando se usa uma lupa para observar uma peça minúscula, a imagem aparece várias vezes maior que o objeto real. A escala mede exatamente quantas vezes ela cresceu.\nFórmula: E = DM ÷ DR, onde DM é a medida no desenho e DR é a medida real, na mesma unidade. Quando o numerador supera o denominador, a razão fica na forma N:1 e indica ampliação.\nPasso 1: converter 1,2 dm para milímetros. De dm para mm descem 2 casas (dm → cm → mm), então 1,2 × 100 = 120 mm.\nPasso 2: dividir a medida desenhada pela real. 120 ÷ 4 = 30, o que dá a razão 30:1.\nConclusão: Como 30 é maior que 1, trata-se de escala de ampliação 30:1, confirmando o enunciado.\nRegra rápida: Na escala, o desenho vem sempre primeiro; se o primeiro número for maior, é ampliação.",
+  "pegadinha": "Inverter a razão para 1:30 por hábito de mapas ou errar a conversão de decímetro para milímetro.",
+  "conhecimento": "Quando a medida no desenho supera a medida real, a razão desenho ÷ real é maior que 1 e define escala de ampliação N:1.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Cálculo da medida real em escala de ampliação",
+  "dificuldade": 5,
+  "raciocinio": "Converter 6 cm para milímetros (60 mm) e dividir por 40, pois em escala de ampliação o real é menor que o desenho.",
+  "enunciado": "Em um desenho técnico na escala 40:1, uma peça de sensor aparece com 6 cm de comprimento. Essa representação configura ampliação e indica que o comprimento real da peça é igual a 15 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se um cartaz mostra a foto de um botão ampliada 40 vezes, para saber o tamanho real do botão você precisa diminuir a medida do cartaz 40 vezes, não aumentar.\nFórmula: E = DM ÷ DR, onde DM é o tamanho no desenho e DR é o tamanho real, na mesma unidade. Em uma ampliação N:1, obtemos o valor real fazendo DR = DM ÷ N.\nPasso 1: converter 6 cm para milímetros (1 cm = 10 mm). 6 × 10 = 60 mm.\nPasso 2: dividir a medida desenhada por 40. 60 ÷ 40 = 1,5 mm.\nConclusão: É mesmo uma ampliação, mas a peça real mede 1,5 mm e não 15 mm. O número 15 mm vem do descuido de achar que 1 cm vale 100 mm em vez de 10 mm (ou errar a vírgula em 0,15 cm).\nRegra rápida: Em ampliação N:1, divida o desenho por N para achar o real e lembre que 1 cm tem só 10 mm.",
+  "pegadinha": "Achar 0,15 cm e converter errado para 15 mm, multiplicando por 100 em vez de 10.",
+  "conhecimento": "Na escala de ampliação N:1, a medida real é obtida dividindo-se a medida representada pelo fator N.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Escala aplicada a áreas (do real para o mapa)",
+  "dificuldade": 5,
+  "raciocinio": "Elevar ao quadrado o equivalente linear de 1 cm (3 km → 9 km²) antes de dividir a área real.",
+  "enunciado": "Uma zona de fiscalização ambiental com área real de 180 km² será desenhada em um mapa rodoviário construído na escala 1:300.000. Nessa representação cartográfica, a referida zona ocupará área igual a 60 cm².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se você dobra um lenço ao meio na largura e ao meio no comprimento, a área não cai pela metade, mas para um quarto, pois os dois lados encolhem juntos.\nFórmula: Área no mapa = Área real ÷ d², onde d é quantos quilômetros cabem em 1 cm do mapa. Elevamos d ao quadrado porque a área multiplica duas dimensões lineares (largura × comprimento).\nPasso 1: achar a quantos quilômetros equivale 1 cm do mapa. 300.000 cm ÷ 100.000 = 3 km.\nPasso 2: elevar ao quadrado para achar a relação de áreas. 1 cm² no mapa = 3² km² = 9 km² na realidade.\nPasso 3: dividir a área real por 9 km². 180 ÷ 9 = 20 cm².\nConclusão: A zona ocupa 20 cm² no mapa, não 60 cm². O erro de 60 cm² ocorre quando se divide 180 por 3, esquecendo de elevar o fator da escala ao quadrado.\nRegra rápida: Para área, eleve a escala linear ao quadrado antes de multiplicar ou dividir.",
+  "pegadinha": "Aplicar a relação linear (180 ÷ 3 = 60) sem elevar a escala ao quadrado para trabalhar com área.",
+  "conhecimento": "A razão entre a área no mapa e a área real corresponde ao quadrado da escala linear (E²).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Determinação da escala linear a partir da razão entre áreas",
+  "dificuldade": 5,
+  "raciocinio": "Converter m² para cm² (× 10.000), calcular a razão das áreas e extrair a raiz quadrada para obter a escala linear.",
+  "enunciado": "Em determinada planta cadastral, um terreno de 14.400 m² de área real é representado por uma figura com 36 cm² de área. Conclui-se que a escala linear empregada nessa planta é de 1:2.000.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine um piso quadrado onde cabem 100 azulejos. Cada lado do piso não mede 100 azulejos, e sim 10 (a raiz quadrada de 100), pois a área multiplica um lado pelo outro.\nFórmula: E² = Área no desenho ÷ Área real, na mesma unidade de área. Depois de achar E², tiramos a raiz quadrada para voltar à escala linear E.\nPasso 1: converter 14.400 m² para cm² (1 m² = 100 cm × 100 cm = 10.000 cm²). 14.400 × 10.000 = 144.000.000 cm².\nPasso 2: montar a razão das áreas. E² = 36 ÷ 144.000.000 = 1 ÷ 4.000.000.\nPasso 3: tirar a raiz quadrada para obter a escala linear. √(1 ÷ 4.000.000) = 1 ÷ 2.000, ou 1:2.000.\nConclusão: A escala linear da planta é exatamente 1:2.000, confirmando o enunciado.\nRegra rápida: Em conversão de área, 1 m² vale 10.000 cm², e a escala linear é sempre a raiz da razão das áreas.",
+  "pegadinha": "Esquecer de tirar a raiz quadrada (obtendo 1:4.000.000) ou usar 1 m² = 100 cm² (obtendo 1:200).",
+  "conhecimento": "A escala linear é a raiz quadrada da razão entre a área no desenho e a área real expressas na mesma unidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-11",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Mudança de escala entre dois mapas com conversão para mm",
+  "dificuldade": 5,
+  "raciocinio": "Achar a distância real pelo primeiro mapa, dividir pelo fator da segunda escala e converter cm para mm.",
+  "enunciado": "A distância em linha reta entre dois postos rodoviários mede 15 cm em um mapa na escala 1:400.000. Se esse mesmo percurso for transferido para uma carta na escala 1:250.000, passará a medir 240 mm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Tirar duas fotos da mesma árvore, uma de longe e outra mais de perto, muda o tamanho da árvore na tela, mas a altura real da árvore no chão continua exatamente a mesma.\nFórmula: DR = DM₁ × N₁ e DM₂ = DR ÷ N₂, onde DM são as medidas nos mapas e N são os fatores das escalas, na mesma unidade. Serve porque a distância real funciona como ponte entre os dois mapas.\nPasso 1: achar a distância real pelo primeiro mapa. 15 cm × 400.000 = 6.000.000 cm.\nPasso 2: descobrir a medida no segundo mapa. 6.000.000 ÷ 250.000 = 24 cm.\nPasso 3: converter centímetros para milímetros (1 cm = 10 mm). 24 × 10 = 240 mm.\nConclusão: Na carta de escala 1:250.000, o percurso mede 240 mm, exatamente o que o item afirmou.\nRegra rápida: Ao mudar de mapa, calcule primeiro a medida real e depois divida pelo novo fator da escala.",
+  "pegadinha": "Aplicar regra de três direta entre a medida desenhada e o denominador, reduzindo o segmento em vez de aumentá-lo.",
+  "conhecimento": "Como a distância real é invariável, a medida no mapa varia inversamente ao denominador da escala de redução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-22-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Escalas",
+  "subassunto": "Distância real e mudança para mapa de escala menor",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a distância real (36 km) e verificar que triplicar o denominador da escala reduz o segmento à terça parte.",
+  "enunciado": "Um segmento de 18 cm em um mapa na escala 1:200.000 representa uma distância real de 36 km; caso esse mesmo trecho seja desenhado em outro mapa na escala 1:600.000, o segmento passará a medir 54 cm.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando você passa uma planta grande para um cartão de bolso, o fator de redução aumenta e o desenho precisa encolher, nunca crescer.\nFórmula: DR = DM₁ × N₁ e DM₂ = DR ÷ N₂, onde DM é a medida no mapa, DR é a distância real e N é o denominador da escala, todos na mesma unidade. Serve para comparar dois mapas do mesmo lugar.\nPasso 1: calcular a distância real no primeiro mapa. 18 cm × 200.000 = 3.600.000 cm.\nPasso 2: converter para quilômetros. 3.600.000 ÷ 100.000 = 36 km (a primeira parte está correta).\nPasso 3: achar a medida no segundo mapa. 3.600.000 ÷ 600.000 = 6 cm.\nConclusão: A distância real é de fato 36 km, mas no mapa 1:600.000 o segmento mede 6 cm, não 54 cm. O valor 54 cm sai ao fazer regra de três direta com os denominadores (18 × 3 = 54) em vez de dividir por 3.\nRegra rápida: Quanto maior o denominador da escala, menor fica o segmento desenhado no mapa.",
+  "pegadinha": "Validar os 36 km iniciais e multiplicar 18 cm por 3 ao ver o denominador triplicar de 200.000 para 600.000.",
+  "conhecimento": "Ao aumentar o denominador da escala de redução, a medida representada diminui na mesma proporção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-01",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "multa: prerrogativa e restrição",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra amplia o poder ou limita o administrador.",
+  "enunciado": "Ao impor multa de trânsito sem a concordância do infrator, a administração exerce uma prerrogativa; ao ficar impedida de perdoá-la sem autorização legal, submete-se a uma restrição, e ambas integram o regime jurídico-administrativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O regime tem dois lados. As prerrogativas dão poderes que o particular não tem e vêm da supremacia do interesse público. As restrições limitam o administrador e vêm da indisponibilidade desse interesse. O mesmo ato pode mostrar os dois lados.",
+  "pegadinha": "Achar que o regime é formado só por poderes.",
+  "conhecimento": "Regime jurídico-administrativo = prerrogativas (supremacia) + sujeições (indisponibilidade).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-02",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "administração como locatária",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se alguma regra pública ainda se aplica.",
+  "enunciado": "Ao alugar imóvel de um particular para instalar uma repartição, a administração atua sob normas predominantes de direito privado, o que a libera das sujeições do regime público, como a motivação e o controle externo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A locação é mesmo regida, em grande parte, pelo direito privado. Mas a administração nunca se livra por completo das regras públicas. Ela continua obrigada a motivar a escolha e a prestar contas.",
+  "pegadinha": "O início é verdadeiro e faz parecer que as restrições também somem.",
+  "conhecimento": "Sob direito privado, a administração perde parte das prerrogativas, mas mantém as sujeições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-03",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "regime da administração",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual delas cabe dentro da outra.",
+  "enunciado": "A expressão “regime jurídico da administração pública” é mais ampla que “regime jurídico-administrativo”, pois alcança também as relações em que o poder público se sujeita a normas de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O regime jurídico da administração inclui o regime público e o regime privado. O regime jurídico-administrativo é só a parte de direito público, marcada por prerrogativas e sujeições. Um é o gênero; o outro, a espécie.",
+  "pegadinha": "Tratar as duas expressões como sinônimas.",
+  "conhecimento": "Regime da administração: público e privado. Regime jurídico-administrativo: só o público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-04",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "supremacia em todo ato",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o ato impõe algo ao particular.",
+  "enunciado": "A supremacia do interesse público manifesta-se de modo direto em todos os atos administrativos, inclusive nos atos de mero expediente e de gestão interna, por ser fundamento de toda a atividade estatal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A supremacia aparece de forma direta quando a administração impõe algo ao particular, como na multa e na desapropriação. Nos atos internos e de gestão, não há imposição a terceiros, e ela aparece só de forma indireta. Já a indisponibilidade está presente em todos.",
+  "pegadinha": "Trocar a supremacia pela indisponibilidade, que é a que está sempre presente.",
+  "conhecimento": "Supremacia direta: atos de império. Indisponibilidade: toda a atividade administrativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-05",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "arbitragem e indisponibilidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há lei autorizando.",
+  "enunciado": "A indisponibilidade do interesse público não impede que a administração use a arbitragem para resolver conflito sobre direito patrimonial disponível, pois há autorização legal para isso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Indisponível é o interesse público, e não todo direito que a administração tem. A Lei 9.307/1996 permite a arbitragem para direitos patrimoniais disponíveis. Com base em lei, o uso desse meio é válido.",
+  "pegadinha": "Concluir que nenhum direito da administração pode ser negociado.",
+  "conhecimento": "Administração pode usar arbitragem em direito patrimonial disponível (Lei 9.307/1996, art. 1º, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-06",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Regime jurídico-administrativo",
+  "subassunto": "poder-dever de agir",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei dá escolha ao agente.",
+  "enunciado": "Constatada infração administrativa, a autoridade competente pode deixar de agir, por conveniência do serviço, se a omissão não causar dano ao erário, já que as prerrogativas lhe são conferidas como faculdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As prerrogativas existem para atender ao interesse público, e não para uso conforme a vontade do agente. Por isso se fala em poder-dever. Diante da infração, agir é obrigatório, mesmo sem dano aos cofres públicos.",
+  "pegadinha": "A falta de dano ao erário faz a omissão parecer aceitável.",
+  "conhecimento": "Poder administrativo é poder-dever: irrenunciável e de exercício obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-07",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "aquisição da personalidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa é de direito público ou privado.",
+  "enunciado": "O consórcio constituído como associação pública adquire personalidade jurídica com a vigência das leis de ratificação do protocolo de intenções, ao passo que o de direito privado depende também do atendimento dos requisitos da legislação civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A associação pública nasce da lei, como as demais autarquias. O consórcio de direito privado precisa do registro de seus atos, como exige a lei civil. É a mesma lógica que separa a autarquia da empresa pública.",
+  "pegadinha": "Exigir registro em cartório também da associação pública.",
+  "conhecimento": "Consórcio público: nasce com as leis de ratificação. Consórcio privado: segue a lei civil (Lei 11.107/2005, art. 6º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-08",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "duração do contrato de rateio",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que dinheiro público depende do orçamento anual.",
+  "enunciado": "O contrato de rateio, pelo qual os entes consorciados entregam recursos ao consórcio, é celebrado uma única vez e vigora, em regra, pelo prazo de duração do próprio consórcio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O contrato de rateio é feito em cada exercício financeiro. O prazo não pode passar da vigência das dotações que o sustentam, salvo projetos incluídos em plano plurianual. Isso liga o repasse ao orçamento de cada ano.",
+  "pegadinha": "A definição do contrato está certa, e o prazo foi trocado.",
+  "conhecimento": "Contrato de rateio: formalizado a cada exercício financeiro (Lei 11.107/2005, art. 8º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-09",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "alterar e extinguir",
+  "dificuldade": 5,
+  "raciocinio": "Pensar em qual decisão é mais grave.",
+  "enunciado": "A alteração do contrato de consórcio público depende de ratificação por lei da maioria dos entes consorciados, enquanto a extinção exige ratificação por lei de todos eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos dois casos é preciso instrumento aprovado pela assembleia geral. A diferença está na ratificação. Para alterar, bastam as leis da maioria; para extinguir, são necessárias as leis de todos.",
+  "pegadinha": "Aplicar a regra antiga, que exigia todos também para alterar.",
+  "conhecimento": "Alteração: maioria dos entes. Extinção: todos os entes (Lei 11.107/2005, arts. 12 e 12-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-10",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "pessoal do consórcio",
+  "dificuldade": 5,
+  "raciocinio": "Separar a forma de ingresso do regime de trabalho.",
+  "enunciado": "Por integrar a administração indireta dos entes consorciados, o consórcio público com personalidade de direito público deve admitir seu pessoal por concurso e submetê-lo ao regime estatutário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O concurso é exigido. Mas a lei manda aplicar ao pessoal a Consolidação das Leis do Trabalho, seja o consórcio de direito público, seja de direito privado. O erro está só no regime.",
+  "pegadinha": "A natureza de autarquia faz pensar em regime estatutário.",
+  "conhecimento": "Pessoal do consórcio público: regime da CLT, nas duas formas (Lei 11.107/2005, art. 6º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-11",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "limites de dispensa",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os dois beneficiados pela regra.",
+  "enunciado": "Nas contratações de pequeno valor, o consórcio público dispõe do dobro do limite fixado em lei para a dispensa de licitação, vantagem que divide com as agências executivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.133/2021 duplica os limites de dispensa por valor para dois grupos. O primeiro são os consórcios públicos. O segundo são as autarquias e fundações qualificadas como agências executivas.",
+  "pegadinha": "Achar que o benefício é exclusivo das agências executivas.",
+  "conhecimento": "Dispensa por valor em dobro: consórcio público e agência executiva (Lei 14.133/2021, art. 75, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-12",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "desapropriação pelo consórcio",
+  "dificuldade": 5,
+  "raciocinio": "Separar declarar de executar.",
+  "enunciado": "Nos termos do contrato, o consórcio público de direito público pode promover desapropriações, cabendo-lhe também declarar a utilidade pública do bem, por ter natureza autárquica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O consórcio pode promover a desapropriação, isto é, executar o procedimento. Mas a declaração de utilidade ou necessidade pública é feita pelo Poder Público. São duas fases, com responsáveis diferentes.",
+  "pegadinha": "A primeira fase está certa e leva a aceitar a segunda.",
+  "conhecimento": "Consórcio promove a desapropriação; a declaração de utilidade é do Poder Público (Lei 11.107/2005, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-13",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "organização social e OSCIP",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a entidade está na lista de vedações.",
+  "enunciado": "A entidade privada qualificada como organização social não pode obter a qualificação de OSCIP, ainda que não tenha fins lucrativos e atue em uma das finalidades previstas para esta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.790/1999 lista entidades que não podem ser OSCIP. As organizações sociais estão na lista, ao lado de sindicatos, partidos e cooperativas. A vedação vale mesmo que os demais requisitos estejam presentes.",
+  "pegadinha": "Achar que basta cumprir os requisitos de finalidade.",
+  "conhecimento": "Organização social não pode ser qualificada como OSCIP (Lei 9.790/1999, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-14",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "parceria sem repasse",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar primeiro se há transferência de recursos.",
+  "enunciado": "A parceria proposta por organização da sociedade civil para ação de interesse recíproco, sem transferência de recursos financeiros, deve ser formalizada por termo de fomento, em razão da origem da proposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem transferência de dinheiro, o instrumento é o acordo de cooperação. O termo de fomento é usado quando a proposta vem da organização e há repasse. No termo de colaboração, há repasse e a proposta é da administração.",
+  "pegadinha": "Olhar só quem propôs e esquecer se há dinheiro.",
+  "conhecimento": "Sem repasse: acordo de cooperação. Com repasse: colaboração (administração) ou fomento (organização).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-15",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "cessão de servidor",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem paga e o que se incorpora.",
+  "enunciado": "O Poder Executivo pode ceder servidor a uma organização social com ônus para a origem, sem que se incorpore à remuneração do cargo a vantagem que a entidade venha a lhe pagar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.637/1998 permite essa cessão especial. O órgão de origem continua pagando o servidor. Se a organização social pagar algum valor a mais, ele não passa a fazer parte da remuneração do cargo.",
+  "pegadinha": "Achar que a entidade privada assume o salário do servidor cedido.",
+  "conhecimento": "Cessão a organização social: ônus para a origem, sem incorporação de vantagens (Lei 9.637/1998, art. 14).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-16",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "representantes do poder público",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar qual das duas fica mais próxima do Estado.",
+  "enunciado": "Tanto na organização social quanto na OSCIP, a lei exige que o órgão de deliberação superior da entidade tenha representantes do poder público, como condição para a qualificação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exigência existe para a organização social, cujo conselho de administração precisa de representantes do poder público. A lei da OSCIP não pede isso. É uma das diferenças entre as duas qualificações.",
+  "pegadinha": "Estender à OSCIP uma regra que é só da organização social.",
+  "conhecimento": "Poder público no conselho: exigido na organização social, não na OSCIP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-17",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "prerrogativas do Sistema S",
+  "dificuldade": 5,
+  "raciocinio": "Separar o dever de prestar contas das vantagens processuais.",
+  "enunciado": "As entidades do Sistema S, embora recebam contribuições compulsórias e sejam fiscalizadas pelo TCU, não têm as prerrogativas processuais da Fazenda Pública, por serem pessoas jurídicas de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Elas colaboram com o Estado, mas não integram a administração. O STF entende que não têm direito aos privilégios processuais da Fazenda, como o prazo em dobro. Receber contribuição gera o dever de prestar contas, e só.",
+  "pegadinha": "Achar que dinheiro público traz junto as prerrogativas do Estado.",
+  "conhecimento": "Sistema S: presta contas ao TCU, mas não tem privilégios processuais da Fazenda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-1-18",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Consórcios públicos e terceiro setor",
+  "subassunto": "perda da qualificação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a defesa vem antes ou depois da perda do título.",
+  "enunciado": "Constatado o descumprimento do contrato de gestão, o Poder Executivo pode desqualificar a organização social de forma imediata, reservada a ampla defesa à apuração dos danos causados pelos dirigentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A desqualificação depende de processo administrativo anterior, com ampla defesa. Só depois dele a entidade perde o título. Os dirigentes respondem, de forma individual e solidária, pelos danos que causarem.",
+  "pegadinha": "O item mantém a ampla defesa, mas a coloca no momento errado.",
+  "conhecimento": "Desqualificação da organização social: só após processo administrativo com ampla defesa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-01",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "recondução do dirigente",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o dirigente cumpriu um mandato inteiro ou só o resto de outro.",
+  "enunciado": "O mandato dos dirigentes das agências reguladoras federais não admite recondução, ressalvado o caso de quem completou o mandato do antecessor por prazo remanescente de até dois anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é mandato de cinco anos, sem recondução. A exceção alcança quem entrou em vaga aberta no meio do mandato de outro. Se o tempo que faltava era de dois anos ou menos, a recondução é possível.",
+  "pegadinha": "Tratar a vedação como absoluta.",
+  "conhecimento": "Mandato de 5 anos, sem recondução, salvo quem completou prazo de até 2 anos (Lei 9.986/2000).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-02",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "consulta e audiência",
+  "dificuldade": 5,
+  "raciocinio": "Associar o “deve” à consulta e o “pode” à audiência.",
+  "enunciado": "Antes de decidir sobre minuta de ato normativo de interesse geral, a agência reguladora federal deve realizar audiência pública, sendo a consulta pública medida facultativa, a juízo do colegiado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei faz o contrário. A consulta pública, em que se recebem contribuições por escrito, é obrigatória para a minuta. A audiência pública é reunião que a agência pode convocar, quando a matéria for relevante.",
+  "pegadinha": "Os dois instrumentos existem, mas foram invertidos.",
+  "conhecimento": "Minuta de ato normativo: consulta obrigatória e audiência facultativa (Lei 13.848/2019).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-03",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "limite do poder normativo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma detalha ou se cria algo sem apoio na lei.",
+  "enunciado": "A agência reguladora pode detalhar, em norma técnica, obrigações do setor regulado dentro dos parâmetros fixados em lei, mas não criar, sem base legal, infração administrativa e sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei delega à agência o poder de editar normas técnicas. Esse poder tem limites: é preciso haver parâmetro prévio em lei. Punição sem previsão legal ofende o princípio da legalidade.",
+  "pegadinha": "Achar que a autonomia técnica substitui a lei.",
+  "conhecimento": "Poder normativo da agência: técnico e dentro da lei; sanção precisa de base legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-04",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "ato de qualificação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a entidade está nascendo ou só recebendo um título.",
+  "enunciado": "Aprovados o plano estratégico de reestruturação e o contrato de gestão, a autarquia federal só adquire a qualificação de agência executiva com a edição de lei específica de iniciativa do Presidente da República.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois requisitos estão certos. O ato que confere a qualificação, porém, é decreto do Presidente da República, e não lei. A lei específica serve para criar a autarquia, que já existe.",
+  "pegadinha": "Levar a exigência de lei, própria da criação, para a qualificação.",
+  "conhecimento": "Agência executiva: plano + contrato de gestão + decreto presidencial (Lei 9.649/1998, art. 51).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-05",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "duas condições na mesma entidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver se cada termo fala da função ou do título.",
+  "enunciado": "A condição de agência reguladora não impede a entidade de ser qualificada também como agência executiva, pois a primeira diz respeito à função de regular e a segunda é título ligado à melhoria da gestão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A agência reguladora é uma autarquia de regime especial. A agência executiva é uma qualificação que autarquias e fundações podem receber. Como são planos diferentes, uma mesma entidade pode reunir as duas condições.",
+  "pegadinha": "Tratar os dois conceitos como categorias que se excluem.",
+  "conhecimento": "Reguladora: tipo de atuação. Executiva: qualificação por desempenho. Podem coexistir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-06",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "perda do mandato",
+  "dificuldade": 5,
+  "raciocinio": "Desconfiar do “só” e completar a lista.",
+  "enunciado": "O dirigente de agência reguladora federal só perde o mandato por renúncia ou por condenação judicial transitada em julgado, garantia que o protege de decisões tomadas na esfera administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Faltam duas hipóteses. O mandato também se perde por condenação em processo administrativo disciplinar e por violação das proibições legais do cargo. Logo, uma decisão administrativa pode, sim, levar à perda.",
+  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas a lista está incompleta.",
+  "conhecimento": "Perda do mandato: renúncia, sentença definitiva, processo disciplinar e violação de vedação legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-07",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "revisão pelo ministério",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a situação é a regra ou a exceção.",
+  "enunciado": "Em regra, a decisão da agência reguladora é definitiva na esfera administrativa, admitindo-se, de forma excepcional, recurso hierárquico impróprio quando ela ultrapassa os limites de sua competência legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A agência não é subordinada ao ministério. Por isso suas decisões não são revistas por ele no dia a dia. O entendimento da advocacia pública federal admite a revisão em casos excepcionais, como o excesso de competência.",
+  "pegadinha": "Ler a autonomia como impossibilidade total de revisão.",
+  "conhecimento": "Recurso hierárquico impróprio contra agência: só em casos excepcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-08",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "parlamentar licenciado",
+  "dificuldade": 5,
+  "raciocinio": "Procurar se a lei tratou dos licenciados.",
+  "enunciado": "É vedada a indicação de titular de mandato legislativo para a diretoria de agência reguladora federal, impedimento que cessa se ele se licenciar do mandato antes de ser indicado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei proíbe a indicação de quem exerce mandato no Legislativo, de ministros, de secretários e de dirigentes de partido, ainda que licenciados. A licença não resolve o impedimento. O objetivo é afastar a influência política.",
+  "pegadinha": "A licença costuma resolver impedimentos, mas aqui a lei disse o contrário.",
+  "conhecimento": "Vedação a parlamentar e dirigente de partido vale mesmo com licença (Lei 9.986/2000, art. 8º-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-09",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "processo sancionador público",
+  "dificuldade": 5,
+  "raciocinio": "Partir da publicidade como regra.",
+  "enunciado": "O processo sancionador aberto por agência reguladora contra concessionária é público, em regra, antes mesmo da decisão final, ressalvadas as hipóteses legais de sigilo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF afastou a ideia de que esses processos corram em sigilo até o fim. A publicidade é a regra na administração. O sigilo só cabe quando a lei o prevê, como para proteger dado empresarial.",
+  "pegadinha": "Achar que o processo só se torna público depois da punição.",
+  "conhecimento": "Processo sancionador das agências: público em todas as fases, salvo sigilo legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-10",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "dispensa em dobro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem a lei cita.",
+  "enunciado": "O dobro do limite de valor para a dispensa de licitação aplica-se às agências reguladoras, em razão do regime especial, e às autarquias e fundações qualificadas como agências executivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 14.133/2021 dá esse benefício às agências executivas e aos consórcios públicos. As agências reguladoras não estão na regra. O regime especial delas trata de autonomia e mandato, e não de licitação.",
+  "pegadinha": "Confundir agência reguladora com agência executiva.",
+  "conhecimento": "Limite em dobro: agência executiva e consórcio público, e não agência reguladora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-11",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "ajustamento de conduta",
+  "dificuldade": 5,
+  "raciocinio": "Delimitar a quais fatos a suspensão se refere.",
+  "enunciado": "Firmado termo de ajustamento de conduta entre a agência reguladora e a empresa regulada, fica suspensa, enquanto ele vigorar, a aplicação de sanção administrativa pelos fatos que lhe deram causa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.848/2019 autoriza as agências a celebrar esse termo. Durante a vigência, a agência não aplica sanção pelos mesmos fatos. A suspensão não alcança fatos novos nem sanções de outros órgãos.",
+  "pegadinha": "Achar que o termo apaga a infração ou vale para qualquer fato.",
+  "conhecimento": "Termo de ajustamento com a agência: suspende as sanções dela pelos mesmos fatos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-12",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Agências reguladoras e executivas",
+  "subassunto": "base constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que são apenas dois.",
+  "enunciado": "A Constituição Federal prevê de forma expressa a existência de órgão regulador para os setores de telecomunicações, de petróleo e de energia elétrica, razão pela qual essas agências não podem ser extintas por lei ordinária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição cita o órgão regulador só para telecomunicações e petróleo. A agência de energia elétrica tem base apenas na lei que a criou. O item acrescentou um setor à lista constitucional.",
+  "pegadinha": "Dois setores estão corretos, e o terceiro foi acrescentado.",
+  "conhecimento": "Órgão regulador na Constituição: telecomunicações (art. 21, XI) e petróleo (art. 177, § 2º, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-13",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Autarquias e fundações",
+  "subassunto": "imóvel alugado de autarquia",
+  "dificuldade": 5,
+  "raciocinio": "Ver para onde vai o valor do aluguel.",
+  "enunciado": "O imóvel de autarquia alugado a particular conserva a imunidade ao imposto predial, desde que o valor do aluguel seja aplicado nas finalidades da entidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A imunidade protege o patrimônio ligado às finalidades da autarquia. O STF a estende ao imóvel alugado, se a renda for usada nessas finalidades. O que importa é o destino do dinheiro, e não quem ocupa o imóvel.",
+  "pegadinha": "Achar que o uso por particular afasta sozinho a imunidade.",
+  "conhecimento": "Imóvel alugado mantém a imunidade se o aluguel for aplicado nos fins da entidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-14",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Autarquias e fundações",
+  "subassunto": "dívidas dos conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a prerrogativa foi afastada pelo STF.",
+  "enunciado": "Por terem natureza de autarquia, os conselhos de fiscalização profissional submetem-se ao controle do TCU e pagam suas dívidas judiciais pelo regime de precatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O controle pelo TCU está certo. Mas o STF decidiu que os conselhos não pagam suas dívidas por precatório. Eles têm receita própria e não estão no orçamento público, por isso a execução é comum.",
+  "pegadinha": "Aplicar aos conselhos todas as prerrogativas das demais autarquias.",
+  "conhecimento": "Conselhos profissionais: autarquias fiscalizadas pelo TCU, mas sem precatório (RE 938.837).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-15",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Elementos e vícios do ato administrativo",
+  "subassunto": "remoção como punição",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar qual foi o objetivo real da autoridade.",
+  "enunciado": "A remoção de servidor usada para puni-lo é nula por desvio de finalidade, ainda que a autoridade seja competente e haja carência de pessoal na unidade de destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A remoção serve para organizar o serviço, e não para castigar. Usá-la como punição desvia o ato do fim previsto em lei. A competência da autoridade e a falta de pessoal no destino não corrigem esse vício.",
+  "pegadinha": "A carência de pessoal parece justificar o ato.",
+  "conhecimento": "Desvio de finalidade: autoridade competente, mas com fim diferente do previsto em lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-2-16",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Elementos e vícios do ato administrativo",
+  "subassunto": "autoria do ato delegado",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem praticou o ato.",
+  "enunciado": "No processo administrativo federal, a decisão adotada por delegação considera-se editada pelo delegante, pois a delegação não lhe retira a titularidade da competência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A delegação não transfere a titularidade, e isso está certo. Mas a decisão se considera editada pelo delegado, que foi quem decidiu. Ele deve mencionar essa condição no ato e responde pelo que assinou.",
+  "pegadinha": "A justificativa é verdadeira, mas não leva à conclusão do item.",
+  "conhecimento": "Ato por delegação: considera-se editado pelo delegado (Lei 9.784/1999, art. 14, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-01",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "motivos determinantes na exoneração",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a autoridade declarou um motivo.",
+  "enunciado": "Na exoneração de ocupante de cargo em comissão, a autoridade fez constar do ato motivo que depois se revelou falso. Nessa situação, o ato pode ser invalidado, embora a exoneração de cargo em comissão dispense motivação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A exoneração de cargo em comissão é livre e não precisa de motivo. Mas, se a autoridade decide declarar um motivo, fica presa a ele. Motivo falso torna o ato inválido, pela teoria dos motivos determinantes.",
+  "pegadinha": "A livre exoneração faz pensar que nada pode anulá-la.",
+  "conhecimento": "Motivo declarado vincula o ato, mesmo quando a motivação era dispensável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-02",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "destituição de cargo em comissão",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato é punição.",
+  "enunciado": "O ocupante exclusivamente de cargo em comissão que pratica infração punível com demissão pode ser destituído a qualquer tempo, sem processo disciplinar, pois a livre exoneração do comissionado dispensa contraditório e ampla defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exoneração é livre e não é punição. A destituição de cargo em comissão é penalidade, equivalente à demissão. Por isso exige processo disciplinar com contraditório e ampla defesa.",
+  "pegadinha": "O item mistura exoneração e destituição.",
+  "conhecimento": "Exoneração: livre, sem punição. Destituição: penalidade, exige processo disciplinar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-03",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "gestante comissionada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a proteção não depende de aviso.",
+  "enunciado": "Servidora ocupante exclusivamente de cargo em comissão, exonerada no terceiro mês de gestação sem ter comunicado a gravidez à Administração, tem direito à indenização correspondente ao que receberia até cinco meses após o parto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A gestante tem estabilidade provisória em qualquer regime, inclusive em cargo em comissão. A proteção vai da confirmação da gravidez até cinco meses após o parto e não depende de aviso prévio. Exonerada sem justa causa, recebe a indenização desse período.",
+  "pegadinha": "A falta de comunicação parece afastar o direito.",
+  "conhecimento": "Gestante comissionada ou temporária: estabilidade provisória e indenização se exonerada (STF, Tema 542).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-04",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "função de confiança × cargo em comissão",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há outro cargo ou só atribuições a mais.",
+  "enunciado": "O servidor efetivo designado para exercer função de confiança de coordenação deixa de exercer as atribuições de seu cargo de origem enquanto durar a designação, tal como ocorre com o servidor nomeado para cargo em comissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A função de confiança é só um conjunto de atribuições somado ao cargo efetivo. O servidor continua no cargo dele e ganha a função extra. Quem deixa o cargo de origem enquanto ocupa outro é o nomeado para cargo em comissão.",
+  "pegadinha": "A comparação do fim parece reforçar a ideia, mas é o erro.",
+  "conhecimento": "Função de confiança: soma atribuições ao cargo efetivo. Cargo em comissão: o servidor passa a ocupar outro cargo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-05",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "atribuições em regulamento",
+  "dificuldade": 5,
+  "raciocinio": "Ver onde as atribuições foram definidas.",
+  "enunciado": "Lei que cria cargos em comissão de assessoramento pode deixar a descrição das atribuições para regulamento do Poder Executivo, desde que haja relação de confiança entre quem nomeia e o nomeado e número de cargos proporcional ao de efetivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, as atribuições do cargo em comissão devem estar descritas de forma clara e objetiva na própria lei que o cria. Não podem ficar para regulamento ou resolução. Os outros requisitos citados também são exigidos.",
+  "pegadinha": "Os requisitos listados no fim são verdadeiros e escondem o erro.",
+  "conhecimento": "Cargo em comissão: atribuições descritas na própria lei de criação (STF, Tema 1.010).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-06",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "proporcionalidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir todos os requisitos, um por um.",
+  "enunciado": "É inconstitucional a lei que cria cargos em comissão de assessoramento em número desproporcional ao de servidores efetivos do ente, ainda que as atribuições estejam descritas de forma clara e objetiva na lei de criação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os requisitos do STF são cumulativos. Além de atribuições de direção, chefia ou assessoramento descritas na lei, o número de cargos em comissão tem de ser proporcional à necessidade e ao número de efetivos. Faltando um requisito, a lei é inválida.",
+  "pegadinha": "O cumprimento de um requisito faz pensar que basta.",
+  "conhecimento": "Requisitos cumulativos: função de comando, confiança, proporcionalidade e atribuições na lei (STF, Tema 1.010).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-07",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "eleição para diretor de escola",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar quem escolhe o ocupante de cargo em comissão.",
+  "enunciado": "Lei pode prever a escolha, por eleição direta da comunidade escolar, do diretor de escola pública ocupante de cargo em comissão, pois a eleição reforça a impessoalidade e a gestão democrática do ensino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cargo em comissão é de livre nomeação pela autoridade. A lei não pode criar outra forma de escolha, como a eleição direta, para cargo comissionado. O STF declarou inconstitucional esse tipo de norma.",
+  "pegadinha": "A justificativa democrática parece forte.",
+  "conhecimento": "Cargo em comissão: livre nomeação; eleição direta é inconstitucional (STF, ADI 2.997).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-08",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "regime disciplinar do comissionado",
+  "dificuldade": 5,
+  "raciocinio": "Separar estabilidade de regime jurídico.",
+  "enunciado": "O ocupante exclusivamente de cargo em comissão submete-se ao estatuto dos servidores efetivos e, por isso, está sujeito às penalidades disciplinares nele previstas, embora não adquira estabilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O comissionado é servidor estatutário, regido pelo mesmo estatuto dos efetivos. Responde a processo disciplinar e pode ser punido. O que ele não tem é estabilidade, já que a exoneração é livre.",
+  "pegadinha": "A falta de estabilidade faz pensar que ele está fora do estatuto.",
+  "conhecimento": "Comissionado: estatutário, sujeito a punições, sem estabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-09",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "serviços permanentes",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a necessidade é passageira.",
+  "enunciado": "Lei pode autorizar a contratação temporária para atividades ordinárias e permanentes da Administração, desde que o contrato tenha prazo predeterminado e a seleção ocorra por processo seletivo simplificado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A contratação temporária é exceção ao concurso e exige necessidade temporária de excepcional interesse público. É vedada para serviços ordinários permanentes e contingências normais da Administração. Prazo e seleção simplificada não suprem esse requisito.",
+  "pegadinha": "Os requisitos formais do fim parecem bastar.",
+  "conhecimento": "Temporário: necessidade temporária e excepcional; vedado para serviço ordinário permanente (STF, Tema 612).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-10",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "necessidade transitória em serviço permanente",
+  "dificuldade": 5,
+  "raciocinio": "Separar a atividade da necessidade.",
+  "enunciado": "Admite-se a contratação temporária para atividade de natureza permanente, como o atendimento de saúde, quando a necessidade em si for transitória, a exemplo do reforço das equipes durante uma epidemia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O que importa é a necessidade, e não a natureza da atividade. A saúde é serviço permanente, mas o reforço durante uma epidemia é necessidade passageira. Nesse caso a contratação temporária é válida.",
+  "pegadinha": "A palavra permanente faz pensar que a contratação é proibida.",
+  "conhecimento": "Vale a contratação temporária quando a necessidade é transitória, mesmo em atividade permanente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-11",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "competência e desvirtuamento",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a natureza do vínculo.",
+  "enunciado": "Comprovado o desvirtuamento da contratação temporária por sucessivas prorrogações, a competência para julgar a ação do contratado passa à Justiça do Trabalho, por se aproximar o vínculo de uma relação de emprego.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O temporário tem vínculo de direito público, em regime especial. Suas causas vão para a Justiça Comum, federal ou estadual. Mesmo se a contratação for desvirtuada, a Justiça do Trabalho não julga o caso.",
+  "pegadinha": "O desvirtuamento muda direitos, como 13º e férias, mas não a competência.",
+  "conhecimento": "Temporário: Justiça Comum, mesmo com desvirtuamento (STF, RE 573.202).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-12",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "parcelas dos efetivos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há lei, contrato ou desvirtuamento.",
+  "enunciado": "Decisão judicial não pode estender ao contratado temporário adicional pago por lei aos servidores efetivos que exercem as mesmas atribuições, salvo previsão em lei ou no contrato ou desvirtuamento da contratação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O regime remuneratório do temporário é diferente do dos efetivos. O Judiciário não pode estender a ele parcelas pagas aos efetivos. As exceções são a previsão em lei ou no contrato e o desvirtuamento comprovado.",
+  "pegadinha": "A igualdade de atribuições sugere isonomia.",
+  "conhecimento": "O Judiciário não estende ao temporário parcelas dos efetivos (STF, Tema 1.344).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-13",
+  "materia": "adm-a",
+  "aula": "adm-a-11",
+  "topico": "Cargos em comissão, funções e temporários",
+  "subassunto": "quarentena para nova contratação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o objetivo de evitar o temporário permanente.",
+  "enunciado": "É inconstitucional, por violar a isonomia, a lei que exige o intervalo de vinte e quatro meses, contados do fim do contrato, para nova admissão temporária de quem já foi contratado nessa condição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF considerou constitucional essa quarentena. Ela atende à moralidade e evita que a contratação excepcional vire rotina. A isonomia não é violada.",
+  "pegadinha": "A restrição parece discriminar quem já trabalhou.",
+  "conhecimento": "É constitucional exigir 24 meses do fim do contrato para nova admissão temporária (STF, Tema 403).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-14",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
+  "subassunto": "afastamento do cônjuge",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o servidor vai trabalhar ou ficar licenciado.",
+  "enunciado": "Servidor federal cujo cônjuge, servidor estadual, foi deslocado para outro ponto do País pode obter licença por motivo de afastamento do cônjuge com remuneração, por prazo indeterminado, por serem ambos servidores públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A licença para acompanhar o cônjuge é por prazo indeterminado e sem remuneração. Se o cônjuge também for servidor, a lei oferece outra saída: o exercício provisório em órgão federal, em atividade compatível. Aí o servidor trabalha e recebe.",
+  "pegadinha": "O item junta a licença com o benefício do exercício provisório.",
+  "conhecimento": "Licença do cônjuge: sem remuneração; cônjuge servidor permite exercício provisório (Lei 8.112/1990, art. 84).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-15",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
+  "subassunto": "férias parceladas",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar quando o terço é pago.",
+  "enunciado": "Servidor que dividiu as férias em duas etapas, de quinze dias em julho e quinze dias em dezembro, recebe o adicional de um terço integralmente na primeira etapa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nas férias parceladas, o adicional de um terço é pago de uma vez, na primeira etapa. Não há divisão proporcional por etapa. A remuneração das férias é paga até dois dias antes do início do período.",
+  "pegadinha": "Parece lógico dividir o terço entre as etapas.",
+  "conhecimento": "Férias parceladas: adicional de 1/3 inteiro na primeira etapa (Lei 8.112/1990, art. 78, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-16",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
+  "subassunto": "raios X",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o servidor tem regime especial de férias.",
+  "enunciado": "Servidor que opera direta e permanentemente com raios X tem direito a vinte dias consecutivos de férias por semestre de atividade, admitindo-se a acumulação de até dois períodos por necessidade do serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os vinte dias por semestre estão certos. Mas, para quem opera com raios X ou substâncias radioativas, a acumulação é proibida em qualquer hipótese. A regra dos dois períodos vale para as férias comuns.",
+  "pegadinha": "Aplica-se a regra geral de acumulação a um caso especial.",
+  "conhecimento": "Raios X: 20 dias por semestre, proibida a acumulação (Lei 8.112/1990, art. 79).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-17",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
+  "subassunto": "interesses particulares",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem pode interromper.",
+  "enunciado": "A licença para tratar de interesses particulares não é concedida a servidor em estágio probatório e, uma vez concedida, pode ser interrompida a qualquer tempo, a pedido do servidor ou no interesse do serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa licença vai até três anos seguidos, sem remuneração, a critério da Administração. Só o efetivo que já passou do estágio probatório pode obtê-la. Ela pode ser interrompida pelo servidor ou pela Administração.",
+  "pegadinha": "A interrupção pela Administração parece injusta e faz duvidar.",
+  "conhecimento": "Interesses particulares: fora do estágio probatório, até 3 anos, interrompível (Lei 8.112/1990, art. 91).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-18",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
+  "subassunto": "prorrogação de licença",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o intervalo com os 60 dias.",
+  "enunciado": "Licença por motivo de doença em pessoa da família deferida cinquenta dias após o término de outra da mesma espécie é tratada como nova licença, abrindo-se novo período de doze meses para o limite de sessenta dias remunerados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Licença da mesma espécie concedida dentro de sessenta dias do fim da anterior é considerada prorrogação. Cinquenta dias estão dentro desse prazo. Os doze meses contam do deferimento da primeira licença, e não se reiniciam.",
+  "pegadinha": "Um intervalo de quase dois meses parece separar as licenças.",
+  "conhecimento": "Licença da mesma espécie em até 60 dias do fim da outra: prorrogação (Lei 8.112/1990, art. 82).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-19",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
+  "subassunto": "organismo internacional",
+  "dificuldade": 5,
+  "raciocinio": "Separar remuneração de contagem de tempo.",
+  "enunciado": "O afastamento para servir em organismo internacional ocorre com perda total da remuneração, mas o período conta como efetivo exercício e pode ser concedido durante o estágio probatório, que fica suspenso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei é clara: o servidor perde toda a remuneração. Mesmo assim, o tempo conta como efetivo exercício. É uma das hipóteses que podem ocorrer no estágio probatório, que fica suspenso enquanto dura o afastamento.",
+  "pegadinha": "Perda de remuneração costuma vir junto com tempo que não conta.",
+  "conhecimento": "Organismo internacional: sem remuneração, conta como efetivo exercício, suspende o estágio (Lei 8.112/1990, arts. 96, 102 e 20).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-20",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
+  "subassunto": "salário mínimo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o item fala do vencimento ou da remuneração.",
+  "enunciado": "Nenhum servidor pode receber vencimento básico inferior ao salário mínimo, ainda que sua remuneração total, somadas as vantagens permanentes, supere esse valor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A garantia do salário mínimo vale para a remuneração total, e não para o vencimento-base. Se a soma passa do mínimo, não há violação. Esse é o entendimento da Súmula Vinculante 16.",
+  "pegadinha": "A garantia existe, mas incide sobre o total.",
+  "conhecimento": "Salário mínimo: referência é a remuneração total (STF, Súmula Vinculante 16).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-21",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
+  "subassunto": "ajuda de custo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a mudança foi no interesse do serviço.",
+  "enunciado": "Não cabe ajuda de custo ao servidor removido a pedido nem ao que se afasta do cargo para exercer mandato eletivo, mas ela é devida a quem, não sendo servidor da União, é nomeado para cargo em comissão com mudança de domicílio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ajuda de custo cobre a instalação de quem muda de sede no interesse do serviço. A remoção a pedido e o afastamento para mandato eletivo ficam de fora. Quem não é servidor da União e é nomeado para cargo em comissão com mudança de domicílio recebe.",
+  "pegadinha": "O não servidor parece não ter direito a vantagem do estatuto.",
+  "conhecimento": "Ajuda de custo: não na remoção a pedido nem no mandato; sim ao não servidor nomeado para comissão (Lei 8.112/1990, arts. 53, 55 e 56).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-22",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
+  "subassunto": "penhora da remuneração",
+  "dificuldade": 5,
+  "raciocinio": "Contar quantas exceções a lei prevê.",
+  "enunciado": "A remuneração do servidor não pode ser objeto de arresto, sequestro ou penhora, salvo para pagamento de débito com a própria Administração ou de pensão alimentícia fixada em decisão judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A única exceção da lei é a pensão alimentícia fixada judicialmente. O débito com a Administração é cobrado por reposição ao erário e, se for o caso, por inscrição em dívida ativa, e não por penhora da remuneração.",
+  "pegadinha": "A exceção acrescentada parece natural.",
+  "conhecimento": "Remuneração impenhorável, salvo pensão alimentícia judicial (Lei 8.112/1990, art. 48).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-1-23",
+  "materia": "adm-a",
+  "aula": "adm-a-13",
+  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
+  "subassunto": "débito de quem sai e reposição",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o servidor continua no cargo.",
+  "enunciado": "O servidor demitido em débito com o erário dispõe de sessenta dias para quitá-lo, sob pena de inscrição em dívida ativa, ao passo que o servidor em atividade, previamente comunicado, tem trinta dias para repor o valor, podendo parcelá-lo a pedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem sai do serviço por demissão, exoneração ou cassação tem sessenta dias para pagar. Sem pagamento, o débito vai para a dívida ativa. O servidor ativo é avisado e tem trinta dias, com parcelas de no mínimo 10% da remuneração.",
+  "pegadinha": "Os dois prazos juntos fazem pensar que foram trocados.",
+  "conhecimento": "Saída do serviço: 60 dias. Ativo: 30 dias, com parcelamento a pedido (Lei 8.112/1990, arts. 46 e 47).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-03-2-01",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Seguridade social do servidor (Lei 8.112)",
+  "subassunto": "incapacidade permanente e reversão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a incapacidade é reavaliada.",
+  "enunciado": "Servidor que permaneceu em licença para tratamento de saúde por vinte e quatro meses e, ao final, não pôde retornar ao cargo nem ser readaptado será aposentado por incapacidade permanente, podendo ser convocado a qualquer tempo para nova avaliação e, cessados os motivos, ter a reversão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes da aposentadoria por incapacidade, o servidor fica em licença para tratamento de saúde por até vinte e quatro meses. Se não puder voltar, é aposentado. A junta pode reavaliá-lo, e, se os motivos acabarem, ele retorna por reversão.",
+  "pegadinha": "A aposentadoria parece definitiva e sem volta.",
+  "conhecimento": "Até 24 meses de licença; depois, aposentadoria por incapacidade, sujeita a reavaliação e reversão (Lei 8.112/1990, art. 188).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-adm-03-2-02",
   "materia": "adm-a",
   "aula": "adm-a-14",
@@ -4320,1686 +6000,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "Para o TSE, a renúncia do titular seis meses antes libera o cônjuge e os parentes, desde que o próprio titular pudesse disputar a reeleição. No segundo mandato seguido, isso não é possível.",
   "pegadinha": "Parece que a renúncia sempre afastaria a inelegibilidade reflexa.",
   "conhecimento": "Renúncia libera parentes só se o titular pudesse se reeleger.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-16",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Inelegibilidades",
-  "subassunto": "parente de senador",
-  "dificuldade": 5,
-  "raciocinio": "Ver de quem o parente é parente.",
-  "enunciado": "O filho de senador em exercício é inelegível para o cargo de deputado federal na mesma unidade da federação, em razão do parentesco com o titular do mandato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A inelegibilidade reflexa só atinge cônjuge e parentes de chefe do Executivo (art. 14, § 7º). Parente de senador ou deputado pode concorrer normalmente.",
-  "pegadinha": "Parece lógico estender a regra ao Legislativo.",
-  "conhecimento": "Reflexa: só parentes de Presidente, Governador e Prefeito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-17",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Inelegibilidades",
-  "subassunto": "vice e cargo do titular",
-  "dificuldade": 5,
-  "raciocinio": "Ver em que cargo seriam os mandatos seguidos.",
-  "enunciado": "O vice-prefeito reeleito que substituiu o titular por alguns dias no primeiro ano do segundo mandato pode candidatar-se a prefeito no pleito seguinte.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O vice, reeleito ou não, pode disputar o cargo do titular na eleição seguinte, mesmo que o tenha substituído durante o mandato. Não há terceiro mandato no mesmo cargo.",
-  "pegadinha": "A substituição parece contar como mandato de prefeito.",
-  "conhecimento": "Vice reeleito pode disputar o cargo do titular.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-05-1-18",
-  "materia": "con",
-  "aula": "con-07",
-  "topico": "Inelegibilidades",
-  "subassunto": "militar e filiação",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o que a Constituição prevê para o militar com mais de dez anos.",
-  "enunciado": "Por ser vedada a filiação partidária ao militar da ativa, sua candidatura exige prévia transferência para a reserva, mesmo que ele conte mais de dez anos de serviço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o TSE, a falta de filiação do militar é suprida pelo registro da candidatura pelo partido, autorizado por ele. Com mais de dez anos, ele é agregado e só vai para a inatividade se eleito, na diplomação.",
-  "pegadinha": "A vedação de filiação é verdadeira e leva à conclusão errada.",
-  "conhecimento": "Militar: registro pelo partido supre a filiação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-01",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "pessoa jurídica paciente",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem sofre a coação na locomoção.",
-  "enunciado": "A pessoa jurídica pode impetrar habeas corpus e também figurar como paciente, quando a coação ilegal atingir a liberdade de locomoção de seus dirigentes no exercício da gestão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pessoa jurídica pode impetrar o habeas corpus em favor de alguém. Mas paciente, quem sofre a coação na locomoção, só pode ser pessoa física. A coação contra os dirigentes faz deles os pacientes.",
-  "pegadinha": "A primeira parte está certa e esconde o erro.",
-  "conhecimento": "HC: pessoa jurídica impetra, mas nunca é paciente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-02",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "HC contra particular",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual liberdade está sendo atingida.",
-  "enunciado": "Cabe habeas corpus contra hospital particular que impede a saída de paciente até que a conta da internação seja paga.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O habeas corpus pode ser impetrado contra autoridade e também contra particular. Reter alguém por dívida é coação ilegal à liberdade de locomoção.",
-  "pegadinha": "O MS exige autoridade, e isso confunde com o HC.",
-  "conhecimento": "HC cabe contra autoridade ou particular.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-03",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "pena de multa",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há risco real à locomoção.",
-  "enunciado": "Cabe habeas corpus contra decisão condenatória a pena exclusivamente de multa, pois o inadimplemento pode ser convertido em restrição da liberdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Súmula 693 do STF afasta o habeas corpus contra decisão condenatória a pena de multa ou em processo cuja única pena prevista seja a multa. A multa não pode virar prisão, então não há risco à locomoção.",
-  "pegadinha": "A ideia de conversão em prisão parece justificar o HC.",
-  "conhecimento": "Não cabe HC contra pena só de multa (Súmula 693).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-04",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "punição disciplinar militar",
-  "dificuldade": 5,
-  "raciocinio": "Separar mérito de legalidade.",
-  "enunciado": "Embora não caiba habeas corpus para discutir o mérito das punições disciplinares militares, é possível impetrá-lo para examinar a legalidade da punição, como a competência de quem a aplicou e a previsão da sanção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 142, § 2º, veda o HC sobre o mérito da punição disciplinar militar. O controle de legalidade continua possível: competência, rito e pena prevista em norma.",
-  "pegadinha": "A vedação do art. 142 parece absoluta.",
-  "conhecimento": "Punição militar: HC não discute mérito, mas discute legalidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-05",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "sigilo em processo fiscal",
-  "dificuldade": 5,
-  "raciocinio": "Ver a natureza do procedimento.",
-  "enunciado": "Contra a quebra de sigilo bancário determinada em procedimento administrativo fiscal, o remédio adequado é o habeas corpus, por haver ofensa indireta à liberdade de locomoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cabe HC contra quebra de sigilo em procedimento criminal, porque pode levar à prisão. No procedimento administrativo, não há risco à locomoção: o remédio é o mandado de segurança.",
-  "pegadinha": "A ofensa indireta realmente admite HC, mas só no campo criminal.",
-  "conhecimento": "Quebra de sigilo: procedimento criminal = HC; administrativo = MS.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-06",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "matéria de direito",
-  "dificuldade": 5,
-  "raciocinio": "Separar dúvida sobre fatos de dúvida sobre o direito.",
-  "enunciado": "A controvérsia sobre matéria de direito não impede a concessão de mandado de segurança, desde que os fatos estejam comprovados de plano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Direito líquido e certo é o que se prova com documentos já prontos. A discussão jurídica, mesmo complexa, não afasta o MS (Súmula 625). O que impede é precisar produzir provas.",
-  "pegadinha": "Direito líquido e certo parece direito sem discussão.",
-  "conhecimento": "Controvérsia jurídica não impede MS; falta de prova pronta impede (Súmula 625).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-07",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas corpus e mandado de segurança",
-  "subassunto": "desistência",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a regra específica do MS.",
-  "enunciado": "Proferida a sentença de mérito no mandado de segurança, a desistência pelo impetrante passa a depender da concordância da autoridade coatora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O impetrante pode desistir do MS a qualquer tempo, mesmo após a sentença, sem concordância da outra parte. É entendimento do STF próprio do mandado de segurança.",
-  "pegadinha": "A regra do processo civil comum exige concordância e confunde.",
-  "conhecimento": "MS: desistência a qualquer tempo, sem concordância.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-08",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias do preso e da prisão",
-  "subassunto": "depositário infiel",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o efeito do tratado supralegal.",
-  "enunciado": "Embora a Constituição ainda mencione a prisão civil do depositário infiel, essa prisão é ilícita qualquer que seja a modalidade do depósito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Convenção Americana sobre Direitos Humanos, com status supralegal, paralisou as leis que regulavam essa prisão. A Súmula Vinculante 25 a declara ilícita. Hoje só a prisão do devedor de alimentos é aplicada.",
-  "pegadinha": "O texto constitucional ainda prevê a hipótese.",
-  "conhecimento": "SV 25: prisão do depositário infiel é ilícita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-09",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias do preso e da prisão",
-  "subassunto": "audiência de custódia",
-  "dificuldade": 5,
-  "raciocinio": "Separar comunicação da prisão e apresentação ao juiz.",
-  "enunciado": "O preso em flagrante deve ser apresentado ao juiz em até vinte e quatro horas, e a falta dessa audiência pode ser questionada por habeas corpus.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A audiência de custódia foi reforçada pelo STF e está no CPP. O prazo é de vinte e quatro horas. Sem ela, cabe habeas corpus.",
-  "pegadinha": "O prazo pode ser confundido com o da comunicação, que é imediata.",
-  "conhecimento": "Audiência de custódia: até 24 horas; falta dela, HC.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-10",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias do preso e da prisão",
-  "subassunto": "etilômetro",
-  "dificuldade": 5,
-  "raciocinio": "Separar dever de fazer o teste e efeito da recusa.",
-  "enunciado": "Como ninguém é obrigado a produzir prova contra si, a recusa do condutor em realizar o teste do etilômetro não pode gerar nenhuma sanção ao motorista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O condutor não é obrigado a soprar o etilômetro. Mas a recusa gera as sanções administrativas previstas no CTB. A garantia afasta a obrigação de fazer o teste, não as consequências administrativas da recusa.",
-  "pegadinha": "A garantia contra a autoincriminação parece afastar qualquer sanção.",
-  "conhecimento": "Recusa ao etilômetro é permitida, mas gera sanções administrativas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-11",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias do preso e da prisão",
-  "subassunto": "pessoa indicada",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o texto completo do inciso LXII.",
-  "enunciado": "A Constituição exige que a prisão seja comunicada imediatamente à família do preso, sem admitir que ele indique outra pessoa para receber a comunicação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inciso LXII manda comunicar a prisão à família do preso ou à pessoa por ele indicada. Se o preso não indica ninguém, não há violação.",
-  "pegadinha": "A palavra família parece ser a única opção.",
-  "conhecimento": "Comunicação: família ou pessoa indicada pelo preso.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-12",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Garantias do preso e da prisão",
-  "subassunto": "crime inafiançável",
-  "dificuldade": 5,
-  "raciocinio": "Separar fiança de liberdade provisória.",
-  "enunciado": "O fato de o crime ser inafiançável não impede a concessão de liberdade provisória sem fiança, pois ninguém será levado à prisão ou nela mantido quando a lei admitir liberdade provisória.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Inafiançável significa que não cabe fiança. Não significa que o preso deve ficar preso. A liberdade provisória sem fiança continua possível.",
-  "pegadinha": "Inafiançável parece sinônimo de prisão obrigatória.",
-  "conhecimento": "Inafiançável não impede liberdade provisória sem fiança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-13",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas data, mandado de injunção e ação popular",
-  "subassunto": "vista de processo",
-  "dificuldade": 5,
-  "raciocinio": "Separar registro de dados e processo.",
-  "enunciado": "O habeas data é o remédio adequado para garantir ao servidor vista de processo administrativo disciplinar instaurado contra ele.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O habeas data serve para conhecer, retificar ou anotar dados da própria pessoa em registros. Vista de processo administrativo se garante por mandado de segurança.",
-  "pegadinha": "O processo é sobre o próprio servidor, o que lembra dados pessoais.",
-  "conhecimento": "Vista de processo administrativo: MS, não habeas data.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-14",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas data, mandado de injunção e ação popular",
-  "subassunto": "injunção coletiva",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar as novidades da Lei 13.300/2016.",
-  "enunciado": "A Defensoria Pública pode impetrar mandado de injunção coletivo quando a tutela for relevante para a promoção dos direitos humanos e a defesa dos necessitados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 13.300/2016 incluiu o Ministério Público e a Defensoria entre os legitimados ao MI coletivo. A Defensoria atua para promover direitos humanos e defender os necessitados.",
-  "pegadinha": "A Defensoria não aparece no MS coletivo, o que confunde.",
-  "conhecimento": "MI coletivo: MP, partido, sindicato, entidade de classe, associação e Defensoria.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-15",
-  "materia": "con",
-  "aula": "con-04",
-  "topico": "Habeas data, mandado de injunção e ação popular",
-  "subassunto": "foro na ação popular",
-  "dificuldade": 5,
-  "raciocinio": "Ver a natureza da ação.",
-  "enunciado": "A ação popular proposta contra ato lesivo praticado pelo Presidente da República deve ser processada e julgada originariamente pelo STF.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na ação popular não há foro privilegiado. A ação contra o Presidente ou um parlamentar corre na primeira instância.",
-  "pegadinha": "O foro do Presidente em crimes comuns confunde.",
-  "conhecimento": "Ação popular: sem foro privilegiado, 1ª instância.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-16",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "ordem das emendas",
-  "dificuldade": 5,
-  "raciocinio": "Separar o caput do parágrafo único.",
-  "enunciado": "Dos direitos sociais incluídos por emenda no caput do art. 6º, a moradia foi o primeiro e o transporte, o mais recente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A moradia entrou em 2000, a alimentação em 2010 e o transporte em 2015. Depois veio a renda básica familiar, mas no parágrafo único, não no caput.",
-  "pegadinha": "A renda básica parece o acréscimo mais recente do caput.",
-  "conhecimento": "Caput do art. 6º: moradia (2000), alimentação (2010), transporte (2015).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-17",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "renda básica",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o programa é permanente.",
-  "enunciado": "A pessoa em situação de vulnerabilidade social terá direito a renda básica familiar, garantida pelo poder público em programa temporário de transferência de renda.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 6º fala em programa permanente de transferência de renda. As normas e os requisitos de acesso ficam para a lei, observada a responsabilidade fiscal.",
-  "pegadinha": "O público-alvo está certo e o erro fica no tipo de programa.",
-  "conhecimento": "Renda básica familiar: programa permanente (art. 6º, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-18",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "maternidade e infância",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o alcance do art. 60, § 4º, IV.",
-  "enunciado": "A proteção à maternidade e à infância, por ser direito fundamental, está protegida como cláusula pétrea contra emendas tendentes a aboli-la.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os direitos e garantias individuais são cláusula pétrea. O STF reconhece que a proteção à maternidade e à infância entra nessa proteção.",
-  "pegadinha": "Muitos acham que só o art. 5º é cláusula pétrea.",
-  "conhecimento": "Proteção à maternidade e à infância: cláusula pétrea.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-19",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "mínimo existencial",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual ideia limita a outra.",
-  "enunciado": "Demonstrada objetivamente a falta de recursos, o Estado pode invocar a reserva do possível para deixar de garantir o mínimo existencial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O mínimo existencial é limite à reserva do possível. O Estado só pode alegar falta de recursos depois de garantir esse mínimo de condições para uma vida digna.",
-  "pegadinha": "A prova objetiva da falta de recursos é mesmo exigida, o que confunde.",
-  "conhecimento": "A reserva do possível não afasta o mínimo existencial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-20",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "obras em presídios",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a atuação excepcional do Judiciário.",
-  "enunciado": "O Judiciário pode determinar à Administração a realização de obras emergenciais em presídios para garantir a integridade física e moral dos presos, sem que a reserva do possível ou a separação dos Poderes sirvam de obstáculo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF admitiu a ordem judicial para obras emergenciais em presídios. A integridade dos presos é direito fundamental. A falta de verba e a separação dos Poderes não afastam esse dever.",
-  "pegadinha": "A separação dos Poderes parece impedir a ordem.",
-  "conhecimento": "Judiciário pode mandar fazer obras emergenciais em presídios.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-21",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "medicamento experimental",
-  "dificuldade": 5,
-  "raciocinio": "Separar experimental de sem registro.",
-  "enunciado": "Comprovada a inexistência de tratamento alternativo, o Estado pode ser obrigado judicialmente a fornecer medicamento experimental ao paciente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF fixou que o Estado não é obrigado a fornecer medicamento experimental. A exceção para remédio sem registro vale para remédio já testado e com registro pedido, não para o experimental.",
-  "pegadinha": "A falta de alternativa parece abrir exceção.",
-  "conhecimento": "Medicamento experimental: não pode ser exigido do Estado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-22",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "ação contra a União",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o medicamento tem registro.",
-  "enunciado": "A ação judicial para obter medicamento sem registro na agência de vigilância sanitária deve ser proposta contra a União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, quando o medicamento não tem registro, a ação deve ir contra a União. O fornecimento só cabe em casos excepcionais, como a demora irrazoável da agência em analisar o pedido.",
-  "pegadinha": "A solidariedade entre os entes na saúde confunde.",
-  "conhecimento": "Medicamento sem registro: ação contra a União.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-23",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "vedação ao retrocesso",
-  "dificuldade": 5,
-  "raciocinio": "Ver se houve compensação.",
-  "enunciado": "A vedação ao retrocesso social impede o legislador de reduzir o nível de proteção de um direito social já concretizado, ainda que institua alternativa ou compensação equivalente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A vedação ao retrocesso atinge a medida que anula ou aniquila o núcleo essencial do direito sem criar alternativa ou compensação. Com alternativa equivalente, a mudança pode ser válida.",
-  "pegadinha": "A ideia de proteção máxima parece proibir toda mudança.",
-  "conhecimento": "Retrocesso vedado: redução sem alternativa ou compensação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-24",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "ordem pública",
-  "dificuldade": 5,
-  "raciocinio": "Ver a natureza da norma.",
-  "enunciado": "As normas que asseguram direitos sociais são de ordem pública, razão pela qual não podem ser afastadas pela vontade das partes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As normas de direitos sociais são imperativas. Um contrato não pode afastá-las. Elas protegem a parte mais fraca da relação.",
-  "pegadinha": "A autonomia da vontade parece permitir a renúncia.",
-  "conhecimento": "Normas de direitos sociais: ordem pública, imperativas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-06-1-25",
-  "materia": "con",
-  "aula": "con-05",
-  "topico": "Direitos sociais (art. 6º)",
-  "subassunto": "origem",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual Estado os direitos sociais exigem.",
-  "enunciado": "Os direitos sociais surgiram com a consolidação do Estado liberal, como afirmação das liberdades negativas diante do poder absoluto do monarca.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As liberdades negativas são de primeira geração. Os direitos sociais nasceram da crise do Estado liberal, com a industrialização e as condições precárias de trabalho. Surgiu então o Estado Social.",
-  "pegadinha": "O item descreve a origem dos direitos de 1ª geração.",
-  "conhecimento": "Direitos sociais: crise do Estado liberal e nascimento do Estado Social.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-01",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "crime anterior ao mandato",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o crime de antes da posse também é estranho à função.",
-  "enunciado": "O Presidente da República que cometeu crime antes de tomar posse não pode ser processado por ele durante o mandato, ficando suspensos tanto o processo quanto o curso da prescrição até o fim do mandato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Crime de antes da posse também é ato estranho à função (art. 86, § 4º). Por isso, só será processado depois do mandato. Para não haver impunidade, a prescrição fica parada nesse tempo (Inq 672).",
-  "pegadinha": "Achar que crime anterior à posse fica fora da regra do art. 86, § 4º.",
-  "conhecimento": "Ato estranho à função, inclusive anterior ao mandato: processo e prescrição suspensos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-02",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "corréus sem foro",
-  "dificuldade": 5,
-  "raciocinio": "Ver a quem a autorização da Câmara realmente protege.",
-  "enunciado": "Negada pela Câmara dos Deputados a autorização para processar o Presidente por crime comum, a suspensão alcança os corréus sem prerrogativa de foro denunciados com ele, que só poderão ser processados após o fim do mandato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A autorização da Câmara protege só o Presidente (e, em certos casos, o Vice e os Ministros). Os demais denunciados sem foro têm o processo desmembrado e respondem logo na primeira instância, mesmo que a Câmara negue a autorização.",
-  "pegadinha": "Estender a proteção do Presidente a quem foi denunciado junto com ele.",
-  "conhecimento": "Corréu sem foro: desmembramento e processo imediato na primeira instância.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-03",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "análise prévia pelo STF",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a ordem: primeiro a Câmara, depois o STF.",
-  "enunciado": "Enquanto a Câmara dos Deputados não autoriza a instauração de processo por crime comum, o STF não pode examinar questões jurídicas da denúncia contra o Presidente, como a validade do acordo de colaboração premiada que a embasa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autorização da Câmara vem antes de tudo. Sem ela, o STF não analisa nenhuma questão jurídica da denúncia, nem mesmo a validade de uma colaboração premiada. Só depois de autorizado é que o STF examina a acusação.",
-  "pegadinha": "Pensar que o STF pode filtrar provas antes da decisão política da Câmara.",
-  "conhecimento": "Sem autorização da Câmara, o STF não aprecia nenhuma questão da denúncia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-04",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "STF após a autorização",
-  "dificuldade": 5,
-  "raciocinio": "Ver de quem é a decisão de receber a denúncia.",
-  "enunciado": "Autorizada pela Câmara dos Deputados, por dois terços, a instauração de processo por crime comum contra o Presidente, o STF fica vinculado a essa decisão e deve receber a denúncia, restando-lhe apenas julgar o mérito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A autorização da Câmara é só um juízo político que permite o processo. O recebimento da denúncia continua sendo decisão do STF, que pode rejeitá-la. Não há vinculação.",
-  "pegadinha": "Confundir permissão para processar com obrigação de receber a denúncia.",
-  "conhecimento": "Autorizada a acusação, o STF ainda pode rejeitar a denúncia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-05",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "impedimento dos Senadores",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a natureza política do julgamento no Senado.",
-  "enunciado": "Por atuarem como juízes no processo de impeachment, os Senadores sujeitam-se às hipóteses de impedimento e suspeição previstas no Código de Processo Penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No impeachment, o Senado é órgão político, e não tribunal comum. Por isso, os Senadores não se sujeitam às regras de impedimento e suspeição do Código de Processo Penal (MS 21.623).",
-  "pegadinha": "A palavra juízes leva a aplicar regras do processo penal comum.",
-  "conhecimento": "Senado julga como órgão político: sem impedimento e suspeição do CPP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-06",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "recebimento sem defesa prévia",
-  "dificuldade": 5,
-  "raciocinio": "Separar o ato de receber a denúncia da fase de defesa na comissão.",
-  "enunciado": "No impeachment, o Presidente da Câmara dos Deputados pode receber a denúncia oferecida por cidadão sem ouvir antes o Presidente da República, pois o contraditório é assegurado nas etapas seguintes do rito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF decidiu (ADPF 378) que, no recebimento da denúncia pelo Presidente da Câmara, não há direito a defesa prévia. A defesa vem depois, quando o Presidente da República é notificado na comissão especial e nas demais fases.",
-  "pegadinha": "A ideia de ampla defesa em todo momento faz parecer errado.",
-  "conhecimento": "Recebimento da denúncia na Câmara dispensa defesa prévia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-07",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "Ministro em crime autônomo",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se há conexão com crime do Presidente.",
-  "enunciado": "O Ministro de Estado que pratica crime de responsabilidade não conexo com crime do Presidente da República é julgado pelo Senado Federal, após autorização de dois terços da Câmara dos Deputados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Senado e autorização da Câmara só valem para o Ministro em crime conexo com o do Presidente. No crime de responsabilidade autônomo, o Ministro é julgado pelo STF, sem autorização da Câmara (art. 102, I, c).",
-  "pegadinha": "Estender ao Ministro o rito do Presidente mesmo sem conexão.",
-  "conhecimento": "Ministro: crime conexo com o do Presidente vai ao Senado; autônomo vai ao STF.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-08",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "renúncia durante o julgamento",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a inabilitação ainda pode ser aplicada.",
-  "enunciado": "A renúncia do Presidente da República apresentada quando já iniciada a sessão de julgamento no Senado não impede o prosseguimento do processo de impeachment, que pode resultar na inabilitação para funções públicas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF entendeu (MS 21.689) que a renúncia feita com o julgamento já começado não paralisa o processo. Assim, o Senado pode aplicar a inabilitação por oito anos, mesmo sem cargo a perder.",
-  "pegadinha": "Supor que, sem cargo, o processo perde o objeto.",
-  "conhecimento": "Renúncia com julgamento iniciado não encerra o impeachment.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-09",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "réu na linha sucessória",
-  "dificuldade": 5,
-  "raciocinio": "Separar o cargo de presidente da Casa da função de substituto.",
-  "enunciado": "O Presidente do Senado Federal que se torna réu em ação penal no STF deve ser afastado da presidência da Casa, por integrar a linha de substituição do Presidente da República.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o STF (ADPF 402), quem é réu não pode substituir o Presidente da República. Mas isso não o impede de continuar presidindo o Senado. Ele só é pulado na linha de substituição.",
-  "pegadinha": "Achar que a restrição na substituição obriga a deixar a presidência da Casa.",
-  "conhecimento": "Réu: não substitui o Presidente, mas segue presidindo sua Casa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-10",
-  "materia": "con",
-  "aula": "con-10",
-  "topico": "Responsabilidade do Presidente",
-  "subassunto": "controle judicial do impeachment",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir mérito político de aspectos formais.",
-  "enunciado": "Ao Poder Judiciário é vedado rever o mérito da condenação imposta pelo Senado ao Presidente da República no impeachment, embora lhe caiba controlar a observância do devido processo legal e da ampla defesa no rito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O juízo do Senado sobre a culpa é político e não pode ser revisto pelo Judiciário. Mas o Judiciário pode conferir se o rito respeitou as garantias formais, como contraditório, ampla defesa e fundamentação.",
-  "pegadinha": "Pensar que o impeachment é totalmente imune ao controle judicial.",
-  "conhecimento": "Judiciário não revê o mérito do impeachment, só a regularidade do rito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-11",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "estágio probatório e promoção",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o requisito extra da primeira promoção.",
-  "enunciado": "Policial rodoviário federal no último padrão da Terceira Classe, com doze meses no padrão, avaliação satisfatória e capacitação concluída, ainda não pode ser promovido à Segunda Classe se seu estágio probatório não tiver sido homologado pelo órgão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Decreto 8.282/2014 (art. 4º, § 2º) traz uma exigência a mais só para a promoção à Segunda Classe: o estágio probatório homologado pela PRF. Sem isso, os demais requisitos não bastam.",
-  "pegadinha": "Achar que interstício, avaliação e capacitação bastam para toda promoção.",
-  "conhecimento": "Promoção à Segunda Classe exige também o estágio probatório homologado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-12",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "metas de progressão e promoção",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que mudar de classe exige mais que mudar de padrão.",
-  "enunciado": "Para fins de progressão e de promoção na carreira de Policial Rodoviário Federal, considera-se satisfatória a avaliação de desempenho que alcance o mesmo patamar mínimo de oitenta por cento das metas fixadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os patamares são diferentes. Na progressão, basta alcançar setenta por cento das metas. Na promoção, exige-se oitenta por cento (Decreto 8.282/2014, art. 4º, § 3º).",
-  "pegadinha": "Igualar os dois patamares no valor mais alto.",
-  "conhecimento": "Progressão: 70% das metas. Promoção: 80%.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-13",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "interstício e afastamento",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o tempo anterior ao afastamento se perde ou não.",
-  "enunciado": "No afastamento sem remuneração, a contagem do interstício para progressão do policial rodoviário federal é interrompida, reiniciando-se do zero a partir do retorno à atividade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A contagem fica suspensa, e não interrompida. No retorno, ela é retomada de onde parou, e o tempo anterior ao afastamento é aproveitado (Decreto 8.282/2014, art. 5º, parágrafo único).",
-  "pegadinha": "Trocar suspensão por interrupção, que zeraria o tempo já cumprido.",
-  "conhecimento": "Afastamento sem remuneração suspende o interstício; a contagem é retomada no retorno.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-14",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "recurso da avaliação",
-  "dificuldade": 5,
-  "raciocinio": "Seguir o caminho: reconsideração na chefia, depois recurso ao superior.",
-  "enunciado": "Indeferido pela chefia imediata o pedido de reconsideração do resultado da avaliação de desempenho, o policial rodoviário federal pode recorrer, em dez dias, à autoridade hierarquicamente superior a essa chefia, que julga o recurso em última instância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O policial pede reconsideração em dez dias, e a chefia imediata decide. Se ela negar no todo ou em parte, cabe recurso em dez dias ao superior dessa chefia, que decide em última instância (Decreto 8.282/2014, art. 9º, § 4º).",
-  "pegadinha": "Imaginar recurso a várias instâncias ou prazo diferente.",
-  "conhecimento": "Recurso em dez dias ao superior da chefia imediata, em última instância.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-15",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "primeira lotação e remoção",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar as três vias de remoção da lei.",
-  "enunciado": "Pela lei da carreira, o policial rodoviário federal permanece preferencialmente por três anos na primeira lotação, em atividade operacional, e sua remoção nesse período depende de concurso de remoção, não se admitindo permuta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 9.654/1998 (art. 3º, § 4º) condiciona a remoção a concurso de remoção, permuta ou interesse da administração. A permuta, portanto, é admitida.",
-  "pegadinha": "Restringir a remoção a uma só das três formas previstas.",
-  "conhecimento": "Remoção: concurso de remoção, permuta ou interesse da administração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-16",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "cargos em comissão",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a lei fala em preferência, não em exclusividade.",
-  "enunciado": "Os cargos em comissão e as funções de confiança da PRF são preenchidos preferencialmente por integrantes da carreira com comportamento exemplar e posicionados nas classes finais, ressalvados os casos de interesse da administração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 9.654/1998 (art. 8º) dá preferência a policiais da carreira, de comportamento exemplar e nas classes finais. A regra não é absoluta: há ressalva para o interesse da administração.",
-  "pegadinha": "A palavra preferencialmente e a ressalva fazem o item parecer frouxo demais.",
-  "conhecimento": "Preferência a servidor da carreira, exemplar e das classes finais, salvo interesse da administração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-17",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "escolta de autoridades",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as condições ligadas a essa competência.",
-  "enunciado": "Compete à PRF executar escoltas nos deslocamentos do Presidente da República, de Ministros de Estado e de Chefes de Estado estrangeiros, em caráter permanente e independentemente de coordenação de outro órgão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Decreto 1.655/1995 (art. 1º, VIII) prevê essas escoltas quando necessário e sob a coordenação do órgão competente. Não é atuação permanente nem isolada da PRF.",
-  "pegadinha": "O início correto do item esconde o erro no fim.",
-  "conhecimento": "Escolta de autoridades: quando necessário e sob coordenação do órgão competente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-18",
-  "materia": "con",
-  "aula": "con-11",
-  "topico": "Carreira e leis da PRF",
-  "subassunto": "multas e serviços",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a competência é aplicar e arrecadar.",
-  "enunciado": "Além de aplicar as multas de trânsito nas rodovias federais, compete à PRF arrecadar os valores dos serviços de estadia e remoção de veículos, objetos e animais e de escolta de veículos de cargas excepcionais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Decreto 1.655/1995 (art. 1º, III) manda a PRF aplicar e arrecadar as multas e também os valores de estadia, remoção e escolta de cargas excepcionais.",
-  "pegadinha": "Achar que arrecadar seria tarefa só do órgão rodoviário.",
-  "conhecimento": "PRF aplica e arrecada multas e valores de estadia, remoção e escolta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-19",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "parcelamento de contribuições",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o número exato do art. 195, § 11.",
-  "enunciado": "A Constituição veda a concessão de moratória e de parcelamento de contribuições sociais em prazo superior a cento e vinte meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite constitucional é de sessenta meses (art. 195, § 11). Acima disso, moratória e parcelamento são vedados.",
-  "pegadinha": "Prazo maior e plausível no lugar dos sessenta meses.",
-  "conhecimento": "Moratória e parcelamento: vedados acima de sessenta meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-20",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "aposentadoria especial",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o critério é a exposição ou a profissão.",
-  "enunciado": "A lei complementar que estabelecer idade e tempo de contribuição diferenciados para segurados efetivamente expostos a agentes químicos, físicos e biológicos prejudiciais à saúde não pode caracterizar o direito por categoria profissional ou ocupação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 201, § 1º, II, exige exposição efetiva aos agentes nocivos. Pertencer a uma profissão não basta, e a Constituição veda expressamente o enquadramento por categoria ou ocupação.",
-  "pegadinha": "A prática antiga de enquadrar por profissão faz parecer errado.",
-  "conhecimento": "Aposentadoria especial: exposição efetiva, nunca enquadramento por profissão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-21",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "piso de benefícios",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o benefício substitui o salário.",
-  "enunciado": "Por força da Constituição, nenhum benefício do regime geral pode ter valor mensal inferior ao salário mínimo, regra que alcança o salário-família e o auxílio-acidente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O piso de um salário mínimo vale só para benefício que substitui o salário de contribuição ou o rendimento do trabalho (art. 201, § 2º). Salário-família e auxílio-acidente não substituem a renda e podem ser menores.",
-  "pegadinha": "Generalizar o piso para todo benefício previdenciário.",
-  "conhecimento": "Piso do salário mínimo: só para benefício que substitui a renda do trabalho.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-22",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "medicamento sem registro",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar regra, exceção e quem responde.",
-  "enunciado": "Em regra, decisão judicial não pode obrigar o Estado a fornecer medicamento sem registro na agência sanitária federal, mas, havendo demora irrazoável na análise do registro e preenchidos outros requisitos, a concessão é possível, em ação proposta contra a União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF (Tema 500) fixou a regra: sem registro, em regra não há fornecimento judicial. A exceção é a demora irrazoável da agência, somada a outros requisitos. Nesses casos, a ação vai contra a União.",
-  "pegadinha": "Achar que qualquer ente pode ser réu nesse tipo de ação.",
-  "conhecimento": "Sem registro, em regra não; exceção por demora irrazoável, com ação contra a União.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-23",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "percentuais mínimos em saúde",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual ente tem o mínimo fixado na própria Constituição.",
-  "enunciado": "A Constituição fixa diretamente os percentuais mínimos de aplicação em ações e serviços públicos de saúde de todos os entes federativos, reservando à lei complementar apenas os critérios de rateio dos recursos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Só o mínimo da União está no texto: 15% da receita corrente líquida (art. 198, § 2º, I). Os percentuais de Estados, ente distrital e Municípios são fixados por lei complementar, que também trata do rateio (art. 198, § 3º).",
-  "pegadinha": "Supor que todos os percentuais estão no texto constitucional.",
-  "conhecimento": "Só o mínimo da União está na Constituição; os demais, em lei complementar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-24",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "decadência e benefício",
-  "dificuldade": 5,
-  "raciocinio": "Separar o direito ao benefício do cálculo do benefício.",
-  "enunciado": "Indeferido o benefício previdenciário, o segurado pode voltar a pleiteá-lo a qualquer tempo, pois não há decadência do direito ao benefício, embora haja prazo decadencial para revisar o valor de benefício já concedido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, o núcleo do direito à previdência não se perde com o tempo. Por isso, não há decadência para pedir o benefício negado. A decadência só atinge a revisão do ato de concessão, como o valor.",
-  "pegadinha": "Aplicar o mesmo prazo ao pedido do benefício e à revisão do valor.",
-  "conhecimento": "Sem decadência para obter o benefício; com decadência para revisar o concedido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-25",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "redutor do magistério",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quais níveis de ensino a regra alcança.",
-  "enunciado": "O redutor de cinco anos na idade mínima de aposentadoria do regime geral beneficia quem comprove tempo de efetivo exercício do magistério na educação infantil, no ensino fundamental, no médio ou no superior.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A redução vale só para o magistério na educação infantil e no ensino fundamental e médio (art. 201, § 8º). O ensino superior ficou de fora.",
-  "pegadinha": "Incluir o ensino superior no fim da lista.",
-  "conhecimento": "Redutor de cinco anos: só educação infantil, ensino fundamental e médio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-07-1-26",
-  "materia": "con",
-  "aula": "con-12",
-  "topico": "Seguridade social: saúde, previdência e assistência",
-  "subassunto": "estrangeiro e assistência",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a tese do STF baseada na igualdade.",
-  "enunciado": "Segundo o STF, o estrangeiro residente no País que comprove ser pessoa com deficiência sem meios de prover a própria manutenção nem de tê-la provida pela família faz jus ao benefício assistencial de um salário mínimo mensal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF (RE 587.970) estendeu o benefício do art. 203, V, ao estrangeiro residente que cumpra os requisitos, pela igualdade do art. 5º. É benefício da assistência e não exige contribuição.",
-  "pegadinha": "Supor que o benefício é exclusivo de nacionais.",
-  "conhecimento": "Estrangeiro residente que cumpre os requisitos tem direito ao benefício assistencial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-01",
-  "materia": "dh",
-  "aula": "dh-06",
-  "topico": "História e dimensões dos direitos humanos",
-  "subassunto": "estrutura dos direitos",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar: a pessoa exige algo do Estado (poder) ou impede que ele entre (imunidade)?",
-  "enunciado": "O direito do preso de exigir a assistência de advogado é classificado como direito-imunidade, ao passo que a garantia de só ser preso em flagrante ou por ordem escrita e fundamentada do juiz é direito-poder.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As figuras estão trocadas. Exigir a assistência de advogado é direito-poder: a pessoa pode exigir que o Estado se sujeite para o direito ser observado. Só ser preso em flagrante ou por ordem judicial é direito-imunidade: impede que o Estado interfira na liberdade.",
-  "pegadinha": "Inverter os dois exemplos clássicos da estrutura dos direitos.",
-  "conhecimento": "Direito-poder: exigir a sujeição do Estado (advogado ao preso). Direito-imunidade: impedir a interferência (prisão só em flagrante ou por ordem do juiz).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-02",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "crime racial por funcionário público",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem praticou (funcionário público) e em que situação (exercício ou pretexto da função).",
-  "enunciado": "Policial que, durante fiscalização, ofende o motorista abordado por causa da cor da pele dele responde por injúria racial com pena aumentada de 1/3 até a metade, aumento que alcança também quem age a pretexto de exercer a função.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 7.716 (art. 20-B) aumenta de 1/3 até a metade as penas da injúria racial (art. 2º-A) e do art. 20 quando o autor é funcionário público no exercício das funções ou a pretexto de exercê-las. A abordagem policial é exercício da função.",
-  "pegadinha": "Achar que o aumento só vale para quem está formalmente de serviço, e não para quem age a pretexto da função.",
-  "conhecimento": "Art. 20-B: funcionário público, no exercício ou a pretexto da função, nos arts. 2º-A e 20: + 1/3 até a metade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-03",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "perda do cargo",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar: efeito da condenação na Lei 7.716 só vale se o juiz motivar.",
-  "enunciado": "Condenado em definitivo por crime da Lei 7.716 praticado no serviço, o servidor perde o cargo como efeito automático da sentença, dispensada fundamentação específica do juiz sobre essa consequência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A perda do cargo é efeito da condenação (art. 16), mas não é automática. O art. 18 exige que o juiz a declare de forma motivada na sentença. Sem essa motivação expressa, o servidor condenado não perde o cargo.",
-  "pegadinha": "Tratar a perda do cargo como consequência automática da condenação por racismo.",
-  "conhecimento": "Perda do cargo e suspensão do estabelecimento (até 3 meses): efeitos não automáticos, declarados com motivação na sentença.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-04",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "injúria religiosa × injúria racial",
-  "dificuldade": 5,
-  "raciocinio": "Separar o motivo da ofensa: racial (lei especial) ou religioso (Código Penal).",
-  "enunciado": "Quem ofende a dignidade de alguém só por causa da religião da vítima, sem referência a raça, cor, etnia ou procedência nacional, comete a injúria qualificada do Código Penal, punida com reclusão de 1 a 3 anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Depois da Lei 14.532/2023, a injúria por raça, cor, etnia ou procedência nacional foi para a Lei 7.716 (art. 2º-A, 2 a 5 anos). No Código Penal (art. 140, § 3º) ficou a injúria com elementos de religião, idade avançada ou deficiência, com reclusão de 1 a 3 anos.",
-  "pegadinha": "Pôr a injúria religiosa na lei especial só porque o art. 20 da Lei 7.716 cita religião.",
-  "conhecimento": "Raça, cor, etnia ou procedência nacional: art. 2º-A da Lei 7.716. Religião, idoso ou deficiência: art. 140, § 3º, do CP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-05",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "injúria racial em concurso",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar: concurso de pessoas tem aumento fixo; recreação tem faixa.",
-  "enunciado": "A injúria racial cometida por três pessoas em conjunto tem a pena aumentada de 1/3 até a metade, o mesmo patamar aplicado quando a ofensa ocorre em contexto de descontração, diversão ou recreação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os patamares são diferentes. No concurso de duas ou mais pessoas, a pena da injúria racial é aumentada de metade (art. 2º-A, parágrafo único). O aumento de 1/3 até a metade é o do racismo recreativo (art. 20-A).",
-  "pegadinha": "Igualar o aumento fixo do concurso de pessoas à fração variável do racismo recreativo.",
-  "conhecimento": "Concurso de 2 ou mais pessoas na injúria racial: + metade. Contexto recreativo: + 1/3 até a metade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-06",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "medidas antes do inquérito",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem decide (juiz), quem é ouvido (MP) e quando (até antes do inquérito).",
-  "enunciado": "Praticado o crime do art. 20 da Lei 7.716 por meio de rede social, o juiz pode, ouvido o Ministério Público, determinar a interdição das páginas com a mensagem ainda antes do inquérito policial, sob pena de desobediência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No caso do § 2º do art. 20 (meios de comunicação e redes sociais), o § 3º permite ao juiz, ouvido o MP ou a pedido dele, mesmo antes do inquérito: recolher o material, fazer cessar transmissões e interditar páginas na internet.",
-  "pegadinha": "Exigir inquérito já instaurado ou permitir que a autoridade policial decrete a interdição sozinha.",
-  "conhecimento": "Art. 20, § 3º: medidas pelo juiz, ouvido o MP, até antes do inquérito, sob pena de desobediência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-07",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "racismo em evento esportivo",
-  "dificuldade": 5,
-  "raciocinio": "Guardar o par: pena até 5 anos, proibição por 3 anos.",
-  "enunciado": "Racismo praticado em estádio durante partida aberta ao público sujeita o autor a reclusão de 2 a 5 anos e à proibição de frequentar locais destinados a práticas esportivas pelo prazo de cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pena de 2 a 5 anos está certa (art. 20, § 2º-A), mas a proibição de frequência a locais de práticas esportivas, artísticas ou culturais abertas ao público é de três anos, e não de cinco.",
-  "pegadinha": "Confundir o prazo da proibição de frequência com o máximo da pena de reclusão.",
-  "conhecimento": "Art. 20, § 2º-A: atividade esportiva, religiosa, artística ou cultural aberta ao público: 2 a 5 anos + proibição de frequência por 3 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-08",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "acordo de não persecução penal",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o mandado de criminalização do racismo afasta o acordo.",
-  "enunciado": "Embora a pena mínima da injúria racial seja inferior a quatro anos e o fato não envolva violência ou grave ameaça, a jurisprudência do STF afasta o acordo de não persecução penal nos crimes raciais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O ANPP pede pena mínima inferior a 4 anos e ausência de violência ou grave ameaça. Mesmo assim, o STF entende que o acordo não é cabível nos crimes raciais, inclusive na injúria, por serem incompatíveis com o mandado constitucional de punir o racismo.",
-  "pegadinha": "Aplicar o ANPP só porque a pena mínima e a falta de violência permitiriam.",
-  "conhecimento": "Crimes raciais, inclusive injúria racial: não cabe ANPP, ainda que presentes os requisitos objetivos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-09",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "imprescritibilidade da injúria",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a injúria racial está na lei de racismo e tem o mesmo regime constitucional.",
-  "enunciado": "A injúria racial, por ofender a honra de pessoa determinada, e não uma coletividade, continua prescritível, pois a imprescritibilidade constitucional alcança apenas a prática do racismo contra grupos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF (HC 154248) firmou que a injúria racial é espécie de racismo e, por isso, é imprescritível e inafiançável (CF, art. 5º, XLII). Hoje ela está na própria Lei 7.716 (art. 2º-A), o que reforça essa natureza.",
-  "pegadinha": "Usar a distinção honra individual × coletividade para afastar a imprescritibilidade.",
-  "conhecimento": "Injúria racial = espécie de racismo: imprescritível e inafiançável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-10",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "homotransfobia",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há discurso de ódio ou incitação: só aí a manifestação religiosa entra na lei.",
-  "enunciado": "Para o STF, condutas homofóbicas e transfóbicas enquadram-se nos tipos da Lei 7.716 até que surja lei específica, sem alcançar a manifestação religiosa que não configure discurso de ódio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na ADO 26 e no MI 4733, o STF reconheceu a omissão do Legislativo e enquadrou a homotransfobia nos crimes de racismo, em seu aspecto social, até lei própria. A liberdade religiosa fica preservada, desde que não haja incitação à discriminação ou ao ódio.",
-  "pegadinha": "Achar que a decisão criminalizou qualquer pregação religiosa contrária.",
-  "conhecimento": "Homotransfobia = racismo social (Lei 7.716) até lei específica; liberdade religiosa sem discurso de ódio fica protegida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-11",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "Lei Afonso Arinos",
-  "dificuldade": 5,
-  "raciocinio": "Ver o motivo da discriminação: racial (crime) ou sexo e estado civil (contravenção).",
-  "enunciado": "A recusa de emprego por motivo de cor configura hoje contravenção penal da Lei Afonso Arinos, aplicada no lugar da Lei 7.716 por ser mais específica para as relações de trabalho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Discriminação por raça ou cor é crime da Lei 7.716, que prevê pena de reclusão para quem nega emprego em empresa privada (art. 4º). A Lei 7.437/1985 (Afonso Arinos) restou só para preconceito de sexo ou estado civil.",
-  "pegadinha": "Tratar a discriminação racial no emprego como mera contravenção.",
-  "conhecimento": "Raça ou cor: crime da Lei 7.716. Lei Afonso Arinos: só sexo ou estado civil.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-12",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "discriminação indireta",
-  "dificuldade": 5,
-  "raciocinio": "Olhar o efeito do critério sobre o grupo, e não a intenção de quem o criou.",
-  "enunciado": "Exigência aparentemente neutra de seleção interna que, na prática, afasta de forma desproporcional pessoas de um grupo racial configura discriminação indireta, salvo justificativa razoável e legítima à luz dos direitos humanos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Convenção Interamericana contra o Racismo define discriminação indireta: dispositivo, prática ou critério aparentemente neutro que gera desvantagem particular a um grupo, a menos que tenha objetivo ou justificativa razoável e legítima à luz dos direitos humanos.",
-  "pegadinha": "Exigir intenção de discriminar para reconhecer a discriminação indireta.",
-  "conhecimento": "Discriminação indireta: critério neutro + efeito desvantajoso para um grupo, sem justificativa razoável e legítima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-13",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "ações afirmativas",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar as duas condições: não separar direitos e acabar quando atingir o objetivo.",
-  "enunciado": "Pela Convenção Interamericana contra o Racismo, as ações afirmativas não constituem discriminação racial, ainda que se perpetuem depois de alcançados os seus objetivos, por compensarem desigualdade histórica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As medidas especiais ou de ação afirmativa não são discriminação, desde que não mantenham direitos separados para grupos distintos e não se perpetuem depois de alcançados os objetivos. São, portanto, temporárias.",
-  "pegadinha": "Achar que a desigualdade histórica justifica manter a medida para sempre.",
-  "conhecimento": "Ação afirmativa: legítima, mas temporária e sem criar direitos separados para grupos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-dh-06-1-14",
-  "materia": "dh",
-  "aula": "dh-07",
-  "topico": "Direitos humanos e segurança pública",
-  "subassunto": "Convenção Internacional sobre discriminação racial",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a regra mira uma nacionalidade específica: só aí há discriminação.",
-  "enunciado": "A Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial não se aplica às distinções feitas pelo Estado entre cidadãos e não cidadãos, nem afeta leis de nacionalidade que não discriminem nacionalidade específica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Convenção admite diferenciações: entre cidadãos e não cidadãos, nas regras de nacionalidade, cidadania e naturalização (desde que não discriminem uma nacionalidade em particular) e nas medidas especiais temporárias de promoção da igualdade.",
-  "pegadinha": "Achar que qualquer diferença entre nacionais e estrangeiros viola a Convenção.",
-  "conhecimento": "Fora do conceito de discriminação: cidadão × não cidadão, regras de nacionalidade neutras e medidas especiais temporárias.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-01",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Direitos fundamentais da criança e do adolescente",
-  "subassunto": "trabalho educativo",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar o que prevalece na atividade: a formação ou a produção.",
-  "enunciado": "Em programa social de entidade sem fins lucrativos, o adolescente que recebe remuneração pelo trabalho ou participa da venda do que produz continua em trabalho educativo, desde que o pedagógico prevaleça sobre o produtivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 68 define trabalho educativo pela prevalência das exigências pedagógicas sobre o aspecto produtivo. O § 2º diz que a remuneração ou a participação na venda dos produtos não desfigura o caráter educativo.",
-  "pegadinha": "Achar que qualquer pagamento transforma o trabalho educativo em emprego comum.",
-  "conhecimento": "Trabalho educativo: pedagógico acima do produtivo; remuneração e venda dos produtos não o descaracterizam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-02",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "medidas aplicáveis pelo Conselho Tutelar",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a medida retira algum poder dos pais: se sim, é do juiz.",
-  "enunciado": "O Conselho Tutelar pode impor aos pais negligentes a obrigação de matricular o filho e acompanhar sua frequência escolar, mas não a perda da guarda, que é medida reservada à autoridade judiciária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Conselho Tutelar aplica aos pais as medidas do art. 129, I a VII, entre elas a obrigação de matricular e acompanhar a frequência (inciso V). Perda da guarda, destituição da tutela e suspensão ou destituição do poder familiar (VIII a X) são do juiz.",
-  "pegadinha": "Dar ao Conselho Tutelar as medidas mais graves do art. 129.",
-  "conhecimento": "Conselho Tutelar: art. 129, I a VII. Juiz: perda da guarda, destituição da tutela, suspensão ou destituição do poder familiar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-03",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "punições às entidades",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar: registro só existe na não governamental; dirigente nomeado pelo poder público, na governamental.",
-  "enunciado": "A advertência é sanção aplicável tanto às entidades governamentais quanto às não governamentais que descumprem suas obrigações, mas o afastamento provisório dos dirigentes é previsto apenas para as não governamentais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A advertência vale para as duas, mas o afastamento provisório ou definitivo dos dirigentes é sanção da entidade governamental (art. 97, I). Para a não governamental, a lei prevê corte de verbas, interdição de unidades e cassação do registro.",
-  "pegadinha": "Trocar a sanção dos dirigentes de uma espécie de entidade para a outra.",
-  "conhecimento": "Governamental: afastamento de dirigentes e fechamento de unidade. Não governamental: corte de verbas e cassação do registro. Advertência: ambas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-04",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "registro e reavaliação no CMDCA",
-  "dificuldade": 5,
-  "raciocinio": "Guardar o par 4 (registro) e 2 (programas), sempre no conselho dos direitos.",
-  "enunciado": "O registro de entidade não governamental no conselho municipal dos direitos tem validade máxima de quatro anos, e os programas em execução são reavaliados pelo mesmo conselho no máximo a cada dois anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O registro tem validade máxima de 4 anos, cabendo ao conselho municipal dos direitos reavaliar sua renovação (art. 91, § 2º). Os programas em execução são reavaliados por ele, no máximo, a cada 2 anos (art. 90, § 3º).",
-  "pegadinha": "Inverter os prazos ou pôr o registro no Conselho Tutelar.",
-  "conhecimento": "Registro da entidade: até 4 anos. Reavaliação dos programas: no máximo a cada 2 anos. Ambos no CMDCA.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-05",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "linhas de ação × diretrizes",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o item é um campo de atuação ou uma estrutura de organização.",
-  "enunciado": "A criação de conselhos dos direitos da criança e do adolescente e a manutenção de fundos vinculados a eles são linhas de ação da política de atendimento, ao lado das políticas sociais básicas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Políticas sociais básicas são linha de ação (art. 87, I). A criação de conselhos dos direitos (art. 88, II) e a manutenção de fundos vinculados (art. 88, IV) são diretrizes, isto é, a forma de organizar a política.",
-  "pegadinha": "Misturar no mesmo artigo itens de diretrizes e de linhas de ação.",
-  "conhecimento": "Linhas de ação (art. 87): onde atuar. Diretrizes (art. 88): como organizar, incluindo municipalização, conselhos e fundos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-06",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "impedimento do conselheiro",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a regra busca evitar parentesco entre quem atende e quem decide ou fiscaliza.",
-  "enunciado": "O impedimento que proíbe tio e sobrinho de servirem no mesmo Conselho Tutelar estende-se ao conselheiro em relação ao juiz e ao promotor da infância e juventude em exercício na mesma comarca.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 140 estende o impedimento do conselheiro à autoridade judiciária e ao representante do Ministério Público com atuação na Justiça da Infância e da Juventude, em exercício na comarca, foro regional ou distrital.",
-  "pegadinha": "Achar que o impedimento fica restrito aos membros do próprio Conselho Tutelar.",
-  "conhecimento": "Impedimentos do art. 140 alcançam também o juiz e o promotor da infância da mesma comarca.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-07",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "processo de escolha do Conselho Tutelar",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o Ministério Público, como fiscal da lei, não organiza o pleito.",
-  "enunciado": "O processo de escolha dos conselheiros tutelares, regulado por lei municipal, fica sob a responsabilidade do Ministério Público, cabendo ao conselho municipal dos direitos da criança fiscalizá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os papéis estão invertidos. Pelo art. 139, a escolha é realizada sob a responsabilidade do conselho municipal dos direitos da criança e do adolescente, com fiscalização do Ministério Público.",
-  "pegadinha": "Trocar quem conduz e quem fiscaliza a escolha.",
-  "conhecimento": "Escolha do Conselho Tutelar: lei municipal; organiza o CMDCA; fiscaliza o Ministério Público.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-08",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
-  "subassunto": "direitos dos conselheiros tutelares",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que os cinco direitos estão no próprio ECA, não dependem do município.",
-  "enunciado": "A lei municipal fixa a remuneração do conselheiro tutelar, mas o ECA não lhe assegura gratificação natalina nem férias anuais acrescidas de um terço, por não se tratar de servidor ocupante de cargo efetivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 134 assegura ao conselheiro tutelar cobertura previdenciária, férias anuais remuneradas acrescidas de 1/3, licença-maternidade, licença-paternidade e gratificação natalina. A lei municipal ou distrital trata de local, horário e remuneração.",
-  "pegadinha": "Negar direitos trabalhistas ao conselheiro por ele não ter cargo efetivo.",
-  "conhecimento": "Conselheiro tutelar: remunerado, com previdência, férias + 1/3, licenças maternidade e paternidade e gratificação natalina.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-09",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção, viagem e autorizações",
-  "subassunto": "revistas impróprias",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a proteção vale para quem faz a revista chegar ao público.",
-  "enunciado": "O dever de comercializar revistas com material impróprio para crianças em embalagem lacrada recai apenas sobre o comerciante que as expõe ao público, não alcançando distribuidores e transportadores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 78 exige embalagem lacrada, com advertência de conteúdo. O STJ entende que esse dever alcança também quem transporta e distribui as revistas, e não só o vendedor final.",
-  "pegadinha": "Limitar a responsabilidade ao ponto de venda.",
-  "conhecimento": "Embalagem lacrada do art. 78: dever de toda a cadeia, inclusive transportadores e distribuidores (STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-10",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção, viagem e autorizações",
-  "subassunto": "publicações infantojuvenis",
-  "dificuldade": 5,
-  "raciocinio": "Separar: art. 78 trata de material impróprio; art. 79, de publicação feita para crianças.",
-  "enunciado": "Revista destinada ao público infantojuvenil não pode trazer anúncio de bebida alcoólica, tabaco, armas e munições, ainda que seja vendida em embalagem lacrada e com advertência de conteúdo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 79 proíbe, nas publicações destinadas ao público infantojuvenil, ilustrações, fotos, legendas, crônicas ou anúncios de bebidas, tabaco, armas e munições. A embalagem lacrada é regra do art. 78 para material impróprio, e não autoriza esses anúncios.",
-  "pegadinha": "Achar que a embalagem lacrada libera o conteúdo vedado pelo art. 79.",
-  "conhecimento": "Publicação para o público infantojuvenil: sem bebida, tabaco, armas e munições, em qualquer embalagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-11",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção, viagem e autorizações",
-  "subassunto": "rádio e televisão",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar os quatro adjetivos: educativa, artística, cultural e informativa.",
-  "enunciado": "No horário recomendado para o público infantojuvenil, as emissoras de rádio e televisão só podem exibir programas com finalidade educativa, artística ou cultural, vedados os de finalidade informativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 76 admite, nesse horário, programas com finalidades educativas, artísticas, culturais e informativas. A finalidade informativa está no rol permitido.",
-  "pegadinha": "Tirar a finalidade informativa do rol do art. 76.",
-  "conhecimento": "Horário infantojuvenil: programas educativos, artísticos, culturais e informativos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-12",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas socioeducativas",
-  "subassunto": "maioridade durante a medida",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a idade considerada é a da data do fato, com limite final de 21 anos.",
-  "enunciado": "O adolescente em liberdade assistida que completa 18 anos tem a medida extinta de pleno direito, já que a maioridade penal torna incompatível a continuidade do acompanhamento socioeducativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pela Súmula 605 do STJ, a maioridade penal não interfere na apuração do ato infracional nem na medida em curso, inclusive na liberdade assistida, enquanto a pessoa não completar 21 anos.",
-  "pegadinha": "Achar que só a internação continua depois dos 18 anos.",
-  "conhecimento": "Maioridade não extingue a medida socioeducativa: limite é 21 anos, inclusive na liberdade assistida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-01-1-13",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas socioeducativas",
-  "subassunto": "medidas de proteção ao adolescente infrator",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que acolhimento e família substituta não são resposta a infração.",
-  "enunciado": "Ao adolescente autor de ato infracional, o juiz pode aplicar matrícula obrigatória em escola e inclusão em programa de tratamento a toxicômanos, mas não acolhimento institucional nem colocação em família substituta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 112, VII, permite aplicar ao adolescente infrator as medidas de proteção do art. 101, I a VI, como matrícula escolar (III) e tratamento a alcoólatras e toxicômanos (VI). Acolhimento institucional, acolhimento familiar e família substituta (VII a IX) ficam de fora.",
-  "pegadinha": "Achar que todas as medidas de proteção servem como resposta ao ato infracional.",
-  "conhecimento": "Ato infracional de adolescente: proteção só do art. 101, I a VI; acolhimento e família substituta ficam fora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-03-1-01",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Justiça da Infância e acesso à Justiça",
-  "subassunto": "auto de apreensão × boletim circunstanciado",
-  "dificuldade": 5,
-  "raciocinio": "Ver se houve violência ou grave ameaça à pessoa.",
-  "enunciado": "Adolescente flagrado subtraindo carga de caminhão estacionado, sem violência nem grave ameaça, pode ter o auto de apreensão substituído por boletim de ocorrência circunstanciada lavrado pela autoridade policial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O auto de apreensão é obrigatório quando o ato infracional é cometido com violência ou grave ameaça à pessoa (art. 173). Nas demais hipóteses de flagrante, ele pode ser substituído por boletim de ocorrência circunstanciada (parágrafo único).",
-  "pegadinha": "Exigir auto de apreensão em todo flagrante de adolescente.",
-  "conhecimento": "Violência ou grave ameaça: auto de apreensão. Demais flagrantes: pode ser boletim de ocorrência circunstanciada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-03-1-02",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Justiça da Infância e acesso à Justiça",
-  "subassunto": "condução do adolescente",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a vedação é absoluta e protege a dignidade e a integridade.",
-  "enunciado": "Na falta de viatura adequada, admite-se conduzir o adolescente apreendido no compartimento fechado do veículo policial, desde que o trajeto seja curto e ele fique separado de presos adultos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 178 proíbe conduzir ou transportar o adolescente a quem se atribua ato infracional em compartimento fechado de veículo policial ou em condições atentatórias à sua dignidade ou que impliquem risco à integridade. Não há exceção por trajeto curto.",
-  "pegadinha": "Criar exceção de urgência, trajeto curto ou separação de adultos.",
-  "conhecimento": "Adolescente apreendido: nunca no compartimento fechado da viatura, em nenhuma hipótese.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-eca-03-1-03",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Justiça da Infância e acesso à Justiça",
-  "subassunto": "espera na repartição policial",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o adolescente aguarda o promotor (24 horas) ou a remoção para cumprir internação (5 dias).",
-  "enunciado": "Não liberado o adolescente e inexistindo entidade de atendimento na localidade, ele pode aguardar a apresentação ao Ministério Público em dependência policial separada dos adultos por até cinco dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nesse caso, a apresentação ao MP é feita pela própria autoridade policial, e a espera em dependência separada dos maiores não pode passar de 24 horas (art. 175, § 2º). Os 5 dias são do adolescente já internado que aguarda transferência para entidade (art. 185, § 2º).",
-  "pegadinha": "Trocar o prazo da apresentação ao MP pelo da internação à espera de vaga.",
-  "conhecimento": "Apresentação ao MP sem entidade: espera de no máximo 24 horas. Internação aguardando transferência: até 5 dias.",
   "origem": "inedita"
  }
 ];

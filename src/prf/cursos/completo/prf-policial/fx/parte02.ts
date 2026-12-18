@@ -2383,6 +2383,1686 @@ export const FX_02: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-espanhol-x06-01",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Grau",
+  "subassunto": "Alcance do modificador",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra que recebe a intensificação.",
+  "enunciado": "Em “Las patrullas llegaron demasiado tarde y encontraron las calles demasiado estrechas”, apenas na primeira ocorrência “demasiado” modifica outro advérbio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na chegada, “demasiado” intensifica “tarde”, que indica tempo. Na descrição das ruas, intensifica “estrechas”, adjetivo que caracteriza “calles”.",
+  "pegadinha": "A repetição da forma esconde a mudança de função da palavra seguinte.",
+  "conhecimento": "Um advérbio de grau pode intensificar outro advérbio ou um adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-02",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Lugar",
+  "subassunto": "Advérbio e locução prepositiva",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se há um nome que serve de referência espacial.",
+  "enunciado": "Em “La grúa quedó detrás y la moto quedó detrás del remolque”, a indicação de lugar se mantém nas duas partes, e “detrás” funciona nas duas como advérbio isolado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira parte, “detrás” indica a posição por si só. Na segunda, “detrás de” liga a posição da moto ao ponto de referência, o reboque. A expressão forma uma locução prepositiva.",
+  "pegadinha": "O sentido espacial permanece mesmo quando muda a construção.",
+  "conhecimento": "A sequência “detrás de” seguida de um nome funciona como locução prepositiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-03",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Modo",
+  "subassunto": "Formação em -mente",
+  "dificuldade": 5,
+  "raciocinio": "Separe a base do sufixo e examine que informação a palavra acrescenta.",
+  "enunciado": "Em “El perito examinó minuciosamente el sello y avisó inmediatamente al supervisor”, os dois termos em “-mente” derivam de bases femininas e exprimem modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As bases são “minuciosa” e “inmediata”. O primeiro advérbio indica como ocorreu o exame. O segundo informa quando o perito avisou o supervisor.",
+  "pegadinha": "A formação comum sugere uma classificação única.",
+  "conhecimento": "A terminação em “-mente” também ocorre em advérbios de tempo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-04",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Dúvida",
+  "subassunto": "Possibilidade em oração negativa",
+  "dificuldade": 5,
+  "raciocinio": "Compare o alcance da dúvida com o da negação.",
+  "enunciado": "Em “A lo mejor no vieron la señal”, a substituição de “A lo mejor” por “Tal vez” preserva tanto a incerteza do relato quanto a negação sobre a qual ela recai.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O relato apresenta uma hipótese. O que pode ter ocorrido é que as pessoas não tenham visto a placa. As duas expressões mantêm essa leitura.",
+  "pegadinha": "A presença de “no” pode levar à leitura de uma negativa categórica.",
+  "conhecimento": "Uma locução de dúvida pode incidir sobre uma declaração negativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-05",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Afirmação",
+  "subassunto": "Sí adverbial e pronominal",
+  "dificuldade": 5,
+  "raciocinio": "Observe a relação de cada “sí” com a preposição ou o verbo.",
+  "enunciado": "Em “La conductora sí guardó una copia para sí”, apenas o primeiro “sí” reforça a afirmação, embora as duas ocorrências recebam acento gráfico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O primeiro “sí” confirma que a motorista guardou a cópia. Em “para sí”, o pronome remete à própria motorista. As duas formas são acentuadas.",
+  "pegadinha": "A grafia idêntica pode sugerir que ambas as formas confirmam o fato.",
+  "conhecimento": "O acento de “sí” é compatível com o uso adverbial e com o pronominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-06",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Interrogação",
+  "subassunto": "Como em pergunta indireta",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o trecho relata uma pergunta sobre a maneira de agir.",
+  "enunciado": "Em “El inspector preguntó cómo abrieron la caja”, a supressão do acento de “cómo” preservaria a correção gráfica, dado o caráter indireto da pergunta sobre o modo de abertura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inspetor perguntou de que maneira abriram a caixa. A pergunta continua presente no relato indireto. A escrita adequada é “El inspector preguntó cómo abrieron la caja”.",
+  "pegadinha": "A retirada dos sinais de interrogação sugere que o acento também desaparece.",
+  "conhecimento": "O advérbio interrogativo “cómo” conserva o acento em perguntas indiretas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-07",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Exclamação",
+  "subassunto": "Cuán e cuánto",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o termo cujo grau ou quantidade está em destaque.",
+  "enunciado": "Em “¡Cuán lejos queda el refugio!” e “¡Cuánto tardó el rescate!”, os dois advérbios exclamativos são acentuados, mas apenas o segundo modifica diretamente um verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Cuán” intensifica “lejos”, que indica lugar. Já “cuánto” modifica “tardó” e destaca quanto tempo o resgate demorou.",
+  "pegadinha": "O verbo “queda” pode atrair a atenção de quem ignora a função de “lejos”.",
+  "conhecimento": "O advérbio exclamativo pode modificar outro advérbio ou um verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-08",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Invariabilidade",
+  "subassunto": "Solo com valor restritivo",
+  "dificuldade": 5,
+  "raciocinio": "Teste se “solo” equivale a “solamente” e conserve essa leitura.",
+  "enunciado": "Para conservar o sentido de “solamente” em “La cámara solo registra movimientos”, a passagem de “La cámara” a “Las cámaras” exige a redação “Las cámaras solas registran movimientos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na leitura proposta, a câmera registra somente movimentos. No plural, escreve-se “Las cámaras solo registran movimientos”. Com “solas”, atribui-se uma característica às câmeras.",
+  "pegadinha": "A proximidade de “cámaras” favorece uma concordância que altera a leitura.",
+  "conhecimento": "Com sentido de “solamente”, “solo” é advérbio invariável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-09",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Locuções adverbiais",
+  "subassunto": "Sentidos de a medias",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a divisão de uma despesa da execução parcial de uma tarefa.",
+  "enunciado": "Em “Los socios pagaron la reparación a medias” e “El mecánico dejó la reparación a medias”, a locução modifica um verbo e indica, em ambos os casos, que parte do serviço ficou por fazer.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, os sócios dividiram o pagamento em partes iguais. Na segunda, o mecânico deixou o serviço incompleto. A locução tem função adverbial nas duas frases.",
+  "pegadinha": "A repetição de “la reparación” encobre a diferença entre pagar e deixar por terminar.",
+  "conhecimento": "O sentido de “a medias” depende da ação descrita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-10",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Conectores adverbiais",
+  "subassunto": "Adição e concessão",
+  "dificuldade": 5,
+  "raciocinio": "Compare a relação do segundo fato com a expectativa criada pelo primeiro.",
+  "enunciado": "Em “La barrera estaba baja. Aun así, el vehículo avanzó”, trocar “Aun así” por “Asimismo” conservaria a função de conectar os fatos e o valor concessivo do trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A barreira baixa cria a expectativa de que o veículo pare. “Aun así” indica que ele avançou apesar disso. “Asimismo” acrescentaria uma informação, como “além disso”.",
+  "pegadinha": "A semelhança gráfica disfarça a mudança na relação entre os fatos.",
+  "conhecimento": "“Aun así” expressa concessão e “asimismo” pode expressar adição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-11",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Locuções de tempo",
+  "subassunto": "Por de pronto e de pronto",
+  "dificuldade": 5,
+  "raciocinio": "Compare a duração provisória de uma medida com a surpresa de um acontecimento.",
+  "enunciado": "Em “Por de pronto, usaremos el desvío”, suprimir “Por” mantém a função adverbial da expressão, mas troca o sentido de “por enquanto” pelo de “de repente”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Por de pronto” apresenta o uso do desvio como solução provisória. “De pronto” dá ideia de algo súbito. Ambas as expressões funcionam como advérbios.",
+  "pegadinha": "A retirada de uma palavra curta altera o sentido da locução inteira.",
+  "conhecimento": "“Por de pronto” e “de pronto” admitem leituras temporais distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x06-12",
+  "materia": "espanhol",
+  "aula": "espanhol-06",
+  "topico": "Leitura e tradução",
+  "subassunto": "Casi e aproximação",
+  "dificuldade": 5,
+  "raciocinio": "Compare a proximidade de um limite com a indicação de pouca intensidade.",
+  "enunciado": "Em “La rebaja llegó casi al límite previsto”, “casi” admite a tradução “quase” e indica proximidade do limite, sem implicar que a redução tenha sido pequena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Rebaja” significa redução. “Casi” informa que a redução ficou perto de atingir o limite previsto. Se esse limite era alto, a redução pode ter sido grande.",
+  "pegadinha": "A ideia de aproximação pode ser confundida com a de quantidade pequena.",
+  "conhecimento": "“Casi” indica aproximação de um limite e “poco” indica grau baixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-01",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Gênero",
+  "subassunto": "Comuns de dois gêneros",
+  "dificuldade": 5,
+  "raciocinio": "Compare as formas usadas para designar homens e mulheres nas duas profissões.",
+  "enunciado": "Em “El cantante llamó al mecánico”, a referência a duas mulheres permitiria conservar os dois substantivos na forma “La cantante llamó a la mecánico”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A forma “cantante” serve para os dois gêneros. Já o feminino de “mecánico” é “mecánica”. A frase termina em “a la mecánica”.",
+  "pegadinha": "A troca do artigo basta para a primeira profissão.",
+  "conhecimento": "O substantivo comum de dois gêneros conserva a forma ao mudar de gênero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-02",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Gênero",
+  "subassunto": "Epicenos",
+  "dificuldade": 5,
+  "raciocinio": "Separe o gênero do nome da espécie do sexo de cada animal.",
+  "enunciado": "Dado o uso epiceno de “serpiente” em “La serpiente fue capturada”, a identificação posterior do animal como macho permite especificar o sexo na forma “la serpiente macho”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O nome “serpiente” é feminino para os dois sexos. Em “un macho”, o artigo acompanha “macho”. Em “la serpiente macho”, acompanha “serpiente”.",
+  "pegadinha": "O artigo de “un macho” pode induzir à troca do artigo de “serpiente”.",
+  "conhecimento": "Nos epicenos, a indicação do sexo preserva o gênero do nome da espécie.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-03",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Gênero",
+  "subassunto": "Masculinos terminados em -a",
+  "dificuldade": 5,
+  "raciocinio": "Confira o gênero dos nomes que substituem os dois núcleos.",
+  "enunciado": "Em “Se revisaron el sistema y la documentación”, a substituição de “sistema” por “programa” e de “documentación” por “ruta” permite manter os dois artigos nas posições originais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Programa” é masculino, assim como “sistema”. “Ruta” é feminino, assim como “documentación”. A nova sequência é “el programa y la ruta”.",
+  "pegadinha": "Os dois nomes novos terminam em -a e recebem artigos diferentes.",
+  "conhecimento": "A terminação em -a é uma tendência de gênero, com exceções como os masculinos em -ma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-04",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Número",
+  "subassunto": "Plural de nomes em -s",
+  "dificuldade": 5,
+  "raciocinio": "Compare o comportamento da terminação de cada nome ao passar para o singular.",
+  "enunciado": "Ao passar isoladamente para o singular os grupos “los jueves” e “los meses”, a alteração do artigo basta para indicar o novo número em ambos os casos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dia da semana admite “el jueves” e “los jueves”. Já “meses” volta a “mes” no singular.",
+  "pegadinha": "A letra final coincide nas duas formas plurais.",
+  "conhecimento": "Alguns nomes em -s são invariáveis e outros recebem -es no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-05",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Número",
+  "subassunto": "Plural em -es",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua o singular de cada forma e identifique o que foi acrescentado.",
+  "enunciado": "Em “Los colibríes se acercaron a los bebederos”, o plural de “colibrí” segue o mesmo processo de acréscimo de “-es” observado em “camiones”, apesar da diferença entre as terminações dos dois nomes no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "De “colibrí” se obtém “colibríes” com o acréscimo de “-es”. A mesma sequência se junta a “camión” para formar “camiones”.",
+  "pegadinha": "O primeiro singular termina em vogal e o segundo em consoante.",
+  "conhecimento": "Nomes em -í tônico podem formar o plural em -es.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-06",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Classificação",
+  "subassunto": "Composição e número",
+  "dificuldade": 5,
+  "raciocinio": "Analise separadamente a formação da palavra e o número indicado pelo artigo.",
+  "enunciado": "Em “Se encontró un sacacorchos entre los cubiertos”, a passagem de “un sacacorchos” para “unos sacacorchos” altera o número do composto sem modificar sua forma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A palavra reúne “saca” e “corchos”. O “s” já aparece quando se fala de um único utensílio. O artigo distingue as duas formas.",
+  "pegadinha": "O final do segundo elemento pode ser confundido com a marca de plural do composto inteiro.",
+  "conhecimento": "Um composto terminado em -s pode ter a mesma forma nos dois números.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-07",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Classificação",
+  "subassunto": "Coletivo e plural",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o número de grupos do número de integrantes.",
+  "enunciado": "Em “Dos bandadas cruzaron la carretera”, o numeral quantifica grupos de aves, mas o emprego no plural faz de “bandadas” um substantivo individual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cada “bandada” reúne várias aves. O plural indica mais de um grupo e mantém a classificação de coletivo.",
+  "pegadinha": "O plural altera a quantidade de conjuntos.",
+  "conhecimento": "Um substantivo coletivo pode ocorrer no singular ou no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-08",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Classificação",
+  "subassunto": "Próprio, comum, concreto e abstrato",
+  "dificuldade": 5,
+  "raciocinio": "Examine o que cada nome designa e se ele individualiza um ser.",
+  "enunciado": "Em “Lucía dibujó un monstruo que representaba el miedo”, “Lucía” e “monstruo” são concretos, embora apenas o primeiro seja próprio, e “miedo” é abstrato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Lucía” identifica uma pessoa e “monstruo” dá nome genérico a uma criatura imaginária. Ambos designam seres. “Miedo” nomeia um sentimento que depende de alguém que o experimente.",
+  "pegadinha": "Um ser imaginário também pode receber um nome concreto.",
+  "conhecimento": "A distinção entre concreto e abstrato independe da existência real do ser.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-09",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Formação",
+  "subassunto": "Derivação e composição",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra de base e verifique se há uma segunda palavra independente.",
+  "enunciado": "Em “El zapatero dejó un zapato en la vitrina”, “zapatero” deriva de “zapato” e, por reunir a base “zapat-” e o sufixo “-ero”, classifica-se como composto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Zapatero” é o nome de profissão formado a partir de “zapato”. O sufixo “-ero” não é uma segunda palavra nessa formação. Trata-se de um derivado simples.",
+  "pegadinha": "A divisão em base e sufixo pode parecer uma divisão em duas palavras.",
+  "conhecimento": "Derivação por sufixo e composição são processos distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-10",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Classes de palavras",
+  "subassunto": "Substantivo e adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a palavra nomeia alguém ou caracteriza outro nome.",
+  "enunciado": "Em “Una joven encontró a un pasajero joven”, as duas ocorrências de “joven” exercem função de substantivo comum de dois gêneros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira ocorrência, “joven” nomeia a pessoa que encontrou o passageiro. Na segunda, caracteriza “pasajero” e funciona como adjetivo.",
+  "pegadinha": "A forma de “joven” permanece idêntica nas duas posições.",
+  "conhecimento": "O contexto permite distinguir o uso substantivo do uso adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-11",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Vocabulário",
+  "subassunto": "Parentesco e transporte",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua o vínculo familiar a partir de quem fala e identifique o veículo.",
+  "enunciado": "Ao declarar “Mi nuera conducía la furgoneta y mi yerno iba en el camión”, o falante atribui à esposa de seu filho a condução do furgão e situa o marido de sua filha no caminhão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Nuera” é nora e “yerno” é genro. “Furgoneta” corresponde a furgão e “camión” a caminhão. A frase informa quem dirigia o primeiro veículo.",
+  "pegadinha": "É preciso manter cada vínculo familiar associado ao veículo correspondente.",
+  "conhecimento": "Os termos de parentesco por casamento dependem da perspectiva de quem fala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x07-12",
+  "materia": "espanhol",
+  "aula": "espanhol-07",
+  "topico": "Leitura e tradução",
+  "subassunto": "Viagem e bagagem",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada local ao serviço prestado ao viajante.",
+  "enunciado": "Em “Dejé la maleta en la consigna y recogí el billete en la taquilla”, o viajante afirma ter deixado a mala no guarda-volumes e retirado a passagem no setor de achados e perdidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Consigna” designa o guarda-volumes nesse contexto. A retirada da passagem ocorreu na bilheteria, indicada por “taquilla”. O setor de achados e perdidos seria a “oficina de objetos perdidos”.",
+  "pegadinha": "Os locais podem funcionar no mesmo terminal e prestar serviços diferentes.",
+  "conhecimento": "No contexto de viagens, “billete” pode significar passagem e “taquilla”, bilheteria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-01",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Determinativos",
+  "subassunto": "Demonstrativo e pronome",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o demonstrativo acompanha um nome ou ocupa seu lugar.",
+  "enunciado": "Em “Aquellas señales son nuevas, pero estas ya estaban aquí”, “aquellas” e “estas” exercem a mesma função de adjetivo determinativo de “señales”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Aquellas” acompanha o nome “señales”. Já “estas” ocupa o lugar desse nome e funciona como pronome.",
+  "pegadinha": "As duas palavras apontam para sinais, mas só uma acompanha o substantivo.",
+  "conhecimento": "O demonstrativo que acompanha o nome funciona como determinativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-02",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Concordância",
+  "subassunto": "Substantivos de gêneros diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Identifique todos os elementos que recebem a qualidade.",
+  "enunciado": "Em “El túnel y las dos vías laterales permanecen cerrados”, a flexão de “cerrados” continua adequada se a ordem dos termos passar a ser “Las dos vías laterales y el túnel”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O fechamento atinge tanto o túnel quanto as vias. Como o conjunto inclui um nome masculino e outro feminino, usa-se o masculino plural nas duas ordens.",
+  "pegadinha": "A proximidade de “vías” pode sugerir o feminino plural.",
+  "conhecimento": "O adjetivo que qualifica o conjunto de gêneros distintos vai normalmente para o masculino plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-03",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Número",
+  "subassunto": "Gentílicos em í e adjetivos em z",
+  "dificuldade": 5,
+  "raciocinio": "Examine separadamente as terminações dos dois adjetivos.",
+  "enunciado": "Ao passar “una corredora marroquí veloz” para o plural, admitem-se tanto “unas corredoras marroquíes veloces” quanto “unas corredoras marroquís veloces”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O gentílico “marroquí” admite os plurais “marroquíes” e “marroquís”. Em “veloz”, o z final dá lugar a “ces”.",
+  "pegadinha": "Uma das duas formas de plural do gentílico pode soar pouco familiar.",
+  "conhecimento": "Gentílicos em í tônico admitem plural em s ou es.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-04",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Adjetivo e advérbio",
+  "subassunto": "Qualificação após o verbo",
+  "dificuldade": 5,
+  "raciocinio": "Passe o sujeito para o plural e observe quais palavras o acompanham.",
+  "enunciado": "Em “La conductora salió ilesa y habló pausadamente”, tanto “pausadamente”, formado com o sufixo “-mente”, quanto “ilesa” exercem função de advérbio de modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No plural, temos “Las conductoras salieron ilesas y hablaron pausadamente”. “Ilesas” descreve as condutoras e varia com elas. “Pausadamente” indica o modo de falar e permanece igual.",
+  "pegadinha": "As duas palavras aparecem logo depois de verbos.",
+  "conhecimento": "Um adjetivo pode caracterizar o sujeito mesmo depois do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-05",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Apócope",
+  "subassunto": "Possessivos no plural",
+  "dificuldade": 5,
+  "raciocinio": "Compare a marca de gênero e a de número em cada posição.",
+  "enunciado": "Na passagem de “dos propuestas tuyas” e “dos informes tuyos” para “tus propuestas” e “tus informes”, o possessivo anteposto conserva a indicação de número e perde a distinção de gênero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Tuyas” acompanha o feminino e “tuyos”, o masculino. Antes dos nomes, ambos passam a “tus”, cujo s indica plural.",
+  "pegadinha": "A redução do possessivo não elimina todas as marcas de concordância.",
+  "conhecimento": "A forma “tus” acompanha nomes plurais dos dois gêneros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-06",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Posição do adjetivo",
+  "subassunto": "Sentido de único",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a contagem de ocorrências da avaliação de uma característica.",
+  "enunciado": "Em “El viaje ofreció una única oportunidad de descanso”, deslocar “única” para depois de “oportunidad” mantém inequívoca a informação de que houve uma só oportunidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Antes do nome, “única” limita a quantidade a uma. Depois dele, pode qualificar a oportunidade como excepcional. A nova redação deixa de garantir a mesma contagem.",
+  "pegadinha": "A troca de posição preserva a concordância e pode alterar a leitura.",
+  "conhecimento": "A posição de “único” pode distinguir quantidade de excepcionalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-07",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Graus do adjetivo",
+  "subassunto": "Comparação de igualdade e de inferioridade",
+  "dificuldade": 5,
+  "raciocinio": "Mantenha fixos os dois trechos e compare a relação expressa em cada oração.",
+  "enunciado": "Em “El tramo final es tan estrecho como el inicial, pero menos peligroso que el inicial”, a reescrita “El tramo inicial es tan estrecho como el final, pero más peligroso que el final” preserva as duas comparações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A igualdade de largura permite inverter a ordem dos trechos. Se o final é menos perigoso que o inicial, o inicial é mais perigoso que o final.",
+  "pegadinha": "A troca de “menos” por “más” acompanha a inversão dos trechos.",
+  "conhecimento": "A igualdade se expressa por “tan… como” e a desigualdade por “más… que” ou “menos… que”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-08",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Graus do adjetivo",
+  "subassunto": "Comparativos e superlativos orgânicos",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada forma ao grau e ao adjetivo de origem.",
+  "enunciado": "Em “El límite inferior coincide con el valor mínimo”, “inferior” é comparativo orgânico de “bajo”, e “mínimo” é o superlativo orgânico desse mesmo adjetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A série de “bajo” inclui “inferior” e “ínfimo”. “Mínimo” corresponde a “pequeño”, cujo comparativo é “menor”.",
+  "pegadinha": "Os dois termos podem designar o mesmo valor no trecho.",
+  "conhecimento": "“Ínfimo” e “mínimo” pertencem a séries distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-09",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Apócope",
+  "subassunto": "Exceção na redução de santo",
+  "dificuldade": 5,
+  "raciocinio": "Confira as sílabas iniciais do nome próprio.",
+  "enunciado": "Na designação de santos em espanhol, a conservação da forma plena “santo” diante de nomes iniciados por “Do” estende-se aos iniciados por “To”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em geral, usa-se a forma reduzida “san” antes do nome do santo. Os dois inícios indicados conservam “santo”.",
+  "pegadinha": "A posição antes do nome sugere a redução habitual.",
+  "conhecimento": "Os inícios “Do” e “To” são exceções à redução de “santo” para “san”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-10",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Vocabulário",
+  "subassunto": "Calidad e cualidad",
+  "dificuldade": 5,
+  "raciocinio": "Separe o traço individual da avaliação do conjunto.",
+  "enunciado": "Em “La precisión es una cualidad del instrumento que influye en su calidad”, a tradução de “cualidad” e “calidad” por “qualidade” permite intercambiá-los em espanhol sem alterar o sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Cualidad” designa a precisão, um traço específico. “Calidad” expressa a avaliação do instrumento como um todo. A troca desfaz essa distinção.",
+  "pegadinha": "Uma única palavra em português pode traduzir os dois termos.",
+  "conhecimento": "O contexto distingue o atributo individual da qualidade global.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-11",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Determinativos",
+  "subassunto": "Interrogativo e exclamativo",
+  "dificuldade": 5,
+  "raciocinio": "Observe a finalidade de cada fala e a presença do substantivo.",
+  "enunciado": "Na passagem da pergunta “¿Cuántas quejas recibió la oficina?” para a exclamação “¡Cuántas quejas en un día!”, “cuántas” deixa de ser determinativo interrogativo e passa a ser pronome exclamativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na pergunta, “cuántas” acompanha “quejas” e pede uma quantidade. Na exclamação, a palavra continua acompanhando o nome. É um determinativo exclamativo.",
+  "pegadinha": "A mudança de intenção da fala pode sugerir que a palavra passou a substituir o nome.",
+  "conhecimento": "O determinativo exclamativo acompanha o substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x08-12",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Leitura e tradução",
+  "subassunto": "Sentido contextual e concordância",
+  "dificuldade": 5,
+  "raciocinio": "Recupere o singular do adjetivo e identifique o que ele qualifica.",
+  "enunciado": "Em “El informe reproduce dos expresiones soeces del testigo”, a tradução “duas expressões grosseiras” preserva o sentido de “soeces”, cujo singular é “soez”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Soeces” qualifica as expressões registradas. O adjetivo “soez” significa grosseiro e troca o z final por “ces” no plural.",
+  "pegadinha": "O plural pode dificultar o reconhecimento da forma de dicionário.",
+  "conhecimento": "A terminação “-ces” pode corresponder a um singular em z.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-01",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Tratamento plural",
+  "subassunto": "Pessoa do discurso e concordância",
+  "dificuldade": 5,
+  "raciocinio": "Compare o papel de cada sujeito com a pessoa do verbo.",
+  "enunciado": "Na passagem de “Ustedes son testigos” para “Ellas son testigos”, a troca do pronome preserva a pessoa e o número do verbo, mas altera a pessoa do discurso representada pelo sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Ustedes” designa as pessoas a quem se fala. “Ellas” designa aquelas de quem se fala. Ambas as formas se combinam com “son”, na terceira pessoa do plural.",
+  "pegadinha": "A mesma forma verbal encobre uma mudança de interlocução.",
+  "conhecimento": "A segunda pessoa do discurso admite concordância verbal de terceira pessoa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-02",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Reflexivos",
+  "subassunto": "Tratamento informal no plural",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o reflexivo ao novo sujeito.",
+  "enunciado": "Ao passar de “Ustedes se reconocen en la foto” para o tratamento informal com “vosotras”, preserva-se o sentido reflexivo em “Vosotras se reconocéis en la foto”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com “vosotras”, a forma reflexiva é “os”. A redação adequada é “Vosotras os reconocéis en la foto”.",
+  "pegadinha": "A flexão verbal foi ajustada, mas o reflexivo ficou inalterado.",
+  "conhecimento": "O reflexivo de “ustedes” é “se” e o de “vosotras” é “os”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-03",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Pronomes pessoais",
+  "subassunto": "Complemento tônico e átono",
+  "dificuldade": 5,
+  "raciocinio": "Identifique as duas referências à mesma destinatária.",
+  "enunciado": "Em “Te envié una copia a ti”, a passagem ao tratamento formal de uma única passageira se realiza integralmente com a substituição de “ti” por “usted”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Te” também se refere à passageira. No tratamento formal, a frase fica “Le envié una copia a usted”.",
+  "pegadinha": "A mudança de tratamento alcança também o complemento sem preposição.",
+  "conhecimento": "Para o destinatário tratado por “usted”, cabe “le” como objeto indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-04",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Voseo",
+  "subassunto": "Número e pessoa do interlocutor",
+  "dificuldade": 5,
+  "raciocinio": "Confronte o valor de “vos” com o de “tú” e o de “vosotros”.",
+  "enunciado": "Na passagem de “Tú eres la responsable” para “Vos sos la responsable”, o emprego do voseo conserva a pessoa do discurso e o número do destinatário, apesar da mudança na forma verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No voseo exemplificado, “vos” ocupa o lugar de “tú”. A fala continua dirigida a uma única pessoa.",
+  "pegadinha": "A semelhança entre “vos” e “vosotros” pode sugerir plural.",
+  "conhecimento": "O voseo permite dirigir-se a um interlocutor no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-05",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Objetos diretos",
+  "subassunto": "Leísmo admitido",
+  "dificuldade": 5,
+  "raciocinio": "Observe o número, o gênero e o tipo de referente de “le”.",
+  "enunciado": "Em “Al perito lo fotografiaron junto al vehículo”, a substituição de “lo” por “le” é admitida sem que o pronome passe a exercer a função de objeto indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perito é a pessoa fotografada. Admite-se “le” como objeto direto quando se retoma um homem no singular. A função permanece a mesma.",
+  "pegadinha": "A forma “le” pode exercer uma função diferente da habitual.",
+  "conhecimento": "Admite-se o leísmo de pessoa masculina no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-06",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Objetos indiretos",
+  "subassunto": "Laísmo e loísmo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que foi entregue de quem recebeu a entrega.",
+  "enunciado": "Em “A la conductora la entregaron el recibo” e “Al pasajero lo entregaron el recibo”, os desvios no emprego dos pronomes átonos constituem, respectivamente, laísmo e leísmo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O recibo é a coisa entregue. Para indicar quem o recebeu, cabe “le” nas duas frases. O uso de “la” configura laísmo e o de “lo”, loísmo.",
+  "pegadinha": "O segundo desvio recebe o nome da forma empregada indevidamente.",
+  "conhecimento": "O uso indevido de “lo” como objeto indireto caracteriza loísmo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-07",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Colocação pronominal",
+  "subassunto": "Gerúndio e infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Localize o verbo ao qual cada pronome está unido.",
+  "enunciado": "Em “Siguió buscándolas sin encontrarlas”, as duas ocorrências de “las” podem retomar “las llaves”, mas apenas na segunda a posposição do pronome se dá com um infinitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Buscando” é gerúndio e “encontrar” é infinitivo. O pronome pode se unir ao fim de ambas as formas e retomar as mesmas chaves.",
+  "pegadinha": "A posição idêntica do pronome disfarça a diferença entre as formas verbais.",
+  "conhecimento": "Gerúndio e infinitivo admitem pronome átono unido ao final do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-08",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Possessivos",
+  "subassunto": "Artigo após o verbo ser",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a função do possessivo e o verbo que o antecede.",
+  "enunciado": "Em “Tu carpeta está cerrada y la mía está abierta”, pode-se suprimir o artigo de “la mía” nas mesmas condições em que se admite “Esa carpeta es mía”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “la mía” substitui “mi carpeta” e funciona como sujeito. O artigo deve permanecer. Na segunda, o possessivo vem depois de “es” e pode aparecer sem artigo.",
+  "pegadinha": "A presença de “está” depois do possessivo não equivale à de “es” antes dele.",
+  "conhecimento": "A dispensa do artigo após “ser” não se estende ao possessivo que funciona como sujeito nesse exemplo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-09",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Demonstrativos",
+  "subassunto": "Distância e função",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a forma acompanha um nome ou ocupa seu lugar.",
+  "enunciado": "Em “Estas cajas de aquí pesan menos que aquellas de allí”, os demonstrativos distinguem duas distâncias em relação a quem fala, mas apenas “aquellas” funciona como pronome substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Estas” acompanha “cajas” e aponta para perto de quem fala. “Aquellas” substitui o nome e indica as caixas distantes.",
+  "pegadinha": "A concordância no feminino plural é comum às duas funções.",
+  "conhecimento": "O demonstrativo pode acompanhar um nome ou substituí-lo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-10",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Indefinidos",
+  "subassunto": "Determinação e substituição",
+  "dificuldade": 5,
+  "raciocinio": "Examine o que vem depois de cada indefinido.",
+  "enunciado": "Em “Algunos testigos declararon ayer y otros volverán mañana”, a referência imprecisa ao número de testemunhas permite classificar tanto “algunos” quanto “otros” como pronomes que substituem o substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Algunos” acompanha o substantivo “testigos”. Apenas “otros” ocupa o lugar do nome na segunda oração.",
+  "pegadinha": "O sentido indefinido é comum às duas formas, mas a função muda.",
+  "conhecimento": "O indefinido que acompanha um substantivo expresso atua como determinante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-11",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Relativos e interrogativos",
+  "subassunto": "Acento e antecedente",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a palavra retoma um antecedente ou pede uma identificação.",
+  "enunciado": "Em “¿Quiénes son las viajeras a quienes llamaron?”, apenas a primeira ocorrência de “quienes” deve receber acento gráfico, embora ambas integrem a mesma pergunta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Quiénes” pede a identificação das viajantes. A segunda forma retoma “las viajeras” e é um relativo sem acento.",
+  "pegadinha": "Os sinais de interrogação abrangem também a oração relativa.",
+  "conhecimento": "O valor interrogativo determina o acento de “quiénes”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x09-12",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Exclamativos e interrogativos",
+  "subassunto": "Acento de cuántas",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a função de “cuántas” em cada fala.",
+  "enunciado": "Diante de uma fila de passageiras, na passagem de “¿Cuántas faltan?” para “¡Cuántas faltan!”, preserva-se a referência ao grupo feminino, mas a mudança de valor exige a grafia “cuantas” na exclamação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O feminino plural permanece nas duas falas. Tanto o interrogativo quanto o exclamativo recebem acento, de modo que a grafia é “cuántas” em ambas.",
+  "pegadinha": "A mudança de intenção não elimina o acento.",
+  "conhecimento": "“Cuántas” leva acento nos usos interrogativo e exclamativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-01",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Conjugação",
+  "subassunto": "Regularidade e desinências",
+  "dificuldade": 5,
+  "raciocinio": "Compare as terminações do futuro e depois examine o radical no passado.",
+  "enunciado": "Em “Serán testigos y venderán el vehículo”, a coincidência da terminação “-erán” permite classificar os dois verbos como regulares da segunda conjugação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os infinitivos “ser” e “vender” terminam em “-er”. A forma “serán” segue o padrão do futuro, mas “fueron” mostra a irregularidade de “ser” no passado.",
+  "pegadinha": "Uma forma regular pode pertencer a um verbo irregular.",
+  "conhecimento": "A regularidade depende do conjunto da conjugação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-02",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Indicativo",
+  "subassunto": "Presente e passado na primeira pessoa do plural",
+  "dificuldade": 5,
+  "raciocinio": "Compare as terminações de “recibir” e “vender” nos dois tempos.",
+  "enunciado": "Em “Ayer recibimos la carga y vendimos el lote”, apenas “recibimos” poderia ser mantida sem alteração se os dois verbos passassem ao presente do indicativo, com o mesmo sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No presente, dizemos “recibimos” e “vendemos”. No passado concluído, as formas são “recibimos” e “vendimos”.",
+  "pegadinha": "A terminação comum no passado encobre a diferença entre as conjugações.",
+  "conhecimento": "Na primeira pessoa do plural, verbos regulares em “-ir” têm formas iguais no presente e no pretérito perfeito simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-03",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Formas não pessoais",
+  "subassunto": "Gerúndio composto e infinitivo composto",
+  "dificuldade": 5,
+  "raciocinio": "Localize a forma de “haber” que acompanha cada particípio.",
+  "enunciado": "Em “Habiendo revisado los datos, admitimos haber cometido un error”, tanto “habiendo revisado” quanto “haber cometido” são formas compostas sem marca de primeira pessoa do plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Habiendo revisado” é gerúndio composto. “Haber cometido” é infinitivo composto. A marca de quem fala está em “admitimos”.",
+  "pegadinha": "O sujeito comum pode levar a atribuir a mesma flexão às três formas.",
+  "conhecimento": "O infinitivo e o gerúndio compostos mantêm o auxiliar sem flexão pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-04",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Pretéritos",
+  "subassunto": "Pretérito anterior e mais-que-perfeito",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o tempo do auxiliar antes de interpretar a sequência.",
+  "enunciado": "Em “Apenas hubieron pasado los camiones, cerraron el acceso”, a passagem precede imediatamente o fechamento, e “hubieron pasado” está no pretérito pluscuamperfecto do indicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Hubieron pasado” está no pretérito anterior. O auxiliar aparece no pretérito perfeito simples. No mais-que-perfeito, teríamos “habían pasado”.",
+  "pegadinha": "Os dois tempos situam um fato antes de outro no passado.",
+  "conhecimento": "O pretérito anterior combina o perfeito simples de “haber” com o particípio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-05",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Perífrases",
+  "subassunto": "Função dos auxiliares e posição pronominal",
+  "dificuldade": 5,
+  "raciocinio": "Separe o tempo composto do auxiliar da ação em curso.",
+  "enunciado": "Em “Han estado revisando las cámaras”, a substituição de “las cámaras” por “las” admite “Las han estado revisando” e “Han estado revisándolas”, mantendo “revisar” como verbo principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Han estado” traz o auxiliar “estar” em tempo composto. A ação principal aparece em “revisando”. O pronome pode vir antes do conjunto ou unido ao gerúndio.",
+  "pegadinha": "A presença de “haber” pode desviar a atenção do gerúndio final.",
+  "conhecimento": "Na perífrase progressiva, o gerúndio expressa a ação em curso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-06",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Subjuntivo",
+  "subassunto": "Negação de opinião e concordância",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra que determina o número do verbo subordinado.",
+  "enunciado": "Ao negar a opinião em “Creo que el plan de los técnicos funciona”, a redação “No creo que el plan de los técnicos funcionen” preserva a concordância e emprega o modo adequado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O presente do subjuntivo é adequado para expressar a dúvida. O sujeito tem como núcleo “plan”, no singular. A forma correspondente é “funcione”.",
+  "pegadinha": "O plural de “técnicos” pode induzir à flexão no plural.",
+  "conhecimento": "A mudança de modo preserva a concordância com o núcleo do sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-07",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Subjuntivo",
+  "subassunto": "Variantes do imperfeito e do mais-que-perfeito",
+  "dificuldade": 5,
+  "raciocinio": "Compare as terminações em “-ra” e “-se” e verifique se o auxiliar foi mantido.",
+  "enunciado": "Em “Dudaba que recibieran el aviso” e “Dudaba que hubieran recibido el aviso”, as trocas por “recibiesen” e “hubiesen recibido”, respectivamente, preservam o tempo verbal de cada oração subordinada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Recibieran” e “recibiesen” são variantes do imperfeito do subjuntivo. Na segunda frase, a variação recai sobre “haber” e mantém o mais-que-perfeito do subjuntivo.",
+  "pegadinha": "A troca de terminação pode parecer uma mudança de tempo.",
+  "conhecimento": "As duas séries do imperfeito também aparecem no auxiliar do mais-que-perfeito do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-08",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Tempos compostos",
+  "subassunto": "Futuro e condicional",
+  "dificuldade": 5,
+  "raciocinio": "Examine o ponto de referência da previsão e a flexão de “haber”.",
+  "enunciado": "Em “Anunciaron que para el lunes ya habrían terminado las obras”, a conclusão é prevista a partir de um anúncio passado, e “habrían terminado” corresponde ao futuro perfecto de indicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Habrían” está no condicional simples. Com “terminado”, forma o condicional composto. O futuro perfeito seria “habrán terminado”.",
+  "pegadinha": "Uma previsão também pode ter como referência um momento passado.",
+  "conhecimento": "A flexão de “haber” distingue o condicional composto do futuro perfeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-09",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Subjuntivo",
+  "subassunto": "Futuro simples e composto",
+  "dificuldade": 5,
+  "raciocinio": "Compare a vogal final do auxiliar com a das formas do imperfeito.",
+  "enunciado": "A passagem de “quienes presentaren el documento” para “quienes hubieren presentado el documento” conserva o futuro do subjuntivo e passa a apresentar a entrega como concluída em relação a um marco futuro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Presentaren” é futuro simples do subjuntivo. “Hubieren presentado” é o futuro composto desse modo e indica uma possível conclusão até um ponto futuro.",
+  "pegadinha": "“Hubieren” se parece com “hubieran”, forma do imperfeito.",
+  "conhecimento": "O futuro composto do subjuntivo usa “hubiere” ou outra flexão desse tempo seguida de particípio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-10",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Vozes verbais",
+  "subassunto": "Processo e estado",
+  "dificuldade": 5,
+  "raciocinio": "Observe qual auxiliar preserva o tempo e a ação da frase ativa.",
+  "enunciado": "Em “La patrulla bloqueaba los accesos”, a passagem para “Los accesos estaban bloqueados” mantém o pretérito imperfeito e apresenta o bloqueio como passiva de processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Estaban” mantém o imperfeito, mas destaca o estado dos acessos. Para destacar o processo, a construção seria “Los accesos eran bloqueados por la patrulla”.",
+  "pegadinha": "O tempo do auxiliar pode ser preservado mesmo quando o foco muda.",
+  "conhecimento": "Na passiva de processo, o auxiliar é “ser”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-11",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Voz reflexiva",
+  "subassunto": "Tratamento e concordância",
+  "dificuldade": 5,
+  "raciocinio": "Separe o destinatário da fala da pessoa gramatical do verbo.",
+  "enunciado": "Em “Ustedes se afeitaron antes de salir”, a passagem para “Tú te afeitaste antes de salir” mantém o sentido reflexivo e altera apenas o número da flexão verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas frases indicam que cada pessoa se barbeou. “Ustedes” exige a terceira pessoa do plural. Com “tú”, o verbo passa à segunda pessoa do singular.",
+  "pegadinha": "As duas formas se dirigem a quem ouve.",
+  "conhecimento": "A pessoa do discurso pode diferir da pessoa indicada pela flexão verbal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x10-12",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Verbos de mudança",
+  "subassunto": "Início da mudança e estado resultante",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a reação súbita da permanência no estado alcançado.",
+  "enunciado": "Em “Al oír el golpe, se puso pálido y se quedó inmóvil”, apenas a segunda construção destaca a permanência no estado resultante, sem determinar que esse estado seja definitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Se puso pálido” destaca a mudança súbita de cor. “Se quedó inmóvil” enfatiza o estado em que a pessoa permaneceu, ainda que por pouco tempo.",
+  "pegadinha": "Permanecer em um estado não implica que ele dure para sempre.",
+  "conhecimento": "“Quedarse” pode indicar um resultado temporário ou duradouro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-01",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Cardinais",
+  "subassunto": "Apócope em dois blocos",
+  "dificuldade": 5,
+  "raciocinio": "Compare o fim do grupo dos milhares com o fim do número isolado.",
+  "enunciado": "Em espanhol, o número 521.021, considerado isoladamente, admite a escrita por extenso “quinientos veintiún mil veintiuno”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes de “mil”, o numeral 21 perde o “o” final e recebe acento em “veintiún”. O segundo 21 encerra o número e mantém a forma “veintiuno”.",
+  "pegadinha": "Os dois grupos terminam em 21, mas só o primeiro antecede “mil”.",
+  "conhecimento": "A posição de “uno” no numeral composto determina se ocorre apócope.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-02",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Cardinais",
+  "subassunto": "Acentos em números compostos",
+  "dificuldade": 5,
+  "raciocinio": "Confira cada terminação mesmo quando vier antes de “mil”.",
+  "enunciado": "A transcrição de 716.926 como “setecientos dieciséis mil novecientos veintiseis” respeita a grafia espanhola das duas centenas e de seus complementos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As centenas estão bem escritas e “dieciséis” leva acento. O trecho final deve ser “novecientos veintiséis”, com acento também no último “é”.",
+  "pegadinha": "O primeiro acento pode desviar a atenção do segundo.",
+  "conhecimento": "Os cardinais 16 e 26 conservam o acento quando integram números maiores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-03",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Cardinais",
+  "subassunto": "Apócope antes de substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Localize a palavra que vem logo depois de cada unidade final.",
+  "enunciado": "Em “Se revisaron 31.031 vehículos”, a substituição dos algarismos por “treinta y un mil treinta y uno” preservaria a correção da frase em espanhol.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O primeiro “un” está adequado antes de “mil”. O segundo 31 vem antes de “vehículos”, substantivo masculino, e deve ser escrito “treinta y un”.",
+  "pegadinha": "O fim dos algarismos não coincide com o fim da expressão de quantidade.",
+  "conhecimento": "Os compostos de “uno” perdem a vogal final antes de substantivo masculino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-04",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Escala longa",
+  "subassunto": "Milhares de milhões",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quanto vale todo o trecho que antecede “millones”.",
+  "enunciado": "Na escala longa, a expressão “siete mil veintitrés millones ciento seis mil nueve” representa 7.023.106.009, embora “millones” apareça apenas uma vez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O trecho “siete mil veintitrés” indica 7.023 milhões, ou 7.023.000.000. A parte final acrescenta 106.009 unidades.",
+  "pegadinha": "Ler “siete mil” isoladamente desloca o primeiro grupo de algarismos.",
+  "conhecimento": "O fator “millones” se aplica ao número completo que o antecede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-05",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Escala longa",
+  "subassunto": "Millardo e billón",
+  "dificuldade": 5,
+  "raciocinio": "Expresse as duas parcelas em milhões antes de somar.",
+  "enunciado": "Na escala longa do espanhol, a soma de “novecientos noventa y nueve millardos” com “mil millones” pode ser expressa por “un millón de millones”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada “millardo” vale mil milhões. A soma reúne 999.000 milhões e mais 1.000 milhões, totalizando um milhão de milhões, ou “un billón”.",
+  "pegadinha": "O segundo termo acrescenta apenas um “millardo”.",
+  "conhecimento": "Mil unidades de “millardo” equivalem a um “billón”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-06",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Escala longa",
+  "subassunto": "Mil billones e trillón",
+  "dificuldade": 5,
+  "raciocinio": "Converta as duas expressões para a mesma unidade antes de comparar.",
+  "enunciado": "Na escala longa do espanhol, “dos mil billones” equivale a dois quatrilhões na escala curta e corresponde a “un quinto de un trillón”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dois mil “billones” equivalem a dois quatrilhões. Um “trillón” contém um milhão de “billones”. A quinta parte desse total é 200.000 “billones”.",
+  "pegadinha": "A conversão inicial está certa, mas a fração altera a ordem de grandeza.",
+  "conhecimento": "Um “trillón” equivale a mil grupos de “mil billones”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-07",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Ordinais",
+  "subassunto": "Grafia da 22.ª posição",
+  "dificuldade": 5,
+  "raciocinio": "Confira o gênero do primeiro componente nas grafias unida e separada.",
+  "enunciado": "Em espanhol, a posição indicada por “22.ª” pode ser registrada como “vigesimosegunda” ou, em duas palavras, como “vigésima segunda”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na forma unida, o primeiro componente é “vigesimo”, sem acento e com “o” final. Na forma separada, as duas palavras ficam no feminino e “vigésima” recebe acento.",
+  "pegadinha": "Separar o ordinal exige mais que inserir um espaço.",
+  "conhecimento": "A escrita do ordinal composto feminino varia conforme a união dos componentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-08",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Ordinais",
+  "subassunto": "Formas da 12.ª posição",
+  "dificuldade": 5,
+  "raciocinio": "Compare a forma simples com a composição em duas palavras.",
+  "enunciado": "Na expressão “la duodécima inspección”, a troca do ordinal por “décimo segunda” manteria a indicação da 12.ª posição e a correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Duodécima” indica a posição 12. Em duas palavras, a forma feminina é “décima segunda”. Também se pode escrever “decimosegunda”.",
+  "pegadinha": "A terminação em “o” do primeiro componente foi transferida da forma unida para a separada.",
+  "conhecimento": "Na forma separada do ordinal feminino, os dois componentes recebem a marca de feminino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-09",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Fracionários",
+  "subassunto": "Fração e posição",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se cada numeral aponta para uma parte do lote ou para uma posição na fila.",
+  "enunciado": "Em “El undécimo vehículo transportaba un doceavo de la carga”, a fração da carga corresponde ao inverso do número que indica a posição do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Undécimo” situa o veículo na posição 11. O inverso de 11 é 1/11, expresso por “un onceavo”. A fração indicada é 1/12.",
+  "pegadinha": "A proximidade entre 11 e 12 disfarça a troca de denominador.",
+  "conhecimento": "O ordinal “undécimo” e a fração “un doceavo” remetem a números diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-10",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Multiplicativos",
+  "subassunto": "Undécuplo e duodécuplo",
+  "dificuldade": 5,
+  "raciocinio": "Calcule os dois múltiplos da mesma base e compare a diferença com uma fração do maior.",
+  "enunciado": "Um relatório em espanhol registra dois totais como “el undécuplo” e “el duodécuplo” de um mesmo valor positivo. A diferença entre eles equivale a “un doceavo” do maior total.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os totais valem 11 e 12 vezes a base. A diferença é uma vez a base. Dividir o maior total por 12 dá essa mesma quantidade.",
+  "pegadinha": "Usar o menor total como referência mudaria a fração para 1/11.",
+  "conhecimento": "“Duodécuplo” indica doze vezes o valor de referência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-11",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Coletivos",
+  "subassunto": "Docena, decena e quincena",
+  "dificuldade": 5,
+  "raciocinio": "Converta os três coletivos em unidades antes de comparar os lotes.",
+  "enunciado": "Dois lotes descritos em espanhol como “cinco docenas de piezas” e “cuatro quincenas de piezas” contêm, juntos, o equivalente a “doce decenas de piezas”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cinco dúzias somam 60 peças. Quatro grupos de 15 também somam 60. As 120 peças formam doze grupos de dez.",
+  "pegadinha": "“Docena” e “decena” diferem por duas unidades em cada grupo.",
+  "conhecimento": "Na contagem exata, “quincena” reúne quinze unidades e “decena” reúne dez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x11-12",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Coletivos",
+  "subassunto": "Millar e veintena",
+  "dificuldade": 5,
+  "raciocinio": "Determine a fração retirada e converta o saldo em grupos de vinte.",
+  "enunciado": "De um estoque descrito como “un millar de sellos”, retirou-se “un quinto” do total. Em espanhol, o saldo pode ser expresso por “cuarenta y cinco veintenas de sellos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Um milhar contém 1.000 selos. A quinta parte corresponde a 200, restando 800 selos. Esse saldo forma 40 grupos de 20, enquanto 45 grupos somariam 900.",
+  "pegadinha": "O saldo proposto resultaria da retirada de um décimo.",
+  "conhecimento": "Uma “veintena” corresponde a vinte unidades na contagem exata.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-01",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Leitura de cartaz",
+  "subassunto": "Imagem e destinatário",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem pode executar a ação pedida na legenda.",
+  "enunciado": "Um cartaz mostra um ciclista refletido no espelho de um carro e traz a frase “Antes de abrir la puerta, mira quién viene detrás”. O destinatário do aviso é o ciclista que se aproxima por trás.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ciclista aparece no espelho de quem está no carro. O pedido de olhar antes de abrir a porta se dirige a quem vai sair do veículo.",
+  "pegadinha": "Confundir quem aparece em destaque com quem recebe o pedido.",
+  "conhecimento": "A imagem e a ação pedida permitem identificar o destinatário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-02",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Sentido figurado",
+  "subassunto": "Metáfora e contexto",
+  "dificuldade": 5,
+  "raciocinio": "Observe o que muda após a intervenção.",
+  "enunciado": "Em “La curva se había tragado varios coches. Tras la obra, dejó de cobrarse víctimas”, a segunda imagem permite interpretar a primeira como referência a acidentes, sem afirmar que todos eles tenham causado mortes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A curva recebe ações próprias de um ser vivo. A menção às vítimas liga a imagem dos carros engolidos a acidentes. O relato não informa o saldo de cada ocorrência.",
+  "pegadinha": "A referência a vítimas não determina quantas mortes houve.",
+  "conhecimento": "O contexto delimita o alcance de uma metáfora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-03",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Tipos de frase",
+  "subassunto": "Imprecação e exclamação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a reação a um fato do mal desejado a alguém.",
+  "enunciado": "Em “¡Maldita sea tu suerte!” e “¡Qué mala suerte has tenido!”, o segundo enunciado conserva o valor imprecativo do primeiro, com a mudança da referência temporal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira fala lança uma praga. A segunda expressa uma reação ao azar que a pessoa já teve.",
+  "pegadinha": "A pontuação e a palavra “suerte” se repetem nas duas falas.",
+  "conhecimento": "O valor imprecativo depende do mal que se deseja a alguém.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-04",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Organização textual",
+  "subassunto": "Período e locução verbal",
+  "dificuldade": 5,
+  "raciocinio": "Separe os períodos antes de contar os núcleos verbais.",
+  "enunciado": "No parágrafo “La patrulla ha regresado. Los dos agentes han vuelto a la base y han entregado el informe”, há três orações distribuídas em dois períodos, dos quais apenas o segundo é composto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Ha regresado” forma um único núcleo verbal. No segundo período, “han vuelto” e “han entregado” formam dois núcleos, mesmo com um único sujeito expresso.",
+  "pegadinha": "Contar os auxiliares como orações independentes altera o total.",
+  "conhecimento": "Uma locução verbal constitui um só núcleo na contagem das orações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-05",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Tipos de texto",
+  "subassunto": "Descrição e narração",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se há avanço dos acontecimentos.",
+  "enunciado": "Em “La cabina era estrecha. A la izquierda había dos palancas y del techo colgaba una linterna”, predomina a narração, marcada pela passagem da visão geral da cabine aos pormenores do interior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho apresenta o tamanho da cabine e a posição dos objetos. O olhar muda de lugar, mas nenhum acontecimento sucede a outro.",
+  "pegadinha": "A ordem em que se apresentam os detalhes parece uma sequência de fatos.",
+  "conhecimento": "A descrição pode empregar verbos no passado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-06",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Gênero e tipo textual",
+  "subassunto": "Narração em notícia",
+  "dificuldade": 5,
+  "raciocinio": "Observe a função dos detalhes na sequência de ações.",
+  "enunciado": "Na notícia “La barrera, oxidada y torcida, cedió al primer golpe. El guardia salió de la garita y detuvo el tráfico”, a caracterização inicial integra uma sequência predominantemente narrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os adjetivos descrevem a barreira. O trecho conta como ela cedeu e o que o guarda fez em seguida.",
+  "pegadinha": "Os adjetivos ganham destaque logo na abertura.",
+  "conhecimento": "O gênero notícia pode conter uma narração com trechos descritivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-07",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Discurso relatado",
+  "subassunto": "Citação e relato indireto",
+  "dificuldade": 5,
+  "raciocinio": "Delimite a parte atribuída literalmente ao falante.",
+  "enunciado": "Um repórter escreveu “El guía explicó que el paso seguía cerrado” e reproduziu em seguida a fala do guia “Yo crucé ayer a pie”. Apenas na segunda passagem o leitor tem acesso às palavras exatas do guia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O narrador relata a explicação sobre o fechamento com “explicó que”. As aspas delimitam a fala sobre a travessia, em que o guia usa “yo”.",
+  "pegadinha": "As duas informações têm a mesma fonte, mas formas de relato diferentes.",
+  "conhecimento": "Uma passagem pode combinar discurso direto e indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-08",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Dissertação",
+  "subassunto": "Exposição e argumentação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a explicação de um fenômeno da defesa de uma posição.",
+  "enunciado": "Em “La niebla reduce la visibilidad porque las gotas dispersan la luz. Por eso, los objetos lejanos pierden nitidez”, a presença de uma justificativa e de uma consequência caracteriza defesa de tese.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho explica como a neblina afeta a visão. A relação entre causa e efeito organiza a exposição, sem defender um ponto de vista.",
+  "pegadinha": "A explicação causal pode parecer um argumento persuasivo.",
+  "conhecimento": "A finalidade do trecho distingue exposição de argumentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-09",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Injunção",
+  "subassunto": "Infinitivo e obrigação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a função de cada etapa do procedimento.",
+  "enunciado": "No manual “Desconectar el cable. Hay que esperar a que se apague la luz. Retirar la tapa”, a orientação intermediária mantém o caráter instrucional das demais, embora tenha forma verbal distinta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três etapas orientam uma ação. “Hay que esperar” indica uma espera necessária entre desligar o cabo e retirar a tampa.",
+  "pegadinha": "A mudança de construção pode sugerir uma interrupção das instruções.",
+  "conhecimento": "Tanto o infinitivo quanto “hay que” seguido de infinitivo podem transmitir instruções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-10",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Leitura de notícias",
+  "subassunto": "Data da fonte e referência temporal",
+  "dificuldade": 5,
+  "raciocinio": "Localize o momento da fala e o da publicação.",
+  "enunciado": "Uma nota publicada na sexta-feira reproduz a declaração feita na quinta-feira por uma porta-voz. Na fala “Mañana se abrirá el túnel”, a abertura anunciada está prevista para o dia seguinte ao da publicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A porta-voz falou na quinta-feira. Dentro da citação, “mañana” aponta para sexta-feira, dia em que saiu a nota. O dia seguinte ao da publicação seria sábado.",
+  "pegadinha": "Somar um dia à data da publicação desloca a previsão.",
+  "conhecimento": "Na fala reproduzida literalmente, a referência temporal permanece ligada ao momento da declaração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-11",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Leitura de dados",
+  "subassunto": "Número e referente",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada total ao grupo delimitado pelo texto.",
+  "enunciado": "De “De los 80 expedientes revisados, 30 incluían fotografías. En 12 de estos faltaba la firma”, infere-se que, entre os processos com fotografias, 18 tinham assinatura, sem que se determine o total de assinados no lote.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Estos” retoma os 30 processos com fotos. Se faltava assinatura em 12 deles, os outros 18 estavam assinados. Nada se diz sobre as assinaturas nos 50 restantes.",
+  "pegadinha": "Descontar as 12 faltas do lote inteiro pressupõe dados ausentes.",
+  "conhecimento": "O referente do demonstrativo delimita o grupo ao qual o número se aplica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x12-12",
+  "materia": "espanhol",
+  "aula": "espanhol-12",
+  "topico": "Vocabulário contextual",
+  "subassunto": "Substituição e grau de certeza",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a troca preserva tanto o substantivo quanto seu modificador.",
+  "enunciado": "Em “El informe menciona presuntos adeudos por reparaciones de vehículos”, a substituição de “presuntos adeudos” por “deudas pendientes de pago” preserva o grau de certeza atribuído à existência do débito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Adeudos” e “deudas” designam dívidas. “Presuntos” indica que a dívida é suposta. A nova redação apresenta a pendência como existente.",
+  "pegadinha": "A equivalência entre os substantivos encobre a alteração do qualificativo.",
+  "conhecimento": "Uma substituição deve preservar também o grau de certeza da informação.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-01-01",
   "materia": "especial",
   "aula": "especial-06",
@@ -4320,1686 +6000,6 @@ export const FX_02: QuestaoCurso[] = [
   "explicacao": "É a regra do art. 68, § 3º. O sentido contrário permite que o pedestre veja o veículo que se aproxima. A circulação na pista deixa de ser permitida onde a sinalização proibir ou onde a segurança ficar comprometida.",
   "pegadinha": "Achar que, sem acostamento, o pedestre perde a prioridade por estar na pista.",
   "conhecimento": "Via rural sem acostamento: bordo, fila única, sentido contrário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Pedestres",
-  "subassunto": "Ciclista e faixa de travessia",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a pessoa está pedalando ou empurrando a bicicleta.",
-  "enunciado": "O ciclista que atravessa a faixa de pedestres pedalando devagar equipara-se ao pedestre em direitos e deveres, pois o CTB dá essa proteção a quem usa veículo não motorizado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 68, § 1º, equipara ao pedestre o ciclista desmontado, que empurra a bicicleta. Quem atravessa pedalando, ainda que devagar, continua a ser condutor de um veículo e não recebe essa equiparação.",
-  "pegadinha": "Olhar para a fragilidade do ciclista e esquecer a condição de estar desmontado.",
-  "conhecimento": "Equipara-se ao pedestre o ciclista desmontado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Pedestres",
-  "subassunto": "Distância da faixa",
-  "dificuldade": 5,
-  "raciocinio": "Guarde o número redondo da metade: cinquenta, e não cem.",
-  "enunciado": "O pedestre que pretende cruzar a pista deve utilizar a faixa a ele destinada sempre que ela existir a uma distância de até cem metros do ponto em que se encontra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 69 fixa a distância de até cinquenta metros. Além desse limite, o pedestre pode atravessar fora da faixa, com as precauções de segurança e em sentido perpendicular ao eixo da via.",
-  "pegadinha": "Aceitar o número sem conferir, porque a ideia geral do item está certa.",
-  "conhecimento": "Faixa a até cinquenta metros: uso obrigatório.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "O cidadão",
-  "subassunto": "Pedido por escrito",
-  "dificuldade": 5,
-  "raciocinio": "O direito é de pedir e de ter resposta, e não de ser atendido.",
-  "enunciado": "Se uma associação de moradores pedir por escrito a instalação de um semáforo, o órgão de trânsito deverá analisar o pedido e responder também por escrito, ainda que para negá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 72 garante a todo cidadão ou entidade civil o direito de solicitar sinalização, fiscalização e equipamentos de segurança. O art. 73 impõe ao órgão o dever de analisar e de responder por escrito, com a justificativa.",
-  "pegadinha": "Supor que o silêncio do órgão equivale a uma negativa válida.",
-  "conhecimento": "Pedido escrito do cidadão gera resposta escrita do órgão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Educação para o trânsito",
-  "subassunto": "Campanhas",
-  "dificuldade": 5,
-  "raciocinio": "Desconfie de “todas” quando a lei indicou um grupo.",
-  "enunciado": "As campanhas nacionais de trânsito, que têm caráter permanente, devem ser difundidas gratuitamente por todas as emissoras de rádio e televisão, públicas ou privadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 75, § 2º, impõe a difusão gratuita aos serviços de rádio e de sons e imagens explorados pelo poder público. A obrigação não alcança, por essa regra, as emissoras privadas. O caráter permanente das campanhas está certo.",
-  "pegadinha": "Concordar com o item porque a medida parece útil a todos.",
-  "conhecimento": "Difusão gratuita: emissoras exploradas pelo poder público.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-06",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Engenharia de tráfego",
-  "subassunto": "Polo atrativo",
-  "dificuldade": 5,
-  "raciocinio": "A anuência vem antes da aprovação do projeto.",
-  "enunciado": "O projeto de um centro comercial que possa atrair grande volume de veículos depende de anuência prévia do órgão com circunscrição sobre a via e deve prever área de estacionamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 93 trata da edificação que possa se transformar em polo atrativo de trânsito. A aprovação do projeto exige a anuência prévia do órgão da via, a área para estacionamento e a indicação das vias de acesso adequadas.",
-  "pegadinha": "Pensar que o órgão de trânsito só opina depois de a obra estar pronta.",
-  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-07",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Segurança dos veículos",
-  "subassunto": "Tolerância de peso",
-  "dificuldade": 5,
-  "raciocinio": "Some a tolerância ao limite e só então compare com o peso aferido.",
-  "enunciado": "Na pesagem por equipamento, cabe autuação sempre que o peso do veículo superar o limite fixado, e a tolerância serve apenas para dispensar o transbordo da carga.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 99, § 4º, só pode haver autuação na pesagem quando o veículo ultrapassa o limite somado à tolerância. Dentro dessa margem, portanto, não existe a infração por excesso de peso.",
-  "pegadinha": "Ler a tolerância como um desconto na consequência, e não como margem para autuar.",
-  "conhecimento": "Autuação por peso: acima do limite mais a tolerância.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-08",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Segurança dos veículos",
-  "subassunto": "Autorização especial",
-  "dificuldade": 5,
-  "raciocinio": "Autorizar não é o mesmo que assumir o risco.",
-  "enunciado": "A autorização especial de trânsito para veículo de carga fora dos limites de peso e dimensões transfere ao órgão que a concede a responsabilidade pelos danos causados à via no percurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 101, § 2º, afirma que a autorização não exime o beneficiário da responsabilidade pelos danos que o veículo causar à via ou a terceiros. O órgão permite o deslocamento, mas não assume o risco dele.",
-  "pegadinha": "Pensar que o ato do poder público afasta a responsabilidade do particular.",
-  "conhecimento": "Autorização especial permite a viagem; o dano fica com o beneficiário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-09",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Segurança dos veículos",
-  "subassunto": "Veículo de competição",
-  "dificuldade": 5,
-  "raciocinio": "Veículo fora do padrão de fábrica pede autorização própria.",
-  "enunciado": "Um automóvel com características alteradas para competição só pode circular em via pública com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 110 exige os três elementos: a licença especial, o itinerário e o horário. Sem isso, o veículo alterado para competição não pode usar a via pública, nem para ir até o local da prova.",
-  "pegadinha": "Imaginar que basta o veículo estar registrado e licenciado.",
-  "conhecimento": "Veículo de competição na rua: licença especial, itinerário e horário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-10",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Registro",
-  "subassunto": "Mudança de município",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o motivo do novo certificado antes de aplicar o prazo.",
-  "enunciado": "O proprietário que muda seu domicílio para outro município tem trinta dias para tomar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de trinta dias do art. 123, § 1º, vale para a transferência de propriedade. Nos demais casos, como a mudança de município, a alteração de característica e a troca de categoria, as providências devem ser imediatas.",
-  "pegadinha": "Estender a todos os casos o prazo mais conhecido, que é o da venda.",
-  "conhecimento": "Trinta dias só na transferência de propriedade; nos demais casos, imediato.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-11",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Licenciamento",
-  "subassunto": "Mudança de domicílio",
-  "dificuldade": 5,
-  "raciocinio": "Separe os dois documentos: o registro se atualiza, o licenciamento do ano se aproveita.",
-  "enunciado": "Se o proprietário transferir sua residência no meio do ano, o licenciamento já feito no local de origem continuará válido durante aquele exercício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que diz o art. 130, § 2º. A validade do licenciamento de origem até o fim do exercício não dispensa, porém, as providências imediatas para o novo certificado de registro quando há mudança de município.",
-  "pegadinha": "Confundir o registro do veículo com o licenciamento anual.",
-  "conhecimento": "Mudou de domicílio: o licenciamento de origem vale até o fim do exercício.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-09-12",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Registro",
-  "subassunto": "Veículo de leilão",
-  "dificuldade": 5,
-  "raciocinio": "A regra geral exige quitação; procure se o caso está entre as exceções.",
-  "enunciado": "Na transferência de veículo recolhido em depósito e vendido em leilão, dispensa-se a prova de quitação dos débitos anteriores, que devem ser cobrados do antigo proprietário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 124, parágrafo único, dispensa essa comprovação quando a transferência resulta de leilão de veículo recolhido em depósito, de apreensão ou confisco judicial e de doação à administração pública. A dívida continua a existir contra o proprietário anterior.",
-  "pegadinha": "Aplicar ao leilão a regra geral, que exige a quitação dos débitos.",
-  "conhecimento": "Leilão de veículo recolhido: débito antigo fica com o dono antigo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-01",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Empresa de fachada",
-  "dificuldade": 5,
-  "raciocinio": "Veja para que a empresa existia. Se o fim principal era o crime, pense no art. 24.",
-  "enunciado": "Constituída uma madeireira com o fim principal de esconder a extração ilegal de árvores, ela terá a liquidação forçada decretada, e seu patrimônio, tido como instrumento do crime, será perdido em favor do Fundo Penitenciário Nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 24 da Lei 9.605/1998. A empresa criada ou usada principalmente para permitir, facilitar ou ocultar crime ambiental é encerrada à força. Como a própria empresa serviu de ferramenta, o patrimônio dela é tratado como instrumento do crime.",
-  "pegadinha": "Trocar o destino do patrimônio por um fundo ambiental, que não é o citado na lei.",
-  "conhecimento": "Empresa de fachada ambiental: liquidação forçada e patrimônio para o Fundo Penitenciário Nacional.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-02",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Responsabilidade da pessoa jurídica",
-  "dificuldade": 5,
-  "raciocinio": "Faça duas perguntas: quem decidiu? Quem se beneficiou? Um “não” já afasta a empresa.",
-  "enunciado": "Um empregado sem poder de representação vendeu, por conta própria e em proveito só dele, animais silvestres que escondia no depósito da transportadora. Nessa situação, a transportadora responde penalmente pelo fato, em conjunto com o empregado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º exige duas condições juntas: decisão do representante legal, do representante contratual ou do órgão colegiado, e interesse ou benefício da empresa. Aqui faltam as duas, pois o empregado agiu sozinho e só para si. Ele responde; a empresa, não.",
-  "pegadinha": "Achar que basta o crime acontecer dentro da empresa.",
-  "conhecimento": "A empresa responde se quem decide nela mandou e se ela ganhou com isso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-03",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Transação penal",
-  "dificuldade": 5,
-  "raciocinio": "Guarde a ordem: reparar o dano vem antes do acordo com o Ministério Público.",
-  "enunciado": "No crime ambiental de menor potencial ofensivo, a proposta de transação penal só pode ser feita se antes tiver havido a composição do dano ambiental, salvo quando essa composição for comprovadamente impossível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 27 acrescenta uma exigência à transação da Lei 9.099/1995: primeiro se acerta a reparação do dano ao meio ambiente, depois se propõe a pena imediata. A exceção existe para o caso em que compor o dano não é possível e isso está provado.",
-  "pegadinha": "Aplicar a regra comum da transação e esquecer a condição própria da lei ambiental.",
-  "conhecimento": "Transação ambiental: antes, a composição do dano; a exceção é a impossibilidade provada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-04",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Suspensão condicional da pena",
-  "dificuldade": 5,
-  "raciocinio": "Ao ver sursis com crime ambiental, troque o dois pelo três.",
-  "enunciado": "Na condenação por crime ambiental, assim como na regra geral do Código Penal, a suspensão condicional da pena só pode ser aplicada se a pena privativa de liberdade não for superior a dois anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite do Código Penal é de dois anos, mas a Lei 9.605/1998 tem regra própria: no art. 16, a suspensão condicional cabe na condenação a pena privativa de liberdade não superior a três anos. A regra especial prevalece.",
-  "pegadinha": "Levar para a lei ambiental o prazo do Código Penal.",
-  "conhecimento": "Sursis: dois anos no Código Penal, três anos na lei ambiental.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-05",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Pesca com explosivo",
-  "dificuldade": 5,
-  "raciocinio": "Lembre o conceito do art. 36: ele olha para a ação, não para o resultado.",
-  "enunciado": "Um homem lançou explosivo em um rio para capturar peixes e foi abordado por policiais antes de recolher qualquer exemplar. Ainda que nenhum peixe tenha sido capturado, o fato se enquadra no crime de pesca com uso de explosivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 35 pune a pesca com explosivo com reclusão de 1 a 5 anos. E o art. 36 considera pesca todo ato tendente a retirar, extrair, coletar ou capturar o peixe. Como basta o ato voltado à captura, o crime está completo mesmo sem peixe na mão.",
-  "pegadinha": "Exigir o peixe capturado para reconhecer a pesca.",
-  "conhecimento": "Na lei ambiental, pescar já é o ato que tende a retirar o peixe da água.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-06",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Pichação e grafite",
-  "dificuldade": 5,
-  "raciocinio": "Verifique dois pontos: a finalidade de valorizar e a autorização de quem responde pelo bem.",
-  "enunciado": "O artista que grafita o muro de uma casa, com o consentimento do proprietário e para valorizar o imóvel, comete o crime de pichação, já que a concordância do dono não afasta a proteção ao ordenamento urbano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 65, § 2º, diz que não é crime o grafite feito para valorizar o patrimônio, como manifestação artística, desde que consentido pelo proprietário e, quando couber, pelo locatário. Em bem público, é preciso autorização do órgão competente.",
-  "pegadinha": "Tratar grafite autorizado e pichação como a mesma conduta.",
-  "conhecimento": "Grafite artístico e consentido não é crime; pichar é.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-07",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Crimes contra a administração ambiental",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte o que a conduta atinge. Aqui, atinge o trabalho do fiscal, e isso basta.",
-  "enunciado": "O dono de um sítio que tranca a porteira para impedir a entrada de fiscais ambientais em serviço comete apenas infração administrativa, pois a lei ambiental reserva a punição penal para quem causa dano ao meio ambiente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 69 da Lei 9.605/1998 torna crime obstar ou dificultar a ação fiscalizadora do poder público em questões ambientais, com detenção de 1 a 3 anos e multa. Não é preciso provar dano à natureza: o que se protege é a fiscalização.",
-  "pegadinha": "Pensar que crime ambiental sempre depende de dano ao ambiente.",
-  "conhecimento": "Atrapalhar a fiscalização ambiental é crime (art. 69).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-08",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Unidade de conservação",
-  "dificuldade": 5,
-  "raciocinio": "Confira três dados: o lugar, o equipamento e a falta de licença.",
-  "enunciado": "Dois homens foram flagrados dentro de uma unidade de conservação com armadilhas e redes próprias para caça, sem licença. Mesmo que não tenham abatido nem capturado animal algum, a entrada nessas condições já configura crime ambiental.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 52 pune quem penetra em unidade de conservação levando substâncias ou instrumentos próprios para caça ou para exploração de produtos florestais, sem licença. A lei se antecipa: entrar equipado já é crime, sem precisar de caça.",
-  "pegadinha": "Ver a conduta só como preparação para a caça, sem punição.",
-  "conhecimento": "Entrar em unidade de conservação com instrumento de caça, sem licença, já é crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-09",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Compra de madeira",
-  "dificuldade": 5,
-  "raciocinio": "Note a finalidade: a compra era para revenda, e o dever de exigir o documento é do comprador.",
-  "enunciado": "O dono de um depósito comprou madeira para revenda sem pedir ao vendedor a licença e sem ficar com a via do documento que acompanha o produto. Nessa situação, o próprio comprador comete crime ambiental.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 46 pune quem recebe ou adquire, para fins comerciais ou industriais, madeira, lenha, carvão e outros produtos de origem vegetal sem exigir a licença do vendedor e sem se munir da via que deve acompanhar o produto até o beneficiamento.",
-  "pegadinha": "Achar que só quem corta ou vende a madeira responde.",
-  "conhecimento": "Quem compra madeira para comércio sem exigir licença também comete crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-10",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Guarda doméstica de animal silvestre",
-  "dificuldade": 5,
-  "raciocinio": "Antes de pensar no perdão, veja se a espécie está ameaçada.",
-  "enunciado": "Encontrada em uma residência uma ave silvestre de espécie ameaçada de extinção, bem cuidada e mantida como animal de estimação, o juiz pode, conforme as circunstâncias, deixar de aplicar a pena ao morador.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O perdão do art. 29, § 2º, vale para a guarda doméstica de espécie silvestre “não considerada ameaçada de extinção”. Como a ave do caso é ameaçada, o benefício não cabe, por melhor que ela seja tratada. A ameaça de extinção ainda aumenta a pena.",
-  "pegadinha": "Olhar para o bom trato do animal e esquecer a condição da espécie.",
-  "conhecimento": "Perdão na guarda doméstica: só para espécie não ameaçada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-11",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Maus-tratos a cão e gato",
-  "dificuldade": 5,
-  "raciocinio": "Procure os dois verbos da regra: realizar e permitir.",
-  "enunciado": "O tutor que permite que façam, com fim estético, uma tatuagem em seu gato fica sujeito à mesma pena prevista para os maus-tratos a cães e gatos, ainda que não tenha feito ele mesmo o desenho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 15.150/2025 incluiu no art. 32 a tatuagem e o piercing com fins estéticos em cães e gatos. Responde quem realiza e também quem permite. A pena é a dos maus-tratos a cão e gato, mais alta que a dos outros animais.",
-  "pegadinha": "Punir só quem faz a tatuagem e deixar de fora quem autoriza.",
-  "conhecimento": "Tatuagem ou piercing estético em cão e gato: responde quem faz e quem permite.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-10-12",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes ambientais",
-  "subassunto": "Poluição",
-  "dificuldade": 5,
-  "raciocinio": "Desconfie de “só” e de “dano efetivo” quando a lei também pune o risco.",
-  "enunciado": "O crime de poluição só se configura quando a perícia comprova dano efetivo à saúde humana, não bastando que o nível de poluição possa causar esse dano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 54 fala em poluição em níveis que “resultem ou possam resultar” em danos à saúde humana, ou que provoquem mortandade de animais ou destruição significativa da flora. A possibilidade de dano à saúde já basta, sem esperar alguém adoecer.",
-  "pegadinha": "Ler só a palavra “resultem” e pular o “possam resultar”.",
-  "conhecimento": "Poluição: dano à saúde causado ou apenas possível já configura o crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-01",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Convênios",
-  "dificuldade": 5,
-  "raciocinio": "Desconfie de proibição que o texto da norma não traz.",
-  "enunciado": "Pelo Decreto nº 1.655/1995, a PRF exerce os poderes de autoridade de polícia de trânsito, mas não pode firmar convênio com outras organizações, porque a fiscalização das rodovias federais é tarefa que só ela executa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, II, junta as duas coisas. A PRF exerce os poderes de autoridade de polícia de trânsito, inspeciona e fiscaliza o trânsito e pode “efetuar convênios específicos com outras organizações similares”. Trabalhar em conjunto não tira dela a competência.",
-  "pegadinha": "Transformar a competência própria em proibição de cooperar.",
-  "conhecimento": "A PRF pode firmar convênios específicos com organizações similares (Decreto 1.655, art. 1º, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-02",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Franco acesso",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a PRF fiscaliza aquele lugar. Se não, o franco acesso não existe.",
-  "enunciado": "De folga, um policial rodoviário federal apresentou a identidade funcional para entrar sem pagar em um show particular, longe de qualquer rodovia. Nessa situação, o Decreto nº 1.655/1995 garante a ele o ingresso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º assegura franco acesso “aos locais sob fiscalização do órgão”, nos termos da legislação em vigor. Um show particular, longe da rodovia, não é local fiscalizado pela PRF. Usar o documento para entrar de graça ali não tem amparo no decreto.",
-  "pegadinha": "Ler “franco acesso” e parar antes de “locais sob fiscalização do órgão”.",
-  "conhecimento": "Identidade funcional: franco acesso só aos locais sob fiscalização da PRF.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-03",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Patrulhamento ostensivo",
-  "dificuldade": 5,
-  "raciocinio": "Complete a lista do inciso I: ordem, pessoas e patrimônio, da União e de terceiros.",
-  "enunciado": "De acordo com o Decreto nº 1.655/1995, as operações de segurança pública da PRF nas rodovias federais visam proteger o patrimônio da União, ficando a proteção do patrimônio de particulares a cargo das polícias estaduais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, I, diz que o patrulhamento ostensivo busca preservar a ordem, a incolumidade das pessoas, “o patrimônio da União e o de terceiros”. O patrimônio de particulares, como a carga de um caminhão, também está incluído.",
-  "pegadinha": "Imaginar que um órgão federal só protege bens federais.",
-  "conhecimento": "O patrulhamento da PRF protege a ordem, as pessoas e o patrimônio da União e de terceiros.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-04",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Escolta de autoridades",
-  "dificuldade": 5,
-  "raciocinio": "Procure no fim do inciso expressões como “e outras”. Elas abrem a lista.",
-  "enunciado": "A PRF pode planejar e executar a escolta de um governador de estado em deslocamento por rodovia federal, quando necessário e sob a coordenação do órgão competente, embora o Decreto nº 1.655/1995 não cite esse cargo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, VIII, cita o Presidente da República, Ministros de Estado, Chefes de Estado e diplomatas estrangeiros e termina com “e outras autoridades”. A lista é aberta. As condições são duas: quando necessário e sob a coordenação do órgão competente.",
-  "pegadinha": "Tratar a lista de autoridades como fechada.",
-  "conhecimento": "Escolta de autoridades pela PRF: lista aberta, quando necessário e sob coordenação do órgão competente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-05",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Livre circulação",
-  "dificuldade": 5,
-  "raciocinio": "Decore os três exemplos do inciso VI. O item costuma tirar um deles.",
-  "enunciado": "Pelo Decreto nº 11.348/2023, cabe à PRF assegurar a livre circulação nas rodovias federais em caso de sinistro de trânsito, mas não em caso de manifestação social, hipótese em que a competência passa à polícia militar do estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 58, VI, manda a PRF assegurar a livre circulação das vias, “notadamente em casos de acidentes de trânsito, manifestações sociais e calamidades públicas”. A manifestação que bloqueia a rodovia federal está citada de forma expressa entre as situações de atuação da PRF.",
-  "pegadinha": "Separar o protesto da livre circulação, como se fosse assunto só de outra polícia.",
-  "conhecimento": "Livre circulação: a PRF atua em sinistros, manifestações sociais e calamidades.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-06",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Problemas da via",
-  "dificuldade": 5,
-  "raciocinio": "Separe a medida de emergência, como sinalizar e desviar, da obra definitiva.",
-  "enunciado": "Ao constatar que um defeito na pista ameaça a segurança do trânsito em rodovia federal, a PRF deve informar o órgão de infraestrutura, podendo também solicitar e adotar medidas emergenciais de proteção, nos termos do Decreto nº 11.348/2023.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 58, IX, atribui à PRF informar o órgão de infraestrutura sobre as condições da via, da sinalização e do tráfego que comprometam a segurança, além de solicitar e adotar medidas emergenciais. Consertar a pista de forma definitiva continua com o órgão de infraestrutura.",
-  "pegadinha": "Achar que a PRF só avisa ou, no outro extremo, que ela refaz a pista.",
-  "conhecimento": "Defeito na via: a PRF informa, solicita e adota medida emergencial; o conserto é do órgão de infraestrutura.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-07",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Troca de informações",
-  "dificuldade": 5,
-  "raciocinio": "Pense em quem precisa saber o que ocorre na rodovia. Todos esses órgãos precisam.",
-  "enunciado": "O Decreto nº 11.348/2023 prevê que a PRF mantenha articulação com órgãos de trânsito, transporte, segurança pública, inteligência e defesa civil para promover o intercâmbio de informações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o conteúdo do art. 58, VII. A PRF recebe e repassa informações a vários órgãos, não só às polícias. A defesa civil, por exemplo, ajuda em calamidades que atingem a rodovia, e os órgãos de inteligência ajudam no combate ao crime.",
-  "pegadinha": "Restringir a troca de informações aos órgãos policiais.",
-  "conhecimento": "A PRF troca informações com órgãos de trânsito, transporte, segurança, inteligência e defesa civil.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-08",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Prevenção de acidentes",
-  "dificuldade": 5,
-  "raciocinio": "Procure a palavra de tempo do item e compare com “contínuo e permanente”.",
-  "enunciado": "O trabalho de prevenção de acidentes atribuído à PRF pelo Decreto nº 11.348/2023 tem caráter temporário, concentrando-se nos feriados prolongados e nas férias escolares, épocas de maior movimento nas rodovias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 58, VIII, fala em trabalho “contínuo e permanente” de prevenção de acidentes de trânsito, ao lado das atividades de orientação e educação para a segurança. A PRF pode reforçar as ações nos feriados, mas a prevenção ocorre o ano todo.",
-  "pegadinha": "Confundir as operações reforçadas dos feriados com a regra da norma.",
-  "conhecimento": "Prevenção de acidentes pela PRF: trabalho contínuo e permanente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-09",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Decreto 9.662 e Decreto 11.348",
-  "dificuldade": 5,
-  "raciocinio": "Guarde o par de números: 47 no decreto antigo, 58 no atual.",
-  "enunciado": "A lista de competências da PRF que constava do art. 47 do Decreto nº 9.662/2019 passou a constar do art. 58 do Anexo I do Decreto nº 11.348/2023, norma que hoje trata da estrutura do Ministério da Justiça e Segurança Pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Decreto 9.662/2019 foi substituído. Quem estuda por material antigo encontra a lista no art. 47, mas a norma em vigor é o Decreto 11.348/2023, art. 58 do Anexo I. O conteúdo da lista é o mesmo, com doze incisos.",
-  "pegadinha": "Achar que a troca do decreto acabou com as competências ou que o art. 47 ainda está em vigor.",
-  "conhecimento": "Competências da PRF: saiu o art. 47 do Decreto 9.662/2019, vale o art. 58 do Decreto 11.348/2023.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-10",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Remoção e escolta de carga",
-  "dificuldade": 5,
-  "raciocinio": "Separe quem faz o serviço, que pode ser uma empresa, de quem autoriza e fiscaliza, que é a PRF.",
-  "enunciado": "Credenciar e fiscalizar os serviços de recolhimento, remoção e guarda de veículos e animais, bem como os de escolta de produtos perigosos e de cargas superdimensionadas, está entre as competências da PRF no Decreto nº 11.348/2023.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 58, X, reúne esses serviços. Eles podem ser feitos por empresas, mas é a PRF que as credencia, fiscaliza e cobra medidas de segurança. O inciso inclui os animais, que também são recolhidos quando ficam soltos na rodovia.",
-  "pegadinha": "Pensar que, se uma empresa faz o serviço, a PRF não tem mais responsabilidade sobre ele.",
-  "conhecimento": "A PRF credencia e fiscaliza remoção, guarda e escolta (Decreto 11.348, art. 58, X).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-11",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Escolta fora da rodovia",
-  "dificuldade": 5,
-  "raciocinio": "Veja qual decreto o item cita. O de 2023 vai além da rodovia.",
-  "enunciado": "O Decreto nº 11.348/2023 permite que a PRF execute a escolta de autoridades também fora das rodovias e estradas federais, quando houver solicitação da autoridade competente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 58, XI, prevê a escolta dos deslocamentos de autoridades “nas rodovias e nas estradas federais, e em outras áreas, quando solicitado pela autoridade competente”. O Decreto 1.655/1995, mais antigo, limita a lista toda ao âmbito das rodovias federais.",
-  "pegadinha": "Aplicar ao decreto atual o limite territorial do decreto de 1995.",
-  "conhecimento": "Escolta de autoridades: nas rodovias e, se solicitado, em outras áreas (art. 58, XI).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-11-12",
-  "materia": "especial",
-  "aula": "especial-10",
-  "topico": "Competências da PRF",
-  "subassunto": "Vínculo da PRF",
-  "dificuldade": 5,
-  "raciocinio": "Lembre a função principal: segurança pública. Ela leva ao Ministério da Justiça.",
-  "enunciado": "Por atuar no âmbito das rodovias federais, a PRF é definida no Decreto nº 1.655/1995 como órgão permanente integrante da estrutura do ministério responsável pela área de transportes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º do decreto diz que a PRF é “órgão permanente, integrante da estrutura regimental do Ministério da Justiça”. Ela é órgão de segurança pública. Quem cuida da obra e da conservação da rodovia é a área de transportes.",
-  "pegadinha": "Ligar a PRF aos transportes só porque ela trabalha na rodovia.",
-  "conhecimento": "A PRF integra a estrutura do Ministério da Justiça.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-01",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Cópia autenticada",
-  "dificuldade": 5,
-  "raciocinio": "Procure a expressão “ainda que” no artigo. Ela amplia a proteção.",
-  "enunciado": "A proibição de reter documento de identificação pessoal alcança apenas o original, podendo a empresa ficar com a fotocópia autenticada que lhe foi apresentada, já que o titular continua com o documento verdadeiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º da Lei 5.553/1968 proíbe reter qualquer documento de identificação pessoal, “ainda que apresentado por fotocópia autenticada ou pública-forma”. A cópia autenticada entregue pela pessoa tem, para essa lei, a mesma proteção do original.",
-  "pegadinha": "Achar que a cópia vale menos e pode ficar com quem a recebeu.",
-  "conhecimento": "É proibido reter documento de identificação, mesmo em fotocópia autenticada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-02",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Prazo para anotar dados",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte para que o documento foi pedido. Ato ou cadastro: até 5 dias. Entrada em prédio: na hora.",
-  "enunciado": "Para realizar um cadastro, uma empresa exigiu a identidade de um cliente, anotou os dados necessários e devolveu o documento três dias depois. Nessa situação, a empresa agiu dentro do prazo que a lei admite.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º permite que quem exige o documento para a realização de determinado ato extraia os dados de seu interesse no prazo de até 5 dias, devolvendo-o em seguida. Três dias cabem nesse prazo. Passado o limite, só ordem judicial autoriza a retenção.",
-  "pegadinha": "Aplicar a esse caso a devolução imediata, que vale para a entrada em prédios.",
-  "conhecimento": "Documento exigido para realizar um ato: até 5 dias para extrair os dados e devolver.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-03",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Retenção além do prazo",
-  "dificuldade": 5,
-  "raciocinio": "Quando a lei diz “somente”, nenhuma outra solução do item serve.",
-  "enunciado": "Passados os cinco dias para a extração dos dados, quem exigiu o documento pode continuar com ele se comunicar o motivo por escrito ao titular e fixar nova data para a devolução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º, § 1º, é fechado: além do prazo de 5 dias, “somente por ordem judicial” pode ser retido documento de identificação pessoal. Aviso por escrito e nova data não substituem a decisão do juiz.",
-  "pegadinha": "Aceitar um aviso formal no lugar da ordem judicial.",
-  "conhecimento": "Depois de 5 dias, só ordem judicial autoriza reter o documento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-04",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Órgãos públicos",
-  "dificuldade": 5,
-  "raciocinio": "Confira três pontos: quem reteve, qual documento e por quanto tempo.",
-  "enunciado": "O órgão público que, sem ordem judicial, fica por um mês com o título de eleitor de um cidadão para conferir um cadastro descumpre a lei sobre documentos de identificação, que também obriga as pessoas jurídicas de direito público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º dirige a proibição a qualquer pessoa física e a qualquer pessoa jurídica, “de direito público ou de direito privado”. O título de eleitor está na lista de documentos protegidos. Um mês passa muito do prazo de 5 dias do art. 2º.",
-  "pegadinha": "Supor que a administração pública pode reter documento por ter fé pública.",
-  "conhecimento": "A proibição de reter documento vale para particulares e para órgãos públicos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-05",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Entrada em prédio particular",
-  "dificuldade": 5,
-  "raciocinio": "Se o documento serviu só para entrar, a resposta é devolução imediata.",
-  "enunciado": "A portaria de um prédio comercial particular pode ficar com a identidade do visitante por até cinco dias, porque a devolução imediata do documento só é obrigatória na entrada de órgãos públicos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º, § 2º, fala na entrada de pessoa “em órgãos públicos ou particulares”. Nos dois casos, os dados são anotados no ato e o documento é devolvido imediatamente. O prazo de até 5 dias é de outra situação: a realização de determinado ato.",
-  "pegadinha": "Misturar as duas regras de tempo e limitar a devolução imediata aos órgãos públicos.",
-  "conhecimento": "Entrada em prédio público ou particular: anota os dados e devolve na hora.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-06",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Responsável",
-  "dificuldade": 5,
-  "raciocinio": "Veja se havia ordem e se ela foi cumprida ou desrespeitada.",
-  "enunciado": "Um recepcionista reteve a identidade de um visitante cumprindo ordem escrita do gerente da empresa. Nessa situação, quem responde pela contravenção é o gerente, que ordenou o ato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º, parágrafo único, considera responsável “quem houver ordenado o ato que ensejou a retenção”. O executante só responde no lugar dele se tiver desobedecido a ordens ou instruções expressas. Aqui ele obedeceu, então a responsabilidade é de quem mandou.",
-  "pegadinha": "Punir quem segurou o documento sem perguntar de quem veio a ordem.",
-  "conhecimento": "Retenção por empregado: responde quem ordenou, salvo desobediência do executante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-07",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Consequência da retenção",
-  "dificuldade": 5,
-  "raciocinio": "Guarde a palavra “contravenção”. Ela elimina tanto “sem punição penal” quanto “crime”.",
-  "enunciado": "A retenção ilegal de documento de identificação gera apenas o dever de indenizar o titular, uma vez que a Lei nº 5.553/1968 não prevê punição penal para quem pratica essa conduta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê, sim. O art. 3º diz que a retenção “constitui contravenção penal”, com pena de prisão simples de 1 a 3 meses ou multa. O dever de indenizar pode existir, mas não é a única consequência.",
-  "pegadinha": "Tratar o assunto como simples problema entre particulares.",
-  "conhecimento": "Reter documento de identificação é contravenção penal: prisão simples de 1 a 3 meses ou multa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-08",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Documentos protegidos",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a lista começa com “qualquer documento” e só depois dá exemplos.",
-  "enunciado": "A certidão de casamento, embora não tenha fotografia do titular, está entre os documentos cuja retenção é proibida pela Lei nº 5.553/1968.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º traz exemplos de documentos protegidos: comprovante de quitação com o serviço militar, título de eleitor, carteira profissional, certidões de nascimento e de casamento, comprovante de naturalização e carteira de identidade de estrangeiro. Foto não é requisito.",
-  "pegadinha": "Pensar que só documento com foto serve para identificar a pessoa.",
-  "conhecimento": "Certidões de nascimento e de casamento também não podem ser retidas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-09",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Quem não pode reter",
-  "dificuldade": 5,
-  "raciocinio": "Releia o começo do artigo: “nenhuma pessoa física”. Dívida não cria exceção.",
-  "enunciado": "A proibição de reter documento de identificação se dirige às empresas e aos órgãos públicos, de modo que não comete infração a pessoa física que guarda a identidade de outra como garantia de pagamento de uma dívida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º começa justamente pela pessoa física: “a nenhuma pessoa física, bem como a nenhuma pessoa jurídica”, é lícito reter documento. Usar a identidade de alguém como garantia de dívida é retenção ilegal e configura contravenção penal.",
-  "pegadinha": "Imaginar que a lei só trata de portarias, empresas e repartições.",
-  "conhecimento": "Nem pessoa física nem pessoa jurídica pode reter documento de identificação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-10",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Dois prazos",
-  "dificuldade": 5,
-  "raciocinio": "Monte duas colunas: “para entrar” e “para fazer um ato”. Cada uma tem seu tempo.",
-  "enunciado": "A lei fixa dois tempos diferentes: na entrada de pessoa em órgão público ou particular, a devolução do documento é imediata; na exigência para a realização de determinado ato, a extração dos dados pode levar até cinco dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas regras estão no art. 2º. O caput cuida da exigência para a realização de determinado ato e dá até 5 dias. O § 2º cuida da entrada em órgãos públicos ou particulares e manda anotar os dados no ato e devolver imediatamente.",
-  "pegadinha": "Achar que uma das regras anulou a outra.",
-  "conhecimento": "Entrada: devolução imediata. Realização de ato: até 5 dias.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-11",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Carteira profissional",
-  "dificuldade": 5,
-  "raciocinio": "Pense na lista do art. 1º: militar, eleitor, profissional, nascimento, casamento, naturalização e estrangeiro.",
-  "enunciado": "A carteira profissional fica fora da proteção da Lei nº 5.553/1968, por ser documento ligado ao contrato de trabalho, e não à identificação da pessoa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º cita a carteira profissional de forma expressa, ao lado do título de eleitor e das certidões. Ela é documento de identificação para os efeitos dessa lei, e sua retenção ilegal também é contravenção.",
-  "pegadinha": "Deixar a ligação com o emprego afastar a proteção que a lei deu ao documento.",
-  "conhecimento": "A carteira profissional está na lista de documentos que não podem ser retidos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-12-12",
-  "materia": "especial",
-  "aula": "especial-04",
-  "topico": "Documentos de identificação",
-  "subassunto": "Natureza da infração",
-  "dificuldade": 5,
-  "raciocinio": "Veja qual é o verbo punido. É “reter”, e não “perder” ou “estragar”.",
-  "enunciado": "Quem retém ilegalmente documento de identificação está sujeito a prisão simples ou multa, ainda que depois devolva o documento ao titular em perfeito estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º pune “a retenção” do documento, sem exigir perda, dano ou prejuízo. Feita a retenção ilegal, a contravenção já ocorreu, e devolver depois não a apaga. A pena é prisão simples de 1 a 3 meses ou multa.",
-  "pegadinha": "Achar que a devolução posterior faz a infração desaparecer.",
-  "conhecimento": "A contravenção está na retenção; devolver depois não a desfaz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-01",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Vicaricídio",
-  "dificuldade": 5,
-  "raciocinio": "Veja para quem o sofrimento foi dirigido. Se a morte serviu para atingir a mulher, pense em vicaricídio.",
-  "enunciado": "Um homem matou o enteado da ex-companheira, no contexto de violência doméstica e familiar, com o fim específico de causar sofrimento a ela. Nessa situação, o crime praticado integra o rol dos crimes hediondos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A conduta é vicaricídio (art. 121-B do Código Penal): matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher para causar a ela sofrimento, punição ou controle, na violência doméstica. O crime entrou no rol da Lei 8.072/1990 em 2026, no inciso I-C do art. 1º.",
-  "pegadinha": "Procurar laço de sangue entre a vítima e a mulher, quando a lei cita também o enteado e o dependente.",
-  "conhecimento": "Vicaricídio é hediondo desde 2026 (Lei 8.072, art. 1º, I-C).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-02",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Lesão corporal seguida de morte",
-  "dificuldade": 5,
-  "raciocinio": "Diante de lesão corporal, pergunte quem era a vítima e onde ocorreu. Sem um desses dados, não é hediondo.",
-  "enunciado": "A lesão corporal dolosa seguida de morte é crime hediondo em qualquer circunstância, pois o resultado mais grave, a morte da vítima, dispensa exame sobre quem ela era ou onde o fato ocorreu.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Esse crime só é hediondo em três casos do art. 1º, I-A: contra agentes de segurança e seus familiares, por causa da função; contra membros do Judiciário, do Ministério Público, da Defensoria e da Advocacia Pública, oficiais de justiça e familiares; ou nas dependências de instituição de ensino. Uma briga de bar que termina em morte fica fora.",
-  "pegadinha": "Deixar a gravidade do resultado decidir, quando é o rol da lei que decide.",
-  "conhecimento": "Lesão seguida de morte só é hedionda contra certas vítimas ou em instituição de ensino.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-03",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Lesão em instituição de ensino",
-  "dificuldade": 5,
-  "raciocinio": "Separe as três alíneas: duas olham para a vítima, uma olha para o lugar.",
-  "enunciado": "A lesão corporal dolosa de natureza gravíssima praticada dentro de uma escola é crime hediondo, ainda que a vítima seja um visitante, sem cargo público nem vínculo com a instituição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A alínea “c” do art. 1º, I-A, leva em conta o lugar: basta que a lesão gravíssima ou seguida de morte ocorra nas dependências de instituição de ensino. A lei não pede que a vítima seja aluno, funcionário ou servidor público. A regra entrou em 2025.",
-  "pegadinha": "Exigir uma condição da vítima que a lei só pede nas alíneas “a” e “b”.",
-  "conhecimento": "Lesão gravíssima em instituição de ensino é hedionda, seja quem for a vítima.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-04",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Instigação ao suicídio",
-  "dificuldade": 5,
-  "raciocinio": "Procure o meio usado. Sem rede ou transmissão em tempo real, fica fora do rol.",
-  "enunciado": "O induzimento ao suicídio é crime hediondo qualquer que seja o meio usado, inclusive quando feito em uma conversa presencial, porque a lei de 2024 protegeu a vida das vítimas sem distinguir a forma de contato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inciso X do art. 1º só alcança o induzimento, a instigação ou o auxílio a suicídio ou a automutilação feitos por rede de computadores ou rede social, ou transmitidos em tempo real. A conversa presencial continua sendo crime do art. 122, mas não é hediondo.",
-  "pegadinha": "Lembrar que o crime entrou no rol e esquecer o meio que a lei exige.",
-  "conhecimento": "Instigar suicídio só é hediondo pela internet, por rede social ou com transmissão em tempo real.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-05",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Organização criminosa",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte para que o grupo existe. O crime pretendido decide se há hediondez.",
-  "enunciado": "A participação em organização criminosa voltada apenas a fraudes tributárias é crime hediondo, uma vez que a Lei nº 8.072/1990 incluiu no rol a organização criminosa sem fazer distinção quanto aos crimes pretendidos pelo grupo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei faz essa distinção. O parágrafo único, V, do art. 1º considera hediondo o crime de organização criminosa “quando direcionado à prática de crime hediondo ou equiparado”. Fraude tributária não é uma coisa nem outra, então esse grupo não entra no rol.",
-  "pegadinha": "Lembrar só do nome do crime e esquecer a condição que vem depois dele.",
-  "conhecimento": "Organização criminosa só é hedionda quando voltada a crime hediondo ou equiparado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-06",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Parentes por afinidade",
-  "dificuldade": 5,
-  "raciocinio": "Primeiro veja qual é o cargo, depois qual é o tipo de parentesco.",
-  "enunciado": "A lesão corporal dolosa gravíssima praticada contra o cunhado de um juiz, em razão do cargo exercido por este, é crime hediondo, embora a mesma lesão contra o cunhado de um policial, por motivo igual, não receba esse tratamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas alíneas do art. 1º, I-A, têm redações diferentes. Para os agentes de segurança, a alínea “a” protege só o parente consanguíneo até o terceiro grau. Para o Judiciário, o Ministério Público e os demais cargos da alínea “b”, a proteção vai ao parente “inclusive por afinidade”. Cunhado é parente por afinidade.",
-  "pegadinha": "Aplicar a mesma regra de parentesco às duas listas de autoridades.",
-  "conhecimento": "Lesão contra parente: policial, só consanguíneo; juiz e promotor, também por afinidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-07",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Falsificação de medicamento",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o rol pede resultado. Na epidemia pede morte; no medicamento, não.",
-  "enunciado": "A adulteração dolosa de produto destinado a fins terapêuticos ou medicinais integra o rol dos crimes hediondos, ainda que nenhum consumidor chegue a usar o produto adulterado nem sofra dano à saúde.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inciso VII-B do art. 1º inclui falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais (art. 273 do Código Penal). O tipo não exige que alguém seja atingido: a adulteração já completa o crime e já traz o tratamento de hediondo.",
-  "pegadinha": "Transportar para esse crime a exigência de morte, que existe na epidemia.",
-  "conhecimento": "Falsificar ou adulterar medicamento é hediondo, mesmo sem vítima atingida.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-08",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Epidemia",
-  "dificuldade": 5,
-  "raciocinio": "Ligue sempre as duas palavras: epidemia e morte. Faltando a segunda, não é hediondo.",
-  "enunciado": "Causar epidemia mediante a propagação de germes patogênicos é crime hediondo mesmo que nenhuma morte ocorra, pois a Lei nº 8.072/1990 leva em conta o perigo criado para um número indeterminado de pessoas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inciso VII do art. 1º fala em “epidemia com resultado morte”. Sem morte, existe o crime do art. 267 do Código Penal, com pena alta, mas fora do rol dos hediondos.",
-  "pegadinha": "Deixar o tamanho do perigo tomar o lugar do texto da lei.",
-  "conhecimento": "Epidemia só é hedionda quando resulta em morte.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-09",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Extorsão com restrição da liberdade",
-  "dificuldade": 5,
-  "raciocinio": "Note a participação da vítima: se a senha dela era necessária, é extorsão. Depois veja se ela ficou presa.",
-  "enunciado": "Dois homens mantiveram a vítima dentro do próprio carro por uma hora, sob ameaça, até que ela informasse a senha do banco e o dinheiro fosse sacado, sem que sofresse lesão. Nessa situação, o crime praticado é hediondo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a extorsão qualificada pela restrição da liberdade da vítima (art. 158, § 3º, do Código Penal), conhecida como sequestro relâmpago. O inciso III do art. 1º traz três hipóteses separadas: restrição da liberdade, lesão corporal ou morte. Basta uma, e a restrição está presente.",
-  "pegadinha": "Exigir lesão ou morte, quando a restrição da liberdade já é suficiente.",
-  "conhecimento": "Extorsão com restrição da liberdade da vítima é hedionda, mesmo sem lesão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-10",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Arma de uso restrito",
-  "dificuldade": 5,
-  "raciocinio": "Leia a classificação da arma com calma. “Restrito” e “proibido” dão respostas diferentes aqui.",
-  "enunciado": "O porte ilegal de arma de fogo de uso restrito, com numeração íntegra, é crime hediondo, já que a lei em vigor dá às armas de uso restrito e às de uso proibido o mesmo tratamento no rol da Lei nº 8.072/1990.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No porte e na posse, o texto atual só cita a arma de uso proibido (art. 1º, parágrafo único, II). A arma de uso restrito já esteve no rol, mas saiu com a Lei 13.964/2019. O porte dela continua sendo crime grave, mas não é hediondo.",
-  "pegadinha": "Usar a regra antiga, ou a regra do roubo, em que a arma restrita também conta.",
-  "conhecimento": "Posse ou porte: só a arma de uso proibido é hedionda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-11",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Livramento condicional",
-  "dificuldade": 5,
-  "raciocinio": "Antes de aplicar a fração, confira se o condenado já tinha outra condenação por crime hediondo ou equiparado.",
-  "enunciado": "O condenado por estupro que já tinha condenação definitiva anterior por latrocínio pode obter livramento condicional depois de cumprir mais de dois terços da pena, pois essa é a fração prevista para os crimes hediondos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A fração de mais de dois terços só serve para quem não é reincidente específico em crimes dessa natureza (art. 83, V, do Código Penal). Estupro e latrocínio são ambos hediondos, então ele é reincidente específico e não tem direito ao livramento condicional.",
-  "pegadinha": "Achar que reincidente específico é só quem repete o mesmo crime.",
-  "conhecimento": "Reincidente específico em hediondo ou equiparado não tem livramento condicional.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x01-12",
-  "materia": "especial",
-  "aula": "especial-07",
-  "topico": "Crimes hediondos",
-  "subassunto": "Crimes do ECA",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o verbo do caso e o artigo do ECA. Armazenar está no art. 241-B, que consta do rol.",
-  "enunciado": "Quem armazena no celular vídeo com cena de sexo explícito envolvendo adolescente pratica crime hediondo, ainda que não tenha produzido o material nem o repassado a outras pessoas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 241-B do ECA pune adquirir, possuir ou armazenar esse tipo de registro, e a Lei 8.072/1990 cita esse artigo no inciso VII do parágrafo único do art. 1º. Guardar o arquivo já basta. Produzir ou divulgar são condutas de outros artigos.",
-  "pegadinha": "Pensar que só quem produz ou divulga responde por crime hediondo.",
-  "conhecimento": "Armazenar pornografia infantil (ECA, art. 241-B) é crime hediondo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-01",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Liderança sem atos de execução",
-  "dificuldade": 5,
-  "raciocinio": "Note que a lei pune mais quem comanda.",
-  "enunciado": "No domínio social estruturado, quem lidera a facção criminosa tem a pena aumentada de dois terços ao dobro, ainda que não tenha praticado pessoalmente os atos materiais de execução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 2º, § 1º, I, da Lei 15.358/2026 aumenta a pena de quem exerce comando ou liderança, individual ou coletiva, mesmo sem atuar com as próprias mãos. A lei mira quem manda, que quase nunca aparece na cena.",
-  "pegadinha": "Exigir que o líder tenha participado diretamente do ataque.",
-  "conhecimento": "Líder de facção: mais 2/3 ao dobro, mesmo sem executar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-02",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Preventiva no favorecimento",
-  "dificuldade": 5,
-  "raciocinio": "Confira quais parágrafos a lei manda aplicar ao art. 3º.",
-  "enunciado": "Segundo a Lei 15.358/2026, a prática tanto do domínio social estruturado quanto do favorecimento a ele é, por si, causa suficiente para a decretação da prisão preventiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A regra da causa suficiente está no § 9º do art. 2º e vale para o domínio social estruturado. Ao tratar do favorecimento, o art. 3º, parágrafo único, só manda aplicar os §§ 4º a 8º. O § 9º ficou de fora. No favorecimento, a preventiva segue os requisitos comuns.",
-  "pegadinha": "Estender ao favorecimento tudo o que vale para o crime principal.",
-  "conhecimento": "Favorecimento recebe os §§ 4º a 8º, e não o § 9º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-03",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Falsa alegação de pertencer à facção",
-  "dificuldade": 5,
-  "raciocinio": "Veja se a lei exige vínculo verdadeiro ou apenas a alegação.",
-  "enunciado": "Comete crime de favorecimento ao domínio social estruturado quem alega falsamente pertencer a facção criminosa para intimidar terceiros, mesmo que nunca tenha tido contato com o grupo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º, VI, da Lei 15.358/2026 pune a alegação falsa feita para obter vantagem ou intimidar. O vínculo real não é exigido: a conduta usa o medo da facção. A pena é de 12 a 20 anos de reclusão e multa.",
-  "pegadinha": "Tratar o caso como simples ameaça por faltar ligação verdadeira.",
-  "conhecimento": "Fingir ser da facção para intimidar ou lucrar também é favorecimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-04",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Prazo do inquérito",
-  "dificuldade": 5,
-  "raciocinio": "Depois dos prazos, confira a consequência.",
-  "enunciado": "Nos crimes da Lei 15.358/2026, o inquérito deve terminar em 90 dias, com indiciado preso, ou em 270 dias, se solto, e o descumprimento do prazo leva ao relaxamento automático da prisão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os prazos estão certos e podem ser prorrogados por igual período. O erro é o efeito automático: o art. 5º, § 4º, diz que o descumprimento não gera por si o relaxamento da prisão, e o juiz avalia as circunstâncias do caso.",
-  "pegadinha": "Conferir só os números e aceitar a consequência errada.",
-  "conhecimento": "90 preso, 270 solto; o atraso não solta de forma automática.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-05",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Revisão do pedido negado",
-  "dificuldade": 5,
-  "raciocinio": "Veja para onde o pedido vai: tribunal ou Ministério Público.",
-  "enunciado": "Negada a representação do delegado e não havendo recurso do Ministério Público, a Lei 15.358/2026 permite ao delegado levar a matéria, em 48 horas, à revisão da instância superior do órgão ministerial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a novidade do art. 5º, § 6º. O delegado não recorre ao tribunal: ele submete o caso à revisão interna do Ministério Público, que delibera também em 48 horas, conforme a respectiva lei orgânica.",
-  "pegadinha": "Achar que o delegado passa a ter recurso próprio ao tribunal.",
-  "conhecimento": "Pedido negado e MP inerte: 48 horas para pedir revisão no próprio MP.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-06",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Afastamento do cargo",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que cautelar não é punição.",
-  "enunciado": "Entre as medidas cautelares da Lei 15.358/2026 está o afastamento do servidor investigado, com suspensão da remuneração enquanto durar a investigação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O afastamento existe, mas é sem prejuízo da remuneração (art. 9º, VII). Como é medida cautelar, decretada antes de qualquer condenação, o servidor continua recebendo.",
-  "pegadinha": "Imaginar que, por ser uma lei dura, ela cortaria o salário.",
-  "conhecimento": "Afastamento cautelar: sai do cargo e continua recebendo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-07",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Perdimento extraordinário",
-  "dificuldade": 5,
-  "raciocinio": "Separe o processo contra a pessoa da discussão sobre o bem.",
-  "enunciado": "Clara a origem ilícita do bem, o juiz pode decretar o seu perdimento extraordinário sem esperar condenação penal, ressalvado o terceiro de boa-fé que não tinha como conhecer essa origem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 9º, § 8º, da Lei 15.358/2026 separa o destino do bem do destino do réu. O § 9º protege o lesado e o terceiro interessado que, agindo de boa-fé, não tinham condições de saber da origem, do uso ou do destino ilícito.",
-  "pegadinha": "Pensar que todo perdimento depende de sentença condenatória.",
-  "conhecimento": "Perdimento extraordinário: origem ilícita clara, sem condenação, salvo boa-fé.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-08",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Instrumento do crime",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a lei exige exclusividade ou só o uso.",
-  "enunciado": "Para o perdimento previsto na Lei 15.358/2026, o veículo da família usado uma vez na ação da facção não é instrumento do crime, pois a lei exige uso exclusivo para essa finalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 9º, § 11, diz o contrário: é instrumento do crime qualquer bem usado na prática delitiva, ainda que não se destine só a isso. O uso misto não protege o bem. A proteção vem da boa-fé do terceiro, se houver.",
-  "pegadinha": "Exigir dedicação exclusiva do bem ao crime.",
-  "conhecimento": "Usou no crime, é instrumento, mesmo sem uso exclusivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-09",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Intervenção em empresa",
-  "dificuldade": 5,
-  "raciocinio": "Observe as palavras iguais e sucessivos.",
-  "enunciado": "Com indícios concretos de que uma empresa é beneficiada por facção, o juiz pode afastar os sócios e nomear interventor por seis meses, prazo prorrogável por períodos iguais e sucessivos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A intervenção judicial está no art. 10 da Lei 15.358/2026. Ela busca interromper a atividade criminosa e preservar empregos e contratos de boa-fé. A prorrogação vale enquanto durarem as razões da medida.",
-  "pegadinha": "Supor que a prorrogação só pode acontecer uma vez.",
-  "conhecimento": "Interventor: 6 meses, prorrogáveis por períodos iguais e sucessivos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-10",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Facções criminosas",
-  "subassunto": "Ação civil de perdimento",
-  "dificuldade": 5,
-  "raciocinio": "Veja o motivo da absolvição.",
-  "enunciado": "A absolvição penal por falta de provas impede a ação civil de perdimento prevista na Lei 15.358/2026, porque essa ação depende do resultado do processo criminal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ação civil de perdimento é autônoma e não depende da ação penal. Só a absolvição que reconhece a inexistência do fato a atinge. A falta de provas no processo criminal não tem essa força.",
-  "pegadinha": "Dar a qualquer absolvição o mesmo efeito.",
-  "conhecimento": "Só a absolvição por inexistência do fato barra o perdimento civil.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-11",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Obstrução e conspiração",
-  "subassunto": "Proteção de familiares",
-  "dificuldade": 5,
-  "raciocinio": "Pense em quem o criminoso ameaçaria para pressionar a autoridade.",
-  "enunciado": "Nos crimes de obstrução e de conspiração contra ações de combate ao crime organizado, a proteção penal alcança parente consanguíneo até o terceiro grau da autoridade ou da testemunha.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os arts. 21-A e 21-B da Lei 12.850/2013 cobrem a violência ou a ameaça contra cônjuge, companheiro, filho ou parente consanguíneo até o terceiro grau, ou por afinidade, das pessoas protegidas. O ataque à família costuma ser usado para intimidar.",
-  "pegadinha": "Limitar a proteção à própria autoridade.",
-  "conhecimento": "Arts. 21-A e 21-B protegem também a família.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x02-12",
-  "materia": "especial",
-  "aula": "especial-14",
-  "topico": "Obstrução e conspiração",
-  "subassunto": "Ajuste entre pessoas",
-  "dificuldade": 5,
-  "raciocinio": "Separe o conceito de organização do ajuste pontual.",
-  "enunciado": "O crime de conspiração contra ações de combate ao crime organizado exige o ajuste de pelo menos quatro pessoas, número mínimo da própria organização criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para a conspiração do art. 21-B, bastam duas pessoas que se ajustem para a violência ou a ameaça. O mínimo de quatro é do conceito de organização criminosa, que está em outro artigo da mesma lei.",
-  "pegadinha": "Levar o número de um crime para outro da mesma lei.",
-  "conhecimento": "Conspiração: duas pessoas. Organização criminosa: quatro.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-01",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Convivência familiar",
-  "subassunto": "Pai ou mãe privado de liberdade",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a prisão do pai ou da mãe não corta o direito da criança de conviver com eles.",
-  "enunciado": "A criança cuja mãe está presa tem garantida a convivência com ela por meio de visitas periódicas, promovidas pelo responsável ou pela entidade de acolhimento, independentemente de autorização judicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 19, § 4º, garante a convivência da criança e do adolescente com a mãe ou o pai privado de liberdade, por visitas periódicas. Quem promove é o responsável ou, no acolhimento institucional, a entidade. A lei dispensa expressamente a autorização do juiz.",
-  "pegadinha": "Supor que, por haver prisão, todo contato depende do juiz.",
-  "conhecimento": "Visita ao pai ou à mãe presos: periódica e sem autorização judicial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-02",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Vida e saúde",
-  "subassunto": "Deveres dos hospitais",
-  "dificuldade": 5,
-  "raciocinio": "Ligue o prazo à maioridade: nasceu, o registro fica guardado até os 18.",
-  "enunciado": "Os hospitais, públicos ou particulares, devem manter registro das atividades desenvolvidas, por meio de prontuários individuais, pelo prazo de cinco anos, contado da alta da gestante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 10, I, do ECA fixa prazo bem maior: os prontuários individuais são mantidos por dezoito anos. O número acompanha o tempo que a pessoa leva para deixar de ser protegida pelo ECA, o que ajuda a guardar.",
-  "pegadinha": "Aceitar o prazo curto por parecer razoável para um documento de hospital.",
-  "conhecimento": "Prontuário do hospital: 18 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-03",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Vida e saúde",
-  "subassunto": "Acompanhante na internação",
-  "dificuldade": 5,
-  "raciocinio": "Veja quem a lei cita. Se diz “criança ou adolescente”, a idade de 15 anos está dentro.",
-  "enunciado": "No caso de internação de um adolescente de 15 anos, o hospital pode limitar a presença da mãe ao horário de visitas, pois a permanência em tempo integral de um dos pais só é garantida pelo ECA às crianças.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 12 alcança a internação de criança ou adolescente. O estabelecimento deve dar condições para a permanência em tempo integral de um dos pais ou responsável, inclusive em terapia intensiva. Aos 15 anos, o direito continua valendo.",
-  "pegadinha": "Restringir a regra aos menores de 12 anos, sem base no texto.",
-  "conhecimento": "Acompanhante em tempo integral: vale para criança e para adolescente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-04",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Vida e saúde",
-  "subassunto": "Vacinação",
-  "dificuldade": 5,
-  "raciocinio": "Procure a condição da regra: “nos casos recomendados pelas autoridades sanitárias”.",
-  "enunciado": "A vacinação das crianças é obrigatória nos casos recomendados pelas autoridades sanitárias, de modo que os pais não podem tratá-la, nessas hipóteses, como simples escolha da família.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 14, § 1º, do ECA diz que é obrigatória a vacinação das crianças nos casos recomendados pelas autoridades sanitárias. Havendo a recomendação, a vacina passa a ser dever dos pais, ligado ao direito da criança à saúde.",
-  "pegadinha": "Confundir a liberdade de decidir dos pais com o direito da criança à saúde.",
-  "conhecimento": "Vacina recomendada pela autoridade sanitária é obrigatória para a criança.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-05",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Convivência familiar",
-  "subassunto": "Reconhecimento de filho",
-  "dificuldade": 5,
-  "raciocinio": "Teste as duas pontas da frase: antes do nascimento e depois da morte, esta com condição.",
-  "enunciado": "O pai pode reconhecer o filho antes do nascimento, e também pode fazê-lo depois da morte do filho, se este deixar descendentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 26, parágrafo único, traz as duas pontas: o reconhecimento pode preceder o nascimento do filho ou suceder-lhe ao falecimento, se deixar descendentes. A última condição evita o reconhecimento tardio feito só por interesse em herança.",
-  "pegadinha": "Achar que é preciso o filho já ter nascido ou ainda estar vivo.",
-  "conhecimento": "Reconhecer filho: antes de nascer pode; depois de morto, só se deixou descendentes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-06",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Convivência familiar",
-  "subassunto": "Estado de filiação",
-  "dificuldade": 5,
-  "raciocinio": "Confira as três palavras uma a uma. Se aparecer prazo para exercer, o item cai.",
-  "enunciado": "O direito ao reconhecimento do estado de filiação é personalíssimo e indisponível, mas prescreve se o filho, depois de atingir a maioridade, não o exercer no prazo previsto em lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 27 dá três características ao direito: personalíssimo, indisponível e imprescritível. Ele pode ser exercido contra os pais ou seus herdeiros, sem qualquer restrição, a qualquer tempo. Não há prazo depois da maioridade.",
-  "pegadinha": "Acertar as duas primeiras características e deixar passar a terceira.",
-  "conhecimento": "Filiação: direito personalíssimo, indisponível e imprescritível.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-07",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Convivência familiar",
-  "subassunto": "Família extensa",
-  "dificuldade": 5,
-  "raciocinio": "Some os três requisitos: parentesco próximo, convívio e vínculo afetivo.",
-  "enunciado": "Para o ECA, um tio que mora em outro estado e nunca teve contato com a criança integra a família extensa, pois o conceito depende apenas do grau de parentesco.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 25, parágrafo único, pede mais que parentesco: a família extensa é formada por parentes próximos com os quais a criança ou o adolescente convive e mantém vínculos de afinidade e afetividade. Sem convívio nem vínculo, o tio não entra no conceito.",
-  "pegadinha": "Usar a árvore genealógica no lugar do critério da lei.",
-  "conhecimento": "Família extensa: parente próximo, com convivência e afeto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-08",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Família substituta",
-  "subassunto": "Tutela",
-  "dificuldade": 5,
-  "raciocinio": "Compare as duas: a guarda pode existir com os pais no poder; a tutela, não.",
-  "enunciado": "O deferimento da tutela pressupõe a prévia decretação da perda ou da suspensão do poder familiar e implica, necessariamente, o dever de guarda.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o texto do art. 36, parágrafo único. Enquanto os pais exercem o poder familiar, não há espaço para o tutor, que representa a criança e administra os bens dela. E quem é tutor tem sempre o dever de guarda, mas quem tem a guarda nem sempre é tutor.",
-  "pegadinha": "Estender à tutela a regra da guarda, que convive com o poder familiar dos pais.",
-  "conhecimento": "Tutela exige perda ou suspensão do poder familiar e já inclui a guarda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-09",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Adoção",
-  "subassunto": "Acesso à origem biológica",
-  "dificuldade": 5,
-  "raciocinio": "Separe os dois momentos: depois dos 18 é direito pleno; antes, há caminho com apoio.",
-  "enunciado": "Um adolescente adotado, de 16 anos, pediu acesso ao processo de sua adoção. O pedido deve ser negado, porque a lei só permite esse acesso depois que o adotado completa 18 anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Aos 18 anos o acesso é irrestrito. Antes disso, o art. 48, parágrafo único, permite que o acesso seja deferido ao adotado, a pedido dele, com orientação e assistência jurídica e psicológica. O pedido do adolescente pode, portanto, ser atendido.",
-  "pegadinha": "Tomar a regra dos 18 anos como proibição total para os mais novos.",
-  "conhecimento": "Origem biológica: após os 18, livre; antes, a pedido e com assistência jurídica e psicológica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-10",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Trabalho do adolescente",
-  "subassunto": "Trabalho perigoso",
-  "dificuldade": 5,
-  "raciocinio": "Passe o caso por todos os filtros do art. 67. Basta um para proibir.",
-  "enunciado": "Um adolescente de 17 anos não pode trabalhar no carregamento de explosivos em uma transportadora, mesmo com contrato regular, autorização dos pais e jornada apenas durante o dia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 67 veda ao adolescente empregado o trabalho perigoso, insalubre ou penoso, além do noturno, entre 22 horas e 5 horas. O cuidado com o horário não resolve o perigo da atividade, e a autorização dos pais não afasta a proibição.",
-  "pegadinha": "Deixar que a regularidade do contrato encubra o perigo da tarefa.",
-  "conhecimento": "Antes dos 18: nada de trabalho noturno, perigoso, insalubre ou penoso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-11",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Convivência familiar",
-  "subassunto": "Apadrinhamento",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que apadrinhar também é ajudar na formação, e isso uma empresa pode fazer.",
-  "enunciado": "O apadrinhamento de criança em acolhimento institucional é reservado às pessoas físicas, já que a pessoa jurídica não pode criar vínculo de convivência familiar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 19-B, § 3º, permite que pessoas jurídicas apadrinhem criança ou adolescente, para colaborar com seu desenvolvimento. O padrinho pessoa física precisa ter mais de 18 anos e não estar inscrito nos cadastros de adoção.",
-  "pegadinha": "Reduzir o apadrinhamento à convivência em casa e esquecer a ajuda ao desenvolvimento.",
-  "conhecimento": "Pode apadrinhar: pessoa física maior de 18, fora do cadastro de adoção, e pessoa jurídica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x03-12",
-  "materia": "eca",
-  "aula": "eca-01",
-  "topico": "Liberdade, respeito e dignidade",
-  "subassunto": "Direito ao respeito",
-  "dificuldade": 5,
-  "raciocinio": "Pense no respeito como tudo o que é da pessoa: corpo, mente, imagem e suas coisas.",
-  "enunciado": "O direito ao respeito, garantido à criança e ao adolescente, compreende a inviolabilidade da integridade física, psíquica e moral e abrange também a preservação dos espaços e objetos pessoais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 17 junta a integridade física, psíquica e moral com a preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais. Os pertences da criança, portanto, também estão protegidos.",
-  "pegadinha": "Achar que espaço e objeto pessoal são detalhes fora do ECA.",
-  "conhecimento": "Respeito: integridade, imagem, identidade, autonomia, valores, espaços e objetos pessoais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-01",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção especial",
-  "subassunto": "Diversões e espetáculos",
-  "dificuldade": 5,
-  "raciocinio": "Compare a idade do caso com o limite de 10 anos, e não com o de 12.",
-  "enunciado": "Uma criança de 11 anos foi sozinha a um teatro, em sessão classificada como adequada para sua idade. O responsável pelo local deve impedir a entrada, pois o ECA exige a presença dos pais ou responsável para qualquer criança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 75, parágrafo único, só condiciona a entrada à companhia dos pais ou responsável no caso das crianças menores de dez anos. Aos 11 anos, se a sessão é adequada para a faixa etária, a criança tem direito de acesso.",
-  "pegadinha": "Estender a todas as crianças a exigência feita só para as menores de dez anos.",
-  "conhecimento": "Espetáculo adequado: só o menor de 10 anos precisa de acompanhante.",
   "origem": "inedita"
  }
 ];

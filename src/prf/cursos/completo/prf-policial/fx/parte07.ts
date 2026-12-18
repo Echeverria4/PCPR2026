@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_07: QuestaoCurso[] = [
  {
+  "id": "fx-pt-11-03",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência e acepções do verbo “custar”",
+  "dificuldade": 5,
+  "raciocinio": "Separe o sentido de “ser difícil” (pede preposição “a” e o que custa é a ação) do sentido de “acarretar/exigir” (o prejuízo vem sem preposição).",
+  "enunciado": "Na norma-padrão, o verbo “custar” está empregado corretamente nos dois trechos a seguir: “Custou à equipe localizar o veículo furtado” e “A negligência na manutenção custou ao condutor uma multa elevada”, ainda que apenas no primeiro caso o verbo exprima dificuldade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro trecho, “custar” significa ser difícil ou custoso; nesse sentido, o que é difícil (“localizar o veículo furtado”) é o sujeito, e quem sente a dificuldade vem com a preposição “a” (“à equipe”). No segundo trecho, o verbo significa acarretar ou exigir, trazendo sem preposição aquilo que se exige (“uma multa elevada”) e com preposição “a” quem sofre o prejuízo (“ao condutor”). As duas construções obedecem perfeitamente à norma-padrão.",
+  "pegadinha": "Fazer o candidato estranhar a estrutura culta “Custou à equipe localizar”, já que na fala cotidiana costuma-se dizer “A equipe custou a localizar”.",
+  "conhecimento": "No sentido de ser difícil, “custar” rege a preposição “a” e tem sujeito oracional; no sentido de acarretar, traz o complemento de coisa sem preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-04",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal e variação linguística",
+  "subassunto": "Emprego de “para com” e diferença de registro entre “para” e “pra”",
+  "dificuldade": 5,
+  "raciocinio": "Confira tanto a regência nominal (“intolerante para com”) quanto o nível de linguagem exigido no texto (“pra” é coloquial, não formal).",
+  "enunciado": "Em um documento oficial redigido conforme a norma culta, a frase “O chefe foi intolerante para com os atrasos, mas correu pra entregar o parecer” está inteiramente adequada ao registro formal, uma vez que tanto “para com” quanto “pra” cumprem as mesmas funções da preposição “para” nesse nível de linguagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora a regência nominal “intolerante para com” seja aceita pela norma-padrão, a forma reduzida “pra” pertence ao uso coloquial ou a textos poéticos. Mesmo exercendo as mesmas funções de sentido que “para”, ela não é adequada a um documento oficial redigido na norma culta. Nesse registro formal, deve-se empregar obrigatoriamente “para entregar”.",
+  "pegadinha": "Misturar a locução formal “para com” com a redução coloquial “pra” para induzir o candidato a aprovar toda a frase ou a focar no termo errado.",
+  "conhecimento": "A preposição “para” marca o uso culto, enquanto “pra” desempenha as mesmas funções apenas em contexto coloquial ou poético.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-05",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Dupla regência dos verbos “visar” e “aspirar”",
+  "dificuldade": 5,
+  "raciocinio": "Ligue o sentido à preposição: “visar” (pôr visto) não pede preposição, mas “aspirar” (almejar/desejar) exige a preposição “a”.",
+  "enunciado": "Em “O perito visou os documentos apreendidos antes de aspirar o cargo de chefia”, os verbos “visou” e “aspirar” respeitam a regência da norma-padrão, pois o primeiro significa pôr visto e o segundo equivale a almejar, dispensando a preposição “a” nos dois contextos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “visar” está bem empregado sem preposição porque significa pôr visto ou rubricar os documentos. Contudo, o verbo “aspirar”, quando significa desejar ou almejar algo, exige a preposição “a”, de modo que o correto seria “aspirar ao cargo de chefia”. Sem preposição, “aspirar” indica apenas o ato físico de respirar ou sorver.",
+  "pegadinha": "Apresentar primeiro uma acepção correta e menos lembrada de “visar” (sem preposição) para mascarar a falta da preposição obrigatória em “aspirar”.",
+  "conhecimento": "“Visar” (pôr visto/mirar) e “aspirar” (respirar) não pedem preposição; no sentido de almejar ou pretender, ambos exigem a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-06",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Múltiplas acepções do verbo “assistir” e regência de “chegar”",
+  "dificuldade": 5,
+  "raciocinio": "Cheque cada sentido separadamente: morar (“assistir em”), ir a um lugar (“chegar a”), socorrer (“assistir” com ou sem “a”) e caber direito (“assistir a”).",
+  "enunciado": "Obedece integralmente à regência verbal da norma-padrão o período: “A médica que assiste em bairro vizinho chegou ao hospital para assistir os feridos, pois o direito ao socorro assiste a qualquer cidadão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No período apresentado, o verbo “assistir” aparece corretamente em três sentidos distintos: no sentido de morar ou residir, exige a preposição “em” (“assiste em bairro vizinho”); no sentido de prestar socorro, aceita complemento sem preposição ou com “a” (“assistir os feridos”); e no sentido de caber ou pertencer, exige a preposição “a” (“assiste a qualquer cidadão”). Além disso, o verbo “chegar” indicando lugar pede corretamente a preposição “a” (“chegou ao hospital”).",
+  "pegadinha": "Acumular três acepções diferentes de “assistir” na mesma frase para gerar desconfiança quanto a “assiste em” e “assistir os feridos”.",
+  "conhecimento": "“Assistir” rege “em” (morar), “a” (presenciar ou caber) e aceita objeto com ou sem “a” (socorrer); “chegar” rege a preposição “a” para lugar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-07",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal e pronomes oblíquos",
+  "subassunto": "Mudança de sentido e regência do verbo “agradar”",
+  "dificuldade": 5,
+  "raciocinio": "Confira o sentido de “agradar”: ser agradável pede preposição “a” (troca por “lhe/lhes”), enquanto acariciar não pede preposição (troca por “o/a/os/as”).",
+  "enunciado": "Caso se reescreva a frase “A nova escala de plantão não agradou aos agentes” como “A nova escala de plantão não os agradou”, preserva-se a correção gramatical e o sentido original, uma vez que o verbo “agradar”, no sentido de satisfazer ou ser agradável, admite complemento direto sem preposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No sentido de ser agradável ou satisfazer, o verbo “agradar” exige sempre a preposição “a”, sendo classificado como transitivo indireto. Por isso, quando o complemento é trocado por um pronome, deve-se usar “lhe” ou “lhes” (“não lhes agradou”), e nunca “os”. Usado sem preposição, com pronome direto, “agradar” muda de sentido e passa a significar acariciar ou fazer carinho.",
+  "pegadinha": "Apoiar-se na fala informal, em que é comum dizer “agradar alguém”, para propor uma troca pronominal que altera o sentido e fere a norma-padrão.",
+  "conhecimento": "“Agradar” exige a preposição “a” (e o pronome “lhe”) no sentido de ser agradável, e dispensa preposição (usando “o/a”) no sentido de acariciar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-08",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência dos verbos “pagar” e “responder” conforme o tipo de complemento",
+  "dificuldade": 5,
+  "raciocinio": "Observe a natureza do complemento: “pagar” não usa preposição para coisa e usa “a” para pessoa; “responder” usa “a” quando se refere à pergunta.",
+  "enunciado": "Na frase “O devedor pagou o boleto atrasado, pagou ao fornecedor e respondeu com clareza ao questionamento do auditor”, todas as regências verbais seguem a norma-padrão, pois “pagar” dispensa preposição quando o complemento é coisa, mas a exige quando é pessoa, assim como “responder” exige a preposição “a” ao referir-se à pergunta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “pagar” muda de regência conforme o tipo de complemento: quando indica a coisa paga (“o boleto atrasado”), vem sem preposição; quando indica a pessoa que recebe (“ao fornecedor”), exige a preposição “a”. De forma semelhante, o verbo “responder” exige a preposição “a” quando aponta para a pergunta ou ofensa respondida (“ao questionamento”), dispensando preposição apenas quando apresenta o próprio conteúdo da resposta.",
+  "pegadinha": "Levar o candidato habituado ao uso coloquial a achar estranhas as formas “pagou ao fornecedor” e “respondeu ao questionamento”.",
+  "conhecimento": "“Pagar” e “perdoar” não levam preposição diante de coisa, mas exigem “a” diante de pessoa; “responder” exige “a” ao se referir à pergunta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-09",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Acepções do verbo “proceder” e dupla regência do verbo “atender”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as três regências de “proceder” (ter fundamento = sem preposição; originar-se = “de”; executar = “a”) e que “atender” aceita com ou sem “a”.",
+  "enunciado": "Em “As suspeitas procedem de dados confiáveis, motivo pelo qual a autoridade procedeu à instauração do inquérito e atendeu ao pedido da defesa”, a substituição de “atendeu ao pedido” por “atendeu o pedido” manteria a correção gramatical, e os dois empregos de “proceder” já atendem à norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O verbo “proceder” exige a preposição “de” quando significa originar-se (“procedem de dados confiáveis”) e exige a preposição “a” quando significa dar início ou executar (“procedeu à instauração”). Já o verbo “atender”, nesse contexto, admite tanto o uso com a preposição “a” quanto sem preposição. Portanto, trocar “atendeu ao pedido” por “atendeu o pedido” conserva a correção gramatical.",
+  "pegadinha": "Sugerir a retirada da preposição de “atender” para fazer o candidato pensar em erro de regência ou confundir as duas acepções de “proceder”.",
+  "conhecimento": "“Proceder” rege “de” (originar-se) e “a” (dar início/executar); “atender” pode ser usado com a preposição “a” ou sem preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-10",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Regência de “chamar por”, “implicar” e “simpatizar com”",
+  "dificuldade": 5,
+  "raciocinio": "No sentido de acarretar ou causar, o verbo “implicar” nunca leva a preposição “em”.",
+  "enunciado": "No trecho “A vítima chamou pela equipe de resgate durante o temporal, pois o desabamento implicou em sérios danos, embora os moradores simpatizassem com o trabalho dos voluntários”, todos os verbos da frase obedecem à regência prevista na norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apesar de “chamar por” estar certo no sentido de invocar pedindo auxílio (“chamou pela equipe”) e de “simpatizar” exigir corretamente a preposição “com” (“simpatizassem com o trabalho”), há erro no verbo “implicar”. Quando significa causar ou acarretar, “implicar” não admite preposição, devendo-se escrever “implicou sérios danos”. Ele só pede preposição (“com”) quando significa antipatizar.",
+  "pegadinha": "Esconder o erro clássico “implicou em” no meio de duas regências menos usuais e corretas (“chamou pela equipe” e “simpatizassem com”).",
+  "conhecimento": "“Implicar” é usado sem preposição quando significa acarretar e com “com” quando significa antipatizar; “chamar por” indica pedido de auxílio e “simpatizar” exige “com”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-11",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal e pronome relativo",
+  "subassunto": "Preposições “por”, “contra”, “sobre” e “entre” na regência nominal",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o nome regente de cada preposição, inclusive o adjetivo “responsável”, que joga a preposição “por” para antes do pronome relativo.",
+  "enunciado": "No período “As falhas no registro, pelas quais o servidor era responsável, motivaram uma queixa contra a gestão e dúvidas sobre o convênio entre os órgãos”, as preposições “contra”, “sobre” e “entre”, bem como a contração “pelas” anteposta ao pronome relativo, atendem integralmente à regência nominal da norma-padrão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Todas as preposições estão corretas segundo a regência dos nomes a que se ligam. O adjetivo “responsável” exige a preposição “por”, que passa para antes do pronome relativo “as quais” e se contrai em “pelas quais”. Além disso, o substantivo “queixa” rege “contra”, o substantivo “dúvidas” rege “sobre” e o substantivo “convênio” rege “entre”.",
+  "pegadinha": "Afastar o adjetivo “responsável” do pronome relativo “pelas quais” para dificultar a percepção de que a preposição “por” vem da regência nominal.",
+  "conhecimento": "A preposição exigida por um nome (“responsável por”) deve anteceder o pronome relativo; “queixa” rege “contra”, “dúvida” rege “sobre” e “convênio” rege “entre”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-11-12",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência nominal",
+  "subassunto": "Preposições exigidas por “perito”, “ávido”, “insensível” e “avesso”",
+  "dificuldade": 5,
+  "raciocinio": "Confira a preposição de cada adjetivo na frase: quem é insensível é insensível “a” algo, e não “por” algo.",
+  "enunciado": "Está inteiramente de acordo com a regência nominal da norma-padrão o seguinte trecho de relatório: “O suspeito, perito em fraudes eletrônicas e ávido de lucro fácil, mostrou-se insensível pelos prejuízos causados e avesso a qualquer acordo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O adjetivo “insensível” exige a preposição “a”, e não “por”, de modo que o trecho correto seria “insensível aos prejuízos causados”. Os outros três nomes foram bem empregados: “perito” pede a preposição “em”, “ávido” pede “de” e “avesso” pede “a”. Um único desvio de preposição torna o período incorreto na norma-padrão.",
+  "pegadinha": "Inserir o erro sutil “insensível pelos” cercado por três regências nominais corretas e menos corriqueiras (“perito em”, “ávido de” e “avesso a”).",
+  "conhecimento": "Na regência nominal, “perito” rege “em”, “ávido” rege “de”, e tanto “insensível” quanto “avesso” regem a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-01",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Locuções femininas e produção de sentido (sujeito × adjunto adverbial)",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a função sintática da expressão feminina: só há crase quando ela indica circunstância (locução adverbial), nunca quando é o sujeito do verbo.",
+  "enunciado": "Em “A guarda reforçou a vigilância à tarde, mas a tarde transcorreu sem ocorrências”, a inserção do sinal indicativo de crase na segunda ocorrência de “a tarde” manteria a correção gramatical do período, alterando apenas a ênfase temporal da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira parte, “à tarde” indica o momento em que a vigilância foi reforçada, funcionando como locução adverbial feminina de tempo, por isso leva crase. Já na segunda parte, “a tarde” é quem realiza a ação do verbo “transcorreu”, ou seja, é o sujeito da oração. O sujeito nunca recebe preposição, então o “a” ali é apenas artigo definido. Colocar crase na segunda ocorrência quebraria a correção gramatical da frase.",
+  "pegadinha": "Fazer o candidato achar que a expressão “a tarde” sempre leva crase por ser conhecida como locução adverbial, ignorando que ela pode atuar como sujeito.",
+  "conhecimento": "Uma expressão feminina só recebe acento grave como locução adverbial quando exerce valor de circunstância, e jamais quando funciona como sujeito ou objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-02",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Exceção antes de palavra masculina (“à moda de” subentendida)",
+  "dificuldade": 5,
+  "raciocinio": "Antes de palavra masculina a crase é proibida, salvo quando está subentendida a expressão feminina “à moda de” ou “à maneira de”.",
+  "enunciado": "Em uma oficina literária, um colega chamado João ficou conhecido pelas frases curtas; assim, embora o acento grave seja vedado antes de nomes masculinos em regra geral, seu emprego é obrigatório em “O novato redige relatos à João”, porque há elipse da locução prepositiva feminina “à maneira de” ou “à moda de”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, não existe crase antes de nomes masculinos, porque eles não aceitam o artigo feminino “a”. A exceção ocorre quando a expressão “à moda de” ou “à maneira de” fica subentendida no texto, mesmo que o nome seguinte seja masculino. Na frase, “redige relatos à João” significa “redige relatos à maneira de João”, o que torna o acento grave obrigatório.",
+  "pegadinha": "Aplicar de forma automática a proibição antes de palavras masculinas e esquecer a exceção da expressão feminina oculta “à moda de”.",
+  "conhecimento": "O acento grave é obrigatório antes de nomes masculinos quando está subentendida a locução feminina “à moda de” ou “à maneira de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-03",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase após preposição (“desde” proibida × “até” facultativa)",
+  "dificuldade": 5,
+  "raciocinio": "Após preposição a crase é proibida, mesmo antes de hora exata; a única preposição que admite crase facultativa depois dela é “até”.",
+  "enunciado": "Em “A equipe permaneceu no posto desde as seis horas e acompanhou o comboio até à divisa do município”, as construções “desde as” e “até à” exemplificam a regra de crase facultativa após preposição, de modo que o acento grave pode ser inserido na primeira ou retirado da segunda sem prejuízo à correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Depois da preposição “até”, a crase realmente é facultativa antes de palavra feminina que aceita artigo, podendo-se escrever “até a divisa” ou “até à divisa”. Porém, depois de outras preposições — como “desde”, “para” e “perante” —, a crase é proibida, pois já existe outra preposição no lugar do “a”. Por isso, mesmo antes de hora exata, escreve-se “desde as seis horas”, sem acento grave.",
+  "pegadinha": "Misturar a preposição “até” (única que admite crase facultativa) com “desde” diante de hora exata para induzir o uso indevido de “desde às”.",
+  "conhecimento": "Não se usa crase após preposições como “desde”, “para” e “perante”, inclusive antes de horas exatas; apenas após “até” o acento grave é facultativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-04",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase facultativa antes de nome próprio feminino",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o termo anterior exige preposição “a” e se o nome seguinte é próprio feminino de pessoa; se for, o artigo e a crase são opcionais.",
+  "enunciado": "No período “O chefe entregou a escala revisada à Maria antes do início do turno”, a supressão do sinal indicativo de crase preservaria a correção gramatical e o sentido original, uma vez que o artigo definido feminino é opcional diante de nomes próprios femininos de pessoas com quem se mantém proximidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem entrega, entrega alguma coisa “a” alguém, logo o verbo exige a preposição “a”. Antes de nomes próprios femininos de pessoas próximas, usar o artigo definido “a” é uma escolha do falante, não uma obrigação. Assim, tanto “entregou a Maria” (só preposição) quanto “entregou à Maria” (preposição mais artigo) são corretos e têm o mesmo sentido.",
+  "pegadinha": "Ver um verbo que pede preposição “a” seguido de nome feminino e achar que a crase é obrigatória, esquecendo que nomes próprios femininos tornam o artigo opcional.",
+  "conhecimento": "Diante de nomes próprios femininos de pessoas próximas, a crase é facultativa quando o termo anterior exige a preposição “a”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-05",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase proibida entre palavras repetidas",
+  "dificuldade": 5,
+  "raciocinio": "Entre palavras idênticas repetidas, mesmo que sejam substantivos femininos, não existe artigo e a crase é sempre proibida.",
+  "enunciado": "Em “Os fiscais percorreram a rodovia de ponta a ponta e conversaram frente a frente com os condutores”, o emprego do acento grave em “frente à frente” seria facultativo, porque o substantivo “frente” é feminino e compõe uma locução adverbial de modo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Entre palavras repetidas — como “ponta a ponta”, “frente a frente” e “gota a gota” —, a crase é sempre proibida, nunca facultativa. Nessas expressões não existe artigo definido antes da segunda palavra, aparecendo apenas a preposição “a”. O fato de “frente” ser um substantivo feminino não muda essa proibição.",
+  "pegadinha": "Aproximar a expressão “frente a frente” das locuções adverbiais femininas (como “à frente”) para sugerir que o acento grave seria permitido ou opcional.",
+  "conhecimento": "Não se emprega sinal indicativo de crase entre palavras repetidas, ainda que sejam femininas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-06",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase proibida antes de pronomes de tratamento iniciados por “Vossa” ou “Sua”",
+  "dificuldade": 5,
+  "raciocinio": "Pronomes de tratamento iniciados por “Vossa” ou “Sua” não admitem artigo definido, seja qual for o gênero da autoridade.",
+  "enunciado": "Caso o destinatário de um ofício seja uma autoridade do sexo feminino, torna-se obrigatório o emprego do sinal indicativo de crase no trecho “Encaminho à Vossa Senhoria o relatório mensal de ocorrências”, em razão da concordância de gênero com a pessoa a quem se dirige a comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os pronomes de tratamento iniciados por “Vossa” ou “Sua” não aceitam artigo definido antes deles, mesmo quando se referem a uma mulher. Por isso, existe apenas a preposição “a” exigida pelo verbo “encaminhar”, sem fusão com artigo. O correto é sempre “Encaminho a Vossa Senhoria”, sem acento grave.",
+  "pegadinha": "Vincular o pronome de tratamento a uma autoridade do sexo feminino para sugerir que a concordância de gênero passaria a exigir o artigo feminino e a crase.",
+  "conhecimento": "A crase é proibida antes de pronomes de tratamento iniciados por “Vossa” ou “Sua”, independentemente do gênero do destinatário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-07",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Palavras especiais: “distância” determinada e “terra” em oposição a bordo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “distância” vem especificada por medida (exige crase) e se “terra” significa chão firme sem especificação (proíbe crase).",
+  "enunciado": "Estão corretos quanto ao emprego do sinal indicativo de crase ambos os períodos a seguir: “O posto móvel foi posicionado à distância de trezentos metros do trevo” e “Após horas de patrulhamento fluvial, os agentes retornaram a terra antes do anoitecer”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro período, a palavra “distância” aparece determinada por uma medida exata (“de trezentos metros”), situação em que a crase é obrigatória. No segundo período, “terra” está empregada no sentido de chão firme, em oposição a estar embarcado no rio, e não vem especificada por nenhum termo. Quando “terra” tem esse sentido geral de chão firme sem especificação, não há artigo e a crase não ocorre.",
+  "pegadinha": "Usar “patrulhamento fluvial” em vez de mencionar “mar” literalmente, testando se o candidato reconhece o sentido de “terra” como chão firme em oposição a estar a bordo.",
+  "conhecimento": "Usa-se crase em “distância” quando ela vem determinada por número ou medida, e não se usa crase em “terra” quando equivale a chão firme sem especificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-08",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Crase em “à que” (preposição “a” + pronome demonstrativo “a”)",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o “a” antes de “que” equivale ao pronome demonstrativo “aquela”; se equivaler e o termo anterior pedir preposição “a”, a crase é obrigatória.",
+  "enunciado": "No período “A multa aplicada hoje é semelhante à que foi lavrada na semana passada”, o sinal indicativo de crase é obrigatório e resulta da fusão da preposição exigida pelo adjetivo “semelhante” com o pronome demonstrativo “a”, equivalente a “aquela”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O adjetivo “semelhante” pede a preposição “a” (algo é semelhante a outra coisa). Logo depois, aparece o pronome demonstrativo “a”, que retoma a palavra “multa” sem repeti-la e tem o mesmo sentido de “aquela” (“semelhante àquela que foi lavrada”). A junção dessa preposição “a” com o pronome demonstrativo “a” torna o acento grave obrigatório em “à que”.",
+  "pegadinha": "Induzir o candidato a lembrar apenas da proibição de crase antes do pronome relativo “que” e deixar passar que há um pronome demonstrativo “a” (= “aquela”) entre a preposição e o “que”.",
+  "conhecimento": "Há crase obrigatória em “à que” quando ocorre a fusão da preposição “a” com o pronome demonstrativo “a”, equivalente a “aquela”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-09",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Ausência de crase em “a que” (preposição + pronome relativo)",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o substantivo feminino já apareceu antes com seu artigo e “que” é apenas pronome relativo; sem demonstrativo “a” (= “aquela”), a crase é proibida.",
+  "enunciado": "No trecho “A norma a que o coordenador se referiu durante a reunião entrará em vigor amanhã”, deve-se empregar o sinal indicativo de crase em “a que”, pois o verbo “referir-se” exige a preposição “a” e o termo antecedente “norma” é um substantivo feminino definido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “referir-se” realmente exige a preposição “a”, mas o pronome relativo “que” não admite artigo nem existe pronome demonstrativo “a” nesse trecho, porque a palavra “norma” já veio antes com seu artigo. Assim, o “a” em “a que” é somente a preposição exigida pelo verbo, não havendo dois “a” para se fundirem. A crase só ocorreria se trocássemos “que” por “a qual” (“A norma à qual o coordenador se referiu”).",
+  "pegadinha": "Confundir “a que” (apenas preposição + pronome relativo, sem crase) com “à que” (com demonstrativo) ou com “à qual” (que admite artigo).",
+  "conhecimento": "Antes do pronome relativo “que”, sem pronome demonstrativo “a” (= “aquela”), ocorre apenas a preposição “a”, sendo proibida a crase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-10",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Paralelismo sintático no emprego da crase",
+  "dificuldade": 5,
+  "raciocinio": "Em pares ligados por “de... a...” ou “da... à...”, se o primeiro termo não tem artigo, o segundo também não leva crase; se o primeiro tem artigo, o segundo exige crase.",
+  "enunciado": "Por exigência de paralelismo sintático, é correto escrever “O posto funciona de terça a sexta-feira”, sem acento grave, mas torna-se obrigatório o uso da crase na construção “O posto funciona da terça à sexta-feira”, porque a presença do artigo definido no primeiro termo impõe o mesmo determinante no segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro exemplo, “de” aparece sozinho, sem artigo definido antes de “terça”, então o segundo termo também recebe apenas a preposição “a” (“a sexta-feira”), sem crase. Já no segundo exemplo, “da” junta a preposição “de” com o artigo feminino “a”, determinando o primeiro dia. Para manter o equilíbrio da estrutura (paralelismo), o segundo termo também recebe artigo, fundindo-se com a preposição em “à sexta-feira”.",
+  "pegadinha": "Pensar que “sexta-feira”, por ser palavra feminina, exigiria crase em qualquer construção, sem observar se o primeiro termo da sequência traz ou não artigo definido.",
+  "conhecimento": "O paralelismo sintático exige simetria de determinantes: sem artigo no primeiro termo (“de... a...”) não há crase no segundo; com artigo no primeiro (“da... à...”), a crase no segundo é obrigatória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-11",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Substantivo feminino singular em sentido genérico ou indeterminado (manchetes)",
+  "dificuldade": 5,
+  "raciocinio": "Quando o substantivo feminino singular aparece em sentido genérico, sem artigo (como em manchetes), há só preposição “a”, e a crase não é obrigatória.",
+  "enunciado": "Na manchete “Excesso de velocidade leva a revisão de limites em rodovias movimentadas”, a inserção do acento indicativo de crase em “a revisão” é obrigatória para corrigir erro gramatical, pois o verbo “levar”, nesse sentido, exige a preposição “a” antes de qualquer substantivo feminino singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “levar”, no sentido de resultar em, exige a preposição “a”, mas a crase só é obrigatória quando o substantivo feminino seguinte vem acompanhado de artigo definido. Na manchete, “revisão” está empregada de forma genérica e indeterminada, sem artigo, razão pela qual a frase está correta apenas com a preposição “a”. Portanto, não existe erro gramatical a corrigir, e é falso afirmar que a crase é obrigatória antes de qualquer substantivo feminino singular.",
+  "pegadinha": "Combinar a regência correta do verbo “levar” com a generalização de que todo substantivo feminino singular exigiria crase, ignorando o uso indeterminado típico de manchetes.",
+  "conhecimento": "Diante de substantivo feminino singular tomado em sentido genérico e sem artigo, como ocorre em manchetes, emprega-se apenas a preposição “a”, sem acento grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-12-12",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Crase",
+  "subassunto": "Contraste entre “daqui a” (futuro), artigo indefinido “uma” e hora exata “à uma hora”",
+  "dificuldade": 5,
+  "raciocinio": "Separe as três situações de “a uma”: tempo futuro (“daqui a”) e artigo indefinido não levam crase; apenas hora exata do relógio leva crase.",
+  "enunciado": "No período “A escolta partirá daqui a uma hora, pois o agente compareceu a uma reunião de alinhamento à uma hora da tarde”, todos os empregos de “a” e “à” seguem a norma-padrão, porque a crase ocorre apenas na indicação de hora exata, sendo vedada na expressão de tempo futuro e diante de artigo indefinido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “daqui a uma hora”, indica-se um prazo no futuro (duração de sessenta minutos), caso em que se usa apenas a preposição “a”, sem crase e sem “há”. Em “compareceu a uma reunião”, “uma” é artigo indefinido, o que impede o uso do artigo definido e proíbe a crase. Já em “à uma hora da tarde”, trata-se de hora exata determinada no relógio, situação em que ocorre fusão da preposição com o artigo feminino e o acento grave é obrigatório.",
+  "pegadinha": "Reunir três ocorrências visualmente parecidas com “uma” na mesma frase para testar se o aluno diferencia duração futura, artigo indefinido e hora exata.",
+  "conhecimento": "Não há crase em expressões de tempo futuro (“daqui a”) nem antes do artigo indefinido “uma”, mas o acento grave é obrigatório na indicação de hora exata (“à uma hora”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-01",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Infinitivo impessoal regido de preposição com fator de próclise",
+  "dificuldade": 5,
+  "raciocinio": "Verbo no infinitivo sem flexão e antecedido de preposição aceita pronome antes ou depois, mesmo com palavra negativa.",
+  "enunciado": "Na frase “Para não expor-se ao risco na pista, o condutor parou no acostamento”, a colocação do pronome oblíquo viola a norma-padrão, pois a palavra negativa “não” torna obrigatória a próclise e exige exclusivamente a forma “Para não se expor”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o verbo está no infinitivo sem flexão (terminado em -r, como “expor”) e vem depois de uma preposição como “para”, “de” ou “a”, o pronome pode ficar antes ou depois do verbo. Essa liberdade vale até mesmo quando existe uma palavra negativa, como “não”, no meio do caminho. Por isso, tanto “Para não expor-se” quanto “Para não se expor” seguem a norma-padrão.",
+  "pegadinha": "Afirmar que a palavra negativa sempre obriga a próclise, ignorando a exceção do infinitivo impessoal preposicionado.",
+  "conhecimento": "O infinitivo impessoal regido de preposição admite próclise ou ênclise mesmo na presença de fator atrativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-02",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Infinitivo flexionado preposicionado e ênclise por eufonia com preposição “a”",
+  "dificuldade": 5,
+  "raciocinio": "Infinitivo flexionado com preposição admite próclise; já “a” + infinitivo não flexionado + “o/a/os/as” exige ênclise por eufonia.",
+  "enunciado": "O infinitivo flexionado regido de preposição admite próclise — como em “Por nos apresentarmos cedo, evitamos atrasos” —, mas o infinitivo não flexionado com a preposição “a” e o pronome “o” exige ênclise por eufonia, sendo correta “a orientá-lo” e incorreta “a o orientar”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro caso, “apresentarmos” é um infinitivo flexionado (conjugado para a pessoa “nós”) ligado à preposição “por”, contexto em que a próclise (“nos apresentarmos”) é adequada. No segundo caso, o infinitivo não flexionado (“orientar”) vem depois da preposição “a” com o pronome “o”. Para evitar o choque sonoro desagradável de “a o orientar” (eufonia), a norma-padrão determina a ênclise, gerando “a orientá-lo”.",
+  "pegadinha": "Achar que todo infinitivo preposicionado tem colocação sempre facultativa e esquecer a exigência de ênclise por eufonia com a preposição “a” e os pronomes “o(s)” e “a(s)”.",
+  "conhecimento": "O infinitivo flexionado regido de preposição admite próclise, mas o infinitivo não flexionado com a preposição “a” e pronomes “o(s)/a(s)” impõe ênclise por eufonia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-03",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Colocação com gerúndio precedido ou não da preposição “em”",
+  "dificuldade": 5,
+  "raciocinio": "Preposição “em” + gerúndio obriga próclise; gerúndio sem “em” (ainda mais após vírgula) pede ênclise.",
+  "enunciado": "No período “Em se tratando de carga perigosa, a equipe redobrou a cautela, mantendo-se atenta ao perímetro”, trocar “Em se tratando” por “Em tratando-se” e “mantendo-se” por “se mantendo” preserva a correção gramatical, pois o gerúndio admite indiferentemente próclise ou ênclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O gerúndio (verbo terminado em -ndo) segue duas regras opostas conforme a presença da preposição “em”. Quando aparece a preposição “em” antes do gerúndio, o pronome deve vir antes do verbo (“Em se tratando”), tornando errada a forma “Em tratando-se”. Sem a preposição “em” — e ainda logo após uma vírgula —, o pronome vai depois do verbo (“mantendo-se”), de modo que “se mantendo” também desrespeita a norma-padrão.",
+  "pegadinha": "Generalizar que o gerúndio sempre permite escolha livre entre próclise e ênclise, misturando os dois casos opostos.",
+  "conhecimento": "Usa-se próclise obrigatória em “em” + gerúndio e ênclise no gerúndio sem a preposição “em”, especialmente após vírgula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-04",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Advérbio com e sem vírgula combinado com verbo no futuro do pretérito",
+  "dificuldade": 5,
+  "raciocinio": "Advérbio sem vírgula exige próclise; vírgula neutraliza a atração e, como verbo no futuro não aceita ênclise, impõe-se mesóclise.",
+  "enunciado": "As frases “Ontem nos entregaram o laudo” e “Possivelmente, enviar-nos-iam o laudo amanhã” seguem a norma-padrão: na primeira, o advérbio sem vírgula impõe próclise; na segunda, a vírgula neutraliza a atração e, por haver verbo no futuro, impõe-se a mesóclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O advérbio sem pausa atrai o pronome para antes do verbo, como em “Ontem nos entregaram”. Já quando há vírgula depois do advérbio, essa pausa afasta o pronome e impede a próclise. Como o verbo “enviariam” está no futuro do pretérito — tempo que não aceita pronome no final —, a única colocação possível segundo a norma-padrão é colocar o pronome no meio do verbo, em mesóclise (“enviar-nos-iam”).",
+  "pegadinha": "Achar que a vírgula após o advérbio libera a ênclise em qualquer verbo, esquecendo que verbos no futuro rejeitam ênclise e exigem mesóclise.",
+  "conhecimento": "A vírgula neutraliza a atração do advérbio; se o verbo seguinte estiver no futuro do presente ou do pretérito, impõe-se a mesóclise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-05",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Orações coordenadas alternativas e pronomes indefinidos como fatores atrativos",
+  "dificuldade": 5,
+  "raciocinio": "Conjunções alternativas (“ou... ou...”) e pronomes indefinidos (“alguém”, “ninguém”, “todos”) atraem o pronome obrigatoriamente.",
+  "enunciado": "Nas frases “Ou o motorista reduz a marcha, ou expõe-se a uma colisão” e “Alguém entregou-lhe a notificação no posto”, a ênclise segue a norma-padrão, pois nem conjunções coordenativas nem pronomes na função de sujeito funcionam como palavras atrativas de próclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas frases violam a norma-padrão porque exigem próclise obrigatória. Nas orações coordenadas alternativas, marcadas por pares como “ou... ou...”, o pronome precisa vir antes do verbo (“ou se expõe”). Da mesma forma, pronomes indefinidos como “alguém”, “ninguém” e “todos” atraem o pronome mesmo quando são o sujeito da frase, exigindo “Alguém lhe entregou”.",
+  "pegadinha": "Confundir conjunções coordenativas alternativas com aditivas ou adversativas e tratar pronome indefinido sujeito como se fosse um substantivo comum.",
+  "conhecimento": "Orações coordenadas alternativas e pronomes indefinidos são fatores obrigatórios de próclise, ainda que o pronome indefinido seja o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-06",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Próclise com pronomes demonstrativos e interrogativos prevalecendo sobre a mesóclise",
+  "dificuldade": 5,
+  "raciocinio": "Pronome demonstrativo e pronome interrogativo atraem o pronome, e a próclise obrigatória sempre prevalece sobre a mesóclise.",
+  "enunciado": "Em “Isso me preocuparia durante a operação” e “Quem nos orientará no desvio?”, a próclise é obrigatória e impede a mesóclise, ainda que os verbos estejam no futuro, pois pronomes demonstrativos e interrogativos atraem o pronome oblíquo átono.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Verbos no futuro do presente (“orientará”) ou no futuro do pretérito (“preocuparia”) só aceitam mesóclise quando não existe nenhuma palavra atrativa antes deles. Como “Isso” é pronome demonstrativo e “Quem” é pronome interrogativo, ambos puxam o pronome oblíquo para antes do verbo. Diante de fator atrativo, a próclise sempre vence a mesóclise, tornando incorretas formas como “Isso preocupar-me-ia” e “Quem orientar-nos-á?”.",
+  "pegadinha": "Achar que verbo no futuro impõe mesóclise mesmo depois de “isso” ou “quem”, esquecendo que demonstrativos e interrogativos atraem o pronome.",
+  "conhecimento": "Pronomes demonstrativos e interrogativos obrigam a próclise, que prevalece sobre a mesóclise nos verbos no futuro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-07",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Futuro do subjuntivo com conjunção subordinativa e limites da mesóclise",
+  "dificuldade": 5,
+  "raciocinio": "Futuro do subjuntivo com “quando” exige próclise e nunca admite mesóclise, que só existe no futuro do presente e no futuro do pretérito.",
+  "enunciado": "No período “Quando concluir-se a perícia, a pista será liberada”, o desvio de colocação pronominal ocorre exclusivamente porque o verbo está conjugado no futuro sem palavra negativa anterior, o que exigiria o emprego da mesóclise em vez da ênclise.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase realmente tem erro de colocação pronominal, mas o motivo é outro: a conjunção subordinativa “quando” exige próclise obrigatória antes do verbo no futuro do subjuntivo (“Quando se concluir a perícia”). Além disso, a mesóclise só existe no futuro do presente e no futuro do pretérito do indicativo, nunca no futuro do subjuntivo. Também é incorreto limitar a próclise apenas às palavras negativas, pois várias outras classes atuam como fatores atrativos.",
+  "pegadinha": "Confundir o futuro do subjuntivo com os futuros do indicativo e afirmar que o erro seria falta de mesóclise, quando na verdade falta próclise.",
+  "conhecimento": "O futuro do subjuntivo antecedido de conjunções como “quando” ou “se” exige próclise obrigatória e nunca admite mesóclise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-08",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Próclise em orações optativas e exclamativas",
+  "dificuldade": 5,
+  "raciocinio": "Frases que expressam desejo (optativas) e frases exclamativas pedem próclise mesmo sem negação ou conjunção subordinativa.",
+  "enunciado": "Em “Bons ventos te acompanhem na jornada!” e “Que alívio nos trouxe aquela notícia!”, a próclise atende à norma-padrão mesmo sem palavra negativa ou conjunção subordinativa, pois orações optativas e exclamativas exigem o pronome antes do verbo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira frase é uma oração optativa, ou seja, expressa um desejo, e a segunda é uma oração exclamativa. Nesses dois tipos de frase, a norma-padrão determina o uso do pronome oblíquo átono antes do verbo (próclise), mesmo sem haver “não”, advérbio ou conjunção subordinativa. Assim, “te acompanhem” e “nos trouxe” obedecem rigorosamente à gramática.",
+  "pegadinha": "Julgar que a ausência de palavra negativa, advérbio ou conjunção impediria a próclise em frases com sujeito nominal como “Bons ventos”.",
+  "conhecimento": "Orações optativas (de desejo) e orações exclamativas exigem o emprego da próclise.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-09",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Frases imperativas afirmativas e negativas",
+  "dificuldade": 5,
+  "raciocinio": "Imperativo afirmativo sem atrativo exige ênclise; imperativo negativo traz palavra negativa e obriga próclise.",
+  "enunciado": "Nas frases imperativas, a norma-padrão impõe sempre a ênclise para reforçar a ordem dirigida ao interlocutor, razão pela qual tanto “Aproxime-se do balcão” quanto “Não aproxime-se da faixa interditada” obedecem às regras de colocação pronominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ênclise é obrigatória apenas no imperativo afirmativo sem palavra atrativa, como em “Aproxime-se do balcão”, que ainda começa a frase pelo verbo. Quando o comando é negativo, a presença da palavra “não” funciona como fator atrativo e obriga a próclise. Por isso, a segunda frase está incorreta e deveria ser escrita como “Não se aproxime da faixa interditada”.",
+  "pegadinha": "Usar a generalização “sempre” para estender a regra do imperativo afirmativo ao imperativo negativo.",
+  "conhecimento": "O imperativo afirmativo exige ênclise, mas o imperativo negativo impõe próclise por causa da palavra negativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-10",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Locução verbal com verbo auxiliar + preposição + infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Sem começar por verbo, cabem três posições (antes do auxiliar, antes ou depois do infinitivo); começando por verbo, não se inicia com pronome.",
+  "enunciado": "Na frase “O servidor se há de empenhar no serviço”, cabem também “O servidor há de se empenhar” e “O servidor há de empenhar-se”; contudo, suprimindo-se o sujeito para iniciar o período pelo auxiliar, apenas as duas últimas colocações permanecem corretas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando a frase não começa pelo verbo e não há palavra atrativa, a locução com preposição (“há de empenhar”) permite três posições para o pronome: antes do auxiliar (“se há de empenhar”), antes do infinitivo (“há de se empenhar”) ou depois do infinitivo (“há de empenhar-se”). Se retirarmos o sujeito “O servidor”, a primeira opção vira “Se há de empenhar”, o que é proibido porque não se inicia oração com pronome oblíquo átono. Restam, portanto, somente “Há de se empenhar” e “Há de empenhar-se”.",
+  "pegadinha": "Achar que a preposição “de” impede o pronome antes do infinitivo ou esquecer que a supressão do sujeito inviabiliza a próclise ao verbo auxiliar.",
+  "conhecimento": "Em auxiliar + preposição + infinitivo, a próclise ao auxiliar só é admitida se a oração não começar pelo pronome oblíquo átono.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-11",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Locução verbal com particípio e mesóclise no verbo auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Verbo no particípio nunca admite ênclise; com auxiliar no futuro em início de frase, usa-se mesóclise no auxiliar.",
+  "enunciado": "Nas locuções verbais formadas por verbo auxiliar e particípio, admite-se a ênclise ao particípio quando a frase começa pelo auxiliar no futuro, motivo pelo qual “Terão concluído-se as vistorias” equivale em correção a “Ter-se-ão concluído as vistorias”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Verbos no particípio (como “concluído”, “feito” ou “aberto”) nunca admitem ênclise na norma-padrão, independentemente do tempo do verbo auxiliar. Por isso, “Terão concluído-se” é sempre incorreta. Como a frase começa pelo auxiliar “terão”, no futuro do presente, e não há palavra atrativa, a forma adequada é a mesóclise no verbo auxiliar: “Ter-se-ão concluído as vistorias”.",
+  "pegadinha": "Estender ao particípio a regra que permite ênclise ao verbo principal no infinitivo ou no gerúndio.",
+  "conhecimento": "O particípio nunca admite ênclise; em locução iniciada por auxiliar no futuro sem fator atrativo, emprega-se a mesóclise no auxiliar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-13-12",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Colocação pronominal",
+  "subassunto": "Locução verbal com verbo auxiliar + gerúndio e proibição de pronome no início da frase",
+  "dificuldade": 5,
+  "raciocinio": "Em auxiliar + gerúndio sem atrativo, cabem próclise ao auxiliar, ênclise ao auxiliar e ênclise ao gerúndio; iniciando por verbo, não se inicia com pronome.",
+  "enunciado": "Em “O tráfego estava-se normalizando”, cabem também “O tráfego se estava normalizando” e “O tráfego estava normalizando-se”; já ao suprimir o sujeito e iniciar pelo auxiliar, proíbe-se a próclise ao auxiliar, sendo corretas “Estava se normalizando” e “Estava normalizando-se”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na locução formada por verbo auxiliar mais gerúndio, quando a frase tem sujeito antes do verbo e não há palavra atrativa, o pronome pode ficar antes do auxiliar (“se estava normalizando”), depois do auxiliar com hífen (“estava-se normalizando”) ou depois do gerúndio (“estava normalizando-se”). Já quando o período começa diretamente pelo verbo, a norma-padrão proíbe abrir a frase com pronome oblíquo átono (“Se estava normalizando”). Nesse caso, aceitam-se formas como “Estava se normalizando” e “Estava normalizando-se”.",
+  "pegadinha": "Achar que o pronome solto entre auxiliar e gerúndio seria proibido no início de frase ou esquecer que a próclise ao auxiliar deixa de valer sem o sujeito anteposto.",
+  "conhecimento": "Em auxiliar + gerúndio sem fator atrativo, a próclise ao auxiliar só é admitida se a frase não começar pelo pronome oblíquo átono.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-01",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Eliminação de redundâncias versus perda de informação",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que repete ideia já contida no verbo do que traz informação nova sobre tempo ou gravidade.",
+  "enunciado": "Na frase “O comando decidiu adiar a operação para uma data posterior, após receber novos informes de inteligência que apontavam risco iminente de emboscada”, a reescrita “O comando decidiu adiar a operação após receber informes de inteligência que apontavam risco de emboscada” limita-se a eliminar redundâncias, preservando integralmente o sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão “para uma data posterior” repete a ideia do verbo “adiar”, por isso pode ser retirada sem prejuízo. Já as palavras “novos” e “iminente” acrescentam informações importantes sobre a atualização dos informes e a urgência do risco. Como a reescrita apaga dados relevantes além da redundância, há perda de sentido.",
+  "pegadinha": "Misturar uma redundância verdadeira com dois adjetivos informativos para fazer parecer que toda a redução apenas limpou repetições.",
+  "conhecimento": "Eliminar redundâncias significa retirar apenas repetições desnecessárias, sem apagar termos que acrescentam sentido novo à frase.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-02",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Eliminação de redundâncias e concisão",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a troca de expressões prolixas e redundantes por verbos diretos mantém todas as informações essenciais e a correção.",
+  "enunciado": "A frase “Os agentes fizeram uma breve síntese resumida dos fatos no trecho interditado e elaboraram um relato detalhado com pormenores das avarias” pode ser reescrita como “Os agentes sintetizaram os fatos no trecho interditado e relataram pormenorizadamente as avarias”, obtendo-se maior concisão e eliminação de redundâncias, sem prejuízo do sentido essencial nem da correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As expressões “breve síntese resumida” e “detalhado com pormenores” repetem a mesma ideia sem necessidade. Ao trocar esses blocos longos por “sintetizaram” e “relataram pormenorizadamente”, o texto fica mais enxuto e direto. Todas as informações importantes continuam presentes e a gramática permanece adequada.",
+  "pegadinha": "Fazer o candidato desconfiar de que a forte redução de palavras e a troca de substantivos por verbos teriam apagado informações essenciais.",
+  "conhecimento": "A concisão e a eliminação de redundâncias reduzem o número de palavras sem sacrificar a essência do significado nem a correção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-03",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Simplificação da linguagem e exigência do contexto",
+  "dificuldade": 5,
+  "raciocinio": "Observar se o item generaliza a simplificação e ignora a exceção dos contextos que exigem termos técnicos.",
+  "enunciado": "Como a estratégia de simplificação na reescrita tem por finalidade tornar a mensagem mais acessível ao público em geral, a substituição de termos técnicos e jargões por expressões de uso comum constitui procedimento obrigatório em qualquer documento oficial ou laudo pericial, independentemente do destinatário e da finalidade comunicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Evitar o excesso de termos técnicos ajuda o leitor leigo a entender melhor o texto, mas essa regra admite exceção. Quando o contexto e o público-alvo exigem precisão especializada, como em um laudo pericial técnico, o vocabulário próprio da área deve ser mantido. A boa reescrita adapta a linguagem à situação comunicativa, em vez de simplificar tudo de forma automática.",
+  "pegadinha": "Partir de uma definição verdadeira da simplificação e depois generalizar a regra com “obrigatório em qualquer documento”, apagando a exceção do contexto.",
+  "conhecimento": "Na reescrita, a simplificação deve evitar termos técnicos e construções complexas, salvo quando o contexto e o público exigirem seu uso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-04",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Simplificação e acessibilidade para público leigo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a linguagem foi tornada acessível ao público-alvo sem distorcer a ideia central nem violar a norma-padrão.",
+  "enunciado": "Em cartilha para condutores leigos, reescrever “A inobservância da distância de segurança em relação ao veículo à frente potencializa colisões traseiras em frenagens abruptas” como “Não manter distância segura do veículo da frente aumenta o risco de batidas traseiras em freadas bruscas” aplica adequadamente a simplificação e a flexibilidade linguística, preservando a ideia central e a correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nova frase troca expressões formais e distantes, como “inobservância” e “frenagens abruptas”, por palavras claras do dia a dia, adequadas a uma cartilha para motoristas. A mensagem principal continua a mesma: ficar perto demais do carro da frente aumenta o perigo de batida traseira. Além disso, a concordância com o sujeito oracional “Não manter...” está correta no singular em “aumenta”.",
+  "pegadinha": "Induzir o leitor a julgar a frase como informal demais para a norma-padrão só porque substituiu vocabulário rebuscado por palavras simples.",
+  "conhecimento": "Simplificar construções complexas e adaptar o vocabulário ao público-alvo torna o texto mais claro sem violar a norma-padrão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-05",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Reescrita textual",
+  "subassunto": "Agrupamento de ideias relacionadas em período único",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se todas as informações dos períodos originais foram reunidas de forma organizada, clara e gramaticalmente correta.",
+  "enunciado": "Os períodos “O excesso de velocidade reduz o tempo de reação do condutor. Essa conduta aumenta a distância de frenagem. Além disso, agrava as lesões em caso de impacto.” podem ser reunidos em “O excesso de velocidade, além de reduzir o tempo de reação do condutor e aumentar a distância de frenagem, agrava as lesões em caso de impacto.”, aplicando-se o agrupamento de ideias com manutenção do sentido e da correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três frases originais tratam das consequências do mesmo fator, que é o excesso de velocidade. A reescrita junta essas informações relacionadas em um único período, eliminando a repetição de sujeito e deixando a ligação entre os fatos mais fluida. As vírgulas isolam corretamente o trecho intercalado, mantendo o sentido completo e a norma-padrão.",
+  "pegadinha": "Fazer o candidato achar que a intercalação entre vírgulas separou indevidamente o sujeito do verbo principal “agrava”.",
+  "conhecimento": "Agrupar ideias relacionadas em uma única estrutura bem conectada melhora a organização, a concisão e a clareza do texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-06",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Reescrita textual",
+  "subassunto": "Agrupamento de ideias e manutenção da relação lógica",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a conexão lógica entre as frases originais e a relação criada pelo conectivo usado na fusão dos períodos.",
+  "enunciado": "A fusão dos períodos “A fiscalização eletrônica inibiu o excesso de velocidade no trecho urbano. Ainda assim, os atropelamentos continuaram frequentes. A falta de passarelas explica grande parte dessas ocorrências.” em “Como a fiscalização eletrônica inibiu o excesso de velocidade no trecho urbano, os atropelamentos continuaram frequentes, explicados em grande parte pela falta de passarelas.” aplica o agrupamento de ideias sem alterar o sentido original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No texto original, a expressão “Ainda assim” mostra que os atropelamentos continuaram apesar de a fiscalização ter reduzido o excesso de velocidade. Ao trocar essa ligação pela palavra “Como” no início da frase, a reescrita cria uma falsa relação de causa, sugerindo que a fiscalização teria provocado a continuidade dos atropelamentos. Agrupar frases em um só período exige preservar a relação de sentido entre elas.",
+  "pegadinha": "Apresentar um período único bem pontuado e fluente, escondendo a troca da ideia de ressalva por uma ideia de causa.",
+  "conhecimento": "O agrupamento de ideias só é válido quando reorganiza informações relacionadas sem distorcer a ligação lógica original entre elas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-07",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Reescrita textual",
+  "subassunto": "Mudança de estrutura entre voz passiva e voz ativa",
+  "dificuldade": 5,
+  "raciocinio": "Checar a conversão correta do verbo irregular na passagem para a voz ativa e o deslocamento de ênfase da frase.",
+  "enunciado": "Reescrever “Centenas de veículos irregulares foram retidos pelas equipes de patrulhamento no feriado” como “As equipes de patrulhamento retiveram centenas de veículos irregulares no feriado” exemplifica a mudança de estrutura da voz passiva para a ativa, deslocando a ênfase para o agente da ação e mantendo a correção gramatical e o sentido factual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frase original, o foco recai sobre os veículos retidos; na reescrita, o sujeito passa a ser quem realizou a ação, destacando as equipes de patrulhamento. A forma verbal “retiveram” corresponde corretamente ao passado do verbo “reter”, conjugado como “ter”. Assim, o fato comunicado continua o mesmo, mudando apenas a estrutura e a ênfase.",
+  "pegadinha": "Levar o candidato a duvidar da forma correta “retiveram” ou a pensar que mudar a ênfase já constituiria alteração do fato narrado.",
+  "conhecimento": "Alternar entre voz passiva e voz ativa é uma estratégia de mudança de estrutura que ajusta a ênfase sem alterar o fato essencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-08",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Mudança de estrutura de afirmativa para interrogativa",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se mudar uma frase afirmativa para interrogativa altera o impacto da mensagem e se depende do contexto.",
+  "enunciado": "A transformação de uma frase afirmativa em interrogativa constitui estratégia de mudança de estrutura que preserva inalterados a ênfase e o impacto comunicativo da mensagem, sendo igualmente recomendada em boletins de ocorrência, relatórios técnicos objetivos e textos argumentativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Mudar a estrutura de uma frase de afirmativa para interrogativa altera justamente a ênfase e o efeito sobre o leitor, chamando sua atenção ou convidando à reflexão. Além disso, essa mudança só deve ser usada quando combina com o contexto e o gênero do texto. Em boletins de ocorrência e relatórios técnicos objetivos, perguntas costumam ser inadequadas, pois esses textos pedem declarações diretas dos fatos.",
+  "pegadinha": "Associar corretamente a passagem de afirmativa para interrogativa à mudança de estrutura, mas negar seu efeito na ênfase e ignorar o limite do contexto.",
+  "conhecimento": "A mudança de estrutura influencia a ênfase e o impacto da mensagem e só deve ser aplicada conforme a adequação ao contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-09",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Reescrita textual",
+  "subassunto": "Variedade lexical e matizes de significado dos sinônimos",
+  "dificuldade": 5,
+  "raciocinio": "Testar se a palavra escolhida para evitar repetição mantém exatamente o mesmo sentido no contexto ou introduz ideia diferente.",
+  "enunciado": "Para promover variedade lexical e evitar repetição no período “O parecer recomendou a adequação das escalas de plantão, destacando que essa adequação preserva a saúde dos servidores”, a substituição da segunda ocorrência de “adequação” por “padronização” mantém integralmente o sentido original do trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Trocar uma palavra repetida ajuda a variar o texto, mas o termo substituto precisa ter sentido equivalente naquele contexto. “Adequação” significa ajustar as escalas às necessidades de cada situação, enquanto “padronização” significa tornar todas as escalas iguais segundo um modelo único. Como as duas palavras têm matizes diferentes, a troca modifica a ideia original.",
+  "pegadinha": "Usar dois termos muito comuns na rotina administrativa para sugerir que seriam sinônimos perfeitos na hora de evitar repetição.",
+  "conhecimento": "Sinônimos e termos próximos nem sempre são intercambiáveis; na reescrita, a busca por variedade exige respeitar o matiz de sentido no contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-10",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Reescrita textual",
+  "subassunto": "Variedade, concisão e substituição contextual",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a eliminação das repetições com termos equivalentes mantém cada elemento informativo do período original.",
+  "enunciado": "No período “A equipe inspecionou a carga do caminhão e, após inspecionar a carga do caminhão, liberou o caminhão para seguir viagem pela rodovia”, a reescrita “Após vistoriar a carga do caminhão, a equipe liberou o veículo para seguir viagem pela rodovia” promove variedade e concisão sem perda de informação nem prejuízo à correção gramatical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A frase original repete sem necessidade as palavras “inspecionar”, “carga” e “caminhão”. Na reescrita, o uso do sinônimo “vistoriar” e do termo equivalente “veículo” elimina as repetições e reduz o tamanho do texto. A sequência temporal dos fatos, o agente e o objeto da ação continuam exatamente os mesmos, seguindo a norma-padrão.",
+  "pegadinha": "Fazer o candidato achar que a troca de “caminhão” por “veículo” tornaria a frase vaga, quando o termo retoma claramente o caminhão citado antes.",
+  "conhecimento": "Combinar eliminação de repetições, sinônimos adequados ao contexto e enxugamento estrutural gera reescrita variada, concisa e fiel.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-11",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Capacidade de síntese sem perda da essência",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o resumo mantém a ressalva principal do trecho original ou se generaliza e inverte a ideia.",
+  "enunciado": "Considere o trecho: “Embora os radares fixos contribuam para reduzir a velocidade média em pontos críticos das rodovias federais, estudos mostram que seu efeito preventivo diminui quando não há fiscalização ostensiva complementar e campanhas educativas contínuas.” A frase “Estudos comprovam que os radares fixos têm baixo efeito preventivo nas rodovias federais, pois apenas a fiscalização ostensiva e as campanhas educativas reduzem a velocidade média” sintetiza fielmente a essência do original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Resumir bem exige encurtar o texto sem distorcer a ideia principal. O trecho original reconhece que os radares ajudam a diminuir a velocidade e afirma apenas que seu efeito cai quando faltam ações complementares. A síntese proposta altera esse sentido ao generalizar que os radares têm baixo efeito e ao usar “apenas”, excluindo a contribuição dos equipamentos.",
+  "pegadinha": "Aproveitar quase todas as palavras-chave do trecho original em uma frase curta, mas introduzir restrição com “apenas” que contradiz a primeira parte do texto.",
+  "conhecimento": "A capacidade de síntese na reescrita consiste em condensar informações preservando a essência, sem generalizações nem distorções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-14-12",
+  "materia": "pt",
+  "aula": "pt-16",
+  "topico": "Reescrita textual",
+  "subassunto": "Flexibilidade linguística e reformulação de registro",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o valor proibitivo, a causa e a correção gramatical ao adaptar um texto formal para um público mais amplo.",
+  "enunciado": "Reformular “Fica vedada a permanência de veículos imobilizados na pista de rolamento sem sinalização de advertência, pois tal conduta compromete a fluidez e a segurança viária” como “É proibido manter veículos parados na pista sem sinalização de alerta, pois essa conduta prejudica a circulação e a segurança no trânsito” evidencia flexibilidade linguística, preservando a proibição, a causa e a correção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A reescrita adapta um texto técnico e formal para uma linguagem mais direta, acessível a qualquer motorista, mantendo a norma-padrão. A proibição (“Fica vedada” e “É proibido”) e a explicação causal introduzida por “pois” permanecem intactas. Assim, o trecho comprova domínio da língua e capacidade de ajustar o registro ao público-alvo sem perder precisão.",
+  "pegadinha": "Sugerir que trocar vocabulário jurídico-técnico por termos comuns enfraqueceria a força da proibição ou quebraria a norma-padrão.",
+  "conhecimento": "A flexibilidade linguística permite reformular uma mesma mensagem em registros distintos conforme o público-alvo, mantendo precisão e correção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-01",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Hiperonímia e hiponímia",
+  "subassunto": "Hierarquia lexical relativa entre termos englobantes e englobados",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o termo do meio é mais específico que o primeiro (hipônimo) e mais abrangente que o terceiro (hiperônimo).",
+  "enunciado": "Na organização hierárquica do léxico, uma mesma palavra pode exercer papéis semânticos distintos conforme o termo com o qual se relaciona; por isso, o vocábulo “árvore” funciona como hipônimo em relação a “planta” e como hiperônimo em relação a “ipê”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A hiperonímia e a hiponímia organizam as palavras em níveis, do sentido mais geral para o mais específico. Como toda árvore é uma planta, “árvore” está contida em “planta”, sendo seu hipônimo. Ao mesmo tempo, “árvore” engloba espécies como “ipê”, atuando como hiperônimo em relação a ela.",
+  "pegadinha": "Pensar que uma palavra só pode ser classificada de forma fixa como hiperônimo ou como hipônimo, ignorando a comparação entre níveis.",
+  "conhecimento": "Hiperônimo é o termo mais abrangente (englobante) e hipônimo é o mais específico (englobado), e essa classificação depende sempre do termo de referência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-02",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Sinonímia",
+  "subassunto": "Inexistência de sinonímia perfeita e diferenças estilísticas ou variacionais",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a afirmação atribui sinonímia perfeita a termos que diferem em intensidade, registro ou variação linguística.",
+  "enunciado": "Dois vocábulos são classificados como sinônimos perfeitos sempre que um puder substituir o outro em um mesmo contexto comunicativo sem perda da informação básica, ainda que a troca altere o grau de intensidade, o nível de linguagem ou reflita variação histórica ou geográfica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na língua, não existe sinonímia perfeita, pois palavras de sentido parecido sempre carregam diferenças sutis. Mesmo quando um termo pode substituir outro numa frase, a escolha pode mudar o grau de intensidade, o nível de formalidade ou refletir marcas regionais e históricas. Por isso, a substituição possível em certo contexto caracteriza sinonímia aproximada, nunca perfeita.",
+  "pegadinha": "Usar a definição verdadeira de sinônimo no início da frase para mascarar a afirmação falsa de que existe sinonímia perfeita apesar das diferenças de registro e intensidade.",
+  "conhecimento": "Sinônimos têm sentido semelhante e podem alternar em determinado contexto, mas não há sinonímia perfeita devido a matizes estilísticos, intensidade, nível de linguagem e variação histórica ou geográfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-03",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Antonímia",
+  "subassunto": "Oposição contraditória, contrária e correlativa",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir oposição que exclui o outro termo (contraditória) da oposição em que um termo pressupõe o outro (correlativa).",
+  "enunciado": "Na classificação das relações de antonímia, pares como “comprador” e “vendedor” exemplificam oposição contraditória, ao passo que pares como “presença” e “ausência” ilustram oposição correlativa, pois os dois termos se pressupõem mutuamente no contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A classificação está invertida entre os dois pares citados. Em “comprador” e “vendedor”, um papel depende do outro para existir, o que define a oposição correlativa. Já “presença” e “ausência” excluem-se mutuamente sem meio-termo, caracterizando a oposição contraditória.",
+  "pegadinha": "Trocar os rótulos técnicos de oposição contraditória e oposição correlativa mantendo uma justificativa que soa coerente.",
+  "conhecimento": "A antonímia pode estabelecer oposição contraditória (exclusão mútua, como presença/ausência), contrária (direções ou polos opostos) ou correlativa (termos que se pressupõem, como comprador/vendedor).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-04",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Homonímia",
+  "subassunto": "Homônimos homógrafos versus homônimos perfeitos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se os pares têm apenas a mesma escrita (homógrafos) ou se coincidem também na pronúncia e nos fonemas (perfeitos).",
+  "enunciado": "Os vocábulos “acordo” (substantivo, em “firmaram um acordo”) e “acordo” (verbo, em “eu acordo às seis”) são homônimos homógrafos, e não perfeitos, pela diferença fônica na vogal tônica; já “rio” (curso de água) e “rio” (verbo rir) são homônimos perfeitos por coincidirem na escrita e na pronúncia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Homônimos homógrafos têm exatamente as mesmas letras, mas mudam o som de algum fonema: no substantivo “acordo”, o “o” tônico é fechado, enquanto no verbo “acordo” ele é aberto. Já os homônimos perfeitos são idênticos tanto na grafia quanto na pronúncia e nos fonemas, exatamente como ocorre entre o substantivo “rio” e a forma verbal “rio”.",
+  "pegadinha": "Confundir qualquer par de palavras com a mesma grafia com homônimos perfeitos, esquecendo que a mudança no timbre da vogal tônica caracteriza homonímia homógrafa.",
+  "conhecimento": "Homônimos homógrafos coincidem na grafia mas diferem em algum fonema; homônimos perfeitos coincidem integralmente na grafia, na pronúncia e nos fonemas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-05",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Parônimos",
+  "subassunto": "Emprego contextual de diferimento e descriminar",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o sentido exato de cada parônimo na frase: diferimento é adiamento, mas especificar itens é discriminar, não descriminar.",
+  "enunciado": "No período “A autoridade concedeu o diferimento da inspeção para a semana seguinte e exigiu que o transportador descriminasse, item por item, a carga retida no pátio”, os vocábulos “diferimento” e “descriminasse” foram empregados de acordo com seu sentido próprio e com o contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “diferimento” está bem empregada, pois significa adiamento, combinando com a transferência da inspeção para a semana seguinte. Contudo, “descriminasse” significa retirar a culpa ou deixar de considerar crime, sentido inadequado ao contexto. Para expressar a ação de separar ou especificar os itens da carga, a forma correta é “discriminasse”.",
+  "pegadinha": "Colocar “diferimento” corretamente no início da frase para desviar a atenção do erro em “descriminasse” no lugar de “discriminasse”.",
+  "conhecimento": "Diferimento significa adiamento (diferente de deferimento, que é concessão), e discriminar significa distinguir ou especificar (diferente de descriminar, que é isentar de crime).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Paronomásia e polissemia",
+  "subassunto": "Aproximação sonora de vocábulos distintos versus multiplicidade de sentidos de uma mesma forma",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se há palavras diferentes de som parecido (paronomásia) e se isso se diferencia corretamente de uma só forma com vários sentidos (polissemia).",
+  "enunciado": "No verso “Quem mede o medo muda o modo”, a aproximação deliberada de vocábulos com sonoridade semelhante e sentidos distintos exemplifica a paronomásia, recurso comum em textos poéticos que se diferencia da polissemia por envolver formas diferentes em vez de uma só forma com vários significados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A paronomásia explora o jogo sonoro entre palavras parecidas na forma e no som, mas com significados diferentes, como “mede/medo” e “muda/modo”, recurso muito usado na poesia. Isso é diferente da polissemia, que acontece quando uma única palavra acumula vários significados conforme o contexto.",
+  "pegadinha": "Misturar paronomásia com polissemia ou achar que a proximidade sonora entre palavras parecidas caracteriza multiplicidade de sentidos de um único termo.",
+  "conhecimento": "Paronomásia é o emprego estilístico de palavras de sonoridade semelhante e sentidos distintos, enquanto polissemia reúne múltiplos significados em um único significante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-07",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Polissemia",
+  "subassunto": "Natureza precisa e determinada dos significados unitários",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a afirmação confunde multiplicidade de significados (polissemia) com sentidos vagos ou indeterminados.",
+  "enunciado": "A polissemia caracteriza-se pela vinculação de uma única forma linguística a significados essencialmente imprecisos e indeterminados, motivo pelo qual, diferentemente da homonímia, os sentidos de um termo polissêmico não podem ser delimitados com precisão nem mesmo quando inseridos em um contexto específico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ter mais de um significado não torna uma palavra vaga ou imprecisa. Na polissemia, cada um dos sentidos ligados à mesma forma é unitário, preciso e bem determinado em campos semânticos diferentes. Quando a palavra aparece numa frase, o contexto permite identificar exatamente qual desses significados está sendo usado.",
+  "pegadinha": "Associar a ideia de múltiplos significados à falsa noção de que o sentido da palavra polissêmica seria vago ou indefinido.",
+  "conhecimento": "Na polissemia, uma só forma reúne significados distintos, mas cada significado é unitário, preciso e determinado pelo contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-08",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Semântica, denotação e conhecimento prévio",
+  "subassunto": "Conhecimento linguístico e extralinguístico e sentido denotativo com referentes imaginários",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a decifração do sentido mobiliza conhecimentos linguístico e extralinguístico e que a denotação alcança objetos reais ou imaginários.",
+  "enunciado": "Na análise semântica, a apreensão do sentido das palavras depende do contexto e dos conhecimentos linguístico e extralinguístico do leitor; além disso, o sentido denotativo ocorre quando o termo é usado em sua acepção usual e referencial, ainda que remeta a um objeto imaginário, e não apenas a elementos reais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para compreender o significado de um termo num texto, o leitor combina o que sabe sobre a língua (conhecimento linguístico) com o que sabe sobre o mundo (conhecimento extralinguístico), sempre atento ao contexto. Já a denotação corresponde ao sentido próprio, literal e estável da palavra, que aponta para um referente do mundo extralinguístico, seja ele real ou imaginário.",
+  "pegadinha": "Acreditar que toda referência a seres ou objetos imaginários pertenceria automaticamente à conotação, e não ao sentido literal da palavra.",
+  "conhecimento": "A interpretação semântica envolve contexto e conhecimentos linguístico e extralinguístico, e o sentido denotativo (literal) refere-se a objetos reais ou imaginários sem caráter figurado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-09",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Substantivo, adjetivo e locução adjetiva",
+  "subassunto": "Mudança contextual de classe morfológica e formação de locução adjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Analisar a função de “jovem” em cada frase (caracterizar ou nomear) e confirmar se “de prata” une preposição e substantivo com valor de adjetivo.",
+  "enunciado": "Um mesmo vocábulo pode receber classificações morfológicas distintas conforme o contexto, como ocorre com “jovem”, adjetivo em “o condutor jovem respeitou o limite” e substantivo em “o jovem recebeu a notificação”; além disso, em “medalha de prata”, “de prata” constitui locução adjetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “jovem” qualifica o substantivo “condutor”, atuando como adjetivo; na segunda, vem determinado pelo artigo “o” e nomeia a pessoa, funcionando como substantivo. Em “medalha de prata”, a junção da preposição “de” com o substantivo “prata” restringe e caracteriza “medalha”, formando uma locução adjetiva equivalente a um adjetivo.",
+  "pegadinha": "Supor que a classe gramatical de uma palavra é imutável ou confundir uma locução adjetiva com simples sequência nominal sem valor qualificativo.",
+  "conhecimento": "O contexto pode alterar a classe morfológica de um termo entre substantivo e adjetivo, e a locução adjetiva forma-se por preposição mais substantivo (ou equivalente) com função de adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-10",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Preposição",
+  "subassunto": "Preposições essenciais versus acidentais e valor semântico de “com”",
+  "dificuldade": 5,
+  "raciocinio": "Checar o sentido de “com” na frase (causa) e conferir se tanto “durante” quanto “perante” pertencem ao grupo das preposições acidentais.",
+  "enunciado": "Enquanto a preposição “com” expressa valor semântico de causa no período “O condutor estacionou no acostamento com receio da neblina”, os vocábulos “durante” e “perante” classificam-se ambos como preposições acidentais por derivarem de outras classes gramaticais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No exemplo citado, “com” realmente indica causa, pois o receio da neblina foi o motivo de o condutor parar no acostamento. Quanto à classificação, “durante” é de fato uma preposição acidental, mas “perante” integra o grupo das preposições essenciais, que funcionam originalmente como preposição.",
+  "pegadinha": "Aproximar “durante” e “perante” pela terminação parecida para induzir o erro de classificá-las juntas como preposições acidentais.",
+  "conhecimento": "A preposição “com” pode indicar causa, companhia, modo, instrumento ou oposição; “durante” é preposição acidental, enquanto “perante” é preposição essencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-11",
+  "materia": "pt",
+  "aula": "pt-03",
+  "topico": "Conjunções",
+  "subassunto": "Conjunções coordenativas entre termos e subordinativas de consequência e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as três regras reunidas: alcance das coordenativas, valor consecutivo de “que” após intensificador e valor final de “a fim de que”.",
+  "enunciado": "As conjunções coordenativas podem ligar não apenas orações, mas também termos de mesma natureza gramatical; já entre as conjunções subordinativas, a palavra “que” assume valor de consequência quando antecedida por termo intensificador como “tão” ou “tamanho”, enquanto “a fim de que” expressa finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As conjunções coordenativas conseguem unir palavras ou expressões com o mesmo papel gramatical dentro da frase, como dois substantivos ou dois adjetivos. Entre as subordinativas, o conectivo “que” indica consequência quando retoma palavras intensificadoras na oração principal (como “tão”, “tal”, “tanto” ou “tamanho”), e a locução “a fim de que” indica objetivo ou finalidade.",
+  "pegadinha": "Achar que conjunções coordenativas ligam exclusivamente orações inteiras ou confundir o valor consecutivo de “tão... que” com comparação ou causa.",
+  "conhecimento": "Conjunções coordenativas também ligam termos de mesma função gramatical; nas subordinativas, “que” após intensificador expressa consequência e “a fim de que” expressa finalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-15-12",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Advérbio e interjeição",
+  "subassunto": "Advérbio de dúvida e classificação semântica de interjeição de desejo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o valor de “quiçá” (dúvida) e checar se “oxalá” expressa incredulidade ou desejo.",
+  "enunciado": "Nos períodos “Quiçá o motorista desconhecesse o desvio” e “Oxalá a obra termine ainda neste mês!”, o termo “quiçá” atua como advérbio de dúvida, mas “oxalá” classifica-se como interjeição de incredulidade, usada para exprimir espanto diante de algo improvável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A palavra “quiçá” é um advérbio invariável que realmente indica dúvida, com sentido equivalente a “talvez”. Porém, “oxalá” não expressa incredulidade, e sim desejo, equivalendo a “tomara”. Interjeições de incredulidade expressam descrença, como “ora!” ou “qual!”.",
+  "pegadinha": "Acertar a classificação menos óbvia de “quiçá” como advérbio de dúvida para fazer passar despercebida a troca de “desejo” por “incredulidade” em “oxalá”.",
+  "conhecimento": "“Quiçá” é advérbio de dúvida, enquanto “oxalá” é interjeição que exprime desejo, e não incredulidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-01",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Conceito e atributos da redação oficial",
+  "subassunto": "Impessoalidade, publicidade e clareza nos atos oficiais",
+  "dificuldade": 5,
+  "raciocinio": "A impessoalidade exige abstrair a vontade pessoal, mas a publicidade não se esgota na mera publicação: o texto também precisa ser claro.",
+  "enunciado": "Segundo o Manual de Redação da Presidência da República, o atributo da impessoalidade decorre de princípio constitucional e impõe que a comunicação oficial traduza apenas a vontade estatal, razão pela qual o princípio da publicidade se considera plenamente atendido com a simples publicação formal do texto, ainda que sua redação dificulte a compreensão pelos cidadãos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 37 da Constituição Federal e pelo Manual, a impessoalidade realmente exige que o expediente expresse apenas a vontade do Estado e o interesse público, sem marcas pessoais do servidor. Porém, o princípio da publicidade não se esgota na simples publicação formal do documento. Para haver transparência no Estado de Direito, o texto oficial precisa ser claro e permitir compreensão imediata pelos cidadãos.",
+  "pegadinha": "Acertar a definição de impessoalidade na primeira parte e concluir falsamente que a publicidade se satisfaz só com a publicação formal, sem clareza.",
+  "conhecimento": "O princípio constitucional da publicidade exige não apenas a publicação do ato oficial, mas também clareza para que o cidadão compreenda seu conteúdo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-02",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Atributos da redação oficial",
+  "subassunto": "Precisão, objetividade e concisão",
+  "dificuldade": 5,
+  "raciocinio": "Precisão evita sinônimos só por estilo para impedir duplo sentido; concisão corta excessos sem eliminar informações essenciais.",
+  "enunciado": "Na elaboração de expedientes oficiais, o atributo da precisão orienta que uma mesma ideia seja expressa com as mesmas palavras, evitando-se o uso de sinônimos com finalidade meramente estilística, ao passo que a concisão busca transmitir o máximo de informações com o mínimo de palavras, sem eliminar passagens substanciais apenas para reduzir a extensão do texto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na redação oficial, a precisão complementa a clareza e recomenda manter os mesmos termos para a mesma ideia, evitando trocas por sinônimos apenas para enfeitar o estilo, pois isso pode gerar ambiguidade. Já a concisão consiste em cortar palavras inúteis, redundâncias e excessos de adjetivos ou advérbios, indo direto ao ponto. Ela não significa economia de pensamento nem autoriza apagar partes essenciais do conteúdo só para deixar o texto mais curto.",
+  "pegadinha": "Achar errado evitar sinônimos por estilo, confundindo a precisão oficial com a recomendação escolar de variar o vocabulário.",
+  "conhecimento": "A precisão evita sinonímia meramente estilística, e a concisão elimina excessos sem suprimir conteúdo substancial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-03",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes de tratamento e vocativo",
+  "subassunto": "Chefes de Poder, Vice-Presidente e abreviatura de Vossa Excelência",
+  "dificuldade": 5,
+  "raciocinio": "No Manual, Excelentíssimo e a vedação à abreviatura valem só para os três Chefes de Poder, não para o Vice-Presidente.",
+  "enunciado": "Conforme a tabela de formas de tratamento do Manual de Redação da Presidência da República, em expediente oficial dirigido ao Vice-Presidente da República, emprega-se o vocativo “Excelentíssimo Senhor Vice-Presidente da República,” e veda-se, no corpo do texto, o uso da abreviatura “V. Exa.”, assim como ocorre nas comunicações dirigidas aos Chefes de Poder.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No Manual de Redação da Presidência da República, o vocativo “Excelentíssimo Senhor” seguido do cargo e a proibição de abreviar “Vossa Excelência” aplicam-se exclusivamente aos três Chefes de Poder: Presidente da República, Presidente do Congresso Nacional e Presidente do Supremo Tribunal Federal. Para o Vice-Presidente da República e demais autoridades tratadas por “Vossa Excelência”, o vocativo correto é apenas “Senhor” seguido do cargo, com vírgula ao final. Além disso, para essas demais autoridades admite-se no corpo do texto a abreviatura “V. Exa.”, estando abolidas formas como “Digníssimo” e “Ilustríssimo”.",
+  "pegadinha": "Estender ao Vice-Presidente da República o vocativo “Excelentíssimo” e a proibição de abreviatura, que são exclusivos dos três Chefes de Poder.",
+  "conhecimento": "Pelo Manual, apenas os Presidentes da República, do Congresso Nacional e do Supremo Tribunal Federal recebem “Excelentíssimo” e não admitem a abreviatura “V. Exa.”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Grafia de cargos compostos",
+  "subassunto": "Emprego do hífen em cargos com geral, vice e elemento preposicionado",
+  "dificuldade": 5,
+  "raciocinio": "Cargos com geral ou vice levam hífen, mas postos com elemento de ligação preposicionado ficam sem hífen.",
+  "enunciado": "De acordo com o Manual de Redação da Presidência da República, cargos compostos formados com o adjetivo “geral” ou com o prefixo “vice”, como “procurador-geral” e “vice-diretor”, escrevem-se com hífen, enquanto postos compostos ligados por preposição, como “general de divisão” e “capitão de fragata”, grafam-se sem hífen.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual determina o uso do hífen em cargos compostos formados pelo adjetivo “geral”, pelos prefixos “ex” e “vice”, por numerais, por gradações diplomáticas, por hierarquia empresarial e por postos militares sem elemento preposicionado. Entretanto, quando o nome composto traz elemento de ligação com preposição, o hífen não é utilizado, como ocorre em “general de divisão” e “capitão de fragata”. Na indicação do signatário, o cargo também observa a marcação de gênero e admite as palavras “interino” ou “substituto”.",
+  "pegadinha": "Supor que todo posto da hierarquia militar leva hífen e ignorar a exceção dos compostos ligados por preposição.",
+  "conhecimento": "Cargos com “geral” e “vice” usam hífen, mas compostos com elemento de ligação preposicionado escrevem-se sem hífen.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-05",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Formatação e diagramação do padrão ofício",
+  "subassunto": "Numeração de parágrafos e de páginas, fontes e impressão frente e verso",
+  "dificuldade": 5,
+  "raciocinio": "Parágrafos só são numerados com três ou mais parágrafos (nunca a partir de dois), e páginas só a partir da segunda.",
+  "enunciado": "Na diagramação do padrão ofício segundo o Manual de Redação da Presidência da República, admite-se a impressão em ambas as faces com inversão das margens esquerda e direita nas páginas pares, devendo os parágrafos ser numerados desde o primeiro sempre que o texto tiver dois ou mais parágrafos, excluídos o vocativo e o fecho, e as páginas numeradas a partir da segunda em fonte Calibri ou Carlito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No padrão ofício, a impressão frente e verso é permitida com margem espelho nas páginas pares, e a numeração de páginas é obrigatória a partir da segunda página, centralizada no rodapé, em fonte Calibri ou Carlito. Contudo, a numeração dos parágrafos do texto só ocorre quando o documento tiver três ou mais parágrafos, contando-se desde o primeiro e sem numerar o vocativo nem o fecho. O corpo do texto usa alinhamento justificado, espaçamento simples entre linhas, seis pontos após cada parágrafo, recuo de 2,5 cm e tamanho 12, ficando citações recuadas em 11 e notas de rodapé em 10.",
+  "pegadinha": "Trocar o limite mínimo de três parágrafos por dois no meio de regras corretas sobre margem espelho, fontes e numeração de páginas.",
+  "conhecimento": "No padrão ofício, os parágrafos são numerados desde o primeiro apenas quando o documento possui três ou mais parágrafos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Siglas e acrônimos na redação oficial",
+  "subassunto": "Grafia de siglas e exceção da primeira citação por extenso",
+  "dificuldade": 5,
+  "raciocinio": "Partidos políticos e empresas comerciais dispensam o extenso quando consagrados, exceto empresas públicas ou estatais.",
+  "enunciado": "De acordo com o Manual de Redação da Presidência da República, siglas com mais de três letras pronunciadas como uma palavra grafam-se sem pontos e apenas com a inicial maiúscula, dispensando-se a escrita por extenso na primeira citação tanto para partidos políticos quanto para empresas comerciais e empresas públicas cuja forma abreviada já se tornou sinônimo do próprio nome.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As siglas e os acrônimos não levam pontos e, quando têm mais de três letras lidas como uma palavra, levam apenas a inicial maiúscula; até três letras ou lidas letra por letra ficam todas em maiúsculas. Na primeira citação, o nome deve vir por extenso antes da sigla, separado por travessão. O Manual dispensa o nome por extenso unicamente para partidos políticos e empresas comerciais cuja forma abreviada virou sinônimo do nome, mas faz exceção expressa para empresas públicas ou estatais, que exigem a grafia por extenso na primeira menção.",
+  "pegadinha": "Incluir empresas públicas na dispensa da primeira menção por extenso, desrespeitando a exceção expressa do Manual para estatais.",
+  "conhecimento": "A dispensa do nome por extenso na primeira citação de siglas vale só para partidos políticos e empresas comerciais, nunca para empresas públicas ou estatais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-07",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Padrão ofício: unificação, cabeçalho e identificação",
+  "subassunto": "Substituição de aviso e memorando e ordem hierárquica das siglas",
+  "dificuldade": 5,
+  "raciocinio": "O cabeçalho vai da maior para a menor hierarquia; a identificação do expediente (epígrafe) vai da menor para a maior.",
+  "enunciado": "Com a unificação do padrão ofício pelo Manual de Redação da Presidência da República em substituição ao aviso e ao memorando, os nomes dos órgãos secundários no cabeçalho devem figurar da maior para a menor hierarquia, enquanto as siglas do setor expedidor na identificação do expediente aparecem da menor para a maior hierarquia, separadas por barra e alinhadas à margem esquerda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A edição vigente do Manual aboliu a distinção entre aviso, ofício e memorando, adotando apenas o termo “ofício” para as três finalidades, inclusive na comunicação interna entre unidades do mesmo órgão. No cabeçalho, abaixo do brasão de Armas da República e do órgão principal, os órgãos secundários são listados da maior para a menor hierarquia, com espaçamento simples. Já na identificação do expediente, alinhada à esquerda, vêm o tipo por extenso em maiúsculas, a abreviatura “Nº”, o número, o ano com quatro dígitos e as siglas do setor expedidor da menor para a maior hierarquia, separadas por barra.",
+  "pegadinha": "Confundir a ordem hierárquica invertida entre o cabeçalho (maior para menor) e a identificação do expediente (menor para maior).",
+  "conhecimento": "No padrão ofício, o cabeçalho segue da maior para a menor hierarquia, mas a epígrafe ordena as siglas da menor para a maior hierarquia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-08",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Partes do padrão ofício",
+  "subassunto": "Assunto e local e data do documento",
+  "dificuldade": 5,
+  "raciocinio": "Em local e data, nunca se usa a sigla da unidade da federação após o nome do município.",
+  "enunciado": "No padrão ofício previsto pelo Manual de Redação da Presidência da República, a seção “Assunto” deve ser alinhada à esquerda, destacada integralmente em negrito, redigida sem verbos e finalizada com ponto final, enquanto a indicação de local e data, alinhada à direita, deve registrar o município seguido da sigla da unidade federativa, sem zero à esquerda nos dias de um dígito e com o mês em inicial minúscula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A seção “Assunto” realmente fica alinhada à esquerda, toda em negrito inclusive o título seguido de dois-pontos, com inicial maiúscula, sem verbos e com ponto final. Na linha de local e data, alinhada à direita, o primeiro dia do mês vai em ordinal, os demais em cardinal sem zero à esquerda, o mês leva inicial minúscula e há ponto final ao término. O erro está em incluir a sigla da unidade federativa após o município, pois o Manual proíbe colocar essa sigla no local e data do documento.",
+  "pegadinha": "Colocar a sigla da unidade federativa em local e data, onde ela é proibida, confundindo com a segunda linha do endereçamento.",
+  "conhecimento": "Em local e data do ofício, escreve-se o nome do município seguido de vírgula, sem a sigla da unidade federativa, com ponto final e alinhamento à direita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-09",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Fechos e identificação do signatário",
+  "subassunto": "Uso de Atenciosamente e dispensa da assinatura identificada para o Presidente",
+  "dificuldade": 5,
+  "raciocinio": "Atenciosamente serve para mesma hierarquia ou inferior; a identificação do signatário é dispensada para o Presidente da República e não leva linha acima do nome.",
+  "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho “Atenciosamente,” é adequado a autoridades de mesma hierarquia ou de hierarquia inferior à do remetente, e a identificação do signatário — dispensada nos expedientes assinados pelo Presidente da República — vem centralizada, sem linha acima do nome, com o nome em maiúsculas sem negrito e o cargo em iniciais maiúsculas com preposições em minúsculas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual fixa apenas dois fechos: “Respeitosamente,” para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, e “Atenciosamente,” para mesma hierarquia, hierarquia inferior ou demais casos, sempre alinhado à esquerda, com recuo de 2,5 cm e sem numeração. Quanto ao signatário, apenas as comunicações assinadas pelo Presidente da República dispensam essa identificação. Nos demais casos, o bloco fica centralizado, sem linha acima, trazendo o nome completo em maiúsculas sem negrito e o cargo com iniciais maiúsculas, mantendo-se as preposições em minúsculas.",
+  "pegadinha": "Achar que toda comunicação exige linha para assinatura ou identificação do signatário, esquecendo a exceção do Presidente da República.",
+  "conhecimento": "Expedientes assinados pelo Presidente da República dispensam a identificação do signatário; nos demais, ela é centralizada e sem linha acima do nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-10",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Variações de expediente e estrutura do texto",
+  "subassunto": "Ofício circular, conjunto e conjunto circular e encaminhamento de documentos",
+  "dificuldade": 5,
+  "raciocinio": "No circular, a epígrafe traz só a sigla do remetente (receptores podem ir no rodapé); no conjunto, entram as siglas dos remetentes; mero encaminhamento dispensa introdução, desenvolvimento e conclusão.",
+  "enunciado": "Conforme o Manual de Redação da Presidência da República, no ofício circular a epígrafe registra apenas a sigla do órgão remetente, podendo as siglas ou os nomes dos órgãos receptores constar do rodapé, ao passo que no ofício conjunto as siglas dos órgãos remetentes figuram na epígrafe, dispensando-se a estrutura padronizada de introdução, desenvolvimento e conclusão apenas nos casos de mero encaminhamento de documentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ofício circular é expedido por um único órgão para vários receptores, razão pela qual só a sigla do remetente aparece na epígrafe, admitindo-se listar os destinatários no rodapé. Já no ofício conjunto (mais de um órgão para um receptor) e no conjunto circular (mais de um órgão para mais de um receptor), as siglas de todos os órgãos remetentes constam da epígrafe. Além disso, o texto oficial segue a estrutura de introdução, desenvolvimento e conclusão, exceto quando o expediente se limita a encaminhar documentos.",
+  "pegadinha": "Trocar onde vão as siglas dos receptores no ofício circular ou achar que o encaminhamento de documentos exige desenvolvimento e conclusão.",
+  "conhecimento": "Ofício circular traz só o remetente na epígrafe, ofício conjunto reúne as siglas dos remetentes, e mero encaminhamento dispensa introdução, desenvolvimento e conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-11",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Exposição de motivos e mensagem",
+  "subassunto": "Competência de redação final, destinatários e pedido de ausência do País",
+  "dificuldade": 5,
+  "raciocinio": "Ministérios podem enviar minuta de mensagem, mas a redação final cabe às assessorias da Presidência; ausência superior a 15 dias exige Mensagem ao Congresso.",
+  "enunciado": "De acordo com o Manual de Redação da Presidência da República, embora a exposição de motivos possa ser dirigida ao Presidente ou ao Vice-Presidente da República para propor medidas ou submeter projetos de atos normativos, o pedido de autorização para que o Chefe do Executivo se ausente do País por mais de quinze dias deve ser enviado ao Congresso Nacional por meio de mensagem, cuja redação final compete exclusivamente ao ministério que elaborar a respectiva minuta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exposição de motivos é realmente dirigida ao Presidente ou ao Vice-Presidente da República por um Ministro de Estado para informar assunto, propor medida ou submeter projeto de ato normativo. Além disso, o pedido de licença ao Congresso Nacional para ausência do Presidente ou do Vice-Presidente do País por mais de quinze dias (art. 83 da Constituição Federal) formaliza-se por mensagem. O erro está na parte final: os ministérios podem encaminhar minuta de mensagem à Presidência da República, mas a redação final cabe às assessorias da própria Presidência.",
+  "pegadinha": "Acertar exposição de motivos e o prazo constitucional de quinze dias, mas atribuir ao ministério a redação final da mensagem.",
+  "conhecimento": "Ministérios podem enviar minuta de mensagem à Presidência da República, mas a redação final pertence às assessorias da Presidência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-pt-16-12",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Correio eletrônico oficial",
+  "subassunto": "Valor documental, certificação digital e recomendações de forma",
+  "dificuldade": 5,
+  "raciocinio": "Sem certificação digital oficial o destinatário pode aceitar o e-mail, mas havendo questionamento o ato precisa ser repetido; e-mail oficial evita imagens, logotipos e caixa alta para destaque.",
+  "enunciado": "Segundo o Manual de Redação da Presidência da República e a Medida Provisória nº 2.200-2/2001, o destinatário pode reconhecer como válido um correio eletrônico sem certificação digital oficial, mas, em caso de questionamento, torna-se obrigatória a repetição do ato por documento físico assinado ou por meio eletrônico certificado na forma legal, devendo-se evitar no corpo do e-mail o uso de caixa alta para destaques e a inserção de imagens ou logotipos junto à assinatura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos termos do art. 10, §§ 1º e 2º, da Medida Provisória nº 2.200-2/2001 e do Manual, para ter valor documental pleno como original, o correio eletrônico exige certificação digital na infraestrutura oficial de chaves públicas; sem ela, o destinatário até pode aceitá-lo, mas qualquer questionamento impõe repetir o ato em papel assinado ou em meio eletrônico oficialmente certificado. Além disso, salvo lei específica, o ente público não pode impor a aceitação de documento eletrônico fora desse padrão. Por sobriedade e padrão oficial, recomenda-se ainda evitar caixa alta para destaques, pois denota agressividade, bem como imagens, brasão e logotipos no corpo ou na assinatura do e-mail.",
+  "pegadinha": "Achar que o correio eletrônico sem certificação digital oficial é sempre nulo de imediato, ignorando a aceitação condicionada à ausência de questionamento.",
+  "conhecimento": "E-mail sem certificação oficial pode ser aceito pelo destinatário, mas questionamentos obrigam repetir o ato por via certificada ou física assinada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Simplificação e equivalência de frações",
+  "subassunto": "Adição de constante ao numerador e ao denominador",
+  "dificuldade": 5,
+  "raciocinio": "Só multiplicar ou dividir numerador e denominador pelo mesmo número não nulo mantém a fração equivalente; somar o mesmo valor altera a proporção.",
+  "enunciado": "Em um levantamento de tráfego, 36 dos 84 veículos abordados apresentaram irregularidade documental. Simplificando essa fração até a forma irredutível, obtém-se 3/7, e, ao somar 12 unidades tanto ao numerador quanto ao denominador da fração original, obtém-se uma nova fração equivalente à primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dividindo 36 e 84 por 12, chega-se de fato à fração irredutível 3/7. Porém, somar o mesmo número em cima e embaixo não preserva a equivalência quando numerador e denominador são diferentes: (36 + 12)/(84 + 12) resulta em 48/96, que equivale a 1/2. Como 3/7 é menor que a metade (seria 3,5/7), a nova fração não é equivalente à original.",
+  "pegadinha": "Mistura uma simplificação verdadeira na primeira parte com a falsa ideia de que somar o mesmo valor ao numerador e ao denominador gera fração equivalente.",
+  "conhecimento": "Frações equivalentes só são obtidas multiplicando ou dividindo o numerador e o denominador por um mesmo número diferente de zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Frações decimais e números decimais",
+  "subassunto": "Conversão de decimal em fração e divisão de frações",
+  "dificuldade": 5,
+  "raciocinio": "Converter 0,375 em 375/1.000, multiplicar pelo inverso de 15/1.000 e simplificar 375 ÷ 15.",
+  "enunciado": "Ao dividir o número decimal 0,375 pela fração decimal 15/1.000, o quociente obtido é exatamente um número inteiro igual a 25.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como 0,375 tem três casas depois da vírgula, ele equivale à fração decimal 375/1.000. Para dividir 375/1.000 por 15/1.000, multiplica-se a primeira fração pelo inverso da segunda: (375/1.000) × (1.000/15). Os fatores 1.000 se cancelam e resta a divisão exata 375 ÷ 15, que resulta exatamente em 25.",
+  "pegadinha": "Quem erra a quantidade de zeros na conversão de 0,375 costuma encontrar 2,5 ou 250 em vez de 25.",
+  "conhecimento": "Um número decimal exato vira fração decimal colocando no denominador o algarismo 1 seguido de tantos zeros quantas forem as casas decimais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Comparação de frações",
+  "subassunto": "Redução ao mesmo denominador entre frações próximas",
+  "dificuldade": 5,
+  "raciocinio": "Reduzir 7/12, 11/18 e 5/8 ao denominador comum 72 para comparar os numeradores sem depender de estimativa visual.",
+  "enunciado": "Em uma operação simultânea, três postos rodoviários cumpriram, respectivamente, as frações 7/12, 11/18 e 5/8 de suas metas diárias de abordagem. Ordenando essas frações da menor para a maior, obtém-se 7/12 < 5/8 < 11/18, de modo que o segundo posto alcançou a maior parcela cumprida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para comparar frações com numeradores e denominadores diferentes, reduz-se todas ao mesmo denominador pelo MMC de 12, 18 e 8, que é 72. Assim, 7/12 = 42/72, 11/18 = 44/72 e 5/8 = 45/72. A ordem crescente correta é 7/12 < 11/18 < 5/8, portanto o terceiro posto (5/8) alcançou a maior parcela, e não o segundo.",
+  "pegadinha": "A diferença entre 11/18 e 5/8 é de apenas 1/72, levando quem compara apenas pelo tamanho dos números a achar que 11/18 supera 5/8.",
+  "conhecimento": "Frações com numeradores e denominadores distintos devem ser transformadas em frações equivalentes de mesmo denominador antes da comparação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Adição e subtração de frações",
+  "subassunto": "Denominadores distintos com parênteses e sinal negativo",
+  "dificuldade": 5,
+  "raciocinio": "Resolver primeiro 7/8 − 11/12 = −1/24, aplicar a troca de sinal do menos antes dos parênteses e simplificar 15/24.",
+  "enunciado": "O valor numérico da expressão 5/6 − (7/8 − 11/12) − 1/4, escrito na forma de fração irredutível, é igual a 5/8, cujo equivalente decimal corresponde a 0,625.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Usando o denominador comum 24, a subtração dentro dos parênteses fica 21/24 − 22/24 = −1/24. Como há um sinal de menos antes dos parênteses, subtrair −1/24 equivale a somar 1/24, resultando em 20/24 + 1/24 − 6/24 = 15/24. Dividindo numerador e denominador por 3, obtém-se a fração irredutível 5/8, que corresponde ao decimal 0,625.",
+  "pegadinha": "Esquecer de inverter o sinal ao eliminar os parênteses com resultado negativo transforma +1/24 em −1/24 e leva a 13/24.",
+  "conhecimento": "Na adição e subtração de frações de denominadores distintos, igualam-se os denominadores pelo MMC e respeita-se rigorosamente o jogo de sinais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Complementação e multiplicação de frações",
+  "subassunto": "Fração do restante versus fração do total",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 3/5 do que sobrou (5/7), achar que restam 2/7 do total para os 84 autos e não somar 2/7 + 3/5 diretamente.",
+  "enunciado": "Durante um mutirão de conferência de autos, uma equipe analisou 2/7 do lote pela manhã, 3/5 do restante à tarde e concluiu os últimos 84 autos no turno da noite. Nessas condições, o lote completo era composto por exatamente 735 autos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após conferir 2/7 do lote pela manhã, restaram 5/7. À tarde, a equipe analisou 3/5 desse restante, ou seja, (3/5) × (5/7) = 3/7 do total, deixando para a noite os 2/7 finais (5/7 − 3/7). Se 2/7 correspondem a 84 autos, cada 1/7 vale 42 autos e o lote inteiro tinha 7 × 42 = 294 autos, e não 735.",
+  "pegadinha": "O valor 735 aparece exatamente quando se soma 2/7 + 3/5 = 31/35 como se ambas fossem frações do total, ignorando a expressão “do restante”.",
+  "conhecimento": "Uma fração aplicada sobre o restante é calculada multiplicando-se a nova fração pelo complemento que sobrou da etapa anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão de frações",
+  "subassunto": "Ordem dos parênteses em divisões sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Resolver cada divisão respeitando os parênteses (a divisão não é associativa) e subtrair os dois resultados.",
+  "enunciado": "A diferença entre os resultados das expressões (3/4 ÷ 9/10) ÷ 5/6 e 3/4 ÷ (9/10 ÷ 5/6), nessa ordem, é igual à fração irredutível 11/36.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira expressão, faz-se primeiro (3/4) × (10/9) = 30/36 = 5/6, e em seguida (5/6) ÷ (5/6) = 1. Na segunda, os parênteses dão (9/10) × (6/5) = 54/50 = 27/25, e então (3/4) × (25/27) = 75/108 = 25/36. A diferença 1 − 25/36 equivale a 36/36 − 25/36 = 11/36, que já está na forma irredutível.",
+  "pegadinha": "Assumir que a divisão de frações pode ser agrupada em qualquer ordem leva erroneamente à diferença igual a zero.",
+  "conhecimento": "Dividir frações consiste em multiplicar a primeira pelo inverso da segunda, e a posição dos parênteses altera o resultado porque a divisão não é associativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-07",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Potenciação de frações",
+  "subassunto": "Expoente negativo na base negativa e apenas no denominador",
+  "dificuldade": 5,
+  "raciocinio": "O expoente negativo inverte a fração sem trocar o sinal da base, e 2⁻² no denominador sobe multiplicando como 2².",
+  "enunciado": "O produto de (−2/3)⁻³ pela fração de numerador 3 e denominador 2⁻² resulta no número racional positivo 81/2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na potência (−2/3)⁻³, o expoente negativo inverte a fração mantendo o sinal da base, ficando (−3/2)³ = −27/8, pois base negativa elevada a expoente ímpar continua negativa. Já na fração 3/2⁻², o expoente negativo está só no denominador, que sobe multiplicando como 2² = 4, gerando 3 × 4 = 12. Multiplicando (−27/8) por 12, obtém-se −324/8 = −81/2, valor negativo.",
+  "pegadinha": "Induz o candidato a achar que o sinal negativo do expoente cancela o sinal negativo da base da fração.",
+  "conhecimento": "Expoente negativo inverte a posição da base (fração ou termo) para tornar o expoente positivo, mas nunca altera o sinal da base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-08",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Radiciação de frações",
+  "subassunto": "Raiz de decimal, raiz cúbica de fração e potência negativa",
+  "dificuldade": 5,
+  "raciocinio": "Transformar 0,0064 em 64/10.000 para extrair a raiz, resolver a multiplicação antes da soma e igualar denominadores.",
+  "enunciado": "O resultado da expressão √0,0064 + ∛(27/125) × (5/2)⁻², simplificado na forma de fração irredutível, é igual a 22/125.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Convertendo 0,0064 em 64/10.000, sua raiz quadrada é 8/100, que simplifica para 2/25. A raiz cúbica de 27/125 é ∛27/∛125 = 3/5, e (5/2)⁻² equivale a (2/5)² = 4/25. Fazendo a multiplicação antes da soma, (3/5) × (4/25) = 12/125; somando com 2/25 (= 10/125), obtém-se a fração irredutível 22/125.",
+  "pegadinha": "Quem calcula √0,0064 como 0,008 ou soma antes de multiplicar erra o denominador e o numerador finais.",
+  "conhecimento": "A raiz de uma fração é obtida aplicando-se o radical ao numerador e ao denominador separadamente, podendo-se converter decimais exatos em frações decimais antes da extração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-09",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Mínimo múltiplo comum (MMC)",
+  "subassunto": "Ciclos periódicos simultâneos e contagem de reencontros",
+  "dificuldade": 5,
+  "raciocinio": "Calcular MMC(45, 60, 72) = 360 min = 6 h e somar 3 ciclos (18 h) após a partida às 7 h de segunda-feira.",
+  "enunciado": "Três viaturas partem simultaneamente de um posto rodoviário às 7 h de uma segunda-feira e retornam ao mesmo posto periodicamente: a primeira a cada 45 minutos, a segunda a cada 60 minutos e a terceira a cada 72 minutos. Mantidos esses intervalos, o terceiro reencontro simultâneo das três viaturas no posto após a partida ocorrerá à 1 h da madrugada de terça-feira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ciclo de reencontro das três viaturas é dado pelo MMC de 45, 60 e 72: fatorando, tem-se 45 = 3² × 5, 60 = 2² × 3 × 5 e 72 = 2³ × 3², logo MMC = 2³ × 3² × 5 = 360 minutos, ou 6 horas. Partindo às 7 h de segunda-feira, os reencontros após a saída ocorrem às 13 h (1º), às 19 h (2º) e 6 horas depois, à 1 h da madrugada de terça-feira (3º). Assim, o horário indicado coincide com o terceiro reencontro.",
+  "pegadinha": "Contar a própria partida como primeiro encontro leva erroneamente às 19 h de segunda-feira.",
+  "conhecimento": "Problemas de encontros futuros em ciclos periódicos são resolvidos pelo MMC dos intervalos, lembrando que múltiplos comuns sucessivos repetem esse ciclo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-10",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Propriedade entre MMC e MDC",
+  "subassunto": "Limitação da igualdade MMC × MDC = produto a dois números",
+  "dificuldade": 5,
+  "raciocinio": "Testar a fórmula com três números simples que compartilham fatores em pares, como 4, 6 e 8.",
+  "enunciado": "A propriedade segundo a qual o produto do mínimo múltiplo comum pelo máximo divisor comum de dois números naturais positivos é igual ao produto desses números estende-se, de forma idêntica, a quaisquer três números naturais positivos, de modo que MMC(a, b, c) × MDC(a, b, c) = a × b × c.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A igualdade MMC(a, b) × MDC(a, b) = a × b é sempre verdadeira para dois números naturais positivos, mas falha em geral para três ou mais números. Tomando o contraexemplo 4, 6 e 8, tem-se MMC(4, 6, 8) = 24 e MDC(4, 6, 8) = 2, cujo produto é 48, enquanto 4 × 6 × 8 resulta em 192. A regra só coincidiria com três números se eles não tivessem nenhum fator primo comum dois a dois.",
+  "pegadinha": "Generaliza indevidamente uma propriedade famosa de dois números para três números usando o termo absoluto “quaisquer”.",
+  "conhecimento": "A relação MMC(a, b) × MDC(a, b) = a × b vale para dois números naturais positivos, não podendo ser estendida indistintamente a três ou mais valores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-11",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Relação entre MMC e MDC",
+  "subassunto": "Determinação de dois números a partir de MMC, MDC e restrição",
+  "dificuldade": 5,
+  "raciocinio": "Escrever a = 12x e b = 12y com MDC(x, y) = 1, achar xy = 180 ÷ 12 = 15 e descartar o par (12, 180) pela restrição > 20.",
+  "enunciado": "Se dois números naturais positivos, ambos maiores que 20, têm máximo divisor comum igual a 12 e mínimo múltiplo comum igual a 180, então a soma desses dois números é necessariamente igual a 96.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como o MDC é 12, os dois números são múltiplos de 12 e podem ser escritos como 12x e 12y, onde x e y não têm divisores comuns além de 1. Pela propriedade MMC × MDC = produto, obtém-se 12x × 12y = 180 × 12, simplificando para x × y = 15. Os pares de divisores de 15 são (1, 15), que gera 12 e 180 (descartado porque 12 não supera 20), e (3, 5), que gera 36 e 60, cuja soma é exatamente 96.",
+  "pegadinha": "Quem acha apenas o par óbvio (12, 180) esquece que existem outros pares com o mesmo MMC e MDC e não testa a decomposição de 15 em 3 × 5.",
+  "conhecimento": "Dois números naturais com dado MDC podem ser expressos como múltiplos desse MDC por fatores primos entre si, cujo produto equivale a MMC ÷ MDC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-01-12",
+  "materia": "rlm",
+  "aula": "rlm-02",
+  "topico": "Máximo divisor comum (MDC)",
+  "subassunto": "Diferença entre itens por caixa e total de caixas sem mistura",
+  "dificuldade": 5,
+  "raciocinio": "Calcular MDC(108, 144, 180) = 36 (itens por caixa) e dividir cada estoque por 36 para achar o total de caixas.",
+  "enunciado": "Um almoxarifado dispõe de 108 cones, 144 bastões luminosos e 180 coletes refletivos, que serão acondicionados em caixas contendo a mesma quantidade de itens, sem misturar tipos diferentes na mesma caixa e sem sobras. Para empregar o menor número possível de caixas, serão necessárias exatamente 36 caixas ao todo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para usar a menor quantidade de caixas sem misturar os tipos de material, cada caixa deve comportar o maior número possível de itens, que é o MDC de 108, 144 e 180. Fatorando simultaneamente, obtém-se MDC = 2² × 3² = 36, mas esse valor representa a quantidade de itens em cada caixa, e não o total de caixas. Dividindo cada estoque por 36, resultam 3 caixas de cones, 4 de bastões e 5 de coletes, somando 12 caixas ao todo.",
+  "pegadinha": "Troca o significado do resultado do MDC (36 itens por caixa) pela quantidade final de caixas (12), erro típico de quem para a conta no MDC.",
+  "conhecimento": "Em divisões de estoques sem mistura de tipos, o MDC indica a capacidade máxima de cada pacote, devendo-se somar os quocientes de cada lote para obter o total de pacotes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Inversão das operações e da ordem das etapas",
+  "dificuldade": 5,
+  "raciocinio": "No cálculo regressivo, invertem-se tanto as operações quanto a ordem das etapas, da última para a primeira.",
+  "enunciado": "Para resolver um problema sem valor inicial informado e com valor final conhecido por meio do Princípio da Regressão, basta trocar cada operação aritmética descrita pela sua operação inversa e aplicá-las a partir do valor final, preservando a mesma ordem em que as etapas aparecem no enunciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Aplicar o Princípio da Regressão exige duas inversões simultâneas: trocar cada operação pela sua inversa e percorrer as etapas de trás para frente, da última até a primeira. Se a ordem original for mantida, o resultado costuma sair errado, porque a adição e a multiplicação não se desfazem na mesma sequência em que foram feitas. Por exemplo, multiplicar um número por 2 e somar 4 para obter 10 exige primeiro subtrair 4 e só depois dividir por 2, chegando a 3.",
+  "pegadinha": "Troca a ordem reversa pela ordem direta das etapas, mantendo corretos todos os demais requisitos do método.",
+  "conhecimento": "A reversão desfaz sempre a última operação executada antes das anteriores, combinando operações inversas com ordem inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-02",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Operações inversas fundamentais em cadeia",
+  "dificuldade": 5,
+  "raciocinio": "Parta de 11 e desfaça da última para a primeira operação: some 4, multiplique por 6, subtraia 18 e divida por 3.",
+  "enunciado": "Em um exercício de cálculo mental, um candidato partiu de um número inteiro desconhecido, multiplicou-o por 3, adicionou 18 ao resultado, dividiu o total por 6 e, por fim, subtraiu 4, chegando exatamente ao número 11. Nessa situação, o número inicial escolhido é maior que 23 e menor que 26.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo do valor final 11 e invertendo as operações da última para a primeira, primeiro somamos 4 e obtemos 15. Em seguida, multiplicamos 15 por 6, chegando a 90, e subtraímos 18, obtendo 72. Por último, dividimos 72 por 3 e encontramos o número inicial 24, que realmente está entre 23 e 26.",
+  "pegadinha": "Exige inverter corretamente todas as quatro operações básicas na ordem reversa e conferir o resultado em um intervalo estreito.",
+  "conhecimento": "As operações inversas são adição com subtração e multiplicação com divisão, aplicadas sempre do fim para o começo.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-rlm-02-03",
   "materia": "rlm",
   "aula": "rlm-08",
@@ -4320,1686 +6000,6 @@ export const FX_07: QuestaoCurso[] = [
   "explicacao": "Ideia: imagine pessoas em fila sobre um degrau: se todas descem juntas o mesmo degrau, a distância entre elas não muda; mas se você reduz a foto dessa fila a um terço, a distância encolhe 3 vezes e a área quadrada encolhe 9 vezes.\nFórmula: Var(X − k) = Var(X), Var(X ÷ k) = Var(X) ÷ k² e σ = √(σ²), onde k é a constante aplicada a todos os dados. Servem para atualizar a dispersão sem refazer os desvios um a um.\nPasso 1: aplicar a subtração de 10 em todos os valores. A variância permanece 144.\nPasso 2: aplicar a divisão por 3 elevando o divisor ao quadrado. 144 ÷ 3² = 144 ÷ 9 = 16.\nPasso 3: extrair a raiz quadrada para obter o novo desvio padrão. σ = √16 = 4.\nConclusão: a nova variância é 16 e o novo desvio padrão é 4, exatamente como afirmado (quem divide 144 por 3 sem elevar ao quadrado acha 48 e erra).\nRegra rápida: somar ou subtrair constante não altera variância nem desvio padrão; dividir por k divide a variância por k² e o desvio padrão por k.",
   "pegadinha": "Subtrair 10 da variância ou dividi-la por 3 em vez de 3² = 9, obtendo 48 em vez de 16.",
   "conhecimento": "Subtrair uma constante não altera a variância, mas dividir todos os dados por k divide a variância por k² e o desvio padrão por k.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-20-11",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Coeficiente de variação",
-  "subassunto": "Efeito da soma de constante sobre o desvio padrão e o CV",
-  "dificuldade": 5,
-  "raciocinio": "Somar constante preserva o desvio padrão, mas aumenta a média e altera o coeficiente de variação (σ ÷ média).",
-  "enunciado": "Um conjunto de registros positivos apresenta média 20 e variância populacional 16. Caso se somem 20 unidades a cada elemento do conjunto, o desvio padrão e o coeficiente de variação permanecerão inalterados, equivalendo, respectivamente, a 4 e a 20%.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: uma oscilação de R$ 4 num lanche de R$ 20 pesa muito no bolso, mas os mesmos R$ 4 numa compra de R$ 40 pesam bem menos em proporção. O espalhamento absoluto ficou igual, mas a variação relativa caiu.\nFórmula: σ = √(σ²) e CV = (σ ÷ média) × 100%, onde σ é o desvio padrão e CV é o coeficiente de variação (sem unidade, em %). Serve para comparar o desvio em relação ao tamanho da média.\nPasso 1: achar o desvio padrão inicial. σ = √16 = 4 (e CV inicial = 4 ÷ 20 = 0,20 = 20%).\nPasso 2: somar 20 a todos os elementos. O desvio padrão continua 4, mas a média sobe: 20 + 20 = 40.\nPasso 3: recalcular o coeficiente de variação. CV = (4 ÷ 40) × 100% = 0,10 × 100% = 10%.\nConclusão: o desvio padrão segue em 4, mas o CV cai para 10%, e não 20%. O erro vem de esquecer que somar uma constante aumenta a média e altera a razão σ ÷ média.\nRegra rápida: somar constante positiva não muda o desvio padrão, mas aumenta a média e reduz o coeficiente de variação.",
-  "pegadinha": "Estender ao coeficiente de variação a invariância por translação que vale para a variância e para o desvio padrão.",
-  "conhecimento": "O coeficiente de variação é a razão adimensional entre desvio padrão e média; ao somar constante positiva, a média cresce e o CV diminui.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-20-12",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Variância e regularidade",
-  "subassunto": "Comparação entre amplitude total e variância em conjuntos de mesma média",
-  "dificuldade": 5,
-  "raciocinio": "Calcular média, amplitude total e variância populacional de ambos os conjuntos sem presumir que maior amplitude implica maior variância.",
-  "enunciado": "Em cinco dias, o posto A registrou 5, 10, 10, 10 e 15 abordagens, e o posto B registrou 6, 6, 10, 14 e 14. Embora apresente maior amplitude total, o posto A possui menor variância populacional, sendo mais regular que o posto B sob esse critério.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pense em dois jogadores de dardos com a mesma média no alvo: um acerta quase sempre no centro e desvia um pouco em dois lances; o outro espalha quase todos os lances longe do centro, mesmo sem ir tão ao extremo.\nFórmula: A = Xmáx − Xmín e σ² = soma de (xi − média)² ÷ n, onde A é a amplitude e σ² é a variância populacional. Servem para comparar alcance extremo e regularidade de todos os dados juntos.\nPasso 1: achar médias e amplitudes. Média A = 50 ÷ 5 = 10 e A = 15 − 5 = 10. Média B = 50 ÷ 5 = 10 e A = 14 − 6 = 8.\nPasso 2: calcular a variância de A. [(−5)² + 0² + 0² + 0² + 5²] ÷ 5 = (25 + 25) ÷ 5 = 50 ÷ 5 = 10.\nPasso 3: calcular a variância de B. [(−4)² + (−4)² + 0² + 4² + 4²] ÷ 5 = (16 + 16 + 16 + 16) ÷ 5 = 64 ÷ 5 = 12,8.\nConclusão: A tem amplitude maior (10 > 8), mas variância menor (10 < 12,8), sendo mais regular por esse critério, confirmando a afirmação.\nRegra rápida: maior amplitude não garante maior variância, pois a amplitude só olha os extremos e a variância considera todos os dados.",
-  "pegadinha": "Achar que maior amplitude total obriga o conjunto a ter maior variância, deixando de calcular os desvios de todos os elementos.",
-  "conhecimento": "Entre conjuntos de mesma média, o de menor variância é o mais regular, mesmo que apresente maior amplitude total.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-01",
-  "materia": "rlm",
-  "aula": "rlm-19",
-  "topico": "Estatística descritiva e inferencial",
-  "subassunto": "Censo e campo da estatística descritiva",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que é coleta, organização e descrição (descritiva) do que é análise e interpretação para generalizar (inferencial).",
-  "enunciado": "Ao coletar e organizar registros de sinistros de toda a frota nacional para descrever seus padrões, realiza-se um censo no âmbito da estatística inferencial, prescindindo-se de amostragem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em um álbum de fotos de uma viagem: juntar, separar por data e legendar cada foto é apenas descrever o que aconteceu, sem tirar conclusões sobre outras viagens.\nRegra: A estatística descritiva cuida da coleta, organização e descrição dos dados; a estatística inferencial cuida da análise e interpretação para ir além dos dados observados. Já o censo coleta dados de toda a população, dispensando amostra.\nConclusão: A primeira parte acerta ao chamar o levantamento de toda a frota de censo, sem precisar de amostra, mas erra ao classificar a coleta, organização e descrição como estatística inferencial — isso pertence à estatística descritiva.\nRegra rápida: Coletar, organizar e descrever é descritiva; analisar e interpretar para concluir além dos dados é inferencial.",
-  "pegadinha": "Misturar uma afirmação correta sobre censo com a troca de estatística descritiva por estatística inferencial.",
-  "conhecimento": "Coleta, organização e descrição de dados integram a estatística descritiva, e o levantamento de toda a população caracteriza o censo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-02",
-  "materia": "rlm",
-  "aula": "rlm-19",
-  "topico": "População e amostra",
-  "subassunto": "Parâmetro populacional e estimador amostral",
-  "dificuldade": 5,
-  "raciocinio": "Identificar se a medida foi calculada sobre a população inteira (parâmetro) ou sobre uma fração dela (estimador).",
-  "enunciado": "Na avaliação do tempo médio de resposta de todas as equipes rodoviárias do País, a média obtida a partir de 120 atendimentos selecionados constitui um estimador que apenas aproxima o parâmetro populacional desconhecido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine provar uma colher de sopa de uma panela grande para julgar o sal: a colher é a amostra, o gosto da colher é uma estimativa, e o tempero real da panela inteira só seria sabido provando tudo.\nRegra: O valor verdadeiro calculado sobre todos os elementos da população chama-se parâmetro populacional. Como quase sempre não se mede a população inteira, calcula-se o valor em uma fração dela (amostra), obtendo-se um estimador.\nConclusão: Os 120 atendimentos formam uma amostra de todas as equipes do País. A média deles é um estimador, que serve para aproximar o parâmetro populacional real, mas não o revela com exatidão absoluta.\nRegra rápida: População gera parâmetro (real e desconhecido); amostra gera estimador (aproximação).",
-  "pegadinha": "Usar a palavra “apenas” em um item correto para induzir o candidato a desconfiar da restrição.",
-  "conhecimento": "Medidas obtidas em amostra são estimadores que aproximam o parâmetro populacional desconhecido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-03",
-  "materia": "rlm",
-  "aula": "rlm-19",
-  "topico": "Histograma",
-  "subassunto": "Área, altura e densidade de frequência em classes de amplitudes desiguais",
-  "dificuldade": 5,
-  "raciocinio": "Verificar que no histograma a área acompanha a frequência e a altura acompanha a densidade de frequência.",
-  "enunciado": "Em um histograma com classes de amplitudes distintas, a altura de cada retângulo coincide sempre com a frequência absoluta da classe, mantendo-se a área proporcional à densidade de frequência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em duas prateleiras de larguras diferentes cheias de livros iguais: se uma prateleira tem o dobro da largura e guarda a mesma quantidade de livros, a pilha nela precisa ficar com metade da altura.\nRegra: No histograma, a área de cada retângulo representa a frequência (absoluta ou relativa). A altura é a densidade de frequência (frequência ÷ amplitude). Só quando todas as classes têm a mesma largura é que a altura coincide com a frequência.\nConclusão: O item inverte os papéis ao afirmar que, com amplitudes diferentes, a altura iguala a frequência absoluta e a área segue a densidade. Na verdade, a área acompanha a frequência, e a altura acompanha a densidade.\nRegra rápida: No histograma, área = frequência e altura = densidade; altura só vira frequência quando as bases são iguais.",
-  "pegadinha": "Inverter os papéis de área e altura no histograma quando as classes possuem amplitudes diferentes.",
-  "conhecimento": "Em histogramas, a área do retângulo é proporcional à frequência da classe, e a altura equivale à frequência apenas quando todas as classes têm a mesma amplitude.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-04",
-  "materia": "rlm",
-  "aula": "rlm-20",
-  "topico": "Propriedades da média aritmética",
-  "subassunto": "Soma algébrica nula dos desvios em relação à média",
-  "dificuldade": 5,
-  "raciocinio": "Somar os desvios conhecidos e encontrar o valor que zera a soma total para aplicá-lo sobre a média.",
-  "enunciado": "Em cinco turnos de fiscalização com média de 28 autuações por turno, se os desvios em relação à média nos quatro primeiros turnos foram +6, −4, +3 e −7, o quinto turno registrou exatamente 30 autuações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: A média funciona como uma gangorra em equilíbrio: tudo o que passa da média de um lado precisa faltar do outro na mesma medida para o saldo final dar zero.\nFórmula: Soma dos desvios = 0, sendo cada desvio d = x − M (valor do turno menos a média M, em autuações). Serve aqui porque conhecemos quatro desvios e falta descobrir o quinto.\nPasso 1: somar os quatro desvios já conhecidos. (+6) + (−4) + (+3) + (−7) = −2 autuações.\nPasso 2: achar o quinto desvio para zerar o saldo. −2 + d = 0, logo d = +2 autuações.\nPasso 3: somar esse desvio à média para obter o valor do quinto turno. 28 + 2 = 30 autuações.\nConclusão: O cálculo confirma exatamente 30 autuações no quinto turno, igual ao afirmado no item.\nRegra rápida: A soma dos desvios em relação à média é sempre zero; quem falta no saldo entra com sinal trocado.",
-  "pegadinha": "Esquecer de inverter o sinal do saldo dos quatro desvios e subtrair 2 de 28, chegando a 26.",
-  "conhecimento": "A soma algébrica dos desvios de todos os valores em relação à média aritmética é sempre igual a zero.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-05",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Medidas de dispersão",
-  "subassunto": "Amplitude total em dados agrupados por classes",
-  "dificuldade": 5,
-  "raciocinio": "Subtrair o limite inferior da primeira classe do limite superior da última classe, sem usar pontos médios.",
-  "enunciado": "Em uma tabela de velocidades distribuídas nas classes 60 ⊢ 70 (8 veículos), 70 ⊢ 80 (15 veículos), 80 ⊢ 90 (11 veículos) e 90 ⊢ 100 km/h (6 veículos), a amplitude total dessa distribuição é igual a 30 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense numa régua que vai do começo da primeira faixa até o fim da última faixa: a distância total entre as pontas não é medida pelo meio das pontas, mas sim de uma extremidade à outra.\nFórmula: A = Lsup − Linf, onde Lsup é o limite superior da última classe e Linf é o limite inferior da primeira classe, ambos em km/h. Serve para medir a extensão total dos dados agrupados em classes.\nPasso 1: identificar o limite inferior da primeira classe (60 ⊢ 70). Linf = 60 km/h.\nPasso 2: identificar o limite superior da última classe (90 ⊢ 100). Lsup = 100 km/h.\nPasso 3: subtrair o menor limite do maior. A = 100 − 60 = 40 km/h.\nConclusão: A amplitude total é 40 km/h, e não 30 km/h. O valor 30 km/h nasce do descuido de subtrair os pontos médios das classes extremas (95 − 65 = 30), método usado na média, mas não na amplitude total.\nRegra rápida: Em dados em classes, a amplitude total vai do limite inferior da 1ª classe ao limite superior da última.",
-  "pegadinha": "Subtrair os pontos médios das classes extremas (95 − 65 = 30) em vez de usar os limites extremos (100 − 60 = 40).",
-  "conhecimento": "Para dados agrupados em classes, a amplitude total é a diferença entre o limite superior da última classe e o limite inferior da primeira.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-06",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Medidas de dispersão",
-  "subassunto": "Maior desvio absoluto e desvio absoluto médio em dados brutos",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a média, obter o módulo de cada distância até ela, conferir o maior desvio e tirar a média dos módulos.",
-  "enunciado": "Considere os tempos de atendimento, em minutos, de cinco ocorrências rodoviárias: 12, 16, 18, 22 e 32. Nessa série, o maior desvio absoluto é de 12 minutos e o desvio absoluto médio equivale a 5,6 minutos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine cinco colegas combinando de chegar às 20h em um posto: para medir o atraso ou adiantamento médio, somamos o tempo de erro de cada um sempre como número positivo, sem deixar atraso anular adiantamento.\nFórmula: Dm = soma de |x − M| ÷ n, onde x é cada tempo, M é a média (em minutos) e n é a quantidade de dados. O módulo | | garante que desvios negativos virem positivos.\nPasso 1: calcular a média dos cinco tempos. (12 + 16 + 18 + 22 + 32) ÷ 5 = 100 ÷ 5 = 20 minutos.\nPasso 2: calcular o desvio absoluto de cada dado em relação a 20. |12 − 20| = 8; |16 − 20| = 4; |18 − 20| = 2; |22 − 20| = 2; |32 − 20| = 12. O maior deles é 12 minutos.\nPasso 3: tirar a média dos cinco desvios absolutos. (8 + 4 + 2 + 2 + 12) ÷ 5 = 28 ÷ 5 = 5,6 minutos.\nConclusão: Tanto o maior desvio absoluto (12 minutos) quanto o desvio absoluto médio (5,6 minutos) coincidem exatamente com os valores do item.\nRegra rápida: No desvio absoluto médio, ache a média, transforme cada distância em positiva e divida a soma pelo total de dados.",
-  "pegadinha": "Dividir a soma dos módulos por n − 1 ou somar os desvios com sinal, zerando o numerador.",
-  "conhecimento": "O desvio absoluto é |x − M| e o desvio absoluto médio é a média aritmética de todos os desvios absolutos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-07",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Medidas de dispersão",
-  "subassunto": "Desvio absoluto médio em dados agrupados por valor",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a média ponderada pelas frequências e ponderar também cada desvio absoluto pela respectiva frequência.",
-  "enunciado": "Em uma operação com 20 veículos autuados, 5 registraram 1 infração, 10 registraram 2 infrações e 5 registraram 5 infrações. Nessa distribuição, o desvio absoluto médio do número de infrações por veículo é igual a 1,5.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Se dez caixas têm pequeno erro de peso e cinco têm erro grande, não dá para dar o mesmo voto a cada tipo de caixa: a quantidade de caixas funciona como peso na média dos erros.\nFórmula: Dm = soma de (|x − M| × f) ÷ n, onde x é o número de infrações, M é a média, f é a frequência de veículos e n é o total de veículos. Serve porque os dados estão agrupados por valor.\nPasso 1: calcular a média ponderada. (1 × 5 + 2 × 10 + 5 × 5) ÷ 20 = (5 + 20 + 25) ÷ 20 = 50 ÷ 20 = 2,5 infrações.\nPasso 2: calcular cada desvio absoluto e multiplicar pela frequência. |1 − 2,5| × 5 = 7,5; |2 − 2,5| × 10 = 5; |5 − 2,5| × 5 = 12,5.\nPasso 3: somar os produtos e dividir pelo total de veículos. (7,5 + 5 + 12,5) ÷ 20 = 25 ÷ 20 = 1,25.\nConclusão: O desvio absoluto médio é 1,25, e não 1,5. O valor 1,5 aparece quando se ignora a frequência e se faz a média simples dos três desvios (1,5 + 0,5 + 2,5) ÷ 3.\nRegra rápida: Em tabela de frequências, o desvio absoluto médio usa cada frequência como peso e divide pelo total de elementos.",
-  "pegadinha": "Fazer a média simples dos três desvios distintos (1,5 + 0,5 + 2,5) ÷ 3 = 1,5 em vez de ponderá-los pelas frequências.",
-  "conhecimento": "Para dados agrupados por valor, o desvio absoluto médio é a média ponderada dos desvios absolutos usando as frequências como pesos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-08",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Variância amostral",
-  "subassunto": "Cálculo da variância com divisor n − 1",
-  "dificuldade": 5,
-  "raciocinio": "Reconhecer que os dados formam uma amostra e dividir a soma dos quadrados dos desvios por n − 1, nunca por n.",
-  "enunciado": "De um levantamento maior de patrulhamento, retirou-se uma amostra de cinco trechos com extensões, em quilômetros, iguais a 10, 12, 14, 18 e 26. A variância amostral dessas extensões é igual a 32 km².",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em medir a folga de cinco peças sorteadas de um lote enorme: como usamos apenas uma pequena amostra, dividir por um número um pouco menor (n − 1) evita subestimar o espalhamento real do lote.\nFórmula: s² = soma de (x − M)² ÷ (n − 1), onde x é cada extensão em km, M é a média em km e n é o tamanho da amostra. A unidade da variância é km². Serve porque os dados formam uma amostra.\nPasso 1: achar a média. (10 + 12 + 14 + 18 + 26) ÷ 5 = 80 ÷ 5 = 16 km.\nPasso 2: calcular e elevar ao quadrado cada desvio. (−6)² = 36; (−4)² = 16; (−2)² = 4; 2² = 4; 10² = 100.\nPasso 3: somar os quadrados e dividir por n − 1 = 4. (36 + 16 + 4 + 4 + 100) ÷ 4 = 160 ÷ 4 = 40 km².\nConclusão: A variância amostral é 40 km², e não 32 km². O valor 32 km² vem do descuido de dividir 160 por n = 5, aplicando a fórmula populacional em uma amostra.\nRegra rápida: Variância populacional divide por n; variância amostral sempre divide por n − 1.",
-  "pegadinha": "Dividir a soma dos quadrados dos desvios por n = 5 em vez de n − 1 = 4, obtendo a variância populacional (32 km²).",
-  "conhecimento": "A variância amostral é obtida dividindo a soma dos quadrados dos desvios em relação à média por n − 1.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-09",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Desvio-padrão amostral",
-  "subassunto": "Unidade de medida da variância e cálculo do desvio-padrão amostral",
-  "dificuldade": 5,
-  "raciocinio": "Conferir que a variância fica na unidade ao quadrado e extrair a raiz quadrada da variância amostral (divisor n − 1).",
-  "enunciado": "Em uma amostra aleatória de cinco apreensões com massas de 15 kg, 17 kg, 21 kg, 22 kg e 25 kg, a variância amostral expressa-se em kg² e o desvio-padrão amostral é igual a 4 kg.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em pesar cinco sacos sorteados de uma carga: ao elevar cada diferença de peso ao quadrado, a unidade vira quilo ao quadrado (kg²); ao tirar a raiz no final, voltamos para quilos (kg).\nFórmula: s² = soma de (x − M)² ÷ (n − 1) e s = √s², onde x é cada massa em kg, M é a média em kg e n = 5 é o tamanho da amostra. Usamos n − 1 por se tratar de amostra.\nPasso 1: calcular a média. (15 + 17 + 21 + 22 + 25) ÷ 5 = 100 ÷ 5 = 20 kg.\nPasso 2: calcular os desvios e elevá-los ao quadrado. (−5)² = 25; (−3)² = 9; 1² = 1; 2² = 4; 5² = 25.\nPasso 3: dividir a soma por n − 1 = 4 para achar a variância amostral. (25 + 9 + 1 + 4 + 25) ÷ 4 = 64 ÷ 4 = 16 kg².\nPasso 4: extrair a raiz quadrada para obter o desvio-padrão amostral. √16 = 4 kg.\nConclusão: A variância amostral fica em kg² (16 kg²) e o desvio-padrão amostral vale exatamente 4 kg, como afirma o item.\nRegra rápida: A variância tem unidade ao quadrado; o desvio-padrão volta à unidade original após a raiz quadrada.",
-  "pegadinha": "Usar o divisor populacional n = 5 e achar √12,8 ≈ 3,58 kg, marcando o item como errado.",
-  "conhecimento": "A variância tem como unidade o quadrado da unidade das observações, e o desvio-padrão amostral é a raiz quadrada da variância amostral.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-10",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Propriedades da dispersão",
-  "subassunto": "Efeito de multiplicação e soma de constante no desvio-padrão e na variância",
-  "dificuldade": 5,
-  "raciocinio": "Ignorar a constante somada nas medidas de dispersão, multiplicar o desvio-padrão por k e a variância por k².",
-  "enunciado": "Em uma série de tarifas cujo desvio-padrão é de R$ 40,00, caso cada valor sofra reajuste de 50% e posterior acréscimo fixo de R$ 20,00, o novo desvio-padrão será de R$ 60,00 e a nova variância passará a 2.400 reais².",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em degraus de uma escada: levantar a escada inteira em 20 cm não muda a distância entre um degrau e outro, mas esticar a escada em 50% aumenta o espaço entre os degraus na mesma proporção.\nFórmula: Ao aplicar y = k × x + b, o novo desvio-padrão é DPnovo = k × DP e a nova variância é Vnovo = k² × V (com DP em reais e V em reais²). O termo fixo b não altera nenhuma medida de dispersão.\nPasso 1: achar a variância original elevando o desvio-padrão ao quadrado. 40² = 1.600 reais².\nPasso 2: calcular o novo desvio-padrão multiplicando por 1,5 (reajuste de 50%) e ignorando o +20. 40 × 1,5 = R$ 60,00.\nPasso 3: calcular a nova variância multiplicando por 1,5² = 2,25. 1.600 × 2,25 = 3.600 reais² (ou 60² = 3.600).\nConclusão: O novo desvio-padrão é mesmo R$ 60,00, mas a nova variância é 3.600 reais², e não 2.400 reais². O valor 2.400 surge do descuido de multiplicar a variância por 1,5 em vez de 1,5².\nRegra rápida: Somar constante não muda dispersão; multiplicar por k multiplica o desvio-padrão por k e a variância por k².",
-  "pegadinha": "Acertar o novo desvio-padrão (R$ 60,00) e errar a nova variância no final ao multiplicar por k = 1,5 em vez de k² = 2,25.",
-  "conhecimento": "Ao transformar todos os dados por k × x + b, o desvio-padrão multiplica-se por k e a variância multiplica-se por k², sem efeito de b.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-11",
-  "materia": "rlm",
-  "aula": "rlm-23",
-  "topico": "Coeficiente de variação",
-  "subassunto": "Efeito de reajuste percentual seguido de abono fixo na homogeneidade",
-  "dificuldade": 5,
-  "raciocinio": "Aplicar reajuste e abono à média, mas só o reajuste ao desvio-padrão, recalculando CV = DP ÷ M.",
-  "enunciado": "Se um grupo de servidores tem remuneração média de R$ 5.000,00 e desvio-padrão de R$ 1.000,00, um reajuste geral de 20% seguido de abono fixo de R$ 1.500,00 reduz o coeficiente de variação para 16%, tornando a distribuição mais homogênea.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em duas pessoas que ganham R$ 100 e R$ 200 (uma ganha o dobro da outra). Se ambas receberem mais R$ 1.000 fixos, passam para R$ 1.100 e R$ 1.200: a diferença relativa entre elas diminui.\nFórmula: CV = DP ÷ M, onde DP é o desvio-padrão e M é a média, ambos em reais. O CV não tem unidade e costuma vir em porcentagem; quanto menor ele é, mais homogêneo é o grupo.\nPasso 1: calcular o CV inicial. 1.000 ÷ 5.000 = 0,20 = 20%.\nPasso 2: calcular a nova média (sofre reajuste e abono). 5.000 × 1,2 + 1.500 = 6.000 + 1.500 = R$ 7.500,00.\nPasso 3: calcular o novo desvio-padrão (só sofre o reajuste, nunca o abono fixo). 1.000 × 1,2 = R$ 1.200,00.\nPasso 4: calcular o novo CV. 1.200 ÷ 7.500 = 0,16 = 16%.\nConclusão: O CV cai de 20% para 16%, o que realmente indica maior homogeneidade, confirmando o item.\nRegra rápida: Somar valor fixo aumenta a média sem mexer no desvio-padrão, reduzindo o CV e aumentando a homogeneidade.",
-  "pegadinha": "Supor que um reajuste igual para todos mantém o coeficiente de variação constante, ignorando que o abono fixo altera só a média.",
-  "conhecimento": "Um acréscimo fixo positivo eleva a média sem alterar o desvio-padrão, diminuindo o coeficiente de variação e aumentando a homogeneidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-21-12",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda e mediana",
-  "subassunto": "Conjunto amodal com repetições iguais e mediana de lista par",
-  "dificuldade": 5,
-  "raciocinio": "Ordenar o conjunto para achar a mediana e verificar se algum valor tem frequência maior que os demais.",
-  "enunciado": "No conjunto formado pelas oito medições 14, 22, 10, 18, 22, 10, 14 e 18, a mediana equivale a 16 e o conjunto não possui moda.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Em uma eleição onde todos os quatro candidatos empatam com exatos 2 votos cada, ninguém vence: não existe favorito. Com a moda acontece o mesmo quando todos os valores se repetem igualmente.\nFórmula: Mediana em lista par = média dos dois termos centrais após ordenar (posições n ÷ 2 e n ÷ 2 + 1). Moda = valor com frequência estritamente maior que a dos outros.\nPasso 1: colocar os 8 dados em ordem crescente. 10, 10, 14, 14, 18, 18, 22, 22.\nPasso 2: achar as posições centrais (8 ÷ 2 = 4ª e 5ª) e calcular a média delas. (14 + 18) ÷ 2 = 32 ÷ 2 = 16.\nPasso 3: contar a frequência de cada valor. 10, 14, 18 e 22 aparecem 2 vezes cada, todos empatados; portanto, não existe moda.\nConclusão: A mediana é realmente 16 e o conjunto é amodal, confirmando integralmente o item.\nRegra rápida: Para existir moda, algum valor precisa se destacar dos demais; empate geral significa ausência de moda.",
-  "pegadinha": "Achar que o conjunto tem quatro modas porque todos os valores se repetem duas vezes, ou esquecer de ordenar antes da mediana.",
-  "conhecimento": "Quando todos os elementos distintos de um conjunto têm exatamente a mesma frequência, o conjunto não possui moda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-01",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Definição, adimensionalidade e escala de ampliação",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se desenho e real na mesma unidade anulam a dimensão e se razão maior que 1 caracteriza ampliação.",
-  "enunciado": "A escala numérica constitui razão adimensional entre a medida representada e a correspondente medida real; assim, a leitura de uma escala de 25:1 independe da unidade adotada, desde que idêntica nos dois termos, e representa sempre uma ampliação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense numa receita de suco que pede 25 partes de água para 1 de polpa. A proporção funciona igual usando copo, xícara ou jarra, desde que a mesma medida sirva para os dois lados.\nRegra: Escala = medida no desenho ÷ medida real, sempre na mesma unidade. Como a unidade de cima cancela a de baixo, o resultado é um número puro (sem unidade). Quando essa razão é maior que 1, como 25 ÷ 1 = 25, o desenho é maior que o objeto real, logo há ampliação.\nConclusão: A afirmação acerta nos dois pontos: a leitura de 25:1 vale em qualquer unidade idêntica nos dois termos e indica sempre ampliação.\nRegra rápida: Mesma unidade nos dois termos cancela a unidade; razão maior que 1 é ampliação, menor que 1 é redução.",
-  "pegadinha": "Desconfiar do termo “sempre” ou achar que a escala exige obrigatoriamente centímetros.",
-  "conhecimento": "A escala é razão adimensional (desenho ÷ real na mesma unidade) e razão maior que 1 representa sempre ampliação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-02",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Comparação entre escalas e efeito no tamanho desenhado",
-  "dificuldade": 5,
-  "raciocinio": "Comparar as escalas como frações (1 ÷ N) e lembrar que escala maior produz desenho maior, não menor.",
-  "enunciado": "Dois mapas retratam o mesmo trecho de rodovia federal: o primeiro na escala 1:50.000 e o segundo na escala 1:250.000. O primeiro possui escala maior, mas o trecho aparece nele com comprimento cinco vezes menor do que no segundo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense no zoom da câmera do celular. Quando você afasta menos a imagem, o número da redução é menor e o objeto aparece bem maior na tela.\nFórmula: Escala = DM ÷ DR, onde DM é a distância no mapa e DR é a distância real, na mesma unidade. Logo, DM = Escala × DR, mostrando que desenho e escala crescem juntos.\nPasso 1: comparar as duas escalas em fração. 1 ÷ 50.000 = 0,00002 e 1 ÷ 250.000 = 0,000004, então 1:50.000 é maior.\nPasso 2: dividir uma escala pela outra. (1 ÷ 50.000) ÷ (1 ÷ 250.000) = 250.000 ÷ 50.000 = 5.\nPasso 3: aplicar ao tamanho no mapa. Como a primeira escala é 5 vezes maior, o trecho aparece 5 vezes maior no primeiro mapa.\nConclusão: O primeiro mapa tem mesmo escala maior, mas o trecho fica 5 vezes maior nele, não menor. O erro surge ao olhar só o denominador grande e achar que o desenho acompanha esse número.\nRegra rápida: Menor denominador significa escala maior e desenho maior.",
-  "pegadinha": "Acertar que 1:50.000 é escala maior, mas inverter o efeito no comprimento representado no papel.",
-  "conhecimento": "Entre duas escalas de redução, a de menor denominador é a maior escala e gera representações maiores do mesmo objeto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-03",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Cálculo da medida no desenho com conversão de hm para dm",
-  "dificuldade": 5,
-  "raciocinio": "Converter hectômetros para decímetros (× 1.000) antes de dividir pelo denominador da escala.",
-  "enunciado": "Na planta de um pátio de fiscalização desenhada na escala 1:15.000, uma pista reta cujo comprimento real mede 36 hm deverá ser representada por um segmento exatamente igual a 2,4 dm.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine encolher uma pista de caminhada para caber numa folha de papel. Antes de dividir pelo fator de redução, os dois tamanhos precisam falar a mesma língua de medida.\nFórmula: DM = DR ÷ N, onde DM é a medida no desenho, DR é a medida real e N é o número da escala 1:N, mantendo a mesma unidade. Ela serve porque o desenho é N vezes menor que o real.\nPasso 1: converter 36 hm para decímetros. De hm para dm descem 3 casas (hm → dam → m → dm), então 36 × 1.000 = 36.000 dm.\nPasso 2: dividir a medida real pelo fator da escala. 36.000 ÷ 15.000 = 2,4 dm.\nConclusão: A pista real de 36 hm corresponde exatamente a 2,4 dm na planta, confirmando o que o item afirmou.\nRegra rápida: Converta primeiro para a unidade pedida na resposta e depois divida pelo denominador da escala.",
-  "pegadinha": "Errar o número de casas entre hm e dm ou confundir 24 cm com 24 dm.",
-  "conhecimento": "Para achar a distância na planta, converte-se a medida real para a unidade desejada e divide-se pelo fator de redução.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-04",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Cálculo da medida no mapa com soma de trechos e unidade final em mm",
-  "dificuldade": 5,
-  "raciocinio": "Somar os trechos na mesma unidade, converter para milímetros e dividir pelo fator da escala.",
-  "enunciado": "Uma rodovia federal possui um trecho retilíneo composto por dois segmentos contínuos, um de 42 km e outro de 18.000 m. Em um mapa na escala 1:200.000, a representação integral desse trecho mede 30 mm.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Juntar dois pedaços de corda medidos em réguas diferentes exige passar os dois para a mesma unidade antes de encolher o total no papel.\nFórmula: DM = DR ÷ N, onde DM é a distância no mapa, DR é a distância real e N é o fator da escala 1:N, todos na mesma unidade. Serve para descobrir quanto a estrada mede no mapa.\nPasso 1: passar o segundo segmento para quilômetros. 18.000 m ÷ 1.000 = 18 km.\nPasso 2: somar os dois segmentos. 42 km + 18 km = 60 km.\nPasso 3: converter 60 km para milímetros (1 km = 1.000.000 mm). 60 × 1.000.000 = 60.000.000 mm.\nPasso 4: dividir pelo fator da escala. 60.000.000 ÷ 200.000 = 300 mm (ou 30 cm).\nConclusão: O desenho mede 300 mm, não 30 mm. O valor 30 mm aparece quando se acha 30 cm e se confunde a unidade final com milímetros, ou se perde um zero ao converter km.\nRegra rápida: 1 km vale 100.000 cm ou 1.000.000 mm; confira a unidade final antes de julgar.",
-  "pegadinha": "Encontrar 30 cm e não notar que o enunciado trocou a unidade para 30 mm.",
-  "conhecimento": "A distância no mapa exige unificar as medidas reais e conferir a conversão exata até a unidade indicada no item.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-05",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Cálculo da distância real a partir de segmentos em mm e cm",
-  "dificuldade": 5,
-  "raciocinio": "Passar 85 mm para cm, somar com 4 cm, multiplicar pelo fator da escala e converter de cm para km.",
-  "enunciado": "Em uma carta rodoviária na escala 1:400.000, o segmento que liga o posto A ao posto B mede 85 mm e o segmento que liga o posto B ao posto C mede 4 cm. A distância real total do percurso de A até C, passando por B, é igual a 50 km.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Somar moedas de centavos com notas de real só dá certo depois de colocar tudo em reais. No mapa acontece o mesmo antes de multiplicar pela escala.\nFórmula: DR = DM × N, onde DR é a distância real, DM é a medida no mapa e N é o denominador da escala 1:N, na mesma unidade. Ela desfaz a redução do mapa para recuperar o tamanho real.\nPasso 1: converter 85 mm para centímetros. 85 ÷ 10 = 8,5 cm.\nPasso 2: somar os dois segmentos no mapa. 8,5 cm + 4 cm = 12,5 cm.\nPasso 3: multiplicar pelo fator da escala. 12,5 × 400.000 = 5.000.000 cm.\nPasso 4: passar de centímetros para quilômetros (dividir por 100.000). 5.000.000 ÷ 100.000 = 50 km.\nConclusão: O percurso total soma 50 km na realidade, confirmando o que afirmou o item.\nRegra rápida: Unifique as medidas do mapa primeiro, multiplique pelo fator da escala e corte 5 zeros para virar km.",
-  "pegadinha": "Somar 85 com 4 sem converter milímetros em centímetros ou errar a passagem de cm para km.",
-  "conhecimento": "A distância real é obtida multiplicando a medida total no mapa, numa única unidade, pelo denominador da escala.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-06",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Determinação de escala de redução com unidades diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Converter 1,8 km para centímetros (180.000 cm) e dividir 180.000 por 4,5 sem esquecer a vírgula.",
-  "enunciado": "Se uma ponte rodoviária com extensão real de 1,8 km for representada em uma planta técnica por um segmento de 4,5 cm, o projeto terá sido elaborado em uma escala de redução igual a 1:4.000.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Para descobrir quantas vezes uma miniatura é menor que uma ponte de verdade, as duas medidas precisam estar na mesma régua; um zero esquecido muda o tamanho dez vezes.\nFórmula: E = DM ÷ DR, onde E é a escala, DM é a medida na planta e DR é a medida real, ambas em centímetros. Serve para achar a razão exata de redução do desenho.\nPasso 1: converter 1,8 km para centímetros (multiplicar por 100.000). 1,8 × 100.000 = 180.000 cm.\nPasso 2: montar a fração da escala. E = 4,5 ÷ 180.000.\nPasso 3: simplificar dividindo cima e baixo por 4,5. 4,5 ÷ 4,5 = 1 e 180.000 ÷ 4,5 = 40.000, resultando em 1:40.000.\nConclusão: A escala é de redução, mas vale 1:40.000 e não 1:4.000. O valor 1:4.000 surge ao esquecer a vírgula de 4,5 (fazendo 180.000 ÷ 45) ou usar 10.000 cm por km.\nRegra rápida: Para achar 1:N, passe tudo para cm e divida o valor real pelo valor do desenho.",
-  "pegadinha": "Desprezar a vírgula de 4,5 ao dividir 180.000 por 45, ou converter 1 km como 10.000 cm.",
-  "conhecimento": "Para determinar a escala 1:N, convertem-se desenho e realidade à mesma unidade e divide-se a medida real pela desenhada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-07",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Determinação de escala de ampliação com conversão de dm para mm",
-  "dificuldade": 5,
-  "raciocinio": "Converter 1,2 dm para milímetros (120 mm) e calcular desenho ÷ real para verificar se resulta em 30:1.",
-  "enunciado": "No manual técnico de um equipamento de fiscalização, um pino metálico de 4 mm de comprimento real é desenhado com 1,2 dm. Essa representação adota uma escala de ampliação igual a 30:1.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Quando se usa uma lupa para observar uma peça minúscula, a imagem aparece várias vezes maior que o objeto real. A escala mede exatamente quantas vezes ela cresceu.\nFórmula: E = DM ÷ DR, onde DM é a medida no desenho e DR é a medida real, na mesma unidade. Quando o numerador supera o denominador, a razão fica na forma N:1 e indica ampliação.\nPasso 1: converter 1,2 dm para milímetros. De dm para mm descem 2 casas (dm → cm → mm), então 1,2 × 100 = 120 mm.\nPasso 2: dividir a medida desenhada pela real. 120 ÷ 4 = 30, o que dá a razão 30:1.\nConclusão: Como 30 é maior que 1, trata-se de escala de ampliação 30:1, confirmando o enunciado.\nRegra rápida: Na escala, o desenho vem sempre primeiro; se o primeiro número for maior, é ampliação.",
-  "pegadinha": "Inverter a razão para 1:30 por hábito de mapas ou errar a conversão de decímetro para milímetro.",
-  "conhecimento": "Quando a medida no desenho supera a medida real, a razão desenho ÷ real é maior que 1 e define escala de ampliação N:1.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-08",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Cálculo da medida real em escala de ampliação",
-  "dificuldade": 5,
-  "raciocinio": "Converter 6 cm para milímetros (60 mm) e dividir por 40, pois em escala de ampliação o real é menor que o desenho.",
-  "enunciado": "Em um desenho técnico na escala 40:1, uma peça de sensor aparece com 6 cm de comprimento. Essa representação configura ampliação e indica que o comprimento real da peça é igual a 15 mm.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Se um cartaz mostra a foto de um botão ampliada 40 vezes, para saber o tamanho real do botão você precisa diminuir a medida do cartaz 40 vezes, não aumentar.\nFórmula: E = DM ÷ DR, onde DM é o tamanho no desenho e DR é o tamanho real, na mesma unidade. Em uma ampliação N:1, obtemos o valor real fazendo DR = DM ÷ N.\nPasso 1: converter 6 cm para milímetros (1 cm = 10 mm). 6 × 10 = 60 mm.\nPasso 2: dividir a medida desenhada por 40. 60 ÷ 40 = 1,5 mm.\nConclusão: É mesmo uma ampliação, mas a peça real mede 1,5 mm e não 15 mm. O número 15 mm vem do descuido de achar que 1 cm vale 100 mm em vez de 10 mm (ou errar a vírgula em 0,15 cm).\nRegra rápida: Em ampliação N:1, divida o desenho por N para achar o real e lembre que 1 cm tem só 10 mm.",
-  "pegadinha": "Achar 0,15 cm e converter errado para 15 mm, multiplicando por 100 em vez de 10.",
-  "conhecimento": "Na escala de ampliação N:1, a medida real é obtida dividindo-se a medida representada pelo fator N.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-09",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Escala aplicada a áreas (do real para o mapa)",
-  "dificuldade": 5,
-  "raciocinio": "Elevar ao quadrado o equivalente linear de 1 cm (3 km → 9 km²) antes de dividir a área real.",
-  "enunciado": "Uma zona de fiscalização ambiental com área real de 180 km² será desenhada em um mapa rodoviário construído na escala 1:300.000. Nessa representação cartográfica, a referida zona ocupará área igual a 60 cm².",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Se você dobra um lenço ao meio na largura e ao meio no comprimento, a área não cai pela metade, mas para um quarto, pois os dois lados encolhem juntos.\nFórmula: Área no mapa = Área real ÷ d², onde d é quantos quilômetros cabem em 1 cm do mapa. Elevamos d ao quadrado porque a área multiplica duas dimensões lineares (largura × comprimento).\nPasso 1: achar a quantos quilômetros equivale 1 cm do mapa. 300.000 cm ÷ 100.000 = 3 km.\nPasso 2: elevar ao quadrado para achar a relação de áreas. 1 cm² no mapa = 3² km² = 9 km² na realidade.\nPasso 3: dividir a área real por 9 km². 180 ÷ 9 = 20 cm².\nConclusão: A zona ocupa 20 cm² no mapa, não 60 cm². O erro de 60 cm² ocorre quando se divide 180 por 3, esquecendo de elevar o fator da escala ao quadrado.\nRegra rápida: Para área, eleve a escala linear ao quadrado antes de multiplicar ou dividir.",
-  "pegadinha": "Aplicar a relação linear (180 ÷ 3 = 60) sem elevar a escala ao quadrado para trabalhar com área.",
-  "conhecimento": "A razão entre a área no mapa e a área real corresponde ao quadrado da escala linear (E²).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-10",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Determinação da escala linear a partir da razão entre áreas",
-  "dificuldade": 5,
-  "raciocinio": "Converter m² para cm² (× 10.000), calcular a razão das áreas e extrair a raiz quadrada para obter a escala linear.",
-  "enunciado": "Em determinada planta cadastral, um terreno de 14.400 m² de área real é representado por uma figura com 36 cm² de área. Conclui-se que a escala linear empregada nessa planta é de 1:2.000.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine um piso quadrado onde cabem 100 azulejos. Cada lado do piso não mede 100 azulejos, e sim 10 (a raiz quadrada de 100), pois a área multiplica um lado pelo outro.\nFórmula: E² = Área no desenho ÷ Área real, na mesma unidade de área. Depois de achar E², tiramos a raiz quadrada para voltar à escala linear E.\nPasso 1: converter 14.400 m² para cm² (1 m² = 100 cm × 100 cm = 10.000 cm²). 14.400 × 10.000 = 144.000.000 cm².\nPasso 2: montar a razão das áreas. E² = 36 ÷ 144.000.000 = 1 ÷ 4.000.000.\nPasso 3: tirar a raiz quadrada para obter a escala linear. √(1 ÷ 4.000.000) = 1 ÷ 2.000, ou 1:2.000.\nConclusão: A escala linear da planta é exatamente 1:2.000, confirmando o enunciado.\nRegra rápida: Em conversão de área, 1 m² vale 10.000 cm², e a escala linear é sempre a raiz da razão das áreas.",
-  "pegadinha": "Esquecer de tirar a raiz quadrada (obtendo 1:4.000.000) ou usar 1 m² = 100 cm² (obtendo 1:200).",
-  "conhecimento": "A escala linear é a raiz quadrada da razão entre a área no desenho e a área real expressas na mesma unidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-11",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Mudança de escala entre dois mapas com conversão para mm",
-  "dificuldade": 5,
-  "raciocinio": "Achar a distância real pelo primeiro mapa, dividir pelo fator da segunda escala e converter cm para mm.",
-  "enunciado": "A distância em linha reta entre dois postos rodoviários mede 15 cm em um mapa na escala 1:400.000. Se esse mesmo percurso for transferido para uma carta na escala 1:250.000, passará a medir 240 mm.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Tirar duas fotos da mesma árvore, uma de longe e outra mais de perto, muda o tamanho da árvore na tela, mas a altura real da árvore no chão continua exatamente a mesma.\nFórmula: DR = DM₁ × N₁ e DM₂ = DR ÷ N₂, onde DM são as medidas nos mapas e N são os fatores das escalas, na mesma unidade. Serve porque a distância real funciona como ponte entre os dois mapas.\nPasso 1: achar a distância real pelo primeiro mapa. 15 cm × 400.000 = 6.000.000 cm.\nPasso 2: descobrir a medida no segundo mapa. 6.000.000 ÷ 250.000 = 24 cm.\nPasso 3: converter centímetros para milímetros (1 cm = 10 mm). 24 × 10 = 240 mm.\nConclusão: Na carta de escala 1:250.000, o percurso mede 240 mm, exatamente o que o item afirmou.\nRegra rápida: Ao mudar de mapa, calcule primeiro a medida real e depois divida pelo novo fator da escala.",
-  "pegadinha": "Aplicar regra de três direta entre a medida desenhada e o denominador, reduzindo o segmento em vez de aumentá-lo.",
-  "conhecimento": "Como a distância real é invariável, a medida no mapa varia inversamente ao denominador da escala de redução.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-22-12",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Escalas",
-  "subassunto": "Distância real e mudança para mapa de escala menor",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a distância real (36 km) e verificar que triplicar o denominador da escala reduz o segmento à terça parte.",
-  "enunciado": "Um segmento de 18 cm em um mapa na escala 1:200.000 representa uma distância real de 36 km; caso esse mesmo trecho seja desenhado em outro mapa na escala 1:600.000, o segmento passará a medir 54 cm.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Quando você passa uma planta grande para um cartão de bolso, o fator de redução aumenta e o desenho precisa encolher, nunca crescer.\nFórmula: DR = DM₁ × N₁ e DM₂ = DR ÷ N₂, onde DM é a medida no mapa, DR é a distância real e N é o denominador da escala, todos na mesma unidade. Serve para comparar dois mapas do mesmo lugar.\nPasso 1: calcular a distância real no primeiro mapa. 18 cm × 200.000 = 3.600.000 cm.\nPasso 2: converter para quilômetros. 3.600.000 ÷ 100.000 = 36 km (a primeira parte está correta).\nPasso 3: achar a medida no segundo mapa. 3.600.000 ÷ 600.000 = 6 cm.\nConclusão: A distância real é de fato 36 km, mas no mapa 1:600.000 o segmento mede 6 cm, não 54 cm. O valor 54 cm sai ao fazer regra de três direta com os denominadores (18 × 3 = 54) em vez de dividir por 3.\nRegra rápida: Quanto maior o denominador da escala, menor fica o segmento desenhado no mapa.",
-  "pegadinha": "Validar os 36 km iniciais e multiplicar 18 cm por 3 ao ver o denominador triplicar de 200.000 para 600.000.",
-  "conhecimento": "Ao aumentar o denominador da escala de redução, a medida representada diminui na mesma proporção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-01",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Regime jurídico-administrativo",
-  "subassunto": "multa: prerrogativa e restrição",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a regra amplia o poder ou limita o administrador.",
-  "enunciado": "Ao impor multa de trânsito sem a concordância do infrator, a administração exerce uma prerrogativa; ao ficar impedida de perdoá-la sem autorização legal, submete-se a uma restrição, e ambas integram o regime jurídico-administrativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O regime tem dois lados. As prerrogativas dão poderes que o particular não tem e vêm da supremacia do interesse público. As restrições limitam o administrador e vêm da indisponibilidade desse interesse. O mesmo ato pode mostrar os dois lados.",
-  "pegadinha": "Achar que o regime é formado só por poderes.",
-  "conhecimento": "Regime jurídico-administrativo = prerrogativas (supremacia) + sujeições (indisponibilidade).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-02",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Regime jurídico-administrativo",
-  "subassunto": "administração como locatária",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se alguma regra pública ainda se aplica.",
-  "enunciado": "Ao alugar imóvel de um particular para instalar uma repartição, a administração atua sob normas predominantes de direito privado, o que a libera das sujeições do regime público, como a motivação e o controle externo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A locação é mesmo regida, em grande parte, pelo direito privado. Mas a administração nunca se livra por completo das regras públicas. Ela continua obrigada a motivar a escolha e a prestar contas.",
-  "pegadinha": "O início é verdadeiro e faz parecer que as restrições também somem.",
-  "conhecimento": "Sob direito privado, a administração perde parte das prerrogativas, mas mantém as sujeições.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-03",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Regime jurídico-administrativo",
-  "subassunto": "regime da administração",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual delas cabe dentro da outra.",
-  "enunciado": "A expressão “regime jurídico da administração pública” é mais ampla que “regime jurídico-administrativo”, pois alcança também as relações em que o poder público se sujeita a normas de direito privado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O regime jurídico da administração inclui o regime público e o regime privado. O regime jurídico-administrativo é só a parte de direito público, marcada por prerrogativas e sujeições. Um é o gênero; o outro, a espécie.",
-  "pegadinha": "Tratar as duas expressões como sinônimas.",
-  "conhecimento": "Regime da administração: público e privado. Regime jurídico-administrativo: só o público.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-04",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Regime jurídico-administrativo",
-  "subassunto": "supremacia em todo ato",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o ato impõe algo ao particular.",
-  "enunciado": "A supremacia do interesse público manifesta-se de modo direto em todos os atos administrativos, inclusive nos atos de mero expediente e de gestão interna, por ser fundamento de toda a atividade estatal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A supremacia aparece de forma direta quando a administração impõe algo ao particular, como na multa e na desapropriação. Nos atos internos e de gestão, não há imposição a terceiros, e ela aparece só de forma indireta. Já a indisponibilidade está presente em todos.",
-  "pegadinha": "Trocar a supremacia pela indisponibilidade, que é a que está sempre presente.",
-  "conhecimento": "Supremacia direta: atos de império. Indisponibilidade: toda a atividade administrativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-05",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Regime jurídico-administrativo",
-  "subassunto": "arbitragem e indisponibilidade",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há lei autorizando.",
-  "enunciado": "A indisponibilidade do interesse público não impede que a administração use a arbitragem para resolver conflito sobre direito patrimonial disponível, pois há autorização legal para isso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Indisponível é o interesse público, e não todo direito que a administração tem. A Lei 9.307/1996 permite a arbitragem para direitos patrimoniais disponíveis. Com base em lei, o uso desse meio é válido.",
-  "pegadinha": "Concluir que nenhum direito da administração pode ser negociado.",
-  "conhecimento": "Administração pode usar arbitragem em direito patrimonial disponível (Lei 9.307/1996, art. 1º, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-06",
-  "materia": "adm-a",
-  "aula": "adm-a-01",
-  "topico": "Regime jurídico-administrativo",
-  "subassunto": "poder-dever de agir",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei dá escolha ao agente.",
-  "enunciado": "Constatada infração administrativa, a autoridade competente pode deixar de agir, por conveniência do serviço, se a omissão não causar dano ao erário, já que as prerrogativas lhe são conferidas como faculdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As prerrogativas existem para atender ao interesse público, e não para uso conforme a vontade do agente. Por isso se fala em poder-dever. Diante da infração, agir é obrigatório, mesmo sem dano aos cofres públicos.",
-  "pegadinha": "A falta de dano ao erário faz a omissão parecer aceitável.",
-  "conhecimento": "Poder administrativo é poder-dever: irrenunciável e de exercício obrigatório.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-07",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "aquisição da personalidade",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a pessoa é de direito público ou privado.",
-  "enunciado": "O consórcio constituído como associação pública adquire personalidade jurídica com a vigência das leis de ratificação do protocolo de intenções, ao passo que o de direito privado depende também do atendimento dos requisitos da legislação civil.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A associação pública nasce da lei, como as demais autarquias. O consórcio de direito privado precisa do registro de seus atos, como exige a lei civil. É a mesma lógica que separa a autarquia da empresa pública.",
-  "pegadinha": "Exigir registro em cartório também da associação pública.",
-  "conhecimento": "Consórcio público: nasce com as leis de ratificação. Consórcio privado: segue a lei civil (Lei 11.107/2005, art. 6º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-08",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "duração do contrato de rateio",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que dinheiro público depende do orçamento anual.",
-  "enunciado": "O contrato de rateio, pelo qual os entes consorciados entregam recursos ao consórcio, é celebrado uma única vez e vigora, em regra, pelo prazo de duração do próprio consórcio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O contrato de rateio é feito em cada exercício financeiro. O prazo não pode passar da vigência das dotações que o sustentam, salvo projetos incluídos em plano plurianual. Isso liga o repasse ao orçamento de cada ano.",
-  "pegadinha": "A definição do contrato está certa, e o prazo foi trocado.",
-  "conhecimento": "Contrato de rateio: formalizado a cada exercício financeiro (Lei 11.107/2005, art. 8º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-09",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "alterar e extinguir",
-  "dificuldade": 5,
-  "raciocinio": "Pensar em qual decisão é mais grave.",
-  "enunciado": "A alteração do contrato de consórcio público depende de ratificação por lei da maioria dos entes consorciados, enquanto a extinção exige ratificação por lei de todos eles.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nos dois casos é preciso instrumento aprovado pela assembleia geral. A diferença está na ratificação. Para alterar, bastam as leis da maioria; para extinguir, são necessárias as leis de todos.",
-  "pegadinha": "Aplicar a regra antiga, que exigia todos também para alterar.",
-  "conhecimento": "Alteração: maioria dos entes. Extinção: todos os entes (Lei 11.107/2005, arts. 12 e 12-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-10",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "pessoal do consórcio",
-  "dificuldade": 5,
-  "raciocinio": "Separar a forma de ingresso do regime de trabalho.",
-  "enunciado": "Por integrar a administração indireta dos entes consorciados, o consórcio público com personalidade de direito público deve admitir seu pessoal por concurso e submetê-lo ao regime estatutário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O concurso é exigido. Mas a lei manda aplicar ao pessoal a Consolidação das Leis do Trabalho, seja o consórcio de direito público, seja de direito privado. O erro está só no regime.",
-  "pegadinha": "A natureza de autarquia faz pensar em regime estatutário.",
-  "conhecimento": "Pessoal do consórcio público: regime da CLT, nas duas formas (Lei 11.107/2005, art. 6º, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-11",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "limites de dispensa",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar os dois beneficiados pela regra.",
-  "enunciado": "Nas contratações de pequeno valor, o consórcio público dispõe do dobro do limite fixado em lei para a dispensa de licitação, vantagem que divide com as agências executivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 14.133/2021 duplica os limites de dispensa por valor para dois grupos. O primeiro são os consórcios públicos. O segundo são as autarquias e fundações qualificadas como agências executivas.",
-  "pegadinha": "Achar que o benefício é exclusivo das agências executivas.",
-  "conhecimento": "Dispensa por valor em dobro: consórcio público e agência executiva (Lei 14.133/2021, art. 75, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-12",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "desapropriação pelo consórcio",
-  "dificuldade": 5,
-  "raciocinio": "Separar declarar de executar.",
-  "enunciado": "Nos termos do contrato, o consórcio público de direito público pode promover desapropriações, cabendo-lhe também declarar a utilidade pública do bem, por ter natureza autárquica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O consórcio pode promover a desapropriação, isto é, executar o procedimento. Mas a declaração de utilidade ou necessidade pública é feita pelo Poder Público. São duas fases, com responsáveis diferentes.",
-  "pegadinha": "A primeira fase está certa e leva a aceitar a segunda.",
-  "conhecimento": "Consórcio promove a desapropriação; a declaração de utilidade é do Poder Público (Lei 11.107/2005, art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-13",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "organização social e OSCIP",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a entidade está na lista de vedações.",
-  "enunciado": "A entidade privada qualificada como organização social não pode obter a qualificação de OSCIP, ainda que não tenha fins lucrativos e atue em uma das finalidades previstas para esta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 9.790/1999 lista entidades que não podem ser OSCIP. As organizações sociais estão na lista, ao lado de sindicatos, partidos e cooperativas. A vedação vale mesmo que os demais requisitos estejam presentes.",
-  "pegadinha": "Achar que basta cumprir os requisitos de finalidade.",
-  "conhecimento": "Organização social não pode ser qualificada como OSCIP (Lei 9.790/1999, art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-14",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "parceria sem repasse",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar primeiro se há transferência de recursos.",
-  "enunciado": "A parceria proposta por organização da sociedade civil para ação de interesse recíproco, sem transferência de recursos financeiros, deve ser formalizada por termo de fomento, em razão da origem da proposta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sem transferência de dinheiro, o instrumento é o acordo de cooperação. O termo de fomento é usado quando a proposta vem da organização e há repasse. No termo de colaboração, há repasse e a proposta é da administração.",
-  "pegadinha": "Olhar só quem propôs e esquecer se há dinheiro.",
-  "conhecimento": "Sem repasse: acordo de cooperação. Com repasse: colaboração (administração) ou fomento (organização).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-15",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "cessão de servidor",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem paga e o que se incorpora.",
-  "enunciado": "O Poder Executivo pode ceder servidor a uma organização social com ônus para a origem, sem que se incorpore à remuneração do cargo a vantagem que a entidade venha a lhe pagar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 9.637/1998 permite essa cessão especial. O órgão de origem continua pagando o servidor. Se a organização social pagar algum valor a mais, ele não passa a fazer parte da remuneração do cargo.",
-  "pegadinha": "Achar que a entidade privada assume o salário do servidor cedido.",
-  "conhecimento": "Cessão a organização social: ônus para a origem, sem incorporação de vantagens (Lei 9.637/1998, art. 14).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-16",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "representantes do poder público",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar qual das duas fica mais próxima do Estado.",
-  "enunciado": "Tanto na organização social quanto na OSCIP, a lei exige que o órgão de deliberação superior da entidade tenha representantes do poder público, como condição para a qualificação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A exigência existe para a organização social, cujo conselho de administração precisa de representantes do poder público. A lei da OSCIP não pede isso. É uma das diferenças entre as duas qualificações.",
-  "pegadinha": "Estender à OSCIP uma regra que é só da organização social.",
-  "conhecimento": "Poder público no conselho: exigido na organização social, não na OSCIP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-17",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "prerrogativas do Sistema S",
-  "dificuldade": 5,
-  "raciocinio": "Separar o dever de prestar contas das vantagens processuais.",
-  "enunciado": "As entidades do Sistema S, embora recebam contribuições compulsórias e sejam fiscalizadas pelo TCU, não têm as prerrogativas processuais da Fazenda Pública, por serem pessoas jurídicas de direito privado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Elas colaboram com o Estado, mas não integram a administração. O STF entende que não têm direito aos privilégios processuais da Fazenda, como o prazo em dobro. Receber contribuição gera o dever de prestar contas, e só.",
-  "pegadinha": "Achar que dinheiro público traz junto as prerrogativas do Estado.",
-  "conhecimento": "Sistema S: presta contas ao TCU, mas não tem privilégios processuais da Fazenda.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-1-18",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Consórcios públicos e terceiro setor",
-  "subassunto": "perda da qualificação",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a defesa vem antes ou depois da perda do título.",
-  "enunciado": "Constatado o descumprimento do contrato de gestão, o Poder Executivo pode desqualificar a organização social de forma imediata, reservada a ampla defesa à apuração dos danos causados pelos dirigentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A desqualificação depende de processo administrativo anterior, com ampla defesa. Só depois dele a entidade perde o título. Os dirigentes respondem, de forma individual e solidária, pelos danos que causarem.",
-  "pegadinha": "O item mantém a ampla defesa, mas a coloca no momento errado.",
-  "conhecimento": "Desqualificação da organização social: só após processo administrativo com ampla defesa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-01",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "recondução do dirigente",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o dirigente cumpriu um mandato inteiro ou só o resto de outro.",
-  "enunciado": "O mandato dos dirigentes das agências reguladoras federais não admite recondução, ressalvado o caso de quem completou o mandato do antecessor por prazo remanescente de até dois anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra é mandato de cinco anos, sem recondução. A exceção alcança quem entrou em vaga aberta no meio do mandato de outro. Se o tempo que faltava era de dois anos ou menos, a recondução é possível.",
-  "pegadinha": "Tratar a vedação como absoluta.",
-  "conhecimento": "Mandato de 5 anos, sem recondução, salvo quem completou prazo de até 2 anos (Lei 9.986/2000).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-02",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "consulta e audiência",
-  "dificuldade": 5,
-  "raciocinio": "Associar o “deve” à consulta e o “pode” à audiência.",
-  "enunciado": "Antes de decidir sobre minuta de ato normativo de interesse geral, a agência reguladora federal deve realizar audiência pública, sendo a consulta pública medida facultativa, a juízo do colegiado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei faz o contrário. A consulta pública, em que se recebem contribuições por escrito, é obrigatória para a minuta. A audiência pública é reunião que a agência pode convocar, quando a matéria for relevante.",
-  "pegadinha": "Os dois instrumentos existem, mas foram invertidos.",
-  "conhecimento": "Minuta de ato normativo: consulta obrigatória e audiência facultativa (Lei 13.848/2019).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-03",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "limite do poder normativo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a norma detalha ou se cria algo sem apoio na lei.",
-  "enunciado": "A agência reguladora pode detalhar, em norma técnica, obrigações do setor regulado dentro dos parâmetros fixados em lei, mas não criar, sem base legal, infração administrativa e sanção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei delega à agência o poder de editar normas técnicas. Esse poder tem limites: é preciso haver parâmetro prévio em lei. Punição sem previsão legal ofende o princípio da legalidade.",
-  "pegadinha": "Achar que a autonomia técnica substitui a lei.",
-  "conhecimento": "Poder normativo da agência: técnico e dentro da lei; sanção precisa de base legal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-04",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "ato de qualificação",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a entidade está nascendo ou só recebendo um título.",
-  "enunciado": "Aprovados o plano estratégico de reestruturação e o contrato de gestão, a autarquia federal só adquire a qualificação de agência executiva com a edição de lei específica de iniciativa do Presidente da República.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os dois requisitos estão certos. O ato que confere a qualificação, porém, é decreto do Presidente da República, e não lei. A lei específica serve para criar a autarquia, que já existe.",
-  "pegadinha": "Levar a exigência de lei, própria da criação, para a qualificação.",
-  "conhecimento": "Agência executiva: plano + contrato de gestão + decreto presidencial (Lei 9.649/1998, art. 51).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-05",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "duas condições na mesma entidade",
-  "dificuldade": 5,
-  "raciocinio": "Ver se cada termo fala da função ou do título.",
-  "enunciado": "A condição de agência reguladora não impede a entidade de ser qualificada também como agência executiva, pois a primeira diz respeito à função de regular e a segunda é título ligado à melhoria da gestão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A agência reguladora é uma autarquia de regime especial. A agência executiva é uma qualificação que autarquias e fundações podem receber. Como são planos diferentes, uma mesma entidade pode reunir as duas condições.",
-  "pegadinha": "Tratar os dois conceitos como categorias que se excluem.",
-  "conhecimento": "Reguladora: tipo de atuação. Executiva: qualificação por desempenho. Podem coexistir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-06",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "perda do mandato",
-  "dificuldade": 5,
-  "raciocinio": "Desconfiar do “só” e completar a lista.",
-  "enunciado": "O dirigente de agência reguladora federal só perde o mandato por renúncia ou por condenação judicial transitada em julgado, garantia que o protege de decisões tomadas na esfera administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Faltam duas hipóteses. O mandato também se perde por condenação em processo administrativo disciplinar e por violação das proibições legais do cargo. Logo, uma decisão administrativa pode, sim, levar à perda.",
-  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas a lista está incompleta.",
-  "conhecimento": "Perda do mandato: renúncia, sentença definitiva, processo disciplinar e violação de vedação legal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-07",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "revisão pelo ministério",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a situação é a regra ou a exceção.",
-  "enunciado": "Em regra, a decisão da agência reguladora é definitiva na esfera administrativa, admitindo-se, de forma excepcional, recurso hierárquico impróprio quando ela ultrapassa os limites de sua competência legal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A agência não é subordinada ao ministério. Por isso suas decisões não são revistas por ele no dia a dia. O entendimento da advocacia pública federal admite a revisão em casos excepcionais, como o excesso de competência.",
-  "pegadinha": "Ler a autonomia como impossibilidade total de revisão.",
-  "conhecimento": "Recurso hierárquico impróprio contra agência: só em casos excepcionais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-08",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "parlamentar licenciado",
-  "dificuldade": 5,
-  "raciocinio": "Procurar se a lei tratou dos licenciados.",
-  "enunciado": "É vedada a indicação de titular de mandato legislativo para a diretoria de agência reguladora federal, impedimento que cessa se ele se licenciar do mandato antes de ser indicado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei proíbe a indicação de quem exerce mandato no Legislativo, de ministros, de secretários e de dirigentes de partido, ainda que licenciados. A licença não resolve o impedimento. O objetivo é afastar a influência política.",
-  "pegadinha": "A licença costuma resolver impedimentos, mas aqui a lei disse o contrário.",
-  "conhecimento": "Vedação a parlamentar e dirigente de partido vale mesmo com licença (Lei 9.986/2000, art. 8º-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-09",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "processo sancionador público",
-  "dificuldade": 5,
-  "raciocinio": "Partir da publicidade como regra.",
-  "enunciado": "O processo sancionador aberto por agência reguladora contra concessionária é público, em regra, antes mesmo da decisão final, ressalvadas as hipóteses legais de sigilo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF afastou a ideia de que esses processos corram em sigilo até o fim. A publicidade é a regra na administração. O sigilo só cabe quando a lei o prevê, como para proteger dado empresarial.",
-  "pegadinha": "Achar que o processo só se torna público depois da punição.",
-  "conhecimento": "Processo sancionador das agências: público em todas as fases, salvo sigilo legal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-10",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "dispensa em dobro",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quem a lei cita.",
-  "enunciado": "O dobro do limite de valor para a dispensa de licitação aplica-se às agências reguladoras, em razão do regime especial, e às autarquias e fundações qualificadas como agências executivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 14.133/2021 dá esse benefício às agências executivas e aos consórcios públicos. As agências reguladoras não estão na regra. O regime especial delas trata de autonomia e mandato, e não de licitação.",
-  "pegadinha": "Confundir agência reguladora com agência executiva.",
-  "conhecimento": "Limite em dobro: agência executiva e consórcio público, e não agência reguladora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-11",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "ajustamento de conduta",
-  "dificuldade": 5,
-  "raciocinio": "Delimitar a quais fatos a suspensão se refere.",
-  "enunciado": "Firmado termo de ajustamento de conduta entre a agência reguladora e a empresa regulada, fica suspensa, enquanto ele vigorar, a aplicação de sanção administrativa pelos fatos que lhe deram causa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 13.848/2019 autoriza as agências a celebrar esse termo. Durante a vigência, a agência não aplica sanção pelos mesmos fatos. A suspensão não alcança fatos novos nem sanções de outros órgãos.",
-  "pegadinha": "Achar que o termo apaga a infração ou vale para qualquer fato.",
-  "conhecimento": "Termo de ajustamento com a agência: suspende as sanções dela pelos mesmos fatos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-12",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Agências reguladoras e executivas",
-  "subassunto": "base constitucional",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que são apenas dois.",
-  "enunciado": "A Constituição Federal prevê de forma expressa a existência de órgão regulador para os setores de telecomunicações, de petróleo e de energia elétrica, razão pela qual essas agências não podem ser extintas por lei ordinária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Constituição cita o órgão regulador só para telecomunicações e petróleo. A agência de energia elétrica tem base apenas na lei que a criou. O item acrescentou um setor à lista constitucional.",
-  "pegadinha": "Dois setores estão corretos, e o terceiro foi acrescentado.",
-  "conhecimento": "Órgão regulador na Constituição: telecomunicações (art. 21, XI) e petróleo (art. 177, § 2º, III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-13",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Autarquias e fundações",
-  "subassunto": "imóvel alugado de autarquia",
-  "dificuldade": 5,
-  "raciocinio": "Ver para onde vai o valor do aluguel.",
-  "enunciado": "O imóvel de autarquia alugado a particular conserva a imunidade ao imposto predial, desde que o valor do aluguel seja aplicado nas finalidades da entidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A imunidade protege o patrimônio ligado às finalidades da autarquia. O STF a estende ao imóvel alugado, se a renda for usada nessas finalidades. O que importa é o destino do dinheiro, e não quem ocupa o imóvel.",
-  "pegadinha": "Achar que o uso por particular afasta sozinho a imunidade.",
-  "conhecimento": "Imóvel alugado mantém a imunidade se o aluguel for aplicado nos fins da entidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-14",
-  "materia": "adm-a",
-  "aula": "adm-a-03",
-  "topico": "Autarquias e fundações",
-  "subassunto": "dívidas dos conselhos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a prerrogativa foi afastada pelo STF.",
-  "enunciado": "Por terem natureza de autarquia, os conselhos de fiscalização profissional submetem-se ao controle do TCU e pagam suas dívidas judiciais pelo regime de precatórios.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O controle pelo TCU está certo. Mas o STF decidiu que os conselhos não pagam suas dívidas por precatório. Eles têm receita própria e não estão no orçamento público, por isso a execução é comum.",
-  "pegadinha": "Aplicar aos conselhos todas as prerrogativas das demais autarquias.",
-  "conhecimento": "Conselhos profissionais: autarquias fiscalizadas pelo TCU, mas sem precatório (RE 938.837).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-15",
-  "materia": "adm-a",
-  "aula": "adm-a-06",
-  "topico": "Elementos e vícios do ato administrativo",
-  "subassunto": "remoção como punição",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar qual foi o objetivo real da autoridade.",
-  "enunciado": "A remoção de servidor usada para puni-lo é nula por desvio de finalidade, ainda que a autoridade seja competente e haja carência de pessoal na unidade de destino.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A remoção serve para organizar o serviço, e não para castigar. Usá-la como punição desvia o ato do fim previsto em lei. A competência da autoridade e a falta de pessoal no destino não corrigem esse vício.",
-  "pegadinha": "A carência de pessoal parece justificar o ato.",
-  "conhecimento": "Desvio de finalidade: autoridade competente, mas com fim diferente do previsto em lei.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-01-2-16",
-  "materia": "adm-a",
-  "aula": "adm-a-06",
-  "topico": "Elementos e vícios do ato administrativo",
-  "subassunto": "autoria do ato delegado",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem praticou o ato.",
-  "enunciado": "No processo administrativo federal, a decisão adotada por delegação considera-se editada pelo delegante, pois a delegação não lhe retira a titularidade da competência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A delegação não transfere a titularidade, e isso está certo. Mas a decisão se considera editada pelo delegado, que foi quem decidiu. Ele deve mencionar essa condição no ato e responde pelo que assinou.",
-  "pegadinha": "A justificativa é verdadeira, mas não leva à conclusão do item.",
-  "conhecimento": "Ato por delegação: considera-se editado pelo delegado (Lei 9.784/1999, art. 14, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-01",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "motivos determinantes na exoneração",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a autoridade declarou um motivo.",
-  "enunciado": "Na exoneração de ocupante de cargo em comissão, a autoridade fez constar do ato motivo que depois se revelou falso. Nessa situação, o ato pode ser invalidado, embora a exoneração de cargo em comissão dispense motivação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A exoneração de cargo em comissão é livre e não precisa de motivo. Mas, se a autoridade decide declarar um motivo, fica presa a ele. Motivo falso torna o ato inválido, pela teoria dos motivos determinantes.",
-  "pegadinha": "A livre exoneração faz pensar que nada pode anulá-la.",
-  "conhecimento": "Motivo declarado vincula o ato, mesmo quando a motivação era dispensável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-02",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "destituição de cargo em comissão",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o ato é punição.",
-  "enunciado": "O ocupante exclusivamente de cargo em comissão que pratica infração punível com demissão pode ser destituído a qualquer tempo, sem processo disciplinar, pois a livre exoneração do comissionado dispensa contraditório e ampla defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A exoneração é livre e não é punição. A destituição de cargo em comissão é penalidade, equivalente à demissão. Por isso exige processo disciplinar com contraditório e ampla defesa.",
-  "pegadinha": "O item mistura exoneração e destituição.",
-  "conhecimento": "Exoneração: livre, sem punição. Destituição: penalidade, exige processo disciplinar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-03",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "gestante comissionada",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a proteção não depende de aviso.",
-  "enunciado": "Servidora ocupante exclusivamente de cargo em comissão, exonerada no terceiro mês de gestação sem ter comunicado a gravidez à Administração, tem direito à indenização correspondente ao que receberia até cinco meses após o parto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A gestante tem estabilidade provisória em qualquer regime, inclusive em cargo em comissão. A proteção vai da confirmação da gravidez até cinco meses após o parto e não depende de aviso prévio. Exonerada sem justa causa, recebe a indenização desse período.",
-  "pegadinha": "A falta de comunicação parece afastar o direito.",
-  "conhecimento": "Gestante comissionada ou temporária: estabilidade provisória e indenização se exonerada (STF, Tema 542).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-04",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "função de confiança × cargo em comissão",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há outro cargo ou só atribuições a mais.",
-  "enunciado": "O servidor efetivo designado para exercer função de confiança de coordenação deixa de exercer as atribuições de seu cargo de origem enquanto durar a designação, tal como ocorre com o servidor nomeado para cargo em comissão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A função de confiança é só um conjunto de atribuições somado ao cargo efetivo. O servidor continua no cargo dele e ganha a função extra. Quem deixa o cargo de origem enquanto ocupa outro é o nomeado para cargo em comissão.",
-  "pegadinha": "A comparação do fim parece reforçar a ideia, mas é o erro.",
-  "conhecimento": "Função de confiança: soma atribuições ao cargo efetivo. Cargo em comissão: o servidor passa a ocupar outro cargo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-05",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "atribuições em regulamento",
-  "dificuldade": 5,
-  "raciocinio": "Ver onde as atribuições foram definidas.",
-  "enunciado": "Lei que cria cargos em comissão de assessoramento pode deixar a descrição das atribuições para regulamento do Poder Executivo, desde que haja relação de confiança entre quem nomeia e o nomeado e número de cargos proporcional ao de efetivos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, as atribuições do cargo em comissão devem estar descritas de forma clara e objetiva na própria lei que o cria. Não podem ficar para regulamento ou resolução. Os outros requisitos citados também são exigidos.",
-  "pegadinha": "Os requisitos listados no fim são verdadeiros e escondem o erro.",
-  "conhecimento": "Cargo em comissão: atribuições descritas na própria lei de criação (STF, Tema 1.010).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-06",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "proporcionalidade",
-  "dificuldade": 5,
-  "raciocinio": "Conferir todos os requisitos, um por um.",
-  "enunciado": "É inconstitucional a lei que cria cargos em comissão de assessoramento em número desproporcional ao de servidores efetivos do ente, ainda que as atribuições estejam descritas de forma clara e objetiva na lei de criação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os requisitos do STF são cumulativos. Além de atribuições de direção, chefia ou assessoramento descritas na lei, o número de cargos em comissão tem de ser proporcional à necessidade e ao número de efetivos. Faltando um requisito, a lei é inválida.",
-  "pegadinha": "O cumprimento de um requisito faz pensar que basta.",
-  "conhecimento": "Requisitos cumulativos: função de comando, confiança, proporcionalidade e atribuições na lei (STF, Tema 1.010).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-07",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "eleição para diretor de escola",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar quem escolhe o ocupante de cargo em comissão.",
-  "enunciado": "Lei pode prever a escolha, por eleição direta da comunidade escolar, do diretor de escola pública ocupante de cargo em comissão, pois a eleição reforça a impessoalidade e a gestão democrática do ensino.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O cargo em comissão é de livre nomeação pela autoridade. A lei não pode criar outra forma de escolha, como a eleição direta, para cargo comissionado. O STF declarou inconstitucional esse tipo de norma.",
-  "pegadinha": "A justificativa democrática parece forte.",
-  "conhecimento": "Cargo em comissão: livre nomeação; eleição direta é inconstitucional (STF, ADI 2.997).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-08",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "regime disciplinar do comissionado",
-  "dificuldade": 5,
-  "raciocinio": "Separar estabilidade de regime jurídico.",
-  "enunciado": "O ocupante exclusivamente de cargo em comissão submete-se ao estatuto dos servidores efetivos e, por isso, está sujeito às penalidades disciplinares nele previstas, embora não adquira estabilidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O comissionado é servidor estatutário, regido pelo mesmo estatuto dos efetivos. Responde a processo disciplinar e pode ser punido. O que ele não tem é estabilidade, já que a exoneração é livre.",
-  "pegadinha": "A falta de estabilidade faz pensar que ele está fora do estatuto.",
-  "conhecimento": "Comissionado: estatutário, sujeito a punições, sem estabilidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-09",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "serviços permanentes",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se a necessidade é passageira.",
-  "enunciado": "Lei pode autorizar a contratação temporária para atividades ordinárias e permanentes da Administração, desde que o contrato tenha prazo predeterminado e a seleção ocorra por processo seletivo simplificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A contratação temporária é exceção ao concurso e exige necessidade temporária de excepcional interesse público. É vedada para serviços ordinários permanentes e contingências normais da Administração. Prazo e seleção simplificada não suprem esse requisito.",
-  "pegadinha": "Os requisitos formais do fim parecem bastar.",
-  "conhecimento": "Temporário: necessidade temporária e excepcional; vedado para serviço ordinário permanente (STF, Tema 612).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-10",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "necessidade transitória em serviço permanente",
-  "dificuldade": 5,
-  "raciocinio": "Separar a atividade da necessidade.",
-  "enunciado": "Admite-se a contratação temporária para atividade de natureza permanente, como o atendimento de saúde, quando a necessidade em si for transitória, a exemplo do reforço das equipes durante uma epidemia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O que importa é a necessidade, e não a natureza da atividade. A saúde é serviço permanente, mas o reforço durante uma epidemia é necessidade passageira. Nesse caso a contratação temporária é válida.",
-  "pegadinha": "A palavra permanente faz pensar que a contratação é proibida.",
-  "conhecimento": "Vale a contratação temporária quando a necessidade é transitória, mesmo em atividade permanente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-11",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "competência e desvirtuamento",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a natureza do vínculo.",
-  "enunciado": "Comprovado o desvirtuamento da contratação temporária por sucessivas prorrogações, a competência para julgar a ação do contratado passa à Justiça do Trabalho, por se aproximar o vínculo de uma relação de emprego.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O temporário tem vínculo de direito público, em regime especial. Suas causas vão para a Justiça Comum, federal ou estadual. Mesmo se a contratação for desvirtuada, a Justiça do Trabalho não julga o caso.",
-  "pegadinha": "O desvirtuamento muda direitos, como 13º e férias, mas não a competência.",
-  "conhecimento": "Temporário: Justiça Comum, mesmo com desvirtuamento (STF, RE 573.202).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-12",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "parcelas dos efetivos",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há lei, contrato ou desvirtuamento.",
-  "enunciado": "Decisão judicial não pode estender ao contratado temporário adicional pago por lei aos servidores efetivos que exercem as mesmas atribuições, salvo previsão em lei ou no contrato ou desvirtuamento da contratação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O regime remuneratório do temporário é diferente do dos efetivos. O Judiciário não pode estender a ele parcelas pagas aos efetivos. As exceções são a previsão em lei ou no contrato e o desvirtuamento comprovado.",
-  "pegadinha": "A igualdade de atribuições sugere isonomia.",
-  "conhecimento": "O Judiciário não estende ao temporário parcelas dos efetivos (STF, Tema 1.344).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-13",
-  "materia": "adm-a",
-  "aula": "adm-a-11",
-  "topico": "Cargos em comissão, funções e temporários",
-  "subassunto": "quarentena para nova contratação",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o objetivo de evitar o temporário permanente.",
-  "enunciado": "É inconstitucional, por violar a isonomia, a lei que exige o intervalo de vinte e quatro meses, contados do fim do contrato, para nova admissão temporária de quem já foi contratado nessa condição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF considerou constitucional essa quarentena. Ela atende à moralidade e evita que a contratação excepcional vire rotina. A isonomia não é violada.",
-  "pegadinha": "A restrição parece discriminar quem já trabalhou.",
-  "conhecimento": "É constitucional exigir 24 meses do fim do contrato para nova admissão temporária (STF, Tema 403).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-14",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
-  "subassunto": "afastamento do cônjuge",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o servidor vai trabalhar ou ficar licenciado.",
-  "enunciado": "Servidor federal cujo cônjuge, servidor estadual, foi deslocado para outro ponto do País pode obter licença por motivo de afastamento do cônjuge com remuneração, por prazo indeterminado, por serem ambos servidores públicos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A licença para acompanhar o cônjuge é por prazo indeterminado e sem remuneração. Se o cônjuge também for servidor, a lei oferece outra saída: o exercício provisório em órgão federal, em atividade compatível. Aí o servidor trabalha e recebe.",
-  "pegadinha": "O item junta a licença com o benefício do exercício provisório.",
-  "conhecimento": "Licença do cônjuge: sem remuneração; cônjuge servidor permite exercício provisório (Lei 8.112/1990, art. 84).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-15",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
-  "subassunto": "férias parceladas",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar quando o terço é pago.",
-  "enunciado": "Servidor que dividiu as férias em duas etapas, de quinze dias em julho e quinze dias em dezembro, recebe o adicional de um terço integralmente na primeira etapa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nas férias parceladas, o adicional de um terço é pago de uma vez, na primeira etapa. Não há divisão proporcional por etapa. A remuneração das férias é paga até dois dias antes do início do período.",
-  "pegadinha": "Parece lógico dividir o terço entre as etapas.",
-  "conhecimento": "Férias parceladas: adicional de 1/3 inteiro na primeira etapa (Lei 8.112/1990, art. 78, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-16",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
-  "subassunto": "raios X",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o servidor tem regime especial de férias.",
-  "enunciado": "Servidor que opera direta e permanentemente com raios X tem direito a vinte dias consecutivos de férias por semestre de atividade, admitindo-se a acumulação de até dois períodos por necessidade do serviço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os vinte dias por semestre estão certos. Mas, para quem opera com raios X ou substâncias radioativas, a acumulação é proibida em qualquer hipótese. A regra dos dois períodos vale para as férias comuns.",
-  "pegadinha": "Aplica-se a regra geral de acumulação a um caso especial.",
-  "conhecimento": "Raios X: 20 dias por semestre, proibida a acumulação (Lei 8.112/1990, art. 79).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-17",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
-  "subassunto": "interesses particulares",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quem pode interromper.",
-  "enunciado": "A licença para tratar de interesses particulares não é concedida a servidor em estágio probatório e, uma vez concedida, pode ser interrompida a qualquer tempo, a pedido do servidor ou no interesse do serviço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa licença vai até três anos seguidos, sem remuneração, a critério da Administração. Só o efetivo que já passou do estágio probatório pode obtê-la. Ela pode ser interrompida pelo servidor ou pela Administração.",
-  "pegadinha": "A interrupção pela Administração parece injusta e faz duvidar.",
-  "conhecimento": "Interesses particulares: fora do estágio probatório, até 3 anos, interrompível (Lei 8.112/1990, art. 91).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-18",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
-  "subassunto": "prorrogação de licença",
-  "dificuldade": 5,
-  "raciocinio": "Comparar o intervalo com os 60 dias.",
-  "enunciado": "Licença por motivo de doença em pessoa da família deferida cinquenta dias após o término de outra da mesma espécie é tratada como nova licença, abrindo-se novo período de doze meses para o limite de sessenta dias remunerados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Licença da mesma espécie concedida dentro de sessenta dias do fim da anterior é considerada prorrogação. Cinquenta dias estão dentro desse prazo. Os doze meses contam do deferimento da primeira licença, e não se reiniciam.",
-  "pegadinha": "Um intervalo de quase dois meses parece separar as licenças.",
-  "conhecimento": "Licença da mesma espécie em até 60 dias do fim da outra: prorrogação (Lei 8.112/1990, art. 82).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-19",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Licenças, afastamentos e férias (Lei 8.112)",
-  "subassunto": "organismo internacional",
-  "dificuldade": 5,
-  "raciocinio": "Separar remuneração de contagem de tempo.",
-  "enunciado": "O afastamento para servir em organismo internacional ocorre com perda total da remuneração, mas o período conta como efetivo exercício e pode ser concedido durante o estágio probatório, que fica suspenso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei é clara: o servidor perde toda a remuneração. Mesmo assim, o tempo conta como efetivo exercício. É uma das hipóteses que podem ocorrer no estágio probatório, que fica suspenso enquanto dura o afastamento.",
-  "pegadinha": "Perda de remuneração costuma vir junto com tempo que não conta.",
-  "conhecimento": "Organismo internacional: sem remuneração, conta como efetivo exercício, suspende o estágio (Lei 8.112/1990, arts. 96, 102 e 20).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-20",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
-  "subassunto": "salário mínimo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o item fala do vencimento ou da remuneração.",
-  "enunciado": "Nenhum servidor pode receber vencimento básico inferior ao salário mínimo, ainda que sua remuneração total, somadas as vantagens permanentes, supere esse valor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A garantia do salário mínimo vale para a remuneração total, e não para o vencimento-base. Se a soma passa do mínimo, não há violação. Esse é o entendimento da Súmula Vinculante 16.",
-  "pegadinha": "A garantia existe, mas incide sobre o total.",
-  "conhecimento": "Salário mínimo: referência é a remuneração total (STF, Súmula Vinculante 16).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-21",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
-  "subassunto": "ajuda de custo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a mudança foi no interesse do serviço.",
-  "enunciado": "Não cabe ajuda de custo ao servidor removido a pedido nem ao que se afasta do cargo para exercer mandato eletivo, mas ela é devida a quem, não sendo servidor da União, é nomeado para cargo em comissão com mudança de domicílio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ajuda de custo cobre a instalação de quem muda de sede no interesse do serviço. A remoção a pedido e o afastamento para mandato eletivo ficam de fora. Quem não é servidor da União e é nomeado para cargo em comissão com mudança de domicílio recebe.",
-  "pegadinha": "O não servidor parece não ter direito a vantagem do estatuto.",
-  "conhecimento": "Ajuda de custo: não na remoção a pedido nem no mandato; sim ao não servidor nomeado para comissão (Lei 8.112/1990, arts. 53, 55 e 56).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-22",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
-  "subassunto": "penhora da remuneração",
-  "dificuldade": 5,
-  "raciocinio": "Contar quantas exceções a lei prevê.",
-  "enunciado": "A remuneração do servidor não pode ser objeto de arresto, sequestro ou penhora, salvo para pagamento de débito com a própria Administração ou de pensão alimentícia fixada em decisão judicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A única exceção da lei é a pensão alimentícia fixada judicialmente. O débito com a Administração é cobrado por reposição ao erário e, se for o caso, por inscrição em dívida ativa, e não por penhora da remuneração.",
-  "pegadinha": "A exceção acrescentada parece natural.",
-  "conhecimento": "Remuneração impenhorável, salvo pensão alimentícia judicial (Lei 8.112/1990, art. 48).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-1-23",
-  "materia": "adm-a",
-  "aula": "adm-a-13",
-  "topico": "Vencimento, indenizações e adicionais (Lei 8.112)",
-  "subassunto": "débito de quem sai e reposição",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o servidor continua no cargo.",
-  "enunciado": "O servidor demitido em débito com o erário dispõe de sessenta dias para quitá-lo, sob pena de inscrição em dívida ativa, ao passo que o servidor em atividade, previamente comunicado, tem trinta dias para repor o valor, podendo parcelá-lo a pedido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem sai do serviço por demissão, exoneração ou cassação tem sessenta dias para pagar. Sem pagamento, o débito vai para a dívida ativa. O servidor ativo é avisado e tem trinta dias, com parcelas de no mínimo 10% da remuneração.",
-  "pegadinha": "Os dois prazos juntos fazem pensar que foram trocados.",
-  "conhecimento": "Saída do serviço: 60 dias. Ativo: 30 dias, com parcelamento a pedido (Lei 8.112/1990, arts. 46 e 47).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-01",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "incapacidade permanente e reversão",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a incapacidade é reavaliada.",
-  "enunciado": "Servidor que permaneceu em licença para tratamento de saúde por vinte e quatro meses e, ao final, não pôde retornar ao cargo nem ser readaptado será aposentado por incapacidade permanente, podendo ser convocado a qualquer tempo para nova avaliação e, cessados os motivos, ter a reversão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Antes da aposentadoria por incapacidade, o servidor fica em licença para tratamento de saúde por até vinte e quatro meses. Se não puder voltar, é aposentado. A junta pode reavaliá-lo, e, se os motivos acabarem, ele retorna por reversão.",
-  "pegadinha": "A aposentadoria parece definitiva e sem volta.",
-  "conhecimento": "Até 24 meses de licença; depois, aposentadoria por incapacidade, sujeita a reavaliação e reversão (Lei 8.112/1990, art. 188).",
   "origem": "inedita"
  }
 ];

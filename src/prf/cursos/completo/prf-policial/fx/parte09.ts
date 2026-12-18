@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-con-05-1-16",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "parente de senador",
+  "dificuldade": 5,
+  "raciocinio": "Ver de quem o parente é parente.",
+  "enunciado": "O filho de senador em exercício é inelegível para o cargo de deputado federal na mesma unidade da federação, em razão do parentesco com o titular do mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A inelegibilidade reflexa só atinge cônjuge e parentes de chefe do Executivo (art. 14, § 7º). Parente de senador ou deputado pode concorrer normalmente.",
+  "pegadinha": "Parece lógico estender a regra ao Legislativo.",
+  "conhecimento": "Reflexa: só parentes de Presidente, Governador e Prefeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-17",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "vice e cargo do titular",
+  "dificuldade": 5,
+  "raciocinio": "Ver em que cargo seriam os mandatos seguidos.",
+  "enunciado": "O vice-prefeito reeleito que substituiu o titular por alguns dias no primeiro ano do segundo mandato pode candidatar-se a prefeito no pleito seguinte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vice, reeleito ou não, pode disputar o cargo do titular na eleição seguinte, mesmo que o tenha substituído durante o mandato. Não há terceiro mandato no mesmo cargo.",
+  "pegadinha": "A substituição parece contar como mandato de prefeito.",
+  "conhecimento": "Vice reeleito pode disputar o cargo do titular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-18",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "militar e filiação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que a Constituição prevê para o militar com mais de dez anos.",
+  "enunciado": "Por ser vedada a filiação partidária ao militar da ativa, sua candidatura exige prévia transferência para a reserva, mesmo que ele conte mais de dez anos de serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o TSE, a falta de filiação do militar é suprida pelo registro da candidatura pelo partido, autorizado por ele. Com mais de dez anos, ele é agregado e só vai para a inatividade se eleito, na diplomação.",
+  "pegadinha": "A vedação de filiação é verdadeira e leva à conclusão errada.",
+  "conhecimento": "Militar: registro pelo partido supre a filiação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-01",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "pessoa jurídica paciente",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem sofre a coação na locomoção.",
+  "enunciado": "A pessoa jurídica pode impetrar habeas corpus e também figurar como paciente, quando a coação ilegal atingir a liberdade de locomoção de seus dirigentes no exercício da gestão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pessoa jurídica pode impetrar o habeas corpus em favor de alguém. Mas paciente, quem sofre a coação na locomoção, só pode ser pessoa física. A coação contra os dirigentes faz deles os pacientes.",
+  "pegadinha": "A primeira parte está certa e esconde o erro.",
+  "conhecimento": "HC: pessoa jurídica impetra, mas nunca é paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-02",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "HC contra particular",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual liberdade está sendo atingida.",
+  "enunciado": "Cabe habeas corpus contra hospital particular que impede a saída de paciente até que a conta da internação seja paga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O habeas corpus pode ser impetrado contra autoridade e também contra particular. Reter alguém por dívida é coação ilegal à liberdade de locomoção.",
+  "pegadinha": "O MS exige autoridade, e isso confunde com o HC.",
+  "conhecimento": "HC cabe contra autoridade ou particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-03",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "pena de multa",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há risco real à locomoção.",
+  "enunciado": "Cabe habeas corpus contra decisão condenatória a pena exclusivamente de multa, pois o inadimplemento pode ser convertido em restrição da liberdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 693 do STF afasta o habeas corpus contra decisão condenatória a pena de multa ou em processo cuja única pena prevista seja a multa. A multa não pode virar prisão, então não há risco à locomoção.",
+  "pegadinha": "A ideia de conversão em prisão parece justificar o HC.",
+  "conhecimento": "Não cabe HC contra pena só de multa (Súmula 693).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-04",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "punição disciplinar militar",
+  "dificuldade": 5,
+  "raciocinio": "Separar mérito de legalidade.",
+  "enunciado": "Embora não caiba habeas corpus para discutir o mérito das punições disciplinares militares, é possível impetrá-lo para examinar a legalidade da punição, como a competência de quem a aplicou e a previsão da sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 142, § 2º, veda o HC sobre o mérito da punição disciplinar militar. O controle de legalidade continua possível: competência, rito e pena prevista em norma.",
+  "pegadinha": "A vedação do art. 142 parece absoluta.",
+  "conhecimento": "Punição militar: HC não discute mérito, mas discute legalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-05",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "sigilo em processo fiscal",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza do procedimento.",
+  "enunciado": "Contra a quebra de sigilo bancário determinada em procedimento administrativo fiscal, o remédio adequado é o habeas corpus, por haver ofensa indireta à liberdade de locomoção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cabe HC contra quebra de sigilo em procedimento criminal, porque pode levar à prisão. No procedimento administrativo, não há risco à locomoção: o remédio é o mandado de segurança.",
+  "pegadinha": "A ofensa indireta realmente admite HC, mas só no campo criminal.",
+  "conhecimento": "Quebra de sigilo: procedimento criminal = HC; administrativo = MS.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-06",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "matéria de direito",
+  "dificuldade": 5,
+  "raciocinio": "Separar dúvida sobre fatos de dúvida sobre o direito.",
+  "enunciado": "A controvérsia sobre matéria de direito não impede a concessão de mandado de segurança, desde que os fatos estejam comprovados de plano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Direito líquido e certo é o que se prova com documentos já prontos. A discussão jurídica, mesmo complexa, não afasta o MS (Súmula 625). O que impede é precisar produzir provas.",
+  "pegadinha": "Direito líquido e certo parece direito sem discussão.",
+  "conhecimento": "Controvérsia jurídica não impede MS; falta de prova pronta impede (Súmula 625).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-07",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "desistência",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a regra específica do MS.",
+  "enunciado": "Proferida a sentença de mérito no mandado de segurança, a desistência pelo impetrante passa a depender da concordância da autoridade coatora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O impetrante pode desistir do MS a qualquer tempo, mesmo após a sentença, sem concordância da outra parte. É entendimento do STF próprio do mandado de segurança.",
+  "pegadinha": "A regra do processo civil comum exige concordância e confunde.",
+  "conhecimento": "MS: desistência a qualquer tempo, sem concordância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-08",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "depositário infiel",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o efeito do tratado supralegal.",
+  "enunciado": "Embora a Constituição ainda mencione a prisão civil do depositário infiel, essa prisão é ilícita qualquer que seja a modalidade do depósito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Convenção Americana sobre Direitos Humanos, com status supralegal, paralisou as leis que regulavam essa prisão. A Súmula Vinculante 25 a declara ilícita. Hoje só a prisão do devedor de alimentos é aplicada.",
+  "pegadinha": "O texto constitucional ainda prevê a hipótese.",
+  "conhecimento": "SV 25: prisão do depositário infiel é ilícita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-09",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "audiência de custódia",
+  "dificuldade": 5,
+  "raciocinio": "Separar comunicação da prisão e apresentação ao juiz.",
+  "enunciado": "O preso em flagrante deve ser apresentado ao juiz em até vinte e quatro horas, e a falta dessa audiência pode ser questionada por habeas corpus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A audiência de custódia foi reforçada pelo STF e está no CPP. O prazo é de vinte e quatro horas. Sem ela, cabe habeas corpus.",
+  "pegadinha": "O prazo pode ser confundido com o da comunicação, que é imediata.",
+  "conhecimento": "Audiência de custódia: até 24 horas; falta dela, HC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-10",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "etilômetro",
+  "dificuldade": 5,
+  "raciocinio": "Separar dever de fazer o teste e efeito da recusa.",
+  "enunciado": "Como ninguém é obrigado a produzir prova contra si, a recusa do condutor em realizar o teste do etilômetro não pode gerar nenhuma sanção ao motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O condutor não é obrigado a soprar o etilômetro. Mas a recusa gera as sanções administrativas previstas no CTB. A garantia afasta a obrigação de fazer o teste, não as consequências administrativas da recusa.",
+  "pegadinha": "A garantia contra a autoincriminação parece afastar qualquer sanção.",
+  "conhecimento": "Recusa ao etilômetro é permitida, mas gera sanções administrativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-11",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "pessoa indicada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o texto completo do inciso LXII.",
+  "enunciado": "A Constituição exige que a prisão seja comunicada imediatamente à família do preso, sem admitir que ele indique outra pessoa para receber a comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso LXII manda comunicar a prisão à família do preso ou à pessoa por ele indicada. Se o preso não indica ninguém, não há violação.",
+  "pegadinha": "A palavra família parece ser a única opção.",
+  "conhecimento": "Comunicação: família ou pessoa indicada pelo preso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-12",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "crime inafiançável",
+  "dificuldade": 5,
+  "raciocinio": "Separar fiança de liberdade provisória.",
+  "enunciado": "O fato de o crime ser inafiançável não impede a concessão de liberdade provisória sem fiança, pois ninguém será levado à prisão ou nela mantido quando a lei admitir liberdade provisória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Inafiançável significa que não cabe fiança. Não significa que o preso deve ficar preso. A liberdade provisória sem fiança continua possível.",
+  "pegadinha": "Inafiançável parece sinônimo de prisão obrigatória.",
+  "conhecimento": "Inafiançável não impede liberdade provisória sem fiança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-13",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data, mandado de injunção e ação popular",
+  "subassunto": "vista de processo",
+  "dificuldade": 5,
+  "raciocinio": "Separar registro de dados e processo.",
+  "enunciado": "O habeas data é o remédio adequado para garantir ao servidor vista de processo administrativo disciplinar instaurado contra ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O habeas data serve para conhecer, retificar ou anotar dados da própria pessoa em registros. Vista de processo administrativo se garante por mandado de segurança.",
+  "pegadinha": "O processo é sobre o próprio servidor, o que lembra dados pessoais.",
+  "conhecimento": "Vista de processo administrativo: MS, não habeas data.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-14",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data, mandado de injunção e ação popular",
+  "subassunto": "injunção coletiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as novidades da Lei 13.300/2016.",
+  "enunciado": "A Defensoria Pública pode impetrar mandado de injunção coletivo quando a tutela for relevante para a promoção dos direitos humanos e a defesa dos necessitados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.300/2016 incluiu o Ministério Público e a Defensoria entre os legitimados ao MI coletivo. A Defensoria atua para promover direitos humanos e defender os necessitados.",
+  "pegadinha": "A Defensoria não aparece no MS coletivo, o que confunde.",
+  "conhecimento": "MI coletivo: MP, partido, sindicato, entidade de classe, associação e Defensoria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-15",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data, mandado de injunção e ação popular",
+  "subassunto": "foro na ação popular",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza da ação.",
+  "enunciado": "A ação popular proposta contra ato lesivo praticado pelo Presidente da República deve ser processada e julgada originariamente pelo STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na ação popular não há foro privilegiado. A ação contra o Presidente ou um parlamentar corre na primeira instância.",
+  "pegadinha": "O foro do Presidente em crimes comuns confunde.",
+  "conhecimento": "Ação popular: sem foro privilegiado, 1ª instância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-16",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "ordem das emendas",
+  "dificuldade": 5,
+  "raciocinio": "Separar o caput do parágrafo único.",
+  "enunciado": "Dos direitos sociais incluídos por emenda no caput do art. 6º, a moradia foi o primeiro e o transporte, o mais recente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A moradia entrou em 2000, a alimentação em 2010 e o transporte em 2015. Depois veio a renda básica familiar, mas no parágrafo único, não no caput.",
+  "pegadinha": "A renda básica parece o acréscimo mais recente do caput.",
+  "conhecimento": "Caput do art. 6º: moradia (2000), alimentação (2010), transporte (2015).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-17",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "renda básica",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o programa é permanente.",
+  "enunciado": "A pessoa em situação de vulnerabilidade social terá direito a renda básica familiar, garantida pelo poder público em programa temporário de transferência de renda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 6º fala em programa permanente de transferência de renda. As normas e os requisitos de acesso ficam para a lei, observada a responsabilidade fiscal.",
+  "pegadinha": "O público-alvo está certo e o erro fica no tipo de programa.",
+  "conhecimento": "Renda básica familiar: programa permanente (art. 6º, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-18",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "maternidade e infância",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o alcance do art. 60, § 4º, IV.",
+  "enunciado": "A proteção à maternidade e à infância, por ser direito fundamental, está protegida como cláusula pétrea contra emendas tendentes a aboli-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os direitos e garantias individuais são cláusula pétrea. O STF reconhece que a proteção à maternidade e à infância entra nessa proteção.",
+  "pegadinha": "Muitos acham que só o art. 5º é cláusula pétrea.",
+  "conhecimento": "Proteção à maternidade e à infância: cláusula pétrea.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-19",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "mínimo existencial",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual ideia limita a outra.",
+  "enunciado": "Demonstrada objetivamente a falta de recursos, o Estado pode invocar a reserva do possível para deixar de garantir o mínimo existencial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O mínimo existencial é limite à reserva do possível. O Estado só pode alegar falta de recursos depois de garantir esse mínimo de condições para uma vida digna.",
+  "pegadinha": "A prova objetiva da falta de recursos é mesmo exigida, o que confunde.",
+  "conhecimento": "A reserva do possível não afasta o mínimo existencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-20",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "obras em presídios",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a atuação excepcional do Judiciário.",
+  "enunciado": "O Judiciário pode determinar à Administração a realização de obras emergenciais em presídios para garantir a integridade física e moral dos presos, sem que a reserva do possível ou a separação dos Poderes sirvam de obstáculo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF admitiu a ordem judicial para obras emergenciais em presídios. A integridade dos presos é direito fundamental. A falta de verba e a separação dos Poderes não afastam esse dever.",
+  "pegadinha": "A separação dos Poderes parece impedir a ordem.",
+  "conhecimento": "Judiciário pode mandar fazer obras emergenciais em presídios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-21",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "medicamento experimental",
+  "dificuldade": 5,
+  "raciocinio": "Separar experimental de sem registro.",
+  "enunciado": "Comprovada a inexistência de tratamento alternativo, o Estado pode ser obrigado judicialmente a fornecer medicamento experimental ao paciente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF fixou que o Estado não é obrigado a fornecer medicamento experimental. A exceção para remédio sem registro vale para remédio já testado e com registro pedido, não para o experimental.",
+  "pegadinha": "A falta de alternativa parece abrir exceção.",
+  "conhecimento": "Medicamento experimental: não pode ser exigido do Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-22",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "ação contra a União",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o medicamento tem registro.",
+  "enunciado": "A ação judicial para obter medicamento sem registro na agência de vigilância sanitária deve ser proposta contra a União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, quando o medicamento não tem registro, a ação deve ir contra a União. O fornecimento só cabe em casos excepcionais, como a demora irrazoável da agência em analisar o pedido.",
+  "pegadinha": "A solidariedade entre os entes na saúde confunde.",
+  "conhecimento": "Medicamento sem registro: ação contra a União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-23",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "vedação ao retrocesso",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve compensação.",
+  "enunciado": "A vedação ao retrocesso social impede o legislador de reduzir o nível de proteção de um direito social já concretizado, ainda que institua alternativa ou compensação equivalente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A vedação ao retrocesso atinge a medida que anula ou aniquila o núcleo essencial do direito sem criar alternativa ou compensação. Com alternativa equivalente, a mudança pode ser válida.",
+  "pegadinha": "A ideia de proteção máxima parece proibir toda mudança.",
+  "conhecimento": "Retrocesso vedado: redução sem alternativa ou compensação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-24",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "ordem pública",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza da norma.",
+  "enunciado": "As normas que asseguram direitos sociais são de ordem pública, razão pela qual não podem ser afastadas pela vontade das partes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As normas de direitos sociais são imperativas. Um contrato não pode afastá-las. Elas protegem a parte mais fraca da relação.",
+  "pegadinha": "A autonomia da vontade parece permitir a renúncia.",
+  "conhecimento": "Normas de direitos sociais: ordem pública, imperativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-25",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "origem",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual Estado os direitos sociais exigem.",
+  "enunciado": "Os direitos sociais surgiram com a consolidação do Estado liberal, como afirmação das liberdades negativas diante do poder absoluto do monarca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As liberdades negativas são de primeira geração. Os direitos sociais nasceram da crise do Estado liberal, com a industrialização e as condições precárias de trabalho. Surgiu então o Estado Social.",
+  "pegadinha": "O item descreve a origem dos direitos de 1ª geração.",
+  "conhecimento": "Direitos sociais: crise do Estado liberal e nascimento do Estado Social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-01",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "crime anterior ao mandato",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o crime de antes da posse também é estranho à função.",
+  "enunciado": "O Presidente da República que cometeu crime antes de tomar posse não pode ser processado por ele durante o mandato, ficando suspensos tanto o processo quanto o curso da prescrição até o fim do mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Crime de antes da posse também é ato estranho à função (art. 86, § 4º). Por isso, só será processado depois do mandato. Para não haver impunidade, a prescrição fica parada nesse tempo (Inq 672).",
+  "pegadinha": "Achar que crime anterior à posse fica fora da regra do art. 86, § 4º.",
+  "conhecimento": "Ato estranho à função, inclusive anterior ao mandato: processo e prescrição suspensos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-02",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "corréus sem foro",
+  "dificuldade": 5,
+  "raciocinio": "Ver a quem a autorização da Câmara realmente protege.",
+  "enunciado": "Negada pela Câmara dos Deputados a autorização para processar o Presidente por crime comum, a suspensão alcança os corréus sem prerrogativa de foro denunciados com ele, que só poderão ser processados após o fim do mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A autorização da Câmara protege só o Presidente (e, em certos casos, o Vice e os Ministros). Os demais denunciados sem foro têm o processo desmembrado e respondem logo na primeira instância, mesmo que a Câmara negue a autorização.",
+  "pegadinha": "Estender a proteção do Presidente a quem foi denunciado junto com ele.",
+  "conhecimento": "Corréu sem foro: desmembramento e processo imediato na primeira instância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-03",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "análise prévia pelo STF",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a ordem: primeiro a Câmara, depois o STF.",
+  "enunciado": "Enquanto a Câmara dos Deputados não autoriza a instauração de processo por crime comum, o STF não pode examinar questões jurídicas da denúncia contra o Presidente, como a validade do acordo de colaboração premiada que a embasa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A autorização da Câmara vem antes de tudo. Sem ela, o STF não analisa nenhuma questão jurídica da denúncia, nem mesmo a validade de uma colaboração premiada. Só depois de autorizado é que o STF examina a acusação.",
+  "pegadinha": "Pensar que o STF pode filtrar provas antes da decisão política da Câmara.",
+  "conhecimento": "Sem autorização da Câmara, o STF não aprecia nenhuma questão da denúncia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-04",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "STF após a autorização",
+  "dificuldade": 5,
+  "raciocinio": "Ver de quem é a decisão de receber a denúncia.",
+  "enunciado": "Autorizada pela Câmara dos Deputados, por dois terços, a instauração de processo por crime comum contra o Presidente, o STF fica vinculado a essa decisão e deve receber a denúncia, restando-lhe apenas julgar o mérito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A autorização da Câmara é só um juízo político que permite o processo. O recebimento da denúncia continua sendo decisão do STF, que pode rejeitá-la. Não há vinculação.",
+  "pegadinha": "Confundir permissão para processar com obrigação de receber a denúncia.",
+  "conhecimento": "Autorizada a acusação, o STF ainda pode rejeitar a denúncia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-05",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "impedimento dos Senadores",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a natureza política do julgamento no Senado.",
+  "enunciado": "Por atuarem como juízes no processo de impeachment, os Senadores sujeitam-se às hipóteses de impedimento e suspeição previstas no Código de Processo Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No impeachment, o Senado é órgão político, e não tribunal comum. Por isso, os Senadores não se sujeitam às regras de impedimento e suspeição do Código de Processo Penal (MS 21.623).",
+  "pegadinha": "A palavra juízes leva a aplicar regras do processo penal comum.",
+  "conhecimento": "Senado julga como órgão político: sem impedimento e suspeição do CPP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-06",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "recebimento sem defesa prévia",
+  "dificuldade": 5,
+  "raciocinio": "Separar o ato de receber a denúncia da fase de defesa na comissão.",
+  "enunciado": "No impeachment, o Presidente da Câmara dos Deputados pode receber a denúncia oferecida por cidadão sem ouvir antes o Presidente da República, pois o contraditório é assegurado nas etapas seguintes do rito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF decidiu (ADPF 378) que, no recebimento da denúncia pelo Presidente da Câmara, não há direito a defesa prévia. A defesa vem depois, quando o Presidente da República é notificado na comissão especial e nas demais fases.",
+  "pegadinha": "A ideia de ampla defesa em todo momento faz parecer errado.",
+  "conhecimento": "Recebimento da denúncia na Câmara dispensa defesa prévia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-07",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "Ministro em crime autônomo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se há conexão com crime do Presidente.",
+  "enunciado": "O Ministro de Estado que pratica crime de responsabilidade não conexo com crime do Presidente da República é julgado pelo Senado Federal, após autorização de dois terços da Câmara dos Deputados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Senado e autorização da Câmara só valem para o Ministro em crime conexo com o do Presidente. No crime de responsabilidade autônomo, o Ministro é julgado pelo STF, sem autorização da Câmara (art. 102, I, c).",
+  "pegadinha": "Estender ao Ministro o rito do Presidente mesmo sem conexão.",
+  "conhecimento": "Ministro: crime conexo com o do Presidente vai ao Senado; autônomo vai ao STF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-08",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "renúncia durante o julgamento",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a inabilitação ainda pode ser aplicada.",
+  "enunciado": "A renúncia do Presidente da República apresentada quando já iniciada a sessão de julgamento no Senado não impede o prosseguimento do processo de impeachment, que pode resultar na inabilitação para funções públicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF entendeu (MS 21.689) que a renúncia feita com o julgamento já começado não paralisa o processo. Assim, o Senado pode aplicar a inabilitação por oito anos, mesmo sem cargo a perder.",
+  "pegadinha": "Supor que, sem cargo, o processo perde o objeto.",
+  "conhecimento": "Renúncia com julgamento iniciado não encerra o impeachment.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-09",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "réu na linha sucessória",
+  "dificuldade": 5,
+  "raciocinio": "Separar o cargo de presidente da Casa da função de substituto.",
+  "enunciado": "O Presidente do Senado Federal que se torna réu em ação penal no STF deve ser afastado da presidência da Casa, por integrar a linha de substituição do Presidente da República.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o STF (ADPF 402), quem é réu não pode substituir o Presidente da República. Mas isso não o impede de continuar presidindo o Senado. Ele só é pulado na linha de substituição.",
+  "pegadinha": "Achar que a restrição na substituição obriga a deixar a presidência da Casa.",
+  "conhecimento": "Réu: não substitui o Presidente, mas segue presidindo sua Casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-10",
+  "materia": "con",
+  "aula": "con-10",
+  "topico": "Responsabilidade do Presidente",
+  "subassunto": "controle judicial do impeachment",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir mérito político de aspectos formais.",
+  "enunciado": "Ao Poder Judiciário é vedado rever o mérito da condenação imposta pelo Senado ao Presidente da República no impeachment, embora lhe caiba controlar a observância do devido processo legal e da ampla defesa no rito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O juízo do Senado sobre a culpa é político e não pode ser revisto pelo Judiciário. Mas o Judiciário pode conferir se o rito respeitou as garantias formais, como contraditório, ampla defesa e fundamentação.",
+  "pegadinha": "Pensar que o impeachment é totalmente imune ao controle judicial.",
+  "conhecimento": "Judiciário não revê o mérito do impeachment, só a regularidade do rito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-11",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "estágio probatório e promoção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o requisito extra da primeira promoção.",
+  "enunciado": "Policial rodoviário federal no último padrão da Terceira Classe, com doze meses no padrão, avaliação satisfatória e capacitação concluída, ainda não pode ser promovido à Segunda Classe se seu estágio probatório não tiver sido homologado pelo órgão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Decreto 8.282/2014 (art. 4º, § 2º) traz uma exigência a mais só para a promoção à Segunda Classe: o estágio probatório homologado pela PRF. Sem isso, os demais requisitos não bastam.",
+  "pegadinha": "Achar que interstício, avaliação e capacitação bastam para toda promoção.",
+  "conhecimento": "Promoção à Segunda Classe exige também o estágio probatório homologado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-12",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "metas de progressão e promoção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que mudar de classe exige mais que mudar de padrão.",
+  "enunciado": "Para fins de progressão e de promoção na carreira de Policial Rodoviário Federal, considera-se satisfatória a avaliação de desempenho que alcance o mesmo patamar mínimo de oitenta por cento das metas fixadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os patamares são diferentes. Na progressão, basta alcançar setenta por cento das metas. Na promoção, exige-se oitenta por cento (Decreto 8.282/2014, art. 4º, § 3º).",
+  "pegadinha": "Igualar os dois patamares no valor mais alto.",
+  "conhecimento": "Progressão: 70% das metas. Promoção: 80%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-13",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "interstício e afastamento",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o tempo anterior ao afastamento se perde ou não.",
+  "enunciado": "No afastamento sem remuneração, a contagem do interstício para progressão do policial rodoviário federal é interrompida, reiniciando-se do zero a partir do retorno à atividade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A contagem fica suspensa, e não interrompida. No retorno, ela é retomada de onde parou, e o tempo anterior ao afastamento é aproveitado (Decreto 8.282/2014, art. 5º, parágrafo único).",
+  "pegadinha": "Trocar suspensão por interrupção, que zeraria o tempo já cumprido.",
+  "conhecimento": "Afastamento sem remuneração suspende o interstício; a contagem é retomada no retorno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-14",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "recurso da avaliação",
+  "dificuldade": 5,
+  "raciocinio": "Seguir o caminho: reconsideração na chefia, depois recurso ao superior.",
+  "enunciado": "Indeferido pela chefia imediata o pedido de reconsideração do resultado da avaliação de desempenho, o policial rodoviário federal pode recorrer, em dez dias, à autoridade hierarquicamente superior a essa chefia, que julga o recurso em última instância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O policial pede reconsideração em dez dias, e a chefia imediata decide. Se ela negar no todo ou em parte, cabe recurso em dez dias ao superior dessa chefia, que decide em última instância (Decreto 8.282/2014, art. 9º, § 4º).",
+  "pegadinha": "Imaginar recurso a várias instâncias ou prazo diferente.",
+  "conhecimento": "Recurso em dez dias ao superior da chefia imediata, em última instância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-15",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "primeira lotação e remoção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as três vias de remoção da lei.",
+  "enunciado": "Pela lei da carreira, o policial rodoviário federal permanece preferencialmente por três anos na primeira lotação, em atividade operacional, e sua remoção nesse período depende de concurso de remoção, não se admitindo permuta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.654/1998 (art. 3º, § 4º) condiciona a remoção a concurso de remoção, permuta ou interesse da administração. A permuta, portanto, é admitida.",
+  "pegadinha": "Restringir a remoção a uma só das três formas previstas.",
+  "conhecimento": "Remoção: concurso de remoção, permuta ou interesse da administração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-16",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "cargos em comissão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei fala em preferência, não em exclusividade.",
+  "enunciado": "Os cargos em comissão e as funções de confiança da PRF são preenchidos preferencialmente por integrantes da carreira com comportamento exemplar e posicionados nas classes finais, ressalvados os casos de interesse da administração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 9.654/1998 (art. 8º) dá preferência a policiais da carreira, de comportamento exemplar e nas classes finais. A regra não é absoluta: há ressalva para o interesse da administração.",
+  "pegadinha": "A palavra preferencialmente e a ressalva fazem o item parecer frouxo demais.",
+  "conhecimento": "Preferência a servidor da carreira, exemplar e das classes finais, salvo interesse da administração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-17",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "escolta de autoridades",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as condições ligadas a essa competência.",
+  "enunciado": "Compete à PRF executar escoltas nos deslocamentos do Presidente da República, de Ministros de Estado e de Chefes de Estado estrangeiros, em caráter permanente e independentemente de coordenação de outro órgão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto 1.655/1995 (art. 1º, VIII) prevê essas escoltas quando necessário e sob a coordenação do órgão competente. Não é atuação permanente nem isolada da PRF.",
+  "pegadinha": "O início correto do item esconde o erro no fim.",
+  "conhecimento": "Escolta de autoridades: quando necessário e sob coordenação do órgão competente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-18",
+  "materia": "con",
+  "aula": "con-11",
+  "topico": "Carreira e leis da PRF",
+  "subassunto": "multas e serviços",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a competência é aplicar e arrecadar.",
+  "enunciado": "Além de aplicar as multas de trânsito nas rodovias federais, compete à PRF arrecadar os valores dos serviços de estadia e remoção de veículos, objetos e animais e de escolta de veículos de cargas excepcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Decreto 1.655/1995 (art. 1º, III) manda a PRF aplicar e arrecadar as multas e também os valores de estadia, remoção e escolta de cargas excepcionais.",
+  "pegadinha": "Achar que arrecadar seria tarefa só do órgão rodoviário.",
+  "conhecimento": "PRF aplica e arrecada multas e valores de estadia, remoção e escolta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-19",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "parcelamento de contribuições",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o número exato do art. 195, § 11.",
+  "enunciado": "A Constituição veda a concessão de moratória e de parcelamento de contribuições sociais em prazo superior a cento e vinte meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite constitucional é de sessenta meses (art. 195, § 11). Acima disso, moratória e parcelamento são vedados.",
+  "pegadinha": "Prazo maior e plausível no lugar dos sessenta meses.",
+  "conhecimento": "Moratória e parcelamento: vedados acima de sessenta meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-20",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "aposentadoria especial",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o critério é a exposição ou a profissão.",
+  "enunciado": "A lei complementar que estabelecer idade e tempo de contribuição diferenciados para segurados efetivamente expostos a agentes químicos, físicos e biológicos prejudiciais à saúde não pode caracterizar o direito por categoria profissional ou ocupação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 201, § 1º, II, exige exposição efetiva aos agentes nocivos. Pertencer a uma profissão não basta, e a Constituição veda expressamente o enquadramento por categoria ou ocupação.",
+  "pegadinha": "A prática antiga de enquadrar por profissão faz parecer errado.",
+  "conhecimento": "Aposentadoria especial: exposição efetiva, nunca enquadramento por profissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-21",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "piso de benefícios",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o benefício substitui o salário.",
+  "enunciado": "Por força da Constituição, nenhum benefício do regime geral pode ter valor mensal inferior ao salário mínimo, regra que alcança o salário-família e o auxílio-acidente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O piso de um salário mínimo vale só para benefício que substitui o salário de contribuição ou o rendimento do trabalho (art. 201, § 2º). Salário-família e auxílio-acidente não substituem a renda e podem ser menores.",
+  "pegadinha": "Generalizar o piso para todo benefício previdenciário.",
+  "conhecimento": "Piso do salário mínimo: só para benefício que substitui a renda do trabalho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-22",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "medicamento sem registro",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar regra, exceção e quem responde.",
+  "enunciado": "Em regra, decisão judicial não pode obrigar o Estado a fornecer medicamento sem registro na agência sanitária federal, mas, havendo demora irrazoável na análise do registro e preenchidos outros requisitos, a concessão é possível, em ação proposta contra a União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF (Tema 500) fixou a regra: sem registro, em regra não há fornecimento judicial. A exceção é a demora irrazoável da agência, somada a outros requisitos. Nesses casos, a ação vai contra a União.",
+  "pegadinha": "Achar que qualquer ente pode ser réu nesse tipo de ação.",
+  "conhecimento": "Sem registro, em regra não; exceção por demora irrazoável, com ação contra a União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-23",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "percentuais mínimos em saúde",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual ente tem o mínimo fixado na própria Constituição.",
+  "enunciado": "A Constituição fixa diretamente os percentuais mínimos de aplicação em ações e serviços públicos de saúde de todos os entes federativos, reservando à lei complementar apenas os critérios de rateio dos recursos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só o mínimo da União está no texto: 15% da receita corrente líquida (art. 198, § 2º, I). Os percentuais de Estados, ente distrital e Municípios são fixados por lei complementar, que também trata do rateio (art. 198, § 3º).",
+  "pegadinha": "Supor que todos os percentuais estão no texto constitucional.",
+  "conhecimento": "Só o mínimo da União está na Constituição; os demais, em lei complementar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-24",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "decadência e benefício",
+  "dificuldade": 5,
+  "raciocinio": "Separar o direito ao benefício do cálculo do benefício.",
+  "enunciado": "Indeferido o benefício previdenciário, o segurado pode voltar a pleiteá-lo a qualquer tempo, pois não há decadência do direito ao benefício, embora haja prazo decadencial para revisar o valor de benefício já concedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, o núcleo do direito à previdência não se perde com o tempo. Por isso, não há decadência para pedir o benefício negado. A decadência só atinge a revisão do ato de concessão, como o valor.",
+  "pegadinha": "Aplicar o mesmo prazo ao pedido do benefício e à revisão do valor.",
+  "conhecimento": "Sem decadência para obter o benefício; com decadência para revisar o concedido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-25",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "redutor do magistério",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais níveis de ensino a regra alcança.",
+  "enunciado": "O redutor de cinco anos na idade mínima de aposentadoria do regime geral beneficia quem comprove tempo de efetivo exercício do magistério na educação infantil, no ensino fundamental, no médio ou no superior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A redução vale só para o magistério na educação infantil e no ensino fundamental e médio (art. 201, § 8º). O ensino superior ficou de fora.",
+  "pegadinha": "Incluir o ensino superior no fim da lista.",
+  "conhecimento": "Redutor de cinco anos: só educação infantil, ensino fundamental e médio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-07-1-26",
+  "materia": "con",
+  "aula": "con-12",
+  "topico": "Seguridade social: saúde, previdência e assistência",
+  "subassunto": "estrangeiro e assistência",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a tese do STF baseada na igualdade.",
+  "enunciado": "Segundo o STF, o estrangeiro residente no País que comprove ser pessoa com deficiência sem meios de prover a própria manutenção nem de tê-la provida pela família faz jus ao benefício assistencial de um salário mínimo mensal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF (RE 587.970) estendeu o benefício do art. 203, V, ao estrangeiro residente que cumpra os requisitos, pela igualdade do art. 5º. É benefício da assistência e não exige contribuição.",
+  "pegadinha": "Supor que o benefício é exclusivo de nacionais.",
+  "conhecimento": "Estrangeiro residente que cumpre os requisitos tem direito ao benefício assistencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-01",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "História e dimensões dos direitos humanos",
+  "subassunto": "estrutura dos direitos",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar: a pessoa exige algo do Estado (poder) ou impede que ele entre (imunidade)?",
+  "enunciado": "O direito do preso de exigir a assistência de advogado é classificado como direito-imunidade, ao passo que a garantia de só ser preso em flagrante ou por ordem escrita e fundamentada do juiz é direito-poder.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As figuras estão trocadas. Exigir a assistência de advogado é direito-poder: a pessoa pode exigir que o Estado se sujeite para o direito ser observado. Só ser preso em flagrante ou por ordem judicial é direito-imunidade: impede que o Estado interfira na liberdade.",
+  "pegadinha": "Inverter os dois exemplos clássicos da estrutura dos direitos.",
+  "conhecimento": "Direito-poder: exigir a sujeição do Estado (advogado ao preso). Direito-imunidade: impedir a interferência (prisão só em flagrante ou por ordem do juiz).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-02",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "crime racial por funcionário público",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem praticou (funcionário público) e em que situação (exercício ou pretexto da função).",
+  "enunciado": "Policial que, durante fiscalização, ofende o motorista abordado por causa da cor da pele dele responde por injúria racial com pena aumentada de 1/3 até a metade, aumento que alcança também quem age a pretexto de exercer a função.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 7.716 (art. 20-B) aumenta de 1/3 até a metade as penas da injúria racial (art. 2º-A) e do art. 20 quando o autor é funcionário público no exercício das funções ou a pretexto de exercê-las. A abordagem policial é exercício da função.",
+  "pegadinha": "Achar que o aumento só vale para quem está formalmente de serviço, e não para quem age a pretexto da função.",
+  "conhecimento": "Art. 20-B: funcionário público, no exercício ou a pretexto da função, nos arts. 2º-A e 20: + 1/3 até a metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-03",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "perda do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar: efeito da condenação na Lei 7.716 só vale se o juiz motivar.",
+  "enunciado": "Condenado em definitivo por crime da Lei 7.716 praticado no serviço, o servidor perde o cargo como efeito automático da sentença, dispensada fundamentação específica do juiz sobre essa consequência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A perda do cargo é efeito da condenação (art. 16), mas não é automática. O art. 18 exige que o juiz a declare de forma motivada na sentença. Sem essa motivação expressa, o servidor condenado não perde o cargo.",
+  "pegadinha": "Tratar a perda do cargo como consequência automática da condenação por racismo.",
+  "conhecimento": "Perda do cargo e suspensão do estabelecimento (até 3 meses): efeitos não automáticos, declarados com motivação na sentença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-04",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "injúria religiosa × injúria racial",
+  "dificuldade": 5,
+  "raciocinio": "Separar o motivo da ofensa: racial (lei especial) ou religioso (Código Penal).",
+  "enunciado": "Quem ofende a dignidade de alguém só por causa da religião da vítima, sem referência a raça, cor, etnia ou procedência nacional, comete a injúria qualificada do Código Penal, punida com reclusão de 1 a 3 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois da Lei 14.532/2023, a injúria por raça, cor, etnia ou procedência nacional foi para a Lei 7.716 (art. 2º-A, 2 a 5 anos). No Código Penal (art. 140, § 3º) ficou a injúria com elementos de religião, idade avançada ou deficiência, com reclusão de 1 a 3 anos.",
+  "pegadinha": "Pôr a injúria religiosa na lei especial só porque o art. 20 da Lei 7.716 cita religião.",
+  "conhecimento": "Raça, cor, etnia ou procedência nacional: art. 2º-A da Lei 7.716. Religião, idoso ou deficiência: art. 140, § 3º, do CP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-05",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "injúria racial em concurso",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar: concurso de pessoas tem aumento fixo; recreação tem faixa.",
+  "enunciado": "A injúria racial cometida por três pessoas em conjunto tem a pena aumentada de 1/3 até a metade, o mesmo patamar aplicado quando a ofensa ocorre em contexto de descontração, diversão ou recreação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os patamares são diferentes. No concurso de duas ou mais pessoas, a pena da injúria racial é aumentada de metade (art. 2º-A, parágrafo único). O aumento de 1/3 até a metade é o do racismo recreativo (art. 20-A).",
+  "pegadinha": "Igualar o aumento fixo do concurso de pessoas à fração variável do racismo recreativo.",
+  "conhecimento": "Concurso de 2 ou mais pessoas na injúria racial: + metade. Contexto recreativo: + 1/3 até a metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-06",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "medidas antes do inquérito",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem decide (juiz), quem é ouvido (MP) e quando (até antes do inquérito).",
+  "enunciado": "Praticado o crime do art. 20 da Lei 7.716 por meio de rede social, o juiz pode, ouvido o Ministério Público, determinar a interdição das páginas com a mensagem ainda antes do inquérito policial, sob pena de desobediência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No caso do § 2º do art. 20 (meios de comunicação e redes sociais), o § 3º permite ao juiz, ouvido o MP ou a pedido dele, mesmo antes do inquérito: recolher o material, fazer cessar transmissões e interditar páginas na internet.",
+  "pegadinha": "Exigir inquérito já instaurado ou permitir que a autoridade policial decrete a interdição sozinha.",
+  "conhecimento": "Art. 20, § 3º: medidas pelo juiz, ouvido o MP, até antes do inquérito, sob pena de desobediência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-07",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "racismo em evento esportivo",
+  "dificuldade": 5,
+  "raciocinio": "Guardar o par: pena até 5 anos, proibição por 3 anos.",
+  "enunciado": "Racismo praticado em estádio durante partida aberta ao público sujeita o autor a reclusão de 2 a 5 anos e à proibição de frequentar locais destinados a práticas esportivas pelo prazo de cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pena de 2 a 5 anos está certa (art. 20, § 2º-A), mas a proibição de frequência a locais de práticas esportivas, artísticas ou culturais abertas ao público é de três anos, e não de cinco.",
+  "pegadinha": "Confundir o prazo da proibição de frequência com o máximo da pena de reclusão.",
+  "conhecimento": "Art. 20, § 2º-A: atividade esportiva, religiosa, artística ou cultural aberta ao público: 2 a 5 anos + proibição de frequência por 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-08",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "acordo de não persecução penal",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o mandado de criminalização do racismo afasta o acordo.",
+  "enunciado": "Embora a pena mínima da injúria racial seja inferior a quatro anos e o fato não envolva violência ou grave ameaça, a jurisprudência do STF afasta o acordo de não persecução penal nos crimes raciais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ANPP pede pena mínima inferior a 4 anos e ausência de violência ou grave ameaça. Mesmo assim, o STF entende que o acordo não é cabível nos crimes raciais, inclusive na injúria, por serem incompatíveis com o mandado constitucional de punir o racismo.",
+  "pegadinha": "Aplicar o ANPP só porque a pena mínima e a falta de violência permitiriam.",
+  "conhecimento": "Crimes raciais, inclusive injúria racial: não cabe ANPP, ainda que presentes os requisitos objetivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-09",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "imprescritibilidade da injúria",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a injúria racial está na lei de racismo e tem o mesmo regime constitucional.",
+  "enunciado": "A injúria racial, por ofender a honra de pessoa determinada, e não uma coletividade, continua prescritível, pois a imprescritibilidade constitucional alcança apenas a prática do racismo contra grupos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF (HC 154248) firmou que a injúria racial é espécie de racismo e, por isso, é imprescritível e inafiançável (CF, art. 5º, XLII). Hoje ela está na própria Lei 7.716 (art. 2º-A), o que reforça essa natureza.",
+  "pegadinha": "Usar a distinção honra individual × coletividade para afastar a imprescritibilidade.",
+  "conhecimento": "Injúria racial = espécie de racismo: imprescritível e inafiançável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-10",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "homotransfobia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há discurso de ódio ou incitação: só aí a manifestação religiosa entra na lei.",
+  "enunciado": "Para o STF, condutas homofóbicas e transfóbicas enquadram-se nos tipos da Lei 7.716 até que surja lei específica, sem alcançar a manifestação religiosa que não configure discurso de ódio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na ADO 26 e no MI 4733, o STF reconheceu a omissão do Legislativo e enquadrou a homotransfobia nos crimes de racismo, em seu aspecto social, até lei própria. A liberdade religiosa fica preservada, desde que não haja incitação à discriminação ou ao ódio.",
+  "pegadinha": "Achar que a decisão criminalizou qualquer pregação religiosa contrária.",
+  "conhecimento": "Homotransfobia = racismo social (Lei 7.716) até lei específica; liberdade religiosa sem discurso de ódio fica protegida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-11",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "Lei Afonso Arinos",
+  "dificuldade": 5,
+  "raciocinio": "Ver o motivo da discriminação: racial (crime) ou sexo e estado civil (contravenção).",
+  "enunciado": "A recusa de emprego por motivo de cor configura hoje contravenção penal da Lei Afonso Arinos, aplicada no lugar da Lei 7.716 por ser mais específica para as relações de trabalho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Discriminação por raça ou cor é crime da Lei 7.716, que prevê pena de reclusão para quem nega emprego em empresa privada (art. 4º). A Lei 7.437/1985 (Afonso Arinos) restou só para preconceito de sexo ou estado civil.",
+  "pegadinha": "Tratar a discriminação racial no emprego como mera contravenção.",
+  "conhecimento": "Raça ou cor: crime da Lei 7.716. Lei Afonso Arinos: só sexo ou estado civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-12",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "discriminação indireta",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o efeito do critério sobre o grupo, e não a intenção de quem o criou.",
+  "enunciado": "Exigência aparentemente neutra de seleção interna que, na prática, afasta de forma desproporcional pessoas de um grupo racial configura discriminação indireta, salvo justificativa razoável e legítima à luz dos direitos humanos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Convenção Interamericana contra o Racismo define discriminação indireta: dispositivo, prática ou critério aparentemente neutro que gera desvantagem particular a um grupo, a menos que tenha objetivo ou justificativa razoável e legítima à luz dos direitos humanos.",
+  "pegadinha": "Exigir intenção de discriminar para reconhecer a discriminação indireta.",
+  "conhecimento": "Discriminação indireta: critério neutro + efeito desvantajoso para um grupo, sem justificativa razoável e legítima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-13",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "ações afirmativas",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as duas condições: não separar direitos e acabar quando atingir o objetivo.",
+  "enunciado": "Pela Convenção Interamericana contra o Racismo, as ações afirmativas não constituem discriminação racial, ainda que se perpetuem depois de alcançados os seus objetivos, por compensarem desigualdade histórica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As medidas especiais ou de ação afirmativa não são discriminação, desde que não mantenham direitos separados para grupos distintos e não se perpetuem depois de alcançados os objetivos. São, portanto, temporárias.",
+  "pegadinha": "Achar que a desigualdade histórica justifica manter a medida para sempre.",
+  "conhecimento": "Ação afirmativa: legítima, mas temporária e sem criar direitos separados para grupos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-06-1-14",
+  "materia": "dh",
+  "aula": "dh-07",
+  "topico": "Direitos humanos e segurança pública",
+  "subassunto": "Convenção Internacional sobre discriminação racial",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra mira uma nacionalidade específica: só aí há discriminação.",
+  "enunciado": "A Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial não se aplica às distinções feitas pelo Estado entre cidadãos e não cidadãos, nem afeta leis de nacionalidade que não discriminem nacionalidade específica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Convenção admite diferenciações: entre cidadãos e não cidadãos, nas regras de nacionalidade, cidadania e naturalização (desde que não discriminem uma nacionalidade em particular) e nas medidas especiais temporárias de promoção da igualdade.",
+  "pegadinha": "Achar que qualquer diferença entre nacionais e estrangeiros viola a Convenção.",
+  "conhecimento": "Fora do conceito de discriminação: cidadão × não cidadão, regras de nacionalidade neutras e medidas especiais temporárias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-01",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Direitos fundamentais da criança e do adolescente",
+  "subassunto": "trabalho educativo",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar o que prevalece na atividade: a formação ou a produção.",
+  "enunciado": "Em programa social de entidade sem fins lucrativos, o adolescente que recebe remuneração pelo trabalho ou participa da venda do que produz continua em trabalho educativo, desde que o pedagógico prevaleça sobre o produtivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 68 define trabalho educativo pela prevalência das exigências pedagógicas sobre o aspecto produtivo. O § 2º diz que a remuneração ou a participação na venda dos produtos não desfigura o caráter educativo.",
+  "pegadinha": "Achar que qualquer pagamento transforma o trabalho educativo em emprego comum.",
+  "conhecimento": "Trabalho educativo: pedagógico acima do produtivo; remuneração e venda dos produtos não o descaracterizam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-02",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "medidas aplicáveis pelo Conselho Tutelar",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a medida retira algum poder dos pais: se sim, é do juiz.",
+  "enunciado": "O Conselho Tutelar pode impor aos pais negligentes a obrigação de matricular o filho e acompanhar sua frequência escolar, mas não a perda da guarda, que é medida reservada à autoridade judiciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Conselho Tutelar aplica aos pais as medidas do art. 129, I a VII, entre elas a obrigação de matricular e acompanhar a frequência (inciso V). Perda da guarda, destituição da tutela e suspensão ou destituição do poder familiar (VIII a X) são do juiz.",
+  "pegadinha": "Dar ao Conselho Tutelar as medidas mais graves do art. 129.",
+  "conhecimento": "Conselho Tutelar: art. 129, I a VII. Juiz: perda da guarda, destituição da tutela, suspensão ou destituição do poder familiar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-03",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "punições às entidades",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar: registro só existe na não governamental; dirigente nomeado pelo poder público, na governamental.",
+  "enunciado": "A advertência é sanção aplicável tanto às entidades governamentais quanto às não governamentais que descumprem suas obrigações, mas o afastamento provisório dos dirigentes é previsto apenas para as não governamentais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A advertência vale para as duas, mas o afastamento provisório ou definitivo dos dirigentes é sanção da entidade governamental (art. 97, I). Para a não governamental, a lei prevê corte de verbas, interdição de unidades e cassação do registro.",
+  "pegadinha": "Trocar a sanção dos dirigentes de uma espécie de entidade para a outra.",
+  "conhecimento": "Governamental: afastamento de dirigentes e fechamento de unidade. Não governamental: corte de verbas e cassação do registro. Advertência: ambas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-04",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "registro e reavaliação no CMDCA",
+  "dificuldade": 5,
+  "raciocinio": "Guardar o par 4 (registro) e 2 (programas), sempre no conselho dos direitos.",
+  "enunciado": "O registro de entidade não governamental no conselho municipal dos direitos tem validade máxima de quatro anos, e os programas em execução são reavaliados pelo mesmo conselho no máximo a cada dois anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O registro tem validade máxima de 4 anos, cabendo ao conselho municipal dos direitos reavaliar sua renovação (art. 91, § 2º). Os programas em execução são reavaliados por ele, no máximo, a cada 2 anos (art. 90, § 3º).",
+  "pegadinha": "Inverter os prazos ou pôr o registro no Conselho Tutelar.",
+  "conhecimento": "Registro da entidade: até 4 anos. Reavaliação dos programas: no máximo a cada 2 anos. Ambos no CMDCA.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-05",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "linhas de ação × diretrizes",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o item é um campo de atuação ou uma estrutura de organização.",
+  "enunciado": "A criação de conselhos dos direitos da criança e do adolescente e a manutenção de fundos vinculados a eles são linhas de ação da política de atendimento, ao lado das políticas sociais básicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Políticas sociais básicas são linha de ação (art. 87, I). A criação de conselhos dos direitos (art. 88, II) e a manutenção de fundos vinculados (art. 88, IV) são diretrizes, isto é, a forma de organizar a política.",
+  "pegadinha": "Misturar no mesmo artigo itens de diretrizes e de linhas de ação.",
+  "conhecimento": "Linhas de ação (art. 87): onde atuar. Diretrizes (art. 88): como organizar, incluindo municipalização, conselhos e fundos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-06",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "impedimento do conselheiro",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a regra busca evitar parentesco entre quem atende e quem decide ou fiscaliza.",
+  "enunciado": "O impedimento que proíbe tio e sobrinho de servirem no mesmo Conselho Tutelar estende-se ao conselheiro em relação ao juiz e ao promotor da infância e juventude em exercício na mesma comarca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 140 estende o impedimento do conselheiro à autoridade judiciária e ao representante do Ministério Público com atuação na Justiça da Infância e da Juventude, em exercício na comarca, foro regional ou distrital.",
+  "pegadinha": "Achar que o impedimento fica restrito aos membros do próprio Conselho Tutelar.",
+  "conhecimento": "Impedimentos do art. 140 alcançam também o juiz e o promotor da infância da mesma comarca.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-07",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "processo de escolha do Conselho Tutelar",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Ministério Público, como fiscal da lei, não organiza o pleito.",
+  "enunciado": "O processo de escolha dos conselheiros tutelares, regulado por lei municipal, fica sob a responsabilidade do Ministério Público, cabendo ao conselho municipal dos direitos da criança fiscalizá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os papéis estão invertidos. Pelo art. 139, a escolha é realizada sob a responsabilidade do conselho municipal dos direitos da criança e do adolescente, com fiscalização do Ministério Público.",
+  "pegadinha": "Trocar quem conduz e quem fiscaliza a escolha.",
+  "conhecimento": "Escolha do Conselho Tutelar: lei municipal; organiza o CMDCA; fiscaliza o Ministério Público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-08",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas aos pais, Conselho Tutelar e atendimento",
+  "subassunto": "direitos dos conselheiros tutelares",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que os cinco direitos estão no próprio ECA, não dependem do município.",
+  "enunciado": "A lei municipal fixa a remuneração do conselheiro tutelar, mas o ECA não lhe assegura gratificação natalina nem férias anuais acrescidas de um terço, por não se tratar de servidor ocupante de cargo efetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 134 assegura ao conselheiro tutelar cobertura previdenciária, férias anuais remuneradas acrescidas de 1/3, licença-maternidade, licença-paternidade e gratificação natalina. A lei municipal ou distrital trata de local, horário e remuneração.",
+  "pegadinha": "Negar direitos trabalhistas ao conselheiro por ele não ter cargo efetivo.",
+  "conhecimento": "Conselheiro tutelar: remunerado, com previdência, férias + 1/3, licenças maternidade e paternidade e gratificação natalina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-09",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção, viagem e autorizações",
+  "subassunto": "revistas impróprias",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a proteção vale para quem faz a revista chegar ao público.",
+  "enunciado": "O dever de comercializar revistas com material impróprio para crianças em embalagem lacrada recai apenas sobre o comerciante que as expõe ao público, não alcançando distribuidores e transportadores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 78 exige embalagem lacrada, com advertência de conteúdo. O STJ entende que esse dever alcança também quem transporta e distribui as revistas, e não só o vendedor final.",
+  "pegadinha": "Limitar a responsabilidade ao ponto de venda.",
+  "conhecimento": "Embalagem lacrada do art. 78: dever de toda a cadeia, inclusive transportadores e distribuidores (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-10",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção, viagem e autorizações",
+  "subassunto": "publicações infantojuvenis",
+  "dificuldade": 5,
+  "raciocinio": "Separar: art. 78 trata de material impróprio; art. 79, de publicação feita para crianças.",
+  "enunciado": "Revista destinada ao público infantojuvenil não pode trazer anúncio de bebida alcoólica, tabaco, armas e munições, ainda que seja vendida em embalagem lacrada e com advertência de conteúdo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 79 proíbe, nas publicações destinadas ao público infantojuvenil, ilustrações, fotos, legendas, crônicas ou anúncios de bebidas, tabaco, armas e munições. A embalagem lacrada é regra do art. 78 para material impróprio, e não autoriza esses anúncios.",
+  "pegadinha": "Achar que a embalagem lacrada libera o conteúdo vedado pelo art. 79.",
+  "conhecimento": "Publicação para o público infantojuvenil: sem bebida, tabaco, armas e munições, em qualquer embalagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-11",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção, viagem e autorizações",
+  "subassunto": "rádio e televisão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os quatro adjetivos: educativa, artística, cultural e informativa.",
+  "enunciado": "No horário recomendado para o público infantojuvenil, as emissoras de rádio e televisão só podem exibir programas com finalidade educativa, artística ou cultural, vedados os de finalidade informativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 76 admite, nesse horário, programas com finalidades educativas, artísticas, culturais e informativas. A finalidade informativa está no rol permitido.",
+  "pegadinha": "Tirar a finalidade informativa do rol do art. 76.",
+  "conhecimento": "Horário infantojuvenil: programas educativos, artísticos, culturais e informativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-12",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "maioridade durante a medida",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a idade considerada é a da data do fato, com limite final de 21 anos.",
+  "enunciado": "O adolescente em liberdade assistida que completa 18 anos tem a medida extinta de pleno direito, já que a maioridade penal torna incompatível a continuidade do acompanhamento socioeducativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pela Súmula 605 do STJ, a maioridade penal não interfere na apuração do ato infracional nem na medida em curso, inclusive na liberdade assistida, enquanto a pessoa não completar 21 anos.",
+  "pegadinha": "Achar que só a internação continua depois dos 18 anos.",
+  "conhecimento": "Maioridade não extingue a medida socioeducativa: limite é 21 anos, inclusive na liberdade assistida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-01-1-13",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "medidas de proteção ao adolescente infrator",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que acolhimento e família substituta não são resposta a infração.",
+  "enunciado": "Ao adolescente autor de ato infracional, o juiz pode aplicar matrícula obrigatória em escola e inclusão em programa de tratamento a toxicômanos, mas não acolhimento institucional nem colocação em família substituta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, VII, permite aplicar ao adolescente infrator as medidas de proteção do art. 101, I a VI, como matrícula escolar (III) e tratamento a alcoólatras e toxicômanos (VI). Acolhimento institucional, acolhimento familiar e família substituta (VII a IX) ficam de fora.",
+  "pegadinha": "Achar que todas as medidas de proteção servem como resposta ao ato infracional.",
+  "conhecimento": "Ato infracional de adolescente: proteção só do art. 101, I a VI; acolhimento e família substituta ficam fora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-01",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "auto de apreensão × boletim circunstanciado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve violência ou grave ameaça à pessoa.",
+  "enunciado": "Adolescente flagrado subtraindo carga de caminhão estacionado, sem violência nem grave ameaça, pode ter o auto de apreensão substituído por boletim de ocorrência circunstanciada lavrado pela autoridade policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O auto de apreensão é obrigatório quando o ato infracional é cometido com violência ou grave ameaça à pessoa (art. 173). Nas demais hipóteses de flagrante, ele pode ser substituído por boletim de ocorrência circunstanciada (parágrafo único).",
+  "pegadinha": "Exigir auto de apreensão em todo flagrante de adolescente.",
+  "conhecimento": "Violência ou grave ameaça: auto de apreensão. Demais flagrantes: pode ser boletim de ocorrência circunstanciada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-02",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "condução do adolescente",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a vedação é absoluta e protege a dignidade e a integridade.",
+  "enunciado": "Na falta de viatura adequada, admite-se conduzir o adolescente apreendido no compartimento fechado do veículo policial, desde que o trajeto seja curto e ele fique separado de presos adultos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 178 proíbe conduzir ou transportar o adolescente a quem se atribua ato infracional em compartimento fechado de veículo policial ou em condições atentatórias à sua dignidade ou que impliquem risco à integridade. Não há exceção por trajeto curto.",
+  "pegadinha": "Criar exceção de urgência, trajeto curto ou separação de adultos.",
+  "conhecimento": "Adolescente apreendido: nunca no compartimento fechado da viatura, em nenhuma hipótese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-03",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "espera na repartição policial",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o adolescente aguarda o promotor (24 horas) ou a remoção para cumprir internação (5 dias).",
+  "enunciado": "Não liberado o adolescente e inexistindo entidade de atendimento na localidade, ele pode aguardar a apresentação ao Ministério Público em dependência policial separada dos adultos por até cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso, a apresentação ao MP é feita pela própria autoridade policial, e a espera em dependência separada dos maiores não pode passar de 24 horas (art. 175, § 2º). Os 5 dias são do adolescente já internado que aguarda transferência para entidade (art. 185, § 2º).",
+  "pegadinha": "Trocar o prazo da apresentação ao MP pelo da internação à espera de vaga.",
+  "conhecimento": "Apresentação ao MP sem entidade: espera de no máximo 24 horas. Internação aguardando transferência: até 5 dias.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-eca-03-1-04",
   "materia": "eca",
   "aula": "eca-03",
@@ -560,6 +2240,686 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "Ustedes, como usted, leva o verbo na terceira pessoa: Ustedes deben mostrar los documentos. A segunda pessoa do plural é a de vosotros.",
   "pegadinha": "Concordar ustedes com a forma de vosotros.",
   "conhecimento": "Usted/ustedes: verbo na terceira pessoa. Vosotros: segunda pessoa do plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-01",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Verbos e sintaxe",
+  "subassunto": "deber × deber de",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há de entre deber e o infinitivo.",
+  "enunciado": "En “El conductor debe de estar cansado.”, la perífrasis expresa una suposición del hablante, mientras que en “El conductor debe detenerse en el arcén.” expresa una obligación.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Deber + infinitivo indica obrigação: deve parar. Deber de + infinitivo indica suposição: deve estar cansado (provavelmente está). A preposição de muda o sentido.",
+  "pegadinha": "Ler as duas perífrases como obrigação.",
+  "conhecimento": "Deber + infinitivo: obrigação. Deber de + infinitivo: suposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-02",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Verbos e sintaxe",
+  "subassunto": "passiva com ser × estar",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a frase mostra a ação acontecendo ou o resultado pronto.",
+  "enunciado": "En “Los frenos están revisados.” se describe la acción del técnico en curso, mientras que “Los frenos son revisados cada mes.” presenta el resultado ya acabado de la revisión.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os sentidos estão trocados. Com estar, a passiva é de estado: os freios já estão revisados (resultado). Com ser, é de processo: a revisão é feita todo mês.",
+  "pegadinha": "Inverter processo e resultado.",
+  "conhecimento": "Passiva com ser: processo. Passiva com estar: estado ou resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-03",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Verbos e sintaxe",
+  "subassunto": "llevar + gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a ação ainda está acontecendo.",
+  "enunciado": "La frase “Llevamos vigilando el tramo tres horas.” corresponde, en portugués, a “Estamos vigiando o trecho há três horas”, y no a “Levamos três horas para vigiar o trecho”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Llevar + gerúndio indica uma ação que começou no passado e continua até agora. Não tem sentido de transportar nem de gastar tempo para terminar algo.",
+  "pegadinha": "Traduzir llevar ao pé da letra como levar.",
+  "conhecimento": "Llevar + gerúndio: duração desde o passado até o momento da fala.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-04",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Verbos e sintaxe",
+  "subassunto": "imperativo de vosotros",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o negativo sempre sai do subjuntivo.",
+  "enunciado": "La forma negativa de “salid”, dirigida a “vosotros”, es “no salid”, ya que el imperativo de esa persona conserva la misma forma en la afirmación y en la negación.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O imperativo negativo usa sempre no + presente do subjuntivo, em todas as pessoas. Para vosotros, fica no salgáis. Salid (com -d) só existe no afirmativo.",
+  "pegadinha": "Achar que o -d do afirmativo serve também no negativo.",
+  "conhecimento": "Imperativo negativo: no + presente do subjuntivo, sem exceção (no salgáis).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-05",
+  "materia": "espanhol",
+  "aula": "espanhol-10",
+  "topico": "Verbos e sintaxe",
+  "subassunto": "condicional composto",
+  "dificuldade": 5,
+  "raciocinio": "Traduzir habría por teria e ver que a condição não existiu.",
+  "enunciado": "De “Con más luz, la conductora habría visto la curva.” se deduce que ella vio la curva, aunque tarde, pues el condicional compuesto expresa un hecho pasado ya realizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Habría visto equivale a teria visto: algo que teria acontecido sob outra condição, mas não aconteceu. A frase indica que, com pouca luz, ela não viu a curva.",
+  "pegadinha": "Ler o condicional composto como fato que ocorreu.",
+  "conhecimento": "Condicional composto: fato passado que não se realizou (teria visto).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-06",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "divisão silábica com várias consoantes",
+  "dificuldade": 5,
+  "raciocinio": "Achar o grupo inseparável e dividir antes dele.",
+  "enunciado": "Al final de renglón, son adecuadas las divisiones “ins-truc-tor” y “com-pra-dor”, y no lo es “comp-ra-dor”, porque “pr” forma grupo inseparable.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com quatro consoantes (nstr), ficam duas de cada lado: ins-truc-tor. Com três (mpr), se as duas últimas formam grupo com r, fica uma antes e duas depois: com-pra-dor.",
+  "pegadinha": "Separar o grupo pr para deixar mais consoantes antes.",
+  "conhecimento": "Grupos com l ou r (pr, tr, bl…) não se separam e vão com a vogal seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-07",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "ditongo de vogais fracas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se as duas vogais fracas são iguais ou diferentes.",
+  "enunciado": "En “ciudad” y “juicio”, el encuentro de dos vocales cerradas distintas forma hiato, como sucede con las dos “i” seguidas de “antiincendios”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Duas vogais fracas diferentes (iu, ui) formam ditongo, na mesma sílaba: ciu-dad, jui-cio. Só vogais iguais se separam em hiato, como em an-ti-in-cen-dios.",
+  "pegadinha": "Tratar iu e ui como hiato por analogia com vogais iguais.",
+  "conhecimento": "Iu e ui: ditongo. Vogais iguais (ii, ee, oo): hiato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-08",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "gênero das palavras em -umbre",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar la costumbre, la legumbre, la cumbre.",
+  "enunciado": "Del mismo modo que los sustantivos terminados en “-aje”, los terminados en “-umbre”, como “costumbre” y “cumbre”, son masculinos en español, al contrario del portugués.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os terminados em -aje são masculinos (el viaje), mas os terminados em -umbre são femininos em espanhol: la costumbre, la cumbre. Em português, o costume e o cume são masculinos.",
+  "pegadinha": "Estender a regra do -aje às palavras em -umbre.",
+  "conhecimento": "-aje: masculino. -umbre: feminino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-09",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "heterotônicos sem tilde",
+  "dificuldade": 5,
+  "raciocinio": "Pronunciar a palavra com a sílaba forte do espanhol.",
+  "enunciado": "Son heterotónicas, aunque no lleven tilde, “alcohol”, “terapia” y “burocracia”, mientras que “azúcar” y “veloz” mantienen la sílaba fuerte del portugués.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Alcohol (hol), terapia (ra) e burocracia (cra) mudam a sílaba forte em relação ao português, sem acento gráfico. Azúcar e veloz têm a mesma tônica nas duas línguas.",
+  "pegadinha": "Achar que só palavra com tilde pode ser heterotônica.",
+  "conhecimento": "Heterotônico: mesma palavra, outra sílaba forte, com ou sem tilde.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-10",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "concertar × consertar",
+  "dificuldade": 5,
+  "raciocinio": "Ver o objeto do verbo: una cita se marca, não se conserta.",
+  "enunciado": "En “El testigo concertó una cita, contestó las preguntas y firmó el acta.”, “concertó” equivale a “consertou”, y los otros dos verbos, a “respondeu” e “assinou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Concertar significa combinar ou marcar: concertó una cita (marcou um encontro). Consertar, em espanhol, é arreglar ou reparar. Contestar é responder e firmar é assinar.",
+  "pegadinha": "Ler concertar como consertar pela semelhança.",
+  "conhecimento": "Concertar: combinar, marcar. Consertar: arreglar, reparar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-11",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "cancelar, quitar e abrigo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a tradução literal faz sentido na frase.",
+  "enunciado": "En “Cancelé la cuenta en efectivo y quité el abrigo de la silla.”, los verbos equivalen a “paguei” y “tirei”, y “abrigo” designa una prenda de vestir.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cancelar uma conta em dinheiro é pagá-la. Quitar é tirar, remover. Abrigo é casaco, uma roupa, e silla é cadeira.",
+  "pegadinha": "Traduzir cancelar por anular e quitar por pagar dívida.",
+  "conhecimento": "Cancelar la cuenta: pagar. Quitar: tirar. Abrigo: casaco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-12",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "apresado × apressado",
+  "dificuldade": 5,
+  "raciocinio": "Ver o contexto: alguém apresado junto com um cúmplice foi detido.",
+  "enunciado": "En “El conductor fue apresado cerca del peaje con un presunto cómplice.”, “apresado” equivale a “apressado”, y “presunto”, a “suposto”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apresado significa detido, preso. Apressado, em espanhol, é apresurado. Presunto é suposto (o alimento é jamón).",
+  "pegadinha": "Ler apresado como apressado pela grafia parecida.",
+  "conhecimento": "Apresado: detido. Apresurado: apressado. Presunto: suposto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-13",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "oficina × escritorio",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o conserto de carros acontece no taller.",
+  "enunciado": "En “La oficina queda frente al taller, y el expediente está en la carpeta, sobre el escritorio.”, el primer sustantivo designa un lugar de trabajo administrativo, y el último, un mueble.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Oficina é escritório; a oficina mecânica é taller. Carpeta é pasta de papéis, e escritorio é escrivaninha, um móvel.",
+  "pegadinha": "Ler oficina como oficina mecânica e escritorio como escritório.",
+  "conhecimento": "Oficina: escritório. Taller: oficina. Escritorio: escrivaninha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-14",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "propina e tasa",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem recebe: um garçom recebe gorjeta.",
+  "enunciado": "En “Dejó una propina al camarero y luego pagó la tasa del aparcamiento.”, “tasa” corresponde a “taxa”, y “propina” conserva el sentido que la palabra tiene en portugués.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tasa é mesmo taxa. Mas propina, em espanhol, é gorjeta, valor dado ao garçom por gentileza. O pagamento ilícito a um agente público é soborno.",
+  "pegadinha": "Atribuir a propina o sentido de suborno do português.",
+  "conhecimento": "Propina: gorjeta. Soborno: suborno. Tasa: taxa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-15",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "suceso e espantoso",
+  "dificuldade": 5,
+  "raciocinio": "Ver o contexto: um choque não é um sucesso.",
+  "enunciado": "Según “El choque fue un suceso espantoso.”, se trató de un acontecimiento horrible, y no de un éxito ni de algo que causara admiración.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Suceso é acontecimento; sucesso é éxito. Espantoso é horrível; o que causa admiração é extraordinario.",
+  "pegadinha": "Traduzir suceso como sucesso e espantoso como admirável.",
+  "conhecimento": "Suceso: acontecimento. Éxito: sucesso. Espantoso: horrível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-16",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "todavía × sin embargo",
+  "dificuldade": 5,
+  "raciocinio": "Testar ainda no lugar de todavía.",
+  "enunciado": "En “El camión todavía estaba en el arcén; sin embargo, el agente no lo multó.”, las expresiones destacadas pueden traducirse, respectivamente, por “todavia” y “contudo”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sin embargo é contudo, porém. Mas todavía significa ainda: o caminhão ainda estava no acostamento. O todavia do português, em espanhol, é sin embargo.",
+  "pegadinha": "Ler todavía como a conjunção adversativa do português.",
+  "conhecimento": "Todavía: ainda. Sin embargo: porém, contudo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-17",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "salada × ensalada",
+  "dificuldade": 5,
+  "raciocinio": "Ver que exquisito é elogio.",
+  "enunciado": "En “La sopa estaba salada, pero la ensalada resultó exquisita.”, el primer adjetivo indica exceso de sal, y el último, que el plato era delicioso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Salada, em espanhol, é o adjetivo salgada; o prato de folhas é ensalada. Exquisito é delicioso, refinado, e não estranho.",
+  "pegadinha": "Ler exquisita como esquisita.",
+  "conhecimento": "Salada: salgada. Ensalada: salada. Exquisito: delicioso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-10-1-18",
+  "materia": "espanhol",
+  "aula": "espanhol-14",
+  "topico": "Falsos cognatos e vocabulário",
+  "subassunto": "mil millones × billón",
+  "dificuldade": 5,
+  "raciocinio": "Contar os zeros: 9 em mil millones, 12 em billón.",
+  "enunciado": "En un informe que menciona “mil millones de litros” y, más adelante, “un billón de litros”, la segunda cantidad es mil veces mayor que la primera.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mil millones equivale a um bilhão. Billón equivale a um trilhão. Por isso o billón é mil vezes maior que mil millones.",
+  "pegadinha": "Ler billón como bilhão e achar que as cifras são iguais.",
+  "conhecimento": "Mil millones: bilhão. Billón: trilhão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-01",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional, Sinesp e valorização profissional",
+  "subassunto": "restrição de arma e nível de prevenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa já comunicou ideação ou só está em risco.",
+  "enunciado": "Ao policial que comunicou ideação suicida, a restrição do porte e do uso de arma de fogo é medida própria da prevenção secundária, destinada a quem já se encontra em situação de risco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.675/2018 põe a restrição do porte e do uso de arma na prevenção terciária, voltada a quem comunicou ideação suicida ou tem histórico de violência autoprovocada. A secundária cuida de quem está em risco.",
+  "pegadinha": "Trocar a prevenção terciária pela secundária.",
+  "conhecimento": "Restringir arma de fogo: prevenção terciária (art. 42-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-02",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional, Sinesp e valorização profissional",
+  "subassunto": "atendimento não compulsório",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as diretrizes de atendimento: discrição e não obrigatoriedade.",
+  "enunciado": "O profissional de segurança pública com sinais de estresse intenso não pode ser obrigado a se submeter ao atendimento psicológico previsto nas diretrizes de prevenção à violência autoprovocada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entre as diretrizes do art. 42-A, § 2º, da Lei 13.675/2018 está o atendimento não compulsório. O profissional recebe a oferta, mas não pode ser forçado a aceitá-la.",
+  "pegadinha": "Achar que a instituição pode impor o tratamento.",
+  "conhecimento": "Atendimento de prevenção ao suicídio: não compulsório (art. 42-A, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-03",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional, Sinesp e valorização profissional",
+  "subassunto": "publicidade dos dados do Sinaped",
+  "dificuldade": 5,
+  "raciocinio": "Separar o sigilo de investigações da avaliação de políticas públicas.",
+  "enunciado": "No Sinaped, os dados e os resultados da autoavaliação e da avaliação externa são restritos aos órgãos avaliados e aos Conselhos, para preservar o planejamento das instituições de segurança pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.675/2018 dá caráter público a todos os dados e resultados das avaliações do Sinaped (art. 31). Não há restrição aos órgãos avaliados.",
+  "pegadinha": "Supor sigilo por se tratar de segurança pública.",
+  "conhecimento": "Sinaped: caráter público de todos os dados e resultados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-04",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional, Sinesp e valorização profissional",
+  "subassunto": "comissão temporária de avaliação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as hipóteses de impedimento e o número mínimo.",
+  "enunciado": "O servidor do órgão avaliado que responde a processo administrativo disciplinar não pode integrar a comissão temporária de avaliação, composta por, no mínimo, três membros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 da Lei 13.675/2018 exige pelo menos três membros nas comissões temporárias e impede como avaliador o servidor que responda a processo criminal ou administrativo.",
+  "pegadinha": "Achar que só o parentesco impede o avaliador.",
+  "conhecimento": "Comissão temporária: mínimo de 3 membros; impedido quem responde a processo (art. 32).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-05",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional, Sinesp e valorização profissional",
+  "subassunto": "Funpen e Pronasci",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o verbo de cada texto legal.",
+  "enunciado": "Nas leis do Funpen e do Pronasci, alteradas pela Lei do Susp, o corte de recursos ao ente que não alimenta o Sinesp é mera faculdade da União, tal como ocorre no texto do art. 37.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 37 diz que o ente poderá não receber recursos. Já as leis do Funpen e do Pronasci, mudadas pelos arts. 46 e 48, dizem que ele não poderá receber: ali a regra é obrigatória.",
+  "pegadinha": "Igualar a faculdade do art. 37 à proibição das leis dos fundos.",
+  "conhecimento": "Art. 37: poderá não receber; Funpen e Pronasci: não poderão receber.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-06",
+  "materia": "especial",
+  "aula": "especial-09",
+  "topico": "Plano Nacional, Sinesp e valorização profissional",
+  "subassunto": "polícias legislativas",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a extensão expressa às Casas legislativas.",
+  "enunciado": "As regras de prevenção à violência autoprovocada e ao suicídio dos profissionais de segurança alcançam também as polícias do Senado, da Câmara e das Assembleias Legislativas, conforme regulamentação de cada Casa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 42-A, § 7º, da Lei 13.675/2018 estende essas regras às polícias legislativas, que seguem a regulamentação da própria Casa.",
+  "pegadinha": "Achar que as regras valem só para os órgãos do art. 144 da Constituição.",
+  "conhecimento": "Prevenção ao suicídio vale também para as polícias legislativas (art. 42-A, § 7º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-07",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "retardamento da intervenção administrativa",
+  "dificuldade": 5,
+  "raciocinio": "Ler o art. 8º: policial ou administrativa.",
+  "enunciado": "A ação controlada da Lei 12.850/2013 pode consistir no retardamento de uma intervenção administrativa, como uma fiscalização, e não apenas no adiamento da prisão em flagrante pela polícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º fala em retardar a intervenção policial ou administrativa sobre ação da organização criminosa, mantida sob observação, para agir no momento mais eficaz.",
+  "pegadinha": "Achar que a ação controlada só adia a prisão em flagrante.",
+  "conhecimento": "Ação controlada: retarda intervenção policial ou administrativa (art. 8º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-08",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "recusa do agente infiltrado",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os direitos do agente infiltrado.",
+  "enunciado": "Determinada judicialmente a infiltração, o agente de polícia designado não pode recusá-la, por força do dever funcional, restando-lhe apenas pedir a interrupção se houver risco iminente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, I, da Lei 12.850/2013 dá ao agente o direito de recusar ou de fazer cessar a infiltração. A medida depende do consentimento dele.",
+  "pegadinha": "Achar que a ordem judicial obriga o agente a se infiltrar.",
+  "conhecimento": "O agente pode recusar ou fazer cessar a infiltração (art. 14, I).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-09",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "identidade fictícia",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem requisita a inclusão dos dados.",
+  "enunciado": "Para criar a identidade fictícia do agente infiltrado, os órgãos de registro e cadastro público podem incluir dados em seus bancos, por procedimento sigiloso e mediante requisição do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 11, parágrafo único, da Lei 12.850/2013 permite essa inclusão, sempre por requisição da autoridade judicial e em procedimento sigiloso.",
+  "pegadinha": "Achar que o delegado requisita direto aos cadastros.",
+  "conhecimento": "Identidade fictícia: requisição judicial e procedimento sigiloso (art. 11, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-10",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "particular como infiltrado",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem a lei permite infiltrar.",
+  "enunciado": "O particular que já tem acesso ao grupo pode ser infiltrado com base na Lei 12.850/2013, desde que haja autorização judicial sigilosa e indícios da prática de infração por organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da Lei 12.850/2013 prevê a infiltração apenas de agentes de polícia em tarefas de investigação. Particular não pode ser infiltrado com base nessa lei.",
+  "pegadinha": "Aceitar o particular só porque há autorização judicial.",
+  "conhecimento": "Infiltração: só agentes de polícia (art. 10).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-11",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "destino do relatório da infiltração",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que as informações da infiltração vão direto ao juiz.",
+  "enunciado": "Esgotado o prazo da infiltração presencial, o relatório circunstanciado é enviado ao Ministério Público, que dá ciência ao juiz para decidir sobre eventual renovação da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, § 4º, da Lei 12.850/2013 manda o relatório circunstanciado ao juiz, que cientifica o Ministério Público logo em seguida.",
+  "pegadinha": "Inverter a ordem entre juiz e Ministério Público.",
+  "conhecimento": "Fim do prazo: relatório ao juiz, que cientifica o MP (art. 10, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-12",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "autos da infiltração e defesa",
+  "dificuldade": 5,
+  "raciocinio": "Separar o sigilo durante a operação do acesso após a denúncia.",
+  "enunciado": "Oferecida a denúncia, os autos da infiltração a acompanham e ficam à disposição da defesa, assegurada a preservação da identidade do agente infiltrado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 2º, da Lei 12.850/2013 junta os autos da infiltração à denúncia e garante o acesso da defesa, preservando a identidade do agente.",
+  "pegadinha": "Achar que o sigilo da infiltração impede a defesa de ver os autos.",
+  "conhecimento": "Autos da infiltração acompanham a denúncia e ficam com a defesa, sem expor o agente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-13",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Ação controlada e infiltração",
+  "subassunto": "dados de conexão e dados cadastrais",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o dado descreve a conexão ou a pessoa.",
+  "enunciado": "No pedido de infiltração virtual, consideram-se dados cadastrais a hora, a data, o início, o término, a duração e o endereço IP utilizado na conexão do investigado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10-A, § 1º, da Lei 12.850/2013 chama essas informações de dados de conexão. Dados cadastrais são o nome e o endereço do assinante a quem o IP foi atribuído.",
+  "pegadinha": "Trocar dados de conexão por dados cadastrais.",
+  "conhecimento": "Conexão: hora, data, duração, IP. Cadastrais: nome e endereço do assinante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-14",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "três pessoas e controle territorial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a escada 2, 3, 3 e 4.",
+  "enunciado": "Grupo estável de três pessoas que emprega grave ameaça para impor controle territorial sobre uma comunidade pode ser facção criminosa, embora não alcance o número mínimo da organização criminosa da Lei 12.850/2013.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.358/2026 trata a facção como organização criminosa ultraviolenta de 3 ou mais pessoas. A organização criminosa da Lei 12.850/2013 continua exigindo 4 ou mais.",
+  "pegadinha": "Exigir quatro pessoas também para a facção.",
+  "conhecimento": "Facção criminosa: 3 ou mais; organização criminosa: 4 ou mais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-15",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "milícia privada e domínio social estruturado",
+  "dificuldade": 5,
+  "raciocinio": "Ler quem pode ser autor no caput do art. 2º.",
+  "enunciado": "O domínio social estruturado só pode ser praticado por integrante de organização criminosa ultraviolenta, de modo que o miliciano que impõe controle territorial responde apenas pelo crime de milícia privada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 15.358/2026 alcança integrante de organização criminosa ultraviolenta, de grupo paramilitar ou de milícia privada.",
+  "pegadinha": "Deixar a milícia de fora do crime novo.",
+  "conhecimento": "Domínio social estruturado: integrante de facção, grupo paramilitar ou milícia privada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-04-1-16",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "ataque a presídio e motivação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os incisos do art. 2º e a cláusula da motivação.",
+  "enunciado": "O integrante de facção criminosa que promove ataque, com grave ameaça, contra unidade prisional pratica domínio social estruturado, cuja configuração independe das razões ou motivações do agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei 15.358/2026 diz que o crime existe independentemente de razões ou motivações, e o inciso VI prevê o ataque com violência ou grave ameaça a instituições prisionais.",
+  "pegadinha": "Achar que o crime exige motivação específica, como a econômica.",
+  "conhecimento": "Ataque a presídio é domínio social estruturado; motivação não importa (art. 2º, VI).",
   "origem": "inedita"
  },
  {
@@ -2433,6 +4793,806 @@ export const FX_09: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-especial-10-1-01",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "plantas ornamentais: forma culposa",
+  "dificuldade": 5,
+  "raciocinio": "Procurar se o tipo tem parágrafo de forma culposa.",
+  "enunciado": "O motorista que, por descuido ao manobrar o caminhão, destrói plantas de ornamentação de uma praça pública pode responder por crime ambiental na modalidade culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 49 da Lei nº 9.605/1998 pune quem destrói ou danifica plantas de ornamentação de logradouros públicos. O parágrafo único prevê a forma culposa, com pena de um a seis meses, ou multa.",
+  "pegadinha": "Achar que dano a planta de praça só é crime se for intencional.",
+  "conhecimento": "Plantas ornamentais de logradouro público: crime doloso e também culposo (art. 49).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-02",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "desmatamento para subsistência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a finalidade é a sobrevivência imediata da família.",
+  "enunciado": "O desmatamento de floresta nativa em terra devoluta, sem autorização do órgão competente, configura crime ainda que seja necessário à subsistência imediata pessoal do agente e de sua família.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 50-A pune quem desmata floresta em terras públicas ou devolutas sem autorização. Mas o § 1º diz que não é crime a conduta necessária à subsistência imediata pessoal do agente ou de sua família.",
+  "pegadinha": "Esquecer a exclusão expressa da subsistência.",
+  "conhecimento": "Desmatar terra pública ou devoluta: crime, salvo para subsistência imediata do agente ou da família (art. 50-A, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-03",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "transporte de produto perigoso",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei pune a conduta em si ou só o resultado.",
+  "enunciado": "Transportar produto perigoso em desacordo com as exigências estabelecidas em lei ou regulamento configura crime ambiental punido com reclusão, ainda que não ocorra vazamento nem dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 56 pune quem transporta produto ou substância tóxica, perigosa ou nociva fora das exigências legais, com reclusão de um a quatro anos e multa. É crime de perigo: não depende de dano.",
+  "pegadinha": "Exigir vazamento ou dano para haver crime.",
+  "conhecimento": "Art. 56: transporte irregular de produto perigoso é crime, mesmo sem acidente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-04",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "produto perigoso: forma culposa",
+  "dificuldade": 5,
+  "raciocinio": "Procurar o parágrafo do crime culposo no artigo.",
+  "enunciado": "O transporte de substância tóxica em desacordo com as normas só é punível a título de dolo, de modo que o motorista que age por negligência responde apenas na esfera administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 56, § 3º, prevê a forma culposa: detenção de seis meses a um ano e multa. Por isso, o motorista negligente também pode responder criminalmente.",
+  "pegadinha": "Supor que o crime de produto perigoso não tem forma culposa.",
+  "conhecimento": "Produto perigoso: há crime doloso (reclusão) e culposo (detenção) no art. 56.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-05",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "poluição hídrica qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o parágrafo traz uma pena nova.",
+  "enunciado": "A poluição hídrica que torna necessária a interrupção do abastecimento público de água de uma comunidade recebe a mesma pena da forma simples do crime de poluição, apenas com aumento de um sexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É poluição qualificada (art. 54, § 2º, III), com pena própria de reclusão de um a cinco anos e multa. A forma simples tem reclusão de um a quatro anos.",
+  "pegadinha": "Tratar a qualificadora como simples causa de aumento.",
+  "conhecimento": "Poluição que interrompe o abastecimento de água: forma qualificada, reclusão de 1 a 5 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-06",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "omissão de medidas de precaução",
+  "dificuldade": 5,
+  "raciocinio": "Ver a qual parágrafo o § 3º remete a pena.",
+  "enunciado": "Incorre nas penas da poluição qualificada quem deixa de adotar, quando assim o exigir a autoridade competente, medidas de precaução em caso de risco de dano ambiental grave ou irreversível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 54, § 3º, dá a quem se omite diante da exigência da autoridade as mesmas penas do § 2º: reclusão de um a cinco anos e multa. A omissão é punida como a poluição qualificada.",
+  "pegadinha": "Achar que omissão tem pena menor que a poluição comum.",
+  "conhecimento": "Não adotar a precaução exigida pela autoridade: mesma pena da poluição qualificada (art. 54, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-07",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "aumento por morte na poluição",
+  "dificuldade": 5,
+  "raciocinio": "Ordenar os resultados do menos grave ao mais grave.",
+  "enunciado": "Nos crimes dolosos de poluição, se do fato resultar a morte de uma pessoa, a pena é aumentada de um terço até a metade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58 prevê aumento até o dobro se resultar morte. O aumento de um terço até a metade é para lesão corporal grave, e o de um sexto a um terço, para dano irreversível ao meio ambiente.",
+  "pegadinha": "Trocar a fração da morte pela da lesão grave.",
+  "conhecimento": "Art. 58: dano irreversível, 1/6 a 1/3; lesão grave, 1/3 até a metade; morte, até o dobro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-08",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "laudo ambiental falso",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei fala em inclusive por omissão.",
+  "enunciado": "O engenheiro que apresenta ao órgão ambiental, em processo de licenciamento, laudo parcialmente falso por omissão de informações comete crime punido com reclusão, que admite também a forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 69-A pune quem apresenta estudo, laudo ou relatório total ou parcialmente falso ou enganoso, inclusive por omissão, com reclusão de três a seis anos. O § 1º prevê a forma culposa, com detenção de um a três anos.",
+  "pegadinha": "Achar que a omissão de dados não basta para o crime.",
+  "conhecimento": "Laudo ambiental falso ou omisso: reclusão de 3 a 6 anos; culposo, detenção de 1 a 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-09",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "madeira de lei",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar quem define o que é madeira de lei.",
+  "enunciado": "Cortar madeira de lei para fins energéticos, em desacordo com as determinações legais, configura crime cuja classificação da madeira como de lei depende de laudo pericial em cada caso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 45 fala em madeira de lei assim classificada por ato do Poder Público. A classificação vem de ato oficial, e não de perícia caso a caso.",
+  "pegadinha": "Trocar o ato do Poder Público por laudo pericial.",
+  "conhecimento": "Madeira de lei: definida por ato do Poder Público (art. 45).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-10",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "licença concedida por negligência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o art. 67 tem forma culposa.",
+  "enunciado": "O funcionário público que, por negligência, concede licença ambiental em desacordo com as normas comete o crime previsto na lei ambiental em sua forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 67 pune o funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais. O parágrafo único prevê a forma culposa, com detenção de três meses a um ano, sem prejuízo da multa.",
+  "pegadinha": "Achar que o erro do funcionário sem intenção é só falta disciplinar.",
+  "conhecimento": "Licença ambiental indevida: crime do funcionário, doloso ou culposo (art. 67).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-11",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "pessoa jurídica sem pessoa física",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a responsabilidade da pessoa jurídica é autônoma.",
+  "enunciado": "A pessoa jurídica pode ser condenada por crime ambiental mesmo que nenhuma pessoa física seja identificada ou processada pelo mesmo fato, segundo o entendimento atual do STF e do STJ.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os tribunais superiores afastaram a chamada dupla imputação. A responsabilidade penal da empresa por crime ambiental independe da responsabilização da pessoa física que agiu em seu nome.",
+  "pegadinha": "Exigir que uma pessoa física seja processada junto com a empresa.",
+  "conhecimento": "Crime ambiental: a empresa pode ser processada sozinha, sem dupla imputação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-12",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "prazo da proibição de contratar",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pena é de pessoa física ou jurídica.",
+  "enunciado": "A proibição de a pessoa jurídica contratar com o Poder Público e dele obter subsídios, subvenções ou doações, imposta por crime ambiental, não pode exceder cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a pessoa jurídica, o art. 22, § 3º, fixa o limite de dez anos. O prazo de cinco anos é o da interdição de direitos da pessoa física nos crimes dolosos (art. 10).",
+  "pegadinha": "Aplicar à empresa o prazo de 5 anos da pessoa física.",
+  "conhecimento": "Empresa: proibição de contratar com o Poder Público por até 10 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-13",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "atenuantes ambientais",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as atenuantes próprias da lei ambiental.",
+  "enunciado": "O baixo grau de instrução ou escolaridade do agente e a comunicação prévia, por ele, do perigo iminente de degradação ambiental são circunstâncias que atenuam a pena do crime ambiental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas estão no art. 14 da Lei nº 9.605/1998, ao lado do arrependimento com reparação espontânea do dano e da colaboração com os agentes de vigilância e controle ambiental.",
+  "pegadinha": "Achar que a baixa escolaridade não interfere na pena.",
+  "conhecimento": "Art. 14: baixa instrução, reparação espontânea, aviso prévio do perigo e colaboração atenuam a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-14",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "reincidência ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza do crime anterior.",
+  "enunciado": "Na Lei nº 9.605/1998, a reincidência agrava a pena do crime ambiental qualquer que seja a natureza do crime anterior praticado pelo agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15, I, fala em reincidência nos crimes de natureza ambiental. Para agravar a pena com base nessa lei, o crime anterior também precisa ser ambiental.",
+  "pegadinha": "Aplicar a reincidência genérica do Código Penal.",
+  "conhecimento": "Agravante do art. 15: reincidência específica em crime ambiental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-15",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais: regras gerais e penas",
+  "subassunto": "sursis processual sem reparação completa",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei ambiental insiste na reparação antes de punir.",
+  "enunciado": "Na suspensão condicional do processo por crime ambiental, se o laudo mostrar que a reparação do dano não foi completa, o juiz deve revogar o benefício e retomar a ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 28 manda prorrogar a suspensão até o prazo máximo, acrescido de mais um ano, com suspensão da prescrição. A extinção da punibilidade depende de laudo de reparação do dano.",
+  "pegadinha": "Achar que a reparação incompleta revoga o benefício.",
+  "conhecimento": "Reparação incompleta: prorroga a suspensão (máximo + 1 ano), sem revogação automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-16",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "exportação de couro em bruto",
+  "dificuldade": 5,
+  "raciocinio": "Ver o animal (anfíbio ou réptil) e o estado do couro (em bruto).",
+  "enunciado": "Quem exporta, sem autorização, couros em bruto de jacaré responde pelo crime específico de exportação de peles de anfíbios e répteis, punido com reclusão, pena mais grave que a da caça sem permissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 30 pune a exportação de peles e couros de anfíbios e répteis em bruto com reclusão de um a três anos e multa. A caça sem permissão (art. 29) tem detenção de seis meses a um ano.",
+  "pegadinha": "Enquadrar a exportação como simples crime de caça.",
+  "conhecimento": "Art. 30: couro em bruto de anfíbio ou réptil exportado sem autorização, reclusão de 1 a 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-17",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "experiência cruel com fins científicos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se existia recurso alternativo.",
+  "enunciado": "O pesquisador que realiza experiência dolorosa em animal vivo para fins científicos não comete crime, ainda que existam recursos alternativos, pois a finalidade científica afasta a tipicidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 32, § 1º, pune quem realiza experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, quando existirem recursos alternativos.",
+  "pegadinha": "Achar que a finalidade científica sempre exclui o crime.",
+  "conhecimento": "Experiência cruel em animal vivo: crime se havia alternativa, mesmo com fim científico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-18",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "destruição de ninho",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o abrigo do animal também é protegido.",
+  "enunciado": "Quem destrói ninho de ave silvestre sem licença responde pelas mesmas penas de quem caça o animal, mesmo que não chegue a tocar em nenhuma ave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, § 1º, II, dá as mesmas penas da caça a quem modifica, danifica ou destrói ninho, abrigo ou criadouro natural. A proteção alcança o lugar onde o animal vive.",
+  "pegadinha": "Exigir que algum animal seja morto ou capturado.",
+  "conhecimento": "Destruir ninho ou abrigo natural: mesma pena da caça (art. 29, § 1º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-19",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a fauna",
+  "subassunto": "morte de peixes por efluentes",
+  "dificuldade": 5,
+  "raciocinio": "Ler a pena até o fim e ver os conectivos ou e e.",
+  "enunciado": "O lançamento de efluentes que provoca a morte de peixes em um rio configura crime contra a fauna punido apenas com detenção, sem possibilidade de aplicação isolada da multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 33 pune quem provoca o perecimento da fauna aquática por efluentes com detenção de um a três anos, ou multa, ou ambas. A multa pode ser aplicada sozinha.",
+  "pegadinha": "Ignorar o ou multa da pena alternativa.",
+  "conhecimento": "Art. 33: detenção de 1 a 3 anos, ou multa, ou ambas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-20",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "prazo do Ministério Público",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a Lei de Drogas tem rito próprio.",
+  "enunciado": "Recebido o inquérito por tráfico de drogas, o Ministério Público tem 10 dias para requerer o arquivamento, requisitar diligências ou oferecer denúncia, na qual pode arrolar até cinco testemunhas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 54 da Lei nº 11.343/2006. O prazo é de 10 dias, e a denúncia pode trazer até cinco testemunhas e outras provas.",
+  "pegadinha": "Aplicar os prazos do CPP comum.",
+  "conhecimento": "Art. 54: MP tem 10 dias; até 5 testemunhas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-21",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "defesa prévia",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, na Lei de Drogas, o acusado é notificado e se defende antes do recebimento.",
+  "enunciado": "Na Lei de Drogas, oferecida a denúncia, o acusado é notificado para apresentar defesa prévia, por escrito, no prazo de 15 dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 55 manda notificar o acusado para a defesa prévia escrita em 10 dias. A defesa vem antes de o juiz receber a denúncia.",
+  "pegadinha": "Trocar 10 por 15 dias.",
+  "conhecimento": "Defesa prévia na Lei de Drogas: 10 dias, antes do recebimento da denúncia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-22",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "afastamento do servidor",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento: recebimento da denúncia.",
+  "enunciado": "Recebida a denúncia por tráfico praticado por servidor público, o juiz pode decretar o afastamento cautelar do denunciado de suas atividades, comunicando o fato ao órgão em que ele trabalha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 56, § 1º, permite esse afastamento cautelar quando o crime é de tráfico e o acusado é funcionário público. O órgão do servidor é comunicado.",
+  "pegadinha": "Achar que o afastamento depende de condenação definitiva.",
+  "conhecimento": "Tráfico por servidor: afastamento cautelar possível ao receber a denúncia (art. 56, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-23",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "prazo da audiência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve avaliação de dependência.",
+  "enunciado": "A audiência de instrução e julgamento deve ocorrer em até 30 dias após o recebimento da denúncia, prazo mantido mesmo quando determinada avaliação para atestar dependência de drogas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 56, § 2º, fixa 30 dias, mas o prazo passa para 90 dias quando o juiz determina a avaliação para atestar dependência de drogas.",
+  "pegadinha": "Ignorar a exceção do exame de dependência.",
+  "conhecimento": "Audiência: 30 dias; 90 dias se houver exame de dependência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-24",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "destruição de plantações",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei quer rapidez e preserva só a amostra.",
+  "enunciado": "As plantações ilícitas devem ser imediatamente destruídas pelo delegado de polícia, que recolhe amostra para perícia; se usada a queimada, dispensa-se a autorização prévia do órgão ambiental competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 32 manda o delegado destruir na hora as plantações, guardar amostra para exame e lavrar auto do local. Com queimada, seguem-se as cautelas ambientais, mas sem autorização prévia do órgão ambiental.",
+  "pegadinha": "Exigir ordem judicial ou licença ambiental antes da destruição.",
+  "conhecimento": "Plantação ilícita: destruição imediata pelo delegado, com amostra; queimada sem autorização prévia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-01",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Uso pessoal e tratamento na Lei de Drogas",
+  "subassunto": "prescrição das medidas do art. 28",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a Lei de Drogas fixa prescrição própria para o art. 28.",
+  "enunciado": "Aplicada a um usuário a medida de prestação de serviços à comunidade pelo porte de droga para consumo pessoal, a execução dessa medida prescreve em três anos, mesmo prazo do menor limite previsto no Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 30 da Lei nº 11.343/2006 tem prazo próprio: a imposição e a execução das medidas do art. 28 prescrevem em dois anos. A regra geral do Código Penal não se aplica aqui.",
+  "pegadinha": "Trocar o prazo especial de 2 anos pelo menor prazo do Código Penal.",
+  "conhecimento": "Usuário: imposição e execução das medidas prescrevem em 2 anos (art. 30).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-02",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Uso pessoal e tratamento na Lei de Drogas",
+  "subassunto": "cultivo para consumo próprio",
+  "dificuldade": 5,
+  "raciocinio": "Ver a finalidade (consumo próprio) e a quantidade (pequena).",
+  "enunciado": "Quem cultiva em casa poucas plantas para preparar pequena quantidade de droga destinada ao próprio consumo recebe as mesmas medidas previstas para quem porta droga para uso pessoal, sem pena de prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28, § 1º, da Lei nº 11.343/2006 manda aplicar ao cultivo para consumo próprio, em pequena quantidade, as mesmas medidas do usuário: advertência, serviços à comunidade e curso educativo.",
+  "pegadinha": "Achar que todo cultivo de planta proibida é tráfico.",
+  "conhecimento": "Semear, cultivar ou colher pequena quantidade para uso próprio: mesmas medidas do usuário (art. 28, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-03",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Uso pessoal e tratamento na Lei de Drogas",
+  "subassunto": "condenação anterior pelo art. 28 e reincidência",
+  "dificuldade": 5,
+  "raciocinio": "Separar a reincidência no próprio art. 28 (§ 4º) da reincidência geral.",
+  "enunciado": "Um homem já condenado pelo porte de droga para consumo próprio foi depois condenado por furto. Para o STJ, a condenação anterior pelo art. 28 não serve para torná-lo reincidente no crime de furto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ (HC 453.437) entende que a condenação pelo art. 28 não gera reincidência, já que o fato não é punido com prisão. O aumento para 10 meses do § 4º vale só para quem repete o próprio art. 28.",
+  "pegadinha": "Usar a condenação de usuário para agravar a pena de crime posterior.",
+  "conhecimento": "Condenação anterior pelo art. 28 não gera reincidência em outro crime (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-04",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "pedir para ver não é reter",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o documento ficou ou não com quem o pediu.",
+  "enunciado": "O caixa de uma loja que pede a carteira de identidade do cliente que paga com cartão, confere a foto e devolve o documento logo em seguida não pratica a contravenção da Lei nº 5.553/1968.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei proíbe reter documento de identificação, não pedir para vê-lo. Conferir o documento e devolvê-lo na hora é conduta lícita.",
+  "pegadinha": "Confundir a exigência de mostrar o documento com a retenção.",
+  "conhecimento": "Proibido é reter o documento, não exigir que seja mostrado (Lei 5.553/1968).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-05",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "certificado de reservista retido por uma semana",
+  "dificuldade": 5,
+  "raciocinio": "Contar os dias de retenção e ver se havia ordem judicial.",
+  "enunciado": "Uma empresa exigiu o certificado de reservista de um candidato a emprego e ficou com ele por sete dias, sem ordem judicial. Houve a contravenção, ainda que o documento tenha sido devolvido intacto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem exige o documento tem até cinco dias para extrair os dados e deve devolvê-lo em seguida. Passado esse prazo, só ordem judicial permite a retenção (art. 2º, § 1º). O comprovante de quitação militar está protegido.",
+  "pegadinha": "Achar que devolver o documento intacto afasta a contravenção.",
+  "conhecimento": "Exigido o documento: até 5 dias para tirar os dados; depois, só com ordem judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-06",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "passaporte guardado pelo empregador",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o papel retido identifica a pessoa.",
+  "enunciado": "O empregador que guarda o passaporte do empregado como garantia de que ele não deixará o serviço pratica a contravenção, embora o passaporte não esteja citado na lista de documentos da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista da Lei nº 5.553/1968 traz só exemplos (usa a palavra inclusive). Qualquer documento de identificação pessoal está protegido, como o passaporte e a CNH.",
+  "pegadinha": "Tratar como taxativa a lista de documentos da lei.",
+  "conhecimento": "A lista de documentos da Lei 5.553 é exemplificativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-07",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "ordem judicial e prazo de cinco dias",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a exceção expressa da ordem judicial.",
+  "enunciado": "Nem mesmo a ordem judicial autoriza a retenção de documento de identificação pessoal por mais de cinco dias, pois a lei protege o direito do titular de ter sempre consigo a própria identidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, da Lei nº 5.553/1968 diz o contrário: além do prazo de cinco dias, a retenção é possível, mas somente por ordem judicial.",
+  "pegadinha": "Achar que o limite de cinco dias vale até para o juiz.",
+  "conhecimento": "Depois de 5 dias, só ordem judicial autoriza reter o documento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-08",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "identidade de estrangeiro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os exemplos que a própria lei dá.",
+  "enunciado": "O hotel que fica com a carteira de identidade de estrangeiro de um hóspede até o fim da estadia não pratica a contravenção, porque a Lei nº 5.553/1968 protege apenas documentos de nacionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A própria lei cita a carteira de identidade de estrangeiro e o comprovante de naturalização entre os documentos que não podem ser retidos. Reter esse documento é contravenção.",
+  "pegadinha": "Supor que a proteção vale só para o documento de nacional.",
+  "conhecimento": "A lei protege também a carteira de identidade de estrangeiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-09",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "natureza e pena da retenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei fala em contravenção e qual a espécie de prisão.",
+  "enunciado": "Reter documento de identificação pessoal além do prazo legal é crime punido com detenção de um a três meses, sendo admitida, conforme o caso, a substituição da pena por multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reter documento é contravenção penal, não crime. A pena do art. 3º é de prisão simples, de um a três meses, ou multa, como penas alternativas previstas na própria lei.",
+  "pegadinha": "Chamar de crime e trocar prisão simples por detenção.",
+  "conhecimento": "Reter documento: contravenção, prisão simples de 1 a 3 meses ou multa (art. 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-10",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "desistência de quem iria celebrar o acordo",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem desistiu e se o colaborador agiu de boa-fé.",
+  "enunciado": "Se o delegado desiste de celebrar o acordo de colaboração depois de receber informações dadas de boa-fé pelo investigado, essas informações não podem ser usadas para nenhuma finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º-B, § 6º, da Lei nº 12.850/2013 proíbe que o celebrante que desistiu use, para qualquer fim, as informações ou provas apresentadas de boa-fé pelo colaborador.",
+  "pegadinha": "Achar que a autoridade pode aproveitar o que ouviu, mesmo sem acordo.",
+  "conhecimento": "Desistência do celebrante: informações de boa-fé não podem ser usadas para nenhum fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-11",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "perdão judicial pedido pelo delegado",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem pode pedir e em que fase.",
+  "enunciado": "No inquérito, ouvido o Ministério Público, o delegado pode pedir ao juiz o perdão judicial ao colaborador, considerando a relevância da colaboração, ainda que o benefício não estivesse na proposta inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 2º, da Lei nº 12.850/2013 permite ao MP, a qualquer tempo, e ao delegado, no inquérito e ouvido o MP, pedir o perdão judicial, mesmo sem previsão na proposta.",
+  "pegadinha": "Achar que só o MP pode pedir o perdão ou que ele precisa estar na proposta.",
+  "conhecimento": "Perdão judicial: MP a qualquer tempo; delegado no inquérito, ouvido o MP (art. 4º, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-12",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "cláusula sobre regime inicial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o controle de legalidade feito na homologação.",
+  "enunciado": "É válida a cláusula do acordo de colaboração que fixa o regime aberto para o início do cumprimento da pena, ainda que a pena aplicada exija outro regime pelas regras do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 7º, II, da Lei nº 12.850/2013 diz que são nulas as cláusulas que violem o critério de definição do regime inicial e as regras de progressão fora do § 5º.",
+  "pegadinha": "Achar que o acordo pode criar regime inicial livremente.",
+  "conhecimento": "São nulas as cláusulas que mudam as regras do regime inicial (art. 4º, § 7º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-13",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "alegações finais do delatado",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o delatado precisa conhecer a acusação para se defender.",
+  "enunciado": "Em ação penal com réu colaborador e réu delatado, as alegações finais devem ser apresentadas em prazo comum, para evitar que um réu tenha vantagem processual sobre o outro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 10-A, da Lei nº 12.850/2013 garante ao delatado o direito de se manifestar depois do colaborador em todas as fases do processo. O prazo comum fere essa regra.",
+  "pegadinha": "Achar que a igualdade entre réus exige prazo comum.",
+  "conhecimento": "O delatado sempre fala depois do delator (art. 4º, § 10-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-14",
+  "materia": "especial",
+  "aula": "especial-06",
+  "topico": "Colaboração premiada",
+  "subassunto": "termo de confidencialidade e investigação",
+  "dificuldade": 5,
+  "raciocinio": "Separar os efeitos do termo dos efeitos da suspensão do § 3º do art. 4º.",
+  "enunciado": "Assinado o Termo de Confidencialidade para seguir com as negociações, a investigação sobre os fatos fica suspensa até a homologação ou a recusa do acordo de colaboração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A assinatura do termo impede que a proposta seja negada sem justa causa, mas não suspende a investigação, que segue normalmente (art. 3º-B, §§ 2º e 3º, da Lei nº 12.850/2013).",
+  "pegadinha": "Confundir a negociação com uma pausa da investigação.",
+  "conhecimento": "Termo de Confidencialidade não suspende a investigação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-15",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos: vedações e execução da pena",
+  "subassunto": "reincidente só em crime comum",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o crime anterior também era hediondo ou equiparado.",
+  "enunciado": "O condenado por crime hediondo sem resultado morte, que é reincidente apenas por um furto anterior, progride de regime pelo percentual previsto para o primário em crime hediondo, e não pelo do reincidente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ (Tema 1.084), os percentuais de reincidente da LEP valem para quem é reincidente em crime hediondo ou equiparado. A reincidência só em crime comum leva ao percentual do primário.",
+  "pegadinha": "Aplicar o percentual de reincidente a qualquer reincidência.",
+  "conhecimento": "Reincidente só em crime comum segue o percentual do primário (STJ, Tema 1.084).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-1-16",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos: vedações e execução da pena",
+  "subassunto": "tráfico privilegiado e progressão",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve a causa de diminuição do art. 33, § 4º.",
+  "enunciado": "O condenado por tráfico de drogas com a causa de diminuição do tráfico privilegiado progride de regime pelos mesmos percentuais exigidos dos condenados por crimes equiparados a hediondos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, § 5º, da LEP diz que o tráfico privilegiado não é hediondo nem equiparado. Por isso segue os percentuais comuns de progressão.",
+  "pegadinha": "Tratar todo tráfico como equiparado a hediondo.",
+  "conhecimento": "Tráfico privilegiado não é hediondo: percentuais comuns (art. 112, § 5º, LEP).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-x12-1-01",
   "materia": "transito",
   "aula": "transito-15",
@@ -2790,3166 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "A autorização é dada para um conjunto determinado. Por isso a troca do caminhão-trator é exceção. A resolução a permite em caso de pane ou de outro evento que impeça o uso, e só até o fim daquela viagem.",
   "pegadinha": "Achar que o novo caminhão-trator pode ficar no conjunto de vez.",
   "conhecimento": "Troca do caminhão-trator: só por evento que impeça o uso e só para completar a viagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-19",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "paletes e racks",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a norma diz “paletes” ou “paletes ou racks”.",
-  "enunciado": "A CTVP destina-se ao transporte de veículos acabados e de cargas unitizadas, estas necessariamente sobre paletes, vedado o uso de racks, que são próprios da CTV.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A CTVP leva veículos acabados e cargas unitizadas sobre paletes ou sobre racks. As duas formas são aceitas. A CTV é a combinação feita para veículos e chassis.",
-  "pegadinha": "O conceito começa certo e erra ao proibir os racks.",
-  "conhecimento": "CTVP: veículos acabados mais carga em paletes ou racks. CTV: veículos e chassis.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-20",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "cinta frouxa e corda",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o equipamento existe e só está frouxo, ou se foi substituído.",
-  "enunciado": "Na fiscalização de uma cegonha, a cinta em bom estado, mas sem a tensão devida, caracteriza infração leve, enquanto o uso de corda no lugar do dispositivo de fixação caracteriza infração grave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A resolução separa as duas falhas. O dispositivo sem tensão cai no art. 169 do CTB, que é infração leve. Trocar o dispositivo por corda cai no art. 230, IX, que é infração grave, pois falta o equipamento exigido.",
-  "pegadinha": "Tratar toda falha de amarração como infração grave.",
-  "conhecimento": "Sem tensão: leve (art. 169). Corda no lugar da cinta: grave (art. 230, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-21",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "autorização não portada",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se a autorização existe.",
-  "enunciado": "O condutor de cegonha acima dos limites que tem autorização especial em vigor, mas não a leva consigo, comete infração da mesma natureza da cometida por quem circula sem que a autorização tenha sido expedida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem tem a autorização e não a leva comete a infração leve do art. 232. Quem circula sem autorização expedida comete a infração grave do art. 231, IV. São situações e naturezas diferentes.",
-  "pegadinha": "Nos dois casos o agente não vê a autorização, mas a lei os trata de modo diferente.",
-  "conhecimento": "Sem portar a AET: leve (art. 232). Sem AET expedida: grave (art. 231, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-22",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "autorização vencida",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a natureza, e não o inciso.",
-  "enunciado": "A cegonha de dimensões excedentes que circula com autorização especial vencida pratica infração grave, mesma natureza da infração aplicável à combinação que circula sem autorização expedida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autorização vencida cai no art. 231, VI, do CTB, e a falta de autorização, no art. 231, IV. São incisos diferentes. As duas infrações, porém, são graves.",
-  "pegadinha": "Achar que a autorização vencida é falta mais leve, como a de não portar o documento.",
-  "conhecimento": "AET vencida ou com dados diferentes: art. 231, VI, grave. Sem AET: art. 231, IV, grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-23",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "laudo na renovação",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a exigência vale para os dois momentos.",
-  "enunciado": "O laudo técnico com anotação de responsabilidade técnica é requisito para conceder a autorização especial à combinação para transporte de veículos, mas não para renová-la, quando basta o CRLV atualizado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução exige o laudo técnico tanto na concessão quanto na renovação. Ele mostra que a operação continua segura. O CRLV é outro documento do pedido e não substitui o laudo.",
-  "pegadinha": "Achar que renovar é um ato simples, sem nova prova de segurança.",
-  "conhecimento": "AET da cegonha: concedida ou renovada só depois do laudo técnico.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-24",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "planta dimensional",
-  "dificuldade": 5,
-  "raciocinio": "Pensar no que a autoridade precisa verificar.",
-  "enunciado": "A planta dimensional que acompanha o pedido de autorização especial da CTV deve ser feita na escala 1:50 e mostrar o equipamento carregado na condição mais desfavorável, com os balanços dianteiro e traseiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autoridade precisa avaliar o pior caso, e não o veículo vazio. Por isso a planta mostra o equipamento carregado na situação mais difícil. Ela traz as dimensões, a distância entre eixos e os balanços.",
-  "pegadinha": "Imaginar que a planta retrata o veículo vazio, como saiu de fábrica.",
-  "conhecimento": "Planta da AET: escala 1:50, com carga, na condição mais desfavorável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-25",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "resistência das cintas na CTVP",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que a cinta está prendendo.",
-  "enunciado": "Na CTVP, as cintas que contornam os paletes devem ter resistência à ruptura equivalente ao dobro do peso da carga, o mesmo critério usado para as cintas que prendem as rodas dos veículos transportados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São dois critérios diferentes. As cintas das rodas precisam resistir ao dobro do peso do veículo. As cintas dos paletes ou racks têm valor fixo: ruptura de 20 toneladas-força, seja qual for a carga.",
-  "pegadinha": "A regra das rodas é verdadeira e foi estendida aos paletes.",
-  "conhecimento": "Cinta das rodas: dobro do peso do veículo. Cinta dos paletes da CTVP: 20 tf.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-26",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "modelos do Anexo I",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o anexo obriga ou apenas exemplifica.",
-  "enunciado": "O fato de uma combinação para transporte de veículos não ter desenho idêntico entre os modelos do Anexo I da Resolução Contran 735/2018 não basta para considerá-la irregular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os modelos do Anexo I são ilustrativos, segundo o art. 17. Eles servem para mostrar as dimensões máximas. O que define a regularidade é cumprir os limites e as exigências da resolução.",
-  "pegadinha": "Tratar o anexo como lista fechada de veículos permitidos.",
-  "conhecimento": "Modelos do Anexo I: só ilustrativos, para demonstrar as dimensões máximas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-01",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "percurso em vias diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Separar o percurso pelas vias e ver quem responde por cada uma.",
-  "enunciado": "Se o percurso passa por via municipal e por rodovia federal, a autorização dada pela autoridade municipal não basta para levar passageiros em veículo de carga no trecho federal, que depende da autoridade com circunscrição sobre ele.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cada autoridade só autoriza o transporte na via que está sob a sua circunscrição. Por isso um mesmo percurso pode exigir mais de uma autorização. A autorização municipal não alcança a rodovia federal.",
-  "pegadinha": "Achar que a autoridade do ponto de partida libera o trajeto inteiro.",
-  "conhecimento": "Cada autoridade com circunscrição autoriza o seu trecho (CTB, art. 108; Res. 508/2014).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-02",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "lotação somada",
-  "dificuldade": 5,
-  "raciocinio": "Somar os dois compartimentos antes de comparar com oito.",
-  "enunciado": "Um veículo de carga com PBT de 3.400 kg leva dois passageiros na cabine e sete na carroceria adaptada. Como a carroceria não passa de oito lugares, basta ao condutor a habilitação na categoria B.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A conta soma os passageiros da cabine e os da carroceria. São 2 + 7 = 9, sem contar o condutor. Passou de oito lugares, então são exigidos a categoria D e o curso especializado.",
-  "pegadinha": "Contar só os lugares da carroceria.",
-  "conhecimento": "Lotação para definir a categoria: cabine mais carroceria, sem o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-03",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "passageiro em pé e criança",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a medida administrativa, e não a gravidade.",
-  "enunciado": "No transporte autorizado de passageiros em veículo de carga, levar passageiro em pé sujeita o veículo à remoção, enquanto levar criança de oito anos no compartimento de carga sujeita o veículo à retenção até sanar a irregularidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas, mas a medida muda. O passageiro em pé cai no art. 230, II, que prevê remoção. A criança com menos de 10 anos cai no art. 168, que prevê retenção até a regularização.",
-  "pegadinha": "Aplicar a mesma medida aos dois casos, porque a natureza é igual.",
-  "conhecimento": "Em pé: art. 230, II, remoção. Menor de 10 anos: art. 168, retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-04",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "basculante adaptado",
-  "dificuldade": 5,
-  "raciocinio": "Ver primeiro se o tipo de veículo é aceito.",
-  "enunciado": "O veículo basculante pode receber autorização para levar passageiros, desde que, depois de adaptado com bancos, cintos, cobertura e proteção lateral, obtenha o Certificado de Segurança Veicular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução proíbe usar veículo basculante nesse transporte. A proibição não depende da adaptação nem do certificado. O mesmo vale para o boiadeiro e para a combinação de veículos.",
-  "pegadinha": "A lista de adaptações está correta e faz a proibição parecer superável.",
-  "conhecimento": "Passageiros: proibidos o basculante, o boiadeiro e a combinação de veículos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-05",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "precariedade da autorização",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o sentido de “título precário”.",
-  "enunciado": "Por ter natureza precária, a autorização para o transporte de passageiros em veículo de carga pode ser revista pela autoridade antes de vencido o prazo, ainda que o transportador já tenha adaptado o veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Precária é a autorização que não garante um direito definitivo. A autoridade pode revê-la conforme o interesse público. O gasto com a adaptação não torna a autorização intocável.",
-  "pegadinha": "Achar que o prazo fixado dá direito de usar a autorização até o fim.",
-  "conhecimento": "Autorização precária: pode ser revista a qualquer tempo pela autoridade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-06",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "encosto de cabeça",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se algum item foi acrescentado à lista.",
-  "enunciado": "Na adaptação da carroceria, os bancos devem ter espuma, encosto, cinto de segurança e encosto de cabeça para cada passageiro, todos fixados na estrutura da carroceria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução pede bancos com espuma, encosto e cinto, presos na estrutura. O encosto de cabeça não está nessa lista. O item acrescentou uma exigência que a norma não faz.",
-  "pegadinha": "O encosto do banco existe na regra; o de cabeça, não.",
-  "conhecimento": "Bancos: espuma, encosto e cinto, fixados na estrutura da carroceria (Res. 508/2014).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-07",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "ferramentas dos trabalhadores",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a carga divide o mesmo ambiente com as pessoas.",
-  "enunciado": "A vedação de carga no mesmo ambiente dos passageiros não impede que o veículo leve as ferramentas dos trabalhadores, desde que em compartimento resistente e fixo, separado do espaço das pessoas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A norma quer evitar que objetos soltos atinjam as pessoas. Com compartimento próprio, resistente e fixo, as ferramentas ficam em ambiente separado. Nesse caso, a proibição não é desrespeitada.",
-  "pegadinha": "Ler a proibição como se nenhum material pudesse ir no veículo.",
-  "conhecimento": "Ferramentas: compartimento resistente, fixo e separado dos passageiros.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-08",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "itinerário diferente",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a viagem está dentro do que foi autorizado.",
-  "enunciado": "O transportador que tem autorização em vigor, mas leva os passageiros por itinerário diferente do autorizado, comete infração leve, por portar documento que não corresponde à viagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sair do itinerário autorizado equivale a transportar sem autorização. A conduta cai no art. 230, II, que é infração gravíssima, com multa e remoção. A autorização só cobre o trajeto nela descrito.",
-  "pegadinha": "Por haver autorização válida, a falha parece só de documento.",
-  "conhecimento": "Fora do itinerário autorizado: art. 230, II, gravíssima, com remoção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-09",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "espaço e categoria",
-  "dificuldade": 5,
-  "raciocinio": "Primeiro achar a lotação, depois a categoria.",
-  "enunciado": "Um veículo de carga com PBT de 3.200 kg, sem passageiros na cabine, foi autorizado a levar o máximo de pessoas que cabe em 315 dm² de espaço útil na carroceria. Para conduzi-lo nessa lotação, exige-se a categoria D.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cada pessoa precisa de 35 dm². A conta é 315 ÷ 35 = 9 pessoas. São mais de oito lugares, sem contar o condutor, o que exige a categoria D e o curso especializado. O peso baixo não muda isso.",
-  "pegadinha": "Parar no PBT de até 3.500 kg e responder categoria B.",
-  "conhecimento": "35 dm² por pessoa; acima de 8 lugares, categoria D com curso especializado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-10",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "excesso de passageiros",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há um artigo específico para a conduta.",
-  "enunciado": "Levar mais pessoas do que o número autorizado na carroceria adaptada configura a mesma infração de quem faz o transporte sem autorização, pois o excesso torna sem efeito o documento expedido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O excesso tem infração própria: lotação excedente, do art. 231, VII, do CTB. O transporte sem autorização cai no art. 230, II. O excesso não apaga a autorização que existe.",
-  "pegadinha": "A ideia de perda de efeito parece lógica, mas a norma separa as condutas.",
-  "conhecimento": "Acima da lotação: art. 231, VII. Sem autorização: art. 230, II.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-11",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "certificado e vistoria",
-  "dificuldade": 5,
-  "raciocinio": "Contar as etapas até a liberação.",
-  "enunciado": "Depois de adaptado, o veículo de carga não pode iniciar o transporte de passageiros só com o Certificado de Segurança Veicular, pois ainda depende de vistoria da autoridade que concede a autorização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas verificações. A instituição técnica licenciada emite o certificado. Depois, a autoridade que concede a autorização faz a vistoria do veículo. Uma não substitui a outra.",
-  "pegadinha": "Achar que o certificado técnico encerra o controle.",
-  "conhecimento": "Veículo adaptado: certificado de segurança mais vistoria da autoridade competente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-12",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "falta do curso especializado",
-  "dificuldade": 5,
-  "raciocinio": "Identificar o que falta: a categoria ou o curso.",
-  "enunciado": "Com categoria D, mas sem o curso especializado, o condutor que leva doze passageiros em veículo de carga adaptado comete a infração de conduzir com habilitação de categoria diferente da exigida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A categoria do condutor está certa. O que falta é o curso. O CTB tem inciso próprio para isso: art. 162, VII, infração gravíssima, com multa simples. A categoria diferente está no art. 162, III, com multa de duas vezes.",
-  "pegadinha": "As duas são gravíssimas, mas são infrações distintas.",
-  "conhecimento": "Sem o curso obrigatório: art. 162, VII. Categoria diferente: art. 162, III.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-13",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "contagem dos doze meses",
-  "dificuldade": 5,
-  "raciocinio": "Separar quando o ponto entra de como se conta o período.",
-  "enunciado": "Para abrir o processo de suspensão por pontos, o período de doze meses é apurado pelas datas em que as infrações foram cometidas, embora os pontos só sejam computados após encerrada a instância administrativa de cada multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São dois momentos diferentes. O ponto só entra depois que a defesa da multa se esgota. Mas a conta dos doze meses olha o dia em que cada infração aconteceu.",
-  "pegadinha": "Contar o período pela data em que os pontos foram lançados.",
-  "conhecimento": "Doze meses: datas das infrações. Pontos: só após encerrada a instância da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-14",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "curso preventivo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a condição final existe mesmo para o curso.",
-  "enunciado": "O motorista profissional que soma trinta pontos em doze meses pode fazer o curso preventivo de reciclagem, desde que as infrações já estejam com a instância administrativa encerrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução dispensa essa exigência para o curso preventivo. Nem é preciso que os pontos estejam lançados no Renach. O curso existe para evitar a suspensão, e esperar o fim dos recursos tiraria sua utilidade.",
-  "pegadinha": "Levar para o curso a regra usada na abertura do processo de suspensão.",
-  "conhecimento": "Curso preventivo: atividade remunerada, de 30 a 39 pontos, sem exigir fim dos recursos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-15",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "início pela entrega",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual dos dois fatos acontece antes.",
-  "enunciado": "Se o condutor não recorre da suspensão e entrega o documento físico antes de vencer o prazo, o cumprimento da penalidade começa na entrega, e não quinze dias depois do fim do prazo de recurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra geral, sem recurso, é começar 15 dias corridos depois do prazo para recorrer. A entrega do documento antecipa esse início. Vale o que ocorrer primeiro.",
-  "pegadinha": "Aplicar os 15 dias mesmo quando o documento já foi entregue.",
-  "conhecimento": "Sem recurso: 15 dias corridos após o prazo, ou na entrega do documento, se vier antes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-16",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "documento furtado",
-  "dificuldade": 5,
-  "raciocinio": "Pensar no que a norma faz diante da omissão do condutor.",
-  "enunciado": "Se o condutor punido com a suspensão teve o documento físico furtado e não providenciou a segunda via, o cumprimento da penalidade só começa quando o novo documento for expedido e juntado ao processo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O condutor deve tirar a segunda via e juntá-la ao processo. Se não fizer isso, a suspensão começa mesmo assim, em 10 dias corridos. A falta do documento não adia a pena sem limite.",
-  "pegadinha": "Parece justo esperar o documento, mas isso deixaria a pena nas mãos do infrator.",
-  "conhecimento": "Documento perdido ou furtado sem segunda via: cumprimento em 10 dias corridos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-17",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "suspensão pelo toxicológico",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual foi a origem da suspensão.",
-  "enunciado": "A suspensão decorrente de resultado positivo no exame toxicológico periódico é aplicada pelo órgão de registro da habilitação e, ao contrário da suspensão por pontos, não exige curso de reciclagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A suspensão por exame positivo dura três meses. O CTB proíbe somar outras penalidades a ela, mesmo acessórias. Por isso não se exige a reciclagem, obrigatória na suspensão por pontos.",
-  "pegadinha": "Achar que toda suspensão termina com curso de reciclagem.",
-  "conhecimento": "Toxicológico positivo: 3 meses, pelo órgão de registro, sem reciclagem (art. 148-A, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-18",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "contraprova do toxicológico",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar sempre qual é o efeito do recurso.",
-  "enunciado": "O condutor da categoria E com resultado positivo no exame toxicológico periódico tem direito à contraprova e ao recurso administrativo, ficando a suspensão sobrestada até a decisão final.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB garante a contraprova e o recurso, mas sem efeito suspensivo. Ou seja, a suspensão produz efeitos enquanto eles são analisados. A primeira parte está certa; a parte final, não.",
-  "pegadinha": "O direito ao recurso é verdadeiro e esconde o erro sobre o seu efeito.",
-  "conhecimento": "Contraprova e recurso no toxicológico: garantidos, sem efeito suspensivo (art. 148-A, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-19",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "início da prescrição",
-  "dificuldade": 5,
-  "raciocinio": "Ver a partir de quando o órgão já podia agir.",
-  "enunciado": "Na suspensão por acúmulo de pontos, a prescrição da pretensão punitiva começa no dia seguinte ao encerramento da instância administrativa da multa que completou a pontuação, e não na data da última infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Enquanto a multa ainda pode ser discutida, os pontos não estão firmes. Só com o fim da instância da multa que completou a soma é possível abrir o processo. Por isso o prazo de cinco anos começa no dia seguinte.",
-  "pegadinha": "Usar a data da infração, que vale em outros casos.",
-  "conhecimento": "Pontos: a prescrição punitiva, de 5 anos, conta do fim da instância da multa que completou a soma.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-20",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "endereço desatualizado",
-  "dificuldade": 5,
-  "raciocinio": "Ver de quem foi a falha que causou a devolução.",
-  "enunciado": "A notificação de instauração do processo de suspensão devolvida porque o condutor não atualizou o endereço no Renach é inválida, devendo ser repetida por edital.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cabe ao condutor manter o endereço em dia. Se a notificação volta por esse motivo, ela é válida para todos os efeitos. O edital fica para quando as tentativas por via postal e pessoal se esgotam.",
-  "pegadinha": "A ampla defesa faz parecer que a devolução sempre anula a notificação.",
-  "conhecimento": "Notificação devolvida por endereço desatualizado no Renach: válida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-21",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "falta do curso após o prazo",
-  "dificuldade": 5,
-  "raciocinio": "Separar atos sobre o documento de atos de defesa.",
-  "enunciado": "Terminado o prazo da suspensão sem que o condutor tenha feito o curso de reciclagem, a restrição registrada no Renach impede a renovação do documento, mas não a apresentação de recurso administrativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A restrição impede devolver ou renovar o documento, emitir segunda via física e emitir a permissão internacional. O direito de recorrer não entra nessa lista, porque faz parte da defesa.",
-  "pegadinha": "Achar que a restrição bloqueia qualquer ato do condutor.",
-  "conhecimento": "Sem reciclagem: restrição impede devolução, renovação, 2ª via e PID, mas não o recurso.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-22",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "sinistro grave e novos exames",
-  "dificuldade": 5,
-  "raciocinio": "Procurar se a lei diz “deverá” ou “poderá”.",
-  "enunciado": "O condutor envolvido em sinistro grave deve ser submetido a novos exames, independentemente de decisão da autoridade de trânsito, da mesma forma que o condenado por delito de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o condenado, os novos exames são obrigatórios. Para o envolvido em sinistro grave, eles dependem do juízo da autoridade executiva estadual de trânsito, com ampla defesa. O CTB usa “deverá” em um caso e “poderá” no outro.",
-  "pegadinha": "Os dois casos estão no mesmo artigo, mas com regras diferentes.",
-  "conhecimento": "Condenado: deverá fazer novos exames. Sinistro grave: poderá, a juízo da autoridade (art. 160).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-23",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "prescrição da pena e exames",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o efeito é penal ou administrativo.",
-  "enunciado": "O condenado por delito de trânsito deve ser submetido a novos exames para voltar a dirigir, ainda que se reconheça a prescrição com base na pena concretizada na sentença.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 160 do CTB diz que os novos exames independem do reconhecimento dessa prescrição. A prescrição afasta a pena criminal. A exigência de provar que sabe dirigir continua.",
-  "pegadinha": "Achar que a prescrição apaga todos os efeitos da condenação.",
-  "conhecimento": "Novos exames do condenado: exigidos mesmo com prescrição pela pena concretizada (art. 160).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-24",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "mudança de estado",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem abriu o processo.",
-  "enunciado": "Se o condutor transferir o prontuário para outro estado durante o processo de suspensão, o órgão de destino assume o processo e aplica a penalidade, por passar a ser o órgão de registro da habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O processo é concluído pelo órgão que o instaurou, mesmo com a transferência do prontuário. O órgão de destino não assume o caso. A mudança é permitida, pois o processo em curso não cria restrição no prontuário.",
-  "pegadinha": "Como a suspensão por pontos cabe ao órgão de registro, parece que o processo acompanha o prontuário.",
-  "conhecimento": "Conclui o processo o órgão que o instaurou, mesmo após a transferência do prontuário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-01",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "prescrição na cassação",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que causou a cassação.",
-  "enunciado": "Na cassação por dirigir com o direito suspenso, a prescrição punitiva conta-se da data do fato, ao passo que, na cassação por reincidência, começa no dia seguinte ao fim da instância administrativa da multa reincidente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem dirige suspenso já pratica, naquele dia, o fato que leva à cassação. Na reincidência, é preciso que a segunda multa se confirme. Por isso o início dos cinco anos é diferente em cada caso.",
-  "pegadinha": "Usar o mesmo início de prazo para as duas hipóteses.",
-  "conhecimento": "Dirigir suspenso: data do fato. Reincidência: dia seguinte ao fim da instância da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-02",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "excesso de velocidade repetido",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a infração na lista do art. 263, II.",
-  "enunciado": "O condutor que, em oito meses, é autuado duas vezes por transitar em velocidade superior à máxima em mais de 50% sujeita-se à cassação, pois repetiu infração que prevê, por si só, a suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nem toda infração com suspensão específica leva à cassação quando se repete. A lista do art. 263, II, é fechada, e o art. 218 não está nela. Nesse caso, a reincidência aumenta a suspensão, que vai de 8 a 18 meses.",
-  "pegadinha": "Achar que repetir qualquer infração autossuspensiva gera cassação.",
-  "conhecimento": "Reincidência com cassação: art. 162, III, e arts. 163, 164, 165, 173, 174 e 175.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-03",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "qualquer veículo",
-  "dificuldade": 5,
-  "raciocinio": "Reparar na expressão “qualquer veículo”.",
-  "enunciado": "O condutor suspenso por infração cometida com automóvel que é flagrado pilotando motocicleta durante o período da penalidade fica sujeito à cassação, ainda que o veículo seja de categoria diversa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A suspensão atinge o direito de dirigir como um todo. O art. 263, I, do CTB fala em conduzir “qualquer veículo”. Trocar de veículo ou de categoria não afasta a cassação.",
-  "pegadinha": "Pensar que a suspensão vale só para a categoria do veículo da infração.",
-  "conhecimento": "Suspenso que conduz qualquer veículo: cassação (CTB, art. 263, I).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-04",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "habilitação obtida por fraude",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o problema está na conduta ou na origem do documento.",
-  "enunciado": "Constatada, em processo administrativo, irregularidade na expedição da habilitação, a autoridade expedidora deve aplicar a cassação, podendo o titular pedir a reabilitação depois de dois anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O documento expedido com irregularidade é cancelado, e não cassado. A cassação é penalidade por conduta do condutor habilitado. O cancelamento desfaz um documento que nem deveria existir.",
-  "pegadinha": "Cancelamento e cassação retiram o documento, mas são institutos diferentes.",
-  "conhecimento": "Irregularidade na expedição: cancelamento pela autoridade expedidora (art. 263, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-05",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "meios de prova",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a norma limita o tipo de prova.",
-  "enunciado": "A prova de que o condutor dirigiu durante a suspensão pode ser feita por qualquer meio admitido em direito, não se restringindo ao flagrante constatado pelo agente em uma abordagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A resolução aceita qualquer meio de prova admitido em direito. A abordagem é a forma mais comum, mas não a única. Imagens e documentos, por exemplo, também podem demonstrar quem dirigia.",
-  "pegadinha": "Tratar a abordagem como requisito absoluto da cassação.",
-  "conhecimento": "Dirigir suspenso: prova por qualquer meio admitido em direito (Res. 723/2018).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-06",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "condenação ainda recorrível",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a decisão já é definitiva.",
-  "enunciado": "A condenação por receptação praticada com o uso de veículo, quando confirmada em segunda instância, autoriza a cassação da habilitação por cinco anos, mesmo que ainda caiba recurso aos tribunais superiores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 278-A do CTB exige decisão judicial transitada em julgado. Enquanto couber recurso, a cassação com esse fundamento não é possível. Nessa fase, o juiz pode, no máximo, decretar medida cautelar.",
-  "pegadinha": "O crime e o prazo estão certos, e o erro está no momento.",
-  "conhecimento": "Art. 278-A: cassação por 5 anos só com condenação transitada em julgado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-07",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "condenado sem habilitação",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o condenado tinha habilitação.",
-  "enunciado": "Quem nunca foi habilitado e é condenado em definitivo por descaminho praticado com o uso de veículo fica proibido de obter a habilitação para dirigir pelo prazo de cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Não é possível cassar um documento que não existe. Por isso o art. 278-A prevê outra consequência para quem não tem habilitação: a proibição de obtê-la por cinco anos.",
-  "pegadinha": "Concluir que, sem documento para cassar, não há nenhuma consequência.",
-  "conhecimento": "Art. 278-A: cassação para o habilitado; proibição de obter para o não habilitado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-08",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "momento de abrir o processo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se uma decisão depende da outra.",
-  "enunciado": "Flagrado o condutor dirigindo com o direito suspenso, o processo de cassação deve ser aberto de imediato, e corre ao mesmo tempo que a defesa apresentada contra a multa por essa infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O processo de cassação só é aberto depois de esgotada a defesa da infração cometida durante a suspensão. Se a multa cair, a cassação perde sua base. Correr ao mesmo tempo é regra de outro caso: multa e suspensão específica.",
-  "pegadinha": "Levar para a cassação a regra dos processos ao mesmo tempo, própria da suspensão.",
-  "conhecimento": "Cassação por dirigir suspenso: aberta após o fim da defesa da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-09",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "volta após a cassação",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que se exige ao fim de cada penalidade.",
-  "enunciado": "Depois de dois anos da cassação por reincidência, o condutor não recupera a habilitação só com o curso de reciclagem, pois a reabilitação exige todos os exames necessários à habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O curso de reciclagem basta para quem cumpriu a suspensão por pontos. Na cassação, a pessoa perde o documento e precisa fazer de novo todos os exames. Até concluí-los, continua sem poder dirigir.",
-  "pegadinha": "Trocar a exigência da suspensão pela da cassação.",
-  "conhecimento": "Reabilitação: 2 anos, mais todos os exames necessários à habilitação (art. 263, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-10",
-  "materia": "transito",
-  "aula": "transito-20",
-  "topico": "Vidros e películas",
-  "subassunto": "isenção do blindado",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o veículo tem regra própria.",
-  "enunciado": "O automóvel blindado pode ter transmitância luminosa inferior a 70% no para-brisa sem cometer infração por esse motivo, isenção que alcança também os vidros de reposição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O vidro blindado é mais grosso e deixa passar menos luz. Por isso a norma o dispensa do mínimo de 70% e do tipo comum de vidro de segurança. A dispensa vale igualmente quando o vidro é trocado.",
-  "pegadinha": "Aplicar o limite de 70% a todo para-brisa, sem exceção.",
-  "conhecimento": "Blindado: isento do mínimo de 70%, inclusive nos vidros de reposição (Res. 960/2022).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-11",
-  "materia": "transito",
-  "aula": "transito-20",
-  "topico": "Vidros e películas",
-  "subassunto": "película refletiva atrás",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a regra fala de escurecimento ou de reflexo.",
-  "enunciado": "A película refletiva, vedada no para-brisa e nas laterais dianteiras, é admitida no vidro traseiro, desde que o veículo tenha retrovisores externos dos dois lados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A película refletiva é proibida em qualquer vidro do veículo. Os retrovisores dos dois lados liberam apenas o escurecimento do vidro traseiro com película não refletiva. Eles não mudam a proibição.",
-  "pegadinha": "A condição dos dois retrovisores existe, mas trata da transmitância do vidro traseiro.",
-  "conhecimento": "Película refletiva: proibida em todos os vidros, seja qual for a transmitância.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase nominal e período",
-  "dificuldade": 5,
-  "raciocinio": "Separe os avisos e procure verbos em cada um.",
-  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
-  "pegadinha": "Um nome de ação pode parecer verbo.",
-  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Limites da oração",
-  "dificuldade": 5,
-  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
-  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
-  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
-  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem indireta com complemento antecipado",
-  "dificuldade": 5,
-  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
-  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
-  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
-  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Locução verbal e infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
-  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
-  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
-  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período simples e termos em série",
-  "dificuldade": 5,
-  "raciocinio": "Examine o que cada ocorrência de “e” une.",
-  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
-  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
-  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período composto por coordenação",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
-  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
-  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
-  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período misto com oração intercalada",
-  "dificuldade": 5,
-  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
-  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
-  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
-  "conhecimento": "O período misto reúne subordinação e coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem direta e sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
-  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
-  "pegadinha": "Há duas diferenças em relação à ordem direta.",
-  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Subordinação em sequência",
-  "dificuldade": 5,
-  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
-  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
-  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
-  "conhecimento": "A classificação como misto exige que também haja coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Oração com particípio",
-  "dificuldade": 5,
-  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
-  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
-  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
-  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase verbal com oração no lugar de um nome",
-  "dificuldade": 5,
-  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
-  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
-  "pegadinha": "A atividade descrita no começo parece um simples nome.",
-  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Valor adversativo de “e”",
-  "dificuldade": 5,
-  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
-  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
-  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
-  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Coordenação assindética e sindética",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
-  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
-  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
-  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Explicação de uma hipótese",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
-  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
-  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
-  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Alternância entre orações",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
-  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
-  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
-  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-16",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conclusão e explicação com “pois”",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
-  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
-  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
-  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-17",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Independência sintática e retomada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
-  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
-  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
-  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-18",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Causa de um acontecimento",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
-  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
-  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
-  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-19",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Adição de fatos negativos",
-  "dificuldade": 5,
-  "raciocinio": "Teste o sentido de “e também não” no lugar de “nem”.",
-  "enunciado": "“Não houve alteração no trajeto nem aumentou o tempo de viagem.” A oração cujo verbo é “aumentou” classifica-se como coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Identifique “houve” e “aumentou”. O que se acrescenta à informação sobre o trajeto? O tempo de viagem também não aumentou. “Nem” liga as orações e soma duas negativas, o que caracteriza a adição.",
-  "pegadinha": "A presença de duas negativas pode sugerir exclusão entre possibilidades.",
-  "conhecimento": "A conjunção “nem” pode somar uma negação a outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-20",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Contraste sem conjunção",
-  "dificuldade": 5,
-  "raciocinio": "Procure a palavra que liga as declarações sobre o parque.",
-  "enunciado": "“Uns defendiam a abertura do parque ao público, outros exigiam o fechamento definitivo.” A oposição de sentido entre as orações permite classificar a segunda como sindética adversativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “defendiam” e “exigiam”. Alguma palavra liga uma oração à outra? “Outros” indica quem exigia o fechamento. Há contraste, mas a segunda oração é assindética, ou seja, vem sem conjunção.",
-  "pegadinha": "É possível perceber oposição mesmo sem a palavra “mas”.",
-  "conhecimento": "A relação de sentido entre duas orações não basta para classificar a segunda como sindética.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-21",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conclusão com “logo”",
-  "dificuldade": 5,
-  "raciocinio": "Confira se “logo” situa um fato no tempo ou liga uma dedução ao seu fundamento.",
-  "enunciado": "“Só a entrada lateral dá acesso ao depósito e essa entrada esteve trancada a noite inteira, logo ninguém entrou no depósito durante a madrugada.” A última oração é coordenada sindética conclusiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “dá”, “esteve” e “entrou”. O que se deduz das duas informações sobre a única entrada? Ninguém passou por ela de madrugada. “Logo” liga essa conclusão às informações anteriores.",
-  "pegadinha": "A referência à madrugada favorece a leitura de “logo” como indicação de tempo.",
-  "conhecimento": "Uma oração conclusiva pode reunir o resultado de um raciocínio baseado em várias declarações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-22",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Alcance da coordenação alternativa",
-  "dificuldade": 5,
-  "raciocinio": "Delimite a unidade ligada por cada ocorrência de “ou”.",
-  "enunciado": "Em “O candidato envia o comprovante por carta ou por mensagem eletrônica ou comparece pessoalmente ao balcão”, apenas a segunda ocorrência de “ou” introduz oração coordenada alternativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Identifique “envia” e “comparece”. Que escolhas o primeiro “ou” oferece? Duas formas de envio ligadas ao mesmo verbo. O segundo opõe o envio ao comparecimento e liga duas orações alternativas, que apresentam opções.",
-  "pegadinha": "A primeira escolha ocorre dentro de uma única oração.",
-  "conhecimento": "A conjunção alternativa pode unir termos de uma oração ou unir orações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-23",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conjunção adversativa deslocada",
-  "dificuldade": 5,
-  "raciocinio": "Procure uma conjunção também entre o sujeito e o verbo da segunda oração.",
-  "enunciado": "“Duplicou a oferta de ônibus no horário de pico, a espera nos pontos, porém, ficou ainda maior.” Em relação à primeira oração, a de verbo “ficou” é coordenada assindética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “duplicou” e “ficou”. Que palavra marca a oposição entre mais ônibus e maior espera? “Porém” liga as orações mesmo no meio da segunda. Ela é sindética, pois tem conjunção, e adversativa, pois expressa contraste.",
-  "pegadinha": "A conjunção aparece depois do sujeito.",
-  "conhecimento": "A conjunção “porém” pode ligar orações mesmo fora da posição inicial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Núcleo do predicado nominal",
-  "dificuldade": 5,
-  "raciocinio": "Reponha o sujeito antes do verbo e localize a qualidade atribuída a ele.",
-  "enunciado": "“Ainda parecia remota, mesmo entre os mais otimistas, a possibilidade de resgate.” O núcleo do predicado nominal antecede o sujeito e corresponde ao vocábulo “remota”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “parecia”. Como parecia a possibilidade de resgate? Parecia remota. O verbo liga o sujeito a essa qualidade, por isso “remota” é a palavra central do predicado nominal.",
-  "pegadinha": "A proximidade de “remota” com o verbo esconde a distância até o sujeito.",
-  "conhecimento": "No predicado nominal, o nome que caracteriza o sujeito pode vir antes dele.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Dois empregos de continuar",
-  "dificuldade": 5,
-  "raciocinio": "Verifique o que se prolonga em cada trecho.",
-  "enunciado": "“O debate continuou acalorado até o intervalo e continuou por mais uma hora depois do jantar.” Nas duas ocorrências, “continuou” exerce a função de verbo de ligação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare os dois usos de “continuou”. Como estava o debate no primeiro trecho? “Acalorado” indica seu estado, ligado a ele pelo verbo. No segundo, “continuou” significa “prosseguiu” e tem sentido próprio. A hora adicional indica duração.",
-  "pegadinha": "A repetição da forma verbal sugere que a função também se repete.",
-  "conhecimento": "O verbo continuar pode ligar o sujeito a um estado ou expressar por si só a ideia de prosseguimento.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Adjetivo dentro do objeto",
-  "dificuldade": 5,
-  "raciocinio": "Separe o nome do fenômeno registrado de uma possível avaliação feita pelo aparelho.",
-  "enunciado": "“Durante a madrugada, o sismógrafo registrou uma leve oscilação do solo.” O predicado é verbo-nominal, com núcleos em “registrou” e “leve”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Parta de “registrou”. O aparelho registrou o quê? Uma leve oscilação do solo. “Leve” acompanha o nome “oscilação” dentro da resposta e funciona como adjunto adnominal. O predicado é verbal e sua palavra central é “registrou”.",
-  "pegadinha": "Um adjetivo dentro do predicado pode fazer parte do próprio objeto.",
-  "conhecimento": "O adjetivo que integra o grupo do substantivo como adjunto adnominal não constitui núcleo do predicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Predicativo anterior ao objeto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o alvo da avaliação mesmo que ele apareça no fim.",
-  "enunciado": "“Por unanimidade, os revisores julgaram prematura a divulgação dos resultados preliminares.” A função de predicativo do objeto é exercida por “prematura”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “julgaram”. O que os revisores julgaram? A divulgação dos resultados preliminares. Que avaliação fizeram dela? “Prematura” expressa essa avaliação do objeto e por isso é seu predicativo.",
-  "pegadinha": "A avaliação aparece antes daquilo que se avalia.",
-  "conhecimento": "O predicativo do objeto pode preceder o termo ao qual atribui uma qualidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Substantivo no predicado nominal",
-  "dificuldade": 5,
-  "raciocinio": "Distingua a função atribuída ao sujeito da palavra que a especifica.",
-  "enunciado": "“A antiga estação de trens é hoje um importante centro cultural.” O adjetivo “importante” constitui o núcleo do predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “é”. O que a estação é hoje? Um importante centro cultural. A palavra central desse predicativo, que identifica a estação, é “centro”. “Importante” apenas caracteriza esse centro.",
-  "pegadinha": "O adjetivo chama mais atenção que o substantivo que ele modifica.",
-  "conhecimento": "Um substantivo pode ser o núcleo da expressão que funciona como predicativo do sujeito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Predicativo do sujeito com objeto expresso",
-  "dificuldade": 5,
-  "raciocinio": "Compare os núcleos do predicado antes e depois da retirada do adjetivo.",
-  "enunciado": "“Os bolsistas receberam, incrédulos, a notícia da prorrogação do prazo.” A supressão de “incrédulos” alteraria a classificação do predicado de verbo-nominal para verbal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “receberam”. Quem estava incrédulo ao receber a notícia? Os bolsistas, sujeito da oração. A ação e esse estado do sujeito formam o predicado verbo-nominal. Sem “incrédulos”, resta a ação e o predicado passa a ser verbal.",
-  "pegadinha": "A frase continua completa sem o adjetivo, mas o tipo de predicado muda.",
-  "conhecimento": "O predicado verbo-nominal pode indicar uma ação sobre um objeto e um estado de quem age.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-07",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Mudança de predicação de virar",
-  "dificuldade": 5,
-  "raciocinio": "Compare o sentido de movimento com o de transformação.",
-  "enunciado": "“Na curva, o caminhão virou e a carga virou sucata.” Apenas na segunda oração a forma verbal “virou” liga o sujeito a um predicativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Examine “virou” em cada trecho. O que aconteceu com o caminhão? Ele tombou. E a carga se tornou o quê? “Sucata” indica o que ela passou a ser e funciona como predicativo do sujeito.",
-  "pegadinha": "O mesmo verbo descreve o acidente e a transformação da carga.",
-  "conhecimento": "Com sentido de tornar-se, virar funciona como verbo de ligação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-08",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Predicativo do objeto e resultado da ação",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a que termo se atribui o estado resultante.",
-  "enunciado": "“O calor que vinha do motor deixou insuportável o ambiente da cabine.” No predicado de “deixou”, o termo “insuportável” exerce a função de predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Isole “deixou”. Que ambiente o calor deixou insuportável? O ambiente da cabine. Esse ambiente é o objeto, aquilo que sofreu o efeito do calor. “Insuportável” indica o estado do ambiente e é predicativo do objeto.",
-  "pegadinha": "O calor também poderia ser descrito como insuportável em outra frase.",
-  "conhecimento": "O estado atribuído ao objeto como resultado de uma ação é predicativo desse objeto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-09",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Sujeito posposto com faltar",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que falta e a quem faz falta.",
-  "enunciado": "“Aos mapas da primeira edição faltavam, segundo a equipe de campo, as indicações de altitude.” O segmento “as indicações de altitude” exerce a função de objeto direto de “faltavam”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “faltavam” e deixe de lado o comentário da equipe. Que informações faltavam aos mapas? As indicações de altitude. São elas que faltavam, por isso formam o sujeito posposto, isto é, colocado depois do verbo.",
-  "pegadinha": "A presença de um termo com “aos” sugere que o verbo também tenha um objeto direto.",
-  "conhecimento": "O que falta exerce a função de sujeito de faltar nesse uso.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-10",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objeto direto antes do sujeito",
-  "dificuldade": 5,
-  "raciocinio": "Reordene a frase começando por quem pratica a ação.",
-  "enunciado": "“Esse trecho da serra nem os condutores mais experientes percorrem sem receio.” O objeto direto de “percorrem” antecede tanto o verbo quanto o sujeito da oração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Comece por “percorrem”. Quem percorre? Os condutores mais experientes. Eles percorrem o quê? “Esse trecho da serra” completa o verbo sem preposição e é o objeto direto que abre a frase.",
-  "pegadinha": "O primeiro grupo de palavras pode parecer o sujeito por ocupar a posição inicial.",
-  "conhecimento": "O objeto direto pode aparecer antes do conjunto formado pelo sujeito e pelo verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-11",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome o e destinatário expresso",
-  "dificuldade": 5,
-  "raciocinio": "Recupere o termo representado pelo pronome e localize o destinatário.",
-  "enunciado": "“O arquivo guardava um mapa inédito. Quando o pesquisador o mostrou aos visitantes, ninguém reconheceu o litoral.” O pronome “o” e “aos visitantes” são, respectivamente, objetos direto e indireto de “mostrou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “mostrou”. O pesquisador mostrou o quê? O mapa, retomado pelo objeto direto “o”. Mostrou a quem? “Aos visitantes” indica o destinatário e completa o verbo como objeto indireto.",
-  "pegadinha": "Há dois usos de “o” muito próximos antes de “mostrou”.",
-  "conhecimento": "Mostrar algo a alguém reúne um objeto direto e um indireto, mesmo com um deles representado por pronome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-12",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Mesma pessoa em funções diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Compare o papel da passageira em cada ação.",
-  "enunciado": "“Assim que a passageira entrou no posto, a atendente a reconheceu e lhe ofereceu água.” Os pronomes “a” e “lhe”, referentes à passageira, desempenham a mesma função sintática.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare “reconheceu” e “ofereceu”. Reconheceu quem? A passageira, representada pelo objeto direto “a”. Ofereceu água a quem? O destinatário é a passageira, agora representada pelo objeto indireto “lhe”.",
-  "pegadinha": "A identidade da pessoa retomada pode sugerir identidade de função.",
-  "conhecimento": "Uma mesma pessoa pode ser objeto direto de um verbo e indireto de outro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-13",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Intransitivo com sujeito entre o verbo e a expressão de lugar",
-  "dificuldade": 5,
-  "raciocinio": "Separe o fenômeno observado do lugar em que ocorre.",
-  "enunciado": "“Mal cessou a chuva, brotaram pequenos cogumelos entre as tábuas da passarela.” Na segunda oração, “brotaram” é intransitivo e tem como sujeito “pequenos cogumelos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “brotaram”. O que brotou? Pequenos cogumelos, o sujeito. “Entre as tábuas da passarela” indica onde isso ocorreu. O verbo é intransitivo, pois tem sentido completo sem objeto.",
-  "pegadinha": "O nome logo após o verbo pode ser confundido com um complemento.",
-  "conhecimento": "Um verbo intransitivo pode vir antes do sujeito e ter ao lado uma indicação de lugar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-14",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objeto indireto deslocado e expressão de tempo",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada grupo iniciado por preposição ao sentido do verbo.",
-  "enunciado": "“De novas medições dependia, desde o início, a liberação da ponte.” A expressão “De novas medições” é objeto indireto de “dependia”, verbo empregado como transitivo direto e indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “dependia”. O que dependia de novas medições? A liberação da ponte é o sujeito. Dependia de quê? “De novas medições” é o único objeto, ligado por preposição, e o verbo é transitivo indireto.",
-  "pegadinha": "A posição final do sujeito sugere a presença de um segundo objeto.",
-  "conhecimento": "O verbo transitivo indireto tem objeto indireto e dispensa objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-15",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome lo e objeto indireto nominal",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua o complemento de cada verbo com o nome do documento.",
-  "enunciado": "“Embora discordasse do parecer, a relatora decidiu anexá-lo ao processo.” O pronome “lo” exerce, em relação a “anexar”, a mesma função que “do parecer” exerce em relação a “discordasse”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare “discordasse” e “anexar”. Discordava de quê? “Do parecer” completa o verbo com preposição e é objeto indireto. Ia anexar o quê? “Lo” representa o parecer sem preposição e é objeto direto.",
-  "pegadinha": "O mesmo documento aparece nas duas ações sob formas diferentes.",
-  "conhecimento": "A função do pronome depende da relação com o verbo que ele completa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-16",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome la e objeto direto de outro verbo",
-  "dificuldade": 5,
-  "raciocinio": "Compare o que se pretende preservar com o que se digitaliza.",
-  "enunciado": "“Para preservá-la do desgaste, os técnicos digitalizaram a única cópia do filme.” O pronome “la” exerce, em relação a “preservar”, a função que “a única cópia do filme” exerce em relação a “digitalizaram”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “preservar” e “digitalizaram”. Preservar o quê? A cópia, representada por “la”. Os técnicos digitalizaram o quê? A mesma cópia completa os dois verbos sem preposição, como objeto direto.",
-  "pegadinha": "O pronome aparece antes da expressão que identifica o material.",
-  "conhecimento": "Um pronome e um grupo de palavras podem exercer a função de objeto direto de verbos distintos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-17",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome no com verbo bitransitivo",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o bem cedido de quem o recebeu.",
-  "enunciado": "“Os agricultores dispunham de um galpão e cederam-no aos desabrigados durante a enchente.” Em “cederam-no”, o pronome que retoma “um galpão” funciona como objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Examine “cederam”. Cederam o quê? O galpão, representado pelo objeto direto “no”. Cederam a quem? “Aos desabrigados” é o objeto indireto, que indica quem recebeu o galpão.",
-  "pegadinha": "O galpão aparece primeiro em um complemento iniciado por “de”.",
-  "conhecimento": "Em ceder algo a alguém, o pronome que representa a coisa cedida funciona como objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-18",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome na e sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem executa a ação e o que ela atinge.",
-  "enunciado": "“A trilha desaparecia sob a vegetação. Conheciam-na bem os guias mais antigos da região.” Na segunda oração, o objeto direto de “conheciam” está expresso antes do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “conheciam”. Quem conhecia? Os guias mais antigos da região. Conheciam o quê? O pronome “na” representa a trilha e é o objeto direto, colocado antes dos guias.",
-  "pegadinha": "O nome depois de “bem” pode parecer o objeto de conhecer.",
-  "conhecimento": "O pronome “na” pode representar o objeto direto mesmo quando o sujeito vem no fim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-19",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Dois termos com de e verbos distintos",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que pertence ao grupo do objeto e o que completa diretamente outro verbo.",
-  "enunciado": "“O laboratório descartou os frascos de vidro, mas ainda precisa de recipientes de metal.” Os segmentos “de vidro” e “de recipientes de metal” são objetos indiretos dos respectivos verbos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Separe “descartou” de “precisa”. Descartou o quê? “Os frascos de vidro” é o objeto direto inteiro, e “de vidro” indica o material dos frascos. Precisa de quê? Só “de recipientes de metal” completa um verbo com preposição e é objeto indireto.",
-  "pegadinha": "A repetição de “de” oculta a diferença entre parte de um objeto e um objeto inteiro.",
-  "conhecimento": "Para ser objeto indireto, a expressão com preposição precisa completar o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-20",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objeto indireto antes do verbo e sujeito entre os objetos",
-  "dificuldade": 5,
-  "raciocinio": "Localize a proposta e o grupo a quem ela se dirige.",
-  "enunciado": "“Aos demais conselheiros propôs a representante dos moradores um rodízio de horários.” A forma “propôs” é bitransitiva e tem por objeto direto “um rodízio de horários”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Comece por “propôs”. Quem fez a proposta? A representante dos moradores. Ela propôs um rodízio de horários a quem? O verbo é bitransitivo porque tem um objeto direto, “um rodízio de horários”, e um indireto, “aos demais conselheiros”.",
-  "pegadinha": "O primeiro grupo sem preposição depois do verbo indica quem fez a proposta.",
-  "conhecimento": "O objeto indireto pode anteceder o verbo bitransitivo mesmo quando o sujeito vem depois dele.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-21",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Verbo transitivo direto com dois alvos",
-  "dificuldade": 5,
-  "raciocinio": "Veja se os dois grupos respondem à mesma pergunta feita ao verbo.",
-  "enunciado": "“A vistoria abrangeu tanto o interior dos veículos quanto a área de embarque.” A presença dos segmentos “o interior dos veículos” e “a área de embarque” caracteriza o emprego bitransitivo de “abrangeu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “abrangeu”. A vistoria abrangeu o quê? O interior dos veículos e a área de embarque. Os dois grupos formam juntos o objeto direto, sem preposição exigida pelo verbo. O verbo é transitivo direto.",
-  "pegadinha": "Contar os alvos da vistoria pode levar à classificação errada do verbo.",
-  "conhecimento": "A bitransitividade exige um objeto direto e outro indireto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-22",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objetos indiretos em posições distintas",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada expressão ao verbo que ela completa.",
-  "enunciado": "“Dos dados preliminares desconfiava até o coordenador, que raramente duvidava dos cálculos da equipe.” Os termos “Dos dados preliminares” e “dos cálculos da equipe” exercem a função de objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “desconfiava” e “duvidava”. O coordenador desconfiava de quê? Dos dados preliminares. Duvidava de quê? Dos cálculos da equipe, de modo que cada verbo tem um complemento com preposição, chamado objeto indireto.",
-  "pegadinha": "A distância entre o primeiro complemento e o sujeito dificulta a comparação.",
-  "conhecimento": "O objeto indireto pode vir antes ou depois do verbo que completa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Alvo e posse",
-  "dificuldade": 5,
-  "raciocinio": "Separe os dois termos que começam por “do”.",
-  "enunciado": "“A restauração do relógio do mercado consumiu toda a verba disponível.” No segmento “do relógio do mercado”, tanto “do relógio” quanto “do mercado” exercem a função de complemento nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “consumiu” e pergunte o que consumiu a verba. Foi a restauração. O que foi restaurado? O relógio é o alvo da ação, por isso “do relógio” é complemento nominal. Já “do mercado” identifica de qual relógio se trata e é adjunto adnominal.",
-  "pegadinha": "As duas expressões vizinhas dependem de palavras diferentes.",
-  "conhecimento": "O alvo da ação expressa pelo substantivo recebe a função de complemento nominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Artigo, pronome, numeral e adjetivo",
-  "dificuldade": 5,
-  "raciocinio": "Conte separadamente as palavras que acompanham “cadernos”.",
-  "enunciado": "“Do acervo original restam os meus dois cadernos azuis e uma pasta sem capa.” Na expressão “os meus dois cadernos azuis”, há quatro adjuntos adnominais de um mesmo substantivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “restam” e pergunte o que restou. No primeiro grupo, qual é o objeto mencionado? É o caderno. “Os” e “meus” identificam os cadernos, “dois” indica a quantidade e “azuis” indica a cor. Os quatro são adjuntos adnominais, palavras que especificam o substantivo.",
-  "pegadinha": "O artigo também entra na contagem.",
-  "conhecimento": "Artigo, pronome, numeral e adjetivo podem exercer a mesma função junto ao substantivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Objeto indireto deslocado",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada ocorrência de “dos repasses” à palavra que ela completa.",
-  "enunciado": "“Dos repasses dependiam as obras, mas a suspensão dos repasses já era certa.” Nas duas ocorrências, o segmento “dos repasses” desempenha a função de complemento nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Comece por “dependiam”. De que dependiam as obras? “Dos repasses” completa o verbo com preposição e é objeto indireto. Na segunda parte, o que seria suspenso? Só o segundo “dos repasses” é complemento nominal, pois indica o alvo da suspensão.",
-  "pegadinha": "A posição inicial afasta o primeiro termo do verbo que ele completa.",
-  "conhecimento": "O objeto indireto completa um verbo por meio de preposição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Complemento de adjetivo dentro de um grupo nominal",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o que caracteriza o tecido do que completa a característica.",
-  "enunciado": "“Para as tendas, escolhemos um tecido resistente ao fogo.” No trecho “um tecido resistente ao fogo”, a expressão “ao fogo” exerce a função de adjunto adnominal de “tecido”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “escolhemos” e pergunte o que foi escolhido. Foi um tecido. Resistente a quê? “Ao fogo” completa a qualidade expressa por “resistente” e é complemento nominal.",
-  "pegadinha": "A característica inteira se refere ao tecido, mas há uma ligação interna.",
-  "conhecimento": "O termo preposicionado que completa o sentido de um adjetivo é complemento nominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Autor e alvo de uma crítica",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem criticou e o que recebeu a crítica.",
-  "enunciado": "“Repercutiu entre os leitores a crítica dos tradutores ao novo dicionário.” Dos segmentos “dos tradutores” e “ao novo dicionário”, apenas o primeiro exerce a função de adjunto adnominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “repercutiu” e pergunte o que repercutiu. Foi a crítica. Quem criticou o quê? “Dos tradutores” identifica os autores e é adjunto adnominal. “Ao novo dicionário” indica o alvo e é complemento nominal.",
-  "pegadinha": "Um só substantivo reúne o autor e o alvo da ação.",
-  "conhecimento": "O termo que identifica quem pratica a ação expressa pelo substantivo é adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Complemento de advérbio",
-  "dificuldade": 5,
-  "raciocinio": "Procure a palavra que estabelece a relação de independência.",
-  "enunciado": "“A bolsa será mantida, independentemente do resultado da seleção.” O segmento “do resultado da seleção” exerce a função de complemento nominal do vocábulo “independentemente”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “será mantida”. Independentemente de quê? “Do resultado da seleção” completa o sentido de “independentemente”. Esse termo é complemento nominal de um advérbio, palavra que aqui modifica a ideia de manter a bolsa.",
-  "pegadinha": "O complemento inclui a expressão “da seleção”.",
-  "conhecimento": "Um advérbio pode ter seu sentido completado por um termo preposicionado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-07",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Material e objeto da ação",
-  "dificuldade": 5,
-  "raciocinio": "Compare o papel do vidro na descrição do objeto e na ação de reciclar.",
-  "enunciado": "“Quem recolhe os frascos de vidro também custeia a reciclagem de vidro.” A expressão “de vidro”, adjunto adnominal de “frascos”, conserva essa função junto a “reciclagem”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “recolhe” e “custeia”. De que são feitos os frascos? “De vidro” indica o material e é adjunto adnominal, pois caracteriza os frascos. O que se recicla? O vidro recebe a ação e, nesse uso, “de vidro” é complemento nominal.",
-  "pegadinha": "A repetição da expressão esconde a mudança de função.",
-  "conhecimento": "O material de um objeto caracteriza o substantivo concreto que o nomeia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-08",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Complemento nominal dentro do objeto indireto",
-  "dificuldade": 5,
-  "raciocinio": "Separe o grupo que completa o verbo do trecho que completa “revisão”.",
-  "enunciado": "“Os técnicos, segundo consta, resistiram à revisão dos cálculos.” O complemento nominal “dos cálculos” integra o objeto indireto de “resistiram”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “resistiram”. A que os técnicos resistiram? “À revisão dos cálculos” é o objeto indireto, grupo que completa o verbo com preposição. Dentro dele, o que seria revisto? “Dos cálculos” aponta o alvo da revisão e é complemento nominal.",
-  "pegadinha": "O grupo inteiro e uma parte dele têm funções diferentes.",
-  "conhecimento": "Um complemento nominal pode fazer parte de um termo que completa o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-09",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Adjunto dentro de complemento nominal",
-  "dificuldade": 5,
-  "raciocinio": "Observe o alcance de “essas” dentro do grupo iniciado por “a”.",
-  "enunciado": "“Ainda é pequena a adesão a essas campanhas educativas.” Em “a essas campanhas educativas”, “essas” e “educativas” são adjuntos adnominais no interior de um complemento nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “é” e pergunte o que é pequeno. É a adesão. Adesão a quê? “A essas campanhas educativas” indica o alvo da adesão e é complemento nominal. “Essas” identifica as campanhas e “educativas” indica o tipo, por isso ambas são adjuntos adnominais.",
-  "pegadinha": "A função do conjunto não se estende a cada palavra.",
-  "conhecimento": "Palavras que determinam ou caracterizam um substantivo são adjuntos adnominais mesmo dentro de outro termo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-10",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Ligação direta de complementos nominais",
-  "dificuldade": 5,
-  "raciocinio": "Verifique de que palavra depende cada grupo iniciado por “de”.",
-  "enunciado": "“Embora ciente do atraso, a coordenadora permaneceu confiante na entrega de todos os lotes.” O segmento “do atraso” é complemento nominal de “ciente”, e “de todos os lotes”, de “confiante”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “permaneceu” e pergunte de que a coordenadora estava ciente. “Do atraso” completa “ciente”. Confiante em quê? “Na entrega de todos os lotes” completa “confiante”. “De todos os lotes” é complemento nominal de “entrega”, pois indica o que seria entregue.",
-  "pegadinha": "Os dois termos são complementos nominais, mas o segundo se liga a um substantivo.",
-  "conhecimento": "Para identificar um complemento nominal, determine qual palavra tem o sentido completado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-11",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Meio e agente da passiva",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o canal de comunicação de quem enviou o aviso.",
-  "enunciado": "“Por rádio, foi transmitido aos barcos um alerta pelo operador de plantão.” O termo “por rádio” exerce a função de adjunto adverbial de meio, e “pelo operador de plantão”, a de agente da passiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “foi transmitido”. Quem transmitiu o alerta? O operador fez a transmissão e é o agente da passiva. Por que meio o aviso chegou aos barcos? “Por rádio” indica o canal usado e é adjunto adverbial de meio.",
-  "pegadinha": "As duas expressões começam com a mesma preposição, uma delas unida ao artigo.",
-  "conhecimento": "O agente pratica a ação e o adjunto de meio indica o recurso usado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-12",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Intensidade de um advérbio",
-  "dificuldade": 5,
-  "raciocinio": "Veja qual palavra tem seu grau alterado por “muito”.",
-  "enunciado": "“O alarme soou muito antes do início do teste.” Em “muito antes do início do teste”, o adjunto adverbial de intensidade “muito” modifica diretamente a forma verbal “soou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “soou” e pergunte quando o alarme soou. Foi antes do teste. Quanto antes? “Muito” intensifica “antes”, palavra que indica tempo. Esse adjunto adverbial de intensidade mede a antecedência do sinal.",
-  "pegadinha": "É possível confundir a antecedência do toque com sua intensidade.",
-  "conhecimento": "Um adjunto adverbial de intensidade pode modificar outro advérbio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-13",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Tempo e especificação de substantivo",
-  "dificuldade": 5,
-  "raciocinio": "Compare a que se liga “de ontem” e a que se liga “ontem”.",
-  "enunciado": "“O boletim de ontem reproduz dados que a equipe coletou ontem.” Apenas a segunda ocorrência de “ontem” exerce, por si só, a função de adjunto adverbial de tempo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “reproduz” e “coletou”. Qual boletim reproduz os dados? “De ontem” identifica o boletim e é adjunto adnominal, termo que especifica um nome. Quando a equipe coletou os dados? O último “ontem” situa a coleta no tempo e é adjunto adverbial.",
-  "pegadinha": "Uma referência a tempo pode servir para identificar um objeto.",
-  "conhecimento": "A expressão temporal que especifica um substantivo funciona como adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-14",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Companhia e objeto indireto",
-  "dificuldade": 5,
-  "raciocinio": "Compare o sentido de contar com alguém com o de viajar em companhia de alguém.",
-  "enunciado": "“Contávamos com os guias para obter as licenças, mas viajamos com dois voluntários.” Os segmentos “com os guias” e “com dois voluntários” são adjuntos adverbiais de companhia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “contávamos” e “viajamos”. Com quem contávamos para obter as licenças? “Com os guias” completa o verbo no sentido de depender da ajuda de alguém e é objeto indireto. Em companhia de quem viajamos? Só “com dois voluntários” indica companhia e é adjunto adverbial.",
-  "pegadinha": "A menção aos guias pode sugerir companhia.",
-  "conhecimento": "O adjunto de companhia indica quem acompanha alguém na realização de uma ação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-15",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Agente introduzido por de e causa",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem admirava e por que admirava.",
-  "enunciado": "“Pela precisão dos traços, o desenhista era admirado de seus pares.” A expressão “pela precisão dos traços” indica causa, ao passo que “de seus pares” exerce a função de adjunto adnominal de “desenhista”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Reúna as palavras “era” e “admirado”. Quem admirava o desenhista? Seus pares, ou colegas, eram os agentes da passiva, os autores da ação. Por que o admiravam? “Pela precisão dos traços” indica o motivo e é adjunto adverbial de causa.",
-  "pegadinha": "A referência aos colegas pode sugerir uma relação de posse.",
-  "conhecimento": "O agente da passiva pode vir introduzido por “de” mesmo quando há outro termo iniciado por “por”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-16",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Negação e tempo em orações distintas",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada advérbio ao fato que ele modifica.",
-  "enunciado": "“A cancela, informou o supervisor, não abriu quando o ônibus passou.” O adjunto adverbial de negação incide sobre “abriu”, e o de tempo “quando o ônibus passou” situa o fato negado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “informou” de “abriu”. O que se nega, o aviso ou a abertura? “Não” nega a abertura e funciona como adjunto adverbial de negação. Quando a cancela deixou de abrir? “Quando o ônibus passou” indica o momento e funciona como adjunto adverbial de tempo.",
-  "pegadinha": "A fala do supervisor interrompe a descrição do fato negado.",
-  "conhecimento": "O adjunto adverbial deve ser relacionado ao fato cujo sentido modifica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-17",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Percurso e agente da passiva",
-  "dificuldade": 5,
-  "raciocinio": "Separe o trajeto da equipe de quem a acompanhou.",
-  "enunciado": "“A equipe foi escoltada pelo túnel, de uma ponta a outra, por dois batedores.” Dos dois segmentos introduzidos pela preposição “por”, apenas “pelo túnel” funciona como adjunto adverbial de lugar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “foi escoltada”. Por onde passou a equipe? “Pelo túnel” indica o percurso e é adjunto adverbial de lugar. Quem fez a escolta? “Por dois batedores” indica os responsáveis e é agente da passiva.",
-  "pegadinha": "O termo mais próximo do verbo indica o caminho percorrido.",
-  "conhecimento": "A circunstância de lugar pode indicar o caminho por onde se passa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-18",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Modo e intensidade",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se “bastante” se liga ao verbo ou à maneira de falar.",
-  "enunciado": "“Ao ler o comunicado, a porta-voz falou bastante pausadamente.” Os vocábulos “bastante” e “pausadamente” exercem a função de adjunto adverbial e exprimem a mesma circunstância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “falou” e pergunte como a porta-voz falou. “Pausadamente” descreve o modo de falar. Até que ponto ela falou assim? “Bastante” indica intensidade. Ambos são adjuntos adverbiais, mas um indica modo e o outro indica grau.",
-  "pegadinha": "Os dois advérbios aparecem juntos depois do verbo.",
-  "conhecimento": "A função de adjunto adverbial admite diferentes valores de sentido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-19",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Causa e agente não expresso",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o trecho informa quem tomou a decisão.",
-  "enunciado": "“Por falta de inscritos, foram canceladas as oficinas que começariam amanhã.” A oração em que ocorre “foram canceladas” contém adjunto adverbial de causa e não apresenta agente da passiva expresso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “foram canceladas”. Por que houve o cancelamento? “Por falta de inscritos” dá o motivo e é adjunto adverbial de causa. Quem cancelou as oficinas? O texto não identifica o agente da passiva, isto é, quem praticou a ação.",
-  "pegadinha": "Os inscritos são mencionados sem que se atribua a eles o cancelamento.",
-  "conhecimento": "A indicação da causa de uma ação pode ocorrer sem a identificação de quem a praticou.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-20",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Lugar e objeto indireto com a mesma preposição",
-  "dificuldade": 5,
-  "raciocinio": "Observe a diferença entre o local da decisão e aquilo em que se confia.",
-  "enunciado": "“Mesmo na sala de controle, onde havia monitores, o supervisor confiava nos relatos da equipe.” O termo “na sala de controle” é adjunto adverbial de lugar, assim como “nos relatos da equipe”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “confiava”. Onde estava o supervisor? “Na sala de controle” situa o fato e é adjunto adverbial de lugar. Em que ele confiava? “Nos relatos da equipe” completa o verbo com preposição e é objeto indireto.",
-  "pegadinha": "“Na” e “nos” contêm a mesma preposição.",
-  "conhecimento": "O objeto indireto completa o sentido do verbo, enquanto o adjunto de lugar situa o fato no espaço.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-21",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Intensidade de adjetivo e quantidade de substantivo",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a palavra modificada em cada uso de “pouco”.",
-  "enunciado": "“Havia pouca luz na galeria, e os degraus eram pouco visíveis.” Em contraste com “pouca”, que exerce função de adjunto adnominal, “pouco” funciona como adjunto adverbial de intensidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “havia” e “eram”. Que quantidade de luz havia? “Pouca” determina a quantidade de luz e é adjunto adnominal, pois acompanha o substantivo. Em que grau os degraus eram visíveis? “Pouco” reduz o grau da qualidade “visíveis” e é adjunto adverbial de intensidade.",
-  "pegadinha": "A ideia de quantidade aproxima palavras que modificam termos diferentes.",
-  "conhecimento": "A intensidade de uma qualidade pode ser indicada por um adjunto adverbial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Referente do aposto explicativo",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem exerce a função indicada entre vírgulas.",
-  "enunciado": "“A assinatura de Lia, única testemunha do acidente, mal aparecia no papel.” O aposto explicativo intercalado refere-se ao núcleo do sujeito de “aparecia”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “aparecia”. O que mal aparecia no papel? A assinatura, palavra central do sujeito. Quem testemunhou o acidente foi Lia, e é esse nome que o aposto explica.",
-  "pegadinha": "O nome explicado está dentro do sujeito, mas não é sua palavra central.",
-  "conhecimento": "O aposto explicativo pode esclarecer um nome que acompanha o núcleo do sujeito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Vocativo antes do sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua a ordem direta sem o chamamento.",
-  "enunciado": "“Faltam, senhores conselheiros, os pareceres das comissões.” A transposição de “senhores conselheiros” para o início do período, seguida de vírgula, manteria o termo fora do sujeito e do predicado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “faltam”. O que falta? Faltam os pareceres das comissões. “Senhores conselheiros” chama os ouvintes em ambas as posições. Esse chamamento é o vocativo e fica fora do que se declara sobre os pareceres.",
-  "pegadinha": "A posição logo após o verbo pode sugerir um sujeito posposto.",
-  "conhecimento": "O vocativo independe da posição e não integra o sujeito nem o predicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto enumerativo intercalado",
-  "dificuldade": 5,
-  "raciocinio": "Procure o termo geral que abrange os dois nomes.",
-  "enunciado": "“Das duas fontes de luz — a lua e a fogueira — restava apenas o clarão da segunda.” O segmento entre travessões constitui aposto enumerativo de “duas fontes de luz”, ainda que o clarão mencionado seja atribuído a uma só delas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “restava”. O que restava? Apenas o clarão da fogueira. Já os travessões indicam quais eram as duas fontes de luz. A lista que detalha esse conjunto é o aposto enumerativo.",
-  "pegadinha": "A referência final a uma fonte pode esconder o alcance da lista.",
-  "conhecimento": "O aposto enumerativo apresenta os elementos de um conjunto anunciado antes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Predicativo do objeto e aposto",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o cargo resulta de uma escolha expressa pelo verbo.",
-  "enunciado": "“Por voto secreto, os músicos elegeram a flautista representante do grupo.” A expressão “representante do grupo”, por designar a mesma pessoa que “a flautista”, exerce a função de aposto especificativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “elegeram”. Quem os músicos elegeram e para qual função? Elegeram a flautista para representar o grupo. O cargo atribuído a ela pelo voto é predicativo do objeto, termo que indica o que ela passou a ser.",
-  "pegadinha": "Duas expressões podem designar a mesma pessoa sem formar um aposto.",
-  "conhecimento": "O predicativo do objeto atribui por meio do verbo uma condição ao alvo da ação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto distributivo e enumeração",
-  "dificuldade": 5,
-  "raciocinio": "Veja se os trechos retomam nomes já dados ou apresentam os integrantes de um conjunto.",
-  "enunciado": "“O arquivo conserva uma carta e um diário, aquela em papel de seda, este em capa de couro.” Os segmentos iniciados por “aquela” e “este” formam um aposto enumerativo de “uma carta e um diário”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “conserva”. O arquivo conserva o quê? Uma carta e um diário. “Aquela” retoma a carta e “este” retoma o diário, cada qual com um detalhe próprio. Essa divisão caracteriza o aposto distributivo.",
-  "pegadinha": "Os dois objetos já estão identificados antes dos demonstrativos.",
-  "conhecimento": "O aposto distributivo retoma separadamente os elementos anteriores e atribui a cada um uma informação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto oracional ligado a sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o que surgiu do conteúdo apresentado depois dos dois-pontos.",
-  "enunciado": "“Do debate surgiu uma proposta: que os próprios moradores escolhessem o trajeto da linha.” A oração iniciada por “que” exerce a função de aposto de um termo que figura como sujeito de “surgiu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Comece por “surgiu”. O que surgiu do debate? Uma proposta, sujeito que vem depois do verbo. O trecho com “escolhessem” diz qual foi a proposta. Como tem verbo e explica esse nome, é um aposto oracional.",
-  "pegadinha": "O termo explicado vem depois do verbo e pode parecer seu complemento.",
-  "conhecimento": "Uma oração pode funcionar como aposto de um sujeito posposto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-07",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Vocativo e aposto no mesmo período",
-  "dificuldade": 5,
-  "raciocinio": "Separe o destinatário da mensagem da pessoa mencionada nela.",
-  "enunciado": "“Seu pedido, senhora, já está com a supervisora, minha substituta no plantão.” A expressão “minha substituta no plantão” funciona como aposto explicativo do vocativo “senhora”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “está”. Com quem está o pedido? Com a supervisora, identificada como substituta de quem fala. “Senhora” chama a destinatária e é o vocativo. O aposto final explica quem é a supervisora.",
-  "pegadinha": "A frase menciona uma mulher e se dirige a outra.",
-  "conhecimento": "O vocativo chama o interlocutor e o aposto explicativo esclarece o termo a que se refere.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-08",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto especificativo e adjunto adnominal",
-  "dificuldade": 5,
-  "raciocinio": "Compare o nome individual da embarcação com a indicação de seu material.",
-  "enunciado": "“Ao lado da canoa de alumínio atracou a lancha Aurora.” Na identificação das embarcações, apenas “Aurora” exerce função de aposto especificativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “atracou”. Qual embarcação atracou? A lancha de nome Aurora. “Aurora” individualiza a lancha e é aposto especificativo. “De alumínio” indica o material da canoa e é adjunto adnominal, termo que caracteriza um nome.",
-  "pegadinha": "O material também distingue uma embarcação das demais.",
-  "conhecimento": "O aposto especificativo dá nome ao ser e a expressão de material atua como adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-09",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto comparativo",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o termo que ganha uma imagem figurada e o que fornece essa imagem.",
-  "enunciado": "“Sob a neblina, os faróis dos caminhões, dois pares de olhos insones, varriam a pista.” O aposto comparativo associa a imagem dos olhos aos faróis, embora “caminhões” seja o substantivo mais próximo da expressão intercalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “varriam”. O que varria a pista? Os faróis dos caminhões. A imagem dos olhos compara os faróis a partes de um rosto. Essa comparação entre vírgulas forma o aposto comparativo.",
-  "pegadinha": "A proximidade de “caminhões” pode desviar a atenção da fonte de luz.",
-  "conhecimento": "O aposto comparativo aproxima o termo retomado de outra imagem por semelhança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-10",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto resumidor e alcance da retomada",
-  "dificuldade": 5,
-  "raciocinio": "Reconstitua a lista completa antes do pronome.",
-  "enunciado": "“O mapa, as notas e o diário do guia — nada esclareceu o mistério.” Na retomada feita pelo aposto resumidor “nada”, “guia” figura como quarto elemento da enumeração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “esclareceu”. O que poderia esclarecer o mistério? O mapa, as notas e o diário. “Do guia” indica a quem pertencia o diário. O aposto resumidor “nada” reúne os três recursos.",
-  "pegadinha": "O último substantivo faz parte do terceiro elemento da lista.",
-  "conhecimento": "O aposto resumidor reúne em um termo o conjunto dos elementos enumerados.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-11",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Vocativo intercalado entre termos do predicado",
-  "dificuldade": 5,
-  "raciocinio": "Retire a expressão entre vírgulas e identifique quem recebe a mensagem.",
-  "enunciado": "“Nós reservamos, ó jovens leitores, a primeira edição do jornal para vocês.” Por se referir aos destinatários indicados por “vocês”, o vocativo “ó jovens leitores” integra o predicado de “reservamos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “reservamos”. Para quem reservamos a edição? “Para vocês” já dá a resposta. “Ó jovens leitores” chama os ouvintes e é vocativo. Mesmo no meio do predicado, o chamamento fica fora dele.",
-  "pegadinha": "O pronome e o chamamento podem apontar para as mesmas pessoas.",
-  "conhecimento": "O vocativo não integra o predicado mesmo quando aparece entre termos dele.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-12",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto explicativo e predicativo do sujeito",
-  "dificuldade": 5,
-  "raciocinio": "Separe o nome dado ao fenômeno da classificação feita com o verbo.",
-  "enunciado": "“A ressaca, fenômeno de forte agitação do mar, foi o maior obstáculo ao resgate.” A função de aposto explicativo cabe a “fenômeno de forte agitação do mar”, embora também “o maior obstáculo ao resgate” se refira à ressaca.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “foi”. O que a ressaca foi para o resgate? O maior obstáculo, classificação ligada ao sujeito pelo verbo e chamada de predicativo. O trecho entre vírgulas explica diretamente o que é a ressaca e funciona como aposto.",
-  "pegadinha": "As duas expressões dão informações sobre o mesmo fenômeno.",
-  "conhecimento": "O aposto explica diretamente um nome e o predicativo atribui uma característica por meio do verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Alcance de duas orações adjetivas",
-  "dificuldade": 5,
-  "raciocinio": "Delimite o grupo definido antes da primeira vírgula.",
-  "enunciado": "“As pontes que ainda recebem tráfego pesado, que datam do século passado, passarão por vistoria.” A informação sobre a idade das pontes tem caráter explicativo e abrange todo o grupo delimitado pela primeira oração adjetiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “recebem” e “datam”. Quais pontes passarão por vistoria? As que ainda recebem tráfego pesado. A segunda oração, entre vírgulas, informa que todas as pontes desse grupo datam do século passado. Ela é explicativa porque acrescenta um dado ao grupo já definido.",
-  "pegadinha": "A explicação incide sobre um grupo já delimitado.",
-  "conhecimento": "Uma adjetiva explicativa pode acrescentar informação a um conjunto delimitado por uma restritiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Relativo com função de objeto indireto",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o que foi enviado de quem recebeu o envio.",
-  "enunciado": "“Na sala permaneceu a intérprete a quem o diretor enviara o roteiro.” Na oração restritiva, “a quem” representa a intérprete e exerce a função de objeto direto de “enviara”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “enviara”. O diretor enviara o quê e a quem? Enviara o roteiro para a intérprete. O roteiro é o objeto direto, aquilo que ele enviou. “A quem” indica a destinatária e é objeto indireto, complemento ligado ao verbo por preposição.",
-  "pegadinha": "Tanto o material enviado quanto a destinatária completam o mesmo verbo.",
-  "conhecimento": "O relativo precedido de preposição pode representar o destinatário da ação como objeto indireto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Onde e função da oração inteira",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o lugar de uma ação do nome delimitado pela oração.",
-  "enunciado": "“O relatório descreve os galpões onde dormiam os viajantes.” A oração introduzida por “onde” exerce a função de adjunto adverbial de lugar de “descreve”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Separe “descreve” de “dormiam”. Onde os viajantes dormiam? Nos galpões. A oração inteira indica quais galpões o relatório descreve. Ela é adjunto adnominal, termo que delimita um nome.",
-  "pegadinha": "A ideia de lugar dentro da oração pode ser atribuída ao verbo de fora.",
-  "conhecimento": "A oração adjetiva introduzida por “onde” modifica o nome de lugar que a antecede.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-16",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Preposição e limites da oração relativa",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua as duas ações com o mesmo nome e localize a preposição.",
-  "enunciado": "“Da verba de que dispunha o laboratório restou uma fração.” Das duas ocorrências da preposição “de”, uma em “Da” e outra em “de que”, apenas a segunda integra a oração adjetiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “restou” e “dispunha”. De que verba restou uma fração? Da verba disponível para o laboratório. Na oração adjetiva, leia “o laboratório dispunha da verba”. O “de” que aparece antes de “que” acompanha o verbo “dispunha” e o primeiro está em “Da”, fora dessa oração.",
-  "pegadinha": "A mesma preposição aparece em dois pontos ligados ao mesmo nome.",
-  "conhecimento": "A preposição ligada ao verbo da oração adjetiva pode vir antes do relativo que a introduz.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-17",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Cujo e nome modificado pela oração",
-  "dificuldade": 5,
-  "raciocinio": "Separe o nome retomado pelo relativo do nome que vem logo depois dele.",
-  "enunciado": "“Entre os desenhos da coleção, preferi aquele cujas cores o tempo suavizou.” A oração “cujas cores o tempo suavizou” restringe o sentido do substantivo “cores”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “suavizou”. O tempo suavizou as cores de quê? De um desenho. A oração identifica qual desenho foi escolhido e modifica “aquele”, palavra que representa o desenho. “Cores” fica dentro dessa oração.",
-  "pegadinha": "O substantivo vizinho de “cujas” pode ser confundido com o termo anterior que a oração delimita.",
-  "conhecimento": "Uma adjetiva restritiva pode delimitar um pronome que ocupa o lugar de um substantivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-18",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Adjetiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Compare a forma do verbo nas duas maneiras de identificar o pioneiro.",
-  "enunciado": "“Naquela expedição, coube a um guia a honra de ser o primeiro a avistar o vale.” A substituição de “a avistar o vale” por “que avistou o vale” daria forma desenvolvida à oração adjetiva que modifica “primeiro”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “avistar”. O primeiro a fazer o quê? A avistar o vale. A oração é reduzida porque traz o infinitivo “avistar”, forma que dá nome à ação. Com o relativo “que” e o verbo “avistou”, ela passa à forma desenvolvida.",
-  "pegadinha": "Há dois infinitivos próximos, mas é “avistar” que indica em que o guia foi o primeiro.",
-  "conhecimento": "A adjetiva reduzida de infinitivo pode corresponder a uma desenvolvida com relativo e verbo flexionado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-19",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Funções distintas de relativos com o mesmo antecedente",
-  "dificuldade": 5,
-  "raciocinio": "Reponha o nome antes de um verbo e depois do outro.",
-  "enunciado": "“Respeito o silêncio que precede o concerto e que o primeiro acorde rompe.” Dos dois pronomes relativos que retomam “silêncio”, apenas o segundo desempenha a função de objeto direto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Examine “precede” e “rompe”. O que precede o concerto? O silêncio, sujeito da primeira ação. O primeiro acorde rompe o quê? Rompe o silêncio, objeto direto ou alvo da segunda ação.",
-  "pegadinha": "O mesmo nome ocupa posições diferentes nas duas ações.",
-  "conhecimento": "Relativos com o mesmo antecedente podem exercer funções diferentes em suas orações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-20",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Vírgulas e alcance da negação",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a quais exemplares a negativa se aplica após a mudança.",
-  "enunciado": "“Não foram a leilão os livros do acervo que continham dedicatórias.” Com a inserção de vírgula após “acervo”, a oração adjetiva passaria a explicativa e a presença de dedicatória continuaria a restringir o alcance da negativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “foram” e “continham”. Quais livros ficaram fora do leilão? Na leitura original, os que tinham dedicatórias. Com a vírgula, a oração final explica que todos os livros do acervo tinham dedicatórias. A negativa passa a abranger o acervo inteiro.",
-  "pegadinha": "A negativa vem antes do grupo delimitado pela oração.",
-  "conhecimento": "Uma adjetiva explicativa no fim do período acrescenta informação sobre todo o grupo já identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Subjetiva dentro de predicativa",
-  "dificuldade": 5,
-  "raciocinio": "Separe o que se afirma sobre “o certo” daquilo que ficou claro.",
-  "enunciado": "“O certo é que ficou claro que o alerta chegou tarde.” A oração “que o alerta chegou tarde” exerce a função de sujeito dentro de uma oração substantiva predicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “é” e “ficou”. O que ficou claro? Que o alerta chegou tarde. Essa oração é o sujeito de “ficou claro”. O trecho inteiro a partir do primeiro “que” diz o que é “o certo” e funciona como predicativo desse sujeito.",
-  "pegadinha": "A oração mais curta faz parte de outra com função diferente.",
-  "conhecimento": "A subjetiva exerce a função de sujeito e pode integrar uma predicativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Conjunção integrante se e objeto direto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o destinatário da pergunta e o conteúdo perguntado.",
-  "enunciado": "“Aos passageiros do último ônibus perguntou o fiscal se o letreiro estava aceso.” A conjunção integrante “se” introduz uma oração substantiva que funciona como objeto indireto de “perguntou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “perguntou”. O fiscal perguntou o quê? Se o letreiro estava aceso. Essa oração é o objeto direto, o conteúdo da pergunta. O objeto indireto indica a quem ele perguntou, “aos passageiros do último ônibus”.",
-  "pegadinha": "O destinatário aparece antes do verbo e longe da oração que contém a pergunta.",
-  "conhecimento": "A conjunção integrante “se” pode introduzir uma oração que completa diretamente um verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Objetiva indireta e completiva nominal encaixada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a que palavra se liga cada trecho iniciado por “de”.",
-  "enunciado": "“Os moradores desistiram de exigir a garantia de que o poço seria reaberto.” A oração “de que o poço seria reaberto” integra uma oração objetiva indireta e exerce, ela própria, a função de objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Comece por “desistiram”. De que os moradores desistiram? De exigir a garantia de que o poço seria reaberto. Dentro dessa resposta, pergunte de que se dá garantia. A última oração completa o nome “garantia” e é completiva nominal.",
-  "pegadinha": "A função do trecho maior foi atribuída também à oração que ele contém.",
-  "conhecimento": "A objetiva indireta completa um verbo com preposição e a completiva nominal completa um nome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Apositiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Procure o termo que já indica aquilo que restava.",
-  "enunciado": "“Aos restauradores restava uma saída — reconstituir o desenho a partir de fotografias.” A oração de infinitivo exerce função de aposto do sujeito de “restava”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “restava”. O que restava aos restauradores? Uma saída, que é o sujeito. “Reconstituir o desenho a partir de fotografias” especifica essa saída e funciona como aposto, uma explicação do sujeito.",
-  "pegadinha": "O infinitivo aparece depois de um verbo que também admite uma oração como sujeito.",
-  "conhecimento": "Uma oração apositiva pode explicar o sujeito e apresentar o verbo no infinitivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Agente da passiva e sujeito oracional",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o conteúdo anunciado de quem fez o anúncio.",
-  "enunciado": "“Foi anunciado por quem coordenava o resgate que a busca prosseguiria durante a noite.” O trecho “por quem coordenava o resgate” exerce a função de agente da passiva da oração principal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “foi anunciado”. O que foi anunciado? Que a busca prosseguiria durante a noite. Quem fez o anúncio? O trecho “por quem coordenava o resgate” identifica quem praticou a ação, o agente da passiva.",
-  "pegadinha": "Há duas orações depois de “foi anunciado”, mas só uma identifica o autor do anúncio.",
-  "conhecimento": "O agente da passiva pode ser expresso por uma oração iniciada por “por quem”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Subjetiva com verbo de reação",
-  "dificuldade": 5,
-  "raciocinio": "Separe quem sente o espanto daquilo que o provoca.",
-  "enunciado": "“Espantou os pesquisadores, já na primeira coleta, que houvesse peixes naquela lagoa.” A oração introduzida por “que” classifica-se como substantiva objetiva direta de “espantou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “espantou”. O que espantou os pesquisadores? Que houvesse peixes naquela lagoa. Essa oração é subjetiva, pois ocupa o lugar de sujeito. “Os pesquisadores” é o objeto direto e indica quem sentiu o espanto.",
-  "pegadinha": "O grupo de pessoas aparece antes da oração que indica a causa do espanto.",
-  "conhecimento": "A oração que funciona como sujeito pode vir depois do objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Comparativa com verbo subentendido",
-  "dificuldade": 5,
-  "raciocinio": "Recupere o verbo depois de “quanto” e identifique os termos confrontados.",
-  "enunciado": "“No ensaio, a cortina de tecido reteve tanta poeira quanto a tela metálica.” Com a repetição de “reteve” logo após “quanto”, ficaria explícito o verbo de uma oração subordinada adverbial proporcional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “reteve”. Quanta poeira a cortina reteve? Tanta quanto reteve a tela. Comparam-se as quantidades retidas pelos dois materiais, sem indicar que uma varia com a outra. A oração é comparativa.",
-  "pegadinha": "A sequência “tanta... quanto” sugere uma relação entre grandezas que variam juntas.",
-  "conhecimento": "A oração comparativa pode ter o verbo subentendido quando ele já aparece na principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Condicional com se e caso",
-  "dificuldade": 5,
-  "raciocinio": "Confira a forma que o verbo assume com cada conector na hipótese futura.",
-  "enunciado": "“O arquivo, se vier a público o diário de bordo, abrirá uma nova sala de consulta.” A substituição de “se vier” por “caso venha” preservaria a correção gramatical e o valor condicional da oração intercalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “abrirá” e “vier”. Em que hipótese o arquivo abrirá a sala? Na de o diário vir a público. Para expressar essa condição futura, usa-se “se vier” ou “caso venha”.",
-  "pegadinha": "A equivalência de sentido entre os conectores pode levar à manutenção indevida de “vier”.",
-  "conhecimento": "Na hipótese futura, a troca de “se” por “caso” pode exigir a passagem do futuro para o presente do subjuntivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Final reduzida e sujeito da ação pretendida",
-  "dificuldade": 5,
-  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
-  "enunciado": "“Para que os visitantes distingam os relevos, a guia inclina a lanterna.” A reescrita “Para os visitantes distinguirem os relevos, a guia inclina a lanterna” mantém o valor final da oração inicial e o sujeito de “distinguir”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “inclina”. Para que a guia inclina a lanterna? Para os visitantes distinguirem os relevos. Nas duas versões, os visitantes distinguem os relevos e a guia inclina a lanterna. A oração é final porque indica o objetivo da guia.",
-  "pegadinha": "O sujeito do infinitivo é diferente do sujeito da oração principal.",
-  "conhecimento": "Uma oração final reduzida de infinitivo pode ter sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Conformativa e comparativa com como",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o segundo verbo apresenta um critério ou uma ação semelhante.",
-  "enunciado": "“As amostras, como prescreve o protocolo, seguem em caixas opacas.” A oração intercalada tem o mesmo valor adverbial de “como treme uma folha ao vento” em “A agulha treme como treme uma folha ao vento”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “seguem” e “treme”. Segundo que orientação seguem as amostras? A do protocolo, o que indica conformidade. A que se compara o tremor da agulha? Ao de uma folha, o que indica comparação.",
-  "pegadinha": "A repetição de “como” encobre a diferença entre seguir um modelo e comparar movimentos.",
-  "conhecimento": "“Como” pode introduzir uma regra seguida na ação ou o segundo termo de uma comparação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Proporcional com variação inversa",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que aumenta e o que diminui nas duas partes do período.",
-  "enunciado": "“Quanto mais densa ficava a névoa, menos nítidos pareciam os contornos da serra.” A oração que contém o verbo “ficava” classifica-se como adverbial proporcional, ainda que se omita “tanto” antes de “menos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ficava” e “pareciam”. O que acontecia com a nitidez a cada aumento da densidade da névoa? Ela diminuía. Essa variação em sentidos opostos indica proporção mesmo sem a palavra “tanto”.",
-  "pegadinha": "A presença de “mais” e “menos” pode sugerir uma simples comparação.",
-  "conhecimento": "A construção “quanto mais... menos” pode exprimir proporção inversa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Temporal e condicional com desde que",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o início de um período de uma exigência para obter acesso.",
-  "enunciado": "“Desde que o acervo chegou, a sala permanece aberta. O público pode consultar os mapas desde que use luvas.” A segunda ocorrência de “desde que” conserva o valor temporal da primeira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “permanece” e “pode consultar”. Desde quando a sala permanece aberta? Desde a chegada do acervo, que marca o início de um período. Em que condição o público pode consultar os mapas? O uso de luvas é uma exigência, por isso a segunda oração é condicional.",
-  "pegadinha": "A mesma expressão liga um fato passado e uma exigência a ações no presente.",
-  "conhecimento": "“Desde que” pode marcar um ponto inicial no tempo ou introduzir uma condição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Causal reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a falta de refrigeração explica a perda nas duas versões.",
-  "enunciado": "“Por não dispor de refrigeração, o depósito perdeu parte da colheita.” A relação entre a oração de infinitivo e a principal seria mantida com a redação “Como o depósito não dispunha de refrigeração, perdeu parte da colheita”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “perdeu”. Por que o depósito perdeu parte da colheita? Faltava refrigeração. A oração com “dispor” e a oração com “dispunha” indicam a mesma causa.",
-  "pegadinha": "A mudança de posição de “o depósito” pode encobrir a relação entre os fatos.",
-  "conhecimento": "Uma oração causal com “por” e infinitivo pode equivaler a uma oração iniciada por “como”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Consecutiva com intensificador distante",
-  "dificuldade": 5,
-  "raciocinio": "Relacione o primeiro termo do período ao trecho que vem depois de “que”.",
-  "enunciado": "“Tal foi o acúmulo de areia junto aos pilares que o canal mudou de curso.” A oração “que o canal mudou de curso” associa-se a “Tal” e expressa a causa do fato apresentado na oração principal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “foi” e “mudou”. O que ocorreu em consequência do grande acúmulo de areia? O canal mudou de curso. A oração com “que” é consecutiva, pois apresenta esse resultado.",
-  "pegadinha": "A causa e o efeito pertencem ao mesmo período, mas a afirmação inverte a direção da relação.",
-  "conhecimento": "Na construção “tal... que”, a oração introduzida por “que” pode indicar consequência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Concessiva reduzida de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Confira se o fato anterior impediu a realização da ação principal.",
-  "enunciado": "“A peça estreou sem cortes, mesmo tendo recebido duras críticas no ensaio.” A substituição de “mesmo tendo recebido” por “embora tivesse recebido” converte a oração reduzida em desenvolvida sem alterar seu valor concessivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “estreou” e “tendo recebido”. Que fato anterior poderia ter levado a cortes? As críticas no ensaio. Nas duas versões, elas não impediram a apresentação integral. A concessão permanece, e a oração passa a ser desenvolvida, com “embora” e o verbo flexionado “tivesse”.",
-  "pegadinha": "O gerúndio pode sugerir uma circunstância de tempo mesmo quando vem precedido de “mesmo”.",
-  "conhecimento": "A oração concessiva apresenta um obstáculo que não impede o fato principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Subjetiva com sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Teste qual trecho pode ocupar o lugar de “isso” antes de “surpreendeu”.",
-  "enunciado": "“Surpreendeu os técnicos do laboratório encontrar vestígios de sal na amostra.” A oração reduzida de infinitivo exerce a função de objeto direto de “surpreendeu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “surpreendeu” e “encontrar”. O que surpreendeu os técnicos? Encontrar vestígios de sal na amostra. Em “isso surpreendeu os técnicos”, “isso” é o sujeito, daí a classificação da reduzida como substantiva subjetiva.",
-  "pegadinha": "A posição depois do verbo sugere um objeto.",
-  "conhecimento": "A reduzida de infinitivo que funciona como sujeito é substantiva subjetiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Adjetiva restritiva de particípio",
-  "dificuldade": 5,
-  "raciocinio": "Confira a que grupo se aplica a referência ao plantão.",
-  "enunciado": "“Dos relatos recebidos pelo plantão, só os mais recentes traziam a localização exata do acidente.” Em “que foram recebidos pelo plantão”, o pronome relativo introduz uma possível forma desenvolvida de “recebidos pelo plantão”, com valor restritivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “recebidos”, forma do verbo “receber”. De quais relatos se trata? Dos que foram recebidos pelo plantão. “Que” retoma “relatos”. A oração é adjetiva restritiva porque delimita o grupo de relatos.",
-  "pegadinha": "A seleção dos mais recentes ocorre dentro de um grupo já delimitado.",
-  "conhecimento": "A adjetiva restritiva de particípio delimita o sentido do nome anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Concessiva de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a informação intercalada contraria a expectativa criada pelo resultado.",
-  "enunciado": "“A ponte, mesmo suportando o peso dos caminhões, permaneceu interditada por falta de iluminação.” O segmento intercalado é uma oração adverbial reduzida de gerúndio equivalente a “embora suportasse o peso dos caminhões”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “suportando” e “permaneceu”. Que fato poderia favorecer a abertura da ponte? Ela suportava o peso dos caminhões. Como a interdição persistiu apesar disso, a oração é concessiva, valor mantido por “embora”.",
-  "pegadinha": "A proximidade de “ponte” pode sugerir uma simples descrição.",
-  "conhecimento": "A oração concessiva apresenta um fato que poderia impedir o resultado, mas não o impede.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Completiva nominal e objetiva indireta",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a palavra cujo sentido o infinitivo completa.",
-  "enunciado": "“Persistia entre os moradores o receio de perder o último ônibus da noite.” A oração “de perder o último ônibus da noite” classifica-se como subordinada substantiva objetiva indireta reduzida de infinitivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “persistia” e “perder”. O que persistia? O receio. Receio de quê? A resposta completa o nome “receio”, por isso a reduzida é completiva nominal.",
-  "pegadinha": "A presença de “de” pode levar à escolha de um complemento verbal.",
-  "conhecimento": "A substantiva completiva nominal completa o sentido de um nome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Gerúndio em locução verbal",
-  "dificuldade": 5,
-  "raciocinio": "Veja se há uma ação em curso ou duas ações distintas.",
-  "enunciado": "“Quando soou o alarme, os operadores já estavam acompanhando a trajetória da embarcação.” Além da oração temporal, o período contém uma oração principal e uma reduzida de gerúndio iniciada por “acompanhando”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “soou” e “estavam acompanhando”. Que ação os operadores realizavam? Eles acompanhavam a trajetória. “Estavam acompanhando” forma uma locução verbal, ou seja, um conjunto de verbos que expressa uma só ação. Há duas orações no período.",
-  "pegadinha": "Contar cada forma verbal separadamente cria uma terceira oração.",
-  "conhecimento": "Uma locução verbal conta como uma unidade na identificação das orações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Predicativa com infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Separe o sujeito já expresso da informação dada sobre ele.",
-  "enunciado": "“O maior desafio da restauração era recuperar os tons originais sem luz natural.” A oração reduzida de infinitivo exerce, em relação a “O maior desafio da restauração”, a função de predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “era” e “recuperar”. Qual era o maior desafio da restauração? Recuperar os tons originais sem luz natural. Em “o maior desafio era isso”, “isso” diz em que consiste o desafio e funciona como predicativo, a informação dada sobre o sujeito.",
-  "pegadinha": "O infinitivo também pode ser sujeito em outras construções com “ser”.",
-  "conhecimento": "A reduzida substantiva predicativa identifica ou caracteriza o sujeito por meio de um verbo de ligação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Consequência e finalidade",
-  "dificuldade": 5,
-  "raciocinio": "Relacione o grau de intensidade ao fato expresso pelo infinitivo.",
-  "enunciado": "“O ruído das turbinas cresceu a ponto de encobrir os avisos do terminal.” A oração reduzida de infinitivo admite desenvolvimento por “para que encobrisse os avisos do terminal”, preservada a relação original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “cresceu” e “encobrir”. Que resultado teve o aumento do ruído? Os avisos ficaram inaudíveis. A oração é consecutiva, pois indica o resultado, e “para que” introduziria uma finalidade.",
-  "pegadinha": "A reescrita transforma o efeito do ruído em objetivo.",
-  "conhecimento": "A oração consecutiva expressa o resultado de um fato ou de sua intensidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Causa expressa por gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a primeira oração explica a decisão tomada.",
-  "enunciado": "“Desconhecendo a profundidade do canal, o piloto julgou imprudente a travessia.” O desenvolvimento da reduzida por “Como desconhecia a profundidade do canal” preserva o valor adverbial da oração inicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “desconhecendo” e “julgou”. Por que o piloto considerou a travessia imprudente? Porque desconhecia a profundidade do canal. A oração é causal, e “como” no início mantém essa ideia de motivo.",
-  "pegadinha": "“Como” também pode introduzir uma comparação.",
-  "conhecimento": "Uma reduzida de gerúndio com valor de causa pode ser desenvolvida com “como” no início do período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Objetiva direta com sujeito próprio",
-  "dificuldade": 5,
-  "raciocinio": "Distinga quem fez a declaração do sujeito da oração que expressa seu conteúdo.",
-  "enunciado": "“Em depoimento, a vigia afirmou ser falsa a assinatura no recibo.” A oração “ser falsa a assinatura no recibo” equivale, na função de objeto direto, a “que a assinatura no recibo era falsa”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “afirmou” e “ser”. A vigia afirmou o quê? Que a assinatura no recibo era falsa. A resposta completa “afirmou” diretamente e é o objeto direto. Na reduzida, “ser” está no infinitivo, com sujeito próprio, “a assinatura no recibo”.",
-  "pegadinha": "“A assinatura no recibo” é sujeito de “ser”, e a oração inteira completa “afirmou”.",
-  "conhecimento": "A substantiva objetiva direta reduzida de infinitivo pode ter sujeito diferente do sujeito da oração principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Adjetiva explicativa de particípio",
-  "dificuldade": 5,
-  "raciocinio": "Observe se a informação sobre a origem seleciona parte do conjunto.",
-  "enunciado": "“As duas únicas cartas do acervo, escritas pelo mesmo viajante, descrevem rotas distintas.” Na forma desenvolvida “que foram escritas pelo mesmo viajante”, a oração reduzida de particípio mantém seu caráter restritivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “escritas” e “descrevem”. A informação sobre o viajante separa algumas cartas das demais? Ela vale para as duas únicas cartas do acervo. Entre vírgulas, a oração é explicativa, pois acrescenta um dado sobre ambas.",
-  "pegadinha": "O desenvolvimento é possível, mas a classificação proposta altera o alcance da informação.",
-  "conhecimento": "A adjetiva explicativa acrescenta uma informação sobre todo o conjunto já identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Final de infinitivo com sujeito expresso",
-  "dificuldade": 5,
-  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
-  "enunciado": "“Para os visitantes distinguirem as camadas de tinta, a restauradora instalou uma lupa junto ao painel.” A oração inicial conserva sua função adverbial na forma “Para que os visitantes distinguissem as camadas de tinta”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “distinguirem” e “instalou”. Com que objetivo a restauradora instalou a lupa? Para que os visitantes distinguissem as camadas. A oração é final, pois indica o objetivo, e os visitantes são o sujeito de “distinguissem”.",
-  "pegadinha": "O sujeito expresso antes do infinitivo pode dificultar a identificação da finalidade.",
-  "conhecimento": "Na adverbial final, o desenvolvimento com “para que” conserva a ideia de objetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Forma da substantiva reduzida",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual verbo inicia o trecho que pode ser trocado por “isso”.",
-  "enunciado": "“Decifrar o manuscrito exige paciência, mesmo estando intactas as páginas.” Das duas orações reduzidas do período, exerce função substantiva a de gerúndio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “decifrar”, “exige” e “estando”. O que exige paciência? Decifrar o manuscrito. Esse trecho é o sujeito e tem verbo no infinitivo. “Mesmo estando” indica uma concessão, algo que não elimina a necessidade de paciência.",
-  "pegadinha": "O sujeito expresso de “estando” pode desviar a atenção do sujeito de “exige”.",
-  "conhecimento": "Entre as formas reduzidas, só a de infinitivo pode constituir oração subordinada substantiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Particípio com valor condicional",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o cálculo depende de uma hipótese ou de um fato dado como certo.",
-  "enunciado": "“A água do reservatório, mantido o consumo atual, duraria mais um mês.” A oração intercalada, reduzida de particípio, equivale, quanto ao sentido, a “já que o consumo atual foi mantido”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “mantido” e “duraria”. Em que condição a água do reservatório duraria mais um mês? Se o consumo atual fosse mantido. “Já que” apresenta como causa certa o que era uma hipótese.",
-  "pegadinha": "Uma projeção condicionada ao consumo passa a ter como base um fato consumado.",
-  "conhecimento": "A reduzida de particípio com valor condicional apresenta uma hipótese da qual depende o resultado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Apositiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o verbo principal já tem um complemento e o que o infinitivo esclarece.",
-  "enunciado": "“Do antigo regulamento os músicos conservaram uma única exigência — afinar os instrumentos antes do ensaio.” A oração reduzida de infinitivo exerce a função de aposto de “uma única exigência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “conservaram” e “afinar”. Os músicos conservaram o quê? Uma única exigência. Qual era ela? “Afinar os instrumentos antes do ensaio” explica essa exigência e funciona como aposto, termo que esclarece outro.",
-  "pegadinha": "O objeto de “conservaram” já aparece antes do infinitivo.",
-  "conhecimento": "A substantiva apositiva reduzida de infinitivo esclarece um termo anterior.",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_06: QuestaoCurso[] = [
  {
+  "id": "fx-penal-geral-x04-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Omissão",
+  "subassunto": "Teoria normativa da omissão",
+  "dificuldade": 5,
+  "raciocinio": "Na omissão, o nexo é criado pela lei, não pela física.",
+  "enunciado": "Nos crimes omissivos impróprios, o Código Penal adotou a teoria naturalística, pela qual o garantidor responde pelo resultado porque sua inércia foi a causa física do evento que ele devia e podia evitar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem fica parado não causa nada no mundo físico. Do nada, nada surge. A ligação entre a omissão e o resultado vem da lei, que impõe a certas pessoas o dever de agir (CP, art. 13, § 2º). Por isso, a teoria adotada é a normativa. O trecho “devia e podia” está correto, mas a teoria e a justificativa estão erradas.",
+  "pegadinha": "O fim do item repete a letra da lei e ajuda a esconder a troca da teoria.",
+  "conhecimento": "CP, art. 13, § 2º; teoria normativa da omissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Crimes incompatíveis com dolo eventual",
+  "dificuldade": 5,
+  "raciocinio": "A lei diz “sabe”? Então não serve “talvez”.",
+  "enunciado": "Não comete denunciação caluniosa quem, em dúvida sobre a autoria, noticia o fato à polícia e dá causa à investigação de pessoa inocente, pois o tipo exige ciência da inocência, sendo inadmissível o dolo eventual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 339 do CP fala em imputar crime a alguém “de que o sabe inocente”. A lei pede certeza, e quem tem dúvida não sabe. O dolo eventual, em que a pessoa aceita o risco, não é suficiente. O mesmo ocorre quando outro tipo usa a expressão “sabe” para exigir dolo direto.",
+  "pegadinha": "A dúvida com aceitação do risco parece dolo eventual, mas esse tipo não o aceita.",
+  "conhecimento": "CP, art. 339; dolo direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tipicidade",
+  "subassunto": "Teoria dos elementos negativos do tipo",
+  "dificuldade": 5,
+  "raciocinio": "Tipo total: havendo justificante, o fato é atípico.",
+  "enunciado": "Para a teoria dos elementos negativos do tipo, as causas de justificação integram a ilicitude, formando, com o fato típico, o chamado tipo total de injusto, razão pela qual sua presença mantém íntegra a tipicidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa teoria, as excludentes ficam dentro do próprio tipo, como requisitos que não podem estar presentes. É como se o homicídio fosse “matar alguém, salvo em legítima defesa”. Assim, a presença da excludente afasta a própria tipicidade. A expressão tipo total de injusto está certa, mas o efeito descrito está trocado.",
+  "pegadinha": "O efeito descrito é o da teoria majoritária, e não o da teoria citada.",
+  "conhecimento": "Elementos negativos do tipo: excludente dentro do tipo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo",
+  "subassunto": "Teorias adotadas pelo Código",
+  "dificuldade": 5,
+  "raciocinio": "Previu e quis: direto. Previu e aceitou: eventual. Previu e confiou: culpa consciente.",
+  "enunciado": "Ao tratar do crime doloso, o Código Penal adotou a teoria da representação, segundo a qual basta ao dolo que o agente tenha previsto o resultado como possível, ainda que confie sinceramente em sua não ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Código adotou duas teorias: a da vontade, no dolo direto (“quis o resultado”), e a do assentimento, no dolo eventual (“assumiu o risco de produzi-lo”). Só prever não basta. Quem prevê e confia que nada vai acontecer age com culpa consciente. Pela teoria da representação, essa pessoa teria dolo.",
+  "pegadinha": "Prever é necessário nas duas figuras, mas não é suficiente para o dolo.",
+  "conhecimento": "CP, art. 18, I; teorias da vontade e do assentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Imperícia e falta de habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Imperícia: profissional habilitado que não domina a técnica.",
+  "enunciado": "Segundo a doutrina, a imperícia pressupõe habilitação para a arte, profissão ou ofício, de modo que o leigo que causa lesão ao realizar procedimento privativo de médico age com imprudência, e não com imperícia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Imperícia é a falta de aptidão técnica de quem está autorizado a exercer a atividade, como o cirurgião que erra por não dominar a técnica. O leigo que se mete a operar faz algo arriscado sem poder fazer: é imprudência. Mesmo o profissional pode ser imprudente ou negligente, conforme o caso.",
+  "pegadinha": "Falta de conhecimento técnico parece sempre imperícia, mas primeiro é preciso ser da área.",
+  "conhecimento": "CP, art. 18, II: imprudência, negligência e imperícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Culpa",
+  "subassunto": "Previsibilidade objetiva e subjetiva",
+  "dificuldade": 5,
+  "raciocinio": "Objetiva: pessoa comum. Subjetiva: aquele agente.",
+  "enunciado": "A previsibilidade objetiva, elemento da tipicidade do crime culposo, deve ser aferida conforme as condições pessoais do agente, como idade, grau de instrução e experiência de vida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A previsibilidade objetiva usa como medida uma pessoa comum, de prudência média, colocada naquela situação. Se essa pessoa podia prever o resultado, o requisito está presente. As condições pessoais do autor servem para a previsibilidade subjetiva, analisada depois, na culpabilidade.",
+  "pegadinha": "A posição na tipicidade está certa, e o que foi trocado é a medida usada.",
+  "conhecimento": "Elementos do crime culposo: previsibilidade objetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Resultado",
+  "subassunto": "Resultado jurídico e naturalístico",
+  "dificuldade": 5,
+  "raciocinio": "Resultado jurídico: todo crime tem. Naturalístico: nem todo crime tem.",
+  "enunciado": "A violação de domicílio, crime de mera conduta, não produz resultado naturalístico, mas apresenta resultado jurídico, pois todo crime implica lesão ou perigo de lesão ao bem protegido pela norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Resultado naturalístico é mudança no mundo exterior, como a morte ou a perda de um bem. Alguns crimes não têm essa mudança. Resultado jurídico é a ofensa ao bem protegido, e isso existe em todos eles. Ao entrar na casa alheia sem permissão, o agente já fere a tranquilidade do lar (CP, art. 150).",
+  "pegadinha": "Ler que o crime não tem resultado e concluir que não há nenhum tipo de resultado.",
+  "conhecimento": "CP, art. 150; resultado jurídico (normativo) e naturalístico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Limite à regressão causal",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro, é causa? Depois, houve dolo ou culpa?",
+  "enunciado": "Pela teoria da equivalência dos antecedentes, a fabricação lícita da arma integra a cadeia causal do homicídio cometido pelo comprador, mas o fabricante não responde pelo crime por não ter agido com dolo nem com culpa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Faça o teste: sem a arma, aquela morte não teria ocorrido daquele modo. Então, a fabricação é causa física. Só que causar não é o mesmo que responder. Sem dolo e sem culpa não há crime (CP, arts. 18 e 19). É esse filtro que impede de voltar sem fim na cadeia de causas.",
+  "pegadinha": "Negar que a fabricação seja causa só porque a punição seria absurda.",
+  "conhecimento": "CP, arts. 13, caput, 18 e 19.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crime preterdoloso",
+  "subassunto": "Latrocínio e preterdolo",
+  "dificuldade": 5,
+  "raciocinio": "Matou por querer, pela violência do roubo? Continua latrocínio.",
+  "enunciado": "O latrocínio é crime essencialmente preterdoloso, pois a morte, resultado que agrava o roubo, há de decorrer de culpa do agente, configurando-se, se houver dolo quanto a ela, concurso entre roubo e homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O latrocínio é roubo qualificado pelo resultado morte (CP, art. 157, § 3º, II). A morte pode vir de dolo ou de culpa, desde que resulte da violência usada no roubo. Preterdoloso é só o caso em que há dolo no começo e culpa no fim, como na lesão corporal seguida de morte (art. 129, § 3º).",
+  "pegadinha": "Todo preterdoloso é qualificado pelo resultado, mas nem todo qualificado pelo resultado é preterdoloso.",
+  "conhecimento": "CP, arts. 19, 129, § 3º, e 157, § 3º, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x04-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Nexo causal",
+  "subassunto": "Equivalência e causalidade adequada",
+  "dificuldade": 5,
+  "raciocinio": "Regra: equivalência. Exceção do § 1º: causalidade adequada.",
+  "enunciado": "Ao dispor que se considera causa a ação ou omissão sem a qual o resultado não teria ocorrido, o Código Penal adotou como regra a teoria da causalidade adequada, reservando a da equivalência dos antecedentes à superveniência de causa relativamente independente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os nomes estão trocados. A frase “sem a qual o resultado não teria ocorrido” é a da equivalência dos antecedentes, regra do art. 13, caput. A causalidade adequada aparece como exceção no § 1º: a causa posterior que, por si só, produz o resultado afasta a imputação, e o agente responde só pelos atos já praticados.",
+  "pegadinha": "A citação da lei está perfeita. O erro está no nome da teoria.",
+  "conhecimento": "CP, art. 13, caput e § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Dever de indenizar o terceiro inocente",
+  "dificuldade": 5,
+  "raciocinio": "Bem de inocente sacrificado: sem crime, mas com indenização.",
+  "enunciado": "Reconhecido na esfera penal o estado de necessidade de quem, para desviar de pedestre surgido de repente por culpa própria, colide com veículo regularmente estacionado, fica afastado o dever de indenizar o dono deste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dono do carro estacionado não causou o perigo. Quando se sacrifica o bem de um terceiro inocente, o estado de necessidade é chamado de agressivo. Não há crime, mas continua o dever de indenizar (Código Civil, art. 929). Quem paga pode depois cobrar do verdadeiro causador do perigo (art. 930).",
+  "pegadinha": "A ideia de que o fato lícito na esfera penal nunca gera indenização.",
+  "conhecimento": "CP, art. 24; Código Civil, arts. 188, II, 929 e 930.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-02",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Perigo provocado por culpa",
+  "dificuldade": 5,
+  "raciocinio": "Criou o perigo de propósito: não pode alegar. Por descuido: pode.",
+  "enunciado": "Conforme a doutrina majoritária, quem provoca incêndio por imprudência pode invocar o estado de necessidade em relação à lesão causada a terceiro durante a fuga, sem prejuízo de responder pelo incêndio culposo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 24 do CP nega a excludente a quem provocou o perigo “por sua vontade”. Para a maioria dos autores, a expressão se refere ao dolo. Quem causou o perigo só por descuido ainda pode se salvar com amparo da lei. Ele responde, porém, pelo crime culposo que já tinha praticado.",
+  "pegadinha": "Estender a vedação, que trata do perigo criado de propósito, ao perigo criado por descuido.",
+  "conhecimento": "CP, arts. 24, caput, e 250, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-03",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Ataque de animal",
+  "dificuldade": 5,
+  "raciocinio": "Perigo de animal ou coisa: necessidade. Agressão humana: legítima defesa.",
+  "enunciado": "Quem abate cão que o ataca espontaneamente age em estado de necessidade, mas, se o ataque foi ordenado pelo dono do animal, a hipótese é de legítima defesa, por se tratar de agressão humana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Agressão é conduta de pessoa. O animal que ataca sozinho cria um perigo, e afastar um perigo é estado de necessidade. Se o dono manda o cão atacar, o animal vira um instrumento, como uma arma. A agressão passa a ser do dono, e a reação é legítima defesa.",
+  "pegadinha": "O ataque parece igual nos dois casos, mas a origem dele é diferente.",
+  "conhecimento": "CP, arts. 24 e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Possibilidade de fuga",
+  "dificuldade": 5,
+  "raciocinio": "Necessidade: se der, fuja. Legítima defesa: não precisa fugir.",
+  "enunciado": "A exemplo do que ocorre no estado de necessidade, a legítima defesa tem caráter subsidiário, de modo que não aproveita ao agredido que, podendo fugir com segurança, opta por repelir a agressão injusta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No estado de necessidade, o perigo não podia “de outro modo” ser evitado. Se dava para fugir, a excludente não vale. Na legítima defesa, o art. 25 do CP não faz essa exigência. Ninguém é obrigado a recuar diante de uma agressão injusta. O que a lei cobra é meio necessário e uso moderado.",
+  "pegadinha": "Levar um requisito verdadeiro do estado de necessidade para a legítima defesa.",
+  "conhecimento": "CP, arts. 24 e 25; commodus discessus (saída mais cômoda).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Perigo atual e agressão iminente",
+  "dificuldade": 5,
+  "raciocinio": "Na lei: perigo só atual; agressão atual ou iminente.",
+  "enunciado": "Segundo a literalidade do Código Penal, tanto o perigo, no estado de necessidade, quanto a agressão, na legítima defesa, podem ser atuais ou iminentes, desde que não provocados dolosamente pelo agente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Compare os textos. O art. 24 fala apenas em “perigo atual”. O art. 25 fala em “agressão, atual ou iminente”. Parte da doutrina aceita também o perigo iminente no estado de necessidade, mas não é isso que está escrito na lei, e o item pergunta pela letra do Código.",
+  "pegadinha": "A expressão “segundo a literalidade” pede o texto da lei, e não a opinião da doutrina.",
+  "conhecimento": "CP, arts. 24, caput, e 25, caput.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Agressão praticada por inimputável",
+  "dificuldade": 5,
+  "raciocinio": "Injusta é a agressão sem amparo na lei, e não a de agressor culpável.",
+  "enunciado": "A agressão praticada por inimputável autoriza a legítima defesa, uma vez que a injustiça do ataque é aferida objetivamente, independentemente da culpabilidade de quem o realiza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Agressão injusta é a que contraria o Direito, e isso se verifica na etapa da ilicitude. Saber se o agressor tinha capacidade de entender é assunto da culpabilidade, que vem depois. Por isso, a vítima pode se defender do ataque de um doente mental. A doutrina só recomenda mais cautela na reação.",
+  "pegadinha": "Pensar que, se o agressor não é punido, o ataque dele seria lícito.",
+  "conhecimento": "CP, arts. 25 e 26.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Defesa real contra defesa putativa",
+  "dificuldade": 5,
+  "raciocinio": "Real contra putativa: cabe. Real contra real: não cabe.",
+  "enunciado": "Não se admite legítima defesa real contra quem atua em legítima defesa putativa, pois este, por supor sinceramente que será atacado, não pratica agressão injusta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem age em defesa putativa imagina um ataque que não existe. A boa-fé pode livrá-lo da pena, mas não torna lícito o ataque a um inocente. Para a pessoa atacada, a agressão é injusta, e ela pode se defender de verdade. O que não existe é legítima defesa real contra legítima defesa real.",
+  "pegadinha": "A sinceridade do erro não muda o lado de quem está sendo atacado sem motivo.",
+  "conhecimento": "CP, arts. 20, § 1º, e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Necessidade recíproca",
+  "dificuldade": 5,
+  "raciocinio": "Necessidade: dois direitos em conflito. Defesa: um certo e um errado.",
+  "enunciado": "Admite-se o estado de necessidade recíproco, mas não a legítima defesa real recíproca, visto que, nesta, a reação justificada de um dos envolvidos retira da conduta do outro o amparo da excludente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Dois náufragos podem disputar a mesma boia. Nenhum dos dois agrediu o outro sem razão: ambos tentam salvar um direito próprio, e os dois são amparados. Na legítima defesa é diferente. Ela exige agressão injusta. Se um se defende de forma lícita, o outro é o agressor e não pode alegar defesa.",
+  "pegadinha": "Aplicar a mesma resposta às duas excludentes.",
+  "conhecimento": "CP, arts. 24 e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estado de necessidade",
+  "subassunto": "Dever legal de enfrentar o perigo",
+  "dificuldade": 5,
+  "raciocinio": "Dever de enfrentar o perigo só impede o estado de necessidade.",
+  "enunciado": "Quem tem o dever legal de enfrentar o perigo, como o policial em serviço, não pode alegar estado de necessidade, vedação que o Código Penal estende à legítima defesa, por identidade de fundamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte reproduz a regra do art. 24, § 1º, do CP. Essa proibição, porém, só existe no estado de necessidade. O policial atacado pode agir em legítima defesa como qualquer pessoa. O art. 25, parágrafo único, ainda menciona de modo expresso o agente de segurança que protege refém.",
+  "pegadinha": "A regra verdadeira do começo dá força à extensão inventada no final.",
+  "conhecimento": "CP, arts. 24, § 1º, e 25, parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Causas supralegais",
+  "subassunto": "Consentimento do ofendido",
+  "dificuldade": 5,
+  "raciocinio": "O “não querer” está no tipo? Atípico. Não está? Exclui a ilicitude.",
+  "enunciado": "O consentimento do ofendido afasta a tipicidade quando o dissenso integra a descrição do crime, como na violação de domicílio, e atua como causa supralegal de exclusão da ilicitude nos demais casos de bem disponível e titular capaz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entrar em casa alheia só é crime se for contra a vontade de quem mora nela (CP, art. 150). Se o morador deixa entrar, falta uma parte do tipo. Em outros crimes, a falta de vontade não está escrita na lei. Neles, o consentimento pode afastar a ilicitude, mesmo sem previsão no art. 23, se o bem for disponível.",
+  "pegadinha": "Dizer que o consentimento tem sempre o mesmo efeito.",
+  "conhecimento": "CP, arts. 23 e 150; causa supralegal de justificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Legítima defesa",
+  "subassunto": "Legítima defesa sucessiva",
+  "dificuldade": 5,
+  "raciocinio": "Excesso é agressão nova e autoriza defesa.",
+  "enunciado": "Cessada a agressão, se o agredido prossegue golpeando o agressor já dominado, este não poderá invocar legítima defesa contra tais golpes, por ter dado causa, com a agressão inicial, à situação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A defesa só é legítima enquanto existe agressão. Quando o agressor já está dominado, continuar a bater é excesso, e o excesso é uma nova agressão injusta. Contra ela, o agressor inicial pode se defender. É a legítima defesa sucessiva. Ter começado a briga não lhe tira o direito de se proteger do excesso.",
+  "pegadinha": "O senso comum diz que quem começou perde qualquer direito.",
+  "conhecimento": "CP, arts. 23, parágrafo único, e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x05-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Estrito cumprimento do dever legal",
+  "subassunto": "Comunicação ao particular",
+  "dificuldade": 5,
+  "raciocinio": "Excludente de ilicitude é do fato, e todos que participam dele aproveitam.",
+  "enunciado": "O particular que, chamado pelos policiais, auxilia no arrombamento de porta durante o regular cumprimento de mandado de busca é também alcançado pelo estrito cumprimento do dever legal, dada a natureza objetiva da excludente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei permite arrombar a porta quando o morador desobedece à ordem de abrir (CPP, art. 245, § 2º). O fato se torna lícito. Um mesmo fato não pode ser lícito para o policial e ilícito para quem o ajudou. Por isso, a excludente alcança coautores e partícipes. O excesso, se houver, é punido (CP, art. 23, parágrafo único).",
+  "pegadinha": "Reservar a excludente só para servidores públicos.",
+  "conhecimento": "CP, art. 23, III; CPP, art. 245, § 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-01",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Teorias da culpabilidade",
+  "subassunto": "Teoria limitada",
+  "dificuldade": 5,
+  "raciocinio": "Errou o fato: tipo. Errou o que a lei permite: proibição.",
+  "enunciado": "Pela teoria limitada da culpabilidade, o erro sobre a situação de fato de uma causa de justificação recebe tratamento de erro de tipo, ao passo que o erro sobre a existência ou os limites dessa causa é erro de proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Imagine dois enganos na legítima defesa. No primeiro, a pessoa acha que está sendo atacada e não está: errou sobre o fato, e vale a regra do erro de tipo (CP, art. 20, § 1º). No segundo, ela vê o fato certo, mas acha que a lei permite mais do que permite: é erro de proibição (art. 21). Essa é a teoria adotada pelo Código.",
+  "pegadinha": "A teoria extremada trata os dois enganos como erro de proibição.",
+  "conhecimento": "CP, art. 20, § 1º, e art. 21; teoria limitada da culpabilidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-02",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Teorias da culpabilidade",
+  "subassunto": "Psicológico-normativa e normativa pura",
+  "dificuldade": 5,
+  "raciocinio": "Normativa pura: culpabilidade sem dolo e sem culpa.",
+  "enunciado": "Na teoria psicológico-normativa, dolo e culpa migraram para o fato típico, permanecendo na culpabilidade a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O item descreve a teoria normativa pura, ligada ao finalismo. Na psicológico-normativa, o dolo e a culpa ainda estavam dentro da culpabilidade, ao lado da imputabilidade e da exigibilidade de conduta diversa. A mudança do dolo e da culpa para o fato típico só veio depois.",
+  "pegadinha": "A descrição está perfeita, só que pertence à teoria seguinte.",
+  "conhecimento": "Psicológica, psicológico-normativa e normativa pura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-03",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Critério biopsicológico",
+  "dificuldade": 5,
+  "raciocinio": "Doença mental: doença + incapacidade na hora do fato.",
+  "enunciado": "Comprovado por perícia que o réu era portador de esquizofrenia ao tempo do crime, impõe-se o reconhecimento da inimputabilidade, sendo dispensável apurar se ele compreendia o caráter ilícito do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a doença mental, o Código adota o critério biopsicológico (art. 26). São duas exigências: a doença e, por causa dela, a total incapacidade de entender o fato ou de se controlar naquele momento. A doença sozinha não basta. O critério puramente biológico só vale para os menores de dezoito anos.",
+  "pegadinha": "O laudo que confirma a doença parece resolver tudo.",
+  "conhecimento": "CP, art. 26, caput (biopsicológico), e art. 27 (biológico).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-04",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Maioridade durante crime permanente",
+  "dificuldade": 5,
+  "raciocinio": "Crime permanente: vale a idade enquanto ele ainda está acontecendo.",
+  "enunciado": "O agente que, aos dezessete anos, participa do início de um sequestro e nele persiste até depois de completar dezoito anos, mantendo a vítima em cativeiro, responderá criminalmente como imputável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O sequestro é crime permanente: a consumação se prolonga enquanto a vítima está presa. Depois do aniversário de dezoito anos, o agente continuou praticando o crime, já imputável. Por isso, responde na esfera criminal. Seria diferente se o crime fosse instantâneo e tivesse terminado antes dos dezoito anos.",
+  "pegadinha": "Olhar só o começo da ação e concluir que cabe apenas medida socioeducativa.",
+  "conhecimento": "CP, arts. 4º, 27 e 148.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-05",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Absolvição imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Inimputável: absolve e trata. Semi-imputável: condena, e a pena pode ser trocada.",
+  "enunciado": "Ao reconhecer que o autor de fato típico e ilícito era inteiramente incapaz, por doença mental, de compreender a ilicitude, o juiz proferirá sentença condenatória e substituirá a pena por medida de segurança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inimputável não tem culpabilidade, e sem ela não há condenação. A sentença é absolutória imprópria: absolve, mas impõe medida de segurança (CPP, art. 386, parágrafo único, III). Condenar e trocar a pena pela medida de segurança é possível para o semi-imputável, que tem a capacidade apenas reduzida (CP, art. 98).",
+  "pegadinha": "A medida de segurança aparece nos dois casos, e o que muda é o tipo de sentença.",
+  "conhecimento": "CPP, art. 386, parágrafo único, III; CP, arts. 26, 97 e 98.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-06",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Medida de segurança",
+  "subassunto": "Limite de duração",
+  "dificuldade": 5,
+  "raciocinio": "Teto da medida de segurança: pena máxima prevista para o crime.",
+  "enunciado": "Embora o Código Penal preveja prazo indeterminado para a medida de segurança, o STJ firmou que sua duração não pode ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 97, § 1º, do CP diz que a medida dura enquanto não cessar a periculosidade. Como não existe sanção perpétua, a Súmula 527 do STJ criou um teto: a pena máxima prevista em lei para aquele crime. Não se usa a pena que seria aplicada no caso, e sim a prevista em abstrato.",
+  "pegadinha": "Confundir com a pena aplicada em concreto ou com o limite geral de quarenta anos do art. 75.",
+  "conhecimento": "CP, art. 97, § 1º; Súmula 527 do STJ.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-07",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Embriaguez acidental incompleta",
+  "dificuldade": 5,
+  "raciocinio": "Inteiramente incapaz: isento. Sem a plena capacidade: pena menor.",
+  "enunciado": "É isento de pena o agente que, por embriaguez proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Repare em “plena capacidade”. Quem não tinha a capacidade plena ainda tinha uma parte dela: a embriaguez era incompleta. Nesse caso, o art. 28, § 2º, do CP só permite reduzir a pena, de um a dois terços. A isenção exige embriaguez completa e agente inteiramente incapaz (art. 28, § 1º).",
+  "pegadinha": "As duas frases da lei são quase iguais: “inteiramente incapaz” isenta, “não possuía a plena capacidade” reduz.",
+  "conhecimento": "CP, art. 28, §§ 1º e 2º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-08",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Consciência da ilicitude",
+  "subassunto": "Basta o conhecimento potencial",
+  "dificuldade": 5,
+  "raciocinio": "Podia saber? Responde com pena menor. Não podia saber? Isento.",
+  "enunciado": "Quem pratica o fato sem consciência atual de sua ilicitude, embora pudesse alcançá-la nas circunstâncias, tem a culpabilidade excluída, subsistindo apenas eventual responsabilidade civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A culpabilidade pede só a consciência potencial da ilicitude. Basta que a pessoa pudesse saber que o ato era proibido. Se podia saber e não soube, o erro era evitável: ela responde pelo crime, com a pena reduzida de um sexto a um terço (CP, art. 21). Só o erro inevitável isenta de pena.",
+  "pegadinha": "“Sem consciência atual” parece suficiente para afastar a culpa.",
+  "conhecimento": "CP, art. 21, caput e parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-09",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Exigibilidade de conduta diversa",
+  "subassunto": "Coação moral resistível",
+  "dificuldade": 5,
+  "raciocinio": "Irresistível: só o coator responde. Resistível: respondem os dois.",
+  "enunciado": "Sendo resistível a coação moral, o coagido responde pelo crime com pena atenuada, ao passo que o coator responde pelo mesmo fato com a pena agravada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se dava para resistir, era possível exigir outro comportamento, e a culpabilidade continua. O coagido ganha só uma atenuante (CP, art. 65, III, “c”). Quem coage outra pessoa a executar o crime responde junto, com agravante (art. 62, II). Na coação irresistível, só o coator é punido (art. 22).",
+  "pegadinha": "Aplicar à coação resistível o efeito da irresistível, que isenta o coagido.",
+  "conhecimento": "CP, arts. 22, 62, II, e 65, III, “c”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-10",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Exigibilidade de conduta diversa",
+  "subassunto": "Obediência hierárquica",
+  "dificuldade": 5,
+  "raciocinio": "Obediência hierárquica só existe no serviço público.",
+  "enunciado": "A obediência hierárquica exclui a culpabilidade do subordinado que cumpre ordem não manifestamente ilegal, inclusive na relação entre empregado e empregador, desde que haja subordinação jurídica entre eles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A excludente do art. 22 do CP exige relação de direito público, como a do servidor com o chefe. A subordinação do emprego privado é de outra natureza e não serve. O empregado pode até ser beneficiado por outro motivo, como a coação moral irresistível ou o erro, mas não pela obediência hierárquica.",
+  "pegadinha": "O requisito da ordem não manifestamente ilegal está certo, e a extensão ao emprego privado está errada.",
+  "conhecimento": "CP, art. 22; hierarquia de direito público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-11",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Emoção e paixão",
+  "subassunto": "Efeitos na pena",
+  "dificuldade": 5,
+  "raciocinio": "Domínio + logo em seguida: diminuição. Influência: atenuante.",
+  "enunciado": "A emoção não exclui a imputabilidade, mas, no homicídio, o domínio de violenta emoção logo em seguida a injusta provocação da vítima é causa de diminuição de pena, e a simples influência de violenta emoção é atenuante genérica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28, I, do CP afasta a ideia de que emoção ou paixão livram da pena. Elas podem, porém, diminuí-la. Se a pessoa está dominada pela emoção e reage logo, o homicídio é privilegiado (art. 121, § 1º). Se está só influenciada, sem exigência de reação imediata, há atenuante (art. 65, III, “c”).",
+  "pegadinha": "Trocar “domínio” por “influência” muda a fase da pena.",
+  "conhecimento": "CP, arts. 28, I, 65, III, “c”, e 121, § 1º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x06-12",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Imputabilidade",
+  "subassunto": "Embriaguez preordenada e patológica",
+  "dificuldade": 5,
+  "raciocinio": "Bebeu para cometer o crime: agrava. Doença do álcool: art. 26.",
+  "enunciado": "A embriaguez preordenada, além de não afastar a imputabilidade, agrava a pena, enquanto a patológica pode levar à isenção de pena, por receber o tratamento dado à doença mental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na preordenada, a pessoa bebe para criar coragem de cometer o crime. Isso é agravante (CP, art. 61, II, “l”). Na patológica, a dependência do álcool já é uma doença. Se ela tirou por completo a capacidade de entender ou de se controlar, aplica-se o art. 26, como em outras doenças mentais.",
+  "pegadinha": "Achar que nenhuma forma ligada ao álcool fora do caso fortuito pode isentar de pena.",
+  "conhecimento": "CP, arts. 26, 28, II, e 61, II, “l”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-01",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Erro sobre elementar e desclassificação",
+  "dificuldade": 5,
+  "raciocinio": "Errou uma elementar? Veja se o resto da conduta forma outro crime.",
+  "enunciado": "O erro inevitável sobre a condição de funcionário público do ofendido afasta o dolo do desacato, mas não impede que o autor da ofensa responda por injúria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para haver desacato (CP, art. 331), o agente precisa saber que ofende um funcionário público. Se ele não sabe, falta dolo quanto a essa parte do crime. A vontade de ofender a pessoa, porém, continua. Por isso, resta a injúria (art. 140). Nem todo erro de tipo inevitável deixa a pessoa sem punição.",
+  "pegadinha": "A regra geral diz que o erro inevitável leva à atipicidade, mas aqui sobra outro crime.",
+  "conhecimento": "CP, arts. 20, caput, 140 e 331.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-02",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Crime putativo por erro de tipo",
+  "dificuldade": 5,
+  "raciocinio": "Quer o crime, mas ele não existe: putativo. Existe, mas não sabe: erro de tipo.",
+  "enunciado": "Quem transporta talco supondo tratar-se de cocaína não responde por tráfico, por ser o crime apenas imaginário, situação inversa à de quem transporta cocaína supondo ser talco, em que falta o dolo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São dois enganos opostos. No primeiro, a pessoa quer cometer o crime, mas a substância não é droga: é o crime putativo por erro de tipo, e o fato é atípico. No segundo, existe droga de verdade, mas a pessoa não sabe: é o erro de tipo, que exclui o dolo (CP, art. 20). Como o tráfico não tem forma culposa, ela não é punida.",
+  "pegadinha": "Punir o primeiro pela má intenção. Só a intenção não forma crime.",
+  "conhecimento": "CP, art. 20, caput; Lei 11.343/2006, art. 33.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-03",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Erro determinado por terceiro",
+  "dificuldade": 5,
+  "raciocinio": "Enganou de propósito: autor mediato. Enganado sem culpa: não responde.",
+  "enunciado": "O agente que, com intenção de matar, entrega a outrem veneno rotulado como remédio, levando-o a ministrá-lo à vítima, é partícipe do homicídio doloso, respondendo o executor, se inevitável seu erro, pela forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São dois enganos no item. Quem provoca o erro de propósito usa o outro como instrumento. É autor mediato, e não partícipe (CP, art. 20, § 2º). Já o executor que não tinha como perceber a troca não age com dolo nem com culpa, e não responde por nada. Só o erro evitável permitiria o crime culposo.",
+  "pegadinha": "O erro inevitável do executor aparece ligado à consequência do erro evitável.",
+  "conhecimento": "CP, art. 20, caput e § 2º; autoria mediata.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-04",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Erro na execução e erro sobre a pessoa",
+  "dificuldade": 5,
+  "raciocinio": "Nos dois casos, vale a vítima pretendida.",
+  "enunciado": "No erro na execução com resultado único, diversamente do que ocorre no erro sobre a pessoa, consideram-se as condições da vítima efetivamente atingida, já que o agente identificou corretamente o alvo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas figuras são diferentes na origem. No erro sobre a pessoa, o agente confunde quem é a vítima. No erro na execução, sabe quem é, mas erra a mira. A consequência, porém, é igual: valem as condições da pessoa que ele queria atingir. O art. 73 do CP manda aplicar a regra do art. 20, § 3º.",
+  "pegadinha": "A diferença na causa do erro não cria diferença na consequência.",
+  "conhecimento": "CP, arts. 20, § 3º, e 73.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-05",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Erro na execução em legítima defesa",
+  "dificuldade": 5,
+  "raciocinio": "Troque a vítima real pela visada e veja se havia legítima defesa.",
+  "enunciado": "O policial que, em legítima defesa, dispara contra agressor armado e, por erro na execução, atinge apenas terceiro continua, em regra, amparado pela excludente na esfera penal, pois se consideram as condições da pessoa visada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 73 do CP, quem erra o alvo é tratado como se tivesse acertado quem pretendia. Se tivesse acertado o agressor, estaria em legítima defesa. Logo, a excludente continua valendo no campo penal. A indenização ao terceiro inocente é outro assunto, decidido na esfera civil.",
+  "pegadinha": "O terceiro não agrediu ninguém, e isso leva a negar a excludente.",
+  "conhecimento": "CP, arts. 20, § 3º, 25 e 73.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-06",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Limite do resultado diverso do pretendido",
+  "dificuldade": 5,
+  "raciocinio": "Quis o mais grave e só causou o menor? Tentativa do mais grave.",
+  "enunciado": "Quem atira para matar desafeto, erra o alvo e atinge apenas a vidraça de uma loja responde por culpa pelo resultado diverso do pretendido, ficando absorvida por este a tentativa de homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 74 do CP pune o resultado diverso por culpa, “se o fato é previsto como crime culposo”. O dano não tem forma culposa. Aplicar a regra deixaria sem punição quem tentou matar. Por isso, ela é afastada, e o agente responde por tentativa de homicídio.",
+  "pegadinha": "A regra do art. 74 foi feita para o caso contrário: quis quebrar a vidraça e feriu alguém.",
+  "conhecimento": "CP, arts. 14, II, 74 e 163.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-07",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de proibição",
+  "subassunto": "Erro de proibição indireto",
+  "dificuldade": 5,
+  "raciocinio": "Fato visto certo, lei entendida errado: erro de proibição.",
+  "enunciado": "Incorre em erro de proibição indireto o proprietário que, ciente de que lesionar alguém é proibido, dispara contra ladrão desarmado em fuga por acreditar que a lei autoriza essa reação, fazendo jus à redução de pena, se evitável o erro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O proprietário viu os fatos como eram. Ele sabia que o ladrão estava desarmado e fugindo. Seu engano foi sobre o que a lei permite, isto é, sobre os limites da legítima defesa. Isso é erro de proibição indireto. Se podia ter percebido o engano, a pena cai de um sexto a um terço (CP, art. 21).",
+  "pegadinha": "Pensar em erro de tipo, que só caberia se ele errasse sobre os fatos, como imaginar uma arma.",
+  "conhecimento": "CP, arts. 21 e 25.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-08",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de proibição",
+  "subassunto": "Desconhecimento da lei",
+  "dificuldade": 5,
+  "raciocinio": "Não conhecia a lei: atenuante. Não sabia que era proibido, mas podia saber: diminuição.",
+  "enunciado": "O desconhecimento da lei é inescusável e, por isso, não repercute na pena, diversamente do erro evitável sobre a ilicitude do fato, que acarreta sua diminuição de um sexto a um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 21 do CP diz mesmo que o desconhecimento da lei é inescusável, ou seja, não livra da pena. Mas ele tem efeito: é circunstância atenuante (art. 65, II). Já o erro evitável sobre a ilicitude é causa de diminuição, nas frações indicadas. São efeitos diferentes, em fases diferentes do cálculo.",
+  "pegadinha": "“Inescusável” não quer dizer “sem nenhum efeito”.",
+  "conhecimento": "CP, arts. 21 e 65, II.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-09",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de proibição",
+  "subassunto": "Erro mandamental",
+  "dificuldade": 5,
+  "raciocinio": "Não viu o perigo: tipo. Viu, mas achou que não devia agir: proibição.",
+  "enunciado": "Incorre em erro de tipo o garantidor que, percebendo com exatidão o perigo corrido pela vítima, permanece inerte por acreditar que o ordenamento não lhe impõe o dever de socorrê-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O garantidor entendeu a situação de fato: viu o perigo. Errou sobre o que a lei manda. É erro de proibição mandamental, com os efeitos do art. 21 do CP. Haveria erro de tipo se o engano fosse sobre o fato, por exemplo, se ele achasse que a pessoa estava só brincando na água.",
+  "pegadinha": "O dever de agir aparece ligado ao tipo omissivo, e isso sugere erro de tipo.",
+  "conhecimento": "CP, arts. 13, § 2º, 20 e 21.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-10",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro acidental",
+  "subassunto": "Erro sobre o nexo causal",
+  "dificuldade": 5,
+  "raciocinio": "Quis matar, e a ação dele matou: o caminho exato não importa.",
+  "enunciado": "Se o agente, com intenção de matar a vítima por asfixia, comprime-lhe o rosto com um travesseiro, e ela morre de parada cardíaca provocada pela agressão, haverá homicídio doloso consumado, por ser acidental o erro sobre o nexo causal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O agente queria matar, agiu para isso e a morte veio da ação dele. Só a forma exata foi diferente da imaginada. Esse desvio, chamado aberratio causae, é erro acidental e não afasta o dolo. Não é o mesmo que dolo geral, em que há dois atos e a morte vem do segundo.",
+  "pegadinha": "A causa médica diferente da planejada faz pensar em tentativa.",
+  "conhecimento": "CP, arts. 13, 18, I, e 121; erro de tipo acidental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-11",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Descriminantes putativas",
+  "subassunto": "Culpa imprópria e tentativa",
+  "dificuldade": 5,
+  "raciocinio": "Culpa comum: sem tentativa. Culpa imprópria: cabe tentativa.",
+  "enunciado": "Se o erro evitável sobre a situação de fato leva o agente a atirar contra suposto agressor, que sobrevive, é inadmissível a tentativa, pois a conduta é punida como crime culposo, categoria com ela incompatível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, crime culposo não admite tentativa. Aqui está a exceção. O agente atirou porque quis acertar, só que por engano evitável sobre os fatos. A ação é dolosa, e a lei apenas a pune com a pena do crime culposo (CP, art. 20, § 1º). Isso é culpa imprópria, e nela a doutrina admite a tentativa.",
+  "pegadinha": "A regra geral é verdadeira, mas não vale para a culpa imprópria.",
+  "conhecimento": "CP, arts. 14, II, e 20, § 1º, parte final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-geral-x07-12",
+  "materia": "penal",
+  "aula": "penal-04",
+  "topico": "Erro de tipo",
+  "subassunto": "Erro sobre elemento normativo do tipo",
+  "dificuldade": 5,
+  "raciocinio": "A palavra está escrita no crime? O erro sobre ela é de tipo.",
+  "enunciado": "Para a doutrina que prevalece, quando a expressão “indevidamente” integra a descrição legal do crime, o equívoco do agente quanto ao caráter indevido da conduta é tratado como erro de tipo, e não como erro de proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Normalmente, o engano sobre ser ou não permitido é erro de proibição. Mas alguns crimes trazem isso dentro do próprio texto, com palavras como “indevidamente” ou “sem justa causa”. Nesse caso, o engano recai sobre um elemento do tipo. Aplica-se o art. 20 do CP, que exclui o dolo.",
+  "pegadinha": "Todo engano sobre a licitude parece erro de proibição.",
+  "conhecimento": "CP, arts. 20, caput, 21 e 151; elemento normativo do tipo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Retratação da representação",
+  "subassunto": "Regra geral e violência doméstica",
+  "dificuldade": 5,
+  "raciocinio": "Separar os dois marcos e ver qual deles cada lei escolheu.",
+  "enunciado": "Em regra, a representação pode ser retratada até o oferecimento da denúncia; nos crimes praticados com violência doméstica contra a mulher, a renúncia à representação só é admitida perante o juiz, em audiência própria, até esse mesmo marco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: o art. 102 do Código Penal fala em oferecimento da denúncia. Na Lei Maria da Penha, a exigência de juiz e de audiência própria também está certa. O erro é o “mesmo marco”. O art. 16 dessa lei permite a renúncia antes do recebimento da denúncia, que é um momento posterior.",
+  "pegadinha": "Igualar o oferecimento (ato do MP) ao recebimento (ato do juiz).",
+  "conhecimento": "Regra geral: até o oferecimento. Lei Maria da Penha: antes do recebimento, perante o juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-02",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada subsidiária",
+  "subassunto": "Início do prazo de seis meses",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar a partir de quando a vítima poderia agir.",
+  "enunciado": "Na ação penal privada subsidiária da pública, a decadência do direito de queixa conta-se do dia em que se esgota o prazo para o oferecimento da denúncia, e não do dia em que o ofendido veio a saber quem é o autor do crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo de seis meses tem dois pontos de partida diferentes. Na ação privada comum e na representação, ele começa quando a vítima descobre quem é o autor. Na subsidiária, a vítima só pode agir depois que o MP perde o prazo. Por isso, o art. 103 do Código Penal manda contar do fim do prazo da denúncia.",
+  "pegadinha": "Aplicar à subsidiária o marco da ação privada comum.",
+  "conhecimento": "Perdido esse prazo pela vítima, o MP ainda pode denunciar, enquanto não houver prescrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-03",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Perdão do ofendido",
+  "subassunto": "Concurso de querelados",
+  "dificuldade": 5,
+  "raciocinio": "Juntar as duas regras: extensão a todos e efeito só para quem aceita.",
+  "enunciado": "O perdão concedido a um dos querelados a todos aproveita, sem que produza, todavia, efeito em relação ao querelado que o recusa, contra o qual a ação penal privada prosseguirá.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perdão é bilateral: só vale para quem aceita. Dado a um dos acusados, ele alcança os outros, porque a vítima não pode escolher quem quer punir. Mas quem prefere provar a inocência pode recusar, e o processo segue só contra essa pessoa (CP, art. 106, I e III; CPP, art. 51).",
+  "pegadinha": "Achar que o perdão se impõe também a quem o recusou.",
+  "conhecimento": "A renúncia é unilateral e vem antes da ação. O perdão depende de aceitação e vem depois da queixa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-04",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Perdão do ofendido",
+  "subassunto": "Pluralidade de ofendidos",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pluralidade está do lado de quem ofende ou de quem foi ofendido.",
+  "enunciado": "Se duas pessoas forem vítimas do mesmo crime de ação penal privada, o perdão concedido por uma delas e aceito pelo querelado extingue a punibilidade também quanto ao direito da outra, em razão da indivisibilidade da ação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A indivisibilidade olha para os autores: a queixa contra um obriga ao processo de todos. Ela não permite que uma vítima decida pela outra. O art. 106, II, do Código Penal diz que o perdão de um dos ofendidos não prejudica o direito dos outros. A segunda vítima pode continuar com a sua queixa.",
+  "pegadinha": "Usar a indivisibilidade, que vale entre os autores, para juntar as vítimas.",
+  "conhecimento": "Perdão a um autor aproveita aos outros autores. Perdão de uma vítima não atinge as outras vítimas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-05",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Renúncia ao direito de queixa",
+  "subassunto": "Indenização do dano",
+  "dificuldade": 5,
+  "raciocinio": "Conferir de qual lei o item fala antes de decidir.",
+  "enunciado": "Segundo o Código Penal, a prática de ato incompatível com a vontade de exercer o direito de queixa importa renúncia tácita, efeito que não se extrai, porém, do fato de o ofendido receber a indenização do dano causado pelo crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A renúncia pode ser expressa ou tácita. A tácita nasce de um ato que não combina com a vontade de processar, como convidar o autor para padrinho de casamento. Receber indenização não entra nessa conta, pois a vítima só está recuperando o prejuízo (CP, art. 104, parágrafo único). Cuidado com o juizado especial: ali, o acordo civil homologado pelo juiz implica renúncia (Lei 9.099/1995, art. 74).",
+  "pegadinha": "Tratar o recebimento da indenização como desistência de punir.",
+  "conhecimento": "No juizado, o que gera a renúncia é o acordo homologado, por regra própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-06",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada personalíssima",
+  "subassunto": "Morte do ofendido",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer o crime do art. 236 e lembrar a sua regra própria.",
+  "enunciado": "No crime de induzimento a erro essencial e ocultação de impedimento ao casamento, falecido o contraente enganado antes da queixa, o direito de ação transmite-se ao ascendente, ao descendente ou ao irmão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse crime, do art. 236 do Código Penal, é o exemplo de ação privada personalíssima. A queixa só pode ser dada pelo contraente enganado, e o direito morre com ele. A lista de sucessores (cônjuge, ascendente, descendente e irmão) vale para a ação privada comum, não para esta.",
+  "pegadinha": "Aplicar a sucessão da ação privada comum a um crime em que só a vítima pode agir.",
+  "conhecimento": "Na personalíssima não há sucessão por morte nem queixa dada por representante legal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-07",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Requisição do Ministro da Justiça",
+  "subassunto": "Prazo",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a quem o art. 38 do CPP dirige o prazo.",
+  "enunciado": "A requisição do Ministro da Justiça, condição de procedibilidade exigida em alguns crimes de ação pública, sujeita-se ao prazo decadencial de seis meses que a lei fixa para a representação do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A requisição é mesmo condição para o MP denunciar em certos crimes, como os contra a honra do Presidente da República. Mas a lei só deu prazo decadencial à queixa e à representação (CPP, art. 38). Como não há prazo para o ministro, ele pode requisitar enquanto o crime não prescrever.",
+  "pegadinha": "Estender à requisição o prazo que a lei só criou para o ofendido.",
+  "conhecimento": "Representação: seis meses. Requisição: sem prazo decadencial, até a prescrição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada subsidiária",
+  "subassunto": "Negligência do querelante",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar de quem é a ação na origem: do Estado ou da vítima?",
+  "enunciado": "Proposta a queixa subsidiária, o Ministério Público pode aditá-la, intervir em todos os termos do processo e interpor recurso; se o querelante for negligente, ocorrerá a perempção, com a extinção da punibilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os poderes do MP na primeira parte estão no art. 29 do CPP. O fim está errado. O crime continua a ser de ação pública, então a negligência do querelante não apaga a punição. Nesse caso, o MP retoma a ação como parte principal. A perempção só existe na ação exclusivamente privada (CPP, art. 60).",
+  "pegadinha": "Levar a perempção, própria da ação privada, para um crime de ação pública.",
+  "conhecimento": "Na subsidiária, o MP também pode repudiar a queixa e oferecer denúncia substitutiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-09",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Queixa por procurador",
+  "subassunto": "Poderes especiais",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra (poderes e menção do fato) da exceção (diligência prévia).",
+  "enunciado": "A queixa pode ser dada por procurador com poderes especiais, devendo constar do mandato a menção do fato criminoso, salvo quando esses esclarecimentos dependerem de diligências que devam ser previamente requeridas no juízo criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A queixa abre um processo criminal contra alguém, e quem acusa sem razão pode responder por isso. Por isso, a procuração comum não basta. O art. 44 do CPP exige poderes especiais, com o nome do acusado e a menção do fato. A exceção do fim também está no artigo: às vezes o dado só aparece depois de uma diligência pedida ao juiz.",
+  "pegadinha": "Desconfiar da ressalva final, que está na própria lei.",
+  "conhecimento": "A representação também pode ser feita por procurador com poderes especiais (CPP, art. 39).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Morte ou ausência do ofendido",
+  "subassunto": "Sucessão no direito de queixa",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas hipóteses e os dois direitos: oferecer e prosseguir.",
+  "enunciado": "No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passará ao cônjuge, ao ascendente, ao descendente ou ao irmão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 31 do CPP e o art. 100, § 4º, do Código Penal trazem essa regra. Ela vale em dois casos: morte e ausência declarada pelo juiz. A sucessão serve para começar a ação e também para continuar a que já existe. A exceção é a ação personalíssima, em que ninguém substitui a vítima.",
+  "pegadinha": "Pensar que os parentes só podem continuar a ação já proposta.",
+  "conhecimento": "Se aparecerem dois ou mais interessados, o cônjuge tem preferência, seguido do parente mais próximo (CPP, art. 36).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Representação do ofendido",
+  "subassunto": "Forma e efeitos",
+  "dificuldade": 5,
+  "raciocinio": "Dividir em duas perguntas: a forma é livre? O MP fica obrigado?",
+  "enunciado": "A representação prescinde de fórmula sacramental, bastando que fique clara a vontade da vítima de ver apurado o fato; uma vez oferecida, não vincula o Ministério Público, que pode deixar de denunciar se não houver justa causa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Prescindir” é dispensar. A representação pode ser escrita ou falada, e até o registro da ocorrência serve, se mostrar a vontade da vítima (CPP, art. 39). Ela é uma autorização, não uma ordem. Quem decide se há elementos para acusar é o MP, que é o titular da ação pública.",
+  "pegadinha": "Ler “prescinde” como “exige” ou achar que a representação obriga a denúncia.",
+  "conhecimento": "A representação é condição de procedibilidade: sem ela, nem o inquérito pode começar (CPP, art. 5º, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-01-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Indisponibilidade da ação pública",
+  "subassunto": "Ação e recurso",
+  "dificuldade": 5,
+  "raciocinio": "Testar se a mesma razão da primeira regra serve para a segunda.",
+  "enunciado": "O Ministério Público não poderá desistir da ação penal que tenha proposto, vedação que não alcança o recurso que haja interposto, do qual poderá desistir a qualquer tempo, antes do julgamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ação pública não pertence ao promotor, e sim à sociedade. Por isso, o art. 42 do CPP proíbe a desistência da ação. A mesma ideia vale para o recurso: o art. 576 diz que o MP não poderá desistir do recurso que haja interposto. Ele pode não recorrer, mas, se recorreu, vai até o fim.",
+  "pegadinha": "Confundir não recorrer (permitido) com desistir do recurso já interposto (proibido).",
+  "conhecimento": "O MP pode pedir a absolvição do réu nas alegações finais. Isso não é desistir da ação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-01",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Provas não repetíveis",
+  "subassunto": "Contraditório diferido",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a prova poderia ser refeita na instrução.",
+  "enunciado": "O laudo de lesão corporal produzido durante o inquérito, sem a participação da defesa, pode fundamentar a condenação, pois se trata de prova não repetível, sujeita a contraditório diferido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o juiz não pode condenar só com o que foi colhido no inquérito (CPP, art. 155). A própria regra traz exceções: provas cautelares, não repetíveis e antecipadas. A lesão some com o tempo, então o exame precisa ser feito logo. A defesa se manifesta depois, em juízo, e pode contestar o laudo. Esse é o contraditório diferido, ou seja, adiado.",
+  "pegadinha": "Achar que tudo o que vem do inquérito é proibido como base da condenação.",
+  "conhecimento": "Elementos informativos comuns podem ser usados, mas nunca sozinhos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-02",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Ônus da prova",
+  "subassunto": "Iniciativa do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra do ônus da prova do poder complementar do juiz.",
+  "enunciado": "Embora a prova da alegação incumba a quem a fizer, o Código de Processo Penal faculta ao juiz determinar, de ofício, no curso da instrução ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada parte prova o que afirma. Mesmo assim, o art. 156, II, do CPP permite que o juiz mande fazer diligências quando ficar com dúvida sobre ponto importante. É uma atuação complementar: ele tira dúvida, não faz o papel da acusação. Ao julgar o Pacote Anticrime, o STF manteve essa possibilidade, dentro dos limites da lei.",
+  "pegadinha": "Concluir que o sistema acusatório eliminou toda iniciativa do juiz na prova.",
+  "conhecimento": "Se a dúvida continuar depois das diligências, o réu é absolvido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-03",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Objeto da prova",
+  "subassunto": "Fatos que dispensam prova",
+  "dificuldade": 5,
+  "raciocinio": "Testar cada tipo de fato da lista, um por um.",
+  "enunciado": "No processo penal, independem de prova os fatos notórios, os axiomáticos e os presumidos por lei, bem como os fatos incontroversos, assim entendidos os admitidos por ambas as partes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Fato notório (todos conhecem), axiomático (evidente por si) e presumido por lei dispensam prova. O erro está no último. No processo civil, o que as partes aceitam não precisa de prova. No penal, precisa, porque está em jogo a liberdade. Nem a confissão do réu basta sozinha (CPP, art. 197).",
+  "pegadinha": "Trazer para o processo penal a regra dos fatos incontroversos do processo civil.",
+  "conhecimento": "Fatos inúteis, que não influem na decisão, também não precisam de prova.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-04",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Prova ilícita",
+  "subassunto": "Juiz que teve contato com a prova",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a regra lida no Código ainda está em vigor.",
+  "enunciado": "Segundo o STF, é constitucional o dispositivo do Pacote Anticrime que impede de proferir a sentença ou o acórdão o juiz que tenha conhecido do conteúdo da prova declarada inadmissível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.964/2019 criou essa regra no art. 157, § 5º, do CPP. A ideia era evitar que o juiz fosse influenciado pela prova ilícita. Ao julgar as ações contra o Pacote Anticrime, em 2023, o STF declarou o § 5º inconstitucional. Então, o juiz que viu a prova ilícita não fica impedido só por isso.",
+  "pegadinha": "Lembrar do texto da lei e esquecer a decisão do STF.",
+  "conhecimento": "O restante do art. 157 continua valendo: a prova ilícita é desentranhada e, preclusa a decisão, inutilizada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-05",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Exame complementar",
+  "subassunto": "Contagem dos trinta dias",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o prazo e também o marco inicial.",
+  "enunciado": "Para classificar a lesão corporal como grave em razão da incapacidade para as ocupações habituais, o exame complementar deve ser feito logo que decorra o prazo de trinta dias, contado da data do primeiro exame pericial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lesão é grave quando a vítima fica mais de trinta dias sem poder exercer as ocupações habituais. O exame complementar confirma isso. O prazo está certo, mas o início não. O art. 168, § 2º, do CPP manda contar da data do crime, pois é dali que a incapacidade começa.",
+  "pegadinha": "Contar os trinta dias do primeiro laudo, que pode ter sido feito dias depois.",
+  "conhecimento": "A falta do exame complementar pode ser suprida por prova testemunhal (art. 168, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-06",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Autópsia",
+  "subassunto": "Prazo mínimo",
+  "dificuldade": 5,
+  "raciocinio": "Ler a exceção e ver quem decide e o que precisa registrar.",
+  "enunciado": "A autópsia será feita pelo menos seis horas depois do óbito, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes daquele prazo, o que declararão no auto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo de seis horas evita que se faça a autópsia em alguém que ainda possa estar vivo. Se os sinais de morte são claros, os peritos podem antecipar o exame, mas precisam registrar isso no auto. É o art. 162 do CPP. Na morte violenta, basta o exame externo quando não houver infração a apurar ou quando as lesões externas mostrarem a causa da morte.",
+  "pegadinha": "Achar que a antecipação depende de ordem do juiz ou do delegado.",
+  "conhecimento": "Quem avalia a evidência dos sinais de morte são os próprios peritos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-07",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Divergência entre peritos",
+  "subassunto": "Terceiro perito",
+  "dificuldade": 5,
+  "raciocinio": "Seguir a ordem do art. 180 até o último passo.",
+  "enunciado": "Havendo divergência entre os peritos, a autoridade nomeará um terceiro; se este divergir de ambos, prevalecerá a conclusão do terceiro, sem prejuízo de o juiz rejeitá-la na sentença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A nomeação do terceiro perito está no art. 180 do CPP. Mas ele não é um árbitro que dá a palavra final. Se o terceiro também discordar dos dois, a autoridade poderá mandar fazer novo exame, por outros peritos. A ideia do fim, de que o juiz pode rejeitar o laudo, está certa (art. 182).",
+  "pegadinha": "Ver no terceiro perito um voto de desempate.",
+  "conhecimento": "Antes disso, cada perito registra as suas conclusões ou faz o próprio laudo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-08",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Pedido de perícia",
+  "subassunto": "Indeferimento pela autoridade policial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem pode negar, em que caso e qual é a exceção.",
+  "enunciado": "A perícia requerida pelas partes pode ser negada tanto pelo juiz quanto pela autoridade policial, quando não for necessária ao esclarecimento da verdade, salvo no caso de exame de corpo de delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 184 do CPP autoriza os dois a negar perícia inútil. Isso evita pedidos feitos só para atrasar. A exceção é o exame de corpo de delito. Quando a infração deixa vestígios, ele é indispensável (art. 158), então não pode ser negado por falta de necessidade.",
+  "pegadinha": "Achar que só o juiz pode negar perícia.",
+  "conhecimento": "A confissão do acusado não supre a falta do exame de corpo de delito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-09",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Interrogatório",
+  "subassunto": "Novo interrogatório",
+  "dificuldade": 5,
+  "raciocinio": "Ver se existe limite de momento ou de iniciativa na lei.",
+  "enunciado": "Ainda que o acusado já tenha sido interrogado ao fim da instrução, o juiz poderá proceder a novo interrogatório a todo tempo, de ofício ou a pedido fundamentado de qualquer das partes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O interrogatório é meio de prova e também de defesa. Se surgir algo novo, pode ser preciso ouvir o acusado outra vez. O art. 196 do CPP permite isso a todo tempo, por vontade do juiz ou a pedido das partes, desde que o pedido seja fundamentado.",
+  "pegadinha": "Pensar que o interrogatório só acontece uma vez, por ser o último ato da instrução.",
+  "conhecimento": "No novo interrogatório, o acusado mantém o direito ao silêncio e à entrevista reservada com o defensor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-10",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Testemunhas",
+  "subassunto": "Parentes e compromisso",
+  "dificuldade": 5,
+  "raciocinio": "Juntar o art. 206 (quem pode recusar) com o art. 208 (quem não se compromete).",
+  "enunciado": "O irmão do acusado pode recusar-se a depor, salvo quando não for possível, por outro modo, obter ou integrar a prova do fato; caso deponha, prestará o compromisso legal de dizer a verdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A recusa do irmão e a exceção estão no art. 206 do CPP. O erro é o compromisso. O art. 208 diz que não se toma compromisso dos parentes do art. 206, dos doentes mentais e dos menores de 14 anos. Essas pessoas são ouvidas como informantes, e o juiz dá à fala o valor que merecer.",
+  "pegadinha": "Achar que todo mundo que depõe assume o compromisso.",
+  "conhecimento": "Também podem recusar-se: ascendente, descendente, afim em linha reta, cônjuge, pai, mãe e filho adotivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-11",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Testemunhas",
+  "subassunto": "Segredo profissional",
+  "dificuldade": 5,
+  "raciocinio": "Contar os requisitos da exceção e ver se os dois estão presentes.",
+  "enunciado": "Psicólogo arrolado sobre fatos que conheceu ao atender uma paciente, ainda que por ela desobrigado do segredo, não pode ser compelido a prestar o depoimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 207 do CPP proíbe o depoimento de quem deve guardar segredo por causa da profissão. A exceção pede duas coisas ao mesmo tempo: que a parte interessada libere do segredo e que o profissional queira depor. A lei diz “se, desobrigadas pela parte interessada, quiserem dar o seu testemunho”. Só a liberação da paciente não basta.",
+  "pegadinha": "Achar que a liberação pelo paciente cria o dever de depor.",
+  "conhecimento": "Parente do acusado pode recusar-se. Quem guarda segredo profissional é proibido de depor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-02-12",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Testemunhas",
+  "subassunto": "Número por procedimento",
+  "dificuldade": 5,
+  "raciocinio": "Montar a sequência de números e testar cada procedimento.",
+  "enunciado": "Sem contar as referidas e as que não prestem compromisso, cada parte pode arrolar até oito testemunhas no procedimento ordinário, até cinco no sumário e até oito para depor no plenário do júri.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No ordinário são oito (CPP, art. 401) e no sumário são cinco (art. 532). O erro está no plenário do júri: ali o limite é cinco (art. 422). O número oito vale para a primeira fase do júri, antes da pronúncia (art. 406). A lei também deixa fora da conta as referidas e as que não prestam compromisso.",
+  "pegadinha": "Usar no plenário o número da primeira fase do júri.",
+  "conhecimento": "No procedimento sumaríssimo do juizado especial, o limite é de três (Lei 9.099/1995, art. 34).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Audiência de custódia",
+  "subassunto": "Forma de realização",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a redação atual do art. 310 e ver o que é regra e o que é exceção.",
+  "enunciado": "A audiência de custódia será promovida em até vinte e quatro horas após a realização da prisão, em regra com a apresentação presencial do preso, admitida a videoconferência apenas em caso de força maior, por decisão justificada do juiz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo está certo: até 24 horas depois da prisão. A forma foi invertida. Desde a Lei 15.358/2026, o art. 310 do CPP manda fazer a audiência por videoconferência em tempo real. A forma presencial virou a exceção: só em força maior e com decisão justificada.",
+  "pegadinha": "Responder com a regra antiga, em que a videoconferência era a exceção.",
+  "conhecimento": "Mesmo na força maior, a forma presencial é vedada se for demasiadamente custosa ou muito arriscada (art. 310, § 13).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão temporária",
+  "subassunto": "Fim do prazo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei exige uma nova decisão para soltar.",
+  "enunciado": "Esgotado o prazo da prisão temporária sem notícia de prorrogação ou de decretação da preventiva, a autoridade responsável pela custódia comunicará o fato ao juiz e aguardará a expedição do alvará de soltura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A prisão temporária já nasce com data para acabar, e o mandado informa o dia da soltura. Pela Lei 7.960/1989 (art. 2º, § 7º), terminado o prazo, o preso é posto em liberdade imediatamente, sem precisar de nova ordem do juiz. Só continua preso se já houver comunicação de prorrogação ou de preventiva.",
+  "pegadinha": "Achar que toda soltura depende de alvará do juiz.",
+  "conhecimento": "O dia em que o mandado é cumprido entra na conta do prazo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão domiciliar",
+  "subassunto": "Hipóteses do art. 318",
+  "dificuldade": 5,
+  "raciocinio": "Identificar se o item fala de preso cautelar ou de condenado.",
+  "enunciado": "O juiz poderá substituir a prisão preventiva pela domiciliar quando o agente for maior de setenta anos ou estiver extremamente debilitado por motivo de doença grave, exigida, em ambos os casos, prova idônea.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A doença grave com extrema debilidade está no art. 318 do CPP, e a prova idônea também. A idade está errada: o art. 318 fala em maior de 80 anos. Os 70 anos aparecem na Lei de Execução Penal, que trata do condenado no regime aberto, uma situação diferente.",
+  "pegadinha": "Trocar a idade do CPP (80) pela da Lei de Execução Penal (70).",
+  "conhecimento": "A domiciliar do CPP substitui a preventiva. A da execução é para quem já cumpre pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão domiciliar da gestante e da mãe",
+  "subassunto": "Cumulação com cautelares",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas condições e depois a possibilidade de somar medidas.",
+  "enunciado": "A prisão preventiva imposta à mulher gestante será substituída por domiciliar se ela não tiver cometido crime com violência ou grave ameaça a pessoa nem contra seu filho ou dependente, sem prejuízo da aplicação simultânea de medidas cautelares diversas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 318-A do CPP traz as duas condições: crime sem violência ou grave ameaça a pessoa e crime que não seja contra o filho ou dependente. O art. 318-B permite somar medidas do art. 319, como a tornozeleira. Note o verbo: a lei diz “será substituída”, e não “poderá ser”.",
+  "pegadinha": "Achar que a domiciliar exclui a tornozeleira e as outras cautelares.",
+  "conhecimento": "A regra também vale para a mãe ou responsável por crianças ou pessoas com deficiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Revisão a cada noventa dias",
+  "dificuldade": 5,
+  "raciocinio": "Juntar o texto do art. 316 com a interpretação do STF.",
+  "enunciado": "Conforme o STF, a inobservância do prazo de noventa dias para a revisão da necessidade da prisão preventiva não implica a sua revogação automática, devendo o juízo competente ser instado a reavaliar os fundamentos da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 316, parágrafo único, do CPP manda o juiz rever a preventiva a cada 90 dias e fala em prisão ilegal se ele não fizer isso. O STF interpretou a regra: passado o prazo, o preso não é solto na hora. O juiz é chamado a decidir se os motivos da prisão continuam.",
+  "pegadinha": "Ler só o texto da lei e concluir que a soltura é automática.",
+  "conhecimento": "A revisão é feita de ofício, pelo órgão que decretou a prisão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Separar cabimento (art. 313) de necessidade (art. 312).",
+  "enunciado": "Recebida a denúncia por crime doloso punido com reclusão superior a quatro anos, a prisão preventiva pode ser decretada como decorrência do próprio recebimento, dispensada a demonstração de perigo gerado pela liberdade do acusado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pena acima de quatro anos só mostra que a preventiva é possível (CPP, art. 313, I). Ainda falta provar que há perigo na liberdade da pessoa (art. 312). O art. 313, § 2º, proíbe usar a preventiva como antecipação da pena ou como efeito imediato da investigação, da denúncia ou do seu recebimento.",
+  "pegadinha": "Achar que o crime grave, sozinho, já justifica a prisão.",
+  "conhecimento": "A preventiva pede prova do crime, indício suficiente de autoria e perigo atual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Pena máxima do crime",
+  "dificuldade": 5,
+  "raciocinio": "Testar o caso-limite: pena de exatamente quatro anos.",
+  "enunciado": "Sendo o agente primário e inexistindo violência doméstica ou dúvida sobre sua identidade, admite-se a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima igual ou superior a quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 313, I, do CPP exige pena máxima superior a quatro anos. Se a pena máxima for de exatamente quatro anos, como no furto simples na sua forma tradicional, a regra não é atendida. O “igual ou superior a quatro” pertence a outro tema: é o que define o procedimento ordinário (art. 394).",
+  "pegadinha": "Misturar o limite da preventiva com o do procedimento ordinário.",
+  "conhecimento": "Para o reincidente em crime doloso, a preventiva cabe mesmo com pena menor (art. 313, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Revogação e nova decretação",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato favorece ou restringe a liberdade.",
+  "enunciado": "O juiz pode revogar a prisão preventiva de ofício, se verificar a falta de motivo para que ela subsista, mas sua decretação, ainda que no curso da ação penal, depende de requerimento ou de representação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas partes tratam de movimentos opostos. Para soltar, o juiz pode agir sozinho (CPP, art. 316). Para prender, não: desde o Pacote Anticrime, o art. 311 exige pedido do MP, do querelante ou do assistente, ou representação da autoridade policial. Isso vale na investigação e também no processo.",
+  "pegadinha": "Achar que, com a ação em curso, o juiz ainda pode decretar a preventiva sozinho.",
+  "conhecimento": "Segundo o STJ, também não se converte flagrante em preventiva de ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão preventiva",
+  "subassunto": "Causas excludentes de ilicitude",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o art. 314 e conferir se a expressão absoluta está na lei.",
+  "enunciado": "Se verificar, pelas provas constantes dos autos, que o agente praticou o fato em estrito cumprimento de dever legal, o juiz não poderá decretar a prisão preventiva em nenhum caso, mesmo havendo indício suficiente de autoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 314 do CPP proíbe a preventiva quando as provas mostram estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito. Faz sentido: se a conduta parece permitida pela lei, não há por que prender antes do julgamento. O “em nenhum caso” é da própria lei.",
+  "pegadinha": "Marcar errado só por causa da expressão “em nenhum caso”.",
+  "conhecimento": "No flagrante, a mesma situação permite liberdade provisória com termo de comparecimento (art. 310, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas protetivas do art. 350-A do CPP",
+  "subassunto": "Monitoração eletrônica",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei usa “será” (obrigação) ou “poderá” (escolha).",
+  "enunciado": "Aplicada medida protetiva de urgência ao autor de crime contra a dignidade sexual, na forma do Código de Processo Penal, a sujeição a monitoração eletrônica dependerá de prévio descumprimento da medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.280/2025 criou essas medidas no art. 350-A do CPP. O § 5º diz que a medida protetiva “será cumulada” com a monitoração eletrônica. Ou seja, a tornozeleira vem junto, desde o começo, sem esperar descumprimento. A vítima também recebe um aparelho que avisa quando o autor se aproxima.",
+  "pegadinha": "Achar que a tornozeleira é um castigo para quem já descumpriu a ordem.",
+  "conhecimento": "As medidas também valem para qualquer crime com vítima vulnerável, como criança, adolescente ou pessoa com deficiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão em flagrante",
+  "subassunto": "Comunicações e prazos",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é imediato do que tem 24 horas.",
+  "enunciado": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados, em até vinte e quatro horas, ao juiz competente, ao Ministério Público e à família do preso, entregando-se no mesmo prazo a nota de culpa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São prazos diferentes. A comunicação da prisão é imediata (CPP, art. 306, caput, e CF, art. 5º, LXII). As 24 horas valem para enviar o auto de prisão ao juiz e para entregar a nota de culpa ao preso. O item pôs a comunicação dentro das 24 horas.",
+  "pegadinha": "Dar às comunicações o prazo que é do auto e da nota de culpa.",
+  "conhecimento": "Se o preso não indicar advogado, a cópia do auto vai para a Defensoria Pública, também em 24 horas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-03-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Prisão temporária",
+  "subassunto": "Requisitos fixados pelo STF",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se cada exigência está na decisão do STF.",
+  "enunciado": "Segundo o STF, a decretação da prisão temporária exige, além de fundadas razões de autoria em crime do rol legal, que a medida se justifique em fatos novos ou contemporâneos e que sejam insuficientes as cautelares diversas da prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF decidiu que a temporária precisa cumprir vários requisitos ao mesmo tempo. Ela deve ser imprescindível para a investigação, ter indícios contra a pessoa em crime da lista, apoiar-se em fatos recentes e ser adequada ao caso. Também só cabe se as cautelares mais leves não bastarem.",
+  "pegadinha": "Achar que basta o crime estar na lista da Lei 7.960/1989.",
+  "conhecimento": "A lista de crimes é taxativa, e o juiz nunca decreta a temporária de ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Prisão preventiva como última opção",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a ordem: primeiro as cautelares mais leves, depois a prisão.",
+  "enunciado": "A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, devendo o não cabimento ser justificado de forma individualizada, com base em elementos presentes do caso concreto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A prisão é a medida mais dura, então fica por último. O art. 282, § 6º, do CPP exige que o juiz explique por que as outras medidas não servem naquele caso. Frase genérica, que caberia em qualquer processo, não basta. É a ideia da preventiva como medida subsidiária.",
+  "pegadinha": "Achar que o “somente” torna o item errado.",
+  "conhecimento": "Subsidiária quer dizer que só entra quando as outras medidas não resolvem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Quem pode pedir",
+  "dificuldade": 5,
+  "raciocinio": "Testar a regra do pedido em cada fase: investigação e processo.",
+  "enunciado": "As medidas cautelares diversas da prisão serão decretadas pelo juiz a requerimento das partes ou de ofício, no curso da ação penal; na investigação, dependem de representação da autoridade policial ou de requerimento do Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parte da investigação está certa. No processo, o “de ofício” ficou no passado. O Pacote Anticrime mudou o art. 282, § 2º, do CPP, e o juiz passou a depender de pedido em todas as fases. Essa regra vale para as cautelares mais leves, e não só para a prisão.",
+  "pegadinha": "Responder com a redação antiga, que deixava o juiz agir sozinho durante o processo.",
+  "conhecimento": "Revogar ou substituir a medida sem motivo, isso o juiz pode fazer de ofício (art. 282, § 5º).",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-proc-04-03",
   "materia": "proc",
   "aula": "proc-04",
@@ -4320,1686 +6000,6 @@ export const FX_06: QuestaoCurso[] = [
   "explicacao": "A forma “dentre” junta as preposições “de” e “entre”, devendo ser empregada apenas com verbos que pedem essas duas ideias juntas, como “surgir”, “sair” e “retirar”. Na frase, a testemunha surgiu “de entre” os motoristas, o que justifica “dentre”. Já o verbo “estar” não pede a preposição “de”, exigindo apenas “entre os ocupantes”.",
   "pegadinha": "Colocar “dentre” e “entre” no mesmo período com o sujeito depois do verbo para levar o candidato a achar que uma das formas está trocada.",
   "conhecimento": "Emprega-se “dentre” apenas com verbos que exigem as preposições “de” e “entre” simultaneamente; nos demais casos, usa-se “entre”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-03",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal",
-  "subassunto": "Regência e acepções do verbo “custar”",
-  "dificuldade": 5,
-  "raciocinio": "Separe o sentido de “ser difícil” (pede preposição “a” e o que custa é a ação) do sentido de “acarretar/exigir” (o prejuízo vem sem preposição).",
-  "enunciado": "Na norma-padrão, o verbo “custar” está empregado corretamente nos dois trechos a seguir: “Custou à equipe localizar o veículo furtado” e “A negligência na manutenção custou ao condutor uma multa elevada”, ainda que apenas no primeiro caso o verbo exprima dificuldade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No primeiro trecho, “custar” significa ser difícil ou custoso; nesse sentido, o que é difícil (“localizar o veículo furtado”) é o sujeito, e quem sente a dificuldade vem com a preposição “a” (“à equipe”). No segundo trecho, o verbo significa acarretar ou exigir, trazendo sem preposição aquilo que se exige (“uma multa elevada”) e com preposição “a” quem sofre o prejuízo (“ao condutor”). As duas construções obedecem perfeitamente à norma-padrão.",
-  "pegadinha": "Fazer o candidato estranhar a estrutura culta “Custou à equipe localizar”, já que na fala cotidiana costuma-se dizer “A equipe custou a localizar”.",
-  "conhecimento": "No sentido de ser difícil, “custar” rege a preposição “a” e tem sujeito oracional; no sentido de acarretar, traz o complemento de coisa sem preposição.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-04",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência nominal e variação linguística",
-  "subassunto": "Emprego de “para com” e diferença de registro entre “para” e “pra”",
-  "dificuldade": 5,
-  "raciocinio": "Confira tanto a regência nominal (“intolerante para com”) quanto o nível de linguagem exigido no texto (“pra” é coloquial, não formal).",
-  "enunciado": "Em um documento oficial redigido conforme a norma culta, a frase “O chefe foi intolerante para com os atrasos, mas correu pra entregar o parecer” está inteiramente adequada ao registro formal, uma vez que tanto “para com” quanto “pra” cumprem as mesmas funções da preposição “para” nesse nível de linguagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Embora a regência nominal “intolerante para com” seja aceita pela norma-padrão, a forma reduzida “pra” pertence ao uso coloquial ou a textos poéticos. Mesmo exercendo as mesmas funções de sentido que “para”, ela não é adequada a um documento oficial redigido na norma culta. Nesse registro formal, deve-se empregar obrigatoriamente “para entregar”.",
-  "pegadinha": "Misturar a locução formal “para com” com a redução coloquial “pra” para induzir o candidato a aprovar toda a frase ou a focar no termo errado.",
-  "conhecimento": "A preposição “para” marca o uso culto, enquanto “pra” desempenha as mesmas funções apenas em contexto coloquial ou poético.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-05",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal",
-  "subassunto": "Dupla regência dos verbos “visar” e “aspirar”",
-  "dificuldade": 5,
-  "raciocinio": "Ligue o sentido à preposição: “visar” (pôr visto) não pede preposição, mas “aspirar” (almejar/desejar) exige a preposição “a”.",
-  "enunciado": "Em “O perito visou os documentos apreendidos antes de aspirar o cargo de chefia”, os verbos “visou” e “aspirar” respeitam a regência da norma-padrão, pois o primeiro significa pôr visto e o segundo equivale a almejar, dispensando a preposição “a” nos dois contextos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O verbo “visar” está bem empregado sem preposição porque significa pôr visto ou rubricar os documentos. Contudo, o verbo “aspirar”, quando significa desejar ou almejar algo, exige a preposição “a”, de modo que o correto seria “aspirar ao cargo de chefia”. Sem preposição, “aspirar” indica apenas o ato físico de respirar ou sorver.",
-  "pegadinha": "Apresentar primeiro uma acepção correta e menos lembrada de “visar” (sem preposição) para mascarar a falta da preposição obrigatória em “aspirar”.",
-  "conhecimento": "“Visar” (pôr visto/mirar) e “aspirar” (respirar) não pedem preposição; no sentido de almejar ou pretender, ambos exigem a preposição “a”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-06",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal",
-  "subassunto": "Múltiplas acepções do verbo “assistir” e regência de “chegar”",
-  "dificuldade": 5,
-  "raciocinio": "Cheque cada sentido separadamente: morar (“assistir em”), ir a um lugar (“chegar a”), socorrer (“assistir” com ou sem “a”) e caber direito (“assistir a”).",
-  "enunciado": "Obedece integralmente à regência verbal da norma-padrão o período: “A médica que assiste em bairro vizinho chegou ao hospital para assistir os feridos, pois o direito ao socorro assiste a qualquer cidadão”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No período apresentado, o verbo “assistir” aparece corretamente em três sentidos distintos: no sentido de morar ou residir, exige a preposição “em” (“assiste em bairro vizinho”); no sentido de prestar socorro, aceita complemento sem preposição ou com “a” (“assistir os feridos”); e no sentido de caber ou pertencer, exige a preposição “a” (“assiste a qualquer cidadão”). Além disso, o verbo “chegar” indicando lugar pede corretamente a preposição “a” (“chegou ao hospital”).",
-  "pegadinha": "Acumular três acepções diferentes de “assistir” na mesma frase para gerar desconfiança quanto a “assiste em” e “assistir os feridos”.",
-  "conhecimento": "“Assistir” rege “em” (morar), “a” (presenciar ou caber) e aceita objeto com ou sem “a” (socorrer); “chegar” rege a preposição “a” para lugar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-07",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal e pronomes oblíquos",
-  "subassunto": "Mudança de sentido e regência do verbo “agradar”",
-  "dificuldade": 5,
-  "raciocinio": "Confira o sentido de “agradar”: ser agradável pede preposição “a” (troca por “lhe/lhes”), enquanto acariciar não pede preposição (troca por “o/a/os/as”).",
-  "enunciado": "Caso se reescreva a frase “A nova escala de plantão não agradou aos agentes” como “A nova escala de plantão não os agradou”, preserva-se a correção gramatical e o sentido original, uma vez que o verbo “agradar”, no sentido de satisfazer ou ser agradável, admite complemento direto sem preposição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No sentido de ser agradável ou satisfazer, o verbo “agradar” exige sempre a preposição “a”, sendo classificado como transitivo indireto. Por isso, quando o complemento é trocado por um pronome, deve-se usar “lhe” ou “lhes” (“não lhes agradou”), e nunca “os”. Usado sem preposição, com pronome direto, “agradar” muda de sentido e passa a significar acariciar ou fazer carinho.",
-  "pegadinha": "Apoiar-se na fala informal, em que é comum dizer “agradar alguém”, para propor uma troca pronominal que altera o sentido e fere a norma-padrão.",
-  "conhecimento": "“Agradar” exige a preposição “a” (e o pronome “lhe”) no sentido de ser agradável, e dispensa preposição (usando “o/a”) no sentido de acariciar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-08",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal",
-  "subassunto": "Regência dos verbos “pagar” e “responder” conforme o tipo de complemento",
-  "dificuldade": 5,
-  "raciocinio": "Observe a natureza do complemento: “pagar” não usa preposição para coisa e usa “a” para pessoa; “responder” usa “a” quando se refere à pergunta.",
-  "enunciado": "Na frase “O devedor pagou o boleto atrasado, pagou ao fornecedor e respondeu com clareza ao questionamento do auditor”, todas as regências verbais seguem a norma-padrão, pois “pagar” dispensa preposição quando o complemento é coisa, mas a exige quando é pessoa, assim como “responder” exige a preposição “a” ao referir-se à pergunta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O verbo “pagar” muda de regência conforme o tipo de complemento: quando indica a coisa paga (“o boleto atrasado”), vem sem preposição; quando indica a pessoa que recebe (“ao fornecedor”), exige a preposição “a”. De forma semelhante, o verbo “responder” exige a preposição “a” quando aponta para a pergunta ou ofensa respondida (“ao questionamento”), dispensando preposição apenas quando apresenta o próprio conteúdo da resposta.",
-  "pegadinha": "Levar o candidato habituado ao uso coloquial a achar estranhas as formas “pagou ao fornecedor” e “respondeu ao questionamento”.",
-  "conhecimento": "“Pagar” e “perdoar” não levam preposição diante de coisa, mas exigem “a” diante de pessoa; “responder” exige “a” ao se referir à pergunta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-09",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal",
-  "subassunto": "Acepções do verbo “proceder” e dupla regência do verbo “atender”",
-  "dificuldade": 5,
-  "raciocinio": "Lembre as três regências de “proceder” (ter fundamento = sem preposição; originar-se = “de”; executar = “a”) e que “atender” aceita com ou sem “a”.",
-  "enunciado": "Em “As suspeitas procedem de dados confiáveis, motivo pelo qual a autoridade procedeu à instauração do inquérito e atendeu ao pedido da defesa”, a substituição de “atendeu ao pedido” por “atendeu o pedido” manteria a correção gramatical, e os dois empregos de “proceder” já atendem à norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O verbo “proceder” exige a preposição “de” quando significa originar-se (“procedem de dados confiáveis”) e exige a preposição “a” quando significa dar início ou executar (“procedeu à instauração”). Já o verbo “atender”, nesse contexto, admite tanto o uso com a preposição “a” quanto sem preposição. Portanto, trocar “atendeu ao pedido” por “atendeu o pedido” conserva a correção gramatical.",
-  "pegadinha": "Sugerir a retirada da preposição de “atender” para fazer o candidato pensar em erro de regência ou confundir as duas acepções de “proceder”.",
-  "conhecimento": "“Proceder” rege “de” (originar-se) e “a” (dar início/executar); “atender” pode ser usado com a preposição “a” ou sem preposição.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-10",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência verbal",
-  "subassunto": "Regência de “chamar por”, “implicar” e “simpatizar com”",
-  "dificuldade": 5,
-  "raciocinio": "No sentido de acarretar ou causar, o verbo “implicar” nunca leva a preposição “em”.",
-  "enunciado": "No trecho “A vítima chamou pela equipe de resgate durante o temporal, pois o desabamento implicou em sérios danos, embora os moradores simpatizassem com o trabalho dos voluntários”, todos os verbos da frase obedecem à regência prevista na norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Apesar de “chamar por” estar certo no sentido de invocar pedindo auxílio (“chamou pela equipe”) e de “simpatizar” exigir corretamente a preposição “com” (“simpatizassem com o trabalho”), há erro no verbo “implicar”. Quando significa causar ou acarretar, “implicar” não admite preposição, devendo-se escrever “implicou sérios danos”. Ele só pede preposição (“com”) quando significa antipatizar.",
-  "pegadinha": "Esconder o erro clássico “implicou em” no meio de duas regências menos usuais e corretas (“chamou pela equipe” e “simpatizassem com”).",
-  "conhecimento": "“Implicar” é usado sem preposição quando significa acarretar e com “com” quando significa antipatizar; “chamar por” indica pedido de auxílio e “simpatizar” exige “com”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-11",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência nominal e pronome relativo",
-  "subassunto": "Preposições “por”, “contra”, “sobre” e “entre” na regência nominal",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o nome regente de cada preposição, inclusive o adjetivo “responsável”, que joga a preposição “por” para antes do pronome relativo.",
-  "enunciado": "No período “As falhas no registro, pelas quais o servidor era responsável, motivaram uma queixa contra a gestão e dúvidas sobre o convênio entre os órgãos”, as preposições “contra”, “sobre” e “entre”, bem como a contração “pelas” anteposta ao pronome relativo, atendem integralmente à regência nominal da norma-padrão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Todas as preposições estão corretas segundo a regência dos nomes a que se ligam. O adjetivo “responsável” exige a preposição “por”, que passa para antes do pronome relativo “as quais” e se contrai em “pelas quais”. Além disso, o substantivo “queixa” rege “contra”, o substantivo “dúvidas” rege “sobre” e o substantivo “convênio” rege “entre”.",
-  "pegadinha": "Afastar o adjetivo “responsável” do pronome relativo “pelas quais” para dificultar a percepção de que a preposição “por” vem da regência nominal.",
-  "conhecimento": "A preposição exigida por um nome (“responsável por”) deve anteceder o pronome relativo; “queixa” rege “contra”, “dúvida” rege “sobre” e “convênio” rege “entre”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-11-12",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Regência nominal",
-  "subassunto": "Preposições exigidas por “perito”, “ávido”, “insensível” e “avesso”",
-  "dificuldade": 5,
-  "raciocinio": "Confira a preposição de cada adjetivo na frase: quem é insensível é insensível “a” algo, e não “por” algo.",
-  "enunciado": "Está inteiramente de acordo com a regência nominal da norma-padrão o seguinte trecho de relatório: “O suspeito, perito em fraudes eletrônicas e ávido de lucro fácil, mostrou-se insensível pelos prejuízos causados e avesso a qualquer acordo”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O adjetivo “insensível” exige a preposição “a”, e não “por”, de modo que o trecho correto seria “insensível aos prejuízos causados”. Os outros três nomes foram bem empregados: “perito” pede a preposição “em”, “ávido” pede “de” e “avesso” pede “a”. Um único desvio de preposição torna o período incorreto na norma-padrão.",
-  "pegadinha": "Inserir o erro sutil “insensível pelos” cercado por três regências nominais corretas e menos corriqueiras (“perito em”, “ávido de” e “avesso a”).",
-  "conhecimento": "Na regência nominal, “perito” rege “em”, “ávido” rege “de”, e tanto “insensível” quanto “avesso” regem a preposição “a”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-01",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Locuções femininas e produção de sentido (sujeito × adjunto adverbial)",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a função sintática da expressão feminina: só há crase quando ela indica circunstância (locução adverbial), nunca quando é o sujeito do verbo.",
-  "enunciado": "Em “A guarda reforçou a vigilância à tarde, mas a tarde transcorreu sem ocorrências”, a inserção do sinal indicativo de crase na segunda ocorrência de “a tarde” manteria a correção gramatical do período, alterando apenas a ênfase temporal da oração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira parte, “à tarde” indica o momento em que a vigilância foi reforçada, funcionando como locução adverbial feminina de tempo, por isso leva crase. Já na segunda parte, “a tarde” é quem realiza a ação do verbo “transcorreu”, ou seja, é o sujeito da oração. O sujeito nunca recebe preposição, então o “a” ali é apenas artigo definido. Colocar crase na segunda ocorrência quebraria a correção gramatical da frase.",
-  "pegadinha": "Fazer o candidato achar que a expressão “a tarde” sempre leva crase por ser conhecida como locução adverbial, ignorando que ela pode atuar como sujeito.",
-  "conhecimento": "Uma expressão feminina só recebe acento grave como locução adverbial quando exerce valor de circunstância, e jamais quando funciona como sujeito ou objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-02",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Exceção antes de palavra masculina (“à moda de” subentendida)",
-  "dificuldade": 5,
-  "raciocinio": "Antes de palavra masculina a crase é proibida, salvo quando está subentendida a expressão feminina “à moda de” ou “à maneira de”.",
-  "enunciado": "Em uma oficina literária, um colega chamado João ficou conhecido pelas frases curtas; assim, embora o acento grave seja vedado antes de nomes masculinos em regra geral, seu emprego é obrigatório em “O novato redige relatos à João”, porque há elipse da locução prepositiva feminina “à maneira de” ou “à moda de”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em regra, não existe crase antes de nomes masculinos, porque eles não aceitam o artigo feminino “a”. A exceção ocorre quando a expressão “à moda de” ou “à maneira de” fica subentendida no texto, mesmo que o nome seguinte seja masculino. Na frase, “redige relatos à João” significa “redige relatos à maneira de João”, o que torna o acento grave obrigatório.",
-  "pegadinha": "Aplicar de forma automática a proibição antes de palavras masculinas e esquecer a exceção da expressão feminina oculta “à moda de”.",
-  "conhecimento": "O acento grave é obrigatório antes de nomes masculinos quando está subentendida a locução feminina “à moda de” ou “à maneira de”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-03",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Crase após preposição (“desde” proibida × “até” facultativa)",
-  "dificuldade": 5,
-  "raciocinio": "Após preposição a crase é proibida, mesmo antes de hora exata; a única preposição que admite crase facultativa depois dela é “até”.",
-  "enunciado": "Em “A equipe permaneceu no posto desde as seis horas e acompanhou o comboio até à divisa do município”, as construções “desde as” e “até à” exemplificam a regra de crase facultativa após preposição, de modo que o acento grave pode ser inserido na primeira ou retirado da segunda sem prejuízo à correção gramatical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Depois da preposição “até”, a crase realmente é facultativa antes de palavra feminina que aceita artigo, podendo-se escrever “até a divisa” ou “até à divisa”. Porém, depois de outras preposições — como “desde”, “para” e “perante” —, a crase é proibida, pois já existe outra preposição no lugar do “a”. Por isso, mesmo antes de hora exata, escreve-se “desde as seis horas”, sem acento grave.",
-  "pegadinha": "Misturar a preposição “até” (única que admite crase facultativa) com “desde” diante de hora exata para induzir o uso indevido de “desde às”.",
-  "conhecimento": "Não se usa crase após preposições como “desde”, “para” e “perante”, inclusive antes de horas exatas; apenas após “até” o acento grave é facultativo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-04",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Crase facultativa antes de nome próprio feminino",
-  "dificuldade": 5,
-  "raciocinio": "Confira se o termo anterior exige preposição “a” e se o nome seguinte é próprio feminino de pessoa; se for, o artigo e a crase são opcionais.",
-  "enunciado": "No período “O chefe entregou a escala revisada à Maria antes do início do turno”, a supressão do sinal indicativo de crase preservaria a correção gramatical e o sentido original, uma vez que o artigo definido feminino é opcional diante de nomes próprios femininos de pessoas com quem se mantém proximidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem entrega, entrega alguma coisa “a” alguém, logo o verbo exige a preposição “a”. Antes de nomes próprios femininos de pessoas próximas, usar o artigo definido “a” é uma escolha do falante, não uma obrigação. Assim, tanto “entregou a Maria” (só preposição) quanto “entregou à Maria” (preposição mais artigo) são corretos e têm o mesmo sentido.",
-  "pegadinha": "Ver um verbo que pede preposição “a” seguido de nome feminino e achar que a crase é obrigatória, esquecendo que nomes próprios femininos tornam o artigo opcional.",
-  "conhecimento": "Diante de nomes próprios femininos de pessoas próximas, a crase é facultativa quando o termo anterior exige a preposição “a”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-05",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Crase proibida entre palavras repetidas",
-  "dificuldade": 5,
-  "raciocinio": "Entre palavras idênticas repetidas, mesmo que sejam substantivos femininos, não existe artigo e a crase é sempre proibida.",
-  "enunciado": "Em “Os fiscais percorreram a rodovia de ponta a ponta e conversaram frente a frente com os condutores”, o emprego do acento grave em “frente à frente” seria facultativo, porque o substantivo “frente” é feminino e compõe uma locução adverbial de modo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Entre palavras repetidas — como “ponta a ponta”, “frente a frente” e “gota a gota” —, a crase é sempre proibida, nunca facultativa. Nessas expressões não existe artigo definido antes da segunda palavra, aparecendo apenas a preposição “a”. O fato de “frente” ser um substantivo feminino não muda essa proibição.",
-  "pegadinha": "Aproximar a expressão “frente a frente” das locuções adverbiais femininas (como “à frente”) para sugerir que o acento grave seria permitido ou opcional.",
-  "conhecimento": "Não se emprega sinal indicativo de crase entre palavras repetidas, ainda que sejam femininas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-06",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Crase proibida antes de pronomes de tratamento iniciados por “Vossa” ou “Sua”",
-  "dificuldade": 5,
-  "raciocinio": "Pronomes de tratamento iniciados por “Vossa” ou “Sua” não admitem artigo definido, seja qual for o gênero da autoridade.",
-  "enunciado": "Caso o destinatário de um ofício seja uma autoridade do sexo feminino, torna-se obrigatório o emprego do sinal indicativo de crase no trecho “Encaminho à Vossa Senhoria o relatório mensal de ocorrências”, em razão da concordância de gênero com a pessoa a quem se dirige a comunicação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os pronomes de tratamento iniciados por “Vossa” ou “Sua” não aceitam artigo definido antes deles, mesmo quando se referem a uma mulher. Por isso, existe apenas a preposição “a” exigida pelo verbo “encaminhar”, sem fusão com artigo. O correto é sempre “Encaminho a Vossa Senhoria”, sem acento grave.",
-  "pegadinha": "Vincular o pronome de tratamento a uma autoridade do sexo feminino para sugerir que a concordância de gênero passaria a exigir o artigo feminino e a crase.",
-  "conhecimento": "A crase é proibida antes de pronomes de tratamento iniciados por “Vossa” ou “Sua”, independentemente do gênero do destinatário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-07",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Palavras especiais: “distância” determinada e “terra” em oposição a bordo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se “distância” vem especificada por medida (exige crase) e se “terra” significa chão firme sem especificação (proíbe crase).",
-  "enunciado": "Estão corretos quanto ao emprego do sinal indicativo de crase ambos os períodos a seguir: “O posto móvel foi posicionado à distância de trezentos metros do trevo” e “Após horas de patrulhamento fluvial, os agentes retornaram a terra antes do anoitecer”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No primeiro período, a palavra “distância” aparece determinada por uma medida exata (“de trezentos metros”), situação em que a crase é obrigatória. No segundo período, “terra” está empregada no sentido de chão firme, em oposição a estar embarcado no rio, e não vem especificada por nenhum termo. Quando “terra” tem esse sentido geral de chão firme sem especificação, não há artigo e a crase não ocorre.",
-  "pegadinha": "Usar “patrulhamento fluvial” em vez de mencionar “mar” literalmente, testando se o candidato reconhece o sentido de “terra” como chão firme em oposição a estar a bordo.",
-  "conhecimento": "Usa-se crase em “distância” quando ela vem determinada por número ou medida, e não se usa crase em “terra” quando equivale a chão firme sem especificação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-08",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Crase em “à que” (preposição “a” + pronome demonstrativo “a”)",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o “a” antes de “que” equivale ao pronome demonstrativo “aquela”; se equivaler e o termo anterior pedir preposição “a”, a crase é obrigatória.",
-  "enunciado": "No período “A multa aplicada hoje é semelhante à que foi lavrada na semana passada”, o sinal indicativo de crase é obrigatório e resulta da fusão da preposição exigida pelo adjetivo “semelhante” com o pronome demonstrativo “a”, equivalente a “aquela”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O adjetivo “semelhante” pede a preposição “a” (algo é semelhante a outra coisa). Logo depois, aparece o pronome demonstrativo “a”, que retoma a palavra “multa” sem repeti-la e tem o mesmo sentido de “aquela” (“semelhante àquela que foi lavrada”). A junção dessa preposição “a” com o pronome demonstrativo “a” torna o acento grave obrigatório em “à que”.",
-  "pegadinha": "Induzir o candidato a lembrar apenas da proibição de crase antes do pronome relativo “que” e deixar passar que há um pronome demonstrativo “a” (= “aquela”) entre a preposição e o “que”.",
-  "conhecimento": "Há crase obrigatória em “à que” quando ocorre a fusão da preposição “a” com o pronome demonstrativo “a”, equivalente a “aquela”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-09",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Ausência de crase em “a que” (preposição + pronome relativo)",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o substantivo feminino já apareceu antes com seu artigo e “que” é apenas pronome relativo; sem demonstrativo “a” (= “aquela”), a crase é proibida.",
-  "enunciado": "No trecho “A norma a que o coordenador se referiu durante a reunião entrará em vigor amanhã”, deve-se empregar o sinal indicativo de crase em “a que”, pois o verbo “referir-se” exige a preposição “a” e o termo antecedente “norma” é um substantivo feminino definido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O verbo “referir-se” realmente exige a preposição “a”, mas o pronome relativo “que” não admite artigo nem existe pronome demonstrativo “a” nesse trecho, porque a palavra “norma” já veio antes com seu artigo. Assim, o “a” em “a que” é somente a preposição exigida pelo verbo, não havendo dois “a” para se fundirem. A crase só ocorreria se trocássemos “que” por “a qual” (“A norma à qual o coordenador se referiu”).",
-  "pegadinha": "Confundir “a que” (apenas preposição + pronome relativo, sem crase) com “à que” (com demonstrativo) ou com “à qual” (que admite artigo).",
-  "conhecimento": "Antes do pronome relativo “que”, sem pronome demonstrativo “a” (= “aquela”), ocorre apenas a preposição “a”, sendo proibida a crase.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-10",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Paralelismo sintático no emprego da crase",
-  "dificuldade": 5,
-  "raciocinio": "Em pares ligados por “de... a...” ou “da... à...”, se o primeiro termo não tem artigo, o segundo também não leva crase; se o primeiro tem artigo, o segundo exige crase.",
-  "enunciado": "Por exigência de paralelismo sintático, é correto escrever “O posto funciona de terça a sexta-feira”, sem acento grave, mas torna-se obrigatório o uso da crase na construção “O posto funciona da terça à sexta-feira”, porque a presença do artigo definido no primeiro termo impõe o mesmo determinante no segundo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No primeiro exemplo, “de” aparece sozinho, sem artigo definido antes de “terça”, então o segundo termo também recebe apenas a preposição “a” (“a sexta-feira”), sem crase. Já no segundo exemplo, “da” junta a preposição “de” com o artigo feminino “a”, determinando o primeiro dia. Para manter o equilíbrio da estrutura (paralelismo), o segundo termo também recebe artigo, fundindo-se com a preposição em “à sexta-feira”.",
-  "pegadinha": "Pensar que “sexta-feira”, por ser palavra feminina, exigiria crase em qualquer construção, sem observar se o primeiro termo da sequência traz ou não artigo definido.",
-  "conhecimento": "O paralelismo sintático exige simetria de determinantes: sem artigo no primeiro termo (“de... a...”) não há crase no segundo; com artigo no primeiro (“da... à...”), a crase no segundo é obrigatória.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-11",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Substantivo feminino singular em sentido genérico ou indeterminado (manchetes)",
-  "dificuldade": 5,
-  "raciocinio": "Quando o substantivo feminino singular aparece em sentido genérico, sem artigo (como em manchetes), há só preposição “a”, e a crase não é obrigatória.",
-  "enunciado": "Na manchete “Excesso de velocidade leva a revisão de limites em rodovias movimentadas”, a inserção do acento indicativo de crase em “a revisão” é obrigatória para corrigir erro gramatical, pois o verbo “levar”, nesse sentido, exige a preposição “a” antes de qualquer substantivo feminino singular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O verbo “levar”, no sentido de resultar em, exige a preposição “a”, mas a crase só é obrigatória quando o substantivo feminino seguinte vem acompanhado de artigo definido. Na manchete, “revisão” está empregada de forma genérica e indeterminada, sem artigo, razão pela qual a frase está correta apenas com a preposição “a”. Portanto, não existe erro gramatical a corrigir, e é falso afirmar que a crase é obrigatória antes de qualquer substantivo feminino singular.",
-  "pegadinha": "Combinar a regência correta do verbo “levar” com a generalização de que todo substantivo feminino singular exigiria crase, ignorando o uso indeterminado típico de manchetes.",
-  "conhecimento": "Diante de substantivo feminino singular tomado em sentido genérico e sem artigo, como ocorre em manchetes, emprega-se apenas a preposição “a”, sem acento grave.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-12-12",
-  "materia": "pt",
-  "aula": "pt-11",
-  "topico": "Crase",
-  "subassunto": "Contraste entre “daqui a” (futuro), artigo indefinido “uma” e hora exata “à uma hora”",
-  "dificuldade": 5,
-  "raciocinio": "Separe as três situações de “a uma”: tempo futuro (“daqui a”) e artigo indefinido não levam crase; apenas hora exata do relógio leva crase.",
-  "enunciado": "No período “A escolta partirá daqui a uma hora, pois o agente compareceu a uma reunião de alinhamento à uma hora da tarde”, todos os empregos de “a” e “à” seguem a norma-padrão, porque a crase ocorre apenas na indicação de hora exata, sendo vedada na expressão de tempo futuro e diante de artigo indefinido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em “daqui a uma hora”, indica-se um prazo no futuro (duração de sessenta minutos), caso em que se usa apenas a preposição “a”, sem crase e sem “há”. Em “compareceu a uma reunião”, “uma” é artigo indefinido, o que impede o uso do artigo definido e proíbe a crase. Já em “à uma hora da tarde”, trata-se de hora exata determinada no relógio, situação em que ocorre fusão da preposição com o artigo feminino e o acento grave é obrigatório.",
-  "pegadinha": "Reunir três ocorrências visualmente parecidas com “uma” na mesma frase para testar se o aluno diferencia duração futura, artigo indefinido e hora exata.",
-  "conhecimento": "Não há crase em expressões de tempo futuro (“daqui a”) nem antes do artigo indefinido “uma”, mas o acento grave é obrigatório na indicação de hora exata (“à uma hora”).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-01",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Infinitivo impessoal regido de preposição com fator de próclise",
-  "dificuldade": 5,
-  "raciocinio": "Verbo no infinitivo sem flexão e antecedido de preposição aceita pronome antes ou depois, mesmo com palavra negativa.",
-  "enunciado": "Na frase “Para não expor-se ao risco na pista, o condutor parou no acostamento”, a colocação do pronome oblíquo viola a norma-padrão, pois a palavra negativa “não” torna obrigatória a próclise e exige exclusivamente a forma “Para não se expor”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando o verbo está no infinitivo sem flexão (terminado em -r, como “expor”) e vem depois de uma preposição como “para”, “de” ou “a”, o pronome pode ficar antes ou depois do verbo. Essa liberdade vale até mesmo quando existe uma palavra negativa, como “não”, no meio do caminho. Por isso, tanto “Para não expor-se” quanto “Para não se expor” seguem a norma-padrão.",
-  "pegadinha": "Afirmar que a palavra negativa sempre obriga a próclise, ignorando a exceção do infinitivo impessoal preposicionado.",
-  "conhecimento": "O infinitivo impessoal regido de preposição admite próclise ou ênclise mesmo na presença de fator atrativo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-02",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Infinitivo flexionado preposicionado e ênclise por eufonia com preposição “a”",
-  "dificuldade": 5,
-  "raciocinio": "Infinitivo flexionado com preposição admite próclise; já “a” + infinitivo não flexionado + “o/a/os/as” exige ênclise por eufonia.",
-  "enunciado": "O infinitivo flexionado regido de preposição admite próclise — como em “Por nos apresentarmos cedo, evitamos atrasos” —, mas o infinitivo não flexionado com a preposição “a” e o pronome “o” exige ênclise por eufonia, sendo correta “a orientá-lo” e incorreta “a o orientar”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No primeiro caso, “apresentarmos” é um infinitivo flexionado (conjugado para a pessoa “nós”) ligado à preposição “por”, contexto em que a próclise (“nos apresentarmos”) é adequada. No segundo caso, o infinitivo não flexionado (“orientar”) vem depois da preposição “a” com o pronome “o”. Para evitar o choque sonoro desagradável de “a o orientar” (eufonia), a norma-padrão determina a ênclise, gerando “a orientá-lo”.",
-  "pegadinha": "Achar que todo infinitivo preposicionado tem colocação sempre facultativa e esquecer a exigência de ênclise por eufonia com a preposição “a” e os pronomes “o(s)” e “a(s)”.",
-  "conhecimento": "O infinitivo flexionado regido de preposição admite próclise, mas o infinitivo não flexionado com a preposição “a” e pronomes “o(s)/a(s)” impõe ênclise por eufonia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-03",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Colocação com gerúndio precedido ou não da preposição “em”",
-  "dificuldade": 5,
-  "raciocinio": "Preposição “em” + gerúndio obriga próclise; gerúndio sem “em” (ainda mais após vírgula) pede ênclise.",
-  "enunciado": "No período “Em se tratando de carga perigosa, a equipe redobrou a cautela, mantendo-se atenta ao perímetro”, trocar “Em se tratando” por “Em tratando-se” e “mantendo-se” por “se mantendo” preserva a correção gramatical, pois o gerúndio admite indiferentemente próclise ou ênclise.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O gerúndio (verbo terminado em -ndo) segue duas regras opostas conforme a presença da preposição “em”. Quando aparece a preposição “em” antes do gerúndio, o pronome deve vir antes do verbo (“Em se tratando”), tornando errada a forma “Em tratando-se”. Sem a preposição “em” — e ainda logo após uma vírgula —, o pronome vai depois do verbo (“mantendo-se”), de modo que “se mantendo” também desrespeita a norma-padrão.",
-  "pegadinha": "Generalizar que o gerúndio sempre permite escolha livre entre próclise e ênclise, misturando os dois casos opostos.",
-  "conhecimento": "Usa-se próclise obrigatória em “em” + gerúndio e ênclise no gerúndio sem a preposição “em”, especialmente após vírgula.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-04",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Advérbio com e sem vírgula combinado com verbo no futuro do pretérito",
-  "dificuldade": 5,
-  "raciocinio": "Advérbio sem vírgula exige próclise; vírgula neutraliza a atração e, como verbo no futuro não aceita ênclise, impõe-se mesóclise.",
-  "enunciado": "As frases “Ontem nos entregaram o laudo” e “Possivelmente, enviar-nos-iam o laudo amanhã” seguem a norma-padrão: na primeira, o advérbio sem vírgula impõe próclise; na segunda, a vírgula neutraliza a atração e, por haver verbo no futuro, impõe-se a mesóclise.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O advérbio sem pausa atrai o pronome para antes do verbo, como em “Ontem nos entregaram”. Já quando há vírgula depois do advérbio, essa pausa afasta o pronome e impede a próclise. Como o verbo “enviariam” está no futuro do pretérito — tempo que não aceita pronome no final —, a única colocação possível segundo a norma-padrão é colocar o pronome no meio do verbo, em mesóclise (“enviar-nos-iam”).",
-  "pegadinha": "Achar que a vírgula após o advérbio libera a ênclise em qualquer verbo, esquecendo que verbos no futuro rejeitam ênclise e exigem mesóclise.",
-  "conhecimento": "A vírgula neutraliza a atração do advérbio; se o verbo seguinte estiver no futuro do presente ou do pretérito, impõe-se a mesóclise.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-05",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Orações coordenadas alternativas e pronomes indefinidos como fatores atrativos",
-  "dificuldade": 5,
-  "raciocinio": "Conjunções alternativas (“ou... ou...”) e pronomes indefinidos (“alguém”, “ninguém”, “todos”) atraem o pronome obrigatoriamente.",
-  "enunciado": "Nas frases “Ou o motorista reduz a marcha, ou expõe-se a uma colisão” e “Alguém entregou-lhe a notificação no posto”, a ênclise segue a norma-padrão, pois nem conjunções coordenativas nem pronomes na função de sujeito funcionam como palavras atrativas de próclise.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas frases violam a norma-padrão porque exigem próclise obrigatória. Nas orações coordenadas alternativas, marcadas por pares como “ou... ou...”, o pronome precisa vir antes do verbo (“ou se expõe”). Da mesma forma, pronomes indefinidos como “alguém”, “ninguém” e “todos” atraem o pronome mesmo quando são o sujeito da frase, exigindo “Alguém lhe entregou”.",
-  "pegadinha": "Confundir conjunções coordenativas alternativas com aditivas ou adversativas e tratar pronome indefinido sujeito como se fosse um substantivo comum.",
-  "conhecimento": "Orações coordenadas alternativas e pronomes indefinidos são fatores obrigatórios de próclise, ainda que o pronome indefinido seja o sujeito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-06",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Próclise com pronomes demonstrativos e interrogativos prevalecendo sobre a mesóclise",
-  "dificuldade": 5,
-  "raciocinio": "Pronome demonstrativo e pronome interrogativo atraem o pronome, e a próclise obrigatória sempre prevalece sobre a mesóclise.",
-  "enunciado": "Em “Isso me preocuparia durante a operação” e “Quem nos orientará no desvio?”, a próclise é obrigatória e impede a mesóclise, ainda que os verbos estejam no futuro, pois pronomes demonstrativos e interrogativos atraem o pronome oblíquo átono.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Verbos no futuro do presente (“orientará”) ou no futuro do pretérito (“preocuparia”) só aceitam mesóclise quando não existe nenhuma palavra atrativa antes deles. Como “Isso” é pronome demonstrativo e “Quem” é pronome interrogativo, ambos puxam o pronome oblíquo para antes do verbo. Diante de fator atrativo, a próclise sempre vence a mesóclise, tornando incorretas formas como “Isso preocupar-me-ia” e “Quem orientar-nos-á?”.",
-  "pegadinha": "Achar que verbo no futuro impõe mesóclise mesmo depois de “isso” ou “quem”, esquecendo que demonstrativos e interrogativos atraem o pronome.",
-  "conhecimento": "Pronomes demonstrativos e interrogativos obrigam a próclise, que prevalece sobre a mesóclise nos verbos no futuro.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-07",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Futuro do subjuntivo com conjunção subordinativa e limites da mesóclise",
-  "dificuldade": 5,
-  "raciocinio": "Futuro do subjuntivo com “quando” exige próclise e nunca admite mesóclise, que só existe no futuro do presente e no futuro do pretérito.",
-  "enunciado": "No período “Quando concluir-se a perícia, a pista será liberada”, o desvio de colocação pronominal ocorre exclusivamente porque o verbo está conjugado no futuro sem palavra negativa anterior, o que exigiria o emprego da mesóclise em vez da ênclise.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A frase realmente tem erro de colocação pronominal, mas o motivo é outro: a conjunção subordinativa “quando” exige próclise obrigatória antes do verbo no futuro do subjuntivo (“Quando se concluir a perícia”). Além disso, a mesóclise só existe no futuro do presente e no futuro do pretérito do indicativo, nunca no futuro do subjuntivo. Também é incorreto limitar a próclise apenas às palavras negativas, pois várias outras classes atuam como fatores atrativos.",
-  "pegadinha": "Confundir o futuro do subjuntivo com os futuros do indicativo e afirmar que o erro seria falta de mesóclise, quando na verdade falta próclise.",
-  "conhecimento": "O futuro do subjuntivo antecedido de conjunções como “quando” ou “se” exige próclise obrigatória e nunca admite mesóclise.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-08",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Próclise em orações optativas e exclamativas",
-  "dificuldade": 5,
-  "raciocinio": "Frases que expressam desejo (optativas) e frases exclamativas pedem próclise mesmo sem negação ou conjunção subordinativa.",
-  "enunciado": "Em “Bons ventos te acompanhem na jornada!” e “Que alívio nos trouxe aquela notícia!”, a próclise atende à norma-padrão mesmo sem palavra negativa ou conjunção subordinativa, pois orações optativas e exclamativas exigem o pronome antes do verbo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A primeira frase é uma oração optativa, ou seja, expressa um desejo, e a segunda é uma oração exclamativa. Nesses dois tipos de frase, a norma-padrão determina o uso do pronome oblíquo átono antes do verbo (próclise), mesmo sem haver “não”, advérbio ou conjunção subordinativa. Assim, “te acompanhem” e “nos trouxe” obedecem rigorosamente à gramática.",
-  "pegadinha": "Julgar que a ausência de palavra negativa, advérbio ou conjunção impediria a próclise em frases com sujeito nominal como “Bons ventos”.",
-  "conhecimento": "Orações optativas (de desejo) e orações exclamativas exigem o emprego da próclise.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-09",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Frases imperativas afirmativas e negativas",
-  "dificuldade": 5,
-  "raciocinio": "Imperativo afirmativo sem atrativo exige ênclise; imperativo negativo traz palavra negativa e obriga próclise.",
-  "enunciado": "Nas frases imperativas, a norma-padrão impõe sempre a ênclise para reforçar a ordem dirigida ao interlocutor, razão pela qual tanto “Aproxime-se do balcão” quanto “Não aproxime-se da faixa interditada” obedecem às regras de colocação pronominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ênclise é obrigatória apenas no imperativo afirmativo sem palavra atrativa, como em “Aproxime-se do balcão”, que ainda começa a frase pelo verbo. Quando o comando é negativo, a presença da palavra “não” funciona como fator atrativo e obriga a próclise. Por isso, a segunda frase está incorreta e deveria ser escrita como “Não se aproxime da faixa interditada”.",
-  "pegadinha": "Usar a generalização “sempre” para estender a regra do imperativo afirmativo ao imperativo negativo.",
-  "conhecimento": "O imperativo afirmativo exige ênclise, mas o imperativo negativo impõe próclise por causa da palavra negativa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-10",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Locução verbal com verbo auxiliar + preposição + infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Sem começar por verbo, cabem três posições (antes do auxiliar, antes ou depois do infinitivo); começando por verbo, não se inicia com pronome.",
-  "enunciado": "Na frase “O servidor se há de empenhar no serviço”, cabem também “O servidor há de se empenhar” e “O servidor há de empenhar-se”; contudo, suprimindo-se o sujeito para iniciar o período pelo auxiliar, apenas as duas últimas colocações permanecem corretas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando a frase não começa pelo verbo e não há palavra atrativa, a locução com preposição (“há de empenhar”) permite três posições para o pronome: antes do auxiliar (“se há de empenhar”), antes do infinitivo (“há de se empenhar”) ou depois do infinitivo (“há de empenhar-se”). Se retirarmos o sujeito “O servidor”, a primeira opção vira “Se há de empenhar”, o que é proibido porque não se inicia oração com pronome oblíquo átono. Restam, portanto, somente “Há de se empenhar” e “Há de empenhar-se”.",
-  "pegadinha": "Achar que a preposição “de” impede o pronome antes do infinitivo ou esquecer que a supressão do sujeito inviabiliza a próclise ao verbo auxiliar.",
-  "conhecimento": "Em auxiliar + preposição + infinitivo, a próclise ao auxiliar só é admitida se a oração não começar pelo pronome oblíquo átono.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-11",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Locução verbal com particípio e mesóclise no verbo auxiliar",
-  "dificuldade": 5,
-  "raciocinio": "Verbo no particípio nunca admite ênclise; com auxiliar no futuro em início de frase, usa-se mesóclise no auxiliar.",
-  "enunciado": "Nas locuções verbais formadas por verbo auxiliar e particípio, admite-se a ênclise ao particípio quando a frase começa pelo auxiliar no futuro, motivo pelo qual “Terão concluído-se as vistorias” equivale em correção a “Ter-se-ão concluído as vistorias”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Verbos no particípio (como “concluído”, “feito” ou “aberto”) nunca admitem ênclise na norma-padrão, independentemente do tempo do verbo auxiliar. Por isso, “Terão concluído-se” é sempre incorreta. Como a frase começa pelo auxiliar “terão”, no futuro do presente, e não há palavra atrativa, a forma adequada é a mesóclise no verbo auxiliar: “Ter-se-ão concluído as vistorias”.",
-  "pegadinha": "Estender ao particípio a regra que permite ênclise ao verbo principal no infinitivo ou no gerúndio.",
-  "conhecimento": "O particípio nunca admite ênclise; em locução iniciada por auxiliar no futuro sem fator atrativo, emprega-se a mesóclise no auxiliar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-13-12",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Colocação pronominal",
-  "subassunto": "Locução verbal com verbo auxiliar + gerúndio e proibição de pronome no início da frase",
-  "dificuldade": 5,
-  "raciocinio": "Em auxiliar + gerúndio sem atrativo, cabem próclise ao auxiliar, ênclise ao auxiliar e ênclise ao gerúndio; iniciando por verbo, não se inicia com pronome.",
-  "enunciado": "Em “O tráfego estava-se normalizando”, cabem também “O tráfego se estava normalizando” e “O tráfego estava normalizando-se”; já ao suprimir o sujeito e iniciar pelo auxiliar, proíbe-se a próclise ao auxiliar, sendo corretas “Estava se normalizando” e “Estava normalizando-se”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na locução formada por verbo auxiliar mais gerúndio, quando a frase tem sujeito antes do verbo e não há palavra atrativa, o pronome pode ficar antes do auxiliar (“se estava normalizando”), depois do auxiliar com hífen (“estava-se normalizando”) ou depois do gerúndio (“estava normalizando-se”). Já quando o período começa diretamente pelo verbo, a norma-padrão proíbe abrir a frase com pronome oblíquo átono (“Se estava normalizando”). Nesse caso, aceitam-se formas como “Estava se normalizando” e “Estava normalizando-se”.",
-  "pegadinha": "Achar que o pronome solto entre auxiliar e gerúndio seria proibido no início de frase ou esquecer que a próclise ao auxiliar deixa de valer sem o sujeito anteposto.",
-  "conhecimento": "Em auxiliar + gerúndio sem fator atrativo, a próclise ao auxiliar só é admitida se a frase não começar pelo pronome oblíquo átono.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-01",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Eliminação de redundâncias versus perda de informação",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que repete ideia já contida no verbo do que traz informação nova sobre tempo ou gravidade.",
-  "enunciado": "Na frase “O comando decidiu adiar a operação para uma data posterior, após receber novos informes de inteligência que apontavam risco iminente de emboscada”, a reescrita “O comando decidiu adiar a operação após receber informes de inteligência que apontavam risco de emboscada” limita-se a eliminar redundâncias, preservando integralmente o sentido original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A expressão “para uma data posterior” repete a ideia do verbo “adiar”, por isso pode ser retirada sem prejuízo. Já as palavras “novos” e “iminente” acrescentam informações importantes sobre a atualização dos informes e a urgência do risco. Como a reescrita apaga dados relevantes além da redundância, há perda de sentido.",
-  "pegadinha": "Misturar uma redundância verdadeira com dois adjetivos informativos para fazer parecer que toda a redução apenas limpou repetições.",
-  "conhecimento": "Eliminar redundâncias significa retirar apenas repetições desnecessárias, sem apagar termos que acrescentam sentido novo à frase.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-02",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Eliminação de redundâncias e concisão",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a troca de expressões prolixas e redundantes por verbos diretos mantém todas as informações essenciais e a correção.",
-  "enunciado": "A frase “Os agentes fizeram uma breve síntese resumida dos fatos no trecho interditado e elaboraram um relato detalhado com pormenores das avarias” pode ser reescrita como “Os agentes sintetizaram os fatos no trecho interditado e relataram pormenorizadamente as avarias”, obtendo-se maior concisão e eliminação de redundâncias, sem prejuízo do sentido essencial nem da correção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As expressões “breve síntese resumida” e “detalhado com pormenores” repetem a mesma ideia sem necessidade. Ao trocar esses blocos longos por “sintetizaram” e “relataram pormenorizadamente”, o texto fica mais enxuto e direto. Todas as informações importantes continuam presentes e a gramática permanece adequada.",
-  "pegadinha": "Fazer o candidato desconfiar de que a forte redução de palavras e a troca de substantivos por verbos teriam apagado informações essenciais.",
-  "conhecimento": "A concisão e a eliminação de redundâncias reduzem o número de palavras sem sacrificar a essência do significado nem a correção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-03",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Simplificação da linguagem e exigência do contexto",
-  "dificuldade": 5,
-  "raciocinio": "Observar se o item generaliza a simplificação e ignora a exceção dos contextos que exigem termos técnicos.",
-  "enunciado": "Como a estratégia de simplificação na reescrita tem por finalidade tornar a mensagem mais acessível ao público em geral, a substituição de termos técnicos e jargões por expressões de uso comum constitui procedimento obrigatório em qualquer documento oficial ou laudo pericial, independentemente do destinatário e da finalidade comunicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Evitar o excesso de termos técnicos ajuda o leitor leigo a entender melhor o texto, mas essa regra admite exceção. Quando o contexto e o público-alvo exigem precisão especializada, como em um laudo pericial técnico, o vocabulário próprio da área deve ser mantido. A boa reescrita adapta a linguagem à situação comunicativa, em vez de simplificar tudo de forma automática.",
-  "pegadinha": "Partir de uma definição verdadeira da simplificação e depois generalizar a regra com “obrigatório em qualquer documento”, apagando a exceção do contexto.",
-  "conhecimento": "Na reescrita, a simplificação deve evitar termos técnicos e construções complexas, salvo quando o contexto e o público exigirem seu uso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-04",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Simplificação e acessibilidade para público leigo",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a linguagem foi tornada acessível ao público-alvo sem distorcer a ideia central nem violar a norma-padrão.",
-  "enunciado": "Em cartilha para condutores leigos, reescrever “A inobservância da distância de segurança em relação ao veículo à frente potencializa colisões traseiras em frenagens abruptas” como “Não manter distância segura do veículo da frente aumenta o risco de batidas traseiras em freadas bruscas” aplica adequadamente a simplificação e a flexibilidade linguística, preservando a ideia central e a correção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A nova frase troca expressões formais e distantes, como “inobservância” e “frenagens abruptas”, por palavras claras do dia a dia, adequadas a uma cartilha para motoristas. A mensagem principal continua a mesma: ficar perto demais do carro da frente aumenta o perigo de batida traseira. Além disso, a concordância com o sujeito oracional “Não manter...” está correta no singular em “aumenta”.",
-  "pegadinha": "Induzir o leitor a julgar a frase como informal demais para a norma-padrão só porque substituiu vocabulário rebuscado por palavras simples.",
-  "conhecimento": "Simplificar construções complexas e adaptar o vocabulário ao público-alvo torna o texto mais claro sem violar a norma-padrão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-05",
-  "materia": "pt",
-  "aula": "pt-12",
-  "topico": "Reescrita textual",
-  "subassunto": "Agrupamento de ideias relacionadas em período único",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se todas as informações dos períodos originais foram reunidas de forma organizada, clara e gramaticalmente correta.",
-  "enunciado": "Os períodos “O excesso de velocidade reduz o tempo de reação do condutor. Essa conduta aumenta a distância de frenagem. Além disso, agrava as lesões em caso de impacto.” podem ser reunidos em “O excesso de velocidade, além de reduzir o tempo de reação do condutor e aumentar a distância de frenagem, agrava as lesões em caso de impacto.”, aplicando-se o agrupamento de ideias com manutenção do sentido e da correção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As três frases originais tratam das consequências do mesmo fator, que é o excesso de velocidade. A reescrita junta essas informações relacionadas em um único período, eliminando a repetição de sujeito e deixando a ligação entre os fatos mais fluida. As vírgulas isolam corretamente o trecho intercalado, mantendo o sentido completo e a norma-padrão.",
-  "pegadinha": "Fazer o candidato achar que a intercalação entre vírgulas separou indevidamente o sujeito do verbo principal “agrava”.",
-  "conhecimento": "Agrupar ideias relacionadas em uma única estrutura bem conectada melhora a organização, a concisão e a clareza do texto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-06",
-  "materia": "pt",
-  "aula": "pt-12",
-  "topico": "Reescrita textual",
-  "subassunto": "Agrupamento de ideias e manutenção da relação lógica",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a conexão lógica entre as frases originais e a relação criada pelo conectivo usado na fusão dos períodos.",
-  "enunciado": "A fusão dos períodos “A fiscalização eletrônica inibiu o excesso de velocidade no trecho urbano. Ainda assim, os atropelamentos continuaram frequentes. A falta de passarelas explica grande parte dessas ocorrências.” em “Como a fiscalização eletrônica inibiu o excesso de velocidade no trecho urbano, os atropelamentos continuaram frequentes, explicados em grande parte pela falta de passarelas.” aplica o agrupamento de ideias sem alterar o sentido original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No texto original, a expressão “Ainda assim” mostra que os atropelamentos continuaram apesar de a fiscalização ter reduzido o excesso de velocidade. Ao trocar essa ligação pela palavra “Como” no início da frase, a reescrita cria uma falsa relação de causa, sugerindo que a fiscalização teria provocado a continuidade dos atropelamentos. Agrupar frases em um só período exige preservar a relação de sentido entre elas.",
-  "pegadinha": "Apresentar um período único bem pontuado e fluente, escondendo a troca da ideia de ressalva por uma ideia de causa.",
-  "conhecimento": "O agrupamento de ideias só é válido quando reorganiza informações relacionadas sem distorcer a ligação lógica original entre elas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-07",
-  "materia": "pt",
-  "aula": "pt-06",
-  "topico": "Reescrita textual",
-  "subassunto": "Mudança de estrutura entre voz passiva e voz ativa",
-  "dificuldade": 5,
-  "raciocinio": "Checar a conversão correta do verbo irregular na passagem para a voz ativa e o deslocamento de ênfase da frase.",
-  "enunciado": "Reescrever “Centenas de veículos irregulares foram retidos pelas equipes de patrulhamento no feriado” como “As equipes de patrulhamento retiveram centenas de veículos irregulares no feriado” exemplifica a mudança de estrutura da voz passiva para a ativa, deslocando a ênfase para o agente da ação e mantendo a correção gramatical e o sentido factual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na frase original, o foco recai sobre os veículos retidos; na reescrita, o sujeito passa a ser quem realizou a ação, destacando as equipes de patrulhamento. A forma verbal “retiveram” corresponde corretamente ao passado do verbo “reter”, conjugado como “ter”. Assim, o fato comunicado continua o mesmo, mudando apenas a estrutura e a ênfase.",
-  "pegadinha": "Levar o candidato a duvidar da forma correta “retiveram” ou a pensar que mudar a ênfase já constituiria alteração do fato narrado.",
-  "conhecimento": "Alternar entre voz passiva e voz ativa é uma estratégia de mudança de estrutura que ajusta a ênfase sem alterar o fato essencial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-08",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Mudança de estrutura de afirmativa para interrogativa",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar se mudar uma frase afirmativa para interrogativa altera o impacto da mensagem e se depende do contexto.",
-  "enunciado": "A transformação de uma frase afirmativa em interrogativa constitui estratégia de mudança de estrutura que preserva inalterados a ênfase e o impacto comunicativo da mensagem, sendo igualmente recomendada em boletins de ocorrência, relatórios técnicos objetivos e textos argumentativos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Mudar a estrutura de uma frase de afirmativa para interrogativa altera justamente a ênfase e o efeito sobre o leitor, chamando sua atenção ou convidando à reflexão. Além disso, essa mudança só deve ser usada quando combina com o contexto e o gênero do texto. Em boletins de ocorrência e relatórios técnicos objetivos, perguntas costumam ser inadequadas, pois esses textos pedem declarações diretas dos fatos.",
-  "pegadinha": "Associar corretamente a passagem de afirmativa para interrogativa à mudança de estrutura, mas negar seu efeito na ênfase e ignorar o limite do contexto.",
-  "conhecimento": "A mudança de estrutura influencia a ênfase e o impacto da mensagem e só deve ser aplicada conforme a adequação ao contexto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-09",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Reescrita textual",
-  "subassunto": "Variedade lexical e matizes de significado dos sinônimos",
-  "dificuldade": 5,
-  "raciocinio": "Testar se a palavra escolhida para evitar repetição mantém exatamente o mesmo sentido no contexto ou introduz ideia diferente.",
-  "enunciado": "Para promover variedade lexical e evitar repetição no período “O parecer recomendou a adequação das escalas de plantão, destacando que essa adequação preserva a saúde dos servidores”, a substituição da segunda ocorrência de “adequação” por “padronização” mantém integralmente o sentido original do trecho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Trocar uma palavra repetida ajuda a variar o texto, mas o termo substituto precisa ter sentido equivalente naquele contexto. “Adequação” significa ajustar as escalas às necessidades de cada situação, enquanto “padronização” significa tornar todas as escalas iguais segundo um modelo único. Como as duas palavras têm matizes diferentes, a troca modifica a ideia original.",
-  "pegadinha": "Usar dois termos muito comuns na rotina administrativa para sugerir que seriam sinônimos perfeitos na hora de evitar repetição.",
-  "conhecimento": "Sinônimos e termos próximos nem sempre são intercambiáveis; na reescrita, a busca por variedade exige respeitar o matiz de sentido no contexto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-10",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Reescrita textual",
-  "subassunto": "Variedade, concisão e substituição contextual",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a eliminação das repetições com termos equivalentes mantém cada elemento informativo do período original.",
-  "enunciado": "No período “A equipe inspecionou a carga do caminhão e, após inspecionar a carga do caminhão, liberou o caminhão para seguir viagem pela rodovia”, a reescrita “Após vistoriar a carga do caminhão, a equipe liberou o veículo para seguir viagem pela rodovia” promove variedade e concisão sem perda de informação nem prejuízo à correção gramatical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A frase original repete sem necessidade as palavras “inspecionar”, “carga” e “caminhão”. Na reescrita, o uso do sinônimo “vistoriar” e do termo equivalente “veículo” elimina as repetições e reduz o tamanho do texto. A sequência temporal dos fatos, o agente e o objeto da ação continuam exatamente os mesmos, seguindo a norma-padrão.",
-  "pegadinha": "Fazer o candidato achar que a troca de “caminhão” por “veículo” tornaria a frase vaga, quando o termo retoma claramente o caminhão citado antes.",
-  "conhecimento": "Combinar eliminação de repetições, sinônimos adequados ao contexto e enxugamento estrutural gera reescrita variada, concisa e fiel.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-11",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Capacidade de síntese sem perda da essência",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o resumo mantém a ressalva principal do trecho original ou se generaliza e inverte a ideia.",
-  "enunciado": "Considere o trecho: “Embora os radares fixos contribuam para reduzir a velocidade média em pontos críticos das rodovias federais, estudos mostram que seu efeito preventivo diminui quando não há fiscalização ostensiva complementar e campanhas educativas contínuas.” A frase “Estudos comprovam que os radares fixos têm baixo efeito preventivo nas rodovias federais, pois apenas a fiscalização ostensiva e as campanhas educativas reduzem a velocidade média” sintetiza fielmente a essência do original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Resumir bem exige encurtar o texto sem distorcer a ideia principal. O trecho original reconhece que os radares ajudam a diminuir a velocidade e afirma apenas que seu efeito cai quando faltam ações complementares. A síntese proposta altera esse sentido ao generalizar que os radares têm baixo efeito e ao usar “apenas”, excluindo a contribuição dos equipamentos.",
-  "pegadinha": "Aproveitar quase todas as palavras-chave do trecho original em uma frase curta, mas introduzir restrição com “apenas” que contradiz a primeira parte do texto.",
-  "conhecimento": "A capacidade de síntese na reescrita consiste em condensar informações preservando a essência, sem generalizações nem distorções.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-14-12",
-  "materia": "pt",
-  "aula": "pt-16",
-  "topico": "Reescrita textual",
-  "subassunto": "Flexibilidade linguística e reformulação de registro",
-  "dificuldade": 5,
-  "raciocinio": "Comparar o valor proibitivo, a causa e a correção gramatical ao adaptar um texto formal para um público mais amplo.",
-  "enunciado": "Reformular “Fica vedada a permanência de veículos imobilizados na pista de rolamento sem sinalização de advertência, pois tal conduta compromete a fluidez e a segurança viária” como “É proibido manter veículos parados na pista sem sinalização de alerta, pois essa conduta prejudica a circulação e a segurança no trânsito” evidencia flexibilidade linguística, preservando a proibição, a causa e a correção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A reescrita adapta um texto técnico e formal para uma linguagem mais direta, acessível a qualquer motorista, mantendo a norma-padrão. A proibição (“Fica vedada” e “É proibido”) e a explicação causal introduzida por “pois” permanecem intactas. Assim, o trecho comprova domínio da língua e capacidade de ajustar o registro ao público-alvo sem perder precisão.",
-  "pegadinha": "Sugerir que trocar vocabulário jurídico-técnico por termos comuns enfraqueceria a força da proibição ou quebraria a norma-padrão.",
-  "conhecimento": "A flexibilidade linguística permite reformular uma mesma mensagem em registros distintos conforme o público-alvo, mantendo precisão e correção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-01",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Hiperonímia e hiponímia",
-  "subassunto": "Hierarquia lexical relativa entre termos englobantes e englobados",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o termo do meio é mais específico que o primeiro (hipônimo) e mais abrangente que o terceiro (hiperônimo).",
-  "enunciado": "Na organização hierárquica do léxico, uma mesma palavra pode exercer papéis semânticos distintos conforme o termo com o qual se relaciona; por isso, o vocábulo “árvore” funciona como hipônimo em relação a “planta” e como hiperônimo em relação a “ipê”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A hiperonímia e a hiponímia organizam as palavras em níveis, do sentido mais geral para o mais específico. Como toda árvore é uma planta, “árvore” está contida em “planta”, sendo seu hipônimo. Ao mesmo tempo, “árvore” engloba espécies como “ipê”, atuando como hiperônimo em relação a ela.",
-  "pegadinha": "Pensar que uma palavra só pode ser classificada de forma fixa como hiperônimo ou como hipônimo, ignorando a comparação entre níveis.",
-  "conhecimento": "Hiperônimo é o termo mais abrangente (englobante) e hipônimo é o mais específico (englobado), e essa classificação depende sempre do termo de referência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-02",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Sinonímia",
-  "subassunto": "Inexistência de sinonímia perfeita e diferenças estilísticas ou variacionais",
-  "dificuldade": 5,
-  "raciocinio": "Checar se a afirmação atribui sinonímia perfeita a termos que diferem em intensidade, registro ou variação linguística.",
-  "enunciado": "Dois vocábulos são classificados como sinônimos perfeitos sempre que um puder substituir o outro em um mesmo contexto comunicativo sem perda da informação básica, ainda que a troca altere o grau de intensidade, o nível de linguagem ou reflita variação histórica ou geográfica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na língua, não existe sinonímia perfeita, pois palavras de sentido parecido sempre carregam diferenças sutis. Mesmo quando um termo pode substituir outro numa frase, a escolha pode mudar o grau de intensidade, o nível de formalidade ou refletir marcas regionais e históricas. Por isso, a substituição possível em certo contexto caracteriza sinonímia aproximada, nunca perfeita.",
-  "pegadinha": "Usar a definição verdadeira de sinônimo no início da frase para mascarar a afirmação falsa de que existe sinonímia perfeita apesar das diferenças de registro e intensidade.",
-  "conhecimento": "Sinônimos têm sentido semelhante e podem alternar em determinado contexto, mas não há sinonímia perfeita devido a matizes estilísticos, intensidade, nível de linguagem e variação histórica ou geográfica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-03",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Antonímia",
-  "subassunto": "Oposição contraditória, contrária e correlativa",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir oposição que exclui o outro termo (contraditória) da oposição em que um termo pressupõe o outro (correlativa).",
-  "enunciado": "Na classificação das relações de antonímia, pares como “comprador” e “vendedor” exemplificam oposição contraditória, ao passo que pares como “presença” e “ausência” ilustram oposição correlativa, pois os dois termos se pressupõem mutuamente no contexto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A classificação está invertida entre os dois pares citados. Em “comprador” e “vendedor”, um papel depende do outro para existir, o que define a oposição correlativa. Já “presença” e “ausência” excluem-se mutuamente sem meio-termo, caracterizando a oposição contraditória.",
-  "pegadinha": "Trocar os rótulos técnicos de oposição contraditória e oposição correlativa mantendo uma justificativa que soa coerente.",
-  "conhecimento": "A antonímia pode estabelecer oposição contraditória (exclusão mútua, como presença/ausência), contrária (direções ou polos opostos) ou correlativa (termos que se pressupõem, como comprador/vendedor).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-04",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Homonímia",
-  "subassunto": "Homônimos homógrafos versus homônimos perfeitos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se os pares têm apenas a mesma escrita (homógrafos) ou se coincidem também na pronúncia e nos fonemas (perfeitos).",
-  "enunciado": "Os vocábulos “acordo” (substantivo, em “firmaram um acordo”) e “acordo” (verbo, em “eu acordo às seis”) são homônimos homógrafos, e não perfeitos, pela diferença fônica na vogal tônica; já “rio” (curso de água) e “rio” (verbo rir) são homônimos perfeitos por coincidirem na escrita e na pronúncia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Homônimos homógrafos têm exatamente as mesmas letras, mas mudam o som de algum fonema: no substantivo “acordo”, o “o” tônico é fechado, enquanto no verbo “acordo” ele é aberto. Já os homônimos perfeitos são idênticos tanto na grafia quanto na pronúncia e nos fonemas, exatamente como ocorre entre o substantivo “rio” e a forma verbal “rio”.",
-  "pegadinha": "Confundir qualquer par de palavras com a mesma grafia com homônimos perfeitos, esquecendo que a mudança no timbre da vogal tônica caracteriza homonímia homógrafa.",
-  "conhecimento": "Homônimos homógrafos coincidem na grafia mas diferem em algum fonema; homônimos perfeitos coincidem integralmente na grafia, na pronúncia e nos fonemas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-05",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Parônimos",
-  "subassunto": "Emprego contextual de diferimento e descriminar",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o sentido exato de cada parônimo na frase: diferimento é adiamento, mas especificar itens é discriminar, não descriminar.",
-  "enunciado": "No período “A autoridade concedeu o diferimento da inspeção para a semana seguinte e exigiu que o transportador descriminasse, item por item, a carga retida no pátio”, os vocábulos “diferimento” e “descriminasse” foram empregados de acordo com seu sentido próprio e com o contexto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A palavra “diferimento” está bem empregada, pois significa adiamento, combinando com a transferência da inspeção para a semana seguinte. Contudo, “descriminasse” significa retirar a culpa ou deixar de considerar crime, sentido inadequado ao contexto. Para expressar a ação de separar ou especificar os itens da carga, a forma correta é “discriminasse”.",
-  "pegadinha": "Colocar “diferimento” corretamente no início da frase para desviar a atenção do erro em “descriminasse” no lugar de “discriminasse”.",
-  "conhecimento": "Diferimento significa adiamento (diferente de deferimento, que é concessão), e discriminar significa distinguir ou especificar (diferente de descriminar, que é isentar de crime).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-06",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Paronomásia e polissemia",
-  "subassunto": "Aproximação sonora de vocábulos distintos versus multiplicidade de sentidos de uma mesma forma",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar se há palavras diferentes de som parecido (paronomásia) e se isso se diferencia corretamente de uma só forma com vários sentidos (polissemia).",
-  "enunciado": "No verso “Quem mede o medo muda o modo”, a aproximação deliberada de vocábulos com sonoridade semelhante e sentidos distintos exemplifica a paronomásia, recurso comum em textos poéticos que se diferencia da polissemia por envolver formas diferentes em vez de uma só forma com vários significados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A paronomásia explora o jogo sonoro entre palavras parecidas na forma e no som, mas com significados diferentes, como “mede/medo” e “muda/modo”, recurso muito usado na poesia. Isso é diferente da polissemia, que acontece quando uma única palavra acumula vários significados conforme o contexto.",
-  "pegadinha": "Misturar paronomásia com polissemia ou achar que a proximidade sonora entre palavras parecidas caracteriza multiplicidade de sentidos de um único termo.",
-  "conhecimento": "Paronomásia é o emprego estilístico de palavras de sonoridade semelhante e sentidos distintos, enquanto polissemia reúne múltiplos significados em um único significante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-07",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Polissemia",
-  "subassunto": "Natureza precisa e determinada dos significados unitários",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a afirmação confunde multiplicidade de significados (polissemia) com sentidos vagos ou indeterminados.",
-  "enunciado": "A polissemia caracteriza-se pela vinculação de uma única forma linguística a significados essencialmente imprecisos e indeterminados, motivo pelo qual, diferentemente da homonímia, os sentidos de um termo polissêmico não podem ser delimitados com precisão nem mesmo quando inseridos em um contexto específico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ter mais de um significado não torna uma palavra vaga ou imprecisa. Na polissemia, cada um dos sentidos ligados à mesma forma é unitário, preciso e bem determinado em campos semânticos diferentes. Quando a palavra aparece numa frase, o contexto permite identificar exatamente qual desses significados está sendo usado.",
-  "pegadinha": "Associar a ideia de múltiplos significados à falsa noção de que o sentido da palavra polissêmica seria vago ou indefinido.",
-  "conhecimento": "Na polissemia, uma só forma reúne significados distintos, mas cada significado é unitário, preciso e determinado pelo contexto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-08",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Semântica, denotação e conhecimento prévio",
-  "subassunto": "Conhecimento linguístico e extralinguístico e sentido denotativo com referentes imaginários",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar que a decifração do sentido mobiliza conhecimentos linguístico e extralinguístico e que a denotação alcança objetos reais ou imaginários.",
-  "enunciado": "Na análise semântica, a apreensão do sentido das palavras depende do contexto e dos conhecimentos linguístico e extralinguístico do leitor; além disso, o sentido denotativo ocorre quando o termo é usado em sua acepção usual e referencial, ainda que remeta a um objeto imaginário, e não apenas a elementos reais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para compreender o significado de um termo num texto, o leitor combina o que sabe sobre a língua (conhecimento linguístico) com o que sabe sobre o mundo (conhecimento extralinguístico), sempre atento ao contexto. Já a denotação corresponde ao sentido próprio, literal e estável da palavra, que aponta para um referente do mundo extralinguístico, seja ele real ou imaginário.",
-  "pegadinha": "Acreditar que toda referência a seres ou objetos imaginários pertenceria automaticamente à conotação, e não ao sentido literal da palavra.",
-  "conhecimento": "A interpretação semântica envolve contexto e conhecimentos linguístico e extralinguístico, e o sentido denotativo (literal) refere-se a objetos reais ou imaginários sem caráter figurado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-09",
-  "materia": "pt",
-  "aula": "pt-02",
-  "topico": "Substantivo, adjetivo e locução adjetiva",
-  "subassunto": "Mudança contextual de classe morfológica e formação de locução adjetiva",
-  "dificuldade": 5,
-  "raciocinio": "Analisar a função de “jovem” em cada frase (caracterizar ou nomear) e confirmar se “de prata” une preposição e substantivo com valor de adjetivo.",
-  "enunciado": "Um mesmo vocábulo pode receber classificações morfológicas distintas conforme o contexto, como ocorre com “jovem”, adjetivo em “o condutor jovem respeitou o limite” e substantivo em “o jovem recebeu a notificação”; além disso, em “medalha de prata”, “de prata” constitui locução adjetiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na primeira frase, “jovem” qualifica o substantivo “condutor”, atuando como adjetivo; na segunda, vem determinado pelo artigo “o” e nomeia a pessoa, funcionando como substantivo. Em “medalha de prata”, a junção da preposição “de” com o substantivo “prata” restringe e caracteriza “medalha”, formando uma locução adjetiva equivalente a um adjetivo.",
-  "pegadinha": "Supor que a classe gramatical de uma palavra é imutável ou confundir uma locução adjetiva com simples sequência nominal sem valor qualificativo.",
-  "conhecimento": "O contexto pode alterar a classe morfológica de um termo entre substantivo e adjetivo, e a locução adjetiva forma-se por preposição mais substantivo (ou equivalente) com função de adjetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-10",
-  "materia": "pt",
-  "aula": "pt-03",
-  "topico": "Preposição",
-  "subassunto": "Preposições essenciais versus acidentais e valor semântico de “com”",
-  "dificuldade": 5,
-  "raciocinio": "Checar o sentido de “com” na frase (causa) e conferir se tanto “durante” quanto “perante” pertencem ao grupo das preposições acidentais.",
-  "enunciado": "Enquanto a preposição “com” expressa valor semântico de causa no período “O condutor estacionou no acostamento com receio da neblina”, os vocábulos “durante” e “perante” classificam-se ambos como preposições acidentais por derivarem de outras classes gramaticais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No exemplo citado, “com” realmente indica causa, pois o receio da neblina foi o motivo de o condutor parar no acostamento. Quanto à classificação, “durante” é de fato uma preposição acidental, mas “perante” integra o grupo das preposições essenciais, que funcionam originalmente como preposição.",
-  "pegadinha": "Aproximar “durante” e “perante” pela terminação parecida para induzir o erro de classificá-las juntas como preposições acidentais.",
-  "conhecimento": "A preposição “com” pode indicar causa, companhia, modo, instrumento ou oposição; “durante” é preposição acidental, enquanto “perante” é preposição essencial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-11",
-  "materia": "pt",
-  "aula": "pt-03",
-  "topico": "Conjunções",
-  "subassunto": "Conjunções coordenativas entre termos e subordinativas de consequência e finalidade",
-  "dificuldade": 5,
-  "raciocinio": "Verificar as três regras reunidas: alcance das coordenativas, valor consecutivo de “que” após intensificador e valor final de “a fim de que”.",
-  "enunciado": "As conjunções coordenativas podem ligar não apenas orações, mas também termos de mesma natureza gramatical; já entre as conjunções subordinativas, a palavra “que” assume valor de consequência quando antecedida por termo intensificador como “tão” ou “tamanho”, enquanto “a fim de que” expressa finalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As conjunções coordenativas conseguem unir palavras ou expressões com o mesmo papel gramatical dentro da frase, como dois substantivos ou dois adjetivos. Entre as subordinativas, o conectivo “que” indica consequência quando retoma palavras intensificadoras na oração principal (como “tão”, “tal”, “tanto” ou “tamanho”), e a locução “a fim de que” indica objetivo ou finalidade.",
-  "pegadinha": "Achar que conjunções coordenativas ligam exclusivamente orações inteiras ou confundir o valor consecutivo de “tão... que” com comparação ou causa.",
-  "conhecimento": "Conjunções coordenativas também ligam termos de mesma função gramatical; nas subordinativas, “que” após intensificador expressa consequência e “a fim de que” expressa finalidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-15-12",
-  "materia": "pt",
-  "aula": "pt-02",
-  "topico": "Advérbio e interjeição",
-  "subassunto": "Advérbio de dúvida e classificação semântica de interjeição de desejo",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o valor de “quiçá” (dúvida) e checar se “oxalá” expressa incredulidade ou desejo.",
-  "enunciado": "Nos períodos “Quiçá o motorista desconhecesse o desvio” e “Oxalá a obra termine ainda neste mês!”, o termo “quiçá” atua como advérbio de dúvida, mas “oxalá” classifica-se como interjeição de incredulidade, usada para exprimir espanto diante de algo improvável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A palavra “quiçá” é um advérbio invariável que realmente indica dúvida, com sentido equivalente a “talvez”. Porém, “oxalá” não expressa incredulidade, e sim desejo, equivalendo a “tomara”. Interjeições de incredulidade expressam descrença, como “ora!” ou “qual!”.",
-  "pegadinha": "Acertar a classificação menos óbvia de “quiçá” como advérbio de dúvida para fazer passar despercebida a troca de “desejo” por “incredulidade” em “oxalá”.",
-  "conhecimento": "“Quiçá” é advérbio de dúvida, enquanto “oxalá” é interjeição que exprime desejo, e não incredulidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-01",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Conceito e atributos da redação oficial",
-  "subassunto": "Impessoalidade, publicidade e clareza nos atos oficiais",
-  "dificuldade": 5,
-  "raciocinio": "A impessoalidade exige abstrair a vontade pessoal, mas a publicidade não se esgota na mera publicação: o texto também precisa ser claro.",
-  "enunciado": "Segundo o Manual de Redação da Presidência da República, o atributo da impessoalidade decorre de princípio constitucional e impõe que a comunicação oficial traduza apenas a vontade estatal, razão pela qual o princípio da publicidade se considera plenamente atendido com a simples publicação formal do texto, ainda que sua redação dificulte a compreensão pelos cidadãos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 37 da Constituição Federal e pelo Manual, a impessoalidade realmente exige que o expediente expresse apenas a vontade do Estado e o interesse público, sem marcas pessoais do servidor. Porém, o princípio da publicidade não se esgota na simples publicação formal do documento. Para haver transparência no Estado de Direito, o texto oficial precisa ser claro e permitir compreensão imediata pelos cidadãos.",
-  "pegadinha": "Acertar a definição de impessoalidade na primeira parte e concluir falsamente que a publicidade se satisfaz só com a publicação formal, sem clareza.",
-  "conhecimento": "O princípio constitucional da publicidade exige não apenas a publicação do ato oficial, mas também clareza para que o cidadão compreenda seu conteúdo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-02",
-  "materia": "pt",
-  "aula": "pt-12",
-  "topico": "Atributos da redação oficial",
-  "subassunto": "Precisão, objetividade e concisão",
-  "dificuldade": 5,
-  "raciocinio": "Precisão evita sinônimos só por estilo para impedir duplo sentido; concisão corta excessos sem eliminar informações essenciais.",
-  "enunciado": "Na elaboração de expedientes oficiais, o atributo da precisão orienta que uma mesma ideia seja expressa com as mesmas palavras, evitando-se o uso de sinônimos com finalidade meramente estilística, ao passo que a concisão busca transmitir o máximo de informações com o mínimo de palavras, sem eliminar passagens substanciais apenas para reduzir a extensão do texto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na redação oficial, a precisão complementa a clareza e recomenda manter os mesmos termos para a mesma ideia, evitando trocas por sinônimos apenas para enfeitar o estilo, pois isso pode gerar ambiguidade. Já a concisão consiste em cortar palavras inúteis, redundâncias e excessos de adjetivos ou advérbios, indo direto ao ponto. Ela não significa economia de pensamento nem autoriza apagar partes essenciais do conteúdo só para deixar o texto mais curto.",
-  "pegadinha": "Achar errado evitar sinônimos por estilo, confundindo a precisão oficial com a recomendação escolar de variar o vocabulário.",
-  "conhecimento": "A precisão evita sinonímia meramente estilística, e a concisão elimina excessos sem suprimir conteúdo substancial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-03",
-  "materia": "pt",
-  "aula": "pt-04",
-  "topico": "Pronomes de tratamento e vocativo",
-  "subassunto": "Chefes de Poder, Vice-Presidente e abreviatura de Vossa Excelência",
-  "dificuldade": 5,
-  "raciocinio": "No Manual, Excelentíssimo e a vedação à abreviatura valem só para os três Chefes de Poder, não para o Vice-Presidente.",
-  "enunciado": "Conforme a tabela de formas de tratamento do Manual de Redação da Presidência da República, em expediente oficial dirigido ao Vice-Presidente da República, emprega-se o vocativo “Excelentíssimo Senhor Vice-Presidente da República,” e veda-se, no corpo do texto, o uso da abreviatura “V. Exa.”, assim como ocorre nas comunicações dirigidas aos Chefes de Poder.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No Manual de Redação da Presidência da República, o vocativo “Excelentíssimo Senhor” seguido do cargo e a proibição de abreviar “Vossa Excelência” aplicam-se exclusivamente aos três Chefes de Poder: Presidente da República, Presidente do Congresso Nacional e Presidente do Supremo Tribunal Federal. Para o Vice-Presidente da República e demais autoridades tratadas por “Vossa Excelência”, o vocativo correto é apenas “Senhor” seguido do cargo, com vírgula ao final. Além disso, para essas demais autoridades admite-se no corpo do texto a abreviatura “V. Exa.”, estando abolidas formas como “Digníssimo” e “Ilustríssimo”.",
-  "pegadinha": "Estender ao Vice-Presidente da República o vocativo “Excelentíssimo” e a proibição de abreviatura, que são exclusivos dos três Chefes de Poder.",
-  "conhecimento": "Pelo Manual, apenas os Presidentes da República, do Congresso Nacional e do Supremo Tribunal Federal recebem “Excelentíssimo” e não admitem a abreviatura “V. Exa.”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-04",
-  "materia": "pt",
-  "aula": "pt-01",
-  "topico": "Grafia de cargos compostos",
-  "subassunto": "Emprego do hífen em cargos com geral, vice e elemento preposicionado",
-  "dificuldade": 5,
-  "raciocinio": "Cargos com geral ou vice levam hífen, mas postos com elemento de ligação preposicionado ficam sem hífen.",
-  "enunciado": "De acordo com o Manual de Redação da Presidência da República, cargos compostos formados com o adjetivo “geral” ou com o prefixo “vice”, como “procurador-geral” e “vice-diretor”, escrevem-se com hífen, enquanto postos compostos ligados por preposição, como “general de divisão” e “capitão de fragata”, grafam-se sem hífen.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Manual determina o uso do hífen em cargos compostos formados pelo adjetivo “geral”, pelos prefixos “ex” e “vice”, por numerais, por gradações diplomáticas, por hierarquia empresarial e por postos militares sem elemento preposicionado. Entretanto, quando o nome composto traz elemento de ligação com preposição, o hífen não é utilizado, como ocorre em “general de divisão” e “capitão de fragata”. Na indicação do signatário, o cargo também observa a marcação de gênero e admite as palavras “interino” ou “substituto”.",
-  "pegadinha": "Supor que todo posto da hierarquia militar leva hífen e ignorar a exceção dos compostos ligados por preposição.",
-  "conhecimento": "Cargos com “geral” e “vice” usam hífen, mas compostos com elemento de ligação preposicionado escrevem-se sem hífen.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-05",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Formatação e diagramação do padrão ofício",
-  "subassunto": "Numeração de parágrafos e de páginas, fontes e impressão frente e verso",
-  "dificuldade": 5,
-  "raciocinio": "Parágrafos só são numerados com três ou mais parágrafos (nunca a partir de dois), e páginas só a partir da segunda.",
-  "enunciado": "Na diagramação do padrão ofício segundo o Manual de Redação da Presidência da República, admite-se a impressão em ambas as faces com inversão das margens esquerda e direita nas páginas pares, devendo os parágrafos ser numerados desde o primeiro sempre que o texto tiver dois ou mais parágrafos, excluídos o vocativo e o fecho, e as páginas numeradas a partir da segunda em fonte Calibri ou Carlito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No padrão ofício, a impressão frente e verso é permitida com margem espelho nas páginas pares, e a numeração de páginas é obrigatória a partir da segunda página, centralizada no rodapé, em fonte Calibri ou Carlito. Contudo, a numeração dos parágrafos do texto só ocorre quando o documento tiver três ou mais parágrafos, contando-se desde o primeiro e sem numerar o vocativo nem o fecho. O corpo do texto usa alinhamento justificado, espaçamento simples entre linhas, seis pontos após cada parágrafo, recuo de 2,5 cm e tamanho 12, ficando citações recuadas em 11 e notas de rodapé em 10.",
-  "pegadinha": "Trocar o limite mínimo de três parágrafos por dois no meio de regras corretas sobre margem espelho, fontes e numeração de páginas.",
-  "conhecimento": "No padrão ofício, os parágrafos são numerados desde o primeiro apenas quando o documento possui três ou mais parágrafos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-06",
-  "materia": "pt",
-  "aula": "pt-13",
-  "topico": "Siglas e acrônimos na redação oficial",
-  "subassunto": "Grafia de siglas e exceção da primeira citação por extenso",
-  "dificuldade": 5,
-  "raciocinio": "Partidos políticos e empresas comerciais dispensam o extenso quando consagrados, exceto empresas públicas ou estatais.",
-  "enunciado": "De acordo com o Manual de Redação da Presidência da República, siglas com mais de três letras pronunciadas como uma palavra grafam-se sem pontos e apenas com a inicial maiúscula, dispensando-se a escrita por extenso na primeira citação tanto para partidos políticos quanto para empresas comerciais e empresas públicas cuja forma abreviada já se tornou sinônimo do próprio nome.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As siglas e os acrônimos não levam pontos e, quando têm mais de três letras lidas como uma palavra, levam apenas a inicial maiúscula; até três letras ou lidas letra por letra ficam todas em maiúsculas. Na primeira citação, o nome deve vir por extenso antes da sigla, separado por travessão. O Manual dispensa o nome por extenso unicamente para partidos políticos e empresas comerciais cuja forma abreviada virou sinônimo do nome, mas faz exceção expressa para empresas públicas ou estatais, que exigem a grafia por extenso na primeira menção.",
-  "pegadinha": "Incluir empresas públicas na dispensa da primeira menção por extenso, desrespeitando a exceção expressa do Manual para estatais.",
-  "conhecimento": "A dispensa do nome por extenso na primeira citação de siglas vale só para partidos políticos e empresas comerciais, nunca para empresas públicas ou estatais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-07",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Padrão ofício: unificação, cabeçalho e identificação",
-  "subassunto": "Substituição de aviso e memorando e ordem hierárquica das siglas",
-  "dificuldade": 5,
-  "raciocinio": "O cabeçalho vai da maior para a menor hierarquia; a identificação do expediente (epígrafe) vai da menor para a maior.",
-  "enunciado": "Com a unificação do padrão ofício pelo Manual de Redação da Presidência da República em substituição ao aviso e ao memorando, os nomes dos órgãos secundários no cabeçalho devem figurar da maior para a menor hierarquia, enquanto as siglas do setor expedidor na identificação do expediente aparecem da menor para a maior hierarquia, separadas por barra e alinhadas à margem esquerda.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A edição vigente do Manual aboliu a distinção entre aviso, ofício e memorando, adotando apenas o termo “ofício” para as três finalidades, inclusive na comunicação interna entre unidades do mesmo órgão. No cabeçalho, abaixo do brasão de Armas da República e do órgão principal, os órgãos secundários são listados da maior para a menor hierarquia, com espaçamento simples. Já na identificação do expediente, alinhada à esquerda, vêm o tipo por extenso em maiúsculas, a abreviatura “Nº”, o número, o ano com quatro dígitos e as siglas do setor expedidor da menor para a maior hierarquia, separadas por barra.",
-  "pegadinha": "Confundir a ordem hierárquica invertida entre o cabeçalho (maior para menor) e a identificação do expediente (menor para maior).",
-  "conhecimento": "No padrão ofício, o cabeçalho segue da maior para a menor hierarquia, mas a epígrafe ordena as siglas da menor para a maior hierarquia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-08",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Partes do padrão ofício",
-  "subassunto": "Assunto e local e data do documento",
-  "dificuldade": 5,
-  "raciocinio": "Em local e data, nunca se usa a sigla da unidade da federação após o nome do município.",
-  "enunciado": "No padrão ofício previsto pelo Manual de Redação da Presidência da República, a seção “Assunto” deve ser alinhada à esquerda, destacada integralmente em negrito, redigida sem verbos e finalizada com ponto final, enquanto a indicação de local e data, alinhada à direita, deve registrar o município seguido da sigla da unidade federativa, sem zero à esquerda nos dias de um dígito e com o mês em inicial minúscula.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A seção “Assunto” realmente fica alinhada à esquerda, toda em negrito inclusive o título seguido de dois-pontos, com inicial maiúscula, sem verbos e com ponto final. Na linha de local e data, alinhada à direita, o primeiro dia do mês vai em ordinal, os demais em cardinal sem zero à esquerda, o mês leva inicial minúscula e há ponto final ao término. O erro está em incluir a sigla da unidade federativa após o município, pois o Manual proíbe colocar essa sigla no local e data do documento.",
-  "pegadinha": "Colocar a sigla da unidade federativa em local e data, onde ela é proibida, confundindo com a segunda linha do endereçamento.",
-  "conhecimento": "Em local e data do ofício, escreve-se o nome do município seguido de vírgula, sem a sigla da unidade federativa, com ponto final e alinhamento à direita.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-09",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Fechos e identificação do signatário",
-  "subassunto": "Uso de Atenciosamente e dispensa da assinatura identificada para o Presidente",
-  "dificuldade": 5,
-  "raciocinio": "Atenciosamente serve para mesma hierarquia ou inferior; a identificação do signatário é dispensada para o Presidente da República e não leva linha acima do nome.",
-  "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho “Atenciosamente,” é adequado a autoridades de mesma hierarquia ou de hierarquia inferior à do remetente, e a identificação do signatário — dispensada nos expedientes assinados pelo Presidente da República — vem centralizada, sem linha acima do nome, com o nome em maiúsculas sem negrito e o cargo em iniciais maiúsculas com preposições em minúsculas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Manual fixa apenas dois fechos: “Respeitosamente,” para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, e “Atenciosamente,” para mesma hierarquia, hierarquia inferior ou demais casos, sempre alinhado à esquerda, com recuo de 2,5 cm e sem numeração. Quanto ao signatário, apenas as comunicações assinadas pelo Presidente da República dispensam essa identificação. Nos demais casos, o bloco fica centralizado, sem linha acima, trazendo o nome completo em maiúsculas sem negrito e o cargo com iniciais maiúsculas, mantendo-se as preposições em minúsculas.",
-  "pegadinha": "Achar que toda comunicação exige linha para assinatura ou identificação do signatário, esquecendo a exceção do Presidente da República.",
-  "conhecimento": "Expedientes assinados pelo Presidente da República dispensam a identificação do signatário; nos demais, ela é centralizada e sem linha acima do nome.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-10",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Variações de expediente e estrutura do texto",
-  "subassunto": "Ofício circular, conjunto e conjunto circular e encaminhamento de documentos",
-  "dificuldade": 5,
-  "raciocinio": "No circular, a epígrafe traz só a sigla do remetente (receptores podem ir no rodapé); no conjunto, entram as siglas dos remetentes; mero encaminhamento dispensa introdução, desenvolvimento e conclusão.",
-  "enunciado": "Conforme o Manual de Redação da Presidência da República, no ofício circular a epígrafe registra apenas a sigla do órgão remetente, podendo as siglas ou os nomes dos órgãos receptores constar do rodapé, ao passo que no ofício conjunto as siglas dos órgãos remetentes figuram na epígrafe, dispensando-se a estrutura padronizada de introdução, desenvolvimento e conclusão apenas nos casos de mero encaminhamento de documentos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O ofício circular é expedido por um único órgão para vários receptores, razão pela qual só a sigla do remetente aparece na epígrafe, admitindo-se listar os destinatários no rodapé. Já no ofício conjunto (mais de um órgão para um receptor) e no conjunto circular (mais de um órgão para mais de um receptor), as siglas de todos os órgãos remetentes constam da epígrafe. Além disso, o texto oficial segue a estrutura de introdução, desenvolvimento e conclusão, exceto quando o expediente se limita a encaminhar documentos.",
-  "pegadinha": "Trocar onde vão as siglas dos receptores no ofício circular ou achar que o encaminhamento de documentos exige desenvolvimento e conclusão.",
-  "conhecimento": "Ofício circular traz só o remetente na epígrafe, ofício conjunto reúne as siglas dos remetentes, e mero encaminhamento dispensa introdução, desenvolvimento e conclusão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-11",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Exposição de motivos e mensagem",
-  "subassunto": "Competência de redação final, destinatários e pedido de ausência do País",
-  "dificuldade": 5,
-  "raciocinio": "Ministérios podem enviar minuta de mensagem, mas a redação final cabe às assessorias da Presidência; ausência superior a 15 dias exige Mensagem ao Congresso.",
-  "enunciado": "De acordo com o Manual de Redação da Presidência da República, embora a exposição de motivos possa ser dirigida ao Presidente ou ao Vice-Presidente da República para propor medidas ou submeter projetos de atos normativos, o pedido de autorização para que o Chefe do Executivo se ausente do País por mais de quinze dias deve ser enviado ao Congresso Nacional por meio de mensagem, cuja redação final compete exclusivamente ao ministério que elaborar a respectiva minuta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A exposição de motivos é realmente dirigida ao Presidente ou ao Vice-Presidente da República por um Ministro de Estado para informar assunto, propor medida ou submeter projeto de ato normativo. Além disso, o pedido de licença ao Congresso Nacional para ausência do Presidente ou do Vice-Presidente do País por mais de quinze dias (art. 83 da Constituição Federal) formaliza-se por mensagem. O erro está na parte final: os ministérios podem encaminhar minuta de mensagem à Presidência da República, mas a redação final cabe às assessorias da própria Presidência.",
-  "pegadinha": "Acertar exposição de motivos e o prazo constitucional de quinze dias, mas atribuir ao ministério a redação final da mensagem.",
-  "conhecimento": "Ministérios podem enviar minuta de mensagem à Presidência da República, mas a redação final pertence às assessorias da Presidência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-pt-16-12",
-  "materia": "pt",
-  "aula": "pt-14",
-  "topico": "Correio eletrônico oficial",
-  "subassunto": "Valor documental, certificação digital e recomendações de forma",
-  "dificuldade": 5,
-  "raciocinio": "Sem certificação digital oficial o destinatário pode aceitar o e-mail, mas havendo questionamento o ato precisa ser repetido; e-mail oficial evita imagens, logotipos e caixa alta para destaque.",
-  "enunciado": "Segundo o Manual de Redação da Presidência da República e a Medida Provisória nº 2.200-2/2001, o destinatário pode reconhecer como válido um correio eletrônico sem certificação digital oficial, mas, em caso de questionamento, torna-se obrigatória a repetição do ato por documento físico assinado ou por meio eletrônico certificado na forma legal, devendo-se evitar no corpo do e-mail o uso de caixa alta para destaques e a inserção de imagens ou logotipos junto à assinatura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nos termos do art. 10, §§ 1º e 2º, da Medida Provisória nº 2.200-2/2001 e do Manual, para ter valor documental pleno como original, o correio eletrônico exige certificação digital na infraestrutura oficial de chaves públicas; sem ela, o destinatário até pode aceitá-lo, mas qualquer questionamento impõe repetir o ato em papel assinado ou em meio eletrônico oficialmente certificado. Além disso, salvo lei específica, o ente público não pode impor a aceitação de documento eletrônico fora desse padrão. Por sobriedade e padrão oficial, recomenda-se ainda evitar caixa alta para destaques, pois denota agressividade, bem como imagens, brasão e logotipos no corpo ou na assinatura do e-mail.",
-  "pegadinha": "Achar que o correio eletrônico sem certificação digital oficial é sempre nulo de imediato, ignorando a aceitação condicionada à ausência de questionamento.",
-  "conhecimento": "E-mail sem certificação oficial pode ser aceito pelo destinatário, mas questionamentos obrigam repetir o ato por via certificada ou física assinada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-01",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Simplificação e equivalência de frações",
-  "subassunto": "Adição de constante ao numerador e ao denominador",
-  "dificuldade": 5,
-  "raciocinio": "Só multiplicar ou dividir numerador e denominador pelo mesmo número não nulo mantém a fração equivalente; somar o mesmo valor altera a proporção.",
-  "enunciado": "Em um levantamento de tráfego, 36 dos 84 veículos abordados apresentaram irregularidade documental. Simplificando essa fração até a forma irredutível, obtém-se 3/7, e, ao somar 12 unidades tanto ao numerador quanto ao denominador da fração original, obtém-se uma nova fração equivalente à primeira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Dividindo 36 e 84 por 12, chega-se de fato à fração irredutível 3/7. Porém, somar o mesmo número em cima e embaixo não preserva a equivalência quando numerador e denominador são diferentes: (36 + 12)/(84 + 12) resulta em 48/96, que equivale a 1/2. Como 3/7 é menor que a metade (seria 3,5/7), a nova fração não é equivalente à original.",
-  "pegadinha": "Mistura uma simplificação verdadeira na primeira parte com a falsa ideia de que somar o mesmo valor ao numerador e ao denominador gera fração equivalente.",
-  "conhecimento": "Frações equivalentes só são obtidas multiplicando ou dividindo o numerador e o denominador por um mesmo número diferente de zero.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-02",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Frações decimais e números decimais",
-  "subassunto": "Conversão de decimal em fração e divisão de frações",
-  "dificuldade": 5,
-  "raciocinio": "Converter 0,375 em 375/1.000, multiplicar pelo inverso de 15/1.000 e simplificar 375 ÷ 15.",
-  "enunciado": "Ao dividir o número decimal 0,375 pela fração decimal 15/1.000, o quociente obtido é exatamente um número inteiro igual a 25.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Como 0,375 tem três casas depois da vírgula, ele equivale à fração decimal 375/1.000. Para dividir 375/1.000 por 15/1.000, multiplica-se a primeira fração pelo inverso da segunda: (375/1.000) × (1.000/15). Os fatores 1.000 se cancelam e resta a divisão exata 375 ÷ 15, que resulta exatamente em 25.",
-  "pegadinha": "Quem erra a quantidade de zeros na conversão de 0,375 costuma encontrar 2,5 ou 250 em vez de 25.",
-  "conhecimento": "Um número decimal exato vira fração decimal colocando no denominador o algarismo 1 seguido de tantos zeros quantas forem as casas decimais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-03",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Comparação de frações",
-  "subassunto": "Redução ao mesmo denominador entre frações próximas",
-  "dificuldade": 5,
-  "raciocinio": "Reduzir 7/12, 11/18 e 5/8 ao denominador comum 72 para comparar os numeradores sem depender de estimativa visual.",
-  "enunciado": "Em uma operação simultânea, três postos rodoviários cumpriram, respectivamente, as frações 7/12, 11/18 e 5/8 de suas metas diárias de abordagem. Ordenando essas frações da menor para a maior, obtém-se 7/12 < 5/8 < 11/18, de modo que o segundo posto alcançou a maior parcela cumprida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para comparar frações com numeradores e denominadores diferentes, reduz-se todas ao mesmo denominador pelo MMC de 12, 18 e 8, que é 72. Assim, 7/12 = 42/72, 11/18 = 44/72 e 5/8 = 45/72. A ordem crescente correta é 7/12 < 11/18 < 5/8, portanto o terceiro posto (5/8) alcançou a maior parcela, e não o segundo.",
-  "pegadinha": "A diferença entre 11/18 e 5/8 é de apenas 1/72, levando quem compara apenas pelo tamanho dos números a achar que 11/18 supera 5/8.",
-  "conhecimento": "Frações com numeradores e denominadores distintos devem ser transformadas em frações equivalentes de mesmo denominador antes da comparação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-04",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Adição e subtração de frações",
-  "subassunto": "Denominadores distintos com parênteses e sinal negativo",
-  "dificuldade": 5,
-  "raciocinio": "Resolver primeiro 7/8 − 11/12 = −1/24, aplicar a troca de sinal do menos antes dos parênteses e simplificar 15/24.",
-  "enunciado": "O valor numérico da expressão 5/6 − (7/8 − 11/12) − 1/4, escrito na forma de fração irredutível, é igual a 5/8, cujo equivalente decimal corresponde a 0,625.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Usando o denominador comum 24, a subtração dentro dos parênteses fica 21/24 − 22/24 = −1/24. Como há um sinal de menos antes dos parênteses, subtrair −1/24 equivale a somar 1/24, resultando em 20/24 + 1/24 − 6/24 = 15/24. Dividindo numerador e denominador por 3, obtém-se a fração irredutível 5/8, que corresponde ao decimal 0,625.",
-  "pegadinha": "Esquecer de inverter o sinal ao eliminar os parênteses com resultado negativo transforma +1/24 em −1/24 e leva a 13/24.",
-  "conhecimento": "Na adição e subtração de frações de denominadores distintos, igualam-se os denominadores pelo MMC e respeita-se rigorosamente o jogo de sinais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-05",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Complementação e multiplicação de frações",
-  "subassunto": "Fração do restante versus fração do total",
-  "dificuldade": 5,
-  "raciocinio": "Calcular 3/5 do que sobrou (5/7), achar que restam 2/7 do total para os 84 autos e não somar 2/7 + 3/5 diretamente.",
-  "enunciado": "Durante um mutirão de conferência de autos, uma equipe analisou 2/7 do lote pela manhã, 3/5 do restante à tarde e concluiu os últimos 84 autos no turno da noite. Nessas condições, o lote completo era composto por exatamente 735 autos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Após conferir 2/7 do lote pela manhã, restaram 5/7. À tarde, a equipe analisou 3/5 desse restante, ou seja, (3/5) × (5/7) = 3/7 do total, deixando para a noite os 2/7 finais (5/7 − 3/7). Se 2/7 correspondem a 84 autos, cada 1/7 vale 42 autos e o lote inteiro tinha 7 × 42 = 294 autos, e não 735.",
-  "pegadinha": "O valor 735 aparece exatamente quando se soma 2/7 + 3/5 = 31/35 como se ambas fossem frações do total, ignorando a expressão “do restante”.",
-  "conhecimento": "Uma fração aplicada sobre o restante é calculada multiplicando-se a nova fração pelo complemento que sobrou da etapa anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-06",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão de frações",
-  "subassunto": "Ordem dos parênteses em divisões sucessivas",
-  "dificuldade": 5,
-  "raciocinio": "Resolver cada divisão respeitando os parênteses (a divisão não é associativa) e subtrair os dois resultados.",
-  "enunciado": "A diferença entre os resultados das expressões (3/4 ÷ 9/10) ÷ 5/6 e 3/4 ÷ (9/10 ÷ 5/6), nessa ordem, é igual à fração irredutível 11/36.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na primeira expressão, faz-se primeiro (3/4) × (10/9) = 30/36 = 5/6, e em seguida (5/6) ÷ (5/6) = 1. Na segunda, os parênteses dão (9/10) × (6/5) = 54/50 = 27/25, e então (3/4) × (25/27) = 75/108 = 25/36. A diferença 1 − 25/36 equivale a 36/36 − 25/36 = 11/36, que já está na forma irredutível.",
-  "pegadinha": "Assumir que a divisão de frações pode ser agrupada em qualquer ordem leva erroneamente à diferença igual a zero.",
-  "conhecimento": "Dividir frações consiste em multiplicar a primeira pelo inverso da segunda, e a posição dos parênteses altera o resultado porque a divisão não é associativa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-07",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Potenciação de frações",
-  "subassunto": "Expoente negativo na base negativa e apenas no denominador",
-  "dificuldade": 5,
-  "raciocinio": "O expoente negativo inverte a fração sem trocar o sinal da base, e 2⁻² no denominador sobe multiplicando como 2².",
-  "enunciado": "O produto de (−2/3)⁻³ pela fração de numerador 3 e denominador 2⁻² resulta no número racional positivo 81/2.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na potência (−2/3)⁻³, o expoente negativo inverte a fração mantendo o sinal da base, ficando (−3/2)³ = −27/8, pois base negativa elevada a expoente ímpar continua negativa. Já na fração 3/2⁻², o expoente negativo está só no denominador, que sobe multiplicando como 2² = 4, gerando 3 × 4 = 12. Multiplicando (−27/8) por 12, obtém-se −324/8 = −81/2, valor negativo.",
-  "pegadinha": "Induz o candidato a achar que o sinal negativo do expoente cancela o sinal negativo da base da fração.",
-  "conhecimento": "Expoente negativo inverte a posição da base (fração ou termo) para tornar o expoente positivo, mas nunca altera o sinal da base.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-08",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Radiciação de frações",
-  "subassunto": "Raiz de decimal, raiz cúbica de fração e potência negativa",
-  "dificuldade": 5,
-  "raciocinio": "Transformar 0,0064 em 64/10.000 para extrair a raiz, resolver a multiplicação antes da soma e igualar denominadores.",
-  "enunciado": "O resultado da expressão √0,0064 + ∛(27/125) × (5/2)⁻², simplificado na forma de fração irredutível, é igual a 22/125.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Convertendo 0,0064 em 64/10.000, sua raiz quadrada é 8/100, que simplifica para 2/25. A raiz cúbica de 27/125 é ∛27/∛125 = 3/5, e (5/2)⁻² equivale a (2/5)² = 4/25. Fazendo a multiplicação antes da soma, (3/5) × (4/25) = 12/125; somando com 2/25 (= 10/125), obtém-se a fração irredutível 22/125.",
-  "pegadinha": "Quem calcula √0,0064 como 0,008 ou soma antes de multiplicar erra o denominador e o numerador finais.",
-  "conhecimento": "A raiz de uma fração é obtida aplicando-se o radical ao numerador e ao denominador separadamente, podendo-se converter decimais exatos em frações decimais antes da extração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-09",
-  "materia": "rlm",
-  "aula": "rlm-02",
-  "topico": "Mínimo múltiplo comum (MMC)",
-  "subassunto": "Ciclos periódicos simultâneos e contagem de reencontros",
-  "dificuldade": 5,
-  "raciocinio": "Calcular MMC(45, 60, 72) = 360 min = 6 h e somar 3 ciclos (18 h) após a partida às 7 h de segunda-feira.",
-  "enunciado": "Três viaturas partem simultaneamente de um posto rodoviário às 7 h de uma segunda-feira e retornam ao mesmo posto periodicamente: a primeira a cada 45 minutos, a segunda a cada 60 minutos e a terceira a cada 72 minutos. Mantidos esses intervalos, o terceiro reencontro simultâneo das três viaturas no posto após a partida ocorrerá à 1 h da madrugada de terça-feira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O ciclo de reencontro das três viaturas é dado pelo MMC de 45, 60 e 72: fatorando, tem-se 45 = 3² × 5, 60 = 2² × 3 × 5 e 72 = 2³ × 3², logo MMC = 2³ × 3² × 5 = 360 minutos, ou 6 horas. Partindo às 7 h de segunda-feira, os reencontros após a saída ocorrem às 13 h (1º), às 19 h (2º) e 6 horas depois, à 1 h da madrugada de terça-feira (3º). Assim, o horário indicado coincide com o terceiro reencontro.",
-  "pegadinha": "Contar a própria partida como primeiro encontro leva erroneamente às 19 h de segunda-feira.",
-  "conhecimento": "Problemas de encontros futuros em ciclos periódicos são resolvidos pelo MMC dos intervalos, lembrando que múltiplos comuns sucessivos repetem esse ciclo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-10",
-  "materia": "rlm",
-  "aula": "rlm-02",
-  "topico": "Propriedade entre MMC e MDC",
-  "subassunto": "Limitação da igualdade MMC × MDC = produto a dois números",
-  "dificuldade": 5,
-  "raciocinio": "Testar a fórmula com três números simples que compartilham fatores em pares, como 4, 6 e 8.",
-  "enunciado": "A propriedade segundo a qual o produto do mínimo múltiplo comum pelo máximo divisor comum de dois números naturais positivos é igual ao produto desses números estende-se, de forma idêntica, a quaisquer três números naturais positivos, de modo que MMC(a, b, c) × MDC(a, b, c) = a × b × c.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A igualdade MMC(a, b) × MDC(a, b) = a × b é sempre verdadeira para dois números naturais positivos, mas falha em geral para três ou mais números. Tomando o contraexemplo 4, 6 e 8, tem-se MMC(4, 6, 8) = 24 e MDC(4, 6, 8) = 2, cujo produto é 48, enquanto 4 × 6 × 8 resulta em 192. A regra só coincidiria com três números se eles não tivessem nenhum fator primo comum dois a dois.",
-  "pegadinha": "Generaliza indevidamente uma propriedade famosa de dois números para três números usando o termo absoluto “quaisquer”.",
-  "conhecimento": "A relação MMC(a, b) × MDC(a, b) = a × b vale para dois números naturais positivos, não podendo ser estendida indistintamente a três ou mais valores.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-11",
-  "materia": "rlm",
-  "aula": "rlm-02",
-  "topico": "Relação entre MMC e MDC",
-  "subassunto": "Determinação de dois números a partir de MMC, MDC e restrição",
-  "dificuldade": 5,
-  "raciocinio": "Escrever a = 12x e b = 12y com MDC(x, y) = 1, achar xy = 180 ÷ 12 = 15 e descartar o par (12, 180) pela restrição > 20.",
-  "enunciado": "Se dois números naturais positivos, ambos maiores que 20, têm máximo divisor comum igual a 12 e mínimo múltiplo comum igual a 180, então a soma desses dois números é necessariamente igual a 96.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Como o MDC é 12, os dois números são múltiplos de 12 e podem ser escritos como 12x e 12y, onde x e y não têm divisores comuns além de 1. Pela propriedade MMC × MDC = produto, obtém-se 12x × 12y = 180 × 12, simplificando para x × y = 15. Os pares de divisores de 15 são (1, 15), que gera 12 e 180 (descartado porque 12 não supera 20), e (3, 5), que gera 36 e 60, cuja soma é exatamente 96.",
-  "pegadinha": "Quem acha apenas o par óbvio (12, 180) esquece que existem outros pares com o mesmo MMC e MDC e não testa a decomposição de 15 em 3 × 5.",
-  "conhecimento": "Dois números naturais com dado MDC podem ser expressos como múltiplos desse MDC por fatores primos entre si, cujo produto equivale a MMC ÷ MDC.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-01-12",
-  "materia": "rlm",
-  "aula": "rlm-02",
-  "topico": "Máximo divisor comum (MDC)",
-  "subassunto": "Diferença entre itens por caixa e total de caixas sem mistura",
-  "dificuldade": 5,
-  "raciocinio": "Calcular MDC(108, 144, 180) = 36 (itens por caixa) e dividir cada estoque por 36 para achar o total de caixas.",
-  "enunciado": "Um almoxarifado dispõe de 108 cones, 144 bastões luminosos e 180 coletes refletivos, que serão acondicionados em caixas contendo a mesma quantidade de itens, sem misturar tipos diferentes na mesma caixa e sem sobras. Para empregar o menor número possível de caixas, serão necessárias exatamente 36 caixas ao todo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para usar a menor quantidade de caixas sem misturar os tipos de material, cada caixa deve comportar o maior número possível de itens, que é o MDC de 108, 144 e 180. Fatorando simultaneamente, obtém-se MDC = 2² × 3² = 36, mas esse valor representa a quantidade de itens em cada caixa, e não o total de caixas. Dividindo cada estoque por 36, resultam 3 caixas de cones, 4 de bastões e 5 de coletes, somando 12 caixas ao todo.",
-  "pegadinha": "Troca o significado do resultado do MDC (36 itens por caixa) pela quantidade final de caixas (12), erro típico de quem para a conta no MDC.",
-  "conhecimento": "Em divisões de estoques sem mistura de tipos, o MDC indica a capacidade máxima de cada pacote, devendo-se somar os quocientes de cada lote para obter o total de pacotes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-01",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Inversão das operações e da ordem das etapas",
-  "dificuldade": 5,
-  "raciocinio": "No cálculo regressivo, invertem-se tanto as operações quanto a ordem das etapas, da última para a primeira.",
-  "enunciado": "Para resolver um problema sem valor inicial informado e com valor final conhecido por meio do Princípio da Regressão, basta trocar cada operação aritmética descrita pela sua operação inversa e aplicá-las a partir do valor final, preservando a mesma ordem em que as etapas aparecem no enunciado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Aplicar o Princípio da Regressão exige duas inversões simultâneas: trocar cada operação pela sua inversa e percorrer as etapas de trás para frente, da última até a primeira. Se a ordem original for mantida, o resultado costuma sair errado, porque a adição e a multiplicação não se desfazem na mesma sequência em que foram feitas. Por exemplo, multiplicar um número por 2 e somar 4 para obter 10 exige primeiro subtrair 4 e só depois dividir por 2, chegando a 3.",
-  "pegadinha": "Troca a ordem reversa pela ordem direta das etapas, mantendo corretos todos os demais requisitos do método.",
-  "conhecimento": "A reversão desfaz sempre a última operação executada antes das anteriores, combinando operações inversas com ordem inversa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-02",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Operações inversas fundamentais em cadeia",
-  "dificuldade": 5,
-  "raciocinio": "Parta de 11 e desfaça da última para a primeira operação: some 4, multiplique por 6, subtraia 18 e divida por 3.",
-  "enunciado": "Em um exercício de cálculo mental, um candidato partiu de um número inteiro desconhecido, multiplicou-o por 3, adicionou 18 ao resultado, dividiu o total por 6 e, por fim, subtraiu 4, chegando exatamente ao número 11. Nessa situação, o número inicial escolhido é maior que 23 e menor que 26.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Partindo do valor final 11 e invertendo as operações da última para a primeira, primeiro somamos 4 e obtemos 15. Em seguida, multiplicamos 15 por 6, chegando a 90, e subtraímos 18, obtendo 72. Por último, dividimos 72 por 3 e encontramos o número inicial 24, que realmente está entre 23 e 26.",
-  "pegadinha": "Exige inverter corretamente todas as quatro operações básicas na ordem reversa e conferir o resultado em um intervalo estreito.",
-  "conhecimento": "As operações inversas são adição com subtração e multiplicação com divisão, aplicadas sempre do fim para o começo.",
   "origem": "inedita"
  }
 ];

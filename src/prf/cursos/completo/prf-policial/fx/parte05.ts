@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_05: QuestaoCurso[] = [
  {
+  "id": "fx-nivelamento-01-12",
+  "materia": "info",
+  "aula": "info-12",
+  "topico": "Ataques e códigos maliciosos",
+  "subassunto": "Diferença entre sniffer e spoofing",
+  "dificuldade": 5,
+  "raciocinio": "Separar a captura de dados em trânsito na rede (sniffer) do disfarce de identidade de origem (spoofing).",
+  "enunciado": "A técnica conhecida como spoofing refere-se ao uso de um dispositivo ou programa voltado a capturar e armazenar dados que trafegam em uma rede de computadores, permitindo ao atacante coletar senhas e informações sensíveis em conexões sem criptografia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Capturar e guardar dados que circulam em uma rede, especialmente senhas enviadas sem criptografia, é a função de um sniffer, e não de um ataque de spoofing. O spoofing consiste em disfarçar uma comunicação vinda de uma origem desconhecida para fazê-la parecer proveniente de uma fonte confiável, como em falsificações de remetente de e-mail, site, telefone ou endereço IP. A afirmação trocou um conceito pelo outro.",
+  "pegadinha": "Trocar sniffer (captura de tráfego) por spoofing (falsificação de identidade de origem), dois termos técnicos muito parecidos.",
+  "conhecimento": "Sniffer captura dados trafegando na rede; spoofing falsifica a origem de uma comunicação para parecer confiável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-01",
+  "materia": "adm-a",
+  "aula": "adm-a-02",
+  "topico": "Introdução ao Direito Administrativo",
+  "subassunto": "Ramos de direito público e de direito privado",
+  "dificuldade": 5,
+  "raciocinio": "Separar Direito do Trabalho (privado) dos ramos processuais, que integram o direito público.",
+  "enunciado": "Embora o Direito do Trabalho integre o ramo do direito privado, tanto o Processo do Trabalho quanto o Processo Civil pertencem ao ramo do direito público, que se caracteriza pela desigualdade jurídica nas relações em razão da prevalência do interesse coletivo sobre o particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito privado trata de relações entre particulares em posição de igualdade, grupo no qual se incluem o Direito Civil, o Empresarial e o do Trabalho. Já o Processo Civil e o Processo do Trabalho envolvem a atuação da Justiça estatal e pertencem ao direito público. Nesse ramo, há desigualdade jurídica porque o interesse da coletividade prevalece sobre interesses individuais.",
+  "pegadinha": "Induz o candidato a achar que Processo do Trabalho e Processo Civil seguem o ramo privado do Direito do Trabalho e do Direito Civil.",
+  "conhecimento": "Direito Civil, Empresarial e do Trabalho são ramos privados, enquanto Processo Civil, Processo do Trabalho e Direito Administrativo são ramos públicos marcados pela supremacia do interesse coletivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-02",
+  "materia": "adm-a",
+  "aula": "adm-a-02",
+  "topico": "Características do Direito Administrativo",
+  "subassunto": "Jurisdição única, força indicativa da jurisprudência e súmula vinculante",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se decisões reiteradas dos tribunais vinculam automaticamente a Administração sem súmula vinculante.",
+  "enunciado": "No sistema de jurisdição única adotado no País, as decisões reiteradas dos tribunais sobre atos administrativos possuem força vinculante imediata para a Administração Pública, à semelhança do stare decisis, independentemente de aprovação de súmula vinculante pelo Supremo Tribunal Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No sistema nacional de jurisdição única, quem julga as causas contra o Estado é o Poder Judiciário, mas a jurisprudência comum funciona, em regra, como fonte secundária e apenas indicativa. Não vigora aqui o modelo de precedentes obrigatoriamente vinculantes de forma automática para a Administração. Pelo art. 103-A da Constituição Federal, somente a súmula vinculante aprovada pelo Supremo Tribunal Federal vincula obrigatoriamente a Administração Pública direta e indireta.",
+  "pegadinha": "Confunde a adoção da jurisdição única com o modelo de precedentes vinculantes automáticos e dispensa o requisito constitucional da súmula vinculante.",
+  "conhecimento": "No País, a jurisprudência administrativa é, em regra, indicativa, e apenas a súmula vinculante do art. 103-A da Constituição vincula obrigatoriamente a Administração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-03",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Organização Administrativa",
+  "subassunto": "Natureza jurídica das entidades da Administração Indireta",
+  "dificuldade": 5,
+  "raciocinio": "Checar quais entidades da Administração Indireta têm regime público, privado ou dupla possibilidade.",
+  "enunciado": "Na Administração Pública Indireta, enquanto as autarquias e as associações públicas detêm personalidade jurídica de direito público, as empresas públicas, as sociedades de economia mista e os consórcios públicos constituídos sob o regime privado possuem personalidade jurídica de direito privado, podendo as fundações públicas assumir tanto a forma de direito público quanto a de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Administração Indireta reúne entidades com personalidade jurídica própria, divididas entre direito público e direito privado. Conforme o art. 41, IV, do Código Civil, autarquias e associações públicas (consórcios públicos de direito público) são pessoas jurídicas de direito público interno. Já empresas públicas, sociedades de economia mista e consórcios públicos de direito privado têm natureza privada, enquanto as fundações públicas podem ser instituídas sob direito público ou direito privado.",
+  "pegadinha": "Leva a duvidar se associações públicas têm natureza pública e se fundações e consórcios públicos admitem tanto o regime público quanto o privado.",
+  "conhecimento": "Na Administração Indireta, autarquias e associações públicas são de direito público; empresas públicas e sociedades de economia mista são de direito privado; fundações e consórcios públicos podem assumir qualquer das duas naturezas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-04",
+  "materia": "adm-a",
+  "aula": "adm-a-04",
+  "topico": "Administração Indireta",
+  "subassunto": "Criação de entidades e instituição de subsidiárias",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir criação direta por lei (autarquia) de autorização legal seguida de registro (estatais).",
+  "enunciado": "Conforme a Constituição Federal, a lei específica que dispõe sobre empresa pública ou sociedade de economia mista já constitui diretamente a entidade, dispensando registro posterior pelo Poder Executivo, mas a criação de suas subsidiárias e a participação em empresa privada dependem de autorização legislativa em cada caso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 37, XIX, da Constituição Federal, somente a autarquia é criada diretamente por lei específica, de modo que a própria lei já faz a entidade existir. Para empresa pública, sociedade de economia mista e fundação de direito privado, a lei específica apenas autoriza a instituição, cabendo ao Poder Executivo promover o registro nos órgãos competentes. A parte final está conforme o art. 37, XX, da Constituição, mas o erro na primeira parte torna o item inválido.",
+  "pegadinha": "Estende às empresas públicas e sociedades de economia mista a criação direta por lei, própria das autarquias, escondendo o erro antes de uma segunda parte literal do art. 37, XX, da Constituição.",
+  "conhecimento": "Pelo art. 37, XIX e XX, da Constituição, lei específica cria autarquia e autoriza a instituição de empresa pública, sociedade de economia mista e fundação, dependendo de autorização legislativa a criação de subsidiárias e a participação em empresa privada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-05",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Organização e Controle da Administração",
+  "subassunto": "Princípios fundamentais do Decreto-Lei n.º 200/1967",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os cinco princípios do art. 6º do Decreto-Lei nº 200/1967 e sua extensão por simetria.",
+  "enunciado": "Nos termos do Decreto-Lei n.º 200/1967, o planejamento, a coordenação, a descentralização, a delegação de competência e o controle configuram princípios fundamentais que regem as atividades da Administração Federal, sendo esse último aplicável também aos demais entes federados por força do princípio da simetria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 6º do Decreto-Lei n.º 200/1967 lista expressamente cinco princípios fundamentais que orientam as atividades da Administração Federal: planejamento, coordenação, descentralização, delegação de competência e controle. Embora o texto legal mencione a esfera federal, a obrigação de controle estende-se também aos Estados, ao ente distrital e aos Municípios pelo princípio da simetria. Assim, todas as partes da afirmação estão em conformidade com a norma e com a organização administrativa.",
+  "pegadinha": "Mistura a lista pouco memorizada do Decreto-Lei n.º 200/1967 com a regra de simetria para testar se o candidato confunde com o rol do art. 37 da Constituição ou restringe o controle à esfera federal.",
+  "conhecimento": "O art. 6º do Decreto-Lei n.º 200/1967 fixa como princípios fundamentais planejamento, coordenação, descentralização, delegação de competência e controle, com alcance aos demais entes por simetria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-06",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Princípios da Administração Pública",
+  "subassunto": "Supremacia do interesse público: base normativa e limites",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a supremacia está expressa no art. 37 da Constituição e se vale para estatais no mercado.",
+  "enunciado": "Previsto expressamente no caput do art. 37 da Constituição Federal, o princípio da supremacia do interesse público orienta todas as relações jurídicas firmadas pelo Estado, inclusive quando empresas públicas e sociedades de economia mista atuam no mercado explorando atividade econômica sob o regime de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A supremacia do interesse público é um princípio implícito na Constituição Federal, não figurando na lista expressa do caput do art. 37, embora o interesse público apareça expressamente no art. 2º, caput, da Lei n.º 9.784/1999. Além disso, esse princípio aparece nos atos de império, quando o Estado impõe sua autoridade, mas não incide nos atos de mera gestão nem quando empresas públicas e sociedades de economia mista exploram atividade econômica no mercado sob regras de direito privado.",
+  "pegadinha": "Afirma que a supremacia está escrita no art. 37, caput, da Constituição e a generaliza para estatais que atuam no mercado sob regime privado.",
+  "conhecimento": "A supremacia do interesse público é princípio implícito na Constituição, previsto no art. 2º da Lei n.º 9.784/1999, e não se aplica às estatais exploradoras de atividade econômica nem aos atos de gestão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-07",
+  "materia": "adm-a",
+  "aula": "adm-a-01",
+  "topico": "Princípios Expressos da Administração Pública",
+  "subassunto": "Abrangência do art. 37, caput, da Constituição e eficiência",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se os princípios do art. 37 valem só para o Poder Executivo ou para todos os Poderes na função administrativa.",
+  "enunciado": "Os princípios expressos no caput do art. 37 da Constituição Federal — entre eles a eficiência, inserida pela Emenda Constitucional n.º 19/1998 — vinculam apenas os órgãos do Poder Executivo no exercício da função administrativa, não se estendendo às atividades administrativas atípicas do Poder Legislativo e do Poder Judiciário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A eficiência realmente foi acrescentada ao texto constitucional pela Emenda Constitucional n.º 19/1998, formando o conjunto de legalidade, impessoalidade, moralidade, publicidade e eficiência. Contudo, o caput do art. 37 da Constituição Federal determina que esses princípios regem a Administração Pública direta e indireta de qualquer dos Poderes da União, dos Estados, do ente distrital e dos Municípios. Portanto, o Legislativo e o Judiciário também devem segui-los sempre que exercem função administrativa.",
+  "pegadinha": "Usa um dado verdadeiro sobre a Emenda Constitucional n.º 19/1998 para distrair da restrição falsa com a palavra “apenas” ao Poder Executivo.",
+  "conhecimento": "Os princípios do art. 37, caput, da Constituição, incluindo a eficiência trazida pela Emenda Constitucional n.º 19/1998, obrigam todos os Poderes quando praticam atividades administrativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-08",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Poderes e Deveres Administrativos",
+  "subassunto": "Omissão administrativa, direito de petição e reserva do possível",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os meios de combater a omissão do agente e a limitação pela reserva do possível.",
+  "enunciado": "Diante da omissão de agente público no exercício de seu poder-dever, o administrado pode exigir atuação tanto na esfera administrativa, mediante o direito de petição assegurado constitucionalmente, quanto na via judicial, embora nem toda omissão estatal seja passível de imposição judicial quando invocada a reserva do possível, a ser ponderada com princípios como dignidade, razoabilidade e proporcionalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como o poder administrativo é um dever de agir obrigatório, o particular não fica refém da inércia do agente público. Ele pode cobrar providências na própria Administração, usando o direito de petição previsto no art. 5º, XXXIV, “a”, da Constituição Federal, ou buscar o Poder Judiciário por ações como mandado de segurança, obrigação de fazer ou ação civil pública. Ainda assim, quando há limitação real de recursos financeiros, o Estado pode invocar a reserva do possível, que o juiz pondera com a dignidade, a razoabilidade e a proporcionalidade.",
+  "pegadinha": "A ressalva final sobre a reserva do possível pode parecer contradizer a obrigatoriedade do dever de agir, levando o candidato a marcar errado.",
+  "conhecimento": "A omissão no poder-dever pode ser combatida pelo direito de petição (art. 5º, XXXIV, “a”, da Constituição) e pela via judicial, observada a ponderação da reserva do possível com dignidade, razoabilidade e proporcionalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-09",
+  "materia": "adm-a",
+  "aula": "adm-a-05",
+  "topico": "Deveres Administrativos",
+  "subassunto": "Dever de probidade, sanções do art. 37, § 4º, e ação popular",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a Constituição fala em suspensão ou cassação de direitos políticos e se exclui a ação popular.",
+  "enunciado": "Nos termos da Constituição Federal, a prática de ato de improbidade administrativa importa a cassação definitiva dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, sem prejuízo da ação penal cabível, e impede o ajuizamento paralelo de ação popular por cidadão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 37, § 4º, da Constituição Federal prevê quatro consequências para o ato de improbidade: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal. Não existe cassação definitiva de direitos políticos, mas sim suspensão temporária na forma da lei. Além disso, a ação de improbidade não impede que qualquer cidadão proponha ação popular para defender a honestidade na gestão pública.",
+  "pegadinha": "Troca “suspensão” por “cassação definitiva” dos direitos políticos e afirma falsamente que a ação de improbidade bloqueia a ação popular.",
+  "conhecimento": "Pelo art. 37, § 4º, da Constituição, a improbidade gera suspensão dos direitos políticos, perda da função pública, indisponibilidade de bens e ressarcimento ao erário, sem impedir a ação penal nem a ação popular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-10",
+  "materia": "adm-a",
+  "aula": "adm-a-06",
+  "topico": "Atos Administrativos",
+  "subassunto": "Elementos do ato administrativo na Lei da Ação Popular",
+  "dificuldade": 5,
+  "raciocinio": "Separar com precisão os conceitos de motivo (justificativa) e objeto (efeito jurídico imediato).",
+  "enunciado": "Quanto aos requisitos de validade dos atos administrativos refletidos na Lei da Ação Popular, o motivo corresponde às razões de fato e de direito que justificam a prática do ato e viabilizam o exame de sua legalidade, enquanto o objeto equivale ao efeito jurídico imediato produzido pelo ato, que deve ser lícito, possível, certo e determinado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º da Lei n.º 4.717/1965 (Lei da Ação Popular) reflete os cinco elementos do ato administrativo: competência, forma, finalidade, motivo e objeto. O motivo é a justificativa concreta que explica por que o ato foi praticado, permitindo conferir se ele respeita a lei. Já o objeto é o próprio conteúdo do ato — aquilo que ele cria, altera ou extingue — e precisa ser lícito, possível, certo e determinado para ser válido.",
+  "pegadinha": "Testa se o candidato confunde motivo com finalidade ou inverte os conceitos de motivo e objeto, dois elementos frequentemente trocados em provas.",
+  "conhecimento": "Nos termos do art. 2º da Lei n.º 4.717/1965, motivo é a justificativa que fundamenta o ato e objeto é o seu conteúdo jurídico, que deve ser lícito, possível, certo e determinado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-11",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle da Administração Pública",
+  "subassunto": "Momento e origem do controle administrativo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a verificação feita antes da edição do ato é controle prévio ou concomitante.",
+  "enunciado": "Quanto ao momento e à origem do controle administrativo, a análise jurídica realizada antes da publicação de um edital para evitar ilegalidades caracteriza controle concomitante, ao passo que a denúncia de irregularidade encaminhada por cidadão a um Tribunal de Contas configura exercício de controle popular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A classificação quanto ao momento divide o controle em prévio, concomitante e posterior. Quando a verificação ocorre antes de o ato ser publicado ou concluído, como na análise jurídica anterior a um edital, trata-se de controle prévio, e não concomitante — este acontece durante a execução da atividade, como no acompanhamento de um contrato ou serviço em curso. A parte final sobre a denúncia de cidadão ao Tribunal de Contas como controle popular está correta, mas o erro na primeira parte invalida o item.",
+  "pegadinha": "Troca controle prévio por controle concomitante na primeira metade e mantém uma segunda metade verdadeira sobre controle popular para confundir o julgamento.",
+  "conhecimento": "Controle anterior à prática do ato é prévio, controle durante a execução é concomitante, controle após a conclusão é posterior, e a denúncia do cidadão ao Tribunal de Contas é exemplo de controle popular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-02-12",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle da Administração Pública",
+  "subassunto": "Acesso ao Judiciário e controle judicial de mérito na função atípica",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o Judiciário pode revogar seus próprios atos administrativos, mesmo sem poder rever o mérito de outro Poder.",
+  "enunciado": "Em regra, no ordenamento nacional, não se exige o esgotamento prévio da via administrativa para recorrer ao Poder Judiciário contra ato ilegal, e, embora o Judiciário não possa apreciar o mérito de atos administrativos praticados por outro Poder, pode revogar seus próprios atos por conveniência e oportunidade quando atua em função atípica administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo princípio do acesso à Justiça (art. 5º, XXXV, da Constituição Federal), o particular em regra não precisa esgotar todos os recursos administrativos antes de acionar o Poder Judiciário contra um ato ilegal. No controle externo sobre atos de outros Poderes, o juiz analisa apenas a legalidade e não pode substituir escolhas de mérito. Contudo, quando o próprio Judiciário administra seus bens, servidores ou contratos em função atípica administrativa, ele pode revogar seus próprios atos por conveniência e oportunidade.",
+  "pegadinha": "Muitos candidatos memorizam que “o Judiciário nunca revoga atos administrativos” e esquecem que ele pode revogar os seus próprios atos quando atua como administrador.",
+  "conhecimento": "Em regra, não se exige esgotamento da via administrativa para ir ao Judiciário, que só pode fazer controle de mérito para revogar seus próprios atos no exercício da função atípica administrativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Sistemas no processo penal",
+  "subassunto": "Sistema acusatório na CF/88 versus sistema misto",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar qual sistema processual a Constituição de 1988 adotou segundo o entendimento majoritário a partir do art. 129, I.",
+  "enunciado": "Ao atribuir ao Ministério Público a função privativa de promover a ação penal pública, a Constituição Federal de 1988 consagrou, segundo entendimento majoritário, o sistema processual misto, caracterizado por uma fase inicial conduzida pelo juiz sem contraditório seguida de uma etapa acusatória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo entendimento majoritário, a Constituição Federal de 1988 adotou o sistema acusatório, e não o sistema misto. O art. 129, inciso I, da Constituição atribui privativamente ao Ministério Público a função de promover a ação penal pública, o que separa quem acusa de quem julga. Já o sistema misto combina uma primeira fase inquisitorial, conduzida pelo magistrado sem contraditório, com uma segunda fase acusatória.",
+  "pegadinha": "Descrever corretamente o art. 129, I, da Constituição e o conceito de sistema misto para disfarçar a troca do sistema acusatório pelo misto.",
+  "conhecimento": "O art. 129, I, da Constituição Federal fundamenta a adoção majoritária do sistema acusatório ao separar a função de acusar da função de julgar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-02",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio do juiz natural",
+  "subassunto": "Vedação a tribunais de exceção e autoridade competente",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se os dois desdobramentos constitucionais do juiz natural e sua relação com a imparcialidade estão corretos.",
+  "enunciado": "A garantia constitucional do juiz natural abrange tanto a proibição de criação de juízos ou tribunais de exceção quanto o direito de ser processado e sentenciado apenas pela autoridade competente previamente definida em lei, reforçando a imparcialidade ao impedir a escolha do julgador após o delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O princípio do juiz natural está previsto em dois incisos do art. 5º da Constituição Federal: o inciso XXXVII proíbe juízo ou tribunal de exceção e o inciso LIII garante que ninguém será processado nem sentenciado senão pela autoridade competente. As regras sobre qual juiz julgará cada caso precisam existir em lei antes de o crime acontecer. Isso protege a imparcialidade, pois evita a designação posterior de um julgador para favorecer ou prejudicar alguém.",
+  "pegadinha": "Fazer o candidato duvidar se a garantia alcança tanto o processamento quanto a sentença ou se ela se vincula diretamente à imparcialidade.",
+  "conhecimento": "O juiz natural une a vedação a tribunais de exceção (art. 5º, XXXVII) e a exigência de autoridade competente predeterminada em lei (art. 5º, LIII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-03",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio do contraditório",
+  "subassunto": "Ciência bilateral e faculdade de reação",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o contraditório exige apenas a possibilidade de reação ou se obriga a parte a se manifestar.",
+  "enunciado": "Assegurado constitucionalmente aos litigantes em processo judicial ou administrativo e aos acusados em geral, o princípio do contraditório exige a ciência bilateral dos atos e a obrigatoriedade de reação da parte intimada, de modo que a escolha voluntária de não se manifestar configura violação a essa garantia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, inciso LV, da Constituição Federal garante o contraditório em processos judiciais e administrativos, combinando o direito de saber dos atos do processo com a possibilidade de reagir a eles. A palavra-chave é possibilidade, e não obrigação de resposta. Se a parte foi devidamente informada e decidiu não se manifestar por vontade própria, o contraditório foi respeitado.",
+  "pegadinha": "Trocar a possibilidade de reação pela obrigatoriedade de reagir, fazendo parecer que a inércia voluntária da parte viola o contraditório.",
+  "conhecimento": "O contraditório (art. 5º, LV, da Constituição Federal) consiste em informação somada à possibilidade, e não obrigação, de reação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-04",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio da ampla defesa",
+  "subassunto": "Defensor obrigatório, postulação pessoal e tempo adequado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o réu foragido precisa de defensor, se pode recorrer ou pedir revisão criminal pessoalmente e se exige tempo adequado.",
+  "enunciado": "Em razão do princípio da ampla defesa, nenhum acusado, ainda que ausente ou foragido, pode ser processado ou julgado sem defensor, assegurando-se também ao próprio réu a faculdade de interpor recurso ou requerer revisão criminal pessoalmente, além da concessão de tempo e meios adequados para preparar sua defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ampla defesa prevista no art. 5º, inciso LV, da Constituição Federal é reforçada pelo art. 261 do Código de Processo Penal, segundo o qual nenhum acusado, mesmo ausente ou foragido, será processado ou julgado sem defensor. Essa garantia também inclui o direito de o próprio réu atuar diretamente para recorrer (art. 577 do Código de Processo Penal) e pedir revisão criminal (art. 623 do mesmo código). Além disso, o art. 8º, item 2, alínea “c”, da Convenção Americana sobre Direitos Humanos assegura ao acusado tempo e meios adequados para preparar sua defesa.",
+  "pegadinha": "Levar o candidato a achar que somente o advogado pode recorrer ou pedir revisão criminal, ou que o réu foragido perde o direito a defensor.",
+  "conhecimento": "A ampla defesa torna obrigatória a atuação de defensor (art. 261 do CPP), admite postulação pessoal em recurso e revisão criminal (arts. 577 e 623 do CPP) e exige tempo adequado de preparo (art. 8º, 2, “c”, da CADH).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-05",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Princípio da presunção de inocência",
+  "subassunto": "Trânsito em julgado, ADCs 43 e 44 e regra probatória",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o que o Supremo Tribunal Federal decidiu em 2019 nas ADCs 43 e 44 sobre execução da pena após a segunda instância.",
+  "enunciado": "Conforme o entendimento firmado pelo Supremo Tribunal Federal no julgamento das ADCs 43 e 44, a confirmação de sentença penal condenatória em segunda instância autoriza o início automático da execução provisória da pena, sem prejuízo de que o ônus de provar a culpa continue pertencendo à acusação durante o processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 5º, inciso LVII, da Constituição Federal, ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. No julgamento das ADCs 43 e 44 em 2019, o Supremo Tribunal Federal superou a posição anterior de 2016 e reafirmou que o cumprimento da pena somente pode começar depois do trânsito em julgado, afastando a execução automática após a segunda instância. Embora a acusação de fato carregue o dever de provar a culpa do réu (regra probatória), iniciar a pena antes do trânsito em julgado contraria essa decisão e a regra de tratamento da presunção de inocência.",
+  "pegadinha": "Trocar a decisão de 2019 nas ADCs 43 e 44 pelo entendimento superado de 2016 (HC 126.292), misturando o erro com a regra probatória correta no final.",
+  "conhecimento": "Pelo art. 5º, LVII, da Constituição e pelas ADCs 43 e 44 do STF, o cumprimento da pena exige trânsito em julgado, cabendo à acusação o ônus de provar a culpa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-06",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio do juiz independente e imparcial",
+  "subassunto": "Independência externa e interna e garantias do art. 95 da CF",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a imparcialidade é implícita na Constituição e se a independência judicial alcança pressões externas e internas.",
+  "enunciado": "Embora a imparcialidade do magistrado não conste de modo expresso na Constituição Federal, ela é condição essencial da atividade jurisdicional, enquanto a independência judicial — que impede interferências de outros Poderes e de órgãos do próprio Judiciário — é protegida por vitaliciedade, inamovibilidade e irredutibilidade de subsídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição Federal não traz um dispositivo declarando expressamente a imparcialidade do juiz, mas ela decorre da própria natureza da função de julgar, impedindo o magistrado de tomar partido na causa. Já a independência significa que o juiz se submete apenas à lei e à Constituição, livre de pressões de outros Poderes (independência externa) e de outros órgãos do próprio Judiciário (independência interna). Para assegurar essa autonomia, o art. 95 da Constituição garante aos juízes vitaliciedade, inamovibilidade e irredutibilidade de subsídio.",
+  "pegadinha": "Induzir o candidato ao erro com a afirmação de que a imparcialidade não está escrita de modo expresso na Constituição e que a independência também vale dentro do próprio Judiciário.",
+  "conhecimento": "A imparcialidade é princípio implícito essencial à jurisdição, e a independência judicial (externa e interna) é assegurada pelas garantias do art. 95 da Constituição Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-07",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Motivação das decisões judiciais e publicidade",
+  "subassunto": "Art. 93, IX, da CF e limites do segredo de justiça",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição constitucional exigida no art. 93, IX, para restringir a publicidade de atos judiciais.",
+  "enunciado": "Conforme o texto constitucional, todas as decisões judiciais devem ser fundamentadas, sob pena de nulidade, podendo a lei restringir a presença em determinados atos somente aos advogados, ainda que a preservação do direito à intimidade do interessado no sigilo prejudique o interesse público à informação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 93, inciso IX, da Constituição Federal realmente exige que todas as decisões judiciais sejam fundamentadas, sob pena de nulidade, e permite que a lei limite a presença em certos atos às partes e seus advogados, ou apenas aos advogados. Contudo, essa restrição de publicidade para proteger a intimidade só é admitida quando não prejudicar o interesse público à informação. O erro está em afirmar que o sigilo prevalece mesmo quando prejudica esse interesse público.",
+  "pegadinha": "Reproduzir quase toda a letra do art. 93, IX, da Constituição e inverter apenas a ressalva final sobre o interesse público à informação.",
+  "conhecimento": "Pelo art. 93, IX, da Constituição Federal, decisões sem fundamentação são nulas e o sigilo para preservar a intimidade não pode prejudicar o interesse público à informação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio do duplo grau de jurisdição",
+  "subassunto": "Reexame de fato e de direito e vedação à supressão de instância",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a análise inédita pelo tribunal, fora de competência originária, viola o duplo grau e se o reexame abrange fatos e direito.",
+  "enunciado": "Em processo que não se enquadra em sua competência originária, um tribunal não pode apreciar pela primeira vez matéria que não foi objeto de decisão no primeiro grau, sob pena de supressão de instância e ofensa ao duplo grau de jurisdição, garantia que assegura o reexame tanto de questões de fato quanto de direito por órgão distinto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O princípio do duplo grau de jurisdição permite que as partes peçam a revisão de uma decisão a outro órgão judicial, normalmente superior, abrangendo tanto os fatos e provas quanto as regras de direito. Por consequência, salvo quando o processo já começa diretamente no tribunal por competência originária, esse tribunal só pode julgar assuntos já examinados pelo juiz de primeiro grau. Pular essa etapa configura supressão de instância e fere o duplo grau de jurisdição.",
+  "pegadinha": "Fazer o candidato confundir o duplo grau com recursos restritos a matéria de direito ou ignorar que a proibição de supressão de instância integra esse princípio.",
+  "conhecimento": "O duplo grau de jurisdição garante o reexame amplo de fatos e direito por órgão distinto e proíbe a supressão de instância fora da competência originária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-09",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio da duração razoável do processo",
+  "subassunto": "EC 45/2004, âmbito de incidência e doutrina do não prazo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o ordenamento jurídico fixa um prazo legal único para a duração razoável do processo ou se adota a doutrina do não prazo.",
+  "enunciado": "Incluído na Constituição Federal pela Emenda Constitucional nº 45/2004 com aplicação nos âmbitos judicial e administrativo, o princípio da razoável duração do processo estabelece no ordenamento jurídico nacional um prazo legal único e taxativo para o término da ação penal, cujo excesso impõe a soltura do réu preso cautelarmente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Emenda Constitucional nº 45/2004 realmente acrescentou o inciso LXXVIII ao art. 5º da Constituição Federal para garantir a razoável duração do processo tanto na esfera judicial quanto na administrativa, podendo a demora excessiva levar à soltura do preso cautelar. Porém, no ordenamento jurídico nacional vigora a chamada “doutrina do não prazo”. Isso significa que a lei não fixa um período único e rígido para definir quanto tempo um processo pode durar, avaliando-se a razoabilidade em cada caso.",
+  "pegadinha": "Acertar a Emenda Constitucional nº 45/2004, a aplicação administrativa e o efeito sobre a prisão cautelar, mas contrariar a doutrina do não prazo no miolo da frase.",
+  "conhecimento": "Pelo art. 5º, LXXVIII, da Constituição Federal, vigora a doutrina do não prazo, sem período legal fixo único para definir a duração razoável do processo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio do devido processo legal",
+  "subassunto": "Aspecto processual versus aspecto material",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se os conceitos de devido processo legal processual e devido processo legal material estão corretos ou invertidos.",
+  "enunciado": "Previsto no art. 5º, inciso LIV, da Constituição Federal, o devido processo legal desdobra-se em dois aspectos: o material, que garante o respeito a todas as etapas procedimentais previstas em lei e às demais garantias constitucionais do processo, e o processual, que exige que as leis e as decisões judiciais sejam razoáveis e proporcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, inciso LIV, da Constituição Federal prevê que ninguém será privado da liberdade ou de seus bens sem o devido processo legal, com duas dimensões que foram invertidas na afirmação. O aspecto processual assegura que o processo siga todas as etapas da lei e respeite todas as garantias constitucionais. Já o aspecto material, também chamado de substantivo, determina que o conteúdo das leis e das decisões judiciais seja razoável e proporcional.",
+  "pegadinha": "Apresentar definições corretas e o inciso constitucional exato, mas inverter os rótulos dos aspectos material e processual do devido processo legal.",
+  "conhecimento": "No devido processo legal (art. 5º, LIV, da Constituição), o aspecto processual exige o rito e as garantias legais, enquanto o material exige leis e decisões razoáveis e proporcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípio da proporcionalidade",
+  "subassunto": "Colisão de princípios e subprincípio da necessidade",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar se a colisão de princípios resolve-se sem revogação e se a descrição apresentada corresponde exatamente ao subprincípio da necessidade.",
+  "enunciado": "Diante da colisão entre princípios constitucionais em um caso concreto, não há revogação de um princípio pelo outro, mas sobreposição definida pelo sopesamento da proporcionalidade, no qual o subprincípio da necessidade impõe a escolha da medida menos invasiva ao cidadão entre os meios igualmente adequados para alcançar o fim pretendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando dois princípios constitucionais entram em conflito num caso concreto, nenhum deles é eliminado ou revogado do ordenamento; aplica-se o princípio da proporcionalidade para sopesar qual deve prevalecer naquela situação. Esse princípio divide-se em adequação, necessidade e proporcionalidade em sentido estrito. O subprincípio da necessidade exige justamente optar pelo meio menos invasivo ao cidadão sempre que houver alternativas igualmente eficazes para atingir o mesmo objetivo.",
+  "pegadinha": "Tentar confundir o candidato entre revogação de normas e colisão de princípios, ou entre os conceitos de adequação, necessidade e proporcionalidade em sentido estrito.",
+  "conhecimento": "Na colisão de princípios não há revogação, e o subprincípio da necessidade impõe adotar a medida menos invasiva dentre as igualmente aptas ao fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-03-12",
+  "materia": "proc",
+  "aula": "proc-02",
+  "topico": "Direito ao silêncio e não autoincriminação",
+  "subassunto": "Silêncio parcial e condução coercitiva para interrogatório (ADPF 395)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a jurisprudência admite o silêncio parcial e quais consequências o Supremo Tribunal Federal fixou para a condução coercitiva ao interrogatório.",
+  "enunciado": "O direito ao silêncio, autodefesa exercida por inatividade, admite exercício parcial — podendo o acusado escolher quais perguntas responder — e impede a condução coercitiva de investigado ou réu para interrogatório, sob pena de ilicitude das provas obtidas e responsabilidade disciplinar, civil e penal do agente ou autoridade, sem prejuízo da responsabilidade civil do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, inciso LXIII, da Constituição Federal assegura o direito de permanecer calado, que funciona como autodefesa passiva contra a autoincriminação. A jurisprudência reconhece o silêncio parcial, ou seja, o acusado pode responder às perguntas que desejar e calar-se quanto às demais. Além disso, na ADPF 395, o Supremo Tribunal Federal declarou não recepcionada a expressão “para o interrogatório” do art. 260 do Código de Processo Penal, proibindo a condução coercitiva de investigados ou réus para interrogatório sob pena de ilicitude das provas, responsabilidade disciplinar, civil e penal do agente ou autoridade e eventual responsabilidade civil do Estado.",
+  "pegadinha": "Levar o candidato a pensar que o réu não pode escolher quais perguntas responder ou que a condução coercitiva para interrogatório gera apenas nulidade sem repercussão disciplinar, civil e penal.",
+  "conhecimento": "O direito ao silêncio (art. 5º, LXIII, da CF) admite exercício parcial e veda a condução coercitiva para interrogatório (ADPF 395 do STF, art. 260 do CPP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-01",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Hierarquia das normas",
+  "subassunto": "Supremacia constitucional, emendas e tratados de direitos humanos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o patamar atribuído à Constituição, às emendas e aos tratados de direitos humanos sem rito qualificado coincide com o art. 5º, § 3º, da CF.",
+  "enunciado": "Pelo princípio da supremacia constitucional, toda norma contrária à Constituição Federal é inválida; nesse ordenamento, as emendas produzidas pelo poder reformador têm status constitucional, enquanto os tratados sobre direitos humanos não aprovados em dois turnos, nas duas Casas, por três quintos dos votos possuem status supralegal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição Federal ocupa o topo do ordenamento jurídico e serve de base de validade para todas as demais normas, tornando inválida qualquer regra que a contrarie. As emendas constitucionais, fruto do poder reformador, ingressam com força constitucional, assim como os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, da Constituição Federal (dois turnos, nas duas Casas do Congresso Nacional, por três quintos dos votos). Já os tratados de direitos humanos aprovados fora desse rito especial entram com status supralegal, ficando abaixo da Constituição e acima das demais leis.",
+  "pegadinha": "Mistura três degraus distintos da pirâmide normativa para induzir o candidato a confundir o status supralegal com o status de lei ordinária.",
+  "conhecimento": "Tratados de direitos humanos aprovados pelo rito das emendas têm status constitucional (art. 5º, § 3º, da CF); os demais sobre direitos humanos têm status supralegal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-02",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Hierarquia das normas",
+  "subassunto": "Quórum de aprovação das espécies normativas",
+  "dificuldade": 5,
+  "raciocinio": "Separar a única espécie legal que exige maioria absoluta (lei complementar) das demais que se contentam com maioria simples.",
+  "enunciado": "No processo legislativo constitucional, leis complementares, medidas provisórias e resoluções dependem, para aprovação, de quórum de maioria absoluta dos membros da respectiva Casa legislativa, ficando o quórum de maioria simples restrito às leis ordinárias e aos decretos legislativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas a lei complementar exige quórum de maioria absoluta para ser aprovada, conforme o art. 69 da Constituição Federal, além de tratar somente de matérias indicadas expressamente no texto constitucional. Já as leis ordinárias, as medidas provisórias, os decretos legislativos e as resoluções seguem a regra geral do art. 47 da Constituição Federal, que exige maioria simples, isto é, maioria dos votos entre os presentes, desde que presente a maioria absoluta dos membros da Casa.",
+  "pegadinha": "Agrupa medidas provisórias e resoluções junto às leis complementares para exigir indevidamente o quórum de maioria absoluta.",
+  "conhecimento": "Lei complementar exige maioria absoluta (art. 69 da CF); lei ordinária, medida provisória, decreto legislativo e resolução exigem maioria simples (art. 47 da CF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-03",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Hierarquia das normas",
+  "subassunto": "Espécies normativas do Executivo e do Legislativo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem edita medidas provisórias, leis delegadas, decretos legislativos e resoluções e quais pressupostos a Constituição exige.",
+  "enunciado": "No exercício anômalo de função legislativa, o chefe do Poder Executivo pode editar medidas provisórias, em caso de relevância e urgência, submetendo-as de imediato ao Congresso Nacional, bem como elaborar leis delegadas, enquanto decretos legislativos e resoluções veiculam matérias de competência própria do Poder Legislativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, legislar é função típica do Poder Legislativo, mas o chefe do Poder Executivo exerce essa função de forma anômala ao editar medidas provisórias e elaborar leis delegadas. Conforme o art. 62 da Constituição Federal, a medida provisória exige relevância e urgência e deve ser submetida de imediato ao Congresso Nacional, enquanto a lei delegada é elaborada pelo Presidente mediante delegação parlamentar (art. 68). Por sua vez, decretos legislativos e resoluções (art. 59, VI e VII) destinam-se a assuntos que cabem apenas ao Poder Legislativo, sem participação dos demais Poderes.",
+  "pegadinha": "O uso da expressão exercício anômalo leva o candidato a achar que a atuação legislativa do Executivo seria irregular ou inconstitucional.",
+  "conhecimento": "Medidas provisórias (art. 62) e leis delegadas (art. 68) são atos legislativos atípicos do Executivo; decretos legislativos e resoluções tratam de matérias próprias do Legislativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-04",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Hierarquia das normas",
+  "subassunto": "Decreto legislativo versus normas infralegais",
+  "dificuldade": 5,
+  "raciocinio": "Não confundir decreto legislativo (norma primária do Legislativo) com decreto regulamentar ou ato administrativo infralegal.",
+  "enunciado": "Na hierarquia normativa do ordenamento jurídico, os decretos legislativos, os regulamentos e as portarias situam-se no patamar das normas infralegais, uma vez que consistem em atos administrativos voltados ao detalhamento e à fiel execução das leis ordinárias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Regulamentos, portarias e decretos regulamentares do Poder Executivo realmente são normas infralegais, pois atuam como atos administrativos abaixo da lei. Contudo, o decreto legislativo não pertence à base infralegal: trata-se de espécie normativa primária prevista no art. 59, VI, da Constituição Federal, editada pelo Poder Legislativo para disciplinar matérias de sua competência exclusiva.",
+  "pegadinha": "Explora a semelhança de nomes entre decreto regulamentar (infralegal) e decreto legislativo (norma primária do art. 59, VI, da CF).",
+  "conhecimento": "Decreto legislativo é espécie normativa primária do Poder Legislativo; apenas decretos regulamentares, regulamentos e portarias são normas infralegais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-05",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Estrutura formal da legislação",
+  "subassunto": "Entidade de origem, ementa, organização temática e sanção",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a função exata de cada elemento estrutural da lei: origem geográfica, resumo na ementa, agrupamento temático e assinatura.",
+  "enunciado": "Na estrutura formal de uma lei ordinária, a entidade de origem delimita o âmbito geográfico de incidência da norma, a ementa apresenta resumo conciso da matéria regulada, a divisão em títulos, capítulos e seções organiza tematicamente diplomas mais extensos, e a assinatura do chefe do Poder Executivo ao final formaliza a sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Identificar se uma lei é federal, estadual, distrital ou municipal define em qual território ela se aplica. A ementa sintetiza de maneira breve o tema principal da norma, conforme o art. 5º da Lei Complementar nº 95/1998, e leis extensas costumam agrupar o conteúdo tematicamente em títulos, capítulos e seções numerados em algarismos romanos. Ao término dos dispositivos, a assinatura do chefe do Poder Executivo (Presidente, Governador ou Prefeito) expressa a sanção da lei.",
+  "pegadinha": "Reúne quatro elementos formais distintos na mesma frase para testar se o aluno confunde ementa com preâmbulo ou assinatura com promulgação legislativa.",
+  "conhecimento": "A entidade de origem indica o alcance territorial, a ementa resume o objeto da lei (art. 5º da LC nº 95/1998) e a assinatura final do chefe do Executivo equivale à sanção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-06",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Estrutura formal da legislação",
+  "subassunto": "Caput, parágrafos, incisos e alíneas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a ordem de desdobramento entre incisos e alíneas e se os incisos são sempre taxativos.",
+  "enunciado": "Na articulação interna de um diploma legal, o caput representa a parte principal do artigo e orienta a interpretação de suas subdivisões; havendo apenas um parágrafo, utiliza-se a designação parágrafo único, enquanto os incisos, grafados em algarismos romanos, subdividem diretamente as alíneas e formam sempre rol exaustivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora o caput seja realmente a cabeça do artigo e a existência de um só parágrafo receba o nome de parágrafo único, a relação entre incisos e alíneas foi invertida. Conforme o art. 10, III e IV, da Lei Complementar nº 95/1998, os incisos (em algarismos romanos) desdobram artigos ou parágrafos, e são as alíneas (em letras minúsculas) que subdividem os incisos. Além disso, os incisos não formam sempre rol exaustivo, pois também podem trazer listas apenas exemplificativas.",
+  "pegadinha": "Mantém corretas as definições iniciais de caput e parágrafo único, mas inverte a hierarquia entre incisos e alíneas e generaliza com a palavra sempre.",
+  "conhecimento": "Incisos (algarismos romanos) desdobram artigos ou parágrafos e podem ser taxativos ou exemplificativos; alíneas (letras minúsculas) subdividem incisos (art. 10 da LC nº 95/1998).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-07",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Princípios fundamentais",
+  "subassunto": "Fundamentos da República versus princípios das relações internacionais",
+  "dificuldade": 5,
+  "raciocinio": "Checar cada item da lista no art. 1º, I a V, da CF e localizar o intruso vindo do art. 4º.",
+  "enunciado": "Conforme o art. 1º da Constituição Federal, o Estado Democrático de Direito, constituído pela união indissolúvel dos Estados, dos Municípios e do ente distrital, elenca expressamente entre seus fundamentos a cidadania, a dignidade da pessoa humana, o pluralismo político e a independência nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os cinco fundamentos da República Federativa previstos no art. 1º, I a V, da Constituição Federal são a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político. A independência nacional não é fundamento do art. 1º, mas sim princípio que rege as relações internacionais, previsto no art. 4º, I, da Constituição Federal.",
+  "pegadinha": "Troca soberania (art. 1º, I) por independência nacional (art. 4º, I), dois conceitos próximos que aparecem em artigos vizinhos.",
+  "conhecimento": "Soberania é fundamento da República (art. 1º, I, da CF); independência nacional é princípio das relações internacionais (art. 4º, I, da CF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-08",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Princípios fundamentais",
+  "subassunto": "Estado Democrático de Direito e fundamentos do art. 1º",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a composição federativa do caput e todos os incisos citados pertencem literalmente ao art. 1º da CF.",
+  "enunciado": "Formada pela união indissolúvel dos Estados, dos Municípios e do ente distrital, a República Federativa constitui-se em Estado Democrático de Direito que reúne, como fundamentos expressos no art. 1º da Constituição Federal, a soberania, os valores sociais do trabalho e da livre iniciativa e o pluralismo político.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O caput do art. 1º da Constituição Federal estabelece que a República Federativa é formada pela união indissolúvel dos Estados, dos Municípios e do ente distrital, constituindo-se em Estado Democrático de Direito. Seus incisos I, IV e V arrolam expressamente, entre os fundamentos, a soberania, os valores sociais do trabalho e da livre iniciativa e o pluralismo político, ao lado da cidadania e da dignidade da pessoa humana.",
+  "pegadinha": "Pode gerar dúvida quanto à inclusão dos Municípios na união indissolúvel e quanto aos valores sociais do trabalho e da livre iniciativa estarem no art. 1º, e não apenas na ordem econômica.",
+  "conhecimento": "O art. 1º da CF afirma a união indissolúvel dos Estados, Municípios e ente distrital e lista cinco fundamentos: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-09",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Princípios fundamentais",
+  "subassunto": "Objetivos fundamentais da República (art. 3º)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os verbos exatos do art. 3º, III, da CF: erradicar vale para pobreza e marginalização; reduzir vale para desigualdades.",
+  "enunciado": "O art. 3º da Constituição Federal prevê como objetivos fundamentais construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar as desigualdades sociais e regionais e promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, III, da Constituição Federal não fala em erradicar as desigualdades sociais e regionais, mas sim em erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Os demais trechos correspondem corretamente aos incisos I, II e IV do mesmo artigo, porém a troca do verbo reduzir por erradicar torna a afirmação incompatível com a literalidade constitucional.",
+  "pegadinha": "Substitui o verbo reduzir por erradicar diante de desigualdades sociais e regionais no meio de uma transcrição quase fiel do art. 3º da CF.",
+  "conhecimento": "Pelo art. 3º, III, da CF, o objetivo é erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-10",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Princípios fundamentais",
+  "subassunto": "Princípios das relações internacionais (art. 4º)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se todos os cinco princípios mencionados constam literalmente nos incisos do art. 4º da CF.",
+  "enunciado": "Nas suas relações internacionais, a República Federativa rege-se pelos princípios expressos no art. 4º da Constituição Federal, entre os quais se incluem a autodeterminação dos povos, a não-intervenção, a igualdade entre os Estados, a cooperação entre os povos para o progresso da humanidade e o repúdio ao terrorismo e ao racismo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Todos os cinco princípios mencionados constam de forma expressa no art. 4º da Constituição Federal, que orienta a atuação internacional do País. Estão previstos nos incisos III (autodeterminação dos povos), IV (não-intervenção), V (igualdade entre os Estados), VIII (repúdio ao terrorismo e ao racismo) e IX (cooperação entre os povos para o progresso da humanidade).",
+  "pegadinha": "Inclui igualdade entre os Estados e repúdio ao racismo para testar se o candidato os confunde com regras internas da Federação ou com o art. 3º, IV.",
+  "conhecimento": "Autodeterminação dos povos, não-intervenção, igualdade entre os Estados, repúdio ao terrorismo e ao racismo e cooperação entre os povos integram o art. 4º da CF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-11",
+  "materia": "con",
+  "aula": "con-01",
+  "topico": "Princípios fundamentais",
+  "subassunto": "Objetivos fundamentais (art. 3º) versus relações internacionais (art. 4º)",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que é meta interna da República (art. 3º) do que é diretriz das relações internacionais (art. 4º).",
+  "enunciado": "A prevalência dos direitos humanos, a defesa da paz e a solução pacífica dos conflitos integram os objetivos fundamentais previstos no art. 3º da Constituição Federal, enquanto a garantia do desenvolvimento nacional figura entre os princípios das relações internacionais dispostos no art. 4º.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A classificação apresentada está invertida em relação ao texto constitucional. A prevalência dos direitos humanos, a defesa da paz e a solução pacífica dos conflitos são princípios que regem as relações internacionais, previstos nos incisos II, VI e VII do art. 4º da Constituição Federal. Por outro lado, garantir o desenvolvimento nacional constitui um dos objetivos fundamentais da República, previsto no art. 3º, II.",
+  "pegadinha": "Usa expressões autênticas da Constituição Federal, mas troca integralmente os conteúdos do art. 3º e do art. 4º.",
+  "conhecimento": "Garantir o desenvolvimento nacional é objetivo fundamental (art. 3º, II); prevalência dos direitos humanos, defesa da paz e solução pacífica dos conflitos são princípios internacionais (art. 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-04-12",
+  "materia": "con",
+  "aula": "con-08",
+  "topico": "Organização político-constitucional",
+  "subassunto": "Forma de Estado, forma de governo e regime democrático",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se cada conceito (federativa, republicana e democrático) está ligado corretamente à sua categoria e característica.",
+  "enunciado": "Na organização constitucional do País, a forma federativa de Estado assegura autonomia política, administrativa, tributária e financeira aos entes federados, a forma republicana de governo envolve representantes eleitos pelo povo por período determinado, e o regime democrático apoia-se na soberania popular e em garantias de participação, transparência e acesso à informação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A estrutura político-constitucional prevista na Constituição Federal combina forma de Estado federativa, forma de governo republicana, sistema de governo presidencialista e regime democrático. Na Federação, os entes federados possuem autonomia política, administrativa, tributária e financeira; na República, os governantes são escolhidos pelo povo para mandatos temporários. Já o regime democrático reconhece que o poder pertence ao povo e assegura direitos, deveres, participação cidadã, transparência e acesso à informação.",
+  "pegadinha": "Junta três categorias parecidas (forma de Estado, forma de governo e regime de governo) para testar se o candidato troca alguma definição entre elas.",
+  "conhecimento": "Estado federativo implica autonomia dos entes; governo republicano implica eletividade e temporariedade; regime democrático implica soberania popular, participação e transparência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-01",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Função do Direito Penal",
+  "subassunto": "Funcionalismo teleológico (moderado) e funcionalismo sistêmico (radical)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir qual vertente do funcionalismo foca na proteção de bens jurídicos (teleológica/moderada) e qual foca na vigência da norma e do sistema (sistêmica/radical).",
+  "enunciado": "Na doutrina penal funcionalista, a vertente sistêmica ou radical sustenta que a finalidade precípua do Direito Penal consiste na tutela de bens jurídicos essenciais à convivência humana, restringindo a intervenção estatal às ofensas relevantes, ao passo que a vertente teleológica ou moderada orienta o ramo penal à preservação da vigência da norma e da estabilidade do próprio sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação inverte os dois modelos de funcionalismo. No funcionalismo teleológico ou moderado, o objetivo central do Direito Penal é proteger bens jurídicos indispensáveis à vida em sociedade, filtrando lesões insignificantes por meio de política criminal. Já no funcionalismo sistêmico ou radical, a função principal é resguardar a força da norma e a própria estabilidade do sistema, porque, quando o Direito Penal atua no caso concreto, o bem jurídico já foi violado.",
+  "pegadinha": "Trocar o objetivo do funcionalismo moderado (bens jurídicos) pelo do funcionalismo radical (império da norma e do sistema).",
+  "conhecimento": "O funcionalismo teleológico (moderado) tutela bens jurídicos essenciais, enquanto o funcionalismo sistêmico (radical) protege o império da norma e o próprio sistema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-02",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Características do Direito Penal",
+  "subassunto": "Caráter sancionador, constitutivo, fragmentário e subsidiário",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o Direito Penal é predominantemente sancionador e apenas excepcionalmente constitutivo, além de fragmentário e subsidiário.",
+  "enunciado": "Embora o Direito Penal possua caráter predominantemente sancionador, por acrescentar sanção penal a bens jurídicos já disciplinados por outros ramos do ordenamento, assume feição excepcionalmente constitutiva quando tutela interesses não regulamentados em outras searas jurídicas, atuando de modo fragmentário e subsidiário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o Direito Penal é sancionador porque não cria os bens jurídicos, mas reforça com pena a proteção de valores já tratados em outras áreas, como o patrimônio e a vida. Excepcionalmente, porém, ele atua de forma constitutiva quando protege deveres que outros ramos não regulam diretamente, como ocorre na omissão de socorro. Além disso, é fragmentário por selecionar apenas os bens mais relevantes e subsidiário por só intervir quando os demais ramos do Direito não bastam.",
+  "pegadinha": "Achar que o Direito Penal é exclusivamente sancionador e nunca pode ter caráter constitutivo.",
+  "conhecimento": "O Direito Penal é predominantemente sancionador e excepcionalmente constitutivo, além de ser fragmentário e subsidiário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-03",
+  "materia": "penal",
+  "aula": "penal-01",
+  "topico": "Direito Penal Objetivo e Subjetivo",
+  "subassunto": "Limites ao jus puniendi e exceção à titularidade estatal exclusiva (art. 57 da Lei nº 6.001/1973)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que o Direito Penal objetivo cria e limita o poder punitivo estatal (temporal, espacial e modal) e que o art. 57 da Lei nº 6.001/1973 prevê exceção para grupos tribais com vedação a penas cruéis, infamantes e de morte.",
+  "enunciado": "As normas do Direito Penal objetivo não apenas instituem o direito estatal de punir, mas também lhe impõem limites de ordem temporal, espacial e modal; ademais, malgrado a regra da titularidade exclusiva do Estado sobre o poder punitivo, a legislação admite a aplicação de sanções penais ou disciplinares por grupos tribais contra seus próprios membros, vedados o caráter cruel ou infamante e, em qualquer caso, a pena de morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Direito Penal objetivo (conjunto de normas) fundamenta o poder de punir do Estado e, ao mesmo tempo, protege o cidadão contra abusos por meio de limites temporais (como a prescrição do art. 107 do CP), espaciais (território nacional, em regra) e modais (direitos fundamentais e dignidade humana). Embora o poder de punir pertença em regra exclusivamente ao Estado, o art. 57 da Lei nº 6.001/1973 tolera que grupos tribais apliquem sanções penais ou disciplinares a seus membros, conforme suas instituições próprias, desde que não sejam cruéis nem infamantes, proibida em qualquer hipótese a pena de morte.",
+  "pegadinha": "Acreditar que o monopólio estatal do direito de punir é absoluto e não comporta a exceção expressa do art. 57 da Lei nº 6.001/1973.",
+  "conhecimento": "O Direito Penal objetivo limita o jus puniendi (temporal, espacial e modalmente) e o art. 57 da Lei nº 6.001/1973 prevê exceção doutrinária ao monopólio estatal de punir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-04",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crime e Contravenção Penal",
+  "subassunto": "Distinção legal, Direito Penal especial, limites e inaplicabilidade da extraterritorialidade",
+  "dificuldade": 5,
+  "raciocinio": "Checar o art. 1º da LICP e os arts. 2º, 10 e 17 da Lei das Contravenções Penais, especialmente se cabe extraterritorialidade em contravenção.",
+  "enunciado": "Nos termos do Decreto-Lei nº 3.914/1941 e do Decreto-Lei nº 3.688/1941, este último integrante do Direito Penal especial, configura contravenção penal a infração a que a lei comina, isoladamente, pena de prisão simples ou de multa, ou ambas alternativa ou cumulativamente, sujeita à ação penal pública incondicionada e ao limite máximo de cinco anos para a prisão simples, admitindo-se, contudo, a extraterritorialidade da lei penal nacional quando praticada no exterior contra interesse da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parte inicial reproduz fielmente a distinção do art. 1º do Decreto-Lei nº 3.914/1941, o enquadramento da Lei das Contravenções Penais na legislação penal especial, a ação penal pública incondicionada (art. 17 do Decreto-Lei nº 3.688/1941) e o teto de cinco anos para a prisão simples (art. 10 do mesmo decreto-lei). Todavia, o art. 2º do Decreto-Lei nº 3.688/1941 estabelece que a lei penal nacional só se aplica à contravenção praticada no território nacional. Portanto, não existe extraterritorialidade para contravenções penais, diferentemente do que ocorre com os crimes no art. 7º do Código Penal.",
+  "pegadinha": "Estender a regra da extraterritorialidade dos crimes contra a União (art. 7º do CP) para as contravenções penais, violando o art. 2º da LCP.",
+  "conhecimento": "A lei penal nacional não admite extraterritorialidade em contravenções penais, aplicando-se somente às praticadas no território nacional (art. 2º do Decreto-Lei nº 3.688/1941).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-05",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Sujeitos do Crime",
+  "subassunto": "Pessoa jurídica como sujeito ativo e condição jurídica do homem morto e de animais",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a responsabilidade penal da pessoa jurídica (art. 3º da Lei nº 9.605/1998) e lembrar que o morto nunca é sujeito passivo, nem na calúnia contra os mortos.",
+  "enunciado": "No ordenamento penal vigente, a pessoa jurídica pode figurar como sujeito ativo de crimes ambientais sem que isso exclua a responsabilidade das pessoas físicas autoras, coautoras ou partícipes do mesmo fato; quanto ao polo passivo, embora animais não possam ser sujeitos passivos de delitos, o homem morto assume excepcionalmente essa condição no crime de calúnia contra os mortos previsto no Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, a Constituição Federal (art. 225, § 3º) e a Lei nº 9.605/1998 (art. 3º, parágrafo único) autorizam a responsabilização penal da pessoa jurídica em crimes ambientais sem afastar a das pessoas físicas envolvidas, e os animais figuram como objeto material, não como sujeito passivo. Contudo, o homem morto não possui personalidade nem titularidade de direitos e jamais pode ser sujeito passivo de crime. Mesmo na calúnia contra os mortos (art. 138, § 2º, do CP), os verdadeiros sujeitos passivos são os familiares vivos, atingidos pela ofensa à memória do falecido.",
+  "pegadinha": "Tomar ao pé da letra a expressão “calúnia contra os mortos” do art. 138, § 2º, do CP para colocar o morto como sujeito passivo do delito.",
+  "conhecimento": "O morto nunca pode ser sujeito passivo de crime; na calúnia contra os mortos (art. 138, § 2º, do CP), os sujeitos passivos são os parentes vivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-06",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Objeto do Crime",
+  "subassunto": "Objeto material versus objeto jurídico e crime impossível",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir objeto jurídico (sempre presente em todo crime) de objeto material (ausente em crimes de mera conduta e omissivos próprios, e ligado ao art. 17 do CP nos crimes materiais).",
+  "enunciado": "Diferentemente do objeto jurídico, cuja existência é indispensável em toda infração penal, há delitos destituídos de objeto material, como ocorre nos crimes de mera conduta e nos crimes omissivos próprios; nos crimes materiais, por sua vez, a ausência ou impropriedade absoluta do objeto material sobre o qual recairia a conduta enseja o reconhecimento do crime impossível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Objeto jurídico é o bem protegido pela norma penal (como a vida ou o patrimônio), e sem ele não existe crime. Já o objeto material é a pessoa ou coisa física sobre a qual recai a conduta, podendo inexistir em delitos que não atingem um corpo ou objeto específico, como a violação de domicílio (mera conduta) e a omissão de socorro (omissivo próprio). Nos crimes materiais, porém, o objeto material é necessário, e sua ausência ou impropriedade absoluta configura crime impossível, conforme o art. 17 do Código Penal.",
+  "pegadinha": "Confundir objeto jurídico com objeto material e imaginar que toda infração penal exige um objeto material.",
+  "conhecimento": "Todo crime possui objeto jurídico, mas nem todo crime possui objeto material; nos crimes materiais, sua impropriedade absoluta gera crime impossível (art. 17 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-07",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação dos Crimes quanto ao Sujeito",
+  "subassunto": "Crime próprio impuro, crime bipróprio e concurso de pessoas no crime de mão própria",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a definição de crime próprio impuro e bipróprio e lembrar que crime de mão própria não admite coautoria, mas admite participação.",
+  "enunciado": "Nos crimes próprios impuros, a ausência da qualidade especial exigida do sujeito ativo acarreta atipicidade relativa, operando-se a desclassificação para outro tipo penal, ao passo que os crimes bipróprios reclamam condição especial tanto do sujeito ativo quanto do sujeito passivo; já nos crimes de mão própria, como o falso testemunho, a natureza infungível da conduta impede tanto a coautoria quanto a participação de terceiro que apenas induza ou instigue o depoente a faltar com a verdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os conceitos iniciais são exatos: no crime próprio impuro, sem a qualidade especial do agente o fato migra para outro crime (por exemplo, de peculato para apropriação indébita), e no bipróprio exige-se condição especial dos dois sujeitos (como mãe e filho recém-nascido no infanticídio, art. 123 do CP). O erro está no final: nos crimes de mão própria, como o falso testemunho (art. 342 do CP), a conduta realmente só pode ser executada pessoalmente pelo agente, o que impede a coautoria, mas não impede a participação. Quem induz, instiga ou auxilia a testemunha a mentir responde como partícipe do delito.",
+  "pegadinha": "Generalizar a impossibilidade de coautoria nos crimes de mão própria para também excluir a participação.",
+  "conhecimento": "Os crimes de mão própria não admitem coautoria por exigirem atuação pessoal infungível, mas admitem participação (induzimento, instigação ou auxílio).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-08",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes de Dano e de Perigo",
+  "subassunto": "Crime de perigo abstrato, constitucionalidade e Súmula 575 do STJ",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o art. 310 do CTB é crime de perigo abstrato (Súmula 575 do STJ), presumindo o risco de modo absoluto mesmo que o condutor dirija com cautela.",
+  "enunciado": "Durante fiscalização viária, constatou-se que Marcos entregou a direção de seu automóvel a Carlos, pessoa não habilitada, o qual conduzia o veículo de forma prudente e sem expor terceiros a risco demonstrável. Nessa situação, conforme o entendimento consolidado dos tribunais superiores sobre os delitos de perigo abstrato, configura-se o crime do art. 310 do CTB, pois a exposição a perigo é presumida de modo absoluto pela lei, sendo prescindível a comprovação de dano ou de perigo concreto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos crimes de perigo abstrato (ou presumido), a lei presume de forma absoluta que a prática da conduta já coloca o bem jurídico em risco, sem exigir prova de acidente ou de risco real. Conforme a Súmula 575 do Superior Tribunal de Justiça, entregar a direção de veículo automotor a pessoa não habilitada configura o crime do art. 310 do CTB independentemente de lesão ou de perigo concreto na condução. Além disso, o Supremo Tribunal Federal já confirmou a constitucionalidade dos crimes de perigo abstrato.",
+  "pegadinha": "Acreditar que a condução prudente e sem risco comprovado afasta o crime do art. 310 do CTB.",
+  "conhecimento": "O crime do art. 310 do CTB é de perigo abstrato (Súmula 575 do STJ), consumando-se com a entrega da direção a não habilitado mesmo sem perigo concreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-09",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes Omissivos, Formais e de Mera Conduta",
+  "subassunto": "Omissivos próprios (unissubsistentes) e distinção entre crime formal e crime de mera conduta",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o crime de mera conduta prevê resultado naturalístico no tipo (não prevê; quem prevê e dispensa é o crime formal).",
+  "enunciado": "Os crimes omissivos próprios, previstos em tipos penais específicos, impõem ao agente apenas o dever de agir e não admitem tentativa por se consumarem em ato único; já os crimes de mera conduta descrevem em seu tipo penal tanto a conduta quanto um resultado naturalístico, embora dispensem a efetiva ocorrência desse resultado para a consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está de acordo com a doutrina: nos crimes omissivos próprios, o tipo penal descreve diretamente a omissão, exigindo apenas o dever de agir, e eles são unissubsistentes, motivo pelo qual não admitem tentativa. A segunda parte, contudo, confunde crime de mera conduta com crime formal. O crime que descreve a conduta e um resultado naturalístico dispensável para a consumação é o crime formal (ou de consumação antecipada), ao passo que o crime de mera conduta descreve somente a conduta, sem mencionar qualquer resultado naturalístico.",
+  "pegadinha": "Atribuir ao crime de mera conduta a definição exata do crime formal (previsão de resultado naturalístico dispensável para a consumação).",
+  "conhecimento": "O crime formal prevê resultado naturalístico mas o dispensa para a consumação; o crime de mera conduta sequer descreve resultado naturalístico no tipo penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-10",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes quanto ao Momento da Consumação",
+  "subassunto": "Crimes instantâneos de efeitos permanentes (prescrição) e crimes a prazo (art. 169, parágrafo único, II, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que no crime instantâneo de efeitos permanentes a prescrição corre da consumação (art. 111, I, do CP) e que a apropriação de coisa achada exige 15 dias para consumação.",
+  "enunciado": "Enquanto nos crimes instantâneos de efeitos permanentes o prazo prescricional inicia-se na data da consumação do delito, e não na cessação de seus efeitos, nos chamados crimes a prazo a própria consumação depende do decurso de lapso temporal fixado em lei, como ocorre na apropriação de coisa achada, que exige o transcurso de quinze dias sem a restituição ao dono ou legítimo possuidor nem a entrega à autoridade competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No crime instantâneo de efeitos permanentes, o delito se consuma em um momento único, embora suas consequências continuem existindo sem depender da vontade do agente; por isso, a prescrição corre da consumação (art. 111, I, do CP), e não da cessação da permanência (regra do art. 111, III, própria dos crimes permanentes). Já no crime a prazo, a lei exige que passe determinado tempo para o crime se configurar. É o caso da apropriação de coisa achada (art. 169, parágrafo único, II, do CP), que só se consuma após 15 dias sem devolução ao dono ou entrega à autoridade.",
+  "pegadinha": "Confundir o marco prescricional do crime instantâneo de efeitos permanentes com o do crime permanente ou errar o prazo de 15 dias do art. 169, parágrafo único, II, do CP.",
+  "conhecimento": "A prescrição do crime instantâneo de efeitos permanentes corre da consumação (art. 111, I, do CP), e o crime a prazo exige decurso de lapso legal, como os 15 dias da apropriação de coisa achada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-11",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes de Ação Múltipla e de Forma Vinculada",
+  "subassunto": "Unidade delitiva no crime de conteúdo variado e meio executório no crime de forma vinculada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que nos crimes de ação múltipla a prática de mais de um verbo do tipo no mesmo contexto configura crime único, não concurso de crimes.",
+  "enunciado": "Nos crimes de ação múltipla ou de conteúdo variado, quando o agente pratica, no mesmo contexto fático, mais de um dos verbos nucleares previstos no tipo penal, responde por concurso de infrações penais distintas; já nos crimes de forma vinculada, a tipicidade exige a observância do meio executório especificado na norma incriminadora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A segunda parte descreve adequadamente os crimes de forma vinculada, nos quais a lei fixa o modo específico de execução do delito, como ocorre no perigo de contágio venéreo (art. 130 do CP), que exige relação sexual ou ato libidinoso. Porém, a primeira parte está equivocada: nos crimes de ação múltipla ou de conteúdo variado (como o art. 122 do CP ou o tráfico do art. 33 da Lei nº 11.343/2006), a prática de dois ou mais verbos do tipo penal no mesmo contexto fático resulta em crime único, e não em concurso de crimes.",
+  "pegadinha": "Trocar a consequência do crime de ação múltipla (crime único) por concurso de infrações penais.",
+  "conhecimento": "Nos crimes de ação múltipla (conteúdo variado), a prática de múltiplos verbos nucleares no mesmo contexto fático configura delito único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-05-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Crimes Qualificados, Privilegiados e Exaurimento",
+  "subassunto": "Alteração dos patamares penais e reflexo do exaurimento na dosimetria (art. 59 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que qualificadoras elevam pena mínima e máxima em abstrato, privilégios reduzem a pena e o exaurimento sem previsão de aumento pode pesar no art. 59 do CP.",
+  "enunciado": "Nos crimes qualificados, o legislador acrescenta ao tipo básico circunstâncias objetivas ou subjetivas capazes de elevar os limites mínimo e máximo da pena em abstrato, diversamente dos crimes privilegiados, que trazem circunstâncias voltadas à diminuição da pena; ademais, o exaurimento do delito, verificado após a consumação, quando não previsto como causa específica de aumento, pode ser valorado como circunstância judicial desfavorável na primeira fase da dosimetria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo do tipo penal simples (básico), a forma qualificada traz circunstâncias objetivas ou subjetivas que aumentam tanto a pena mínima quanto a máxima previstas em lei (como ocorre no homicídio qualificado do art. 121, § 2º, do CP), enquanto a forma privilegiada prevê circunstâncias que reduzem a punição (como no art. 121, § 1º, do CP). Já o exaurimento acontece depois que o crime já está consumado, quando o agente obtém o proveito buscado ou aprofunda a ofensa ao bem jurídico. Se a lei não o transformar em causa específica de aumento, o juiz pode considerá-lo negativamente na primeira fase da fixação da pena, com base no art. 59, caput, do Código Penal.",
+  "pegadinha": "Achar que o exaurimento, por ocorrer após a consumação, é sempre penalmente irrelevante na dosimetria da pena.",
+  "conhecimento": "Crimes qualificados elevam as penas mínima e máxima em abstrato, privilegiados reduzem a pena, e o exaurimento pode incidir como circunstância judicial desfavorável (art. 59 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-01",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Áreas de estudo da língua portuguesa",
+  "subassunto": "Morfologia × Sintaxe",
+  "dificuldade": 5,
+  "raciocinio": "Confira qual área estuda a palavra isolada e qual estuda a função dela dentro da frase.",
+  "enunciado": "Ao analisar o vocábulo “fiscalização” de modo isolado — identificando sua estrutura interna, seu processo de formação e sua classe gramatical —, o estudioso atua no campo da sintaxe, ao passo que o exame da função exercida por esse termo como sujeito ou complemento em uma oração pertence ao domínio da morfologia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação trocou os papéis das duas áreas da gramática. A morfologia é a parte que observa a palavra sozinha, estudando sua estrutura, como ela foi formada, suas flexões e sua classe gramatical. Já a sintaxe analisa como as palavras se ligam na frase e qual função cada termo cumpre na oração, como sujeito ou complemento.",
+  "pegadinha": "Inverter os objetos de estudo da morfologia e da sintaxe na mesma frase, misturando definições verdadeiras nos nomes errados.",
+  "conhecimento": "Morfologia estuda a palavra isolada (estrutura, formação, flexão e classe); sintaxe estuda as relações e funções dos termos na oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-02",
+  "materia": "pt",
+  "aula": "pt-14",
+  "topico": "Natureza dos textos",
+  "subassunto": "Textos literários, verbo-visuais e técnico-científicos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se cada categoria textual corresponde corretamente à sua forma de organização e expressão.",
+  "enunciado": "Na classificação quanto à natureza textual, os textos literários abrangem produções organizadas tanto em prosa quanto em verso, ao passo que os textos verbo-visuais articulam elementos linguísticos e recursos imagéticos na construção do sentido, distinguindo-se dos textos técnico-científicos, que privilegiam fragmentos de artigos, ensaios ou obras de caráter informativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Textos literários não se limitam a poemas em verso: também incluem narrativas em prosa, como contos e romances. Os textos verbo-visuais combinam palavras e imagens para transmitir uma mensagem, como charges e infográficos. Já os textos técnico-científicos tratam de temas gerais ou especializados por meio de artigos, ensaios e livros informativos.",
+  "pegadinha": "Sugerir uma classificação longa com três naturezas textuais distintas para testar se o candidato confunde prosa literária com texto técnico ou limita o literário apenas ao verso.",
+  "conhecimento": "Textos literários ocorrem em prosa e em verso; verbo-visuais unem linguagem verbal e imagem; técnico-científicos reúnem artigos, ensaios e livros informativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-03",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coesão textual",
+  "subassunto": "Coesão por elipse",
+  "dificuldade": 5,
+  "raciocinio": "Observe se há um termo omitido na segunda oração que o leitor recupera facilmente pelo contexto anterior.",
+  "enunciado": "No período “A equipe rodoviária recolheu os documentos no posto e, logo depois, lavrou o auto de infração”, verifica-se mecanismo de coesão por elipse na segunda oração, pois o sujeito “a equipe rodoviária” foi omitido sem prejuízo da compreensão, por ser plenamente recuperável pelo contexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na segunda parte da frase, o verbo “lavrou” aparece sem repetir quem praticou a ação, mas o leitor entende de imediato que continua sendo “a equipe rodoviária”. Esse apagamento intencional de uma palavra que fica subentendida chama-se elipse. Ela evita repetições desnecessárias e mantém as orações bem amarradas entre si.",
+  "pegadinha": "Levar o candidato a achar que só existe coesão quando há uma palavra explícita de ligação (como pronome ou conjunção), esquecendo que a própria omissão funciona como mecanismo coesivo.",
+  "conhecimento": "Elipse é o apagamento de um termo já identificável pelo contexto, servindo como recurso de coesão sem prejudicar a clareza.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Acentuação gráfica",
+  "subassunto": "Separação silábica e classificação quanto à tonicidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe mentalmente as sílabas de cada palavra e conte qual é a sílaba mais forte a partir do fim.",
+  "enunciado": "Para aplicar corretamente as regras de acentuação gráfica, o domínio prévio da separação silábica e da classificação tônica é indispensável; contudo, nas palavras “saída” e “código”, a identificação da sílaba tônica independe da divisão silábica, visto que ambas se classificam como proparoxítonas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Separar sílabas e localizar a sílaba mais forte são realmente a base para entender a acentuação, e uma tarefa depende diretamente da outra. Em “sa-í-da”, as vogais “a” e “i” ficam em sílabas separadas, então a sílaba forte (“í”) é a penúltima, fazendo da palavra uma paroxítona. Apenas “có-di-go” tem a antepenúltima sílaba forte e se classifica como proparoxítona.",
+  "pegadinha": "Abrir o item com uma premissa verdadeira e esconder o erro na classificação tônica de “saída”, levando quem não separa o hiato a classificá-la junto de “código”.",
+  "conhecimento": "A divisão silábica define a posição da sílaba tônica: “sa-í-da” é paroxítona (penúltima sílaba tônica), enquanto “có-di-go” é proparoxítona (antepenúltima).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-05",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Morfologia",
+  "subassunto": "Morfemas: radical e desinências",
+  "dificuldade": 5,
+  "raciocinio": "Quebre a palavra nos menores pedaços com sentido próprio: base significativa, marca de gênero e marca de plural.",
+  "enunciado": "No vocábulo “candidatas”, a palavra não representa a menor unidade portadora de sentido da língua, pois se decompõe em morfemas distintos: o radical “candidat-”, que concentra a base significativa comum à família de palavras, e as desinências “-a” e “-s”, que indicam, respectivamente, o gênero feminino e o número plural.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma palavra inteira pode ser dividida em peças menores que carregam significado próprio, chamadas morfemas. Em “candidatas”, o pedaço “candidat-” é o radical, pois traz a ideia central que se repete em “candidato” e “candidatura”. Já o “-a” mostra que o termo está no feminino e o “-s” marca o plural.",
+  "pegadinha": "Fazer o aluno desconfiar da frase inicial (“a palavra não representa a menor unidade portadora de sentido”), que costuma parecer estranha a quem não distingue palavra de morfema.",
+  "conhecimento": "O morfema é a menor unidade significativa da língua; em “candidatas”, há o radical “candidat-”, a desinência de gênero “-a” e a desinência de número “-s”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-06",
+  "materia": "pt",
+  "aula": "pt-13",
+  "topico": "Formação de palavras",
+  "subassunto": "Derivação prefixal e sufixal × parassintética",
+  "dificuldade": 5,
+  "raciocinio": "Retire o prefixo e depois o sufixo separadamente: se a palavra restante existir no idioma, não é parassintética.",
+  "enunciado": "Os vocábulos “desigualdade” e “envelhecer” exemplificam, ambos, o processo de derivação parassintética, pois resultam do acréscimo simultâneo e inseparável de prefixo e sufixo a um radical já existente na língua.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para haver derivação parassintética, o prefixo e o sufixo precisam entrar ao mesmo tempo, de modo que a palavra deixa de existir se tirarmos apenas um deles. Isso acontece em “envelhecer” (não existem “envelho” nem “velhecer”). Já em “desigualdade”, existem tanto “desigual” quanto “igualdade”, portanto trata-se de derivação prefixal e sufixal, e não parassintética.",
+  "pegadinha": "Juntar duas palavras que possuem prefixo e sufixo ao mesmo tempo, levando o candidato a classificar ambas como parassintéticas sem testar se os pedaços existem isoladamente.",
+  "conhecimento": "Na derivação parassintética, prefixo e sufixo são inseparáveis (“envelhecer”); na prefixal e sufixal, a retirada de um deles ainda gera palavra existente (“desigual”, “igualdade”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-07",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes gramaticais",
+  "subassunto": "Palavras variáveis × palavras invariáveis",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se todas as classes citadas realmente não mudam de forma quanto a gênero ou número.",
+  "enunciado": "Na classificação morfológica das dez classes gramaticais da língua portuguesa, o advérbio, a preposição, a conjunção e o pronome compõem o grupo das palavras invariáveis, uma vez que não sofrem flexão de gênero nem de número.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As palavras invariáveis — que não mudam de forma para masculino/feminino ou singular/plural — são quatro: advérbio, preposição, conjunção e interjeição. O pronome não pertence a esse grupo, pois varia de forma (como em “ele”, “ela”, “eles” ou “este”, “esta”, “estes”). Ele integra o grupo das seis classes variáveis, junto com substantivo, artigo, adjetivo, numeral e verbo.",
+  "pegadinha": "Listar três classes realmente invariáveis e trocar a quarta (“interjeição”) por “pronome” no final da enumeração.",
+  "conhecimento": "As quatro classes invariáveis são advérbio, preposição, conjunção e interjeição; o pronome é classe variável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto",
+  "subassunto": "Período composto misto (coordenação e subordinação)",
+  "dificuldade": 5,
+  "raciocinio": "Conte os verbos e veja se há ao mesmo tempo uma oração dependente de outra e uma oração independente ligada por conjunção coordenativa.",
+  "enunciado": "O período “O condutor reduziu a marcha para evitar a colisão, mas o caminhão derrapou na pista molhada” classifica-se como composto misto, porque reúne orações ligadas por subordinação e por coordenação em uma mesma estrutura frasal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O período tem três verbos (“reduziu”, “evitar” e “derrapou”), logo possui três orações e é composto. A oração “para evitar a colisão” depende da primeira para expressar a finalidade da ação, formando uma relação de subordinação. Já “mas o caminhão derrapou na pista molhada” se liga por coordenação, o que caracteriza o período composto misto.",
+  "pegadinha": "Fazer o aluno notar apenas a conjunção “mas” e achar que o período é somente coordenado, deixando de contar o verbo no infinitivo “evitar” como oração subordinada.",
+  "conhecimento": "Período composto misto é aquele que combina, em uma mesma frase, orações coordenadas e orações subordinadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-09",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Expressão “um(a) dos(as) + plural + que”",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que, na estrutura “um(a) dos(as) + substantivo no plural + que”, o verbo pode concordar com o plural ou com o singular.",
+  "enunciado": "Na frase “A fiscalização preventiva é uma das medidas que reduzem o número de sinistros nas rodovias”, a substituição da forma verbal “reduzem” por “reduz” preserva a correção gramatical, pois a estrutura formada por “uma das”, seguida de substantivo no plural e do pronome relativo “que”, admite concordância tanto no plural quanto no singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando aparece a combinação “um dos” ou “uma das” seguida de palavra no plural e do “que”, a norma-padrão aceita duas concordâncias corretas. O verbo pode ficar no plural (“reduzem”), concordando com “medidas”, ou no singular (“reduz”), concordando com “uma”. Portanto, trocar “reduzem” por “reduz” não gera erro gramatical.",
+  "pegadinha": "Induzir o candidato a crer que o plural é obrigatório só porque o antecedente imediato do “que” (“medidas”) está no plural.",
+  "conhecimento": "Com “um(a) dos(as) + substantivo plural + que”, o verbo pode ficar tanto no singular quanto no plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-10",
+  "materia": "pt",
+  "aula": "pt-10",
+  "topico": "Concordância verbal",
+  "subassunto": "Oração sem sujeito em locução verbal com “haver” impessoal",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se “haver” tem sentido de “existir”: se tiver, não há sujeito e o verbo auxiliar também fica no singular.",
+  "enunciado": "Na oração “Devem haver novos bloqueios na rodovia durante o feriado”, o emprego do verbo auxiliar no plural justifica-se pela concordância obrigatória com o termo “novos bloqueios”, que exerce a função de sujeito da locução verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o verbo “haver” significa “existir”, a frase não tem sujeito, e o verbo precisa ficar sempre na terceira pessoa do singular. Essa regra passa também para o verbo auxiliar que acompanha “haver” na locução verbal. Assim, o correto é “Deve haver novos bloqueios”, pois “novos bloqueios” é o complemento do verbo, e não o sujeito.",
+  "pegadinha": "Usar uma frase muito comum na fala cotidiana (“Devem haver...”) e chamar o complemento plural de sujeito para validar um erro clássico de concordância.",
+  "conhecimento": "Em locução verbal com “haver” impessoal (no sentido de existir), a oração não tem sujeito e o verbo auxiliar permanece na 3ª pessoa do singular (“Deve haver”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-11",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência e crase",
+  "subassunto": "Condições simultâneas para ocorrência de crase",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a crase é a fusão de dois elementos: a preposição “a” exigida pelo termo regente e o artigo feminino “a(s)” aceito pelo termo regido.",
+  "enunciado": "Em “O agente entregou o relatório à chefia e encaminhou cópia à diretoria responsável”, ocorre crase nos dois casos porque a fusão marcada pelo acento grave exige apenas que o termo regido seja uma palavra feminina, independentemente da preposição requerida pelo termo regente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na frase citada, os dois acentos graves estão corretos, mas a explicação dada para eles está incompleta e incorreta. Para haver crase, não basta que a palavra seguinte seja feminina: é indispensável somar duas condições ao mesmo tempo. O termo anterior precisa exigir a preposição “a” (regência) e a palavra feminina seguinte precisa aceitar o artigo “a(s)”.",
+  "pegadinha": "Apresentar um exemplo perfeitamente correto para baixar a guarda do candidato e inserir a generalização falsa (“exige apenas... independentemente da preposição”) na justificativa.",
+  "conhecimento": "A crase resulta da fusão de dois “a”: a preposição exigida pelo termo regente mais o artigo feminino admitido pelo termo regido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-06-12",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Reescrita textual",
+  "subassunto": "Manutenção do sentido de contraste, conjunção e modo verbal",
+  "dificuldade": 5,
+  "raciocinio": "Compare a relação de sentido entre as orações e confira se o verbo foi ajustado corretamente à nova conjunção.",
+  "enunciado": "A reescrita do período “O motorista desrespeitou a sinalização, mas não provocou acidente” como “Embora o motorista tenha desrespeitado a sinalização, não provocou acidente” preserva a ideia de contraste entre as orações e mantém a correção gramatical, exigindo o ajuste do verbo da primeira oração para o modo subjuntivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Reescrever uma frase significa dizê-la de outro modo sem perder a correção nem a ideia principal, prestando atenção às conjunções e aos verbos. Na frase original, “mas” mostra um contraste entre desrespeitar a sinalização e não causar acidente. Ao trocar a estrutura usando “Embora”, o contraste continua mantido e o verbo anterior precisa passar para o subjuntivo (“tenha desrespeitado”), deixando a nova frase inteiramente correta.",
+  "pegadinha": "Fazer o aluno achar que a mudança do verbo de “desrespeitou” para “tenha desrespeitado” alterou o sentido original, quando na verdade ela é a adaptação obrigatória exigida por “embora”.",
+  "conhecimento": "Na reescrita com manutenção do sentido de contraste, trocar “mas” por “embora” mantém a oposição e exige o emprego do modo subjuntivo na oração iniciada por “embora”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-01",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Terminologia e eixos de proteção",
+  "subassunto": "Direito Internacional dos Direitos Humanos, Direito Internacional Humanitário e Direito dos Refugiados",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual ramo funciona como lei geral de proteção integral e quais atuam como leis especiais.",
+  "enunciado": "No plano da proteção internacional da pessoa humana, o Direito Internacional dos Direitos Humanos, o Direito Internacional Humanitário e o Direito dos Refugiados formam três eixos complementares, sendo o Direito Internacional Humanitário a lei geral voltada à tutela integral do indivíduo, enquanto os demais ramos atuam como leis especiais aplicáveis a cenários específicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A afirmação inverte os papéis dos ramos de proteção internacional. O Direito Internacional dos Direitos Humanos é a lei geral, voltada à proteção integral do ser humano em qualquer contexto. Já o Direito Internacional Humanitário, voltado especificamente às situações de conflitos armados, e o Direito dos Refugiados, direcionado à proteção de refugiados, atuam como leis especiais.",
+  "pegadinha": "Trocar a classificação de lei geral do Direito Internacional dos Direitos Humanos pela do Direito Internacional Humanitário.",
+  "conhecimento": "Direito Internacional dos Direitos Humanos é lei geral; Direito Internacional Humanitário e Direito dos Refugiados são leis especiais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-02",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Conceito e estrutura dos direitos humanos",
+  "subassunto": "Direitos do homem, direitos humanos, direitos fundamentais e posições jurídicas",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o plano de positivação de cada expressão e o significado de direito-pretensão e direito-liberdade.",
+  "enunciado": "Embora compartilhem o mesmo núcleo material ligado à dignidade da pessoa humana, os direitos do homem correspondem aos direitos naturais, os direitos humanos referem-se à sua positivação na ordem jurídica externa e os direitos fundamentais designam sua positivação na ordem jurídica interna, podendo estruturar-se, entre outras formas, como direitos-pretensão, que geram dever prestacional ao Estado, ou como direitos-liberdade, que asseguram esfera de autonomia individual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As três expressões tratam do mesmo núcleo essencial voltado à dignidade humana, mas se distinguem pelo plano em que aparecem: direitos do homem no plano dos direitos naturais, direitos humanos em normas internacionais e direitos fundamentais em normas internas. Na sua estrutura interna, esses direitos podem assumir formas como o direito-pretensão, que exige uma prestação do Estado, e o direito-liberdade, que protege a autonomia da pessoa, além do direito-poder e do direito-imunidade.",
+  "pegadinha": "Fazer o candidato confundir a ordem jurídica interna com a externa ou duvidar que direitos-pretensão geram dever estatal.",
+  "conhecimento": "Direitos do homem são direitos naturais, direitos humanos situam-se na ordem externa e direitos fundamentais na ordem interna, estruturando-se em pretensão, liberdade, poder e imunidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-03",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Histórico dos direitos humanos",
+  "subassunto": "Antiguidade, Idade Média, Idade Moderna e Constitucionalismo Social",
+  "dificuldade": 5,
+  "raciocinio": "Compare a finalidade dos documentos da Antiguidade, da Idade Média e da Idade Moderna com o surgimento do Estado de Bem-Estar Social.",
+  "enunciado": "Na evolução histórica dos direitos humanos, marcos como a Lei das Doze Tábuas, ligada à busca por igualdade na Antiguidade, a Magna Carta de 1215, na Idade Média, e atos como o Habeas Corpus Act de 1679, o Bill of Rights de 1689 e o Act of Settlement de 1701, na transição para a Idade Moderna, consolidaram o modelo do Estado de Bem-Estar Social ao instituírem direitos prestacionais de natureza trabalhista e previdenciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os documentos citados estão situados nos períodos corretos, mas não inauguraram o Estado de Bem-Estar Social nem direitos prestacionais trabalhistas. Os atos medievais e da transição para a Idade Moderna tinham como foco limitar o poder absoluto do monarca e assegurar pleitos de liberdade individual. O Estado de Bem-Estar Social e os direitos prestacionais surgiram apenas muito depois, na fase do Constitucionalismo Social, no início do século XX.",
+  "pegadinha": "Acertar todos os marcos históricos e suas datas para, ao final, atribuir a eles a finalidade própria do Constitucionalismo Social.",
+  "conhecimento": "Magna Carta, Habeas Corpus Act, Bill of Rights e Act of Settlement buscaram limitar o poder absoluto do rei, e não instituir direitos sociais prestacionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-04",
+  "materia": "dh",
+  "aula": "dh-02",
+  "topico": "Internacionalização dos direitos humanos",
+  "subassunto": "Precedentes históricos e consolidação pós-Segunda Guerra Mundial",
+  "dificuldade": 5,
+  "raciocinio": "Confira se os três precedentes históricos da internacionalização antecederam a consolidação posterior à Segunda Guerra Mundial.",
+  "enunciado": "O processo de internacionalização dos direitos humanos apoiou-se em precedentes históricos anteriores à Segunda Guerra Mundial — ligados à proteção humanitária em conflitos armados, à formulação internacional de condições mínimas e dignas de trabalho e à criação de organismo voltado à cooperação, à paz e à segurança entre nações —, alcançando sua efetiva consolidação no período posterior àquele conflito mundial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes mesmo da Segunda Guerra Mundial, três precedentes prepararam o terreno para a internacionalização dos direitos humanos: o direito humanitário para proteger vítimas de guerra, a promoção internacional de condições dignas de trabalho e o primeiro grande esforço de cooperação pela paz e segurança entre os Estados. Esses precedentes formaram o berço do movimento que se consolidou de modo definitivo após o fim da Segunda Guerra Mundial.",
+  "pegadinha": "Induzir o candidato a achar que não existiam precedentes de internacionalização antes da Segunda Guerra Mundial.",
+  "conhecimento": "Direito humanitário, normas internacionais do trabalho e organismo de cooperação pela paz antecederam a consolidação dos direitos humanos no pós-Segunda Guerra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-05",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Indivisibilidade e inexauribilidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a inexauribilidade fecha ou mantém aberto o catálogo de direitos humanos.",
+  "enunciado": "Em razão da indivisibilidade, os direitos humanos compõem um bloco único em que todos detêm a mesma hierarquia, sem que se protejam uns em detrimento de outros, mas a característica da inexauribilidade impede que o ordenamento jurídico incorpore novos direitos além daqueles expressamente positivados nos tratados internacionais já vigentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem a indivisibilidade, pois todos os direitos humanos possuem a mesma hierarquia e formam um conjunto único voltado à dignidade humana. Contudo, a inexauribilidade significa exatamente o oposto do que a frase conclui: os direitos humanos são inesgotáveis e jamais formam um rol fechado. Por estarem ligados à historicidade, podem sempre se expandir conforme surgem novas realidades sociais.",
+  "pegadinha": "Definir corretamente a indivisibilidade e inverter o sentido de inexauribilidade, tratando o rol de direitos como taxativo.",
+  "conhecimento": "Inexauribilidade significa que os direitos humanos são inesgotáveis, não taxativos e sempre abertos a novas ampliações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-06",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Inalienabilidade, irrenunciabilidade e disposição do próprio corpo",
+  "dificuldade": 5,
+  "raciocinio": "Confirme nos artigos 13 e 14 do Código Civil as exceções legais para disposição do próprio corpo em vida e após a morte.",
+  "enunciado": "Embora os direitos humanos sejam inalienáveis e irrenunciáveis, o Código Civil admite, excepcionalmente, o ato de disposição do próprio corpo em vida que importe diminuição permanente da integridade física quando houver exigência médica ou para fins de transplante na forma da lei especial, bem como a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte, com objetivo científico ou altruístico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A inalienabilidade impede transferir ou negociar um direito humano, e a irrenunciabilidade impede que o próprio titular abra mão dele, mas a lei regula hipóteses específicas ligadas ao exercício e à disposição do corpo. Pelo art. 13 do Código Civil (Lei nº 10.406/2002), a diminuição permanente da integridade física é proibida, salvo exigência médica ou transplante conforme lei especial. Já o art. 14 da mesma lei permite a disposição gratuita do corpo, no todo ou em parte, para depois da morte, com fim científico ou altruístico.",
+  "pegadinha": "Fazer o candidato rejeitar a frase por achar que a irrenunciabilidade e a inalienabilidade proíbem qualquer hipótese legal de disposição do corpo.",
+  "conhecimento": "O art. 13 do Código Civil ressalva exigência médica e transplante, e o art. 14 admite disposição gratuita post mortem com fim científico ou altruístico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-07",
+  "materia": "dh",
+  "aula": "dh-01",
+  "topico": "Características dos direitos humanos",
+  "subassunto": "Inviolabilidade e marca distintiva da reciprocidade",
+  "dificuldade": 5,
+  "raciocinio": "Observe a palavra restritiva e confira quem está obrigado a respeitar os direitos humanos.",
+  "enunciado": "Em razão da característica da inviolabilidade e da marca distintiva da reciprocidade, o dever jurídico de não violar direitos humanos recai exclusivamente sobre o Estado, por meio de seus agentes públicos e de suas leis, não vinculando os particulares nem a coletividade em geral nas relações cotidianas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O dever de respeitar os direitos humanos não se limita ao Estado e aos agentes públicos. Pela característica da inviolabilidade, nem o Estado, por suas leis ou servidores, nem o próprio indivíduo podem desrespeitar esses direitos. Além disso, a marca da reciprocidade reforça que os direitos humanos obrigam toda a coletividade, exigindo respeito mútuo entre todas as pessoas.",
+  "pegadinha": "Usar o termo restritivo “exclusivamente” para limitar a inviolabilidade e a reciprocidade apenas ao Estado.",
+  "conhecimento": "Inviolabilidade e reciprocidade vinculam tanto o Estado e seus agentes quanto os particulares e toda a coletividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-08",
+  "materia": "dh",
+  "aula": "dh-06",
+  "topico": "Dimensões dos direitos humanos",
+  "subassunto": "Igualdade formal, igualdade material e novas dimensões",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a busca de igualdade na primeira e na segunda dimensões e confira os temas das dimensões mais recentes.",
+  "enunciado": "Enquanto os direitos humanos de primeira dimensão buscaram a igualdade formal por meio de liberdades negativas que restringiam a interferência estatal, os de segunda dimensão voltaram-se à igualdade material mediante prestações positivas do Estado, tendo a doutrina contemporânea acrescentado novas dimensões que abrangem temas como bioética, biodireito, direito à informação, direito à paz e acesso à água potável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira dimensão corresponde aos direitos civis e políticos, ligados à igualdade formal e ao dever de o Estado não intervir indevidamente na liberdade individual. A segunda dimensão reúne os direitos econômicos, sociais e culturais, buscando igualdade material por meio de ações estatais concretas. Além da terceira dimensão, ligada à fraternidade e aos direitos difusos e coletivos, a doutrina moderna reconhece novas dimensões envolvendo bioética, biodireito, informação, paz e água potável.",
+  "pegadinha": "Tentar confundir igualdade formal com igualdade material ou gerar dúvida sobre a inclusão da água potável entre as novas dimensões.",
+  "conhecimento": "Primeira dimensão busca igualdade formal e não intervenção; segunda busca igualdade material e prestação estatal; dimensões posteriores abrangem bioética, informação, paz e água potável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-09",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Estrutura dimensional, espírito de fraternidade, escravidão e personalidade jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Confirme se o artigo primeiro já traz o valor da terceira dimensão e verifique as regras dos artigos quarto e sexto.",
+  "enunciado": "Embora a Declaração Universal dos Direitos Humanos distribua em seus trinta artigos direitos de primeira e de segunda dimensões, seu primeiro artigo já traz a base axiológica da terceira dimensão ao proclamar o dever de agir em espírito de fraternidade, prevendo ainda a Declaração a proibição da escravidão, da servidão e do tráfico de escravos em todas as suas formas, bem como o direito de todo ser humano ser, em todos os lugares, reconhecido como pessoa perante a lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Declaração Universal reúne trinta artigos que tratam de direitos de primeira dimensão (arts. 1º a 21) e de segunda dimensão (arts. 22 a 30), mas o art. 1º já consagra o valor da terceira dimensão ao mencionar o espírito de fraternidade. O texto também proíbe em todas as formas a escravidão, a servidão e o tráfico de escravos (art. 4º). Por fim, o art. 6º garante a todo ser humano o reconhecimento como pessoa perante a lei em qualquer lugar.",
+  "pegadinha": "Fazer o candidato achar que a terceira dimensão não tem nenhuma menção no texto da Declaração Universal de 1948.",
+  "conhecimento": "Na DUDH, o art. 1º consagra o espírito de fraternidade, o art. 4º proíbe escravidão, servidão e tráfico de escravos, e o art. 6º garante o reconhecimento como pessoa perante a lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-10",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Liberdade de pensamento, consciência e religião",
+  "dificuldade": 5,
+  "raciocinio": "Confira no artigo décimo oitavo da Declaração se a manifestação religiosa se limita ao âmbito particular e individual.",
+  "enunciado": "Nos termos da Declaração Universal dos Direitos Humanos, a liberdade de pensamento, consciência e religião compreende o direito de mudar de religião ou crença e de manifestá-la pelo ensino, pela prática, pelo culto e pela observância, desde que exercida apenas em caráter particular e isoladamente, de modo a preservar a neutralidade do espaço público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 18 da Declaração Universal dos Direitos Humanos realmente assegura a liberdade de pensamento, consciência e religião, incluindo a liberdade de mudar de crença e de manifestá-la por ensino, prática, culto e observância. O erro está em restringir essa manifestação ao ambiente particular e ao exercício isolado. O texto expresso do art. 18 garante que ela pode ocorrer de forma isolada ou coletiva, tanto em público quanto em particular.",
+  "pegadinha": "Reproduzir fielmente quase todo o art. 18 e restringir o final com “apenas em caráter particular e isoladamente”.",
+  "conhecimento": "O art. 18 da DUDH assegura a manifestação de religião ou crença isolada ou coletivamente, em público ou em particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-11",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Proteção contra discriminação e direito à propriedade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique no artigo décimo sétimo da Declaração se a propriedade é assegurada apenas individualmente.",
+  "enunciado": "De acordo com a Declaração Universal dos Direitos Humanos, todos têm direito a igual proteção contra qualquer discriminação que viole suas disposições e contra o incitamento a tal discriminação, sendo ainda garantido a todo ser humano o direito à propriedade, exercido exclusivamente de forma individual, vedada a privação arbitrária desse bem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 7º da Declaração Universal prevê que todos são iguais perante a lei e têm direito a igual proteção contra qualquer discriminação e contra qualquer incitamento a essa discriminação. O art. 17 também proíbe que alguém seja arbitrariamente privado de sua propriedade. Contudo, o mesmo art. 17, item 1, assegura o direito à propriedade “só ou em sociedade com outros”, e não apenas de modo individual.",
+  "pegadinha": "Inserir a restrição “exclusivamente de forma individual” no meio de várias regras verdadeiras dos arts. 7º e 17 da DUDH.",
+  "conhecimento": "O art. 7º protege contra discriminação e seu incitamento, e o art. 17 garante a propriedade só ou em sociedade com outros, vedando a privação arbitrária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-07-12",
+  "materia": "dh",
+  "aula": "dh-04",
+  "topico": "Declaração Universal dos Direitos Humanos",
+  "subassunto": "Segurança social, vida cultural, direitos autorais e ordem internacional",
+  "dificuldade": 5,
+  "raciocinio": "Confirme os limites previstos no artigo vigésimo segundo e os direitos dos artigos vigésimo sétimo e vigésimo oitavo.",
+  "enunciado": "A Declaração Universal dos Direitos Humanos assegura a todo ser humano o direito à segurança social e à realização dos direitos econômicos, sociais e culturais de acordo com a organização e os recursos de cada Estado, garantindo também a participação livre na vida cultural e nos benefícios do progresso científico, a proteção dos interesses morais e materiais do autor de produção científica, literária ou artística e o direito a uma ordem social e internacional em que tais direitos possam ser plenamente realizados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 22 da Declaração Universal assegura a segurança social e a efetivação dos direitos econômicos, sociais e culturais pelo esforço interno e cooperação internacional, observando a organização e os recursos de cada Estado. O art. 27 garante tanto a livre participação na vida cultural, nas artes e no progresso científico quanto a proteção dos interesses morais e materiais do autor de obra científica, literária ou artística. Já o art. 28 reconhece o direito a uma ordem social e internacional capaz de tornar esses direitos plenamente efetivos.",
+  "pegadinha": "Levar o candidato a achar incorreta a ressalva aos recursos de cada Estado ou duvidar que a DUDH proteja interesses materiais de autores.",
+  "conhecimento": "Os arts. 22, 27 e 28 da DUDH asseguram segurança social conforme os recursos estatais, acesso à cultura e ciência, direitos morais e materiais do autor e ordem social e internacional efetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-01",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Proposições lógicas",
+  "subassunto": "Identificação de proposições versus imperativas, interrogativas e sentenças abertas",
+  "dificuldade": 5,
+  "raciocinio": "Descarte ordens, perguntas e frases com variável livre antes de contar quantas sentenças podem receber valor verdadeiro ou falso.",
+  "enunciado": "Considere as seguintes sentenças: I — “Verifique a calibragem dos pneus antes da viagem.”; II — “Todo veículo oficial passou pela revisão anual?”; III — “O número x + 5 é múltiplo de 4.”; IV — “Se Carlos apresentar a carteira vencida, então o veículo ficará retido.”; e V — “Existe algum agente de plantão no posto central durante a madrugada.”. Nesse conjunto, exatamente três sentenças constituem proposições lógicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Apenas duas sentenças do conjunto são proposições lógicas, e não três. A sentença I é uma ordem (imperativa), a II é uma pergunta (interrogativa) e a III é uma sentença aberta porque depende do valor atribuído à letra x, logo nenhuma dessas três pode ser julgada como verdadeira ou falsa. Já as sentenças IV e V são afirmações completas e fechadas, que admitem valoração lógica.",
+  "pegadinha": "Mistura uma pergunta com a palavra “Todo” e uma expressão matemática com variável livre para induzir a incluir uma delas na contagem de proposições.",
+  "conhecimento": "Só é proposição lógica a sentença declarativa fechada que pode ser classificada como verdadeira ou falsa, excluindo frases imperativas, interrogativas, exclamativas e sentenças abertas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-02",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Sentenças abertas e fechadas",
+  "subassunto": "Pronome sem referente, equação com variável livre e proposição fechada falsa",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se cada frase permite julgar verdadeiro ou falso sem informações externas, lembrando que afirmação falsa continua sendo proposição.",
+  "enunciado": "Enquanto as sentenças “Ele concluiu o relatório de ocorrência no prazo” e “3y − 2 = 10” são classificadas como sentenças abertas por não permitirem atribuição imediata de valor lógico, a sentença “A soma de dois números ímpares é sempre um número ímpar” constitui proposição lógica fechada, ainda que seu valor lógico seja falso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, o pronome “Ele” não identifica quem praticou a ação, e na segunda a variável y está livre, impedindo saber se cada afirmação é verdadeira ou falsa. Por isso, ambas são sentenças abertas. Já a terceira afirmação tem sentido completo e fechado: ela é falsa, pois somar dois ímpares sempre resulta em número par, mas continuar sendo falsa não a impede de ser uma proposição lógica.",
+  "pegadinha": "Faz o leitor duvidar de que uma afirmação matematicamente falsa possa ser chamada de proposição lógica fechada.",
+  "conhecimento": "Pronomes sem referente e equações com variável livre geram sentenças abertas, enquanto declarações completas com valor lógico falso continuam sendo proposições fechadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-03",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Proposições compostas",
+  "subassunto": "Contagem de proposições simples e identificação de conectivos",
+  "dificuldade": 5,
+  "raciocinio": "Separe cada oração declarativa independente ligada pelos conectivos lógicos e conte todas, sem confundir o número de conectivos com o de proposições.",
+  "enunciado": "Na proposição composta “Se o veículo apresenta desgaste nos pneus e a sinalização traseira falha, então a equipe determina a retenção se, e somente se, o condutor descumpre a ordem de parada”, há exatamente três proposições simples, articuladas pelos conectivos de conjunção, condicional e bicondicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proposição composta apresentada contém quatro proposições simples, e não três. São elas: “o veículo apresenta desgaste nos pneus”, “a sinalização traseira falha”, “a equipe determina a retenção” e “o condutor descumpre a ordem de parada”. Embora a identificação dos três conectivos (conjunção “e”, condicional “se... então” e bicondicional “se, e somente se”) esteja adequada, três conectivos ligam quatro proposições simples distintas.",
+  "pegadinha": "Acerta o nome de todos os conectivos para desviar a atenção da contagem errada de proposições simples, induzindo a confundir 3 conectivos com 3 proposições.",
+  "conhecimento": "Cada oração com sentido próprio separada por conectivos binários conta como uma proposição simples; três conectivos binários entre afirmações distintas ligam quatro proposições simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-04",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Tabelas-verdade dos conectivos",
+  "subassunto": "Relação entre conjunção, disjunção inclusiva e disjunção exclusiva",
+  "dificuldade": 5,
+  "raciocinio": "Descubra qual é a única linha da tabela-verdade em que a conjunção é verdadeira e aplique esses valores às duas disjunções.",
+  "enunciado": "Dadas duas proposições simples p e q, sempre que a conjunção entre elas assume valor lógico verdadeiro, a disjunção inclusiva entre p e q também é verdadeira, ao passo que a disjunção exclusiva entre p e q assume valor lógico falso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A conjunção (p e q) só é verdadeira em um único caso: quando p é verdadeira e q também é verdadeira. Com ambas verdadeiras, a disjunção inclusiva (p ou q) resulta em verdadeira, porque aceita que as duas ocorram juntas. Já a disjunção exclusiva (ou p, ou q) exige exatamente uma verdadeira e outra falsa, ficando falsa quando as duas são verdadeiras.",
+  "pegadinha": "Usa a expressão “sempre que” e contrapõe os dois tipos de disjunção para testar quem confunde a linha V e V da disjunção inclusiva com a da exclusiva.",
+  "conhecimento": "Quando duas proposições são simultaneamente verdadeiras, a conjunção e a disjunção inclusiva são verdadeiras, mas a disjunção exclusiva é falsa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-05",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Tabelas-verdade dos conectivos",
+  "subassunto": "Condicional e bicondicional com falsas e não comutatividade da condicional",
+  "dificuldade": 5,
+  "raciocinio": "Confira primeiro o resultado de F com F nos dois conectivos e depois teste inverter V → F para F → V.",
+  "enunciado": "Considere duas proposições simples p e q. Se ambas forem falsas, tanto a condicional p → q quanto a bicondicional p ↔ q assumirão valor lógico verdadeiro; porém, se p e q possuírem valores lógicos distintos, a troca de ordem entre antecedente e consequente manterá inalterado o valor lógico da condicional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte da afirmação está certa, porque tanto F → F quanto F ↔ F resultam em verdadeiro. O erro está na segunda parte: quando p e q têm valores diferentes, uma ordem gera V → F (falso) e a ordem trocada gera F → V (verdadeiro). Portanto, inverter antecedente e consequente muda o valor lógico da condicional.",
+  "pegadinha": "Traz um fato menos intuitivo e verdadeiro no início (F → F = V e F ↔ F = V) para fazer passar despercebido o erro sobre a comutatividade da condicional no final.",
+  "conhecimento": "A condicional é o único dos cinco conectivos usuais que não é comutativo: quando os valores lógicos são diferentes, trocar a ordem das proposições inverte o resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-06",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Tabelas-verdade compostas",
+  "subassunto": "Determinação de valores lógicos a partir de proposições falsas e avaliação com conectivos",
+  "dificuldade": 5,
+  "raciocinio": "Use o único caso de falsidade da condicional e da disjunção inclusiva para fixar p, q e r, depois substitua respeitando cada negação.",
+  "enunciado": "Considere que os símbolos ~, ∨, →, ↔ e ⊻ representem, respectivamente, a negação, a disjunção inclusiva, a condicional, a bicondicional e a disjunção exclusiva. Se a proposição (p → q) tem valor lógico falso e a proposição (q ∨ r) também tem valor lógico falso, então a proposição composta (p ↔ ~r) ⊻ (~q → r) tem valor lógico verdadeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para (p → q) ser falsa, p precisa ser verdadeira e q precisa ser falsa. Para (q ∨ r) também ser falsa, tanto q quanto r precisam ser falsas, fechando p = V, q = F e r = F. Substituindo na fórmula final: ~r é V, logo (p ↔ ~r) equivale a (V ↔ V), que é V; já ~q é V, logo (~q → r) equivale a (V → F), que é F. Na disjunção exclusiva, um lado verdadeiro e outro falso (V ⊻ F) resultam em verdadeiro.",
+  "pegadinha": "Exige aplicar duas negações internas antes de avaliar a bicondicional e a condicional; qualquer descuido em ~q ou ~r inverte o resultado final da disjunção exclusiva.",
+  "conhecimento": "A condicional só é falsa em V → F e a disjunção inclusiva só é falsa em F ∨ F, permitindo determinar com precisão os valores das proposições simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-07",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Negação de proposições compostas",
+  "subassunto": "Negação da conjunção combinada com equivalência condicional",
+  "dificuldade": 5,
+  "raciocinio": "Negue primeiro a conjunção trocando “e” por “ou” e depois verifique se a condicional proposta equivale realmente a essa disjunção.",
+  "enunciado": "Considere a proposição P: “O condutor não excedeu o limite de velocidade e o etilômetro registrou resultado negativo”. A proposição “Se o condutor excedeu o limite de velocidade, então o etilômetro não registrou resultado negativo” corresponde à negação lógica de P.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Chamando de A “o condutor excedeu o limite de velocidade” e de B “o etilômetro registrou resultado negativo”, temos P = (~A ∧ B). Pela regra de negação da conjunção, ~P equivale a (A ∨ ~B), isto é, “o condutor excedeu o limite ou o etilômetro não registrou resultado negativo”. Ao transformar essa disjunção em condicional, seria preciso negar a primeira parte (~A → ~B), e não mantê-la como fez o enunciado (A → ~B). Basta testar A = F e B = V: P fica verdadeira, então ~P deveria ser falsa, mas A → ~B (F → F) dá verdadeira.",
+  "pegadinha": "Converte a disjunção (A ∨ ~B) em condicional sem negar o primeiro termo, explorando o esquecimento da troca de sinal na equivalência entre “ou” e “se... então”.",
+  "conhecimento": "A negação de (~A ∧ B) é (A ∨ ~B), cuja forma condicional equivalente é (~A → ~B) ou (B → A), nunca (A → ~B).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-08",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Negação da condicional",
+  "subassunto": "Manutenção do antecedente disjuntivo e negação do termo “nunca” no consequente",
+  "dificuldade": 5,
+  "raciocinio": "Na negação da condicional, mantenha toda a primeira parte igual, troque o conectivo por “e” e negue a segunda lembrando que o oposto de “nunca” não é “sempre”.",
+  "enunciado": "Dadas as proposições p: “A rodovia está interditada ou há neblina densa” e q: “O posto nunca suspende a fiscalização noturna”, a negação lógica da condicional p → q é corretamente expressa pela proposição “A rodovia está interditada ou há neblina densa, e o posto suspende a fiscalização noturna em algum momento”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Negar uma condicional (p → q) exige manter o antecedente p exatamente como está, usar o conectivo “e” e negar o consequente q, obtendo (p ∧ ~q). Assim, a parte “A rodovia está interditada ou há neblina densa” permanece inalterada, sem trocar “ou” por “e”. Já a negação de “nunca suspende” é “suspende em algum momento”, pois basta uma única suspensão para derrubar a ideia de que algo nunca acontece.",
+  "pegadinha": "Induz o candidato a negar também a disjunção dentro de p ou a achar que a negação de “nunca” deveria ser “sempre”.",
+  "conhecimento": "A negação da condicional p → q é p ∧ ~q, mantendo o antecedente intacto e negando “nunca” com “em algum momento” (ou “pelo menos uma vez”).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-09",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências lógicas",
+  "subassunto": "Contrapositiva de condicional com conjunção no consequente e dupla negação",
+  "dificuldade": 5,
+  "raciocinio": "Inverta antecedente e consequente negando ambos os lados e aplique a negação da conjunção para trocar “e” por “ou”.",
+  "enunciado": "A proposição “Se o motorista não apresenta a licença obrigatória, então o veículo é retido e a carga fica apreendida” é logicamente equivalente à proposição “Se o veículo não é retido ou a carga não fica apreendida, então o motorista apresenta a licença obrigatória”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proposição original tem a forma ~A → (B ∧ C), em que A é apresentar a licença, B é reter o veículo e C é apreender a carga. Pela equivalência da contrapositiva, invertemos a ordem e negamos os dois lados, obtendo ~(B ∧ C) → ~(~A). Aplicando a negação da conjunção no primeiro lado, ~(B ∧ C) vira (~B ∨ ~C), enquanto a dupla negação ~(~A) volta a ser A, exatamente como apresentado na segunda frase.",
+  "pegadinha": "Combina inversão da condicional, dupla negação e troca de “e” por “ou”, fazendo parecer estranho que o “e” original vire “ou” numa frase equivalente.",
+  "conhecimento": "Na contrapositiva de uma condicional cujo consequente é uma conjunção, a negação do consequente transforma o conectivo “e” em “ou”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-10",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Equivalências lógicas",
+  "subassunto": "Transformação da disjunção inclusiva em condicional e erro da recíproca",
+  "dificuldade": 5,
+  "raciocinio": "Converta cada condicional proposta em disjunção (negando a primeira parte e mantendo a segunda) e compare ambas com a frase original.",
+  "enunciado": "A proposição composta P: “A equipe reforça a barreira ou o desvio permanece bloqueado” é logicamente equivalente tanto à proposição “Se a equipe não reforça a barreira, então o desvio permanece bloqueado” quanto à proposição “Se o desvio permanece bloqueado, então a equipe não reforça a barreira”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Chamando de A “a equipe reforça a barreira” e de B “o desvio permanece bloqueado”, temos P = (A ∨ B). A primeira condicional (~A → B) equivale a (A ∨ B) e está correta. Contudo, a segunda condicional (B → ~A) equivale a (~B ∨ ~A), que fica falsa quando A e B são ambas verdadeiras, enquanto P permanece verdadeira. Para ser equivalente a P, a segunda condicional deveria ser (~B → A), ou seja, “se o desvio não permanece bloqueado, então a equipe reforça a barreira”.",
+  "pegadinha": "Apresenta uma primeira equivalência certa e uma segunda que só faria sentido se o “ou” inicial impedisse que os dois fatos acontecessem juntos.",
+  "conhecimento": "A disjunção inclusiva (A ∨ B) equivale a (~A → B) e a (~B → A), mas não equivale a (B → ~A), pois no “ou” inclusivo ambas as partes podem ser verdadeiras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-nivelamento-08-11",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Valoração e dedução lógica",
+  "subassunto": "Conclusões a partir de condicional falsa com conjunção e disjunção",
+  "dificuldade": 5,
+  "raciocinio": "Como a condicional inteira é falsa, force o antecedente a ser verdadeiro e o consequente a ser falso, respeitando cada “não” no texto.",
+  "enunciado": "Sabendo-se que a proposição “Se o radar está calibrado e o relatório não foi arquivado, então a autuação é anulada ou o condutor não recebe pontuação” possui valor lógico falso, conclui-se corretamente que o relatório não foi arquivado, a autuação não é anulada e o condutor recebe pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Uma condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Como o antecedente é uma conjunção verdadeira, suas duas partes são verdadeiras: o radar está calibrado e o relatório não foi arquivado. Como o consequente é uma disjunção inclusiva falsa, suas duas partes são falsas: “a autuação é anulada” é falsa (logo, não é anulada) e “o condutor não recebe pontuação” é falsa (logo, o condutor recebe pontuação). Todas as três conclusões do item são obrigatórias.",
+  "pegadinha": "Coloca negações tanto no antecedente quanto no consequente para confundir o sinal final de cada proposição simples.",
+  "conhecimento": "Quando (X ∧ Y) → (Z ∨ W) é falsa, necessariamente X e Y são verdadeiras e Z e W são falsas, invertendo o valor de qualquer parte que já contenha negação.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-nivelamento-08-12",
   "materia": "rlm",
   "aula": "rlm-01",
@@ -4320,1686 +6000,6 @@ export const FX_05: QuestaoCurso[] = [
   "explicacao": "O art. 121 do CP pune quem mata. Quem só empresta a arma não mata, e seu ato não se encaixa direto nesse artigo. A ligação é feita pelo art. 29, que pune quem concorre para o crime. Isso se chama adequação típica mediata. Na tentativa, a ponte é o art. 14, II. Na omissão do garantidor, é o art. 13, § 2º.",
   "pegadinha": "Supor que o partícipe realiza o tipo penal por conta própria.",
   "conhecimento": "CP, arts. 13, § 2º, 14, II, e 29 (normas de extensão).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-03",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Omissão",
-  "subassunto": "Teoria normativa da omissão",
-  "dificuldade": 5,
-  "raciocinio": "Na omissão, o nexo é criado pela lei, não pela física.",
-  "enunciado": "Nos crimes omissivos impróprios, o Código Penal adotou a teoria naturalística, pela qual o garantidor responde pelo resultado porque sua inércia foi a causa física do evento que ele devia e podia evitar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem fica parado não causa nada no mundo físico. Do nada, nada surge. A ligação entre a omissão e o resultado vem da lei, que impõe a certas pessoas o dever de agir (CP, art. 13, § 2º). Por isso, a teoria adotada é a normativa. O trecho “devia e podia” está correto, mas a teoria e a justificativa estão erradas.",
-  "pegadinha": "O fim do item repete a letra da lei e ajuda a esconder a troca da teoria.",
-  "conhecimento": "CP, art. 13, § 2º; teoria normativa da omissão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-04",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo",
-  "subassunto": "Crimes incompatíveis com dolo eventual",
-  "dificuldade": 5,
-  "raciocinio": "A lei diz “sabe”? Então não serve “talvez”.",
-  "enunciado": "Não comete denunciação caluniosa quem, em dúvida sobre a autoria, noticia o fato à polícia e dá causa à investigação de pessoa inocente, pois o tipo exige ciência da inocência, sendo inadmissível o dolo eventual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 339 do CP fala em imputar crime a alguém “de que o sabe inocente”. A lei pede certeza, e quem tem dúvida não sabe. O dolo eventual, em que a pessoa aceita o risco, não é suficiente. O mesmo ocorre quando outro tipo usa a expressão “sabe” para exigir dolo direto.",
-  "pegadinha": "A dúvida com aceitação do risco parece dolo eventual, mas esse tipo não o aceita.",
-  "conhecimento": "CP, art. 339; dolo direto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-05",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Tipicidade",
-  "subassunto": "Teoria dos elementos negativos do tipo",
-  "dificuldade": 5,
-  "raciocinio": "Tipo total: havendo justificante, o fato é atípico.",
-  "enunciado": "Para a teoria dos elementos negativos do tipo, as causas de justificação integram a ilicitude, formando, com o fato típico, o chamado tipo total de injusto, razão pela qual sua presença mantém íntegra a tipicidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nessa teoria, as excludentes ficam dentro do próprio tipo, como requisitos que não podem estar presentes. É como se o homicídio fosse “matar alguém, salvo em legítima defesa”. Assim, a presença da excludente afasta a própria tipicidade. A expressão tipo total de injusto está certa, mas o efeito descrito está trocado.",
-  "pegadinha": "O efeito descrito é o da teoria majoritária, e não o da teoria citada.",
-  "conhecimento": "Elementos negativos do tipo: excludente dentro do tipo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-06",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo",
-  "subassunto": "Teorias adotadas pelo Código",
-  "dificuldade": 5,
-  "raciocinio": "Previu e quis: direto. Previu e aceitou: eventual. Previu e confiou: culpa consciente.",
-  "enunciado": "Ao tratar do crime doloso, o Código Penal adotou a teoria da representação, segundo a qual basta ao dolo que o agente tenha previsto o resultado como possível, ainda que confie sinceramente em sua não ocorrência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Código adotou duas teorias: a da vontade, no dolo direto (“quis o resultado”), e a do assentimento, no dolo eventual (“assumiu o risco de produzi-lo”). Só prever não basta. Quem prevê e confia que nada vai acontecer age com culpa consciente. Pela teoria da representação, essa pessoa teria dolo.",
-  "pegadinha": "Prever é necessário nas duas figuras, mas não é suficiente para o dolo.",
-  "conhecimento": "CP, art. 18, I; teorias da vontade e do assentimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-07",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Culpa",
-  "subassunto": "Imperícia e falta de habilitação",
-  "dificuldade": 5,
-  "raciocinio": "Imperícia: profissional habilitado que não domina a técnica.",
-  "enunciado": "Segundo a doutrina, a imperícia pressupõe habilitação para a arte, profissão ou ofício, de modo que o leigo que causa lesão ao realizar procedimento privativo de médico age com imprudência, e não com imperícia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Imperícia é a falta de aptidão técnica de quem está autorizado a exercer a atividade, como o cirurgião que erra por não dominar a técnica. O leigo que se mete a operar faz algo arriscado sem poder fazer: é imprudência. Mesmo o profissional pode ser imprudente ou negligente, conforme o caso.",
-  "pegadinha": "Falta de conhecimento técnico parece sempre imperícia, mas primeiro é preciso ser da área.",
-  "conhecimento": "CP, art. 18, II: imprudência, negligência e imperícia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-08",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Culpa",
-  "subassunto": "Previsibilidade objetiva e subjetiva",
-  "dificuldade": 5,
-  "raciocinio": "Objetiva: pessoa comum. Subjetiva: aquele agente.",
-  "enunciado": "A previsibilidade objetiva, elemento da tipicidade do crime culposo, deve ser aferida conforme as condições pessoais do agente, como idade, grau de instrução e experiência de vida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A previsibilidade objetiva usa como medida uma pessoa comum, de prudência média, colocada naquela situação. Se essa pessoa podia prever o resultado, o requisito está presente. As condições pessoais do autor servem para a previsibilidade subjetiva, analisada depois, na culpabilidade.",
-  "pegadinha": "A posição na tipicidade está certa, e o que foi trocado é a medida usada.",
-  "conhecimento": "Elementos do crime culposo: previsibilidade objetiva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-09",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Resultado",
-  "subassunto": "Resultado jurídico e naturalístico",
-  "dificuldade": 5,
-  "raciocinio": "Resultado jurídico: todo crime tem. Naturalístico: nem todo crime tem.",
-  "enunciado": "A violação de domicílio, crime de mera conduta, não produz resultado naturalístico, mas apresenta resultado jurídico, pois todo crime implica lesão ou perigo de lesão ao bem protegido pela norma.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Resultado naturalístico é mudança no mundo exterior, como a morte ou a perda de um bem. Alguns crimes não têm essa mudança. Resultado jurídico é a ofensa ao bem protegido, e isso existe em todos eles. Ao entrar na casa alheia sem permissão, o agente já fere a tranquilidade do lar (CP, art. 150).",
-  "pegadinha": "Ler que o crime não tem resultado e concluir que não há nenhum tipo de resultado.",
-  "conhecimento": "CP, art. 150; resultado jurídico (normativo) e naturalístico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-10",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Nexo causal",
-  "subassunto": "Limite à regressão causal",
-  "dificuldade": 5,
-  "raciocinio": "Primeiro, é causa? Depois, houve dolo ou culpa?",
-  "enunciado": "Pela teoria da equivalência dos antecedentes, a fabricação lícita da arma integra a cadeia causal do homicídio cometido pelo comprador, mas o fabricante não responde pelo crime por não ter agido com dolo nem com culpa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Faça o teste: sem a arma, aquela morte não teria ocorrido daquele modo. Então, a fabricação é causa física. Só que causar não é o mesmo que responder. Sem dolo e sem culpa não há crime (CP, arts. 18 e 19). É esse filtro que impede de voltar sem fim na cadeia de causas.",
-  "pegadinha": "Negar que a fabricação seja causa só porque a punição seria absurda.",
-  "conhecimento": "CP, arts. 13, caput, 18 e 19.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-11",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Crime preterdoloso",
-  "subassunto": "Latrocínio e preterdolo",
-  "dificuldade": 5,
-  "raciocinio": "Matou por querer, pela violência do roubo? Continua latrocínio.",
-  "enunciado": "O latrocínio é crime essencialmente preterdoloso, pois a morte, resultado que agrava o roubo, há de decorrer de culpa do agente, configurando-se, se houver dolo quanto a ela, concurso entre roubo e homicídio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O latrocínio é roubo qualificado pelo resultado morte (CP, art. 157, § 3º, II). A morte pode vir de dolo ou de culpa, desde que resulte da violência usada no roubo. Preterdoloso é só o caso em que há dolo no começo e culpa no fim, como na lesão corporal seguida de morte (art. 129, § 3º).",
-  "pegadinha": "Todo preterdoloso é qualificado pelo resultado, mas nem todo qualificado pelo resultado é preterdoloso.",
-  "conhecimento": "CP, arts. 19, 129, § 3º, e 157, § 3º, II.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x04-12",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Nexo causal",
-  "subassunto": "Equivalência e causalidade adequada",
-  "dificuldade": 5,
-  "raciocinio": "Regra: equivalência. Exceção do § 1º: causalidade adequada.",
-  "enunciado": "Ao dispor que se considera causa a ação ou omissão sem a qual o resultado não teria ocorrido, o Código Penal adotou como regra a teoria da causalidade adequada, reservando a da equivalência dos antecedentes à superveniência de causa relativamente independente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os nomes estão trocados. A frase “sem a qual o resultado não teria ocorrido” é a da equivalência dos antecedentes, regra do art. 13, caput. A causalidade adequada aparece como exceção no § 1º: a causa posterior que, por si só, produz o resultado afasta a imputação, e o agente responde só pelos atos já praticados.",
-  "pegadinha": "A citação da lei está perfeita. O erro está no nome da teoria.",
-  "conhecimento": "CP, art. 13, caput e § 1º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-01",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Estado de necessidade",
-  "subassunto": "Dever de indenizar o terceiro inocente",
-  "dificuldade": 5,
-  "raciocinio": "Bem de inocente sacrificado: sem crime, mas com indenização.",
-  "enunciado": "Reconhecido na esfera penal o estado de necessidade de quem, para desviar de pedestre surgido de repente por culpa própria, colide com veículo regularmente estacionado, fica afastado o dever de indenizar o dono deste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O dono do carro estacionado não causou o perigo. Quando se sacrifica o bem de um terceiro inocente, o estado de necessidade é chamado de agressivo. Não há crime, mas continua o dever de indenizar (Código Civil, art. 929). Quem paga pode depois cobrar do verdadeiro causador do perigo (art. 930).",
-  "pegadinha": "A ideia de que o fato lícito na esfera penal nunca gera indenização.",
-  "conhecimento": "CP, art. 24; Código Civil, arts. 188, II, 929 e 930.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-02",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Estado de necessidade",
-  "subassunto": "Perigo provocado por culpa",
-  "dificuldade": 5,
-  "raciocinio": "Criou o perigo de propósito: não pode alegar. Por descuido: pode.",
-  "enunciado": "Conforme a doutrina majoritária, quem provoca incêndio por imprudência pode invocar o estado de necessidade em relação à lesão causada a terceiro durante a fuga, sem prejuízo de responder pelo incêndio culposo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 24 do CP nega a excludente a quem provocou o perigo “por sua vontade”. Para a maioria dos autores, a expressão se refere ao dolo. Quem causou o perigo só por descuido ainda pode se salvar com amparo da lei. Ele responde, porém, pelo crime culposo que já tinha praticado.",
-  "pegadinha": "Estender a vedação, que trata do perigo criado de propósito, ao perigo criado por descuido.",
-  "conhecimento": "CP, arts. 24, caput, e 250, § 2º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-03",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Legítima defesa",
-  "subassunto": "Ataque de animal",
-  "dificuldade": 5,
-  "raciocinio": "Perigo de animal ou coisa: necessidade. Agressão humana: legítima defesa.",
-  "enunciado": "Quem abate cão que o ataca espontaneamente age em estado de necessidade, mas, se o ataque foi ordenado pelo dono do animal, a hipótese é de legítima defesa, por se tratar de agressão humana.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Agressão é conduta de pessoa. O animal que ataca sozinho cria um perigo, e afastar um perigo é estado de necessidade. Se o dono manda o cão atacar, o animal vira um instrumento, como uma arma. A agressão passa a ser do dono, e a reação é legítima defesa.",
-  "pegadinha": "O ataque parece igual nos dois casos, mas a origem dele é diferente.",
-  "conhecimento": "CP, arts. 24 e 25.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-04",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Legítima defesa",
-  "subassunto": "Possibilidade de fuga",
-  "dificuldade": 5,
-  "raciocinio": "Necessidade: se der, fuja. Legítima defesa: não precisa fugir.",
-  "enunciado": "A exemplo do que ocorre no estado de necessidade, a legítima defesa tem caráter subsidiário, de modo que não aproveita ao agredido que, podendo fugir com segurança, opta por repelir a agressão injusta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No estado de necessidade, o perigo não podia “de outro modo” ser evitado. Se dava para fugir, a excludente não vale. Na legítima defesa, o art. 25 do CP não faz essa exigência. Ninguém é obrigado a recuar diante de uma agressão injusta. O que a lei cobra é meio necessário e uso moderado.",
-  "pegadinha": "Levar um requisito verdadeiro do estado de necessidade para a legítima defesa.",
-  "conhecimento": "CP, arts. 24 e 25; commodus discessus (saída mais cômoda).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-05",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Estado de necessidade",
-  "subassunto": "Perigo atual e agressão iminente",
-  "dificuldade": 5,
-  "raciocinio": "Na lei: perigo só atual; agressão atual ou iminente.",
-  "enunciado": "Segundo a literalidade do Código Penal, tanto o perigo, no estado de necessidade, quanto a agressão, na legítima defesa, podem ser atuais ou iminentes, desde que não provocados dolosamente pelo agente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare os textos. O art. 24 fala apenas em “perigo atual”. O art. 25 fala em “agressão, atual ou iminente”. Parte da doutrina aceita também o perigo iminente no estado de necessidade, mas não é isso que está escrito na lei, e o item pergunta pela letra do Código.",
-  "pegadinha": "A expressão “segundo a literalidade” pede o texto da lei, e não a opinião da doutrina.",
-  "conhecimento": "CP, arts. 24, caput, e 25, caput.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-06",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Legítima defesa",
-  "subassunto": "Agressão praticada por inimputável",
-  "dificuldade": 5,
-  "raciocinio": "Injusta é a agressão sem amparo na lei, e não a de agressor culpável.",
-  "enunciado": "A agressão praticada por inimputável autoriza a legítima defesa, uma vez que a injustiça do ataque é aferida objetivamente, independentemente da culpabilidade de quem o realiza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Agressão injusta é a que contraria o Direito, e isso se verifica na etapa da ilicitude. Saber se o agressor tinha capacidade de entender é assunto da culpabilidade, que vem depois. Por isso, a vítima pode se defender do ataque de um doente mental. A doutrina só recomenda mais cautela na reação.",
-  "pegadinha": "Pensar que, se o agressor não é punido, o ataque dele seria lícito.",
-  "conhecimento": "CP, arts. 25 e 26.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-07",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Legítima defesa",
-  "subassunto": "Defesa real contra defesa putativa",
-  "dificuldade": 5,
-  "raciocinio": "Real contra putativa: cabe. Real contra real: não cabe.",
-  "enunciado": "Não se admite legítima defesa real contra quem atua em legítima defesa putativa, pois este, por supor sinceramente que será atacado, não pratica agressão injusta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem age em defesa putativa imagina um ataque que não existe. A boa-fé pode livrá-lo da pena, mas não torna lícito o ataque a um inocente. Para a pessoa atacada, a agressão é injusta, e ela pode se defender de verdade. O que não existe é legítima defesa real contra legítima defesa real.",
-  "pegadinha": "A sinceridade do erro não muda o lado de quem está sendo atacado sem motivo.",
-  "conhecimento": "CP, arts. 20, § 1º, e 25.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-08",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Estado de necessidade",
-  "subassunto": "Necessidade recíproca",
-  "dificuldade": 5,
-  "raciocinio": "Necessidade: dois direitos em conflito. Defesa: um certo e um errado.",
-  "enunciado": "Admite-se o estado de necessidade recíproco, mas não a legítima defesa real recíproca, visto que, nesta, a reação justificada de um dos envolvidos retira da conduta do outro o amparo da excludente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Dois náufragos podem disputar a mesma boia. Nenhum dos dois agrediu o outro sem razão: ambos tentam salvar um direito próprio, e os dois são amparados. Na legítima defesa é diferente. Ela exige agressão injusta. Se um se defende de forma lícita, o outro é o agressor e não pode alegar defesa.",
-  "pegadinha": "Aplicar a mesma resposta às duas excludentes.",
-  "conhecimento": "CP, arts. 24 e 25.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-09",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Estado de necessidade",
-  "subassunto": "Dever legal de enfrentar o perigo",
-  "dificuldade": 5,
-  "raciocinio": "Dever de enfrentar o perigo só impede o estado de necessidade.",
-  "enunciado": "Quem tem o dever legal de enfrentar o perigo, como o policial em serviço, não pode alegar estado de necessidade, vedação que o Código Penal estende à legítima defesa, por identidade de fundamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte reproduz a regra do art. 24, § 1º, do CP. Essa proibição, porém, só existe no estado de necessidade. O policial atacado pode agir em legítima defesa como qualquer pessoa. O art. 25, parágrafo único, ainda menciona de modo expresso o agente de segurança que protege refém.",
-  "pegadinha": "A regra verdadeira do começo dá força à extensão inventada no final.",
-  "conhecimento": "CP, arts. 24, § 1º, e 25, parágrafo único.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-10",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Causas supralegais",
-  "subassunto": "Consentimento do ofendido",
-  "dificuldade": 5,
-  "raciocinio": "O “não querer” está no tipo? Atípico. Não está? Exclui a ilicitude.",
-  "enunciado": "O consentimento do ofendido afasta a tipicidade quando o dissenso integra a descrição do crime, como na violação de domicílio, e atua como causa supralegal de exclusão da ilicitude nos demais casos de bem disponível e titular capaz.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Entrar em casa alheia só é crime se for contra a vontade de quem mora nela (CP, art. 150). Se o morador deixa entrar, falta uma parte do tipo. Em outros crimes, a falta de vontade não está escrita na lei. Neles, o consentimento pode afastar a ilicitude, mesmo sem previsão no art. 23, se o bem for disponível.",
-  "pegadinha": "Dizer que o consentimento tem sempre o mesmo efeito.",
-  "conhecimento": "CP, arts. 23 e 150; causa supralegal de justificação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-11",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Legítima defesa",
-  "subassunto": "Legítima defesa sucessiva",
-  "dificuldade": 5,
-  "raciocinio": "Excesso é agressão nova e autoriza defesa.",
-  "enunciado": "Cessada a agressão, se o agredido prossegue golpeando o agressor já dominado, este não poderá invocar legítima defesa contra tais golpes, por ter dado causa, com a agressão inicial, à situação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A defesa só é legítima enquanto existe agressão. Quando o agressor já está dominado, continuar a bater é excesso, e o excesso é uma nova agressão injusta. Contra ela, o agressor inicial pode se defender. É a legítima defesa sucessiva. Ter começado a briga não lhe tira o direito de se proteger do excesso.",
-  "pegadinha": "O senso comum diz que quem começou perde qualquer direito.",
-  "conhecimento": "CP, arts. 23, parágrafo único, e 25.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x05-12",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Estrito cumprimento do dever legal",
-  "subassunto": "Comunicação ao particular",
-  "dificuldade": 5,
-  "raciocinio": "Excludente de ilicitude é do fato, e todos que participam dele aproveitam.",
-  "enunciado": "O particular que, chamado pelos policiais, auxilia no arrombamento de porta durante o regular cumprimento de mandado de busca é também alcançado pelo estrito cumprimento do dever legal, dada a natureza objetiva da excludente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei permite arrombar a porta quando o morador desobedece à ordem de abrir (CPP, art. 245, § 2º). O fato se torna lícito. Um mesmo fato não pode ser lícito para o policial e ilícito para quem o ajudou. Por isso, a excludente alcança coautores e partícipes. O excesso, se houver, é punido (CP, art. 23, parágrafo único).",
-  "pegadinha": "Reservar a excludente só para servidores públicos.",
-  "conhecimento": "CP, art. 23, III; CPP, art. 245, § 2º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-01",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Teorias da culpabilidade",
-  "subassunto": "Teoria limitada",
-  "dificuldade": 5,
-  "raciocinio": "Errou o fato: tipo. Errou o que a lei permite: proibição.",
-  "enunciado": "Pela teoria limitada da culpabilidade, o erro sobre a situação de fato de uma causa de justificação recebe tratamento de erro de tipo, ao passo que o erro sobre a existência ou os limites dessa causa é erro de proibição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Imagine dois enganos na legítima defesa. No primeiro, a pessoa acha que está sendo atacada e não está: errou sobre o fato, e vale a regra do erro de tipo (CP, art. 20, § 1º). No segundo, ela vê o fato certo, mas acha que a lei permite mais do que permite: é erro de proibição (art. 21). Essa é a teoria adotada pelo Código.",
-  "pegadinha": "A teoria extremada trata os dois enganos como erro de proibição.",
-  "conhecimento": "CP, art. 20, § 1º, e art. 21; teoria limitada da culpabilidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-02",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Teorias da culpabilidade",
-  "subassunto": "Psicológico-normativa e normativa pura",
-  "dificuldade": 5,
-  "raciocinio": "Normativa pura: culpabilidade sem dolo e sem culpa.",
-  "enunciado": "Na teoria psicológico-normativa, dolo e culpa migraram para o fato típico, permanecendo na culpabilidade a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O item descreve a teoria normativa pura, ligada ao finalismo. Na psicológico-normativa, o dolo e a culpa ainda estavam dentro da culpabilidade, ao lado da imputabilidade e da exigibilidade de conduta diversa. A mudança do dolo e da culpa para o fato típico só veio depois.",
-  "pegadinha": "A descrição está perfeita, só que pertence à teoria seguinte.",
-  "conhecimento": "Psicológica, psicológico-normativa e normativa pura.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-03",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Imputabilidade",
-  "subassunto": "Critério biopsicológico",
-  "dificuldade": 5,
-  "raciocinio": "Doença mental: doença + incapacidade na hora do fato.",
-  "enunciado": "Comprovado por perícia que o réu era portador de esquizofrenia ao tempo do crime, impõe-se o reconhecimento da inimputabilidade, sendo dispensável apurar se ele compreendia o caráter ilícito do fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para a doença mental, o Código adota o critério biopsicológico (art. 26). São duas exigências: a doença e, por causa dela, a total incapacidade de entender o fato ou de se controlar naquele momento. A doença sozinha não basta. O critério puramente biológico só vale para os menores de dezoito anos.",
-  "pegadinha": "O laudo que confirma a doença parece resolver tudo.",
-  "conhecimento": "CP, art. 26, caput (biopsicológico), e art. 27 (biológico).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-04",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Imputabilidade",
-  "subassunto": "Maioridade durante crime permanente",
-  "dificuldade": 5,
-  "raciocinio": "Crime permanente: vale a idade enquanto ele ainda está acontecendo.",
-  "enunciado": "O agente que, aos dezessete anos, participa do início de um sequestro e nele persiste até depois de completar dezoito anos, mantendo a vítima em cativeiro, responderá criminalmente como imputável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O sequestro é crime permanente: a consumação se prolonga enquanto a vítima está presa. Depois do aniversário de dezoito anos, o agente continuou praticando o crime, já imputável. Por isso, responde na esfera criminal. Seria diferente se o crime fosse instantâneo e tivesse terminado antes dos dezoito anos.",
-  "pegadinha": "Olhar só o começo da ação e concluir que cabe apenas medida socioeducativa.",
-  "conhecimento": "CP, arts. 4º, 27 e 148.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-05",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Imputabilidade",
-  "subassunto": "Absolvição imprópria",
-  "dificuldade": 5,
-  "raciocinio": "Inimputável: absolve e trata. Semi-imputável: condena, e a pena pode ser trocada.",
-  "enunciado": "Ao reconhecer que o autor de fato típico e ilícito era inteiramente incapaz, por doença mental, de compreender a ilicitude, o juiz proferirá sentença condenatória e substituirá a pena por medida de segurança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inimputável não tem culpabilidade, e sem ela não há condenação. A sentença é absolutória imprópria: absolve, mas impõe medida de segurança (CPP, art. 386, parágrafo único, III). Condenar e trocar a pena pela medida de segurança é possível para o semi-imputável, que tem a capacidade apenas reduzida (CP, art. 98).",
-  "pegadinha": "A medida de segurança aparece nos dois casos, e o que muda é o tipo de sentença.",
-  "conhecimento": "CPP, art. 386, parágrafo único, III; CP, arts. 26, 97 e 98.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-06",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Medida de segurança",
-  "subassunto": "Limite de duração",
-  "dificuldade": 5,
-  "raciocinio": "Teto da medida de segurança: pena máxima prevista para o crime.",
-  "enunciado": "Embora o Código Penal preveja prazo indeterminado para a medida de segurança, o STJ firmou que sua duração não pode ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 97, § 1º, do CP diz que a medida dura enquanto não cessar a periculosidade. Como não existe sanção perpétua, a Súmula 527 do STJ criou um teto: a pena máxima prevista em lei para aquele crime. Não se usa a pena que seria aplicada no caso, e sim a prevista em abstrato.",
-  "pegadinha": "Confundir com a pena aplicada em concreto ou com o limite geral de quarenta anos do art. 75.",
-  "conhecimento": "CP, art. 97, § 1º; Súmula 527 do STJ.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-07",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Imputabilidade",
-  "subassunto": "Embriaguez acidental incompleta",
-  "dificuldade": 5,
-  "raciocinio": "Inteiramente incapaz: isento. Sem a plena capacidade: pena menor.",
-  "enunciado": "É isento de pena o agente que, por embriaguez proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Repare em “plena capacidade”. Quem não tinha a capacidade plena ainda tinha uma parte dela: a embriaguez era incompleta. Nesse caso, o art. 28, § 2º, do CP só permite reduzir a pena, de um a dois terços. A isenção exige embriaguez completa e agente inteiramente incapaz (art. 28, § 1º).",
-  "pegadinha": "As duas frases da lei são quase iguais: “inteiramente incapaz” isenta, “não possuía a plena capacidade” reduz.",
-  "conhecimento": "CP, art. 28, §§ 1º e 2º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-08",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Consciência da ilicitude",
-  "subassunto": "Basta o conhecimento potencial",
-  "dificuldade": 5,
-  "raciocinio": "Podia saber? Responde com pena menor. Não podia saber? Isento.",
-  "enunciado": "Quem pratica o fato sem consciência atual de sua ilicitude, embora pudesse alcançá-la nas circunstâncias, tem a culpabilidade excluída, subsistindo apenas eventual responsabilidade civil.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A culpabilidade pede só a consciência potencial da ilicitude. Basta que a pessoa pudesse saber que o ato era proibido. Se podia saber e não soube, o erro era evitável: ela responde pelo crime, com a pena reduzida de um sexto a um terço (CP, art. 21). Só o erro inevitável isenta de pena.",
-  "pegadinha": "“Sem consciência atual” parece suficiente para afastar a culpa.",
-  "conhecimento": "CP, art. 21, caput e parágrafo único.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-09",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Exigibilidade de conduta diversa",
-  "subassunto": "Coação moral resistível",
-  "dificuldade": 5,
-  "raciocinio": "Irresistível: só o coator responde. Resistível: respondem os dois.",
-  "enunciado": "Sendo resistível a coação moral, o coagido responde pelo crime com pena atenuada, ao passo que o coator responde pelo mesmo fato com a pena agravada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Se dava para resistir, era possível exigir outro comportamento, e a culpabilidade continua. O coagido ganha só uma atenuante (CP, art. 65, III, “c”). Quem coage outra pessoa a executar o crime responde junto, com agravante (art. 62, II). Na coação irresistível, só o coator é punido (art. 22).",
-  "pegadinha": "Aplicar à coação resistível o efeito da irresistível, que isenta o coagido.",
-  "conhecimento": "CP, arts. 22, 62, II, e 65, III, “c”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-10",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Exigibilidade de conduta diversa",
-  "subassunto": "Obediência hierárquica",
-  "dificuldade": 5,
-  "raciocinio": "Obediência hierárquica só existe no serviço público.",
-  "enunciado": "A obediência hierárquica exclui a culpabilidade do subordinado que cumpre ordem não manifestamente ilegal, inclusive na relação entre empregado e empregador, desde que haja subordinação jurídica entre eles.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A excludente do art. 22 do CP exige relação de direito público, como a do servidor com o chefe. A subordinação do emprego privado é de outra natureza e não serve. O empregado pode até ser beneficiado por outro motivo, como a coação moral irresistível ou o erro, mas não pela obediência hierárquica.",
-  "pegadinha": "O requisito da ordem não manifestamente ilegal está certo, e a extensão ao emprego privado está errada.",
-  "conhecimento": "CP, art. 22; hierarquia de direito público.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-11",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Emoção e paixão",
-  "subassunto": "Efeitos na pena",
-  "dificuldade": 5,
-  "raciocinio": "Domínio + logo em seguida: diminuição. Influência: atenuante.",
-  "enunciado": "A emoção não exclui a imputabilidade, mas, no homicídio, o domínio de violenta emoção logo em seguida a injusta provocação da vítima é causa de diminuição de pena, e a simples influência de violenta emoção é atenuante genérica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 28, I, do CP afasta a ideia de que emoção ou paixão livram da pena. Elas podem, porém, diminuí-la. Se a pessoa está dominada pela emoção e reage logo, o homicídio é privilegiado (art. 121, § 1º). Se está só influenciada, sem exigência de reação imediata, há atenuante (art. 65, III, “c”).",
-  "pegadinha": "Trocar “domínio” por “influência” muda a fase da pena.",
-  "conhecimento": "CP, arts. 28, I, 65, III, “c”, e 121, § 1º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x06-12",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Imputabilidade",
-  "subassunto": "Embriaguez preordenada e patológica",
-  "dificuldade": 5,
-  "raciocinio": "Bebeu para cometer o crime: agrava. Doença do álcool: art. 26.",
-  "enunciado": "A embriaguez preordenada, além de não afastar a imputabilidade, agrava a pena, enquanto a patológica pode levar à isenção de pena, por receber o tratamento dado à doença mental.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na preordenada, a pessoa bebe para criar coragem de cometer o crime. Isso é agravante (CP, art. 61, II, “l”). Na patológica, a dependência do álcool já é uma doença. Se ela tirou por completo a capacidade de entender ou de se controlar, aplica-se o art. 26, como em outras doenças mentais.",
-  "pegadinha": "Achar que nenhuma forma ligada ao álcool fora do caso fortuito pode isentar de pena.",
-  "conhecimento": "CP, arts. 26, 28, II, e 61, II, “l”.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-01",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de tipo",
-  "subassunto": "Erro sobre elementar e desclassificação",
-  "dificuldade": 5,
-  "raciocinio": "Errou uma elementar? Veja se o resto da conduta forma outro crime.",
-  "enunciado": "O erro inevitável sobre a condição de funcionário público do ofendido afasta o dolo do desacato, mas não impede que o autor da ofensa responda por injúria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para haver desacato (CP, art. 331), o agente precisa saber que ofende um funcionário público. Se ele não sabe, falta dolo quanto a essa parte do crime. A vontade de ofender a pessoa, porém, continua. Por isso, resta a injúria (art. 140). Nem todo erro de tipo inevitável deixa a pessoa sem punição.",
-  "pegadinha": "A regra geral diz que o erro inevitável leva à atipicidade, mas aqui sobra outro crime.",
-  "conhecimento": "CP, arts. 20, caput, 140 e 331.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-02",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de tipo",
-  "subassunto": "Crime putativo por erro de tipo",
-  "dificuldade": 5,
-  "raciocinio": "Quer o crime, mas ele não existe: putativo. Existe, mas não sabe: erro de tipo.",
-  "enunciado": "Quem transporta talco supondo tratar-se de cocaína não responde por tráfico, por ser o crime apenas imaginário, situação inversa à de quem transporta cocaína supondo ser talco, em que falta o dolo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São dois enganos opostos. No primeiro, a pessoa quer cometer o crime, mas a substância não é droga: é o crime putativo por erro de tipo, e o fato é atípico. No segundo, existe droga de verdade, mas a pessoa não sabe: é o erro de tipo, que exclui o dolo (CP, art. 20). Como o tráfico não tem forma culposa, ela não é punida.",
-  "pegadinha": "Punir o primeiro pela má intenção. Só a intenção não forma crime.",
-  "conhecimento": "CP, art. 20, caput; Lei 11.343/2006, art. 33.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-03",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de tipo",
-  "subassunto": "Erro determinado por terceiro",
-  "dificuldade": 5,
-  "raciocinio": "Enganou de propósito: autor mediato. Enganado sem culpa: não responde.",
-  "enunciado": "O agente que, com intenção de matar, entrega a outrem veneno rotulado como remédio, levando-o a ministrá-lo à vítima, é partícipe do homicídio doloso, respondendo o executor, se inevitável seu erro, pela forma culposa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São dois enganos no item. Quem provoca o erro de propósito usa o outro como instrumento. É autor mediato, e não partícipe (CP, art. 20, § 2º). Já o executor que não tinha como perceber a troca não age com dolo nem com culpa, e não responde por nada. Só o erro evitável permitiria o crime culposo.",
-  "pegadinha": "O erro inevitável do executor aparece ligado à consequência do erro evitável.",
-  "conhecimento": "CP, art. 20, caput e § 2º; autoria mediata.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-04",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro acidental",
-  "subassunto": "Erro na execução e erro sobre a pessoa",
-  "dificuldade": 5,
-  "raciocinio": "Nos dois casos, vale a vítima pretendida.",
-  "enunciado": "No erro na execução com resultado único, diversamente do que ocorre no erro sobre a pessoa, consideram-se as condições da vítima efetivamente atingida, já que o agente identificou corretamente o alvo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas figuras são diferentes na origem. No erro sobre a pessoa, o agente confunde quem é a vítima. No erro na execução, sabe quem é, mas erra a mira. A consequência, porém, é igual: valem as condições da pessoa que ele queria atingir. O art. 73 do CP manda aplicar a regra do art. 20, § 3º.",
-  "pegadinha": "A diferença na causa do erro não cria diferença na consequência.",
-  "conhecimento": "CP, arts. 20, § 3º, e 73.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-05",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro acidental",
-  "subassunto": "Erro na execução em legítima defesa",
-  "dificuldade": 5,
-  "raciocinio": "Troque a vítima real pela visada e veja se havia legítima defesa.",
-  "enunciado": "O policial que, em legítima defesa, dispara contra agressor armado e, por erro na execução, atinge apenas terceiro continua, em regra, amparado pela excludente na esfera penal, pois se consideram as condições da pessoa visada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 73 do CP, quem erra o alvo é tratado como se tivesse acertado quem pretendia. Se tivesse acertado o agressor, estaria em legítima defesa. Logo, a excludente continua valendo no campo penal. A indenização ao terceiro inocente é outro assunto, decidido na esfera civil.",
-  "pegadinha": "O terceiro não agrediu ninguém, e isso leva a negar a excludente.",
-  "conhecimento": "CP, arts. 20, § 3º, 25 e 73.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-06",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro acidental",
-  "subassunto": "Limite do resultado diverso do pretendido",
-  "dificuldade": 5,
-  "raciocinio": "Quis o mais grave e só causou o menor? Tentativa do mais grave.",
-  "enunciado": "Quem atira para matar desafeto, erra o alvo e atinge apenas a vidraça de uma loja responde por culpa pelo resultado diverso do pretendido, ficando absorvida por este a tentativa de homicídio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 74 do CP pune o resultado diverso por culpa, “se o fato é previsto como crime culposo”. O dano não tem forma culposa. Aplicar a regra deixaria sem punição quem tentou matar. Por isso, ela é afastada, e o agente responde por tentativa de homicídio.",
-  "pegadinha": "A regra do art. 74 foi feita para o caso contrário: quis quebrar a vidraça e feriu alguém.",
-  "conhecimento": "CP, arts. 14, II, 74 e 163.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-07",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de proibição",
-  "subassunto": "Erro de proibição indireto",
-  "dificuldade": 5,
-  "raciocinio": "Fato visto certo, lei entendida errado: erro de proibição.",
-  "enunciado": "Incorre em erro de proibição indireto o proprietário que, ciente de que lesionar alguém é proibido, dispara contra ladrão desarmado em fuga por acreditar que a lei autoriza essa reação, fazendo jus à redução de pena, se evitável o erro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O proprietário viu os fatos como eram. Ele sabia que o ladrão estava desarmado e fugindo. Seu engano foi sobre o que a lei permite, isto é, sobre os limites da legítima defesa. Isso é erro de proibição indireto. Se podia ter percebido o engano, a pena cai de um sexto a um terço (CP, art. 21).",
-  "pegadinha": "Pensar em erro de tipo, que só caberia se ele errasse sobre os fatos, como imaginar uma arma.",
-  "conhecimento": "CP, arts. 21 e 25.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-08",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de proibição",
-  "subassunto": "Desconhecimento da lei",
-  "dificuldade": 5,
-  "raciocinio": "Não conhecia a lei: atenuante. Não sabia que era proibido, mas podia saber: diminuição.",
-  "enunciado": "O desconhecimento da lei é inescusável e, por isso, não repercute na pena, diversamente do erro evitável sobre a ilicitude do fato, que acarreta sua diminuição de um sexto a um terço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 21 do CP diz mesmo que o desconhecimento da lei é inescusável, ou seja, não livra da pena. Mas ele tem efeito: é circunstância atenuante (art. 65, II). Já o erro evitável sobre a ilicitude é causa de diminuição, nas frações indicadas. São efeitos diferentes, em fases diferentes do cálculo.",
-  "pegadinha": "“Inescusável” não quer dizer “sem nenhum efeito”.",
-  "conhecimento": "CP, arts. 21 e 65, II.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-09",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de proibição",
-  "subassunto": "Erro mandamental",
-  "dificuldade": 5,
-  "raciocinio": "Não viu o perigo: tipo. Viu, mas achou que não devia agir: proibição.",
-  "enunciado": "Incorre em erro de tipo o garantidor que, percebendo com exatidão o perigo corrido pela vítima, permanece inerte por acreditar que o ordenamento não lhe impõe o dever de socorrê-la.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O garantidor entendeu a situação de fato: viu o perigo. Errou sobre o que a lei manda. É erro de proibição mandamental, com os efeitos do art. 21 do CP. Haveria erro de tipo se o engano fosse sobre o fato, por exemplo, se ele achasse que a pessoa estava só brincando na água.",
-  "pegadinha": "O dever de agir aparece ligado ao tipo omissivo, e isso sugere erro de tipo.",
-  "conhecimento": "CP, arts. 13, § 2º, 20 e 21.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-10",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro acidental",
-  "subassunto": "Erro sobre o nexo causal",
-  "dificuldade": 5,
-  "raciocinio": "Quis matar, e a ação dele matou: o caminho exato não importa.",
-  "enunciado": "Se o agente, com intenção de matar a vítima por asfixia, comprime-lhe o rosto com um travesseiro, e ela morre de parada cardíaca provocada pela agressão, haverá homicídio doloso consumado, por ser acidental o erro sobre o nexo causal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O agente queria matar, agiu para isso e a morte veio da ação dele. Só a forma exata foi diferente da imaginada. Esse desvio, chamado aberratio causae, é erro acidental e não afasta o dolo. Não é o mesmo que dolo geral, em que há dois atos e a morte vem do segundo.",
-  "pegadinha": "A causa médica diferente da planejada faz pensar em tentativa.",
-  "conhecimento": "CP, arts. 13, 18, I, e 121; erro de tipo acidental.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-11",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Descriminantes putativas",
-  "subassunto": "Culpa imprópria e tentativa",
-  "dificuldade": 5,
-  "raciocinio": "Culpa comum: sem tentativa. Culpa imprópria: cabe tentativa.",
-  "enunciado": "Se o erro evitável sobre a situação de fato leva o agente a atirar contra suposto agressor, que sobrevive, é inadmissível a tentativa, pois a conduta é punida como crime culposo, categoria com ela incompatível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em regra, crime culposo não admite tentativa. Aqui está a exceção. O agente atirou porque quis acertar, só que por engano evitável sobre os fatos. A ação é dolosa, e a lei apenas a pune com a pena do crime culposo (CP, art. 20, § 1º). Isso é culpa imprópria, e nela a doutrina admite a tentativa.",
-  "pegadinha": "A regra geral é verdadeira, mas não vale para a culpa imprópria.",
-  "conhecimento": "CP, arts. 14, II, e 20, § 1º, parte final.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-geral-x07-12",
-  "materia": "penal",
-  "aula": "penal-04",
-  "topico": "Erro de tipo",
-  "subassunto": "Erro sobre elemento normativo do tipo",
-  "dificuldade": 5,
-  "raciocinio": "A palavra está escrita no crime? O erro sobre ela é de tipo.",
-  "enunciado": "Para a doutrina que prevalece, quando a expressão “indevidamente” integra a descrição legal do crime, o equívoco do agente quanto ao caráter indevido da conduta é tratado como erro de tipo, e não como erro de proibição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Normalmente, o engano sobre ser ou não permitido é erro de proibição. Mas alguns crimes trazem isso dentro do próprio texto, com palavras como “indevidamente” ou “sem justa causa”. Nesse caso, o engano recai sobre um elemento do tipo. Aplica-se o art. 20 do CP, que exclui o dolo.",
-  "pegadinha": "Todo engano sobre a licitude parece erro de proibição.",
-  "conhecimento": "CP, arts. 20, caput, 21 e 151; elemento normativo do tipo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-01",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Retratação da representação",
-  "subassunto": "Regra geral e violência doméstica",
-  "dificuldade": 5,
-  "raciocinio": "Separar os dois marcos e ver qual deles cada lei escolheu.",
-  "enunciado": "Em regra, a representação pode ser retratada até o oferecimento da denúncia; nos crimes praticados com violência doméstica contra a mulher, a renúncia à representação só é admitida perante o juiz, em audiência própria, até esse mesmo marco.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está certa: o art. 102 do Código Penal fala em oferecimento da denúncia. Na Lei Maria da Penha, a exigência de juiz e de audiência própria também está certa. O erro é o “mesmo marco”. O art. 16 dessa lei permite a renúncia antes do recebimento da denúncia, que é um momento posterior.",
-  "pegadinha": "Igualar o oferecimento (ato do MP) ao recebimento (ato do juiz).",
-  "conhecimento": "Regra geral: até o oferecimento. Lei Maria da Penha: antes do recebimento, perante o juiz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-02",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Ação penal privada subsidiária",
-  "subassunto": "Início do prazo de seis meses",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar a partir de quando a vítima poderia agir.",
-  "enunciado": "Na ação penal privada subsidiária da pública, a decadência do direito de queixa conta-se do dia em que se esgota o prazo para o oferecimento da denúncia, e não do dia em que o ofendido veio a saber quem é o autor do crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O prazo de seis meses tem dois pontos de partida diferentes. Na ação privada comum e na representação, ele começa quando a vítima descobre quem é o autor. Na subsidiária, a vítima só pode agir depois que o MP perde o prazo. Por isso, o art. 103 do Código Penal manda contar do fim do prazo da denúncia.",
-  "pegadinha": "Aplicar à subsidiária o marco da ação privada comum.",
-  "conhecimento": "Perdido esse prazo pela vítima, o MP ainda pode denunciar, enquanto não houver prescrição.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-03",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Perdão do ofendido",
-  "subassunto": "Concurso de querelados",
-  "dificuldade": 5,
-  "raciocinio": "Juntar as duas regras: extensão a todos e efeito só para quem aceita.",
-  "enunciado": "O perdão concedido a um dos querelados a todos aproveita, sem que produza, todavia, efeito em relação ao querelado que o recusa, contra o qual a ação penal privada prosseguirá.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O perdão é bilateral: só vale para quem aceita. Dado a um dos acusados, ele alcança os outros, porque a vítima não pode escolher quem quer punir. Mas quem prefere provar a inocência pode recusar, e o processo segue só contra essa pessoa (CP, art. 106, I e III; CPP, art. 51).",
-  "pegadinha": "Achar que o perdão se impõe também a quem o recusou.",
-  "conhecimento": "A renúncia é unilateral e vem antes da ação. O perdão depende de aceitação e vem depois da queixa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-04",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Perdão do ofendido",
-  "subassunto": "Pluralidade de ofendidos",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a pluralidade está do lado de quem ofende ou de quem foi ofendido.",
-  "enunciado": "Se duas pessoas forem vítimas do mesmo crime de ação penal privada, o perdão concedido por uma delas e aceito pelo querelado extingue a punibilidade também quanto ao direito da outra, em razão da indivisibilidade da ação penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A indivisibilidade olha para os autores: a queixa contra um obriga ao processo de todos. Ela não permite que uma vítima decida pela outra. O art. 106, II, do Código Penal diz que o perdão de um dos ofendidos não prejudica o direito dos outros. A segunda vítima pode continuar com a sua queixa.",
-  "pegadinha": "Usar a indivisibilidade, que vale entre os autores, para juntar as vítimas.",
-  "conhecimento": "Perdão a um autor aproveita aos outros autores. Perdão de uma vítima não atinge as outras vítimas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-05",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Renúncia ao direito de queixa",
-  "subassunto": "Indenização do dano",
-  "dificuldade": 5,
-  "raciocinio": "Conferir de qual lei o item fala antes de decidir.",
-  "enunciado": "Segundo o Código Penal, a prática de ato incompatível com a vontade de exercer o direito de queixa importa renúncia tácita, efeito que não se extrai, porém, do fato de o ofendido receber a indenização do dano causado pelo crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A renúncia pode ser expressa ou tácita. A tácita nasce de um ato que não combina com a vontade de processar, como convidar o autor para padrinho de casamento. Receber indenização não entra nessa conta, pois a vítima só está recuperando o prejuízo (CP, art. 104, parágrafo único). Cuidado com o juizado especial: ali, o acordo civil homologado pelo juiz implica renúncia (Lei 9.099/1995, art. 74).",
-  "pegadinha": "Tratar o recebimento da indenização como desistência de punir.",
-  "conhecimento": "No juizado, o que gera a renúncia é o acordo homologado, por regra própria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-06",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Ação penal privada personalíssima",
-  "subassunto": "Morte do ofendido",
-  "dificuldade": 5,
-  "raciocinio": "Reconhecer o crime do art. 236 e lembrar a sua regra própria.",
-  "enunciado": "No crime de induzimento a erro essencial e ocultação de impedimento ao casamento, falecido o contraente enganado antes da queixa, o direito de ação transmite-se ao ascendente, ao descendente ou ao irmão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Esse crime, do art. 236 do Código Penal, é o exemplo de ação privada personalíssima. A queixa só pode ser dada pelo contraente enganado, e o direito morre com ele. A lista de sucessores (cônjuge, ascendente, descendente e irmão) vale para a ação privada comum, não para esta.",
-  "pegadinha": "Aplicar a sucessão da ação privada comum a um crime em que só a vítima pode agir.",
-  "conhecimento": "Na personalíssima não há sucessão por morte nem queixa dada por representante legal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-07",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Requisição do Ministro da Justiça",
-  "subassunto": "Prazo",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a quem o art. 38 do CPP dirige o prazo.",
-  "enunciado": "A requisição do Ministro da Justiça, condição de procedibilidade exigida em alguns crimes de ação pública, sujeita-se ao prazo decadencial de seis meses que a lei fixa para a representação do ofendido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A requisição é mesmo condição para o MP denunciar em certos crimes, como os contra a honra do Presidente da República. Mas a lei só deu prazo decadencial à queixa e à representação (CPP, art. 38). Como não há prazo para o ministro, ele pode requisitar enquanto o crime não prescrever.",
-  "pegadinha": "Estender à requisição o prazo que a lei só criou para o ofendido.",
-  "conhecimento": "Representação: seis meses. Requisição: sem prazo decadencial, até a prescrição.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-08",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Ação penal privada subsidiária",
-  "subassunto": "Negligência do querelante",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar de quem é a ação na origem: do Estado ou da vítima?",
-  "enunciado": "Proposta a queixa subsidiária, o Ministério Público pode aditá-la, intervir em todos os termos do processo e interpor recurso; se o querelante for negligente, ocorrerá a perempção, com a extinção da punibilidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os poderes do MP na primeira parte estão no art. 29 do CPP. O fim está errado. O crime continua a ser de ação pública, então a negligência do querelante não apaga a punição. Nesse caso, o MP retoma a ação como parte principal. A perempção só existe na ação exclusivamente privada (CPP, art. 60).",
-  "pegadinha": "Levar a perempção, própria da ação privada, para um crime de ação pública.",
-  "conhecimento": "Na subsidiária, o MP também pode repudiar a queixa e oferecer denúncia substitutiva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-09",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Queixa por procurador",
-  "subassunto": "Poderes especiais",
-  "dificuldade": 5,
-  "raciocinio": "Separar a regra (poderes e menção do fato) da exceção (diligência prévia).",
-  "enunciado": "A queixa pode ser dada por procurador com poderes especiais, devendo constar do mandato a menção do fato criminoso, salvo quando esses esclarecimentos dependerem de diligências que devam ser previamente requeridas no juízo criminal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A queixa abre um processo criminal contra alguém, e quem acusa sem razão pode responder por isso. Por isso, a procuração comum não basta. O art. 44 do CPP exige poderes especiais, com o nome do acusado e a menção do fato. A exceção do fim também está no artigo: às vezes o dado só aparece depois de uma diligência pedida ao juiz.",
-  "pegadinha": "Desconfiar da ressalva final, que está na própria lei.",
-  "conhecimento": "A representação também pode ser feita por procurador com poderes especiais (CPP, art. 39).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-10",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Morte ou ausência do ofendido",
-  "subassunto": "Sucessão no direito de queixa",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as duas hipóteses e os dois direitos: oferecer e prosseguir.",
-  "enunciado": "No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passará ao cônjuge, ao ascendente, ao descendente ou ao irmão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 31 do CPP e o art. 100, § 4º, do Código Penal trazem essa regra. Ela vale em dois casos: morte e ausência declarada pelo juiz. A sucessão serve para começar a ação e também para continuar a que já existe. A exceção é a ação personalíssima, em que ninguém substitui a vítima.",
-  "pegadinha": "Pensar que os parentes só podem continuar a ação já proposta.",
-  "conhecimento": "Se aparecerem dois ou mais interessados, o cônjuge tem preferência, seguido do parente mais próximo (CPP, art. 36).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-11",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Representação do ofendido",
-  "subassunto": "Forma e efeitos",
-  "dificuldade": 5,
-  "raciocinio": "Dividir em duas perguntas: a forma é livre? O MP fica obrigado?",
-  "enunciado": "A representação prescinde de fórmula sacramental, bastando que fique clara a vontade da vítima de ver apurado o fato; uma vez oferecida, não vincula o Ministério Público, que pode deixar de denunciar se não houver justa causa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "“Prescindir” é dispensar. A representação pode ser escrita ou falada, e até o registro da ocorrência serve, se mostrar a vontade da vítima (CPP, art. 39). Ela é uma autorização, não uma ordem. Quem decide se há elementos para acusar é o MP, que é o titular da ação pública.",
-  "pegadinha": "Ler “prescinde” como “exige” ou achar que a representação obriga a denúncia.",
-  "conhecimento": "A representação é condição de procedibilidade: sem ela, nem o inquérito pode começar (CPP, art. 5º, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-01-12",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Indisponibilidade da ação pública",
-  "subassunto": "Ação e recurso",
-  "dificuldade": 5,
-  "raciocinio": "Testar se a mesma razão da primeira regra serve para a segunda.",
-  "enunciado": "O Ministério Público não poderá desistir da ação penal que tenha proposto, vedação que não alcança o recurso que haja interposto, do qual poderá desistir a qualquer tempo, antes do julgamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ação pública não pertence ao promotor, e sim à sociedade. Por isso, o art. 42 do CPP proíbe a desistência da ação. A mesma ideia vale para o recurso: o art. 576 diz que o MP não poderá desistir do recurso que haja interposto. Ele pode não recorrer, mas, se recorreu, vai até o fim.",
-  "pegadinha": "Confundir não recorrer (permitido) com desistir do recurso já interposto (proibido).",
-  "conhecimento": "O MP pode pedir a absolvição do réu nas alegações finais. Isso não é desistir da ação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-01",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Provas não repetíveis",
-  "subassunto": "Contraditório diferido",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a prova poderia ser refeita na instrução.",
-  "enunciado": "O laudo de lesão corporal produzido durante o inquérito, sem a participação da defesa, pode fundamentar a condenação, pois se trata de prova não repetível, sujeita a contraditório diferido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em regra, o juiz não pode condenar só com o que foi colhido no inquérito (CPP, art. 155). A própria regra traz exceções: provas cautelares, não repetíveis e antecipadas. A lesão some com o tempo, então o exame precisa ser feito logo. A defesa se manifesta depois, em juízo, e pode contestar o laudo. Esse é o contraditório diferido, ou seja, adiado.",
-  "pegadinha": "Achar que tudo o que vem do inquérito é proibido como base da condenação.",
-  "conhecimento": "Elementos informativos comuns podem ser usados, mas nunca sozinhos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-02",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Ônus da prova",
-  "subassunto": "Iniciativa do juiz",
-  "dificuldade": 5,
-  "raciocinio": "Separar a regra do ônus da prova do poder complementar do juiz.",
-  "enunciado": "Embora a prova da alegação incumba a quem a fizer, o Código de Processo Penal faculta ao juiz determinar, de ofício, no curso da instrução ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cada parte prova o que afirma. Mesmo assim, o art. 156, II, do CPP permite que o juiz mande fazer diligências quando ficar com dúvida sobre ponto importante. É uma atuação complementar: ele tira dúvida, não faz o papel da acusação. Ao julgar o Pacote Anticrime, o STF manteve essa possibilidade, dentro dos limites da lei.",
-  "pegadinha": "Concluir que o sistema acusatório eliminou toda iniciativa do juiz na prova.",
-  "conhecimento": "Se a dúvida continuar depois das diligências, o réu é absolvido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-03",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Objeto da prova",
-  "subassunto": "Fatos que dispensam prova",
-  "dificuldade": 5,
-  "raciocinio": "Testar cada tipo de fato da lista, um por um.",
-  "enunciado": "No processo penal, independem de prova os fatos notórios, os axiomáticos e os presumidos por lei, bem como os fatos incontroversos, assim entendidos os admitidos por ambas as partes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Fato notório (todos conhecem), axiomático (evidente por si) e presumido por lei dispensam prova. O erro está no último. No processo civil, o que as partes aceitam não precisa de prova. No penal, precisa, porque está em jogo a liberdade. Nem a confissão do réu basta sozinha (CPP, art. 197).",
-  "pegadinha": "Trazer para o processo penal a regra dos fatos incontroversos do processo civil.",
-  "conhecimento": "Fatos inúteis, que não influem na decisão, também não precisam de prova.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-04",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Prova ilícita",
-  "subassunto": "Juiz que teve contato com a prova",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se a regra lida no Código ainda está em vigor.",
-  "enunciado": "Segundo o STF, é constitucional o dispositivo do Pacote Anticrime que impede de proferir a sentença ou o acórdão o juiz que tenha conhecido do conteúdo da prova declarada inadmissível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 13.964/2019 criou essa regra no art. 157, § 5º, do CPP. A ideia era evitar que o juiz fosse influenciado pela prova ilícita. Ao julgar as ações contra o Pacote Anticrime, em 2023, o STF declarou o § 5º inconstitucional. Então, o juiz que viu a prova ilícita não fica impedido só por isso.",
-  "pegadinha": "Lembrar do texto da lei e esquecer a decisão do STF.",
-  "conhecimento": "O restante do art. 157 continua valendo: a prova ilícita é desentranhada e, preclusa a decisão, inutilizada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-05",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Exame complementar",
-  "subassunto": "Contagem dos trinta dias",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o prazo e também o marco inicial.",
-  "enunciado": "Para classificar a lesão corporal como grave em razão da incapacidade para as ocupações habituais, o exame complementar deve ser feito logo que decorra o prazo de trinta dias, contado da data do primeiro exame pericial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lesão é grave quando a vítima fica mais de trinta dias sem poder exercer as ocupações habituais. O exame complementar confirma isso. O prazo está certo, mas o início não. O art. 168, § 2º, do CPP manda contar da data do crime, pois é dali que a incapacidade começa.",
-  "pegadinha": "Contar os trinta dias do primeiro laudo, que pode ter sido feito dias depois.",
-  "conhecimento": "A falta do exame complementar pode ser suprida por prova testemunhal (art. 168, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-06",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Autópsia",
-  "subassunto": "Prazo mínimo",
-  "dificuldade": 5,
-  "raciocinio": "Ler a exceção e ver quem decide e o que precisa registrar.",
-  "enunciado": "A autópsia será feita pelo menos seis horas depois do óbito, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes daquele prazo, o que declararão no auto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O prazo de seis horas evita que se faça a autópsia em alguém que ainda possa estar vivo. Se os sinais de morte são claros, os peritos podem antecipar o exame, mas precisam registrar isso no auto. É o art. 162 do CPP. Na morte violenta, basta o exame externo quando não houver infração a apurar ou quando as lesões externas mostrarem a causa da morte.",
-  "pegadinha": "Achar que a antecipação depende de ordem do juiz ou do delegado.",
-  "conhecimento": "Quem avalia a evidência dos sinais de morte são os próprios peritos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-07",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Divergência entre peritos",
-  "subassunto": "Terceiro perito",
-  "dificuldade": 5,
-  "raciocinio": "Seguir a ordem do art. 180 até o último passo.",
-  "enunciado": "Havendo divergência entre os peritos, a autoridade nomeará um terceiro; se este divergir de ambos, prevalecerá a conclusão do terceiro, sem prejuízo de o juiz rejeitá-la na sentença.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A nomeação do terceiro perito está no art. 180 do CPP. Mas ele não é um árbitro que dá a palavra final. Se o terceiro também discordar dos dois, a autoridade poderá mandar fazer novo exame, por outros peritos. A ideia do fim, de que o juiz pode rejeitar o laudo, está certa (art. 182).",
-  "pegadinha": "Ver no terceiro perito um voto de desempate.",
-  "conhecimento": "Antes disso, cada perito registra as suas conclusões ou faz o próprio laudo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-08",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Pedido de perícia",
-  "subassunto": "Indeferimento pela autoridade policial",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quem pode negar, em que caso e qual é a exceção.",
-  "enunciado": "A perícia requerida pelas partes pode ser negada tanto pelo juiz quanto pela autoridade policial, quando não for necessária ao esclarecimento da verdade, salvo no caso de exame de corpo de delito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 184 do CPP autoriza os dois a negar perícia inútil. Isso evita pedidos feitos só para atrasar. A exceção é o exame de corpo de delito. Quando a infração deixa vestígios, ele é indispensável (art. 158), então não pode ser negado por falta de necessidade.",
-  "pegadinha": "Achar que só o juiz pode negar perícia.",
-  "conhecimento": "A confissão do acusado não supre a falta do exame de corpo de delito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-09",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Interrogatório",
-  "subassunto": "Novo interrogatório",
-  "dificuldade": 5,
-  "raciocinio": "Ver se existe limite de momento ou de iniciativa na lei.",
-  "enunciado": "Ainda que o acusado já tenha sido interrogado ao fim da instrução, o juiz poderá proceder a novo interrogatório a todo tempo, de ofício ou a pedido fundamentado de qualquer das partes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O interrogatório é meio de prova e também de defesa. Se surgir algo novo, pode ser preciso ouvir o acusado outra vez. O art. 196 do CPP permite isso a todo tempo, por vontade do juiz ou a pedido das partes, desde que o pedido seja fundamentado.",
-  "pegadinha": "Pensar que o interrogatório só acontece uma vez, por ser o último ato da instrução.",
-  "conhecimento": "No novo interrogatório, o acusado mantém o direito ao silêncio e à entrevista reservada com o defensor.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-10",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Testemunhas",
-  "subassunto": "Parentes e compromisso",
-  "dificuldade": 5,
-  "raciocinio": "Juntar o art. 206 (quem pode recusar) com o art. 208 (quem não se compromete).",
-  "enunciado": "O irmão do acusado pode recusar-se a depor, salvo quando não for possível, por outro modo, obter ou integrar a prova do fato; caso deponha, prestará o compromisso legal de dizer a verdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A recusa do irmão e a exceção estão no art. 206 do CPP. O erro é o compromisso. O art. 208 diz que não se toma compromisso dos parentes do art. 206, dos doentes mentais e dos menores de 14 anos. Essas pessoas são ouvidas como informantes, e o juiz dá à fala o valor que merecer.",
-  "pegadinha": "Achar que todo mundo que depõe assume o compromisso.",
-  "conhecimento": "Também podem recusar-se: ascendente, descendente, afim em linha reta, cônjuge, pai, mãe e filho adotivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-11",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Testemunhas",
-  "subassunto": "Segredo profissional",
-  "dificuldade": 5,
-  "raciocinio": "Contar os requisitos da exceção e ver se os dois estão presentes.",
-  "enunciado": "Psicólogo arrolado sobre fatos que conheceu ao atender uma paciente, ainda que por ela desobrigado do segredo, não pode ser compelido a prestar o depoimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 207 do CPP proíbe o depoimento de quem deve guardar segredo por causa da profissão. A exceção pede duas coisas ao mesmo tempo: que a parte interessada libere do segredo e que o profissional queira depor. A lei diz “se, desobrigadas pela parte interessada, quiserem dar o seu testemunho”. Só a liberação da paciente não basta.",
-  "pegadinha": "Achar que a liberação pelo paciente cria o dever de depor.",
-  "conhecimento": "Parente do acusado pode recusar-se. Quem guarda segredo profissional é proibido de depor.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-02-12",
-  "materia": "proc",
-  "aula": "proc-02",
-  "topico": "Testemunhas",
-  "subassunto": "Número por procedimento",
-  "dificuldade": 5,
-  "raciocinio": "Montar a sequência de números e testar cada procedimento.",
-  "enunciado": "Sem contar as referidas e as que não prestem compromisso, cada parte pode arrolar até oito testemunhas no procedimento ordinário, até cinco no sumário e até oito para depor no plenário do júri.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No ordinário são oito (CPP, art. 401) e no sumário são cinco (art. 532). O erro está no plenário do júri: ali o limite é cinco (art. 422). O número oito vale para a primeira fase do júri, antes da pronúncia (art. 406). A lei também deixa fora da conta as referidas e as que não prestam compromisso.",
-  "pegadinha": "Usar no plenário o número da primeira fase do júri.",
-  "conhecimento": "No procedimento sumaríssimo do juizado especial, o limite é de três (Lei 9.099/1995, art. 34).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-01",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Audiência de custódia",
-  "subassunto": "Forma de realização",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a redação atual do art. 310 e ver o que é regra e o que é exceção.",
-  "enunciado": "A audiência de custódia será promovida em até vinte e quatro horas após a realização da prisão, em regra com a apresentação presencial do preso, admitida a videoconferência apenas em caso de força maior, por decisão justificada do juiz.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo está certo: até 24 horas depois da prisão. A forma foi invertida. Desde a Lei 15.358/2026, o art. 310 do CPP manda fazer a audiência por videoconferência em tempo real. A forma presencial virou a exceção: só em força maior e com decisão justificada.",
-  "pegadinha": "Responder com a regra antiga, em que a videoconferência era a exceção.",
-  "conhecimento": "Mesmo na força maior, a forma presencial é vedada se for demasiadamente custosa ou muito arriscada (art. 310, § 13).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-02",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão temporária",
-  "subassunto": "Fim do prazo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei exige uma nova decisão para soltar.",
-  "enunciado": "Esgotado o prazo da prisão temporária sem notícia de prorrogação ou de decretação da preventiva, a autoridade responsável pela custódia comunicará o fato ao juiz e aguardará a expedição do alvará de soltura.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A prisão temporária já nasce com data para acabar, e o mandado informa o dia da soltura. Pela Lei 7.960/1989 (art. 2º, § 7º), terminado o prazo, o preso é posto em liberdade imediatamente, sem precisar de nova ordem do juiz. Só continua preso se já houver comunicação de prorrogação ou de preventiva.",
-  "pegadinha": "Achar que toda soltura depende de alvará do juiz.",
-  "conhecimento": "O dia em que o mandado é cumprido entra na conta do prazo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-03",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão domiciliar",
-  "subassunto": "Hipóteses do art. 318",
-  "dificuldade": 5,
-  "raciocinio": "Identificar se o item fala de preso cautelar ou de condenado.",
-  "enunciado": "O juiz poderá substituir a prisão preventiva pela domiciliar quando o agente for maior de setenta anos ou estiver extremamente debilitado por motivo de doença grave, exigida, em ambos os casos, prova idônea.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A doença grave com extrema debilidade está no art. 318 do CPP, e a prova idônea também. A idade está errada: o art. 318 fala em maior de 80 anos. Os 70 anos aparecem na Lei de Execução Penal, que trata do condenado no regime aberto, uma situação diferente.",
-  "pegadinha": "Trocar a idade do CPP (80) pela da Lei de Execução Penal (70).",
-  "conhecimento": "A domiciliar do CPP substitui a preventiva. A da execução é para quem já cumpre pena.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-04",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão domiciliar da gestante e da mãe",
-  "subassunto": "Cumulação com cautelares",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as duas condições e depois a possibilidade de somar medidas.",
-  "enunciado": "A prisão preventiva imposta à mulher gestante será substituída por domiciliar se ela não tiver cometido crime com violência ou grave ameaça a pessoa nem contra seu filho ou dependente, sem prejuízo da aplicação simultânea de medidas cautelares diversas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 318-A do CPP traz as duas condições: crime sem violência ou grave ameaça a pessoa e crime que não seja contra o filho ou dependente. O art. 318-B permite somar medidas do art. 319, como a tornozeleira. Note o verbo: a lei diz “será substituída”, e não “poderá ser”.",
-  "pegadinha": "Achar que a domiciliar exclui a tornozeleira e as outras cautelares.",
-  "conhecimento": "A regra também vale para a mãe ou responsável por crianças ou pessoas com deficiência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-05",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão preventiva",
-  "subassunto": "Revisão a cada noventa dias",
-  "dificuldade": 5,
-  "raciocinio": "Juntar o texto do art. 316 com a interpretação do STF.",
-  "enunciado": "Conforme o STF, a inobservância do prazo de noventa dias para a revisão da necessidade da prisão preventiva não implica a sua revogação automática, devendo o juízo competente ser instado a reavaliar os fundamentos da medida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 316, parágrafo único, do CPP manda o juiz rever a preventiva a cada 90 dias e fala em prisão ilegal se ele não fizer isso. O STF interpretou a regra: passado o prazo, o preso não é solto na hora. O juiz é chamado a decidir se os motivos da prisão continuam.",
-  "pegadinha": "Ler só o texto da lei e concluir que a soltura é automática.",
-  "conhecimento": "A revisão é feita de ofício, pelo órgão que decretou a prisão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-06",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão preventiva",
-  "subassunto": "Finalidade",
-  "dificuldade": 5,
-  "raciocinio": "Separar cabimento (art. 313) de necessidade (art. 312).",
-  "enunciado": "Recebida a denúncia por crime doloso punido com reclusão superior a quatro anos, a prisão preventiva pode ser decretada como decorrência do próprio recebimento, dispensada a demonstração de perigo gerado pela liberdade do acusado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pena acima de quatro anos só mostra que a preventiva é possível (CPP, art. 313, I). Ainda falta provar que há perigo na liberdade da pessoa (art. 312). O art. 313, § 2º, proíbe usar a preventiva como antecipação da pena ou como efeito imediato da investigação, da denúncia ou do seu recebimento.",
-  "pegadinha": "Achar que o crime grave, sozinho, já justifica a prisão.",
-  "conhecimento": "A preventiva pede prova do crime, indício suficiente de autoria e perigo atual.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-07",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão preventiva",
-  "subassunto": "Pena máxima do crime",
-  "dificuldade": 5,
-  "raciocinio": "Testar o caso-limite: pena de exatamente quatro anos.",
-  "enunciado": "Sendo o agente primário e inexistindo violência doméstica ou dúvida sobre sua identidade, admite-se a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima igual ou superior a quatro anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 313, I, do CPP exige pena máxima superior a quatro anos. Se a pena máxima for de exatamente quatro anos, como no furto simples na sua forma tradicional, a regra não é atendida. O “igual ou superior a quatro” pertence a outro tema: é o que define o procedimento ordinário (art. 394).",
-  "pegadinha": "Misturar o limite da preventiva com o do procedimento ordinário.",
-  "conhecimento": "Para o reincidente em crime doloso, a preventiva cabe mesmo com pena menor (art. 313, II).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-08",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão preventiva",
-  "subassunto": "Revogação e nova decretação",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o ato favorece ou restringe a liberdade.",
-  "enunciado": "O juiz pode revogar a prisão preventiva de ofício, se verificar a falta de motivo para que ela subsista, mas sua decretação, ainda que no curso da ação penal, depende de requerimento ou de representação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas partes tratam de movimentos opostos. Para soltar, o juiz pode agir sozinho (CPP, art. 316). Para prender, não: desde o Pacote Anticrime, o art. 311 exige pedido do MP, do querelante ou do assistente, ou representação da autoridade policial. Isso vale na investigação e também no processo.",
-  "pegadinha": "Achar que, com a ação em curso, o juiz ainda pode decretar a preventiva sozinho.",
-  "conhecimento": "Segundo o STJ, também não se converte flagrante em preventiva de ofício.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-09",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão preventiva",
-  "subassunto": "Causas excludentes de ilicitude",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o art. 314 e conferir se a expressão absoluta está na lei.",
-  "enunciado": "Se verificar, pelas provas constantes dos autos, que o agente praticou o fato em estrito cumprimento de dever legal, o juiz não poderá decretar a prisão preventiva em nenhum caso, mesmo havendo indício suficiente de autoria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 314 do CPP proíbe a preventiva quando as provas mostram estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito. Faz sentido: se a conduta parece permitida pela lei, não há por que prender antes do julgamento. O “em nenhum caso” é da própria lei.",
-  "pegadinha": "Marcar errado só por causa da expressão “em nenhum caso”.",
-  "conhecimento": "No flagrante, a mesma situação permite liberdade provisória com termo de comparecimento (art. 310, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-10",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Medidas protetivas do art. 350-A do CPP",
-  "subassunto": "Monitoração eletrônica",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei usa “será” (obrigação) ou “poderá” (escolha).",
-  "enunciado": "Aplicada medida protetiva de urgência ao autor de crime contra a dignidade sexual, na forma do Código de Processo Penal, a sujeição a monitoração eletrônica dependerá de prévio descumprimento da medida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 15.280/2025 criou essas medidas no art. 350-A do CPP. O § 5º diz que a medida protetiva “será cumulada” com a monitoração eletrônica. Ou seja, a tornozeleira vem junto, desde o começo, sem esperar descumprimento. A vítima também recebe um aparelho que avisa quando o autor se aproxima.",
-  "pegadinha": "Achar que a tornozeleira é um castigo para quem já descumpriu a ordem.",
-  "conhecimento": "As medidas também valem para qualquer crime com vítima vulnerável, como criança, adolescente ou pessoa com deficiência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-11",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão em flagrante",
-  "subassunto": "Comunicações e prazos",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que é imediato do que tem 24 horas.",
-  "enunciado": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados, em até vinte e quatro horas, ao juiz competente, ao Ministério Público e à família do preso, entregando-se no mesmo prazo a nota de culpa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São prazos diferentes. A comunicação da prisão é imediata (CPP, art. 306, caput, e CF, art. 5º, LXII). As 24 horas valem para enviar o auto de prisão ao juiz e para entregar a nota de culpa ao preso. O item pôs a comunicação dentro das 24 horas.",
-  "pegadinha": "Dar às comunicações o prazo que é do auto e da nota de culpa.",
-  "conhecimento": "Se o preso não indicar advogado, a cópia do auto vai para a Defensoria Pública, também em 24 horas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-03-12",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prisão temporária",
-  "subassunto": "Requisitos fixados pelo STF",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se cada exigência está na decisão do STF.",
-  "enunciado": "Segundo o STF, a decretação da prisão temporária exige, além de fundadas razões de autoria em crime do rol legal, que a medida se justifique em fatos novos ou contemporâneos e que sejam insuficientes as cautelares diversas da prisão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF decidiu que a temporária precisa cumprir vários requisitos ao mesmo tempo. Ela deve ser imprescindível para a investigação, ter indícios contra a pessoa em crime da lista, apoiar-se em fatos recentes e ser adequada ao caso. Também só cabe se as cautelares mais leves não bastarem.",
-  "pegadinha": "Achar que basta o crime estar na lista da Lei 7.960/1989.",
-  "conhecimento": "A lista de crimes é taxativa, e o juiz nunca decreta a temporária de ofício.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-01",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Medidas cautelares",
-  "subassunto": "Prisão preventiva como última opção",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a ordem: primeiro as cautelares mais leves, depois a prisão.",
-  "enunciado": "A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, devendo o não cabimento ser justificado de forma individualizada, com base em elementos presentes do caso concreto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A prisão é a medida mais dura, então fica por último. O art. 282, § 6º, do CPP exige que o juiz explique por que as outras medidas não servem naquele caso. Frase genérica, que caberia em qualquer processo, não basta. É a ideia da preventiva como medida subsidiária.",
-  "pegadinha": "Achar que o “somente” torna o item errado.",
-  "conhecimento": "Subsidiária quer dizer que só entra quando as outras medidas não resolvem.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-02",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Medidas cautelares",
-  "subassunto": "Quem pode pedir",
-  "dificuldade": 5,
-  "raciocinio": "Testar a regra do pedido em cada fase: investigação e processo.",
-  "enunciado": "As medidas cautelares diversas da prisão serão decretadas pelo juiz a requerimento das partes ou de ofício, no curso da ação penal; na investigação, dependem de representação da autoridade policial ou de requerimento do Ministério Público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A parte da investigação está certa. No processo, o “de ofício” ficou no passado. O Pacote Anticrime mudou o art. 282, § 2º, do CPP, e o juiz passou a depender de pedido em todas as fases. Essa regra vale para as cautelares mais leves, e não só para a prisão.",
-  "pegadinha": "Responder com a redação antiga, que deixava o juiz agir sozinho durante o processo.",
-  "conhecimento": "Revogar ou substituir a medida sem motivo, isso o juiz pode fazer de ofício (art. 282, § 5º).",
   "origem": "inedita"
  }
 ];

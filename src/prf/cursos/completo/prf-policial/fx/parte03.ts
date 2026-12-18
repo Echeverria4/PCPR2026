@@ -3,6 +3,1686 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_03: QuestaoCurso[] = [
  {
+  "id": "fx-especial-09-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres",
+  "subassunto": "Ciclista e faixa de travessia",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a pessoa está pedalando ou empurrando a bicicleta.",
+  "enunciado": "O ciclista que atravessa a faixa de pedestres pedalando devagar equipara-se ao pedestre em direitos e deveres, pois o CTB dá essa proteção a quem usa veículo não motorizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 68, § 1º, equipara ao pedestre o ciclista desmontado, que empurra a bicicleta. Quem atravessa pedalando, ainda que devagar, continua a ser condutor de um veículo e não recebe essa equiparação.",
+  "pegadinha": "Olhar para a fragilidade do ciclista e esquecer a condição de estar desmontado.",
+  "conhecimento": "Equipara-se ao pedestre o ciclista desmontado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres",
+  "subassunto": "Distância da faixa",
+  "dificuldade": 5,
+  "raciocinio": "Guarde o número redondo da metade: cinquenta, e não cem.",
+  "enunciado": "O pedestre que pretende cruzar a pista deve utilizar a faixa a ele destinada sempre que ela existir a uma distância de até cem metros do ponto em que se encontra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 69 fixa a distância de até cinquenta metros. Além desse limite, o pedestre pode atravessar fora da faixa, com as precauções de segurança e em sentido perpendicular ao eixo da via.",
+  "pegadinha": "Aceitar o número sem conferir, porque a ideia geral do item está certa.",
+  "conhecimento": "Faixa a até cinquenta metros: uso obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "O cidadão",
+  "subassunto": "Pedido por escrito",
+  "dificuldade": 5,
+  "raciocinio": "O direito é de pedir e de ter resposta, e não de ser atendido.",
+  "enunciado": "Se uma associação de moradores pedir por escrito a instalação de um semáforo, o órgão de trânsito deverá analisar o pedido e responder também por escrito, ainda que para negá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 72 garante a todo cidadão ou entidade civil o direito de solicitar sinalização, fiscalização e equipamentos de segurança. O art. 73 impõe ao órgão o dever de analisar e de responder por escrito, com a justificativa.",
+  "pegadinha": "Supor que o silêncio do órgão equivale a uma negativa válida.",
+  "conhecimento": "Pedido escrito do cidadão gera resposta escrita do órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Educação para o trânsito",
+  "subassunto": "Campanhas",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de “todas” quando a lei indicou um grupo.",
+  "enunciado": "As campanhas nacionais de trânsito, que têm caráter permanente, devem ser difundidas gratuitamente por todas as emissoras de rádio e televisão, públicas ou privadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 75, § 2º, impõe a difusão gratuita aos serviços de rádio e de sons e imagens explorados pelo poder público. A obrigação não alcança, por essa regra, as emissoras privadas. O caráter permanente das campanhas está certo.",
+  "pegadinha": "Concordar com o item porque a medida parece útil a todos.",
+  "conhecimento": "Difusão gratuita: emissoras exploradas pelo poder público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-06",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Engenharia de tráfego",
+  "subassunto": "Polo atrativo",
+  "dificuldade": 5,
+  "raciocinio": "A anuência vem antes da aprovação do projeto.",
+  "enunciado": "O projeto de um centro comercial que possa atrair grande volume de veículos depende de anuência prévia do órgão com circunscrição sobre a via e deve prever área de estacionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 93 trata da edificação que possa se transformar em polo atrativo de trânsito. A aprovação do projeto exige a anuência prévia do órgão da via, a área para estacionamento e a indicação das vias de acesso adequadas.",
+  "pegadinha": "Pensar que o órgão de trânsito só opina depois de a obra estar pronta.",
+  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-07",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança dos veículos",
+  "subassunto": "Tolerância de peso",
+  "dificuldade": 5,
+  "raciocinio": "Some a tolerância ao limite e só então compare com o peso aferido.",
+  "enunciado": "Na pesagem por equipamento, cabe autuação sempre que o peso do veículo superar o limite fixado, e a tolerância serve apenas para dispensar o transbordo da carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 99, § 4º, só pode haver autuação na pesagem quando o veículo ultrapassa o limite somado à tolerância. Dentro dessa margem, portanto, não existe a infração por excesso de peso.",
+  "pegadinha": "Ler a tolerância como um desconto na consequência, e não como margem para autuar.",
+  "conhecimento": "Autuação por peso: acima do limite mais a tolerância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-08",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança dos veículos",
+  "subassunto": "Autorização especial",
+  "dificuldade": 5,
+  "raciocinio": "Autorizar não é o mesmo que assumir o risco.",
+  "enunciado": "A autorização especial de trânsito para veículo de carga fora dos limites de peso e dimensões transfere ao órgão que a concede a responsabilidade pelos danos causados à via no percurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 101, § 2º, afirma que a autorização não exime o beneficiário da responsabilidade pelos danos que o veículo causar à via ou a terceiros. O órgão permite o deslocamento, mas não assume o risco dele.",
+  "pegadinha": "Pensar que o ato do poder público afasta a responsabilidade do particular.",
+  "conhecimento": "Autorização especial permite a viagem; o dano fica com o beneficiário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-09",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança dos veículos",
+  "subassunto": "Veículo de competição",
+  "dificuldade": 5,
+  "raciocinio": "Veículo fora do padrão de fábrica pede autorização própria.",
+  "enunciado": "Um automóvel com características alteradas para competição só pode circular em via pública com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 110 exige os três elementos: a licença especial, o itinerário e o horário. Sem isso, o veículo alterado para competição não pode usar a via pública, nem para ir até o local da prova.",
+  "pegadinha": "Imaginar que basta o veículo estar registrado e licenciado.",
+  "conhecimento": "Veículo de competição na rua: licença especial, itinerário e horário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-10",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Registro",
+  "subassunto": "Mudança de município",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o motivo do novo certificado antes de aplicar o prazo.",
+  "enunciado": "O proprietário que muda seu domicílio para outro município tem trinta dias para tomar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de trinta dias do art. 123, § 1º, vale para a transferência de propriedade. Nos demais casos, como a mudança de município, a alteração de característica e a troca de categoria, as providências devem ser imediatas.",
+  "pegadinha": "Estender a todos os casos o prazo mais conhecido, que é o da venda.",
+  "conhecimento": "Trinta dias só na transferência de propriedade; nos demais casos, imediato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-11",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Licenciamento",
+  "subassunto": "Mudança de domicílio",
+  "dificuldade": 5,
+  "raciocinio": "Separe os dois documentos: o registro se atualiza, o licenciamento do ano se aproveita.",
+  "enunciado": "Se o proprietário transferir sua residência no meio do ano, o licenciamento já feito no local de origem continuará válido durante aquele exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 130, § 2º. A validade do licenciamento de origem até o fim do exercício não dispensa, porém, as providências imediatas para o novo certificado de registro quando há mudança de município.",
+  "pegadinha": "Confundir o registro do veículo com o licenciamento anual.",
+  "conhecimento": "Mudou de domicílio: o licenciamento de origem vale até o fim do exercício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-09-12",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Registro",
+  "subassunto": "Veículo de leilão",
+  "dificuldade": 5,
+  "raciocinio": "A regra geral exige quitação; procure se o caso está entre as exceções.",
+  "enunciado": "Na transferência de veículo recolhido em depósito e vendido em leilão, dispensa-se a prova de quitação dos débitos anteriores, que devem ser cobrados do antigo proprietário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 124, parágrafo único, dispensa essa comprovação quando a transferência resulta de leilão de veículo recolhido em depósito, de apreensão ou confisco judicial e de doação à administração pública. A dívida continua a existir contra o proprietário anterior.",
+  "pegadinha": "Aplicar ao leilão a regra geral, que exige a quitação dos débitos.",
+  "conhecimento": "Leilão de veículo recolhido: débito antigo fica com o dono antigo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-01",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Empresa de fachada",
+  "dificuldade": 5,
+  "raciocinio": "Veja para que a empresa existia. Se o fim principal era o crime, pense no art. 24.",
+  "enunciado": "Constituída uma madeireira com o fim principal de esconder a extração ilegal de árvores, ela terá a liquidação forçada decretada, e seu patrimônio, tido como instrumento do crime, será perdido em favor do Fundo Penitenciário Nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 24 da Lei 9.605/1998. A empresa criada ou usada principalmente para permitir, facilitar ou ocultar crime ambiental é encerrada à força. Como a própria empresa serviu de ferramenta, o patrimônio dela é tratado como instrumento do crime.",
+  "pegadinha": "Trocar o destino do patrimônio por um fundo ambiental, que não é o citado na lei.",
+  "conhecimento": "Empresa de fachada ambiental: liquidação forçada e patrimônio para o Fundo Penitenciário Nacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-02",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Responsabilidade da pessoa jurídica",
+  "dificuldade": 5,
+  "raciocinio": "Faça duas perguntas: quem decidiu? Quem se beneficiou? Um “não” já afasta a empresa.",
+  "enunciado": "Um empregado sem poder de representação vendeu, por conta própria e em proveito só dele, animais silvestres que escondia no depósito da transportadora. Nessa situação, a transportadora responde penalmente pelo fato, em conjunto com o empregado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º exige duas condições juntas: decisão do representante legal, do representante contratual ou do órgão colegiado, e interesse ou benefício da empresa. Aqui faltam as duas, pois o empregado agiu sozinho e só para si. Ele responde; a empresa, não.",
+  "pegadinha": "Achar que basta o crime acontecer dentro da empresa.",
+  "conhecimento": "A empresa responde se quem decide nela mandou e se ela ganhou com isso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-03",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Transação penal",
+  "dificuldade": 5,
+  "raciocinio": "Guarde a ordem: reparar o dano vem antes do acordo com o Ministério Público.",
+  "enunciado": "No crime ambiental de menor potencial ofensivo, a proposta de transação penal só pode ser feita se antes tiver havido a composição do dano ambiental, salvo quando essa composição for comprovadamente impossível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 27 acrescenta uma exigência à transação da Lei 9.099/1995: primeiro se acerta a reparação do dano ao meio ambiente, depois se propõe a pena imediata. A exceção existe para o caso em que compor o dano não é possível e isso está provado.",
+  "pegadinha": "Aplicar a regra comum da transação e esquecer a condição própria da lei ambiental.",
+  "conhecimento": "Transação ambiental: antes, a composição do dano; a exceção é a impossibilidade provada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-04",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Suspensão condicional da pena",
+  "dificuldade": 5,
+  "raciocinio": "Ao ver sursis com crime ambiental, troque o dois pelo três.",
+  "enunciado": "Na condenação por crime ambiental, assim como na regra geral do Código Penal, a suspensão condicional da pena só pode ser aplicada se a pena privativa de liberdade não for superior a dois anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite do Código Penal é de dois anos, mas a Lei 9.605/1998 tem regra própria: no art. 16, a suspensão condicional cabe na condenação a pena privativa de liberdade não superior a três anos. A regra especial prevalece.",
+  "pegadinha": "Levar para a lei ambiental o prazo do Código Penal.",
+  "conhecimento": "Sursis: dois anos no Código Penal, três anos na lei ambiental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-05",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Pesca com explosivo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o conceito do art. 36: ele olha para a ação, não para o resultado.",
+  "enunciado": "Um homem lançou explosivo em um rio para capturar peixes e foi abordado por policiais antes de recolher qualquer exemplar. Ainda que nenhum peixe tenha sido capturado, o fato se enquadra no crime de pesca com uso de explosivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 35 pune a pesca com explosivo com reclusão de 1 a 5 anos. E o art. 36 considera pesca todo ato tendente a retirar, extrair, coletar ou capturar o peixe. Como basta o ato voltado à captura, o crime está completo mesmo sem peixe na mão.",
+  "pegadinha": "Exigir o peixe capturado para reconhecer a pesca.",
+  "conhecimento": "Na lei ambiental, pescar já é o ato que tende a retirar o peixe da água.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-06",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Pichação e grafite",
+  "dificuldade": 5,
+  "raciocinio": "Verifique dois pontos: a finalidade de valorizar e a autorização de quem responde pelo bem.",
+  "enunciado": "O artista que grafita o muro de uma casa, com o consentimento do proprietário e para valorizar o imóvel, comete o crime de pichação, já que a concordância do dono não afasta a proteção ao ordenamento urbano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 65, § 2º, diz que não é crime o grafite feito para valorizar o patrimônio, como manifestação artística, desde que consentido pelo proprietário e, quando couber, pelo locatário. Em bem público, é preciso autorização do órgão competente.",
+  "pegadinha": "Tratar grafite autorizado e pichação como a mesma conduta.",
+  "conhecimento": "Grafite artístico e consentido não é crime; pichar é.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-07",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Crimes contra a administração ambiental",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que a conduta atinge. Aqui, atinge o trabalho do fiscal, e isso basta.",
+  "enunciado": "O dono de um sítio que tranca a porteira para impedir a entrada de fiscais ambientais em serviço comete apenas infração administrativa, pois a lei ambiental reserva a punição penal para quem causa dano ao meio ambiente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 69 da Lei 9.605/1998 torna crime obstar ou dificultar a ação fiscalizadora do poder público em questões ambientais, com detenção de 1 a 3 anos e multa. Não é preciso provar dano à natureza: o que se protege é a fiscalização.",
+  "pegadinha": "Pensar que crime ambiental sempre depende de dano ao ambiente.",
+  "conhecimento": "Atrapalhar a fiscalização ambiental é crime (art. 69).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-08",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Unidade de conservação",
+  "dificuldade": 5,
+  "raciocinio": "Confira três dados: o lugar, o equipamento e a falta de licença.",
+  "enunciado": "Dois homens foram flagrados dentro de uma unidade de conservação com armadilhas e redes próprias para caça, sem licença. Mesmo que não tenham abatido nem capturado animal algum, a entrada nessas condições já configura crime ambiental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 52 pune quem penetra em unidade de conservação levando substâncias ou instrumentos próprios para caça ou para exploração de produtos florestais, sem licença. A lei se antecipa: entrar equipado já é crime, sem precisar de caça.",
+  "pegadinha": "Ver a conduta só como preparação para a caça, sem punição.",
+  "conhecimento": "Entrar em unidade de conservação com instrumento de caça, sem licença, já é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-09",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Compra de madeira",
+  "dificuldade": 5,
+  "raciocinio": "Note a finalidade: a compra era para revenda, e o dever de exigir o documento é do comprador.",
+  "enunciado": "O dono de um depósito comprou madeira para revenda sem pedir ao vendedor a licença e sem ficar com a via do documento que acompanha o produto. Nessa situação, o próprio comprador comete crime ambiental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 46 pune quem recebe ou adquire, para fins comerciais ou industriais, madeira, lenha, carvão e outros produtos de origem vegetal sem exigir a licença do vendedor e sem se munir da via que deve acompanhar o produto até o beneficiamento.",
+  "pegadinha": "Achar que só quem corta ou vende a madeira responde.",
+  "conhecimento": "Quem compra madeira para comércio sem exigir licença também comete crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-10",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Guarda doméstica de animal silvestre",
+  "dificuldade": 5,
+  "raciocinio": "Antes de pensar no perdão, veja se a espécie está ameaçada.",
+  "enunciado": "Encontrada em uma residência uma ave silvestre de espécie ameaçada de extinção, bem cuidada e mantida como animal de estimação, o juiz pode, conforme as circunstâncias, deixar de aplicar a pena ao morador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O perdão do art. 29, § 2º, vale para a guarda doméstica de espécie silvestre “não considerada ameaçada de extinção”. Como a ave do caso é ameaçada, o benefício não cabe, por melhor que ela seja tratada. A ameaça de extinção ainda aumenta a pena.",
+  "pegadinha": "Olhar para o bom trato do animal e esquecer a condição da espécie.",
+  "conhecimento": "Perdão na guarda doméstica: só para espécie não ameaçada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-11",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Maus-tratos a cão e gato",
+  "dificuldade": 5,
+  "raciocinio": "Procure os dois verbos da regra: realizar e permitir.",
+  "enunciado": "O tutor que permite que façam, com fim estético, uma tatuagem em seu gato fica sujeito à mesma pena prevista para os maus-tratos a cães e gatos, ainda que não tenha feito ele mesmo o desenho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.150/2025 incluiu no art. 32 a tatuagem e o piercing com fins estéticos em cães e gatos. Responde quem realiza e também quem permite. A pena é a dos maus-tratos a cão e gato, mais alta que a dos outros animais.",
+  "pegadinha": "Punir só quem faz a tatuagem e deixar de fora quem autoriza.",
+  "conhecimento": "Tatuagem ou piercing estético em cão e gato: responde quem faz e quem permite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-10-12",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes ambientais",
+  "subassunto": "Poluição",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de “só” e de “dano efetivo” quando a lei também pune o risco.",
+  "enunciado": "O crime de poluição só se configura quando a perícia comprova dano efetivo à saúde humana, não bastando que o nível de poluição possa causar esse dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 54 fala em poluição em níveis que “resultem ou possam resultar” em danos à saúde humana, ou que provoquem mortandade de animais ou destruição significativa da flora. A possibilidade de dano à saúde já basta, sem esperar alguém adoecer.",
+  "pegadinha": "Ler só a palavra “resultem” e pular o “possam resultar”.",
+  "conhecimento": "Poluição: dano à saúde causado ou apenas possível já configura o crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-01",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Convênios",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de proibição que o texto da norma não traz.",
+  "enunciado": "Pelo Decreto nº 1.655/1995, a PRF exerce os poderes de autoridade de polícia de trânsito, mas não pode firmar convênio com outras organizações, porque a fiscalização das rodovias federais é tarefa que só ela executa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, II, junta as duas coisas. A PRF exerce os poderes de autoridade de polícia de trânsito, inspeciona e fiscaliza o trânsito e pode “efetuar convênios específicos com outras organizações similares”. Trabalhar em conjunto não tira dela a competência.",
+  "pegadinha": "Transformar a competência própria em proibição de cooperar.",
+  "conhecimento": "A PRF pode firmar convênios específicos com organizações similares (Decreto 1.655, art. 1º, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-02",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Franco acesso",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a PRF fiscaliza aquele lugar. Se não, o franco acesso não existe.",
+  "enunciado": "De folga, um policial rodoviário federal apresentou a identidade funcional para entrar sem pagar em um show particular, longe de qualquer rodovia. Nessa situação, o Decreto nº 1.655/1995 garante a ele o ingresso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º assegura franco acesso “aos locais sob fiscalização do órgão”, nos termos da legislação em vigor. Um show particular, longe da rodovia, não é local fiscalizado pela PRF. Usar o documento para entrar de graça ali não tem amparo no decreto.",
+  "pegadinha": "Ler “franco acesso” e parar antes de “locais sob fiscalização do órgão”.",
+  "conhecimento": "Identidade funcional: franco acesso só aos locais sob fiscalização da PRF.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-03",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Patrulhamento ostensivo",
+  "dificuldade": 5,
+  "raciocinio": "Complete a lista do inciso I: ordem, pessoas e patrimônio, da União e de terceiros.",
+  "enunciado": "De acordo com o Decreto nº 1.655/1995, as operações de segurança pública da PRF nas rodovias federais visam proteger o patrimônio da União, ficando a proteção do patrimônio de particulares a cargo das polícias estaduais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, I, diz que o patrulhamento ostensivo busca preservar a ordem, a incolumidade das pessoas, “o patrimônio da União e o de terceiros”. O patrimônio de particulares, como a carga de um caminhão, também está incluído.",
+  "pegadinha": "Imaginar que um órgão federal só protege bens federais.",
+  "conhecimento": "O patrulhamento da PRF protege a ordem, as pessoas e o patrimônio da União e de terceiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-04",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Escolta de autoridades",
+  "dificuldade": 5,
+  "raciocinio": "Procure no fim do inciso expressões como “e outras”. Elas abrem a lista.",
+  "enunciado": "A PRF pode planejar e executar a escolta de um governador de estado em deslocamento por rodovia federal, quando necessário e sob a coordenação do órgão competente, embora o Decreto nº 1.655/1995 não cite esse cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, VIII, cita o Presidente da República, Ministros de Estado, Chefes de Estado e diplomatas estrangeiros e termina com “e outras autoridades”. A lista é aberta. As condições são duas: quando necessário e sob a coordenação do órgão competente.",
+  "pegadinha": "Tratar a lista de autoridades como fechada.",
+  "conhecimento": "Escolta de autoridades pela PRF: lista aberta, quando necessário e sob coordenação do órgão competente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-05",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Livre circulação",
+  "dificuldade": 5,
+  "raciocinio": "Decore os três exemplos do inciso VI. O item costuma tirar um deles.",
+  "enunciado": "Pelo Decreto nº 11.348/2023, cabe à PRF assegurar a livre circulação nas rodovias federais em caso de sinistro de trânsito, mas não em caso de manifestação social, hipótese em que a competência passa à polícia militar do estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, VI, manda a PRF assegurar a livre circulação das vias, “notadamente em casos de acidentes de trânsito, manifestações sociais e calamidades públicas”. A manifestação que bloqueia a rodovia federal está citada de forma expressa entre as situações de atuação da PRF.",
+  "pegadinha": "Separar o protesto da livre circulação, como se fosse assunto só de outra polícia.",
+  "conhecimento": "Livre circulação: a PRF atua em sinistros, manifestações sociais e calamidades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-06",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Problemas da via",
+  "dificuldade": 5,
+  "raciocinio": "Separe a medida de emergência, como sinalizar e desviar, da obra definitiva.",
+  "enunciado": "Ao constatar que um defeito na pista ameaça a segurança do trânsito em rodovia federal, a PRF deve informar o órgão de infraestrutura, podendo também solicitar e adotar medidas emergenciais de proteção, nos termos do Decreto nº 11.348/2023.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, IX, atribui à PRF informar o órgão de infraestrutura sobre as condições da via, da sinalização e do tráfego que comprometam a segurança, além de solicitar e adotar medidas emergenciais. Consertar a pista de forma definitiva continua com o órgão de infraestrutura.",
+  "pegadinha": "Achar que a PRF só avisa ou, no outro extremo, que ela refaz a pista.",
+  "conhecimento": "Defeito na via: a PRF informa, solicita e adota medida emergencial; o conserto é do órgão de infraestrutura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-07",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Troca de informações",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem precisa saber o que ocorre na rodovia. Todos esses órgãos precisam.",
+  "enunciado": "O Decreto nº 11.348/2023 prevê que a PRF mantenha articulação com órgãos de trânsito, transporte, segurança pública, inteligência e defesa civil para promover o intercâmbio de informações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o conteúdo do art. 58, VII. A PRF recebe e repassa informações a vários órgãos, não só às polícias. A defesa civil, por exemplo, ajuda em calamidades que atingem a rodovia, e os órgãos de inteligência ajudam no combate ao crime.",
+  "pegadinha": "Restringir a troca de informações aos órgãos policiais.",
+  "conhecimento": "A PRF troca informações com órgãos de trânsito, transporte, segurança, inteligência e defesa civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-08",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Prevenção de acidentes",
+  "dificuldade": 5,
+  "raciocinio": "Procure a palavra de tempo do item e compare com “contínuo e permanente”.",
+  "enunciado": "O trabalho de prevenção de acidentes atribuído à PRF pelo Decreto nº 11.348/2023 tem caráter temporário, concentrando-se nos feriados prolongados e nas férias escolares, épocas de maior movimento nas rodovias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, VIII, fala em trabalho “contínuo e permanente” de prevenção de acidentes de trânsito, ao lado das atividades de orientação e educação para a segurança. A PRF pode reforçar as ações nos feriados, mas a prevenção ocorre o ano todo.",
+  "pegadinha": "Confundir as operações reforçadas dos feriados com a regra da norma.",
+  "conhecimento": "Prevenção de acidentes pela PRF: trabalho contínuo e permanente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-09",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Decreto 9.662 e Decreto 11.348",
+  "dificuldade": 5,
+  "raciocinio": "Guarde o par de números: 47 no decreto antigo, 58 no atual.",
+  "enunciado": "A lista de competências da PRF que constava do art. 47 do Decreto nº 9.662/2019 passou a constar do art. 58 do Anexo I do Decreto nº 11.348/2023, norma que hoje trata da estrutura do Ministério da Justiça e Segurança Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Decreto 9.662/2019 foi substituído. Quem estuda por material antigo encontra a lista no art. 47, mas a norma em vigor é o Decreto 11.348/2023, art. 58 do Anexo I. O conteúdo da lista é o mesmo, com doze incisos.",
+  "pegadinha": "Achar que a troca do decreto acabou com as competências ou que o art. 47 ainda está em vigor.",
+  "conhecimento": "Competências da PRF: saiu o art. 47 do Decreto 9.662/2019, vale o art. 58 do Decreto 11.348/2023.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-10",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Remoção e escolta de carga",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem faz o serviço, que pode ser uma empresa, de quem autoriza e fiscaliza, que é a PRF.",
+  "enunciado": "Credenciar e fiscalizar os serviços de recolhimento, remoção e guarda de veículos e animais, bem como os de escolta de produtos perigosos e de cargas superdimensionadas, está entre as competências da PRF no Decreto nº 11.348/2023.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, X, reúne esses serviços. Eles podem ser feitos por empresas, mas é a PRF que as credencia, fiscaliza e cobra medidas de segurança. O inciso inclui os animais, que também são recolhidos quando ficam soltos na rodovia.",
+  "pegadinha": "Pensar que, se uma empresa faz o serviço, a PRF não tem mais responsabilidade sobre ele.",
+  "conhecimento": "A PRF credencia e fiscaliza remoção, guarda e escolta (Decreto 11.348, art. 58, X).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-11",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Escolta fora da rodovia",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual decreto o item cita. O de 2023 vai além da rodovia.",
+  "enunciado": "O Decreto nº 11.348/2023 permite que a PRF execute a escolta de autoridades também fora das rodovias e estradas federais, quando houver solicitação da autoridade competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 58, XI, prevê a escolta dos deslocamentos de autoridades “nas rodovias e nas estradas federais, e em outras áreas, quando solicitado pela autoridade competente”. O Decreto 1.655/1995, mais antigo, limita a lista toda ao âmbito das rodovias federais.",
+  "pegadinha": "Aplicar ao decreto atual o limite territorial do decreto de 1995.",
+  "conhecimento": "Escolta de autoridades: nas rodovias e, se solicitado, em outras áreas (art. 58, XI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-11-12",
+  "materia": "especial",
+  "aula": "especial-10",
+  "topico": "Competências da PRF",
+  "subassunto": "Vínculo da PRF",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a função principal: segurança pública. Ela leva ao Ministério da Justiça.",
+  "enunciado": "Por atuar no âmbito das rodovias federais, a PRF é definida no Decreto nº 1.655/1995 como órgão permanente integrante da estrutura do ministério responsável pela área de transportes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º do decreto diz que a PRF é “órgão permanente, integrante da estrutura regimental do Ministério da Justiça”. Ela é órgão de segurança pública. Quem cuida da obra e da conservação da rodovia é a área de transportes.",
+  "pegadinha": "Ligar a PRF aos transportes só porque ela trabalha na rodovia.",
+  "conhecimento": "A PRF integra a estrutura do Ministério da Justiça.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-01",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Cópia autenticada",
+  "dificuldade": 5,
+  "raciocinio": "Procure a expressão “ainda que” no artigo. Ela amplia a proteção.",
+  "enunciado": "A proibição de reter documento de identificação pessoal alcança apenas o original, podendo a empresa ficar com a fotocópia autenticada que lhe foi apresentada, já que o titular continua com o documento verdadeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Lei 5.553/1968 proíbe reter qualquer documento de identificação pessoal, “ainda que apresentado por fotocópia autenticada ou pública-forma”. A cópia autenticada entregue pela pessoa tem, para essa lei, a mesma proteção do original.",
+  "pegadinha": "Achar que a cópia vale menos e pode ficar com quem a recebeu.",
+  "conhecimento": "É proibido reter documento de identificação, mesmo em fotocópia autenticada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-02",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Prazo para anotar dados",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte para que o documento foi pedido. Ato ou cadastro: até 5 dias. Entrada em prédio: na hora.",
+  "enunciado": "Para realizar um cadastro, uma empresa exigiu a identidade de um cliente, anotou os dados necessários e devolveu o documento três dias depois. Nessa situação, a empresa agiu dentro do prazo que a lei admite.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º permite que quem exige o documento para a realização de determinado ato extraia os dados de seu interesse no prazo de até 5 dias, devolvendo-o em seguida. Três dias cabem nesse prazo. Passado o limite, só ordem judicial autoriza a retenção.",
+  "pegadinha": "Aplicar a esse caso a devolução imediata, que vale para a entrada em prédios.",
+  "conhecimento": "Documento exigido para realizar um ato: até 5 dias para extrair os dados e devolver.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-03",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Retenção além do prazo",
+  "dificuldade": 5,
+  "raciocinio": "Quando a lei diz “somente”, nenhuma outra solução do item serve.",
+  "enunciado": "Passados os cinco dias para a extração dos dados, quem exigiu o documento pode continuar com ele se comunicar o motivo por escrito ao titular e fixar nova data para a devolução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, é fechado: além do prazo de 5 dias, “somente por ordem judicial” pode ser retido documento de identificação pessoal. Aviso por escrito e nova data não substituem a decisão do juiz.",
+  "pegadinha": "Aceitar um aviso formal no lugar da ordem judicial.",
+  "conhecimento": "Depois de 5 dias, só ordem judicial autoriza reter o documento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-04",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Órgãos públicos",
+  "dificuldade": 5,
+  "raciocinio": "Confira três pontos: quem reteve, qual documento e por quanto tempo.",
+  "enunciado": "O órgão público que, sem ordem judicial, fica por um mês com o título de eleitor de um cidadão para conferir um cadastro descumpre a lei sobre documentos de identificação, que também obriga as pessoas jurídicas de direito público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º dirige a proibição a qualquer pessoa física e a qualquer pessoa jurídica, “de direito público ou de direito privado”. O título de eleitor está na lista de documentos protegidos. Um mês passa muito do prazo de 5 dias do art. 2º.",
+  "pegadinha": "Supor que a administração pública pode reter documento por ter fé pública.",
+  "conhecimento": "A proibição de reter documento vale para particulares e para órgãos públicos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-05",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Entrada em prédio particular",
+  "dificuldade": 5,
+  "raciocinio": "Se o documento serviu só para entrar, a resposta é devolução imediata.",
+  "enunciado": "A portaria de um prédio comercial particular pode ficar com a identidade do visitante por até cinco dias, porque a devolução imediata do documento só é obrigatória na entrada de órgãos públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 2º, fala na entrada de pessoa “em órgãos públicos ou particulares”. Nos dois casos, os dados são anotados no ato e o documento é devolvido imediatamente. O prazo de até 5 dias é de outra situação: a realização de determinado ato.",
+  "pegadinha": "Misturar as duas regras de tempo e limitar a devolução imediata aos órgãos públicos.",
+  "conhecimento": "Entrada em prédio público ou particular: anota os dados e devolve na hora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-06",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Responsável",
+  "dificuldade": 5,
+  "raciocinio": "Veja se havia ordem e se ela foi cumprida ou desrespeitada.",
+  "enunciado": "Um recepcionista reteve a identidade de um visitante cumprindo ordem escrita do gerente da empresa. Nessa situação, quem responde pela contravenção é o gerente, que ordenou o ato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, parágrafo único, considera responsável “quem houver ordenado o ato que ensejou a retenção”. O executante só responde no lugar dele se tiver desobedecido a ordens ou instruções expressas. Aqui ele obedeceu, então a responsabilidade é de quem mandou.",
+  "pegadinha": "Punir quem segurou o documento sem perguntar de quem veio a ordem.",
+  "conhecimento": "Retenção por empregado: responde quem ordenou, salvo desobediência do executante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-07",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Consequência da retenção",
+  "dificuldade": 5,
+  "raciocinio": "Guarde a palavra “contravenção”. Ela elimina tanto “sem punição penal” quanto “crime”.",
+  "enunciado": "A retenção ilegal de documento de identificação gera apenas o dever de indenizar o titular, uma vez que a Lei nº 5.553/1968 não prevê punição penal para quem pratica essa conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei prevê, sim. O art. 3º diz que a retenção “constitui contravenção penal”, com pena de prisão simples de 1 a 3 meses ou multa. O dever de indenizar pode existir, mas não é a única consequência.",
+  "pegadinha": "Tratar o assunto como simples problema entre particulares.",
+  "conhecimento": "Reter documento de identificação é contravenção penal: prisão simples de 1 a 3 meses ou multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-08",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Documentos protegidos",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a lista começa com “qualquer documento” e só depois dá exemplos.",
+  "enunciado": "A certidão de casamento, embora não tenha fotografia do titular, está entre os documentos cuja retenção é proibida pela Lei nº 5.553/1968.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º traz exemplos de documentos protegidos: comprovante de quitação com o serviço militar, título de eleitor, carteira profissional, certidões de nascimento e de casamento, comprovante de naturalização e carteira de identidade de estrangeiro. Foto não é requisito.",
+  "pegadinha": "Pensar que só documento com foto serve para identificar a pessoa.",
+  "conhecimento": "Certidões de nascimento e de casamento também não podem ser retidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-09",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Quem não pode reter",
+  "dificuldade": 5,
+  "raciocinio": "Releia o começo do artigo: “nenhuma pessoa física”. Dívida não cria exceção.",
+  "enunciado": "A proibição de reter documento de identificação se dirige às empresas e aos órgãos públicos, de modo que não comete infração a pessoa física que guarda a identidade de outra como garantia de pagamento de uma dívida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º começa justamente pela pessoa física: “a nenhuma pessoa física, bem como a nenhuma pessoa jurídica”, é lícito reter documento. Usar a identidade de alguém como garantia de dívida é retenção ilegal e configura contravenção penal.",
+  "pegadinha": "Imaginar que a lei só trata de portarias, empresas e repartições.",
+  "conhecimento": "Nem pessoa física nem pessoa jurídica pode reter documento de identificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-10",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Dois prazos",
+  "dificuldade": 5,
+  "raciocinio": "Monte duas colunas: “para entrar” e “para fazer um ato”. Cada uma tem seu tempo.",
+  "enunciado": "A lei fixa dois tempos diferentes: na entrada de pessoa em órgão público ou particular, a devolução do documento é imediata; na exigência para a realização de determinado ato, a extração dos dados pode levar até cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas regras estão no art. 2º. O caput cuida da exigência para a realização de determinado ato e dá até 5 dias. O § 2º cuida da entrada em órgãos públicos ou particulares e manda anotar os dados no ato e devolver imediatamente.",
+  "pegadinha": "Achar que uma das regras anulou a outra.",
+  "conhecimento": "Entrada: devolução imediata. Realização de ato: até 5 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-11",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Carteira profissional",
+  "dificuldade": 5,
+  "raciocinio": "Pense na lista do art. 1º: militar, eleitor, profissional, nascimento, casamento, naturalização e estrangeiro.",
+  "enunciado": "A carteira profissional fica fora da proteção da Lei nº 5.553/1968, por ser documento ligado ao contrato de trabalho, e não à identificação da pessoa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º cita a carteira profissional de forma expressa, ao lado do título de eleitor e das certidões. Ela é documento de identificação para os efeitos dessa lei, e sua retenção ilegal também é contravenção.",
+  "pegadinha": "Deixar a ligação com o emprego afastar a proteção que a lei deu ao documento.",
+  "conhecimento": "A carteira profissional está na lista de documentos que não podem ser retidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-12-12",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação",
+  "subassunto": "Natureza da infração",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual é o verbo punido. É “reter”, e não “perder” ou “estragar”.",
+  "enunciado": "Quem retém ilegalmente documento de identificação está sujeito a prisão simples ou multa, ainda que depois devolva o documento ao titular em perfeito estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º pune “a retenção” do documento, sem exigir perda, dano ou prejuízo. Feita a retenção ilegal, a contravenção já ocorreu, e devolver depois não a apaga. A pena é prisão simples de 1 a 3 meses ou multa.",
+  "pegadinha": "Achar que a devolução posterior faz a infração desaparecer.",
+  "conhecimento": "A contravenção está na retenção; devolver depois não a desfaz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-01",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Vicaricídio",
+  "dificuldade": 5,
+  "raciocinio": "Veja para quem o sofrimento foi dirigido. Se a morte serviu para atingir a mulher, pense em vicaricídio.",
+  "enunciado": "Um homem matou o enteado da ex-companheira, no contexto de violência doméstica e familiar, com o fim específico de causar sofrimento a ela. Nessa situação, o crime praticado integra o rol dos crimes hediondos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A conduta é vicaricídio (art. 121-B do Código Penal): matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher para causar a ela sofrimento, punição ou controle, na violência doméstica. O crime entrou no rol da Lei 8.072/1990 em 2026, no inciso I-C do art. 1º.",
+  "pegadinha": "Procurar laço de sangue entre a vítima e a mulher, quando a lei cita também o enteado e o dependente.",
+  "conhecimento": "Vicaricídio é hediondo desde 2026 (Lei 8.072, art. 1º, I-C).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-02",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Lesão corporal seguida de morte",
+  "dificuldade": 5,
+  "raciocinio": "Diante de lesão corporal, pergunte quem era a vítima e onde ocorreu. Sem um desses dados, não é hediondo.",
+  "enunciado": "A lesão corporal dolosa seguida de morte é crime hediondo em qualquer circunstância, pois o resultado mais grave, a morte da vítima, dispensa exame sobre quem ela era ou onde o fato ocorreu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse crime só é hediondo em três casos do art. 1º, I-A: contra agentes de segurança e seus familiares, por causa da função; contra membros do Judiciário, do Ministério Público, da Defensoria e da Advocacia Pública, oficiais de justiça e familiares; ou nas dependências de instituição de ensino. Uma briga de bar que termina em morte fica fora.",
+  "pegadinha": "Deixar a gravidade do resultado decidir, quando é o rol da lei que decide.",
+  "conhecimento": "Lesão seguida de morte só é hedionda contra certas vítimas ou em instituição de ensino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-03",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Lesão em instituição de ensino",
+  "dificuldade": 5,
+  "raciocinio": "Separe as três alíneas: duas olham para a vítima, uma olha para o lugar.",
+  "enunciado": "A lesão corporal dolosa de natureza gravíssima praticada dentro de uma escola é crime hediondo, ainda que a vítima seja um visitante, sem cargo público nem vínculo com a instituição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A alínea “c” do art. 1º, I-A, leva em conta o lugar: basta que a lesão gravíssima ou seguida de morte ocorra nas dependências de instituição de ensino. A lei não pede que a vítima seja aluno, funcionário ou servidor público. A regra entrou em 2025.",
+  "pegadinha": "Exigir uma condição da vítima que a lei só pede nas alíneas “a” e “b”.",
+  "conhecimento": "Lesão gravíssima em instituição de ensino é hedionda, seja quem for a vítima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-04",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Instigação ao suicídio",
+  "dificuldade": 5,
+  "raciocinio": "Procure o meio usado. Sem rede ou transmissão em tempo real, fica fora do rol.",
+  "enunciado": "O induzimento ao suicídio é crime hediondo qualquer que seja o meio usado, inclusive quando feito em uma conversa presencial, porque a lei de 2024 protegeu a vida das vítimas sem distinguir a forma de contato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso X do art. 1º só alcança o induzimento, a instigação ou o auxílio a suicídio ou a automutilação feitos por rede de computadores ou rede social, ou transmitidos em tempo real. A conversa presencial continua sendo crime do art. 122, mas não é hediondo.",
+  "pegadinha": "Lembrar que o crime entrou no rol e esquecer o meio que a lei exige.",
+  "conhecimento": "Instigar suicídio só é hediondo pela internet, por rede social ou com transmissão em tempo real.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-05",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Organização criminosa",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte para que o grupo existe. O crime pretendido decide se há hediondez.",
+  "enunciado": "A participação em organização criminosa voltada apenas a fraudes tributárias é crime hediondo, uma vez que a Lei nº 8.072/1990 incluiu no rol a organização criminosa sem fazer distinção quanto aos crimes pretendidos pelo grupo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei faz essa distinção. O parágrafo único, V, do art. 1º considera hediondo o crime de organização criminosa “quando direcionado à prática de crime hediondo ou equiparado”. Fraude tributária não é uma coisa nem outra, então esse grupo não entra no rol.",
+  "pegadinha": "Lembrar só do nome do crime e esquecer a condição que vem depois dele.",
+  "conhecimento": "Organização criminosa só é hedionda quando voltada a crime hediondo ou equiparado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-06",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Parentes por afinidade",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro veja qual é o cargo, depois qual é o tipo de parentesco.",
+  "enunciado": "A lesão corporal dolosa gravíssima praticada contra o cunhado de um juiz, em razão do cargo exercido por este, é crime hediondo, embora a mesma lesão contra o cunhado de um policial, por motivo igual, não receba esse tratamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas alíneas do art. 1º, I-A, têm redações diferentes. Para os agentes de segurança, a alínea “a” protege só o parente consanguíneo até o terceiro grau. Para o Judiciário, o Ministério Público e os demais cargos da alínea “b”, a proteção vai ao parente “inclusive por afinidade”. Cunhado é parente por afinidade.",
+  "pegadinha": "Aplicar a mesma regra de parentesco às duas listas de autoridades.",
+  "conhecimento": "Lesão contra parente: policial, só consanguíneo; juiz e promotor, também por afinidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-07",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Falsificação de medicamento",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o rol pede resultado. Na epidemia pede morte; no medicamento, não.",
+  "enunciado": "A adulteração dolosa de produto destinado a fins terapêuticos ou medicinais integra o rol dos crimes hediondos, ainda que nenhum consumidor chegue a usar o produto adulterado nem sofra dano à saúde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso VII-B do art. 1º inclui falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais (art. 273 do Código Penal). O tipo não exige que alguém seja atingido: a adulteração já completa o crime e já traz o tratamento de hediondo.",
+  "pegadinha": "Transportar para esse crime a exigência de morte, que existe na epidemia.",
+  "conhecimento": "Falsificar ou adulterar medicamento é hediondo, mesmo sem vítima atingida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-08",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Epidemia",
+  "dificuldade": 5,
+  "raciocinio": "Ligue sempre as duas palavras: epidemia e morte. Faltando a segunda, não é hediondo.",
+  "enunciado": "Causar epidemia mediante a propagação de germes patogênicos é crime hediondo mesmo que nenhuma morte ocorra, pois a Lei nº 8.072/1990 leva em conta o perigo criado para um número indeterminado de pessoas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso VII do art. 1º fala em “epidemia com resultado morte”. Sem morte, existe o crime do art. 267 do Código Penal, com pena alta, mas fora do rol dos hediondos.",
+  "pegadinha": "Deixar o tamanho do perigo tomar o lugar do texto da lei.",
+  "conhecimento": "Epidemia só é hedionda quando resulta em morte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-09",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Extorsão com restrição da liberdade",
+  "dificuldade": 5,
+  "raciocinio": "Note a participação da vítima: se a senha dela era necessária, é extorsão. Depois veja se ela ficou presa.",
+  "enunciado": "Dois homens mantiveram a vítima dentro do próprio carro por uma hora, sob ameaça, até que ela informasse a senha do banco e o dinheiro fosse sacado, sem que sofresse lesão. Nessa situação, o crime praticado é hediondo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a extorsão qualificada pela restrição da liberdade da vítima (art. 158, § 3º, do Código Penal), conhecida como sequestro relâmpago. O inciso III do art. 1º traz três hipóteses separadas: restrição da liberdade, lesão corporal ou morte. Basta uma, e a restrição está presente.",
+  "pegadinha": "Exigir lesão ou morte, quando a restrição da liberdade já é suficiente.",
+  "conhecimento": "Extorsão com restrição da liberdade da vítima é hedionda, mesmo sem lesão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-10",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Arma de uso restrito",
+  "dificuldade": 5,
+  "raciocinio": "Leia a classificação da arma com calma. “Restrito” e “proibido” dão respostas diferentes aqui.",
+  "enunciado": "O porte ilegal de arma de fogo de uso restrito, com numeração íntegra, é crime hediondo, já que a lei em vigor dá às armas de uso restrito e às de uso proibido o mesmo tratamento no rol da Lei nº 8.072/1990.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No porte e na posse, o texto atual só cita a arma de uso proibido (art. 1º, parágrafo único, II). A arma de uso restrito já esteve no rol, mas saiu com a Lei 13.964/2019. O porte dela continua sendo crime grave, mas não é hediondo.",
+  "pegadinha": "Usar a regra antiga, ou a regra do roubo, em que a arma restrita também conta.",
+  "conhecimento": "Posse ou porte: só a arma de uso proibido é hedionda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-11",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Livramento condicional",
+  "dificuldade": 5,
+  "raciocinio": "Antes de aplicar a fração, confira se o condenado já tinha outra condenação por crime hediondo ou equiparado.",
+  "enunciado": "O condenado por estupro que já tinha condenação definitiva anterior por latrocínio pode obter livramento condicional depois de cumprir mais de dois terços da pena, pois essa é a fração prevista para os crimes hediondos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A fração de mais de dois terços só serve para quem não é reincidente específico em crimes dessa natureza (art. 83, V, do Código Penal). Estupro e latrocínio são ambos hediondos, então ele é reincidente específico e não tem direito ao livramento condicional.",
+  "pegadinha": "Achar que reincidente específico é só quem repete o mesmo crime.",
+  "conhecimento": "Reincidente específico em hediondo ou equiparado não tem livramento condicional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x01-12",
+  "materia": "especial",
+  "aula": "especial-07",
+  "topico": "Crimes hediondos",
+  "subassunto": "Crimes do ECA",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o verbo do caso e o artigo do ECA. Armazenar está no art. 241-B, que consta do rol.",
+  "enunciado": "Quem armazena no celular vídeo com cena de sexo explícito envolvendo adolescente pratica crime hediondo, ainda que não tenha produzido o material nem o repassado a outras pessoas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 241-B do ECA pune adquirir, possuir ou armazenar esse tipo de registro, e a Lei 8.072/1990 cita esse artigo no inciso VII do parágrafo único do art. 1º. Guardar o arquivo já basta. Produzir ou divulgar são condutas de outros artigos.",
+  "pegadinha": "Pensar que só quem produz ou divulga responde por crime hediondo.",
+  "conhecimento": "Armazenar pornografia infantil (ECA, art. 241-B) é crime hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-01",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Liderança sem atos de execução",
+  "dificuldade": 5,
+  "raciocinio": "Note que a lei pune mais quem comanda.",
+  "enunciado": "No domínio social estruturado, quem lidera a facção criminosa tem a pena aumentada de dois terços ao dobro, ainda que não tenha praticado pessoalmente os atos materiais de execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º, § 1º, I, da Lei 15.358/2026 aumenta a pena de quem exerce comando ou liderança, individual ou coletiva, mesmo sem atuar com as próprias mãos. A lei mira quem manda, que quase nunca aparece na cena.",
+  "pegadinha": "Exigir que o líder tenha participado diretamente do ataque.",
+  "conhecimento": "Líder de facção: mais 2/3 ao dobro, mesmo sem executar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-02",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Preventiva no favorecimento",
+  "dificuldade": 5,
+  "raciocinio": "Confira quais parágrafos a lei manda aplicar ao art. 3º.",
+  "enunciado": "Segundo a Lei 15.358/2026, a prática tanto do domínio social estruturado quanto do favorecimento a ele é, por si, causa suficiente para a decretação da prisão preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra da causa suficiente está no § 9º do art. 2º e vale para o domínio social estruturado. Ao tratar do favorecimento, o art. 3º, parágrafo único, só manda aplicar os §§ 4º a 8º. O § 9º ficou de fora. No favorecimento, a preventiva segue os requisitos comuns.",
+  "pegadinha": "Estender ao favorecimento tudo o que vale para o crime principal.",
+  "conhecimento": "Favorecimento recebe os §§ 4º a 8º, e não o § 9º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-03",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Falsa alegação de pertencer à facção",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei exige vínculo verdadeiro ou apenas a alegação.",
+  "enunciado": "Comete crime de favorecimento ao domínio social estruturado quem alega falsamente pertencer a facção criminosa para intimidar terceiros, mesmo que nunca tenha tido contato com o grupo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, VI, da Lei 15.358/2026 pune a alegação falsa feita para obter vantagem ou intimidar. O vínculo real não é exigido: a conduta usa o medo da facção. A pena é de 12 a 20 anos de reclusão e multa.",
+  "pegadinha": "Tratar o caso como simples ameaça por faltar ligação verdadeira.",
+  "conhecimento": "Fingir ser da facção para intimidar ou lucrar também é favorecimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-04",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Prazo do inquérito",
+  "dificuldade": 5,
+  "raciocinio": "Depois dos prazos, confira a consequência.",
+  "enunciado": "Nos crimes da Lei 15.358/2026, o inquérito deve terminar em 90 dias, com indiciado preso, ou em 270 dias, se solto, e o descumprimento do prazo leva ao relaxamento automático da prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os prazos estão certos e podem ser prorrogados por igual período. O erro é o efeito automático: o art. 5º, § 4º, diz que o descumprimento não gera por si o relaxamento da prisão, e o juiz avalia as circunstâncias do caso.",
+  "pegadinha": "Conferir só os números e aceitar a consequência errada.",
+  "conhecimento": "90 preso, 270 solto; o atraso não solta de forma automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-05",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Revisão do pedido negado",
+  "dificuldade": 5,
+  "raciocinio": "Veja para onde o pedido vai: tribunal ou Ministério Público.",
+  "enunciado": "Negada a representação do delegado e não havendo recurso do Ministério Público, a Lei 15.358/2026 permite ao delegado levar a matéria, em 48 horas, à revisão da instância superior do órgão ministerial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a novidade do art. 5º, § 6º. O delegado não recorre ao tribunal: ele submete o caso à revisão interna do Ministério Público, que delibera também em 48 horas, conforme a respectiva lei orgânica.",
+  "pegadinha": "Achar que o delegado passa a ter recurso próprio ao tribunal.",
+  "conhecimento": "Pedido negado e MP inerte: 48 horas para pedir revisão no próprio MP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-06",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Afastamento do cargo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que cautelar não é punição.",
+  "enunciado": "Entre as medidas cautelares da Lei 15.358/2026 está o afastamento do servidor investigado, com suspensão da remuneração enquanto durar a investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O afastamento existe, mas é sem prejuízo da remuneração (art. 9º, VII). Como é medida cautelar, decretada antes de qualquer condenação, o servidor continua recebendo.",
+  "pegadinha": "Imaginar que, por ser uma lei dura, ela cortaria o salário.",
+  "conhecimento": "Afastamento cautelar: sai do cargo e continua recebendo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-07",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Perdimento extraordinário",
+  "dificuldade": 5,
+  "raciocinio": "Separe o processo contra a pessoa da discussão sobre o bem.",
+  "enunciado": "Clara a origem ilícita do bem, o juiz pode decretar o seu perdimento extraordinário sem esperar condenação penal, ressalvado o terceiro de boa-fé que não tinha como conhecer essa origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º, § 8º, da Lei 15.358/2026 separa o destino do bem do destino do réu. O § 9º protege o lesado e o terceiro interessado que, agindo de boa-fé, não tinham condições de saber da origem, do uso ou do destino ilícito.",
+  "pegadinha": "Pensar que todo perdimento depende de sentença condenatória.",
+  "conhecimento": "Perdimento extraordinário: origem ilícita clara, sem condenação, salvo boa-fé.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-08",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Instrumento do crime",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a lei exige exclusividade ou só o uso.",
+  "enunciado": "Para o perdimento previsto na Lei 15.358/2026, o veículo da família usado uma vez na ação da facção não é instrumento do crime, pois a lei exige uso exclusivo para essa finalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 9º, § 11, diz o contrário: é instrumento do crime qualquer bem usado na prática delitiva, ainda que não se destine só a isso. O uso misto não protege o bem. A proteção vem da boa-fé do terceiro, se houver.",
+  "pegadinha": "Exigir dedicação exclusiva do bem ao crime.",
+  "conhecimento": "Usou no crime, é instrumento, mesmo sem uso exclusivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-09",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Intervenção em empresa",
+  "dificuldade": 5,
+  "raciocinio": "Observe as palavras iguais e sucessivos.",
+  "enunciado": "Com indícios concretos de que uma empresa é beneficiada por facção, o juiz pode afastar os sócios e nomear interventor por seis meses, prazo prorrogável por períodos iguais e sucessivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A intervenção judicial está no art. 10 da Lei 15.358/2026. Ela busca interromper a atividade criminosa e preservar empregos e contratos de boa-fé. A prorrogação vale enquanto durarem as razões da medida.",
+  "pegadinha": "Supor que a prorrogação só pode acontecer uma vez.",
+  "conhecimento": "Interventor: 6 meses, prorrogáveis por períodos iguais e sucessivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-10",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Facções criminosas",
+  "subassunto": "Ação civil de perdimento",
+  "dificuldade": 5,
+  "raciocinio": "Veja o motivo da absolvição.",
+  "enunciado": "A absolvição penal por falta de provas impede a ação civil de perdimento prevista na Lei 15.358/2026, porque essa ação depende do resultado do processo criminal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ação civil de perdimento é autônoma e não depende da ação penal. Só a absolvição que reconhece a inexistência do fato a atinge. A falta de provas no processo criminal não tem essa força.",
+  "pegadinha": "Dar a qualquer absolvição o mesmo efeito.",
+  "conhecimento": "Só a absolvição por inexistência do fato barra o perdimento civil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-11",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Obstrução e conspiração",
+  "subassunto": "Proteção de familiares",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem o criminoso ameaçaria para pressionar a autoridade.",
+  "enunciado": "Nos crimes de obstrução e de conspiração contra ações de combate ao crime organizado, a proteção penal alcança parente consanguíneo até o terceiro grau da autoridade ou da testemunha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 21-A e 21-B da Lei 12.850/2013 cobrem a violência ou a ameaça contra cônjuge, companheiro, filho ou parente consanguíneo até o terceiro grau, ou por afinidade, das pessoas protegidas. O ataque à família costuma ser usado para intimidar.",
+  "pegadinha": "Limitar a proteção à própria autoridade.",
+  "conhecimento": "Arts. 21-A e 21-B protegem também a família.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x02-12",
+  "materia": "especial",
+  "aula": "especial-14",
+  "topico": "Obstrução e conspiração",
+  "subassunto": "Ajuste entre pessoas",
+  "dificuldade": 5,
+  "raciocinio": "Separe o conceito de organização do ajuste pontual.",
+  "enunciado": "O crime de conspiração contra ações de combate ao crime organizado exige o ajuste de pelo menos quatro pessoas, número mínimo da própria organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para a conspiração do art. 21-B, bastam duas pessoas que se ajustem para a violência ou a ameaça. O mínimo de quatro é do conceito de organização criminosa, que está em outro artigo da mesma lei.",
+  "pegadinha": "Levar o número de um crime para outro da mesma lei.",
+  "conhecimento": "Conspiração: duas pessoas. Organização criminosa: quatro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-01",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Pai ou mãe privado de liberdade",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a prisão do pai ou da mãe não corta o direito da criança de conviver com eles.",
+  "enunciado": "A criança cuja mãe está presa tem garantida a convivência com ela por meio de visitas periódicas, promovidas pelo responsável ou pela entidade de acolhimento, independentemente de autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 19, § 4º, garante a convivência da criança e do adolescente com a mãe ou o pai privado de liberdade, por visitas periódicas. Quem promove é o responsável ou, no acolhimento institucional, a entidade. A lei dispensa expressamente a autorização do juiz.",
+  "pegadinha": "Supor que, por haver prisão, todo contato depende do juiz.",
+  "conhecimento": "Visita ao pai ou à mãe presos: periódica e sem autorização judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-02",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Vida e saúde",
+  "subassunto": "Deveres dos hospitais",
+  "dificuldade": 5,
+  "raciocinio": "Ligue o prazo à maioridade: nasceu, o registro fica guardado até os 18.",
+  "enunciado": "Os hospitais, públicos ou particulares, devem manter registro das atividades desenvolvidas, por meio de prontuários individuais, pelo prazo de cinco anos, contado da alta da gestante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10, I, do ECA fixa prazo bem maior: os prontuários individuais são mantidos por dezoito anos. O número acompanha o tempo que a pessoa leva para deixar de ser protegida pelo ECA, o que ajuda a guardar.",
+  "pegadinha": "Aceitar o prazo curto por parecer razoável para um documento de hospital.",
+  "conhecimento": "Prontuário do hospital: 18 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-03",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Vida e saúde",
+  "subassunto": "Acompanhante na internação",
+  "dificuldade": 5,
+  "raciocinio": "Veja quem a lei cita. Se diz “criança ou adolescente”, a idade de 15 anos está dentro.",
+  "enunciado": "No caso de internação de um adolescente de 15 anos, o hospital pode limitar a presença da mãe ao horário de visitas, pois a permanência em tempo integral de um dos pais só é garantida pelo ECA às crianças.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 alcança a internação de criança ou adolescente. O estabelecimento deve dar condições para a permanência em tempo integral de um dos pais ou responsável, inclusive em terapia intensiva. Aos 15 anos, o direito continua valendo.",
+  "pegadinha": "Restringir a regra aos menores de 12 anos, sem base no texto.",
+  "conhecimento": "Acompanhante em tempo integral: vale para criança e para adolescente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-04",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Vida e saúde",
+  "subassunto": "Vacinação",
+  "dificuldade": 5,
+  "raciocinio": "Procure a condição da regra: “nos casos recomendados pelas autoridades sanitárias”.",
+  "enunciado": "A vacinação das crianças é obrigatória nos casos recomendados pelas autoridades sanitárias, de modo que os pais não podem tratá-la, nessas hipóteses, como simples escolha da família.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 1º, do ECA diz que é obrigatória a vacinação das crianças nos casos recomendados pelas autoridades sanitárias. Havendo a recomendação, a vacina passa a ser dever dos pais, ligado ao direito da criança à saúde.",
+  "pegadinha": "Confundir a liberdade de decidir dos pais com o direito da criança à saúde.",
+  "conhecimento": "Vacina recomendada pela autoridade sanitária é obrigatória para a criança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-05",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Reconhecimento de filho",
+  "dificuldade": 5,
+  "raciocinio": "Teste as duas pontas da frase: antes do nascimento e depois da morte, esta com condição.",
+  "enunciado": "O pai pode reconhecer o filho antes do nascimento, e também pode fazê-lo depois da morte do filho, se este deixar descendentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 26, parágrafo único, traz as duas pontas: o reconhecimento pode preceder o nascimento do filho ou suceder-lhe ao falecimento, se deixar descendentes. A última condição evita o reconhecimento tardio feito só por interesse em herança.",
+  "pegadinha": "Achar que é preciso o filho já ter nascido ou ainda estar vivo.",
+  "conhecimento": "Reconhecer filho: antes de nascer pode; depois de morto, só se deixou descendentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-06",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Estado de filiação",
+  "dificuldade": 5,
+  "raciocinio": "Confira as três palavras uma a uma. Se aparecer prazo para exercer, o item cai.",
+  "enunciado": "O direito ao reconhecimento do estado de filiação é personalíssimo e indisponível, mas prescreve se o filho, depois de atingir a maioridade, não o exercer no prazo previsto em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 27 dá três características ao direito: personalíssimo, indisponível e imprescritível. Ele pode ser exercido contra os pais ou seus herdeiros, sem qualquer restrição, a qualquer tempo. Não há prazo depois da maioridade.",
+  "pegadinha": "Acertar as duas primeiras características e deixar passar a terceira.",
+  "conhecimento": "Filiação: direito personalíssimo, indisponível e imprescritível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-07",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Família extensa",
+  "dificuldade": 5,
+  "raciocinio": "Some os três requisitos: parentesco próximo, convívio e vínculo afetivo.",
+  "enunciado": "Para o ECA, um tio que mora em outro estado e nunca teve contato com a criança integra a família extensa, pois o conceito depende apenas do grau de parentesco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 25, parágrafo único, pede mais que parentesco: a família extensa é formada por parentes próximos com os quais a criança ou o adolescente convive e mantém vínculos de afinidade e afetividade. Sem convívio nem vínculo, o tio não entra no conceito.",
+  "pegadinha": "Usar a árvore genealógica no lugar do critério da lei.",
+  "conhecimento": "Família extensa: parente próximo, com convivência e afeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-08",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Família substituta",
+  "subassunto": "Tutela",
+  "dificuldade": 5,
+  "raciocinio": "Compare as duas: a guarda pode existir com os pais no poder; a tutela, não.",
+  "enunciado": "O deferimento da tutela pressupõe a prévia decretação da perda ou da suspensão do poder familiar e implica, necessariamente, o dever de guarda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o texto do art. 36, parágrafo único. Enquanto os pais exercem o poder familiar, não há espaço para o tutor, que representa a criança e administra os bens dela. E quem é tutor tem sempre o dever de guarda, mas quem tem a guarda nem sempre é tutor.",
+  "pegadinha": "Estender à tutela a regra da guarda, que convive com o poder familiar dos pais.",
+  "conhecimento": "Tutela exige perda ou suspensão do poder familiar e já inclui a guarda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-09",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Adoção",
+  "subassunto": "Acesso à origem biológica",
+  "dificuldade": 5,
+  "raciocinio": "Separe os dois momentos: depois dos 18 é direito pleno; antes, há caminho com apoio.",
+  "enunciado": "Um adolescente adotado, de 16 anos, pediu acesso ao processo de sua adoção. O pedido deve ser negado, porque a lei só permite esse acesso depois que o adotado completa 18 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Aos 18 anos o acesso é irrestrito. Antes disso, o art. 48, parágrafo único, permite que o acesso seja deferido ao adotado, a pedido dele, com orientação e assistência jurídica e psicológica. O pedido do adolescente pode, portanto, ser atendido.",
+  "pegadinha": "Tomar a regra dos 18 anos como proibição total para os mais novos.",
+  "conhecimento": "Origem biológica: após os 18, livre; antes, a pedido e com assistência jurídica e psicológica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-10",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Trabalho do adolescente",
+  "subassunto": "Trabalho perigoso",
+  "dificuldade": 5,
+  "raciocinio": "Passe o caso por todos os filtros do art. 67. Basta um para proibir.",
+  "enunciado": "Um adolescente de 17 anos não pode trabalhar no carregamento de explosivos em uma transportadora, mesmo com contrato regular, autorização dos pais e jornada apenas durante o dia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 67 veda ao adolescente empregado o trabalho perigoso, insalubre ou penoso, além do noturno, entre 22 horas e 5 horas. O cuidado com o horário não resolve o perigo da atividade, e a autorização dos pais não afasta a proibição.",
+  "pegadinha": "Deixar que a regularidade do contrato encubra o perigo da tarefa.",
+  "conhecimento": "Antes dos 18: nada de trabalho noturno, perigoso, insalubre ou penoso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-11",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Convivência familiar",
+  "subassunto": "Apadrinhamento",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que apadrinhar também é ajudar na formação, e isso uma empresa pode fazer.",
+  "enunciado": "O apadrinhamento de criança em acolhimento institucional é reservado às pessoas físicas, já que a pessoa jurídica não pode criar vínculo de convivência familiar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 19-B, § 3º, permite que pessoas jurídicas apadrinhem criança ou adolescente, para colaborar com seu desenvolvimento. O padrinho pessoa física precisa ter mais de 18 anos e não estar inscrito nos cadastros de adoção.",
+  "pegadinha": "Reduzir o apadrinhamento à convivência em casa e esquecer a ajuda ao desenvolvimento.",
+  "conhecimento": "Pode apadrinhar: pessoa física maior de 18, fora do cadastro de adoção, e pessoa jurídica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x03-12",
+  "materia": "eca",
+  "aula": "eca-01",
+  "topico": "Liberdade, respeito e dignidade",
+  "subassunto": "Direito ao respeito",
+  "dificuldade": 5,
+  "raciocinio": "Pense no respeito como tudo o que é da pessoa: corpo, mente, imagem e suas coisas.",
+  "enunciado": "O direito ao respeito, garantido à criança e ao adolescente, compreende a inviolabilidade da integridade física, psíquica e moral e abrange também a preservação dos espaços e objetos pessoais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 17 junta a integridade física, psíquica e moral com a preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais. Os pertences da criança, portanto, também estão protegidos.",
+  "pegadinha": "Achar que espaço e objeto pessoal são detalhes fora do ECA.",
+  "conhecimento": "Respeito: integridade, imagem, identidade, autonomia, valores, espaços e objetos pessoais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-01",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção especial",
+  "subassunto": "Diversões e espetáculos",
+  "dificuldade": 5,
+  "raciocinio": "Compare a idade do caso com o limite de 10 anos, e não com o de 12.",
+  "enunciado": "Uma criança de 11 anos foi sozinha a um teatro, em sessão classificada como adequada para sua idade. O responsável pelo local deve impedir a entrada, pois o ECA exige a presença dos pais ou responsável para qualquer criança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 75, parágrafo único, só condiciona a entrada à companhia dos pais ou responsável no caso das crianças menores de dez anos. Aos 11 anos, se a sessão é adequada para a faixa etária, a criança tem direito de acesso.",
+  "pegadinha": "Estender a todas as crianças a exigência feita só para as menores de dez anos.",
+  "conhecimento": "Espetáculo adequado: só o menor de 10 anos precisa de acompanhante.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-x04-02",
   "materia": "eca",
   "aula": "eca-02",
@@ -4320,1686 +6000,6 @@ export const FX_03: QuestaoCurso[] = [
   "explicacao": "Pelo art. 2º, III, do Decreto nº 9.203/2017, a alta administração reúne Ministros de Estado, ocupantes de cargos de natureza especial, ocupantes de cargo de nível 6 do Grupo-DAS e presidentes e diretores de autarquias, inclusive as especiais, e de fundações públicas, ou autoridades de hierarquia equivalente. O erro está em incluir cargos de nível 5 do Grupo-DAS, que ficam fora desse conceito legal. A menção às autarquias especiais está fiel à norma, mas o nível do cargo invalida a afirmação.",
   "pegadinha": "A troca sutil do nível 6 pelo nível 5 do Grupo-DAS após uma primeira parte totalmente fiel ao texto do decreto.",
   "conhecimento": "A alta administração no Decreto nº 9.203/2017 exige cargo DAS de nível 6 (ou equivalente), além de Ministros, cargos de natureza especial e dirigentes de autarquias e fundações.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-02",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Mecanismos de governança pública",
-  "subassunto": "Liderança e estratégia",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os elementos que o art. 5º, I e II, do Decreto nº 9.203/2017 atribui à liderança e à estratégia.",
-  "enunciado": "Na governança pública, a liderança reúne práticas comportamentais nos principais cargos para assegurar, entre outras condições, a motivação, e a estratégia abrange critérios de priorização e alinhamento com partes interessadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nos termos do art. 5º, I, do Decreto nº 9.203/2017, a liderança corresponde a práticas de natureza humana ou comportamental exercidas nos principais cargos para garantir quatro condições mínimas da boa governança: integridade, competência, responsabilidade e motivação. Já o art. 5º, II, define a estratégia como a definição de diretrizes, objetivos, planos e ações, somada a critérios de priorização e alinhamento entre organizações e partes interessadas. Ambas as definições estão retratadas com fidelidade.",
-  "pegadinha": "Desconfiar da presença da motivação como condição mínima da liderança ou confundir alinhamento com partes interessadas com o mecanismo de controle.",
-  "conhecimento": "Os três mecanismos do art. 5º são liderança (integridade, competência, responsabilidade e motivação), estratégia (planos, priorização e alinhamento) e controle (mitigação de riscos).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-03",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Princípios e mecanismos de governança",
-  "subassunto": "Mecanismo de controle e rol do art. 3º",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que pertence ao mecanismo de controle (art. 5º, III) da lista exata de seis princípios da governança (art. 3º).",
-  "enunciado": "O mecanismo de controle visa mitigar riscos e preservar a legalidade e a economicidade no gasto público, figurando essas duas últimas exigências, ao lado da transparência, entre os princípios expressos da governança pública no Decreto nº 9.203/2017.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "De fato, o art. 5º, III, do Decreto nº 9.203/2017 prevê que o controle compreende processos estruturados para mitigar riscos e preservar a legalidade e a economicidade no dispêndio de recursos públicos. Contudo, legalidade e economicidade não integram a lista de princípios do art. 3º do decreto. Os seis princípios expressos são capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência.",
-  "pegadinha": "Misturar princípios clássicos da administração pública citados no mecanismo de controle com o rol fechado de princípios do art. 3º do decreto.",
-  "conhecimento": "Os princípios do art. 3º do Decreto nº 9.203/2017 são apenas seis e não incluem legalidade nem economicidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-04",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Papel da alta administração e gestão de riscos",
-  "subassunto": "Requisitos mínimos, proporcionalidade e segurança razoável",
-  "dificuldade": 5,
-  "raciocinio": "Verificar os deveres mínimos da alta administração no art. 6º, parágrafo único, e os parâmetros dos controles internos nos arts. 2º, IV, e 17, III.",
-  "enunciado": "A alta administração deve manter mecanismos de governança que incluam, no mínimo, decisão baseada em evidências e instituir controles internos proporcionais aos riscos, observada a relação custo-benefício, para fornecer segurança razoável aos objetivos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 6º, parágrafo único, III, do Decreto nº 9.203/2017, os mecanismos mantidos pela alta administração devem incluir, no mínimo, acompanhamento de resultados, soluções para melhoria de desempenho e instrumentos de decisão fundamentada em evidências. Além disso, o art. 17, III, determina que os controles internos sejam proporcionais aos riscos, observada a relação custo-benefício. Por fim, o art. 2º, IV, esclarece que a gestão de riscos busca fornecer segurança razoável, e não certeza absoluta, quanto aos objetivos.",
-  "pegadinha": "Achar que controles internos públicos não podem considerar relação custo-benefício ou que devem entregar segurança absoluta em vez de razoável.",
-  "conhecimento": "A gestão de riscos visa segurança razoável e os controles internos devem ser proporcionais aos riscos, respeitando a relação custo-benefício.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-05",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Comitê Interministerial de Governança (CIG)",
-  "subassunto": "Coordenação, substituição e convidados",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se representantes convidados de outros órgãos possuem direito a voto nas reuniões do CIG (art. 8º-A, § 3º).",
-  "enunciado": "No Comitê Interministerial de Governança, coordenado pelo Ministro Chefe da Casa Civil, os membros titulares podem ser substituídos pelos respectivos Secretários-Executivos, e os representantes convidados de outros órgãos federais votam apenas em pautas de sua pasta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 8º-A, I e § 1º, do Decreto nº 9.203/2017 confirma que o Ministro Chefe da Casa Civil coordena o CIG e que os membros titulares podem ser substituídos, em suas ausências e impedimentos, pelos respectivos Secretários-Executivos. Todavia, o art. 8º-A, § 3º, dispõe que representantes de outros órgãos e entidades da administração pública federal podem ser convidados a participar das reuniões sem direito a voto. Assim, eles não votam em nenhuma pauta, mesmo que ligada à sua área.",
-  "pegadinha": "Criar uma exceção plausível de voto restrito às pautas da própria pasta para convidados que, pela lei, nunca têm direito a voto.",
-  "conhecimento": "Convidados de outros órgãos e entidades federais participam das reuniões do CIG sempre sem direito a voto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-06",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Comitê Interministerial de Governança (CIG)",
-  "subassunto": "Reuniões, quóruns e voto de qualidade",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a inversão entre o quórum de reunião e o quórum de aprovação no art. 8º-B, § 1º, do Decreto nº 9.203/2017.",
-  "enunciado": "O Comitê Interministerial de Governança reúne-se ordinariamente a cada trimestre, detendo seu Coordenador voto ordinário e de qualidade em caso de empate, exigindo-se maioria absoluta para a instalação das reuniões e maioria simples para aprovação de matérias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Conforme o art. 8º-B, caput e § 2º, do Decreto nº 9.203/2017, o CIG realmente realiza reuniões ordinárias trimestrais e seu Coordenador tem voto ordinário mais voto de qualidade para desempate. O erro está na inversão dos quóruns previstos no art. 8º-B, § 1º. A norma exige maioria simples dos membros como quórum de reunião e maioria absoluta como quórum de aprovação.",
-  "pegadinha": "Inverter os quóruns para o padrão mais intuitivo de colegiados (maioria absoluta para abrir e simples para aprovar), quando o decreto fixa exatamente o contrário.",
-  "conhecimento": "No CIG, o quórum de reunião é de maioria simples e o quórum de aprovação é de maioria absoluta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-07",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Grupos de trabalho do CIG",
-  "subassunto": "Convidados privados, limites numéricos, prazo e gratuidade",
-  "dificuldade": 5,
-  "raciocinio": "Checar os limites do art. 10-B, a regra de convidados do art. 10-A, § 1º, e a ausência de remuneração do art. 12-A.",
-  "enunciado": "Os grupos de trabalho do Comitê Interministerial de Governança admitem convidados de entidades privadas, têm até cinco membros, limite de três simultâneos e duração máxima de um ano, vedada remuneração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Segundo o art. 10-A, § 1º, do Decreto nº 9.203/2017, os grupos de trabalho do CIG podem convidar representantes de órgãos e entidades públicas e privadas. O art. 10-B fixa que esses grupos não podem ultrapassar cinco membros, têm caráter temporário com duração de até um ano e ficam limitados a três operando ao mesmo tempo. Por fim, o art. 12-A estabelece que a participação no CIG e em seus grupos é serviço público relevante e não remunerado.",
-  "pegadinha": "Achar que entidades privadas não podem ser convidadas para grupos de trabalho federais ou desconfiar do termo vedada em um item correto.",
-  "conhecimento": "Os grupos de trabalho do CIG admitem convidados privados, têm no máximo 5 membros, duram até 1 ano, limitam-se a 3 simultâneos e não são remunerados.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-08",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "CIG e Secretaria-Executiva",
-  "subassunto": "Observância de manuais e órgão da Secretaria-Executiva",
-  "dificuldade": 5,
-  "raciocinio": "Identificar qual órgão exerce a Secretaria-Executiva do CIG segundo o art. 11-A do Decreto nº 9.203/2017.",
-  "enunciado": "Os manuais e guias aprovados pelo Comitê Interministerial de Governança devem ser observados pelos comitês internos de governança, competindo à Controladoria-Geral da União exercer a Secretaria-Executiva daquele colegiado interministerial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 9º-A, § 1º, II, do Decreto nº 9.203/2017 determina mesmo que os manuais e guias aprovados pelo CIG sejam observados pelos comitês internos de governança. Porém, conforme o art. 11-A, a Secretaria-Executiva do CIG é exercida pela Secretaria Especial de Relações Governamentais da Casa Civil da Presidência da República, e não pela Controladoria-Geral da União. A Controladoria-Geral da União integra o CIG como membro titular e regulamenta os programas de integridade, mas não exerce essa secretaria.",
-  "pegadinha": "Atribuir a Secretaria-Executiva do CIG à Controladoria-Geral da União por ela ser membro do comitê e atuar em governança e integridade.",
-  "conhecimento": "A Secretaria-Executiva do CIG é exercida pela Secretaria Especial de Relações Governamentais da Casa Civil da Presidência da República.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-09",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Comitês internos de governança",
-  "subassunto": "Competências e publicidade de atas e resoluções",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar o papel auxiliar dos comitês internos (art. 15-A) e o dever de publicar atas e resoluções com ressalva de sigilo (art. 16).",
-  "enunciado": "Aos comitês internos de governança incumbe auxiliar a alta administração na manutenção dos mecanismos de governança e elaborar manifestação técnica em sua área, devendo publicar suas atas e resoluções em sítio eletrônico, ressalvado o conteúdo sujeito a sigilo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15-A, I e IV, do Decreto nº 9.203/2017 atribui aos comitês internos de governança a tarefa de auxiliar a alta administração na implementação e manutenção dos mecanismos de governança, bem como elaborar manifestação técnica sobre temas de sua competência. Já o art. 16 obriga esses comitês a divulgar suas atas e resoluções na internet, retirando da publicação apenas o que estiver protegido por sigilo. Todos os pontos descritos estão de acordo com a norma.",
-  "pegadinha": "Supor que atas de um comitê interno não precisam ser publicadas em sítio eletrônico ou achar que o comitê substitui a alta administração.",
-  "conhecimento": "Os comitês internos auxiliam a alta administração, emitem manifestação técnica e publicam atas e resoluções na internet, salvo conteúdo sigiloso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-10",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Auditoria interna governamental",
-  "subassunto": "Independência, abordagem baseada em risco e alcance das fraudes",
-  "dificuldade": 5,
-  "raciocinio": "Verificar no art. 18, III, do Decreto nº 9.203/2017 se a auditoria interna alcança fraudes apenas de agentes públicos ou também de agentes privados.",
-  "enunciado": "A auditoria interna governamental realiza trabalhos independentes de avaliação e consultoria sob abordagem baseada em risco, atuando na prevenção, detecção e investigação de fraudes praticadas exclusivamente por agentes públicos com recursos federais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os incisos I e II do art. 18 do Decreto nº 9.203/2017 preveem, de fato, a atuação independente em avaliação e consultoria e o planejamento baseado em risco. O erro está no trecho final, pois o art. 18, III, estabelece que a auditoria interna promove a prevenção, a detecção e a investigação de fraudes praticadas por agentes públicos ou privados na utilização de recursos públicos federais. A restrição a agentes públicos contraria o texto expresso do decreto.",
-  "pegadinha": "Induzir pelo nome “auditoria interna” a falsa ideia de que o alcance das fraudes investigadas se restringe aos agentes internos do Estado.",
-  "conhecimento": "A auditoria interna governamental atua contra fraudes praticadas por agentes públicos ou privados que utilizem recursos públicos federais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-11",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Programa de integridade",
-  "subassunto": "Obrigatoriedade, finalidades e competência normativa da CGU",
-  "dificuldade": 5,
-  "raciocinio": "Conferir no art. 19 se o programa inclui punição e remediação e no art. 20-A se cabe à CGU definir os procedimentos.",
-  "enunciado": "O programa de integridade é obrigatório para qualquer órgão ou entidade da administração federal direta, autárquica e fundacional, abrange também punição e remediação de fraudes e corrupção, e tem seus procedimentos fixados pela Controladoria-Geral da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 19 do Decreto nº 9.203/2017, todos os órgãos e entidades da administração pública federal direta, autárquica e fundacional devem instituir programa de integridade voltado à prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção. Além disso, o art. 20-A atribui à Controladoria-Geral da União a competência para estabelecer os procedimentos de estruturação, execução e monitoramento desses programas. O enunciado reproduz corretamente essas três regras.",
-  "pegadinha": "Pensar que programa de integridade cuida apenas de prevenção, ou atribuir a fixação dos procedimentos ao CIG em vez da Controladoria-Geral da União.",
-  "conhecimento": "O programa de integridade cobre prevenção, detecção, punição e remediação, e seus procedimentos são definidos pela Controladoria-Geral da União.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-etica-x05-12",
-  "materia": "etica",
-  "aula": "etica-05",
-  "topico": "Ética e função pública: integridade",
-  "subassunto": "Medidas, políticas e programa de integridade",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir gênero e espécie entre medidas e políticas de integridade e os requisitos próprios de um programa de integridade.",
-  "enunciado": "No âmbito da integridade pública, políticas de integridade constituem espécie de medida de integridade e esta prescinde de agrupamento em programa formalmente aprovado, o qual exige implementação sistêmica, aprovação da alta direção e coordenação específica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Medidas de integridade são iniciativas ligadas à ética e ao combate a fraudes e corrupção, como treinamentos, canais de denúncia e normas internas, mesmo quando ainda não reunidas em um programa formal. As políticas de integridade são normas internas sobre temas como conflito de interesses e nepotismo, formando uma espécie de medida de integridade. Já o programa de integridade exige que essas medidas sejam pensadas e aplicadas de modo sistêmico, com aprovação da alta direção e coordenação de área ou pessoa responsável.",
-  "pegadinha": "Inverter a hierarquia conceitual achando que política é mais ampla que medida de integridade, ou acreditar que toda medida depende de programa formal prévio.",
-  "conhecimento": "Políticas de integridade são espécie de medidas de integridade (que dispensam programa formal), enquanto o programa exige aplicação sistêmica, aprovação da alta direção e coordenação responsável.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-01",
-  "materia": "fisica",
-  "aula": "fisica-03",
-  "topico": "Aceleração média",
-  "subassunto": "Média e distância no movimento variado",
-  "dificuldade": 5,
-  "raciocinio": "Converter, dividir a variação pelo tempo e usar a média das velocidades na distância.",
-  "enunciado": "Um veículo passa de 36 km/h para 108 km/h em 8 s, com aceleração constante. Nesse intervalo, sua aceleração é de 2,5 m/s², e a distância percorrida é de 160 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: acelerar é como encher um balde: importa quanto entra a cada segundo. Aqui, o que “entra” é velocidade.\nFórmula: a = Δv ÷ Δt. a é a aceleração em m/s², Δv é quanto a velocidade mudou em m/s e Δt é o tempo em s. Para a distância, d = média das velocidades × tempo, que vale quando a aceleração é constante.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s e 108 ÷ 3,6 = 30 m/s.\nPasso 2: aceleração. (30 − 10) ÷ 8 = 20 ÷ 8 = 2,5 m/s².\nPasso 3: média das velocidades. (10 + 30) ÷ 2 = 20 m/s.\nPasso 4: distância. 20 × 8 = 160 m.\nConclusão: 2,5 m/s² e 160 m, como diz o item. Quem não converte acha 72 ÷ 8 = 9 e erra tudo dali para a frente.\nRegra rápida: antes de qualquer conta com m/s², divida os km/h por 3,6.",
-  "pegadinha": "Usar km/h direto na fórmula da aceleração.",
-  "conhecimento": "No movimento uniformemente variado, a velocidade média é a média entre a inicial e a final.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-02",
-  "materia": "fisica",
-  "aula": "fisica-05",
-  "topico": "Aceleração vetorial",
-  "subassunto": "Componentes tangencial e centrípeta",
-  "dificuldade": 5,
-  "raciocinio": "Separar valor e direção da velocidade.",
-  "enunciado": "Um veículo percorre uma curva circular com o velocímetro fixo em 80 km/h. Nesse trecho, tanto a aceleração tangencial quanto a aceleração centrípeta do veículo são nulas, já que o módulo da velocidade não varia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: em um carrossel que gira sempre no mesmo ritmo, você sente o corpo ser puxado. A rapidez não muda, mas a direção muda o tempo todo.\nRegra: a velocidade é um vetor: tem valor, direção e sentido. A aceleração tangencial muda o valor. A aceleração centrípeta muda a direção e aponta para o centro da curva.\nPasso 1: o velocímetro está parado em 80 km/h. O valor não muda, então a tangencial é zero.\nPasso 2: o veículo está em curva. A direção muda, então a centrípeta não é zero. Ela vale v² ÷ r, com v em m/s e r, o raio, em m.\nConclusão: só a tangencial é nula. O item acerta na primeira e erra na segunda, por tratar a velocidade como se fosse só um número.\nRegra rápida: fez curva, tem aceleração centrípeta, mesmo com o velocímetro parado.",
-  "pegadinha": "Achar que velocímetro fixo significa aceleração zero.",
-  "conhecimento": "A aceleração tangencial altera o módulo da velocidade; a centrípeta altera a direção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-03",
-  "materia": "fisica",
-  "aula": "fisica-01",
-  "topico": "Velocidade vetorial",
-  "subassunto": "Vetor constante e trajetória",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que fica preso em cada caso: só o valor ou também a direção.",
-  "enunciado": "Se a velocidade vetorial de um móvel é constante e não nula, sua trajetória é, necessariamente, retilínea; se apenas a velocidade escalar é constante, a trajetória pode ser curvilínea.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: “ande sempre a 5 km/h” é uma ordem diferente de “ande sempre a 5 km/h para o norte”. A primeira deixa fazer curva. A segunda, não.\nRegra: velocidade escalar é só o valor. Velocidade vetorial é valor + direção + sentido. Vetor constante quer dizer que nenhuma das três coisas muda.\nPasso 1: vetor constante. A direção não muda. Sem mudar de direção, só se anda em linha reta.\nPasso 2: escalar constante. Só o valor está preso. A direção fica livre, como em uma rotatória feita sempre a 30 km/h.\nConclusão: as duas partes do item estão de acordo com a regra. A palavra “necessariamente” assusta, mas aqui ela está certa.\nRegra rápida: vetor constante = linha reta no mesmo ritmo; escalar constante = mesmo ritmo, com ou sem curva.",
-  "pegadinha": "Desconfiar de “necessariamente” e marcar como falso.",
-  "conhecimento": "No movimento circular uniforme, a velocidade escalar é constante e a vetorial varia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-04",
-  "materia": "fisica",
-  "aula": "fisica-03",
-  "topico": "Equação de Torricelli",
-  "subassunto": "Velocidade e distância",
-  "dificuldade": 5,
-  "raciocinio": "Aplicar Torricelli nas duas distâncias e comparar.",
-  "enunciado": "Um veículo parte do repouso e mantém aceleração constante de 2 m/s². Ao completar 100 m, sua velocidade é de 72 km/h, e, ao completar 200 m, é de 144 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: quanto mais rápido o carro vai, menos tempo ele gasta em cada trecho de 100 m. Com menos tempo acelerando, ganha menos velocidade no segundo trecho.\nFórmula: v² = v₀² + 2 × a × d (Torricelli). v é a velocidade final e v₀ a inicial, em m/s; a é a aceleração em m/s²; d é a distância em m. Serve porque o item não dá o tempo.\nPasso 1: em 100 m. v² = 0 + 2 × 2 × 100 = 400, logo v = 20 m/s.\nPasso 2: converter. 20 × 3,6 = 72 km/h. A primeira parte confere.\nPasso 3: em 200 m. v² = 2 × 2 × 200 = 800, logo v ≈ 28,3 m/s.\nPasso 4: converter. 28,3 × 3,6 ≈ 102 km/h.\nConclusão: aos 200 m são cerca de 102 km/h, e não 144. O 144 vem de achar que dobrar a distância dobra a velocidade.\nRegra rápida: saindo do repouso, para dobrar a velocidade é preciso percorrer 4 vezes a distância.",
-  "pegadinha": "Tratar velocidade e distância como proporcionais.",
-  "conhecimento": "Em Torricelli, quem cresce junto com a distância é o quadrado da velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-05",
-  "materia": "fisica",
-  "aula": "fisica-01",
-  "topico": "Conversão de unidades",
-  "subassunto": "Excesso percentual sobre o limite",
-  "dificuldade": 5,
-  "raciocinio": "Converter, achar a diferença e dividir pelo limite.",
-  "enunciado": "Um veículo que percorre 1,8 km por minuto, em ritmo constante, trafega a 30 m/s e excede em 18% o limite de uma via de 90 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: se um lanche de 90 reais passa a custar 108, o aumento foi de 18 reais, mas não de 18%. Diferença e porcentagem são coisas distintas.\nFórmula: excesso em % = (velocidade − limite) ÷ limite × 100. A divisão é pelo limite porque ele é o ponto de comparação.\nPasso 1: passar para m/s. 1,8 km = 1.800 m e 1 min = 60 s. 1.800 ÷ 60 = 30 m/s.\nPasso 2: passar para km/h. 30 × 3,6 = 108 km/h.\nPasso 3: diferença. 108 − 90 = 18 km/h.\nPasso 4: porcentagem. 18 ÷ 90 = 0,20 = 20%.\nConclusão: o excesso é de 20%. O 18 do item é a diferença em km/h, e não em porcentagem.\nRegra rápida: porcentagem de excesso é a diferença dividida pelo limite.",
-  "pegadinha": "Confundir a diferença em km/h com o excesso percentual.",
-  "conhecimento": "Para ir de m/s a km/h, multiplica-se por 3,6; para voltar, divide-se.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-06",
-  "materia": "fisica",
-  "aula": "fisica-03",
-  "topico": "Função horária do espaço",
-  "subassunto": "Distância em um segundo específico",
-  "dificuldade": 5,
-  "raciocinio": "Calcular o espaço até 5 s e até 4 s e subtrair.",
-  "enunciado": "Um veículo a 54 km/h passa a acelerar a 2 m/s², de modo constante. Durante o quinto segundo dessa aceleração, ele percorre 24 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: “quinto segundo” é como “quinto andar”: é um pedaço só, entre o fim do quarto e o fim do quinto. Não é a soma dos cinco.\nFórmula: d = v₀ × t + a × t² ÷ 2. d é a distância em m, v₀ é a velocidade inicial em m/s, a é a aceleração em m/s² e t é o tempo em s.\nPasso 1: converter. 54 ÷ 3,6 = 15 m/s.\nPasso 2: distância em 5 s. 15 × 5 + 2 × 25 ÷ 2 = 75 + 25 = 100 m.\nPasso 3: distância em 4 s. 15 × 4 + 2 × 16 ÷ 2 = 60 + 16 = 76 m.\nPasso 4: o quinto segundo é a diferença. 100 − 76 = 24 m.\nConclusão: 24 m, como diz o item. Quem responde 100 m somou os cinco segundos; quem responde 20 m dividiu 100 por 5.\nRegra rápida: distância “no enésimo segundo” = distância até ele menos distância até o anterior.",
-  "pegadinha": "Entender “durante o quinto segundo” como “durante cinco segundos”.",
-  "conhecimento": "No movimento acelerado, cada segundo rende mais metros que o anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-07",
-  "materia": "fisica",
-  "aula": "fisica-03",
-  "topico": "Frenagem uniforme",
-  "subassunto": "Distância em cada metade do tempo",
-  "dificuldade": 5,
-  "raciocinio": "Achar a velocidade no meio do tempo e usar a média no primeiro trecho.",
-  "enunciado": "Um veículo a 108 km/h freia com desaceleração constante e para em 6 s. Ele percorre, ao todo, 90 m, dos quais 45 m nos 3 primeiros segundos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: na freada, o começo é a parte rápida. É como beber um copo de suco: os primeiros goles são os maiores.\nFórmula: distância = média das velocidades × tempo. Serve porque a desaceleração é constante. Velocidades em m/s e tempo em s.\nPasso 1: converter. 108 ÷ 3,6 = 30 m/s.\nPasso 2: total. Média = (30 + 0) ÷ 2 = 15 m/s. 15 × 6 = 90 m. Essa parte confere.\nPasso 3: velocidade aos 3 s. Perde 30 em 6 s, então perde 15 em 3 s. Sobram 15 m/s.\nPasso 4: primeiros 3 s. Média = (30 + 15) ÷ 2 = 22,5 m/s. 22,5 × 3 = 67,5 m.\nConclusão: são 67,5 m na primeira metade do tempo e só 22,5 m na segunda. O 45 vem de dividir os 90 m ao meio.\nRegra rápida: na frenagem até parar, a primeira metade do tempo gasta três quartos da distância.",
-  "pegadinha": "Dividir a distância em partes iguais porque o tempo foi dividido em partes iguais.",
-  "conhecimento": "Com velocidade variável, tempos iguais não rendem distâncias iguais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-01-08",
-  "materia": "fisica",
-  "aula": "fisica-01",
-  "topico": "Referencial",
-  "subassunto": "Movimento relativo entre três veículos",
-  "dificuldade": 5,
-  "raciocinio": "Comparar primeiro os dois que andam juntos e depois somar a velocidade do que vem de frente.",
-  "enunciado": "Dois veículos trafegam lado a lado, no mesmo sentido, a 90 km/h. Um terceiro, 1 km à frente deles, vem em sentido contrário, também a 90 km/h. Os dois primeiros estão em repouso um em relação ao outro e cruzarão com o terceiro em 20 s.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no metrô, quem está sentado ao seu lado está parado para você, embora os dois corram pelo túnel. Já o trem que vem de frente parece passar voando.\nRegra: no mesmo sentido, as velocidades se subtraem. Em sentidos contrários, elas se somam. O tempo é a distância dividida por essa velocidade relativa.\nPasso 1: os dois lado a lado. 90 − 90 = 0. Um está em repouso em relação ao outro.\nPasso 2: contra o terceiro. 90 + 90 = 180 km/h.\nPasso 3: converter. 180 ÷ 3,6 = 50 m/s.\nPasso 4: tempo. 1 km = 1.000 m. 1.000 ÷ 50 = 20 s.\nConclusão: repouso entre os dois e encontro em 20 s, como diz o item. Quem usa só 90 km/h (25 m/s) acha 40 s.\nRegra rápida: de frente, some as velocidades; no mesmo sentido, subtraia.",
-  "pegadinha": "Achar que um veículo a 90 km/h não pode estar em repouso, ou esquecer de somar as velocidades.",
-  "conhecimento": "Repouso e movimento dependem do referencial escolhido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-01",
-  "materia": "fisica",
-  "aula": "fisica-05",
-  "topico": "Movimento circular uniforme",
-  "subassunto": "Rodas de raios diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Fixar v igual e olhar onde o raio aparece em cada fórmula.",
-  "enunciado": "Um trator tem rodas traseiras com o dobro do raio das dianteiras. Em velocidade constante e sem deslizamento, as dianteiras giram com o dobro da frequência das traseiras, e a aceleração centrípeta na borda é a mesma nas quatro rodas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: um adulto e uma criança andam de mãos dadas. Os dois avançam igual, mas a criança dá mais passos. A roda pequena é a criança.\nFórmula: v = 2 × π × r × f e a = v² ÷ r. v é a velocidade da borda em m/s, r é o raio em m, f é a frequência em voltas por segundo e a é a aceleração centrípeta em m/s².\nPasso 1: sem deslizar, a borda das quatro rodas tem a mesma velocidade v, a do trator.\nPasso 2: frequência. Com v igual, metade do raio pede o dobro das voltas. Essa parte confere.\nPasso 3: aceleração. a = v² ÷ r. Com v igual e metade do raio, o resultado é o dobro.\nConclusão: na borda das dianteiras a aceleração é o dobro, e não a mesma. O erro é achar que, se a velocidade é igual, a aceleração também é.\nRegra rápida: mesma velocidade na borda, roda menor gira mais e tem aceleração centrípeta maior.",
-  "pegadinha": "Estender para a aceleração a igualdade que só vale para a velocidade da borda.",
-  "conhecimento": "Com a mesma velocidade linear, a aceleração centrípeta é inversamente proporcional ao raio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-02",
-  "materia": "fisica",
-  "aula": "fisica-05",
-  "topico": "Aceleração centrípeta",
-  "subassunto": "Dois pontos do mesmo corpo",
-  "dificuldade": 5,
-  "raciocinio": "Usar a fórmula com ω, que é o que não muda.",
-  "enunciado": "Em uma hélice que gira com velocidade angular constante, um ponto A está a 20 cm do eixo e um ponto B, a 60 cm. Nesse caso, a velocidade linear de B é o triplo da de A, e a aceleração centrípeta de B é nove vezes a de A.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: em uma fila de mãos dadas que gira em torno de um poste, quem está na ponta corre mais. Mas todos completam a volta juntos.\nFórmula: v = ω × r e a = ω² × r. ω é a velocidade angular em rad/s, igual para todos os pontos do mesmo corpo. r é a distância ao eixo em m.\nPasso 1: comparar os raios. 60 ÷ 20 = 3. B está 3 vezes mais longe.\nPasso 2: velocidade linear. v = ω × r, com ω igual. B tem 3 vezes a de A. Essa parte confere.\nPasso 3: aceleração. a = ω² × r. O ω² é igual para os dois, e só o r muda. B tem 3 vezes a de A.\nConclusão: a aceleração é o triplo, e não nove vezes. O 9 sai de usar a = v² ÷ r e esquecer de dividir pelo raio, que também triplicou: 9 ÷ 3 = 3.\nRegra rápida: no mesmo corpo girando, tudo cresce na mesma proporção do raio.",
-  "pegadinha": "Elevar ao quadrado a razão das velocidades e esquecer que o raio também mudou.",
-  "conhecimento": "Pontos do mesmo corpo em rotação têm a mesma velocidade angular, o mesmo período e a mesma frequência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-03",
-  "materia": "fisica",
-  "aula": "fisica-05",
-  "topico": "Aceleração centrípeta",
-  "subassunto": "Velocidade para reduzir a aceleração",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a aceleração na velocidade proposta e comparar.",
-  "enunciado": "Em uma curva de raio 125 m, um veículo a 90 km/h tem aceleração centrípeta de 5 m/s². Para que essa aceleração caia à metade, na mesma curva, a velocidade deve ser reduzida para 45 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: na massa de pizza, metade do diâmetro não dá metade da pizza: dá um quarto. Onde há quadrado, metade vira um quarto.\nFórmula: a = v² ÷ r. a é a aceleração centrípeta em m/s², v é a velocidade em m/s e r é o raio da curva em m.\nPasso 1: converter. 90 ÷ 3,6 = 25 m/s.\nPasso 2: aceleração a 90 km/h. 25² ÷ 125 = 625 ÷ 125 = 5 m/s². Confere.\nPasso 3: testar 45 km/h. 45 ÷ 3,6 = 12,5 m/s. 12,5² ÷ 125 = 156,25 ÷ 125 = 1,25 m/s².\nPasso 4: comparar. 1,25 é um quarto de 5, e não a metade.\nConclusão: a 45 km/h a aceleração cai para um quarto. Para cair à metade (2,5 m/s²), a velocidade seria de cerca de 64 km/h.\nRegra rápida: metade da velocidade, um quarto da aceleração centrípeta.",
-  "pegadinha": "Tratar velocidade e aceleração centrípeta como proporcionais.",
-  "conhecimento": "Com raio fixo, a aceleração centrípeta varia com o quadrado da velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-04",
-  "materia": "fisica",
-  "aula": "fisica-05",
-  "topico": "Período, frequência e velocidade linear",
-  "subassunto": "Disco em rotação",
-  "dificuldade": 5,
-  "raciocinio": "Converter rpm e cm, depois aplicar as três fórmulas em ordem.",
-  "enunciado": "Um disco gira a 1.200 rotações por minuto. Considerado π = 3, seu período é de 0,05 s, e um ponto a 10 cm do centro tem velocidade linear de 12 m/s e aceleração centrípeta de 1.440 m/s².",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: a roda da bicicleta dá tantas voltas por segundo. Sabendo isso, dá para achar o tempo de uma volta e a rapidez de um ponto do aro.\nFórmula: T = 1 ÷ f, v = 2 × π × r × f e a = v² ÷ r. T é o período em s, f é a frequência em Hz (voltas por segundo), r é o raio em m, v é a velocidade em m/s.\nPasso 1: voltas por segundo. 1.200 ÷ 60 = 20 Hz.\nPasso 2: período. 1 ÷ 20 = 0,05 s.\nPasso 3: raio em metros. 10 cm = 0,1 m.\nPasso 4: velocidade. 2 × 3 × 0,1 × 20 = 12 m/s.\nPasso 5: aceleração. 12² ÷ 0,1 = 144 ÷ 0,1 = 1.440 m/s².\nConclusão: os três valores conferem. O número 1.440 parece exagerado, mas é comum em peças que giram rápido.\nRegra rápida: rpm ÷ 60 = Hz, e o período é o inverso do Hz.",
-  "pegadinha": "Estranhar a aceleração alta e marcar como falso, ou esquecer de passar rpm para Hz.",
-  "conhecimento": "A aceleração centrípeta pode ser muito maior que a da gravidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-05",
-  "materia": "fisica",
-  "aula": "fisica-05",
-  "topico": "Velocidade linear das rodas",
-  "subassunto": "Pneu menor e velocímetro",
-  "dificuldade": 5,
-  "raciocinio": "Manter a rotação fixa e aplicar a redução do raio.",
-  "enunciado": "O velocímetro de um veículo calcula a velocidade a partir da rotação das rodas. Se os pneus originais forem trocados por outros de raio 5% menor, sem novo ajuste do aparelho, a velocidade real será de 95 km/h quando o velocímetro indicar 100 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: você mede a sala contando passos. Se uma criança contar no seu lugar, ela dará mais passos, e você pensará que a sala cresceu. A roda menor engana o velocímetro do mesmo jeito.\nFórmula: v = 2 × π × r × f. v é a velocidade em m/s, r é o raio da roda em m e f é o número de voltas por segundo. O aparelho só enxerga f e usa o raio antigo.\nPasso 1: marcando 100 km/h, o número de voltas f é o mesmo de antes.\nPasso 2: o raio agora é 5% menor, ou seja, 0,95 do antigo.\nPasso 3: com f igual, v muda na mesma proporção do raio. 0,95 × 100 = 95 km/h.\nConclusão: a velocidade real é de 95 km/h, menor que a indicada, como diz o item. Com pneu maior seria o contrário: o aparelho marcaria menos que o real.\nRegra rápida: pneu menor, velocímetro marca a mais; pneu maior, marca a menos.",
-  "pegadinha": "Inverter o efeito e achar que a velocidade real ficaria maior.",
-  "conhecimento": "Para a mesma rotação, a velocidade linear é diretamente proporcional ao raio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-06",
-  "materia": "fisica",
-  "aula": "fisica-04",
-  "topico": "Lançamento horizontal",
-  "subassunto": "Tempo e velocidade de impacto",
-  "dificuldade": 5,
-  "raciocinio": "Separar vertical e horizontal e só depois juntar as velocidades.",
-  "enunciado": "Da mesma altura e no mesmo instante, um projétil é disparado na horizontal e outro é solto do repouso. Desprezada a resistência do ar, os dois atingem o solo plano ao mesmo tempo e com velocidades de mesmo módulo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: duas bolinhas saem juntas da beira da mesa, uma empurrada e outra só solta. As duas tocam o chão no mesmo instante, mas a empurrada chega mais rápida.\nRegra: no lançamento horizontal há dois movimentos ao mesmo tempo. Na vertical, uma queda comum. Na horizontal, velocidade constante. Um não atrapalha o outro.\nPasso 1: tempo. Só a vertical decide. A altura é a mesma, então o tempo é igual. Essa parte confere.\nPasso 2: velocidade vertical no impacto. v = g × t, com t igual. É a mesma para os dois.\nPasso 3: velocidade horizontal. O solto tem zero. O disparado mantém a do disparo.\nPasso 4: velocidade total. No disparado, a horizontal se junta à vertical, e o valor fica maior.\nConclusão: tempos iguais, velocidades diferentes. O item erra só no fim, ao igualar as velocidades.\nRegra rápida: a altura decide o tempo; a velocidade horizontal só aumenta o alcance e a rapidez no impacto.",
-  "pegadinha": "Concluir que, por chegarem juntos, chegam com a mesma velocidade.",
-  "conhecimento": "No lançamento horizontal, a velocidade de impacto reúne a componente horizontal e a vertical.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-07",
-  "materia": "fisica",
-  "aula": "fisica-04",
-  "topico": "Lançamento vertical",
-  "subassunto": "Efeito de dobrar a velocidade inicial",
-  "dificuldade": 5,
-  "raciocinio": "Testar com números fáceis e comparar antes e depois.",
-  "enunciado": "Em um lançamento vertical para cima, desprezada a resistência do ar, dobrar a velocidade inicial faz o tempo total de voo dobrar e a altura máxima quadruplicar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: quem joga a bola para cima com o dobro da rapidez vê a bola subir por mais tempo e também mais depressa. Os dois efeitos se multiplicam na altura.\nFórmula: t = 2 × v₀ ÷ g, tempo de ida e volta, e h = v₀² ÷ (2 × g), altura máxima. v₀ é a velocidade de lançamento em m/s e g é a gravidade em m/s².\nPasso 1: teste com v₀ = 10 m/s e g = 10. t = 20 ÷ 10 = 2 s. h = 100 ÷ 20 = 5 m.\nPasso 2: agora com o dobro, v₀ = 20 m/s. t = 40 ÷ 10 = 4 s. h = 400 ÷ 20 = 20 m.\nPasso 3: comparar. O tempo foi de 2 para 4 s, o dobro. A altura foi de 5 para 20 m, o quádruplo.\nConclusão: o item está de acordo com as duas contas. Quem esquece o quadrado da velocidade diz que a altura só dobra.\nRegra rápida: o tempo segue v; a altura segue v².",
-  "pegadinha": "Achar que tempo e altura crescem na mesma proporção.",
-  "conhecimento": "A altura máxima é proporcional ao quadrado da velocidade de lançamento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-08",
-  "materia": "fisica",
-  "aula": "fisica-04",
-  "topico": "Lançamento oblíquo",
-  "subassunto": "Altura máxima e alcance",
-  "dificuldade": 5,
-  "raciocinio": "Decompor, achar o tempo pela vertical e usá-lo na horizontal.",
-  "enunciado": "Um objeto é lançado do solo plano a 25 m/s, sob um ângulo de seno 0,6 e cosseno 0,8. Desprezada a resistência do ar e considerado g = 10 m/s², ele atinge altura máxima de 11,25 m e alcance de 60 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: o chute para o gol sobe e avança ao mesmo tempo. Separe as duas coisas: uma conta para a subida e outra para o avanço.\nFórmula: vy = v × sen e vx = v × cos. vy é a parte da velocidade que sobe e vx é a parte que avança, em m/s. Altura h = vy² ÷ (2 × g). Alcance = vx × tempo de voo.\nPasso 1: parte vertical. 25 × 0,6 = 15 m/s.\nPasso 2: parte horizontal. 25 × 0,8 = 20 m/s.\nPasso 3: altura. 15² ÷ 20 = 225 ÷ 20 = 11,25 m.\nPasso 4: tempo. Sobe em 15 ÷ 10 = 1,5 s e desce em mais 1,5 s. Total de 3 s.\nPasso 5: alcance. 20 × 3 = 60 m.\nConclusão: 11,25 m e 60 m, como diz o item. Quem usa só o tempo de subida acha 30 m de alcance.\nRegra rápida: seno para subir, cosseno para avançar, e o tempo conta ida e volta.",
-  "pegadinha": "Usar o tempo de subida no alcance ou trocar seno por cosseno.",
-  "conhecimento": "No lançamento oblíquo, a componente horizontal é constante e a vertical sofre a gravidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-02-09",
-  "materia": "fisica",
-  "aula": "fisica-04",
-  "topico": "Lançamento vertical",
-  "subassunto": "Peça que se solta durante a subida",
-  "dificuldade": 5,
-  "raciocinio": "Incluir a velocidade de subida na equação da altura.",
-  "enunciado": "Um drone sobe na vertical a 10 m/s quando, a 40 m do solo, uma peça se solta dele. Desprezada a resistência do ar e considerado g = 10 m/s², a peça atinge o solo 4 s depois de se soltar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: quem salta de um elevador de carga que sobe ainda sobe um pouquinho antes de cair. A peça também leva com ela a velocidade do drone.\nFórmula: h = h₀ + v₀ × t − g × t² ÷ 2. h₀ é a altura inicial em m, v₀ é a velocidade para cima em m/s, g é a gravidade em m/s² e t é o tempo em s.\nPasso 1: colocar os dados. No solo, h = 0. 0 = 40 + 10t − 5t².\nPasso 2: dividir por 5 e arrumar. t² − 2t − 8 = 0.\nPasso 3: achar dois números com soma 2 e produto −8. São 4 e −2.\nPasso 4: tempo negativo não serve. Fica t = 4 s.\nPasso 5: conferir. 40 + 10 × 4 − 5 × 16 = 40 + 40 − 80 = 0.\nConclusão: 4 s, como diz o item. Quem esquece a velocidade inicial faz 5t² = 40 e acha cerca de 2,8 s.\nRegra rápida: o que se solta de algo em movimento começa com a velocidade desse algo.",
-  "pegadinha": "Tratar a peça como se partisse do repouso.",
-  "conhecimento": "Pela inércia, o corpo que se desprende mantém, no início, a velocidade do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-01",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Força normal",
-  "subassunto": "Elevador que desce freando",
-  "dificuldade": 5,
-  "raciocinio": "Descobrir o sentido da aceleração antes de somar ou subtrair.",
-  "enunciado": "Uma pessoa de 80 kg está sobre uma balança, em um elevador que desce e reduz a velocidade à razão de 2 m/s² para parar em um andar. Considerado g = 10 m/s², a balança, graduada em newtons, indica 960 N nesse trecho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no fim da descida, quando o elevador freia, as pernas pesam. O piso empurra você com mais força para conseguir parar a descida.\nFórmula: N − P = m × a. N é a força do piso (a marca da balança) em N, P é o peso em N, m é a massa em kg e a é a aceleração em m/s². Vale porque a resultante causa a aceleração.\nPasso 1: direção da aceleração. O elevador desce e freia. Frear na descida é acelerar para cima.\nPasso 2: peso. 80 × 10 = 800 N.\nPasso 3: força extra. 80 × 2 = 160 N.\nPasso 4: balança. N = 800 + 160 = 960 N.\nConclusão: 960 N, como diz o item. Quem só vê que o elevador desce faz 800 − 160 = 640 N, o valor do começo da descida.\nRegra rápida: não olhe se sobe ou desce; olhe para onde aponta a aceleração.",
-  "pegadinha": "Associar descida a balança marcando menos.",
-  "conhecimento": "A aceleração para cima aumenta a normal, tanto na subida acelerada quanto na descida freada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-02",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Plano inclinado",
-  "subassunto": "Aceleração e força normal",
-  "dificuldade": 5,
-  "raciocinio": "Decompor o peso e ver qual parte a superfície equilibra.",
-  "enunciado": "Um bloco desce, sem atrito, uma rampa com inclinação de 30° (sen 30° = 0,5). Considerado g = 10 m/s², a aceleração do bloco é de 5 m/s², qualquer que seja sua massa, e a força normal sobre ele tem o mesmo módulo do peso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: deitar em uma cama reta é diferente de deitar em um escorregador. No escorregador, parte do seu peso serve para descer, e a superfície segura só o resto.\nFórmula: na rampa, o peso se divide em dois. Px = P × sen, que puxa rampa abaixo, e Py = P × cos, que aperta a rampa. A normal equilibra só o Py.\nPasso 1: força que puxa. Px = m × 10 × 0,5 = 5 × m.\nPasso 2: aceleração. a = Px ÷ m = 5 × m ÷ m = 5 m/s². A massa some da conta. Essa parte confere.\nPasso 3: normal. N = P × cos 30°, e cos 30° é cerca de 0,87. Logo, N é 87% do peso.\nConclusão: a normal é menor que o peso. Ela só se iguala ao peso em piso horizontal, sem outra força na vertical.\nRegra rápida: na rampa, o seno desce e o cosseno aperta.",
-  "pegadinha": "Levar para a rampa a igualdade entre normal e peso do piso horizontal.",
-  "conhecimento": "No plano inclinado sem atrito, a = g × sen do ângulo, sem depender da massa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-03",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Atrito estático",
-  "subassunto": "Valor do atrito com o corpo parado",
-  "dificuldade": 5,
-  "raciocinio": "Calcular o limite, ver se o corpo anda e, se não andar, igualar as forças.",
-  "enunciado": "Uma caixa de 50 kg, em repouso sobre piso horizontal, é empurrada por uma força horizontal de 200 N. Os coeficientes de atrito estático e cinético são 0,6 e 0,4, e g = 10 m/s². A caixa permanece em repouso, e a força de atrito sobre ela é de 300 N.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: em um cabo de guerra empatado, os dois lados puxam igual. Enquanto a caixa não anda, o atrito só responde na medida do empurrão.\nFórmula: atrito máximo = μe × N. μe é o coeficiente estático (um número sem unidade) e N é a normal em N. Esse valor é o limite, e não a força que age o tempo todo.\nPasso 1: normal. Em piso horizontal, 50 × 10 = 500 N.\nPasso 2: limite do atrito. 0,6 × 500 = 300 N.\nPasso 3: comparar. O empurrão de 200 N é menor que 300 N. A caixa não sai do lugar.\nPasso 4: atrito real. Parada, as forças se anulam. O atrito é de 200 N.\nConclusão: a caixa fica parada, mas o atrito é de 200 N. Os 300 N do item são o máximo que ele poderia atingir.\nRegra rápida: com o corpo parado, atrito = força aplicada; μ × N é só o teto.",
-  "pegadinha": "Confundir o atrito máximo com o atrito que está agindo.",
-  "conhecimento": "O atrito estático varia de zero até o limite μe × N.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-04",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Freios ABS",
-  "subassunto": "Atrito estático e cinético na frenagem",
-  "dificuldade": 5,
-  "raciocinio": "Ligar cada situação ao seu coeficiente e calcular as duas distâncias.",
-  "enunciado": "Em pista plana, os coeficientes de atrito estático e cinético entre pneus e asfalto são 0,8 e 0,6, e g = 10 m/s². A 86,4 km/h, um veículo com ABS, que usa o atrito estático máximo, para em 12 m a menos que outro que trava as rodas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: empurrar um armário é mais difícil antes de ele começar a deslizar. Depois que desliza, fica mais fácil. O pneu que não desliza “agarra” mais.\nFórmula: d = v² ÷ (2 × μ × g). d é a distância até parar em m, v é a velocidade em m/s, μ é o coeficiente de atrito e g é a gravidade em m/s². A massa não aparece.\nPasso 1: converter. 86,4 ÷ 3,6 = 24 m/s. 24² = 576.\nPasso 2: com ABS, o pneu não desliza e vale o 0,8. 576 ÷ (2 × 0,8 × 10) = 576 ÷ 16 = 36 m.\nPasso 3: com rodas travadas, o pneu desliza e vale o 0,6. 576 ÷ 12 = 48 m.\nPasso 4: diferença. 48 − 36 = 12 m.\nConclusão: 12 m a menos, como diz o item. Quem troca os coeficientes acha que a roda travada freia melhor.\nRegra rápida: roda girando = atrito estático, maior; roda travada = atrito cinético, menor.",
-  "pegadinha": "Achar que roda travada freia em menos espaço.",
-  "conhecimento": "O ABS evita o travamento das rodas e mantém o controle da direção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-05",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Força centrípeta",
-  "subassunto": "Veículo no topo de uma lombada",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a força centrípeta e comparar com o peso.",
-  "enunciado": "Um veículo de 1.000 kg passa a 36 km/h pelo ponto mais alto de uma lombada circular de raio 20 m. Considerado g = 10 m/s², a força normal sobre ele é metade do peso, e, a 54 km/h, ele perderia o contato com o solo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: na montanha-russa, no alto do morrinho, o corpo quase sai do assento. Quanto mais rápido, menos o assento empurra você.\nFórmula: no alto, P − N = m × v² ÷ r. P é o peso e N é a normal, em N; m é a massa em kg; v é a velocidade em m/s; r é o raio em m. Parte do peso é usada para fazer a curva.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s.\nPasso 2: força para a curva. 1.000 × 10² ÷ 20 = 5.000 N.\nPasso 3: normal. O peso é 10.000 N. 10.000 − 5.000 = 5.000 N, metade do peso.\nPasso 4: a 54 km/h são 15 m/s. 1.000 × 225 ÷ 20 = 11.250 N.\nPasso 5: comparar. 11.250 N é mais que o peso. Nem o peso inteiro segura o veículo na curva.\nConclusão: as duas partes do item conferem. O limite é v² = g × r = 200, ou seja, cerca de 51 km/h.\nRegra rápida: no alto da lombada, o veículo “voa” quando v² passa de g × r.",
-  "pegadinha": "Igualar a normal ao peso só porque a pista parece plana no topo.",
-  "conhecimento": "No topo da lombada, a resultante aponta para baixo, para o centro da curva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-06",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Força centrípeta",
-  "subassunto": "Lombada e depressão",
-  "dificuldade": 5,
-  "raciocinio": "Escrever a normal nos dois pontos e comparar só a parte m × v² ÷ r.",
-  "enunciado": "Um veículo passa, com a mesma velocidade, pelo topo de uma lombada e pelo fundo de uma depressão, ambas circulares e de mesmo raio, sem perder o contato com a pista. A normal é menor que o peso na lombada e maior que ele na depressão, mas a resultante tem o mesmo módulo nos dois pontos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no balanço, no ponto mais baixo, você afunda no assento. No alto do morrinho da montanha-russa, quase flutua. São curvas iguais, uma virada para cima e outra para baixo.\nFórmula: resultante = m × v² ÷ r, sempre para o centro da curva. m é a massa em kg, v é a velocidade em m/s e r é o raio em m.\nPasso 1: lombada. O centro está embaixo. O peso ganha da normal: N = P − m × v² ÷ r.\nPasso 2: depressão. O centro está em cima. A normal ganha do peso: N = P + m × v² ÷ r.\nPasso 3: resultante. Massa, velocidade e raio são iguais nos dois pontos. Então m × v² ÷ r também é igual.\nConclusão: a normal muda, mas a resultante tem o mesmo valor. Só o sentido dela troca, como diz o item.\nRegra rápida: lombada tira da normal, depressão soma na normal, e a centrípeta é a mesma.",
-  "pegadinha": "Achar que, se a normal muda, a resultante também muda.",
-  "conhecimento": "A resultante centrípeta depende de massa, velocidade e raio, e não da forma para cima ou para baixo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-07",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Força centrípeta",
-  "subassunto": "Velocidade mínima no globo da morte",
-  "dificuldade": 5,
-  "raciocinio": "Igualar o peso à força centrípeta e ver o que é cortado.",
-  "enunciado": "Uma motocicleta percorre, na vertical, o interior de um globo de raio 3,6 m. Considerado g = 10 m/s², a menor velocidade com que ela passa pelo ponto mais alto, sem cair, é de 21,6 km/h, valor que será maior se a massa do conjunto aumentar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: gire um balde com água por cima da cabeça. Se girar rápido, a água não cai, seja meio balde ou um balde cheio.\nFórmula: v² = g × r. v é a velocidade mínima em m/s, g é a gravidade em m/s² e r é o raio em m. No limite, a parede não empurra, e só o peso faz a curva: m × g = m × v² ÷ r.\nPasso 1: a massa aparece dos dois lados e é cortada.\nPasso 2: conta. v² = 10 × 3,6 = 36, logo v = 6 m/s.\nPasso 3: converter. 6 × 3,6 = 21,6 km/h. Essa parte confere.\nConclusão: o número está certo, mas o final, não. Com mais massa, o peso cresce, e a força necessária para a curva cresce igual. A velocidade mínima não muda.\nRegra rápida: no ponto mais alto, velocidade mínima = raiz de g × r, sem massa.",
-  "pegadinha": "Aceitar o final do item porque o cálculo da velocidade está certo.",
-  "conhecimento": "Na velocidade mínima, a normal é zero no ponto mais alto, e o peso é a própria força centrípeta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-08",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Segunda lei de Newton",
-  "subassunto": "Força de contato entre blocos",
-  "dificuldade": 5,
-  "raciocinio": "Achar a aceleração do conjunto e ver qual bloco é movido pelo contato.",
-  "enunciado": "Em piso horizontal sem atrito, um bloco de 6 kg está encostado em outro de 4 kg. Uma força horizontal de 50 N, aplicada no de 6 kg, empurra os dois. A força de contato entre eles é de 20 N, valor que se mantém se os 50 N forem aplicados, em sentido oposto, no bloco de 4 kg.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: quem empurra dois carrinhos encaixados faz mais força “entre” eles quando o mais pesado é o que vai na frente.\nFórmula: F = m × a. F é a força em N, m é a massa em kg e a é a aceleração em m/s². Para os dois juntos, usa-se a massa total; para o contato, só a massa de quem é empurrado por ele.\nPasso 1: aceleração do conjunto. 50 ÷ (6 + 4) = 5 m/s².\nPasso 2: empurrando no de 6 kg, o contato move o de 4 kg. 4 × 5 = 20 N. Confere.\nPasso 3: empurrando no de 4 kg, a aceleração é a mesma, mas o contato agora move o de 6 kg. 6 × 5 = 30 N.\nConclusão: no segundo caso são 30 N, e não 20 N. O erro é pensar que o contato depende só da força total.\nRegra rápida: força de contato = massa do bloco da frente × aceleração do conjunto.",
-  "pegadinha": "Achar que inverter o lado do empurrão não muda nada, já que a aceleração é a mesma.",
-  "conhecimento": "A aceleração é comum ao conjunto, mas a força interna depende da massa que ela precisa mover.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-09",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Força de tração",
-  "subassunto": "Cabo que iça um veículo",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a tração nos dois casos e comparar com o limite.",
-  "enunciado": "Um cabo que suporta tração de até 12.000 N iça, na vertical, um veículo de 1.000 kg. Considerado g = 10 m/s², o cabo resiste se o veículo subir com velocidade constante, mas se rompe se ele subir com aceleração de 2,5 m/s².",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: erguer devagar uma sacola cheia é tranquilo. Dar um puxão para cima pode arrebentar a alça, com o mesmo peso dentro.\nFórmula: T = P + m × a, na subida acelerada. T é a tração no cabo em N, P é o peso em N, m é a massa em kg e a é a aceleração em m/s².\nPasso 1: peso. 1.000 × 10 = 10.000 N.\nPasso 2: velocidade constante. A aceleração é zero, então T = 10.000 N. Fica abaixo de 12.000 N, e o cabo resiste.\nPasso 3: subida acelerada. 1.000 × 2,5 = 2.500 N a mais. T = 10.000 + 2.500 = 12.500 N.\nPasso 4: comparar. 12.500 N passa de 12.000 N, e o cabo se rompe.\nConclusão: os dois resultados conferem com o item. A velocidade de subida não importa; o que pesa no cabo é a aceleração.\nRegra rápida: subir em ritmo constante, T = P; acelerar para cima, T maior que P.",
-  "pegadinha": "Achar que qualquer subida exige tração maior que o peso.",
-  "conhecimento": "Com velocidade constante, a resultante é nula, mesmo com o corpo em movimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-10",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Terceira lei de Newton",
-  "subassunto": "Peso e normal",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar em qual corpo cada força age.",
-  "enunciado": "Em um veículo parado sobre pista horizontal, o peso e a força normal exercida pela pista têm o mesmo módulo, a mesma direção e sentidos opostos, mas não constituem um par de ação e reação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: ação e reação são como um aperto de mãos: cada pessoa aperta a mão da outra. Nunca são dois apertos na mesma mão.\nRegra: as forças de ação e reação agem em corpos diferentes. Se as duas forças agem no mesmo corpo, elas não formam esse par, mesmo que sejam iguais e opostas.\nPasso 1: peso. É a Terra que puxa o veículo. A reação é o veículo puxando a Terra.\nPasso 2: normal. É a pista que empurra o veículo. A reação é o veículo empurrando a pista.\nPasso 3: comparar. Peso e normal agem, as duas, no veículo. Então não são par uma da outra.\nConclusão: elas são iguais porque o veículo está parado e as forças se equilibram, e não por causa da terceira lei. O item está de acordo com isso.\nRegra rápida: mesmas forças no mesmo corpo é equilíbrio; em corpos diferentes, ação e reação.",
-  "pegadinha": "Ver duas forças iguais e opostas e concluir que são ação e reação.",
-  "conhecimento": "Forças de ação e reação nunca se anulam, porque agem em corpos diferentes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-03-11",
-  "materia": "fisica",
-  "aula": "fisica-06",
-  "topico": "Atrito em curvas",
-  "subassunto": "Velocidade máxima e raio",
-  "dificuldade": 5,
-  "raciocinio": "Testar com números antes e depois de dobrar o raio.",
-  "enunciado": "Em uma curva plana, com o mesmo coeficiente de atrito, a velocidade máxima para não derrapar independe da massa do veículo e dobra quando o raio da curva dobra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: curva aberta permite andar mais rápido, mas não tanto quanto parece. Dobrar o raio não dá direito a dobrar o velocímetro.\nFórmula: v² = μ × g × r. v é a velocidade máxima em m/s, μ é o coeficiente de atrito, g é a gravidade em m/s² e r é o raio em m. Vem de igualar o atrito máximo à força que faz a curva. A massa é cortada.\nPasso 1: massa. Ela não aparece na fórmula. A primeira parte confere.\nPasso 2: teste com μ = 0,5, g = 10 e r = 80 m. v² = 0,5 × 10 × 80 = 400, logo v = 20 m/s.\nPasso 3: dobrar o raio, r = 160 m. v² = 800, logo v ≈ 28,3 m/s.\nPasso 4: comparar. 28,3 ÷ 20 ≈ 1,41. A velocidade cresceu 41%, e não 100%.\nConclusão: para dobrar a velocidade, o raio teria de ser 4 vezes maior. O item esquece o quadrado.\nRegra rápida: raio 4 vezes maior, velocidade máxima 2 vezes maior.",
-  "pegadinha": "Trocar a relação com o quadrado por uma proporção simples.",
-  "conhecimento": "Na curva plana, é o atrito estático lateral que faz o papel de força centrípeta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-01",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Trabalho de uma força",
-  "subassunto": "Trabalho da resultante e do atrito",
-  "dificuldade": 5,
-  "raciocinio": "Usar a velocidade constante para achar o atrito e depois o sinal de cada trabalho.",
-  "enunciado": "Uma caixa é arrastada por 8 m, com velocidade constante, em piso horizontal, por uma força horizontal de 100 N. Nesse deslocamento, o trabalho da força de atrito é de −800 J, e o trabalho da resultante é nulo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: em uma conta de banco, você deposita 800 e gasta 800. Houve movimento de dinheiro, mas o saldo não mudou. Aqui, o saldo é a resultante.\nFórmula: W = F × d × cos do ângulo. W é o trabalho em J, F é a força em N, d é o deslocamento em m. O ângulo é entre a força e o movimento: 0° dá +1 e 180° dá −1.\nPasso 1: velocidade constante quer dizer forças equilibradas. Logo, o atrito é de 100 N, para trás.\nPasso 2: trabalho de quem puxa. 100 × 8 × 1 = +800 J.\nPasso 3: trabalho do atrito. 100 × 8 × (−1) = −800 J.\nPasso 4: soma. 800 − 800 = 0.\nConclusão: −800 J para o atrito e zero para a resultante, como diz o item. Trabalho total zero não quer dizer que ninguém trabalhou.\nRegra rápida: velocidade constante, trabalho da resultante zero.",
-  "pegadinha": "Achar que trabalho nulo da resultante exige corpo parado.",
-  "conhecimento": "O trabalho é negativo quando a força se opõe ao deslocamento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-02",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Trabalho de uma força",
-  "subassunto": "Ângulo e sinal do trabalho",
-  "dificuldade": 5,
-  "raciocinio": "Aplicar o cosseno nos dois ângulos e comparar.",
-  "enunciado": "Uma força de 500 N, que forma 60° com o deslocamento (cos 60° = 0,5), age sobre um corpo que se desloca 20 m. O trabalho dessa força é de 5.000 J; se o ângulo fosse de 120°, o trabalho teria o mesmo módulo, mas sinal negativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: puxar uma mala de rodinhas pela alça inclinada gasta parte da força para cima. Só a parte que aponta para a frente faz a mala andar.\nFórmula: W = F × d × cos do ângulo. W é o trabalho em J, F é a força em N e d é o deslocamento em m. O cosseno separa a parte da força que está na direção do movimento.\nPasso 1: com 60°. 500 × 20 × 0,5 = 5.000 J.\nPasso 2: com 120°. O cosseno de 120° vale −0,5, porque a força passa a apontar um pouco para trás.\nPasso 3: conta. 500 × 20 × (−0,5) = −5.000 J.\nConclusão: mesmo valor, sinal trocado, como diz o item. Quem esquece o cosseno acha 10.000 J.\nRegra rápida: menos de 90° ajuda (positivo), 90° não faz nada (zero), mais de 90° atrapalha (negativo).",
-  "pegadinha": "Multiplicar só força por distância e esquecer o ângulo.",
-  "conhecimento": "O sinal do trabalho depende do ângulo entre a força e o deslocamento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-03",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Trabalho de força variável",
-  "subassunto": "Área do gráfico força × deslocamento",
-  "dificuldade": 5,
-  "raciocinio": "Desenhar o gráfico, separar triângulo e retângulo e somar as áreas.",
-  "enunciado": "A intensidade de uma força cresce uniformemente de 0 a 400 N nos primeiros 10 m de deslocamento e permanece em 400 N nos 5 m seguintes. Se a força tem sempre a direção e o sentido do movimento, seu trabalho nesses 15 m é de 6.000 J.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: abrir a torneira aos poucos enche menos o balde do que abrir toda de uma vez. No começo, a força ainda é pequena.\nFórmula: o trabalho é a área do gráfico força × deslocamento. Força em N na vertical, deslocamento em m na horizontal e área em J. Serve porque a força muda no caminho.\nPasso 1: primeiros 10 m. A força sobe em linha reta, e a figura é um triângulo. 10 × 400 ÷ 2 = 2.000 J.\nPasso 2: últimos 5 m. A força fica parada em 400 N, e a figura é um retângulo. 5 × 400 = 2.000 J.\nPasso 3: somar. 2.000 + 2.000 = 4.000 J.\nConclusão: são 4.000 J. Os 6.000 J do item vêm de 400 × 15, como se a força fosse de 400 N desde o início.\nRegra rápida: força que cresce do zero em linha reta vale a metade: área de triângulo.",
-  "pegadinha": "Usar a força máxima em todo o percurso.",
-  "conhecimento": "A fórmula W = F × d só vale direto para força constante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-04",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Potência e rendimento",
-  "subassunto": "Guincho em cavalos-vapor",
-  "dificuldade": 5,
-  "raciocinio": "Achar a potência útil, converter em cv e dividir pelo rendimento.",
-  "enunciado": "Um guincho ergue, com velocidade constante, um veículo de 1.470 kg a 10 m de altura em 20 s. Considerados g = 10 m/s² e 1 cv = 735 W, a potência útil é de 10 cv; se o rendimento do motor for de 80%, a potência total que ele recebe será de 8 cv.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: de cada 10 reais do seu salário, 2 ficam em descontos. Para ter 8 na mão, você precisa ganhar 10. O motor também precisa receber mais do que entrega.\nFórmula: P = m × g × h ÷ t e rendimento = útil ÷ total. P é a potência em W, m é a massa em kg, h é a altura em m e t é o tempo em s.\nPasso 1: peso. 1.470 × 10 = 14.700 N.\nPasso 2: trabalho. 14.700 × 10 = 147.000 J.\nPasso 3: potência útil. 147.000 ÷ 20 = 7.350 W. Em cv, 7.350 ÷ 735 = 10 cv. Confere.\nPasso 4: potência total. 10 ÷ 0,8 = 12,5 cv.\nConclusão: o motor recebe 12,5 cv. Os 8 cv do item vêm de multiplicar 10 por 0,8, o que daria uma entrada menor que a saída, coisa impossível.\nRegra rápida: da útil para a total, divida pelo rendimento. A total é sempre a maior.",
-  "pegadinha": "Multiplicar pelo rendimento quando deveria dividir.",
-  "conhecimento": "O rendimento é sempre menor que 1, pois parte da energia se perde em calor.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-05",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Unidades de potência",
-  "subassunto": "Cavalo-vapor e horse-power",
-  "dificuldade": 5,
-  "raciocinio": "Converter as duas potências para watt.",
-  "enunciado": "Considerados 1 cv = 735 W e 1 HP = 746 W, um motor de 150 HP é mais potente que um motor de 152 cv.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: 150 notas de 5 reais valem mais que 152 notas de 2. Antes de comparar a quantidade, é preciso ver quanto vale cada unidade.\nFórmula: potência em W = quantidade × valor da unidade em W. Passar as duas para watt deixa tudo na mesma medida.\nPasso 1: motor em HP. 150 × 746 = 111.900 W.\nPasso 2: motor em cv. 152 × 735 = 111.720 W.\nPasso 3: comparar. 111.900 − 111.720 = 180 W a mais para o motor de 150 HP.\nConclusão: o de 150 HP ganha por pouco, como diz o item. Quem compara só os números 150 e 152 responde o contrário.\nRegra rápida: o HP vale um pouco mais que o cv. Na dúvida, passe os dois para watt.",
-  "pegadinha": "Tratar HP e cv como a mesma unidade.",
-  "conhecimento": "Cavalo-vapor e horse-power são unidades práticas de potência; no Sistema Internacional, a unidade é o watt.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-06",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Potência em aclive",
-  "subassunto": "Peso e resistências na subida",
-  "dificuldade": 5,
-  "raciocinio": "Somar as forças contrárias e multiplicar pela velocidade em m/s.",
-  "enunciado": "Um veículo de 1.000 kg sobe, a 72 km/h constantes, uma rampa cujo ângulo de inclinação tem seno 0,1. Se as resistências ao movimento somam 500 N e g = 10 m/s², a potência desenvolvida nas rodas é de 20 kW.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pedalar na subida contra o vento cansa por dois motivos: a ladeira e o vento. A perna paga os dois.\nFórmula: P = F × v. P é a potência em W, F é a força das rodas em N e v é a velocidade em m/s. Serve porque a velocidade é constante.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: força da ladeira. É a parte do peso que puxa para trás. 1.000 × 10 × 0,1 = 1.000 N.\nPasso 3: força total. Velocidade constante pede equilíbrio. 1.000 + 500 = 1.500 N.\nPasso 4: potência. 1.500 × 20 = 30.000 W = 30 kW.\nConclusão: são 30 kW. Os 20 kW do item saem de 1.000 × 20, sem contar as resistências.\nRegra rápida: na subida com velocidade constante, some a parte do peso e as resistências.",
-  "pegadinha": "Vencer só a ladeira e esquecer as resistências, ou o contrário.",
-  "conhecimento": "Com velocidade constante, a força motriz equilibra todas as forças contrárias.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-07",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Trabalho do peso",
-  "subassunto": "Rampa e subida vertical",
-  "dificuldade": 5,
-  "raciocinio": "Comparar força e distância nos dois caminhos.",
-  "enunciado": "Para levar uma carga do solo a uma plataforma, desprezado o atrito e com velocidade constante, a força necessária ao longo de uma rampa é menor que a exigida no içamento vertical, e, por isso, também é menor o trabalho realizado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pagar em dez parcelas pequenas ou em uma vez só: cada parcela é menor, mas o total é o mesmo. A rampa é o parcelamento da subida.\nFórmula: W = F × d. W é o trabalho em J, F é a força em N e d é a distância em m. Sem atrito, o trabalho para subir é m × g × h, e só a altura h conta.\nPasso 1: exemplo. Carga de 20 kg, altura de 3 m, rampa de 6 m, g = 10.\nPasso 2: na vertical. Força = 20 × 10 = 200 N. Trabalho = 200 × 3 = 600 J.\nPasso 3: na rampa. A inclinação é 3 ÷ 6 = 0,5. Força = 200 × 0,5 = 100 N. Trabalho = 100 × 6 = 600 J.\nConclusão: a força cai, mas a distância cresce na mesma medida. O trabalho é o mesmo. O item acerta na força e erra no trabalho.\nRegra rápida: a rampa diminui a força, nunca o trabalho.",
-  "pegadinha": "Concluir que menos força significa menos trabalho.",
-  "conhecimento": "O trabalho do peso depende só do desnível, e não do caminho.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-04-08",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Potência média",
-  "subassunto": "Arrancada de um veículo",
-  "dificuldade": 5,
-  "raciocinio": "Achar a energia cinética final, dividir pelo tempo e converter em cv.",
-  "enunciado": "Um veículo de 1.200 kg parte do repouso e atinge 90 km/h em 10 s. Desprezadas as resistências e considerado 1 cv = 735 W, a potência média desenvolvida nesse intervalo é superior a 50 cv.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: duas pessoas sobem a mesma escada; a mais potente é a que sobe em menos tempo. Potência é energia entregue por segundo.\nFórmula: P = energia ÷ tempo. A energia que o veículo ganha é Ec = m × v² ÷ 2, em J. m é a massa em kg, v é a velocidade em m/s e o tempo é em s.\nPasso 1: converter. 90 ÷ 3,6 = 25 m/s.\nPasso 2: energia ganha. 1.200 × 25² ÷ 2 = 1.200 × 625 ÷ 2 = 375.000 J.\nPasso 3: potência. 375.000 ÷ 10 = 37.500 W.\nPasso 4: em cv. 37.500 ÷ 735 ≈ 51 cv.\nConclusão: cerca de 51 cv, um pouco acima de 50, como diz o item. Quem esquece o quadrado da velocidade acha um valor muito menor.\nRegra rápida: potência média da arrancada = energia cinética final ÷ tempo.",
-  "pegadinha": "Esquecer de converter km/h ou de elevar a velocidade ao quadrado.",
-  "conhecimento": "O trabalho da força resultante é igual à variação da energia cinética.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-01",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia cinética",
-  "subassunto": "Comparação com a quantidade de movimento",
-  "dificuldade": 5,
-  "raciocinio": "Testar com números que respeitem as proporções do item.",
-  "enunciado": "Um caminhão tem quatro vezes a massa de um carro e trafega com metade da velocidade dele. Nessa situação, os dois têm a mesma energia cinética, mas a quantidade de movimento do caminhão é o dobro da do carro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: uma bola de boliche devagar e uma bola de tênis muito rápida podem ter a mesma energia, mas não são iguais de parar com a mão.\nFórmula: Ec = m × v² ÷ 2 e Q = m × v. Ec é a energia cinética em J, Q é a quantidade de movimento em kg·m/s, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: dar números. Carro: 1.000 kg a 20 m/s. Caminhão: 4.000 kg a 10 m/s.\nPasso 2: energia do carro. 1.000 × 400 ÷ 2 = 200.000 J.\nPasso 3: energia do caminhão. 4.000 × 100 ÷ 2 = 200.000 J. Iguais.\nPasso 4: quantidade de movimento. Carro: 1.000 × 20 = 20.000. Caminhão: 4.000 × 10 = 40.000. O dobro.\nConclusão: as duas partes do item conferem. Na energia, a velocidade entra ao quadrado; na quantidade de movimento, não.\nRegra rápida: para comparar, invente números fáceis e faça as duas contas.",
-  "pegadinha": "Achar que energia igual leva a quantidade de movimento igual.",
-  "conhecimento": "A energia cinética é escalar e depende de v²; a quantidade de movimento é vetorial e depende de v.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-02",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia cinética",
-  "subassunto": "Redução percentual da velocidade",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a razão, elevar ao quadrado e ver quanto falta para 1.",
-  "enunciado": "Quando um veículo reduz sua velocidade de 100 km/h para 80 km/h, sua quantidade de movimento diminui 20%, e sua energia cinética diminui na mesma proporção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: um tapete quadrado com lado 20% menor não perde só 20% do tecido. Perde mais, porque os dois lados encolhem. Na energia, a velocidade conta duas vezes.\nFórmula: Q = m × v e Ec = m × v² ÷ 2. m é a massa em kg e v é a velocidade em m/s. Como só se pede proporção, dá para usar a razão entre as velocidades.\nPasso 1: razão. 80 ÷ 100 = 0,8.\nPasso 2: quantidade de movimento. Fica 0,8 do que era. Cai 20%. Confere.\nPasso 3: energia cinética. 0,8² = 0,64. Sobram 64% do que havia.\nPasso 4: queda. 100% − 64% = 36%.\nConclusão: a energia cai 36%, e não 20%. O item repete para a energia o que só vale para a quantidade de movimento.\nRegra rápida: na energia cinética, eleve ao quadrado a razão das velocidades.",
-  "pegadinha": "Aplicar à energia a mesma porcentagem da velocidade.",
-  "conhecimento": "A energia cinética é proporcional ao quadrado da velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-03",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia cinética",
-  "subassunto": "Energia para ganhar velocidade",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a diferença entre os quadrados das velocidades.",
-  "enunciado": "Desprezadas as perdas, é necessária mais energia para elevar a velocidade de um veículo de 60 km/h para 90 km/h do que para levá-lo do repouso a 60 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: os primeiros andares de um prédio saem baratos; os últimos custam caro. Na velocidade, cada degrau novo custa mais que o anterior.\nFórmula: energia gasta = Ec final − Ec inicial, com Ec = m × v² ÷ 2. m é a massa e v é a velocidade. Como m ÷ 2 é igual nos dois casos, compare só os v².\nPasso 1: do repouso a 60. 60² − 0² = 3.600.\nPasso 2: de 60 a 90. 90² − 60² = 8.100 − 3.600 = 4.500.\nPasso 3: comparar. 4.500 é maior que 3.600. Custa 25% a mais.\nConclusão: o aumento de 30 km/h gastou mais que o aumento de 60 km/h, como diz o item. Quem olha só a diferença de velocidade responde o contrário.\nRegra rápida: subtraia os quadrados, e nunca eleve a diferença ao quadrado.",
-  "pegadinha": "Fazer (90 − 60)² = 900 e concluir que custa menos.",
-  "conhecimento": "O trabalho da resultante é igual à variação da energia cinética.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-04",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Teorema da energia cinética",
-  "subassunto": "Velocidade no meio da frenagem",
-  "dificuldade": 5,
-  "raciocinio": "Usar o trabalho da força para achar a energia que resta.",
-  "enunciado": "Um veículo freia com desaceleração constante e para depois de 40 m. Ao completar os primeiros 20 m, sua velocidade é metade da inicial, e sua energia cinética, um quarto da inicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: o freio “come” energia por metro, sempre a mesma quantidade. É como pagar uma dívida em prestações iguais: na metade das prestações, falta metade da dívida.\nFórmula: trabalho do freio = F × d = energia retirada. F é a força em N, d é a distância em m e a energia é em J. Com força constante, metade da distância tira metade da energia.\nPasso 1: em 40 m, o freio tira toda a energia. Em 20 m, tira metade.\nPasso 2: sobra metade da energia, e não um quarto.\nPasso 3: velocidade. Como a energia depende de v², v² também cai à metade. A raiz de 0,5 é cerca de 0,71.\nPasso 4: exemplo. De 100 km/h, o veículo ainda estaria a 71 km/h no meio da frenagem.\nConclusão: sobram 50% da energia e 71% da velocidade. O item seria verdadeiro no meio do tempo, e não no meio da distância.\nRegra rápida: metade do tempo, metade da velocidade; metade da distância, metade da energia.",
-  "pegadinha": "Trocar a metade da distância pela metade do tempo.",
-  "conhecimento": "Com força constante, a perda de energia é proporcional à distância, e a perda de velocidade é proporcional ao tempo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-05",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia dissipada",
-  "subassunto": "Descida com atrito",
-  "dificuldade": 5,
-  "raciocinio": "Calcular as duas energias por quilograma e comparar.",
-  "enunciado": "Um veículo com o motor desligado parte do repouso, desce uma ladeira e chega à base, 20 m abaixo, a 54 km/h. Considerado g = 10 m/s², mais de 40% da energia potencial perdida na descida foi dissipada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: você tira 200 reais do banco e chega em casa com 112. O que falta ficou no caminho. Aqui, o que falta virou calor.\nFórmula: Ep = m × g × h e Ec = m × v² ÷ 2. m é a massa em kg, g é a gravidade em m/s², h é a altura em m e v é a velocidade em m/s. A massa aparece nas duas e pode ser cortada.\nPasso 1: converter. 54 ÷ 3,6 = 15 m/s.\nPasso 2: energia que havia, para cada kg. 10 × 20 = 200 J.\nPasso 3: energia que chegou, para cada kg. 15² ÷ 2 = 225 ÷ 2 = 112,5 J.\nPasso 4: perda. 200 − 112,5 = 87,5 J. Em %, 87,5 ÷ 200 = 43,75%.\nConclusão: 43,75% passa de 40%, como diz o item. Não dar a massa não impede a conta, porque ela é cortada.\nRegra rápida: dissipada = energia do começo menos energia do fim.",
-  "pegadinha": "Achar que faltam dados porque a massa não foi dada.",
-  "conhecimento": "Em sistema com atrito, a energia mecânica diminui, e a diferença vira calor e som.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-06",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia cinética",
-  "subassunto": "Dependência do referencial",
-  "dificuldade": 5,
-  "raciocinio": "Achar a velocidade em cada referencial e aplicar a fórmula.",
-  "enunciado": "Um passageiro de 70 kg viaja sentado em um ônibus que trafega a 72 km/h. A energia cinética desse passageiro é de 14 kJ em relação à pista e nula em relação ao ônibus.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: para quem viaja ao lado, você está parado e conversa numa boa. Para quem está na calçada, você passa a 72 km/h. O mesmo corpo, dois pontos de vista.\nFórmula: Ec = m × v² ÷ 2. Ec é a energia cinética em J, m é a massa em kg e v é a velocidade em m/s, medida em relação a quem observa.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: em relação à pista. 70 × 20² ÷ 2 = 70 × 400 ÷ 2 = 14.000 J = 14 kJ.\nPasso 3: em relação ao ônibus. A velocidade é zero. 70 × 0 ÷ 2 = 0.\nConclusão: os dois valores conferem. Se a velocidade depende do referencial, a energia cinética também depende.\nRegra rápida: antes de calcular a energia cinética, pergunte “velocidade em relação a quê?”.",
-  "pegadinha": "Pensar que a energia cinética tem um valor único para todos os observadores.",
-  "conhecimento": "O referencial muda a velocidade e, com ela, a energia cinética.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-07",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Conservação da energia mecânica",
-  "subassunto": "Rampas de inclinações diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Usar energia para a velocidade e pensar na inclinação para o tempo.",
-  "enunciado": "Dois blocos, de 1 kg e 2 kg, são soltos do repouso do alto de duas rampas sem atrito, de mesma altura e inclinações diferentes. Os dois chegam à base com velocidades de mesmo módulo e gastam o mesmo tempo na descida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: dois tobogãs saem da mesma altura, um íngreme e outro comprido. Os dois deixam você na água com a mesma rapidez, mas no comprido a viagem demora mais.\nFórmula: m × g × h = m × v² ÷ 2. g é a gravidade em m/s², h é a altura em m e v é a velocidade em m/s. Sem atrito, a energia da altura vira toda energia de movimento.\nPasso 1: cortar a massa. Sobra v² = 2 × g × h. Só a altura importa.\nPasso 2: velocidade. Alturas iguais, velocidades iguais. Confere.\nPasso 3: tempo. Na rampa mais íngreme, a aceleração é maior e o caminho é mais curto. Ela termina antes.\nConclusão: velocidades iguais, tempos diferentes. O item erra ao levar a igualdade até o tempo.\nRegra rápida: sem atrito, a altura decide a velocidade final; a inclinação decide o tempo.",
-  "pegadinha": "Achar que chegar com a mesma velocidade é chegar no mesmo tempo.",
-  "conhecimento": "A conservação da energia informa a velocidade, mas não o tempo do percurso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-08",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Teorema da energia cinética",
-  "subassunto": "Velocidade final",
-  "dificuldade": 5,
-  "raciocinio": "Somar o trabalho à energia inicial e só então voltar para a velocidade.",
-  "enunciado": "Sobre um veículo de 1.500 kg, que trafega a 36 km/h, a força resultante realiza trabalho de 225 kJ. Em consequência, sua velocidade passa a ser de 72 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: o tanque já tinha alguma coisa quando você começou a abastecer. No fim, conta o que havia mais o que entrou.\nFórmula: W = Ec final − Ec inicial, com Ec = m × v² ÷ 2. W é o trabalho da resultante em J, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: converter. 36 ÷ 3,6 = 10 m/s e 225 kJ = 225.000 J.\nPasso 2: energia inicial. 1.500 × 10² ÷ 2 = 75.000 J.\nPasso 3: energia final. 75.000 + 225.000 = 300.000 J.\nPasso 4: velocidade. v² = 2 × 300.000 ÷ 1.500 = 400, logo v = 20 m/s.\nPasso 5: converter. 20 × 3,6 = 72 km/h.\nConclusão: 72 km/h, como diz o item. Quem esquece a energia inicial acha cerca de 62 km/h.\nRegra rápida: energia final = energia inicial + trabalho da resultante.",
-  "pegadinha": "Ignorar que o veículo já estava em movimento.",
-  "conhecimento": "O trabalho positivo da resultante aumenta a energia cinética; o negativo diminui.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-05-09",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia cinética e potencial",
-  "subassunto": "Colisão comparada com queda",
-  "dificuldade": 5,
-  "raciocinio": "Igualar as duas energias e calcular a altura em cada velocidade.",
-  "enunciado": "Desprezada a resistência do ar e considerado g = 10 m/s², a energia de um veículo a 72 km/h equivale à que ele teria ao cair de uma altura de 20 m. A 108 km/h, a altura equivalente passa a ser de 30 m.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: bater de frente a certa velocidade é como cair de um prédio. A cada aumento de velocidade, o prédio cresce muito mais depressa.\nFórmula: h = v² ÷ (2 × g). h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s². Vem de igualar a energia do movimento à energia da altura. A massa é cortada.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s e 108 ÷ 3,6 = 30 m/s.\nPasso 2: a 72 km/h. 20² ÷ 20 = 400 ÷ 20 = 20 m. Confere.\nPasso 3: a 108 km/h. 30² ÷ 20 = 900 ÷ 20 = 45 m.\nConclusão: são 45 m, e não 30. Os 30 m do item vêm de aumentar a altura 50%, como a velocidade. O certo é multiplicar por 1,5² = 2,25.\nRegra rápida: velocidade 1,5 vez maior, altura equivalente 2,25 vezes maior.",
-  "pegadinha": "Usar proporção simples entre velocidade e altura.",
-  "conhecimento": "A altura de queda equivalente cresce com o quadrado da velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-01",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia potencial elástica",
-  "subassunto": "Força e energia na mola",
-  "dificuldade": 5,
-  "raciocinio": "Achar o k com o primeiro dado e usá-lo nas duas fórmulas.",
-  "enunciado": "Uma mola, dentro de seu limite elástico, precisa de uma força de 200 N para ser comprimida 10 cm. Para ser comprimida 20 cm, ela exige 400 N e armazena 40 J de energia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no elástico de academia, cada palmo a mais fica mais duro. A força cresce aos poucos, e não começa no máximo.\nFórmula: F = k × x e E = k × x² ÷ 2. F é a força em N, k é a dureza da mola em N/m, x é a deformação em m e E é a energia guardada em J.\nPasso 1: dureza da mola. 10 cm = 0,1 m. 200 ÷ 0,1 = 2.000 N/m.\nPasso 2: força em 20 cm. 2.000 × 0,2 = 400 N.\nPasso 3: energia em 20 cm. 2.000 × 0,2² ÷ 2 = 2.000 × 0,04 ÷ 2 = 40 J.\nConclusão: 400 N e 40 J, como diz o item. Quem faz 400 × 0,2 acha 80 J, pois usa a força máxima do início ao fim.\nRegra rápida: dobrou a deformação, dobra a força e quadruplica a energia.",
-  "pegadinha": "Multiplicar a força final pela deformação e esquecer de dividir por 2.",
-  "conhecimento": "A energia elástica é a área do triângulo no gráfico força × deformação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-02",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Conservação da energia mecânica",
-  "subassunto": "Bloco que comprime uma mola",
-  "dificuldade": 5,
-  "raciocinio": "Igualar as energias e fazer a conta nas duas velocidades.",
-  "enunciado": "Em piso sem atrito, um bloco de 2 kg, a 3 m/s, atinge uma mola de constante elástica 200 N/m, presa a uma parede. A compressão máxima da mola é de 30 cm; se a velocidade do bloco fosse o dobro, essa compressão seria quatro vezes maior.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pular no colchão com mais velocidade afunda mais. Mas quanto mais ele afunda, mais duro fica, e isso segura o exagero.\nFórmula: m × v² ÷ 2 = k × x² ÷ 2. m é a massa em kg, v é a velocidade em m/s, k é a constante da mola em N/m e x é a compressão em m. Na compressão máxima, o bloco para, e toda a energia está na mola.\nPasso 1: cortar o ÷ 2 e colocar os dados. 2 × 9 = 200 × x².\nPasso 2: x² = 18 ÷ 200 = 0,09, logo x = 0,3 m = 30 cm. Confere.\nPasso 3: com 6 m/s. 2 × 36 = 72. x² = 72 ÷ 200 = 0,36, logo x = 0,6 m = 60 cm.\nConclusão: 60 cm é o dobro, e não quatro vezes. A energia quadruplica, mas a compressão também está ao quadrado na fórmula.\nRegra rápida: quadrado dos dois lados: dobra a velocidade, dobra a compressão.",
-  "pegadinha": "Levar o “quatro vezes” da energia para a compressão.",
-  "conhecimento": "A energia do bloco passa toda para a mola quando não há atrito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-03",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia potencial gravitacional",
-  "subassunto": "Nível de referência",
-  "dificuldade": 5,
-  "raciocinio": "Testar o mesmo corpo com dois pontos zero diferentes.",
-  "enunciado": "Conforme o nível de referência adotado, a energia potencial gravitacional de um corpo pode ser positiva, nula ou negativa, ao passo que a variação dessa energia entre dois pontos independe do nível escolhido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no prédio, o térreo é zero, o segundo andar é +2 e a garagem é −1. Quem muda o ponto zero muda os números, mas a distância entre os andares continua igual.\nFórmula: Ep = m × g × h. Ep é a energia potencial em J, m é a massa em kg, g é a gravidade em m/s² e h é a altura em m, medida a partir do nível escolhido.\nPasso 1: corpo de 1 kg, g = 10, que vai de uma mesa a 1 m até uma prateleira a 3 m do chão.\nPasso 2: zero no chão. 10 J na mesa e 30 J na prateleira. Diferença de 20 J.\nPasso 3: zero na prateleira. −20 J na mesa e 0 J na prateleira. Diferença de 20 J.\nConclusão: os valores mudaram, e um deles ficou negativo, mas a diferença é a mesma, como diz o item.\nRegra rápida: o zero da altura é escolha sua; o que tem efeito é a diferença.",
-  "pegadinha": "Achar que energia potencial nunca pode ser negativa.",
-  "conhecimento": "Só a variação da energia potencial entra no trabalho do peso, e ela depende do desnível.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-04",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia dissipada",
-  "subassunto": "Subida sem motor",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a energia do começo com a do fim, por quilograma.",
-  "enunciado": "Um veículo a 72 km/h, com o motor desligado, sobe uma ladeira e para quando está 15 m acima do ponto inicial. Considerado g = 10 m/s², 25% da energia cinética inicial foi dissipada na subida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: você sai com dinheiro para 20 pães e volta com 15. O que falta é um quarto. Sem perdas, o veículo chegaria a 20 m de altura; parou em 15.\nFórmula: Ec = m × v² ÷ 2 e Ep = m × g × h. m é a massa em kg, v é a velocidade em m/s, g é a gravidade em m/s² e h é a altura em m. Como a massa está nas duas, a conta pode ser feita para 1 kg.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s.\nPasso 2: energia no começo, para 1 kg. 20² ÷ 2 = 200 J.\nPasso 3: energia no fim, para 1 kg. 10 × 15 = 150 J.\nPasso 4: perda. 200 − 150 = 50 J. 50 ÷ 200 = 0,25 = 25%.\nConclusão: 25%, como diz o item. Quem divide 50 por 150 acha 33% e usa a base errada.\nRegra rápida: porcentagem dissipada = perda ÷ energia do começo.",
-  "pegadinha": "Dividir a perda pela energia final.",
-  "conhecimento": "Ao parar no alto, toda a energia mecânica restante é potencial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-05",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Conservação da energia mecânica",
-  "subassunto": "Corpo na metade da altura",
-  "dificuldade": 5,
-  "raciocinio": "Calcular v² nos dois pontos e comparar as raízes.",
-  "enunciado": "Um corpo é solto do repouso, e a resistência do ar é desprezível. Na metade da altura inicial, suas energias cinética e potencial, em relação ao solo, são iguais, e sua velocidade é metade da que ele terá ao chegar ao solo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no meio do caminho, metade do dinheiro já foi trocada por outra moeda. Mas a velocidade não é trocada na mesma proporção que a energia.\nFórmula: Ep = m × g × h, Ec = m × v² ÷ 2 e v² = 2 × g × queda. h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s².\nPasso 1: exemplo com altura de 20 m e g = 10.\nPasso 2: na metade, caiu 10 m. v² = 2 × 10 × 10 = 200, logo v ≈ 14,1 m/s.\nPasso 3: no solo, caiu 20 m. v² = 400, logo v = 20 m/s.\nPasso 4: energias na metade, para 1 kg. Ec = 200 ÷ 2 = 100 J e Ep = 10 × 10 = 100 J. Iguais. Confere.\nPasso 5: velocidades. 14,1 ÷ 20 ≈ 0,71. São 71%, e não 50%.\nConclusão: as energias são iguais, mas a velocidade já passou da metade. O erro é esquecer que a energia depende de v².\nRegra rápida: metade da energia quer dizer 71% da velocidade.",
-  "pegadinha": "Ligar metade da altura a metade da velocidade.",
-  "conhecimento": "Sem resistência do ar, a soma das energias cinética e potencial não muda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-06",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia mecânica",
-  "subassunto": "Descida com velocidade constante",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que acontece com cada parcela da energia mecânica.",
-  "enunciado": "Um caminhão de 20 toneladas desce um trecho de serra a 36 km/h constantes. Como a energia cinética do caminhão não varia nesse trecho, sua energia mecânica se conserva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: você gasta da poupança todo mês, mas mantém a carteira sempre com o mesmo valor. A carteira não muda, e mesmo assim o total diminui.\nRegra: energia mecânica = energia cinética + energia potencial. A cinética depende da velocidade. A potencial depende da altura. Para a soma ficar igual, uma tem de subir quando a outra desce.\nPasso 1: velocidade constante. A cinética não muda.\nPasso 2: o caminhão desce. A altura diminui, então a potencial diminui.\nPasso 3: soma. Uma parte parada e outra caindo: o total cai.\nPasso 4: tamanho da perda em 300 m de desnível, com g = 10. 20.000 × 10 × 300 = 60.000.000 J, que viram calor nos freios e no motor.\nConclusão: a energia mecânica diminui. O item olha só para a cinética e esquece a altura.\nRegra rápida: descer com velocidade constante é sinal de energia sendo dissipada.",
-  "pegadinha": "Concluir pela conservação só porque a velocidade não muda.",
-  "conhecimento": "O aquecimento dos freios na serra é a energia potencial transformada em calor.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-07",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia elástica e gravitacional",
-  "subassunto": "Esfera lançada por mola",
-  "dificuldade": 5,
-  "raciocinio": "Converter as unidades, achar a energia da mola e dividir pelo peso.",
-  "enunciado": "Uma mola de constante elástica 800 N/m, comprimida 10 cm, lança na vertical uma esfera de 50 g. Desprezadas as perdas e considerado g = 10 m/s², a esfera atinge 8 m acima da posição em que estava com a mola comprimida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: o brinquedo de mola guarda energia quando você aperta e devolve tudo quando solta. A energia muda de lugar: sai da mola e vira altura.\nFórmula: k × x² ÷ 2 = m × g × h. k é a constante da mola em N/m, x é a compressão em m, m é a massa em kg, g é a gravidade em m/s² e h é a altura em m. No ponto mais alto, a esfera para, e toda a energia está na altura.\nPasso 1: converter. 10 cm = 0,1 m e 50 g = 0,05 kg.\nPasso 2: energia da mola. 800 × 0,1² ÷ 2 = 800 × 0,01 ÷ 2 = 4 J.\nPasso 3: peso da esfera. 0,05 × 10 = 0,5 N.\nPasso 4: altura. 4 ÷ 0,5 = 8 m.\nConclusão: 8 m, como diz o item. Quem esquece de elevar a compressão ao quadrado ou de converter os gramas chega a valores absurdos.\nRegra rápida: energia da mola ÷ peso = altura alcançada.",
-  "pegadinha": "Usar centímetros e gramas direto na conta.",
-  "conhecimento": "Sem perdas, a energia elástica se transforma em cinética e depois em potencial gravitacional.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-06-08",
-  "materia": "fisica",
-  "aula": "fisica-07",
-  "topico": "Energia dissipada",
-  "subassunto": "Bola que quica",
-  "dificuldade": 5,
-  "raciocinio": "Calcular as duas velocidades pelas duas alturas.",
-  "enunciado": "Solta do repouso a 5 m de altura, uma bola perde, no choque com o piso, 36% de sua energia mecânica. Desprezada a resistência do ar e considerado g = 10 m/s², ela volta a 3,2 m de altura, e o módulo da velocidade logo após o choque é 36% menor que o de logo antes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: a bola que quica devolve só parte do que recebeu. Essa parte aparece de um jeito na altura e de outro na velocidade.\nFórmula: Ep = m × g × h e v² = 2 × g × h. h é a altura em m, v é a velocidade em m/s e g é a gravidade em m/s². A altura acompanha a energia; a velocidade acompanha a raiz.\nPasso 1: energia que sobra. 100% − 36% = 64%.\nPasso 2: nova altura. 0,64 × 5 = 3,2 m. Confere.\nPasso 3: velocidade antes do choque. v² = 2 × 10 × 5 = 100, logo 10 m/s.\nPasso 4: velocidade depois. v² = 2 × 10 × 3,2 = 64, logo 8 m/s.\nPasso 5: queda. De 10 para 8 são 20%.\nConclusão: a velocidade cai 20%, e não 36%. O item copia para a velocidade a porcentagem da energia.\nRegra rápida: sobrou 64% da energia, sobra a raiz disso, 80%, da velocidade.",
-  "pegadinha": "Usar a mesma porcentagem para energia e velocidade.",
-  "conhecimento": "A altura do retorno é proporcional à energia que restou.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-01",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Impulso e quantidade de movimento",
-  "subassunto": "Choque com inversão de sentido",
-  "dificuldade": 5,
-  "raciocinio": "Dar sinal às velocidades e calcular a variação.",
-  "enunciado": "Uma bola de 0,4 kg atinge perpendicularmente uma parede a 15 m/s e retorna, na mesma direção, a 10 m/s. O módulo do impulso exercido pela parede sobre a bola é de 10 N·s.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: a parede faz dois serviços: primeiro para a bola, depois a empurra de volta. É como sair do negativo no banco: cobre a dívida e ainda deposita.\nFórmula: I = m × v final − m × v inicial. I é o impulso em N·s, m é a massa em kg e v é a velocidade em m/s, com sinal. Um sentido é positivo e o contrário é negativo.\nPasso 1: escolher os sinais. Ida: +15 m/s. Volta: −10 m/s.\nPasso 2: quantidade de movimento antes. 0,4 × 15 = 6.\nPasso 3: depois. 0,4 × (−10) = −4.\nPasso 4: impulso. −4 − 6 = −10. O módulo é 10 N·s.\nConclusão: 10 N·s, como diz o item. Quem esquece o sinal da volta faz 6 − 4 e acha 2 N·s.\nRegra rápida: se o corpo volta, some as duas velocidades antes de multiplicar pela massa.",
-  "pegadinha": "Subtrair as velocidades como se o sentido não tivesse mudado.",
-  "conhecimento": "A quantidade de movimento é um vetor, por isso o sentido entra na conta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-02",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Impulso de força variável",
-  "subassunto": "Área do gráfico força × tempo",
-  "dificuldade": 5,
-  "raciocinio": "Reconhecer o triângulo, achar a área e dividir pela massa.",
-  "enunciado": "Em uma colisão, a força sobre um ocupante de 75 kg cresce uniformemente de zero a 6.000 N em 0,05 s e volta a zero, também uniformemente, em mais 0,05 s. O impulso dessa força é de 600 N·s, e a variação da velocidade do ocupante, de 8 m/s.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: a luz que acende aos poucos e apaga aos poucos gasta menos que a luz acesa no máximo o tempo todo. A força também não ficou no máximo o tempo todo.\nFórmula: impulso = área do gráfico força × tempo. Depois, Δv = I ÷ m. I é o impulso em N·s, Δv é a mudança de velocidade em m/s e m é a massa em kg.\nPasso 1: figura. Sobe em linha reta e desce em linha reta. É um triângulo.\nPasso 2: base. 0,05 + 0,05 = 0,1 s. Altura: 6.000 N.\nPasso 3: área. 0,1 × 6.000 ÷ 2 = 300 N·s.\nPasso 4: variação da velocidade. 300 ÷ 75 = 4 m/s.\nConclusão: 300 N·s e 4 m/s. Os valores do item são o dobro, porque ele esquece de dividir por 2 na área do triângulo.\nRegra rápida: força que sobe e desce em linha reta: base × altura ÷ 2.",
-  "pegadinha": "Multiplicar a força máxima pelo tempo total.",
-  "conhecimento": "O impulso da resultante é igual à variação da quantidade de movimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-03",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Colisão perfeitamente inelástica",
-  "subassunto": "Colisão frontal com quantidades iguais",
-  "dificuldade": 5,
-  "raciocinio": "Somar as quantidades de movimento com sinal.",
-  "enunciado": "Um carro de 1.000 kg, a 72 km/h, colide de frente com um caminhão de 4.000 kg, que vinha em sentido contrário a 18 km/h, e os dois ficam presos um ao outro. Desprezadas as forças externas, o conjunto para, e toda a energia cinética inicial é dissipada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: no cabo de guerra, uma pessoa forte empata com quatro fracas, e ninguém sai do lugar. Aqui, quem empata são as quantidades de movimento.\nFórmula: Q = m × v. Q é a quantidade de movimento em kg·m/s, m é a massa em kg e v é a velocidade em m/s, com sinal. Sem força externa, o total antes é igual ao total depois.\nPasso 1: converter. 72 ÷ 3,6 = 20 m/s e 18 ÷ 3,6 = 5 m/s.\nPasso 2: carro. 1.000 × 20 = +20.000.\nPasso 3: caminhão, em sentido contrário. 4.000 × (−5) = −20.000.\nPasso 4: total. 20.000 − 20.000 = 0. Presos e com total zero, os dois param.\nPasso 5: energia. Velocidade final zero, energia cinética final zero. Tudo virou deformação, calor e som.\nConclusão: o conjunto para e perde toda a energia cinética, como diz o item. A quantidade de movimento se conservou: era zero e continuou zero.\nRegra rápida: de frente, com m × v iguais, e presos no fim, o resultado é parada total.",
-  "pegadinha": "Achar que o caminhão, por ser mais pesado, sempre empurra o carro.",
-  "conhecimento": "A colisão perfeitamente inelástica conserva a quantidade de movimento, mas não a energia cinética.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-04",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Colisão elástica",
-  "subassunto": "Corpos de mesma massa",
-  "dificuldade": 5,
-  "raciocinio": "Testar as duas conservações com números simples.",
-  "enunciado": "Em uma colisão frontal perfeitamente elástica, um corpo em movimento atinge outro, de mesma massa, que estava em repouso. Depois da colisão, os dois seguem no mesmo sentido, cada um com metade da velocidade inicial do primeiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: na sinuca, em uma batida bem no centro, a bola branca para e a outra sai com a velocidade dela. A velocidade passa inteira de uma para a outra.\nRegra: na colisão elástica, duas coisas se conservam: a quantidade de movimento (m × v) e a energia cinética (m × v² ÷ 2). As duas contas precisam fechar.\nPasso 1: exemplo. Corpos de 1 kg, o primeiro a 10 m/s. Antes: m × v = 10 e energia = 50 J.\nPasso 2: testar o item. Cada um com 5 m/s. m × v = 5 + 5 = 10. Fecha.\nPasso 3: energia no item. 12,5 + 12,5 = 25 J. Não fecha, pois metade sumiu.\nPasso 4: testar a troca. O primeiro para e o segundo sai a 10 m/s. m × v = 10 e energia = 50 J. Tudo fecha.\nConclusão: na colisão elástica entre massas iguais, há troca de velocidades. O que o item descreve é a colisão em que os corpos seguem juntos.\nRegra rápida: massas iguais e choque elástico de frente: um para e o outro leva a velocidade.",
-  "pegadinha": "Conferir só a quantidade de movimento e não testar a energia.",
-  "conhecimento": "Na colisão perfeitamente elástica, o coeficiente de restituição vale 1.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-05",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Coeficiente de restituição",
-  "subassunto": "Velocidade relativa em colisão frontal",
-  "dificuldade": 5,
-  "raciocinio": "Achar a velocidade de aproximação conforme os sentidos e multiplicar pelo coeficiente.",
-  "enunciado": "Dois veículos trafegam em sentidos opostos, a 20 m/s e 10 m/s, e colidem de frente. Se o coeficiente de restituição da colisão é de 0,2, eles se afastam um do outro, logo depois dela, com velocidade relativa de 2 m/s.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: duas pessoas que correm uma contra a outra se aproximam muito depressa. O que conta na batida é essa rapidez conjunta.\nFórmula: e = velocidade de afastamento ÷ velocidade de aproximação. e é o coeficiente de restituição, sem unidade, que vai de 0 (seguem juntos) a 1 (elástica). As velocidades são uma em relação à outra, em m/s.\nPasso 1: aproximação. Sentidos opostos, então soma. 20 + 10 = 30 m/s.\nPasso 2: afastamento. 0,2 × 30 = 6 m/s.\nConclusão: eles se afastam a 6 m/s. Os 2 m/s do item vêm de subtrair as velocidades, 20 − 10 = 10, e multiplicar por 0,2. Isso só valeria se os dois fossem no mesmo sentido.\nRegra rápida: de frente, some; no mesmo sentido, subtraia. Só depois use o coeficiente.",
-  "pegadinha": "Subtrair as velocidades em uma colisão frontal.",
-  "conhecimento": "Quanto menor o coeficiente de restituição, maior a energia cinética dissipada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-06",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Quantidade de movimento e energia",
-  "subassunto": "Variações percentuais",
-  "dificuldade": 5,
-  "raciocinio": "Descobrir o fator da velocidade e elevá-lo ao quadrado.",
-  "enunciado": "Se a quantidade de movimento de um veículo de massa constante aumenta 10%, a energia cinética dele aumenta 21%.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: um terreno quadrado cujo lado cresce 10% ganha mais que 10% de área, porque cresce nas duas direções. Na energia, a velocidade também entra duas vezes.\nFórmula: Q = m × v e Ec = m × v² ÷ 2. Q é a quantidade de movimento em kg·m/s, Ec é a energia cinética em J, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: a massa não muda. Se Q cresceu 10%, foi a velocidade que cresceu 10%. Ela ficou 1,1 vez maior.\nPasso 2: energia. O v está ao quadrado. 1,1² = 1,21.\nPasso 3: traduzir. 1,21 quer dizer 121% do que era, ou seja, 21% a mais.\nConclusão: 21%, como diz o item. Quem responde 10% esquece o quadrado; quem responde 20% apenas dobra a porcentagem.\nRegra rápida: some 1, eleve ao quadrado e tire 1: 1,1² − 1 = 0,21.",
-  "pegadinha": "Dobrar a porcentagem em vez de elevar o fator ao quadrado.",
-  "conhecimento": "Com massa constante, a energia cinética é proporcional ao quadrado da quantidade de movimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-07",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Conservação da quantidade de movimento",
-  "subassunto": "Dois corpos que se empurram",
-  "dificuldade": 5,
-  "raciocinio": "Conferir cada total em separado, com sinal em um e sem sinal no outro.",
-  "enunciado": "Em piso sem atrito, dois patinadores em repouso, de 60 kg e 40 kg, empurram-se mutuamente. Se o mais leve sai a 3 m/s, o mais pesado sai a 2 m/s em sentido oposto, e, depois do empurrão, são nulas a quantidade de movimento total e a energia cinética total do sistema.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: em uma dança de salão sobre o gelo, um empurra e os dois deslizam para lados opostos. O “saldo” dos sentidos é zero, mas os dois estão em movimento.\nFórmula: Q = m × v, com sinal, e Ec = m × v² ÷ 2, sem sinal. m é a massa em kg e v é a velocidade em m/s. Antes, com os dois parados, Q total é zero.\nPasso 1: quantidade de movimento do mais leve. 40 × 3 = 120.\nPasso 2: o outro precisa de −120. 120 ÷ 60 = 2 m/s, para o lado oposto. Confere.\nPasso 3: total. 120 − 120 = 0. Confere.\nPasso 4: energia do leve. 40 × 9 ÷ 2 = 180 J. Do pesado: 60 × 4 ÷ 2 = 120 J.\nPasso 5: energia total. 180 + 120 = 300 J.\nConclusão: a energia total é de 300 J, e não zero. Ela veio dos músculos de quem empurrou.\nRegra rápida: quantidade de movimento pode se anular, porque tem sentido; energia cinética só soma.",
-  "pegadinha": "Achar que, se uma grandeza total é nula, a outra também é.",
-  "conhecimento": "Forças internas não mudam a quantidade de movimento do sistema, mas podem mudar a energia cinética.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-08",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Teorema do impulso",
-  "subassunto": "Tempo e distância de frenagem",
-  "dificuldade": 5,
-  "raciocinio": "Inventar duas massas com o mesmo m × v e calcular tempo e distância.",
-  "enunciado": "Dois veículos de massas diferentes têm a mesma quantidade de movimento e são freados, até parar, por forças resultantes constantes e iguais. Os dois gastam o mesmo tempo para parar, mas o de menor massa percorre a maior distância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: quem tem a mesma quantidade de movimento com menos massa vem mais rápido. Os dois param juntos, mas o rápido deixa mais pista para trás.\nFórmula: F × t = m × v, o impulso tira toda a quantidade de movimento. A distância é d = média das velocidades × tempo. F é a força em N, t é o tempo em s, m é a massa em kg e v é a velocidade em m/s.\nPasso 1: exemplo. A: 1.000 kg a 20 m/s. B: 2.000 kg a 10 m/s. Os dois têm m × v = 20.000.\nPasso 2: força de 5.000 N nos dois. Tempo = 20.000 ÷ 5.000 = 4 s para ambos.\nPasso 3: distância de A. Média de 10 m/s. 10 × 4 = 40 m.\nPasso 4: distância de B. Média de 5 m/s. 5 × 4 = 20 m.\nConclusão: mesmo tempo, e o mais leve anda mais, como diz o item. A intuição de que o mais pesado sempre anda mais não vale aqui.\nRegra rápida: o tempo para parar depende de m × v; a distância depende da energia.",
-  "pegadinha": "Achar que o veículo de maior massa sempre percorre a maior distância.",
-  "conhecimento": "Com a mesma quantidade de movimento, o corpo de menor massa tem mais energia cinética.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-fisica-07-09",
-  "materia": "fisica",
-  "aula": "fisica-08",
-  "topico": "Colisão perfeitamente inelástica",
-  "subassunto": "Colisão traseira",
-  "dificuldade": 5,
-  "raciocinio": "Somar os produtos massa × velocidade e dividir pela massa total.",
-  "enunciado": "Um veículo de 1.200 kg, a 90 km/h, atinge a traseira de outro, de 800 kg, que seguia no mesmo sentido a 40 km/h. Desprezadas as forças externas, se os dois seguirem unidos, a velocidade do conjunto, logo após a colisão, será de 65 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: misturar café quente com leite frio não dá a média exata se a quantidade de cada um for diferente. Quem tem mais quantidade puxa o resultado para perto de si.\nFórmula: m₁ × v₁ + m₂ × v₂ = (m₁ + m₂) × v. As massas são em kg, e as velocidades podem ficar em km/h, porque estão todas na mesma unidade. Serve porque a quantidade de movimento se conserva.\nPasso 1: veículo de trás. 1.200 × 90 = 108.000.\nPasso 2: veículo da frente. 800 × 40 = 32.000.\nPasso 3: somar. 108.000 + 32.000 = 140.000.\nPasso 4: dividir pela massa total. 140.000 ÷ 2.000 = 70 km/h.\nConclusão: são 70 km/h. Os 65 km/h do item são a média simples entre 90 e 40, que só serviria para massas iguais.\nRegra rápida: seguem unidos, média ponderada pelas massas.",
-  "pegadinha": "Fazer a média simples das velocidades.",
-  "conhecimento": "Na colisão em que os corpos seguem unidos, a quantidade de movimento se conserva, mas parte da energia cinética se perde.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-01",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Indicadores demográficos",
-  "subassunto": "Crescimento demográfico mundial e taxa de mortalidade infantil",
-  "dificuldade": 5,
-  "raciocinio": "Conferir que o crescimento mundial dispensa saldo migratório, mas a mortalidade infantil mede óbitos até um ano por mil nascidos vivos.",
-  "enunciado": "Enquanto a mensuração do crescimento demográfico mundial prescinde do saldo migratório, bastando o cômputo do crescimento vegetativo, a taxa de mortalidade infantil expressa o número de óbitos de crianças de até cinco anos por grupo de mil habitantes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na escala planetária não existem entradas nem saídas externas, de modo que o crescimento demográfico mundial depende apenas do crescimento vegetativo. A falha está na definição da taxa de mortalidade infantil, que calcula as mortes de crianças nascidas vivas com até um ano de idade a cada mil nascimentos, e não até cinco anos por mil habitantes. O denominador por mil habitantes pertence à taxa de mortalidade geral.",
-  "pegadinha": "Mistura a faixa de cinco anos e o denominador por mil habitantes com a taxa de mortalidade infantil, que usa até um ano e mil nascidos vivos.",
-  "conhecimento": "A taxa de mortalidade infantil relaciona óbitos de crianças até 1 ano de idade a cada mil nascidos vivos, e o crescimento mundial depende só do crescimento vegetativo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-02",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Transição demográfica e fecundidade",
-  "subassunto": "Taxa de fecundidade de reposição e terceira fase demográfica",
-  "dificuldade": 5,
-  "raciocinio": "Verificar o patamar de reposição de 2,1 filhos por mulher e a entrada acelerada do País na terceira fase.",
-  "enunciado": "A taxa de fecundidade nacional encontra-se abaixo do patamar de reposição populacional de 2,1 filhos por mulher em idade reprodutiva, cenário compatível com a terceira fase da transição demográfica, alcançada pelo País em ritmo mais acelerado do que nos países desenvolvidos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A taxa de fecundidade mede o número médio de filhos por mulher em idade fértil e, quando fica abaixo de 2,1, situa-se aquém do nível necessário para repor a população. Esse recuo, combinado à baixa mortalidade, coloca o País na terceira fase do crescimento demográfico. Ao contrário das nações desenvolvidas pioneiras, essa passagem ocorreu de maneira bem mais rápida no território nacional.",
-  "pegadinha": "Leva o candidato a achar que a transição demográfica nacional foi mais lenta do que a das nações desenvolvidas ou a duvidar do patamar de 2,1.",
-  "conhecimento": "A fecundidade nacional já está abaixo do nível de reposição de 2,1 filhos por mulher, inserindo o País na terceira fase demográfica em ritmo mais acelerado que o dos países desenvolvidos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-03",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Estrutura etária e por gênero",
-  "subassunto": "Pirâmide etária e composição populacional por sexo",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar a mudança na pirâmide etária, mas lembrar que nascem mais homens do que mulheres.",
-  "enunciado": "O estreitamento da base e o alargamento do topo da pirâmide etária nacional decorrem da queda da fecundidade e do aumento da longevidade, ao passo que a ligeira maioria feminina na população total resulta do nascimento de maior proporção de mulheres do que de homens.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A redução dos nascimentos estreita a base jovem da pirâmide, enquanto a maior esperança de vida amplia o meio e o topo de adultos e idosos. Contudo, na população nacional nascem mais homens do que mulheres, cerca de 106 meninos para cada 100 meninas. As mulheres tornam-se ligeira maioria no total por viverem mais tempo e porque homens sofrem maior mortalidade infantil, juvenil e por causas violentas.",
-  "pegadinha": "Usa a maioria feminina na população total para fazer parecer que nascem mais mulheres do que homens.",
-  "conhecimento": "Embora nasçam mais homens do que mulheres, a população feminina supera ligeiramente a masculina no total devido à maior expectativa de vida das mulheres e à maior mortalidade masculina.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-04",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Formação populacional e diversidade",
-  "subassunto": "Categoria parda no censo e inserção pós-abolição",
-  "dificuldade": 5,
-  "raciocinio": "Checar a abrangência da categoria parda e a exclusão histórica da população afrodescendente no pós-1888.",
-  "enunciado": "Na classificação censitária oficial, a categoria parda sintetiza a miscigenação ao englobar mulatos, caboclos e cafuzos, enquanto, após a abolição de 1888, ex-escravizados e descendentes foram preteridos no setor urbano-industrial frente à mão de obra imigrante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O levantamento oficial de cor ou raça adota cinco categorias e usa o termo parda para abranger os principais grupos mestiços das três matrizes formadoras: mulatos, caboclos e cafuzos. Mesmo depois do fim da escravidão em 1888, a população negra e parda encontrou fortes barreiras no mercado de trabalho nascente. A preferência por imigrantes com maior preparo técnico afastou os ex-escravizados das manufaturas e do desenvolvimento urbano-industrial.",
-  "pegadinha": "Faz duvidar se a categoria parda engloba os três tipos de mestiçagem ou se a abolição integrou os libertos às fábricas urbanas.",
-  "conhecimento": "A categoria parda sintetiza a miscigenação no censo oficial (mulato, caboclo e cafuzo), e o pós-1888 manteve a marginalização afrodescendente diante da concorrência imigrante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-05",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Histórico da imigração",
-  "subassunto": "Segundo período imigratório e Lei de Cotas de 1934",
-  "dificuldade": 5,
-  "raciocinio": "Conferir sobre qual base incidia o limite anual de 2% fixado na política de cotas de 1934.",
-  "enunciado": "O segundo período imigratório, entre 1850 e 1934, concentrou a maior parcela de estrangeiros atraídos pela cafeicultura e pelo fim do tráfico negreiro, mas a política de cotas de 1934 limitou a entrada anual de cada nacionalidade a 2% da população total nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "De fato, o intervalo de 1850 a 1934 reuniu cerca de 80% do fluxo imigratório histórico, estimulado pelo fim do tráfico transatlântico, pela cafeicultura e pela abolição. O erro está na base de cálculo da regra de cotas trazida pelo art. 121, § 6º, da Constituição de 1934. O teto anual de 2% incidia sobre o total de imigrantes daquela mesma nacionalidade que haviam entrado nos cinquenta anos anteriores, e não sobre a população inteira do País.",
-  "pegadinha": "Mantém o ano de 1934 e o percentual de 2%, mas troca a base de cálculo pelos habitantes totais do País.",
-  "conhecimento": "A cota anual de 1934 limitava o ingresso de cada nacionalidade a 2% do total de seus conterrâneos fixados nos 50 anos anteriores.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-06",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Crescimento populacional e emigração",
-  "subassunto": "Predomínio do crescimento vegetativo e surto emigratório de 1980",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir o peso do crescimento vegetativo do peso migratório e situar o aumento da emigração na década de 1980.",
-  "enunciado": "A despeito do histórico de recepção de imigrantes, o crescimento populacional do País decorre precipuamente do crescimento vegetativo, ao passo que a década de 1980 inaugurou expressivo surto emigratório de nacionais impulsionado pela recessão econômica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Mesmo tendo recebido grandes ondas de estrangeiros ao longo da história, o aumento populacional do País resulta principalmente da diferença entre nascimentos e mortes, chamada de crescimento vegetativo. Já nos anos 1980, a forte recessão econômica, a queda de investimentos públicos e a conturbada transição política levaram muitos moradores a deixar o território nacional em busca de oportunidades no exterior.",
-  "pegadinha": "Testa se o candidato confunde país de histórico imigratório com crescimento movido por imigração e se troca emigração por imigração nos anos 1980.",
-  "conhecimento": "O crescimento populacional nacional depende sobretudo do crescimento vegetativo, e a recessão dos anos 1980 intensificou a emigração de nacionais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-07",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Distribuição populacional e urbanização regional",
-  "subassunto": "População absoluta, densidade demográfica e taxa de urbanização por macrorregião",
-  "dificuldade": 5,
-  "raciocinio": "Comparar separadamente população absoluta, densidade demográfica e taxa de urbanização entre Centro-Oeste, Norte e Sul.",
-  "enunciado": "Embora figure como a macrorregião menos populosa do País, o Centro-Oeste apresenta densidade demográfica superior à da região Norte e ocupa a segunda posição nacional em taxa de urbanização, superando a região Sul.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em número absoluto de habitantes, o Centro-Oeste fica em quinto lugar entre as cinco macrorregiões, atrás inclusive do Norte. Porém, como a região Norte tem área territorial muito maior, sua densidade demográfica é a mais baixa do País, inferior à do Centro-Oeste. Além disso, o Centro-Oeste concentra a quase totalidade de seus moradores em áreas urbanas, ocupando o segundo lugar nacional em taxa de urbanização, atrás somente do Sudeste e acima do Sul.",
-  "pegadinha": "Junta três rankings regionais diferentes que costumam contrariar o senso comum, levando a achar que o Sul é mais urbanizado ou que o Norte é menos populoso.",
-  "conhecimento": "O Centro-Oeste é a região menos populosa do País, mas supera o Norte em densidade demográfica e supera o Sul em taxa de urbanização.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-08",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Migrações internas históricas",
-  "subassunto": "Ciclo da borracha e expansão da fronteira agrícola",
-  "dificuldade": 5,
-  "raciocinio": "Separar a década de 1950 (construção da capital federal) da década de 1970 (expansão da fronteira agrícola no Cerrado).",
-  "enunciado": "Na transição dos séculos XIX e XX, o ciclo da borracha atraiu expressivo contingente nordestino para a região Norte, enquanto, na década de 1950, a expansão da fronteira agrícola da soja e da pecuária no Cerrado consolidou o principal fluxo migratório para o Centro-Oeste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte descreve corretamente o deslocamento de nordestinos para a região Norte durante o ciclo da borracha, na virada do século XIX para o XX. O equívoco está na data atribuída à fronteira agrícola no Cerrado. Na década de 1950, o grande atrativo migratório para o Centro-Oeste foi a construção da nova capital federal, ao passo que a expansão da soja e da pecuária ganhou força apenas na década de 1970.",
-  "pegadinha": "Troca os marcos temporais dos fluxos para o Centro-Oeste, antecipando para os anos 1950 a fronteira agrícola da década de 1970.",
-  "conhecimento": "O fluxo para o Centro-Oeste nos anos 1950 ligou-se à construção da nova capital federal, enquanto a expansão agrícola da soja e do gado no Cerrado marcou a década de 1970.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-09",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Conceito de cidade e política urbana",
-  "subassunto": "Critério censitário de cidade e obrigatoriedade do plano diretor",
-  "dificuldade": 5,
-  "raciocinio": "Verificar o critério oficial de cidade como distrito-sede e o limite populacional constitucional de vinte mil habitantes para o plano diretor.",
-  "enunciado": "No País, o critério censitário oficial define cidade como o distrito-sede do município, independentemente do porte populacional, ao passo que a obrigatoriedade constitucional do plano diretor restringe-se aos municípios com mais de cem mil habitantes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o órgão oficial de estatística do País, todo distrito-sede de município é considerado cidade, mesmo quando possui menos de vinte mil moradores. O erro está no limite populacional exigido para o plano diretor. Conforme o art. 182, § 1º, da Constituição Federal e o art. 41, inciso I, da Lei nº 10.257/2001 (Estatuto da Cidade), o plano diretor é obrigatório para cidades com mais de vinte mil habitantes, e não apenas acima de cem mil.",
-  "pegadinha": "Substitui o patamar legal de vinte mil habitantes por cem mil habitantes, faixa usada apenas para classificar cidades médias.",
-  "conhecimento": "No País, cidade é o distrito-sede do município, e o plano diretor é obrigatório para cidades com mais de vinte mil habitantes (art. 182, § 1º, da CF/88 e art. 41, I, da Lei nº 10.257/2001).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-10",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Metrópoles e regiões metropolitanas",
-  "subassunto": "Megacidade, megalópole e competência para instituir regiões metropolitanas",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar megacidade de megalópole e conferir a competência estadual da Constituição vigente para criar regiões metropolitanas.",
-  "enunciado": "Diferentemente da megacidade, definida pelo porte superior a dez milhões de habitantes, a megalópole pressupõe a conurbação entre metrópoles; no País, a instituição de regiões metropolitanas depende, segundo a Constituição vigente, de lei complementar federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Megacidade é um conceito demográfico aplicado a aglomerações acima de dez milhões de habitantes, enquanto megalópole corresponde a um extenso conjunto de metrópoles conurbadas. Contudo, a competência para criar regiões metropolitanas hoje não é da União. De acordo com o art. 25, § 3º, da Constituição Federal de 1988, cabe aos Estados instituir regiões metropolitanas mediante lei complementar estadual, diferindo do modelo federal adotado originalmente pela Lei Complementar nº 14/1973.",
-  "pegadinha": "Confunde a criação histórica das primeiras regiões metropolitanas por lei complementar federal em 1973 com a competência estadual vigente na Constituição de 1988.",
-  "conhecimento": "Pelo art. 25, § 3º, da CF/88, regiões metropolitanas são instituídas por lei complementar estadual, e não federal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-11",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Dinâmicas socioespaciais urbanas",
-  "subassunto": "Vazio urbano, gentrificação e segregação urbana",
-  "dificuldade": 5,
-  "raciocinio": "Relacionar vazios urbanos à especulação imobiliária e reconhecer que a gentrificação expulsa moradores antigos e reforça a segregação.",
-  "enunciado": "Enquanto os vazios urbanos associam-se à especulação imobiliária por meio de áreas de uso esporádico, a gentrificação promove o enobrecimento de zonas populares sem necessariamente elevar o padrão de vida dos antigos moradores, reforçando a segregação urbana.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Vazios urbanos são terrenos ou áreas mantidos com uso eventual à espera de valorização, caracterizando a especulação imobiliária. Já a gentrificação revitaliza e encarece áreas antes populares, atraindo grupos de renda mais alta ou estabelecimentos comerciais. Como a população de baixa renda não consegue arcar com o novo custo de vida, acaba deslocada para regiões ainda mais periféricas, aprofundando a segregação urbana.",
-  "pegadinha": "Induz a pensar que o enobrecimento urbano da gentrificação melhora a qualidade de vida dos moradores originais do bairro.",
-  "conhecimento": "Vazios urbanos refletem especulação imobiliária, e a gentrificação substitui moradores de baixa renda, acentuando a segregação urbana.",
   "origem": "inedita"
  }
 ];
