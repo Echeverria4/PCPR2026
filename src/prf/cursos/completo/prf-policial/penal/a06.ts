@@ -231,7 +231,7 @@ export const AULA: AulaEscrita = {
       },
       {
         termo: "Aumentos e ação penal (arts. 154-A e 154-B)",
-        faz: "Aumenta de 1/6 a 1/3 se há prejuízo econômico, e de 1/3 até a metade contra Presidente da República, governadores, prefeitos, presidentes do STF, da Câmara, do Senado, de assembleias e câmaras, ou dirigentes máximos da Administração. A ação depende de representação, salvo se o crime for contra a Administração Pública direta ou indireta ou contra concessionárias de serviços públicos.",
+        faz: "Aumenta de 1/3 a 2/3 se há prejuízo econômico, e de 1/3 até a metade contra Presidente da República, governadores, prefeitos, presidentes do STF, da Câmara, do Senado, de assembleias e câmaras, ou dirigentes máximos da Administração. A ação depende de representação, salvo se o crime for contra a Administração Pública direta ou indireta ou contra concessionárias de serviços públicos.",
       },
       {
         parte: "11. Facção e milícia (Lei 15.358/2026)",
