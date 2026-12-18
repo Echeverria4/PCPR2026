@@ -3,6 +3,1186 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-geral-x04-1-06",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Crime progressivo e progressão criminosa",
+  "dificuldade": 5,
+  "raciocinio": "Veja quando nasceu a vontade de matar: desde o início, crime progressivo; durante a execução, progressão criminosa.",
+  "enunciado": "Configura crime progressivo a situação em que o agente, pretendendo de início apenas ferir a vítima, muda de intenção durante a agressão e passa a querer matá-la, respondendo, ao final, somente pelo homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse caso é de progressão criminosa: o dolo muda no curso da execução, e o crime mais grave absorve o anterior. No crime progressivo, o agente quer o resultado mais grave desde o começo e, para chegar a ele, passa necessariamente por um crime menor, como as lesões até a morte. Nos dois casos, responde só pelo crime mais grave.",
+  "pegadinha": "A consequência, responder só pelo homicídio, está correta; o erro está no nome do instituto.",
+  "conhecimento": "Crime progressivo: dolo único desde o início. Progressão criminosa: o dolo muda no meio do caminho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-07",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Especialidade e pena mais branda",
+  "dificuldade": 5,
+  "raciocinio": "Compare os elementos dos tipos: o que tem tudo do outro e mais um detalhe prevalece, seja qual for a pena.",
+  "enunciado": "A norma especial prevalece sobre a geral mesmo quando comina pena mais branda, pois a especialidade decorre da comparação abstrata dos elementos dos tipos, e não da gravidade das sanções previstas em cada um.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na especialidade, a norma especial tem todos os elementos da geral e mais algum elemento especializante. Essa relação se vê em abstrato, só lendo os dois tipos, antes de qualquer caso concreto, e não depende de qual pena é maior. Por isso o tipo especial se aplica ainda que puna com menos rigor.",
+  "pegadinha": "A intuição de que deve valer sempre a norma mais severa é justamente o que o item derruba.",
+  "conhecimento": "Especialidade: comparação abstrata dos tipos; a pena maior ou menor não importa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-08",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Subsidiariedade expressa e tácita",
+  "dificuldade": 5,
+  "raciocinio": "Se o tipo menor está contido no maior como meio ou elemento, há subsidiariedade, com ou sem ressalva escrita.",
+  "enunciado": "A subsidiariedade só pode ser reconhecida quando o tipo penal menos grave contém cláusula expressa de reserva, como a ressalva de que o fato não constitua crime mais grave, inexistindo subsidiariedade tácita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A subsidiariedade pode ser expressa, quando a própria lei faz a ressalva, ou tácita, quando o tipo menos grave funciona como elemento ou meio de execução de outro mais grave, sem previsão escrita. Por exemplo, o constrangimento ilegal fica afastado quando a violência ou a ameaça serve ao roubo.",
+  "pegadinha": "A cláusula expressa é o exemplo mais lembrado, e o item a transforma em requisito.",
+  "conhecimento": "Subsidiariedade expressa: ressalva na lei. Tácita: o tipo menor cabe dentro do maior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-09",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Pós-fato impunível",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o fato posterior criou nova lesão a outro bem ou a outra vítima; se não criou, é absorvido.",
+  "enunciado": "Quem furta um aparelho e, dias depois, o destrói para não deixar vestígios responde apenas pelo furto, sendo a destruição pós-fato impunível, já que não atinge bem jurídico de vítima diversa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A destruição da coisa já subtraída é desdobramento do furto: atinge o mesmo patrimônio da mesma vítima, que já tinha sido lesado. Por isso o dano posterior é absorvido pela consunção, na forma de pós-fato impunível. Se o fato posterior atingisse outra vítima ou outro bem jurídico, haveria novo crime.",
+  "pegadinha": "A destruição é, isoladamente, um crime de dano, o que leva a pensar em dois crimes.",
+  "conhecimento": "Fato posterior contra o mesmo bem e a mesma vítima: pós-fato impunível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-10",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Consunção e crime-fim de pena menor",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o falso perdeu toda a utilidade depois do crime-fim; se perdeu, é absorvido.",
+  "enunciado": "Segundo o STJ, o uso de documento falso que se exaure no descaminho, sem outra potencialidade lesiva, é absorvido por este, ainda que o crime-fim tenha pena menor que a cominada ao crime-meio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em tese fixada em recurso repetitivo, o STJ aplicou a consunção ao falso usado apenas para iludir o pagamento do tributo no descaminho, mesmo sendo menor a pena do descaminho. O que importa é que o falso se esgote no crime-fim. A mesma lógica vale para o falso que se exaure no estelionato (Súmula 17 do STJ).",
+  "pegadinha": "A ideia de que o crime mais grave não pode ser absorvido pelo mais leve parece intuitiva, mas não é a regra.",
+  "conhecimento": "A consunção olha a relação de meio e fim, e não qual pena é maior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-11",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Alternatividade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se é o mesmo objeto e o mesmo contexto; se for, há um só crime.",
+  "enunciado": "Quem adquire um veículo sabendo ser produto de crime e, em seguida, o transporta e o oculta em galpão responde por três receptações em concurso material, porque cada verbo do tipo constitui crime autônomo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A receptação é tipo misto alternativo, de ação múltipla ou conteúdo variado: adquirir, receber, transportar, conduzir ou ocultar a mesma coisa, no mesmo contexto, configura crime único. É o princípio da alternatividade. Os vários verbos podem pesar na pena-base, mas não multiplicam o crime.",
+  "pegadinha": "Contar um crime por verbo parece rigoroso, mas ignora a alternatividade.",
+  "conhecimento": "Vários verbos do mesmo tipo, mesmo objeto e mesmo contexto: crime único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-12",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo, culpa e crime preterdoloso",
+  "subassunto": "Culpa imprópria",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o agente queria o resultado; se queria, mas por erro evitável, é culpa imprópria.",
+  "enunciado": "Quem, por erro evitável, supõe estar sendo atacado e atira para matar o suposto agressor responde por crime culposo, se previsto, e admite-se tentativa nessa culpa imprópria, já que o resultado foi querido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na culpa imprópria, por extensão ou assimilação, o agente quer o resultado, mas age por erro evitável sobre uma situação que, se existisse, tornaria a ação legítima. A lei manda puni-lo a título de culpa. Como há vontade dirigida ao resultado, admite-se tentativa, exceção à regra de que crime culposo não a admite.",
+  "pegadinha": "A regra geral é que crime culposo não admite tentativa; esta é a exceção.",
+  "conhecimento": "Culpa imprópria: resultado querido, punição a título de culpa e tentativa possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-13",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo, culpa e crime preterdoloso",
+  "subassunto": "Dolo alternativo",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual era o resultado mais grave aceito; é por ele que o agente responde, consumado ou tentado.",
+  "enunciado": "Quem dispara contra a vítima aceitando, indiferentemente, feri-la ou matá-la, e apenas a fere, responde por lesão corporal consumada, pois, no dolo alternativo, prevalece o resultado efetivamente produzido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No dolo alternativo, a vontade se dirige a um ou outro resultado com a mesma intensidade. A doutrina majoritária entende que o agente responde pelo resultado mais grave que aceitou: se apenas feriu, responde por tentativa de homicídio, já que também quis matar.",
+  "pegadinha": "Parece justo punir só o que aconteceu, mas a vontade de matar também existia.",
+  "conhecimento": "Dolo alternativo: responde pelo resultado mais grave querido, ainda que tentado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-14",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo, culpa e crime preterdoloso",
+  "subassunto": "Preterdolo e tentativa",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o resultado mais grave era querido; se não era, não há como tentá-lo.",
+  "enunciado": "Por ser culposo o resultado agravador, o crime preterdoloso não admite tentativa: se a vítima da agressão dolosa sobrevive, o agressor responde pela lesão corporal, e não por tentativa de lesão seguida de morte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No preterdolo há dolo na conduta anterior e culpa no resultado mais grave. Como não se tenta o que não se quer, não existe tentativa do resultado culposo. Se a morte não ocorre, sobra apenas o crime doloso antecedente, a lesão corporal, com a gravidade que tiver causado.",
+  "pegadinha": "A expressão tentativa de lesão seguida de morte soa técnica, mas descreve algo que não existe.",
+  "conhecimento": "Preterdolo: dolo antes, culpa depois; não admite tentativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-15",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Dolo, culpa e crime preterdoloso",
+  "subassunto": "Dolo genérico e específico",
+  "dificuldade": 5,
+  "raciocinio": "Procure no tipo uma finalidade além do verbo; se ela falta no caso, não há crime.",
+  "enunciado": "Quem subtrai veículo alheio só para dar uma volta e o devolve intacto, logo depois, no mesmo local, pratica furto, pois o dolo genérico de subtrair basta à tipicidade, sendo irrelevante a finalidade de ficar com a coisa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O furto exige, além da vontade de subtrair, uma finalidade especial: ter a coisa para si ou para outrem, de forma definitiva. Sem esse elemento subjetivo especial, antes chamado dolo específico, o fato é atípico. É o chamado furto de uso, quando a coisa é devolvida rapidamente, intacta e no mesmo lugar.",
+  "pegadinha": "O item diz que o dolo genérico basta, ignorando o fim especial que o tipo exige.",
+  "conhecimento": "Quando o tipo exige finalidade especial, a vontade de praticar o verbo não basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-16",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Concurso de pessoas",
+  "subassunto": "Autoria mediata",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o executor é culpável; se não é, quem o manipulou é o autor do crime.",
+  "enunciado": "Quem convence pessoa com grave doença mental, incapaz de entender o caráter ilícito do fato, a incendiar a casa de um desafeto é autor mediato do crime, e não partícipe, pois usa o executor como mero instrumento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na autoria mediata, o agente domina o fato usando outra pessoa que age sem culpabilidade, como o inimputável, o coagido de forma irresistível ou quem foi induzido em erro. Não há concurso de pessoas com o executor: o autor mediato responde pelo crime como se o tivesse executado.",
+  "pegadinha": "Como o agente só convence, parece participação por induzimento, mas o executor não tem culpabilidade.",
+  "conhecimento": "Executor sem culpabilidade usado como instrumento: quem o usa é autor mediato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-17",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Concurso de pessoas",
+  "subassunto": "Domínio do fato",
+  "dificuldade": 5,
+  "raciocinio": "Procure a prova do controle efetivo; sem ela, a imputação seria objetiva, o que o Direito Penal proíbe.",
+  "enunciado": "Pela teoria do domínio do fato, o dirigente de uma empresa pode ser punido como autor de crime cometido por subordinados com base apenas na posição hierárquica, dispensando-se a prova de que tenha controlado a conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A teoria do domínio do fato serve para dizer quem é autor, isto é, quem controla se e como o crime acontece. Ela não autoriza responsabilidade penal objetiva. O STJ já decidiu que o simples cargo de direção não basta: é preciso demonstrar que o agente efetivamente comandou, determinou ou controlou a prática do crime.",
+  "pegadinha": "A teoria é associada a chefes e mandantes, e o item usa isso para sugerir punição pelo simples posto.",
+  "conhecimento": "Domínio do fato exige controle real da conduta, nunca apenas o cargo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-18",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Concurso de pessoas",
+  "subassunto": "Participação de menor importância",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o agente executou o verbo do tipo; se executou, é coautor e não tem a redução.",
+  "enunciado": "A redução de pena de um sexto a um terço prevista para a participação de menor importância é restrita ao partícipe, não alcançando o coautor que executou o núcleo do tipo, ainda que sua contribuição tenha sido pequena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Código Penal fala em participação de menor importância. O STJ entende que ela não se aplica ao coautor, porque quem realiza o verbo do tipo ou divide o domínio do fato não tem atuação secundária. A redução fica para o partícipe cuja colaboração foi pouco relevante para o crime.",
+  "pegadinha": "A ideia de contribuição pequena serve tanto para um quanto para o outro, mas a regra vale só para o partícipe.",
+  "conhecimento": "Menor importância: só para o partícipe; o coautor não tem essa redução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-19",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tentativa, desistência e crime impossível",
+  "subassunto": "Flagrante esperado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a ideia do crime partiu dos autores; se partiu e a polícia só esperou, há tentativa.",
+  "enunciado": "Avisados de que um grupo roubaria um caminhão de cargas, policiais ficaram de tocaia sem incentivar ninguém e prenderam os autores no início da execução; segundo súmula do STF, há crime impossível, por ser inviável a consumação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A súmula do STF trata do flagrante preparado: a polícia provoca o crime e, ao mesmo tempo, torna impossível a consumação. No caso, a polícia só aguardou, sem induzir ninguém: é flagrante esperado, válido, e os presos respondem por tentativa de roubo.",
+  "pegadinha": "Nos dois casos a consumação foi barrada pela polícia; o que muda é quem provocou o crime.",
+  "conhecimento": "Polícia que induz e impede a consumação: crime impossível. Polícia que só aguarda: flagrante válido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-20",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Tentativa, desistência e crime impossível",
+  "subassunto": "Impropriedade relativa do objeto",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se havia algo a ser subtraído naquela situação; se havia, a impropriedade é relativa.",
+  "enunciado": "O batedor de carteiras que enfia a mão no bolso vazio da vítima, quando o dinheiro estava em outro bolso, responde por tentativa de furto, pois a impropriedade do objeto é apenas relativa, e não absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime impossível exige meio absolutamente ineficaz ou objeto absolutamente impróprio. Se a vítima tinha dinheiro consigo, o objeto existia e podia ser atingido; a frustração foi acidental. Pela teoria objetiva temperada, a impropriedade relativa leva à tentativa punível. Seria crime impossível se a vítima não levasse nada.",
+  "pegadinha": "O bolso estava vazio, e isso induz a pensar em objeto impróprio.",
+  "conhecimento": "Objeto ausente por completo: crime impossível. Objeto presente, mas não alcançado: tentativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Não autoincriminação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o ato exige conduta ativa do investigado.",
+  "enunciado": "O investigado pode recusar-se a participar da reprodução simulada dos fatos, sem que a recusa configure crime de desobediência ou possa ser interpretada em seu desfavor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O princípio da não autoincriminação garante que ninguém é obrigado a produzir prova contra si mesmo. Ele alcança comportamentos ativos, como participar da reconstituição do crime, soprar o etilômetro ou fornecer material gráfico. A recusa é exercício de direito e não gera desobediência nem presunção de culpa.",
+  "pegadinha": "Achar que a reconstituição ordenada pela autoridade é de cumprimento obrigatório.",
+  "conhecimento": "Ninguém é obrigado a colaborar ativamente com a prova contra si.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-02",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Execução provisória da pena",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o marco atual: trânsito em julgado, salvo a exceção do júri.",
+  "enunciado": "Segundo o STF, a presunção de inocência não impede a execução da pena depois que a condenação é confirmada por tribunal de segundo grau, ainda que estejam pendentes recursos especial e extraordinário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No julgamento das ações declaratórias sobre o art. 283 do CPP, em 2019, o STF decidiu que a pena só pode ser executada após o trânsito em julgado da condenação. Antes disso, a prisão só cabe como medida cautelar, com fundamento concreto. A confirmação em segundo grau, por si só, não autoriza a execução.",
+  "pegadinha": "A posição antiga do STF, de 2016, ainda aparece em muitos materiais.",
+  "conhecimento": "Presunção de inocência: em regra, pena só se executa após o trânsito em julgado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-03",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Soberania do júri",
+  "dificuldade": 5,
+  "raciocinio": "Separe a regra geral da exceção ligada à soberania dos veredictos.",
+  "enunciado": "Embora a presunção de inocência impeça, em regra, a execução da pena antes do trânsito em julgado, o STF admite a execução imediata da condenação imposta pelo tribunal do júri, qualquer que seja a pena aplicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em 2024, o STF fixou que a soberania dos veredictos autoriza a execução imediata da condenação pelo conselho de sentença, independentemente do total da pena. O tribunal afastou o limite de 15 anos previsto no CPP. É a exceção à regra geral de que a pena só se executa após o trânsito em julgado.",
+  "pegadinha": "O limite de 15 anos do texto do CPP faz supor que penas menores não se executam.",
+  "conhecimento": "Júri: execução imediata da condenação, sem limite mínimo de pena (STF, 2024).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-04",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Prova derivada da ilícita",
+  "dificuldade": 5,
+  "raciocinio": "Procure no item a exceção que a lei prevê.",
+  "enunciado": "As provas derivadas das ilícitas são sempre inadmissíveis no processo penal, ainda que pudessem ser obtidas por uma fonte independente, em razão da teoria dos frutos da árvore envenenada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 157, § 1º, do CPP declara inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras ou quando as derivadas puderem ser obtidas por fonte independente das primeiras. A regra dos frutos da árvore envenenada admite essas exceções.",
+  "pegadinha": "A palavra sempre transforma regra com exceções em regra absoluta.",
+  "conhecimento": "Prova derivada da ilícita: inadmissível, salvo sem nexo causal ou com fonte independente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-05",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Duplo grau de jurisdição",
+  "dificuldade": 5,
+  "raciocinio": "Lembre onde o direito de recorrer aparece de forma expressa.",
+  "enunciado": "O duplo grau de jurisdição não está previsto de forma expressa na Constituição, decorre da Convenção Americana de Direitos Humanos e admite exceções, como nas ações penais originárias da Suprema Corte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição organiza tribunais e recursos, mas não traz o duplo grau como garantia expressa. O direito de recorrer da sentença a juiz ou tribunal superior está na Convenção Americana de Direitos Humanos. Não é absoluto: nos processos de competência originária do STF não há instância revisora acima.",
+  "pegadinha": "A importância do princípio faz supor que está escrito na Constituição.",
+  "conhecimento": "Duplo grau: implícito na Constituição, expresso na Convenção Americana, com exceções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-06",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Favor rei e revisão criminal",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte a quem a revisão criminal pode beneficiar.",
+  "enunciado": "O princípio do favor rei explica por que a revisão criminal pode ser ajuizada tanto em favor do condenado quanto contra o réu absolvido, desde que surjam provas novas após o trânsito em julgado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O favor rei orienta a interpretação em favor do acusado quando há dúvida ou conflito de normas. Uma de suas expressões é a revisão criminal, que só existe em favor do condenado (pro reo). Não há revisão criminal contra o réu absolvido, ainda que surjam provas novas depois do trânsito em julgado.",
+  "pegadinha": "A ideia de provas novas faz parecer que a revisão serve aos dois lados.",
+  "conhecimento": "Revisão criminal: só em favor do condenado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-07",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Acesso do defensor aos autos",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a prova já foi documentada.",
+  "enunciado": "Pela Súmula Vinculante 14, o defensor tem acesso amplo a todas as diligências do inquérito, inclusive às interceptações telefônicas ainda em andamento, em respeito à ampla defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 14 garante ao defensor acesso amplo aos elementos de prova já documentados em procedimento investigatório, que digam respeito ao exercício do direito de defesa. Diligências em curso, como uma interceptação ainda em execução, ficam fora do acesso até serem documentadas, para não frustrar a investigação.",
+  "pegadinha": "A expressão acesso amplo esconde o limite das diligências em curso.",
+  "conhecimento": "Súmula Vinculante 14: acesso ao que já está documentado nos autos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Iniciativa probatória do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Separe a iniciativa supletiva da substituição da acusação.",
+  "enunciado": "Mesmo com a estrutura acusatória reforçada em 2019, o juiz pode, de forma pontual, determinar diligências antes da sentença para esclarecer dúvida sobre ponto relevante, segundo o STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 156, II, do CPP permite ao juiz determinar, no curso da instrução ou antes da sentença, diligências para dirimir dúvida sobre ponto relevante. Ao julgar a reforma de 2019, o STF manteve essa possibilidade de forma pontual e suplementar, vedando apenas que o juiz substitua a atuação probatória da acusação.",
+  "pegadinha": "Supor que o sistema acusatório proíbe qualquer iniciativa do juiz.",
+  "conhecimento": "Juiz pode produzir prova de forma suplementar e pontual; não pode substituir a acusação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-09",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Princípios do processo penal",
+  "subassunto": "Autodefesa e falsa identidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe o direito de calar do ato de mentir sobre a própria identidade.",
+  "enunciado": "O princípio da não autoincriminação autoriza o preso a atribuir-se identidade falsa perante a autoridade policial para ocultar mandado de prisão em aberto, sem cometer crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 522 do STJ afirma que a conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa. A não autoincriminação protege o silêncio e a recusa em colaborar, mas não autoriza condutas ativas que enganem a autoridade.",
+  "pegadinha": "O direito de não produzir prova contra si parece cobrir qualquer conduta defensiva.",
+  "conhecimento": "Falsa identidade perante a polícia é crime, mesmo em autodefesa (Súmula 522 do STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Início do prazo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o marco do processo penal: a data da intimação.",
+  "enunciado": "Intimado o réu por carta precatória, o prazo para recorrer começa a correr a partir da data da intimação, e não da juntada aos autos da carta precatória cumprida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 710 do STF estabelece que, no processo penal, os prazos contam-se da data da intimação, e não da juntada aos autos do mandado ou da carta precatória ou de ordem. É diferença marcante em relação ao processo civil, em que a juntada costuma ser o marco inicial.",
+  "pegadinha": "A regra do processo civil, que conta da juntada, confunde o candidato.",
+  "conhecimento": "Súmula 710 do STF: prazo penal corre da intimação, não da juntada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Prazos do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a decisão mais importante tem o prazo maior.",
+  "enunciado": "Contados do termo de conclusão, o juiz tem 5 dias para proferir decisão definitiva e 10 dias para a interlocutória simples, prazos que podem ser excedidos por igual tempo com motivo justo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 800 do CPP fixa 10 dias para decisão definitiva ou interlocutória mista, 5 dias para interlocutória simples e 1 dia para despacho de expediente, contados do termo de conclusão. Com motivo justo, os prazos podem ser excedidos por igual tempo. O item inverteu os prazos.",
+  "pegadinha": "A parte correta sobre a prorrogação dá credibilidade aos números trocados.",
+  "conhecimento": "Juiz: 10 dias (definitiva ou mista), 5 (interlocutória simples), 1 (expediente).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Prazos impróprios",
+  "dificuldade": 5,
+  "raciocinio": "Separe a validade do ato da responsabilidade pelo atraso.",
+  "enunciado": "A sentença proferida pelo juiz depois de esgotado o prazo legal é válida, pois os prazos fixados para o magistrado são impróprios e não geram preclusão, sem prejuízo de sanção funcional pelo atraso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os prazos do juiz são impróprios: o descumprimento não impede a prática do ato nem o torna nulo. O atraso injustificado pode gerar consequências administrativas, como a perda de dias de vencimento prevista no art. 801 do CPP, mas a decisão tardia produz todos os efeitos.",
+  "pegadinha": "Pensar que o prazo vencido torna nula a decisão.",
+  "conhecimento": "Prazo do juiz é impróprio: o ato atrasado vale, mas pode haver sanção funcional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-13",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Rejeição da denúncia",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o juiz decidiu sobre culpa ou só sobre a admissibilidade.",
+  "enunciado": "A decisão que rejeita a denúncia por falta de justa causa é definitiva em sentido estrito, por julgar o mérito da acusação, e deve ser impugnada por apelação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A rejeição da denúncia é decisão interlocutória mista terminativa: encerra o processo sem julgar o mérito. O recurso cabível é o recurso em sentido estrito, previsto no art. 581, I, do CPP. A apelação residual do art. 593, II, só se usa quando a decisão não está no rol do art. 581.",
+  "pegadinha": "O fim do processo faz parecer que houve julgamento de mérito.",
+  "conhecimento": "Rejeição da denúncia: interlocutória mista terminativa, atacada por recurso em sentido estrito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-14",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Extinção da punibilidade",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a pretensão punitiva é o mérito, e ela é resolvida aqui.",
+  "enunciado": "A decisão que declara extinta a punibilidade pela prescrição é definitiva em sentido estrito, pois encerra a relação processual com julgamento do mérito, sem condenar nem absolver o acusado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As decisões definitivas em sentido estrito, ou terminativas de mérito, encerram o processo ou o procedimento com julgamento de mérito, mas sem condenar nem absolver. Exemplos: a que declara extinta a punibilidade, a que resolve a restituição de coisa apreendida e a que levanta o sequestro de bens.",
+  "pegadinha": "A ausência de condenação ou absolvição sugere decisão sem mérito.",
+  "conhecimento": "Extinção da punibilidade: decisão definitiva em sentido estrito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-15",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Atos em domingos e feriados",
+  "dificuldade": 5,
+  "raciocinio": "Separe atos comuns de sessões de julgamento.",
+  "enunciado": "Os atos processuais, como a citação e a intimação, não podem ser praticados em domingos e feriados, mas a sessão de julgamento iniciada em dia útil prossegue mesmo com a chegada do feriado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 797 do CPP permite a prática dos atos processuais em período de férias, domingos e feriados. A exceção são as sessões de julgamento, que não são marcadas para esses dias; se iniciadas em dia útil, não se interrompem pela superveniência de feriado ou domingo. Só a segunda parte do item está correta.",
+  "pegadinha": "A parte certa sobre o julgamento iniciado dá aparência de verdade ao todo.",
+  "conhecimento": "Atos podem ocorrer em domingos e feriados; só sessões de julgamento não são marcadas neles.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-16",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Ato inexistente",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o autor do ato tinha jurisdição.",
+  "enunciado": "A sentença assinada por juiz já aposentado é considerada ato inexistente, defeito mais grave que a nulidade absoluta, e não se convalida nem mesmo com o trânsito em julgado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na escala dos defeitos, a inexistência é o mais grave: falta ao ato um elemento essencial, como a jurisdição de quem o pratica. O juiz aposentado não tem mais jurisdição. O ato inexistente não chega a produzir efeitos jurídicos e não se convalida, ao contrário de certas nulidades relativas.",
+  "pegadinha": "Tratar o caso como simples nulidade, que poderia ser sanada.",
+  "conhecimento": "Sentença de quem não tem jurisdição: ato inexistente, que não se convalida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-17",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Acordo de não persecução penal e juizado",
+  "subassunto": "Violência doméstica sem violência física",
+  "dificuldade": 5,
+  "raciocinio": "Veja o contexto do crime, além do meio empregado.",
+  "enunciado": "Cabe acordo de não persecução penal no crime de dano praticado contra a ex-companheira, no contexto de violência doméstica, sem violência à pessoa, pois a vedação legal alcança apenas crimes violentos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 28-A, § 2º, IV, do CPP veda o acordo nos crimes praticados no âmbito de violência doméstica ou familiar, ou contra a mulher por razões da condição do sexo feminino. A vedação é autônoma: vale ainda que o crime não tenha violência ou grave ameaça à pessoa.",
+  "pegadinha": "A exigência geral de crime sem violência parece ser a única barreira.",
+  "conhecimento": "Violência doméstica ou crime contra a mulher por razões de gênero: sem acordo de não persecução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-18",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Acordo de não persecução penal e juizado",
+  "subassunto": "Tentativa e pena mínima",
+  "dificuldade": 5,
+  "raciocinio": "Faça a conta com a redução máxima da tentativa.",
+  "enunciado": "Para aferir a pena mínima no acordo de não persecução penal, a tentativa é considerada com a redução máxima de dois terços, de modo que crime com pena mínima de 6 anos, se tentado, pode em tese admitir o acordo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na apuração da pena mínima inferior a 4 anos, consideram-se as causas de aumento e de diminuição aplicáveis ao caso. As de diminuição entram pela fração que mais reduz a pena, e as de aumento, pela que menos aumenta. Com a tentativa, 6 anos reduzidos de dois terços resultam em 2 anos.",
+  "pegadinha": "A pena mínima abstrata de 6 anos parece impedir o acordo.",
+  "conhecimento": "Diminuição pela fração máxima, aumento pela mínima, no cálculo da pena mínima do acordo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-19",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Acordo de não persecução penal e juizado",
+  "subassunto": "Descumprimento do acordo",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o acordo não é pena; descumprido, volta a acusação.",
+  "enunciado": "Descumprido o acordo de não persecução penal, o Ministério Público comunica o juízo para a rescisão e o posterior oferecimento de denúncia, e o descumprimento pode justificar a recusa da suspensão condicional do processo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28-A, § 10, prevê que, descumprida qualquer condição, o MP comunica o juízo para rescindir o acordo e depois oferecer denúncia. O § 11 permite que o descumprimento seja usado como justificativa para o eventual não oferecimento da suspensão condicional do processo.",
+  "pegadinha": "Imaginar que o juiz converte o acordo descumprido em pena.",
+  "conhecimento": "Descumpriu: rescisão, denúncia e possível recusa da suspensão condicional do processo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-20",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Acordo de não persecução penal e juizado",
+  "subassunto": "Prestação de serviço no acordo",
+  "dificuldade": 5,
+  "raciocinio": "Grave a fração própria do acordo: um a dois terços.",
+  "enunciado": "No acordo de não persecução penal, a prestação de serviço à comunidade é fixada pelo tempo correspondente à pena mínima do crime, diminuída de um sexto a um terço, em local indicado pelo juízo da execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 28-A, III, prevê prestação de serviço à comunidade por período correspondente à pena mínima cominada, diminuída de um a dois terços, em local indicado pelo juízo da execução. A fração do item está errada, embora o restante corresponda à lei.",
+  "pegadinha": "A fração de 1/6 a 1/3 lembra outras causas de diminuição do Código Penal.",
+  "conhecimento": "Serviço comunitário no acordo: pena mínima reduzida de 1/3 a 2/3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-21",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Acordo de não persecução penal e juizado",
+  "subassunto": "Termo circunstanciado e flagrante",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o autor assumiu o compromisso.",
+  "enunciado": "Ao autor de infração de menor potencial ofensivo que, após o termo circunstanciado, assume o compromisso de comparecer ao juizado não se impõe prisão em flagrante nem se exige fiança, o que muda se ele recusar o compromisso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 69, parágrafo único, da Lei 9.099/1995 dispensa a prisão em flagrante e a fiança quando o autor do fato é encaminhado ao juizado ou assume o compromisso de lá comparecer. Se ele se recusa a assumir esse compromisso, a autoridade pode lavrar o auto de prisão em flagrante.",
+  "pegadinha": "Achar que a infração de menor potencial ofensivo nunca admite flagrante.",
+  "conhecimento": "Compromisso de comparecer ao juizado: sem auto de prisão e sem fiança. Recusa: flagrante possível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-22",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Acordo de não persecução penal e juizado",
+  "subassunto": "Transação descumprida",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a transação não é condenação.",
+  "enunciado": "Descumprida a pena restritiva de direitos fixada em transação penal homologada, o juiz a converte em pena privativa de liberdade, já que a homologação faz coisa julgada material.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 35 dispõe que a homologação da transação penal não faz coisa julgada material. Descumpridas suas cláusulas, retoma-se a situação anterior: o MP pode oferecer denúncia ou requisitar inquérito. Não há conversão em pena privativa de liberdade, que exigiria processo e condenação.",
+  "pegadinha": "A palavra homologação faz pensar em decisão definitiva.",
+  "conhecimento": "Transação descumprida: volta a situação anterior (Súmula Vinculante 35).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-23",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada",
+  "subassunto": "Juízo incompetente",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quando a vítima exerceu o direito.",
+  "enunciado": "A queixa oferecida dentro do prazo de seis meses, ainda que perante juízo incompetente, impede a decadência, mesmo que a remessa ao juízo competente ocorra depois do fim do prazo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O prazo decadencial se cumpre com o exercício tempestivo do direito de queixa. Para a jurisprudência, o ajuizamento no prazo, mesmo em juízo incompetente, demonstra a vontade de processar e afasta a decadência. A posterior remessa dos autos ao juízo competente não prejudica o querelante.",
+  "pegadinha": "A ideia de que só a queixa no juízo certo interrompe o prazo.",
+  "conhecimento": "Queixa no prazo, mesmo em juízo incompetente: sem decadência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-24",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada",
+  "subassunto": "Silêncio sobre o perdão",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o efeito do silêncio no art. 58.",
+  "enunciado": "Concedido o perdão nos autos, o querelado é intimado para dizer, em três dias, se o aceita, e o seu silêncio importa recusa, de modo que a ação penal privada prossegue.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O perdão é ato bilateral: só extingue a punibilidade se for aceito. Pelo art. 58 do CPP, o querelado é intimado para dizer, em três dias, se o aceita, com a ciência de que o silêncio importará aceitação. O item inverteu o efeito do silêncio.",
+  "pegadinha": "A bilateralidade do perdão faz supor que só a aceitação expressa vale.",
+  "conhecimento": "Perdão: 3 dias para responder; o silêncio vale como aceitação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-1-25",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Ação penal privada",
+  "subassunto": "Pedido de condenação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a disponibilidade é traço da ação privada.",
+  "enunciado": "Assim como o juiz pode condenar na ação penal pública mesmo com o pedido de absolvição do Ministério Público, na ação privada exclusiva a falta de pedido de condenação nas alegações finais não impede a condenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na ação pública, o art. 385 do CPP permite ao juiz condenar ainda que o MP peça absolvição. Na ação privada exclusiva, a regra é outra: deixar de formular pedido de condenação nas alegações finais gera perempção (art. 60, III), com extinção da punibilidade.",
+  "pegadinha": "A comparação com a ação pública, correta na primeira parte, induz ao erro.",
+  "conhecimento": "Ação privada: sem pedido de condenação nas alegações finais, há perempção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Frase nominal e período",
+  "dificuldade": 5,
+  "raciocinio": "Separe os avisos e procure verbos em cada um.",
+  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
+  "pegadinha": "Um nome de ação pode parecer verbo.",
+  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Limites da oração",
+  "dificuldade": 5,
+  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
+  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
+  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
+  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Ordem indireta com complemento antecipado",
+  "dificuldade": 5,
+  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
+  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
+  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
+  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Locução verbal e infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
+  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
+  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
+  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período simples e termos em série",
+  "dificuldade": 5,
+  "raciocinio": "Examine o que cada ocorrência de “e” une.",
+  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
+  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
+  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período composto por coordenação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
+  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
+  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
+  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período misto com oração intercalada",
+  "dificuldade": 5,
+  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
+  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
+  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
+  "conhecimento": "O período misto reúne subordinação e coordenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Ordem direta e sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
+  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
+  "pegadinha": "Há duas diferenças em relação à ordem direta.",
+  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Subordinação em sequência",
+  "dificuldade": 5,
+  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
+  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
+  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
+  "conhecimento": "A classificação como misto exige que também haja coordenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Oração com particípio",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
+  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
+  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
+  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Frase verbal com oração no lugar de um nome",
+  "dificuldade": 5,
+  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
+  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
+  "pegadinha": "A atividade descrita no começo parece um simples nome.",
+  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Valor adversativo de “e”",
+  "dificuldade": 5,
+  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
+  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
+  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
+  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Coordenação assindética e sindética",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
+  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
+  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
+  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Explicação de uma hipótese",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
+  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
+  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
+  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-15",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Alternância entre orações",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
+  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
+  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
+  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-16",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Conclusão e explicação com “pois”",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
+  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
+  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
+  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-17",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Independência sintática e retomada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
+  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
+  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
+  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-18",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Causa de um acontecimento",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
+  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
+  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
+  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-19",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Adição de fatos negativos",
+  "dificuldade": 5,
+  "raciocinio": "Teste o sentido de “e também não” no lugar de “nem”.",
+  "enunciado": "“Não houve alteração no trajeto nem aumentou o tempo de viagem.” A oração cujo verbo é “aumentou” classifica-se como coordenada sindética aditiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Identifique “houve” e “aumentou”. O que se acrescenta à informação sobre o trajeto? O tempo de viagem também não aumentou. “Nem” liga as orações e soma duas negativas, o que caracteriza a adição.",
+  "pegadinha": "A presença de duas negativas pode sugerir exclusão entre possibilidades.",
+  "conhecimento": "A conjunção “nem” pode somar uma negação a outra.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-20",
   "materia": "pt",
   "aula": "pt-08",
@@ -4675,1128 +5855,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "O medidor deve passar por verificação ao menos a cada doze meses. Com quatorze meses, o equipamento está irregular. Informar a data no auto é outra exigência, que não corrige o atraso.",
   "pegadinha": "São duas exigências somadas: verificação em dia e data informada.",
   "conhecimento": "O medidor de velocidade deve ser verificado no mínimo a cada doze meses, e a data da última verificação consta do auto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "medidor portátil em rodovia",
-  "dificuldade": 5,
-  "enunciado": "Em trecho rural de rodovia, sem características urbanas e com máxima de 70 km/h, admite-se o medidor portátil, uma vez que o limite mínimo de 60 km/h para o uso desse equipamento alcança todas as vias rurais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nas vias rurais, a norma separa rodovia e estrada. Em rodovia, o portátil só pode ser usado se a máxima for de 80 km/h ou mais. O patamar de 60 km/h vale para estrada e para vias urbanas ou rurais com características urbanas.",
-  "pegadinha": "O número 60 existe na norma, mas não para rodovia rural comum.",
-  "conhecimento": "Medidor portátil: rodovia a partir de 80 km/h; estrada e via urbana a partir de 60 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "controlador × redutor",
-  "dificuldade": 5,
-  "enunciado": "O medidor fixo do tipo redutor deve ter display e apoiar-se em estudo técnico anual, ao passo que o controlador, voltado ao limite máximo da via ou de ponto específico, sujeita-se a levantamento técnico bienal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O redutor fiscaliza uma redução pontual de velocidade em trecho crítico, por isso mostra a velocidade em painel e exige estudo todo ano. O controlador fiscaliza o limite da via, e seu levantamento técnico é feito a cada dois anos.",
-  "pegadinha": "As bancas costumam trocar os prazos de um pelo outro.",
-  "conhecimento": "Redutor: display obrigatório e estudo anual. Controlador: levantamento bienal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-07",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "placa móvel",
-  "dificuldade": 5,
-  "enunciado": "Durante obra temporária em rodovia, a autoridade pode autuar o excesso de velocidade com base em placa de velocidade máxima instalada em suporte móvel, se ela estiver posicionada antes do medidor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para fiscalizar excesso de velocidade, é vedado usar placa de velocidade máxima que não seja fixa. A posição antes do medidor não resolve o problema, porque a proibição é do suporte móvel.",
-  "pegadinha": "O item oferece uma condição razoável para tentar validar o que a norma proíbe.",
-  "conhecimento": "É vedada a fiscalização de velocidade com base em placa R-19 que não seja fixa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-08",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "presença do agente",
-  "dificuldade": 5,
-  "enunciado": "A autuação registrada por medidor fixo independe da presença de agente no local, mas o medidor portátil somente pode ser operado pela autoridade de trânsito ou por seu agente, uniformizados e em ação de fiscalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O fixo trabalha sozinho: a norma dispensa a autoridade e seus agentes no local. O portátil depende de quem o opera, que deve ser a autoridade ou o agente, com uniforme e de forma visível.",
-  "pegadinha": "O termo somente está certo aqui, porque a norma restringe mesmo quem opera o portátil.",
-  "conhecimento": "Fixo dispensa agente no local; portátil exige autoridade ou agente uniformizado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-09",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "velocidade muito baixa",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia com máxima de 110 km/h, com tempo bom e trânsito livre, o condutor que segue a 50 km/h pela faixa da direita comete infração média, por transitar abaixo da metade da velocidade máxima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A regra pune quem anda a menos da metade da máxima e atrapalha o trânsito. A própria lei, porém, ressalva quem está na faixa da direita. Como o condutor estava nela, não há essa infração.",
-  "pegadinha": "A conta está certa, pois 50 é menos que 55; o erro está na faixa usada.",
-  "conhecimento": "Andar abaixo da metade da máxima, atrapalhando o trânsito, é infração média, salvo na faixa da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-10",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "limites sem sinalização",
-  "dificuldade": 5,
-  "raciocinio": "Ache o limite de cada veículo e só depois calcule a porcentagem de excesso.",
-  "enunciado": "Em rodovia de pista simples sem placa que regulamente a velocidade, um automóvel e um ônibus com velocidade considerada de 115 km/h cometem infrações de natureza distinta: média, no primeiro caso, e grave, no segundo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem placa, a máxima na pista simples é de 100 km/h para automóvel e de 90 km/h para ônibus. O automóvel passou 15%, o que é infração média. O ônibus passou cerca de 28%, e o excesso acima de 20% até 50% é infração grave.",
-  "pegadinha": "A mesma velocidade gera infrações diferentes porque o limite de cada veículo é diferente.",
-  "conhecimento": "Pista simples sem placa: 100 km/h para automóvel, caminhonete, camioneta e moto; 90 km/h para os demais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-11",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "local do medidor fixo",
-  "dificuldade": 5,
-  "enunciado": "O medidor fixo pode ser afixado em passarela ou em poste de energia elétrica de modo não ostensivo, se houver placa com a velocidade máxima junto ao equipamento, pois a sinalização supre a falta de visibilidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A norma proíbe afixar o medidor fixo em árvore, marquise, passarela, poste de energia ou outra obra de engenharia de modo escondido ou não ostensivo. A placa junto ao equipamento é obrigatória, mas não autoriza esconder o medidor.",
-  "pegadinha": "Placa e visibilidade são exigências somadas, uma não compensa a outra.",
-  "conhecimento": "Medidor fixo não pode ficar velado, e a placa de velocidade não supre a ostensividade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-12",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "parada em local que proíbe estacionar",
-  "dificuldade": 5,
-  "enunciado": "Em trecho com placa que proíbe estacionar, mas não parar, o taxista encosta, embarca o passageiro que já o aguardava e segue viagem. Não há infração, visto que a imobilização durou apenas o necessário ao embarque.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parada é a imobilização pelo tempo estritamente necessário ao embarque ou desembarque. A placa do local proíbe só o estacionamento. Como o taxista apenas parou, sua conduta é regular.",
-  "pegadinha": "Há outra placa que proíbe parar e estacionar; nela, a resposta mudaria.",
-  "conhecimento": "Onde só o estacionamento é proibido, a parada para embarque ou desembarque é permitida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-13",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "espera ao volante",
-  "dificuldade": 5,
-  "enunciado": "Em local sinalizado com proibição de parar e estacionar, o condutor aguarda um amigo por dez minutos, ao volante e com o motor ligado. Como não deixou o veículo, responde por parada proibida, infração média, sem remoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ficar mais do que o tempo de embarque ou desembarque é estacionar, mesmo com o condutor ao volante. Estacionar onde a placa proíbe parar e estacionar é infração grave, com remoção do veículo.",
-  "pegadinha": "Motor ligado e motorista no banco não transformam estacionamento em parada.",
-  "conhecimento": "O que separa parada de estacionamento é o tempo do embarque, e não a presença do condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-14",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "pista de rolamento de rodovia",
-  "dificuldade": 5,
-  "enunciado": "Na pista de rolamento de rodovia, a imobilização pelo tempo do desembarque é infração grave, punida com multa, ao passo que o estacionamento é infração gravíssima, com previsão de remoção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas condutas são proibidas, com pesos diferentes. Parar na pista da rodovia é grave e gera multa. Estacionar ali é gravíssima, e a lei prevê também a remoção.",
-  "pegadinha": "O local é o mesmo; o que muda a natureza é o tempo de imobilização.",
-  "conhecimento": "Pista de rodovia: parar é grave; estacionar é gravíssima, com remoção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-15",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "contramão e remoção",
-  "dificuldade": 5,
-  "enunciado": "O veículo estacionado na contramão de direção, com o condutor ausente, sujeita-se à multa por infração média e à remoção, medida administrativa prevista para todas as hipóteses de estacionamento irregular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estacionar na contramão é mesmo infração média, mas a lei prevê só a multa. Nas outras hipóteses do mesmo artigo há previsão de remoção. Por isso, é falso dizer que a medida vale para todas.",
-  "pegadinha": "É a única hipótese do artigo do estacionamento sem previsão de remoção.",
-  "conhecimento": "Estacionar na contramão é infração média punida só com multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-16",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "guia rebaixada × fila dupla",
-  "dificuldade": 5,
-  "enunciado": "Estacionar diante de guia rebaixada destinada à entrada de veículos e estacionar em fila dupla são infrações de natureza distinta, média a primeira e grave a segunda, ambas com previsão de remoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Bloquear a guia rebaixada é infração média. Estacionar ao lado de outro veículo, em fila dupla, é grave, porque ocupa a pista. Nos dois casos a lei prevê a remoção.",
-  "pegadinha": "A medida administrativa é igual, e isso leva a pensar que a natureza também seja.",
-  "conhecimento": "Guia rebaixada: média. Fila dupla: grave. Remoção nas duas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-17",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "distância da guia",
-  "dificuldade": 5,
-  "enunciado": "O automóvel estacionado a 80 centímetros da guia da calçada comete infração leve; se a distância for superior a um metro, a infração passa a média, mantida a previsão de remoção nos dois casos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está certa: de 50 centímetros a um metro, a infração é leve. Acima de um metro, porém, ela é grave, e não média. A remoção está prevista nas duas.",
-  "pegadinha": "A lei pula de leve para grave, sem passar por média.",
-  "conhecimento": "Afastado da guia de 50 cm a 1 m: leve. Mais de 1 m: grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-18",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "posição da motocicleta",
-  "dificuldade": 5,
-  "enunciado": "A motocicleta deve ser estacionada em posição perpendicular à guia da calçada e junto a ela, salvo sinalização que determine outra condição, enquanto o automóvel, em regra, fica paralelo ao bordo da pista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O veículo motorizado de duas rodas estaciona de frente ou de ré para a guia, formando um ângulo reto com ela. Os demais ficam paralelos ao bordo da pista. Nos dois casos, a sinalização pode prever posição diferente.",
-  "pegadinha": "Perpendicular é a regra das motos, e não uma exceção que dependa de placa.",
-  "conhecimento": "Duas rodas: perpendicular à guia. Demais veículos: paralelo ao bordo da pista. A sinalização pode mudar a regra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-19",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "abertura da porta",
-  "dificuldade": 5,
-  "enunciado": "O dever de certificar-se de que a abertura da porta não põe em perigo os usuários da via é imposto ao condutor, que responde também pela conduta dos passageiros, dispensados pela lei desse cuidado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei dirige esse dever ao condutor e aos passageiros. Nenhum deles pode abrir a porta, deixá-la aberta ou descer sem antes verificar se há perigo. O passageiro não foi dispensado.",
-  "pegadinha": "O início é verdadeiro; o erro é excluir os passageiros no final.",
-  "conhecimento": "Condutor e passageiros devem verificar o perigo antes de abrir a porta ou descer.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-20",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "ponto de ônibus sem pintura",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média, com previsão de remoção, quem estaciona oito metros depois do marco do ponto de ônibus, ainda que não haja sinalização horizontal que delimite o espaço de embarque e desembarque.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Se não há pintura no chão, a lei mesma define o espaço: dez metros antes e dez metros depois do marco do ponto. Oito metros estão dentro desse intervalo. A infração é média, e a remoção está prevista.",
-  "pegadinha": "A falta da pintura não libera a vaga, porque a lei já fixa a distância.",
-  "conhecimento": "Ponto de ônibus sem sinalização horizontal: proibido estacionar dez metros antes e depois do marco.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-21",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Parada, estacionamento e desembarque",
-  "subassunto": "acostamento",
-  "dificuldade": 5,
-  "enunciado": "O condutor que, sem motivo de força maior, estaciona no acostamento da rodovia para almoçar comete infração média, ainda que o veículo fique totalmente fora da pista de rolamento, sujeitando-se à remoção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estacionar no acostamento sem força maior é proibido, e a remoção está prevista. A natureza, porém, é leve. O item só erra nesse ponto.",
-  "pegadinha": "Compare: no acostamento é leve; na pista de rolamento da rodovia é gravíssima.",
-  "conhecimento": "Estacionar no acostamento, salvo força maior, é infração leve, com remoção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-22",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "transporte remunerado",
-  "dificuldade": 5,
-  "enunciado": "O condutor que cobra por viagens em automóvel não licenciado para o transporte remunerado de pessoas comete infração gravíssima, com remoção do veículo, salvo força maior ou permissão da autoridade competente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cobrar pelo transporte de pessoas ou bens sem licença para esse fim é infração gravíssima, com multa e remoção. A lei ressalva a força maior e a permissão da autoridade competente.",
-  "pegadinha": "A natureza já foi média no passado; hoje é gravíssima, e a banca explora essa mudança.",
-  "conhecimento": "Transporte remunerado sem licença é infração gravíssima, com remoção do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-23",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "característica alterada",
-  "dificuldade": 5,
-  "enunciado": "O condutor flagrado em automóvel com a suspensão rebaixada sem regularização, o que altera característica do veículo, comete infração gravíssima, sujeita à remoção do veículo como medida administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Conduzir veículo com a cor ou característica alterada é infração grave. A medida prevista é a retenção do veículo para regularização. Gravíssima com remoção é, por exemplo, a placa ilegível ou o veículo sem licenciamento.",
-  "pegadinha": "A retenção permite regularizar; a remoção leva o veículo ao depósito.",
-  "conhecimento": "Característica alterada: infração grave, com retenção para regularização.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-24",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "antirradar × equipamento proibido",
-  "dificuldade": 5,
-  "enunciado": "Conduzir veículo com dispositivo antirradar é infração gravíssima, com previsão de remoção, enquanto conduzir veículo com equipamento ou acessório proibido, de modo geral, é infração grave, com retenção para regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O antirradar tem regra própria e mais severa, por servir para fugir da fiscalização. Os demais equipamentos proibidos ficam na regra geral, que é grave e permite regularizar o veículo.",
-  "pegadinha": "O antirradar também é um equipamento proibido, mas a regra especial prevalece.",
-  "conhecimento": "Antirradar: gravíssima e remoção. Equipamento proibido em geral: grave e retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-25",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "excesso de peso",
-  "dificuldade": 5,
-  "enunciado": "Constatado o excesso de peso, o pagamento imediato da multa, acrescida conforme a quantidade excedente, autoriza o caminhão a prosseguir viagem, dispensado o transbordo da carga que ultrapassou o limite.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O transbordo da carga excedente é condição para seguir viagem. Ele é feito por conta do proprietário e não afasta a multa. Pagar não troca uma coisa pela outra.",
-  "pegadinha": "A multa pune o passado; o transbordo tira o risco da via.",
-  "conhecimento": "Sem transbordo do excesso, o caminhão não prossegue, mesmo com a multa paga.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-26",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de veículo, equipamentos e fiscalização",
-  "subassunto": "pessoas fora do lugar",
-  "dificuldade": 5,
-  "enunciado": "Transportar passageiro em compartimento de carga, sem permissão nem força maior, é infração gravíssima, ao passo que conduzir pessoa na parte externa do veículo, sem autorização, é infração grave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas condutas próximas, com pesos diferentes. Levar passageiro no compartimento de carga é gravíssima. Levar pessoa, animal ou carga na parte externa é grave, com retenção para transbordo.",
-  "pegadinha": "A parte externa parece mais perigosa, mas a lei a trata como grave.",
-  "conhecimento": "Passageiro no compartimento de carga: gravíssima. Pessoa na parte externa: grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "distância do ciclista",
-  "dificuldade": 5,
-  "enunciado": "O condutor que ultrapassa um ciclista a um metro de distância lateral comete infração média, ainda que reduza a velocidade e conclua a manobra sem causar perigo, pois a lei exige um metro e cinquenta centímetros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ao passar ou ultrapassar bicicleta, o condutor deve guardar 1,5 metro de distância lateral. Quem fica abaixo disso comete infração média. Reduzir a velocidade é outro dever e não compensa a distância menor.",
-  "pegadinha": "A lei não pede perigo concreto, só o descumprimento da distância.",
-  "conhecimento": "Distância lateral mínima ao ultrapassar bicicleta: 1,5 metro; descumprir é infração média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "posição antes da conversão",
-  "dificuldade": 5,
-  "enunciado": "O condutor que sinaliza com antecedência, mas não desloca o veículo para a faixa mais à esquerda antes de entrar à esquerda, comete infração grave, a mesma prevista para quem muda de direção sem sinalizar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São dois deveres com infrações diferentes. Não sinalizar a manobra é grave. Não deslocar o veículo com antecedência para a faixa do lado em que vai entrar é média. O condutor do caso sinalizou e só falhou no deslocamento.",
-  "pegadinha": "O item iguala duas condutas vizinhas que a lei pune com pesos diferentes.",
-  "conhecimento": "Deixar de sinalizar: grave. Deixar de se posicionar na faixa: média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "forçar passagem × linha contínua",
-  "dificuldade": 5,
-  "enunciado": "Forçar passagem entre veículos que, em sentidos opostos, estejam na iminência de se cruzar sujeita o condutor à multa multiplicada por dez e à suspensão, ao passo que ultrapassar pela contramão em linha contínua amarela prevê multa multiplicada por cinco.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Forçar passagem é a conduta mais grave: multa de dez vezes e suspensão do direito de dirigir. Ultrapassar pela contramão onde há linha contínua amarela prevê multa de cinco vezes. As duas são gravíssimas.",
-  "pegadinha": "A natureza é igual nas duas; o que muda é o multiplicador e a suspensão.",
-  "conhecimento": "Forçar passagem: dez vezes e suspensão. Ultrapassar em linha contínua: cinco vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de circulação e direção",
-  "subassunto": "passagem pela esquerda",
-  "dificuldade": 5,
-  "enunciado": "O condutor que circula pela faixa da esquerda na velocidade máxima da via e recebe pedido de passagem não é obrigado a liberar a faixa, pois quem vem atrás teria de cometer infração para ultrapassá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei manda dar passagem pela esquerda quando solicitado, sem ressalvar quem já está na velocidade máxima. Deixar de fazê-lo é infração média. A eventual infração do outro condutor é apurada à parte.",
-  "pegadinha": "O motivo parece justo, mas a lei não criou essa exceção.",
-  "conhecimento": "Deixar de dar passagem pela esquerda, quando solicitado, é infração média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-05",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "concentração sem sinais",
-  "dificuldade": 5,
-  "enunciado": "O condutor que dirige de modo regular e não apresenta sinais de alteração comete o crime de embriaguez ao volante se o teste de etilômetro indicar valor considerado de 0,33 miligrama de álcool por litro de ar alveolar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê duas formas separadas de constatar o crime: a concentração de álcool ou os sinais de alteração. No ar alveolar, basta 0,3 miligrama por litro. Como o valor foi de 0,33, os sinais são dispensáveis.",
-  "pegadinha": "A lei diz concentração ou sinais, e não as duas coisas juntas.",
-  "conhecimento": "Concentração de 0,3 mg/L de ar ou mais basta para o crime, mesmo sem sinais visíveis.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-06",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "sangue × ar alveolar",
-  "dificuldade": 5,
-  "enunciado": "Dois condutores sem sinais de alteração fizeram testes: o primeiro tinha 5 decigramas de álcool por litro de sangue, e o segundo, 0,3 miligrama por litro de ar alveolar. Nessa situação, somente o primeiro cometeu crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No sangue, o crime exige 6 decigramas por litro ou mais, e o primeiro tinha 5. No ar alveolar, exige 0,3 miligrama ou mais, e o segundo atingiu o limite. Foi o segundo, portanto, quem cometeu o crime.",
-  "pegadinha": "O número 5 parece maior que 0,3, mas as medidas são diferentes.",
-  "conhecimento": "Crime: 6 decigramas por litro de sangue ou 0,3 miligrama por litro de ar, incluído o próprio limite.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-07",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "infração sem crime",
-  "dificuldade": 5,
-  "enunciado": "O condutor sem sinais de alteração da capacidade psicomotora e com valor considerado de 0,2 miligrama de álcool por litro de ar alveolar responde pela infração gravíssima de dirigir sob influência de álcool, mas não pelo crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração administrativa se satisfaz com qualquer concentração, respeitada a margem do aparelho. O crime exige 0,3 miligrama por litro ou sinais de alteração. Com 0,2 e sem sinais, só existe a infração.",
-  "pegadinha": "Multa e suspensão podem ocorrer mesmo quando não há crime.",
-  "conhecimento": "Abaixo de 0,3 mg/L e sem sinais: infração administrativa, sem crime.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-08",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "via pública",
-  "dificuldade": 5,
-  "enunciado": "Diferentemente do crime de dirigir sem habilitação, cuja descrição legal menciona a via pública, o crime de embriaguez ao volante não traz em seu texto a exigência de que a condução ocorra nesse tipo de local.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A descrição do crime de dirigir sem habilitação diz em via pública. A do crime de embriaguez ao volante fala só em conduzir veículo automotor com a capacidade psicomotora alterada. A expressão saiu do texto quando a lei foi alterada.",
-  "pegadinha": "Muita gente lembra da redação antiga, que trazia a expressão.",
-  "conhecimento": "O texto atual do crime de embriaguez ao volante não menciona via pública.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-09",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "outras substâncias",
-  "dificuldade": 5,
-  "enunciado": "O motorista que dirige com fala arrastada e sem equilíbrio após usar cocaína responde pela infração administrativa, mas não pelo crime de embriaguez ao volante, pois a lei não fixa concentração mínima para essa substância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O crime alcança o álcool e qualquer outra substância psicoativa que determine dependência. Para outras substâncias, a prova vem dos sinais de alteração ou de exames. A falta de um número mínimo não afasta o crime.",
-  "pegadinha": "É verdade que não há número mínimo para drogas, mas a conclusão é falsa.",
-  "conhecimento": "O crime abrange outra substância psicoativa que cause dependência, provada por sinais ou exames.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-10",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "penas do crime",
-  "dificuldade": 5,
-  "enunciado": "No crime de embriaguez ao volante, a multa é aplicada junto com a detenção, ao passo que a suspensão da habilitação só pode ser imposta quando o condenado for reincidente em crime de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê três penas juntas para esse crime: detenção, multa e suspensão ou proibição da habilitação. A suspensão já cabe na primeira condenação. A regra da reincidência serve para crimes que não trazem essa pena no próprio texto.",
-  "pegadinha": "A regra do reincidente existe, mas não limita as penas deste crime.",
-  "conhecimento": "Embriaguez ao volante: detenção de seis meses a três anos, multa e suspensão ou proibição da habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-11",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "recusa ao teste",
-  "dificuldade": 5,
-  "enunciado": "A recusa do condutor ao etilômetro não configura, por si só, o crime de embriaguez ao volante, mas o sujeita à mesma multa e ao mesmo prazo de suspensão previstos para quem dirige sob influência de álcool.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A recusa é infração administrativa própria: gravíssima, multa de dez vezes e suspensão por doze meses, como na infração de dirigir sob influência de álcool. Para haver crime, é preciso provar a alteração por outro meio.",
-  "pegadinha": "As consequências administrativas são iguais, mas a recusa não prova o crime.",
-  "conhecimento": "Recusar o teste: infração gravíssima, dez vezes e doze meses de suspensão; crime só com outra prova.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-12",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "concurso com a falta de habilitação",
-  "dificuldade": 5,
-  "enunciado": "O condutor embriagado e sem habilitação que quase atinge pedestres responde apenas pelo crime de embriaguez ao volante, que absorve o de dirigir sem habilitação, segundo entendimento sumulado do STJ.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A súmula do STJ diz o contrário: não se aplica a absorção entre esses dois crimes. Cada um tem conduta própria e protege a segurança de modo independente. O condutor responde pelos dois.",
-  "pegadinha": "A súmula existe, mas o item inverteu o que ela afirma.",
-  "conhecimento": "Embriaguez ao volante não absorve o crime de dirigir sem habilitação (Súmula 664 do STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-13",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "teste inválido",
-  "dificuldade": 5,
-  "enunciado": "Se o teste do etilômetro for considerado imprestável como prova, ainda será possível a condenação por embriaguez ao volante, desde que vídeos, testemunhas ou outro meio lícito demonstrem a alteração da capacidade psicomotora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei aceita vários meios de prova: teste, exame clínico, perícia, vídeo, testemunhas e outros admitidos em direito. Perdido o teste, sobram os demais. O acusado mantém o direito à contraprova.",
-  "pegadinha": "Sem o teste, deixa de valer o critério do número, e a prova passa a ser dos sinais.",
-  "conhecimento": "O crime pode ser provado por qualquer meio lícito, e não só pelo etilômetro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-14",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "critérios dos sinais",
-  "dificuldade": 5,
-  "enunciado": "Na falta de teste de alcoolemia, a alteração da capacidade psicomotora pode ser constatada por sinais avaliados segundo critérios próprios de cada agente, pois a lei dispensou essa hipótese de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei permite a constatação por sinais, mas na forma disciplinada pelo Contran. O agente segue os critérios da regulamentação, que pede um conjunto de sinais, e não um critério pessoal.",
-  "pegadinha": "A primeira parte é verdadeira; o erro está em dizer que não há regulamentação.",
-  "conhecimento": "Os sinais de alteração são constatados na forma disciplinada pelo Contran.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-15",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "margem do aparelho",
-  "dificuldade": 5,
-  "enunciado": "O etilômetro registrou 0,30 miligrama por litro de ar alveolar, e o valor considerado, após o desconto do erro admitido, foi de 0,26. Sem sinais de alteração, há crime, pois prevalece o valor registrado pelo aparelho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Vale o número obtido depois do desconto do erro máximo admitido. Com 0,26, o limite de 0,3 não foi atingido. Sem sinais de alteração, resta só a infração administrativa.",
-  "pegadinha": "O visor marcou o limite exato do crime, mas não é ele que decide.",
-  "conhecimento": "Para o crime, compara-se com 0,3 mg/L o valor considerado, já descontado o erro do aparelho.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-16",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "veículo não automotor",
-  "dificuldade": 5,
-  "enunciado": "Quem conduz bicicleta sem motor em estado de embriaguez, ainda que ponha em risco a segurança de pedestres, não comete o crime de embriaguez ao volante, que pressupõe a condução de veículo automotor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O texto do crime fala em conduzir veículo automotor. A bicicleta comum é movida pela força da pessoa e não se enquadra. O caso pode ter outras consequências, mas não esse crime.",
-  "pegadinha": "O risco aos pedestres não amplia o alcance da lei penal.",
-  "conhecimento": "Só há embriaguez ao volante na condução de veículo automotor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-17",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "punição administrativa e penal",
-  "dificuldade": 5,
-  "enunciado": "Aplicadas a multa e a suspensão administrativas por dirigir sob influência de álcool, fica afastada a responsabilidade criminal pelo mesmo fato, uma vez que a lei veda a dupla punição do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As esferas administrativa e penal são independentes. O mesmo fato pode gerar multa e suspensão pelo órgão de trânsito e, se preenchidos os requisitos, condenação pelo crime.",
-  "pegadinha": "A proibição de dupla punição vale dentro da mesma esfera.",
-  "conhecimento": "Punição administrativa não impede a punição criminal pelo mesmo fato.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-18",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "medicamento receitado",
-  "dificuldade": 5,
-  "enunciado": "O motorista que dirige com a capacidade psicomotora alterada por medicamento receitado, cuja substância seja psicoativa e determine dependência, pode responder por embriaguez ao volante, a despeito do uso lícito do produto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei não pergunta se a substância é proibida ou permitida. Basta que seja psicoativa, possa causar dependência e altere a capacidade de dirigir. A receita autoriza o tratamento, não a condução nesse estado.",
-  "pegadinha": "O álcool também é lícito, e mesmo assim gera o crime.",
-  "conhecimento": "A origem lícita da substância não afasta o crime, se houver alteração da capacidade psicomotora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-01",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "veículo de carga",
-  "dificuldade": 5,
-  "enunciado": "O caminhoneiro que, no exercício da profissão, mata alguém por culpa ao volante não se sujeita ao aumento de pena ligado ao transporte de passageiros, mas pode ter a pena agravada em razão dos cuidados especiais que a atividade exige.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O aumento de um terço à metade só alcança quem conduz veículo de transporte de passageiros. Para a carga, a lei tem outra regra: uma agravante para quem exerce profissão que exige cuidados especiais com passageiros ou carga.",
-  "pegadinha": "São dois institutos próximos, e a palavra carga só aparece na agravante.",
-  "conhecimento": "Aumento de pena: só transporte de passageiros. Agravante: passageiros ou carga.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-02",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "habilitação vencida",
-  "dificuldade": 5,
-  "enunciado": "O motorista com habilitação vencida há três meses que causa morte por culpa na direção de veículo tem a pena aumentada, uma vez que essa situação equivale, para fins penais, à de quem não possui habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aumento alcança quem não possui permissão ou habilitação. Segundo o STJ, ter o documento vencido é situação diferente, e a lei penal não pode ser ampliada contra o réu.",
-  "pegadinha": "Dirigir com o documento vencido é infração, mas não muda a pena do homicídio culposo.",
-  "conhecimento": "Habilitação vencida não gera o aumento previsto para quem não possui habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-03",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "fora da faixa",
-  "dificuldade": 5,
-  "enunciado": "Não incide o aumento de pena referente à faixa de pedestres se o homicídio culposo na direção de veículo ocorre na pista de rolamento, a poucos metros da faixa, ainda que a vítima estivesse a caminho dela.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei aumenta a pena quando o crime é praticado na faixa de pedestres ou na calçada. Perto da faixa não é na faixa. A regra que aumenta pena se interpreta de modo estrito.",
-  "pegadinha": "A proximidade sensibiliza, mas não cumpre o requisito da lei.",
-  "conhecimento": "O aumento exige que o fato ocorra na faixa de pedestres ou na calçada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-04",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "perdão judicial",
-  "dificuldade": 5,
-  "enunciado": "O pai que, por imprudência ao volante, causa a morte do próprio filho pode receber perdão judicial, ainda que o CTB não contenha dispositivo específico em vigor sobre esse benefício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O artigo do CTB sobre o tema foi vetado. Mesmo assim, aplicam-se as normas gerais do Código Penal, que permite ao juiz deixar de aplicar a pena quando as consequências do crime já atingem o autor de modo muito grave.",
-  "pegadinha": "O silêncio do CTB não proíbe o benefício, porque as normas gerais completam a lei.",
-  "conhecimento": "Cabe perdão judicial no homicídio culposo de trânsito, pela aplicação das regras do Código Penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-05",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "lesão qualificada e suspensão",
-  "dificuldade": 5,
-  "enunciado": "A lesão corporal culposa de natureza gravíssima causada por condutor embriagado é punida com reclusão de dois a cinco anos, pena que substitui a suspensão da habilitação prevista para a forma simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pena de reclusão está certa. O erro é a substituição: a lei aplica a reclusão sem prejuízo das outras penas do artigo. A suspensão ou a proibição da habilitação continua cabível.",
-  "pegadinha": "O número correto da pena distrai do erro no fim.",
-  "conhecimento": "Lesão grave ou gravíssima por condutor embriagado: reclusão de dois a cinco anos mais suspensão da habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-06",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "dolo eventual",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor sob influência de álcool causa a morte de alguém, o homicídio é doloso, pois a embriaguez basta para demonstrar que ele assumiu o risco, e a forma culposa do CTB fica reservada ao condutor sóbrio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB tem uma forma qualificada de homicídio culposo justamente para quem dirige sob influência de álcool, com reclusão de cinco a oito anos. A embriaguez, sozinha, não prova que a pessoa aceitou matar. O dolo depende de outras circunstâncias do caso.",
-  "pegadinha": "O homicídio doloso é possível no trânsito, mas não é consequência automática da embriaguez.",
-  "conhecimento": "Álcool e morte, em regra: homicídio culposo qualificado, com reclusão de cinco a oito anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-07",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "socorro com risco pessoal",
-  "dificuldade": 5,
-  "enunciado": "Ameaçado de agressão por populares, o condutor que feriu um pedestre por culpa deixa o local e, na primeira base policial, pede socorro à vítima. Nessa situação, não incide o aumento de pena por falta de socorro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O aumento só cabe quando era possível socorrer sem risco pessoal. A ameaça de agressão representa esse risco. Além disso, o condutor buscou ajuda assim que pôde.",
-  "pegadinha": "Sair do local não é, sozinho, o que a lei pune com o aumento.",
-  "conhecimento": "O aumento por falta de socorro pressupõe que fosse possível ajudar sem risco pessoal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-08",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "veículo sem motor",
-  "dificuldade": 5,
-  "enunciado": "O ciclista que, em alta velocidade na calçada, atropela e mata um idoso responde pelo homicídio culposo previsto no CTB, com o aumento de pena referente ao local do fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O homicídio culposo do CTB exige a direção de veículo automotor. A bicicleta não tem essa característica. O ciclista responde pelo homicídio culposo do Código Penal, sem o aumento próprio do CTB.",
-  "pegadinha": "O detalhe da calçada é verdadeiro no CTB, mas só depois de preenchido o crime.",
-  "conhecimento": "O homicídio culposo do CTB só existe na direção de veículo automotor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-09",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "ônibus vazio",
-  "dificuldade": 5,
-  "enunciado": "O motorista de ônibus que, em serviço, retorna à garagem sem passageiros e mata um pedestre por culpa sujeita-se ao aumento de pena ligado à condução de veículo de transporte de passageiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei pede duas coisas: estar no exercício da profissão e conduzir veículo de transporte de passageiros. Não exige que haja passageiros a bordo. O STJ decide nesse sentido.",
-  "pegadinha": "A lei olha para o tipo de veículo e para o serviço, não para a lotação do momento.",
-  "conhecimento": "O aumento alcança o motorista profissional mesmo com o veículo de passageiros vazio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-10",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "motorista profissional e suspensão",
-  "dificuldade": 5,
-  "enunciado": "A pena de suspensão da habilitação não pode ser aplicada ao motorista profissional condenado por homicídio culposo na direção de veículo, segundo o STF, pois impediria o exercício do trabalho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF decidiu o contrário: a suspensão aplicada ao motorista profissional é constitucional. O direito ao trabalho não é absoluto, e a própria lei prevê a pena sem distinguir a profissão do condenado.",
-  "pegadinha": "O argumento do trabalho é conhecido, mas foi rejeitado pelo tribunal.",
-  "conhecimento": "É constitucional suspender a habilitação do motorista profissional condenado por homicídio culposo no trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-11",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "recurso da suspensão cautelar",
-  "dificuldade": 5,
-  "enunciado": "Decretada pelo juiz, antes da sentença, a suspensão cautelar da habilitação do investigado, cabe recurso em sentido estrito, sem efeito suspensivo, de modo que a medida produz efeitos enquanto o recurso tramita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O juiz pode suspender a habilitação durante a investigação ou o processo, para garantir a ordem pública. Contra essa decisão cabe recurso em sentido estrito. Como ele não tem efeito suspensivo, a pessoa segue sem poder dirigir.",
-  "pegadinha": "Sem efeito suspensivo significa que a decisão vale desde já.",
-  "conhecimento": "Suspensão cautelar da habilitação: recurso em sentido estrito, sem efeito suspensivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-12",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "limite da multa reparatória",
-  "dificuldade": 5,
-  "enunciado": "A multa reparatória, calculada em dias-multa e destinada à vítima ou a seus sucessores, pode superar o prejuízo demonstrado no processo quando a capacidade econômica do condenado assim o justificar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A base de cálculo e o destino estão certos. O erro está no teto: a multa reparatória nunca passa do prejuízo material demonstrado no processo, qualquer que seja a renda do condenado.",
-  "pegadinha": "Na multa penal comum a riqueza do réu pesa; aqui o limite é o dano provado.",
-  "conhecimento": "A multa reparatória não pode ser superior ao prejuízo demonstrado no processo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-13",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "reincidente específico",
-  "dificuldade": 5,
-  "enunciado": "Ao reincidente em crime previsto no CTB o juiz aplicará a suspensão da habilitação mesmo que o novo crime, como o de omissão de socorro, não traga essa pena em seu próprio texto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime de omissão de socorro prevê só detenção ou multa. Para o reincidente em crime do CTB, porém, há regra geral que manda aplicar a suspensão, sem prejuízo das outras penas.",
-  "pegadinha": "A reincidência aqui é em crime do próprio CTB, não em qualquer crime.",
-  "conhecimento": "Reincidente em crime do CTB recebe suspensão da habilitação além das demais penas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-14",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "substituição da pena",
-  "dificuldade": 5,
-  "enunciado": "Ao substituir a prisão por pena restritiva de direitos em crime do CTB, o juiz pode escolher, de forma motivada, a prestação pecuniária em favor da vítima no lugar da prestação de serviços.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nos crimes do CTB, a lei tirou a liberdade de escolha. A pena restritiva deve ser de prestação de serviços em atividades ligadas ao socorro, ao atendimento e à recuperação de vítimas de trânsito.",
-  "pegadinha": "A prestação pecuniária existe no Código Penal, mas o CTB tem regra própria.",
-  "conhecimento": "Nos crimes do CTB, a pena substitutiva é a prestação de serviços ligada a vítimas de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-15",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "agravante das placas",
-  "dificuldade": 5,
-  "enunciado": "Quem pratica crime de trânsito ao volante de veículo sem placas tem a pena agravada, ainda que a falta de identificação não tenha contribuído para o resultado, pois a lei não exige essa relação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB lista circunstâncias que sempre agravam a pena. Usar veículo sem placas, ou com placas falsas ou adulteradas, é uma delas. A lei não pede que a falta da placa tenha causado o dano.",
-  "pegadinha": "O termo sempre está no próprio texto da lei.",
-  "conhecimento": "Veículo sem placas ou com placas falsas sempre agrava a pena dos crimes de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-16",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "vontade da vítima",
-  "dificuldade": 5,
-  "enunciado": "A lesão corporal culposa causada por condutor sóbrio, fora de disputa e a 20 km/h acima da máxima da via, é apurada independentemente de representação da vítima, por se tratar de crime de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em regra, a lesão culposa no trânsito depende de representação da vítima. Isso só é afastado em três casos: álcool ou outra substância, disputa não autorizada ou velocidade superior à máxima em 50 km/h. Vinte acima não chega a tanto.",
-  "pegadinha": "Havia excesso de velocidade, mas não o bastante para mudar a regra.",
-  "conhecimento": "Lesão culposa no trânsito depende de representação, salvo álcool, racha ou 50 km/h acima da máxima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-17",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "lesão sob influência de álcool",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor estava sob influência de álcool, a lesão corporal culposa, ainda que leve, será investigada em inquérito policial e não dependerá de representação da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A influência de álcool afasta os benefícios da Lei nº 9.099/1995: composição civil, transação penal e necessidade de representação. Nesse caso, a lei também manda instaurar inquérito policial.",
-  "pegadinha": "O fato de a lesão ser leve muda a pena, mas não devolve o benefício.",
-  "conhecimento": "Com álcool, a lesão culposa no trânsito exige inquérito e dispensa representação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-18",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "suspensão isolada",
-  "dificuldade": 5,
-  "enunciado": "A suspensão da habilitação prevista para os crimes de trânsito tem caráter acessório, razão pela qual o juiz somente pode impô-la em conjunto com a pena privativa de liberdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB permite impor a suspensão ou a proibição da habilitação de forma isolada ou junto com outras penas. Ela não depende da prisão para existir.",
-  "pegadinha": "Em muitos crimes ela aparece ao lado da detenção, e isso sugere que seja acessória.",
-  "conhecimento": "Suspensão ou proibição da habilitação pode ser imposta isolada ou cumulativamente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-19",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Outros crimes de trânsito em espécie",
-  "subassunto": "velocidade perto de escola",
-  "dificuldade": 5,
-  "enunciado": "Trafegar em velocidade incompatível com a segurança perto de escola só configura crime se gerar perigo de dano, de modo que o fato praticado em local deserto, sem risco a ninguém, limita-se à esfera administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei descreve o crime e exige, no fim, que a conduta gere perigo de dano. Sem esse perigo, falta um requisito do crime. Continua possível punir a infração administrativa de velocidade.",
-  "pegadinha": "Na embriaguez ao volante, ao contrário, o perigo não precisa ser provado.",
-  "conhecimento": "Velocidade incompatível perto de escola, hospital ou aglomeração é crime só com perigo de dano.",
   "origem": "inedita"
  }
 ];

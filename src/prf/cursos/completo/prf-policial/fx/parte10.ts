@@ -4263,6 +4263,166 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-penal-12-1-01",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Evasão mediante violência",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte contra quem a violência foi dirigida.",
+  "enunciado": "O preso que, durante a madrugada, serra as grades da cela e foge sem encostar em ninguém comete o crime de evasão mediante violência, pois o tipo alcança a violência empregada contra coisa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 352 pune o preso que se evade ou tenta evadir-se usando violência contra a pessoa. A violência contra coisa, como serrar grades ou arrombar a porta, não basta. A fuga sem violência contra pessoa não é crime para o preso, que pode responder pelo dano e sofrer sanção disciplinar.",
+  "pegadinha": "O estrago na cela parece ser a violência exigida pelo tipo.",
+  "conhecimento": "Evasão (art. 352): só com violência contra a pessoa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-02",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Coação no curso do processo",
+  "dificuldade": 5,
+  "raciocinio": "Veja o tipo de processo: dignidade sexual atrai o aumento.",
+  "enunciado": "O irmão do réu que ameaça gravemente a vítima de estupro para que ela mude a versão em juízo comete coação no curso do processo, com a pena aumentada de um terço até a metade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 344 pune o uso de violência ou grave ameaça contra autoridade, parte ou qualquer pessoa que atua no processo, para favorecer interesse próprio ou alheio. É crime comum: não precisa ser o réu. O parágrafo único, incluído em 2021, aumenta a pena de 1/3 até a metade quando o processo envolve crime contra a dignidade sexual.",
+  "pegadinha": "Achar que só o próprio réu pode cometer o crime.",
+  "conhecimento": "Coação no processo: crime comum; aumento de 1/3 até a metade em processo de crime contra a dignidade sexual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-03",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Patrocínio infiel",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se houve traição consciente ou só falha.",
+  "enunciado": "O advogado que, por esquecimento, perde o prazo do recurso e causa a derrota do cliente comete patrocínio infiel, crime que, na forma do caput, é material e exige prejuízo ao cliente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 355 exige que o advogado traia o dever profissional, de forma dolosa, prejudicando interesse que lhe foi confiado. Não há modalidade culposa: o descuido ou a negligência pode gerar responsabilidade civil e disciplinar, mas não o crime. A segunda parte é correta: o caput é material e exige prejuízo.",
+  "pegadinha": "A parte correta sobre o prejuízo esconde a falta de dolo no caso.",
+  "conhecimento": "Patrocínio infiel: só doloso; mero descuido do advogado não é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-04",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Cancelamento de restos a pagar",
+  "dificuldade": 5,
+  "raciocinio": "Some as três exigências: omissão, tentativa e pena máxima.",
+  "enunciado": "Deixar de ordenar o cancelamento de restos a pagar inscritos acima do limite legal é crime omissivo próprio, que não admite tentativa e, pela pena máxima, é de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 359-F pune quem deixa de ordenar, autorizar ou promover o cancelamento de restos a pagar inscritos em valor superior ao permitido em lei. A pena é de detenção de 6 meses a 2 anos, o que o torna infração de menor potencial ofensivo. Por ser omissivo puro, consuma-se ao fim do prazo e não admite tentativa.",
+  "pegadinha": "Supor que todo crime contra as finanças públicas é grave demais para o juizado.",
+  "conhecimento": "Art. 359-F: omissivo puro, sem tentativa, pena máxima de 2 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-05",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Aprovação de contas",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a independência entre a esfera de contas e a penal.",
+  "enunciado": "A aprovação, pelo tribunal de contas, das contas do gestor que contratou diretamente fora das hipóteses legais não impede a ação penal pelo crime de contratação direta ilegal, que é pública incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As esferas são independentes: a decisão do tribunal de contas, órgão administrativo de controle, não vincula o juízo criminal. Por isso, a aprovação das contas não afasta, por si só, o crime do art. 337-E. Todos os crimes em licitações e contratos do Código Penal são de ação penal pública incondicionada.",
+  "pegadinha": "A aprovação pelo órgão de controle parece provar a regularidade da contratação.",
+  "conhecimento": "Contas aprovadas não afastam o crime; a ação penal é pública incondicionada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-06",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Suspensão condicional do processo",
+  "dificuldade": 5,
+  "raciocinio": "Confira a pena mínima de cada crime citado.",
+  "enunciado": "O servidor denunciado por modificação irregular do contrato em favor do contratado pode receber proposta de suspensão condicional do processo, assim como o acusado de perturbação de processo licitatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão condicional do processo cabe quando a pena mínima é de até 1 ano. A perturbação de processo licitatório (art. 337-I) tem pena mínima de 6 meses e admite o benefício. A modificação ou o pagamento irregular em contrato (art. 337-H) tem reclusão de 4 a 8 anos, pena mínima que impede a suspensão.",
+  "pegadinha": "A segunda parte verdadeira dá credibilidade à primeira.",
+  "conhecimento": "Suspensão do processo: pena mínima de até 1 ano. Art. 337-H (mínimo de 4 anos) fica de fora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-07",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Projetista e benefício",
+  "dificuldade": 5,
+  "raciocinio": "Leia o § 2º: com o fim de obter, não depois de obter.",
+  "enunciado": "O projetista que omite condição de contorno relevante no projeto básico, para frustrar o caráter competitivo, só responde pelo crime se obtiver o benefício visado, caso em que a pena é aplicada em dobro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 337-O é crime formal: consuma-se com a omissão ou a alteração dos dados, sem depender do resultado. O § 2º manda aplicar a pena em dobro quando o crime é praticado com o fim de obter benefício, direto ou indireto, próprio ou de outrem. Basta a finalidade; não se exige que o benefício seja alcançado.",
+  "pegadinha": "A ligação entre benefício e aumento faz supor que o resultado é exigido.",
+  "conhecimento": "Projetista (art. 337-O): formal; pena em dobro pela finalidade de benefício, mesmo sem obtê-lo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-08",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Lei penal no tempo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a conduta continua prevista em outro tipo e qual pena é melhor ao réu.",
+  "enunciado": "A contratação direta fora das hipóteses legais praticada antes da Lei 14.133/2021 continua punível após a revogação do antigo crime da Lei 8.666/1993, mas com a pena da lei anterior, por ser mais branda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Houve continuidade normativo-típica: o art. 337-E do CP sucedeu o antigo art. 89 da Lei 8.666/1993, e a conduta não deixou de ser crime, o que afasta a abolitio criminis. Como a pena nova (reclusão de 4 a 8 anos) é mais grave que a antiga (detenção de 3 a 5 anos), ela não retroage aos fatos anteriores.",
+  "pegadinha": "A revogação do artigo antigo sugere abolitio criminis.",
+  "conhecimento": "Contratação direta ilegal: continuidade normativo-típica; a pena nova, mais grave, não retroage.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-especial-03-1-01",
   "materia": "penal",
   "aula": "penal-06",
@@ -4780,6 +4940,526 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "A Lei 12.850/13 exige que a organização vise infrações com pena máxima superior a 4 anos ou de caráter transnacional. O furto simples tem pena máxima de exatamente 4 anos e, sem transnacionalidade, não preenche o requisito. O grupo estável de 3 ou mais pessoas para cometer crimes, porém, configura o art. 288.",
   "pegadinha": "Ver estrutura e divisão de tarefas e concluir logo pela organização criminosa.",
   "conhecimento": "Organização criminosa: pena máxima acima de 4 anos ou transnacional. Furto simples (máximo de 4) não basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-01",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Função transitória e gratuita",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a atividade exercida é pública; o pagamento não importa.",
+  "enunciado": "O cidadão convocado para atuar como mesário nas eleições, embora exerça a atividade de forma transitória e sem remuneração, é funcionário público para fins penais e pode ser autor de crime funcional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 327 considera funcionário público, para efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública. Cargo e emprego pressupõem remuneração, mas a função pode ser exercida sem pagamento, como ocorre com o jurado e o mesário. Vale a natureza pública da atividade, e não o vínculo.",
+  "pegadinha": "A ausência de salário e de concurso faz parecer que não há vínculo público.",
+  "conhecimento": "Função pública, ainda que transitória e gratuita, basta para o conceito penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-02",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Munus público",
+  "dificuldade": 5,
+  "raciocinio": "Separe função pública, exercida no interesse da administração, de encargo imposto a particular.",
+  "enunciado": "O inventariante judicial que se apropria de bens do espólio responde por peculato, pois o encargo que lhe foi atribuído pelo juízo equipara-se ao exercício de função pública para fins penais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tutor, curador, inventariante e depositário judicial exercem munus público: encargo imposto por lei ou pelo juiz, sem cargo, emprego ou função na administração. Por isso não são funcionários públicos para fins penais. A apropriação feita nessa qualidade é apropriação indébita com a pena aumentada (art. 168, § 1º, II).",
+  "pegadinha": "A nomeação pelo juiz parece dar ao encargo natureza de função pública.",
+  "conhecimento": "Munus público (tutor, curador, inventariante, depositário judicial) não torna ninguém funcionário público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-03",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Agentes políticos",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o critério penal é a natureza da função, não o regime jurídico.",
+  "enunciado": "Parlamentares, magistrados e membros do Ministério Público, embora sejam agentes políticos com regime próprio, enquadram-se no conceito penal de funcionário público e respondem por crimes funcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O conceito do art. 327 é mais amplo que o do Direito Administrativo e adota critério objetivo: basta que a função exercida seja pública. Alcança servidores efetivos, comissionados, temporários, empregados públicos e também os agentes políticos dos três Poderes e do Ministério Público, em qualquer esfera da Federação.",
+  "pegadinha": "O regime constitucional próprio dos agentes políticos sugere que estão fora do conceito.",
+  "conhecimento": "Agente político também é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-04",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Mandato eletivo e aumento de pena",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o agente exercia, de fato, direção administrativa.",
+  "enunciado": "O vereador que comete crime funcional tem a pena aumentada da terça parte, pois o simples exercício de mandato eletivo equivale à função de direção prevista no § 2º do art. 327 do CP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O § 2º aumenta a pena de um terço para ocupantes de cargo em comissão ou de função de direção ou assessoramento em órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. O mandato eletivo, por si só, não basta; para o STF, o aumento alcança o chefe do Executivo, que acumula funções políticas e de direção administrativa.",
+  "pegadinha": "O prestígio do mandato faz supor a incidência automática do aumento.",
+  "conhecimento": "Aumento do § 2º: cargo em comissão ou função de direção ou assessoramento. Mandato sozinho não basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-05",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Aumento de pena: alcance",
+  "dificuldade": 5,
+  "raciocinio": "Confira duas coisas: o tipo de função e a entidade do rol.",
+  "enunciado": "O ocupante de função de assessoramento em sociedade de economia mista que comete crime funcional tem a pena aumentada da terça parte, aumento que não alcança o empregado comum de entidade paraestatal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 2º do art. 327 lista os ocupantes de cargo em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. A entidade paraestatal não está no rol, e o empregado sem função de direção também fica fora: não se amplia causa de aumento por analogia.",
+  "pegadinha": "Achar que toda pessoa equiparada a funcionário também recebe o aumento.",
+  "conhecimento": "Aumento de 1/3: comissão, direção ou assessoramento na administração direta, sociedade de economia mista, empresa pública ou fundação pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-06",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Concessionária de serviço público",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a atividade é típica da administração e se há contrato ou convênio.",
+  "enunciado": "O empregado de empresa concessionária de serviço público de transporte coletivo, que executa atividade típica da administração por meio de contrato, equipara-se a funcionário público para fins penais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 1º do art. 327 equipara a funcionário público quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da administração pública. As concessionárias e permissionárias de serviços como transporte coletivo, coleta de lixo e energia executam serviço público por delegação e entram nessa regra.",
+  "pegadinha": "A natureza privada da empresa faz parecer que seus empregados são particulares comuns.",
+  "conhecimento": "Empresa contratada ou conveniada para atividade típica da administração: seus empregados são equiparados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-07",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Insignificância",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o bem protegido inclui a moralidade administrativa.",
+  "enunciado": "Pela Súmula 599 do STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo é ínfimo, já que o bem protegido nesses delitos é apenas o patrimônio público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 599 do STJ diz o contrário: o princípio da insignificância é inaplicável aos crimes contra a administração pública. O fundamento é que esses tipos protegem também a moralidade administrativa, que não se mede pelo valor do bem. O próprio STJ admite, em casos excepcionais, afastar a súmula diante de lesão ínfima.",
+  "pegadinha": "O valor pequeno do bem faz pensar em fato irrelevante.",
+  "conhecimento": "Súmula 599 do STJ: em regra, sem insignificância nos crimes contra a administração pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-08",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Perda do cargo e decisão motivada",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que esse efeito depende de fundamentação expressa.",
+  "enunciado": "A perda do cargo é efeito automático da condenação do funcionário a pena privativa de liberdade igual ou superior a 1 ano por crime praticado com violação de dever para com a administração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 92, I, prevê a perda do cargo, função ou mandato quando a pena é igual ou superior a 1 ano em crime com abuso de poder ou violação de dever para com a administração, ou superior a 4 anos nos demais casos. Nessa hipótese, o efeito não é automático: deve ser declarado de forma motivada na sentença.",
+  "pegadinha": "Os requisitos objetivos presentes parecem dispensar a decisão do juiz.",
+  "conhecimento": "Perda do cargo (art. 92, I): exige declaração motivada na sentença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-09",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Perda do cargo em crime comum",
+  "dificuldade": 5,
+  "raciocinio": "Veja o tamanho da pena: acima de 4 anos dispensa o vínculo com o cargo.",
+  "enunciado": "O funcionário condenado a 5 anos de reclusão por crime sem qualquer relação com o cargo pode perder a função pública, desde que o juiz declare esse efeito de forma motivada na sentença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 92, I, b, a perda do cargo, função ou mandato também cabe quando a pena privativa de liberdade aplicada é superior a 4 anos, em qualquer crime, ainda que sem abuso de poder ou violação de dever funcional. Como nos demais casos do inciso, exige declaração motivada na sentença.",
+  "pegadinha": "A falta de ligação com o cargo sugere que a função não pode ser atingida.",
+  "conhecimento": "Pena acima de 4 anos, em qualquer crime: perda do cargo possível, com decisão motivada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-10",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Defensor dativo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em nome de quem ele atua: aqui, no lugar do serviço público de defensoria.",
+  "enunciado": "O advogado nomeado como defensor dativo, em razão de convênio firmado com a defensoria pública para atuar onde ela não está presente, é considerado funcionário público para fins penais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ tem considerado funcionário público, nos termos do art. 327, o defensor dativo que atua por força de convênio com a defensoria pública, em local não atendido por ela. Ele exerce função pública de assistência jurídica, ainda que de forma transitória e sem vínculo de cargo. Por isso, pode responder por crime funcional.",
+  "pegadinha": "A atividade de advogado, em regra privada, faz parecer que ele atua como particular.",
+  "conhecimento": "Defensor dativo por convênio: funcionário público para fins penais (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-11",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Estagiário de órgão público",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o art. 327 aceita função transitória e sem cargo.",
+  "enunciado": "O estagiário de órgão público que se apropria de valores a que teve acesso em razão do estágio pode responder por crime funcional, pois exerce função pública, ainda que de forma transitória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ, o estagiário que atua em órgão ou entidade pública exerce função pública e se enquadra no art. 327, que dispensa cargo efetivo, remuneração e permanência. Se, valendo-se das facilidades do estágio, apropria-se de valores sob guarda da administração, pode responder por peculato.",
+  "pegadinha": "O vínculo precário de aprendizado parece afastar a condição de funcionário.",
+  "conhecimento": "Estagiário de órgão público: funcionário público para fins penais (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-12",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Alcance do conceito",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei especial traz conceito próprio; se não traz, use o art. 327.",
+  "enunciado": "O conceito de funcionário público do art. 327 do CP aplica-se também às leis penais especiais que usam essa expressão, salvo quando a própria lei especial traz definição diversa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 327 é norma penal explicativa: esclarece o sentido de funcionário público sempre que a expressão aparece no Código Penal ou em leis penais especiais. Só não se aplica quando a lei especial define o termo de outro modo, como faz a lei de abuso de autoridade ao conceituar agente público.",
+  "pegadinha": "Pensar que o conceito só vale dentro do Código Penal.",
+  "conhecimento": "Art. 327: norma explicativa, vale para o CP e para leis especiais, salvo definição própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-13",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Servidor aposentado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a pessoa exercia função pública na data do fato.",
+  "enunciado": "O servidor aposentado continua sendo funcionário público para fins penais, de modo que pode responder por crime funcional ao usar o antigo cargo para exigir vantagem de particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O conceito penal depende do exercício atual de cargo, emprego ou função pública. Com a aposentadoria, cessa esse exercício, e o inativo deixa de ser funcionário público para fins penais. Se usar o antigo cargo para obter vantagem, responderá por crime comum, conforme o caso, e não por crime funcional.",
+  "pegadinha": "O vínculo previdenciário com o ente público parece manter a condição.",
+  "conhecimento": "Aposentado não exerce função: não é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-14",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Emprego público",
+  "dificuldade": 5,
+  "raciocinio": "Lembre os três itens do caput: cargo, emprego ou função.",
+  "enunciado": "O empregado de sociedade de economia mista, por ser contratado pelo regime celetista e sem estabilidade, não é funcionário público para fins penais, salvo se ocupar função de direção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem exerce emprego público é funcionário público para fins penais, segundo o próprio caput do art. 327. Os empregados de empresas públicas e sociedades de economia mista, ainda que regidos pela CLT, entram no conceito. A função de direção importa só para o aumento de pena do § 2º, e não para a condição de funcionário.",
+  "pegadinha": "O regime trabalhista privado faz parecer que o vínculo não é público.",
+  "conhecimento": "Emprego público (CLT) também conta: empregado de empresa estatal é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-15",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Contratado temporário",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a palavra transitoriamente no caput do art. 327.",
+  "enunciado": "O agente contratado por tempo determinado para atender necessidade temporária de excepcional interesse público não é funcionário público para fins penais, por não ocupar cargo efetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A contratação temporária prevista na Constituição gera exercício de função pública, e o art. 327 alcança quem exerce função pública, ainda que de forma transitória. Não se exige cargo efetivo nem concurso: o contratado temporário responde por crimes funcionais como qualquer servidor.",
+  "pegadinha": "A falta de concurso e de cargo efetivo parece excluir o agente.",
+  "conhecimento": "Contratado temporário exerce função pública: é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-16",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Prevaricação e pedido de terceiro",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de onde partiu a iniciativa: do próprio agente ou do pedido alheio.",
+  "enunciado": "O servidor que, atendendo a pedido de um amigo influente e sem receber vantagem alguma, deixa de praticar ato de ofício pratica prevaricação, por agir para satisfazer sentimento pessoal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o funcionário deixa de praticar ou retarda ato de ofício cedendo a pedido ou influência de outrem, a lei prevê figura própria: a corrupção passiva privilegiada (art. 317, § 2º), com detenção de 3 meses a 1 ano ou multa. Na prevaricação, o agente age por iniciativa própria, movido por interesse ou sentimento pessoal.",
+  "pegadinha": "A amizade parece ser o sentimento pessoal da prevaricação.",
+  "conhecimento": "Cedeu a pedido ou influência de outrem: corrupção passiva privilegiada. Agiu por conta própria: prevaricação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-17",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Advocacia administrativa formal",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o agente já usou o cargo para defender o interesse; isso basta.",
+  "enunciado": "O servidor que, valendo-se da sua condição, intercede junto a colega de outro órgão para acelerar processo de interesse de um conhecido pratica advocacia administrativa, ainda que o pedido seja negado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 321 pune patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário. Não é preciso que o agente tenha atribuição sobre o caso nem que atue no próprio órgão. O crime é formal: consuma com o ato de patrocínio, sem depender do sucesso do pedido.",
+  "pegadinha": "A recusa do colega faz parecer que houve só tentativa.",
+  "conhecimento": "Advocacia administrativa: consuma com o patrocínio; o resultado é dispensável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-18",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Interesse pessoal patrimonial",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se alguém pagou ou prometeu algo ao agente.",
+  "enunciado": "Na prevaricação, o interesse pessoal que move o agente pode ter natureza patrimonial, como favorecer negócio próprio, desde que não haja vantagem solicitada ou recebida de terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 319 exige o fim de satisfazer interesse ou sentimento pessoal. O interesse pode ser moral ou material, inclusive econômico do próprio agente. O que distingue a prevaricação da corrupção passiva é a ausência de vantagem indevida solicitada, recebida ou aceita de outra pessoa: havendo essa vantagem, o crime passa a ser o do art. 317.",
+  "pegadinha": "A palavra patrimonial lembra logo a corrupção.",
+  "conhecimento": "Interesse pessoal na prevaricação pode ser material; vantagem vinda de terceiro leva à corrupção passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-19",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Disposição expressa de lei",
+  "dificuldade": 5,
+  "raciocinio": "Separe as três condutas do art. 319 e veja a quem se liga cada expressão.",
+  "enunciado": "Na prevaricação, todas as modalidades exigem ato contrário a disposição expressa de lei, de modo que deixar de praticar ato de ofício por amizade, sem violar lei expressa, é fato atípico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 319 tem três condutas: retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei. A exigência de violar lei expressa é só da terceira modalidade. Nas omissivas, basta que o retardo ou a omissão sejam indevidos e motivados por interesse ou sentimento pessoal.",
+  "pegadinha": "A expressão final do tipo parece valer para todas as condutas.",
+  "conhecimento": "Contra disposição expressa de lei: só na forma de praticar o ato. Nas omissivas, basta ser indevido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-20",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Transação comercial internacional",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual negócio internacional o ato atingiria.",
+  "enunciado": "Oferecer vantagem a funcionário público estrangeiro para obter visto de turismo pessoal, sem relação com transação comercial internacional, não configura a corrupção ativa em transação comercial internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 337-B pune prometer, oferecer ou dar vantagem indevida a funcionário público estrangeiro para que pratique, omita ou retarde ato de ofício relacionado à transação comercial internacional. Esse vínculo é elementar do tipo. Sem ele, o fato não se ajusta ao art. 337-B, ainda que possa ter outra consequência jurídica.",
+  "pegadinha": "A figura do funcionário estrangeiro parece bastar.",
+  "conhecimento": "Art. 337-B: ato de ofício ligado a transação comercial internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-21",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Natureza da responsabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as duas esferas do art. 1º: administrativa e civil.",
+  "enunciado": "A Lei Anticorrupção instituiu a responsabilidade penal objetiva da pessoa jurídica pelos atos lesivos à administração pública estrangeira praticados em seu interesse ou benefício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.846/13 trata da responsabilização objetiva da pessoa jurídica apenas nas esferas administrativa e civil. Não cria crimes nem responsabilidade penal da empresa. As pessoas naturais envolvidas podem responder pelos crimes do CP, como a corrupção ativa em transação comercial internacional, mas mediante dolo.",
+  "pegadinha": "A palavra objetiva e o tema corrupção sugerem esfera penal.",
+  "conhecimento": "Lei 12.846: responsabilidade objetiva administrativa e civil da pessoa jurídica, nunca penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-22",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Leniência e reparação",
+  "dificuldade": 5,
+  "raciocinio": "Separe sanção de reparação: só a primeira pode ser aliviada.",
+  "enunciado": "Celebrado o acordo de leniência, a pessoa jurídica que colabora efetivamente com a apuração fica isenta da obrigação de reparar integralmente o dano causado à administração pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O acordo de leniência pode isentar a pessoa jurídica da publicação extraordinária da decisão e da proibição de receber incentivos e empréstimos públicos, além de reduzir em até 2/3 o valor da multa. Mas a lei é expressa: o acordo não exime a pessoa jurídica da obrigação de reparar integralmente o dano.",
+  "pegadinha": "Os benefícios do acordo parecem incluir o perdão do prejuízo.",
+  "conhecimento": "Leniência: reduz a multa em até 2/3 e isenta algumas sanções, mas nunca a reparação integral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-23",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Incorporação e sucessão",
+  "dificuldade": 5,
+  "raciocinio": "Leia o limite da sucessão: multa e reparação.",
+  "enunciado": "Na incorporação de pessoa jurídica que praticou ato lesivo, a sucessora responde por todas as sanções previstas na Lei Anticorrupção, inclusive a proibição de receber incentivos públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A responsabilidade subsiste na alteração contratual, transformação, incorporação, fusão ou cisão. Na fusão e na incorporação, porém, a sucessora responde só pela multa e pela reparação integral do dano, até o limite do patrimônio transferido. As demais sanções não se aplicam, salvo simulação ou evidente intuito de fraude.",
+  "pegadinha": "A regra de que a responsabilidade subsiste parece transferir todas as sanções.",
+  "conhecimento": "Fusão e incorporação: sucessora paga multa e reparação, até o patrimônio transferido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-24",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Atos praticados no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a regra expressa de extraterritorialidade da lei.",
+  "enunciado": "A Lei Anticorrupção aplica-se aos atos lesivos praticados por pessoa jurídica nacional contra a administração pública estrangeira, ainda que cometidos fora do território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28 da Lei 12.846/13 prevê expressamente a aplicação da lei aos atos lesivos praticados por pessoa jurídica nacional contra a administração pública estrangeira, ainda que cometidos no exterior. A regra cumpre compromisso internacional de combate à corrupção em negócios internacionais.",
+  "pegadinha": "A territorialidade parece impedir a aplicação da lei a fatos ocorridos fora.",
+  "conhecimento": "Pessoa jurídica nacional, ato contra administração estrangeira no exterior: aplica-se a Lei 12.846.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-25",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Sociedade de fato",
+  "dificuldade": 5,
+  "raciocinio": "Leia a lista ampla do art. 1º, parágrafo único.",
+  "enunciado": "A sociedade de fato, não personificada, escapa da Lei Anticorrupção, pois a responsabilização objetiva só alcança pessoas jurídicas regularmente constituídas e registradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 1º aplica a lei às sociedades empresárias e simples, personificadas ou não, a fundações, associações e sociedades estrangeiras com sede, filial ou representação no território nacional, constituídas de fato ou de direito, ainda que temporariamente. A falta de registro não afasta a responsabilidade.",
+  "pegadinha": "A expressão pessoa jurídica faz pensar só em empresa registrada.",
+  "conhecimento": "Lei 12.846 alcança sociedades personificadas ou não, de fato ou de direito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-26",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Grupo econômico",
+  "dificuldade": 5,
+  "raciocinio": "Veja o limite da solidariedade no art. 4º, § 2º.",
+  "enunciado": "As sociedades controladoras, controladas e coligadas respondem solidariamente pelos atos lesivos da Lei Anticorrupção, mas essa solidariedade limita-se à multa e à reparação integral do dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 2º, prevê responsabilidade solidária das sociedades controladoras, controladas, coligadas e, no âmbito do contrato, das consorciadas. A solidariedade é restrita à obrigação de pagar multa e reparar integralmente o dano; as demais sanções recaem sobre a pessoa jurídica autora do ato.",
+  "pegadinha": "A solidariedade parece abranger todas as sanções.",
+  "conhecimento": "Grupo econômico: solidariedade só na multa e na reparação integral.",
   "origem": "inedita"
  },
  {
@@ -5320,686 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O contrabando pune importar ou exportar mercadoria proibida, de forma genérica. O tráfico também traz o verbo importar, mas com um elemento a mais: o objeto é droga. Como o tipo do tráfico tem todos os elementos do contrabando e mais um elemento especializante, ele prevalece.",
   "pegadinha": "A droga é, de fato, mercadoria proibida, o que faz parecer que os dois crimes concorrem.",
   "conhecimento": "Importar droga: tráfico, norma especial. Importar outra mercadoria proibida: contrabando, norma geral.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-06",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Crime progressivo e progressão criminosa",
-  "dificuldade": 5,
-  "raciocinio": "Veja quando nasceu a vontade de matar: desde o início, crime progressivo; durante a execução, progressão criminosa.",
-  "enunciado": "Configura crime progressivo a situação em que o agente, pretendendo de início apenas ferir a vítima, muda de intenção durante a agressão e passa a querer matá-la, respondendo, ao final, somente pelo homicídio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Esse caso é de progressão criminosa: o dolo muda no curso da execução, e o crime mais grave absorve o anterior. No crime progressivo, o agente quer o resultado mais grave desde o começo e, para chegar a ele, passa necessariamente por um crime menor, como as lesões até a morte. Nos dois casos, responde só pelo crime mais grave.",
-  "pegadinha": "A consequência, responder só pelo homicídio, está correta; o erro está no nome do instituto.",
-  "conhecimento": "Crime progressivo: dolo único desde o início. Progressão criminosa: o dolo muda no meio do caminho.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-07",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Especialidade e pena mais branda",
-  "dificuldade": 5,
-  "raciocinio": "Compare os elementos dos tipos: o que tem tudo do outro e mais um detalhe prevalece, seja qual for a pena.",
-  "enunciado": "A norma especial prevalece sobre a geral mesmo quando comina pena mais branda, pois a especialidade decorre da comparação abstrata dos elementos dos tipos, e não da gravidade das sanções previstas em cada um.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na especialidade, a norma especial tem todos os elementos da geral e mais algum elemento especializante. Essa relação se vê em abstrato, só lendo os dois tipos, antes de qualquer caso concreto, e não depende de qual pena é maior. Por isso o tipo especial se aplica ainda que puna com menos rigor.",
-  "pegadinha": "A intuição de que deve valer sempre a norma mais severa é justamente o que o item derruba.",
-  "conhecimento": "Especialidade: comparação abstrata dos tipos; a pena maior ou menor não importa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-08",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Subsidiariedade expressa e tácita",
-  "dificuldade": 5,
-  "raciocinio": "Se o tipo menor está contido no maior como meio ou elemento, há subsidiariedade, com ou sem ressalva escrita.",
-  "enunciado": "A subsidiariedade só pode ser reconhecida quando o tipo penal menos grave contém cláusula expressa de reserva, como a ressalva de que o fato não constitua crime mais grave, inexistindo subsidiariedade tácita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A subsidiariedade pode ser expressa, quando a própria lei faz a ressalva, ou tácita, quando o tipo menos grave funciona como elemento ou meio de execução de outro mais grave, sem previsão escrita. Por exemplo, o constrangimento ilegal fica afastado quando a violência ou a ameaça serve ao roubo.",
-  "pegadinha": "A cláusula expressa é o exemplo mais lembrado, e o item a transforma em requisito.",
-  "conhecimento": "Subsidiariedade expressa: ressalva na lei. Tácita: o tipo menor cabe dentro do maior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-09",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Pós-fato impunível",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o fato posterior criou nova lesão a outro bem ou a outra vítima; se não criou, é absorvido.",
-  "enunciado": "Quem furta um aparelho e, dias depois, o destrói para não deixar vestígios responde apenas pelo furto, sendo a destruição pós-fato impunível, já que não atinge bem jurídico de vítima diversa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A destruição da coisa já subtraída é desdobramento do furto: atinge o mesmo patrimônio da mesma vítima, que já tinha sido lesado. Por isso o dano posterior é absorvido pela consunção, na forma de pós-fato impunível. Se o fato posterior atingisse outra vítima ou outro bem jurídico, haveria novo crime.",
-  "pegadinha": "A destruição é, isoladamente, um crime de dano, o que leva a pensar em dois crimes.",
-  "conhecimento": "Fato posterior contra o mesmo bem e a mesma vítima: pós-fato impunível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-10",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Consunção e crime-fim de pena menor",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o falso perdeu toda a utilidade depois do crime-fim; se perdeu, é absorvido.",
-  "enunciado": "Segundo o STJ, o uso de documento falso que se exaure no descaminho, sem outra potencialidade lesiva, é absorvido por este, ainda que o crime-fim tenha pena menor que a cominada ao crime-meio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Em tese fixada em recurso repetitivo, o STJ aplicou a consunção ao falso usado apenas para iludir o pagamento do tributo no descaminho, mesmo sendo menor a pena do descaminho. O que importa é que o falso se esgote no crime-fim. A mesma lógica vale para o falso que se exaure no estelionato (Súmula 17 do STJ).",
-  "pegadinha": "A ideia de que o crime mais grave não pode ser absorvido pelo mais leve parece intuitiva, mas não é a regra.",
-  "conhecimento": "A consunção olha a relação de meio e fim, e não qual pena é maior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-11",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Alternatividade",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se é o mesmo objeto e o mesmo contexto; se for, há um só crime.",
-  "enunciado": "Quem adquire um veículo sabendo ser produto de crime e, em seguida, o transporta e o oculta em galpão responde por três receptações em concurso material, porque cada verbo do tipo constitui crime autônomo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A receptação é tipo misto alternativo, de ação múltipla ou conteúdo variado: adquirir, receber, transportar, conduzir ou ocultar a mesma coisa, no mesmo contexto, configura crime único. É o princípio da alternatividade. Os vários verbos podem pesar na pena-base, mas não multiplicam o crime.",
-  "pegadinha": "Contar um crime por verbo parece rigoroso, mas ignora a alternatividade.",
-  "conhecimento": "Vários verbos do mesmo tipo, mesmo objeto e mesmo contexto: crime único.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-12",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo, culpa e crime preterdoloso",
-  "subassunto": "Culpa imprópria",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o agente queria o resultado; se queria, mas por erro evitável, é culpa imprópria.",
-  "enunciado": "Quem, por erro evitável, supõe estar sendo atacado e atira para matar o suposto agressor responde por crime culposo, se previsto, e admite-se tentativa nessa culpa imprópria, já que o resultado foi querido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na culpa imprópria, por extensão ou assimilação, o agente quer o resultado, mas age por erro evitável sobre uma situação que, se existisse, tornaria a ação legítima. A lei manda puni-lo a título de culpa. Como há vontade dirigida ao resultado, admite-se tentativa, exceção à regra de que crime culposo não a admite.",
-  "pegadinha": "A regra geral é que crime culposo não admite tentativa; esta é a exceção.",
-  "conhecimento": "Culpa imprópria: resultado querido, punição a título de culpa e tentativa possível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-13",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo, culpa e crime preterdoloso",
-  "subassunto": "Dolo alternativo",
-  "dificuldade": 5,
-  "raciocinio": "Veja qual era o resultado mais grave aceito; é por ele que o agente responde, consumado ou tentado.",
-  "enunciado": "Quem dispara contra a vítima aceitando, indiferentemente, feri-la ou matá-la, e apenas a fere, responde por lesão corporal consumada, pois, no dolo alternativo, prevalece o resultado efetivamente produzido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No dolo alternativo, a vontade se dirige a um ou outro resultado com a mesma intensidade. A doutrina majoritária entende que o agente responde pelo resultado mais grave que aceitou: se apenas feriu, responde por tentativa de homicídio, já que também quis matar.",
-  "pegadinha": "Parece justo punir só o que aconteceu, mas a vontade de matar também existia.",
-  "conhecimento": "Dolo alternativo: responde pelo resultado mais grave querido, ainda que tentado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-14",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo, culpa e crime preterdoloso",
-  "subassunto": "Preterdolo e tentativa",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o resultado mais grave era querido; se não era, não há como tentá-lo.",
-  "enunciado": "Por ser culposo o resultado agravador, o crime preterdoloso não admite tentativa: se a vítima da agressão dolosa sobrevive, o agressor responde pela lesão corporal, e não por tentativa de lesão seguida de morte.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No preterdolo há dolo na conduta anterior e culpa no resultado mais grave. Como não se tenta o que não se quer, não existe tentativa do resultado culposo. Se a morte não ocorre, sobra apenas o crime doloso antecedente, a lesão corporal, com a gravidade que tiver causado.",
-  "pegadinha": "A expressão tentativa de lesão seguida de morte soa técnica, mas descreve algo que não existe.",
-  "conhecimento": "Preterdolo: dolo antes, culpa depois; não admite tentativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-15",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Dolo, culpa e crime preterdoloso",
-  "subassunto": "Dolo genérico e específico",
-  "dificuldade": 5,
-  "raciocinio": "Procure no tipo uma finalidade além do verbo; se ela falta no caso, não há crime.",
-  "enunciado": "Quem subtrai veículo alheio só para dar uma volta e o devolve intacto, logo depois, no mesmo local, pratica furto, pois o dolo genérico de subtrair basta à tipicidade, sendo irrelevante a finalidade de ficar com a coisa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O furto exige, além da vontade de subtrair, uma finalidade especial: ter a coisa para si ou para outrem, de forma definitiva. Sem esse elemento subjetivo especial, antes chamado dolo específico, o fato é atípico. É o chamado furto de uso, quando a coisa é devolvida rapidamente, intacta e no mesmo lugar.",
-  "pegadinha": "O item diz que o dolo genérico basta, ignorando o fim especial que o tipo exige.",
-  "conhecimento": "Quando o tipo exige finalidade especial, a vontade de praticar o verbo não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-16",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Concurso de pessoas",
-  "subassunto": "Autoria mediata",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o executor é culpável; se não é, quem o manipulou é o autor do crime.",
-  "enunciado": "Quem convence pessoa com grave doença mental, incapaz de entender o caráter ilícito do fato, a incendiar a casa de um desafeto é autor mediato do crime, e não partícipe, pois usa o executor como mero instrumento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na autoria mediata, o agente domina o fato usando outra pessoa que age sem culpabilidade, como o inimputável, o coagido de forma irresistível ou quem foi induzido em erro. Não há concurso de pessoas com o executor: o autor mediato responde pelo crime como se o tivesse executado.",
-  "pegadinha": "Como o agente só convence, parece participação por induzimento, mas o executor não tem culpabilidade.",
-  "conhecimento": "Executor sem culpabilidade usado como instrumento: quem o usa é autor mediato.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-17",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Concurso de pessoas",
-  "subassunto": "Domínio do fato",
-  "dificuldade": 5,
-  "raciocinio": "Procure a prova do controle efetivo; sem ela, a imputação seria objetiva, o que o Direito Penal proíbe.",
-  "enunciado": "Pela teoria do domínio do fato, o dirigente de uma empresa pode ser punido como autor de crime cometido por subordinados com base apenas na posição hierárquica, dispensando-se a prova de que tenha controlado a conduta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A teoria do domínio do fato serve para dizer quem é autor, isto é, quem controla se e como o crime acontece. Ela não autoriza responsabilidade penal objetiva. O STJ já decidiu que o simples cargo de direção não basta: é preciso demonstrar que o agente efetivamente comandou, determinou ou controlou a prática do crime.",
-  "pegadinha": "A teoria é associada a chefes e mandantes, e o item usa isso para sugerir punição pelo simples posto.",
-  "conhecimento": "Domínio do fato exige controle real da conduta, nunca apenas o cargo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-18",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Concurso de pessoas",
-  "subassunto": "Participação de menor importância",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o agente executou o verbo do tipo; se executou, é coautor e não tem a redução.",
-  "enunciado": "A redução de pena de um sexto a um terço prevista para a participação de menor importância é restrita ao partícipe, não alcançando o coautor que executou o núcleo do tipo, ainda que sua contribuição tenha sido pequena.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Código Penal fala em participação de menor importância. O STJ entende que ela não se aplica ao coautor, porque quem realiza o verbo do tipo ou divide o domínio do fato não tem atuação secundária. A redução fica para o partícipe cuja colaboração foi pouco relevante para o crime.",
-  "pegadinha": "A ideia de contribuição pequena serve tanto para um quanto para o outro, mas a regra vale só para o partícipe.",
-  "conhecimento": "Menor importância: só para o partícipe; o coautor não tem essa redução.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-19",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Tentativa, desistência e crime impossível",
-  "subassunto": "Flagrante esperado",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a ideia do crime partiu dos autores; se partiu e a polícia só esperou, há tentativa.",
-  "enunciado": "Avisados de que um grupo roubaria um caminhão de cargas, policiais ficaram de tocaia sem incentivar ninguém e prenderam os autores no início da execução; segundo súmula do STF, há crime impossível, por ser inviável a consumação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A súmula do STF trata do flagrante preparado: a polícia provoca o crime e, ao mesmo tempo, torna impossível a consumação. No caso, a polícia só aguardou, sem induzir ninguém: é flagrante esperado, válido, e os presos respondem por tentativa de roubo.",
-  "pegadinha": "Nos dois casos a consumação foi barrada pela polícia; o que muda é quem provocou o crime.",
-  "conhecimento": "Polícia que induz e impede a consumação: crime impossível. Polícia que só aguarda: flagrante válido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-20",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Tentativa, desistência e crime impossível",
-  "subassunto": "Impropriedade relativa do objeto",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se havia algo a ser subtraído naquela situação; se havia, a impropriedade é relativa.",
-  "enunciado": "O batedor de carteiras que enfia a mão no bolso vazio da vítima, quando o dinheiro estava em outro bolso, responde por tentativa de furto, pois a impropriedade do objeto é apenas relativa, e não absoluta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime impossível exige meio absolutamente ineficaz ou objeto absolutamente impróprio. Se a vítima tinha dinheiro consigo, o objeto existia e podia ser atingido; a frustração foi acidental. Pela teoria objetiva temperada, a impropriedade relativa leva à tentativa punível. Seria crime impossível se a vítima não levasse nada.",
-  "pegadinha": "O bolso estava vazio, e isso induz a pensar em objeto impróprio.",
-  "conhecimento": "Objeto ausente por completo: crime impossível. Objeto presente, mas não alcançado: tentativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase nominal e período",
-  "dificuldade": 5,
-  "raciocinio": "Separe os avisos e procure verbos em cada um.",
-  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
-  "pegadinha": "Um nome de ação pode parecer verbo.",
-  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Limites da oração",
-  "dificuldade": 5,
-  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
-  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
-  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
-  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem indireta com complemento antecipado",
-  "dificuldade": 5,
-  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
-  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
-  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
-  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Locução verbal e infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
-  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
-  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
-  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período simples e termos em série",
-  "dificuldade": 5,
-  "raciocinio": "Examine o que cada ocorrência de “e” une.",
-  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
-  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
-  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período composto por coordenação",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
-  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
-  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
-  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período misto com oração intercalada",
-  "dificuldade": 5,
-  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
-  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
-  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
-  "conhecimento": "O período misto reúne subordinação e coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem direta e sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
-  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
-  "pegadinha": "Há duas diferenças em relação à ordem direta.",
-  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Subordinação em sequência",
-  "dificuldade": 5,
-  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
-  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
-  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
-  "conhecimento": "A classificação como misto exige que também haja coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Oração com particípio",
-  "dificuldade": 5,
-  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
-  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
-  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
-  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase verbal com oração no lugar de um nome",
-  "dificuldade": 5,
-  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
-  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
-  "pegadinha": "A atividade descrita no começo parece um simples nome.",
-  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Valor adversativo de “e”",
-  "dificuldade": 5,
-  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
-  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
-  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
-  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Coordenação assindética e sindética",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
-  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
-  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
-  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Explicação de uma hipótese",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
-  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
-  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
-  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Alternância entre orações",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
-  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
-  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
-  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-16",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conclusão e explicação com “pois”",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
-  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
-  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
-  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-17",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Independência sintática e retomada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
-  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
-  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
-  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-18",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Causa de um acontecimento",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
-  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
-  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
-  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-19",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Adição de fatos negativos",
-  "dificuldade": 5,
-  "raciocinio": "Teste o sentido de “e também não” no lugar de “nem”.",
-  "enunciado": "“Não houve alteração no trajeto nem aumentou o tempo de viagem.” A oração cujo verbo é “aumentou” classifica-se como coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Identifique “houve” e “aumentou”. O que se acrescenta à informação sobre o trajeto? O tempo de viagem também não aumentou. “Nem” liga as orações e soma duas negativas, o que caracteriza a adição.",
-  "pegadinha": "A presença de duas negativas pode sugerir exclusão entre possibilidades.",
-  "conhecimento": "A conjunção “nem” pode somar uma negação a outra.",
   "origem": "inedita"
  }
 ];
