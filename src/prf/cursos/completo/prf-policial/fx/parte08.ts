@@ -2503,6 +2503,506 @@ export const FX_08: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-con-06-1-01",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "pessoa jurídica paciente",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem sofre a coação na locomoção.",
+  "enunciado": "A pessoa jurídica pode impetrar habeas corpus e também figurar como paciente, quando a coação ilegal atingir a liberdade de locomoção de seus dirigentes no exercício da gestão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pessoa jurídica pode impetrar o habeas corpus em favor de alguém. Mas paciente, quem sofre a coação na locomoção, só pode ser pessoa física. A coação contra os dirigentes faz deles os pacientes.",
+  "pegadinha": "A primeira parte está certa e esconde o erro.",
+  "conhecimento": "HC: pessoa jurídica impetra, mas nunca é paciente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-02",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "HC contra particular",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual liberdade está sendo atingida.",
+  "enunciado": "Cabe habeas corpus contra hospital particular que impede a saída de paciente até que a conta da internação seja paga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O habeas corpus pode ser impetrado contra autoridade e também contra particular. Reter alguém por dívida é coação ilegal à liberdade de locomoção.",
+  "pegadinha": "O MS exige autoridade, e isso confunde com o HC.",
+  "conhecimento": "HC cabe contra autoridade ou particular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-03",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "pena de multa",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há risco real à locomoção.",
+  "enunciado": "Cabe habeas corpus contra decisão condenatória a pena exclusivamente de multa, pois o inadimplemento pode ser convertido em restrição da liberdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 693 do STF afasta o habeas corpus contra decisão condenatória a pena de multa ou em processo cuja única pena prevista seja a multa. A multa não pode virar prisão, então não há risco à locomoção.",
+  "pegadinha": "A ideia de conversão em prisão parece justificar o HC.",
+  "conhecimento": "Não cabe HC contra pena só de multa (Súmula 693).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-04",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "punição disciplinar militar",
+  "dificuldade": 5,
+  "raciocinio": "Separar mérito de legalidade.",
+  "enunciado": "Embora não caiba habeas corpus para discutir o mérito das punições disciplinares militares, é possível impetrá-lo para examinar a legalidade da punição, como a competência de quem a aplicou e a previsão da sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 142, § 2º, veda o HC sobre o mérito da punição disciplinar militar. O controle de legalidade continua possível: competência, rito e pena prevista em norma.",
+  "pegadinha": "A vedação do art. 142 parece absoluta.",
+  "conhecimento": "Punição militar: HC não discute mérito, mas discute legalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-05",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "sigilo em processo fiscal",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza do procedimento.",
+  "enunciado": "Contra a quebra de sigilo bancário determinada em procedimento administrativo fiscal, o remédio adequado é o habeas corpus, por haver ofensa indireta à liberdade de locomoção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cabe HC contra quebra de sigilo em procedimento criminal, porque pode levar à prisão. No procedimento administrativo, não há risco à locomoção: o remédio é o mandado de segurança.",
+  "pegadinha": "A ofensa indireta realmente admite HC, mas só no campo criminal.",
+  "conhecimento": "Quebra de sigilo: procedimento criminal = HC; administrativo = MS.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-06",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "matéria de direito",
+  "dificuldade": 5,
+  "raciocinio": "Separar dúvida sobre fatos de dúvida sobre o direito.",
+  "enunciado": "A controvérsia sobre matéria de direito não impede a concessão de mandado de segurança, desde que os fatos estejam comprovados de plano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Direito líquido e certo é o que se prova com documentos já prontos. A discussão jurídica, mesmo complexa, não afasta o MS (Súmula 625). O que impede é precisar produzir provas.",
+  "pegadinha": "Direito líquido e certo parece direito sem discussão.",
+  "conhecimento": "Controvérsia jurídica não impede MS; falta de prova pronta impede (Súmula 625).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-07",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "desistência",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a regra específica do MS.",
+  "enunciado": "Proferida a sentença de mérito no mandado de segurança, a desistência pelo impetrante passa a depender da concordância da autoridade coatora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O impetrante pode desistir do MS a qualquer tempo, mesmo após a sentença, sem concordância da outra parte. É entendimento do STF próprio do mandado de segurança.",
+  "pegadinha": "A regra do processo civil comum exige concordância e confunde.",
+  "conhecimento": "MS: desistência a qualquer tempo, sem concordância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-08",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "depositário infiel",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o efeito do tratado supralegal.",
+  "enunciado": "Embora a Constituição ainda mencione a prisão civil do depositário infiel, essa prisão é ilícita qualquer que seja a modalidade do depósito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Convenção Americana sobre Direitos Humanos, com status supralegal, paralisou as leis que regulavam essa prisão. A Súmula Vinculante 25 a declara ilícita. Hoje só a prisão do devedor de alimentos é aplicada.",
+  "pegadinha": "O texto constitucional ainda prevê a hipótese.",
+  "conhecimento": "SV 25: prisão do depositário infiel é ilícita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-09",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "audiência de custódia",
+  "dificuldade": 5,
+  "raciocinio": "Separar comunicação da prisão e apresentação ao juiz.",
+  "enunciado": "O preso em flagrante deve ser apresentado ao juiz em até vinte e quatro horas, e a falta dessa audiência pode ser questionada por habeas corpus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A audiência de custódia foi reforçada pelo STF e está no CPP. O prazo é de vinte e quatro horas. Sem ela, cabe habeas corpus.",
+  "pegadinha": "O prazo pode ser confundido com o da comunicação, que é imediata.",
+  "conhecimento": "Audiência de custódia: até 24 horas; falta dela, HC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-10",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "etilômetro",
+  "dificuldade": 5,
+  "raciocinio": "Separar dever de fazer o teste e efeito da recusa.",
+  "enunciado": "Como ninguém é obrigado a produzir prova contra si, a recusa do condutor em realizar o teste do etilômetro não pode gerar nenhuma sanção ao motorista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O condutor não é obrigado a soprar o etilômetro. Mas a recusa gera as sanções administrativas previstas no CTB. A garantia afasta a obrigação de fazer o teste, não as consequências administrativas da recusa.",
+  "pegadinha": "A garantia contra a autoincriminação parece afastar qualquer sanção.",
+  "conhecimento": "Recusa ao etilômetro é permitida, mas gera sanções administrativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-11",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "pessoa indicada",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o texto completo do inciso LXII.",
+  "enunciado": "A Constituição exige que a prisão seja comunicada imediatamente à família do preso, sem admitir que ele indique outra pessoa para receber a comunicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso LXII manda comunicar a prisão à família do preso ou à pessoa por ele indicada. Se o preso não indica ninguém, não há violação.",
+  "pegadinha": "A palavra família parece ser a única opção.",
+  "conhecimento": "Comunicação: família ou pessoa indicada pelo preso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-12",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias do preso e da prisão",
+  "subassunto": "crime inafiançável",
+  "dificuldade": 5,
+  "raciocinio": "Separar fiança de liberdade provisória.",
+  "enunciado": "O fato de o crime ser inafiançável não impede a concessão de liberdade provisória sem fiança, pois ninguém será levado à prisão ou nela mantido quando a lei admitir liberdade provisória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Inafiançável significa que não cabe fiança. Não significa que o preso deve ficar preso. A liberdade provisória sem fiança continua possível.",
+  "pegadinha": "Inafiançável parece sinônimo de prisão obrigatória.",
+  "conhecimento": "Inafiançável não impede liberdade provisória sem fiança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-13",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data, mandado de injunção e ação popular",
+  "subassunto": "vista de processo",
+  "dificuldade": 5,
+  "raciocinio": "Separar registro de dados e processo.",
+  "enunciado": "O habeas data é o remédio adequado para garantir ao servidor vista de processo administrativo disciplinar instaurado contra ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O habeas data serve para conhecer, retificar ou anotar dados da própria pessoa em registros. Vista de processo administrativo se garante por mandado de segurança.",
+  "pegadinha": "O processo é sobre o próprio servidor, o que lembra dados pessoais.",
+  "conhecimento": "Vista de processo administrativo: MS, não habeas data.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-14",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data, mandado de injunção e ação popular",
+  "subassunto": "injunção coletiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar as novidades da Lei 13.300/2016.",
+  "enunciado": "A Defensoria Pública pode impetrar mandado de injunção coletivo quando a tutela for relevante para a promoção dos direitos humanos e a defesa dos necessitados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.300/2016 incluiu o Ministério Público e a Defensoria entre os legitimados ao MI coletivo. A Defensoria atua para promover direitos humanos e defender os necessitados.",
+  "pegadinha": "A Defensoria não aparece no MS coletivo, o que confunde.",
+  "conhecimento": "MI coletivo: MP, partido, sindicato, entidade de classe, associação e Defensoria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-15",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas data, mandado de injunção e ação popular",
+  "subassunto": "foro na ação popular",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza da ação.",
+  "enunciado": "A ação popular proposta contra ato lesivo praticado pelo Presidente da República deve ser processada e julgada originariamente pelo STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na ação popular não há foro privilegiado. A ação contra o Presidente ou um parlamentar corre na primeira instância.",
+  "pegadinha": "O foro do Presidente em crimes comuns confunde.",
+  "conhecimento": "Ação popular: sem foro privilegiado, 1ª instância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-16",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "ordem das emendas",
+  "dificuldade": 5,
+  "raciocinio": "Separar o caput do parágrafo único.",
+  "enunciado": "Dos direitos sociais incluídos por emenda no caput do art. 6º, a moradia foi o primeiro e o transporte, o mais recente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A moradia entrou em 2000, a alimentação em 2010 e o transporte em 2015. Depois veio a renda básica familiar, mas no parágrafo único, não no caput.",
+  "pegadinha": "A renda básica parece o acréscimo mais recente do caput.",
+  "conhecimento": "Caput do art. 6º: moradia (2000), alimentação (2010), transporte (2015).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-17",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "renda básica",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o programa é permanente.",
+  "enunciado": "A pessoa em situação de vulnerabilidade social terá direito a renda básica familiar, garantida pelo poder público em programa temporário de transferência de renda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 6º fala em programa permanente de transferência de renda. As normas e os requisitos de acesso ficam para a lei, observada a responsabilidade fiscal.",
+  "pegadinha": "O público-alvo está certo e o erro fica no tipo de programa.",
+  "conhecimento": "Renda básica familiar: programa permanente (art. 6º, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-18",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "maternidade e infância",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o alcance do art. 60, § 4º, IV.",
+  "enunciado": "A proteção à maternidade e à infância, por ser direito fundamental, está protegida como cláusula pétrea contra emendas tendentes a aboli-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os direitos e garantias individuais são cláusula pétrea. O STF reconhece que a proteção à maternidade e à infância entra nessa proteção.",
+  "pegadinha": "Muitos acham que só o art. 5º é cláusula pétrea.",
+  "conhecimento": "Proteção à maternidade e à infância: cláusula pétrea.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-19",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "mínimo existencial",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual ideia limita a outra.",
+  "enunciado": "Demonstrada objetivamente a falta de recursos, o Estado pode invocar a reserva do possível para deixar de garantir o mínimo existencial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O mínimo existencial é limite à reserva do possível. O Estado só pode alegar falta de recursos depois de garantir esse mínimo de condições para uma vida digna.",
+  "pegadinha": "A prova objetiva da falta de recursos é mesmo exigida, o que confunde.",
+  "conhecimento": "A reserva do possível não afasta o mínimo existencial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-20",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "obras em presídios",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a atuação excepcional do Judiciário.",
+  "enunciado": "O Judiciário pode determinar à Administração a realização de obras emergenciais em presídios para garantir a integridade física e moral dos presos, sem que a reserva do possível ou a separação dos Poderes sirvam de obstáculo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF admitiu a ordem judicial para obras emergenciais em presídios. A integridade dos presos é direito fundamental. A falta de verba e a separação dos Poderes não afastam esse dever.",
+  "pegadinha": "A separação dos Poderes parece impedir a ordem.",
+  "conhecimento": "Judiciário pode mandar fazer obras emergenciais em presídios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-21",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "medicamento experimental",
+  "dificuldade": 5,
+  "raciocinio": "Separar experimental de sem registro.",
+  "enunciado": "Comprovada a inexistência de tratamento alternativo, o Estado pode ser obrigado judicialmente a fornecer medicamento experimental ao paciente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF fixou que o Estado não é obrigado a fornecer medicamento experimental. A exceção para remédio sem registro vale para remédio já testado e com registro pedido, não para o experimental.",
+  "pegadinha": "A falta de alternativa parece abrir exceção.",
+  "conhecimento": "Medicamento experimental: não pode ser exigido do Estado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-22",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "ação contra a União",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o medicamento tem registro.",
+  "enunciado": "A ação judicial para obter medicamento sem registro na agência de vigilância sanitária deve ser proposta contra a União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, quando o medicamento não tem registro, a ação deve ir contra a União. O fornecimento só cabe em casos excepcionais, como a demora irrazoável da agência em analisar o pedido.",
+  "pegadinha": "A solidariedade entre os entes na saúde confunde.",
+  "conhecimento": "Medicamento sem registro: ação contra a União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-23",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "vedação ao retrocesso",
+  "dificuldade": 5,
+  "raciocinio": "Ver se houve compensação.",
+  "enunciado": "A vedação ao retrocesso social impede o legislador de reduzir o nível de proteção de um direito social já concretizado, ainda que institua alternativa ou compensação equivalente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A vedação ao retrocesso atinge a medida que anula ou aniquila o núcleo essencial do direito sem criar alternativa ou compensação. Com alternativa equivalente, a mudança pode ser válida.",
+  "pegadinha": "A ideia de proteção máxima parece proibir toda mudança.",
+  "conhecimento": "Retrocesso vedado: redução sem alternativa ou compensação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-24",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "ordem pública",
+  "dificuldade": 5,
+  "raciocinio": "Ver a natureza da norma.",
+  "enunciado": "As normas que asseguram direitos sociais são de ordem pública, razão pela qual não podem ser afastadas pela vontade das partes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As normas de direitos sociais são imperativas. Um contrato não pode afastá-las. Elas protegem a parte mais fraca da relação.",
+  "pegadinha": "A autonomia da vontade parece permitir a renúncia.",
+  "conhecimento": "Normas de direitos sociais: ordem pública, imperativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-1-25",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "origem",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual Estado os direitos sociais exigem.",
+  "enunciado": "Os direitos sociais surgiram com a consolidação do Estado liberal, como afirmação das liberdades negativas diante do poder absoluto do monarca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As liberdades negativas são de primeira geração. Os direitos sociais nasceram da crise do Estado liberal, com a industrialização e as condições precárias de trabalho. Surgiu então o Estado Social.",
+  "pegadinha": "O item descreve a origem dos direitos de 1ª geração.",
+  "conhecimento": "Direitos sociais: crise do Estado liberal e nascimento do Estado Social.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-08-1-01",
   "materia": "transito",
   "aula": "transito-02",
@@ -5450,506 +5950,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "O documento expedido com irregularidade é cancelado, e não cassado. A cassação é penalidade por conduta do condutor habilitado. O cancelamento desfaz um documento que nem deveria existir.",
   "pegadinha": "Cancelamento e cassação retiram o documento, mas são institutos diferentes.",
   "conhecimento": "Irregularidade na expedição: cancelamento pela autoridade expedidora (art. 263, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-05",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "meios de prova",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a norma limita o tipo de prova.",
-  "enunciado": "A prova de que o condutor dirigiu durante a suspensão pode ser feita por qualquer meio admitido em direito, não se restringindo ao flagrante constatado pelo agente em uma abordagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A resolução aceita qualquer meio de prova admitido em direito. A abordagem é a forma mais comum, mas não a única. Imagens e documentos, por exemplo, também podem demonstrar quem dirigia.",
-  "pegadinha": "Tratar a abordagem como requisito absoluto da cassação.",
-  "conhecimento": "Dirigir suspenso: prova por qualquer meio admitido em direito (Res. 723/2018).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-06",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "condenação ainda recorrível",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a decisão já é definitiva.",
-  "enunciado": "A condenação por receptação praticada com o uso de veículo, quando confirmada em segunda instância, autoriza a cassação da habilitação por cinco anos, mesmo que ainda caiba recurso aos tribunais superiores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 278-A do CTB exige decisão judicial transitada em julgado. Enquanto couber recurso, a cassação com esse fundamento não é possível. Nessa fase, o juiz pode, no máximo, decretar medida cautelar.",
-  "pegadinha": "O crime e o prazo estão certos, e o erro está no momento.",
-  "conhecimento": "Art. 278-A: cassação por 5 anos só com condenação transitada em julgado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-07",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "condenado sem habilitação",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o condenado tinha habilitação.",
-  "enunciado": "Quem nunca foi habilitado e é condenado em definitivo por descaminho praticado com o uso de veículo fica proibido de obter a habilitação para dirigir pelo prazo de cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Não é possível cassar um documento que não existe. Por isso o art. 278-A prevê outra consequência para quem não tem habilitação: a proibição de obtê-la por cinco anos.",
-  "pegadinha": "Concluir que, sem documento para cassar, não há nenhuma consequência.",
-  "conhecimento": "Art. 278-A: cassação para o habilitado; proibição de obter para o não habilitado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-08",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "momento de abrir o processo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se uma decisão depende da outra.",
-  "enunciado": "Flagrado o condutor dirigindo com o direito suspenso, o processo de cassação deve ser aberto de imediato, e corre ao mesmo tempo que a defesa apresentada contra a multa por essa infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O processo de cassação só é aberto depois de esgotada a defesa da infração cometida durante a suspensão. Se a multa cair, a cassação perde sua base. Correr ao mesmo tempo é regra de outro caso: multa e suspensão específica.",
-  "pegadinha": "Levar para a cassação a regra dos processos ao mesmo tempo, própria da suspensão.",
-  "conhecimento": "Cassação por dirigir suspenso: aberta após o fim da defesa da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-09",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "volta após a cassação",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que se exige ao fim de cada penalidade.",
-  "enunciado": "Depois de dois anos da cassação por reincidência, o condutor não recupera a habilitação só com o curso de reciclagem, pois a reabilitação exige todos os exames necessários à habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O curso de reciclagem basta para quem cumpriu a suspensão por pontos. Na cassação, a pessoa perde o documento e precisa fazer de novo todos os exames. Até concluí-los, continua sem poder dirigir.",
-  "pegadinha": "Trocar a exigência da suspensão pela da cassação.",
-  "conhecimento": "Reabilitação: 2 anos, mais todos os exames necessários à habilitação (art. 263, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-10",
-  "materia": "transito",
-  "aula": "transito-20",
-  "topico": "Vidros e películas",
-  "subassunto": "isenção do blindado",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o veículo tem regra própria.",
-  "enunciado": "O automóvel blindado pode ter transmitância luminosa inferior a 70% no para-brisa sem cometer infração por esse motivo, isenção que alcança também os vidros de reposição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O vidro blindado é mais grosso e deixa passar menos luz. Por isso a norma o dispensa do mínimo de 70% e do tipo comum de vidro de segurança. A dispensa vale igualmente quando o vidro é trocado.",
-  "pegadinha": "Aplicar o limite de 70% a todo para-brisa, sem exceção.",
-  "conhecimento": "Blindado: isento do mínimo de 70%, inclusive nos vidros de reposição (Res. 960/2022).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-11",
-  "materia": "transito",
-  "aula": "transito-20",
-  "topico": "Vidros e películas",
-  "subassunto": "película refletiva atrás",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a regra fala de escurecimento ou de reflexo.",
-  "enunciado": "A película refletiva, vedada no para-brisa e nas laterais dianteiras, é admitida no vidro traseiro, desde que o veículo tenha retrovisores externos dos dois lados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A película refletiva é proibida em qualquer vidro do veículo. Os retrovisores dos dois lados liberam apenas o escurecimento do vidro traseiro com película não refletiva. Eles não mudam a proibição.",
-  "pegadinha": "A condição dos dois retrovisores existe, mas trata da transmitância do vidro traseiro.",
-  "conhecimento": "Película refletiva: proibida em todos os vidros, seja qual for a transmitância.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase nominal e período",
-  "dificuldade": 5,
-  "raciocinio": "Separe os avisos e procure verbos em cada um.",
-  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
-  "pegadinha": "Um nome de ação pode parecer verbo.",
-  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Limites da oração",
-  "dificuldade": 5,
-  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
-  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
-  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
-  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem indireta com complemento antecipado",
-  "dificuldade": 5,
-  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
-  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
-  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
-  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Locução verbal e infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
-  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
-  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
-  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período simples e termos em série",
-  "dificuldade": 5,
-  "raciocinio": "Examine o que cada ocorrência de “e” une.",
-  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
-  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
-  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período composto por coordenação",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
-  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
-  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
-  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período misto com oração intercalada",
-  "dificuldade": 5,
-  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
-  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
-  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
-  "conhecimento": "O período misto reúne subordinação e coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem direta e sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
-  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
-  "pegadinha": "Há duas diferenças em relação à ordem direta.",
-  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Subordinação em sequência",
-  "dificuldade": 5,
-  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
-  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
-  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
-  "conhecimento": "A classificação como misto exige que também haja coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Oração com particípio",
-  "dificuldade": 5,
-  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
-  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
-  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
-  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase verbal com oração no lugar de um nome",
-  "dificuldade": 5,
-  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
-  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
-  "pegadinha": "A atividade descrita no começo parece um simples nome.",
-  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Valor adversativo de “e”",
-  "dificuldade": 5,
-  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
-  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
-  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
-  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Coordenação assindética e sindética",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
-  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
-  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
-  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Explicação de uma hipótese",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
-  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
-  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
-  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Alternância entre orações",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
-  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
-  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
-  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-16",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conclusão e explicação com “pois”",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
-  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
-  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
-  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-17",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Independência sintática e retomada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
-  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
-  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
-  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-18",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Causa de um acontecimento",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
-  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
-  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
-  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
   "origem": "inedita"
  }
 ];

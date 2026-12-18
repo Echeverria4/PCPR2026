@@ -3,6 +3,506 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-especial-x15-2-05",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "meios de prova",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma limita o tipo de prova.",
+  "enunciado": "A prova de que o condutor dirigiu durante a suspensão pode ser feita por qualquer meio admitido em direito, não se restringindo ao flagrante constatado pelo agente em uma abordagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A resolução aceita qualquer meio de prova admitido em direito. A abordagem é a forma mais comum, mas não a única. Imagens e documentos, por exemplo, também podem demonstrar quem dirigia.",
+  "pegadinha": "Tratar a abordagem como requisito absoluto da cassação.",
+  "conhecimento": "Dirigir suspenso: prova por qualquer meio admitido em direito (Res. 723/2018).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x15-2-06",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "condenação ainda recorrível",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a decisão já é definitiva.",
+  "enunciado": "A condenação por receptação praticada com o uso de veículo, quando confirmada em segunda instância, autoriza a cassação da habilitação por cinco anos, mesmo que ainda caiba recurso aos tribunais superiores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 278-A do CTB exige decisão judicial transitada em julgado. Enquanto couber recurso, a cassação com esse fundamento não é possível. Nessa fase, o juiz pode, no máximo, decretar medida cautelar.",
+  "pegadinha": "O crime e o prazo estão certos, e o erro está no momento.",
+  "conhecimento": "Art. 278-A: cassação por 5 anos só com condenação transitada em julgado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x15-2-07",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "condenado sem habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o condenado tinha habilitação.",
+  "enunciado": "Quem nunca foi habilitado e é condenado em definitivo por descaminho praticado com o uso de veículo fica proibido de obter a habilitação para dirigir pelo prazo de cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Não é possível cassar um documento que não existe. Por isso o art. 278-A prevê outra consequência para quem não tem habilitação: a proibição de obtê-la por cinco anos.",
+  "pegadinha": "Concluir que, sem documento para cassar, não há nenhuma consequência.",
+  "conhecimento": "Art. 278-A: cassação para o habilitado; proibição de obter para o não habilitado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x15-2-08",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "momento de abrir o processo",
+  "dificuldade": 5,
+  "raciocinio": "Ver se uma decisão depende da outra.",
+  "enunciado": "Flagrado o condutor dirigindo com o direito suspenso, o processo de cassação deve ser aberto de imediato, e corre ao mesmo tempo que a defesa apresentada contra a multa por essa infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O processo de cassação só é aberto depois de esgotada a defesa da infração cometida durante a suspensão. Se a multa cair, a cassação perde sua base. Correr ao mesmo tempo é regra de outro caso: multa e suspensão específica.",
+  "pegadinha": "Levar para a cassação a regra dos processos ao mesmo tempo, própria da suspensão.",
+  "conhecimento": "Cassação por dirigir suspenso: aberta após o fim da defesa da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x15-2-09",
+  "materia": "transito",
+  "aula": "transito-18",
+  "topico": "Cassação da habilitação",
+  "subassunto": "volta após a cassação",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que se exige ao fim de cada penalidade.",
+  "enunciado": "Depois de dois anos da cassação por reincidência, o condutor não recupera a habilitação só com o curso de reciclagem, pois a reabilitação exige todos os exames necessários à habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O curso de reciclagem basta para quem cumpriu a suspensão por pontos. Na cassação, a pessoa perde o documento e precisa fazer de novo todos os exames. Até concluí-los, continua sem poder dirigir.",
+  "pegadinha": "Trocar a exigência da suspensão pela da cassação.",
+  "conhecimento": "Reabilitação: 2 anos, mais todos os exames necessários à habilitação (art. 263, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x15-2-10",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "isenção do blindado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o veículo tem regra própria.",
+  "enunciado": "O automóvel blindado pode ter transmitância luminosa inferior a 70% no para-brisa sem cometer infração por esse motivo, isenção que alcança também os vidros de reposição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vidro blindado é mais grosso e deixa passar menos luz. Por isso a norma o dispensa do mínimo de 70% e do tipo comum de vidro de segurança. A dispensa vale igualmente quando o vidro é trocado.",
+  "pegadinha": "Aplicar o limite de 70% a todo para-brisa, sem exceção.",
+  "conhecimento": "Blindado: isento do mínimo de 70%, inclusive nos vidros de reposição (Res. 960/2022).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x15-2-11",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "película refletiva atrás",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra fala de escurecimento ou de reflexo.",
+  "enunciado": "A película refletiva, vedada no para-brisa e nas laterais dianteiras, é admitida no vidro traseiro, desde que o veículo tenha retrovisores externos dos dois lados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A película refletiva é proibida em qualquer vidro do veículo. Os retrovisores dos dois lados liberam apenas o escurecimento do vidro traseiro com película não refletiva. Eles não mudam a proibição.",
+  "pegadinha": "A condição dos dois retrovisores existe, mas trata da transmitância do vidro traseiro.",
+  "conhecimento": "Película refletiva: proibida em todos os vidros, seja qual for a transmitância.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Frase nominal e período",
+  "dificuldade": 5,
+  "raciocinio": "Separe os avisos e procure verbos em cada um.",
+  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
+  "pegadinha": "Um nome de ação pode parecer verbo.",
+  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Limites da oração",
+  "dificuldade": 5,
+  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
+  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
+  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
+  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Ordem indireta com complemento antecipado",
+  "dificuldade": 5,
+  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
+  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
+  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
+  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Locução verbal e infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
+  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
+  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
+  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período simples e termos em série",
+  "dificuldade": 5,
+  "raciocinio": "Examine o que cada ocorrência de “e” une.",
+  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
+  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
+  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período composto por coordenação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
+  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
+  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
+  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período misto com oração intercalada",
+  "dificuldade": 5,
+  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
+  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
+  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
+  "conhecimento": "O período misto reúne subordinação e coordenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Ordem direta e sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
+  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
+  "pegadinha": "Há duas diferenças em relação à ordem direta.",
+  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Subordinação em sequência",
+  "dificuldade": 5,
+  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
+  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
+  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
+  "conhecimento": "A classificação como misto exige que também haja coordenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Oração com particípio",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
+  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
+  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
+  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Frase verbal com oração no lugar de um nome",
+  "dificuldade": 5,
+  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
+  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
+  "pegadinha": "A atividade descrita no começo parece um simples nome.",
+  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Valor adversativo de “e”",
+  "dificuldade": 5,
+  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
+  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
+  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
+  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Coordenação assindética e sindética",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
+  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
+  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
+  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Explicação de uma hipótese",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
+  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
+  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
+  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-15",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Alternância entre orações",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
+  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
+  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
+  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-16",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Conclusão e explicação com “pois”",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
+  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
+  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
+  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-17",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Independência sintática e retomada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
+  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
+  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
+  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-18",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Causa de um acontecimento",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
+  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
+  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
+  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-19",
   "materia": "pt",
   "aula": "pt-08",
@@ -5323,481 +5823,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "A recusa é infração administrativa própria: gravíssima, multa de dez vezes e suspensão por doze meses, como na infração de dirigir sob influência de álcool. Para haver crime, é preciso provar a alteração por outro meio.",
   "pegadinha": "As consequências administrativas são iguais, mas a recusa não prova o crime.",
   "conhecimento": "Recusar o teste: infração gravíssima, dez vezes e doze meses de suspensão; crime só com outra prova.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-12",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "concurso com a falta de habilitação",
-  "dificuldade": 5,
-  "enunciado": "O condutor embriagado e sem habilitação que quase atinge pedestres responde apenas pelo crime de embriaguez ao volante, que absorve o de dirigir sem habilitação, segundo entendimento sumulado do STJ.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A súmula do STJ diz o contrário: não se aplica a absorção entre esses dois crimes. Cada um tem conduta própria e protege a segurança de modo independente. O condutor responde pelos dois.",
-  "pegadinha": "A súmula existe, mas o item inverteu o que ela afirma.",
-  "conhecimento": "Embriaguez ao volante não absorve o crime de dirigir sem habilitação (Súmula 664 do STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-13",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "teste inválido",
-  "dificuldade": 5,
-  "enunciado": "Se o teste do etilômetro for considerado imprestável como prova, ainda será possível a condenação por embriaguez ao volante, desde que vídeos, testemunhas ou outro meio lícito demonstrem a alteração da capacidade psicomotora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei aceita vários meios de prova: teste, exame clínico, perícia, vídeo, testemunhas e outros admitidos em direito. Perdido o teste, sobram os demais. O acusado mantém o direito à contraprova.",
-  "pegadinha": "Sem o teste, deixa de valer o critério do número, e a prova passa a ser dos sinais.",
-  "conhecimento": "O crime pode ser provado por qualquer meio lícito, e não só pelo etilômetro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-14",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "critérios dos sinais",
-  "dificuldade": 5,
-  "enunciado": "Na falta de teste de alcoolemia, a alteração da capacidade psicomotora pode ser constatada por sinais avaliados segundo critérios próprios de cada agente, pois a lei dispensou essa hipótese de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei permite a constatação por sinais, mas na forma disciplinada pelo Contran. O agente segue os critérios da regulamentação, que pede um conjunto de sinais, e não um critério pessoal.",
-  "pegadinha": "A primeira parte é verdadeira; o erro está em dizer que não há regulamentação.",
-  "conhecimento": "Os sinais de alteração são constatados na forma disciplinada pelo Contran.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-15",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "margem do aparelho",
-  "dificuldade": 5,
-  "enunciado": "O etilômetro registrou 0,30 miligrama por litro de ar alveolar, e o valor considerado, após o desconto do erro admitido, foi de 0,26. Sem sinais de alteração, há crime, pois prevalece o valor registrado pelo aparelho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Vale o número obtido depois do desconto do erro máximo admitido. Com 0,26, o limite de 0,3 não foi atingido. Sem sinais de alteração, resta só a infração administrativa.",
-  "pegadinha": "O visor marcou o limite exato do crime, mas não é ele que decide.",
-  "conhecimento": "Para o crime, compara-se com 0,3 mg/L o valor considerado, já descontado o erro do aparelho.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-16",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "veículo não automotor",
-  "dificuldade": 5,
-  "enunciado": "Quem conduz bicicleta sem motor em estado de embriaguez, ainda que ponha em risco a segurança de pedestres, não comete o crime de embriaguez ao volante, que pressupõe a condução de veículo automotor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O texto do crime fala em conduzir veículo automotor. A bicicleta comum é movida pela força da pessoa e não se enquadra. O caso pode ter outras consequências, mas não esse crime.",
-  "pegadinha": "O risco aos pedestres não amplia o alcance da lei penal.",
-  "conhecimento": "Só há embriaguez ao volante na condução de veículo automotor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-17",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "punição administrativa e penal",
-  "dificuldade": 5,
-  "enunciado": "Aplicadas a multa e a suspensão administrativas por dirigir sob influência de álcool, fica afastada a responsabilidade criminal pelo mesmo fato, uma vez que a lei veda a dupla punição do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As esferas administrativa e penal são independentes. O mesmo fato pode gerar multa e suspensão pelo órgão de trânsito e, se preenchidos os requisitos, condenação pelo crime.",
-  "pegadinha": "A proibição de dupla punição vale dentro da mesma esfera.",
-  "conhecimento": "Punição administrativa não impede a punição criminal pelo mesmo fato.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-3-18",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Embriaguez ao volante (crime)",
-  "subassunto": "medicamento receitado",
-  "dificuldade": 5,
-  "enunciado": "O motorista que dirige com a capacidade psicomotora alterada por medicamento receitado, cuja substância seja psicoativa e determine dependência, pode responder por embriaguez ao volante, a despeito do uso lícito do produto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei não pergunta se a substância é proibida ou permitida. Basta que seja psicoativa, possa causar dependência e altere a capacidade de dirigir. A receita autoriza o tratamento, não a condução nesse estado.",
-  "pegadinha": "O álcool também é lícito, e mesmo assim gera o crime.",
-  "conhecimento": "A origem lícita da substância não afasta o crime, se houver alteração da capacidade psicomotora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-01",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "veículo de carga",
-  "dificuldade": 5,
-  "enunciado": "O caminhoneiro que, no exercício da profissão, mata alguém por culpa ao volante não se sujeita ao aumento de pena ligado ao transporte de passageiros, mas pode ter a pena agravada em razão dos cuidados especiais que a atividade exige.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O aumento de um terço à metade só alcança quem conduz veículo de transporte de passageiros. Para a carga, a lei tem outra regra: uma agravante para quem exerce profissão que exige cuidados especiais com passageiros ou carga.",
-  "pegadinha": "São dois institutos próximos, e a palavra carga só aparece na agravante.",
-  "conhecimento": "Aumento de pena: só transporte de passageiros. Agravante: passageiros ou carga.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-02",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "habilitação vencida",
-  "dificuldade": 5,
-  "enunciado": "O motorista com habilitação vencida há três meses que causa morte por culpa na direção de veículo tem a pena aumentada, uma vez que essa situação equivale, para fins penais, à de quem não possui habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aumento alcança quem não possui permissão ou habilitação. Segundo o STJ, ter o documento vencido é situação diferente, e a lei penal não pode ser ampliada contra o réu.",
-  "pegadinha": "Dirigir com o documento vencido é infração, mas não muda a pena do homicídio culposo.",
-  "conhecimento": "Habilitação vencida não gera o aumento previsto para quem não possui habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-03",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "fora da faixa",
-  "dificuldade": 5,
-  "enunciado": "Não incide o aumento de pena referente à faixa de pedestres se o homicídio culposo na direção de veículo ocorre na pista de rolamento, a poucos metros da faixa, ainda que a vítima estivesse a caminho dela.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei aumenta a pena quando o crime é praticado na faixa de pedestres ou na calçada. Perto da faixa não é na faixa. A regra que aumenta pena se interpreta de modo estrito.",
-  "pegadinha": "A proximidade sensibiliza, mas não cumpre o requisito da lei.",
-  "conhecimento": "O aumento exige que o fato ocorra na faixa de pedestres ou na calçada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-04",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "perdão judicial",
-  "dificuldade": 5,
-  "enunciado": "O pai que, por imprudência ao volante, causa a morte do próprio filho pode receber perdão judicial, ainda que o CTB não contenha dispositivo específico em vigor sobre esse benefício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O artigo do CTB sobre o tema foi vetado. Mesmo assim, aplicam-se as normas gerais do Código Penal, que permite ao juiz deixar de aplicar a pena quando as consequências do crime já atingem o autor de modo muito grave.",
-  "pegadinha": "O silêncio do CTB não proíbe o benefício, porque as normas gerais completam a lei.",
-  "conhecimento": "Cabe perdão judicial no homicídio culposo de trânsito, pela aplicação das regras do Código Penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-05",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "lesão qualificada e suspensão",
-  "dificuldade": 5,
-  "enunciado": "A lesão corporal culposa de natureza gravíssima causada por condutor embriagado é punida com reclusão de dois a cinco anos, pena que substitui a suspensão da habilitação prevista para a forma simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pena de reclusão está certa. O erro é a substituição: a lei aplica a reclusão sem prejuízo das outras penas do artigo. A suspensão ou a proibição da habilitação continua cabível.",
-  "pegadinha": "O número correto da pena distrai do erro no fim.",
-  "conhecimento": "Lesão grave ou gravíssima por condutor embriagado: reclusão de dois a cinco anos mais suspensão da habilitação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-06",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "dolo eventual",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor sob influência de álcool causa a morte de alguém, o homicídio é doloso, pois a embriaguez basta para demonstrar que ele assumiu o risco, e a forma culposa do CTB fica reservada ao condutor sóbrio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB tem uma forma qualificada de homicídio culposo justamente para quem dirige sob influência de álcool, com reclusão de cinco a oito anos. A embriaguez, sozinha, não prova que a pessoa aceitou matar. O dolo depende de outras circunstâncias do caso.",
-  "pegadinha": "O homicídio doloso é possível no trânsito, mas não é consequência automática da embriaguez.",
-  "conhecimento": "Álcool e morte, em regra: homicídio culposo qualificado, com reclusão de cinco a oito anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-07",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "socorro com risco pessoal",
-  "dificuldade": 5,
-  "enunciado": "Ameaçado de agressão por populares, o condutor que feriu um pedestre por culpa deixa o local e, na primeira base policial, pede socorro à vítima. Nessa situação, não incide o aumento de pena por falta de socorro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O aumento só cabe quando era possível socorrer sem risco pessoal. A ameaça de agressão representa esse risco. Além disso, o condutor buscou ajuda assim que pôde.",
-  "pegadinha": "Sair do local não é, sozinho, o que a lei pune com o aumento.",
-  "conhecimento": "O aumento por falta de socorro pressupõe que fosse possível ajudar sem risco pessoal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-08",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "veículo sem motor",
-  "dificuldade": 5,
-  "enunciado": "O ciclista que, em alta velocidade na calçada, atropela e mata um idoso responde pelo homicídio culposo previsto no CTB, com o aumento de pena referente ao local do fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O homicídio culposo do CTB exige a direção de veículo automotor. A bicicleta não tem essa característica. O ciclista responde pelo homicídio culposo do Código Penal, sem o aumento próprio do CTB.",
-  "pegadinha": "O detalhe da calçada é verdadeiro no CTB, mas só depois de preenchido o crime.",
-  "conhecimento": "O homicídio culposo do CTB só existe na direção de veículo automotor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-09",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "ônibus vazio",
-  "dificuldade": 5,
-  "enunciado": "O motorista de ônibus que, em serviço, retorna à garagem sem passageiros e mata um pedestre por culpa sujeita-se ao aumento de pena ligado à condução de veículo de transporte de passageiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei pede duas coisas: estar no exercício da profissão e conduzir veículo de transporte de passageiros. Não exige que haja passageiros a bordo. O STJ decide nesse sentido.",
-  "pegadinha": "A lei olha para o tipo de veículo e para o serviço, não para a lotação do momento.",
-  "conhecimento": "O aumento alcança o motorista profissional mesmo com o veículo de passageiros vazio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-10",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Homicídio e lesão culposos no trânsito",
-  "subassunto": "motorista profissional e suspensão",
-  "dificuldade": 5,
-  "enunciado": "A pena de suspensão da habilitação não pode ser aplicada ao motorista profissional condenado por homicídio culposo na direção de veículo, segundo o STF, pois impediria o exercício do trabalho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF decidiu o contrário: a suspensão aplicada ao motorista profissional é constitucional. O direito ao trabalho não é absoluto, e a própria lei prevê a pena sem distinguir a profissão do condenado.",
-  "pegadinha": "O argumento do trabalho é conhecido, mas foi rejeitado pelo tribunal.",
-  "conhecimento": "É constitucional suspender a habilitação do motorista profissional condenado por homicídio culposo no trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-11",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "recurso da suspensão cautelar",
-  "dificuldade": 5,
-  "enunciado": "Decretada pelo juiz, antes da sentença, a suspensão cautelar da habilitação do investigado, cabe recurso em sentido estrito, sem efeito suspensivo, de modo que a medida produz efeitos enquanto o recurso tramita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O juiz pode suspender a habilitação durante a investigação ou o processo, para garantir a ordem pública. Contra essa decisão cabe recurso em sentido estrito. Como ele não tem efeito suspensivo, a pessoa segue sem poder dirigir.",
-  "pegadinha": "Sem efeito suspensivo significa que a decisão vale desde já.",
-  "conhecimento": "Suspensão cautelar da habilitação: recurso em sentido estrito, sem efeito suspensivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-12",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "limite da multa reparatória",
-  "dificuldade": 5,
-  "enunciado": "A multa reparatória, calculada em dias-multa e destinada à vítima ou a seus sucessores, pode superar o prejuízo demonstrado no processo quando a capacidade econômica do condenado assim o justificar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A base de cálculo e o destino estão certos. O erro está no teto: a multa reparatória nunca passa do prejuízo material demonstrado no processo, qualquer que seja a renda do condenado.",
-  "pegadinha": "Na multa penal comum a riqueza do réu pesa; aqui o limite é o dano provado.",
-  "conhecimento": "A multa reparatória não pode ser superior ao prejuízo demonstrado no processo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-13",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "reincidente específico",
-  "dificuldade": 5,
-  "enunciado": "Ao reincidente em crime previsto no CTB o juiz aplicará a suspensão da habilitação mesmo que o novo crime, como o de omissão de socorro, não traga essa pena em seu próprio texto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime de omissão de socorro prevê só detenção ou multa. Para o reincidente em crime do CTB, porém, há regra geral que manda aplicar a suspensão, sem prejuízo das outras penas.",
-  "pegadinha": "A reincidência aqui é em crime do próprio CTB, não em qualquer crime.",
-  "conhecimento": "Reincidente em crime do CTB recebe suspensão da habilitação além das demais penas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-14",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "substituição da pena",
-  "dificuldade": 5,
-  "enunciado": "Ao substituir a prisão por pena restritiva de direitos em crime do CTB, o juiz pode escolher, de forma motivada, a prestação pecuniária em favor da vítima no lugar da prestação de serviços.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nos crimes do CTB, a lei tirou a liberdade de escolha. A pena restritiva deve ser de prestação de serviços em atividades ligadas ao socorro, ao atendimento e à recuperação de vítimas de trânsito.",
-  "pegadinha": "A prestação pecuniária existe no Código Penal, mas o CTB tem regra própria.",
-  "conhecimento": "Nos crimes do CTB, a pena substitutiva é a prestação de serviços ligada a vítimas de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-15",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "agravante das placas",
-  "dificuldade": 5,
-  "enunciado": "Quem pratica crime de trânsito ao volante de veículo sem placas tem a pena agravada, ainda que a falta de identificação não tenha contribuído para o resultado, pois a lei não exige essa relação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB lista circunstâncias que sempre agravam a pena. Usar veículo sem placas, ou com placas falsas ou adulteradas, é uma delas. A lei não pede que a falta da placa tenha causado o dano.",
-  "pegadinha": "O termo sempre está no próprio texto da lei.",
-  "conhecimento": "Veículo sem placas ou com placas falsas sempre agrava a pena dos crimes de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-16",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "vontade da vítima",
-  "dificuldade": 5,
-  "enunciado": "A lesão corporal culposa causada por condutor sóbrio, fora de disputa e a 20 km/h acima da máxima da via, é apurada independentemente de representação da vítima, por se tratar de crime de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em regra, a lesão culposa no trânsito depende de representação da vítima. Isso só é afastado em três casos: álcool ou outra substância, disputa não autorizada ou velocidade superior à máxima em 50 km/h. Vinte acima não chega a tanto.",
-  "pegadinha": "Havia excesso de velocidade, mas não o bastante para mudar a regra.",
-  "conhecimento": "Lesão culposa no trânsito depende de representação, salvo álcool, racha ou 50 km/h acima da máxima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-17",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "lesão sob influência de álcool",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor estava sob influência de álcool, a lesão corporal culposa, ainda que leve, será investigada em inquérito policial e não dependerá de representação da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A influência de álcool afasta os benefícios da Lei nº 9.099/1995: composição civil, transação penal e necessidade de representação. Nesse caso, a lei também manda instaurar inquérito policial.",
-  "pegadinha": "O fato de a lesão ser leve muda a pena, mas não devolve o benefício.",
-  "conhecimento": "Com álcool, a lesão culposa no trânsito exige inquérito e dispensa representação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-10-1-18",
-  "materia": "transito",
-  "aula": "transito-10",
-  "topico": "Crimes de trânsito: disposições gerais e penas",
-  "subassunto": "suspensão isolada",
-  "dificuldade": 5,
-  "enunciado": "A suspensão da habilitação prevista para os crimes de trânsito tem caráter acessório, razão pela qual o juiz somente pode impô-la em conjunto com a pena privativa de liberdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB permite impor a suspensão ou a proibição da habilitação de forma isolada ou junto com outras penas. Ela não depende da prisão para existir.",
-  "pegadinha": "Em muitos crimes ela aparece ao lado da detenção, e isso sugere que seja acessória.",
-  "conhecimento": "Suspensão ou proibição da habilitação pode ser imposta isolada ou cumulativamente.",
   "origem": "inedita"
  }
 ];
